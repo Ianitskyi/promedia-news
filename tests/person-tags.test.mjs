@@ -42,3 +42,12 @@ test("real dossiers: the 28.11 statement gets Musaieva without the tag", () => {
   a.tags = a.tags.filter((t) => t !== "Севгіль Мусаєва");
   assert.ok(missingPersonTags(a, real).includes("Севгіль Мусаєва"));
 });
+
+test("an already tagged person's name does not add a similar-looking person (Susanne Wille vs Susie Wiles)", () => {
+  const people = [
+    {slug: "susanne-wille", name: {uk: "Сюзанне Вілле", en: "Susanne Wille"}},
+    {slug: "susie-wiles", name: {uk: "Сьюзі Вайлз", en: "Susie Wiles"}},
+  ];
+  const article = {tags: ["Сюзанне Вілле"], bodyMd: "**Сюзанне Вілле** сказала.", bodyMdEn: "**Susanne Wille** said."};
+  assert.deepEqual(missingPersonTags(article, people), []);
+});

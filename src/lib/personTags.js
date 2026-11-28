@@ -37,7 +37,11 @@ function boldNames(md) {
 export function missingPersonTags(article, people) {
   const tags = new Set((article.tags || []).map(tagKey));
   const has = (p) => [p.name?.uk, ...(p.aliases || [])].some((n) => tags.has(tagKey(n)));
-  const bold = ["bodyMd", "bodyMdEn"].flatMap((k) => boldNames(article[k]));
+  // Ім'я, яке вже належить людині з тегів, не приписуємо іншій схожій людині
+  // (29.11.2026: «Susanne Wille» помилково додала тег «Сьюзі Вайлз»).
+  const tagged = people.filter((p) => p?.name?.uk && has(p));
+  const bold = ["bodyMd", "bodyMdEn"].flatMap((k) => boldNames(article[k]))
+    .filter((b) => !tagged.some((p) => personMatches(p, b)));
   const out = [];
   for (const p of people) {
     if (!p?.name?.uk || has(p) || out.includes(p.name.uk)) continue;
