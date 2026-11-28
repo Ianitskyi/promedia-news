@@ -127,7 +127,10 @@ async function resolveBodyRemote(a) {
     if (!/^[a-z0-9-]+$/.test(key) || !spec?.url || !/^https:\/\/[^\s]+$/i.test(spec.url)) throw Error('Bad bodyRemote entry: ' + key);
     let url = null;
     try {
-      const img = await fetch(spec.url, {headers: {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', Accept: 'image/avif,image/webp,image/jpeg,image/*'}});
+      // Деякі сайти (напр., corp.suspilne.media) віддають фото лише зі сторінки-джерела: "referer" у JSON.
+      const headers = {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', Accept: 'image/avif,image/webp,image/jpeg,image/*,*/*;q=0.8', 'Accept-Language': 'uk,en;q=0.8'};
+      if (spec.referer) headers.Referer = spec.referer;
+      const img = await fetch(spec.url, {headers});
       if (!img.ok) throw Error(`download ${img.status}`);
       const type = (img.headers.get('content-type') || '').split(';')[0].trim();
       const ext = {'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp'}[type];

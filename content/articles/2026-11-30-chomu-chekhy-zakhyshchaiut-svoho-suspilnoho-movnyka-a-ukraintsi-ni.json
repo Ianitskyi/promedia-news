@@ -58,11 +58,12 @@
   "cardStyle": "hero",
   "tts": false,
   "publishAt": "2026-11-30T13:00:00+02:00",
-  "revision": "2026-11-30-v3",
-  "raiseToTop": "2026-11-30-v3",
+  "revision": "2026-11-30-v4",
+  "raiseToTop": "2026-11-30-v4",
   "bodyRemote": {
     "studiia": {
-      "url": "https://corp.suspilne.media/wp-content/uploads/2026/04/studio-1.jpg"
+      "url": "https://corp.suspilne.media/wp-content/uploads/2026/04/studio-1.jpg",
+      "referer": "https://corp.suspilne.media/en/top-stories/65007-suspilne-studio-launches-with-a-refreshed-studio-and-on-air-design/"
     }
   }
 }
