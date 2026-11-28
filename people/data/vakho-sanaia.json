@@ -1,0 +1,65 @@
+{
+  "slug": "vakho-sanaia",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Вахо Санаїя",
+    "en": "Vakho Sanaia"
+  },
+  "sort": {
+    "uk": "Санаїя Вахо",
+    "en": "Sanaia Vakho"
+  },
+  "aliases": [
+    "Vakho Sanaia",
+    "Вахо Санаія"
+  ],
+  "role": {
+    "uk": "грузинський журналіст, ведучий головних новин телеканалу Formula",
+    "en": "Georgian journalist, anchor of Formula TV's main news programme"
+  },
+  "summary": {
+    "uk": "Ведучий головних новин Formula. 2026 року двічі відбував адміністративний арешт — 14 і 30 діб — за пости у Facebook про політиків «Грузинської мрії».",
+    "en": "Anchor of Formula's main news programme. In 2026 he twice served administrative detention, for 14 and 30 days, over Facebook posts about Georgian Dream politicians."
+  },
+  "bio": {
+    "uk": "Вахо Санаїя — грузинський журналіст, ведучий головної новинної програми критичного до влади телеканалу Formula.\n\nУ липні 2026 року суд у Тбілісі оштрафував його на 6 тисяч ларі й призначив 14 діб адміністративного арешту за саркастичні пости у Facebook про спікера парламенту Шалву Папуашвілі та депутата Ладо Божадзе. 19 жовтня 2026 року суд призначив йому ще 30 діб арешту за три пости. Справи склав департамент МВС, що бореться з «мовою ворожнечі» в соцмережах. Amnesty International і PEN Georgia вимагали скасувати покарання. Пан Вахо вийшов на волю 18 листопада 2026 року й пообіцяв і далі говорити й писати.",
+    "en": "Vakho Sanaia is a Georgian journalist and anchor of the main news programme on Formula, a TV channel critical of the government.\n\nIn July 2026 a court in Tbilisi fined him 6,000 lari and sentenced him to 14 days of administrative detention over sarcastic Facebook posts about parliament speaker Shalva Papuashvili and MP Lado Bozhadze. On 19 October 2026 the court gave him another 30 days for three posts. The cases were brought by an Interior Ministry department that targets \"hate speech\" on social media. Amnesty International and PEN Georgia demanded the penalties be overturned. Mr Sanaia was released on 18 November 2026 and vowed to keep speaking and writing."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Грузія"
+    ],
+    [
+      "Медіа",
+      "Formula"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Vakho Sanaia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "JAMnews: TV host gets 30-day detention in Georgia over Facebook post",
+      "url": "https://jam-news.net/journalist-jailed-over-facebook-post/"
+    },
+    {
+      "title": "Amnesty International: Georgia — journalist jailed and comedian attacked for political satire, 23.07.2026",
+      "url": "https://www.amnesty.org/en/latest/news/2026/07/georgia-journalist-jailed-and-comedian-attacked-for-political-satire/"
+    },
+    {
+      "title": "Georgia Today: Vakho Sanaia released after serving 30-day sentence, 18.11.2026",
+      "url": "https://georgiatoday.ge/?p=117486"
+    },
+    {
+      "title": "ПроМедіа: Свободу розібрали по цеглині: урок Грузії для України",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "updated": "2026-11-29"
+}

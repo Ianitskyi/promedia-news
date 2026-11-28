@@ -1,0 +1,64 @@
+{
+  "slug": "andrzej-poczobut",
+  "group": "intl",
+  "country": "Білорусь",
+  "kind": "journalist",
+  "name": {
+    "uk": "Анджей Почобут",
+    "en": "Andrzej Poczobut"
+  },
+  "sort": {
+    "uk": "Почобут Анджей",
+    "en": "Poczobut Andrzej"
+  },
+  "aliases": [
+    "Andrzej Poczobut",
+    "Андрей Почобут"
+  ],
+  "role": {
+    "uk": "польсько-білоруський журналіст, ув'язнений у Білорусі",
+    "en": "Polish-Belarusian journalist imprisoned in Belarus"
+  },
+  "summary": {
+    "uk": "Польсько-білоруський журналіст, лауреат Премії Сахарова 2025 року разом із Мзією Амаглобелі. Відбуває покарання в білоруській в'язниці.",
+    "en": "Polish-Belarusian journalist and 2025 Sakharov Prize laureate together with Mzia Amaglobeli. Serving a sentence in a Belarusian prison."
+  },
+  "bio": {
+    "uk": "Анджей Почобут — польсько-білоруський журналіст, який відстоює демократію в Білорусі.\n\n2025 року Європейський парламент присудив йому Премію Сахарова «За свободу думки» разом із грузинською журналісткою Мзією Амаглобелі. На церемонії в Страсбурзі 16 грудня 2025 року премію від його імені отримала донька Яна, бо сам пан Анджей перебуває в білоруській в'язниці.",
+    "en": "Andrzej Poczobut is a Polish-Belarusian journalist who stands up for democracy in Belarus.\n\nIn 2025 the European Parliament awarded him the Sakharov Prize for Freedom of Thought together with Georgian journalist Mzia Amaglobeli. At the ceremony in Strasbourg on 16 December 2025 his daughter Jana accepted the prize on his behalf, as Mr Poczobut is held in a Belarusian prison."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Білорусь"
+    ],
+    [
+      "Нагорода",
+      "Премія Сахарова (2025)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "pl:Andrzej Poczobut",
+      "en:Andrzej Poczobut"
+    ],
+    "check": [
+      "Andrzej Poczobut"
+    ]
+  },
+  "sources": [
+    {
+      "title": "European Parliament: 2025 Sakharov Prize goes to Andrzej Poczobut and Mzia Amaglobeli",
+      "url": "https://www.europarl.europa.eu/topics/en/article/20250922STO30493/nagroda-im-sacharowa-2025-nominacje"
+    },
+    {
+      "title": "EESC: Honouring courage — the 2025 Sakharov Prize laureates",
+      "url": "https://www.eesc.europa.eu/en/news-media/eesc-info/eesc-info-january-2026/articles/134366"
+    },
+    {
+      "title": "ПроМедіа: Свободу розібрали по цеглині: урок Грузії для України",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "updated": "2026-11-29"
+}

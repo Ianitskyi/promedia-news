@@ -1,0 +1,60 @@
+{
+  "slug": "irma-dimitradze",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ірма Дімітрадзе",
+    "en": "Irma Dimitradze"
+  },
+  "sort": {
+    "uk": "Дімітрадзе Ірма",
+    "en": "Dimitradze Irma"
+  },
+  "aliases": [
+    "Irma Dimitradze"
+  ],
+  "role": {
+    "uk": "грузинська журналістка, менеджерка з комунікацій Batumelebi",
+    "en": "Georgian journalist, communications manager at Batumelebi"
+  },
+  "summary": {
+    "uk": "Журналістка Batumelebi, колега Мзії Амаглобелі. 16 грудня 2025 року від її імені отримала Премію Сахарова в Європарламенті й зачитала її лист із в'язниці.",
+    "en": "Batumelebi journalist and colleague of Mzia Amaglobeli. On 16 December 2025 she accepted the Sakharov Prize on her behalf in the European Parliament and read out her letter from prison."
+  },
+  "bio": {
+    "uk": "Ірма Дімітрадзе — грузинська журналістка, менеджерка з комунікацій видання Batumelebi, яке 2001 року співзаснувала Мзія Амаглобелі.\n\nПісля арешту пані Мзії пані Ірма представляє її справу на міжнародних майданчиках. 16 грудня 2025 року в Страсбурзі вона отримала від імені колеги Премію Сахарова «За свободу думки» і зачитала депутатам Європарламенту її лист із в'язниці.",
+    "en": "Irma Dimitradze is a Georgian journalist and communications manager at Batumelebi, the outlet co-founded by Mzia Amaglobeli in 2001.\n\nSince Ms Amaglobeli's arrest, Ms Dimitradze has advocated for her case internationally. On 16 December 2025 in Strasbourg she accepted the Sakharov Prize for Freedom of Thought on her colleague's behalf and read her letter from prison to Members of the European Parliament."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Грузія"
+    ],
+    [
+      "Медіа",
+      "Batumelebi"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Irma Dimitradze"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EESC: 2026 and the war on democracy — lessons from Georgia, by Irma Dimitradze",
+      "url": "https://www.eesc.europa.eu/en/news-media/eesc-info/eesc-info-january-2026/articles/134320"
+    },
+    {
+      "title": "European Parliament: 2025 Sakharov Prize goes to Andrzej Poczobut and Mzia Amaglobeli",
+      "url": "https://www.europarl.europa.eu/topics/en/article/20250922STO30493/nagroda-im-sacharowa-2025-nominacje"
+    },
+    {
+      "title": "ПроМедіа: Свободу розібрали по цеглині: урок Грузії для України",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "updated": "2026-11-29"
+}

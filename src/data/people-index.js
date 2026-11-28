@@ -158,6 +158,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrzej-poczobut",
+    "tag": "Анджей Почобут",
+    "aliases": [
+      "Andrzej Poczobut",
+      "Андрей Почобут"
+    ],
+    "name": {
+      "uk": "Анджей Почобут",
+      "en": "Andrzej Poczobut"
+    },
+    "role": {
+      "uk": "польсько-білоруський журналіст, ув'язнений у Білорусі",
+      "en": "Polish-Belarusian journalist imprisoned in Belarus"
+    },
+    "summary": {
+      "uk": "Польсько-білоруський журналіст, лауреат Премії Сахарова 2025 року разом із Мзією Амаглобелі. Відбуває покарання в білоруській в'язниці.",
+      "en": "Polish-Belarusian journalist and 2025 Sakharov Prize laureate together with Mzia Amaglobeli. Serving a sentence in a Belarusian prison."
+    }
+  },
+  {
     "slug": "andrzej-szurek",
     "tag": "Анджей Шурек",
     "aliases": [
@@ -801,6 +821,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Редактор харківського тижневика, який зник у серпні 2010 року після публікацій про ймовірну корупцію.",
       "en": "Kharkiv newspaper editor who disappeared in August 2010 after reporting on alleged corruption."
+    }
+  },
+  {
+    "slug": "vakho-sanaia",
+    "tag": "Вахо Санаїя",
+    "aliases": [
+      "Vakho Sanaia",
+      "Вахо Санаія"
+    ],
+    "name": {
+      "uk": "Вахо Санаїя",
+      "en": "Vakho Sanaia"
+    },
+    "role": {
+      "uk": "грузинський журналіст, ведучий головних новин телеканалу Formula",
+      "en": "Georgian journalist, anchor of Formula TV's main news programme"
+    },
+    "summary": {
+      "uk": "Ведучий головних новин Formula. 2026 року двічі відбував адміністративний арешт — 14 і 30 діб — за пости у Facebook про політиків «Грузинської мрії».",
+      "en": "Anchor of Formula's main news programme. In 2026 he twice served administrative detention, for 14 and 30 days, over Facebook posts about Georgian Dream politicians."
     }
   },
   {
@@ -2180,6 +2220,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "irma-dimitradze",
+    "tag": "Ірма Дімітрадзе",
+    "aliases": [
+      "Irma Dimitradze"
+    ],
+    "name": {
+      "uk": "Ірма Дімітрадзе",
+      "en": "Irma Dimitradze"
+    },
+    "role": {
+      "uk": "грузинська журналістка, менеджерка з комунікацій Batumelebi",
+      "en": "Georgian journalist, communications manager at Batumelebi"
+    },
+    "summary": {
+      "uk": "Журналістка Batumelebi, колега Мзії Амаглобелі. 16 грудня 2025 року від її імені отримала Премію Сахарова в Європарламенті й зачитала її лист із в'язниці.",
+      "en": "Batumelebi journalist and colleague of Mzia Amaglobeli. On 16 December 2025 she accepted the Sakharov Prize on her behalf in the European Parliament and read out her letter from prison."
+    }
+  },
+  {
     "slug": "camilo-rodriguez-chaverri",
     "tag": "Каміло Родрігес Чаверрі",
     "aliases": [],
@@ -3264,6 +3323,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський ультраправий стример і політичний коментатор, ведучий онлайн-шоу America First.",
       "en": "American far-right streamer and political commentator, host of the online show America First."
+    }
+  },
+  {
+    "slug": "nika-gvaramia",
+    "tag": "Ніка Гварамія",
+    "aliases": [
+      "Nika Gvaramia"
+    ],
+    "name": {
+      "uk": "Ніка Гварамія",
+      "en": "Nika Gvaramia"
+    },
+    "role": {
+      "uk": "грузинський медіаменеджер і політик, засновник телеканалу «Мтаварі»",
+      "en": "Georgian media manager and politician, founder of the Mtavari TV channel"
+    },
+    "summary": {
+      "uk": "Колишній директор «Руставі 2» і засновник опозиційного телеканалу «Мтаварі». 2022 року засуджений до трьох з половиною років; міжнародні організації назвали вирок помстою за критику влади.",
+      "en": "Former director of Rustavi 2 and founder of the opposition channel Mtavari. Sentenced to three and a half years in 2022; international organisations called the verdict revenge for criticising the government."
     }
   },
   {

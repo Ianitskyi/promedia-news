@@ -1,0 +1,62 @@
+{
+  "slug": "nika-gvaramia",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ніка Гварамія",
+    "en": "Nika Gvaramia"
+  },
+  "sort": {
+    "uk": "Гварамія Ніка",
+    "en": "Gvaramia Nika"
+  },
+  "aliases": [
+    "Nika Gvaramia"
+  ],
+  "role": {
+    "uk": "грузинський медіаменеджер і політик, засновник телеканалу «Мтаварі»",
+    "en": "Georgian media manager and politician, founder of the Mtavari TV channel"
+  },
+  "summary": {
+    "uk": "Колишній директор «Руставі 2» і засновник опозиційного телеканалу «Мтаварі». 2022 року засуджений до трьох з половиною років; міжнародні організації назвали вирок помстою за критику влади.",
+    "en": "Former director of Rustavi 2 and founder of the opposition channel Mtavari. Sentenced to three and a half years in 2022; international organisations called the verdict revenge for criticising the government."
+  },
+  "bio": {
+    "uk": "Ніка Гварамія — грузинський медіаменеджер і політик. Він очолював телеканал «Руставі 2», а 2019 року, після того як канал перейшов до колишнього співвласника, заснував опозиційний телеканал «Мтаварі».\n\n2022 року пана Ніку засудили до трьох з половиною років ув'язнення за зловживання повноваженнями на посаді директора «Руставі 2». Комітет захисту журналістів та інші організації вважали справу помстою за критику влади. 2023 року його помилували, після чого він пішов у політику. «Мтаварі» навесні 2025 року припинив мовлення.",
+    "en": "Nika Gvaramia is a Georgian media manager and politician. He headed the Rustavi 2 TV channel and in 2019, after the channel passed to a former co-owner, founded the opposition channel Mtavari.\n\nIn 2022 Mr Gvaramia was sentenced to three and a half years in prison for abuse of power as director of Rustavi 2. The Committee to Protect Journalists and other organisations regarded the case as revenge for criticising the government. He was pardoned in 2023 and went into politics. Mtavari stopped broadcasting in spring 2025."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Грузія"
+    ],
+    [
+      "Медіа",
+      "«Руставі 2», «Мтаварі»"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Nika Gvaramia"
+    ],
+    "check": [
+      "Nika Gvaramia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CPJ: Nika Gvaramia",
+      "url": "https://cpj.org/data/people/nika-gvaramia/"
+    },
+    {
+      "title": "Georgia Today: Mtavari Arkhi to end broadcasting, 28.04.2025",
+      "url": "https://georgiatoday.ge/?p=81693"
+    },
+    {
+      "title": "ПроМедіа: Свободу розібрали по цеглині: урок Грузії для України",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "updated": "2026-11-29"
+}
