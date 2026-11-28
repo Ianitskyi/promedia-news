@@ -1496,6 +1496,19 @@
       '<input type="checkbox" id="cover-hide-mobile" style="width:auto;margin-top:3px"' + ((a.coverCropData || {}).hideMobile ? " checked" : "") + ' />' +
       '<span><strong>Без фото на смартфоні</strong><br><span class="admin-hint">На першій сторінці на телефоні новина стоїть лише заголовком. На комп\'ютері фото лишається.</span></span>' +
       "</label></div>" +
+      (function () {
+        var cd = a.coverCropData || {};
+        var cur = String(cd.motion || "");
+        var opts = [["", "Без руху"], ["zoom", "Повільне наближення"], ["glint", "Відблиск"], ["shimmer", "Мерехтіння світла"], ["zoom+glint", "Наближення + відблиск"], ["zoom+shimmer", "Наближення + мерехтіння"]];
+        return '<div class="admin-field"><label>«Живе» фото обкладинки</label><select id="cover-motion">' +
+          opts.map(function (o) { return '<option value="' + o[0] + '"' + (o[0] === cur ? " selected" : "") + ">" + o[1] + "</option>"; }).join("") +
+          '</select><span class="admin-hint">Рух лише поверх кадру, знімок не змінюється. Не «оживлюємо» людей (жести, міміка) — це правило редакційних стандартів.</span></div>' +
+          '<div class="admin-field"><label>Відео-обкладинка (необов\'язково)</label><input type="text" id="cover-video" placeholder="/img-storage/articles/….mp4" value="' + escapeHtml(cd.video || "") + '" />' +
+          '<input type="file" id="cover-video-input" accept="video/mp4,video/webm" style="margin-top:6px" />' +
+          '<span class="admin-hint">Беззвучне зациклене MP4/WebM, 3–10 с, до 4 МБ. Фото обкладинки лишається постером і картинкою для соцмереж — його теж потрібно завантажити.</span>' +
+          '<label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer;margin-top:8px"><input type="checkbox" id="cover-animated" style="width:auto;margin-top:3px"' + (cd.animated ? " checked" : "") + ' />' +
+          '<span><strong>Це анімоване фото</strong><br><span class="admin-hint">Обов\'язково, якщо відео зроблене з фотографії: на обкладинці з\'явиться позначка «Анімоване фото». Додайте це й у підпис.</span></span></label></div>';
+      })() +
       '<div class="admin-field"><label style="display:flex;align-items:flex-start;gap:10px;cursor:pointer">' +
       '<input type="checkbox" name="isImportant" style="width:auto;margin-top:3px"' + (a.isImportant ? " checked" : "") + ' />' +
       '<span><strong>Важлива новина</strong><br><span class="admin-hint">Заголовок помаранчевим кольором у стрічці news.promedia.report і на promedia.report. На фото й місце на першій не впливає.</span></span>' +
@@ -1674,6 +1687,17 @@
       });
       document.getElementById("news-cover-crop-en").parentNode.appendChild(copyButton);
     })();
+    var coverVideoInput = document.getElementById("cover-video-input");
+    if (coverVideoInput) coverVideoInput.addEventListener("change", function () {
+      var file = coverVideoInput.files[0];
+      if (!file) return;
+      if (file.size > 4 * 1024 * 1024) document.getElementById("editor-error").textContent = "Відео-обкладинка більша за 4 МБ: сторінка вантажитиметься повільно. Краще стиснути (див. вимоги до відео).";
+      uploadImage(file).then(function (url) {
+        document.getElementById("cover-video").value = url;
+      }).catch(function (err) {
+        document.getElementById("editor-error").textContent = err.message;
+      });
+    });
     var coverInput = document.getElementById("cover-input");
     coverInput.addEventListener("change", function () {
       var file = coverInput.files[0];
@@ -1759,6 +1783,12 @@
           if (Object.keys(caption).length) data.caption = caption;
           var hideMobile = document.getElementById("cover-hide-mobile");
           if (hideMobile && hideMobile.checked) data.hideMobile = true; else delete data.hideMobile;
+          var motion = document.getElementById("cover-motion");
+          if (motion && motion.value) data.motion = motion.value; else delete data.motion;
+          var video = document.getElementById("cover-video");
+          if (video && /\.(mp4|webm)(\?.*)?$/i.test(video.value.trim())) data.video = video.value.trim(); else delete data.video;
+          var animated = document.getElementById("cover-animated");
+          if (animated && animated.checked && data.video) data.animated = true; else delete data.animated;
           return data;
         })(), coverCropDataEn: newsCropEn.getValue(), coverCropDataCrh: newsCropCrh.getValue(),
         tags: fields.tags.value.split(",").map(function (t) { return t.trim(); }).filter(Boolean),

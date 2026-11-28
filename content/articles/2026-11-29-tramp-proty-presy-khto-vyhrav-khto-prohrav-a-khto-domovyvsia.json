@@ -52,17 +52,20 @@
     "url": "/img/news/tramp-media-cover.jpg",
     "alt": "Дональд Трамп емоційно говорить під час брифінгу, поруч президентська печатка",
     "caption": {
-      "uk": "Дональд Трамп під час брифінгу в Південному командуванні США в Доралі (штат Флорида), 10 липня 2020 року. Фото: Michael C. Dougherty / Південне командування США, суспільне надбання.",
-      "en": "Donald Trump during a briefing at US Southern Command in Doral, Florida, 10 July 2020. Photo: Michael C. Dougherty / US Southern Command, public domain.",
-      "crh": "Donald Tramp AQŞ Cenübiy komandanlığında brifing vaqtında, Doral (Florida ştatı), 2020 senesi iyülniñ 10-u. Fotoresim: Michael C. Dougherty / AQŞ Cenübiy komandanlığı, umumiy mülk.",
-      "de": "Donald Trump bei einem Briefing im US-Südkommando in Doral (Florida), 10. Juli 2020. Foto: Michael C. Dougherty / US Southern Command, gemeinfrei."
-    }
+      "uk": "Дональд Трамп під час брифінгу в Південному командуванні США в Доралі (штат Флорида), 10 липня 2020 року. Фото: Michael C. Dougherty / Південне командування США, суспільне надбання. Фото анімоване редакцією ProMedia.",
+      "en": "Donald Trump during a briefing at US Southern Command in Doral, Florida, 10 July 2020. Photo: Michael C. Dougherty / US Southern Command, public domain. Photo animated by ProMedia.",
+      "crh": "Donald Tramp AQŞ Cenübiy komandanlığında brifing vaqtında, Doral (Florida ştatı), 2020 senesi iyülniñ 10-u. Fotoresim: Michael C. Dougherty / AQŞ Cenübiy komandanlığı, umumiy mülk. Fotoresim ProMedia redaktsiyası tarafından animatsiyalandı.",
+      "de": "Donald Trump bei einem Briefing im US-Südkommando in Doral (Florida), 10. Juli 2020. Foto: Michael C. Dougherty / US Southern Command, gemeinfrei. Foto von ProMedia animiert."
+    },
+    "video": "/img/news/tramp-media-cover-animated.mp4",
+    "animated": true
   },
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "hero",
   "publishAt": "2026-11-29T13:00:00+02:00",
-  "revision": "2026-11-29-v2",
-  "raiseToTop": "2026-11-29-v2"
+  "revision": "2026-11-29-v3",
+  "raiseToTop": "2026-11-29-v2",
+  "coverRevision": "2026-11-29-v3"
 }

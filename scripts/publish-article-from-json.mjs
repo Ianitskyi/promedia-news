@@ -10,11 +10,12 @@
 // placeholders (⟦АВТОР⟧/⟦AUTHOR⟧/⟦MÜELLİF⟧ and ⟦ЛІЦЕНЗІЯ⟧/⟦LICENCE⟧/⟦LİTSENZİYA⟧)
 // and uploads a resized copy to R2. It fails if any placeholder is left unfilled.
 import {execFileSync} from 'node:child_process';
-import {readFileSync, readdirSync, writeFileSync, mkdtempSync} from 'node:fs';
+import {readFileSync, readdirSync, writeFileSync, mkdtempSync, existsSync} from 'node:fs';
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {resolvePinUntil} from '../src/lib/pinning.js';
 import {addPersonTags} from '../src/lib/personTags.js';
+import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
 const PEOPLE_DIR = join(process.cwd(), 'people', 'data');
@@ -167,6 +168,24 @@ function coverMeta(a) {
   const meta = {};
   if (c.alt) meta.alt = c.alt;
   if (c.caption) meta.caption = c.caption;
+  // «Живе» фото й відео-обкладинка (src/lib/liveMedia.js): cover.motion = "zoom+glint", cover.video = "/img/news/x.mp4".
+  if (c.motion) {
+    const motions = (Array.isArray(c.motion) ? c.motion : String(c.motion).split(/[+,\s]+/)).map(m => String(m).trim().toLowerCase()).filter(Boolean);
+    const bad = motions.filter(m => !COVER_MOTIONS.includes(m));
+    if (bad.length) throw Error(`cover.motion: unknown effect ${bad.join(', ')} in ${a.slug} (allowed: ${COVER_MOTIONS.join(', ')})`);
+    if (motions.length) meta.motion = motions.join('+');
+  }
+  if (c.video) {
+    if (!isVideoUrl(c.video)) throw Error(`cover.video must be an .mp4/.webm under /img/ or /img-storage/ in ${a.slug}`);
+    if (/^\/img\//.test(c.video) && !existsSync(join('public', c.video))) throw Error(`cover.video file not found: public${c.video}`);
+    meta.video = c.video;
+  }
+  // Анімований редакцією знімок: обов'язкова позначка «Анімоване фото» і згадка в підписі.
+  if (c.animated === true) {
+    if (!c.video) throw Error(`cover.animated needs cover.video in ${a.slug}`);
+    if (!/анімац|анімова/i.test(c.caption?.uk || '')) throw Error(`cover.animated: say in cover.caption.uk that the photo is animated (${a.slug})`);
+    meta.animated = true;
+  }
   for (const k of ['mobile', 'desktop', 'feed', 'social']) {
     const pnt = c.focus?.[k];
     if (pnt && Number.isFinite(Number(pnt.x)) && Number.isFinite(Number(pnt.y))) meta[k] = {x: Number(pnt.x), y: Number(pnt.y)};

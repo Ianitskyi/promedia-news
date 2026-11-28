@@ -1650,3 +1650,43 @@ h1, h2, h3, h4 { line-height: 1.2; }
 /* Німецька версія: примітка про переклад ШІ під текстом (26.11.2026). */
 .article-ai-translation { margin: 18px 0 0; padding-top: 12px; border-top: 1px solid var(--border); font-size: 14px; color: var(--muted); }
 .article-ai-translation a { color: inherit; }
+
+/* ---- «Живі» обкладинки й відео (29.11.2026, src/lib/liveMedia.js) ----
+   Рух лише поверх кадру: наближення, відблиск, мерехтіння світла. Знімок не змінюється.
+   Анімації скінченні (до ~20 с), тож не потребують кнопки паузи; «зменшити рух» вимикає все. */
+.pm-live-frame { display: block; position: relative; overflow: hidden; border-radius: var(--radius-sm); line-height: 0; }
+.pm-live-frame--article { margin: 12px 0 20px; border-radius: var(--radius-md); }
+.pm-live-frame--article > .article-cover { margin: 0; border-radius: 0; }
+.pm-live-frame > img, .pm-live-frame > video { border-radius: 0; }
+.pm-live { isolation: isolate; }
+.pm-live--zoom > img:not(.feed-lead-blur), .pm-live--zoom > video { transform-origin: var(--cover-desktop-position, 50% 35%); animation: pm-live-zoom 16s cubic-bezier(.25,.1,.25,1) .4s 1 both; will-change: transform; }
+@keyframes pm-live-zoom { from { transform: scale(1); } to { transform: scale(1.07); } }
+.pm-live--glint::after { content: ""; position: absolute; inset: 0; z-index: 2; pointer-events: none;
+  background: linear-gradient(115deg, transparent 0%, transparent 38%, rgba(255,255,255,.08) 44%, rgba(255,255,255,.42) 50%, rgba(255,255,255,.08) 56%, transparent 62%, transparent 100%);
+  background-size: 250% 100%; background-repeat: no-repeat; mix-blend-mode: soft-light;
+  animation: pm-live-glint 6.5s ease-in-out 1.2s 3 both; }
+@keyframes pm-live-glint { 0% { background-position: 130% 0; } 45%, 100% { background-position: -30% 0; } }
+.pm-live--shimmer > img:not(.feed-lead-blur), .pm-live--shimmer > video { animation-name: pm-live-shimmer; animation-duration: 4.5s; animation-timing-function: ease-in-out; animation-delay: .6s; animation-iteration-count: 4; animation-fill-mode: both; }
+@keyframes pm-live-shimmer { 0%, 100% { filter: none; } 50% { filter: brightness(1.07) saturate(1.12) contrast(1.02); } }
+.pm-live--zoom.pm-live--shimmer > img:not(.feed-lead-blur), .pm-live--zoom.pm-live--shimmer > video {
+  animation: pm-live-zoom 16s cubic-bezier(.25,.1,.25,1) .4s 1 both, pm-live-shimmer 4.5s ease-in-out .6s 4 both; }
+
+/* Відео: беззвучна петля (обкладинка або [loop]) і звичайний плеєр ([video]) у тексті */
+.pm-video-frame { position: relative; display: block; }
+.article-video { margin: 20px 0; }
+.article-video .pm-video-frame { overflow: hidden; border-radius: var(--radius-sm); line-height: 0; }
+.article-video-el { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: #111; }
+.pm-video-toggle { position: absolute; right: 10px; bottom: 10px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 50%;
+  background: rgba(20,20,30,.55); color: #fff; cursor: pointer; display: grid; place-items: center; padding: 0; line-height: 1; }
+.pm-video-toggle[hidden] { display: none; }
+.pm-video-toggle::before { content: ""; width: 10px; height: 12px; border-left: 3px solid #fff; border-right: 3px solid #fff; box-sizing: border-box; }
+.pm-video-toggle[data-state="paused"]::before { width: 0; height: 0; border-style: solid; border-width: 6px 0 6px 10px; border-color: transparent transparent transparent #fff; margin-left: 2px; }
+.pm-video-toggle:focus-visible { outline: 2px solid #fff; outline-offset: 2px; }
+video.feed-lead-photo { background: transparent; }
+.pm-animated-badge { position: absolute; left: 10px; top: 10px; z-index: 3; padding: 3px 8px; border-radius: 4px; background: rgba(20,20,30,.62); color: #fff;
+  font: 600 12px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; letter-spacing: .01em; pointer-events: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  .pm-live > img, .pm-live > video, .pm-live::after { animation: none !important; transform: none !important; filter: none !important; }
+  .pm-live--glint::after { display: none; }
+}

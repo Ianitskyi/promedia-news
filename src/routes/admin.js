@@ -51,10 +51,12 @@ function serializeArticle(a) {
   };
 }
 
+const VIDEO_TYPES = { "video/mp4": "mp4", "video/webm": "webm" };
 const AUDIO_TYPES = { "audio/mpeg": "mp3", "audio/mp3": "mp3", "audio/mp4": "m4a", "audio/x-m4a": "m4a", "audio/aac": "aac", "audio/ogg": "ogg", "audio/wav": "wav", "audio/x-wav": "wav", "audio/wave": "wav" };
 
 function extFromContentType(ct) {
   if (AUDIO_TYPES[ct]) return AUDIO_TYPES[ct];
+  if (VIDEO_TYPES[ct]) return VIDEO_TYPES[ct];
   if (ct === "image/png") return "png";
   if (ct === "image/webp") return "webp";
   if (ct === "image/gif") return "gif";
@@ -415,13 +417,15 @@ export async function handleAdminRoute(request, env, url) {
   if (url.pathname === "/api/admin/upload" && request.method === "POST") {
     const contentType = request.headers.get("Content-Type") || "";
     const isAudio = Boolean(AUDIO_TYPES[contentType]);
-    if (!contentType.startsWith("image/") && !isAudio) {
-      return json({ error: "Дозволені лише зображення та аудіо (MP3, M4A, OGG, WAV, AAC)" }, 400);
+    const isVideo = Boolean(VIDEO_TYPES[contentType]);
+    if (!contentType.startsWith("image/") && !isAudio && !isVideo) {
+      return json({ error: "Дозволені лише зображення, аудіо (MP3, M4A, OGG, WAV, AAC) та відео (MP4, WebM)" }, 400);
     }
     const bodyBuffer = await request.arrayBuffer();
-    const maxBytes = (isAudio ? 40 : 8) * 1024 * 1024;
-    if (bodyBuffer.byteLength > maxBytes) {
-      return json({ error: `Файл завеликий (максимум ${isAudio ? 40 : 8} МБ)` }, 400);
+    // Відео: обкладинка-петля має бути до 4 МБ (вимоги — CLAUDE_CODE_NEWS_EDITING.md), відео в тексті — до 30 МБ.
+    const maxMb = isAudio ? 40 : isVideo ? 30 : 8;
+    if (bodyBuffer.byteLength > maxMb * 1024 * 1024) {
+      return json({ error: `Файл завеликий (максимум ${maxMb} МБ)` }, 400);
     }
     const ext = extFromContentType(contentType);
     const key = `articles/${crypto.randomUUID()}.${ext}`;

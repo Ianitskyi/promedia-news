@@ -352,6 +352,9 @@ ${entries.join("\n")}
       coverAlt: coverMetadata(a.cover_crop_data).alt || "",
       coverFit: coverMetadata(a.cover_crop_data).fit || "cover",
       coverHideMobile: Boolean(coverMetadata(a.cover_crop_data).hideMobile),
+      coverMotion: String(coverMetadata(a.cover_crop_data).motion || ""), // «живе» фото; promedia-featured-news.js бере лише відомі ефекти
+      coverVideo: /^\/img(-storage)?\/[a-z0-9/_-]+\.(mp4|webm)$/i.test(coverMetadata(a.cover_crop_data).video || "") ? coverMetadata(a.cover_crop_data).video : "",
+      coverAnimated: coverMetadata(a.cover_crop_data).animated === true,
       coverPosition: coverPosition(coverMetadata(a.cover_crop_data)),
       tags: parseJsonArray(a.tags),
       relatedMediaIds: parseJsonArray(a.related_media_ids),

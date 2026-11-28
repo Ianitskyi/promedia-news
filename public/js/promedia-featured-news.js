@@ -97,6 +97,19 @@
       ".pm-news-lead{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;color:#15142f;text-align:left}",
       ".pm-news-lead-main{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px}",
       ".pm-news-lead-media{display:block}",
+      ".pm-news-lead-media video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:var(--pm-pos-d,50% 20%);border-radius:8px}",
+      "@media (max-width:620px){.pm-news-lead-media video{aspect-ratio:4/3;object-position:var(--pm-pos-m,50% 20%)}}",
+      ".pm-news-lead-badge{position:absolute;left:10px;top:10px;z-index:3;padding:3px 8px;border-radius:4px;background:rgba(20,20,30,.62);color:#fff;font:600 12px/1.3 system-ui,-apple-system,'Segoe UI',sans-serif;pointer-events:none}",
+      // «Живе» фото (поле coverMotion з API; src/lib/liveMedia.js): рух лише поверх кадру, скінченний.
+      ".pm-news-lead-media.pm-live{position:relative;overflow:hidden;border-radius:8px;isolation:isolate}",
+      ".pm-live--zoom .pm-news-lead-photo{animation:pm-live-zoom 16s cubic-bezier(.25,.1,.25,1) .4s 1 both}",
+      "@keyframes pm-live-zoom{from{transform:scale(1)}to{transform:scale(1.07)}}",
+      ".pm-live--glint::after{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;background:linear-gradient(115deg,transparent 0%,transparent 38%,rgba(255,255,255,.08) 44%,rgba(255,255,255,.42) 50%,rgba(255,255,255,.08) 56%,transparent 62%,transparent 100%);background-size:250% 100%;background-repeat:no-repeat;mix-blend-mode:soft-light;animation:pm-live-glint 6.5s ease-in-out 1.2s 3 both}",
+      "@keyframes pm-live-glint{0%{background-position:130% 0}45%,100%{background-position:-30% 0}}",
+      ".pm-live--shimmer .pm-news-lead-photo{animation:pm-live-shimmer 4.5s ease-in-out .6s 4 both}",
+      ".pm-live--zoom.pm-live--shimmer .pm-news-lead-photo{animation:pm-live-zoom 16s cubic-bezier(.25,.1,.25,1) .4s 1 both,pm-live-shimmer 4.5s ease-in-out .6s 4 both}",
+      "@keyframes pm-live-shimmer{0%,100%{filter:none}50%{filter:brightness(1.07) saturate(1.12) contrast(1.02)}}",
+      "@media (prefers-reduced-motion:reduce){.pm-live .pm-news-lead-photo,.pm-live::after{animation:none!important;transform:none!important;filter:none!important}.pm-live--glint::after{display:none}}",
       // Без точки фокусу з адмінки тримаємо верхню частину кадру: на портретах там обличчя.
       ".pm-news-lead-media img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:var(--pm-pos-d,50% 20%);border-radius:8px}",
       "@media (max-width:620px){.pm-news-lead-media img{aspect-ratio:4/3;object-position:var(--pm-pos-m,50% 20%)}}",
@@ -203,7 +216,8 @@
     if (cover) {
       main.classList.add("pm-news-lead-main--media");
       if (hero.coverHideMobile) main.classList.add("pm-news-lead-main--no-mobile-photo");
-      var media = el("a", "pm-news-lead-media");
+      var motions = String(hero.coverMotion || "").split("+").filter(function (m) { return /^(zoom|glint|shimmer)$/.test(m); });
+      var media = el("a", "pm-news-lead-media" + (motions.length ? " pm-live" + motions.map(function (m) { return " pm-live--" + m; }).join("") : ""));
       media.href = href;
       var img = document.createElement("img");
       img.src = absoluteNewsUrl(cover);
@@ -216,6 +230,27 @@
       if (hero.coverFit === "contain") { img.style.objectFit = "contain"; img.style.background = "#f1f2fa"; }
       img.className = "pm-news-lead-photo";
       media.appendChild(img);
+      // Відео-обкладинка (беззвучна петля): фото лишається постером; не вмикаємо при «зменшити рух» і економії трафіку.
+      var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      var saveData = navigator.connection && navigator.connection.saveData;
+      if (hero.coverVideo && !reduceMotion && !saveData) {
+        var video = document.createElement("video");
+        video.className = "pm-news-lead-photo";
+        video.muted = true; video.loop = true; video.autoplay = true; video.playsInline = true;
+        video.setAttribute("muted", ""); video.setAttribute("playsinline", "");
+        video.poster = img.src;
+        video.src = absoluteNewsUrl(hero.coverVideo);
+        video.setAttribute("aria-label", img.alt);
+        video.style.cssText = img.style.cssText;
+        media.replaceChild(video, img);
+        img = video;
+        media.style.position = "relative";
+        if (hero.coverAnimated) {
+          var badge = el("span", "pm-news-lead-badge");
+          badge.textContent = { uk: "Анімоване фото", en: "Animated photo", crh: "Animatsiyalı fotoresim", de: "Animiertes Foto", pl: "Animowane zdjęcie" }[lang] || "Animated photo";
+          media.appendChild(badge);
+        }
+      }
       img.addEventListener("load", function () {
         if (!img.naturalWidth || img.naturalHeight / img.naturalWidth < 0.9 || media.querySelector(".pm-news-lead-blur")) return;
         var blur = document.createElement("img");
