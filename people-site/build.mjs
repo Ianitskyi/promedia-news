@@ -98,10 +98,22 @@ function stripHtml(s) {
 async function api(lang, params) {
   const host = lang.includes(".") ? lang : `${lang}.wikipedia.org`;
   const url = `https://${host}/w/api.php?` + new URLSearchParams({ format: "json", formatversion: "2", origin: "*", ...params });
-  const res = await fetch(url, { headers: { "user-agent": "ProMediaPeopleBuilder/1.0 (+https://people.promedia.report)" } });
-  if (!res.ok) throw new Error(`HTTP ${res.status}`);
-  return res.json();
+  // Вікіпедія обмежує частоту запитів (HTTP 429): 28.11.2026 через це 173 досьє лишилися без фото.
+  // Тож чекаємо й повторюємо, а між запитами робимо паузу.
+  for (let attempt = 0; ; attempt++) {
+    await sleep(API_PAUSE_MS);
+    const res = await fetch(url, { headers: { "user-agent": "ProMediaPeopleBuilder/1.0 (+https://people.promedia.report)" } });
+    if (res.ok) return res.json();
+    if ((res.status === 429 || res.status >= 500) && attempt < 5) {
+      const wait = Number(res.headers.get("retry-after")) * 1000 || 2000 * 2 ** attempt;
+      await sleep(Math.min(wait, 30000));
+      continue;
+    }
+    throw new Error(`HTTP ${res.status}`);
+  }
 }
+const API_PAUSE_MS = 150;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 async function fileInfo(host, file) {
   const info = await api(host, { action: "query", prop: "imageinfo", iiprop: "url|extmetadata", iiurlwidth: "600", titles: "File:" + file });
@@ -132,6 +144,7 @@ async function wikidataImage(qid) {
 }
 
 async function wikiPhoto(p) {
+  let failed = false;
   for (const candidate of p.photo?.wiki || []) {
     const [lang, ...rest] = candidate.split(":");
     const title = rest.join(":");
@@ -158,9 +171,10 @@ async function wikiPhoto(p) {
       }
     } catch (err) {
       console.warn(`  ${p.slug}: ${candidate} — ${err.message}`);
+      failed = true;
     }
   }
-  return null;
+  return failed ? { lookupFailed: true } : null;
 }
 
 function articlePhoto(p, articles) {
@@ -172,12 +186,30 @@ function articlePhoto(p, articles) {
   return { src, author: "ГО «ПроМедіа»", license: "", licenseUrl: "", sourceUrl: `${NEWS}/article/${slug}`, sourceName: `матеріал «${a.title}»`, fromArticle: true };
 }
 
+// Фото з попередньої збірки: якщо Вікіпедія зараз не відповідає, досьє не втрачає вже знайдене фото.
+async function previousPhotos() {
+  if (OFFLINE) return {};
+  try {
+    const res = await fetch(`${SITE}/api/people.json`);
+    if (!res.ok) return {};
+    const data = await res.json();
+    return Object.fromEntries((data.people || []).filter(p => p.photo && !p.photo.fromArticle).map(p => [p.slug, p.photo]));
+  } catch { return {}; }
+}
+
 async function resolvePhotos(people, articles) {
   const out = {};
+  const previous = await previousPhotos();
   for (const p of people) {
     let photo = null;
     if (p.photo?.url) photo = { src: p.photo.url, author: p.photo.author || "", license: p.photo.license || "", licenseUrl: p.photo.licenseUrl || "", sourceUrl: p.photo.sourceUrl || "", sourceName: p.photo.sourceName || "" };
-    if (!photo && !OFFLINE) photo = await wikiPhoto(p);
+    if (!photo && !OFFLINE) {
+      photo = await wikiPhoto(p);
+      if (photo?.lookupFailed) {
+        photo = previous[p.slug] || null;
+        if (photo) console.warn(`  ${p.slug}: Вікіпедія не відповіла — лишаю фото з попередньої збірки`);
+      }
+    }
     if (!photo) photo = articlePhoto(p, articles);
     out[p.slug] = photo;
     console.log(`${p.slug}: ${photo ? (photo.fromArticle ? "фото з матеріалу ПроМедіа" : `фото ${photo.license}`) : "без фото"}`);
