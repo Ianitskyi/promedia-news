@@ -115,6 +115,42 @@ function fillCredit(text, credit) {
 }
 
 
+// Фото в тексті зі сторінки джерела (погоджене редактором): "bodyRemote": {"ключ": {"url": "https://…"}}.
+// У тексті: ![опис](⟦REMOTE:ключ⟧). Середовище Claude не має доступу до сторонніх сайтів,
+// тож фото завантажуємо тут, у GitHub Actions, і кладемо в R2 (так само, як cover.remoteUrl).
+// Підпис (автор, джерело) редактор пише в тексті сам. Якщо завантажити не вдалося — публікація зупиняється.
+async function resolveBodyRemote(a) {
+  const map = a.bodyRemote;
+  if (!map || typeof map !== 'object') return;
+  for (const [key, spec] of Object.entries(map)) {
+    if (!/^[a-z0-9-]+$/.test(key) || !spec?.url || !/^https:\/\/[^\s]+$/i.test(spec.url)) throw Error('Bad bodyRemote entry: ' + key);
+    let url = null;
+    try {
+      const img = await fetch(spec.url, {headers: {'User-Agent': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124 Safari/537.36', Accept: 'image/avif,image/webp,image/jpeg,image/*'}});
+      if (!img.ok) throw Error(`download ${img.status}`);
+      const type = (img.headers.get('content-type') || '').split(';')[0].trim();
+      const ext = {'image/jpeg': 'jpg', 'image/png': 'png', 'image/webp': 'webp'}[type];
+      if (!ext) throw Error(`unsupported type ${type}`);
+      const tmp = join(mkdtempSync(join(tmpdir(), 'body-')), 'photo.' + ext);
+      writeFileSync(tmp, Buffer.from(await img.arrayBuffer()));
+      const stored = await uploadToR2(tmp, `articles/${a.slug.slice(0, 50)}-${key}-${Date.now()}.${ext}`, type);
+      if (!stored) throw Error('upload failed');
+      url = stored.startsWith('/') ? SITE + stored : stored;
+      console.log(`Body photo ${key}: ${spec.url} -> ${url}`);
+    } catch (e) {
+      // Одне фото не повинно зупиняти публікацію всіх новин: прибираємо його разом із підписом.
+      console.log(`::warning::Body photo ${key} (${spec.url}) skipped: ${e.message}`);
+    }
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe']) {
+      if (!a[k]) continue;
+      a[k] = url
+        ? a[k].split(`⟦REMOTE:${key}⟧`).join(url)
+        : a[k].replace(new RegExp(`\\n*!\\[[^\\]]*\\]\\(⟦REMOTE:${key}⟧\\)(\\n\\n\\*[^\\n]*\\*)?`, 'g'), '');
+    }
+  }
+}
+
+
 // Фото з Вікісховища всередині тексту: "bodyCommons": {"ключ": {"file": "Назва.jpg", "width": 1600}}.
 // У тексті: ![опис](⟦COMMONS:ключ⟧), у підписі — ⟦АВТОР:ключ⟧ і ⟦ЛІЦЕНЗІЯ:ключ⟧ (EN: AUTHOR/LICENCE,
 // CRH: MÜELLİF/LİTSENZİYA). Автора й ліцензію беремо з API Вікісховища (невільні файли відхиляються),
@@ -218,6 +254,7 @@ for (const f of files) {
       continue;
     }
     await resolveBodyCommons(a);
+    await resolveBodyRemote(a);
     // A new cover for a published article: set "coverRevision" to the same value as "revision".
     let newCover = null;
     if (a.cover?.commonsFile) {
@@ -272,6 +309,7 @@ for (const f of files) {
     continue;
   }
   await resolveBodyCommons(a);
+  await resolveBodyRemote(a);
   let coverUrl = null;
   if (a.cover?.url) {
     if (!/^\/img\/[a-z0-9/_-]+\.(jpe?g|png|webp)$/i.test(a.cover.url)) throw Error('cover.url must be a same-site /img/ path: ' + f);
