@@ -241,6 +241,8 @@ for (const f of files) {
     // Editing a published article never moves it to the top: the order follows the first
     // publication date. It becomes the lead story again only when the editor asks for it,
     // by setting "raiseToTop" to the same value as this "revision".
+    // Запланована (ще прихована) новина стає головною лише в момент виходу: попередню головну
+    // знімає keepSingleLead у src/lib/scheduler.js, а не ця правка (29.11.2026).
     // Лише два варіанти: «З фото на першій» (hero) і звичайна картка (auto).
     if (a.cardStyle && a.cardStyle !== 'hero') a.cardStyle = 'auto';
     const raise = a.cardStyle === 'hero' && a.raiseToTop === a.revision;
@@ -261,7 +263,7 @@ for (const f of files) {
     WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});
     ${revisionBodyUpdates(a, marker)}
     ${pinSql(a, marker)}
-    ${raise ? `UPDATE articles SET card_style = 'auto' WHERE card_style = 'hero' AND status = 'published' AND slug <> ${q(a.slug)};` : ''}
+    ${raise ? `UPDATE articles SET card_style = 'auto' WHERE card_style = 'hero' AND status = 'published' AND slug <> ${q(a.slug)} AND EXISTS (SELECT 1 FROM articles WHERE slug = ${q(a.slug)} AND status = 'published');` : ''}
     INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(marker)});`;
     const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'update.sql');
     writeFileSync(sqlFile, sql);
