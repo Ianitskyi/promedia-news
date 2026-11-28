@@ -100,11 +100,21 @@ async function handleRequest(request, env, ctx, url) {
       // (env.IMAGES_PUBLIC_BASE_URL). Зручно для локальної розробки.
       if (url.pathname.startsWith("/img-storage/")) {
         const key = url.pathname.replace("/img-storage/", "");
-        const object = await env.IMAGES.get(key);
+        // Range-запити потрібні відео: Safari на iPhone без них не програє MP4 (29.11.2026).
+        const range = request.headers.get("Range");
+        const object = await env.IMAGES.get(key, range ? { range: request.headers } : undefined);
         if (!object) return new Response("Not found", { status: 404 });
         const headers = new Headers();
         object.writeHttpMetadata(headers);
         headers.set("Cache-Control", "public, max-age=31536000, immutable");
+        headers.set("Accept-Ranges", "bytes");
+        if (range && object.range && "offset" in object.range) {
+          const start = object.range.offset || 0;
+          const length = object.range.length ?? (object.size - start);
+          headers.set("Content-Range", `bytes ${start}-${start + length - 1}/${object.size}`);
+          headers.set("Content-Length", String(length));
+          return new Response(object.body, { status: 206, headers });
+        }
         return new Response(object.body, { headers });
       }
 

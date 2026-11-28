@@ -146,6 +146,26 @@ export function markdownToHtml(md) {
       continue;
     }
 
+    // Відео (29.11.2026): [video](url.mp4) — звичайний плеєр з кнопками, без автозапуску;
+    // [loop](url.mp4) — коротке беззвучне зациклене відео замість GIF (вмикається, коли на екрані).
+    // Рядок курсивом під ним — підпис (одразу або через порожній рядок).
+    const video = line.match(/^\[(video|loop)\]\(([^\s)]+)\)$/i);
+    if (video && isVideoUrl(video[2])) {
+      flushParagraph(); flushList();
+      let captionAt = i + 1;
+      if (!(lines[captionAt] || "").trim() && /^\*[^*].*[^*]\*$/.test((lines[captionAt + 1] || "").trim())) captionAt++;
+      const next = (lines[captionAt] || "").trim();
+      const caption = /^\*[^*].*[^*]\*$/.test(next) ? next.slice(1, -1) : "";
+      if (caption) i = captionAt;
+      const src = video[2];
+      const player = video[1].toLowerCase() === "loop"
+        ? '<span class="pm-video-frame">' + loopVideoTag({ src, className: "article-video-el", label: caption.replace(/[*_]/g, "") }) + "</span>"
+        : '<video class="article-video-el" controls preload="metadata" playsinline src="' + escapeHtml(src) + '"></video>';
+      htmlBlocks.push('<figure class="article-video">' + player +
+        (caption ? '<figcaption class="article-caption">' + inline(caption) + "</figcaption>" : "") + "</figure>");
+      continue;
+    }
+
     // Звукова доріжка: [audio](https://…/file.mp3) на окремому рядку; рядок курсивом під нею — підпис.
     const audio = line.match(/^\[audio\]\((https?:\/\/[^\s)]+\.(?:mp3|m4a|ogg|oga|wav|aac)(?:\?[^\s)]*)?)\)$/i);
     if (audio) {
@@ -250,3 +270,65 @@ export function markdownToPlainText(md, maxLength) {
   }
   return text;
 }
+
+// ---- Відео (29.11.2026): тут, а не в liveMedia.js, бо тести завантажують цей файл без імпортів. ----
+const VIDEO_URL = /^(?:\/img\/[a-z0-9/_-]+|\/img-storage\/[a-z0-9/_-]+|https:\/\/[^\s"'<>]+)\.(?:mp4|webm)(?:\?[^\s"'<>]*)?$/i;
+
+export function isVideoUrl(url) {
+  return VIDEO_URL.test(String(url || "").trim());
+}
+
+function escapeAttr(s) {
+  return String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+}
+
+const PAUSE_LABEL = { uk: "Пауза", en: "Pause", crh: "Toqtat", de: "Pause", pl: "Pauza" };
+
+// Беззвучне зациклене відео: без JS видно лише постер; promedia-live-media.js вмикає його,
+// коли воно на екрані, і не вмикає при «зменшити рух» чи економії трафіку.
+export function loopVideoTag({ src, poster = "", className = "", style = "", label = "", lang = "uk" }) {
+  return `<video class="${escapeAttr(className)}" src="${escapeAttr(src)}"${poster ? ` poster="${escapeAttr(poster)}"` : ""}${style} muted loop playsinline preload="none" data-pm-autoplay${label ? ` aria-label="${escapeAttr(label)}"` : ""}></video>` +
+    `<button type="button" class="pm-video-toggle" data-pm-video-toggle aria-label="${escapeAttr(PAUSE_LABEL[lang] || PAUSE_LABEL.en)}" hidden></button>`;
+}
+
+// ---- «Живі» обкладинки (29.11.2026) ----
+// Рух — лише поверх кадру: повільне наближення, відблиск, легке мерехтіння світла.
+// Сам знімок не змінюється (жодних «оживлених» облич, жестів, підморгувань): так вимагають
+// редакційні стандарти ProMedia (п. 1 — не подаємо згенероване як документальне).
+// Налаштування лежать у cover_crop_data (без нової міграції):
+//   motion: "zoom" | "glint" | "shimmer" або кілька через «+» ("zoom+glint")
+//   video:  "/img/news/файл.mp4" або "/img-storage/articles/….mp4" — коротке беззвучне
+//           зациклене відео замість фото; фото обкладинки стає постером (і лишається для соцмереж).
+
+export const COVER_MOTIONS = ["zoom", "glint", "shimmer"];
+
+// Нормалізований список ефектів у сталому порядку.
+export function coverMotions(meta) {
+  const raw = meta && meta.motion;
+  const list = Array.isArray(raw) ? raw : String(raw || "").split(/[+,\s]+/);
+  const wanted = new Set(list.map((m) => String(m).trim().toLowerCase()));
+  return COVER_MOTIONS.filter((m) => wanted.has(m));
+}
+
+export function coverVideoUrl(meta) {
+  const v = meta && typeof meta.video === "string" ? meta.video.trim() : "";
+  return isVideoUrl(v) ? v : "";
+}
+
+// Класи для контейнера, в якому лежить фото обкладинки.
+export function liveClasses(meta) {
+  const motions = coverMotions(meta);
+  return motions.length ? " pm-live" + motions.map((m) => " pm-live--" + m).join("") : "";
+}
+
+// Позначка поверх анімованого знімка (cover_crop_data.animated = true): читач має бачити,
+// що рух — справа редакції, а не документальне відео (правило Андрія Яніцького, 29.11.2026).
+const ANIMATED_LABEL = { uk: "Анімоване фото", en: "Animated photo", crh: "Animatsiyalı fotoresim", de: "Animiertes Foto", pl: "Animowane zdjęcie" };
+export function animatedBadge(meta, lang = "uk") {
+  return meta && meta.animated === true
+    ? `<span class="pm-animated-badge">${ANIMATED_LABEL[lang] || ANIMATED_LABEL.en}</span>` : "";
+}
+
+// render.js у тестах збирається без import-ів і отримує лише markdownToHtml та кілька інших функцій,
+// тому помічники для обкладинок доступні й як властивість markdownToHtml.live.
+markdownToHtml.live = { coverMotions, coverVideoUrl, liveClasses, loopVideoTag, animatedBadge };

@@ -58,6 +58,10 @@
     if (value && typeof value.alt === "string") result.alt = value.alt.slice(0, 500);
     if (value && value.fit === "contain") result.fit = "contain";
     if (value && value.hideMobile === true) result.hideMobile = true;
+    // «Живе» фото й відео-обкладинка (src/lib/liveMedia.js) переживають збереження з адмінки.
+    if (value && typeof value.motion === "string" && value.motion) result.motion = value.motion.slice(0, 40);
+    if (value && typeof value.video === "string" && value.video) result.video = value.video.slice(0, 500);
+    if (value && value.animated === true) result.animated = true;
     // Готова картинка для соцмереж (scripts/social-covers.mjs) переживає збереження з адмінки.
     if (value && value.og && typeof value.og === "object" && typeof value.og.signature === "string") result.og = value.og;
     return result;

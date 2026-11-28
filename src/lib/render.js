@@ -5,7 +5,7 @@ import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261126de";
+const ASSET_V = "20261129live";
 
 const LANGS = ["uk", "en", "crh", "de"];
 
@@ -836,6 +836,18 @@ function articleCoverMetadata(article, lang) {
   try { return (typeof data === "string" ? JSON.parse(data) : data) || {}; } catch (_) { return {}; }
 }
 
+// «Живі» обкладинки й відео-петлі (src/lib/markdown.js, кінець файлу).
+const liveClasses = (meta) => markdownToHtml.live.liveClasses(meta);
+const coverVideoUrl = (meta) => markdownToHtml.live.coverVideoUrl(meta);
+const loopVideoTag = (opts) => markdownToHtml.live.loopVideoTag(opts);
+const animatedBadge = (meta, lang) => markdownToHtml.live.animatedBadge(meta, lang);
+
+// Обгортка для «живого» фото: рух і відблиск — поверх кадру, сам знімок не змінюється.
+function liveFrame(meta, imgHtml, extraClass = "") {
+  const cls = liveClasses(meta);
+  return cls ? `<span class="pm-live-frame${extraClass}${cls}">${imgHtml}</span>` : imgHtml;
+}
+
 function articleCoverAlt(article, lang, fallback) {
   return articleCoverMetadata(article, lang).alt || fallback;
 }
@@ -1032,6 +1044,7 @@ ${footer(lang)}
 <script defer src="/js/promedia-memorial-popup.js"></script>
 <script defer src="/js/promedia-story-share.js?v=${ASSET_V}"></script>
 <script defer src="/js/promedia-gallery.js?v=${ASSET_V}"></script>
+<script defer src="/js/promedia-live-media.js?v=${ASSET_V}"></script>
 <script defer src="/js/promedia-global-shell.js"></script>
 </body>
 </html>`;
@@ -1170,7 +1183,7 @@ function articleCard(article, lang, baseUrl, variant, frontPage = true) {
   const articleHref = `${baseUrl}${langPrefix(lang)}/article/${escapeHtml(article.slug)}`;
   const cover = showCover
     ? `<a class="article-card-media${cardVariant === "text" ? " article-card-media--mobile-only" : ""}" href="${articleHref}">
-        <img class="article-card-img" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(articleCoverAlt(article, lang, title))}"${articleFocalStyle(article, lang, cardVariant === "hero" ? "desktop" : "feed")} loading="${cardVariant === "hero" ? "eager" : "lazy"}" />
+        ${liveFrame(articleCoverMetadata(article, lang), `<img class="article-card-img" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(articleCoverAlt(article, lang, title))}"${articleFocalStyle(article, lang, cardVariant === "hero" ? "desktop" : "feed")} loading="${cardVariant === "hero" ? "eager" : "lazy"}" />`)}
       </a>`
     : "";
   return `
@@ -1460,9 +1473,14 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
   const href = (a) => `${baseUrl}${langPrefix(lang)}/article/${escapeHtml(a.slug)}`;
   const title = articleTitle(hero, lang);
   const cover = articleCover(hero, lang);
-  const media = cover ? `<a class="feed-lead-media" href="${href(hero)}">
+  const heroMeta = articleCoverMetadata(hero, lang);
+  const heroVideo = coverVideoUrl(heroMeta);
+  const media = cover ? `<a class="feed-lead-media${liveClasses(heroMeta)}${heroVideo ? " pm-video-frame" : ""}" href="${href(hero)}">
       <img class="feed-lead-blur" src="${escapeHtml(cover)}" alt="" aria-hidden="true" />
-      <img class="feed-lead-photo" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />
+      ${heroVideo
+        ? loopVideoTag({ src: heroVideo, poster: cover, className: "feed-lead-photo", style: articleFocalStyle(hero, lang, "desktop"), label: articleCoverAlt(hero, lang, title), lang })
+        : `<img class="feed-lead-photo" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />`}
+      ${heroVideo ? animatedBadge(heroMeta, lang) : ""}
     </a>` : "";
   const excerpt = articleExcerpt(hero, lang);
   // Мобільний: новини, що вийшли після головної, стоять над нею (найсвіжіша зверху).
@@ -1638,8 +1656,12 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const topicTags = tags.filter(t => !rubricTags.includes(t));
   const coverUrl = articleCover(article, lang);
   const coverAlt = articleCoverAlt(article, lang, title);
+  const coverMeta = articleCoverMetadata(article, lang);
+  const coverVideo = coverVideoUrl(coverMeta);
   const coverImg = coverUrl
-    ? `<img class="article-cover" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`
+    ? (coverVideo
+      ? `<span class="pm-live-frame pm-live-frame--article pm-video-frame${liveClasses(coverMeta)}">${loopVideoTag({ src: coverVideo, poster: coverUrl, className: "article-cover", style: articleFocalStyle(article, lang, "desktop"), label: coverAlt, lang })}${animatedBadge(coverMeta, lang)}</span>`
+      : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
     : "";
   const cover = coverImg && coverCaptionText
     ? `<figure class="article-cover-figure">${coverImg}<figcaption class="article-caption">${inlineMarkdown(coverCaptionText)}</figcaption></figure>`
