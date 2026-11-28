@@ -1,7 +1,7 @@
 {
   "slug": "10-naikrashchykh-filmiv-pro-zhurnalistiv",
   "title": "10 найкращих фільмів про журналістів за версією ProMedia",
-  "titleEn": "ProMedia's 10 best films about journalists",
+  "titleEn": "The 10 best films about journalists, as chosen by ProMedia",
   "titleCrh": "ProMedia versiyasına köre jurnalistler aqqında eñ yahşı 10 film",
   "excerpt": "Від «Усієї президентської раті» до «20 днів у Маріуполі»: десять фільмів про журналістів зі США, Європи та України з трейлерами.",
   "excerptEn": "From All the President's Men to 20 Days in Mariupol: ten films about journalists from the US, Europe and Ukraine, chosen by the Ukrainian NGO ProMedia, with trailers.",
@@ -24,7 +24,6 @@
   ],
   "isImportant": false,
   "cardStyle": "hero",
-  "revision": "2026-11-28-hero-title-promedia",
-  "raiseToTop": "2026-11-28-hero-title-promedia",
+  "revision": "2026-11-28-title-en-chosen",
   "decision": "Andrii Ianitskyi"
 }
