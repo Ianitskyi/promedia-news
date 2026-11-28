@@ -252,6 +252,10 @@ for (const f of files) {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
   if (!a.slug || !a.title || !a.bodyMd) throw Error('Missing slug/title/bodyMd in ' + f);
   withPersonTags(a);
+  // Правило Андрія Яніцького (29.11.2026): статті (тег «Статті») виходять головною з великим фото,
+  // новини — звичайною карткою. Діє, коли в JSON немає "cardStyle"; щоб статтю не робити головною,
+  // явно вкажіть "cardStyle": "auto", а новину зробити головною — "cardStyle": "hero".
+  if (!a.cardStyle) a.cardStyle = (a.tags || []).includes('Статті') ? 'hero' : 'auto';
   // Scheduled publication: "publishAt" (ISO 8601 with a time zone offset, e.g. 2026-11-18T03:00:00+02:00).
   // A future article goes into D1 right away as a hidden draft and into scheduled_publications;
   // the site's own Cloudflare cron (every 5 minutes, src/lib/scheduler.js) makes it public on time.
