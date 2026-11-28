@@ -1,0 +1,57 @@
+{
+ "slug": "mark-horvit",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Марк Горвіт",
+  "en": "Mark Horvit"
+ },
+ "sort": {
+  "uk": "Горвіт Марк",
+  "en": "Horvit Mark"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський журналіст-розслідувач, професор Школи журналістики Університету Міссурі",
+  "en": "American investigative journalist, professor at the Missouri School of Journalism",
+  "de": "US-amerikanischer Investigativjournalist, Professor an der Missouri School of Journalism"
+ },
+ "summary": {
+  "uk": "Вісім років очолював асоціацію Investigative Reporters and Editors, співавтор «Посібника з журналістських розслідувань».",
+  "en": "Led Investigative Reporters and Editors for eight years; co-author of The Investigative Reporter's Handbook."
+ },
+ "bio": {
+  "uk": "Марк Горвіт 20 років працював репортером і редактором, зокрема редактором проєктів у газеті Fort Worth Star-Telegram.\n\nУ 2008–2016 роках він був виконавчим директором асоціації Investigative Reporters and Editors (IRE). Тепер професор Школи журналістики Університету Міссурі: викладає розслідувальну журналістику й керує програмою висвітлення роботи уряду штату. 2025 року отримав нагороду Scripps Howard як викладач року.\n\nВін співавтор «Посібника з журналістських розслідувань», який українською видала Академія української преси. У листопаді 2026 року ProMedia внесло цей посібник до добірки найкращих книжок про журналістику.",
+  "en": "Mark Horvit spent 20 years as a reporter and editor, including as projects editor at the Fort Worth Star-Telegram.\n\nFrom 2008 to 2016 he was executive director of Investigative Reporters and Editors (IRE). He is now a professor at the Missouri School of Journalism, where he teaches investigative reporting and directs the State Government Reporting Program. In 2025 he was named Teacher of the Year in the Scripps Howard Awards.\n\nHe co-wrote The Investigative Reporter's Handbook, published in Ukrainian by the Academy of Ukrainian Press. In November 2026 ProMedia put it on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Університет",
+   "Університет Міссурі"
+  ],
+  [
+   "Організація",
+   "IRE"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Missouri School of Journalism: Mark Horvit",
+   "url": "https://journalism.missouri.edu/people/mark-horvit"
+  },
+  {
+   "title": "Poynter: Mark Horvit leaving IRE",
+   "url": "https://poynter.org/?p=403313"
+  },
+  {
+   "title": "Missouri School of Journalism: Scripps Howard Teacher of the Year",
+   "url": "https://journalism.missouri.edu/2025/06/mark-horvit-earns-scripps-howard-teacher-of-the-year-award-the-latest-recognition-for-a-determined-difference-maker"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "nick-davies",
+ "group": "intl",
+ "country": "Велика Британія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Нік Девіс",
+  "en": "Nick Davies"
+ },
+ "sort": {
+  "uk": "Девіс Нік",
+  "en": "Davies Nick"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "британський журналіст-розслідувач, автор книжки «Новини пласкої Землі»",
+  "en": "British investigative journalist, author of Flat Earth News",
+  "de": "britischer Investigativjournalist, Autor von „Flat Earth News“"
+ },
+ "summary": {
+  "uk": "Розслідувач The Guardian, автор книжок «Новини пласкої Землі» та Hack Attack про скандал із прослуховуванням.",
+  "en": "Guardian investigative reporter, author of Flat Earth News and Hack Attack on the phone-hacking scandal."
+ },
+ "bio": {
+  "uk": "Нік Девіс — британський журналіст-розслідувач, писав для The Guardian. Його неодноразово визнавали журналістом, репортером і автором нарисів року на британських преміях у пресі.\n\nУ книжці «Новини пласкої Землі» (2008) він показав, як брак часу й залежність від піару та інформаційних агентств руйнують якість новин. Книжка Hack Attack (2014) розповідає про розслідування скандалу з прослуховуванням телефонів у медіа Руперта Мердока. Українською «Новини пласкої Землі» видала «Темпора».\n\nУ листопаді 2026 року ProMedia згадало цю книжку серед тих, які радять журналістам, але яких уже немає в продажу.",
+  "en": "Nick Davies is a British investigative journalist who wrote for The Guardian and has been named Journalist, Reporter and Feature Writer of the Year at British press awards.\n\nIn Flat Earth News (2008) he showed how time pressure and dependence on PR and news agencies degrade the news. Hack Attack (2014) tells how the phone-hacking scandal at Rupert Murdoch's papers was uncovered. Tempora published Flat Earth News in Ukrainian.\n\nIn November 2026 ProMedia mentioned it among books recommended to journalists that are no longer in print."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Велика Британія"
+  ],
+  [
+   "Видання",
+   "The Guardian"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Nick Davies"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Penguin: Flat Earth News",
+   "url": "https://www.penguin.com.au/books/flat-earth-news-9781407018959"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

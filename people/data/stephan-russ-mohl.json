@@ -1,0 +1,69 @@
+{
+ "slug": "stephan-russ-mohl",
+ "group": "intl",
+ "country": "Німеччина",
+ "kind": "other",
+ "name": {
+  "uk": "Штефан Рус-Моль",
+  "en": "Stephan Russ-Mohl"
+ },
+ "sort": {
+  "uk": "Рус-Моль Штефан",
+  "en": "Russ-Mohl Stephan"
+ },
+ "aliases": [
+  "Штефан Русс-Моль",
+  "Stephan Ruß-Mohl"
+ ],
+ "role": {
+  "uk": "німецький дослідник журналістики, засновник Європейської журналістської обсерваторії",
+  "en": "German journalism scholar, founder of the European Journalism Observatory",
+  "de": "deutscher Journalismusforscher, Gründer des European Journalism Observatory"
+ },
+ "summary": {
+  "uk": "Професор журналістики й медіаменеджменту в Лугано (Швейцарія), 2004 року заснував Європейську журналістську обсерваторію.",
+  "en": "Professor of journalism and media management in Lugano, Switzerland; founded the European Journalism Observatory in 2004."
+ },
+ "bio": {
+  "uk": "Штефан Рус-Моль народився 1950 року у Франкфурті-на-Майні (Німеччина).\n\nДо 2018 року він був професором журналістики й медіаменеджменту в Університеті Італійської Швейцарії в Лугано. 2004 року разом із колегами заснував Європейську журналістську обсерваторію (EJO) — мережу сайтів, які розповідають журналістам про результати медійних досліджень; є і українська версія. Писав для Neue Zürcher Zeitung і Tagesspiegel.\n\nРазом із Танєвом Шульцом написав підручник «Журналістика», четверте видання якого 2025 року переклала українською Академія української преси. У листопаді 2026 року ProMedia внесло цей підручник до добірки найкращих книжок про журналістику.",
+  "en": "Stephan Russ-Mohl was born in 1950 in Frankfurt am Main, Germany.\n\nUntil 2018 he was professor of journalism and media management at the Università della Svizzera italiana in Lugano. In 2004 he and colleagues founded the European Journalism Observatory (EJO), a network of sites that bring media research to journalists, including a Ukrainian edition. He wrote for the Neue Zürcher Zeitung and Tagesspiegel.\n\nWith Tanjev Schultz he wrote the textbook Journalismus, whose fourth edition the Academy of Ukrainian Press published in Ukrainian in 2025. In November 2026 ProMedia put it on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Народився",
+   "1950"
+  ],
+  [
+   "Університет",
+   "Університет Італійської Швейцарії"
+  ],
+  [
+   "Заснував",
+   "Європейську журналістську обсерваторію"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "de:Stephan Ruß-Mohl"
+  ]
+ },
+ "sources": [
+  {
+   "title": "EJO: Prof. Dr. Stephan Russ-Mohl",
+   "url": "https://en.ejo.ch/?p=622"
+  },
+  {
+   "title": "EJO: 20 years of the European Journalism Observatory",
+   "url": "https://en.ejo.ch/?p=28432"
+  },
+  {
+   "title": "Академія української преси: Журналістика",
+   "url": "https://www.aup.com.ua/book-review/zhurnalistika-posibnik-shtefan-rus-mol/"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

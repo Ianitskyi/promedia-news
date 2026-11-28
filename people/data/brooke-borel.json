@@ -1,0 +1,57 @@
+{
+ "slug": "brooke-borel",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Брук Борел",
+  "en": "Brooke Borel"
+ },
+ "sort": {
+  "uk": "Борел Брук",
+  "en": "Borel Brooke"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американська наукова журналістка й редакторка Undark, авторка «Чиказького посібника з фактчекінгу»",
+  "en": "American science journalist and Undark articles editor, author of The Chicago Guide to Fact-Checking",
+  "de": "US-amerikanische Wissenschaftsjournalistin und Redakteurin bei Undark, Autorin von „The Chicago Guide to Fact-Checking“"
+ },
+ "summary": {
+  "uk": "Редакторка журналу Undark, викладачка Нью-Йоркського університету, авторка посібника з фактчекінгу.",
+  "en": "Articles editor at Undark magazine, NYU instructor and author of a fact-checking guide."
+ },
+ "bio": {
+  "uk": "Брук Борел — американська наукова журналістка. Писала для Popular Science, Scientific American, Nature, The Guardian та інших видань.\n\nВона редакторка статей у науковому журналі Undark і викладає наукову журналістику в Нью-Йоркському університеті. Авторка книжок Infested — про постільних клопів — і The Chicago Guide to Fact-Checking (2016, друге видання 2023).\n\nУ листопаді 2026 року ProMedia внесло її посібник з фактчекінгу до добірки найкращих книжок про журналістику.",
+  "en": "Brooke Borel is an American science journalist whose work has appeared in Popular Science, Scientific American, Nature, The Guardian and elsewhere.\n\nShe is articles editor at Undark magazine and teaches at New York University. She wrote Infested, about bed bugs, and The Chicago Guide to Fact-Checking (2016, second edition 2023).\n\nIn November 2026 ProMedia put her fact-checking guide on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Видання",
+   "Undark"
+  ],
+  [
+   "Книжка",
+   "The Chicago Guide to Fact-Checking"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Undark: Meet our team",
+   "url": "https://undark.org/meet-our-team/"
+  },
+  {
+   "title": "Slate: Brooke Borel",
+   "url": "https://www.slate.com/author/brooke-borel"
+  },
+  {
+   "title": "University of Chicago Press: The Chicago Guide to Fact-Checking",
+   "url": "https://press.uchicago.edu/ucp/books/book/chicago/C/bo194938501.html"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

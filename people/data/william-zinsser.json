@@ -1,0 +1,58 @@
+{
+ "slug": "william-zinsser",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Вільям Зінссер",
+  "en": "William Zinsser"
+ },
+ "sort": {
+  "uk": "Зінссер Вільям",
+  "en": "Zinsser William"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський журналіст, редактор і викладач письма, автор книжки «Як писати добре»",
+  "en": "American journalist, editor and writing teacher, author of On Writing Well",
+  "de": "US-amerikanischer Journalist, Redakteur und Schreiblehrer, Autor von „On Writing Well“"
+ },
+ "summary": {
+  "uk": "Автор класичного посібника з нехудожнього письма «Як писати добре», який продали тиражем понад мільйон примірників.",
+  "en": "Author of On Writing Well, the classic guide to nonfiction writing that has sold more than a million copies."
+ },
+ "bio": {
+  "uk": "Вільям Зінссер (1922–2015) — американський журналіст, редактор і викладач. Почав кар'єру в газеті New York Herald Tribune, згодом писав для журналу Life.\n\nУ 1970-х роках він викладав нехудожнє письмо в Єльському університеті. Зі свого семінару 1976 року виросла книжка «Як писати добре» (On Writing Well), якої продали понад мільйон примірників. Помер у Нью-Йорку у травні 2015 року.\n\nУ листопаді 2026 року ProMedia внесло «Як писати добре» до добірки найкращих книжок про журналістику; українською її видає «Наш Формат».",
+  "en": "William Zinsser (1922–2015) was an American journalist, editor and teacher. He began at the New York Herald Tribune and later wrote for Life magazine.\n\nIn the 1970s he taught nonfiction writing at Yale University. His seminar grew into On Writing Well (1976), which sold more than a million copies. He died in New York in May 2015.\n\nIn November 2026 ProMedia put On Writing Well on its list of the best books on journalism; the Ukrainian edition is published by Nash Format."
+ },
+ "facts": [
+  [
+   "Роки життя",
+   "1922–2015"
+  ],
+  [
+   "Книжка",
+   "«Як писати добре»"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:William Zinsser"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Yale English: Remembering William Zinsser",
+   "url": "https://english.yale.edu/node/1704"
+  },
+  {
+   "title": "NPR: William Zinsser, Author Of 'On Writing Well,' Dies",
+   "url": "https://www.npr.org/2015/05/13/406505154/william-zinsser-author-of-on-writing-well-dies"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

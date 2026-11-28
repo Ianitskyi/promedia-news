@@ -1,0 +1,62 @@
+{
+ "slug": "tom-rosenstiel",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Том Розенстіл",
+  "en": "Tom Rosenstiel"
+ },
+ "sort": {
+  "uk": "Розенстіл Том",
+  "en": "Rosenstiel Tom"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський журналіст, медіакритик і дослідник, професор Мерілендського університету",
+  "en": "American journalist, media critic and researcher, professor at the University of Maryland",
+  "de": "US-amerikanischer Journalist, Medienkritiker und Forscher, Professor an der University of Maryland"
+ },
+ "summary": {
+  "uk": "Співавтор «Елементів журналістики», дев'ять років очолював Американський інститут преси, нині викладає в Мерілендському університеті.",
+  "en": "Co-author of The Elements of Journalism; led the American Press Institute for nine years and now teaches at the University of Maryland."
+ },
+ "bio": {
+  "uk": "Том Розенстіл десять років писав про медіа для Los Angeles Times, був головним кореспондентом Newsweek у Конгресі США.\n\n16 років він керував Project for Excellence in Journalism — дослідницьким проєктом Pew Research Center, який вивчав якість американської преси. Згодом дев'ять років був виконавчим директором Американського інституту преси (American Press Institute).\n\nЗ 2021 року викладає в Коледжі журналістики імені Філіпа Меррілла Мерілендського університету. Разом із Біллом Ковачем написав «Елементи журналістики».\n\nУ листопаді 2026 року ProMedia внесло цю книжку до добірки найкращих книжок про журналістику.",
+  "en": "Tom Rosenstiel spent a decade as media writer for the Los Angeles Times and was Newsweek's chief congressional correspondent.\n\nFor 16 years he directed the Project for Excellence in Journalism at the Pew Research Center, then spent nine years as executive director of the American Press Institute.\n\nSince 2021 he has taught at the University of Maryland's Philip Merrill College of Journalism. With Bill Kovach he wrote The Elements of Journalism.\n\nIn November 2026 ProMedia put the book on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Університет",
+   "Мерілендський університет"
+  ],
+  [
+   "Книжка",
+   "«Елементи журналістики»"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Tom Rosenstiel"
+  ]
+ },
+ "sources": [
+  {
+   "title": "AP-NORC: Tom Rosenstiel",
+   "url": "https://apnorc.org/?p=4409"
+  },
+  {
+   "title": "Poynter: Tom Rosenstiel",
+   "url": "https://poynter.org/author/trosenstiel"
+  },
+  {
+   "title": "University of Maryland: Tom Rosenstiel",
+   "url": "https://merrill.umd.edu/directory/tom-rosenstiel"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

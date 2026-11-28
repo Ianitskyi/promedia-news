@@ -1,0 +1,60 @@
+{
+ "slug": "ryszard-kapuscinski",
+ "group": "intl",
+ "country": "Польща",
+ "kind": "journalist",
+ "name": {
+  "uk": "Ришард Капусцінський",
+  "en": "Ryszard Kapuściński"
+ },
+ "sort": {
+  "uk": "Капусцінський Ришард",
+  "en": "Kapuściński Ryszard"
+ },
+ "aliases": [
+  "Ришард Капущинський"
+ ],
+ "role": {
+  "uk": "польський репортер і письменник",
+  "en": "Polish reporter and writer",
+  "de": "polnischer Reporter und Schriftsteller"
+ },
+ "summary": {
+  "uk": "Один із найвідоміших репортерів XX століття, автор книжок «Імперія», «Імператор» і «Автопортрет репортера».",
+  "en": "One of the best-known reporters of the 20th century, author of Imperium, The Emperor and A Reporter's Self-Portrait."
+ },
+ "bio": {
+  "uk": "Ришард Капусцінський (1932–2007) народився в Пінську і став одним із провідних представників польської школи репортажу.\n\nЯк кореспондент Польського агентства преси він працював в Африці, Латинській Америці та Азії й був свідком двадцяти семи революцій і переворотів. Автор книжок «Імператор», «Шахиншах», «Імперія» та «Автопортрет репортера» — збірки його висловлювань про професію. Українською його книжки видавала «Темпора».\n\nУ листопаді 2026 року ProMedia згадало «Автопортрет репортера» серед книжок, які радять журналістам, але яких уже немає в продажу.",
+  "en": "Ryszard Kapuściński (1932–2007) was born in Pinsk and became a leading figure of the Polish school of reportage.\n\nAs a correspondent for the Polish Press Agency he worked in Africa, Latin America and Asia and witnessed 27 revolutions and coups. His books include The Emperor, Shah of Shahs, Imperium and A Reporter's Self-Portrait, a collection of his remarks on the profession. Tempora published his books in Ukrainian.\n\nIn November 2026 ProMedia mentioned A Reporter's Self-Portrait among books recommended to journalists that are no longer in print."
+ },
+ "facts": [
+  [
+   "Роки життя",
+   "1932–2007"
+  ],
+  [
+   "Країна",
+   "Польща"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Ryszard Kapuściński"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Culture.pl: Ryszard Kapuściński",
+   "url": "https://culture.pl/ua/artist/ryszard-kapuscinski"
+  },
+  {
+   "title": "Zaxid.net: Балачки з Капусцінським",
+   "url": "https://zaxid.net/balachki_z_kapustsinskim_n1256699"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

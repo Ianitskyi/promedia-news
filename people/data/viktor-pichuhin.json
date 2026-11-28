@@ -1,0 +1,48 @@
+{
+ "slug": "viktor-pichuhin",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Віктор Пічугін",
+  "en": "Viktor Pichuhin"
+ },
+ "sort": {
+  "uk": "Пічугін Віктор",
+  "en": "Pichuhin Viktor"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "харківський журналіст, голова «Громадського ТБ Харків»",
+  "en": "Kharkiv journalist, head of Hromadske TV Kharkiv"
+ },
+ "summary": {
+  "uk": "Журналіст медіагрупи «Накипіло», тренер Академії Deutsche Welle, співавтор «Антипосібника для журналістів» ОБСЄ.",
+  "en": "Journalist at the Nakipelo media group, DW Akademie trainer; co-author of the OSCE Anti-Handbook for Journalists."
+ },
+ "bio": {
+  "uk": "Віктор Пічугін — харківський журналіст. Станом на 2018 рік очолював «Громадське ТБ Харків», працював у медіагрупі «Накипіло» і був тренером Академії Deutsche Welle.\n\nВін пише тексти, створює інфографіку, програмує; спеціалізується на нових форматах контенту для соцмереж і ботах для месенджерів.\n\nПічугін — один з авторів «Антипосібника для журналістів» ОБСЄ. У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
+  "en": "Viktor Pichuhin is a journalist from Kharkiv. As of 2018 he headed Hromadske TV Kharkiv, worked at the Nakipelo media group and was a DW Akademie trainer.\n\nHe writes, makes infographics and codes, specialising in new social media formats and messenger bots.\n\nHe co-wrote the OSCE Anti-Handbook for Journalists. In November 2026 ProMedia put the Anti-Handbook on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Місто",
+   "Харків"
+  ],
+  [
+   "Медіа",
+   "«Громадське ТБ Харків», «Накипіло»"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "ОБСЄ: Теми. Люди. Історії. Антипосібник для журналістів (2018)",
+   "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

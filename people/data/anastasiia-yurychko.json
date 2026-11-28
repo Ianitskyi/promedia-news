@@ -1,0 +1,38 @@
+{
+ "slug": "anastasiia-yurychko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Анастасія Юричко",
+  "en": "Anastasiia Yurychko"
+ },
+ "sort": {
+  "uk": "Юричко Анастасія",
+  "en": "Yurychko Anastasiia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "співавторка посібника «Журналістика під обстрілами: уроки з України»",
+  "en": "co-author of the handbook Journalism Under Fire: Lessons from Ukraine"
+ },
+ "summary": {
+  "uk": "Одна з авторок посібника для журналістів прифронтових і деокупованих громад (НСЖУ, Академія української преси, 2025).",
+  "en": "Co-author of a handbook for journalists in frontline and de-occupied communities (NUJU, Academy of Ukrainian Press, 2025)."
+ },
+ "bio": {
+  "uk": "Анастасія Юричко — одна з авторок посібника «Журналістика під обстрілами: уроки з України» (2025). Посібник підготували Національна спілка журналістів України та Академія української преси на основі менторських консультацій для 20 редакцій із прифронтових регіонів. У листопаді 2026 року ProMedia внесло цей посібник до добірки найкращих книжок про журналістику.",
+  "en": "Anastasiia Yurychko co-wrote Journalism Under Fire: Lessons from Ukraine (2025), a handbook prepared by the National Union of Journalists of Ukraine and the Academy of Ukrainian Press from mentoring sessions with 20 newsrooms in frontline regions. In November 2026 ProMedia put the handbook on its list of the best books on journalism."
+ },
+ "sources": [
+  {
+   "title": "Академія української преси: Журналістика під обстрілами: уроки з України (2025)",
+   "url": "https://www.aup.com.ua/book-review/zhurnalistika-pid-obstrilami-uroki-z-u/"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

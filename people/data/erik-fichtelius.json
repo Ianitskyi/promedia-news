@@ -1,0 +1,58 @@
+{
+ "slug": "erik-fichtelius",
+ "group": "intl",
+ "country": "Швеція",
+ "kind": "journalist",
+ "name": {
+  "uk": "Ерік Фіхтеліус",
+  "en": "Erik Fichtelius"
+ },
+ "sort": {
+  "uk": "Фіхтеліус Ерік",
+  "en": "Fichtelius Erik"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "шведський журналіст і викладач журналістики",
+  "en": "Swedish journalist and journalism teacher",
+  "de": "schwedischer Journalist und Journalismusdozent"
+ },
+ "summary": {
+  "uk": "Понад 40 років працював на Шведському радіо й телебаченні, автор підручників «Новини» і «Десять заповідей журналістики».",
+  "en": "Worked for more than 40 years at Swedish Radio and Swedish Television; author of journalism textbooks."
+ },
+ "bio": {
+  "uk": "Ерік Фіхтеліус — шведський журналіст. Понад 40 років працював репортером, політичним оглядачем і редактором на Шведському радіо (SR) і Шведському телебаченні (SVT), керував редакціями новин.\n\nБлизько 30 років він викладає журналістику у Швеції та інших країнах, зокрема на семінарах шведського інституту Fojo для журналістів з України. Автор підручника «Новини. Складне мистецтво роботи з інформацією» та книжки «Десять заповідей журналістики». 2024 року вийшла його книжка «Чому журналістика» (Why Journalism).\n\nУкраїнський переклад «Новин» 2025 року видав факультет журналістики Львівського університету. У листопаді 2026 року ProMedia внесло цю книжку до добірки найкращих книжок про журналістику.",
+  "en": "Erik Fichtelius is a Swedish journalist who spent more than 40 years as a reporter, political commentator and editor at Swedish Radio (SR) and Swedish Television (SVT), running newsrooms.\n\nFor about 30 years he has taught journalism in Sweden and abroad, including Fojo Institute seminars for Ukrainian journalists. He wrote the textbook News: The Difficult Art of Working with Information and The Ten Commandments of Journalism; in 2024 he published Why Journalism.\n\nThe Faculty of Journalism of Lviv University published News in Ukrainian in 2025. In November 2026 ProMedia put it on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Швеція"
+  ],
+  [
+   "Медіа",
+   "Шведське радіо, Шведське телебачення"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "sv:Erik Fichtelius"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Львівський університет: Е. Фіхтеліус, «Новини» (2025)",
+   "url": "https://journ.lnu.edu.ua/wp-content/uploads/2014/11/Fikhtelius-Novyny-2008-pereklad_ZHytariuk.pdf"
+  },
+  {
+   "title": "Nextory: Why Journalism",
+   "url": "https://nextory.com/fi/book/why-journalism-real-news-in-the-age-of-lies-4366968"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

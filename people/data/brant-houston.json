@@ -1,0 +1,57 @@
+{
+ "slug": "brant-houston",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Брант Г'юстон",
+  "en": "Brant Houston"
+ },
+ "sort": {
+  "uk": "Г'юстон Брант",
+  "en": "Houston Brant"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський журналіст-розслідувач, професор Іллінойського університету, співзасновник GIJN",
+  "en": "American investigative journalist, University of Illinois professor, co-founder of GIJN",
+  "de": "US-amerikanischer Investigativjournalist, Professor an der University of Illinois, Mitgründer des GIJN"
+ },
+ "summary": {
+  "uk": "Понад десять років очолював асоціацію Investigative Reporters and Editors, співавтор «Посібника з журналістських розслідувань».",
+  "en": "Led Investigative Reporters and Editors for more than a decade; co-author of The Investigative Reporter's Handbook."
+ },
+ "bio": {
+  "uk": "Брант Г'юстон 17 років працював журналістом-розслідувачем в американських щоденних газетах, зокрема в The Hartford Courant і The Kansas City Star.\n\nПонад десять років він був виконавчим директором асоціації Investigative Reporters and Editors (IRE) і викладав в Університеті Міссурі. З 2007 року обіймає посаду професора Knight Chair з розслідувальної журналістики в Іллінойському університеті. Співзасновник Глобальної мережі журналістів-розслідувачів (GIJN) і голова її правління.\n\nВін автор посібника з комп'ютерної журналістики даних і співавтор «Посібника з журналістських розслідувань» (The Investigative Reporter's Handbook), українське видання якого вийшло 2025 року. У листопаді 2026 року ProMedia внесло цей посібник до добірки найкращих книжок про журналістику.",
+  "en": "Brant Houston spent 17 years as an investigative reporter at US daily newspapers, including The Hartford Courant and The Kansas City Star.\n\nFor more than a decade he was executive director of Investigative Reporters and Editors (IRE) and taught at the University of Missouri. Since 2007 he has held the Knight Chair in Investigative Reporting at the University of Illinois. He co-founded the Global Investigative Journalism Network (GIJN) and chairs its board.\n\nHe wrote a guide to computer-assisted reporting and co-wrote The Investigative Reporter's Handbook, published in Ukrainian in 2025. In November 2026 ProMedia put the handbook on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Університет",
+   "Іллінойський університет"
+  ],
+  [
+   "Організації",
+   "IRE, GIJN"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "University of Illinois: Brant Houston",
+   "url": "https://media.illinois.edu/houston-brant/"
+  },
+  {
+   "title": "Illinois News Bureau: Brant Houston named Knight Chair",
+   "url": "https://news.illinois.edu/u-of-i-names-prominent-journalist-to-fill-chair-in-investigative-reporting/"
+  },
+  {
+   "title": "Академія української преси: Посібник з журналістських розслідувань",
+   "url": "https://www.aup.com.ua/book-review/48760/"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

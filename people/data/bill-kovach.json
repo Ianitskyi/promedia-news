@@ -1,0 +1,66 @@
+{
+ "slug": "bill-kovach",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Білл Ковач",
+  "en": "Bill Kovach"
+ },
+ "sort": {
+  "uk": "Ковач Білл",
+  "en": "Kovach Bill"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський журналіст і редактор, співавтор книжки «Елементи журналістики»",
+  "en": "American journalist and editor, co-author of The Elements of Journalism",
+  "de": "US-amerikanischer Journalist und Redakteur, Mitautor von „The Elements of Journalism“"
+ },
+ "summary": {
+  "uk": "Керував вашингтонським бюро The New York Times і редакцією The Atlanta Journal-Constitution, понад десять років очолював Фонд Німана в Гарварді.",
+  "en": "Former Washington bureau chief of The New York Times and editor of The Atlanta Journal-Constitution; led Harvard's Nieman Foundation for more than a decade."
+ },
+ "bio": {
+  "uk": "Білл Ковач народився 1932 року в штаті Теннессі (США) в родині вихідців з Албанії.\n\n18 років він пропрацював репортером і редактором The New York Times, зокрема очолював її вашингтонське бюро. Потім два роки був редактором The Atlanta Journal-Constitution: за цей час її журналісти отримали дві Пулітцерівські премії.\n\nЗ 1989 до 2000 року Ковач був куратором Фонду Німана при Гарвардському університеті, який навчає журналістів-стипендіатів. Він заснував і очолив Комітет стурбованих журналістів (Committee of Concerned Journalists). Разом із Томом Розенстілом написав книжку «Елементи журналістики» — одну з найвідоміших про принципи професії.\n\nУ листопаді 2026 року ProMedia внесло «Елементи журналістики» до добірки найкращих книжок про журналістику.",
+  "en": "Bill Kovach was born in 1932 in Tennessee, USA, to Albanian parents.\n\nHe spent 18 years as a reporter and editor at The New York Times, including as chief of its Washington bureau. He then edited The Atlanta Journal-Constitution for two years, during which its staff won two Pulitzer Prizes.\n\nFrom 1989 to 2000 he was curator of Harvard University's Nieman Foundation. He founded and chaired the Committee of Concerned Journalists and co-wrote The Elements of Journalism with Tom Rosenstiel.\n\nIn November 2026 ProMedia put The Elements of Journalism on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Народився",
+   "1932"
+  ],
+  [
+   "Видання",
+   "The New York Times, The Atlanta Journal-Constitution"
+  ],
+  [
+   "Книжка",
+   "«Елементи журналістики»"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Bill Kovach"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Penguin Random House: Bill Kovach",
+   "url": "https://www.penguinrandomhouse.com/authors/16192/bill-kovach/"
+  },
+  {
+   "title": "American Academy of Arts and Sciences: Bill Kovach",
+   "url": "https://amacad.org/person/bill-kovach"
+  },
+  {
+   "title": "Missouri School of Journalism: Bill Kovach",
+   "url": "https://journalism.missouri.edu/people/bill-kovach"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

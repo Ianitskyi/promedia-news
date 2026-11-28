@@ -1,0 +1,46 @@
+{
+ "slug": "tetiana-ivanova",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Тетяна Іванова",
+  "en": "Tetiana Ivanova"
+ },
+ "sort": {
+  "uk": "Іванова Тетяна",
+  "en": "Ivanova Tetiana"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "українська фахівчиня з медіаосвіти та медіаграмотності, експертка Академії української преси",
+  "en": "Ukrainian media education and media literacy expert at the Academy of Ukrainian Press"
+ },
+ "summary": {
+  "uk": "Експертка Академії української преси з медіаосвіти, авторка й редакторка посібників для журналістів і викладачів.",
+  "en": "Media education expert at the Academy of Ukrainian Press; author and editor of handbooks for journalists and teachers."
+ },
+ "bio": {
+  "uk": "Тетяна Іванова — українська експертка з медіаосвіти та медіаграмотності, співпрацює з Академією української преси (АУП). Вона авторка «Практичного посібника з медіаграмотності для мультиплікаторів» (2019) і співавторка посібника «EDU-AI: методика використання ШІ для викладачів комунікативного циклу» (2025).\n\nРазом із Сергієм Томіленком вона редагувала посібник «Журналістика під обстрілами: уроки з України» (2025) для журналістів прифронтових і деокупованих громад, який підготували Національна спілка журналістів України та АУП, і стала однією з його авторок. У листопаді 2026 року ProMedia внесло цей посібник до добірки найкращих книжок про журналістику.",
+  "en": "Tetiana Ivanova is a Ukrainian media education and media literacy expert who works with the Academy of Ukrainian Press (AUP). She wrote a practical media literacy handbook for trainers (2019) and co-wrote EDU-AI, a guide to AI for communications lecturers (2025).\n\nWith Serhii Tomilenko she edited, and co-wrote, Journalism Under Fire: Lessons from Ukraine (2025), a handbook for journalists in frontline and de-occupied communities prepared by the National Union of Journalists of Ukraine and AUP. In November 2026 ProMedia put the handbook on its list of the best books on journalism."
+ },
+ "sources": [
+  {
+   "title": "Академія української преси: Журналістика під обстрілами: уроки з України (2025)",
+   "url": "https://www.aup.com.ua/book-review/zhurnalistika-pid-obstrilami-uroki-z-u/"
+  },
+  {
+   "title": "Академія української преси: Практичний посібник з медіаграмотності для мультиплікаторів (2019)",
+   "url": "https://dystosvita.org.ua/mod/resource/view.php?id=939"
+  },
+  {
+   "title": "Академія української преси: EDU-AI",
+   "url": "https://www.aup.com.ua/book-review/edu-ai-metodika-vikoristannya-shi-dlya-viklad/"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "roman-kulchynskyi",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Роман Кульчинський",
+  "en": "Roman Kulchynskyi"
+ },
+ "sort": {
+  "uk": "Кульчинський Роман",
+  "en": "Kulchynskyi Roman"
+ },
+ "aliases": [
+  "Roman Kulchynsky",
+  "Roman Kulchynskyy"
+ ],
+ "role": {
+  "uk": "співзасновник і головний редактор Texty.org.ua",
+  "en": "co-founder and editor-in-chief of Texty.org.ua"
+ },
+ "summary": {
+  "uk": "2010 року разом з Анатолієм Бондаренком заснував Texty.org.ua — видання, що спеціалізується на журналістиці даних.",
+  "en": "In 2010 co-founded Texty.org.ua, a Ukrainian outlet specialising in data journalism, with Anatolii Bondarenko."
+ },
+ "bio": {
+  "uk": "Роман Кульчинський — український журналіст, головний редактор Texty.org.ua. 2010 року він разом з Анатолієм Бондаренком заснував це незалежне видання, яке спеціалізується на журналістиці даних, дослідженні російської пропаганди й маніпуляцій.\n\nTexty.org.ua входить до Глобальної мережі журналістів-розслідувачів (GIJN) і Європейської мережі журналістики даних. Кульчинський виступає на міжнародних медійних конференціях, зокрема WAN-IFRA, і читає лекції про те, як писати.\n\nУ листопаді 2026 року ProMedia згадало, що він назвав книжку Роя Пітера Кларка про прийоми письма найкращим посібником для тих, хто вчиться писати.",
+  "en": "Roman Kulchynskyi is a Ukrainian journalist and editor-in-chief of Texty.org.ua, the independent outlet he co-founded with Anatolii Bondarenko in 2010. It specialises in data journalism and in studying Russian propaganda and manipulation.\n\nTexty.org.ua is a member of the Global Investigative Journalism Network and the European Data Journalism Network. Kulchynskyi speaks at international media conferences such as WAN-IFRA's and lectures on writing.\n\nIn November 2026 ProMedia noted that he called Roy Peter Clark's book of writing techniques the best handbook for learning to write."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Texty.org.ua"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Texty.org.ua: Про нас",
+   "url": "https://texty.org.ua/p/about/"
+  },
+  {
+   "title": "WAN-IFRA: Roman Kulchynsky",
+   "url": "https://wan-ifra.org/event_speakers/roman-kulchynsky/"
+  },
+  {
+   "title": "MediaLab: Що читати, щоб краще писати",
+   "url": "https://medialab.online/news/chytaty-shhob-pysaty/"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

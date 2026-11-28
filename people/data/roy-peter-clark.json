@@ -1,0 +1,62 @@
+{
+ "slug": "roy-peter-clark",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Рой Пітер Кларк",
+  "en": "Roy Peter Clark"
+ },
+ "sort": {
+  "uk": "Кларк Рой Пітер",
+  "en": "Clark Roy Peter"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський викладач письма, старший науковий співробітник Інституту Пойнтера",
+  "en": "American writing teacher, senior scholar at the Poynter Institute",
+  "de": "US-amerikanischer Schreiblehrer, Senior Scholar am Poynter Institute"
+ },
+ "summary": {
+  "uk": "З 1979 року навчає журналістів писати в Інституті Пойнтера, автор книжки «Інструменти письма» (Writing Tools).",
+  "en": "Has taught journalists to write at the Poynter Institute since 1979; author of Writing Tools."
+ },
+ "bio": {
+  "uk": "Рой Пітер Кларк народився 1948 року в Нью-Йорку, має докторський ступінь з літератури.\n\nЗ 1979 року працює в Інституті Пойнтера — школі для журналістів у Сент-Пітерсбурзі (Флорида): був першим штатним викладачем, деканом, віцепрезидентом, нині старший науковий співробітник. Автор і редактор близько двох десятків книжок про письмо й журналістику, серед них Writing Tools, The Glamour of Grammar і How to Write Short.\n\nУ листопаді 2026 року ProMedia внесло Writing Tools до добірки найкращих книжок про журналістику.",
+  "en": "Roy Peter Clark was born in New York in 1948 and holds a PhD in literature.\n\nSince 1979 he has worked at the Poynter Institute, a school for journalists in St. Petersburg, Florida, as its first full-time faculty member, dean, vice president and now senior scholar. He has written or edited about two dozen books on writing and journalism, including Writing Tools, The Glamour of Grammar and How to Write Short.\n\nIn November 2026 ProMedia put Writing Tools on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Народився",
+   "1948"
+  ],
+  [
+   "Інституція",
+   "Інститут Пойнтера"
+  ],
+  [
+   "Книжка",
+   "Writing Tools"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Roy Peter Clark"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Poynter: Roy Peter Clark",
+   "url": "https://poynter.org/?p=671092"
+  },
+  {
+   "title": "Hachette: Roy Peter Clark",
+   "url": "https://www.hachettebookgroup.com/contributor/roy-peter-clark/"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

@@ -1,0 +1,44 @@
+{
+ "slug": "anastasiia-bezverkha",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Анастасія Безверха",
+  "en": "Anastasiia Bezverkha"
+ },
+ "sort": {
+  "uk": "Безверха Анастасія",
+  "en": "Bezverkha Anastasiia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "українська дослідниця масових комунікацій і тренерка зі сторітелінгу",
+  "en": "Ukrainian mass communications researcher and storytelling trainer"
+ },
+ "summary": {
+  "uk": "Докторка філософії з масових комунікацій (НаУКМА), з 2010 року навчає активістів і громадянських журналістів сторітелінгу.",
+  "en": "PhD in mass communications (Kyiv-Mohyla Academy); has trained activists and citizen journalists in storytelling since 2010."
+ },
+ "bio": {
+  "uk": "Анастасія Безверха цікавиться особистими історіями й соціальною журналістикою. 2015 року здобула ступінь доктора філософії з масових комунікацій у Національному університеті «Києво-Могилянська академія», вивчала критичний дискурс-аналіз в Оксфорді та Торонтському університеті.\n\nУ 2010–2011 роках викладала соціальну журналістику в Могилянській школі журналістики, з 2010 року проводить тренінги зі сторітелінгу для громадських активістів і громадянських журналістів. У 2008–2017 роках була радницею з медіа й комунікацій у програмі «Громадське здоров'я» Міжнародного фонду «Відродження».\n\nБезверха — одна з авторок «Антипосібника для журналістів» ОБСЄ. У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
+  "en": "Anastasiia Bezverkha focuses on personal stories and social journalism. She earned a PhD in mass communications at the National University of Kyiv-Mohyla Academy in 2015 and studied critical discourse analysis at Oxford and the University of Toronto.\n\nShe taught social journalism at the Mohyla School of Journalism in 2010–2011 and has trained activists and citizen journalists in storytelling since 2010. From 2008 to 2017 she advised the International Renaissance Foundation's Public Health programme on media and communications.\n\nShe co-wrote the OSCE Anti-Handbook for Journalists. In November 2026 ProMedia put the Anti-Handbook on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Освіта",
+   "НаУКМА, PhD"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "ОБСЄ: Теми. Люди. Історії. Антипосібник для журналістів (2018)",
+   "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

@@ -1,0 +1,62 @@
+{
+ "slug": "mark-livin",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Марк Лівін",
+  "en": "Mark Livin"
+ },
+ "sort": {
+  "uk": "Лівін Марк",
+  "en": "Livin Mark"
+ },
+ "aliases": [
+  "Валерій Катерушин"
+ ],
+ "role": {
+  "uk": "український письменник і журналіст, співзасновник The Village Україна, ведучий подкасту «Простими словами»",
+  "en": "Ukrainian writer and journalist, co-founder of The Village Ukraine, host of the Prostymy Slovamy podcast"
+ },
+ "summary": {
+  "uk": "Письменник, викладач сторітелінгу, автор книжки «Сторітелінг для очей, вух і серця»; Марк Лівін — псевдонім Валерія Катерушина.",
+  "en": "Writer and storytelling teacher, author of Storytelling for the Eyes, Ears and Heart; Mark Livin is the pen name of Valerii Katerushyn."
+ },
+ "bio": {
+  "uk": "Марк Лівін — літературний псевдонім українського письменника й журналіста Валерія Катерушина. Він народився 1988 року в Івано-Франківську.\n\nЛівін — співзасновник і видавець міського медіа The Village Україна, разом із психологами веде подкаст «Простими словами» про психологію. Лауреат літературних конкурсів «Смолоскип» і «Коронація слова», член Українського ПЕН. Викладає сторітелінг; разом з іншими авторами написав «Антипосібник для журналістів» ОБСЄ.\n\nУ листопаді 2026 року ProMedia внесло його книжку «Сторітелінг для очей, вух і серця» (видавництво «Наш Формат», 2020) до добірки найкращих книжок про журналістику.",
+  "en": "Mark Livin is the pen name of Ukrainian writer and journalist Valerii Katerushyn, born in 1988 in Ivano-Frankivsk.\n\nHe co-founded and publishes the city outlet The Village Ukraine and co-hosts Prostymy Slovamy, a podcast about psychology. He has won the Smoloskyp and Koronatsiia Slova literary contests and is a member of PEN Ukraine. He teaches storytelling and co-wrote the OSCE Anti-Handbook for Journalists.\n\nIn November 2026 ProMedia put his book Storytelling for the Eyes, Ears and Heart (Nash Format, 2020) on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Народився",
+   "1988, Івано-Франківськ"
+  ],
+  [
+   "Медіа",
+   "The Village Україна"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "ОБСЄ: Теми. Люди. Історії. Антипосібник для журналістів (2018)",
+   "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf"
+  },
+  {
+   "title": "Mind.ua: Як усе побачити, почути і сказати в епоху «золотих рибок»",
+   "url": "https://mind.ua/publications/20207889-yak-use-pobachiti-pochuti-i-skazati-v-epohu-zolotih-ribok"
+  },
+  {
+   "title": "PEN Ukraine: Mark Livin",
+   "url": "https://pen.org.ua/en/members/livin-mark"
+  },
+  {
+   "title": "Goodreads: Марк Лівін",
+   "url": "https://www.goodreads.com/book/show/56271752"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

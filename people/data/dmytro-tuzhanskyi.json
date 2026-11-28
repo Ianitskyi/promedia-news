@@ -1,0 +1,44 @@
+{
+ "slug": "dmytro-tuzhanskyi",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Дмитро Тужанський",
+  "en": "Dmytro Tuzhanskyi"
+ },
+ "sort": {
+  "uk": "Тужанський Дмитро",
+  "en": "Tuzhanskyi Dmytro"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "український медіаконсультант, тренер і політичний оглядач",
+  "en": "Ukrainian media consultant, trainer and political commentator"
+ },
+ "summary": {
+  "uk": "Консультант з медіастратегій і контенту, оглядач Європейської правди й LB.ua, співавтор «Антипосібника для журналістів» ОБСЄ.",
+  "en": "Media strategy and content consultant, commentator for Yevropeiska Pravda and LB.ua; co-author of the OSCE Anti-Handbook for Journalists."
+ },
+ "bio": {
+  "uk": "Дмитро Тужанський — консультант і медіатренер із досвідом у новинній та аналітичній журналістиці, рекламі й цифрових комунікаціях. Спеціалізується на контенті, монетизації, організації ньюзрумів, медіастратегіях та інформаційній безпеці.\n\nСтаном на 2018 рік співпрацював як консультант з Internews, Офісом ОБСЄ в Україні, National Endowment for Democracy, Міжнародною організацією з міграції та East Europe Foundation, був ментором кількох районних газет, що проходили роздержавлення. Як політичний оглядач пише для «Європейської правди» і LB.ua; цікавиться Європейським Союзом та українсько-угорськими відносинами.\n\nТужанський — один з авторів «Антипосібника для журналістів» ОБСЄ. У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
+  "en": "Dmytro Tuzhanskyi is a consultant and media trainer with experience in news and analytical journalism, advertising and digital communications, specialising in content, monetisation, newsrooms, media strategy and information security.\n\nAs of 2018 he consulted for Internews, the OSCE office in Ukraine, the National Endowment for Democracy, the International Organization for Migration and East Europe Foundation, and mentored district newspapers going through privatisation. He writes political commentary for Yevropeiska Pravda and LB.ua, focusing on the EU and Ukrainian-Hungarian relations.\n\nHe co-wrote the OSCE Anti-Handbook for Journalists. In November 2026 ProMedia put the Anti-Handbook on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Пише для",
+   "«Європейська правда», LB.ua"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "ОБСЄ: Теми. Люди. Історії. Антипосібник для журналістів (2018)",
+   "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

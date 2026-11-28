@@ -1,0 +1,44 @@
+{
+ "slug": "olena-leptuha",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Олена Лептуга",
+  "en": "Olena Leptuha"
+ },
+ "sort": {
+  "uk": "Лептуга Олена",
+  "en": "Leptuha Olena"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "українська медіатренерка, головна редакторка Nakipelo.ua",
+  "en": "Ukrainian media trainer, editor-in-chief of Nakipelo.ua"
+ },
+ "summary": {
+  "uk": "Тренерка Академії Deutsche Welle, головна редакторка харківського медіа Nakipelo.ua, головна редакторка «Антипосібника для журналістів» ОБСЄ.",
+  "en": "DW Akademie trainer, editor-in-chief of the Kharkiv outlet Nakipelo.ua and chief editor of the OSCE Anti-Handbook for Journalists."
+ },
+ "bio": {
+  "uk": "Олена Лептуга — кандидатка філологічних наук, спеціалізується на журналістській етиці, контент-плануванні та мультимедійних матеріалах.\n\nСтаном на 2018 рік вона була тренеркою Академії Deutsche Welle і головною редакторкою харківського медіа Nakipelo.ua, з 2009 року викладала в Національному університеті цивільного захисту України, з 2017-го — у Харківській державній академії культури, працювала тренеркою й консультанткою регіональних медіа.\n\nЛептуга — головна редакторка й одна з авторок «Антипосібника для журналістів» ОБСЄ. У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
+  "en": "Olena Leptuha holds a doctorate in philology and specialises in journalism ethics, content planning and multimedia.\n\nAs of 2018 she was a DW Akademie trainer and editor-in-chief of the Kharkiv outlet Nakipelo.ua, taught at the National University of Civil Defence of Ukraine and the Kharkiv State Academy of Culture, and trained and advised regional media.\n\nShe edited and co-wrote the OSCE Anti-Handbook for Journalists. In November 2026 ProMedia put the Anti-Handbook on its list of the best books on journalism."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Nakipelo.ua"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "ОБСЄ: Теми. Люди. Історії. Антипосібник для журналістів (2018)",
+   "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-11-29"
+}

@@ -90,6 +90,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-bezverkha",
+    "tag": "Анастасія Безверха",
+    "aliases": [],
+    "name": {
+      "uk": "Анастасія Безверха",
+      "en": "Anastasiia Bezverkha"
+    },
+    "role": {
+      "uk": "українська дослідниця масових комунікацій і тренерка зі сторітелінгу",
+      "en": "Ukrainian mass communications researcher and storytelling trainer"
+    },
+    "summary": {
+      "uk": "Докторка філософії з масових комунікацій (НаУКМА), з 2010 року навчає активістів і громадянських журналістів сторітелінгу.",
+      "en": "PhD in mass communications (Kyiv-Mohyla Academy); has trained activists and citizen journalists in storytelling since 2010."
+    }
+  },
+  {
     "slug": "anastasiia-simonova",
     "tag": "Анастасія Сімонова",
     "aliases": [],
@@ -121,6 +138,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка, воєнна репортерка й телеведуча, співзасновниця «Громадського», головна редакторка агенції журналістських розслідувань «Слідство.Інфо».",
       "en": "Journalist, war reporter and TV presenter, co-founder of Hromadske and editor-in-chief of the investigative agency Slidstvo.Info."
+    }
+  },
+  {
+    "slug": "anastasiia-yurychko",
+    "tag": "Анастасія Юричко",
+    "aliases": [],
+    "name": {
+      "uk": "Анастасія Юричко",
+      "en": "Anastasiia Yurychko"
+    },
+    "role": {
+      "uk": "співавторка посібника «Журналістика під обстрілами: уроки з України»",
+      "en": "co-author of the handbook Journalism Under Fire: Lessons from Ukraine"
+    },
+    "summary": {
+      "uk": "Одна з авторок посібника для журналістів прифронтових і деокупованих громад (НСЖУ, Академія української преси, 2025).",
+      "en": "Co-author of a handbook for journalists in frontline and de-occupied communities (NUJU, Academy of Ukrainian Press, 2025)."
     }
   },
   {
@@ -514,6 +548,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bill-kovach",
+    "tag": "Білл Ковач",
+    "aliases": [],
+    "name": {
+      "uk": "Білл Ковач",
+      "en": "Bill Kovach"
+    },
+    "role": {
+      "uk": "американський журналіст і редактор, співавтор книжки «Елементи журналістики»",
+      "en": "American journalist and editor, co-author of The Elements of Journalism",
+      "de": "US-amerikanischer Journalist und Redakteur, Mitautor von „The Elements of Journalism“"
+    },
+    "summary": {
+      "uk": "Керував вашингтонським бюро The New York Times і редакцією The Atlanta Journal-Constitution, понад десять років очолював Фонд Німана в Гарварді.",
+      "en": "Former Washington bureau chief of The New York Times and editor of The Atlanta Journal-Constitution; led Harvard's Nieman Foundation for more than a decade."
+    }
+  },
+  {
     "slug": "bob-woodward",
     "tag": "Боб Вудворд",
     "aliases": [
@@ -554,6 +606,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "brant-houston",
+    "tag": "Брант Г'юстон",
+    "aliases": [],
+    "name": {
+      "uk": "Брант Г'юстон",
+      "en": "Brant Houston"
+    },
+    "role": {
+      "uk": "американський журналіст-розслідувач, професор Іллінойського університету, співзасновник GIJN",
+      "en": "American investigative journalist, University of Illinois professor, co-founder of GIJN",
+      "de": "US-amerikanischer Investigativjournalist, Professor an der University of Illinois, Mitgründer des GIJN"
+    },
+    "summary": {
+      "uk": "Понад десять років очолював асоціацію Investigative Reporters and Editors, співавтор «Посібника з журналістських розслідувань».",
+      "en": "Led Investigative Reporters and Editors for more than a decade; co-author of The Investigative Reporter's Handbook."
+    }
+  },
+  {
     "slug": "brent-renaud",
     "tag": "Брент Рено",
     "aliases": [],
@@ -568,6 +638,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перший американський журналіст, загиблий у війні в Україні: його розстріляли російські військові в Ірпені 13 березня 2022 року.",
       "en": "The first American journalist killed covering the war in Ukraine, shot by Russian troops in Irpin on 13 March 2022."
+    }
+  },
+  {
+    "slug": "brooke-borel",
+    "tag": "Брук Борел",
+    "aliases": [],
+    "name": {
+      "uk": "Брук Борел",
+      "en": "Brooke Borel"
+    },
+    "role": {
+      "uk": "американська наукова журналістка й редакторка Undark, авторка «Чиказького посібника з фактчекінгу»",
+      "en": "American science journalist and Undark articles editor, author of The Chicago Guide to Fact-Checking",
+      "de": "US-amerikanische Wissenschaftsjournalistin und Redakteurin bei Undark, Autorin von „The Chicago Guide to Fact-Checking“"
+    },
+    "summary": {
+      "uk": "Редакторка журналу Undark, викладачка Нью-Йоркського університету, авторка посібника з фактчекінгу.",
+      "en": "Articles editor at Undark magazine, NYU instructor and author of a fact-checking guide."
     }
   },
   {
@@ -676,6 +764,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viktor-pichuhin",
+    "tag": "Віктор Пічугін",
+    "aliases": [],
+    "name": {
+      "uk": "Віктор Пічугін",
+      "en": "Viktor Pichuhin"
+    },
+    "role": {
+      "uk": "харківський журналіст, голова «Громадського ТБ Харків»",
+      "en": "Kharkiv journalist, head of Hromadske TV Kharkiv"
+    },
+    "summary": {
+      "uk": "Журналіст медіагрупи «Накипіло», тренер Академії Deutsche Welle, співавтор «Антипосібника для журналістів» ОБСЄ.",
+      "en": "Journalist at the Nakipelo media group, DW Akademie trainer; co-author of the OSCE Anti-Handbook for Journalists."
+    }
+  },
+  {
     "slug": "viktoriia-hubareva",
     "tag": "Вікторія Губарева",
     "aliases": [],
@@ -741,6 +846,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент The Times у Кримській війні, якого називають «батьком» воєнних кореспондентів.",
       "en": "The Times correspondent in the Crimean War, regarded as the father of war correspondents."
+    }
+  },
+  {
+    "slug": "william-zinsser",
+    "tag": "Вільям Зінссер",
+    "aliases": [],
+    "name": {
+      "uk": "Вільям Зінссер",
+      "en": "William Zinsser"
+    },
+    "role": {
+      "uk": "американський журналіст, редактор і викладач письма, автор книжки «Як писати добре»",
+      "en": "American journalist, editor and writing teacher, author of On Writing Well",
+      "de": "US-amerikanischer Journalist, Redakteur und Schreiblehrer, Autor von „On Writing Well“"
+    },
+    "summary": {
+      "uk": "Автор класичного посібника з нехудожнього письма «Як писати добре», який продали тиражем понад мільйон примірників.",
+      "en": "Author of On Writing Well, the classic guide to nonfiction writing that has sold more than a million copies."
     }
   },
   {
@@ -1444,6 +1567,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-tuzhanskyi",
+    "tag": "Дмитро Тужанський",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Тужанський",
+      "en": "Dmytro Tuzhanskyi"
+    },
+    "role": {
+      "uk": "український медіаконсультант, тренер і політичний оглядач",
+      "en": "Ukrainian media consultant, trainer and political commentator"
+    },
+    "summary": {
+      "uk": "Консультант з медіастратегій і контенту, оглядач Європейської правди й LB.ua, співавтор «Антипосібника для журналістів» ОБСЄ.",
+      "en": "Media strategy and content consultant, commentator for Yevropeiska Pravda and LB.ua; co-author of the OSCE Anti-Handbook for Journalists."
+    }
+  },
+  {
     "slug": "dragan-vuchychevych",
     "tag": "Драган Вучичевич",
     "aliases": [
@@ -1631,6 +1771,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "erik-fichtelius",
+    "tag": "Ерік Фіхтеліус",
+    "aliases": [],
+    "name": {
+      "uk": "Ерік Фіхтеліус",
+      "en": "Erik Fichtelius"
+    },
+    "role": {
+      "uk": "шведський журналіст і викладач журналістики",
+      "en": "Swedish journalist and journalism teacher",
+      "de": "schwedischer Journalist und Journalismusdozent"
+    },
+    "summary": {
+      "uk": "Понад 40 років працював на Шведському радіо й телебаченні, автор підручників «Новини» і «Десять заповідей журналістики».",
+      "en": "Worked for more than 40 years at Swedish Radio and Swedish Television; author of journalism textbooks."
+    }
+  },
+  {
     "slug": "ernest-hemingway",
     "tag": "Ернест Гемінґвей",
     "aliases": [
@@ -1737,6 +1895,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Оператор телеканалу LIVE, один з перших медійників, загиблих від російського вторгнення: удар по київській телевежі 1 березня 2022 року.",
       "en": "LIVE TV camera operator, among the first media workers killed in the full-scale invasion, in the strike on Kyiv's TV tower on 1 March 2022."
+    }
+  },
+  {
+    "slug": "yevheniia-kuznietsova",
+    "tag": "Євгенія Кузнєцова",
+    "aliases": [],
+    "name": {
+      "uk": "Євгенія Кузнєцова",
+      "en": "Yevheniia Kuznietsova"
+    },
+    "role": {
+      "uk": "українська письменниця, редакторка й перекладачка",
+      "en": "Ukrainian writer, editor and translator"
+    },
+    "summary": {
+      "uk": "Авторка роману «Драбина» — переможця премії «Книга року BBC — 2023», співавторка «Антипосібника для журналістів» ОБСЄ.",
+      "en": "Author of the novel Drabyna, winner of BBC Ukrainian Book of the Year 2023; co-author of the OSCE Anti-Handbook for Journalists."
     }
   },
   {
@@ -2318,6 +2493,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mark-horvit",
+    "tag": "Марк Горвіт",
+    "aliases": [],
+    "name": {
+      "uk": "Марк Горвіт",
+      "en": "Mark Horvit"
+    },
+    "role": {
+      "uk": "американський журналіст-розслідувач, професор Школи журналістики Університету Міссурі",
+      "en": "American investigative journalist, professor at the Missouri School of Journalism",
+      "de": "US-amerikanischer Investigativjournalist, Professor an der Missouri School of Journalism"
+    },
+    "summary": {
+      "uk": "Вісім років очолював асоціацію Investigative Reporters and Editors, співавтор «Посібника з журналістських розслідувань».",
+      "en": "Led Investigative Reporters and Editors for eight years; co-author of The Investigative Reporter's Handbook."
+    }
+  },
+  {
     "slug": "mark-guiducci",
     "tag": "Марк Ґвідуччі",
     "aliases": [
@@ -2351,6 +2544,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Нідерландський дослідник медіа й журналістської праці, автор ідеї «плинної журналістики», колишній журналіст-фрилансер.",
       "en": "Dutch scholar of media and journalistic work, known for the idea of 'liquid journalism', former freelance reporter."
+    }
+  },
+  {
+    "slug": "mark-livin",
+    "tag": "Марк Лівін",
+    "aliases": [
+      "Валерій Катерушин"
+    ],
+    "name": {
+      "uk": "Марк Лівін",
+      "en": "Mark Livin"
+    },
+    "role": {
+      "uk": "український письменник і журналіст, співзасновник The Village Україна, ведучий подкасту «Простими словами»",
+      "en": "Ukrainian writer and journalist, co-founder of The Village Ukraine, host of the Prostymy Slovamy podcast"
+    },
+    "summary": {
+      "uk": "Письменник, викладач сторітелінгу, автор книжки «Сторітелінг для очей, вух і серця»; Марк Лівін — псевдонім Валерія Катерушина.",
+      "en": "Writer and storytelling teacher, author of Storytelling for the Eyes, Ears and Heart; Mark Livin is the pen name of Valerii Katerushyn."
     }
   },
   {
@@ -2783,6 +2995,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nick-davies",
+    "tag": "Нік Девіс",
+    "aliases": [],
+    "name": {
+      "uk": "Нік Девіс",
+      "en": "Nick Davies"
+    },
+    "role": {
+      "uk": "британський журналіст-розслідувач, автор книжки «Новини пласкої Землі»",
+      "en": "British investigative journalist, author of Flat Earth News",
+      "de": "britischer Investigativjournalist, Autor von „Flat Earth News“"
+    },
+    "summary": {
+      "uk": "Розслідувач The Guardian, автор книжок «Новини пласкої Землі» та Hack Attack про скандал із прослуховуванням.",
+      "en": "Guardian investigative reporter, author of Flat Earth News and Hack Attack on the phone-hacking scandal."
+    }
+  },
+  {
     "slug": "nick-ut",
     "tag": "Нік Ут",
     "aliases": [],
@@ -2984,6 +3214,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Воєнна кореспондентка Freedom з Донеччини, загинула від удару дрона в Краматорську 23 жовтня 2025 року.",
       "en": "Freedom TV war correspondent from Donetsk region, killed by a drone strike in Kramatorsk on 23 October 2025."
+    }
+  },
+  {
+    "slug": "olena-leptuha",
+    "tag": "Олена Лептуга",
+    "aliases": [],
+    "name": {
+      "uk": "Олена Лептуга",
+      "en": "Olena Leptuha"
+    },
+    "role": {
+      "uk": "українська медіатренерка, головна редакторка Nakipelo.ua",
+      "en": "Ukrainian media trainer, editor-in-chief of Nakipelo.ua"
+    },
+    "summary": {
+      "uk": "Тренерка Академії Deutsche Welle, головна редакторка харківського медіа Nakipelo.ua, головна редакторка «Антипосібника для журналістів» ОБСЄ.",
+      "en": "DW Akademie trainer, editor-in-chief of the Kharkiv outlet Nakipelo.ua and chief editor of the OSCE Anti-Handbook for Journalists."
     }
   },
   {
@@ -3219,6 +3466,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ryszard-kapuscinski",
+    "tag": "Ришард Капусцінський",
+    "aliases": [
+      "Ришард Капущинський"
+    ],
+    "name": {
+      "uk": "Ришард Капусцінський",
+      "en": "Ryszard Kapuściński"
+    },
+    "role": {
+      "uk": "польський репортер і письменник",
+      "en": "Polish reporter and writer",
+      "de": "polnischer Reporter und Schriftsteller"
+    },
+    "summary": {
+      "uk": "Один із найвідоміших репортерів XX століття, автор книжок «Імперія», «Імператор» і «Автопортрет репортера».",
+      "en": "One of the best-known reporters of the 20th century, author of Imperium, The Emperor and A Reporter's Self-Portrait."
+    }
+  },
+  {
     "slug": "robert-capa",
     "tag": "Роберт Капа",
     "aliases": [
@@ -3272,6 +3539,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roy-peter-clark",
+    "tag": "Рой Пітер Кларк",
+    "aliases": [],
+    "name": {
+      "uk": "Рой Пітер Кларк",
+      "en": "Roy Peter Clark"
+    },
+    "role": {
+      "uk": "американський викладач письма, старший науковий співробітник Інституту Пойнтера",
+      "en": "American writing teacher, senior scholar at the Poynter Institute",
+      "de": "US-amerikanischer Schreiblehrer, Senior Scholar am Poynter Institute"
+    },
+    "summary": {
+      "uk": "З 1979 року навчає журналістів писати в Інституті Пойнтера, автор книжки «Інструменти письма» (Writing Tools).",
+      "en": "Has taught journalists to write at the Poynter Institute since 1979; author of Writing Tools."
+    }
+  },
+  {
     "slug": "roksolana-kryvenko",
     "tag": "Роксолана Кривенко",
     "aliases": [
@@ -3288,6 +3573,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновниця й очільниця VUZOL — онлайн-медіа про історію української музики.",
       "en": "Founder and head of VUZOL, an online outlet about the history of Ukrainian music."
+    }
+  },
+  {
+    "slug": "roman-kulchynskyi",
+    "tag": "Роман Кульчинський",
+    "aliases": [
+      "Roman Kulchynsky",
+      "Roman Kulchynskyy"
+    ],
+    "name": {
+      "uk": "Роман Кульчинський",
+      "en": "Roman Kulchynskyi"
+    },
+    "role": {
+      "uk": "співзасновник і головний редактор Texty.org.ua",
+      "en": "co-founder and editor-in-chief of Texty.org.ua"
+    },
+    "summary": {
+      "uk": "2010 року разом з Анатолієм Бондаренком заснував Texty.org.ua — видання, що спеціалізується на журналістиці даних.",
+      "en": "In 2010 co-founded Texty.org.ua, a Ukrainian outlet specialising in data journalism, with Anatolii Bondarenko."
     }
   },
   {
@@ -3617,6 +3922,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tanjev-schultz",
+    "tag": "Танєв Шульц",
+    "aliases": [
+      "Танев Шульц"
+    ],
+    "name": {
+      "uk": "Танєв Шульц",
+      "en": "Tanjev Schultz"
+    },
+    "role": {
+      "uk": "німецький журналіст, професор журналістики Майнцського університету",
+      "en": "German journalist, professor of journalism at the University of Mainz",
+      "de": "deutscher Journalist, Professor für Journalismus an der Universität Mainz"
+    },
+    "summary": {
+      "uk": "Колишній політичний редактор Süddeutsche Zeitung, з 2016 року професор Університету Йоганна Гутенберга в Майнці.",
+      "en": "Former political editor at Süddeutsche Zeitung; professor at Johannes Gutenberg University Mainz since 2016."
+    }
+  },
+  {
     "slug": "taras-prokopyshyn",
     "tag": "Тарас Прокопишин",
     "aliases": [],
@@ -3648,6 +3973,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Одна з найуспішніших співачок світу; героїня статті Vanity Fair «The Mastermind».",
       "en": "One of the world's best-selling singers; subject of Vanity Fair's \"The Mastermind\"."
+    }
+  },
+  {
+    "slug": "tetiana-ivanova",
+    "tag": "Тетяна Іванова",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Іванова",
+      "en": "Tetiana Ivanova"
+    },
+    "role": {
+      "uk": "українська фахівчиня з медіаосвіти та медіаграмотності, експертка Академії української преси",
+      "en": "Ukrainian media education and media literacy expert at the Academy of Ukrainian Press"
+    },
+    "summary": {
+      "uk": "Експертка Академії української преси з медіаосвіти, авторка й редакторка посібників для журналістів і викладачів.",
+      "en": "Media education expert at the Academy of Ukrainian Press; author and editor of handbooks for journalists and teachers."
     }
   },
   {
@@ -3684,6 +4026,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує програмами незалежних медіа Міжнародного інституту преси (IPI), який очолює консорціум грантової програми IJ4EU для транскордонних розслідувань.",
       "en": "Heads independent media programmes at the International Press Institute (IPI), which leads the IJ4EU grant programme for cross-border investigations."
+    }
+  },
+  {
+    "slug": "tom-rosenstiel",
+    "tag": "Том Розенстіл",
+    "aliases": [],
+    "name": {
+      "uk": "Том Розенстіл",
+      "en": "Tom Rosenstiel"
+    },
+    "role": {
+      "uk": "американський журналіст, медіакритик і дослідник, професор Мерілендського університету",
+      "en": "American journalist, media critic and researcher, professor at the University of Maryland",
+      "de": "US-amerikanischer Journalist, Medienkritiker und Forscher, Professor an der University of Maryland"
+    },
+    "summary": {
+      "uk": "Співавтор «Елементів журналістики», дев'ять років очолював Американський інститут преси, нині викладає в Мерілендському університеті.",
+      "en": "Co-author of The Elements of Journalism; led the American Press Institute for nine years and now teaches at the University of Maryland."
     }
   },
   {
@@ -3923,6 +4283,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "stephan-russ-mohl",
+    "tag": "Штефан Рус-Моль",
+    "aliases": [
+      "Штефан Русс-Моль",
+      "Stephan Ruß-Mohl"
+    ],
+    "name": {
+      "uk": "Штефан Рус-Моль",
+      "en": "Stephan Russ-Mohl"
+    },
+    "role": {
+      "uk": "німецький дослідник журналістики, засновник Європейської журналістської обсерваторії",
+      "en": "German journalism scholar, founder of the European Journalism Observatory",
+      "de": "deutscher Journalismusforscher, Gründer des European Journalism Observatory"
+    },
+    "summary": {
+      "uk": "Професор журналістики й медіаменеджменту в Лугано (Швейцарія), 2004 року заснував Європейську журналістську обсерваторію.",
+      "en": "Professor of journalism and media management in Lugano, Switzerland; founded the European Journalism Observatory in 2004."
+    }
+  },
+  {
     "slug": "yulia-mcguffie",
     "tag": "Юлія МакГаффі",
     "aliases": [
@@ -3960,6 +4341,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Економічна журналістка з 20-річним досвідом; пише про співпрацю України з МВФ і Світовим банком, бюджет, банки й державну власність.",
       "en": "Economic journalist with 20 years of experience; writes about Ukraine's cooperation with the IMF and World Bank, the budget, banking and state property."
+    }
+  },
+  {
+    "slug": "yuliia-surkova",
+    "tag": "Юлія Суркова",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Суркова",
+      "en": "Yuliia Surkova"
+    },
+    "role": {
+      "uk": "співавторка посібника «Журналістика під обстрілами: уроки з України»",
+      "en": "co-author of the handbook Journalism Under Fire: Lessons from Ukraine"
+    },
+    "summary": {
+      "uk": "Одна з авторок посібника для журналістів прифронтових і деокупованих громад (НСЖУ, Академія української преси, 2025).",
+      "en": "Co-author of a handbook for journalists in frontline and de-occupied communities (NUJU, Academy of Ukrainian Press, 2025)."
     }
   },
   {
