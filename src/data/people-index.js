@@ -1410,6 +1410,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-lytvyn",
+    "tag": "Дмитро Литвин",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Литвин",
+      "en": "Dmytro Lytvyn"
+    },
+    "role": {
+      "uk": "радник Президента України з питань комунікацій",
+      "en": "Adviser to the President of Ukraine on communications"
+    },
+    "summary": {
+      "uk": "Колишній журналіст і блогер, спічрайтер Володимира Зеленського, з вересня 2024 року — радник президента з питань комунікацій.",
+      "en": "Former journalist and blogger, speechwriter for Volodymyr Zelensky and, since September 2024, the president's adviser on communications."
+    }
+  },
+  {
     "slug": "dmytro-radchenko",
     "tag": "Дмитро Радченко",
     "aliases": [],

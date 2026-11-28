@@ -1,0 +1,61 @@
+{
+  "slug": "dmytro-lytvyn",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Дмитро Литвин",
+    "en": "Dmytro Lytvyn"
+  },
+  "sort": {
+    "uk": "Литвин Дмитро",
+    "en": "Lytvyn Dmytro"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "радник Президента України з питань комунікацій",
+    "en": "Adviser to the President of Ukraine on communications"
+  },
+  "summary": {
+    "uk": "Колишній журналіст і блогер, спічрайтер Володимира Зеленського, з вересня 2024 року — радник президента з питань комунікацій.",
+    "en": "Former journalist and blogger, speechwriter for Volodymyr Zelensky and, since September 2024, the president's adviser on communications."
+  },
+  "bio": {
+    "uk": "Дмитро Литвин — український комунікаційник і колишній журналіст, родом із Києва, юрист за освітою. Як журналіст і блогер писав для «Лівого берега», «Телекритики» та інших видань, працював на телеканалі «Інтер».\n\n2020 року долучився до команди Володимира Зеленського як комунікаційник і спічрайтер. Указом №622/2024 від 8 вересня 2024 року призначений радником Президента України з питань комунікацій.\n\nУ жовтні 2024 року «Українська правда» заявила про системний тиск з боку Офісу президента й назвала пана Дмитра людиною, яка, за її даними, забороняє чиновникам і силовикам спілкуватися з журналістами видання. Пан Дмитро ці звинувачення заперечив.\n\n28 листопада 2026 року пояснював журналістам, як впроваджуватимуть заборону медіа висвітлювати наслідки руйнувань критичної інфраструктури, передбачену указом №1151/2026.",
+    "en": "Dmytro Lytvyn is a Ukrainian communications professional and former journalist from Kyiv, a lawyer by training. As a journalist and blogger he wrote for Livyi Bereh, Telekrytyka and other outlets and worked at the TV channel Inter.\n\nIn 2020 he joined Volodymyr Zelensky's team as a communications specialist and speechwriter. By decree No. 622/2024 of 8 September 2024 he was appointed Adviser to the President of Ukraine on communications.\n\nIn October 2024 the Ukrainian outlet Ukrainska Pravda alleged systematic pressure from the Presidential Office and named Mr Lytvyn as the person who, according to the outlet, barred officials and security officers from talking to its journalists. He denied the allegations.\n\nOn 28 November 2026 he explained to journalists how the ban on media coverage of damage to critical infrastructure, provided for by decree No. 1151/2026, would be implemented."
+  },
+  "facts": [
+    [
+      "Посада",
+      "радник Президента України з питань комунікацій"
+    ],
+    [
+      "Призначення",
+      "8 вересня 2024 року"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "Укрінформ: Зеленський призначив Литвина своїм радником з питань комунікацій",
+      "url": "https://www.ukrinform.ua/rubric-polytics/3903412-zelenskij-priznaciv-litvina-radnikom-z-pitan-komunikacij.html"
+    },
+    {
+      "title": "24 Канал: Дмитро Литвин (тег-досьє)",
+      "url": "https://24tv.ua/dmitro-litvin_tag11637/"
+    },
+    {
+      "title": "The Page: досьє Дмитра Литвина",
+      "url": "https://thepage.ua/ua/dossier/dmitro-litvin-1wcoqq"
+    },
+    {
+      "title": "Суспільне: Радник президента Литвин прокоментував заяви УП про системний тиск",
+      "url": "https://suspilne.media/858167-radnik-prezidenta-litvin-prokomentuvav-zaavi-up-pro-sistemnij-tisk/"
+    },
+    {
+      "title": "Новини ПроМедіа: РНБО доручила уряду заборонити медіа писати про руйнування інфраструктури (28.11.2026)",
+      "url": "https://news.promedia.report/article/rnbo-doruchyla-uriadu-zaboronyty-media-pysaty-pro-ruinuvannia-infrastruktury"
+    }
+  ],
+  "updated": "2026-11-28",
+  "kind": "official"
+}
