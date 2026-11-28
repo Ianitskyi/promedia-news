@@ -1,0 +1,59 @@
+{
+  "slug": "michael-abramowitz",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Майкл Абрамовіц",
+    "en": "Michael Abramowitz"
+  },
+  "sort": {
+    "uk": "Абрамовіц Майкл",
+    "en": "Abramowitz Michael"
+  },
+  "aliases": [
+    "Михаэл Абрамовиц"
+  ],
+  "role": {
+    "uk": "американський журналіст, директор «Голосу Америки»",
+    "en": "American journalist, director of Voice of America"
+  },
+  "summary": {
+    "uk": "Колишній журналіст The Washington Post і президент Freedom House, з 2024 року очолює «Голос Америки»; відстояв посаду в суді.",
+    "en": "Former Washington Post journalist and Freedom House president who has led Voice of America since 2024 and defended his post in court."
+  },
+  "bio": {
+    "uk": "Майкл Абрамовіц багато років працював у The Washington Post, зокрема кореспондентом у Білому домі та редактором національного відділу. Згодом очолював центр запобігання геноциду при Меморіальному музеї Голокосту США, а з 2017 до 2024 року — правозахисну організацію Freedom House.\n\n2024 року його призначили директором «Голосу Америки». Після того як адміністрація Дональда Трампа 2025 року зупинила мовлення й спробувала його звільнити, пан Майкл разом із журналістами подав до суду. 10 листопада 2026 року апеляційний суд у Вашингтоні одноголосно підтвердив, що його не можна звільнити без згоди незалежної ради.",
+    "en": "Michael Abramowitz worked for many years at The Washington Post, including as a White House correspondent and national editor. He later led the Simon-Skjodt Center for the Prevention of Genocide at the US Holocaust Memorial Museum and, from 2017 to 2024, the rights organisation Freedom House.\n\nIn 2024 he was appointed director of Voice of America. After Donald Trump's administration halted broadcasting in 2025 and tried to remove him, he sued together with journalists. On 10 November 2026 the federal appeals court in Washington unanimously confirmed that he cannot be removed without the consent of an independent board."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директор «Голосу Америки» (з 2024)"
+    ],
+    [
+      "Раніше",
+      "президент Freedom House (2017–2024)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "UPI: Appeals court upholds restoration of Voice of America director",
+      "url": "https://www.upi.com/Top_News/US/2026/11/10/court-upholds-voice-of-america-director-restoration/1601794351444"
+    },
+    {
+      "title": "Вікіпедія: Michael Abramowitz",
+      "url": "https://en.wikipedia.org/wiki/Michael_Abramowitz"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Michael Abramowitz"
+    ]
+  }
+}

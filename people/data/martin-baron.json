@@ -1,0 +1,60 @@
+{
+  "slug": "martin-baron",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Мартін Барон",
+    "en": "Martin Baron"
+  },
+  "sort": {
+    "uk": "Барон Мартін",
+    "en": "Baron Martin"
+  },
+  "aliases": [
+    "Marty Baron",
+    "Марти Бэрон"
+  ],
+  "role": {
+    "uk": "американський журналіст, колишній головний редактор The Washington Post",
+    "en": "American journalist, former executive editor of The Washington Post"
+  },
+  "summary": {
+    "uk": "Редактор, який керував розслідуванням The Boston Globe про насильство в церкві, а згодом — The Washington Post.",
+    "en": "Editor who led The Boston Globe's investigation into abuse in the Church and later The Washington Post."
+  },
+  "bio": {
+    "uk": "Мартін Барон з 2001 до 2012 року був головним редактором The Boston Globe; за його керівництва газета розслідувала приховування сексуального насильства в Католицькій церкві — ця історія лягла в основу фільму «У центрі уваги». З 2013 до 2021 року очолював редакцію The Washington Post. 2023 року видав книжку спогадів «Зіткнення влади» про роботу в газеті за Джеффа Безоса й Дональда Трампа.\n\nУ лютому 2026 року, коли The Washington Post звільнила третину працівників, пан Мартін назвав це «майже миттєвим самознищенням бренду».",
+    "en": "Martin Baron was editor of The Boston Globe from 2001 to 2012; under him the paper investigated the cover-up of sexual abuse in the Catholic Church, the story behind the film Spotlight. From 2013 to 2021 he led The Washington Post newsroom. In 2023 he published Collision of Power, a memoir of the paper under Jeff Bezos and Donald Trump.\n\nIn February 2026, when The Washington Post laid off a third of its staff, he called it a case study in near-instant, self-inflicted brand destruction."
+  },
+  "facts": [
+    [
+      "Раніше",
+      "головний редактор The Washington Post (2013–2021), The Boston Globe (2001–2012)"
+    ],
+    [
+      "Книжка",
+      "«Зіткнення влади» (2023)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Fortune: Bezos mass layoffs a 'case study in brand destruction'",
+      "url": "https://fortune.com/2026/02/04/jeff-bezos-mass-layoffs-washington-post-case-study-brand-destruction-marty-baron/"
+    },
+    {
+      "title": "Вікіпедія: Martin Baron",
+      "url": "https://en.wikipedia.org/wiki/Martin_Baron"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Martin Baron"
+    ]
+  }
+}

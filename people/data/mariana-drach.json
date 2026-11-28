@@ -1,0 +1,47 @@
+{
+  "slug": "mariana-drach",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Мар'яна Драч",
+    "en": "Mariana Drach"
+  },
+  "sort": {
+    "uk": "Драч Мар'яна",
+    "en": "Drach Mariana"
+  },
+  "aliases": [
+    "Марьяна Драч",
+    "Maryana Drach"
+  ],
+  "role": {
+    "uk": "українська журналістка, директорка Української служби «Радіо Свобода»",
+    "en": "Ukrainian journalist, director of the Ukrainian Service of Radio Svoboda (RFE/RL)"
+  },
+  "summary": {
+    "uk": "Керує Українською службою «Радіо Свобода», яка 2025 року пережила замороження американського фінансування.",
+    "en": "Heads the Ukrainian Service of Radio Svoboda, which went through the 2025 freeze of US funding."
+  },
+  "bio": {
+    "uk": "Мар'яна Драч — директорка Української служби «Радіо Свобода» (Радіо Вільна Європа / Радіо Свобода).\n\nУ квітні 2025 року, коли адміністрація Дональда Трампа заморозила грант мовника, вона повідомила, що редакція скорочує мовлення й частину працівників відправляє в простій. Пані Мар'яна назвала це вимушеним кроком, поки «Радіо Свобода» відстоює в американських судах фінансування, вже виділене Конгресом.",
+    "en": "Mariana Drach is director of the Ukrainian Service of Radio Svoboda (Radio Free Europe/Radio Liberty).\n\nIn April 2025, when Donald Trump's administration froze the broadcaster's grant, she announced that the service was cutting airtime and furloughing some staff. She called it a forced step while RFE/RL fought in US courts for funding already allocated by Congress."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директорка Української служби «Радіо Свобода»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Forbes Україна: Українська редакція «Радіо Свобода» скорочує мовлення",
+      "url": "https://forbes.ua/news/ukrainska-redaktsiya-radio-svoboda-skorochue-movlennya-i-vidpravlyae-chastinu-shtatu-v-timchasoviy-prostiy-11042025-28833"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28"
+}

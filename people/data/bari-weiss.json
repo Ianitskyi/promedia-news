@@ -1,0 +1,64 @@
+{
+  "slug": "bari-weiss",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Барі Вайс",
+    "en": "Bari Weiss"
+  },
+  "sort": {
+    "uk": "Вайс Барі",
+    "en": "Weiss Bari"
+  },
+  "aliases": [
+    "Бари Вайс",
+    "Bari Lynn Weiss"
+  ],
+  "role": {
+    "uk": "американська журналістка, головна редакторка CBS News",
+    "en": "American journalist, editor-in-chief of CBS News"
+  },
+  "summary": {
+    "uk": "Засновниця видання The Free Press, яка 2025 року стала головною редакторкою CBS News після його купівлі компанією Девіда Еллісона.",
+    "en": "Founder of The Free Press who became editor-in-chief of CBS News in 2025 after David Ellison's company bought it."
+  },
+  "bio": {
+    "uk": "Барі Вайс працювала в розділах думок The Wall Street Journal, а з 2017 до 2020 року — The New York Times, звідки пішла з гучним відкритим листом про нетерпимість у редакції. 2021 року заснувала онлайн-видання The Free Press.\n\nУ жовтні 2025 року Paramount, яку очолює Девід Еллісон, купила The Free Press, а пані Барі призначили головною редакторкою CBS News. Частина ветеранів CBS висловлювала побоювання за редакційну незалежність. За даними The Wall Street Journal, після поглинання Warner Bros. Discovery вона не матиме ролі в CNN.",
+    "en": "Bari Weiss worked on the opinion pages of The Wall Street Journal and, from 2017 to 2020, The New York Times, which she left with a widely discussed open letter about intolerance in the newsroom. In 2021 she founded the online outlet The Free Press.\n\nIn October 2025 Paramount, led by David Ellison, bought The Free Press and named her editor-in-chief of CBS News. Some CBS veterans voiced concern about editorial independence. According to The Wall Street Journal, she will have no role at CNN after the Warner Bros. Discovery takeover."
+  },
+  "facts": [
+    [
+      "Посада",
+      "головна редакторка CBS News (з 2025)"
+    ],
+    [
+      "Заснувала",
+      "The Free Press (2021)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Axios: Bari Weiss outlines editorial vision for CBS News",
+      "url": "https://www.axios.com/2026/01/27/bari-weiss-cbs-news-editorial-vision"
+    },
+    {
+      "title": "WSJ via Yahoo: Bari Weiss will not have a role at CNN",
+      "url": "https://www.yahoo.com/entertainment/tv/articles/bari-weiss-not-role-cnn-193650336.html"
+    },
+    {
+      "title": "Вікіпедія: Bari Weiss",
+      "url": "https://en.wikipedia.org/wiki/Bari_Weiss"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Bari Weiss"
+    ]
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "georgia-fort",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джорджія Форт",
+    "en": "Georgia Fort"
+  },
+  "sort": {
+    "uk": "Форт Джорджія",
+    "en": "Fort Georgia"
+  },
+  "aliases": [
+    "Джорджия Форт"
+  ],
+  "role": {
+    "uk": "американська незалежна журналістка з Міннеаполіса",
+    "en": "American independent journalist from Minneapolis"
+  },
+  "summary": {
+    "uk": "Незалежна журналістка, яку 2026 року заарештували федеральні агенти через висвітлення протесту в церкві в Сент-Полі.",
+    "en": "Independent journalist arrested by federal agents in 2026 over her coverage of a protest in a St. Paul church."
+  },
+  "bio": {
+    "uk": "Джорджія Форт — незалежна журналістка з Міннеаполіса (штат Міннесота).\n\nУ січні 2026 року федеральні агенти заарештували її вдома у справі про протест у церкві в Сент-Полі, який вона транслювала наживо. Прокурори висунули обвинувачення; у травні 2026 року суд розсекретив ордери, за якими слідчі шукали дані її YouTube-каналу. Журналісти й правозахисники вважають справу переслідуванням за репортерську роботу. Вироку немає.",
+    "en": "Georgia Fort is an independent journalist from Minneapolis, Minnesota.\n\nIn January 2026 federal agents arrested her at home in a case over a protest in a church in St. Paul that she had livestreamed. Prosecutors brought charges; in May 2026 a court unsealed warrants under which investigators sought her YouTube channel data. Journalists and rights advocates see the case as persecution for reporting. There is no verdict."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Міннеаполіс"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "U.S. Press Freedom Tracker: Independent journalist arrested, charged over Minnesota protest coverage",
+      "url": "https://pressfreedomtracker.us/all-incidents/independent-journalist-arrested-charged-over-minnesota-protest-coverage/"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28"
+}

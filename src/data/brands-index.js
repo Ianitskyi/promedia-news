@@ -313,6 +313,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "voice-of-america",
+    "tag": "Голос Америки",
+    "aliases": [
+      "VOA",
+      "«Голос Америки»",
+      "Voice of America"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "США",
+    "name": {
+      "uk": "Голос Америки",
+      "en": "Voice of America"
+    },
+    "type": {
+      "uk": "американський державний іномовник",
+      "en": "US government-funded international broadcaster"
+    },
+    "summary": {
+      "uk": "Американський міжнародний мовник, заснований 1942 року; фінансується Конгресом через Агентство США з глобальних медіа.",
+      "en": "US international broadcaster founded in 1942 and funded by Congress through the US Agency for Global Media."
+    }
+  },
+  {
     "slug": "gordon",
     "tag": "Гордон",
     "aliases": [],

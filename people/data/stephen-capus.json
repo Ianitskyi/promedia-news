@@ -1,0 +1,64 @@
+{
+  "slug": "stephen-capus",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Стівен Капус",
+    "en": "Stephen Capus"
+  },
+  "sort": {
+    "uk": "Капус Стівен",
+    "en": "Capus Stephen"
+  },
+  "aliases": [
+    "Steve Capus",
+    "Стивен Капус"
+  ],
+  "role": {
+    "uk": "американський медіаменеджер, президент і генеральний директор «Радіо Вільна Європа / Радіо Свобода»",
+    "en": "American media executive, president and CEO of Radio Free Europe/Radio Liberty"
+  },
+  "summary": {
+    "uk": "Колишній телевізійний продюсер NBC і CBS, з 2023 року очолює «Радіо Свобода».",
+    "en": "Former NBC and CBS television executive who has led RFE/RL since 2023."
+  },
+  "bio": {
+    "uk": "Стівен Капус багато років працював на американському телебаченні: був виконавчим продюсером NBC Nightly News, президентом NBC News, згодом виконавчим продюсером CBS Evening News.\n\n2023 року очолив «Радіо Вільна Європа / Радіо Свобода». У березні 2025 року, коли адміністрація Дональда Трампа скасувала грант мовника, назвав це «подарунком ворогам США» й повів «Радіо Свобода» до суду. У квітні 2026 року оголосив реформу: мовник закрив кілька служб і зосередився на Ірані, Росії, країнах, які страждають від російської експансії, та протидії китайському впливу.",
+    "en": "Stephen Capus spent many years in US television: he was executive producer of NBC Nightly News, president of NBC News and later executive producer of CBS Evening News.\n\nIn 2023 he became head of Radio Free Europe/Radio Liberty. In March 2025, when Donald Trump's administration cancelled the broadcaster's grant, he called it a gift to America's enemies and took RFE/RL to court. In April 2026 he announced a reform: the broadcaster closed several services and refocused on Iran, Russia, the countries most affected by Russian expansion, and countering Chinese influence."
+  },
+  "facts": [
+    [
+      "Посада",
+      "президент і гендиректор RFE/RL (з 2023)"
+    ],
+    [
+      "Раніше",
+      "президент NBC News"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "RFE/RL: RFE/RL Implements Strategic Reforms",
+      "url": "https://about.rferl.org/article/rfe-rl-implements-strategic-reforms/"
+    },
+    {
+      "title": "Forbes Україна про припинення фінансування",
+      "url": "https://forbes.ua/company/pislya-75-rokiv-stabilnosti-nevidomist-globalne-radio-svoboda-z-byudzhetom-147-mln-na-mezhi-zakrittya-shcho-bude-z-ukrainskoyu-redaktsieyu-18032025-28079"
+    },
+    {
+      "title": "Вікіпедія: Steve Capus",
+      "url": "https://en.wikipedia.org/wiki/Steve_Capus"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Steve Capus"
+    ]
+  }
+}

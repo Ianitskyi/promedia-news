@@ -1,0 +1,60 @@
+{
+  "slug": "brendan-carr",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Брендан Карр",
+    "en": "Brendan Carr"
+  },
+  "sort": {
+    "uk": "Карр Брендан",
+    "en": "Carr Brendan"
+  },
+  "aliases": [
+    "Brendan Thomas Carr",
+    "Брендан Карр (FCC)"
+  ],
+  "role": {
+    "uk": "голова Федеральної комісії зв'язку США (FCC)",
+    "en": "chairman of the US Federal Communications Commission (FCC)"
+  },
+  "summary": {
+    "uk": "Голова регулятора, що видає ліцензії на мовлення; погрожував телеканалам ліцензіями через висвітлення, яке не подобалося Дональду Трампу.",
+    "en": "Head of the regulator that issues broadcast licences; threatened TV networks' licences over coverage Donald Trump disliked."
+  },
+  "bio": {
+    "uk": "Брендан Карр — юрист, з 2017 року член Федеральної комісії зв'язку США, з січня 2025 року — її голова за призначенням Дональда Трампа.\n\nУ березні 2026 року він заявив, що мовники, які поширюють «фейки» про війну з Іраном, мають «виправитися», інакше втратять ліцензії. У квітні 2026 року FCC оголосила дострокову перевірку ліцензій восьми станцій ABC — уперше за понад 50 років. 25 листопада 2026 року федеральна суддя Лорен АліХан тимчасово заборонила цю перевірку, вважаючи, що ABC, найімовірніше, доведе: її карають за висловлювання. FCC назвала рішення хибним.",
+    "en": "Brendan Carr is a lawyer who has sat on the US Federal Communications Commission since 2017 and has chaired it since January 2025, appointed by Donald Trump.\n\nIn March 2026 he said broadcasters spreading 'fake news' about the war with Iran should 'correct course' or lose their licences. In April 2026 the FCC ordered an early review of the licences of eight ABC stations, the first in more than 50 years. On 25 November 2026 federal judge Loren AliKhan temporarily blocked the review, finding that ABC is likely to prove it is being punished for its speech. The FCC called the ruling wrong."
+  },
+  "facts": [
+    [
+      "Посада",
+      "голова FCC (з 2025)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Variety: Carr says broadcasters must 'correct course'",
+      "url": "https://variety.com/2026/tv/news/brendan-carr-broadcast-licenses-iran-war-donald-trump-fcc-1236688078/"
+    },
+    {
+      "title": "Time: Judge strikes down targeting of ABC",
+      "url": "https://time.com/article/2026/11/26/fcc-abc-disney-broadcast-license-early-review-judge-injunction/"
+    },
+    {
+      "title": "Вікіпедія: Brendan Carr",
+      "url": "https://en.wikipedia.org/wiki/Brendan_Carr"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Brendan Carr"
+    ]
+  }
+}

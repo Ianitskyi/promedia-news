@@ -1,0 +1,50 @@
+{
+  "slug": "mario-guevara",
+  "group": "intl",
+  "country": "Сальвадор",
+  "kind": "journalist",
+  "name": {
+    "uk": "Маріо Гевара",
+    "en": "Mario Guevara"
+  },
+  "sort": {
+    "uk": "Гевара Маріо",
+    "en": "Guevara Mario"
+  },
+  "aliases": [
+    "Марио Гевара"
+  ],
+  "role": {
+    "uk": "сальвадорський журналіст, який працював у США",
+    "en": "Salvadoran journalist who worked in the United States"
+  },
+  "summary": {
+    "uk": "Журналіст, якого в США затримала імміграційна служба після висвітлення арештів мігрантів і депортувала до Сальвадору.",
+    "en": "Journalist detained by US immigration authorities after covering arrests of migrants and deported to El Salvador."
+  },
+  "bio": {
+    "uk": "Маріо Гевара — сальвадорський журналіст, який роками працював у США, зокрема в районі Атланти (штат Джорджія), і висвітлював рейди імміграційної служби та арешти мігрантів для іспаномовної аудиторії.\n\n2025 року його затримали під час зйомки протесту, передали імміграційній службі ICE й депортували до Сальвадору. «Репортери без кордонів» назвали його випадок серед причин падіння США в Індексі свободи преси 2026 року.",
+    "en": "Mario Guevara is a Salvadoran journalist who worked for years in the United States, including in the Atlanta area of Georgia, covering immigration raids and arrests of migrants for a Spanish-speaking audience.\n\nIn 2025 he was detained while filming a protest, handed over to the immigration agency ICE and deported to El Salvador. Reporters Without Borders cited his case among the reasons for the US decline in the 2026 World Press Freedom Index."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Сальвадор"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CBS News: Press freedom worldwide is at lowest level in 25 years",
+      "url": "https://www.cbsnews.com/amp/news/press-freedom-lowest-level-25-years-watchdog-group/"
+    },
+    {
+      "title": "Вікіпедія: Mario Guevara (journalist)",
+      "url": "https://en.wikipedia.org/wiki/Mario_Guevara_(journalist)"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28"
+}

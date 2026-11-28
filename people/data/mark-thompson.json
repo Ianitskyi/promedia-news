@@ -1,0 +1,60 @@
+{
+  "slug": "mark-thompson",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Марк Томпсон",
+    "en": "Mark Thompson"
+  },
+  "sort": {
+    "uk": "Томпсон Марк",
+    "en": "Thompson Mark"
+  },
+  "aliases": [
+    "Mark John Thompson",
+    "Марк Томпсон (CNN)"
+  ],
+  "role": {
+    "uk": "британський медіаменеджер, голова й генеральний директор CNN",
+    "en": "British media executive, chairman and CEO of CNN"
+  },
+  "summary": {
+    "uk": "Колишній гендиректор BBC і The New York Times Company, з 2023 року керує CNN.",
+    "en": "Former director-general of the BBC and CEO of The New York Times Company, who has run CNN since 2023."
+  },
+  "bio": {
+    "uk": "Марк Томпсон з 2004 до 2012 року був генеральним директором BBC, а з 2012 до 2020 року — генеральним директором The New York Times Company, де керував переходом газети на цифрові передплати.\n\nУ жовтні 2023 року очолив CNN. Після того як 2026 року медіагрупа Skydance Девіда Еллісона поглинула Warner Bros. Discovery, пан Марк, за даними The Wall Street Journal, лишився керівником CNN.",
+    "en": "Mark Thompson was director-general of the BBC from 2004 to 2012 and CEO of The New York Times Company from 2012 to 2020, where he oversaw the paper's shift to digital subscriptions.\n\nIn October 2023 he took over CNN. After David Ellison's Skydance group took over Warner Bros. Discovery in 2026, he remained head of CNN, according to The Wall Street Journal."
+  },
+  "facts": [
+    [
+      "Посада",
+      "голова й гендиректор CNN (з 2023)"
+    ],
+    [
+      "Раніше",
+      "гендиректор BBC (2004–2012), The New York Times Company (2012–2020)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Yahoo: Bari Weiss set to be kept away from CNN",
+      "url": "https://www.yahoo.com/entertainment/tv/articles/bari-weiss-set-kept-away-164954347.html"
+    },
+    {
+      "title": "Вікіпедія: Mark Thompson (media executive)",
+      "url": "https://en.wikipedia.org/wiki/Mark_Thompson_(media_executive)"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Mark Thompson (media executive)"
+    ]
+  }
+}

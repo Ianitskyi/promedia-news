@@ -510,6 +510,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bari-weiss",
+    "tag": "Барі Вайс",
+    "aliases": [
+      "Бари Вайс",
+      "Bari Lynn Weiss"
+    ],
+    "name": {
+      "uk": "Барі Вайс",
+      "en": "Bari Weiss"
+    },
+    "role": {
+      "uk": "американська журналістка, головна редакторка CBS News",
+      "en": "American journalist, editor-in-chief of CBS News"
+    },
+    "summary": {
+      "uk": "Засновниця видання The Free Press, яка 2025 року стала головною редакторкою CBS News після його купівлі компанією Девіда Еллісона.",
+      "en": "Founder of The Free Press who became editor-in-chief of CBS News in 2025 after David Ellison's company bought it."
+    }
+  },
+  {
     "slug": "bernard-shaw",
     "tag": "Бернард Шоу",
     "aliases": [],
@@ -621,6 +641,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Понад десять років очолював асоціацію Investigative Reporters and Editors, співавтор «Посібника з журналістських розслідувань».",
       "en": "Led Investigative Reporters and Editors for more than a decade; co-author of The Investigative Reporter's Handbook."
+    }
+  },
+  {
+    "slug": "brendan-carr",
+    "tag": "Брендан Карр",
+    "aliases": [
+      "Brendan Thomas Carr",
+      "Брендан Карр (FCC)"
+    ],
+    "name": {
+      "uk": "Брендан Карр",
+      "en": "Brendan Carr"
+    },
+    "role": {
+      "uk": "голова Федеральної комісії зв'язку США (FCC)",
+      "en": "chairman of the US Federal Communications Commission (FCC)"
+    },
+    "summary": {
+      "uk": "Голова регулятора, що видає ліцензії на мовлення; погрожував телеканалам ліцензіями через висвітлення, яке не подобалося Дональду Трампу.",
+      "en": "Head of the regulator that issues broadcast licences; threatened TV networks' licences over coverage Donald Trump disliked."
     }
   },
   {
@@ -1475,6 +1515,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "georgia-fort",
+    "tag": "Джорджія Форт",
+    "aliases": [
+      "Джорджия Форт"
+    ],
+    "name": {
+      "uk": "Джорджія Форт",
+      "en": "Georgia Fort"
+    },
+    "role": {
+      "uk": "американська незалежна журналістка з Міннеаполіса",
+      "en": "American independent journalist from Minneapolis"
+    },
+    "summary": {
+      "uk": "Незалежна журналістка, яку 2026 року заарештували федеральні агенти через висвітлення протесту в церкві в Сент-Полі.",
+      "en": "Independent journalist arrested by federal agents in 2026 over her coverage of a protest in a St. Paul church."
+    }
+  },
+  {
     "slug": "diana-butsko",
     "tag": "Діана Буцко",
     "aliases": [
@@ -1581,6 +1640,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Консультант з медіастратегій і контенту, оглядач Європейської правди й LB.ua, співавтор «Антипосібника для журналістів» ОБСЄ.",
       "en": "Media strategy and content consultant, commentator for Yevropeiska Pravda and LB.ua; co-author of the OSCE Anti-Handbook for Journalists."
+    }
+  },
+  {
+    "slug": "don-lemon",
+    "tag": "Дон Лемон",
+    "aliases": [
+      "Don Carlton Lemon",
+      "Дон Лемон (CNN)"
+    ],
+    "name": {
+      "uk": "Дон Лемон",
+      "en": "Don Lemon"
+    },
+    "role": {
+      "uk": "американський журналіст, колишній ведучий CNN",
+      "en": "American journalist, former CNN anchor"
+    },
+    "summary": {
+      "uk": "Колишній ведучий CNN, якого 2026 року заарештували федеральні агенти після зйомки протесту в церкві в Міннесоті.",
+      "en": "Former CNN anchor arrested by federal agents in 2026 after filming a protest in a Minnesota church."
     }
   },
   {
@@ -2118,6 +2197,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kari-lake",
+    "tag": "Карі Лейк",
+    "aliases": [
+      "Kari Ann Lake",
+      "Кари Лейк"
+    ],
+    "name": {
+      "uk": "Карі Лейк",
+      "en": "Kari Lake"
+    },
+    "role": {
+      "uk": "американська політикиня, колишня телеведуча; керувала Агентством США з глобальних медіа",
+      "en": "American politician and former TV anchor who ran the US Agency for Global Media"
+    },
+    "summary": {
+      "uk": "Колишня ведуча новин в Аризоні, яку Дональд Трамп поставив над «Голосом Америки»; суд визнав її керівництво агенцією незаконним.",
+      "en": "Former Arizona news anchor whom Donald Trump put in charge of Voice of America; a court ruled her leadership of the agency unlawful."
+    }
+  },
+  {
     "slug": "carl-bernstein",
     "tag": "Карл Бернстайн",
     "aliases": [],
@@ -2232,6 +2331,26 @@ export const PEOPLE = [
       "uk": "Досліджує, як цифрові технології змінюють людське мислення, читання й письмо. Авторка книжок «Як ми стали постлюдьми» (1999) і «Немислене» (2017).",
       "en": "Studies how digital technologies change human thinking, reading and writing. Author of \"How We Became Posthuman\" (1999) and \"Unthought\" (2017).",
       "de": "Erforscht, wie digitale Technologien menschliches Denken, Lesen und Schreiben verändern. Autorin von „How We Became Posthuman“ (1999) und „Unthought“ (2017)."
+    }
+  },
+  {
+    "slug": "katherine-maher",
+    "tag": "Кетрін Маєр",
+    "aliases": [
+      "Кэтрин Мэр",
+      "Кетрін Мейгер"
+    ],
+    "name": {
+      "uk": "Кетрін Маєр",
+      "en": "Katherine Maher"
+    },
+    "role": {
+      "uk": "американська менеджерка, президентка й генеральна директорка NPR",
+      "en": "American executive, president and CEO of NPR"
+    },
+    "summary": {
+      "uk": "Колишня очільниця Фонду Вікімедіа, з 2024 року керує NPR у час, коли громадське мовлення США втратило федеральне фінансування.",
+      "en": "Former head of the Wikimedia Foundation who has led NPR since 2024, as US public broadcasting lost federal funding."
     }
   },
   {
@@ -2417,6 +2536,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "michael-abramowitz",
+    "tag": "Майкл Абрамовіц",
+    "aliases": [
+      "Михаэл Абрамовиц"
+    ],
+    "name": {
+      "uk": "Майкл Абрамовіц",
+      "en": "Michael Abramowitz"
+    },
+    "role": {
+      "uk": "американський журналіст, директор «Голосу Америки»",
+      "en": "American journalist, director of Voice of America"
+    },
+    "summary": {
+      "uk": "Колишній журналіст The Washington Post і президент Freedom House, з 2024 року очолює «Голос Америки»; відстояв посаду в суді.",
+      "en": "Former Washington Post journalist and Freedom House president who has led Voice of America since 2024 and defended his post in court."
+    }
+  },
+  {
     "slug": "michael-j-arlen",
     "tag": "Майкл Арлен",
     "aliases": [],
@@ -2493,6 +2631,45 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariana-drach",
+    "tag": "Мар'яна Драч",
+    "aliases": [
+      "Марьяна Драч",
+      "Maryana Drach"
+    ],
+    "name": {
+      "uk": "Мар'яна Драч",
+      "en": "Mariana Drach"
+    },
+    "role": {
+      "uk": "українська журналістка, директорка Української служби «Радіо Свобода»",
+      "en": "Ukrainian journalist, director of the Ukrainian Service of Radio Svoboda (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Керує Українською службою «Радіо Свобода», яка 2025 року пережила замороження американського фінансування.",
+      "en": "Heads the Ukrainian Service of Radio Svoboda, which went through the 2025 freeze of US funding."
+    }
+  },
+  {
+    "slug": "mario-guevara",
+    "tag": "Маріо Гевара",
+    "aliases": [
+      "Марио Гевара"
+    ],
+    "name": {
+      "uk": "Маріо Гевара",
+      "en": "Mario Guevara"
+    },
+    "role": {
+      "uk": "сальвадорський журналіст, який працював у США",
+      "en": "Salvadoran journalist who worked in the United States"
+    },
+    "summary": {
+      "uk": "Журналіст, якого в США затримала імміграційна служба після висвітлення арештів мігрантів і депортувала до Сальвадору.",
+      "en": "Journalist detained by US immigration authorities after covering arrests of migrants and deported to El Salvador."
+    }
+  },
+  {
     "slug": "mark-horvit",
     "tag": "Марк Горвіт",
     "aliases": [],
@@ -2566,6 +2743,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mark-thompson",
+    "tag": "Марк Томпсон",
+    "aliases": [
+      "Mark John Thompson",
+      "Марк Томпсон (CNN)"
+    ],
+    "name": {
+      "uk": "Марк Томпсон",
+      "en": "Mark Thompson"
+    },
+    "role": {
+      "uk": "британський медіаменеджер, голова й генеральний директор CNN",
+      "en": "British media executive, chairman and CEO of CNN"
+    },
+    "summary": {
+      "uk": "Колишній гендиректор BBC і The New York Times Company, з 2023 року керує CNN.",
+      "en": "Former director-general of the BBC and CEO of The New York Times Company, who has run CNN since 2023."
+    }
+  },
+  {
     "slug": "mark-felt",
     "tag": "Марк Фелт",
     "aliases": [
@@ -2603,6 +2800,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Воєнна кореспондентка, яка таємно потрапила до Нормандії під час висадки союзників 1944 року.",
       "en": "War correspondent who smuggled herself to Normandy during the 1944 Allied landings."
+    }
+  },
+  {
+    "slug": "martin-baron",
+    "tag": "Мартін Барон",
+    "aliases": [
+      "Marty Baron",
+      "Марти Бэрон"
+    ],
+    "name": {
+      "uk": "Мартін Барон",
+      "en": "Martin Baron"
+    },
+    "role": {
+      "uk": "американський журналіст, колишній головний редактор The Washington Post",
+      "en": "American journalist, former executive editor of The Washington Post"
+    },
+    "summary": {
+      "uk": "Редактор, який керував розслідуванням The Boston Globe про насильство в церкві, а згодом — The Washington Post.",
+      "en": "Editor who led The Boston Globe's investigation into abuse in the Church and later The Washington Post."
     }
   },
   {
@@ -3827,6 +4044,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Торонтська авторка, яка пише про поп-культуру й медіа.",
       "en": "Toronto-based writer covering pop culture and media."
+    }
+  },
+  {
+    "slug": "stephen-capus",
+    "tag": "Стівен Капус",
+    "aliases": [
+      "Steve Capus",
+      "Стивен Капус"
+    ],
+    "name": {
+      "uk": "Стівен Капус",
+      "en": "Stephen Capus"
+    },
+    "role": {
+      "uk": "американський медіаменеджер, президент і генеральний директор «Радіо Вільна Європа / Радіо Свобода»",
+      "en": "American media executive, president and CEO of Radio Free Europe/Radio Liberty"
+    },
+    "summary": {
+      "uk": "Колишній телевізійний продюсер NBC і CBS, з 2023 року очолює «Радіо Свобода».",
+      "en": "Former NBC and CBS television executive who has led RFE/RL since 2023."
     }
   },
   {

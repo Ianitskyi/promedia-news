@@ -1,0 +1,60 @@
+{
+  "slug": "don-lemon",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Дон Лемон",
+    "en": "Don Lemon"
+  },
+  "sort": {
+    "uk": "Лемон Дон",
+    "en": "Lemon Don"
+  },
+  "aliases": [
+    "Don Carlton Lemon",
+    "Дон Лемон (CNN)"
+  ],
+  "role": {
+    "uk": "американський журналіст, колишній ведучий CNN",
+    "en": "American journalist, former CNN anchor"
+  },
+  "summary": {
+    "uk": "Колишній ведучий CNN, якого 2026 року заарештували федеральні агенти після зйомки протесту в церкві в Міннесоті.",
+    "en": "Former CNN anchor arrested by federal agents in 2026 after filming a protest in a Minnesota church."
+  },
+  "bio": {
+    "uk": "Дон Лемон з 2006 до 2023 року працював на CNN, вів власну вечірню програму й ранкове шоу. Після звільнення з CNN став незалежним журналістом.\n\nУ січні 2026 року федеральні агенти заарештували його в Лос-Анджелесі у справі про протест у церкві в Сент-Полі (штат Міннесота), який він знімав. Прокурори висунули обвинувачення; захист і правозахисники вважають справу переслідуванням за журналістську роботу. Вироку немає.",
+    "en": "Don Lemon worked at CNN from 2006 to 2023, hosting his own evening programme and a morning show. After leaving CNN he became an independent journalist.\n\nIn January 2026 federal agents arrested him in Los Angeles in a case over a protest in a church in St. Paul, Minnesota, which he had filmed. Prosecutors brought charges; his defence and press freedom advocates see the case as persecution for journalism. There is no verdict."
+  },
+  "facts": [
+    [
+      "Раніше",
+      "ведучий CNN (2006–2023)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "U.S. Press Freedom Tracker: Don Lemon arrested",
+      "url": "https://pressfreedomtracker.us/arrest-criminal-charge/"
+    },
+    {
+      "title": "Foreign Press: Press freedom in the United States",
+      "url": "https://foreignpress.org/journalism-resources/press-freedom-in-the-united-states-current-news-and-developments"
+    },
+    {
+      "title": "Вікіпедія: Don Lemon",
+      "url": "https://en.wikipedia.org/wiki/Don_Lemon"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Don Lemon"
+    ]
+  }
+}

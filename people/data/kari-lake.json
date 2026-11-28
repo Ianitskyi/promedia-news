@@ -1,0 +1,60 @@
+{
+  "slug": "kari-lake",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Карі Лейк",
+    "en": "Kari Lake"
+  },
+  "sort": {
+    "uk": "Лейк Карі",
+    "en": "Lake Kari"
+  },
+  "aliases": [
+    "Kari Ann Lake",
+    "Кари Лейк"
+  ],
+  "role": {
+    "uk": "американська політикиня, колишня телеведуча; керувала Агентством США з глобальних медіа",
+    "en": "American politician and former TV anchor who ran the US Agency for Global Media"
+  },
+  "summary": {
+    "uk": "Колишня ведуча новин в Аризоні, яку Дональд Трамп поставив над «Голосом Америки»; суд визнав її керівництво агенцією незаконним.",
+    "en": "Former Arizona news anchor whom Donald Trump put in charge of Voice of America; a court ruled her leadership of the agency unlawful."
+  },
+  "bio": {
+    "uk": "Карі Лейк понад 20 років вела новини на телеканалі KSAZ-TV у Фініксі (штат Аризона). 2022 року балотувалася на посаду губернаторки Аризони, 2024 року — до Сенату США, обидва рази програла.\n\nУ грудні 2024 року Дональд Трамп оголосив, що вона очолить «Голос Америки»; згодом пані Карі стала старшою радницею й фактичною керівницею Агентства США з глобальних медіа. 2025 року агенція зупинила мовлення «Голосу Америки» й намагалася звільнити більшість працівників. 7 березня 2026 року федеральний суддя Ройс Ламберт визнав, що вона керувала агенцією незаконно, і скасував її рішення; пані Карі назвала рішення «фіктивним» і пообіцяла оскаржити його.",
+    "en": "Kari Lake anchored the news on KSAZ-TV in Phoenix, Arizona, for more than 20 years. She ran for governor of Arizona in 2022 and for the US Senate in 2024, losing both times.\n\nIn December 2024 Donald Trump announced she would lead Voice of America; she later became senior adviser and de facto head of the US Agency for Global Media. In 2025 the agency halted Voice of America's broadcasts and tried to lay off most of its staff. On 7 March 2026 federal judge Royce Lamberth ruled that she had run the agency unlawfully and voided her decisions; she called the ruling bogus and promised to appeal."
+  },
+  "facts": [
+    [
+      "Посада",
+      "старша радниця Агентства США з глобальних медіа"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CNBC: U.S. judge voids 2025 actions taken by Kari Lake",
+      "url": "https://www.cnbc.com/2026/03/08/us-judge-kari-lake-voice-of-america.html"
+    },
+    {
+      "title": "UPI: Judge says Kari Lake acted illegally",
+      "url": "https://www.yahoo.com/news/articles/judge-says-kari-lake-acted-215701498.html"
+    },
+    {
+      "title": "Вікіпедія: Kari Lake",
+      "url": "https://en.wikipedia.org/wiki/Kari_Lake"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Kari Lake"
+    ]
+  }
+}

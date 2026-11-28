@@ -1,0 +1,68 @@
+{
+  "slug": "voice-of-america",
+  "group": "intl",
+  "country": "США",
+  "kind": "radio",
+  "name": {
+    "uk": "Голос Америки",
+    "en": "Voice of America"
+  },
+  "sort": {
+    "uk": "Голос Америки",
+    "en": "Voice of America"
+  },
+  "aliases": [
+    "VOA",
+    "«Голос Америки»",
+    "Voice of America"
+  ],
+  "match": [
+    "Голос Америки",
+    "«Голос Америки»",
+    "«Голосу Америки»",
+    "Голосу Америки",
+    "Voice of America",
+    "voanews.com"
+  ],
+  "type": {
+    "uk": "американський державний іномовник",
+    "en": "US government-funded international broadcaster"
+  },
+  "summary": {
+    "uk": "Американський міжнародний мовник, заснований 1942 року; фінансується Конгресом через Агентство США з глобальних медіа.",
+    "en": "US international broadcaster founded in 1942 and funded by Congress through the US Agency for Global Media."
+  },
+  "bio": {
+    "uk": "«Голос Америки» заснували 1942 року, під час Другої світової війни. Мовник працює під наглядом Агентства США з глобальних медіа (USAGM) і за законом має подавати точні й об'єктивні новини. До 2025 року «Голос Америки» щотижня охоплював 361 мільйон людей 49 мовами, зокрема українською.\n\nУ березні 2025 року адміністрація Дональда Трампа зупинила мовлення й відправила понад тисячу працівників у вимушену відпустку. 2026 року федеральний суд визнав незаконним керівництво агенцією Карі Лейк, а апеляційний суд 10 листопада 2026 року підтвердив, що директора мовника Майкла Абрамовіца не можна звільнити без згоди незалежної ради. Мовник відновив лише обмежену роботу."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1942, Вашингтон"
+    ],
+    [
+      "Директор",
+      "Майкл Абрамовіц"
+    ]
+  ],
+  "website": "https://www.voanews.com",
+  "wiki": [
+    "en:Voice of America",
+    "uk:Голос Америки"
+  ],
+  "sources": [
+    {
+      "title": "NPR: Judge orders 1,000 Voice of America staffers back to work",
+      "url": "https://www.npr.org/2026/03/17/nx-s1-5751162/voice-of-america-lawsuit-kari-lake"
+    },
+    {
+      "title": "UPI: Appeals court upholds restoration of Voice of America director",
+      "url": "https://www.upi.com/Top_News/US/2026/11/10/court-upholds-voice-of-america-director-restoration/1601794351444"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28"
+}

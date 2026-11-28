@@ -1,0 +1,64 @@
+{
+  "slug": "katherine-maher",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Кетрін Маєр",
+    "en": "Katherine Maher"
+  },
+  "sort": {
+    "uk": "Маєр Кетрін",
+    "en": "Maher Katherine"
+  },
+  "aliases": [
+    "Кэтрин Мэр",
+    "Кетрін Мейгер"
+  ],
+  "role": {
+    "uk": "американська менеджерка, президентка й генеральна директорка NPR",
+    "en": "American executive, president and CEO of NPR"
+  },
+  "summary": {
+    "uk": "Колишня очільниця Фонду Вікімедіа, з 2024 року керує NPR у час, коли громадське мовлення США втратило федеральне фінансування.",
+    "en": "Former head of the Wikimedia Foundation who has led NPR since 2024, as US public broadcasting lost federal funding."
+  },
+  "bio": {
+    "uk": "Кетрін Маєр з 2016 до 2021 року очолювала Фонд Вікімедіа, який підтримує Вікіпедію. У березні 2024 року стала президенткою й генеральною директоркою NPR.\n\nПісля того як Конгрес 2025 року відкликав 1,1 мільярда доларів на громадське мовлення, пані Кетрін попереджала, що за рік може закритися 70–80 радіостанцій, і обіцяла, що NPR підтримуватиме місцеві станції.",
+    "en": "Katherine Maher led the Wikimedia Foundation, which supports Wikipedia, from 2016 to 2021. In March 2024 she became president and CEO of NPR.\n\nAfter Congress clawed back $1.1 billion for public broadcasting in 2025, she warned that 70 to 80 radio stations could close within a year and promised NPR would support local stations."
+  },
+  "facts": [
+    [
+      "Посада",
+      "президентка й гендиректорка NPR (з 2024)"
+    ],
+    [
+      "Раніше",
+      "гендиректорка Фонду Вікімедіа (2016–2021)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Gizmodo: Nonprofit behind NPR and PBS votes to shut down",
+      "url": "https://gizmodo.com/nonprofit-behind-npr-and-pbs-votes-to-shut-down-after-trump-killed-funding-2000705671"
+    },
+    {
+      "title": "Axios: Corporation for Public Broadcasting to shut down",
+      "url": "https://www.axios.com/2025/08/01/cpb-npr-pbs-corporation-public-broadcasting"
+    },
+    {
+      "title": "Вікіпедія: Katherine Maher",
+      "url": "https://en.wikipedia.org/wiki/Katherine_Maher"
+    },
+    {
+      "title": "ProMedia: Трамп проти преси: хто виграв, хто програв, а хто домовився",
+      "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
+    }
+  ],
+  "updated": "2026-11-28",
+  "photo": {
+    "wiki": [
+      "en:Katherine Maher"
+    ]
+  }
+}
