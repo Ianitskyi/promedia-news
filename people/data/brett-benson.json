@@ -1,0 +1,53 @@
+{
+ "slug": "brett-benson",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Бретт Бенсон",
+  "en": "Brett Benson"
+ },
+ "sort": {
+  "uk": "Бенсон Бретт",
+  "en": "Benson Brett"
+ },
+ "aliases": [
+  "Brett Benson"
+ ],
+ "role": {
+  "uk": "доцент політології та азійських студій, Вандербільтський університет (США)",
+  "en": "associate professor of political science and Asian studies, Vanderbilt University (US)",
+  "de": "außerordentlicher Professor für Politikwissenschaft und Asienstudien, Vanderbilt University (USA)"
+ },
+ "summary": {
+  "uk": "Досліджує використання штучного інтелекту в китайських інформаційних операціях.",
+  "en": "Researches the use of artificial intelligence in Chinese information operations.",
+  "de": "Erforscht den Einsatz künstlicher Intelligenz in chinesischen Informationsoperationen."
+ },
+ "bio": {
+  "uk": "Бретт Бенсон — доцент політології та азійських студій Вандербільтського університету (США). Разом із тайванською організацією Doublethink Lab його команда досліджувала китайські дезінформаційні кампанії зі штучним інтелектом перед місцевими виборами на Тайвані 2026 року.\n\nУ листопаді 2026 року ПроМедіа цитувало його пояснення, як синтетичні персонажі місяцями постять неполітичний контент, перш ніж перейти до політики.",
+  "en": "Brett Benson is an associate professor of political science and Asian studies at Vanderbilt University (US). Together with the Taiwanese organisation Doublethink Lab, his team studied AI-driven Chinese disinformation campaigns ahead of Taiwan's 2026 local elections.\n\nIn November 2026 ProMedia quoted his explanation of how synthetic personas post nonpolitical content for months before turning to politics."
+ },
+ "facts": [],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Brett Benson"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Taipei Times: US report warns of Chinese AI persona tactics targeting Taiwan elections (2026)",
+   "url": "https://www.taipeitimes.com/News/front/archives/2026/11/26/2003868404"
+  },
+  {
+   "title": "Asia Daily: China Targets Threads as AI Influence Campaigns Confront Taiwan's Local Elections (2026)",
+   "url": "https://asiadaily.org/news/20817/"
+  },
+  {
+   "title": "ПроМедіа: Спершу котики, потім політика. Китай використовує Threads перед виборами на Тайвані",
+   "url": "https://news.promedia.report/article/spershu-kotyky-potim-polityka-kytai-vykorystovuie-threads-pered-vyboramy-na-taivani"
+  }
+ ],
+ "updated": "2026-11-29"
+}

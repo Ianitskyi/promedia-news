@@ -701,6 +701,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "brett-benson",
+    "tag": "Бретт Бенсон",
+    "aliases": [
+      "Brett Benson"
+    ],
+    "name": {
+      "uk": "Бретт Бенсон",
+      "en": "Brett Benson"
+    },
+    "role": {
+      "uk": "доцент політології та азійських студій, Вандербільтський університет (США)",
+      "en": "associate professor of political science and Asian studies, Vanderbilt University (US)",
+      "de": "außerordentlicher Professor für Politikwissenschaft und Asienstudien, Vanderbilt University (USA)"
+    },
+    "summary": {
+      "uk": "Досліджує використання штучного інтелекту в китайських інформаційних операціях.",
+      "en": "Researches the use of artificial intelligence in Chinese information operations.",
+      "de": "Erforscht den Einsatz künstlicher Intelligenz in chinesischen Informationsoperationen."
+    }
+  },
+  {
     "slug": "brooke-borel",
     "tag": "Брук Борел",
     "aliases": [],
@@ -3741,6 +3762,29 @@ export const PEOPLE = [
     "summary": {
       "uk": "Відповідає за Україну в міжнародній організації «Репортери без кордонів» (RSF).",
       "en": "Responsible for Ukraine at Reporters Without Borders (RSF)."
+    }
+  },
+  {
+    "slug": "puma-shen",
+    "tag": "Пума Шень",
+    "aliases": [
+      "Puma Shen",
+      "Шень Бо-ян",
+      "沈伯洋"
+    ],
+    "name": {
+      "uk": "Пума Шень",
+      "en": "Puma Shen"
+    },
+    "role": {
+      "uk": "тайванський депутат, дослідник дезінформації, співзасновник Doublethink Lab і Kuma Academy",
+      "en": "Taiwanese legislator, disinformation researcher, co-founder of Doublethink Lab and Kuma Academy",
+      "de": "Taiwanischer Abgeordneter, Desinformationsforscher, Mitgründer von Doublethink Lab und Kuma Academy"
+    },
+    "summary": {
+      "uk": "Депутат парламенту Тайваню від Демократичної прогресивної партії, правник і дослідник дезінформації. Співзасновник Doublethink Lab і школи цивільної оборони Kuma Academy. 2026 року балотувався на посаду мера Тайбея.",
+      "en": "A Democratic Progressive Party member of Taiwan's parliament, lawyer and disinformation researcher. Co-founder of Doublethink Lab and the civil defence school Kuma Academy. Ran for mayor of Taipei in 2026.",
+      "de": "Abgeordneter der Demokratischen Fortschrittspartei im taiwanischen Parlament, Jurist und Desinformationsforscher. Mitgründer von Doublethink Lab und der Zivilschutzschule Kuma Academy. Kandidierte 2026 für das Bürgermeisteramt von Taipeh."
     }
   },
   {

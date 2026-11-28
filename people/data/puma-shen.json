@@ -1,0 +1,69 @@
+{
+ "slug": "puma-shen",
+ "group": "intl",
+ "country": "Тайвань",
+ "kind": "other",
+ "name": {
+  "uk": "Пума Шень",
+  "en": "Puma Shen"
+ },
+ "sort": {
+  "uk": "Шень Пума",
+  "en": "Shen Puma"
+ },
+ "aliases": [
+  "Puma Shen",
+  "Шень Бо-ян",
+  "沈伯洋"
+ ],
+ "role": {
+  "uk": "тайванський депутат, дослідник дезінформації, співзасновник Doublethink Lab і Kuma Academy",
+  "en": "Taiwanese legislator, disinformation researcher, co-founder of Doublethink Lab and Kuma Academy",
+  "de": "Taiwanischer Abgeordneter, Desinformationsforscher, Mitgründer von Doublethink Lab und Kuma Academy"
+ },
+ "summary": {
+  "uk": "Депутат парламенту Тайваню від Демократичної прогресивної партії, правник і дослідник дезінформації. Співзасновник Doublethink Lab і школи цивільної оборони Kuma Academy. 2026 року балотувався на посаду мера Тайбея.",
+  "en": "A Democratic Progressive Party member of Taiwan's parliament, lawyer and disinformation researcher. Co-founder of Doublethink Lab and the civil defence school Kuma Academy. Ran for mayor of Taipei in 2026.",
+  "de": "Abgeordneter der Demokratischen Fortschrittspartei im taiwanischen Parlament, Jurist und Desinformationsforscher. Mitgründer von Doublethink Lab und der Zivilschutzschule Kuma Academy. Kandidierte 2026 für das Bürgermeisteramt von Taipeh."
+ },
+ "bio": {
+  "uk": "Пума Шень — тайванський правник, доцент Національного університету Тайбея і дослідник дезінформації. Він очолював Doublethink Lab — неприбуткову організацію, яка досліджує китайські інформаційні операції, і заснував школу цивільної оборони Kuma Academy. Наприкінці 2023 року пішов із Doublethink Lab, щоб балотуватися до парламенту, і став депутатом від Демократичної прогресивної партії.\n\nУ жовтні 2025 року поліція китайського міста Чунцін відкрила проти пана Пуми справу про «сепаратизм» через Kuma Academy. Human Rights Watch назвала її політично вмотивованою.\n\n2026 року він балотувався на посаду мера Тайбея й 28 листопада програв чинному меру Цзяну Ваньаню. Перед виборами в мережі, як писало видання Asia Daily, поширювали сфабриковані зображення й синтетичне аудіо про нього. ПроМедіа писало про це в новині про китайські операції в Threads.",
+  "en": "Puma Shen is a Taiwanese lawyer, associate professor at National Taipei University and disinformation researcher. He chaired Doublethink Lab, a non-profit that studies Chinese information operations, and founded the civil defence school Kuma Academy. In late 2023 he left Doublethink Lab to run for parliament and became a Democratic Progressive Party legislator.\n\nIn October 2025 police in the Chinese city of Chongqing opened a 'separatism' case against Mr Shen over Kuma Academy. Human Rights Watch called it politically motivated.\n\nIn 2026 he ran for mayor of Taipei and on 28 November lost to the incumbent, Chiang Wan-an. Before the election, Asia Daily reported, fabricated images and synthetic audio about him circulated online. ProMedia covered this in its story on Chinese operations on Threads."
+ },
+ "facts": [],
+ "photo": {
+  "wiki": [
+   "en:Puma Shen"
+  ],
+  "check": [
+   "Shen"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Doublethink Lab: Statement regarding political participation of our team members (2023)",
+   "url": "https://medium.com/doublethinklab/statement-regarding-political-participation-of-our-team-members-c6d6831ff812"
+  },
+  {
+   "title": "Brookings: Puma Shen",
+   "url": "https://www.brookings.edu/people/puma-shen/"
+  },
+  {
+   "title": "Human Rights Watch: China: Dubious Criminal Investigation of Taiwanese Legislator (2025)",
+   "url": "https://www.hrw.org/news/2025/10/31/china-dubious-criminal-investigation-of-taiwanese-legislator"
+  },
+  {
+   "title": "Taipei Times: Chiang Wan-an wins re-election bid in Taipei (2026)",
+   "url": "https://www.taipeitimes.com/News/taiwan/archives/2026/11/29/2003868583"
+  },
+  {
+   "title": "Asia Daily: China Targets Threads as AI Influence Campaigns Confront Taiwan's Local Elections (2026)",
+   "url": "https://asiadaily.org/news/20817/"
+  },
+  {
+   "title": "ПроМедіа: Спершу котики, потім політика. Китай використовує Threads перед виборами на Тайвані",
+   "url": "https://news.promedia.report/article/spershu-kotyky-potim-polityka-kytai-vykorystovuie-threads-pered-vyboramy-na-taivani"
+  }
+ ],
+ "updated": "2026-11-29"
+}
