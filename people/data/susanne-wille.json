@@ -1,0 +1,57 @@
+{
+ "slug": "susanne-wille",
+ "group": "intl",
+ "country": "Швейцарія",
+ "kind": "manager",
+ "name": {
+  "uk": "Сюзанне Вілле",
+  "en": "Susanne Wille"
+ },
+ "sort": {
+  "uk": "Вілле Сюзанне",
+  "en": "Wille Susanne"
+ },
+ "role": {
+  "uk": "генеральна директорка швейцарського суспільного мовника SRG SSR",
+  "en": "Director General of the Swiss public broadcaster SRG SSR"
+ },
+ "summary": {
+  "uk": "Генеральна директорка швейцарського суспільного мовника SRG SSR.",
+  "en": "Director General of the Swiss public broadcaster SRG SSR."
+ },
+ "bio": {
+  "uk": "Сюзанне Вілле — генеральна директорка швейцарського суспільного мовника SRG SSR. 8 березня 2026 року швейцарці на референдумі відхилили ініціативу «200 франків досить», яка пропонувала майже вдвічі зменшити плату за мовника. Пані Сюзанне назвала результат твердим вотумом довіри до SRG SSR.",
+  "en": "Susanne Wille is Director General of the Swiss public broadcaster SRG SSR. On 8 March 2026 Swiss voters rejected the '200 francs is enough' initiative, which would have almost halved the broadcasting fee. Wille called the result a firm vote of confidence in SRG SSR."
+ },
+ "facts": [
+  [
+   "Організація",
+   "SRG SSR, Швейцарія"
+  ],
+  [
+   "Посада",
+   "генеральна директорка"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Susanne Wille"
+  ]
+ },
+ "sources": [
+  {
+   "title": "SRG SSR: The rejection of the initiative '200 francs is enough!'..., 08.03.2026",
+   "url": "https://www.srgssr.ch/en/news-media/news/the-rejection-of-the-initiative-200-francs-is-enough-marks-the-will-to-ensure-a-strong-srg-rooted-in-all-regions"
+  },
+  {
+   "title": "Swiss Revue: Vote of confidence for public broadcaster",
+   "url": "https://www.swisscommunity.org/en/news-media/swiss-revue/article/vote-of-confidence-for-public-broadcaster"
+  },
+  {
+   "title": "ПроМедіа: Чому чехи захищають свого суспільного мовника, а українці ні",
+   "url": "https://news.promedia.report/article/chomu-chekhy-zakhyshchaiut-svoho-suspilnoho-movnyka-a-ukraintsi-ni"
+  }
+ ],
+ "updated": "2026-11-29"
+}

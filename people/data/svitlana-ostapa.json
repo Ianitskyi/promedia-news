@@ -1,0 +1,57 @@
+{
+ "slug": "svitlana-ostapa",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Світлана Остапа",
+  "en": "Svitlana Ostapa"
+ },
+ "sort": {
+  "uk": "Остапа Світлана",
+  "en": "Ostapa Svitlana"
+ },
+ "role": {
+  "uk": "голова наглядової ради Суспільного",
+  "en": "Chair of Suspilne's Supervisory Board"
+ },
+ "summary": {
+  "uk": "Голова наглядової ради Національної суспільної телерадіокомпанії України (Суспільне).",
+  "en": "Chair of the Supervisory Board of Suspilne, Ukraine's National Public Broadcasting Company."
+ },
+ "bio": {
+  "uk": "Світлана Остапа — голова наглядової ради Суспільного. До наглядової ради вона входила з 19 січня 2017 до 12 січня 2021 року від фракції «Самопоміч», у 2021 році її обрали від фракції «Голос», а 2026 року переобрали. Пані Світлана вважає справедливим фінансування Суспільного у 2027 році на рівні 3,8 млрд грн.",
+  "en": "Svitlana Ostapa chairs Suspilne's Supervisory Board. She sat on the board from 19 January 2017 to 12 January 2021, nominated by the Samopomich faction; in 2021 she was elected from the Holos faction and was re-elected in 2026. She considers UAH 3.8 billion a fair level of funding for Suspilne in 2027."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Суспільне"
+  ],
+  [
+   "Посада",
+   "голова наглядової ради"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Svitlana Ostapa"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Суспільне: Svitlana Ostapa — Supervisory Board",
+   "url": "https://corp.suspilne.media/en/team/supervisory-board/54731-svitlana-ostapa/"
+  },
+  {
+   "title": "Детектор медіа: Єврокомісія закликала забезпечити належне фінансування Суспільного, 05.11.2026",
+   "url": "https://stv.detector.media/suspilna-korporatsiya/read/9557/2026-11-05-ievrokomisiya-zaklykala-zabezpechyty-nalezhne-finansuvannya-suspilnogo/"
+  },
+  {
+   "title": "ПроМедіа: Чому чехи захищають свого суспільного мовника, а українці ні",
+   "url": "https://news.promedia.report/article/chomu-chekhy-zakhyshchaiut-svoho-suspilnoho-movnyka-a-ukraintsi-ni"
+  }
+ ],
+ "updated": "2026-11-29"
+}

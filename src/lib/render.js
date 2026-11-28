@@ -604,7 +604,7 @@ const TAG_LABELS_DE = {
   "цифровізація": "Digitalisierung", "Збройні сили України": "Streitkräfte der Ukraine", "Німеччина": "Deutschland",
   "Норвегія": "Norwegen", "документальне кіно": "Dokumentarfilm", "релігія": "Religion", "капелани": "Militärseelsorger",
   "комунікації": "Kommunikation", "фіксери": "Fixer", "Атлас медіа": "Medienatlas", "реєстр медіа": "Medienregister",
-  "Нацрада": "Nationaler Rundfunkrat der Ukraine", "Чехія": "Tschechien", "Киргизстан": "Kirgisistan",
+  "Суспільне": "Suspilne", "Нацрада": "Nationaler Rundfunkrat der Ukraine", "Чехія": "Tschechien", "Киргизстан": "Kirgisistan",
   "соцмережі": "soziale Medien", "месенджери": "Messenger", "суспільні медіа": "öffentlich-rechtliche Medien", "свобода медіа": "Medienfreiheit",
   "відеоігри": "Videospiele", "медіабізнес": "Mediengeschäft", "НАБУ": "NABU (Nationales Antikorruptionsbüro)",
   "НБУ": "Nationalbank der Ukraine", "Мінцифри": "Ministerium für digitale Transformation",

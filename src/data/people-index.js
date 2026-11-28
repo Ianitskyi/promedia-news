@@ -2239,6 +2239,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jiri-hodac",
+    "tag": "Їржі Годач",
+    "aliases": [
+      "Їржі Ходач"
+    ],
+    "name": {
+      "uk": "Їржі Годач",
+      "en": "Jiří Hodač"
+    },
+    "role": {
+      "uk": "чеський журналіст, генеральний директор Чеського телебачення у 2000–2001 роках",
+      "en": "Czech journalist, Director General of Czech Television in 2000–2001"
+    },
+    "summary": {
+      "uk": "Чеський журналіст, колишній працівник BBC. Його призначення на чолі Чеського телебачення наприкінці 2000 року спричинило «телевізійну кризу» і масові протести.",
+      "en": "Czech journalist and former BBC employee whose appointment as head of Czech Television at the end of 2000 triggered the 'Czech TV crisis' and mass protests."
+    }
+  },
+  {
     "slug": "camilo-rodriguez-chaverri",
     "tag": "Каміло Родрігес Чаверрі",
     "aliases": [],
@@ -3034,6 +3053,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновниця незалежних видань Batumelebi і Netgazeti, лауреатка премії Сахарова 2025 року. Відбуває дворічне ув'язнення після суду, який RSF вважає несправедливим.",
       "en": "Founder of the independent outlets Batumelebi and Netgazeti and a 2025 Sakharov Prize laureate. Serving a two-year sentence after a trial RSF considers unfair."
+    }
+  },
+  {
+    "slug": "mykola-chernotytskyi",
+    "tag": "Микола Чернотицький",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Чернотицький",
+      "en": "Mykola Chernotytskyi"
+    },
+    "role": {
+      "uk": "голова правління Суспільного",
+      "en": "CEO of Suspilne, Ukraine's public broadcaster"
+    },
+    "summary": {
+      "uk": "Голова правління Національної суспільної телерадіокомпанії України (Суспільне).",
+      "en": "Chairman of the Board (CEO) of Suspilne, the National Public Broadcasting Company of Ukraine."
     }
   },
   {
@@ -3985,6 +4021,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "svitlana-ostapa",
+    "tag": "Світлана Остапа",
+    "aliases": [],
+    "name": {
+      "uk": "Світлана Остапа",
+      "en": "Svitlana Ostapa"
+    },
+    "role": {
+      "uk": "голова наглядової ради Суспільного",
+      "en": "Chair of Suspilne's Supervisory Board"
+    },
+    "summary": {
+      "uk": "Голова наглядової ради Національної суспільної телерадіокомпанії України (Суспільне).",
+      "en": "Chair of the Supervisory Board of Suspilne, Ukraine's National Public Broadcasting Company."
+    }
+  },
+  {
     "slug": "sevgil-musaieva",
     "tag": "Севгіль Мусаєва",
     "aliases": [],
@@ -4195,6 +4248,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керувала PEN America з 2013 до кінця 2024 року; від січня 2025 року очолює правозахисну організацію Freedom House.",
       "en": "Led PEN America from 2013 to the end of 2024; has headed the human rights organisation Freedom House since January 2025."
+    }
+  },
+  {
+    "slug": "susanne-wille",
+    "tag": "Сюзанне Вілле",
+    "aliases": [],
+    "name": {
+      "uk": "Сюзанне Вілле",
+      "en": "Susanne Wille"
+    },
+    "role": {
+      "uk": "генеральна директорка швейцарського суспільного мовника SRG SSR",
+      "en": "Director General of the Swiss public broadcaster SRG SSR"
+    },
+    "summary": {
+      "uk": "Генеральна директорка швейцарського суспільного мовника SRG SSR.",
+      "en": "Director General of the Swiss public broadcaster SRG SSR."
     }
   },
   {

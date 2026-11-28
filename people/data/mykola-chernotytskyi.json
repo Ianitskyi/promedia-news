@@ -1,0 +1,57 @@
+{
+ "slug": "mykola-chernotytskyi",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Микола Чернотицький",
+  "en": "Mykola Chernotytskyi"
+ },
+ "sort": {
+  "uk": "Чернотицький Микола",
+  "en": "Chernotytskyi Mykola"
+ },
+ "role": {
+  "uk": "голова правління Суспільного",
+  "en": "CEO of Suspilne, Ukraine's public broadcaster"
+ },
+ "summary": {
+  "uk": "Голова правління Національної суспільної телерадіокомпанії України (Суспільне).",
+  "en": "Chairman of the Board (CEO) of Suspilne, the National Public Broadcasting Company of Ukraine."
+ },
+ "bio": {
+  "uk": "Микола Чернотицький — голова правління Національної суспільної телерадіокомпанії України (Суспільне). Він неодноразово публічно говорив про недофінансування мовника: за його словами, 2024 року Суспільне отримало 1,85 млрд грн, або 32 % від суми, яку передбачає закон. У вересні 2025 року пан Микола заявив, що під час війни чесно було б фінансувати Суспільне за формулою 0,2 % видатків бюджету без урахування оборонних витрат.",
+  "en": "Mykola Chernotytskyi is Chairman of the Board (CEO) of Suspilne, Ukraine's National Public Broadcasting Company. He has repeatedly spoken publicly about the broadcaster's underfunding: according to him, in 2024 Suspilne received UAH 1.85 billion, or 32% of the amount required by law. In September 2025 he said that in wartime it would be fair to fund Suspilne at 0.2% of budget spending excluding defence."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Суспільне, Київ"
+  ],
+  [
+   "Посада",
+   "голова правління"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Mykola Chernotytskyi"
+  ]
+ },
+ "sources": [
+  {
+   "title": "ІМІ: Фінансування Суспільного на 2025 рік становитиме 2,175 млрд гривень",
+   "url": "https://imi.org.ua/news/finansuvannya-suspilnogo-na-2025-rik-sklade-2-175-mlrd-gryven-i65025"
+  },
+  {
+   "title": "Детектор медіа: Микола Чернотицький: Для нас важливо зберігати незалежність та неупередженість, 04.09.2025",
+   "url": "https://stv.detector.media/suspilna-korporatsiya/read/9021/2025-09-04-mykola-chernotytskyy-dlya-nas-vazhlyvo-zberigaty-nezalezhnist-ta-neuperedzhenist/"
+  },
+  {
+   "title": "ПроМедіа: Чому чехи захищають свого суспільного мовника, а українці ні",
+   "url": "https://news.promedia.report/article/chomu-chekhy-zakhyshchaiut-svoho-suspilnoho-movnyka-a-ukraintsi-ni"
+  }
+ ],
+ "updated": "2026-11-29"
+}

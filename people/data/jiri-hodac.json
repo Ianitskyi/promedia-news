@@ -1,0 +1,64 @@
+{
+ "slug": "jiri-hodac",
+ "group": "intl",
+ "country": "Чехія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Їржі Годач",
+  "en": "Jiří Hodač"
+ },
+ "sort": {
+  "uk": "Годач Їржі",
+  "en": "Hodac Jiri"
+ },
+ "aliases": [
+  "Їржі Ходач"
+ ],
+ "role": {
+  "uk": "чеський журналіст, генеральний директор Чеського телебачення у 2000–2001 роках",
+  "en": "Czech journalist, Director General of Czech Television in 2000–2001"
+ },
+ "summary": {
+  "uk": "Чеський журналіст, колишній працівник BBC. Його призначення на чолі Чеського телебачення наприкінці 2000 року спричинило «телевізійну кризу» і масові протести.",
+  "en": "Czech journalist and former BBC employee whose appointment as head of Czech Television at the end of 2000 triggered the 'Czech TV crisis' and mass protests."
+ },
+ "bio": {
+  "uk": "Їржі Годач — чеський журналіст, колишній працівник BBC. 20 грудня 2000 року політично призначена рада Чеського телебачення поставила його на посаду генерального директора; критики вважали його лояльним до Громадянської демократичної партії тодішнього голови парламенту Вацлава Клауса. Журналісти мовника не визнали нове керівництво й зайняли редакцію, а 3 січня 2001 року на Вацлавську площу в Празі вийшли близько 100 тисяч людей. 11 січня 2001 року пан Їржі подав у відставку.",
+  "en": "Jiří Hodač is a Czech journalist and former BBC employee. On 20 December 2000 the politically appointed Czech Television council named him Director General; critics saw him as loyal to the Civic Democratic Party of then speaker of parliament Václav Klaus. The broadcaster's journalists refused to recognise the new management and occupied the newsroom, and on 3 January 2001 about 100,000 people rallied on Wenceslas Square in Prague. Hodač resigned on 11 January 2001."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Чехія"
+  ],
+  [
+   "Посада",
+   "генеральний директор Чеського телебачення (2000–2001)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Jiří Hodač"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Attacks on the Press 2001: Czech Republic",
+   "url": "https://cpj.org/2002/03/attacks-on-the-press-2001-czech-republic.php"
+  },
+  {
+   "title": "Radio Prague: News, 4 January 2001",
+   "url": "https://english.radio.cz/node/8053000"
+  },
+  {
+   "title": "RFE/RL: Czech Republic: TV crisis, 16.01.2001",
+   "url": "https://www.rferl.org/a/1095528.html"
+  },
+  {
+   "title": "ПроМедіа: Чому чехи захищають свого суспільного мовника, а українці ні",
+   "url": "https://news.promedia.report/article/chomu-chekhy-zakhyshchaiut-svoho-suspilnoho-movnyka-a-ukraintsi-ni"
+  }
+ ],
+ "updated": "2026-11-29"
+}
