@@ -32,7 +32,7 @@
   // Нова мовна версія з'явилася — допишіть її сюди.
   var ALL = ["uk", "en", "crh", "de"];
   var SITES = {
-    "promedia.report": { langs: ALL },
+    "promedia.report": { langs: ALL.concat("pl") }, // польська поки лише на головній (28.11.2026)
     "news.promedia.report": { langs: ALL },
     "projects.promedia.report": { langs: ALL },
     "about.promedia.report": { langs: ALL },

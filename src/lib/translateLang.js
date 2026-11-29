@@ -1,0 +1,261 @@
+// Мови мережі після німецької (28.11.2026: польська; далі — французька) — один модуль на всі.
+// Німецька лишається у src/lib/translateDe.js без змін, щоб не зачепити те, що вже працює.
+//
+// Нова мова = запис у LANGUAGES (правила, нормалізація, примітка про ШІ) + колонки *_<код>
+// (міграція за зразком migrations/0037_polish.sql і scripts/ensure-language-columns.mjs).
+// Що саме перекладати автоматично, вирішує ENABLED: етапи вмикаються окремо (спершу проєкти, потім новини).
+// Ключ — той самий OPENAI_API_KEY, що й для німецької; модель — OPENAI_TRANSLATE_MODEL або OPENAI_MODEL.
+
+import { pinActiveSql } from "./pinning.js";
+
+const SETTLE_SQL = "datetime('now', '-2 hours')";
+const LOCK_MINUTES = 12;
+const RETRY_AFTER_HOURS = 6;
+const STATE_TABLE_SQL = "CREATE TABLE IF NOT EXISTS scheduler_state (key TEXT PRIMARY KEY, value TEXT)";
+const ERRORS_TABLE_SQL =
+  "CREATE TABLE IF NOT EXISTS translation_errors (kind TEXT NOT NULL, item_id INTEGER NOT NULL, lang TEXT NOT NULL, failed_at TEXT NOT NULL, error TEXT, PRIMARY KEY (kind, item_id, lang))";
+
+// Що перекладає cron. Етап PL 1/3 (28.11.2026): польська підготовлена, але автопереклад ВИМКНЕНИЙ.
+// Етап 2 вмикає projects, етап 3 — articles (з денним лімітом).
+export const ENABLED = {
+  pl: { projects: false, articles: false, maxItemsPerRun: 3 }
+};
+
+// ---------- Польська ----------
+// Назви міст — рішення Андрія Яніцького 27.11.2026: українська транслітерація польськими літерами
+// за лінією МЗС України (#CorrectUA), а не традиційні польські назви й не форми з російської.
+const PL_RULES = [
+  "You are a senior Polish-language news editor and translator for ProMedia, a Ukrainian NGO that publishes news about media, journalism and communications.",
+  "Translate the Ukrainian original into natural, idiomatic literary Polish in a clear journalistic register for Polish journalists, researchers, media-development organisations and donors.",
+  "An English version of the same text is attached as a reference only: follow its spelling of personal names, organisations and media brands, and its short explanations of Ukrainian realities. If the Ukrainian original and the English reference differ, the Ukrainian original wins.",
+  "Write Ukrainian personal names exactly as in the English reference (passport-style Latin, e.g. Andrii Ianitskyi); never re-transliterate them into Polish conventions. Media brands keep the spelling of their own logo (Texty.org.ua, Suspilne, Ukrainska Pravda).",
+  "Ukrainian place names follow the Ukrainian pronunciation written with Polish letters (the line of the Ministry of Foreign Affairs of Ukraine, #CorrectUA), NOT the traditional Polish exonyms and never forms derived from Russian: Kyjiw (not Kijów), Lwiw (not Lwów), Charkiw (not Charków), Odesa (not Odessa), Dnipro (the city; the river stays Dniepr), Mykołajiw, Zaporiżżia, Czernihiw, Czornobyl, Cherson, Krym, Ukraina. Decline them by Polish grammar: w Kyjiwie, z Kyjiwa, we Lwiwie, ze Lwiwa, w Charkiwie, z Charkiwa, w Odesie, z Odesy.",
+  "Crimea (Krym) is part of Ukraine; never describe it otherwise.",
+  "At the first mention, briefly explain Ukrainian institutions or realities a Polish reader may not know (e.g. „Suspilne, ukraiński nadawca publiczny”), as the English reference does. Keep such explanations short and add no new facts.",
+  "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „ukraiński portal Texty.org.ua”, „ukraińskie wydawnictwo …”) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
+  "ГО «ПроМедіа» / ProMedia is always „ProMedia” (the organisation: „ukraińska organizacja pozarządowa ProMedia”, later simply „ProMedia”). Keep „ProMedia Report” and other product names unchanged.",
+  "Use Polish quotation marks „…” in running text (nested: «…»). Use feminine forms for women's roles (dziennikarka, redaktorka naczelna, badaczka). For mixed groups use pair forms or neutral wording (dziennikarki i dziennikarze, środowisko medialne); never use gender stars or slashes.",
+  "Attribute sources in the sentence (who reports or says it), e.g. „…, informuje Texty.org.ua”.",
+  "Preserve Markdown exactly: headings, lists, blockquotes, tables, **bold**, *italics*, ==highlighted phrases== (keep the == markers around the corresponding Polish phrase), links [text](url) with unchanged URLs, images ![alt](url) with unchanged URLs (translate alt text and captions), embedded video lines and the notes block after a line with ---. Keep paragraph breaks.",
+  "Translate everything that is Ukrainian prose; leave no Ukrainian or Russian words except proper names already in Latin. Do not add, drop or soften facts, numbers, dates, quotes, links or legal caveats (allegations stay attributed: „rzekomo”, „według …”).",
+  "The excerpt is a Polish SEO teaser under 170 characters. If the Ukrainian excerpt is empty, write one from the text.",
+  "Return empty strings for fields whose Ukrainian source is empty."
+].join("\n");
+
+// Ендоніми замість польських традиційних і зросійщених назв, з відмінками.
+// Порядок важливий: довші форми — першими. \b у JS не знає польських літер, тож межу слова задаємо явно.
+const PL_PLACES = [
+  ["Kijowem", "Kyjiwem"], ["Kijowie", "Kyjiwie"], ["Kijowa", "Kyjiwa"], ["Kijowowi", "Kyjiwowi"], ["Kijów", "Kyjiw"],
+  ["Lwowem", "Lwiwem"], ["Lwowie", "Lwiwie"], ["Lwowa", "Lwiwa"], ["Lwowowi", "Lwiwowi"], ["Lwów", "Lwiw"],
+  ["Charkowem", "Charkiwem"], ["Charkowie", "Charkiwie"], ["Charkowa", "Charkiwa"], ["Charkowowi", "Charkiwowi"], ["Charków", "Charkiw"],
+  ["Odessą", "Odesą"], ["Odessie", "Odesie"], ["Odessy", "Odesy"], ["Odessę", "Odesę"], ["Odessa", "Odesa"],
+  ["Mikołajowie", "Mykołajiwie"], ["Mikołajowa", "Mykołajiwa"], ["Mikołajów", "Mykołajiw"],
+  ["Czernihowie", "Czernihiwie"], ["Czernihowa", "Czernihiwa"], ["Czernihów", "Czernihiw"],
+  ["Czarnobylu", "Czornobylu"], ["Czarnobyl", "Czornobyl"],
+  ["Zaporożu", "Zaporiżżi"], ["Zaporoża", "Zaporiżżia"], ["Zaporoże", "Zaporiżżia"],
+  ["Chersoniu", "Chersonie"], ["Chersonia", "Chersona"], ["Chersoń", "Cherson"],
+  ["Kiev", "Kyjiw"], ["Kiew", "Kyjiw"]
+];
+const PL_LETTER = "A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż";
+const PL_PLACE_RES = PL_PLACES.map(([from, to]) => [new RegExp(`(^|[^${PL_LETTER}])${from}(?![${PL_LETTER}])`, "g"), to]);
+
+// Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
+export function normalizePolish(text) {
+  let s = String(text || "");
+  for (const [re, to] of PL_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
+  return s
+    .replace(/\bYanitskyi\b/g, "Ianitskyi")
+    .trim();
+}
+
+export const LANGUAGES = {
+  pl: {
+    code: "pl",
+    name: "Polish",
+    rules: PL_RULES,
+    normalize: normalizePolish,
+    aiNote: "Tekst przetłumaczono z pomocą AI"
+  }
+};
+
+const ARTICLE_FIELDS = ["title", "excerpt", "body_md"];
+const PROJECT_FIELDS = ["title", "excerpt", "body_md", "work_md", "results_md", "partner", "donor", "period_label"];
+const keyOf = (col) => col.replace(/_([a-z])/g, (_, c) => c.toUpperCase());
+
+function schemaFor(cols) {
+  const properties = Object.fromEntries(cols.map((col) => [keyOf(col), { type: "string" }]));
+  return { type: "object", additionalProperties: false, required: cols.map(keyOf), properties };
+}
+
+function responseText(data) {
+  if (typeof data.output_text === "string") return data.output_text;
+  const chunks = [];
+  for (const item of data.output || []) {
+    for (const content of item.content || []) if (typeof content.text === "string") chunks.push(content.text);
+  }
+  return chunks.join("");
+}
+
+function coverMetaOf(row) {
+  try { const m = typeof row.cover_crop_data === "string" ? JSON.parse(row.cover_crop_data) : row.cover_crop_data; return m && typeof m === "object" ? m : {}; } catch { return {}; }
+}
+function coverCaptionOf(row) {
+  const c = coverMetaOf(row).caption;
+  return c && typeof c === "object" ? c : null;
+}
+
+export async function translateTo(env, lang, kind, source) {
+  const cfg = LANGUAGES[lang];
+  if (!cfg) throw new Error(`Unknown language ${lang}`);
+  const apiKey = String(env.OPENAI_API_KEY || "").trim();
+  if (!apiKey) throw new Error("OPENAI_API_KEY is not set");
+  let cols = kind === "project" ? PROJECT_FIELDS : ARTICLE_FIELDS;
+  const original = Object.fromEntries(cols.map((col) => [col, String(source[col] || "")]));
+  const english = Object.fromEntries(cols.map((col) => [col, String(source[`${col}_en`] || "")]));
+  const caption = kind === "article" ? coverCaptionOf(source) : null;
+  if (caption?.uk && !caption[lang]) {
+    cols = [...cols, "cover_caption"];
+    original.cover_caption = String(caption.uk);
+    english.cover_caption = String(caption.en || "");
+  }
+  const response = await fetch("https://api.openai.com/v1/responses", {
+    method: "POST",
+    headers: { "Authorization": `Bearer ${apiKey}`, "Content-Type": "application/json" },
+    body: JSON.stringify({
+      model: env.OPENAI_TRANSLATE_MODEL || env.OPENAI_MODEL || "gpt-5-mini",
+      store: false,
+      reasoning: { effort: "low" },
+      input: [
+        { role: "system", content: [{ type: "input_text", text: cfg.rules }] },
+        { role: "user", content: [{ type: "input_text", text: JSON.stringify({ kind, ukrainianOriginal: original, englishReference: english }) }] }
+      ],
+      text: { format: { type: "json_schema", name: `promedia_${kind}_${lang}`, strict: true, schema: schemaFor(cols) } }
+    })
+  });
+  const raw = await response.text();
+  let data = null;
+  try { data = raw ? JSON.parse(raw) : null; } catch { throw new Error(`OpenAI returned non-JSON (HTTP ${response.status})`); }
+  if (!response.ok) throw new Error(data?.error?.message || `OpenAI API ${response.status}`);
+  const parsed = JSON.parse(responseText(data));
+  const out = {};
+  for (const col of cols) out[`${col}_${lang}`] = original[col].trim() ? cfg.normalize(parsed[keyOf(col)]) : "";
+  if (!out[`title_${lang}`]) throw new Error(`Empty ${cfg.name} title`);
+  if (original.body_md.trim() && out[`body_md_${lang}`].length < original.body_md.length * 0.5) {
+    throw new Error(`${cfg.name} body looks truncated`);
+  }
+  return out;
+}
+
+const lockKey = (lang) => `${lang}_translate_lock`;
+async function takeLock(db, lang) {
+  await db.prepare(STATE_TABLE_SQL).run();
+  const row = await db.prepare("SELECT value FROM scheduler_state WHERE key = ?").bind(lockKey(lang)).first();
+  if (row?.value && Date.parse(row.value) > Date.now() - LOCK_MINUTES * 60 * 1000) return false;
+  await db.prepare(
+    "INSERT INTO scheduler_state (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value"
+  ).bind(lockKey(lang), new Date().toISOString()).run();
+  return true;
+}
+async function releaseLock(db, lang) {
+  await db.prepare("UPDATE scheduler_state SET value = '' WHERE key = ?").bind(lockKey(lang)).run();
+}
+
+const notFailedRecently = (kind, alias, lang) => `NOT EXISTS (SELECT 1 FROM translation_errors e WHERE e.kind = '${kind}' AND e.item_id = ${alias}.id AND e.lang = '${lang}' AND datetime(e.failed_at) > datetime('now', '-${RETRY_AFTER_HOURS} hours'))`;
+const needsSql = (alias, lang) => `(${alias}.title_${lang} IS NULL OR ${alias}.title_${lang} = '' OR ${alias}.${lang}_translated_at IS NULL OR datetime(${alias}.${lang}_translated_at) < datetime(COALESCE(${alias}.updated_at, ${alias}.published_at)))`;
+
+export async function pendingFor(db, lang, { projects = true, articles = true } = {}) {
+  if (!LANGUAGES[lang]) return null;
+  await db.prepare(ERRORS_TABLE_SQL).run();
+  if (projects) {
+    const project = await db.prepare(
+      `SELECT p.* FROM projects p WHERE p.publication_status = 'published' AND p.deleted_at IS NULL
+         AND ${needsSql("p", lang)}
+         AND datetime(COALESCE(p.updated_at, p.published_at, p.created_at)) <= ${SETTLE_SQL} AND ${notFailedRecently("project", "p", lang)}
+       ORDER BY p.id DESC LIMIT 1`
+    ).first().catch(() => null);
+    if (project) return { kind: "project", row: project };
+  }
+  if (articles) {
+    const article = await db.prepare(
+      `SELECT a.* FROM articles a WHERE a.status = 'published' AND a.deleted_at IS NULL
+         AND ${needsSql("a", lang)}
+         AND datetime(COALESCE(a.updated_at, a.published_at, a.created_at)) <= ${SETTLE_SQL} AND ${notFailedRecently("article", "a", lang)}
+       ORDER BY ${pinActiveSql("a.")} DESC, (a.card_style = 'hero') DESC, a.published_at DESC LIMIT 1`
+    ).first();
+    if (article) return { kind: "article", row: article };
+  }
+  return null;
+}
+
+// Перекладає до maxItems матеріалів однією мовою. Повертає перекладені slug.
+export async function runTranslation(env, lang, { projects = false, articles = false, maxItems = 3, budgetMs = 4 * 60 * 1000 } = {}) {
+  const db = env.DB;
+  if (!LANGUAGES[lang] || (!projects && !articles)) return [];
+  if (!String(env.OPENAI_API_KEY || "").trim()) return [];
+  if (!(await takeLock(db, lang))) return [];
+  const started = Date.now();
+  const done = [];
+  try {
+    for (let n = 0; n < maxItems && Date.now() - started < budgetMs; n++) {
+      const job = await pendingFor(db, lang, { projects, articles });
+      if (!job) break;
+      const { kind, row } = job;
+      const table = kind === "project" ? "projects" : "articles";
+      try {
+        const tr = await translateTo(env, lang, kind, row);
+        const captionCol = `cover_caption_${lang}`;
+        const caption = tr[captionCol];
+        delete tr[captionCol];
+        if (caption) {
+          const meta = coverMetaOf(row);
+          meta.caption = { ...(meta.caption || {}), [lang]: caption };
+          tr.cover_crop_data = JSON.stringify(meta);
+        }
+        const cols = Object.keys(tr);
+        // updated_at не чіпаємо: переклад — не редакційна правка.
+        await db.prepare(
+          `UPDATE ${table} SET ${cols.map((c) => `${c} = ?`).join(", ")}, ${lang}_translated_at = ? WHERE id = ?`
+        ).bind(...cols.map((c) => tr[c] || null), new Date().toISOString(), row.id).run();
+        await db.prepare("DELETE FROM translation_errors WHERE kind = ? AND item_id = ? AND lang = ?").bind(kind, row.id, lang).run();
+        done.push(row.slug);
+      } catch (err) {
+        await db.prepare(
+          "INSERT INTO translation_errors (kind, item_id, lang, failed_at, error) VALUES (?, ?, ?, ?, ?) ON CONFLICT(kind, item_id, lang) DO UPDATE SET failed_at = excluded.failed_at, error = excluded.error"
+        ).bind(kind, row.id, lang, new Date().toISOString(), String(err?.message || err).slice(0, 500)).run();
+        console.error(`${lang}-translate`, kind, row.slug, err?.message || err);
+        if (/api key|quota|billing|insufficient|401|429/i.test(String(err?.message || ""))) break;
+      }
+    }
+  } finally {
+    await releaseLock(db, lang);
+  }
+  return done;
+}
+
+// Для cron: усі мови, для яких щось увімкнено в ENABLED. Поки все вимкнено — нічого не робить і не читає D1.
+export async function runLanguageTranslations(env, enabled = ENABLED) {
+  const out = {};
+  for (const [lang, cfg] of Object.entries(enabled)) {
+    if (!cfg || (!cfg.projects && !cfg.articles)) continue;
+    out[lang] = await runTranslation(env, lang, { projects: !!cfg.projects, articles: !!cfg.articles, maxItems: cfg.maxItemsPerRun || 3 });
+  }
+  return out;
+}
+
+export async function languageStatus(db, lang) {
+  if (!LANGUAGES[lang]) return { error: "unknown language" };
+  await db.prepare(ERRORS_TABLE_SQL).run();
+  const count = (table, where) => db.prepare(
+    `SELECT COUNT(*) AS total, SUM(CASE WHEN title_${lang} IS NOT NULL AND title_${lang} != '' THEN 1 ELSE 0 END) AS done FROM ${table} WHERE ${where}`
+  ).first().catch(() => null);
+  const a = await count("articles", "status = 'published' AND deleted_at IS NULL");
+  const p = await count("projects", "publication_status = 'published' AND deleted_at IS NULL");
+  const errors = (await db.prepare("SELECT kind, item_id, failed_at, error FROM translation_errors WHERE lang = ? ORDER BY failed_at DESC LIMIT 10").bind(lang).all()).results || [];
+  return {
+    lang,
+    enabled: ENABLED[lang] || null,
+    articles: { total: a?.total || 0, translated: a?.done || 0 },
+    projects: { total: p?.total || 0, translated: p?.done || 0 },
+    errors
+  };
+}

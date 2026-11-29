@@ -15,6 +15,7 @@
 - Production route: `news.promedia.report/*`.
 - Основна мова — українська; англійська й кримськотатарська — через префікс шляху `/en/…` і `/crh/…` (старі адреси з `?lang=` переадресовуються 301).
 - Німецька (з 26.11.2026) — префікс `/de/…` у Новинах, Проєктах і «Про нас». Перекладає ШІ автоматично (див. розділ «Німецька версія»).
+- Польська (з 29.11.2026, етапами) — префікс `/pl/…`. Поки є лише головна `promedia.report/pl/` і `/pl/support/` (див. розділ «Польська версія»).
 - Правила кримськотатарського перекладу — `docs/CRIMEAN_TATAR_TRANSLATION_RULES.md` (канонічні для всієї мережі; ШІ-помічник `src/lib/articleAssist.js` має відповідати їм).
 
 ## 2. Архітектура
@@ -211,14 +212,57 @@ admin credentials через змінні середовища. Не запус�
   (`src/lib/render.js`); без нього тег показується англійською.
 - «Про нас»: німецький текст — список `DE` у `about-site/build-translations.py` (той самий порядок, що й `T`).
 
+## Польська версія (29.11.2026, етапами)
+
+План: етап 1 — основа + головна (зроблено 29.11.2026); етап 2 — проєкти й «Про нас»; етап 3 — новини з денним
+лімітом архіву (щоб пошуковики не сприйняли масову появу машинних сторінок як «scaled content»). Далі так само — французька.
+
+- Інфраструктура: колонки `*_pl` і `pl_translated_at` в `articles` і `projects` (`migrations/0037_polish.sql`;
+  у production їх додає `scripts/ensure-language-columns.mjs pl` під час деплою воркера).
+- Автопереклад: `src/lib/translateLang.js` — один модуль для мов після німецької (правила кожної мови окремо в
+  `LANGUAGES`, нормалізація `normalizePolish`). Німецька лишається в `src/lib/translateDe.js` без змін.
+  Що перекладає cron, задає `ENABLED` у тому ж файлі; **на етапі 1 польська вимкнена** (`projects: false, articles: false`).
+  Ліміт — `maxItemsPerRun` (3). Стан: `GET /api/translation-status?lang=pl` або Actions → «Language status» (параметр `pl`).
+- Головна: `main-site/build-pl.py` будує `static/pl/index.html` і `static/pl/support/index.html` з англійських
+  (запускати після кожної зміни `static/en/index.html` чи `static/en/support/index.html`, як і `build-de.py`).
+  Розділи без польської (новини, проєкти, «Про нас», умови пожертви, приватність) ведуть на англійську версію.
+  Блок новин на польській головній поки показує англійські новини (`public/js/promedia-featured-news.js`).
+- Перемикач мов: «Polski» — `LANG_NAMES`, тексти `L.pl` і `PL_HOSTS` у `public/js/promedia-global-shell.js`.
+  Польська показується лише на сайтах із `PL_HOSTS` (зараз — головна) і лише на сторінках, що мають `hreflang="pl"`
+  (або зовсім без hreflang). Новий сайт польською = допишіть хост у `PL_HOSTS`.
+- Автовибір мови першого візиту: `pl` у `SITE_LANGUAGES` (`main-site/static-worker.js`) і в `SITES["promedia.report"]`
+  (`public/js/promedia-language-suggest.js`); на сайтах без польської поляк, як і раніше, бачить українську.
+- hreflang `pl` і sitemap — лише для справді перекладених сторінок (зараз `/pl/` і `/pl/support/`).
+
+### Правила польської (для ШІ й ручних перекладів)
+
+- Літературна польська, журналістський стиль для польських журналістів, дослідників, донорів.
+- Українські імена — як в англійській версії (паспортна латиниця): Andrii Ianitskyi, не Andrij Janićkyj.
+- **Назви міст — рішення Андрія Яніцького 27.11.2026:** українська транслітерація польськими літерами за лінією
+  МЗС України (#CorrectUA, як Kyjiw у німецькій), а **не** традиційні польські назви й жодних форм, що походять
+  з російської: Kyjiw (не Kijów), Lwiw (не Lwów), Charkiw (не Charków), Odesa (не Odessa), Dnipro, Mykołajiw,
+  Zaporiżżia, Czernihiw, Czornobyl, Cherson, Krym, Ukraina. Відмінюємо за польською граматикою: w Kyjiwie, z Kyjiwa,
+  we Lwiwie, ze Lwiwa, w Charkiwie, z Charkiwa, w Odesie, z Odesy. Річка Дніпро лишається Dniepr.
+  `normalizePolish` виправляє Kijów/Kijowie/Kijowa, Lwów/Lwowie/Lwowa, Charków/Charkowie/Charkowa,
+  Odessa/Odessie/Odessy та ін. (тести — `tests/polish.test.mjs`).
+- Крим — частина України.
+- ГО «ПроМедіа» → «ProMedia» («ukraińska organizacja pozarządowa ProMedia», далі просто ProMedia).
+- При першій згадці українського медіа уточнюємо, що воно українське: «ukraiński portal Texty.org.ua»
+  (див. правило «Українські медіа в іншомовних версіях»).
+- Польські лапки „…” (вкладені — «…»).
+- Фемінативи для жінок: dziennikarka, redaktorka naczelna, badaczka; для змішаних груп — парні форми
+  (dziennikarki i dziennikarze) або нейтральні слова, без зірочок і скісних.
+- Не додавати й не прибирати фактів, чисел, дат, цитат, посилань і застережень.
+- Під перекладеним текстом — примітка «Tekst przetłumaczono z pomocą AI».
+
 ## Українські медіа в іншомовних версіях (правило Андрія Яніцького, 26.11.2026)
 
-- У версіях усіма мовами, крім української та кримськотатарської (зараз це EN і DE, надалі — будь-яка нова мова), при першій згадці уточнюємо, що медіа (видання, видавництво, редакція) українське: «the Ukrainian outlet Texty.org.ua», «das ukrainische Medium Texty.org.ua», «der ukrainische Verlag …». В українській і кримськотатарській — не пояснюємо: для цих читачів це вітчизняні медіа. Іноземним медіа така позначка не потрібна.
+- У версіях усіма мовами, крім української та кримськотатарської (зараз це EN, DE і PL, надалі — будь-яка нова мова), при першій згадці уточнюємо, що медіа (видання, видавництво, редакція) українське: «the Ukrainian outlet Texty.org.ua», «das ukrainische Medium Texty.org.ua», «der ukrainische Verlag …». В українській і кримськотатарській — не пояснюємо: для цих читачів це вітчизняні медіа. Іноземним медіа така позначка не потрібна.
 
 ## Назва ProMedia в українських текстах (правило Андрія Яніцького, 26.11.2026)
 
 - Перша згадка: українська назва в лапках, англійська в дужках — «ГО «ПроМедіа» (ProMedia)» або «громадська організація «ПроМедіа» (ProMedia)». Далі — лише ProMedia латинкою, без лапок.
-- В англійській, кримськотатарській і німецькій версіях — одразу ProMedia («the Ukrainian NGO ProMedia», «die ukrainische NGO ProMedia»).
+- В англійській, кримськотатарській, німецькій і польській версіях — одразу ProMedia («the Ukrainian NGO ProMedia», «die ukrainische NGO ProMedia», «ukraińska organizacja pozarządowa ProMedia»).
 
 ## Фото в тексті зі сторінки джерела (29.11.2026)
 

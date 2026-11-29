@@ -8,6 +8,7 @@ import { publishDueArticles, schedulerStatus } from "./lib/scheduler.js";
 import { handleInternalUpload } from "./lib/internalUpload.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
+import { runLanguageTranslations, languageStatus, LANGUAGES } from "./lib/translateLang.js";
 import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie } from "./lib/autoLanguage.js";
 
 // Мовні версії news.promedia.report і projects.promedia.report (перша — типова, без префікса).
@@ -90,8 +91,11 @@ async function handleRequest(request, env, ctx, url) {
       }
 
       // Стан німецького автоперекладу: скільки перекладено, останні помилки (без текстів).
+      // ?lang=pl — стан інших мов (src/lib/translateLang.js); без параметра — німецька, як і раніше.
       if (url.pathname === "/api/translation-status") {
-        return new Response(JSON.stringify(await germanStatus(env.DB)), {
+        const statusLang = url.searchParams.get("lang");
+        const status = statusLang && LANGUAGES[statusLang] ? await languageStatus(env.DB, statusLang) : await germanStatus(env.DB);
+        return new Response(JSON.stringify(status), {
           headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
         });
       }
@@ -180,6 +184,8 @@ async function scheduled(event, env, ctx) {
       ctx.waitUntil(runThreadsAutopost(env).catch(e => console.error("threads", e)));
       // Німецька версія: через 2 години після останньої правки (src/lib/translateDe.js).
       ctx.waitUntil(runGermanTranslation(env).catch(e => console.error("de-translate", e)));
+      // Інші мови (польська з 28.11.2026): лише те, що увімкнено в ENABLED (src/lib/translateLang.js).
+      ctx.waitUntil(runLanguageTranslations(env).catch(e => console.error("lang-translate", e)));
     }
     if (event.cron === "17 3 * * *") {
       ctx.waitUntil(refreshThreadsToken(env).catch(e => console.error("threads-token", e)));

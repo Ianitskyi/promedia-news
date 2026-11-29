@@ -1,0 +1,50 @@
+name: Language status
+
+# Діагностика мовних версій після німецької (28.11.2026: польська; далі — французька).
+# Запуск: Actions → Language status → Run workflow, мова (pl, fr…). Німецька — german-status.yml.
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Код мови (pl, fr)'
+        required: true
+        default: 'pl'
+
+permissions:
+  contents: read
+
+jobs:
+  status:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      LANG_CODE: ${{ github.event.inputs.lang }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Check language code
+        run: echo "$LANG_CODE" | grep -Eq '^[a-z]{2,3}$'
+      - name: Public status and pages
+        run: |
+          echo "== /api/translation-status?lang=$LANG_CODE"; curl -s "https://news.promedia.report/api/translation-status?lang=$LANG_CODE"; echo
+          for u in "https://promedia.report/$LANG_CODE/" "https://promedia.report/$LANG_CODE/support/" "https://news.promedia.report/$LANG_CODE/" "https://projects.promedia.report/$LANG_CODE/" "https://about.promedia.report/$LANG_CODE/"; do
+            code=$(curl -s -o /tmp/page.html -w "%{http_code} %{redirect_url}" --max-time 30 "$u")
+            echo "== $u -> $code $(grep -o '<html lang="[a-z]*"' /tmp/page.html | head -1) title: $(grep -o '<title>[^<]*' /tmp/page.html | head -1 | cut -c8-)"
+          done
+          echo "== hreflang on promedia.report/"; curl -s https://promedia.report/ | grep -o "hreflang=\"$LANG_CODE\"[^>]*" || true
+          echo "== sitemap"; curl -s https://promedia.report/sitemap.xml | grep "/$LANG_CODE/" || true
+          echo "== shell knows the language"; curl -s https://news.promedia.report/js/promedia-global-shell.js | grep -c "\"$LANG_CODE\"" || true
+      - name: D1 — translation state
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx wrangler d1 execute promedia-news --remote --command "SELECT name FROM pragma_table_info('articles') WHERE name LIKE '%_${LANG_CODE}' OR name = '${LANG_CODE}_translated_at'"
+          npx wrangler d1 execute promedia-news --remote --command "SELECT name FROM pragma_table_info('projects') WHERE name LIKE '%_${LANG_CODE}' OR name = '${LANG_CODE}_translated_at'"
+          npx wrangler d1 execute promedia-news --remote --command "SELECT COUNT(*) AS articles_total, SUM(CASE WHEN title_${LANG_CODE} IS NOT NULL AND title_${LANG_CODE} != '' THEN 1 ELSE 0 END) AS articles_translated FROM articles WHERE status = 'published' AND deleted_at IS NULL"
+          npx wrangler d1 execute promedia-news --remote --command "SELECT COUNT(*) AS projects_total, SUM(CASE WHEN title_${LANG_CODE} IS NOT NULL AND title_${LANG_CODE} != '' THEN 1 ELSE 0 END) AS projects_translated FROM projects WHERE publication_status = 'published' AND deleted_at IS NULL"
+          npx wrangler d1 execute promedia-news --remote --command "SELECT kind, item_id, failed_at, error FROM translation_errors WHERE lang = '${LANG_CODE}' ORDER BY failed_at DESC LIMIT 10"
