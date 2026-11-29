@@ -13,14 +13,23 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    if (url.pathname === "/news" || url.pathname.startsWith("/news/")) {
-      const suffix = url.pathname.replace(/^\/news/, "") || "/";
-      return Response.redirect("https://news.promedia.report" + suffix + url.search, 301);
-    }
-
-    if (url.pathname === "/projects" || url.pathname.startsWith("/projects/")) {
-      const suffix = url.pathname.replace(/^\/projects/, "") || "/";
-      return Response.redirect("https://projects.promedia.report" + suffix + url.search, 301);
+    // Старі адреси головного сайту (у т. ч. з мовним префіксом /en/, /crh/…) ведуть
+    // туди, де ці розділи живуть тепер. Раніше /en/projects/… і /contacts давали 404,
+    // а /projects/<slug> вело на неіснуючу адресу піддомену (Search Console, 30.11.2026).
+    const legacy = url.pathname.match(/^(?:\/(en|crh|de|pl|fr))?\/(news|projects|contacts)(\/.*)?$/);
+    if (legacy) {
+      const [, l = "", section, rest = ""] = legacy;
+      const lp = (supported) => (l && supported.includes(l) ? `/${l}` : l ? "/en" : "");
+      if (section === "news") {
+        return Response.redirect(`https://news.promedia.report${lp(["en", "crh", "de", "pl"])}${rest || "/"}${url.search}`, 301);
+      }
+      if (section === "contacts") {
+        return Response.redirect(`https://about.promedia.report${lp(["en", "crh", "de", "pl"])}/`, 301);
+      }
+      const base = `https://projects.promedia.report${lp(["en", "crh", "de", "pl"])}`;
+      const slug = rest.match(/^\/([A-Za-z0-9-]+)\/?$/);
+      if (slug && slug[1] !== "category") return Response.redirect(`${base}/project/${slug[1]}`, 301);
+      return Response.redirect(`${base}/`, 301);
     }
 
     const isPage = !/\.[a-z0-9]{2,5}$/i.test(url.pathname) || url.pathname.endsWith(".html");

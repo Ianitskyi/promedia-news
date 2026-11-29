@@ -149,6 +149,44 @@ export async function handleProjectsPublicRoute(request, env, url) {
   if (!isProjectsHost) return null;
 
   const baseUrl = "https://projects.promedia.report";
+  const prefix = lang === "uk" ? "" : `/${lang}`;
+
+  // Новини живуть лише на news.promedia.report. Раніше projects.promedia.report віддавав
+  // ті самі ~640 сторінок новин (статті, архів, розсилка) — Google бачив повні дублікати
+  // й відмовлявся їх індексувати (Search Console, 30.11.2026). Тепер — 301 на оригінал.
+  if (request.method === "GET" && (/^\/(article\/|archive(\/|$)|rozsylka(\/|$)|tag\/)/.test(path) || url.pathname === "/news-sitemap.xml")) {
+    return Response.redirect(`https://news.promedia.report${url.pathname}${url.search}`, 301);
+  }
+
+  // robots.txt і sitemap.xml саме проєктів (раніше тут віддавався sitemap новин).
+  if (url.pathname === "/robots.txt" && request.method === "GET") {
+    return new Response(`User-agent: *\nAllow: /\nDisallow: /admin\nDisallow: /api/admin/\n\nSitemap: ${baseUrl}/sitemap.xml\n`, {
+      headers: { "Content-Type": "text/plain; charset=utf-8", "Cache-Control": "public, max-age=3600" }
+    });
+  }
+  if (url.pathname === "/sitemap.xml" && request.method === "GET") {
+    const { results } = await db.prepare("SELECT slug, published_at, updated_at, title_de, title_pl FROM projects WHERE publication_status = 'published' AND deleted_at IS NULL ORDER BY id DESC").all();
+    const esc = (v) => String(v || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+    const forLangs = (p, withDe, withPl) => ({ uk: `${baseUrl}${p}`, en: `${baseUrl}/en${p}`, crh: `${baseUrl}/crh${p}`, ...(withDe ? { de: `${baseUrl}/de${p}` } : {}), ...(withPl ? { pl: `${baseUrl}/pl${p}` } : {}) });
+    const entry = (urls, lastmod) => Object.values(urls).map((loc) => `<url>\n  <loc>${esc(loc)}</loc>${lastmod ? `\n  <lastmod>${esc(lastmod)}</lastmod>` : ""}${Object.entries(urls).map(([l, href]) => `\n  <xhtml:link rel="alternate" hreflang="${l}" href="${esc(href)}" />`).join("")}\n  <xhtml:link rel="alternate" hreflang="x-default" href="${esc(urls.uk)}" />\n</url>`).join("\n");
+    const day = (v) => { const d = new Date(v || ""); return Number.isNaN(d.getTime()) ? "" : d.toISOString().slice(0, 10); };
+    const parts = [entry(forLangs("/", true, results.some((p) => p.title_pl)), "")];
+    results.forEach((p) => parts.push(entry(forLangs(`/project/${p.slug}`, Boolean(p.title_de), Boolean(p.title_pl)), day(p.updated_at || p.published_at))));
+    return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${parts.join("\n")}\n</urlset>\n`, {
+      headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" }
+    });
+  }
+
+  // Старі адреси з promedia.report/projects/… приходять сюди як /<slug> і /category/<x>
+  // (без /project/) і давали 404. Ведемо на сторінку проєкту або на каталог.
+  if (request.method === "GET" && /^\/category\/[A-Za-z0-9-]+\/?$/.test(path)) {
+    return Response.redirect(`${baseUrl}${prefix}/`, 301);
+  }
+  const legacySlug = request.method === "GET" && path.match(/^\/([A-Za-z0-9-]+)\/?$/);
+  if (legacySlug && legacySlug[1] !== "project") {
+    const found = await db.prepare("SELECT slug FROM projects WHERE lower(slug) = lower(?) AND publication_status = 'published' AND deleted_at IS NULL").bind(legacySlug[1]).first();
+    if (found) return Response.redirect(`${baseUrl}${prefix}/project/${found.slug}`, 301);
+  }
   if (path === "/" && request.method === "GET") {
     // The projects site is the complete catalogue. The four selected cards are
     // reserved for the main ProMedia homepage, which reads the public API.
