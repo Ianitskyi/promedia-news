@@ -200,7 +200,7 @@ DE = [
 ]
 
 # Polish, in the same order as T (29.11.2026). Polish rules: CLAUDE_CODE_NEWS_EDITING.md, «Польська версія»
-# (Kyjiw, Lwiw, Odesa, Iwano-Frankiwsk; „…” quotes; personal names as in English).
+# (Kijów, Lwów, Odessa, Iwano-Frankiwsk — official Polish names, KSNG; „…” quotes; personal names as in English).
 PL = [
     'Ukraińska organizacja pozarządowa ProMedia rozwija niezależne media i komunikację w Ukrainie: badania, narzędzia oparte na otwartych danych, szkolenia. Kim jesteśmy, wyniki, projekty, zespół.',
     'Wzmacniamy media i organizacje społeczeństwa obywatelskiego: rozwój mediów, badania, komunikacja, szkolenia.',
@@ -215,11 +215,11 @@ PL = [
     'Nasze pierwsze narzędzia online do badania rynku medialnego i edukacji dziennikarskiej',
     'Uruchamiamy Ranking ukraińskich kierunków dziennikarskich, Mapę społeczności medialnych i Atlas mediów.',
     'Prowadzimy cztery warsztaty dla dziennikarek, dziennikarzy i przedstawicieli organizacji społeczeństwa obywatelskiego oraz realizujemy wspólne projekty z IWPR i Regional Press Development Institute (RPDI).',
-    'Odpowiada za rozwój organizacyjny i fundraising. Menedżer mediów i komunikacji. Wcześniej kierował komunikacją Państwowej Służby Zatrudnienia Ukrainy, rozwojem platform cyfrowych w kanale telewizyjnym Espreso TV, a także Centrum Dziennikarstwa Kyiv School of Economics i Niezależnym Związkiem Zawodowym Mediów w Kyjiwie.',
-    'Odpowiada za rozwój organizacyjny i przestrzeganie standardów etycznych i zawodowych. Redaktorka i dziennikarka z 20-letnim doświadczeniem. Kierowała projektami charytatywnymi i dużymi wydarzeniami. Współzałożycielka Military Film Week w Odesie.',
+    'Odpowiada za rozwój organizacyjny i fundraising. Menedżer mediów i komunikacji. Wcześniej kierował komunikacją Państwowej Służby Zatrudnienia Ukrainy, rozwojem platform cyfrowych w kanale telewizyjnym Espreso TV, a także Centrum Dziennikarstwa Kyiv School of Economics i Niezależnym Związkiem Zawodowym Mediów w Kijowie.',
+    'Odpowiada za rozwój organizacyjny i przestrzeganie standardów etycznych i zawodowych. Redaktorka i dziennikarka z 20-letnim doświadczeniem. Kierowała projektami charytatywnymi i dużymi wydarzeniami. Współzałożycielka Military Film Week w Odessie.',
     'Odpowiada w zespole za copywriting i storytelling. Dziennikarka i redaktorka z doświadczeniem w tematyce biznesu, gospodarki i finansów. Ma wieloletnie doświadczenie w czołowych mediach biznesowych, m.in. Forbes Ukraine i Interfax-Ukraine.',
     'Zajmuje się mediami społecznościowymi i kreatywnymi treściami wideo. Ma doświadczenie w komunikacji, produkcji wideo i projektowaniu. Łączy umiejętności od tworzenia stylu wizualnego po pracę z ludzkimi historiami, aby praca organizacji była bliższa i bardziej zrozumiała dla odbiorców.',
-    'Odpowiada za procesy komunikacyjne w organizacji. Wcześniej pracowała jako copywriterka na Uniwersytecie Króla Daniela (Iwano-Frankiwsk); obecnie jest specjalistką ds. komunikacji w Centrum Kariery Studentów Ukraińskiego Uniwersytetu Katolickiego (Lwiw).',
+    'Odpowiada za procesy komunikacyjne w organizacji. Wcześniej pracowała jako copywriterka na Uniwersytecie Króla Daniela (Iwano-Frankiwsk); obecnie jest specjalistką ds. komunikacji w Centrum Kariery Studentów Ukraińskiego Uniwersytetu Katolickiego (Lwów).',
     'ProMedia apeluje do rządu i parlamentu o przeznaczenie 3,9 mld hrywien na Suspilne w budżecie na 2027 rok',
     'ProMedia wzywa do wyjaśnienia okoliczności zatrzymania dziennikarzy: Mykhailo Tkach i Yaroslav Bondarenko',
     'Apel ProMedia do rządu i parlamentu',

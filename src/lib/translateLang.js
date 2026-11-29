@@ -22,14 +22,14 @@ export const ENABLED = {
 };
 
 // ---------- Польська ----------
-// Назви міст — рішення Андрія Яніцького 27.11.2026: українська транслітерація польськими літерами
-// за лінією МЗС України (#CorrectUA), а не традиційні польські назви й не форми з російської.
+// Назви міст — рішення Андрія Яніцького 29.11.2026: офіційні польські назви, як їх зараз пише Польща
+// (рекомендації KSNG): Kijów, Lwów, Charków, Odessa. (27.11 було Kyjiw/Lwiw — скасовано.)
 const PL_RULES = [
   "You are a senior Polish-language news editor and translator for ProMedia, a Ukrainian NGO that publishes news about media, journalism and communications.",
   "Translate the Ukrainian original into natural, idiomatic literary Polish in a clear journalistic register for Polish journalists, researchers, media-development organisations and donors.",
   "An English version of the same text is attached as a reference only: follow its spelling of personal names, organisations and media brands, and its short explanations of Ukrainian realities. If the Ukrainian original and the English reference differ, the Ukrainian original wins.",
   "Write Ukrainian personal names exactly as in the English reference (passport-style Latin, e.g. Andrii Ianitskyi); never re-transliterate them into Polish conventions. Media brands keep the spelling of their own logo (Texty.org.ua, Suspilne, Ukrainska Pravda).",
-  "Ukrainian place names follow the Ukrainian pronunciation written with Polish letters (the line of the Ministry of Foreign Affairs of Ukraine, #CorrectUA), NOT the traditional Polish exonyms and never forms derived from Russian: Kyjiw (not Kijów), Lwiw (not Lwów), Charkiw (not Charków), Odesa (not Odessa), Dnipro (the city; the river stays Dniepr), Mykołajiw, Zaporiżżia, Czernihiw, Czornobyl, Cherson, Krym, Ukraina. Decline them by Polish grammar: w Kyjiwie, z Kyjiwa, we Lwiwie, ze Lwiwa, w Charkiwie, z Charkiwa, w Odesie, z Odesy.",
+  "Ukrainian place names: use the official Polish names recommended by the Polish Commission on Standardization of Geographical Names Outside Poland (KSNG), as Polish media and institutions write them today: Kijów, Lwów, Charków, Odessa, Dniepr (the city and the river), Mikołajów, Zaporoże, Czernihów, Czarnobyl, Chersoń, Iwano-Frankiwsk, Krym, Ukraina; decline them by Polish grammar (w Kijowie, z Kijowa, we Lwowie, ze Lwowa, w Charkowie, w Odessie). For places without a Polish exonym, transliterate the Ukrainian name into Polish letters. Never use names imposed by Russia (Soviet or occupation names) or Russian spellings of places without a Polish exonym.",
   "Crimea (Krym) is part of Ukraine; never describe it otherwise.",
   "At the first mention, briefly explain Ukrainian institutions or realities a Polish reader may not know (e.g. „Suspilne, ukraiński nadawca publiczny”), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „ukraiński portal Texty.org.ua”, „ukraińskie wydawnictwo …”) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
@@ -42,19 +42,17 @@ const PL_RULES = [
   "Return empty strings for fields whose Ukrainian source is empty."
 ].join("\n");
 
-// Ендоніми замість польських традиційних і зросійщених назв, з відмінками.
+// Польські назви (KSNG) замість транслітерації з української та англійських форм, з відмінками.
 // Порядок важливий: довші форми — першими. \b у JS не знає польських літер, тож межу слова задаємо явно.
 const PL_PLACES = [
-  ["Kijowem", "Kyjiwem"], ["Kijowie", "Kyjiwie"], ["Kijowa", "Kyjiwa"], ["Kijowowi", "Kyjiwowi"], ["Kijów", "Kyjiw"],
-  ["Lwowem", "Lwiwem"], ["Lwowie", "Lwiwie"], ["Lwowa", "Lwiwa"], ["Lwowowi", "Lwiwowi"], ["Lwów", "Lwiw"],
-  ["Charkowem", "Charkiwem"], ["Charkowie", "Charkiwie"], ["Charkowa", "Charkiwa"], ["Charkowowi", "Charkiwowi"], ["Charków", "Charkiw"],
-  ["Odessą", "Odesą"], ["Odessie", "Odesie"], ["Odessy", "Odesy"], ["Odessę", "Odesę"], ["Odessa", "Odesa"],
-  ["Mikołajowie", "Mykołajiwie"], ["Mikołajowa", "Mykołajiwa"], ["Mikołajów", "Mykołajiw"],
-  ["Czernihowie", "Czernihiwie"], ["Czernihowa", "Czernihiwa"], ["Czernihów", "Czernihiw"],
-  ["Czarnobylu", "Czornobylu"], ["Czarnobyl", "Czornobyl"],
-  ["Zaporożu", "Zaporiżżi"], ["Zaporoża", "Zaporiżżia"], ["Zaporoże", "Zaporiżżia"],
-  ["Chersoniu", "Chersonie"], ["Chersonia", "Chersona"], ["Chersoń", "Cherson"],
-  ["Kiev", "Kyjiw"], ["Kiew", "Kyjiw"]
+  ["Kyjiwem", "Kijowem"], ["Kyjiwie", "Kijowie"], ["Kyjiwa", "Kijowa"], ["Kyjiwowi", "Kijowowi"], ["Kyjiw", "Kijów"],
+  ["Lwiwem", "Lwowem"], ["Lwiwie", "Lwowie"], ["Lwiwa", "Lwowa"], ["Lwiwowi", "Lwowowi"], ["Lwiw", "Lwów"],
+  ["Charkiwem", "Charkowem"], ["Charkiwie", "Charkowie"], ["Charkiwa", "Charkowa"], ["Charkiwowi", "Charkowowi"], ["Charkiw", "Charków"],
+  ["Odesą", "Odessą"], ["Odesie", "Odessie"], ["Odesy", "Odessy"], ["Odesę", "Odessę"], ["Odesa", "Odessa"],
+  ["Mykołajiwie", "Mikołajowie"], ["Mykołajiwa", "Mikołajowa"], ["Mykołajiw", "Mikołajów"],
+  ["Czernihiwie", "Czernihowie"], ["Czernihiwa", "Czernihowa"], ["Czernihiw", "Czernihów"],
+  ["Czornobylu", "Czarnobylu"], ["Czornobyl", "Czarnobyl"],
+  ["Kyiv", "Kijów"], ["Kiev", "Kijów"], ["Kiew", "Kijów"], ["Lviv", "Lwów"], ["Kharkiv", "Charków"]
 ];
 const PL_LETTER = "A-Za-zĄąĆćĘęŁłŃńÓóŚśŹźŻż";
 const PL_PLACE_RES = PL_PLACES.map(([from, to]) => [new RegExp(`(^|[^${PL_LETTER}])${from}(?![${PL_LETTER}])`, "g"), to]);

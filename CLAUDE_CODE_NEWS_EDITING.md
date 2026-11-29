@@ -240,13 +240,13 @@ admin credentials через змінні середовища. Не запус�
 
 - Літературна польська, журналістський стиль для польських журналістів, дослідників, донорів.
 - Українські імена — як в англійській версії (паспортна латиниця): Andrii Ianitskyi, не Andrij Janićkyj.
-- **Назви міст — рішення Андрія Яніцького 27.11.2026:** українська транслітерація польськими літерами за лінією
-  МЗС України (#CorrectUA, як Kyjiw у німецькій), а **не** традиційні польські назви й жодних форм, що походять
-  з російської: Kyjiw (не Kijów), Lwiw (не Lwów), Charkiw (не Charków), Odesa (не Odessa), Dnipro, Mykołajiw,
-  Zaporiżżia, Czernihiw, Czornobyl, Cherson, Krym, Ukraina. Відмінюємо за польською граматикою: w Kyjiwie, z Kyjiwa,
-  we Lwiwie, ze Lwiwa, w Charkiwie, z Charkiwa, w Odesie, z Odesy. Річка Дніпро лишається Dniepr.
-  `normalizePolish` виправляє Kijów/Kijowie/Kijowa, Lwów/Lwowie/Lwowa, Charków/Charkowie/Charkowa,
-  Odessa/Odessie/Odessy та ін. (тести — `tests/polish.test.mjs`).
+- **Назви міст — рішення Андрія Яніцького 29.11.2026 (скасовує рішення 27.11 про Kyjiw/Lwiw):** офіційні польські
+  назви, як їх зараз пише Польща, — за рекомендаціями Комісії стандартизації географічних назв за межами Польщі (KSNG):
+  Kijów, Lwów, Charków, Odessa (KSNG 11.05.2022 залишила саме цю форму), Dniepr (місто й річка), Mikołajów, Zaporoże,
+  Czernihów, Czarnobyl, Chersoń, Iwano-Frankiwsk, Krym, Ukraina; відмінюємо за польською граматикою (w Kijowie, we Lwowie).
+  Для місць без польського екзоніма — транслітерація з української польськими літерами. Ніколи — назви, нав'язані Росією
+  (радянські чи окупаційні). `normalizePolish` виправляє Kyjiw/Lwiw/Charkiw/Odesa та англійські Kyiv/Lviv/Kharkiv
+  на польські форми (тести — `tests/polish.test.mjs`); застосовується й під час показу польських текстів проєктів.
 - Крим — частина України.
 - ГО «ПроМедіа» → «ProMedia» («ukraińska organizacja pozarządowa ProMedia», далі просто ProMedia).
 - При першій згадці українського медіа уточнюємо, що воно українське: «ukraiński portal Texty.org.ua»

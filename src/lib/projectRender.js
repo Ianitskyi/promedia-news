@@ -1,5 +1,6 @@
 import { markdownToHtml, markdownToPlainText } from "./markdown.js";
 import { normalizeUkrainianQuotes, normalizeUkrainianTitle } from "./typography.js";
+import { normalizePolish } from "./translateLang.js";
 
 function esc(value) {
   return String(value == null ? "" : value).replace(/[&<>"']/g, (ch) => ({
@@ -28,7 +29,8 @@ function field(project, name, lang) {
   // Німецька (26.11.2026): переклад ШІ; поки його немає — англійський текст, а не український.
   if (lang === "de") return project[name + "_de"] || project[name + "_en"] || normalize(project[name] || "");
   // Польська (29.11.2026): так само — переклад ШІ, поки його немає — англійський текст.
-  if (lang === "pl") return project[name + "_pl"] || project[name + "_en"] || normalize(project[name] || "");
+  // Назви міст — польські (KSNG), зокрема в перекладах, зроблених до 29.11.2026 з формами Kyjiw/Lwiw.
+  if (lang === "pl") return project[name + "_pl"] ? normalizePolish(project[name + "_pl"]) : (project[name + "_en"] || normalize(project[name] || ""));
   return normalize(project[name] || "");
 }
 
@@ -97,7 +99,7 @@ const LABELS = {
     upcoming: "Planowany", partner: "Partner", donor: "Darczyńca", dates: "Okres", about: "O projekcie", work: "Co zrobiliśmy", results: "Rezultaty",
     more: "Więcej", back: "← Wszystkie projekty", empty: "Brak jeszcze projektów po polsku.",
     details: "Dane organizacji", officialName: "Nazwa oficjalna", officialNameValue: "Organizacja pozarządowa ProMedia",
-    registration: "Numer rejestracyjny", address: "Adres siedziby", addressValue: "ul. Wołodymyra Samijłenki 19/44, 03118 Kyjiw, Ukraina",
+    registration: "Numer rejestracyjny", address: "Adres siedziby", addressValue: "ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",
     chair: "Prezes zarządu", chairValue: "Andrii Ianitskyi", phone: "Telefon", email: "E-mail",
     social: "Media społecznościowe", project: "Projekt ProMedia", correction: "Widzisz błąd?"
   }

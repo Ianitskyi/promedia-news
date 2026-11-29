@@ -1,7 +1,7 @@
 # Builds the Polish homepage static/pl/index.html and static/pl/support/index.html from the English ones (28.11.2026).
 # Run after every change to static/en/index.html or static/en/support/index.html:  python3 main-site/build-pl.py
 # The script stops if an English string below is no longer found, so a changed text is never left untranslated.
-# Polish rules: CLAUDE_CODE_NEWS_EDITING.md, section «Польська версія» (Kyjiw, Lwiw, Charkiw, Odesa; „…” quotes).
+# Polish rules: CLAUDE_CODE_NEWS_EDITING.md, section «Польська версія» (Kijów, Lwów, Charków, Odessa — KSNG; „…” quotes).
 # Sections of the network without Polish yet (news, projects, about…) are linked in English.
 import pathlib, re, sys
 

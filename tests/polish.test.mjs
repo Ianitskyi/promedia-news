@@ -3,18 +3,17 @@ import assert from "node:assert/strict";
 import { normalizePolish, runLanguageTranslations, ENABLED, LANGUAGES } from "../src/lib/translateLang.js";
 import { normalizeGerman } from "../src/lib/translateDe.js";
 
-test("Polish: city names follow #CorrectUA, declined by Polish grammar", () => {
-  assert.equal(normalizePolish("Konferencja w Kijowie i we Lwowie"), "Konferencja w Kyjiwie i we Lwiwie");
-  assert.equal(normalizePolish("Z Kijowa do Charkowa"), "Z Kyjiwa do Charkiwa");
-  assert.equal(normalizePolish("Kijów, Lwów, Charków, Odessa"), "Kyjiw, Lwiw, Charkiw, Odesa");
-  assert.equal(normalizePolish("w Odessie, z Odessy, nad Odessą"), "w Odesie, z Odesy, nad Odesą");
-  assert.equal(normalizePolish("w Charkowie"), "w Charkiwie");
-  assert.equal(normalizePolish("Mikołajów i Czernihów"), "Mykołajiw i Czernihiw");
-  assert.equal(normalizePolish("Kiev"), "Kyjiw");
+test("Polish: official Polish city names (KSNG), declined by Polish grammar", () => {
+  assert.equal(normalizePolish("Konferencja w Kyjiwie i we Lwiwie"), "Konferencja w Kijowie i we Lwowie");
+  assert.equal(normalizePolish("Z Kyjiwa do Charkiwa"), "Z Kijowa do Charkowa");
+  assert.equal(normalizePolish("Kyjiw, Lwiw, Charkiw, Odesa"), "Kijów, Lwów, Charków, Odessa");
+  assert.equal(normalizePolish("w Odesie, z Odesy, nad Odesą"), "w Odessie, z Odessy, nad Odessą");
+  assert.equal(normalizePolish("Mykołajiw i Czernihiw"), "Mikołajów i Czernihów");
+  assert.equal(normalizePolish("Kyiv, Kiev, Lviv"), "Kijów, Kijów, Lwów");
 });
 
 test("Polish: correct names and unrelated words stay untouched", () => {
-  const ok = "Kyjiw, Lwiw, Charkiw, Odesa, w Kyjiwie, we Lwiwie, Dniepr, Politechnika Lwowska, Kijowska";
+  const ok = "Kijów, Lwów, Charków, Odessa, w Kijowie, we Lwowie, Dniepr, Iwano-Frankiwsk, Politechnika Lwowska, Kijowska";
   assert.equal(normalizePolish(ok), ok);
   assert.equal(normalizePolish("Andrii Yanitskyi"), "Andrii Ianitskyi");
   assert.equal(normalizePolish("„ProMedia”"), "„ProMedia”");
