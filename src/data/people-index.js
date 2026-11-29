@@ -2690,6 +2690,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maksym-savchuk",
+    "tag": "Максим Савчук",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Савчук",
+      "en": "Maksym Savchuk"
+    },
+    "role": {
+      "uk": "журналіст агенції журналістських розслідувань «Слідство.Інфо»",
+      "en": "Journalist at the investigative agency Slidstvo.Info"
+    },
+    "summary": {
+      "uk": "Журналіст «Слідства.Інфо», акредитований для роботи у Верховній Раді.",
+      "en": "Slidstvo.Info journalist accredited to work in the Verkhovna Rada."
+    }
+  },
+  {
     "slug": "mantas-kvedaravicius",
     "tag": "Мантас Кведаравічюс",
     "aliases": [

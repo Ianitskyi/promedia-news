@@ -1,0 +1,52 @@
+{
+  "slug": "maksym-savchuk",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Максим Савчук",
+    "en": "Maksym Savchuk"
+  },
+  "sort": {
+    "uk": "Савчук Максим",
+    "en": "Savchuk Maksym"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст агенції журналістських розслідувань «Слідство.Інфо»",
+    "en": "Journalist at the investigative agency Slidstvo.Info"
+  },
+  "summary": {
+    "uk": "Журналіст «Слідства.Інфо», акредитований для роботи у Верховній Раді.",
+    "en": "Slidstvo.Info journalist accredited to work in the Verkhovna Rada."
+  },
+  "bio": {
+    "uk": "Максим Савчук — журналіст агенції журналістських розслідувань «Слідство.Інфо». Має акредитацію для роботи у Верховній Раді.\n\nУ жовтні 2026 року для сюжету «Слідства.Інфо» про голову фракції «Слуга народу» Давида Арахамію поставив йому запитання біля Верховної Ради. За словами співзасновниці агенції Анни Бабінець, після цього до редакції зателефонували з парламенту, а людей, які допомогли журналісту потрапити в урядовий квартал, вичитали.",
+    "en": "Maksym Savchuk is a journalist at the investigative agency Slidstvo.Info, accredited to work in the Verkhovna Rada.\n\nIn October 2026, for a Slidstvo.Info video report on Davyd Arakhamia, head of the Servant of the People faction, he put questions to the MP outside parliament. According to the agency's co-founder Anna Babinets, parliament then called the newsroom, and the people who had helped the journalist get into the government quarter were told off."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Слідство.Інфо»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "Анна Бабінець у Facebook, 28.11.2026",
+      "url": "https://www.facebook.com/story.php?story_fbid=5573624442862117&id=100006438502922"
+    },
+    {
+      "title": "«Слідство.Інфо»: сюжет про Давида Арахамію (YouTube)",
+      "url": "https://www.youtube.com/watch?v=HYrjhKD9M8I"
+    },
+    {
+      "title": "ProMedia: Після запитань журналіста Арахамії в Раді шукали, хто допоміг йому пройти",
+      "url": "https://news.promedia.report/article/pislia-zapytan-zhurnalista-arakhamii-v-radi-shukaly-khto-dopomih-yomu-proity"
+    }
+  ],
+  "updated": "2026-11-29",
+  "kind": "journalist"
+}

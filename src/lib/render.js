@@ -48,6 +48,7 @@ const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
   "Crimea Chronicle": "Crimea Chronicle",
+  "Слідство.Інфо": "Slidstvo.Info",
   "Крим": "Crimea",
   "Керченський міст": "Kerch Bridge",
   "ігри": "games",
@@ -323,6 +324,7 @@ const TAG_LABELS_EN = {
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
   "Crimea Chronicle": "Crimea Chronicle",
+  "Слідство.Інфо": "Slidstvo.Info",
   "Крим": "Qırım",
   "Керченський міст": "Keriç köpüri",
   "ігри": "oyunlar",
