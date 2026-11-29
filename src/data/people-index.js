@@ -1326,6 +1326,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "greg-piechota",
+    "tag": "Ґреґ Пєхота",
+    "aliases": [],
+    "name": {
+      "uk": "Ґреґ Пєхота",
+      "en": "Greg Piechota"
+    },
+    "role": {
+      "uk": "дослідник Міжнародної асоціації новинних медіа (INMA), керівник ініціативи Readers First",
+      "en": "Researcher-in-residence at INMA, lead of the Readers First Initiative"
+    },
+    "summary": {
+      "uk": "Дослідник, який вивчає доходи медіа від читачів.",
+      "en": "Researcher studying news media reader revenue."
+    }
+  },
+  {
+    "slug": "david-bartlett",
+    "tag": "Девід Бартлетт",
+    "aliases": [],
+    "name": {
+      "uk": "Девід Бартлетт",
+      "en": "David Bartlett"
+    },
+    "role": {
+      "uk": "директор британського видавця Reach з розвитку",
+      "en": "Director of Growth at the British publisher Reach"
+    },
+    "summary": {
+      "uk": "Медіаменеджер, який запускає передплатні продукти Reach.",
+      "en": "Media executive launching Reach's subscription products."
+    }
+  },
+  {
     "slug": "david-buttle",
     "tag": "Девід Баттл",
     "aliases": [],
@@ -4544,6 +4578,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співавтор «Елементів журналістики», дев'ять років очолював Американський інститут преси, нині викладає в Мерілендському університеті.",
       "en": "Co-author of The Elements of Journalism; led the American Press Institute for nine years and now teaches at the University of Maryland."
+    }
+  },
+  {
+    "slug": "thomas-brown",
+    "tag": "Томас Браун",
+    "aliases": [],
+    "name": {
+      "uk": "Томас Браун",
+      "en": "Thomas Brown"
+    },
+    "role": {
+      "uk": "директор американської газети The Boston Globe з доходів від читачів",
+      "en": "Chief Consumer Revenue Officer of the American newspaper The Boston Globe"
+    },
+    "summary": {
+      "uk": "Медіаменеджер, який запровадив у The Boston Globe пропозицію «пів року за долар».",
+      "en": "Media executive behind The Boston Globe's six-months-for-a-dollar offer."
     }
   },
   {

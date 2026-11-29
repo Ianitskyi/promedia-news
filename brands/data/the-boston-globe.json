@@ -1,0 +1,53 @@
+{
+  "slug": "the-boston-globe",
+  "group": "intl",
+  "country": "США",
+  "kind": "newspaper",
+  "name": {
+    "uk": "The Boston Globe",
+    "en": "The Boston Globe"
+  },
+  "sort": {
+    "uk": "Boston Globe",
+    "en": "Boston Globe"
+  },
+  "type": {
+    "uk": "американська щоденна газета",
+    "en": "American daily newspaper"
+  },
+  "summary": {
+    "uk": "Найбільша щоденна газета Бостона, заснована 1872 року.",
+    "en": "Boston's largest daily newspaper, founded in 1872."
+  },
+  "bio": {
+    "uk": "The Boston Globe виходить у Бостоні з 1872 року. Восени 2018 року газета запропонувала пів року цифрової передплати за долар: перший тест приніс понад 1700 передплатників за день, а з 2019 року її цифрова база потроїлася. 2017 року редакція переїхала з бульвару Морріссі в центр Бостона."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1872"
+    ]
+  ],
+  "website": "https://www.bostonglobe.com",
+  "wiki": [
+    "en:The Boston Globe"
+  ],
+  "sources": [
+    {
+      "title": "INMA: News companies offer new strategies for subscription growth",
+      "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
+    },
+    {
+      "title": "Gensler: Boston Globe",
+      "url": "https://www.gensler.com/projects/boston-globe"
+    },
+    {
+      "title": "Вікіпедія: The Boston Globe",
+      "url": "https://en.wikipedia.org/wiki/The_Boston_Globe"
+    }
+  ],
+  "updated": "2026-11-30",
+  "aliases": [
+    "Boston Globe"
+  ]
+}

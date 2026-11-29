@@ -1,0 +1,53 @@
+{
+  "slug": "reach",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "group",
+  "name": {
+    "uk": "Reach",
+    "en": "Reach"
+  },
+  "sort": {
+    "uk": "Reach",
+    "en": "Reach"
+  },
+  "type": {
+    "uk": "британський медіавидавець",
+    "en": "British media publisher"
+  },
+  "summary": {
+    "uk": "Британський видавець газет і сайтів, зокрема Daily Mirror і Daily Express.",
+    "en": "British publisher of newspapers and websites including the Daily Mirror and Daily Express."
+  },
+  "bio": {
+    "uk": "Reach — британський видавець регіональних і національних газет та сайтів. За словами директора з розвитку Девіда Бартлетта, 75% доходів компанія досі отримує від друку. Перші передплатні продукти Reach запустила наприкінці 2025 року."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Велика Британія"
+    ]
+  ],
+  "website": "https://www.reachplc.com",
+  "wiki": [
+    "en:Reach plc"
+  ],
+  "sources": [
+    {
+      "title": "INMA: News companies offer new strategies for subscription growth",
+      "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
+    },
+    {
+      "title": "Вікіпедія: Reach plc",
+      "url": "https://en.wikipedia.org/wiki/Reach_plc"
+    }
+  ],
+  "updated": "2026-11-30",
+  "aliases": [
+    "Reach plc"
+  ],
+  "match": [],
+  "articles": [
+    "piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv"
+  ]
+}

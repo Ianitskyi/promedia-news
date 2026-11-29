@@ -4276,6 +4276,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "reach",
+    "tag": "Reach",
+    "aliases": [
+      "Reach plc"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Reach",
+      "en": "Reach"
+    },
+    "type": {
+      "uk": "британський медіавидавець",
+      "en": "British media publisher"
+    },
+    "summary": {
+      "uk": "Британський видавець газет і сайтів, зокрема Daily Mirror і Daily Express.",
+      "en": "British publisher of newspapers and websites including the Daily Mirror and Daily Express."
+    }
+  },
+  {
     "slug": "religion-news-service",
     "tag": "Religion News Service",
     "aliases": [
@@ -4622,6 +4644,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Американський журнал про політику, культуру й ідеї, заснований 1857 року в Бостоні.",
       "en": "US magazine of politics, culture and ideas founded in Boston in 1857."
+    }
+  },
+  {
+    "slug": "the-boston-globe",
+    "tag": "The Boston Globe",
+    "aliases": [
+      "Boston Globe"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "США",
+    "name": {
+      "uk": "The Boston Globe",
+      "en": "The Boston Globe"
+    },
+    "type": {
+      "uk": "американська щоденна газета",
+      "en": "American daily newspaper"
+    },
+    "summary": {
+      "uk": "Найбільша щоденна газета Бостона, заснована 1872 року.",
+      "en": "Boston's largest daily newspaper, founded in 1872."
     }
   },
   {

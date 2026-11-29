@@ -1,0 +1,47 @@
+{
+  "slug": "david-bartlett",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Девід Бартлетт",
+    "en": "David Bartlett"
+  },
+  "sort": {
+    "uk": "Бартлетт Девід",
+    "en": "Bartlett David"
+  },
+  "role": {
+    "uk": "директор британського видавця Reach з розвитку",
+    "en": "Director of Growth at the British publisher Reach"
+  },
+  "summary": {
+    "uk": "Медіаменеджер, який запускає передплатні продукти Reach.",
+    "en": "Media executive launching Reach's subscription products."
+  },
+  "bio": {
+    "uk": "Девід Бартлетт — директор з розвитку (Director of Growth) британського видавця Reach. За його словами, Reach досі отримує 75% доходів від друку; перші передплатні продукти — Manchester United News і The Herald у Плімуті — компанія запустила наприкінці 2025 року і за пів року зібрала понад 50 тисяч передплатників.",
+    "en": "David Bartlett is Director of Growth at the British publisher Reach. He says Reach still earns 75% of revenue from print; its first subscription products, Manchester United News and The Herald in Plymouth, launched in late 2025 and gained more than 50,000 subscribers within six months."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директор Reach з розвитку"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "INMA: News companies offer new strategies for subscription growth",
+      "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
+    },
+    {
+      "title": "ACE Subscriptions Day",
+      "url": "https://www.acecirculation.com/subscriptions-seminar"
+    },
+    {
+      "title": "ProMedia: Пів року за долар. Як світові медіа залучають передплатників",
+      "url": "https://news.promedia.report/article/piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv"
+    }
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "greg-piechota",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "other",
+  "name": {
+    "uk": "Ґреґ Пєхота",
+    "en": "Greg Piechota"
+  },
+  "sort": {
+    "uk": "Пєхота Ґреґ",
+    "en": "Piechota Greg"
+  },
+  "role": {
+    "uk": "дослідник Міжнародної асоціації новинних медіа (INMA), керівник ініціативи Readers First",
+    "en": "Researcher-in-residence at INMA, lead of the Readers First Initiative"
+  },
+  "summary": {
+    "uk": "Дослідник, який вивчає доходи медіа від читачів.",
+    "en": "Researcher studying news media reader revenue."
+  },
+  "bio": {
+    "uk": "Ґреґ Пєхота — дослідник Міжнародної асоціації новинних медіа (INMA, researcher-in-residence) і керівник її ініціативи Readers First, яка вивчає доходи медіа від читачів. У листопаді 2026 року на майстер-класі INMA він розповів, що за даними бенчмаркінгу 318 медіабрендів залучення нових передплатників збільшує базу в 2,5 раза сильніше, ніж краще утримання наявних.",
+    "en": "Greg Piechota is researcher-in-residence at INMA and lead of its Readers First Initiative on reader revenue. At an INMA master class in November 2026 he said that, across 318 benchmarked media brands, acquisition grows the subscriber base 2.5 times more than superior retention."
+  },
+  "facts": [
+    [
+      "Посада",
+      "дослідник INMA, керівник Readers First"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "INMA: News companies offer new strategies for subscription growth",
+      "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
+    },
+    {
+      "title": "ProMedia: Пів року за долар. Як світові медіа залучають передплатників",
+      "url": "https://news.promedia.report/article/piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv"
+    }
+  ],
+  "updated": "2026-11-30"
+}

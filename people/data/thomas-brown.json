@@ -1,0 +1,47 @@
+{
+  "slug": "thomas-brown",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Томас Браун",
+    "en": "Thomas Brown"
+  },
+  "sort": {
+    "uk": "Браун Томас",
+    "en": "Brown Thomas"
+  },
+  "role": {
+    "uk": "директор американської газети The Boston Globe з доходів від читачів",
+    "en": "Chief Consumer Revenue Officer of the American newspaper The Boston Globe"
+  },
+  "summary": {
+    "uk": "Медіаменеджер, який запровадив у The Boston Globe пропозицію «пів року за долар».",
+    "en": "Media executive behind The Boston Globe's six-months-for-a-dollar offer."
+  },
+  "bio": {
+    "uk": "Томас Браун — директор The Boston Globe з доходів від читачів (Chief Consumer Revenue Officer); раніше обіймав посаду директора з розповсюдження газети. Восени 2018 року газета запустила пропозицію «пів року цифрової передплати за долар»: перший тест приніс понад 1700 передплатників за день, а згодом цифрова база газети потроїлася. Про цей досвід пан Томас розповідав на майстер-класі INMA у листопаді 2026 року.",
+    "en": "Thomas Brown is Chief Consumer Revenue Officer of The Boston Globe, previously its circulation director. In autumn 2018 the paper launched a six-months-for-a-dollar digital offer; the first test brought more than 1,700 sign-ups in a day, and the digital base later tripled. He described this at an INMA master class in November 2026."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директор The Boston Globe з доходів від читачів"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "INMA: News companies offer new strategies for subscription growth",
+      "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
+    },
+    {
+      "title": "Poynter: Want to cancel that cheap introductory newspaper subscription offer?",
+      "url": "https://www.poynter.org/business-work/2021/want-to-cancel-that-cheap-introductory-newspaper-subscription-offer-once-the-rate-has-gone-up-just-try/"
+    },
+    {
+      "title": "ProMedia: Пів року за долар. Як світові медіа залучають передплатників",
+      "url": "https://news.promedia.report/article/piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv"
+    }
+  ],
+  "updated": "2026-11-30"
+}
