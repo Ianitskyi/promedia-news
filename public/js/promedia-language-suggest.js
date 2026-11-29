@@ -33,7 +33,7 @@
   var ALL = ["uk", "en", "crh", "de"];
   var SITES = {
     "promedia.report": { langs: ALL.concat("pl") }, // польська: головна (28.11.2026), проєкти й «Про нас» (29.11.2026)
-    "news.promedia.report": { langs: ALL },
+    "news.promedia.report": { langs: ALL.concat("pl") },
     "projects.promedia.report": { langs: ALL.concat("pl") },
     "about.promedia.report": { langs: ALL.concat("pl") },
     "ratings.promedia.report": { langs: ["uk", "en"] },

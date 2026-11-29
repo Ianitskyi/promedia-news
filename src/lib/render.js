@@ -1,5 +1,6 @@
 import { escapeHtml, markdownToHtml, markdownToPlainText, inlineMarkdown } from "./markdown.js";
 import { normalizeUkrainianQuotes, normalizeUkrainianTitle } from "./typography.js";
+import { normalizePolish } from "./translateLang.js";
 import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
@@ -7,18 +8,20 @@ import { TTS } from "../data/tts-index.js";
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
 const ASSET_V = "20261129font";
 
-const LANGS = ["uk", "en", "crh", "de"];
+const LANGS = ["uk", "en", "crh", "de", "pl"];
+// Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
+const AI_LANGS = new Set(["de", "pl"]);
 
 function pick(dict, lang) {
   if (dict && dict[lang] != null) return dict[lang];
   // Німецька (з 26.11.2026): якщо німецького підпису ще немає, краще англійський, ніж український.
-  if (lang === "de" && dict && dict.en != null) return dict.en;
+  if (AI_LANGS.has(lang) && dict && dict.en != null) return dict.en;
   return dict.uk;
 }
 
 // Сусідні сайти мережі німецької версії поки не мають — туди ведемо англійською.
 function extLang(lang) {
-  return lang === "de" ? "en" : lang;
+  return AI_LANGS.has(lang) ? "en" : lang;
 }
 
 // Мова — перший сегмент шляху, як на інших сайтах мережі: "" для uk,
@@ -27,22 +30,22 @@ function langPrefix(lang) {
   return lang === "uk" ? "" : `/${lang}`;
 }
 
-const SITE_NAME = { uk: "Новини ПроМедіа", en: "ProMedia News", crh: "ProMedia haberleri", de: "ProMedia Nachrichten" };
+const SITE_NAME = { uk: "Новини ПроМедіа", en: "ProMedia News", crh: "ProMedia haberleri", de: "ProMedia Nachrichten", pl: "Wiadomości ProMedia" };
 const SITE_TAGLINE = {
   uk: "Заяви від ГО «ПроМедіа», а також новини зі світу медіа, громадських організацій та комунікацій.",
   en: "Public statements, press releases and important updates from ProMedia NGO, along with news about communities, education, research and people working in media, civil society and communications.",
   crh: "ProMedia İCT'niñ beyanatları hem mediya, cemiyet teşkilâtları ve kommunikatsiyalar sahasındaki muhim haberleri.",
-  de: "Stellungnahmen und Pressemitteilungen der NGO ProMedia sowie Nachrichten über Communitys, Bildung, Forschung und Menschen in Medien, Zivilgesellschaft und Kommunikation in der Ukraine."
+  de: "Stellungnahmen und Pressemitteilungen der NGO ProMedia sowie Nachrichten über Communitys, Bildung, Forschung und Menschen in Medien, Zivilgesellschaft und Kommunikation in der Ukraine.", pl: "Oświadczenia i komunikaty prasowe organizacji pozarządowej ProMedia oraz wiadomości o społecznościach, edukacji, badaniach i ludziach mediów, społeczeństwa obywatelskiego i komunikacji w Ukrainie."
 };
 const SITE_EYEBROW = {
   uk: "Про журналістику та громадський активізм в Україні",
   en: "About journalism and civic activism in Ukraine",
   crh: "Ukrayinada jurnalistika hem içtimaiy aktivizm aqqında",
-  de: "Über Journalismus und zivilgesellschaftliches Engagement in der Ukraine"
+  de: "Über Journalismus und zivilgesellschaftliches Engagement in der Ukraine", pl: "O dziennikarstwie i zaangażowaniu obywatelskim w Ukrainie"
 };
-const OG_LOCALE = { uk: "uk_UA", en: "en_US", crh: "crh_UA", de: "de_DE" };
-const HTML_LOCALE_LABEL = { uk: "Мова / Language", en: "Мова / Language", crh: "Til / Language", de: "Sprache / Language" };
-const LANG_BUTTON_LABEL = { uk: "UA", en: "EN", crh: "QT", de: "DE" };
+const OG_LOCALE = { uk: "uk_UA", en: "en_US", crh: "crh_UA", de: "de_DE", pl: "pl_PL" };
+const HTML_LOCALE_LABEL = { uk: "Мова / Language", en: "Мова / Language", crh: "Til / Language", de: "Sprache / Language", pl: "Język / Language" };
+const LANG_BUTTON_LABEL = { uk: "UA", en: "EN", crh: "QT", de: "DE", pl: "PL" };
 const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Анонс"];
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
@@ -671,13 +674,82 @@ const TAG_LABELS_DE = {
   "психологічна підтримка": "psychologische Unterstützung", "Карпати": "Karpaten", "Локальна історія": "Lokalna istoriia",
   "бібліотеки": "Bibliotheken"
 };
+// Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
+// Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
+const TAG_LABELS_PL = {
+  "Crimea Chronicle": "Crimea Chronicle", "Крим": "Krym", "Керченський міст": "most Kerczeński", "ігри": "gry",
+  "громадське мовлення": "media publiczne", "Непал": "Nepal", "Казахстан": "Kazachstan", "Іран": "Iran",
+  "Євробачення": "Eurowizja", "Нацвідбір 2027": "Widbir 2027", "телебачення": "telewizja", "супутникове телебачення": "telewizja satelitarna",
+  "алгоритми": "algorytmy", "медіатеорія": "teoria mediów", "наука": "nauka", "смартфони": "smartfony", "СБУ": "SBU",
+  "РНБО": "RBNiO", "критична інфраструктура": "infrastruktura krytyczna", "Україна Online": "Ukraina Online",
+  "анонімні канали": "anonimowe kanały", "журналістки": "dziennikarki", "Буркіна-Фасо": "Burkina Faso", "Африка": "Afryka",
+  "Туреччина": "Turcja", "Тайвань": "Tajwan", "Китай": "Chiny", "погрози журналістам": "groźby wobec dziennikarzy",
+  "Рівне": "Równe", "законодавство": "prawodawstwo", "азартні ігри": "hazard", "модель членства": "model członkowski",
+  "прозорість медіа": "przejrzystość mediów", "ІМІ": "IMI (Instytut Informacji Masowej)", "Франція": "Francja",
+  "ліцензування контенту": "licencjonowanie treści", "міжнародна журналістика": "dziennikarstwo międzynarodowe",
+  "Наталія Левочко": "Nataliia Levochko", "УКУ": "UKU (Ukraiński Uniwersytet Katolicki)", "медіастатистика": "statystyki mediów",
+  "книги": "książki", "журналісти": "dziennikarze", "ШІ": "AI", "вступна кампанія 2026": "rekrutacja 2026",
+  "автоматизація": "automatyzacja", "музика": "muzyka", "розслідування": "śledztwa dziennikarskie", "Донбас Медіа Форум": "Donbas Media Forum",
+  "ейджизм": "ageizm", "права людини": "prawa człowieka", "медіаринок": "rynek mediów", "відкриті дані": "otwarte dane",
+  "медіадослідження": "badania mediów", "Харків": "Charków", "події": "wydarzenia", "локальний бізнес": "lokalny biznes",
+  "посібник": "poradnik", "статистика": "statystyka", "інвестиції": "inwestycje", "фондовий ринок": "rynek akcji",
+  "сатира": "satyra", "реклама": "reklama", "конспірологія": "teorie spiskowe", "Сербія": "Serbia",
+  "економічна журналістика": "dziennikarstwo ekonomiczne", "Prozorro": "Prozorro", "Центр Мєрошевського": "Centrum Mieroszewskiego", "Польща": "Polska",
+  "оборонні технології": "technologie obronne", "Міністерство оборони": "Ministerstwo Obrony", "цифровізація": "cyfryzacja",
+  "Збройні сили України": "Siły Zbrojne Ukrainy", "Німеччина": "Niemcy", "Норвегія": "Norwegia", "документальне кіно": "film dokumentalny",
+  "релігія": "religia", "капелани": "kapelani", "комунікації": "komunikacja", "фіксери": "fikserzy", "Атлас медіа": "Atlas mediów",
+  "реєстр медіа": "rejestr mediów", "Суспільне": "Suspilne", "Нацрада": "Krajowa Rada ds. Telewizji i Radiofonii Ukrainy",
+  "Чехія": "Czechy", "Киргизстан": "Kirgistan", "соцмережі": "media społecznościowe", "месенджери": "komunikatory",
+  "суспільні медіа": "media publiczne", "свобода медіа": "wolność mediów", "відеоігри": "gry wideo", "медіабізнес": "biznes medialny",
+  "НАБУ": "NABU (Narodowe Biuro Antykorupcyjne)", "НБУ": "Narodowy Bank Ukrainy", "Мінцифри": "Ministerstwo Transformacji Cyfrowej",
+  "цифрова доступність": "dostępność cyfrowa", "САП": "SAP (Specjalna Prokuratura Antykorupcyjna)", "антикорупція": "walka z korupcją",
+  "підзвітність влади": "rozliczalność władzy", "Мідас": "operacja Midas", "Карфаген": "Kartagina", "Швейцарія": "Szwajcaria",
+  "банківська таємниця": "tajemnica bankowa", "Таємний Санта": "Tajemniczy Mikołaj", "бізнес-моделі медіа": "modele biznesowe mediów",
+  "пейвол": "paywall", "Можливості": "Możliwości", "навчання": "szkolenia", "публічні фінанси": "finanse publiczne",
+  "відновлення": "odbudowa", "вотчдоги": "watchdogi", "Львів": "Lwów", "стипендії": "stypendia", "гранти": "granty", "SLAPP": "SLAPP",
+  "Грузія": "Gruzja", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda",
+  "премії": "nagrody", "Європейська премія преси": "Europejska Nagroda Prasowa", "Нідерланди": "Holandia",
+  "комунальні медіа": "media komunalne", "Війна в об'єктиві": "Wojna w obiektywie", "історія журналістики": "historia dziennikarstwa",
+  "воєнна журналістика": "dziennikarstwo wojenne", "фотожурналістика": "fotoreportaż", "ЄС": "UE", "євроінтеграція": "integracja europejska",
+  "реформи": "reformy", "податки": "podatki", "Центр економічної стратегії": "Centrum Strategii Gospodarczej", "санкції": "sankcje",
+  "дезінформація": "dezinformacja", "Росія": "Rosja", "свобода слова": "wolność słowa", "регулювання платформ": "regulacja platform",
+  "Близький Схід": "Bliski Wschód", "Одеса": "Odessa", "Миколаїв": "Mikołajów", "Суми": "Sumy",
+  "Революція Гідності": "Rewolucja Godności", "Премія імені Георгія Ґонґадзе": "Nagroda im. Heorhija Gongadzego",
+  "регіональні медіа": "media regionalne", "Репортери без кордонів": "Reporterzy bez Granic", "Мексика": "Meksyk",
+  "Коста-Рика": "Kostaryka", "державна підтримка медіа": "państwowe wsparcie mediów", "прифронтові медіа": "media przyfrontowe",
+  "Мінкульт": "Ministerstwo Kultury", "телемарафон": "telemaraton", "профспілки": "związki zawodowe", "Пресреліз": "Komunikat prasowy",
+  "Анонс": "Zapowiedź", "Київ": "Kijów", "медіа й бізнес": "media i biznes", "Ексклюзив": "Na wyłączność", "Заяви": "Oświadczenia",
+  "Новини": "Wiadomości", "Статті": "Artykuły", "освіта": "edukacja", "журналістська освіта": "edukacja dziennikarska",
+  "вступ": "rekrutacja", "рейтинг журфаків": "ranking kierunków dziennikarskich", "українські медіа": "ukraińskie media",
+  "війна": "wojna", "безпека журналістів": "bezpieczeństwo dziennikarzy", "ОБСЄ": "OBWE", "Мапа рекомендованих медіа": "Mapa rekomendowanych mediów",
+  "Детектор медіа": "Detector Media", "екологічна журналістика": "dziennikarstwo ekologiczne", "дослідження": "badania",
+  "медіаграмотність": "edukacja medialna", "штучний інтелект": "sztuczna inteligencja", "дані": "dane",
+  "медіаспільноти": "społeczności medialne", "Львівський медіафорум": "Lviv Media Forum", "стійкість медіа": "odporność mediów",
+  "державні комунікації": "komunikacja rządowa", "суспільство": "społeczeństwo", "військова реформа": "reforma wojskowa",
+  "інтерв’ю": "wywiad", "студенти": "studenci", "Україна": "Ukraina", "Японія": "Japonia", "медійні спільноти": "społeczności medialne",
+  "локальні медіа": "media lokalne", "карта спільнот": "mapa społeczności", "медіаправо": "prawo mediów", "Верховна Рада": "Rada Najwyższa",
+  "доступ журналістів": "dostęp dziennikarzy", "парламент": "parlament", "фактчекінг": "fact-checking",
+  "журналістські розслідування": "dziennikarstwo śledcze", "ІРРП": "RPDI", "державний бюджет": "budżet państwa",
+  "медіаполітика": "polityka medialna", "незалежні медіа": "niezależne media", "членство": "członkostwo",
+  "Велика Британія": "Wielka Brytania", "Чернігів": "Czernihów", "Індонезія": "Indonezja", "авторське право": "prawo autorskie",
+  "Канада": "Kanada", "місцеві медіа": "media lokalne", "фінансування медіа": "finansowanie mediów", "книжки": "książki",
+  "дрони": "drony", "Білорусь": "Białoruś", "політв'язні": "więźniowie polityczni", "цифрова безпека": "bezpieczeństwo cyfrowe",
+  "Наука про медіа": "Nauka o mediach", "фриланс": "freelancing", "умови праці": "warunki pracy", "США": "USA",
+  "власність медіа": "własność mediów", "редакційна незалежність": "niezależność redakcyjna", "бойкоти": "bojkoty",
+  "Український ПЕН": "PEN Ukraina", "Газа": "Strefa Gazy", "Ізраїль": "Izrael", "етика журналістики": "etyka dziennikarska",
+  "анонімні джерела": "anonimowe źródła", "фандоми": "fandomy", "кібербулінг": "cyberprzemoc", "шпигунські програми": "oprogramowanie szpiegujące",
+  "Міжнародна федерація журналістів": "Międzynarodowa Federacja Dziennikarzy", "ретрити": "retreaty",
+  "психологічна підтримка": "wsparcie psychologiczne", "Карпати": "Karpaty", "Локальна історія": "Lokalna istoriia",
+  "бібліотеки": "biblioteki"
+};
+
 
 function tagLookupKey(tag) {
   return String(tag || "").normalize("NFC").trim().replace(/\s+/g, " ").toLocaleLowerCase("uk-UA");
 }
 
 const TAG_LABEL_LOOKUP = Object.fromEntries(
-  [["en", TAG_LABELS_EN], ["crh", TAG_LABELS_CRH], ["de", TAG_LABELS_DE]].map(([lang, labels]) => [
+  [["en", TAG_LABELS_EN], ["crh", TAG_LABELS_CRH], ["de", TAG_LABELS_DE], ["pl", TAG_LABELS_PL]].map(([lang, labels]) => [
     lang, Object.fromEntries(Object.entries(labels).map(([tag, label]) => [tagLookupKey(tag), label]))
   ])
 );
@@ -712,7 +784,7 @@ function tagLabel(tag, lang) {
   const label = TAG_LABEL_LOOKUP[lang]?.[tagLookupKey(tag)];
   if (label) return label;
   // Німецька: імена й бренди — латиницею, як в англійській; нові теги без перекладу — англійською.
-  if (lang === "de") {
+  if (AI_LANGS.has(lang)) {
     const en = TAG_LABEL_LOOKUP.en?.[tagLookupKey(tag)];
     if (en) return en;
   }
@@ -737,8 +809,8 @@ function transliterateTag(tag) {
   }).join("");
 }
 
-const PEOPLE_BOX_TITLE = { uk: "Люди в матеріалі", en: "People in this story", crh: "Bu materialdaki insanlar", de: "Personen in diesem Beitrag" };
-const PEOPLE_BOX_LINK = { uk: "Досьє", en: "Profile", crh: "Dosye", de: "Profil" };
+const PEOPLE_BOX_TITLE = { uk: "Люди в матеріалі", en: "People in this story", crh: "Bu materialdaki insanlar", de: "Personen in diesem Beitrag", pl: "Ludzie w tym materiale" };
+const PEOPLE_BOX_LINK = { uk: "Досьє", en: "Profile", crh: "Dosye", de: "Profil", pl: "Profil" };
 
 function peopleBox(tags, lang) {
   if (!PEOPLE_BASE_URL) return "";
@@ -746,11 +818,11 @@ function peopleBox(tags, lang) {
   const people = tags.map(personForTag).filter(p => p && !seen.has(p.slug) && seen.add(p.slug));
   if (!people.length) return "";
   const base = PEOPLE_BASE_URL.replace(/\/$/, "");
-  const prefix = lang === "en" || lang === "de" ? "/en" : "";
+  const prefix = lang === "en" || AI_LANGS.has(lang) ? "/en" : "";
   const items = people.map((p) => {
     const name = lang === "uk" ? p.name.uk : (p.name.en || p.name.uk);
-    const role = lang === "en" || lang === "de" ? (p.role[lang] || p.role.en || p.role.uk) : p.role.uk;
-    const summary = lang === "en" || lang === "de" ? (p.summary[lang] || p.summary.en || p.summary.uk) : p.summary.uk;
+    const role = lang === "en" || AI_LANGS.has(lang) ? (p.role[lang] || p.role.en || p.role.uk) : p.role.uk;
+    const summary = lang === "en" || AI_LANGS.has(lang) ? (p.summary[lang] || p.summary.en || p.summary.uk) : p.summary.uk;
     const href = `${base}${prefix}/${p.slug}/`;
     const initials = name.split(/\s+/).map(w => w[0]).slice(0, 2).join("");
     return `<li class="people-box-item">
@@ -795,7 +867,7 @@ function personMatchesText(person, text, lang) {
 }
 function personDossierUrl(person, lang) {
   const base = PEOPLE_BASE_URL.replace(/\/$/, "");
-  const prefix = lang === "en" || lang === "de" ? "/en" : lang === "crh" ? "/crh" : "";
+  const prefix = lang === "en" || AI_LANGS.has(lang) ? "/en" : lang === "crh" ? "/crh" : "";
   return `${base}${prefix}/${person.slug}/`;
 }
 function linkPeopleInBody(html, tags, lang) {
@@ -854,7 +926,7 @@ function tagLinks(tags, lang) {
 
 function articleCoverMetadata(article, lang) {
   let data = lang === "crh" && article.cover_image_url_crh ? article.cover_crop_data_crh
-    : (lang === "en" || lang === "de") && article.cover_image_url_en ? article.cover_crop_data_en : article.cover_crop_data;
+    : (lang === "en" || AI_LANGS.has(lang)) && article.cover_image_url_en ? article.cover_crop_data_en : article.cover_crop_data;
   try { return (typeof data === "string" ? JSON.parse(data) : data) || {}; } catch (_) { return {}; }
 }
 
@@ -920,7 +992,7 @@ const COVER_CAPTION_LINE = /^\*(Фото на обкладинці|Фото|Cove
 function coverCaption(article, lang, bodyMd) {
   const meta = articleCoverMetadata(article, "uk");
   // Німецька: якщо німецького підпису фото ще немає, беремо англійський (а не український).
-  const own = meta.caption && typeof meta.caption === "object" ? String(meta.caption[lang] || (lang === "de" ? meta.caption.en : "") || "").trim() : "";
+  const own = meta.caption && typeof meta.caption === "object" ? String(meta.caption[lang] || (AI_LANGS.has(lang) ? meta.caption.en : "") || "").trim() : "";
   const lines = String(bodyMd || "").split("\n");
   const divider = lines.findIndex((l) => /^(-{3,}|\*{3,})$/.test(l.trim()));
   if (own) return { caption: String(own).replace(/^\*|\*$/g, ""), bodyMd };
@@ -937,7 +1009,7 @@ function coverCaption(article, lang, bodyMd) {
 
 function articleCover(article, lang) {
   if (lang === "crh" && article.cover_image_url_crh) return article.cover_image_url_crh;
-  return (lang === "en" || lang === "de") && article.cover_image_url_en
+  return (lang === "en" || AI_LANGS.has(lang)) && article.cover_image_url_en
     ? article.cover_image_url_en
     : article.cover_image_url;
 }
@@ -946,20 +1018,20 @@ function articleCover(article, lang) {
 function localizedUrls(url) {
   const u = new URL(url);
   u.searchParams.delete("lang");
-  const path = u.pathname.replace(/^\/(en|crh|de)(?=\/|$)/, "") || "/";
+  const path = u.pathname.replace(/^\/(en|crh|de|pl)(?=\/|$)/, "") || "/";
   const withLang = (lang) => `${u.origin}${langPrefix(lang)}${path}${u.search}`;
-  return { ukUrl: withLang("uk"), enUrl: withLang("en"), crhUrl: withLang("crh"), deUrl: withLang("de") };
+  return { ukUrl: withLang("uk"), enUrl: withLang("en"), crhUrl: withLang("crh"), deUrl: withLang("de"), plUrl: withLang("pl") };
 }
 
-function baseHead({ title, description, url, ogImage, lang, ogType, publishedAt, modifiedAt, imageAlt, jsonLd, hasDe = true }) {
-  const { ukUrl, enUrl, crhUrl, deUrl } = localizedUrls(url);
-  const canonicalUrl = lang === "en" ? enUrl : lang === "crh" ? crhUrl : lang === "de" ? deUrl : ukUrl;
-  const defaultImage = lang === "crh" || lang === "en" || lang === "de"
+function baseHead({ title, description, url, ogImage, lang, ogType, publishedAt, modifiedAt, imageAlt, jsonLd, hasDe = true, hasPl = true }) {
+  const { ukUrl, enUrl, crhUrl, deUrl, plUrl } = localizedUrls(url);
+  const canonicalUrl = lang === "en" ? enUrl : lang === "crh" ? crhUrl : lang === "de" ? deUrl : lang === "pl" ? plUrl : ukUrl;
+  const defaultImage = lang === "crh" || lang === "en" || AI_LANGS.has(lang)
     ? `/img/og-share-${extLang(lang)}.png`
     : DEFAULT_OG_IMAGE;
   const socialImage = new URL(ogImage || defaultImage, canonicalUrl).toString();
   const locale = OG_LOCALE[lang] || OG_LOCALE.uk;
-  const alternateLocales = LANGS.filter((l) => l !== lang && (l !== "de" || hasDe)).map((l) => OG_LOCALE[l]);
+  const alternateLocales = LANGS.filter((l) => l !== lang && (l !== "de" || hasDe) && (l !== "pl" || hasPl)).map((l) => OG_LOCALE[l]);
   return `
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -989,17 +1061,18 @@ ${jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(
 <link rel="alternate" hreflang="en" href="${escapeHtml(enUrl)}" />
 <link rel="alternate" hreflang="crh" href="${escapeHtml(crhUrl)}" />
 ${hasDe ? `<link rel="alternate" hreflang="de" href="${escapeHtml(deUrl)}" />` : ""}
+${hasPl ? `<link rel="alternate" hreflang="pl" href="${escapeHtml(plUrl)}" />` : ""}
 <link rel="alternate" hreflang="x-default" href="${escapeHtml(ukUrl)}" />
 <link rel="icon" href="/favicon.png" type="image/png" />
 <link rel="stylesheet" href="/css/style.css?v=${ASSET_V}" />`;
 }
 
-const NAV_ARIA = { uk: "Проєкти ПроМедіа", en: "ProMedia projects", crh: "ProMedia leyhaları", de: "ProMedia-Projekte" };
+const NAV_ARIA = { uk: "Проєкти ПроМедіа", en: "ProMedia projects", crh: "ProMedia leyhaları", de: "ProMedia-Projekte", pl: "Projekty ProMedia" };
 const NAV_LABELS = {
   uk: { communities: "Карта спільнот", ratings: "Рейтинг журфаків", research: "Дослідження", atlas: "Атлас Медіа", news: "Новини" },
   en: { communities: "Media communities", ratings: "Journalism schools", research: "Research", atlas: "Media Atlas", news: "News" },
   crh: { communities: "Cemaatlar haritası", ratings: "Jurnalistika fakülteleri reytingi", research: "Tedqiqatlar", atlas: "Mediya Atlası", news: "Haberler" },
-  de: { communities: "Medien-Communitys", ratings: "Journalistik-Ranking", research: "Forschung", atlas: "Medienatlas", news: "Nachrichten" }
+  de: { communities: "Medien-Communitys", ratings: "Journalistik-Ranking", research: "Forschung", atlas: "Medienatlas", news: "Nachrichten" }, pl: { communities: "Społeczności medialne", ratings: "Ranking kierunków dziennikarskich", research: "Badania", atlas: "Atlas mediów", news: "Wiadomości" }
 };
 
 // Адреси сусідніх сайтів мережі для кожної мови. Communities, research і
@@ -1044,6 +1117,13 @@ const FOOTER_TEXT = {
     addressValue: "Volodymyr-Samiilenko-Str. 19/44, 03118 Kyjiw, Ukraine",
     chair: "Vorstandsvorsitzender", chairValue: "Andrii Ianitskyi", phone: "Telefon", email: "E-Mail",
     social: "Soziale Medien", project: "Ein Projekt von ProMedia", correction: "Fehler gefunden?"
+  },
+  pl: {
+    details: "Dane organizacji", name: "Nazwa oficjalna", nameValue: "Organizacja pozarządowa ProMedia",
+    registration: "Numer rejestracyjny", address: "Adres siedziby",
+    addressValue: "ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",
+    chair: "Prezes zarządu", chairValue: "Andrii Ianitskyi", phone: "Telefon", email: "E-mail",
+    social: "Media społecznościowe", project: "Projekt ProMedia", correction: "Widzisz błąd?"
   }
 };
 
@@ -1051,11 +1131,11 @@ function footer() {
   return `<promedia-global-footer></promedia-global-footer>`;
 }
 
-function pageShell({ title, description, url, ogImage, lang, ogType, publishedAt, modifiedAt, imageAlt, jsonLd, bodyHtml, hasDe }) {
+function pageShell({ title, description, url, ogImage, lang, ogType, publishedAt, modifiedAt, imageAlt, jsonLd, bodyHtml, hasDe, hasPl }) {
   return `<!doctype html>
 <html lang="${lang}">
 <head>
-${baseHead({ title, description, url, ogImage, lang, ogType, publishedAt, modifiedAt, imageAlt, jsonLd, hasDe })}
+${baseHead({ title, description, url, ogImage, lang, ogType, publishedAt, modifiedAt, imageAlt, jsonLd, hasDe, hasPl })}
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 </head>
 <body>
@@ -1079,7 +1159,7 @@ function formatDate(dateStr, lang) {
   if (!dateStr) return "";
   const d = new Date(dateStr);
   if (isNaN(d.getTime())) return "";
-  return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : "uk-UA", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Europe/Kyiv" }).format(d);
+  return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "uk-UA", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Europe/Kyiv" }).format(d);
 }
 
 // Owner decision (2026-11-17): hide the view counter for the first 24 hours after
@@ -1093,9 +1173,9 @@ export function viewsVisible(publishedAt, now = Date.now()) {
 
 // Значки «у тексті є фото / відео / аудіо» біля дати.
 const MEDIA_LABELS = {
-  photo: { uk: (n) => `У тексті ${n} фото`, en: (n) => `${n} photos in the story`, crh: (n) => `Metinde ${n} fotoresim`, de: (n) => `${n} Fotos im Beitrag` },
-  video: { uk: (n) => n > 1 ? `У тексті ${n} відео` : "У тексті є відео", en: (n) => n > 1 ? `${n} videos in the story` : "Video in the story", crh: (n) => n > 1 ? `Metinde ${n} video` : "Metinde video bar", de: (n) => n > 1 ? `${n} Videos im Beitrag` : "Video im Beitrag" },
-  audio: { uk: () => "У тексті є аудіозапис", en: () => "Audio recording in the story", crh: () => "Metinde audio yazı bar", de: () => "Audioaufnahme im Beitrag" }
+  photo: { uk: (n) => `У тексті ${n} фото`, en: (n) => `${n} photos in the story`, crh: (n) => `Metinde ${n} fotoresim`, de: (n) => `${n} Fotos im Beitrag`, pl: (n) => `Zdjęcia w tekście: ${n}` },
+  video: { uk: (n) => n > 1 ? `У тексті ${n} відео` : "У тексті є відео", en: (n) => n > 1 ? `${n} videos in the story` : "Video in the story", crh: (n) => n > 1 ? `Metinde ${n} video` : "Metinde video bar", de: (n) => n > 1 ? `${n} Videos im Beitrag` : "Video im Beitrag", pl: (n) => n > 1 ? `Filmy w tekście: ${n}` : "W tekście jest wideo" },
+  audio: { uk: () => "У тексті є аудіозапис", en: () => "Audio recording in the story", crh: () => "Metinde audio yazı bar", de: () => "Audioaufnahme im Beitrag", pl: () => "W tekście jest nagranie audio" }
 };
 const MEDIA_ICONS = {
   photo: '<path d="M4 8h3l2-2.5h6L17 8h3a1 1 0 0 1 1 1v9a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1Z"/><circle cx="12" cy="13" r="3.5"/>',
@@ -1138,10 +1218,10 @@ function articleMeta(article, lang, now = Date.now()) {
 
 function articleViews(article, lang, now = Date.now()) {
   const count = article.view_count;
-  const labels = { uk: "Перегляди", en: "Views", crh: "Baqıluvlar", de: "Aufrufe" };
-  const hints = { uk: "Перегляди за даними Google Analytics", en: "Page views from Google Analytics", crh: "Google Analytics malümatlarına köre baqıluvlar", de: "Seitenaufrufe laut Google Analytics" };
+  const labels = { uk: "Перегляди", en: "Views", crh: "Baqıluvlar", de: "Aufrufe", pl: "Wyświetlenia" };
+  const hints = { uk: "Перегляди за даними Google Analytics", en: "Page views from Google Analytics", crh: "Google Analytics malümatlarına köre baqıluvlar", de: "Seitenaufrufe laut Google Analytics", pl: "Wyświetlenia według Google Analytics" };
   const views = Number.isSafeInteger(count) && count >= 0 && viewsVisible(article.published_at, now)
-    ? `<span class="article-views" title="${pick(hints, lang)}" aria-label="${pick(labels, lang)}: ${count}"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>${new Intl.NumberFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : "uk-UA").format(count)}</span></span>`
+    ? `<span class="article-views" title="${pick(hints, lang)}" aria-label="${pick(labels, lang)}: ${count}"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>${new Intl.NumberFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "uk-UA").format(count)}</span></span>`
     : "";
   return views;
 }
@@ -1150,6 +1230,8 @@ function localizedField(article, field, lang) {
   const normalize = field === "title" ? normalizeUkrainianTitle : normalizeUkrainianQuotes;
   if (lang === "uk") return normalize(article[field]);
   const localized = article[`${field}_${lang}`];
+  // Польська: назви міст — офіційні польські (KSNG), навіть якщо переклад зроблено зі старими формами.
+  if (lang === "pl" && localized) return normalizePolish(localized);
   return localized || normalize(article[field]);
 }
 
@@ -1164,18 +1246,18 @@ function articleExcerpt(article, lang) {
   return raw || markdownToPlainText(localizedField(article, "body_md", lang), 200);
 }
 
-const ALL_LABEL = { uk: "Усі", en: "All", crh: "Episi", de: "Alle" };
-const CATEGORY_NAV_ARIA = { uk: "Рубрики новин", en: "News categories", crh: "Haber kategoriyaları", de: "Nachrichtenrubriken" };
+const ALL_LABEL = { uk: "Усі", en: "All", crh: "Episi", de: "Alle", pl: "Wszystkie" };
+const CATEGORY_NAV_ARIA = { uk: "Рубрики новин", en: "News categories", crh: "Haber kategoriyaları", de: "Nachrichtenrubriken", pl: "Działy wiadomości" };
 const CATEGORY_NAV_KIND = { "Новини": "news", "Статті": "articles", "Пресреліз": "press", "Анонс": "announce" };
 // Підписи фільтра форматів на головній (множина: «Пресрелізи», «Анонси»).
 const CATEGORY_NAV_LABELS = {
-  "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten" },
-  "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel" },
-  "Пресреліз": { uk: "Пресрелізи", en: "Press releases", crh: "Basın bildirileri", de: "Pressemitteilungen" },
-  "Анонс": { uk: "Анонси", en: "Announcements", crh: "İlânlar", de: "Ankündigungen" }
+  "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości" },
+  "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły" },
+  "Пресреліз": { uk: "Пресрелізи", en: "Press releases", crh: "Basın bildirileri", de: "Pressemitteilungen", pl: "Komunikaty prasowe" },
+  "Анонс": { uk: "Анонси", en: "Announcements", crh: "İlânlar", de: "Ankündigungen", pl: "Zapowiedzi" }
 };
 
-const TOP_NAV_LABEL = { uk: "Топ", en: "Top", crh: "Top", de: "Top" };
+const TOP_NAV_LABEL = { uk: "Топ", en: "Top", crh: "Top", de: "Top", pl: "Top" };
 
 function categoryNav(lang, activeTag, activeSort) {
   const labels = { all: pick(ALL_LABEL, lang), ...Object.fromEntries(CATEGORIES.map(category => [category, pick(CATEGORY_NAV_LABELS[category], lang)])) };
@@ -1191,7 +1273,7 @@ function categoryNav(lang, activeTag, activeSort) {
   return `<nav class="category-nav" aria-label="${pick(CATEGORY_NAV_ARIA, lang)}">${items.join("")}</nav>`;
 }
 
-const TOP_STORY_LABEL = { uk: "У центрі уваги", en: "Top story", crh: "Baş haber", de: "Im Fokus" };
+const TOP_STORY_LABEL = { uk: "У центрі уваги", en: "Top story", crh: "Baş haber", de: "Im Fokus", pl: "W centrum uwagi" };
 
 function articleCard(article, lang, baseUrl, variant, frontPage = true) {
   const title = articleTitle(article, lang);
@@ -1229,7 +1311,7 @@ const SHARE_LABELS = {
   en: { title: "Share", instagram: "Instagram: share to your story", copy: "Copy this link and paste it into Instagram", copied: "Link copied. Paste it into an Instagram message or a story link sticker." },
   uk: { title: "Поширити", instagram: "Instagram: поширити в сторіз", copy: "Скопіюйте посилання та вставте в Instagram", copied: "Посилання скопійовано. Вставте його в повідомлення Instagram або стікер посилання в історії." },
   crh: { title: "Paylaş", instagram: "Instagram: hikâyede paylaşmaq", copy: "Bağlantını kopiyalañız ve Instagram'ğa yapıştırıñız", copied: "Bağlantı kopiyalandı. Onı Instagram mesajına ya da hikâyedeki bağlantı etiketine yapıştırıñız." },
-  de: { title: "Teilen", instagram: "Instagram: in der Story teilen", copy: "Link kopieren und in Instagram einfügen", copied: "Link kopiert. Fügen Sie ihn in eine Instagram-Nachricht oder einen Link-Sticker in Ihrer Story ein." }
+  de: { title: "Teilen", instagram: "Instagram: in der Story teilen", copy: "Link kopieren und in Instagram einfügen", copied: "Link kopiert. Fügen Sie ihn in eine Instagram-Nachricht oder einen Link-Sticker in Ihrer Story ein." }, pl: { title: "Udostępnij", instagram: "Instagram: udostępnij w relacji", copy: "Skopiuj link i wklej go na Instagramie", copied: "Link skopiowany. Wklej go w wiadomości na Instagramie albo w naklejce z linkiem w relacji." }
 };
 
 // Inline brand icons keep the share controls independent of external icon services.
@@ -1254,7 +1336,7 @@ const GOOGLE_SOURCE_COPY = {
   uk: { aria: "Додати «ПроМедіа» до бажаних джерел Google", button: "Додати", text: "Додайте «ПроМедіа» до бажаних джерел Google — і наші новини траплятимуться вам частіше." },
   en: { aria: "Add ProMedia as a preferred source on Google", button: "Add", text: "Add ProMedia as a preferred source on Google to see our news more often." },
   crh: { aria: "«ProMedia»-nı Google-da tercih etilgen menbalarğa qoşmaq", button: "Qoşmaq", text: "«ProMedia»-nı Google-da tercih etilgen menbalarğa qoşuñız — haberlerimiz sizge daa sıq rastkelir." },
-  de: { aria: "ProMedia als bevorzugte Quelle bei Google hinzufügen", button: "Hinzufügen", text: "Fügen Sie ProMedia bei Google als bevorzugte Quelle hinzu, dann sehen Sie unsere Nachrichten häufiger." }
+  de: { aria: "ProMedia als bevorzugte Quelle bei Google hinzufügen", button: "Hinzufügen", text: "Fügen Sie ProMedia bei Google als bevorzugte Quelle hinzu, dann sehen Sie unsere Nachrichten häufiger." }, pl: { aria: "Dodaj ProMedia jako preferowane źródło w Google", button: "Dodaj", text: "Dodaj ProMedia jako preferowane źródło w Google, a częściej zobaczysz nasze wiadomości." }
 };
 const GOOGLE_G_MONO = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.5 12.27c0-.85-.08-1.67-.22-2.45H12v4.64h6.45a5.52 5.52 0 0 1-2.4 3.62v3h3.88c2.27-2.09 3.57-5.17 3.57-8.81Z"/><path d="M12 24c3.24 0 5.96-1.07 7.94-2.91l-3.88-3.01c-1.07.72-2.45 1.15-4.06 1.15-3.12 0-5.77-2.11-6.71-4.95H1.28v3.11A12 12 0 0 0 12 24Z"/><path d="M5.29 14.28a7.2 7.2 0 0 1 0-4.56V6.61H1.28a12 12 0 0 0 0 10.78l4.01-3.11Z"/><path d="M12 4.77c1.76 0 3.34.61 4.59 1.8l3.44-3.44A11.5 11.5 0 0 0 12 0 12 12 0 0 0 1.28 6.61l4.01 3.11C6.23 6.88 8.88 4.77 12 4.77Z"/></svg>';
 
@@ -1294,7 +1376,7 @@ const PROMEDIA_SOCIALS = [
   ["LinkedIn", "https://www.linkedin.com/company/promediaukraine"],
   ["YouTube", "https://www.youtube.com/@prostirmedia"]
 ];
-const FOLLOW_LABEL = { uk: "Стежте за ПроМедіа", en: "Follow ProMedia", crh: "ProMedia-nı taqip etiñiz", de: "Folgen Sie ProMedia" };
+const FOLLOW_LABEL = { uk: "Стежте за ПроМедіа", en: "Follow ProMedia", crh: "ProMedia-nı taqip etiñiz", de: "Folgen Sie ProMedia", pl: "Obserwuj ProMedia" };
 function followBlock(lang, placement) {
   const label = pick(FOLLOW_LABEL, lang);
   return `<section class="pm-follow pm-follow--${placement}" aria-label="${escapeHtml(label)}">
@@ -1327,15 +1409,15 @@ function articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl, coverFo
 </section>`;
 }
 
-const NO_ARTICLES_LABEL = { uk: "Статей поки немає.", en: "No articles yet.", crh: "Şimdilik maqale yoq.", de: "Noch keine Beiträge auf Deutsch." };
-const TOP_STORIES_ARIA = { uk: "Головні новини", en: "Top stories", crh: "Baş haberler", de: "Top-Nachrichten" };
-const LATEST_NEWS_LABEL = { uk: "Останні новини", en: "Latest news", crh: "Soñki haberler", de: "Neueste Nachrichten" };
+const NO_ARTICLES_LABEL = { uk: "Статей поки немає.", en: "No articles yet.", crh: "Şimdilik maqale yoq.", de: "Noch keine Beiträge auf Deutsch.", pl: "Brak jeszcze materiałów po polsku." };
+const TOP_STORIES_ARIA = { uk: "Головні новини", en: "Top stories", crh: "Baş haberler", de: "Top-Nachrichten", pl: "Najważniejsze wiadomości" };
+const LATEST_NEWS_LABEL = { uk: "Останні новини", en: "Latest news", crh: "Soñki haberler", de: "Neueste Nachrichten", pl: "Najnowsze wiadomości" };
 
 export const PRACTICE_TOPICS = [
-  { id: "audience", labels: { uk: "Залучати аудиторію", en: "Engage audiences", crh: "Auditoriyanı celp etmek", de: "Publikum gewinnen" }, tags: ["медійні спільноти", "медіаспільноти", "Медіаспільноти", "членство", "карта спільнот"] },
-  { id: "money", labels: { uk: "Знаходити гроші", en: "Find funding", crh: "Malî imkânlar tapmaq", de: "Finanzierung finden" }, tags: ["локальний бізнес", "фінансування", "фандрейзинг", "медіапідприємництво", "членство"] },
-  { id: "technology", labels: { uk: "Автоматизувати роботу", en: "Automate work", crh: "İşni avtomatlaştırmaq", de: "Arbeit automatisieren" }, tags: ["штучний інтелект", "Штучний інтелект", "ШІ", "автоматизація", "відкриті дані", "фактчекінг"] },
-  { id: "team", labels: { uk: "Розвивати команду", en: "Develop your team", crh: "Komandanı inkişaf ettirmek", de: "Team entwickeln" }, tags: ["журналістська освіта", "освіта", "навчання", "безпека журналістів", "ейджизм"] }
+  { id: "audience", labels: { uk: "Залучати аудиторію", en: "Engage audiences", crh: "Auditoriyanı celp etmek", de: "Publikum gewinnen", pl: "Angażować odbiorców" }, tags: ["медійні спільноти", "медіаспільноти", "Медіаспільноти", "членство", "карта спільнот"] },
+  { id: "money", labels: { uk: "Знаходити гроші", en: "Find funding", crh: "Malî imkânlar tapmaq", de: "Finanzierung finden", pl: "Znajdować finansowanie" }, tags: ["локальний бізнес", "фінансування", "фандрейзинг", "медіапідприємництво", "членство"] },
+  { id: "technology", labels: { uk: "Автоматизувати роботу", en: "Automate work", crh: "İşni avtomatlaştırmaq", de: "Arbeit automatisieren", pl: "Automatyzować pracę" }, tags: ["штучний інтелект", "Штучний інтелект", "ШІ", "автоматизація", "відкриті дані", "фактчекінг"] },
+  { id: "team", labels: { uk: "Розвивати команду", en: "Develop your team", crh: "Komandanı inkişaf ettirmek", de: "Team entwickeln", pl: "Rozwijać zespół" }, tags: ["журналістська освіта", "освіта", "навчання", "безпека журналістів", "ейджизм"] }
 ];
 
 function articleTags(article) {
@@ -1346,7 +1428,7 @@ const PRACTICE_COPY = {
   uk: { title: "Новини медіа та комунікацій", intro: "Новини медіа, журналістики та комунікацій для українських редакцій: ринок, дослідження, можливості, законодавство.", needs: "Що потрібно вашій редакції?", practice: "Взяти в роботу", latest: "Останні публікації", all: "Усі матеріали", research: "Дослідження", organisation: "ПроМедіа: події та проєкти", services: "Інструменти ПроМедіа", guide: "Посібник із розвитку спільнот", atlas: "Атлас Медіа", jobs: "Робота в медіа", filtered: "Матеріали за темою" },
   en: { title: "Media and communications news", intro: "Media, journalism and communications news for Ukrainian newsrooms: market, research, opportunities, regulation.", needs: "What does your newsroom need?", practice: "Put into practice", latest: "Latest publications", all: "All publications", research: "Research", organisation: "ProMedia: events and projects", services: "ProMedia tools", guide: "Community development guide", atlas: "Media Atlas", jobs: "Media jobs", filtered: "Explore this topic" },
   crh: { title: "Mediya ve kommunikatsiya haberleri", intro: "Ukrayina redaktsiyaları içün mediya, jurnalistika ve kommunikatsiya haberleri.", needs: "Redaktsiyañızğa ne kerek?", practice: "Amelde qullanıñız", latest: "Soñki neşirler", all: "Bütün neşirler", research: "Tedqiqatlar", organisation: "ProMedia: tedbirler ve leyhalar", services: "ProMedia aletleri", guide: "Cemaatlarnı inkişaf ettirüv qılavuzı", atlas: "Mediya Atlası", jobs: "Mediyada iş", filtered: "Mevzuğa ait neşirler" },
-  de: { title: "Nachrichten aus Medien und Kommunikation", intro: "Nachrichten über Medien, Journalismus und Kommunikation aus der Ukraine: Markt, Forschung, Chancen, Regulierung.", needs: "Was braucht Ihre Redaktion?", practice: "In die Praxis umsetzen", latest: "Neueste Beiträge", all: "Alle Beiträge", research: "Forschung", organisation: "ProMedia: Veranstaltungen und Projekte", services: "ProMedia-Tools", guide: "Leitfaden zur Community-Entwicklung", atlas: "Medienatlas", jobs: "Medienjobs", filtered: "Mehr zu diesem Thema" }
+  de: { title: "Nachrichten aus Medien und Kommunikation", intro: "Nachrichten über Medien, Journalismus und Kommunikation aus der Ukraine: Markt, Forschung, Chancen, Regulierung.", needs: "Was braucht Ihre Redaktion?", practice: "In die Praxis umsetzen", latest: "Neueste Beiträge", all: "Alle Beiträge", research: "Forschung", organisation: "ProMedia: Veranstaltungen und Projekte", services: "ProMedia-Tools", guide: "Leitfaden zur Community-Entwicklung", atlas: "Medienatlas", jobs: "Medienjobs", filtered: "Mehr zu diesem Thema" }, pl: { title: "Wiadomości o mediach i komunikacji", intro: "Wiadomości o mediach, dziennikarstwie i komunikacji z Ukrainy: rynek, badania, możliwości, regulacje.", needs: "Czego potrzebuje Twoja redakcja?", practice: "Zastosuj w praktyce", latest: "Najnowsze materiały", all: "Wszystkie materiały", research: "Badania", organisation: "ProMedia: wydarzenia i projekty", services: "Narzędzia ProMedia", guide: "Poradnik rozwoju społeczności", atlas: "Atlas mediów", jobs: "Praca w mediach", filtered: "Więcej na ten temat" }
 };
 
 
@@ -1354,7 +1436,7 @@ const PROJECT_PROMOS = {
   uk: { label: "Проєкт ПроМедіа", atlas: ["Хто стоїть за українськими медіа?", "Шукайте медіа та їхніх власників в Атласі Медіа.", "Відкрити Атлас"], jobs: ["Знайдіть свою роботу в медіа", "Вакансії та можливості для медійників.", "До вакансій"] },
   en: { label: "A ProMedia project", atlas: ["Who owns Ukrainian media?", "Explore media outlets and their owners in the Media Atlas.", "Open the Atlas"], jobs: ["Find your next media job", "Jobs and opportunities for media professionals.", "Explore jobs"] },
   crh: { label: "ProMedia leyhası", atlas: ["Ukrayina mediyasınıñ saipleri kim?", "Mediya Atlasında mediya ve saiplerini tapıñız.", "Atlasnı aç"], jobs: ["Mediyada iş tapıñız", "Mediya mütehassısları içün vakansiyalar.", "Vakansiyalar"] },
-  de: { label: "Ein Projekt von ProMedia", atlas: ["Wem gehören die ukrainischen Medien?", "Medien und ihre Eigentümer im Medienatlas finden.", "Atlas öffnen"], jobs: ["Finden Sie Ihren nächsten Medienjob", "Jobs und Chancen für Medienschaffende.", "Zu den Jobs"] }
+  de: { label: "Ein Projekt von ProMedia", atlas: ["Wem gehören die ukrainischen Medien?", "Medien und ihre Eigentümer im Medienatlas finden.", "Atlas öffnen"], jobs: ["Finden Sie Ihren nächsten Medienjob", "Jobs und Chancen für Medienschaffende.", "Zu den Jobs"] }, pl: { label: "Projekt ProMedia", atlas: ["Do kogo należą ukraińskie media?", "Znajdź media i ich właścicieli w Atlasie mediów.", "Otwórz Atlas"], jobs: ["Znajdź kolejną pracę w mediach", "Oferty pracy i możliwości dla ludzi mediów.", "Zobacz oferty"] }
 };
 
 function projectPromo(lang, project, placement) {
@@ -1366,7 +1448,7 @@ function projectPromo(lang, project, placement) {
       uk: { label: "Наші проєкти", brand: "АТЛАС МЕДІА", title: "Хто володіє українськими медіа?" },
       en: { label: "Our projects", brand: "MEDIA ATLAS", title: "Who owns Ukrainian media?" },
       crh: { label: "Leyhalarımız", brand: "MEDİYA ATLASI", title },
-      de: { label: "Unsere Projekte", brand: "MEDIENATLAS", title: "Wem gehören die ukrainischen Medien?" }
+      de: { label: "Unsere Projekte", brand: "MEDIENATLAS", title: "Wem gehören die ukrainischen Medien?" }, pl: { label: "Nasze projekty", brand: "ATLAS MEDIÓW", title: "Do kogo należą ukraińskie media?" }
     }, lang);
     return `<aside class="project-promo-slot" data-ad-slot="home-mosaic" aria-label="${escapeHtml(labels.label)}">
       <a class="project-promo atlas-display-ad" href="${escapeHtml(href)}">
@@ -1397,7 +1479,7 @@ function mosaicPromoTemplates(lang) {
     uk: { label: "Наші проєкти", guide: ["РОЗВИТОК СПІЛЬНОТ", "Як об’єднати аудиторію навколо медіа?", "Відкрити посібник"], ratings: ["РЕЙТИНГ ЖУРФАКІВ", "Де навчатися журналістики?", "Переглянути рейтинг"] },
     en: { label: "Our projects", guide: ["COMMUNITY GUIDE", "Build a community around your media", "Explore the guide"], ratings: ["JOURNALISM SCHOOLS", "Where to study journalism?", "Explore the ranking"] },
     crh: { label: "Leyhalarımız", guide: ["CEMAAT REHBERİ", "Mediya etrafında cemaat quruñız", "Rehberni aç"], ratings: ["FAKÜLTELER REYTİNGİ", "Jurnalistikanı qayda ögrenmeli?", "Reytingni aç"] },
-    de: { label: "Unsere Projekte", guide: ["COMMUNITY-LEITFADEN", "Eine Community rund um Ihr Medium aufbauen", "Leitfaden öffnen"], ratings: ["JOURNALISTIK-RANKING", "Wo studiert man Journalismus?", "Ranking ansehen"] }
+    de: { label: "Unsere Projekte", guide: ["COMMUNITY-LEITFADEN", "Eine Community rund um Ihr Medium aufbauen", "Leitfaden öffnen"], ratings: ["JOURNALISTIK-RANKING", "Wo studiert man Journalismus?", "Ranking ansehen"] }, pl: { label: "Nasze projekty", guide: ["PORADNIK SPOŁECZNOŚCI", "Zbuduj społeczność wokół swojego medium", "Otwórz poradnik"], ratings: ["RANKING DZIENNIKARSTWA", "Gdzie studiować dziennikarstwo?", "Zobacz ranking"] }
   }, lang);
   return ["guide", "ratings"].map(project => {
     const [brand, title, action] = copy[project];
@@ -1469,15 +1551,15 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     url: `${baseUrl}${prefix}/${activeTag ? `?tag=${encodeURIComponent(activeTag)}` : topic ? `?topic=${topic.id}` : activeSort === "top" ? "?sort=top" : ""}`, lang, bodyHtml });
 }
 
-const LEAD_SIDE_LABEL = { uk: "Останні", en: "Latest", crh: "Soñki", de: "Neueste" };
-const PINNED_LABEL = { uk: "Закріплено", en: "Pinned", crh: "Bekitilgen", de: "Angeheftet" };
-const LEAD_SIDE_TOP_LABEL = { uk: "Найчитаніші", en: "Most read", crh: "Eñ çoq oqulğanlar", de: "Meistgelesen" };
+const LEAD_SIDE_LABEL = { uk: "Останні", en: "Latest", crh: "Soñki", de: "Neueste", pl: "Najnowsze" };
+const PINNED_LABEL = { uk: "Закріплено", en: "Pinned", crh: "Bekitilgen", de: "Angeheftet", pl: "Przypięte" };
+const LEAD_SIDE_TOP_LABEL = { uk: "Найчитаніші", en: "Most read", crh: "Eñ çoq oqulğanlar", de: "Meistgelesen", pl: "Najczęściej czytane" };
 const LEAD_RUBRICS = {
-  "Пресреліз": { uk: "Пресреліз", en: "Press release", crh: "Basın bildirisi", de: "Pressemitteilung" },
-  "Анонс": { uk: "Анонс", en: "Announcement", crh: "İlân", de: "Ankündigung" },
-  "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten" },
-  "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel" },
-  "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen" }
+  "Пресреліз": { uk: "Пресреліз", en: "Press release", crh: "Basın bildirisi", de: "Pressemitteilung", pl: "Komunikat prasowy" },
+  "Анонс": { uk: "Анонс", en: "Announcement", crh: "İlân", de: "Ankündigung", pl: "Zapowiedź" },
+  "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości" },
+  "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły" },
+  "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia" }
 };
 
 function leadMeta(article, lang) {
@@ -1535,14 +1617,14 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
   </section>`;
 }
 
-const BACK_TO_NEWS_LABEL = { uk: "← Усі новини", en: "← All news", crh: "← Episi haberler", de: "← Alle Nachrichten" };
-const ABOUT_LABEL = { uk: "Про кого:", en: "About:", crh: "Kimler aqqında:", de: "Über:" };
+const BACK_TO_NEWS_LABEL = { uk: "← Усі новини", en: "← All news", crh: "← Episi haberler", de: "← Alle Nachrichten", pl: "← Wszystkie wiadomości" };
+const ABOUT_LABEL = { uk: "Про кого:", en: "About:", crh: "Kimler aqqında:", de: "Über:", pl: "O kim:" };
 
 // Картка «Медіа в матеріалі» під новиною — поруч із карткою «Люди в матеріалі».
 // Показуємо лише медіа, які є в Атласі медіа або на карті спільнот, з посиланнями на обидва.
-const MEDIA_BOX_ATLAS = { uk: "В Атласі медіа", en: "In the Media Atlas", crh: "Mediya Atlasında", de: "Im Medienatlas" };
-const MEDIA_BOX_MAP = { uk: "На карті спільнот", en: "On the community map", crh: "Cemaatlar haritasında", de: "Auf der Community-Karte" };
-const MEDIA_BOX_SITE = { uk: "Сайт", en: "Website", crh: "Sayt", de: "Website" };
+const MEDIA_BOX_ATLAS = { uk: "В Атласі медіа", en: "In the Media Atlas", crh: "Mediya Atlasında", de: "Im Medienatlas", pl: "W Atlasie mediów" };
+const MEDIA_BOX_MAP = { uk: "На карті спільнот", en: "On the community map", crh: "Cemaatlar haritasında", de: "Auf der Community-Karte", pl: "Na mapie społeczności" };
+const MEDIA_BOX_SITE = { uk: "Сайт", en: "Website", crh: "Sayt", de: "Website", pl: "Strona" };
 
 function localizedAtlasUrl(url, lang) {
   if (!url || lang === "uk") return url;
@@ -1550,13 +1632,13 @@ function localizedAtlasUrl(url, lang) {
 }
 
 // Картка «Університети в матеріалі»: посилання на сторінку закладу в рейтингу журфаків.
-const UNI_BOX_TITLE = { uk: "Університети в матеріалі", en: "Universities in this story", crh: "Bu materialdaki universitetler", de: "Universitäten in diesem Beitrag" };
-const UNI_BOX_LINK = { uk: "У рейтингу журфаків", en: "In the journalism schools ranking", crh: "Jurnalistika fakülteleri reytinginde", de: "Im Journalistik-Ranking" };
+const UNI_BOX_TITLE = { uk: "Університети в матеріалі", en: "Universities in this story", crh: "Bu materialdaki universitetler", de: "Universitäten in diesem Beitrag", pl: "Uczelnie w tym materiale" };
+const UNI_BOX_LINK = { uk: "У рейтингу журфаків", en: "In the journalism schools ranking", crh: "Jurnalistika fakülteleri reytinginde", de: "Im Journalistik-Ranking", pl: "W rankingu kierunków dziennikarskich" };
 
 // Картка «Медіабренди в матеріалі»: досьє з brands.promedia.report для брендів із тегів новини.
 // Бренди, які вже є в картці «Українські медіа в матеріалі» (Атлас / карта спільнот), не дублюємо.
-const BRANDS_BOX_TITLE = { uk: "Медіабренди в матеріалі", en: "Media brands in this story", crh: "Bu materialdaki mediya brendleri", de: "Medienmarken in diesem Beitrag" };
-const BRANDS_BOX_LINK = { uk: "Досьє", en: "Profile", crh: "Dosye", de: "Profil" };
+const BRANDS_BOX_TITLE = { uk: "Медіабренди в матеріалі", en: "Media brands in this story", crh: "Bu materialdaki mediya brendleri", de: "Medienmarken in diesem Beitrag", pl: "Marki medialne w tym materiale" };
+const BRANDS_BOX_LINK = { uk: "Досьє", en: "Profile", crh: "Dosye", de: "Profil", pl: "Profil" };
 
 function brandRows(tags, lang, media = []) {
   if (!BRANDS_BASE_URL) return "";
@@ -1610,7 +1692,7 @@ function mediaRows(media, lang) {
   if (!items.length) return "";
   const rows = items.map((m) => {
     const c = m.community || {};
-    const description = lang === "en" || lang === "de" ? (c.descriptionEn || c.description) : lang === "crh" ? (c.descriptionCrh || c.description) : c.description;
+    const description = lang === "en" || AI_LANGS.has(lang) ? (c.descriptionEn || c.description) : lang === "crh" ? (c.descriptionCrh || c.description) : c.description;
     const city = lang === "uk" ? (c.city || m.city) : (c.cityEn || c.city || m.city);
     const mapUrl = m.community ? `https://communities.promedia.report${langPrefix(extLang(lang))}/media/?id=${encodeURIComponent(c.id)}` : "";
     const atlasUrl = localizedAtlasUrl(m.atlasUrl, lang);
@@ -1655,7 +1737,7 @@ function personLd(slug, lang) {
   const p = (typeof PEOPLE !== "undefined" && Array.isArray(PEOPLE) ? PEOPLE : []).find(x => x.slug === slug);
   if (!p) return undefined;
   const base = (PEOPLE_BASE_URL || "https://people.promedia.report").replace(/\/$/, "");
-  return { "@type": "Person", name: lang === "uk" ? p.name.uk : (p.name.en || p.name.uk), url: `${base}${lang === "en" || lang === "de" ? "/en" : ""}/${p.slug}/` };
+  return { "@type": "Person", name: lang === "uk" ? p.name.uk : (p.name.en || p.name.uk), url: `${base}${lang === "en" || AI_LANGS.has(lang) ? "/en" : ""}/${p.slug}/` };
 }
 
 function articleAuthorLd(tags, lang) {
@@ -1699,6 +1781,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${listenPlayer(article, lang)}
   <div class="article-body">${withGoogleSourceStrip(bodyHtmlContent, lang)}</div>
   ${lang === "de" ? `<p class="article-ai-translation"><em>Dieser Beitrag wurde mit KI aus dem Ukrainischen übersetzt. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original auf Ukrainisch</a></em></p>` : ""}
+  ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
   ${followBlock(lang, "article-end")}
   ${newsletterSlot(lang, "article-end")}
@@ -1737,27 +1820,28 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
     },
     lang,
     bodyHtml,
-    hasDe: Boolean(article.title_de)
+    hasDe: Boolean(article.title_de),
+    hasPl: Boolean(article.title_pl)
   });
 }
 
 // Права колонка статті на десктопі (owner, 2026-11-22): «Найчитаніше», підписка на розсилку
 // і липкий блок плоских банерів сервісів ПроМедіа. На мобільних колонку приховано.
-const ASIDE_POPULAR_LABEL = { uk: "Найчитаніше за місяць", en: "Most read this month", crh: "Ay içinde en çoq oqulğanlar", de: "Meistgelesen in diesem Monat" };
-const ASIDE_SERVICES_LABEL = { uk: "Сервіси ПроМедіа", en: "ProMedia services", crh: "ProMedia hizmetleri", de: "ProMedia-Dienste" };
+const ASIDE_POPULAR_LABEL = { uk: "Найчитаніше за місяць", en: "Most read this month", crh: "Ay içinde en çoq oqulğanlar", de: "Meistgelesen in diesem Monat", pl: "Najczęściej czytane w tym miesiącu" };
+const ASIDE_SERVICES_LABEL = { uk: "Сервіси ПроМедіа", en: "ProMedia services", crh: "ProMedia hizmetleri", de: "ProMedia-Dienste", pl: "Usługi ProMedia" };
 const ASIDE_SERVICES = [
   { key: "atlas", url: NETWORK_URLS.atlas,
-    title: { uk: "Атлас медіа", en: "Media Atlas", crh: "Mediya atlası", de: "Medienatlas" },
-    text: { uk: "Хто володіє українськими медіа — реєстр Нацради щомісяця", en: "Who owns Ukrainian media — the regulator's registry, monthly", crh: "Ukrain mediyalarına kim saip", de: "Wem gehören die ukrainischen Medien? Das Register der Medienaufsicht, monatlich" } },
+    title: { uk: "Атлас медіа", en: "Media Atlas", crh: "Mediya atlası", de: "Medienatlas", pl: "Atlas mediów" },
+    text: { uk: "Хто володіє українськими медіа — реєстр Нацради щомісяця", en: "Who owns Ukrainian media — the regulator's registry, monthly", crh: "Ukrain mediyalarına kim saip", de: "Wem gehören die ukrainischen Medien? Das Register der Medienaufsicht, monatlich", pl: "Do kogo należą ukraińskie media? Rejestr regulatora mediów co miesiąc" } },
   { key: "communities", url: NETWORK_URLS.communities,
-    title: { uk: "Карта медійних спільнот", en: "Media communities map", crh: "Mediya cemaatları haritası", de: "Karte der Medien-Communitys" },
-    text: { uk: "Місцеві медіа та спільноти навколо них по всій Україні", en: "Local media and their communities across Ukraine", crh: "Bütün Ukrainadaki yerli mediyalar", de: "Lokale Medien und ihre Communitys in der ganzen Ukraine" } },
+    title: { uk: "Карта медійних спільнот", en: "Media communities map", crh: "Mediya cemaatları haritası", de: "Karte der Medien-Communitys", pl: "Mapa społeczności medialnych" },
+    text: { uk: "Місцеві медіа та спільноти навколо них по всій Україні", en: "Local media and their communities across Ukraine", crh: "Bütün Ukrainadaki yerli mediyalar", de: "Lokale Medien und ihre Communitys in der ganzen Ukraine", pl: "Lokalne media i ich społeczności w całej Ukrainie" } },
   { key: "ratings", url: NETWORK_URLS.ratings,
-    title: { uk: "Рейтинг журфаків", en: "Journalism schools ranking", crh: "Jurnalistika fakultetleri reytingi", de: "Journalistik-Ranking" },
-    text: { uk: "Де вчитися журналістики: рейтинг за даними вступу", en: "Where to study journalism: a ranking based on admissions data", crh: "Jurnalistikanı qayda ögrenmeli", de: "Wo man Journalismus studiert: ein Ranking nach Zulassungsdaten" } },
+    title: { uk: "Рейтинг журфаків", en: "Journalism schools ranking", crh: "Jurnalistika fakultetleri reytingi", de: "Journalistik-Ranking", pl: "Ranking kierunków dziennikarskich" },
+    text: { uk: "Де вчитися журналістики: рейтинг за даними вступу", en: "Where to study journalism: a ranking based on admissions data", crh: "Jurnalistikanı qayda ögrenmeli", de: "Wo man Journalismus studiert: ein Ranking nach Zulassungsdaten", pl: "Gdzie studiować dziennikarstwo: ranking na podstawie danych rekrutacyjnych" } },
   { key: "people", url: { uk: "https://people.promedia.report/", en: "https://people.promedia.report/", crh: "https://people.promedia.report/" },
-    title: { uk: "Люди", en: "People", crh: "İnsanlar", de: "Personen" },
-    text: { uk: "Досьє журналістів, медійників і комунікаційників", en: "Profiles of journalists and media people", crh: "Jurnalistlerniñ dosyeleri", de: "Profile von Journalistinnen, Journalisten und Medienschaffenden" } }
+    title: { uk: "Люди", en: "People", crh: "İnsanlar", de: "Personen", pl: "Ludzie" },
+    text: { uk: "Досьє журналістів, медійників і комунікаційників", en: "Profiles of journalists and media people", crh: "Jurnalistlerniñ dosyeleri", de: "Profile von Journalistinnen, Journalisten und Medienschaffenden", pl: "Profile dziennikarek, dziennikarzy i ludzi mediów" } }
 ];
 
 function articleAside(popular, lang) {
@@ -1805,16 +1889,16 @@ export function renderNewsletterPage({ baseUrl }) {
 // Архів (2026-11-25): прості сторінки з датами й заголовками, по 50 на сторінку.
 // Без фото й важких скриптів — щоб старші новини мали звичайні посилання для пошукових систем.
 export const ARCHIVE_PAGE_SIZE = 50;
-const ARCHIVE_LABEL = { uk: "Архів новин", en: "News archive", crh: "Haberler arşivi", de: "Nachrichtenarchiv" };
+const ARCHIVE_LABEL = { uk: "Архів новин", en: "News archive", crh: "Haberler arşivi", de: "Nachrichtenarchiv", pl: "Archiwum wiadomości" };
 const ARCHIVE_INTRO = {
   uk: "Усі матеріали «Новин ПроМедіа» від найновіших до найстаріших.",
   en: "All ProMedia News stories, from newest to oldest.",
   crh: "ProMedia haberleriniñ episi, eñ yañısından eñ eskisine qadar.",
-  de: "Alle Beiträge von ProMedia Nachrichten auf Deutsch, vom neuesten zum ältesten."
+  de: "Alle Beiträge von ProMedia Nachrichten auf Deutsch, vom neuesten zum ältesten.", pl: "Wszystkie materiały Wiadomości ProMedia po polsku, od najnowszych do najstarszych."
 };
-const ARCHIVE_PAGE_WORD = { uk: "Сторінка", en: "Page", crh: "Saife", de: "Seite" };
-const ARCHIVE_NEWER = { uk: "← Новіші", en: "← Newer", crh: "← Yañıları", de: "← Neuere" };
-const ARCHIVE_OLDER = { uk: "Старіші →", en: "Older →", crh: "Eskileri →", de: "Ältere →" };
+const ARCHIVE_PAGE_WORD = { uk: "Сторінка", en: "Page", crh: "Saife", de: "Seite", pl: "Strona" };
+const ARCHIVE_NEWER = { uk: "← Новіші", en: "← Newer", crh: "← Yañıları", de: "← Neuere", pl: "← Nowsze" };
+const ARCHIVE_OLDER = { uk: "Старіші →", en: "Older →", crh: "Eskileri →", de: "Ältere →", pl: "Starsze →" };
 
 function archiveHref(lang, page) {
   return `${langPrefix(lang)}/archive/${page > 1 ? `${page}/` : ""}`;
@@ -1846,7 +1930,7 @@ export function renderArchivePage({ articles, lang, baseUrl, page, pages, total 
   });
 }
 
-const NOT_FOUND_LABEL = { uk: "Сторінку не знайдено.", en: "Page not found.", crh: "Saife tapılmadı.", de: "Seite nicht gefunden." };
+const NOT_FOUND_LABEL = { uk: "Сторінку не знайдено.", en: "Page not found.", crh: "Saife tapılmadı.", de: "Seite nicht gefunden.", pl: "Nie znaleziono strony." };
 
 export function renderNotFound(lang, baseUrl) {
   const bodyHtml = `

@@ -15,10 +15,14 @@ const STATE_TABLE_SQL = "CREATE TABLE IF NOT EXISTS scheduler_state (key TEXT PR
 const ERRORS_TABLE_SQL =
   "CREATE TABLE IF NOT EXISTS translation_errors (kind TEXT NOT NULL, item_id INTEGER NOT NULL, lang TEXT NOT NULL, failed_at TEXT NOT NULL, error TEXT, PRIMARY KEY (kind, item_id, lang))";
 
-// Що перекладає cron. Етап PL 2/3 (29.11.2026): польською перекладаються лише проєкти (не більше 3 за запуск,
-// через 2 години після правки). Етап 3 вмикає articles (з денним лімітом).
+// Що перекладає cron. Етап PL 3/3 (29.11.2026): проєкти (не більше 3 за запуск) і новини — з ДЕННИМ ЛІМІТОМ,
+// щоб масова поява машинних сторінок не виглядала для Google як «scaled content»:
+// articlesPerDay — скільки новин на добу (київська доба), maxArticlesPerRun — скільки за один запуск cron.
+// Від найсвіжіших до найстаріших, через 2 години після останньої правки. Нові новини, опубліковані через код
+// одразу з польським текстом (titlePl…), у ліміт не входять — їх перекладати не треба.
+export const PL_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
-  pl: { projects: true, articles: false, maxItemsPerRun: 3 }
+  pl: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: PL_ARTICLES_PER_DAY }
 };
 
 // ---------- Польська ----------
@@ -145,6 +149,22 @@ export async function translateTo(env, lang, kind, source) {
 }
 
 const lockKey = (lang) => `${lang}_translate_lock`;
+const dayKey = (lang) => `${lang}_articles_translated_day`;
+// Київська дата (YYYY-MM-DD) — лічильник денного ліміту скидається опівночі за Києвом.
+export function kyivDate(now = new Date()) {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Kyiv", year: "numeric", month: "2-digit", day: "2-digit" }).format(now);
+}
+async function articlesToday(db, lang) {
+  const row = await db.prepare("SELECT value FROM scheduler_state WHERE key = ?").bind(dayKey(lang)).first();
+  const [date, count] = String(row?.value || "").split(":");
+  return date === kyivDate() ? Number(count) || 0 : 0;
+}
+async function countArticle(db, lang) {
+  const n = (await articlesToday(db, lang)) + 1;
+  await db.prepare(
+    "INSERT INTO scheduler_state (key, value) VALUES (?, ?) ON CONFLICT(key) DO UPDATE SET value = excluded.value"
+  ).bind(dayKey(lang), `${kyivDate()}:${n}`).run();
+}
 async function takeLock(db, lang) {
   await db.prepare(STATE_TABLE_SQL).run();
   const row = await db.prepare("SELECT value FROM scheduler_state WHERE key = ?").bind(lockKey(lang)).first();
@@ -186,16 +206,21 @@ export async function pendingFor(db, lang, { projects = true, articles = true } 
 }
 
 // Перекладає до maxItems матеріалів однією мовою. Повертає перекладені slug.
-export async function runTranslation(env, lang, { projects = false, articles = false, maxItems = 3, budgetMs = 4 * 60 * 1000 } = {}) {
+export async function runTranslation(env, lang, { projects = false, articles = false, maxItems = 3, maxArticlesPerRun = 2, articlesPerDay = 0, budgetMs = 4 * 60 * 1000 } = {}) {
   const db = env.DB;
   if (!LANGUAGES[lang] || (!projects && !articles)) return [];
   if (!String(env.OPENAI_API_KEY || "").trim()) return [];
   if (!(await takeLock(db, lang))) return [];
   const started = Date.now();
   const done = [];
+  let articlesThisRun = 0;
   try {
     for (let n = 0; n < maxItems && Date.now() - started < budgetMs; n++) {
-      const job = await pendingFor(db, lang, { projects, articles });
+      // Денний ліміт новин (0 = без ліміту) і ліміт за запуск.
+      const articlesAllowed = articles && articlesThisRun < maxArticlesPerRun
+        && (!articlesPerDay || (await articlesToday(db, lang)) < articlesPerDay);
+      if (!projects && !articlesAllowed) break;
+      const job = await pendingFor(db, lang, { projects, articles: articlesAllowed });
       if (!job) break;
       const { kind, row } = job;
       const table = kind === "project" ? "projects" : "articles";
@@ -215,6 +240,7 @@ export async function runTranslation(env, lang, { projects = false, articles = f
           `UPDATE ${table} SET ${cols.map((c) => `${c} = ?`).join(", ")}, ${lang}_translated_at = ? WHERE id = ?`
         ).bind(...cols.map((c) => tr[c] || null), new Date().toISOString(), row.id).run();
         await db.prepare("DELETE FROM translation_errors WHERE kind = ? AND item_id = ? AND lang = ?").bind(kind, row.id, lang).run();
+        if (kind === "article") { articlesThisRun++; await countArticle(db, lang); }
         done.push(row.slug);
       } catch (err) {
         await db.prepare(
@@ -235,7 +261,10 @@ export async function runLanguageTranslations(env, enabled = ENABLED) {
   const out = {};
   for (const [lang, cfg] of Object.entries(enabled)) {
     if (!cfg || (!cfg.projects && !cfg.articles)) continue;
-    out[lang] = await runTranslation(env, lang, { projects: !!cfg.projects, articles: !!cfg.articles, maxItems: cfg.maxItemsPerRun || 3 });
+    out[lang] = await runTranslation(env, lang, {
+      projects: !!cfg.projects, articles: !!cfg.articles, maxItems: cfg.maxItemsPerRun || 3,
+      maxArticlesPerRun: cfg.maxArticlesPerRun || 2, articlesPerDay: cfg.articlesPerDay || 0
+    });
   }
   return out;
 }
@@ -249,9 +278,11 @@ export async function languageStatus(db, lang) {
   const a = await count("articles", "status = 'published' AND deleted_at IS NULL");
   const p = await count("projects", "publication_status = 'published' AND deleted_at IS NULL");
   const errors = (await db.prepare("SELECT kind, item_id, failed_at, error FROM translation_errors WHERE lang = ? ORDER BY failed_at DESC LIMIT 10").bind(lang).all()).results || [];
+  const today = await db.prepare("SELECT value FROM scheduler_state WHERE key = ?").bind(dayKey(lang)).first().catch(() => null);
   return {
     lang,
     enabled: ENABLED[lang] || null,
+    articlesTranslatedToday: String(today?.value || "").startsWith(kyivDate()) ? Number(String(today.value).split(":")[1]) || 0 : 0,
     articles: { total: a?.total || 0, translated: a?.done || 0 },
     projects: { total: p?.total || 0, translated: p?.done || 0 },
     errors

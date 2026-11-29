@@ -17,8 +17,8 @@
     if (htmlLang.indexOf("crh") === 0 || path === "/crh" || path.indexOf("/crh/") === 0) return "crh";
     if (htmlLang.indexOf("en") === 0 || path === "/en" || path.indexOf("/en/") === 0) return "en";
     if (htmlLang.indexOf("de") === 0 || path === "/de" || path.indexOf("/de/") === 0) return "de";
-    // Польська головна (з 28.11.2026): польських новин ще немає — показуємо англійські й ведемо на /en/.
-    if (htmlLang.indexOf("pl") === 0 || path === "/pl" || path.indexOf("/pl/") === 0) return "en";
+    // Польська головна: польські новини (з 29.11.2026); поки їх менше трьох — англійські (див. нижче).
+    if (htmlLang.indexOf("pl") === 0 || path === "/pl" || path.indexOf("/pl/") === 0) return "pl";
     return "uk";
   }
 
@@ -37,23 +37,23 @@
   function formatDate(value, lang) {
     var date = new Date(value);
     if (isNaN(date.getTime())) return "";
-    return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : "uk-UA", {
+    return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "uk-UA", {
       day: "2-digit", month: "2-digit", year: "numeric"
     }).format(date);
   }
 
   var RUBRICS = {
-    "Пресреліз": { uk: "Пресреліз", en: "Press release", crh: "Basın bildirisi", de: "Pressemitteilung" },
-    "Анонс": { uk: "Анонс", en: "Announcement", crh: "İlân", de: "Ankündigung" },
-    "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten" },
-    "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel" },
-    "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen" }
+    "Пресреліз": { uk: "Пресреліз", en: "Press release", crh: "Basın bildirisi", de: "Pressemitteilung", pl: "Komunikat prasowy" },
+    "Анонс": { uk: "Анонс", en: "Announcement", crh: "İlân", de: "Ankündigung", pl: "Zapowiedź" },
+    "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości" },
+    "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły" },
+    "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia" }
   };
 
   function localized(item, field, lang) {
-    var suffix = lang === "en" ? "En" : lang === "crh" ? "Crh" : lang === "de" ? "De" : "";
+    var suffix = lang === "en" ? "En" : lang === "crh" ? "Crh" : lang === "de" ? "De" : lang === "pl" ? "Pl" : "";
     // Німецькою фото беремо англійське, якщо воно є (на ньому може бути текст).
-    if (lang === "de" && field === "coverImageUrl") return item.coverImageUrlEn || item.coverImageUrl || "";
+    if ((lang === "de" || lang === "pl") && field === "coverImageUrl") return item.coverImageUrlEn || item.coverImageUrl || "";
     return (suffix && item[field + suffix]) || item[field] || "";
   }
 
@@ -176,7 +176,7 @@
     function listItem(item, extra) {
       var li = el("li", "pm-news-lead-item" + (item.isImportant ? " pm-news-lead-item--important" : "") + (isPinned(item) ? " pm-news-lead-item--pinned" : "") + extra);
       if (isPinned(item)) {
-        var pinLabel = lang === "en" ? "Pinned" : lang === "crh" ? "Bekitilgen" : lang === "de" ? "Angeheftet" : "Закріплено";
+        var pinLabel = lang === "en" ? "Pinned" : lang === "crh" ? "Bekitilgen" : lang === "de" ? "Angeheftet" : lang === "pl" ? "Przypięte" : "Закріплено";
         var pin = el("span", "pm-news-lead-pin");
         pin.title = pinLabel;
         pin.setAttribute("aria-label", pinLabel);
@@ -275,7 +275,7 @@
 
     if (rest.length) {
       var side = el("aside", "pm-news-lead-side");
-      side.setAttribute("aria-label", lang === "en" ? "Latest" : lang === "crh" ? "Soñki" : lang === "de" ? "Neueste" : "Останні");
+      side.setAttribute("aria-label", lang === "en" ? "Latest" : lang === "crh" ? "Soñki" : lang === "de" ? "Neueste" : lang === "pl" ? "Najnowsze" : "Останні");
       var list = el("ol", "pm-news-lead-list");
       rest.forEach(function (item, i) {
         list.appendChild(listItem(item, (isNewer(item) ? " pm-news-lead-item--newer" : "") + (i >= 5 ? " pm-news-lead-item--extra" : "")));
@@ -306,7 +306,7 @@
     var allNewsLink = document.querySelector(".pm-featured-news-all");
     if (allNewsLink) allNewsLink.href = NEWS_ORIGIN + (lang === "uk" ? "/" : "/" + lang + "/");
 
-    window.fetch(lang === "de" ? API_URL_DE : API_URL, { mode: "cors", credentials: "omit", cache: "no-store" })
+    window.fetch(lang === "de" || lang === "pl" ? API_URL_DE : API_URL, { mode: "cors", credentials: "omit", cache: "no-store" })
       .then(function (response) {
         if (!response.ok) throw new Error("HTTP " + response.status);
         return response.json();
@@ -315,6 +315,11 @@
         var items = Array.isArray(data.items) ? data.items : [];
         // Німецькою — лише вже перекладені новини (переклад ШІ з'являється через ~2 години).
         if (lang === "de") items = items.filter(function (item) { return item.titleDe; });
+        // Польською — лише перекладені; поки їх менше трьох (архів перекладається поступово) — англійські новини.
+        if (lang === "pl") {
+          var pl = items.filter(function (item) { return item.titlePl; });
+          if (pl.length >= 3) items = pl; else lang = "en";
+        }
         if (!items.length) return;
 
         injectStyles();
