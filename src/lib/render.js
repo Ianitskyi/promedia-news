@@ -53,6 +53,7 @@ const TAG_LABELS_EN = {
   "ігри": "games",
   "громадське мовлення": "public broadcasting",
   "Дональд Трамп": "Donald Trump",
+  "Непал": "Nepal",
   "Казахстан": "Kazakhstan",
   "Іран": "Iran",
   "телебачення": "television",
@@ -327,6 +328,7 @@ const TAG_LABELS_CRH = {
   "ігри": "oyunlar",
   "громадське мовлення": "içtimaiy yayın",
   "Дональд Трамп": "Donald Tramp",
+  "Непал": "Nepal",
   "Казахстан": "Qazaqstan",
   "Іран": "İran",
   "телебачення": "televideniye",
@@ -565,6 +567,7 @@ const TAG_LABELS_CRH = {
 const TAG_LABELS_DE = {
   "Crimea Chronicle": "Crimea Chronicle", "Крим": "Krim", "Керченський міст": "Kertsch-Brücke", "ігри": "Spiele",
   "громадське мовлення": "öffentlicher Rundfunk",
+  "Непал": "Nepal",
   "Казахстан": "Kasachstan",
   "Іран": "Iran",
   "Євробачення": "Eurovision", "Нацвідбір 2027": "Vidbir 2027",
