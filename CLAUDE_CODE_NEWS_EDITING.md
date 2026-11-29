@@ -216,7 +216,7 @@ admin credentials через змінні середовища. Не запус�
 ## Польська версія (29.11.2026, етапами)
 
 План: етап 1 — основа + головна (зроблено 29.11.2026); етап 2 — проєкти й «Про нас» (зроблено 29.11.2026); етап 3 — новини з денним
-лімітом архіву (зроблено 29.11.2026) (щоб пошуковики не сприйняли масову появу машинних сторінок як «scaled content»). Далі так само — французька.
+лімітом архіву (зроблено 29.11.2026) (щоб пошуковики не сприйняли масову появу машинних сторінок як «scaled content»). Далі так само — французька (розділ «Французька версія»).
 
 - Інфраструктура: колонки `*_pl` і `pl_translated_at` в `articles` і `projects` (`migrations/0037_polish.sql`;
   у production їх додає `scripts/ensure-language-columns.mjs pl` під час деплою воркера).
@@ -341,3 +341,14 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 
 - Якщо в тексті згадано медіа (особливо головне медіа новини), шукайте його в `public/data/atlas-brands.json` і ставте id у `"relatedMediaIds"` нової новини; для вже опублікованої — рядок у `content/related-media.json`. Тоді під новиною з'являється блок «Медіабренди в матеріалі» з посиланням на Атлас. Сайт медіа для кнопки «Сайт ↗» — `public/data/media-sites.json`.
 - `scripts/check-article-pages.mjs` (крок «Check dossier cards» у публікації): медіа з Атласу, згадане в тексті в «лапках» без картки, дає `::warning::` з id; заданий `relatedMediaIds` без блоку карток на сторінці — помилка. Офлайн-аудит усіх новин: `CHECK_MENTIONS_ONLY=1 node scripts/check-article-pages.mjs`.
+
+## Французька версія (29.11.2026, етапами)
+
+План — як у польської: етап 1 — основа + головна (зроблено 29.11.2026); етап 2 — проєкти й «Про нас»; етап 3 — новини з денним лімітом архіву.
+
+- Головна: `main-site/build-fr.py` будує `static/fr/index.html` і `static/fr/support/index.html` з англійських (запускати після кожної зміни `static/en/index.html` чи `static/en/support/index.html`, разом з `build-de.py` і `build-pl.py`). Розділи без французької (новини, проєкти, «Про нас», умови пожертви, приватність) ведуть на англійську; блок новин на французькій головній показує англійські новини (`public/js/promedia-featured-news.js`).
+- hreflang `fr` стоїть на всіх мовних версіях головної й «Підтримати» (після `pl`); sitemap — `/fr/`; автовибір мови — `SITE_LANGUAGES` у `main-site/static-worker.js` і `promedia-language-suggest.js`.
+- Перемикач мов: «Français» — `LANG_NAMES`, тексти `L.fr` і `FR_HOSTS` у `public/js/promedia-global-shell.js` (зараз лише головна). Новий сайт французькою = допишіть хост у `FR_HOSTS`.
+- Інфраструктура: колонки `*_fr` і `fr_translated_at` (`migrations/0038_french.sql`; у production — `scripts/ensure-language-columns.mjs pl,fr` у деплої воркера).
+- Автопереклад: `src/lib/translateLang.js`, `LANGUAGES.fr` (правила `FR_RULES`, `normalizeFrench`); на етапі 1 вимкнений (`ENABLED.fr`). Стан: `GET /api/translation-status?lang=fr` або Actions → «Language status» (параметр `fr`).
+- Правила французької: Kyiv (не Kiev), Lviv, Kharkiv, Odessa, Dnipro, Mykolaïv, la Crimée; лапки « … » з нерозривними пробілами, нерозривний пробіл перед : ; ! ?; фемінітиви (rédactrice en chef, chercheuse), без point médian. ProMedia — « l’ONG ukrainienne ProMedia ». Українські медіа при першій згадці — « le média ukrainien … ».

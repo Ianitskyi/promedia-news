@@ -3,7 +3,7 @@ import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie, pathForLa
 // Мовні версії promedia.report (перша — типова, без префікса). Нова мова з'явилася
 // (наприклад, static/pl/) — допишіть її сюди, і новачків з такою мовою браузера
 // відкриватиме нею. Правило вибору мови — src/lib/autoLanguage.js.
-const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl"]; // pl — з 28.11.2026
+const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl", "fr"]; // pl — з 28.11.2026, fr — з 29.11.2026
 
 // Заглушка «Сайт оновлюється». Щоб прибрати — поставити false.
 const MAINTENANCE = false;

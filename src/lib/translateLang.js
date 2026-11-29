@@ -1,4 +1,4 @@
-// Мови мережі після німецької (28.11.2026: польська; далі — французька) — один модуль на всі.
+// Мови мережі після німецької (28.11.2026: польська; 29.11.2026: французька) — один модуль на всі.
 // Німецька лишається у src/lib/translateDe.js без змін, щоб не зачепити те, що вже працює.
 //
 // Нова мова = запис у LANGUAGES (правила, нормалізація, примітка про ШІ) + колонки *_<код>
@@ -22,7 +22,9 @@ const ERRORS_TABLE_SQL =
 // одразу з польським текстом (titlePl…), у ліміт не входять — їх перекладати не треба.
 export const PL_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
-  pl: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: PL_ARTICLES_PER_DAY }
+  pl: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: PL_ARTICLES_PER_DAY },
+  // Французька, етап 1/3 (29.11.2026): лише головна сторінка, автопереклад вимкнений.
+  fr: { projects: false, articles: false }
 };
 
 // ---------- Польська ----------
@@ -70,6 +72,40 @@ export function normalizePolish(text) {
     .trim();
 }
 
+// ---------- Французька ----------
+// Назви міст (29.11.2026, на погодження Андрієві): Kyiv, Lviv, Kharkiv — як пише МЗС Франції (#KyivNotKiev),
+// а не «Kiev» з французьких словників; Odessa — усталена французька форма.
+const FR_RULES = [
+  "You are a senior French-language news editor and translator for ProMedia, a Ukrainian NGO that publishes news about media, journalism and communications.",
+  "Translate the Ukrainian original into natural, idiomatic French in a clear journalistic register for French-speaking journalists, researchers, media-development organisations and donors in France, Belgium, Switzerland, Canada and elsewhere. Use standard international French, not regional usage.",
+  "An English version of the same text is attached as a reference only: follow its spelling of personal names, organisations and media brands, and its short explanations of Ukrainian realities. If the Ukrainian original and the English reference differ, the Ukrainian original wins.",
+  "Write Ukrainian personal names exactly as in the English reference (passport-style Latin, e.g. Andrii Ianitskyi); never re-transliterate them into French conventions. Media brands keep the spelling of their own logo (Texty.org.ua, Suspilne, Ukrainska Pravda).",
+  "Ukrainian place names: Kyiv (never Kiev), Lviv, Kharkiv, Odessa, Dnipro, Zaporijjia, Mykolaïv, Tchernihiv, Tchernobyl, Kherson, Ivano-Frankivsk, la Crimée, l'Ukraine; for other places transliterate the Ukrainian name in the French way. Never use names imposed by Russia (Soviet or occupation names) or Russian spellings.",
+  "Crimea (la Crimée) is part of Ukraine; never describe it otherwise.",
+  "At the first mention, briefly explain Ukrainian institutions or realities a French reader may not know (e.g. « Suspilne, le diffuseur public ukrainien »), as the English reference does. Keep such explanations short and add no new facts.",
+  "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. « le média ukrainien Texty.org.ua », « la maison d'édition ukrainienne … ») — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
+  "ГО «ПроМедіа» / ProMedia is always « ProMedia » (the organisation: « l'ONG ukrainienne ProMedia », later simply « ProMedia »). Keep « ProMedia Report » and other product names unchanged.",
+  "Follow French typography: guillemets « … » with non-breaking spaces inside, a non-breaking space before : ; ! ? and », the apostrophe ’. Use feminine forms for women's roles (journaliste, rédactrice en chef, chercheuse). For mixed groups use neutral or doubled wording (les journalistes, journalistes et chercheurs et chercheuses); never use the point médian.",
+  "Attribute sources in the sentence (who reports or says it), e.g. « …, rapporte Texty.org.ua ».",
+  "Preserve Markdown exactly: headings, lists, blockquotes, tables, **bold**, *italics*, ==highlighted phrases== (keep the == markers around the corresponding French phrase), links [text](url) with unchanged URLs, images ![alt](url) with unchanged URLs (translate alt text and captions), embedded video lines and the notes block after a line with ---. Keep paragraph breaks.",
+  "Translate everything that is Ukrainian prose; leave no Ukrainian or Russian words except proper names already in Latin. Do not add, drop or soften facts, numbers, dates, quotes, links or legal caveats (allegations stay attributed: « selon … », « présumé »).",
+  "The excerpt is a French SEO teaser under 170 characters. If the Ukrainian excerpt is empty, write one from the text.",
+  "Return empty strings for fields whose Ukrainian source is empty."
+].join("\n");
+
+const FR_LETTER = "A-Za-zÀ-ÖØ-öø-ÿŒœ";
+const FR_PLACES = [["Kiev", "Kyiv"], ["Kiew", "Kyiv"], ["Kyïv", "Kyiv"], ["Lvov", "Lviv"], ["Kharkov", "Kharkiv"], ["Odesa", "Odessa"], ["Dnipropetrovsk", "Dnipro"]];
+const FR_PLACE_RES = FR_PLACES.map(([from, to]) => [new RegExp(`(^|[^${FR_LETTER}])${from}(?![${FR_LETTER}])`, "g"), to]);
+
+// Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
+export function normalizeFrench(text) {
+  let s = String(text || "");
+  for (const [re, to] of FR_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
+  return s
+    .replace(/\bYanitskyi\b/g, "Ianitskyi")
+    .trim();
+}
+
 export const LANGUAGES = {
   pl: {
     code: "pl",
@@ -77,6 +113,13 @@ export const LANGUAGES = {
     rules: PL_RULES,
     normalize: normalizePolish,
     aiNote: "Tekst przetłumaczono z pomocą AI"
+  },
+  fr: {
+    code: "fr",
+    name: "French",
+    rules: FR_RULES,
+    normalize: normalizeFrench,
+    aiNote: "Texte traduit avec l’aide de l’IA"
   }
 };
 

@@ -33,7 +33,7 @@ jobs:
         run: npm ci
       - name: Check HTML pages exist
         run: |
-          for f in index.html en/index.html crh/index.html de/index.html pl/index.html pl/support/index.html; do test -s "main-site/static/$f" || { echo "::error::missing $f"; exit 1; }; done
+          for f in index.html en/index.html crh/index.html de/index.html pl/index.html pl/support/index.html fr/index.html fr/support/index.html; do test -s "main-site/static/$f" || { echo "::error::missing $f"; exit 1; }; done
       - name: Refresh homepage numbers
         run: node scripts/build-home-stats.mjs
       - name: Deploy main site worker
@@ -45,7 +45,7 @@ jobs:
         run: |
           set -e
           sleep 5
-          for p in / /en/ /crh/ /de/ /pl/ /support/ /pl/support/ /assets/js/static-site.js; do
+          for p in / /en/ /crh/ /de/ /pl/ /fr/ /support/ /pl/support/ /fr/support/ /assets/js/static-site.js; do
             code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "https://promedia.report$p?smoke=$GITHUB_RUN_ID")
             echo "$p -> $code"; test "$code" = 200
           done

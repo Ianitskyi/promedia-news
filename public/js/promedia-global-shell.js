@@ -16,22 +16,25 @@
     en:{jurisdiction:"ProMedia is a Ukrainian website and operates under the laws of Ukraine.",language:"Language",partners:"Partners and donors",projects:"Projects",about:"About us",contacts:"Contacts",news:"News",communities:"Communities Map",ratings:"Journalism Schools",research:"Research",atlas:"Media Atlas",santa:"Santa",proof:"Proof",people:"People",brands:"Media brands",details:"Organization details",official:"Official name",officialValue:"NGO “ProMedia”",reg:"Registration number",address:"Legal address",addressValue:"19/44 Volodymyr Samiilenko St, Kyiv, Ukraine, 03118",chair:"Chair of the Board",chairValue:"Andrii Ianitskyi",privacy:"Privacy and cookies",analyticsOn:"Turn off analytics",analyticsOff:"Turn on analytics",support:"Support ProMedia",donationOffer:"Donation terms",rights:"All rights reserved"},
     crh:{jurisdiction:"ProMedia — ukrain saytı. Biz Ukrayina qanunçılığına muvafıq çalışamız.",language:"Til",partners:"Ortaqlar ve donorlar",projects:"Leyhalar",about:"Biz aqqımızda",contacts:"Kontaktlar",news:"Haberler",communities:"Cemaatlar haritası",ratings:"Jurnalistika fakülteleri reytingi",research:"Tedqiqatlar",atlas:"Mediya Atlası",santa:"Santa",proof:"Proof",people:"İnsanlar",brands:"Mediya brendleri",details:"Teşkilât aqqında malümat",official:"Resmiy adı",officialValue:"«ProMedia» İCT",reg:"Qayd nomeri",address:"Yuridik adres",addressValue:"Volodymyr Samiilenko soqağı, 19/44, Kyiv, Ukrayina, 03118",chair:"İdare Keñeşi reisi",chairValue:"Andrii Ianitskyi",privacy:"Mahremiyet ve cookie",analyticsOn:"Analitikanı söndürmek",analyticsOff:"Analitikanı qabuzmaq",support:"ProMediağa yardım et",donationOffer:"Bağış şartları",rights:"Er aqqı saqlıdır"},
     de:{jurisdiction:"ProMedia ist eine ukrainische Website und unterliegt ukrainischem Recht.",language:"Sprache",partners:"Partner und Förderer",projects:"Projekte",about:"Über uns",contacts:"Kontakt",news:"Nachrichten",communities:"Community-Karte",ratings:"Journalistik-Ranking",research:"Forschung",atlas:"Medienatlas",santa:"Santa",proof:"Proof",people:"Personen",brands:"Medienmarken",details:"Angaben zur Organisation",official:"Offizieller Name",officialValue:"NGO „ProMedia“",reg:"Registernummer",address:"Rechtliche Anschrift",addressValue:"Volodymyr-Samiilenko-Str. 19/44, 03118 Kyjiw, Ukraine",chair:"Vorstandsvorsitzender",chairValue:"Andrii Ianitskyi",privacy:"Datenschutz und Cookies",analyticsOn:"Analyse deaktivieren",analyticsOff:"Analyse aktivieren",support:"ProMedia unterstützen",donationOffer:"Spendenbedingungen",rights:"Alle Rechte vorbehalten"},
-    pl:{jurisdiction:"ProMedia to ukraińska strona internetowa działająca zgodnie z prawem Ukrainy.",language:"Język",partners:"Partnerzy i darczyńcy",projects:"Projekty",about:"O nas",contacts:"Kontakt",news:"Wiadomości",communities:"Mapa społeczności",ratings:"Ranking kierunków dziennikarskich",research:"Badania",atlas:"Atlas mediów",santa:"Santa",proof:"Proof",people:"Ludzie",brands:"Marki medialne",details:"Dane organizacji",official:"Nazwa oficjalna",officialValue:"Organizacja pozarządowa „ProMedia”",reg:"Numer rejestracyjny",address:"Adres siedziby",addressValue:"ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",chair:"Prezes zarządu",chairValue:"Andrii Ianitskyi",privacy:"Prywatność i pliki cookie",analyticsOn:"Wyłącz analitykę",analyticsOff:"Włącz analitykę",support:"Wesprzyj ProMedia",donationOffer:"Warunki darowizny",rights:"Wszelkie prawa zastrzeżone"}
+    pl:{jurisdiction:"ProMedia to ukraińska strona internetowa działająca zgodnie z prawem Ukrainy.",language:"Język",partners:"Partnerzy i darczyńcy",projects:"Projekty",about:"O nas",contacts:"Kontakt",news:"Wiadomości",communities:"Mapa społeczności",ratings:"Ranking kierunków dziennikarskich",research:"Badania",atlas:"Atlas mediów",santa:"Santa",proof:"Proof",people:"Ludzie",brands:"Marki medialne",details:"Dane organizacji",official:"Nazwa oficjalna",officialValue:"Organizacja pozarządowa „ProMedia”",reg:"Numer rejestracyjny",address:"Adres siedziby",addressValue:"ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",chair:"Prezes zarządu",chairValue:"Andrii Ianitskyi",privacy:"Prywatność i pliki cookie",analyticsOn:"Wyłącz analitykę",analyticsOff:"Włącz analitykę",support:"Wesprzyj ProMedia",donationOffer:"Warunki darowizny",rights:"Wszelkie prawa zastrzeżone"},
+    fr:{jurisdiction:"ProMedia est un site ukrainien qui relève du droit ukrainien.",language:"Langue",partners:"Partenaires et donateurs",projects:"Projets",about:"À propos",contacts:"Contact",news:"Actualités",communities:"Carte des communautés",ratings:"Classement des écoles de journalisme",research:"Recherche",atlas:"Atlas des médias",santa:"Santa",proof:"Proof",people:"Personnes",brands:"Marques de médias",details:"Informations sur l’organisation",official:"Nom officiel",officialValue:"ONG « ProMedia »",reg:"Numéro d’enregistrement",address:"Adresse légale",addressValue:"19/44, rue Volodymyr-Samiilenko, 03118 Kyiv, Ukraine",chair:"Président du conseil d’administration",chairValue:"Andrii Ianitskyi",privacy:"Confidentialité et cookies",analyticsOn:"Désactiver les statistiques",analyticsOff:"Activer les statistiques",support:"Soutenir ProMedia",donationOffer:"Conditions du don",rights:"Tous droits réservés"}
   };
   const lang=(()=>{
     const p=location.pathname.split("/").filter(Boolean)[0];
-    if(p==="en"||p==="crh"||p==="de"||p==="pl") return p;
+    if(p==="en"||p==="crh"||p==="de"||p==="pl"||p==="fr") return p;
     const h=(document.documentElement.lang||"").toLowerCase();
-    return h.startsWith("en")?"en":h.startsWith("crh")?"crh":h.startsWith("de")?"de":h.startsWith("pl")?"pl":"uk";
+    return h.startsWith("en")?"en":h.startsWith("crh")?"crh":h.startsWith("de")?"de":h.startsWith("pl")?"pl":h.startsWith("fr")?"fr":"uk";
   })();
   // Мови інтерфейсу мережі (власник, 26.11.2026): перемикач — один компактний список, щоб мов могло бути більше.
   // Німецька поки є лише в Новинах, Проєктах і «Про нас»; інші сайти німецькому читачеві відкриваються англійською.
   // Польська (з 28.11.2026) — головна promedia.report, Новини, Проєкти й «Про нас» (з 29.11.2026); розділи без польської відкриваються англійською.
   // Нова мова = рядок у LANG_NAMES, тексти в L і список сайтів у LANG_HOSTS.
-  const LANG_NAMES=[["uk","UA","Українська"],["en","EN","English"],["crh","QT","Qırımtatarca"],["de","DE","Deutsch"],["pl","PL","Polski"]];
+  const LANG_NAMES=[["uk","UA","Українська"],["en","EN","English"],["crh","QT","Qırımtatarca"],["de","DE","Deutsch"],["pl","PL","Polski"],["fr","FR","Français"]];
   const DE_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"];
   const PL_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 29.11.2026
-  const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS};
+  // Французька (з 29.11.2026, етап 1) — поки лише головна promedia.report; решта сайтів відкривається англійською.
+  const FR_HOSTS=["promedia.report","www.promedia.report"];
+  const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS,fr:FR_HOSTS};
   const langFor=(host)=>LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(host)?"en":lang;
   const t=L[lang];
   const analyticsOn=!/(?:^|;\s*)pm_analytics=denied(?:;|$)/.test(document.cookie);
@@ -40,7 +43,7 @@
   // Сторінки головного сайту (підтримка, умови пожертви, приватність) є всіма мовами, зокрема німецькою (з 26.11.2026).
   // Польською є лише головна й «Підтримати» (/pl/support/); умови пожертви й приватність — англійською.
   const pagesPrefix=prefix;
-  const legalPrefix=lang==="pl"?"/en":pagesPrefix;
+  const legalPrefix=lang==="pl"||lang==="fr"?"/en":pagesPrefix; // умови пожертви й приватність польською та французькою немає
   const localize=(base)=>base+prefixFor(new URL(base).hostname)+"/";
   const mainBase="https://promedia.report";
   const mainHome=mainBase+(prefix||"")+"/";
@@ -65,7 +68,7 @@
       return targetLang==="uk"?"https://research.promedia.report/membership-guide/":"https://research.promedia.report/"+targetLang+"/";
     }
     const u=new URL(location.href);
-    let path=u.pathname.replace(/^\/(en|crh|de|pl)(?=\/|$)/,"")||"/";
+    let path=u.pathname.replace(/^\/(en|crh|de|pl|fr)(?=\/|$)/,"")||"/";
     const p=targetLang==="uk"?"":"/"+targetLang;
     return u.origin+p+(path==="/" ? "/" : path)+u.search+u.hash;
   };
@@ -171,7 +174,8 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
       // Польська — лише там, де сторінка справді перекладена: якщо сторінка має hreflang, потрібен hreflang="pl".
       const hasAlternates=!!document.querySelector('link[rel="alternate"][hreflang]');
       const plHere=PL_HOSTS.includes(location.hostname)&&(!hasAlternates||!!document.querySelector('link[rel="alternate"][hreflang="pl"]'));
-      const available=(this.getAttribute("data-langs")||"uk,en,crh"+(DE_HOSTS.includes(location.hostname)?",de":"")+(plHere?",pl":"")).split(",").map(x=>x.trim()).filter(Boolean);
+      const frHere=FR_HOSTS.includes(location.hostname)&&(!hasAlternates||!!document.querySelector('link[rel="alternate"][hreflang="fr"]'));
+      const available=(this.getAttribute("data-langs")||"uk,en,crh"+(DE_HOSTS.includes(location.hostname)?",de":"")+(plHere?",pl":"")+(frHere?",fr":"")).split(",").map(x=>x.trim()).filter(Boolean);
       const langs=LANG_NAMES.filter(([code])=>available.includes(code));
       const curLang=LANG_NAMES.find(([code])=>code===lang)||LANG_NAMES[0];
       const langMenu=langs.length>1?`<details class="pm-global-lang"><summary aria-label="${curLang[2]} — ${t.language}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>${curLang[1]}<svg class="pm-global-lang-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="pm-global-lang-list">${langs.map(([code,short,name])=>`<a href="${samePath(code)}" hreflang="${code}" lang="${code}"${code===lang?' aria-current="true"':""}><span>${short}</span>${name}</a>`).join("")}</div></details>`:"";
@@ -356,7 +360,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
         more.className = "pm-team-bio-toggle";
         more.setAttribute("aria-expanded", "false");
         more.setAttribute("aria-controls", rest.id);
-        more.textContent = lang === "en" ? "More" : lang === "crh" ? "Devamı" : lang === "de" ? "Mehr" : lang === "pl" ? "Więcej" : "Далі";
+        more.textContent = lang === "en" ? "More" : lang === "crh" ? "Devamı" : lang === "de" ? "Mehr" : lang === "pl" ? "Więcej" : lang === "fr" ? "Plus" : "Далі";
         more.addEventListener("click", () => {
           card.classList.add("pm-team-card-open");
           more.setAttribute("aria-expanded", "true");
@@ -411,7 +415,7 @@ body.homepage #services .eyebrow{display:none!important}
         const word = document.createElement("span");
         word.textContent = "Fikirleriñizni";
         contactHeading.replaceChildren(word, document.createTextNode(" muzakere eteyik"));
-      } else if (highlight) highlight.textContent = lang === "en" ? "ideas" : lang === "de" ? "Ideen" : lang === "pl" ? "pomysły" : "ідеї";
+      } else if (highlight) highlight.textContent = lang === "en" ? "ideas" : lang === "de" ? "Ideen" : lang === "pl" ? "pomysły" : lang === "fr" ? "idées" : "ідеї";
     }
     const services = document.getElementById("services");
     if (services) {

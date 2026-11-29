@@ -19,6 +19,8 @@
     if (htmlLang.indexOf("de") === 0 || path === "/de" || path.indexOf("/de/") === 0) return "de";
     // Польська головна: польські новини (з 29.11.2026); поки їх менше трьох — англійські (див. нижче).
     if (htmlLang.indexOf("pl") === 0 || path === "/pl" || path.indexOf("/pl/") === 0) return "pl";
+    // Французька головна (з 29.11.2026, етап 1): французьких новин ще немає — показуємо англійські й ведемо на /en/.
+    if (htmlLang.indexOf("fr") === 0 || path === "/fr" || path.indexOf("/fr/") === 0) return "en";
     return "uk";
   }
 
