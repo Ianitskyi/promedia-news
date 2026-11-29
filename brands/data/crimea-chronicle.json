@@ -40,5 +40,10 @@
       "url": "https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/"
     }
   ],
-  "updated": "2026-11-29"
+  "updated": "2026-11-29",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/crimea-chronicle.png",
+    "sourceName": "Crimea Chronicle",
+    "sourceUrl": "https://crimeachronicle.com"
+  }
 }
