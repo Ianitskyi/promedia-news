@@ -2084,6 +2084,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "crimea-chronicle",
+    "tag": "Crimea Chronicle",
+    "aliases": [
+      "crimeachronicle.com"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Crimea Chronicle",
+      "en": "Crimea Chronicle"
+    },
+    "type": {
+      "uk": "багатомовний онлайн-медіа про Крим",
+      "en": "multilingual online outlet about Crimea"
+    },
+    "summary": {
+      "uk": "Багатомовний сайт новин та історії окупованого Криму.",
+      "en": "Multilingual news and history website about occupied Crimea."
+    }
+  },
+  {
     "slug": "ctk",
     "tag": "ČTK",
     "aliases": [

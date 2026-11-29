@@ -1,0 +1,44 @@
+{
+  "slug": "crimea-chronicle",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Crimea Chronicle",
+    "en": "Crimea Chronicle"
+  },
+  "sort": {
+    "uk": "Crimea Chronicle",
+    "en": "Crimea Chronicle"
+  },
+  "aliases": [
+    "crimeachronicle.com"
+  ],
+  "match": [
+    "Crimea Chronicle",
+    "crimeachronicle.com"
+  ],
+  "type": {
+    "uk": "багатомовний онлайн-медіа про Крим",
+    "en": "multilingual online outlet about Crimea"
+  },
+  "summary": {
+    "uk": "Багатомовний сайт новин та історії окупованого Криму.",
+    "en": "Multilingual news and history website about occupied Crimea."
+  },
+  "bio": {
+    "uk": "Crimea Chronicle щодня публікує новини про життя в окупованому Криму — безпеку, права людини, економіку, енергетику й культуру — з джерелом і посиланням у кожній новині. Сайт також збирає новини в тематичні сюжети, публікує лонгріди про історію півострова, досьє «Люди Криму» і щоранковий бриф «Ранок у Криму». Позиція редакції, за [сторінкою «Про Crimea Chronicle»](https://crimeachronicle.com/uk/about/): Крим — це Україна, з 2014 року він окупований Росією. Сайт працює кількома мовами, зокрема українською, англійською та кримськотатарською. У листопаді 2026 року Crimea Chronicle запустив розділ «Ігри» з браузерною грою «Кримський рейд»."
+  },
+  "website": "https://crimeachronicle.com",
+  "sources": [
+    {
+      "title": "Про Crimea Chronicle",
+      "url": "https://crimeachronicle.com/uk/about/"
+    },
+    {
+      "title": "Crimea Chronicle запустив гру «Кримський рейд»: морський дрон проти Керченського мосту",
+      "url": "https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/"
+    }
+  ],
+  "updated": "2026-11-29"
+}
