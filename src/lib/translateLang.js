@@ -35,12 +35,13 @@ const PL_RULES = [
   "Translate the Ukrainian original into natural, idiomatic literary Polish in a clear journalistic register for Polish journalists, researchers, media-development organisations and donors.",
   "An English version of the same text is attached as a reference only: follow its spelling of personal names, organisations and media brands, and its short explanations of Ukrainian realities. If the Ukrainian original and the English reference differ, the Ukrainian original wins.",
   "Write Ukrainian personal names exactly as in the English reference (passport-style Latin, e.g. Andrii Ianitskyi); never re-transliterate them into Polish conventions. Media brands keep the spelling of their own logo (Texty.org.ua, Suspilne, Ukrainska Pravda).",
+  "Names of Ukrainian media, studios, organisations, projects and products are ALWAYS written in Latin letters exactly as in the English reference (e.g. Intent, not «Інтент»; Detector Media, not «Детектор медіа»). Never leave any Cyrillic in the Polish text — not in names, not in quotes, not in titles. If the English reference has no Latin form, transliterate the Ukrainian name into Latin as the English version would.",
   "Ukrainian place names: use the official Polish names recommended by the Polish Commission on Standardization of Geographical Names Outside Poland (KSNG), as Polish media and institutions write them today: Kijów, Lwów, Charków, Odessa, Dniepr (the city and the river), Mikołajów, Zaporoże, Czernihów, Czarnobyl, Chersoń, Iwano-Frankiwsk, Krym, Ukraina; decline them by Polish grammar (w Kijowie, z Kijowa, we Lwowie, ze Lwowa, w Charkowie, w Odessie). For places without a Polish exonym, transliterate the Ukrainian name into Polish letters. Never use names imposed by Russia (Soviet or occupation names) or Russian spellings of places without a Polish exonym.",
   "Crimea (Krym) is part of Ukraine; never describe it otherwise.",
   "At the first mention, briefly explain Ukrainian institutions or realities a Polish reader may not know (e.g. „Suspilne, ukraiński nadawca publiczny”), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „ukraiński portal Texty.org.ua”, „ukraińskie wydawnictwo …”) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
   "ГО «ПроМедіа» / ProMedia is always „ProMedia” (the organisation: „ukraińska organizacja pozarządowa ProMedia”, later simply „ProMedia”). Keep „ProMedia Report” and other product names unchanged.",
-  "Use Polish quotation marks „…” in running text (nested: «…»). Use feminine forms for women's roles (dziennikarka, redaktorka naczelna, badaczka). For mixed groups use pair forms or neutral wording (dziennikarki i dziennikarze, środowisko medialne); never use gender stars or slashes.",
+  "Use Polish quotation marks „…” for every quotation and every name or title in quotes — never Ukrainian or French «…» and never English \"…\" as the outer quotes; «…» is allowed only for a quotation nested inside „…”. Names of media written in Latin need no quotes at all (Intent, Suspilne). Use feminine forms for women's roles (dziennikarka, redaktorka naczelna, badaczka). For mixed groups use pair forms or neutral wording (dziennikarki i dziennikarze, środowisko medialne); never use gender stars or slashes.",
   "Attribute sources in the sentence (who reports or says it), e.g. „…, informuje Texty.org.ua”.",
   "Preserve Markdown exactly: headings, lists, blockquotes, tables, **bold**, *italics*, ==highlighted phrases== (keep the == markers around the corresponding Polish phrase), links [text](url) with unchanged URLs, images ![alt](url) with unchanged URLs (translate alt text and captions), embedded video lines and the notes block after a line with ---. Keep paragraph breaks.",
   "Translate everything that is Ukrainian prose; leave no Ukrainian or Russian words except proper names already in Latin. Do not add, drop or soften facts, numbers, dates, quotes, links or legal caveats (allegations stay attributed: „rzekomo”, „według …”).",
@@ -67,10 +68,33 @@ const PL_PLACE_RES = PL_PLACES.map(([from, to]) => [new RegExp(`(^|[^${PL_LETTER
 export function normalizePolish(text) {
   let s = String(text || "");
   for (const [re, to] of PL_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
-  return s
+  return polishQuotes(s)
     .replace(/\bYanitskyi\b/g, "Ianitskyi")
     .trim();
 }
+
+// Польські лапки (правило Андрія Яніцького 30.11.2026): зовнішні «…» → „…”; «…» лишаються лише всередині „…”.
+// Markdown-посилання й код не чіпаємо — лапки там рідкісні, а сканер іде по символах, не ламаючи розмітки.
+export function polishQuotes(text) {
+  let out = "";
+  let depth = 0; // скільки відкритих „
+  const stack = []; // що відкрили: "pl" („) чи "fr" («)
+  for (const ch of String(text || "")) {
+    if (ch === "„") { stack.push("pl"); depth++; out += ch; continue; }
+    if (ch === "”" && stack.length && stack[stack.length - 1] === "pl") { stack.pop(); depth--; out += ch; continue; }
+    if (ch === "«") { if (depth > 0) { stack.push("fr"); out += ch; } else { stack.push("pl-from-fr"); depth++; out += "„"; } continue; }
+    if (ch === "»") {
+      const top = stack[stack.length - 1];
+      if (top === "fr") { stack.pop(); out += ch; continue; }
+      if (top === "pl-from-fr") { stack.pop(); depth--; out += "”"; continue; }
+    }
+    out += ch;
+  }
+  return out;
+}
+
+// Кирилиця в польському перекладі — помилка (назви медіа мають бути латиницею, як в англійській версії).
+export const CYRILLIC_RE = /[\u0400-\u04FF]/;
 
 // ---------- Французька ----------
 // Назви міст (29.11.2026, на погодження Андрієві): Kyiv, Lviv, Kharkiv — як пише МЗС Франції (#KyivNotKiev),
@@ -185,6 +209,10 @@ export async function translateTo(env, lang, kind, source) {
   const out = {};
   for (const col of cols) out[`${col}_${lang}`] = original[col].trim() ? cfg.normalize(parsed[keyOf(col)]) : "";
   if (!out[`title_${lang}`]) throw new Error(`Empty ${cfg.name} title`);
+  // Польська: кирилиця в заголовку чи лиді — переклад бракуємо (повтор через 6 годин).
+  if (lang === "pl" && (CYRILLIC_RE.test(out.title_pl) || CYRILLIC_RE.test(out.excerpt_pl || ""))) {
+    throw new Error("Polish title or excerpt contains Cyrillic");
+  }
   if (original.body_md.trim() && out[`body_md_${lang}`].length < original.body_md.length * 0.5) {
     throw new Error(`${cfg.name} body looks truncated`);
   }
@@ -222,7 +250,9 @@ async function releaseLock(db, lang) {
 }
 
 const notFailedRecently = (kind, alias, lang) => `NOT EXISTS (SELECT 1 FROM translation_errors e WHERE e.kind = '${kind}' AND e.item_id = ${alias}.id AND e.lang = '${lang}' AND datetime(e.failed_at) > datetime('now', '-${RETRY_AFTER_HOURS} hours'))`;
-const needsSql = (alias, lang) => `(${alias}.title_${lang} IS NULL OR ${alias}.title_${lang} = '' OR ${alias}.${lang}_translated_at IS NULL OR datetime(${alias}.${lang}_translated_at) < datetime(COALESCE(${alias}.updated_at, ${alias}.published_at)))`;
+// Польські переклади з кирилицею в заголовку чи лиді (до 30.11.2026) перекладаються наново — у межах денного ліміту.
+const PL_CYRILLIC = (alias) => ` OR ${alias}.title_pl GLOB '*[А-ЯЁЄІЇҐа-яёєіїґ]*' OR ${alias}.excerpt_pl GLOB '*[А-ЯЁЄІЇҐа-яёєіїґ]*'`;
+const needsSql = (alias, lang) => `(${alias}.title_${lang} IS NULL OR ${alias}.title_${lang} = '' OR ${alias}.${lang}_translated_at IS NULL OR datetime(${alias}.${lang}_translated_at) < datetime(COALESCE(${alias}.updated_at, ${alias}.published_at))${lang === "pl" ? PL_CYRILLIC(alias) : ""})`;
 
 export async function pendingFor(db, lang, { projects = true, articles = true } = {}) {
   if (!LANGUAGES[lang]) return null;

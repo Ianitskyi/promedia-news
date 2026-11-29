@@ -33,3 +33,12 @@ test("Polish stage 3: projects and news with a daily limit; switched-off languag
 test("German normalisation is unchanged", () => {
   assert.equal(normalizeGerman("Kiew im Jänner"), "Kyjiw im Januar");
 });
+
+test("Polish quotes: outer «…» become „…”, nested «…» inside „…” stay", async () => {
+  const { polishQuotes, CYRILLIC_RE } = await import("../src/lib/translateLang.js");
+  assert.equal(polishQuotes("studio «Intent» w Odessie"), "studio „Intent” w Odessie");
+  assert.equal(polishQuotes("powiedział: „To jest «Intent», nasze studio”"), "powiedział: „To jest «Intent», nasze studio”");
+  assert.equal(normalizePolish("Studio mediów «Intent» w Odesie"), "Studio mediów „Intent” w Odessie");
+  assert.ok(CYRILLIC_RE.test("studio «Інтент»"));
+  assert.ok(!CYRILLIC_RE.test("Studio mediów „Intent” w Odessie"));
+});
