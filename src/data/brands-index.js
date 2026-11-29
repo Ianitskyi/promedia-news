@@ -4935,6 +4935,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "the-observer",
+    "tag": "The Observer",
+    "aliases": [],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "The Observer",
+      "en": "The Observer"
+    },
+    "type": {
+      "uk": "британська недільна газета",
+      "en": "British Sunday newspaper"
+    },
+    "summary": {
+      "uk": "Найстаріша недільна газета у світі, виходить з 1791 року; з 2025 року належить Tortoise Media.",
+      "en": "The world's oldest Sunday newspaper, published since 1791; owned by Tortoise Media since 2025."
+    }
+  },
+  {
     "slug": "the-reporter-taiwan",
     "tag": "The Reporter",
     "aliases": [],

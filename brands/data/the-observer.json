@@ -1,0 +1,50 @@
+{
+  "slug": "the-observer",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "The Observer",
+    "en": "The Observer"
+  },
+  "sort": {
+    "uk": "Observer",
+    "en": "Observer"
+  },
+  "type": {
+    "uk": "британська недільна газета",
+    "en": "British Sunday newspaper"
+  },
+  "summary": {
+    "uk": "Найстаріша недільна газета у світі, виходить з 1791 року; з 2025 року належить Tortoise Media.",
+    "en": "The world's oldest Sunday newspaper, published since 1791; owned by Tortoise Media since 2025."
+  },
+  "bio": {
+    "uk": "The Observer виходить з 1791 року. У квітні 2025 року газету купила британська медіакомпанія Tortoise Media у власника The Guardian; до цього власного сайту в The Observer не було. У листопаді 2025 року газета запустила цифрову передплату й за рік зібрала понад 70 тисяч передплатників."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1791"
+    ],
+    [
+      "Власник",
+      "Tortoise Media (з 2025)"
+    ]
+  ],
+  "website": "https://observer.co.uk",
+  "wiki": [
+    "en:The Observer"
+  ],
+  "sources": [
+    {
+      "title": "WAN-IFRA: The Observer rebuilt its digital business with seven people and an AI agent",
+      "url": "https://wan-ifra.org/2026/11/how-the-observer-rebuilt-its-digital-business-with-seven-people-and-an-ai-agent/"
+    },
+    {
+      "title": "Вікіпедія: The Observer",
+      "url": "https://en.wikipedia.org/wiki/The_Observer"
+    }
+  ],
+  "updated": "2026-11-30"
+}

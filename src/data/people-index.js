@@ -1460,6 +1460,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jack-riley",
+    "tag": "Джек Райлі",
+    "aliases": [],
+    "name": {
+      "uk": "Джек Райлі",
+      "en": "Jack Riley"
+    },
+    "role": {
+      "uk": "директор британської газети The Observer з роботи з клієнтами",
+      "en": "Chief Customer Officer of the British newspaper The Observer"
+    },
+    "summary": {
+      "uk": "Медіаменеджер, який розвиває цифрову передплату The Observer.",
+      "en": "Media executive developing The Observer's digital subscriptions."
+    }
+  },
+  {
     "slug": "jeff-donofrio",
     "tag": "Джефф Д'Онофріо",
     "aliases": [
@@ -1551,6 +1568,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент CNN, який у ніч на 17 січня 1991 року разом з Арнеттом і Шоу наживо розповідав з Багдада про бомбардування.",
       "en": "CNN correspondent who, with Arnett and Shaw, reported live from Baghdad on the bombing on the night of 17 January 1991."
+    }
+  },
+  {
+    "slug": "john-rahim",
+    "tag": "Джон Рахім",
+    "aliases": [],
+    "name": {
+      "uk": "Джон Рахім",
+      "en": "John Rahim"
+    },
+    "role": {
+      "uk": "засновник The Media Stack, автор WAN-IFRA",
+      "en": "Founder of The Media Stack, WAN-IFRA contributor"
+    },
+    "summary": {
+      "uk": "Автор, який пише для WAN-IFRA про цифровий розвиток медіа.",
+      "en": "Writer covering digital media development for WAN-IFRA."
     }
   },
   {
