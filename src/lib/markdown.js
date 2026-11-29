@@ -22,6 +22,9 @@ function inline(text) {
   // посилання: [text](url)
   out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
     (_, label, url) => token('<a href="' + url + '" target="_blank" rel="noopener">' + formatInline(label) + '</a>'));
+  // пошта: [text](mailto:адреса) — відкривається в поштовій програмі, без нової вкладки
+  out = out.replace(/\[([^\]]+)\]\((mailto:[^\s()@]+@[^\s()@]+)\)/g,
+    (_, label, url) => token('<a href="' + url + '">' + formatInline(label) + '</a>'));
   out = formatInline(out);
   return out.replace(new RegExp(prefix + "(\\d+)\\u0000", "g"), (_, index) => tokens[Number(index)]);
 }
