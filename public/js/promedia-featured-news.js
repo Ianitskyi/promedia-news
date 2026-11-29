@@ -147,6 +147,8 @@
       ".pm-news-lead-pin{position:absolute;top:11px;right:11px;display:inline-flex;color:#0d0c5c}",
       ".pm-news-lead-pin svg{width:18px;height:18px;fill:currentColor;transform:rotate(30deg)}",
       "@media (max-width:620px){.pm-news-lead-newer .pm-news-lead-list .pm-news-lead-item--pinned{margin:0 0 6px}}",
+      // Мобільний стиль головної promedia.report (padding:10px 0!important) з'їдав внутрішні відступи закріпленої картки.
+      "body.homepage .pm-news-lead .pm-news-lead-list .pm-news-lead-item--pinned{padding:12px 36px 12px 14px!important}",
       "@media (max-width:620px){.pm-news-lead{gap:24px}.pm-news-lead-excerpt{font-size:15px}.pm-news-lead-side{padding:16px 20px}}",
       // Мобільний: новини, що вийшли після головної, — над нею; у списку 9 заголовків замість 5.
       ".pm-news-lead-newer,.pm-news-lead-item--extra{display:none}",
