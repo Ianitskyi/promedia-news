@@ -32,10 +32,10 @@
   // Нова мовна версія з'явилася — допишіть її сюди.
   var ALL = ["uk", "en", "crh", "de"];
   var SITES = {
-    "promedia.report": { langs: ALL.concat("pl") }, // польська поки лише на головній (28.11.2026)
+    "promedia.report": { langs: ALL.concat("pl") }, // польська: головна (28.11.2026), проєкти й «Про нас» (29.11.2026)
     "news.promedia.report": { langs: ALL },
-    "projects.promedia.report": { langs: ALL },
-    "about.promedia.report": { langs: ALL },
+    "projects.promedia.report": { langs: ALL.concat("pl") },
+    "about.promedia.report": { langs: ALL.concat("pl") },
     "ratings.promedia.report": { langs: ["uk", "en"] },
     "communities.promedia.report": { langs: ["uk", "en"], rootSlash: true },
     "research.promedia.report": { langs: ["uk", "en"], research: true }

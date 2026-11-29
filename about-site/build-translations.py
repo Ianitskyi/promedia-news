@@ -1,4 +1,4 @@
-# Builds the English, Crimean Tatar and German versions of about.promedia.report from public/index.html.
+# Builds the English, Crimean Tatar, German and Polish versions of about.promedia.report from public/index.html.
 # Run after every change to the Ukrainian page:  python3 about-site/build-translations.py
 # Each Ukrainian string that changed needs a new line in T below; the script stops if a string is missing.
 # The Crimean Tatar text is a draft for review by a native speaker (docs/CRIMEAN_TATAR_TRANSLATION_RULES.md).
@@ -199,11 +199,84 @@ DE = [
     "Stellungnahmen",
 ]
 
+# Polish, in the same order as T (29.11.2026). Polish rules: CLAUDE_CODE_NEWS_EDITING.md, «Польська версія»
+# (Kyjiw, Lwiw, Odesa, Iwano-Frankiwsk; „…” quotes; personal names as in English).
+PL = [
+    'Ukraińska organizacja pozarządowa ProMedia rozwija niezależne media i komunikację w Ukrainie: badania, narzędzia oparte na otwartych danych, szkolenia. Kim jesteśmy, wyniki, projekty, zespół.',
+    'Wzmacniamy media i organizacje społeczeństwa obywatelskiego: rozwój mediów, badania, komunikacja, szkolenia.',
+    'ProMedia to organizacja pozarządowa założona przez dziennikarzy i specjalistów od komunikacji. Pomagamy ukraińskim mediom i organizacjom społeczeństwa obywatelskiego stawać się silniejszymi: lepiej rozumieć swoich odbiorców, rozwijać nowe produkty i wzmacniać odporność organizacyjną.',
+    'Pomagamy niezależnym mediom lepiej rozumieć siebie i swoich odbiorców, rozwijać produkty, budować społeczności i wzmacniać odporność organizacyjną.',
+    'Badamy rynek medialny, odbiorców, treści i komunikację, aby zespoły mogły podejmować decyzje oparte na danych.',
+    'Pomagamy organizacjom społeczeństwa obywatelskiego i ważnym społecznie inicjatywom opowiadać o swojej pracy jasno i przekonująco – z poszanowaniem standardów etycznych.',
+    'Tworzymy programy szkoleniowe łączące podejście akademickie z praktyką: wykłady, seminaria, gry symulacyjne i laboratoria rozwoju zespołów.',
+    'Dziennikarze Andrii Ianitskyi i Anna Rodichkina uruchamiają newsletter o mediach i komunikacji – od niego zaczyna się marka ProMedia.',
+    'Na bazie newslettera powstaje na YouTube projekt wideo o mediach „Deadline”.',
+    'Andrii i Anna zyskują wsparcie: dołączają Kateryna Hryshchenko i Anastasiia Simonova. Czworo podobnie myślących osób rejestruje organizację pozarządową.',
+    'Nasze pierwsze narzędzia online do badania rynku medialnego i edukacji dziennikarskiej',
+    'Uruchamiamy Ranking ukraińskich kierunków dziennikarskich, Mapę społeczności medialnych i Atlas mediów.',
+    'Prowadzimy cztery warsztaty dla dziennikarek, dziennikarzy i przedstawicieli organizacji społeczeństwa obywatelskiego oraz realizujemy wspólne projekty z IWPR i Regional Press Development Institute (RPDI).',
+    'Odpowiada za rozwój organizacyjny i fundraising. Menedżer mediów i komunikacji. Wcześniej kierował komunikacją Państwowej Służby Zatrudnienia Ukrainy, rozwojem platform cyfrowych w kanale telewizyjnym Espreso TV, a także Centrum Dziennikarstwa Kyiv School of Economics i Niezależnym Związkiem Zawodowym Mediów w Kyjiwie.',
+    'Odpowiada za rozwój organizacyjny i przestrzeganie standardów etycznych i zawodowych. Redaktorka i dziennikarka z 20-letnim doświadczeniem. Kierowała projektami charytatywnymi i dużymi wydarzeniami. Współzałożycielka Military Film Week w Odesie.',
+    'Odpowiada w zespole za copywriting i storytelling. Dziennikarka i redaktorka z doświadczeniem w tematyce biznesu, gospodarki i finansów. Ma wieloletnie doświadczenie w czołowych mediach biznesowych, m.in. Forbes Ukraine i Interfax-Ukraine.',
+    'Zajmuje się mediami społecznościowymi i kreatywnymi treściami wideo. Ma doświadczenie w komunikacji, produkcji wideo i projektowaniu. Łączy umiejętności od tworzenia stylu wizualnego po pracę z ludzkimi historiami, aby praca organizacji była bliższa i bardziej zrozumiała dla odbiorców.',
+    'Odpowiada za procesy komunikacyjne w organizacji. Wcześniej pracowała jako copywriterka na Uniwersytecie Króla Daniela (Iwano-Frankiwsk); obecnie jest specjalistką ds. komunikacji w Centrum Kariery Studentów Ukraińskiego Uniwersytetu Katolickiego (Lwiw).',
+    'ProMedia apeluje do rządu i parlamentu o przeznaczenie 3,9 mld hrywien na Suspilne w budżecie na 2027 rok',
+    'ProMedia wzywa do wyjaśnienia okoliczności zatrzymania dziennikarzy: Mykhailo Tkach i Yaroslav Bondarenko',
+    'Apel ProMedia do rządu i parlamentu',
+    'Andrii Ianitskyi, prezes organizacji ProMedia, w wywiadzie dla Ukrainian Information Service.',
+    'Anastasiia Simonova: Tydzień filmów wojennych pomaga cywilom zrozumieć żołnierzy',
+    'Andrii Ianitskyi: „Kiedy media kłamią, może to kosztować życie”',
+    'Ukraińskie media wykazują się pomysłowością pod podwójną presją',
+    'Dlaczego konkursy grantowe dla mediów powinny zastąpić ogólnokrajowy telemaraton (po ukraińsku)',
+    'W przededniu ciężkiej zimy. Jak pracują media w Ukrainie',
+    'Andrii Ianitskyi w rozmowie z The Fix Media',
+    'Wywiad dla Ukrainian Information Service',
+    'Andrii Ianitskyi – felieton dla Press Emblem Campaign',
+    'Andrii Ianitskyi – felieton dla LIGA.net',
+    'Media są infrastrukturą demokracji',
+    'i odpowiedzialną komunikację w Ukrainie od 2025 roku',
+    'Programy szkoleniowe i wspólne projekty',
+    'Projekt wideo „Deadline” na YouTube',
+    'Organizacja pozarządowa ProMedia',
+    'Rozmawiała Sofiia Dubik',
+    'Oświadczenie organizacji ProMedia',
+    'O nas – ProMedia',
+    'Newsletter ProMedia Report',
+    'Strategia i partnerstwa',
+    'Lipiec – wrzesień 2026',
+    'Storytelling i teksty',
+    'Polityki i standardy',
+    'Sekcje strony',
+    'Wideo i treści',
+    'Rozwój mediów',
+    'Przeczytaj wywiad',
+    'Andrii Ianitskyi',
+    'Anastasiia Simonova',
+    'Anna Rodichkina',
+    'Kateryna Hryshchenko',
+    'Sofiia Dubik',
+    'niezależne media',
+    'Obserwuj nas',
+    'Wszystkie projekty',
+    'Komunikacja',
+    'Badania',
+    'W ich słowach',
+    'Czym się zajmujemy',
+    'Rozwijamy',
+    'Szkolenia',
+    'Lato 2025',
+    'Historia',
+    'Projekty',
+    'Zespół',
+    'Oświadczenia',
+]
+
 assert len(DE) == len(T), (len(DE), len(T))
+assert len(PL) == len(T), (len(PL), len(T))
 
 def build(lang):
-    col = {"en": 1, "crh": 2, "de": 3}[lang]
-    live = {"en": "Ongoing", "crh": "Devam ete", "de": "Laufend"}[lang]
+    col = {"en": 1, "crh": 2, "de": 3, "pl": 4}[lang]
+    live = {"en": "Ongoing", "crh": "Devam ete", "de": "Laufend", "pl": "W toku"}[lang]
     s = SRC
     # Structural switches: language, URLs, data attributes.
     s = s.replace('<html lang="uk">', f'<html lang="{lang}">', 1)
@@ -211,13 +284,15 @@ def build(lang):
     s = s.replace('<link rel="canonical" href="https://about.promedia.report/">', f'<link rel="canonical" href="https://about.promedia.report/{lang}/">', 1)
     s = s.replace('data-lang="uk" data-live="Триває"', f'data-lang="{lang}" data-live="{live}"', 1)
     s = s.replace('data-lang="uk" data-live="триває"', f'data-lang="{lang}" data-live="{live.lower()}"', 1)
-    s = s.replace('href="https://news.promedia.report/article/', f'href="https://news.promedia.report/{lang}/article/')
+    # Polish news pages do not exist yet (stage 3): Polish links go to the English news.
+    news_lang = "en" if lang == "pl" else lang
+    s = s.replace('href="https://news.promedia.report/article/', f'href="https://news.promedia.report/{news_lang}/article/')
     s = s.replace('<a class="pm-hp-all" href="https://projects.promedia.report/">', f'<a class="pm-hp-all" href="https://projects.promedia.report/{lang}/">', 1)
     # Crimean Tatar headline: "Ukrayinada <em>serbest mediyanı</em> ve ... inkişaf etemiz".
     # Project cards and the timeline read German fields from the projects API (falling back to English).
-    s = s.replace('return lang==="en"?(p[k+"En"]||p[k])', 'return lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k])')
-    for (uk, en, crh), de in zip(T, DE):
-        s = s.replace(uk, (None, en, crh, de)[col])
+    s = s.replace('return lang==="en"?(p[k+"En"]||p[k])', 'return lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k])')
+    for (uk, en, crh), de, pl in zip(T, DE, PL):
+        s = s.replace(uk, (None, en, crh, de, pl)[col])
     left = sorted(set(re.findall(r"[А-ЯҐЄІЇа-яґєії][^<>\"]*", re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S))))
     if left:
         sys.exit(f"{lang}: untranslated Ukrainian text left:\n" + "\n".join(left))
@@ -226,5 +301,5 @@ def build(lang):
     out.write_text(s, encoding="utf-8")
     print("wrote", out)
 
-for lang in ("en", "crh", "de"):
+for lang in ("en", "crh", "de", "pl"):
     build(lang)

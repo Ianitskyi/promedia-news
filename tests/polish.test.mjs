@@ -20,11 +20,12 @@ test("Polish: correct names and unrelated words stay untouched", () => {
   assert.equal(normalizePolish("„ProMedia”"), "„ProMedia”");
 });
 
-test("Polish auto-translation is switched off at stage 1 and does nothing", async () => {
-  assert.equal(ENABLED.pl.projects, false);
+test("Polish stage 2: only projects are auto-translated; switched-off languages touch nothing", async () => {
+  assert.equal(ENABLED.pl.projects, true);
   assert.equal(ENABLED.pl.articles, false);
+  assert.ok(ENABLED.pl.maxItemsPerRun <= 3);
   const env = { OPENAI_API_KEY: "x", DB: { prepare() { throw new Error("D1 must not be touched"); } } };
-  assert.deepEqual(await runLanguageTranslations(env), {});
+  assert.deepEqual(await runLanguageTranslations(env, { pl: { projects: false, articles: false } }), {});
   assert.equal(LANGUAGES.pl.aiNote, "Tekst przetłumaczono z pomocą AI");
 });
 

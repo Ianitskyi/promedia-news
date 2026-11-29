@@ -15,10 +15,10 @@ const STATE_TABLE_SQL = "CREATE TABLE IF NOT EXISTS scheduler_state (key TEXT PR
 const ERRORS_TABLE_SQL =
   "CREATE TABLE IF NOT EXISTS translation_errors (kind TEXT NOT NULL, item_id INTEGER NOT NULL, lang TEXT NOT NULL, failed_at TEXT NOT NULL, error TEXT, PRIMARY KEY (kind, item_id, lang))";
 
-// Що перекладає cron. Етап PL 1/3 (28.11.2026): польська підготовлена, але автопереклад ВИМКНЕНИЙ.
-// Етап 2 вмикає projects, етап 3 — articles (з денним лімітом).
+// Що перекладає cron. Етап PL 2/3 (29.11.2026): польською перекладаються лише проєкти (не більше 3 за запуск,
+// через 2 години після правки). Етап 3 вмикає articles (з денним лімітом).
 export const ENABLED = {
-  pl: { projects: false, articles: false, maxItemsPerRun: 3 }
+  pl: { projects: true, articles: false, maxItemsPerRun: 3 }
 };
 
 // ---------- Польська ----------

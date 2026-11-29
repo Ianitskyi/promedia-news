@@ -26,11 +26,11 @@
   })();
   // Мови інтерфейсу мережі (власник, 26.11.2026): перемикач — один компактний список, щоб мов могло бути більше.
   // Німецька поки є лише в Новинах, Проєктах і «Про нас»; інші сайти німецькому читачеві відкриваються англійською.
-  // Польська (з 28.11.2026) — поки лише на головній promedia.report; розділи без польської відкриваються англійською.
+  // Польська (з 28.11.2026) — головна promedia.report, Проєкти й «Про нас» (з 29.11.2026); розділи без польської відкриваються англійською.
   // Нова мова = рядок у LANG_NAMES, тексти в L і список сайтів у LANG_HOSTS.
   const LANG_NAMES=[["uk","UA","Українська"],["en","EN","English"],["crh","QT","Qırımtatarca"],["de","DE","Deutsch"],["pl","PL","Polski"]];
   const DE_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"];
-  const PL_HOSTS=["promedia.report","www.promedia.report"];
+  const PL_HOSTS=["promedia.report","www.promedia.report","projects.promedia.report","about.promedia.report"]; // + projects, about з 29.11.2026
   const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS};
   const langFor=(host)=>LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(host)?"en":lang;
   const t=L[lang];
