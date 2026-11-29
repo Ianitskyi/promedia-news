@@ -5,7 +5,7 @@ import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261129live";
+const ASSET_V = "20261129font";
 
 const LANGS = ["uk", "en", "crh", "de"];
 

@@ -313,7 +313,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
   const standaloneHosts=["events.promedia.report","money.promedia.report","jobs.promedia.report","brief.promedia.report"];
   if(standaloneHosts.includes(location.hostname)&&!document.querySelector("promedia-global-header")){
     const font=document.createElement("link");font.rel="stylesheet";
-    font.href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap";
+    font.href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap";
     document.head.appendChild(font);
     const header=document.createElement("promedia-global-header");
     // Events switches its interface language through its own cookie-based control.

@@ -90,7 +90,7 @@
     if (document.getElementById("pm-news-lead-styles")) return;
     var font = document.createElement("link");
     font.rel = "stylesheet";
-    font.href = "https://fonts.googleapis.com/css2?family=Montserrat:wght@700&display=swap";
+    font.href = "https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap";
     document.head.appendChild(font);
     var style = document.createElement("style");
     style.id = "pm-news-lead-styles";
