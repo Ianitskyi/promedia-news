@@ -3419,6 +3419,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nozomi-imai",
+    "tag": "Нодзомі Імаї",
+    "aliases": [
+      "Nozomi Imai"
+    ],
+    "name": {
+      "uk": "Нодзомі Імаї",
+      "en": "Nozomi Imai"
+    },
+    "role": {
+      "uk": "японська журналістка газети «Майніті сімбун»",
+      "en": "Japanese journalist at the Mainichi Shimbun",
+      "de": "japanische Journalistin der Mainichi Shimbun"
+    },
+    "summary": {
+      "uk": "Журналістка японської газети «Майніті сімбун». У листопаді 2026 року публічно закликала звільнити журналіста Юкі Імаї, затриманого в Росії.",
+      "en": "Journalist at the Japanese newspaper Mainichi Shimbun. In November 2026 she publicly called for the release of journalist Yuki Imai, detained in Russia."
+    }
+  },
+  {
     "slug": "oleh-dereniuha",
     "tag": "Олег Деренюга",
     "aliases": [],
@@ -4730,6 +4750,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Професор журналістики й медіаменеджменту в Лугано (Швейцарія), 2004 року заснував Європейську журналістську обсерваторію.",
       "en": "Professor of journalism and media management in Lugano, Switzerland; founded the European Journalism Observatory in 2004."
+    }
+  },
+  {
+    "slug": "yuki-imai",
+    "tag": "Юкі Імаї",
+    "aliases": [
+      "Yuki Imai"
+    ],
+    "name": {
+      "uk": "Юкі Імаї",
+      "en": "Yuki Imai"
+    },
+    "role": {
+      "uk": "японський журналіст, репортер газети «Хоккайдо сімбун»",
+      "en": "Japanese journalist, reporter for the Hokkaido Shimbun",
+      "de": "japanischer Journalist, Reporter der Hokkaido Shimbun"
+    },
+    "summary": {
+      "uk": "Репортер японської газети «Хоккайдо сімбун». У жовтні 2026 року затриманий у Росії за звинуваченням у шпигунстві; газета й уряд Японії звинувачення заперечують.",
+      "en": "Reporter for the Japanese newspaper Hokkaido Shimbun. Detained in Russia in October 2026 on espionage charges, which the newspaper and the Japanese government deny."
     }
   },
   {

@@ -1,0 +1,58 @@
+{
+ "slug": "yuki-imai",
+ "group": "intl",
+ "country": "Японія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Юкі Імаї",
+  "en": "Yuki Imai"
+ },
+ "sort": {
+  "uk": "Імаї Юкі",
+  "en": "Imai Yuki"
+ },
+ "aliases": [
+  "Yuki Imai"
+ ],
+ "role": {
+  "uk": "японський журналіст, репортер газети «Хоккайдо сімбун»",
+  "en": "Japanese journalist, reporter for the Hokkaido Shimbun",
+  "de": "japanischer Journalist, Reporter der Hokkaido Shimbun"
+ },
+ "summary": {
+  "uk": "Репортер японської газети «Хоккайдо сімбун». У жовтні 2026 року затриманий у Росії за звинуваченням у шпигунстві; газета й уряд Японії звинувачення заперечують.",
+  "en": "Reporter for the Japanese newspaper Hokkaido Shimbun. Detained in Russia in October 2026 on espionage charges, which the newspaper and the Japanese government deny."
+ },
+ "bio": {
+  "uk": "Юкі Імаї — репортер японської регіональної газети «Хоккайдо сімбун». 13 жовтня 2026 року його затримали в Южно-Сахалінську на Далекому Сході Росії. Російська сторона, за даними The Moscow Times з посиланням на ТАСС, стверджує, що журналіст збирав розвідувальні дані про обороноздатність Росії. «Хоккайдо сімбун» і уряд Японії звинувачення заперечують.\n\nПана Юкі утримують у московському слідчому ізоляторі «Лефортово» щонайменше до 12 грудня 2026 року; у разі обвинувального вироку йому загрожує до 20 років ув'язнення. Посол Японії в Росії Акіра Муто відвідав його в листопаді 2026 року — це була друга консульська зустріч від часу затримання.",
+  "en": "Yuki Imai is a reporter for the Japanese regional newspaper Hokkaido Shimbun. On 13 October 2026 he was detained in Yuzhno-Sakhalinsk in Russia's Far East. According to The Moscow Times, citing TASS, the Russian side claims he was collecting intelligence on Russia's defence capabilities. The Hokkaido Shimbun and the Japanese government deny the accusations.\n\nMr Imai is held in Moscow's Lefortovo pre-trial detention centre until at least 12 December 2026; if convicted, he faces up to 20 years in prison. Japan's ambassador to Russia, Akira Muto, visited him in November 2026, the second consular meeting since his detention."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Японія"
+  ],
+  [
+   "Видання",
+   "«Хоккайдо сімбун»"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
+ "sources": [
+  {
+   "title": "The Moscow Times: 'Trapped in Grief': Wife of Japanese Journalist Jailed by Russia Pleads for His Release, 26.11.2026",
+   "url": "https://www.themoscowtimes.com/2026/11/26/trapped-in-grief-wife-of-japanese-journalist-jailed-by-russia-pleads-for-his-a812376"
+  },
+  {
+   "title": "The Japan Times, 24.11.2026",
+   "url": "https://www.japantimes.co.jp/news/2026/11/24/japan/society/russia-reporter-second-meeting/"
+  },
+  {
+   "title": "ПроМедіа: Японському журналісту в Росії загрожує 20 років за «шпигунство»",
+   "url": "https://news.promedia.report/article/yaponskomu-zhurnalistu-v-rosii-zahrozhuie-20-rokiv-za-shpyhunstvo"
+  }
+ ],
+ "updated": "2026-11-29"
+}

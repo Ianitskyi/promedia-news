@@ -1,0 +1,54 @@
+{
+ "slug": "nozomi-imai",
+ "group": "intl",
+ "country": "Японія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Нодзомі Імаї",
+  "en": "Nozomi Imai"
+ },
+ "sort": {
+  "uk": "Імаї Нодзомі",
+  "en": "Imai Nozomi"
+ },
+ "aliases": [
+  "Nozomi Imai"
+ ],
+ "role": {
+  "uk": "японська журналістка газети «Майніті сімбун»",
+  "en": "Japanese journalist at the Mainichi Shimbun",
+  "de": "japanische Journalistin der Mainichi Shimbun"
+ },
+ "summary": {
+  "uk": "Журналістка японської газети «Майніті сімбун». У листопаді 2026 року публічно закликала звільнити журналіста Юкі Імаї, затриманого в Росії.",
+  "en": "Journalist at the Japanese newspaper Mainichi Shimbun. In November 2026 she publicly called for the release of journalist Yuki Imai, detained in Russia."
+ },
+ "bio": {
+  "uk": "Нодзомі Імаї — журналістка японської газети «Майніті сімбун». 26 листопада 2026 року The Moscow Times опублікувало її лист із закликом звільнити її чоловіка, репортера «Хоккайдо сімбун» Юкі Імаї, якого в Росії тримають під вартою за звинуваченням у шпигунстві.",
+  "en": "Nozomi Imai is a journalist at the Japanese newspaper Mainichi Shimbun. On 26 November 2026 The Moscow Times published her letter calling for the release of her husband, Hokkaido Shimbun reporter Yuki Imai, who is held in Russia on espionage charges."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Японія"
+  ],
+  [
+   "Видання",
+   "«Майніті сімбун»"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
+ "sources": [
+  {
+   "title": "The Moscow Times: 'Trapped in Grief': Wife of Japanese Journalist Jailed by Russia Pleads for His Release, 26.11.2026",
+   "url": "https://www.themoscowtimes.com/2026/11/26/trapped-in-grief-wife-of-japanese-journalist-jailed-by-russia-pleads-for-his-a812376"
+  },
+  {
+   "title": "ПроМедіа: Японському журналісту в Росії загрожує 20 років за «шпигунство»",
+   "url": "https://news.promedia.report/article/yaponskomu-zhurnalistu-v-rosii-zahrozhuie-20-rokiv-za-shpyhunstvo"
+  }
+ ],
+ "updated": "2026-11-29"
+}
