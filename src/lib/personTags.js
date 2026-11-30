@@ -45,6 +45,8 @@ export function missingPersonTags(article, people) {
   const out = [];
   for (const p of people) {
     if (!p?.name?.uk || has(p) || out.includes(p.name.uk)) continue;
+    // Тезки (досьє з "tagOnly": true) додаємо лише вручну, щоб не приписати їм чужу новину.
+    if (p.tagOnly) continue;
     if (bold.some((b) => personMatches(p, b))) out.push(p.name.uk);
   }
   return out;

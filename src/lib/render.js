@@ -973,7 +973,7 @@ function linkPeopleInBody(html, tags, lang) {
   const tail = cut < 0 ? "" : html.slice(cut);
   const taggedSlugs = new Set(tags.map(personForTag).filter(Boolean).map(p => p.slug));
   // Спершу люди з тегів новини, далі — решта досьє (для давніх новин, де тег забули).
-  const candidates = [...PEOPLE_LIST.filter(p => taggedSlugs.has(p.slug)), ...PEOPLE_LIST.filter(p => !taggedSlugs.has(p.slug))];
+  const candidates = [...PEOPLE_LIST.filter(p => taggedSlugs.has(p.slug)), ...PEOPLE_LIST.filter(p => !taggedSlugs.has(p.slug) && !p.tagOnly)];
   const linked = new Set();
   const linkedHead = head.replace(
     /(<blockquote\b[\s\S]*?<\/blockquote>|<a\b[^>]*>[\s\S]*?<\/a>|<h[1-6]\b[\s\S]*?<\/h[1-6]>)|<strong>([^<]+)<\/strong>/g,

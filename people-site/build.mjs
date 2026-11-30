@@ -398,7 +398,9 @@ function personPage(p, photo, mentions, lang) {
 function writeNewsIndex(people) {
   const index = people.map(p => ({
     slug: p.slug, tag: p.name.uk, aliases: p.aliases || [],
-    name: p.name, role: p.role, summary: p.summary
+    name: p.name, role: p.role, summary: p.summary,
+    // «tagOnly»: тезка відомої людини (напр., журналістка Юлія Тимошенко) — лише за явним тегом, без автотегів і автопосилань.
+    ...(p.tagOnly ? { tagOnly: true } : {})
   })).sort((a, b) => ukCollator.compare(a.tag, b.tag));
   const file = join(ROOT, "src", "data", "people-index.js");
   mkdirSync(dirname(file), { recursive: true });

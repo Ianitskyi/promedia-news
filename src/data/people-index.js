@@ -5208,7 +5208,8 @@ export const PEOPLE = [
       "uk": "Веде на YouTube-каналі Ukraїner Q довгі, понад три години, розмови з українськими інтелектуалами про майбутнє України.",
       "en": "Hosts long conversations, often over three hours, with Ukrainian intellectuals about Ukraine's future on the Ukraїner Q YouTube channel.",
       "de": "Führt auf dem YouTube-Kanal Ukraїner Q lange, oft über dreistündige Gespräche mit ukrainischen Intellektuellen über die Zukunft der Ukraine."
-    }
+    },
+    "tagOnly": true
   },
   {
     "slug": "yurii-vynnychuk",
