@@ -1306,6 +1306,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "gard-steiro",
+    "tag": "Ґард Стейро",
+    "aliases": [],
+    "name": {
+      "uk": "Ґард Стейро",
+      "en": "Gard Steiro"
+    },
+    "role": {
+      "uk": "голова Schibsted News Media",
+      "en": "head of Schibsted News Media"
+    },
+    "summary": {
+      "uk": "Норвезький журналіст і редактор, колишній головний редактор газети VG, голова Schibsted News Media.",
+      "en": "Norwegian journalist and editor, former editor-in-chief of the newspaper VG, head of Schibsted News Media."
+    }
+  },
+  {
     "slug": "gerda-taro",
     "tag": "Ґерда Таро",
     "aliases": [

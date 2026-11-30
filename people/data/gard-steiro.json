@@ -1,0 +1,45 @@
+{
+  "slug": "gard-steiro",
+  "group": "intl",
+  "country": "Норвегія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ґард Стейро",
+    "en": "Gard Steiro"
+  },
+  "sort": {
+    "uk": "Стейро Ґард",
+    "en": "Steiro Gard"
+  },
+  "role": {
+    "uk": "голова Schibsted News Media",
+    "en": "head of Schibsted News Media"
+  },
+  "summary": {
+    "uk": "Норвезький журналіст і редактор, колишній головний редактор газети VG, голова Schibsted News Media.",
+    "en": "Norwegian journalist and editor, former editor-in-chief of the newspaper VG, head of Schibsted News Media."
+  },
+  "bio": {
+    "uk": "Ґард Стейро — норвезький журналіст і редактор. Очолював редакцію найбільшої норвезької газети VG, 2026 року став головою Schibsted News Media — новинного підрозділу скандинавської медіагрупи Schibsted. Публічно попереджає, що ШІ-агенти можуть позбавити медіа прямого зв'язку з аудиторією та контролю над журналістикою. У листопаді 2026 року оголосив, що Schibsted увійшла до правління SPUR — міжнародної коаліції медіа, яка розробляє правила використання журналістики компаніями штучного інтелекту.",
+    "en": "Gard Steiro is a Norwegian journalist and editor. He led the newsroom of VG, Norway's largest newspaper, and in 2026 became head of Schibsted News Media, the news division of the Scandinavian media group Schibsted. He has publicly warned that AI agents could cost media their direct relationship with audiences and control over journalism. In November 2026 he announced that Schibsted had joined the board of SPUR, an international media coalition developing rules for how AI companies use journalism."
+  },
+  "facts": [
+    ["Посада", "голова Schibsted News Media"],
+    ["Раніше", "головний редактор VG"]
+  ],
+  "sources": [
+    {
+      "title": "Schibsted / NTB: Schibsted går inn i styret i den internasjonale mediekoalisjonen SPUR",
+      "url": "https://kommunikasjon.ntb.no/pressemelding/19157876/schibsted-gar-inn-i-styret-i-den-internasjonale-mediekoalisjonen-spur?lang=no"
+    },
+    {
+      "title": "Medier24: Gard Steiro: KI-agenter kan svekke norske medier",
+      "url": "https://www.m24.no/gard-steiro-kunstig-intelligens-schibsted/de-som-ikke-vil-forholde-seg-til-ny-teknologi-vil-fa-problemer-1/961966"
+    },
+    {
+      "title": "ProMedia: Скандинавська Schibsted увійшла до правління ШІ-коаліції медіа SPUR",
+      "url": "https://news.promedia.report/article/skandynavska-schibsted-uviishla-do-pravlinnia-shi-koalitsii-media-spur"
+    }
+  ],
+  "updated": "2026-11-30"
+}
