@@ -1,0 +1,48 @@
+{
+  "slug": "bloomberg-ht",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "tv",
+  "name": {
+    "uk": "Bloomberg HT",
+    "en": "Bloomberg HT"
+  },
+  "sort": {
+    "uk": "Bloomberg HT",
+    "en": "Bloomberg HT"
+  },
+  "type": {
+    "uk": "турецький діловий телеканал",
+    "en": "Turkish business news channel"
+  },
+  "summary": {
+    "uk": "Турецький діловий телеканал холдингу Can Holding; з вересня 2025 року під управлінням державного фонду TMSF.",
+    "en": "Turkish business news channel owned by Can Holding; under the state fund TMSF since September 2025."
+  },
+  "bio": {
+    "uk": "Bloomberg HT — турецький діловий телеканал, що належав холдингу Can Holding. За підрахунком турецького видання bianet, 11 вересня 2025 року він разом з іншими каналами холдингу перейшов під управління державного Фонду страхування депозитів (TMSF) у межах розслідування щодо Can Holding."
+  },
+  "facts": [
+    [
+      "Під управлінням TMSF",
+      "з 11.09.2025"
+    ]
+  ],
+  "match": [
+    "Bloomberg HT"
+  ],
+  "wiki": [
+    "en:Bloomberg HT"
+  ],
+  "sources": [
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

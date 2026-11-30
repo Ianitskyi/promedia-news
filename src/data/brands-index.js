@@ -507,6 +507,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "yedyni-novyny",
+    "tag": "Єдині новини",
+    "aliases": [
+      "UAразом"
+    ],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "Єдині новини",
+      "en": "United News"
+    },
+    "type": {
+      "uk": "український інформаційний телемарафон",
+      "en": "Ukrainian national news telethon"
+    },
+    "summary": {
+      "uk": "Спільний інформаційний телемарафон кількох українських телеканалів, створений на початку повномасштабного вторгнення Росії; виробництво контенту фінансує держава.",
+      "en": "Joint news telethon of several Ukrainian TV channels, launched at the start of Russia's full-scale invasion; content production is funded by the state."
+    }
+  },
+  {
     "slug": "zbruch",
     "tag": "Збруч",
     "aliases": [],
@@ -1882,6 +1904,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Служба ділових новин компанії Bloomberg L.P., заснованої Майклом Блумбергом.",
       "en": "Business news service of Bloomberg L.P., the company founded by Michael Bloomberg."
+    }
+  },
+  {
+    "slug": "bloomberg-ht",
+    "tag": "Bloomberg HT",
+    "aliases": [],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Туреччина",
+    "name": {
+      "uk": "Bloomberg HT",
+      "en": "Bloomberg HT"
+    },
+    "type": {
+      "uk": "турецький діловий телеканал",
+      "en": "Turkish business news channel"
+    },
+    "summary": {
+      "uk": "Турецький діловий телеканал холдингу Can Holding; з вересня 2025 року під управлінням державного фонду TMSF.",
+      "en": "Turkish business news channel owned by Can Holding; under the state fund TMSF since September 2025."
     }
   },
   {
@@ -4648,6 +4690,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Чеське новинне онлайн-медіа, запущене 2016 року інтернет-компанією Seznam.cz.",
       "en": "Czech online news outlet launched in 2016 by internet company Seznam.cz."
+    }
+  },
+  {
+    "slug": "show-tv",
+    "tag": "Show TV",
+    "aliases": [],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Туреччина",
+    "name": {
+      "uk": "Show TV",
+      "en": "Show TV"
+    },
+    "type": {
+      "uk": "турецький загальнонаціональний телеканал",
+      "en": "Turkish national TV channel"
+    },
+    "summary": {
+      "uk": "Турецький загальнонаціональний телеканал холдингу Can Holding; з вересня 2025 року під управлінням державного фонду TMSF.",
+      "en": "Turkish national TV channel owned by Can Holding; under the state fund TMSF since September 2025."
     }
   },
   {

@@ -20,11 +20,20 @@
     "en": "Turkish private TV channel placed under trustees."
   },
   "bio": {
-    "uk": "Flash TV — серед турецьких телеканалів, які, за даними новин ПроМедіа, раніше за Sözcü TV передали під управління довірених осіб."
+    "uk": "Flash TV — серед турецьких телеканалів, які, за даними новин ПроМедіа, раніше за Sözcü TV передали під управління довірених осіб.\n\nЗа підрахунком bianet, Flash Haber TV першим у хвилі 2025–2026 років перейшов під управління державного Фонду страхування депозитів (TMSF): це сталося 14 березня 2025 року в межах розслідування щодо нелегальних ставок."
   },
   "wiki": [
     "tr:Flash Haber TV"
   ],
-  "sources": [],
-  "updated": "2026-11-25"
+  "sources": [
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
 }

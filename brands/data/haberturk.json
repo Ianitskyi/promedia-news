@@ -20,7 +20,7 @@
     "en": "Turkish news channel placed under trustees."
   },
   "bio": {
-    "uk": "Habertürk — великий турецький новинний телеканал і сайт. За даними новин ПроМедіа, його, як і Halk TV, Flash TV, Eko Türk та Tele1, передали під управління довірених осіб."
+    "uk": "Habertürk — великий турецький новинний телеканал і сайт. За даними новин ПроМедіа, його, як і Halk TV, Flash TV, Eko Türk та Tele1, передали під управління довірених осіб.\n\nЗа підрахунком bianet, 11 вересня 2025 року Habertürk разом з іншими каналами Can Holding (Show TV, Bloomberg HT, HT Spor, Show Türk, Show Max) перейшов під управління державного Фонду страхування депозитів (TMSF) у межах розслідування щодо холдингу."
   },
   "website": "https://www.haberturk.com",
   "wiki": [
@@ -30,7 +30,15 @@
     {
       "title": "Сайт Habertürk",
       "url": "https://www.haberturk.com"
+    },
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-01"
 }

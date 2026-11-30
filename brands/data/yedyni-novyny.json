@@ -1,0 +1,63 @@
+{
+  "slug": "yedyni-novyny",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "Єдині новини",
+    "en": "United News"
+  },
+  "sort": {
+    "uk": "Єдині новини",
+    "en": "United News"
+  },
+  "aliases": [
+    "UAразом"
+  ],
+  "type": {
+    "uk": "український інформаційний телемарафон",
+    "en": "Ukrainian national news telethon"
+  },
+  "summary": {
+    "uk": "Спільний інформаційний телемарафон кількох українських телеканалів, створений на початку повномасштабного вторгнення Росії; виробництво контенту фінансує держава.",
+    "en": "Joint news telethon of several Ukrainian TV channels, launched at the start of Russia's full-scale invasion; content production is funded by the state."
+  },
+  "bio": {
+    "uk": "«Єдині новини» (#UAразом) — спільний інформаційний марафон кількох українських телеканалів, створений на початку повномасштабного вторгнення Росії 2022 року. Виробництво контенту для марафону фінансує держава. 22 квітня 2026 року з телеканалами уклали чотири договори на 637,96 мільйона гривень, писала «Економічна правда». З 1 січня 2026 року парламентський телеканал «Рада» перестав мовити в марафоні, повідомляло «Суспільне». За моніторингом «Детектора медіа», у лютому 2026 року представники влади з'являлися в ефірі марафону 44 рази, а опозиції — двічі."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "2022"
+    ],
+    [
+      "Фінансування",
+      "державний бюджет"
+    ]
+  ],
+  "match": [
+    "«Єдині новини»",
+    "«Єдиних новин»",
+    "«Єдиним новинам»",
+    "re:Єдин(і|их) новин"
+  ],
+  "sources": [
+    {
+      "title": "Економічна правда: Телемарафон отримає 638 мільйонів на цей рік",
+      "url": "https://epravda.com.ua/finances/skilki-koshtuvatime-telemarafon-u-2026-roci-820801/"
+    },
+    {
+      "title": "Суспільне: Телеканал «Рада» з 1 січня припинив мовити в телемарафоні",
+      "url": "https://suspilne.media/1208952-telekanal-rada-z-1-sicna-pripiniv-moviti-v-telemarafoni-edini-novini/"
+    },
+    {
+      "title": "Detector Media: The faces of the United News marathon and Suspilne in February 2026",
+      "url": "https://en.detector.media/post/the-faces-of-the-united-news-marathon-and-suspilne-who-spoke-the-most-in-february-2026"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}
