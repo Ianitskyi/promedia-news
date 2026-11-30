@@ -1,0 +1,51 @@
+{
+ "slug": "olena-komar",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Олена Комар",
+  "en": "Olena Komar"
+ },
+ "sort": {
+  "uk": "Комар Олена",
+  "en": "Komar Olena"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "філософиня, доцентка кафедри філософії та методології науки КНУ імені Тараса Шевченка",
+  "en": "philosopher, associate professor, Department of Philosophy and Methodology of Science, Taras Shevchenko National University of Kyiv",
+  "de": "Philosophin, Dozentin am Lehrstuhl für Philosophie und Methodologie der Wissenschaft der Nationalen Taras-Schewtschenko-Universität Kyjiw"
+ },
+ "summary": {
+  "uk": "Досліджує мову російської пропаганди, м'яку силу та мову ворожнечі в російсько-українській війні.",
+  "en": "Studies the language of Russian propaganda, soft power and hate speech in the Russian-Ukrainian war.",
+  "de": "Erforscht die Sprache der russischen Propaganda, Soft Power und Hassrede im russisch-ukrainischen Krieg."
+ },
+ "bio": {
+  "uk": "Олена Комар — PhD. У 2022 році в «Українознавчому альманасі» вийшла її стаття про м'яку силу й пропаганду в російсько-українській війні: вона показує, як ці інструменти впливу переплелися після початку повномасштабного вторгнення, найбільше — в мовному питанні.\n\nУ квітні 2026 року на конференції в Києво-Могилянській академії представила тези про те, як російські медіа використовують українські слова («незалежная», «мова», «перемога») як закодовану мову зневаги. ProMedia переказало їх у листопаді 2026 року.\n\nКиївський національний університет імені Тараса Шевченка є в [Рейтингу журфаків України](https://ratings.promedia.report), який укладає ГО «ПроМедіа».",
+  "en": "Olena Komar holds a PhD. In 2022 the Ukrainian Studies Almanac published her article on soft power and propaganda in the Russian-Ukrainian war, which shows how these instruments of influence became intertwined after the full-scale invasion, above all in the language question.\n\nIn April 2026, at a conference at the National University of Kyiv-Mohyla Academy, she presented a paper on how Russian media use Ukrainian words (\"nezalezhnaya\", \"mova\", \"peremoga\") as coded language of contempt. ProMedia retold it in November 2026.\n\nTaras Shevchenko National University of Kyiv is included in the [Ukrainian Journalism Schools Ranking](https://ratings.promedia.report) compiled by ProMedia NGO."
+ },
+ "facts": [],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Olena Komar"
+  ]
+ },
+ "sources": [
+  {
+   "title": "ORCID: Olena Komar",
+   "url": "https://orcid.org/0000-0002-6762-0074"
+  },
+  {
+   "title": "Українознавчий альманах: Soft power and propaganda in the Russian-Ukrainian war: epistemological analysis (2022)",
+   "url": "https://doi.org/10.17721/2520-2626/2022.30.11"
+  },
+  {
+   "title": "ПроМедіа: Як російська пропаганда перетворює українські слова на зброю",
+   "url": "https://news.promedia.report/article/yak-rosiiska-propahanda-peretvoriuie-ukrainski-slova-na-zbroiu"
+  }
+ ],
+ "updated": "2026-11-30"
+}

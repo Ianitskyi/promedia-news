@@ -3674,6 +3674,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olena-komar",
+    "tag": "Олена Комар",
+    "aliases": [],
+    "name": {
+      "uk": "Олена Комар",
+      "en": "Olena Komar"
+    },
+    "role": {
+      "uk": "філософиня, доцентка кафедри філософії та методології науки КНУ імені Тараса Шевченка",
+      "en": "philosopher, associate professor, Department of Philosophy and Methodology of Science, Taras Shevchenko National University of Kyiv",
+      "de": "Philosophin, Dozentin am Lehrstuhl für Philosophie und Methodologie der Wissenschaft der Nationalen Taras-Schewtschenko-Universität Kyjiw"
+    },
+    "summary": {
+      "uk": "Досліджує мову російської пропаганди, м'яку силу та мову ворожнечі в російсько-українській війні.",
+      "en": "Studies the language of Russian propaganda, soft power and hate speech in the Russian-Ukrainian war.",
+      "de": "Erforscht die Sprache der russischen Propaganda, Soft Power und Hassrede im russisch-ukrainischen Krieg."
+    }
+  },
+  {
     "slug": "olena-leptuha",
     "tag": "Олена Лептуга",
     "aliases": [],
