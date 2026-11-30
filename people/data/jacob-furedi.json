@@ -1,0 +1,41 @@
+{
+  "slug": "jacob-furedi",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джейкоб Фуреді",
+    "en": "Jacob Furedi"
+  },
+  "sort": {
+    "uk": "Фуреді Джейкоб",
+    "en": "Furedi Jacob"
+  },
+  "role": {
+    "uk": "засновник і редактор британського видання Dispatch",
+    "en": "founder and editor of the British outlet Dispatch"
+  },
+  "summary": {
+    "uk": "Британський журналіст, засновник видання великих репортажів Dispatch.",
+    "en": "British journalist, founder of the long-form reporting outlet Dispatch."
+  },
+  "bio": {
+    "uk": "Джейкоб Фуреді — британський журналіст, колишній заступник редактора онлайн-видання UnHerd. 2025 року заснував Dispatch — онлайн-видання великих репортажів, кожен з яких прив'язаний до конкретного місця чи громади. Того ж року Dispatch повідомив Press Gazette про вигадану за допомогою штучного інтелекту фрилансерку «Марго Бланшар». У листопаді 2026 року Dispatch випустив першу друковану газету накладом 2 000 примірників.",
+    "en": "Jacob Furedi is a British journalist and former deputy editor of the online publication UnHerd. In 2025 he founded Dispatch, an online outlet for long-form reporting in which every piece is tied to a specific place or community. That year Dispatch alerted Press Gazette to \"Margaux Blanchard\", a freelancer invented with AI. In November 2026 Dispatch released its first printed newspaper, with a run of 2,000 copies."
+  },
+  "facts": [
+    ["Посада", "засновник і редактор Dispatch"],
+    ["Раніше", "заступник редактора UnHerd"]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Long-form reporting title Dispatch launches broadsheet newspaper",
+      "url": "https://pressgazette.co.uk/publishers/digital-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper/"
+    },
+    {
+      "title": "ProMedia: Британське онлайн-видання Dispatch почало друкувати газету",
+      "url": "https://news.promedia.report/article/brytanske-onlain-vydannia-dispatch-pochalo-drukuvaty-hazetu"
+    }
+  ],
+  "updated": "2026-11-30"
+}

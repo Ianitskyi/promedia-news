@@ -1473,6 +1473,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jacob-furedi",
+    "tag": "Джейкоб Фуреді",
+    "aliases": [],
+    "name": {
+      "uk": "Джейкоб Фуреді",
+      "en": "Jacob Furedi"
+    },
+    "role": {
+      "uk": "засновник і редактор британського видання Dispatch",
+      "en": "founder and editor of the British outlet Dispatch"
+    },
+    "summary": {
+      "uk": "Британський журналіст, засновник видання великих репортажів Dispatch.",
+      "en": "British journalist, founder of the long-form reporting outlet Dispatch."
+    }
+  },
+  {
     "slug": "jane-cazneau",
     "tag": "Джейн Казно",
     "aliases": [

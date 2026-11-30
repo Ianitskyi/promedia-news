@@ -2345,6 +2345,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dispatch",
+    "tag": "Dispatch",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Dispatch",
+      "en": "Dispatch"
+    },
+    "type": {
+      "uk": "британське онлайн-видання великих репортажів",
+      "en": "British long-form reporting outlet"
+    },
+    "summary": {
+      "uk": "Британське видання великих репортажів, засноване 2025 року; з листопада 2026 року випускає й друковану газету.",
+      "en": "British long-form reporting outlet founded in 2025; since November 2026 it also prints a newspaper."
+    }
+  },
+  {
     "slug": "dnipro-media",
     "tag": "Dnipro.media",
     "aliases": [],

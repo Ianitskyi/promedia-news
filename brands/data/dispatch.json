@@ -1,0 +1,38 @@
+{
+  "slug": "dispatch",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "online",
+  "name": {
+    "uk": "Dispatch",
+    "en": "Dispatch"
+  },
+  "sort": {
+    "uk": "Dispatch",
+    "en": "Dispatch"
+  },
+  "type": {
+    "uk": "британське онлайн-видання великих репортажів",
+    "en": "British long-form reporting outlet"
+  },
+  "summary": {
+    "uk": "Британське видання великих репортажів, засноване 2025 року; з листопада 2026 року випускає й друковану газету.",
+    "en": "British long-form reporting outlet founded in 2025; since November 2026 it also prints a newspaper."
+  },
+  "bio": {
+    "uk": "Dispatch 2025 року заснував Джейкоб Фуреді, колишній заступник редактора UnHerd. Видання публікує два великі репортажі на тиждень, кожен прив'язаний до конкретного місця чи громади, і живе переважно з грошей читачів: передплат, пожертв і продажу матеріалів іншим медіа. 2025 року потрапило до короткого списку номінації «Інновація року» на British Journalism Awards. У листопаді 2026 року випустило першу друковану газету накладом 2 000 примірників."
+  },
+  "facts": [
+    ["Заснування", "2025"],
+    ["Засновник", "Джейкоб Фуреді"]
+  ],
+  "match": [],
+  "articles": ["brytanske-onlain-vydannia-dispatch-pochalo-drukuvaty-hazetu"],
+  "sources": [
+    {
+      "title": "Press Gazette: Long-form reporting title Dispatch launches broadsheet newspaper",
+      "url": "https://pressgazette.co.uk/publishers/digital-journalism/long-form-reporting-title-dispatch-launches-broadsheet-newspaper/"
+    }
+  ],
+  "updated": "2026-11-30"
+}
