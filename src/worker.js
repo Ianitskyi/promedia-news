@@ -13,7 +13,7 @@ import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie } from "./
 
 // Мовні версії news.promedia.report і projects.promedia.report (перша — типова, без префікса).
 // Нова мова з'явилася — допишіть її сюди, і новачків з такою мовою браузера відкриватиме нею.
-const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl"]; // pl — новини й проєкти з 29.11.2026
+const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl", "fr"]; // pl — з 29.11.2026, fr — з 30.11.2026
 const AUTO_LANGUAGE_HOSTS = new Set(["news.promedia.report", "projects.promedia.report"]);
 
 const EDGE_CACHE_SECONDS = 120;

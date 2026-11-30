@@ -16,9 +16,12 @@ test("French: correct names and unrelated words stay untouched", () => {
   assert.equal(normalizeFrench(ok), ok);
 });
 
-test("French stage 2: only projects are auto-translated; a switched-off language touches nothing", async () => {
+test("French stage 3: projects and news with a daily limit; a switched-off language touches nothing", async () => {
   assert.equal(ENABLED.fr.projects, true);
-  assert.equal(ENABLED.fr.articles, false);
+  assert.equal(ENABLED.fr.articles, true);
+  assert.ok(ENABLED.fr.maxArticlesPerRun <= 2);
+  assert.equal(ENABLED.fr.articlesPerDay, 25);
+  assert.ok((ENABLED.fr.maxArticlesPerRun || 0) + (ENABLED.pl.maxArticlesPerRun || 0) <= 4);
   assert.ok(ENABLED.fr.maxItemsPerRun <= 3);
   assert.equal(LANGUAGES.fr.aiNote, "Texte traduit avec l’aide de l’IA");
   const onlyFr = { fr: { projects: false, articles: false } };

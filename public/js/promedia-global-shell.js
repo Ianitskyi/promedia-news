@@ -33,7 +33,7 @@
   const DE_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"];
   const PL_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 29.11.2026
   // Французька (з 29.11.2026, етап 1) — поки лише головна promedia.report; решта сайтів відкривається англійською.
-  const FR_HOSTS=["promedia.report","www.promedia.report","projects.promedia.report","about.promedia.report"]; // + projects, about з 30.11.2026
+  const FR_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 30.11.2026
   const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS,fr:FR_HOSTS};
   const langFor=(host)=>LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(host)?"en":lang;
   const t=L[lang];

@@ -21,10 +21,12 @@ const ERRORS_TABLE_SQL =
 // Від найсвіжіших до найстаріших, через 2 години після останньої правки. Нові новини, опубліковані через код
 // одразу з польським текстом (titlePl…), у ліміт не входять — їх перекладати не треба.
 export const PL_ARTICLES_PER_DAY = 25;
+export const FR_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
   pl: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: PL_ARTICLES_PER_DAY },
-  // Французька, етап 2/3 (30.11.2026): автопереклад лише проєктів (не більше 3 за запуск, через 2 години після правки).
-  fr: { projects: true, articles: false, maxItemsPerRun: 3 }
+  // Французька, етап 3/3 (30.11.2026): проєкти й новини з тим самим денним лімітом архіву, що й у польської
+  // (окремий лічильник). Разом польська й французька — не більше 4 новин за один запуск cron.
+  fr: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: FR_ARTICLES_PER_DAY }
 };
 
 // ---------- Польська ----------

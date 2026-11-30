@@ -358,8 +358,8 @@ def build(lang):
     s = s.replace('data-lang="uk" data-live="Триває"', f'data-lang="{lang}" data-live="{live}"', 1)
     s = s.replace('data-lang="uk" data-live="триває"', f'data-lang="{lang}" data-live="{live.lower()}"', 1)
     # Polish news (since 29.11.2026): an article not translated yet redirects to English by itself.
-    # French news pages do not exist yet (stage 3): French links go to the English news.
-    news_lang = "en" if lang == "fr" else lang
+    # An article not translated yet redirects to English by itself.
+    news_lang = lang
     s = s.replace('href="https://news.promedia.report/article/', f'href="https://news.promedia.report/{news_lang}/article/')
     s = s.replace('<a class="pm-hp-all" href="https://projects.promedia.report/">', f'<a class="pm-hp-all" href="https://projects.promedia.report/{lang}/">', 1)
     # Crimean Tatar headline: "Ukrayinada <em>serbest mediyanı</em> ve ... inkişaf etemiz".
