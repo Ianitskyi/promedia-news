@@ -3575,6 +3575,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-kotiuzhanskyi",
+    "tag": "Олег Котюжанський",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Котюжанський",
+      "en": "Oleh Kotiuzhanskyi"
+    },
+    "role": {
+      "uk": "журналіст агенції журналістських розслідувань «Слідство.Інфо»",
+      "en": "Journalist at the investigative agency Slidstvo.Info"
+    },
+    "summary": {
+      "uk": "Журналіст «Слідства.Інфо», пише про корупцію та силові структури.",
+      "en": "Slidstvo.Info journalist covering corruption and the security agencies."
+    }
+  },
+  {
     "slug": "oleh-onysko",
     "tag": "Олег Онисько",
     "aliases": [],

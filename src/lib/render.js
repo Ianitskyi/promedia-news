@@ -580,6 +580,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Слідство.Інфо": "Slidstvo.Info",
   "бронювання": "Freistellung von der Mobilisierung", "критичність": "kritischer Status", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Belsat", "Вікімедіа Україна": "Wikimedia Ukraine",
   "Crimea Chronicle": "Crimea Chronicle", "Крим": "Krim", "Керченський міст": "Kertsch-Brücke", "ігри": "Spiele",
   "громадське мовлення": "öffentlicher Rundfunk",
@@ -688,6 +689,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Слідство.Інфо": "Slidstvo.Info",
   "бронювання": "ochrona przed mobilizacją", "критичність": "status krytyczny", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Biełsat", "Вікімедіа Україна": "Wikimedia Ukraina",
   "Crimea Chronicle": "Crimea Chronicle", "Крим": "Krym", "Керченський міст": "most Kerczeński", "ігри": "gry",
   "громадське мовлення": "media publiczne", "Непал": "Nepal", "Казахстан": "Kazachstan", "Іран": "Iran",

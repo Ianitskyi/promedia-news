@@ -20,8 +20,8 @@
     "en": "Slidstvo.Info journalist accredited to work in the Verkhovna Rada."
   },
   "bio": {
-    "uk": "Максим Савчук — журналіст агенції журналістських розслідувань «Слідство.Інфо». Має акредитацію для роботи у Верховній Раді.\n\nУ жовтні 2026 року для сюжету «Слідства.Інфо» про голову фракції «Слуга народу» Давида Арахамію поставив йому запитання біля Верховної Ради. За словами співзасновниці агенції Анни Бабінець, після цього до редакції зателефонували з парламенту, а людей, які допомогли журналісту потрапити в урядовий квартал, вичитали.",
-    "en": "Maksym Savchuk is a journalist at the investigative agency Slidstvo.Info, accredited to work in the Verkhovna Rada.\n\nIn October 2026, for a Slidstvo.Info video report on Davyd Arakhamia, head of the Servant of the People faction, he put questions to the MP outside parliament. According to the agency's co-founder Anna Babinets, parliament then called the newsroom, and the people who had helped the journalist get into the government quarter were told off."
+    "uk": "Максим Савчук — журналіст агенції журналістських розслідувань «Слідство.Інфо». Має акредитацію для роботи у Верховній Раді.\n\nУ жовтні 2026 року для сюжету «Слідства.Інфо» про голову фракції «Слуга народу» Давида Арахамію поставив йому запитання біля Верховної Ради. За словами співзасновниці агенції Анни Бабінець, після цього до редакції зателефонували з парламенту, а людей, які допомогли журналісту потрапити в урядовий квартал, вичитали.\n\nУ листопаді 2026 року разом з Олегом Котюжанським запитав у СБУ та Національного агентства з питань запобігання корупції декларацію генерал-майора СБУ Сергія Дуки, підозрюваного у справі «Карфаген». Обидва відомства відмовили.",
+    "en": "Maksym Savchuk is a journalist at the investigative agency Slidstvo.Info, accredited to work in the Verkhovna Rada.\n\nIn October 2026, for a Slidstvo.Info video report on Davyd Arakhamia, head of the Servant of the People faction, he put questions to the MP outside parliament. According to the agency's co-founder Anna Babinets, parliament then called the newsroom, and the people who had helped the journalist get into the government quarter were told off.\n\nIn November 2026, together with Oleh Kotiuzhanskyi, he requested the asset declaration of SBU Major General Serhii Duka, a suspect in the \"Carthage\" case, from the SBU and the National Agency on Corruption Prevention. Both refused."
   },
   "facts": [
     [
@@ -45,8 +45,16 @@
     {
       "title": "ProMedia: Після запитань журналіста до Арахамії в Раді шукали, хто допоміг йому пройти",
       "url": "https://news.promedia.report/article/pislia-zapytan-zhurnalista-arakhamii-v-radi-shukaly-khto-dopomih-yomu-proity"
+    },
+    {
+      "title": "«Слідство.Інфо»: В СБУ відмовилися надавати журналістам декларацію Дуки, 30.11.2026",
+      "url": "https://www.slidstvo.info/news/v-sbu-vidmovylysia-nadavaty-zhurnalistam-deklaratsiiu-duky-i-povidomyly-shcho-vin-sered-priorytetnykh-tsiley-voroha/"
+    },
+    {
+      "title": "ProMedia: СБУ відмовилася показати журналістам декларацію генерала",
+      "url": "https://news.promedia.report/article/sbu-vidmovylasia-pokazaty-zhurnalistam-deklaratsiiu-henerala"
     }
   ],
-  "updated": "2026-11-29",
+  "updated": "2026-11-30",
   "kind": "journalist"
 }
