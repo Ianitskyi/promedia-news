@@ -1,0 +1,58 @@
+{
+ "slug": "yuliia-tymoshenko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Юлія Тимошенко",
+  "en": "Yuliia Tymoshenko"
+ },
+ "sort": {
+  "uk": "Тимошенко Юлія",
+  "en": "Tymoshenko Yuliia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка, очільниця Ukraїner, ведуча серії інтерв'ю «Що далі?»",
+  "en": "journalist, head of Ukraїner, host of the interview series \"What's next?\"",
+  "de": "Journalistin, Leiterin von Ukraїner, Moderatorin der Interviewreihe „Was kommt danach?“"
+ },
+ "summary": {
+  "uk": "Веде на YouTube-каналі Ukraїner Q довгі, понад три години, розмови з українськими інтелектуалами про майбутнє України.",
+  "en": "Hosts long conversations, often over three hours, with Ukrainian intellectuals about Ukraine's future on the Ukraїner Q YouTube channel.",
+  "de": "Führt auf dem YouTube-Kanal Ukraїner Q lange, oft über dreistündige Gespräche mit ukrainischen Intellektuellen über die Zukunft der Ukraine."
+ },
+ "bio": {
+  "uk": "Юлія Тимошенко — журналістка, очільниця медіа Ukraїner. З лютого 2024 року веде на YouTube-каналі Ukraїner Q серію «візійних» інтерв'ю «Що далі? Розмови про Україну майбутнього», окремі випуски якої тривають понад три години. Лавреатка премії «25 до 25: молоді та зухвалі» від Media Development Foundation.\n\nУ подкасті «Медіуми» «Детектора медіа» розповідала, що спершу сумнівалася, чи дивитимуться тригодинні інтерв'ю, а потім переконалася, що без такого хронометражу деяких речей не зрозуміти.",
+  "en": "Yuliia Tymoshenko is a journalist and head of the Ukrainian outlet Ukraїner. Since February 2024 she has hosted the series of \"vision interviews\" \"What's next? Conversations about the Ukraine of the future\" on the Ukraїner Q YouTube channel; some episodes run for more than three hours. She is a laureate of the Media Development Foundation's \"25 under 25\" award.\n\nOn Detector Media's podcast \"Mediumy\" she recalled doubting that anyone would watch three-hour interviews, and later becoming convinced that some things cannot be understood without that length."
+ },
+ "facts": [
+  [
+   "Редакція",
+   "Ukraїner"
+  ],
+  [
+   "Проєкт",
+   "«Що далі?» (Ukraїner Q, з 2024)"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Детектор медіа: Юлія Тимошенко, Ukraїner — про роботу над проєктом «Що далі?»",
+   "url": "https://detector.media/community/article/230897/2024-08-15-yuliya-tymoshenko-ukrainer-pro-robotu-nad-proiektom-shcho-dali-krytyku-na-adresu-the-gaze-i-sviy-vybir-zalyshatysya-v-ukraini/"
+  },
+  {
+   "title": "Детектор медіа, «Медіуми»: Юлія Тимошенко про виклики міжнародної комунікації",
+   "url": "https://detector.media/mediumy/article/245961/2025-11-30-ukrainer-pro-vyklyky-mizhnarodnoi-komunikatsii-yakshcho-my-ne-rozkazhemo-pro-sebe-svitu-tse-zrobyt-vorog-yuliya-tymoshenko-u-podkasti-mediumy/"
+  },
+  {
+   "title": "MediaMaker: Ukraїner запускає новий YouTube-канал з інтерв'ю",
+   "url": "https://mediamaker.me/news/ukrayiner-zapuskaye-novyj-youtube-kanal-z-intervyu-pro-shho-govorytymut/"
+  },
+  {
+   "title": "ПроМедіа: Як почути людину за образом зірки: розбираємо інтерв'ю Педро Паскаля",
+   "url": "https://news.promedia.report/article/yak-pochuty-liudynu-za-obrazom-zirky-rozbyraiemo-interviu-pedro-paskalia"
+  }
+ ],
+ "updated": "2026-12-01"
+}

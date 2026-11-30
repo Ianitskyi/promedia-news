@@ -1,0 +1,45 @@
+{
+ "slug": "sian-cain",
+ "group": "intl",
+ "country": "Австралія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Сіан Кейн",
+  "en": "Sian Cain"
+ },
+ "sort": {
+  "uk": "Кейн Сіан",
+  "en": "Cain Sian"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка, заступниця редактора відділу культури Guardian Australia",
+  "en": "journalist, deputy culture editor at Guardian Australia",
+  "de": "Journalistin, stellvertretende Kulturredakteurin von Guardian Australia"
+ },
+ "summary": {
+  "uk": "Пише про культуру й бере інтерв'ю у відомих людей для австралійського The Guardian.",
+  "en": "Writes about culture and interviews public figures for Guardian Australia.",
+  "de": "Schreibt über Kultur und interviewt Prominente für Guardian Australia."
+ },
+ "bio": {
+  "uk": "Сіан Кейн працює в австралійському виданні The Guardian у Мельбурні, де відповідає за культурну тематику. У листопаді 2026 року в колонці про інтерв'ю Педро Паскаля для The New York Times назвала глибоке інтерв'ю ремеслом, яке медіа забувають, і протиставила його розважальним промо-форматам.",
+  "en": "Sian Cain works for Guardian Australia in Melbourne, covering culture. In November 2026, in a column about Pedro Pascal's interview with The New York Times, she described the in-depth interview as a craft the media are forgetting and contrasted it with entertainment-style promotional formats."
+ },
+ "facts": [],
+ "sources": [
+  {
+   "title": "Muck Rack: Sian Cain",
+   "url": "https://muckrack.com/sian-cain/articles"
+  },
+  {
+   "title": "The Guardian: Pedro Pascal’s deeply moving interview is going viral. It’s a rare reminder of a forgotten craft",
+   "url": "https://www.theguardian.com/film/2026/nov/30/pedro-pascal-moving-interview-nyt-mother-trauma"
+  },
+  {
+   "title": "ПроМедіа: Як почути людину за образом зірки: розбираємо інтерв'ю Педро Паскаля",
+   "url": "https://news.promedia.report/article/yak-pochuty-liudynu-za-obrazom-zirky-rozbyraiemo-interviu-pedro-paskalia"
+  }
+ ],
+ "updated": "2026-12-01"
+}

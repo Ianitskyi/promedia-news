@@ -1,0 +1,70 @@
+{
+ "slug": "lulu-garcia-navarro",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Лулу Гарсія-Наварро",
+  "en": "Lulu Garcia-Navarro"
+ },
+ "sort": {
+  "uk": "Гарсія-Наварро Лулу",
+  "en": "Garcia-Navarro Lulu"
+ },
+ "aliases": [
+  "Лурдес Гарсія-Наварро",
+  "Lourdes Garcia-Navarro"
+ ],
+ "role": {
+  "uk": "американська журналістка, ведуча програми The Interview газети The New York Times",
+  "en": "American journalist, host of The New York Times show The Interview",
+  "de": "US-amerikanische Journalistin, Moderatorin der Sendung The Interview der New York Times"
+ },
+ "summary": {
+  "uk": "Колишня воєнна кореспондентка й ведуча NPR, тепер веде розмови з відомими людьми для The New York Times.",
+  "en": "Former war correspondent and NPR host who now interviews public figures for The New York Times.",
+  "de": "Ehemalige Kriegsreporterin und NPR-Moderatorin, führt heute Gespräche mit bekannten Persönlichkeiten für die New York Times."
+ },
+ "bio": {
+  "uk": "Лулу Гарсія-Наварро почала в журналістиці як фрилансерка BBC World Service і «Голосу Америки». Працювала кореспонденткою Associated Press, зокрема в Іраку. Понад 17 років пропрацювала на американському громадському радіо NPR: була кореспонденткою в Мексиці, Іраку, Ізраїлі та Бразилії, а в 2017–2021 роках вела програму Weekend Edition Sunday. За репортажі про Арабську весну отримала премію Пібоді.\n\nУ The New York Times вела подкаст First Person, а з 2024 року разом із Девідом Маркезе веде програму The Interview. У листопаді 2026 року її розмова з актором Педро Паскалем привернула увагу інших медіа як приклад глибокого інтерв'ю.",
+  "en": "Lulu Garcia-Navarro started in journalism as a freelancer for the BBC World Service and Voice of America and later reported for the Associated Press, including from Iraq. She spent more than 17 years at the US public broadcaster NPR, as a correspondent in Mexico, Iraq, Israel and Brazil and, in 2017–2021, as host of Weekend Edition Sunday. Her Arab Spring coverage earned a Peabody Award.\n\nAt The New York Times she hosted the podcast First Person and since 2024 has co-hosted The Interview with David Marchese. In November 2026 her conversation with actor Pedro Pascal drew attention from other media as an example of an in-depth interview."
+ },
+ "facts": [
+  [
+   "Редакції",
+   "AP, NPR, The New York Times"
+  ],
+  [
+   "Програма",
+   "The Interview (з 2024)"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "Lourdes Garcia-Navarro, May 2012 (cropped).jpg"
+  ]
+ },
+ "sources": [
+  {
+   "title": "WEMU (NPR): Lulu Garcia-Navarro",
+   "url": "https://www.wemu.org/people/lourdes-garcia-navarro"
+  },
+  {
+   "title": "Inter-American Dialogue: Lulu Garcia-Navarro",
+   "url": "https://thedialogue.org/expert/lulu-garcia-navarro"
+  },
+  {
+   "title": "GPB: Lulu Garcia-Navarro",
+   "url": "https://gpb.org/node/212581"
+  },
+  {
+   "title": "Вікіпедія: Lulu Garcia-Navarro",
+   "url": "https://en.wikipedia.org/wiki/Lulu_Garcia-Navarro"
+  },
+  {
+   "title": "ПроМедіа: Як почути людину за образом зірки: розбираємо інтерв'ю Педро Паскаля",
+   "url": "https://news.promedia.report/article/yak-pochuty-liudynu-za-obrazom-zirky-rozbyraiemo-interviu-pedro-paskalia"
+  }
+ ],
+ "updated": "2026-12-01"
+}

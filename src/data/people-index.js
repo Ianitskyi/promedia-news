@@ -2738,6 +2738,28 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lulu-garcia-navarro",
+    "tag": "Лулу Гарсія-Наварро",
+    "aliases": [
+      "Лурдес Гарсія-Наварро",
+      "Lourdes Garcia-Navarro"
+    ],
+    "name": {
+      "uk": "Лулу Гарсія-Наварро",
+      "en": "Lulu Garcia-Navarro"
+    },
+    "role": {
+      "uk": "американська журналістка, ведуча програми The Interview газети The New York Times",
+      "en": "American journalist, host of The New York Times show The Interview",
+      "de": "US-amerikanische Journalistin, Moderatorin der Sendung The Interview der New York Times"
+    },
+    "summary": {
+      "uk": "Колишня воєнна кореспондентка й ведуча NPR, тепер веде розмови з відомими людьми для The New York Times.",
+      "en": "Former war correspondent and NPR host who now interviews public figures for The New York Times.",
+      "de": "Ehemalige Kriegsreporterin und NPR-Moderatorin, führt heute Gespräche mit bekannten Persönlichkeiten für die New York Times."
+    }
+  },
+  {
     "slug": "liudmyla-kucher",
     "tag": "Людмила Кучер",
     "aliases": [],
@@ -4423,6 +4445,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sian-cain",
+    "tag": "Сіан Кейн",
+    "aliases": [],
+    "name": {
+      "uk": "Сіан Кейн",
+      "en": "Sian Cain"
+    },
+    "role": {
+      "uk": "журналістка, заступниця редактора відділу культури Guardian Australia",
+      "en": "journalist, deputy culture editor at Guardian Australia",
+      "de": "Journalistin, stellvertretende Kulturredakteurin von Guardian Australia"
+    },
+    "summary": {
+      "uk": "Пише про культуру й бере інтерв'ю у відомих людей для австралійського The Guardian.",
+      "en": "Writes about culture and interviews public figures for Guardian Australia.",
+      "de": "Schreibt über Kultur und interviewt Prominente für Guardian Australia."
+    }
+  },
+  {
     "slug": "scott-disavino",
     "tag": "Скотт ДіСавіно",
     "aliases": [],
@@ -4598,6 +4639,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Автор книжки «Між світом і мною», колишній кореспондент The Atlantic; співзасновник PEN Writes US.",
       "en": "Author of Between the World and Me and former correspondent for The Atlantic; co-founder of PEN Writes US."
+    }
+  },
+  {
+    "slug": "tucker-carlson",
+    "tag": "Такер Карлсон",
+    "aliases": [],
+    "name": {
+      "uk": "Такер Карлсон",
+      "en": "Tucker Carlson"
+    },
+    "role": {
+      "uk": "американський консервативний політичний коментатор і ведучий, колишній ведучий Fox News",
+      "en": "American conservative political commentator and host, former Fox News host",
+      "de": "US-amerikanischer konservativer politischer Kommentator und Moderator, ehemaliger Fox-News-Moderator"
+    },
+    "summary": {
+      "uk": "У 2016–2023 роках вів на Fox News програму Tucker Carlson Tonight, тепер має власну медіакомпанію.",
+      "en": "Hosted Tucker Carlson Tonight on Fox News in 2016–2023 and now runs his own media company.",
+      "de": "Moderierte 2016–2023 die Sendung Tucker Carlson Tonight auf Fox News und betreibt heute ein eigenes Medienunternehmen."
     }
   },
   {
@@ -5129,6 +5189,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Одна з авторок посібника для журналістів прифронтових і деокупованих громад (НСЖУ, Академія української преси, 2025).",
       "en": "Co-author of a handbook for journalists in frontline and de-occupied communities (NUJU, Academy of Ukrainian Press, 2025)."
+    }
+  },
+  {
+    "slug": "yuliia-tymoshenko",
+    "tag": "Юлія Тимошенко",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Тимошенко",
+      "en": "Yuliia Tymoshenko"
+    },
+    "role": {
+      "uk": "журналістка, очільниця Ukraїner, ведуча серії інтерв'ю «Що далі?»",
+      "en": "journalist, head of Ukraїner, host of the interview series \"What's next?\"",
+      "de": "Journalistin, Leiterin von Ukraїner, Moderatorin der Interviewreihe „Was kommt danach?“"
+    },
+    "summary": {
+      "uk": "Веде на YouTube-каналі Ukraїner Q довгі, понад три години, розмови з українськими інтелектуалами про майбутнє України.",
+      "en": "Hosts long conversations, often over three hours, with Ukrainian intellectuals about Ukraine's future on the Ukraїner Q YouTube channel.",
+      "de": "Führt auf dem YouTube-Kanal Ukraїner Q lange, oft über dreistündige Gespräche mit ukrainischen Intellektuellen über die Zukunft der Ukraine."
     }
   },
   {

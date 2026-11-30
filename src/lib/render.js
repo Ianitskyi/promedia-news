@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "подкасти": "podcasts", "Педро Паскаль": "Pedro Pascal",
   "мистецтво": "art", "Jam Factory": "Jam Factory",
   "бронювання": "mobilisation exemptions", "критичність": "critical enterprise status", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Belsat", "Вікімедіа Україна": "Wikimedia Ukraine",
   "Crimea Chronicle": "Crimea Chronicle",
@@ -332,6 +333,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "подкасти": "podkastlar", "Педро Паскаль": "Pedro Pascal",
   "мистецтво": "sanat", "Jam Factory": "Jam Factory",
   "бронювання": "mobilizatsiyadan bronlav", "критичність": "kritik mühimlik statusı", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Belsat", "Вікімедіа Україна": "Vikimedia Ukraina",
   "Crimea Chronicle": "Crimea Chronicle",
@@ -582,6 +584,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "подкасти": "Podcasts",
   "мистецтво": "Kunst", "Jam Factory": "Jam Factory",
   "Слідство.Інфо": "Slidstvo.Info",
   "бронювання": "Freistellung von der Mobilisierung", "критичність": "kritischer Status", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Belsat", "Вікімедіа Україна": "Wikimedia Ukraine",
@@ -692,6 +695,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "подкасти": "podcasty",
   "мистецтво": "sztuka", "Jam Factory": "Jam Factory",
   "Слідство.Інфо": "Slidstvo.Info",
   "бронювання": "ochrona przed mobilizacją", "критичність": "status krytyczny", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Biełsat", "Вікімедіа Україна": "Wikimedia Ukraina",
@@ -763,6 +767,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "подкасти": "podcasts",
   "мистецтво": "art", "Jam Factory": "Jam Factory",
   "тактична медицина": "médecine tactique", "Ґвара Медіа": "Gwara Media", "NV": "NV", "критичність": "statut d’entreprise critique",
   "медіа і бізнес": "médias et entreprises", "пропаганда": "propagande", "бронювання": "exemption de mobilisation", "Вікімедіа Україна": "Wikimedia Ukraine",
