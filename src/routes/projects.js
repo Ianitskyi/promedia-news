@@ -79,11 +79,11 @@ function serialize(project) {
     title: project.title,
     titleEn: project.title_en,
     titleCrh: project.title_crh,
-    titleDe: project.title_de, titlePl: project.title_pl,
+    titleDe: project.title_de, titlePl: project.title_pl, titleFr: project.title_fr,
     excerpt: project.excerpt,
     excerptEn: project.excerpt_en,
     excerptCrh: project.excerpt_crh,
-    excerptDe: project.excerpt_de, excerptPl: project.excerpt_pl,
+    excerptDe: project.excerpt_de, excerptPl: project.excerpt_pl, excerptFr: project.excerpt_fr,
     bodyMd: project.body_md,
     bodyMdEn: project.body_md_en,
     bodyMdCrh: project.body_md_crh,
@@ -101,7 +101,7 @@ function serialize(project) {
     projectStatus: project.project_status,
     startDate: project.start_date,
     endDate: project.end_date,
-    periodLabel: project.period_label, periodLabelEn: project.period_label_en, periodLabelCrh: project.period_label_crh, periodLabelDe: project.period_label_de, periodLabelPl: project.period_label_pl,
+    periodLabel: project.period_label, periodLabelEn: project.period_label_en, periodLabelCrh: project.period_label_crh, periodLabelDe: project.period_label_de, periodLabelPl: project.period_label_pl, periodLabelFr: project.period_label_fr,
     websiteUrl: project.website_url,
     tags: parseJson(project.tags),
     isFeatured: Boolean(project.is_featured),
@@ -114,9 +114,9 @@ function serialize(project) {
 export async function handleProjectsPublicRoute(request, env, url) {
   const host = url.hostname.toLowerCase();
   const isProjectsHost = host === "projects.promedia.report" || host.startsWith("projects.");
-  const pathMatch = url.pathname.match(/^\/(en|crh|de|pl)(?=\/|$)/);
+  const pathMatch = url.pathname.match(/^\/(en|crh|de|pl|fr)(?=\/|$)/);
   const lang = pathMatch ? pathMatch[1] : "uk";
-  const path = pathMatch ? (url.pathname.replace(/^\/(en|crh|de|pl)/, "") || "/") : url.pathname;
+  const path = pathMatch ? (url.pathname.replace(/^\/(en|crh|de|pl|fr)/, "") || "/") : url.pathname;
   const db = env.DB;
 
   if (url.pathname === "/api/projects" && request.method === "OPTIONS") return corsJson({}, 204);
@@ -165,13 +165,13 @@ export async function handleProjectsPublicRoute(request, env, url) {
     });
   }
   if (url.pathname === "/sitemap.xml" && request.method === "GET") {
-    const { results } = await db.prepare("SELECT slug, published_at, updated_at, title_de, title_pl FROM projects WHERE publication_status = 'published' AND deleted_at IS NULL ORDER BY id DESC").all();
+    const { results } = await db.prepare("SELECT slug, published_at, updated_at, title_de, title_pl, title_fr FROM projects WHERE publication_status = 'published' AND deleted_at IS NULL ORDER BY id DESC").all();
     const esc = (v) => String(v || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
-    const forLangs = (p, withDe, withPl) => ({ uk: `${baseUrl}${p}`, en: `${baseUrl}/en${p}`, crh: `${baseUrl}/crh${p}`, ...(withDe ? { de: `${baseUrl}/de${p}` } : {}), ...(withPl ? { pl: `${baseUrl}/pl${p}` } : {}) });
+    const forLangs = (p, withDe, withPl, withFr) => ({ uk: `${baseUrl}${p}`, en: `${baseUrl}/en${p}`, crh: `${baseUrl}/crh${p}`, ...(withDe ? { de: `${baseUrl}/de${p}` } : {}), ...(withPl ? { pl: `${baseUrl}/pl${p}` } : {}), ...(withFr ? { fr: `${baseUrl}/fr${p}` } : {}) });
     const entry = (urls, lastmod) => Object.values(urls).map((loc) => `<url>\n  <loc>${esc(loc)}</loc>${lastmod ? `\n  <lastmod>${esc(lastmod)}</lastmod>` : ""}${Object.entries(urls).map(([l, href]) => `\n  <xhtml:link rel="alternate" hreflang="${l}" href="${esc(href)}" />`).join("")}\n  <xhtml:link rel="alternate" hreflang="x-default" href="${esc(urls.uk)}" />\n</url>`).join("\n");
     const day = (v) => { const d = new Date(v || ""); return Number.isNaN(d.getTime()) ? "" : d.toISOString().slice(0, 10); };
-    const parts = [entry(forLangs("/", true, results.some((p) => p.title_pl)), "")];
-    results.forEach((p) => parts.push(entry(forLangs(`/project/${p.slug}`, Boolean(p.title_de), Boolean(p.title_pl)), day(p.updated_at || p.published_at))));
+    const parts = [entry(forLangs("/", true, results.some((p) => p.title_pl), results.some((p) => p.title_fr)), "")];
+    results.forEach((p) => parts.push(entry(forLangs(`/project/${p.slug}`, Boolean(p.title_de), Boolean(p.title_pl), Boolean(p.title_fr)), day(p.updated_at || p.published_at))));
     return new Response(`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"\n        xmlns:xhtml="http://www.w3.org/1999/xhtml">\n${parts.join("\n")}\n</urlset>\n`, {
       headers: { "Content-Type": "application/xml; charset=utf-8", "Cache-Control": "public, max-age=3600" }
     });
@@ -195,7 +195,7 @@ export async function handleProjectsPublicRoute(request, env, url) {
     const selectedTag = url.searchParams.get("tag") || "";
     // Німецькою — лише вже перекладені проєкти (переклад робить ШІ, src/lib/translateDe.js).
     // Польською (29.11.2026) — так само лише перекладені (src/lib/translateLang.js).
-    const inLang = lang === "de" ? results.filter((project) => project.title_de) : lang === "pl" ? results.filter((project) => project.title_pl) : results;
+    const inLang = lang === "de" ? results.filter((project) => project.title_de) : lang === "pl" ? results.filter((project) => project.title_pl) : lang === "fr" ? results.filter((project) => project.title_fr) : results;
     const filtered = selectedTag ? inLang.filter((project) => parseJson(project.tags).includes(selectedTag)) : inLang;
     return new Response(renderProjectsHomepage({ projects: filtered, lang, baseUrl, allTags, selectedTag }), { headers: { "Content-Type": "text/html; charset=utf-8" } });
   }
@@ -206,6 +206,7 @@ export async function handleProjectsPublicRoute(request, env, url) {
     if (!project) return new Response("Not found", { status: 404 });
     if (lang === "de" && !project.title_de) return Response.redirect(`${baseUrl}/en/project/${project.slug}`, 302);
     if (lang === "pl" && !project.title_pl) return Response.redirect(`${baseUrl}/en/project/${project.slug}`, 302);
+    if (lang === "fr" && !project.title_fr) return Response.redirect(`${baseUrl}/en/project/${project.slug}`, 302);
     return new Response(renderProjectPage({ project, lang, baseUrl }), { headers: { "Content-Type": "text/html; charset=utf-8" } });
   }
 

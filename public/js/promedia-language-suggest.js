@@ -35,8 +35,8 @@
     "promedia.report": { langs: ALL.concat("pl", "fr") }, // французька: головна (29.11.2026)
     // польська: головна (28.11.2026), проєкти й «Про нас» (29.11.2026)
     "news.promedia.report": { langs: ALL.concat("pl") },
-    "projects.promedia.report": { langs: ALL.concat("pl") },
-    "about.promedia.report": { langs: ALL.concat("pl") },
+    "projects.promedia.report": { langs: ALL.concat("pl", "fr") },
+    "about.promedia.report": { langs: ALL.concat("pl", "fr") },
     "ratings.promedia.report": { langs: ["uk", "en"] },
     "communities.promedia.report": { langs: ["uk", "en"], rootSlash: true },
     "research.promedia.report": { langs: ["uk", "en"], research: true }

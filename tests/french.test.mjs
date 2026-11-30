@@ -16,11 +16,12 @@ test("French: correct names and unrelated words stay untouched", () => {
   assert.equal(normalizeFrench(ok), ok);
 });
 
-test("French auto-translation is switched off at stage 1 and does nothing", async () => {
-  assert.equal(ENABLED.fr.projects, false);
+test("French stage 2: only projects are auto-translated; a switched-off language touches nothing", async () => {
+  assert.equal(ENABLED.fr.projects, true);
   assert.equal(ENABLED.fr.articles, false);
+  assert.ok(ENABLED.fr.maxItemsPerRun <= 3);
   assert.equal(LANGUAGES.fr.aiNote, "Texte traduit avec l’aide de l’IA");
-  const onlyFr = { fr: ENABLED.fr };
+  const onlyFr = { fr: { projects: false, articles: false } };
   const env = { OPENAI_API_KEY: "x", DB: { prepare() { throw new Error("D1 must not be touched"); } } };
   assert.deepEqual(await runLanguageTranslations(env, onlyFr), {});
 });

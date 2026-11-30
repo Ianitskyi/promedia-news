@@ -23,8 +23,8 @@ const ERRORS_TABLE_SQL =
 export const PL_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
   pl: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: PL_ARTICLES_PER_DAY },
-  // Французька, етап 1/3 (29.11.2026): лише головна сторінка, автопереклад вимкнений.
-  fr: { projects: false, articles: false }
+  // Французька, етап 2/3 (30.11.2026): автопереклад лише проєктів (не більше 3 за запуск, через 2 години після правки).
+  fr: { projects: true, articles: false, maxItemsPerRun: 3 }
 };
 
 // ---------- Польська ----------

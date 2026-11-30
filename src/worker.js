@@ -22,7 +22,7 @@ const EDGE_CACHE_SECONDS = 120;
 // тримаємо в кеші довше. Головна й статті лишаються на 2 хвилини, щоб правки
 // після публікації з'являлися швидко.
 function edgeCacheSeconds(url) {
-  const p = url.pathname.replace(/^\/(en|crh|de|pl)(?=\/|$)/, "") || "/";
+  const p = url.pathname.replace(/^\/(en|crh|de|pl|fr)(?=\/|$)/, "") || "/";
   const q = url.searchParams;
   if (p === "/sitemap.xml") return 3600;
   if (p === "/news-sitemap.xml") return 600;

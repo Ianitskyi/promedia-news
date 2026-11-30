@@ -349,11 +349,16 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 
 ## Французька версія (29.11.2026, етапами)
 
-План — як у польської: етап 1 — основа + головна (зроблено 29.11.2026); етап 2 — проєкти й «Про нас»; етап 3 — новини з денним лімітом архіву.
+План — як у польської: етап 1 — основа + головна (зроблено 29.11.2026); етап 2 — проєкти й «Про нас» (зроблено 30.11.2026); етап 3 — новини з денним лімітом архіву.
+
+- Етап 2: автопереклад проєктів французькою (`ENABLED.fr.projects`, ≤3 за запуск cron, через 2 години після правки);
+  projects.promedia.report/fr/ — лише перекладені (`title_fr`), неперекладені — 302 на англійську, hreflang/sitemap — лише перекладене.
+  «Про нас» — список `FR` у `about-site/build-translations.py` (той самий порядок, що й `T`); посилання на новини з
+  французької сторінки ведуть на англійську, доки немає французьких новин. `FR_HOSTS`: головна, projects, about.
 
 - Головна: `main-site/build-fr.py` будує `static/fr/index.html` і `static/fr/support/index.html` з англійських (запускати після кожної зміни `static/en/index.html` чи `static/en/support/index.html`, разом з `build-de.py` і `build-pl.py`). Розділи без французької (новини, проєкти, «Про нас», умови пожертви, приватність) ведуть на англійську; блок новин на французькій головній показує англійські новини (`public/js/promedia-featured-news.js`).
 - hreflang `fr` стоїть на всіх мовних версіях головної й «Підтримати» (після `pl`); sitemap — `/fr/`; автовибір мови — `SITE_LANGUAGES` у `main-site/static-worker.js` і `promedia-language-suggest.js`.
-- Перемикач мов: «Français» — `LANG_NAMES`, тексти `L.fr` і `FR_HOSTS` у `public/js/promedia-global-shell.js` (зараз лише головна). Новий сайт французькою = допишіть хост у `FR_HOSTS`.
+- Перемикач мов: «Français» — `LANG_NAMES`, тексти `L.fr` і `FR_HOSTS` у `public/js/promedia-global-shell.js` (зараз — головна, projects, about). Новий сайт французькою = допишіть хост у `FR_HOSTS`.
 - Інфраструктура: колонки `*_fr` і `fr_translated_at` (`migrations/0038_french.sql`; у production — `scripts/ensure-language-columns.mjs pl,fr` у деплої воркера).
 - Автопереклад: `src/lib/translateLang.js`, `LANGUAGES.fr` (правила `FR_RULES`, `normalizeFrench`); на етапі 1 вимкнений (`ENABLED.fr`). Стан: `GET /api/translation-status?lang=fr` або Actions → «Language status» (параметр `fr`).
 - Правила французької: Kyiv (не Kiev), Lviv, Kharkiv, Odessa, Dnipro, Mykolaïv, la Crimée; лапки « … » з нерозривними пробілами, нерозривний пробіл перед : ; ! ?; фемінітиви (rédactrice en chef, chercheuse), без point médian. ProMedia — « l’ONG ukrainienne ProMedia ». Українські медіа при першій згадці — « le média ukrainien … ».

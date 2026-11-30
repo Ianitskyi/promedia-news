@@ -1,6 +1,6 @@
 import { markdownToHtml, markdownToPlainText } from "./markdown.js";
 import { normalizeUkrainianQuotes, normalizeUkrainianTitle } from "./typography.js";
-import { normalizePolish } from "./translateLang.js";
+import { normalizePolish, normalizeFrench } from "./translateLang.js";
 
 function esc(value) {
   return String(value == null ? "" : value).replace(/[&<>"']/g, (ch) => ({
@@ -8,8 +8,8 @@ function esc(value) {
   }[ch]));
 }
 
-const LANGS = ["uk", "en", "crh", "de", "pl"];
-const LANG_BUTTON = { uk: "UA", en: "EN", crh: "QT", de: "DE", pl: "PL" };
+const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
+const LANG_BUTTON = { uk: "UA", en: "EN", crh: "QT", de: "DE", pl: "PL", fr: "FR" };
 
 function langPrefix(lang) {
   return lang === "uk" ? "" : "/" + lang;
@@ -31,18 +31,21 @@ function field(project, name, lang) {
   // Польська (29.11.2026): так само — переклад ШІ, поки його немає — англійський текст.
   // Назви міст — польські (KSNG), зокрема в перекладах, зроблених до 29.11.2026 з формами Kyjiw/Lwiw.
   if (lang === "pl") return project[name + "_pl"] ? normalizePolish(project[name + "_pl"]) : (project[name + "_en"] || normalize(project[name] || ""));
+  // Французька (30.11.2026): переклад ШІ, поки його немає — англійський текст.
+  if (lang === "fr") return project[name + "_fr"] ? normalizeFrench(project[name + "_fr"]) : (project[name + "_en"] || normalize(project[name] || ""));
   return normalize(project[name] || "");
 }
 
 function localizedUrls(canonical) {
   const u = new URL(canonical);
-  const path = u.pathname.replace(/^\/(en|crh|de|pl)(?=\/|$)/, "") || "/";
+  const path = u.pathname.replace(/^\/(en|crh|de|pl|fr)(?=\/|$)/, "") || "/";
   return {
     uk: u.origin + path,
     en: u.origin + "/en" + path,
     crh: u.origin + "/crh" + path,
     de: u.origin + "/de" + path,
-    pl: u.origin + "/pl" + path
+    pl: u.origin + "/pl" + path,
+    fr: u.origin + "/fr" + path
   };
 }
 
@@ -54,7 +57,7 @@ function fmtDate(value, lang) {
     const months = ["yanvar","fevral","mart","aprel","mayıs","iyün","iyül","avgust","sentâbr","oktâbr","noyabr","dekabr"];
     return `${d.getUTCDate()} ${months[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
   }
-  return d.toLocaleDateString(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : "uk-UA", { year: "numeric", month: "long", day: "numeric" });
+  return d.toLocaleDateString(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "fr" ? "fr-FR" : "uk-UA", { year: "numeric", month: "long", day: "numeric" });
 }
 
 const LABELS = {
@@ -102,6 +105,15 @@ const LABELS = {
     registration: "Numer rejestracyjny", address: "Adres siedziby", addressValue: "ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",
     chair: "Prezes zarządu", chairValue: "Andrii Ianitskyi", phone: "Telefon", email: "E-mail",
     social: "Media społecznościowe", project: "Projekt ProMedia", correction: "Widzisz błąd?"
+  },
+  fr: {
+    eyebrow: "Projets de ProMedia", title: "Projets de ProMedia", active: "En cours", completed: "Terminé",
+    upcoming: "À venir", partner: "Partenaire", donor: "Bailleur de fonds", dates: "Période", about: "À propos du projet", work: "Ce que nous avons fait", results: "Résultats",
+    more: "En savoir plus", back: "← Tous les projets", empty: "Aucun projet en français pour le moment.",
+    details: "Informations sur l’organisation", officialName: "Nom officiel", officialNameValue: "ONG ProMedia",
+    registration: "Numéro d’enregistrement", address: "Adresse légale", addressValue: "19/44, rue Volodymyr-Samiilenko, 03118 Kyiv, Ukraine",
+    chair: "Président du conseil d’administration", chairValue: "Andrii Ianitskyi", phone: "Téléphone", email: "E-mail",
+    social: "Réseaux sociaux", project: "Un projet de ProMedia", correction: "Vous avez repéré une erreur ?"
   }
 };
 
@@ -110,7 +122,8 @@ const NAV = {
   en: { projects: "Projects", news: "News", communities: "Media communities", ratings: "Journalism schools", research: "Research", atlas: "Media Atlas" },
   crh: { projects: "Leyhalar", news: "Haberler", communities: "Cemaatlar haritası", ratings: "Jurnalistika fakülteleri reytingi", research: "Tedqiqatlar", atlas: "Mediya Atlası" },
   de: { projects: "Projekte", news: "Nachrichten", communities: "Medien-Communitys", ratings: "Journalistik-Ranking", research: "Forschung", atlas: "Medienatlas" },
-  pl: { projects: "Projekty", news: "Wiadomości", communities: "Społeczności medialne", ratings: "Ranking kierunków dziennikarskich", research: "Badania", atlas: "Atlas mediów" }
+  pl: { projects: "Projekty", news: "Wiadomości", communities: "Społeczności medialne", ratings: "Ranking kierunków dziennikarskich", research: "Badania", atlas: "Atlas mediów" },
+  fr: { projects: "Projets", news: "Actualités", communities: "Communautés médiatiques", ratings: "Classement des écoles de journalisme", research: "Recherche", atlas: "Atlas des médias" }
 };
 
 const URLS = {
@@ -129,11 +142,11 @@ function footer() {
   return `<promedia-global-footer></promedia-global-footer>`;
 }
 
-function shell({ lang, title, description, canonical, body, ogImage, hasDe = true, hasPl = false }) {
+function shell({ lang, title, description, canonical, body, ogImage, hasDe = true, hasPl = false, hasFr = false }) {
   const urls = localizedUrls(canonical);
-  const locale = lang === "en" ? "en_US" : lang === "crh" ? "crh_UA" : lang === "de" ? "de_DE" : lang === "pl" ? "pl_PL" : "uk_UA";
-  const alternateLocales = ["uk_UA", "en_US", "crh_UA", ...(hasDe ? ["de_DE"] : []), ...(hasPl ? ["pl_PL"] : [])].filter((item) => item !== locale);
-  const defaultOg = lang === "uk" ? "/img/og-share.png" : `/img/og-share-${lang === "de" || lang === "pl" ? "en" : lang}.png`;
+  const locale = lang === "en" ? "en_US" : lang === "crh" ? "crh_UA" : lang === "de" ? "de_DE" : lang === "pl" ? "pl_PL" : lang === "fr" ? "fr_FR" : "uk_UA";
+  const alternateLocales = ["uk_UA", "en_US", "crh_UA", ...(hasDe ? ["de_DE"] : []), ...(hasPl ? ["pl_PL"] : []), ...(hasFr ? ["fr_FR"] : [])].filter((item) => item !== locale);
+  const defaultOg = lang === "uk" ? "/img/og-share.png" : `/img/og-share-${lang === "de" || lang === "pl" || lang === "fr" ? "en" : lang}.png`;
   const socialImage = new URL(ogImage || defaultOg, canonical).toString();
   return `<!doctype html>
 <html lang="${lang}">
@@ -161,6 +174,7 @@ ${alternateLocales.map((item) => `<meta property="og:locale:alternate" content="
 <link rel="alternate" hreflang="crh" href="${esc(urls.crh)}" />
 ${hasDe ? `<link rel="alternate" hreflang="de" href="${esc(urls.de)}" />` : ""}
 ${hasPl ? `<link rel="alternate" hreflang="pl" href="${esc(urls.pl)}" />` : ""}
+${hasFr ? `<link rel="alternate" hreflang="fr" href="${esc(urls.fr)}" />` : ""}
 <link rel="alternate" hreflang="x-default" href="${esc(urls.uk)}" />
 <link rel="icon" href="/favicon.png" type="image/png" />
 <link rel="stylesheet" href="/css/style.css" />
@@ -189,22 +203,22 @@ function projectTags(project) {
 
 function tagLabel(tag, lang) {
   const map = {
-    "навчання": { en: "training", crh: "talim", de: "Weiterbildung", pl: "szkolenia" },
-    "спільнота": { en: "community", crh: "cemaat", de: "Community", pl: "społeczność" },
-    "спільноти": { en: "communities", crh: "cemaatlar", de: "Communitys", pl: "społeczności" },
-    "дослідження": { en: "research", crh: "tedqiqat", de: "Forschung", pl: "badania" },
-    "консалтинг": { en: "consulting", crh: "mesleat", de: "Beratung", pl: "doradztwo" },
-    "консультації": { en: "consultations", crh: "mesleatlar", de: "Beratungen", pl: "konsultacje" },
-    "медіа": { en: "media", crh: "mediya", de: "Medien", pl: "media" },
-    "штучний інтелект": { en: "artificial intelligence", crh: "suniy zekâ", de: "künstliche Intelligenz", pl: "sztuczna inteligencja" },
-    "автоматизація": { en: "automation", crh: "avtomatlaştırma", de: "Automatisierung", pl: "automatyzacja" },
-    "фактчекінг": { en: "fact-checking", crh: "faktçeking", de: "Faktencheck", pl: "fact-checking" },
-    "відео": { en: "video", crh: "video", de: "Video", pl: "wideo" },
-    "модерація": { en: "moderation", crh: "moderatsiya", de: "Moderation", pl: "moderacja" },
-    "інструменти": { en: "tools", crh: "aletler", de: "Tools", pl: "narzędzia" },
-    "журналістика": { en: "journalism", crh: "jurnalistika", de: "Journalismus", pl: "dziennikarstwo" },
-    "медіаграмотність": { en: "media literacy", crh: "mediya savatlılığı", de: "Medienkompetenz", pl: "edukacja medialna" },
-    "посібник": { en: "guide", crh: "rehber", de: "Leitfaden", pl: "poradnik" }
+    "навчання": { en: "training", crh: "talim", de: "Weiterbildung", pl: "szkolenia", fr: "formation" },
+    "спільнота": { en: "community", crh: "cemaat", de: "Community", pl: "społeczność", fr: "communauté" },
+    "спільноти": { en: "communities", crh: "cemaatlar", de: "Communitys", pl: "społeczności", fr: "communautés" },
+    "дослідження": { en: "research", crh: "tedqiqat", de: "Forschung", pl: "badania", fr: "recherche" },
+    "консалтинг": { en: "consulting", crh: "mesleat", de: "Beratung", pl: "doradztwo", fr: "conseil" },
+    "консультації": { en: "consultations", crh: "mesleatlar", de: "Beratungen", pl: "konsultacje", fr: "consultations" },
+    "медіа": { en: "media", crh: "mediya", de: "Medien", pl: "media", fr: "médias" },
+    "штучний інтелект": { en: "artificial intelligence", crh: "suniy zekâ", de: "künstliche Intelligenz", pl: "sztuczna inteligencja", fr: "intelligence artificielle" },
+    "автоматизація": { en: "automation", crh: "avtomatlaştırma", de: "Automatisierung", pl: "automatyzacja", fr: "automatisation" },
+    "фактчекінг": { en: "fact-checking", crh: "faktçeking", de: "Faktencheck", pl: "fact-checking", fr: "fact-checking" },
+    "відео": { en: "video", crh: "video", de: "Video", pl: "wideo", fr: "vidéo" },
+    "модерація": { en: "moderation", crh: "moderatsiya", de: "Moderation", pl: "moderacja", fr: "modération" },
+    "інструменти": { en: "tools", crh: "aletler", de: "Tools", pl: "narzędzia", fr: "outils" },
+    "журналістика": { en: "journalism", crh: "jurnalistika", de: "Journalismus", pl: "dziennikarstwo", fr: "journalisme" },
+    "медіаграмотність": { en: "media literacy", crh: "mediya savatlılığı", de: "Medienkompetenz", pl: "edukacja medialna", fr: "éducation aux médias" },
+    "посібник": { en: "guide", crh: "rehber", de: "Leitfaden", pl: "poradnik", fr: "guide" }
   };
   const value = String(tag || "").trim();
   if (lang === "uk") return value;
@@ -217,7 +231,7 @@ function tagUrl(baseUrl, lang, tag) {
 }
 
 function projectFocalStyle(project, format, lang) {
-  let data = (lang === "en" || lang === "de" || lang === "pl") && project.cover_image_url_en ? project.cover_crop_data_en : project.cover_crop_data;
+  let data = (lang === "en" || lang === "de" || lang === "pl" || lang === "fr") && project.cover_image_url_en ? project.cover_crop_data_en : project.cover_crop_data;
   try { if (typeof data === "string") data = JSON.parse(data); } catch (_) { return ""; }
   const point = data && data[format];
   if (!point || !Number.isFinite(Number(point.x)) || !Number.isFinite(Number(point.y))) return "";
@@ -231,7 +245,7 @@ function projectFocalStyle(project, format, lang) {
 }
 
 function projectImageUrl(project, baseUrl, lang) {
-  const raw = String((lang === "en" || lang === "de" || lang === "pl") && project.cover_image_url_en ? project.cover_image_url_en : (project.cover_image_url || "")).trim();
+  const raw = String((lang === "en" || lang === "de" || lang === "pl" || lang === "fr") && project.cover_image_url_en ? project.cover_image_url_en : (project.cover_image_url || "")).trim();
   if (!raw) return "";
 
   const projectMarker = "/storage/app/media/projects/";
@@ -287,8 +301,8 @@ function projectCard(project, lang, baseUrl) {
 
 export function renderProjectsHomepage({ projects, lang, baseUrl, allTags = [], selectedTag = "" }) {
   const l = LABELS[lang] || LABELS.uk;
-  const filterTitle = lang === "en" ? "Filter by tag" : lang === "crh" ? "Etiket boyunca süz" : lang === "de" ? "Nach Schlagwort filtern" : lang === "pl" ? "Filtruj według tagu" : "Фільтр за тегом";
-  const allLabel = lang === "en" ? "All" : lang === "crh" ? "Episi" : lang === "de" ? "Alle" : lang === "pl" ? "Wszystkie" : "Усі";
+  const filterTitle = lang === "en" ? "Filter by tag" : lang === "crh" ? "Etiket boyunca süz" : lang === "de" ? "Nach Schlagwort filtern" : lang === "pl" ? "Filtruj według tagu" : lang === "fr" ? "Filtrer par mot-clé" : "Фільтр за тегом";
+  const allLabel = lang === "en" ? "All" : lang === "crh" ? "Episi" : lang === "de" ? "Alle" : lang === "pl" ? "Wszystkie" : lang === "fr" ? "Tous" : "Усі";
   const filters = allTags.length ? `<div class="project-filters" aria-label="${esc(filterTitle)}">
     <span class="project-filters-label">${esc(filterTitle)}:</span>
     <a class="article-tag project-filter${!selectedTag ? " active" : ""}" href="${baseUrl}${langPrefix(lang)}/">${esc(allLabel)}</a>
@@ -300,7 +314,7 @@ export function renderProjectsHomepage({ projects, lang, baseUrl, allTags = [], 
   ${projects.length ? `<div class="article-grid">${projects.map((p) => projectCard(p, lang, baseUrl)).join("")}</div>` : `<p class="empty-state">${l.empty}</p>`}
 </main>`;
   // hreflang pl на головній проєктів — лише коли вже є хоч один польський переклад.
-  return shell({ lang, title: `${l.title} — ProMedia`, description: l.eyebrow, canonical: `${baseUrl}${langPrefix(lang)}/`, body, hasPl: projects.some((p) => p.title_pl) });
+  return shell({ lang, title: `${l.title} — ProMedia`, description: l.eyebrow, canonical: `${baseUrl}${langPrefix(lang)}/`, body, hasPl: projects.some((p) => p.title_pl), hasFr: projects.some((p) => p.title_fr) });
 }
 
 export function renderProjectPage({ project, lang, baseUrl }) {
@@ -308,8 +322,8 @@ export function renderProjectPage({ project, lang, baseUrl }) {
   const title = field(project, "title", lang);
   const excerpt = field(project, "excerpt", lang) || markdownToPlainText(field(project, "body_md", lang), 220);
   const meta = [];
-  if (project.partner || project.partner_en || project.partner_crh || project.partner_de || project.partner_pl) meta.push(`<div><strong>${l.partner}:</strong> ${esc(field(project, "partner", lang))}</div>`);
-  if (project.donor || project.donor_en || project.donor_crh || project.donor_de || project.donor_pl) meta.push(`<div><strong>${l.donor}:</strong> ${esc(field(project, "donor", lang))}</div>`);
+  if (project.partner || project.partner_en || project.partner_crh || project.partner_de || project.partner_pl || project.partner_fr) meta.push(`<div><strong>${l.partner}:</strong> ${esc(field(project, "partner", lang))}</div>`);
+  if (project.donor || project.donor_en || project.donor_crh || project.donor_de || project.donor_pl || project.donor_fr) meta.push(`<div><strong>${l.donor}:</strong> ${esc(field(project, "donor", lang))}</div>`);
   const exactPeriod = field(project, "period_label", lang);
   if (exactPeriod) meta.push(`<div><strong>${l.dates}:</strong> ${esc(exactPeriod)}</div>`);
   else if (project.start_date || project.end_date) meta.push(`<div><strong>${l.dates}:</strong> ${esc(fmtDate(project.start_date, lang))}${project.end_date ? " — " + esc(fmtDate(project.end_date, lang)) : ""}</div>`);
@@ -338,5 +352,5 @@ export function renderProjectPage({ project, lang, baseUrl }) {
     ${results ? `<section class="article-body"><h2>${esc(l.results)}</h2>${markdownToHtml(results)}</section>` : ""}
     ${project.website_url ? `<p><a class="admin-btn" href="${esc(project.website_url)}" target="_blank" rel="noopener">${l.more}</a></p>` : ""}
   </main>`;
-  return shell({ lang, title: `${title} — ProMedia`, description: excerpt, canonical, body, ogImage: imageUrl || undefined, hasDe: Boolean(project.title_de), hasPl: Boolean(project.title_pl) });
+  return shell({ lang, title: `${title} — ProMedia`, description: excerpt, canonical, body, ogImage: imageUrl || undefined, hasDe: Boolean(project.title_de), hasPl: Boolean(project.title_pl), hasFr: Boolean(project.title_fr) });
 }
