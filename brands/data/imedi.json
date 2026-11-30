@@ -1,0 +1,65 @@
+{
+  "slug": "imedi",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "Імеді",
+    "en": "Imedi"
+  },
+  "sort": {
+    "uk": "Імеді",
+    "en": "Imedi"
+  },
+  "aliases": [
+    "Imedi",
+    "Imedi TV"
+  ],
+  "type": {
+    "uk": "грузинський провладний телеканал",
+    "en": "Georgian pro-government TV channel"
+  },
+  "summary": {
+    "uk": "Найпопулярніший телеканал Грузії, заснований 2003 року; провладний. 2026 року потрапив під британські санкції за поширення російської дезінформації.",
+    "en": "Georgia's most-watched TV channel, founded in 2003; pro-government. Sanctioned by the UK in 2026 for spreading Russian disinformation."
+  },
+  "bio": {
+    "uk": "«Імеді» 2003 року заснував бізнесмен Бадрі Патаркацишвілі, діловий партнер російського олігарха Бориса Березовського. 2007 року, за президента Міхеїла Саакашвілі, спецпризначенці увірвалися в студію тоді опозиційного каналу й вимкнули мовлення. Після смерті Патаркацишвілі 2008 року керівництво каналу кілька разів змінювалося, а редакційна лінія стала провладною. Тривалий час кінцевим власником був бізнесмен Іраклій Рухадзе; на початку 2026 року стало відомо, що він і партнери продали канал за символічну тисячу ларі. У лютому 2026 року Велика Британія запровадила санкції проти «Імеді» і POSTV, звинувативши їх у поширенні російської дезінформації про війну в Україні; канал заявив, що санкції «не мають жодної цінності»."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2003"
+    ],
+    [
+      "Засновник",
+      "Бадрі Патаркацишвілі"
+    ]
+  ],
+  "website": "https://imedi.ge",
+  "wiki": [
+    "en:Imedi Media Holding"
+  ],
+  "sources": [
+    {
+      "title": "JAMnews: New owner, old line — Imedi",
+      "url": "https://jam-news.net/new-owner-old-line-what-has-and-hasnt-changed-at-georgias-main-propaganda-channel/"
+    },
+    {
+      "title": "OC Media: UK sanctions Georgia's Imedi and POSTV",
+      "url": "https://oc-media.org/uk-sanctions-georgias-imedi-and-postv-over-russian-disinformation/"
+    },
+    {
+      "title": "BM.ge: Who owns Georgia's television channels (2025)",
+      "url": "https://bm.ge/en/news/who-owns-georgias-television-channels-a-breakdown-of-media-ownership-and-finances-in-2025"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

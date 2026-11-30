@@ -43,7 +43,7 @@ const COUNTRY_EN = {
   "Білорусь": "Belarus", "Сербія": "Serbia", "Туреччина": "Turkey", "Росія": "Russia", "Ватикан": "Vatican City", "Ізраїль": "Israel",
   "Ірак": "Iraq", "Катар": "Qatar", "ОАЕ": "United Arab Emirates", "Індія": "India", "Індонезія": "Indonesia", "Малайзія": "Malaysia",
   "Філіппіни": "Philippines", "Тайвань": "Taiwan", "Киргизстан": "Kyrgyzstan", "Австралія": "Australia", "Бразилія": "Brazil",
-  "Мексика": "Mexico", "Коста-Рика": "Costa Rica", "Буркіна-Фасо": "Burkina Faso", "—": "—"
+  "Мексика": "Mexico", "Коста-Рика": "Costa Rica", "Буркіна-Фасо": "Burkina Faso", "Грузія": "Georgia", "—": "—"
 };
 const FACT_KEYS_EN = {
   "Заснування": "Founded", "Власник": "Owner", "Штаб-квартира": "Headquarters", "Видавець": "Publisher", "Головна редакторка": "Editor-in-chief",

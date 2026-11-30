@@ -1,0 +1,61 @@
+{
+  "slug": "tv-pirveli",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "TV Pirveli",
+    "en": "TV Pirveli"
+  },
+  "sort": {
+    "uk": "TV Pirveli",
+    "en": "TV Pirveli"
+  },
+  "aliases": [
+    "Pirveli",
+    "ТВ Пірвелі"
+  ],
+  "type": {
+    "uk": "грузинський критичний до влади телеканал",
+    "en": "Georgian TV channel critical of the government"
+  },
+  "summary": {
+    "uk": "Приватний грузинський телеканал Вато Церетелі; разом із Formula — один із двох останніх великих каналів, критичних до влади.",
+    "en": "Private Georgian TV channel owned by Vato Tsereteli; with Formula, one of the last two major channels critical of the government."
+  },
+  "bio": {
+    "uk": "Засновник, єдиний власник і генеральний директор TV Pirveli — Вато Церетелі. Канал має репутацію редакційно незалежного, але працює зі збитками. Регулятор штрафує його, як і Formula, за «упередженість»: Transparency International Georgia нарахувала 33 вислови, які комісія вважає неприйнятними для TV Pirveli, серед них «в'язні совісті», «політв'язні» й «олігарх». За рік знімальні групи каналу атакували понад 80 разів."
+  },
+  "facts": [
+    [
+      "Засновник",
+      "Вато Церетелі"
+    ]
+  ],
+  "website": "https://tvpirveli.ge",
+  "wiki": [
+    "en:TV Pirveli"
+  ],
+  "sources": [
+    {
+      "title": "BM.ge: Who owns Georgia's television channels (2025)",
+      "url": "https://bm.ge/en/news/who-owns-georgias-television-channels-a-breakdown-of-media-ownership-and-finances-in-2025"
+    },
+    {
+      "title": "JAMnews: Communications Commission bans two TV channels from using 93 words and phrases",
+      "url": "https://jam-news.net/georgias-communications-commission-bans-two-tv-channels-from-using-93-words-and-phrases/"
+    },
+    {
+      "title": "RSF: 600 attacks against the press in one year",
+      "url": "https://rsf.org/en/unprecedented-crackdown-georgia-600-attacks-against-press-one-year"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

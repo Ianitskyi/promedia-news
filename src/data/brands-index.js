@@ -547,6 +547,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "imedi",
+    "tag": "Імеді",
+    "aliases": [
+      "Imedi",
+      "Imedi TV"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "Імеді",
+      "en": "Imedi"
+    },
+    "type": {
+      "uk": "грузинський провладний телеканал",
+      "en": "Georgian pro-government TV channel"
+    },
+    "summary": {
+      "uk": "Найпопулярніший телеканал Грузії, заснований 2003 року; провладний. 2026 року потрапив під британські санкції за поширення російської дезінформації.",
+      "en": "Georgia's most-watched TV channel, founded in 2003; pro-government. Sanctioned by the UK in 2026 for spreading Russian disinformation."
+    }
+  },
+  {
     "slug": "imi",
     "tag": "Інститут масової інформації",
     "aliases": [
@@ -733,6 +756,30 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське онлайн-медіа про армію, озброєння й оборонну промисловість.",
       "en": "Ukrainian outlet about the armed forces, weapons and the defence industry."
+    }
+  },
+  {
+    "slug": "mtavari-arkhi",
+    "tag": "Мтаварі",
+    "aliases": [
+      "Mtavari",
+      "Mtavari Arkhi",
+      "Мтаварі Архі"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "Мтаварі",
+      "en": "Mtavari"
+    },
+    "type": {
+      "uk": "грузинський опозиційний телеканал (закрився 2025 року)",
+      "en": "Georgian opposition-leaning TV channel (closed in 2025)"
+    },
+    "summary": {
+      "uk": "Опозиційний телеканал, який 2019 року заснували Ніка Гварамія й журналісти, що пішли з «Руставі 2»; припинив мовлення 1 травня 2025 року.",
+      "en": "Opposition-leaning channel founded in 2019 by Nika Gvaramia and journalists who left Rustavi 2; stopped broadcasting on 1 May 2025."
     }
   },
   {
@@ -939,6 +986,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське онлайн-медіа, яке працює в жанрі журналістики рішень.",
       "en": "Ukrainian online outlet practising solutions journalism."
+    }
+  },
+  {
+    "slug": "rustavi-2",
+    "tag": "Руставі 2",
+    "aliases": [
+      "Rustavi 2",
+      "Rustavi-2"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "Руставі 2",
+      "en": "Rustavi 2"
+    },
+    "type": {
+      "uk": "грузинський телеканал",
+      "en": "Georgian TV channel"
+    },
+    "summary": {
+      "uk": "Один із найстаріших приватних телеканалів Грузії, заснований 1994 року в місті Руставі; голос Революції троянд, з 2019 року належить Кібару Халваші.",
+      "en": "One of Georgia's oldest private TV channels, founded in 1994 in the town of Rustavi; voice of the Rose Revolution, owned by Kibar Khalvashi since 2019."
     }
   },
   {
@@ -1621,6 +1691,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське новинне медіа, засноване 2017 року колишніми керівниками Politico; відоме короткими «розумними» текстами.",
       "en": "US news outlet founded in 2017 by former Politico executives, known for its 'smart brevity' format."
+    }
+  },
+  {
+    "slug": "batumelebi",
+    "tag": "Batumelebi",
+    "aliases": [
+      "Батумелебі",
+      "«Батумелебі»"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Грузія",
+    "name": {
+      "uk": "Batumelebi",
+      "en": "Batumelebi"
+    },
+    "type": {
+      "uk": "незалежне регіональне видання з Батумі",
+      "en": "independent regional outlet from Batumi"
+    },
+    "summary": {
+      "uk": "Незалежне видання з Батумі, засноване 2001 року Мзією Амаглобелі та Етер Турадзе; пише про права людини й корупцію в Аджарії.",
+      "en": "Independent outlet from Batumi founded in 2001 by Mzia Amaglobeli and Eter Turadze; covers human rights and corruption in Adjara."
     }
   },
   {
@@ -2660,6 +2753,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "formula-tv",
+    "tag": "Formula",
+    "aliases": [
+      "Formula TV",
+      "Формула"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "Formula",
+      "en": "Formula TV"
+    },
+    "type": {
+      "uk": "грузинський критичний до влади телеканал",
+      "en": "Georgian TV channel critical of the government"
+    },
+    "summary": {
+      "uk": "Один із двох останніх великих телеканалів Грузії, критичних до влади; мовить з 1 жовтня 2019 року.",
+      "en": "One of the last two major Georgian TV channels critical of the government; on air since 1 October 2019."
+    }
+  },
+  {
     "slug": "fortune",
     "tag": "Fortune",
     "aliases": [],
@@ -3457,6 +3573,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "mediachecker",
+    "tag": "Mediachecker",
+    "aliases": [
+      "MediaChecker",
+      "Медіачекер"
+    ],
+    "group": "intl",
+    "kind": "trade",
+    "country": "Грузія",
+    "name": {
+      "uk": "Mediachecker",
+      "en": "Mediachecker"
+    },
+    "type": {
+      "uk": "грузинське видання про медіа",
+      "en": "Georgian media watchdog outlet"
+    },
+    "summary": {
+      "uk": "Грузинське онлайн-видання про журналістику й медіа, яке видає Хартія журналістської етики Грузії.",
+      "en": "Georgian online outlet about journalism and the media, published by the Georgian Charter of Journalistic Ethics."
+    }
+  },
+  {
     "slug": "mediaguru",
     "tag": "MediaGuru",
     "aliases": [],
@@ -3656,6 +3795,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Новинний телеканал для Сербії, Хорватії та Боснії й Герцеговини, партнер CNN; мовить з 2014 року.",
       "en": "News channel for Serbia, Croatia and Bosnia and Herzegovina, a CNN affiliate on air since 2014."
+    }
+  },
+  {
+    "slug": "netgazeti",
+    "tag": "Netgazeti",
+    "aliases": [
+      "Нетгазеті",
+      "«Нетгазеті»"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Грузія",
+    "name": {
+      "uk": "Netgazeti",
+      "en": "Netgazeti"
+    },
+    "type": {
+      "uk": "незалежне грузинське онлайн-медіа",
+      "en": "independent Georgian online outlet"
+    },
+    "summary": {
+      "uk": "Загальнонаціональне онлайн-видання, засноване 2010 року засновницями «Батумелебі»; пише про політику, права людини й розслідування.",
+      "en": "National online outlet founded in 2010 by the founders of Batumelebi; covers politics, human rights and investigations."
     }
   },
   {
@@ -4066,6 +4228,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Турецька масова щоденна газета.",
       "en": "Turkish mass-market daily newspaper."
+    }
+  },
+  {
+    "slug": "postv",
+    "tag": "POSTV",
+    "aliases": [
+      "PosTV"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "POSTV",
+      "en": "POSTV"
+    },
+    "type": {
+      "uk": "грузинський провладний телеканал",
+      "en": "Georgian pro-government TV channel"
+    },
+    "summary": {
+      "uk": "Провладний телеканал, що мовить з 2018 року; медійна платформа руху «Народна сила», 2026 року потрапив під британські санкції.",
+      "en": "Pro-government TV channel on air since 2018; media platform of the People's Power movement, sanctioned by the UK in 2026."
     }
   },
   {
@@ -5182,6 +5366,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Незалежне англомовне онлайн-медіа про Туреччину, яке працює з-за кордону.",
       "en": "Independent English-language outlet covering Turkey from abroad."
+    }
+  },
+  {
+    "slug": "tv-pirveli",
+    "tag": "TV Pirveli",
+    "aliases": [
+      "Pirveli",
+      "ТВ Пірвелі"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "TV Pirveli",
+      "en": "TV Pirveli"
+    },
+    "type": {
+      "uk": "грузинський критичний до влади телеканал",
+      "en": "Georgian TV channel critical of the government"
+    },
+    "summary": {
+      "uk": "Приватний грузинський телеканал Вато Церетелі; разом із Formula — один із двох останніх великих каналів, критичних до влади.",
+      "en": "Private Georgian TV channel owned by Vato Tsereteli; with Formula, one of the last two major channels critical of the government."
     }
   },
   {

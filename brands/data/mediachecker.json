@@ -1,0 +1,58 @@
+{
+  "slug": "mediachecker",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "trade",
+  "name": {
+    "uk": "Mediachecker",
+    "en": "Mediachecker"
+  },
+  "sort": {
+    "uk": "Mediachecker",
+    "en": "Mediachecker"
+  },
+  "aliases": [
+    "MediaChecker",
+    "Медіачекер"
+  ],
+  "type": {
+    "uk": "грузинське видання про медіа",
+    "en": "Georgian media watchdog outlet"
+  },
+  "summary": {
+    "uk": "Грузинське онлайн-видання про журналістику й медіа, яке видає Хартія журналістської етики Грузії.",
+    "en": "Georgian online outlet about journalism and the media, published by the Georgian Charter of Journalistic Ethics."
+  },
+  "bio": {
+    "uk": "Mediachecker аналізує роботу грузинських медіа й стежить за тиском на журналістів, зокрема за судами над репортерами. Видавець — Хартія журналістської етики Грузії. Журналістів видання затримують на протестах: восени 2025 року поліція затримала репортерку Нінію Какабадзе, яка висвітлювала протест на проспекті Руставелі."
+  },
+  "facts": [
+    [
+      "Видавець",
+      "Хартія журналістської етики Грузії"
+    ]
+  ],
+  "website": "https://mediachecker.ge",
+  "sources": [
+    {
+      "title": "Batumelebi: заява медіаорганізацій (Georgian Charter of Journalistic Ethics / MediaChecker)",
+      "url": "https://batumelebi.netgazeti.ge/?p=591564"
+    },
+    {
+      "title": "Justice for Journalists: Ninia Kakabadze",
+      "url": "https://jfj.fund/?p=117530"
+    },
+    {
+      "title": "RSF: 600 attacks against the press in one year",
+      "url": "https://rsf.org/en/unprecedented-crackdown-georgia-600-attacks-against-press-one-year"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,69 @@
+{
+  "slug": "batumelebi",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Batumelebi",
+    "en": "Batumelebi"
+  },
+  "sort": {
+    "uk": "Batumelebi",
+    "en": "Batumelebi"
+  },
+  "aliases": [
+    "Батумелебі",
+    "«Батумелебі»"
+  ],
+  "type": {
+    "uk": "незалежне регіональне видання з Батумі",
+    "en": "independent regional outlet from Batumi"
+  },
+  "summary": {
+    "uk": "Незалежне видання з Батумі, засноване 2001 року Мзією Амаглобелі та Етер Турадзе; пише про права людини й корупцію в Аджарії.",
+    "en": "Independent outlet from Batumi founded in 2001 by Mzia Amaglobeli and Eter Turadze; covers human rights and corruption in Adjara."
+  },
+  "bio": {
+    "uk": "Перший номер газети «Батумелебі» («Батумці») вийшов 26 травня 2001 року, за авторитарного правління Аслана Абашидзе в Аджарії. Засновниці — журналістки Мзія Амаглобелі та Етер Турадзе, які раніше працювали на аджарському мовнику. Головна редакторка — Етер Турадзе. Видання здебільшого живе на донорські кошти. У січні 2025 року директорку Мзію Амаглобелі заарештували, а в серпні засудили до двох років ув'язнення; у липні 2025 року влада заблокувала рахунки «Батумелебі» і «Нетгазеті» через податкову заборгованість. Пані Мзія отримала Премію Сахарова 2025 року."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2001, Батумі"
+    ],
+    [
+      "Засновники",
+      "Мзія Амаглобелі, Етер Турадзе"
+    ],
+    [
+      "Головна редакторка",
+      "Етер Турадзе"
+    ]
+  ],
+  "website": "https://batumelebi.netgazeti.ge",
+  "wiki": [
+    "en:Batumelebi"
+  ],
+  "sources": [
+    {
+      "title": "IPI: Batumelebi",
+      "url": "https://ipi.media/?p=79000"
+    },
+    {
+      "title": "IJNet: The case of Mzia Amaglobeli",
+      "url": "https://ijnet.org/en/story/georgian-authorities-target-independent-media-case-mzia-amaglobeli"
+    },
+    {
+      "title": "CPJ: Batumelebi",
+      "url": "https://cpj.org/tags/batumelebi/"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "mtavari-arkhi",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "Мтаварі",
+    "en": "Mtavari"
+  },
+  "sort": {
+    "uk": "Мтаварі",
+    "en": "Mtavari"
+  },
+  "aliases": [
+    "Mtavari",
+    "Mtavari Arkhi",
+    "Мтаварі Архі"
+  ],
+  "type": {
+    "uk": "грузинський опозиційний телеканал (закрився 2025 року)",
+    "en": "Georgian opposition-leaning TV channel (closed in 2025)"
+  },
+  "summary": {
+    "uk": "Опозиційний телеканал, який 2019 року заснували Ніка Гварамія й журналісти, що пішли з «Руставі 2»; припинив мовлення 1 травня 2025 року.",
+    "en": "Opposition-leaning channel founded in 2019 by Nika Gvaramia and journalists who left Rustavi 2; stopped broadcasting on 1 May 2025."
+  },
+  "bio": {
+    "uk": "«Мтаварі» («Головний канал») почав мовлення у вересні 2019 року з ініціативи колишнього директора «Руставі 2» Ніки Гварамії, після того як «Руставі 2» перейшов до Кібара Халваші. Згодом частина акцій перейшла компаніям бізнесмена Зази Окуашвілі. 2022 року Гварамію засудили до трьох з половиною років ув'язнення; міжнародні організації назвали вирок помстою за критику влади. У лютому 2025 року канал припинив прямі ефіри: команда звинуватила Окуашвілі в штучному створенні фінансової кризи, а він звинуватив керівників каналу у «фінансових маніпуляціях». З 1 травня 2025 року «Мтаварі» остаточно припинив мовлення."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2019"
+    ],
+    [
+      "Засновник",
+      "Ніка Гварамія"
+    ],
+    [
+      "Статус",
+      "мовлення припинено 1 травня 2025 року"
+    ]
+  ],
+  "website": "https://mtavari.tv",
+  "wiki": [
+    "en:Mtavari Arkhi"
+  ],
+  "sources": [
+    {
+      "title": "JAMnews: Independent Georgian channel Mtavari to shut down on 1 May",
+      "url": "https://jam-news.net/prominent-independent-georgian-channel-mtavari-to-cease-broadcasting-from-1-may/"
+    },
+    {
+      "title": "Civil.ge: Critical Mtavari TV to Shut Down",
+      "url": "https://civil.ge/?p=678223"
+    },
+    {
+      "title": "Georgia Today: Mtavari Arkhi to end broadcasting",
+      "url": "https://georgiatoday.ge/?p=81693"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

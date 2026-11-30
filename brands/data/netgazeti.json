@@ -1,0 +1,61 @@
+{
+  "slug": "netgazeti",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "online",
+  "name": {
+    "uk": "Netgazeti",
+    "en": "Netgazeti"
+  },
+  "sort": {
+    "uk": "Netgazeti",
+    "en": "Netgazeti"
+  },
+  "aliases": [
+    "Нетгазеті",
+    "«Нетгазеті»"
+  ],
+  "type": {
+    "uk": "незалежне грузинське онлайн-медіа",
+    "en": "independent Georgian online outlet"
+  },
+  "summary": {
+    "uk": "Загальнонаціональне онлайн-видання, засноване 2010 року засновницями «Батумелебі»; пише про політику, права людини й розслідування.",
+    "en": "National online outlet founded in 2010 by the founders of Batumelebi; covers politics, human rights and investigations."
+  },
+  "bio": {
+    "uk": "«Нетгазеті» 2010 року заснували Мзія Амаглобелі та Етер Турадзе, щоб вийти за межі Батумі й Аджарії до загальнонаціональної аудиторії. Видання належить компанії «Газета Батумелебі» і виходить грузинською та російською. Після арешту директорки Мзії Амаглобелі в січні 2025 року журналістів «Нетгазеті» неодноразово затримували на протестах."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2010"
+    ],
+    [
+      "Засновники",
+      "Мзія Амаглобелі, Етер Турадзе"
+    ]
+  ],
+  "website": "https://netgazeti.ge",
+  "wiki": [
+    "en:Netgazeti"
+  ],
+  "sources": [
+    {
+      "title": "IJNet: The case of Mzia Amaglobeli",
+      "url": "https://ijnet.org/en/story/georgian-authorities-target-independent-media-case-mzia-amaglobeli"
+    },
+    {
+      "title": "Batumelebi: Netgazeti journalist faces up to 15 days in detention",
+      "url": "https://batumelebi.netgazeti.ge/?p=609835"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

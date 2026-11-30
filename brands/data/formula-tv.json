@@ -1,0 +1,71 @@
+{
+  "slug": "formula-tv",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "Formula",
+    "en": "Formula TV"
+  },
+  "sort": {
+    "uk": "Formula",
+    "en": "Formula TV"
+  },
+  "aliases": [
+    "Formula TV",
+    "Формула"
+  ],
+  "type": {
+    "uk": "грузинський критичний до влади телеканал",
+    "en": "Georgian TV channel critical of the government"
+  },
+  "summary": {
+    "uk": "Один із двох останніх великих телеканалів Грузії, критичних до влади; мовить з 1 жовтня 2019 року.",
+    "en": "One of the last two major Georgian TV channels critical of the government; on air since 1 October 2019."
+  },
+  "bio": {
+    "uk": "Formula заснувала команда Formula Creative після того, як «Руставі 2» перейшов до Кібара Халваші; компанію зареєстрували 22 липня 2019 року, мовлення почалося 1 жовтня. Серед засновників і головних інвесторів був колишній міністр оборони Давид Кезерашвілі; до березня 2025 року він передав усі свої частки, і найбільшими власниками стали Міхеїл Мшвілдадзе й Зураб Гумбарідзе. Регулятор — Національна комісія з комунікацій — штрафує канал за «упередженість», зокрема за слова «режим» і «олігарх»; майно каналу арештоване за рішенням суду, журналісти, за словами ведучого Іраклія Кікнавелідзе, місяцями працюють без зарплати. Ведучого головних новин Вахо Санаїю 2026 року двічі ув'язнювали за пости у Facebook, а в червні 2026 року прокуратура відкрила проти каналу кримінальну справу через його розслідування."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2019"
+    ],
+    [
+      "Перша трансляція",
+      "1 жовтня 2019"
+    ]
+  ],
+  "match": [
+    "Formula TV",
+    "телеканал Formula",
+    "Formula News",
+    "re:\\bFormula\\b(?! ?(1|One|E|One)\\b)"
+  ],
+  "website": "https://formula.ge",
+  "wiki": [
+    "en:Formula TV"
+  ],
+  "sources": [
+    {
+      "title": "Civil.ge: Kezerashvili Hands Over Remaining Shares in Formula TV",
+      "url": "https://civil.ge/?p=668553"
+    },
+    {
+      "title": "OC Media: Georgian comms regulator moves to block funding from TV Formula",
+      "url": "https://oc-media.org/georgian-comms-regulator-moves-to-block-funding-from-tv-formula"
+    },
+    {
+      "title": "Transparency International Georgia: 93 Phrases Critical TV Channels Are Prohibited from Using",
+      "url": "https://transparency.ge/en/blog/93-phrases-critical-tv-channels-are-prohibited-using"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

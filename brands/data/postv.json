@@ -1,0 +1,56 @@
+{
+  "slug": "postv",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "POSTV",
+    "en": "POSTV"
+  },
+  "sort": {
+    "uk": "POSTV",
+    "en": "POSTV"
+  },
+  "aliases": [
+    "PosTV"
+  ],
+  "type": {
+    "uk": "грузинський провладний телеканал",
+    "en": "Georgian pro-government TV channel"
+  },
+  "summary": {
+    "uk": "Провладний телеканал, що мовить з 2018 року; медійна платформа руху «Народна сила», 2026 року потрапив під британські санкції.",
+    "en": "Pro-government TV channel on air since 2018; media platform of the People's Power movement, sanctioned by the UK in 2026."
+  },
+  "bio": {
+    "uk": "POSTV запустили 2018 року; серед засновників — Шалва Рамішвілі. За даними BM.ge на 2025 рік, 52% каналу належить депутатові від правлячої партії Віктору Джапарідзе, по 24% — Рамішвілі й директорові Темуру Чарелашвілі. Канал оголосив себе медійною платформою руху «Народна сила», відгалуження «Грузинської мрії», яке критикує західних партнерів Грузії. 24 лютого 2026 року Велика Британія запровадила проти POSTV санкції, звинувативши канал у поширенні неправдивої інформації про повномасштабне вторгнення Росії в Україну."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2018"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "OC Media: Pro-government Georgian TV channel merges with anti-West group People's Power",
+      "url": "https://oc-media.org/pro-government-georgian-tv-channel-merges-with-anti-west-group-popular-force"
+    },
+    {
+      "title": "BM.ge: Who owns Georgia's television channels (2025)",
+      "url": "https://bm.ge/en/news/who-owns-georgias-television-channels-a-breakdown-of-media-ownership-and-finances-in-2025"
+    },
+    {
+      "title": "Georgia Today: POSTV sanctioned by the UK",
+      "url": "https://georgiatoday.ge/?p=112728"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}

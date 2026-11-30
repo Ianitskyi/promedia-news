@@ -1,0 +1,65 @@
+{
+  "slug": "rustavi-2",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "Руставі 2",
+    "en": "Rustavi 2"
+  },
+  "sort": {
+    "uk": "Руставі 2",
+    "en": "Rustavi 2"
+  },
+  "aliases": [
+    "Rustavi 2",
+    "Rustavi-2"
+  ],
+  "type": {
+    "uk": "грузинський телеканал",
+    "en": "Georgian TV channel"
+  },
+  "summary": {
+    "uk": "Один із найстаріших приватних телеканалів Грузії, заснований 1994 року в місті Руставі; голос Революції троянд, з 2019 року належить Кібару Халваші.",
+    "en": "One of Georgia's oldest private TV channels, founded in 1994 in the town of Rustavi; voice of the Rose Revolution, owned by Kibar Khalvashi since 2019."
+  },
+  "bio": {
+    "uk": "«Руставі 2» заснували 1 червня 1994 року в промисловому місті Руставі університетські друзі Давид Двалі, Джарджі Акімідзе й Ерос Кіцмарішвілі. 2001 року вбили ведучого каналу Гіоргі Санаю. Канал став голосом Революції троянд 2003 року, а за наступні роки кілька разів змінював власників. 2017 року Верховний суд Грузії визнав власником бізнесмена Кібара Халваші, який володів каналом у 2004–2006 роках, а в липні 2019 року Європейський суд з прав людини не знайшов порушень у цьому рішенні. Після зміни власника редакційна політика змінилася, частина журналістів пішла й заснувала канали «Мтаварі» і Formula. «Репортери без кордонів» наводять цей випадок як приклад того, що в Грузії власники медіа впливають на редакції."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1994, Руставі"
+    ],
+    [
+      "Власник",
+      "Кібар Халваші (з 2019)"
+    ]
+  ],
+  "website": "https://rustavi2.ge",
+  "wiki": [
+    "en:Rustavi 2"
+  ],
+  "sources": [
+    {
+      "title": "JAMnews: The fall and rise of Georgia's most watched TV channel – Rustavi 2",
+      "url": "https://jam-news.net/the-fall-and-rise-of-georgias-most-watched-tv-channel-rustavi-2/"
+    },
+    {
+      "title": "OC Media: Rustavi 2 transferred to previous owner after ECHR ruling",
+      "url": "https://oc-media.org/georgia-s-rustavi-2-tv-transferred-to-previous-owner-after-echr-ruling"
+    },
+    {
+      "title": "RSF: Media pluralism must be preserved in Georgia",
+      "url": "https://rsf.org/en/news/media-pluralism-must-be-preserved-georgia-rsf-says"
+    },
+    {
+      "title": "ProMedia: «Свободу розібрали по цеглині: урок Грузії для України»",
+      "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+    }
+  ],
+  "articles": [
+    "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
+  ],
+  "updated": "2026-11-30"
+}
