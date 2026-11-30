@@ -20,7 +20,7 @@
     "en": "Turkish independent news outlet founded in 2000, covering human rights and press freedom."
   },
   "bio": {
-    "uk": "Bianet (Bağımsız İletişim Ağı — Незалежна комунікаційна мережа) висвітлює права людини, гендерну рівність і свободу медіа в Туреччині. Видання повідомило про обшуки в Sözcü TV та передачу каналу під державне управління."
+    "uk": "Bianet (Bağımsız İletişim Ağı — Незалежна комунікаційна мережа) висвітлює права людини, гендерну рівність і свободу медіа в Туреччині. Видання повідомило про обшуки в Sözcü TV та передачу каналу під державне управління.\n\nУ вересні 2026 року суд заблокував у Туреччині акаунт bianet у X. Видання веде моніторинг тиску на медіа: за його підрахунком, з березня 2025 року до 14 жовтня 2026 року державний фонд TMSF отримав контроль над 10 телеканалами."
   },
   "facts": [
     [
@@ -36,7 +36,19 @@
     {
       "title": "Сайт Bianet",
       "url": "https://bianet.org"
+    },
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "Bianet: Court orders access ban on bianet's X account",
+      "url": "https://bianet.org/haber/court-orders-access-ban-on-bianets-x-account-324192"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-01"
 }

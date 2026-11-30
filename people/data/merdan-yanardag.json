@@ -1,0 +1,58 @@
+{
+  "slug": "merdan-yanardag",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "journalist",
+  "name": {
+    "uk": "Мердан Янардаг",
+    "en": "Merdan Yanardağ"
+  },
+  "sort": {
+    "uk": "Янардаг Мердан",
+    "en": "Yanardağ Merdan"
+  },
+  "aliases": [
+    "Merdan Yanardag"
+  ],
+  "role": {
+    "uk": "засновник і головний редактор турецького телеканалу Tele1",
+    "en": "founder and editor-in-chief of the Turkish TV channel Tele1"
+  },
+  "summary": {
+    "uk": "Засновник телеканалу Tele1; з жовтня 2025 року під вартою у справі про «політичне шпигунство», яку він вважає способом змусити канал замовкнути.",
+    "en": "Founder of Tele1; in custody since October 2025 in a \"political espionage\" case he says is meant to silence the channel."
+  },
+  "bio": {
+    "uk": "Мердан Янардаг — турецький журналіст, засновник і головний редактор телеканалу Tele1.\n\nУ жовтні 2025 року його заарештували у справі про «політичне шпигунство»: слідство стверджує, що він нібито допомагав «операції впливу» на користь мера Стамбула Екрема Імамоглу. Після арешту канал 24 жовтня 2025 року перейшов під управління державного Фонду страхування депозитів (TMSF), а у квітні 2026 року його виставили на продаж. Більшість журналістів Tele1 звільнилися й запустили онлайн-канал Tele2 Haber, який закрився в жовтні 2026 року. Пана Мердана судять разом з Імамоглу; на суді він заявив, що справжня мета справи — змусити замовкнути Tele1 і перекрити шлях Імамоглу. Вироку немає.",
+    "en": "Merdan Yanardağ is a Turkish journalist, founder and editor-in-chief of the TV channel Tele1.\n\nIn October 2025 he was arrested in a \"political espionage\" case: investigators claim he allegedly helped an \"influence operation\" in favour of Istanbul mayor Ekrem İmamoğlu. After his arrest the channel was placed under the state Savings Deposit Insurance Fund (TMSF) on 24 October 2025, and in April 2026 it was put up for sale. Most Tele1 journalists resigned and launched the online channel Tele2 Haber, which closed in October 2026. Yanardağ is being tried together with İmamoğlu; in court he said the real aim of the case is to silence Tele1 and block İmamoğlu's path. There is no verdict."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Tele1"
+    ],
+    [
+      "Місто",
+      "Стамбул"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "BirGün: They thought prison cells would intimidate us",
+      "url": "https://www.birgun.net/haber/they-thought-prison-cells-would-intimidate-us-737778"
+    },
+    {
+      "title": "Brussels Signal: Turkish police raid Halk TV",
+      "url": "https://brusselssignal.eu/2026/10/turkish-police-raid-pro-opposition-halk-tv-and-halt-broadcasts-as-trustee-takes-over/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

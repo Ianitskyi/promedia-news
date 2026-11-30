@@ -1,0 +1,47 @@
+{
+  "slug": "deutsche-welle",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "tv",
+  "name": {
+    "uk": "Deutsche Welle",
+    "en": "Deutsche Welle"
+  },
+  "sort": {
+    "uk": "Deutsche Welle",
+    "en": "Deutsche Welle"
+  },
+  "aliases": [
+    "DW"
+  ],
+  "type": {
+    "uk": "німецький міжнародний мовник",
+    "en": "German international broadcaster"
+  },
+  "summary": {
+    "uk": "Міжнародний мовник Німеччини, який працює багатьма мовами, зокрема має турецьку службу.",
+    "en": "Germany's international broadcaster, working in many languages, including a Turkish service."
+  },
+  "bio": {
+    "uk": "Deutsche Welle (DW) — міжнародний мовник Німеччини, який готує новини багатьма мовами, зокрема турецькою. Судового репортера турецької служби DW Алиджана Улудага 19 лютого 2026 року затримали в Анкарі через дописи в X; близько трьох місяців він провів під вартою, а 21 травня суд звільнив його до завершення процесу. За звільнення журналіста публічно виступав уряд Німеччини."
+  },
+  "website": "https://www.dw.com",
+  "wiki": [
+    "en:Deutsche Welle",
+    "uk:Deutsche Welle"
+  ],
+  "match": [
+    "Deutsche Welle"
+  ],
+  "sources": [
+    {
+      "title": "CPJ: Alican Uludağ",
+      "url": "https://cpj.org/data/people/alican-uludag/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

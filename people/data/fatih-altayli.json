@@ -1,0 +1,54 @@
+{
+  "slug": "fatih-altayli",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "journalist",
+  "name": {
+    "uk": "Фатіх Алтайли",
+    "en": "Fatih Altaylı"
+  },
+  "sort": {
+    "uk": "Алтайли Фатіх",
+    "en": "Altaylı Fatih"
+  },
+  "aliases": [
+    "Fatih Altayli"
+  ],
+  "role": {
+    "uk": "турецький журналіст, оглядач і телеведучий",
+    "en": "Turkish journalist, columnist and TV presenter"
+  },
+  "summary": {
+    "uk": "Один із найвідоміших журналістів Туреччини; 2025 року засуджений до чотирьох років і двох місяців ув'язнення за «погрози президентові».",
+    "en": "One of Turkey's best-known journalists; in 2025 sentenced to four years and two months in prison for \"threatening the president\"."
+  },
+  "bio": {
+    "uk": "Фатіх Алтайли — турецький журналіст, оглядач і телеведучий. Після роботи на телебаченні вів власний канал на YouTube.\n\n21 червня 2025 року його затримали, а наступного дня взяли під варту через слова у відео, оприлюдненому 20 червня. 26 листопада 2025 року Стамбульський суд у тяжких кримінальних справах №26 засудив його до чотирьох років і двох місяців ув'язнення за «погрози президентові». Представник CPJ у Туреччині Озгюр Огрет назвав вирок відкритим закликом до самоцензури для всіх турецьких медіа. 29 грудня 2025 року апеляційний суд звільнив журналіста до завершення справи. Сам пан Фатіх заперечує, що мав намір комусь погрожувати.",
+    "en": "Fatih Altaylı is a Turkish journalist, columnist and TV presenter. After his television career he ran his own YouTube channel.\n\nOn 21 June 2025 he was detained and the next day remanded in custody over remarks in a video published on 20 June. On 26 November 2025 the Istanbul 26th High Criminal Court sentenced him to four years and two months in prison for \"threatening the president\". CPJ's Turkey representative Özgür Öğret called the verdict an open call for self-censorship by all of Turkey's news media. On 29 December 2025 an appeals court released him pending the outcome of the case. Altaylı denies any intention to threaten anyone."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Туреччина"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Expression Interrupted: Journalist Fatih Altaylı kept in prison, given jail term",
+      "url": "https://www.expressioninterrupted.com/journalist-fatih-altayli-kept-in-prison-given-jail-term/"
+    },
+    {
+      "title": "CPJ: Journalist found guilty of threatening Turkish president",
+      "url": "https://cpj.org/2025/12/journalist-found-guilty-of-threatening-turkish-president/"
+    },
+    {
+      "title": "Bianet: Fatih Altaylı sentenced to over 4 years",
+      "url": "https://bianet.org/haber/journalist-fatih-altayli-sentenced-to-over-4-years-in-prison-over-remarks-about-erdogan-313930"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

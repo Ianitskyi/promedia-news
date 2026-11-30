@@ -1,0 +1,59 @@
+{
+  "slug": "alican-uludag",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "journalist",
+  "name": {
+    "uk": "Алиджан Улудаг",
+    "en": "Alican Uludağ"
+  },
+  "sort": {
+    "uk": "Улудаг Алиджан",
+    "en": "Uludağ Alican"
+  },
+  "aliases": [
+    "Алікан Улудаг",
+    "Alican Uludag"
+  ],
+  "role": {
+    "uk": "судовий репортер турецької служби Deutsche Welle",
+    "en": "court reporter for Deutsche Welle's Turkish service"
+  },
+  "summary": {
+    "uk": "Турецький судовий журналіст Deutsche Welle; 2026 року близько трьох місяців провів під вартою через дописи в X.",
+    "en": "Turkish court reporter for Deutsche Welle; in 2026 he spent about three months in custody over posts on X."
+  },
+  "bio": {
+    "uk": "Алиджан Улудаг — турецький журналіст, понад 18 років пише про суди. Працює судовим репортером турецької служби німецького мовника Deutsche Welle, висвітлює порушення прав людини, корупційні справи й судові процеси.\n\n19 лютого 2026 року поліція затримала його вдома в Анкарі, а суд у Стамбулі заарештував через дописи в X. Прокуратура обвинуватила його в «образі президента», «поширенні оманливої інформації» та «приниженні державних інституцій». Близько трьох місяців він провів у в'язниці Сіліврі; 21 травня суд в Анкарі звільнив його до завершення процесу. 21 липня 2026 року його знову затримали приблизно на добу через допис із критикою судової системи й заборонили виїжджати з країни. Сам журналіст обвинувачення заперечує й наголошує, що його переслідують за журналістську роботу.",
+    "en": "Alican Uludağ is a Turkish journalist who has covered the courts for more than 18 years. He works as a court reporter for the Turkish service of the German broadcaster Deutsche Welle, covering human rights violations, corruption cases and trials.\n\nOn 19 February 2026 police detained him at his home in Ankara, and a court in Istanbul jailed him over posts on X. Prosecutors charged him with \"insulting the president\", \"disseminating misleading information\" and \"denigrating state institutions\". He spent about three months in Silivri prison; on 21 May a court in Ankara released him pending trial. On 21 July 2026 he was detained again for about a day over a post criticising the judicial system and banned from leaving the country. He denies the charges and says he is being prosecuted for his journalism."
+  },
+  "facts": [
+    [
+      "Посада",
+      "судовий репортер DW Türkçe"
+    ],
+    [
+      "Місто",
+      "Анкара"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CPJ: Alican Uludağ",
+      "url": "https://cpj.org/data/people/alican-uludag/"
+    },
+    {
+      "title": "Turkish Minute: Court releases DW journalist held 90 days",
+      "url": "https://turkishminute.com/2026/05/21/court-releases-dw-journalist-held-90-days-over-alleged-insult-of-erdogan/"
+    },
+    {
+      "title": "Turkish Minute: DW journalist released with travel ban",
+      "url": "https://turkishminute.com/2026/07/22/dw-journalist-released-with-travel-ban-after-detention-over-post-criticizing-judicial-system/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "ozgur-ogret",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "journalist",
+  "name": {
+    "uk": "Озгюр Огрет",
+    "en": "Özgür Öğret"
+  },
+  "sort": {
+    "uk": "Огрет Озгюр",
+    "en": "Öğret Özgür"
+  },
+  "aliases": [
+    "Ozgur Ogret"
+  ],
+  "role": {
+    "uk": "представник Комітету захисту журналістів (CPJ) у Туреччині",
+    "en": "Turkey representative of the Committee to Protect Journalists (CPJ)"
+  },
+  "summary": {
+    "uk": "Турецький журналіст, представник CPJ у Туреччині; коментує арешти й процеси проти журналістів.",
+    "en": "Turkish journalist and CPJ's Turkey representative; comments on arrests and trials of journalists."
+  },
+  "bio": {
+    "uk": "Озгюр Огрет — представник Комітету захисту журналістів (CPJ) у Туреччині. Від імені організації коментує арешти, обшуки й судові процеси проти турецьких журналістів і медіа.\n\nУ грудні 2025 року він назвав вирок журналісту Фатіху Алтайли за «погрози президентові» відкритим закликом до самоцензури для всіх турецьких медіа. 2026 року від імені CPJ закликав звільнити журналістку Ірем Деліче, заарештовану за статтею про «поширення дезінформації».",
+    "en": "Özgür Öğret is the Committee to Protect Journalists' (CPJ) representative in Turkey. On the organisation's behalf he comments on arrests, raids and trials of Turkish journalists and media.\n\nIn December 2025 he called the sentence against journalist Fatih Altaylı for \"threatening the president\" an open call for self-censorship by all of Turkey's news media. In 2026 he called on CPJ's behalf for the release of journalist İrem Delice, jailed under the \"disinformation\" article."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Committee to Protect Journalists"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CPJ: Journalist found guilty of threatening Turkish president",
+      "url": "https://cpj.org/2025/12/journalist-found-guilty-of-threatening-turkish-president/"
+    },
+    {
+      "title": "CPJ: Journalist İrem Delice arrested in Turkey",
+      "url": "https://cpj.org/2026/09/journalist-irem-delice-arrested-in-turkey-on-suspicion-of-spreading-disinformation"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

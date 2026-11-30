@@ -1,0 +1,49 @@
+{
+  "slug": "tele2-haber",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "online",
+  "name": {
+    "uk": "Tele2 Haber",
+    "en": "Tele2 Haber"
+  },
+  "sort": {
+    "uk": "Tele2 Haber",
+    "en": "Tele2 Haber"
+  },
+  "aliases": [
+    "TELE2 Haber"
+  ],
+  "type": {
+    "uk": "турецький онлайн-канал новин (2025–2026)",
+    "en": "Turkish online news channel (2025–2026)"
+  },
+  "summary": {
+    "uk": "Онлайн-канал, який запустили журналісти Tele1 після передачі каналу під державне управління; закрився в жовтні 2026 року через вартість ліцензій.",
+    "en": "Online channel launched by Tele1 journalists after the channel was placed under state administration; closed in October 2026 over licence costs."
+  },
+  "bio": {
+    "uk": "Після того як телеканал Tele1 у жовтні 2025 року перейшов під управління державного Фонду страхування депозитів (TMSF), більшість його журналістів звільнилися через втручання в редакційну політику. У листопаді 2025 року вони запустили онлайн-канал Tele2 Haber. Медійний регулятор RTÜK вимагав від каналу ліцензій на мовлення в інтернеті: дві ліцензії коштували понад 2,3 мільйона лір (приблизно 46,5 тисячі доларів). У жовтні 2026 року Tele2 Haber припинив роботу, заявивши, що не може сплатити цю суму."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "листопад 2025"
+    ],
+    [
+      "Закриття",
+      "жовтень 2026"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

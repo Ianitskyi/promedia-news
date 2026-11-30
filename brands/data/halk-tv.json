@@ -20,7 +20,7 @@
     "en": "Turkish opposition news channel that lost its independent management in October 2026."
   },
   "bio": {
-    "uk": "Halk TV вважають близьким до головної опозиційної Республіканської народної партії. За даними «Детектора медіа», 14 жовтня 2026 року канал втратив незалежне керівництво: його передали під управління довірених осіб."
+    "uk": "Halk TV вважають близьким до головної опозиційної Республіканської народної партії. За даними «Детектора медіа», 14 жовтня 2026 року канал втратив незалежне керівництво: його передали під управління довірених осіб.\n\n14 жовтня 2026 року поліція провела обшуки в редакції, а суд передав канал та інші компанії власника Кафера Махіроглу під управління державного Фонду страхування депозитів (TMSF) у межах справи про хабарництво, змову на тендерах і відмивання коштів; сам пан Кафер звинувачення заперечує. 27 листопада 2026 року прокуратура затримала двох колишніх ведучих каналу. Частина журналістів, які пішли з Halk TV, запустила власне медіа на YouTube."
   },
   "website": "https://halktv.com.tr",
   "wiki": [
@@ -30,7 +30,29 @@
     {
       "title": "Сайт Halk TV",
       "url": "https://halktv.com.tr"
+    },
+    {
+      "title": "CPJ: Turkish authorities seize control of Halk TV",
+      "url": "https://cpj.org/2026/10/turkish-authorities-seize-control-of-popular-pro-opposition-halk-tv-after-police-raid-headquarters-stop-live-broadcasts/"
+    },
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-01",
+  "facts": [
+    [
+      "Власник",
+      "Кафер Махіроглу"
+    ],
+    [
+      "Під управлінням TMSF",
+      "з 14.10.2026"
+    ]
+  ]
 }

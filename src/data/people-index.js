@@ -35,6 +35,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alican-uludag",
+    "tag": "Алиджан Улудаг",
+    "aliases": [
+      "Алікан Улудаг",
+      "Alican Uludag"
+    ],
+    "name": {
+      "uk": "Алиджан Улудаг",
+      "en": "Alican Uludağ"
+    },
+    "role": {
+      "uk": "судовий репортер турецької служби Deutsche Welle",
+      "en": "court reporter for Deutsche Welle's Turkish service"
+    },
+    "summary": {
+      "uk": "Турецький судовий журналіст Deutsche Welle; 2026 року близько трьох місяців провів під вартою через дописи в X.",
+      "en": "Turkish court reporter for Deutsche Welle; in 2026 he spent about three months in custody over posts on X."
+    }
+  },
+  {
     "slug": "alona-bereza",
     "tag": "Альона Береза",
     "aliases": [
@@ -737,6 +757,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Редакторка журналу Undark, викладачка Нью-Йоркського університету, авторка посібника з фактчекінгу.",
       "en": "Articles editor at Undark magazine, NYU instructor and author of a fact-checking guide."
+    }
+  },
+  {
+    "slug": "burak-akbay",
+    "tag": "Бурак Акбай",
+    "aliases": [],
+    "name": {
+      "uk": "Бурак Акбай",
+      "en": "Burak Akbay"
+    },
+    "role": {
+      "uk": "власник турецької медіагрупи Sözcü",
+      "en": "owner of the Turkish Sözcü media group"
+    },
+    "summary": {
+      "uk": "Власник медіагрупи Sözcü; у листопаді 2026 року Sözcü TV і сайт передали під державне управління в межах справи проти нього.",
+      "en": "Owner of the Sözcü media group; in November 2026 Sözcü TV and its website were placed under state administration in a case against him."
     }
   },
   {
@@ -2492,6 +2529,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "cafer-mahiroglu",
+    "tag": "Кафер Махіроглу",
+    "aliases": [
+      "Cafer Mahiroglu"
+    ],
+    "name": {
+      "uk": "Кафер Махіроглу",
+      "en": "Cafer Mahiroğlu"
+    },
+    "role": {
+      "uk": "власник і голова правління турецького телеканалу Halk TV",
+      "en": "owner and board chair of the Turkish TV channel Halk TV"
+    },
+    "summary": {
+      "uk": "Бізнесмен, власник Halk TV; у жовтні 2026 року канал передали під державне управління в межах справи проти нього, яку він називає політичною.",
+      "en": "Businessman and owner of Halk TV; in October 2026 the channel was placed under state administration in a case against him that he calls political."
+    }
+  },
+  {
     "slug": "kate-julian",
     "tag": "Кейт Джуліан",
     "aliases": [
@@ -3123,6 +3179,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "merdan-yanardag",
+    "tag": "Мердан Янардаг",
+    "aliases": [
+      "Merdan Yanardag"
+    ],
+    "name": {
+      "uk": "Мердан Янардаг",
+      "en": "Merdan Yanardağ"
+    },
+    "role": {
+      "uk": "засновник і головний редактор турецького телеканалу Tele1",
+      "en": "founder and editor-in-chief of the Turkish TV channel Tele1"
+    },
+    "summary": {
+      "uk": "Засновник телеканалу Tele1; з жовтня 2025 року під вартою у справі про «політичне шпигунство», яку він вважає способом змусити канал замовкнути.",
+      "en": "Founder of Tele1; in custody since October 2025 in a \"political espionage\" case he says is meant to silence the channel."
+    }
+  },
+  {
     "slug": "meredith-lynch",
     "tag": "Мередіт Лінч",
     "aliases": [],
@@ -3555,6 +3630,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка японської газети «Майніті сімбун». У листопаді 2026 року публічно закликала звільнити журналіста Юкі Імаї, затриманого в Росії.",
       "en": "Journalist at the Japanese newspaper Mainichi Shimbun. In November 2026 she publicly called for the release of journalist Yuki Imai, detained in Russia."
+    }
+  },
+  {
+    "slug": "ozgur-ogret",
+    "tag": "Озгюр Огрет",
+    "aliases": [
+      "Ozgur Ogret"
+    ],
+    "name": {
+      "uk": "Озгюр Огрет",
+      "en": "Özgür Öğret"
+    },
+    "role": {
+      "uk": "представник Комітету захисту журналістів (CPJ) у Туреччині",
+      "en": "Turkey representative of the Committee to Protect Journalists (CPJ)"
+    },
+    "summary": {
+      "uk": "Турецький журналіст, представник CPJ у Туреччині; коментує арешти й процеси проти журналістів.",
+      "en": "Turkish journalist and CPJ's Turkey representative; comments on arrests and trials of journalists."
     }
   },
   {
@@ -4614,6 +4708,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "thibaut-bruttin",
+    "tag": "Тібо Брюттен",
+    "aliases": [],
+    "name": {
+      "uk": "Тібо Брюттен",
+      "en": "Thibaut Bruttin"
+    },
+    "role": {
+      "uk": "генеральний директор Reporters Without Borders (RSF)",
+      "en": "Director General of Reporters Without Borders (RSF)"
+    },
+    "summary": {
+      "uk": "Генеральний директор міжнародної організації Reporters Without Borders, яка щороку складає Індекс свободи преси.",
+      "en": "Director General of Reporters Without Borders, which publishes the annual World Press Freedom Index."
+    }
+  },
+  {
     "slug": "timothy-large",
     "tag": "Тімоті Ларж",
     "aliases": [
@@ -4663,8 +4774,8 @@ export const PEOPLE = [
       "en": "Chief Consumer Revenue Officer of the American newspaper The Boston Globe"
     },
     "summary": {
-      "uk": "Медіаменеджер, який запровадив у The Boston Globe пропозицію «пів року за долар».",
-      "en": "Media executive behind The Boston Globe's six-months-for-a-dollar offer."
+      "uk": "Медіаменеджер, який розповідав про пропозицію The Boston Globe «пів року за долар».",
+      "en": "Media executive who presented The Boston Globe's six-months-for-a-dollar offer."
     }
   },
   {
@@ -4739,6 +4850,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський футболіст, чоловік Тейлор Свіфт; у статті Vanity Fair фігурує як «Редвуд».",
       "en": "American football player and Taylor Swift's husband; called \"Redwood\" in Vanity Fair's piece."
+    }
+  },
+  {
+    "slug": "fatih-altayli",
+    "tag": "Фатіх Алтайли",
+    "aliases": [
+      "Fatih Altayli"
+    ],
+    "name": {
+      "uk": "Фатіх Алтайли",
+      "en": "Fatih Altaylı"
+    },
+    "role": {
+      "uk": "турецький журналіст, оглядач і телеведучий",
+      "en": "Turkish journalist, columnist and TV presenter"
+    },
+    "summary": {
+      "uk": "Один із найвідоміших журналістів Туреччини; 2025 року засуджений до чотирьох років і двох місяців ув'язнення за «погрози президентові».",
+      "en": "One of Turkey's best-known journalists; in 2025 sentenced to four years and two months in prison for \"threatening the president\"."
     }
   },
   {

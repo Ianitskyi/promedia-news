@@ -1,0 +1,51 @@
+{
+  "slug": "burak-akbay",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "manager",
+  "name": {
+    "uk": "Бурак Акбай",
+    "en": "Burak Akbay"
+  },
+  "sort": {
+    "uk": "Акбай Бурак",
+    "en": "Akbay Burak"
+  },
+  "role": {
+    "uk": "власник турецької медіагрупи Sözcü",
+    "en": "owner of the Turkish Sözcü media group"
+  },
+  "summary": {
+    "uk": "Власник медіагрупи Sözcü; у листопаді 2026 року Sözcü TV і сайт передали під державне управління в межах справи проти нього.",
+    "en": "Owner of the Sözcü media group; in November 2026 Sözcü TV and its website were placed under state administration in a case against him."
+  },
+  "bio": {
+    "uk": "Бурак Акбай — турецький бізнесмен, власник медіагрупи Sözcü, до якої належать газета Sözcü і телеканал Sözcü TV.\n\n17 листопада 2026 року стамбульська прокуратура в межах справи проти нього провела обшуки в офісах групи, а суд передав Sözcü TV і сайт sozcu.com.tr під управління державного Фонду страхування депозитів (TMSF). Прокуратура підозрює його в членстві в русі Фетхуллаха Гюлена, який влада вважає терористичною організацією, і у фінансуванні тероризму; ордер на його арешт було видано раніше. Юрист групи Ерсан Баркин заявив, що справу проти Sözcü відкрили ще 2016 року і вона закінчилася виправдувальними вироками. Друковані газети групи рішення про управителя не стосувалося. Вироку немає.",
+    "en": "Burak Akbay is a Turkish businessman and owner of the Sözcü media group, which includes the Sözcü newspaper and the Sözcü TV channel.\n\nOn 17 November 2026 the Istanbul prosecutor's office searched the group's offices as part of a case against him, and a court placed Sözcü TV and the sozcu.com.tr website under the state Savings Deposit Insurance Fund (TMSF). Prosecutors suspect him of membership in the Fethullah Gülen movement, which the authorities consider a terrorist organisation, and of financing terrorism; an arrest warrant had been issued earlier. The group's lawyer Ersan Barkın said the case against Sözcü had been opened in 2016 and ended in acquittals. The trustee decision did not cover the group's print newspapers. There is no verdict."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Sözcü, Sözcü TV"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bianet: Police raid Sözcü Media Group, trustee appointed",
+      "url": "https://bianet.org/haber/police-raid-sozcu-media-group-trustee-appointed-to-oversee-outlets-325506"
+    },
+    {
+      "title": "BirGün: Trustee siege on opposition media",
+      "url": "https://www.birgun.net/haber/trustee-siege-on-opposition-media-the-publics-right-to-information-is-the-target-747108"
+    },
+    {
+      "title": "CPJ: Turkey seizes control of Sözcü TV",
+      "url": "https://cpj.org/2026/11/turkey-seizes-control-of-independent-broadcaster-sozcu-tv-in-widening-media-crackdown/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

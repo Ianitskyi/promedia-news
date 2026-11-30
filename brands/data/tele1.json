@@ -20,7 +20,7 @@
     "en": "Turkish opposition TV channel placed by the authorities under trustees."
   },
   "bio": {
-    "uk": "Tele1 — серед турецьких телеканалів, які влада передала під зовнішнє управління. Логотип каналу несли учасники маршу в Стамбулі на захист свободи преси в листопаді 2026 року."
+    "uk": "Tele1 — серед турецьких телеканалів, які влада передала під зовнішнє управління. Логотип каналу несли учасники маршу в Стамбулі на захист свободи преси в листопаді 2026 року.\n\nКанал заснував журналіст Мердан Янардаг, який був його головним редактором. 24 жовтня 2025 року, після арешту пана Мердана у справі про «політичне шпигунство», Tele1 перейшов під управління державного Фонду страхування депозитів (TMSF), а у квітні 2026 року його виставили на продаж. Більшість журналістів каналу звільнилися через втручання в редакційну політику й у листопаді 2025 року запустили онлайн-канал Tele2 Haber."
   },
   "website": "https://tele1.com.tr",
   "wiki": [
@@ -30,7 +30,29 @@
     {
       "title": "Сайт Tele1",
       "url": "https://tele1.com.tr"
+    },
+    {
+      "title": "Bianet: Turkish government seizes control of 10 TV channels in less than two years",
+      "url": "https://bianet.org/haber/turkish-government-seizes-control-of-10-tv-channels-in-less-than-two-years-324420"
+    },
+    {
+      "title": "Brussels Signal: TMSF took over TELE1 and put it up for sale",
+      "url": "https://brusselssignal.eu/2026/10/turkish-police-raid-pro-opposition-halk-tv-and-halt-broadcasts-as-trustee-takes-over/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-01",
+  "facts": [
+    [
+      "Засновник",
+      "Мердан Янардаг"
+    ],
+    [
+      "Під управлінням TMSF",
+      "з 24.10.2025"
+    ]
+  ]
 }

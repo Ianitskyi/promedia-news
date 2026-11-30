@@ -2325,6 +2325,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "deutsche-welle",
+    "tag": "Deutsche Welle",
+    "aliases": [
+      "DW"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Deutsche Welle",
+      "en": "Deutsche Welle"
+    },
+    "type": {
+      "uk": "німецький міжнародний мовник",
+      "en": "German international broadcaster"
+    },
+    "summary": {
+      "uk": "Міжнародний мовник Німеччини, який працює багатьма мовами, зокрема має турецьку службу.",
+      "en": "Germany's international broadcaster, working in many languages, including a Turkish service."
+    }
+  },
+  {
     "slug": "dev-ua",
     "tag": "dev.ua",
     "aliases": [],
@@ -4808,6 +4830,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Турецький опозиційний телеканал, який влада передала під управління довірених осіб.",
       "en": "Turkish opposition TV channel placed by the authorities under trustees."
+    }
+  },
+  {
+    "slug": "tele2-haber",
+    "tag": "Tele2 Haber",
+    "aliases": [
+      "TELE2 Haber"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Туреччина",
+    "name": {
+      "uk": "Tele2 Haber",
+      "en": "Tele2 Haber"
+    },
+    "type": {
+      "uk": "турецький онлайн-канал новин (2025–2026)",
+      "en": "Turkish online news channel (2025–2026)"
+    },
+    "summary": {
+      "uk": "Онлайн-канал, який запустили журналісти Tele1 після передачі каналу під державне управління; закрився в жовтні 2026 року через вартість ліцензій.",
+      "en": "Online channel launched by Tele1 journalists after the channel was placed under state administration; closed in October 2026 over licence costs."
     }
   },
   {

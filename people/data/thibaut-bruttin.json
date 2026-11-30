@@ -1,0 +1,47 @@
+{
+  "slug": "thibaut-bruttin",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Тібо Брюттен",
+    "en": "Thibaut Bruttin"
+  },
+  "sort": {
+    "uk": "Брюттен Тібо",
+    "en": "Bruttin Thibaut"
+  },
+  "role": {
+    "uk": "генеральний директор Reporters Without Borders (RSF)",
+    "en": "Director General of Reporters Without Borders (RSF)"
+  },
+  "summary": {
+    "uk": "Генеральний директор міжнародної організації Reporters Without Borders, яка щороку складає Індекс свободи преси.",
+    "en": "Director General of Reporters Without Borders, which publishes the annual World Press Freedom Index."
+  },
+  "bio": {
+    "uk": "Тібо Брюттен — генеральний директор міжнародної організації Reporters Without Borders (RSF), яка щороку оприлюднює Індекс свободи преси.\n\n2026 року в інтерв'ю турецькому виданню bianet він назвав Туреччину «матрицею» методів придушення журналістики, які згодом перейняли інші країни, і пояснив падіння країни в індексі RSF — з 99-го місця 2002 року до 163-го 2026-го — політикою уряду Реджепа Таїпа Ердогана.",
+    "en": "Thibaut Bruttin is Director General of Reporters Without Borders (RSF), which publishes the annual World Press Freedom Index.\n\nIn a 2026 interview with the Turkish outlet bianet he called Turkey a \"matrix\" of methods for repressing journalism that other countries later adopted, and attributed the country's fall in the RSF index — from 99th in 2002 to 163rd in 2026 — to the policies of Recep Tayyip Erdoğan's government."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Reporters Without Borders"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bianet: Thibaut Bruttin: Turkey was a matrix of policies to repress journalism",
+      "url": "https://bianet.org/haber/thibaut-bruttin-turkey-was-a-matrix-of-policies-to-repress-journalism-in-the-west-321183"
+    },
+    {
+      "title": "RSF: Türkiye",
+      "url": "https://rsf.org/en/country-t%C3%BCrkiye"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}

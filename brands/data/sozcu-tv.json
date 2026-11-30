@@ -23,7 +23,7 @@
     "en": "Turkish opposition news channel of the Sözcü group; placed under state administration by a court in November 2026."
   },
   "bio": {
-    "uk": "Sözcü TV належить до медіагрупи Бурака Акбая, яка видає й газету Sözcü. 17 листопада 2026 року турецька поліція провела обшуки в стамбульському офісі каналу, а суд передав канал і його сайт під управління державного Фонду страхування ощадних вкладів (TMSF). Прокуратура пов'язує це зі справою проти власника групи. За даними Al-Monitor, це шосте велике новинне медіа Туреччини, передане під зовнішнє управління з 2022 року.\n\nЗа п'ять днів по тому тисячі людей у Стамбулі вийшли на марш «Свободу думці, пресі, журналістам»."
+    "uk": "Sözcü TV належить до медіагрупи Бурака Акбая, яка видає й газету Sözcü. 17 листопада 2026 року турецька поліція провела обшуки в стамбульському офісі каналу, а суд передав канал і його сайт під управління державного Фонду страхування ощадних вкладів (TMSF). Прокуратура пов'язує це зі справою проти власника групи. За даними Al-Monitor, це шосте велике новинне медіа Туреччини, передане під зовнішнє управління з 2022 року.\n\nЗа п'ять днів по тому тисячі людей у Стамбулі вийшли на марш «Свободу думці, пресі, журналістам».\n\nМіжнародна місія шести організацій із захисту свободи преси (IPI, Amnesty International, ARTICLE 19 Europe, CPJ, EFJ, SEEMO) у листопаді 2026 року назвала Sözcü TV, Halk TV і Tele1 трьома головними критичними новинними каналами Туреччини й закликала прибрати з них державних управителів."
   },
   "website": "https://www.sozcu.com.tr",
   "wiki": [
@@ -33,7 +33,15 @@
     {
       "title": "Сайт Sözcü TV",
       "url": "https://www.sozcu.com.tr"
+    },
+    {
+      "title": "Turkish Minute: Press freedom groups urge Turkey to end state control of pro-opposition broadcasters",
+      "url": "https://turkishminute.com/2026/11/26/press-freedom-groups-urge-turkey-to-end-state-control-of-pro-opposition-broadcasters/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-01"
 }

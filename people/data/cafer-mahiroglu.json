@@ -1,0 +1,54 @@
+{
+  "slug": "cafer-mahiroglu",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "manager",
+  "name": {
+    "uk": "Кафер Махіроглу",
+    "en": "Cafer Mahiroğlu"
+  },
+  "sort": {
+    "uk": "Махіроглу Кафер",
+    "en": "Mahiroğlu Cafer"
+  },
+  "aliases": [
+    "Cafer Mahiroglu"
+  ],
+  "role": {
+    "uk": "власник і голова правління турецького телеканалу Halk TV",
+    "en": "owner and board chair of the Turkish TV channel Halk TV"
+  },
+  "summary": {
+    "uk": "Бізнесмен, власник Halk TV; у жовтні 2026 року канал передали під державне управління в межах справи проти нього, яку він називає політичною.",
+    "en": "Businessman and owner of Halk TV; in October 2026 the channel was placed under state administration in a case against him that he calls political."
+  },
+  "bio": {
+    "uk": "Кафер Махіроглу — турецький бізнесмен, власник і голова правління опозиційного телеканалу Halk TV. Живе у Великій Британії.\n\n14 жовтня 2026 року стамбульська прокуратура оголосила, що розслідує щодо нього справу про хабарництво, змову на тендерах і відмивання коштів, і видала ордери на затримання його та ще 16 людей. Компанії, пов'язані з ним, зокрема Halk TV, суд передав під управління державного Фонду страхування депозитів (TMSF). Серед 11 затриманих були семеро його родичів. Пан Кафер усі звинувачення заперечує й назвав цей день «темним днем для Туреччини»: за його словами, право суспільства на інформацію відбирають з політичних причин. Вироку немає.",
+    "en": "Cafer Mahiroğlu is a Turkish businessman, owner and board chair of the opposition TV channel Halk TV. He lives in the United Kingdom.\n\nOn 14 October 2026 the Istanbul prosecutor's office announced an investigation into him for bribery, bid rigging and money laundering and issued detention orders for him and 16 others. A court placed companies linked to him, including Halk TV, under the state Savings Deposit Insurance Fund (TMSF). Seven of his relatives were among the 11 people detained. Mahiroğlu denies all the allegations and called it \"a dark day for Turkey\", saying the public's right to information was being seized for political reasons. There is no verdict."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Halk TV"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CPJ: Turkish authorities seize control of Halk TV",
+      "url": "https://cpj.org/2026/10/turkish-authorities-seize-control-of-popular-pro-opposition-halk-tv-after-police-raid-headquarters-stop-live-broadcasts/"
+    },
+    {
+      "title": "Hürriyet Daily News: Trustee takes control of pro-opposition Halk TV",
+      "url": "https://www.hurriyetdailynews.com/trustee-takes-control-of-pro-opposition-halk-tv-228115"
+    },
+    {
+      "title": "Advanced Television: Turkey takes down opposition TV",
+      "url": "https://www.advanced-television.com/2026/10/14/turkey-takes-down-opposition-tv/"
+    },
+    {
+      "title": "ProMedia: Канал працює, редакція більше не вирішує: як у Туреччині беруть під контроль критичні медіа",
+      "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
+    }
+  ],
+  "updated": "2026-12-01"
+}
