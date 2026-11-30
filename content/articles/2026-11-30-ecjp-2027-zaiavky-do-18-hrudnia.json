@@ -26,20 +26,39 @@
     "Німеччина"
   ],
   "cover": {
-    "remoteUrl": "https://journalismarena.eu/wp-content/uploads/2026/11/ECJP27-web.png",
-    "alt": "Афіша Європейської програми спільної журналістики 2027",
+    "alt": "Ноги в блискучому взутті тримають надувний глобус на тлі неба",
     "caption": {
-      "uk": "Афіша Європейської програми спільної журналістики 2027. Зображення: [сайт «Арени для журналістики в Європі»](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
-      "en": "Poster of the European Collaborative Journalism Programme 2027. Image: [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
-      "crh": "Avropa birlikte jurnalistika programması 2027 afişası. Resim: [«Avropada jurnalistika içün Arena» saytı](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
-      "de": "Plakat des European Collaborative Journalism Programme 2027. Bild: [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
-      "pl": "Plakat Europejskiego Programu Dziennikarstwa Współpracy 2027. Grafika: [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
-      "fr": "Affiche du programme européen de journalisme collaboratif 2027. Image : [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/)."
+      "uk": "Фрагмент афіші Європейської програми спільної журналістики 2027. Зображення: [сайт «Арени для журналістики в Європі»](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
+      "en": "Detail of the poster of the European Collaborative Journalism Programme 2027. Image: [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
+      "crh": "Avropa birlikte jurnalistika programması 2027 afişasından parça. Resim: [«Avropada jurnalistika içün Arena» saytı](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
+      "de": "Ausschnitt aus dem Plakat des European Collaborative Journalism Programme 2027. Bild: [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
+      "pl": "Fragment plakatu Europejskiego Programu Dziennikarstwa Współpracy 2027. Grafika: [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/).",
+      "fr": "Détail de l’affiche du programme européen de journalisme collaboratif 2027. Image : [Arena for Journalism in Europe](https://journalismarena.eu/applications-open-for-the-2027-european-collaborative-journalism-programme/)."
+    },
+    "url": "/img/news/ecjp-2027-afisha-foto.jpg",
+    "focus": {
+      "mobile": {
+        "x": 50,
+        "y": 45
+      },
+      "desktop": {
+        "x": 50,
+        "y": 45
+      },
+      "feed": {
+        "x": 50,
+        "y": 45
+      },
+      "social": {
+        "x": 50,
+        "y": 45
+      }
     }
   },
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "image",
-  "revision": "2026-11-30-v1"
+  "revision": "2026-12-01-cover-crop",
+  "coverRevision": "2026-12-01-cover-crop"
 }
