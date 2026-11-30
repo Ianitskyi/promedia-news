@@ -1,0 +1,51 @@
+{
+  "slug": "toyohiro-akiyama",
+  "group": "intl",
+  "country": "Японія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Тойохіро Акіяма",
+    "en": "Toyohiro Akiyama"
+  },
+  "sort": {
+    "uk": "Акіяма Тойохіро",
+    "en": "Akiyama Toyohiro"
+  },
+  "role": {
+    "uk": "тележурналіст TBS, перший журналіст у космосі",
+    "en": "TBS television journalist, the first journalist in space"
+  },
+  "summary": {
+    "uk": "2 грудня 1990 року полетів на станцію «Мир» — перший японець і перший журналіст, який вів репортажі з орбіти.",
+    "en": "On 2 December 1990 he flew to the Mir station, becoming the first Japanese citizen and the first journalist to report from orbit."
+  },
+  "bio": {
+    "uk": "Тойохіро Акіяма (1942–2026) — японський тележурналіст.\n\nПрацював у телемережі TBS, зокрема редактором міжнародних новин. 2 грудня 1990 року полетів на радянську станцію «Мир» і став першим японцем у космосі та першим журналістом, який вів репортажі з орбіти; його перші слова з космосу — «Я в ефірі?». 1995 року пішов із TBS і зайнявся органічним фермерством, 2011 року став професором Кіотського університету мистецтв і дизайну. Помер 26 серпня 2026 року.",
+    "en": "Toyohiro Akiyama (1942–2026) was a Japanese television journalist.\n\nHe worked at the TBS network, including as an international news editor. On 2 December 1990 he flew to the Soviet space station Mir, becoming the first Japanese citizen in space and the first journalist to report from orbit; his first words from space were \"Am I on air?\" In 1995 he left TBS and took up organic farming, and in 2011 he became a professor at Kyoto University of Art and Design. He died on 26 August 2026."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1942–2026"
+    ],
+    [
+      "Медіа",
+      "TBS"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Kyodo via Bernama: Toyohiro Akiyama, 1st Japanese to go to space, dies at 84",
+      "url": "https://majujohor.bernama.com/news-en.php?id=2601615"
+    },
+    {
+      "title": "Kursiv: First live reporter in space Toyohiro Akiyama dies at 84",
+      "url": "https://kz.kursiv.media/en/2026-09-01/engk-nknk-first-live-reporter-in-space-toyohiro-akiyama-dies-at-84/"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

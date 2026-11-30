@@ -1,0 +1,54 @@
+{
+  "slug": "tetiana-chornovol",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Тетяна Чорновол",
+    "en": "Tetiana Chornovol"
+  },
+  "sort": {
+    "uk": "Чорновол Тетяна",
+    "en": "Chornovol Tetiana"
+  },
+  "aliases": [
+    "Тетяна Чорновіл"
+  ],
+  "role": {
+    "uk": "журналістка-розслідувачка, колишня народна депутатка, військова",
+    "en": "investigative journalist, former MP, serving soldier"
+  },
+  "summary": {
+    "uk": "Розслідувала Межигір'я, була народною депутаткою; з 24 лютого 2022 року воює у 72-й бригаді, залишилася на фронті замість мандата.",
+    "en": "Investigated Mezhyhirya, served as an MP; fighting with the 72nd Brigade since 24 February 2022, she chose the front over a seat in parliament."
+  },
+  "bio": {
+    "uk": "Тетяна Чорновол — українська журналістка, громадська діячка, колишня народна депутатка й військова.\n\nЗ 1998 по 2013 рік працювала журналісткою, публікувалася в «Українській правді», «Лівому березі», «Обозревателі» та «ПіК»; розслідувала будівництво резиденції Віктора Януковича в Межигір'ї. 2014 року брала участь в обороні Маріуполя, восени того ж року стала народною депутаткою VIII скликання. З 24 лютого 2022 року воює у складі 72-ї окремої механізованої бригади; за кілька днів до вторгнення пройшла курси операторів ПТРК. 2025 року ЦВК визнала її обраною до Ради замість убитого Андрія Парубія, але вона вирішила продовжити службу на фронті.",
+    "en": "Tetiana Chornovol is a Ukrainian journalist, civic activist, former member of parliament and soldier.\n\nFrom 1998 to 2013 she worked as a journalist, publishing in Ukrainska Pravda, Livyi Bereh, Obozrevatel and PiK; she investigated the construction of Viktor Yanukovych's residence at Mezhyhirya. In 2014 she took part in the defence of Mariupol and that autumn was elected to parliament. Since 24 February 2022 she has been fighting with the 72nd Separate Mechanised Brigade; a few days before the invasion she completed a course for anti-tank missile operators. In 2025 the Central Election Commission recognised her as elected to parliament to replace the murdered MP Andriy Parubiy, but she decided to continue serving at the front."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Українська правда, Лівий берег, Обозреватель"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "LB.ua: Чорновол Тетяна Миколаївна",
+      "url": "https://lb.ua/file/person/1572_chornovol_tetyana_mikolayivna.html"
+    },
+    {
+      "title": "Главком: Тетяна Чорновол",
+      "url": "https://glavcom.ua/columns/chornovol.html"
+    },
+    {
+      "title": "Zaxid.net: Тетяна Чорновол відмовилася йти в депутати замість Андрія Парубія",
+      "url": "https://zaxid.net/tetyana_chornovol_vidmovilasya_yti_v_deputati_zamist_andriya_parubiya_n1621053"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

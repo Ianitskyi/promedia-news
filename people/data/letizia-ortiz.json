@@ -1,0 +1,47 @@
+{
+  "slug": "letizia-ortiz",
+  "group": "intl",
+  "country": "Іспанія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Летиція Ортіс",
+    "en": "Letizia Ortiz"
+  },
+  "sort": {
+    "uk": "Ортіс Летиція",
+    "en": "Ortiz Letizia"
+  },
+  "aliases": [
+    "Летиція",
+    "королева Летиція"
+  ],
+  "role": {
+    "uk": "колишня тележурналістка TVE, королева Іспанії",
+    "en": "former TVE journalist, Queen of Spain"
+  },
+  "summary": {
+    "uk": "Працювала в EFE, Bloomberg TV, CNN+ і TVE; після заручин із принцом Філіпе залишила журналістику, з 2014 року — королева Іспанії.",
+    "en": "Worked for EFE, Bloomberg TV, CNN+ and TVE; left journalism after her engagement to Prince Felipe and has been Queen of Spain since 2014."
+  },
+  "bio": {
+    "uk": "Летиція Ортіс — іспанська журналістка, з 2014 року королева Іспанії.\n\nПрацювала в агенції EFE, на Bloomberg TV та CNN+, а з 2000 року — на суспільному телебаченні TVE, де, зокрема, вела новини. Наприкінці 2003 року оголосили про її заручини з принцом Філіпе, і її контракт із TVE розірвали. 2014 року Філіпе став королем, а вона — королевою Іспанії.",
+    "en": "Letizia Ortiz is a Spanish journalist and, since 2014, Queen of Spain.\n\nShe worked for the EFE news agency, Bloomberg TV and CNN+, and from 2000 for the public broadcaster TVE, where she anchored the news among other duties. Her engagement to Prince Felipe was announced at the end of 2003, and her TVE contract was terminated. In 2014 Felipe became king and she became Queen of Spain."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "EFE, Bloomberg TV, CNN+, TVE"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Paris Match: Quand la reine Letizia d'Espagne couvrait les attentats du 11 septembre 2001",
+      "url": "https://www.parismatch.be/actualites/people/2026/09/11/quand-la-reine-letizia-despagne-couvrait-les-attentats-du-11-septembre-2001-I7HRTVS6JJA3BD3O2LPUZWWTTI/"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

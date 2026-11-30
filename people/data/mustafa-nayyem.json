@@ -1,0 +1,46 @@
+{
+  "slug": "mustafa-nayyem",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Мустафа Найєм",
+    "en": "Mustafa Nayyem"
+  },
+  "sort": {
+    "uk": "Найєм Мустафа",
+    "en": "Nayyem Mustafa"
+  },
+  "aliases": [
+    "Мустафа Наєм"
+  ],
+  "role": {
+    "uk": "журналіст «Української правди», колишній народний депутат і урядовець",
+    "en": "Ukrainska Pravda journalist, former MP and government official"
+  },
+  "summary": {
+    "uk": "Відомий політичними репортажами в «Українській правді»; 2014 року став народним депутатом, згодом очолював Агентство відновлення.",
+    "en": "Known for political reporting at Ukrainska Pravda; elected to parliament in 2014, later headed the Agency for Restoration."
+  },
+  "bio": {
+    "uk": "Мустафа Найєм — український журналіст і політик.\n\nВін відомий своїми політичними репортажами в «Українській правді». 2014 року став народним депутатом. Згодом був заступником міністра інфраструктури, а потім очолював Державне агентство відновлення та розвитку інфраструктури України.",
+    "en": "Mustafa Nayyem is a Ukrainian journalist and politician.\n\nHe is known for his political reporting at Ukrainska Pravda. In 2014 he was elected to parliament. He later served as deputy minister of infrastructure and then headed the State Agency for Restoration and Infrastructure Development of Ukraine."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Українська правда"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Gordonua: Мустафа Найєм, ексголова Державного агентства відновлення",
+      "url": "https://gordonua.com/ukr/section-blogs/news-yakby-pro-ukrayinsku-oboronku-v-yes-ne-lyshe-hovoryly-tse-maye-znachennya-na-poli-boyu-25-06-2026.html"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

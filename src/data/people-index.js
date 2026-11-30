@@ -666,6 +666,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "boris-johnson",
+    "tag": "Борис Джонсон",
+    "aliases": [],
+    "name": {
+      "uk": "Борис Джонсон",
+      "en": "Boris Johnson"
+    },
+    "role": {
+      "uk": "журналіст, колишній прем'єр-міністр Великої Британії, колумніст Daily Mail",
+      "en": "journalist, former Prime Minister of the United Kingdom, Daily Mail columnist"
+    },
+    "summary": {
+      "uk": "Починав у газетах, був прем'єр-міністром Великої Британії, з 2023 року веде щосуботню колонку в Daily Mail.",
+      "en": "Started in newspapers, served as UK Prime Minister and since 2023 has written a Saturday column for the Daily Mail."
+    }
+  },
+  {
     "slug": "brant-houston",
     "tag": "Брант Г'юстон",
     "aliases": [],
@@ -811,6 +828,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст «Вестей», убитий у Києві в ніч на 19 лютого 2014 року, під час Революції гідності.",
       "en": "Vesti journalist killed in Kyiv on the night of 19 February 2014, during the Revolution of Dignity."
+    }
+  },
+  {
+    "slug": "viacheslav-chornovil",
+    "tag": "В'ячеслав Чорновіл",
+    "aliases": [
+      "Вячеслав Чорновіл"
+    ],
+    "name": {
+      "uk": "В'ячеслав Чорновіл",
+      "en": "Viacheslav Chornovil"
+    },
+    "role": {
+      "uk": "журналіст, дисидент, політик, Герой України",
+      "en": "journalist, dissident, politician, Hero of Ukraine"
+    },
+    "summary": {
+      "uk": "Журналіст і дисидент, видавець «Українського вісника», лауреат премії імені Ніколаса Томаліна; лідер Народного руху України.",
+      "en": "Journalist and dissident, publisher of Ukrainskyi Visnyk, Nicholas Tomalin Prize laureate; leader of the People's Movement of Ukraine."
     }
   },
   {
@@ -2701,6 +2737,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "letizia-ortiz",
+    "tag": "Летиція Ортіс",
+    "aliases": [
+      "Летиція",
+      "королева Летиція"
+    ],
+    "name": {
+      "uk": "Летиція Ортіс",
+      "en": "Letizia Ortiz"
+    },
+    "role": {
+      "uk": "колишня тележурналістка TVE, королева Іспанії",
+      "en": "former TVE journalist, Queen of Spain"
+    },
+    "summary": {
+      "uk": "Працювала в EFE, Bloomberg TV, CNN+ і TVE; після заручин із принцом Філіпе залишила журналістику, з 2014 року — королева Іспанії.",
+      "en": "Worked for EFE, Bloomberg TV, CNN+ and TVE; left journalism after her engagement to Prince Felipe and has been Queen of Spain since 2014."
+    }
+  },
+  {
     "slug": "laura-davison",
     "tag": "Лора Девісон",
     "aliases": [],
@@ -3414,6 +3470,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mustafa-nayyem",
+    "tag": "Мустафа Найєм",
+    "aliases": [
+      "Мустафа Наєм"
+    ],
+    "name": {
+      "uk": "Мустафа Найєм",
+      "en": "Mustafa Nayyem"
+    },
+    "role": {
+      "uk": "журналіст «Української правди», колишній народний депутат і урядовець",
+      "en": "Ukrainska Pravda journalist, former MP and government official"
+    },
+    "summary": {
+      "uk": "Відомий політичними репортажами в «Українській правді»; 2014 року став народним депутатом, згодом очолював Агентство відновлення.",
+      "en": "Known for political reporting at Ukrainska Pravda; elected to parliament in 2014, later headed the Agency for Restoration."
+    }
+  },
+  {
     "slug": "nadiia-babynska-virna",
     "tag": "Надія Бабинська-Вірна",
     "aliases": [
@@ -4079,6 +4154,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "radoslaw-sikorski",
+    "tag": "Радослав Сікорський",
+    "aliases": [],
+    "name": {
+      "uk": "Радослав Сікорський",
+      "en": "Radosław Sikorski"
+    },
+    "role": {
+      "uk": "міністр закордонних справ і віцепрем'єр Польщі, колишній воєнний кореспондент",
+      "en": "Deputy Prime Minister and Foreign Minister of Poland, former war correspondent"
+    },
+    "summary": {
+      "uk": "У 1980-х — воєнний кореспондент в Афганістані та Анголі, лауреат World Press Photo; нині глава МЗС Польщі.",
+      "en": "War correspondent in Afghanistan and Angola in the 1980s and World Press Photo winner; now Poland's foreign minister."
+    }
+  },
+  {
     "slug": "radhika-jones",
     "tag": "Радхіка Джонс",
     "aliases": [],
@@ -4642,6 +4734,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tadeusz-mazowiecki",
+    "tag": "Тадеуш Мазовецький",
+    "aliases": [],
+    "name": {
+      "uk": "Тадеуш Мазовецький",
+      "en": "Tadeusz Mazowiecki"
+    },
+    "role": {
+      "uk": "журналіст і редактор, перший некомуністичний прем'єр-міністр Польщі",
+      "en": "journalist and editor, Poland's first non-communist Prime Minister"
+    },
+    "summary": {
+      "uk": "Засновник і перший головний редактор часопису «Więź», 1989 року очолив перший некомуністичний уряд Польщі.",
+      "en": "Co-founder and first editor-in-chief of Więź; in 1989 he became Poland's first non-communist prime minister."
+    }
+  },
+  {
     "slug": "tucker-carlson",
     "tag": "Такер Карлсон",
     "aliases": [],
@@ -4768,6 +4877,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tetiana-chornovol",
+    "tag": "Тетяна Чорновол",
+    "aliases": [
+      "Тетяна Чорновіл"
+    ],
+    "name": {
+      "uk": "Тетяна Чорновол",
+      "en": "Tetiana Chornovol"
+    },
+    "role": {
+      "uk": "журналістка-розслідувачка, колишня народна депутатка, військова",
+      "en": "investigative journalist, former MP, serving soldier"
+    },
+    "summary": {
+      "uk": "Розслідувала Межигір'я, була народною депутаткою; з 24 лютого 2022 року воює у 72-й бригаді, залишилася на фронті замість мандата.",
+      "en": "Investigated Mezhyhirya, served as an MP; fighting with the 72nd Brigade since 24 February 2022, she chose the front over a seat in parliament."
+    }
+  },
+  {
     "slug": "thibaut-bruttin",
     "tag": "Тібо Брюттен",
     "aliases": [],
@@ -4801,6 +4929,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує програмами незалежних медіа Міжнародного інституту преси (IPI), який очолює консорціум грантової програми IJ4EU для транскордонних розслідувань.",
       "en": "Heads independent media programmes at the International Press Institute (IPI), which leads the IJ4EU grant programme for cross-border investigations."
+    }
+  },
+  {
+    "slug": "toyohiro-akiyama",
+    "tag": "Тойохіро Акіяма",
+    "aliases": [],
+    "name": {
+      "uk": "Тойохіро Акіяма",
+      "en": "Toyohiro Akiyama"
+    },
+    "role": {
+      "uk": "тележурналіст TBS, перший журналіст у космосі",
+      "en": "TBS television journalist, the first journalist in space"
+    },
+    "summary": {
+      "uk": "2 грудня 1990 року полетів на станцію «Мир» — перший японець і перший журналіст, який вів репортажі з орбіти.",
+      "en": "On 2 December 1990 he flew to the Mir station, becoming the first Japanese citizen and the first journalist to report from orbit."
     }
   },
   {

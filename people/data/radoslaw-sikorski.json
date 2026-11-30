@@ -1,0 +1,47 @@
+{
+  "slug": "radoslaw-sikorski",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "other",
+  "name": {
+    "uk": "Радослав Сікорський",
+    "en": "Radosław Sikorski"
+  },
+  "sort": {
+    "uk": "Сікорський Радослав",
+    "en": "Sikorski Radosław"
+  },
+  "role": {
+    "uk": "міністр закордонних справ і віцепрем'єр Польщі, колишній воєнний кореспондент",
+    "en": "Deputy Prime Minister and Foreign Minister of Poland, former war correspondent"
+  },
+  "summary": {
+    "uk": "У 1980-х — воєнний кореспондент в Афганістані та Анголі, лауреат World Press Photo; нині глава МЗС Польщі.",
+    "en": "War correspondent in Afghanistan and Angola in the 1980s and World Press Photo winner; now Poland's foreign minister."
+  },
+  "bio": {
+    "uk": "Радослав Сікорський — польський політик і журналіст, віцепрем'єр і міністр закордонних справ Польщі.\n\nУ 1986–1989 роках він був воєнним кореспондентом в Афганістані та Анголі. Його знімок жінки та двох її дітей, які задихнулися в підвалі під час бомбардування афганської авіації, навченої СРСР, 1988 року здобув першу премію World Press Photo в категорії новин. Згодом він був міністром оборони, маршалком Сейму, депутатом Європарламенту; міністр закордонних справ Польщі у 2007–2014 роках і з грудня 2023 року.",
+    "en": "Radosław Sikorski is a Polish politician and journalist, Deputy Prime Minister and Minister of Foreign Affairs of Poland.\n\nIn 1986–1989 he was a war correspondent in Afghanistan and Angola. His photograph of a woman and her two children who suffocated in a cellar during a bombing by the Soviet-trained Afghan air force won first prize in the news category of World Press Photo in 1988. He later served as defence minister, Speaker of the Sejm and member of the European Parliament; he was foreign minister in 2007–2014 and again since December 2023."
+  },
+  "facts": [
+    [
+      "Нагороди",
+      "World Press Photo, 1988"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "World Press Photo 1988: Radek Sikorski",
+      "url": "https://www.worldpressphoto.org/collection/photo-contest/1988/radek-sikorski/1"
+    },
+    {
+      "title": "Gov.pl: Radosław Sikorski",
+      "url": "https://www.gov.pl/web/diplomacy/radoslaw-sikorski"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

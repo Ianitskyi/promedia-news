@@ -1,0 +1,43 @@
+{
+  "slug": "boris-johnson",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Борис Джонсон",
+    "en": "Boris Johnson"
+  },
+  "sort": {
+    "uk": "Джонсон Борис",
+    "en": "Johnson Boris"
+  },
+  "role": {
+    "uk": "журналіст, колишній прем'єр-міністр Великої Британії, колумніст Daily Mail",
+    "en": "journalist, former Prime Minister of the United Kingdom, Daily Mail columnist"
+  },
+  "summary": {
+    "uk": "Починав у газетах, був прем'єр-міністром Великої Британії, з 2023 року веде щосуботню колонку в Daily Mail.",
+    "en": "Started in newspapers, served as UK Prime Minister and since 2023 has written a Saturday column for the Daily Mail."
+  },
+  "bio": {
+    "uk": "Борис Джонсон — британський журналіст і політик, прем'єр-міністр Великої Британії у 2019–2022 роках.\n\n1988 року його звільнили з The Times за вигадану цитату. Потім він був брюссельським кореспондентом The Daily Telegraph і головним редактором журналу The Spectator, згодом — мером Лондона й міністром закордонних справ. У червні 2023 року він склав депутатський мандат, ознайомившись із попередніми висновками парламентського комітету, який в остаточному звіті встановив, що він свідомо вводив Палату громад в оману щодо вечірок на Даунінг-стріт під час локдауну. Відтоді пише щосуботню колонку для Daily Mail.",
+    "en": "Boris Johnson is a British journalist and politician, Prime Minister of the United Kingdom in 2019–2022.\n\nIn 1988 he was fired from The Times for a made-up quote. He then worked as Brussels correspondent of The Daily Telegraph and editor of The Spectator, and later became mayor of London and foreign secretary. In June 2023 he gave up his seat after seeing the preliminary findings of a parliamentary committee, whose final report found that he had deliberately misled the House of Commons over Downing Street parties during lockdown. Since then he has written a Saturday column for the Daily Mail."
+  },
+  "facts": [
+    [
+      "Видання",
+      "The Times, The Daily Telegraph, The Spectator, Daily Mail"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "HuffPost UK: Boris Johnson's first Daily Mail column",
+      "url": "https://www.huffingtonpost.co.uk/entry/boris-johnson-first-daily-mail-column-wonder-drug_uk_648c91a7e4b027d92f935740"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

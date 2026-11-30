@@ -1,0 +1,50 @@
+{
+  "slug": "viacheslav-chornovil",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "В'ячеслав Чорновіл",
+    "en": "Viacheslav Chornovil"
+  },
+  "sort": {
+    "uk": "Чорновіл В'ячеслав",
+    "en": "Chornovil Viacheslav"
+  },
+  "aliases": [
+    "Вячеслав Чорновіл"
+  ],
+  "role": {
+    "uk": "журналіст, дисидент, політик, Герой України",
+    "en": "journalist, dissident, politician, Hero of Ukraine"
+  },
+  "summary": {
+    "uk": "Журналіст і дисидент, видавець «Українського вісника», лауреат премії імені Ніколаса Томаліна; лідер Народного руху України.",
+    "en": "Journalist and dissident, publisher of Ukrainskyi Visnyk, Nicholas Tomalin Prize laureate; leader of the People's Movement of Ukraine."
+  },
+  "bio": {
+    "uk": "В'ячеслав Чорновіл (1937–1999) — український журналіст, публіцист, дисидент і політик.\n\nНа початку 1960-х працював редактором на Львівській студії телебачення. 1967 року його засудили за збірку «Лихо з розуму» — документальні портрети заарештованих українських інтелектуалів. 1970 року почав видавати підпільний часопис «Український вісник». 1975 року, перебуваючи в ув'язненні, отримав міжнародну журналістську премію імені Ніколаса Томаліна. 1990 року став депутатом Верховної Ради УРСР, згодом очолив Народний рух України. 2000 року посмертно отримав звання Героя України.",
+    "en": "Viacheslav Chornovil (1937–1999) was a Ukrainian journalist, essayist, dissident and politician.\n\nIn the early 1960s he worked as an editor at the Lviv television studio. In 1967 he was convicted for Woe from Wit, a documentary collection of portraits of arrested Ukrainian intellectuals. In 1970 he began publishing the underground journal Ukrainskyi Visnyk. In 1975, while in prison, he received the international Nicholas Tomalin Prize for journalism. In 1990 he was elected to the Verkhovna Rada of the Ukrainian SSR and later led the People's Movement of Ukraine. In 2000 he was posthumously awarded the title Hero of Ukraine."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1937–1999"
+    ],
+    [
+      "Відзнаки",
+      "Премія імені Ніколаса Томаліна (1975), Герой України (2000)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Енциклопедія сучасної України: Чорновіл В'ячеслав Максимович",
+      "url": "https://esu.com.ua/pdf/file/890626.pdf"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}

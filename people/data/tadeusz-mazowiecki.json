@@ -1,0 +1,47 @@
+{
+  "slug": "tadeusz-mazowiecki",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "journalist",
+  "name": {
+    "uk": "Тадеуш Мазовецький",
+    "en": "Tadeusz Mazowiecki"
+  },
+  "sort": {
+    "uk": "Мазовецький Тадеуш",
+    "en": "Mazowiecki Tadeusz"
+  },
+  "role": {
+    "uk": "журналіст і редактор, перший некомуністичний прем'єр-міністр Польщі",
+    "en": "journalist and editor, Poland's first non-communist Prime Minister"
+  },
+  "summary": {
+    "uk": "Засновник і перший головний редактор часопису «Więź», 1989 року очолив перший некомуністичний уряд Польщі.",
+    "en": "Co-founder and first editor-in-chief of Więź; in 1989 he became Poland's first non-communist prime minister."
+  },
+  "bio": {
+    "uk": "Тадеуш Мазовецький (1927–2013) — польський журналіст, редактор і державний діяч.\n\nВін був одним із засновників і першим головним редактором католицького часопису «Więź», а 1981 року очолив тижневик «Солідарності». 1989 року став першим некомуністичним прем'єр-міністром Польщі після Другої світової війни.",
+    "en": "Tadeusz Mazowiecki (1927–2013) was a Polish journalist, editor and statesman.\n\nHe was one of the founders and the first editor-in-chief of the Catholic monthly Więź, and in 1981 he became editor of the Solidarity weekly. In 1989 he became Poland's first non-communist prime minister since the Second World War."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1927–2013"
+    ],
+    [
+      "Видання",
+      "Więź, Tygodnik Solidarność"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Britannica: Tadeusz Mazowiecki",
+      "url": "https://www.britannica.com/facts/Tadeusz-Mazowiecki"
+    },
+    {
+      "title": "ProMedia: Журналіст міняє професію: від уряду до космосу",
+      "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
+    }
+  ],
+  "updated": "2026-12-01"
+}
