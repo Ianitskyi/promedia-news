@@ -1,0 +1,86 @@
+{
+  "slug": "pablo-gonzalez",
+  "group": "intl",
+  "country": "Іспанія",
+  "kind": "other",
+  "name": {
+    "uk": "Пабло Гонсалес",
+    "en": "Pablo González"
+  },
+  "sort": {
+    "uk": "Гонсалес Пабло",
+    "en": "González Pablo"
+  },
+  "aliases": [
+    "Павло Рубцов",
+    "Pavel Rubtsov",
+    "Pablo González Yagüe",
+    "Pablo Gonzalez"
+  ],
+  "role": {
+    "uk": "іспансько-російський журналіст-фрилансер, якого Польща звинувачує в шпигунстві на ГРУ",
+    "en": "Spanish-Russian freelance journalist accused by Poland of spying for the GRU"
+  },
+  "summary": {
+    "uk": "Фрилансер іспанських медіа, заарештований у Польщі 2022 року за підозрою в шпигунстві на російську військову розвідку; 2024 року переданий Росії під час обміну в'язнями. Вироку немає.",
+    "en": "Freelancer for Spanish media arrested in Poland in 2022 on suspicion of spying for Russian military intelligence; handed to Russia in a 2024 prisoner swap. No verdict."
+  },
+  "bio": {
+    "uk": "Пабло Гонсалес (Павло Рубцов) народився 1982 року в Москві й має громадянство Іспанії та Росії; у дитинстві переїхав із мамою до Іспанії. Як журналіст-фрилансер він писав для іспанських медіа, зокрема Público й La Sexta, про конфлікти на пострадянському просторі.\n\n28 лютого 2022 року, коли він висвітлював прибуття українських біженців, його заарештували в польському Перемишлі. Польські спецслужби звинуватили його в роботі на ГРУ, російську військову розвідку; сам він шпигунства не визнавав. Комітет захисту журналістів і Репортери без кордонів тоді вимагали його звільнити або швидко судити.\n\n1 серпня 2024 року його передали Росії під час великого обміну в'язнями між Росією та Заходом; у московському аеропорту Внуково повернутих зустрічав Володимир Путін. Після обміну польська прокуратура передала до суду обвинувальний акт у шпигунстві. У грудні 2024 року Репортери без кордонів заявили, що, за наявними даними, він був російським шпигуном, який зловживав правами журналістів, і виключили його справу зі свого мандату. Вироку суду в його справі немає."
+  },
+  "facts": [
+    [
+      "Рік народження",
+      "1982"
+    ],
+    [
+      "Редакції",
+      "Público, La Sexta (фриланс)"
+    ],
+    [
+      "Статус справи",
+      "обвинувачення в Польщі, вироку немає"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Pablo González Yagüe"
+    ],
+    "check": [
+      "González",
+      "Gonzalez",
+      "Rubtsov"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NPR: Spanish journalist or Russian spy? The mystery around Pablo González",
+      "url": "https://www.npr.org/2024/08/04/g-s1-15275/spanish-journalist-or-russian-spy-the-mystery-around-pablo-gonzalez"
+    },
+    {
+      "title": "Al Jazeera: Who is Pavel Rubtsov, the journalist released in Russia-West prisoner swap?",
+      "url": "https://www.aljazeera.com/features/2024/8/10/who-is-pavel-rubtsov-the-journalist-released-in-russia-west-prisoner-swap"
+    },
+    {
+      "title": "CPJ: Spanish journalist covering Ukraine refugees detained in Poland",
+      "url": "https://cpj.org/2022/03/spanish-journalist-covering-ukraine-refugees-detained-in-poland/"
+    },
+    {
+      "title": "RSF: Poland: the Spanish-Russian national Pablo González abused the rights democracies grant to journalists",
+      "url": "https://rsf.org/en/poland-spanish-russian-national-pablo-gonz%C3%A1lez-abused-rights-democracies-grant-journalists"
+    },
+    {
+      "title": "ABC News (AP): Poland charges man with spying for Russia after freeing him in swap",
+      "url": "https://abcnews.go.com/International/wireStory/poland-charges-man-spying-russia-after-freeing-swap-112831136"
+    },
+    {
+      "title": "Notes from Poland: Polish court suspends case against Russian-Spanish journalist",
+      "url": "https://notesfrompoland.com/2026/02/26/polish-court-suspends-case-against-russian-spanish-journalist-accused-of-spying-for-moscow/"
+    },
+    {
+      "title": "Коли журналістика стає прикриттям. Розвідники з прескартами",
+      "url": "https://news.promedia.report/article/koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy"
+    }
+  ],
+  "updated": "2026-12-02"
+}

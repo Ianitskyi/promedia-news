@@ -2710,6 +2710,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ian-fleming",
+    "tag": "Ієн Флемінґ",
+    "aliases": [
+      "Ян Флемінг",
+      "Ієн Флемінг"
+    ],
+    "name": {
+      "uk": "Ієн Флемінґ",
+      "en": "Ian Fleming"
+    },
+    "role": {
+      "uk": "британський журналіст, офіцер військово-морської розвідки, автор романів про Джеймса Бонда",
+      "en": "British journalist, naval intelligence officer and creator of James Bond"
+    },
+    "summary": {
+      "uk": "Журналіст Reuters, який висвітлював показовий процес у Москві 1933 року, у Другу світову служив у військово-морській розвідці, а згодом створив Джеймса Бонда.",
+      "en": "Reuters journalist who covered a 1933 Moscow show trial, served in naval intelligence in WWII and later created James Bond."
+    }
+  },
+  {
     "slug": "illarion-pavliuk",
     "tag": "Ілларіон Павлюк",
     "aliases": [
@@ -3026,6 +3046,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишня очільниця Фонду Вікімедіа, з 2024 року керує NPR у час, коли громадське мовлення США втратило федеральне фінансування.",
       "en": "Former head of the Wikimedia Foundation who has led NPR since 2024, as US public broadcasting lost federal funding."
+    }
+  },
+  {
+    "slug": "kim-philby",
+    "tag": "Кім Філбі",
+    "aliases": [
+      "Harold Adrian Russell Philby",
+      "Гарольд Едріан Рассел Філбі"
+    ],
+    "name": {
+      "uk": "Кім Філбі",
+      "en": "Kim Philby"
+    },
+    "role": {
+      "uk": "британський розвідник і радянський агент, який працював журналістом",
+      "en": "British intelligence officer and Soviet agent who worked as a journalist"
+    },
+    "summary": {
+      "uk": "Один із «Кембриджської п'ятірки», що шпигувала на СРСР; працював кореспондентом The Times в Іспанії, а згодом — The Observer і The Economist у Бейруті.",
+      "en": "Member of the Cambridge Five who spied for the USSR; worked as a correspondent for The Times in Spain and later for The Observer and The Economist in Beirut."
     }
   },
   {
@@ -4366,6 +4406,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleg-kalugin",
+    "tag": "Олег Калугін",
+    "aliases": [
+      "Олег Калугин"
+    ],
+    "name": {
+      "uk": "Олег Калугін",
+      "en": "Oleg Kalugin"
+    },
+    "role": {
+      "uk": "колишній генерал КДБ, який на початку кар'єри працював під прикриттям кореспондента Радіо Москви",
+      "en": "former KGB general who early in his career worked under cover as a Radio Moscow correspondent"
+    },
+    "summary": {
+      "uk": "Генерал радянської розвідки, який у 1950–1960-х роках працював у Нью-Йорку під виглядом кореспондента Радіо Москви при ООН, а згодом став критиком КДБ.",
+      "en": "Soviet intelligence general who worked in New York in the 1950s–60s as a Radio Moscow correspondent at the UN and later became a critic of the KGB."
+    }
+  },
+  {
     "slug": "oleh-kotiuzhanskyi",
     "tag": "Олег Котюжанський",
     "aliases": [],
@@ -4678,6 +4737,28 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "pablo-gonzalez",
+    "tag": "Пабло Гонсалес",
+    "aliases": [
+      "Павло Рубцов",
+      "Pavel Rubtsov",
+      "Pablo González Yagüe",
+      "Pablo Gonzalez"
+    ],
+    "name": {
+      "uk": "Пабло Гонсалес",
+      "en": "Pablo González"
+    },
+    "role": {
+      "uk": "іспансько-російський журналіст-фрилансер, якого Польща звинувачує в шпигунстві на ГРУ",
+      "en": "Spanish-Russian freelance journalist accused by Poland of spying for the GRU"
+    },
+    "summary": {
+      "uk": "Фрилансер іспанських медіа, заарештований у Польщі 2022 року за підозрою в шпигунстві на російську військову розвідку; 2024 року переданий Росії під час обміну в'язнями. Вироку немає.",
+      "en": "Freelancer for Spanish media arrested in Poland in 2022 on suspicion of spying for Russian military intelligence; handed to Russia in a 2024 prisoner swap. No verdict."
+    }
+  },
+  {
     "slug": "pavlo-sheremet",
     "tag": "Павло Шеремет",
     "aliases": [
@@ -4864,6 +4945,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "richard-sorge",
+    "tag": "Ріхард Зорге",
+    "aliases": [
+      "Рихард Зорге"
+    ],
+    "name": {
+      "uk": "Ріхард Зорге",
+      "en": "Richard Sorge"
+    },
+    "role": {
+      "uk": "радянський розвідник, який працював під прикриттям німецького кореспондента в Токіо",
+      "en": "Soviet intelligence officer who worked under cover as a German correspondent in Tokyo"
+    },
+    "summary": {
+      "uk": "Німецький журналіст, який у 1930-х — на початку 1940-х років очолював у Токіо радянську шпигунську мережу.",
+      "en": "German journalist who ran a Soviet spy ring in Tokyo in the 1930s and early 1940s."
+    }
+  },
+  {
     "slug": "robert-menard",
     "tag": "Робер Менар",
     "aliases": [
@@ -4990,6 +5090,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "2010 року разом з Анатолієм Бондаренком заснував Texty.org.ua — видання, що спеціалізується на журналістиці даних.",
       "en": "In 2010 co-founded Texty.org.ua, a Ukrainian outlet specialising in data journalism, with Anatolii Bondarenko."
+    }
+  },
+  {
+    "slug": "roman-sushchenko",
+    "tag": "Роман Сущенко",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Сущенко",
+      "en": "Roman Sushchenko"
+    },
+    "role": {
+      "uk": "кореспондент «Укрінформу» в Парижі, колишній політв'язень Кремля",
+      "en": "Ukrinform correspondent in Paris, former Kremlin political prisoner"
+    },
+    "summary": {
+      "uk": "Власний кореспондент «Укрінформу» у Франції, якого 2016 року затримали в Москві й засудили за «шпигунство» в закритому процесі; звільнений під час обміну 2019 року.",
+      "en": "Ukrinform correspondent in France detained in Moscow in 2016 and convicted of “espionage” in a closed trial; freed in a 2019 exchange."
     }
   },
   {

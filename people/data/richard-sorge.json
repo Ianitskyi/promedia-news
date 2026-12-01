@@ -1,0 +1,61 @@
+{
+  "slug": "richard-sorge",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "other",
+  "name": {
+    "uk": "Ріхард Зорге",
+    "en": "Richard Sorge"
+  },
+  "sort": {
+    "uk": "Зорге Ріхард",
+    "en": "Sorge Richard"
+  },
+  "aliases": [
+    "Рихард Зорге"
+  ],
+  "role": {
+    "uk": "радянський розвідник, який працював під прикриттям німецького кореспондента в Токіо",
+    "en": "Soviet intelligence officer who worked under cover as a German correspondent in Tokyo"
+  },
+  "summary": {
+    "uk": "Німецький журналіст, який у 1930-х — на початку 1940-х років очолював у Токіо радянську шпигунську мережу.",
+    "en": "German journalist who ran a Soviet spy ring in Tokyo in the 1930s and early 1940s."
+  },
+  "bio": {
+    "uk": "Ріхард Зорге (1895–1944) народився в Баку. За даними Britannica, він працював у Японії як німецький пресовий кореспондент і водночас очолював у Токіо радянську шпигунську мережу часів Другої світової війни.\n\n18 жовтня 1941 року японська влада його заарештувала, а 7 листопада 1944 року його стратили в Токіо. 1964 року йому посмертно присвоїли звання Героя Радянського Союзу."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1895–1944"
+    ],
+    [
+      "Прикриття",
+      "кореспондент німецької преси в Токіо"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Richard Sorge"
+    ],
+    "check": [
+      "Sorge"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Britannica: Richard Sorge",
+      "url": "https://www.britannica.com/biography/Richard-Sorge"
+    },
+    {
+      "title": "History.com: Soviet master spy is hanged by the Japanese",
+      "url": "https://www.history.com/this-day-in-history/november-7/soviet-master-spy-is-hanged-by-the-japanese"
+    },
+    {
+      "title": "Коли журналістика стає прикриттям. Розвідники з прескартами",
+      "url": "https://news.promedia.report/article/koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy"
+    }
+  ],
+  "updated": "2026-12-02"
+}

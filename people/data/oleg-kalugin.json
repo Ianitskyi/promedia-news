@@ -1,0 +1,73 @@
+{
+  "slug": "oleg-kalugin",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "other",
+  "name": {
+    "uk": "Олег Калугін",
+    "en": "Oleg Kalugin"
+  },
+  "sort": {
+    "uk": "Калугін Олег",
+    "en": "Kalugin Oleg"
+  },
+  "aliases": [
+    "Олег Калугин"
+  ],
+  "role": {
+    "uk": "колишній генерал КДБ, який на початку кар'єри працював під прикриттям кореспондента Радіо Москви",
+    "en": "former KGB general who early in his career worked under cover as a Radio Moscow correspondent"
+  },
+  "summary": {
+    "uk": "Генерал радянської розвідки, який у 1950–1960-х роках працював у Нью-Йорку під виглядом кореспондента Радіо Москви при ООН, а згодом став критиком КДБ.",
+    "en": "Soviet intelligence general who worked in New York in the 1950s–60s as a Radio Moscow correspondent at the UN and later became a critic of the KGB."
+  },
+  "bio": {
+    "uk": "Олег Калугін народився 1934 року в Ленінграді. За біографією Делаверського університету, після навчання в Ленінградському університеті його завербував КДБ для роботи у зовнішній розвідці. 1958 року він був стипендіатом програми Фулбрайта в Колумбійському університеті, а потім працював у Нью-Йорку кореспондентом Радіо Москви при ООН. У 1965–1970 роках працював у радянському посольстві у Вашингтоні, згодом очолював зовнішню контррозвідку КДБ і став наймолодшим генералом в історії відомства.\n\nВ інтерв'ю Associated Press 1990 року він розповідав, що шпигував у США з 1958 по 1970 рік — спершу як кореспондент, потім як дипломат. Того ж року, після публічної критики КДБ, Михаїл Горбачов позбавив його звання й нагород. Згодом пан Олег жив і викладав у США, написав книжку спогадів «Перше головне управління» (1994). 2002 року московський суд заочно засудив його за державну зраду."
+  },
+  "facts": [
+    [
+      "Рік народження",
+      "1934"
+    ],
+    [
+      "Прикриття",
+      "кореспондент Радіо Москви при ООН"
+    ],
+    [
+      "Книжка",
+      "The First Chief Directorate (1994)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Oleg Kalugin"
+    ],
+    "check": [
+      "Kalugin"
+    ]
+  },
+  "sources": [
+    {
+      "title": "University of Delaware Global Agenda 2003: Oleg Kalugin",
+      "url": "https://www1.udel.edu/globalagenda/2003/speakers/kalugin.html"
+    },
+    {
+      "title": "Roanoke Times (Associated Press), 1 July 1990",
+      "url": "https://scholar.lib.vt.edu/VA-news/ROA-Times/issues/1990/rt9007/900701/07010067.htm"
+    },
+    {
+      "title": "UPI: Ex-KGB general sentenced in absentia (26.06.2002)",
+      "url": "https://www.upi.com/Archives/2002/06/26/Ex-KGB-general-sentenced-in-absentia/1831025064000/"
+    },
+    {
+      "title": "WPS: Kalugin's trial in absentia (27.06.2002)",
+      "url": "https://en.wps.ru/archive/media_politic-2002-06-27/"
+    },
+    {
+      "title": "Коли журналістика стає прикриттям. Розвідники з прескартами",
+      "url": "https://news.promedia.report/article/koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy"
+    }
+  ],
+  "updated": "2026-12-02"
+}

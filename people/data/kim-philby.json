@@ -1,0 +1,66 @@
+{
+  "slug": "kim-philby",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Кім Філбі",
+    "en": "Kim Philby"
+  },
+  "sort": {
+    "uk": "Філбі Кім",
+    "en": "Philby Kim"
+  },
+  "aliases": [
+    "Harold Adrian Russell Philby",
+    "Гарольд Едріан Рассел Філбі"
+  ],
+  "role": {
+    "uk": "британський розвідник і радянський агент, який працював журналістом",
+    "en": "British intelligence officer and Soviet agent who worked as a journalist"
+  },
+  "summary": {
+    "uk": "Один із «Кембриджської п'ятірки», що шпигувала на СРСР; працював кореспондентом The Times в Іспанії, а згодом — The Observer і The Economist у Бейруті.",
+    "en": "Member of the Cambridge Five who spied for the USSR; worked as a correspondent for The Times in Spain and later for The Observer and The Economist in Beirut."
+  },
+  "bio": {
+    "uk": "Кім Філбі (1912–1988) народився в Індії, навчався в Кембриджі. Він працював на радянську розвідку з 1930-х років і став відомим як один із «Кембриджської п'ятірки».\n\nПід час громадянської війни в Іспанії Філбі був кореспондентом The Times. Після 1956 року він працював у Бейруті позаштатним кореспондентом The Observer і The Economist. У ніч на 23 січня 1963 року він зник із Бейрута й опинився в Радянському Союзі, де помер 1988 року."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1912–1988"
+    ],
+    [
+      "Редакції",
+      "The Times, The Observer, The Economist"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Kim Philby"
+    ],
+    "check": [
+      "Philby"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Time: Espionage: No Regrets: Kim Philby, 1912–1988",
+      "url": "https://time.com/archive/6712279/espionage-no-regrets-kim-philby-1912-1988"
+    },
+    {
+      "title": "London Review of Books: Tom Carver, Diary (Philby in Beirut)",
+      "url": "https://www.lrb.co.uk/v34/n19/tom-carver/diary"
+    },
+    {
+      "title": "CIA Reading Room: How Philby stabbed into the heart of British security",
+      "url": "https://www.cia.gov/readingroom/node/1328953"
+    },
+    {
+      "title": "Коли журналістика стає прикриттям. Розвідники з прескартами",
+      "url": "https://news.promedia.report/article/koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy"
+    }
+  ],
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,70 @@
+{
+  "slug": "ian-fleming",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ієн Флемінґ",
+    "en": "Ian Fleming"
+  },
+  "sort": {
+    "uk": "Флемінґ Ієн",
+    "en": "Fleming Ian"
+  },
+  "aliases": [
+    "Ян Флемінг",
+    "Ієн Флемінг"
+  ],
+  "role": {
+    "uk": "британський журналіст, офіцер військово-морської розвідки, автор романів про Джеймса Бонда",
+    "en": "British journalist, naval intelligence officer and creator of James Bond"
+  },
+  "summary": {
+    "uk": "Журналіст Reuters, який висвітлював показовий процес у Москві 1933 року, у Другу світову служив у військово-морській розвідці, а згодом створив Джеймса Бонда.",
+    "en": "Reuters journalist who covered a 1933 Moscow show trial, served in naval intelligence in WWII and later created James Bond."
+  },
+  "bio": {
+    "uk": "Ієн Флемінґ (1908–1964) народився в Лондоні. Першою його роботою була агенція Reuters: у квітні 1933 року його відрядили до Москви висвітлювати показовий процес над шістьма британськими інженерами компанії Metropolitan-Vickers, яких звинуватили в шпигунстві й саботажі.\n\nНа початку Другої світової війни Флемінґ став помічником директора військово-морської розвідки Великої Британії адмірала Джона Ґодфрі. Після війни він працював у Kemsley Newspapers закордонним менеджером газети The Sunday Times. 1953 року вийшов його перший роман про Джеймса Бонда — «Казино „Рояль“»."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1908–1964"
+    ],
+    [
+      "Редакції",
+      "Reuters, The Sunday Times (Kemsley Newspapers)"
+    ],
+    [
+      "Перший роман",
+      "Casino Royale (1953)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Ian Fleming"
+    ],
+    "check": [
+      "Fleming"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ianfleming.com: The Russian Assignment",
+      "url": "https://www.ianfleming.com/?p=5784"
+    },
+    {
+      "title": "ianfleming.com: Meet the man",
+      "url": "https://ianfleming.com/meet-the-man/"
+    },
+    {
+      "title": "CrimeReads: Ian Fleming, special correspondent to a Moscow show trial",
+      "url": "https://crimereads.com/ian-fleming-special-correspondent-to-a-moscow-show-trial/"
+    },
+    {
+      "title": "Коли журналістика стає прикриттям. Розвідники з прескартами",
+      "url": "https://news.promedia.report/article/koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy"
+    }
+  ],
+  "updated": "2026-12-02"
+}

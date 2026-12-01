@@ -1,0 +1,67 @@
+{
+  "slug": "roman-sushchenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Роман Сущенко",
+    "en": "Roman Sushchenko"
+  },
+  "sort": {
+    "uk": "Сущенко Роман",
+    "en": "Sushchenko Roman"
+  },
+  "role": {
+    "uk": "кореспондент «Укрінформу» в Парижі, колишній політв'язень Кремля",
+    "en": "Ukrinform correspondent in Paris, former Kremlin political prisoner"
+  },
+  "summary": {
+    "uk": "Власний кореспондент «Укрінформу» у Франції, якого 2016 року затримали в Москві й засудили за «шпигунство» в закритому процесі; звільнений під час обміну 2019 року.",
+    "en": "Ukrinform correspondent in France detained in Moscow in 2016 and convicted of “espionage” in a closed trial; freed in a 2019 exchange."
+  },
+  "bio": {
+    "uk": "Роман Сущенко — український журналіст, власний кореспондент державного агентства «Укрінформ» у Парижі.\n\n30 вересня 2016 року російські силові органи затримали його в Москві, куди він, за даними «Укрінформу», приїхав у відпустку. ФСБ заявила, що він є співробітником української військової розвідки. 4 червня 2018 року Московський міський суд засудив його до 12 років колонії суворого режиму за «шпигунство»; процес був закритим, і, як зазначали Репортери без кордонів, влада так і не оприлюднила суті звинувачень. Пан Роман провини не визнав, а «Укрінформ» і Головне управління розвідки Міноборони України звинувачення заперечили. Комітет захисту журналістів наголошував, що суд не навів жодного доказу.\n\n7 вересня 2019 року його звільнили під час обміну утримуваними особами між Україною та Росією у форматі «35 на 35», і він повернувся до Києва."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "Укрінформ (Париж)"
+    ],
+    [
+      "Ув'язнення в Росії",
+      "2016–2019"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Roman Sushchenko"
+    ],
+    "check": [
+      "Sushchenko",
+      "Сущенко"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CPJ: Russian court sentences Ukrainian journalist to 12 years",
+      "url": "https://cpj.org/2018/06/russian-court-sentences-ukrainian-journalist-to-12/"
+    },
+    {
+      "title": "RSF: Moscow court gives Ukrainian journalist 12 years for “spying”",
+      "url": "https://rsf.org/en/moscow-court-gives-ukrainian-journalist-12-years-spying"
+    },
+    {
+      "title": "Ukrinform: Ukrinform journalist Roman Sushchenko returns to Ukraine",
+      "url": "https://www.ukrinform.net/rubric-sushchenko/2775349-ukrinform-journalist-roman-suschenko-arrives-in-kyiv.html"
+    },
+    {
+      "title": "Радіо Свобода",
+      "url": "https://www.radiosvoboda.org/a/news/29270469.html"
+    },
+    {
+      "title": "Коли журналістика стає прикриттям. Розвідники з прескартами",
+      "url": "https://news.promedia.report/article/koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy"
+    }
+  ],
+  "updated": "2026-12-02"
+}
