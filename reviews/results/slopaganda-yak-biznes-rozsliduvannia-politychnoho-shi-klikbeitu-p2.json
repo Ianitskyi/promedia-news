@@ -1,0 +1,26 @@
+{
+  "slug": "slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu",
+  "kind": "article",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-01T20:37:39.665Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Стиль і подача першої версії: дрібні правки узгодження, русизм «вдають із себе», уточнення бази відсотків.",
+    "factCheck": [],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "ролики, що вдають із себе новинні випуски",
+        "problem": "калька",
+        "fix": "ролики, що імітують новинні випуски"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
