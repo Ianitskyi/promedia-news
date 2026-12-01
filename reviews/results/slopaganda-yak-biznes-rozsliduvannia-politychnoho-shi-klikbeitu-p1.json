@@ -1,0 +1,55 @@
+{
+  "slug": "slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-01T20:37:37.468Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Перша версія (до отримання PDF): цифри здебільшого правильні, але «платформи платять» подано сильніше, ніж дозволяли доступні джерела; твердження про Францію приписане звіту, хоча воно з franceinfo; бракувало коментаря Meta.",
+    "factCheck": [
+      {
+        "claim": "6601 акаунт, 962 тис. дописів, 4 млрд переглядів",
+        "status": "confirmed",
+        "evidence": "Influenth, Alliance4Europe",
+        "sourceUrl": "https://www.influenth.com/quatre-milliards-vues-slopaganda-youtube-facebook-tiktok-reset-tech/",
+        "fix": ""
+      },
+      {
+        "claim": "Франція — одна з найбільш атакованих країн «за даними дослідження»",
+        "status": "wrong",
+        "evidence": "Це оцінка franceinfo, а не звіту",
+        "sourceUrl": "",
+        "fix": "Атрибутувати franceinfo або дати цифру зі звіту"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "австралійська мовниця ABC",
+        "problem": "фемінітив до назви організації",
+        "fix": "австралійський суспільний мовник ABC"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Пом'якшити заголовок і лід щодо виплат платформ",
+        "why": "звіт фіксує монетизацію, а не суми виплат"
+      }
+    ],
+    "headlineOptions": [
+      "Слопаганда на продаж: розслідування Reset Tech про заробіток на політичних ШІ-фейках"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Обкладинка або сторінка звіту Reset Tech з підписом",
+        "whereInText": "обкладинка",
+        "sourceHint": "PDF звіту"
+      }
+    ]
+  }
+}
