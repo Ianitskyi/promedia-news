@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "journalism as a profession", "зарплати": "salaries", "довіра до медіа": "trust in media", "вигорання": "burnout", "кадрова криза": "staff shortages", "Накипіло": "Nakipelo",
   "Європейська федерація журналістів": "European Federation of Journalists", "Комітет захисту журналістів": "Committee to Protect Journalists", "НСЖУ": "NUJU", "журналістські організації": "journalists' organisations",
   "подкасти": "podcasts", "Педро Паскаль": "Pedro Pascal",
@@ -335,6 +336,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Центр протидії корупції": "Korruptsiyağa qarşı areket merkezi",
   "професія журналіста": "jurnalist mesleki", "зарплати": "maaşlar", "довіра до медіа": "mediyağa işanç", "вигорання": "yanıp tükenüv", "кадрова криза": "kadr krizisi", "Накипіло": "Nakipelo",
   "Європейська федерація журналістів": "Avropa jurnalistler federatsiyası", "Комітет захисту журналістів": "Jurnalistlerni qorçalav komiteti", "НСЖУ": "NSJU", "журналістські організації": "jurnalist teşkilâtları",
   "подкасти": "podkastlar", "Педро Паскаль": "Pedro Pascal",
@@ -588,6 +590,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "Journalistenberuf", "зарплати": "Gehälter", "довіра до медіа": "Vertrauen in Medien", "вигорання": "Burnout", "кадрова криза": "Personalmangel", "Накипіло": "Nakipelo",
   "Європейська федерація журналістів": "Europäische Journalisten-Föderation", "Комітет захисту журналістів": "Komitee zum Schutz von Journalisten", "НСЖУ": "NUJU", "журналістські організації": "Journalistenorganisationen",
   "подкасти": "Podcasts",
@@ -701,6 +704,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "zawód dziennikarza", "зарплати": "wynagrodzenia", "довіра до медіа": "zaufanie do mediów", "вигорання": "wypalenie zawodowe", "кадрова криза": "braki kadrowe", "Накипіло": "Nakipelo",
   "Європейська федерація журналістів": "Europejska Federacja Dziennikarzy", "Комітет захисту журналістів": "Komitet Ochrony Dziennikarzy", "НСЖУ": "NUJU", "журналістські організації": "organizacje dziennikarskie",
   "подкасти": "podcasty",
@@ -775,6 +779,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "métier de journaliste", "зарплати": "salaires", "довіра до медіа": "confiance dans les médias", "вигорання": "épuisement professionnel", "кадрова криза": "pénurie de personnel", "Накипіло": "Nakipelo",
   "Європейська федерація журналістів": "Fédération européenne des journalistes", "Комітет захисту журналістів": "Comité pour la protection des journalistes", "НСЖУ": "NUJU", "журналістські організації": "organisations de journalistes",
   "подкасти": "podcasts",

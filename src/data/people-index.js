@@ -1579,6 +1579,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "daria-kaleniuk",
+    "tag": "Дарія Каленюк",
+    "aliases": [
+      "Дар'я Каленюк",
+      "Дар’я Каленюк"
+    ],
+    "name": {
+      "uk": "Дарія Каленюк",
+      "en": "Daria Kaleniuk"
+    },
+    "role": {
+      "uk": "виконавча директорка Центру протидії корупції, блогерка",
+      "en": "Executive director of the Anti-Corruption Action Centre, blogger"
+    },
+    "summary": {
+      "uk": "Співзасновниця й виконавча директорка Центру протидії корупції; одна з найпомітніших громадських голосів України в антикорупційних темах.",
+      "en": "Co-founder and executive director of the Anti-Corruption Action Centre; one of Ukraine's most prominent civil society voices on anti-corruption."
+    }
+  },
+  {
     "slug": "david-bartlett",
     "tag": "Девід Бартлетт",
     "aliases": [],
