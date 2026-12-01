@@ -126,6 +126,8 @@ T = [
     ("Проєкти", "Projects", "Leyhalar"),
     ("Команда", "Team", "Komanda"),
     ("Заяви", "Statements", "Beyanatlar"),
+    ("Інтерв'ю Андрія Яніцького виданню «ДовгийПес» про розсилку ProMedia Report", "Andrii Ianitskyi's interview with the Ukrainian outlet DovhyiPes (LongDog) about the ProMedia Report newsletter", "Andrii Ianitskyiniñ ProMedia Report bülteni aqqında «DovhyiPes» neşirine bergen intervyusı"),
+    ("«Ніби кава у кафе»", "“Like coffee at a café”", "«Kafedeki qave kibi»"),
 ]
 
 # German, in the same order as T (26.11.2026). Machine-assisted translation, matched to the English column.
@@ -197,6 +199,8 @@ DE = [
     "Projekte",
     "Team",
     "Stellungnahmen",
+    "Interview von Andrii Ianitskyi mit dem ukrainischen Medium DovhyiPes (LongDog) über den Newsletter ProMedia Report",
+    "„Wie Kaffee im Café“",
 ]
 
 # Polish, in the same order as T (29.11.2026). Polish rules: CLAUDE_CODE_NEWS_EDITING.md, «Польська версія»
@@ -269,6 +273,8 @@ PL = [
     'Projekty',
     'Zespół',
     'Oświadczenia',
+    'Andrii Ianitskyi – wywiad dla ukraińskiego medium DovhyiPes (LongDog) o newsletterze ProMedia Report',
+    '„Jak kawa w kawiarni”',
 ]
 
 # French, in the same order as T (30.11.2026). Rules: CLAUDE_CODE_NEWS_EDITING.md, «Французька версія»
@@ -341,6 +347,8 @@ FR = [
     'Projets',
     'Équipe',
     'Déclarations',
+    'Andrii Ianitskyi – entretien avec le média ukrainien DovhyiPes (LongDog) sur la newsletter ProMedia Report',
+    '« Comme un café au bistrot »',
 ]
 
 assert len(DE) == len(T), (len(DE), len(T))
