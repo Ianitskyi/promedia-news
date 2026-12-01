@@ -1280,6 +1280,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "volodymyr-kadyhrob",
+    "tag": "Володимир Кадигроб",
+    "aliases": [
+      "Volodymyr Kadyhrob"
+    ],
+    "name": {
+      "uk": "Володимир Кадигроб",
+      "en": "Volodymyr Kadygrob"
+    },
+    "role": {
+      "uk": "видавець документального проєкту Living the War",
+      "en": "Publisher of the documentary project Living the War"
+    },
+    "summary": {
+      "uk": "Видавець незалежного документального проєкту Living the War, який збирає історії та візуальні свідчення війни Росії проти України.",
+      "en": "Publisher of the independent documentary project Living the War, which collects stories and visual testimonies of Russia's war against Ukraine."
+    }
+  },
+  {
     "slug": "volodymyr-torbich",
     "tag": "Володимир Торбіч",
     "aliases": [],
@@ -3096,6 +3115,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Представляє медіарегулятора на Сумщині: моніторить місцеві медіа, працює з громадами прикордоння й протидіє російській дезінформації в регіоні.",
       "en": "Represents Ukraine's media regulator in Sumy region: monitors local media, works with border communities and counters Russian disinformation in the region."
+    }
+  },
+  {
+    "slug": "lea-glob",
+    "tag": "Леа Глоб",
+    "aliases": [
+      "Леа Ґлоб"
+    ],
+    "name": {
+      "uk": "Леа Глоб",
+      "en": "Lea Glob"
+    },
+    "role": {
+      "uk": "данська режисерка-документалістка",
+      "en": "Danish documentary director"
+    },
+    "summary": {
+      "uk": "Данська режисерка й операторка документального кіно, авторка фільму «Аполонія, Аполонія», що здобув нагороду за найкращий фільм на IDFA 2022.",
+      "en": "Danish documentary director and cinematographer whose film Apolonia, Apolonia won Best Film at IDFA 2022."
     }
   },
   {

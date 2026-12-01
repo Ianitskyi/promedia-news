@@ -1,0 +1,58 @@
+{
+ "slug": "lea-glob",
+ "group": "intl",
+ "country": "Данія",
+ "kind": "other",
+ "name": {
+  "uk": "Леа Глоб",
+  "en": "Lea Glob"
+ },
+ "sort": {
+  "uk": "Глоб Леа",
+  "en": "Glob Lea"
+ },
+ "aliases": [
+  "Леа Ґлоб"
+ ],
+ "role": {
+  "uk": "данська режисерка-документалістка",
+  "en": "Danish documentary director"
+ },
+ "summary": {
+  "uk": "Данська режисерка й операторка документального кіно, авторка фільму «Аполонія, Аполонія», що здобув нагороду за найкращий фільм на IDFA 2022.",
+  "en": "Danish documentary director and cinematographer whose film Apolonia, Apolonia won Best Film at IDFA 2022."
+ },
+ "bio": {
+  "uk": "Леа Глоб — данська режисерка та операторка документального кіно. 2011 року закінчила документальну програму Національної кіношколи Данії.\n\nРазом із бразильською режисеркою Петрою Костою зняла фільм «Ольмо і чайка» (Olmo and the Seagull), який 2014 року отримав нагороду Nordic Dox Award на фестивалі CPH:DOX. Її перший сольний повнометражний фільм «Аполонія, Аполонія» (Apolonia, Apolonia) про французьку художницю Аполонію Сокол 2022 року здобув нагороду за найкращий фільм у міжнародному конкурсі фестивалю IDFA в Амстердамі, а згодом — нагороду за найкращий північний документальний фільм на кінофестивалі в Гетеборзі.\n\nУ грудні 2026 року пані Леа стала наставницею молодих документалістів у проєкті Living the War, які знімуть короткий фільм про зиму в Києві.",
+  "en": "Lea Glob is a Danish documentary director and cinematographer. She graduated from the documentary programme of the National Film School of Denmark in 2011.\n\nWith Brazilian director Petra Costa she made Olmo and the Seagull, which won the Nordic Dox Award at CPH:DOX in 2014. Her first solo feature, Apolonia, Apolonia, about French painter Apolonia Sokol, won the IDFA Award for Best Film in the International Competition in Amsterdam in 2022 and later the Best Nordic Documentary award at the Göteborg Film Festival.\n\nIn December 2026 she became a mentor of young documentary filmmakers in the Living the War project, who will make a short film about winter in Kyiv."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Данія"
+  ],
+  [
+   "Відомий фільм",
+   "«Аполонія, Аполонія» (2022)"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Danish Film Institute: Lea Glob",
+   "url": "https://www.dfi.dk/en/viden-om-film/filmdatabasen/person/lea-glob"
+  },
+  {
+   "title": "DFI: 'Apolonia, Apolonia' wins at IDFA",
+   "url": "https://www.dfi.dk/en/node/67981"
+  },
+  {
+   "title": "IDFA: Apolonia, Apolonia",
+   "url": "https://idfa.nl/en/film/959c4251-cdcd-4ca0-b585-bb0502786f03/apolonia-apolonia"
+  },
+  {
+   "title": "European Film Academy: Apolonia, Apolonia",
+   "url": "https://vod.europeanfilmacademy.org/videos/apolonia-apolonia"
+  }
+ ],
+ "updated": "2026-12-01"
+}

@@ -1,0 +1,54 @@
+{
+ "slug": "volodymyr-kadyhrob",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Володимир Кадигроб",
+  "en": "Volodymyr Kadygrob"
+ },
+ "sort": {
+  "uk": "Кадигроб Володимир",
+  "en": "Kadygrob Volodymyr"
+ },
+ "aliases": [
+  "Volodymyr Kadyhrob"
+ ],
+ "role": {
+  "uk": "видавець документального проєкту Living the War",
+  "en": "Publisher of the documentary project Living the War"
+ },
+ "summary": {
+  "uk": "Видавець незалежного документального проєкту Living the War, який збирає історії та візуальні свідчення війни Росії проти України.",
+  "en": "Publisher of the independent documentary project Living the War, which collects stories and visual testimonies of Russia's war against Ukraine."
+ },
+ "bio": {
+  "uk": "Володимир Кадигроб — видавець незалежного неприбуткового документального проєкту Living the War («Жити війною»), заснованого в Києві в травні 2022 року. Проєкт видає англомовну серію книжок, онлайн-журнал і влаштовує фотовиставки про життя в Україні під час повномасштабної війни.\n\nУ листопаді 2025 року пан Володимир в інтерв'ю Kyiv Post розповідав, як проєкт фіксує досвід дітей, цивільних в окупації, мобілізованих і громад, змінених війною. У грудні 2026 року Living the War оголосив набір молодих документалістів для короткого фільму про зиму в Києві.",
+  "en": "Volodymyr Kadygrob is the publisher of Living the War, an independent non-profit documentary project founded in Kyiv in May 2022. The project publishes an English-language book series and an online journal and organises photo exhibitions about life in Ukraine during the full-scale war.\n\nIn a November 2025 interview with Kyiv Post he spoke about how the project records the experiences of children, civilians under occupation, mobilised soldiers and communities transformed by the war. In December 2026 Living the War opened a call for young documentary filmmakers to make a short film about winter in Kyiv."
+ },
+ "facts": [
+  [
+   "Проєкт",
+   "Living the War"
+  ],
+  [
+   "Посада",
+   "видавець"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Kyiv Post: Living the War — interview with Volodymyr Kadygrob (Off The Record)",
+   "url": "https://www.kyivpost.com/videos/64726"
+  },
+  {
+   "title": "Living the War: Open Call (UA)",
+   "url": "https://livingthewar.media/?page_id=1918"
+  },
+  {
+   "title": "Living the War",
+   "url": "https://livingthewar.media/"
+  }
+ ],
+ "updated": "2026-12-01"
+}
