@@ -36,14 +36,9 @@
     ]
   ],
   "photo": {
-    "wiki": [
-      "en:Daria Kaleniuk",
-      "uk:Дар'я Каленюк"
-    ],
-    "check": [
-      "Kaleniuk",
-      "Каленюк"
-    ]
+    "url": "https://news.promedia.report/img/news/daria-kaleniuk-wsf-square.jpg",
+    "sourceName": "Warsaw Security Forum",
+    "sourceUrl": "https://warsawsecurityforum.org/profile/daria-kaleniuk-2021/"
   },
   "sources": [
     {

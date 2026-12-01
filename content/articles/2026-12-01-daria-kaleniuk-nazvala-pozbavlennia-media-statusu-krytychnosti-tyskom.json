@@ -31,15 +31,15 @@
     "Севгіль Мусаєва"
   ],
   "cover": {
-    "url": "/img/news/minkult-tablychka-novynarnia.jpg",
-    "alt": "Табличка «Україна. Міністерство культури» біля входу до будівлі міністерства",
+    "url": "/img/news/daria-kaleniuk-wsf.jpg",
+    "alt": "Дарія Каленюк",
     "caption": {
-      "uk": "Табличка біля входу до Міністерства культури України. Фото: Новинарня.",
-      "en": "The sign at the entrance to Ukraine's Ministry of Culture. Photo: Novynarnia.",
-      "crh": "Ukraina Medeniyet nazirliginiñ kirişindeki levha. Foto: Novınarnia.",
-      "de": "Schild am Eingang des ukrainischen Kulturministeriums. Foto: Novynarnia.",
-      "pl": "Tablica przy wejściu do ukraińskiego Ministerstwa Kultury. Fot. Novynarnia.",
-      "fr": "La plaque à l’entrée du ministère ukrainien de la Culture. Photo : Novynarnia."
+      "uk": "Дарія Каленюк. Фото: Варшавський безпековий форум (Warsaw Security Forum).",
+      "en": "Daria Kaleniuk. Photo: Warsaw Security Forum.",
+      "crh": "Daria Kaleniuk. Foto: Varşava telükesizlik forumı (Warsaw Security Forum).",
+      "de": "Daria Kaleniuk. Foto: Warsaw Security Forum.",
+      "pl": "Daria Kaleniuk. Fot. Warsaw Security Forum.",
+      "fr": "Daria Kaleniuk. Photo : Warsaw Security Forum."
     }
   },
   "relatedMediaIds": [
@@ -49,5 +49,6 @@
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "image",
-  "revision": "2026-12-01-persha-publikatsiia"
+  "revision": "2026-12-01-foto-kaleniuk",
+  "coverRevision": "2026-12-01-foto-kaleniuk"
 }
