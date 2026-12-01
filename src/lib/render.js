@@ -397,6 +397,7 @@ const TAG_LABELS_CRH = {
   "цифровізація": "raqamlaştıruv",
   "Збройні сили України": "Ukraina Silâlı Quvetleri",
   "Німеччина": "Almaniya",
+  "Франція": "Frantsiya",
   "Норвегія": "Norvegiya",
   "Кропивницький": "Kropyvnytskyi",
   "Доступ. Медіа": "Dostup. Media",

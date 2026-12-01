@@ -1,0 +1,46 @@
+{
+  "slug": "sait-promedia-teper-dostupnyi-frantsuzkoiu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Repo not attached at review time; independent Claude agent reviewed",
+  "reviewedAt": "2026-12-01T20:11:00.000Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти підтверджено: promedia.report/fr/, news/fr, about/fr, projects/fr працюють французькою (lang=fr); hreflang — шість мов; позначка про переклад ШІ є; Атлас, Карта, «Люди», Рейтинг ведуть на /en/; посилання на попередні релізи працюють. Виправлено: рід «запустило», перша згадка ГО «ПроМедіа» (ProMedia), повтор в описі, канцелярит «позначено відповідно», формулювання-гарантії.",
+    "factCheck": [
+      {
+        "claim": "Французькою доступні головна, новини, «Про нас», проєкти",
+        "status": "correct",
+        "evidence": "Сторінки /fr/ віддають 200, lang=fr",
+        "sourceUrl": "https://about.promedia.report/fr/",
+        "fix": ""
+      },
+      {
+        "claim": "Шоста мова сайту",
+        "status": "correct",
+        "evidence": "hreflang: uk, en, crh, de, pl, fr",
+        "sourceUrl": "https://promedia.report/fr/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      "«позначено відповідно» → «є позначка про це»"
+    ],
+    "houseRules": [
+      "Перша згадка — ГО «ПроМедіа» (ProMedia)",
+      "Середній рід за ProMedia, як у попередніх релізах"
+    ],
+    "presentation": [
+      "Не повторювати тезу маркера в описі"
+    ],
+    "headlineOptions": [
+      "Сайт ГО «ПроМедіа» тепер доступний французькою"
+    ],
+    "illustration": [
+      "Скриншот французької сторінки з відкритим списком мов"
+    ]
+  }
+}
