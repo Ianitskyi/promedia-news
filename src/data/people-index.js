@@ -35,6 +35,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "aleksandra-atanasova",
+    "tag": "Александра Атанасова",
+    "aliases": [
+      "Олександра Атанасова"
+    ],
+    "name": {
+      "uk": "Александра Атанасова",
+      "en": "Aleksandra Atanasova"
+    },
+    "role": {
+      "uk": "провідна дослідниця Reset Tech у сфері розслідувань на основі відкритих джерел (OSINT)",
+      "en": "lead open-source intelligence (OSINT) researcher at Reset Tech"
+    },
+    "summary": {
+      "uk": "Дослідниця Reset Tech, авторка розслідувань про іноземні інформаційні операції, шахрайську рекламу та монетизований ШІ-клікбейт у соцмережах.",
+      "en": "Reset Tech researcher who investigates foreign influence operations, scam advertising and monetized AI clickbait on social media."
+    }
+  },
+  {
     "slug": "alican-uludag",
     "tag": "Алиджан Улудаг",
     "aliases": [

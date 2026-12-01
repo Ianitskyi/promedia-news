@@ -1,0 +1,63 @@
+{
+  "slug": "aleksandra-atanasova",
+  "group": "intl",
+  "country": "Бельгія",
+  "kind": "expert",
+  "name": {
+    "uk": "Александра Атанасова",
+    "en": "Aleksandra Atanasova"
+  },
+  "sort": {
+    "uk": "Атанасова Александра",
+    "en": "Atanasova Aleksandra"
+  },
+  "aliases": [
+    "Олександра Атанасова"
+  ],
+  "role": {
+    "uk": "провідна дослідниця Reset Tech у сфері розслідувань на основі відкритих джерел (OSINT)",
+    "en": "lead open-source intelligence (OSINT) researcher at Reset Tech"
+  },
+  "summary": {
+    "uk": "Дослідниця Reset Tech, авторка розслідувань про іноземні інформаційні операції, шахрайську рекламу та монетизований ШІ-клікбейт у соцмережах.",
+    "en": "Reset Tech researcher who investigates foreign influence operations, scam advertising and monetized AI clickbait on social media."
+  },
+  "bio": {
+    "uk": "Александра Атанасова очолює розслідування на основі відкритих джерел (OSINT) у Reset Tech — громадській організації, яка виступає за безпечніші для людей правила в технологіях. Вона вивчає іноземні інформаційні операції, онлайн-шахрайство та скоординовані кампанії в соцмережах.\n\nДо Reset Tech вона працювала консультанткою з цифрового маркетингу для урядів, інституцій ЄС і приватних компаній.\n\nРазом з організацією CheckFirst вона досліджувала проросійську кампанію «Операція Перевантаження» (Operation Overload), яка атакує медіа й фактчекерів. 2026 року вийшов її звіт «Monetized Slopaganda» про те, як програми монетизації YouTube, Facebook і TikTok живлять індустрію політичного ШІ-клікбейту та фейкових медіа."
+  },
+  "facts": [
+    [
+      "Місце роботи",
+      "Reset Tech"
+    ],
+    [
+      "Сфера",
+      "розслідування на основі відкритих джерел (OSINT)"
+    ],
+    [
+      "Звіт",
+      "Monetized Slopaganda (2026)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Atanasova"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Reset Tech: Monetized Slopaganda (9 вересня 2026)",
+      "url": "https://www.reset.tech/resources/monetized-slopaganda-research-report/"
+    },
+    {
+      "title": "EU DisinfoLab: Operation Overload — smarter, bolder, powered by AI (вебінар)",
+      "url": "https://www.disinfo.eu/?p=50777"
+    },
+    {
+      "title": "Слопаганда як бізнес. Розслідування політичного ШІ-клікбейту",
+      "url": "https://news.promedia.report/article/slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu"
+    }
+  ],
+  "updated": "2026-12-01"
+}
