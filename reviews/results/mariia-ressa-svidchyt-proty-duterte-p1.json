@@ -1,0 +1,221 @@
+{
+  "slug": "mariia-ressa-svidchyt-proty-duterte",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-01T11:46:32.470Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактично текст точний: дата свідчень (вівторок, 1 грудня 2026), «перша з приблизно 100 свідків», суддя Джоанна Корнер, формулювання обвинувачень і період (листопад 2011 – березень 2019), арешт у березні 2025, вік 81, цифри 6252 / до 30 тис., цитата 2015 року і клопотання захисту підтверджуються джерелами. Фактичних помилок не знайдено, але є неточності атрибуції: цифри загиблих стоять після посилання на HRW, хоча взяті з Al Jazeera (HRW цифр не наводить); тривалість свідчень приписано AFP, а це дані Rolling Stone Philippines; Карлоса Конде слід назвати точніше — комісар і речник Комісії правди. Порушено кілька правил редакції: немає маркера ==…==, після першої згадки не використано «пані/пан + ім'я», немає фемінітива в «свідка-експерта», при першій згадці Марії Ресси бракує її найвищої посади (засновниця й генеральна директорка Rappler). Ліцензію фото з Wikimedia Commons перевірити не вдалося: сервер відмовив в автоматичному доступі, тож редакторові треба перевірити її вручну.",
+    "factCheck": [
+      {
+        "claim": "Ресса свідчила у вівторок, 1 грудня, і стала першою з приблизно сотні свідків обвинувачення",
+        "status": "confirmed",
+        "evidence": "AFP/Philstar (1 грудня 2026): Ресса виступила у вівторок як перша з «about 100 witnesses», яких обвинувачення планує викликати. Rolling Stone Philippines помилково пише «Tuesday, December 2», тож дату з нього не брати.",
+        "sourceUrl": "https://www.philstar.com/headlines/2026/12/01/2573944/nobel-peace-prize-winner-ressa-gives-evidence-duterte-icc-trial",
+        "fix": ""
+      },
+      {
+        "claim": "Головуюча суддя Джоанна Корнер представила Рессу як свідка-експерта",
+        "status": "confirmed",
+        "evidence": "GMA News: «Presiding judge Joanna Korner identified Maria Ressa as an expert witness». Раніше Рессу позначали як свідка P-1302.",
+        "sourceUrl": "https://www.gmanetwork.com/news/topstories/nation/1011343/maria-ressa-takes-witness-stand-for-prosecution-in-duterte-icc-trial/story/",
+        "fix": "Додати фемінітив: «як свідкиню-експертку»."
+      },
+      {
+        "claim": "Обвинувачення запросило її і як свідка фактів, і як фахівчиню з теми",
+        "status": "confirmed",
+        "evidence": "Rolling Stone Philippines: прокуратура «invited Ressa as a fact-based witness and subject matter expert».",
+        "sourceUrl": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/maria-ressa-first-witness-duterte-icc-trial/",
+        "fix": "Краще «і як свідкиню фактів, і як експертку з теми»."
+      },
+      {
+        "claim": "Процес почався 30 листопада, Дутерте (81 рік) не визнав себе винним, його заарештували й передали до Гааги в березні 2025 року",
+        "status": "confirmed",
+        "evidence": "Al Jazeera: суд розпочався в понеділок, 30 листопада 2026; Дутерте 81 рік; не визнав провини; заарештований і переданий до МКС у березні 2025.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
+        "fix": ""
+      },
+      {
+        "claim": "Три епізоди злочинів проти людяності — убивства й замахи на вбивства, листопад 2011 – березень 2019, коли він був мером Давао, а згодом президентом",
+        "status": "confirmed",
+        "evidence": "HRW: «three counts of crimes against humanity of murder and attempted murder», «between November 2011 and March 2019», «when he was mayor of Davao City and then president». Al Jazeera подає інший проміжок (2013–2018), тож варто триматися формулювання HRW, як і зроблено.",
+        "sourceUrl": "https://www.hrw.org/news/2026/11/30/icc-trial-of-philippine-ex-president-duterte-opens",
+        "fix": "Можна уточнити: «тобто вбивство й замах на вбивство як злочини проти людяності»."
+      },
+      {
+        "claim": "Правоохоронці Філіппін визнають 6252 загиблих, правозахисники оцінюють кількість жертв до 30 тисяч",
+        "status": "confirmed",
+        "evidence": "Цифри є в Al Jazeera («Philippine law enforcement agencies have acknowledged 6,252 deaths»; «as many as 30,000»). У HRW, після посилання на який стоїть це речення, цих цифр немає.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/11/30/ex-philippine-leader-duterte-pleads-not-guilty-at-icc-trial",
+        "fix": "Атрибутувати Al Jazeera без повторного посилання в абзаці: «За даними Al Jazeera, філіппінські правоохоронні органи визнають 6252 загиблих, а правозахисники оцінюють кількість жертв у 30 тисяч»."
+      },
+      {
+        "claim": "Інтерв'ю 2015 року: «Мушу визнати, я вбивав»",
+        "status": "confirmed",
+        "evidence": "Rolling Stone Philippines: Дутерте сказав Рессі «I must admit I have killed». Переклад точний.",
+        "sourceUrl": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/maria-ressa-first-witness-duterte-icc-trial/",
+        "fix": ""
+      },
+      {
+        "claim": "Ресса посилатиметься на серії Rappler про вбивства й перетворення інтернету на зброю",
+        "status": "confirmed",
+        "evidence": "Rolling Stone Philippines називає Impunity Series, розслідування «Demon of Delpan», серію «Weaponization of the Internet», дані про вбивства та статтю «Duterte, his 6 contradictions and planned dictatorship».",
+        "sourceUrl": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/maria-ressa-first-witness-duterte-icc-trial/",
+        "fix": "За бажання назвати серії: «Безкарність» (Impunity) та «Інтернет як зброя»."
+      },
+      {
+        "claim": "Ресса свідчитиме до четверга чи п'ятниці, її допитуватимуть обидві сторони",
+        "status": "confirmed",
+        "evidence": "Це дані Rolling Stone Philippines, а не AFP. AFP про тривалість свідчень не пише.",
+        "sourceUrl": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/maria-ressa-first-witness-duterte-icc-trial/",
+        "fix": "Атрибутувати Rolling Stone Philippines, а «пише AFP» залишити лише для речення про клопотання захисту."
+      },
+      {
+        "claim": "Адвокат Дутерте просив закрити справу: її мають розглядати за філіппінським правом, а вбивства не відповідають ознакам злочинів проти людяності",
+        "status": "confirmed",
+        "evidence": "AFP/Philstar: захист заявив, що справу треба розглядати за національним правом і що вона «doesn't meet the threshold for crimes against humanity».",
+        "sourceUrl": "https://www.philstar.com/headlines/2026/12/01/2573944/nobel-peace-prize-winner-ressa-gives-evidence-duterte-icc-trial",
+        "fix": "Точніше: «справа не досягає порогу злочинів проти людяності»."
+      },
+      {
+        "claim": "Цитати із заяви Rappler («на власному досвіді знає наслідки погроз, залякування й цькування», «фізичної небезпеки для наших працівників», падіння довіри до вільної преси)",
+        "status": "confirmed",
+        "evidence": "Rolling Stone Philippines: «As founder and CEO of Rappler, Maria knows firsthand the effects of Duterte’s threats, intimidation, and vilification…», «They resulted in physical danger for our staff», «contributed to diminishing trust in the work of a free press». Там же сказано про судові процеси, які виснажували ресурси редакції.",
+        "sourceUrl": "https://rollingstonephilippines.com/state-of-affairs/philippine-politics/maria-ressa-first-witness-duterte-icc-trial/",
+        "fix": "«Керівниця» → «генеральна директорка» (CEO). Можна додати про судові процеси, що забирали ресурси на розслідування."
+      },
+      {
+        "claim": "Democracy Now! представляє Карлоса Конде як члена Комісії правди; він сказав, що Дутерте «цілився й у журналістів», зокрема в Марію Рессу, і намагався закривати медіа",
+        "status": "confirmed",
+        "evidence": "Democracy Now!: «commissioner and spokesperson for the Philippine Truth Commission», колишній журналіст і старший дослідник азійського відділу HRW. Цитата: «trained his guns on journalists, particularly… Maria Ressa, and tried to close down outlets»; також: «did successfully close down the biggest TV network in the Philippines» (ABS-CBN).",
+        "sourceUrl": "https://www.democracynow.org/2026/11/30/rodrigo_duterte_trial_icc",
+        "fix": "Написати «комісар і речник філіппінської Комісії правди, колишній журналіст і дослідник Human Rights Watch». Варто додати, що Дутерте таки закрив найбільшу телемережу країни."
+      },
+      {
+        "claim": "Фото обкладинки: «2025-10-19 Buchmesse Maria Ressa (4).jpg», Франкфуртський книжковий ярмарок, жовтень 2025",
+        "status": "unverifiable",
+        "evidence": "Сторінка файлу на Commons не відкрилася: сервер відмовив в автоматичному доступі (HTTP 429). Обставини правдоподібні: ярмарок 2025 року тривав до 19 жовтня, Філіппіни були почесним гостем, а Ресса виступала на кількох сесіях (зокрема з Єнсом Столтенбергом).",
+        "sourceUrl": "https://www.buchmesse.de/en/timetable/session/maria-ressa-jens-stoltenberg-security-policy-and-human-rights",
+        "fix": "Перед публікацією вручну перевірити на сторінці файлу ліцензію (CC BY-SA тощо) та автора і вказати в підписі: «Фото: [автор] / Wikimedia Commons, [ліцензія]»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "оцінюють кількість жертв у до 30 тисяч",
+        "problem": "Незграбне поєднання прийменників «у до».",
+        "fix": "«…оцінюють кількість жертв у 30 тисяч» або «…кажуть про 30 тисяч загиблих»."
+      },
+      {
+        "fragment": "Йому інкримінують три епізоди злочинів проти людяності — убивства й замахи на вбивства, які, за версією обвинувачення, скоєно, коли він був мером міста Давао, а згодом президентом, з листопада 2011 до березня 2019 року",
+        "problem": "Задовге речення з безособовою формою «скоєно» і канцеляритом «інкримінують».",
+        "fix": "«Його обвинувачують у трьох злочинах проти людяності — убивствах і замахах на вбивство. За версією прокуратури, їх скоєно з листопада 2011 до березня 2019 року, коли він був мером Давао, а згодом президентом, пише Human Rights Watch»."
+      },
+      {
+        "fragment": "вбивства не відповідають ознакам злочинів проти людяності",
+        "problem": "Неточно передано юридичну думку захисту (у джерелі йдеться про поріг).",
+        "fix": "«…справа не досягає порогу злочинів проти людяності»."
+      },
+      {
+        "fragment": "Очікується, що вона посилатиметься",
+        "problem": "Безособова конструкція без атрибуції.",
+        "fix": "«Як пише Rolling Stone Philippines, вона посилатиметься…» (і прибрати повторне «як нагадує Rolling Stone Philippines» у наступному реченні)."
+      },
+      {
+        "fragment": "[розповів](...) він в ефірі",
+        "problem": "Дієслово з посиланням стоїть у кінці довгого речення, і виходить повтор «За його словами… розповів він».",
+        "fix": "«В ефірі Democracy Now! він розповів, що колишній президент „цілився й у журналістів“…»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "При першій згадці — жирним і з найвищою посадою",
+        "fragment": "філіппінська журналістка й лауреатка Нобелівської премії миру **Марія Ресса**",
+        "fix": "«…лауреатка Нобелівської премії миру, засновниця й генеральна директорка філіппінського видання Rappler **Марія Ресса**». Rappler пояснити при першій згадці."
+      },
+      {
+        "rule": "Далі — «пані/пан + ім'я»",
+        "fragment": "представила Рессу як свідка-експерта; Ресса свідчитиме; 81-річний Дутерте",
+        "fix": "Після першої згадки: «пані Марія», «пан Родріго»; суддю — «пані Джоанна», Конде — «пан Карлос»."
+      },
+      {
+        "rule": "Фемінітиви",
+        "fragment": "як свідка-експерта",
+        "fix": "«як свідкиню-експертку»."
+      },
+      {
+        "rule": "Одна ключова думка або цитата виділена маркером ==…==",
+        "fragment": "«Мушу визнати, я вбивав»",
+        "fix": "Виділити: ==«Мушу визнати, я вбивав»== або цитату Rappler про фізичну небезпеку для працівників."
+      },
+      {
+        "rule": "Джерело називаємо в реченні; дані — тому, хто їх подає",
+        "fragment": "Ідеться про так звану війну з наркотиками: правоохоронці Філіппін визнають 6252 загиблих",
+        "fix": "Додати «за даними Al Jazeera» (без повторного посилання, бо Al Jazeera вже має посилання в цьому абзаці)."
+      },
+      {
+        "rule": "Іноземні організації — з поясненням при першій згадці",
+        "fragment": "Видання [Rolling Stone Philippines]; Democracy Now!; Rappler",
+        "fix": "Коротко пояснити: «філіппінська версія журналу Rolling Stone», «американська незалежна програма новин Democracy Now!», «філіппінське онлайн-видання Rappler»."
+      },
+      {
+        "rule": "Технічні примітки (підпис фото) — наприкінці після лінії, курсивом",
+        "fragment": "---",
+        "fix": "Додати у футер підпис обкладинки з автором і ліцензією: «*Фото: [автор] / Wikimedia Commons, [ліцензія]*»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У лиді пояснити, чому це важливо для «медіа про медіа»: першою свідкинею у справі проти колишнього президента стала журналістка, на яку він сам тиснув.",
+        "why": "Так новина стає зрозумілою міжнародній аудиторії й одразу показує медійний кут."
+      },
+      {
+        "suggestion": "Додати контекст: 84 епізоди вбивств, які обвинувачення обрало як приклади «широкомасштабного й систематичного нападу» (AFP); процес триватиме роками; до 18 грудня обвинувачення представить щонайменше п'ятьох свідків (GMA).",
+        "why": "Читач бачить масштаб справи й розуміє, що буде далі."
+      },
+      {
+        "suggestion": "У блоці про Конде згадати, що за Дутерте закрили найбільшу телемережу країни ABS-CBN (цитата з Democracy Now!).",
+        "why": "Це конкретний факт тиску на медіа, головна тема ProMedia."
+      },
+      {
+        "suggestion": "Коротко нагадати, за що Ресса отримала Нобелівську премію миру 2021 року (разом із Дмитром Муратовим, за захист свободи слова).",
+        "why": "Іноземному читачеві й тим, хто не стежить за темою, потрібен такий контекст."
+      }
+    ],
+    "headlineOptions": [
+      "Нобелівська лауреатка Марія Ресса стала першою свідкинею на процесі Дутерте в Гаазі",
+      "«Мушу визнати, я вбивав»: Марія Ресса свідчить проти Дутерте в Міжнародному кримінальному суді",
+      "Журналістка, яку цькував Дутерте, першою свідчить проти нього в Гаазі",
+      "Марія Ресса відкрила свідчення обвинувачення на процесі Дутерте в МКС"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Марії Ресси (обкладинка): «2025-10-19 Buchmesse Maria Ressa (4).jpg», Франкфуртський книжковий ярмарок, жовтень 2025",
+        "whereInText": "Обкладинка / біля першого абзацу",
+        "sourceHint": "Wikimedia Commons: перед публікацією вручну перевірити ліцензію та автора, бо автоматично перевірити не вдалося; підпис з автором і ліцензією."
+      },
+      {
+        "type": "video",
+        "what": "Запис засідання МКС 1 грудня зі свідченнями Ресси (фрагмент)",
+        "whereInText": "Після розділу «Свідкиня-експертка», не впритул до фото",
+        "sourceHint": "Офіційний YouTube-канал Міжнародного кримінального суду (IntlCriminalCourt): трансляції засідань у справі Дутерте."
+      },
+      {
+        "type": "photo",
+        "what": "Фото із зали суду: Ресса на місці свідка або Дутерте на засіданні 30 листопада",
+        "whereInText": "Біля другого абзацу (початок процесу)",
+        "sourceHint": "Офіційний Flickr МКС (ICC-CPI) із зазначенням «Фото: ICC-CPI»; перевірити умови використання."
+      },
+      {
+        "type": "embed",
+        "what": "Фрагмент ефіру Democracy Now! з Карлосом Конде",
+        "whereInText": "Останній абзац",
+        "sourceHint": "Сторінка Democracy Now! (матеріали поширюються за CC BY-NC-ND) або їхній YouTube-канал."
+      }
+    ]
+  }
+}
