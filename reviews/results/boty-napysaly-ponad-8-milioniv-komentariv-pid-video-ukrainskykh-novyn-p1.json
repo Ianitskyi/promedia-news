@@ -1,0 +1,97 @@
+{
+  "slug": "boty-napysaly-ponad-8-milioniv-komentariv-pid-video-ukrainskykh-novyn",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Repo not attached at review time; independent Claude agent reviewed",
+  "reviewedAt": "2026-12-01T19:22:58.195Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Числа здебільшого збігаються з дослідженням Texty.org.ua. Потрібні точніші формулювання: бот «завжди намагається» написати першим; більшість деструктивних коментарів пишуть живі люди; роль мовної моделі; акаунт — бот, якщо відповідає хоча б одній ознаці. «Кожен дев'ятий» не сходиться з 8 млн із 94 млн. Додати баланс про антиросійські коментарі ботів.",
+    "factCheck": [
+      {
+        "claim": "@Vasiliy_Moraitis завжди першим пише «Вперёд, Россия!»",
+        "status": "wrong",
+        "evidence": "У статті: завжди старається якомога раніше написати",
+        "sourceUrl": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/",
+        "fix": "завжди намагається якомога раніше написати"
+      },
+      {
+        "claim": "частину деструктивних коментарів пишуть живі люди",
+        "status": "wrong",
+        "evidence": "У статті: більшість коментарів, зокрема деструктивних, пишуть живі люди",
+        "sourceUrl": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/",
+        "fix": "більшість коментарів, зокрема й деструктивних"
+      },
+      {
+        "claim": "автори визнають, що оцінка не абсолютно точна",
+        "status": "unverifiable",
+        "evidence": "Такого застереження в тексті немає",
+        "sourceUrl": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/",
+        "fix": "прибрати"
+      },
+      {
+        "claim": "кожен дев'ятий коментар",
+        "status": "doubtful",
+        "evidence": "8 млн із 94 млн — близько 8,5%",
+        "sourceUrl": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/",
+        "fix": "прибрати"
+      },
+      {
+        "claim": "мовна модель розмітила теми, журналісти перевірили вручну",
+        "status": "doubtful",
+        "evidence": "Вручну перевіряли запропоновані моделлю наративи",
+        "sourceUrl": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/",
+        "fix": "уточнити"
+      },
+      {
+        "claim": "94 млн, 116 каналів, 25 каналів, 1%, 42 тис., 8 млн, 68%, 56%, майже кожне третє, 329, 68 із 78 / 13 ботів",
+        "status": "confirmed",
+        "evidence": "Збігається з дослідженням",
+        "sourceUrl": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "створюють ілюзію широкої підтримки певних поглядів",
+        "likelySource": "Texty.org.ua",
+        "kind": "close_paraphrase",
+        "fix": "перефразувати й подати як позицію авторів"
+      }
+    ],
+    "style": [
+      {
+        "fragment": "деструктивний коментар",
+        "problem": "термін без пояснення",
+        "fix": "пояснити або подати як оцінку дослідників"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "атрибуція оцінок",
+        "fragment": "лід",
+        "fix": "додати «за підрахунками Texty.org.ua»"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "додати, що серед коментарів ботів були й антиросійські (46 проти 19)",
+        "why": "баланс"
+      }
+    ],
+    "headlineOptions": [
+      "Боти написали понад 8 мільйонів коментарів під відео українських каналів на YouTube",
+      "YouTube видалив лише 329 із 42 тисяч виявлених ботів у коментарях"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "обкладинка дослідження Texty.org.ua (CC BY 4.0)",
+        "whereInText": "обкладинка",
+        "sourceHint": "texty.org.ua"
+      }
+    ]
+  }
+}
