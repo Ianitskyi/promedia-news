@@ -1,0 +1,68 @@
+{
+  "slug": "charli-bekket-zhurnalistyka-yaku-robliat-liudy-stane-premialnym-produktom",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Claude independent agent (session reviewer)",
+  "reviewedAt": "2026-12-01T21:30:25.751Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Перший прохід (чернетка за описом видавця, до отримання PDF уривку): 3 фактичні помилки атрибуції й посад, кілька неточностей і стильових правок; усе виправлено.",
+    "factCheck": [
+      {
+        "claim": "редакції досліджували ШІ, боялися його і надто часто уникали — з опису видавця",
+        "status": "wrong",
+        "evidence": "Це відгук Джеремі Гілберта (Northwestern University), а не опис видавця",
+        "sourceUrl": "https://www.amazon.co.uk/Reimagining-Journalism-Era-Charlie-Beckett/dp/1041024509",
+        "fix": "Атрибутувати відгуку або прибрати; у фінальній версії прибрано"
+      },
+      {
+        "claim": "рецензенти відзначають глобальну перспективу",
+        "status": "wrong",
+        "evidence": "Про Глобальний Південь пише один рецензент — Стілі Хараламбус, Daily Maverick",
+        "sourceUrl": "https://www.amazon.co.uk/Reimagining-Journalism-Era-Charlie-Beckett/dp/1041024509",
+        "fix": "Назвати Стілі Хараламбуса"
+      },
+      {
+        "claim": "ITN — телеканал",
+        "status": "wrong",
+        "evidence": "ITN — компанія-виробник Channel 4 News",
+        "sourceUrl": "https://www.lse.ac.uk/people/charlie-beckett",
+        "fix": "Виправлено"
+      },
+      {
+        "claim": "JournalismAI з 2018 року; вихід книжки 14–15.10.2026; 5 розділів",
+        "status": "confirmed",
+        "evidence": "Сторінки LSE і Routledge",
+        "sourceUrl": "https://www.routledge.com/Reimagining-Journalism-in-the-AI-Era/Beckett/p/book/9781041024507",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Беккет",
+        "problem": "після першої згадки — «пан + ім'я»",
+        "fix": "пан Чарлі"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Повна назва організації при першій згадці",
+        "fragment": "LSE",
+        "fix": "Лондонська школа економіки і політичних наук (LSE)"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": [
+      {
+        "type": "video",
+        "what": "Виступ Беккета про книжку на LSE Player / YouTube",
+        "whereInText": "наприкінці",
+        "sourceHint": "https://www.youtube.com/watch?v=TlH4g3YvogM"
+      }
+    ]
+  }
+}
