@@ -370,3 +370,42 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 - Інфраструктура: колонки `*_fr` і `fr_translated_at` (`migrations/0038_french.sql`; у production — `scripts/ensure-language-columns.mjs pl,fr` у деплої воркера).
 - Автопереклад: `src/lib/translateLang.js`, `LANGUAGES.fr` (правила `FR_RULES`, `normalizeFrench`); на етапі 1 вимкнений (`ENABLED.fr`). Стан: `GET /api/translation-status?lang=fr` або Actions → «Language status» (параметр `fr`).
 - Правила французької: Kyiv (не Kiev), Lviv, Kharkiv, Odessa, Dnipro, Mykolaïv, la Crimée; лапки « … » з нерозривними пробілами, нерозривний пробіл перед : ; ! ?; фемінітиви (rédactrice en chef, chercheuse), без point médian. ProMedia — « l’ONG ukrainienne ProMedia ». Українські медіа при першій згадці — « le média ukrainien … ».
+
+## Незалежна перевірка перед погодженням (обов'язково з 01.12.2026)
+
+Правило Андрія Яніцького: кожен текст перед показом йому перевіряє **інша ШІ** — новину
+принаймні **1 раз**, велику статтю (тег «Статті») принаймні **3 рази**. Перевіряємо фактчекінг,
+стиль і правила редакції, плагіат, подачу (варіанти заголовка) та ілюстрації (фото, відео, звук,
+інфографіка). Усе відбувається автоматично, без участі Андрія: він бачить уже виправлену
+фінальну версію з коротким звітом перевірок і лише дає остаточне «окей».
+
+Без записаних перевірок `scripts/publish-article-from-json.mjs` нову новину **не опублікує**
+(матеріали до 01.12.2026 — у `reviews/legacy-exempt.json`).
+
+### Порядок
+
+1. Написати чернетку (Markdown, українська версія) і самому звірити з джерелами.
+2. Перевірка ChatGPT:
+   `node scripts/editorial-review.mjs draft.md --slug <slug із JSON> --kind news|article --pass 1 --sources <url1,url2>`.
+   Скрипт кладе текст у `reviews/requests/`, Worker (`/api/editorial-review`, ключ OpenAI лише в
+   секретах Worker) перевіряє його з вебпошуком, результат лягає в `reviews/results/<slug>-p1.{json,md}`.
+   Моделі: новини — `gpt-5.4-mini`, статті — `gpt-5.4` (змінюються секретами
+   `OPENAI_REVIEW_MODEL_NEWS` / `OPENAI_REVIEW_MODEL_ARTICLE`). Ліміт — 80 перевірок на добу.
+3. Виправити все суттєве: ❌ і ⚠️ факти, плагіат, порушення правил. Пропозиції щодо подачі
+   й ілюстрацій — застосувати, якщо вони справді кращі (реальні фото, без генерації ШІ).
+4. Статті: проходи 2 і 3 — **на вже виправленому тексті** (`--pass 2`, `--pass 3`).
+   Останній прохід не може мати вердикт `major_fixes`; якщо має — ще один прохід.
+5. Показати Андрієві фінальну чернетку і під нею короткий звіт: скільки проходів, хто
+   перевіряв, що виправлено, які пропозиції (заголовки, ілюстрації) прийнято чи відхилено й чому.
+
+### Якщо ChatGPT недоступний (код виходу 2: немає кредитів OpenAI)
+
+Перевірку робить **окремий агент Claude** (інструмент Agent, `subagent_type: general-purpose`), який
+не бачив, як писався текст. Йому передаємо лише: текст, список джерел, зміст
+`docs/EDITORIAL_REVIEW_RULES.md` і завдання з `reviewInstructions()` у `src/lib/editorialReview.js`
+та вимогу повернути JSON у форматі `REVIEW_SCHEMA` (поля verdict, summary, factCheck, plagiarism,
+style, houseRules, presentation, headlineOptions, illustration). Агент сам відкриває джерела
+(WebSearch/WebFetch). Результат записуємо:
+`node scripts/record-review.mjs result.json --slug <slug> --kind … --pass N --reason "OpenAI: no credits"`.
+У звіті Андрієві чесно пишемо, що перевіряв Claude, а не ChatGPT. Для статей хоча б один прохід
+бажано зробити ChatGPT, щойно кредити з'являться.

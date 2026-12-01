@@ -1,0 +1,91 @@
+#!/usr/bin/env node
+// Незалежна перевірка тексту перед показом Андрієві (див. CLAUDE_CODE_NEWS_EDITING.md, розділ
+// «Незалежна перевірка»). Рецензент — ChatGPT через Worker (/api/editorial-review).
+//
+//   node scripts/editorial-review.mjs <draft.md> --slug <slug> --kind news|article --pass <N> \
+//        [--sources url1,url2] [--wait 900]
+//
+// Що робить:
+//   1. кладе текст у reviews/requests/<slug>-p<N>.md (з шапкою kind/pass/sources), комітить і пушить;
+//   2. просить Worker перевірити саме цей коміт і чекає результату;
+//   3. зберігає reviews/results/<slug>-p<N>.json (машинний) і .md (людський), комітить і пушить;
+//   4. друкує звіт. Код виходу: 0 — готово; 2 — немає кредитів OpenAI (тоді незалежну перевірку
+//      робить окремий агент Claude, результат записуємо через scripts/record-review.mjs); 1 — інша помилка.
+import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
+import { execFileSync } from "node:child_process";
+import { renderReviewMd } from "./lib/review-format.mjs";
+
+const API = process.env.PROMEDIA_REVIEW_API || "https://news.promedia.report/api/editorial-review";
+const args = process.argv.slice(2);
+const opt = (name, def = "") => { const i = args.indexOf(`--${name}`); return i >= 0 ? args[i + 1] : def; };
+const draft = args[0];
+const slug = opt("slug");
+const kind = opt("kind", "news");
+const pass = Number(opt("pass", "1"));
+const sources = opt("sources").split(",").map(s => s.trim()).filter(Boolean);
+const waitSec = Number(opt("wait", "900"));
+
+if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].includes(kind) || !(pass >= 1)) {
+  console.error("Usage: editorial-review.mjs <draft.md> --slug <slug> --kind news|article --pass <N> [--sources a,b]");
+  process.exit(1);
+}
+
+const git = (...a) => execFileSync("git", a, { encoding: "utf8" }).trim();
+const commitPush = (msg, files) => {
+  git("add", ...files);
+  if (!git("status", "--porcelain", "--", ...files)) return;
+  git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit",
+    "--author=Andrii Ianitskyi <info@promedia.report>", "-m", msg);
+  for (let i = 0; i < 3; i++) {
+    try { git("-c", "push.negotiate=true", "push", "origin", "HEAD:main"); return; }
+    catch { git("pull", "--rebase", "origin", "main"); }
+  }
+  throw new Error("git push failed");
+};
+
+const base = `${slug}-p${pass}`;
+const reqPath = `reviews/requests/${base}.md`;
+mkdirSync("reviews/requests", { recursive: true });
+mkdirSync("reviews/results", { recursive: true });
+const header = ["---", `kind: ${kind}`, `pass: ${pass}`, `slug: ${slug}`, "sources:",
+  ...sources.map(s => `  - ${s}`), "---", ""].join("\n");
+writeFileSync(reqPath, header + readFileSync(draft, "utf8"));
+commitPush(`Перевірка тексту: ${slug}, прохід ${pass}`, [reqPath]);
+const commit = git("rev-parse", "HEAD");
+
+const post = await fetch(API, {
+  method: "POST",
+  headers: { "Content-Type": "application/json" },
+  body: JSON.stringify({ path: reqPath, commit })
+});
+let state = await post.json().catch(() => ({}));
+if (state.error === "openai_no_credits" || post.status === 402) {
+  console.error("OPENAI_NO_CREDITS: на рахунку OpenAI немає кредитів. Зробіть незалежну перевірку агентом Claude і запишіть її: node scripts/record-review.mjs");
+  process.exit(2);
+}
+if (!post.ok && post.status !== 202) {
+  console.error("Review request failed:", post.status, JSON.stringify(state));
+  process.exit(post.status === 503 ? 2 : 1);
+}
+
+const deadline = Date.now() + waitSec * 1000;
+while (state.status === "pending" && Date.now() < deadline) {
+  await new Promise(r => setTimeout(r, 15000));
+  const res = await fetch(`${API}?id=${state.id}`);
+  state = await res.json().catch(() => state);
+  process.stderr.write(".");
+}
+process.stderr.write("\n");
+if (state.status !== "done") {
+  console.error("Review not finished:", state.status, state.error || "");
+  process.exit(/credit|quota|billing/i.test(state.error || "") ? 2 : 1);
+}
+
+const record = { slug, kind, pass, reviewer: "chatgpt", model: state.model, requestCommit: commit,
+  reviewedAt: state.updatedAt, result: state.result };
+writeFileSync(`reviews/results/${base}.json`, JSON.stringify(record, null, 2) + "\n");
+const md = renderReviewMd(record);
+writeFileSync(`reviews/results/${base}.md`, md);
+commitPush(`Результат перевірки: ${slug}, прохід ${pass} (${state.result.verdict})`,
+  [`reviews/results/${base}.json`, `reviews/results/${base}.md`]);
+console.log(md);

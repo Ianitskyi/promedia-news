@@ -247,6 +247,29 @@ function revisionBodyUpdates(a, marker) {
     .map(([col, v]) => `UPDATE articles SET ${col} = ${q(v)} WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});`).join('\n    ');
 }
 
+
+// Правило Андрія Яніцького (01.12.2026): нова новина виходить лише після незалежної перевірки
+// іншою ШІ (reviews/results/<slug>-p<N>.json): новина — принаймні 1 прохід, стаття («Статті») —
+// принаймні 3. Останній прохід не може мати вердикт major_fixes. Див. scripts/editorial-review.mjs.
+const REVIEW_DIR = join(process.cwd(), 'reviews', 'results');
+let LEGACY = new Set();
+try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'legacy-exempt.json'), 'utf8')).files); } catch {}
+const gateFailures = [];
+function reviewGate(a, f) {
+  if (LEGACY.has(f)) return '';
+  const need = (a.tags || []).includes('Статті') ? 3 : 1;
+  let recs = [];
+  try {
+    recs = readdirSync(REVIEW_DIR).filter(x => x.startsWith(a.slug + '-p') && x.endsWith('.json'))
+      .map(x => JSON.parse(readFileSync(join(REVIEW_DIR, x), 'utf8')))
+      .filter(r => r.slug === a.slug && r.result && r.result.verdict)
+      .sort((x, y) => x.pass - y.pass);
+  } catch {}
+  if (recs.length < need) return `потрібно ${need} незалежн. перевірок, є ${recs.length}`;
+  if (recs[recs.length - 1].result.verdict === 'major_fixes') return 'останній прохід перевірки — major_fixes (обов\'язкові правки не підтверджено)';
+  return '';
+}
+
 const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
 for (const f of files) {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
@@ -265,6 +288,14 @@ for (const f of files) {
     const due = new Date(a.publishAt);
     if (Number.isNaN(due.getTime())) throw Error(`Invalid publishAt in ${f}: ${a.publishAt}`);
     if (due > new Date()) scheduledFor = due.toISOString();
+  }
+  if (!d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
+    const gateError = reviewGate(a, f);
+    if (gateError) {
+      console.log(`::error::${a.slug}: не опубліковано — ${gateError}.`);
+      gateFailures.push(a.slug);
+      continue;
+    }
   }
   if (d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
     // Still waiting: if the editor moved "publishAt", move the scheduled time too.
@@ -462,4 +493,9 @@ function pinSql(a, marker) {
   if (resolved.error) throw Error(`${a.slug}: pinnedUntil — ${resolved.error}`);
   return `UPDATE articles SET pinned_at = NULL, pinned_until = NULL WHERE pinned_at IS NOT NULL AND slug != ${q(a.slug)}${guard};
     UPDATE articles SET pinned_at = ${q(new Date().toISOString())}, pinned_until = ${q(resolved.until)} WHERE slug = ${q(a.slug)}${guard};`;
+}
+
+if (gateFailures.length) {
+  console.log(`::error::Без незалежної перевірки не опубліковано: ${gateFailures.join(', ')}`);
+  process.exitCode = 1;
 }

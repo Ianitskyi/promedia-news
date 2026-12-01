@@ -1,0 +1,267 @@
+// Незалежна редакційна перевірка (рецензент — ChatGPT) перед публікацією.
+//
+// Правило Андрія Яніцького (01.12.2026): кожну новину перед показом йому на погодження
+// перевіряє інша ШІ принаймні раз, великі тексти («Статті») — принаймні тричі:
+// фактчекінг, стиль, плагіат, подача, ілюстрації (фото, відео, звук).
+//
+// Як це працює:
+//   1. Claude кладе текст у репозиторій: reviews/requests/<slug>-p<N>.md і пушить.
+//   2. POST /api/editorial-review {path, commit} — Worker сам бере файл із GitHub
+//      саме на цьому коміті (публічний репозиторій), разом із правилами
+//      docs/EDITORIAL_REVIEW_RULES.md, і ставить завдання в OpenAI (background mode).
+//      Ключ API ніде не передається: він лише в секретах Worker (OPENAI_API_KEY).
+//   3. GET /api/editorial-review?id=… — стан і результат (JSON).
+// Зловжити неможливо: рецензуються лише файли, які вже є в репозиторії (push мають
+// тільки редактори), повторний запит того самого файлу повертає збережений результат,
+// а на добу — не більше DAILY_LIMIT нових перевірок.
+
+const REPO_RAW = "https://raw.githubusercontent.com/Ianitskyi/promedia-news";
+const RULES_PATH = "docs/EDITORIAL_REVIEW_RULES.md";
+const PATH_RE = /^reviews\/requests\/[a-z0-9][a-z0-9-]{0,160}\.md$/;
+const COMMIT_RE = /^[0-9a-f]{40}$/;
+const MAX_TEXT = 160_000;
+const DAILY_LIMIT = 80;
+
+const TABLE_SQL = `CREATE TABLE IF NOT EXISTS editorial_reviews (
+  id TEXT PRIMARY KEY,
+  path TEXT NOT NULL,
+  commit_sha TEXT NOT NULL,
+  response_id TEXT,
+  model TEXT,
+  status TEXT NOT NULL,
+  result_json TEXT,
+  error TEXT,
+  created_at TEXT NOT NULL,
+  updated_at TEXT NOT NULL
+)`;
+
+const ITEM = (props) => ({
+  type: "object",
+  additionalProperties: false,
+  required: Object.keys(props),
+  properties: props
+});
+const S = { type: "string" };
+const LIST = (props) => ({ type: "array", items: ITEM(props) });
+
+export const REVIEW_SCHEMA = ITEM({
+  verdict: { type: "string", enum: ["ready", "minor_fixes", "major_fixes"] },
+  summary: S,
+  factCheck: LIST({
+    claim: S,
+    status: { type: "string", enum: ["confirmed", "doubtful", "wrong", "unverifiable"] },
+    evidence: S,
+    sourceUrl: S,
+    fix: S
+  }),
+  plagiarism: LIST({
+    fragment: S,
+    likelySource: S,
+    kind: { type: "string", enum: ["verbatim", "close_paraphrase", "unattributed_idea"] },
+    fix: S
+  }),
+  style: LIST({ fragment: S, problem: S, fix: S }),
+  houseRules: LIST({ rule: S, fragment: S, fix: S }),
+  presentation: LIST({ suggestion: S, why: S }),
+  headlineOptions: { type: "array", items: S },
+  illustration: LIST({
+    type: { type: "string", enum: ["photo", "video", "audio", "infographic", "map", "document", "embed"] },
+    what: S,
+    whereInText: S,
+    sourceHint: S
+  })
+});
+
+function json(body, status = 200) {
+  return new Response(JSON.stringify(body), {
+    status,
+    headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+  });
+}
+
+async function sha256Hex(text) {
+  const buf = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(text));
+  return [...new Uint8Array(buf)].map(b => b.toString(16).padStart(2, "0")).join("");
+}
+
+async function fetchRepoFile(commit, path) {
+  const res = await fetch(`${REPO_RAW}/${commit}/${path}`, { cf: { cacheTtl: 0 } });
+  if (!res.ok) throw new Error(`GitHub ${res.status} for ${path}`);
+  const text = await res.text();
+  if (text.length > MAX_TEXT) throw new Error("text_too_long");
+  return text;
+}
+
+export function reviewInstructions(rules) {
+  return [
+    "Ти — незалежний редактор-рецензент ProMedia (news.promedia.report), «медіа про медіа» з України.",
+    "Текст написала інша ШІ. Твоє завдання — перевірити його ДО того, як його побачить головний редактор, і дати конкретні правки. Будь вимогливим, але справедливим: не вигадуй проблем.",
+    "Перевір:",
+    "1. ФАКТЧЕКІНГ. Кожне ім'я, посаду, назву, дату, число, цитату й твердження звір із першоджерелами (використовуй вебпошук; відкривай джерела з поля sources). Вікіпедію не вважай достатнім джерелом. Для кожного суттєвого твердження — статус і доказ із посиланням.",
+    "2. ПЛАГІАТ. Порівняй текст із джерелами: дослівні запозичення без лапок, надто близькі перекази, чужі думки без атрибуції. Цитати в лапках з атрибуцією — не плагіат.",
+    "3. СТИЛЬ і правила редакції (нижче). Канцелярит, кліше, тавтології, русизми, кальки, незрозумілі речення, невідповідність часу дієслова.",
+    "4. ПОДАЧА. Чи зрозуміло з першого абзацу, що сталося; структура; заголовок (чіпкий, але не перекручує суть) — дай 2–4 варіанти заголовка; чого бракує читачеві; що зайве.",
+    "5. ІЛЮСТРАЦІЇ. Які реальні фото, відео (YouTube-вставки), звук, інфографіку чи документи варто додати і куди саме; де їх законно взяти (Wikimedia Commons, офіційні сторінки, сторінки джерела з авторством). Ніколи не пропонуй генерувати зображення ШІ.",
+    "Усі коментарі пиши українською. Поле fragment — точна цитата з тексту (коротко). Якщо проблем у розділі немає — порожній масив.",
+    "verdict: ready — можна показувати редакторові; minor_fixes — дрібні правки; major_fixes — є фактичні помилки, плагіат або порушення правил, які обов'язково виправити.",
+    "",
+    "ПРАВИЛА РЕДАКЦІЇ:",
+    rules
+  ].join("\n");
+}
+
+// Великі тексти («Статті») — сильніша модель, новини — дешевша. Якщо модель недоступна, беремо наступну.
+export function reviewModels(env, text) {
+  const isArticle = /^kind:\s*article\b/m.test(text.slice(0, 2000));
+  return isArticle
+    ? [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4", "gpt-5.1", "gpt-5"]
+    : [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-5.4-mini", "gpt-5-mini", "gpt-5"];
+}
+
+async function startOpenAI(env, instructions, text, withSearch) {
+  let lastErr;
+  for (const model of reviewModels(env, text)) {
+    try {
+      return await startOpenAIModel(env, model, instructions, text, withSearch);
+    } catch (e) {
+      lastErr = e;
+      if (!(e.status === 404 || (e.status === 400 && /model/i.test(e.message)))) throw e;
+    }
+  }
+  throw lastErr;
+}
+
+async function startOpenAIModel(env, model, instructions, text, withSearch) {
+  const body = {
+    model,
+    background: true,
+    store: true,
+    reasoning: { effort: "medium" },
+    input: [
+      { role: "system", content: [{ type: "input_text", text: instructions }] },
+      { role: "user", content: [{ type: "input_text", text }] }
+    ],
+    text: { format: { type: "json_schema", name: "promedia_editorial_review", strict: true, schema: REVIEW_SCHEMA } }
+  };
+  if (withSearch) body.tools = [{ type: "web_search" }];
+  const res = await fetch("https://api.openai.com/v1/responses", {
+    method: "POST",
+    headers: { "Authorization": `Bearer ${String(env.OPENAI_API_KEY || "").trim()}`, "Content-Type": "application/json" },
+    body: JSON.stringify(body)
+  });
+  const data = await res.json().catch(() => null);
+  if (!res.ok) {
+    const err = new Error(data?.error?.message || `OpenAI API ${res.status}`);
+    err.status = res.status;
+    throw err;
+  }
+  return { id: data.id, status: data.status, model };
+}
+
+function outputText(data) {
+  if (typeof data?.output_text === "string" && data.output_text) return data.output_text;
+  for (const item of data?.output || []) {
+    for (const c of item.content || []) if (c.type === "output_text" && c.text) return c.text;
+  }
+  return "";
+}
+
+async function row(env, id) {
+  return env.DB.prepare("SELECT * FROM editorial_reviews WHERE id = ?").bind(id).first();
+}
+
+function publicRow(r) {
+  return {
+    id: r.id,
+    path: r.path,
+    commit: r.commit_sha,
+    reviewer: "chatgpt",
+    model: r.model,
+    status: r.status,
+    error: r.error || null,
+    result: r.result_json ? JSON.parse(r.result_json) : null,
+    createdAt: r.created_at,
+    updatedAt: r.updated_at
+  };
+}
+
+async function startReview(request, env) {
+  if (!String(env.OPENAI_API_KEY || "").trim()) return json({ error: "openai_not_configured" }, 503);
+  const body = await request.json().catch(() => ({}));
+  const path = String(body.path || "");
+  const commit = String(body.commit || "").toLowerCase();
+  if (!PATH_RE.test(path)) return json({ error: "bad_path" }, 400);
+  if (!COMMIT_RE.test(commit)) return json({ error: "bad_commit" }, 400);
+
+  const id = (await sha256Hex(`${commit}:${path}`)).slice(0, 32);
+  const existing = await row(env, id);
+  if (existing && existing.status !== "failed") return json(publicRow(existing));
+
+  const today = new Date().toISOString().slice(0, 10);
+  const used = await env.DB.prepare("SELECT COUNT(*) AS n FROM editorial_reviews WHERE created_at >= ?").bind(today).first();
+  if ((used?.n || 0) >= DAILY_LIMIT) return json({ error: "daily_limit" }, 429);
+
+  let text, rules;
+  try {
+    [text, rules] = await Promise.all([fetchRepoFile(commit, path), fetchRepoFile(commit, RULES_PATH)]);
+  } catch (e) {
+    return json({ error: "repo_fetch_failed", detail: e.message }, 400);
+  }
+
+  const now = new Date().toISOString();
+  let started;
+  try {
+    started = await startOpenAI(env, reviewInstructions(rules), text, true);
+  } catch (e) {
+    // Якщо модель не підтримує вебпошук — повторюємо без нього (фактчек тоді лише за знаннями моделі).
+    if (e.status === 400 && /tool|web_search/i.test(e.message)) {
+      try { started = await startOpenAI(env, reviewInstructions(rules), text, false); } catch (e2) { e = e2; }
+    }
+    if (!started) {
+      await env.DB.prepare(`INSERT OR REPLACE INTO editorial_reviews (id, path, commit_sha, status, error, created_at, updated_at)
+        VALUES (?, ?, ?, 'failed', ?, ?, ?)`).bind(id, path, commit, e.message.slice(0, 500), now, now).run();
+      const credits = /credit|quota|billing/i.test(e.message);
+      return json({ id, status: "failed", error: credits ? "openai_no_credits" : "openai_error", detail: e.message }, credits ? 402 : 502);
+    }
+  }
+  await env.DB.prepare(`INSERT OR REPLACE INTO editorial_reviews (id, path, commit_sha, response_id, model, status, created_at, updated_at)
+    VALUES (?, ?, ?, ?, ?, 'pending', ?, ?)`).bind(id, path, commit, started.id, started.model, now, now).run();
+  return json(publicRow(await row(env, id)), 202);
+}
+
+async function pollReview(env, id) {
+  if (!/^[0-9a-f]{32}$/.test(id)) return json({ error: "bad_id" }, 400);
+  const r = await row(env, id);
+  if (!r) return json({ error: "not_found" }, 404);
+  if (r.status !== "pending") return json(publicRow(r));
+
+  const res = await fetch(`https://api.openai.com/v1/responses/${encodeURIComponent(r.response_id)}`, {
+    headers: { "Authorization": `Bearer ${String(env.OPENAI_API_KEY || "").trim()}` }
+  });
+  const data = await res.json().catch(() => null);
+  const now = new Date().toISOString();
+  if (!res.ok) return json({ ...publicRow(r), pollError: data?.error?.message || `OpenAI ${res.status}` }, 200);
+
+  if (data.status === "completed") {
+    let parsed;
+    try { parsed = JSON.parse(outputText(data)); } catch { parsed = null; }
+    if (!parsed) {
+      await env.DB.prepare("UPDATE editorial_reviews SET status='failed', error='unparseable_output', updated_at=? WHERE id=?").bind(now, id).run();
+    } else {
+      await env.DB.prepare("UPDATE editorial_reviews SET status='done', result_json=?, updated_at=? WHERE id=?")
+        .bind(JSON.stringify(parsed), now, id).run();
+    }
+  } else if (["failed", "cancelled", "incomplete"].includes(data.status)) {
+    const msg = data?.error?.message || data?.incomplete_details?.reason || data.status;
+    await env.DB.prepare("UPDATE editorial_reviews SET status='failed', error=?, updated_at=? WHERE id=?").bind(String(msg).slice(0, 500), now, id).run();
+  }
+  return json(publicRow(await row(env, id)));
+}
+
+export async function handleEditorialReview(request, env, url) {
+  if (url.pathname !== "/api/editorial-review") return null;
+  await env.DB.prepare(TABLE_SQL).run();
+  if (request.method === "POST") return startReview(request, env);
+  if (request.method === "GET") return pollReview(env, url.searchParams.get("id") || "");
+  return json({ error: "method_not_allowed" }, 405);
+}

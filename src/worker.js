@@ -6,6 +6,7 @@ import { handleProjectsPublicRoute } from "./routes/projects.js";
 import { handleAnalyticsRoute } from "./routes/analytics.js";
 import { publishDueArticles, schedulerStatus } from "./lib/scheduler.js";
 import { handleInternalUpload } from "./lib/internalUpload.js";
+import { handleEditorialReview } from "./lib/editorialReview.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
 import { runLanguageTranslations, languageStatus, LANGUAGES } from "./lib/translateLang.js";
@@ -72,6 +73,10 @@ async function handleRequest(request, env, ctx, url) {
     try {
       const uploadRes = await handleInternalUpload(request, env, url);
       if (uploadRes) return uploadRes;
+
+      // Незалежна перевірка тексту ChatGPT перед погодженням (src/lib/editorialReview.js).
+      const reviewRes = await handleEditorialReview(request, env, url);
+      if (reviewRes) return reviewRes;
 
       const analyticsRes = await handleAnalyticsRoute(request, env, url);
       if (analyticsRes) return analyticsRes;
