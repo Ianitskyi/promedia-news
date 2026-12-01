@@ -255,6 +255,8 @@ const REVIEW_DIR = join(process.cwd(), 'reviews', 'results');
 let LEGACY = new Set();
 try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'legacy-exempt.json'), 'utf8')).files); } catch {}
 const gateFailures = [];
+// Один запит на всі slug, щоб перевірка не подвоювала кількість звернень до D1 (час запуску).
+const EXISTING_SLUGS = new Set(d1('SELECT slug FROM articles').map(r => r.slug));
 function reviewGate(a, f) {
   // Правило Андрія Яніцького (01.12.2026): статті («Статті») у суботу й неділю не виходять (економія).
   // Виняток — лише "weekendOk": true у JSON, якщо Андрій окремо попросив.
@@ -296,7 +298,7 @@ for (const f of files) {
     if (Number.isNaN(due.getTime())) throw Error(`Invalid publishAt in ${f}: ${a.publishAt}`);
     if (due > new Date()) scheduledFor = due.toISOString();
   }
-  if (!d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
+  if (!EXISTING_SLUGS.has(a.slug)) {
     const gateError = reviewGate(a, f);
     if (gateError) {
       console.log(`::error::${a.slug}: не опубліковано — ${gateError}.`);
