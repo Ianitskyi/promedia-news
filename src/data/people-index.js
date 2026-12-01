@@ -5336,6 +5336,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "styli-charalambous",
+    "tag": "Стілі Хараламбус",
+    "aliases": [],
+    "name": {
+      "uk": "Стілі Хараламбус",
+      "en": "Styli Charalambous"
+    },
+    "role": {
+      "uk": "співзасновник і генеральний директор Daily Maverick",
+      "en": "Co-founder and CEO of Daily Maverick"
+    },
+    "summary": {
+      "uk": "Співзасновник і генеральний директор південноафриканського незалежного видання Daily Maverick.",
+      "en": "Co-founder and CEO of the South African independent outlet Daily Maverick."
+    }
+  },
+  {
     "slug": "susan-decarava",
     "tag": "Сьюзен ДеКарава",
     "aliases": [],

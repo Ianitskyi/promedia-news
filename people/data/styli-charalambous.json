@@ -1,0 +1,60 @@
+{
+  "slug": "styli-charalambous",
+  "group": "intl",
+  "country": "Південно-Африканська Республіка",
+  "kind": "journalist",
+  "name": {
+    "uk": "Стілі Хараламбус",
+    "en": "Styli Charalambous"
+  },
+  "sort": {
+    "uk": "Хараламбус Стілі",
+    "en": "Charalambous Styli"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновник і генеральний директор Daily Maverick",
+    "en": "Co-founder and CEO of Daily Maverick"
+  },
+  "summary": {
+    "uk": "Співзасновник і генеральний директор південноафриканського незалежного видання Daily Maverick.",
+    "en": "Co-founder and CEO of the South African independent outlet Daily Maverick."
+  },
+  "bio": {
+    "uk": "Стілі Хараламбус — співзасновник, генеральний директор і видавець південноафриканського незалежного онлайн-видання Daily Maverick, яке він 2009 року заснував разом із головним редактором Бранком Бркичем. Під його керівництвом видання виросло зі стартапу з п'яти людей до редакції, де працює понад 100 штатних співробітників.\n\n2021 року Південноафриканський форум національних редакторів (SANEF) нагородив його премією імені Ната Накаси за мужність — уперше цю відзнаку отримав генеральний директор і видавець.\n\nУ відгуку на книжку Чарлі Беккета «Reimagining Journalism in the AI Era» (2026) він відзначив, що автор серйозно розглядає редакції Глобального Півдня з їхніми обмеженими ресурсами.",
+    "en": "Styli Charalambous is the co-founder, CEO and publisher of the South African independent online outlet Daily Maverick, which he launched in 2009 with editor-in-chief Branko Brkic. Under his leadership it grew from a five-person start-up into a newsroom of more than 100 full-time staff.\n\nIn 2021 the South African National Editors' Forum (SANEF) gave him the Nat Nakasa Award for courage — the first time the award went to a CEO-publisher.\n\nIn his endorsement of Charlie Beckett's book Reimagining Journalism in the AI Era (2026), he noted that the author takes the resource-constrained newsrooms of the Global South seriously."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Daily Maverick"
+    ],
+    [
+      "Місто",
+      "Кейптаун"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reuters Institute: Styli Charalambous",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/people/styli-charalambous"
+    },
+    {
+      "title": "Africa Leadership Initiative: Styli Charalambous",
+      "url": "https://africaleadership.net/fellows/class-xv/styli-charalambous/"
+    },
+    {
+      "title": "Daily Maverick: Daily Maverick CEO Styli Charalambous receives Nat Nakasa award for courage",
+      "url": "https://www.dailymaverick.co.za/article/2021-08-15-daily-maverick-ceo-styli-charalambous-receives-nat-nakasa-award-for-courage/"
+    },
+    {
+      "title": "Amazon: Reimagining Journalism in the AI Era (відгуки на книжку)",
+      "url": "https://www.amazon.co.uk/Reimagining-Journalism-Era-Charlie-Beckett/dp/1041024509"
+    },
+    {
+      "title": "ProMedia: Чарлі Беккет: журналістика, яку роблять люди, стане преміальним продуктом",
+      "url": "https://news.promedia.report/article/charli-bekket-zhurnalistyka-yaku-robliat-liudy-stane-premialnym-produktom"
+    }
+  ],
+  "updated": "2026-12-01"
+}
