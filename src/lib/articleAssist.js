@@ -1,5 +1,6 @@
 import { markdownToPlainText } from "./markdown.js";
 import { normalizeUkrainianFields } from "./typography.js";
+import { logAiUsage } from "./aiUsage.js";
 
 const TAG_VOCABULARY = [
   "Заяви",
@@ -220,6 +221,7 @@ export async function generateArticleAssist(env, article) {
     throw new Error(data && data.error && data.error.message ? data.error.message : `OpenAI API ${response.status}`);
   }
 
+  await logAiUsage(env, "admin-assist", data);
   const parsed = JSON.parse(responseText(data));
   return {
     titleEn: String(parsed.titleEn || "").trim(),

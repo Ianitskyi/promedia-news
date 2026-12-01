@@ -47,3 +47,17 @@ test("report renders and validates", () => {
   assert.match(md, /❌ C/);
   assert.match(md, /Варіанти заголовка/);
 });
+
+import { estimateCost, logAiUsage } from "../src/lib/aiUsage.js";
+
+test("AI cost estimate counts tokens and web searches", () => {
+  const e = estimateCost({ model: "gpt-5-mini-2025-08-07", usage: { input_tokens: 1_000_000, input_tokens_details: { cached_tokens: 0 }, output_tokens: 100_000 },
+    output: [{ type: "web_search_call" }, { type: "web_search_call" }, { type: "message" }] });
+  assert.equal(e.searches, 2);
+  assert.ok(Math.abs(e.cost - (0.25 + 0.2 + 0.02)) < 1e-9);
+});
+
+test("usage logging never throws", async () => {
+  await logAiUsage({ DB: { prepare: () => { throw new Error("db down"); } } }, "x", { usage: {} });
+  await logAiUsage({}, "x", null);
+});

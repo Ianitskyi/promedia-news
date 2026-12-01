@@ -5,6 +5,7 @@
 // Ключ — той самий OPENAI_API_KEY, що й для автоперекладу в адмінці.
 
 import { pinActiveSql } from "./pinning.js";
+import { logAiUsage } from "./aiUsage.js";
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_KEY = "de_translate_lock";
 const LOCK_MINUTES = 12;
@@ -100,6 +101,7 @@ export async function translateToGerman(env, kind, source) {
   let data = null;
   try { data = raw ? JSON.parse(raw) : null; } catch { throw new Error(`OpenAI returned non-JSON (HTTP ${response.status})`); }
   if (!response.ok) throw new Error(data?.error?.message || `OpenAI API ${response.status}`);
+  await logAiUsage(env, "translate-de", data);
   const parsed = JSON.parse(responseText(data));
   const out = {};
   for (const [col, key] of fields) out[`${col}_de`] = original[col].trim() ? normalizeGerman(parsed[key]) : "";

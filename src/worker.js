@@ -7,6 +7,7 @@ import { handleAnalyticsRoute } from "./routes/analytics.js";
 import { publishDueArticles, schedulerStatus } from "./lib/scheduler.js";
 import { handleInternalUpload } from "./lib/internalUpload.js";
 import { handleEditorialReview } from "./lib/editorialReview.js";
+import { aiCostsSummary } from "./lib/aiUsage.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
 import { runLanguageTranslations, languageStatus, LANGUAGES } from "./lib/translateLang.js";
@@ -77,6 +78,13 @@ async function handleRequest(request, env, ctx, url) {
       // Незалежна перевірка тексту ChatGPT перед погодженням (src/lib/editorialReview.js).
       const reviewRes = await handleEditorialReview(request, env, url);
       if (reviewRes) return reviewRes;
+
+      // Витрати на OpenAI (оцінка): сьогодні, місяць, 30 днів — без текстів і ключів.
+      if (url.pathname === "/api/ai-costs") {
+        return new Response(JSON.stringify(await aiCostsSummary(env)), {
+          headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+        });
+      }
 
       const analyticsRes = await handleAnalyticsRoute(request, env, url);
       if (analyticsRes) return analyticsRes;

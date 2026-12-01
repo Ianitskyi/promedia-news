@@ -7,6 +7,7 @@
 // Ключ — той самий OPENAI_API_KEY, що й для німецької; модель — OPENAI_TRANSLATE_MODEL або OPENAI_MODEL.
 
 import { pinActiveSql } from "./pinning.js";
+import { logAiUsage } from "./aiUsage.js";
 
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_MINUTES = 12;
@@ -207,6 +208,7 @@ export async function translateTo(env, lang, kind, source) {
   let data = null;
   try { data = raw ? JSON.parse(raw) : null; } catch { throw new Error(`OpenAI returned non-JSON (HTTP ${response.status})`); }
   if (!response.ok) throw new Error(data?.error?.message || `OpenAI API ${response.status}`);
+  await logAiUsage(env, `translate-${lang}`, data);
   const parsed = JSON.parse(responseText(data));
   const out = {};
   for (const col of cols) out[`${col}_${lang}`] = original[col].trim() ? cfg.normalize(parsed[keyOf(col)]) : "";

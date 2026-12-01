@@ -15,6 +15,8 @@
 // тільки редактори), повторний запит того самого файлу повертає збережений результат,
 // а на добу — не більше DAILY_LIMIT нових перевірок.
 
+import { logAiUsage } from "./aiUsage.js";
+
 const REPO_RAW = "https://raw.githubusercontent.com/Ianitskyi/promedia-news";
 const RULES_PATH = "docs/EDITORIAL_REVIEW_RULES.md";
 const PATH_RE = /^reviews\/requests\/[a-z0-9][a-z0-9-]{0,160}\.md$/;
@@ -262,6 +264,7 @@ async function pollReview(env, id) {
   if (!res.ok) return json({ ...publicRow(r), pollError: data?.error?.message || `OpenAI ${res.status}` }, 200);
 
   if (data.status === "completed") {
+    await logAiUsage(env, "review", data);
     let parsed;
     try { parsed = JSON.parse(outputText(data)); } catch { parsed = null; }
     if (!parsed) {
