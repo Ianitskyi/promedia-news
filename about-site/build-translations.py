@@ -126,7 +126,7 @@ T = [
     ("Проєкти", "Projects", "Leyhalar"),
     ("Команда", "Team", "Komanda"),
     ("Заяви", "Statements", "Beyanatlar"),
-    ("Інтерв'ю Андрія Яніцького виданню «ДовгийПес» про розсилку ProMedia Report", "Andrii Ianitskyi's interview with the Ukrainian outlet DovhyiPes (LongDog) about the ProMedia Report newsletter", "Andrii Ianitskyiniñ ProMedia Report bülteni aqqında «DovhyiPes» neşirine bergen intervyusı"),
+    ("Інтерв'ю Андрія Яніцького виданню «Довгий пес» про розсилку ProMedia Report", "Andrii Ianitskyi's interview with the Ukrainian outlet Dovhyi Pes (Longdog) about the ProMedia Report newsletter", "Andrii Ianitskyiniñ ProMedia Report bülteni aqqında «Dovhyi Pes» neşirine bergen intervyusı"),
     ("«Ніби кава у кафе»", "“Like coffee at a café”", "«Kafedeki qave kibi»"),
 ]
 
@@ -199,7 +199,7 @@ DE = [
     "Projekte",
     "Team",
     "Stellungnahmen",
-    "Interview von Andrii Ianitskyi mit dem ukrainischen Medium DovhyiPes (LongDog) über den Newsletter ProMedia Report",
+    "Interview von Andrii Ianitskyi mit dem ukrainischen Medium Dovhyi Pes (Longdog) über den Newsletter ProMedia Report",
     "„Wie Kaffee im Café“",
 ]
 
@@ -273,7 +273,7 @@ PL = [
     'Projekty',
     'Zespół',
     'Oświadczenia',
-    'Andrii Ianitskyi – wywiad dla ukraińskiego medium DovhyiPes (LongDog) o newsletterze ProMedia Report',
+    'Andrii Ianitskyi – wywiad dla ukraińskiego medium Dovhyi Pes (Longdog) o newsletterze ProMedia Report',
     '„Jak kawa w kawiarni”',
 ]
 
@@ -347,7 +347,7 @@ FR = [
     'Projets',
     'Équipe',
     'Déclarations',
-    'Andrii Ianitskyi – entretien avec le média ukrainien DovhyiPes (LongDog) sur la newsletter ProMedia Report',
+    'Andrii Ianitskyi – entretien avec le média ukrainien Dovhyi Pes (Longdog) sur la newsletter ProMedia Report',
     '« Comme un café au bistrot »',
 ]
 
