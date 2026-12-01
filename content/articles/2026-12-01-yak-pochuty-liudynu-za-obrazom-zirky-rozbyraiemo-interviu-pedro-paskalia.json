@@ -35,34 +35,29 @@
     "TheWrap"
   ],
   "cover": {
-    "commonsFile": "Pedro Pascal at the 2025 Cannes Film Festival 02.jpg",
-    "width": 1600,
-    "alt": "Педро Паскаль на фотосесії Каннського кінофестивалю",
+    "url": "/img/news/pedro-pascal-cannes-2025-cover.jpg",
+    "alt": "Усміхнений Педро Паскаль на Каннському кінофестивалі",
     "caption": {
-      "uk": "Педро Паскаль на фотосесії фільму «Eddington» на Каннському кінофестивалі, травень 2025 року. Фото: ⟦АВТОР⟧ / Wikimedia Commons, ⟦ЛІЦЕНЗІЯ⟧.",
-      "en": "Pedro Pascal at the photocall for \"Eddington\" at the Cannes Film Festival, May 2025. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
-      "crh": "Pedro Pascal Kann kinofestivalinde «Eddington» filminiñ fotosessiyasında, 2025 senesi mayıs. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧.",
-      "de": "Pedro Pascal beim Fototermin zu „Eddington“ bei den Filmfestspielen von Cannes, Mai 2025. Foto: ⟦AUTOR⟧ / Wikimedia Commons, ⟦LIZENZ⟧.",
-      "pl": "Pedro Pascal na sesji zdjęciowej filmu „Eddington” na festiwalu w Cannes, maj 2025 roku. Fot. ⟦AUTOR⟧ / Wikimedia Commons, ⟦LICENCJA⟧.",
-      "fr": "Pedro Pascal lors du photocall de « Eddington » au Festival de Cannes, mai 2025. Photo : ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧."
+      "uk": "Педро Паскаль на фотосесії фільму «Eddington» на Каннському кінофестивалі, травень 2025 року. Фото: Gabriel Hutchinson / WikiPortraits, Wikimedia Commons, CC BY-SA 4.0. Зображення обрізано.",
+      "en": "Pedro Pascal at the photocall for \"Eddington\" at the Cannes Film Festival, May 2025. Photo: Gabriel Hutchinson / WikiPortraits, Wikimedia Commons, CC BY-SA 4.0. Image cropped.",
+      "crh": "Pedro Pascal Kann kinofestivalinde «Eddington» filminiñ fotosessiyasında, 2025 senesi mayıs. Fotoresim: Gabriel Hutchinson / WikiPortraits, Wikimedia Commons, CC BY-SA 4.0. Resim kesildi.",
+      "de": "Pedro Pascal beim Fototermin zu „Eddington“ bei den Filmfestspielen von Cannes, Mai 2025. Foto: Gabriel Hutchinson / WikiPortraits, Wikimedia Commons, CC BY-SA 4.0. Bild zugeschnitten.",
+      "pl": "Pedro Pascal na sesji zdjęciowej filmu „Eddington” na festiwalu w Cannes, maj 2025 roku. Fot. Gabriel Hutchinson / WikiPortraits, Wikimedia Commons, CC BY-SA 4.0. Zdjęcie przycięte.",
+      "fr": "Pedro Pascal lors du photocall de « Eddington » au Festival de Cannes, mai 2025. Photo : Gabriel Hutchinson / WikiPortraits, Wikimedia Commons, CC BY-SA 4.0. Image recadrée."
     },
     "motion": "zoom",
     "focus": {
       "mobile": {
-        "x": 50,
-        "y": 22
-      },
-      "desktop": {
-        "x": 50,
-        "y": 25
+        "x": 40,
+        "y": 45
       },
       "feed": {
-        "x": 50,
-        "y": 22
+        "x": 40,
+        "y": 45
       },
       "social": {
-        "x": 50,
-        "y": 25
+        "x": 40,
+        "y": 45
       }
     }
   },
@@ -72,8 +67,8 @@
       "width": 900
     },
     "pascal": {
-      "file": "Pedro Pascal at the 2025 Cannes Film Festival 05.jpg",
-      "width": 1600
+      "file": "Pedro Pascal at the 2025 Cannes Film Festival 02.jpg",
+      "width": 1400
     },
     "pinochet": {
       "file": "Augusto Pinochet foto oficial.jpg",
@@ -92,5 +87,6 @@
   "isImportant": false,
   "cardStyle": "hero",
   "publishAt": "2026-12-01T07:00:00+02:00",
-  "revision": "2026-12-01-v3"
+  "revision": "2026-12-01-v4",
+  "coverRevision": "2026-12-01-v4"
 }
