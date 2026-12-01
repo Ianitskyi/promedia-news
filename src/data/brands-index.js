@@ -3697,6 +3697,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "media-development-foundation",
+    "tag": "Media Development Foundation",
+    "aliases": [
+      "MDF"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Media Development Foundation",
+      "en": "Media Development Foundation"
+    },
+    "type": {
+      "uk": "українська громадська медійна організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Київська громадська організація, яку 2013 року заснували журналісти Kyiv Post; підтримує незалежні локальні й регіональні медіа навчанням, менторством і грантами.",
+      "en": "Kyiv-based NGO founded in 2013 by Kyiv Post journalists; supports independent local and regional media through training, mentoring and grants."
+    }
+  },
+  {
     "slug": "mediachecker",
     "tag": "Mediachecker",
     "aliases": [

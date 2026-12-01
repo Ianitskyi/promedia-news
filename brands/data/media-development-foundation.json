@@ -1,0 +1,86 @@
+{
+  "slug": "media-development-foundation",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Media Development Foundation",
+    "en": "Media Development Foundation"
+  },
+  "sort": {
+    "uk": "Media Development Foundation",
+    "en": "Media Development Foundation"
+  },
+  "aliases": [
+    "MDF"
+  ],
+  "match": [],
+  "articles": [
+    "media-development-foundation-vypustyla-haid-pro-shi-dlia-redaktsii"
+  ],
+  "type": {
+    "uk": "українська громадська медійна організація",
+    "en": "Ukrainian media NGO"
+  },
+  "summary": {
+    "uk": "Київська громадська організація, яку 2013 року заснували журналісти Kyiv Post; підтримує незалежні локальні й регіональні медіа навчанням, менторством і грантами.",
+    "en": "Kyiv-based NGO founded in 2013 by Kyiv Post journalists; supports independent local and regional media through training, mentoring and grants."
+  },
+  "bio": {
+    "uk": "Організацію Media Development Foundation (MDF) наприкінці 2013 року заснувала група журналістів Kyiv Post — як відповідь на тиск режиму Віктора Януковича на незалежні медіа. Першою виконавчою директоркою була журналістка Kyiv Post Дарина Шевченко, згодом організацію очолив Євген Заславський, який починав як журналіст у Луганську.\n\nПісля Революції гідності MDF розширила місію: допомагає незалежним медіа ставати фінансово стійкими й добре керованими, проводить навчальні та менторські програми, зокрема «Перезапуск» (Relaunch) і «Лідери громад» (Community Leaders), а також стипендію імені Інни Кузнецової для журналістів на початку кар'єри. Після повномасштабного вторгнення Росії MDF створила надзвичайний фонд для локальних новин, щоб утримати регіональні редакції, а за підтримки Європейського Союзу відібрала 52 локальні медіа для комплексної підтримки. Має дослідницький підрозділ MDF Research Lab.\n\nУ новинах ПроМедіа MDF з'являється як авторка гайду «ШІ для регіональних редакцій» (2026), підготованого разом з Internews."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "кінець 2013 року, Київ"
+    ],
+    [
+      "Засновники",
+      "журналісти Kyiv Post"
+    ],
+    [
+      "Виконавчий директор",
+      "Євген Заславський"
+    ],
+    [
+      "Програми",
+      "«Перезапуск», «Лідери громад», MDF Research Lab"
+    ]
+  ],
+  "website": "https://mediadevelopmentfoundation.org.ua",
+  "sources": [
+    {
+      "title": "MDF Activity Report 2013–2017",
+      "url": "https://www.slideshare.net/slideshow/mdf-activity-report-2013-2017/100115822"
+    },
+    {
+      "title": "EU Neighbours East: We are the lungs of democracy — reviving local independent media in Ukraine",
+      "url": "https://euneighbourseast.eu/news/stories/we-are-the-lungs-of-democracy-reviving-local-independent-media-in-ukraine/"
+    },
+    {
+      "title": "EUACI: MDF works hard to help Ukrainian independent media survive the war",
+      "url": "https://euaci.eu/en/news-and-events/media-development-foundation-mdf-works-hard-to-help-ukrainian-independent-media-survive-the-war/"
+    },
+    {
+      "title": "International Journalism Festival: Eugene Zaslavsky",
+      "url": "https://festivaldelgiornalismo.com/speaker/eugene-zaslavsky"
+    },
+    {
+      "title": "Lviv Media Forum: Daryna Shevchenko",
+      "url": "https://conference.lvivmediaforum.com/speakers/daryna-shevchenko"
+    },
+    {
+      "title": "NikVesti: партнерство з Media Development Foundation",
+      "url": "https://nikvesti.com/en/partner/profile/7"
+    },
+    {
+      "title": "IJNet: Inna Kuznetsova Fellowship",
+      "url": "https://ijnet.org/ar/node/19344"
+    },
+    {
+      "title": "Гайд «ШІ для регіональних редакцій»",
+      "url": "https://ai-guide.mediadevelopmentfoundation.org/"
+    }
+  ],
+  "updated": "2026-12-01"
+}
