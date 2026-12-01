@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Євген Чикаленко": "Yevhen Chykalenko", "Симон Петлюра": "Symon Petliura", "Сергій Єфремов": "Serhii Yefremov", "Борис Грінченко": "Borys Hrinchenko", "Михайло Грушевський": "Mykhailo Hrushevskyi", "МУР": "MUR",
   "слово року": "word of the year", "Оксфорд": "Oxford", "Каспер Ґратвол": "Casper Grathwohl", "Марк Альфано": "Mark Alfano", "Міхал Клінцевич": "Michał Klincewicz",
   "культура пам'яті": "culture of memory", "військові поховання": "military burials", "Квіти на Марсовому": "Flowers on the Field of Mars",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
@@ -339,6 +340,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Євген Чикаленко": "Yevhen Chykalenko", "Симон Петлюра": "Symon Petliura", "Сергій Єфремов": "Serhii Yefremov", "Борис Грінченко": "Borys Hrinchenko", "Михайло Грушевський": "Mykhailo Hrushevskyi", "МУР": "MUR",
   "слово року": "yılnıñ sözü", "Оксфорд": "Oxford", "Каспер Ґратвол": "Casper Grathwohl", "Марк Альфано": "Mark Alfano", "Міхал Клінцевич": "Michał Klincewicz",
   "культура пам'яті": "hatıra medeniyeti", "військові поховання": "askeriy mezarlar", "Квіти на Марсовому": "Marsove meydanındaki çiçekler",
   "Центр протидії корупції": "Korruptsiyağa qarşı areket merkezi",
@@ -597,6 +599,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Євген Чикаленко": "Yevhen Chykalenko", "Симон Петлюра": "Symon Petliura", "Сергій Єфремов": "Serhij Jefremow", "Борис Грінченко": "Borys Hrintschenko", "Михайло Грушевський": "Mychajlo Hruschewskyj", "МУР": "MUR",
   "слово року": "Wort des Jahres", "Оксфорд": "Oxford",
   "культура пам'яті": "Erinnerungskultur", "військові поховання": "Soldatengräber", "Квіти на Марсовому": "Blumen auf dem Marsfeld",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
@@ -713,6 +716,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Євген Чикаленко": "Yevhen Chykalenko", "Симон Петлюра": "Symon Petlura", "Сергій Єфремов": "Serhij Jefremow", "Борис Грінченко": "Borys Hrinczenko", "Михайло Грушевський": "Mychajło Hruszewski", "МУР": "MUR",
   "слово року": "słowo roku", "Оксфорд": "Oksford",
   "культура пам'яті": "kultura pamięci", "військові поховання": "pochówki wojskowe", "Квіти на Марсовому": "Kwiaty na Polu Marsowym",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
@@ -790,6 +794,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Євген Чикаленко": "Ievhen Tchykalenko", "Симон Петлюра": "Symon Petlioura", "Сергій Єфремов": "Serhiï Iefremov", "Борис Грінченко": "Borys Hrintchenko", "Михайло Грушевський": "Mykhaïlo Hrouchevsky", "МУР": "MUR",
   "слово року": "mot de l’année", "Оксфорд": "Oxford",
   "культура пам'яті": "culture de la mémoire", "військові поховання": "sépultures militaires", "Квіти на Марсовому": "Des fleurs sur le champ de Mars",
   "Центр протидії корупції": "Anti-Corruption Action Centre",

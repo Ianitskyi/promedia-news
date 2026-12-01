@@ -1,0 +1,35 @@
+{
+  "slug": "inna-starovoitenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Інна Старовойтенко",
+    "en": "Inna Starovoitenko"
+  },
+  "sort": {
+    "uk": "Старовойтенко Інна",
+    "en": "Starovoitenko Inna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "історикиня, дослідниця спадщини Євгена Чикаленка",
+    "en": "historian, researcher of Yevhen Chykalenko's legacy"
+  },
+  "summary": {
+    "uk": "Кандидатка історичних наук, старша наукова співробітниця Інституту української археографії та джерелознавства НАН України; упорядниця щоденників Євгена Чикаленка.",
+    "en": "PhD in history, senior researcher at the Institute of Ukrainian Archaeography and Source Studies of the National Academy of Sciences of Ukraine; editor of Yevhen Chykalenko's diaries."
+  },
+  "bio": {
+    "uk": "Інна Старовойтенко — кандидатка історичних наук, старша наукова співробітниця Інституту української археографії та джерелознавства імені Михайла Грушевського НАН України.\n\nПонад два десятиліття досліджує архів Євгена Чикаленка: упорядкувала видання його щоденників, публікує його листування та розвідки про газету «Рада» (1906–1914)."
+  },
+  "facts": [],
+  "photo": {},
+  "sources": [
+    {
+      "title": "«Тиждень»: «Рада» — єдина щоденна українська газета Наддніпрянщини",
+      "url": "https://tyzhden.ua/rada-iedyna-shchodenna-ukrainska-hazeta-naddniprianshchyny-u-tsikavykh-faktakh-svoiei-vydavnychoi-istorii/"
+    }
+  ],
+  "updated": "2026-12-02",
+  "kind": "expert"
+}

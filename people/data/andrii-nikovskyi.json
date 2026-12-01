@@ -1,0 +1,47 @@
+{
+  "slug": "andrii-nikovskyi",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Андрій Ніковський",
+    "en": "Andrii Nikovskyi"
+  },
+  "sort": {
+    "uk": "Ніковський Андрій",
+    "en": "Nikovskyi Andrii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "останній редактор газети «Рада», міністр закордонних справ УНР",
+    "en": "last editor of the newspaper Rada, foreign minister of the Ukrainian People's Republic"
+  },
+  "summary": {
+    "uk": "Журналіст і літературознавець, останній редактор «Ради»; 1920 року — міністр закордонних справ УНР.",
+    "en": "Journalist and literary scholar, Rada's last editor; in 1920 foreign minister of the Ukrainian People's Republic."
+  },
+  "bio": {
+    "uk": "Андрій Ніковський (1885–1942) — український журналіст, літературознавець і політик.\n\nБув останнім редактором щоденної газети «Рада» до її закриття 1914 року; йому Євген Чикаленко 1908 року написав лист зі своєю улюбленою приказкою «А ти, Марку, грай!». 1920 року — міністр закордонних справ УНР. Згодом засуджений радянською владою у справі «Спілки визволення України»."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1885–1942"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "uk:Ніковський Андрій Васильович"
+    ],
+    "check": [
+      "Ніковськ"
+    ]
+  },
+  "sources": [
+    {
+      "title": "«Тиждень»: «Рада» — єдина щоденна українська газета Наддніпрянщини",
+      "url": "https://tyzhden.ua/rada-iedyna-shchodenna-ukrainska-hazeta-naddniprianshchyny-u-tsikavykh-faktakh-svoiei-vydavnychoi-istorii/"
+    }
+  ],
+  "updated": "2026-12-02",
+  "kind": "journalist"
+}

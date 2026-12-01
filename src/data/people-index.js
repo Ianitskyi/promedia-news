@@ -308,6 +308,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-nikovskyi",
+    "tag": "Андрій Ніковський",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Ніковський",
+      "en": "Andrii Nikovskyi"
+    },
+    "role": {
+      "uk": "останній редактор газети «Рада», міністр закордонних справ УНР",
+      "en": "last editor of the newspaper Rada, foreign minister of the Ukrainian People's Republic"
+    },
+    "summary": {
+      "uk": "Журналіст і літературознавець, останній редактор «Ради»; 1920 року — міністр закордонних справ УНР.",
+      "en": "Journalist and literary scholar, Rada's last editor; in 1920 foreign minister of the Ukrainian People's Republic."
+    }
+  },
+  {
     "slug": "andrii-shestak",
     "tag": "Андрій Шестак",
     "aliases": [
@@ -737,6 +754,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновник українознавчого медіапроєкту Ukraїner, лауреат Премії Ґонґадзе 2023; з жовтня 2025 року служить у ЗСУ.",
       "en": "Founder of the Ukraїner project and 2023 Gongadze Prize laureate; serving in the Armed Forces since October 2025."
+    }
+  },
+  {
+    "slug": "borys-hrinchenko",
+    "tag": "Борис Грінченко",
+    "aliases": [],
+    "name": {
+      "uk": "Борис Грінченко",
+      "en": "Borys Hrinchenko"
+    },
+    "role": {
+      "uk": "письменник, упорядник «Словаря української мови», один із засновників газети «Рада»",
+      "en": "writer, compiler of the Dictionary of the Ukrainian Language, a founder of the newspaper Rada"
+    },
+    "summary": {
+      "uk": "Письменник і лексикограф, один із засновників щоденної газети «Рада».",
+      "en": "Writer and lexicographer, one of the founders of the daily newspaper Rada."
     }
   },
   {
@@ -2493,6 +2527,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevhen-chykalenko",
+    "tag": "Євген Чикаленко",
+    "aliases": [],
+    "name": {
+      "uk": "Євген Чикаленко",
+      "en": "Yevhen Chykalenko"
+    },
+    "role": {
+      "uk": "меценат, видавець газет «Громадська думка» і «Рада»",
+      "en": "patron and publisher of the newspapers Hromadska Dumka and Rada"
+    },
+    "summary": {
+      "uk": "Землевласник, агроном і меценат, який фінансував першу щоденну українську газету в Російській імперії.",
+      "en": "Landowner, agronomist and patron who financed the first Ukrainian daily newspaper in the Russian Empire."
+    }
+  },
+  {
     "slug": "yevhenii-sakun",
     "tag": "Євгеній Сакун",
     "aliases": [],
@@ -2764,6 +2815,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка українського медіа Texty.org.ua.",
       "en": "Journalist at the Ukrainian outlet Texty.org.ua."
+    }
+  },
+  {
+    "slug": "inna-starovoitenko",
+    "tag": "Інна Старовойтенко",
+    "aliases": [],
+    "name": {
+      "uk": "Інна Старовойтенко",
+      "en": "Inna Starovoitenko"
+    },
+    "role": {
+      "uk": "історикиня, дослідниця спадщини Євгена Чикаленка",
+      "en": "historian, researcher of Yevhen Chykalenko's legacy"
+    },
+    "summary": {
+      "uk": "Кандидатка історичних наук, старша наукова співробітниця Інституту української археографії та джерелознавства НАН України; упорядниця щоденників Євгена Чикаленка.",
+      "en": "PhD in history, senior researcher at the Institute of Ukrainian Archaeography and Source Studies of the National Academy of Sciences of Ukraine; editor of Yevhen Chykalenko's diaries."
     }
   },
   {
@@ -5238,6 +5306,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "serhii-yefremov",
+    "tag": "Сергій Єфремов",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Єфремов",
+      "en": "Serhii Yefremov"
+    },
+    "role": {
+      "uk": "літературознавець, публіцист, заступник голови Центральної Ради",
+      "en": "literary scholar, essayist, deputy head of the Central Rada"
+    },
+    "summary": {
+      "uk": "Публіцист газети «Рада», якого за публікації ув'язнювали; згодом заступник голови Центральної Ради.",
+      "en": "Essayist for the newspaper Rada who was jailed over his writing; later deputy head of the Central Rada."
+    }
+  },
+  {
     "slug": "serhii-mikhalkov",
     "tag": "Сергій Міхальков",
     "aliases": [],
@@ -5324,6 +5409,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Дослідник цифрової журналістики, штучного інтелекту й меж професії, колишній журналіст The Miami Herald.",
       "en": "Scholar of digital journalism, AI and the boundaries of the profession, former journalist at The Miami Herald."
+    }
+  },
+  {
+    "slug": "symon-petliura",
+    "tag": "Симон Петлюра",
+    "aliases": [],
+    "name": {
+      "uk": "Симон Петлюра",
+      "en": "Symon Petliura"
+    },
+    "role": {
+      "uk": "журналіст, Головний отаман військ УНР",
+      "en": "journalist, Supreme Commander of the army of the Ukrainian People's Republic"
+    },
+    "summary": {
+      "uk": "Журналіст і редактор, який співпрацював із газетою «Рада», згодом — голова Директорії та Головний отаман військ УНР.",
+      "en": "Journalist and editor who worked with the newspaper Rada, later head of the Directorate and Supreme Commander of the army of the Ukrainian People's Republic."
     }
   },
   {
@@ -5593,6 +5695,23 @@ export const PEOPLE = [
       "uk": "У 2016–2023 роках вів на Fox News програму Tucker Carlson Tonight, тепер має власну медіакомпанію.",
       "en": "Hosted Tucker Carlson Tonight on Fox News in 2016–2023 and now runs his own media company.",
       "de": "Moderierte 2016–2023 die Sendung Tucker Carlson Tonight auf Fox News und betreibt heute ein eigenes Medienunternehmen."
+    }
+  },
+  {
+    "slug": "tamara-kutsai",
+    "tag": "Тамара Куцай",
+    "aliases": [],
+    "name": {
+      "uk": "Тамара Куцай",
+      "en": "Tamara Kutsai"
+    },
+    "role": {
+      "uk": "журналістка з Праги",
+      "en": "Prague-based journalist"
+    },
+    "summary": {
+      "uk": "Журналістка з Праги, авторка циклу LB.ua «Повернення імен» про українців в еміграції.",
+      "en": "Prague-based journalist, author of LB.ua's series Returning Names about Ukrainians in exile."
     }
   },
   {

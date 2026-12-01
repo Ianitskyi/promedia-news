@@ -1,0 +1,47 @@
+{
+  "slug": "borys-hrinchenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Борис Грінченко",
+    "en": "Borys Hrinchenko"
+  },
+  "sort": {
+    "uk": "Грінченко Борис",
+    "en": "Hrinchenko Borys"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "письменник, упорядник «Словаря української мови», один із засновників газети «Рада»",
+    "en": "writer, compiler of the Dictionary of the Ukrainian Language, a founder of the newspaper Rada"
+  },
+  "summary": {
+    "uk": "Письменник і лексикограф, один із засновників щоденної газети «Рада».",
+    "en": "Writer and lexicographer, one of the founders of the daily newspaper Rada."
+  },
+  "bio": {
+    "uk": "Борис Грінченко (1863–1910) — український письменник, педагог і лексикограф, упорядник чотиритомного «Словаря української мови».\n\nБув серед засновників щоденної газети «Рада» і сперечався з її видавцем Євгеном Чикаленком про гідні гонорари для авторів."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1863–1910"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Borys Hrinchenko"
+    ],
+    "check": [
+      "Hrinchenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ar25.org: Євген Чикаленко",
+      "url": "https://www.ar25.org/article/yevgen-chykalenko-legko-lyubyty-ukrayinu-do-glybyny-dushi-sprobuyte-lyubyty-yiyi-do-glybyny"
+    }
+  ],
+  "updated": "2026-12-02",
+  "kind": "journalist"
+}

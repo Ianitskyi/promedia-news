@@ -1,0 +1,47 @@
+{
+  "slug": "serhii-yefremov",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Сергій Єфремов",
+    "en": "Serhii Yefremov"
+  },
+  "sort": {
+    "uk": "Єфремов Сергій",
+    "en": "Yefremov Serhii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "літературознавець, публіцист, заступник голови Центральної Ради",
+    "en": "literary scholar, essayist, deputy head of the Central Rada"
+  },
+  "summary": {
+    "uk": "Публіцист газети «Рада», якого за публікації ув'язнювали; згодом заступник голови Центральної Ради.",
+    "en": "Essayist for the newspaper Rada who was jailed over his writing; later deputy head of the Central Rada."
+  },
+  "bio": {
+    "uk": "Сергій Єфремов (1876–1939) — український літературознавець, публіцист і громадський діяч.\n\nПисав для газети «Рада» і за свої публікації кілька місяців провів в ув'язненні. 1917 року став заступником голови Центральної Ради. Згодом — віцепрезидент Всеукраїнської академії наук. 1929 року засуджений радянською владою у сфабрикованій справі «Спілки визволення України», помер в ув'язненні 1939 року."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1876–1939"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Serhiy Yefremov"
+    ],
+    "check": [
+      "Yefremov"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia of Ukraine: Yefremov, Serhii",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CY%5CE%5CYefremovSerhii.htm"
+    }
+  ],
+  "updated": "2026-12-02",
+  "kind": "journalist"
+}

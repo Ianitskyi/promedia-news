@@ -1,0 +1,47 @@
+{
+  "slug": "symon-petliura",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Симон Петлюра",
+    "en": "Symon Petliura"
+  },
+  "sort": {
+    "uk": "Петлюра Симон",
+    "en": "Petliura Symon"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, Головний отаман військ УНР",
+    "en": "journalist, Supreme Commander of the army of the Ukrainian People's Republic"
+  },
+  "summary": {
+    "uk": "Журналіст і редактор, який співпрацював із газетою «Рада», згодом — голова Директорії та Головний отаман військ УНР.",
+    "en": "Journalist and editor who worked with the newspaper Rada, later head of the Directorate and Supreme Commander of the army of the Ukrainian People's Republic."
+  },
+  "bio": {
+    "uk": "Симон Петлюра (1879–1926) — український журналіст, редактор і державний діяч.\n\nДо революції працював у пресі, зокрема співпрацював із київською газетою «Рада», яку видавав Євген Чикаленко. У 1918–1920 роках очолював Директорію УНР і був Головним отаманом її військ. Убитий у Парижі 1926 року."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1879–1926"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Symon Petliura"
+    ],
+    "check": [
+      "Petliura"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia of Ukraine: Petliura, Symon",
+      "url": "https://www.encyclopediaofukraine.com/display.asp?linkpath=pages%5CP%5CE%5CPetliuraSymon.htm"
+    }
+  ],
+  "updated": "2026-12-02",
+  "kind": "journalist"
+}

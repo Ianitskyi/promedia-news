@@ -1,0 +1,35 @@
+{
+  "slug": "tamara-kutsai",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Тамара Куцай",
+    "en": "Tamara Kutsai"
+  },
+  "sort": {
+    "uk": "Куцай Тамара",
+    "en": "Kutsai Tamara"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка з Праги",
+    "en": "Prague-based journalist"
+  },
+  "summary": {
+    "uk": "Журналістка з Праги, авторка циклу LB.ua «Повернення імен» про українців в еміграції.",
+    "en": "Prague-based journalist, author of LB.ua's series Returning Names about Ukrainians in exile."
+  },
+  "bio": {
+    "uk": "Тамара Куцай — журналістка, яка працює в Празі. Для LB.ua пише цикл «Повернення імен» про українців в еміграції; цикл відкрила [матеріалом про чеські роки Євгена Чикаленка](https://lb.ua/culture/2025/12/28/714043_koli_lyubov_ukrayini_koshtuie.html)."
+  },
+  "facts": [],
+  "photo": {},
+  "sources": [
+    {
+      "title": "LB.ua: Коли любов до України коштує всього",
+      "url": "https://lb.ua/culture/2025/12/28/714043_koli_lyubov_ukrayini_koshtuie.html"
+    }
+  ],
+  "updated": "2026-12-02",
+  "kind": "journalist"
+}
