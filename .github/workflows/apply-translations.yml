@@ -1,0 +1,47 @@
+name: Apply translations
+
+# Записує в D1 переклади з content/translations/<мова>/<slug>.json (зроблені сесіями Claude).
+# Чіпає лише колонки перекладу; оригінал і правки з адмінки не змінює.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'content/translations/**'
+      - 'scripts/apply-translations.mjs'
+      - '.github/workflows/apply-translations.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: promedia-production-d1-schema
+  cancel-in-progress: false
+
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Apply translations
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: node scripts/apply-translations.mjs content/translations
+      - name: Check translated pages open
+        run: |
+          sleep 10
+          for d in content/translations/*/; do
+            lang=$(basename "$d")
+            for f in "$d"*.json; do
+              [ -e "$f" ] || continue
+              slug=$(node -e "console.log(require('./$f').slug)")
+              echo "/$lang/article/$slug: $(curl -s -o /dev/null -w '%{http_code}' "https://news.promedia.report/$lang/article/$slug")"
+            done
+          done

@@ -1,0 +1,42 @@
+name: Translation queue
+
+# Черга новин на переклад для сесій Claude (01.12.2026, замість OpenAI, коли скінчився баланс).
+# Run workflow → мова (de, pl, fr) і скільки новин; результат — артефакт translation-queue-<мова>.
+on:
+  workflow_dispatch:
+    inputs:
+      lang:
+        description: 'Мова (de, pl, fr)'
+        required: true
+        default: 'pl'
+      limit:
+        description: 'Скільки новин (1–30)'
+        required: true
+        default: '8'
+
+permissions:
+  contents: read
+
+jobs:
+  queue:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - run: npm ci
+      - name: Export queue
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          LANG_CODE: ${{ github.event.inputs.lang }}
+          LIMIT: ${{ github.event.inputs.limit }}
+        run: node scripts/export-translation-queue.mjs "$LANG_CODE" "$LIMIT"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: translation-queue-${{ github.event.inputs.lang }}
+          path: translation-queue/
+          retention-days: 3
