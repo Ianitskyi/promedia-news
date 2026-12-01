@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "слово року": "word of the year", "Оксфорд": "Oxford", "Каспер Ґратвол": "Casper Grathwohl", "Марк Альфано": "Mark Alfano", "Міхал Клінцевич": "Michał Klincewicz",
   "культура пам'яті": "culture of memory", "військові поховання": "military burials", "Квіти на Марсовому": "Flowers on the Field of Mars",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "journalism as a profession", "зарплати": "salaries", "довіра до медіа": "trust in media", "вигорання": "burnout", "кадрова криза": "staff shortages", "Накипіло": "Nakipelo",
@@ -337,6 +338,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "слово року": "yılnıñ sözü", "Оксфорд": "Oxford", "Каспер Ґратвол": "Casper Grathwohl", "Марк Альфано": "Mark Alfano", "Міхал Клінцевич": "Michał Klincewicz",
   "культура пам'яті": "hatıra medeniyeti", "військові поховання": "askeriy mezarlar", "Квіти на Марсовому": "Marsove meydanındaki çiçekler",
   "Центр протидії корупції": "Korruptsiyağa qarşı areket merkezi",
   "професія журналіста": "jurnalist mesleki", "зарплати": "maaşlar", "довіра до медіа": "mediyağa işanç", "вигорання": "yanıp tükenüv", "кадрова криза": "kadr krizisi", "Накипіло": "Nakipelo",
@@ -592,6 +594,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "слово року": "Wort des Jahres", "Оксфорд": "Oxford",
   "культура пам'яті": "Erinnerungskultur", "військові поховання": "Soldatengräber", "Квіти на Марсовому": "Blumen auf dem Marsfeld",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "Journalistenberuf", "зарплати": "Gehälter", "довіра до медіа": "Vertrauen in Medien", "вигорання": "Burnout", "кадрова криза": "Personalmangel", "Накипіло": "Nakipelo",
@@ -707,6 +710,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "слово року": "słowo roku", "Оксфорд": "Oksford",
   "культура пам'яті": "kultura pamięci", "військові поховання": "pochówki wojskowe", "Квіти на Марсовому": "Kwiaty na Polu Marsowym",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "zawód dziennikarza", "зарплати": "wynagrodzenia", "довіра до медіа": "zaufanie do mediów", "вигорання": "wypalenie zawodowe", "кадрова криза": "braki kadrowe", "Накипіло": "Nakipelo",
@@ -783,6 +787,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "слово року": "mot de l’année", "Оксфорд": "Oxford",
   "культура пам'яті": "culture de la mémoire", "військові поховання": "sépultures militaires", "Квіти на Марсовому": "Des fleurs sur le champ de Mars",
   "Центр протидії корупції": "Anti-Corruption Action Centre",
   "професія журналіста": "métier de journaliste", "зарплати": "salaires", "довіра до медіа": "confiance dans les médias", "вигорання": "épuisement professionnel", "кадрова криза": "pénurie de personnel", "Накипіло": "Nakipelo",

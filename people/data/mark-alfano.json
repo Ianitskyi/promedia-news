@@ -1,0 +1,59 @@
+{
+  "slug": "mark-alfano",
+  "group": "intl",
+  "country": "Австралія",
+  "kind": "expert",
+  "name": {
+    "uk": "Марк Альфано",
+    "en": "Mark Alfano"
+  },
+  "sort": {
+    "uk": "Альфано Марк",
+    "en": "Alfano Mark"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "професор філософії Університету Маккворі, дослідник пропаганди й дезінформації",
+    "en": "Professor of Philosophy at Macquarie University who researches propaganda and disinformation"
+  },
+  "summary": {
+    "uk": "Професор філософії Університету Маккворі (Австралія), співавтор статті, яка дала слову «слопаганда» сучасне значення.",
+    "en": "Philosophy professor at Macquarie University, Australia, co-author of the paper that gave “slopaganda” its modern meaning."
+  },
+  "bio": {
+    "uk": "Марк Альфано — професор філософії Університету Маккворі в Австралії.\n\n2025 року разом із Міхалом Клінцевичем і Аміром Ебрагімі Фардом він опублікував статтю «Slopaganda: The interaction between propaganda and generative AI» про те, як генеративний штучний інтелект використовують для політичної пропаганди. Саме в цьому значенні Видавництво Оксфордського університету назвало «слопаганду» словом 2026 року."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професор філософії Університету Маккворі"
+    ],
+    [
+      "Стаття",
+      "Slopaganda (2025)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Mark Alfano"
+    ],
+    "check": [
+      "Alfano"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Macquarie University Lighthouse: 'Slopaganda' and its potential to upend elections on a knife edge",
+      "url": "https://lighthouse.mq.edu.au/article/april-2025/slopaganda-and-its-potential-to-upend-elections-on-a-knife-edge"
+    },
+    {
+      "title": "arXiv: Slopaganda: The interaction between propaganda and generative AI",
+      "url": "https://arxiv.org/abs/2503.01560"
+    },
+    {
+      "title": "Слопаганда. Слово 2026 року за версією Оксфордського словника",
+      "url": "https://news.promedia.report/article/slopaganda-slovo-2026-roku-za-versiieiu-oksfordskoho-slovnyka"
+    }
+  ],
+  "updated": "2026-12-01"
+}

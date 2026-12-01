@@ -2784,6 +2784,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "casper-grathwohl",
+    "tag": "Каспер Ґратвол",
+    "aliases": [],
+    "name": {
+      "uk": "Каспер Ґратвол",
+      "en": "Casper Grathwohl"
+    },
+    "role": {
+      "uk": "президент Oxford Languages, мовного підрозділу Видавництва Оксфордського університету",
+      "en": "President of Oxford Languages at Oxford University Press"
+    },
+    "summary": {
+      "uk": "Очолює мовний підрозділ Видавництва Оксфордського університету, який щороку обирає Оксфордське слово року.",
+      "en": "Heads the language division of Oxford University Press, which chooses the Oxford Word of the Year."
+    }
+  },
+  {
     "slug": "kateryna-horchynska",
     "tag": "Катерина Горчинська",
     "aliases": [
@@ -3351,6 +3368,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mark-alfano",
+    "tag": "Марк Альфано",
+    "aliases": [],
+    "name": {
+      "uk": "Марк Альфано",
+      "en": "Mark Alfano"
+    },
+    "role": {
+      "uk": "професор філософії Університету Маккворі, дослідник пропаганди й дезінформації",
+      "en": "Professor of Philosophy at Macquarie University who researches propaganda and disinformation"
+    },
+    "summary": {
+      "uk": "Професор філософії Університету Маккворі (Австралія), співавтор статті, яка дала слову «слопаганда» сучасне значення.",
+      "en": "Philosophy professor at Macquarie University, Australia, co-author of the paper that gave “slopaganda” its modern meaning."
+    }
+  },
+  {
     "slug": "mark-horvit",
     "tag": "Марк Горвіт",
     "aliases": [],
@@ -3781,6 +3815,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "2024 року вийшов з правління австрійських «Репортерів без кордонів» на знак протесту.",
       "en": "In 2024 resigned from the board of RSF Austria in protest."
+    }
+  },
+  {
+    "slug": "michal-klincewicz",
+    "tag": "Міхал Клінцевич",
+    "aliases": [
+      "Michal Klincewicz"
+    ],
+    "name": {
+      "uk": "Міхал Клінцевич",
+      "en": "Michał Klincewicz"
+    },
+    "role": {
+      "uk": "дослідник Тілбурзького університету, співавтор поняття «слопаганда»",
+      "en": "Tilburg University researcher, co-author of the concept of “slopaganda”"
+    },
+    "summary": {
+      "uk": "Дослідник Тілбурзького університету (Нідерланди), перший автор статті про «слопаганду» — пропаганду, створену генеративним штучним інтелектом.",
+      "en": "Tilburg University researcher, lead author of the paper on “slopaganda”, propaganda made with generative AI."
     }
   },
   {

@@ -1,0 +1,59 @@
+{
+  "slug": "michal-klincewicz",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "expert",
+  "name": {
+    "uk": "Міхал Клінцевич",
+    "en": "Michał Klincewicz"
+  },
+  "sort": {
+    "uk": "Клінцевич Міхал",
+    "en": "Klincewicz Michał"
+  },
+  "aliases": [
+    "Michal Klincewicz"
+  ],
+  "role": {
+    "uk": "дослідник Тілбурзького університету, співавтор поняття «слопаганда»",
+    "en": "Tilburg University researcher, co-author of the concept of “slopaganda”"
+  },
+  "summary": {
+    "uk": "Дослідник Тілбурзького університету (Нідерланди), перший автор статті про «слопаганду» — пропаганду, створену генеративним штучним інтелектом.",
+    "en": "Tilburg University researcher, lead author of the paper on “slopaganda”, propaganda made with generative AI."
+  },
+  "bio": {
+    "uk": "Міхал Клінцевич працює в Тілбурзькому університеті в Нідерландах.\n\n2025 року разом із Марком Альфано й Аміром Ебрагімі Фардом він опублікував статтю «Slopaganda: The interaction between propaganda and generative AI» у журналі Filosofiska Notiser. Стаття дала слову «слопаганда» сучасне значення, і 2026 року Видавництво Оксфордського університету назвало його словом року."
+  },
+  "facts": [
+    [
+      "Місце роботи",
+      "Тілбурзький університет"
+    ],
+    [
+      "Стаття",
+      "Slopaganda (2025)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Klincewicz"
+    ]
+  },
+  "sources": [
+    {
+      "title": "arXiv: Slopaganda: The interaction between propaganda and generative AI",
+      "url": "https://arxiv.org/abs/2503.01560"
+    },
+    {
+      "title": "Tilburg University repository: Slopaganda (Filosofiska Notiser, 2025)",
+      "url": "https://repository.tilburguniversity.edu/items/488824ce-d348-4853-9950-cd38ddefa7e6"
+    },
+    {
+      "title": "Слопаганда. Слово 2026 року за версією Оксфордського словника",
+      "url": "https://news.promedia.report/article/slopaganda-slovo-2026-roku-za-versiieiu-oksfordskoho-slovnyka"
+    }
+  ],
+  "updated": "2026-12-01"
+}

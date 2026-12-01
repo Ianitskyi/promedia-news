@@ -1,0 +1,49 @@
+{
+  "slug": "casper-grathwohl",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Каспер Ґратвол",
+    "en": "Casper Grathwohl"
+  },
+  "sort": {
+    "uk": "Ґратвол Каспер",
+    "en": "Grathwohl Casper"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "президент Oxford Languages, мовного підрозділу Видавництва Оксфордського університету",
+    "en": "President of Oxford Languages at Oxford University Press"
+  },
+  "summary": {
+    "uk": "Очолює мовний підрозділ Видавництва Оксфордського університету, який щороку обирає Оксфордське слово року.",
+    "en": "Heads the language division of Oxford University Press, which chooses the Oxford Word of the Year."
+  },
+  "bio": {
+    "uk": "Каспер Ґратвол — президент Oxford Languages, мовного підрозділу Видавництва Оксфордського університету (Oxford University Press), що видає Оксфордський словник англійської мови.\n\nВін коментує вибір Оксфордського слова року. Пояснюючи вибір слова 2026 року — «слопаганда», — він сказав, що люди тонуть у морі онлайн-контенту, який дедалі відчайдушніше бореться за їхню увагу."
+  },
+  "facts": [
+    [
+      "Посада",
+      "президент Oxford Languages"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Grathwohl"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Oxford University Press: Slopaganda is the Oxford Word of the Year 2026",
+      "url": "https://corp.oup.com/news/slopaganda-is-the-oxford-word-of-the-year-2026/"
+    },
+    {
+      "title": "Слопаганда. Слово 2026 року за версією Оксфордського словника",
+      "url": "https://news.promedia.report/article/slopaganda-slovo-2026-roku-za-versiieiu-oksfordskoho-slovnyka"
+    }
+  ],
+  "updated": "2026-12-01"
+}
