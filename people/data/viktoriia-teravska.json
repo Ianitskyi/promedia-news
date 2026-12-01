@@ -1,0 +1,48 @@
+{
+  "slug": "viktoriia-teravska",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Вікторія Теравська",
+    "en": "Viktoriia Teravska"
+  },
+  "sort": {
+    "uk": "Теравська Вікторія",
+    "en": "Teravska Viktoriia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка, авторка MediaLab Online",
+    "en": "Journalist, author for MediaLab Online"
+  },
+  "summary": {
+    "uk": "Журналістка, писала для MediaLab Online про людей медіа.",
+    "en": "Journalist who wrote for MediaLab Online about people in media."
+  },
+  "bio": {
+    "uk": "Вікторія Теравська — українська журналістка.\n\nУ травні 2019 року для MediaLab Online записала історії чотирьох журналісток, які пішли з професії, — про причини їхнього рішення і про те, чим вони займаються після журналістики.",
+    "en": "Viktoriia Teravska is a Ukrainian journalist.\n\nIn May 2019 she wrote for MediaLab Online the stories of four women journalists who left the profession — why they decided to leave and what they do after journalism."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "MediaLab Online"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "MediaLab Online: Бракувало світла: чотири історії журналісток, які пішли з професії, 07.05.2019",
+      "url": "https://medialab.online/news/shehasgone/"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}

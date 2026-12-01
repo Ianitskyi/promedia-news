@@ -1,0 +1,52 @@
+{
+  "slug": "diana-dutsyk",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Діана Дуцик",
+    "en": "Diana Dutsyk"
+  },
+  "sort": {
+    "uk": "Дуцик Діана",
+    "en": "Dutsyk Diana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "медіаекспертка, виконавча директорка Українського інституту медіа та комунікації",
+    "en": "Media expert, executive director of the Ukrainian Institute for Media and Communication"
+  },
+  "summary": {
+    "uk": "Журналістка з 1992 року, медіаекспертка, викладачка Могилянської школи журналістики.",
+    "en": "Journalist since 1992, media expert, lecturer at the Mohyla School of Journalism."
+  },
+  "bio": {
+    "uk": "Діана Дуцик — українська журналістка й медіаекспертка, у професії з 1992 року. Працювала парламентською кореспонденткою та політичною оглядачкою, була головною редакторкою газети «Без цензури», онлайн-видання «ПіК» і журналу «Главред», редакторкою сайту MediaSapiens. Кандидатка філологічних наук, викладачка Могилянської школи журналістики, членкиня Комісії з журналістської етики, виконавча директорка Українського інституту медіа та комунікації.\n\nУ березні 2024 року в ефірі Українського радіо говорила, що влади й політики роками формували в суспільстві негативне ставлення до журналістів, і закликала разом змінювати культуру ставлення до професії.",
+    "en": "Diana Dutsyk is a Ukrainian journalist and media expert who has worked in the profession since 1992. She was a parliamentary correspondent and political commentator, editor-in-chief of the newspaper Bez Tsenzury, the online outlet PiK and the magazine Glavred, and editor of the MediaSapiens site. She holds a doctorate in philology, teaches at the Mohyla School of Journalism, sits on the Commission on Journalistic Ethics and is executive director of the Ukrainian Institute for Media and Communication.\n\nIn March 2024, on Ukrainian Radio, she said that governments and politicians had for years fostered negative attitudes to journalists and called for a joint effort to change the culture of how the profession is treated."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Український інститут медіа та комунікації"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "Могилянська школа журналістики: Діана Дуцик",
+      "url": "https://msj.ukma.edu.ua/about/faculty/diana-dutsyk/"
+    },
+    {
+      "title": "Українське радіо: Діана Дуцик про «Акт про свободу ЗМІ», 21.03.2024",
+      "url": "https://ukr.radio/news.html?newsID=103773"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "expert"
+}

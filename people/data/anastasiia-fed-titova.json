@@ -1,0 +1,48 @@
+{
+  "slug": "anastasiia-fed-titova",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Анастасія Федь-Тітова",
+    "en": "Anastasiia Fed-Titova"
+  },
+  "sort": {
+    "uk": "Федь-Тітова Анастасія",
+    "en": "Fed-Titova Anastasiia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишня журналістка, фахівчиня з комунікацій",
+    "en": "Former journalist, communications specialist"
+  },
+  "summary": {
+    "uk": "Працювала в регіональних медіа й на телебаченні, згодом перейшла в PR.",
+    "en": "Worked in regional media and television, later moved into PR."
+  },
+  "bio": {
+    "uk": "Анастасія Федь-Тітова працювала в регіональних медіа в Луцьку та на телебаченні в Києві. Не побачивши для себе перспектив розвитку в журналістиці, перейшла в PR: спершу в агенцію Gres Todorchuk PR, а станом на травень 2019 року була комунікаційною менеджеркою компанії Depositphotos.\n\nУ розмові з MediaLab Online казала, що в PR знайшла більше свободи та варіантів реалізації, ніж у журналістиці.",
+    "en": "Anastasiia Fed-Titova worked in regional media in Lutsk and in television in Kyiv. Seeing no prospects for growth in journalism, she moved into PR, first at the agency Gres Todorchuk PR; as of May 2019 she was communications manager at Depositphotos.\n\nShe told MediaLab Online that in PR she had found more freedom and more ways to fulfil herself than in journalism."
+  },
+  "facts": [
+    [
+      "Компанія (2019)",
+      "Depositphotos"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "MediaLab Online: Бракувало світла: чотири історії журналісток, які пішли з професії, 07.05.2019",
+      "url": "https://medialab.online/news/shehasgone/"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "ihor-darmostuk",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Ігор Дармостук",
+    "en": "Ihor Darmostuk"
+  },
+  "sort": {
+    "uk": "Дармостук Ігор",
+    "en": "Darmostuk Ihor"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "дослідник журналістики, асистент Навчально-наукового інституту журналістики КНУ імені Тараса Шевченка",
+    "en": "Journalism researcher, assistant lecturer at the Institute of Journalism, Taras Shevchenko National University of Kyiv"
+  },
+  "summary": {
+    "uk": "Досліджує, як влада реагує на журналістські розслідування.",
+    "en": "Researches how the authorities respond to investigative journalism."
+  },
+  "bio": {
+    "uk": "Ігор Дармостук — асистент Навчально-наукового інституту журналістики Київського національного університету імені Тараса Шевченка.\n\n2025 року в науковому журналі «Образ» опублікував статтю «Інституційна відповідь на журналістські розслідування: аналіз дієвості за кейсами 2025 року» — аналіз 12 розслідувань, на які влада публічно відреагувала в першій половині 2025 року.",
+    "en": "Ihor Darmostuk is an assistant lecturer at the Institute of Journalism of Taras Shevchenko National University of Kyiv.\n\nIn 2025 he published in the journal Obraz a study of institutional responses to investigative journalism, analysing 12 investigations that the authorities publicly responded to in the first half of 2025."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Навчально-науковий інститут журналістики КНУ"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "Образ: Дармостук І. Інституційна відповідь на журналістські розслідування, 2025",
+      "url": "https://obraz.sumdu.edu.ua/index.php/journal/article/view/260"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "expert"
+}

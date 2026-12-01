@@ -1,0 +1,48 @@
+{
+  "slug": "serhii-prokopenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Сергій Прокопенко",
+    "en": "Serhii Prokopenko"
+  },
+  "sort": {
+    "uk": "Прокопенко Сергій",
+    "en": "Prokopenko Serhii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "головний редактор харківського медіа «Ґвара Медіа»",
+    "en": "Editor-in-chief of the Kharkiv outlet Gwara Media"
+  },
+  "summary": {
+    "uk": "Головний редактор «Ґвари Медіа» в Харкові.",
+    "en": "Editor-in-chief of Gwara Media in Kharkiv."
+  },
+  "bio": {
+    "uk": "Сергій Прокопенко — головний редактор харківського медіа «Ґвара Медіа».\n\nУ червні 2026 року в матеріалі «Накипіло» про кадрову кризу харківських медіа розповідав, що його команда виснажена на п'ятому році повномасштабної війни, а досвідчених журналістів важко залучити: ринок неструктурований, і працівників шукають через особисті контакти.",
+    "en": "Serhii Prokopenko is editor-in-chief of the Kharkiv outlet Gwara Media.\n\nIn June 2026, in a Nakipelo piece on the staffing crisis in Kharkiv media, he said his team was exhausted in the fifth year of the full-scale war and that experienced journalists were hard to attract because the market is unstructured and people are hired through personal contacts."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Ґвара Медіа»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "«Накипіло»: Виснаження, втома і постійний пошук: як виглядає кадрова криза медіа на Харківщині, 29.06.2026",
+      "url": "https://nakypilo.ua/teksty/vysnazhennia-vtoma-i-postiinyi-poshuk-yak-vyhliadaie-kadrova-kryza-media-na-kharkivshchyni/"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}

@@ -1,0 +1,48 @@
+{
+  "slug": "viacheslav-mavrychev",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "В'ячеслав Мавричев",
+    "en": "Viacheslav Mavrychev"
+  },
+  "sort": {
+    "uk": "Мавричев В'ячеслав",
+    "en": "Mavrychev Viacheslav"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "шеф-редактор «Суспільне. Харків»",
+    "en": "Managing editor of Suspilne Kharkiv"
+  },
+  "summary": {
+    "uk": "Шеф-редактор харківської редакції Суспільного.",
+    "en": "Managing editor of the Kharkiv newsroom of Ukraine's public broadcaster."
+  },
+  "bio": {
+    "uk": "В'ячеслав Мавричев — шеф-редактор «Суспільне. Харків», харківської редакції Суспільного мовлення.\n\nУ червні 2026 року в матеріалі «Накипіло» розповідав, що редакція постійно шукає людей: багато досвідчених журналістів виїхали на початку вторгнення, тож «Суспільне. Харків» наймає працівників дистанційно з інших міст.",
+    "en": "Viacheslav Mavrychev is managing editor of Suspilne Kharkiv, the Kharkiv newsroom of Ukraine's public broadcaster.\n\nIn June 2026 he told Nakipelo that the newsroom is constantly looking for people: many experienced journalists left at the start of the invasion, so Suspilne Kharkiv hires remotely from other cities."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Суспільне. Харків"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "«Накипіло»: Виснаження, втома і постійний пошук: як виглядає кадрова криза медіа на Харківщині, 29.06.2026",
+      "url": "https://nakypilo.ua/teksty/vysnazhennia-vtoma-i-postiinyi-poshuk-yak-vyhliadaie-kadrova-kryza-media-na-kharkivshchyni/"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}

@@ -161,6 +161,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-fed-titova",
+    "tag": "Анастасія Федь-Тітова",
+    "aliases": [],
+    "name": {
+      "uk": "Анастасія Федь-Тітова",
+      "en": "Anastasiia Fed-Titova"
+    },
+    "role": {
+      "uk": "колишня журналістка, фахівчиня з комунікацій",
+      "en": "Former journalist, communications specialist"
+    },
+    "summary": {
+      "uk": "Працювала в регіональних медіа й на телебаченні, згодом перейшла в PR.",
+      "en": "Worked in regional media and television, later moved into PR."
+    }
+  },
+  {
     "slug": "anastasiia-yurychko",
     "tag": "Анастасія Юричко",
     "aliases": [],
@@ -869,6 +886,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viacheslav-mavrychev",
+    "tag": "В'ячеслав Мавричев",
+    "aliases": [],
+    "name": {
+      "uk": "В'ячеслав Мавричев",
+      "en": "Viacheslav Mavrychev"
+    },
+    "role": {
+      "uk": "шеф-редактор «Суспільне. Харків»",
+      "en": "Managing editor of Suspilne Kharkiv"
+    },
+    "summary": {
+      "uk": "Шеф-редактор харківської редакції Суспільного.",
+      "en": "Managing editor of the Kharkiv newsroom of Ukraine's public broadcaster."
+    }
+  },
+  {
     "slug": "viacheslav-chornovil",
     "tag": "В'ячеслав Чорновіл",
     "aliases": [
@@ -1041,6 +1075,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка, яка зникла на окупованій території в серпні 2023 року й загинула в російському полоні у вересні 2024 року.",
       "en": "Journalist who disappeared in occupied territory in August 2023 and died in Russian captivity in September 2024."
+    }
+  },
+  {
+    "slug": "viktoriia-teravska",
+    "tag": "Вікторія Теравська",
+    "aliases": [],
+    "name": {
+      "uk": "Вікторія Теравська",
+      "en": "Viktoriia Teravska"
+    },
+    "role": {
+      "uk": "журналістка, авторка MediaLab Online",
+      "en": "Journalist, author for MediaLab Online"
+    },
+    "summary": {
+      "uk": "Журналістка, писала для MediaLab Online про людей медіа.",
+      "en": "Journalist who wrote for MediaLab Online about people in media."
     }
   },
   {
@@ -1922,6 +1973,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "diana-dutsyk",
+    "tag": "Діана Дуцик",
+    "aliases": [],
+    "name": {
+      "uk": "Діана Дуцик",
+      "en": "Diana Dutsyk"
+    },
+    "role": {
+      "uk": "медіаекспертка, виконавча директорка Українського інституту медіа та комунікації",
+      "en": "Media expert, executive director of the Ukrainian Institute for Media and Communication"
+    },
+    "summary": {
+      "uk": "Журналістка з 1992 року, медіаекспертка, викладачка Могилянської школи журналістики.",
+      "en": "Journalist since 1992, media expert, lecturer at the Mohyla School of Journalism."
+    }
+  },
+  {
     "slug": "dinaw-mengestu",
     "tag": "Дінау Менгесту",
     "aliases": [
@@ -2545,6 +2613,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керівник незалежної телекомпанії в Слов'янську, побитий біля входу в редакцію в липні 2001 року.",
       "en": "Head of an independent TV company in Sloviansk, beaten to death outside his newsroom in July 2001."
+    }
+  },
+  {
+    "slug": "ihor-darmostuk",
+    "tag": "Ігор Дармостук",
+    "aliases": [],
+    "name": {
+      "uk": "Ігор Дармостук",
+      "en": "Ihor Darmostuk"
+    },
+    "role": {
+      "uk": "дослідник журналістики, асистент Навчально-наукового інституту журналістики КНУ імені Тараса Шевченка",
+      "en": "Journalism researcher, assistant lecturer at the Institute of Journalism, Taras Shevchenko National University of Kyiv"
+    },
+    "summary": {
+      "uk": "Досліджує, як влада реагує на журналістські розслідування.",
+      "en": "Researches how the authorities respond to investigative journalism."
     }
   },
   {
@@ -4804,6 +4889,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "serhii-prokopenko",
+    "tag": "Сергій Прокопенко",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Прокопенко",
+      "en": "Serhii Prokopenko"
+    },
+    "role": {
+      "uk": "головний редактор харківського медіа «Ґвара Медіа»",
+      "en": "Editor-in-chief of the Kharkiv outlet Gwara Media"
+    },
+    "summary": {
+      "uk": "Головний редактор «Ґвари Медіа» в Харкові.",
+      "en": "Editor-in-chief of Gwara Media in Kharkiv."
+    }
+  },
+  {
     "slug": "serhii-sydorov",
     "tag": "Сергій Сидоров",
     "aliases": [
@@ -5713,6 +5815,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка й медіаменеджерка, головна редакторка сайту NV, раніше вісім років очолювала сайт «Корреспондент.net».",
       "en": "Journalist and media manager, editor-in-chief of the NV website; previously led Korrespondent.net for eight years."
+    }
+  },
+  {
+    "slug": "yuliia-menzhulina",
+    "tag": "Юлія Менжуліна",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Менжуліна",
+      "en": "Yuliia Menzhulina"
+    },
+    "role": {
+      "uk": "колишня телевізійна журналістка",
+      "en": "Former television journalist"
+    },
+    "summary": {
+      "uk": "Працювала на телевізійних реаліті-шоу, згодом перейшла в IT-компанію.",
+      "en": "Worked on television reality shows, later moved to an IT company."
+    }
+  },
+  {
+    "slug": "yuliia-napolska",
+    "tag": "Юлія Напольська",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Напольська",
+      "en": "Yuliia Napolska"
+    },
+    "role": {
+      "uk": "регіональна представниця Інституту масової інформації в Харківській області",
+      "en": "Regional representative of the Institute of Mass Information in Kharkiv region"
+    },
+    "summary": {
+      "uk": "Представниця ІМІ на Харківщині.",
+      "en": "Institute of Mass Information representative in Kharkiv region."
     }
   },
   {

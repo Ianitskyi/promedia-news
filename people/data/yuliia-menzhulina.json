@@ -1,0 +1,48 @@
+{
+  "slug": "yuliia-menzhulina",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Юлія Менжуліна",
+    "en": "Yuliia Menzhulina"
+  },
+  "sort": {
+    "uk": "Менжуліна Юлія",
+    "en": "Menzhulina Yuliia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишня телевізійна журналістка",
+    "en": "Former television journalist"
+  },
+  "summary": {
+    "uk": "Працювала на телевізійних реаліті-шоу, згодом перейшла в IT-компанію.",
+    "en": "Worked on television reality shows, later moved to an IT company."
+  },
+  "bio": {
+    "uk": "Юлія Менжуліна працювала на телебаченні, зокрема на реаліті-шоу. Пішла з професії, бо, за її словами, їй стало нестерпно постійно лізти людям у душу; станом на травень 2019 року працювала happiness-менеджеркою в IT-компанії Genesis.\n\nСвою історію розповіла MediaLab Online у 2019 році.",
+    "en": "Yuliia Menzhulina worked in television, including on reality shows. She left the profession because, in her words, constantly intruding into people's private pain had become unbearable; as of May 2019 she worked as happiness manager at the IT company Genesis.\n\nShe told her story to MediaLab Online in 2019."
+  },
+  "facts": [
+    [
+      "Компанія (2019)",
+      "Genesis"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "MediaLab Online: Бракувало світла: чотири історії журналісток, які пішли з професії, 07.05.2019",
+      "url": "https://medialab.online/news/shehasgone/"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}

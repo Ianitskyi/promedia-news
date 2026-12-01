@@ -1,0 +1,48 @@
+{
+  "slug": "yuliia-napolska",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Юлія Напольська",
+    "en": "Yuliia Napolska"
+  },
+  "sort": {
+    "uk": "Напольська Юлія",
+    "en": "Napolska Yuliia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "регіональна представниця Інституту масової інформації в Харківській області",
+    "en": "Regional representative of the Institute of Mass Information in Kharkiv region"
+  },
+  "summary": {
+    "uk": "Представниця ІМІ на Харківщині.",
+    "en": "Institute of Mass Information representative in Kharkiv region."
+  },
+  "bio": {
+    "uk": "Юлія Напольська — регіональна представниця Інституту масової інформації в Харківській області.\n\nУ червні 2026 року підготувала для «Накипіло» матеріал про кадрову кризу харківських медіа, у якому редактори розповіли, як шукають і утримують працівників.",
+    "en": "Yuliia Napolska is the regional representative of the Institute of Mass Information in Kharkiv region.\n\nIn June 2026 she wrote a piece for Nakipelo on the staffing crisis in Kharkiv media, in which editors described how they look for and keep staff."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Інститут масової інформації"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "«Накипіло»: Виснаження, втома і постійний пошук: як виглядає кадрова криза медіа на Харківщині, 29.06.2026",
+      "url": "https://nakypilo.ua/teksty/vysnazhennia-vtoma-i-postiinyi-poshuk-yak-vyhliadaie-kadrova-kryza-media-na-kharkivshchyni/"
+    },
+    {
+      "title": "ProMedia: Професія без блиску. Чому журналістика перестала бути модною?",
+      "url": "https://news.promedia.report/article/profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}
