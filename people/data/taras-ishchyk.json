@@ -1,0 +1,64 @@
+{
+  "slug": "taras-ishchyk",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Тарас Іщик",
+    "en": "Taras Ishchyk"
+  },
+  "sort": {
+    "uk": "Іщик Тарас",
+    "en": "Ishchyk Taras"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "військовослужбовець, графічний дизайнер ЗСУ",
+    "en": "serviceman, graphic designer of the Armed Forces of Ukraine"
+  },
+  "summary": {
+    "uk": "Військовослужбовець і графічний дизайнер, автор візуального стилю Збройних сил України, автор книжки «In Gloria Vivet» про військову меморіальну культуру.",
+    "en": "Serviceman and graphic designer who created the visual identity of the Armed Forces of Ukraine; author of In Gloria Vivet, a book on military memorial culture."
+  },
+  "bio": {
+    "uk": "Тарас Іщик — військовослужбовець і графічний дизайнер зі Львова. Здобував освіту редактора друкованих видань, змалку був у Пласті. 2022 року заступив на службу і розробив графічний стиль комунікації головнокомандувача Валерія Залужного, а згодом — візуальний стиль Збройних сил України. Разом із Дмитром Растворцевим створив шрифт ЗСУ UAF Sans.\n\nОдин з ініціаторів військового меморіального шрифту для поховань. З 2024 року працює над книжкою «In Gloria Vivet. Концепція української військової меморіальної культури» («Видавництво 333»), вихід якої заплановано на 6 грудня 2026 року. Виступає за спільні стандарти військових поховань і державну політику пам'яті.",
+    "en": "Taras Ishchyk is a serviceman and graphic designer from Lviv. He trained as an editor of print publications and has been in Plast, the Ukrainian scouting organisation, since childhood. In 2022 he joined the army and designed the communication style of Commander-in-Chief Valerii Zaluzhnyi, and then the visual identity of the Armed Forces of Ukraine. With Dmytro Rastvortsev he created the UAF Sans typeface.\n\nHe is one of the initiators of a military memorial typeface for graves. Since 2024 he has been working on the book In Gloria Vivet. A Concept of Ukrainian Military Memorial Culture (Vydavnytstvo 333), due out on 6 December 2026. He advocates common standards for military burials and a state policy of memory."
+  },
+  "facts": [
+    [
+      "Діяльність",
+      "графічний дизайнер, військовослужбовець"
+    ],
+    [
+      "Книжка",
+      "«In Gloria Vivet» (2026)"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/taras-ishchyk.jpg",
+    "caption": {
+      "uk": "Фото: Галина Зварич для The Ukrainians.",
+      "en": "Photo: Halyna Zvarych for The Ukrainians."
+    },
+    "article": "taras-ishchyk-kamin-yakyi-perezhyve-nas"
+  },
+  "sources": [
+    {
+      "title": "Українська правда. Життя: «У дискусії про військові меморіали найменше чути самих військових»",
+      "url": "https://life.pravda.com.ua/culture/yak-ukrajini-stvoriti-vlasnu-viyskovu-memorialnu-kulturu-318994/"
+    },
+    {
+      "title": "Українська правда. Життя: історія військового, що створив графічний дизайн для ЗСУ",
+      "url": "https://life.pravda.com.ua/society/hto-stvoriv-grafichniy-dizayn-dlya-zsu-istoriya-plastuna-ta-aktivista-zi-lvova-303645/"
+    },
+    {
+      "title": "АрміяInform: графічний стиль українського війська, який розробив солдат",
+      "url": "https://armyinform.com.ua/2023/04/19/grafichnyj-styl-ukrayinskogo-vijska-yakyj-rozrobyv-soldat/"
+    },
+    {
+      "title": "Новини ПроМедіа: інтерв'ю з Тарасом Іщиком (01.12.2026)",
+      "url": "https://news.promedia.report/article/taras-ishchyk-kamin-yakyi-perezhyve-nas"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "other"
+}

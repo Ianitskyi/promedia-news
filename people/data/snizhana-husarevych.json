@@ -1,0 +1,54 @@
+{
+  "slug": "snizhana-husarevych",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Сніжана Гусаревич",
+    "en": "Snizhana Husarevych"
+  },
+  "sort": {
+    "uk": "Гусаревич Сніжана",
+    "en": "Husarevych Snizhana"
+  },
+  "aliases": [
+    "Snizhana Gusarevych"
+  ],
+  "role": {
+    "uk": "режисерка документального кіно",
+    "en": "documentary filmmaker"
+  },
+  "summary": {
+    "uk": "Режисерка документального фільму «Квіти Марса» про військове кладовище у Львові та авторка мультимедійного проєкту «Квіти на Марсовому» про культуру пам'яті.",
+    "en": "Director of the documentary Flowers of Mars about the military cemetery in Lviv and author of the multimedia project Flowers on the Field of Mars about the culture of memory."
+  },
+  "bio": {
+    "uk": "Сніжана Гусаревич — українська режисерка документального кіно. Знімає фільм «Квіти Марса» (Flowers of Mars): спостереження за людьми, які щодня організовують поховання загиблих воїнів на Марсовому полі у Львові. Фільм є в каталозі фестивалю Docudays UA і в базі Міжнародної асоціації документалістів (IDA).\n\nУ межах документального мультимедійного проєкту «Квіти на Марсовому» записує розмови про організацію військових поховань і формування культури пам'яті в Україні. 1 грудня 2026 року ПроМедіа опублікувала її інтерв'ю з військовим і дизайнером Тарасом Іщиком.",
+    "en": "Snizhana Husarevych is a Ukrainian documentary filmmaker. She is making Flowers of Mars, an observational film about the people who organise daily funerals of fallen soldiers at the Field of Mars military cemetery in Lviv. The film is listed in the catalogue of the Docudays UA festival and by the International Documentary Association.\n\nFor the documentary multimedia project Flowers on the Field of Mars she records conversations about military burials and the shaping of a culture of memory in Ukraine. On 1 December 2026 ProMedia published her interview with soldier and designer Taras Ishchyk."
+  },
+  "facts": [
+    [
+      "Діяльність",
+      "режисерка документального кіно"
+    ],
+    [
+      "Проєкт",
+      "«Квіти Марса» / «Квіти на Марсовому»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Docudays UA: Flowers of Mars",
+      "url": "https://docudays.ua/eng/catalogue/films/147/"
+    },
+    {
+      "title": "International Documentary Association: Flowers of Mars",
+      "url": "https://documentary.org/node/40855"
+    },
+    {
+      "title": "Новини ПроМедіа: інтерв'ю з Тарасом Іщиком (01.12.2026)",
+      "url": "https://news.promedia.report/article/taras-ishchyk-kamin-yakyi-perezhyve-nas"
+    }
+  ],
+  "updated": "2026-12-01",
+  "kind": "journalist"
+}

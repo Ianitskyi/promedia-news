@@ -5017,6 +5017,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "snizhana-husarevych",
+    "tag": "Сніжана Гусаревич",
+    "aliases": [
+      "Snizhana Gusarevych"
+    ],
+    "name": {
+      "uk": "Сніжана Гусаревич",
+      "en": "Snizhana Husarevych"
+    },
+    "role": {
+      "uk": "режисерка документального кіно",
+      "en": "documentary filmmaker"
+    },
+    "summary": {
+      "uk": "Режисерка документального фільму «Квіти Марса» про військове кладовище у Львові та авторка мультимедійного проєкту «Квіти на Марсовому» про культуру пам'яті.",
+      "en": "Director of the documentary Flowers of Mars about the military cemetery in Lviv and author of the multimedia project Flowers on the Field of Mars about the culture of memory."
+    }
+  },
+  {
     "slug": "sofiia-dubik",
     "tag": "Софія Дубік",
     "aliases": [],
@@ -5250,6 +5269,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній політичний редактор Süddeutsche Zeitung, з 2016 року професор Університету Йоганна Гутенберга в Майнці.",
       "en": "Former political editor at Süddeutsche Zeitung; professor at Johannes Gutenberg University Mainz since 2016."
+    }
+  },
+  {
+    "slug": "taras-ishchyk",
+    "tag": "Тарас Іщик",
+    "aliases": [],
+    "name": {
+      "uk": "Тарас Іщик",
+      "en": "Taras Ishchyk"
+    },
+    "role": {
+      "uk": "військовослужбовець, графічний дизайнер ЗСУ",
+      "en": "serviceman, graphic designer of the Armed Forces of Ukraine"
+    },
+    "summary": {
+      "uk": "Військовослужбовець і графічний дизайнер, автор візуального стилю Збройних сил України, автор книжки «In Gloria Vivet» про військову меморіальну культуру.",
+      "en": "Serviceman and graphic designer who created the visual identity of the Armed Forces of Ukraine; author of In Gloria Vivet, a book on military memorial culture."
     }
   },
   {
