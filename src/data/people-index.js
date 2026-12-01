@@ -2860,6 +2860,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kevin-roose",
+    "tag": "Кевін Руз",
+    "aliases": [],
+    "name": {
+      "uk": "Кевін Руз",
+      "en": "Kevin Roose"
+    },
+    "role": {
+      "uk": "технологічний журналіст, співведучий шоу Machine Gods",
+      "en": "tech journalist, co-host of Machine Gods"
+    },
+    "summary": {
+      "uk": "Американський технологічний журналіст, колишній автор The New York Times, співведучий відеошоу про штучний інтелект Machine Gods.",
+      "en": "US tech journalist, formerly of The New York Times, co-host of the AI video show Machine Gods."
+    }
+  },
+  {
+    "slug": "casey-newton",
+    "tag": "Кейсі Ньютон",
+    "aliases": [],
+    "name": {
+      "uk": "Кейсі Ньютон",
+      "en": "Casey Newton"
+    },
+    "role": {
+      "uk": "технологічний журналіст, засновник Platformer, співведучий шоу Machine Gods",
+      "en": "tech journalist, founder of Platformer, co-host of Machine Gods"
+    },
+    "summary": {
+      "uk": "Американський технологічний журналіст, засновник розсилки Platformer і співведучий відеошоу про штучний інтелект Machine Gods.",
+      "en": "US tech journalist, founder of the Platformer newsletter and co-host of the AI video show Machine Gods."
+    }
+  },
+  {
     "slug": "kate-julian",
     "tag": "Кейт Джуліан",
     "aliases": [

@@ -1,0 +1,54 @@
+{
+  "slug": "casey-newton",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Кейсі Ньютон",
+    "en": "Casey Newton"
+  },
+  "sort": {
+    "uk": "Ньютон Кейсі",
+    "en": "Newton Casey"
+  },
+  "role": {
+    "uk": "технологічний журналіст, засновник Platformer, співведучий шоу Machine Gods",
+    "en": "tech journalist, founder of Platformer, co-host of Machine Gods"
+  },
+  "summary": {
+    "uk": "Американський технологічний журналіст, засновник розсилки Platformer і співведучий відеошоу про штучний інтелект Machine Gods.",
+    "en": "US tech journalist, founder of the Platformer newsletter and co-host of the AI video show Machine Gods."
+  },
+  "bio": {
+    "uk": "Кейсі Ньютон — американський технологічний журналіст, засновник розсилки Platformer. Разом із Кевіном Рузом вів подкаст The New York Times «Hard Fork».\n\nУ вересні 2026 року Кейсі Ньютон і Кевін Руз оголосили, що йдуть із «Hard Fork» і запускають власне відеошоу про штучний інтелект «Машинні боги» (Machine Gods) у партнерстві з американським громадським радіо NPR. Шоу виходить двічі на тиждень із жовтня 2026 року. Центр Тарбелла з журналістики про штучний інтелект виділив на нього грант у 480 тисяч доларів."
+  },
+  "facts": [
+    [
+      "Проєкти",
+      "Platformer (засновник), Machine Gods (співведучий)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "NPR: Casey Newton and Kevin Roose partner with NPR to launch 'Machine Gods'",
+      "url": "https://www.gpb.org/node/1543166"
+    },
+    {
+      "title": "Axios: Kevin Roose and Casey Newton partner with NPR for new AI show",
+      "url": "https://www.axios.com/2026/09/16/npr-machine-gods-kevin-roose-casey-newton"
+    },
+    {
+      "title": "Nieman Lab: NPR, the quintessential audio news brand, adapts to a video-first future",
+      "url": "https://www.niemanlab.org/2026/09/npr-the-quintessential-audio-news-brand-adapts-to-a-video-first-future/"
+    },
+    {
+      "title": "Tarbell Center for AI Journalism: Institutional Grants",
+      "url": "https://www.tarbellcenter.org/institutional-grants"
+    },
+    {
+      "title": "ПроМедіа: Гранти до $500 тисяч для редакцій, що пишуть про штучний інтелект",
+      "url": "https://news.promedia.report/article/hranty-do-500-tysiach-dolariv-dlia-redaktsii-shcho-pyshut-pro-shtuchnyi-intelekt"
+    }
+  ],
+  "updated": "2026-12-01"
+}
