@@ -1,0 +1,69 @@
+{
+  "slug": "charli-bekket-zhurnalistyka-yaku-robliat-liudy-stane-premialnym-produktom",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Claude independent agent (session reviewer)",
+  "reviewedAt": "2026-12-01T21:30:28.603Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Другий прохід — звірка з PDF уривку в LSE Review of Books. Знайдено перебільшення в ліді, неточні модальності («остаточно», «ні на що не вплинули»), вигаданий причинний зв'язок і надто близький до оригіналу порядок переказу; усе виправлено, текст переставлено. Факти поза уривком (Routledge, Daily Maverick, LSE Player) підтверджено.",
+    "factCheck": [
+      {
+        "claim": "ШІ змусить журналістику змінитися глибше, ніж будь-що від появи інтернету",
+        "status": "doubtful",
+        "evidence": "В оригіналі — припущення (could include the most significant transformation)",
+        "sourceUrl": "https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/01/feature-essay-reimagining-journalism-in-the-ai-era-charlie-beckett/",
+        "fix": "«може стати найбільшою зміною»"
+      },
+      {
+        "claim": "новини остаточно перетворяться з продукту на послугу",
+        "status": "doubtful",
+        "evidence": "В оригіналі перехід «посилиться» (intensify)",
+        "sourceUrl": "https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/01/feature-essay-reimagining-journalism-in-the-ai-era-charlie-beckett/",
+        "fix": "«дедалі більше ставатимуть послугою»"
+      },
+      {
+        "claim": "діпфейки ні на що не вплинули",
+        "status": "doubtful",
+        "evidence": "little noticeable impact",
+        "sourceUrl": "https://blogs.lse.ac.uk/lsereviewofbooks/2026/12/01/feature-essay-reimagining-journalism-in-the-ai-era-charlie-beckett/",
+        "fix": "«мало на що помітно вплинули»"
+      },
+      {
+        "claim": "Стілі Хараламбус — співзасновник і CEO Daily Maverick; книжка вийшла 14.10.2026; виступ 23.11.2026",
+        "status": "confirmed",
+        "evidence": "Reuters Institute, Routledge, LSE Player",
+        "sourceUrl": "https://reutersinstitute.politics.ox.ac.uk/people/styli-charalambous",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Обсяг виробництва… стане легко; найбільші ростимуть… середні",
+        "likelySource": "LSE Review of Books (уривок, CC BY-NC-ND)",
+        "kind": "close_paraphrase",
+        "fix": "Стиснуто до узагальнень, змінено порядок тез; дослівно лише одна цитата"
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Через це вміння писати",
+        "problem": "причинного зв'язку в оригіналі немає",
+        "fix": "прибрано"
+      },
+      {
+        "fragment": "бульбашки луснули",
+        "problem": "неточно",
+        "fix": "«навіть коли технологічна бульбашка лускає»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Чарлі Беккет: журналістика, яку роблять люди, стане преміальним продуктом"
+    ],
+    "illustration": []
+  }
+}
