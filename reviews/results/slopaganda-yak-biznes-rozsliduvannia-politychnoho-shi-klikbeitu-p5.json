@@ -1,0 +1,26 @@
+{
+  "slug": "slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu",
+  "kind": "article",
+  "pass": 5,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-01T20:37:45.315Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Стиль і правила на версії за PDF: дрібні правки (у/в, «видають себе за», підмет у реченні про монетизацію). Правила дотримано.",
+    "factCheck": [],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "монетизувати їх не мали б права",
+        "problem": "бракує підмета",
+        "fix": "платформи не мали б права їх монетизувати"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
