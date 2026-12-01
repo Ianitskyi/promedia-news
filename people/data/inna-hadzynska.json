@@ -1,0 +1,37 @@
+{
+  "slug": "inna-hadzynska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Інна Гадзинська",
+    "en": "Inna Hadzynska"
+  },
+  "sort": {
+    "uk": "Гадзинська Інна",
+    "en": "Hadzynska Inna"
+  },
+  "role": {
+    "uk": "авторка Texty.org.ua",
+    "en": "Author at Texty.org.ua"
+  },
+  "summary": {
+    "uk": "Журналістка українського медіа Texty.org.ua.",
+    "en": "Journalist at the Ukrainian outlet Texty.org.ua."
+  },
+  "bio": {
+    "uk": "У листопаді 2026 року Інна Гадзинська разом із колегами з Texty.org.ua опублікувала дослідження «Фабрика суспільної думки» про ботів у коментарях під відео українських суспільно-політичних каналів на YouTube: команда проаналізувала 94 мільйони коментарів і виявила 42 тисячі ботів.\n\nІнші матеріали — на [сторінці автора на Texty.org.ua](https://texty.org.ua/author/inna-hadzynska/).",
+    "en": "In November 2026, Inna Hadzynska and colleagues at Texty.org.ua published “The Opinion Factory”, a study of bots in the comments under videos from Ukrainian current-affairs channels on YouTube: the team analysed 94 million comments and detected 42,000 bots.\n\nHer other work is on [the author page at Texty.org.ua](https://texty.org.ua/author/inna-hadzynska/)."
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: матеріали автора «Інна Гадзинська»",
+      "url": "https://texty.org.ua/author/inna-hadzynska/"
+    },
+    {
+      "title": "Texty.org.ua: Фабрика суспільної думки. Як діють боти на українському Ютубі",
+      "url": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/"
+    }
+  ],
+  "updated": "2026-12-01"
+}

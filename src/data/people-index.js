@@ -2692,6 +2692,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "inna-hadzynska",
+    "tag": "Інна Гадзинська",
+    "aliases": [],
+    "name": {
+      "uk": "Інна Гадзинська",
+      "en": "Inna Hadzynska"
+    },
+    "role": {
+      "uk": "авторка Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Журналістка українського медіа Texty.org.ua.",
+      "en": "Journalist at the Ukrainian outlet Texty.org.ua."
+    }
+  },
+  {
     "slug": "irma-dimitradze",
     "tag": "Ірма Дімітрадзе",
     "aliases": [
@@ -3931,6 +3948,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nadia-kelm",
+    "tag": "Надя Кельм",
+    "aliases": [],
+    "name": {
+      "uk": "Надя Кельм",
+      "en": "Nadia Kelm"
+    },
+    "role": {
+      "uk": "авторка Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Журналістка українського медіа Texty.org.ua.",
+      "en": "Journalist at the Ukrainian outlet Texty.org.ua."
+    }
+  },
+  {
     "slug": "narges-mohammadi",
     "tag": "Наргес Мохаммаді",
     "aliases": [],
@@ -3982,6 +4016,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишня продюсерка Суспільного; у Мінкульті відповідає за європейську інтеграцію, зокрема за питання підтримки медіа.",
       "en": "Former Suspilne producer; at the Ministry of Culture she is responsible for European integration, including media support."
+    }
+  },
+  {
+    "slug": "nataliia-romanyshyn",
+    "tag": "Наталія Романишин",
+    "aliases": [],
+    "name": {
+      "uk": "Наталія Романишин",
+      "en": "Nataliia Romanyshyn"
+    },
+    "role": {
+      "uk": "авторка Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Журналістка українського медіа Texty.org.ua.",
+      "en": "Journalist at the Ukrainian outlet Texty.org.ua."
     }
   },
   {
@@ -4146,6 +4197,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишня членкиня правління CPJ, яка заперечувала проти перегляду визначення журналіста.",
       "en": "Former CPJ board member who objected to revisiting the definition of a journalist."
+    }
+  },
+  {
+    "slug": "nikita-holovinskyi",
+    "tag": "Нікіта Головінський",
+    "aliases": [],
+    "name": {
+      "uk": "Нікіта Головінський",
+      "en": "Nikita Holovinskyi"
+    },
+    "role": {
+      "uk": "автор Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Журналіст українського медіа Texty.org.ua.",
+      "en": "Journalist at the Ukrainian outlet Texty.org.ua."
     }
   },
   {
@@ -4993,6 +5061,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює «Українську правду» з 2014 року; лауреатка міжнародної нагороди CPJ за свободу преси.",
       "en": "Editor-in-chief of Ukrainska Pravda since 2014; recipient of CPJ's International Press Freedom Award."
+    }
+  },
+  {
+    "slug": "serhii-mikhalkov",
+    "tag": "Сергій Міхальков",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Міхальков",
+      "en": "Serhii Mikhalkov"
+    },
+    "role": {
+      "uk": "автор Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Журналіст українського медіа Texty.org.ua.",
+      "en": "Journalist at the Ukrainian outlet Texty.org.ua."
     }
   },
   {
