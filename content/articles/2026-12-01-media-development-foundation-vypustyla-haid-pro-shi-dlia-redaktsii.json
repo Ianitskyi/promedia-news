@@ -27,19 +27,20 @@
     "Internews"
   ],
   "cover": {
-    "url": "/img/news/mdf-gaid-shi-dlia-rehionalnykh-redaktsii.jpg",
-    "alt": "Обкладинка гайду «ШІ для регіональних редакцій»",
+    "url": "/img/news/mdf-gaid-shi-oblozhka-i-diahramy.jpg",
+    "alt": "Обкладинка гайду «ШІ для регіональних редакцій» і сторінка з діаграмами дослідження",
     "caption": {
-      "uk": "Обкладинка гайду «ШІ для регіональних редакцій». Ілюстрація: Media Development Foundation.",
-      "en": "Cover of the guide “AI for Regional Newsrooms”. Illustration: Media Development Foundation.",
-      "crh": "«Regional redaktsiyalar içün suniy zekâ» qılavuzınıñ qapağı. İllüstratsiya: Media Development Foundation.",
-      "de": "Titelseite des Leitfadens „KI für Regionalredaktionen“. Illustration: Media Development Foundation.",
-      "pl": "Okładka poradnika „AI dla redakcji regionalnych”. Ilustracja: Media Development Foundation.",
-      "fr": "Couverture du guide « L’IA pour les rédactions régionales ». Illustration : Media Development Foundation."
+      "uk": "Обкладинка гайду «ШІ для регіональних редакцій» і сторінка з результатами дослідження. Ілюстрація: Media Development Foundation.",
+      "en": "Cover of the guide “AI for Regional Newsrooms” and a page with the research findings. Illustration: Media Development Foundation.",
+      "crh": "«Regional redaktsiyalar içün suniy zekâ» qılavuzınıñ qapağı ve tedqiqat neticeleri olğan saife. İllüstratsiya: Media Development Foundation.",
+      "de": "Titelseite des Leitfadens „KI für Regionalredaktionen“ und eine Seite mit den Studienergebnissen. Illustration: Media Development Foundation.",
+      "pl": "Okładka poradnika „AI dla redakcji regionalnych” i strona z wynikami badania. Ilustracja: Media Development Foundation.",
+      "fr": "Couverture du guide « L’IA pour les rédactions régionales » et une page présentant les résultats de l’étude. Illustration : Media Development Foundation."
     }
   },
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "image",
-  "revision": "2026-12-01-mdf-orhanizatsiia"
+  "revision": "2026-12-01-mdf-oblozhka-b",
+  "coverRevision": "2026-12-01-mdf-oblozhka-b"
 }
