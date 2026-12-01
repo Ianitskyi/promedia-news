@@ -21,6 +21,11 @@ const ERRORS_TABLE_SQL =
 // articlesPerDay — скільки новин на добу (київська доба), maxArticlesPerRun — скільки за один запуск cron.
 // Від найсвіжіших до найстаріших, через 2 години після останньої правки. Нові новини, опубліковані через код
 // одразу з польським текстом (titlePl…), у ліміт не входять — їх перекладати не треба.
+// Рішення Андрія Яніцького 01.12.2026: OpenAI перекладає лише НОВІ новини (опубліковані за останні
+// OPENAI_NEW_ONLY_DAYS дні) — якщо на балансі є гроші. Архів і все, що OpenAI не зміг перекласти,
+// перекладають сесії Claude (scripts/export-translation-queue.mjs → content/translations/).
+export const OPENAI_NEW_ONLY_DAYS = 3;
+export const NEW_ONLY_SQL = (alias) => `datetime(${alias}.published_at) >= datetime('now', '-${OPENAI_NEW_ONLY_DAYS} days')`;
 export const PL_ARTICLES_PER_DAY = 25;
 export const FR_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
@@ -273,7 +278,7 @@ export async function pendingFor(db, lang, { projects = true, articles = true } 
   if (articles) {
     const article = await db.prepare(
       `SELECT a.* FROM articles a WHERE a.status = 'published' AND a.deleted_at IS NULL
-         AND ${needsSql("a", lang)}
+         AND ${needsSql("a", lang)} AND ${NEW_ONLY_SQL("a")}
          AND datetime(COALESCE(a.updated_at, a.published_at, a.created_at)) <= ${SETTLE_SQL} AND ${notFailedRecently("article", "a", lang)}
        ORDER BY ${pinActiveSql("a.")} DESC, (a.card_style = 'hero') DESC, a.published_at DESC LIMIT 1`
     ).first();

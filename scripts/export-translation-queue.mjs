@@ -6,7 +6,13 @@ import {d1, needsSql, checkLang} from './translation-common.mjs';
 
 const lang = checkLang(process.argv[2] || 'pl');
 const limit = Math.max(1, Math.min(30, Number(process.argv[3] || 8)));
-const where = `a.status = 'published' AND a.deleted_at IS NULL AND ${needsSql(lang)}`;
+// Свіжі новини (за останні 3 дні) перекладає OpenAI, поки на балансі є гроші. Claude бере їх лише тоді,
+// коли OpenAI не впорався (є запис у translation_errors) — рішення Андрія Яніцького 01.12.2026.
+const fresh = `datetime(a.published_at) >= datetime('now', '-3 days')`;
+const openaiFailed = `EXISTS (SELECT 1 FROM translation_errors e WHERE e.kind = 'article' AND e.item_id = a.id AND e.lang = '${lang}')`;
+// Переклади з'являються не раніше ніж через 2 години після публікації чи останньої правки (рішення Андрія 01.12.2026).
+const settled = `datetime(COALESCE(a.updated_at, a.published_at)) <= datetime('now', '-2 hours')`;
+const where = `a.status = 'published' AND a.deleted_at IS NULL AND ${needsSql(lang)} AND ${settled} AND (NOT ${fresh} OR ${openaiFailed})`;
 const [{pending}] = d1(`SELECT COUNT(*) AS pending FROM articles a WHERE ${where}`);
 const [{total}] = d1(`SELECT COUNT(*) AS total FROM articles a WHERE a.status = 'published' AND a.deleted_at IS NULL`);
 const rows = d1(`SELECT a.slug, COALESCE(a.updated_at, a.published_at) AS source_updated_at, a.published_at,
