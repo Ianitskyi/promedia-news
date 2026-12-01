@@ -30,8 +30,12 @@
     ]
   ],
   "photo": {
-    "wiki": [],
-    "check": []
+    "url": "https://news.promedia.report/img/news/diana-dutsyk-ukrinform.jpg",
+    "caption": {
+      "uk": "Фото: Укрінформ.",
+      "en": "Photo: Ukrinform."
+    },
+    "article": "profesiia-bez-blysku-chomu-zhurnalistyka-perestala-buty-modnoiu"
   },
   "sources": [
     {
