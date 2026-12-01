@@ -1,0 +1,25 @@
+{
+  "slug": "slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu",
+  "kind": "article",
+  "pass": 3,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-01T20:37:41.487Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фінальне читання першої версії: обов'язкових правок немає, цифри узгоджуються між собою.",
+    "factCheck": [],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Пояснити базу 3362 сторінки (без груп)",
+        "why": "інакше суперечить 4642"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
