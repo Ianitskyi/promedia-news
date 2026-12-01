@@ -1,0 +1,50 @@
+{
+  "slug": "harlem-desir",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "official",
+  "name": {
+    "uk": "Арлем Дезір",
+    "en": "Harlem Désir"
+  },
+  "sort": {
+    "uk": "Дезір Арлем",
+    "en": "Désir Harlem"
+  },
+  "aliases": [
+    "Harlem Désir"
+  ],
+  "role": {
+    "uk": "французький політик, представник ОБСЄ з питань свободи медіа у 2017–2020 роках",
+    "en": "French politician, OSCE Representative on Freedom of the Media in 2017–2020"
+  },
+  "summary": {
+    "uk": "Його мандат у ОБСЄ 2020 року не продовжили, бо проти виступили Азербайджан і Таджикистан.",
+    "en": "His OSCE mandate was not renewed in 2020 after Azerbaijan and Tajikistan objected."
+  },
+  "bio": {
+    "uk": "Арлем Дезір (нар. 1959) — французький політик, співзасновник антирасистської організації SOS Racisme, депутат Європарламенту, державний секретар Франції у справах Європи. У 2017–2020 роках — представник ОБСЄ з питань свободи медіа. 2020 року Азербайджан і Таджикистан заблокували продовження його мандата; Баку, за даними Радіо Свобода, не влаштовувала його критика ситуації зі свободою слова в Азербайджані.",
+    "en": "Harlem Désir (born 1959) is a French politician, co-founder of the anti-racist group SOS Racisme, a former MEP and former French Secretary of State for European Affairs. In 2017–2020 he was the OSCE Representative on Freedom of the Media. In 2020 Azerbaijan and Tajikistan blocked the renewal of his mandate; according to RFE/RL, Baku objected to his criticism of the free speech situation in Azerbaijan."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ОБСЄ (2017–2020)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "OSCE: Harlem Désir",
+      "url": "https://www.osce.org/node/457633"
+    },
+    {
+      "title": "RFE/RL: How Tajikistan blocked term extensions for key OSCE officials",
+      "url": "https://www.rferl.org/a/how-tajikistan-blocked-term-extensions-for-key-osce-officials/30738021.html"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

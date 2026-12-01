@@ -435,6 +435,44 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "agnes-callamard",
+    "tag": "Аньєс Калламар",
+    "aliases": [
+      "Agnès Callamard"
+    ],
+    "name": {
+      "uk": "Аньєс Калламар",
+      "en": "Agnès Callamard"
+    },
+    "role": {
+      "uk": "генеральна секретарка Amnesty International, колишня очільниця Article 19",
+      "en": "Secretary General of Amnesty International, former head of Article 19"
+    },
+    "summary": {
+      "uk": "Очолює Amnesty International з 2021 року; раніше керувала організацією Article 19 і була спецдоповідачкою ООН.",
+      "en": "Has led Amnesty International since 2021; previously headed Article 19 and was a UN special rapporteur."
+    }
+  },
+  {
+    "slug": "harlem-desir",
+    "tag": "Арлем Дезір",
+    "aliases": [
+      "Harlem Désir"
+    ],
+    "name": {
+      "uk": "Арлем Дезір",
+      "en": "Harlem Désir"
+    },
+    "role": {
+      "uk": "французький політик, представник ОБСЄ з питань свободи медіа у 2017–2020 роках",
+      "en": "French politician, OSCE Representative on Freedom of the Media in 2017–2020"
+    },
+    "summary": {
+      "uk": "Його мандат у ОБСЄ 2020 року не продовжили, бо проти виступили Азербайджан і Таджикистан.",
+      "en": "His OSCE mandate was not renewed in 2020 after Azerbaijan and Tajikistan objected."
+    }
+  },
+  {
     "slug": "arman-soldin",
     "tag": "Арман Солдін",
     "aliases": [],
@@ -1098,6 +1136,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vladimir-solovyov-ruj",
+    "tag": "Владимир Соловйов",
+    "aliases": [
+      "Vladimir Solovyov"
+    ],
+    "name": {
+      "uk": "Владимир Соловйов",
+      "en": "Vladimir Solovyov"
+    },
+    "role": {
+      "uk": "голова Спілки журналістів Росії (не плутати з телеведучим)",
+      "en": "Chairman of the Russian Union of Journalists (not the TV host)"
+    },
+    "summary": {
+      "uk": "Очолює Спілку журналістів Росії, яка відкрила відділення на окупованих територіях України.",
+      "en": "Heads the Russian Union of Journalists, which opened branches in occupied Ukraine."
+    }
+  },
+  {
     "slug": "vladyslava-prystupa",
     "tag": "Владислава Приступа",
     "aliases": [],
@@ -1243,6 +1300,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Операційна директорка громадської організації «Львівський медіафорум», членкиня програмної ради конференції LMF 2027.",
       "en": "Operations Director of the Ukrainian NGO Lviv Media Forum and a member of the LMF 2027 conference Programme Board."
+    }
+  },
+  {
+    "slug": "hanne-aho",
+    "tag": "Ганне Ахо",
+    "aliases": [
+      "Hanne Aho"
+    ],
+    "name": {
+      "uk": "Ганне Ахо",
+      "en": "Hanne Aho"
+    },
+    "role": {
+      "uk": "очільниця Спілки журналістів Фінляндії",
+      "en": "Chair of the Union of Journalists in Finland"
+    },
+    "summary": {
+      "uk": "Пояснювала вихід північноєвропейських спілок з IFJ у 2023 році.",
+      "en": "Explained the Nordic unions' withdrawal from the IFJ in 2023."
     }
   },
   {
@@ -1433,6 +1509,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dag-idar-tryggestad",
+    "tag": "Даг Ідар Трюггестад",
+    "aliases": [
+      "Dag Idar Tryggestad"
+    ],
+    "name": {
+      "uk": "Даг Ідар Трюггестад",
+      "en": "Dag Idar Tryggestad"
+    },
+    "role": {
+      "uk": "очільник Норвезької спілки журналістів",
+      "en": "Head of the Norwegian Union of Journalists"
+    },
+    "summary": {
+      "uk": "Один із речників виходу північноєвропейських спілок з IFJ у 2023 році.",
+      "en": "One of the voices of the Nordic unions' withdrawal from the IFJ in 2023."
+    }
+  },
+  {
     "slug": "david-bartlett",
     "tag": "Девід Бартлетт",
     "aliases": [],
@@ -1618,6 +1713,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jeremy-dear",
+    "tag": "Джеремі Дір",
+    "aliases": [
+      "Jeremy Dear"
+    ],
+    "name": {
+      "uk": "Джеремі Дір",
+      "en": "Jeremy Dear"
+    },
+    "role": {
+      "uk": "заступник генерального секретаря Міжнародної федерації журналістів",
+      "en": "Deputy General Secretary of the International Federation of Journalists"
+    },
+    "summary": {
+      "uk": "Від імені IFJ відкидав звинувачення північноєвропейських спілок у 2023 році.",
+      "en": "Rejected the Nordic unions' allegations on behalf of the IFJ in 2023."
+    }
+  },
+  {
     "slug": "jeff-donofrio",
     "tag": "Джефф Д'Онофріо",
     "aliases": [
@@ -1635,6 +1749,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній фінансовий директор The Washington Post, з лютого 2026 року очолює газету.",
       "en": "Former chief financial officer of The Washington Post, who has led the paper since February 2026."
+    }
+  },
+  {
+    "slug": "jodie-ginsberg",
+    "tag": "Джоді Гінзберг",
+    "aliases": [
+      "Jodie Ginsberg"
+    ],
+    "name": {
+      "uk": "Джоді Гінзберг",
+      "en": "Jodie Ginsberg"
+    },
+    "role": {
+      "uk": "очільниця Комітету захисту журналістів (CPJ)",
+      "en": "Chief executive of the Committee to Protect Journalists (CPJ)"
+    },
+    "summary": {
+      "uk": "Керує CPJ; 2026 року оголосила перевірку бази журналістів, загиблих у Газі.",
+      "en": "Leads CPJ; in 2026 announced a review of its database of journalists killed in Gaza."
     }
   },
   {
@@ -1879,6 +2012,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dominique-pradalie",
+    "tag": "Домінік Прадальє",
+    "aliases": [
+      "Dominique Pradalié"
+    ],
+    "name": {
+      "uk": "Домінік Прадальє",
+      "en": "Dominique Pradalié"
+    },
+    "role": {
+      "uk": "французька журналістка, президентка Міжнародної федерації журналістів у 2022–2026 роках",
+      "en": "French journalist, President of the International Federation of Journalists in 2022–2026"
+    },
+    "summary": {
+      "uk": "Очолювала IFJ, коли федерація призупинила членство Спілки журналістів Росії.",
+      "en": "Led the IFJ when the federation suspended the Russian Union of Journalists."
+    }
+  },
+  {
     "slug": "don-lemon",
     "tag": "Дон Лемон",
     "aliases": [
@@ -1918,6 +2070,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновник сербського медіахолдингу Informer (телеканал, сайт, таблоїд), який вважають рупором Александара Вучича. У листопаді 2026 року його затримали за підозрою в поширенні паніки й перешкоджанні правосуддю.",
       "en": "Founder of the Serbian media group Informer (TV channel, website, tabloid), seen as a mouthpiece for Aleksandar Vučić. Detained in November 2026 on suspicion of spreading panic and obstructing justice."
+    }
+  },
+  {
+    "slug": "drew-sullivan",
+    "tag": "Дрю Салліван",
+    "aliases": [
+      "Drew Sullivan"
+    ],
+    "name": {
+      "uk": "Дрю Салліван",
+      "en": "Drew Sullivan"
+    },
+    "role": {
+      "uk": "американський журналіст-розслідувач, співзасновник і видавець OCCRP",
+      "en": "American investigative journalist, co-founder and publisher of OCCRP"
+    },
+    "summary": {
+      "uk": "Співзасновник мережі розслідувачів OCCRP; 2024 року відповідав на розслідування про американське фінансування мережі.",
+      "en": "Co-founder of the OCCRP investigative network; in 2024 responded to an investigation into its US funding."
     }
   },
   {
@@ -2681,6 +2852,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "christophe-deloire",
+    "tag": "Крістоф Делуар",
+    "aliases": [
+      "Christophe Deloire"
+    ],
+    "name": {
+      "uk": "Крістоф Делуар",
+      "en": "Christophe Deloire"
+    },
+    "role": {
+      "uk": "французький журналіст, генеральний секретар «Репортерів без кордонів» (помер 2024 року)",
+      "en": "French journalist, secretary general of Reporters Without Borders (died 2024)"
+    },
+    "summary": {
+      "uk": "Очолював «Репортерів без кордонів» з 2012 року до смерті в червні 2024 року.",
+      "en": "Led Reporters Without Borders from 2012 until his death in June 2024."
+    }
+  },
+  {
     "slug": "larysa-denysenko",
     "tag": "Лариса Денисенко",
     "aliases": [
@@ -3436,6 +3626,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "michael-nikbakhsh",
+    "tag": "Міхаель Нікбахш",
+    "aliases": [
+      "Michael Nikbakhsh"
+    ],
+    "name": {
+      "uk": "Міхаель Нікбахш",
+      "en": "Michael Nikbakhsh"
+    },
+    "role": {
+      "uk": "австрійський журналіст-розслідувач, автор подкасту Die Dunkelkammer",
+      "en": "Austrian investigative journalist, host of the podcast Die Dunkelkammer"
+    },
+    "summary": {
+      "uk": "2024 року вийшов з правління австрійських «Репортерів без кордонів» на знак протесту.",
+      "en": "In 2024 resigned from the board of RSF Austria in protest."
+    }
+  },
+  {
     "slug": "michele-benbunan",
     "tag": "Мішель Бенбюнан",
     "aliases": [],
@@ -3486,6 +3695,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Відомий політичними репортажами в «Українській правді»; 2014 року став народним депутатом, згодом очолював Агентство відновлення.",
       "en": "Known for political reporting at Ukrainska Pravda; elected to parliament in 2014, later headed the Agency for Restoration."
+    }
+  },
+  {
+    "slug": "mukhtar-al-hinai",
+    "tag": "Мухтар аль-Хінаї",
+    "aliases": [
+      "Mukhtar Al-Hinai"
+    ],
+    "name": {
+      "uk": "Мухтар аль-Хінаї",
+      "en": "Mukhtar Al-Hinai"
+    },
+    "role": {
+      "uk": "оманський журналіст і правозахисник",
+      "en": "Omani journalist and human rights defender"
+    },
+    "summary": {
+      "uk": "Оманський журналіст, якого переслідували через твіт; його суд відклали на час конгресу IFJ у Маскаті.",
+      "en": "Omani journalist prosecuted over a tweet; his trial was postponed while the IFJ congress met in Muscat."
     }
   },
   {
@@ -3710,6 +3938,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nika-soon-shiong",
+    "tag": "Ніка Сун-Шіонг",
+    "aliases": [
+      "Nika Soon-Shiong"
+    ],
+    "name": {
+      "uk": "Ніка Сун-Шіонг",
+      "en": "Nika Soon-Shiong"
+    },
+    "role": {
+      "uk": "видавчиня американського видання Drop Site News",
+      "en": "Publisher of the US outlet Drop Site News"
+    },
+    "summary": {
+      "uk": "Колишня членкиня правління CPJ, яка заперечувала проти перегляду визначення журналіста.",
+      "en": "Former CPJ board member who objected to revisiting the definition of a journalist."
+    }
+  },
+  {
     "slug": "nozomi-imai",
     "tag": "Нодзомі Імаї",
     "aliases": [
@@ -3730,6 +3977,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "audrey-azoulay",
+    "tag": "Одрі Азуле",
+    "aliases": [
+      "Audrey Azoulay"
+    ],
+    "name": {
+      "uk": "Одрі Азуле",
+      "en": "Audrey Azoulay"
+    },
+    "role": {
+      "uk": "генеральна директорка ЮНЕСКО у 2017–2025 роках, колишня міністерка культури Франції",
+      "en": "Director-General of UNESCO in 2017–2025, former French culture minister"
+    },
+    "summary": {
+      "uk": "Очолювала ЮНЕСКО; 2018 року звільнила помічника генерального директора Франка Ла Рю після скарги на домагання.",
+      "en": "Led UNESCO; in 2018 dismissed Assistant Director-General Frank La Rue after a harassment complaint."
+    }
+  },
+  {
     "slug": "ozgur-ogret",
     "tag": "Озгюр Огрет",
     "aliases": [
@@ -3746,6 +4012,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Турецький журналіст, представник CPJ у Туреччині; коментує арешти й процеси проти журналістів.",
       "en": "Turkish journalist and CPJ's Turkey representative; comments on arrests and trials of journalists."
+    }
+  },
+  {
+    "slug": "oksana-pokalchuk",
+    "tag": "Оксана Покальчук",
+    "aliases": [],
+    "name": {
+      "uk": "Оксана Покальчук",
+      "en": "Oksana Pokalchuk"
+    },
+    "role": {
+      "uk": "українська правозахисниця, очільниця Amnesty International в Україні до 2022 року",
+      "en": "Ukrainian human rights advocate, head of Amnesty International Ukraine until 2022"
+    },
+    "summary": {
+      "uk": "Звільнилася з Amnesty International на знак протесту проти заяви про українську армію в серпні 2022 року.",
+      "en": "Resigned from Amnesty International in protest at its August 2022 statement on the Ukrainian army."
     }
   },
   {
@@ -4241,6 +4524,45 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один із найвідоміших репортерів XX століття, автор книжок «Імперія», «Імператор» і «Автопортрет репортера».",
       "en": "One of the best-known reporters of the 20th century, author of Imperium, The Emperor and A Reporter's Self-Portrait."
+    }
+  },
+  {
+    "slug": "ricardo-gutierrez",
+    "tag": "Рікардо Гутьєррес",
+    "aliases": [
+      "Ricardo Gutiérrez",
+      "Рікардо Гутьєррез"
+    ],
+    "name": {
+      "uk": "Рікардо Гутьєррес",
+      "en": "Ricardo Gutiérrez"
+    },
+    "role": {
+      "uk": "генеральний секретар Європейської федерації журналістів",
+      "en": "General Secretary of the European Federation of Journalists"
+    },
+    "summary": {
+      "uk": "Очолює секретаріат EFJ; підтримав виключення Спілки журналістів Росії з IFJ.",
+      "en": "Heads the EFJ secretariat; supported the expulsion of the Russian Union of Journalists from the IFJ."
+    }
+  },
+  {
+    "slug": "robert-menard",
+    "tag": "Робер Менар",
+    "aliases": [
+      "Robert Ménard"
+    ],
+    "name": {
+      "uk": "Робер Менар",
+      "en": "Robert Ménard"
+    },
+    "role": {
+      "uk": "французький журналіст і політик, співзасновник «Репортерів без кордонів», мер Безьє",
+      "en": "French journalist and politician, co-founder of Reporters Without Borders, mayor of Béziers"
+    },
+    "summary": {
+      "uk": "Співзасновник і у 1985–2008 роках генеральний секретар «Репортерів без кордонів»; згодом ультраправий політик.",
+      "en": "Co-founder and, in 1985–2008, secretary general of Reporters Without Borders; later a far-right politician."
     }
   },
   {
@@ -4843,6 +5165,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "teresa-ribeiro",
+    "tag": "Тереза Рібейру",
+    "aliases": [
+      "Teresa Ribeiro"
+    ],
+    "name": {
+      "uk": "Тереза Рібейру",
+      "en": "Teresa Ribeiro"
+    },
+    "role": {
+      "uk": "португальська дипломатка, представниця ОБСЄ з питань свободи медіа у 2020–2024 роках",
+      "en": "Portuguese diplomat, OSCE Representative on Freedom of the Media in 2020–2024"
+    },
+    "summary": {
+      "uk": "Її мандат у ОБСЄ закінчився 3 вересня 2024 року, а наступника призначили лише в грудні.",
+      "en": "Her OSCE mandate ended on 3 September 2024, and a successor was appointed only in December."
+    }
+  },
+  {
     "slug": "tetiana-ivanova",
     "tag": "Тетяна Іванова",
     "aliases": [],
@@ -4893,6 +5234,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Розслідувала Межигір'я, була народною депутаткою; з 24 лютого 2022 року воює у 72-й бригаді, залишилася на фронті замість мандата.",
       "en": "Investigated Mezhyhirya, served as an MP; fighting with the 72nd Brigade since 24 February 2022, she chose the front over a seat in parliament."
+    }
+  },
+  {
+    "slug": "timur-shafir",
+    "tag": "Тимур Шафір",
+    "aliases": [
+      "Timur Shafir"
+    ],
+    "name": {
+      "uk": "Тимур Шафір",
+      "en": "Timur Shafir"
+    },
+    "role": {
+      "uk": "представник Спілки журналістів Росії, віцепрезидент IFJ з 2019 року",
+      "en": "Representative of the Russian Union of Journalists, IFJ vice-president from 2019"
+    },
+    "summary": {
+      "uk": "Представник російської спілки, якого 2019 року обрали віцепрезидентом Міжнародної федерації журналістів.",
+      "en": "Russian union representative elected vice-president of the International Federation of Journalists in 2019."
     }
   },
   {
@@ -5128,6 +5488,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "frank-la-rue",
+    "tag": "Франк Ла Рю",
+    "aliases": [
+      "Frank La Rue"
+    ],
+    "name": {
+      "uk": "Франк Ла Рю",
+      "en": "Frank La Rue"
+    },
+    "role": {
+      "uk": "гватемальський правозахисник, спецдоповідач ООН зі свободи вираження поглядів у 2008–2014 роках",
+      "en": "Guatemalan human rights advocate, UN Special Rapporteur on freedom of expression in 2008–2014"
+    },
+    "summary": {
+      "uk": "Колишній очільник сектору комунікації та інформації ЮНЕСКО, звільнений 2018 року після скарги на сексуальні домагання.",
+      "en": "Former head of UNESCO's Communication and Information Sector, dismissed in 2018 after a sexual harassment complaint."
+    }
+  },
+  {
     "slug": "frederic-leclerc-imhoff",
     "tag": "Фредерік Леклерк-Імгофф",
     "aliases": [
@@ -5144,6 +5523,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Французький журналіст BFMTV, загиблий 30 травня 2022 року біля Сєвєродонецька, коли знімав евакуацію.",
       "en": "French BFMTV journalist killed near Sievierodonetsk on 30 May 2022 while filming an evacuation."
+    }
+  },
+  {
+    "slug": "fritz-hausjell",
+    "tag": "Фріц Гаусєль",
+    "aliases": [
+      "Fritz Hausjell"
+    ],
+    "name": {
+      "uk": "Фріц Гаусєль",
+      "en": "Fritz Hausjell"
+    },
+    "role": {
+      "uk": "австрійський медієзнавець, президент «Репортерів без кордонів» в Австрії",
+      "en": "Austrian media scholar, president of Reporters Without Borders Austria"
+    },
+    "summary": {
+      "uk": "Президент австрійської філії «Репортерів без кордонів»; 2024 року частина правління вийшла на знак протесту проти його рішень.",
+      "en": "President of RSF's Austrian section; in 2024 part of its board resigned in protest at his decisions."
     }
   },
   {
@@ -5280,6 +5678,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "julian-hessenthaler",
+    "tag": "Юліан Гессенталер",
+    "aliases": [
+      "Julian Hessenthaler"
+    ],
+    "name": {
+      "uk": "Юліан Гессенталер",
+      "en": "Julian Hessenthaler"
+    },
+    "role": {
+      "uk": "австрієць, який стоїть за «Ібіца-відео»",
+      "en": "The Austrian behind the \"Ibiza video\""
+    },
+    "summary": {
+      "uk": "Людина за «Ібіца-відео», через яке 2019 року впав австрійський уряд.",
+      "en": "The man behind the \"Ibiza video\" that brought down the Austrian government in 2019."
+    }
+  },
+  {
     "slug": "yulia-mcguffie",
     "tag": "Юлія МакГаффі",
     "aliases": [
@@ -5357,6 +5774,26 @@ export const PEOPLE = [
     "tagOnly": true
   },
   {
+    "slug": "younes-mjahed",
+    "tag": "Юнес Мджахед",
+    "aliases": [
+      "Younes Mjahed",
+      "Younes M'Jahed"
+    ],
+    "name": {
+      "uk": "Юнес Мджахед",
+      "en": "Younes Mjahed"
+    },
+    "role": {
+      "uk": "марокканський журналіст, президент IFJ у 2019–2022 роках",
+      "en": "Moroccan journalist, IFJ President in 2019–2022"
+    },
+    "summary": {
+      "uk": "Перший африканець на чолі Міжнародної федерації журналістів; одночасно очолював Національну раду з питань преси Марокко.",
+      "en": "The first African to lead the International Federation of Journalists; at the same time headed Morocco's National Press Council."
+    }
+  },
+  {
     "slug": "yurii-vynnychuk",
     "tag": "Юрій Винничук",
     "aliases": [
@@ -5375,6 +5812,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Автор роману «Танго смерті»; навесні 2025 року через його колонку в «Збручі» стався найгучніший внутрішній конфлікт Українського ПЕН.",
       "en": "Author of the novel Tango of Death; in spring 2025 his column in Zbruch sparked PEN Ukraine's loudest internal conflict."
+    }
+  },
+  {
+    "slug": "jan-braathu",
+    "tag": "Ян Браатгу",
+    "aliases": [
+      "Jan Braathu"
+    ],
+    "name": {
+      "uk": "Ян Браатгу",
+      "en": "Jan Braathu"
+    },
+    "role": {
+      "uk": "норвезький дипломат, представник ОБСЄ з питань свободи медіа з грудня 2024 року",
+      "en": "Norwegian diplomat, OSCE Representative on Freedom of the Media since December 2024"
+    },
+    "summary": {
+      "uk": "Шостий представник ОБСЄ з питань свободи медіа.",
+      "en": "The sixth OSCE Representative on Freedom of the Media."
     }
   },
   {

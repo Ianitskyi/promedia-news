@@ -1,0 +1,50 @@
+{
+  "slug": "agnes-callamard",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Аньєс Калламар",
+    "en": "Agnès Callamard"
+  },
+  "sort": {
+    "uk": "Калламар Аньєс",
+    "en": "Callamard Agnès"
+  },
+  "aliases": [
+    "Agnès Callamard"
+  ],
+  "role": {
+    "uk": "генеральна секретарка Amnesty International, колишня очільниця Article 19",
+    "en": "Secretary General of Amnesty International, former head of Article 19"
+  },
+  "summary": {
+    "uk": "Очолює Amnesty International з 2021 року; раніше керувала організацією Article 19 і була спецдоповідачкою ООН.",
+    "en": "Has led Amnesty International since 2021; previously headed Article 19 and was a UN special rapporteur."
+  },
+  "bio": {
+    "uk": "Аньєс Калламар — французька правозахисниця. З 2004 року очолювала британську організацію на захисті свободи слова Article 19, згодом керувала ініціативою Global Freedom of Expression Колумбійського університету й була спецдоповідачкою ООН з питань позасудових страт. З березня 2021 року — генеральна секретарка Amnesty International. У серпні 2022 року її заява про «закономірність» порушень з боку української армії викликала обурення в Україні; незалежні експерти, яких залучила Amnesty, згодом назвали висновки заяви надто категоричними.",
+    "en": "Agnès Callamard is a French human rights advocate. From 2004 she headed the British free expression organisation Article 19, later led Columbia University's Global Freedom of Expression initiative and was UN Special Rapporteur on extrajudicial executions. Since March 2021 she has been Secretary General of Amnesty International. In August 2022 her statement about a \"pattern\" of violations by the Ukrainian army caused outrage in Ukraine; independent experts engaged by Amnesty later found the statement's conclusions too categorical."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Amnesty International"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Amnesty International: Agnès Callamard appointed Secretary General",
+      "url": "https://www.amnesty.org/fr/latest/news/2021/03/dr-agnes-callamard-appointed-as-secretary-general-of-amnesty-international/"
+    },
+    {
+      "title": "Amnesty: Report of the legal review panel",
+      "url": "https://www.amnesty.org/en/documents/org60/6731/2023/en/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

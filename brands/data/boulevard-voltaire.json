@@ -1,0 +1,41 @@
+{
+  "slug": "boulevard-voltaire",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "online",
+  "name": {
+    "uk": "Boulevard Voltaire",
+    "en": "Boulevard Voltaire"
+  },
+  "sort": {
+    "uk": "Boulevard Voltaire",
+    "en": "Boulevard Voltaire"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "французький ультраправий інформаційний сайт",
+    "en": "French far-right news website"
+  },
+  "summary": {
+    "uk": "Сайт, який 2012 року заснували Робер Менар, Домінік Жаме та Еммануель Менар.",
+    "en": "Website founded in 2012 by Robert Ménard, Dominique Jamet and Emmanuelle Ménard."
+  },
+  "bio": {
+    "uk": "Boulevard Voltaire — французький інформаційний сайт, який з'явився 1 жовтня 2012 року. Його заснували співзасновник «Репортерів без кордонів» Робер Менар, журналіст Домінік Жаме та Еммануель Менар. Французькі медіа називають сайт ультраправим. Робер Менар, за його словами, залишив проєкт 2014 року, коли став мером Безьє."
+  },
+  "website": "https://www.bvoltaire.fr",
+  "wiki": [
+    "fr:Boulevard Voltaire (site web)"
+  ],
+  "sources": [
+    {
+      "title": "Politis: Dream Team",
+      "url": "https://www.politis.fr/articles/2012/10/dream-team-19679/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

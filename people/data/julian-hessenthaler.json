@@ -1,0 +1,40 @@
+{
+  "slug": "julian-hessenthaler",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "other",
+  "name": {
+    "uk": "Юліан Гессенталер",
+    "en": "Julian Hessenthaler"
+  },
+  "sort": {
+    "uk": "Гессенталер Юліан",
+    "en": "Hessenthaler Julian"
+  },
+  "aliases": [
+    "Julian Hessenthaler"
+  ],
+  "role": {
+    "uk": "австрієць, який стоїть за «Ібіца-відео»",
+    "en": "The Austrian behind the \"Ibiza video\""
+  },
+  "summary": {
+    "uk": "Людина за «Ібіца-відео», через яке 2019 року впав австрійський уряд.",
+    "en": "The man behind the \"Ibiza video\" that brought down the Austrian government in 2019."
+  },
+  "bio": {
+    "uk": "Юліан Гессенталер — австрієць, який стоїть за так званим «Ібіца-відео»: прихованим записом 2017 року, після оприлюднення якого 2019 року впав уряд Австрії. Разом із медієзнавцем Фріцем Гаусєлем заснував об'єднання на захист викривачів Ans Licht («На світло»). За даними тижневика Falter, у січні 2024 року швейцарський донор переказав для нього 7 тисяч євро, які тимчасово зарахували на рахунок австрійських «Репортерів без кордонів».",
+    "en": "Julian Hessenthaler is the Austrian behind the so-called \"Ibiza video\", a covert 2017 recording whose publication in 2019 brought down Austria's government. Together with the media scholar Fritz Hausjell he founded the whistleblower-protection association Ans Licht (\"Into the Light\"). According to the weekly Falter, in January 2024 a Swiss donor transferred €7,000 intended for him, which was temporarily credited to the account of RSF Austria."
+  },
+  "sources": [
+    {
+      "title": "Falter: Aufstand gegen Präsident Fritz Hausjell",
+      "url": "https://www.falter.at/zeitung/20240903/aufstand-gegen-praesident-fritz-hausjell"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

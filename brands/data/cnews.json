@@ -1,0 +1,41 @@
+{
+  "slug": "cnews",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "tv",
+  "name": {
+    "uk": "CNews",
+    "en": "CNews"
+  },
+  "sort": {
+    "uk": "CNews",
+    "en": "CNews"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "французький цілодобовий новинний телеканал",
+    "en": "French 24-hour news channel"
+  },
+  "summary": {
+    "uk": "Цілодобовий новинний канал, що належить мільярдерові Венсану Болоре; предмет справи про плюралізм у Державній раді Франції.",
+    "en": "24-hour news channel owned by billionaire Vincent Bolloré; subject of a pluralism case at France's Council of State."
+  },
+  "bio": {
+    "uk": "CNews — французький цілодобовий новинний телеканал медіагрупи Canal+, яку контролює консервативний мільярдер Венсан Болоре. «Репортери без кордонів» вважали, що канал перетворився з новинного на «медіа думок», і домагалися втручання регулятора Arcom. 13 лютого 2024 року Державна рада Франції зобов'язала Arcom повторно розглянути справу й оцінювати плюралізм ширше, ніж за ефірним часом політиків; порушень з боку самого каналу суд не встановлював."
+  },
+  "website": "https://www.cnews.fr",
+  "wiki": [
+    "en:CNews"
+  ],
+  "sources": [
+    {
+      "title": "Conseil d'État: Pluralism and independence — Arcom must re-examine compliance by CNews",
+      "url": "https://conseil-etat.fr/en/news/pluralism-and-independence-arcom-must-re-examine-compliance-with-its-obligations-by-cnews"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

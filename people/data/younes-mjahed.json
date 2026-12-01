@@ -1,0 +1,51 @@
+{
+  "slug": "younes-mjahed",
+  "group": "intl",
+  "country": "Марокко",
+  "kind": "journalist",
+  "name": {
+    "uk": "Юнес Мджахед",
+    "en": "Younes Mjahed"
+  },
+  "sort": {
+    "uk": "Мджахед Юнес",
+    "en": "Mjahed Younes"
+  },
+  "aliases": [
+    "Younes Mjahed",
+    "Younes M'Jahed"
+  ],
+  "role": {
+    "uk": "марокканський журналіст, президент IFJ у 2019–2022 роках",
+    "en": "Moroccan journalist, IFJ President in 2019–2022"
+  },
+  "summary": {
+    "uk": "Перший африканець на чолі Міжнародної федерації журналістів; одночасно очолював Національну раду з питань преси Марокко.",
+    "en": "The first African to lead the International Federation of Journalists; at the same time headed Morocco's National Press Council."
+  },
+  "bio": {
+    "uk": "Юнес Мджахед — марокканський журналіст газети Al Ittihad Al Ichtiraki, генеральний секретар Національного синдикату марокканської преси. 2019 року на конгресі в Тунісі його обрали президентом Міжнародної федерації журналістів — першим з Африки. Водночас він очолював Національну раду з питань преси Марокко. 2023 року як голова ради розкритикував рейтинг свободи преси «Репортерів без кордонів», назвавши його упередженим щодо Марокко.",
+    "en": "Younes Mjahed is a Moroccan journalist at Al Ittihad Al Ichtiraki and general secretary of the National Union of the Moroccan Press. In 2019, at the congress in Tunis, he was elected President of the International Federation of Journalists, the first from Africa. At the same time he headed Morocco's National Press Council. In 2023, as head of the council, he criticised the Reporters Without Borders press freedom ranking as biased against Morocco."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Міжнародна федерація журналістів (президент 2019–2022)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "IFJ: Younes M'Jahed of Morocco elected new IFJ President",
+      "url": "https://ifj.org/media-centre/news/detail/category/press-releases/article/younes-mjahed-of-morocco-elected-new-ifj-president"
+    },
+    {
+      "title": "Le360: Younes Mjahed fustige le rapport de RSF",
+      "url": "https://fr.le360.ma/societe/liberte-de-la-presse-younes-mjahed-fustige-le-rapport-de-rsf-preuve-dun-acharnement-contre-le-maroc_RJN67HU72RHWRMJYRPZ5UV3PHY/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

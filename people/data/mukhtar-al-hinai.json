@@ -1,0 +1,40 @@
+{
+  "slug": "mukhtar-al-hinai",
+  "group": "intl",
+  "country": "Оман",
+  "kind": "journalist",
+  "name": {
+    "uk": "Мухтар аль-Хінаї",
+    "en": "Mukhtar Al-Hinai"
+  },
+  "sort": {
+    "uk": "аль-Хінаї Мухтар",
+    "en": "Al-Hinai Mukhtar"
+  },
+  "aliases": [
+    "Mukhtar Al-Hinai"
+  ],
+  "role": {
+    "uk": "оманський журналіст і правозахисник",
+    "en": "Omani journalist and human rights defender"
+  },
+  "summary": {
+    "uk": "Оманський журналіст, якого переслідували через твіт; його суд відклали на час конгресу IFJ у Маскаті.",
+    "en": "Omani journalist prosecuted over a tweet; his trial was postponed while the IFJ congress met in Muscat."
+  },
+  "bio": {
+    "uk": "Мухтар аль-Хінаї — оманський журналіст і правозахисник. У березні 2022 року його викликали до прокуратури через твіт про вирок у корупційній справі. Центр з прав людини Перської затоки вважав, що його суд відклали саме через конгрес Міжнародної федерації журналістів, який у травні–червні 2022 року відбувався в Маскаті.",
+    "en": "Mukhtar Al-Hinai is an Omani journalist and human rights defender. In March 2022 he was summoned by prosecutors over a tweet about a verdict in a corruption case. The Gulf Centre for Human Rights believed his trial was postponed precisely because the International Federation of Journalists' congress was taking place in Muscat in May–June 2022."
+  },
+  "sources": [
+    {
+      "title": "GCHR: Authorities must stop targeting Mukhtar Al-Hinai",
+      "url": "https://www.gc4hr.org/?p=11687"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

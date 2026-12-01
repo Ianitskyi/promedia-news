@@ -1,0 +1,50 @@
+{
+  "slug": "christophe-deloire",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Крістоф Делуар",
+    "en": "Christophe Deloire"
+  },
+  "sort": {
+    "uk": "Делуар Крістоф",
+    "en": "Deloire Christophe"
+  },
+  "aliases": [
+    "Christophe Deloire"
+  ],
+  "role": {
+    "uk": "французький журналіст, генеральний секретар «Репортерів без кордонів» (помер 2024 року)",
+    "en": "French journalist, secretary general of Reporters Without Borders (died 2024)"
+  },
+  "summary": {
+    "uk": "Очолював «Репортерів без кордонів» з 2012 року до смерті в червні 2024 року.",
+    "en": "Led Reporters Without Borders from 2012 until his death in June 2024."
+  },
+  "bio": {
+    "uk": "Крістоф Делуар (1971–2024) — французький журналіст, генеральний секретар і генеральний директор міжнародної організації «Репортери без кордонів». Публічно засуджував засновника організації Робера Менара за образи на адресу журналістів. 2024 року привітав рішення Державної ради Франції у справі про плюралізм на телеканалі CNews, ухвалене за позовом організації. Помер 8 червня 2024 року.",
+    "en": "Christophe Deloire (1971–2024) was a French journalist and secretary general and director general of Reporters Without Borders. He publicly condemned the organisation's founder Robert Ménard for insulting journalists. In 2024 he welcomed the ruling of France's Council of State on pluralism at CNews, issued on the organisation's complaint. He died on 8 June 2024."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Репортери без кордонів»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "RSF: «Non, Robert, tu ne peux pas insulter des journalistes»",
+      "url": "https://rsf.org/fr/non-robert-tu-ne-peux-pas-insulter-des-journalistes"
+    },
+    {
+      "title": "RSF Schweiz: Christophe Deloire ist gestorben",
+      "url": "https://rsf-ch.ch/de/2024/06/page/2/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

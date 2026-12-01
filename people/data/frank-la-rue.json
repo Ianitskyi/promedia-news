@@ -1,0 +1,46 @@
+{
+  "slug": "frank-la-rue",
+  "group": "intl",
+  "country": "Гватемала",
+  "kind": "official",
+  "name": {
+    "uk": "Франк Ла Рю",
+    "en": "Frank La Rue"
+  },
+  "sort": {
+    "uk": "Ла Рю Франк",
+    "en": "La Rue Frank"
+  },
+  "aliases": [
+    "Frank La Rue"
+  ],
+  "role": {
+    "uk": "гватемальський правозахисник, спецдоповідач ООН зі свободи вираження поглядів у 2008–2014 роках",
+    "en": "Guatemalan human rights advocate, UN Special Rapporteur on freedom of expression in 2008–2014"
+  },
+  "summary": {
+    "uk": "Колишній очільник сектору комунікації та інформації ЮНЕСКО, звільнений 2018 року після скарги на сексуальні домагання.",
+    "en": "Former head of UNESCO's Communication and Information Sector, dismissed in 2018 after a sexual harassment complaint."
+  },
+  "bio": {
+    "uk": "Франк Ла Рю — гватемальський правозахисник. У 2008–2014 роках був спецдоповідачем ООН з питань свободи думки й вираження поглядів, згодом — помічником генерального директора ЮНЕСКО з питань комунікації та інформації. На початку 2018 року ЮНЕСКО звільнила його після скарги співробітниці на сексуальні домагання; за даними агентства EFE, ще до оприлюднення висновків внутрішнього розслідування. Французька газета 20 minutes писала, що він визнав факти й попросив вибачення.",
+    "en": "Frank La Rue is a Guatemalan human rights advocate. In 2008–2014 he was UN Special Rapporteur on freedom of opinion and expression, and later UNESCO's Assistant Director-General for Communication and Information. In early 2018 UNESCO dismissed him after a staff member's sexual harassment complaint — according to the EFE agency, before the findings of the internal investigation were published. The French newspaper 20 minutes reported that he admitted the facts and apologised."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ЮНЕСКО (до 2018)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "El Nuevo Diario / EFE: La Unesco destituye a uno de sus subdirectores",
+      "url": "https://elnuevodiario.com.do/la-unesco-destituye-uno-subdirectores-acusado-acoso-sexual/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "vladimir-solovyov-ruj",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "manager",
+  "name": {
+    "uk": "Владимир Соловйов",
+    "en": "Vladimir Solovyov"
+  },
+  "sort": {
+    "uk": "Соловйов Владимир",
+    "en": "Solovyov Vladimir"
+  },
+  "aliases": [
+    "Vladimir Solovyov"
+  ],
+  "role": {
+    "uk": "голова Спілки журналістів Росії (не плутати з телеведучим)",
+    "en": "Chairman of the Russian Union of Journalists (not the TV host)"
+  },
+  "summary": {
+    "uk": "Очолює Спілку журналістів Росії, яка відкрила відділення на окупованих територіях України.",
+    "en": "Heads the Russian Union of Journalists, which opened branches in occupied Ukraine."
+  },
+  "bio": {
+    "uk": "Владимир Соловйов — російський журналіст, голова Спілки журналістів Росії; не плутати з однойменним телеведучим-пропагандистом. За його керівництва спілка відкрила відділення в окупованому Криму, а 2022 року — на окупованих територіях Донеччини, Луганщини, Херсонщини та Запоріжжя. Після призупинення членства в Міжнародній федерації журналістів 2023 року він заявляв, що федерація втратить чималі членські внески з Росії. У травні 2026 року спілку з IFJ виключили.",
+    "en": "Vladimir Solovyov is a Russian journalist and chairman of the Russian Union of Journalists; not to be confused with the propagandist TV host of the same name. Under his leadership the union opened a branch in occupied Crimea and, in 2022, in the occupied parts of Donetsk, Luhansk, Kherson and Zaporizhzhia regions. After its IFJ membership was suspended in 2023 he said the federation would lose substantial membership fees from Russia. In May 2026 the union was expelled from the IFJ."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Спілка журналістів Росії"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "The Moscow Times: IFJ suspends Russia's membership",
+      "url": "https://themoscowtimes.com/2023/02/22/international-federation-of-journalists-suspends-russias-membership-a80311"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

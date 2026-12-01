@@ -1,0 +1,50 @@
+{
+  "slug": "nika-soon-shiong",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Ніка Сун-Шіонг",
+    "en": "Nika Soon-Shiong"
+  },
+  "sort": {
+    "uk": "Сун-Шіонг Ніка",
+    "en": "Soon-Shiong Nika"
+  },
+  "aliases": [
+    "Nika Soon-Shiong"
+  ],
+  "role": {
+    "uk": "видавчиня американського видання Drop Site News",
+    "en": "Publisher of the US outlet Drop Site News"
+  },
+  "summary": {
+    "uk": "Колишня членкиня правління CPJ, яка заперечувала проти перегляду визначення журналіста.",
+    "en": "Former CPJ board member who objected to revisiting the definition of a journalist."
+  },
+  "bio": {
+    "uk": "Ніка Сун-Шіонг — видавчиня американського видання Drop Site News, з червня 2021 року членкиня правління Комітету захисту журналістів. У червні 2026 року заперечувала проти того, як готували перегляд визначення журналіста, побоюючись, що він виключить палестинських і ліванських колег. Після її листа їй повідомили, що строк її членства в правлінні закінчився.",
+    "en": "Nika Soon-Shiong is the publisher of the US outlet Drop Site News and was a member of the Committee to Protect Journalists' board from June 2021. In June 2026 she objected to how a review of the definition of a journalist was being prepared, fearing it would exclude Palestinian and Lebanese colleagues. After her email she was told her board term had expired."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Drop Site News"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Middle East Eye: CPJ board member removed",
+      "url": "https://www.middleeasteye.net/news/cpj-board-member-removed-undertakes-review-journalists-killed-gaza"
+    },
+    {
+      "title": "Columbia Journalism Review: Who Counts?",
+      "url": "https://www.cjr.org/?p=121461"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

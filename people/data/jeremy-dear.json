@@ -1,0 +1,46 @@
+{
+  "slug": "jeremy-dear",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Джеремі Дір",
+    "en": "Jeremy Dear"
+  },
+  "sort": {
+    "uk": "Дір Джеремі",
+    "en": "Dear Jeremy"
+  },
+  "aliases": [
+    "Jeremy Dear"
+  ],
+  "role": {
+    "uk": "заступник генерального секретаря Міжнародної федерації журналістів",
+    "en": "Deputy General Secretary of the International Federation of Journalists"
+  },
+  "summary": {
+    "uk": "Від імені IFJ відкидав звинувачення північноєвропейських спілок у 2023 році.",
+    "en": "Rejected the Nordic unions' allegations on behalf of the IFJ in 2023."
+  },
+  "bio": {
+    "uk": "Джеремі Дір — британський журналіст і профспілковий діяч, заступник генерального секретаря Міжнародної федерації журналістів. 2023 року, коли спілки Фінляндії, Данії, Ісландії та Норвегії вийшли з федерації, заявив Reuters, що IFJ повністю відкидає їхні звинувачення як неправдиві й наклепницькі, а витрати федерації щороку перевіряють аудитори.",
+    "en": "Jeremy Dear is a British journalist and trade unionist, Deputy General Secretary of the International Federation of Journalists. In 2023, when the unions of Finland, Denmark, Iceland and Norway left the federation, he told Reuters that the IFJ entirely rejected their allegations as false and defamatory and that its spending was audited every year."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Міжнародна федерація журналістів"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "VOA/Reuters: Nordic unions to quit IFJ",
+      "url": "https://www.voanews.com/a/nordic-unions-to-quit-global-journalists-body-ifj-citing-corruptive-activity/6941524.html"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

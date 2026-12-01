@@ -1,0 +1,46 @@
+{
+  "slug": "jan-braathu",
+  "group": "intl",
+  "country": "Норвегія",
+  "kind": "official",
+  "name": {
+    "uk": "Ян Браатгу",
+    "en": "Jan Braathu"
+  },
+  "sort": {
+    "uk": "Браатгу Ян",
+    "en": "Braathu Jan"
+  },
+  "aliases": [
+    "Jan Braathu"
+  ],
+  "role": {
+    "uk": "норвезький дипломат, представник ОБСЄ з питань свободи медіа з грудня 2024 року",
+    "en": "Norwegian diplomat, OSCE Representative on Freedom of the Media since December 2024"
+  },
+  "summary": {
+    "uk": "Шостий представник ОБСЄ з питань свободи медіа.",
+    "en": "The sixth OSCE Representative on Freedom of the Media."
+  },
+  "bio": {
+    "uk": "Ян Браатгу — норвезький дипломат. Очолював місію ОБСЄ в Косові (2016–2020) та в Сербії (2021–2024). 6 грудня 2024 року його призначили представником ОБСЄ з питань свободи медіа — після трьох місяців, коли посада була вакантною.",
+    "en": "Jan Braathu is a Norwegian diplomat. He headed the OSCE Mission in Kosovo (2016–2020) and the OSCE Mission to Serbia (2021–2024). On 6 December 2024 he was appointed OSCE Representative on Freedom of the Media, after the post had been vacant for three months."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ОБСЄ"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "OSCE RFoM: Jan Braathu",
+      "url": "https://rfom.osce.org/node/582373"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "fritz-hausjell",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "other",
+  "name": {
+    "uk": "Фріц Гаусєль",
+    "en": "Fritz Hausjell"
+  },
+  "sort": {
+    "uk": "Гаусєль Фріц",
+    "en": "Hausjell Fritz"
+  },
+  "aliases": [
+    "Fritz Hausjell"
+  ],
+  "role": {
+    "uk": "австрійський медієзнавець, президент «Репортерів без кордонів» в Австрії",
+    "en": "Austrian media scholar, president of Reporters Without Borders Austria"
+  },
+  "summary": {
+    "uk": "Президент австрійської філії «Репортерів без кордонів»; 2024 року частина правління вийшла на знак протесту проти його рішень.",
+    "en": "President of RSF's Austrian section; in 2024 part of its board resigned in protest at his decisions."
+  },
+  "bio": {
+    "uk": "Фріц Гаусєль (нар. 1959) — австрійський медієзнавець і історик медіа, викладач Віденського університету. З 2022 року — президент австрійської філії «Репортерів без кордонів». 2024 року журналіст Міхаель Нікбахш і ще три журналістки вийшли з правління, закидаючи йому рішення без погодження з правлінням; зокрема, за даними Falter, пожертву для створеного ним разом із Юліаном Гессенталером об'єднання Ans Licht тимчасово зарахували на рахунок «Репортерів без кордонів». Гаусєль повідомив, що правління вирішило розробити правила щодо конфлікту інтересів.",
+    "en": "Fritz Hausjell (born 1959) is an Austrian media scholar and media historian at the University of Vienna. Since 2022 he has been president of RSF's Austrian section. In 2024 the journalist Michael Nikbakhsh and three other journalists left the board, accusing him of taking decisions without consulting it; according to Falter, a donation for the association Ans Licht, which he co-founded with Julian Hessenthaler, was temporarily credited to RSF's account. Hausjell said the board had decided to draw up conflict-of-interest rules."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Репортери без кордонів» Австрія"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Der Standard: Vorwürfe von Ex-Vorstand gegen Fritz Hausjell",
+      "url": "https://www.derstandard.at/consent/tcf/story/3000000234507/vorwuerfe-von-ex-vorstand-gegen-reporter-ohne-grenzen-praesident-fritz-hausjell"
+    },
+    {
+      "title": "Falter: Aufstand gegen Präsident Fritz Hausjell",
+      "url": "https://www.falter.at/zeitung/20240903/aufstand-gegen-praesident-fritz-hausjell"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

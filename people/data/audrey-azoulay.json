@@ -1,0 +1,46 @@
+{
+  "slug": "audrey-azoulay",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "official",
+  "name": {
+    "uk": "Одрі Азуле",
+    "en": "Audrey Azoulay"
+  },
+  "sort": {
+    "uk": "Азуле Одрі",
+    "en": "Azoulay Audrey"
+  },
+  "aliases": [
+    "Audrey Azoulay"
+  ],
+  "role": {
+    "uk": "генеральна директорка ЮНЕСКО у 2017–2025 роках, колишня міністерка культури Франції",
+    "en": "Director-General of UNESCO in 2017–2025, former French culture minister"
+  },
+  "summary": {
+    "uk": "Очолювала ЮНЕСКО; 2018 року звільнила помічника генерального директора Франка Ла Рю після скарги на домагання.",
+    "en": "Led UNESCO; in 2018 dismissed Assistant Director-General Frank La Rue after a harassment complaint."
+  },
+  "bio": {
+    "uk": "Одрі Азуле — французька посадовиця, колишня міністерка культури Франції, генеральна директорка ЮНЕСКО з листопада 2017 року. На початку 2018 року, за даними агентства EFE, застосувала політику «нульової толерантності» й звільнила помічника генерального директора з питань комунікації та інформації Франка Ла Рю після скарги на сексуальні домагання.",
+    "en": "Audrey Azoulay is a French official, a former French culture minister and Director-General of UNESCO from November 2017. In early 2018, according to the EFE agency, she applied a \"zero tolerance\" policy and dismissed Assistant Director-General for Communication and Information Frank La Rue after a sexual harassment complaint."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ЮНЕСКО"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "El Diario NY: UNESCO despide a ejecutivo de Guatemala",
+      "url": "https://eldiariony.com/?p=1798313"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

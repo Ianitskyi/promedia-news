@@ -1,0 +1,46 @@
+{
+  "slug": "jodie-ginsberg",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Джоді Гінзберг",
+    "en": "Jodie Ginsberg"
+  },
+  "sort": {
+    "uk": "Гінзберг Джоді",
+    "en": "Ginsberg Jodie"
+  },
+  "aliases": [
+    "Jodie Ginsberg"
+  ],
+  "role": {
+    "uk": "очільниця Комітету захисту журналістів (CPJ)",
+    "en": "Chief executive of the Committee to Protect Journalists (CPJ)"
+  },
+  "summary": {
+    "uk": "Керує CPJ; 2026 року оголосила перевірку бази журналістів, загиблих у Газі.",
+    "en": "Leads CPJ; in 2026 announced a review of its database of journalists killed in Gaza."
+  },
+  "bio": {
+    "uk": "Джоді Гінзберг — журналістка й правозахисниця, колишня очільниця британської організації Index on Censorship, генеральна директорка Комітету захисту журналістів (CPJ). У червні 2026 року оголосила, що CPJ перевіряє записи в базі журналістів, загиблих під час війни в Газі, і засудила видавання учасників бойових дій за медійників.",
+    "en": "Jodie Ginsberg is a journalist and free expression advocate, former head of the British organisation Index on Censorship and chief executive of the Committee to Protect Journalists (CPJ). In June 2026 she announced that CPJ was reviewing entries in its database of journalists killed in the Gaza war and condemned the misrepresentation of combatants as media workers."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Комітет захисту журналістів"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Columbia Journalism Review: Who Counts?",
+      "url": "https://www.cjr.org/?p=121461"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

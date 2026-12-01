@@ -1,0 +1,50 @@
+{
+  "slug": "hanne-aho",
+  "group": "intl",
+  "country": "Фінляндія",
+  "kind": "manager",
+  "name": {
+    "uk": "Ганне Ахо",
+    "en": "Hanne Aho"
+  },
+  "sort": {
+    "uk": "Ахо Ганне",
+    "en": "Aho Hanne"
+  },
+  "aliases": [
+    "Hanne Aho"
+  ],
+  "role": {
+    "uk": "очільниця Спілки журналістів Фінляндії",
+    "en": "Chair of the Union of Journalists in Finland"
+  },
+  "summary": {
+    "uk": "Пояснювала вихід північноєвропейських спілок з IFJ у 2023 році.",
+    "en": "Explained the Nordic unions' withdrawal from the IFJ in 2023."
+  },
+  "bio": {
+    "uk": "Ганне Ахо — очільниця Спілки журналістів Фінляндії. У січні 2023 року, коли спілки Фінляндії, Данії, Ісландії та Норвегії оголосили про вихід з Міжнародної федерації журналістів, вона назвала претензії до федерації — щодо фінансів, виборів, оновлення керівництва й російської спілки — «корупційною діяльністю». IFJ ці звинувачення відкинула.",
+    "en": "Hanne Aho chairs the Union of Journalists in Finland. In January 2023, when the unions of Finland, Denmark, Iceland and Norway announced their withdrawal from the International Federation of Journalists, she described their grievances — over finances, elections, leadership renewal and the Russian union — as \"corruptive activity\". The IFJ rejected the allegations."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Спілка журналістів Фінляндії"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "VOA/Reuters: Nordic unions to quit IFJ",
+      "url": "https://www.voanews.com/a/nordic-unions-to-quit-global-journalists-body-ifj-citing-corruptive-activity/6941524.html"
+    },
+    {
+      "title": "UJF: withdraws from the IFJ",
+      "url": "https://journalistiliitto.fi/en/ujf-withdraws-from-the-international-federation-of-journalists/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

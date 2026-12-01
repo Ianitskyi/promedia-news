@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Європейська федерація журналістів": "European Federation of Journalists", "Комітет захисту журналістів": "Committee to Protect Journalists", "НСЖУ": "NUJU", "журналістські організації": "journalists' organisations",
   "подкасти": "podcasts", "Педро Паскаль": "Pedro Pascal",
   "мистецтво": "art", "Jam Factory": "Jam Factory",
   "бронювання": "mobilisation exemptions", "критичність": "critical enterprise status", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Belsat", "Вікімедіа Україна": "Wikimedia Ukraine",
@@ -333,6 +334,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Європейська федерація журналістів": "Avropa jurnalistler federatsiyası", "Комітет захисту журналістів": "Jurnalistlerni qorçalav komiteti", "НСЖУ": "NSJU", "журналістські організації": "jurnalist teşkilâtları",
   "подкасти": "podkastlar", "Педро Паскаль": "Pedro Pascal",
   "мистецтво": "sanat", "Jam Factory": "Jam Factory",
   "бронювання": "mobilizatsiyadan bronlav", "критичність": "kritik mühimlik statusı", "NV": "NV", "Ґвара Медіа": "Gwara Media", "Белсат": "Belsat", "Вікімедіа Україна": "Vikimedia Ukraina",
@@ -584,6 +586,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Європейська федерація журналістів": "Europäische Journalisten-Föderation", "Комітет захисту журналістів": "Komitee zum Schutz von Journalisten", "НСЖУ": "NUJU", "журналістські організації": "Journalistenorganisationen",
   "подкасти": "Podcasts",
   "мистецтво": "Kunst", "Jam Factory": "Jam Factory",
   "Слідство.Інфо": "Slidstvo.Info",
@@ -695,6 +698,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Європейська федерація журналістів": "Europejska Federacja Dziennikarzy", "Комітет захисту журналістів": "Komitet Ochrony Dziennikarzy", "НСЖУ": "NUJU", "журналістські організації": "organizacje dziennikarskie",
   "подкасти": "podcasty",
   "мистецтво": "sztuka", "Jam Factory": "Jam Factory",
   "Слідство.Інфо": "Slidstvo.Info",
@@ -767,6 +771,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Європейська федерація журналістів": "Fédération européenne des journalistes", "Комітет захисту журналістів": "Comité pour la protection des journalistes", "НСЖУ": "NUJU", "журналістські організації": "organisations de journalistes",
   "подкасти": "podcasts",
   "мистецтво": "art", "Jam Factory": "Jam Factory",
   "тактична медицина": "médecine tactique", "Ґвара Медіа": "Gwara Media", "NV": "NV", "критичність": "statut d’entreprise critique",

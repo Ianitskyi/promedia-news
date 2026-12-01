@@ -1,0 +1,46 @@
+{
+  "slug": "dag-idar-tryggestad",
+  "group": "intl",
+  "country": "Норвегія",
+  "kind": "manager",
+  "name": {
+    "uk": "Даг Ідар Трюггестад",
+    "en": "Dag Idar Tryggestad"
+  },
+  "sort": {
+    "uk": "Трюггестад Даг Ідар",
+    "en": "Tryggestad Dag Idar"
+  },
+  "aliases": [
+    "Dag Idar Tryggestad"
+  ],
+  "role": {
+    "uk": "очільник Норвезької спілки журналістів",
+    "en": "Head of the Norwegian Union of Journalists"
+  },
+  "summary": {
+    "uk": "Один із речників виходу північноєвропейських спілок з IFJ у 2023 році.",
+    "en": "One of the voices of the Nordic unions' withdrawal from the IFJ in 2023."
+  },
+  "bio": {
+    "uk": "Даг Ідар Трюггестад — очільник Норвезької спілки журналістів. 2023 року, коли спілка разом із фінською, данською та ісландською вийшла з Міжнародної федерації журналістів, пояснював, що північноєвропейські спілки роками домагалися демократичних правил виборів і прозорості рішень та витрат федерації.",
+    "en": "Dag Idar Tryggestad heads the Norwegian Union of Journalists. In 2023, when the union left the International Federation of Journalists together with the Finnish, Danish and Icelandic unions, he said the Nordic unions had spent years pushing for democratic election rules and transparency of the federation's decisions and spending."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Норвезька спілка журналістів"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reuters via Yahoo: Nordic unions to quit IFJ",
+      "url": "https://news.yahoo.com/nordic-unions-quit-global-journalists-110943136.html"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

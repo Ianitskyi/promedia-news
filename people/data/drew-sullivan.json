@@ -1,0 +1,50 @@
+{
+  "slug": "drew-sullivan",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Дрю Салліван",
+    "en": "Drew Sullivan"
+  },
+  "sort": {
+    "uk": "Салліван Дрю",
+    "en": "Sullivan Drew"
+  },
+  "aliases": [
+    "Drew Sullivan"
+  ],
+  "role": {
+    "uk": "американський журналіст-розслідувач, співзасновник і видавець OCCRP",
+    "en": "American investigative journalist, co-founder and publisher of OCCRP"
+  },
+  "summary": {
+    "uk": "Співзасновник мережі розслідувачів OCCRP; 2024 року відповідав на розслідування про американське фінансування мережі.",
+    "en": "Co-founder of the OCCRP investigative network; in 2024 responded to an investigation into its US funding."
+  },
+  "bio": {
+    "uk": "Дрю Салліван — американський журналіст-розслідувач, співзасновник і видавець Центру дослідження корупції та організованої злочинності (OCCRP). У грудні 2024 року Mediapart, Drop Site News та інші медіа опублікували розслідування про американське фінансування мережі: за їхнім підрахунком, у 2014–2023 роках уряд США дав 52% коштів OCCRP; Салліван запропонував інший розрахунок — 46,4%. Він заперечував вплив донорів на редакційні рішення.",
+    "en": "Drew Sullivan is an American investigative journalist, co-founder and publisher of the Organized Crime and Corruption Reporting Project (OCCRP). In December 2024 Mediapart, Drop Site News and other outlets published an investigation into the network's US funding: by their count the US government provided 52% of OCCRP's money in 2014–2023; Sullivan proposed a different calculation of 46.4%. He denied that donors influence editorial decisions."
+  },
+  "facts": [
+    [
+      "Організація",
+      "OCCRP"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Drop Site News: A Giant of Journalism Gets Half its Budget From the U.S. Government",
+      "url": "https://www.dropsitenews.com/p/occrp-budget-funding-us-government-usaid"
+    },
+    {
+      "title": "OCCRP: letter to Mediapart",
+      "url": "https://occrp.org/assets/announcements/letter-to-mediapart.pdf"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

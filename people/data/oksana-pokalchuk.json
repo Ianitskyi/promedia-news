@@ -1,0 +1,44 @@
+{
+  "slug": "oksana-pokalchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Оксана Покальчук",
+    "en": "Oksana Pokalchuk"
+  },
+  "sort": {
+    "uk": "Покальчук Оксана",
+    "en": "Pokalchuk Oksana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "українська правозахисниця, очільниця Amnesty International в Україні до 2022 року",
+    "en": "Ukrainian human rights advocate, head of Amnesty International Ukraine until 2022"
+  },
+  "summary": {
+    "uk": "Звільнилася з Amnesty International на знак протесту проти заяви про українську армію в серпні 2022 року.",
+    "en": "Resigned from Amnesty International in protest at its August 2022 statement on the Ukrainian army."
+  },
+  "bio": {
+    "uk": "Оксана Покальчук — українська юристка й правозахисниця, працювала в Європейському суді з прав людини. Очолювала українське представництво Amnesty International. У серпні 2022 року звільнилася на знак протесту проти заяви Amnesty, яка звинуватила українську армію в тому, що та наражає цивільних на небезпеку. За її словами, українську команду до підготовки звіту фактично не допустили, а дослідження стало інструментом російської пропаганди.",
+    "en": "Oksana Pokalchuk is a Ukrainian lawyer and human rights advocate who previously worked at the European Court of Human Rights. She headed Amnesty International Ukraine. In August 2022 she resigned in protest at Amnesty's statement accusing the Ukrainian army of endangering civilians. She said the Ukrainian team had effectively been kept out of preparing the report and that it had become a tool of Russian propaganda."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Amnesty International Україна (до 2022)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Euronews: Amnesty International's Ukraine chief quits",
+      "url": "https://www.euronews.com/2022/08/06/amnesty-internationals-ukraine-chief-quits-in-protest-at-russian-propaganda-report"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

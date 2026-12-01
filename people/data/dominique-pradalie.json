@@ -1,0 +1,50 @@
+{
+  "slug": "dominique-pradalie",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "journalist",
+  "name": {
+    "uk": "Домінік Прадальє",
+    "en": "Dominique Pradalié"
+  },
+  "sort": {
+    "uk": "Прадальє Домінік",
+    "en": "Pradalié Dominique"
+  },
+  "aliases": [
+    "Dominique Pradalié"
+  ],
+  "role": {
+    "uk": "французька журналістка, президентка Міжнародної федерації журналістів у 2022–2026 роках",
+    "en": "French journalist, President of the International Federation of Journalists in 2022–2026"
+  },
+  "summary": {
+    "uk": "Очолювала IFJ, коли федерація призупинила членство Спілки журналістів Росії.",
+    "en": "Led the IFJ when the federation suspended the Russian Union of Journalists."
+  },
+  "bio": {
+    "uk": "Домінік Прадальє — французька журналістка, членкиня Національного синдикату журналістів Франції (SNJ). 2022 року на конгресі в Маскаті її обрали президенткою Міжнародної федерації журналістів, вона стала другою жінкою на цій посаді. За її президентства, 22 лютого 2023 року, федерація призупинила членство Спілки журналістів Росії через її відділення на окупованих територіях України. Каденція завершилася на ювілейному конгресі в Парижі в травні 2026 року.",
+    "en": "Dominique Pradalié is a French journalist and member of France's National Union of Journalists (SNJ). In 2022, at the congress in Muscat, she was elected President of the International Federation of Journalists. Under her presidency, on 22 February 2023, the federation suspended the Russian Union of Journalists over its branches in occupied Ukraine. Her term ended at the centenary congress in Paris in May 2026."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Міжнародна федерація журналістів (президентка 2022–2026)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "IFJ: World Congress 2022",
+      "url": "https://ifj.org/who/ifj-world-congress-2022"
+    },
+    {
+      "title": "Jerusalem Post: IFJ suspends Russian union",
+      "url": "https://www.jpost.com/breaking-news/article-732394"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

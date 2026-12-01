@@ -1,0 +1,46 @@
+{
+  "slug": "timur-shafir",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "manager",
+  "name": {
+    "uk": "Тимур Шафір",
+    "en": "Timur Shafir"
+  },
+  "sort": {
+    "uk": "Шафір Тимур",
+    "en": "Shafir Timur"
+  },
+  "aliases": [
+    "Timur Shafir"
+  ],
+  "role": {
+    "uk": "представник Спілки журналістів Росії, віцепрезидент IFJ з 2019 року",
+    "en": "Representative of the Russian Union of Journalists, IFJ vice-president from 2019"
+  },
+  "summary": {
+    "uk": "Представник російської спілки, якого 2019 року обрали віцепрезидентом Міжнародної федерації журналістів.",
+    "en": "Russian union representative elected vice-president of the International Federation of Journalists in 2019."
+  },
+  "bio": {
+    "uk": "Тимур Шафір — представник Спілки журналістів Росії. На конгресі Міжнародної федерації журналістів у Тунісі 2019 року його обрали віцепрезидентом федерації. 2023 року членство російської спілки в IFJ призупинили, а у травні 2026 року її виключили через відділення на окупованих територіях України.",
+    "en": "Timur Shafir is a representative of the Russian Union of Journalists. At the International Federation of Journalists' congress in Tunis in 2019 he was elected vice-president of the federation. In 2023 the Russian union's IFJ membership was suspended, and in May 2026 it was expelled over its branches in occupied Ukraine."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Спілка журналістів Росії"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Journalism Pakistan: IFJ elects Younes M'Jahed as president",
+      "url": "https://journalismpakistan.com/ifj-elects-moroccan-younes-mjahed-as-the-new-president"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

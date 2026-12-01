@@ -1,0 +1,54 @@
+{
+  "slug": "robert-menard",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "other",
+  "name": {
+    "uk": "Робер Менар",
+    "en": "Robert Ménard"
+  },
+  "sort": {
+    "uk": "Менар Робер",
+    "en": "Ménard Robert"
+  },
+  "aliases": [
+    "Robert Ménard"
+  ],
+  "role": {
+    "uk": "французький журналіст і політик, співзасновник «Репортерів без кордонів», мер Безьє",
+    "en": "French journalist and politician, co-founder of Reporters Without Borders, mayor of Béziers"
+  },
+  "summary": {
+    "uk": "Співзасновник і у 1985–2008 роках генеральний секретар «Репортерів без кордонів»; згодом ультраправий політик.",
+    "en": "Co-founder and, in 1985–2008, secretary general of Reporters Without Borders; later a far-right politician."
+  },
+  "bio": {
+    "uk": "Робер Менар (нар. 1953) — французький журналіст і політик. 1985 року він став одним із засновників організації «Репортери без кордонів» і до 2008 року був її генеральним секретарем.\n\nПісля відходу з організації 2012 року разом із журналістом Домініком Жаме та дружиною Еммануель заснував сайт Boulevard Voltaire, який французькі медіа називають ультраправим. 2014 року за підтримки Національного фронту став мером Безьє. Колишні колеги з «Репортерів без кордонів» публічно засуджували його погляди й образи на адресу журналістів.",
+    "en": "Robert Ménard (born 1953) is a French journalist and politician. In 1985 he co-founded Reporters Without Borders and served as its secretary general until 2008.\n\nAfter leaving the organisation, in 2012 he founded the website Boulevard Voltaire, which French media describe as far-right, together with the journalist Dominique Jamet and his wife Emmanuelle. In 2014, backed by the National Front, he became mayor of Béziers. His former colleagues at RSF have publicly condemned his views and his insults against journalists."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Репортери без кордонів» (1985–2008)"
+    ],
+    [
+      "Посада",
+      "мер Безьє (з 2014)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "RSF: Clarification",
+      "url": "https://rsf.org/fr/clarification"
+    },
+    {
+      "title": "Politis: Dream Team (Boulevard Voltaire)",
+      "url": "https://www.politis.fr/articles/2012/10/dream-team-19679/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

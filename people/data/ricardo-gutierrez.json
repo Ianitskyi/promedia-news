@@ -1,0 +1,51 @@
+{
+  "slug": "ricardo-gutierrez",
+  "group": "intl",
+  "country": "Бельгія",
+  "kind": "manager",
+  "name": {
+    "uk": "Рікардо Гутьєррес",
+    "en": "Ricardo Gutiérrez"
+  },
+  "sort": {
+    "uk": "Гутьєррес Рікардо",
+    "en": "Gutiérrez Ricardo"
+  },
+  "aliases": [
+    "Ricardo Gutiérrez",
+    "Рікардо Гутьєррез"
+  ],
+  "role": {
+    "uk": "генеральний секретар Європейської федерації журналістів",
+    "en": "General Secretary of the European Federation of Journalists"
+  },
+  "summary": {
+    "uk": "Очолює секретаріат EFJ; підтримав виключення Спілки журналістів Росії з IFJ.",
+    "en": "Heads the EFJ secretariat; supported the expulsion of the Russian Union of Journalists from the IFJ."
+  },
+  "bio": {
+    "uk": "Рікардо Гутьєррес — колишній журналіст бельгійської газети Le Soir, викладач Вільного університету Брюсселя, генеральний секретар Європейської федерації журналістів. 2022 року критикував рішення ЄС заборонити російські канали Russia Today і Sputnik. Виключення Спілки журналістів Росії з Міжнародної федерації журналістів 2026 року назвав цілком законним і виправданим.",
+    "en": "Ricardo Gutiérrez is a former journalist of the Belgian daily Le Soir, a lecturer at the Free University of Brussels and General Secretary of the European Federation of Journalists. In 2022 he criticised the EU ban on the Russian channels Russia Today and Sputnik. He called the 2026 expulsion of the Russian Union of Journalists from the IFJ entirely legitimate and justified."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Європейська федерація журналістів"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ІМІ: EFJ General Secretary on banning RT and Sputnik",
+      "url": "https://imi.org.ua/en/news/a-threat-to-our-democracy-says-efj-general-secretary-about-banning-rt-and-sputnik-in-the-eu-i49215"
+    },
+    {
+      "title": "НСЖУ: позиція EFJ щодо Спілки журналістів Росії",
+      "url": "https://nuju.org.ua/russian-union-of-journalists-is-complicit-in-occupation-efj-position/"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

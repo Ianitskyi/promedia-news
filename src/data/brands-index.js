@@ -1927,6 +1927,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "boulevard-voltaire",
+    "tag": "Boulevard Voltaire",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Франція",
+    "name": {
+      "uk": "Boulevard Voltaire",
+      "en": "Boulevard Voltaire"
+    },
+    "type": {
+      "uk": "французький ультраправий інформаційний сайт",
+      "en": "French far-right news website"
+    },
+    "summary": {
+      "uk": "Сайт, який 2012 року заснували Робер Менар, Домінік Жаме та Еммануель Менар.",
+      "en": "Website founded in 2012 by Robert Ménard, Dominique Jamet and Emmanuelle Ménard."
+    }
+  },
+  {
     "slug": "boursier-com",
     "tag": "Boursier.com",
     "aliases": [],
@@ -2094,6 +2114,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Американський телеканал ділових і фінансових новин, що мовить з 1989 року.",
       "en": "US business and financial news channel on air since 1989."
+    }
+  },
+  {
+    "slug": "cnews",
+    "tag": "CNews",
+    "aliases": [],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Франція",
+    "name": {
+      "uk": "CNews",
+      "en": "CNews"
+    },
+    "type": {
+      "uk": "французький цілодобовий новинний телеканал",
+      "en": "French 24-hour news channel"
+    },
+    "summary": {
+      "uk": "Цілодобовий новинний канал, що належить мільярдерові Венсану Болоре; предмет справи про плюралізм у Державній раді Франції.",
+      "en": "24-hour news channel owned by billionaire Vincent Bolloré; subject of a pluralism case at France's Council of State."
     }
   },
   {

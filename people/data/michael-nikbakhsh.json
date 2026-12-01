@@ -1,0 +1,46 @@
+{
+  "slug": "michael-nikbakhsh",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Міхаель Нікбахш",
+    "en": "Michael Nikbakhsh"
+  },
+  "sort": {
+    "uk": "Нікбахш Міхаель",
+    "en": "Nikbakhsh Michael"
+  },
+  "aliases": [
+    "Michael Nikbakhsh"
+  ],
+  "role": {
+    "uk": "австрійський журналіст-розслідувач, автор подкасту Die Dunkelkammer",
+    "en": "Austrian investigative journalist, host of the podcast Die Dunkelkammer"
+  },
+  "summary": {
+    "uk": "2024 року вийшов з правління австрійських «Репортерів без кордонів» на знак протесту.",
+    "en": "In 2024 resigned from the board of RSF Austria in protest."
+  },
+  "bio": {
+    "uk": "Міхаель Нікбахш — австрійський журналіст-розслідувач, автор подкасту Die Dunkelkammer («Темна кімната»). У червні 2024 року разом із трьома журналістками вийшов з правління австрійської філії «Репортерів без кордонів» на знак протесту проти рішень її президента Фріца Гаусєля, а згодом розповів про причини у своєму подкасті.",
+    "en": "Michael Nikbakhsh is an Austrian investigative journalist and host of the podcast Die Dunkelkammer. In June 2024, together with three other journalists, he resigned from the board of RSF's Austrian section in protest at decisions by its president Fritz Hausjell, and later explained why on his podcast."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "подкаст Die Dunkelkammer"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Der Standard: Vorwürfe von Ex-Vorstand gegen Fritz Hausjell",
+      "url": "https://www.derstandard.at/consent/tcf/story/3000000234507/vorwuerfe-von-ex-vorstand-gegen-reporter-ohne-grenzen-praesident-fritz-hausjell"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}

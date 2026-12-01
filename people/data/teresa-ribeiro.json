@@ -1,0 +1,46 @@
+{
+  "slug": "teresa-ribeiro",
+  "group": "intl",
+  "country": "Португалія",
+  "kind": "official",
+  "name": {
+    "uk": "Тереза Рібейру",
+    "en": "Teresa Ribeiro"
+  },
+  "sort": {
+    "uk": "Рібейру Тереза",
+    "en": "Ribeiro Teresa"
+  },
+  "aliases": [
+    "Teresa Ribeiro"
+  ],
+  "role": {
+    "uk": "португальська дипломатка, представниця ОБСЄ з питань свободи медіа у 2020–2024 роках",
+    "en": "Portuguese diplomat, OSCE Representative on Freedom of the Media in 2020–2024"
+  },
+  "summary": {
+    "uk": "Її мандат у ОБСЄ закінчився 3 вересня 2024 року, а наступника призначили лише в грудні.",
+    "en": "Her OSCE mandate ended on 3 September 2024, and a successor was appointed only in December."
+  },
+  "bio": {
+    "uk": "Тереза Рібейру — португальська дипломатка, представниця ОБСЄ з питань свободи медіа з грудня 2020 року. Її мандат завершився 3 вересня 2024 року; наступника, норвежця Яна Браатгу, держави — учасниці ОБСЄ погодили лише 6 грудня 2024 року.",
+    "en": "Teresa Ribeiro is a Portuguese diplomat who served as OSCE Representative on Freedom of the Media from December 2020. Her mandate ended on 3 September 2024; her successor, Norway's Jan Braathu, was agreed by OSCE participating states only on 6 December 2024."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ОБСЄ (2020–2024)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "OSCE Ministerial Council Decision No. 5/24",
+      "url": "https://osce.org/files/f/documents/b/d/582607.pdf"
+    },
+    {
+      "title": "Хто стереже сторожів. Скандали в міжнародних медійних організаціях",
+      "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
+    }
+  ],
+  "updated": "2026-12-01"
+}
