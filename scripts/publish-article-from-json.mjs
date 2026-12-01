@@ -256,6 +256,13 @@ let LEGACY = new Set();
 try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'legacy-exempt.json'), 'utf8')).files); } catch {}
 const gateFailures = [];
 function reviewGate(a, f) {
+  // Правило Андрія Яніцького (01.12.2026): статті («Статті») у суботу й неділю не виходять (економія).
+  // Виняток — лише "weekendOk": true у JSON, якщо Андрій окремо попросив.
+  if ((a.tags || []).includes('Статті') && !a.weekendOk) {
+    const when = a.publishAt ? new Date(a.publishAt) : new Date();
+    const day = new Intl.DateTimeFormat('en-US', {timeZone: 'Europe/Kyiv', weekday: 'short'}).format(when);
+    if (day === 'Sat' || day === 'Sun') return 'статті у вихідні не публікуємо — перенесіть publishAt на понеділок 07:00';
+  }
   if (LEGACY.has(f)) return '';
   const need = (a.tags || []).includes('Статті') ? 3 : 1;
   let recs = [];

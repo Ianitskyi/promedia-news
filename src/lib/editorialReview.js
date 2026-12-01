@@ -110,19 +110,35 @@ export function reviewInstructions(rules) {
   ].join("\n");
 }
 
-// Великі тексти («Статті») — сильніша модель, новини — дешевша. Якщо модель недоступна, беремо наступну.
+// Економний режим (рішення Андрія Яніцького, 01.12.2026: «давай будемо економніше»).
+// Найдорожче — вебпошук (10 $ за 1000 запитів + знайдений текст), тож:
+//   - новина: дешева gpt-5-mini, низьке зусилля, не більше 3 пошуків;
+//   - стаття, прохід 1: gpt-5.4-mini, до 6 пошуків (головний фактчек);
+//   - стаття, проходи 2+: gpt-5-mini без пошуку — перевіряють виправлений текст (стиль, подача, правила),
+//     факти вже звірено в першому проході.
+export function reviewPlan(env, text) {
+  const head = text.slice(0, 2000);
+  const isArticle = /^kind:\s*article\b/m.test(head);
+  const pass = Number((head.match(/^pass:\s*(\d+)/m) || [])[1] || 1);
+  if (!isArticle) {
+    return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-5-mini", "gpt-5.4-mini"], effort: "low", searches: 3 };
+  }
+  if (pass <= 1) {
+    return { models: [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4-mini", "gpt-5-mini"], effort: "medium", searches: 6 };
+  }
+  return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-5-mini", "gpt-5.4-mini"], effort: "low", searches: 0 };
+}
+
 export function reviewModels(env, text) {
-  const isArticle = /^kind:\s*article\b/m.test(text.slice(0, 2000));
-  return isArticle
-    ? [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4", "gpt-5.1", "gpt-5"]
-    : [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-5.4-mini", "gpt-5-mini", "gpt-5"];
+  return reviewPlan(env, text).models;
 }
 
 async function startOpenAI(env, instructions, text, withSearch) {
+  const plan = reviewPlan(env, text);
   let lastErr;
-  for (const model of reviewModels(env, text)) {
+  for (const model of plan.models) {
     try {
-      return await startOpenAIModel(env, model, instructions, text, withSearch);
+      return await startOpenAIModel(env, model, instructions, text, withSearch && plan.searches > 0, plan);
     } catch (e) {
       lastErr = e;
       if (!(e.status === 404 || (e.status === 400 && /model/i.test(e.message)))) throw e;
@@ -131,19 +147,22 @@ async function startOpenAI(env, instructions, text, withSearch) {
   throw lastErr;
 }
 
-async function startOpenAIModel(env, model, instructions, text, withSearch) {
+async function startOpenAIModel(env, model, instructions, text, withSearch, plan) {
   const body = {
     model,
     background: true,
     store: true,
-    reasoning: { effort: "medium" },
+    reasoning: { effort: plan.effort },
     input: [
       { role: "system", content: [{ type: "input_text", text: instructions }] },
       { role: "user", content: [{ type: "input_text", text }] }
     ],
     text: { format: { type: "json_schema", name: "promedia_editorial_review", strict: true, schema: REVIEW_SCHEMA } }
   };
-  if (withSearch) body.tools = [{ type: "web_search" }];
+  if (withSearch) {
+    body.tools = [{ type: "web_search" }];
+    body.max_tool_calls = plan.searches;
+  }
   const res = await fetch("https://api.openai.com/v1/responses", {
     method: "POST",
     headers: { "Authorization": `Bearer ${String(env.OPENAI_API_KEY || "").trim()}`, "Content-Type": "application/json" },
