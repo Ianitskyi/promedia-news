@@ -43,9 +43,13 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
         run: |
+          # Ім'я й пошта потрібні не лише для commit, а й для pull --rebase: без них rebase падав
+          # («empty ident name»), картинка не потрапляла в main і зникала з наступним деплоєм.
+          git config user.name "github-actions[bot]"
+          git config user.email "41898099+github-actions[bot]@users.noreply.github.com"
           mkdir -p public/img/social && git add public/img/social
           if ! git diff --cached --quiet; then
-            git -c user.name="github-actions[bot]" -c user.email="41898099+github-actions[bot]@users.noreply.github.com" commit -m "Обкладинки для соцмереж (1200×630)"
+            git commit -m "Обкладинки для соцмереж (1200×630)"
             git pull --rebase origin main && git push origin main
             npx wrangler deploy --keep-vars
           fi
