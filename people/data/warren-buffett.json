@@ -1,0 +1,63 @@
+{
+  "slug": "warren-buffett",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Воррен Баффет",
+    "en": "Warren Buffett"
+  },
+  "sort": {
+    "uk": "Баффет Воррен",
+    "en": "Buffett Warren"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський інвестор, багаторічний очільник Berkshire Hathaway, газетний власник",
+    "en": "American investor, long-time head of Berkshire Hathaway, newspaper owner"
+  },
+  "summary": {
+    "uk": "Найвідоміший інвестор світу, який підлітком розносив The Washington Post, а згодом володів десятками американських газет.",
+    "en": "The world's best-known investor, who delivered The Washington Post as a teenager and later owned dozens of American newspapers."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1930–2026"
+    ],
+    [
+      "Сфера",
+      "інвестиції, газетний бізнес"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Warren Buffett"
+    ],
+    "check": [
+      "Buffett"
+    ]
+  },
+  "bio": {
+    "uk": "Воррен Баффет (1930–2026) — американський інвестор, який понад пів століття очолював компанію Berkshire Hathaway і перетворив її на один із найдорожчих конгломератів світу.\n\nПідлітком у Вашингтоні він розносив The Washington Post і Washington Times-Herald. 1973 року Berkshire купила великий пакет акцій The Washington Post Company, а 1974-го Баффет увійшов до її ради директорів і став наставником видавчині Кетрін Грем; з перервою він залишався в раді до 2011 року. 1977 року він купив газету The Buffalo News, 2011-го — Omaha World-Herald, а 2012-го — ще 63 місцеві видання.\n\nВизнаючи занепад газетної галузі, у січні 2020 року Berkshire продала свої газети компанії Lee Enterprises за 140 мільйонів доларів. Баффет помер 1 грудня 2026 року у віці 96 років."
+  },
+  "sources": [
+    {
+      "title": "CBC: Legendary investor Warren Buffett dead at 96",
+      "url": "https://www.cbc.ca/news/world/warren-buffet-dead-9.7444093"
+    },
+    {
+      "title": "Fortune: Fortune 500 CEOs who were paperboys",
+      "url": "https://fortune.com/2026/04/29/fortune-500-ceos-who-were-paperboys-first-job/"
+    },
+    {
+      "title": "Poynter: Buffett exits the newspaper business",
+      "url": "https://www.poynter.org/?p=718501"
+    },
+    {
+      "title": "Помер Воррен Баффет — рознощик газет, який став їхнім власником і відмовився від них",
+      "url": "https://news.promedia.report/article/pomer-vorren-baffet-roznoshchyk-hazet"
+    }
+  ],
+  "updated": "2026-12-02"
+}

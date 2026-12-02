@@ -1,0 +1,59 @@
+{
+  "slug": "katharine-graham",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Кетрін Грем",
+    "en": "Katharine Graham"
+  },
+  "sort": {
+    "uk": "Грем Кетрін",
+    "en": "Graham Katharine"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американська видавчиня, багаторічна очільниця The Washington Post",
+    "en": "American publisher, long-time head of The Washington Post"
+  },
+  "summary": {
+    "uk": "Видавчиня The Washington Post, наставником якої в бізнесі був інвестор Воррен Баффет.",
+    "en": "Publisher of The Washington Post, mentored in business by investor Warren Buffett."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1917–2001"
+    ],
+    [
+      "Сфера",
+      "видавнича справа"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Katharine Graham"
+    ],
+    "check": [
+      "Graham"
+    ]
+  },
+  "bio": {
+    "uk": "Кетрін Грем (1917–2001) — американська видавчиня, яка багато років очолювала The Washington Post і компанію The Washington Post Company.\n\nНаставником Грем у бізнесі став інвестор Воррен Баффет, компанія якого 1973 року купила великий пакет акцій The Washington Post Company; від 1974 року він входив до її ради директорів."
+  },
+  "sources": [
+    {
+      "title": "The New Republic: Warren Buffett, terrible newspaper owner",
+      "url": "https://newrepublic.com/article/156399/warren-buffett-terrible-newspaper-owner"
+    },
+    {
+      "title": "Time: Warren Buffett is selling his newspaper empire",
+      "url": "https://time.com/5773806/warren-buffett-selling-newspaper-empire"
+    },
+    {
+      "title": "Помер Воррен Баффет — рознощик газет, який став їхнім власником і відмовився від них",
+      "url": "https://news.promedia.report/article/pomer-vorren-baffet-roznoshchyk-hazet"
+    }
+  ],
+  "updated": "2026-12-02"
+}

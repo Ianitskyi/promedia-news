@@ -1514,6 +1514,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "warren-buffett",
+    "tag": "Воррен Баффет",
+    "aliases": [],
+    "name": {
+      "uk": "Воррен Баффет",
+      "en": "Warren Buffett"
+    },
+    "role": {
+      "uk": "американський інвестор, багаторічний очільник Berkshire Hathaway, газетний власник",
+      "en": "American investor, long-time head of Berkshire Hathaway, newspaper owner"
+    },
+    "summary": {
+      "uk": "Найвідоміший інвестор світу, який підлітком розносив The Washington Post, а згодом володів десятками американських газет.",
+      "en": "The world's best-known investor, who delivered The Washington Post as a teenager and later owned dozens of American newspapers."
+    }
+  },
+  {
     "slug": "ghada-salih",
     "tag": "Гада Саліх",
     "aliases": [
@@ -3447,6 +3464,23 @@ export const PEOPLE = [
       "uk": "Досліджує, як цифрові технології змінюють людське мислення, читання й письмо. Авторка книжок «Як ми стали постлюдьми» (1999) і «Немислене» (2017).",
       "en": "Studies how digital technologies change human thinking, reading and writing. Author of \"How We Became Posthuman\" (1999) and \"Unthought\" (2017).",
       "de": "Erforscht, wie digitale Technologien menschliches Denken, Lesen und Schreiben verändern. Autorin von „How We Became Posthuman“ (1999) und „Unthought“ (2017)."
+    }
+  },
+  {
+    "slug": "katharine-graham",
+    "tag": "Кетрін Грем",
+    "aliases": [],
+    "name": {
+      "uk": "Кетрін Грем",
+      "en": "Katharine Graham"
+    },
+    "role": {
+      "uk": "американська видавчиня, багаторічна очільниця The Washington Post",
+      "en": "American publisher, long-time head of The Washington Post"
+    },
+    "summary": {
+      "uk": "Видавчиня The Washington Post, наставником якої в бізнесі був інвестор Воррен Баффет.",
+      "en": "Publisher of The Washington Post, mentored in business by investor Warren Buffett."
     }
   },
   {
