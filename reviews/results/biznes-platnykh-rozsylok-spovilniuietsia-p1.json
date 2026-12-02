@@ -1,0 +1,252 @@
+{
+  "slug": "biznes-platnykh-rozsylok-spovilniuietsia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T07:28:10.968Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Новина загалом точна й добре атрибутована: головні факти звіту WSJ (у переказі TechCrunch), дані Omeda, Nieman Lab, UnHerd і Puck підтверджуються. Але є дві фактичні неточності, які треба виправити до показу редакторові: у Тейлор Лоренц росла кількість фоловерів, а не підписників; Beehiiv заробляє передусім на платних тарифах для авторів, а не лише на рекламі. Ще одну думку Кейсі Ньютона приписано Nieman Lab загалом, а оцінку Нейта Сільвера подано як «добру новину», хоча він такого не казав. За правилами редакції: Puck має два посилання в одному абзаці, повторні згадки людей не оформлено як «пан + ім'я», немає технічних приміток після лінії ---, а заголовок із конструкцією «…, — The Wall Street Journal» читається як цитата, хоча це не дослівні слова WSJ. Сам WSJ (пейвол) і статтю журналу New York я не відкривав; сторінка Puck про Маккензі недоступна, тож дані про книжку звірено з іншими джерелами.",
+    "factCheck": [
+      {
+        "claim": "Виторг Substack збільшується вже не так швидко, як раніше, а Beehiiv не виконав план із виторгу на третій квартал 2026 року",
+        "status": "confirmed",
+        "evidence": "TechCrunch (Ентоні Га, 29.11.2026) переказує WSJ: зростання виторгу Substack сповільнюється, Beehiiv не виконав ціль на третій квартал. Оригінал WSJ не відкривав (пейвол).",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": ""
+      },
+      {
+        "claim": "обидві компанії розглядали можливість продажу; Маккензі згадував перемовини з Ілоном Маском, інтерес нібито виявляла Microsoft",
+        "status": "confirmed",
+        "evidence": "TechCrunch: обидві компанії «have explored getting acquired», Маккензі згадував розмови з Маском, Microsoft нібито була зацікавлена. The Spinoff (16.11.2026) теж пише, що Маск намагався купити Substack.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": ""
+      },
+      {
+        "claim": "розумно витратити 100 мільйонів доларів інвестицій, залучених торік",
+        "status": "confirmed",
+        "evidence": "TechCrunch: зосередитися на витрачанні «the $100 million Series C raised last year».",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": "Можна уточнити: «раунду інвестицій Series C»."
+      },
+      {
+        "claim": "Тайлер Денк відповів газеті, що компанія як ніколи впевнена в подальшому зростанні розсилок",
+        "status": "confirmed",
+        "evidence": "Цитата: «couldn't be more bullish on the continued growth of newsletters and the momentum we're seeing across our entire business». TechCrunch не уточнює, чи сказано це саме WSJ.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": "«Очільник Beehiiv Тайлер Денк заявив, що як ніколи впевнений у подальшому зростанні розсилок» (без «відповів газеті»)."
+      },
+      {
+        "claim": "частка відкриттів упала з 34% до 33% (Omeda, з початку 2025 року)",
+        "status": "confirmed",
+        "evidence": "TechCrunch переказує дані Omeda у WSJ: сукупні показники відкриттів і кліків знизилися з початку 2025 року, відкриття — з 34% до 33%.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": ""
+      },
+      {
+        "claim": "Нейт Сільвер вважає, що падіння відкриттів може означати й добру новину",
+        "status": "doubtful",
+        "evidence": "За TechCrunch, Сільвер лише припустив, що падіння може пояснюватися тим, що розсилки охоплюють ширшу аудиторію «non-core» читачів. Слів про «добру новину» в джерелі немає: це оцінка автора чернетки.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": "«…вважає, що падіння відкриттів може пояснюватися тим, що розсилки дійшли до ширшої, менш відданої аудиторії»."
+      },
+      {
+        "claim": "Тейлор Лоренц: платні підписки в неї обвалилися, хоча кількість підписників росте",
+        "status": "wrong",
+        "evidence": "UnHerd (Лейтон Вудхаус): пані Тейлор написала в Substack Notes, що платні підписки «fallen off a cliff», а кількість її фоловерів (followers, близько 200 тисяч) «skyrocketing». Тут ідеться про фоловерів, а не про підписників. «Підписники» в тексті плутаються з платними підписками.",
+        "sourceUrl": "https://unherd.com/2026/08/the-slow-death-of-substack/",
+        "fix": "«…за її словами, платні підписки в неї обвалилися, хоча кількість фоловерів стрімко росте»."
+      },
+      {
+        "claim": "Substack дав журналістам вихід зі зламаної медійної системи, але не змінив економіки журналістики",
+        "status": "confirmed",
+        "evidence": "Вудхаус: журналісти мали «a refuge to escape to»; «Substack hasn’t fixed the broken media model»; «there are only so many paid subscriptions a reader will spring for».",
+        "sourceUrl": "https://unherd.com/2026/08/the-slow-death-of-substack/",
+        "fix": ""
+      },
+      {
+        "claim": "1 грудня журнал New York написав, що в кількох незалежних авторів Substack доходи від підписок останні пів року не ростуть",
+        "status": "confirmed",
+        "evidence": "Підтверджено через Nieman Lab: авторка New York Шарлотт Кляйн (Charlotte Klein) 1 грудня написала, що доходи кількох незалежних авторів Substack стоять на місці вже пів року. Саму статтю nymag.com не відкривав.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": "Бажано додати посилання на статтю New York на словах «журнал New York написав»."
+      },
+      {
+        "claim": "Nieman Lab нагадує, що жоден зі звітів не стверджував, ніби окремі розсилки програють",
+        "status": "doubtful",
+        "evidence": "У Nieman Lab (Ханаа Тамііз (Hanaa' Tameez), 01.12.2026) цю думку висловлює Кейсі Ньютон (Platformer): ні WSJ, ні New York не писали, що окремим розсилкам гірше. Nieman Lab її лише цитує.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": "Приписати Ньютону: «Автор розсилки Platformer Кейсі Ньютон зауважує, що ні WSJ, ні New York не писали, ніби окремі розсилки програють: ринок перенасичений, і новачкам пробитися дедалі важче»."
+      },
+      {
+        "claim": "розмови про «пік розсилок» тривають щонайменше з 2019 року — Джадд Легум зібрав хронологію",
+        "status": "confirmed",
+        "evidence": "Nieman Lab: Джадд Легум (Popular Information) склав список статей про «кінець» розсилок; перша — Vanity Fair, 11 липня 2019 року, про «peak newsletter».",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": ""
+      },
+      {
+        "claim": "Кайл Тарп (The Chaotic Era) головною довгостроковою загрозою вважає штучний інтелект",
+        "status": "doubtful",
+        "evidence": "Nieman Lab: Тарп побоюється, що ШІ може суттєво змінити стосунки людей з електронною поштою й платним контентом. Слова «головною довгостроковою» — посилення.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": "«…побоюється, що штучний інтелект може змінити те, як люди читають пошту й платять за тексти»."
+      },
+      {
+        "claim": "за два роки вебтрафік на сторінки Substack зріс на 81%, тоді як у CNN і The Washington Post він упав приблизно вдвічі",
+        "status": "confirmed",
+        "evidence": "Nieman Lab: за Сільвером, трафік на URL Substack зріс на 81% за два роки, у CNN і Washington Post — упав на 50%.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": ""
+      },
+      {
+        "claim": "Substack працює з 2017 року і забирає 10% доходу авторів від підписок",
+        "status": "confirmed",
+        "evidence": "Загальновідомі дані компанії (заснована 2017 року, комісія 10% з платних підписок). У статті Puck цього немає: джерело в тексті не вказане.",
+        "sourceUrl": "https://substack.com/about",
+        "fix": ""
+      },
+      {
+        "claim": "Останній публічний рубіж — 5 мільйонів платних підписок — компанія оголосила в березні 2025 року, нових цифр відтоді не називала",
+        "status": "unverifiable",
+        "evidence": "Рубіж 5 млн платних підписок у березні 2025 року Substack справді оголошував. А твердження «нових цифр відтоді не називала» не підтверджене жодним із джерел. Ідеться про заперечення, яке легко спростувати.",
+        "sourceUrl": "",
+        "fix": "Прибрати «нових цифр відтоді не називала» або перевірити в пресрелізах Substack за 2025–2026 роки (правило: непідтверджене не згадуємо)."
+      },
+      {
+        "claim": "Конкурент Beehiiv не бере відсотка з підписок, а заробляє на рекламі",
+        "status": "doubtful",
+        "evidence": "Beehiiv справді не бере комісії з платних підписок, але заробляє передусім на платних тарифах для авторів (SaaS), а також на рекламній мережі. У Puck цього немає.",
+        "sourceUrl": "https://www.beehiiv.com/pricing",
+        "fix": "«…не бере відсотка з підписок, а заробляє на платних тарифах для авторів і власній рекламній мережі»."
+      },
+      {
+        "claim": "за 2025 рік платні підписки на Beehiiv принесли понад 19 мільйонів доларів, майже на 140% більше, ніж роком раніше (Puck)",
+        "status": "confirmed",
+        "evidence": "Puck: «Beehiiv recently said its paid subscriptions surpassed $19 million in 2025, up nearly 140 percent year over year».",
+        "sourceUrl": "https://puck.news/inbox-fatigue-the-new-newsletter-survival-rules/",
+        "fix": ""
+      },
+      {
+        "claim": "У листопаді Хеміш Маккензі випустив книжку «Як урятувати медіа» (How to Save the Media); Puck запитує, чи не потребує порятунку сам Substack",
+        "status": "confirmed",
+        "evidence": "Книжку How to Save the Media (Simon & Schuster) підтверджує The Spinoff, за яким 16.11.2026 вона вийшла «цього тижня». Сторінка Puck про Маккензі недоступна (помилка сайту), тож формулювання Puck не звірено.",
+        "sourceUrl": "https://thespinoff.co.nz/culture/16-11-2026/hamish-mckenzie-on-the-media-substack-and-getting-a-rigorous-musking",
+        "fix": "Перед публікацією звірити, що саме питає Puck, вручну."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "інструменти штучного інтелекту дедалі більше читають тексти видавців, але майже не приводять читачів назад",
+        "likelySource": "Звіт Beehiiv, цитований у WSJ/TechCrunch: «AI tools are scanning more of publishers' work than ever, but sending very few readers back»",
+        "kind": "close_paraphrase",
+        "fix": "Подати як цитату в лапках: «Інструменти ШІ сканують роботу видавців більше, ніж будь-коли, але назад відправляють дуже мало читачів», — ідеться у звіті Beehiiv."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Бізнес платних розсилок сповільнюється",
+        "problem": "Калька з англ. «business is slowing down»: сповільнюється не бізнес, а його зростання.",
+        "fix": "«Зростання платних розсилок сповільнюється»"
+      },
+      {
+        "fragment": "розсилки відкривають і клікають рідше",
+        "problem": "«Клікають» — розмовне, ще й керування збоїть («клікають розсилки»).",
+        "fix": "«розсилки рідше відкривають і рідше переходять за посиланнями з них»"
+      },
+      {
+        "fragment": "дедалі більше читають тексти видавців",
+        "problem": "ШІ не «читає», а сканує, і «видавці» тут — медіа загалом.",
+        "fix": "«дедалі більше сканують тексти медіа»"
+      },
+      {
+        "fragment": "Втім, не всі погоджуються, що розсилки помирають",
+        "problem": "Ніхто в тексті не казав, що розсилки «помирають»: WSJ писав про сповільнення. Виходить спір із тезою, якої не було.",
+        "fix": "«Втім, не всі вважають, що розсилкам загрожує занепад»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Цитата в заголовку — лише дослівна",
+        "fragment": "Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+        "fix": "Конструкція «…, — The Wall Street Journal» подає слова як цитату, але WSJ писав «newsletter boom is losing steam», а «slowing down» — це питання в заголовку TechCrunch. Або перекласти дослівно («Бум розсилок видихається», — The Wall Street Journal), або прибрати тире: «WSJ: зростання платних розсилок сповільнюється»."
+      },
+      {
+        "rule": "Те саме джерело не посилаємо двічі в абзаці",
+        "fragment": "американське медіа [Puck](…) … а Puck тепер [запитує](…)",
+        "fix": "Лишити одне посилання на Puck в абзаці або перенести речення про книжку Маккензі й питання Puck в окремий абзац."
+      },
+      {
+        "rule": "Далі — «пані/пан + ім'я»",
+        "fragment": "Нейт Сільвер, за даними Nieman Lab, наводить свої цифри",
+        "fix": "«Пан Нейт, за даними Nieman Lab, наводить свої цифри»"
+      },
+      {
+        "rule": "Далі — «пані/пан + ім'я»",
+        "fragment": "У листопаді Хеміш Маккензі випустив книжку",
+        "fix": "«У листопаді пан Хеміш випустив книжку»"
+      },
+      {
+        "rule": "При першій згадці — з найвищою посадою",
+        "fragment": "журналіст **Джадд Легум** (Popular Information) … **Кайл Тарп** (The Chaotic Era)",
+        "fix": "«автор розсилки Popular Information **Джадд Легум**», «автор розсилки The Chaotic Era **Кайл Тарп**»"
+      },
+      {
+        "rule": "Іноземні назви організацій — з поясненням при першій згадці",
+        "fragment": "За даними компанії Omeda",
+        "fix": "«За даними американської компанії Omeda, яка розробляє сервіси для розсилок і аналітики аудиторії»"
+      },
+      {
+        "rule": "Технічні примітки — наприкінці після лінії ---, курсивом",
+        "fragment": "(немає блоку приміток)",
+        "fix": "Додати наприкінці: --- *Фото: Matt Brown / Wikimedia Commons, CC BY 4.0. Джерела: The Wall Street Journal (у переказі TechCrunch), Nieman Lab, UnHerd, Puck, New York.*"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати пряме посилання на статтю WSJ (навіть за пейволом) на словах «пише американська газета The Wall Street Journal».",
+        "why": "Головне джерело — WSJ, а посилання є лише на переказ TechCrunch."
+      },
+      {
+        "suggestion": "Уточнити в першому абзаці, що Substack і Beehiiv — американські платформи, і що саме означає «план із виторгу».",
+        "why": "Аудиторія ширша за Україну, а читач, який не знає цих компаній, має розуміти масштаб із першого абзацу."
+      },
+      {
+        "suggestion": "Скоротити або об'єднати друге й третє згадування Нейта Сільвера (у четвертому й шостому абзацах).",
+        "why": "Сільвер з'являється двічі з різними аргументами, і читач губиться; логічніше звести його думки в одне місце в блоці «не всі погоджуються»."
+      },
+      {
+        "suggestion": "Додати речення про те, що це означає для незалежних авторів і невеликих редакцій (зокрема українських), які заробляють на розсилках.",
+        "why": "Так новина стане ближчою читачам «медіа про медіа», не лише американським."
+      }
+    ],
+    "headlineOptions": [
+      "Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "«Бум розсилок видихається», — The Wall Street Journal про Substack і Beehiiv",
+      "WSJ: Substack і Beehiiv ростуть повільніше, читачі втомилися від розсилок",
+      "Substack і Beehiiv сповільнилися: чи закінчується бум платних розсилок"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Запланована обкладинка: вечірка Substack у Лінкольнз-Інн, Лондон, 16.06.2026, з табличкою «Welcome to the Substack». Файл на Commons існує, автор Matt Brown, CC BY 4.0, завантажено з Flickr 28.06.2026. Ліцензія придатна. Підпис має казати, що це за подія, і не натякати, що фото пов'язане зі звітом WSJ.",
+        "whereInText": "Обкладинка; підпис: «Вечірка Substack у Лондоні, червень 2026 року. Фото: Matt Brown / Wikimedia Commons, CC BY 4.0»",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Substack_Fête_at_Lincoln’s_Inn_2026-06-16.jpg"
+      },
+      {
+        "type": "photo",
+        "what": "Портрет Нейта Сільвера",
+        "whereInText": "Біля абзацу з цифрами трафіку Substack, CNN і The Washington Post",
+        "sourceHint": "Wikimedia Commons, категорія Nate Silver (перевірити вільну ліцензію)"
+      },
+      {
+        "type": "infographic",
+        "what": "Простий стовпчиковий графік: трафік Substack +81% проти CNN і The Washington Post приблизно −50% за два роки (дані Нейта Сільвера, за Nieman Lab). Лише точні цифри з джерела.",
+        "whereInText": "Після абзацу з Nieman Lab",
+        "sourceHint": "Nieman Lab, 01.12.2026; зробити самостійно, без ШІ-генерації"
+      }
+    ]
+  }
+}
