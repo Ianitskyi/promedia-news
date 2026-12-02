@@ -3686,6 +3686,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maryna-synhaivska",
+    "tag": "Марина Сингаївська",
+    "aliases": [],
+    "name": {
+      "uk": "Марина Сингаївська",
+      "en": "Maryna Synhaivska"
+    },
+    "role": {
+      "uk": "заступниця головного редактора LB.ua",
+      "en": "Deputy editor-in-chief of LB.ua"
+    },
+    "summary": {
+      "uk": "Заступниця головного редактора LB.ua.",
+      "en": "Deputy editor-in-chief of the Ukrainian outlet LB.ua."
+    }
+  },
+  {
     "slug": "mario-guevara",
     "tag": "Маріо Гевара",
     "aliases": [
