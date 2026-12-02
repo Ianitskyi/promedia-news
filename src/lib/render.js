@@ -1994,9 +1994,10 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
 }
 
 // Права колонка статті на десктопі (owner, 2026-11-22): «Найчитаніше», підписка на розсилку
-// і липкий блок плоских банерів сервісів ПроМедіа. На мобільних колонку приховано.
+// і липкий блок плоских банерів сервісів ПроМедіа; з 2026-12-02 у липкому блоці ще «Медіабренди» і соцмережі. На мобільних колонку приховано.
 const ASIDE_POPULAR_LABEL = { uk: "Найчитаніше за місяць", en: "Most read this month", crh: "Ay içinde en çoq oqulğanlar", de: "Meistgelesen in diesem Monat", pl: "Najczęściej czytane w tym miesiącu", fr: "Les plus lus ce mois-ci" };
 const ASIDE_SERVICES_LABEL = { uk: "Сервіси ПроМедіа", en: "ProMedia services", crh: "ProMedia hizmetleri", de: "ProMedia-Dienste", pl: "Usługi ProMedia", fr: "Services de ProMedia" };
+const BRANDS_ASIDE_URL = BRANDS_BASE_URL || "https://brands.promedia.report";
 const ASIDE_SERVICES = [
   { key: "atlas", url: NETWORK_URLS.atlas,
     title: { uk: "Атлас медіа", en: "Media Atlas", crh: "Mediya atlası", de: "Medienatlas", pl: "Atlas mediów", fr: "Atlas des médias" },
@@ -2009,7 +2010,11 @@ const ASIDE_SERVICES = [
     text: { uk: "Де вчитися журналістики: рейтинг за даними вступу", en: "Where to study journalism: a ranking based on admissions data", crh: "Jurnalistikanı qayda ögrenmeli", de: "Wo man Journalismus studiert: ein Ranking nach Zulassungsdaten", pl: "Gdzie studiować dziennikarstwo: ranking na podstawie danych rekrutacyjnych", fr: "Où étudier le journalisme : un classement fondé sur les admissions" } },
   { key: "people", url: { uk: "https://people.promedia.report/", en: "https://people.promedia.report/", crh: "https://people.promedia.report/" },
     title: { uk: "Люди", en: "People", crh: "İnsanlar", de: "Personen", pl: "Ludzie", fr: "Personnes" },
-    text: { uk: "Досьє журналістів, медійників і комунікаційників", en: "Profiles of journalists and media people", crh: "Jurnalistlerniñ dosyeleri", de: "Profile von Journalistinnen, Journalisten und Medienschaffenden", pl: "Profile dziennikarek, dziennikarzy i ludzi mediów", fr: "Portraits de journalistes et d’acteurs des médias" } }
+    text: { uk: "Досьє журналістів, медійників і комунікаційників", en: "Profiles of journalists and media people", crh: "Jurnalistlerniñ dosyeleri", de: "Profile von Journalistinnen, Journalisten und Medienschaffenden", pl: "Profile dziennikarek, dziennikarzy i ludzi mediów", fr: "Portraits de journalistes et d’acteurs des médias" } },
+  // Банер «Медіабренди» (owner, 2026-12-02). Сайт досьє має uk/en/crh; решта мов іде на англійську.
+  { key: "brands", url: { uk: `${BRANDS_ASIDE_URL}/`, en: `${BRANDS_ASIDE_URL}/en/`, crh: `${BRANDS_ASIDE_URL}/crh/` },
+    title: { uk: "Медіабренди", en: "Media brands", crh: "Mediya brendleri", de: "Medienmarken", pl: "Marki medialne", fr: "Marques médias" },
+    text: { uk: "Досьє українських медіа: історія, власники, команда", en: "Profiles of Ukrainian media: history, owners, team", crh: "Ukrain mediyalarınıñ dosyeleri", de: "Profile ukrainischer Medien: Geschichte, Eigentümer, Team", pl: "Profile ukraińskich mediów: historia, właściciele, zespół", fr: "Fiches des médias ukrainiens : histoire, propriétaires, équipe" } }
 ];
 
 function articleAside(popular, lang) {
@@ -2025,10 +2030,10 @@ function articleAside(popular, lang) {
   return `<aside class="article-aside" aria-label="${escapeHtml(pick(ASIDE_SERVICES_LABEL, lang))}">
     ${popularHtml}
     ${newsletterSlot(lang, "sidebar")}
-    ${followBlock(lang, "sidebar")}
     <div class="article-aside-sticky">
       <h2 class="article-aside-title">${escapeHtml(pick(ASIDE_SERVICES_LABEL, lang))}</h2>
       ${services}
+      ${followBlock(lang, "sidebar")}
     </div>
   </aside>`;
 }
