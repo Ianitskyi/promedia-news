@@ -83,5 +83,6 @@ We wrote them in our own words, based on principles followed by leading newsroom
 - [Associated Press News Values and Principles](https://www.ap.org/about/news-values-and-principles/)
 - [Code of Ethics of the Ukrainian Journalist](https://cje.org.ua/), Commission on Journalism Ethics
 - [Ethical Journalism Network collection of codes](https://ethicaljournalismnetwork.org/resources/codes)
+- [“Mastery Will Give You Wings”](https://docs.google.com/document/d/11soOjv_VW683SWp-4tIMKIzJuPJLQ6_eY2cufRUh8MM/edit), the first Ukrainian journalism textbook written by practitioners, by Katya Gorchinskaya (in Ukrainian). We follow it for the craft of writing: focus, the lead, news structure, quotes and headlines. Used with the author's permission.
 
 We keep refining these standards: every remark from an editor or reader that we accept becomes a rule for future texts. The person responsible for upholding them is Andrii Ianitskyi, Chair of the Board of the NGO ProMedia.
