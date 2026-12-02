@@ -307,10 +307,15 @@ async function approvalFingerprints(a) {
 }
 
 // Повертає {ok, fp} або {ok: false, fatal, reason}.
+// 02.12.2026 Андрій Яніцький вирішив повернутися до звичної практики: погодження в чаті, без кнопки
+// на сторінці перегляду. Код кнопки лишається; щоб знову вимагати погодження кнопкою — true.
+const APPROVAL_BUTTON_REQUIRED = false;
+
 async function approvalGate(raw, f) {
   const lint = lintArticle(raw, {file: f});
   console.log(formatLintReport(lint));
   if (!lint.ok) return {ok: false, fatal: true, reason: 'лінтер правил знайшов помилки (див. звіт вище)'};
+  if (!APPROVAL_BUTTON_REQUIRED) return {ok: true, fp: null};
   const fp = await approvalFingerprints(raw);
   let status;
   try {
