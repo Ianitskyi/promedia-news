@@ -1,0 +1,51 @@
+{
+  "slug": "tetiana-avdieieva",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Тетяна Авдєєва",
+    "en": "Tetiana Avdieieva"
+  },
+  "sort": {
+    "uk": "Авдєєва Тетяна",
+    "en": "Avdieieva Tetiana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співавторка звіту «Гендерний профіль українських медіа — 2026»",
+    "en": "Co-author of the report Gender Profile of Ukrainian Media 2026"
+  },
+  "summary": {
+    "uk": "Співавторка звіту «Гендерний профіль українських медіа — 2026», авторка розділу про медійниць в умовах війни та цифровізації.",
+    "en": "Co-author of the report Gender Profile of Ukrainian Media 2026 and author of its chapter on women in media amid war and digitalisation."
+  },
+  "bio": {
+    "uk": "Тетяна Авдєєва — співавторка звіту «Гендерний профіль українських медіа — 2026», який підготували Національна рада України з питань телебачення і радіомовлення та ГО «Жінки в медіа». У звіті вона написала розділ «Між роботою і турботою: медійниці в умовах війни та цифровізації».",
+    "en": "Tetiana Avdieieva co-authored the report Gender Profile of Ukrainian Media 2026, prepared by the National Council of Ukraine on Television and Radio Broadcasting and the NGO Women in Media. She wrote its chapter \"Between work and care: women in media amid war and digitalisation\"."
+  },
+  "facts": [
+    [
+      "Звіт",
+      "«Гендерний профіль українських медіа — 2026» (розділ 5)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Авдєєва",
+      "Avdieieva"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ГО «Жінки в медіа»: Гендерний профіль українських медіа — 2026",
+      "url": "https://wim.org.ua/gender-profile/"
+    },
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}

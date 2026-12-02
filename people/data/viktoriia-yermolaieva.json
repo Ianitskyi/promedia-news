@@ -1,0 +1,51 @@
+{
+  "slug": "viktoriia-yermolaieva",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Вікторія Єрмолаєва",
+    "en": "Viktoriia Yermolaieva"
+  },
+  "sort": {
+    "uk": "Єрмолаєва Вікторія",
+    "en": "Yermolaieva Viktoriia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "головна редакторка Громадського радіо",
+    "en": "Editor-in-chief of Hromadske Radio"
+  },
+  "summary": {
+    "uk": "Головна редакторка Громадського радіо; працює в редакції з 2017 року.",
+    "en": "Editor-in-chief of Hromadske Radio; has worked at the station since 2017."
+  },
+  "bio": {
+    "uk": "Вікторія Єрмолаєва — головна редакторка Громадського радіо. За її словами, вона прийшла працювати на Громадське радіо 2017 року.\n\n2 грудня 2026 року на презентації дослідження «Гендерний профіль українських медіа — 2026» розповіла, що за цей час керівні посади в редакції перейшли до жінок, а редакція долучилася до проєкту BBC 50:50.",
+    "en": "Viktoriia Yermolaieva is editor-in-chief of Hromadske Radio. According to her, she joined the station in 2017.\n\nAt the presentation of the study Gender Profile of Ukrainian Media 2026 on 2 December 2026, she said that leadership posts in the newsroom have since passed to women and that the newsroom has joined the BBC 50:50 project."
+  },
+  "facts": [
+    [
+      "Посада",
+      "головна редакторка Громадського радіо"
+    ],
+    [
+      "На Громадському радіо",
+      "з 2017 року"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Єрмолаєва",
+      "Yermolaieva"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}

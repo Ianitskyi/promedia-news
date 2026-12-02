@@ -1,0 +1,47 @@
+{
+  "slug": "viktor-baiov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Віктор Байов",
+    "en": "Viktor Baiov"
+  },
+  "sort": {
+    "uk": "Байов Віктор",
+    "en": "Baiov Viktor"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України",
+    "en": "Head of the unit for countering illegal content, Cyber Police Department of Ukraine's National Police"
+  },
+  "summary": {
+    "uk": "Начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України.",
+    "en": "Head of the unit for countering illegal content at the Cyber Police Department of Ukraine's National Police."
+  },
+  "bio": {
+    "uk": "Віктор Байов — начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України.\n\n2 грудня 2026 року виступив у блоці державних органів на презентації дослідження «Гендерний профіль українських медіа — 2026».",
+    "en": "Viktor Baiov heads the unit for countering illegal content at the Cyber Police Department of Ukraine's National Police.\n\nOn 2 December 2026 he spoke in the government session of the presentation of the study Gender Profile of Ukrainian Media 2026."
+  },
+  "facts": [
+    [
+      "Посада",
+      "начальник відділу з протидії протиправному контенту, кіберполіція"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Байов",
+      "Baiov"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}

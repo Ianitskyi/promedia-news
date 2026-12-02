@@ -1063,6 +1063,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viktor-baiov",
+    "tag": "Віктор Байов",
+    "aliases": [],
+    "name": {
+      "uk": "Віктор Байов",
+      "en": "Viktor Baiov"
+    },
+    "role": {
+      "uk": "начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України",
+      "en": "Head of the unit for countering illegal content, Cyber Police Department of Ukraine's National Police"
+    },
+    "summary": {
+      "uk": "Начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України.",
+      "en": "Head of the unit for countering illegal content at the Cyber Police Department of Ukraine's National Police."
+    }
+  },
+  {
     "slug": "viktor-pichuhin",
     "tag": "Віктор Пічугін",
     "aliases": [],
@@ -1111,6 +1128,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Головна редакторка «Громадського радіо» і ведуча аналітичного подкасту «Далі заголовків».",
       "en": "Editor-in-chief of Hromadske Radio and host of the analytical podcast Beyond the Headlines."
+    }
+  },
+  {
+    "slug": "viktoriia-yermolaieva",
+    "tag": "Вікторія Єрмолаєва",
+    "aliases": [],
+    "name": {
+      "uk": "Вікторія Єрмолаєва",
+      "en": "Viktoriia Yermolaieva"
+    },
+    "role": {
+      "uk": "головна редакторка Громадського радіо",
+      "en": "Editor-in-chief of Hromadske Radio"
+    },
+    "summary": {
+      "uk": "Головна редакторка Громадського радіо; працює в редакції з 2017 року.",
+      "en": "Editor-in-chief of Hromadske Radio; has worked at the station since 2017."
     }
   },
   {
@@ -1426,6 +1460,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hanna-krasnostup",
+    "tag": "Ганна Красноступ",
+    "aliases": [],
+    "name": {
+      "uk": "Ганна Красноступ",
+      "en": "Hanna Krasnostup"
+    },
+    "role": {
+      "uk": "директорка Департаменту стратегічних комунікацій та промоції української культури Міністерства культури України",
+      "en": "Director of the Department of Strategic Communications and Promotion of Ukrainian Culture, Ministry of Culture of Ukraine"
+    },
+    "summary": {
+      "uk": "Директорка Департаменту стратегічних комунікацій та промоції української культури Міністерства культури України; кандидатка в члени Нацради за квотою Верховної Ради.",
+      "en": "Director of the Department of Strategic Communications and Promotion of Ukrainian Culture at Ukraine's Ministry of Culture; candidate for the National Council on Television and Radio Broadcasting under the parliamentary quota."
+    }
+  },
+  {
     "slug": "hanne-aho",
     "tag": "Ганне Ахо",
     "aliases": [
@@ -1667,6 +1718,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один із речників виходу північноєвропейських спілок з IFJ у 2023 році.",
       "en": "One of the voices of the Nordic unions' withdrawal from the IFJ in 2023."
+    }
+  },
+  {
+    "slug": "dariia-hontarieva",
+    "tag": "Дар'я Гонтарєва",
+    "aliases": [],
+    "name": {
+      "uk": "Дар'я Гонтарєва",
+      "en": "Dariia Hontarieva"
+    },
+    "role": {
+      "uk": "керівниця управління розвитку корпоративної культури Суспільного",
+      "en": "Head of corporate culture development at Suspilne"
+    },
+    "summary": {
+      "uk": "Керівниця управління розвитку корпоративної культури Суспільного мовлення.",
+      "en": "Head of corporate culture development at Ukraine's public broadcaster Suspilne."
     }
   },
   {
@@ -3355,6 +3423,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "liza-kuzmenko",
+    "tag": "Ліза Кузьменко",
+    "aliases": [],
+    "name": {
+      "uk": "Ліза Кузьменко",
+      "en": "Liza Kuzmenko"
+    },
+    "role": {
+      "uk": "голова ГО «Жінки в медіа»",
+      "en": "Head of the NGO Women in Media"
+    },
+    "summary": {
+      "uk": "Голова ГО «Жінки в медіа», співавторка щорічного дослідження «Гендерний профіль українських медіа».",
+      "en": "Head of the NGO Women in Media and co-author of the annual study Gender Profile of Ukrainian Media."
+    }
+  },
+  {
     "slug": "laura-davison",
     "tag": "Лора Девісон",
     "aliases": [],
@@ -4834,6 +4919,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olha-bilousenko",
+    "tag": "Ольга Білоусенко",
+    "aliases": [],
+    "name": {
+      "uk": "Ольга Білоусенко",
+      "en": "Olha Bilousenko"
+    },
+    "role": {
+      "uk": "медіааналітикиня ГО «Жінки в медіа»",
+      "en": "Media analyst at the NGO Women in Media"
+    },
+    "summary": {
+      "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
+      "en": "Media analyst at the NGO Women in Media and head of research at Internews-Ukraine; co-author of the report Gender Profile of Ukrainian Media 2026."
+    }
+  },
+  {
     "slug": "olha-myrovych",
     "tag": "Ольга Мирович",
     "aliases": [
@@ -6010,6 +6112,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Її мандат у ОБСЄ закінчився 3 вересня 2024 року, а наступника призначили лише в грудні.",
       "en": "Her OSCE mandate ended on 3 September 2024, and a successor was appointed only in December."
+    }
+  },
+  {
+    "slug": "tetiana-avdieieva",
+    "tag": "Тетяна Авдєєва",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Авдєєва",
+      "en": "Tetiana Avdieieva"
+    },
+    "role": {
+      "uk": "співавторка звіту «Гендерний профіль українських медіа — 2026»",
+      "en": "Co-author of the report Gender Profile of Ukrainian Media 2026"
+    },
+    "summary": {
+      "uk": "Співавторка звіту «Гендерний профіль українських медіа — 2026», авторка розділу про медійниць в умовах війни та цифровізації.",
+      "en": "Co-author of the report Gender Profile of Ukrainian Media 2026 and author of its chapter on women in media amid war and digitalisation."
     }
   },
   {

@@ -1,0 +1,59 @@
+{
+  "slug": "liza-kuzmenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Ліза Кузьменко",
+    "en": "Liza Kuzmenko"
+  },
+  "sort": {
+    "uk": "Кузьменко Ліза",
+    "en": "Kuzmenko Liza"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "голова ГО «Жінки в медіа»",
+    "en": "Head of the NGO Women in Media"
+  },
+  "summary": {
+    "uk": "Голова ГО «Жінки в медіа», співавторка щорічного дослідження «Гендерний профіль українських медіа».",
+    "en": "Head of the NGO Women in Media and co-author of the annual study Gender Profile of Ukrainian Media."
+  },
+  "bio": {
+    "uk": "Ліза Кузьменко очолює громадську організацію «Жінки в медіа», яка з 2019 року підтримує українських журналісток і медіа. Вона членкиня Комісії з журналістської етики.\n\nРазом із Національною радою України з питань телебачення і радіомовлення організація з 2023 року щороку проводить дослідження «Гендерний профіль українських медіа». Ліза Кузьменко — співавторка звіту 2026 року; 2 грудня 2026 року вона модерувала його презентацію в Києві.",
+    "en": "Liza Kuzmenko heads the NGO Women in Media, which has supported Ukrainian women journalists and media since 2019. She is a member of the Commission on Journalistic Ethics.\n\nTogether with the National Council of Ukraine on Television and Radio Broadcasting, the organisation has carried out the annual study Gender Profile of Ukrainian Media since 2023. Liza Kuzmenko co-authored the 2026 report and moderated its presentation in Kyiv on 2 December 2026."
+  },
+  "facts": [
+    [
+      "Посада",
+      "голова ГО «Жінки в медіа»"
+    ],
+    [
+      "Також",
+      "членкиня Комісії з журналістської етики"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Кузьменко",
+      "Kuzmenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Національна рада: Національна рада і ГО «Жінки в медіа» презентують дослідження гендерного профілю українських медіа",
+      "url": "https://webportal.nrada.gov.ua/natsionalna-rada-i-go-zhinky-v-media-prezentuyut-doslidzhennya-gendernogo-profilyu-ukrayinskyh-media/"
+    },
+    {
+      "title": "ГО «Жінки в медіа»: Гендерний профіль українських медіа — 2026",
+      "url": "https://wim.org.ua/gender-profile/"
+    },
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,47 @@
+{
+  "slug": "dariia-hontarieva",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Дар'я Гонтарєва",
+    "en": "Dariia Hontarieva"
+  },
+  "sort": {
+    "uk": "Гонтарєва Дар'я",
+    "en": "Hontarieva Dariia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "керівниця управління розвитку корпоративної культури Суспільного",
+    "en": "Head of corporate culture development at Suspilne"
+  },
+  "summary": {
+    "uk": "Керівниця управління розвитку корпоративної культури Суспільного мовлення.",
+    "en": "Head of corporate culture development at Ukraine's public broadcaster Suspilne."
+  },
+  "bio": {
+    "uk": "Дар'я Гонтарєва — керівниця управління розвитку корпоративної культури Суспільного мовлення.\n\n2 грудня 2026 року на презентації дослідження «Гендерний профіль українських медіа — 2026» розповіла, як Суспільне впроваджує політику різноманіття, рівності та інклюзії: гендерний аудит, концепцію DEI та план її впровадження, а також самооцінку за Принципами розширення прав і можливостей жінок (WEPs).",
+    "en": "Dariia Hontarieva is head of corporate culture development at Ukraine's public broadcaster Suspilne.\n\nAt the presentation of the study Gender Profile of Ukrainian Media 2026 on 2 December 2026 she described how Suspilne is introducing diversity, equity and inclusion: a gender audit, a DEI concept and a plan to implement it, and a self-assessment under the Women's Empowerment Principles (WEPs)."
+  },
+  "facts": [
+    [
+      "Посада",
+      "керівниця управління розвитку корпоративної культури, Суспільне"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Гонтарєва",
+      "Hontarieva"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}

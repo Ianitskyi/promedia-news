@@ -1,0 +1,59 @@
+{
+  "slug": "hanna-krasnostup",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Ганна Красноступ",
+    "en": "Hanna Krasnostup"
+  },
+  "sort": {
+    "uk": "Красноступ Ганна",
+    "en": "Krasnostup Hanna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директорка Департаменту стратегічних комунікацій та промоції української культури Міністерства культури України",
+    "en": "Director of the Department of Strategic Communications and Promotion of Ukrainian Culture, Ministry of Culture of Ukraine"
+  },
+  "summary": {
+    "uk": "Директорка Департаменту стратегічних комунікацій та промоції української культури Міністерства культури України; кандидатка в члени Нацради за квотою Верховної Ради.",
+    "en": "Director of the Department of Strategic Communications and Promotion of Ukrainian Culture at Ukraine's Ministry of Culture; candidate for the National Council on Television and Radio Broadcasting under the parliamentary quota."
+  },
+  "bio": {
+    "uk": "Ганна Красноступ — директорка Департаменту стратегічних комунікацій та промоції української культури Міністерства культури України. Раніше очолювала Департамент інформаційної політики та інформаційної безпеки Міністерства культури та інформаційної політики.\n\nУ 2024 році Національна спілка журналістів України висунула її кандидаткою в члени Національної ради з питань телебачення і радіомовлення за квотою Верховної Ради; профільний комітет рекомендував її кандидатуру, але до голосування в залі справа не дійшла.\n\n2 грудня 2026 року виступила на презентації дослідження «Гендерний профіль українських медіа — 2026».",
+    "en": "Hanna Krasnostup is director of the Department of Strategic Communications and Promotion of Ukrainian Culture at Ukraine's Ministry of Culture. She previously headed the Department of Information Policy and Information Security at the Ministry of Culture and Information Policy.\n\nIn 2024 the National Union of Journalists of Ukraine nominated her as a candidate for the National Council on Television and Radio Broadcasting under the parliamentary quota; the relevant committee recommended her, but parliament did not put it to a vote.\n\nOn 2 December 2026 she spoke at the presentation of the study Gender Profile of Ukrainian Media 2026."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директорка Департаменту стратегічних комунікацій та промоції української культури, Мінкульт"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Красноступ",
+      "Krasnostup"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Детектор медіа: Кандидатів у члени Нацради за квотою президента обиратимуть п'ять експертів",
+      "url": "https://detector.media/rinok/article/250728/2026-06-24-kandydativ-u-chleny-natsrady-za-kvotoyu-prezydenta-obyratymut-pyat-ekspertiv-sered-nykh-ganna-krasnostup-yaka-pretenduie-na-tsyu-posadu-za-kvotoyu-vr/"
+    },
+    {
+      "title": "Детектор медіа: Профільний комітет розпочав відбір на посади членів Нацради",
+      "url": "https://detector.media/rinok/article/252690/2026-09-21-profilnyy-komitet-rozpochav-vidbir-na-posady-chleniv-natsrady-zavershuyutsya-povnovazhennya-gerasymyuk-chernysha-ta-burmagina/"
+    },
+    {
+      "title": "Верховна Рада: Кандидати на посаду члена Національної ради",
+      "url": "https://www.rada.gov.ua/documents/kand_na_pos/nation_radaua_tvr/247931.html"
+    },
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}

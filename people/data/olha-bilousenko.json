@@ -1,0 +1,55 @@
+{
+  "slug": "olha-bilousenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Ольга Білоусенко",
+    "en": "Olha Bilousenko"
+  },
+  "sort": {
+    "uk": "Білоусенко Ольга",
+    "en": "Bilousenko Olha"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "медіааналітикиня ГО «Жінки в медіа»",
+    "en": "Media analyst at the NGO Women in Media"
+  },
+  "summary": {
+    "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
+    "en": "Media analyst at the NGO Women in Media and head of research at Internews-Ukraine; co-author of the report Gender Profile of Ukrainian Media 2026."
+  },
+  "bio": {
+    "uk": "Ольга Білоусенко — медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна».\n\nВона співавторка звіту «Гендерний профіль українських медіа — 2026», який підготували Національна рада України з питань телебачення і радіомовлення та ГО «Жінки в медіа». 2 грудня 2026 року представила його результати в Києві.",
+    "en": "Olha Bilousenko is a media analyst at the NGO Women in Media and head of research at Internews-Ukraine.\n\nShe co-authored the report Gender Profile of Ukrainian Media 2026, prepared by the National Council of Ukraine on Television and Radio Broadcasting and Women in Media, and presented its results in Kyiv on 2 December 2026."
+  },
+  "facts": [
+    [
+      "Посада",
+      "медіааналітикиня ГО «Жінки в медіа»"
+    ],
+    [
+      "Також",
+      "керівниця досліджень ГО «Інтерньюз-Україна»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Білоусенко",
+      "Bilousenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ГО «Жінки в медіа»: Гендерний профіль українських медіа — 2026",
+      "url": "https://wim.org.ua/gender-profile/"
+    },
+    {
+      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    }
+  ],
+  "updated": "2026-12-02"
+}
