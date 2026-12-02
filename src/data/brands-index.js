@@ -4817,6 +4817,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "southern-belle-watch",
+    "tag": "Southern Belle Watch",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Southern Belle Watch",
+      "en": "Southern Belle Watch"
+    },
+    "type": {
+      "uk": "незалежна сторінка новин і розслідувань у Facebook (Техас, США)",
+      "en": "Independent news and investigations page on Facebook (Texas, US)"
+    },
+    "summary": {
+      "uk": "Сторінка незалежної журналістки Дженніфер Комбс у Facebook, яка називає себе незалежною розслідувальною медіаплатформою; пише про місто Тринідад і округ Гендерсон у Техасі.",
+      "en": "Independent journalist Jennifer Combs's Facebook page, which describes itself as an independent investigative media platform; covers Trinidad and Henderson County, Texas."
+    }
+  },
+  {
     "slug": "sozcu",
     "tag": "Sözcü",
     "aliases": [],

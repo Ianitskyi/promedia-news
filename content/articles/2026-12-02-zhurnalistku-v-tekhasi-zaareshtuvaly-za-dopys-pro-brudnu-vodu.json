@@ -14,6 +14,7 @@
     "свобода слова",
     "екологічна журналістика",
     "США",
+    "Southern Belle Watch",
     "Ден Кеннеді",
     "Дженніфер Комбс",
     "Вікторія Губарева"
@@ -32,5 +33,6 @@
   ],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
-  "cardStyle": "image"
+  "cardStyle": "image",
+  "revision": "2"
 }

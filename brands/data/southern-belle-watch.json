@@ -1,0 +1,44 @@
+{
+  "slug": "southern-belle-watch",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Southern Belle Watch",
+    "en": "Southern Belle Watch"
+  },
+  "sort": {
+    "uk": "Southern Belle Watch",
+    "en": "Southern Belle Watch"
+  },
+  "match": [
+    "Southern Belle Watch"
+  ],
+  "type": {
+    "uk": "незалежна сторінка новин і розслідувань у Facebook (Техас, США)",
+    "en": "Independent news and investigations page on Facebook (Texas, US)"
+  },
+  "summary": {
+    "uk": "Сторінка незалежної журналістки Дженніфер Комбс у Facebook, яка називає себе незалежною розслідувальною медіаплатформою; пише про місто Тринідад і округ Гендерсон у Техасі.",
+    "en": "Independent journalist Jennifer Combs's Facebook page, which describes itself as an independent investigative media platform; covers Trinidad and Henderson County, Texas."
+  },
+  "bio": {
+    "uk": "Southern Belle Watch — сторінка у Facebook, яку веде незалежна журналістка Дженніфер Комбс. Сторінка називає себе незалежною розслідувальною медіаплатформою; на неї підписано близько тисячі людей.\n\n6 квітня 2026 року тут вийшов допис із фото коричневої води з кранів у місті Тринідад (Техас) і скаргами жителів. Фразу про ймовірні госпіталізації авторка згодом прибрала й опублікувала виправлення. Через цей допис поліція Тринідада заарештувала журналістку; велике журі округу Гендерсон відмовилося висувати їй обвинувачення."
+  },
+  "website": "https://www.facebook.com/southernbellewatch",
+  "sources": [
+    {
+      "title": "Southern Belle Watch у Facebook",
+      "url": "https://www.facebook.com/southernbellewatch"
+    },
+    {
+      "title": "Media Nation (Ден Кеннеді), 30.11.2026",
+      "url": "https://dankennedy.net/2026/11/30/an-independent-journalist-in-rural-texas-is-arrested-for-her-report-on-local-water-contamination/"
+    },
+    {
+      "title": "ПроМедіа: Журналістку в Техасі заарештували за допис про брудну воду",
+      "url": "https://news.promedia.report/article/zhurnalistku-v-tekhasi-zaareshtuvaly-za-dopys-pro-brudnu-vodu"
+    }
+  ],
+  "updated": "2026-12-02"
+}
