@@ -1,0 +1,47 @@
+{
+  "slug": "danylo-ishchenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Данило Іщенко",
+    "en": "Danylo Ishchenko"
+  },
+  "sort": {
+    "uk": "Іщенко Данило",
+    "en": "Ishchenko Danylo"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "кореспондент Центральної телерадіостудії Міноборони",
+    "en": "Correspondent of the Defence Ministry's Central TV and Radio Studio"
+  },
+  "summary": {
+    "uk": "Військовий журналіст, кореспондент Центральної телерадіостудії Міністерства оборони України.",
+    "en": "Military journalist and correspondent of the Central TV and Radio Studio of Ukraine's Ministry of Defence."
+  },
+  "bio": {
+    "uk": "Данило Іщенко — український військовий журналіст, кореспондент Центральної телерадіостудії Міністерства оборони України, капітан. У травні 2022 року під час мінометного обстрілу втратив ногу. Після протезування повернувся до служби.",
+    "en": "Danylo Ishchenko is a Ukrainian military journalist, a captain and correspondent of the Central TV and Radio Studio of Ukraine's Ministry of Defence. He lost a leg under mortar fire in May 2022 and returned to service after receiving a prosthesis."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "Центральна телерадіостудія Міноборони"
+    ],
+    [
+      "Звання",
+      "капітан"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "АрміяInform: Втративши на фронті ногу, військовий журналіст продовжує службу у війську (2023)",
+      "url": "https://armyinform.com.ua/2023/06/06/vtratyvshy-na-fronti-nogu-vijskovyj-zhurnalist-prodovzhuye-vijskovu-sluzhbu/"
+    },
+    {
+      "title": "АрміяInform: Інвалідність — ще не вирок. Історія тележурналіста, що не здався (2023)",
+      "url": "https://armyinform.com.ua/2023/06/06/invalidnist-shhe-ne-vyrok-istoriya-telezhurnalista-shho-ne-zdavsya/"
+    }
+  ],
+  "updated": "2026-12-02"
+}

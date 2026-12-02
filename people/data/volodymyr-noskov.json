@@ -1,0 +1,63 @@
+{
+  "slug": "volodymyr-noskov",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Володимир Носков",
+    "en": "Volodymyr Noskov"
+  },
+  "sort": {
+    "uk": "Носков Володимир",
+    "en": "Noskov Volodymyr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст і ведучий радіо «Накипіло»",
+    "en": "Journalist and host at Radio Nakypilo"
+  },
+  "summary": {
+    "uk": "Харківський радіожурналіст, ведучий радіо «Накипіло» та подкасту «Пліч-о-пліч»; навесні 2026 року — член редакційної ради Суспільного мовлення.",
+    "en": "Kharkiv radio journalist, host at Radio Nakypilo and of the podcast Plich-o-plich; as of spring 2026, a member of the editorial board of Suspilne (Ukraine's public broadcaster)."
+  },
+  "bio": {
+    "uk": "Володимир Носков — український радіожурналіст і ведучий. Народився в Дніпрі, з семи років живе в Харкові. Працював на «Ера-FM», Радіо Свобода, «Громадському радіо» та «Українському радіо», де був продюсером харківської редакції й автором програми «Небайдужі».\n\nУ перші дні повномасштабного вторгнення 2022 року вів репортажі з Харкова. Нині — журналіст і ведучий харківського радіо «Накипіло», автор подкасту «Пліч-о-пліч» про військових, ветеранів і їхні родини. Навесні 2026 року «Детектор медіа» називав його членом редакційної ради Суспільного мовлення. З квітня 2026 року — співведучий відеоподкасту MediaPort «Місто на рівних» про інклюзію. Сам говорить про себе як про незрячу людину; багато років розповідає в ефірі, як коректно говорити про інвалідність.\n\n2021 року був гостем ютуб-каналу «Дедлайн» ГО «ПроМедіа».",
+    "en": "Volodymyr Noskov is a Ukrainian radio journalist and host. Born in Dnipro, he has lived in Kharkiv since the age of seven. He worked for Era FM, Radio Liberty, Hromadske Radio and Ukrainian Radio, where he produced the Kharkiv newsroom and authored the programme Nebaiduzhi.\n\nIn the first days of Russia's full-scale invasion in 2022 he reported from Kharkiv. He is now a journalist and host at Kharkiv's Radio Nakypilo and author of the podcast Plich-o-plich about soldiers, veterans and their families. In spring 2026 Detector Media named him a member of the editorial board of Suspilne. Since April 2026 he has co-hosted MediaPort's video podcast Misto na rivnykh about inclusion. He describes himself as blind and has long spoken on air about respectful language on disability.\n\nIn 2021 he was a guest of ProMedia's YouTube channel Deadline."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "радіо «Накипіло»"
+    ],
+    [
+      "Посада",
+      "журналіст, ведучий"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "«Детектор медіа»: Володимир Носков став співведучим відеоподкасту «Місто на рівних» (2026)",
+      "url": "https://detector.media/infospace/article/249304/2026-04-25-radiozhurnalist-z-porushennyam-zoru-volodymyr-noskov-stav-spivveduchym-videopodkastu-misto-na-rivnykh/"
+    },
+    {
+      "title": "ДМ Суспільного: Володимир Носков, «Українське радіо» (2021)",
+      "url": "https://stv.detector.media/radio/read/6859/2021-10-12-volodymyr-noskov-ukrainske-radio-iz-zavyazanymy-ochyma-lyudyna-pochynaie-slukhaty-zvuky/"
+    },
+    {
+      "title": "Радіо «Накипіло»: подкаст «Пліч-о-пліч»",
+      "url": "https://radio.nakypilo.ua/podcast/dosvid-veterana-na-roboti-perevaga-a-ne-tyagar/"
+    },
+    {
+      "title": "ДМ Суспільного: «Тепер я боюся тиші». Незрячий журналіст із Харкова (2022)",
+      "url": "https://stv.detector.media/radio/read/7206/2022-03-08-teper-ya-boyusya-tyshi-nezryachyy-zhurnalist-iz-kharkova-pro-reportazhi-pid-gradamy-i-rol-radio-dlya-lyudey-v-ukrytti/"
+    }
+  ],
+  "updated": "2026-12-02",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/volodymyr-noskov.jpg",
+    "caption": {
+      "uk": "Фото з його сторінки у Facebook.",
+      "en": "Photo from his Facebook page."
+    },
+    "article": "3-4-miliona-liudei-dlia-yakykh-media-dosi-ne-prystosovani"
+  }
+}

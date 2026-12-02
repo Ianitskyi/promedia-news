@@ -1,0 +1,63 @@
+{
+  "slug": "volodymyr-pyrih",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Володимир Пиріг",
+    "en": "Volodymyr Pyrih"
+  },
+  "sort": {
+    "uk": "Пиріг Володимир",
+    "en": "Pyrih Volodymyr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст зі Львова",
+    "en": "Journalist from Lviv"
+  },
+  "summary": {
+    "uk": "Львівський журналіст; був випусковим редактором ZAXID.NET, увійшов до Ради з питань цифрової доступності при Мінцифри.",
+    "en": "Lviv journalist; former managing editor of ZAXID.NET and member of the Digital Accessibility Council at Ukraine's Ministry of Digital Transformation."
+  },
+  "bio": {
+    "uk": "Володимир Пиріг — український журналіст зі Львова, родом зі Стрийського району Львівщини. Незрячий; пише, зокрема, про доступність міста й цифрових сервісів для людей з порушеннями зору.\n\n2021 року, коли був випусковим редактором ZAXID.NET, увійшов на громадських засадах до Ради з питань цифрової доступності для осіб з інвалідністю при Міністерстві цифрової трансформації. Займається перекладом програм для незрячих і допомагає ветеранам, які втратили зір на війні, опановувати смартфони й комп'ютери.",
+    "en": "Volodymyr Pyrih is a Ukrainian journalist from Lviv, originally from the Stryi district of Lviv region. He is blind and writes, among other things, about the accessibility of the city and of digital services for people with visual impairments.\n\nIn 2021, while managing editor of ZAXID.NET, he joined, as a volunteer, the Council on Digital Accessibility for Persons with Disabilities at the Ministry of Digital Transformation. He localises software for blind users and helps veterans who lost their sight in the war learn to use smartphones and computers."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Львів"
+    ],
+    [
+      "Раніше",
+      "випусковий редактор ZAXID.NET"
+    ],
+    [
+      "Також",
+      "Рада з питань цифрової доступності при Мінцифри (з 2021)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ZAXID.NET: Незрячий редактор ZAXID.NET увійшов до консультаційної ради Мінцифри (2021)",
+      "url": "https://zaxid.net/nezryachiy_redaktor_zaxidnet_uviyshov_do_konsultatsiynoyi_radi_mintsifri_n1513694"
+    },
+    {
+      "title": "Укрінформ: Як побачити життя незрячих (2024)",
+      "url": "https://www.ukrinform.ua/rubric-society/3890117-ak-pobaciti-zitta-nezracih.html"
+    },
+    {
+      "title": "ZAXID.NET: журналісти перевірили вулиці Львова на доступність",
+      "url": "https://zaxid.net/u_mizhnarodniy_den_biloyi_trostini_zhurnalisti_perevirili_vulitsi_lvova_na_dostupnist_n1491059"
+    }
+  ],
+  "updated": "2026-12-02",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/volodymyr-pyrih.jpg",
+    "caption": {
+      "uk": "Фото з його сторінки у Facebook, оприлюднене Укрінформом.",
+      "en": "Photo from his Facebook page, published by Ukrinform."
+    },
+    "article": "3-4-miliona-liudei-dlia-yakykh-media-dosi-ne-prystosovani"
+  }
+}

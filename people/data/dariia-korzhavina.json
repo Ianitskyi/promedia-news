@@ -1,0 +1,43 @@
+{
+  "slug": "dariia-korzhavina",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Дарія Коржавіна",
+    "en": "Dariia Korzhavina"
+  },
+  "sort": {
+    "uk": "Коржавіна Дарія",
+    "en": "Korzhavina Dariia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка",
+    "en": "Journalist"
+  },
+  "summary": {
+    "uk": "Журналістка, працювала на «Громадському радіо»; пише про життя людей з порушеннями зору.",
+    "en": "Journalist who worked for Hromadske Radio; writes about the lives of people with visual impairments."
+  },
+  "bio": {
+    "uk": "Дарія Коржавіна — українська журналістка й активістка. Працювала на «Громадському радіо». Має порушення зору; у публікаціях і блогах розповідає про життя людей з порушеннями зору та руйнує стереотипи про них.",
+    "en": "Dariia Korzhavina is a Ukrainian journalist and activist who worked for Hromadske Radio. She has a visual impairment and writes about the lives of people with visual impairments, challenging stereotypes about them."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Громадське радіо» (раніше)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "LB.ua: Дарія Коржавіна: «У мене з дитинства виникало питання «Чому придумали сходи?»",
+      "url": "https://lb.ua/blog/pravo_na_pratsiu/410278_dariya_korzhavina_u_mene_z_ditinstva.html"
+    },
+    {
+      "title": "УП. Життя: «Такі самі люди». Все, що вам буде цікаво знати про життя незрячих",
+      "url": "https://life.pravda.com.ua/society/2018/11/13/225342/"
+    }
+  ],
+  "updated": "2026-12-02"
+}

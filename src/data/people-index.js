@@ -1367,6 +1367,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "volodymyr-noskov",
+    "tag": "Володимир Носков",
+    "aliases": [],
+    "name": {
+      "uk": "Володимир Носков",
+      "en": "Volodymyr Noskov"
+    },
+    "role": {
+      "uk": "журналіст і ведучий радіо «Накипіло»",
+      "en": "Journalist and host at Radio Nakypilo"
+    },
+    "summary": {
+      "uk": "Харківський радіожурналіст, ведучий радіо «Накипіло» та подкасту «Пліч-о-пліч»; навесні 2026 року — член редакційної ради Суспільного мовлення.",
+      "en": "Kharkiv radio journalist, host at Radio Nakypilo and of the podcast Plich-o-plich; as of spring 2026, a member of the editorial board of Suspilne (Ukraine's public broadcaster)."
+    }
+  },
+  {
+    "slug": "volodymyr-pyrih",
+    "tag": "Володимир Пиріг",
+    "aliases": [],
+    "name": {
+      "uk": "Володимир Пиріг",
+      "en": "Volodymyr Pyrih"
+    },
+    "role": {
+      "uk": "журналіст зі Львова",
+      "en": "Journalist from Lviv"
+    },
+    "summary": {
+      "uk": "Львівський журналіст; був випусковим редактором ZAXID.NET, увійшов до Ради з питань цифрової доступності при Мінцифри.",
+      "en": "Lviv journalist; former managing editor of ZAXID.NET and member of the Digital Accessibility Council at Ukraine's Ministry of Digital Transformation."
+    }
+  },
+  {
     "slug": "volodymyr-torbich",
     "tag": "Володимир Торбіч",
     "aliases": [],
@@ -1721,6 +1755,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "danylo-ishchenko",
+    "tag": "Данило Іщенко",
+    "aliases": [],
+    "name": {
+      "uk": "Данило Іщенко",
+      "en": "Danylo Ishchenko"
+    },
+    "role": {
+      "uk": "кореспондент Центральної телерадіостудії Міноборони",
+      "en": "Correspondent of the Defence Ministry's Central TV and Radio Studio"
+    },
+    "summary": {
+      "uk": "Військовий журналіст, кореспондент Центральної телерадіостудії Міністерства оборони України.",
+      "en": "Military journalist and correspondent of the Central TV and Radio Studio of Ukraine's Ministry of Defence."
+    }
+  },
+  {
     "slug": "dariia-hontarieva",
     "tag": "Дар'я Гонтарєва",
     "aliases": [],
@@ -1755,6 +1806,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновниця й виконавча директорка Центру протидії корупції; одна з найпомітніших громадських голосів України в антикорупційних темах.",
       "en": "Co-founder and executive director of the Anti-Corruption Action Centre; one of Ukraine's most prominent civil society voices on anti-corruption."
+    }
+  },
+  {
+    "slug": "dariia-korzhavina",
+    "tag": "Дарія Коржавіна",
+    "aliases": [],
+    "name": {
+      "uk": "Дарія Коржавіна",
+      "en": "Dariia Korzhavina"
+    },
+    "role": {
+      "uk": "журналістка",
+      "en": "Journalist"
+    },
+    "summary": {
+      "uk": "Журналістка, працювала на «Громадському радіо»; пише про життя людей з порушеннями зору.",
+      "en": "Journalist who worked for Hromadske Radio; writes about the lives of people with visual impairments."
     }
   },
   {
