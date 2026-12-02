@@ -1,0 +1,102 @@
+{
+  "slug": "biznes-platnykh-rozsylok-spovilniuietsia",
+  "kind": "news",
+  "pass": 3,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T07:42:40.000Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Третій прохід: текст точний, структура ясна, атрибуція коректна. Ключові факти (сповільнення виторгу Substack, недовиконаний план Beehiiv на третій квартал, перемовини з Маском і інтерес Microsoft, 100 млн доларів, залучені 2025 року, Omeda 34%→33%, цитати Сільвера, Ньютона, Легума, Тарпа, Вудхауса, цифри Puck) підтверджено джерелами. Лишилася одна дрібна неточність в атрибуції («За висловом газети») і кілька стилістичних дрібниць.",
+    "factCheck": [
+      {
+        "claim": "Виторг Substack росте повільніше; Beehiiv не виконав план із виторгу на третій квартал",
+        "status": "confirmed",
+        "evidence": "TechCrunch переказує WSJ саме так.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": ""
+      },
+      {
+        "claim": "За висловом газети, бум розсилок видихається",
+        "status": "unverifiable",
+        "evidence": "TechCrunch не цитує такого формулювання WSJ, а сам заголовок TechCrunch — питання («чи сповільнюється бізнес розсилок?»). Текст WSJ закритий пейволом, тож дослівне формулювання перевірити не вдалося.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": "Прибрати речення або замінити на: «TechCrunch ставить питання, чи не видихається бум розсилок»."
+      },
+      {
+        "claim": "Маккензі згадував перемовини з Маском, інтерес виявляла Microsoft; 100 млн доларів залучено торік",
+        "status": "confirmed",
+        "evidence": "TechCrunch; раунд Series C — липень 2025.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": ""
+      },
+      {
+        "claim": "Omeda: частка відкриттів упала з 34% до 33% із початку 2025 року; Нейт Сільвер — ширша, менш віддана аудиторія; попередження Beehiiv про ШІ",
+        "status": "confirmed",
+        "evidence": "Усе є в TechCrunch.",
+        "sourceUrl": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down",
+        "fix": ""
+      },
+      {
+        "claim": "Лейтон Вудхаус в UnHerd про Тейлор Лоренц і обмежену кількість підписок",
+        "status": "confirmed",
+        "evidence": "«fallen off a cliff» при «skyrocketing» кількості фоловерів; «there are only so many paid subscriptions a reader will spring for».",
+        "sourceUrl": "https://unherd.com/2026/08/the-slow-death-of-substack/",
+        "fix": ""
+      },
+      {
+        "claim": "New York: у кількох незалежних авторів доходи від підписок пів року не ростуть",
+        "status": "confirmed",
+        "evidence": "Nieman Lab переказує матеріал Шарлотти Кляйн (New York/Intelligencer).",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": ""
+      },
+      {
+        "claim": "Ньютон, Легум (з 2019 року), Тарп, Сільвер (+81% за два роки, CNN і WaPo приблизно вдвічі менше)",
+        "status": "confirmed",
+        "evidence": "Nieman Lab; у дописі Сільвера в X — «порівняно з двома роками тому», текст відповідає.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+        "fix": ""
+      },
+      {
+        "claim": "Beehiiv: понад 19 млн доларів від платних підписок за 2025 рік, майже +140%",
+        "status": "confirmed",
+        "evidence": "Puck цитує звіт Beehiiv.",
+        "sourceUrl": "https://puck.news/inbox-fatigue-the-new-newsletter-survival-rules/",
+        "fix": ""
+      },
+      {
+        "claim": "Substack з 2017 року, комісія 10%; 5 млн платних підписок у березні 2025; книжка Маккензі в листопаді 2026",
+        "status": "confirmed",
+        "evidence": "Загальновідомі дані (Hollywood Reporter, Tubefilter, The Spinoff).",
+        "sourceUrl": "",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "кількість фоловерів стрімко росте",
+        "problem": "Англіцизм «фоловери»; поряд із «підписками» може плутати.",
+        "fix": "«хоча аудиторія в неї стрімко росте» або «кількість читачів, які на неї підписані безкоштовно, стрімко росте»."
+      },
+      {
+        "fragment": "компанія зосередиться на тому, щоб розумно витратити",
+        "problem": "Трохи громіздко.",
+        "fix": "«компанія зосередиться на розумному витрачанні 100 мільйонів доларів…»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Останнє речення про книжку Маккензі прив'язати до теми одним уточненням, яке підтверджує The Spinoff (наприклад, про що книжка), або перенести його в абзац про Substack.",
+        "why": "Зараз фінальне речення звучить відірвано від сюжету; читачеві неясно, навіщо воно."
+      }
+    ],
+    "headlineOptions": [
+      "Бізнес платних розсилок сповільнюється"
+    ],
+    "illustration": []
+  }
+}
