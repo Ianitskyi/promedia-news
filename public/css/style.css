@@ -1617,7 +1617,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .article-aside-service:hover { background: var(--ink-soft); }
   .article-aside-sticky .pm-follow--sidebar { margin-top: 12px; gap: 10px; }
   /* Невисокі екрани: щоб липкий блок із п'ятьма банерами й соцмережами не обрізався знизу, ховаємо підписи банерів. */
-  @media (max-height: 860px) {
+  @media (max-height: 760px) {
     .article-aside-service { padding: 10px 14px; }
     .article-aside-service > span { display: none; }
   }
