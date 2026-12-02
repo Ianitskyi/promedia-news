@@ -300,6 +300,10 @@ const LOAD_ERRORS = {
   cover_not_found: "Файл обкладинки на цьому коміті не знайдено."
 };
 
+// 02.12.2026 Андрій Яніцький: погодження знову в чаті, тож панель із кнопками на перегляді не показуємо;
+// сама зверстана сторінка-перегляд лишається. Щоб повернути панель — true (і APPROVAL_BUTTON_REQUIRED у publish-скрипті).
+const SHOW_APPROVAL_PANEL = false;
+
 async function previewPage(request, env, url, slug) {
   const user = await getCurrentUser(request, env);
   if (!user) return htmlResponse(loginPage(url.pathname + url.search), 401);
@@ -373,8 +377,10 @@ async function previewPage(request, env, url, slug) {
 
   let page = renderArticlePage({ article: previewArticleRow(article, commit), lang: "uk", baseUrl: url.origin });
   page = page.replace(/<head>/i, "<head>\n<meta name=\"robots\" content=\"noindex, nofollow\">");
-  page = page.replace(/<main class="wrap article-page/, panel + "\n<main class=\"wrap article-page");
-  page = page.replace(/<\/body>/i, panelScript({ slug, file, commit, fp: fp.exact }) + "</body>");
+  if (SHOW_APPROVAL_PANEL) {
+    page = page.replace(/<main class="wrap article-page/, panel + "\n<main class=\"wrap article-page");
+    page = page.replace(/<\/body>/i, panelScript({ slug, file, commit, fp: fp.exact }) + "</body>");
+  }
   return htmlResponse(page);
 }
 

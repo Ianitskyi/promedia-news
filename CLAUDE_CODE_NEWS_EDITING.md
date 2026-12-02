@@ -446,6 +446,8 @@ style, houseRules, presentation, headlineOptions, illustration). Агент са
 
 ## Погодження кнопкою й технічні замки (handoff 61, рішення Андрія Яніцького 02.12.2026)
 
+> **Зараз (02.12.2026, вечір):** погодження — у чаті, кнопку вимкнено (`APPROVAL_BUTTON_REQUIRED = false` у `scripts/publish-article-from-json.mjs`), панель із кнопками на сторінці перегляду приховано (`SHOW_APPROVAL_PANEL = false` у `src/routes/approval.js`). Посилання з `preview-link.mjs` і далі надсилаємо Андрієві: воно показує зверстану статтю.
+
 Погодження дає **Андрій, а не Claude**. Без нього скрипт публікації нову новину чи нову ревізію
 (`revision`) не випускає. Записати погодження може лише людина з логіном адмінки (роль admin):
 запис у D1 (`article_approvals`) підписано HMAC з ключем від секрету Worker `AUTH_SECRET`, тож
