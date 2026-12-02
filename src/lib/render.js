@@ -321,6 +321,7 @@ const TAG_LABELS_EN = {
   "Газа": "Gaza",
   "Ізраїль": "Israel",
   "етика журналістики": "journalism ethics",
+  "редакційні стандарти": "editorial standards",
   "анонімні джерела": "anonymous sources",
   "фандоми": "fandoms",
   "кібербулінг": "cyberbullying",
@@ -585,6 +586,7 @@ const TAG_LABELS_CRH = {
   "Газа": "Gaza",
   "Ізраїль": "İsrail",
   "етика журналістики": "jurnalistika etikası",
+  "редакційні стандарти": "redaktsiya standartları",
   "анонімні джерела": "adsız menbalar",
   "фандоми": "fandomlar",
   "кібербулінг": "kiberbulling",
@@ -719,7 +721,7 @@ const TAG_LABELS_DE = {
   "політв'язні": "politische Gefangene", "цифрова безпека": "digitale Sicherheit", "Наука про медіа": "Medienwissenschaft",
   "фриланс": "Freiberuflichkeit", "умови праці": "Arbeitsbedingungen", "США": "USA", "власність медіа": "Medieneigentum",
   "редакційна незалежність": "redaktionelle Unabhängigkeit", "бойкоти": "Boykotte", "Український ПЕН": "PEN Ukraine",
-  "Газа": "Gaza", "Ізраїль": "Israel", "етика журналістики": "journalistische Ethik", "анонімні джерела": "anonyme Quellen",
+  "Газа": "Gaza", "Ізраїль": "Israel", "етика журналістики": "journalistische Ethik", "редакційні стандарти": "redaktionelle Standards", "анонімні джерела": "anonyme Quellen",
   "фандоми": "Fandoms", "кібербулінг": "Cybermobbing", "шпигунські програми": "Spähsoftware",
   "Міжнародна федерація журналістів": "Internationale Journalisten-Föderation", "ретрити": "Retreats",
   "психологічна підтримка": "psychologische Unterstützung", "Карпати": "Karpaten", "Локальна історія": "Lokalna istoriia",
@@ -799,7 +801,7 @@ const TAG_LABELS_PL = {
   "дрони": "drony", "Білорусь": "Białoruś", "політв'язні": "więźniowie polityczni", "цифрова безпека": "bezpieczeństwo cyfrowe",
   "Наука про медіа": "Nauka o mediach", "фриланс": "freelancing", "умови праці": "warunki pracy", "США": "USA",
   "власність медіа": "własność mediów", "редакційна незалежність": "niezależność redakcyjna", "бойкоти": "bojkoty",
-  "Український ПЕН": "PEN Ukraina", "Газа": "Strefa Gazy", "Ізраїль": "Izrael", "етика журналістики": "etyka dziennikarska",
+  "Український ПЕН": "PEN Ukraina", "Газа": "Strefa Gazy", "Ізраїль": "Izrael", "етика журналістики": "etyka dziennikarska", "редакційні стандарти": "standardy redakcyjne",
   "анонімні джерела": "anonimowe źródła", "фандоми": "fandomy", "кібербулінг": "cyberprzemoc", "шпигунські програми": "oprogramowanie szpiegujące",
   "Міжнародна федерація журналістів": "Międzynarodowa Federacja Dziennikarzy", "ретрити": "retreaty",
   "психологічна підтримка": "wsparcie psychologiczne", "Карпати": "Karpaty", "Локальна історія": "Lokalna istoriia",
@@ -880,7 +882,7 @@ const TAG_LABELS_FR = {
   "дрони": "drones", "Білорусь": "Biélorussie", "політв'язні": "prisonniers politiques", "цифрова безпека": "sécurité numérique",
   "Наука про медіа": "Sciences des médias", "фриланс": "pigistes", "умови праці": "conditions de travail", "США": "États-Unis",
   "власність медіа": "propriété des médias", "редакційна незалежність": "indépendance éditoriale", "бойкоти": "boycotts",
-  "Український ПЕН": "PEN Ukraine", "Газа": "Gaza", "Ізраїль": "Israël", "етика журналістики": "déontologie journalistique",
+  "Український ПЕН": "PEN Ukraine", "Газа": "Gaza", "Ізраїль": "Israël", "етика журналістики": "déontologie journalistique", "редакційні стандарти": "normes éditoriales",
   "анонімні джерела": "sources anonymes", "фандоми": "fandoms", "кібербулінг": "cyberharcèlement", "шпигунські програми": "logiciels espions",
   "Міжнародна федерація журналістів": "Fédération internationale des journalistes", "ретрити": "retraites",
   "психологічна підтримка": "soutien psychologique", "Карпати": "Carpates", "Локальна історія": "Lokalna istoriia",
@@ -923,6 +925,16 @@ for (const brand of BRANDS_LIST) {
 }
 function brandForTag(tag) {
   return BRANDS_BY_TAG.get(tagLookupKey(tag)) || null;
+}
+
+// Чи має тег справжній переклад мовою lang (словник, латинське ім'я з досьє чи бренду, або тег і так латиницею).
+// Потрібно лінтеру правил (src/lib/articleLint.js): нові теги без перекладу EN/CRH новину не випускають.
+export function hasTagTranslation(tag, lang) {
+  if (!/[а-яіїєґ]/i.test(String(tag || ""))) return true;
+  if (TAG_LABEL_LOOKUP[lang]?.[tagLookupKey(tag)]) return true;
+  if (personForTag(tag)?.name?.en) return true;
+  if (brandForTag(tag)?.name?.en) return true;
+  return false;
 }
 
 function tagLabel(tag, lang) {

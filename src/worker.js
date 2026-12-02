@@ -7,6 +7,7 @@ import { handleAnalyticsRoute } from "./routes/analytics.js";
 import { publishDueArticles, schedulerStatus } from "./lib/scheduler.js";
 import { handleInternalUpload } from "./lib/internalUpload.js";
 import { handleEditorialReview } from "./lib/editorialReview.js";
+import { handleApprovalRoute } from "./routes/approval.js";
 import { aiCostsSummary } from "./lib/aiUsage.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
@@ -35,7 +36,7 @@ function edgeCacheSeconds(url) {
   if (p.startsWith("/project") || p.startsWith("/api/projects")) return 600;
   return EDGE_CACHE_SECONDS;
 }
-const NO_EDGE_CACHE = /^\/(admin|api\/(admin|auth|me|setup|push|analytics|scheduler-status|threads-status|translation-status|export)|img-storage)(\/|$)/;
+const NO_EDGE_CACHE = /^\/(admin|api\/(admin|approvals|auth|me|setup|push|analytics|scheduler-status|threads-status|translation-status|export)|img-storage)(\/|$)/;
 
 // Параметри, від яких справді залежить відповідь публічних сторінок і API.
 // Усе інше (fbclid, utm_*, gclid, випадкові хвости від ботів) у ключ кешу не йде:
@@ -74,6 +75,12 @@ async function handleRequest(request, env, ctx, url) {
     try {
       const uploadRes = await handleInternalUpload(request, env, url);
       if (uploadRes) return uploadRes;
+
+      // Перегляд новини перед публікацією й кнопки «Погодити» / «Правки» (src/routes/approval.js, handoff 61).
+      if (url.pathname.startsWith("/admin/preview/") || url.pathname === "/api/admin/approvals" || url.pathname.startsWith("/api/approvals/")) {
+        const approvalRes = await handleApprovalRoute(request, env, url);
+        if (approvalRes) return approvalRes;
+      }
 
       // Незалежна перевірка тексту ChatGPT перед погодженням (src/lib/editorialReview.js).
       const reviewRes = await handleEditorialReview(request, env, url);

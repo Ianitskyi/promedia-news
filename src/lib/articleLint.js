@@ -1,0 +1,176 @@
+// Лінтер правил редакції (handoff 61, рішення Андрія Яніцького 02.12.2026).
+//
+// Перевіряє JSON новини (content/articles/*.json) за правилами, які можна перевірити кодом.
+// Помилка (level "error") блокує публікацію в scripts/publish-article-from-json.mjs;
+// зауваження ("warning") лише показуємо.
+//
+// Хибне спрацювання знімається винятком з обґрунтуванням у JSON новини:
+//   "lintExceptions": [{"rule": "wikipedia", "why": "Вікіпедія — тема новини"}]
+// Виняток без "why" не діє. Винятки видно у звіті й на сторінці попереднього перегляду.
+//
+// Точність фактів, неупередженість, право на відповідь, якість заголовка кодом не перевірити —
+// це незалежний рецензент-ШІ (standards/independent-review.md) і Андрій.
+//
+// Модуль спільний: Worker (сторінка перегляду) і Node (scripts/lint-article.mjs, publish-articles).
+
+import { hasTagTranslation } from "./render.js";
+
+export const LEAD_MAX_WORDS = 30;
+
+export const RULES = {
+  "excerpt": "Немає ліду для картки (excerpt)",
+  "lead-length": `Лід (перший абзац bodyMd) довший за ${LEAD_MAX_WORDS} слів`,
+  "highlight": "Під маркером ==…== має бути рівно одна фраза",
+  "tech-notes": "Немає технічних приміток після роздільника ---",
+  "photo-caption": "Після --- немає підпису фото з «Фото:» чи «Зображення:»",
+  "ai-note": "Після --- немає примітки про автоматичну генерацію тексту",
+  "cover-licence": "Обкладинка без адреси першоджерела й ліцензії (або позначки «власне фото/зображення ProMedia»)",
+  "tag-translation": "Тег без перекладу англійською чи кримськотатарською (TAG_LABELS_EN / TAG_LABELS_CRH)",
+  "wikipedia": "Посилання на wikipedia.org як джерело",
+  "crimean-tatar-hyphen": "«кримсько-татарськ…» через дефіс — правильно «кримськотатарськ…»",
+  "initials": "Ініціали замість імені («А. Прізвище») — пишіть ім'я та прізвище повністю",
+  "title-colon": "Двокрапка в заголовку новини",
+  "law-enforcement-russia": "«правоохоронці/правоохоронні» поруч із Росією — так російські силові структури не називаємо",
+  "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
+};
+
+const OWN_COVER = /^власне (фото|зображення) promedia$/i;
+
+function isArticle(a) {
+  return (a.tags || []).includes("Статті");
+}
+
+function paragraphs(md) {
+  return String(md || "").split(/\n\s*\n/).map(p => p.trim()).filter(Boolean);
+}
+
+function words(text) {
+  return String(text || "")
+    .replace(/\[([^\]]*)\]\([^)]*\)/g, "$1")
+    .replace(/[*_=#>`]/g, " ")
+    .split(/\s+/)
+    .filter(w => /[\p{L}\p{N}]/u.test(w));
+}
+
+// Основний текст (до ---) і технічні примітки (після останнього роздільника).
+function splitNotes(md) {
+  const lines = String(md || "").split("\n");
+  let idx = -1;
+  lines.forEach((l, i) => { if (/^(-{3,}|\*{3,})$/.test(l.trim())) idx = i; });
+  if (idx < 0) return { main: String(md || ""), notes: null };
+  return { main: lines.slice(0, idx).join("\n"), notes: lines.slice(idx + 1).join("\n") };
+}
+
+function snippet(text, index, length) {
+  const from = Math.max(0, index - 30);
+  const to = Math.min(text.length, index + length + 30);
+  return (from > 0 ? "…" : "") + text.slice(from, to).replace(/\s+/g, " ").trim() + (to < text.length ? "…" : "");
+}
+
+export function lintArticle(a, { file = "" } = {}) {
+  const issues = [];
+  const add = (rule, level, fragment = "", detail = "") =>
+    issues.push({ rule, level, message: RULES[rule] + (detail ? ` (${detail})` : ""), fragment });
+  const body = String(a.bodyMd || "");
+  const { main, notes } = splitNotes(body);
+  const caption = typeof a.cover?.caption === "object" ? String(a.cover.caption?.uk || "") : String(a.cover?.caption || "");
+
+  // Лід і excerpt.
+  if (!String(a.excerpt || "").trim()) add("excerpt", "error");
+  const firstPara = paragraphs(main).find(p => !/^(#|!\[|\[(youtube|video|audio)\])/i.test(p)) || "";
+  const leadWords = words(firstPara).length;
+  if (leadWords > LEAD_MAX_WORDS) add("lead-length", "error", firstPara.slice(0, 120) + (firstPara.length > 120 ? "…" : ""), `${leadWords} слів`);
+
+  // Рівно одна фраза під ==…==.
+  const highlights = main.match(/==[^=\n][^\n]*?==/g) || [];
+  if (highlights.length !== 1) add("highlight", "error", highlights.slice(0, 3).join(" | "), `знайдено ${highlights.length}`);
+
+  // Технічні примітки після ---.
+  if (notes == null) add("tech-notes", "error");
+  else {
+    if (!/(Фото|Зображення)\s*:/u.test(notes) && !/(Фото|Зображення)\s*:/u.test(caption)) add("photo-caption", "error");
+    if (!/(згенеровано автоматично|за допомогою штучного інтелекту|підготовлено за допомогою ШІ|підготував ШІ)/iu.test(notes)) add("ai-note", "error");
+  }
+
+  // Обкладинка: першоджерело й ліцензія.
+  const c = a.cover || {};
+  if (c.url || c.remoteUrl) {
+    const licence = String(c.licence || "").trim();
+    if (!OWN_COVER.test(licence) && !(licence && /^https?:\/\//.test(String(c.sourceUrl || "")))) {
+      add("cover-licence", "error", c.url || c.remoteUrl);
+    }
+  } else if (!c.commonsFile && Object.keys(c).length) {
+    add("cover-licence", "error", "обкладинка без файлу");
+  }
+  // commonsFile: автора й ліцензію скрипт публікації бере з API Вікісховища й відхиляє невільні файли.
+
+  // Переклад тегів.
+  for (const tag of a.tags || []) {
+    const missing = ["en", "crh"].filter(lang => !hasTagTranslation(tag, lang));
+    if (missing.length) add("tag-translation", "error", tag, missing.join(", ").toUpperCase());
+  }
+
+  // Заборонене.
+  const allBodies = ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"].map(k => String(a[k] || "")).join("\n");
+  const wiki = allBodies.match(/https?:\/\/[^\s)]*wikipedia\.org[^\s)]*/i);
+  if (wiki) add("wikipedia", "error", wiki[0]);
+
+  const ukText = [a.title, a.excerpt, body, caption].map(s => String(s || "")).join("\n");
+  const hyphen = ukText.match(/кримсько-татарськ\p{L}*/iu);
+  if (hyphen) add("crimean-tatar-hyphen", "error", hyphen[0]);
+
+  const initialsRe = /(^|[\s(«"„“])([А-ЯІЇЄҐ]\.\s?(?:[А-ЯІЇЄҐ]\.\s?)?[А-ЯІЇЄҐ][а-яіїєґ'ʼ’-]{2,})/gu;
+  let im;
+  while ((im = initialsRe.exec(ukText))) {
+    add("initials", "error", snippet(ukText, im.index, im[0].length));
+    break;
+  }
+
+  if (!isArticle(a) && /:/.test(String(a.title || ""))) add("title-colon", "error", a.title);
+
+  // «правоохорон*» в одному реченні з «Росі*».
+  for (const sentence of ukText.split(/(?<=[.!?…])\s+|\n+/)) {
+    if (/правоохорон/iu.test(sentence) && /росі/iu.test(sentence)) {
+      add("law-enforcement-russia", "error", sentence.length > 200 ? sentence.slice(0, 200) + "…" : sentence);
+      break;
+    }
+  }
+
+  if (!isArticle(a) && a.cardStyle === "hero" && !String(a.heroDecision || "").trim()) add("hero", "error");
+
+  // Винятки з обґрунтуванням.
+  const exceptions = Array.isArray(a.lintExceptions) ? a.lintExceptions : [];
+  const valid = new Map();
+  for (const ex of exceptions) {
+    const rule = String(ex?.rule || "");
+    const why = String(ex?.why || "").trim();
+    if (!RULES[rule]) issues.push({ rule: "lint-exception", level: "warning", message: `Невідоме правило у lintExceptions: «${rule}»`, fragment: "" });
+    else if (!why) issues.push({ rule: "lint-exception", level: "warning", message: `Виняток «${rule}» без обґрунтування (why) не діє`, fragment: "" });
+    else valid.set(rule, why);
+  }
+  const excepted = [];
+  const kept = [];
+  for (const issue of issues) {
+    if (valid.has(issue.rule)) excepted.push({ ...issue, why: valid.get(issue.rule) });
+    else kept.push(issue);
+  }
+  const exceptedRules = [...new Set(excepted.map(e => e.rule))].map(rule => ({ rule, why: valid.get(rule) }));
+  return {
+    file,
+    slug: a.slug,
+    ok: !kept.some(i => i.level === "error"),
+    issues: kept,
+    excepted: exceptedRules
+  };
+}
+
+export function formatLintReport(report) {
+  const lines = [];
+  const errors = report.issues.filter(i => i.level === "error");
+  const warnings = report.issues.filter(i => i.level === "warning");
+  lines.push(`${report.ok ? "✓" : "✗"} ${report.slug || report.file}: помилок ${errors.length}, зауважень ${warnings.length}, винятків ${report.excepted.length}`);
+  for (const i of errors) lines.push(`  ✗ [${i.rule}] ${i.message}${i.fragment ? ` — «${i.fragment}»` : ""}`);
+  for (const i of warnings) lines.push(`  ! [${i.rule}] ${i.message}${i.fragment ? ` — «${i.fragment}»` : ""}`);
+  for (const e of report.excepted) lines.push(`  ~ виняток [${e.rule}]: ${e.why}`);
+  return lines.join("\n");
+}

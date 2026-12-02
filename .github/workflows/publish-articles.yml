@@ -10,6 +10,9 @@ on:
       - 'content/related-media.json'
       - 'scripts/publish-article-from-json.mjs'
       - 'src/lib/pinning.js'
+      - 'src/lib/approval.js'
+      - 'src/lib/articleLint.js'
+      - 'approvals/**'
       - '.github/workflows/publish-articles.yml'
   workflow_dispatch:
   # Publishes articles whose "publishAt" time has come (GitHub may start a scheduled run a few minutes late).
@@ -42,6 +45,12 @@ jobs:
             });
             fs.appendFileSync(process.env.GITHUB_OUTPUT, "run=" + due + "\n");
           '
+          # Андрій погодив новину кнопкою на сторінці перегляду (handoff 61) — випускаємо її в найближчий запуск.
+          if ! grep -q "run=true" "$GITHUB_OUTPUT"; then
+            ready=$(curl -fsS --max-time 20 https://news.promedia.report/api/approvals/ready | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.parse(s).count||0)}catch{console.log(0)}})' || echo 0)
+            echo "Approved and not yet published: $ready"
+            if [ "$ready" -gt 0 ]; then echo "run=true" >> "$GITHUB_OUTPUT"; fi
+          fi
       - if: steps.due.outputs.run == 'true'
         uses: actions/setup-node@v4
         with:

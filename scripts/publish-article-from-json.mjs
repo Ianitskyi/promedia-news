@@ -16,6 +16,8 @@ import {tmpdir} from 'node:os';
 import {resolvePinUntil} from '../src/lib/pinning.js';
 import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
+import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
+import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
 const PEOPLE_DIR = join(process.cwd(), 'people', 'data');
@@ -279,10 +281,83 @@ function reviewGate(a, f) {
   return '';
 }
 
+// Handoff 61 (рішення Андрія Яніцького 02.12.2026): нова новина чи нова ревізія виходить лише якщо
+//   1) лінтер правил не знайшов помилок (src/lib/articleLint.js; винятки — "lintExceptions" з обґрунтуванням);
+//   2) Андрій погодив її кнопкою на сторінці перегляду (/admin/preview/<slug>), і відбиток SHA-256
+//      заголовка, ліду, тексту й обкладинки з підписом збігається з погодженим (src/lib/approval.js).
+//      Дрібниці після погодження (пробіли, лапки, тире, апострофи, регістр) проходять без нового погодження.
+// Матеріали, опубліковані до запуску, — у approvals/legacy-exempt.json.
+let APPROVAL_EXEMPT = new Set();
+try { APPROVAL_EXEMPT = new Set(JSON.parse(readFileSync(join(process.cwd(), 'approvals', 'legacy-exempt.json'), 'utf8')).files); } catch {}
+d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
+const APPLIED_REVISIONS = new Set(d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_revision:%'").map(r => r.name));
+const COMMIT = process.env.GITHUB_SHA || (() => { try { return execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(); } catch { return ''; } })();
+const awaitingApproval = [];
+const previewUrl = (a, f) => `${SITE}/admin/preview/${a.slug}?f=${encodeURIComponent(f)}&c=${COMMIT}`;
+
+async function approvalFingerprints(a) {
+  const local = localCoverPath(a);
+  let coverHash = '';
+  if (local) {
+    const path = join(process.cwd(), 'public', local);
+    if (!existsSync(path)) throw Error(`cover.url file not found: public${local}`);
+    coverHash = await sha256Hex(readFileSync(path));
+  }
+  return fingerprints(approvalContent(a, coverHash));
+}
+
+// Повертає {ok, fp} або {ok: false, fatal, reason}.
+async function approvalGate(raw, f) {
+  const lint = lintArticle(raw, {file: f});
+  console.log(formatLintReport(lint));
+  if (!lint.ok) return {ok: false, fatal: true, reason: 'лінтер правил знайшов помилки (див. звіт вище)'};
+  const fp = await approvalFingerprints(raw);
+  let status;
+  try {
+    const res = await fetch(`${SITE}/api/approvals/status?` + new URLSearchParams({slug: raw.slug, fp: fp.exact, loose: fp.loose}), {headers: {'User-Agent': UA}});
+    status = await res.json();
+    if (!res.ok) throw Error(`HTTP ${res.status} ${status.error || ''}`);
+  } catch (e) {
+    return {ok: false, fatal: true, reason: `не вдалося перевірити погодження (${e.message})`};
+  }
+  if (status.state === 'approved') { console.log(`${raw.slug}: погоджено (${status.approvedBy}, ${status.approvedAt}), відбиток збігається.`); return {ok: true, fp}; }
+  if (status.state === 'minor') { console.log(`::notice::${raw.slug}: погоджено (${status.approvedBy}); після погодження — лише дрібні правки (пробіли, лапки, тире, апострофи, регістр).`); return {ok: true, fp}; }
+  if (status.state === 'changed') return {ok: false, fatal: true, reason: `зміст або фото змінилися після погодження (${status.approvedBy}, ${status.approvedAt}) — потрібне нове погодження: ${previewUrl(raw, f)}`};
+  if (status.state === 'changes_requested') return {ok: false, fatal: false, reason: `Андрій надіслав правки — виправте й покладіть на перегляд знову: ${previewUrl(raw, f)}`};
+  return {ok: false, fatal: false, reason: `чекає погодження Андрія: ${previewUrl(raw, f)}`};
+}
+
+function markApprovalApplied(a, fp) {
+  if (!fp) return;
+  d1(`INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(`approval_applied:${a.slug}:${fp.exact}`)})`);
+}
+
 const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
 for (const f of files) {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
   if (!a.slug || !a.title || !a.bodyMd) throw Error('Missing slug/title/bodyMd in ' + f);
+  // Відбиток рахуємо з файлу як є, до будь-яких підстановок (теги людей, фото з Вікісховища тощо).
+  const raw = structuredClone(a);
+  const isNew = !EXISTING_SLUGS.has(a.slug);
+  const pendingRevision = !isNew && a.revision && !APPLIED_REVISIONS.has(`article_revision:${a.slug}:${a.revision}`);
+  let approvedFp = null;
+  if ((isNew || pendingRevision) && !APPROVAL_EXEMPT.has(f)) {
+    if (isNew) {
+      const gateError = reviewGate(a, f);
+      if (gateError) {
+        console.log(`::error::${a.slug}: не опубліковано — ${gateError}.`);
+        gateFailures.push(a.slug);
+        continue;
+      }
+    }
+    const gate = await approvalGate(raw, f);
+    if (!gate.ok) {
+      if (gate.fatal) { console.log(`::error::${a.slug}: не опубліковано — ${gate.reason}`); gateFailures.push(a.slug); }
+      else { console.log(`::warning::${a.slug}: не опубліковано — ${gate.reason}`); awaitingApproval.push(a.slug); }
+      continue;
+    }
+    approvedFp = gate.fp;
+  }
   withPersonTags(a);
   // Правило Андрія Яніцького (29.11.2026): статті (тег «Статті») виходять головною з великим фото,
   // новини — звичайною карткою. Діє, коли в JSON немає "cardStyle"; щоб статтю не робити головною,
@@ -298,7 +373,7 @@ for (const f of files) {
     if (Number.isNaN(due.getTime())) throw Error(`Invalid publishAt in ${f}: ${a.publishAt}`);
     if (due > new Date()) scheduledFor = due.toISOString();
   }
-  if (!EXISTING_SLUGS.has(a.slug)) {
+  if (isNew && APPROVAL_EXEMPT.has(f)) {
     const gateError = reviewGate(a, f);
     if (gateError) {
       console.log(`::error::${a.slug}: не опубліковано — ${gateError}.`);
@@ -373,6 +448,7 @@ for (const f of files) {
     const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'update.sql');
     writeFileSync(sqlFile, sql);
     d1(sqlFile, true);
+    markApprovalApplied(a, approvedFp);
     console.log(`Updated ${a.slug} to revision ${a.revision}${raise ? ' and raised it to the lead story' : ''}.`);
     continue;
   }
@@ -440,6 +516,7 @@ for (const f of files) {
   d1(sqlFile, true);
   const row = d1(`SELECT id, status FROM articles WHERE slug = ${q(a.slug)}`)[0];
   if (!row || row.status !== (scheduledFor ? 'draft' : 'published')) throw Error('Insert not verified for ' + a.slug);
+  markApprovalApplied(a, approvedFp);
   console.log(scheduledFor
     ? `Scheduled ${a.slug} (id ${row.id}): hidden draft, the site publishes it at ${scheduledFor}.`
     : `Published ${a.slug} (id ${row.id}).`);
@@ -504,7 +581,10 @@ function pinSql(a, marker) {
     UPDATE articles SET pinned_at = ${q(new Date().toISOString())}, pinned_until = ${q(resolved.until)} WHERE slug = ${q(a.slug)}${guard};`;
 }
 
+if (awaitingApproval.length) {
+  console.log(`::notice::Чекають погодження Андрія (вийдуть автоматично після кнопки «Погодити»): ${awaitingApproval.join(', ')}`);
+}
 if (gateFailures.length) {
-  console.log(`::error::Без незалежної перевірки не опубліковано: ${gateFailures.join(', ')}`);
+  console.log(`::error::Не пройшли перевірки (незалежна перевірка, лінтер правил або погодження): ${gateFailures.join(', ')}`);
   process.exitCode = 1;
 }
