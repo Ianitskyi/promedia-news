@@ -1,0 +1,276 @@
+{
+  "slug": "bbc-perevirut-chy-bezstoronnio-vysvitliuvala-viinu-v-hazi",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T17:57:12.652Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Новина загалом точна: дата (середа, 2 грудня 2026), склад комісії з п'яти людей, предмет і період перевірки, строк близько року, адреса thematicreview@bbc.co.uk, плани перевірити висвітлення клімату, а також висновки Ofcom і внутрішньої перевірки BBC збігаються з dpa, TheWrap, ITV і The Jewish Chronicle. Обидві цитати — коректний переклад сказаного (за повним текстом заяви, який наводить The JC). Грубих помилок немає, але є неточності й порушення правил редакції. Головне: пан Джонатан Стівенс при першій згадці не виділений жирним, а надалі не названий «пан Джонатан». Джона Данішевскі применшено до «журналіста AP», хоча він був віцепрезидентом агенції. Відкритий лист підписали саме журналісти BBC, а привід (BBC відклала фільм про медиків Гази) не названо. У висновку Ofcom бракує дати, а хронологія цієї історії переплутана. Речення «Тому висновки такої перевірки стосуються не лише самої BBC» — оцінка редакції без джерела. Маркер ==…== стоїть на адресі пошти, а не на ключовій думці.",
+    "factCheck": [
+      {
+        "claim": "Правління BBC 2 грудня (2026) оголосило незалежну перевірку висвітлення ізраїльсько-палестинського конфлікту; комісія з п'яти людей",
+        "status": "confirmed",
+        "evidence": "dpa (Yahoo) датує матеріал 2 грудня 2026 року. TheWrap: «BBC board announced on Wednesday… five-member panel». 2 грудня 2026 року справді середа. Але саму перевірку оголосили ще в березні 2025 року, а 2 грудня її підтвердили, призначили голову й оприлюднили умови. Слово «запустило» трохи перебільшує.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/bbc-israel-gaza-coverage-impartiality-review/",
+        "fix": "«Правління BBC 2 грудня призначило комісію, яка незалежно перевірить…» або «оголосило склад комісії й умови перевірки…»."
+      },
+      {
+        "claim": "Голова комісії Джонатан Стівенс — «колишній високопосадовець британського уряду»",
+        "status": "confirmed",
+        "evidence": "dpa та ITV: «former civil servant at the Department for Culture, Media and Sport and the Northern Ireland Office». The JC: «top civil servant». Він державний службовець, а не член уряду, тож формулювання «високопосадовець уряду» неточне.",
+        "sourceUrl": "https://www.itv.com/news/2026-12-02/bbc-confirms-thematic-review-into-coverage-of-israeli-palestinian-conflict",
+        "fix": "**Сер Джонатан Стівенс**, колишній високопосадовий державний службовець Міністерства культури, медіа і спорту та Міністерства у справах Північної Ірландії Великої Британії."
+      },
+      {
+        "claim": "Стівен Фаррелл — керівник напряму новин і коментарів Chatham House",
+        "status": "confirmed",
+        "evidence": "dpa: «head of news and comment, Royal Institute of International Affairs (Chatham House)».",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": ""
+      },
+      {
+        "claim": "Джон Данішевскі — «колишній журналіст агенції Associated Press, а нині член правління „Радіо Свобода“»",
+        "status": "doubtful",
+        "evidence": "Членство в правлінні Radio Free Europe/Radio Liberty підтверджують dpa та ITV. Проте TheWrap називає його «former Associated Press executive», а The JC — колишнім віцепрезидентом AP. Слово «журналіст» применшує його посаду, а правила вимагають найвищої.",
+        "sourceUrl": "https://www.thejc.com/news/uk/bbc-to-conduct-independent-review-of-israel-palestine-coverage-f2ukd0sc",
+        "fix": "«колишній віцепрезидент агенції Associated Press, а нині член правління Радіо Вільна Європа / Радіо Свобода **Джон Данішевскі**»."
+      },
+      {
+        "claim": "Сью Інгліш — колишня очільниця політичних програм BBC News",
+        "status": "confirmed",
+        "evidence": "dpa: «Dame Sue Inglish, former head of political programmes, analysis and research, BBC News».",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": "За бажання повніше: «колишня очільниця політичних, аналітичних і дослідницьких програм BBC News»."
+      },
+      {
+        "claim": "Віллі Штойль — колишній генеральний директор Deutschlandradio",
+        "status": "confirmed",
+        "evidence": "dpa: «Willi Steul, former director-general, Deutschlandradio». The JC: «Dr Willi Steul».",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": ""
+      },
+      {
+        "claim": "Комісія оцінить безсторонність, точність, справедливість і контекст у матеріалах про Ізраїль, Газу, Західний берег і південь Лівану. Перевірять новини й суспільно-політичні програми, інший контент і міжнародні служби, зокрема BBC News Arabic",
+        "status": "confirmed",
+        "evidence": "TheWrap: «news and current affairs programming, other BBC content and international services, including BBC News Arabic». dpa перелічує Ізраїль, Газу, Західний берег і південь Лівану.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/bbc-israel-gaza-coverage-impartiality-review/",
+        "fix": ""
+      },
+      {
+        "claim": "Період — від часу перед нападом ХАМАС 7 жовтня 2023 року до перемир'я в жовтні 2025 року",
+        "status": "confirmed",
+        "evidence": "TheWrap: «from shortly before the October 7, 2023 Hamas attack through October 2025».",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/bbc-israel-gaza-coverage-impartiality-review/",
+        "fix": ""
+      },
+      {
+        "claim": "Перевірку оголосили в березні 2025 року, але під час конфлікту провести її було неможливо; тепер від перемир'я минуло достатньо часу; робота триватиме близько року, звіт оприлюднять",
+        "status": "confirmed",
+        "evidence": "dpa, ITV, The JC: «was not previously feasible», «sufficient distance» від перемир'я жовтня 2025 року, близько року, звіт опублікують.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": ""
+      },
+      {
+        "claim": "Методи: ефір на всіх платформах, журналісти й редактори, зовнішні експерти, дослідження думки аудиторії, скарги",
+        "status": "confirmed",
+        "evidence": "dpa перелічує саме ці методи.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Саміра Шаха: «з найважливіших і найскладніших історій, які BBC висвітлювала в останні роки» і «цінні висновки й рекомендації»",
+        "status": "confirmed",
+        "evidence": "The JC: «…have been among the most significant and challenging stories the BBC has covered in recent years» і «My hope is this review provides valuable insights and recommendations to strengthen the BBC's journalism». Переклад коректний. Шах говорив про «конфлікти в Ізраїлі, Газі, на Західному березі й півдні Лівану», а в тексті стоїть «ці конфлікти» без пояснення, про які саме.",
+        "sourceUrl": "https://www.thejc.com/news/uk/bbc-to-conduct-independent-review-of-israel-palestine-coverage-f2ukd0sc",
+        "fix": "«назвав конфлікти в Ізраїлі, Газі, на Західному березі й півдні Лівану одними „з найважливіших і найскладніших історій…“»."
+      },
+      {
+        "claim": "Цитата Джонатана Стівенса: «якомога ширше коло глядачів, слухачів і читачів» і «практичні уроки» щодо точності й належної безсторонності",
+        "status": "confirmed",
+        "evidence": "ITV і The JC: «We will want to hear from the widest possible range of viewers, listeners and readers in the UK and elsewhere», «Our focus… will be to see what practical lessons there are… accuracy and due impartiality».",
+        "sourceUrl": "https://www.itv.com/news/2026-12-02/bbc-confirms-thematic-review-into-coverage-of-israeli-palestinian-conflict",
+        "fix": "Можна додати «у Великій Британії та за її межами» — це важливо для іноземної аудиторії."
+      },
+      {
+        "claim": "Адреса для відгуків thematicreview@bbc.co.uk",
+        "status": "confirmed",
+        "evidence": "dpa: «Audiences and stakeholders can submit views to thematicreview@bbc.co.uk».",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": "Писати можуть не лише глядачі, а й усі охочі та організації."
+      },
+      {
+        "claim": "У липні 2025 року «понад сотня журналістів» підписали відкритий лист, звинувативши BBC в цензурі критичних щодо Ізраїлю матеріалів",
+        "status": "doubtful",
+        "evidence": "TheWrap: «more than 100 BBC journalists signed an open letter accusing the broadcaster of censoring Israel-critical coverage after it shelved a documentary about medical workers in Gaza». У тексті не сказано, що це журналісти самої BBC, і не названо приводу, тобто відкладеного фільму про медиків Гази.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/bbc-israel-gaza-coverage-impartiality-review/",
+        "fix": "«У липні 2025 року понад сотня журналістів BBC підписали відкритий лист: вони звинуватили телерадіокомпанію в цензурі критичних щодо Ізраїлю матеріалів після того, як BBC відклала показ документального фільму про медиків Гази»."
+      },
+      {
+        "claim": "Ofcom дійшов висновку, що фільм «Газа. Як вижити в зоні бойових дій» вводив в оману, бо не розкрили, що оповідач — син заступника міністра в уряді ХАМАС",
+        "status": "confirmed",
+        "evidence": "TheWrap: приблизно через три місяці після листа (тобто в жовтні 2025 року) Ofcom визнав, що фільм вводив глядачів в оману, бо не розкрили, що юний оповідач — син заступника міністра сільського господарства в уряді ХАМАС. Висновок підтверджують Press Gazette, The JC та інші медіа. У тексті немає дати.",
+        "sourceUrl": "https://pressgazette.co.uk/publishers/broadcast/ofcom-orders-bbc-to-air-on-tv-finding-that-gaza-film-broke-broadcasting-rules/",
+        "fix": "Додати «у жовтні 2025 року» і «заступника міністра сільського господарства в уряді, який контролює ХАМАС»."
+      },
+      {
+        "claim": "Внутрішнє розслідування BBC визнало порушення стандарту точності, але не безсторонності",
+        "status": "confirmed",
+        "evidence": "TheWrap: «found a breach of its accuracy guidelines but not of its impartiality standards». Внутрішній висновок оприлюднили в липні 2025 року, тобто раніше за висновок Ofcom. У тексті він стоїть після Ofcom, і хронологія плутається.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/bbc-israel-gaza-coverage-impartiality-review/",
+        "fix": "Переставити: спершу внутрішня перевірка BBC (липень 2025), потім Ofcom (жовтень 2025)."
+      },
+      {
+        "claim": "Наступною правління замовить перевірку висвітлення зміни клімату",
+        "status": "confirmed",
+        "evidence": "dpa: правління «remains committed to a review of the BBC's climate change coverage, which it intends to commission next».",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/bbc-confirms-review-coverage-israeli-161847655.html",
+        "fix": ""
+      },
+      {
+        "claim": "«BBC — одна з найвпливовіших суспільних телерадіокомпаній світу… Тому висновки такої перевірки стосуються не лише самої BBC»",
+        "status": "unverifiable",
+        "evidence": "Ні dpa, ні TheWrap цього не пишуть. Перше речення — загальновідомий контекст, а друге — оцінка редакції без джерела.",
+        "sourceUrl": "",
+        "fix": "Друге речення прибрати або приписати комусь, хто так вважає. Як контекст краще додати факт із TheWrap: це четверта тематична перевірка редакційних стандартів BBC."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "запустило незалежну перевірку",
+        "problem": "Калька з англійського «launch». Крім того, перевірку оголосили ще в березні 2025 року, тож «запустило» не зовсім точно.",
+        "fix": "«призначило комісію для незалежної перевірки» / «оголосило склад комісії, яка перевірить»."
+      },
+      {
+        "fragment": "колишній високопосадовець британського уряду",
+        "problem": "Він державний службовець, а не член уряду, тож «високопосадовець уряду» читається як «міністр».",
+        "fix": "«колишній високопосадовий державний службовець Великої Британії»."
+      },
+      {
+        "fragment": "Період — від часу, що безпосередньо передував нападу ХАМАС",
+        "problem": "Номінативне канцелярське речення, громіздке.",
+        "fix": "«Комісія розгляне матеріали, що вийшли від кінця вересня — початку жовтня 2023 року, тобто напередодні нападу ХАМАС на Ізраїль 7 жовтня, до перемир'я в жовтні 2025 року»."
+      },
+      {
+        "fragment": "Окрім голови, до комісії увійшли керівник напряму новин і коментарів",
+        "problem": "Одне речення з чотирма особами й довгими приклáдками важко читати.",
+        "fix": "Розбити на два речення або подати переліком: кожна людина — окремий рядок."
+      },
+      {
+        "fragment": "назвав ці конфлікти одними",
+        "problem": "Незрозуміло, які саме конфлікти, бо вище йшлося про один «ізраїльсько-палестинський конфлікт».",
+        "fix": "«назвав конфлікти в Ізраїлі, Газі, на Західному березі й півдні Лівану одними…»."
+      },
+      {
+        "fragment": "а головну мету комісії бачить у «практичних уроках»",
+        "problem": "Змішано час дієслів (пообіцяв — бачить) і конструкція важка.",
+        "fix": "«…і сказав, що комісія шукатиме „практичних уроків“, як BBC дотримуватися точності й належної безсторонності надалі»."
+      },
+      {
+        "fragment": "Свої думки глядачі можуть надіслати комісії",
+        "problem": "Звужено коло людей: писати можуть і слухачі, і читачі, і організації.",
+        "fix": "«Глядачі, слухачі й читачі можуть написати комісії на адресу thematicreview@bbc.co.uk»."
+      },
+      {
+        "fragment": "Наступною правління BBC планує замовити окрему перевірку",
+        "problem": "Еліпсис «Наступною» без іменника звучить незграбно.",
+        "fix": "«Наступну тематичну перевірку правління BBC присвятить висвітленню зміни клімату»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей при першій згадці подаємо жирним, з ім'ям, прізвищем і найвищою посадою",
+        "fragment": "очолить колишній високопосадовець британського уряду Джонатан Стівенс",
+        "fix": "**Сер Джонатан Стівенс** (жирним) з точною посадою."
+      },
+      {
+        "rule": "Далі людину називаємо «пан/пані + ім'я»",
+        "fragment": "Джонатан Стівенс пообіцяв вислухати",
+        "fix": "«Пан Джонатан пообіцяв вислухати…»."
+      },
+      {
+        "rule": "Посада при першій згадці — найвища",
+        "fragment": "колишній журналіст агенції Associated Press",
+        "fix": "«колишній віцепрезидент агенції Associated Press»."
+      },
+      {
+        "rule": "Маркер ==…== — для однієї ключової думки або цитати",
+        "fragment": "==Свої думки глядачі можуть надіслати комісії на адресу thematicreview@bbc.co.uk.==",
+        "fix": "Зняти маркер з адреси й виділити ключову цитату, наприклад слова Саміра Шаха або пана Джонатана про «практичні уроки»."
+      },
+      {
+        "rule": "Іноземні організації — українською з поясненням при першій згадці",
+        "fragment": "член правління «Радіо Свобода»",
+        "fix": "«Радіо Вільна Європа / Радіо Свобода (RFE/RL)». Це точна назва корпорації, «Радіо Свобода» — лише її мовний бренд."
+      },
+      {
+        "rule": "Без непідтверджених оцінок; твердження — з атрибуцією",
+        "fragment": "Тому висновки такої перевірки стосуються не лише самої BBC.",
+        "fix": "Прибрати або приписати конкретному експертові чи медіа."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У першому абзаці уточнити, що саме сталося 2 грудня: BBC призначила комісію й оприлюднила умови перевірки, яку анонсувала ще в березні 2025 року.",
+        "why": "Читач має одразу розуміти, що це новий етап давно обіцяної перевірки, а не раптове рішення."
+      },
+      {
+        "suggestion": "Пояснити рішення про перевірку цитатою Саміра Шаха або згадкою про скандали (лист журналістів, висновок Ofcom), а не узагальненням «Тому висновки… стосуються не лише самої BBC».",
+        "why": "Узагальнення не має джерела, а факти самі показують, чому перевірка важлива."
+      },
+      {
+        "suggestion": "Абзац про суперечки викласти хронологічно (внутрішня перевірка в липні 2025 року → лист журналістів BBC у липні 2025 року → Ofcom у жовтні 2025 року) і назвати привід листа: BBC відклала показ фільму про медиків Гази.",
+        "why": "Зараз читач не бачить причинно-наслідкового зв'язку, а внутрішній висновок BBC стоїть після висновку Ofcom, хоча був раніше."
+      },
+      {
+        "suggestion": "Додати, що це четверта тематична перевірка редакційних стандартів BBC (за TheWrap).",
+        "why": "Цей контекст корисний іноземній аудиторії і пояснює, що такі перевірки — звичайний механізм BBC."
+      },
+      {
+        "suggestion": "Абзац про склад комісії подати переліком або двома реченнями.",
+        "why": "Чотири людини з довгими посадами в одному реченні перевантажують текст."
+      }
+    ],
+    "headlineOptions": [
+      "BBC перевірить, чи безсторонньо висвітлювала війну в Газі",
+      "Незалежна комісія рік перевірятиме, як BBC висвітлювала війну в Газі",
+      "Після скандалів із Газою BBC призначила незалежну комісію для перевірки своєї журналістики",
+      "Колишні керівники AP, BBC і Deutschlandradio перевірять висвітлення війни в Газі на BBC"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка: Broadcasting House, головна будівля BBC у Лондоні",
+        "whereInText": "Обкладинка над заголовком (уже є)",
+        "sourceHint": "Wikimedia Commons, «BBC Broadcasting House Portland Place.jpg». Автора й ліцензію підставить скрипт."
+      },
+      {
+        "type": "photo",
+        "what": "Портрет голови правління BBC Саміра Шаха",
+        "whereInText": "Біля абзацу з цитатами Саміра Шаха й пана Джонатана",
+        "sourceHint": "Офіційний портрет на сторінці правління BBC (bbc.co.uk/aboutthebbc, розділ про правління) або фото на Wikimedia Commons із вільною ліцензією. Підпис: «Фото: BBC»."
+      },
+      {
+        "type": "photo",
+        "what": "Портрет сера Джонатана Стівенса",
+        "whereInText": "Біля абзацу про склад комісії, не впритул до фото Саміра Шаха",
+        "sourceHint": "Офіційний портрет на gov.uk (колишній постійний секретар Міністерства у справах Північної Ірландії) за ліцензією Open Government Licence."
+      },
+      {
+        "type": "document",
+        "what": "Умови перевірки (terms of reference) й оголошення правління BBC",
+        "whereInText": "Посилання в абзаці про предмет і методи перевірки",
+        "sourceHint": "Сторінка оголошення на bbc.co.uk/mediacentre або bbc.co.uk/aboutthebbc"
+      },
+      {
+        "type": "document",
+        "what": "Рішення Ofcom щодо фільму «Газа. Як вижити в зоні бойових дій»",
+        "whereInText": "Посилання на словах «Британський медіарегулятор Ofcom дійшов висновку»",
+        "sourceHint": "ofcom.org.uk: Broadcast and On Demand Bulletin, жовтень 2025 року"
+      }
+    ]
+  }
+}
