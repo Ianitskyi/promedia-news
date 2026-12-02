@@ -1,0 +1,106 @@
+{
+  "slug": "vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Прохід 1 — окремий агент Claude (фактчек із вебпошуком)",
+  "reviewedAt": "2026-12-02T17:15:33.669Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти й цифри (Guardian, PNAS, YouTube, Reuters, Кембридж, Суспільне, IJNet, InMind/Інтерньюз, «Слово і діло», Kantar, Texty, Playboy, ABC 1977) переважно підтверджено. Виправлено атрибуцію образу вогнища (не Маклюен), думку про парадокс безпосередності віднесено до Корнблу, уточнено роль Юрія Федоренка (айтівець, не командир «Ахіллеса»), формулювання Reuters, вибірку InMind, джерело «Детектор медіа», підпис обкладинки. Дослівних запозичень із Guardian немає.",
+    "factCheck": [
+      {
+        "claim": "Маклюен вважав, що електронні медіа повертають нас до вогнища",
+        "status": "wrong",
+        "evidence": "Образу вогнища в Маклюена немає; є «глобальне село» і усна, «племінна» культура",
+        "sourceUrl": "https://hannemyr.com/links_mcluhan/pb.html",
+        "fix": "повертають людство до дописемного, усного, «племінного» спілкування"
+      },
+      {
+        "claim": "«світло, монтаж і сценарій нікуди не зникли — нагадує Девіс»",
+        "status": "wrong",
+        "evidence": "У Guardian думку про парадокс безпосередності приписано Корнблу",
+        "sourceUrl": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk",
+        "fix": "атрибутувати Корнблу"
+      },
+      {
+        "claim": "УТ-2 веде Юрій Федоренко",
+        "status": "doubtful",
+        "evidence": "Юрій Федоренко (@djamah) — айтівець, один із кількох ведучих; не командир «Ахіллеса»",
+        "sourceUrl": "https://yt-2.com",
+        "fix": "«разом з іншими ведучими робить айтівець Юрій Федоренко»"
+      },
+      {
+        "claim": "47% у 48 країнах — одне з двох найбільших джерел неправдивої інформації",
+        "status": "doubtful",
+        "evidence": "У звіті — 48 ринків, найбільша загроза (47%) нарівні з політиками",
+        "sourceUrl": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/dnr-executive-summary",
+        "fix": "переформульовано"
+      },
+      {
+        "claim": "60% жителів великих міст користуються YouTube",
+        "status": "doubtful",
+        "evidence": "Вибірка — міста з населенням понад 50 тисяч",
+        "sourceUrl": "https://forbes.ua/news/kozen-piatii-ukrayinec-otrimuje-novini-cerez-si-telegram-zalisajetsia-liderom-sered-dzerel-doslidzennia-04112026-43503",
+        "fix": "«міст із населенням понад 50 тисяч»"
+      },
+      {
+        "claim": "Інтерв'ю Playboy записували перед каміном у домі під Торонто",
+        "status": "doubtful",
+        "evidence": "У вступі — «before a crackling fire», будинок у районі Вічвуд-Парк у Торонто",
+        "sourceUrl": "https://hannemyr.com/links_mcluhan/pb.html",
+        "fix": "«у торонтському районі Вічвуд-Парк — до ночі, під потріскування вогню»"
+      },
+      {
+        "claim": "Віснер: 34/31/6% удень, 81% увечері",
+        "status": "confirmed",
+        "evidence": "Цифри з пресрелізу Університету Юти (у PNAS 7% денних розмов з історіями)",
+        "sourceUrl": "https://www.eurekalert.org/news-releases/518005",
+        "fix": "атрибутувати Університету Юти"
+      },
+      {
+        "claim": "Обкладинка Commons «Bedouin Campfire Conversations, Wadi Rum»",
+        "status": "confirmed",
+        "evidence": "twiga-swala / Flickr, CC BY-SA 2.0, 2007",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bedouin_Campfire_Conversations,_Wadi_Rum.jpg",
+        "fix": "вказати автора, ліцензію й «кадровано»"
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "двоє співрозмовників із великими чорними мікрофонами",
+        "likelySource": "The Guardian, лід статті Девіса",
+        "kind": "close_paraphrase",
+        "fix": "переформулювати лід без образу мікрофонів"
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "джерело — оригінал, а не передрук",
+        "fragment": "посилання на «Коммерсант Україна»",
+        "fix": "посилання на MediaSapiens («Детектор медіа»), 07.02.2025"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Лишити заголовок «Вогнище в навушниках…»",
+        "why": "сильний, не повторює Guardian"
+      }
+    ],
+    "headlineOptions": [
+      "Від вогнища до YouTube. Чому розмова стала найпопулярнішим видовищем",
+      "Мільярд біля екрана. Як «балакучі голови» стали головним жанром інтернету",
+      "Звук програв, розмова — ні"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Маклюен біля телевізора (Бернард Ґотфрід, Бібліотека Конгресу)",
+        "whereInText": "розділ «Біля вогнища»",
+        "sourceHint": "Commons, no known copyright restrictions"
+      }
+    ]
+  }
+}
