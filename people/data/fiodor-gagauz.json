@@ -1,0 +1,63 @@
+{
+  "slug": "fiodor-gagauz",
+  "group": "intl",
+  "country": "Молдова",
+  "kind": "official",
+  "name": {
+    "uk": "Федір Гагауз",
+    "en": "Fiodor Gagauz"
+  },
+  "sort": {
+    "uk": "Гагауз Федір",
+    "en": "Gagauz Fiodor"
+  },
+  "aliases": [
+    "Фёдор Гагауз",
+    "Федор Гагауз",
+    "Fiodor Găgăuz"
+  ],
+  "role": {
+    "uk": "молдовський політик, кандидат Партії соціалістів на посаду глави Гагаузії 2026 року",
+    "en": "Moldovan politician, the Party of Socialists' candidate for head of Gagauzia in 2026"
+  },
+  "summary": {
+    "uk": "Колишній полковник поліції й депутат парламенту Молдови. 2026 року балотувався на посаду башкана Гагаузії від Партії соціалістів і програв у другому турі.",
+    "en": "Former police colonel and member of Moldova's parliament. In 2026 he ran for bashkan of Gagauzia for the Party of Socialists and lost in the runoff."
+  },
+  "bio": {
+    "uk": "Федір Гагауз — юрист за фахом. За даними видання Ziarul de Gardă, у 1982–2002 роках він обіймав різні посади в органах внутрішніх справ Молдови. Logos Press називає його колишнім полковником поліції; він був депутатом парламенту Молдови.\n\n2026 року пан Федір балотувався на посаду башкана (глави) Гагаузії як кандидат Партії соціалістів. Під час кампанії молдовська спільнота WatchDog.MD виявила мережу акаунтів у TikTok, які поширювали однакові ролики з ним; пан Федір заперечив свою причетність і звернувся до поліції. За даними RTVI, він наголошував на стратегічному партнерстві з Росією і має російське громадянство. У першому турі 15 листопада 2026 року він набрав 24,22%, у другому 29 листопада — 41,29% і програв Олександрові Стояногло."
+  },
+  "facts": [
+    [
+      "Партія",
+      "Партія соціалістів Республіки Молдова"
+    ],
+    [
+      "Вибори 2026",
+      "41,29% у другому турі"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Parlamentul Republicii Moldova: Gagauz Fiodor",
+      "url": "https://old.parlament.md/StructuraParlamentului/Deputații/tabid/87/Id/549/language/en-US/Default.aspx"
+    },
+    {
+      "title": "Ziarul de Gardă: Candidatul PSRM… promovat artificial pe TikTok",
+      "url": "https://www.zdg.md/stiri/candidatul-psrm-la-functia-de-bascan-promovat-artificial-pe-tiktok-de-o-retea-formata-din-circa-20-conturi/"
+    },
+    {
+      "title": "Logos Press: Борьба за пост башкана Гагаузии продолжится во втором туре",
+      "url": "https://logos-pres.md/ru/novosti/borba-za-post-bashkana-gagauzii-prodolzhitsya-vo-vtorom-ture/"
+    },
+    {
+      "title": "RTVI: Стояногло возглавит Гагаузию",
+      "url": "https://www.rtvi.com/news/gagauzia-election-stoianoglo-victory-scandals/"
+    },
+    {
+      "title": "NewsMaker: Стояногло признали избранным башканом Гагаузии",
+      "url": "https://newsmaker.md/ru/stoyanoglo-priznali-izbrannym-bashkanom-gagauzii-chto-dalshe"
+    }
+  ],
+  "updated": "2026-12-02"
+}

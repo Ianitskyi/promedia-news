@@ -1531,6 +1531,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "gabriela-revenco",
+    "tag": "Габріела Ревенко",
+    "aliases": [
+      "Gabriela Revenco"
+    ],
+    "name": {
+      "uk": "Габріела Ревенко",
+      "en": "Gabriela Revenco"
+    },
+    "role": {
+      "uk": "експертка молдовської аналітичної спільноти WatchDog.MD",
+      "en": "expert at the Moldovan analytical community WatchDog.MD"
+    },
+    "summary": {
+      "uk": "Експертка WatchDog.MD, яка 2026 року показала мережу акаунтів у TikTok, що просували кандидата соціалістів на виборах у Гагаузії.",
+      "en": "WatchDog.MD expert who in 2026 exposed a network of TikTok accounts promoting the Socialist candidate in the Gagauzia election."
+    }
+  },
+  {
     "slug": "ghada-salih",
     "tag": "Гада Саліх",
     "aliases": [
@@ -3091,6 +3110,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджує, як влада реагує на журналістські розслідування.",
       "en": "Researches how the authorities respond to investigative journalism."
+    }
+  },
+  {
+    "slug": "igor-dodon",
+    "tag": "Ігор Додон",
+    "aliases": [
+      "Игорь Додон"
+    ],
+    "name": {
+      "uk": "Ігор Додон",
+      "en": "Igor Dodon"
+    },
+    "role": {
+      "uk": "колишній президент Молдови, лідер Партії соціалістів",
+      "en": "former president of Moldova, leader of the Party of Socialists"
+    },
+    "summary": {
+      "uk": "Проросійський молдовський політик, колишній президент країни і лідер Партії соціалістів Республіки Молдова.",
+      "en": "Pro-Russian Moldovan politician, former president of the country and leader of the Party of Socialists of the Republic of Moldova."
     }
   },
   {
@@ -5071,6 +5109,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alexandr-stoianoglo",
+    "tag": "Олександр Стояногло",
+    "aliases": [
+      "Александр Стояногло",
+      "Alexandru Stoianoglo"
+    ],
+    "name": {
+      "uk": "Олександр Стояногло",
+      "en": "Alexandr Stoianoglo"
+    },
+    "role": {
+      "uk": "башкан (глава) Гагаузії з 2026 року, колишній генеральний прокурор Молдови",
+      "en": "bashkan (head) of Gagauzia since 2026, former prosecutor general of Moldova"
+    },
+    "summary": {
+      "uk": "Колишній генеральний прокурор Молдови, кандидат у президенти 2024 року. У листопаді 2026 року як незалежний кандидат виграв вибори глави Гагаузії.",
+      "en": "Former prosecutor general of Moldova and 2024 presidential candidate. In November 2026 he won the election for head of Gagauzia as an independent."
+    }
+  },
+  {
     "slug": "oleksandr-khrebet",
     "tag": "Олександр Хребет",
     "aliases": [
@@ -6025,6 +6083,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "serhii-sydorenko",
+    "tag": "Сергій Сидоренко",
+    "aliases": [
+      "Sergiy Sydorenko",
+      "Сергей Сидоренко"
+    ],
+    "name": {
+      "uk": "Сергій Сидоренко",
+      "en": "Serhii Sydorenko"
+    },
+    "role": {
+      "uk": "редактор видання «Європейська правда»",
+      "en": "editor of European Pravda"
+    },
+    "summary": {
+      "uk": "Український журналіст, редактор «Європейської правди», який пише про Молдову, Гагаузію і вплив Росії в регіоні.",
+      "en": "Ukrainian journalist and editor of European Pravda who writes about Moldova, Gagauzia and Russian influence in the region."
+    }
+  },
+  {
     "slug": "serhii-sydorov",
     "tag": "Сергій Сидоров",
     "aliases": [
@@ -6810,6 +6888,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один із найвідоміших журналістів Туреччини; 2025 року засуджений до чотирьох років і двох місяців ув'язнення за «погрози президентові».",
       "en": "One of Turkey's best-known journalists; in 2025 sentenced to four years and two months in prison for \"threatening the president\"."
+    }
+  },
+  {
+    "slug": "fiodor-gagauz",
+    "tag": "Федір Гагауз",
+    "aliases": [
+      "Фёдор Гагауз",
+      "Федор Гагауз",
+      "Fiodor Găgăuz"
+    ],
+    "name": {
+      "uk": "Федір Гагауз",
+      "en": "Fiodor Gagauz"
+    },
+    "role": {
+      "uk": "молдовський політик, кандидат Партії соціалістів на посаду глави Гагаузії 2026 року",
+      "en": "Moldovan politician, the Party of Socialists' candidate for head of Gagauzia in 2026"
+    },
+    "summary": {
+      "uk": "Колишній полковник поліції й депутат парламенту Молдови. 2026 року балотувався на посаду башкана Гагаузії від Партії соціалістів і програв у другому турі.",
+      "en": "Former police colonel and member of Moldova's parliament. In 2026 he ran for bashkan of Gagauzia for the Party of Socialists and lost in the runoff."
     }
   },
   {

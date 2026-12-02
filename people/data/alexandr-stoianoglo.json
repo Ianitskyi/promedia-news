@@ -1,0 +1,62 @@
+{
+  "slug": "alexandr-stoianoglo",
+  "group": "intl",
+  "country": "Молдова",
+  "kind": "official",
+  "name": {
+    "uk": "Олександр Стояногло",
+    "en": "Alexandr Stoianoglo"
+  },
+  "sort": {
+    "uk": "Стояногло Олександр",
+    "en": "Stoianoglo Alexandr"
+  },
+  "aliases": [
+    "Александр Стояногло",
+    "Alexandru Stoianoglo"
+  ],
+  "role": {
+    "uk": "башкан (глава) Гагаузії з 2026 року, колишній генеральний прокурор Молдови",
+    "en": "bashkan (head) of Gagauzia since 2026, former prosecutor general of Moldova"
+  },
+  "summary": {
+    "uk": "Колишній генеральний прокурор Молдови, кандидат у президенти 2024 року. У листопаді 2026 року як незалежний кандидат виграв вибори глави Гагаузії.",
+    "en": "Former prosecutor general of Moldova and 2024 presidential candidate. In November 2026 he won the election for head of Gagauzia as an independent."
+  },
+  "bio": {
+    "uk": "Олександр Стояногло — юрист, уродженець Комрата, столиці Гагаузії. У 2019–2023 роках він обіймав посаду генерального прокурора Молдови; 2021 року його відсторонили, а 2023-го звільнили. Сам він називає переслідування політично вмотивованим, повідомляє RTVI.\n\n2024 року пан Олександр балотувався в президенти Молдови за підтримки Партії соціалістів і програв у другому турі Маї Санду, набравши 44,67%; у Гагаузії за нього проголосували 97% виборців. 2026 року він ішов на вибори башкана Гагаузії як незалежний кандидат, підтримував європейську інтеграцію Молдови і водночас виступав за відновлення відносин із Москвою. 29 листопада 2026 року він переміг у другому турі з 58,71% голосів."
+  },
+  "facts": [
+    [
+      "Посада",
+      "башкан Гагаузії (з 2026)"
+    ],
+    [
+      "Генпрокурор Молдови",
+      "2019–2023"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "NewsMaker: Стояногло признали избранным башканом Гагаузии",
+      "url": "https://newsmaker.md/ru/stoyanoglo-priznali-izbrannym-bashkanom-gagauzii-chto-dalshe"
+    },
+    {
+      "title": "RTVI: Стояногло возглавит Гагаузию",
+      "url": "https://www.rtvi.com/news/gagauzia-election-stoianoglo-victory-scandals/"
+    },
+    {
+      "title": "The Insider: Стояногло и Гагауз вышли во второй тур",
+      "url": "https://theins.ru/news/299618"
+    },
+    {
+      "title": "Logos Press: Борьба за пост башкана Гагаузии продолжится во втором туре",
+      "url": "https://logos-pres.md/ru/novosti/borba-za-post-bashkana-gagauzii-prodolzhitsya-vo-vtorom-ture/"
+    },
+    {
+      "title": "Meduza: Майя Санду переизбралась на второй срок (04.11.2024)",
+      "url": "https://meduza.io/feature/2024/11/04/prezident-moldovy-mayya-sandu-pereizbralas-na-vtoroy-srok-pobedu-ey-prinesli-golosa-diaspory"
+    }
+  ],
+  "updated": "2026-12-02"
+}

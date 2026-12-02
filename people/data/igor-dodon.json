@@ -1,0 +1,49 @@
+{
+  "slug": "igor-dodon",
+  "group": "intl",
+  "country": "Молдова",
+  "kind": "official",
+  "name": {
+    "uk": "Ігор Додон",
+    "en": "Igor Dodon"
+  },
+  "sort": {
+    "uk": "Додон Ігор",
+    "en": "Dodon Igor"
+  },
+  "aliases": [
+    "Игорь Додон"
+  ],
+  "role": {
+    "uk": "колишній президент Молдови, лідер Партії соціалістів",
+    "en": "former president of Moldova, leader of the Party of Socialists"
+  },
+  "summary": {
+    "uk": "Проросійський молдовський політик, колишній президент країни і лідер Партії соціалістів Республіки Молдова.",
+    "en": "Pro-Russian Moldovan politician, former president of the country and leader of the Party of Socialists of the Republic of Moldova."
+  },
+  "bio": {
+    "uk": "Ігор Додон — колишній президент Молдови, якого The Insider називає проросійським, і лідер Партії соціалістів Республіки Молдова. «Європейська правда» писала, що 2023 року його партія висунула свого кандидата на виборах глави Гагаузії.\n\nНа виборах башкана Гагаузії 2026 року Партія соціалістів підтримувала Федора Гагауза. Коли WatchDog.MD виявила мережу акаунтів у TikTok, що просували кандидата, пан Ігор заявив, що ці акаунти не належать партії, а через них кандидата хочуть зняти з виборів, повідомляє NewsMaker."
+  },
+  "facts": [
+    [
+      "Партія",
+      "Партія соціалістів Республіки Молдова"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "The Insider: Стояногло и Гагауз вышли во второй тур",
+      "url": "https://theins.ru/news/299618"
+    },
+    {
+      "title": "NewsMaker: Dodon pune la îndoială legitimitatea alegerilor din Găgăuzia",
+      "url": "https://newsmaker.md/ro/dodon-pune-la-%C3%AEndoial%C4%83-legitimitatea-alegerilor-din-g%C4%83g%C4%83uzia-dac%C4%83-gagauz-va-fi-scos-din-curs%C4%83-reac%C8%9Bia-consiliului-electoral-central"
+    },
+    {
+      "title": "Європейська правда: Росія програє башкана Додону (02.05.2023)",
+      "url": "https://www.eurointegration.com.ua/articles/2023/05/2/7160789/"
+    }
+  ],
+  "updated": "2026-12-02"
+}

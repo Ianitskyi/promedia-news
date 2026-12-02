@@ -1,0 +1,41 @@
+{
+  "slug": "gabriela-revenco",
+  "group": "intl",
+  "country": "Молдова",
+  "kind": "expert",
+  "name": {
+    "uk": "Габріела Ревенко",
+    "en": "Gabriela Revenco"
+  },
+  "sort": {
+    "uk": "Ревенко Габріела",
+    "en": "Revenco Gabriela"
+  },
+  "aliases": [
+    "Gabriela Revenco"
+  ],
+  "role": {
+    "uk": "експертка молдовської аналітичної спільноти WatchDog.MD",
+    "en": "expert at the Moldovan analytical community WatchDog.MD"
+  },
+  "summary": {
+    "uk": "Експертка WatchDog.MD, яка 2026 року показала мережу акаунтів у TikTok, що просували кандидата соціалістів на виборах у Гагаузії.",
+    "en": "WatchDog.MD expert who in 2026 exposed a network of TikTok accounts promoting the Socialist candidate in the Gagauzia election."
+  },
+  "bio": {
+    "uk": "Габріела Ревенко — експертка молдовської аналітичної спільноти WatchDog.MD. 26 жовтня 2026 року WatchDog.MD показала щонайменше 20 акаунтів у TikTok, які поширювали однакові ролики з кандидатом Партії соціалістів на виборах глави Гагаузії Федором Гагаузом. За словами пані Габріели, перші вісім акаунтів створили ввечері 16 жовтня, у день старту кампанії; вони публікували однакові відео зі схожими описами й хештегами, були підписані одне на одного й коментували одне одного, пише Deschide.md."
+  },
+  "facts": [
+    [
+      "Організація",
+      "WatchDog.MD"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Deschide.md: Fiodor Găgăuz și-a făcut TikTok. Watchdog a identificat 20 de conturi suspecte",
+      "url": "https://www.deschide.md/video-fiodor-gagauz-si-a-facut-tiktok-watchdog-a-identificat-20-de-conturi-suspecte"
+    }
+  ],
+  "updated": "2026-12-02"
+}
