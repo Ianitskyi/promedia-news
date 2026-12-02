@@ -1,0 +1,108 @@
+{
+  "slug": "zhurnalistku-v-tekhasi-zaareshtuvaly-za-dopys-pro-brudnu-vodu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T15:12:43.207Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Ключові факти підтверджено джерелами (Media Nation, FOX 4, інтерв'ю ProMedia з Вікторією Губаревою). Внесено правки: дата арешту 8 травня (FOX 4; Кеннеді пише про квітень), «кримінальний злочин» замість «тяжкий злочин», додано позицію поліції щодо фрази про госпіталізацію, уточнено відповідачів у позові, роль Техаських рейнджерів і межі рішення «Нью-Йорк Таймс проти Саллівана», час дієслова щодо тигра, «під вартою» замість «у в'язниці». Плагіату немає.",
+    "factCheck": [
+      {
+        "claim": "Ден Кеннеді — професор журналістики Північно-Східного університету, блог Media Nation",
+        "status": "confirmed",
+        "evidence": "Профіль на сайті університету; блог з 2005 року.",
+        "sourceUrl": "https://camd.northeastern.edu/people/dan-kennedy",
+        "fix": ""
+      },
+      {
+        "claim": "Арешт 8 травня, обвинувачення felony false alarm or report",
+        "status": "confirmed",
+        "evidence": "FOX 4 (20.05.2026) називає 8 травня; Кеннеді — квітень. Узято дату FOX 4.",
+        "sourceUrl": "https://www.fox4news.com/news/woman-arrested-facebook-post-concerning-trinidad-water-poisoning",
+        "fix": "«тяжкий злочин» → «кримінальний злочин» (state jail felony)"
+      },
+      {
+        "claim": "23 години під вартою; велике журі округу Гендерсон не висунуло обвинувачення",
+        "status": "confirmed",
+        "evidence": "Media Nation і FOX 4.",
+        "sourceUrl": "https://dankennedy.net/2026/11/30/an-independent-journalist-in-rural-texas-is-arrested-for-her-report-on-local-water-contamination/",
+        "fix": ""
+      },
+      {
+        "claim": "Допис 6 квітня, фраза про госпіталізацію прибрана, виправлення; мер: проблеми 15 років",
+        "status": "confirmed",
+        "evidence": "Media Nation з посиланням на NYT 28.11.2026.",
+        "sourceUrl": "https://dankennedy.net/2026/11/30/an-independent-journalist-in-rural-texas-is-arrested-for-her-report-on-local-water-contamination/",
+        "fix": "Додати, що саме цю фразу поліція вважала неправдивою"
+      },
+      {
+        "claim": "Начальник поліції пішов у відставку в червні",
+        "status": "confirmed",
+        "evidence": "FOX 4, 08.06.2026.",
+        "sourceUrl": "https://www.fox4news.com/news/trinidad-police-chief-resigns-free-speech-concerns",
+        "fix": ""
+      },
+      {
+        "claim": "Федеральний позов, арешт названо навмисною політичною помстою",
+        "status": "confirmed",
+        "evidence": "FOX 4; відповідачі — місто, Ґреґорі та інші посадовці.",
+        "sourceUrl": "https://www.fox4news.com/news/woman-arrested-facebook-post-concerning-trinidad-water-poisoning",
+        "fix": "«проти міста, колишнього начальника поліції та інших посадовців»"
+      },
+      {
+        "claim": "Техаські рейнджери розслідують дії міської влади",
+        "status": "confirmed",
+        "evidence": "FOX 4, 10.07.2026; на прохання мера.",
+        "sourceUrl": "https://www.fox4news.com/news/texas-rangers-investigating-city-trinidads-officials-following-water-controversy",
+        "fix": "«слідчий підрозділ поліції штату», «на прохання мера»"
+      },
+      {
+        "claim": "Цитата Вікторії Губаревої і кримінальне провадження щодо білого тигра",
+        "status": "confirmed",
+        "evidence": "Цитата дослівна з інтерв'ю ProMedia; тигра тримають (теперішній час).",
+        "sourceUrl": "https://news.promedia.report/article/iak-viktoriia-hubareva-pyshe-pro-dovkillia-ta-riatuie-biloho-tyhra-na-kyivshchyn",
+        "fix": "«якого тримають», «поліція відкрила кримінальне провадження»"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "провела у в'язниці",
+        "problem": "неточно: досудове утримання",
+        "fix": "провела під вартою"
+      },
+      {
+        "fragment": "нагадав",
+        "problem": "Кеннеді розібрав історію на основі нового матеріалу",
+        "fix": "розібрав"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Обережність щодо звинувачень",
+        "fragment": "заарештували за допис",
+        "fix": "навести позицію поліції в тексті"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Заголовок без розмовного «розвалилося»",
+        "why": "точніше юридично"
+      }
+    ],
+    "headlineOptions": [
+      "Журналістку в Техасі заарештували за допис про брудну воду. Велике журі відмовилося її обвинувачувати"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "фото коричневої води у ванні/раковині з Тринідада",
+        "whereInText": "обкладинка",
+        "sourceHint": "FOX 4 (фото від жителів) або публічна сторінка Southern Belle Watch"
+      }
+    ]
+  }
+}
