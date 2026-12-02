@@ -101,3 +101,10 @@ test("audit: published page matches the approved snapshot, with minor fixes and 
   assert.equal(textMatches("Фото: ⟦АВТОР⟧.", "Фото: Хтось інший."), true);
   assert.equal(textMatches("Фото: ⟦АВТОР⟧.", "Ілюстрація: Хтось."), false);
 });
+
+test("лінтер: латинські назви в лапках", () => {
+  const ok = lintArticle({ ...base, bodyMd: base.bodyMd.replace(/^/, "Книжка Immediacy, or The Style of Too Late Capitalism і газета «Рада». ") });
+  assert.ok(!ok.issues.some(i => i.rule === "latin-in-quotes"));
+  const bad = lintArticle({ ...base, bodyMd: base.bodyMd.replace(/^/, "Книжка «Immediacy» вийшла. ") });
+  assert.ok(bad.issues.some(i => i.rule === "latin-in-quotes"));
+});

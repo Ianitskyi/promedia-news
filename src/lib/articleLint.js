@@ -30,6 +30,7 @@ export const RULES = {
   "crimean-tatar-hyphen": "«кримсько-татарськ…» через дефіс — правильно «кримськотатарськ…»",
   "initials": "Ініціали замість імені («А. Прізвище») — пишіть ім'я та прізвище повністю",
   "title-colon": "Двокрапка в заголовку новини",
+  "latin-in-quotes": "Латинська назва в лапках «…» — в українському тексті латинські назви пишемо без лапок (Immediacy, or The Style of Too Late Capitalism, The Guardian)",
   "law-enforcement-russia": "«правоохоронці/правоохоронні» поруч із Росією — так російські силові структури не називаємо",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
@@ -124,6 +125,14 @@ export function lintArticle(a, { file = "" } = {}) {
   while ((im = initialsRe.exec(ukText))) {
     add("initials", "error", snippet(ukText, im.index, im[0].length));
     break;
+  }
+
+  // Латинські назви в українському тексті — без лапок (правило Андрія Яніцького, 02.12.2026).
+  for (const qm of ukText.matchAll(/«([^«»\n]+)»/gu)) {
+    if (/\p{Script=Latin}/u.test(qm[1]) && !/\p{Script=Cyrillic}/u.test(qm[1])) {
+      add("latin-in-quotes", "error", qm[0]);
+      break;
+    }
   }
 
   if (!isArticle(a) && /:/.test(String(a.title || ""))) add("title-colon", "error", a.title);
