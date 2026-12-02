@@ -3150,26 +3150,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "kateryna-horchynska",
-    "tag": "Катерина Горчинська",
-    "aliases": [
-      "Катя Горчинська",
-      "Kateryna Horchynska"
-    ],
-    "name": {
-      "uk": "Катерина Горчинська",
-      "en": "Katya Gorchinskaya"
-    },
-    "role": {
-      "uk": "медіаконсультантка, колишня очільниця Kyiv Post і «Громадського телебачення»",
-      "en": "Media and strategy consultant; former editor and CEO in Ukrainian media"
-    },
-    "summary": {
-      "uk": "Медійна менеджерка й редакторка з тридцятирічним досвідом, нині — консультантка з медіа та стратегій.",
-      "en": "Media manager and editor with three decades of experience; now a media and strategy consultant."
-    }
-  },
-  {
     "slug": "kateryna-hryshchenko",
     "tag": "Катерина Грищенко",
     "aliases": [
@@ -3204,6 +3184,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Головна редакторка миколаївського видання «МикВісті», регіональна представниця ІМІ на Миколаївщині й координаторка хабу «Медіабаза Миколаїв».",
       "en": "Editor-in-chief of Mykolaiv outlet MykVisti, IMI's regional representative and coordinator of the Mediabaza Mykolaiv hub."
+    }
+  },
+  {
+    "slug": "kateryna-horchynska",
+    "tag": "Катя Горчинська",
+    "aliases": [
+      "Катя Горчинська",
+      "Kateryna Horchynska",
+      "Катерина Горчинська"
+    ],
+    "name": {
+      "uk": "Катя Горчинська",
+      "en": "Katya Gorchinskaya"
+    },
+    "role": {
+      "uk": "медіаконсультантка, колишня очільниця Kyiv Post і «Громадського телебачення»",
+      "en": "Media and strategy consultant; former editor and CEO in Ukrainian media"
+    },
+    "summary": {
+      "uk": "Медійна менеджерка й редакторка з тридцятирічним досвідом, нині — консультантка з медіа та стратегій.",
+      "en": "Media manager and editor with three decades of experience; now a media and strategy consultant."
     }
   },
   {
