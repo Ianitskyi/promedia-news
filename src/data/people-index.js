@@ -1131,23 +1131,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "viktoriia-yermolaieva",
-    "tag": "Вікторія Єрмолаєва",
-    "aliases": [],
-    "name": {
-      "uk": "Вікторія Єрмолаєва",
-      "en": "Viktoriia Yermolaieva"
-    },
-    "role": {
-      "uk": "головна редакторка Громадського радіо",
-      "en": "Editor-in-chief of Hromadske Radio"
-    },
-    "summary": {
-      "uk": "Головна редакторка Громадського радіо; працює в редакції з 2017 року.",
-      "en": "Editor-in-chief of Hromadske Radio; has worked at the station since 2017."
-    }
-  },
-  {
     "slug": "viktoriia-roshchyna",
     "tag": "Вікторія Рощина",
     "aliases": [],
