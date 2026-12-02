@@ -1,0 +1,221 @@
+{
+  "slug": "zlyti-faily-propahandysta-duhana",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T07:51:52.829Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактична основа новини міцна: усі ключові цифри (47 сайтів, 45 із них CopyCop, вісім мов, лютий 2026, санкції ЄС з грудня 2025, витік 10 листопада, BORSCHT), цитати й атрибуції збігаються з RSF і NewsGuard. Хибних тверджень немає. Потрібні дрібні правки: неповна цитата Гаїфи Мзалуат у виділенні (є повна), неточність щодо «файлів із комп'ютера» (RSF їх лише приписує пану Джону, а він це заперечує), уточнення щодо того, як NewsGuard подає його реакцію в Signal (як підтвердження автентичності витоку), посада Деніси Петрілакової при першій згадці, перша згадка ProMedia в тексті. Плагіату немає.",
+    "factCheck": [
+      {
+        "claim": "RSF оприлюднила розслідування 30 листопада; авторка — Гаїфа Мзалуат",
+        "status": "confirmed",
+        "evidence": "Матеріал RSF від 30.11.2026; Haïfa Mzalouat — журналістка слідчого відділу RSF (Investigation Desk).",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "Хакерська група BORSCHT виклала файли 10 листопада; «тисячі файлів»",
+        "status": "confirmed",
+        "evidence": "RSF: «thousands of files attributed to John Mark Dougan», оприлюднені хакерами BORSCHT; NewsGuard: документи з'явилися 10.11.2026 (групу не називає).",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "«тисячі файлів із комп'ютера пана Джона»",
+        "status": "doubtful",
+        "evidence": "RSF не стверджує, що файли саме з його комп'ютера: пише про файли, «приписувані» Дуґану, на сайті, що відтворює його віртуальний робочий стіл. Що комп'ютер зламали, каже сам Дуґан. Він же стверджує, що дані «отруєні».",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": "«тисячі файлів, які приписують пану Джону» або «файлів, які, за даними RSF, належать пану Джону»"
+      },
+      {
+        "claim": "Колишній заступник шерифа в окрузі Палм-Біч, Флорида",
+        "status": "confirmed",
+        "evidence": "RSF: «former US deputy sheriff»; NewsGuard: «former Florida deputy sheriff». Округ Палм-Біч у RSF і NewsGuard не названо, його підтверджують Reason (справа 2016 р. проти Дуґана в окрузі Палм-Біч) і Вікіпедія.",
+        "sourceUrl": "https://reason.com/?p=167564",
+        "fix": ""
+      },
+      {
+        "claim": "Під санкціями ЄС з грудня 2025 року",
+        "status": "confirmed",
+        "evidence": "RSF: санкції ЄС з 15 грудня 2025 р.; NewsGuard: з грудня 2025 р.",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "ШІ-генератор наповнював 47 сайтів, 45 із них — CopyCop; Viginum пов'язує мережу зі Storm-1516",
+        "status": "confirmed",
+        "evidence": "RSF: 47 сайтів, 45 належать до CopyCop, яку Viginum («урядове агентство з виявлення іноземного цифрового втручання») пов'язує з операцією Storm-1516.",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "Програма переписувала статті Le Parisien, Daily Mail, Al Jazeera, щоб тексти виглядали написаними «справжньою людиною»",
+        "status": "confirmed",
+        "evidence": "RSF: тексти мали виглядати написаними, згідно з промптом, «a real person».",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "Промпти: Путін «працює заради миру» і «захищає громадян Донбасу»; «який корумпований Зеленський, що краде мільярди доларів американських платників податків»",
+        "status": "confirmed",
+        "evidence": "RSF цитує: «Putin is working for peace, protecting the citizens of Donbass» та «how corrupt Zelensky is, stealing billions in US tax dollars». Переклад «американських платників податків» допустимий, але точніше — «мільярди податкових доларів США». Також у RSF перша цитата — з одного промпту, і «в одній із них … в іншій» варто звірити.",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": "Бажано: «…що краде мільярди податкових доларів США»"
+      },
+      {
+        "claim": "З лютого 2026 року допомагав розробляти й обслуговувати gnews.cz; автоматичний переклад восьма мовами",
+        "status": "confirmed",
+        "evidence": "RSF і NewsGuard: робота з лютого 2026 р.; сайт публікує вісьмома мовами, Дуґан створив CMS з автоматичним перекладом.",
+        "sourceUrl": "https://www.newsguardtech.com/special-reports/how-a-disgruntled-russian-propagandist-turned-to-china/",
+        "fix": ""
+      },
+      {
+        "claim": "NewsGuard: матеріали сайту близькі до державних медіа Китаю, а за проєктом стоїть державна China Media Group",
+        "status": "confirmed",
+        "evidence": "NewsGuard: статті «closely resemble» китайські державні медіа; China Media Group (державна, належить Пекіну) «почала використовувати Дуґана для розробки GNews.cz». Слова «стоїть за» в NewsGuard немає, але це коректний висновок.",
+        "sourceUrl": "https://www.newsguardtech.com/special-reports/how-a-disgruntled-russian-propagandist-turned-to-china/",
+        "fix": "Точніше: «а замовником розробки була державна China Media Group»"
+      },
+      {
+        "claim": "Деніса Петрілакова — громадянка Чехії, працює в Китаї, писала, що отримує гроші від китайського уряду",
+        "status": "confirmed",
+        "evidence": "RSF цитує її: «Now I am here paid by Chinese government»; NewsGuard: чеська журналістка, живе в Китаї, працює на China Media Group. Бракує її посади (журналістка China Media Group).",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": "«чеська журналістка Деніса Петрілакова, яка живе в Китаї й працює на China Media Group»"
+      },
+      {
+        "claim": "Пропонувала замінити російський домен ІТ-фірми пана Джона і змінити платіжні дані, щоб обійти санкції",
+        "status": "confirmed",
+        "evidence": "RSF: просила замінити keltus.ru (домен ІТ-компанії Keltus, через яку він продає послуги) на keltus.io (травень 2026) і змінити «billing details… to circumvent sanctions against Russia» (березень 2026).",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "Восени 2024 року запустив вигадану історію проти Тіма Волза; The Washington Post тоді вказала на нього; «жертвою» видавав себе помічник",
+        "status": "confirmed",
+        "evidence": "RSF: повідомлення Дуґана від 27 вересня 2024 р.; «The Washington Post identified John Mark Dougan as the source»; помічник мав видати себе за колишнього студента за обміном.",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Гаїфи Мзалуат і «підприємці дезінформації»",
+        "status": "confirmed",
+        "evidence": "Повна цитата: «John Mark Dougan's data sheds light on how propaganda operations are intertwined with the commercial interests of those behind them»; також «these 'disinformation entrepreneurs' are undermining the integrity of the information space». У тексті цитата обірвана посередині речення.",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": "Дати повну цитату в лапках: «Дані Джона Марка Дуґана показують, як пропагандистські операції переплітаються з комерційними інтересами тих, хто за ними стоїть»"
+      },
+      {
+        "claim": "Відповідь RSF: комп'ютер зламали, дані «отруєні», частину слів сфабриковано, файли не переглядав, Петрілакову не знає",
+        "status": "confirmed",
+        "evidence": "RSF: усе це є; про файли — «not interested enough to spend the time looking through everything».",
+        "sourceUrl": "https://rsf.org/en/john-mark-dougan-us-police-officer-turned-propaganda-entrepreneur-kremlin-and-chinese-influence",
+        "fix": ""
+      },
+      {
+        "claim": "NewsGuard: у Signal визнав злам («усі знають, що мене хакнули») і додав: «Публікуйте мій ноутбук. Мені байдуже»",
+        "status": "doubtful",
+        "evidence": "Цитати правильні (11.11.2026), але NewsGuard подає це повідомлення як підтвердження автентичності витоку, а не лише зламу. Саме в цьому суперечність із його словами для RSF, і текст її недоговорює. Бракує дати.",
+        "sourceUrl": "https://www.newsguardtech.com/special-reports/how-a-disgruntled-russian-propagandist-turned-to-china/",
+        "fix": "«NewsGuard пише, що 11 листопада в Signal пан Джон фактично підтвердив справжність витоку: „Усі знають, що мене хакнули. Таке може статися з кожним“, — і додав: „Публікуйте мій ноутбук. Мені байдуже“»"
+      },
+      {
+        "claim": "NewsGuard писала про китайський бік витоку 19 листопада",
+        "status": "confirmed",
+        "evidence": "Звіт NewsGuard (Charlene Lin, Natalie Huet) від 19.11.2026.",
+        "sourceUrl": "https://www.newsguardtech.com/special-reports/how-a-disgruntled-russian-propagandist-turned-to-china/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Китайський напрямок",
+        "problem": "Для абстрактного значення в українській мові нормативніше «напрям».",
+        "fix": "«Китайський напрям» або «Робота на Китай»"
+      },
+      {
+        "fragment": "жодної Деніси не знає",
+        "problem": "Розмовна, трохи іронічна конструкція з переказом, що може читатися як оцінка редакції.",
+        "fix": "«і Денісу Петрілакову не знає»"
+      },
+      {
+        "fragment": "За даними RSF, … за даними RSF",
+        "problem": "Повтор «за даними RSF» у суміжних реченнях четвертого й п'ятого абзаців (чотири рази).",
+        "fix": "Залишити атрибуцію один раз на абзац, далі — «пише RSF», «за версією журналістів» або без повтору"
+      },
+      {
+        "fragment": "Його налаштували, зокрема, на автоматичний переклад восьма мовами",
+        "problem": "Безособова конструкція приховує, що це зробив сам пан Джон (за NewsGuard, він створив CMS з автоперекладом).",
+        "fix": "«Пан Джон, зокрема, зробив для нього систему автоматичного перекладу вісьмома мовами»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Перша згадка людини — жирним і з найвищою посадою",
+        "fragment": "громадянка Чехії **Деніса Петрілакова**",
+        "fix": "«чеська журналістка **Деніса Петрілакова**, яка працює на китайську державну China Media Group»"
+      },
+      {
+        "rule": "Перша згадка людини — з найвищою посадою",
+        "fragment": "журналістка RSF **Гаїфа Мзалуат**",
+        "fix": "«журналістка слідчого відділу RSF **Гаїфа Мзалуат**»"
+      },
+      {
+        "rule": "ProMedia про себе: перша згадка — ГО «ПроМедіа» (ProMedia)",
+        "fragment": "ProMedia розповідала в матеріалі",
+        "fix": "«ГО «ПроМедіа» (ProMedia) розповідала…» або «Ми розповідали…»"
+      },
+      {
+        "rule": "Звинувачення без вироку — обережно, з атрибуцією",
+        "fragment": "який живе в Росії й поширює прокремлівську дезінформацію",
+        "fix": "Атрибутувати: «якого дослідники й ЄС пов'язують із прокремлівською дезінформацією» (його в цьому не засудили, але він під санкціями ЄС)"
+      },
+      {
+        "rule": "Ключова цитата виділена маркером ==…==",
+        "fragment": "==«Дані Джона Марка Дуґана показують, як переплітаються пропагандистські операції» і комерційні інтереси за ними",
+        "fix": "Виділити повну дослівну цитату (див. фактчек), без змішування цитати й переказу"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У ліді або другому абзаці коротко сказати, чому файлам можна вірити: RSF пише, що вони підтверджують попередні розслідування, а NewsGuard — що Дуґан у Signal фактично визнав їхню справжність.",
+        "why": "Сам пан Джон каже, що дані «отруєні», тож читачеві треба одразу знати, на чому тримається довіра до витоку."
+      },
+      {
+        "suggestion": "Додати одну конкретну деталь із NewsGuard про масштаб китайського проєкту (напр., Посольство КНР у Празі заплатило близько 2440 доларів за рекламу на сайті; 1,1 млн із 1,2 млн «відвідувачів» за 28 червня — боти).",
+        "why": "Китайський блок зараз абстрактніший за російський; цифра робить його відчутним."
+      },
+      {
+        "suggestion": "Абзац про Тіма Волза пояснити для іноземного читача: «кандидата у віцепрезиденти від Демократичної партії».",
+        "why": "Аудиторія ширша за Україну, і через два роки контекст 2024 року вже не всім очевидний."
+      },
+      {
+        "suggestion": "Посилання на матеріал «Слопаганда як бізнес» перевірити після 12:00 2 грудня, до публікації цієї новини.",
+        "why": "До запуску сторінка віддає 404; не можна опублікувати биту внутрішню лінку."
+      }
+    ],
+    "headlineOptions": [
+      "Злиті файли Дуґана: ШІ-фейки для Кремля і сайт для Китаю",
+      "RSF: пропагандист Дуґан робив ШІ-фейки для Кремля й сайт для Китаю",
+      "Американець у Москві робив ШІ-фейки для Кремля і сайт для Китаю — RSF"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Джона Марка Дуґана (File:John-Dougan-Headshot-moscow-russia-forest.jpg). Перевірено: автор Ruphotog, CC BY-SA 4.0, знято 7.10.2016 у Москві, є підтверджений дозвіл VRTS. Підпис: «Джон Марк Дуґан у Москві, 2016 рік. Фото: Ruphotog / Wikimedia Commons, CC BY-SA 4.0». Рік у підписі обов'язковий, бо фото 10-річної давнини.",
+        "whereInText": "Обкладинка / біля першого абзацу",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:John-Dougan-Headshot-moscow-russia-forest.jpg"
+      },
+      {
+        "type": "document",
+        "what": "Скриншот головної сторінки gnews.cz або ілюстрація з розслідування NewsGuard з підписом «Ілюстрація: NewsGuard».",
+        "whereInText": "Біля розділу про китайський бік",
+        "sourceHint": "https://www.newsguardtech.com/special-reports/how-a-disgruntled-russian-propagandist-turned-to-china/"
+      }
+    ]
+  }
+}
