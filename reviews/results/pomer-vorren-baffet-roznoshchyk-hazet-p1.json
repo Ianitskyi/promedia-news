@@ -1,0 +1,271 @@
+{
+  "slug": "pomer-vorren-baffet-roznoshchyk-hazet",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T20:25:52.915Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Текст добре побудований: є сильний кут, дані точні, джерела названі. Ключові факти підтверджуються: смерть 1 грудня 2026 року у 96 років (оголосила Berkshire Hathaway), декларація 1944 року, Buffalo News 1977, Omaha World-Herald 2011, 63 газети 2012 року, «toast» 2019 року, продаж Lee за 140 млн доларів, скорочення 2023 року, конкурс 2012–2017 років. Але є одна фактична неточність: частку в Washington Post Company Berkshire купила 1973 року, а не 1974-го. 1974 року Баффет лише ввійшов до ради директорів, і перебував у ній з перервою (1986 року вийшов, потім повернувся). Два твердження не мають джерела в тексті: про 2013 рік і про війну та брак дорослих чоловіків. Твердження про «трильйон доларів» через недоступну сторінку CNBC перевірити не вдалося. Вік 13 років приписано статті Fortune, де його немає. Перша згадка Баффета подана без посади. Виправлення невеликі, на 4–6 речень.",
+    "factCheck": [
+      {
+        "claim": "У вівторок, 1 грудня, у віці 96 років помер Воррен Баффет; про смерть оголосила Berkshire Hathaway",
+        "status": "confirmed",
+        "evidence": "CTV News: «Berkshire Hathaway said on Tuesday... Warren Buffett has passed away at the age of 96». Stocktitan: помер 1 грудня 2026 року, заява того ж вечора. Yahoo Finance: на момент смерті Баффет був chairman emeritus (почесним головою). Сторінку CNBC з тексту відкрити не вдалося (помилка сайту).",
+        "sourceUrl": "https://ctvnews.ca/business/article/warren-buffett-dead-at-96-berkshire-hathaway-says",
+        "fix": "Факт правильний. Варто додати посаду: почесний голова (у вересні 2026 року склав повноваження голови ради директорів, а від 1 січня 2026 року вже не був генеральним директором)."
+      },
+      {
+        "claim": "Колишня текстильна фабрика перетворилася на конгломерат вартістю понад трильйон доларів (з посиланням на CNBC)",
+        "status": "unverifiable",
+        "evidence": "Сторінка CNBC недоступна. Про текстильне походження пишуть Yahoo Finance і Stocktitan: 1965 року Баффет отримав контроль над «a struggling New England textile mill». Оцінки «понад трильйон» у доступних некрологах немає. Капіталізація Berkshire коливається біля 1 трлн доларів.",
+        "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/berkshire-hathaway-announces-death-chairman-110957677.html",
+        "fix": "Звірити цифру з CNBC. Якщо її там немає, написати «на конгломерат із капіталізацією близько трильйона доларів» або «на один із найбільших конгломератів світу». «Збудував компанію» замінити на «перетворив компанію»: Баффет не заснував Berkshire."
+      },
+      {
+        "claim": "Коли батька обрали до Конгресу, родина переїхала з Омахи до Вашингтона (Fortune)",
+        "status": "confirmed",
+        "evidence": "Fortune, 14.04.2026: «When Howard was elected to Congress», сім'я переїхала до Вашингтона.",
+        "sourceUrl": "https://fortune.com/2026/04/14/warren-buffett-first-tax-return-age-14-owed-7-dollars-irs-berkshire-hathaway-ceo-net-worth/",
+        "fix": ""
+      },
+      {
+        "claim": "13-річний Воррен почав розносити The Washington Post і Washington Times-Herald; маршрут повз шість сенаторів і суддю Верховного суду",
+        "status": "doubtful",
+        "evidence": "Перша стаття Fortune (14.04) називає Post і «now-defunct Washington Times-Herald», шість сенаторів і суддю, але віку не вказує: «a teenage Warren». Вік 13 є в іншій статті Fortune (29.04), але там газети інші: Post і Washington Star. Про шість сенаторів і суддю пише й CNBC.",
+        "sourceUrl": "https://fortune.com/2026/04/29/fortune-500-ceos-who-were-paperboys-first-job/",
+        "fix": "Склад газет залишити за першою статтею (Post і Times-Herald), а вік 13 років не прив'язувати до цього посилання. Варіант: «Там Воррен ще підлітком почав розносити…», або згадати вік 13 років окремо з посиланням на статтю від 29 квітня."
+      },
+      {
+        "claim": "Ішла війна, дорослих чоловіків у Вашингтоні бракувало, тож підліток швидко отримав кілька маршрутів",
+        "status": "unverifiable",
+        "evidence": "У жодному джерелі з тексту немає згадки про війну чи брак дорослих чоловіків як причину. Fortune (29.04) пише лише: «By 14, he had multiple routes». The Globalist згадує, що Баффет розносив газети, коли помер Рузвельт і скинули атомну бомбу.",
+        "sourceUrl": "https://fortune.com/2026/04/29/fortune-500-ceos-who-were-paperboys-first-job/",
+        "fix": "Прибрати пояснення про брак чоловіків або дати для нього джерело. Варіант: «Ішла Друга світова війна. До 14 років він мав уже кілька маршрутів…»"
+      },
+      {
+        "claim": "У 14 років заробляв 175 доларів на місяць, більше, ніж деякі вчителі, за біографією The Snowball",
+        "status": "confirmed",
+        "evidence": "Fortune (29.04): «By 14, he had multiple routes and was earning $175 a month—more than some of his teachers», з посиланням на книжку Еліс Шредер «The Snowball».",
+        "sourceUrl": "https://fortune.com/2026/04/29/fortune-500-ceos-who-were-paperboys-first-job/",
+        "fix": "Можна назвати авторку: «біографію The Snowball авторства Еліс Шредер»."
+      },
+      {
+        "claim": "1944 року подав першу декларацію: 592,5 долара доходу, 364 від газет, податок 7 доларів, у витратах велосипед",
+        "status": "confirmed",
+        "evidence": "Fortune (14.04): дохід $592.50, з нього $364 від доставки газет і $228 відсотків і дивідендів, податок $7, витрати $35 на велосипед і $10 на ремонт годинника; на момент подання йому було 14 років.",
+        "sourceUrl": "https://fortune.com/2026/04/14/warren-buffett-first-tax-return-age-14-owed-7-dollars-irs-berkshire-hathaway-ceo-net-worth/",
+        "fix": "Записати «592,50 долара». За бажанням можна додати, що решту доходу дали відсотки й дивіденди."
+      },
+      {
+        "claim": "«Розносячи газети, багато дізнаєшся про людську природу» — у розмові з виданням The Globalist",
+        "status": "confirmed",
+        "evidence": "The Globalist, 02.05.2015, автор Баррі Вуд: «You learn a lot about human nature when you deliver papers». Цитату Баффет дав Вудові особисто.",
+        "sourceUrl": "https://www.theglobalist.com/warren-buffetts-reflections-on-delivering-papers/",
+        "fix": "Точніше: «розповідав Баффет 2015 року журналістові Баррі Вуду для The Globalist»."
+      },
+      {
+        "claim": "1974 року Баффет купив 12% акцій The Washington Post",
+        "status": "wrong",
+        "evidence": "The New Republic справді пише «12 percent stake... in 1974», але це неточно. NBC Washington (2011): Баффет «bought Berkshire's stake in the Post Co. in 1973 for $10.6 million» і «first joined the Post's board in 1974». Купувала Berkshire, і купувала акції Washington Post Company, а не газети.",
+        "sourceUrl": "https://www.nbcwashington.com/local/warren-buffett-leaving-washington-post-board/1896990/",
+        "fix": "«1973 року Berkshire купила великий пакет акцій компанії The Washington Post Company, а 1974-го Баффет увійшов до ради директорів…»"
+      },
+      {
+        "claim": "Став порадником видавчині Кетрін Грем і до 2011 року входив до ради директорів",
+        "status": "doubtful",
+        "evidence": "TNR: «mentor» Кетрін Грем, «would remain on the Post's board until 2011». NBC Washington: 1986 року він вийшов із ради (через угоду Capital Cities/ABC), згодом повернувся, 2011 року вийшов остаточно. Отже, з 1974 до 2011 року він був у раді з перервою.",
+        "sourceUrl": "https://www.nbcwashington.com/local/warren-buffett-leaving-washington-post-board/1896990/",
+        "fix": "«…став наставником видавчині Кетрін Грем і з перервою до 2011 року входив до ради директорів компанії, якій належала газета, що він колись розносив»."
+      },
+      {
+        "claim": "1977 року власники The Buffalo News запропонували газету Washington Post, там відмовилися, і Баффет купив її сам",
+        "status": "confirmed",
+        "evidence": "Poynter (Рік Едмондс, 29.01.2020): «Family owners shopped the paper to The Post. They passed, but Buffett then bought it for himself.» TNR підтверджує рік 1977.",
+        "sourceUrl": "https://www.poynter.org/?p=718501",
+        "fix": "«власники-родина» або «родина власників»; «Washington Post» → «The Washington Post»."
+      },
+      {
+        "claim": "Коли 2013 року Post виставили на продаж, він думав купити й її, але газета дісталася Джеффу Безосу",
+        "status": "doubtful",
+        "evidence": "Посилання поряд (TNR, Poynter 2020) цього не підтверджують. За AP/CBS News (23.10.2013), Баффет сказав Fortune, що лише ненадовго розглядав купівлю, бо не хотів обтяжувати наступного CEO Berkshire і своїх дітей міською газетою. Самі по собі факти правильні, але в тексті вони без джерела, і «думав купити» перебільшує.",
+        "sourceUrl": "https://www.cbsnews.com/news/buffett-says-he-passed-on-buying-washington-post/",
+        "fix": "«Коли 2013 року родина Грем продавала Post, Баффет ненадовго розглядав купівлю, але відмовився: не хотів залишати наступникові в Berkshire міську газету, розповідав він журналу Fortune. Газету купив засновник Amazon Джефф Безос.» (з посиланням на Fortune або CBS)"
+      },
+      {
+        "claim": "2011 року купив Omaha World-Herald, 2012-го — ще 63 місцеві видання",
+        "status": "confirmed",
+        "evidence": "TNR: World-Herald «a year earlier» до купівлі 63 газет 2012 року. Nieman Lab: «bought 63 newspapers from Media General» за 142 млн доларів.",
+        "sourceUrl": "https://www.niemanlab.org/2020/01/turns-out-warren-buffett-wont-be-the-billionaire-who-saves-newspapers-either/",
+        "fix": "Можна уточнити: «63 видання медіакомпанії Media General за 142 мільйони доларів»."
+      },
+      {
+        "claim": "Приказка серед журналістів: газети не можуть бути таким уже поганим бізнесом, якщо в них вкладає найрозумніший інвестор світу",
+        "status": "confirmed",
+        "evidence": "Nieman Lab: «Newspapers can't be that terrible of a business if Warren Buffett, the smartest investor in the world, wants in.»",
+        "sourceUrl": "https://www.niemanlab.org/2020/01/turns-out-warren-buffett-wont-be-the-billionaire-who-saves-newspapers-either/",
+        "fix": ""
+      },
+      {
+        "claim": "2019 року назвав більшість газет приреченими, винятки — NYT, WSJ, Post",
+        "status": "confirmed",
+        "evidence": "Nieman Lab: «By April 2019... most of the industry was \"toast\"». Poynter (30.01.2020): винятки — «The New York Times, The Washington Post and The Wall Street Journal».",
+        "sourceUrl": "https://poynter.org/?p=718713",
+        "fix": "Можна дати дослівно: «більшості газет кінець» («toast»), «вони зникнуть»."
+      },
+      {
+        "claim": "У січні 2020 року Berkshire продала 30 щоденних газет разом із The Buffalo News компанії Lee Enterprises за 140 мільйонів доларів",
+        "status": "confirmed",
+        "evidence": "Прес-реліз Lee: угода «adds 31 local daily news publications», тобто 30 щоденних газет BH Media і The Buffalo News, плюс понад 49 тижневиків; ціна 140 млн доларів готівкою. Форма 8-K: угоду підписано 29 січня 2020 року (130 млн за BH Media і 10 млн за Buffalo News). У Poynter стоїть «30 newspapers».",
+        "sourceUrl": "https://investors.lee.net/node/14856",
+        "fix": "Можна уточнити: «понад 30 щоденних газет і десятки тижневиків»."
+      },
+      {
+        "claim": "Nieman Lab підсумував: Баффет не стане мільярдером, який урятує газети",
+        "status": "confirmed",
+        "evidence": "Заголовок Nieman Lab: «Turns out Warren Buffett won't be the billionaire who saves newspapers either». У ньому є «either», тобто «теж».",
+        "sourceUrl": "https://www.niemanlab.org/2020/01/turns-out-warren-buffett-wont-be-the-billionaire-who-saves-newspapers-either/",
+        "fix": "«…що й Баффет не стане мільярдером, який урятує газети»."
+      },
+      {
+        "claim": "Lee скорочувала The Buffalo News, яку називали перлиною імперії Баффета (Poynter 2023)",
+        "status": "confirmed",
+        "evidence": "Poynter, Анджела Фу, 20.04.2023: заголовок «The Buffalo News was the crown jewel of Warren Buffett's news empire». Lee вимагала скоротити бюджет редакції на 1 млн доларів; закрито дизайн-відділ і друкарню, друк перенесено до Клівленда (близько 160 робочих місць).",
+        "sourceUrl": "https://www.poynter.org/business-work/2023/buffalo-news-owner-lee-enterprises-cuts-layoffs-outsourcing-berkshire-hathaway/",
+        "fix": "Додати конкретику: скорочення бюджету редакції на мільйон доларів, перенесення друку до Клівленда."
+      },
+      {
+        "claim": "У 2012–2017 роках на зборах акціонерів влаштовував конкурс із метання газет (CNBC)",
+        "status": "confirmed",
+        "evidence": "CNBC: «From 2012 to 2017, Buffett paid homage to his past with a newspaper-throwing contest»; 2012 року брав участь Білл Гейтс.",
+        "sourceUrl": "https://www.cnbc.com/id/105292911",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "газети не можуть бути таким уже поганим бізнесом, якщо в них вкладає найрозумніший інвестор світу",
+        "likelySource": "Nieman Lab, 2020",
+        "kind": "close_paraphrase",
+        "fix": "Атрибуцію подано, тож це не плагіат. Краще оформити як цитату в лапках («…» — так це формулювали журналісти, пише Nieman Lab)."
+      },
+      {
+        "fragment": "У 14 років він заробляв 175 доларів на місяць — більше, ніж деякі його вчителі",
+        "likelySource": "Fortune, 29.04.2026",
+        "kind": "close_paraphrase",
+        "fix": "Атрибуція є, це допустимо. Можна лишити."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Мільярдер, який збудував компанію Berkshire Hathaway",
+        "problem": "Неточно: Баффет не засновував компанію, а перетворив її. Друге речення ліду повторює «газет…» з першого.",
+        "fix": "«Мільярдер, який перетворив Berkshire Hathaway на одну з найбільших компаній світу, починав рознощиком газет»"
+      },
+      {
+        "fragment": "став порадником видавчині",
+        "problem": "«Порадник» звучить книжно, і в джерелі стоїть «mentor».",
+        "fix": "«став наставником і радником видавчині»"
+      },
+      {
+        "fragment": "Nieman Lab підсумував угоду так",
+        "problem": "Рід: Lab — лабораторія; до того ж зник відтінок «either».",
+        "fix": "«Видання Nieman Lab підсумувало угоду так: виявилося, що й Баффет не стане мільярдером, який урятує газети»"
+      },
+      {
+        "fragment": "Новий власник скорочував і The Buffalo News",
+        "problem": "Розмито: незрозуміло, що саме скорочували.",
+        "fix": "«Новий власник урізав і The Buffalo News, яку називали перлиною газетної імперії Баффета: скоротив бюджет редакції на мільйон доларів, закрив друкарню й переніс друк до Клівленда, писав Poynter 2023 року»"
+      },
+      {
+        "fragment": "Коли 2013 року Post виставили на продаж, він думав купити й її",
+        "problem": "Розмовне «думав купити», і бракує джерела.",
+        "fix": "Див. правку у фактчекінгу (ненадовго розглядав купівлю, з посиланням на Fortune або AP)."
+      },
+      {
+        "fragment": "із 592,5 долара доходу",
+        "problem": "Суму в доларах і центах краще писати з двома знаками.",
+        "fix": "«із 592,50 долара доходу»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "При першій згадці — ім'я та прізвище жирним і з найвищою посадою",
+        "fragment": "помер американський інвестор **Воррен Баффет**",
+        "fix": "«помер американський інвестор, почесний голова й багаторічний генеральний директор Berkshire Hathaway **Воррен Баффет**»"
+      },
+      {
+        "rule": "Далі — «пан + ім'я»",
+        "fragment": "Баффет (повторно в усьому тексті)",
+        "fix": "За правилом далі пишемо «пан Воррен». Якщо редактор вирішить, що для некролога світової постаті доречне прізвище, це варто свідомо погодити з ним."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням на ньому; кожне твердження має джерело",
+        "fragment": "Коли 2013 року Post виставили на продаж…",
+        "fix": "Додати атрибуцію: «розповідав Баффет журналу Fortune» з посиланням."
+      },
+      {
+        "rule": "Медіа з латинським брендом пишемо як на логотипі",
+        "fragment": "запропонували свою газету Washington Post",
+        "fix": "«The Washington Post» (або «видавцеві The Washington Post»)"
+      },
+      {
+        "rule": "Не приписувати джерелу того, чого в ньому немає",
+        "fragment": "Там 13-річний Воррен почав розносити… пише Fortune",
+        "fix": "У статті Fortune від 14.04, на яку стоїть посилання, віку 13 років немає. Або прибрати вік, або послатися на статтю від 29.04."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У першому абзаці назвати посаду й масштаб (почесний голова Berkshire Hathaway, одна з найбагатших людей світу), а газетний кут дати другим реченням.",
+        "why": "Читач за межами США та фінансової сфери має одразу зрозуміти, хто помер."
+      },
+      {
+        "suggestion": "Коротко пояснити, що таке Lee Enterprises (одна з найбільших мереж місцевих газет у США).",
+        "why": "Аудиторія міжнародна і може не знати цієї назви."
+      },
+      {
+        "suggestion": "Додати одне речення про те, чому Баффет вважав місцеві газети цінними: вони були головним джерелом новин для своїх громад.",
+        "why": "Так арка «вклав — розчарувався — продав» стає зрозумілішою для читачів «медіа про медіа»."
+      },
+      {
+        "suggestion": "Розділ «Власник» почати з 1973 року (купівля частки), а не з 1974-го.",
+        "why": "Так буде правильна хронологія."
+      }
+    ],
+    "headlineOptions": [
+      "Помер Воррен Баффет — рознощик газет, який став їхнім власником і відмовився від них",
+      "Помер Воррен Баффет. Він починав рознощиком The Washington Post, а закінчив тим, що продав усі свої газети",
+      "Від рознощика до газетного магната: помер Воррен Баффет, який розчарувався в газетному бізнесі",
+      "Помер Воррен Баффет — інвестор, який купив понад 60 газет, а потім назвав галузь приреченою"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Воррена Баффета (обкладинка)",
+        "whereInText": "Обкладинка / перший абзац",
+        "sourceHint": "Wikimedia Commons, категорія Warren Buffett, вільні ліцензії CC BY/CC BY-SA, з підписом автора"
+      },
+      {
+        "type": "photo",
+        "what": "Конкурс із метання газет на зборах акціонерів Berkshire (наприклад, 2012 року з Біллом Гейтсом)",
+        "whereInText": "Останній абзац",
+        "sourceHint": "Фото з CNBC або агенцій лише з дозволом. Можна пошукати вільні фото зборів Berkshire на Wikimedia Commons чи Flickr (CC)."
+      },
+      {
+        "type": "photo",
+        "what": "Кетрін Грем",
+        "whereInText": "Розділ «Власник»",
+        "sourceHint": "Wikimedia Commons (зокрема фото з фондів Бібліотеки Конгресу або державних установ США в суспільному надбанні)"
+      },
+      {
+        "type": "document",
+        "what": "Перша податкова декларація Баффета 1944 року",
+        "whereInText": "Абзац про декларацію",
+        "sourceHint": "Лише якщо є відкрите зображення з підписом джерела. Інакше не ставити."
+      }
+    ]
+  }
+}
