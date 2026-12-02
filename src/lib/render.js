@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "кіно": "film",
   "відеоподкасти": "video podcasts",
   "Громадське радіо": "Hromadske Radio",
   "гендерна рівність": "gender equality",
@@ -348,6 +349,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "кіно": "kino",
   "відеоподкасти": "videopodkastlar",
   "Громадське радіо": "Hromadske Radio",
   "гендерна рівність": "gender musaviyligi",
@@ -616,6 +618,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "кіно": "Film",
   "відеоподкасти": "Videopodcasts",
   "Громадське радіо": "Hromadske Radio",
   "гендерна рівність": "Geschlechtergerechtigkeit",
@@ -736,6 +739,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "кіно": "film",
   "відеоподкасти": "wideopodcasty",
   "Громадське радіо": "Hromadske Radio",
   "гендерна рівність": "równość płci",
@@ -817,6 +821,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "кіно": "cinéma",
   "відеоподкасти": "podcasts vidéo",
   "Громадське радіо": "Hromadske Radio",
   "гендерна рівність": "égalité des genres",

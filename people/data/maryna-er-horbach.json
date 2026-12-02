@@ -1,0 +1,44 @@
+{
+ "slug": "maryna-er-horbach",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Марина Ер Горбач",
+  "en": "Maryna Er Gorbach"
+ },
+ "sort": {
+  "uk": "Ер Горбач Марина",
+  "en": "Er Gorbach Maryna"
+ },
+ "aliases": ["Марина Горбач"],
+ "role": {
+  "uk": "українська кінорежисерка й сценаристка, авторка фільмів «Клондайк» і «Ротація»",
+  "en": "Ukrainian film director and screenwriter, maker of Klondike and Rotation"
+ },
+ "summary": {
+  "uk": "Українська кінорежисерка й сценаристка. Її фільм «Клондайк» (2022) отримав нагороду за режисуру на фестивалі «Санденс» і був українським претендентом на «Оскар».",
+  "en": "Ukrainian film director and screenwriter. Her film Klondike (2022) won the directing award at Sundance and was Ukraine's Oscar submission."
+ },
+ "bio": {
+  "uk": "Марина Ер Горбач навчалася в Київському національному університеті театру, кіно і телебачення імені І. К. Карпенка-Карого та в Майстерській школі кінорежисури Анджея Вайди. Вона членкиня Європейської кіноакадемії. Перші фільми — «Люби мене» (2013) і «Омар і ми» (2019) — зняла разом з чоловіком, турецьким режисером і продюсером Мехметом Багадиром Ером.\n\n«Клондайк» (2022) — перший фільм, який вона написала й зняла самостійно. Він розповідає про родину на Донеччині, яка опинилася в епіцентрі збиття малайзійського «Боїнга» MH17 2014 року. На фестивалі «Санденс» стрічка принесла їй нагороду за найкращу режисуру в міжнародному ігровому конкурсі, на Берлінському кінофестивалі отримала приз екуменічного журі секції «Панорама», а згодом стала українським претендентом на «Оскар».\n\n2026 року на Міжнародному кінофестивалі в Роттердамі відбулася прем'єра її короткого фільму «Ротація» про українку, яка пішла до війська. Фільм зняли в межах програми The Displacement Film Fund, яку започаткувала акторка Кейт Бланшетт. У листопаді 2026 року журнал The New Yorker виклав «Ротацію» у вільний доступ на своєму YouTube-каналі.",
+  "en": "Maryna Er Gorbach studied at the Karpenko-Kary National University of Theatre, Cinema and Television in Kyiv and at the Andrzej Wajda Master School of Film Directing. She is a member of the European Film Academy. She co-directed her early films, Love Me (2013) and Omar and Us (2019), with her husband, the Turkish director and producer Mehmet Bahadır Er.\n\nKlondike (2022) was the first film she wrote and directed on her own. It follows a family in Ukraine's Donetsk region caught at the centre of the downing of Malaysia Airlines flight MH17 in 2014. It won her the Directing Award in the World Cinema Dramatic Competition at Sundance, received the Ecumenical Jury Prize in the Berlinale's Panorama section and became Ukraine's Oscar submission.\n\nIn 2026 her short film Rotation, about a Ukrainian woman who joins the army, premiered at the International Film Festival Rotterdam. It was made under The Displacement Film Fund, launched by the actor Cate Blanchett. In November 2026 The New Yorker released Rotation for free on its YouTube channel."
+ },
+ "facts": [
+  ["Фах", "кінорежисерка, сценаристка"],
+  ["Відомі фільми", "«Клондайк» (2022), «Ротація» (2026)"]
+ ],
+ "photo": {
+  "wiki": ["en:Maryna Er Gorbach"],
+  "check": ["Gorbach"]
+ },
+ "sources": [
+  {"title": "IFFR: Maryna Er Gorbach", "url": "https://iffr.com/en/person/maryna-gorbach"},
+  {"title": "IFFR: Rotation", "url": "https://iffr.com/en/iffr/2026/films/rotation"},
+  {"title": "Sundance Institute: Klondike", "url": "https://history.sundance.org/project/21960"},
+  {"title": "Screen Daily: Klondike is a woman's perspective of war", "url": "https://screendaily.com/features/klondike-is-a-womans-perspective-of-war-says-director-maryna-er-gorbach/5177288.article"},
+  {"title": "LB.ua: The New Yorker releases Maryna Er Gorbach's short film Rotation online", "url": "https://en.lb.ua/news/2026/12/01/52318_new_yorker_releases_maryna_er.html"},
+  {"title": "ProMedia: The New Yorker виклав у вільний доступ фільм про українку, яка пішла до війська", "url": "https://news.promedia.report/article/the-new-yorker-vyklav-u-vilnyi-dostup-film-pro-ukrainku-yaka-pishla-do-viiska"}
+ ],
+ "updated": "2026-12-02"
+}

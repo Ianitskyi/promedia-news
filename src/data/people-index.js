@@ -3971,6 +3971,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maryna-er-horbach",
+    "tag": "Марина Ер Горбач",
+    "aliases": [
+      "Марина Горбач"
+    ],
+    "name": {
+      "uk": "Марина Ер Горбач",
+      "en": "Maryna Er Gorbach"
+    },
+    "role": {
+      "uk": "українська кінорежисерка й сценаристка, авторка фільмів «Клондайк» і «Ротація»",
+      "en": "Ukrainian film director and screenwriter, maker of Klondike and Rotation"
+    },
+    "summary": {
+      "uk": "Українська кінорежисерка й сценаристка. Її фільм «Клондайк» (2022) отримав нагороду за режисуру на фестивалі «Санденс» і був українським претендентом на «Оскар».",
+      "en": "Ukrainian film director and screenwriter. Her film Klondike (2022) won the directing award at Sundance and was Ukraine's Oscar submission."
+    }
+  },
+  {
     "slug": "maryna-synhaivska",
     "tag": "Марина Сингаївська",
     "aliases": [],
