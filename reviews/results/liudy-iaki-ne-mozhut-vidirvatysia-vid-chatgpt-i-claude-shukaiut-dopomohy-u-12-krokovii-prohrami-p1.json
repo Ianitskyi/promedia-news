@@ -1,0 +1,14 @@
+{
+  "slug": "liudy-iaki-ne-mozhut-vidirvatysia-vid-chatgpt-i-claude-shukaiut-dopomohy-u-12-krokovii-prohrami",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI reviewer unavailable; independent Claude agent reviewed the Ukrainian draft; facts later checked against the WIRED page PDF supplied by Andrii Ianitskyi",
+  "reviewedAt": "2026-12-02T07:35:00.000Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти й цитата підтверджені. Виправлено: стать автора фрази про «нову хвилю ШІ» невідома; репортаж від першої особи — «автор побував»; терапія і сімейне консультування; посади Дарії Кусс і Марка Гріффітса; назва Ноттінгемського Трентського університету; уточнення про МКХ; «Джозефіна» без «пані»; обережніший заголовок; «виявило зв'язок»; повернення героїні до програми. Усі правки внесено.",
+    "factCheck": []
+  }
+}

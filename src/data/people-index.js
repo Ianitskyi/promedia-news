@@ -5444,6 +5444,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sam-cunningham",
+    "tag": "Сем Каннінгем",
+    "aliases": [],
+    "name": {
+      "uk": "Сем Каннінгем",
+      "en": "Sam Cunningham"
+    },
+    "role": {
+      "uk": "журналіст-фрилансер, автор The Guardian, The Observer і The Times",
+      "en": "freelance journalist writing for The Guardian, The Observer and The Times"
+    },
+    "summary": {
+      "uk": "Журналіст-фрилансер, автор репортажу WIRED про людей, які шукають допомоги через нав'язливе спілкування з чат-ботами.",
+      "en": "Freelance journalist who wrote a WIRED report on people seeking help for compulsive chatbot use."
+    }
+  },
+  {
     "slug": "serhii-yefremov",
     "tag": "Сергій Єфремов",
     "aliases": [],

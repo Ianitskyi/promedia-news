@@ -1,0 +1,18 @@
+{
+  "slug": "sam-cunningham",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {"uk": "Сем Каннінгем", "en": "Sam Cunningham"},
+  "sort": {"uk": "Каннінгем Сем", "en": "Cunningham Sam"},
+  "aliases": [],
+  "role": {"uk": "журналіст-фрилансер, автор The Guardian, The Observer і The Times", "en": "freelance journalist writing for The Guardian, The Observer and The Times"},
+  "summary": {"uk": "Журналіст-фрилансер, автор репортажу WIRED про людей, які шукають допомоги через нав'язливе спілкування з чат-ботами.", "en": "Freelance journalist who wrote a WIRED report on people seeking help for compulsive chatbot use."},
+  "bio": {"uk": "Сем Каннінгем — журналіст-фрилансер, який пише для The Guardian, The Observer і The Times. Його інтерв'ю, розслідування й репортажі потрапляли до коротких списків кількох британських національних журналістських премій.\n\n30 листопада 2026 року WIRED опублікував його репортаж «Як дружити з власним наркодилером: Анонімні алкоголіки для ШІ» про людей, які через нав'язливе спілкування з чат-ботами ChatGPT і Claude приходять до спільноти «Анонімні інтернет- і технозалежні»."},
+  "facts": [["Сфера", "репортажі, інтерв'ю, розслідування"], ["Видання", "The Guardian, The Observer, The Times, WIRED"]],
+  "sources": [
+    {"title": "WIRED: ‘Like Being Friends With Your Drug Dealer’: Inside AA for AI", "url": "https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/"},
+    {"title": "«Як дружити з власним наркодилером»: люди, які не можуть відірватися від ChatGPT і Claude, шукають допомоги у 12-кроковій програмі", "url": "https://news.promedia.report/article/liudy-iaki-ne-mozhut-vidirvatysia-vid-chatgpt-i-claude-shukaiut-dopomohy-u-12-krokovii-prohrami"}
+  ],
+  "updated": "2026-12-02"
+}
