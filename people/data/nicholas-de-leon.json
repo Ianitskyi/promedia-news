@@ -1,0 +1,60 @@
+{
+  "slug": "nicholas-de-leon",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ніколас Де Леон",
+    "en": "Nicholas De Leon"
+  },
+  "sort": {
+    "uk": "Де Леон Ніколас",
+    "en": "De Leon Nicholas"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "технологічний журналіст, засновник Tucson Daily Brief",
+    "en": "Technology journalist, founder of Tucson Daily Brief"
+  },
+  "summary": {
+    "uk": "Американський технологічний журналіст, який створив місцевий новинний сайт Tucson Daily Brief на основі штучного інтелекту.",
+    "en": "American technology journalist who built the AI-powered local news site Tucson Daily Brief."
+  },
+  "bio": {
+    "uk": "Ніколас Де Леон — американський технологічний журналіст із понад 20-річним досвідом. З 2017 року він старший автор технологічного відділу Consumer Reports, а до того працював редактором у Vice Motherboard, Circa, The Daily (News Corp.) і TechCrunch. Навчався в Нью-Йоркському університеті.\n\nЯк побічний проєкт він створив Tucson Daily Brief — безкоштовний сайт місцевих новин для американського міста Тусон в Аризоні. Сайт збирає новини місцевих медіа та за допомогою ШІ розшифровує й підсумовує засідання міської ради; чутливіші матеріали пан Ніколас перевіряє сам.",
+    "en": "Nicholas De Leon is an American technology journalist with more than 20 years of experience. Since 2017 he has been a senior writer on the electronics team at Consumer Reports; before that he was an editor at Vice Motherboard, Circa, The Daily (News Corp.) and TechCrunch. He studied at New York University.\n\nAs a side project he built Tucson Daily Brief, a free local news site for Tucson, Arizona. It aggregates local outlets' news and uses AI to transcribe and summarise city council meetings; Mr De Leon checks the more sensitive stories himself."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Consumer Reports, Tucson Daily Brief"
+    ],
+    [
+      "Місто",
+      "Тусон"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Consumer Reports: Nicholas De Leon",
+      "url": "https://www.consumerreports.org/about-us/our-people/our-experts/nicholas-deleon/"
+    },
+    {
+      "title": "KGUN 9: Catalina man uses AI, journalism skills to create free Tucson news site",
+      "url": "https://www.kgun9.com/news/community-inspired-journalism/oro-valley/catalina-man-uses-ai-journalism-skills-to-create-free-tucson-news-site-linking-local-news-organizations"
+    },
+    {
+      "title": "TWiT: Building an AI-driven local newspaper",
+      "url": "https://twit.tv/posts/tech/building-ai-driven-local-newspaper-lessons-tucson"
+    },
+    {
+      "title": "Nieman Lab / Reuters Institute: Inside the rise of AI-native newsrooms run by autonomous agents",
+      "url": "https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/"
+    },
+    {
+      "title": "ProMedia: Редакції без журналістів: як працюють медіа на ШІ-агентах",
+      "url": "https://news.promedia.report/article/redaktsii-bez-zhurnalistiv-yak-pratsiuiut-media-na-shi-ahentakh"
+    }
+  ],
+  "updated": "2026-12-02"
+}

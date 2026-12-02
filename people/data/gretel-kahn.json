@@ -1,0 +1,62 @@
+{
+  "slug": "gretel-kahn",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ґретел Кан",
+    "en": "Gretel Kahn"
+  },
+  "sort": {
+    "uk": "Кан Ґретел",
+    "en": "Kahn Gretel"
+  },
+  "aliases": [
+    "Гретел Кан"
+  ],
+  "role": {
+    "uk": "журналістка Інституту Reuters з вивчення журналістики",
+    "en": "Journalist at the Reuters Institute for the Study of Journalism"
+  },
+  "summary": {
+    "uk": "Панамська журналістка, яка пише про майбутнє журналістики для Інституту Reuters з вивчення журналістики при Оксфордському університеті.",
+    "en": "Panamanian journalist who writes about the future of journalism for the Reuters Institute for the Study of Journalism at the University of Oxford."
+  },
+  "bio": {
+    "uk": "Ґретел Кан — панамська журналістка, яка працює в редакційній команді Інституту Reuters з вивчення журналістики при Оксфордському університеті. Вона пише й редагує матеріали та розсилки інституту англійською та іспанською мовами — про штучний інтелект у медіа, фрилансерів, жінок-журналісток, які будують власну аудиторію онлайн, і журналістику в умовах війни.\n\nДо цього вона працювала в Канадській телерадіомовній корпорації (CBC) у Монреалі, де висвітлювала щоденні новини для радіо та сайту. 2024 року вела подкаст Оксфордського університету «AI and the Future of Audio» про штучний інтелект в аудіо.\n\n1 грудня 2026 року Nieman Lab передрукував її матеріал про редакції, у яких новини пишуть ШІ-агенти.",
+    "en": "Gretel Kahn is a Panamanian journalist on the editorial team of the Reuters Institute for the Study of Journalism at the University of Oxford. She writes and edits the institute's articles and newsletters in English and Spanish — on AI in the media, freelancing, women journalists building their own online audiences and journalism in wartime.\n\nShe previously worked for the Canadian Broadcasting Corporation (CBC) in Montreal, covering daily news for radio and web. In 2024 she hosted the University of Oxford podcast AI and the Future of Audio.\n\nOn 1 December 2026 Nieman Lab republished her piece on newsrooms where AI agents write the news."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Reuters Institute"
+    ],
+    [
+      "Місто",
+      "Оксфорд"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reuters Institute: Gretel Kahn",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/people/gretel-kahn"
+    },
+    {
+      "title": "Reuters Institute: About our editorial team",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/editorial"
+    },
+    {
+      "title": "Oxford Podcasts: Gretel Kahn",
+      "url": "https://podcasts.ox.ac.uk/people/gretel-kahn"
+    },
+    {
+      "title": "Nieman Lab / Reuters Institute: Inside the rise of AI-native newsrooms run by autonomous agents",
+      "url": "https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/"
+    },
+    {
+      "title": "ProMedia: Редакції без журналістів: як працюють медіа на ШІ-агентах",
+      "url": "https://news.promedia.report/article/redaktsii-bez-zhurnalistiv-yak-pratsiuiut-media-na-shi-ahentakh"
+    }
+  ],
+  "updated": "2026-12-02"
+}

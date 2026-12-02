@@ -1,0 +1,56 @@
+{
+  "slug": "olivier-robichaud",
+  "group": "intl",
+  "country": "Канада",
+  "kind": "journalist",
+  "name": {
+    "uk": "Олів'є Робішо",
+    "en": "Olivier Robichaud"
+  },
+  "sort": {
+    "uk": "Робішо Олів'є",
+    "en": "Robichaud Olivier"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "головний редактор Journal Métro",
+    "en": "Editor-in-chief of Journal Métro"
+  },
+  "summary": {
+    "uk": "Канадський журналіст із Монреаля, головний редактор перезапущеного Journal Métro, де ШІ готує чернетки, а він перевіряє кожну.",
+    "en": "Canadian journalist from Montreal, editor-in-chief of the relaunched Journal Métro, where AI drafts stories and he checks each one."
+  },
+  "bio": {
+    "uk": "Олів'є Робішо — канадський журналіст, усю кар'єру працює в місцевих медіа Монреаля. Спеціалізується на міській політиці, судах і цифровій журналістиці. Висвітлював міську політику для газети 24 Heures і HuffPost Québec.\n\nУ 2019–2022 роках був директором з інформації франкомовної газети Métro. 2023 року її видавець Métro Media збанкрутував. У 2023–2025 роках пан Олів'є консультував місцеві медіа щодо цифрової трансформації й запустив на Substack розсилку про медіа «Le gars qui parle des médias».\n\nЗ вересня 2025 року він головний редактор перезапущеного Journal Métro і його єдиний штатний працівник: ШІ готує чернетки, а він перевіряє факти й ухвалює рішення про публікацію.",
+    "en": "Olivier Robichaud is a Canadian journalist who has spent his whole career in Montreal's local media. He specialises in municipal politics, the courts and digital journalism, and covered city politics for 24 Heures and HuffPost Québec.\n\nFrom 2019 to 2022 he was news director of the French-language newspaper Métro. In 2023 its publisher, Métro Media, went bankrupt. From 2023 to 2025 Mr Robichaud advised local media on digital transition and launched the Substack newsletter Le gars qui parle des médias.\n\nSince September 2025 he has been editor-in-chief of the relaunched Journal Métro and its only staff member: AI prepares drafts, and he checks the facts and decides what gets published."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Journal Métro"
+    ],
+    [
+      "Місто",
+      "Монреаль"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Journal Métro: Olivier Robichaud",
+      "url": "https://journalmetro.com/auteur/orobichaud/"
+    },
+    {
+      "title": "Journal Métro: Politique d'utilisation de l'IA",
+      "url": "https://journalmetro.com/wp-content/uploads/2025/09/Politique-dutilisation-de-lIA-Journal-Metro.pdf"
+    },
+    {
+      "title": "Nieman Lab / Reuters Institute: Inside the rise of AI-native newsrooms run by autonomous agents",
+      "url": "https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/"
+    },
+    {
+      "title": "ProMedia: Редакції без журналістів: як працюють медіа на ШІ-агентах",
+      "url": "https://news.promedia.report/article/redaktsii-bez-zhurnalistiv-yak-pratsiuiut-media-na-shi-ahentakh"
+    }
+  ],
+  "updated": "2026-12-02"
+}

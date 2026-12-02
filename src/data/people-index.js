@@ -1632,6 +1632,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "gretel-kahn",
+    "tag": "Ґретел Кан",
+    "aliases": [
+      "Гретел Кан"
+    ],
+    "name": {
+      "uk": "Ґретел Кан",
+      "en": "Gretel Kahn"
+    },
+    "role": {
+      "uk": "журналістка Інституту Reuters з вивчення журналістики",
+      "en": "Journalist at the Reuters Institute for the Study of Journalism"
+    },
+    "summary": {
+      "uk": "Панамська журналістка, яка пише про майбутнє журналістики для Інституту Reuters з вивчення журналістики при Оксфордському університеті.",
+      "en": "Panamanian journalist who writes about the future of journalism for the Reuters Institute for the Study of Journalism at the University of Oxford."
+    }
+  },
+  {
     "slug": "dag-idar-tryggestad",
     "tag": "Даг Ідар Трюггестад",
     "aliases": [
@@ -4382,6 +4401,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nicholas-de-leon",
+    "tag": "Ніколас Де Леон",
+    "aliases": [],
+    "name": {
+      "uk": "Ніколас Де Леон",
+      "en": "Nicholas De Leon"
+    },
+    "role": {
+      "uk": "технологічний журналіст, засновник Tucson Daily Brief",
+      "en": "Technology journalist, founder of Tucson Daily Brief"
+    },
+    "summary": {
+      "uk": "Американський технологічний журналіст, який створив місцевий новинний сайт Tucson Daily Brief на основі штучного інтелекту.",
+      "en": "American technology journalist who built the AI-powered local news site Tucson Daily Brief."
+    }
+  },
+  {
     "slug": "nozomi-imai",
     "tag": "Нодзомі Імаї",
     "aliases": [
@@ -4713,6 +4749,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olivier-robichaud",
+    "tag": "Олів'є Робішо",
+    "aliases": [],
+    "name": {
+      "uk": "Олів'є Робішо",
+      "en": "Olivier Robichaud"
+    },
+    "role": {
+      "uk": "головний редактор Journal Métro",
+      "en": "Editor-in-chief of Journal Métro"
+    },
+    "summary": {
+      "uk": "Канадський журналіст із Монреаля, головний редактор перезапущеного Journal Métro, де ШІ готує чернетки, а він перевіряє кожну.",
+      "en": "Canadian journalist from Montreal, editor-in-chief of the relaunched Journal Métro, where AI drafts stories and he checks each one."
+    }
+  },
+  {
     "slug": "olha-myrovych",
     "tag": "Ольга Мирович",
     "aliases": [
@@ -4953,6 +5006,23 @@ export const PEOPLE = [
       "uk": "Працює в коледжі медіа та зв'язків із громадськістю Університету Ліва в Абу-Дабі.",
       "en": "Works at the Media and Public Relations College of Liwa University in Abu Dhabi.",
       "de": "Arbeitet am College für Medien und Öffentlichkeitsarbeit der Liwa University in Abu Dhabi."
+    }
+  },
+  {
+    "slug": "ryan-merket",
+    "tag": "Раян Меркет",
+    "aliases": [],
+    "name": {
+      "uk": "Раян Меркет",
+      "en": "Ryan Merket"
+    },
+    "role": {
+      "uk": "засновник і головний редактор RuntimeWire",
+      "en": "Founder and editor-in-chief of RuntimeWire"
+    },
+    "summary": {
+      "uk": "Американський технолог і підприємець, засновник ШІ-редакції RuntimeWire, яка пише про економіку штучного інтелекту.",
+      "en": "American technologist and entrepreneur, founder of the AI newsroom RuntimeWire, which covers the AI economy."
     }
   },
   {

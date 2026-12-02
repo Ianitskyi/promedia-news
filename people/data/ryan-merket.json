@@ -1,0 +1,56 @@
+{
+  "slug": "ryan-merket",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Раян Меркет",
+    "en": "Ryan Merket"
+  },
+  "sort": {
+    "uk": "Меркет Раян",
+    "en": "Merket Ryan"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник і головний редактор RuntimeWire",
+    "en": "Founder and editor-in-chief of RuntimeWire"
+  },
+  "summary": {
+    "uk": "Американський технолог і підприємець, засновник ШІ-редакції RuntimeWire, яка пише про економіку штучного інтелекту.",
+    "en": "American technologist and entrepreneur, founder of the AI newsroom RuntimeWire, which covers the AI economy."
+  },
+  "bio": {
+    "uk": "Раян Меркет — американський технолог, підприємець і бізнес-ангел, засновник і головний редактор сайту RuntimeWire. Редакція, яку він запустив у травні 2026 року, пише про економіку штучного інтелекту: матеріали шукає, пише й перевіряє програмний конвеєр із ШІ-агентів, а пан Раян — єдиний редактор-людина, який відповідає за кожну публікацію.\n\nДо RuntimeWire він обіймав продуктові посади на ранніх етапах розвитку Reddit і Facebook, працював у програмі Microsoft for Startups, будував стартапи та інвестував у них.",
+    "en": "Ryan Merket is an American technologist, entrepreneur and angel investor, the founder and editor-in-chief of RuntimeWire. The newsroom he launched in May 2026 covers the AI economy: a software pipeline of AI agents finds, writes and checks stories, and Mr Merket is the only human editor, accountable for every story.\n\nBefore RuntimeWire he held early product roles at Reddit and Facebook, worked with Microsoft for Startups, and built and invested in startups."
+  },
+  "facts": [
+    [
+      "Організація",
+      "RuntimeWire"
+    ],
+    [
+      "Місто",
+      "Остін"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "RuntimeWire: Ryan Merket",
+      "url": "https://runtimewire.com/author/ryan-merket"
+    },
+    {
+      "title": "Talking Biz News: Runtime Wire, an AI website covering artificial intelligence",
+      "url": "https://talkingbiznews.com/media-news/runtime-wire-an-ai-website-covering-artificial-intelligence/"
+    },
+    {
+      "title": "Nieman Lab / Reuters Institute: Inside the rise of AI-native newsrooms run by autonomous agents",
+      "url": "https://www.niemanlab.org/2026/12/inside-the-rise-of-ai-native-newsrooms-run-by-autonomous-agents/"
+    },
+    {
+      "title": "ProMedia: Редакції без журналістів: як працюють медіа на ШІ-агентах",
+      "url": "https://news.promedia.report/article/redaktsii-bez-zhurnalistiv-yak-pratsiuiut-media-na-shi-ahentakh"
+    }
+  ],
+  "updated": "2026-12-02"
+}
