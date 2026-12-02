@@ -510,6 +510,7 @@ const TAG_LABELS_CRH = {
   "Пресреліз": "Basın bildirisi",
   "Анонс": "İlân",
   "Київ": "Kyiv",
+  "Харків": "Harkiv",
   "медіа й бізнес": "mediya ve biznes",
   "Ексклюзив": "Eksklüziv",
   "Заяви": "Beyanatlar",
