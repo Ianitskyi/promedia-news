@@ -8,6 +8,7 @@ import { publishDueArticles, schedulerStatus } from "./lib/scheduler.js";
 import { handleInternalUpload } from "./lib/internalUpload.js";
 import { handleEditorialReview } from "./lib/editorialReview.js";
 import { handleApprovalRoute } from "./routes/approval.js";
+import { auditPublished } from "./lib/approvalAudit.js";
 import { aiCostsSummary } from "./lib/aiUsage.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
@@ -207,6 +208,8 @@ async function scheduled(event, env, ctx) {
       // Інші мови (польська з 28.11.2026): лише те, що увімкнено в ENABLED (src/lib/translateLang.js).
       ctx.waitUntil(runLanguageTranslations(env).catch(e => console.error("lang-translate", e)));
     }
+    // Раз на годину: опубліковане збігається з погодженим Андрієм? Якщо ні — лист йому (src/lib/approvalAudit.js).
+    if (minute < 5) ctx.waitUntil(auditPublished(env).catch(e => console.error("approval-audit", e)));
     if (event.cron === "17 3 * * *") {
       ctx.waitUntil(refreshThreadsToken(env).catch(e => console.error("threads-token", e)));
       ctx.waitUntil(

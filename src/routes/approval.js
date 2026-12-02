@@ -19,6 +19,7 @@ import {
   signApproval, verifyApproval, wordDiff, changedFields, FIELD_LABELS
 } from "../lib/approval.js";
 import { lintArticle } from "../lib/articleLint.js";
+import { auditPublished } from "../lib/approvalAudit.js";
 
 const REPO_RAW = "https://raw.githubusercontent.com/Ianitskyi/promedia-news";
 const FILE_RE = /^[a-z0-9][a-z0-9-]{0,200}\.json$/;
@@ -453,5 +454,10 @@ export async function handleApprovalRoute(request, env, url) {
   if (url.pathname === "/api/admin/approvals" && request.method === "POST") return saveDecision(request, env);
   if (url.pathname === "/api/approvals/status" && request.method === "GET") return statusApi(env, url);
   if (url.pathname === "/api/approvals/ready" && request.method === "GET") return readyApi(env);
+  // Звірка опублікованого з погодженим: лише slug і назви полів, без текстів і без листів.
+  if (url.pathname === "/api/approvals/audit" && request.method === "GET") {
+    await ensureTable(env.DB);
+    return json({ mismatches: (await auditPublished(env, { notify: false })).map(({ slug, fields }) => ({ slug, fields })) });
+  }
   return null;
 }

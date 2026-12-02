@@ -90,3 +90,14 @@ test("linter: exceptions need a reason and are reported", () => {
   assert.deepEqual(withWhy.excepted, [{ rule: "wikipedia", why: "Вікіпедія — тема новини" }]);
   assert.equal(lintArticle({ ...a, lintExceptions: [{ rule: "wikipedia" }] }).ok, false);
 });
+
+test("audit: published page matches the approved snapshot, with minor fixes and filled placeholders", async () => {
+  const { publishedMismatches, textMatches } = await import("../src/lib/approvalAudit.js");
+  const snap = approvalContent({ ...base, cover: { url: "/img/news/a.png", caption: { uk: "Фото: ⟦АВТОР⟧, ⟦ЛІЦЕНЗІЯ⟧." } } }, "h");
+  const row = { title: base.title, excerpt: base.excerpt, body_md: base.bodyMd.replace("«новини»", "\"новини\""), cover_image_url: "/img/news/a.png",
+    cover_crop_data: JSON.stringify({ caption: { uk: "Фото: Іван Петренко, CC BY 4.0." } }) };
+  assert.deepEqual(publishedMismatches(snap, row), []);
+  assert.deepEqual(publishedMismatches(snap, { ...row, body_md: row.body_md.replace("Перший", "Інший"), cover_image_url: "/img/news/b.png" }), ["bodyMd", "cover"]);
+  assert.equal(textMatches("Фото: ⟦АВТОР⟧.", "Фото: Хтось інший."), true);
+  assert.equal(textMatches("Фото: ⟦АВТОР⟧.", "Ілюстрація: Хтось."), false);
+});
