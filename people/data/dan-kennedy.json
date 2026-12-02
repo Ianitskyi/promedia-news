@@ -1,0 +1,52 @@
+{
+  "slug": "dan-kennedy",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Ден Кеннеді",
+    "en": "Dan Kennedy"
+  },
+  "sort": {
+    "uk": "Кеннеді Ден",
+    "en": "Kennedy Dan"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "медіакритик, професор журналістики Північно-Східного університету (Бостон)",
+    "en": "Media critic, professor of journalism at Northeastern University (Boston)"
+  },
+  "summary": {
+    "uk": "Американський медіакритик і професор журналістики, автор блогу Media Nation і книжок про майбутнє новин та місцеву журналістику.",
+    "en": "American media critic and journalism professor, author of the Media Nation blog and of books on the future of news and community journalism."
+  },
+  "bio": {
+    "uk": "Ден Кеннеді — професор журналістики Коледжу мистецтв, медіа й дизайну Північно-Східного університету в Бостоні (США), відомий медійний коментатор. У 1979–1988 роках був репортером і редактором місцевої газети The Daily Times Chronicle у Вобурні (штат Массачусетс). Вів медійні колонки для GBH News, The Guardian і The Boston Phoenix.\n\nЗ 2005 року пише блог Media Nation. Автор кількох книжок про майбутнє новин; найновіша — «Що працює в місцевих новинах» (What Works in Community News, 2024), написана разом з Еллен Клегг. Разом вони ведуть проєкт про майбутнє місцевих новин What Works із подкастом. Лауреат нагороди Джеймса Кері від Асоціації медіаекології (2018) і премії Yankee Quill за внесок у журналістику (2019).\n\nУ листопаді 2026 року розібрав у блозі справу незалежної журналістки Дженніфер Комбс, яку в Техасі заарештували за допис про брудну воду.",
+    "en": "Dan Kennedy is a professor of journalism at Northeastern University's College of Arts, Media and Design in Boston and a nationally known media commentator. From 1979 to 1988 he was a reporter and editor at The Daily Times Chronicle in Woburn, Massachusetts. He has written media columns for GBH News, The Guardian and The Boston Phoenix.\n\nHe has written the Media Nation blog since 2005. He is the author of several books on the future of news; the latest, What Works in Community News (2024), was co-written with Ellen Clegg, with whom he leads the What Works project and podcast on the future of local news. He received the James W. Carey Journalism Award (2018) and the Yankee Quill Award (2019).\n\nIn November 2026 he examined on his blog the case of independent journalist Jennifer Combs, arrested in Texas over a post about dirty water."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професор журналістики, Північно-Східний університет"
+    ],
+    [
+      "Блог",
+      "Media Nation (з 2005)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Northeastern University: Dan Kennedy",
+      "url": "https://camd.northeastern.edu/people/dan-kennedy"
+    },
+    {
+      "title": "Media Nation: An independent journalist in rural Texas is arrested… (30.11.2026)",
+      "url": "https://dankennedy.net/2026/11/30/an-independent-journalist-in-rural-texas-is-arrested-for-her-report-on-local-water-contamination/"
+    },
+    {
+      "title": "ПроМедіа: Журналістку в Техасі заарештували за допис про брудну воду",
+      "url": "https://news.promedia.report/article/zhurnalistku-v-tekhasi-zaareshtuvaly-za-dopys-pro-brudnu-vodu"
+    }
+  ],
+  "updated": "2026-12-02"
+}

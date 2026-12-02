@@ -1,0 +1,56 @@
+{
+  "slug": "jennifer-combs",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Дженніфер Комбс",
+    "en": "Jennifer Combs"
+  },
+  "sort": {
+    "uk": "Комбс Дженніфер",
+    "en": "Combs Jennifer"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "незалежна журналістка, авторка сторінки Southern Belle Watch (Техас, США)",
+    "en": "Independent journalist, runs Southern Belle Watch (Texas, US)"
+  },
+  "summary": {
+    "uk": "Незалежна журналістка з округу Гендерсон у Техасі; 2026 року її заарештували за допис про брудну воду в місті Тринідад, велике журі відмовилося її обвинувачувати.",
+    "en": "Independent journalist from Henderson County, Texas; arrested in 2026 over a post about dirty water in Trinidad, a grand jury declined to indict her."
+  },
+  "bio": {
+    "uk": "Дженніфер Комбс веде у Facebook сторінку Southern Belle Watch, яка називає себе незалежною розслідувальною медіаплатформою. Живе неподалік міста Тринідад в окрузі Гендерсон (Техас, США).\n\n6 квітня 2026 року вона опублікувала фото коричневої води з кранів у Тринідаді й написала про скарги жителів. Фразу про ймовірні госпіталізації згодом прибрала й опублікувала виправлення. 8 травня поліція Тринідада заарештувала її за обвинуваченням у неправдивому повідомленні про небезпеку; вона провела під вартою 23 години. Велике журі округу Гендерсон відмовилося висувати їй обвинувачення, а начальник поліції в червні пішов у відставку.\n\nПодала федеральний позов проти міста та посадовців, у якому називає арешт навмисною політичною помстою.",
+    "en": "Jennifer Combs runs Southern Belle Watch, a Facebook page that describes itself as an independent investigative media platform. She lives near Trinidad in Henderson County, Texas.\n\nOn 6 April 2026 she posted a photo of brown tap water in Trinidad and wrote about residents' complaints. She later removed a line about alleged hospitalisations and posted a correction. On 8 May Trinidad police arrested her on a charge of making a false report; she spent 23 hours in custody. A Henderson County grand jury declined to indict her, and the police chief resigned in June.\n\nShe has filed a federal lawsuit against the city and officials, calling her arrest deliberate political retaliation."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Southern Belle Watch"
+    ],
+    [
+      "Місце",
+      "округ Гендерсон, Техас (США)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Media Nation (Ден Кеннеді), 30.11.2026",
+      "url": "https://dankennedy.net/2026/11/30/an-independent-journalist-in-rural-texas-is-arrested-for-her-report-on-local-water-contamination/"
+    },
+    {
+      "title": "FOX 4: Woman files lawsuit after arrest for Facebook post (20.05.2026)",
+      "url": "https://www.fox4news.com/news/woman-arrested-facebook-post-concerning-trinidad-water-poisoning"
+    },
+    {
+      "title": "FOX 4: Trinidad Police Chief resigns",
+      "url": "https://www.fox4news.com/news/trinidad-police-chief-resigns-free-speech-concerns"
+    },
+    {
+      "title": "ПроМедіа: Журналістку в Техасі заарештували за допис про брудну воду",
+      "url": "https://news.promedia.report/article/zhurnalistku-v-tekhasi-zaareshtuvaly-za-dopys-pro-brudnu-vodu"
+    }
+  ],
+  "updated": "2026-12-02"
+}

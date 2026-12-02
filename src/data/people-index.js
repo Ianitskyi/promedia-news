@@ -1880,6 +1880,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dan-kennedy",
+    "tag": "Ден Кеннеді",
+    "aliases": [],
+    "name": {
+      "uk": "Ден Кеннеді",
+      "en": "Dan Kennedy"
+    },
+    "role": {
+      "uk": "медіакритик, професор журналістики Північно-Східного університету (Бостон)",
+      "en": "Media critic, professor of journalism at Northeastern University (Boston)"
+    },
+    "summary": {
+      "uk": "Американський медіакритик і професор журналістики, автор блогу Media Nation і книжок про майбутнє новин та місцеву журналістику.",
+      "en": "American media critic and journalism professor, author of the Media Nation blog and of books on the future of news and community journalism."
+    }
+  },
+  {
     "slug": "denys-bihus",
     "tag": "Денис Бігус",
     "aliases": [
@@ -2008,6 +2025,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер, який розвиває цифрову передплату The Observer.",
       "en": "Media executive developing The Observer's digital subscriptions."
+    }
+  },
+  {
+    "slug": "jennifer-combs",
+    "tag": "Дженніфер Комбс",
+    "aliases": [],
+    "name": {
+      "uk": "Дженніфер Комбс",
+      "en": "Jennifer Combs"
+    },
+    "role": {
+      "uk": "незалежна журналістка, авторка сторінки Southern Belle Watch (Техас, США)",
+      "en": "Independent journalist, runs Southern Belle Watch (Texas, US)"
+    },
+    "summary": {
+      "uk": "Незалежна журналістка з округу Гендерсон у Техасі; 2026 року її заарештували за допис про брудну воду в місті Тринідад, велике журі відмовилося її обвинувачувати.",
+      "en": "Independent journalist from Henderson County, Texas; arrested in 2026 over a post about dirty water in Trinidad, a grand jury declined to indict her."
     }
   },
   {
