@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "розсилки": "newsletters",
   "Євген Чикаленко": "Yevhen Chykalenko", "Симон Петлюра": "Symon Petliura", "Сергій Єфремов": "Serhii Yefremov", "Борис Грінченко": "Borys Hrinchenko", "Михайло Грушевський": "Mykhailo Hrushevskyi", "МУР": "MUR",
   "слово року": "word of the year", "Оксфорд": "Oxford", "Каспер Ґратвол": "Casper Grathwohl", "Марк Альфано": "Mark Alfano", "Міхал Клінцевич": "Michał Klincewicz",
   "культура пам'яті": "culture of memory", "військові поховання": "military burials", "Квіти на Марсовому": "Flowers on the Field of Mars",
@@ -340,6 +341,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "розсилки": "bülletenler",
   "Євген Чикаленко": "Yevhen Chykalenko", "Симон Петлюра": "Symon Petliura", "Сергій Єфремов": "Serhii Yefremov", "Борис Грінченко": "Borys Hrinchenko", "Михайло Грушевський": "Mykhailo Hrushevskyi", "МУР": "MUR",
   "слово року": "yılnıñ sözü", "Оксфорд": "Oxford", "Каспер Ґратвол": "Casper Grathwohl", "Марк Альфано": "Mark Alfano", "Міхал Клінцевич": "Michał Klincewicz",
   "культура пам'яті": "hatıra medeniyeti", "військові поховання": "askeriy mezarlar", "Квіти на Марсовому": "Marsove meydanındaki çiçekler",
@@ -675,7 +677,7 @@ const TAG_LABELS_DE = {
   "САП": "SAP (Antikorruptions-Staatsanwaltschaft)", "антикорупція": "Korruptionsbekämpfung",
   "підзвітність влади": "Rechenschaftspflicht der Regierung", "Мідас": "Operation Midas", "Карфаген": "Karthago",
   "Швейцарія": "Schweiz", "банківська таємниця": "Bankgeheimnis", "Таємний Санта": "Wichteln",
-  "бізнес-моделі медіа": "Geschäftsmodelle für Medien", "пейвол": "Paywall", "Можливості": "Chancen",
+  "бізнес-моделі медіа": "Geschäftsmodelle für Medien", "розсилки": "Newsletter", "пейвол": "Paywall", "Можливості": "Chancen",
   "навчання": "Weiterbildung", "публічні фінанси": "öffentliche Finanzen", "відновлення": "Wiederaufbau",
   "вотчдоги": "Watchdogs", "Львів": "Lwiw", "стипендії": "Stipendien", "гранти": "Fördermittel", "SLAPP": "SLAPP", "Грузія": "Georgien", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda", "премії": "Preise", "Європейська премія преси": "Europäischer Pressepreis", "Нідерланди": "Niederlande",
   "комунальні медіа": "kommunale Medien", "Війна в об'єктиві": "Krieg im Objektiv",
@@ -753,7 +755,7 @@ const TAG_LABELS_PL = {
   "НАБУ": "NABU (Narodowe Biuro Antykorupcyjne)", "НБУ": "Narodowy Bank Ukrainy", "Мінцифри": "Ministerstwo Transformacji Cyfrowej",
   "цифрова доступність": "dostępność cyfrowa", "САП": "SAP (Specjalna Prokuratura Antykorupcyjna)", "антикорупція": "walka z korupcją",
   "підзвітність влади": "rozliczalność władzy", "Мідас": "operacja Midas", "Карфаген": "Kartagina", "Швейцарія": "Szwajcaria",
-  "банківська таємниця": "tajemnica bankowa", "Таємний Санта": "Tajemniczy Mikołaj", "бізнес-моделі медіа": "modele biznesowe mediów",
+  "банківська таємниця": "tajemnica bankowa", "Таємний Санта": "Tajemniczy Mikołaj", "бізнес-моделі медіа": "modele biznesowe mediów", "розсилки": "newslettery",
   "пейвол": "paywall", "Можливості": "Możliwości", "навчання": "szkolenia", "публічні фінанси": "finanse publiczne",
   "відновлення": "odbudowa", "вотчдоги": "watchdogi", "Львів": "Lwów", "стипендії": "stypendia", "гранти": "granty", "SLAPP": "SLAPP",
   "Грузія": "Gruzja", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda",
@@ -832,7 +834,7 @@ const TAG_LABELS_FR = {
   "НАБУ": "NABU (Bureau national anticorruption)", "НБУ": "Banque nationale d’Ukraine", "Мінцифри": "ministère de la Transformation numérique",
   "цифрова доступність": "accessibilité numérique", "САП": "SAP (parquet spécialisé anticorruption)", "антикорупція": "lutte contre la corruption",
   "підзвітність влади": "redevabilité du pouvoir", "Мідас": "opération Midas", "Карфаген": "Carthage", "Швейцарія": "Suisse",
-  "банківська таємниця": "secret bancaire", "Таємний Санта": "Père Noël secret", "бізнес-моделі медіа": "modèles économiques des médias",
+  "банківська таємниця": "secret bancaire", "Таємний Санта": "Père Noël secret", "бізнес-моделі медіа": "modèles économiques des médias", "розсилки": "newsletters",
   "пейвол": "paywall", "Можливості": "Opportunités", "навчання": "formation", "публічні фінанси": "finances publiques",
   "відновлення": "reconstruction", "вотчдоги": "médias de vigilance", "Львів": "Lviv", "стипендії": "bourses", "гранти": "subventions", "SLAPP": "SLAPP",
   "Грузія": "Géorgie", "Руставі 2": "Rustavi 2", "Імеді": "Imedi", "Мтаварі": "Mtavari", "Українська правда": "Ukrainska Pravda",

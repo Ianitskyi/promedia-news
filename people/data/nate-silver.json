@@ -1,0 +1,50 @@
+{
+  "slug": "nate-silver",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Нейт Сільвер",
+    "en": "Nate Silver"
+  },
+  "sort": {
+    "uk": "Сільвер Нейт",
+    "en": "Silver Nate"
+  },
+  "role": {
+    "uk": "американський аналітик даних, засновник FiveThirtyEight, автор розсилки Silver Bulletin",
+    "en": "US data analyst, founder of FiveThirtyEight, author of the Silver Bulletin newsletter"
+  },
+  "summary": {
+    "uk": "Американський статистик і аналітик, засновник сайту FiveThirtyEight; видає платну розсилку Silver Bulletin на Substack.",
+    "en": "US statistician and analyst, founder of FiveThirtyEight; publishes the paid Silver Bulletin newsletter on Substack."
+  },
+  "bio": {
+    "uk": "Нейт Сільвер — американський статистик і аналітик даних, відомий прогнозами виборів. Заснував сайт FiveThirtyEight, тепер видає платну розсилку Silver Bulletin на Substack.\n\nУ дискусії про сповільнення бізнесу розсилок наприкінці 2026 року пан Нейт припустив, що падіння відкриттів може означати, що розсилки дійшли до ширшої, менш відданої аудиторії. За даними Nieman Lab, він також навів цифри: за два роки вебтрафік на сторінки Substack зріс на 81%, а в CNN і The Washington Post упав приблизно вдвічі."
+  },
+  "facts": [
+    [
+      "Проєкти",
+      "FiveThirtyEight (засновник), Silver Bulletin"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch: Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down"
+    },
+    {
+      "title": "Nieman Lab: Newsletters kept alive by death-of-newsletters discourse",
+      "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/"
+    },
+    {
+      "title": "Wikipedia: Nate Silver",
+      "url": "https://en.wikipedia.org/wiki/Nate_Silver"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

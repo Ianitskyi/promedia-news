@@ -1,0 +1,42 @@
+{
+  "slug": "kyle-tharp",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Кайл Тарп",
+    "en": "Kyle Tharp"
+  },
+  "sort": {
+    "uk": "Тарп Кайл",
+    "en": "Tharp Kyle"
+  },
+  "role": {
+    "uk": "американський автор розсилки The Chaotic Era",
+    "en": "US author of The Chaotic Era newsletter"
+  },
+  "summary": {
+    "uk": "Американський автор розсилки The Chaotic Era.",
+    "en": "US author of The Chaotic Era newsletter."
+  },
+  "bio": {
+    "uk": "Кайл Тарп — американський автор розсилки The Chaotic Era.\n\nУ дискусії про долю розсилок у грудні 2026 року він назвав штучний інтелект головною довгостроковою загрозою для доходів розсилок, пише Nieman Lab."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "The Chaotic Era"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Nieman Lab: Newsletters kept alive by death-of-newsletters discourse",
+      "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

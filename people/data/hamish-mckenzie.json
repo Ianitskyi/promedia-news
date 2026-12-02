@@ -1,0 +1,46 @@
+{
+  "slug": "hamish-mckenzie",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Хеміш Маккензі",
+    "en": "Hamish McKenzie"
+  },
+  "sort": {
+    "uk": "Маккензі Хеміш",
+    "en": "McKenzie Hamish"
+  },
+  "role": {
+    "uk": "співзасновник платформи розсилок Substack",
+    "en": "co-founder of the Substack newsletter platform"
+  },
+  "summary": {
+    "uk": "Співзасновник платформи платних розсилок Substack, автор книжки «Як урятувати медіа».",
+    "en": "Co-founder of the paid newsletter platform Substack and author of the book How to Save the Media."
+  },
+  "bio": {
+    "uk": "Хеміш Маккензі — співзасновник платформи платних email-розсилок Substack, яка працює з 2017 року.\n\nУ листопаді 2026 року він випустив книжку «Як урятувати медіа» (How to Save the Media). Того ж місяця The Wall Street Journal повідомив, що зростання виторгу Substack сповільнилося і компанія розглядала можливість продажу; за даними газети, пан Хеміш згадував перемовини з Ілоном Маском."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Substack (співзасновник)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch: Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down"
+    },
+    {
+      "title": "Wikipedia: Substack",
+      "url": "https://en.wikipedia.org/wiki/Substack"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

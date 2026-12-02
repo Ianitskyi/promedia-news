@@ -1,0 +1,42 @@
+{
+  "slug": "tyler-denk",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Тайлер Денк",
+    "en": "Tyler Denk"
+  },
+  "sort": {
+    "uk": "Денк Тайлер",
+    "en": "Denk Tyler"
+  },
+  "role": {
+    "uk": "співзасновник і очільник платформи розсилок Beehiiv",
+    "en": "co-founder and CEO of the Beehiiv newsletter platform"
+  },
+  "summary": {
+    "uk": "Співзасновник і очільник платформи email-розсилок Beehiiv, конкурента Substack.",
+    "en": "Co-founder and CEO of the email newsletter platform Beehiiv, a Substack competitor."
+  },
+  "bio": {
+    "uk": "Тайлер Денк — співзасновник і очільник платформи email-розсилок Beehiiv, яка конкурує із Substack і заробляє на рекламі, а не на відсотку з підписок.\n\nУ листопаді 2026 року The Wall Street Journal повідомив, що Beehiiv не виконав план із виторгу на третій квартал. Пан Тайлер відповів газеті, що компанія як ніколи впевнена в подальшому зростанні розсилок."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Beehiiv"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch: Is the newsletter business slowing down?",
+      "url": "https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

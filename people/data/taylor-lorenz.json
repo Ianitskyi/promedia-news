@@ -1,0 +1,46 @@
+{
+  "slug": "taylor-lorenz",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Тейлор Лоренц",
+    "en": "Taylor Lorenz"
+  },
+  "sort": {
+    "uk": "Лоренц Тейлор",
+    "en": "Lorenz Taylor"
+  },
+  "role": {
+    "uk": "американська журналістка, авторка на Substack",
+    "en": "US journalist and Substack writer"
+  },
+  "summary": {
+    "uk": "Американська журналістка, яка пише про інтернет-культуру; раніше працювала в The New York Times і The Washington Post, тепер видає власне медіа на Substack.",
+    "en": "US journalist covering internet culture; formerly at The New York Times and The Washington Post, now publishes her own outlet on Substack."
+  },
+  "bio": {
+    "uk": "Тейлор Лоренц — американська журналістка, яка пише про інтернет-культуру й творців контенту. Працювала в The New York Times і The Washington Post, згодом пішла в незалежну журналістику й видає власне медіа на Substack.\n\nУ серпні 2026 року британське видання UnHerd навело її як приклад проблем платформи: за словами пані Тейлор, її платні підписки обвалилися, хоча кількість підписників росте."
+  },
+  "facts": [
+    [
+      "Платформа",
+      "Substack"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "UnHerd: The slow death of Substack",
+      "url": "https://unherd.com/2026/08/the-slow-death-of-substack/"
+    },
+    {
+      "title": "Wikipedia: Taylor Lorenz",
+      "url": "https://en.wikipedia.org/wiki/Taylor_Lorenz"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

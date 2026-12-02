@@ -1800,6 +1800,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "judd-legum",
+    "tag": "Джадд Легум",
+    "aliases": [],
+    "name": {
+      "uk": "Джадд Легум",
+      "en": "Judd Legum"
+    },
+    "role": {
+      "uk": "американський журналіст, засновник розсилки Popular Information",
+      "en": "US journalist, founder of the Popular Information newsletter"
+    },
+    "summary": {
+      "uk": "Американський журналіст, засновник незалежної розсилки Popular Information.",
+      "en": "US journalist, founder of the independent newsletter Popular Information."
+    }
+  },
+  {
     "slug": "jake-tapper",
     "tag": "Джейк Таппер",
     "aliases": [
@@ -2892,6 +2909,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kyle-tharp",
+    "tag": "Кайл Тарп",
+    "aliases": [],
+    "name": {
+      "uk": "Кайл Тарп",
+      "en": "Kyle Tharp"
+    },
+    "role": {
+      "uk": "американський автор розсилки The Chaotic Era",
+      "en": "US author of The Chaotic Era newsletter"
+    },
+    "summary": {
+      "uk": "Американський автор розсилки The Chaotic Era.",
+      "en": "US author of The Chaotic Era newsletter."
+    }
+  },
+  {
     "slug": "camilo-rodriguez-chaverri",
     "tag": "Каміло Родрігес Чаверрі",
     "aliases": [],
@@ -3281,6 +3315,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський радіоведучий, багаторічний автор і продюсер радіо та медійної сатири в іграх серії Grand Theft Auto.",
       "en": "American radio host, for many years a writer and producer of the radio and media satire in the Grand Theft Auto series."
+    }
+  },
+  {
+    "slug": "leighton-woodhouse",
+    "tag": "Лейтон Вудхаус",
+    "aliases": [],
+    "name": {
+      "uk": "Лейтон Вудхаус",
+      "en": "Leighton Woodhouse"
+    },
+    "role": {
+      "uk": "американський журналіст і документаліст",
+      "en": "US journalist and documentary filmmaker"
+    },
+    "summary": {
+      "uk": "Американський журналіст і режисер-документаліст з Окленда (Каліфорнія), автор UnHerd.",
+      "en": "US journalist and documentary filmmaker based in Oakland, California, and UnHerd contributor."
     }
   },
   {
@@ -4271,6 +4322,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Фрилансер, якого документальний фільм «Стрингер» (2025) назвав справжнім автором знімка «Дівчинка й напалм».",
       "en": "Freelancer whom the 2025 documentary “The Stringer” named as the real author of the “Napalm Girl” photograph."
+    }
+  },
+  {
+    "slug": "nate-silver",
+    "tag": "Нейт Сільвер",
+    "aliases": [],
+    "name": {
+      "uk": "Нейт Сільвер",
+      "en": "Nate Silver"
+    },
+    "role": {
+      "uk": "американський аналітик даних, засновник FiveThirtyEight, автор розсилки Silver Bulletin",
+      "en": "US data analyst, founder of FiveThirtyEight, author of the Silver Bulletin newsletter"
+    },
+    "summary": {
+      "uk": "Американський статистик і аналітик, засновник сайту FiveThirtyEight; видає платну розсилку Silver Bulletin на Substack.",
+      "en": "US statistician and analyst, founder of FiveThirtyEight; publishes the paid Silver Bulletin newsletter on Substack."
     }
   },
   {
@@ -5749,6 +5817,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tyler-denk",
+    "tag": "Тайлер Денк",
+    "aliases": [],
+    "name": {
+      "uk": "Тайлер Денк",
+      "en": "Tyler Denk"
+    },
+    "role": {
+      "uk": "співзасновник і очільник платформи розсилок Beehiiv",
+      "en": "co-founder and CEO of the Beehiiv newsletter platform"
+    },
+    "summary": {
+      "uk": "Співзасновник і очільник платформи email-розсилок Beehiiv, конкурента Substack.",
+      "en": "Co-founder and CEO of the email newsletter platform Beehiiv, a Substack competitor."
+    }
+  },
+  {
     "slug": "tucker-carlson",
     "tag": "Такер Карлсон",
     "aliases": [],
@@ -5855,6 +5940,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер зі Львова, який перетворив студентський блог The Ukrainians на медіакомпанію з кількома виданнями й програмою підтримки читачів.",
       "en": "Lviv-born media manager who turned the student blog The Ukrainians into a media company with several outlets and a reader membership programme."
+    }
+  },
+  {
+    "slug": "taylor-lorenz",
+    "tag": "Тейлор Лоренц",
+    "aliases": [],
+    "name": {
+      "uk": "Тейлор Лоренц",
+      "en": "Taylor Lorenz"
+    },
+    "role": {
+      "uk": "американська журналістка, авторка на Substack",
+      "en": "US journalist and Substack writer"
+    },
+    "summary": {
+      "uk": "Американська журналістка, яка пише про інтернет-культуру; раніше працювала в The New York Times і The Washington Post, тепер видає власне медіа на Substack.",
+      "en": "US journalist covering internet culture; formerly at The New York Times and The Washington Post, now publishes her own outlet on Substack."
     }
   },
   {
@@ -6290,6 +6392,23 @@ export const PEOPLE = [
       "uk": "Працює в коледжі медіа та зв'язків із громадськістю Університету Ліва в Абу-Дабі.",
       "en": "Works at the Media and Public Relations College of Liwa University in Abu Dhabi.",
       "de": "Arbeitet am College für Medien und Öffentlichkeitsarbeit der Liwa University in Abu Dhabi."
+    }
+  },
+  {
+    "slug": "hamish-mckenzie",
+    "tag": "Хеміш Маккензі",
+    "aliases": [],
+    "name": {
+      "uk": "Хеміш Маккензі",
+      "en": "Hamish McKenzie"
+    },
+    "role": {
+      "uk": "співзасновник платформи розсилок Substack",
+      "en": "co-founder of the Substack newsletter platform"
+    },
+    "summary": {
+      "uk": "Співзасновник платформи платних розсилок Substack, автор книжки «Як урятувати медіа».",
+      "en": "Co-founder of the paid newsletter platform Substack and author of the book How to Save the Media."
     }
   },
   {

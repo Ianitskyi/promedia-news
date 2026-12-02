@@ -1,0 +1,46 @@
+{
+  "slug": "judd-legum",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джадд Легум",
+    "en": "Judd Legum"
+  },
+  "sort": {
+    "uk": "Легум Джадд",
+    "en": "Legum Judd"
+  },
+  "role": {
+    "uk": "американський журналіст, засновник розсилки Popular Information",
+    "en": "US journalist, founder of the Popular Information newsletter"
+  },
+  "summary": {
+    "uk": "Американський журналіст, засновник незалежної розсилки Popular Information.",
+    "en": "US journalist, founder of the independent newsletter Popular Information."
+  },
+  "bio": {
+    "uk": "Джадд Легум — американський журналіст, засновник незалежної розсилки Popular Information.\n\nУ грудні 2026 року, коли американські медіа заговорили про сповільнення бізнесу розсилок, пан Джадд зібрав хронологію статей про «пік розсилок», які виходили з 2019 року, пише Nieman Lab."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "Popular Information (засновник)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Nieman Lab: Newsletters kept alive by death-of-newsletters discourse",
+      "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/"
+    },
+    {
+      "title": "Wikipedia: Judd Legum",
+      "url": "https://en.wikipedia.org/wiki/Judd_Legum"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

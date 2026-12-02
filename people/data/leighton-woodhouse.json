@@ -1,0 +1,42 @@
+{
+  "slug": "leighton-woodhouse",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Лейтон Вудхаус",
+    "en": "Leighton Woodhouse"
+  },
+  "sort": {
+    "uk": "Вудхаус Лейтон",
+    "en": "Woodhouse Leighton"
+  },
+  "role": {
+    "uk": "американський журналіст і документаліст",
+    "en": "US journalist and documentary filmmaker"
+  },
+  "summary": {
+    "uk": "Американський журналіст і режисер-документаліст з Окленда (Каліфорнія), автор UnHerd.",
+    "en": "US journalist and documentary filmmaker based in Oakland, California, and UnHerd contributor."
+  },
+  "bio": {
+    "uk": "Лейтон Вудхаус — американський журналіст і режисер-документаліст з Окленда (Каліфорнія).\n\nУ серпні 2026 року в британському виданні UnHerd він написав текст «Повільна смерть Substack». Пан Лейтон доводить, що платформа дала журналістам вихід зі зламаної медійної системи, але не змінила економіки журналістики: гроші тепер дають читачі, а вони готові платити лише за обмежену кількість підписок."
+  },
+  "facts": [
+    [
+      "Видання",
+      "UnHerd (автор)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "UnHerd: The slow death of Substack",
+      "url": "https://unherd.com/2026/08/the-slow-death-of-substack/"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
+    }
+  ],
+  "updated": "2026-12-02"
+}

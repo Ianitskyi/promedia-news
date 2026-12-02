@@ -20,7 +20,7 @@
     "en": "US tech journalist, founder of the Platformer newsletter and co-host of the AI video show Machine Gods."
   },
   "bio": {
-    "uk": "Кейсі Ньютон — американський технологічний журналіст, засновник розсилки Platformer. Разом із Кевіном Рузом вів подкаст The New York Times «Hard Fork».\n\nУ вересні 2026 року Кейсі Ньютон і Кевін Руз оголосили, що йдуть із «Hard Fork» і запускають власне відеошоу про штучний інтелект «Машинні боги» (Machine Gods) у партнерстві з американським громадським радіо NPR. Шоу виходить двічі на тиждень із жовтня 2026 року. Центр Тарбелла з журналістики про штучний інтелект виділив на нього грант у 480 тисяч доларів."
+    "uk": "Кейсі Ньютон — американський технологічний журналіст, засновник розсилки Platformer. Разом із Кевіном Рузом вів подкаст The New York Times «Hard Fork».\n\nУ вересні 2026 року Кейсі Ньютон і Кевін Руз оголосили, що йдуть із «Hard Fork» і запускають власне відеошоу про штучний інтелект «Машинні боги» (Machine Gods) у партнерстві з американським громадським радіо NPR. Шоу виходить двічі на тиждень із жовтня 2026 року. Центр Тарбелла з журналістики про штучний інтелект виділив на нього грант у 480 тисяч доларів.\n\nУ грудні 2026 року, у дискусії про сповільнення бізнесу платних розсилок, пан Кейсі зауважив, що звіти не стверджували, ніби окремі розсилки програють, а перенасичений ринок ускладнює шлях новачкам, пише Nieman Lab."
   },
   "facts": [
     [
@@ -48,7 +48,15 @@
     {
       "title": "ПроМедіа: Гранти до $500 тисяч для редакцій, що пишуть про штучний інтелект",
       "url": "https://news.promedia.report/article/hranty-do-500-tysiach-dolariv-dlia-redaktsii-shcho-pyshut-pro-shtuchnyi-intelekt"
+    },
+    {
+      "title": "Nieman Lab: Newsletters kept alive by death-of-newsletters discourse",
+      "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/"
+    },
+    {
+      "title": "ПроМедіа: Бізнес платних розсилок сповільнюється, — The Wall Street Journal",
+      "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }
