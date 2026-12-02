@@ -1,0 +1,45 @@
+{
+  "slug": "uliana-movchan",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Уляна Мовчан",
+    "en": "Uliana Movchan"
+  },
+  "sort": {
+    "uk": "Мовчан Уляна",
+    "en": "Movchan Uliana"
+  },
+  "role": {
+    "uk": "засновниця Connection Agency",
+    "en": "Founder of Connection Agency"
+  },
+  "summary": {
+    "uk": "Засновниця Connection Agency, докторка філософії (PhD), фахівчиня з організаційного розвитку та фандрейзингу.",
+    "en": "Founder of Connection Agency, PhD, specialist in organisational development and fundraising."
+  },
+  "bio": {
+    "uk": "Уляна Мовчан — засновниця Connection Agency, докторка філософії (PhD). Працює з організаційним розвитком і фандрейзингом.\n\nУ грудні 2026 року пані Уляна — серед лекторок онлайн-тренінгу Speak Up 2.0 для регіональних медіа, який проводить «Вікно Відновлення»."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Connection Agency"
+    ],
+    [
+      "Посада",
+      "засновниця"
+    ]
+  ],
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0 (02.12.2026)",
+      "url": "https://recovery.win/news/onlajn-trening-speak-up-2-0-instrumenty-mizhnarodnoyi-vydymosti-dlya-predstavnykiv-regionalnyh-media"
+    },
+    {
+      "title": "ПроМедіа: Онлайн-тренінг для регіональних медіа про міжнародну видимість",
+      "url": "https://news.promedia.report/article/onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia"
+    }
+  ]
+}

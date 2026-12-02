@@ -146,6 +146,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-rudenko",
+    "tag": "Анастасія Руденко",
+    "aliases": [],
+    "name": {
+      "uk": "Анастасія Руденко",
+      "en": "Anastasiia Rudenko"
+    },
+    "role": {
+      "uk": "головна редакторка «Східного Варіанта», засновниця «Рубрики»",
+      "en": "Editor-in-chief of Skhidnyi Variant, founder of Rubryka"
+    },
+    "summary": {
+      "uk": "Головна редакторка «Східного Варіанта», засновниця «Рубрики» та керівниця мережі регіональних медіа «Вікно Відновлення».",
+      "en": "Editor-in-chief of the Ukrainian outlet Skhidnyi Variant, founder of Rubryka and head of the Vikno Vidnovlennia regional media network."
+    }
+  },
+  {
     "slug": "anastasiia-simonova",
     "tag": "Анастасія Сімонова",
     "aliases": [],
@@ -2291,6 +2308,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Репортерка «Громадського», яка кілька років працює в прифронтових містах; авторка книжки «Покровськ».",
       "en": "hromadske reporter covering frontline towns; author of the book Pokrovsk."
+    }
+  },
+  {
+    "slug": "diana-deliurman",
+    "tag": "Діана Делюрман",
+    "aliases": [],
+    "name": {
+      "uk": "Діана Делюрман",
+      "en": "Diana Deliurman"
+    },
+    "role": {
+      "uk": "менеджерка глобальних комунікацій ГО «Львівський медіафорум»",
+      "en": "Global communications manager at Lviv Media Forum"
+    },
+    "summary": {
+      "uk": "Менеджерка глобальних комунікацій громадської організації «Львівський медіафорум».",
+      "en": "Global communications manager at the Ukrainian NGO Lviv Media Forum."
     }
   },
   {
@@ -4483,6 +4517,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nadiia-pahava",
+    "tag": "Надія Пагава",
+    "aliases": [],
+    "name": {
+      "uk": "Надія Пагава",
+      "en": "Nadiia Pahava"
+    },
+    "role": {
+      "uk": "керівниця комунікацій The Kyiv Independent",
+      "en": "Head of communications at The Kyiv Independent"
+    },
+    "summary": {
+      "uk": "Керівниця комунікацій англомовного видання The Kyiv Independent.",
+      "en": "Head of communications at the Ukrainian English-language outlet The Kyiv Independent."
+    }
+  },
+  {
     "slug": "nadia-kelm",
     "tag": "Надя Кельм",
     "aliases": [],
@@ -6637,6 +6688,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "uliana-movchan",
+    "tag": "Уляна Мовчан",
+    "aliases": [],
+    "name": {
+      "uk": "Уляна Мовчан",
+      "en": "Uliana Movchan"
+    },
+    "role": {
+      "uk": "засновниця Connection Agency",
+      "en": "Founder of Connection Agency"
+    },
+    "summary": {
+      "uk": "Засновниця Connection Agency, докторка філософії (PhD), фахівчиня з організаційного розвитку та фандрейзингу.",
+      "en": "Founder of Connection Agency, PhD, specialist in organisational development and fundraising."
+    }
+  },
+  {
     "slug": "fatih-altayli",
     "tag": "Фатіх Алтайли",
     "aliases": [
@@ -7000,6 +7068,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Представниця ІМІ на Харківщині.",
       "en": "Institute of Mass Information representative in Kharkiv region."
+    }
+  },
+  {
+    "slug": "yuliia-salizhenko",
+    "tag": "Юлія Саліженко",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Саліженко",
+      "en": "Yuliia Salizhenko"
+    },
+    "role": {
+      "uk": "CEO та креативна директорка Platfor.ma",
+      "en": "CEO and creative director of Platfor.ma"
+    },
+    "summary": {
+      "uk": "CEO та креативна директорка Platfor.ma, стратегічна консультантка й фасилітаторка, кураторка курсу Media Growth.",
+      "en": "CEO and creative director of the Ukrainian outlet Platfor.ma, strategic consultant and facilitator, curator of the Media Growth course."
     }
   },
   {

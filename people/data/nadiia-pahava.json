@@ -1,0 +1,45 @@
+{
+  "slug": "nadiia-pahava",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Надія Пагава",
+    "en": "Nadiia Pahava"
+  },
+  "sort": {
+    "uk": "Пагава Надія",
+    "en": "Pahava Nadiia"
+  },
+  "role": {
+    "uk": "керівниця комунікацій The Kyiv Independent",
+    "en": "Head of communications at The Kyiv Independent"
+  },
+  "summary": {
+    "uk": "Керівниця комунікацій англомовного видання The Kyiv Independent.",
+    "en": "Head of communications at the Ukrainian English-language outlet The Kyiv Independent."
+  },
+  "bio": {
+    "uk": "Надія Пагава керує комунікаціями The Kyiv Independent — українського англомовного видання.\n\nУ грудні 2026 року пані Надія — серед лекторок онлайн-тренінгу Speak Up 2.0 для регіональних медіа, який проводить «Вікно Відновлення»."
+  },
+  "facts": [
+    [
+      "Організація",
+      "The Kyiv Independent"
+    ],
+    [
+      "Посада",
+      "керівниця комунікацій"
+    ]
+  ],
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0 (02.12.2026)",
+      "url": "https://recovery.win/news/onlajn-trening-speak-up-2-0-instrumenty-mizhnarodnoyi-vydymosti-dlya-predstavnykiv-regionalnyh-media"
+    },
+    {
+      "title": "ПроМедіа: Онлайн-тренінг для регіональних медіа про міжнародну видимість",
+      "url": "https://news.promedia.report/article/onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "yuliia-salizhenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Юлія Саліженко",
+    "en": "Yuliia Salizhenko"
+  },
+  "sort": {
+    "uk": "Саліженко Юлія",
+    "en": "Salizhenko Yuliia"
+  },
+  "role": {
+    "uk": "CEO та креативна директорка Platfor.ma",
+    "en": "CEO and creative director of Platfor.ma"
+  },
+  "summary": {
+    "uk": "CEO та креативна директорка Platfor.ma, стратегічна консультантка й фасилітаторка, кураторка курсу Media Growth.",
+    "en": "CEO and creative director of the Ukrainian outlet Platfor.ma, strategic consultant and facilitator, curator of the Media Growth course."
+  },
+  "bio": {
+    "uk": "Юлія Саліженко — CEO та креативна директорка видання Platfor.ma, стратегічна консультантка й фасилітаторка. Кураторка курсу Media Growth для керівників регіональних медіа.\n\nУ грудні 2026 року пані Юлія — серед лекторок онлайн-тренінгу Speak Up 2.0 для регіональних медіа, який проводить «Вікно Відновлення»."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Platfor.ma"
+    ],
+    [
+      "Посада",
+      "CEO, креативна директорка"
+    ]
+  ],
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0 (02.12.2026)",
+      "url": "https://recovery.win/news/onlajn-trening-speak-up-2-0-instrumenty-mizhnarodnoyi-vydymosti-dlya-predstavnykiv-regionalnyh-media"
+    },
+    {
+      "title": "ПроМедіа: Онлайн-тренінг для регіональних медіа про міжнародну видимість",
+      "url": "https://news.promedia.report/article/onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia"
+    }
+  ]
+}

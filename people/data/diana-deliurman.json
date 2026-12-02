@@ -1,0 +1,45 @@
+{
+  "slug": "diana-deliurman",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Діана Делюрман",
+    "en": "Diana Deliurman"
+  },
+  "sort": {
+    "uk": "Делюрман Діана",
+    "en": "Deliurman Diana"
+  },
+  "role": {
+    "uk": "менеджерка глобальних комунікацій ГО «Львівський медіафорум»",
+    "en": "Global communications manager at Lviv Media Forum"
+  },
+  "summary": {
+    "uk": "Менеджерка глобальних комунікацій громадської організації «Львівський медіафорум».",
+    "en": "Global communications manager at the Ukrainian NGO Lviv Media Forum."
+  },
+  "bio": {
+    "uk": "Діана Делюрман — менеджерка глобальних комунікацій громадської організації «Львівський медіафорум», яка проводить у Львові щорічну міжнародну медіаконференцію.\n\nУ грудні 2026 року пані Діана — серед лекторок онлайн-тренінгу Speak Up 2.0 для регіональних медіа, який проводить «Вікно Відновлення»."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ГО «Львівський медіафорум»"
+    ],
+    [
+      "Посада",
+      "менеджерка глобальних комунікацій"
+    ]
+  ],
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0 (02.12.2026)",
+      "url": "https://recovery.win/news/onlajn-trening-speak-up-2-0-instrumenty-mizhnarodnoyi-vydymosti-dlya-predstavnykiv-regionalnyh-media"
+    },
+    {
+      "title": "ПроМедіа: Онлайн-тренінг для регіональних медіа про міжнародну видимість",
+      "url": "https://news.promedia.report/article/onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia"
+    }
+  ]
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "anastasiia-rudenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Анастасія Руденко",
+    "en": "Anastasiia Rudenko"
+  },
+  "sort": {
+    "uk": "Руденко Анастасія",
+    "en": "Rudenko Anastasiia"
+  },
+  "role": {
+    "uk": "головна редакторка «Східного Варіанта», засновниця «Рубрики»",
+    "en": "Editor-in-chief of Skhidnyi Variant, founder of Rubryka"
+  },
+  "summary": {
+    "uk": "Головна редакторка «Східного Варіанта», засновниця «Рубрики» та керівниця мережі регіональних медіа «Вікно Відновлення».",
+    "en": "Editor-in-chief of the Ukrainian outlet Skhidnyi Variant, founder of Rubryka and head of the Vikno Vidnovlennia regional media network."
+  },
+  "bio": {
+    "uk": "Анастасія Руденко — головна редакторка видання «Східний Варіант» і засновниця видання «Рубрика». Також керує мережею регіональних медіа «Вікно Відновлення».\n\nУ грудні 2026 року пані Анастасія — серед лекторок онлайн-тренінгу Speak Up 2.0 для регіональних медіа, який проводить «Вікно Відновлення»."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Східний Варіант», «Рубрика», «Вікно Відновлення»"
+    ],
+    [
+      "Посада",
+      "головна редакторка, засновниця, керівниця мережі"
+    ]
+  ],
+  "updated": "2026-12-02",
+  "sources": [
+    {
+      "title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0 (02.12.2026)",
+      "url": "https://recovery.win/news/onlajn-trening-speak-up-2-0-instrumenty-mizhnarodnoyi-vydymosti-dlya-predstavnykiv-regionalnyh-media"
+    },
+    {
+      "title": "ПроМедіа: Онлайн-тренінг для регіональних медіа про міжнародну видимість",
+      "url": "https://news.promedia.report/article/onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia"
+    }
+  ]
+}
