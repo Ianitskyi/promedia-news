@@ -1,0 +1,57 @@
+{
+ "slug": "anastasiia-hudyma",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Анастасія Гудима",
+  "en": "Anastasiia Hudyma"
+ },
+ "sort": {
+  "uk": "Гудима Анастасія",
+  "en": "Hudyma Anastasiia"
+ },
+ "aliases": [
+  "Настя Гудима"
+ ],
+ "role": {
+  "uk": "продюсерка проєктів з розмаїття, рівності та інклюзії Суспільного",
+  "en": "producer of diversity, equality and inclusion projects at Suspilne"
+ },
+ "summary": {
+  "uk": "Продюсерка проєктів з розмаїття, рівності та інклюзії Суспільного; раніше керувала Координаційним центром мовлення національних меншин.",
+  "en": "Producer of diversity, equality and inclusion projects at Suspilne; previously headed its Coordination Centre for National Minorities Broadcasting."
+ },
+ "bio": {
+  "uk": "Анастасія Гудима працювала на каналі «UA: Львів». З листопада 2019 року очолила Координаційний центр мовлення національних меншин Суспільного: створила команду, розробила концепцію центру та контент-план.\n\nЗгодом вона стала продюсеркою проєктів з розмаїття, рівності та інклюзії Суспільного.\n\nУ грудні 2026 року голова ГО «Жінки в медіа» Ліза Кузьменко згадала розмову з нею: за словами пані Лізи, вносити дані для моніторингу «50:50» вручну важко через брак ресурсу.",
+  "en": "Anastasiia Hudyma worked at the UA: Lviv channel. From November 2019 she headed Suspilne's Coordination Centre for National Minorities Broadcasting, building its team, concept and content plan.\n\nShe later became producer of diversity, equality and inclusion projects at Suspilne.\n\nIn December 2026 Liza Kuzmenko, head of the NGO Women in Media, recalled talking to her: according to Ms Kuzmenko, entering 50:50 monitoring data by hand is hard because of a lack of resources."
+ },
+ "facts": [
+  [
+   "Місце роботи",
+   "Суспільне"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Гудима",
+   "Hudyma"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Детектор медіа: Анастасія Гудима: «В Україні тільки Суспільне покаже правду про національні спільноти»",
+   "url": "https://stv.detector.media/kontent/movlennya/anastasiya_gudima_v_ukraini_tilki_suspilne_pokazhe_pravdu_pro_natsionalni_spilnoti/"
+  },
+  {
+   "title": "Суспільне: Як Суспільне інформує про Pride Month",
+   "url": "https://corp.suspilne.media/newsdetails/yak-suspilne-pidtrymuie-pride-month-usi-rizni-usi-rivni"
+  },
+  {
+   "title": "ProMedia: ШІ може допомогти з гендерним балансом у медіа, — Ліза Кузьменко",
+   "url": "https://news.promedia.report/article/shi-mozhe-dopomohty-z-hendernym-balansom-u-media-liza-kuzmenko"
+  }
+ ],
+ "updated": "2026-12-02"
+}

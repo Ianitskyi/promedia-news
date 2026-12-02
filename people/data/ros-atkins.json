@@ -1,0 +1,68 @@
+{
+ "slug": "ros-atkins",
+ "group": "intl",
+ "country": "Велика Британія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Рос Аткінс",
+  "en": "Ros Atkins"
+ },
+ "sort": {
+  "uk": "Аткінс Рос",
+  "en": "Atkins Ros"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "британський журналіст, аналітичний редактор BBC News, засновник проєкту «50:50»",
+  "en": "British journalist, analysis editor at BBC News, founder of the 50:50 Project"
+ },
+ "summary": {
+  "uk": "Аналітичний редактор BBC News, ведучий Outside Source. 2017 року започаткував у BBC проєкт «50:50» за рівне представлення жінок у медіаконтенті.",
+  "en": "BBC News analysis editor and presenter of Outside Source. In 2017 he started the BBC's 50:50 Project for equal representation of women in media content."
+ },
+ "bio": {
+  "uk": "Рос Аткінс прийшов на BBC 2001 року продюсером радіостанції 5 Live. З 2014 року веде програму Outside Source на BBC World News. У червні 2022 року BBC News призначила його аналітичним редактором.\n\n2017 року він започаткував у своїй програмі проєкт «50:50»: команди самі рахують, скільки жінок з'являється в їхньому контенті. Ініціатива поширилася на всю BBC, а потім на понад сто організацій у різних країнах.\n\nУ грудні 2026 року на механізм «50:50» послалася голова ГО «Жінки в медіа» Ліза Кузьменко, коли запропонувала доручити такий підрахунок штучному інтелекту.",
+  "en": "Ros Atkins joined the BBC in 2001 as a producer at 5 Live. Since 2014 he has presented Outside Source on BBC World News. In June 2022 BBC News named him analysis editor.\n\nIn 2017 he started the 50:50 Project on his programme: teams count how many women appear in their own content. The initiative spread across the BBC and then to more than a hundred organisations in many countries.\n\nIn December 2026 Liza Kuzmenko, head of the Ukrainian NGO Women in Media, cited the 50:50 method when she suggested handing such counting to artificial intelligence."
+ },
+ "facts": [
+  [
+   "Посада",
+   "аналітичний редактор BBC News"
+  ],
+  [
+   "Проєкт",
+   "«50:50», з 2017 року"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Ros Atkins"
+  ],
+  "check": [
+   "Atkins"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Press Gazette: Ros Atkins named BBC analysis editor",
+   "url": "https://pressgazette.co.uk/the-wire/ros-atkins-named-bbc-analysis-editor"
+  },
+  {
+   "title": "Press Gazette: Ros Atkins interview",
+   "url": "https://pressgazette.co.uk/publishers/broadcast/ros-atkins-interview-bbc/"
+  },
+  {
+   "title": "London Business School: Ros Atkins and the 50:50 Project at the BBC",
+   "url": "https://www.london.edu/faculty-and-research/academic-research/r/ros-atkins-and-the-5050-project-at-the-bbc-a"
+  },
+  {
+   "title": "UN SDG Partnerships: 50:50 The Equality Project",
+   "url": "https://sdgs.un.org/partnerships/5050-equality-project"
+  },
+  {
+   "title": "ProMedia: ШІ може допомогти з гендерним балансом у медіа, — Ліза Кузьменко",
+   "url": "https://news.promedia.report/article/shi-mozhe-dopomohty-z-hendernym-balansom-u-media-liza-kuzmenko"
+  }
+ ],
+ "updated": "2026-12-02"
+}

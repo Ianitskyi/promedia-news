@@ -146,6 +146,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-hudyma",
+    "tag": "Анастасія Гудима",
+    "aliases": [
+      "Настя Гудима"
+    ],
+    "name": {
+      "uk": "Анастасія Гудима",
+      "en": "Anastasiia Hudyma"
+    },
+    "role": {
+      "uk": "продюсерка проєктів з розмаїття, рівності та інклюзії Суспільного",
+      "en": "producer of diversity, equality and inclusion projects at Suspilne"
+    },
+    "summary": {
+      "uk": "Продюсерка проєктів з розмаїття, рівності та інклюзії Суспільного; раніше керувала Координаційним центром мовлення національних меншин.",
+      "en": "Producer of diversity, equality and inclusion projects at Suspilne; previously headed its Coordination Centre for National Minorities Broadcasting."
+    }
+  },
+  {
     "slug": "anastasiia-rudenko",
     "tag": "Анастасія Руденко",
     "aliases": [],
@@ -5737,6 +5756,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Власний кореспондент «Укрінформу» у Франції, якого 2016 року затримали в Москві й засудили за «шпигунство» в закритому процесі; звільнений під час обміну 2019 року.",
       "en": "Ukrinform correspondent in France detained in Moscow in 2016 and convicted of “espionage” in a closed trial; freed in a 2019 exchange."
+    }
+  },
+  {
+    "slug": "ros-atkins",
+    "tag": "Рос Аткінс",
+    "aliases": [],
+    "name": {
+      "uk": "Рос Аткінс",
+      "en": "Ros Atkins"
+    },
+    "role": {
+      "uk": "британський журналіст, аналітичний редактор BBC News, засновник проєкту «50:50»",
+      "en": "British journalist, analysis editor at BBC News, founder of the 50:50 Project"
+    },
+    "summary": {
+      "uk": "Аналітичний редактор BBC News, ведучий Outside Source. 2017 року започаткував у BBC проєкт «50:50» за рівне представлення жінок у медіаконтенті.",
+      "en": "BBC News analysis editor and presenter of Outside Source. In 2017 he started the BBC's 50:50 Project for equal representation of women in media content."
     }
   },
   {
