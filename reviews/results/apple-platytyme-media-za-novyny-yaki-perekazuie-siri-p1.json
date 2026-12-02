@@ -1,0 +1,197 @@
+{
+  "slug": "apple-platytyme-media-za-novyny-yaki-perekazuie-siri",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-02T09:49:42.803Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти загалом точні й збігаються з пресрелізом Apple (30.11.2026), Nieman Lab і The Information. Серйозних фактичних помилок немає, але є неточність в описі тесту Nieman Lab: на запитання про вихідні Siri все ж дала два посилання, тільки не на ті три події, які назвала. Список партнерів подано так, ніби він повний, хоча Apple пише «and many more». Також варто уточнити формулу про 100 млн доларів. Плагіату немає. Правила редакції порушено в кількох місцях: немає виділення ==…==, авторку Nieman Lab не виділено жирним і не названо її посаду, іноземні видання не пояснено. Подвійну атрибуцію в абзаці про WSJ варто переписати.",
+    "factCheck": [
+      {
+        "claim": "Apple повідомила про угоди 30 листопада",
+        "status": "confirmed",
+        "evidence": "Сторінка Apple Newsroom датована 30 листопада 2026 року (з позначкою UPDATE). Nieman Lab опублікував статтю того самого дня.",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата: «минулі й актуальні матеріали вибраних новинних видань з усього світу» стануть частиною відповідей Siri на загальні запитання",
+        "status": "confirmed",
+        "evidence": "В оригіналі: \"past and real-time reporting from select news publications across the globe will be integrated into broad world knowledge responses\". Переклад близький, але «real-time» точніше передати як «оперативні» або «свіжі», а не «актуальні».",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": "«архівні й оперативні матеріали вибраних новинних видань з усього світу»"
+      },
+      {
+        "claim": "Список першої групи партнерів (AP, BBC, CNN, The Guardian, The Washington Post, The Atlantic, Axios, The Telegraph, LA Times, ABC, RNZ, The Chosun Daily, The Globe and Mail, Toronto Star, Condé Nast, Hearst, People Inc., Postmedia, USA Today Co. з місцевими газетами, Sports Illustrated, Newsmax)",
+        "status": "doubtful",
+        "evidence": "Усі назви є в пресрелізі. Місцеві газети USA Today Co. — The Arizona Republic, The Detroit News, The Indianapolis Star, The Tennessean. Але Apple закінчує список словами \"and many more\", тож у тексті він повний лише на вигляд. Що Newsmax консервативний, у джерелах не сказано, але це загальновідомий факт.",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": "«Серед перших партнерів — …» замість «До першої групи партнерів увійшли …». Можна назвати місцеві газети, наприклад: «…USA Today Co. разом із її місцевими газетами, як-от The Arizona Republic і The Detroit News»."
+      },
+      {
+        "claim": "Apple обіцяє додати інших видавців, зокрема регіональних",
+        "status": "confirmed",
+        "evidence": "\"will partner with additional global and regional publishers to deliver locally relevant news content\"",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": ""
+      },
+      {
+        "claim": "Apple не розкриває, скільки отримають медіа",
+        "status": "confirmed",
+        "evidence": "У пресрелізі умов немає. Nieman Lab пише, що Apple не відповіла на запит про коментар.",
+        "sourceUrl": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
+        "fix": ""
+      },
+      {
+        "claim": "The Information з посиланням на двох обізнаних співрозмовників: окремий фонд, частка залежно від того, як часто використовують матеріали",
+        "status": "confirmed",
+        "evidence": "\"two people familiar with the deals\"; \"Publishers will be paid based on how much their content is used, out of a pool of money Apple has set aside.\" Розміру фонду The Information не називає. Там же сказано, що нова Siri працює на моделях Google Gemini, — це корисний контекст.",
+        "sourceUrl": "https://www.theinformation.com/briefings/apple-pays-publishers-revenue-pool-improve-siri-ai-news-answers",
+        "fix": "Точніше: «залежно від того, наскільки активно Siri використовує його матеріали»."
+      },
+      {
+        "claim": "У серпні WSJ повідомляв про бюджет від 100 млн доларів і оплату лише за фактичне використання (за Nieman Lab)",
+        "status": "confirmed",
+        "evidence": "Nieman Lab, 13.08.2026, з посиланням на Alexandra Bruell (WSJ): сума \"starts at $100 million\", \"nine-figure budget\", \"publishers paid only when Siri AI uses their content\". Що Apple «обговорювала з видавцями», теж правильно: вона пропонувала \"variable compensation plan\". Чи це загальна сума, чи річна, у джерелі не уточнено.",
+        "sourceUrl": "https://www.niemanlab.org/2026/08/apple-may-start-paying-publishers-to-deliver-news-with-siri-ai/",
+        "fix": "Можна точніше: «пропонувала видавцям бюджет щонайменше 100 мільйонів доларів»."
+      },
+      {
+        "claim": "За схожою моделлю Apple платить видавцям Apple News+ — пропорційно до кліків",
+        "status": "confirmed",
+        "evidence": "\"proportionate to the share of clicks they generate within the platform\" (Nieman Lab, серпень 2026)",
+        "sourceUrl": "https://www.niemanlab.org/2026/08/apple-may-start-paying-publishers-to-deliver-news-with-siri-ai/",
+        "fix": ""
+      },
+      {
+        "claim": "У відповідях Siri мають бути посилання на джерела",
+        "status": "confirmed",
+        "evidence": "\"responses include links to the sources referenced to generate the answer\"",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": ""
+      },
+      {
+        "claim": "Журналістка Nieman Lab Сара Скайр поставила Siri кілька запитань",
+        "status": "confirmed",
+        "evidence": "Авторка — Sarah Scire, заступниця головного редактора (deputy editor) Nieman Lab. Вона питала про новини понеділка, про новини вихідних і про новини Бостона.",
+        "sourceUrl": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
+        "fix": "**Сара Скайр**, заступниця головного редактора Nieman Lab (жирним, з посадою)"
+      },
+      {
+        "claim": "На запитання про головні новини Siri послалася лише на два джерела, одне з яких — добірка DailyAI",
+        "status": "confirmed",
+        "evidence": "Посилань було лише два: на матеріал USA Today Co. через Yahoo News і на добірку DailyAI.",
+        "sourceUrl": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
+        "fix": "Можна додати, що друге посилання вело на матеріал USA Today Co., але через Yahoo News."
+      },
+      {
+        "claim": "У розповіді про три головні події вихідних посилань не було взагалі",
+        "status": "doubtful",
+        "evidence": "На самі три події (захоплення United Fidelity Bank, погрози Ірану дата-центрам США, поворот Іспанії вправо) Siri не послалася. Але у відповіді було два посилання на сторонні джерела: на південноафриканський сайт The Profiler і на пресреліз GlobeNewswire про ланцюги постачання.",
+        "sourceUrl": "https://www.niemanlab.org/2026/11/apple-will-pay-publishers-to-feature-news-in-siri-ai-answers/",
+        "fix": "«…а коли розповідала про три головні події вихідних, на них не послалася зовсім: два посилання у відповіді вели на південноафриканський сайт The Profiler і на пресреліз GlobeNewswire». Варто додати й те, що на запитання про новини Бостона Siri дала посилання на головні сторінки The Boston Globe і місцевих філій CBS та NBC — жодного з них немає серед партнерів Apple."
+      },
+      {
+        "claim": "Siri AI працює в тестовому режимі англійською, французькою, іспанською, португальською, японською й корейською",
+        "status": "confirmed",
+        "evidence": "\"currently available in beta\". Мови: English, French, Japanese, Korean, Portuguese, Spanish. Потрібні iOS, iPadOS, macOS, watchOS або visionOS 27.2 чи новіші.",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": ""
+      },
+      {
+        "claim": "У ЄС функція недоступна на iPhone, iPad і Apple Watch; Apple «конструктивно працює з ЄС»",
+        "status": "confirmed",
+        "evidence": "\"Siri AI is currently unavailable in the EU in iOS, iPadOS, and watchOS\"; \"working constructively with the EU\". Про macOS і visionOS в ЄС Apple нічого не пише, і в тексті це передано коректно.",
+        "sourceUrl": "https://www.apple.com/newsroom/2026/11/apple-partnerships-expand-access-to-news-content-in-siri-ai-responses/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Компанія Apple уклала",
+        "problem": "Слово «компанія» тут зайве: Apple і так усі знають.",
+        "fix": "«Apple уклала…»"
+      },
+      {
+        "fragment": "У серпні The Wall Street Journal повідомляв, що … [писав](…) тоді Nieman Lab",
+        "problem": "В одному реченні дві атрибуції, і друга стоїть наприкінці. Речення важко читати.",
+        "fix": "«Ще в серпні Nieman Lab, посилаючись на The Wall Street Journal, [писав], що Apple пропонувала видавцям бюджет щонайменше 100 мільйонів доларів і оплату лише за фактичне використання матеріалів»."
+      },
+      {
+        "fragment": "з цим поки не все гаразд",
+        "problem": "Розмовне кліше, яке нічого конкретного не каже.",
+        "fix": "«Утім, перша перевірка показала, що Siri посилається на джерела нечасто, і не завжди на партнерів Apple»."
+      },
+      {
+        "fragment": "посилання — слабкими",
+        "problem": "Незрозуміло, що саме «слабке»: посилань мало чи вони ведуть не туди.",
+        "fix": "«…але посилань було мало, і вели вони не на партнерів Apple»."
+      },
+      {
+        "fragment": "оновлена голосова помічниця Siri AI",
+        "problem": "Apple називає її \"an entirely new version of Siri\", тобто це не оновлення, а повністю нова версія.",
+        "fix": "«нова версія голосової помічниці — Siri AI»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей називаємо ім'ям і прізвищем, при першій згадці — жирним і з найвищою посадою",
+        "fragment": "Журналістка Nieman Lab Сара Скайр",
+        "fix": "«Заступниця головного редактора Nieman Lab **Сара Скайр**»"
+      },
+      {
+        "rule": "Іноземні назви організацій — з поясненням при першій згадці",
+        "fragment": "Nieman Lab; The Information; DailyAI",
+        "fix": "«Nieman Lab — видання про журналістику при Гарвардському університеті»; «американське технологічне видання The Information»; «сайт DailyAI, що пише про штучний інтелект»."
+      },
+      {
+        "rule": "Одна ключова думка або цитата виділена маркером ==…==",
+        "fragment": "(виділення немає)",
+        "fix": "Виділити, наприклад: «==кожен видавець отримуватиме частку залежно від того, як часто Siri використовує його матеріали==»."
+      },
+      {
+        "rule": "Технічні примітки наприкінці після лінії --- курсивом (зокрема підпис фото)",
+        "fragment": "*За матеріалами: …*",
+        "fix": "Додати підпис фото, наприклад: «*Фото: Kārlis Dambrāns / Wikimedia Commons, CC BY 2.0 (2014, Siri на iPhone; інтерфейс старої версії)*»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Згадати, що нова Siri працює на моделях Google Gemini (за The Information).",
+        "why": "Читачеві важливо знати, що контент медіа потрапляє в систему, яка спирається на модель Google."
+      },
+      {
+        "suggestion": "Додати приклад із Бостоном: Siri посилалася на The Boston Globe і місцеві CBS та NBC, хоча жодне з цих медіа не є партнером Apple.",
+        "why": "Цей приклад найкраще показує головне протиріччя: Apple платить одним медіа, а Siri посилається на інші."
+      },
+      {
+        "suggestion": "Останній абзац підкріпити фактами: назвати 1–2 схожі угоди інших технологічних компаній (OpenAI, Google, Amazon) або дати посилання на матеріали ProMedia на цю тему.",
+        "why": "Без прикладів «ще один приклад» звучить загально."
+      }
+    ],
+    "headlineOptions": [
+      "Apple платитиме медіа за новини, які переказує Siri",
+      "Apple платитиме BBC, CNN та іншим медіа за новини у відповідях Siri",
+      "Apple ділитиме з медіа гроші залежно від того, як часто Siri цитує їхні новини",
+      "Apple платить медіа за новини для Siri, але перший тест показав, що посилань на них мало"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка: «With UK English Siri understands me much better.jpg» — Siri на iPhone (автор Kārlis Dambrāns, CC BY 2.0, 13.05.2014). Файл на Commons є, ліцензія вільна. Але на фото інтерфейс старої Siri 2014 року, а не Siri AI, тож у підписі варто вказати рік.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:With_UK_English_Siri_understands_me_much_better.jpg — підпис: «Siri на iPhone, 2014. Фото: Kārlis Dambrāns / Wikimedia Commons, CC BY 2.0»"
+      },
+      {
+        "type": "photo",
+        "what": "Скриншот інтерфейсу Siri AI з відповіддю й посиланнями на джерела, якщо Apple опублікувала його в пресрелізі",
+        "whereInText": "Біля абзацу про посилання та тест Nieman Lab",
+        "sourceHint": "Зображення з пресрелізу Apple Newsroom, з підписом «Фото: Apple»"
+      }
+    ]
+  }
+}
