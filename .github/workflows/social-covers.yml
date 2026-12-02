@@ -50,7 +50,17 @@ jobs:
           mkdir -p public/img/social && git add public/img/social
           if ! git diff --cached --quiet; then
             git commit -m "Обкладинки для соцмереж (1200×630)"
-            git pull --rebase origin main && git push origin main
+            # Картинка має спершу опинитися в main: інакше наступний деплой із репозиторію її зітре,
+            # а D1 уже посилатиметься на неї (так 02.12.2026 зникли фото Баффета й Техасу у Facebook).
+            # Тому: до 5 спроб (паралельні пуші — звична справа), а якщо не вийшло — крок падає,
+            # і ні деплой, ні запис у D1 не відбуваються. Наступний запуск зробить усе наново.
+            pushed=""
+            for attempt in 1 2 3 4 5; do
+              if git pull --rebase origin main && git push origin main; then pushed=1; break; fi
+              git rebase --abort 2>/dev/null || true
+              sleep $((attempt * 10))
+            done
+            if [ -z "$pushed" ]; then echo "::error::Не вдалося запушити обкладинки в main — деплой і запис у D1 скасовано."; exit 1; fi
             npx wrangler deploy --keep-vars
           fi
       - name: Record covers in D1

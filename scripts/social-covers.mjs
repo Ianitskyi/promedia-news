@@ -46,8 +46,24 @@ const save = ({id, urlCol, dataCol, src, og, autoPoint}) => {
 
 if (process.argv.includes('--apply')) {
   const pending = existsSync(PENDING) ? JSON.parse(readFileSync(PENDING, 'utf8')) : [];
-  pending.forEach(save);
-  console.log(`Applied ${pending.length} social cover(s).`);
+  // Записуємо в D1 лише ті картинки, які сайт уже справді віддає: інакше Facebook отримає
+  // посилання на неіснуючий файл і опублікує пост без фото (як 02.12.2026). Пропущені
+  // картинки наступний запуск зробить і запише наново.
+  let applied = 0;
+  for (const item of pending) {
+    const url = item.og?.url ? new URL(item.og.url, ORIGIN) : null;
+    if (url) {
+      let ok = false;
+      for (let attempt = 0; attempt < 6 && !ok; attempt++) {
+        if (attempt) await new Promise(r => setTimeout(r, 10000));
+        try { ok = (await fetch(url, {method: 'HEAD', headers: {'User-Agent': 'ProMediaSocialCovers/1.0 (https://news.promedia.report)'}})).ok; } catch {}
+      }
+      if (!ok) { console.log(`::warning::${item.slug || item.id}: ${url} ще не доступна на сайті — не записую в D1.`); continue; }
+    }
+    save(item);
+    applied++;
+  }
+  console.log(`Applied ${applied} of ${pending.length} social cover(s).`);
   process.exit(0);
 }
 
