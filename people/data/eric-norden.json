@@ -1,0 +1,43 @@
+{
+  "slug": "eric-norden",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ерік Норден",
+    "en": "Eric Norden"
+  },
+  "sort": {
+    "uk": "Норден Ерік",
+    "en": "Norden Eric"
+  },
+  "role": {
+    "uk": "американський журналіст, автор інтерв'ю журналу Playboy",
+    "en": "American journalist, author of Playboy interviews"
+  },
+  "summary": {
+    "uk": "Американський журналіст, який 1969 року взяв у Маршалла Маклюена велике інтерв'ю для журналу Playboy.",
+    "en": "American journalist who conducted Playboy's long 1969 interview with Marshall McLuhan."
+  },
+  "bio": {
+    "uk": "Ерік Норден — американський журналіст, автор інтерв'ю для журналу Playboy. Для березневого номера 1969 року він записав велику розмову з теоретиком медіа Маршаллом Маклюеном: за вступом журналу, розмова почалася в домі Маклюена під Торонто, перед каміном. Це інтерв'ю й досі вважають одним із найзрозуміліших викладів ідей Маклюена.",
+    "en": "Eric Norden is an American journalist who wrote interviews for Playboy. For the March 1969 issue he recorded a long conversation with media theorist Marshall McLuhan; according to the magazine's introduction, it began at McLuhan's home near Toronto, in front of the fireplace. The interview is still considered one of the clearest accounts of McLuhan's ideas."
+  },
+  "facts": [
+    [
+      "Відоме інтерв'ю",
+      "Маршалл Маклюен, Playboy, березень 1969"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "The Playboy Interview: Marshall McLuhan (March 1969), UC Davis course copy",
+      "url": "https://web.cs.ucdavis.edu/~rogaway/classes/188/materials/mcluhan2.pdf"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

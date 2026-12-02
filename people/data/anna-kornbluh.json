@@ -1,0 +1,47 @@
+{
+  "slug": "anna-kornbluh",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Анна Корнблу",
+    "en": "Anna Kornbluh"
+  },
+  "sort": {
+    "uk": "Корнблу Анна",
+    "en": "Kornbluh Anna"
+  },
+  "role": {
+    "uk": "американська літературознавиця, професорка Іллінойського університету в Чикаго",
+    "en": "American literary scholar, professor at the University of Illinois Chicago"
+  },
+  "summary": {
+    "uk": "Професорка англійської літератури Іллінойського університету в Чикаго, авторка книжки «Безпосередність, або Стиль запізнілого капіталізму» (2024).",
+    "en": "Professor of English at the University of Illinois Chicago and author of Immediacy, or The Style of Too Late Capitalism (2024)."
+  },
+  "bio": {
+    "uk": "Анна Корнблу — професорка англійської літератури Іллінойського університету в Чикаго. Досліджує роман, кіно й критичну теорію.\n\nУ книжці «Безпосередність, або Стиль запізнілого капіталізму» (Verso, 2024) вона описує сучасну культуру, яка відкидає посередників і складні форми подачі заради «щирості», миттєвості й прямого контакту — від автофікшну до стримінгових серіалів.\n\nНа її ідеї спирається соціолог Вільям Девіс, пояснюючи в The Guardian популярність розмовних шоу; ПроМедіа згадало їх у статті про те, чому ми годинами дивимося, як люди розмовляють.",
+    "en": "Anna Kornbluh is Professor of English at the University of Illinois Chicago, working on the novel, film and critical theory.\n\nIn Immediacy, or The Style of Too Late Capitalism (Verso, 2024) she describes a contemporary culture that rejects mediation and complex forms of representation in favour of 'realness', instantaneity and direct contact — from autofiction to streaming series.\n\nSociologist William Davies drew on her ideas in The Guardian to explain the popularity of talk shows; ProMedia cited them in an article on why we spend hours watching people talk."
+  },
+  "facts": [
+    [
+      "Книжка",
+      "«Immediacy, or The Style of Too Late Capitalism» (2024)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "University of Illinois Chicago: Anna Kornbluh",
+      "url": "https://engl.uic.edu/profiles/kornbluh-anna/"
+    },
+    {
+      "title": "Publishers Weekly: Immediacy, or, the Style of Too Late Capitalism",
+      "url": "https://www.publishersweekly.com/9781804291344"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

@@ -231,6 +231,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "bromance-podcast",
+    "tag": "Броманс",
+    "aliases": [
+      "Bromance",
+      "подкаст «Броманс»"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Броманс",
+      "en": "Bromance"
+    },
+    "type": {
+      "uk": "український подкаст",
+      "en": "Ukrainian podcast"
+    },
+    "summary": {
+      "uk": "Подкаст режисера Нарімана Алієва та журналіста Макса Щербини про кіно, книжки, життя після тридцяти, Крим, Запоріжжя й Київ; виходить із 2023 року.",
+      "en": "Podcast by director Nariman Aliev and journalist Max Shcherbyna about films, books, life after thirty, Crimea, Zaporizhzhia and Kyiv; running since 2023."
+    }
+  },
+  {
     "slug": "bukvy",
     "tag": "Букви",
     "aliases": [],
@@ -1377,6 +1400,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Українська інформаційна агенція «Українські національні новини».",
       "en": "Ukrainian news agency Ukrainian National News."
+    }
+  },
+  {
+    "slug": "ut-2",
+    "tag": "УТ-2",
+    "aliases": [
+      "УТ-2",
+      "UT-2"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "УТ-2",
+      "en": "UT-2"
+    },
+    "type": {
+      "uk": "український подкаст і YouTube-канал",
+      "en": "Ukrainian podcast and YouTube channel"
+    },
+    "summary": {
+      "uk": "Український подкаст довгих розмов про суспільство, політику, історію, бізнес і технології; серед ведучих — Юрій Федоренко.",
+      "en": "Ukrainian podcast of long conversations on society, politics, history, business and technology; its hosts include Yurii Fedorenko."
     }
   },
   {

@@ -1,0 +1,54 @@
+{
+  "slug": "dmytro-hordon",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Дмитро Гордон",
+    "en": "Dmytro Gordon"
+  },
+  "sort": {
+    "uk": "Гордон Дмитро",
+    "en": "Gordon Dmytro"
+  },
+  "aliases": [
+    "Гордон"
+  ],
+  "role": {
+    "uk": "журналіст, ведучий YouTube-каналу «В гостях у Гордона», засновник видання «Гордон»",
+    "en": "Journalist, host of the YouTube channel V Hostiakh u Hordona, founder of the Gordon outlet"
+  },
+  "summary": {
+    "uk": "Український журналіст і інтерв'юер, ведучий програми «В гостях у Дмитра Гордона», засновник газети «Бульвар Гордона» та онлайн-видання «Гордон».",
+    "en": "Ukrainian journalist and interviewer, host of the interview show V Hostiakh u Dmytra Hordona, founder of the newspaper Bulvar Hordona and the online outlet Gordon."
+  },
+  "bio": {
+    "uk": "Дмитро Гордон народився 21 жовтня 1967 року в Києві. Ще студентом Київського інженерно-будівельного інституту почав публікуватися в газетах і після навчання працював у «Вечірньому Києві», згодом — у «Київських відомостях».\n\nЗ 1995 року видавав тижневик «Бульвар», який 2005 року став «Бульваром Гордона». З 1996 року веде програму довгих інтерв'ю «В гостях у Дмитра Гордона», згодом заснував онлайн-видання «Гордон».\n\nЙого YouTube-канал «В гостях у Гордона», за рейтингом «Слова і діла» восени 2026 року, мав 4,55 мільйона підписників і понад 3,4 мільярда переглядів і очолив список найпопулярніших українських блогерів, які пишуть про війну й суспільство.",
+    "en": "Dmytro Gordon was born on 21 October 1967 in Kyiv. While a student at the Kyiv Civil Engineering Institute he began writing for newspapers, and after graduating he worked at Vechirnii Kyiv and later Kyivski Vidomosti.\n\nFrom 1995 he published the weekly Bulvar, renamed Bulvar Hordona in 2005. Since 1996 he has hosted the long-form interview show V Hostiakh u Dmytra Hordona, and he later founded the online outlet Gordon.\n\nAccording to a ranking by Slovo i Dilo in autumn 2026, his YouTube channel V Hostiakh u Hordona had 4.55 million subscribers and more than 3.4 billion views, topping the list of the most popular Ukrainian bloggers covering the war and society."
+  },
+  "facts": [
+    [
+      "Проєкти",
+      "«Бульвар Гордона», «В гостях у Дмитра Гордона», «Гордон»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "LB.ua: Гордон Дмитро Ілліч",
+      "url": "https://lb.ua/file/person/1722_gordon_dmitro_illich.html"
+    },
+    {
+      "title": "«Газета по-українськи»: Дмитро Гордон",
+      "url": "https://gazeta.ua/articles/opinions-journal/_kozhna-lyudina-zdatna-na-podvig-ale-ne-kozhna-pro-ce-znaye/766774"
+    },
+    {
+      "title": "«Слово і діло»: Кого українці дивляться про війну на YouTube",
+      "url": "https://www.slovoidilo.ua/2026/10/23/infografika/suspilstvo/koho-ukrayinczi-dyvlyatsya-pro-vijnu-youtube-yak-zminyvsya-rejtynh-bloheriv-rik"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

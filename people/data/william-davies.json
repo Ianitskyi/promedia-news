@@ -1,0 +1,55 @@
+{
+  "slug": "william-davies",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "expert",
+  "name": {
+    "uk": "Вільям Девіс",
+    "en": "William Davies"
+  },
+  "sort": {
+    "uk": "Девіс Вільям",
+    "en": "Davies William"
+  },
+  "aliases": [
+    "Вілл Девіс",
+    "Will Davies"
+  ],
+  "role": {
+    "uk": "британський соціолог і політичний економіст, професор Голдсмітського коледжу Лондонського університету",
+    "en": "British sociologist and political economist, professor at Goldsmiths, University of London"
+  },
+  "summary": {
+    "uk": "Соціолог і політичний економіст, професор політичної економії Голдсмітського коледжу Лондонського університету, автор книжок «Індустрія щастя» і «Нервові держави».",
+    "en": "Sociologist and political economist, Professor of Political Economy at Goldsmiths, University of London, author of The Happiness Industry and Nervous States."
+  },
+  "bio": {
+    "uk": "Вільям Девіс народився 1976 року. Він професор політичної економії Голдсмітського коледжу Лондонського університету і співдиректор Центру досліджень політичної економії (PERC). Досліджує неолібералізм, «науку про щастя», роль експертного знання в політиці й антиекспертні настрої.\n\nАвтор книжок «Межі неолібералізму» (2014), «Індустрія щастя» (2015) і «Нервові держави. Як почуття захопили світ» (2018). Пише для The Guardian, London Review of Books і The New York Times.\n\nУ грудні 2026 року опублікував у The Guardian великий текст про бум розмовних шоу й подкастів, який став приводом для статті ПроМедіа про те, чому ми годинами дивимося, як люди розмовляють.",
+    "en": "William Davies was born in 1976. He is Professor of Political Economy at Goldsmiths, University of London, and co-director of its Political Economy Research Centre (PERC). His research covers neoliberalism, the science of happiness, the political uses of expertise and anti-expert politics.\n\nHe is the author of The Limits of Neoliberalism (2014), The Happiness Industry (2015) and Nervous States: How Feeling Took Over the World (2018). He writes for The Guardian, the London Review of Books and The New York Times.\n\nIn December 2026 he published a long read in The Guardian on the boom in talk shows and podcasts, which prompted ProMedia's article on why we spend hours watching people talk."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професор політичної економії, Голдсмітський коледж Лондонського університету"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Goldsmiths, University of London: Professor Will Davies",
+      "url": "https://www.gold.ac.uk/politics-and-international-relations/staff/davies"
+    },
+    {
+      "title": "Verso Books: William Davies",
+      "url": "https://versobooks.com/authors/1910-william-davies"
+    },
+    {
+      "title": "The Guardian: The rest is chat: how we became obsessed with watching people talk",
+      "url": "https://www.theguardian.com/news/2026/dec/01/the-rest-is-chat-how-we-became-obsessed-with-watching-people-talk"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

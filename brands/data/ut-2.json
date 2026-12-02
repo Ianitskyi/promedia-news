@@ -1,0 +1,58 @@
+{
+  "slug": "ut-2",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "УТ-2",
+    "en": "UT-2"
+  },
+  "sort": {
+    "uk": "УТ-2",
+    "en": "UT-2"
+  },
+  "aliases": [
+    "УТ-2",
+    "UT-2"
+  ],
+  "match": [
+    "УТ-2",
+    "UT-2",
+    "yt-2.com",
+    "@yt-2"
+  ],
+  "type": {
+    "uk": "український подкаст і YouTube-канал",
+    "en": "Ukrainian podcast and YouTube channel"
+  },
+  "summary": {
+    "uk": "Український подкаст довгих розмов про суспільство, політику, історію, бізнес і технології; серед ведучих — Юрій Федоренко.",
+    "en": "Ukrainian podcast of long conversations on society, politics, history, business and technology; its hosts include Yurii Fedorenko."
+  },
+  "bio": {
+    "uk": "УТ-2 виходить на YouTube і подкаст-платформах; на кінець 2026 року в подкасту понад 300 випусків. Розмови з гостями тривають годину-дві й довше; серед рубрик — mvp про технологічний бізнес і fpv про дрони й український мілтех. Серед ведучих — Юрій Федоренко. Проєкт підтримують донатами слухачів.",
+    "en": "UT-2 is released on YouTube and podcast platforms; by late 2026 it had more than 300 episodes. Conversations with guests run one to two hours or longer; its series include mvp on tech business and fpv on drones and Ukrainian defence tech. Its hosts include Yurii Fedorenko; it is supported by listener donations."
+  },
+  "facts": [
+    [
+      "Ведучі",
+      "Юрій Федоренко та інші"
+    ],
+    [
+      "Випусків",
+      "понад 300 (2026)"
+    ]
+  ],
+  "website": "https://www.youtube.com/@yt-2",
+  "sources": [
+    {
+      "title": "NV Подкасти: УТ-2",
+      "url": "https://podcasts.nv.ua/podcast/339-ut-2.html"
+    },
+    {
+      "title": "YouTube: УТ-2",
+      "url": "https://www.youtube.com/@yt-2"
+    }
+  ],
+  "updated": "2026-12-02"
+}

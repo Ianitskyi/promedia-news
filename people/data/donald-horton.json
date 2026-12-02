@@ -1,0 +1,47 @@
+{
+  "slug": "donald-horton",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Дональд Гортон",
+    "en": "Donald Horton"
+  },
+  "sort": {
+    "uk": "Гортон Дональд",
+    "en": "Horton Donald"
+  },
+  "role": {
+    "uk": "американський соціолог, співавтор поняття «парасоціальні стосунки»",
+    "en": "American sociologist who co-coined the term parasocial interaction"
+  },
+  "summary": {
+    "uk": "Американський соціолог, який 1956 року разом із Річардом Волем описав «парасоціальні стосунки» між глядачами й людьми з екрана.",
+    "en": "American sociologist who, with Richard Wohl, described 'para-social interaction' between viewers and on-screen personalities in 1956."
+  },
+  "bio": {
+    "uk": "Дональд Гортон — американський соціолог. 1956 року разом із Річардом Волем опублікував у журналі Psychiatry статтю «Mass Communication and Para-Social Interaction», де описав «парасоціальні стосунки» — одностороннє відчуття близькості глядачів до телеведучих і інших людей з екрана.\n\nУ 2025 році Кембриджський словник обрав слово «парасоціальний» словом року.",
+    "en": "Donald Horton was an American sociologist. In 1956, with Richard Wohl, he published 'Mass Communication and Para-Social Interaction' in the journal Psychiatry, describing the one-sided sense of intimacy viewers feel towards television hosts and other on-screen figures.\n\nIn 2025 Cambridge Dictionary chose 'parasocial' as its word of the year."
+  },
+  "facts": [
+    [
+      "Праця",
+      "«Mass Communication and Para-Social Interaction» (1956, з Річардом Волем)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Horton D., Wohl R. R. Mass Communication and Para-Social Interaction. Psychiatry, 1956",
+      "url": "https://doi.org/10.1080/00332747.1956.11023049"
+    },
+    {
+      "title": "University of Cambridge: Cambridge Dictionary Word of the Year 2025 — parasocial",
+      "url": "https://www.cam.ac.uk/news/cambridge-dictionary-reveals-word-of-the-year-2025"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

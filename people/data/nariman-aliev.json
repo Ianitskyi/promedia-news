@@ -1,0 +1,55 @@
+{
+  "slug": "nariman-aliev",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Наріман Алієв",
+    "en": "Nariman Aliev"
+  },
+  "sort": {
+    "uk": "Алієв Наріман",
+    "en": "Aliev Nariman"
+  },
+  "role": {
+    "uk": "кримськотатарський кінорежисер, співведучий подкасту «Броманс»",
+    "en": "Crimean Tatar film director, co-host of the Bromance podcast"
+  },
+  "summary": {
+    "uk": "Український кінорежисер і сценарист кримськотатарського походження, автор фільму «Додому» (2019); разом із журналістом Максом Щербиною веде подкаст «Броманс».",
+    "en": "Ukrainian film director and screenwriter of Crimean Tatar origin, maker of Evge (Homeward, 2019); co-hosts the Bromance podcast with journalist Max Shcherbyna."
+  },
+  "bio": {
+    "uk": "Наріман Алієв — український режисер і сценарист кримськотатарського походження, родом із Криму. Його короткометражний фільм «Без тебе» 2016 року номінували на «Кришталевого ведмедя» Берлінського кінофестивалю.\n\nПовнометражний дебют «Додому» (Evge) про кримськотатарську родину 2019 року показали в програмі «Особливий погляд» Каннського кінофестивалю; головну роль зіграв Ахтем Сеітаблаєв.\n\nЗ 2023 року разом із журналістом Максом Щербиною раз на два тижні випускає подкаст «Броманс» про кіно, книжки, життя після тридцяти, Крим, Запоріжжя й Київ.",
+    "en": "Nariman Aliev is a Ukrainian director and screenwriter of Crimean Tatar origin, born in Crimea. His 2016 short film Without You was nominated for the Crystal Bear at the Berlin International Film Festival.\n\nHis feature debut Evge (Homeward), about a Crimean Tatar family, premiered in 2019 in the Un Certain Regard section of the Cannes Film Festival, starring Akhtem Seitablaiev.\n\nSince 2023 he and journalist Max Shcherbyna have released the fortnightly Bromance podcast about films, books, life after thirty, Crimea, Zaporizhzhia and Kyiv."
+  },
+  "facts": [
+    [
+      "Фільм",
+      "«Додому» (2019)"
+    ],
+    [
+      "Подкаст",
+      "«Броманс» (з 2023)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "«Українська правда. Життя»: Фільм українського режисера увійшов до конкурсної програми Каннського кінофестивалю",
+      "url": "https://life.pravda.com.ua/culture/2019/04/19/236625/"
+    },
+    {
+      "title": "LB.ua: Канни-2019. Кримська одісея Нарімана Алієва",
+      "url": "https://lb.ua/culture/2019/05/23/427621_kanni2019_krimska_odiseya.html"
+    },
+    {
+      "title": "Apple Podcasts: Bromance",
+      "url": "https://podcasts.apple.com/ua/podcast/bromance/id1680582863"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "byung-chul-han",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "expert",
+  "name": {
+    "uk": "Бьонг-Чхоль Хан",
+    "en": "Byung-Chul Han"
+  },
+  "sort": {
+    "uk": "Хан Бьонг-Чхоль",
+    "en": "Han Byung-Chul"
+  },
+  "aliases": [
+    "Бюнг-Чул Хан",
+    "Пен Чхоль Хан"
+  ],
+  "role": {
+    "uk": "німецький філософ і культуролог",
+    "en": "German philosopher and cultural theorist"
+  },
+  "summary": {
+    "uk": "Німецький філософ південнокорейського походження, колишній професор Берлінського університету мистецтв; досліджує, як цифрові технології й медіа змінюють суспільство.",
+    "en": "German philosopher of South Korean origin and former professor at the Berlin University of the Arts who studies how digital technology and media change society."
+  },
+  "bio": {
+    "uk": "Бьонг-Чхоль Хан народився 1959 року в Сеулі, вивчав металургію в Кореї, а згодом — філософію, німецьку літературу й католицьку теологію у Фрайбурзі та Мюнхені. Викладав у Берлінському університеті мистецтв.\n\nДосліджує вплив цифрових технологій, медіа й неолібералізму на суспільство: інформаційне перенасичення, соцмережі, комунікацію, свободу й владу. Серед найвідоміших книжок — «Суспільство втоми», «Психополітика», «Інфократія» та «Криза оповіді» (2023).\n\nУ «Кризі оповіді» Хан пише, що жоден сторітелінг не відтворить вогнища, біля якого люди розповідали одне одному історії: цифровий екран, що прийшов на його місце, розділяє людей на самотніх споживачів. Цю думку ПроМедіа використало в статті про те, чому ми годинами дивимося, як люди розмовляють.",
+    "en": "Byung-Chul Han was born in 1959 in Seoul and studied metallurgy in Korea and then philosophy, German literature and Catholic theology in Freiburg and Munich. He taught at the Berlin University of the Arts.\n\nHe studies how digital technology, media and neoliberalism affect society: information overload, social media, communication, freedom and power. His best-known books include The Burnout Society, Psychopolitics, Infocracy and The Crisis of Narration (2023).\n\nIn The Crisis of Narration Han argues that no storytelling can recreate the fire around which people once told each other stories: the digital screen that replaced it splits people into lonely consumers. ProMedia drew on this idea in an article on why we spend hours watching people talk."
+  },
+  "facts": [
+    [
+      "Найвідоміші книжки",
+      "«Суспільство втоми», «Інфократія», «Криза оповіді»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Verso Books: Byung-Chul Han",
+      "url": "https://www.versobooks.com/authors/2191-byung-chul-han"
+    },
+    {
+      "title": "Polity / Wiley: The Crisis of Narration",
+      "url": "https://www.wiley.com/en-us/The+Crisis+of+Narration-p-9781509560448"
+    },
+    {
+      "title": "Matthes & Seitz Berlin: Byung-Chul Han, Die Krise der Narration",
+      "url": "https://www.matthes-seitz-berlin.de/buch/die-krise-der-narration.html"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

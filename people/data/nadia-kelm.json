@@ -20,8 +20,8 @@
     "en": "Journalist at the Ukrainian outlet Texty.org.ua."
   },
   "bio": {
-    "uk": "У листопаді 2026 року Надя Кельм разом із колегами з Texty.org.ua опублікувала дослідження «Фабрика суспільної думки» про ботів у коментарях під відео українських суспільно-політичних каналів на YouTube: команда проаналізувала 94 мільйони коментарів і виявила 42 тисячі ботів.\n\nІнші матеріали — на [сторінці автора на Texty.org.ua](https://texty.org.ua/author/nadja-kelm/).",
-    "en": "In November 2026, Nadia Kelm and colleagues at Texty.org.ua published “The Opinion Factory”, a study of bots in the comments under videos from Ukrainian current-affairs channels on YouTube: the team analysed 94 million comments and detected 42,000 bots.\n\nHer other work is on [the author page at Texty.org.ua](https://texty.org.ua/author/nadja-kelm/)."
+    "uk": "У листопаді 2026 року Надя Кельм разом із колегами з Texty.org.ua опублікувала дослідження «Фабрика суспільної думки» про ботів у коментарях під відео українських суспільно-політичних каналів на YouTube: команда проаналізувала 94 мільйони коментарів і виявила 42 тисячі ботів.\n\nІнші матеріали — на [сторінці автора на Texty.org.ua](https://texty.org.ua/author/nadja-kelm/).\n\nУ грудні 2026 року ПроМедіа згадало її з Сергієм Міхальковим дослідження Texty.org.ua про найпопулярніших коментаторів українського YouTube (118 тисяч відео, 7,2 мільярда переглядів) у статті про те, чому ми годинами дивимося, як люди розмовляють.",
+    "en": "In November 2026, Nadia Kelm and colleagues at Texty.org.ua published “The Opinion Factory”, a study of bots in the comments under videos from Ukrainian current-affairs channels on YouTube: the team analysed 94 million comments and detected 42,000 bots.\n\nHer other work is on [the author page at Texty.org.ua](https://texty.org.ua/author/nadja-kelm/).\n\nIn December 2026 ProMedia cited her Texty.org.ua study with Serhii Mikhalkov of the most popular commentators on Ukrainian YouTube (118,000 videos, 7.2 billion views) in an article on why we spend hours watching people talk."
   },
   "sources": [
     {
@@ -31,7 +31,11 @@
     {
       "title": "Texty.org.ua: Фабрика суспільної думки. Як діють боти на українському Ютубі",
       "url": "https://texty.org.ua/projects/118705/fabryka-suspilnoyi-dumky-yak-diyut-boty-na-ukrayinskomu-yutubi/"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-02"
 }

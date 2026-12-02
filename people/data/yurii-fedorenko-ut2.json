@@ -1,0 +1,54 @@
+{
+  "slug": "yurii-fedorenko-ut2",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Юрій Федоренко",
+    "en": "Yurii Fedorenko"
+  },
+  "sort": {
+    "uk": "Федоренко Юрій",
+    "en": "Fedorenko Yurii"
+  },
+  "aliases": [
+    "Юра Федоренко"
+  ],
+  "role": {
+    "uk": "айтівець, один із ведучих подкасту УТ-2",
+    "en": "IT professional, one of the hosts of the UT-2 podcast"
+  },
+  "summary": {
+    "uk": "Український айтівець і один із ведучих подкасту УТ-2 — довгих розмов про суспільство, політику, історію, бізнес і технології.",
+    "en": "Ukrainian IT professional and one of the hosts of the UT-2 podcast, which features long conversations on society, politics, history, business and technology."
+  },
+  "bio": {
+    "uk": "Юрій Федоренко — український айтівець, керівник у компанії MacPaw, співведучий подкасту DOU. Разом з іншими ведучими робить подкаст УТ-2, який виходить на YouTube і подкаст-платформах; на кінець 2026 року в подкасту понад 300 випусків. Розмови з гостями тривають годину-дві й довше; серед рубрик — mvp про технологічний бізнес, fpv про дрони й український мілтех і «Проспорт».\n\nНе слід плутати з командиром полку безпілотних систем «Ахіллес», який має такі самі ім'я та прізвище.",
+    "en": "Yurii Fedorenko is a Ukrainian IT professional, a manager at MacPaw and a co-host of the DOU podcast. With other hosts he makes the UT-2 podcast, released on YouTube and podcast platforms; by late 2026 it had more than 300 episodes. Conversations with guests run one to two hours or longer; its series include mvp on tech business, fpv on drones and Ukrainian defence tech, and Prosport.\n\nHe should not be confused with the commander of the Achilles unmanned systems regiment, who has the same name."
+  },
+  "facts": [
+    [
+      "Проєкти",
+      "подкаст УТ-2, подкаст DOU"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "NV Подкасти: УТ-2",
+      "url": "https://podcasts.nv.ua/podcast/339-ut-2.html"
+    },
+    {
+      "title": "Сайт УТ-2",
+      "url": "https://yt-2.com"
+    },
+    {
+      "title": "DOU: Подкаст DOU #32 (Юра Федоренко, MacPaw)",
+      "url": "https://dou.ua/lenta/articles/dou-podcast-32/"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

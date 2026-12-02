@@ -399,6 +399,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anna-kornbluh",
+    "tag": "Анна Корнблу",
+    "aliases": [],
+    "name": {
+      "uk": "Анна Корнблу",
+      "en": "Anna Kornbluh"
+    },
+    "role": {
+      "uk": "американська літературознавиця, професорка Іллінойського університету в Чикаго",
+      "en": "American literary scholar, professor at the University of Illinois Chicago"
+    },
+    "summary": {
+      "uk": "Професорка англійської літератури Іллінойського університету в Чикаго, авторка книжки «Безпосередність, або Стиль запізнілого капіталізму» (2024).",
+      "en": "Professor of English at the University of Illinois Chicago and author of Immediacy, or The Style of Too Late Capitalism (2024)."
+    }
+  },
+  {
     "slug": "anna-myroniuk",
     "tag": "Анна Миронюк",
     "aliases": [
@@ -902,6 +919,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "byung-chul-han",
+    "tag": "Бьонг-Чхоль Хан",
+    "aliases": [
+      "Бюнг-Чул Хан",
+      "Пен Чхоль Хан"
+    ],
+    "name": {
+      "uk": "Бьонг-Чхоль Хан",
+      "en": "Byung-Chul Han"
+    },
+    "role": {
+      "uk": "німецький філософ і культуролог",
+      "en": "German philosopher and cultural theorist"
+    },
+    "summary": {
+      "uk": "Німецький філософ південнокорейського походження, колишній професор Берлінського університету мистецтв; досліджує, як цифрові технології й медіа змінюють суспільство.",
+      "en": "German philosopher of South Korean origin and former professor at the Berlin University of the Arts who studies how digital technology and media change society."
+    }
+  },
+  {
     "slug": "viet-thanh-nguyen",
     "tag": "В'єт Тхань Нгуєн",
     "aliases": [
@@ -1179,6 +1216,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент The Times у Кримській війні, якого називають «батьком» воєнних кореспондентів.",
       "en": "The Times correspondent in the Crimean War, regarded as the father of war correspondents."
+    }
+  },
+  {
+    "slug": "william-davies",
+    "tag": "Вільям Девіс",
+    "aliases": [
+      "Вілл Девіс",
+      "Will Davies"
+    ],
+    "name": {
+      "uk": "Вільям Девіс",
+      "en": "William Davies"
+    },
+    "role": {
+      "uk": "британський соціолог і політичний економіст, професор Голдсмітського коледжу Лондонського університету",
+      "en": "British sociologist and political economist, professor at Goldsmiths, University of London"
+    },
+    "summary": {
+      "uk": "Соціолог і політичний економіст, професор політичної економії Голдсмітського коледжу Лондонського університету, автор книжок «Індустрія щастя» і «Нервові держави».",
+      "en": "Sociologist and political economist, Professor of Political Economy at Goldsmiths, University of London, author of The Happiness Industry and Nervous States."
     }
   },
   {
@@ -2290,6 +2347,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-hordon",
+    "tag": "Дмитро Гордон",
+    "aliases": [
+      "Гордон"
+    ],
+    "name": {
+      "uk": "Дмитро Гордон",
+      "en": "Dmytro Gordon"
+    },
+    "role": {
+      "uk": "журналіст, ведучий YouTube-каналу «В гостях у Гордона», засновник видання «Гордон»",
+      "en": "Journalist, host of the YouTube channel V Hostiakh u Hordona, founder of the Gordon outlet"
+    },
+    "summary": {
+      "uk": "Український журналіст і інтерв'юер, ведучий програми «В гостях у Дмитра Гордона», засновник газети «Бульвар Гордона» та онлайн-видання «Гордон».",
+      "en": "Ukrainian journalist and interviewer, host of the interview show V Hostiakh u Dmytra Hordona, founder of the newspaper Bulvar Hordona and the online outlet Gordon."
+    }
+  },
+  {
     "slug": "dmytro-labutkin",
     "tag": "Дмитро Лабуткін",
     "aliases": [
@@ -2397,6 +2473,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній ведучий CNN, якого 2026 року заарештували федеральні агенти після зйомки протесту в церкві в Міннесоті.",
       "en": "Former CNN anchor arrested by federal agents in 2026 after filming a protest in a Minnesota church."
+    }
+  },
+  {
+    "slug": "donald-horton",
+    "tag": "Дональд Гортон",
+    "aliases": [],
+    "name": {
+      "uk": "Дональд Гортон",
+      "en": "Donald Horton"
+    },
+    "role": {
+      "uk": "американський соціолог, співавтор поняття «парасоціальні стосунки»",
+      "en": "American sociologist who co-coined the term parasocial interaction"
+    },
+    "summary": {
+      "uk": "Американський соціолог, який 1956 року разом із Річардом Волем описав «парасоціальні стосунки» між глядачами й людьми з екрана.",
+      "en": "American sociologist who, with Richard Wohl, described 'para-social interaction' between viewers and on-screen personalities in 1956."
     }
   },
   {
@@ -2603,6 +2696,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст-фрилансер, який 2026 року захистив в Амстердамському університеті дисертацію про те, як уявлення про журналістику впливають на роботу фрилансерів.",
       "en": "Freelance journalist who in 2026 defended a PhD thesis at the University of Amsterdam on how perceptions of newswork shape freelancers' work."
+    }
+  },
+  {
+    "slug": "eric-norden",
+    "tag": "Ерік Норден",
+    "aliases": [],
+    "name": {
+      "uk": "Ерік Норден",
+      "en": "Eric Norden"
+    },
+    "role": {
+      "uk": "американський журналіст, автор інтерв'ю журналу Playboy",
+      "en": "American journalist, author of Playboy interviews"
+    },
+    "summary": {
+      "uk": "Американський журналіст, який 1969 року взяв у Маршалла Маклюена велике інтерв'ю для журналу Playboy.",
+      "en": "American journalist who conducted Playboy's long 1969 interview with Marshall McLuhan."
     }
   },
   {
@@ -3695,6 +3805,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maksym-shcherbyna",
+    "tag": "Макс Щербина",
+    "aliases": [
+      "Максим Щербина"
+    ],
+    "name": {
+      "uk": "Макс Щербина",
+      "en": "Max Shcherbyna"
+    },
+    "role": {
+      "uk": "журналіст, редактор «Телебачення Торонто», співведучий подкасту «Броманс»",
+      "en": "Journalist, editor at Toronto Television, co-host of the Bromance podcast"
+    },
+    "summary": {
+      "uk": "Журналіст і сценарист із Запоріжжя, редактор і співведучий проєктів «Телебачення Торонто»; разом із режисером Наріманом Алієвим веде подкаст «Броманс».",
+      "en": "Journalist and screenwriter from Zaporizhzhia, editor and co-host at Toronto Television; co-hosts the Bromance podcast with director Nariman Aliev."
+    }
+  },
+  {
     "slug": "maksym-savchuk",
     "tag": "Максим Савчук",
     "aliases": [],
@@ -4402,6 +4531,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Іранська журналістка й правозахисниця, лауреатка Нобелівської премії миру 2023 року, яку влада Ірану роками переслідує й ув'язнює.",
       "en": "Iranian journalist and human rights defender, 2023 Nobel Peace Prize laureate, persecuted and repeatedly jailed by the Iranian authorities."
+    }
+  },
+  {
+    "slug": "nariman-aliev",
+    "tag": "Наріман Алієв",
+    "aliases": [],
+    "name": {
+      "uk": "Наріман Алієв",
+      "en": "Nariman Aliev"
+    },
+    "role": {
+      "uk": "кримськотатарський кінорежисер, співведучий подкасту «Броманс»",
+      "en": "Crimean Tatar film director, co-host of the Bromance podcast"
+    },
+    "summary": {
+      "uk": "Український кінорежисер і сценарист кримськотатарського походження, автор фільму «Додому» (2019); разом із журналістом Максом Щербиною веде подкаст «Броманс».",
+      "en": "Ukrainian film director and screenwriter of Crimean Tatar origin, maker of Evge (Homeward, 2019); co-hosts the Bromance podcast with journalist Max Shcherbyna."
     }
   },
   {
@@ -5206,6 +5352,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "polly-wiessner",
+    "tag": "Поллі Віснер",
+    "aliases": [
+      "Polly W. Wiessner",
+      "Поллі Вісснер"
+    ],
+    "name": {
+      "uk": "Поллі Віснер",
+      "en": "Polly Wiessner"
+    },
+    "role": {
+      "uk": "американська антропологиня, дослідниця Університету Юти",
+      "en": "American anthropologist, University of Utah"
+    },
+    "summary": {
+      "uk": "Антропологиня, яка з 1974 року досліджує життя жу/'хоансі в пустелі Калахарі; авторка відомого дослідження про те, як розмови біля вогнища формували людські спільноти.",
+      "en": "Anthropologist who has studied the Ju/'hoansi of the Kalahari since 1974; author of a widely cited study on how firelight talk shaped human societies."
+    }
+  },
+  {
     "slug": "puma-shen",
     "tag": "Пума Шень",
     "aliases": [
@@ -5372,6 +5538,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Німецький журналіст, який у 1930-х — на початку 1940-х років очолював у Токіо радянську шпигунську мережу.",
       "en": "German journalist who ran a Soviet spy ring in Tokyo in the 1930s and early 1940s."
+    }
+  },
+  {
+    "slug": "richard-wohl",
+    "tag": "Річард Воль",
+    "aliases": [
+      "Річард Р. Воль"
+    ],
+    "name": {
+      "uk": "Річард Воль",
+      "en": "Richard Wohl"
+    },
+    "role": {
+      "uk": "американський соціолог, співавтор поняття «парасоціальні стосунки»",
+      "en": "American sociologist who co-coined the term parasocial interaction"
+    },
+    "summary": {
+      "uk": "Американський соціолог, який 1956 року разом із Дональдом Гортоном описав «парасоціальні стосунки» між глядачами й людьми з екрана.",
+      "en": "American sociologist who, with Donald Horton, described 'para-social interaction' between viewers and on-screen personalities in 1956."
     }
   },
   {
@@ -6488,6 +6673,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "fedir-popadiuk",
+    "tag": "Федір Попадюк",
+    "aliases": [],
+    "name": {
+      "uk": "Федір Попадюк",
+      "en": "Fedir Popadiuk"
+    },
+    "role": {
+      "uk": "керівник відділу подкастів «Української правди»",
+      "en": "Head of podcasts at Ukrainska Pravda"
+    },
+    "summary": {
+      "uk": "Керівник відділу подкастів «Української правди»; запустив подкасти видання, починаючи з посади SMM-менеджера.",
+      "en": "Head of the podcast department at Ukrainska Pravda, who launched the outlet's podcasts while working as its social media manager."
+    }
+  },
+  {
     "slug": "philip-gibbs",
     "tag": "Філіп Гіббс",
     "aliases": [],
@@ -6914,6 +7116,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Автор роману «Танго смерті»; навесні 2025 року через його колонку в «Збручі» стався найгучніший внутрішній конфлікт Українського ПЕН.",
       "en": "Author of the novel Tango of Death; in spring 2025 his column in Zbruch sparked PEN Ukraine's loudest internal conflict."
+    }
+  },
+  {
+    "slug": "yurii-fedorenko-ut2",
+    "tag": "Юрій Федоренко",
+    "aliases": [
+      "Юра Федоренко"
+    ],
+    "name": {
+      "uk": "Юрій Федоренко",
+      "en": "Yurii Fedorenko"
+    },
+    "role": {
+      "uk": "айтівець, один із ведучих подкасту УТ-2",
+      "en": "IT professional, one of the hosts of the UT-2 podcast"
+    },
+    "summary": {
+      "uk": "Український айтівець і один із ведучих подкасту УТ-2 — довгих розмов про суспільство, політику, історію, бізнес і технології.",
+      "en": "Ukrainian IT professional and one of the hosts of the UT-2 podcast, which features long conversations on society, politics, history, business and technology."
     }
   },
   {

@@ -1,0 +1,51 @@
+{
+  "slug": "polly-wiessner",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Поллі Віснер",
+    "en": "Polly Wiessner"
+  },
+  "sort": {
+    "uk": "Віснер Поллі",
+    "en": "Wiessner Polly"
+  },
+  "aliases": [
+    "Polly W. Wiessner",
+    "Поллі Вісснер"
+  ],
+  "role": {
+    "uk": "американська антропологиня, дослідниця Університету Юти",
+    "en": "American anthropologist, University of Utah"
+  },
+  "summary": {
+    "uk": "Антропологиня, яка з 1974 року досліджує життя жу/'хоансі в пустелі Калахарі; авторка відомого дослідження про те, як розмови біля вогнища формували людські спільноти.",
+    "en": "Anthropologist who has studied the Ju/'hoansi of the Kalahari since 1974; author of a widely cited study on how firelight talk shaped human societies."
+  },
+  "bio": {
+    "uk": "Поллі Віснер — американська антропологиня, пов'язана з Університетом Юти. З 1974 року вона працює серед жу/'хоансі — мисливців і збирачів пустелі Калахарі, а також досліджує народ енга в Папуа Новій Гвінеї.\n\n2014 року в журналі PNAS вона опублікувала статтю «Embers of society», де порівняла денні та вечірні розмови жу/'хоансі: удень переважали скарги й справи, а біля вогнища — історії. Ця робота стала однією з опор статті ПроМедіа про те, чому ми годинами дивимося, як люди розмовляють.",
+    "en": "Polly Wiessner is an American anthropologist affiliated with the University of Utah. Since 1974 she has worked among the Ju/'hoansi hunter-gatherers of the Kalahari and has also studied the Enga of Papua New Guinea.\n\nIn 2014 she published \"Embers of society\" in PNAS, comparing Ju/'hoansi daytime and night-time talk: complaints and practical matters dominated by day, stories by the fire. The study is one of the foundations of ProMedia's article on why we spend hours watching people talk."
+  },
+  "facts": [
+    [
+      "Відома праця",
+      "Embers of society: Firelight talk among the Ju/'hoansi Bushmen (PNAS, 2014)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "PNAS: Embers of society: Firelight talk among the Ju/'hoansi Bushmen",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4191796"
+    },
+    {
+      "title": "University of Utah via EurekAlert!: Firelight talk of the Kalahari Bushmen",
+      "url": "https://www.eurekalert.org/news-releases/518005"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

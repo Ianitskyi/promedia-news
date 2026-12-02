@@ -1,0 +1,58 @@
+{
+  "slug": "maksym-shcherbyna",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Макс Щербина",
+    "en": "Max Shcherbyna"
+  },
+  "sort": {
+    "uk": "Щербина Макс",
+    "en": "Shcherbyna Max"
+  },
+  "aliases": [
+    "Максим Щербина"
+  ],
+  "role": {
+    "uk": "журналіст, редактор «Телебачення Торонто», співведучий подкасту «Броманс»",
+    "en": "Journalist, editor at Toronto Television, co-host of the Bromance podcast"
+  },
+  "summary": {
+    "uk": "Журналіст і сценарист із Запоріжжя, редактор і співведучий проєктів «Телебачення Торонто»; разом із режисером Наріманом Алієвим веде подкаст «Броманс».",
+    "en": "Journalist and screenwriter from Zaporizhzhia, editor and co-host at Toronto Television; co-hosts the Bromance podcast with director Nariman Aliev."
+  },
+  "bio": {
+    "uk": "Макс Щербина народився 1986 року в Запоріжжі. Близько десяти років працював журналістом у запорізьких виданнях, 2015 року запустив на Громадському телебаченні Запоріжжя авторський проєкт «Новини з пальця».\n\nЗ 2017 року працює в команді Романа Вінтоніва (Майкла Щура) — сценаристом, редактором і співведучим проєктів «Телебачення Торонто», зокрема програми «#@)₴?$0».\n\nЗ 2023 року разом із режисером Наріманом Алієвим веде подкаст «Броманс».",
+    "en": "Max Shcherbyna was born in 1986 in Zaporizhzhia. He worked for about ten years as a journalist for Zaporizhzhia outlets and in 2015 launched his own show, News Off the Top of My Head, on Hromadske TV Zaporizhzhia.\n\nSince 2017 he has worked with Roman Vintoniv (Michael Shchur) as a screenwriter, editor and co-host at Toronto Television, including its satirical news show #@)₴?$0.\n\nSince 2023 he has co-hosted the Bromance podcast with director Nariman Aliev."
+  },
+  "facts": [
+    [
+      "Місце роботи",
+      "«Телебачення Торонто»"
+    ],
+    [
+      "Подкаст",
+      "«Броманс» (з 2023)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "zaporizhski.info: Топ місцевих блогерів — Макс Щербина",
+      "url": "https://zaporizhski.info/uk/eternal-1233-top-misczevyh-blogeriv"
+    },
+    {
+      "title": "«Детектор медіа»: спецпоказ фільму «Редакція», модератор — редактор «Телебачення Торонто» Максим Щербина",
+      "url": "https://detector.media/production/article/235571/2024-12-05-naykrashchyy-ukrainskyy-film-pro-media-vid-1988-roku-u-kyievi-vidbuvsya-spetspokaz-strichky-romana-bondarchuka-redaktsiya/"
+    },
+    {
+      "title": "Bromance (RSS): подкаст режисера Нарімана Алієва та журналіста Макса Щербини",
+      "url": "https://anchor.fm/s/de3ab068/podcast/rss"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

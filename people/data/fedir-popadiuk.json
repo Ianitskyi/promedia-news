@@ -1,0 +1,47 @@
+{
+  "slug": "fedir-popadiuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Федір Попадюк",
+    "en": "Fedir Popadiuk"
+  },
+  "sort": {
+    "uk": "Попадюк Федір",
+    "en": "Popadiuk Fedir"
+  },
+  "role": {
+    "uk": "керівник відділу подкастів «Української правди»",
+    "en": "Head of podcasts at Ukrainska Pravda"
+  },
+  "summary": {
+    "uk": "Керівник відділу подкастів «Української правди»; запустив подкасти видання, починаючи з посади SMM-менеджера.",
+    "en": "Head of the podcast department at Ukrainska Pravda, who launched the outlet's podcasts while working as its social media manager."
+  },
+  "bio": {
+    "uk": "Федір Попадюк починав в «Українській правді» SMM-менеджером. Ідеєю подкастів загорівся під час стажування в редакції «Медузи» в Ризі й 2019 року почав сам записувати, монтувати й випускати перший подкаст видання. Згодом очолив відділ подкастів «Української правди».\n\nУ 2023 році в інтерв'ю IJNet визнавав, що цифри прослуховувань подкастів засмучують, коли порівнюєш їх із YouTube, Telegram чи сайтом, а велика війна загальмувала ринок подкастів. ПроМедіа згадало ці слова в статті про те, чому ми годинами дивимося, як люди розмовляють.",
+    "en": "Fedir Popadiuk started at Ukrainska Pravda as its social media manager. He became interested in podcasts during an internship at Meduza in Riga and in 2019 began recording, editing and releasing the outlet's first podcast himself. He later became head of Ukrainska Pravda's podcast department.\n\nIn a 2023 interview with IJNet he admitted that podcast listening figures are discouraging when compared with YouTube, Telegram or the website, and that the full-scale war had slowed the podcast market. ProMedia cited this in an article on why we spend hours watching people talk."
+  },
+  "facts": [
+    [
+      "Посада",
+      "керівник відділу подкастів «Української правди»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "«Українська правда. Життя»: Федір Попадюк, керівник відділу подкастів УП",
+      "url": "https://life.pravda.com.ua/authors/5e21da8d17d0f/"
+    },
+    {
+      "title": "IJNet: Как успешно развивать подкасты в медиа (2023)",
+      "url": "https://ijnet.org/ru/story/%D0%BA%D0%B0%D0%BA-%D1%83%D1%81%D0%BF%D0%B5%D1%88%D0%BD%D0%BE-%D1%80%D0%B0%D0%B7%D0%B2%D0%B8%D0%B2%D0%B0%D1%82%D1%8C-%D0%BF%D0%BE%D0%B4%D0%BA%D0%B0%D1%81%D1%82%D1%8B-%D0%B2-%D0%BC%D0%B5%D0%B4%D0%B8%D0%B0"
+    },
+    {
+      "title": "ПроМедіа: Вогнище в навушниках. Чому ми годинами дивимося, як люди розмовляють",
+      "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
+    }
+  ],
+  "updated": "2026-12-02"
+}

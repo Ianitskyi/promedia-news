@@ -59,7 +59,16 @@ function youtubeEmbed(url) {
     else if (/^\/(embed|shorts|live)\//.test(parsed.pathname)) id = parsed.pathname.split("/")[2];
   }
   if (!/^[a-zA-Z0-9_-]{11}$/.test(id)) return "";
-  return '<div class="youtube-embed"><iframe src="https://www.youtube-nocookie.com/embed/' + id +
+  // Start time: ?t=2855, ?t=47m35s, ?start=2855 (e.g. to open a long podcast at the right moment)
+  const rawStart = parsed.searchParams.get("start") || parsed.searchParams.get("t") || "";
+  let start = 0;
+  if (/^\d+s?$/.test(rawStart)) start = parseInt(rawStart, 10);
+  else {
+    const m = rawStart.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s)?$/);
+    if (m && rawStart) start = (+(m[1] || 0)) * 3600 + (+(m[2] || 0)) * 60 + (+(m[3] || 0));
+  }
+  const startParam = start > 0 ? "?start=" + start : "";
+  return '<div class="youtube-embed"><iframe src="https://www.youtube-nocookie.com/embed/' + id + startParam +
     '" title="YouTube video player" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>';
 }
 

@@ -1,0 +1,63 @@
+{
+  "slug": "bromance-podcast",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Броманс",
+    "en": "Bromance"
+  },
+  "sort": {
+    "uk": "Броманс",
+    "en": "Bromance"
+  },
+  "aliases": [
+    "Bromance",
+    "подкаст «Броманс»"
+  ],
+  "match": [
+    "«Броманс»",
+    "«Бромансу»",
+    "«Бромансі»",
+    "подкаст Bromance",
+    "bromance.podcast"
+  ],
+  "type": {
+    "uk": "український подкаст",
+    "en": "Ukrainian podcast"
+  },
+  "summary": {
+    "uk": "Подкаст режисера Нарімана Алієва та журналіста Макса Щербини про кіно, книжки, життя після тридцяти, Крим, Запоріжжя й Київ; виходить із 2023 року.",
+    "en": "Podcast by director Nariman Aliev and journalist Max Shcherbyna about films, books, life after thirty, Crimea, Zaporizhzhia and Kyiv; running since 2023."
+  },
+  "bio": {
+    "uk": "«Броманс» виходить із квітня 2023 року раз на два тижні; випуски тривають близько години. На YouTube подкаст викладає загальнодоступну частину розмов, а повні аудіоверсії отримують спонсори проєкту.",
+    "en": "Bromance has been released fortnightly since April 2023, with episodes of about an hour. On YouTube it publishes the free part of each conversation, while full audio versions go to the project's sponsors."
+  },
+  "facts": [
+    [
+      "Ведучі",
+      "Наріман Алієв, Макс Щербина"
+    ],
+    [
+      "Запуск",
+      "2023"
+    ]
+  ],
+  "website": "https://www.youtube.com/@bromance.podcast",
+  "sources": [
+    {
+      "title": "Apple Podcasts: Bromance",
+      "url": "https://podcasts.apple.com/ua/podcast/bromance/id1680582863"
+    },
+    {
+      "title": "Podchaser: Bromance",
+      "url": "https://www.podchaser.com/podcasts/bromance-5260303"
+    },
+    {
+      "title": "YouTube: В будинок навпроти влучила російська ракета (опис випуску)",
+      "url": "https://www.youtube.com/watch?v=ZA3-3XQYkkw"
+    }
+  ],
+  "updated": "2026-12-02"
+}
