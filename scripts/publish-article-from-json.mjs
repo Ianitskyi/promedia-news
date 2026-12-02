@@ -581,6 +581,8 @@ function pinSql(a, marker) {
     UPDATE articles SET pinned_at = ${q(new Date().toISOString())}, pinned_until = ${q(resolved.until)} WHERE slug = ${q(a.slug)}${guard};`;
 }
 
+// Наступний крок workflow (scripts/check-article-pages.mjs) не має вимагати сторінок, які ще не вийшли.
+writeFileSync(join(process.cwd(), '.not-published.json'), JSON.stringify([...awaitingApproval, ...gateFailures]));
 if (awaitingApproval.length) {
   console.log(`::notice::Чекають погодження Андрія (вийдуть автоматично після кнопки «Погодити»): ${awaitingApproval.join(', ')}`);
 }

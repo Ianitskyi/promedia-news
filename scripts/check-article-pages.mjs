@@ -55,6 +55,13 @@ if (!slugs.length) {
   slugs = [...bySlug.values()].filter(({file}) => file.slice(0, 10) >= since).map(({a}) => a.slug);
 }
 
+// Новини, які publish-articles щойно не випустив (чекають погодження Андрія або не пройшли перевірки,
+// handoff 61), — ще не на сайті: сторінку не вимагаємо.
+let notPublished = [];
+try { notPublished = JSON.parse(readFileSync('.not-published.json', 'utf8')); } catch {}
+for (const slug of notPublished) if (slugs.includes(slug)) console.log(`${slug}: ще не опубліковано (чекає погодження або перевірок) — пропускаю.`);
+slugs = slugs.filter(slug => !notPublished.includes(slug));
+
 let failed = 0;
 for (const slug of slugs) {
   const entry = bySlug.get(slug);

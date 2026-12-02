@@ -457,7 +457,9 @@ style, houseRules, presentation, headlineOptions, illustration). Агент са
    перевірки й те, що файл у main саме такий, і друкує посилання
    `https://news.promedia.report/admin/preview/<slug>?f=<файл>&c=<коміт>`. Надіслати його Андрієві.
 6. Андрій натискає «Погодити» — новина виходить у найближчий запуск publish-articles (до ~15 хв;
-   із `publishAt` — за розкладом). «Правки» — коментар; його читаємо з D1:
+   із `publishAt` — за розкладом). «Правки» — коментар у D1 (`article_approvals`). Ключ Cloudflare
+   у сесіях Claude (02.12.2026) не має доступу до D1, тож поки що Андрій вставляє текст правок у чат.
+   Якщо ключу дадуть право читати D1:
    `npx wrangler d1 execute promedia-news --remote --command "SELECT decision, comment, created_at FROM article_approvals WHERE slug='<slug>' ORDER BY id DESC LIMIT 3"`.
    Виправили — новий коміт і нове посилання (сторінка покаже Андрієві лише різницю «було → стало»).
 
