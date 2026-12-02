@@ -399,23 +399,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "anna-kornbluh",
-    "tag": "Анна Корнблу",
-    "aliases": [],
-    "name": {
-      "uk": "Анна Корнблу",
-      "en": "Anna Kornbluh"
-    },
-    "role": {
-      "uk": "американська літературознавиця, професорка Іллінойського університету в Чикаго",
-      "en": "American literary scholar, professor at the University of Illinois Chicago"
-    },
-    "summary": {
-      "uk": "Професорка англійської літератури Іллінойського університету в Чикаго, авторка книжки «Безпосередність, або Стиль запізнілого капіталізму» (2024).",
-      "en": "Professor of English at the University of Illinois Chicago and author of Immediacy, or The Style of Too Late Capitalism (2024)."
-    }
-  },
-  {
     "slug": "anna-myroniuk",
     "tag": "Анна Миронюк",
     "aliases": [
