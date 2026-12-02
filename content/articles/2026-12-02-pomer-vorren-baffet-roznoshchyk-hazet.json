@@ -43,9 +43,9 @@
     }
   },
   "decision": "Andrii Ianitskyi",
-  "isImportant": true,
+  "isImportant": false,
   "cardStyle": "hero",
   "heroDecision": "Андрій Яніцький у чаті 02.12.2026 о 22:29–22:30: «важливою новиною», «з великою фотографією»",
-  "revision": "2026-12-02-v2-video",
+  "revision": "2026-12-02-v3-not-important",
   "publishAt": "2026-12-02T22:52:00+02:00"
 }
