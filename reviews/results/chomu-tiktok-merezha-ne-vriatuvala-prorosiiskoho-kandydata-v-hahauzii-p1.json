@@ -1,0 +1,130 @@
+{
+  "slug": "chomu-tiktok-merezha-ne-vriatuvala-prorosiiskoho-kandydata-v-hahauzii",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Репозиторій не був підключений у сесії під час перевірки; ChatGPT не запускався",
+  "reviewedAt": "2026-12-02T21:42:27.831Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Основні цифри (результати обох турів, 20 акаунтів WatchDog.MD, 34 акаунти й 400 тис. переглядів Promo-LEX, 46%/61%, команда TikTok з Reuters, заяви Гагауза й ПСРМ) підтверджено. Обов'язково виправити: хибне посилання й дату колонки Сидоренка, непідтверджену цифру «7 акаунтів», неповну й неточно датовану картину опитувань IMAS, підпис «ЦВК Молдови» на інфографіках, атрибуцію порівняння з Джорджеску (Europa Liberă, а не Nokta), формулювання заяви Додона.",
+    "factCheck": [
+      {
+        "claim": "Другий тур: Стояногло 58,71%, Гагауз 41,29%; ЦВР Гагаузії затвердила 1 грудня",
+        "status": "confirmed",
+        "evidence": "NewsMaker, RTVI",
+        "sourceUrl": "https://newsmaker.md/ru/stoyanoglo-priznali-izbrannym-bashkanom-gagauzii-chto-dalshe",
+        "fix": ""
+      },
+      {
+        "claim": "Перший тур: 38,44% і 24,22%",
+        "status": "confirmed",
+        "evidence": "RTVI",
+        "sourceUrl": "https://www.rtvi.com/news/gagauzia-election-stoianoglo-victory-scandals/",
+        "fix": ""
+      },
+      {
+        "claim": "WatchDog.MD 26 жовтня: щонайменше 20 акаунтів, перші вісім створено ввечері 16 жовтня, експертка Габріела Ревенко",
+        "status": "confirmed",
+        "evidence": "Deschide.md",
+        "sourceUrl": "https://www.deschide.md/video-fiodor-gagauz-si-a-facut-tiktok-watchdog-a-identificat-20-de-conturi-suspecte",
+        "fix": "Додати, що WatchDog.MD не встановив, хто керує акаунтами"
+      },
+      {
+        "claim": "Promo-LEX: 34 акаунти, понад 400 тис. переглядів",
+        "status": "confirmed",
+        "evidence": "RTVI; дату підрахунку не наведено",
+        "sourceUrl": "https://www.rtvi.com/news/gagauzia-election-stoianoglo-victory-scandals/",
+        "fix": "Прибрати «пізніше»"
+      },
+      {
+        "claim": "Між турами щонайменше сім акаунтів у TikTok на підтримку Гагауза",
+        "status": "unverifiable",
+        "evidence": "Цифри немає в RTVI, The Insider, Logos Press, Radio Moldova",
+        "sourceUrl": "",
+        "fix": "Прибрати речення"
+      },
+      {
+        "claim": "Опитування IMAS «наприкінці жовтня» 29,2% / 11,6%",
+        "status": "doubtful",
+        "evidence": "Це жовтневий етап; у листопаді 26,5% / 17,5%, понад 27% не визначилися",
+        "sourceUrl": "https://logos-pres.md/en/news/gagauzia-on-the-eve-of-the-elections-stoyanoglo-and-gagauz-lead-in-the-polls/",
+        "fix": "Додати листопадовий етап, прибрати «наприкінці»"
+      },
+      {
+        "claim": "Колонка Сидоренка",
+        "status": "wrong",
+        "evidence": "Посилання веде на новину Антона Філіппова від 19.11; колонка Сидоренка — 18.11.2026",
+        "sourceUrl": "https://www.eurointegration.com.ua/articles/2026/11/18/7250281/",
+        "fix": "Замінити посилання й дату"
+      },
+      {
+        "claim": "Додон поставив під сумнів легітимність виборів",
+        "status": "doubtful",
+        "evidence": "NewsMaker 4.11: запитав, чи можна буде вважати вибори коректними",
+        "sourceUrl": "https://newsmaker.md/ro/dodon-pune-la-%C3%AEndoial%C4%83-legitimitatea-alegerilor-din-g%C4%83g%C4%83uzia-dac%C4%83-gagauz-va-fi-scos-din-curs%C4%83-reac%C8%9Bia-consiliului-electoral-central",
+        "fix": "«запитав, чи можна буде вважати вибори чесними»"
+      },
+      {
+        "claim": "Порівняння з Джорджеску (Europa Liberă через Nokta)",
+        "status": "unverifiable",
+        "evidence": "Сторінка Nokta закрита Cloudflare",
+        "sourceUrl": "https://nokta.md/fjodora-gagauza-prodvigajut-v-tiktok-po-sheme-kelina-dzhordzhesku-rassledovanie-europa-liber/",
+        "fix": "Приписати порівняння Europa Liberă, Nokta — як переказ"
+      },
+      {
+        "claim": "Стояногло виступав за відновлення відносин із Москвою",
+        "status": "confirmed",
+        "evidence": "The Insider, 16.11.2026",
+        "sourceUrl": "https://theins.ru/news/299618",
+        "fix": "Додати посилання"
+      },
+      {
+        "claim": "TikTok: окрема команда з Reuters; заборона платної політреклами",
+        "status": "confirmed",
+        "evidence": "NewsMaker 29.10",
+        "sourceUrl": "https://newsmaker.md/ro/tiktok-pregateste-masuri-impotriva-dezinformarii-la-alegerile-din-gagauzia",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "видно кілька причин",
+        "problem": "розмовне",
+        "fix": "можна виділити кілька причин"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Підписи джерел на інфографіках",
+        "fragment": "ЦВК Молдови",
+        "fix": "Додати ЦВР Гагаузії"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати явку 33,65% і кількість голосів",
+        "why": "повніша картина результату"
+      },
+      {
+        "suggestion": "Пом'якшити виділений висновок",
+        "why": "це оцінка редакції"
+      }
+    ],
+    "headlineOptions": [
+      "Мережа TikTok-акаунтів на підтримку Гагауза не допомогла йому виграти вибори в Гагаузії",
+      "Гагаузія: кандидат соціалістів програв, попри просування в TikTok, яке викрили ще на старті кампанії",
+      "Викрита на старті: чому TikTok-кампанія на підтримку Федора Гагауза обернулася проти нього"
+    ],
+    "illustration": [
+      {
+        "type": "embed",
+        "what": "Відеорозбір мережі WatchDog.MD",
+        "whereInText": "розділ «Мережу викрили на самому початку»",
+        "sourceHint": "https://www.facebook.com/reel/954474244011478/"
+      }
+    ]
+  }
+}
