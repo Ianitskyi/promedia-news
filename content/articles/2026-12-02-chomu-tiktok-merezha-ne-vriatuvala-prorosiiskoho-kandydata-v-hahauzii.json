@@ -35,9 +35,11 @@
       "crh": "Fiodor Gagauz (ortada) ve Igor Dodon (sağda) Sotsialistler partiyasınıñ tedbirinde. Foto: NewsMaker."
     }
   },
-  "relatedMediaIds": [],
+  "relatedMediaIds": [
+    "atlas-1118217a904b04"
+  ],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "image",
-  "revision": 2
+  "revision": 3
 }

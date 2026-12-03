@@ -432,6 +432,8 @@ for (const f of files) {
     const cardStyle = a.cardStyle === 'hero' && !raise ? null : a.cardStyle;
     // Німецька (titleDe/excerptDe/bodyMdDe) і польська (titlePl/excerptPl/bodyMdPl, з 29.11.2026) версії з JSON
     // записуються разом із правкою; той самий час у *_translated_at і updated_at, щоб автопереклад їх не перезаписав.
+    // Порожній relatedMediaIds у правці не стирає картки медіа, додані через content/related-media.json
+    // (03.12.2026: так зникла картка «Європейської правди»). Прибрати картки — порожнім списком у related-media.json.
     const updatedAt = new Date().toISOString();
     const sql = `UPDATE articles SET title = ${q(a.title)}, title_en = ${q(a.titleEn)}, title_crh = ${q(a.titleCrh)},
       excerpt = ${q(a.excerpt || '')}, excerpt_en = ${q(a.excerptEn)}, excerpt_crh = ${q(a.excerptCrh)},
@@ -440,7 +442,7 @@ for (const f of files) {
       ${a.titlePl ? `title_pl = ${q(a.titlePl)}, excerpt_pl = ${q(a.excerptPl || '')}, pl_translated_at = ${q(updatedAt)},` : ''}
       ${a.titleFr ? `title_fr = ${q(a.titleFr)}, excerpt_fr = ${q(a.excerptFr || '')}, fr_translated_at = ${q(updatedAt)},` : ''}
       tags = ${q(JSON.stringify(a.tags || []))},
-      ${Array.isArray(a.relatedMediaIds) ? `related_media_ids = ${q(JSON.stringify(a.relatedMediaIds))},` : ''}
+      ${Array.isArray(a.relatedMediaIds) && a.relatedMediaIds.length ? `related_media_ids = ${q(JSON.stringify(a.relatedMediaIds))},` : ''}
       is_important = ${a.isImportant === undefined ? 'is_important' : (a.isImportant ? 1 : 0)},
       card_style = ${cardStyle ? q(cardStyle) : 'card_style'},
       ${newCover ? `cover_image_url = ${q(newCover)}, cover_crop_data = ${q(coverMeta(a))},` : ''}
