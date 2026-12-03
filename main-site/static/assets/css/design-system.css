@@ -389,6 +389,7 @@ body.homepage .pm-projects-strip .pm-projects-all { display: none !important; }
 .pm-format-chip--press { --chip-bg: #f9eeed; --chip-fg: #9c4f49; --chip-on: #f0d8d5; }
 .pm-format-chip--announce { --chip-bg: #edf5ef; --chip-fg: #4a7a56; --chip-on: #d5e9da; }
 .pm-format-chip--top { --chip-bg: #f2eef7; --chip-fg: #6a4f8a; --chip-on: #e2d9ee; }
+.pm-format-chip--exclusive { --chip-bg: #e4e6fa; --chip-fg: #0d0c5c; --chip-on: #d2d6f5; }
 .pm-format-chip:hover,
 .pm-format-chip:focus-visible { background: var(--chip-on); color: var(--chip-fg); }
 @media (max-width: 767px) {

@@ -6,7 +6,7 @@ import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261129font";
+const ASSET_V = "20261203ex";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -46,7 +46,7 @@ const SITE_EYEBROW = {
 const OG_LOCALE = { uk: "uk_UA", en: "en_US", crh: "crh_UA", de: "de_DE", pl: "pl_PL", fr: "fr_FR" };
 const HTML_LOCALE_LABEL = { uk: "Мова / Language", en: "Мова / Language", crh: "Til / Language", de: "Sprache / Language", pl: "Język / Language", fr: "Langue / Language" };
 const LANG_BUTTON_LABEL = { uk: "UA", en: "EN", crh: "QT", de: "DE", pl: "PL", fr: "FR" };
-const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Анонс"];
+const CATEGORIES = ["Ексклюзив", "Новини", "Статті", "Пресреліз", "Анонс"];
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
@@ -1506,9 +1506,10 @@ function articleExcerpt(article, lang) {
 
 const ALL_LABEL = { uk: "Усі", en: "All", crh: "Episi", de: "Alle", pl: "Wszystkie", fr: "Tout" };
 const CATEGORY_NAV_ARIA = { uk: "Рубрики новин", en: "News categories", crh: "Haber kategoriyaları", de: "Nachrichtenrubriken", pl: "Działy wiadomości", fr: "Rubriques" };
-const CATEGORY_NAV_KIND = { "Новини": "news", "Статті": "articles", "Пресреліз": "press", "Анонс": "announce" };
+const CATEGORY_NAV_KIND = { "Ексклюзив": "exclusive", "Новини": "news", "Статті": "articles", "Пресреліз": "press", "Анонс": "announce" };
 // Підписи фільтра форматів на головній (множина: «Пресрелізи», «Анонси»).
 const CATEGORY_NAV_LABELS = {
+  "Ексклюзив": { uk: "Ексклюзив", en: "Exclusive", crh: "Eksklüziv", de: "Exklusiv", pl: "Na wyłączność", fr: "Exclusivité" },
   "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości", fr: "Actualités" },
   "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły", fr: "Articles" },
   "Пресреліз": { uk: "Пресрелізи", en: "Press releases", crh: "Basın bildirileri", de: "Pressemitteilungen", pl: "Komunikaty prasowe", fr: "Communiqués de presse" },
