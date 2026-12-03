@@ -1,0 +1,199 @@
+{
+  "slug": "eksredaktora-halk-tv-zatrymaly-v-aeroportu-pislia-nahorody",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-03T13:51:49.147Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Новина загалом точна й добре збудована: що, де, коли, джерела, контекст. Але є дві фактичні неточності, які треба виправити до показу редакторові: Ґьозде Шекер уже не працює на Halk TV (пішла в травні, з листопада в Medyascope), а пані Едже й пан Деніз, за Turkish Minute, заперечують, що отримували вказівки давати неправдиві новини, а не виплати. Також «Тоді» в абзаці 3 прив'язує видачу ордерів до 28 листопада, хоча їх видали 27-го. Решта: перша згадка Куршада Огуза не виділена жирним, слова партнерів фестивалю передано неточно («обрали канал», «переслідувати»). Правки дрібні за обсягом, після них текст готовий.",
+    "factCheck": [
+      {
+        "claim": "Турецька поліція 3 грудня затримала в аеропорту Стамбула колишнього координатора новин Halk TV Куршада Огуза, який повертався з Греції",
+        "status": "confirmed",
+        "evidence": "Turkish Minute (3.12.2026): Oğuz, «former news coordinator», затриманий в аеропорту Стамбула після повернення з Греції; BirGün, Timeturk і sol повідомили 3 грудня. Точної години затримання джерела не дають, але всі публікації датовані 3 грудня. Turkish Minute посилається на першу публікацію Karar.",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": ""
+      },
+      {
+        "claim": "Ім'я: Куршад Огуз",
+        "status": "confirmed",
+        "evidence": "Усі чотири джерела пишуть Kürşad Oğuz. Повне ім'я — Hakan Kürşad Oğuz (yenibakishaber, 27.11.2026); у попередній новині ProMedia — «Хакан Куршад Огуз». Звертання «пан Куршад» коректне: він використовує ім'я Kürşad.",
+        "sourceUrl": "https://www.yenibakishaber.com/gazeteci-kursad-oguzdan-gozalti-karari-sonrasi-dikkat-ceken-aciklama",
+        "fix": "За бажанням для узгодженості з попередньою новиною: «Хакана Куршада Огуза» при першій згадці."
+      },
+      {
+        "claim": "Підозрюють у членстві в злочинній організації та «публічному поширенні оманливої інформації»",
+        "status": "confirmed",
+        "evidence": "Timeturk і sol: «örgüt üyeliği» і «yanıltıcı bilgiyi alenen yayma»; Turkish Minute: «membership in a criminal organization and publicly disseminating misleading information».",
+        "sourceUrl": "https://haber.sol.org.tr/haber/cafer-mahiroglu-sorusturmasi-gazeteci-kursad-oguz-gozaltina-alindi-416827",
+        "fix": ""
+      },
+      {
+        "claim": "Це стаття 217/A Кримінального кодексу Туреччини — так званий закон про дезінформацію 2022 року",
+        "status": "confirmed",
+        "evidence": "Склад «yanıltıcı bilgiyi alenen yayma» — ст. 217/A КК Туреччини, запроваджена законом про дезінформацію в жовтні 2022 року; ст. 217/A згадано й у попередній новині ProMedia. У самих джерелах цієї новини номер статті не названо — це наш контекст, а не їхня цитата.",
+        "sourceUrl": "https://news.promedia.report/article/u-turechchyni-zatrymaly-veduchykh-halk-tv",
+        "fix": ""
+      },
+      {
+        "claim": "Про справу ProMedia писала 28 листопада. Тоді прокуратура Стамбула видала 12 ордерів на затримання",
+        "status": "doubtful",
+        "evidence": "Попередня новина ProMedia опублікована 28 листопада, але ордери видали й затримання провели 27 листопада (Turkish Minute, Timeturk, попередня новина ProMedia). «Тоді» читається як 28 листопада.",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": "«…про яку ProMedia писала 28 листопада. Напередодні, 27 листопада, прокуратура Стамбула видала 12 ордерів на затримання…»"
+      },
+      {
+        "claim": "У соцмережі X написав, що поїхав отримувати нагороду, яку Halk TV присудив журналістський консорціум, пов'язаний з Євросоюзом",
+        "status": "confirmed",
+        "evidence": "sol: Oğuz 27 листопада написав у X; yenibakishaber цитує: «Avrupa Birliği'ne bağlı gazetecilik konsorsiyumunun Halk TV'ye verdiği Basın Özgürlüğü Ödülü'nü almak üzere yurtdışındayım».",
+        "sourceUrl": "https://haber.sol.org.tr/haber/cafer-mahiroglu-sorusturmasi-gazeteci-kursad-oguz-gozaltina-alindi-416827",
+        "fix": ""
+      },
+      {
+        "claim": "Нагороду Voices Media Freedom Award отримав 26 листопада від імені журналістів Halk TV на фестивалі Voices у Салоніках, який співорганізовує EFJ",
+        "status": "confirmed",
+        "evidence": "Turkish Minute: 26 листопада, Thessaloniki, «on behalf of Halk TV's journalists». EFJ на своєму сайті пише, що співорганізовує фестиваль Voices (Салоніки, 26–28 листопада 2026).",
+        "sourceUrl": "https://europeanjournalists.org/?p=46968",
+        "fix": "Turkish Minute пише лише «on behalf of Halk TV's journalists» — «і працівників» можна прибрати."
+      },
+      {
+        "claim": "Партнери фестивалю обрали канал за «мужність, стійкість і відмову припиняти ставити запитання»",
+        "status": "doubtful",
+        "evidence": "Turkish Minute: у заяві партнерів (IPI, DW та ін.) похвалили журналістів Halk TV за «courage, resilience and refusal to stop asking questions». Це оцінка в заяві, а не обґрунтування вибору лауреата.",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": "«Партнери фестивалю відзначили журналістів Halk TV за „мужність, стійкість і відмову припиняти ставити запитання“»."
+      },
+      {
+        "claim": "Партнери фестивалю, серед яких IPI і Deutsche Welle, ще 2 грудня попереджали, що пану Куршаду загрожує арешт; закликали уряди Європи та ЄС надати йому захист, а турецьку владу — припинити переслідувати журналістів",
+        "status": "confirmed",
+        "evidence": "Turkish Minute: заява опублікована в середу, 2 грудня, на сайті EFJ; партнери «urged European governments and the European Union to offer him protection» і «called on Turkish officials to stop harassing and intimidating journalists». Формулювання «переслідувати» — неточний переклад.",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": "«…а турецьку владу — припинити цькувати й залякувати журналістів». Варто додати, що заяву оприлюднила EFJ."
+      },
+      {
+        "claim": "Того ж дня трьох ведучих Halk TV — Седу Селек, Ебру Бакі та Ґьозде Шекер — допитали в суді як свідків",
+        "status": "wrong",
+        "evidence": "BirGün: три ведучі дали показання в суді (adliye) як «bilgi sahibi». Але Turkish Minute уточнює: Gözde Şeker пішла з Halk TV у травні, а в листопаді перейшла до Medyascope. Тож «трьох ведучих Halk TV» — неточно.",
+        "sourceUrl": "https://www.birgun.net/haber/halk-tv-sorusturmasi-kursad-oguz-gozaltinda-uc-spiker-adliyede-ifade-verdi-749864",
+        "fix": "«…ведучих Halk TV Седу Селек і Ебру Бакі, а також колишню ведучу каналу Ґьозде Шекер (тепер працює в Medyascope), допитали в суді як свідків…»"
+      },
+      {
+        "claim": "Раніше суд узяв під варту шістьох підозрюваних; Едже Юнер — під домашнім арештом; Деніза Байрамоглу відпустили із забороною виїзду",
+        "status": "confirmed",
+        "evidence": "Turkish Minute і sol: шестеро взяті під варту, Ece Üner — домашній арешт, Deniz Bayramoğlu — заборона виїзду та щомісячна явка до поліції. Timeturk: загальна кількість заарештованих у справі зросла до 15.",
+        "sourceUrl": "https://haber.sol.org.tr/haber/cafer-mahiroglu-sorusturmasi-gazeteci-kursad-oguz-gozaltina-alindi-416827",
+        "fix": "Можна уточнити: «у третій хвилі затримань суд узяв під варту шістьох (усього в справі — 15 заарештованих, за Timeturk)»."
+      },
+      {
+        "claim": "Пані Едже й пан Деніз також заперечують, що отримували неофіційні виплати за неправдиві новини",
+        "status": "wrong",
+        "evidence": "Turkish Minute: прокуратура стверджує, що подружжя отримувало 1,65 млн лір на місяць неофіційно, а обоє «denied receiving instructions to air false reports» — тобто заперечують вказівки давати неправдиві новини. Про заперечення виплат джерело не пише.",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": "«Прокуратура стверджує, що пані Едже й пан Деніз неофіційно отримували разом 1,65 млн лір (близько 32,5 тис. доларів) на місяць за неправдиві новини. Обоє заперечують, що отримували вказівки поширювати неправду»."
+      },
+      {
+        "claim": "Прокуратура стверджує, що підставна компанія пана Джафера через хабарі вигравала тендери мерії Ізміра й фінансувала Halk TV; пан Джафер живе в Лондоні й заперечує",
+        "status": "confirmed",
+        "evidence": "Turkish Minute: Mahiroğlu, який живе в Лондоні, підозрюють у хабарництві, змові на торгах і відмиванні грошей, він заперечує. Схема з компанією й тендерами Ізміра — у попередній новині ProMedia (компанія Bustech).",
+        "sourceUrl": "https://news.promedia.report/article/u-turechchyni-zatrymaly-veduchykh-halk-tv",
+        "fix": "Можна додати перелік підозр: хабарництво, змова на торгах і відмивання грошей."
+      },
+      {
+        "claim": "14 жовтня управління Halk TV після поліцейського обшуку передали TMSF",
+        "status": "confirmed",
+        "evidence": "Turkish Minute: TMSF взяв управління 14 жовтня після передсвітанкового рейду поліції, який перервав прямий ефір.",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": ""
+      },
+      {
+        "claim": "У Світовому індексі свободи преси 2026 RSF Туреччина опустилася на чотири позиції — на 163 місце зі 180",
+        "status": "confirmed",
+        "evidence": "Turkish Minute: «fell four places to 163rd of 180 countries and territories».",
+        "sourceUrl": "https://www.turkishminute.com/2026/12/03/former-halk-tv-editor-detained-at-istanbul-airport-after-accepting-press-freedom-award-in-greece/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Про затримання повідомили турецькі видання",
+        "problem": "Другий абзац починається з переліку джерел, а суть (звинувачення) іде після. Нормально для блоку «звідки знаємо», але речення важке.",
+        "fix": "Можна лишити; або «Про це пишуть турецькі видання BirGün, Timeturk і Turkish Minute»."
+      },
+      {
+        "fragment": "припинити переслідувати журналістів",
+        "problem": "Неточний переклад «stop harassing and intimidating».",
+        "fix": "«припинити цькувати й залякувати журналістів»"
+      },
+      {
+        "fragment": "журналістів і працівників Halk TV",
+        "problem": "У джерелі лише «journalists»; «і працівників» — зайве.",
+        "fix": "«від імені журналістів Halk TV»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "При першій згадці людину виділяємо жирним і з найвищою посадою",
+        "fragment": "колишнього координатора новин телеканалу Halk TV Куршада Огуза",
+        "fix": "Виділити жирним у першому абзаці: «**Куршада Огуза**», а в другому абзаці жирний прибрати."
+      },
+      {
+        "rule": "Іноземні назви подій — українською з поясненням при першій згадці",
+        "fragment": "Ідеться про нагороду Voices Media Freedom Award",
+        "fix": "«Ідеться про нагороду за свободу медіа Voices (Voices Media Freedom Award)»."
+      },
+      {
+        "rule": "Звинувачення без вироку — обережно, з атрибуцією",
+        "fragment": "підставна компанія пана Джафера через хабарі вигравала тендери",
+        "fix": "Атрибуція прокуратурі є; варто додати «ймовірно»: «…підставна компанія пана Джафера ймовірно вигравала тендери…»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Чітко розвести дати: 27 листопада — ордери, 28-го — наша новина.",
+        "why": "Зараз «Тоді» вводить в оману щодо дати видачі ордерів."
+      },
+      {
+        "suggestion": "У заголовку назвати країну (Туреччина).",
+        "why": "Аудиторія ширша за Україну; Halk TV відомий не всім, а «Туреччина» одразу дає контекст."
+      },
+      {
+        "suggestion": "Згадати, що заяву партнерів фестивалю оприлюднила Європейська федерація журналістів, і за можливості додати посилання на неї.",
+        "why": "Це першоджерело заклику до ЄС; посилання підсилює текст."
+      },
+      {
+        "suggestion": "Коротко додати, що Огуз дізнався про ордер, коли був за кордоном, і все одно повернувся (за X-дописом 27 листопада).",
+        "why": "Це пояснює драматургію: людина свідомо повернулася, знаючи про ордер, — сильна деталь для читача."
+      }
+    ],
+    "headlineOptions": [
+      "У Туреччині затримали ексредактора Halk TV, який повернувся з нагородою за свободу медіа",
+      "Отримав нагороду за свободу преси — і був затриманий в аеропорту: справа Halk TV у Туреччині",
+      "Туреччина затримала колишнього координатора новин Halk TV одразу після європейської премії",
+      "Ексредактора турецького Halk TV затримали в аеропорту після нагороди фестивалю Voices"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Куршад Огуз на врученні нагороди Voices у Салоніках 26 листопада",
+        "whereInText": "Біля абзацу про нагороду Voices Media Freedom Award (абзац 4) або як обкладинка замість загального фото аеропорту",
+        "sourceHint": "Фотографії з сайту чи соцмереж фестивалю Voices / EFJ або X-акаунта Огуза — з підписом автора й медіа; Commons-фото аеропорту — лише запасний варіант, воно нічого не каже про подію"
+      },
+      {
+        "type": "photo",
+        "what": "Логотип або будівля Halk TV",
+        "whereInText": "Біля абзацу про передачу управління TMSF",
+        "sourceHint": "Wikimedia Commons (пошук «Halk TV»), перевірити ліцензію"
+      },
+      {
+        "type": "embed",
+        "what": "Допис Куршада Огуза в X від 27 листопада про поїздку по нагороду",
+        "whereInText": "Абзац 3, після згадки про допис у X",
+        "sourceHint": "Публічний акаунт Огуза в X; вставка з підписом"
+      }
+    ]
+  }
+}
