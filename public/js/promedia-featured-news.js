@@ -156,9 +156,18 @@
       // Мобільний: головна з фото — на білій картці, список під нею — без рамки (як на news.promedia.report).
       "@media (max-width:620px){.pm-news-lead-main--media{background:#fff;border:1.5px solid #e7e7ef;border-radius:16px;box-shadow:0 18px 40px -26px rgba(23,19,33,.35);padding:16px 16px 20px;gap:12px}.pm-news-lead-main--media>:not(.pm-news-lead-media){padding:0 6px}.pm-news-lead-side{background:transparent;border:0;border-radius:0;padding:0}}",
       "@media (max-width:620px){.pm-news-lead-newer{display:block}.pm-news-lead-item--extra{display:flex}.pm-news-lead-side .pm-news-lead-item--newer{display:none}.pm-news-lead-side .pm-news-lead-item{padding:14px 0;border-bottom:1px solid #e7e7ef}}",
-      ".pm-news-lead-item-photo{display:none}",
+      ".pm-news-lead-item-photo,.pm-news-lead-item-excerpt{display:none}",
       "@media (max-width:620px){.pm-news-lead-main--no-mobile-photo .pm-news-lead-media{display:none}.pm-news-lead-main--media.pm-news-lead-main--no-mobile-photo{background:transparent;border:0;box-shadow:none;padding:0}.pm-news-lead-main--no-mobile-photo>:not(.pm-news-lead-media){padding:0}}",
-      "@media (max-width:620px){.pm-news-lead .pm-news-lead-item.pm-news-lead-item--photo{background:#fff;border:1.5px solid #e7e7ef;border-radius:16px;box-shadow:0 18px 40px -26px rgba(23,19,33,.35);padding:16px 16px 20px;margin:14px 0;gap:10px}.pm-news-lead-item--photo>:not(.pm-news-lead-item-photo){padding:0 6px}.pm-news-lead .pm-news-lead-item--photo a{font-size:20px;line-height:1.2}.pm-news-lead-item--photo .pm-news-lead-item-photo{display:block;overflow:hidden;border-radius:10px;aspect-ratio:4/3;background:#eceaf3}.pm-news-lead-item--photo .pm-news-lead-item-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}}"
+      "@media (max-width:620px){.pm-news-lead .pm-news-lead-item.pm-news-lead-item--photo{background:#fff;border:1.5px solid #e7e7ef;border-radius:16px;box-shadow:0 18px 40px -26px rgba(23,19,33,.35);padding:16px 16px 20px;margin:14px 0;gap:10px}.pm-news-lead-item--photo>:not(.pm-news-lead-item-photo){padding:0 6px}.pm-news-lead .pm-news-lead-item--photo a{font-size:20px;line-height:1.2}.pm-news-lead-item--photo .pm-news-lead-item-photo{display:block;overflow:hidden;border-radius:10px;aspect-ratio:4/3;background:#eceaf3}.pm-news-lead-item--photo .pm-news-lead-item-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}}",
+      // Головна promedia.report (мобільний стиль з !important) з'їдала відступи й зменшувала заголовок карток з фото —
+      // вирівнюємо їх з головною новиною: ті самі відступи, фото, заголовок і лід.
+      "@media (max-width:620px){body.homepage .pm-news-lead .pm-news-lead-list .pm-news-lead-item.pm-news-lead-item--photo{padding:16px 16px 20px!important;gap:10px!important;margin:14px 0!important;border-bottom:1.5px solid #e7e7ef!important}" +
+        ".pm-news-lead .pm-news-lead-item--photo .pm-news-lead-item-photo{border-radius:8px}" +
+        "body.homepage .pm-news-lead .pm-news-lead-item--photo>a:not(.pm-news-lead-item-photo),.pm-news-lead .pm-news-lead-item--photo>a:not(.pm-news-lead-item-photo){font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif!important;font-size:22px!important;line-height:1.18!important;font-weight:700!important}" +
+        ".pm-news-lead-item--photo .pm-news-lead-item-excerpt{display:block}" +
+        "body.homepage .pm-news-lead-item--photo .pm-news-lead-item-excerpt{display:-webkit-box}" +
+        // Бічні відступи списку (padding:14px 16px з мобільного стилю головної) робили картку з фото вужчою за головну.
+        "body.homepage .pm-news-lead .pm-news-lead-side{padding:0!important}}"
     ].join("\n");
     document.head.appendChild(style);
   }
@@ -205,6 +214,9 @@
       var a = el("a", "", localized(item, "title", lang));
       a.href = articleUrl(item, lang);
       li.appendChild(a);
+      // Картка з фото на смартфоні виглядає так само, як головна: з лідом під заголовком.
+      var itemExcerpt = photo ? localized(item, "excerpt", lang) : "";
+      if (itemExcerpt) li.appendChild(el("p", "pm-news-lead-excerpt pm-news-lead-item-excerpt", itemExcerpt));
       return li;
     }
     var newer = rest.filter(isNewer);
