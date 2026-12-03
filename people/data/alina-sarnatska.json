@@ -1,0 +1,41 @@
+{
+  "slug": "alina-sarnatska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Аліна Сарнацька",
+    "en": "Alina Sarnatska"
+  },
+  "sort": {
+    "uk": "Сарнацька Аліна",
+    "en": "Sarnatska Alina"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "письменниця, драматургиня, колишня ведуча «Громадського радіо»",
+    "en": "Writer, playwright, former Hromadske Radio host"
+  },
+  "summary": {
+    "uk": "Українська письменниця й драматургиня, ветеранка, колишня ведуча «Громадського радіо» та «Радіо Київ», членкиня Українського ПЕН.",
+    "en": "Ukrainian writer and playwright, war veteran, former host at Hromadske Radio and Radio Kyiv, member of PEN Ukraine."
+  },
+  "bio": {
+    "uk": "Аліна Сарнацька — письменниця, драматургиня, докторка філософії із соціальної роботи й членкиня Українського ПЕН. Працювала ведучою «Громадського радіо», у квітні 2026 року завершила роботу на «Радіо Київ». У 2022–2024 роках служила бойовою медикинею в Збройних силах України. Заснувала волонтерську мережу «Теплоносії», яка від 2022 року підтримує поранених ветеранів. Авторка двох книжок; її п'єси ставили в Україні, Польщі та Німеччині, зокрема «Військову маму» в Театрі драматургів. Виставу-перформанс «Хто любов та мужність поєднав» створено за мотивами її документальної книжки про квір-захисників і захисниць України. У грудні 2026 року, за її словами, отримала погрози через майбутній показ цієї вистави.",
+    "en": "Alina Sarnatska is a writer and playwright with a PhD in social work and a member of PEN Ukraine. She was a host at Hromadske Radio and in April 2026 left Radio Kyiv. In 2022–2024 she served as a combat medic in the Armed Forces of Ukraine. She founded Teplonosii, a volunteer network that has supported wounded veterans since 2022. She is the author of two books; her plays have been staged in Ukraine, Poland and Germany, including Military Mom at the Playwrights' Theatre in Kyiv. The performance Who Joined Love and Courage is based on her documentary book about queer defenders of Ukraine. In December 2026, she said, she received threats over an upcoming showing of the play."
+  },
+  "facts": [
+    ["Посада", "письменниця, драматургиня"],
+    ["Раніше", "ведуча «Громадського радіо», «Радіо Київ»; бойова медикиня ЗСУ (2022–2024)"]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": ["Сарнацька", "Sarnatska"]
+  },
+  "sources": [
+    {"title": "Український ПЕН: Аліна Сарнацька", "url": "https://pen.org.ua/en/members/sarnatska-alina"},
+    {"title": "«Детектор медіа»: Аліна Сарнацька отримала погрози через майбутній показ її вистави, присвяченої квір-військовим", "url": "https://detector.media/infospace/article/254451/2026-12-03-alina-sarnatska-otrymala-pogrozy-cherez-maybutniy-pokaz-ii-vystavy-prysvyachenoi-kvir-viyskovym/"},
+    {"title": "Укрінформ: У Театрі – «Військова мама»", "url": "https://www.ukrinform.ua/rubric-culture/3958159-u-teatri-vijskova-mama-abo-u-vijni-nezinoce-oblicca.html"}
+  ],
+  "updated": "2026-12-03"
+}

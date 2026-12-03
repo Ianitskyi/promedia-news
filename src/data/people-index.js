@@ -74,6 +74,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alina-sarnatska",
+    "tag": "Аліна Сарнацька",
+    "aliases": [],
+    "name": {
+      "uk": "Аліна Сарнацька",
+      "en": "Alina Sarnatska"
+    },
+    "role": {
+      "uk": "письменниця, драматургиня, колишня ведуча «Громадського радіо»",
+      "en": "Writer, playwright, former Hromadske Radio host"
+    },
+    "summary": {
+      "uk": "Українська письменниця й драматургиня, ветеранка, колишня ведуча «Громадського радіо» та «Радіо Київ», членкиня Українського ПЕН.",
+      "en": "Ukrainian writer and playwright, war veteran, former host at Hromadske Radio and Radio Kyiv, member of PEN Ukraine."
+    }
+  },
+  {
     "slug": "alona-bereza",
     "tag": "Альона Береза",
     "aliases": [

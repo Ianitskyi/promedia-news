@@ -538,6 +538,7 @@ const TAG_LABELS_CRH = {
   "українські медіа": "Ukrayina mediyası",
   "війна": "urış",
   "безпека журналістів": "jurnalistlerniñ emniyeti",
+  "погрози журналістам": "jurnalistlerge tehditler",
   "тактична медицина": "taktik tibbiyet",
   "ОБСЄ": "OSCE",
   "Мапа рекомендованих медіа": "Tevsiye etilgen mediyalar haritası",
