@@ -21,3 +21,14 @@ test("Christmas stories badge sits in the date line, series tags stay out of top
   const plain = { ...article, tags: JSON.stringify(["Новини"]) };
   assert.doesNotMatch(R.renderHomepage({ articles: [plain], lang: "uk", baseUrl: "https://news.promedia.report" }), /series-badge"/);
 });
+
+test("Christmas stories get the winter frame on the cover (announcement and stories), other news do not", () => {
+  const base = { slug: "s", title: "Вірш", body_md: "Текст", published_at: "2026-12-05T09:00:00Z", cover_image_url: "https://example.org/c.jpg", card_style: "hero" };
+  for (const tags of [["Новини", "Різдвяні історії"], ["Новини", "Різдвяні історії", "Різдвяні історії 1/6"]]) {
+    const a = { ...base, tags: JSON.stringify(tags) };
+    assert.match(R.renderHomepage({ articles: [a], lang: "uk", baseUrl: "https://news.promedia.report" }), /pm-xmas-frame/);
+    assert.match(R.renderArticlePage({ article: a, lang: "uk", baseUrl: "https://news.promedia.report", relatedMediaNames: [] }), /pm-xmas-frame pm-xmas-frame--article/);
+  }
+  const plain = { ...base, tags: JSON.stringify(["Новини"]) };
+  assert.doesNotMatch(R.renderHomepage({ articles: [plain], lang: "uk", baseUrl: "https://news.promedia.report" }), /pm-xmas-frame/);
+});

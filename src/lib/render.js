@@ -1151,6 +1151,8 @@ const SERIES_RE = /^Різдвяні історії(?: (\d+)\/(\d+))?$/;
 const SERIES_LABEL = { uk: "Різдвяні історії", en: "Christmas stories", crh: "Milad hikâyeleri", de: "Weihnachtsgeschichten", pl: "Historie świąteczne", fr: "Histoires de Noël" };
 const SNOWFLAKE_SVG = '<svg class="series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4l2 1l2 -1"/><path d="M12 2v6.5l3 1.72"/><path d="M17.928 6.268l.134 2.232l1.866 1.232"/><path d="M20.66 7l-5.629 3.25l.01 3.458"/><path d="M19.928 14.268l-1.866 1.232l-.134 2.232"/><path d="M20.66 17l-5.629 -3.25l-2.99 1.738"/><path d="M14 20l-2 -1l-2 1"/><path d="M12 22v-6.5l-3 -1.72"/><path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232"/><path d="M3.34 17l5.629 -3.25l-.01 -3.458"/><path d="M4.072 9.732l1.866 -1.232l.134 -2.232"/><path d="M3.34 7l5.629 3.25l2.99 -1.738"/></svg>';
 function isSeriesTag(tag) { return SERIES_RE.test(String(tag || "")); }
+// Зимова рамка на фото серії «Різдвяні історії» (рішення Андрія Яніцького 04.12.2026): анонс і всі історії.
+function seriesFrameClass(tags) { return (tags || []).some(isSeriesTag) ? " pm-xmas-frame" : ""; }
 function seriesBadge(tags, lang) {
   const list = (tags || []).filter(isSeriesTag);
   if (!list.length) return "";
@@ -1566,7 +1568,7 @@ function articleCard(article, lang, baseUrl, variant, frontPage = true) {
   const showCover = coverUrl && (cardVariant !== "text" || isArticle);
   const articleHref = `${baseUrl}${langPrefix(lang)}/article/${escapeHtml(article.slug)}`;
   const cover = showCover
-    ? `<a class="article-card-media${cardVariant === "text" ? " article-card-media--mobile-only" : ""}" href="${articleHref}">
+    ? `<a class="article-card-media${cardVariant === "text" ? " article-card-media--mobile-only" : ""}${seriesFrameClass(tags)}" href="${articleHref}">
         ${liveFrame(articleCoverMetadata(article, lang), `<img class="article-card-img" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(articleCoverAlt(article, lang, title))}"${articleFocalStyle(article, lang, cardVariant === "hero" ? "desktop" : "feed")} loading="${cardVariant === "hero" ? "eager" : "lazy"}" />`)}
       </a>`
     : "";
@@ -1860,7 +1862,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
   const cover = articleCover(hero, lang);
   const heroMeta = articleCoverMetadata(hero, lang);
   const heroVideo = coverVideoUrl(heroMeta);
-  const media = cover ? `<a class="feed-lead-media${liveClasses(heroMeta)}${heroVideo ? " pm-video-frame" : ""}" href="${href(hero)}">
+  const media = cover ? `<a class="feed-lead-media${liveClasses(heroMeta)}${heroVideo ? " pm-video-frame" : ""}${seriesFrameClass(articleTags(hero))}" href="${href(hero)}">
       <img class="feed-lead-blur" src="${escapeHtml(cover)}" alt="" aria-hidden="true" />
       ${heroVideo
         ? loopVideoTag({ src: heroVideo, poster: cover, className: "feed-lead-photo", style: articleFocalStyle(hero, lang, "desktop"), label: articleCoverAlt(hero, lang, title), lang })
@@ -2048,9 +2050,10 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
       ? `<span class="pm-live-frame pm-live-frame--article pm-video-frame${liveClasses(coverMeta)}">${loopVideoTag({ src: coverVideo, poster: coverUrl, className: "article-cover", style: articleFocalStyle(article, lang, "desktop"), label: coverAlt, lang })}${animatedBadge(coverMeta, lang)}</span>`
       : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
     : "";
+  const coverFramed = coverImg && seriesFrameClass(tags) ? `<span class="pm-xmas-frame pm-xmas-frame--article">${coverImg}</span>` : coverImg;
   const cover = coverImg && coverCaptionText
-    ? `<figure class="article-cover-figure">${coverImg}<figcaption class="article-caption">${inlineMarkdown(coverCaptionText)}</figcaption></figure>`
-    : coverImg;
+    ? `<figure class="article-cover-figure">${coverFramed}<figcaption class="article-caption">${inlineMarkdown(coverCaptionText)}</figcaption></figure>`
+    : coverFramed;
   const bodyHtml = `
 <main class="wrap article-page article-page--with-aside">
   <div class="article-main">
