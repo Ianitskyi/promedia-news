@@ -17,14 +17,15 @@
     "Генрі Лівінгстон-молодший"
   ],
   "cover": {
-    "commonsFile": "F. O. C. Darley illustration - A Visit From Saint Nicholas - 1862 - Project Gutenberg eText 17382.jpg",
-    "width": 800,
     "alt": "Святий Миколай на санях з оленями, ілюстрація Фелікса Дарлі до вірша, 1862 рік",
     "caption": {
-      "uk": "Ілюстрація Фелікса Дарлі до вірша «Візит святого Миколая», 1862 рік. Зображення: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
-      "en": "Felix Darley's illustration for A Visit from St. Nicholas, 1862. Image: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
-      "crh": "Feliks Darliniñ «Aziz Nikolaynıñ ziyareti» şiirine resimi, 1862 senesi. Fotoresim: ⟦MÜELLİF⟧ / Vikimedia Commons, ⟦LİTSENZİYA⟧."
-    }
+      "uk": "Ілюстрація Фелікса Дарлі до вірша «Візит святого Миколая», 1862 рік. Зображення: Фелікс Дарлі / Вікісховище, суспільне надбання.",
+      "en": "Felix Darley's illustration for A Visit from St. Nicholas, 1862. Image: Felix Darley / Wikimedia Commons, public domain.",
+      "crh": "Feliks Darliniñ «Aziz Nikolaynıñ ziyareti» şiirine resimi, 1862 senesi. Fotoresim: Feliks Darli / Vikimedia Commons, Public domain."
+    },
+    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/F._O._C._Darley_illustration_-_A_Visit_From_Saint_Nicholas_-_1862_-_Project_Gutenberg_eText_17382.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:F._O._C._Darley_illustration_-_A_Visit_From_Saint_Nicholas_-_1862_-_Project_Gutenberg_eText_17382.jpg",
+    "licence": "суспільне надбання"
   },
   "bodyCommons": {
     "troy": {
