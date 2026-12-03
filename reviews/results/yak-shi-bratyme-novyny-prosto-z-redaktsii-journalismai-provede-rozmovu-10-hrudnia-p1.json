@@ -1,0 +1,202 @@
+{
+  "slug": "yak-shi-bratyme-novyny-prosto-z-redaktsii-journalismai-provede-rozmovu-10-hrudnia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-03T06:43:50.867Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Новина точна в головному: дата (четвер, 10 грудня 2026), час (12:00–13:00 GMT = 14:00 за Києвом, година), спікери, їхні посади й теми, модераторка, поля форми, опис JournalismAI і JournalismAI Connect, факти про Reuters MCP і цитата Деймона Кізова підтверджуються джерелами. Фото справді з фестивалю 3i (видно банер «3i Festival de Jornalismo Inovador Inspirador & Independente»). Виправити: застаріле «MCP — відкритий проєкт компанії Anthropic» (з 9 грудня 2025 року Anthropic передала MCP фонду Agentic AI Foundation при Linux Foundation); «перший такий сервер» подати як твердження самої редакції; прибрати «плати організатори не вказують» (правило «непідтверджене не згадуємо»); замінити виділену маркером неатрибутовану думку редакції на думку з джерела; Деймона Кізова подати жирним і з посадою.",
+    "factCheck": [
+      {
+        "claim": "10 грудня о 14:00 за київським часом, годинна розмова",
+        "status": "confirmed",
+        "evidence": "Форма: Thursday, 10 December 2026, 12:00–13:00 GMT; у грудні Київ UTC+2 → 14:00–15:00.",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "спільнота JournalismAI Connect",
+        "status": "confirmed",
+        "evidence": "Форма: «JournalismAI Connect session»; сторінка LSE: «A community to foster collaboration around AI and journalism».",
+        "sourceUrl": "https://lse.ac.uk/media-and-communications/polis/JournalismAI/Connect",
+        "fix": ""
+      },
+      {
+        "claim": "JournalismAI — програма аналітичного центру Polis при Лондонській школі економіки, яка допомагає редакціям відповідально використовувати штучний інтелект",
+        "status": "confirmed",
+        "evidence": "LSE: «JournalismAI is a project of POLIS – the journalism think-tank at the London School of Economics and Political Science»; «empowers news organisations to use artificial intelligence responsibly».",
+        "sourceUrl": "https://www.lse.ac.uk/media-and-communications/polis/JournalismAI/About-JournalismAI",
+        "fix": "Можна точніше: «Лондонської школи економіки та політичних наук (LSE)»."
+      },
+      {
+        "claim": "Оле Райссманн, директор зі штучного інтелекту DER SPIEGEL, — як велике видання вбудовує MCP у свою цифрову й редакційну інфраструктуру",
+        "status": "confirmed",
+        "evidence": "Форма: Ole Reissmann, AI Director, DER SPIEGEL — «how an established news publisher can integrate MCP into its digital and editorial infrastructure».",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "Еванжелін де Бургуен, старша продакт-менеджерка Reuters, — MCP як нагода поширювати й ліцензувати контент",
+        "status": "confirmed",
+        "evidence": "Форма: Evangeline de Bourgoing, Senior Product Manager, Reuters — «MCP as a strategic and commercial opportunity for news distribution and content licensing».",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": "Точніше: «стратегічна й комерційна нагода»."
+      },
+      {
+        "claim": "Тьяго Медалья, виконавчий директор бразильського медіа про довкілля Ambiental Media, — власний сервер Jor-MCP",
+        "status": "confirmed",
+        "evidence": "Форма: Executive Director, Ambiental Media, «sharing the experience behind Jor-MCP»; блог: «an independent Brazilian media outlet», «a small climate journalism organisation».",
+        "sourceUrl": "https://www.journalismai.info/blog/8x3rmjo87smwikof71xt4nf4npzy5s",
+        "fix": ""
+      },
+      {
+        "claim": "Ульріке Лангер, журналістка, експертка з медійних інновацій, авторка розсилки News Machines",
+        "status": "confirmed",
+        "evidence": "Форма: «journalist and media innovation expert, author of News Machines».",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "Форма англійською: ім'я, прізвище, пошта, країна, організація, посада, запитання про застосування MCP",
+        "status": "confirmed",
+        "evidence": "Поля форми збігаються; обов'язкові — ім'я, прізвище, пошта, організація.",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": "За бажанням: «обов'язкові — ім'я, прізвище, пошта й організація»."
+      },
+      {
+        "claim": "Учасники обговорять, як медіа поширюватимуть, ліцензуватимуть і монетизуватимуть контент, коли дедалі більше людей отримують новини через ШІ-асистентів",
+        "status": "doubtful",
+        "evidence": "Форма говорить про «increasingly AI-driven information ecosystem», а не про те, що дедалі більше людей отримують новини через ШІ-асистентів; бізнес-моделі, атрибуцію, контроль видавців і стосунки з ШІ-платформами форма згадує.",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": "«…монетизуватимуть контент, коли інформацію дедалі більше поширює штучний інтелект»."
+      },
+      {
+        "claim": "Участь — за реєстрацією; плати організатори не вказують",
+        "status": "unverifiable",
+        "evidence": "Форма не згадує вартості; правило редакції: непідтверджене не згадуємо, «ми не знайшли» не пишемо.",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLSeXPcJhD_ZXuKuUVGKd91sxFOsXB3wHY7WCaIjOPrNiSidV2Q/viewform",
+        "fix": "Лишити «Участь — за реєстрацією.» і прибрати другу частину."
+      },
+      {
+        "claim": "MCP — відкритий проєкт компанії Anthropic",
+        "status": "doubtful",
+        "evidence": "Nieman Lab (грудень 2025): «open-source project from Anthropic»; але 9 грудня 2025 Anthropic передала MCP новоствореному фонду Agentic AI Foundation при Linux Foundation; блог Ambiental: «open standard proposed by Anthropic».",
+        "sourceUrl": "https://blog.modelcontextprotocol.io/posts/2025-12-09-mcp-joins-agentic-ai-foundation/",
+        "fix": "«MCP запропонувала компанія Anthropic; з грудня 2025 року стандартом опікується фонд Agentic AI Foundation при Linux Foundation.»"
+      },
+      {
+        "claim": "Американський медіаексперт Деймон Кізов у прогнозах Nieman Lab на 2026 рік назвав його «RSS для мовних моделей»",
+        "status": "confirmed",
+        "evidence": "Damon Kiesow, Knight Chair in Journalism Innovation, Missouri School of Journalism: «MCP can be thought of as RSS for LLMs».",
+        "sourceUrl": "https://www.niemanlab.org/2025/12/publishers-fight-big-tech-with-small-local-language-models/",
+        "fix": "Подати посаду: «професор Школи журналістики Університету Міссурі (США) Деймон Кізов»."
+      },
+      {
+        "claim": "Reuters уже запустила власний MCP-сервер: ШІ-системи клієнтів шукають її тексти, фото й відео звичайною мовою",
+        "status": "confirmed",
+        "evidence": "Broadcast: «MCP lets a customer's AI platform query Reuters text, photos and video directly, in natural language»; сервер запущено. Автор колонки — Патрісія Леон Еліас, senior product marketing manager Reuters News Agency.",
+        "sourceUrl": "https://www.broadcastnow.co.uk/tech/reuters-mcp-why-we-built-an-ai-native-gateway-to-our-trusted-journalism/5219946.article",
+        "fix": "Точніша атрибуція: «пише менеджерка з продуктового маркетингу Reuters Патрісія Леон Еліас у колонці для Broadcast». Можна додати: клієнт бачить лише той контент, на який має передплату."
+      },
+      {
+        "claim": "Jor-MCP — перший такий сервер для бразильської журналістики",
+        "status": "doubtful",
+        "evidence": "Так у заголовку блогу, але в тексті автори обережні: «As far as we know, there has not yet been a structured effort in this direction in Brazil». Блог від 28 липня 2026; публічний реліз планували на листопад.",
+        "sourceUrl": "https://www.journalismai.info/blog/8x3rmjo87smwikof71xt4nf4npzy5s",
+        "fix": "«…Jor-MCP, який редакція називає першим MCP-сервером для бразильської журналістики»."
+      },
+      {
+        "claim": "Підпис фото: Джонас Россі й Тьяго Медалья з Ambiental Media на бразильському фестивалі журналістики 3i",
+        "status": "confirmed",
+        "evidence": "Підпис у блозі: «Jonas Rossi, DevOps Engineer and Thiago Medaglia, Executive Director»; на фото банер «3i Festival de Jornalismo Inovador Inspirador & Independente».",
+        "sourceUrl": "https://www.journalismai.info/blog/8x3rmjo87smwikof71xt4nf4npzy5s",
+        "fix": "Додати посади: «інженер Джонас Россі й виконавчий директор Тьяго Медалья». Бразильське ім'я Jonas вимовляють «Жонас»: варто узгодити транслітерацію."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "спосіб віддавати матеріали штучному інтелекту на власних умовах",
+        "likelySource": "Блог Ambiental Media на JournalismAI: «make their content available to artificial intelligence systems on their own terms»",
+        "kind": "unattributed_idea",
+        "fix": "Ідея ширша за одне джерело й переказана своїми словами; можна лишити, або в останньому абзаці зробити зв'язок явним (там уже є атрибуція)."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "напряму звертаються до чужих баз даних і сервісів",
+        "problem": "«Чужих» звучить оцінно й неточно.",
+        "fix": "«до зовнішніх баз даних і сервісів»."
+      },
+      {
+        "fragment": "хто контролюватиме тексти редакцій і як їх підписуватимуть",
+        "problem": "«Підписуватимуть» двозначне (підпис чи атрибуція).",
+        "fix": "«…і як ШІ зазначатиме, звідки вони»."
+      },
+      {
+        "fragment": "оприлюднила сама JournalismAI",
+        "problem": "«Сама» зайве.",
+        "fix": "«оприлюднила JournalismAI —»."
+      },
+      {
+        "fragment": "із зазначенням джерела, ліцензією й, можливо, оплатою",
+        "problem": "Неоднорідний ряд.",
+        "fix": "«із зазначенням джерела, за ліцензією і, можливо, за плату»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей при першій згадці — жирним і з найвищою посадою",
+        "fragment": "Американський медіаексперт Деймон Кізов",
+        "fix": "«професор Школи журналістики Університету Міссурі **Деймон Кізов**»."
+      },
+      {
+        "rule": "Не пишемо «ми не знайшли…» — непідтверджене не згадуємо",
+        "fragment": "плати організатори не вказують",
+        "fix": "Прибрати."
+      },
+      {
+        "rule": "Ключова думка, виділена маркером, — думка або цитата з джерела, а не оцінка автора без атрибуції",
+        "fragment": "==Питання вже не в тому, чи потрапить журналістика в ШІ, а на чиїх умовах.==",
+        "fix": "Такої фрази в джерелах немає. Краще виділити думку Кізова («MCP — це RSS для мовних моделей») або мету Jor-MCP: щоб редакції самі визначали, на яких умовах ШІ отримує їхні матеріали."
+      },
+      {
+        "rule": "Підпис каже, хто на фото і звідки фото (автор і медіа)",
+        "fragment": "Фото з блогу JournalismAI",
+        "fix": "«Фото: Ambiental Media / блог JournalismAI»; додати посади людей."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Наприкінці або після переліку спікерів дати одне речення-заклик із посиланням на форму: «Зареєструватися можна [через форму JournalismAI]».",
+        "why": "Зараз посилання на реєстрацію лише в третьому абзаці; читачеві, який дочитав, його доводиться шукати."
+      },
+      {
+        "suggestion": "У першому абзаці замість «спільнота JournalismAI Connect» написати «спільнота JournalismAI Connect Лондонської школи економіки».",
+        "why": "Для ширшої аудиторії одразу видно, хто організатор і чому це варто уваги."
+      }
+    ],
+    "headlineOptions": [
+      "Як редакціям підключити свої новини до ШІ: JournalismAI проведе розмову про MCP 10 грудня",
+      "DER SPIEGEL, Reuters і Ambiental Media розкажуть, як віддавати новини ШІ на своїх умовах",
+      "«RSS для мовних моделей»: JournalismAI 10 грудня обговорить, як медіа працювати з MCP",
+      "Як ШІ братиме новини просто з редакцій? Розмова JournalismAI 10 грудня о 14:00"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Фото з блогу: Джонас Россі й Тьяго Медалья на фестивалі 3i (вже обрано як обкладинку)",
+        "whereInText": "Обкладинка або біля останнього абзацу про Jor-MCP",
+        "sourceHint": "https://www.journalismai.info/blog/8x3rmjo87smwikof71xt4nf4npzy5s — підпис «Фото: Ambiental Media / блог JournalismAI»"
+      },
+      {
+        "type": "photo",
+        "what": "Офіційні портрети спікерів (Оле Райссманн, Ульріке Лангер)",
+        "whereInText": "Біля переліку спікерів",
+        "sourceHint": "Сторінки організацій або публічні профілі; лише з підписом джерела"
+      }
+    ]
+  }
+}
