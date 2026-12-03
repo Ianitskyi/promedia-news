@@ -1,7 +1,6 @@
 {
  "slug": "jelle-kamsma",
  "group": "intl",
- "country": "Нідерланди",
  "kind": "other",
  "name": {
   "uk": "Єлле Камсма",
@@ -12,17 +11,17 @@
   "en": "Kamsma Jelle"
  },
  "role": {
-  "uk": "нідерландський дата-журналіст, співзасновник LocalFocus",
-  "en": "Dutch data journalist, co-founder of LocalFocus",
-  "de": "niederländischer Datenjournalist, Mitgründer von LocalFocus"
+  "uk": "дата-журналіст, співзасновник LocalFocus",
+  "en": "data journalist, co-founder of LocalFocus",
+  "de": "Datenjournalist, Mitgründer von LocalFocus"
  },
  "summary": {
   "uk": "Дата-журналіст-фрилансер; зібрав спільний MCP-сервер для архівів восьми редакцій мережі Reference Circle.",
   "en": "Freelance data journalist who built the shared MCP server for the archives of eight Reference Circle newsrooms."
  },
  "bio": {
-  "uk": "Єлле Камсма — нідерландський дата-журналіст-фрилансер, співзасновник платформи візуалізації даних LocalFocus, яка з 2021 року належить нідерландському агентству ANP.\n\nУ 2026 році приблизно за два тижні роботи зібрав MCP-сервер, через який журналісти восьми редакцій мережі Reference Circle шукають відповіді в їхніх спільних архівах за допомогою ШІ-асистентів.",
-  "en": "Jelle Kamsma is a Dutch freelance data journalist and co-founder of the data visualisation platform LocalFocus, part of the Dutch news agency ANP since 2021.\n\nIn 2026, in about two weeks of work, he built an MCP server that lets journalists at eight Reference Circle newsrooms search their pooled archives with AI assistants."
+  "uk": "Єлле Камсма — дата-журналіст-фрилансер, співзасновник платформи візуалізації даних LocalFocus, яка з 2021 року належить нідерландському агентству ANP.\n\nУ 2026 році приблизно за два тижні роботи зібрав MCP-сервер, через який журналісти восьми редакцій мережі Reference Circle шукають відповіді в їхніх спільних архівах за допомогою ШІ-асистентів.",
+  "en": "Jelle Kamsma is a freelance data journalist and co-founder of the data visualisation platform LocalFocus, part of the Dutch news agency ANP since 2021.\n\nIn 2026, in about two weeks of work, he built an MCP server that lets journalists at eight Reference Circle newsrooms search their pooled archives with AI assistants."
  },
  "facts": [
   [

@@ -3027,9 +3027,9 @@ export const PEOPLE = [
       "en": "Jelle Kamsma"
     },
     "role": {
-      "uk": "нідерландський дата-журналіст, співзасновник LocalFocus",
-      "en": "Dutch data journalist, co-founder of LocalFocus",
-      "de": "niederländischer Datenjournalist, Mitgründer von LocalFocus"
+      "uk": "дата-журналіст, співзасновник LocalFocus",
+      "en": "data journalist, co-founder of LocalFocus",
+      "de": "Datenjournalist, Mitgründer von LocalFocus"
     },
     "summary": {
       "uk": "Дата-журналіст-фрилансер; зібрав спільний MCP-сервер для архівів восьми редакцій мережі Reference Circle.",
