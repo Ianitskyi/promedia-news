@@ -104,6 +104,21 @@ export function polishQuotes(text) {
 // Кирилиця в польському перекладі — помилка (назви медіа мають бути латиницею, як в англійській версії).
 export const CYRILLIC_RE = /[\u0400-\u04FF]/;
 
+// Перевірка якості перекладу тексту (03.12.2026, після перевірки PL/FR: автопереклад OpenAI губив посилання
+// на джерела й лишав неперекладені українські фрази). Повертає список проблем; порожній — гаразд.
+// Кирилиця допустима лише як коротка цитата (до 3 слів поспіль, напр. „Вперёд, Россия!”).
+const LINK_RE = /\]\(([^)\s]+)/g;
+const CYR_RUN_RE = /[\u0400-\u04FF]+(?:[\s«»„”“"'’.,:;!?()–—-]+[\u0400-\u04FF]+){3,}/;
+export function translationProblems(sourceBody, body) {
+  const problems = [];
+  const have = new Set([...String(body || "").matchAll(LINK_RE)].map((m) => m[1]));
+  const lost = [...String(sourceBody || "").matchAll(LINK_RE)].map((m) => m[1]).filter((u) => !have.has(u));
+  if (lost.length) problems.push(`links lost: ${lost.slice(0, 5).join(", ")}`);
+  const run = String(body || "").match(CYR_RUN_RE);
+  if (run) problems.push(`untranslated Cyrillic: ${run[0].slice(0, 80)}`);
+  return problems;
+}
+
 // ---------- Французька ----------
 // Назви міст (29.11.2026, на погодження Андрієві): Kyiv, Lviv, Kharkiv — як пише МЗС Франції (#KyivNotKiev),
 // а не «Kiev» з французьких словників; Odessa — усталена французька форма.
@@ -308,6 +323,10 @@ export async function runTranslation(env, lang, { projects = false, articles = f
       const table = kind === "project" ? "projects" : "articles";
       try {
         const tr = await translateTo(env, lang, kind, row);
+        if (kind === "article") {
+          const problems = translationProblems(row.body_md, tr[`body_md_${lang}`]);
+          if (problems.length) throw new Error(`Translation rejected: ${problems.join("; ")}`);
+        }
         const captionCol = `cover_caption_${lang}`;
         const caption = tr[captionCol];
         delete tr[captionCol];

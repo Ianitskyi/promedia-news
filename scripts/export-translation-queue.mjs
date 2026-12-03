@@ -5,7 +5,7 @@ import {mkdirSync, writeFileSync} from 'node:fs';
 import {d1, needsSql, checkLang} from './translation-common.mjs';
 
 const lang = checkLang(process.argv[2] || 'pl');
-const limit = Math.max(1, Math.min(30, Number(process.argv[3] || 8)));
+const limit = Math.max(1, Math.min(process.argv[4] === 'sample' ? 400 : 30, Number(process.argv[3] || 8)));
 // mode=sample — випадкові ВЖЕ перекладені новини (для перевірки якості перекладів).
 const mode = process.argv[4] === 'sample' ? 'sample' : 'queue';
 // Свіжі новини (за останні 3 дні) перекладає OpenAI, поки на балансі є гроші. Claude бере їх лише тоді,

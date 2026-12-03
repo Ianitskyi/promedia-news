@@ -10,6 +10,11 @@ on:
       - 'scripts/apply-translations.mjs'
       - '.github/workflows/apply-translations.yml'
   workflow_dispatch:
+    inputs:
+      reset:
+        description: 'Повторний переклад: мова:slug через кому (pl:slug,fr:slug)'
+        required: false
+        default: ''
 
 permissions:
   contents: read
@@ -36,8 +41,10 @@ jobs:
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          RESET: ${{ github.event.inputs.reset }}
         run: node scripts/apply-translations.mjs content/translations
       - name: Check translated pages open
+        if: github.event.inputs.reset == ''
         run: |
           sleep 10
           for d in content/translations/*/; do

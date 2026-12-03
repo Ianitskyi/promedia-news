@@ -6,7 +6,7 @@
 
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
-import { NEW_ONLY_SQL } from "./translateLang.js";
+import { NEW_ONLY_SQL, translationProblems } from "./translateLang.js";
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_KEY = "de_translate_lock";
 const LOCK_MINUTES = 12;
@@ -173,6 +173,10 @@ export async function runGermanTranslation(env, { maxItems = 6, budgetMs = 4 * 6
       const table = kind === "project" ? "projects" : "articles";
       try {
         const de = await translateToGerman(env, kind, row);
+        if (kind === "article") {
+          const problems = translationProblems(row.body_md, de.body_md_de);
+          if (problems.length) throw new Error(`Translation rejected: ${problems.join("; ")}`);
+        }
         const captionDe = de.cover_caption_de;
         delete de.cover_caption_de;
         if (captionDe) {

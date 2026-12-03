@@ -8,7 +8,7 @@ import {readdirSync, readFileSync, writeFileSync, mkdtempSync, existsSync} from 
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {d1, q, checkLang, LANGS} from './translation-common.mjs';
-import {normalizePolish, normalizeFrench, CYRILLIC_RE} from '../src/lib/translateLang.js';
+import {normalizePolish, normalizeFrench, CYRILLIC_RE, translationProblems} from '../src/lib/translateLang.js';
 import {normalizeGerman} from '../src/lib/translateDe.js';
 
 const NORMALIZE = {pl: normalizePolish, fr: normalizeFrench, de: normalizeGerman};
@@ -24,12 +24,23 @@ export function validate(t, source) {
   if (!t.bodyMd?.trim()) errors.push('empty bodyMd');
   for (const [k, v] of Object.entries({title: t.title, excerpt: t.excerpt, coverCaption: t.coverCaption}))
     if (CYRILLIC_RE.test(v || '')) errors.push(`Cyrillic in ${k}`);
-  const missing = [...urlsOf(source.body_md)].filter(u => !urlsOf(t.bodyMd).has(u));
-  if (missing.length) errors.push(`links lost: ${missing.join(', ')}`);
+  errors.push(...translationProblems(source.body_md, t.bodyMd));
   return errors;
 }
 
+// Скидання перекладу на повторний: RESET="pl:slug,fr:slug" — ставить <lang>_translated_at = NULL
+// (текст лишається на сайті, доки новий переклад його не замінить).
+function reset(spec) {
+  for (const item of spec.split(',').map(x => x.trim()).filter(Boolean)) {
+    const [lang, slug] = item.split(':');
+    checkLang(lang);
+    d1(`UPDATE articles SET ${lang}_translated_at = NULL WHERE slug = ${q(slug)}`);
+    console.log(`${slug} (${lang}): queued for re-translation.`);
+  }
+}
+
 function main() {
+  if (process.env.RESET) { reset(process.env.RESET); return; }
   let applied = 0, skipped = 0;
   const failures = [];
   for (const lang of LANGS) {
