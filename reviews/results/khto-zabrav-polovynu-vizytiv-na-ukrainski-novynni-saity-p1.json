@@ -1,0 +1,79 @@
+{
+  "slug": "khto-zabrav-polovynu-vizytiv-na-ukrainski-novynni-saity",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits (Claude fallback, як у попередніх новинах 03.12)",
+  "reviewedAt": "2026-12-03T10:03:25.164Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Незалежний агент Claude (не бачив, як писався текст) звірив чернетку з колонкою Андрія Боборикіна в Media Finance Monitor. Усі ключові цифри (677→292 млн візитів, −21/−57/−56%, −15/−29/−21% для всього інтернету, 264→136 млн у топ-8, 15% vs 40% прямих, 72% Google, 82% поза сайтом, Axios/Similarweb) підтверджено. Виправлено: заголовок (не «половину читачів», а «половину візитів» — користувачів −21%), додано поправку на методологію Gemius 2021 року, Axios — «графік», а не «повідомлення», «не лише в Україні» → «схожу картину показують дані по США», стиль («В „Українській правді“», вкладені лапки „…“, «кількість користувачів скоротилася», однаковий термін «візити»).",
+    "factCheck": [
+      {
+        "claim": "Візити українських новинних сайтів: 677 млн (вересень 2024) → 292 млн (вересень 2026)",
+        "status": "confirmed",
+        "evidence": "Дані Gemius у колонці",
+        "sourceUrl": "https://newsletter.sustainablemedia.eu/p/the-end-of-history-and-the-last-news-site",
+        "fix": ""
+      },
+      {
+        "claim": "Аудиторія менша, ніж до вторгнення",
+        "status": "needs_context",
+        "evidence": "У джерелі — з поправкою на зміну методології Gemius 2021 року",
+        "sourceUrl": "https://newsletter.sustainablemedia.eu/p/the-end-of-history-and-the-last-news-site",
+        "fix": "Додано поправку"
+      },
+      {
+        "claim": "Axios повідомляло про падіння трафіку в США",
+        "status": "needs_context",
+        "evidence": "У джерелі — графік Axios на даних Similarweb",
+        "sourceUrl": "https://newsletter.sustainablemedia.eu/p/the-end-of-history-and-the-last-news-site",
+        "fix": "«За графіком Axios»"
+      },
+      {
+        "claim": "Заголовок «половину читачів»",
+        "status": "wrong",
+        "evidence": "Користувачів −21%, візитів −57%",
+        "sourceUrl": "https://newsletter.sustainablemedia.eu/p/the-end-of-history-and-the-last-news-site",
+        "fix": "«половину візитів»"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "У «Української правди»",
+        "problem": "Граматика",
+        "fix": "В «Українській правді»"
+      },
+      {
+        "fragment": "користувачів поменшало",
+        "problem": "Розмовне",
+        "fix": "кількість користувачів скоротилася"
+      },
+      {
+        "fragment": "відвідувань / візитів / сесій",
+        "problem": "Різні терміни",
+        "fix": "Скрізь «візити»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Пояснити, що означає 82% поза сайтом",
+        "why": "Додано: у соцмережах і на інших платформах"
+      }
+    ],
+    "headlineOptions": [
+      "Хто забрав половину візитів на українські новинні сайти? Версія Андрія Боборикіна"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Андрія Боборикіна з його досьє «Люди» (Facebook)",
+        "whereInText": "Обкладинка",
+        "sourceHint": "people.promedia.report/andrii-boborykin"
+      }
+    ]
+  }
+}
