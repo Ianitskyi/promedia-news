@@ -6,7 +6,7 @@ import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261203tm";
+const ASSET_V = "20261204cc";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2111,7 +2111,8 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
 // Права колонка статті на десктопі (owner, 2026-11-22): «Найчитаніше», підписка на розсилку
 // і липкий блок плоских банерів сервісів ПроМедіа; з 2026-12-02 у липкому блоці ще «Медіабренди» і соцмережі. На мобільних колонку приховано.
 const ASIDE_POPULAR_LABEL = { uk: "Найчитаніше за місяць", en: "Most read this month", crh: "Ay içinde en çoq oqulğanlar", de: "Meistgelesen in diesem Monat", pl: "Najczęściej czytane w tym miesiącu", fr: "Les plus lus ce mois-ci" };
-const ASIDE_SERVICES_LABEL = { uk: "Сервіси ПроМедіа", en: "ProMedia services", crh: "ProMedia hizmetleri", de: "ProMedia-Dienste", pl: "Usługi ProMedia", fr: "Services de ProMedia" };
+// «Проєкти», а не «Сервіси» (owner, 2026-12-03).
+const ASIDE_SERVICES_LABEL = { uk: "Проєкти ПроМедіа", en: "ProMedia projects", crh: "ProMedia leyhaları", de: "ProMedia-Projekte", pl: "Projekty ProMedia", fr: "Projets de ProMedia" };
 const BRANDS_ASIDE_URL = BRANDS_BASE_URL || "https://brands.promedia.report";
 const ASIDE_SERVICES = [
   { key: "atlas", url: NETWORK_URLS.atlas,
@@ -2129,7 +2130,15 @@ const ASIDE_SERVICES = [
   // Банер «Медіабренди» (owner, 2026-12-02). Сайт досьє має uk/en/crh; решта мов іде на англійську.
   { key: "brands", url: { uk: `${BRANDS_ASIDE_URL}/`, en: `${BRANDS_ASIDE_URL}/en/`, crh: `${BRANDS_ASIDE_URL}/crh/` },
     title: { uk: "Медіабренди", en: "Media brands", crh: "Mediya brendleri", de: "Medienmarken", pl: "Marki medialne", fr: "Marques médias" },
-    text: { uk: "Досьє українських медіа: історія, власники, команда", en: "Profiles of Ukrainian media: history, owners, team", crh: "Ukrain mediyalarınıñ dosyeleri", de: "Profile ukrainischer Medien: Geschichte, Eigentümer, Team", pl: "Profile ukraińskich mediów: historia, właściciele, zespół", fr: "Fiches des médias ukrainiens : histoire, propriétaires, équipe" } }
+    text: { uk: "Досьє українських медіа: історія, власники, команда", en: "Profiles of Ukrainian media: history, owners, team", crh: "Ukrain mediyalarınıñ dosyeleri", de: "Profile ukrainischer Medien: Geschichte, Eigentümer, Team", pl: "Profile ukraińskich mediów: historia, właściciele, zespół", fr: "Fiches des médias ukrainiens : histoire, propriétaires, équipe" } },
+  // BRIEF і Crimea Chronicle (owner, 2026-12-03). BRIEF — лише українською, тому, як і в меню мережі, не показуємо його
+  // німецькою, польською й французькою. Crimea Chronicle має uk/en/de; решта мов іде на англійську.
+  { key: "brief", langs: ["uk", "en", "crh"], url: { uk: "https://brief.promedia.report/" },
+    title: { uk: "BRIEF", en: "BRIEF", crh: "BRIEF" },
+    text: { uk: "Головні новини дня за 5 хвилин — голосом, з перевірених медіа", en: "The day's top news in 5 minutes, in audio (in Ukrainian)", crh: "Künniñ esas haberleri 5 daqiqada, sesnen (ukrain tilinde)" } },
+  { key: "crimea", url: { uk: "https://crimeachronicle.com/uk/", en: "https://crimeachronicle.com/en/", crh: "https://crimeachronicle.com/en/", de: "https://crimeachronicle.com/de/", pl: "https://crimeachronicle.com/en/", fr: "https://crimeachronicle.com/en/" },
+    title: { uk: "Crimea Chronicle", en: "Crimea Chronicle", crh: "Crimea Chronicle", de: "Crimea Chronicle", pl: "Crimea Chronicle", fr: "Crimea Chronicle" },
+    text: { uk: "Новини та історія окупованого Криму. Крим — це Україна", en: "News and history of occupied Crimea. Crimea is Ukraine", crh: "İşğal etilgen Qırımnıñ haberleri ve tarihı. Qırım — Ukrayina", de: "Nachrichten und Geschichte der besetzten Krim. Die Krim ist Ukraine", pl: "Wiadomości i historia okupowanego Krymu. Krym to Ukraina", fr: "Actualités et histoire de la Crimée occupée. La Crimée, c’est l’Ukraine" } }
 ];
 
 function articleAside(popular, lang) {
@@ -2138,7 +2147,7 @@ function articleAside(popular, lang) {
       <h2 class="article-aside-title">${escapeHtml(pick(ASIDE_POPULAR_LABEL, lang))}</h2>
       <ol>${items.map(a => `<li><a href="${langPrefix(lang)}/article/${escapeHtml(a.slug)}">${escapeHtml(articleTitle(a, lang))}</a></li>`).join("")}</ol>
     </section>` : "";
-  const services = ASIDE_SERVICES.map(sv => `<a class="article-aside-service article-aside-service--${sv.key}" href="${escapeHtml(pick(sv.url, lang))}">
+  const services = ASIDE_SERVICES.filter(sv => !sv.langs || sv.langs.includes(lang)).map(sv => `<a class="article-aside-service article-aside-service--${sv.key}" href="${escapeHtml(pick(sv.url, lang))}">
         <strong>${escapeHtml(pick(sv.title, lang))} <span aria-hidden="true">↗</span></strong>
         <span>${escapeHtml(pick(sv.text, lang))}</span>
       </a>`).join("");

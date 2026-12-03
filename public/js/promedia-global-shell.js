@@ -58,7 +58,9 @@
     santa:"https://santa.promedia.report/",
     brief:"https://brief.promedia.report/",
     people:localize("https://people.promedia.report"),
-    brands:localize("https://brands.promedia.report")
+    brands:localize("https://brands.promedia.report"),
+    // Crimea Chronicle (власник, 03.12.2026) — сайт ПроМедіа про Крим; поки є українська, англійська й німецька, решта мов іде на англійську.
+    crimea:"https://crimeachronicle.com/"+({uk:"uk",de:"de"}[lang]||"en")+"/"
   };
   const current=Object.keys(HOSTS).find(k=>location.hostname===HOSTS[k])||"";
   const samePath=(targetLang)=>{
@@ -163,12 +165,12 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
   class PMHeader extends HTMLElement{
     connectedCallback(){
       const sec=[
-        ["news",t.news,links.news],["communities",t.communities,links.communities],["ratings",t.ratings,links.ratings],["research",t.research,links.research],["atlas",t.atlas,links.atlas],["santa",t.santa,links.santa],["brief",t.brief||"Brief",links.brief],["people",t.people,links.people],["brands",t.brands,links.brands]
+        ["news",t.news,links.news],["communities",t.communities,links.communities],["ratings",t.ratings,links.ratings],["research",t.research,links.research],["atlas",t.atlas,links.atlas],["santa",t.santa,links.santa],["brief",t.brief||"Brief",links.brief],["people",t.people,links.people],["brands",t.brands,links.brands],["crimea","Crimea Chronicle",links.crimea]
       ].filter(([key]) => (key !== "santa" || lang === "uk") && (key !== "brief" || !LANG_HOSTS[lang])); // Санта — лише українською; BRIEF — у другому меню (власник, 17.11.2026), але не в німецькій версії (26.11.2026)
       const mobileMain=[[t.projects,projectUrl],[t.about,aboutUrl],[t.contacts,mainHome+"#contacts"]];
       // Німецька: розділи без німецької версії лишаються в меню й відкриваються англійською.
       // Видимої позначки «EN» немає — власникові вона не сподобалась (26.11.2026); лише hreflang і підказка.
-      const isExt=(url)=>{try{return !!LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(new URL(url).hostname)}catch(e){return false}};
+      const isExt=(url)=>{try{const h=new URL(url).hostname;if(h==="crimeachronicle.com")return lang!=="de"&&lang!=="uk"&&lang!=="en";return !!LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(h)}catch(e){return false}};
       const extAttrs=(url)=>isExt(url)?' hreflang="en" title="English"':"";
       const mobileSub=sec.map(x=>[x[1],x[2]]);
       // Польська — лише там, де сторінка справді перекладена: якщо сторінка має hreflang, потрібен hreflang="pl".
