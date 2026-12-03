@@ -32,6 +32,7 @@ export const RULES = {
   "title-colon": "Двокрапка в заголовку новини",
   "latin-in-quotes": "Латинська назва в лапках «…» — в українському тексті латинські назви пишемо без лапок (Immediacy, or The Style of Too Late Capitalism, The Guardian)",
   "law-enforcement-russia": "«правоохоронці/правоохоронні» поруч із Росією — так російські силові структури не називаємо",
+  "broken-link": "Зламане посилання: адреса в дужках не починається з https:// (зайвий символ, напр. «]($https://…)»), тож на сайті лишаються квадратні дужки",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 
@@ -81,6 +82,16 @@ export function lintArticle(a, { file = "" } = {}) {
   const firstPara = paragraphs(main).find(p => !/^(#|!\[|\[(youtube|video|audio)\])/i.test(p)) || "";
   const leadWords = words(firstPara).length;
   if (leadWords > LEAD_MAX_WORDS) add("lead-length", "error", firstPara.slice(0, 120) + (firstPara.length > 120 ? "…" : ""), `${leadWords} слів`);
+
+  // Зламані посилання в усіх мовних версіях: [текст](адреса), де адреса не https://, /…, mailto: чи службова.
+  for (const key of ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"]) {
+    const text = String(a[key] || "");
+    for (const m of text.matchAll(/\]\(([^)\s]*)\)/g)) {
+      if (/^(https?:\/\/|\/|mailto:|⟦)/.test(m[1])) continue;
+      add("broken-link", "error", snippet(text, m.index, 60), key);
+      break;
+    }
+  }
 
   // Рівно одна фраза під ==…==.
   const highlights = main.match(/==[^=\n][^\n]*?==/g) || [];
