@@ -8,6 +8,7 @@ on:
     paths:
       - 'content/articles/**'
       - 'content/related-media.json'
+      - 'content/article-flags.json'
       - 'scripts/publish-article-from-json.mjs'
       - 'src/lib/pinning.js'
       - 'src/lib/approval.js'
