@@ -39,7 +39,13 @@
     "check": [
       "Білоусенко",
       "Bilousenko"
-    ]
+    ],
+    "url": "https://news.promedia.report/img/news/hendernyi-profil-2026-olha-bilousenko-portret.jpg",
+    "caption": {
+      "uk": "Фото: ГО «Жінки в медіа».",
+      "en": "Photo: Women in Media NGO."
+    },
+    "article": "rivnist-na-paperi-ie-protsedur-brakuie"
   },
   "sources": [
     {
@@ -51,5 +57,5 @@
       "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-03"
 }

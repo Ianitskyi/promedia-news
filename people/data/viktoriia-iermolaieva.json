@@ -37,7 +37,12 @@
     ]
   ],
   "photo": {
-    "article": "viktoriia-iermolaieva-my-ne-vyrishuiemo-za-audytoriiu-shcho-dumaty"
+    "article": "rivnist-na-paperi-ie-protsedur-brakuie",
+    "url": "https://news.promedia.report/img/news/hendernyi-profil-2026-viktoriia-iermolaieva-portret.jpg",
+    "caption": {
+      "uk": "Фото: ГО «Жінки в медіа».",
+      "en": "Photo: Women in Media NGO."
+    }
   },
   "sources": [
     {
@@ -53,7 +58,7 @@
       "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
     }
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-03",
   "aliases": [],
   "kind": "journalist"
 }
