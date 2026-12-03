@@ -362,7 +362,18 @@ function markApprovalApplied(a, fp) {
   d1(`INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(`approval_applied:${a.slug}:${fp.exact}`)})`);
 }
 
-const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort();
+// Нові матеріали й непроведені ревізії — першими (03.12.2026): прохід по всіх старих файлах
+// займає понад 15 хвилин, і запуск обривався за часом раніше, ніж доходив до нової новини.
+const priority = (f) => {
+  try {
+    const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
+    if (!EXISTING_SLUGS.has(a.slug)) return 0;
+    if (a.revision && !APPLIED_REVISIONS.has(`article_revision:${a.slug}:${a.revision}`)) return 1;
+  } catch (_) { /* помилку покаже основний цикл */ }
+  return 2;
+};
+const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort()
+  .map(f => [priority(f), f]).sort((x, y) => x[0] - y[0] || (x[1] < y[1] ? -1 : 1)).map(x => x[1]);
 for (const f of files) {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
   if (!a.slug || !a.title || !a.bodyMd) throw Error('Missing slug/title/bodyMd in ' + f);
