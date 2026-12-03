@@ -8,7 +8,7 @@
 | Ранковий добір новин для news.promedia.report | щодня 07:37 | `promedia-morning-digest.md` |
 | ProMedia: новини про медіа і свободу слова | щодня 09:37–19:37, кожні 2 год | `promedia-media-news.md` |
 | ProMedia: переклади новин DE/PL/FR (Claude) | щодня 10:19–22:19, кожні 2 год | `promedia-translations.md` |
-| ProMedia: незалежна перевірка якості новин | щодня 20:43 | `promedia-qa-evening.md` |
+| ProMedia: незалежна перевірка якості новин (+ перевірка запланованих перед виходом) | щодня 20:43 | `promedia-qa-evening.md`, `promedia-prepublish-refresh.md` |
 | ProMedia: пост для LinkedIn за матеріалами сайту | пн і чт 08:41 | `promedia-linkedin.md` |
 | Тижневий звіт: читачі мовних версій сайту ПроМедіа | пн 09:47 | `promedia-language-report.md` |
 | Нацрада — реєстр медіа → Atlas → новина | пн 11:47 | `atlas-weekly-news.md` |
