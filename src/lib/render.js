@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Різдвяні історії": "Christmas stories",
   "Південна Корея": "South Korea", "цензура": "censorship",
   "Нова пошта": "Nova Poshta", "торговельні марки": "trademarks", "брендинг": "branding",
   "дипфейки": "deepfakes",
@@ -355,6 +356,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Різдвяні історії": "Milad hikâyeleri",
   "Південна Корея": "Cenübiy Koreya", "цензура": "tsenzura",
   "Нова пошта": "Nova Poşta", "торговельні марки": "ticaret markaları", "брендинг": "brending",
   "дипфейки": "dipfeykler",
@@ -631,6 +633,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Різдвяні історії": "Weihnachtsgeschichten",
   "Південна Корея": "Südkorea", "цензура": "Zensur",
   "Нова пошта": "Nova Poshta", "торговельні марки": "Marken", "брендинг": "Branding",
   "дипфейки": "Deepfakes",
@@ -755,6 +758,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Різдвяні історії": "Historie świąteczne",
   "Південна Корея": "Korea Południowa", "цензура": "cenzura",
   "Нова пошта": "Nova Post", "торговельні марки": "znaki towarowe", "брендинг": "branding",
   "дипфейки": "deepfake'i",
@@ -840,6 +844,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Різдвяні історії": "Histoires de Noël",
   "Південна Корея": "Corée du Sud", "цензура": "censure",
   "Нова пошта": "Nova Poshta", "торговельні марки": "marques", "брендинг": "image de marque",
   "дипфейки": "deepfakes",
@@ -973,6 +978,8 @@ export function hasTagTranslation(tag, lang) {
 }
 
 function tagLabel(tag, lang) {
+  const seriesMatch = String(tag || "").match(SERIES_RE);
+  if (seriesMatch) return `${pick(SERIES_LABEL, lang)}${seriesMatch[1] ? ` ${seriesMatch[1]}/${seriesMatch[2]}` : ""}`;
   const label = TAG_LABEL_LOOKUP[lang]?.[tagLookupKey(tag)];
   if (label) return label;
   // Німецька: імена й бренди — латиницею, як в англійській; нові теги без перекладу — англійською.
@@ -1102,6 +1109,21 @@ function isPressRelease(tags) {
 function isAnnouncement(tags) {
   return tags.some(t => tagLookupKey(t) === ANNOUNCEMENT_KEY);
 }
+
+// Серія «Різдвяні історії ❄» (погоджено 03.12.2026): плашка у рядку дати — сніжинка (Tabler ti-snowflake) +
+// назва серії й номер N/6. Теги «Різдвяні історії» (уся серія) і «Різдвяні історії N/6» (номер) не показуємо
+// серед тематичних тегів — вони живуть лише в плашці.
+const SERIES_RE = /^Різдвяні історії(?: (\d+)\/(\d+))?$/;
+const SERIES_LABEL = { uk: "Різдвяні історії", en: "Christmas stories", crh: "Milad hikâyeleri", de: "Weihnachtsgeschichten", pl: "Historie świąteczne", fr: "Histoires de Noël" };
+const SNOWFLAKE_SVG = '<svg class="series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4l2 1l2 -1"/><path d="M12 2v6.5l3 1.72"/><path d="M17.928 6.268l.134 2.232l1.866 1.232"/><path d="M20.66 7l-5.629 3.25l.01 3.458"/><path d="M19.928 14.268l-1.866 1.232l-.134 2.232"/><path d="M20.66 17l-5.629 -3.25l-2.99 1.738"/><path d="M14 20l-2 -1l-2 1"/><path d="M12 22v-6.5l-3 -1.72"/><path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232"/><path d="M3.34 17l5.629 -3.25l-.01 -3.458"/><path d="M4.072 9.732l1.866 -1.232l.134 -2.232"/><path d="M3.34 7l5.629 3.25l2.99 -1.738"/></svg>';
+function isSeriesTag(tag) { return SERIES_RE.test(String(tag || "")); }
+function seriesBadge(tags, lang) {
+  const list = (tags || []).filter(isSeriesTag);
+  if (!list.length) return "";
+  const numbered = list.map(t => String(t).match(SERIES_RE)).find(m => m[1]);
+  const label = `${pick(SERIES_LABEL, lang)}${numbered ? ` ${numbered[1]}/${numbered[2]}` : ""}`;
+  return `<a class="series-badge" href="${langPrefix(lang)}/?tag=${encodeURIComponent("Різдвяні історії")}">${SNOWFLAKE_SVG}<span>${escapeHtml(label)}</span></a>`;
+}
 function specialTagClass(tag) {
   const key = tagLookupKey(tag);
   if (key === PRESS_RELEASE_KEY) return " article-tag--press";
@@ -1112,6 +1134,8 @@ function specialTagClass(tag) {
 }
 function tagLinks(tags, lang) {
   // Format tags (press release, announcement, articles) always come first so they are the first thing a reader sees.
+  tags = tags.filter(t => !isSeriesTag(t));
+  if (!tags.length) return "";
   const ordered = [...tags.filter(t => specialTagClass(t)), ...tags.filter(t => !specialTagClass(t))];
   return `<div class="article-tags">${ordered.map((t) => `<a class="article-tag${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join("")}</div>`;
 }
@@ -1413,7 +1437,9 @@ function listenPlayer(article, lang) {
 }
 
 function articleMeta(article, lang, now = Date.now()) {
-  return `<div class="article-meta"><p class="article-date">${escapeHtml(formatDate(article.published_at, lang))}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
+  let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}
+  const series = seriesBadge(tags, lang);
+  return `<div class="article-meta"><p class="article-date">${escapeHtml(formatDate(article.published_at, lang))}${series ? ` ${series}` : ""}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
 }
 
 function articleViews(article, lang, now = Date.now()) {
@@ -1769,7 +1795,8 @@ function leadMeta(article, lang) {
   const kind = key === "Пресреліз" ? " feed-lead-rubric--press" : key === "Анонс" ? " feed-lead-rubric--announce" : key && key !== "Новини" ? " feed-lead-rubric--alt" : "";
   const rubric = key ? `<span class="feed-lead-rubric${kind}">${escapeHtml(pick(LEAD_RUBRICS[key], lang))}</span> · ` : "";
   const exclusive = isExclusive(tags) ? `<span class="feed-lead-exclusive">${escapeHtml(tagLabel("Ексклюзив", lang))}</span> · ` : "";
-  return `<p class="feed-lead-meta">${exclusive}${rubric}${escapeHtml(formatDate(article.published_at, lang))}</p>`;
+  const series = seriesBadge(tags, lang);
+  return `<p class="feed-lead-meta">${exclusive}${rubric}${escapeHtml(formatDate(article.published_at, lang))}${series ? ` ${series}` : ""}</p>`;
 }
 
 // Блок угорі стрічки — такий самий, як на promedia.report.
@@ -1958,7 +1985,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const bodyHtmlContent = linkPeopleInBody(markdownToHtml(bodyMd), tags, lang);
   // Рубрика (Новини, Статті, Пресреліз, Анонс…) — у рядку з датою; тематичні теги — під текстом.
   const rubricTags = tags.filter(t => LEAD_RUBRICS[t] || specialTagClass(t));
-  const topicTags = tags.filter(t => !rubricTags.includes(t));
+  const topicTags = tags.filter(t => !rubricTags.includes(t) && !isSeriesTag(t));
   const coverUrl = articleCover(article, lang);
   const coverAlt = articleCoverAlt(article, lang, title);
   const coverMeta = articleCoverMetadata(article, lang);
