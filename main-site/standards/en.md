@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
-updated: 2 December 2026
+updated: 3 December 2026
 updatedLabel: Updated
 ---
 
@@ -48,6 +48,17 @@ We do not generate photos or illustrations with AI: our texts use only real phot
 - **We do not impose conclusions.** A news story ends with the last fact or the background, not with the newsroom's verdict.
 - **Language versions.** Texts are published in Ukrainian, English and Crimean Tatar, as well as German, Polish and French. Facts, figures and links are the same in every version.
 
+## Craft and storytelling techniques
+
+We write news in the classic inverted pyramid, with the most important information first. Articles and stories about people are built as narratives, so that they read like good prose.
+
+- **One focus.** Instead of retelling a whole life or the whole history of a subject, we pick the one facet that best explains what matters.
+- **A protagonist and their journey.** We show what a person wanted, what stood in their way, what choice they made and what changed. We do not polish our protagonists: complexity makes a story true.
+- **Scenes, details, dialogue.** Instead of generalisations, we use concrete episodes, dates, details and people's real words. A detail instead of a judgement.
+- **The hook and the nut graf.** The opening lines should draw readers in, and the next paragraph should say honestly what the story is about and why it is worth reading. Headlines and leads intrigue but never exaggerate.
+- **Varied structures and endings.** Depending on the material, a text may follow a dramatic arc, open with a scene and go back in time, or explain with illustrative scenes. Endings vary too: a quote, a detail, a twist, a return to the opening scene, a look at the present. We try not to write every piece the same way and not to end with a moral.
+- **Nothing invented.** Literary techniques never replace facts. We do not invent scenes, dialogue, thoughts or details. Every scene rests on a document, letter, memoir or testimony, and we name the source. A person's thoughts are given only in their own words; assumptions are marked as assumptions.
+
 ## Photos and copyright
 
 - **Real photos only.** We do not use AI-generated images or "illustrations".
@@ -84,5 +95,6 @@ We wrote them in our own words, based on principles followed by leading newsroom
 - [Code of Ethics of the Ukrainian Journalist](https://cje.org.ua/), Commission on Journalism Ethics
 - [Ethical Journalism Network collection of codes](https://ethicaljournalismnetwork.org/resources/codes)
 - [“Mastery Will Give You Wings”](https://docs.google.com/document/d/11soOjv_VW683SWp-4tIMKIzJuPJLQ6_eY2cufRUh8MM/edit), the first Ukrainian journalism textbook written by practitioners, by Katya Gorchinskaya (in Ukrainian). We follow it for the craft of writing: focus, the lead, news structure, quotes and headlines. Used with the author's permission.
+- On storytelling craft: Roy Peter Clark's [Writing Tools](https://www.poynter.org/?p=76067) (Poynter Institute), [Mark Kramer's Breakable Rules for Literary Journalists](https://niemanstoryboard.org/stories/breakable-rules-for-literary-journalists/) and [Nieman Storyboard](https://niemanstoryboard.org/tag/narrative-elements/) (Harvard), Jack Hart's Storycraft, Tom Wolfe's The New Journalism, William Zinsser's On Writing Well, the OSCE handbook [Topics. People. Stories](https://www.osce.org/project-coordinator-in-ukraine/398039) (in Ukrainian) and the books in our selection [10 best books about journalism](https://news.promedia.report/en/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku).
 
 We keep refining these standards: every remark from an editor or reader that we accept becomes a rule for future texts. The person responsible for upholding them is Andrii Ianitskyi, Chair of the Board of the NGO ProMedia.
