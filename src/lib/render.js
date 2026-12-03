@@ -515,6 +515,7 @@ const TAG_LABELS_CRH = {
   "пропаганда": "propaganda",
   "мова ворожнечі": "nefret tili",
   "Росія": "Rusiye",
+  "розслідування": "tahqiqatlar",
   "ФСБ": "FSB",
   "Яндекс": "Yandex",
   "свобода слова": "söz serbestligi",
