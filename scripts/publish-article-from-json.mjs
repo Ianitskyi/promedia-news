@@ -580,11 +580,19 @@ let flags = {};
 try { flags = JSON.parse(readFileSync(FLAGS_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
 for (const [slug, f] of Object.entries(flags)) {
   if (slug.startsWith('_') || !f || typeof f !== 'object') continue;
-  if (f.isImportant === undefined) continue;
-  const value = f.isImportant ? 1 : 0;
-  const marker = `article_flags:${slug}:is_important=${value}`;
-  d1(`UPDATE articles SET is_important = ${value} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(marker)});`);
-  console.log(`Flags for ${slug}: is_important=${value}`);
+  const sets = [];
+  if (f.isImportant !== undefined) sets.push(['is_important', f.isImportant ? 1 : 0]);
+  // "cardStyle": "hero" тут — «з фото на смартфоні»: попередню головну НЕ знімає. На комп'ютері головною
+  // лишається найсвіжіша з hero, а ця стоїть у списку заголовків без фото; на телефоні — з фото.
+  if (f.cardStyle !== undefined) {
+    if (!['hero', 'image', 'text', 'auto'].includes(f.cardStyle)) throw Error(`article-flags: bad cardStyle for ${slug}`);
+    sets.push(['card_style', f.cardStyle]);
+  }
+  for (const [col, value] of sets) {
+    const marker = `article_flags:${slug}:${col}=${value}`;
+    d1(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(marker)});`);
+    console.log(`Flags for ${slug}: ${col}=${value}`);
+  }
 }
 
 // "pinned": true — закріпити новину вгорі стрічки (знімає закріплення з попередньої);

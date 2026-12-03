@@ -1,4 +1,4 @@
 {
-  "_comment": "Позначки для вже опублікованих новин без зміни тексту. isImportant: true — «Важлива новина» (помаранчевий заголовок). Кожен запис застосовується один раз.",
-  "myroslava-gongadze-zavzhdy-vynykaie-tochka-kypinnia-koly-bezdiialnist-hirsha-za-": { "isImportant": true }
+  "_comment": "Позначки для вже опублікованих новин без зміни тексту. isImportant — «Важлива новина» (помаранчевий заголовок). cardStyle: hero — фото на смартфоні, попередню головну не знімає (на комп'ютері головна — найсвіжіша з hero). Кожен запис застосовується один раз.",
+  "myroslava-gongadze-zavzhdy-vynykaie-tochka-kypinnia-koly-bezdiialnist-hirsha-za-": { "isImportant": false, "cardStyle": "hero" }
 }
