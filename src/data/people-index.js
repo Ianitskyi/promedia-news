@@ -8080,25 +8080,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "yaroslav-trofimov",
-    "tag": "Ярослав Трофимов",
-    "aliases": [
-      "Yaroslav Trofimov"
-    ],
-    "name": {
-      "uk": "Ярослав Трофимов",
-      "en": "Yaroslav Trofimov"
-    },
-    "role": {
-      "uk": "головний кореспондент The Wall Street Journal з міжнародних питань",
-      "en": "chief foreign-affairs correspondent of The Wall Street Journal"
-    },
-    "summary": {
-      "uk": "Журналіст The Wall Street Journal, який пише про міжнародну політику, зокрема про війну Росії проти України.",
-      "en": "Wall Street Journal journalist covering international affairs, including Russia's war against Ukraine."
-    }
-  },
-  {
     "slug": "yaroslav-yurchyshyn",
     "tag": "Ярослав Юрчишин",
     "aliases": [],
