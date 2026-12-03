@@ -1,0 +1,110 @@
+{
+  "slug": "visim-yevropeiskykh-redaktsii-obiednaly-arkhivy-dlia-shi-shcho-z-tsoho-vyishlo",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-03T09:50:29.199Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Перевірено за статтею Ульріке Лангер (News Machines, 2 грудня 2026). Основні факти, числа, учасники й цитати збігаються з джерелом. Виправити: модель рівнів доступу пояснює Єлле Камсма, а не Ян-Віллем Сандерс; ідея спільного пакета належить видавцеві Inside Story Дімітрісу Ксенакісу; «майже самотужки» неточно; узагальнення «медіа дедалі частіше пробують MCP» у джерелі немає; тема сесії JournalismAI; закритий бета-тест для нідерландських видавців; «відкритий онлайн-дзвінок»; повна назва інкубатора SVDJ. Усі правки внесено до показу редакторові.",
+    "factCheck": [
+      {
+        "claim": "Reference Circle — 37 незалежних медіа з 21 європейської країни; вісім редакцій у пілоті",
+        "status": "confirmed",
+        "evidence": "Так у статті News Machines.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": ""
+      },
+      {
+        "claim": "Близько 40 тисяч матеріалів шістьма мовами; Claude, ChatGPT, Mistral; факт веде до абзацу",
+        "status": "confirmed",
+        "evidence": "Так у джерелі.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": ""
+      },
+      {
+        "claim": "Сервер «майже самотужки» за два тижні",
+        "status": "wrong",
+        "evidence": "У джерелі: самотужки, близько двох тижнів роботи на повну ставку, у межах ширшого експерименту команди з п'яти людей.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Самотужки, приблизно за два тижні роботи на повну ставку, у межах експерименту команди з п'яти людей."
+      },
+      {
+        "claim": "Рівні доступу (метадані й перші абзаци / цитати, аналітика, повний текст) запропонував Сандерс",
+        "status": "wrong",
+        "evidence": "У джерелі так пояснює Єлле Камсма; і «перший абзац», не «перші абзаци».",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Атрибутувати Єлле Камсмі."
+      },
+      {
+        "claim": "Inside Story думає про спільний пакет",
+        "status": "doubtful",
+        "evidence": "Ідею висловив видавець Дімітріс Ксенакіс; ціна підписки 8 євро; розподіл грошей не визначено.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Атрибутувати Дімітрісу Ксенакісу."
+      },
+      {
+        "claim": "LocalFocus з 2021 року належить ANP",
+        "status": "confirmed",
+        "evidence": "Так у джерелі; ANP і зараз має продукт ANP LocalFocus.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Уточнити: платформа візуалізації даних."
+      },
+      {
+        "claim": "Бета-тест: 80 людей, 1617 запитань, 1100 прочитань, 141 перехід",
+        "status": "confirmed",
+        "evidence": "Числа збігаються; тест закритий, для нідерландських видавців, 6–20 жовтня.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Додати уточнення."
+      },
+      {
+        "claim": "Медіа дедалі частіше пробують MCP",
+        "status": "unverifiable",
+        "evidence": "Такого узагальнення в джерелі немає.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Прибрати узагальнення, лишити приклад Der Spiegel."
+      },
+      {
+        "claim": "Онлайн-зустріч JournalismAI про те, як віддавати матеріали ШІ",
+        "status": "doubtful",
+        "evidence": "Сесія JournalismAI Connect «MCP і майбутнє журналістики», модерує Ульріке Лангер.",
+        "sourceUrl": "https://newsmachines.beehiiv.com/p/reference-circle-mcp",
+        "fix": "Назвати тему точно."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "членів редакції",
+        "problem": "Двозначно: можна зрозуміти як працівників редакції.",
+        "fix": "платних членів свого медіа"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Назви латинкою без лапок, Der Spiegel як на логотипі",
+        "fragment": "DER SPIEGEL",
+        "fix": "Der Spiegel"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати повну назву інкубатора SVDJ і термін завершення",
+        "why": "Точність"
+      }
+    ],
+    "headlineOptions": [
+      "Вісім європейських редакцій об'єднали архіви для ШІ. Що з цього вийшло"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Фото зустрічі учасників мережі",
+        "whereInText": "обкладинка",
+        "sourceHint": "referencecircle.eu"
+      }
+    ]
+  }
+}
