@@ -1388,6 +1388,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "volodymyr-zelenchuk",
+    "tag": "Володимир Зеленчук",
+    "aliases": [],
+    "name": {
+      "uk": "Володимир Зеленчук",
+      "en": "Volodymyr Zelenchuk"
+    },
+    "role": {
+      "uk": "медіаюрист Інституту масової інформації (ІМІ)",
+      "en": "Media lawyer at the Institute of Mass Information (IMI)"
+    },
+    "summary": {
+      "uk": "Юрист Інституту масової інформації, який коментує медійне законодавство, доступ до публічних реєстрів і тиск на журналістів.",
+      "en": "Lawyer at the Institute of Mass Information who comments on media law, access to public registers and pressure on journalists."
+    }
+  },
+  {
     "slug": "volodymyr-ivanov",
     "tag": "Володимир Іванов",
     "aliases": [
@@ -5036,6 +5053,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Звільнилася з Amnesty International на знак протесту проти заяви про українську армію в серпні 2022 року.",
       "en": "Resigned from Amnesty International in protest at its August 2022 statement on the Ukrainian army."
+    }
+  },
+  {
+    "slug": "oksana-romaniuk",
+    "tag": "Оксана Романюк",
+    "aliases": [
+      "Oksana Romanyuk"
+    ],
+    "name": {
+      "uk": "Оксана Романюк",
+      "en": "Oksana Romaniuk"
+    },
+    "role": {
+      "uk": "директорка Інституту масової інформації (ІМІ), членкиня Наглядової ради Суспільного",
+      "en": "Director of the Institute of Mass Information (IMI), member of the Supervisory Board of Suspilne"
+    },
+    "summary": {
+      "uk": "Українська журналістка й медіаекспертка, з 2013 року очолює Інститут масової інформації — одну з провідних українських медійних громадських організацій.",
+      "en": "Ukrainian journalist and media expert who has led the Institute of Mass Information, one of Ukraine's leading media NGOs, since 2013."
     }
   },
   {

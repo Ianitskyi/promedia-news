@@ -1,0 +1,66 @@
+{
+  "slug": "oksana-romaniuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Оксана Романюк",
+    "en": "Oksana Romaniuk"
+  },
+  "sort": {
+    "uk": "Романюк Оксана",
+    "en": "Romaniuk Oksana"
+  },
+  "aliases": [
+    "Oksana Romanyuk"
+  ],
+  "role": {
+    "uk": "директорка Інституту масової інформації (ІМІ), членкиня Наглядової ради Суспільного",
+    "en": "Director of the Institute of Mass Information (IMI), member of the Supervisory Board of Suspilne"
+  },
+  "summary": {
+    "uk": "Українська журналістка й медіаекспертка, з 2013 року очолює Інститут масової інформації — одну з провідних українських медійних громадських організацій.",
+    "en": "Ukrainian journalist and media expert who has led the Institute of Mass Information, one of Ukraine's leading media NGOs, since 2013."
+  },
+  "bio": {
+    "uk": "Оксана Романюк — українська журналістка й медіаекспертка, директорка Інституту масової інформації (ІМІ). У 2000–2008 роках створила й очолювала англомовну службу новин агентства УНІАН, у 2003–2007 роках моніторила стан свободи преси в Україні для «Репортерів без кордонів», а з 2010 року представляла цю організацію в Україні. Працювала з проєктами Міжнародної федерації журналістів, зокрема координувала безпекові програми для журналістів у пострадянських країнах.\n\nІМІ під її керівництвом документує порушення свободи слова та, після повномасштабного вторгнення, злочини Росії проти журналістів і медіа; організація розбудувала мережу регіональних медіахабів для журналістів. З 2020 року — членкиня Наглядової ради Суспільного мовлення від журналістських організацій, 2025 року переобрана на другу каденцію. Авторка безпекового посібника для журналістів «Заручники інформації». 2022 року відмовилася від премії Йоганна Пальма, яку мали присудити їй разом з російським журналістом Олексієм Венедиктовим.\n\nУ грудні 2026 року разом з медіаюристом Володимиром Зеленчуком підготувала для ІМІ аналіз того, що означає для медіа рішення РНБО про заборону висвітлювати наслідки ударів по енергетиці.",
+    "en": "Oksana Romaniuk is a Ukrainian journalist and media expert and the director of the Institute of Mass Information (IMI). From 2000 to 2008 she founded and ran the English-language news service of the UNIAN agency; from 2003 to 2007 she monitored press freedom in Ukraine for Reporters Without Borders, and from 2010 she represented RSF in Ukraine. She worked on International Federation of Journalists projects, including coordinating journalist safety programmes in post-Soviet countries.\n\nUnder her leadership IMI documents violations of free speech and, since the full-scale invasion, Russian crimes against journalists and media; the organisation has built a network of regional media hubs for journalists. Since 2020 she has sat on the Supervisory Board of Ukraine's public broadcaster Suspilne on behalf of journalism organisations, and in 2025 she was re-elected for a second term. She is the author of the journalist safety guide Hostages of Information. In 2022 she declined the Johann Philipp Palm Award, which was to be shared with Russian journalist Alexei Venediktov.\n\nIn December 2026, together with lawyer Volodymyr Zelenchuk, she wrote an IMI analysis of what the National Security and Defence Council's ban on covering the aftermath of strikes on energy infrastructure means for the media."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директорка ІМІ (з 2013)"
+    ],
+    [
+      "Наглядова рада Суспільного",
+      "з 2020, переобрана 2025"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Суспільне: Oksana Romaniuk — Supervisory Board",
+      "url": "https://corp.suspilne.media/en/our-team/supervisory-board/54865-oksana-romaniuk-2/"
+    },
+    {
+      "title": "Oslo Freedom Forum: Oksana Romaniuk",
+      "url": "https://oslofreedomforum.com/speaker/oksana-romaniuk/"
+    },
+    {
+      "title": "IMI: Oksana Romanyuk elected member of Ukraine public broadcaster's supervisory board (13.10.2020)",
+      "url": "https://old.imi.org.ua/en/news/oksana-romanyuk-elected-member-of-ukraine-public-broadcaster-s-supervisory-board-i35650"
+    },
+    {
+      "title": "Радіо Свобода: Оксана Романюк відмовилася від премії, яку присудили разом з Венедиктовим",
+      "url": "https://www.radiosvoboda.org/a/oksana-romanyuk-premiya-viyna/32171830.html"
+    },
+    {
+      "title": "Еспресо: Директорка ІМІ Оксана Романюк: МВС має скасувати наказ 2000 року… (25.04.2026)",
+      "url": "https://espreso.tv/suspilstvo-direktorka-imi-oksana-romanyuk-mvs-mae-skasuvati-nakaz-2000-roku-za-yakim-kriminal-otrimue-travmati-pid-viglyadom-zhurnalistiv"
+    },
+    {
+      "title": "ІМІ: Що означає для медіа заборона РНБО писати про наслідки ударів по енергетиці (01.12.2026)",
+      "url": "https://imi.org.ua/monitorings/shcho-oznachaye-dlya-media-zaborona-rnbo-pysaty-pro-naslidky-udariv-po-energetytsi"
+    }
+  ],
+  "updated": "2026-12-03"
+}

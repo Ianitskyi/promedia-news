@@ -1,0 +1,52 @@
+{
+  "slug": "volodymyr-zelenchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Володимир Зеленчук",
+    "en": "Volodymyr Zelenchuk"
+  },
+  "sort": {
+    "uk": "Зеленчук Володимир",
+    "en": "Zelenchuk Volodymyr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "медіаюрист Інституту масової інформації (ІМІ)",
+    "en": "Media lawyer at the Institute of Mass Information (IMI)"
+  },
+  "summary": {
+    "uk": "Юрист Інституту масової інформації, який коментує медійне законодавство, доступ до публічних реєстрів і тиск на журналістів.",
+    "en": "Lawyer at the Institute of Mass Information who comments on media law, access to public registers and pressure on journalists."
+  },
+  "bio": {
+    "uk": "Володимир Зеленчук — медіаюрист громадської організації «Інститут масової інформації» (ІМІ). Аналізує законодавчі ініціативи, що стосуються роботи журналістів і доступу до інформації.\n\nУ жовтні 2025 року на Донбас медіафорумі наголошував, що для свободи слова та євроінтеграції України треба змінювати не лише медійне законодавство, а й Кримінальний та Кримінальний процесуальний кодекси — з огляду на Європейський акт про свободу медіа (EMFA). У березні 2026 року попереджав, що проєкт постанови Мінцифри про обмеження доступу до публічних електронних реєстрів може розширити обмеження, передбачені законом. У листопаді 2026 року критикував ідею Рівненської обласної ради запровадити декларування доходів для окремих категорій журналістів як таку, що може суперечити Конституції й створює ризики тиску на медіа.\n\nУ грудні 2026 року разом з директоркою ІМІ Оксаною Романюк підготував для ІМІ аналіз того, що означає для медіа рішення РНБО про заборону висвітлювати наслідки ударів по енергетиці.",
+    "en": "Volodymyr Zelenchuk is a media lawyer at the Institute of Mass Information (IMI), a Ukrainian NGO. He analyses legislative initiatives affecting journalists' work and access to information.\n\nAt the Donbas Media Forum in October 2025 he argued that free speech and Ukraine's EU integration require changes not only to media law but also to the Criminal and Criminal Procedure Codes, in light of the European Media Freedom Act (EMFA). In March 2026 he warned that a draft Ministry of Digital Transformation resolution on restricting access to public electronic registers could go beyond the limits set by law. In November 2026 he criticised a Rivne regional council proposal to require income declarations from some journalists as potentially unconstitutional and a risk of pressure on the media.\n\nIn December 2026, together with IMI director Oksana Romaniuk, he wrote an IMI analysis of what the National Security and Defence Council's ban on covering the aftermath of strikes on energy infrastructure means for the media."
+  },
+  "facts": [
+    [
+      "Посада",
+      "медіаюрист ІМІ"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ІМІ: Медіаюрист ІМІ: Для захисту свободи слова потрібні зміни до кримінального законодавства (10.10.2025)",
+      "url": "https://imi.org.ua/news/dlya-svobody-slova-ta-yevrointegratsiyi-potribni-zminy-ne-lyshe-do-medijnogo-zakonodavstva-yuryst-imi"
+    },
+    {
+      "title": "ІМІ: Зеленчук: проєкт Мінцифри про держреєстри може розширити обсяг обмежень (27.03.2026)",
+      "url": "https://imi.org.ua/news/yuryst-imi-proyekt-mintsyfry-pro-derzhreyestry-mozhe-rozshyryty-obsyag-obmezhen"
+    },
+    {
+      "title": "ІМІ: Юрист ІМІ пояснив ризики декларування доходів журналістів (06.11.2026)",
+      "url": "https://imi.org.ua/news/229990"
+    },
+    {
+      "title": "ІМІ: Що означає для медіа заборона РНБО писати про наслідки ударів по енергетиці (01.12.2026)",
+      "url": "https://imi.org.ua/monitorings/shcho-oznachaye-dlya-media-zaborona-rnbo-pysaty-pro-naslidky-udariv-po-energetytsi"
+    }
+  ],
+  "updated": "2026-12-03"
+}
