@@ -259,6 +259,14 @@ try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'l
 const gateFailures = [];
 // Один запит на всі slug, щоб перевірка не подвоювала кількість звернень до D1 (час запуску).
 const EXISTING_SLUGS = new Set(d1('SELECT slug FROM articles').map(r => r.slug));
+// Нічні години: якщо момент when припадає на 00:00–06:59 за Києвом, повертає 07:00 того ж київського дня.
+function quietHoursEnd(when) {
+  const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Kyiv', hourCycle: 'h23',
+    hour: '2-digit', minute: '2-digit', second: '2-digit'}).formatToParts(when).map(x => [x.type, Number(x.value)]));
+  if (p.hour >= 7) return null;
+  return new Date(when.getTime() + ((7 - p.hour) * 3600 - p.minute * 60 - p.second) * 1000 - when.getMilliseconds());
+}
+
 function reviewGate(a, f) {
   // Правило Андрія Яніцького (01.12.2026): статті («Статті») у суботу й неділю не виходять (економія).
   // Виняток — лише "weekendOk": true у JSON, якщо Андрій окремо попросив.
@@ -377,6 +385,16 @@ for (const f of files) {
     const due = new Date(a.publishAt);
     if (Number.isNaN(due.getTime())) throw Error(`Invalid publishAt in ${f}: ${a.publishAt}`);
     if (due > new Date()) scheduledFor = due.toISOString();
+  }
+  // Правило Андрія Яніцького (03.12.2026): з 00:00 до 07:00 за Києвом новини не виходять —
+  // нова публікація в цей час переноситься на 07:00. Виняток — щось дуже термінове: "urgent": true у JSON.
+  if (isNew && !a.urgent) {
+    const when = scheduledFor ? new Date(scheduledFor) : new Date();
+    const deferTo = quietHoursEnd(when);
+    if (deferTo) {
+      scheduledFor = deferTo.toISOString();
+      console.log(`${a.slug}: нічні години (00:00–07:00 за Києвом) — публікацію перенесено на ${scheduledFor}.`);
+    }
   }
   if (isNew && APPROVAL_EXEMPT.has(f)) {
     const gateError = reviewGate(a, f);
