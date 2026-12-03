@@ -1,0 +1,23 @@
+{
+  "slug": "zvidky-hromada-bere-hroshi-na-vidbudovu-i-khto-tse-vyrishuie",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-03T06:10:01.072Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти звірено з анонсом recovery.win (30.11.2026) і сторінками Мінекономіки: дата, час, Zoom, безоплатність, організатор, проєкт «Відбудова з довірою», реєстрація на Luma, програма; закон 4225-IX чинний з 05.03.2025; ЄПП-2026 — 131 проєкт, 64 програми, 256,5 млрд євро. Виправлено: атрибуцію (анонс опублікувало «Вікно Відновлення», організатор — його партнер), додано «за київським часом», замінено джерело про закон, прибрано непідтверджене твердження, переписано фрази, близькі до джерела, змінено заголовок.",
+    "factCheck": [],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Звідки громада бере гроші на відбудову і хто це вирішує — безоплатний тренінг для медіа 7 грудня"
+    ],
+    "illustration": [],
+    "fixesApplied": true
+  }
+}
