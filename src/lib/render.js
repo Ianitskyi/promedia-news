@@ -50,6 +50,7 @@ const CATEGORIES = ["Новини", "Статті", "Пресреліз", "Ан�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Південна Корея": "South Korea", "цензура": "censorship",
   "Нова пошта": "Nova Poshta", "торговельні марки": "trademarks", "брендинг": "branding",
   "дипфейки": "deepfakes",
   "кіно": "film",
@@ -354,6 +355,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Південна Корея": "Cenübiy Koreya", "цензура": "tsenzura",
   "Нова пошта": "Nova Poşta", "торговельні марки": "ticaret markaları", "брендинг": "brending",
   "дипфейки": "dipfeykler",
   "кіно": "kino",
@@ -628,6 +630,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Південна Корея": "Südkorea", "цензура": "Zensur",
   "Нова пошта": "Nova Poshta", "торговельні марки": "Marken", "брендинг": "Branding",
   "дипфейки": "Deepfakes",
   "кіно": "Film",
@@ -751,6 +754,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Південна Корея": "Korea Południowa", "цензура": "cenzura",
   "Нова пошта": "Nova Post", "торговельні марки": "znaki towarowe", "брендинг": "branding",
   "дипфейки": "deepfake'i",
   "кіно": "film",
@@ -835,6 +839,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Південна Корея": "Corée du Sud", "цензура": "censure",
   "Нова пошта": "Nova Poshta", "торговельні марки": "marques", "брендинг": "image de marque",
   "дипфейки": "deepfakes",
   "кіно": "cinéma",
