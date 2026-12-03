@@ -13,7 +13,10 @@ import {normalizeGerman} from '../src/lib/translateDe.js';
 
 const NORMALIZE = {pl: normalizePolish, fr: normalizeFrench, de: normalizeGerman};
 const ROOT = process.argv[2] || 'content/translations';
-const urlsOf = md => new Set([...String(md || '').matchAll(/\]\(([^)\s]+)/g)].map(m => m[1]));
+// Локалізовані зображення (діаграми) мають той самий шлях із суфіксом мови: …-uk.png → …-de.png.
+// Для перевірки «links lost» такі шляхи вважаються тим самим посиланням.
+const sameImage = u => u.replace(/-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp)$/i, '-uk.$2');
+const urlsOf = md => new Set([...String(md || '').matchAll(/\]\(([^)\s]+)/g)].map(m => sameImage(m[1])));
 
 export function validate(t, source) {
   const errors = [];
