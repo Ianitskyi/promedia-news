@@ -1,0 +1,53 @@
+{
+  "slug": "mona-chalabi",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Мона Чалабі",
+    "en": "Mona Chalabi"
+  },
+  "sort": {
+    "uk": "Чалабі Мона",
+    "en": "Chalabi Mona"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка даних та ілюстраторка, лауреатка Пулітцерівської премії",
+    "en": "data journalist and illustrator, Pulitzer Prize winner",
+    "de": "Datenjournalistin und Illustratorin, Pulitzer-Preisträgerin"
+  },
+  "summary": {
+    "uk": "Британська журналістка даних та ілюстраторка, лауреатка Пулітцерівської премії 2023 року; з грудня 2026 року — перша публічна художниця-резидентка мерії Нью-Йорка.",
+    "en": "British data journalist and illustrator, 2023 Pulitzer Prize winner; since December 2026 the first Public Artist in Residence at the New York City Mayor's Office."
+  },
+  "bio": {
+    "uk": "Мона Чалабі — британська журналістка даних та ілюстраторка, яка перетворює складну статистику на прості малюнки. Вона працювала редакторкою даних у Guardian US.\n\n2023 року пані Мона отримала Пулітцерівську премію в номінації «Ілюстрований репортаж і коментар» за матеріал 9 Ways to Imagine Jeff Bezos' Wealth у The New York Times, де на малюнках порівняла статки засновника Amazon із добробутом звичайної людини. Для транспортного вузла «Окулус» у Всесвітньому торговому центрі в Нью-Йорку вона створила мурал 100 New Yorkers за даними перепису населення. У листопаді 2026 року у видавництві Random House вийшла її перша книжка Ten Lives — ілюстроване дослідження доступності життя та класової нерівності.\n\n2 грудня 2026 року мерія Нью-Йорка оголосила пані Мону своєю першою публічною художницею-резиденткою: вона працюватиме в офісі віцемерки з питань економічної справедливості й пояснюватиме мешканцям, скільки коштує життя в місті.",
+    "en": "Mona Chalabi is a British data journalist and illustrator known for turning complex statistics into simple drawings. She worked as data editor at Guardian US.\n\nIn 2023 she won the Pulitzer Prize for Illustrated Reporting and Commentary for 9 Ways to Imagine Jeff Bezos' Wealth in The New York Times. For the Oculus transport hub at the World Trade Center in New York she created the mural 100 New Yorkers based on census data. Her first book, Ten Lives, an illustrated study of affordability and class inequality, was published by Random House in November 2026.\n\nOn 2 December 2026 the New York City Mayor's Office named her its first-ever Public Artist in Residence, working in the office of the Deputy Mayor for Economic Justice to explain the cost of living in the city."
+  },
+  "facts": [
+    [
+      "Нагороди",
+      "Пулітцерівська премія (2023)"
+    ],
+    [
+      "Книжка",
+      "Ten Lives (Random House, 2026)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "NYC Mayor's Office: Mona Chalabi named first-ever NYC Public Artist in Residence",
+      "url": "https://www.nyc.gov/mayors-office/news/2026/12/mona-chalabi-named-first-ever-nyc-public-artist-in-residence-at-"
+    },
+    {
+      "title": "The Pulitzer Prizes: Mona Chalabi, contributor, The New York Times",
+      "url": "https://www.pulitzer.org/winners/mona-chalabi-contributor-new-york-times"
+    },
+    {
+      "title": "Fast Company: The NYC mayor's office just named its first-ever artist in residence",
+      "url": "https://www.fastcompany.com/91651614/the-nyc-mayors-office-just-named-its-first-ever-artist-in-residence-mona-chalabi"
+    }
+  ],
+  "updated": "2026-12-03"
+}

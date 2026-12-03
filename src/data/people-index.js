@@ -4656,6 +4656,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mona-chalabi",
+    "tag": "Мона Чалабі",
+    "aliases": [],
+    "name": {
+      "uk": "Мона Чалабі",
+      "en": "Mona Chalabi"
+    },
+    "role": {
+      "uk": "журналістка даних та ілюстраторка, лауреатка Пулітцерівської премії",
+      "en": "data journalist and illustrator, Pulitzer Prize winner",
+      "de": "Datenjournalistin und Illustratorin, Pulitzer-Preisträgerin"
+    },
+    "summary": {
+      "uk": "Британська журналістка даних та ілюстраторка, лауреатка Пулітцерівської премії 2023 року; з грудня 2026 року — перша публічна художниця-резидентка мерії Нью-Йорка.",
+      "en": "British data journalist and illustrator, 2023 Pulitzer Prize winner; since December 2026 the first Public Artist in Residence at the New York City Mayor's Office."
+    }
+  },
+  {
     "slug": "mstyslav-chernov",
     "tag": "Мстислав Чернов",
     "aliases": [],
