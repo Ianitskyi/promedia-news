@@ -1,0 +1,48 @@
+{
+ "slug": "peter-matjasic",
+ "group": "intl",
+ "country": "Словенія",
+ "kind": "other",
+ "name": {
+  "uk": "Петер Матяшич",
+  "en": "Peter Matjašič"
+ },
+ "sort": {
+  "uk": "Матяшич Петер",
+  "en": "Matjašič Peter"
+ },
+ "role": {
+  "uk": "директор мережі незалежних медіа Reference Circle",
+  "en": "director of the Reference Circle network of independent media",
+  "de": "Leiter des Netzwerks unabhängiger Medien Reference Circle"
+ },
+ "summary": {
+  "uk": "Керує Reference Circle — мережею 37 незалежних медіа суспільного інтересу з 21 європейської країни.",
+  "en": "Directs Reference Circle, a network of 37 independent public-interest media from 21 European countries."
+ },
+ "bio": {
+  "uk": "Петер Матяшич — директор Reference Circle, мережі 37 незалежних медіа суспільного інтересу з 21 європейської країни, які обмінюються досвідом в організаційних і бізнесових питаннях журналістики.\n\nУ 2026 році мережа запустила пілот спільного MCP-сервера для архівів восьми редакцій. Головну цінність пілоту пан Петер бачить у тому, щоб показати редакціям, як ШІ використовує їхні тексти, і випробувати технологію на власних умовах.",
+  "en": "Peter Matjašič is the director of Reference Circle, a network of 37 independent public-interest media from 21 European countries that share knowledge on the organisational and business side of journalism.\n\nIn 2026 the network launched a pilot of a shared MCP server for the archives of eight newsrooms. Matjašič sees its main value in showing members how AI uses their content and testing the technology on their own terms."
+ },
+ "facts": [
+  [
+   "Мережа",
+   "Reference Circle"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "News Machines: Eight European newsrooms pooled their archives in one MCP server",
+   "url": "https://newsmachines.beehiiv.com/p/reference-circle-mcp"
+  },
+  {
+   "title": "Reference Circle",
+   "url": "https://referencecircle.eu/"
+  },
+  {
+   "title": "ПроМедіа: вісім європейських редакцій об'єднали архіви для ШІ",
+   "url": "https://news.promedia.report/article/visim-yevropeiskykh-redaktsii-obiednaly-arkhivy-dlia-shi-shcho-z-tsoho-vyishlo"
+  }
+ ],
+ "updated": "2026-12-03"
+}

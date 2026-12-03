@@ -2435,6 +2435,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dimitris-xenakis",
+    "tag": "Дімітріс Ксенакіс",
+    "aliases": [],
+    "name": {
+      "uk": "Дімітріс Ксенакіс",
+      "en": "Dimitris Xenakis"
+    },
+    "role": {
+      "uk": "видавець грецького медіа Inside Story",
+      "en": "publisher of the Greek outlet Inside Story",
+      "de": "Herausgeber des griechischen Mediums Inside Story"
+    },
+    "summary": {
+      "uk": "Видавець Inside Story — грецького медіа, яке живе з платних членів.",
+      "en": "Publisher of Inside Story, a Greek outlet funded by paying members."
+    }
+  },
+  {
     "slug": "dinaw-mengestu",
     "tag": "Дінау Менгесту",
     "aliases": [
@@ -2998,6 +3016,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка-розслідувачка, яка з 2023 року очолює відділ розслідувань воєнних злочинів The Kyiv Independent.",
       "en": "Investigative journalist who has led The Kyiv Independent's War Crimes Investigations Unit since 2023."
+    }
+  },
+  {
+    "slug": "jelle-kamsma",
+    "tag": "Єлле Камсма",
+    "aliases": [],
+    "name": {
+      "uk": "Єлле Камсма",
+      "en": "Jelle Kamsma"
+    },
+    "role": {
+      "uk": "нідерландський дата-журналіст, співзасновник LocalFocus",
+      "en": "Dutch data journalist, co-founder of LocalFocus",
+      "de": "niederländischer Datenjournalist, Mitgründer von LocalFocus"
+    },
+    "summary": {
+      "uk": "Дата-журналіст-фрилансер; зібрав спільний MCP-сервер для архівів восьми редакцій мережі Reference Circle.",
+      "en": "Freelance data journalist who built the shared MCP server for the archives of eight Reference Circle newsrooms."
     }
   },
   {
@@ -5557,6 +5593,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "peter-matjasic",
+    "tag": "Петер Матяшич",
+    "aliases": [],
+    "name": {
+      "uk": "Петер Матяшич",
+      "en": "Peter Matjašič"
+    },
+    "role": {
+      "uk": "директор мережі незалежних медіа Reference Circle",
+      "en": "director of the Reference Circle network of independent media",
+      "de": "Leiter des Netzwerks unabhängiger Medien Reference Circle"
+    },
+    "summary": {
+      "uk": "Керує Reference Circle — мережею 37 незалежних медіа суспільного інтересу з 21 європейської країни.",
+      "en": "Directs Reference Circle, a network of 37 independent public-interest media from 21 European countries."
+    }
+  },
+  {
     "slug": "peter-arnett",
     "tag": "Пітер Арнетт",
     "aliases": [],
@@ -7543,6 +7597,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Польський економіст: досліджує міжнародну торгівлю, економіки Східної Європи та перспективи вступу України до ЄС. Заступник керівника команди світової економіки Польського економічного інституту (PIE).",
       "en": "Polish economist who researches international trade, the economies of Eastern Europe and the prospects of Ukraine's EU accession. Deputy head of the World Economy Team at the Polish Economic Institute (PIE)."
+    }
+  },
+  {
+    "slug": "jan-willem-sanders",
+    "tag": "Ян-Віллем Сандерс",
+    "aliases": [],
+    "name": {
+      "uk": "Ян-Віллем Сандерс",
+      "en": "Jan-Willem Sanders"
+    },
+    "role": {
+      "uk": "видавець нідерландського розслідувального медіа Follow the Money",
+      "en": "publisher of the Dutch investigative outlet Follow the Money",
+      "de": "Herausgeber des niederländischen Investigativmediums Follow the Money"
+    },
+    "summary": {
+      "uk": "Видавець Follow the Money — розслідувального медіа без реклами, яке тримається на платних членах.",
+      "en": "Publisher of Follow the Money, an ad-free investigative outlet funded by paying members."
     }
   },
   {

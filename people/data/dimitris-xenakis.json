@@ -1,0 +1,48 @@
+{
+ "slug": "dimitris-xenakis",
+ "group": "intl",
+ "country": "Греція",
+ "kind": "other",
+ "name": {
+  "uk": "Дімітріс Ксенакіс",
+  "en": "Dimitris Xenakis"
+ },
+ "sort": {
+  "uk": "Ксенакіс Дімітріс",
+  "en": "Xenakis Dimitris"
+ },
+ "role": {
+  "uk": "видавець грецького медіа Inside Story",
+  "en": "publisher of the Greek outlet Inside Story",
+  "de": "Herausgeber des griechischen Mediums Inside Story"
+ },
+ "summary": {
+  "uk": "Видавець Inside Story — грецького медіа, яке живе з платних членів.",
+  "en": "Publisher of Inside Story, a Greek outlet funded by paying members."
+ },
+ "bio": {
+  "uk": "Дімітріс Ксенакіс — видавець грецького медіа Inside Story, яке має близько 3,5 тисячі платних членів (8 євро на місяць).\n\nУ 2026 році Inside Story долучилося до пілоту мережі Reference Circle зі спільним MCP-сервером для архівів редакцій. Пан Дімітріс пропонує подумати над спільним пакетом підписки, який давав би читачам і європейський контекст мережі.",
+  "en": "Dimitris Xenakis is the publisher of the Greek outlet Inside Story, which has about 3,500 paying members (€8 a month).\n\nIn 2026 Inside Story joined Reference Circle's pilot of a shared MCP server for newsroom archives. Xenakis has floated a joint subscription bundle that would also give readers the network's European context."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Inside Story"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "News Machines: Eight European newsrooms pooled their archives in one MCP server",
+   "url": "https://newsmachines.beehiiv.com/p/reference-circle-mcp"
+  },
+  {
+   "title": "Inside Story",
+   "url": "https://insidestory.gr/"
+  },
+  {
+   "title": "ПроМедіа: вісім європейських редакцій об'єднали архіви для ШІ",
+   "url": "https://news.promedia.report/article/visim-yevropeiskykh-redaktsii-obiednaly-arkhivy-dlia-shi-shcho-z-tsoho-vyishlo"
+  }
+ ],
+ "updated": "2026-12-03"
+}

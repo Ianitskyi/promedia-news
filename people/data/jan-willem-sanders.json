@@ -1,0 +1,48 @@
+{
+ "slug": "jan-willem-sanders",
+ "group": "intl",
+ "country": "Нідерланди",
+ "kind": "other",
+ "name": {
+  "uk": "Ян-Віллем Сандерс",
+  "en": "Jan-Willem Sanders"
+ },
+ "sort": {
+  "uk": "Сандерс Ян-Віллем",
+  "en": "Sanders Jan-Willem"
+ },
+ "role": {
+  "uk": "видавець нідерландського розслідувального медіа Follow the Money",
+  "en": "publisher of the Dutch investigative outlet Follow the Money",
+  "de": "Herausgeber des niederländischen Investigativmediums Follow the Money"
+ },
+ "summary": {
+  "uk": "Видавець Follow the Money — розслідувального медіа без реклами, яке тримається на платних членах.",
+  "en": "Publisher of Follow the Money, an ad-free investigative outlet funded by paying members."
+ },
+ "bio": {
+  "uk": "Ян-Віллем Сандерс — видавець нідерландського розслідувального медіа Follow the Money, яке працює без реклами й має понад 50 тисяч платних членів.\n\nУ 2026 році Follow the Money долучилося до пілоту мережі Reference Circle зі спільним MCP-сервером для архівів редакцій. Пан Ян-Віллем хоче зробити доступ до такого сервера бонусом для платних членів, а не продавати архів ШІ-компаніям за фіксовану плату.",
+  "en": "Jan-Willem Sanders is the publisher of Follow the Money, a Dutch ad-free investigative outlet with more than 50,000 paying members.\n\nIn 2026 Follow the Money joined Reference Circle's pilot of a shared MCP server for newsroom archives. Sanders wants access to such a server to be a perk for paying members rather than selling the archive to AI companies for a flat fee."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Follow the Money"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "News Machines: Eight European newsrooms pooled their archives in one MCP server",
+   "url": "https://newsmachines.beehiiv.com/p/reference-circle-mcp"
+  },
+  {
+   "title": "Follow the Money",
+   "url": "https://www.ftm.eu/"
+  },
+  {
+   "title": "ПроМедіа: вісім європейських редакцій об'єднали архіви для ШІ",
+   "url": "https://news.promedia.report/article/visim-yevropeiskykh-redaktsii-obiednaly-arkhivy-dlia-shi-shcho-z-tsoho-vyishlo"
+  }
+ ],
+ "updated": "2026-12-03"
+}
