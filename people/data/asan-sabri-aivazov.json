@@ -1,0 +1,56 @@
+{
+  "slug": "asan-sabri-aivazov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Асан Сабрі Айвазов",
+    "en": "Asan Sabri Aivazov"
+  },
+  "sort": {
+    "uk": "Айвазов Асан Сабрі",
+    "en": "Aivazov Asan Sabri"
+  },
+  "aliases": [
+    "Асан-Сабрі Айвазов",
+    "Hasan Sabri Ayvazov",
+    "Asan Sabri Ayvazov"
+  ],
+  "role": {
+    "uk": "кримськотатарський журналіст, редактор «Терджимана», письменник, педагог",
+    "en": "Crimean Tatar journalist, editor of Tercüman, writer and educator"
+  },
+  "summary": {
+    "uk": "Кримськотатарський журналіст і письменник, засновник газети «Ватан хадими», редактор «Терджимана» після Ісмаїла Гаспринського; розстріляний 17 квітня 1938 року.",
+    "en": "Crimean Tatar journalist and writer, founder of Vatan Hadimi and editor of Tercüman after Ismail Gasprinsky; executed on 17 April 1938."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1878–1938"
+    ],
+    [
+      "Видання",
+      "«Ватан хадими», «Терджиман»"
+    ]
+  ],
+  "bio": {
+    "uk": "Асан Сабрі Айвазов (1878, Алупка — 17 квітня 1938, Сімферополь) — кримськотатарський журналіст, письменник, педагог і громадський діяч.\n\nНавчаючись у Стамбулі, друкувався в газеті Ісмаїла Гаспринського «Терджиман», а також у виданнях Стамбула й Баку. 1906 року разом із Решидом Медієвим заснував у Карасубазарі газету «Ватан хадими» («Слуга Батьківщини»). Царська влада закрила її 1908 року, а Айвазова вислала з Криму. 1913 року він повернувся і почав працювати в «Терджимані», а після смерті Гаспринського 1914 року очолив газету й редагував її до закриття 1918 року. Був одним із лідерів кримськотатарського національного руху доби Курултаю.\n\nАвтор художніх і публіцистичних творів. 17 квітня 1938 року розстріляний у Сімферополі разом з іншими представниками кримськотатарської інтелігенції. Його історію розповідає книга Гульнари Абдулаєвої «„Розстріляне відродження“ кримських татар. Трагедія 1938 року» (2026).",
+    "en": "Asan Sabri Aivazov (1878, Alupka – 17 April 1938, Simferopol) was a Crimean Tatar journalist, writer, educator and public figure.\n\nWhile studying in Istanbul he wrote for Ismail Gasprinsky's newspaper Tercüman and for publications in Istanbul and Baku. In 1906 he and Reshid Mediiev founded the newspaper Vatan Hadimi in Karasubazar. The tsarist authorities closed it in 1908 and expelled Aivazov from Crimea. He returned in 1913 to work at Tercüman and, after Gasprinsky's death in 1914, became its editor until the paper closed in 1918. He was one of the leaders of the Crimean Tatar national movement of the Kurultai era.\n\nHe was executed in Simferopol on 17 April 1938 together with other members of the Crimean Tatar intelligentsia. His story is told in Hulnara Abdulaieva's 2026 book on the Executed Renaissance of the Crimean Tatars."
+  },
+  "sources": [
+    {
+      "title": "Енциклопедія сучасної України: Айвазов Асан Сабрі",
+      "url": "https://www.esu.com.ua/pdf/file/42798.pdf"
+    },
+    {
+      "title": "International Committee for Crimea: Hasan Sabri Ayvazov (1878-1938)",
+      "url": "https://www.iccrimea.org/historical/ayvazov.html"
+    },
+    {
+      "title": "ProMedia: «Живим після арешту не вийду». У Києві презентували книгу про розстріляне відродження кримських татар",
+      "url": "https://news.promedia.report/article/zhyvym-pislia-areshtu-ne-vyidu-u-kyievi-prezentuvaly-knyhu-pro-rozstriliane-vidrodzhennia-krymskykh-tatar"
+    }
+  ],
+  "updated": "2026-12-03"
+}

@@ -344,6 +344,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-ivanets",
+    "tag": "Андрій Іванець",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Іванець",
+      "en": "Andrii Ivanets"
+    },
+    "role": {
+      "uk": "історик, медіаексперт, колишній представник Нацради в АР Крим",
+      "en": "historian, media expert, former National Council representative in Crimea"
+    },
+    "summary": {
+      "uk": "Кримський історик, кандидат історичних наук і медіаексперт; був представником Національної ради з питань телебачення і радіомовлення в АР Крим.",
+      "en": "Crimean historian with a PhD in history and media expert; formerly the National Television and Radio Broadcasting Council's representative in Crimea."
+    }
+  },
+  {
     "slug": "andrii-kulykov",
     "tag": "Андрій Куликов",
     "aliases": [],
@@ -691,6 +708,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює латиноамериканське бюро RSF, коментує загрози журналістам у регіоні.",
       "en": "Heads RSF's Latin America bureau and comments on threats to journalists in the region."
+    }
+  },
+  {
+    "slug": "asan-sabri-aivazov",
+    "tag": "Асан Сабрі Айвазов",
+    "aliases": [
+      "Асан-Сабрі Айвазов",
+      "Hasan Sabri Ayvazov",
+      "Asan Sabri Ayvazov"
+    ],
+    "name": {
+      "uk": "Асан Сабрі Айвазов",
+      "en": "Asan Sabri Aivazov"
+    },
+    "role": {
+      "uk": "кримськотатарський журналіст, редактор «Терджимана», письменник, педагог",
+      "en": "Crimean Tatar journalist, editor of Tercüman, writer and educator"
+    },
+    "summary": {
+      "uk": "Кримськотатарський журналіст і письменник, засновник газети «Ватан хадими», редактор «Терджимана» після Ісмаїла Гаспринського; розстріляний 17 квітня 1938 року.",
+      "en": "Crimean Tatar journalist and writer, founder of Vatan Hadimi and editor of Tercüman after Ismail Gasprinsky; executed on 17 April 1938."
     }
   },
   {
@@ -1766,6 +1804,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Економіст, який починав як економічний журналіст і редактор; з 2015 року керує аналітичним Центром економічної стратегії, у 2021–2026 роках очолював правління Громадського телебачення.",
       "en": "Economist who began as an economic journalist and editor; has led the Centre for Economic Strategy think tank since 2015 and chaired the board of Hromadske TV in 2021–2026."
+    }
+  },
+  {
+    "slug": "hulnara-abdulaieva",
+    "tag": "Гульнара Абдулаєва",
+    "aliases": [
+      "Ґульнара Абдулаєва",
+      "Gulnara Abdulaeva",
+      "Gulnara Abdullaeva"
+    ],
+    "name": {
+      "uk": "Гульнара Абдулаєва",
+      "en": "Hulnara Abdulaieva"
+    },
+    "role": {
+      "uk": "кримськотатарська історикиня, журналістка, письменниця",
+      "en": "Crimean Tatar historian, journalist and author"
+    },
+    "summary": {
+      "uk": "Кримськотатарська історикиня, журналістка й телеведуча, авторка популярних книжок з історії Криму і кримських татар.",
+      "en": "Crimean Tatar historian, journalist and TV host, author of popular books on the history of Crimea and the Crimean Tatars."
     }
   },
   {
@@ -6324,6 +6383,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Голова наглядової ради Національної суспільної телерадіокомпанії України (Суспільне).",
       "en": "Chair of the Supervisory Board of Suspilne, Ukraine's National Public Broadcasting Company."
+    }
+  },
+  {
+    "slug": "svitlana-taratorina",
+    "tag": "Світлана Тараторіна",
+    "aliases": [],
+    "name": {
+      "uk": "Світлана Тараторіна",
+      "en": "Svitlana Taratorina"
+    },
+    "role": {
+      "uk": "письменниця, журналістка",
+      "en": "writer, journalist"
+    },
+    "summary": {
+      "uk": "Письменниця й журналістка з Криму, авторка романів «Лазар» і «Дім солі», членкиня Українського ПЕН.",
+      "en": "Writer and journalist from Crimea, author of the novels Lazarus and The House of Salt, member of PEN Ukraine."
     }
   },
   {

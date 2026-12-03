@@ -1,0 +1,56 @@
+{
+  "slug": "hulnara-abdulaieva",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Гульнара Абдулаєва",
+    "en": "Hulnara Abdulaieva"
+  },
+  "sort": {
+    "uk": "Абдулаєва Гульнара",
+    "en": "Abdulaieva Hulnara"
+  },
+  "aliases": [
+    "Ґульнара Абдулаєва",
+    "Gulnara Abdulaeva",
+    "Gulnara Abdullaeva"
+  ],
+  "role": {
+    "uk": "кримськотатарська історикиня, журналістка, письменниця",
+    "en": "Crimean Tatar historian, journalist and author"
+  },
+  "summary": {
+    "uk": "Кримськотатарська історикиня, журналістка й телеведуча, авторка популярних книжок з історії Криму і кримських татар.",
+    "en": "Crimean Tatar historian, journalist and TV host, author of popular books on the history of Crimea and the Crimean Tatars."
+  },
+  "facts": [
+    [
+      "Книжки",
+      "«Кримські татари: від етногенезу до державності» (2021), «Історія Криму. Коротка оповідь великого шляху» (2024), «„Розстріляне відродження“ кримських татар. Трагедія 1938 року» (2026)"
+    ]
+  ],
+  "bio": {
+    "uk": "Гульнара Абдулаєва — кримськотатарська історикиня, журналістка й письменниця. Працювала телеведучою.\n\nАвторка книжок «Кримські татари: від етногенезу до державності» (2021), «25 відомих кримських татар» та «Історія Криму. Коротка оповідь великого шляху» (видавництво «Віхола»). У листопаді 2026 року у «Віхолі» вийшла її книга «„Розстріляне відродження“ кримських татар. Трагедія 1938 року» — про кримськотатарське національне й культурне піднесення 1917–1920-х років і знищення інтелігенції, кульмінацією якого став розстріл 17 квітня 1938 року. 3 грудня 2026 року авторка презентувала книгу в Києві.",
+    "en": "Hulnara Abdulaieva is a Crimean Tatar historian, journalist and author. She has also worked as a TV host.\n\nShe wrote Crimean Tatars: From Ethnogenesis to Statehood (2021), 25 Famous Crimean Tatars and History of Crimea: A Short Story of a Long Journey (Vikhola). In November 2026 Vikhola published her book on the “Executed Renaissance” of the Crimean Tatars and the tragedy of 1938 — the national and cultural revival of 1917–1920s and the destruction of the intelligentsia, culminating in the executions of 17 April 1938. She presented the book in Kyiv on 3 December 2026."
+  },
+  "sources": [
+    {
+      "title": "Укрінформ: Гульнара Абдулаєва, історик, журналістка, письменниця",
+      "url": "https://www.ukrinform.ua/rubric-tymchasovo-okupovani/3909612-gulnara-abdulaeva-istorik-zurnalistka-pismennica.html"
+    },
+    {
+      "title": "Суспільне Крим: вийшла книга «Розстріляне відродження кримських татар»",
+      "url": "https://suspilne.media/crimea/1457545-povernuti-iz-zabutta-imena-gulnara-abdulaeva-napisala-knigu-pro-represii-krimskotatarskoi-inteligencii/"
+    },
+    {
+      "title": "Кримськотатарський ресурсний центр: відкрито продаж книги",
+      "url": "https://ctrcenter.org/uk/vidkryto-prodazh-knygy-istorykyni-gulnary-abdulayevoyi-rozstrilyane-vidrodzhennya-krymskyh-tatar-tragediya-1938-roku"
+    },
+    {
+      "title": "ProMedia: «Живим після арешту не вийду». У Києві презентували книгу про розстріляне відродження кримських татар",
+      "url": "https://news.promedia.report/article/zhyvym-pislia-areshtu-ne-vyidu-u-kyievi-prezentuvaly-knyhu-pro-rozstriliane-vidrodzhennia-krymskykh-tatar"
+    }
+  ],
+  "updated": "2026-12-03"
+}

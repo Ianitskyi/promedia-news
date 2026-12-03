@@ -1,0 +1,55 @@
+{
+  "slug": "svitlana-taratorina",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Світлана Тараторіна",
+    "en": "Svitlana Taratorina"
+  },
+  "sort": {
+    "uk": "Тараторіна Світлана",
+    "en": "Taratorina Svitlana"
+  },
+  "role": {
+    "uk": "письменниця, журналістка",
+    "en": "writer, journalist"
+  },
+  "summary": {
+    "uk": "Письменниця й журналістка з Криму, авторка романів «Лазар» і «Дім солі», членкиня Українського ПЕН.",
+    "en": "Writer and journalist from Crimea, author of the novels Lazarus and The House of Salt, member of PEN Ukraine."
+  },
+  "facts": [
+    [
+      "Народилася",
+      "1985, Роздольне (Крим)"
+    ],
+    [
+      "Відзнаки",
+      "«ЛітАкцент року» (2018), The Chrysalis Award Європейського товариства наукової фантастики"
+    ]
+  ],
+  "bio": {
+    "uk": "Світлана Тараторіна — українська письменниця й журналістка, кримчанка. Народилася 1985 року в Роздольному, виросла в Криму. Закінчила Національний педагогічний університет імені Михайла Драгоманова.\n\nПрацювала в журналістиці й політичному піарі; її тексти публікували ELLE, «Українська правда», «Главред», «Газета.ua», «ЛітАкцент». 2018 року вийшов її роман «Лазар», за який вона отримала премію «ЛітАкцент року» і дебютну нагороду Європейського товариства наукової фантастики. Авторка постапокаліптичного роману про Крим «Дім солі», перекладеного польською та азербайджанською. Членкиня Українського ПЕН.\n\n3 грудня 2026 року вела презентацію книги Гульнари Абдулаєвої про розстріляне відродження кримських татар у Києві.",
+    "en": "Svitlana Taratorina is a Ukrainian writer and journalist from Crimea. She was born in 1985 in Rozdolne and grew up in Crimea. She graduated from the Mykhailo Drahomanov National Pedagogical University.\n\nShe worked in journalism and political PR; her writing appeared in ELLE, Ukrainska Pravda, Glavred, Gazeta.ua and LitAkcent. Her 2018 novel Lazarus won the LitAkcent of the Year prize and the European Science Fiction Society's debut award. She is the author of The House of Salt, a post-apocalyptic novel about Crimea translated into Polish and Azerbaijani, and a member of PEN Ukraine.\n\nOn 3 December 2026 she moderated the Kyiv presentation of Hulnara Abdulaieva's book on the Executed Renaissance of the Crimean Tatars."
+  },
+  "sources": [
+    {
+      "title": "PEN Ukraine: Taratorina Svitlana",
+      "url": "https://pen.org.ua/en/members/svitlana-taratorina"
+    },
+    {
+      "title": "Суспільне Крим: Тараторіна про Крим, «Дім солі» і повернення додому",
+      "url": "https://suspilne.media/crimea/940201-znaete-ak-mi-gulaemo-nasimi-teritoriami-cerez-google-maps-taratorina-pro-krim-dim-soli-i-povernenna-dodomu/"
+    },
+    {
+      "title": "Книжковий Арсенал: Svitlana Taratorina",
+      "url": "https://book.artarsenal.in.ua/en/guest-2024/taratorina-svitlana"
+    },
+    {
+      "title": "ProMedia: «Живим після арешту не вийду». У Києві презентували книгу про розстріляне відродження кримських татар",
+      "url": "https://news.promedia.report/article/zhyvym-pislia-areshtu-ne-vyidu-u-kyievi-prezentuvaly-knyhu-pro-rozstriliane-vidrodzhennia-krymskykh-tatar"
+    }
+  ],
+  "updated": "2026-12-03"
+}

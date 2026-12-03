@@ -1,0 +1,51 @@
+{
+  "slug": "andrii-ivanets",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Андрій Іванець",
+    "en": "Andrii Ivanets"
+  },
+  "sort": {
+    "uk": "Іванець Андрій",
+    "en": "Ivanets Andrii"
+  },
+  "role": {
+    "uk": "історик, медіаексперт, колишній представник Нацради в АР Крим",
+    "en": "historian, media expert, former National Council representative in Crimea"
+  },
+  "summary": {
+    "uk": "Кримський історик, кандидат історичних наук і медіаексперт; був представником Національної ради з питань телебачення і радіомовлення в АР Крим.",
+    "en": "Crimean historian with a PhD in history and media expert; formerly the National Television and Radio Broadcasting Council's representative in Crimea."
+  },
+  "facts": [
+    [
+      "Відзнаки",
+      "Журналістський конкурс «Срібне перо Криму»"
+    ]
+  ],
+  "bio": {
+    "uk": "Андрій Іванець — український історик з Криму, кандидат історичних наук, політичний аналітик і медіаексперт. Був представником Національної ради України з питань телебачення і радіомовлення в Автономній Республіці Крим, лауреат журналістського конкурсу «Срібне перо Криму».\n\nАвтор монографії «Кримська проблема в діяльності УНР періоду Директорії», співавтор навчального посібника «Історія Криму та кримськотатарського народу» (2020). Досліджує, зокрема, документи Курултаю 1917 року; був провідним науковим співробітником Національного музею Голодомору-геноциду. Представник Крайової ради українців Криму.\n\nНауковий редактор книги Гульнари Абдулаєвої «„Розстріляне відродження“ кримських татар. Трагедія 1938 року» (2026).",
+    "en": "Andrii Ivanets is a Ukrainian historian from Crimea with a PhD in history, a political analyst and media expert. He served as the representative of Ukraine's National Television and Radio Broadcasting Council in the Autonomous Republic of Crimea and won the Silver Pen of Crimea journalism award.\n\nHe wrote a monograph on the Crimean question in the policy of the Ukrainian People's Republic under the Directorate and co-authored the 2020 textbook History of Crimea and the Crimean Tatar People. He researches documents of the 1917 Kurultai and has worked as a leading researcher at the National Museum of the Holodomor-Genocide. He represents the Regional Council of Ukrainians of Crimea.\n\nHe was the academic editor of Hulnara Abdulaieva's 2026 book on the Executed Renaissance of the Crimean Tatars."
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: У Києві презентують книжку про плани УНР щодо Криму",
+      "url": "https://texty.org.ua/fragments/49667/U_Kyjevi_prezentujut_knyzhku_pro_plany_UNR-49667/"
+    },
+    {
+      "title": "Радіо Свобода: Кримська проблема в діяльності УНР",
+      "url": "https://www.radiosvoboda.org/a/24887346.html"
+    },
+    {
+      "title": "Суспільне Крим: Втрачено частину архівної пам'яті Криму",
+      "url": "https://suspilne.media/crimea/1146878-vtraceno-castinu-arhivnoi-pamati-krimu-ak-ukraina-ratue-dokumenti/"
+    },
+    {
+      "title": "ProMedia: «Живим після арешту не вийду». У Києві презентували книгу про розстріляне відродження кримських татар",
+      "url": "https://news.promedia.report/article/zhyvym-pislia-areshtu-ne-vyidu-u-kyievi-prezentuvaly-knyhu-pro-rozstriliane-vidrodzhennia-krymskykh-tatar"
+    }
+  ],
+  "updated": "2026-12-03"
+}
