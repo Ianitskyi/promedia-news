@@ -1,0 +1,195 @@
+{
+  "slug": "business-insider-skorochuie-chvert-pratsivnykiv-cherez-padinnia-trafiku",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-03T06:07:01.354Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Новина точна: усі ключові факти (25% скорочень, 2 грудня, внутрішні листи Крістіана Беслера, профспілка, окрема процедура для Британії, напрями «Глибина» та «Охоплення», CMO Insider і VC Insider, Axel Springer із 2015 року, скорочення 5% у травні) підтверджують Reuters (через AOL) та Al Jazeera. Обидві цитати перекладено правильно. Головна неточність: у джерелі журналісти отримуватимуть частку «цінності» (value), яку створюють франшизи, а в тексті написано «від прибутку». Ще треба уточнити рік для преміальної підписки (перший квартал 2027-го), назвати посаду Чарлі Беккета та перенести аналітичний абзац у кінець. Плагіату немає. Фото з Вікісховища реальне, автор Berihert, ліцензія CC BY-SA 3.0.",
+    "factCheck": [
+      {
+        "claim": "Business Insider 2 грудня оголосило про звільнення приблизно чверті працівників",
+        "status": "confirmed",
+        "evidence": "Reuters, 2 грудня 2026 року: «cut roughly a quarter of its staff». Al Jazeera пише про 25% у середу, 2 грудня.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "з посиланням на внутрішні листи генерального директора видання Крістіана Беслера",
+        "status": "confirmed",
+        "evidence": "Reuters посилається на «an internal memo» і «a separate memo» гендиректора Christian Baesler, тобто листів кілька.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "Скорочення зачеплять і членів профспілки журналістів NewsGuild",
+        "status": "confirmed",
+        "evidence": "Reuters: «Guild-represented employees». Al Jazeera: скорочення зачеплять членів профспілки, NewsGuild не відповіла на запит.",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs",
+        "fix": ""
+      },
+      {
+        "claim": "Працівникам у США вже повідомили про звільнення, для британської команди триває окрема процедура",
+        "status": "confirmed",
+        "evidence": "Reuters: «a separate process was underway for its UK team».",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "«Пошукові й соціальні платформи надсилають менш надійний трафік, а ШІ дедалі частіше сам відповідає на запитання»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «Search and social platforms send less reliable traffic, and AI answers more and more questions directly.» Переклад точний.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "«Успішна модель минулого трималася лише на охопленні»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «The successful model of the past was built on reach alone.» Переклад точний.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "він попередив, що компанія стане меншою",
+        "status": "confirmed",
+        "evidence": "Reuters і Al Jazeera: «smaller company».",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs",
+        "fix": ""
+      },
+      {
+        "claim": "Редакцію поділять на два напрями: «Глибина» і «Охоплення»",
+        "status": "confirmed",
+        "evidence": "Reuters: «Depth» — спеціалізовані франшизи, «Reach» — термінові новини й матеріали для широкої аудиторії.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "розсилок і подій CMO Insider і VC Insider",
+        "status": "confirmed",
+        "evidence": "Reuters згадує бренди CMO Insider і VC Insider, які охоплюють розсилки й живі події.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "У першому кварталі обіцяють новий преміальний рівень підписки",
+        "status": "confirmed",
+        "evidence": "Al Jazeera: «a new premium subscription tier in the first quarter of 2027». У тексті рік не названо, тож читач може подумати про поточний квартал.",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs",
+        "fix": "«У першому кварталі 2027 року обіцяють новий преміальний рівень підписки, а згодом того ж року — модель…»"
+      },
+      {
+        "claim": "провідні журналісти отримуватимуть частку від прибутку своїх франшиз",
+        "status": "doubtful",
+        "evidence": "Reuters пише, що журналісти зможуть «share in the value generated by their franchises». Слова «прибуток» (profit) у джерелі немає, механізм виплат не розкрито.",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": "«…модель, за якої провідні журналісти матимуть частку в доході, який приносять їхні франшизи» або «…у цінності, яку створюють їхні франшизи»."
+      },
+      {
+        "claim": "Axel Springer купив контрольний пакет у 2015 році",
+        "status": "confirmed",
+        "evidence": "Reuters: «acquired a majority stake in Business Insider in 2015».",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": ""
+      },
+      {
+        "claim": "Пан Крістіан очолив видання цього літа",
+        "status": "confirmed",
+        "evidence": "Reuters: став CEO «in June», змінивши Барбару Пенг. Точніше написати «у червні».",
+        "sourceUrl": "https://www.aol.com/articles/business-insider-cut-25-staff-135418000.html",
+        "fix": "«Пан Крістіан очолив видання в червні 2026 року, змінивши Барбару Пенг.»"
+      },
+      {
+        "claim": "У травні 2026 року Business Insider уже скорочував близько 5% працівників",
+        "status": "confirmed",
+        "evidence": "Al Jazeera: «a 5 percent reduction in its workforce in May» цього року. Reuters також згадує травневі 5%.",
+        "sourceUrl": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs",
+        "fix": ""
+      },
+      {
+        "claim": "Чарлі Беккет у новій книжці пише, що журналістика, яку роблять люди, ставатиме преміальним продуктом",
+        "status": "confirmed",
+        "evidence": "Матеріал ProMedia про книжку «Reimagining Journalism in the AI Era» (Routledge, 2026) містить цю тезу. Беккет — професор LSE, засновник і директор Polis.",
+        "sourceUrl": "https://news.promedia.report/article/charli-bekket-zhurnalistyka-yaku-robliat-liudy-stane-premialnym-produktom",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Будівля медіаконцерну Axel Springer у Берліні, власника Business Insider",
+        "problem": "Через порядок слів «власника» ніби стосується Берліна. До того ж на фото нова будівля (Neubau).",
+        "fix": "«Нова будівля медіаконцерну Axel Springer, власника Business Insider, у Берліні, 1 липня 2019 року.»"
+      },
+      {
+        "fragment": "пошук і соцмережі приводять дедалі менше читачів",
+        "problem": "Головну причину, яку називає джерело (ШІ відповідає на запитання замість сайтів), у ліді не згадано. Без неї лід слабший і не перегукується з контекстом.",
+        "fix": "«…пояснивши це тим, що через ШІ-відповіді в пошуку й зміни в соцмережах на сайт приходить менше читачів.» Перевірте, щоб лід лишився не довшим за 30 слів."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людину при першій згадці називаємо з найвищою посадою",
+        "fragment": "британський дослідник медіа **Чарлі Беккет**",
+        "fix": "«професор Лондонської школи економіки (LSE) і директор її журналістського центру Polis **Чарлі Беккет**»"
+      },
+      {
+        "rule": "ProMedia про себе: перша згадка — ГО «ПроМедіа» (ProMedia), далі ProMedia",
+        "fragment": "розповідала ProMedia",
+        "fix": "«розповідала ГО «ПроМедіа» (ProMedia)» або «писало ProMedia», якщо для посилань на власні матеріали редакція має окреме правило"
+      },
+      {
+        "rule": "Новина: що сталося → джерело → цитата або подробиці → контекст",
+        "fragment": "Випадок Business Insider показує, як відповіді штучного інтелекту в пошуку змінюють бізнес медіа",
+        "fix": "Перенесіть цей аналітичний абзац у кінець, до контексту про Беккета. Або прив'яжіть його до джерела: «Як пише Reuters, видання переходить до моделі франшиз…»"
+      },
+      {
+        "rule": "Іноземні назви організацій пояснюємо при першій згадці",
+        "fragment": "профспілки журналістів NewsGuild",
+        "fix": "Можна уточнити: «членів профспілки, що входить до американської журналістської профспілки NewsGuild». Пояснення «профспілка журналістів» уже є, тож правка необов'язкова."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Назвіть книжку Беккета в останньому абзаці: «Reimagining Journalism in the AI Era» («Переосмислення журналістики в епоху ШІ»).",
+        "why": "Конкретна назва дає читачеві більше, ніж «нова книжка», і пояснює, чому цей зв'язок доречний."
+      },
+      {
+        "suggestion": "За бажанням додайте одне речення про галузевий контекст з Al Jazeera: за даними Challenger, Gray & Christmas, до кінця жовтня медіа в США скоротили 5559 робочих місць.",
+        "why": "Читач побачить, що випадок Business Insider вписується в ширшу тенденцію. Цифра є в джерелі, яке вже цитується."
+      },
+      {
+        "suggestion": "Варто вказати, що Беслер змінив Барбару Пенг і що це його перша велика реструктуризація.",
+        "why": "Пояснює, чому реорганізація відбувається саме зараз. Обидва факти є в Reuters."
+      }
+    ],
+    "headlineOptions": [
+      "Business Insider звільняє чверть працівників: ШІ забирає трафік",
+      "Business Insider скорочує чверть працівників і робить ставку на журналістів-«франшизи»",
+      "«Модель минулого трималася лише на охопленні»: Business Insider звільняє чверть працівників",
+      "Business Insider скорочує 25% працівників через падіння трафіку з пошуку й соцмереж"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Наявне фото: нова будівля Axel Springer у Берліні, 1 липня 2019 року. Автор Berihert, CC BY-SA 3.0. Метадані у Вікісховищі перевірено, фото реальне й годиться.",
+        "whereInText": "Біля абзацу про власника (Axel Springer, 2015 рік) або як головне фото",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Axel-Springer-Neubau_Berlin,_1._Juli_2019_01.jpg"
+      },
+      {
+        "type": "photo",
+        "what": "Альтернатива: офіс або вивіска Business Insider у Нью-Йорку чи логотип видання, якщо у Вікісховищі є варіант із вільною ліцензією",
+        "whereInText": "Головне фото",
+        "sourceHint": "Wikimedia Commons, категорія Business Insider"
+      },
+      {
+        "type": "photo",
+        "what": "Портрет Чарлі Беккета з офіційної сторінки LSE або з уже опублікованого матеріалу ProMedia",
+        "whereInText": "Останній абзац про книжку Беккета (необов'язково, бо новина коротка)",
+        "sourceHint": "https://www.lse.ac.uk (профіль Charlie Beckett) з підписом «Фото: LSE»"
+      }
+    ]
+  }
+}
