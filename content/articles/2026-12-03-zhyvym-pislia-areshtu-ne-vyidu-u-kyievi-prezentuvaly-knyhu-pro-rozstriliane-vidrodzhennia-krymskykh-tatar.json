@@ -23,7 +23,7 @@
     "Київ"
   ],
   "cover": {
-    "url": "/img/news/abdulaieva-prezentatsiia-2026-12-03-v2.jpg",
+    "url": "/img/news/abdulaieva-prezentatsiia-2026-12-03-v3.jpg",
     "licence": "власне фото ProMedia",
     "alt": "Гульнара Абдулаєва і Світлана Тараторіна на сцені, на екрані — обкладинка книги",
     "caption": {
@@ -34,19 +34,19 @@
     "focus": {
       "desktop": {
         "x": 50,
-        "y": 40
+        "y": 52
       },
       "feed": {
         "x": 50,
-        "y": 40
+        "y": 52
       },
       "mobile": {
         "x": 50,
-        "y": 40
+        "y": 50
       },
       "social": {
         "x": 50,
-        "y": 40
+        "y": 50
       }
     }
   },
@@ -54,7 +54,7 @@
   "decision": "Andrii Ianitskyi",
   "cardStyle": "hero",
   "heroDecision": "Андрій Яніцький, 03.12.2026: «публікуй з великою фотографією на першій сторінці»",
-  "revision": "2026-12-03-2",
+  "revision": "2026-12-03-3",
   "headlineNote": "Цитату в заголовку скорочено з дозволу Андрія Яніцького (03.12.2026); у тексті вона дослівна.",
-  "coverRevision": "2026-12-03-2"
+  "coverRevision": "2026-12-03-3"
 }
