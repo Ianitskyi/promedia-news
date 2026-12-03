@@ -1697,10 +1697,10 @@ video.feed-lead-photo { background: transparent; }
   .pm-live--glint::after { display: none; }
 }
 
-/* Серія «Різдвяні історії ❄» — плашка в рядку дати (погоджено 03.12.2026) */
-.series-badge, .feed-lead-item a.series-badge, .feed-lead-title a.series-badge { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; padding: 1px 8px 1px 6px; border-radius: 4px; background: var(--accent-tint); color: var(--accent-dark); font-family: Montserrat, sans-serif; font-size: 11px; font-weight: 600; line-height: 1.6; text-decoration: none; vertical-align: middle; white-space: nowrap; }
-.series-badge:hover, .feed-lead-item a.series-badge:hover { color: #b06c0a; }
+/* Серія «Різдвяні історії ❄» — плашка в рядку дати (погоджено 03.12.2026; блакитна, як на макеті) */
+.series-badge, .feed-lead-item a.series-badge, .feed-lead-title a.series-badge { display: inline-flex; align-items: center; gap: 4px; margin-left: 6px; padding: 1px 8px 1px 6px; border-radius: 4px; background: #e6effb; color: #1f5aa6; font-family: Montserrat, sans-serif; font-size: 11px; font-weight: 600; line-height: 1.6; text-decoration: none; vertical-align: middle; white-space: nowrap; }
+.series-badge:hover, .feed-lead-item a.series-badge:hover { color: #0d0c5c; }
 .feed-lead-item .series-badge { margin-left: 4px; }
 .series-badge-icon { flex: none; }
 .article-card--hero .series-badge { background: rgba(255,255,255,.18); color: #fff; }
-.practice-home .article-card--hero .series-badge { background: var(--accent-tint); color: var(--accent-dark); }
+.practice-home .article-card--hero .series-badge { background: #e6effb; color: #1f5aa6; }
