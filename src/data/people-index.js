@@ -1805,8 +1805,8 @@ export const PEOPLE = [
       "en": "Crimean Tatar journalist, correspondent and presenter at ATR TV"
     },
     "summary": {
-      "uk": "Кримськотатарська журналістка, яка турецькою розповідає про війну Росії проти України на YouTube-каналі «Терджиман».",
-      "en": "Crimean Tatar journalist who covers Russia's war against Ukraine in Turkish on her YouTube channel Terciman."
+      "uk": "Кримськотатарська журналістка ATR, засновниця медіа Tercüman, яке об'єднує незалежних журналістів тюркських країн.",
+      "en": "Crimean Tatar journalist at ATR and founder of Tercüman, an outlet bringing together independent journalists from Turkic countries."
     }
   },
   {
