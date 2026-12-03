@@ -420,6 +420,14 @@ async function scheduled(env, scheduledTime) {
   const baseline = await baselineFor(env, when);
   await saveSample(env, ts, users);
   await kvSet(env, "last_ok", { at: new Date(ts).toISOString(), users });
+  // успішна перевірка обнуляє лічильник збоїв; якщо про збій уже повідомили — кажемо, що все гаразд
+  if ((Number(await kvGet(env, "fail_streak")) || 0) > 0) {
+    await kvSet(env, "fail_streak", "0");
+    if (await kvGet(env, "fail_alerted")) {
+      await kvSet(env, "fail_alerted", "");
+      await notify(env, "✅ Пульс знову отримує дані.").catch(() => {});
+    }
+  }
 
   const mult = Number(env.ALERT_MULTIPLIER) || 3;
   const minUsers = Number(env.ALERT_MIN_USERS) || 10;
@@ -714,12 +722,17 @@ export default {
     ctx.waitUntil(scheduled(env, event.scheduledTime).catch(async (e) => {
       console.error("pulse cron:", e.message);
       await kvSet(env, "last_error", { at: new Date().toISOString(), message: e.message }).catch(() => {});
-      // про збій повідомляємо не частіше ніж раз на 6 годин
+      // Разові збої (502 від Google, зайнята імпортом D1) минають самі, тому
+      // повідомляємо лише після FAIL_STREAK_ALERT невдач поспіль і не частіше ніж раз на 6 годин
       try {
+        const streak = (Number(await kvGet(env, "fail_streak")) || 0) + 1;
+        await kvSet(env, "fail_streak", String(streak));
+        const need = Number(env.FAIL_STREAK_ALERT) || 3;
         const last = Number(await kvGet(env, "error_notified_at")) || 0;
-        if (Date.now() - last > 6 * 3600_000) {
+        if (streak >= need && Date.now() - last > 6 * 3600_000) {
           await kvSet(env, "error_notified_at", String(Date.now()));
-          await notify(env, `⚠️ Пульс не може отримати дані: ${esc(e.message)}`);
+          await notify(env, `⚠️ Пульс не може отримати дані вже ${streak} перевірки поспіль (~${streak * 5} хв): ${esc(e.message)}`);
+          await kvSet(env, "fail_alerted", "1");
         }
       } catch { /* нема куди повідомити */ }
     }));
