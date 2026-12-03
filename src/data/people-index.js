@@ -3667,6 +3667,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "christian-baesler",
+    "tag": "Крістіан Беслер",
+    "aliases": [],
+    "name": {
+      "uk": "Крістіан Беслер",
+      "en": "Christian Baesler"
+    },
+    "role": {
+      "uk": "генеральний директор Business Insider",
+      "en": "CEO of Business Insider",
+      "de": "Geschäftsführer von Business Insider"
+    },
+    "summary": {
+      "uk": "Генеральний директор американського ділового видання Business Insider з червня 2026 року.",
+      "en": "Chief executive of the US business outlet Business Insider since June 2026."
+    }
+  },
+  {
     "slug": "christophe-deloire",
     "tag": "Крістоф Делуар",
     "aliases": [

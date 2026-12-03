@@ -1,0 +1,49 @@
+{
+  "slug": "christian-baesler",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Крістіан Беслер",
+    "en": "Christian Baesler"
+  },
+  "sort": {
+    "uk": "Беслер Крістіан",
+    "en": "Baesler Christian"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "генеральний директор Business Insider",
+    "en": "CEO of Business Insider",
+    "de": "Geschäftsführer von Business Insider"
+  },
+  "summary": {
+    "uk": "Генеральний директор американського ділового видання Business Insider з червня 2026 року.",
+    "en": "Chief executive of the US business outlet Business Insider since June 2026."
+  },
+  "bio": {
+    "uk": "Крістіан Беслер — генеральний директор американського ділового видання Business Insider, яке належить німецькому медіаконцерну Axel Springer. Він очолив видання в червні 2026 року, змінивши Барбару Пенг.\n\n2 грудня 2026 року пан Крістіан оголосив у внутрішніх листах про скорочення приблизно чверті працівників. Причину він пояснив тим, що пошукові й соціальні платформи надсилають менш надійний трафік, а ШІ дедалі частіше сам відповідає на запитання. Редакцію поділили на два напрями — «Глибина» (франшизи навколо відомих журналістів і нішевих тем) та «Охоплення» (термінові новини для широкої аудиторії).",
+    "en": "Christian Baesler is the chief executive of the US business outlet Business Insider, owned by the German media group Axel Springer. He took over in June 2026, succeeding Barbara Peng.\n\nOn 2 December 2026 Baesler announced in internal memos that about a quarter of staff would be laid off, saying search and social platforms send less reliable traffic and AI increasingly answers questions directly. The newsroom was split into two strands: \"Depth\" (franchises around well-known journalists and niche topics) and \"Reach\" (breaking news for a broad audience)."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Business Insider"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reuters: Business Insider to cut 25% of staff as AI reshapes web traffic",
+      "url": "https://www.reuters.com/business/world-at-work/business-insider-cut-25-staff-ai-reshapes-web-traffic-2026-12-02/"
+    },
+    {
+      "title": "Al Jazeera: Business Insider cuts a quarter of its staff in major layoffs",
+      "url": "https://www.aljazeera.com/economy/2026/12/2/business-insider-cuts-a-quarter-of-its-staff-in-major-layoffs"
+    },
+    {
+      "title": "ПроМедіа: Business Insider скорочує чверть працівників через падіння трафіку",
+      "url": "https://news.promedia.report/article/business-insider-skorochuie-chvert-pratsivnykiv-cherez-padinnia-trafiku"
+    }
+  ],
+  "updated": "2026-12-03"
+}
