@@ -1552,6 +1552,9 @@ a.article-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px
   .feed-lead-photo { object-position: var(--cover-mobile-position, 50% 25%); }
   .feed-lead-media--portrait .feed-lead-blur { display: none; }
   .feed-lead-media--portrait .feed-lead-photo { width: 100%; object-fit: cover; }
+  /* Вертикальні фото на смартфоні — кадр 4:5, як у вкладці «📱 Мобільний» редактора обкладинки.
+     У 4:3 від портрета 2:3 лишалася половина висоти, і голови зрізало (04.12.2026). */
+  .feed-lead-media.feed-lead-media--portrait { aspect-ratio: 4 / 5; }
   .feed-lead-excerpt { font-size: 15px; }
   .feed-lead-side { padding: 16px 20px; }
   .feed-lead-newer { display: block; }
@@ -1593,6 +1596,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .feed-lead .feed-lead-item.feed-lead-item--photo a { font-size: 20px; line-height: 1.2; }
   .feed-lead-item--photo .feed-lead-item-photo { display: block; overflow: hidden; border-radius: var(--radius-sm); aspect-ratio: 4 / 3; background: #eceaf3; }
   .feed-lead-item--photo .feed-lead-item-photo img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: var(--cover-mobile-position, 50% 25%); }
+  .feed-lead-item--photo .feed-lead-item-photo.feed-lead-item-photo--portrait { aspect-ratio: 4 / 5; }
   .practice-home .article-card.article-card--photo[data-content-kind] .article-card-media { display: block; }
   .magazine-home .restored-feed .article-card.article-card--photo[data-content-kind] { background: var(--card); border: 1.5px solid var(--border); border-radius: var(--radius-md); box-shadow: var(--shadow); }
   .magazine-home .restored-feed .article-card.article-card--photo[data-content-kind] .article-card-body { padding: 12px 18px 18px; gap: 8px; }
