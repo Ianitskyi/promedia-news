@@ -1,0 +1,50 @@
+{
+  "slug": "hulsum-khalilova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Гульсум Халілова",
+    "en": "Gulsum Khalilova"
+  },
+  "sort": {
+    "uk": "Халілова Гульсум",
+    "en": "Khalilova Gulsum"
+  },
+  "aliases": [
+    "Gulsum Khalilova",
+    "Hulsum Khalilova"
+  ],
+  "role": {
+    "uk": "кримськотатарська журналістка, кореспондентка й ведуча телеканалу ATR",
+    "en": "Crimean Tatar journalist, correspondent and presenter at ATR TV"
+  },
+  "summary": {
+    "uk": "Кримськотатарська журналістка, яка турецькою розповідає про війну Росії проти України на YouTube-каналі «Терджиман».",
+    "en": "Crimean Tatar journalist who covers Russia's war against Ukraine in Turkish on her YouTube channel Terciman."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "ATR, YouTube-канал «Терджиман»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "bio": {
+    "uk": "Гульсум Халілова — кримськотатарська журналістка, кореспондентка й ведуча кримськотатарського телеканалу ATR. Після окупації Криму 2014 року переїхала до Києва. Веде YouTube-канал «Терджиман», де турецькою розповідає про війну Росії проти України, геополітику і кримських татар.\n\nУ 2022 році Глобальна рада журналістів визнала її журналісткою року. Коли вона летіла по нагороду, турецькі силовики на запит Росії затримали її в стамбульському аеропорту; під вартою вона провела 17 годин."
+  },
+  "sources": [
+    {
+      "title": "Главком: Кримське питання. Журналістка Гульсум Халілова",
+      "url": "https://glavcom.ua/digest/krimske-pitannja-zhurnalistka-hulsum-khalilova-886187.html"
+    },
+    {
+      "title": "YouTube-канал «Терджиман»",
+      "url": "https://www.youtube.com/channel/UC40larahppRXahYR-53ja4A"
+    }
+  ],
+  "updated": "2026-12-03"
+}

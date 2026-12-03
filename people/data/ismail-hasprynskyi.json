@@ -1,0 +1,63 @@
+{
+  "slug": "ismail-hasprynskyi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ісмаїл Гаспринський",
+    "en": "Ismail Gasprinsky"
+  },
+  "sort": {
+    "uk": "Гаспринський Ісмаїл",
+    "en": "Gasprinsky Ismail"
+  },
+  "aliases": [
+    "Ісмаїл-бей Гаспринський",
+    "İsmail Gaspıralı",
+    "Ismail Gaspirali"
+  ],
+  "role": {
+    "uk": "кримськотатарський видавець і просвітитель, засновник газети «Терджиман»",
+    "en": "Crimean Tatar publisher and educator, founder of the newspaper Terciman"
+  },
+  "summary": {
+    "uk": "Засновник першої кримськотатарської газети «Терджиман» («Перекладач»), яку видавав у Бахчисараї з 1883 року.",
+    "en": "Founder of Terciman (The Translator), the first Crimean Tatar newspaper, published in Bakhchysarai from 1883."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1851–1914"
+    ],
+    [
+      "Сфера",
+      "видавнича справа, освіта"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Ismail Gasprinsky"
+    ],
+    "check": [
+      "Gaspr"
+    ]
+  },
+  "bio": {
+    "uk": "Ісмаїл Гаспринський (1851–1914) — кримськотатарський видавець, педагог і письменник. Народився в селі Авджикой біля Бахчисарая, навчався в кадетських корпусах Воронежа й Москви, слухав лекції в Стамбулі та Парижі; в Парижі був секретарем Івана Тургенєва. Згодом став міським головою Бахчисарая.\n\n10 квітня 1883 року заснував двомовну газету «Терджиман» («Перекладач») — першу кримськотатарську газету, яка виходила до 1918 року. Видавав також жіночий журнал «Алем-і Нісван», редакцію якого очолила його донька Шефіка Гаспринська. День виходу першого номера «Терджимана» відзначають як День кримськотатарської журналістики."
+  },
+  "sources": [
+    {
+      "title": "Енциклопедія сучасної України: Гаспринський Ісмаїл-бей",
+      "url": "https://www.esu.com.ua/pdf/file/28834.pdf"
+    },
+    {
+      "title": "Cemaat: Що не так з Днем кримськотатарської журналістики?",
+      "url": "https://www.cemaat.media/ua/article/shcho-ne-tak-z-dnem-krimskotatarskoyi-zhurnalistiki"
+    },
+    {
+      "title": "Edward Lazzerini: Ismail Bey Gasprinskii's Perevodchik/Tercüman",
+      "url": "https://iccrimea.org/Gaspirali/clarion.htm"
+    }
+  ],
+  "updated": "2026-12-03"
+}

@@ -1790,6 +1790,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hulsum-khalilova",
+    "tag": "Гульсум Халілова",
+    "aliases": [
+      "Gulsum Khalilova",
+      "Hulsum Khalilova"
+    ],
+    "name": {
+      "uk": "Гульсум Халілова",
+      "en": "Gulsum Khalilova"
+    },
+    "role": {
+      "uk": "кримськотатарська журналістка, кореспондентка й ведуча телеканалу ATR",
+      "en": "Crimean Tatar journalist, correspondent and presenter at ATR TV"
+    },
+    "summary": {
+      "uk": "Кримськотатарська журналістка, яка турецькою розповідає про війну Росії проти України на YouTube-каналі «Терджиман».",
+      "en": "Crimean Tatar journalist who covers Russia's war against Ukraine in Turkish on her YouTube channel Terciman."
+    }
+  },
+  {
     "slug": "guram-rogava",
     "tag": "Гурам Рогава",
     "aliases": [
@@ -3364,6 +3384,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка Batumelebi, колега Мзії Амаглобелі. 16 грудня 2025 року від її імені отримала Премію Сахарова в Європарламенті й зачитала її лист із в'язниці.",
       "en": "Batumelebi journalist and colleague of Mzia Amaglobeli. On 16 December 2025 she accepted the Sakharov Prize on her behalf in the European Parliament and read out her letter from prison."
+    }
+  },
+  {
+    "slug": "ismail-hasprynskyi",
+    "tag": "Ісмаїл Гаспринський",
+    "aliases": [
+      "Ісмаїл-бей Гаспринський",
+      "İsmail Gaspıralı",
+      "Ismail Gaspirali"
+    ],
+    "name": {
+      "uk": "Ісмаїл Гаспринський",
+      "en": "Ismail Gasprinsky"
+    },
+    "role": {
+      "uk": "кримськотатарський видавець і просвітитель, засновник газети «Терджиман»",
+      "en": "Crimean Tatar publisher and educator, founder of the newspaper Terciman"
+    },
+    "summary": {
+      "uk": "Засновник першої кримськотатарської газети «Терджиман» («Перекладач»), яку видавав у Бахчисараї з 1883 року.",
+      "en": "Founder of Terciman (The Translator), the first Crimean Tatar newspaper, published in Bakhchysarai from 1883."
     }
   },
   {
@@ -7521,6 +7562,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновник і директор Polis — центру досліджень журналістики при Лондонській школі економіки, керівник проєкту JournalismAI.",
       "en": "Founding director of Polis, the journalism think tank at the London School of Economics, and director of the JournalismAI project."
+    }
+  },
+  {
+    "slug": "shefika-hasprynska",
+    "tag": "Шефіка Гаспринська",
+    "aliases": [
+      "Şefiqa Gaspıralı"
+    ],
+    "name": {
+      "uk": "Шефіка Гаспринська",
+      "en": "Shefika Gasprinska"
+    },
+    "role": {
+      "uk": "редакторка журналу «Алем-і Нісван», кримськотатарська громадська діячка",
+      "en": "Editor of the magazine Alem-i Nisvan, Crimean Tatar public figure"
+    },
+    "summary": {
+      "uk": "Донька Ісмаїла Гаспринського, редакторка першого журналу для жінок-мусульманок у Російській імперії.",
+      "en": "Daughter of Ismail Gasprinsky and editor of the first magazine for Muslim women in the Russian Empire."
     }
   },
   {

@@ -1,0 +1,61 @@
+{
+  "slug": "shefika-hasprynska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Шефіка Гаспринська",
+    "en": "Shefika Gasprinska"
+  },
+  "sort": {
+    "uk": "Гаспринська Шефіка",
+    "en": "Gasprinska Shefika"
+  },
+  "aliases": [
+    "Şefiqa Gaspıralı"
+  ],
+  "role": {
+    "uk": "редакторка журналу «Алем-і Нісван», кримськотатарська громадська діячка",
+    "en": "Editor of the magazine Alem-i Nisvan, Crimean Tatar public figure"
+  },
+  "summary": {
+    "uk": "Донька Ісмаїла Гаспринського, редакторка першого журналу для жінок-мусульманок у Російській імперії.",
+    "en": "Daughter of Ismail Gasprinsky and editor of the first magazine for Muslim women in the Russian Empire."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1886–1975"
+    ],
+    [
+      "Сфера",
+      "журналістика, громадська діяльність"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Şefiqa Gaspıralı"
+    ],
+    "check": [
+      "Gasp"
+    ]
+  },
+  "bio": {
+    "uk": "Шефіка Гаспринська (1886–1975) — кримськотатарська журналістка, редакторка й громадська діячка, донька Ісмаїла Гаспринського. З 15 років разом із братом Рефатом допомагала готувати газету «Терджиман».\n\nУ березні 1906 року очолила редакцію журналу «Алем-і Нісван» («Жіночий світ») — першого журналу для жінок-мусульманок у Російській імперії. Була делегаткою І Курултаю кримськотатарського народу. Після більшовицької окупації Криму емігрувала до Туреччини, померла в Стамбулі."
+  },
+  "sources": [
+    {
+      "title": "Представництво Президента України в АР Крим: Шефіка Гаспринська",
+      "url": "https://ppu.gov.ua/press-center/14-zhovtnia-1886-narodylasia-shefika-hasprynska-liderka-krymskotatarskoho-rukhu-vykonavchyy-komitet-musulmanok-krymu-qadinlar-gunu/"
+    },
+    {
+      "title": "Крим.Реалії: Шефіка Гаспринська – достойна дочка великого батька",
+      "url": "https://ua.krymr.com/a/shefika-gasprynska-dostoyna-dochka-velykogo-batka/30476102.html"
+    },
+    {
+      "title": "ІМІ: У Туреччині вулицю назвали іменем Шефіки Гаспринської",
+      "url": "https://imi.org.ua/news/u-turechchyni-vulytsyu-nazvaly-imenem-krymskotatarskoyi-zhurnalistky-shefiky-gasprynskoyi"
+    }
+  ],
+  "updated": "2026-12-03"
+}
