@@ -506,6 +506,16 @@ body.homepage #services .eyebrow{display:none!important}
     document.head.appendChild(nl);
   }
 
+  // December snow (owner, 2026-12-03): light seasonal snowfall across the site; the
+  // script itself checks the month (Kyiv time) and stays silent outside December.
+  if (/(^|\.)promedia\.report$/.test(location.hostname) && !document.getElementById("pm-snow-loader")) {
+    const snow = document.createElement("script");
+    snow.id = "pm-snow-loader";
+    snow.src = "https://news.promedia.report/js/promedia-snow.js?v=20261203a";
+    snow.defer = true;
+    document.head.appendChild(snow);
+  }
+
   if (promoHosts.includes(location.hostname) && !document.getElementById("pm-network-promo-loader")) {
     const promo = document.createElement("script");
     promo.id = "pm-network-promo-loader";
