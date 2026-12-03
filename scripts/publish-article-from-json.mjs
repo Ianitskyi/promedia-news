@@ -375,6 +375,9 @@ const priority = (f) => {
 const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort()
   .map(f => [priority(f), f]).sort((x, y) => x[0] - y[0] || (x[1] < y[1] ? -1 : 1)).map(x => x[1]);
 for (const f of files) {
+  // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
+  // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
+  try {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
   if (!a.slug || !a.title || !a.bodyMd) throw Error('Missing slug/title/bodyMd in ' + f);
   // Відбиток рахуємо з файлу як є, до будь-яких підстановок (теги людей, фото з Вікісховища тощо).
@@ -581,6 +584,11 @@ for (const f of files) {
   console.log(scheduledFor
     ? `Scheduled ${a.slug} (id ${row.id}): hidden draft, the site publishes it at ${scheduledFor}.`
     : `Published ${a.slug} (id ${row.id}).`);
+
+  } catch (err) {
+    console.log(`::error::${f}: не опубліковано — ${err && err.message ? err.message : err}`);
+    gateFailures.push(f);
+  }
 }
 
 // Теги людей із досьє для вже опублікованих новин (зокрема давніх): лише дописуємо відсутні теги
