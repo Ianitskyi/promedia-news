@@ -267,6 +267,23 @@ function quietHoursEnd(when) {
   return new Date(when.getTime() + ((7 - p.hour) * 3600 - p.minute * 60 - p.second) * 1000 - when.getMilliseconds());
 }
 
+// Правило Андрія Яніцького (03.12.2026): текст, підготовлений задовго до виходу (понад 30 днів між
+// "preparedAt" — або датою на початку "revision" — і "publishAt"), перед публікацією обов'язково оновлюють:
+// свіжі цифри й факти, перевірка посилань і фото. Після оновлення ставимо "refreshedAt" (YYYY-MM-DD),
+// не раніше ніж за 14 днів до виходу, і заново погоджуємо. До того скрипт новину не ставить у розклад.
+const DAY_MS = 86400000;
+function freshnessGate(a) {
+  if (!a.publishAt) return '';
+  const m = /^(\d{4}-\d{2}-\d{2})/.exec(String(a.preparedAt || a.revision || ''));
+  if (!m) return '';
+  const pub = new Date(a.publishAt), prep = new Date(m[1] + 'T00:00:00Z');
+  if (Number.isNaN(pub.getTime()) || pub - prep <= 30 * DAY_MS) return '';
+  const r = a.refreshedAt ? new Date(String(a.refreshedAt).slice(0, 10) + 'T00:00:00Z') : null;
+  if (r && !Number.isNaN(r.getTime()) && pub - r <= 14 * DAY_MS && r <= new Date(Date.now() + DAY_MS)) return '';
+  return `текст підготовлено ${m[1]}, а вихід ${String(a.publishAt).slice(0, 10)}: перед публікацією оновіть цифри й факти, ` +
+    `поставте "refreshedAt" (не раніше ніж за 14 днів до виходу) і заново погодьте`;
+}
+
 function reviewGate(a, f) {
   // Правило Андрія Яніцького (01.12.2026): статті («Статті») у суботу й неділю не виходять (економія).
   // Виняток — лише "weekendOk": true у JSON, якщо Андрій окремо попросив.
@@ -354,6 +371,14 @@ for (const f of files) {
   const isNew = !EXISTING_SLUGS.has(a.slug);
   const pendingRevision = !isNew && a.revision && !APPLIED_REVISIONS.has(`article_revision:${a.slug}:${a.revision}`);
   let approvedFp = null;
+  if (isNew) {
+    const stale = freshnessGate(a);
+    if (stale) {
+      console.log(`::warning::${a.slug}: чекає оновлення — ${stale}.`);
+      awaitingApproval.push(a.slug);
+      continue;
+    }
+  }
   if ((isNew || pendingRevision) && !APPROVAL_EXEMPT.has(f)) {
     if (isNew) {
       const gateError = reviewGate(a, f);
