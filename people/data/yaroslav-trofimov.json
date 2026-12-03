@@ -1,0 +1,42 @@
+{
+  "slug": "yaroslav-trofimov",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ярослав Трофимов",
+    "en": "Yaroslav Trofimov"
+  },
+  "sort": {
+    "uk": "Трофимов Ярослав",
+    "en": "Trofimov Yaroslav"
+  },
+  "aliases": [
+    "Yaroslav Trofimov"
+  ],
+  "role": {
+    "uk": "головний кореспондент The Wall Street Journal з міжнародних питань",
+    "en": "chief foreign-affairs correspondent of The Wall Street Journal"
+  },
+  "summary": {
+    "uk": "Журналіст The Wall Street Journal, який пише про міжнародну політику, зокрема про війну Росії проти України.",
+    "en": "Wall Street Journal journalist covering international affairs, including Russia's war against Ukraine."
+  },
+  "bio": {
+    "uk": "Ярослав Трофимов — головний кореспондент The Wall Street Journal з міжнародних питань. У грудні 2026 року, коли російські державні медіа розкручували фейкову «стенограму» розмови Еммануеля Макрона й Енді Бернема про Калінінград, він закликав уважно стежити за діями Кремля навколо області й наголосив, що це не звичайне брязкання зброєю.",
+    "en": "Yaroslav Trofimov is chief foreign-affairs correspondent of The Wall Street Journal. In December 2026, as Russian state media pushed a fake 'transcript' of a Macron–Burnham call about Kaliningrad, he urged close attention to the Kremlin's moves around the region, saying it was not the usual sabre-rattling."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "The Wall Street Journal"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "«Хвиля»: журналіст WSJ про фейк Кремля щодо Калінінграда",
+      "url": "https://hvylya.net/uk/news/329930-zhurnalist-wsj-o-kremlevskom-feyke-pro-kaliningrad-eto-ne-privychnoe-bryacanie-oruzhiem"
+    }
+  ],
+  "updated": "2026-12-03"
+}

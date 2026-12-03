@@ -1,0 +1,43 @@
+{
+  "slug": "semen-pegov",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Семен Пегов",
+    "en": "Semyon Pegov"
+  },
+  "sort": {
+    "uk": "Пегов Семен",
+    "en": "Pegov Semyon"
+  },
+  "aliases": [
+    "Semyon Pegov",
+    "Семён Пегов"
+  ],
+  "role": {
+    "uk": "автор провоєнного Telegram-каналу WarGonzo",
+    "en": "runs the pro-war Telegram channel WarGonzo"
+  },
+  "summary": {
+    "uk": "Російський провоєнний блогер, автор Z-каналу WarGonzo, який одним із перших поширив фейкову «стенограму» Макрона й Бернема.",
+    "en": "Russian pro-war blogger behind the WarGonzo channel, among the first to spread the fake Macron–Burnham 'transcript'."
+  },
+  "bio": {
+    "uk": "Семен Пегов — російський провоєнний блогер, автор Z-каналу WarGonzo. Увечері 2 грудня 2026 року WarGonzo майже одночасно з воєнкором Олександром Коцом поширив фейкову «стенограму» розмови Еммануеля Макрона й Енді Бернема, з якої почалася хвиля публікацій у російських державних медіа.",
+    "en": "Semyon Pegov is a Russian pro-war blogger who runs the WarGonzo channel. On the evening of 2 December 2026 WarGonzo, almost simultaneously with war correspondent Alexander Kots, spread a fake 'transcript' of a Macron–Burnham call that set off a wave of coverage in Russian state media."
+  },
+  "facts": [
+    [
+      "Канал",
+      "WarGonzo"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Meduza: fake Macron-Burnham transcript traced to Kremlin-linked consultants",
+      "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
+    }
+  ],
+  "updated": "2026-12-03"
+}

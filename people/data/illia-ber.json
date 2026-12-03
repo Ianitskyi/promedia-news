@@ -1,0 +1,42 @@
+{
+  "slug": "illia-ber",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ілля Бер",
+    "en": "Ilya Ber"
+  },
+  "sort": {
+    "uk": "Бер Ілля",
+    "en": "Ber Ilya"
+  },
+  "aliases": [
+    "Ilya Ber"
+  ],
+  "role": {
+    "uk": "засновник фактчекінгового проєкту «Проверено.Медиа»",
+    "en": "founder of the fact-checking project Provereno.Media"
+  },
+  "summary": {
+    "uk": "Російський фактчекер, засновник проєкту «Проверено.Медиа», який перевіряє твердження пропаганди й вірусні новини.",
+    "en": "Russian fact-checker, founder of Provereno.Media, which checks propaganda claims and viral news."
+  },
+  "bio": {
+    "uk": "Ілля Бер — засновник фактчекінгового проєкту «Проверено.Медиа». У грудні 2026 року він оцінив у 99% імовірність того, що «стенограма» розмови Еммануеля Макрона й Енді Бернема, яку розкручувала російська пропаганда, вигадана, і назвав вкидання великою пропагандистською операцією: на відміну від справжніх витоків, вона не мала жодного аудіозапису.",
+    "en": "Ilya Ber is the founder of the fact-checking project Provereno.Media. In December 2026 he put at 99% the likelihood that the 'transcript' of a Macron–Burnham call promoted by Russian propaganda was fabricated, calling it a large propaganda operation: unlike genuine leaks, it came with no audio recording."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "«Проверено.Медиа»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Meduza: fake Macron-Burnham transcript traced to Kremlin-linked consultants",
+      "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
+    }
+  ],
+  "updated": "2026-12-03"
+}

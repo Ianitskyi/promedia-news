@@ -3393,6 +3393,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "illia-ber",
+    "tag": "Ілля Бер",
+    "aliases": [
+      "Ilya Ber"
+    ],
+    "name": {
+      "uk": "Ілля Бер",
+      "en": "Ilya Ber"
+    },
+    "role": {
+      "uk": "засновник фактчекінгового проєкту «Проверено.Медиа»",
+      "en": "founder of the fact-checking project Provereno.Media"
+    },
+    "summary": {
+      "uk": "Російський фактчекер, засновник проєкту «Проверено.Медиа», який перевіряє твердження пропаганди й вірусні новини.",
+      "en": "Russian fact-checker, founder of Provereno.Media, which checks propaganda claims and viral news."
+    }
+  },
+  {
     "slug": "inna-hadzynska",
     "tag": "Інна Гадзинська",
     "aliases": [],
@@ -5443,6 +5462,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-kots",
+    "tag": "Олександр Коц",
+    "aliases": [
+      "Alexander Kots",
+      "Александр Коц"
+    ],
+    "name": {
+      "uk": "Олександр Коц",
+      "en": "Alexander Kots"
+    },
+    "role": {
+      "uk": "воєнкор російської «Комсомольської правди»",
+      "en": "war correspondent of Russia's Komsomolskaya Pravda"
+    },
+    "summary": {
+      "uk": "Провоєнний російський воєнкор «Комсомольської правди», один із перших поширювачів фейкової «стенограми» Макрона й Бернема.",
+      "en": "Pro-war Russian war correspondent of Komsomolskaya Pravda, among the first to spread the fake Macron–Burnham 'transcript'."
+    }
+  },
+  {
     "slug": "alexandr-stoianoglo",
     "tag": "Олександр Стояногло",
     "aliases": [
@@ -6470,6 +6509,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський журналіст, редактор-засновник невеликого некомерційного видання Brookline.News.",
       "en": "American journalist, founding editor of the small nonprofit outlet Brookline.News."
+    }
+  },
+  {
+    "slug": "semen-pegov",
+    "tag": "Семен Пегов",
+    "aliases": [
+      "Semyon Pegov",
+      "Семён Пегов"
+    ],
+    "name": {
+      "uk": "Семен Пегов",
+      "en": "Semyon Pegov"
+    },
+    "role": {
+      "uk": "автор провоєнного Telegram-каналу WarGonzo",
+      "en": "runs the pro-war Telegram channel WarGonzo"
+    },
+    "summary": {
+      "uk": "Російський провоєнний блогер, автор Z-каналу WarGonzo, який одним із перших поширив фейкову «стенограму» Макрона й Бернема.",
+      "en": "Russian pro-war blogger behind the WarGonzo channel, among the first to spread the fake Macron–Burnham 'transcript'."
     }
   },
   {
@@ -8018,6 +8077,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер чернігівського медіа PECHERA.info, розвиває читацьку спільноту Pechera Club.",
       "en": "Media manager at Chernihiv's PECHERA.info, developing the Pechera Club reader community."
+    }
+  },
+  {
+    "slug": "yaroslav-trofimov",
+    "tag": "Ярослав Трофимов",
+    "aliases": [
+      "Yaroslav Trofimov"
+    ],
+    "name": {
+      "uk": "Ярослав Трофимов",
+      "en": "Yaroslav Trofimov"
+    },
+    "role": {
+      "uk": "головний кореспондент The Wall Street Journal з міжнародних питань",
+      "en": "chief foreign-affairs correspondent of The Wall Street Journal"
+    },
+    "summary": {
+      "uk": "Журналіст The Wall Street Journal, який пише про міжнародну політику, зокрема про війну Росії проти України.",
+      "en": "Wall Street Journal journalist covering international affairs, including Russia's war against Ukraine."
     }
   },
   {

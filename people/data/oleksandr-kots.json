@@ -1,0 +1,47 @@
+{
+  "slug": "oleksandr-kots",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Олександр Коц",
+    "en": "Alexander Kots"
+  },
+  "sort": {
+    "uk": "Коц Олександр",
+    "en": "Kots Alexander"
+  },
+  "aliases": [
+    "Alexander Kots",
+    "Александр Коц"
+  ],
+  "role": {
+    "uk": "воєнкор російської «Комсомольської правди»",
+    "en": "war correspondent of Russia's Komsomolskaya Pravda"
+  },
+  "summary": {
+    "uk": "Провоєнний російський воєнкор «Комсомольської правди», один із перших поширювачів фейкової «стенограми» Макрона й Бернема.",
+    "en": "Pro-war Russian war correspondent of Komsomolskaya Pravda, among the first to spread the fake Macron–Burnham 'transcript'."
+  },
+  "bio": {
+    "uk": "Олександр Коц — воєнкор російської газети «Комсомольська правда», веде провоєнний Telegram-канал. Увечері 2 грудня 2026 року він одним із перших, майже одночасно з каналом WarGonzo, поширив фейкову «стенограму» розмови Еммануеля Макрона й Енді Бернема; далі на нього посилалися державні РІА Новини і ТАСС.",
+    "en": "Alexander Kots is a war correspondent for the Russian newspaper Komsomolskaya Pravda and runs a pro-war Telegram channel. On the evening of 2 December 2026 he was among the first, almost simultaneously with the WarGonzo channel, to spread a fake 'transcript' of a Macron–Burnham call; state outlets RIA Novosti and TASS then cited him."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Комсомольська правда»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Meduza: fake Macron-Burnham transcript traced to Kremlin-linked consultants",
+      "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
+    },
+    {
+      "title": "Kyiv Post: Russian Media Spread Fake Macron-Burnham Leak on Kaliningrad",
+      "url": "https://www.kyivpost.com/post/91954"
+    }
+  ],
+  "updated": "2026-12-03"
+}
