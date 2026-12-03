@@ -2009,6 +2009,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "damon-kiesow",
+    "tag": "Деймон Кізов",
+    "aliases": [],
+    "name": {
+      "uk": "Деймон Кізов",
+      "en": "Damon Kiesow"
+    },
+    "role": {
+      "uk": "американський дослідник медіа, професор Школи журналістики Університету Міссурі",
+      "en": "US media scholar, professor at the Missouri School of Journalism",
+      "de": "US-Medienwissenschaftler, Professor an der Missouri School of Journalism"
+    },
+    "summary": {
+      "uk": "Обіймає іменну кафедру Knight з інновацій у журналістиці в Університеті Міссурі; досліджує бізнес-стратегії місцевої журналістики.",
+      "en": "Holds the Knight Chair in Journalism Innovation at the Missouri School of Journalism; works on business strategies for local journalism."
+    }
+  },
+  {
     "slug": "dan-kennedy",
     "tag": "Ден Кеннеді",
     "aliases": [],
@@ -5075,6 +5093,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ole-reissmann",
+    "tag": "Оле Райссманн",
+    "aliases": [
+      "Ole Reißmann",
+      "Оле Райсман"
+    ],
+    "name": {
+      "uk": "Оле Райссманн",
+      "en": "Ole Reissmann"
+    },
+    "role": {
+      "uk": "директор зі штучного інтелекту журналу DER SPIEGEL",
+      "en": "AI Director at DER SPIEGEL",
+      "de": "Director AI beim SPIEGEL"
+    },
+    "summary": {
+      "uk": "Із січня 2024 року очолює напрям штучного інтелекту в медіагрупі SPIEGEL у Гамбурзі.",
+      "en": "Head of artificial intelligence at the SPIEGEL Group in Hamburg since January 2024."
+    }
+  },
+  {
     "slug": "oleh-dereniuha",
     "tag": "Олег Деренюга",
     "aliases": [],
@@ -6888,6 +6927,42 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський футболіст, чоловік Тейлор Свіфт; у статті Vanity Fair фігурує як «Редвуд».",
       "en": "American football player and Taylor Swift's husband; called \"Redwood\" in Vanity Fair's piece."
+    }
+  },
+  {
+    "slug": "thiago-medaglia",
+    "tag": "Тьяго Медалья",
+    "aliases": [],
+    "name": {
+      "uk": "Тьяго Медалья",
+      "en": "Thiago Medaglia"
+    },
+    "role": {
+      "uk": "бразильський журналіст, засновник і виконавчий директор Ambiental Media",
+      "en": "Brazilian journalist, founder and executive director of Ambiental Media",
+      "de": "brasilianischer Journalist, Gründer und Geschäftsführer von Ambiental Media"
+    },
+    "summary": {
+      "uk": "Журналіст про довкілля й науку, заснував бразильське медіа Ambiental Media, яке розробляє власний MCP-сервер Jor-MCP.",
+      "en": "Environmental and science journalist who founded the Brazilian outlet Ambiental Media, which is building its own MCP server, Jor-MCP."
+    }
+  },
+  {
+    "slug": "ulrike-langer",
+    "tag": "Ульріке Лангер",
+    "aliases": [],
+    "name": {
+      "uk": "Ульріке Лангер",
+      "en": "Ulrike Langer"
+    },
+    "role": {
+      "uk": "німецько-американська журналістка, експертка з медійних інновацій",
+      "en": "German-American media innovation journalist",
+      "de": "deutsch-amerikanische Journalistin für Medieninnovation"
+    },
+    "summary": {
+      "uk": "Пише про те, як медіа впроваджують інновації та нові бізнес-моделі; авторка розсилки News Machines про ШІ в редакціях.",
+      "en": "Writes about how media companies innovate and build new business models; author of the News Machines newsletter on AI in newsrooms."
     }
   },
   {

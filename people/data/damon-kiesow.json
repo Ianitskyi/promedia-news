@@ -1,0 +1,64 @@
+{
+ "slug": "damon-kiesow",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Деймон Кізов",
+  "en": "Damon Kiesow"
+ },
+ "sort": {
+  "uk": "Кізов Деймон",
+  "en": "Kiesow Damon"
+ },
+ "role": {
+  "uk": "американський дослідник медіа, професор Школи журналістики Університету Міссурі",
+  "en": "US media scholar, professor at the Missouri School of Journalism",
+  "de": "US-Medienwissenschaftler, Professor an der Missouri School of Journalism"
+ },
+ "summary": {
+  "uk": "Обіймає іменну кафедру Knight з інновацій у журналістиці в Університеті Міссурі; досліджує бізнес-стратегії місцевої журналістики.",
+  "en": "Holds the Knight Chair in Journalism Innovation at the Missouri School of Journalism; works on business strategies for local journalism."
+ },
+ "bio": {
+  "uk": "Деймон Кізов — американський фахівець із цифрових медіа. До Університету Міссурі він був директором із продукту в медіакомпанії McClatchy.\n\n2018 року очолив іменну кафедру Knight із цифрового редагування й продюсування в Школі журналістики Університету Міссурі, 2023 року її перейменували на кафедру Knight з інновацій у журналістиці. Займається тим, як поєднати інформаційні потреби громад і бізнес-стратегії місцевих медіа.\n\nУ прогнозах Nieman Lab на 2026 рік назвав стандарт MCP «RSS для мовних моделей».",
+  "en": "Damon Kiesow is a US digital media specialist. Before joining the University of Missouri he was director of product at McClatchy.\n\nIn 2018 he became the Knight Chair in Digital Editing and Producing at the Missouri School of Journalism, retitled Knight Chair in Journalism Innovation in 2023. His work aligns community information needs with business strategy for local journalism.\n\nIn Nieman Lab's predictions for 2026 he called the MCP standard \"RSS for LLMs\"."
+ },
+ "facts": [
+  [
+   "Університет",
+   "Університет Міссурі"
+  ],
+  [
+   "Кафедра",
+   "Knight Chair in Journalism Innovation"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Missouri School of Journalism: Damon Kiesow",
+   "url": "https://journalism.missouri.edu/?p=65020"
+  },
+  {
+   "title": "Missouri School of Journalism: Kiesow named Knight Chair in Digital Editing and Producing (2018)",
+   "url": "https://journalism.missouri.edu/2018/06/damon-kiesow-named-knight-chair-digital-editing-producing"
+  },
+  {
+   "title": "MU IDSI: Kiesow now Knight Chair in Journalism Innovation (2023)",
+   "url": "https://muidsi.missouri.edu/data-science-innovation-to-advance-journalism"
+  },
+  {
+   "title": "Knight Foundation: Damon Kiesow",
+   "url": "https://knightfoundation.org/employee/damon-kiesow"
+  },
+  {
+   "title": "Nieman Lab: Publishers fight Big Tech with small local language models",
+   "url": "https://www.niemanlab.org/2025/12/publishers-fight-big-tech-with-small-local-language-models/"
+  },
+  {
+   "title": "ПроМедіа: анонс розмови JournalismAI про MCP",
+   "url": "https://news.promedia.report/article/yak-shi-bratyme-novyny-prosto-z-redaktsii-journalismai-provede-rozmovu-10-hrudnia"
+  }
+ ],
+ "updated": "2026-12-03"
+}

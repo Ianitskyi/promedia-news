@@ -1,0 +1,60 @@
+{
+ "slug": "ulrike-langer",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Ульріке Лангер",
+  "en": "Ulrike Langer"
+ },
+ "sort": {
+  "uk": "Лангер Ульріке",
+  "en": "Langer Ulrike"
+ },
+ "role": {
+  "uk": "німецько-американська журналістка, експертка з медійних інновацій",
+  "en": "German-American media innovation journalist",
+  "de": "deutsch-amerikanische Journalistin für Medieninnovation"
+ },
+ "summary": {
+  "uk": "Пише про те, як медіа впроваджують інновації та нові бізнес-моделі; авторка розсилки News Machines про ШІ в редакціях.",
+  "en": "Writes about how media companies innovate and build new business models; author of the News Machines newsletter on AI in newsrooms."
+ },
+ "bio": {
+  "uk": "Ульріке Лангер — німецько-американська журналістка, яка з 2011 року живе в США. Вона позаштатна кореспондентка в США німецького галузевого журналу для видавців Kress Pro.\n\nЩотижня пише двомовну розсилку News Machines про те, як редакції у США й Європі використовують штучний інтелект. Виступала на Європейському видавничому конгресі у Відні, фестивалі b° future у Бонні та фестивалі JournalismAI у Лондоні. Серед авторів прогнозів Nieman Lab на 2026 рік.\n\nУ грудні 2026 року модерує розмову JournalismAI Connect про стандарт MCP і майбутнє журналістики.",
+  "en": "Ulrike Langer is a German-American journalist who has lived in the United States since 2011. She is the freelance US correspondent for Kress Pro, a German trade magazine for publishers.\n\nShe writes News Machines, a weekly bilingual newsletter on how newsrooms in the US and Europe use AI. She has spoken at the European Publishing Congress in Vienna, the b° future festival in Bonn and the JournalismAI Festival in London, and contributed to Nieman Lab's predictions for 2026.\n\nIn December 2026 she moderates a JournalismAI Connect session on MCP and the future of journalism."
+ },
+ "facts": [
+  [
+   "Розсилка",
+   "News Machines"
+  ],
+  [
+   "Живе",
+   "США, з 2011 року"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "JournalismAI Festival 2025: Ulrike Langer",
+   "url": "https://journalismai.info/festival"
+  },
+  {
+   "title": "Ulrike Langer: сайт",
+   "url": "https://ulrikelanger.com/"
+  },
+  {
+   "title": "News Machines",
+   "url": "https://ulrikelanger.com/newsletter"
+  },
+  {
+   "title": "Nieman Lab: Predictions for Journalism 2026",
+   "url": "https://www.niemanlab.org/predictions/"
+  },
+  {
+   "title": "ПроМедіа: анонс розмови JournalismAI про MCP",
+   "url": "https://news.promedia.report/article/yak-shi-bratyme-novyny-prosto-z-redaktsii-journalismai-provede-rozmovu-10-hrudnia"
+  }
+ ],
+ "updated": "2026-12-03"
+}

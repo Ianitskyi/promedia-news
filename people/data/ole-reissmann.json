@@ -1,0 +1,72 @@
+{
+ "slug": "ole-reissmann",
+ "group": "intl",
+ "country": "Німеччина",
+ "kind": "other",
+ "name": {
+  "uk": "Оле Райссманн",
+  "en": "Ole Reissmann"
+ },
+ "sort": {
+  "uk": "Райссманн Оле",
+  "en": "Reissmann Ole"
+ },
+ "aliases": [
+  "Ole Reißmann",
+  "Оле Райсман"
+ ],
+ "role": {
+  "uk": "директор зі штучного інтелекту журналу DER SPIEGEL",
+  "en": "AI Director at DER SPIEGEL",
+  "de": "Director AI beim SPIEGEL"
+ },
+ "summary": {
+  "uk": "Із січня 2024 року очолює напрям штучного інтелекту в медіагрупі SPIEGEL у Гамбурзі.",
+  "en": "Head of artificial intelligence at the SPIEGEL Group in Hamburg since January 2024."
+ },
+ "bio": {
+  "uk": "Оле Райссманн вивчав політологію в Бременському університеті й журналістику в Гамбурзькій медійній школі. 2007 року прийшов у DER SPIEGEL стажером.\n\nУ журналі він запускав подкасти, застосунки й розсилки, заснував молодіжний сайт bento, керував аудіонапрямом. Із січня 2024 року — директор зі штучного інтелекту медіагрупи SPIEGEL. Веде розсилку про ШІ й журналістику THEFUTURE.\n\nУ грудні 2026 року виступає на розмові JournalismAI Connect про стандарт MCP і майбутнє журналістики.",
+  "en": "Ole Reissmann studied political science at the University of Bremen and journalism at the Hamburg Media School. He joined DER SPIEGEL as an intern in 2007.\n\nAt the magazine he launched podcasts, apps and newsletters, founded the youth site bento and led the audio team. Since January 2024 he has been Director AI of the SPIEGEL Group. He writes THEFUTURE, a newsletter on AI and journalism.\n\nIn December 2026 he speaks at a JournalismAI Connect session on MCP and the future of journalism."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "DER SPIEGEL"
+  ],
+  [
+   "Посада",
+   "директор зі штучного інтелекту"
+  ],
+  [
+   "Місто",
+   "Гамбург"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "WAN-IFRA: Ole Reissmann",
+   "url": "https://wan-ifra.org/event_speakers/ole-reissmann/"
+  },
+  {
+   "title": "Heinrich-Böll-Stiftung: Ole Reißmann",
+   "url": "https://www.boell.de/de/node/78245"
+  },
+  {
+   "title": "1E9: Ole Reissmann, Managing Editor, Spiegel Online",
+   "url": "https://original.1e9.community/t/ole-reissmann-managing-editor-spiegel-online/1279"
+  },
+  {
+   "title": "turi2: «Spiegel» macht Ole Reißmann zum KI-Experten",
+   "url": "https://www.turi2.de/aktuell/spiegel-macht-ole-reissmann-zum-ki-experten/"
+  },
+  {
+   "title": "Nieman Lab: To compete with machines, we become more human",
+   "url": "https://www.niemanlab.org/2025/12/to-compete-with-machines-we-become-more-human/"
+  },
+  {
+   "title": "ПроМедіа: анонс розмови JournalismAI про MCP",
+   "url": "https://news.promedia.report/article/yak-shi-bratyme-novyny-prosto-z-redaktsii-journalismai-provede-rozmovu-10-hrudnia"
+  }
+ ],
+ "updated": "2026-12-03"
+}
