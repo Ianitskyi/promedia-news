@@ -68,5 +68,17 @@ for (const f of files) {
   d1(sqlFile, true);
   const row = d1(`SELECT id, publication_status FROM projects WHERE slug = ${q(p.slug)}`)[0];
   if (!row || row.publication_status !== 'published') throw Error('Insert not verified for ' + p.slug);
+  // Готові переклади німецькою, польською й французькою (2026-12-03): якщо картка їх містить, записуємо одразу,
+  // щоб не чекати автоперекладу. <lang>_translated_at = зараз, тож автопереклад цю картку не чіпає.
+  for (const [L, Suf] of [['de', 'De'], ['pl', 'Pl'], ['fr', 'Fr']]) {
+    if (!p['title' + Suf]) continue;
+    const cols = ['title', 'excerpt', 'body_md', 'work_md', 'results_md', 'period_label', 'partner', 'donor'];
+    const keys = ['title', 'excerpt', 'bodyMd', 'workMd', 'resultsMd', 'periodLabel', 'partner', 'donor'];
+    const sets = cols.map((c, i) => `${c}_${L} = ${q(p[keys[i] + Suf])}`).join(', ');
+    const file = join(mkdtempSync(join(tmpdir(), 'sql-')), `lang-${L}.sql`);
+    writeFileSync(file, `UPDATE projects SET ${sets}, ${L}_translated_at = ${qs(new Date().toISOString())} WHERE slug = ${q(p.slug)};`);
+    d1(file, true);
+    console.log(`  + ${L} translation for ${p.slug}.`);
+  }
   console.log(`Published project ${p.slug} (id ${row.id}).`);
 }
