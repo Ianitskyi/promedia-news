@@ -6311,12 +6311,12 @@ export const PEOPLE = [
       "en": "Celeste Headlee"
     },
     "role": {
-      "uk": "журналістка, викладачка Університету штату Морган",
-      "en": "journalist, faculty member at Morgan State University",
-      "de": "Journalistin, Dozentin an der Morgan State University"
+      "uk": "журналістка, доцентка Університету штату Морган",
+      "en": "journalist, assistant professor at Morgan State University",
+      "de": "Journalistin, Assistenzprofessorin an der Morgan State University"
     },
     "summary": {
-      "uk": "Американська журналістка, викладачка Школи глобальної журналістики та комунікацій Університету штату Морган.",
+      "uk": "Американська журналістка, доцентка Школи глобальної журналістики та комунікацій Університету штату Морган.",
       "en": "American journalist, faculty member at Morgan State University's School of Global Journalism and Communication."
     }
   },
@@ -6346,12 +6346,12 @@ export const PEOPLE = [
       "en": "Sam Mintz"
     },
     "role": {
-      "uk": "засновник і редактор Brookline.News",
+      "uk": "редактор-засновник Brookline.News",
       "en": "founding editor of Brookline.News",
       "de": "Gründungsredakteur von Brookline.News"
     },
     "summary": {
-      "uk": "Американський журналіст, засновник і редактор невеликого некомерційного видання Brookline.News.",
+      "uk": "Американський журналіст, редактор-засновник невеликого некомерційного видання Brookline.News.",
       "en": "American journalist, founding editor of the small nonprofit outlet Brookline.News."
     }
   },
