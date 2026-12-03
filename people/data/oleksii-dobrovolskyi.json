@@ -1,0 +1,53 @@
+{
+  "slug": "oleksii-dobrovolskyi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "memorial": true,
+  "life": "† 2026",
+  "name": {
+    "uk": "Олексій Добровольський",
+    "en": "Oleksii Dobrovolskyi"
+  },
+  "sort": {
+    "uk": "Добровольський Олексій",
+    "en": "Dobrovolskyi Oleksii"
+  },
+  "role": {
+    "uk": "звукорежисер ТСН («1+1»), військовий",
+    "en": "Sound engineer at TSN (1+1), soldier",
+    "de": "Tontechniker bei TSN (1+1), Soldat"
+  },
+  "summary": {
+    "uk": "Звукорежисер служби новин ТСН з 1998 року, з липня 2025 року служив в «Азові». Загинув 30 листопада 2026 року на Добропільському напрямку.",
+    "en": "Sound engineer at the TSN news service from 1998; served with Azov from July 2025. Killed on 30 November 2026 in the Dobropillia direction."
+  },
+  "bio": {
+    "uk": "Олексій Добровольський прийшов до медіагрупи 1+1 media в лютому 1998 року — за словами колег, фактично від перших років служби новин ТСН — і понад 27 років працював звукорежисером у команді новин. Колеги згадують його як відповідальну, уважну й чуйну людину, справжнього майстра своєї справи.\n\nУ липні 2025 року пішов до війська: служив водієм-електриком у 12-й бригаді спеціального призначення «Азов» Національної гвардії України. Загинув 30 листопада 2026 року на Добропільському напрямку в Донецькій області. Йому було 53 роки. У нього залишилися дружина та двоє дітей.",
+    "en": "Oleksii Dobrovolskyi joined the 1+1 media group in February 1998 — according to colleagues, practically from the first years of the TSN news service — and worked as a sound engineer on the news team for more than 27 years. Colleagues remember him as a responsible, attentive and caring person, a true master of his craft.\n\nIn July 2025 he joined the army, serving as a driver-electrician in the 12th Special Purpose Brigade Azov of Ukraine's National Guard. He was killed on 30 November 2026 in the Dobropillia direction in Donetsk region, aged 53. He is survived by his wife and two children."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "ТСН, 1+1 media (з 1998 року)"
+    ],
+    [
+      "Служба",
+      "12-та бригада спеціального призначення «Азов» НГУ (з липня 2025 року)"
+    ]
+  ],
+  "photo": {
+    "article": "zvukorezhyser-tsn-yakyi-pratsiuvav-na-1-1-z-1998-roku-zahynuv-na-fronti"
+  },
+  "sources": [
+    {
+      "title": "ТСН: На фронті загинув звукорежисер ТСН Олексій Добровольський",
+      "url": "https://tsn.ua/ukrayina/na-fronti-zahynuv-zvukorezyser-tsn-oleksiy-dobrovolskyy-3233999.html"
+    },
+    {
+      "title": "«Детектор медіа»: На війні загинув звукорежисер ТСН Олексій Добровольський",
+      "url": "https://detector.media/infospace/article/254460/2026-12-03-na-viyni-zagynuv-zvukorezhyser-tsn-oleksiy-dobrovolskyy/"
+    }
+  ],
+  "updated": "2026-12-03"
+}

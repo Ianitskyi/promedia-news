@@ -5351,6 +5351,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksii-dobrovolskyi",
+    "tag": "Олексій Добровольський",
+    "aliases": [],
+    "name": {
+      "uk": "Олексій Добровольський",
+      "en": "Oleksii Dobrovolskyi"
+    },
+    "role": {
+      "uk": "звукорежисер ТСН («1+1»), військовий",
+      "en": "Sound engineer at TSN (1+1), soldier",
+      "de": "Tontechniker bei TSN (1+1), Soldat"
+    },
+    "summary": {
+      "uk": "Звукорежисер служби новин ТСН з 1998 року, з липня 2025 року служив в «Азові». Загинув 30 листопада 2026 року на Добропільському напрямку.",
+      "en": "Sound engineer at the TSN news service from 1998; served with Azov from July 2025. Killed on 30 November 2026 in the Dobropillia direction."
+    }
+  },
+  {
     "slug": "oleksii-tkachenko",
     "tag": "Олексій Ткаченко",
     "aliases": [
