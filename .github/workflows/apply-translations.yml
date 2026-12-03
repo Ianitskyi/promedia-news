@@ -14,8 +14,11 @@ on:
 permissions:
   contents: read
 
+# Окрема черга (03.12.2026): у спільній черзі з публікацією новин очікувальний запуск перекладів
+# скасовував очікувальну публікацію (і навпаки). Новіший запуск цього ж воркфлоу застосовує всі переклади,
+# тож скасування старішого тут нічого не губить.
 concurrency:
-  group: promedia-production-d1-schema
+  group: promedia-apply-translations
   cancel-in-progress: false
 
 jobs:

@@ -22,9 +22,12 @@ on:
 
 permissions:
   contents: read
+  actions: read
 
+# Окрема черга (03.12.2026): спільна черга promedia-production-d1-schema тримає лише один очікувальний
+# запуск, і запуски інших воркфлоу (переклади, проєкти) скасовували публікацію новин.
 concurrency:
-  group: promedia-production-d1-schema
+  group: promedia-publish-articles
   cancel-in-progress: false
 
 jobs:
@@ -36,6 +39,8 @@ jobs:
       # Scheduled runs do real work only when an article's "publishAt" fell within the last hour.
       - name: Check for articles due now
         id: due
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           if [ "${{ github.event_name }}" != "schedule" ]; then echo "run=true" >> "$GITHUB_OUTPUT"; exit 0; fi
           node -e '
@@ -46,6 +51,20 @@ jobs:
             });
             fs.appendFileSync(process.env.GITHUB_OUTPUT, "run=" + due + "\n");
           '
+          # Наздоганяння (03.12.2026): запуск після пушу можуть скасувати в спільній черзі
+          # (promedia-production-d1-schema тримає лише один очікувальний запуск). Якщо з останнього
+          # успішного запуску (будь-якого: кожен успішний запуск означає, що все до його коміту вже
+          # опубліковано) змінилися новини — публікуємо зараз. Якщо GitHub API не відповів — теж публікуємо.
+          if ! grep -q "run=true" "$GITHUB_OUTPUT"; then
+            base=$(gh api "repos/${{ github.repository }}/actions/workflows/publish-articles.yml/runs?status=completed&branch=main&per_page=30" \
+              --jq '[.workflow_runs[] | select(.conclusion != "cancelled" and .conclusion != "skipped")][0].head_sha // empty' || true)
+            if [ -n "$base" ] && [ "$base" != "${{ github.sha }}" ]; then
+              changed=$(gh api "repos/${{ github.repository }}/compare/$base...${{ github.sha }}" \
+                --jq '[.files[]?.filename | select(startswith("content/articles/") or . == "content/related-media.json" or . == "scripts/publish-article-from-json.mjs")] | length' || echo 1)
+              echo "Changed since last publish ($base): $changed"
+              if [ "${changed:-0}" -gt 0 ]; then echo "run=true" >> "$GITHUB_OUTPUT"; fi
+            fi
+          fi
           # Андрій погодив новину кнопкою на сторінці перегляду (handoff 61) — випускаємо її в найближчий запуск.
           if ! grep -q "run=true" "$GITHUB_OUTPUT"; then
             ready=$(curl -fsS --max-time 20 https://news.promedia.report/api/approvals/ready | node -e 'let s="";process.stdin.on("data",d=>s+=d).on("end",()=>{try{console.log(JSON.parse(s).count||0)}catch{console.log(0)}})' || echo 0)
