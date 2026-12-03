@@ -6,7 +6,7 @@ import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261203ex";
+const ASSET_V = "20261203tm";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1402,6 +1402,7 @@ ${footer(lang)}
 <script defer src="/js/promedia-story-share.js?v=${ASSET_V}"></script>
 <script defer src="/js/promedia-gallery.js?v=${ASSET_V}"></script>
 <script defer src="/js/promedia-live-media.js?v=${ASSET_V}"></script>
+<script defer src="/js/promedia-time.js?v=${ASSET_V}"></script>
 <script defer src="/js/promedia-global-shell.js"></script>
 </body>
 </html>`;
@@ -1415,6 +1416,23 @@ function formatDate(dateStr, lang) {
   const d = new Date(dateStr);
   if (isNaN(d.getTime())) return "";
   return new Intl.DateTimeFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "fr" ? "fr-FR" : "uk-UA", { day: "2-digit", month: "2-digit", year: "numeric", timeZone: "Europe/Kyiv" }).format(d);
+}
+
+// Час публікації (рішення Андрія Яніцького, 03.12.2026): сервер пише київський час як
+// запасний варіант, а /js/promedia-time.js перераховує його в пояс читача.
+// mode: "feed" (картки, головна), "list" (список заголовків із підписами днів), "article".
+function formatDateTimeKyiv(dateStr, lang) {
+  const date = formatDate(dateStr, lang);
+  if (!date) return "";
+  const d = new Date(dateStr);
+  const time = new Intl.DateTimeFormat("uk-UA", { hour: "2-digit", minute: "2-digit", hourCycle: "h23", timeZone: "Europe/Kyiv" }).format(d);
+  return `${date}, ${time}`;
+}
+
+export function timeTag(dateStr, lang, mode = "feed") {
+  const text = formatDateTimeKyiv(dateStr, lang);
+  if (!text) return "";
+  return `<time datetime="${escapeHtml(new Date(dateStr).toISOString())}" data-pm-time="${mode}">${escapeHtml(text)}</time>`;
 }
 
 // Owner decision (2026-11-17): hide the view counter for the first 24 hours after
@@ -1467,10 +1485,10 @@ function listenPlayer(article, lang) {
   return `<div class="article-listen"><p class="article-listen-title"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="m10 8.5 5.5 3.5-5.5 3.5z" fill="currentColor"/></svg>${LISTEN_LABEL[lang]} · ${entry.minutes} ${MINUTES[lang]}</p><audio controls preload="none" src="${escapeHtml(entry.file)}"></audio><p class="article-listen-note">${LISTEN_NOTE[lang]}</p></div>`;
 }
 
-function articleMeta(article, lang, now = Date.now()) {
+function articleMeta(article, lang, now = Date.now(), timeMode = "feed") {
   let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}
   const series = seriesBadge(tags, lang);
-  return `<div class="article-meta"><p class="article-date">${escapeHtml(formatDate(article.published_at, lang))}${series ? ` ${series}` : ""}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
+  return `<div class="article-meta"><p class="article-date">${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
 }
 
 function articleViews(article, lang, now = Date.now()) {
@@ -1821,14 +1839,14 @@ const LEAD_RUBRICS = {
   "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia", fr: "Déclarations" }
 };
 
-function leadMeta(article, lang) {
+function leadMeta(article, lang, timeMode = "feed") {
   const tags = JSON.parse(article.tags || "[]");
   const key = tags.includes("Пресреліз") ? "Пресреліз" : tags.includes("Анонс") ? "Анонс" : tags.find(t => LEAD_RUBRICS[t]);
   const kind = key === "Пресреліз" ? " feed-lead-rubric--press" : key === "Анонс" ? " feed-lead-rubric--announce" : key && key !== "Новини" ? " feed-lead-rubric--alt" : "";
   const rubric = key ? `<span class="feed-lead-rubric${kind}">${escapeHtml(pick(LEAD_RUBRICS[key], lang))}</span> · ` : "";
   const exclusive = isExclusive(tags) ? `<span class="feed-lead-exclusive">${escapeHtml(tagLabel("Ексклюзив", lang))}</span> · ` : "";
   const series = seriesBadge(tags, lang);
-  return `<p class="feed-lead-meta">${exclusive}${rubric}${escapeHtml(formatDate(article.published_at, lang))}${series ? ` ${series}` : ""}</p>`;
+  return `<p class="feed-lead-meta">${exclusive}${rubric}${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>`;
 }
 
 // Блок угорі стрічки — такий самий, як на promedia.report.
@@ -1857,7 +1875,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
     const c = frontPage && a.card_style === "hero" && !articleCoverMetadata(a, lang).hideMobile ? articleCover(a, lang) : "";
     return c ? `<a class="feed-lead-item-photo" href="${href(a)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(c)}" alt=""${articleFocalStyle(a, lang, "feed")} loading="lazy" /></a>` : "";
   };
-  const item = (a, extra) => { const photo = itemPhoto(a); return `<li class="feed-lead-item${a.is_important ? " feed-lead-item--important" : ""}${isPinned(a) ? " feed-lead-item--pinned" : ""}${photo ? " feed-lead-item--photo" : ""}${extra}">${pinMark(a)}${photo}${leadMeta(a, lang)}<a href="${href(a)}">${escapeHtml(articleTitle(a, lang))}</a></li>`; };
+  const item = (a, extra) => { const photo = itemPhoto(a); return `<li class="feed-lead-item${a.is_important ? " feed-lead-item--important" : ""}${isPinned(a) ? " feed-lead-item--pinned" : ""}${photo ? " feed-lead-item--photo" : ""}${extra}">${pinMark(a)}${photo}${leadMeta(a, lang, isPinned(a) || isTop ? "feed" : "list")}<a href="${href(a)}">${escapeHtml(articleTitle(a, lang))}</a></li>`; };
   const newer = side.filter(isNewer);
   const newerBlock = newer.length ? `<aside class="feed-lead-newer" aria-label="${escapeHtml(pick(LEAD_SIDE_LABEL, lang))}">
       <ol class="feed-lead-list">${newer.map(a => item(a, "")).join("")}</ol>
@@ -2035,7 +2053,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   <div class="article-main">
   <p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
   <h1>${escapeHtml(title)}</h1>
-  ${articleMeta(article, lang).replace('<p class="article-date">', `<p class="article-date">${rubricTags.length ? rubricTags.map(t => `<a class="article-rubric${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join(" · ") + " · " : ""}`)}
+  ${articleMeta(article, lang, Date.now(), "article").replace('<p class="article-date">', `<p class="article-date">${rubricTags.length ? rubricTags.map(t => `<a class="article-rubric${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join(" · ") + " · " : ""}`)}
   ${articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl, coverFocus: coverFocusPoint(article, lang) })}
   ${cover}
   ${listenPlayer(article, lang)}
