@@ -51,6 +51,12 @@ const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
   "Різдвяні історії": "Christmas stories",
+  "Різдвяні історії 1/6": "Christmas stories 1/6",
+  "Різдвяні історії 2/6": "Christmas stories 2/6",
+  "Різдвяні історії 3/6": "Christmas stories 3/6",
+  "Різдвяні історії 4/6": "Christmas stories 4/6",
+  "Різдвяні історії 5/6": "Christmas stories 5/6",
+  "Різдвяні історії 6/6": "Christmas stories 6/6",
   "Південна Корея": "South Korea", "цензура": "censorship",
   "Нова пошта": "Nova Poshta", "торговельні марки": "trademarks", "брендинг": "branding",
   "дипфейки": "deepfakes",
@@ -357,6 +363,12 @@ const TAG_LABELS_EN = {
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
   "Різдвяні історії": "Milad hikâyeleri",
+  "Різдвяні історії 1/6": "Milad hikâyeleri 1/6",
+  "Різдвяні історії 2/6": "Milad hikâyeleri 2/6",
+  "Різдвяні історії 3/6": "Milad hikâyeleri 3/6",
+  "Різдвяні історії 4/6": "Milad hikâyeleri 4/6",
+  "Різдвяні історії 5/6": "Milad hikâyeleri 5/6",
+  "Різдвяні історії 6/6": "Milad hikâyeleri 6/6",
   "Південна Корея": "Cenübiy Koreya", "цензура": "tsenzura",
   "Нова пошта": "Nova Poşta", "торговельні марки": "ticaret markaları", "брендинг": "brending",
   "дипфейки": "dipfeykler",
@@ -634,6 +646,12 @@ const TAG_LABELS_CRH = {
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
   "Різдвяні історії": "Weihnachtsgeschichten",
+  "Різдвяні історії 1/6": "Weihnachtsgeschichten 1/6",
+  "Різдвяні історії 2/6": "Weihnachtsgeschichten 2/6",
+  "Різдвяні історії 3/6": "Weihnachtsgeschichten 3/6",
+  "Різдвяні історії 4/6": "Weihnachtsgeschichten 4/6",
+  "Різдвяні історії 5/6": "Weihnachtsgeschichten 5/6",
+  "Різдвяні історії 6/6": "Weihnachtsgeschichten 6/6",
   "Південна Корея": "Südkorea", "цензура": "Zensur",
   "Нова пошта": "Nova Poshta", "торговельні марки": "Marken", "брендинг": "Branding",
   "дипфейки": "Deepfakes",
@@ -759,6 +777,12 @@ const TAG_LABELS_DE = {
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
   "Різдвяні історії": "Historie świąteczne",
+  "Різдвяні історії 1/6": "Historie świąteczne 1/6",
+  "Різдвяні історії 2/6": "Historie świąteczne 2/6",
+  "Різдвяні історії 3/6": "Historie świąteczne 3/6",
+  "Різдвяні історії 4/6": "Historie świąteczne 4/6",
+  "Різдвяні історії 5/6": "Historie świąteczne 5/6",
+  "Різдвяні історії 6/6": "Historie świąteczne 6/6",
   "Південна Корея": "Korea Południowa", "цензура": "cenzura",
   "Нова пошта": "Nova Post", "торговельні марки": "znaki towarowe", "брендинг": "branding",
   "дипфейки": "deepfake'i",
@@ -845,6 +869,12 @@ const TAG_LABELS_PL = {
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
   "Різдвяні історії": "Histoires de Noël",
+  "Різдвяні історії 1/6": "Histoires de Noël 1/6",
+  "Різдвяні історії 2/6": "Histoires de Noël 2/6",
+  "Різдвяні історії 3/6": "Histoires de Noël 3/6",
+  "Різдвяні історії 4/6": "Histoires de Noël 4/6",
+  "Різдвяні історії 5/6": "Histoires de Noël 5/6",
+  "Різдвяні історії 6/6": "Histoires de Noël 6/6",
   "Південна Корея": "Corée du Sud", "цензура": "censure",
   "Нова пошта": "Nova Poshta", "торговельні марки": "marques", "брендинг": "image de marque",
   "дипфейки": "deepfakes",

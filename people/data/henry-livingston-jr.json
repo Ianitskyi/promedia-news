@@ -1,0 +1,50 @@
+{
+  "slug": "henry-livingston-jr",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Генрі Лівінгстон-молодший",
+    "en": "Henry Livingston Jr."
+  },
+  "sort": {
+    "uk": "Лівінгстон-молодший Генрі",
+    "en": "Livingston Henry Jr."
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський військовий, землемір і поет-аматор (1748–1828)",
+    "en": "American soldier, surveyor and amateur poet (1748–1828)"
+  },
+  "summary": {
+    "uk": "Американський військовий, землемір і поет-аматор із долини Гудзону, якого нащадки вважають справжнім автором вірша «Візит святого Миколая».",
+    "en": "American soldier, surveyor and amateur poet from the Hudson Valley whom his descendants consider the true author of A Visit from St. Nicholas."
+  },
+  "bio": {
+    "uk": "Генрі Лівінгстон-молодший (1748–1828) — американський військовий, землемір і поет-аматор із долини Гудзону в штаті Нью-Йорк. Його нащадки стверджують, що саме він, а не Клемент Кларк Мур, написав вірш «Візит святого Миколая», надрукований анонімно 1823 року. Документальних доказів його авторства не збереглося; водночас, як пише енциклопедія Britannica, комп'ютерний аналіз тексту на початку XXI століття показав, що вірш більше схожий на поезію Лівінгстона, ніж Мура.",
+    "en": "Henry Livingston Jr. (1748–1828) was an American soldier, surveyor and amateur poet from the Hudson Valley in New York. His descendants claim that he, not Clement Clarke Moore, wrote A Visit from St. Nicholas, published anonymously in 1823. No documentary proof of his authorship survives; however, according to Encyclopaedia Britannica, computer-aided analysis in the early 21st century found the poem closer to Livingston's verse than to Moore's."
+  },
+  "facts": [
+    [
+      "Відомий як",
+      "імовірний автор вірша «Візит святого Миколая»"
+    ],
+    [
+      "Роки життя",
+      "1748–1828"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Henry Livingston"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Encyclopaedia Britannica: A Visit from St. Nicholas",
+      "url": "https://www.britannica.com/topic/A-Visit-from-St-Nicholas"
+    }
+  ],
+  "updated": "2026-12-03"
+}

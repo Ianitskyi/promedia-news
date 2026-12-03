@@ -1,0 +1,58 @@
+{
+  "slug": "clement-clarke-moore",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Клемент Кларк Мур",
+    "en": "Clement Clarke Moore"
+  },
+  "sort": {
+    "uk": "Мур Клемент Кларк",
+    "en": "Moore Clement Clarke"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський письменник і науковець (1779–1863)",
+    "en": "American writer and scholar (1779–1863)"
+  },
+  "summary": {
+    "uk": "Американський письменник, біблеїст і професор нью-йоркської Загальної теологічної семінарії, якому приписують вірш «Візит святого Миколая».",
+    "en": "American writer, biblical scholar and professor at New York's General Theological Seminary, credited with the poem A Visit from St. Nicholas."
+  },
+  "bio": {
+    "uk": "Клемент Кларк Мур (1779–1863) — американський письменник і науковець. Навчався в Колумбійському коледжі, уклав словник івриту (1809), у 1821–1850 роках викладав у Загальній теологічній семінарії в Нью-Йорку. Йому приписують вірш «Візит святого Миколая», який 23 грудня 1823 року анонімно надрукувала газета Troy Sentinel. Під його іменем вірш уперше вийшов 1837 року, а сам Мур включив його до збірки «Вірші» 1844 року. Нащадки поета Генрі Лівінгстона-молодшого оскаржують це авторство.",
+    "en": "Clement Clarke Moore (1779–1863) was an American writer and scholar. He studied at Columbia College, compiled a Hebrew lexicon (1809) and taught at the General Theological Seminary in New York in 1821–1850. He is credited with A Visit from St. Nicholas, published anonymously by the Troy Sentinel on 23 December 1823. The poem first appeared under his name in 1837, and Moore included it in his collection Poems in 1844. Descendants of the poet Henry Livingston Jr. dispute his authorship."
+  },
+  "facts": [
+    [
+      "Відомий як",
+      "автор вірша «Візит святого Миколая» (1823)"
+    ],
+    [
+      "Роки життя",
+      "1779–1863"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Clement Clarke Moore"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Poets.org: Clement Clarke Moore",
+      "url": "https://poets.org/poet/clement-clarke-moore"
+    },
+    {
+      "title": "Encyclopaedia Britannica: A Visit from St. Nicholas",
+      "url": "https://www.britannica.com/topic/A-Visit-from-St-Nicholas"
+    },
+    {
+      "title": "Library of Congress Blog: A Visit from Santa…Who You Might Not Recognize",
+      "url": "https://blogs.loc.gov/loc/2020/12/a-visit-from-santa-who-you-might-not-recognize/"
+    }
+  ],
+  "updated": "2026-12-03"
+}

@@ -1676,6 +1676,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "henry-livingston-jr",
+    "tag": "Генрі Лівінгстон-молодший",
+    "aliases": [],
+    "name": {
+      "uk": "Генрі Лівінгстон-молодший",
+      "en": "Henry Livingston Jr."
+    },
+    "role": {
+      "uk": "американський військовий, землемір і поет-аматор (1748–1828)",
+      "en": "American soldier, surveyor and amateur poet (1748–1828)"
+    },
+    "summary": {
+      "uk": "Американський військовий, землемір і поет-аматор із долини Гудзону, якого нащадки вважають справжнім автором вірша «Візит святого Миколая».",
+      "en": "American soldier, surveyor and amateur poet from the Hudson Valley whom his descendants consider the true author of A Visit from St. Nicholas."
+    }
+  },
+  {
     "slug": "heorhii-gongadze",
     "tag": "Георгій Ґонґадзе",
     "aliases": [
@@ -3647,6 +3664,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один із «Кембриджської п'ятірки», що шпигувала на СРСР; працював кореспондентом The Times в Іспанії, а згодом — The Observer і The Economist у Бейруті.",
       "en": "Member of the Cambridge Five who spied for the USSR; worked as a correspondent for The Times in Spain and later for The Observer and The Economist in Beirut."
+    }
+  },
+  {
+    "slug": "clement-clarke-moore",
+    "tag": "Клемент Кларк Мур",
+    "aliases": [],
+    "name": {
+      "uk": "Клемент Кларк Мур",
+      "en": "Clement Clarke Moore"
+    },
+    "role": {
+      "uk": "американський письменник і науковець (1779–1863)",
+      "en": "American writer and scholar (1779–1863)"
+    },
+    "summary": {
+      "uk": "Американський письменник, біблеїст і професор нью-йоркської Загальної теологічної семінарії, якому приписують вірш «Візит святого Миколая».",
+      "en": "American writer, biblical scholar and professor at New York's General Theological Seminary, credited with the poem A Visit from St. Nicholas."
     }
   },
   {
