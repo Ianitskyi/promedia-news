@@ -1,0 +1,39 @@
+{
+  "slug": "liz-kelly-nelson",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Ліз Келлі Нельсон",
+    "en": "Liz Kelly Nelson"
+  },
+  "sort": {
+    "uk": "Нельсон Ліз Келлі",
+    "en": "Nelson Liz Kelly"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновниця Project C, співзасновниця Independent Journalism Atlas",
+    "en": "founder of Project C, co-founder of the Independent Journalism Atlas",
+    "de": "Gründerin von Project C, Mitgründerin des Independent Journalism Atlas"
+  },
+  "summary": {
+    "uk": "Медійна підприємниця, засновниця Project C і співзасновниця Independent Journalism Atlas.",
+    "en": "Media entrepreneur, founder of Project C and co-founder of the Independent Journalism Atlas."
+  },
+  "bio": {
+    "uk": "Ліз Келлі Нельсон — медійна підприємниця, засновниця Project C і співзасновниця Independent Journalism Atlas.\n\nУ добірці прогнозів Nieman Lab на 2027 рік пані Ліз виступила проти спроб «сертифікувати» новинних креаторів: на її думку, вирішувати, хто є надійним джерелом, не мають ні уряд, ні партія, ні платформа. Натомість вона пропонує чотири запитання до будь-якого джерела: хто його фінансує, яку позицію займає, на що спирається і як виправляє помилки.",
+    "en": "Liz Kelly Nelson is a media entrepreneur, founder of Project C and co-founder of the Independent Journalism Atlas.\n\nIn Nieman Lab's predictions for 2027 she argued against efforts to credential news creators: no government, party or platform should decide who is a credible source. She proposes four questions for any source: who funds it, where it stands, how it sources its claims and how it handles mistakes."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Everyone will try to credential news creators in 2027. Nobody should.",
+      "url": "https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/"
+    },
+    {
+      "title": "ProMedia: Чого медійникам чекати у 2027 році? Перші прогнози Nieman Lab",
+      "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
+    }
+  ],
+  "updated": "2026-12-03"
+}

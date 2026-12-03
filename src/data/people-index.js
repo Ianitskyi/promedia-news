@@ -2265,6 +2265,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "gina-chua",
+    "tag": "Джина Чуа",
+    "aliases": [],
+    "name": {
+      "uk": "Джина Чуа",
+      "en": "Gina Chua"
+    },
+    "role": {
+      "uk": "виконавча директорка Центру майбутнього журналістики Tow-Knight (CUNY)",
+      "en": "executive director of the Tow-Knight Center for Journalism Futures (CUNY)",
+      "de": "Geschäftsführerin des Tow-Knight Center for Journalism Futures (CUNY)"
+    },
+    "summary": {
+      "uk": "Медійна менеджерка й редакторка, виконавча директорка Центру майбутнього журналістики Tow-Knight при Вищій школі журналістики Ньюмарка Міського університету Нью-Йорка.",
+      "en": "Media executive and editor, executive director of the Tow-Knight Center for Journalism Futures at the Craig Newmark Graduate School of Journalism, CUNY."
+    }
+  },
+  {
     "slug": "jodie-ginsberg",
     "tag": "Джоді Гінзберг",
     "aliases": [
@@ -3864,6 +3882,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Працювала в EFE, Bloomberg TV, CNN+ і TVE; після заручин із принцом Філіпе залишила журналістику, з 2014 року — королева Іспанії.",
       "en": "Worked for EFE, Bloomberg TV, CNN+ and TVE; left journalism after her engagement to Prince Felipe and has been Queen of Spain since 2014."
+    }
+  },
+  {
+    "slug": "liz-kelly-nelson",
+    "tag": "Ліз Келлі Нельсон",
+    "aliases": [],
+    "name": {
+      "uk": "Ліз Келлі Нельсон",
+      "en": "Liz Kelly Nelson"
+    },
+    "role": {
+      "uk": "засновниця Project C, співзасновниця Independent Journalism Atlas",
+      "en": "founder of Project C, co-founder of the Independent Journalism Atlas",
+      "de": "Gründerin von Project C, Mitgründerin des Independent Journalism Atlas"
+    },
+    "summary": {
+      "uk": "Медійна підприємниця, засновниця Project C і співзасновниця Independent Journalism Atlas.",
+      "en": "Media entrepreneur, founder of Project C and co-founder of the Independent Journalism Atlas."
     }
   },
   {
@@ -5996,6 +6032,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "robin-kwong",
+    "tag": "Робін Квонг",
+    "aliases": [],
+    "name": {
+      "uk": "Робін Квонг",
+      "en": "Robin Kwong"
+    },
+    "role": {
+      "uk": "співзасновник Contemporary Narratives Lab, стипендіат Шоренстайн-центру",
+      "en": "co-founder of Contemporary Narratives Lab, Shorenstein Center fellow",
+      "de": "Mitgründer von Contemporary Narratives Lab, Fellow am Shorenstein Center"
+    },
+    "summary": {
+      "uk": "Журналіст і дослідник медійних інновацій, співзасновник Contemporary Narratives Lab і стипендіат Шоренстайн-центру Гарвардської школи державного управління імені Кеннеді.",
+      "en": "Journalist and media innovation researcher, co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center at Harvard Kennedy School."
+    }
+  },
+  {
     "slug": "roger-fenton",
     "tag": "Роджер Фентон",
     "aliases": [],
@@ -6249,6 +6303,24 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "celeste-headlee",
+    "tag": "Селеста Гедлі",
+    "aliases": [],
+    "name": {
+      "uk": "Селеста Гедлі",
+      "en": "Celeste Headlee"
+    },
+    "role": {
+      "uk": "журналістка, викладачка Університету штату Морган",
+      "en": "journalist, faculty member at Morgan State University",
+      "de": "Journalistin, Dozentin an der Morgan State University"
+    },
+    "summary": {
+      "uk": "Американська журналістка, викладачка Школи глобальної журналістики та комунікацій Університету штату Морган.",
+      "en": "American journalist, faculty member at Morgan State University's School of Global Journalism and Communication."
+    }
+  },
+  {
     "slug": "sam-cunningham",
     "tag": "Сем Каннінгем",
     "aliases": [],
@@ -6263,6 +6335,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст-фрилансер, автор репортажу WIRED про людей, які шукають допомоги через нав'язливе спілкування з чат-ботами.",
       "en": "Freelance journalist who wrote a WIRED report on people seeking help for compulsive chatbot use."
+    }
+  },
+  {
+    "slug": "sam-mintz",
+    "tag": "Сем Мінц",
+    "aliases": [],
+    "name": {
+      "uk": "Сем Мінц",
+      "en": "Sam Mintz"
+    },
+    "role": {
+      "uk": "засновник і редактор Brookline.News",
+      "en": "founding editor of Brookline.News",
+      "de": "Gründungsredakteur von Brookline.News"
+    },
+    "summary": {
+      "uk": "Американський журналіст, засновник і редактор невеликого некомерційного видання Brookline.News.",
+      "en": "American journalist, founding editor of the small nonprofit outlet Brookline.News."
     }
   },
   {
@@ -6495,6 +6585,24 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює ІРРП — організатора найбільшої в Україні конференції журналістів-розслідувачів.",
       "en": "Heads RPDI, the organiser of Ukraine's largest investigative journalism conference."
+    }
+  },
+  {
+    "slug": "sophia-smith-galer",
+    "tag": "Софія Сміт Ґалер",
+    "aliases": [],
+    "name": {
+      "uk": "Софія Сміт Ґалер",
+      "en": "Sophia Smith Galer"
+    },
+    "role": {
+      "uk": "журналістка, авторка в соцмережах, засновниця Viralect",
+      "en": "journalist, creator, founder of Viralect",
+      "de": "Journalistin, Creatorin, Gründerin von Viralect"
+    },
+    "summary": {
+      "uk": "Британська журналістка й авторка в соцмережах, засновниця консалтингової компанії Viralect.",
+      "en": "British journalist and creator, founder of the social media consultancy Viralect."
     }
   },
   {

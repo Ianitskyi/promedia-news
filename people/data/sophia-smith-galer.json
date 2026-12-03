@@ -1,0 +1,39 @@
+{
+  "slug": "sophia-smith-galer",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Софія Сміт Ґалер",
+    "en": "Sophia Smith Galer"
+  },
+  "sort": {
+    "uk": "Сміт Ґалер Софія",
+    "en": "Smith Galer Sophia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка, авторка в соцмережах, засновниця Viralect",
+    "en": "journalist, creator, founder of Viralect",
+    "de": "Journalistin, Creatorin, Gründerin von Viralect"
+  },
+  "summary": {
+    "uk": "Британська журналістка й авторка в соцмережах, засновниця консалтингової компанії Viralect.",
+    "en": "British journalist and creator, founder of the social media consultancy Viralect."
+  },
+  "bio": {
+    "uk": "Софія Сміт Ґалер — британська журналістка й авторка в соцмережах, засновниця консалтингової компанії Viralect, яка допомагає медіа працювати в соцмережах.\n\nУ добірці прогнозів Nieman Lab на 2027 рік пані Софія попередила, що редакції проґавили час, коли співпраця з популярними креаторами була доступною, і тепер більшості медіа вона стане не по кишені.",
+    "en": "Sophia Smith Galer is a British journalist and creator, founder of the social media consultancy Viralect.\n\nIn Nieman Lab's predictions for 2027 she warned that newsrooms missed the moment when working with popular creators was affordable, and that most media will now be priced out."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Creator collaborations will price out most of news media",
+      "url": "https://www.niemanlab.org/2026/12/creator-collaborations-will-price-out-most-of-news-media/"
+    },
+    {
+      "title": "ProMedia: Чого медійникам чекати у 2027 році? Перші прогнози Nieman Lab",
+      "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
+    }
+  ],
+  "updated": "2026-12-03"
+}

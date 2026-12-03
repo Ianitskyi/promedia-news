@@ -1,0 +1,39 @@
+{
+  "slug": "celeste-headlee",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Селеста Гедлі",
+    "en": "Celeste Headlee"
+  },
+  "sort": {
+    "uk": "Гедлі Селеста",
+    "en": "Headlee Celeste"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка, викладачка Університету штату Морган",
+    "en": "journalist, faculty member at Morgan State University",
+    "de": "Journalistin, Dozentin an der Morgan State University"
+  },
+  "summary": {
+    "uk": "Американська журналістка, викладачка Школи глобальної журналістики та комунікацій Університету штату Морган.",
+    "en": "American journalist, faculty member at Morgan State University's School of Global Journalism and Communication."
+  },
+  "bio": {
+    "uk": "Селеста Гедлі — американська журналістка, викладачка Школи глобальної журналістики та комунікацій Університету штату Морган.\n\nУ добірці прогнозів Nieman Lab на 2027 рік пані Селеста передбачила, що недовіра до загальнонаціональних медіа в США зростатиме, а довіру молоді здобуватимуть місцеві редакції, які вміють працювати в соцмережах.",
+    "en": "Celeste Headlee is an American journalist and a faculty member at Morgan State University's School of Global Journalism and Communication.\n\nIn Nieman Lab's predictions for 2027 she forecast growing distrust of national media in the US, with local newsrooms that use social media well winning the trust of young people."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Mistrust of national outlets will grow",
+      "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/"
+    },
+    {
+      "title": "ProMedia: Чого медійникам чекати у 2027 році? Перші прогнози Nieman Lab",
+      "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
+    }
+  ],
+  "updated": "2026-12-03"
+}

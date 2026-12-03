@@ -1,0 +1,39 @@
+{
+  "slug": "robin-kwong",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Робін Квонг",
+    "en": "Robin Kwong"
+  },
+  "sort": {
+    "uk": "Квонг Робін",
+    "en": "Kwong Robin"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновник Contemporary Narratives Lab, стипендіат Шоренстайн-центру",
+    "en": "co-founder of Contemporary Narratives Lab, Shorenstein Center fellow",
+    "de": "Mitgründer von Contemporary Narratives Lab, Fellow am Shorenstein Center"
+  },
+  "summary": {
+    "uk": "Журналіст і дослідник медійних інновацій, співзасновник Contemporary Narratives Lab і стипендіат Шоренстайн-центру Гарвардської школи державного управління імені Кеннеді.",
+    "en": "Journalist and media innovation researcher, co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center at Harvard Kennedy School."
+  },
+  "bio": {
+    "uk": "Робін Квонг — співзасновник Contemporary Narratives Lab і стипендіат Шоренстайн-центру з питань медіа, політики й державної політики Гарвардської школи державного управління імені Кеннеді.\n\nУ добірці прогнозів Nieman Lab на 2027 рік пан Робін запропонував, щоб ШІ-агенти редакцій допомагали людям обговорювати новини у спільнотах, а не підміняли тих, хто пояснює новини своїм знайомим.",
+    "en": "Robin Kwong is co-founder of Contemporary Narratives Lab and a fellow at the Shorenstein Center on Media, Politics and Public Policy at Harvard Kennedy School.\n\nIn Nieman Lab's predictions for 2027 he argued that newsroom AI agents should help people discuss the news in their communities rather than replace those who explain the news to others."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Newsroom AI agents should help people talk about the news",
+      "url": "https://www.niemanlab.org/2026/12/newsroom-ai-agents-should-help-people-talk-about-the-news/"
+    },
+    {
+      "title": "ProMedia: Чого медійникам чекати у 2027 році? Перші прогнози Nieman Lab",
+      "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
+    }
+  ],
+  "updated": "2026-12-03"
+}

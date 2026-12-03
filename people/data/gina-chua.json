@@ -1,0 +1,39 @@
+{
+  "slug": "gina-chua",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Джина Чуа",
+    "en": "Gina Chua"
+  },
+  "sort": {
+    "uk": "Чуа Джина",
+    "en": "Chua Gina"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "виконавча директорка Центру майбутнього журналістики Tow-Knight (CUNY)",
+    "en": "executive director of the Tow-Knight Center for Journalism Futures (CUNY)",
+    "de": "Geschäftsführerin des Tow-Knight Center for Journalism Futures (CUNY)"
+  },
+  "summary": {
+    "uk": "Медійна менеджерка й редакторка, виконавча директорка Центру майбутнього журналістики Tow-Knight при Вищій школі журналістики Ньюмарка Міського університету Нью-Йорка.",
+    "en": "Media executive and editor, executive director of the Tow-Knight Center for Journalism Futures at the Craig Newmark Graduate School of Journalism, CUNY."
+  },
+  "bio": {
+    "uk": "Джина Чуа — медійна менеджерка й редакторка. Вона очолює Центр майбутнього журналістики Tow-Knight при Вищій школі журналістики Ньюмарка Міського університету Нью-Йорка, а також є редакторкою видання Semafor.\n\nУ добірці прогнозів Nieman Lab на 2027 рік пані Джина написала, що штучний інтелект уже зламав усталений порядок у журналістиці й поза нею, а справжні зміни лише починаються.",
+    "en": "Gina Chua is a media executive and editor. She is executive director of the Tow-Knight Center for Journalism Futures at the Craig Newmark Graduate School of Journalism at CUNY and an editor-at-large at Semafor.\n\nIn Nieman Lab's predictions for 2027 she wrote that AI has already upended the established order in journalism and beyond, and that the real changes are only beginning."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: The year AI upends the natural order",
+      "url": "https://www.niemanlab.org/2026/12/the-year-ai-upends-the-natural-order/"
+    },
+    {
+      "title": "ProMedia: Чого медійникам чекати у 2027 році? Перші прогнози Nieman Lab",
+      "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
+    }
+  ],
+  "updated": "2026-12-03"
+}

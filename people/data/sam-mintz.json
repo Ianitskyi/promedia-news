@@ -1,0 +1,39 @@
+{
+  "slug": "sam-mintz",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Сем Мінц",
+    "en": "Sam Mintz"
+  },
+  "sort": {
+    "uk": "Мінц Сем",
+    "en": "Mintz Sam"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник і редактор Brookline.News",
+    "en": "founding editor of Brookline.News",
+    "de": "Gründungsredakteur von Brookline.News"
+  },
+  "summary": {
+    "uk": "Американський журналіст, засновник і редактор невеликого некомерційного видання Brookline.News.",
+    "en": "American journalist, founding editor of the small nonprofit outlet Brookline.News."
+  },
+  "bio": {
+    "uk": "Сем Мінц — американський журналіст, засновник і редактор некомерційного місцевого видання Brookline.News.\n\nУ добірці прогнозів Nieman Lab на 2027 рік пан Сем передбачив, що детектори ШІ-текстів стануть обов'язковим інструментом журналістів. Сам він уже перевіряє ними резюме, пропозиції фрилансерів, офіційні заяви й листи читачів, хоча визнає, що такі програми помиляються.",
+    "en": "Sam Mintz is an American journalist and the founding editor of the nonprofit local outlet Brookline.News.\n\nIn Nieman Lab's predictions for 2027 he forecast that AI text detectors will become a must-have tool for journalists. He already uses one to check job applications, freelance pitches, official statements and readers' emails, while admitting such tools make mistakes."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: AI detectors become must-have software for anyone working in journalism",
+      "url": "https://www.niemanlab.org/2026/12/ai-detectors-become-must-have-software-for-anyone-working-in-journalism/"
+    },
+    {
+      "title": "ProMedia: Чого медійникам чекати у 2027 році? Перші прогнози Nieman Lab",
+      "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
+    }
+  ],
+  "updated": "2026-12-03"
+}
