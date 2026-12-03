@@ -77,15 +77,30 @@
     return node;
   }
 
-  function metaLine(item, lang) {
+  function metaLine(item, lang, mode) {
     var line = el("p", "pm-news-lead-meta");
     var r = rubric(item, lang);
     if (r) {
       line.appendChild(el("span", "pm-news-lead-rubric" + (r.key === "Пресреліз" ? " pm-news-lead-rubric--press" : r.key === "Анонс" ? " pm-news-lead-rubric--announce" : r.key === "Новини" ? "" : " pm-news-lead-rubric--alt"), r.label));
       line.appendChild(document.createTextNode(" · "));
     }
-    line.appendChild(document.createTextNode(formatDate(item.publishedAt, lang)));
+    // Час у поясі читача рахує promedia-time.js (03.12.2026); тут — запасний текст.
+    var time = document.createElement("time");
+    var d = new Date(item.publishedAt);
+    if (!isNaN(d.getTime())) time.setAttribute("datetime", d.toISOString());
+    time.setAttribute("data-pm-time", mode || "feed");
+    time.textContent = formatDate(item.publishedAt, lang);
+    line.appendChild(time);
     return line;
+  }
+
+  function loadTimeScript() {
+    if (window.PMTime || document.getElementById("pm-time-script")) return;
+    var s = document.createElement("script");
+    s.id = "pm-time-script";
+    s.defer = true;
+    s.src = NEWS_ORIGIN + "/js/promedia-time.js?v=20261203tm";
+    document.head.appendChild(s);
   }
 
   function injectStyles() {
@@ -201,7 +216,7 @@
         pa.appendChild(pimg);
         li.appendChild(pa);
       }
-      li.appendChild(metaLine(item, lang));
+      li.appendChild(metaLine(item, lang, isPinned(item) ? "feed" : "list"));
       var a = el("a", "", localized(item, "title", lang));
       a.href = articleUrl(item, lang);
       li.appendChild(a);
@@ -331,6 +346,7 @@
         if (!items.length) return;
 
         injectStyles();
+        loadTimeScript();
         grid.classList.add("pm-news-lead-active");
         grid.replaceChildren(renderLead(items, lang));
         grid.dataset.pmFeaturedNewsStatus = "updated";
