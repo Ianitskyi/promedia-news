@@ -1228,7 +1228,9 @@ export function socialCover(article, lang) {
   const og = data.og;
   if (!src || !og || !og.url) return "";
   const p = manualFocus(data.social) || manualFocus(data.desktop) || manualFocus(data.feed) || { x: 50, y: 50 };
-  return og.signature === `v3|${src}|${p.x}|${p.y}` ? og.url : "";
+  // v3 — кадр із адмінки чи старий автоматичний, v4 — автоматичний кадр за обличчям.
+  const tail = `|${src}|${p.x}|${p.y}`;
+  return og.signature === "v3" + tail || og.signature === "v4" + tail ? og.url : "";
 }
 
 // Точка фокусу з адмінки; 50/50 — значення за замовчуванням, тобто кадр ніхто не виставляв.
