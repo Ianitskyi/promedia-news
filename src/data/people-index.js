@@ -3219,6 +3219,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yefrosyniia-sirko",
+    "tag": "Єфросинія Сірко",
+    "aliases": [],
+    "name": {
+      "uk": "Єфросинія Сірко",
+      "en": "Yefrosyniia Sirko"
+    },
+    "role": {
+      "uk": "журналістка-розслідувачка",
+      "en": "investigative journalist"
+    },
+    "summary": {
+      "uk": "Одна з авторок розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
+      "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+    }
+  },
+  {
     "slug": "zhaklyna-tatalovych",
     "tag": "Жаклина Таталович",
     "aliases": [
@@ -4090,6 +4107,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lina-ivanova",
+    "tag": "Ліна Іванова",
+    "aliases": [],
+    "name": {
+      "uk": "Ліна Іванова",
+      "en": "Lina Ivanova"
+    },
+    "role": {
+      "uk": "журналістка",
+      "en": "journalist"
+    },
+    "summary": {
+      "uk": "Одна з авторок розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
+      "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+    }
+  },
+  {
     "slug": "lior-kodner",
     "tag": "Ліор Коднер",
     "aliases": [],
@@ -4292,6 +4326,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст і сценарист із Запоріжжя, редактор і співведучий проєктів «Телебачення Торонто»; разом із режисером Наріманом Алієвим веде подкаст «Броманс».",
       "en": "Journalist and screenwriter from Zaporizhzhia, editor and co-host at Toronto Television; co-hosts the Bromance podcast with director Nariman Aliev."
+    }
+  },
+  {
+    "slug": "maksym-dudchenko",
+    "tag": "Максим Дудченко",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Дудченко",
+      "en": "Maksym Dudchenko"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач",
+      "en": "investigative journalist"
+    },
+    "summary": {
+      "uk": "Один з авторів розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
+      "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
     }
   },
   {

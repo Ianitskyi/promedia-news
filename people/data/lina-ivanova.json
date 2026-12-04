@@ -1,0 +1,52 @@
+{
+  "slug": "lina-ivanova",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Ліна Іванова",
+    "en": "Lina Ivanova"
+  },
+  "sort": {
+    "uk": "Іванова Ліна",
+    "en": "Ivanova Lina"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка",
+    "en": "journalist"
+  },
+  "summary": {
+    "uk": "Одна з авторок розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
+    "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+  },
+  "bio": {
+    "uk": "Ліна Іванова — авторка текстів спецпроєкту KibOrg «Трибунал під егідою Кремля», підготовленого 2026 року в партнерстві з OCCRP. Розслідування присвячене так званому «Міжнародному громадському трибуналу зі злочинів українських неонацистів» — його фінансуванню з російських державних фондів і тому, як він збирає «свідчення»."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "KibOrg"
+    ],
+    [
+      "Сфера",
+      "журналістські розслідування"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Ivanova"
+    ]
+  },
+  "sources": [
+    {
+      "title": "KibOrg: Трибунал під егідою Кремля",
+      "url": "https://kiborg.news/speczproyekty/trybunal-pid-egidoyu-kremlya/"
+    },
+    {
+      "title": "«Трибунал» за кремлівські гроші: що знайшли журналісти KibOrg",
+      "url": "https://news.promedia.report/article/trybunal-za-kremlivski-hroshi-shcho-znaishly-zhurnalisty-kiborg"
+    }
+  ],
+  "updated": "2026-12-04"
+}
