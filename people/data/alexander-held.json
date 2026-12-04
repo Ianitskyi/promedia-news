@@ -1,0 +1,27 @@
+{
+  "slug": "alexander-held",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "expert",
+  "name": { "uk": "Александер Гельд", "en": "Alexander Held" },
+  "sort": { "uk": "Гельд Александер", "en": "Held Alexander" },
+  "aliases": [],
+  "role": {
+    "uk": "керівник напряму аналізу даних німецького журналу Der Spiegel",
+    "en": "lead of data science at the German magazine Der Spiegel"
+  },
+  "summary": {
+    "uk": "Керує напрямом аналізу даних у Der Spiegel (Гамбург); автор моделі, яка передбачає відтік цифрових передплатників.",
+    "en": "Leads data science at Der Spiegel (Hamburg); built the model that predicts churn among digital subscribers."
+  },
+  "bio": {
+    "uk": "Александер Гельд керує напрямом аналізу даних у німецькому журналі Der Spiegel у Гамбурзі.\n\nУ листопаді 2026 року він розповів у серії статей для WAN-IFRA, як Der Spiegel створив модель машинного навчання, що оцінює ймовірність скасування кожної цифрової передплати за повною ціною протягом двох місяців. Найсильнішим чинником виявилася тривалість передплати: у перші 30 днів скасовують близько 30% передплат, серед тих, хто платить понад рік, — 2,3%."
+  },
+  "facts": [["Медіа", "Der Spiegel"], ["Сфера", "аналіз даних, передплата"]],
+  "photo": { "wiki": [], "check": ["Held"] },
+  "sources": [
+    { "title": "WAN-IFRA: Addressing subscriber churn at DER SPIEGEL, part one: building the score", "url": "https://wan-ifra.org/2026/11/addressing-subscriber-churn-at-der-spiegel-part-one-building-the-score/" },
+    { "title": "Der Spiegel навчився передбачати, хто з передплатників піде", "url": "https://news.promedia.report/article/der-spiegel-navchyvsia-peredbachaty-khto-z-peredplatnykiv-pide" }
+  ],
+  "updated": "2026-12-04"
+}

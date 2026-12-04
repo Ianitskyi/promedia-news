@@ -1,0 +1,27 @@
+{
+  "slug": "lior-kodner",
+  "group": "intl",
+  "country": "Ізраїль",
+  "kind": "manager",
+  "name": { "uk": "Ліор Коднер", "en": "Lior Kodner" },
+  "sort": { "uk": "Коднер Ліор", "en": "Kodner Lior" },
+  "aliases": [],
+  "role": {
+    "uk": "генеральний директор Haaretz Digital",
+    "en": "CEO of Haaretz Digital"
+  },
+  "summary": {
+    "uk": "Генеральний директор Haaretz Digital — цифрового напряму ізраїльської газети Haaretz.",
+    "en": "CEO of Haaretz Digital, the digital arm of the Israeli newspaper Haaretz."
+  },
+  "bio": {
+    "uk": "Ліор Коднер — генеральний директор Haaretz Digital, цифрового напряму ізраїльської газети Haaretz.\n\nУ прогнозах на 2027 рік для Nieman Lab він написав, що видавці «розбирають» свої розсилки на окремі платні продукти. За його словами, Haaretz має понад 100 тисяч платних передплатників на трьох сайтах, а платну щоденну розсилку за 5 доларів на місяць за два місяці після запуску передплатили понад 1200 людей."
+  },
+  "facts": [["Медіа", "Haaretz"], ["Посада", "генеральний директор Haaretz Digital"]],
+  "photo": { "wiki": [], "check": ["Kodner"] },
+  "sources": [
+    { "title": "Nieman Lab: Publishers unbundle their newsletters", "url": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/" },
+    { "title": "Der Spiegel навчився передбачати, хто з передплатників піде", "url": "https://news.promedia.report/article/der-spiegel-navchyvsia-peredbachaty-khto-z-peredplatnykiv-pide" }
+  ],
+  "updated": "2026-12-04"
+}

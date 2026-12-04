@@ -35,6 +35,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alexander-held",
+    "tag": "Александер Гельд",
+    "aliases": [],
+    "name": {
+      "uk": "Александер Гельд",
+      "en": "Alexander Held"
+    },
+    "role": {
+      "uk": "керівник напряму аналізу даних німецького журналу Der Spiegel",
+      "en": "lead of data science at the German magazine Der Spiegel"
+    },
+    "summary": {
+      "uk": "Керує напрямом аналізу даних у Der Spiegel (Гамбург); автор моделі, яка передбачає відтік цифрових передплатників.",
+      "en": "Leads data science at Der Spiegel (Hamburg); built the model that predicts churn among digital subscribers."
+    }
+  },
+  {
     "slug": "aleksandra-atanasova",
     "tag": "Александра Атанасова",
     "aliases": [
@@ -4070,6 +4087,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Голова ГО «Жінки в медіа», співавторка щорічного дослідження «Гендерний профіль українських медіа».",
       "en": "Head of the NGO Women in Media and co-author of the annual study Gender Profile of Ukrainian Media."
+    }
+  },
+  {
+    "slug": "lior-kodner",
+    "tag": "Ліор Коднер",
+    "aliases": [],
+    "name": {
+      "uk": "Ліор Коднер",
+      "en": "Lior Kodner"
+    },
+    "role": {
+      "uk": "генеральний директор Haaretz Digital",
+      "en": "CEO of Haaretz Digital"
+    },
+    "summary": {
+      "uk": "Генеральний директор Haaretz Digital — цифрового напряму ізраїльської газети Haaretz.",
+      "en": "CEO of Haaretz Digital, the digital arm of the Israeli newspaper Haaretz."
     }
   },
   {
