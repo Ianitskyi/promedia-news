@@ -1,0 +1,95 @@
+{
+  "slug": "der-spiegel-navchyvsia-peredbachaty-khto-z-peredplatnykiv-pide",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-04T16:18:31.382Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Незалежний агент Claude звірив усі цифри, імена й посади з WAN-IFRA, Meedia (переказ поста Der Spiegel на Medium, який не відкрився) і Nieman Lab. Дві фактичні неточності й кілька стильових правок виправлено до показу редакторові.",
+    "factCheck": [
+      {
+        "claim": "30% скасувань у перші 30 днів, 2,3% після року",
+        "status": "confirmed",
+        "evidence": "Alexander Held, WAN-IFRA, 23.11.2026",
+        "sourceUrl": "https://wan-ifra.org/2026/11/addressing-subscriber-churn-at-der-spiegel-part-one-building-the-score/",
+        "fix": ""
+      },
+      {
+        "claim": "Група ризику 5,3%, 35,8% скасувань, 28,1% проти ~4%, горизонт два місяці",
+        "status": "confirmed",
+        "evidence": "WAN-IFRA, той самий текст",
+        "sourceUrl": "https://wan-ifra.org/2026/11/addressing-subscriber-churn-at-der-spiegel-part-one-building-the-score/",
+        "fix": ""
+      },
+      {
+        "claim": "Модель зважає на те, скільки людина загалом платила за передплати",
+        "status": "wrong",
+        "evidence": "У джерелі total time paid — тривалість, а не сума",
+        "sourceUrl": "https://wan-ifra.org/2026/11/addressing-subscriber-churn-at-der-spiegel-part-one-building-the-score/",
+        "fix": "Виправлено на «як довго загалом платила за всі свої передплати, теперішні й колишні»"
+      },
+      {
+        "claim": "Der Spiegel уже пропонує спецумови групі ризику, перша кампанія відбулася",
+        "status": "doubtful",
+        "evidence": "Джерело каже лише, що модель дає змогу таргетувати; першу кампанію протестували, результати — у наступній частині",
+        "sourceUrl": "https://wan-ifra.org/2026/11/addressing-subscriber-churn-at-der-spiegel-part-one-building-the-score/",
+        "fix": "Переформульовано обережно"
+      },
+      {
+        "claim": "Динамічний пейвол з 24 листопада, Sophi від The Globe and Mail, 1% → 95%, контрольна група 5%, зникає позначка «плюс»",
+        "status": "confirmed",
+        "evidence": "Meedia, 25.11.2026, з посиланням на пост Der Spiegel на Medium",
+        "sourceUrl": "https://meedia.de/news/beitrag/25514-quot-spiegel-quot-fuehrt-dynamische-paywall-ein.html",
+        "fix": ""
+      },
+      {
+        "claim": "Haaretz: розсилка за $5, понад 1200 передплатників за два місяці, третина відкриває щодня; Ліор Коднер — CEO Haaretz Digital",
+        "status": "confirmed",
+        "evidence": "Текст самого Ліора Коднера в Predictions for Journalism 2027",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/publishers-unbundle-their-newsletters/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Найкраще відтік передбачають не ті показники, на які зазвичай дивиться редакція.",
+        "problem": "Розмите твердження",
+        "fix": "Замінено на конкретне: власна метрика залученості не потрапила до п'ятірки чинників"
+      },
+      {
+        "fragment": "Для медіа, які залучають читачів дешевою першою пропозицією, це означає…",
+        "problem": "Звучить як оцінка редакції",
+        "fix": "Замінено на висновок із фактів: «Тобто найбільше видання ризикує втратити платного читача в перший місяць після оплати»"
+      },
+      {
+        "fragment": "Ізраїльська газета Haaretz два місяці тому запустила…",
+        "problem": "Відносна дата залежить від дня публікації",
+        "fix": "«Через два місяці після запуску…»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Заголовок «Der Spiegel вчиться вгадувати, хто з передплатників піде»",
+        "why": "Альтернатива; редактор лишив обраний варіант"
+      }
+    ],
+    "headlineOptions": [
+      "Der Spiegel навчився передбачати, хто з передплатників піде",
+      "Чому Der Spiegel втрачає третину нових передплатників у перший місяць",
+      "Der Spiegel вчиться вгадувати, хто з передплатників піде"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Будинок Der Spiegel у Гамбурзі",
+        "whereInText": "обкладинка",
+        "sourceHint": "Wikimedia Commons, Ericushöft (Hamburg-HafenCity).13.12471.ajb.jpg, CC BY-SA 3.0 DE"
+      }
+    ]
+  }
+}
