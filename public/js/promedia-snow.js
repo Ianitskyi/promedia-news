@@ -5,8 +5,9 @@
    ~30 seconds so it doesn't distract from reading.
    Shake (owner, 2026-12-04): shaking the phone throws in an extra burst of
    flakes, even after the snowfall has stopped. Works where the browser gives
-   motion data without asking (Android); on iOS we never show a permission
-   prompt just for decoration, so there it simply does nothing. */
+   motion data without asking (Android).
+   iOS Safari (owner, 2026-12-04): motion needs permission from a tap, so iPhones
+   get a small snowflake button; a tap throws snow and asks for motion access. */
 (function () {
   "use strict";
   if (window.__pmSnow) return;
@@ -108,32 +109,76 @@
       else { last = performance.now(); raf = requestAnimationFrame(frame); }
     });
 
-    // Shake → burst. We only listen and never call requestPermission(): where the
-    // browser wants permission first (iOS Safari), events simply never arrive.
+    // Shake → burst. Android gives motion data straight away. iOS Safari only after
+    // DeviceMotionEvent.requestPermission(), which must come from a tap, so there
+    // we show a small snowflake button: tapping it throws snow and asks for access.
     if (!window.DeviceMotionEvent) return;
-    let px = null, py = null, pz = null, lastShake = 0;
-    window.addEventListener("devicemotion", (e) => {
+    let px = null, py = null, pz = null, lastShake = 0, gotMotion = false;
+    const onMotion = (e) => {
       const g = e.accelerationIncludingGravity;
       if (!g || g.x == null) return;
+      gotMotion = true;
       if (px !== null) {
         const dx = g.x - px, dy = g.y - py, dz = g.z - pz;
         const jolt = Math.abs(dx) + Math.abs(dy) + Math.abs(dz);
         const now = performance.now();
         if (jolt > 28 && now - lastShake > 500 && !document.hidden) {
           lastShake = now;
-          ensureRunning();
-          if (!canvas) return;
-          wind = Math.max(-2.5, Math.min(2.5, -dx * 0.12)); // flakes swirl the way the phone moved
-          const room = Math.max(0, CAP - flakes.length);
-          for (let i = 0; i < Math.min(BURST, room); i++) {
-            const f = spawn(true, true);
-            f.extra = true;
-            flakes.push(f);
-          }
+          burst(-dx * 0.12);
         }
       }
       px = g.x; py = g.y; pz = g.z;
-    }, { passive: true });
+    };
+    window.addEventListener("devicemotion", onMotion, { passive: true });
+
+    const ask = DeviceMotionEvent.requestPermission;
+    const touch = (navigator.maxTouchPoints || 0) > 0 || "ontouchstart" in window;
+    if (typeof ask !== "function" || !touch) return;
+    let stored = null;
+    try { stored = localStorage.getItem("pmSnowMotion"); } catch (e) {}
+    if (stored === "denied") return;
+
+    const request = () => ask.call(DeviceMotionEvent).then((state) => {
+      try { localStorage.setItem("pmSnowMotion", state); } catch (e) {}
+      return state;
+    }).catch(() => "error");
+
+    // Give Android a moment to deliver motion data; only then decide we need permission.
+    setTimeout(() => {
+      if (gotMotion) return;
+      if (stored === "granted") {
+        // Already allowed on an earlier page: Safari still wants a tap, but shows no prompt.
+        document.addEventListener("touchend", request, { once: true, passive: true });
+        return;
+      }
+      const btn = document.createElement("button");
+      btn.type = "button";
+      btn.textContent = "\u2744";
+      const label = "\u0411\u0456\u043b\u044c\u0448\u0435 \u0441\u043d\u0456\u0433\u0443"; // "Більше снігу", escaped so page encoding can't garble it
+      btn.setAttribute("aria-label", label);
+      btn.title = label;
+      btn.style.cssText = "position:fixed;left:calc(12px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));" +
+        "z-index:2147483001;width:40px;height:40px;border-radius:50%;border:1px solid rgba(196,212,242,.6);" +
+        "background:rgba(13,12,92,.85);color:#dfe8fb;font-size:20px;line-height:1;padding:0;cursor:pointer;" +
+        "box-shadow:0 2px 8px rgba(0,0,0,.25);-webkit-tap-highlight-color:transparent";
+      btn.addEventListener("click", () => {
+        burst((Math.random() - 0.5) * 3);
+        request().then((state) => { if (state === "granted" || state === "denied") btn.remove(); });
+      });
+      document.body.appendChild(btn);
+    }, 1500);
+  };
+
+  const burst = (gust) => {
+    ensureRunning();
+    if (!canvas) return;
+    wind = Math.max(-2.5, Math.min(2.5, gust)); // flakes swirl the way the phone moved
+    const room = Math.max(0, CAP - flakes.length);
+    for (let i = 0; i < Math.min(BURST, room); i++) {
+      const f = spawn(true, true);
+      f.extra = true;
+      flakes.push(f);
+    }
   };
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start, { once: true });
