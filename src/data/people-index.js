@@ -7545,6 +7545,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "uliana-lozan",
+    "tag": "Уляна Лозан",
+    "aliases": [],
+    "name": {
+      "uk": "Уляна Лозан",
+      "en": "Uliana Lozan"
+    },
+    "role": {
+      "uk": "власниця інформаційного агентства УНН",
+      "en": "Owner of the UNN news agency"
+    },
+    "summary": {
+      "uk": "Власниця інформагентства «Українські національні новини» (УНН); у грудні 2026 року в неї провело обшук НАБУ.",
+      "en": "Owner of the Ukrainian news agency UNN; NABU searched her home in December 2026."
+    }
+  },
+  {
     "slug": "uliana-movchan",
     "tag": "Уляна Мовчан",
     "aliases": [],
