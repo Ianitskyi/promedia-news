@@ -1,0 +1,507 @@
+{
+  "slug": "toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-04T18:20:40.879Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Текст живий, добре структурований за країнами, більшість цифр підтверджено першоджерелами (Гіннес, ČT, bpb, MediaGuru, Auditel, MMS, Nielsen, Shields Gazette, CNN Türk, Japan Times, Deseret). Але є фактичні помилки й перекручення джерел: 1) Der Standard НЕ підтверджує ні 8 березня 1963, ні 1972 рік; дата 8 березня 1963 — це живий виступ у шоу Франкенфельда, а запис NDR уперше показали влітку 1963-го (8 липня за Вікіпедією / 8 червня за fernsehserien.de), до того скетч уже був в ефірі 1961-го; 2) Novinky не пише, що Попелюшка «їздить верхи, полює і сама обирає принца» — це додано від себе; 3) QuiFinanza не підтверджує «з кінця 1990-х» (пише про 2000-ні); 4) Klikk не називає 1,8 млн «рекордом»; 5) NRK — суспільний, а не державний мовник; 6) «вперше на британському ТБ лише 2018» — на загальнонаціональному (Sky Arts), бо 2017-го був локальний показ Estuary TV; 7) частки аудиторії (Греція, Японія) подано як «відсоток глядачів». Кілька посилань — ланцюжки або застарілі джерела, подані в теперішньому часі (Vreme 2005 про B92, якого вже не існує; Postimees 2007; Spider's Web переказує Nielsen через Wirtualne Media; Deseret переказує HBO; Don Quijote — сайт мовної школи). Після виправлень — сильна стаття.",
+    "factCheck": [
+      {
+        "claim": "NRK показує Dinner for One 23 грудня з 1980 року; цього року ефір «близько 21:00»",
+        "status": "confirmed",
+        "evidence": "Store norske leksikon: «vist på NRK kvar veslejulaftan (23. desember) sidan 1980». Прес-реліз NRK (NTB): «gjensyn med «Grevinnen og Hovmesteren» rundt kl. 21.00». Klikk додає: уперше в Норвегії показали 1979-го, щорічно — з 1980-го.",
+        "sourceUrl": "https://snl.no/Grevinnen_og_hovmesteren",
+        "fix": "Залишити. «Державний канал NRK» замінити на «суспільний мовник NRK»."
+      },
+      {
+        "claim": "NRK якось показав скетч раніше, були скарги, вибачення, повторний показ того ж вечора; рік — 1992",
+        "status": "confirmed",
+        "evidence": "News in English (23.12.2012): «a storm of complaints, profuse apologies from NRK and a hastily arranged second showing later in the evening» (рік не названо). Klikk: 1992 рік, «ramaskrik som fortsatt gir gjenlyd i NRK-korridorene». Першоджерело — сторінка самого NRK «Alt om Grevinnen og hovmesteren» (22.12.2004; за нею — показ на 15 хв раніше). Сторінку NRK відкрити не вдалося (доступ заблоковано), тож перевірте її вручну.",
+        "sourceUrl": "https://www.klikk.no/underholdning/grevinnen-og-hovmesteren-slik-ble-den-en-tv-suksess-7583399",
+        "fix": "Бажано послатися на першоджерело NRK (nrk.no/kultur/alt-om-_grevinnen-og-hovmesteren_-1.2859) і злити два речення про скандал в одне з одним джерелом."
+      },
+      {
+        "claim": "Скетч вперше показали 8 березня 1963 року, а в новорічну ніч — лише з 1972-го (за Der Standard)",
+        "status": "wrong",
+        "evidence": "У статті Der Standard немає ні дати 8 березня, ні 1972 року — лише «seit 1963» і «seit 60 Jahren». 8 березня 1963 року скетч зіграли наживо в шоу Петера Франкенфельда в театрі Besenbinderhof (Гамбург); телезапис NDR зробили 30.04–4.05.1963 і вперше показали влітку 1963-го (fernsehserien.de: 8 червня 1963 в ARD; інші джерела — 8 липня). Fernsehserien.de також пише, що скетч уже був в ефірі 9 грудня 1961-го. 1972 рік як початок щорічних новорічних показів підтверджують Гіннес (1972–2021) і fernsehserien.de.",
+        "sourceUrl": "https://www.fernsehserien.de/dinner-for-one",
+        "fix": "«Запис зробили в Гамбурзі навесні 1963 року, а з 1972-го його щороку показують у новорічну ніч» — і посилання на Гіннес або NDR. Дату 8 березня прибрати або подати як дату живого виступу в шоу Франкенфельда, з першоджерелом NDR."
+      },
+      {
+        "claim": "Гіннес: 49 щорічних показів на NDR у новорічну ніч, 1972–2021",
+        "status": "confirmed",
+        "evidence": "«The most annual airings of a television comedy sketch is 49» — NDR, 1972–2021, дата рекорду 31.12.2021.",
+        "sourceUrl": "https://www.guinnessworldrecords.com/world-records/455085-most-annual-airings-of-a-television-comedy-sketch",
+        "fix": ""
+      },
+      {
+        "claim": "Dinner for One написав Лорі Вайлі ще в 1920-х",
+        "status": "doubtful",
+        "evidence": "Klikk пише «på 1920-tallet», але найраніший задокументований показ — ревю Вайлі En Ville Ce Soir 1934 року (Expressen, 2019); точної дати написання немає.",
+        "sourceUrl": "https://www.klikk.no/underholdning/grevinnen-og-hovmesteren-slik-ble-den-en-tv-suksess-7583399",
+        "fix": "«…написав британський драматург Лорі Вайлі; на сцені скетч відомий щонайменше з 1934 року»."
+      },
+      {
+        "claim": "Франкенфельд побачив скетч у Блекпулі й запросив акторів до Гамбурга на NDR",
+        "status": "confirmed",
+        "evidence": "Відомо з історії скетчу (1962, Франкенфельд і режисер Гайнц Дункгазе, Блекпул), але жодне з джерел, на які посилається текст, цього не підтверджує (Klikk згадує лише «німецького коміка»).",
+        "sourceUrl": "https://www.counterpunch.org/2021/01/04/same-procedure-as-every-year-the-story-of-dinner-for-one/",
+        "fix": "Додати посилання на NDR або на іншу авторитетну історію скетчу."
+      },
+      {
+        "claim": "Скетч показують 31 грудня в Австрії, Швейцарії, Данії, Швеції; в Естонії ETV «як заведено»",
+        "status": "confirmed",
+        "evidence": "Der Standard: ORF 1, 31.12. DR — щороку з 1980-го, SVT — з 1976-го (дані з історії скетчу). Postimees: «nagu tavaks on saanud» («як стало звичним»), але стаття від 21.12.2007 — їй 19 років.",
+        "sourceUrl": "https://www.postimees.ee/1740829/telekanalite-aastalopuponnistus",
+        "fix": "Для Естонії взяти свіжу програму ERR/ETV або написати «ще 2007 року Postimees писав…»."
+      },
+      {
+        "claim": "Лише Норвегія дивиться скетч до Різдва (SNL)",
+        "status": "confirmed",
+        "evidence": "SNL: «Det er berre i Noreg at Grevinnen og hovmesteren blir sendt på veslejulaftan 23. desember».",
+        "sourceUrl": "https://snl.no/Grevinnen_og_hovmesteren",
+        "fix": ""
+      },
+      {
+        "claim": "На британському телебаченні вперше показали лише 2018 року (Vice)",
+        "status": "doubtful",
+        "evidence": "Vice (31.12.2025): «wouldn't be shown on TV in the UK until 2018». Перший загальнонаціональний показ — Sky Arts, 31.12.2018; але за рік до того, 2017-го, скетч показав локальний канал Estuary TV (Грімсбі).",
+        "sourceUrl": "https://www.vice.com/en/article/dinner-for-one-new-years-eve-germany",
+        "fix": "«…на загальнонаціональному британському телебаченні його вперше показали лише 2018 року (Sky Arts)»."
+      },
+      {
+        "claim": "У Норвегії скетч ніколи не дивилося менше мільйона, рекорд — 1,8 мільйона",
+        "status": "doubtful",
+        "evidence": "Klikk (27.12.2016): «har aldri hatt under en million seere» — підтверджено; «Hele 1,8 millioner» — це результат 2016 року, слова «рекорд» у статті немає.",
+        "sourceUrl": "https://www.klikk.no/underholdning/knalltall-for-grevinnen-og-hovmesteren-pa-nrk-4632563",
+        "fix": "«…а 2016 року його подивилися 1,8 мільйона». Населення Норвегії тоді — близько 5,2 млн, тож частка ~35%; «приблизно кожен третій» лишається коректним, але цифру 5,6 млн (нинішню) не змішувати з даними 2016 року."
+      },
+      {
+        "claim": "SVT показує Kalle Anka з 1960 року о 15:00; дивиться майже половина країни",
+        "status": "confirmed",
+        "evidence": "SVT: «Kalle Ankas jul har visats på SVT sedan 1960», «nästan hälften av alla svenskar», «Klockan slår tre».",
+        "sourceUrl": "https://www.svt.se/kultur/darfor-ser-svenska-folket-pa-kalle-anka-pa-julafton-ankeborg-en-del-av-vart-kulturarv",
+        "fix": ""
+      },
+      {
+        "claim": "Рекорд Kalle Anka — 4,5 млн глядачів у 2020 році (MovieZine)",
+        "status": "confirmed",
+        "evidence": "MovieZine (29.12.2025): «rekordåret 2020 (då hela 4 519 000 tittare…)», дані вимірювальної компанії MMS. 2025 року — 2 984 000.",
+        "sourceUrl": "https://www.moviezine.se/nyheter/traditionen-ar-stark-nastan-3-miljoner-sag-kalle-ankas-jul-i-ar",
+        "fix": "За правилом першоджерела — «за даними вимірювальної компанії MMS» (і посилання на MMS або SVT). Можна додати свіжу цифру 2025 року — майже 3 млн."
+      },
+      {
+        "claim": "Yle показує The Snowman на Святвечір, і він став частиною фінського Різдва",
+        "status": "confirmed",
+        "evidence": "Yle (11.01.2017): «jouluaattona esitettävä Lumiukko-animaatio on sekin vakiintunut osaksi suomalaistenkin jouluperinnettä».",
+        "sourceUrl": "https://yle.fi/a/20-184578",
+        "fix": "Перевірте програму Yle на 2026 рік, бо джерелу вже 9 років."
+      },
+      {
+        "claim": "DR знімає різдвяний календар щороку з 1962 року, 24 серії",
+        "status": "confirmed",
+        "evidence": "Lex.dk: DR щороку з 1962-го показує дитячий julekalender, 24 серії; у списку багато повторів (genudsendelse).",
+        "sourceUrl": "https://lex.dk/tv-julekalender",
+        "fix": "Точніше: «показує» (бо частина сезонів — повтори), а не «знімає»."
+      },
+      {
+        "claim": "Polsat показує «Сам удома» на свята з 1997 року; «незаперечний король»",
+        "status": "confirmed",
+        "evidence": "Super Biznes (21.11.2019): «nieprzerwanie od 1997 roku». Polsat: «niekwestionowanym „królem” filmowego repertuaru bożonarodzeniowego».",
+        "sourceUrl": "https://grupapolsatplus.pl/pl/print/6954",
+        "fix": ""
+      },
+      {
+        "claim": "На Святвечір 2020 року «Сам удома» подивилися 4,39 млн поляків (Nielsen)",
+        "status": "confirmed",
+        "evidence": "Spider's Web: «4,39 mln widzów Polsatu», дані Nielsen, які видання взяло з Wirtualne Media — це ланцюжок. Сам Polsat (першоджерело) пише «prawie 4 i pół miliona».",
+        "sourceUrl": "https://rozrywka.spidersweb.pl/boze-narodzenie-2020-tv-ogladalnosc-wyniki",
+        "fix": "Послатися на Polsat (уже є в тексті) або на Wirtualnemedia.pl як на першоджерело публікації даних Nielsen. Варто знати: 2018 року було 4,51 млн (Super Biznes)."
+      },
+      {
+        "claim": "ČST вперше показало «Три горішки» на Святвечір 1974; ФРН — 26.12.1975",
+        "status": "confirmed",
+        "evidence": "ČT (Петр Беднаржік): «zařadila jako svůj hlavní večerní pořad na Štědrý den roku 1974», о 20:00, глядацька частка 94%. bpb: «Die Erstausstrahlung im westdeutschen Fernsehen war am 26. Dezember 1975».",
+        "sourceUrl": "https://img.ceskatelevize.cz/boss/document/1592.pdf?v=1",
+        "fix": "Можна додати сильну деталь: 1974 року фільм дивилися 94% опитаних глядачів, і він став найуспішнішою програмою року."
+      },
+      {
+        "claim": "2,27 млн чехів подивилися «Три горішки» на Святвечір 2023",
+        "status": "confirmed",
+        "evidence": "MediaGuru: 2273 тис., рейтинг 4+, частка 48,37%, ČT1, 24.12.2023.",
+        "sourceUrl": "https://www.mediaguru.cz/clanky/2023/12/letosni-vanoce-byly-pro-ct-divacky-nejuspesnejsi-od-roku-1997/",
+        "fix": ""
+      },
+      {
+        "claim": "Цього сезону канали ARD покажуть фільм майже 20 разів",
+        "status": "doubtful",
+        "evidence": "Joyn пише «fast 20-mal», але в розкладі лише 15 показів (Das Erste, треті програми, ONE, KiKA), і розклад попередній.",
+        "sourceUrl": "https://www.joyn.de/bts/themen/filme/drei-haselnuesse-fuer-aschenbroedel-heute-im-tv-alle-sendetermine-des-weihnachtsklassikers2026-1319",
+        "fix": "«…щонайменше 15 разів» або «понад десяток разів»."
+      },
+      {
+        "claim": "Фільм є у святковій програмі NRK",
+        "status": "confirmed",
+        "evidence": "Прес-реліз NRK: «Tradisjonen tro kan man også se blant annet» «Tre nøtter til Askepott» на Святвечір.",
+        "sourceUrl": "https://kommunikasjon.ntb.no/pressemelding/19152967/slik-blir-jula-pa-nrk?publisherId=89389",
+        "fix": "Додати посилання на прес-реліз NRK."
+      },
+      {
+        "claim": "Novinky: у казці героїня сором'язлива й скривджена, у фільмі активна, самостійна, цілеспрямована: їздить верхи, полює і сама обирає принца; саме це зробило фільм культовим",
+        "status": "wrong",
+        "evidence": "Novinky / Právo (10.09.2016): «nesmělou, plachou a utiskovanou dívkou» → «aktivní, samostatnou a cílevědomou mladou ženu»; «získaly i díky tomu v Německu a Norsku kultovní status» («зокрема й завдяки цьому»). Про верхову їзду, полювання й вибір принца в статті нічого немає. Дослідників названо: міжнародна група з 7 науковців, книжка «Tři oříšky pro Popelku», кіноісторик Павел Скопал (Масариків університет).",
+        "sourceUrl": "https://www.novinky.cz/clanek/domaci-vedci-zjistovali-proc-nemci-a-norove-miluji-ceskou-popelku-40007342",
+        "fix": "Прибрати «їздить верхи, полює і сама обирає принца» з атрибуції Novinky (або подати як опис сюжету окремим реченням без посилання на дослідників). «Саме це» → «зокрема й це». Назвати Павела Скопала."
+      },
+      {
+        "claim": "Allociné: від «Сам удома» вже 35 років ніхто не перемикає",
+        "status": "confirmed",
+        "evidence": "Заголовок Allociné (14.12.2025): «Depuis 35 ans, quand on tombe sur ce film familial parfait à la télé, personne n'a envie de changer de chaîne».",
+        "sourceUrl": "https://www.allocine.fr/article/fichearticle_gen_carticle=1000180426.html",
+        "fix": "Точніше: «нікому не хочеться перемикати, коли натрапляєш на нього по телевізору»."
+      },
+      {
+        "claim": "Le Père Noël est une ordure (1982) вийшов улітку і став культовим завдяки телепоказам",
+        "status": "doubtful",
+        "evidence": "Cineserie підтверджує культовий статус «grâce à sa diffusion à la télévision», але не каже про літо й не описує сюжет. Фільм вийшов у прокат 25 серпня 1982 року — це правда, але потребує власного джерела.",
+        "sourceUrl": "https://www.cineserie.com/news/cinema/top-10-repliques-incontournables-pere-noel-ordure-474359/",
+        "fix": "Додати джерело про дату прокату (наприклад, CNC або Allociné). Сюжет: чергування телефону довіри SOS Détresse Amitié у різдвяну ніч, тобто саме «різдвяна ніч», а не просто «нічна зміна»."
+      },
+      {
+        "claim": "Italia 1 показує Trading Places на Святвечір з кінця 1990-х",
+        "status": "doubtful",
+        "evidence": "QuiFinanza, на яку посилається текст, пише, що фільм став постійним «soltanto nel corso degli anni Duemila». Поширена версія — 1997 рік, але в тексті немає джерела.",
+        "sourceUrl": "https://quifinanza.it/info-utili/video/una-poltrona-per-due-incassi-dove-vedere-film-natale/596069/",
+        "fix": "Знайти першоджерело (Mediaset) або написати «уже понад чверть століття»/«з 2000-х» відповідно до джерела."
+      },
+      {
+        "claim": "Сюжет Trading Places: багаті брати-біржовики на парі міняють життям бездомного шахрая і свого менеджера, а потім програють обом",
+        "status": "confirmed",
+        "evidence": "Загалом правильно: брати Дюки (товарні брокери) б'ються об заклад на долар, міняють місцями вуличного шахрая Біллі Рея Валентайна і керівника їхньої фірми Луїса Вінторпа; ті об'єднуються й розоряють Дюків на ф'ючерсах.",
+        "sourceUrl": "https://www.ilpost.it/2023/12/24/il-finale-di-una-poltrona-per-due-spiegato/",
+        "fix": "«бездомного шахрая» → «вуличного шахрая»; «власного менеджера» → «керівника своєї фірми»; «програють обом» → «а ті об'єднуються й розоряють братів на біржі»."
+      },
+      {
+        "claim": "У 2025 році, за даними Auditel, Trading Places подивилися понад 2 млн італійців",
+        "status": "confirmed",
+        "evidence": "Centro Meteo Italiano: «2 milioni 86mila telespettatori e il 15.4% di share» (24.12.2025).",
+        "sourceUrl": "https://www.centrometeoitaliano.it/attualita/ascolti-tv-chi-ha-vinto-la-sfida-di-mercoledi-24-dicembre-2025-i-dati-auditel-175983/",
+        "fix": "Метеосайт — слабке джерело; краще оригінальні дані Auditel або медіавидання (Davide Maggio, TvBlog)."
+      },
+      {
+        "claim": "QuiFinanza: традицію створила Mediaset, і вона приносить добрі гроші майже без витрат",
+        "status": "confirmed",
+        "evidence": "«Una tradizione confezionata da Mediaset… Ottimi guadagni a costo quasi zero» (24.12.2021).",
+        "sourceUrl": "https://quifinanza.it/info-utili/video/una-poltrona-per-due-incassi-dove-vedere-film-natale/596069/",
+        "fix": ""
+      },
+      {
+        "claim": "El Gordo 22 грудня; номери співають учні школи Сан-Ільдефонсо",
+        "status": "confirmed",
+        "evidence": "Don Quijote (сайт мовної школи) підтверджує 22 грудня і «schoolchildren», але не школу Сан-Ільдефонсо; школу підтверджує відео RTVE в тексті.",
+        "sourceUrl": "https://www.donquijote.org/spanish-culture/holidays/christmas",
+        "fix": "Замінити Don Quijote на першоджерело — Loterías y Apuestas del Estado або RTVE."
+      },
+      {
+        "claim": "DNotícias: «Сам удома» рік за роком має гарантоване місце в сітці",
+        "status": "confirmed",
+        "evidence": "«tem lugar garantido na grelha dos canais portugueses»; 2022 року показував SIC.",
+        "sourceUrl": "https://www.dnoticias.pt/2022/12/24/341611-sozinho-em-casa-nao-podia-falta-na-noite-de-natal/",
+        "fix": "Назвати SIC тут, бо далі текст пише «Polsat і SIC», а SIC раніше не згадано."
+      },
+      {
+        "claim": "Sábado: для двох третин людей, старших за 30, Різдво було неможливим без Natal dos Hospitais",
+        "status": "doubtful",
+        "evidence": "Це риторична фраза колонки Анжели Маркеш (21.12.2019), а не дані опитування: «dois terços da população acima dos 30 anos passou a infância a ter uma coisa como certa».",
+        "sourceUrl": "https://www.sabado.pt/gps/detalhe/nao-saia-do-seu-lugar-ha-isto-tudo-para-ver-na-televisao-este-natal",
+        "fix": "Не подавати як статистику: «оглядачка Sábado Анжела Маркеш жартує, що для покоління, старшого за 30, Різдво не було Різдвом без…»."
+      },
+      {
+        "claim": "Греція, To Vima: 22,4% у «Сам удома» і 29,1% у продовження (2015)",
+        "status": "confirmed",
+        "evidence": "«έφτασε το 22,4% στο σύνολο»; продовження «29,1% και 36,2% στο 15-44». Це частки аудиторії (share), а не частка всіх глядачів країни; канал у статті не названо.",
+        "sourceUrl": "https://www.tovima.gr/2015/12/29/media/and-the-winner-is-3/",
+        "fix": "«зібрав 22,4% глядачів» → «мав частку 22,4% аудиторії». Джерелу 11 років — краще свіжіші дані."
+      },
+      {
+        "claim": "Only Fools and Horses 8 разів очолювала різдвяний рейтинг; серію 2001 року подивилися понад 21 млн",
+        "status": "confirmed",
+        "evidence": "Shields Gazette: «topped the Christmas Day ratings eight times: from 1990 to 1993, in 1996, and from 2001 to 2003»; «21.3 million viewers in 2001». Першоджерело цифр — BARB.",
+        "sourceUrl": "https://shieldsgazette.com/news/nine-fascinating-facts-about-christmas-day-tv-361940",
+        "fix": "Бажано послатися на BARB або BBC."
+      },
+      {
+        "claim": "Vreme: на B92 різдвяні й новорічні випуски «культових гумористичних серіалів» Only Fools and Horses та «Алло, алло!»",
+        "status": "doubtful",
+        "evidence": "Цитата точна («božićni i novogodišnji specijali kultnih humorističkih serija Mućke i Alo, alo»), але статті 28.12.2005 — 21 рік, а телеканал B92 2017 року перейменовано на O2. Текст подає це як теперішню традицію («став святковим гостем»).",
+        "sourceUrl": "https://vreme.com/mozaik/opa-cupa-i-reprize/",
+        "fix": "«Ще 2005 року белградський тижневик Vreme…» і перевірити, чи традиція жива (сучасна програма сербських каналів), або прибрати абзац."
+      },
+      {
+        "claim": "Розіграш Milli Piyango наживо в ніч на 1 січня; минулого року рекордні 800 млн лір",
+        "status": "confirmed",
+        "evidence": "CNN Türk (25.12.2025): «800 milyon TL'lik rekor ikramiye», «31 Aralık 2025 gecesi televizyonda canlı», «Bir Milli Piyango geleneği».",
+        "sourceUrl": "https://www.cnnturk.com/turkiye/galeri/milli-piyangoda-rekor-heyecan-800-milyon-tl-icin-bilet-kuyruklari-olustu-2377023",
+        "fix": "«Минулого року» → «у розіграші 31 грудня 2025 року»; перевірте розмір призу 2026 року перед публікацією."
+      },
+      {
+        "claim": "Юксель Айтуг (Sabah) іронізував, що FOX учергове показав шоу Ати Демірера, яке глядачі знають напам'ять",
+        "status": "confirmed",
+        "evidence": "«FOX ise artık her sahnesini ezberlediğimiz Ata Demirer Gazinosu'nu bilmem kaçıncı kez ekrana sürerek… temcit pilavı geleneğini bozmadı» (03.01.2023).",
+        "sourceUrl": "https://www.sabah.com.tr/yazarlar/gunaydin/aytug/2023/01/03/pttciler-neler-izledi/amp",
+        "fix": "Указати рік (ніч на 2023-й) і назву шоу «Ata Demirer Gazinosu»."
+      },
+      {
+        "claim": "Kōhaku: 40,2% у середньому за десятиліття до 2009 (за підрахунками The Japan Times); 34,3% у 2021 — рекордно низький",
+        "status": "confirmed",
+        "evidence": "Japan Times 2009: «an average of 40.2 percent over the last decade». Japan Times 2022: «record low of 34.3%», дані Video Research. Це телерейтинги (домогосподарства регіону Канто, друга частина програми), а не «відсоток глядачів».",
+        "sourceUrl": "https://www.japantimes.co.jp/culture/2022/01/02/entertainment-news/ratings-nhk-kohaku-record-low/",
+        "fix": "«За підрахунками The Japan Times» → «за даними компанії Video Research»; «мала 40,2% глядачів» → «мала середній рейтинг 40,2%»."
+      },
+      {
+        "claim": "ABS-CBN робить різдвяні ролики з 1990-х, глядачі на них чекають",
+        "status": "confirmed",
+        "evidence": "Interaksyon: «producing Christmas campaigns since the 1990s», «much-awaited», розділ «Annual tradition».",
+        "sourceUrl": "https://interaksyon.philstar.com/trends-spotlights/2021/11/13/204356/anditotayoparasaisatisa-abs-cbn-releases-christmas-id-ng-pilipino/",
+        "fix": ""
+      },
+      {
+        "claim": "Mail & Guardian: західні святкові фільми; Ретабіле Рамафакела — співавторка How To Ruin Love; родинний улюблений «Сам удома»; діти передивляються Disaster Holiday",
+        "status": "confirmed",
+        "evidence": "«dominated by festive entertainment rooted in Western culture», «felt distant from our everyday lived experiences»; «co-creator and co-executive producer» (How To Ruin Love); «Home Alone… household favourite»; «kids rewatching our film Disaster Holiday every holiday break».",
+        "sourceUrl": "https://mg.co.za/friday/2025-12-25-netflix-reimagining-december-viewing/",
+        "fix": "У джерелі «культура, а не фільми»: «місцеві екрани роками заповнювали західні святкові програми». Додати, що Disaster Holiday — фільм Netflix її компанії Burnt Onion."
+      },
+      {
+        "claim": "HBO покаже перші дві серії 25 грудня, решту щонеділі до 7 лютого",
+        "status": "confirmed",
+        "evidence": "Deseret: дві серії 25 грудня на HBO і HBO Max, далі щонеділі з 3 січня до 7 лютого, усього 8 серій. Deseret переказує оголошення HBO — це ланцюжок.",
+        "sourceUrl": "https://www.deseret.com/entertainment/2026/12/01/harry-potter-hbo-series-release-schedule/",
+        "fix": "Послатися на прес-реліз HBO / Warner Bros. Discovery."
+      },
+      {
+        "claim": "HBO Max офіційно працює в Україні з 14 жовтня 2025 року",
+        "status": "confirmed",
+        "evidence": "Mind.ua, Forbes Україна, dev.ua, ITC від 14.10.2025 повідомляють про офіційний старт. Сторінку Mezha відкрити не вдалося (помилка клієнта).",
+        "sourceUrl": "https://forbes.ua/news/striming-hbo-max-pochav-robotu-v-ukraini-yaka-tsina-pidpiski-14102025-33343",
+        "fix": "Краще посилання на заяву WBD або робоче посилання (Mezha AMP не відкривається)."
+      },
+      {
+        "claim": "Фринтон помер 1968 року і не пив",
+        "status": "confirmed",
+        "evidence": "Klikk: «Freddie Frinton var avholdsmann»; «døde av et hjerteinfarkt i 1968, 59 år gammel».",
+        "sourceUrl": "https://www.klikk.no/underholdning/grevinnen-og-hovmesteren-slik-ble-den-en-tv-suksess-7583399",
+        "fix": ""
+      },
+      {
+        "claim": "NDR вирішив показувати скетч лише раз на рік, у новорічну ніч",
+        "status": "doubtful",
+        "evidence": "У Німеччині 31 грудня скетч показують багато разів на різних каналах ARD (Das Erste, треті програми); з 1972-го його показували в усіх третіх програмах. «Лише раз на рік» не має джерела.",
+        "sourceUrl": "https://www.fernsehserien.de/dinner-for-one",
+        "fix": "«NDR і треті програми ARD з 1972 року ставили скетч лише в новорічну ніч»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Норвегія вмикає державний канал NRK",
+        "problem": "NRK — суспільний мовник, а не державний; для «медіа про медіа» це принципово.",
+        "fix": "Норвегія вмикає суспільний канал NRK"
+      },
+      {
+        "fragment": "Там показують чорно-білий британський скетч 1963 року",
+        "problem": "Скетч британський, але запис 1963 року — німецький (NDR). У гачку варто сказати точно.",
+        "fix": "Там показують чорно-білий запис британського скетчу, який німецький канал NDR зробив 1963 року"
+      },
+      {
+        "fragment": "Таке «те саме, що й щороку» є майже в кожній країні.",
+        "problem": "Алюзія на «The same procedure as every year, James» не працює, бо фразу в тексті ніде не наведено.",
+        "fix": "Навести репліку («The same procedure as every year, James») у сцені з Джеймсом, а далі вже обігрувати."
+      },
+      {
+        "fragment": "звичка, яку йому виховав телеканал",
+        "problem": "Керування «виховати кому» — калька.",
+        "fix": "звичка, яку в ньому виховав телеканал"
+      },
+      {
+        "fragment": "Тому цікаво подивитися, які звички виховали різні країни.",
+        "problem": "Млявий натграф, «цікаво подивитися» — порожнє слово; до того ж звички виховували канали, а не країни.",
+        "fix": "Ось які звички за пів століття виховали телеканали від Осло до Маніли."
+      },
+      {
+        "fragment": "Цікаво, що той самий Делбой",
+        "problem": "Порожній вступ «Цікаво, що».",
+        "fix": "Той самий Делбой став святковим гостем і в Сербії."
+      },
+      {
+        "fragment": "діти щоканікул передивляються",
+        "problem": "«Щоканікул» — штучне слово.",
+        "fix": "діти на кожних канікулах передивляються"
+      },
+      {
+        "fragment": "Різдво в Туреччині не головне свято",
+        "problem": "Неточно: у Туреччині більшість мешканців Різдво не святкує.",
+        "fix": "У Туреччині Різдво майже не святкують, зате є новорічна ніч"
+      },
+      {
+        "fragment": "Норвезький Джеймс п'яніє в кадрі",
+        "problem": "Джеймс — британський дворецький у німецькому записі; «норвезький» плутає.",
+        "fix": "Улюблений норвежцями Джеймс п'яніє в кадрі."
+      },
+      {
+        "fragment": "ніколи не дивилося менше мільйона людей",
+        "problem": "Неузгодженість: «Dinner for One ніколи не дивилося» — підмет «людей», конструкція важка.",
+        "fix": "Dinner for One ніколи не збирав менше мільйона глядачів"
+      },
+      {
+        "fragment": "Майже всі вони виникли не з чийогось задуму, а з розкладу.",
+        "problem": "Повторює думку натграфу («ніхто не задумував як традицію») майже дослівно — тавтологія на рівні тексту.",
+        "fix": "Скоротити підсумковий розділ або дати в ньому нову думку (наприклад, приклади, коли канал намагався прибрати традицію, а глядачі повернули: NRK 1992, DR 1985, SVT у 1970-х)."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела; ланцюжки заборонені",
+        "fragment": "за даними Nielsen, його [подивилися 4,39 мільйона поляків](https://rozrywka.spidersweb.pl/",
+        "fix": "Spider's Web переказує Wirtualne Media, яке переказує Nielsen. Послатися на Polsat або Wirtualnemedia.pl."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[покаже перші дві серії «Гаррі Поттера і філософського каменя» на Різдво, 25 грудня](https://www.deseret.com/",
+        "fix": "Посилання на прес-реліз HBO / WBD."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "За підрахунками The Japan Times",
+        "fix": "Дані Video Research; назвати їх і, якщо є, послатися на NHK/Video Research."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[виграшні номери співають школярі](https://www.donquijote.org/",
+        "fix": "Сайт мовної школи — не першоджерело. Послатися на Loterías y Apuestas del Estado або RTVE."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Як пише норвезьке видання [News in English]",
+        "fix": "Першоджерело історії про 1992 рік — сторінка NRK «Alt om Grevinnen og hovmesteren» (2004)."
+      },
+      {
+        "rule": "Джерело має підтверджувати те, що на нього посилаються",
+        "fragment": "Австрійська газета Der Standard пише, що [вперше скетч показали 8 березня 1963 року]",
+        "fix": "Der Standard цього не пише. Змінити і дату, і джерело (див. фактчек)."
+      },
+      {
+        "rule": "Людей при першій згадці — ім'я й прізвище жирним, з посадою",
+        "fragment": "концерт-шоу комедіанта Ати Демірера",
+        "fix": "комедіанта **Ати Демірера**"
+      },
+      {
+        "rule": "Людей при першій згадці — ім'я й прізвище жирним, з посадою",
+        "fragment": "Секрет цієї Попелюшки дослідники бачать у характері героїні.",
+        "fix": "Назвати кіноісторика **Павела Скопала** з Масарикового університету (Брно) і згадати книжку міжнародної групи дослідників."
+      },
+      {
+        "rule": "Далі — «пані/пан + ім'я»",
+        "fragment": "Фредді Фринтон помер 1968 року",
+        "fix": "Для історичної постаті можна лишити повне ім'я, але тоді однаково в усьому тексті; або «пан Фредді»."
+      },
+      {
+        "rule": "Оновлення: свіжі факти; час дієслова відповідає маркеру часу",
+        "fragment": "Белградський тижневик Vreme серед новорічних програм каналу B92 називає",
+        "fix": "Статті 2005 року, каналу B92 з 2017-го немає. Подати в минулому часі з роком або прибрати."
+      },
+      {
+        "rule": "Оновлення: свіжі факти",
+        "fragment": "В Естонії, за словами газети Postimees, суспільне телебачення ETV [«як заведено» ставить",
+        "fix": "Джерело 2007 року; потрібна свіжа програма ERR або «ще 2007 року…»."
+      },
+      {
+        "rule": "Іноземні назви — українською з поясненням",
+        "fragment": "Як пише норвезьке видання [News in English]",
+        "fix": "«англомовне норвезьке видання News in English» — інакше читач подумає, що це рубрика."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У гачку дати репліку «The same procedure as every year, James» і пояснити, що в Німеччині вона стала приказкою; тоді і заголовок, і фраза «те саме, що й щороку» матимуть опору.",
+        "why": "Зараз алюзія висить у повітрі, а це найвідоміша деталь скетчу."
+      },
+      {
+        "suggestion": "Натграф (абзац з маркером) переписати конкретніше: не «цікаво подивитися», а обіцянка — що спільного в цих традиціях і чому вони можуть зникнути в епоху стримінгу.",
+        "why": "Натграф має пояснювати, навіщо читати до кінця; зараз фінальне питання про стримінг з'являється лише наприкінці."
+      },
+      {
+        "suggestion": "Додати контраргумент до тези «звичку виховав телеканал»: випадки, коли глядачі змусили канал повернути програму (NRK 1992, DR 1985 — скетч прибрали, а після скарг повернули; SVT у 1970-х).",
+        "why": "Теза під маркером надто категорична; такі приклади роблять текст чеснішим і цікавішим, і вони вже частково є в тексті."
+      },
+      {
+        "suggestion": "Додати сильну деталь із документа ČT: 1974 року «Три горішки» дивилися 94% опитаних глядачів, фільм став програмою року — і в ČST його поставили, щоб загладити провал Святвечора 1973-го (замість анонсованої «Золотоволоски» показали ляльковий фільм 1955 року).",
+        "why": "Справжня сцена з першоджерела, яка точно ілюструє тезу про роль програмного директора."
+      },
+      {
+        "suggestion": "Розділ «Британія і Балкани» вужчий, ніж обіцяє: Балкани — лише Сербія і з джерелом 2005 року. Або оновити, або назвати «Британія і Сербія».",
+        "why": "Підзаголовок не має обіцяти більше, ніж є в тексті."
+      },
+      {
+        "suggestion": "Фінал про Фринтона — добрий факт-поворот, але після розділу про «Гаррі Поттера» з відкритим питанням виходить два фінали. Можна перенести факт про Фринтона в розділ «Однієї ночі в Блекпулі», а закінчити питанням про стримінг, або навпаки скоротити розділ про HBO до двох речень.",
+        "why": "Два кікери поспіль послаблюють один одного; до того ж фінал «повертається» до першої сцени, і за правилами такий прийом використовують зрідка."
+      },
+      {
+        "suggestion": "Додати Україну: що українські канали роками ставлять на Новий рік (наприклад, «Іронія долі» та її витіснення після 2014/2022) — хоча б абзац з джерелом.",
+        "why": "Текст для «медіа про медіа» з України; без українського контексту бракує найближчого читачеві прикладу і теми деколонізації святкової сітки."
+      },
+      {
+        "suggestion": "У підсумковому розділі зазначити, що частину традицій створили не програмні директори, а глядачі (скарги) і маркетинг (ABS-CBN, Milli Piyango).",
+        "why": "Лотерея й рекламні ролики не вписуються в тезу «звичка від розкладу» — це варто визнати."
+      }
+    ],
+    "headlineOptions": [
+      "The same procedure as every year: чому світ на свята дивиться те саме",
+      "Скетч, Кевін і Попелюшка: що країни світу дивляться на свята десятиліттями",
+      "Той самий фільм щороку. Як телеканали створили святкові традиції — і чи переживуть вони стримінг",
+      "Чому Норвегія 23 грудня вмикає той самий скетч, а Польща — «Сам удома»"
+    ],
+    "illustration": [
+      {
+        "type": "video",
+        "what": "Dinner for One зараз — фанатське завантаження (канал Nicolo) контенту NDR. Замінити на офіційне відео NDR / ARD Mediathek або офіційний канал NDR на YouTube.",
+        "whereInText": "після абзацу про скандал NRK 1992 року",
+        "sourceHint": "YouTube-канал NDR / ARD Mediathek «Dinner for One – Das Original»"
+      },
+      {
+        "type": "video",
+        "what": "Kalle Anka — фан-завантаження (Victor Olsson) контенту Disney/SVT; ризик блокування. Пошукати офіційний ролик SVT.",
+        "whereInText": "після абзацу про Швецію",
+        "sourceHint": "SVT Play / YouTube-канал SVT"
+      },
+      {
+        "type": "video",
+        "what": "Відео про Only Fools and Horses стоїть після сербського абзацу; краще поставити одразу після британського абзацу, а сербський лишити текстом.",
+        "whereInText": "між абзацами про Британію і Сербію",
+        "sourceHint": "BBC Comedy Greats (уже є)"
+      },
+      {
+        "type": "video",
+        "what": "У розділі про Японію немає ілюстрації; можна додати офіційний ролик NHK про Kōhaku.",
+        "whereInText": "після абзацу про Kōhaku Uta Gassen",
+        "sourceHint": "Офіційний YouTube-канал NHK"
+      },
+      {
+        "type": "photo",
+        "what": "Обкладинка — рекламний кадр NDR. Перевірити умови: прес-фото NDR зазвичай дозволені лише для редакційних матеріалів про програму, з обов'язковим підписом «Foto: NDR / Annemarie Aldag». Підпис у тексті правильний; варто зберегти підтвердження джерела (сторінку пресслужби NDR).",
+        "whereInText": "обкладинка",
+        "sourceHint": "presse.ndr.de / ard-foto.de"
+      },
+      {
+        "type": "document",
+        "what": "Сторінка документа ČT 1974 року про Святвечір з «Трьома горішками» — сильна документальна ілюстрація (скриншот), якщо дозволяють умови ČT.",
+        "whereInText": "абзац про Чехословацьке телебачення 1974 року",
+        "sourceHint": "img.ceskatelevize.cz/boss/document/1592.pdf"
+      }
+    ]
+  }
+}
