@@ -24,7 +24,9 @@ export function validate(t, source) {
   if (!t.bodyMd?.trim()) errors.push('empty bodyMd');
   for (const [k, v] of Object.entries({title: t.title, excerpt: t.excerpt, coverCaption: t.coverCaption}))
     if (CYRILLIC_RE.test(v || '')) errors.push(`Cyrillic in ${k}`);
-  errors.push(...translationProblems(source.body_md, t.bodyMd));
+  // Локалізовані діаграми (…-de.png замість …-uk.png) — те саме посилання.
+  const normImgs = md => String(md || '').replace(/(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp)(?=[)\s])/gi, '$1-uk.$3');
+  errors.push(...translationProblems(normImgs(source.body_md), normImgs(t.bodyMd)));
   return errors;
 }
 
