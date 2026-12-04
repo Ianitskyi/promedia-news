@@ -77,6 +77,27 @@
     return node;
   }
 
+  // Серія «Різдвяні історії ❄» (як на news.promedia.report, src/lib/render.js): плашка в рядку дати
+  // і зимова рамка на фото (рішення Андрія Яніцького 04.12.2026).
+  var SERIES_RE = /^Різдвяні історії(?: (\d+)\/(\d+))?$/;
+  var SERIES_LABEL = { uk: "Різдвяні історії", en: "Christmas stories", crh: "Milad hikâyeleri", de: "Weihnachtsgeschichten", pl: "Historie świąteczne", fr: "Histoires de Noël" };
+  var SNOWFLAKE_SVG = '<svg class="pm-series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4l2 1l2 -1"/><path d="M12 2v6.5l3 1.72"/><path d="M17.928 6.268l.134 2.232l1.866 1.232"/><path d="M20.66 7l-5.629 3.25l.01 3.458"/><path d="M19.928 14.268l-1.866 1.232l-.134 2.232"/><path d="M20.66 17l-5.629 -3.25l-2.99 1.738"/><path d="M14 20l-2 -1l-2 1"/><path d="M12 22v-6.5l-3 -1.72"/><path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232"/><path d="M3.34 17l5.629 -3.25l-.01 -3.458"/><path d="M4.072 9.732l1.866 -1.232l.134 -2.232"/><path d="M3.34 7l5.629 3.25l2.99 -1.738"/></svg>';
+  function seriesTags(item) {
+    return (Array.isArray(item.tags) ? item.tags : []).filter(function (t) { return SERIES_RE.test(String(t || "")); });
+  }
+  function isSeries(item) { return seriesTags(item).length > 0; }
+  function seriesBadge(item, lang) {
+    var list = seriesTags(item);
+    if (!list.length) return null;
+    var num = null;
+    list.forEach(function (t) { var m = String(t).match(SERIES_RE); if (m && m[1] && !num) num = m; });
+    var a = el("a", "pm-series-badge");
+    a.href = NEWS_ORIGIN + (lang && lang !== "uk" ? "/" + lang : "") + "/?tag=" + encodeURIComponent("Різдвяні історії");
+    a.innerHTML = SNOWFLAKE_SVG;
+    a.appendChild(el("span", "", (SERIES_LABEL[lang] || SERIES_LABEL.uk) + (num ? " " + num[1] + "/" + num[2] : "")));
+    return a;
+  }
+
   function metaLine(item, lang, mode) {
     var line = el("p", "pm-news-lead-meta");
     var r = rubric(item, lang);
@@ -91,6 +112,8 @@
     time.setAttribute("data-pm-time", mode || "feed");
     time.textContent = formatDate(item.publishedAt, lang);
     line.appendChild(time);
+    var series = seriesBadge(item, lang);
+    if (series) { line.appendChild(document.createTextNode(" ")); line.appendChild(series); }
     return line;
   }
 
@@ -116,6 +139,14 @@
       ".pm-news-lead{display:flex;flex-wrap:wrap;gap:40px;align-items:flex-start;color:#15142f;text-align:left}",
       ".pm-news-lead-main{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:14px}",
       ".pm-news-lead-media{display:block}",
+      ".pm-series-badge{display:inline-flex;align-items:center;gap:4px;margin-left:4px;padding:1px 8px 1px 6px;border-radius:4px;background:#e6effb;color:#1f5aa6!important;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;line-height:1.6;text-decoration:none!important;vertical-align:middle;white-space:nowrap}",
+      ".pm-series-badge:hover{color:#0d0c5c!important}",
+      ".pm-series-badge-icon{flex:none}",
+      ".pm-news-lead .pm-xmas-frame{position:relative;overflow:hidden;border-radius:8px}",
+      ".pm-news-lead .pm-xmas-frame img{border-radius:0}",
+      ".pm-xmas-frame::after{content:'';position:absolute;inset:0;z-index:2;pointer-events:none;border:11px solid #bcd8f3;border-radius:inherit;box-shadow:inset 0 0 0 4px rgba(255,255,255,.55);outline:1.5px dashed rgba(255,255,255,.95);outline-offset:-19px}",
+      ".pm-xmas-frame::before { content: \"\"; position: absolute; inset: 0; z-index: 3; pointer-events: none; background: url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 4l2 1l2 -1M12 2v6.5l3 1.72M17.928 6.268l.134 2.232l1.866 1.232M20.66 7l-5.629 3.25l.01 3.458M19.928 14.268l-1.866 1.232l-.134 2.232M20.66 17l-5.629 -3.25l-2.99 1.738M14 20l-2 -1l-2 1M12 22v-6.5l-3 -1.72M6.072 17.732l-.134 -2.232l-1.866 -1.232M3.34 17l5.629 -3.25l-.01 -3.458M4.072 9.732l1.866 -1.232l.134 -2.232M3.34 7l5.629 3.25l2.99 -1.738'/%3E%3C/svg%3E\") left 5px top 5px / 36px no-repeat, url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23ffffff' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M10 4l2 1l2 -1M12 2v6.5l3 1.72M17.928 6.268l.134 2.232l1.866 1.232M20.66 7l-5.629 3.25l.01 3.458M19.928 14.268l-1.866 1.232l-.134 2.232M20.66 17l-5.629 -3.25l-2.99 1.738M14 20l-2 -1l-2 1M12 22v-6.5l-3 -1.72M6.072 17.732l-.134 -2.232l-1.866 -1.232M3.34 17l5.629 -3.25l-.01 -3.458M4.072 9.732l1.866 -1.232l.134 -2.232M3.34 7l5.629 3.25l2.99 -1.738'/%3E%3C/svg%3E\") right 7px bottom 7px / 26px no-repeat; filter: drop-shadow(0 0 2px rgba(12,68,124,.5)); }",
+      "@media (max-width:640px){.pm-xmas-frame::after{border-width:7px;outline-offset:-13px}.pm-xmas-frame::before{background-size:28px,20px}}",
       ".pm-news-lead-media video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;object-position:var(--pm-pos-d,50% 20%);border-radius:8px}",
       "@media (max-width:620px){.pm-news-lead-media video{aspect-ratio:4/3;object-position:var(--pm-pos-m,50% 20%)}}",
       ".pm-news-lead-badge{position:absolute;left:10px;top:10px;z-index:3;padding:3px 8px;border-radius:4px;background:rgba(20,20,30,.62);color:#fff;font:600 12px/1.3 system-ui,-apple-system,'Segoe UI',sans-serif;pointer-events:none}",
@@ -206,7 +237,7 @@
       var photo = item.cardStyle === "hero" && !item.coverHideMobile ? localized(item, "coverImageUrl", lang) : "";
       if (photo) {
         li.className += " pm-news-lead-item--photo";
-        var pa = el("a", "pm-news-lead-item-photo");
+        var pa = el("a", "pm-news-lead-item-photo" + (isSeries(item) ? " pm-xmas-frame" : ""));
         pa.href = articleUrl(item, lang);
         pa.setAttribute("tabindex", "-1");
         pa.setAttribute("aria-hidden", "true");
@@ -238,7 +269,7 @@
       main.classList.add("pm-news-lead-main--media");
       if (hero.coverHideMobile) main.classList.add("pm-news-lead-main--no-mobile-photo");
       var motions = String(hero.coverMotion || "").split("+").filter(function (m) { return /^(zoom|glint|shimmer)$/.test(m); });
-      var media = el("a", "pm-news-lead-media" + (motions.length ? " pm-live" + motions.map(function (m) { return " pm-live--" + m; }).join("") : ""));
+      var media = el("a", "pm-news-lead-media" + (motions.length ? " pm-live" + motions.map(function (m) { return " pm-live--" + m; }).join("") : "") + (isSeries(hero) ? " pm-xmas-frame" : ""));
       media.href = href;
       var img = document.createElement("img");
       img.src = absoluteNewsUrl(cover);
