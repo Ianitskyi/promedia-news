@@ -267,6 +267,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anat-ben-david",
+    "tag": "Анат Бен-Давид",
+    "aliases": [],
+    "name": {
+      "uk": "Анат Бен-Давид",
+      "en": "Anat Ben-David"
+    },
+    "role": {
+      "uk": "професорка Відкритого університету Ізраїлю, керівниця проєкту Ze Be AI",
+      "en": "professor at the Open University of Israel, head of the Ze Be AI project"
+    },
+    "summary": {
+      "uk": "Дослідниця цифрових медіа, яка з командою відстежувала використання штучного інтелекту в агітації партій перед виборами до Кнесету 2026 року.",
+      "en": "Digital media researcher who, with her team, tracked the use of artificial intelligence in party campaigning ahead of Israel's 2026 Knesset election."
+    }
+  },
+  {
     "slug": "andrzej-poczobut",
     "tag": "Анджей Почобут",
     "aliases": [
@@ -729,6 +746,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кримськотатарський журналіст і письменник, засновник газети «Ватан хадими», редактор «Терджимана» після Ісмаїла Гаспринського; розстріляний 17 квітня 1938 року.",
       "en": "Crimean Tatar journalist and writer, founder of Vatan Hadimi and editor of Tercüman after Ismail Gasprinsky; executed on 17 April 1938."
+    }
+  },
+  {
+    "slug": "achiya-schatz",
+    "tag": "Ахія Шац",
+    "aliases": [],
+    "name": {
+      "uk": "Ахія Шац",
+      "en": "Achiya Schatz"
+    },
+    "role": {
+      "uk": "співзасновник ізраїльської громадської організації FakeReporter",
+      "en": "co-founder of the Israeli watchdog FakeReporter"
+    },
+    "summary": {
+      "uk": "Співзасновник FakeReporter — ізраїльської організації, яка відстежує дезінформацію, ботів і онлайн-маніпуляції.",
+      "en": "Co-founder of FakeReporter, an Israeli organisation that tracks disinformation, bots and online manipulation."
     }
   },
   {
@@ -7066,6 +7100,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер зі Львова, який перетворив студентський блог The Ukrainians на медіакомпанію з кількома виданнями й програмою підтримки читачів.",
       "en": "Lviv-born media manager who turned the student blog The Ukrainians into a media company with several outlets and a reader membership programme."
+    }
+  },
+  {
+    "slug": "tehilla-shwartz-altshuler",
+    "tag": "Тегілла Шварц Альтшулер",
+    "aliases": [],
+    "name": {
+      "uk": "Тегілла Шварц Альтшулер",
+      "en": "Tehilla Shwartz Altshuler"
+    },
+    "role": {
+      "uk": "старша наукова співробітниця Ізраїльського інституту демократії",
+      "en": "senior fellow at the Israel Democracy Institute"
+    },
+    "summary": {
+      "uk": "Дослідниця Ізраїльського інституту демократії, яка пише про вплив технологій і штучного інтелекту на демократію та вибори.",
+      "en": "Israel Democracy Institute fellow who writes about the impact of technology and artificial intelligence on democracy and elections."
     }
   },
   {

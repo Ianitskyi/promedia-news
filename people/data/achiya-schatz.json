@@ -1,0 +1,57 @@
+{
+  "slug": "achiya-schatz",
+  "group": "intl",
+  "country": "Ізраїль",
+  "kind": "expert",
+  "name": {
+    "uk": "Ахія Шац",
+    "en": "Achiya Schatz"
+  },
+  "sort": {
+    "uk": "Шац Ахія",
+    "en": "Schatz Achiya"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновник ізраїльської громадської організації FakeReporter",
+    "en": "co-founder of the Israeli watchdog FakeReporter"
+  },
+  "summary": {
+    "uk": "Співзасновник FakeReporter — ізраїльської організації, яка відстежує дезінформацію, ботів і онлайн-маніпуляції.",
+    "en": "Co-founder of FakeReporter, an Israeli organisation that tracks disinformation, bots and online manipulation."
+  },
+  "bio": {
+    "uk": "Ахія Шац — співзасновник FakeReporter. Організацію заснували 2020 року на основі неформальної мережі волонтерів, які стежили за цькуванням учасників протестів; тепер у ній близько 15 штатних працівників і десятки волонтерів, розповідав Інститут Reuters.\n\nПеред виборами до Кнесету 2026 року FakeReporter планував роботу в три кроки: до виборів — щеплювати людей від брехні, у день голосування — швидко спростовувати фейки в ситуаційній кімнаті, після — допомагати суспільству прийняти результати. «Ми не журналісти», — каже пан Ахія: FakeReporter працює для громадянського суспільства.\n\nЗа оглядом FakeReporter, фейки дня виборів 27 жовтня 2026 року разом набрали понад три мільйони переглядів."
+  },
+  "facts": [
+    [
+      "Організація",
+      "FakeReporter (з 2020)"
+    ],
+    [
+      "Сфера",
+      "протидія дезінформації"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Schatz"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Reuters Institute: Meet the Israeli watchdog tracking conspiracy theories, AI bots and online manipulation",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/news/meet-israeli-watchdog-tracking-conspiracy-theories-ai-bots-and-online-manipulation-ahead"
+    },
+    {
+      "title": "Ynet: огляд FakeReporter про фейки дня виборів",
+      "url": "https://www.ynetnews.com/tech-and-digital/article/rjorajjpfx"
+    },
+    {
+      "title": "Від амулетів до діпфейків. Як Ізраїль голосував у добу штучного інтелекту",
+      "url": "https://news.promedia.report/article/vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu"
+    }
+  ],
+  "updated": "2026-12-04"
+}

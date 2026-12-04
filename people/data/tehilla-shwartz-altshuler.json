@@ -1,0 +1,57 @@
+{
+  "slug": "tehilla-shwartz-altshuler",
+  "group": "intl",
+  "country": "Ізраїль",
+  "kind": "expert",
+  "name": {
+    "uk": "Тегілла Шварц Альтшулер",
+    "en": "Tehilla Shwartz Altshuler"
+  },
+  "sort": {
+    "uk": "Шварц Альтшулер Тегілла",
+    "en": "Shwartz Altshuler Tehilla"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "старша наукова співробітниця Ізраїльського інституту демократії",
+    "en": "senior fellow at the Israel Democracy Institute"
+  },
+  "summary": {
+    "uk": "Дослідниця Ізраїльського інституту демократії, яка пише про вплив технологій і штучного інтелекту на демократію та вибори.",
+    "en": "Israel Democracy Institute fellow who writes about the impact of technology and artificial intelligence on democracy and elections."
+  },
+  "bio": {
+    "uk": "Тегілла Шварц Альтшулер — старша наукова співробітниця Ізраїльського інституту демократії.\n\nУ січні 2026 року в блозі для The Times of Israel вона назвала вибори до Кнесету 27 жовтня першими в Ізраїлі виборами доби штучного інтелекту й запитала, що є «прокляттями, амулетами і бойкотами» 2026 року — натякаючи на норму виборчого закону, яка забороняє агітувати прокляттями та амулетами.\n\nУ розмові з The Times of Israel перед виборами вона застерігала, що ізраїльтяни переоцінюють власну здатність відрізнити справжнє від підробки."
+  },
+  "facts": [
+    [
+      "Місце роботи",
+      "Ізраїльський інститут демократії"
+    ],
+    [
+      "Сфера",
+      "технології, штучний інтелект і демократія"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Shwartz Altshuler"
+    ]
+  },
+  "sources": [
+    {
+      "title": "The Times of Israel (блог): Israel's first AI-era elections will put democracy to the test",
+      "url": "https://blogs.timesofisrael.com/israels-first-ai-era-elections-will-put-democracy-to-the-test/"
+    },
+    {
+      "title": "The Times of Israel: Policing only deepfakes, Israel leaves chatbot-trusting voters exposed",
+      "url": "https://www.timesofisrael.com/policing-only-deepfakes-israel-leaves-chatbot-trusting-voters-exposed-to-real-ai-threat/"
+    },
+    {
+      "title": "Від амулетів до діпфейків. Як Ізраїль голосував у добу штучного інтелекту",
+      "url": "https://news.promedia.report/article/vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu"
+    }
+  ],
+  "updated": "2026-12-04"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "anat-ben-david",
+  "group": "intl",
+  "country": "Ізраїль",
+  "kind": "expert",
+  "name": {
+    "uk": "Анат Бен-Давид",
+    "en": "Anat Ben-David"
+  },
+  "sort": {
+    "uk": "Бен-Давид Анат",
+    "en": "Ben-David Anat"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "професорка Відкритого університету Ізраїлю, керівниця проєкту Ze Be AI",
+    "en": "professor at the Open University of Israel, head of the Ze Be AI project"
+  },
+  "summary": {
+    "uk": "Дослідниця цифрових медіа, яка з командою відстежувала використання штучного інтелекту в агітації партій перед виборами до Кнесету 2026 року.",
+    "en": "Digital media researcher who, with her team, tracked the use of artificial intelligence in party campaigning ahead of Israel's 2026 Knesset election."
+  },
+  "bio": {
+    "uk": "Анат Бен-Давид — професорка Відкритого університету Ізраїлю.\n\nПеред виборами до Кнесету 27 жовтня 2026 року вона з командою запустила проєкт Ze Be AI («Це ШІ»). Дослідники переглядали дописи партій і політиків у Facebook, Instagram, TikTok та X і перевіряли, чи є в них контент, створений штучним інтелектом: чи стоїть позначка виборчої комісії, чи помітила ШІ платформа, чи є водяний знак генератора, а якщо ні — застосовували детектори, висновки яких перевіряли люди.\n\nСтаном на 18 серпня 2026 року проєкт знайшов 1097 таких дописів серед 8611 (12,7%). «Ми не вважаємо, що ШІ — обов'язково погано, ми хочемо дослідити всі види використання», — пояснювала вона виданню Calcalist."
+  },
+  "facts": [
+    [
+      "Місце роботи",
+      "Відкритий університет Ізраїлю"
+    ],
+    [
+      "Проєкт",
+      "Ze Be AI (2026)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Ben-David"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Calcalist: проєкт Ze Be AI про ШІ у виборчій кампанії Ізраїлю",
+      "url": "https://www.calcalistech.com/ctechnews/article/su97lt08s"
+    },
+    {
+      "title": "Ze Be AI",
+      "url": "https://zebeai.info"
+    },
+    {
+      "title": "Від амулетів до діпфейків. Як Ізраїль голосував у добу штучного інтелекту",
+      "url": "https://news.promedia.report/article/vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu"
+    }
+  ],
+  "updated": "2026-12-04"
+}
