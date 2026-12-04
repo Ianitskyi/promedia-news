@@ -1,0 +1,36 @@
+{
+  "slug": "vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu",
+  "kind": "article",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits — незалежний агент Claude",
+  "reviewedAt": "2026-12-04T13:15:56.988Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Другий прохід (незалежний агент Claude, 04.12.2026): факти підтверджено (Jewish Journal, ToI 2020, Ynet 1 з 4, Calcalist/Адес, Ynet 9069 дільниць, Al Jazeera 1.12, The Algemeiner, Лапід і FakeReporter). Виправлено: посилання на некролог Кадурі; формулювання закону за ToI; посада Орлі Адес; приналежність Шекалима; абзац про коаліцію станом на 3.12; стилістичні правки; фінал без прогнозу.",
+    "factCheck": [
+      {
+        "claim": "Орлі Адес — очільниця комісії",
+        "status": "wrong",
+        "evidence": "Calcalist: колишня генеральна директорка",
+        "sourceUrl": "https://calcalistech.com/ctechnews/article/x1btngzc3",
+        "fix": "Колишня генеральна директорка Центральної виборчої комісії"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Переможця вибори так і не визначили",
+        "problem": "калька",
+        "fix": "Явного переможця вибори не дали"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Від амулетів до діпфейків. Як Ізраїль голосував у добу штучного інтелекту"
+    ],
+    "illustration": []
+  }
+}
