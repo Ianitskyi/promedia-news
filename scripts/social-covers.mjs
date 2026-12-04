@@ -6,7 +6,9 @@
 // а потім `--apply` записує їх у дані обкладинки як og (токен Cloudflare не має запису в R2).
 // Картинку перероблено, коли змінилася обкладинка або точка фокусу.
 import {execFileSync} from 'node:child_process';
-import {writeFileSync, readFileSync, mkdirSync, existsSync} from 'node:fs';
+import {writeFileSync, readFileSync, mkdirSync, existsSync, mkdtempSync} from 'node:fs';
+import {tmpdir} from 'node:os';
+import {join} from 'node:path';
 import {createHash} from 'node:crypto';
 import sharp from 'sharp';
 
@@ -34,6 +36,33 @@ const chosen = p => { const v = point(p); return v && !(v.x === 50 && v.y === 50
 const FORMATS = ['desktop', 'mobile', 'social', 'feed'];
 const point = p => p && Number.isFinite(Number(p.x)) && Number.isFinite(Number(p.y))
   ? {x: Math.max(0, Math.min(100, Number(p.x))), y: Math.max(0, Math.min(100, Number(p.y)))} : null;
+
+// Обличчя через OpenCV (scripts/face-focus.py). Якщо Python чи модель недоступні — null,
+// і далі працює запасний варіант («увага» sharp).
+const TMP = mkdtempSync(join(tmpdir(), 'pm-faces-'));
+function detectFaces(buffer) {
+  try {
+    const file = join(TMP, 'img.jpg');
+    writeFileSync(file, buffer);
+    const faces = JSON.parse(execFileSync('python3', ['scripts/face-focus.py', file], {encoding: 'utf8', timeout: 60000, stdio: ['ignore', 'pipe', 'ignore']}));
+    return Array.isArray(faces) ? faces : null;
+  } catch (err) {
+    console.log(`::warning::Пошук облич не спрацював: ${err.message.split('\n')[0]}`);
+    return null;
+  }
+}
+// Кадр 1,91:1 ставимо так, щоб обличчя (або група облич) було трохи вище середини —
+// над головою лишається повітря, а підборіддя й комір не забирають кадр.
+function focusFromFaces(faces, width, height) {
+  const big = Math.max(...faces.map(f => f.w * f.h));
+  const main = faces.filter(f => f.w * f.h >= big * 0.25);
+  const x1 = Math.min(...main.map(f => f.x)), x2 = Math.max(...main.map(f => f.x + f.w));
+  const y1 = Math.min(...main.map(f => f.y)), y2 = Math.max(...main.map(f => f.y + f.h));
+  const cropW = Math.min(width, Math.round(height * OUT_W / OUT_H));
+  const cropH = Math.round(cropW * OUT_H / OUT_W);
+  const pos = (start, full, crop) => full > crop ? Math.round(Math.max(0, Math.min(100, start / (full - crop) * 100))) : 50;
+  return {x: pos((x1 + x2) / 2 - cropW / 2, width, cropW), y: pos((y1 + y2) / 2 - cropH * 0.45, height, cropH)};
+}
 
 const COLUMNS = [['cover_image_url', 'cover_crop_data'], ['cover_image_url_en', 'cover_crop_data_en'], ['cover_image_url_crh', 'cover_crop_data_crh']];
 
@@ -75,8 +104,16 @@ for (const row of rows) {
     const src = row[urlCol];
     if (!src) continue;
     const meta = parse(row[dataCol]);
-    const manual = chosen(meta.social) || chosen(meta.desktop) || chosen(meta.feed);
-    if (manual && meta.og && meta.og.signature === `v3|${src}|${manual.x}|${manual.y}`) continue;
+    const sig = (meta.og && meta.og.signature) || '';
+    // Кадр, який поставив робот, — це однакова точка в усіх форматах, записана в підпис.
+    // Старі (v3) перераховуємо один раз уже з пошуком облич; нові (v4) лишаємо як є.
+    // Щойно людина змінила кадр в адмінці, точки розходяться з підписом — тоді діє її кадр.
+    const prev = sig.match(/^(v3|v4)\|(.*)\|(\d+)\|(\d+)$/);
+    const wasAuto = Boolean(prev && prev[2] === src && (prev[1] === 'v3' || meta.og.auto === true)
+      && FORMATS.every(f => { const v = point(meta[f]); return v && v.x === Number(prev[3]) && v.y === Number(prev[4]); }));
+    if (wasAuto && prev[1] === 'v4') continue;
+    const manual = wasAuto ? null : (chosen(meta.social) || chosen(meta.desktop) || chosen(meta.feed));
+    if (manual && sig === `v3|${src}|${manual.x}|${manual.y}`) continue;
     let buffer;
     try {
       const res = await fetch(new URL(src, ORIGIN), {headers: {'User-Agent': 'ProMediaSocialCovers/1.0 (https://news.promedia.report)'}});
@@ -95,6 +132,11 @@ for (const row of rows) {
     // Кадр ніхто не виставляв — знаходимо найцікавіше місце (обличчя, шкіра, контраст)
     // і записуємо його для всіх форматів: сайт, головна, сторіз, соцмережі.
     let autoPoint = null, focus = manual;
+    const faces = focus ? null : detectFaces(buffer);
+    if (!focus && faces && faces.length) {
+      autoPoint = focus = focusFromFaces(faces, width, height);
+      console.log(`Face focus for ${row.slug} (${urlCol}): ${focus.x}% ${focus.y}% (${faces.length} face(s))`);
+    }
     if (!focus) {
       // Спершу зменшуємо: так координати уваги sharp рахуються в розмірах цього зменшеного фото.
       const small = await sharp(buffer).resize(600, 600, {fit: 'inside'}).png().toBuffer({resolveWithObject: true});
@@ -115,9 +157,9 @@ for (const row of rows) {
       if (autoPoint.x === 50 && autoPoint.y === 50) autoPoint = focus = {x: 50, y: 49};
       console.log(`Auto focus for ${row.slug} (${urlCol}): ${focus.x}% ${focus.y}%`);
     }
-    const signature = `v3|${src}|${focus.x}|${focus.y}`;
+    const signature = `${autoPoint ? 'v4' : 'v3'}|${src}|${focus.x}|${focus.y}`;
     if (!autoPoint && meta.og && meta.og.signature === signature) continue;
-    let og = {signature};
+    let og = {signature, ...(autoPoint ? {auto: true} : {})};
     // Робимо картинку для всіх обкладинок, і широких теж: Facebook не завжди тягне фото
     // з Wikimedia Commons і без розмірів 1200×630 часто публікує пост без фото.
     {
@@ -130,7 +172,7 @@ for (const row of rows) {
       const name = `${row.id}-${urlCol.replace(/_/g, '-')}-${createHash('sha1').update(signature).digest('hex').slice(0, 10)}.jpg`;
       mkdirSync(OUT_DIR, {recursive: true});
       writeFileSync(`${OUT_DIR}/${name}`, jpeg);
-      og = {signature, url: `/img/social/${name}`};
+      og = {...og, url: `/img/social/${name}`};
       made++;
       console.log(`Social cover for ${row.slug} (${urlCol}): ${og.url}`);
     }

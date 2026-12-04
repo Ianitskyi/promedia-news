@@ -12,6 +12,7 @@ on:
     branches: [main]
     paths:
       - 'scripts/social-covers.mjs'
+      - 'scripts/face-focus.py'
       - '.github/workflows/social-covers.yml'
   workflow_dispatch:
 
@@ -33,6 +34,8 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci && npm i --no-save sharp
+      # Пошук облич для автоматичного кадру (scripts/face-focus.py, модель YuNet у scripts/models).
+      - run: pip install --quiet opencv-python-headless
       - name: Make social covers
         env:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
