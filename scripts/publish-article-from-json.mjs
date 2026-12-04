@@ -483,6 +483,19 @@ for (const f of files) {
     for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
       if (a[k] && /⟦[^⟧]+⟧/.test(a[k])) throw Error(`Unfilled placeholder in ${k} of ${f}`);
     }
+    // Лише новий кадр без заміни фото (04.12.2026, Мона Чалабі: автокадр обрав руку замість обличчя):
+    // "coverFocusRevision" = "revision" і cover.focus = {mobile, desktop, feed, social}. Решта даних
+    // обкладинки (підпис, alt) лишається; стара картинка для соцмереж (og) прибирається, і
+    // scripts/social-covers.mjs робить нову за цим кадром.
+    let focusSql = '';
+    if (a.coverFocusRevision && a.coverFocusRevision === a.revision && a.cover?.focus) {
+      const sets = ['mobile', 'desktop', 'feed', 'social'].flatMap(k => {
+        const p = a.cover.focus[k];
+        return p && Number.isFinite(Number(p.x)) && Number.isFinite(Number(p.y))
+          ? [`'$.${k}', json(${q(JSON.stringify({x: Number(p.x), y: Number(p.y)}))})`] : [];
+      });
+      if (sets.length) focusSql = `json_set(json_remove(CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END, '$.og'), ${sets.join(', ')})`;
+    }
     // Editing a published article never moves it to the top: the order follows the first
     // publication date. It becomes the lead story again only when the editor asks for it,
     // by setting "raiseToTop" to the same value as this "revision".
@@ -508,6 +521,7 @@ for (const f of files) {
       is_important = ${a.isImportant === undefined ? 'is_important' : (a.isImportant ? 1 : 0)},
       card_style = ${cardStyle ? q(cardStyle) : 'card_style'},
       ${newCover ? `cover_image_url = ${q(newCover)}, cover_crop_data = ${q(coverMeta(a))},` : ''}
+      ${!newCover && focusSql ? `cover_crop_data = ${focusSql},` : ''}
       updated_at = ${q(updatedAt)}
     WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});
     ${revisionBodyUpdates(a, marker)}

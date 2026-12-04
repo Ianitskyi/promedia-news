@@ -98,10 +98,19 @@ for (const row of rows) {
     if (!focus) {
       // Спершу зменшуємо: так координати уваги sharp рахуються в розмірах цього зменшеного фото.
       const small = await sharp(buffer).resize(600, 600, {fit: 'inside'}).png().toBuffer({resolveWithObject: true});
-      const w = small.info.width, h = small.info.height, side = Math.min(w, h);
-      const {info} = await sharp(small.data).resize(side, side, {fit: 'cover', position: sharp.strategy.attention}).toBuffer({resolveWithObject: true});
+      const w = small.info.width, h = small.info.height;
+      // На вертикальних фото шукаємо лише у верхніх 60%: «увага» sharp реагує на шкіру й контраст
+      // і на портреті з мікрофоном обрала руку з каблучкою замість обличчя (Мона Чалабі, 04.12.2026).
+      const regionH = h > w ? Math.round(h * 0.6) : h;
+      const region = await sharp(small.data).extract({left: 0, top: 0, width: w, height: regionH}).toBuffer();
+      const side = Math.min(w, regionH);
+      const {info} = await sharp(region).resize(side, side, {fit: 'cover', position: sharp.strategy.attention}).toBuffer({resolveWithObject: true});
+      // Точка уваги — це центр цікавого місця, а кадр задається як object-position (0% — край,
+      // 100% — протилежний край). Переводимо так, щоб точка опинилася посередині кадру 1200×630.
+      const cropW = Math.min(w, Math.round(h * OUT_W / OUT_H)), cropH = Math.min(h, Math.round(w * OUT_H / OUT_W));
+      const toPos = (c, full, crop) => full > crop ? Math.round(Math.max(0, Math.min(100, (c - crop / 2) / (full - crop) * 100))) : 50;
       autoPoint = focus = Number.isFinite(info.attentionX) && Number.isFinite(info.attentionY) && w !== h
-        ? {x: Math.round(Math.max(0, Math.min(100, info.attentionX / w * 100))), y: Math.round(Math.max(0, Math.min(100, info.attentionY / h * 100)))}
+        ? {x: toPos(info.attentionX, w, cropW), y: toPos(info.attentionY, h, cropH)}
         : {x: 50, y: h > w ? 30 : 49};
       if (autoPoint.x === 50 && autoPoint.y === 50) autoPoint = focus = {x: 50, y: 49};
       console.log(`Auto focus for ${row.slug} (${urlCol}): ${focus.x}% ${focus.y}%`);

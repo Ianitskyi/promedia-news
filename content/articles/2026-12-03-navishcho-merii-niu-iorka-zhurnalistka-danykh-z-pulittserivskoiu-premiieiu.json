@@ -23,10 +23,29 @@
       "uk": "Мона Чалабі на симпозіумі у Вищій школі FH Joanneum (Австрія), 2013 рік. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
       "en": "Mona Chalabi at a symposium at FH Joanneum university (Austria), 2013. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
       "crh": "Mona Chalabi FH Joanneum yuqarı mektebindeki (Avstriya) simpoziumda, 2013 senesi. Fotoresim: ⟦MÜELLİF⟧ / Vikimedia Commons, ⟦LİTSENZİYA⟧."
+    },
+    "focus": {
+      "mobile": {
+        "x": 50,
+        "y": 22
+      },
+      "desktop": {
+        "x": 50,
+        "y": 22
+      },
+      "feed": {
+        "x": 50,
+        "y": 22
+      },
+      "social": {
+        "x": 50,
+        "y": 22
+      }
     }
   },
   "decision": "Andrii Ianitskyi",
   "cardStyle": "image",
   "publishAt": "2026-12-04T15:30:00+02:00",
-  "revision": "2026-12-03-qa"
+  "revision": "2026-12-04-kadr",
+  "coverFocusRevision": "2026-12-04-kadr"
 }
