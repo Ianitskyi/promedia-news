@@ -459,18 +459,23 @@ for (const f of files) {
     await resolveBodyCommons(a);
     await resolveBodyRemote(a);
     // A new cover for a published article: set "coverRevision" to the same value as "revision".
+    // Якщо після заміни фото текст правили ще раз і ревізія з фото так і не дійшла до сайту,
+    // обкладинку однаково ставимо — один раз (04.12.2026: у Кейна вийшло старе фото, бо
+    // revision пішла далі v2, а coverRevision лишився v2).
+    const coverDue = Boolean(a.coverRevision) && (a.coverRevision === a.revision ||
+      !d1(`SELECT 1 FROM editorial_data_fixes WHERE name IN (${q(`article_revision:${a.slug}:${a.coverRevision}`)}, ${q(`article_cover:${a.slug}:${a.coverRevision}`)})`).length);
     let newCover = null;
     if (a.cover?.commonsFile) {
       const credit = await commonsInfo(a.cover.commonsFile, a.cover.width);
       for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) if (a[k]) a[k] = fillCredit(a[k], credit);
       fillCaption(a.cover, credit);
-      if (a.coverRevision && a.coverRevision === a.revision) {
+      if (coverDue) {
         newCover = credit.thumb;
         console.log(`New cover for ${a.slug}: ${credit.page} — ${credit.author}, ${credit.licence}`);
       }
     }
     // Власне фото (cover.url) як нова обкладинка вже опублікованої новини.
-    if (!newCover && a.cover?.url && a.coverRevision && a.coverRevision === a.revision) {
+    if (!newCover && a.cover?.url && coverDue) {
       if (!/^\/img\/[a-z0-9/_-]+\.(jpe?g|png|webp)$/i.test(a.cover.url)) throw Error('cover.url must be a same-site /img/ path: ' + f);
       newCover = a.cover.url;
       console.log(`New cover for ${a.slug}: ${a.cover.url}`);
@@ -508,6 +513,7 @@ for (const f of files) {
     ${revisionBodyUpdates(a, marker)}
     ${pinSql(a, marker)}
     ${raise ? `UPDATE articles SET card_style = 'auto' WHERE card_style = 'hero' AND status = 'published' AND slug <> ${q(a.slug)} AND EXISTS (SELECT 1 FROM articles WHERE slug = ${q(a.slug)} AND status = 'published');` : ''}
+    ${newCover ? `INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(`article_cover:${a.slug}:${a.coverRevision}`)});` : ''}
     INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(marker)});`;
     const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'update.sql');
     writeFileSync(sqlFile, sql);
