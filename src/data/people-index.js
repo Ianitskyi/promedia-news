@@ -2690,6 +2690,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-kozlov",
+    "tag": "Дмитро Козлов",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Козлов",
+      "en": "Dmytro Kozlov"
+    },
+    "role": {
+      "uk": "член правління «Суспільного», відповідає за розвиток талантів, організацію та корпоративну культуру",
+      "en": "member of the managing board of Suspilne, responsible for talent development, organisation and corporate culture"
+    },
+    "summary": {
+      "uk": "Член правління «Суспільного» з липня 2021 року; відповідає за роботу з людьми й корпоративну культуру мовника.",
+      "en": "Member of Suspilne's managing board since July 2021, responsible for people management and the broadcaster's corporate culture."
+    }
+  },
+  {
     "slug": "dmytro-labutkin",
     "tag": "Дмитро Лабуткін",
     "aliases": [
@@ -7820,8 +7837,8 @@ export const PEOPLE = [
       "en": "British comedian (1909–1968)"
     },
     "summary": {
-      "uk": "Британський комік, який зіграв дворецького Джеймса в скетчі Dinner for One — найчастіше повторюваній телепрограмі, за даними Книги рекордів Гіннеса.",
-      "en": "British comedian who played the butler James in Dinner for One, the most frequently repeated TV programme according to Guinness World Records."
+      "uk": "Британський комік, який зіграв дворецького Джеймса в скетчі Dinner for One — скетчі, який, за даними Книги рекордів Гіннеса, найбільше разів показували щороку (49 новорічних показів на NDR).",
+      "en": "British comedian who played the butler James in Dinner for One, which holds the Guinness World Record for the most annual airings of a television comedy sketch."
     }
   },
   {
