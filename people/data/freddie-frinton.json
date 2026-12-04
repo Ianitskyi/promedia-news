@@ -1,0 +1,64 @@
+{
+  "slug": "freddie-frinton",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Фредді Фринтон",
+    "en": "Freddie Frinton"
+  },
+  "sort": {
+    "uk": "Фринтон Фредді",
+    "en": "Frinton Freddie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський комік (1909–1968)",
+    "en": "British comedian (1909–1968)"
+  },
+  "summary": {
+    "uk": "Британський комік, який зіграв дворецького Джеймса в скетчі Dinner for One — найчастіше повторюваній телепрограмі, за даними Книги рекордів Гіннеса.",
+    "en": "British comedian who played the butler James in Dinner for One, the most frequently repeated TV programme according to Guinness World Records."
+  },
+  "bio": {
+    "uk": "Фредді Фринтон (1909–1968) — британський комік мюзик-холів. Разом з акторкою Мей Ворден роками грав на сцені скетч Лорі Вайлі Dinner for One про дворецького Джеймса, який на 90-ліття міс Софі п'є за всіх її померлих гостей. 1963 року скетч записав німецький телеканал NDR. З 1972 року NDR щороку показує його в новорічну ніч, а норвезький NRK з 1980 року — 23 грудня. Самого Фринтона, за даними норвезького журналу Klikk, у житті не цікавив алкоголь: він не пив.",
+    "en": "Freddie Frinton (1909–1968) was a British music-hall comedian. For years he performed Lauri Wylie's sketch Dinner for One on stage with the actress May Warden: a butler, James, drinks on behalf of all of Miss Sophie's dead guests at her 90th birthday dinner. In 1963 the German broadcaster NDR recorded the sketch. NDR has aired it every New Year's Eve since 1972, and Norway's NRK on 23 December since 1980. According to the Norwegian magazine Klikk, Frinton himself did not drink."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1909–1968"
+    ],
+    [
+      "Найвідоміша роль",
+      "дворецький Джеймс у Dinner for One (1963)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Freddie Frinton"
+    ],
+    "check": [
+      "Frinton"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Guinness World Records: Most annual airings of a television comedy sketch",
+      "url": "https://www.guinnessworldrecords.com/world-records/455085-most-annual-airings-of-a-television-comedy-sketch"
+    },
+    {
+      "title": "Klikk: Grevinnen og hovmesteren — slik ble den en TV-suksess",
+      "url": "https://www.klikk.no/underholdning/grevinnen-og-hovmesteren-slik-ble-den-en-tv-suksess-7583399"
+    },
+    {
+      "title": "Der Standard: Dinner for One hat Geburtstag",
+      "url": "https://www.derstandard.at/story/3000000201079/dinner-for-one-hat-geburtstag-butler-james-bechert-seit-1963"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

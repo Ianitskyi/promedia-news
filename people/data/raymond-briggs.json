@@ -1,0 +1,56 @@
+{
+  "slug": "raymond-briggs",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Реймонд Бріггс",
+    "en": "Raymond Briggs"
+  },
+  "sort": {
+    "uk": "Бріггс Реймонд",
+    "en": "Briggs Raymond"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський ілюстратор і письменник (1934–2022)",
+    "en": "British illustrator and author (1934–2022)"
+  },
+  "summary": {
+    "uk": "Британський ілюстратор, автор книжки без слів «Сніговик» (1978), за якою зняли мультфільм, що став різдвяною традицією у Британії та Фінляндії.",
+    "en": "British illustrator whose wordless book The Snowman (1978) became an animated film and a Christmas tradition in Britain and Finland."
+  },
+  "bio": {
+    "uk": "Реймонд Бріггс (1934–2022) — британський ілюстратор, автор коміксів і книжок для дітей і дорослих. 1978 року видав книжку без слів «Сніговик» (The Snowman) про хлопчика, чий сніговик оживає вночі. За нею 1982 року зняли однойменний мультфільм, який показують на Святвечір, зокрема фінське суспільне Yle.",
+    "en": "Raymond Briggs (1934–2022) was a British illustrator and author of comics and books for children and adults. In 1978 he published the wordless book The Snowman, about a boy whose snowman comes to life at night. It became an animated film in 1982, now shown on Christmas Eve, including by Finland's public broadcaster Yle."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1934–2022"
+    ],
+    [
+      "Відома книжка",
+      "«Сніговик» (1978)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Raymond Briggs"
+    ],
+    "check": [
+      "Briggs"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Yle: Lumiukko jouluaattona",
+      "url": "https://yle.fi/a/20-184578"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

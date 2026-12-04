@@ -1,0 +1,56 @@
+{
+  "slug": "ata-demirer",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "other",
+  "name": {
+    "uk": "Ата Демірер",
+    "en": "Ata Demirer"
+  },
+  "sort": {
+    "uk": "Демірер Ата",
+    "en": "Demirer Ata"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "турецький комедіант, актор і режисер",
+    "en": "Turkish comedian, actor and director"
+  },
+  "summary": {
+    "uk": "Турецький комедіант, чиє концерт-шоу канал FOX роками повторює в новорічну ніч.",
+    "en": "Turkish comedian whose concert show the channel FOX has rerun on New Year's Eve for years."
+  },
+  "bio": {
+    "uk": "Ата Демірер — турецький комедіант, актор, сценарист і режисер. Його концерт-шоу турецький канал FOX неодноразово показував у новорічну ніч, і телеоглядач газети Sabah Юксель Айтуг 2023 року іронізував, що глядачі вже знають його напам'ять.",
+    "en": "Ata Demirer is a Turkish comedian, actor, screenwriter and director. The Turkish channel FOX has repeatedly aired his concert show on New Year's Eve; in 2023 the Sabah TV critic Yüksel Aytuğ joked that viewers already know it by heart."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Туреччина"
+    ],
+    [
+      "Сфера",
+      "комедія, кіно"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Ata Demirer"
+    ],
+    "check": [
+      "Demirer"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sabah: PTT'ciler neler izledi?",
+      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/aytug/2023/01/03/pttciler-neler-izledi/amp"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

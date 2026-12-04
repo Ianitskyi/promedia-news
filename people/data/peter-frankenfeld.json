@@ -1,0 +1,60 @@
+{
+  "slug": "peter-frankenfeld",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "journalist",
+  "name": {
+    "uk": "Петер Франкенфельд",
+    "en": "Peter Frankenfeld"
+  },
+  "sort": {
+    "uk": "Франкенфельд Петер",
+    "en": "Frankenfeld Peter"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "німецький телеведучий і конферансьє (1913–1979)",
+    "en": "German TV host and entertainer (1913–1979)"
+  },
+  "summary": {
+    "uk": "Німецький телеведучий, який побачив скетч Dinner for One у британському Блекпулі й привіз його на телеканал NDR.",
+    "en": "German TV host who saw Dinner for One in Blackpool and brought it to the broadcaster NDR."
+  },
+  "bio": {
+    "uk": "Петер Франкенфельд (1913–1979) — німецький конферансьє і один із перших зірок західнонімецького телебачення. У британському курортному місті Блекпул він побачив скетч Dinner for One у виконанні Фредді Фринтона й Мей Ворден і запросив акторів на телеканал NDR. Скетч уперше показали 1963 року в його передачі «Добрий вечір, Петер Франкенфельд» (Guten Abend, Peter Frankenfeld).",
+    "en": "Peter Frankenfeld (1913–1979) was a German entertainer and one of West German television's first stars. In the British seaside town of Blackpool he saw Dinner for One performed by Freddie Frinton and May Warden and invited them to NDR. The sketch was first shown in 1963 in his programme Guten Abend, Peter Frankenfeld."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1913–1979"
+    ],
+    [
+      "Відомий як",
+      "ведучий, який привіз Dinner for One на німецьке телебачення"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "de:Peter Frankenfeld"
+    ],
+    "check": [
+      "Frankenfeld"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Der Standard: Dinner for One hat Geburtstag",
+      "url": "https://www.derstandard.at/story/3000000201079/dinner-for-one-hat-geburtstag-butler-james-bechert-seit-1963"
+    },
+    {
+      "title": "fernsehserien.de: Dinner for One – Dokumentationen",
+      "url": "https://www.fernsehserien.de/dinner-for-one/episodenguide/0/23540"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

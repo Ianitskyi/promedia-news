@@ -766,6 +766,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ata-demirer",
+    "tag": "Ата Демірер",
+    "aliases": [],
+    "name": {
+      "uk": "Ата Демірер",
+      "en": "Ata Demirer"
+    },
+    "role": {
+      "uk": "турецький комедіант, актор і режисер",
+      "en": "Turkish comedian, actor and director"
+    },
+    "summary": {
+      "uk": "Турецький комедіант, чиє концерт-шоу канал FOX роками повторює в новорічну ніч.",
+      "en": "Turkish comedian whose concert show the channel FOX has rerun on New Year's Eve for years."
+    }
+  },
+  {
     "slug": "achiya-schatz",
     "tag": "Ахія Шац",
     "aliases": [],
@@ -4713,6 +4730,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "may-warden",
+    "tag": "Мей Ворден",
+    "aliases": [],
+    "name": {
+      "uk": "Мей Ворден",
+      "en": "May Warden"
+    },
+    "role": {
+      "uk": "британська акторка (1891–1978)",
+      "en": "British actress (1891–1978)"
+    },
+    "summary": {
+      "uk": "Британська акторка, яка зіграла міс Софі в скетчі Dinner for One, який щороку показують на свята в Німеччині, Скандинавії й Естонії.",
+      "en": "British actress who played Miss Sophie in Dinner for One, shown every holiday season in Germany, Scandinavia and Estonia."
+    }
+  },
+  {
     "slug": "may-jeong",
     "tag": "Мей Чон",
     "aliases": [],
@@ -5973,6 +6007,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "pavel-skopal",
+    "tag": "Павел Скопал",
+    "aliases": [],
+    "name": {
+      "uk": "Павел Скопал",
+      "en": "Pavel Skopal"
+    },
+    "role": {
+      "uk": "чеський кіноісторик, дослідник Масарикового університету",
+      "en": "Czech film historian, Masaryk University researcher"
+    },
+    "summary": {
+      "uk": "Чеський кіноісторик, який у міжнародній групі науковців досліджував, чому фільм «Три горішки для Попелюшки» став культовим у Німеччині й Норвегії.",
+      "en": "Czech film historian who, in an international research group, studied why Three Wishes for Cinderella became a cult film in Germany and Norway."
+    }
+  },
+  {
     "slug": "pavlo-sheremet",
     "tag": "Павло Шеремет",
     "aliases": [
@@ -6007,6 +6058,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує Reference Circle — мережею 37 незалежних медіа суспільного інтересу з 21 європейської країни.",
       "en": "Directs Reference Circle, a network of 37 independent public-interest media from 21 European countries."
+    }
+  },
+  {
+    "slug": "peter-frankenfeld",
+    "tag": "Петер Франкенфельд",
+    "aliases": [],
+    "name": {
+      "uk": "Петер Франкенфельд",
+      "en": "Peter Frankenfeld"
+    },
+    "role": {
+      "uk": "німецький телеведучий і конферансьє (1913–1979)",
+      "en": "German TV host and entertainer (1913–1979)"
+    },
+    "summary": {
+      "uk": "Німецький телеведучий, який побачив скетч Dinner for One у британському Блекпулі й привіз його на телеканал NDR.",
+      "en": "German TV host who saw Dinner for One in Blackpool and brought it to the broadcaster NDR."
     }
   },
   {
@@ -6157,6 +6225,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "raymond-briggs",
+    "tag": "Реймонд Бріггс",
+    "aliases": [],
+    "name": {
+      "uk": "Реймонд Бріггс",
+      "en": "Raymond Briggs"
+    },
+    "role": {
+      "uk": "британський ілюстратор і письменник (1934–2022)",
+      "en": "British illustrator and author (1934–2022)"
+    },
+    "summary": {
+      "uk": "Британський ілюстратор, автор книжки без слів «Сніговик» (1978), за якою зняли мультфільм, що став різдвяною традицією у Британії та Фінляндії.",
+      "en": "British illustrator whose wordless book The Snowman (1978) became an animated film and a Christmas tradition in Britain and Finland."
+    }
+  },
+  {
     "slug": "rachel-campos-duffy",
     "tag": "Рейчел Кампос-Даффі",
     "aliases": [],
@@ -6171,6 +6256,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американська телеведуча, співведуча ранкового шоу Fox & Friends Weekend на Fox News.",
       "en": "American TV host, co-host of the morning show Fox & Friends Weekend on Fox News."
+    }
+  },
+  {
+    "slug": "rethabile-ramaphakela",
+    "tag": "Ретабіле Рамафакела",
+    "aliases": [],
+    "name": {
+      "uk": "Ретабіле Рамафакела",
+      "en": "Rethabile Ramaphakela"
+    },
+    "role": {
+      "uk": "південноафриканська кінематографістка, співавторка серіалу How To Ruin Love",
+      "en": "South African filmmaker, co-creator of How To Ruin Love"
+    },
+    "summary": {
+      "uk": "Південноафриканська кінематографістка, співавторка й виконавча продюсерка серіалу How To Ruin Love і святкового фільму Disaster Holiday.",
+      "en": "South African filmmaker, co-creator and co-executive producer of How To Ruin Love and of the holiday film Disaster Holiday."
     }
   },
   {
@@ -7706,6 +7808,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "freddie-frinton",
+    "tag": "Фредді Фринтон",
+    "aliases": [],
+    "name": {
+      "uk": "Фредді Фринтон",
+      "en": "Freddie Frinton"
+    },
+    "role": {
+      "uk": "британський комік (1909–1968)",
+      "en": "British comedian (1909–1968)"
+    },
+    "summary": {
+      "uk": "Британський комік, який зіграв дворецького Джеймса в скетчі Dinner for One — найчастіше повторюваній телепрограмі, за даними Книги рекордів Гіннеса.",
+      "en": "British comedian who played the butler James in Dinner for One, the most frequently repeated TV programme according to Guinness World Records."
+    }
+  },
+  {
     "slug": "frederic-leclerc-imhoff",
     "tag": "Фредерік Леклерк-Імгофф",
     "aliases": [
@@ -7910,6 +8029,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Репортер японської газети «Хоккайдо сімбун». У жовтні 2026 року затриманий у Росії за звинуваченням у шпигунстві; газета й уряд Японії звинувачення заперечують.",
       "en": "Reporter for the Japanese newspaper Hokkaido Shimbun. Detained in Russia in October 2026 on espionage charges, which the newspaper and the Japanese government deny."
+    }
+  },
+  {
+    "slug": "yuksel-aytug",
+    "tag": "Юксель Айтуг",
+    "aliases": [],
+    "name": {
+      "uk": "Юксель Айтуг",
+      "en": "Yüksel Aytuğ"
+    },
+    "role": {
+      "uk": "турецький журналіст, телеоглядач газети Sabah",
+      "en": "Turkish journalist, TV critic of the daily Sabah"
+    },
+    "summary": {
+      "uk": "Турецький телеоглядач газети Sabah, який пише про телепрограми, зокрема новорічні повтори.",
+      "en": "Turkish TV critic of the daily Sabah who writes about television, including New Year reruns."
     }
   },
   {

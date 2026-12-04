@@ -1,0 +1,54 @@
+{
+  "slug": "rethabile-ramaphakela",
+  "group": "intl",
+  "country": "ПАР",
+  "kind": "other",
+  "name": {
+    "uk": "Ретабіле Рамафакела",
+    "en": "Rethabile Ramaphakela"
+  },
+  "sort": {
+    "uk": "Рамафакела Ретабіле",
+    "en": "Ramaphakela Rethabile"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "південноафриканська кінематографістка, співавторка серіалу How To Ruin Love",
+    "en": "South African filmmaker, co-creator of How To Ruin Love"
+  },
+  "summary": {
+    "uk": "Південноафриканська кінематографістка, співавторка й виконавча продюсерка серіалу How To Ruin Love і святкового фільму Disaster Holiday.",
+    "en": "South African filmmaker, co-creator and co-executive producer of How To Ruin Love and of the holiday film Disaster Holiday."
+  },
+  "bio": {
+    "uk": "Ретабіле Рамафакела — південноафриканська кінематографістка, співавторка й співвиконавча продюсерка серіалу How To Ruin Love. У розмові з тижневиком Mail & Guardian (грудень 2025) розповіла, що в її родині улюбленим святковим фільмом був «Сам удома», а тепер діти щоканікул передивляються святковий фільм її команди Disaster Holiday (Netflix).",
+    "en": "Rethabile Ramaphakela is a South African filmmaker, co-creator and co-executive producer of the series How To Ruin Love. Speaking to the Mail & Guardian (December 2025), she said Home Alone was her family's holiday favourite, and that children now rewatch her team's holiday film Disaster Holiday (Netflix) every school break."
+  },
+  "facts": [
+    [
+      "Країна",
+      "ПАР"
+    ],
+    [
+      "Відома робота",
+      "How To Ruin Love, Disaster Holiday"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Ramaphakela"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mail & Guardian: Reimagining December viewing",
+      "url": "https://mg.co.za/friday/2025-12-25-netflix-reimagining-december-viewing/"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

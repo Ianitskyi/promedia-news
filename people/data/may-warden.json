@@ -1,0 +1,60 @@
+{
+  "slug": "may-warden",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Мей Ворден",
+    "en": "May Warden"
+  },
+  "sort": {
+    "uk": "Ворден Мей",
+    "en": "Warden May"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британська акторка (1891–1978)",
+    "en": "British actress (1891–1978)"
+  },
+  "summary": {
+    "uk": "Британська акторка, яка зіграла міс Софі в скетчі Dinner for One, який щороку показують на свята в Німеччині, Скандинавії й Естонії.",
+    "en": "British actress who played Miss Sophie in Dinner for One, shown every holiday season in Germany, Scandinavia and Estonia."
+  },
+  "bio": {
+    "uk": "Мей Ворден (1891–1978) — британська акторка й комедійна виконавиця. Разом з коміком Фредді Фринтоном грала на сцені скетч Dinner for One, а 1963 року — в його телезаписі на німецькому каналі NDR, у ролі міс Софі, яка святкує 90-ліття з давно померлими друзями. У Британії скетч майже не знали, а в Німеччині, Скандинавії та Естонії він став святковим ритуалом.",
+    "en": "May Warden (1891–1978) was a British actress and comedian. With the comedian Freddie Frinton she performed Dinner for One on stage and, in 1963, in its TV recording by Germany's NDR, as Miss Sophie, who celebrates her 90th birthday with long-dead friends. The sketch was barely known in Britain but became a holiday ritual in Germany, Scandinavia and Estonia."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1891–1978"
+    ],
+    [
+      "Найвідоміша роль",
+      "міс Софі в Dinner for One (1963)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:May Warden"
+    ],
+    "check": [
+      "Warden"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Der Standard: Dinner for One hat Geburtstag",
+      "url": "https://www.derstandard.at/story/3000000201079/dinner-for-one-hat-geburtstag-butler-james-bechert-seit-1963"
+    },
+    {
+      "title": "fernsehserien.de: Die „Dinner for One“-Lüge",
+      "url": "https://www.fernsehserien.de/news/special/die-dinner-for-one-luege-eine-spurensuche"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

@@ -1,0 +1,54 @@
+{
+  "slug": "pavel-skopal",
+  "group": "intl",
+  "country": "Чехія",
+  "kind": "other",
+  "name": {
+    "uk": "Павел Скопал",
+    "en": "Pavel Skopal"
+  },
+  "sort": {
+    "uk": "Скопал Павел",
+    "en": "Skopal Pavel"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "чеський кіноісторик, дослідник Масарикового університету",
+    "en": "Czech film historian, Masaryk University researcher"
+  },
+  "summary": {
+    "uk": "Чеський кіноісторик, який у міжнародній групі науковців досліджував, чому фільм «Три горішки для Попелюшки» став культовим у Німеччині й Норвегії.",
+    "en": "Czech film historian who, in an international research group, studied why Three Wishes for Cinderella became a cult film in Germany and Norway."
+  },
+  "bio": {
+    "uk": "Павел Скопал — чеський кіноісторик з Масарикового університету в Брні. Разом з міжнародною групою науковців, яка працювала на кошти норвезьких фондів, досліджував популярність фільму «Три горішки для Попелюшки» (1973). За словами дослідників, яких цитує видання Novinky, фільм став культовим у Німеччині й Норвегії зокрема тому, що перетворив сором'язливу героїню казки на активну й самостійну молоду жінку.",
+    "en": "Pavel Skopal is a Czech film historian at Masaryk University in Brno. With an international group of scholars funded by Norwegian grants, he studied the popularity of Three Wishes for Cinderella (1973). According to the researchers, quoted by Novinky, the film became a cult classic in Germany and Norway partly because it turned the fairy tale's shy heroine into an active, independent young woman."
+  },
+  "facts": [
+    [
+      "Сфера",
+      "історія кіно"
+    ],
+    [
+      "Установа",
+      "Масариків університет, Брно"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Skopal"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Novinky: Vědci zjišťovali, proč Němci a Norové milují českou Popelku",
+      "url": "https://www.novinky.cz/clanek/domaci-vedci-zjistovali-proc-nemci-a-norove-miluji-ceskou-popelku-40007342"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}

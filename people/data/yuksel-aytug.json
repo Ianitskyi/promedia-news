@@ -1,0 +1,54 @@
+{
+  "slug": "yuksel-aytug",
+  "group": "intl",
+  "country": "Туреччина",
+  "kind": "journalist",
+  "name": {
+    "uk": "Юксель Айтуг",
+    "en": "Yüksel Aytuğ"
+  },
+  "sort": {
+    "uk": "Айтуг Юксель",
+    "en": "Aytuğ Yüksel"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "турецький журналіст, телеоглядач газети Sabah",
+    "en": "Turkish journalist, TV critic of the daily Sabah"
+  },
+  "summary": {
+    "uk": "Турецький телеоглядач газети Sabah, який пише про телепрограми, зокрема новорічні повтори.",
+    "en": "Turkish TV critic of the daily Sabah who writes about television, including New Year reruns."
+  },
+  "bio": {
+    "uk": "Юксель Айтуг — турецький журналіст і телеоглядач, автор колонки в газеті Sabah. На початку 2023 року іронічно описав новорічну програму турецьких каналів, зокрема черговий повтор шоу комедіанта Ати Демірера на каналі FOX.",
+    "en": "Yüksel Aytuğ is a Turkish journalist and TV critic with a column in the daily Sabah. In early 2023 he wrote an ironic review of Turkish channels' New Year programming, including FOX's latest rerun of the comedian Ata Demirer's show."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Sabah"
+    ],
+    [
+      "Сфера",
+      "телекритика"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Aytuğ"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Sabah: PTT'ciler neler izledi?",
+      "url": "https://www.sabah.com.tr/yazarlar/gunaydin/aytug/2023/01/03/pttciler-neler-izledi/amp"
+    },
+    {
+      "title": "Той самий фільм щороку. Чому світ на свята не перемикає канал",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-04"
+}
