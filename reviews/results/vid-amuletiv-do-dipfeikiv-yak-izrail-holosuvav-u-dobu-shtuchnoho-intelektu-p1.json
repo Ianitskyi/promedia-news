@@ -1,0 +1,43 @@
+{
+  "slug": "vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits — незалежний агент Claude",
+  "reviewedAt": "2026-12-04T13:15:55.000Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Перший прохід (незалежний агент Claude, 04.12.2026): більшість фактів підтверджено (ШАС 1996, правила ЦВК, Ze Be AI 1097/8611, Лапід, FakeReporter, явка 77,7%, результати). Виправлено: джерело для сцени з нареченими (The Algemeiner, REUTERS/Itay Cohen); ролик із ліфтовою шахтою виклав Нетаньягу, а не «Лікуд»; прибрано «21 липня» і цифру 1800 без першоджерела; додано приклад опозиції; оновлено мандат; посилання перенесено на назви джерел; прибрано зверхні формулювання; обкладинку замінено на вільне фото з Вікісховища.",
+    "factCheck": [
+      {
+        "claim": "Ролик із ліфтовою шахтою опублікував «Лікуд»",
+        "status": "wrong",
+        "evidence": "The New Arab: виклав у X Нетаньягу",
+        "sourceUrl": "https://www.newarab.com/analysis/how-ai-becoming-new-battleground-israels-election",
+        "fix": "Пан Біньямін виклав у X відео…"
+      },
+      {
+        "claim": "1800 дописів «Лікуду» до середини жовтня",
+        "status": "unverifiable",
+        "evidence": "Оригінал DW не знайдено",
+        "sourceUrl": "",
+        "fix": "Вилучено"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "кінофестиваль без журі",
+        "problem": "зверхній тон",
+        "fix": "Далі роликів ставало дедалі більше"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Від амулетів до діпфейків. Як Ізраїль голосував у добу штучного інтелекту"
+    ],
+    "illustration": []
+  }
+}
