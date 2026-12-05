@@ -143,7 +143,7 @@ function coverPreviewUrl(article, commit) {
 function previewBody(article) {
   let body = String(article.bodyMd || "");
   for (const [key, spec] of Object.entries(article.bodyCommons || {})) {
-    body = body.split(`⟦COMMONS:${key}⟧`).join(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(spec?.file || "")}?width=1200`);
+    body = body.split(`⟦COMMONS:${key}⟧`).join(`https://commons.wikimedia.org/wiki/Special:FilePath/${encodeURIComponent(spec?.file || "").replace(/\(/g, "%28").replace(/\)/g, "%29")}?width=1200`);
   }
   for (const [key, spec] of Object.entries(article.bodyRemote || {})) {
     body = body.split(`⟦REMOTE:${key}⟧`).join(String(spec?.url || ""));

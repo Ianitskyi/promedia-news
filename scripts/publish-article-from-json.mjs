@@ -181,6 +181,8 @@ async function resolveBodyCommons(a) {
       }
     } catch (e) { console.log(`::warning::Body photo ${key} copy failed: ${e.message}`); }
     if (!url) url = credit.thumb;
+    // Дужки в адресі ламають Markdown-картинку ![…](…) — кодуємо їх.
+    url = String(url).replace(/\(/g, '%28').replace(/\)/g, '%29');
     const lic = credit.licenceUrl ? `[${credit.licence}](${credit.licenceUrl})` : credit.licence;
     for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
       if (!a[k]) continue;
