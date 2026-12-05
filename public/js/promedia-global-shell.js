@@ -513,7 +513,7 @@ body.homepage #services .eyebrow{display:none!important}
   if (/(^|\.)promedia\.report$/.test(location.hostname) && !document.getElementById("pm-snow-loader")) {
     const snow = document.createElement("script");
     snow.id = "pm-snow-loader";
-    snow.src = "https://news.promedia.report/js/promedia-snow.js?v=20261204b";
+    snow.src = "https://news.promedia.report/js/promedia-snow.js?v=20261205a";
     snow.defer = true;
     document.head.appendChild(snow);
   }

@@ -157,8 +157,9 @@
       const label = "\u0411\u0456\u043b\u044c\u0448\u0435 \u0441\u043d\u0456\u0433\u0443"; // "Більше снігу", escaped so page encoding can't garble it
       btn.setAttribute("aria-label", label);
       btn.title = label;
+      // z-index below the analytics consent banner (2147481500) so the button never covers «Добре».
       btn.style.cssText = "position:fixed;left:calc(12px + env(safe-area-inset-left));bottom:calc(12px + env(safe-area-inset-bottom));" +
-        "z-index:2147483001;width:40px;height:40px;border-radius:50%;border:1px solid rgba(196,212,242,.6);" +
+        "z-index:2147481400;width:40px;height:40px;border-radius:50%;border:1px solid rgba(196,212,242,.6);" +
         "background:rgba(13,12,92,.85);color:#dfe8fb;font-size:20px;line-height:1;padding:0;cursor:pointer;" +
         "box-shadow:0 2px 8px rgba(0,0,0,.25);-webkit-tap-highlight-color:transparent";
       btn.addEventListener("click", () => {
