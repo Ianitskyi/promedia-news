@@ -1,0 +1,177 @@
+{
+  "slug": "hto-vede-ultrapravykh-u-meinstrym",
+  "kind": "article",
+  "pass": 3,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-05T06:53:45.471Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Третій прохід: фактичних помилок в українському й англійському текстах не виявлено. Ключові твердження (визначення мейнстримінгу, цитата про легітимізацію, Саркозі 2007/2012, The Guardian про Беннона й Тюрингію, Євробарометр, дані Мура й Рамзі 99/82, 550/195, 15 газет, 15 квітня — 23 червня 2016) звірено зі статтею Brown, Mondon, Winter і звітом King's College London. Інфографіка точно відповідає звіту. Підпис до обкладинки відповідає фото (мікрофони RTL/n-tv, ARD, ZDF видно). Лишилися дрібні редакторські неточності: «найвідоміший приклад», без уточнення «президентських» для 2012 року, неатрибутоване «суперечка триває», повтор формулювань у ліді й перших абзацах, не скрізь дотримано правило про другу згадку й посади. Найсуттєвіше — кілька помилок у кримськотатарській версії: «ğayıp qarşılıq» (означає «зникла / відсутня протидія», а не «нібито спротив»), «meslekçisi» замість «радника», «saylar» без узгодження в множині. Англійська версія точна, додано лише слово «Ukrainian» до назви організації, що прийнятно для іноземного читача.",
+    "factCheck": [
+      {
+        "claim": "Мейнстримінг — процес, у якому партії чи інші актори, дискурси й настрої «переходять із маргінальних позицій політичного спектра чи публічної сфери до центральніших»",
+        "status": "confirmed",
+        "evidence": "Стаття, с. 169: «the process by which parties/actors, discourses and/or attitudes move from marginal positions on the political spectrum or public sphere to more central ones».",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": ""
+      },
+      {
+        "claim": "«Скоротити розрив з ультраправими в риториці — означає не перемогти їх, а легітимізувати»",
+        "status": "confirmed",
+        "evidence": "Стаття, с. 168: «closing the gap discursively does not mean defeating but legitimizing the far right». Переклад точний.",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": ""
+      },
+      {
+        "claim": "Кеті Браун і Орельєн Мондон — Батський університет, Аарон Вінтер — Університет Східного Лондона; онлайн 05.07.2021; 28(2), 2023, с. 162–179; CC BY-NC-ND 4.0",
+        "status": "confirmed",
+        "evidence": "Титульна сторінка PDF: PoLIS, University of Bath; Criminology, University of East London; Published online: 05 Jul 2021; 28:2, 162-179; Creative Commons Attribution-NonCommercial-NoDerivatives License.",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": ""
+      },
+      {
+        "claim": "2007 року Національний фронт виступив слабше, бо його ідеї перейняв Ніколя Саркозі; на виборах 2012 року партія отримала найвищий на той момент результат",
+        "status": "confirmed",
+        "evidence": "Стаття, с. 172: «the FN's setback in the 2007 presidential election ... through Nicolas Sarkozy's candidacy and campaign ... the following 2012 presidential election, which saw the FN achieve the highest share of the vote in its history at that point».",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": "Уточнити: «на президентських виборах 2012 року»."
+      },
+      {
+        "claim": "Найвідоміший приклад у статті — Франція",
+        "status": "doubtful",
+        "evidence": "Оцінка «найвідоміший» у статті відсутня. Франція — один із прикладів, головний у розділі «Elections».",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": "«Головний приклад у цьому розділі — Франція» або «Автори наводять приклад Франції»."
+      },
+      {
+        "claim": "The Guardian приділила багато уваги спробі Стівена Беннона створити мережу ультраправих перед виборами до Європарламенту; у висвітленні виборів у Тюрингії в центрі — друге місце AfD, а не перемога «Лівих»",
+        "status": "confirmed",
+        "evidence": "Стаття, с. 172: «the Guardian gave significant space to Steve Bannon's attempt to create a far-right network ... (despite its failure to mobilize) ... its coverage of local elections in Thuringia centred around the second-place finish of the far-right AfD as opposed to the winners Die Linke». Йдеться про вибори 2019 року (Європарламент — травень 2019, ландтаг Тюрингії — жовтень 2019).",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": "Для читача варто додати рік: «перед виборами до Європарламенту 2019 року», «виборів до ландтагу Тюрингії 2019 року»."
+      },
+      {
+        "claim": "Євробарометр: у Британії міграцію часто називали проблемою країни, рідше — особистою; 2016 року вартість життя, охорона здоров'я й соцзабезпечення, пенсії, освіта і навіть «жодної» випереджали міграцію; рівень міграції лишався стабільним",
+        "status": "confirmed",
+        "evidence": "Стаття, с. 173: «cost of living, health and social security, pensions, education and even 'none' all scored higher when it came to personal issues in 2016 ... even though immigration levels remained stable».",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": ""
+      },
+      {
+        "claim": "Кількість матеріалів про міграцію за кампанію зросла більш ніж утричі, швидше за інші теми; на перших шпальтах міграція — 99 разів, економіка — 82",
+        "status": "confirmed",
+        "evidence": "Звіт Moore & Ramsay, с. 8: «Coverage of immigration more than tripled over the course of the campaign, rising faster than any other political issue ... there were 99 front pages about immigration, 82 about the economy».",
+        "sourceUrl": "https://www.kcl.ac.uk/policy-institute/assets/cmcp/uk-media-coverage-of-the-2016-eu-referendum-campaign.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис до інфографіки: 15 національних газет, 10 тижнів (15 квітня — 23 червня 2016), 550 головних матеріалів, із них 195 про референдум; не всі 99 стосувалися саме референдуму",
+        "status": "confirmed",
+        "evidence": "Звіт: «Over 10 weeks of the campaign the 15 national print newspapers ... published 195 front-page lead stories about the referendum. This was out of a total of 550»; «99 front-page leads were on the subject of immigration ... Not all of these were explicitly related to the referendum»; «82 front pages about the economy and the referendum».",
+        "sourceUrl": "https://www.kcl.ac.uk/policy-institute/assets/cmcp/uk-media-coverage-of-the-2016-eu-referendum-campaign.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "UKIP після Брекзиту зблизилася з Томмі Робінсоном (Стівен Якслі-Леннон)",
+        "status": "confirmed",
+        "evidence": "Стаття, с. 171: «think of UKIP turning to unmistakably far-right actors such as Tommy Robinson after Brexit».",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": ""
+      },
+      {
+        "claim": "Соцмережі автори свідомо залишили поза увагою, зосередившись на традиційних медіа й елітах",
+        "status": "confirmed",
+        "evidence": "Примітка 43: «While we are not examining social media in this article (partly due to the focus on traditional elite opinion shapers ... different forms of mediation requiring their own study)».",
+        "sourceUrl": "https://doi.org/10.1080/13569317.2021.1949829",
+        "fix": "Точніше: «на традиційних елітах, які формують думку, зокрема медіа»."
+      },
+      {
+        "claim": "Ця суперечка в політології триває",
+        "status": "unverifiable",
+        "evidence": "Твердження редакції без джерела; у статті його немає.",
+        "sourceUrl": "",
+        "fix": "Прибрати речення або подати як позицію авторів: «Автори визнають, що полемізують з частиною колег»."
+      },
+      {
+        "claim": "Підпис до обкладинки: Вайдель, Оттен, Гауланд; мікрофони ARD, ZDF, RTL, n-tv; Берлін, 11 квітня 2019",
+        "status": "confirmed",
+        "evidence": "Назва файлу у Вікісховищі містить дату 2019-04-11 і «Pressekonferenz der AfD»; на фото видно мікрофони RTL/n-tv/VOX, ARD, ZDF; 2019 року Вайдель і Гауланд були співголовами фракції AfD у Бундестазі.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:2019-04-11_Pressekonferenz_der_AfD_by_Olaf_Kosinsky-8107.jpg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Ультраправі ідеї стають нормою не лише через те, що ультраправі партії пом'якшують риторику.",
+        "problem": "Повтор: та сама думка й ті самі слова («ультраправі партії пом'якшили риторику») — у першому і другому абзацах; «науковці з британських університетів» дослівно повторюються в ліді й першому абзаці.",
+        "fix": "У другому абзаці замінити на коротке «Автори вважають, що звичне пояснення — партії стали м'якшими й почали вигравати вибори — неповне». У першому абзаці — «Троє британських науковців показують…»."
+      },
+      {
+        "fragment": "Ультраправі ідеї стають нормою не лише через те, що ультраправі партії",
+        "problem": "Тавтологія «ультраправі … ультраправі» в одному реченні.",
+        "fix": "«Крайні ідеї стають нормою не лише тому, що ультраправі партії…»"
+      },
+      {
+        "fragment": "і запропонували власну рамку — схему, яка має допомогти не пропустити важливих чинників",
+        "problem": "Канцелярське «важливих чинників».",
+        "fix": "«…схему, яка нагадує, на що ще варто зважати»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Далі — «пані/пан + ім'я»",
+        "fragment": "На час публікації Кеті Браун і Орельєн Мондон працювали в Батському університеті",
+        "fix": "Повторна згадка — «пані Кеті й пан Орельєн працювали…» або «перші двоє авторів працювали…»."
+      },
+      {
+        "rule": "Перша згадка — з найвищою посадою",
+        "fragment": "**Мартіна Мура** і **Гордона Рамзі** з Королівського коледжу Лондона",
+        "fix": "«директора й заступника директора Центру дослідження медіа, комунікацій і влади Королівського коледжу Лондона Мартіна Мура і Гордона Рамзі» (посади — зі звіту 2017 року; варто писати «на той час»)."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати роки до прикладів із Guardian (2019) і до виборів 2012 року (президентські).",
+        "why": "Іноземний і український читач не мусить знати, про які вибори йдеться."
+      },
+      {
+        "suggestion": "Кримськотатарська версія: виправити «aq işçi sınıfı arasında oña qarşı ğayıp qarşılıq» на «aq işçi sınıfı arasında güya oña qarşı olğan qarşılıq» (ğayıp = зниклий, відсутній — це спотворює зміст).",
+        "why": "Неточний переклад змінює думку оригіналу («нібито спротив»)."
+      },
+      {
+        "suggestion": "Кримськотатарська версія: «Donald Trampnıñ sabıq meslekçisi» → «sabıq maslaatçısı» (радник); «yaratmaq tecrübesine» → «yaratmaq teşebbüsine» (спроба).",
+        "why": "«meslekçi» — фахівець, а не радник; «tecrübe» — досвід або експеримент."
+      },
+      {
+        "suggestion": "Кримськотатарська версія: «Müellifler bu tablonı tam degil dep saylar» → «saylaylar»; «derekesiz añlatmay» → «aman-aman añlatmaylar» (майже не пояснюють); «daa radikal körünip olur» → «daa radikal körünip bile»; «London Qıral kollec» → «London Qıral kolleci»; «merkeziy siyasetçiler» → «merkezci siyasetçiler».",
+        "why": "Узгодження в числі та точність лексики. Кирилиці й заборонених форм (Ukraina, Ukrayna, Kiev, medya, ə) не виявлено."
+      },
+      {
+        "suggestion": "Англійська версія: «the Ukrainian NGO ProMedia» — це невелике доповнення до оригіналу; його можна залишити як пояснення для іноземного читача або замінити на «the NGO ProMedia».",
+        "why": "Вимога — переклад без додавань; в іншому англійська версія точно відповідає українській."
+      }
+    ],
+    "headlineOptions": [
+      "Не лише ультраправі: як центристи й медіа роблять крайні ідеї нормою",
+      "Друге місце — не сенсація. Науковці пояснюють, як медіа допомагають ультраправим",
+      "Хто веде ультраправих у мейнстрим: науковці про роль медіа, політиків центру й дослідників"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Англомовна діаграма за даними Євробарометра: частка британців, які називали міграцію однією з двох головних проблем країни і власною проблемою, 2014–2019 (як Graph 1 у статті)",
+        "whereInText": "Розділ «Що турбує країну» і «що турбує мене», після першого абзацу",
+        "sourceHint": "Дані — Standard Eurobarometer (QA3a / QA4a), europa.eu/eurobarometer; намалювати власну інфографіку, бо графік у статті під ліцензією ND не можна змінювати"
+      },
+      {
+        "type": "photo",
+        "what": "Ніколя Саркозі під час кампанії 2007 року",
+        "whereInText": "Розділ «Вибори: перемога, яка не перемога», біля першого абзацу",
+        "sourceHint": "Wikimedia Commons, категорія Nicolas Sarkozy 2007 / French presidential election 2007, вільна ліцензія з автором"
+      }
+    ]
+  }
+}
