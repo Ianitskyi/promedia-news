@@ -3990,6 +3990,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "netflix",
+    "tag": "Netflix",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Netflix",
+      "en": "Netflix"
+    },
+    "type": {
+      "uk": "американський стримінговий сервіс",
+      "en": "US streaming service"
+    },
+    "summary": {
+      "uk": "Американський стримінговий сервіс фільмів і серіалів, який також виробляє власне кіно.",
+      "en": "US streaming service for films and series that also produces its own content."
+    }
+  },
+  {
     "slug": "netgazeti",
     "tag": "Netgazeti",
     "aliases": [

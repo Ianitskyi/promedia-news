@@ -1,0 +1,52 @@
+{
+  "slug": "netflix",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "Netflix",
+    "en": "Netflix"
+  },
+  "sort": {
+    "uk": "Netflix",
+    "en": "Netflix"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "американський стримінговий сервіс",
+    "en": "US streaming service"
+  },
+  "summary": {
+    "uk": "Американський стримінговий сервіс фільмів і серіалів, який також виробляє власне кіно.",
+    "en": "US streaming service for films and series that also produces its own content."
+  },
+  "bio": {
+    "uk": "Netflix — американська компанія, яка починала з прокату DVD поштою, а згодом стала одним із найбільших у світі стримінгових сервісів фільмів і серіалів. Компанія також замовляє й виробляє власні фільми та серіали.\n\n2026 року Апеляційний суд Флоренції зобов'язав італійську структуру Netflix і дві кінокомпанії відшкодувати Міністерству культури Італії 420 тисяч євро за сцену з фільму 6 Underground, де герої глузують зі статуї Давида роботи Мікеланджело. Netflix заявив, що оскаржуватиме рішення."
+  },
+  "facts": [
+    [
+      "Сфера",
+      "стримінг, кіно"
+    ]
+  ],
+  "website": "https://www.netflix.com",
+  "wiki": [
+    "en:Netflix",
+    "uk:Netflix"
+  ],
+  "sources": [
+    {
+      "title": "Corte d'Appello di Firenze, sentenza n. 2906/2026",
+      "url": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf"
+    },
+    {
+      "title": "ANSA, 30.11.2026",
+      "url": "https://www.ansa.it/toscana/notizie/2026/11/30/battuta-sul-david-di-michelangelo-nel-film-netflix-condannata-a-pagare_8fab6d1d-4fab-441f-8ff6-55c9084ab159.html"
+    },
+    {
+      "title": "Netflix відшкодує Італії 420 тисяч євро за жарт про геніталії статуї Давида",
+      "url": "https://news.promedia.report/article/netflix-vidshkoduie-italii-420-tysiach-ievro-za-zhart-pro-henitalii-statui-davyda"
+    }
+  ],
+  "updated": "2026-12-05"
+}

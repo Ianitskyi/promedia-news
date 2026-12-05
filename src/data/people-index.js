@@ -4325,6 +4325,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "michael-bay",
+    "tag": "Майкл Бей",
+    "aliases": [],
+    "name": {
+      "uk": "Майкл Бей",
+      "en": "Michael Bay"
+    },
+    "role": {
+      "uk": "американський кінорежисер і продюсер",
+      "en": "American film director and producer"
+    },
+    "summary": {
+      "uk": "Американський режисер бойовиків, автор фільму 6 Underground, через сцену з якого суд у Флоренції стягнув відшкодування з Netflix.",
+      "en": "American action-film director whose film 6 Underground led a Florence court to order damages against Netflix."
+    }
+  },
+  {
     "slug": "maks-levin",
     "tag": "Макс Левін",
     "aliases": [
