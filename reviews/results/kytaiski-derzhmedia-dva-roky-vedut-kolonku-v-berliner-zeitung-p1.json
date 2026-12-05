@@ -1,0 +1,258 @@
+{
+  "slug": "kytaiski-derzhmedia-dva-roky-vedut-kolonku-v-berliner-zeitung",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-05T13:54:43.339Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактично текст точний. Усі ключові числа й факти підтверджує матеріал RSF від 04.12.2026: осінь 2024 року, 24 випуски, 2017 рік і tagesschau24, Гуанчжоу 2019 року, «unchanged and unedited», Кречмер, 94% FCCC, місця 14 і 178. Прямих помилок немає. Що варто виправити: 1) у самому джерелі суперечить собі дата щодо Ostdeutsche Allgemeine («з початку 2026», хоча газету заснували навесні 2026); 2) бракує позиції Berliner Zeitung і видавця Хольгера Фрідріха, яку RSF наводить, тож подача однобічна; 3) порушено правила редакції: немає жирного виділення імен і посад, кореспондентку не названо (це Цзявень Жуань), немає посилань на першоджерела (звіт Propaganda Monitor, опитування FCCC), джерела подано голими посиланнями в примітці; 4) неточне «94% із них» і не вказано рік опитування та індексу. Плагіату немає, переказ стислий і своїми словами. Сторінка CRI запуску колонки не підтверджує, на неї не посилатися.",
+    "factCheck": [
+      {
+        "claim": "Текст RSF оприлюднили 4 грудня, це уривок із китайського випуску Propaganda Monitor",
+        "status": "confirmed",
+        "evidence": "Матеріал RSF датовано 04.12.2026, у ньому сказано, що це уривок із China edition звіту Propaganda Monitor.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Додати посилання на сам звіт Propaganda Monitor як першоджерело: https://rsf.org/en/propaganda-monitor-rsf-exposes-china-s-global-campaign-distort-journalism-worldwide"
+      },
+      {
+        "claim": "Від осені 2024 року Berliner Zeitung щомісяця друкує колонку Chinese Perspective",
+        "status": "confirmed",
+        "evidence": "RSF: восени 2024 року Berliner Zeitung почала щомісячну співпрацю з CMG, один великий матеріал на місяць, серія «The Chinese Perspective». Сторінка авторки на сайті BZ називає рубрику «Chinese Perspective». Сторінка CRI (german.cri.cn, 16.11.2024) запуску колонки не підтверджує: про Berliner Zeitung там нічого немає, тож посилатися на неї не варто.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": ""
+      },
+      {
+        "claim": "«вже два роки має постійну колонку»",
+        "status": "confirmed",
+        "evidence": "Від осені 2024 до грудня 2026 року минуло приблизно два роки. Формулювання прийнятне.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": ""
+      },
+      {
+        "claim": "Здебільшого колонку пише берлінська кореспондентка CMG",
+        "status": "confirmed",
+        "evidence": "RSF: «mostly written by the same CMG correspondent in Berlin», ім'я RSF не називає. Сторінка BZ: Цзявень Жуань (Jiawen Ruan) із 2016 року головна кореспондентка в Берліні, після злиття 2018 року працює в CMG, регулярно пише в «Chinese Perspective».",
+        "sourceUrl": "https://www.berliner-zeitung.de/autoren/jiawen-ruan-10036381",
+        "fix": "Назвати її: **Цзявень Жуань**, головна кореспондентка China Media Group у Берліні (жирним, з посадою), з посиланням на її сторінку на сайті BZ."
+      },
+      {
+        "claim": "CMG — державна медіагрупа, до якої входять CCTV і CGTN",
+        "status": "confirmed",
+        "evidence": "У RSF цього немає (там лише сказано, що CGTN — англомовний канал CCTV). Це загальновідомий факт про структуру China Media Group, створеної 2018 року. Помилки немає, але джерело інше.",
+        "sourceUrl": "https://en.wikipedia.org/wiki/China_Media_Group",
+        "fix": "Можна залишити як контекст. Для формальної звірки краще послатися на офіційне джерело (наприклад, повідомлення Сіньхуа 2018 року про створення CMG), а не на Вікіпедію."
+      },
+      {
+        "claim": "За підрахунком RSF, вийшло вже 24 випуски",
+        "status": "confirmed",
+        "evidence": "RSF: «To date, 24 editions have been published».",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": ""
+      },
+      {
+        "claim": "З початку 2026 року ці тексти з'являються й у газеті Ostdeutsche Allgemeine",
+        "status": "doubtful",
+        "evidence": "RSF дослівно: «Since early 2026 … in the weekly newspaper Ostdeutsche Allgemeine, which was founded in Spring 2026». Тобто в самому джерелі є суперечність: газету заснували навесні, а тексти там нібито з «початку» року. Крім того, у чернетці не сказано, що це тижневик.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Обійти суперечність: «а в 2026 році ці тексти почав передруковувати й тижневик Ostdeutsche Allgemeine, заснований навесні». Або перевірити дату першої публікації на сайті самої газети."
+      },
+      {
+        "claim": "Колонки розповідають про технології, інфраструктуру, конфуціанську філософію й економіку; про цензуру, Сіньцзян і Гонконг там не пишуть; образ Китаю «неточно позитивний»",
+        "status": "confirmed",
+        "evidence": "RSF перелічує ці самі теми й називає ці самі пропущені сюжети, а результат описує як «inaccurately positive picture». Атрибуція «на думку RSF» є.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": ""
+      },
+      {
+        "claim": "Питання RSF: чому іноземне державне медіа має отримувати постійне місце в незалежній газеті?",
+        "status": "confirmed",
+        "evidence": "RSF: «why should a foreign state media organisation receive permanent editorial space within an independent newspaper?» Переклад точний.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Варто уточнити: «постійне редакційне місце». І додати, що журналісти Berliner Zeitung, за RSF, не мають редакційного контролю над цими текстами."
+      },
+      {
+        "claim": "З 2017 року NDR разом із CGTN знімав програму «Діалог зі світом», яку показував tagesschau24",
+        "status": "confirmed",
+        "evidence": "RSF: у червні 2017 року NDR оголосив про співпрацю з CGTN; програму «Dialogue with the World» показували двічі на рік на tagesschau24, вів її головний редактор телебачення NDR Андреас Ціховіц.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Можна додати «двічі на рік». Назву пояснити: «Діалог зі світом» (Dialog mit der Welt)."
+      },
+      {
+        "claim": "Випуск 2019 року, записаний у Гуанчжоу за кілька тижнів після протестів у Гонконгу, майже їх не торкнувся",
+        "status": "confirmed",
+        "evidence": "RSF: програма, записана в Гуанчжоу влітку 2019 року, «The demonstrations received little attention»; випуск відкривався сюжетом про район Великої затоки. Критикував його Übermedien.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "«майже їх не торкнувся» → «приділив їм мало уваги» (ближче до джерела). Можна додати: «натомість почався сюжетом про район Великої затоки»."
+      },
+      {
+        "claim": "NDR підтвердив, що обидві сторони домовилися показувати спільні випуски без змін і без редагування",
+        "status": "confirmed",
+        "evidence": "RSF: «NDR also confirmed that both broadcasters had agreed to air the joint productions „unchanged and unedited“».",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": ""
+      },
+      {
+        "claim": "Співпрацю припинили після критики провідних німецьких газет",
+        "status": "confirmed",
+        "evidence": "RSF називає Süddeutsche Zeitung, taz і FAZ.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Назвати газети: Süddeutsche Zeitung, taz і Frankfurter Allgemeine Zeitung."
+      },
+      {
+        "claim": "Німецьким журналістам у Китаї: візові перепони, стеження, залякування",
+        "status": "confirmed",
+        "evidence": "RSF пише про «increasingly restrictive visa procedures», стеження й залякування.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": ""
+      },
+      {
+        "claim": "Фабіан Кречмер отримав «останнє попередження» й виїхав до Сеула",
+        "status": "confirmed",
+        "evidence": "RSF: за ним стежили поліцейські в цивільному, його викликала влада, і він виїхав із Китаю після того, що сам назвав «final warning»; тепер живе в Сеулі. Атрибуція «за його словами» коректна.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Першоджерело — власна розповідь Кречмера. Знайти його текст чи інтерв'ю й послатися на нього. Якщо не вдасться, залишити атрибуцію через RSF як автора дослідження."
+      },
+      {
+        "claim": "За опитуванням FCCC, 94% вважають, що умови роботи рідко або майже ніколи не відповідають міжнародним стандартам",
+        "status": "confirmed",
+        "evidence": "RSF: опитування Клубу іноземних кореспондентів у Китаї 2026 року, 94% респондентів. Чернетка пише «94% із них», і виходить, ніби йдеться про всіх німецьких журналістів, хоча опитували іноземних кореспондентів загалом. Не вказано й рік опитування.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "«За опитуванням Клубу іноземних кореспондентів у Китаї (FCCC) 2026 року, 94% респондентів…». Послатися на звіт самого FCCC (fccchina.org) як першоджерело."
+      },
+      {
+        "claim": "RSF: партнерства й робота з інфлюенсерами самі по собі легітимні; питання в прозорості й редакційній незалежності",
+        "status": "confirmed",
+        "evidence": "RSF: «many of the communication strategies … are legitimate ways to reach new audiences»; ключове — умови й те, чи збережено «genuine editorial independence». Про «прозорість» RSF прямо так не пише, але зміст близький.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Точніше: «важливо, на яких умовах це відбувається і чи зберігається справжня редакційна незалежність»."
+      },
+      {
+        "claim": "Індекс свободи преси: Німеччина 14 місце зі 180, Китай 178",
+        "status": "confirmed",
+        "evidence": "У матеріалі RSF: Німеччина 14/180 (82,17 бала), Китай 178/180 (13,85 бала). Китай на третьому місці з кінця в Індексі 2026 року підтверджує й UDN.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Вказати рік: «в Індексі 2026 року»."
+      },
+      {
+        "claim": "Пропущено: відповідь Berliner Zeitung",
+        "status": "doubtful",
+        "evidence": "RSF наводить відповідь газети: у травні 2025 року Berliner Zeitung відкинула закиди в «китайському активізмі», бо роль CMG прозора, а видавець Хольгер Фрідріх сказав, що китайська перспектива сприяє відкритій дискусії. У чернетці цього немає, тож подача однобічна.",
+        "sourceUrl": "https://rsf.org/en/how-china-reaches-germans-seeping-their-media",
+        "fix": "Додати абзац із позицією видавця Berliner Zeitung **Хольгера Фрідріха** (з атрибуцією через RSF або, краще, з посиланням на першоджерело — заяву газети від травня 2025 року)."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "неточно позитивний образ Китаю",
+        "problem": "Калька з англійського «inaccurately positive», звучить незграбно.",
+        "fix": "«надто прикрашений образ Китаю» або «однобоко позитивний образ Китаю»."
+      },
+      {
+        "fragment": "майже їх не торкнувся",
+        "problem": "Неточно передає «received little attention» і читається важко: «їх» віддалене від «протестів».",
+        "fix": "«…протестам у Гонконгу приділив мало уваги»."
+      },
+      {
+        "fragment": "94% із них вважають",
+        "problem": "«з них» граматично відсилає до «німецьким журналістам», а опитували іноземних кореспондентів загалом.",
+        "fix": "«94% опитаних іноземних кореспондентів вважають…»."
+      },
+      {
+        "fragment": "питання — у прозорості й редакційній незалежності",
+        "problem": "Еліптична конструкція, звучить канцелярськи.",
+        "fix": "«але важливо, чи все прозоро і чи газета зберігає редакційну незалежність»."
+      },
+      {
+        "fragment": "Китайська державна медіагрупа вже два роки має постійну колонку",
+        "problem": "Медіагрупу не названо в першому реченні, тож читач не знає, про кого йдеться.",
+        "fix": "«Китайська державна медіагрупа China Media Group уже два роки має постійну колонку…»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей при першій згадці подаємо жирним, з ім'ям, прізвищем і найвищою посадою",
+        "fragment": "Фрилансер Фабіан Кречмер",
+        "fix": "«**Фабіан Кречмер**, німецький журналіст-фрилансер, який багато років працював кореспондентом у Китаї, …» (жирним)."
+      },
+      {
+        "rule": "Людей називаємо ім'ям і прізвищем",
+        "fragment": "берлінська кореспондентка China Media Group (CMG)",
+        "fix": "Назвати авторку: **Цзявень Жуань**, головна кореспондентка China Media Group у Берліні (за сторінкою авторки на сайті Berliner Zeitung)."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням на цих словах, а не голими посиланнями",
+        "fragment": "«Репортери без кордонів» (RSF) у матеріалі про вплив Китаю",
+        "fix": "Поставити посилання на слова «у матеріалі», а на «Propaganda Monitor» — посилання на сам звіт. Примітка «За матеріалами…» не заміняє посилань у тексті."
+      },
+      {
+        "rule": "Копаємо до першого джерела",
+        "fragment": "За опитуванням Клубу іноземних кореспондентів у Китаї",
+        "fix": "Послатися на звіт FCCC 2026 року на fccchina.org. Для Кречмера — на його власну публікацію, якщо її вдасться знайти."
+      },
+      {
+        "rule": "Іноземні назви організацій пояснюємо при першій згадці",
+        "fragment": "tagesschau24",
+        "fix": "«інформаційний канал ARD tagesschau24»; Ostdeutsche Allgemeine — «тижневик Ostdeutsche Allgemeine, заснований навесні 2026 року»."
+      },
+      {
+        "rule": "Абревіатуру іноземної організації не узгоджуємо в роді",
+        "fragment": "NDR підтвердив",
+        "fix": "«Мовник NDR підтвердив» (узгодження зі словом «мовник») або «У NDR підтвердили»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати абзац із позицією Berliner Zeitung: у травні 2025 року газета відкинула закиди в «китайському активізмі», а видавець Хольгер Фрідріх назвав колонку внеском у відкриту дискусію. Також додати, що RSF вважає цю відповідь ухильною.",
+        "why": "Без відповіді звинуваченої сторони новина однобічна. RSF сам наводить цю позицію."
+      },
+      {
+        "suggestion": "Додати деталь із RSF: журналісти Berliner Zeitung не мають редакційного контролю над колонкою.",
+        "why": "Саме ця деталь пояснює суть претензії RSF."
+      },
+      {
+        "suggestion": "Об'єднати другий абзац із першим: «…звернули увагу „Репортери без кордонів“ (RSF) у матеріалі від 4 грудня — уривку з дослідження Propaganda Monitor про Китай».",
+        "why": "Абзац з одного короткого речення дробить лід, а дата має бути в першому блоці (що, де, коли)."
+      },
+      {
+        "suggestion": "У заголовку краще не ставити «. RSF» в кінці, а вписати атрибуцію в речення (див. варіанти).",
+        "why": "Так заголовок читається природніше, і для іноземних читачів одразу видно, хто про це повідомляє."
+      }
+    ],
+    "headlineOptions": [
+      "Китайські держмедіа два роки ведуть щомісячну колонку в Berliner Zeitung, — RSF",
+      "«Китайська перспектива» в Berliner Zeitung: RSF питає, чому держмедіа КНР має постійне місце в німецькій газеті",
+      "RSF: Пекін заходить у німецькі медіа через колонку в Berliner Zeitung",
+      "24 колонки китайських держмедіа в Berliner Zeitung: RSF про вплив Китаю на німецьку пресу"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка: «Berliner Zeitung November 2013.jpg» (будинок Berliner Verlag, автор Arild Vågen, CC BY-SA 3.0). Фото доречне й законне, але знято 2013 року, і за ці роки редакція могла переїхати. Перевірити опис на сторінці файлу Commons, а в підписі вказати точну назву файлу й посилання на нього та на ліцензію. У підписі краще «будинок Berliner Verlag на Александерплац» лише якщо це підтверджує опис файлу.",
+        "whereInText": "Обкладинка / перший абзац",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Berliner_Zeitung_November_2013.jpg"
+      },
+      {
+        "type": "photo",
+        "what": "Скриншот рубрики «Chinese Perspective» на сайті Berliner Zeitung (сторінка авторки) як документальне свідчення, з підписом «Скриншот: berliner-zeitung.de».",
+        "whereInText": "Абзац про колонку Chinese Perspective",
+        "sourceHint": "https://www.berliner-zeitung.de/autoren/jiawen-ruan-10036381"
+      },
+      {
+        "type": "photo",
+        "what": "Логотип або будівля NDR у Гамбурзі з Wikimedia Commons (вільна ліцензія).",
+        "whereInText": "Абзац про програму NDR і CGTN",
+        "sourceHint": "https://commons.wikimedia.org/wiki/Category:Norddeutscher_Rundfunk"
+      },
+      {
+        "type": "infographic",
+        "what": "Невелика картка англійською: «World Press Freedom Index 2026: Germany 14 (82.17), China 178 (13.85)», з числами з джерела, шрифтом Montserrat і в кольорах ProMedia.",
+        "whereInText": "Останній абзац",
+        "sourceHint": "Цифри з матеріалу RSF: https://rsf.org/en/how-china-reaches-germans-seeping-their-media"
+      }
+    ]
+  }
+}
