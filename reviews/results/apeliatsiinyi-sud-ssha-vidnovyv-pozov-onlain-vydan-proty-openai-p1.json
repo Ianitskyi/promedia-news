@@ -1,0 +1,233 @@
+{
+  "slug": "apeliatsiinyi-sud-ssha-vidnovyv-pozov-onlain-vydan-proty-openai",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-05T15:49:03.504Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Факти загалом точні: дата 4 грудня, Апеляційний суд Другого округу, позов від лютого 2024 року, закриття справи суддею Коллін Макмейон у листопаді 2024-го, 2500 доларів за порушення, повернення справи до окружного суду, цитати Венді Грінло й Стівена Стіча Матча підтверджено. Обов'язково виправити: (1) посилання на TokenPost (південнокорейський сайт про криптовалюти й технології, який переказує чужі матеріали) порушує правило першоджерела; першоджерело — саме рішення Другого округу, його треба знайти на ca2.uscourts.gov, інакше факти, що є лише в TokenPost, треба перенести на TheWrap/Loevy або прибрати; (2) формулювання «незаконне копіювання» подає ймовірне порушення як встановлений факт, а суд оцінював лише заяви позивачів; (3) немає лінії --- перед технічними примітками. Дрібніше: парафраз цитати Матча неточний («протилежне рішення», «проти компаній, що розробляють ШІ»), «окружна суддя Нью-Йорка» неточно, Raw Story і AlterNet не пояснено читачеві, жирним виділено назви медіа (правило стосується людей).",
+    "factCheck": [
+      {
+        "claim": "Апеляційний суд США Другого округу 4 грудня відновив позов Raw Story і AlterNet проти OpenAI",
+        "status": "confirmed",
+        "evidence": "Loevy + Loevy і TheWrap (4.12.2026): Другий округ скасував рішення про закриття справи й повернув її до суду нижчої інстанції.",
+        "sourceUrl": "https://www.loevy.com/press-release-appeals-court-reinstates-raw-storys-and-alternets-lawsuit-against-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "OpenAI навчала моделі на статтях, вилучивши назви, імена авторів і правовласників",
+        "status": "confirmed",
+        "evidence": "TheWrap: позивачі стверджують, що OpenAI вилучила інформацію про авторські права (titles, authors, copyright owners). Це заява позивачів, у тексті атрибуція «видання стверджують» є — коректно.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "Позов подали в лютому 2024 року",
+        "status": "confirmed",
+        "evidence": "TheWrap: February 2024; Press Gazette: 28 лютого 2024 року.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "DMCA забороняє видаляти з творів відомості про правовласника",
+        "status": "confirmed",
+        "evidence": "Позов ґрунтується на розділі 1202 DMCA (заборона вилучати інформацію про керування авторськими правами).",
+        "sourceUrl": "https://www.tokenpost.com/news/regulation/68938",
+        "fix": "За бажання уточнити: «розділ 1202 DMCA»; посилатися не на TokenPost, а на рішення суду або TheWrap."
+      },
+      {
+        "claim": "Щонайменше 2500 доларів за кожне порушення, порушень тисячі; вимога прибрати тексти з навчальних даних",
+        "status": "confirmed",
+        "evidence": "TheWrap: at least $2,500 per violation, violations numbered in the thousands; вимагають прибрати весь захищений авторським правом матеріал із навчальних наборів.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "У листопаді 2024 року окружна суддя Нью-Йорка Коллін Макмейон закрила справу",
+        "status": "confirmed",
+        "evidence": "TheWrap і TokenPost: суддя федерального окружного суду Коллін Макмейон закрила справу 7 листопада 2024 року; суд — Південний округ Нью-Йорка.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": "Точніше: «суддя федерального окружного суду Південного округу Нью-Йорка Коллін Макмейон»."
+      },
+      {
+        "claim": "Видання не довели конкретної шкоди, а без цього, за практикою Верховного суду США, позов не можна розглядати",
+        "status": "confirmed",
+        "evidence": "Це є лише в TokenPost (стандарти Верховного суду щодо права на позов); TheWrap цитує суддю: не показали «any actual adverse effects»; Loevy: суддя сумнівалася, що вилучення інформації є «cognizable injury».",
+        "sourceUrl": "https://www.tokenpost.com/news/regulation/68938",
+        "fix": "Посилатися на TheWrap/Loevy або на рішення суду, а не на TokenPost."
+      },
+      {
+        "claim": "Позивачі не навели жодного випадку, коли ChatGPT видав би їхню статтю без імені автора",
+        "status": "confirmed",
+        "evidence": "Є в TokenPost; першоджерело — рішення Другого округу (не знайдено у відкритому доступі під час перевірки).",
+        "sourceUrl": "https://www.tokenpost.com/news/regulation/68938",
+        "fix": "Знайти рішення на ca2.uscourts.gov і послатися на нього; якщо не вдасться — прибрати «нагадує TokenPost» або прибрати факт."
+      },
+      {
+        "claim": "Цитата суду: «приклад традиційно визнаної шкоди від порушення авторського права» щодо «незаконного копіювання статей під час вилучення»",
+        "status": "doubtful",
+        "evidence": "Loevy: суд визнав, що ЙМОВІРНЕ порушення виключного права робити копії (alleged infringement) є «an example of a traditionally recognized harm of copyright infringement». Суд не встановлював, що копіювання незаконне; TheWrap і TokenPost наголошують, що питання порушення ще не вирішено.",
+        "sourceUrl": "https://www.loevy.com/press-release-appeals-court-reinstates-raw-storys-and-alternets-lawsuit-against-openai/",
+        "fix": "«…ймовірне копіювання статей без дозволу, про яке заявляють видання, — це „приклад традиційно визнаної шкоди від порушення авторського права“, йдеться в рішенні»; посилатися на рішення суду, якщо його вдасться відкрити."
+      },
+      {
+        "claim": "Справу повернули до окружного суду, видання зможуть доповнити позовну заяву",
+        "status": "confirmed",
+        "evidence": "Loevy: vacated, leave to amend; TheWrap: remanded so the publishers can amend.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "Суд не вирішував питання порушення і fair use",
+        "status": "confirmed",
+        "evidence": "TokenPost: ruling does not decide infringement or fair use; TheWrap: no decision on whether OpenAI violated copyright law.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": "Атрибутувати TheWrap (або рішенню), а не TokenPost; про fair use — лише якщо є в рішенні."
+      },
+      {
+        "claim": "OpenAI одразу не відповіла на запит TheWrap",
+        "status": "confirmed",
+        "evidence": "TheWrap: OpenAI did not immediately respond.",
+        "sourceUrl": "https://www.thewrap.com/industry-news/public-policy-legal/us-appeals-court-revives-media-copyright-suit-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "Матч: протилежне рішення «серйозно обмежило б усі майбутні позови цифрових видавців» проти компаній, що розробляють ШІ",
+        "status": "doubtful",
+        "evidence": "Loevy: «The district court's ruling—if allowed to stand—would have severely limited all future litigation by digital publishers against AI infringement». Ідеться не про «протилежне рішення», а про рішення окружного суду, якби воно залишилося в силі; і не «проти компаній», а «проти порушень з боку ШІ». Посаду Матча не названо (лише attorney фірми).",
+        "sourceUrl": "https://www.loevy.com/press-release-appeals-court-reinstates-raw-storys-and-alternets-lawsuit-against-openai/",
+        "fix": "«Рішення окружного суду, якби воно залишилося в силі, „суттєво обмежило б усі майбутні позови цифрових видавців“ щодо порушень з боку ШІ, — заявив юрист фірми Loevy + Loevy, яка представляє позивачів, Стівен Стіч Матч»."
+      },
+      {
+        "claim": "Цитата видавчині Raw Story Венді Грінло",
+        "status": "confirmed",
+        "evidence": "Loevy: Wendy Greenlaw, Raw Story Publisher: «Technological innovation should not come at the expense of a sustainable, independent press». Примітка: Press Gazette у 2024 році називала видавчинею Роксанну Купер — посада могла змінитися; Loevy — свіжіше джерело.",
+        "sourceUrl": "https://www.loevy.com/press-release-appeals-court-reinstates-raw-storys-and-alternets-lawsuit-against-openai/",
+        "fix": ""
+      },
+      {
+        "claim": "Проти OpenAI подали до суду The New York Times, The Intercept та інші",
+        "status": "confirmed",
+        "evidence": "Press Gazette: NYT (27.12.2023), The Intercept (28.02.2024) та ще понад десяток позивачів.",
+        "sourceUrl": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/",
+        "fix": ""
+      },
+      {
+        "claim": "30 листопада Apple оголосила про партнерства з видавцями щодо новин у Siri",
+        "status": "confirmed",
+        "evidence": "Press Gazette: 30 листопада 2026 року Apple оголосила про угоди з 21 видавцем.",
+        "sourceUrl": "https://pressgazette.co.uk/platforms/news-publisher-ai-deals-lawsuits-openai-google/",
+        "fix": "Можна додати «з 21 видавцем, серед них AP, BBC і CNN» — так конкретніше."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Позивачі не навели жодного випадку, коли ChatGPT видав би їхню статтю без імені автора",
+        "likelySource": "https://www.tokenpost.com/news/regulation/68938",
+        "kind": "close_paraphrase",
+        "fix": "Атрибуція є, але речення — майже переклад речення TokenPost; переписати своїми словами з опорою на рішення суду."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "повернув у гру",
+        "problem": "Розмовне кліше зі спортивної лексики для судового рішення.",
+        "fix": "«відновив», «повернув до розгляду»."
+      },
+      {
+        "fragment": "окружна суддя Нью-Йорка",
+        "problem": "Неточно й калькує district judge: в Нью-Йорку кілька федеральних округів.",
+        "fix": "«суддя федерального суду Південного округу Нью-Йорка»."
+      },
+      {
+        "fragment": "Чому позов закривали",
+        "problem": "Підзаголовок не відповідає першому абзацу розділу, який розповідає про суть позову.",
+        "fix": "«Про що позов і чому його закрили»."
+      },
+      {
+        "fragment": "протилежне рішення",
+        "problem": "Незрозуміло, протилежне чому; читач може подумати про гіпотетичне рішення апеляційного суду.",
+        "fix": "«рішення окружного суду, якби воно залишилося в силі»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела; агрегатори й переспіви не цитуємо",
+        "fragment": "[сайт](https://www.tokenpost.com/news/regulation/68938) TokenPost; нагадує TokenPost; наголошує TokenPost",
+        "fix": "Першоджерело — рішення Апеляційного суду Другого округу (шукати на ca2.uscourts.gov, справа Raw Story Media v. OpenAI). TokenPost прибрати з тексту й рядка джерел; факти взяти з рішення або з TheWrap/Loevy."
+      },
+      {
+        "rule": "Першоджерело для цитати суду — сам документ, без ланцюжків",
+        "fragment": "цитують рішення юристи позивачів",
+        "fix": "Якщо рішення вдасться відкрити — цитувати його напряму («йдеться в рішенні»). Якщо ні — залишити атрибуцію Loevy, але з «ймовірне» (див. факт)."
+      },
+      {
+        "rule": "Звинувачення без остаточного рішення — обережно, «ймовірні»",
+        "fragment": "незаконне копіювання статей",
+        "fix": "«ймовірне копіювання без дозволу, про яке заявляють видання»."
+      },
+      {
+        "rule": "Технічні примітки — наприкінці після лінії ---, курсивом",
+        "fragment": "*За матеріалами [Loevy + Loevy]",
+        "fix": "Додати рядок --- перед «За матеріалами…»."
+      },
+      {
+        "rule": "Іноземні організації пояснюємо при першій згадці",
+        "fragment": "онлайн-видань **Raw Story** і **AlterNet**",
+        "fix": "«американських онлайн-видань Raw Story і AlterNet» (за бажання — коротко про профіль: прогресивні новинні сайти). TokenPost, якщо залишиться, теж пояснити."
+      },
+      {
+        "rule": "Жирним виділяємо людей при першій згадці (не назви медіа)",
+        "fragment": "**Raw Story** і **AlterNet**",
+        "fix": "Зняти жирний із назв видань."
+      },
+      {
+        "rule": "Людина при першій згадці — з посадою",
+        "fragment": "юриста позивачів **Стівена Стіча Матча**",
+        "fix": "«юриста фірми Loevy + Loevy, яка представляє позивачів»; посада в фірмі в джерелі не вказана, тож не вигадувати."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У першому абзаці коротко сказати, чому це важливо: суд визнав, що саме копіювання текстів для навчання ШІ може бути шкодою, з якою видавці мають право йти до суду, навіть без доказу фінансових втрат.",
+        "why": "Читач поза США одразу розуміє, чим рішення важливе для медіа в усьому світі."
+      },
+      {
+        "suggestion": "Перелік трьох посилань у першому абзаці скоротити до першоджерела (рішення суду) і, за потреби, однієї заяви Loevy + Loevy.",
+        "why": "Перший абзац перевантажений джерелами; правило першоджерела."
+      },
+      {
+        "suggestion": "У контексті згадати, що позов The Intercept, поданий того самого дня на тих самих підставах DMCA, суд не закрив — так видно, що суди трактують такі справи по-різному (перевірити за першоджерелом перед додаванням).",
+        "why": "Дає читачеві порівняння й пояснює, чому рішення Другого округу важливе."
+      }
+    ],
+    "headlineOptions": [
+      "Апеляційний суд США відновив позов двох онлайн-видань проти OpenAI",
+      "Суд у США: копіювання статей для навчання ШІ може бути шкодою для видавців",
+      "Raw Story і AlterNet отримали другий шанс засудити OpenAI за вилучені імена авторів"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Запланована обкладинка: «Hand holding smartphone with ChatGPT and OpenAI text» (Jernej Furman, CC BY 2.0, Wikimedia Commons) — придатна. Підпис: «Фото: Jernej Furman / Wikimedia Commons, CC BY 2.0». Перед публікацією звірити ліцензію на сторінці файлу.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Hand_holding_smartphone_with_ChatGPT_and_OpenAI_text_(52917312010).jpg"
+      },
+      {
+        "type": "photo",
+        "what": "Будівля суду Thurgood Marshall U.S. Courthouse у Нью-Йорку, де засідає Апеляційний суд Другого округу",
+        "whereInText": "Біля розділу «Що вирішив апеляційний суд»",
+        "sourceHint": "Wikimedia Commons, категорія Thurgood Marshall United States Courthouse"
+      },
+      {
+        "type": "document",
+        "what": "PDF рішення Апеляційного суду Другого округу у справі Raw Story Media v. OpenAI",
+        "whereInText": "Посилання в першому абзаці або в розділі «Що вирішив апеляційний суд»",
+        "sourceHint": "https://www.ca2.uscourts.gov/decisions"
+      }
+    ]
+  }
+}
