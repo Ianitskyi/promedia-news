@@ -1,0 +1,97 @@
+{
+  "slug": "netflix-vidshkoduie-italii-420-tysiach-ievro-za-zhart-pro-henitalii-statui-davyda",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Перевірку зроблено агентом Claude до запиту ChatGPT",
+  "reviewedAt": "2026-12-05T00:38:23.230Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Незалежний агент Claude звірив суми, сторони, розбивку відшкодування, пеню, вимогу публікації та пропозицію галереї 2018 року з текстом рішення Апеляційного суду Флоренції № 2906/2026 і з ANSA. Неточності щодо юрособи Netflix, авторства аргументу про сатиру, цифрової копії статуї та формулювань заголовка виправлено до показу редакторові.",
+    "factCheck": [
+      {
+        "claim": "420 тис. євро: 320 тис. втрачена плата + 100 тис. нематеріальна шкода; у першій інстанції 1,02 млн (320 + 700)",
+        "status": "confirmed",
+        "evidence": "Резолютивна частина рішення № 2906/2026",
+        "sourceUrl": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Відповідачі — Netflix Services Italy, Panorama Films, Eagle Pictures, солідарно",
+        "status": "confirmed",
+        "evidence": "Рішення № 2906/2026",
+        "sourceUrl": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf",
+        "fix": "Уточнено «італійська структура Netflix»"
+      },
+      {
+        "claim": "Пеня 30 тис. євро на день, публікація витягу в трьох виданнях протягом 90 днів",
+        "status": "confirmed",
+        "evidence": "Рішення № 2906/2026",
+        "sourceUrl": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf",
+        "fix": "Додано «протягом 90 днів» і що пеню покладено на Netflix Services Italy"
+      },
+      {
+        "claim": "Аргумент про сатиру висунув Netflix",
+        "status": "doubtful",
+        "evidence": "Аргумент висунули всі три апелянти",
+        "sourceUrl": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf",
+        "fix": "Замінено на «Відповідачі наполягали»"
+      },
+      {
+        "claim": "Сцену зняли деінде",
+        "status": "doubtful",
+        "evidence": "Це твердження апелянтів, а не встановлений судом факт",
+        "sourceUrl": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf",
+        "fix": "Додано «за їхніми словами»"
+      },
+      {
+        "claim": "Netflix оскаржуватиме рішення; сцена близько 25 секунд",
+        "status": "confirmed",
+        "evidence": "ANSA, 30.11.2026",
+        "sourceUrl": "https://www.ansa.it/toscana/notizie/2026/11/30/battuta-sul-david-di-michelangelo-nel-film-netflix-condannata-a-pagare_8fab6d1d-4fab-441f-8ff6-55c9084ab159.html",
+        "fix": "Атрибуцію змінено на «пише ANSA»"
+      },
+      {
+        "claim": "Українська назва фільму «6 під прикриттям»",
+        "status": "unverifiable",
+        "evidence": "Офіційну назву на Netflix Україна не підтверджено",
+        "sourceUrl": "",
+        "fix": "Прибрано"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "кепкують з неї",
+        "problem": "Розмовне",
+        "fix": "глузують з неї"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Цивільне відшкодування не подавати як штраф",
+        "fragment": "заплатить Італії",
+        "fix": "У лід додано пояснення, що це не штраф, а цивільне відшкодування; заголовок «відшкодує»"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пояснити розбивку суми і чому апеляція її зменшила",
+        "why": "Читач розуміє, за що саме платять"
+      }
+    ],
+    "headlineOptions": [
+      "Італія стягнула з Netflix 420 тисяч євро за жарт про Давида",
+      "Netflix відшкодує Італії 420 тисяч євро за жарт про геніталії статуї Давида"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Статуя Давида в Галереї Академії",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Wikimedia Commons"
+      }
+    ]
+  }
+}
