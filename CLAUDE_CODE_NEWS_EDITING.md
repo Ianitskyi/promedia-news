@@ -380,6 +380,8 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 - Автопереклад: `src/lib/translateLang.js`, `LANGUAGES.fr` (правила `FR_RULES`, `normalizeFrench`); на етапі 1 вимкнений (`ENABLED.fr`). Стан: `GET /api/translation-status?lang=fr` або Actions → «Language status» (параметр `fr`).
 - Правила французької: Kyiv (не Kiev), Lviv, Kharkiv, Odessa, Dnipro, Mykolaïv, la Crimée; лапки « … » з нерозривними пробілами, нерозривний пробіл перед : ; ! ?; фемінітиви (rédactrice en chef, chercheuse), без point médian. ProMedia — « l’ONG ukrainienne ProMedia ». Українські медіа при першій згадці — « le média ukrainien … ».
 
+> **Погодження (уточнення 05.12.2026).** Кнопка «Погодити» на сторінці перегляду не обов'язкова: з 02.12.2026 діє погодження в чаті (`APPROVAL_BUTTON_REQUIRED = false` у `scripts/publish-article-from-json.mjs`). Посилання на перегляд — лише для перегляду. Після «окей, публікуй» Андрія в чаті новина виходить сама після пушу, кнопку не просимо. Розділи нижче про кнопку застаріли.
+
 ## Незалежна перевірка перед погодженням (обов'язково з 01.12.2026)
 
 Правило Андрія Яніцького: кожен текст перед показом йому перевіряє **інша ШІ** — новину
