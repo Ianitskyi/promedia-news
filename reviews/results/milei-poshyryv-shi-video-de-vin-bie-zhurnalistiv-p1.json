@@ -1,0 +1,218 @@
+{
+  "slug": "milei-poshyryv-shi-video-de-vin-bie-zhurnalistiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-05T11:48:45.918Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти підтверджено: відео опублікувала молодіжна організація LLA в середу, 2 грудня, Мілей поширив його в четвер, 3 грудня (EFE); перелік восьми журналістів, підпис до ролика, цитати FOPEA, Академії, Бульрич і Менголіні передано точно. Треба виправити: прізвище Tenembaum (Тенембаум, не Тененбаум); деталь про «диспетчерську», якої немає в джерелах; ланцюжок «Emol з посиланням на La Nación» і посилання на передруки (Infobae замість EFE, Uno Entre Ríos замість заяв FOPEA/ADEPA), бо це порушує правило першоджерела; заповнити плейсхолдери в підписі до фото (Casa Rosada, CC BY 2.5 AR). Варто уточнити назву ADEPA і день, коли Мілей поширив відео.",
+    "factCheck": [
+      {
+        "claim": "Ролик у середу, 2 грудня, опублікувало молодіжне крило «Свобода просувається»",
+        "status": "confirmed",
+        "evidence": "EFE: відео оприлюднила молодіжна організація La Libertad Avanza в середу, 2 грудня.",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": ""
+      },
+      {
+        "claim": "Згодом відео у своїх соцмережах поширив і президент",
+        "status": "confirmed",
+        "evidence": "EFE уточнює: Мілей поширив відео в четвер, 3 грудня.",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": "Варто назвати день: «У четвер, 3 грудня, відео у своїх соцмережах поширив і президент»."
+      },
+      {
+        "claim": "національний з'їзд у Росаріо 5 грудня, де головним промовцем має бути Мілей",
+        "status": "confirmed",
+        "evidence": "EFE пише про Національний конгрес молоді LLA в Росаріо «цієї суботи». Субота — це 5 грудня 2026 року. Те, що Мілей має бути головним промовцем, у прочитаних фрагментах прямо не згадано.",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": "Якщо роль Мілея як головного промовця не підтверджується першоджерелом, краще написати «де очікують Мілея» або прибрати цю деталь."
+      },
+      {
+        "claim": "б'є вісьмох відомих аргентинських журналістів… Нелсон Кастро, Луїс Новаресіо, Ернесто Тененбаум, Хорхе Ріаль, Хулія Менголіні, Педро Росемблат, Дієго Іглесіас і Ману Хове",
+        "status": "doubtful",
+        "evidence": "Перелік із восьми імен збігається з EFE. Але прізвище в джерелах — Tenembaum, отже українською «Тенембаум», а не «Тененбаум». Nelson українською зазвичай передають як «Нельсон».",
+        "sourceUrl": "https://www.lanacion.com.ar/politica/la-academia-de-periodismo-condeno-el-video-hecho-con-ia-de-milei-golpeando-a-comunicadores-nid03122026/",
+        "fix": "Виправити на «Ернесто Тенембаум» (в обох місцях) і «Нельсон Кастро»."
+      },
+      {
+        "claim": "у блакитно-білому костюмі, схожому на костюм Капітана Америки, і зі щитом б'є журналістів у ліфті й біля нього, доки ті не падають",
+        "status": "confirmed",
+        "evidence": "EFE: світло-блакитний і білий костюм, щит, сцена з «Капітана Америки», «б'є і вбиває або вирубає». Buenos Aires Times: «inside and outside a lift».",
+        "sourceUrl": "https://batimes.com.ar/news/argentina/milei-shares-ai-video-of-himself-as-superhero-beating-up-journalists.phtml",
+        "fix": ""
+      },
+      {
+        "claim": "Крістіна Фернандес де Кіршнер і Серхіо Масса: у відео вони з диспетчерської керують журналістами",
+        "status": "unverifiable",
+        "evidence": "EFE пише лише, що вони «ніби керують діями журналістів проти президента». Про диспетчерську в джерелах нічого немає.",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": "«…у відео вони ніби керують діями журналістів проти президента»."
+      },
+      {
+        "claim": "Підпис до ролика: «Журналісти працюють проти нього з першого дня. Вийдімо на вулиці, щоб його захистити»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «Los periodistas lo operan desde el día uno. Salgamos a defenderlo a la calle». Переклад точний за змістом («operan» — плетуть інтриги, працюють проти).",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата FOPEA про пародію та легітимізацію агресії; звернення до спецдоповідача ООН і МАКПЛ; вимір гендерного насильства",
+        "status": "confirmed",
+        "evidence": "«El formato de parodia no atenúa el mensaje», «Cuando la máxima autoridad del país lo difunde, legitima la agresión como respuesta al trabajo periodístico»; повідомлять Спецдоповідача ООН і нову доповідачку МАКПЛ; «agrega una dimensión de violencia de género». Переклад точний.",
+        "sourceUrl": "https://www.unoentrerios.com.ar/el-pais/fopea-y-adepa-repudiaron-el-video-difundido-javier-milei-donde-ataca-periodistas-n10295788.html",
+        "fix": "Посилатися варто на саму заяву FOPEA (сайт fopea.org або акаунт FOPEA в X), а не на Uno Entre Ríos, який її переказує."
+      },
+      {
+        "claim": "ADEPA написала в X, що відео «нормалізує фізичне насильство між політичною владою і журналістикою», а зображення й заклик… відрізняють його від «несмачної пародії»",
+        "status": "doubtful",
+        "evidence": "Цитати підтверджено: «naturaliza hechos de violencia física entre el poder político y el periodismo», «Las imágenes y la convocatoria distinguen el video de una parodia de mal gusto». Проте в джерелі не сказано, що заяву опубліковано саме в X. «Convocatoria» — заклик (мобілізація), але слів «вийти на вулиці» в ADEPA немає. ADEPA — Asociación de Entidades Periodísticas Argentinas, тобто об'єднання видавців і медійних компаній, а не «журналістських організацій».",
+        "sourceUrl": "https://www.unoentrerios.com.ar/el-pais/fopea-y-adepa-repudiaron-el-video-difundido-javier-milei-donde-ataca-periodistas-n10295788.html",
+        "fix": "«Асоціація аргентинських медійних компаній (ADEPA) заявила…» з посиланням на саму заяву (adepa.org.ar або пост ADEPA в X). «Зображення й заклик до мобілізації відрізняють його від несмачної пародії»."
+      },
+      {
+        "claim": "Цитата Національної академії журналістики «Перетнуто небезпечну межу…» і попередження про фанатизм прихильників",
+        "status": "confirmed",
+        "evidence": "«Se cruzó una peligrosa frontera, que es la que separa el insulto verbal de la incitación a una virtual violencia física»; «el fanatismo de algunos seguidores suyos podría provocar hechos irreparables contra hombres y mujeres de la prensa libre». Кастро й Тенембаум — члени Академії.",
+        "sourceUrl": "https://www.lanacion.com.ar/politica/la-academia-de-periodismo-condeno-el-video-hecho-con-ia-de-milei-golpeando-a-comunicadores-nid03122026/",
+        "fix": "Точніше: «фанатизм деяких його прихильників». Ідеально — посилання на саму заяву Академії, якщо вона є на її сайті."
+      },
+      {
+        "claim": "Патрісія Буллрич — колишня міністерка безпеки, яка тепер очолює провладну фракцію в Сенаті; на TN сказала, що «такого не має бути»; пообіцяла поговорити з Мілеєм",
+        "status": "confirmed",
+        "evidence": "Emol (за La Nación/GDA): сенаторка, колишня міністерка безпеки, лідерка провладного блоку в Сенаті; «en diálogo con TN»: «es algo que no tiene que pasar», «cuando se está en el poder hay que bancarse las cosas que te digan los periodistas», «me voy a volver a sentar para charlar con él».",
+        "sourceUrl": "https://www.emol.com/noticias/Internacional/2026/12/04/1219072/milei-video-golpeando-periodistas.html",
+        "fix": "Прибрати ланцюжок «передає Emol з посиланням на La Nación». Послатися на оригінал La Nación або на ефір TN (tn.com.ar). Можна додати сильну цитату: «Мені не подобається, що це відео зробила молодь лібертаріанців, і не подобається, що президент його ретвітнув»."
+      },
+      {
+        "claim": "Луїс Новаресіо в ефірі A24 запитав, чи не є це підбурюванням до насильства; Менголіні: прихильники Мілея сприймають усе буквально",
+        "status": "confirmed",
+        "evidence": "Buenos Aires Times: Novaresio «Could this not be incitement to violence?»; Mengolini «Calls for violence are no laughing matter, because many of Milei's followers take everything literally». Новаресіо працює на A24 (EFE).",
+        "sourceUrl": "https://batimes.com.ar/news/argentina/milei-shares-ai-video-of-himself-as-superhero-beating-up-journalists.phtml",
+        "fix": "Переклад цитати Менголіні точніший так: «заклики до насильства — не жарт»."
+      },
+      {
+        "claim": "Раніше вона вже ставала мішенню порнографічних діпфейків, які поширювали прихильники президента",
+        "status": "confirmed",
+        "evidence": "Buenos Aires Times: «fake AI-created pornography that was shared online by Milei's supporters». RSF виступає amicus curiae у справі про діпфейки проти Менголіні.",
+        "sourceUrl": "https://rsf.org/es/deepfakes-contra-julia-mengolini-en-argentina-rsf-actúa-como-amicus-curiae-en-este-caso-judicial-y",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні Amnesty International поскаржилася на нього до МАКПЛ і ООН після слів про «спалення на вогнищі» журналістів, які висвітлювали скандал із $LIBRA",
+        "status": "confirmed",
+        "evidence": "EFE: «En octubre pasado, Amnistía Internacional denunció al mandatario» перед МАКПЛ і ООН після слів «quemar en la hoguera» про журналістів, які писали про справу $LIBRA.",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на EFE через Infobae",
+        "status": "doubtful",
+        "evidence": "Infobae передруковує стрічку EFE. За правилом першоджерела треба посилатися на сам матеріал EFE (efe.com).",
+        "sourceUrl": "https://www.infobae.com/america/agencias/2026/12/03/milei-difunde-un-video-de-ia-en-el-que-golpea-y-mata-a-reconocidos-periodistas-argentinos/",
+        "fix": "Знайти матеріал на efe.com і посилатися на нього. А найкраще — на сам пост Мілея в X з відео."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Так воно запрошувало на свій національний з'їзд",
+        "problem": "Займенник «воно» відсилає до «крила» далеко назад, тому читається незграбно.",
+        "fix": "«Так молоді лібертаріанці запрошували на свій національний з'їзд…»"
+      },
+      {
+        "fragment": "у відео вони з диспетчерської керують журналістами",
+        "problem": "Цієї деталі немає в джерелах, до того ж «керують журналістами» звучить двозначно.",
+        "fix": "«у відео вони ніби спрямовують журналістів проти президента»"
+      },
+      {
+        "fragment": "заклики до насильства — це серйозно",
+        "problem": "Калька, тому звучить пласко.",
+        "fix": "«заклики до насильства — не жарт»"
+      },
+      {
+        "fragment": "Це не перший випад Мілея проти преси.",
+        "problem": "Кліше.",
+        "fix": "«Мілей і раніше нападав на журналістів словами.»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела, ланцюжки «А з посиланням на Б» заборонені",
+        "fragment": "передає чилійське видання Emol з посиланням на La Nación",
+        "fix": "Послатися на матеріал La Nación з інтерв'ю Бульрич або на ефір TN. Якщо оригіналу не знайдено, цитату не використовувати."
+      },
+      {
+        "rule": "Посилаємося на того, хто першим опублікував, а не на передруки",
+        "fragment": "[заявив](https://www.unoentrerios.com.ar/...)",
+        "fix": "Замінити на офіційні заяви FOPEA і ADEPA (їхні сайти або акаунти в X). Infobae замінити на efe.com."
+      },
+      {
+        "rule": "Підпис каже, хто на фото і звідки фото",
+        "fragment": "⟦АВТОР⟧ / Wikimedia Commons, ⟦ЛІЦЕНЗІЯ⟧",
+        "fix": "«Фото: Casa Rosada (Президентство Аргентини) / Wikimedia Commons, CC BY 2.5 AR.» Дата саміту — 20 грудня 2025 року."
+      },
+      {
+        "rule": "Далі — «пані/пан + ім'я»",
+        "fragment": "Буллрич пообіцяла поговорити про відео з Мілеєм",
+        "fix": "«Пані Патрісія пообіцяла…», а також «пан Хав'єр» за потреби. Для журналістів у розділі «Реакція журналістів» — «пан Луїс», «пані Хулія» або повне ім'я без повтору."
+      },
+      {
+        "rule": "При першій згадці — найвища посада",
+        "fragment": "Патрісія Буллрич — колишня міністерка безпеки",
+        "fix": "Почати з чинної посади: «сенаторка Патрісія Бульрич, яка очолює провладну фракцію в Сенаті, а раніше була міністеркою безпеки»."
+      },
+      {
+        "rule": "Транслітерація імен",
+        "fragment": "Патрісія Буллрич",
+        "fix": "Українська практика — «Бульрич» (подвоєння ll в іспанських прізвищах зазвичай не передаємо): «Патрісія Бульрич». Також «Тенембаум» замість «Тененбаум», «Нельсон» замість «Нелсон»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Вставити сам пост Мілея в X з відео (embed) після другого абзацу.",
+        "why": "Так читач бачить першоджерело, а редакція виконує правило про перше джерело."
+      },
+      {
+        "suggestion": "Додати пряму цитату Бульрич про ретвіт президента.",
+        "why": "Критика від однопартійки Мілея — найсильніший новинний елемент, а цитата «не подобається, що президент його ретвітнув» показує її позицію."
+      },
+      {
+        "suggestion": "Коротко пояснити, хто такі FOPEA і ADEPA (об'єднання журналістів і об'єднання медійних компаній).",
+        "why": "Аудиторія ширша за Аргентину: без пояснення абревіатури незрозумілі."
+      },
+      {
+        "suggestion": "Можна додати контекст FOPEA: понад 113 тисяч постів президентського акаунту з образами журналістів з грудня 2023 до вересня 2025 року (EFE).",
+        "why": "Цифра показує масштаб і підсилює абзац контексту."
+      }
+    ],
+    "headlineOptions": [
+      "Мілей поширив ШІ-відео, у якому б'є відомих журналістів",
+      "Медійні організації Аргентини засудили ШІ-ролик Мілея з побиттям журналістів",
+      "Навіть однопартійка Мілея засудила його ШІ-відео з побиттям журналістів"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка: Хав'єр Мілей на 67-му саміті Меркосур у Фос-ду-Ігуасу, 20 грудня 2025 року (Presidente Milei en 67ª cumbre del Mercosur.jpg). Фото реальне, ліцензія вільна, але воно нейтральне і не стосується теми.",
+        "whereInText": "Обкладинка; у підписі заповнити автора (Casa Rosada) і ліцензію (CC BY 2.5 AR).",
+        "sourceHint": "Wikimedia Commons, Casa Rosada, CC BY 2.5 AR"
+      },
+      {
+        "type": "embed",
+        "what": "Пост Мілея або молодіжної організації LLA в X з відео",
+        "whereInText": "Після другого абзацу, де описано, хто опублікував і поширив ролик",
+        "sourceHint": "Офіційний акаунт Javier Milei в X (вбудовування поста, не завантаження відео)"
+      },
+      {
+        "type": "embed",
+        "what": "Пост ADEPA або заява FOPEA в X",
+        "whereInText": "Розділ «Перетнуто небезпечну межу», біля абзацу про ADEPA. Не ставити впритул до попередньої вставки.",
+        "sourceHint": "Офіційні акаунти @ADEPAArgentina / @FOPEA в X"
+      }
+    ]
+  }
+}
