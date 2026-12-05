@@ -1687,7 +1687,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .pm-video-frame { position: relative; display: block; }
 .article-video { margin: 20px 0; }
 .article-video .pm-video-frame { overflow: hidden; border-radius: var(--radius-sm); line-height: 0; }
-.article-video-el { display: block; width: 100%; height: auto; border-radius: var(--radius-sm); background: #111; }
+.article-video-el { display: block; width: 100%; height: auto; max-height: 80vh; object-fit: contain; border-radius: var(--radius-sm); background: #111; } /* вертикальне відео не вище за екран (05.12.2026) */
 .pm-video-toggle { position: absolute; right: 10px; bottom: 10px; z-index: 3; width: 34px; height: 34px; border: 0; border-radius: 50%;
   background: rgba(20,20,30,.55); color: #fff; cursor: pointer; display: grid; place-items: center; padding: 0; line-height: 1; }
 .pm-video-toggle[hidden] { display: none; }
