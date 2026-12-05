@@ -1,0 +1,52 @@
+{
+  "slug": "oleksii-minakov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Олексій Мінаков",
+    "en": "Oleksii Minakov"
+  },
+  "sort": {
+    "uk": "Мінаков Олексій",
+    "en": "Minakov Oleksii"
+  },
+  "aliases": [
+    "Oleksii Minakov",
+    "Alexey Minakov"
+  ],
+  "role": {
+    "uk": "консультант і тренер з генеративного ШІ, експерт з комунікацій",
+    "en": "Generative AI consultant and trainer, communications expert",
+    "de": "Berater und Trainer für generative KI, Kommunikationsexperte"
+  },
+  "summary": {
+    "uk": "Консультант і тренер із впровадження генеративного штучного інтелекту, співведучий YouTube-шоу «ШО по ШІ?». Працював у Мінцифри над Дія.Бізнес і Дія.Освіта.",
+    "en": "Consultant and trainer on implementing generative AI, co-host of the YouTube show «ШО по ШІ?» (What's Up with AI?). Worked on Diia.Business and Diia.Education at Ukraine's Ministry of Digital Transformation."
+  },
+  "bio": {
+    "uk": "Олексій Мінаков — консультант і тренер із впровадження та використання генеративного штучного інтелекту, експерт з піару й комунікацій. Він працював з міністерствами, Представництвом ЄС в Україні, Консультативною місією ЄС (EUAM) в Україні, компаніями, медіа й громадськими організаціями.\n\nУ 2019–2022 роках працював у Міністерстві цифрової трансформації України над проєктами Дія.Бізнес і Дія.Освіта, у 2022–2024 роках — в IT-компанії Master of Code Global, яка створює рішення на основі розмовного ШІ. Автор онлайн-курсів про ШІ на Prometheus і Дія.Освіті, співведучий YouTube-шоу «ШО по ШІ?». Виступає на технологічних конференціях і пише про ШІ в блозі на dev.ua.",
+    "en": "Oleksii Minakov is a consultant and trainer on implementing and using generative artificial intelligence and an expert in PR and communications. He has worked with government ministries, the Delegation of the European Union to Ukraine, the EU Advisory Mission (EUAM) Ukraine, companies, media and NGOs.\n\nIn 2019–2022 he worked at Ukraine's Ministry of Digital Transformation on the Diia.Business and Diia.Education projects, and in 2022–2024 at the IT company Master of Code Global, which builds conversational AI solutions. He has authored online AI courses on Prometheus and Diia.Education and co-hosts the YouTube show «ШО по ШІ?» (What's Up with AI?). He speaks at tech conferences and blogs about AI on dev.ua."
+  },
+  "facts": [
+    [
+      "Сфера",
+      "генеративний ШІ, комунікації"
+    ],
+    [
+      "Шоу",
+      "«ШО по ШІ?» (YouTube), співведучий"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Sigma Software University: Oleksii Minakov, AI implementation expert",
+      "url": "https://university.sigma.software/en/?p=37434"
+    },
+    {
+      "title": "dev.ua: Як використати ШІ проти дезінформації — план дій від AI-експерта",
+      "url": "https://dev.ua/news/shi-proty-dezinformatsii"
+    }
+  ],
+  "updated": "2026-12-05"
+}

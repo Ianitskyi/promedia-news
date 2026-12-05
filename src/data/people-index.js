@@ -5785,6 +5785,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksii-minakov",
+    "tag": "Олексій Мінаков",
+    "aliases": [
+      "Oleksii Minakov",
+      "Alexey Minakov"
+    ],
+    "name": {
+      "uk": "Олексій Мінаков",
+      "en": "Oleksii Minakov"
+    },
+    "role": {
+      "uk": "консультант і тренер з генеративного ШІ, експерт з комунікацій",
+      "en": "Generative AI consultant and trainer, communications expert",
+      "de": "Berater und Trainer für generative KI, Kommunikationsexperte"
+    },
+    "summary": {
+      "uk": "Консультант і тренер із впровадження генеративного штучного інтелекту, співведучий YouTube-шоу «ШО по ШІ?». Працював у Мінцифри над Дія.Бізнес і Дія.Освіта.",
+      "en": "Consultant and trainer on implementing generative AI, co-host of the YouTube show «ШО по ШІ?» (What's Up with AI?). Worked on Diia.Business and Diia.Education at Ukraine's Ministry of Digital Transformation."
+    }
+  },
+  {
     "slug": "oleksii-tkachenko",
     "tag": "Олексій Ткаченко",
     "aliases": [
