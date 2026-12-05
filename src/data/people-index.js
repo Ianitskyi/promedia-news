@@ -4192,6 +4192,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "louise-alluin-bichet",
+    "tag": "Луїза Аллюен Біше",
+    "aliases": [
+      "Louise Alluin Bichet",
+      "Луїза Аллюен-Біше"
+    ],
+    "name": {
+      "uk": "Луїза Аллюен Біше",
+      "en": "Louise Alluin Bichet"
+    },
+    "role": {
+      "uk": "директорка проєктів і реагування на надзвичайні ситуації RSF",
+      "en": "Projects and Emergency Responses Director at RSF"
+    },
+    "summary": {
+      "uk": "Відповідає в «Репортерах без кордонів» за проєкти й надзвичайну допомогу медіа, зокрема українським.",
+      "en": "Oversees projects and emergency support for media, including Ukrainian outlets, at Reporters Without Borders."
+    }
+  },
+  {
     "slug": "lukas-hassig",
     "tag": "Лукас Гессіг",
     "aliases": [

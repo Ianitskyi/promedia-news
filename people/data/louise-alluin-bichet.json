@@ -1,0 +1,53 @@
+{
+  "slug": "louise-alluin-bichet",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Луїза Аллюен Біше",
+    "en": "Louise Alluin Bichet"
+  },
+  "sort": {
+    "uk": "Аллюен Біше Луїза",
+    "en": "Alluin Bichet Louise"
+  },
+  "aliases": [
+    "Louise Alluin Bichet",
+    "Луїза Аллюен-Біше"
+  ],
+  "role": {
+    "uk": "директорка проєктів і реагування на надзвичайні ситуації RSF",
+    "en": "Projects and Emergency Responses Director at RSF"
+  },
+  "summary": {
+    "uk": "Відповідає в «Репортерах без кордонів» за проєкти й надзвичайну допомогу медіа, зокрема українським.",
+    "en": "Oversees projects and emergency support for media, including Ukrainian outlets, at Reporters Without Borders."
+  },
+  "bio": {
+    "uk": "Луїза Аллюен Біше — директорка проєктів і реагування на надзвичайні ситуації міжнародної організації «Репортери без кордонів» (RSF).\n\n3 грудня 2026 року, коли RSF і Міжнародний фонд відновлення українських медіа (IFRUM) оголосили зимовий конкурс грантів для незалежних українських редакцій, пані Луїза сказала, що мета підтримки — «допомогти забезпечити доступ українським громадянам до надійної інформації навіть за найскладніших обставин».",
+    "en": "Louise Alluin Bichet is Projects and Emergency Responses Director at Reporters Without Borders (RSF).\n\nOn 3 December 2026, when RSF and the International Fund for the Reconstruction of Ukrainian Media (IFRUM) launched a winter grant call for independent Ukrainian newsrooms, Ms Alluin Bichet said the goal was to help ensure that Ukrainian citizens retain access to reliable information."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Репортери без кордонів (RSF)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Louise Alluin Bichet"
+    ]
+  },
+  "sources": [
+    {
+      "title": "RSF: Russia's war in Ukraine: RSF continues to support Ukrainian media through a dedicated fund, IFRUM, 03.12.2026",
+      "url": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum"
+    },
+    {
+      "title": "ПроМедіа: До 15 тисяч євро на зиму для незалежних редакцій, заявки до 16 грудня",
+      "url": "https://news.promedia.report/article/do-15-tysiach-ievro-na-zymu-dlia-nezalezhnykh-redaktsii-zaiavky-do-16-hrudnia"
+    }
+  ],
+  "updated": "2026-12-05"
+}
