@@ -1,0 +1,45 @@
+{
+  "slug": "peter-pomerantsev",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "expert",
+  "name": {
+    "uk": "Пітер Померанцев",
+    "en": "Peter Pomerantsev"
+  },
+  "sort": {
+    "uk": "Померанцев Пітер",
+    "en": "Pomerantsev Peter"
+  },
+  "role": {
+    "uk": "британський журналіст, письменник і дослідник пропаганди, старший науковий співробітник Інституту SNF Agora Університету Джонса Гопкінса",
+    "en": "British journalist, author and propaganda researcher, senior fellow at the SNF Agora Institute, Johns Hopkins University"
+  },
+  "summary": {
+    "uk": "Досліджує російську пропаганду й інформаційні війни; автор книжок «Нічого правдивого і все можливе», «Це не пропаганда» та «Як виграти інформаційну війну».",
+    "en": "Researches Russian propaganda and information warfare; author of Nothing Is True and Everything Is Possible, This Is Not Propaganda and How to Win an Information War."
+  },
+  "bio": {
+    "uk": "Пітер Померанцев народився в Києві в родині дисидентів. Його батька заарештував КДБ, і 1978 року, коли Пітерові було дев'ять місяців, родину вислали з СРСР. Виріс у Лондоні, де батько працював на Всесвітній службі BBC, жив у Німеччині, навчався в Шотландії.\n\nУ 2000-х кілька років працював у Москві, зокрема продюсером реаліті-шоу для російських розважальних каналів. Цей досвід ліг в основу його першої книжки «Нічого правдивого і все можливе» — про ранню путінську пропаганду. Згодом працював у Лондонській школі економіки, а тепер — в Університеті Джонса Гопкінса у США.\n\nВідтоді пише книжки про пропаганду й протидію їй: «Це не пропаганда. Подорож на війну проти реальності» та «Як виграти інформаційну війну. Пропагандист, який перехитрив Гітлера» — про британського журналіста Сефтона Делмера. Українською її видало видавництво Meridian Czernowitz. З 2014 року багато працює в Україні з журналістами й активістами, документує воєнні злочини Росії в межах The Reckoning Project. У листопаді 2026 року розповів спільноті NAFO, що головний наратив Кремля — «неминучість» Росії."
+  },
+  "facts": [
+    ["Народився", "Київ"],
+    ["Місце роботи", "Інститут SNF Agora, Університет Джонса Гопкінса"],
+    ["Книжки", "«Нічого правдивого і все можливе», «Це не пропаганда», «Як виграти інформаційну війну»"]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": ["Pomerantsev"]
+  },
+  "sources": [
+    {"title": "Forbes Ukraine: інтерв'ю з Пітером Померанцевим, 04.07.2025", "url": "https://forbes.ua/svit/pozbaviti-putina-kontrolyu-yakikh-urokiv-vchit-ukrainu-propagandist-shcho-perekhitriv-gitlera-intervyu-z-pismennikom-piterom-pomerantsevim-04072025-31039"},
+    {"title": "Project Syndicate: Peter Pomerantsev", "url": "https://www.project-syndicate.org/columnist/peter-pomerantsev"},
+    {"title": "NAFO 69th Sniffing Brigade: Inside Putin's Propaganda Machine with Peter Pomerantsev, 25.11.2026", "url": "https://www.youtube.com/watch?v=pyGLAlR3xik"},
+    {"title": "ПроМедіа: Пітер Померанцев розповів про головний наратив Кремля та інновації в пропаганді", "url": "https://news.promedia.report/article/pomerantsev-holovnyi-naratyv-kremlia"}
+  ],
+  "updated": "2026-12-07",
+  "nameEvidence": {
+    "url": "https://forbes.ua/svit/pozbaviti-putina-kontrolyu-yakikh-urokiv-vchit-ukrainu-propagandist-shcho-perekhitriv-gitlera-intervyu-z-pismennikom-piterom-pomerantsevim-04072025-31039",
+    "quote": "Розповідає журналіст і письменник Пітер Померанцев"
+  }
+}

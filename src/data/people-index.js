@@ -6323,6 +6323,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "peter-pomerantsev",
+    "tag": "Пітер Померанцев",
+    "aliases": [],
+    "name": {
+      "uk": "Пітер Померанцев",
+      "en": "Peter Pomerantsev"
+    },
+    "role": {
+      "uk": "британський журналіст, письменник і дослідник пропаганди, старший науковий співробітник Інституту SNF Agora Університету Джонса Гопкінса",
+      "en": "British journalist, author and propaganda researcher, senior fellow at the SNF Agora Institute, Johns Hopkins University"
+    },
+    "summary": {
+      "uk": "Досліджує російську пропаганду й інформаційні війни; автор книжок «Нічого правдивого і все можливе», «Це не пропаганда» та «Як виграти інформаційну війну».",
+      "en": "Researches Russian propaganda and information warfare; author of Nothing Is True and Everything Is Possible, This Is Not Propaganda and How to Win an Information War."
+    }
+  },
+  {
     "slug": "pauline-maufrais",
     "tag": "Полін Мофре",
     "aliases": [],
