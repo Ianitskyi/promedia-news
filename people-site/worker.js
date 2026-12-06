@@ -25,16 +25,6 @@ export default {
       return out;
     }
 
-    // Перейменовані досьє: стара адреса → 301 на нову (people-site/dist/api/redirects.json, поле formerSlugs).
-    const page = url.pathname.match(/^(\/(?:en|crh))?\/([a-z0-9-]+)\/?$/);
-    if (page) {
-      const res = await env.ASSETS.fetch(new Request(new URL("/api/redirects.json", url), request));
-      if (res.ok) {
-        const to = (await res.json())[page[2]];
-        if (to) return Response.redirect(new URL(`${page[1] || ""}/${to}/`, url).toString(), 301);
-      }
-    }
-
     return env.ASSETS.fetch(request);
   }
 };

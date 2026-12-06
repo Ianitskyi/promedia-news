@@ -455,10 +455,13 @@ async function main() {
   };
   mkdirSync(join(DIST, "api"), { recursive: true });
   writeFileSync(join(DIST, "api", "people.json"), JSON.stringify(apiOut, null, 2));
-  // Старі адреси перейменованих досьє (поле formerSlugs) — воркер віддає 301 на нову адресу
+  // Старі адреси перейменованих досьє (поле formerSlugs) — 301 на нову адресу (файл _redirects)
   // (06.12.2026: «Анастасія Юричко» → Андрій Юричко).
   const redirects = Object.fromEntries(people.flatMap(p => (p.formerSlugs || []).map(old => [old, p.slug])));
   writeFileSync(join(DIST, "api", "redirects.json"), JSON.stringify(redirects, null, 2));
+  // Статичні ресурси віддаються раніше за воркер, тож 301 робимо файлом _redirects (Cloudflare static assets).
+  writeFileSync(join(DIST, "_redirects"), Object.entries(redirects).flatMap(([from, to]) =>
+    ["", "/en", "/crh"].flatMap(pre => [`${pre}/${from}/ ${pre}/${to}/ 301`, `${pre}/${from} ${pre}/${to}/ 301`])).join("\n") + "\n");
   const urls = LANGS.flatMap(lang => [`${prefix(lang)}/`, ...people.map(p => `${prefix(lang)}/${p.slug}/`)]);
   writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
   writeFileSync(join(DIST, "404.html"), shell({ lang: "uk", title: "Сторінку не знайдено — Люди ПроМедіа", description: "", path: "/", body: `<main class="pp-wrap pp-person"><p class="pp-back"><a href="/">${T.uk.back}</a></p><h1>Сторінку не знайдено</h1></main>` }));
