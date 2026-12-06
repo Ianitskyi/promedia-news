@@ -1,0 +1,64 @@
+{
+  "slug": "rosiia-rizko-zbilshuie-biudzhet-na-dezinformatsiiu-ochilnytsia-mi6",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "вечірня перевірка перед виходом",
+  "reviewedAt": "2026-12-06T19:05:39.015Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Перевірка перед виходом (вечірня перевірка 06.12, незалежний агент Claude). Звірено зі стенограмою на gov.uk, «Новой газетой Европа», «Еспресо», Meduza, Interfax-Ukraine, Carnegie, NewsGuard (через Meduza). Дві фактичні правки застосовано: посилання на МЗС Франції вело на сторінку про інший виклик (17 липня, кібератаки ГРУ) — замінено на заяву Барро 4.12 (AFP/Khaleej Times), що він викличе повіреного; розслідування RSF — наприкінці листопада (30.11), а не на початку грудня. Часові слова виправлено під вихід у понеділок.",
+    "factCheck": [
+      {
+        "claim": "МЗС Франції викликало тимчасового повіреного Росії",
+        "status": "wrong",
+        "evidence": "Сторінка diplomatie.gouv.fr — про виклик 17 липня через кібератаки; 4.12 Барро сказав: «We are going to summon the chargé d'affaires»",
+        "sourceUrl": "https://www.khaleejtimes.com/world/europe/france-summons-russia-envoy-over-macron-burnham-fake-transcript-fm-2",
+        "fix": "Барро 4 грудня заявив, що викличе повіреного"
+      },
+      {
+        "claim": "На початку грудня RSF проаналізували злиті файли",
+        "status": "wrong",
+        "evidence": "Розслідування RSF оприлюднено 30 листопада (наша новина про Дуґана)",
+        "sourceUrl": "https://news.promedia.report/article/zlyti-faily-propahandysta-duhana",
+        "fix": "Наприкінці листопада"
+      },
+      {
+        "claim": "За даними Reuters, це лише другий її публічний виступ",
+        "status": "unverifiable",
+        "evidence": "Матеріал Reuters не знайдено; стенограма: «A year ago, in my first speech»",
+        "sourceUrl": "https://www.gov.uk/government/speeches/speech-by-blaise-metreweli-chief-of-sis-5-december-2026",
+        "fix": "Додати посилання на Reuters або спертися на стенограму (на рішення редактора)"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "цього тижня",
+        "problem": "вихід у понеділок 7.12",
+        "fix": "минулого тижня"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Пов'язувати з попередніми новинами ProMedia",
+        "fragment": "фальшиву «стенограму»",
+        "fix": "посилання на новину від 03.12"
+      },
+      {
+        "rule": "Українські медіа в EN",
+        "fragment": "Interfax-Ukraine reports",
+        "fix": "the Ukrainian news agency Interfax-Ukraine"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "NewsGuard — посилання на звіт, а не на переказ Meduza",
+        "why": "правило першоджерела для цифр"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
