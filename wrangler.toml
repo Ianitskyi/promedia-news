@@ -39,6 +39,9 @@ bucket_name = "promedia-news-images"
 #   OPENAI_API_KEY   — серверний ключ OpenAI для автоперекладу новин і тегів
 #   RESEND_API_KEY   — ключ Resend для листів відновлення пароля
 #   THREADS_USER_ID  — необов'язково: ID акаунта ПроМедіа в Threads (інакше береться з /me)
+#   TELEGRAM_BOT_TOKEN — токен бота від @BotFather (бот — адмін каналу @promedia_report), src/lib/socialPost.js
+#   TELEGRAM_CHAT_ID — необов'язково, типово @promedia_report
+#   BLUESKY_HANDLE, BLUESKY_APP_PASSWORD — акаунт ПроМедіа в Bluesky і пароль застосунку (не основний пароль)
 #   THREADS_ACCESS_TOKEN — довгий (60 днів) токен Threads з дозволами threads_basic і threads_content_publish
 #   RESET_EMAIL_FROM — підтверджена адреса відправника, наприклад: ProMedia <news@promedia.report>
 

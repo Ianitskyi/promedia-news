@@ -11,6 +11,7 @@ import { handleApprovalRoute } from "./routes/approval.js";
 import { auditPublished } from "./lib/approvalAudit.js";
 import { aiCostsSummary } from "./lib/aiUsage.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
+import { runSocialAutopost, socialStatus } from "./lib/socialPost.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
 import { runLanguageTranslations, languageStatus, LANGUAGES } from "./lib/translateLang.js";
 import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie } from "./lib/autoLanguage.js";
@@ -37,7 +38,7 @@ function edgeCacheSeconds(url) {
   if (p.startsWith("/project") || p.startsWith("/api/projects")) return 600;
   return EDGE_CACHE_SECONDS;
 }
-const NO_EDGE_CACHE = /^\/(admin|api\/(admin|approvals|auth|me|setup|push|analytics|scheduler-status|threads-status|translation-status|export)|img-storage)(\/|$)/;
+const NO_EDGE_CACHE = /^\/(admin|api\/(admin|approvals|auth|me|setup|push|analytics|scheduler-status|threads-status|social-status|translation-status|export)|img-storage)(\/|$)/;
 
 // Параметри, від яких справді залежить відповідь публічних сторінок і API.
 // Усе інше (fbclid, utm_*, gclid, випадкові хвости від ботів) у ключ кешу не йде:
@@ -107,6 +108,13 @@ async function handleRequest(request, env, ctx, url) {
       // Стан автопостингу в Threads: що й коли пішло, остання помилка (без токенів).
       if (url.pathname === "/api/threads-status") {
         return new Response(JSON.stringify(await threadsStatus(env)), {
+          headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
+        });
+      }
+
+      // Стан автопостингу в Telegram і Bluesky (без токенів). ?check=1 — перевірити вхід у мережі.
+      if (url.pathname === "/api/social-status") {
+        return new Response(JSON.stringify(await socialStatus(env, { check: url.searchParams.get("check") === "1" })), {
           headers: { "Content-Type": "application/json; charset=utf-8", "Cache-Control": "no-store" }
         });
       }
@@ -203,6 +211,8 @@ async function scheduled(event, env, ctx) {
     if (minute % 15 < 5) {
       // Автопостинг у Threads (src/lib/threads.js) — після розкладу, щоб не заважати публікації.
       ctx.waitUntil(runThreadsAutopost(env).catch(e => console.error("threads", e)));
+      // Telegram-канал і Bluesky — за тими самими правилами (src/lib/socialPost.js).
+      ctx.waitUntil(runSocialAutopost(env).catch(e => console.error("social", e)));
       // Німецька версія: через 2 години після останньої правки (src/lib/translateDe.js).
       ctx.waitUntil(runGermanTranslation(env).catch(e => console.error("de-translate", e)));
       // Інші мови (польська з 28.11.2026): лише те, що увімкнено в ENABLED (src/lib/translateLang.js).
