@@ -49,7 +49,11 @@ jobs:
             echo "/ -> $code, чекаю…"; sleep 10
           done
           for p in / /c/xvii/ /c/xvii/en/ /img/og-share.jpg /favicon.svg; do
-            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$base$p?smoke=$GITHUB_RUN_ID")
+            # Щойно розгорнуті файли можуть з'явитися не одразу — до трьох спроб на кожну адресу.
+            for i in 1 2 3; do
+              code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$base$p?smoke=$GITHUB_RUN_ID-$i")
+              [ "$code" = 200 ] && break; sleep 10
+            done
             echo "$p -> $code"; test "$code" = 200
           done
           curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID" | grep -q 'id="card"'
