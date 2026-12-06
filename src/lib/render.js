@@ -611,6 +611,7 @@ const TAG_LABELS_CRH = {
   "незалежні медіа": "müstaqil mediya",
   "членство": "azalıq",
   "Велика Британія": "Buyuk Britaniya",
+  "Туреччина": "Türkiye",
   "Чернігів": "Çernihiv",
   "Індонезія": "İndoneziya",
   "авторське право": "müelliflik aqqı",
