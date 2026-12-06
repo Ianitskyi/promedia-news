@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
-updated: 3 December 2026
+updated: 6 December 2026
 updatedLabel: Updated
 ---
 
@@ -58,6 +58,17 @@ We write news in the classic inverted pyramid, with the most important informati
 - **The hook and the nut graf.** The opening lines should draw readers in, and the next paragraph should say honestly what the story is about and why it is worth reading. Headlines and leads intrigue but never exaggerate.
 - **Varied structures and endings.** Depending on the material, a text may follow a dramatic arc, open with a scene and go back in time, or explain with illustrative scenes. Endings vary too: a quote, a detail, a twist, a return to the opening scene, a look at the present. We try not to write every piece the same way and not to end with a moral.
 - **Nothing invented.** Literary techniques never replace facts. We do not invent scenes, dialogue, thoughts or details. Every scene rests on a document, letter, memoir or testimony, and we name the source. A person's thoughts are given only in their own words; assumptions are marked as assumptions.
+
+## Democratic values and threats to democracy
+
+ProMedia, both as a non-governmental organisation and as a media outlet, stands for democratic values: freedom of expression, people's right to truthful information, independent media and accountable government. That is why we actively investigate and cover everything that threatens democracy — censorship, pressure on journalists, media capture, propaganda and disinformation.
+
+In particular, we constantly follow Russian and Chinese information operations — disinformation campaigns, fakes, look-alike news sites, AI-driven manipulation — and how governments, platforms, newsrooms and fact-checkers counter them.
+
+- **We don't amplify fakes.** We first state what is true, and only then briefly what the fake claims and who debunked it.
+- **We don't send traffic to propaganda.** We don't link to propaganda sites and channels or embed their videos; we link to research and debunks.
+- **Careful attribution.** We say who is behind a campaign only in the words of those who established it — intelligence services, governments, researchers — and with the level of confidence they stated.
+- **Countering it is part of the story.** Every such piece explains what is being done to counter the disinformation, or what experts recommend.
 
 ## Photos and copyright
 
