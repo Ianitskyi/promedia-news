@@ -5,7 +5,7 @@
 //
 // Перед тим як дати посилання, перевіряє:
 //   1) лінтер правил без помилок (src/lib/articleLint.js);
-//   2) є запис незалежної перевірки (reviews/results/<slug>-pN.json), останній прохід не major_fixes;
+//   2) чи є запис незалежної перевірки (reviews/results/<slug>-pN.json); до погодження її може ще не бути (лише попередження, 07.12.2026); останній прохід не major_fixes;
 //   3) файл (і власна обкладинка) уже в origin/main саме в цьому вигляді — Андрій погоджує версію на коміті.
 // Друкує відбиток і посилання /admin/preview/<slug>?f=…&c=<коміт>.
 import {readFileSync, readdirSync, existsSync} from 'node:fs';
@@ -28,7 +28,7 @@ if (!lint.ok) bad = true;
 const recs = readdirSync('reviews/results').filter(x => x.startsWith(a.slug + '-p') && x.endsWith('.json'))
   .map(x => JSON.parse(readFileSync(join('reviews/results', x), 'utf8'))).filter(r => r.slug === a.slug).sort((x, y) => x.pass - y.pass);
 const need = (a.tags || []).includes('Статті') ? 3 : 1;
-if (recs.length < need) { console.log(`✗ Незалежна перевірка: потрібно ${need}, є ${recs.length}.`); bad = true; }
+if (recs.length < need) { console.log(`⚠ Фактчек ще не зроблено (потрібно ${need}, є ${recs.length}). Це нормально до погодження Андрієм (порядок з 07.12.2026: погодження → фактчек → переклад → публікація); без фактчеку новина не вийде.`); }
 else if (recs[recs.length - 1].result?.verdict === 'major_fixes') { console.log('✗ Останній прохід перевірки — major_fixes.'); bad = true; }
 else console.log(`✓ Незалежна перевірка: ${recs.length} прох., останній — ${recs[recs.length - 1].result.verdict} (${recs[recs.length - 1].reviewer}).`);
 
