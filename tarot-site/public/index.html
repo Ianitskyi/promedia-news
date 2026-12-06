@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Вероніка Феншуй</title>
+<meta name="description" content="Жартівливе таро для журналістів від ПроМедіа: витягніть карту Старших арканів і дізнайтеся, що чекає на вас у 2027 році.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ПроМедіа">
+<meta property="og:url" content="https://tarot.promedia.report/">
+<meta property="og:title" content="Вероніка Феншуй — таро для журналістів на 2027 рік">
+<meta property="og:description" content="Витягніть карту і дізнайтеся, що чекає на вашу редакцію у 2027-му. Гонорари, джерела, Пулітцер — карти знають усе.">
+<meta property="og:image" content="https://tarot.promedia.report/img/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:image" content="https://tarot.promedia.report/img/og-share.jpg">
+<link rel="canonical" href="https://tarot.promedia.report/">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Yeseva+One&family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE: салон ворожки для журналістів — театрально, тепло, з підморгуванням тим, хто знає таро
+   IDEA: колода Старших арканів; кожна карта — справжній аркан зі своїм номером, символом і значенням
+   PICTURE: велика карта по центру, перевертається з колоди; на лиці — арка з емблемою аркана
+   COLOUR and TYPE: оксамит #1a0710, золото #e9b949, пергамент #f3e6cf; Yeseva One + Manrope
+   LAYOUT: один екран — назва і мова, карта, кнопки, лічильник */
+:root{color-scheme:dark;--ink:#f7ecdc;--mute:#cdb6a6;--gold:#e9b949;--teal:#34d1bf;--dk:#2a0b1c}
+:root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{height:100%}
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;
+ background:radial-gradient(ellipse 60% 50% at 50% 46%,#3d1328 0%,#1a0710 62%,#070205 100%);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:max(12px,env(safe-area-inset-top)) 18px 0;max-width:640px;width:100%;margin:0 auto}
+header h1{font:400 clamp(26px,6.2vw,40px)/1.05 "Yeseva One",Georgia,serif;margin:0;color:var(--gold);text-shadow:0 2px 0 #0008}
+header p{margin:2px 0 0;color:var(--mute);font-size:14px}
+.lang{display:flex;gap:4px;flex:none}
+.lang a{min-height:40px;min-width:48px;display:grid;place-items:center;padding:0 10px;border-radius:999px;border:1px solid #e9b94955;color:var(--mute);text-decoration:none;font-weight:800;font-size:13px}
+.lang a[aria-current=true]{background:var(--gold);color:var(--dk);border-color:var(--gold)}
+.lang a:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+@media (max-height:620px){header p{display:none}}
+</style>
+<header>
+  <h1 id="tTitle">Вероніка Феншуй</h1>
+  <nav class="lang" aria-label="Мова / Language"><a href="#uk" id="lUk" lang="uk">УКР</a><a href="#en" id="lEn" lang="en">ENG</a></nav>
+</header>
+
+<style>
+.stage{container-type:size;display:grid;place-items:center;padding:12px 16px 6px;perspective:1600px}
+.deck{position:relative;cursor:pointer;height:min(100cqh - 24px,(100cqw - 40px) / .58,640px);aspect-ratio:.58}
+.deck .under{position:absolute;inset:0;border-radius:4% / 2.4%;overflow:hidden;background:#24091a;box-shadow:0 0 0 1px #e9b94944,0 8px 20px #0009}
+.deck .under:nth-child(1){transform:translate(7px,7px) rotate(2.2deg)}
+.deck .under:nth-child(2){transform:translate(3px,3px) rotate(-1.4deg)}
+.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
+.card.flip{transform:rotateY(180deg)}
+.card.lift{transform:translateY(-4%) rotateZ(-2deg)}
+.card.flip.lift{transform:translateY(-4%) rotateY(180deg) rotateZ(2deg)}
+.face{position:absolute;inset:0;border-radius:4% / 2.4%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;container-type:size;
+ box-shadow:0 26px 50px #000c,0 0 0 1px #e9b94966}
+.back{background:#24091a}
+.back svg{display:block;width:100%;height:100%}
+</style>
+<main class="stage">
+  <div class="deck">
+    <div class="under"></div><div class="under"></div>
+    <div class="card" id="card">
+      <div class="face back">
+        <svg viewBox="0 0 290 500" aria-hidden="true" id="backSvg"></svg>
+      </div>
+
+<style>
+.front{transform:rotateY(180deg);color:var(--dk);display:grid;grid-template-rows:auto auto auto minmax(0,1fr);padding:6.4cqh 11cqw 6cqh;text-align:center;
+ background:radial-gradient(circle,#a8771f26 1px,transparent 1.4px) 0 0/14px 14px,radial-gradient(ellipse at 50% 40%,#fbf1dc,#ecd9b4 90%)}
+.front::before{content:"";position:absolute;inset:1.4cqh 2.4cqw;border:solid transparent;border-width:6.5cqw;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90'%3E%3Cg fill='none' stroke='%23a8771f'%3E%3Crect x='2' y='2' width='86' height='86' stroke-width='2'/%3E%3Crect x='6' y='6' width='78' height='78' stroke-width='.7'/%3E%3Crect x='25' y='25' width='40' height='40' stroke-width='1.2'/%3E%3Cpath d='M6 22Q18 18 22 6M25 15a10 10 0 0 1 -10 10' stroke-width='.9'/%3E%3Cpath d='M84 22Q72 18 68 6M65 15a10 10 0 0 0 10 10M6 68Q18 72 22 84M25 75a10 10 0 0 0 -10 -10M84 68Q72 72 68 84M65 75a10 10 0 0 1 10 -10' stroke-width='.9'/%3E%3C/g%3E%3Cg fill='%23a8771f'%3E%3Cpath d='M15 9l1.6 4.4L21 15l-4.4 1.6L15 21l-1.6-4.4L9 15l4.4-1.6zM75 9l1.6 4.4L81 15l-4.4 1.6L75 21l-1.6-4.4L69 15l4.4-1.6zM15 69l1.6 4.4L21 75l-4.4 1.6L15 81l-1.6-4.4L9 75l4.4-1.6zM75 69l1.6 4.4L81 75l-4.4 1.6L75 81l-1.6-4.4L69 75l4.4-1.6z'/%3E%3Cpath d='M45 10l3 5.5-3 5.5-3-5.5zM45 69l3 5.5-3 5.5-3-5.5zM10 45l5.5-3 5.5 3-5.5 3zM69 45l5.5-3 5.5 3-5.5 3z'/%3E%3Ccircle cx='34' cy='15.5' r='1.3'/%3E%3Ccircle cx='56' cy='15.5' r='1.3'/%3E%3Ccircle cx='34' cy='74.5' r='1.3'/%3E%3Ccircle cx='56' cy='74.5' r='1.3'/%3E%3Ccircle cx='15.5' cy='34' r='1.3'/%3E%3Ccircle cx='15.5' cy='56' r='1.3'/%3E%3Ccircle cx='74.5' cy='34' r='1.3'/%3E%3Ccircle cx='74.5' cy='56' r='1.3'/%3E%3C/g%3E%3C/svg%3E") 30 round;pointer-events:none}
+.num{font:400 4cqh/1 "Yeseva One",serif;color:#8a5a10;margin-bottom:1.4cqh;display:flex;align-items:center;justify-content:center;gap:2.4cqw}
+.num::before,.num::after{content:"";width:12cqw;height:1.4cqh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 60 10'%3E%3Cpath d='M0 5h44' stroke='%23a8771f' stroke-width='1'/%3E%3Cpath d='M52 0l2 3 3 2-3 2-2 3-2-3-3-2 3-2z' fill='%23a8771f'/%3E%3C/svg%3E") center/contain no-repeat}
+.num::before{transform:scaleX(-1)}
+.arch{width:100%;height:39cqh;display:block;overflow:visible}
+.name{justify-self:center;font:400 4.6cqh/1 "Yeseva One",serif;margin-top:1.6cqh;padding:1.5cqh 9cqw 1.9cqh;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 60' preserveAspectRatio='none'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='0' y2='1'%3E%3Cstop offset='0' stop-color='%23f7d98a'/%3E%3Cstop offset='.5' stop-color='%23e3ad45'/%3E%3Cstop offset='1' stop-color='%23b88129'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M0 14h26v40H0l12-20z' fill='%238a5a10'/%3E%3Cpath d='M300 14h-26v40h26l-12-20z' fill='%238a5a10'/%3E%3Cpath d='M18 4h264v46H18z' fill='url(%23g)' stroke='%237a4f12' stroke-width='1.5'/%3E%3Cpath d='M24 9h252v36H24z' fill='none' stroke='%237a4f12' stroke-width='.6'/%3E%3C/svg%3E") center/100% 100% no-repeat;color:#3a1206;white-space:nowrap;max-width:100%}
+.pred{display:grid;place-items:center;overflow:hidden;padding:1.4cqh 1cqw 0}
+.pred p{margin:0;font-weight:800;line-height:1.25;text-wrap:balance}
+</style>
+      <div class="face front" aria-live="polite">
+        <div class="num" id="cNum"></div>
+        <svg class="arch" id="cArt" viewBox="0 0 200 200" preserveAspectRatio="xMidYMid meet" aria-hidden="true"></svg>
+        <div class="name" id="cName"></div>
+        <div class="pred"><p id="cText"></p></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<style>
+.ctl{max-width:560px;width:100%;margin:0 auto;padding:4px 18px 0}
+.share{min-height:44px;display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;padding-bottom:6px}
+.ghost{font:700 14px Manrope,sans-serif;min-height:40px;display:inline-grid;place-items:center;text-decoration:none;padding:0 14px;border-radius:999px;border:1px solid #e9b94966;background:transparent;color:var(--gold);cursor:pointer}
+.ghost.main{background:transparent;padding:0 20px;border-color:#e9b949aa}
+.btn{position:relative;display:flex;align-items:center;justify-content:center;gap:12px;width:100%;font:400 20px/1 "Yeseva One",Georgia,serif;min-height:56px;border-radius:999px;border:0;cursor:pointer;color:#3a1206;overflow:hidden;
+ background:linear-gradient(180deg,#f8dc8e 0%,#e6b04a 52%,#c98f2c 100%);box-shadow:inset 0 1px 0 #fff8,inset 0 -1px 0 #7a4f1255,0 0 0 1px #7a4f12,0 10px 30px #e9b94938;transition:transform .12s,filter .2s}
+.btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,#fff7 50%,transparent);animation:sheen 4.5s ease-in-out infinite}
+@keyframes sheen{0%,70%{left:-60%}100%{left:130%}}
+.btn svg{width:14px;height:14px;flex:none}
+.btn:hover{filter:brightness(1.06)}
+.btn:active{transform:scale(.98)}
+.btn:disabled{opacity:.75;cursor:wait}
+.btn:focus-visible,.ghost:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+footer{text-align:center;color:#a8907f;font-size:13px;padding:8px 16px max(10px,env(safe-area-inset-bottom));line-height:1.35}
+footer a{color:var(--gold)}
+.bar{display:inline-block;vertical-align:middle;width:70px;height:5px;border-radius:9px;background:#ffffff1a;overflow:hidden;margin-left:6px}
+.bar i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--teal),var(--gold));transition:width .5s}
+</style>
+<section class="ctl">
+  <div class="share" id="share"></div>
+  <button class="btn" id="go" type="button"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0l1.3 3.7L10 5 6.3 6.3 5 10 3.7 6.3 0 5l3.7-1.3z" fill="#7a4f12"/></svg><span id="goTxt">Витягнути карту на 2027</span><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0l1.3 3.7L10 5 6.3 6.3 5 10 3.7 6.3 0 5l3.7-1.3z" fill="#7a4f12"/></svg></button>
+</section>
+<footer><span id="tFoot"></span></footer>
+
+<script>
+{
+// Емблеми арканів: власна лінійна графіка за мотивами класичної символіки колоди
+const S='class="l"',G='class="g"',C='class="c"',K='class="k"';
+const rays=(cx,cy,r1,r2,n)=>{let d='';for(let i=0;i<n;i++){const a=i/n*6.283;d+=`M${(cx+Math.cos(a)*r1).toFixed(1)} ${(cy+Math.sin(a)*r1).toFixed(1)}L${(cx+Math.cos(a)*r2).toFixed(1)} ${(cy+Math.sin(a)*r2).toFixed(1)}`}return `<path ${S} d="${d}"/>`};
+const star=(cx,cy,r,n=8,k=.42,cls=G)=>{let d='';for(let i=0;i<n*2;i++){const a=i/(n*2)*6.283-1.571,rr=i%2?r*k:r;d+=(i?'L':'M')+(cx+Math.cos(a)*rr).toFixed(1)+' '+(cy+Math.sin(a)*rr).toFixed(1)}return `<path ${cls==G?G:cls} d="${d}Z"/>`};
+const fig=(x,y,s=1)=>`<g transform="translate(${x} ${y}) scale(${s})"><circle ${C} cx="0" cy="-26" r="9"/><path ${C} d="M-12 18L-9-14Q0-19 9-14L12 18Z"/></g>`;
+const ground='<path class="k" d="M0 200V172Q50 160 100 168T200 164V200Z" opacity=".85"/>';
+// Медійна бібліотека символів: перо, ручка, мікрофон, диктофон, камера, ноутбук, телефон, світло, газета
+const at=(x,y,s,r,inner)=>`<g transform="translate(${x} ${y})${r?` rotate(${r})`:''}${s!==1?` scale(${s})`:''}">${inner}</g>`;
+const I={
+cam:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect ${G} x="-17" y="-11" width="34" height="23" rx="3"/><rect ${G} x="-11" y="-16" width="10" height="5" rx="1"/><circle ${C} cx="2" cy="1" r="8.5"/><circle class="k" cx="2" cy="1" r="4.5"/><circle cx="0" cy="-1" r="1.6" fill="#fff" opacity=".8"/><circle class="k" cx="-12" cy="-6" r="1.6"/>`),
+video:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect ${G} x="-18" y="-10" width="28" height="20" rx="3"/><path ${G} d="M10-4l10-6v20l-10-6z"/><circle ${C} cx="-8" cy="-16" r="6"/><circle ${C} cx="4" cy="-16" r="6"/><circle class="k" cx="-8" cy="-16" r="2"/><circle class="k" cx="4" cy="-16" r="2"/>`),
+mic:(x,y,s=1,r=0)=>at(x,y,s,r,`<path ${S} d="M-10-12Q-10 4 0 4Q10 4 10-12M0 4V18M-8 18H8"/><rect ${C} x="-6.5" y="-26" width="13" height="22" rx="6.5"/><path ${S} d="M-6-18h12M-6-13h12" stroke-width="1.2"/>`),
+rec:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect class="k" x="-8" y="-15" width="16" height="30" rx="4"/><g fill="#e9b949">${[-9,-5,-1].map(yy=>[-3,0,3].map(xx=>`<circle cx="${xx}" cy="${yy}" r="1"/>`).join('')).join('')}</g><rect x="-5" y="4" width="10" height="5" rx="1" fill="#6fd0ff"/><circle cx="0" cy="12" r="1.6" fill="#e33"/>`),
+quill:(x,y,s=1,r=0)=>at(x,y,s,r,`<path ${C} d="M0 24Q-6 2 8-24Q18-6 0 24Z"/><path ${S} d="M0 24L7-18M3 6l6-4M2 13l5-3M5-3l6-4" stroke-width="1.2"/>`),
+pen:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect ${G} x="-3.5" y="-22" width="7" height="30" rx="2"/><path ${C} d="M-3.5 8L0 20 3.5 8z"/><path ${S} d="M0 12v5M3.5-18v14" stroke-width="1.2"/>`),
+laptop:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect ${G} x="-17" y="-14" width="34" height="22" rx="2"/><rect x="-14" y="-11" width="28" height="16" fill="#1f3f7a"/><path d="M-11-7h14M-11-3h20M-11 1h10" stroke="#bfe0ff" stroke-width="1.4"/><path ${G} d="M-22 8H22L18 13H-18Z"/>`),
+phone:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect class="k" x="-7.5" y="-13" width="15" height="26" rx="3"/><rect x="-5.5" y="-10" width="11" height="18" rx="1" fill="#6fa8ff"/><circle cx="0" cy="10.5" r="1.2" fill="#e9b949"/>`),
+mug:(x,y,s=1,r=0)=>at(x,y,s,r,`<path ${C} d="M-10-8H10V8Q10 12 6 12H-6Q-10 12-10 8Z"/><path ${S} d="M10-4Q17-4 17 2T10 7"/><path ${S} d="M-4-12q-3-4 0-8M2-12q-3-4 0-8" stroke-width="1.3"/>`),
+ink:(x,y,s=1,r=0)=>at(x,y,s,r,`<path class="k" d="M-11 0H11L9 13H-9Z"/><rect class="k" x="-5" y="-6" width="10" height="7"/><rect ${G} x="-6" y="-8" width="12" height="3"/>`),
+paper:(x,y,s=1,r=0)=>at(x,y,s,r,`<rect ${C} x="-14" y="-18" width="28" height="36"/><path d="M-10-13h20" stroke="#2a0b1c" stroke-width="3"/><path ${S} d="M-10-6h9M-10-2h9M-10 2h9M2-6h8M2-2h8M2 2h8M-10 7h20M-10 11h20" stroke-width="1"/>`),
+light:(x,y,s=1,r=0)=>at(x,y,s,r,`<path d="M-9-6L-42 70H42L9-6Z" fill="#fff3b0" opacity=".28"/><path ${G} d="M-12-18H12L9-4H-9Z"/><rect class="k" x="-13" y="-22" width="26" height="5"/><path ${S} d="M0-22V-34"/>`),
+tripod:(x,y,s=1)=>at(x,y,s,0,`<path ${S} d="M0 0L-14 34M0 0L14 34M0 0V34" stroke-width="2"/>`),
+mega:(x,y,s=1,r=0)=>at(x,y,s,r,`<path ${G} d="M-14-6H-4L16-18V18L-4 6H-14Z"/><rect class="k" x="-10" y="6" width="6" height="12"/><path ${S} d="M22-10q6 10 0 20M28-16q10 16 0 32" stroke-width="1.6"/>`),
+tower:(x,y,s=1)=>at(x,y,s,0,`<path ${S} d="M-14 40L0-30L14 40M-10 20H10M-6 0H6M-12 30L6 0M12 30L-6 0" stroke-width="2"/><circle ${G} cx="0" cy="-32" r="4"/><path ${S} d="M-10-42q-6 10 0 20M10-42q6 10 0 20M-17-48q-10 16 0 32M17-48q10 16 0 32" stroke-width="1.5"/>`),
+reel:(x,y,s=1,r=0)=>at(x,y,s,r,`<circle ${G} r="22"/>${[0,1,2,3,4].map(k=>{const a=k*1.2566-1.571;return `<circle class="k" cx="${(Math.cos(a)*11).toFixed(1)}" cy="${(Math.sin(a)*11).toFixed(1)}" r="5"/>`}).join('')}<circle ${C} r="3.5"/>`),
+glass:(x,y,s=1,r=0)=>at(x,y,s,r,`<circle ${C} r="11"/><circle r="8" fill="#bfe0ff" opacity=".6"/><path ${S} d="M8 8L20 20" stroke-width="4.5"/>`),
+heads:(x,y,s=1)=>at(x,y,s,0,`<path ${S} d="M-14 2Q-14-16 0-16Q14-16 14 2" stroke-width="3"/><rect ${G} x="-18" y="-2" width="8" height="12" rx="3"/><rect ${G} x="10" y="-2" width="8" height="12" rx="3"/>`),
+heart:(x,y,s=1)=>at(x,y,s,0,`<rect x="-14" y="-12" width="28" height="22" rx="6" fill="#e0405a" stroke="#2a0b1c" stroke-width="2"/><path d="M-8 10L-4 16 0 10" fill="#e0405a" stroke="#2a0b1c" stroke-width="2"/><path d="M0 4C-8-1-7-8-3-8C-1-8 0-6 0-5C0-6 1-8 3-8C7-8 8-1 0 4Z" fill="#fff"/>`)
+};
+const strip=(y,w=200)=>`<rect x="0" y="${y}" width="${w}" height="14" class="k"/>${[...Array(Math.floor(w/10))].map((_,k)=>`<rect x="${k*10+3}" y="${y+3}" width="5" height="3" fill="#f6ead4"/><rect x="${k*10+3}" y="${y+8}" width="5" height="3" fill="#f6ead4"/>`).join('')}`;
+const badge=(x,y)=>`<rect x="${x-9}" y="${y-5}" width="18" height="10" rx="1.5" fill="#fff" stroke="#2a0b1c" stroke-width="1.2"/><text x="${x}" y="${y+2.6}" text-anchor="middle" font-size="6" font-weight="800" font-family="Manrope,sans-serif" fill="#c03a3a">PRESS</text>`;
+const inf='<path class="l" d="M100 30C90 18 74 18 74 30S90 42 100 30 110 18 126 30 110 42 100 30Z" stroke-width="3"/>';
+const ART=[
+/*0 Блазень — стажер із рюкзаком камер ступає з урвища*/ `${rays(152,42,22,34,12)}<circle ${G} cx="152" cy="42" r="18"/><path class="k" d="M0 200V150Q40 140 80 158L96 200Z"/>${fig(104,130)}${badge(104,124)}<path ${S} d="M114 114L152 84"/>${I.cam(156,86,.62,-15)}${I.quill(84,122,.55,-30)}<path ${S} d="M62 160l10-10 6 8"/>`,
+/*I Маг — на столі перо, кава, мікрофон і камера (чотири масті)*/ `${inf}${fig(100,98)}<path ${S} d="M110 86L120 50"/>${I.pen(121,46,.7,20)}<path ${G} d="M22 142H178V152H22Z"/>${I.quill(40,124,.6,-10)}${I.mug(72,130,.85)}${I.mic(124,132,.6)}${I.cam(156,130,.6)}${ground}`,
+/*II Верховна Жриця — колони B і J, місяць, сувій-архів і кіноплівка-завіса*/ `<rect class="k" x="26" y="40" width="26" height="140"/><rect ${C} x="148" y="40" width="26" height="140"/><text x="39" y="64" text-anchor="middle" font-size="15" fill="#f6ead4" font-family="serif">B</text><text x="161" y="64" text-anchor="middle" font-size="15" fill="#2a0b1c" font-family="serif">J</text><path ${C} d="M100 46a22 22 0 1 0 0 44a16 16 0 1 1 0-44z" transform="translate(-8 0)"/><g transform="translate(52 112) rotate(0)">${strip(0,96)}</g><path ${C} d="M70 134H130V176H70Z"/><path ${S} d="M76 144h48M76 152h48M76 160h36" stroke-width="1.2"/><path ${G} d="M66 130h68v6H66zM66 174h68v6H66z"/>${I.rec(100,98,.55)}`,
+/*III Імператриця — достаток: серце-лайк, монети, поле пер*/ `${star(100,28,8,6,.5,G)}${I.heart(100,104,2.2)}<g>${[[40,186],[52,182],[64,186],[136,186],[148,182],[160,186]].map(([x,y])=>`<ellipse class="g" cx="${x}" cy="${y}" rx="9" ry="4"/>`).join('')}<ellipse class="g" cx="52" cy="176" rx="9" ry="4"/><ellipse class="g" cx="148" cy="176" rx="9" ry="4"/></g>${I.quill(26,150,.7,-8)}${I.quill(174,150,.7,8)}`,
+/*IV Імператор — крісло головреда з рогами барана, червона ручка-скіпетр*/ `<path ${G} d="M44 192V70Q44 50 64 50H136Q156 50 156 70V192Z"/><path ${S} d="M64 70c-16 0-16 22 0 22M136 70c16 0 16 22 0 22" stroke-width="3"/><circle ${C} cx="64" cy="81" r="5"/><circle ${C} cx="136" cy="81" r="5"/>${I.paper(100,138,1.4)}<g transform="translate(100 104) rotate(35)"><rect x="-4" y="-30" width="8" height="40" rx="2" fill="#c03a3a" stroke="#2a0b1c" stroke-width="2"/><path ${C} d="M-4 10L0 22 4 10z"/></g><path d="M86 150q8-8 14 0t14 0" fill="none" stroke="#c03a3a" stroke-width="2.4"/>`,
+/*V Ієрофант — телевежа-хрест і схрещені ключі-ручки*/ `${I.tower(100,92,1.15)}<g transform="translate(100 166) rotate(40)"><circle ${G} cx="0" cy="-34" r="8"/><circle class="k" cx="0" cy="-34" r="3"/><path ${G} d="M-3-26h6v40h-6zM3 6h8v6H3z"/></g><g transform="translate(100 166) rotate(-40)"><circle ${C} cx="0" cy="-34" r="8"/><circle class="k" cx="0" cy="-34" r="3"/><path ${C} d="M-3-26h6v40h-6zM-3 6h-8v6h8z"/></g><rect class="k" x="40" y="186" width="120" height="14"/>`,
+/*VI Закохані — над парою супутник замість ангела, у руках телефони*/ `${rays(100,40,24,38,16)}<circle ${G} cx="100" cy="40" r="18"/><path ${S} d="M84 40h-14M116 40h14" stroke-width="3"/><rect ${C} x="58" y="34" width="12" height="12"/><rect ${C} x="130" y="34" width="12" height="12"/><path ${S} d="M100 58q-10 14 0 26M100 58q10 14 0 26" stroke-width="1.3"/>${fig(60,150)}${fig(140,150)}${I.phone(78,140,.6,15)}${I.phone(122,140,.6,-15)}<path class="k" d="M40 196V184Q100 172 160 184V196Z"/>`,
+/*VII Колісниця — ПТС-мікроавтобус із супутниковою тарілкою під зоряним дахом*/ `<path ${S} d="M36 38H164"/>${[52,76,100,124,148].map(x=>star(x,50,6,6,.45,G)).join('')}<path ${G} d="M36 108H140L164 132V164H36Z"/><path ${C} d="M144 112L160 130H144Z"/><rect ${C} x="46" y="118" width="80" height="22"/><text x="86" y="133" text-anchor="middle" font-size="11" font-weight="800" font-family="Manrope,sans-serif" fill="#c03a3a">LIVE</text><path ${S} d="M70 108V96"/><path ${C} d="M52 96a22 12 0 0 1 36-14z"/><path ${S} d="M74 88l10-12"/><circle ${C} cx="62" cy="168" r="13"/><circle ${C} cx="140" cy="168" r="13"/><circle class="k" cx="62" cy="168" r="5"/><circle class="k" cx="140" cy="168" r="5"/>`,
+/*VIII Сила — лев у навушниках лагідно схиляється до мікрофона*/ `${inf}${rays(96,118,34,56,24)}<circle ${G} cx="96" cy="118" r="34"/><circle class="k" cx="84" cy="110" r="3.5"/><circle class="k" cx="108" cy="110" r="3.5"/><path ${S} d="M90 126q6 6 12 0M96 120v6M86 136q10 8 20 0"/>${I.heads(96,98,2.3)}${I.mic(152,150,.9,-10)}${ground}`,
+/*IX Самітник — з ліхтарем-кільцевою лампою і лупою на вершині гори*/ `<path class="k" d="M0 200V160L60 100L100 140L140 90L200 150V200Z" opacity=".9"/><path ${C} d="M86 190V92Q100 70 114 92V190Z"/><circle ${C} cx="100" cy="74" r="12"/><path ${S} d="M138 60V196" stroke-width="4"/>${rays(66,84,20,30,12)}<circle cx="66" cy="84" r="15" fill="none" stroke="#fff3b0" stroke-width="5"/><circle cx="66" cy="84" r="15" fill="none" stroke="#2a0b1c" stroke-width="1.2"/><path ${S} d="M66 99V112M66 112L84 112"/>${I.glass(140,52,.8)}`,
+/*X Колесо Фортуни — бобіна з плівкою, по кутах камера, мікрофон, перо, ноутбук*/ `${I.reel(100,104,2.75)}<text x="100" y="56" text-anchor="middle" font-size="11" font-family="serif" fill="#2a0b1c">T</text><text x="152" y="108" text-anchor="middle" font-size="11" font-family="serif" fill="#2a0b1c">A</text><text x="100" y="160" text-anchor="middle" font-size="11" font-family="serif" fill="#2a0b1c">R</text><text x="48" y="108" text-anchor="middle" font-size="11" font-family="serif" fill="#2a0b1c">O</text>${I.cam(34,70,.6)}${I.mic(168,76,.55)}${I.quill(24,172,.55,-20)}${I.laptop(174,180,.55)}`,
+/*XI Справедливість — терези між фактом і фейком, меч-ручка*/ `${I.pen(100,46,1.3)}<path ${S} d="M44 108H156M100 76v32" stroke-width="2.6"/><path ${S} d="M54 108l-16 34h32zM146 108l-16 34h32z"/><path ${G} d="M38 142q16 12 32 0z"/><path ${G} d="M130 142q16 12 32 0z"/>${I.paper(54,128,.45)}<g transform="translate(146 126)"><rect x="-7" y="-9" width="14" height="18" fill="#ffd0d0" stroke="#2a0b1c" stroke-width="1.2"/><path d="M-5-5l10 10M5-5l-10 10" stroke="#c03a3a" stroke-width="1.8"/></g><path ${S} d="M100 108V186M76 186h48" stroke-width="3"/><rect class="k" x="0" y="0" width="20" height="200" opacity=".6"/><rect class="k" x="180" y="0" width="20" height="200" opacity=".6"/>`,
+/*XII Повішений — звисає з мікрофонної «вудки», над головою ореол*/ `<path ${S} d="M14 36L176 36" stroke-width="5"/><rect ${G} x="10" y="30" width="20" height="12"/><path d="M168 36c0-8 18-8 18 0s-18 8-18 0" fill="#7a6a5a" stroke="#2a0b1c" stroke-width="1.5"/><path ${S} d="M20 42V196" stroke-width="4"/><path ${S} d="M100 36V70"/>${rays(100,166,12,24,14)}<g transform="rotate(180 100 124)">${fig(100,124)}</g>${I.rec(130,150,.5,20)}`,
+/*XIII Смерть — сонце сходить між двома телевежами, чорний прапор із білою трояндою*/ `${rays(100,154,32,50,14)}<circle ${G} cx="100" cy="154" r="28"/>${I.tower(36,140,.9)}${I.tower(164,140,.9)}<path class="k" d="M70 28h64v54l-32-12-32 12z"/><path ${S} d="M70 28V100" stroke="#2a0b1c" stroke-width="3"/>${star(102,50,13,5,.5,C)}<circle ${G} cx="102" cy="50" r="4"/><path class="k" d="M0 200V186Q100 176 200 186V200Z"/>`,
+/*XIV Поміркованість — ангел переливає каву з горнятка в горнятко*/ `${star(100,30,11,4,.4,G)}<circle ${C} cx="100" cy="54" r="11"/><path ${C} d="M86 66h28l6 66H80z"/><path ${C} d="M86 70L50 56 62 92zM114 70l36-14-14 36z"/>${I.mug(66,118,.9,-25)}${I.mug(134,138,.9)}<path d="M74 110Q100 96 128 128" fill="none" stroke="#6b3a1a" stroke-width="4"/><path d="M0 178q50-10 100 0t100 0V200H0z" fill="#3b7bd6" opacity=".85"/>`,
+/*XV Диявол — роги, перевернута зірка, двоє прикуті ланцюгами до великого смартфона з лайками*/ `<path ${G} d="M62 34q-6-24 14-30-4 16 6 22zM138 34q6-24-14-30 4 16-6 22z"/>${star(100,36,14,5,.38,C).replace('d="','transform="rotate(180 100 36)" d="')}<rect class="k" x="70" y="56" width="60" height="96" rx="9"/><rect x="76" y="64" width="48" height="76" rx="3" fill="#3a6ad8"/>${I.heart(100,92,1)}<path d="M84 118h32M84 126h24" stroke="#bfe0ff" stroke-width="3"/><path ${S} d="M70 140L46 160M130 140L154 160"/>${[0,1,2].map(i=>`<circle ${S} cx="${64-i*6}" cy="${146+i*5}" r="3.5"/><circle ${S} cx="${136+i*6}" cy="${146+i*5}" r="3.5"/>`).join('')}${fig(40,186,.75)}${fig(160,186,.75)}`,
+/*XVI Вежа — у телевежу з банером BREAKING б'є блискавка, падають газети*/ `<path d="M118 4L96 52h18L86 104l42-60h-20L130 4z" fill="#ffd34d" stroke="#2a0b1c" stroke-width="2"/><path ${C} d="M70 196V80H130V196Z"/><path ${G} d="M64 64l10-16 10 12 10-16 10 16 10-12 10 16z" transform="rotate(-24 100 64) translate(20 -18)"/><rect x="60" y="112" width="80" height="18" fill="#c03a3a" stroke="#2a0b1c" stroke-width="2"/><text x="100" y="125" text-anchor="middle" font-size="10" font-weight="800" font-family="Manrope,sans-serif" fill="#fff">BREAKING</text><rect class="k" x="82" y="144" width="12" height="18" rx="6"/><rect class="k" x="106" y="144" width="12" height="18" rx="6"/>${I.paper(38,150,.6,-25)}${I.paper(164,170,.55,30)}${I.paper(46,92,.45,15)}`,
+/*XVII Зірка — велика зірка, фігура ллє чорнило з двох чорнильниць у ставок*/ `${star(100,48,28,8,.4,G)}${[[38,28],[162,28],[28,76],[172,76],[58,104],[142,104],[100,10]].map(([x,y])=>star(x,y,6.5,8,.4,'class="c"')).join('')}<path d="M0 168q50-8 100 0t100 0V200H0z" fill="#20306a"/>${fig(100,152,.9)}${I.ink(72,148,.8,-40)}${I.ink(128,148,.8,40)}<path d="M62 156q-4 10 2 18M138 156q4 10-2 18" fill="none" stroke="#20306a" stroke-width="3.5"/>${I.quill(170,170,.6,15)}`,
+/*XVIII Місяць — місяць і дві студійні лампи-вежі, дві камери на штативах «виють»*/ `${rays(100,52,30,44,24)}<circle ${G} cx="100" cy="52" r="28"/><path class="k" d="M100 26a26 26 0 1 0 0 52a19 19 0 1 1 0-52z" opacity=".6"/>${I.light(28,92,.9,10)}${I.light(172,92,.9,-10)}<path d="M100 196Q90 172 104 152T96 116" fill="none" stroke="#f6ead4" stroke-width="3" stroke-dasharray="6 5"/>${I.cam(62,140,.65,-20)}${I.tripod(62,148,.8)}${I.cam(138,140,.65,20)}${I.tripod(138,148,.8)}<path d="M0 186q50-8 100 0t100 0V200H0z" fill="#3b7bd6"/>`,
+/*XIX Сонце — сонце-софіт з обличчям, стіна з газет, мікрофони-соняшники*/ `${rays(100,64,42,70,24)}<circle ${G} cx="100" cy="64" r="40"/><circle class="k" cx="86" cy="58" r="4"/><circle class="k" cx="114" cy="58" r="4"/><path ${S} d="M84 78q16 12 32 0"/>${[20,48,76,104,132,160].map(x=>`<rect ${C} x="${x}" y="150" width="26" height="50"/><path ${S} d="M${x+4} 158h18M${x+4} 164h12M${x+4} 170h18M${x+4} 176h14" stroke-width="1"/>`).join('')}${I.mic(30,128,.8)}${I.mic(170,128,.8)}`,
+/*XX Суд — ангел сурмить у мегафон, люди піднімаються з ноутбуків*/ `${rays(100,40,18,36,16)}<path ${C} d="M30 56q20-30 70-26 50-4 70 26-70 14-140 0z"/>${I.mega(112,88,1.5,25)}<path d="M0 172q50-8 100 0t100 0V200H0z" fill="#3b7bd6"/>${I.laptop(50,184,.9)}${I.laptop(150,184,.9)}${fig(50,160,.6)}${fig(150,160,.6)}${fig(100,176,.6)}`,
+/*XXI Світ — вінок із кіноплівки, по кутах камера, мікрофон, перо, ноутбук*/ `<ellipse cx="100" cy="104" rx="50" ry="74" fill="none" stroke="#2a0b1c" stroke-width="13"/><ellipse cx="100" cy="104" rx="50" ry="74" fill="none" stroke="#f6ead4" stroke-width="5" stroke-dasharray="4 6"/><path d="M100 30l-8-10M100 30l8-10M100 178l-8 10M100 178l8 10" stroke="#c03a3a" stroke-width="3"/>${fig(100,118,.9)}${I.quill(84,100,.55,-40)}${I.pen(118,108,.6,30)}${I.cam(36,74,.6)}${I.mic(166,80,.55)}${I.quill(26,170,.55,-20)}${I.laptop(172,180,.55)}`
+];
+
+const ARC=[
+["0","Блазень","The Fool","нові початки","new beginnings","#f2c94c","#fdf0c2"],
+["I","Маг","The Magician","майстерність","skill and will","#f2c94c","#fdf0c2"],
+["II","Верховна Жриця","The High Priestess","таємне знання","hidden knowledge","#1d2b64","#4a5fae"],
+["III","Імператриця","The Empress","достаток","abundance","#f2c94c","#fdf0c2"],
+["IV","Імператор","The Emperor","влада і порядок","authority","#e2683c","#f6c08d"],
+["V","Ієрофант","The Hierophant","інституції","institutions","#8a8f99","#dfe2e8"],
+["VI","Закохані","The Lovers","вибір і союз","choice and union","#4a90d9","#cfe7ff"],
+["VII","Колісниця","The Chariot","рух і перемога","drive and victory","#f2c94c","#fdf0c2"],
+["VIII","Сила","Strength","стійкість","resilience","#f2c94c","#fdf0c2"],
+["IX","Самітник","The Hermit","пошук істини","the search for truth","#1b2140","#4a5585"],
+["X","Колесо Фортуни","Wheel of Fortune","удача","fortune","#4a90d9","#cfe7ff"],
+["XI","Справедливість","Justice","справедливість","justice","#7a1f2b","#d36a72"],
+["XII","Повішений","The Hanged Man","очікування","waiting","#5b6b8a","#cbd4e4"],
+["XIII","Смерть","Death","трансформація","transformation","#6d7684","#d7dce2"],
+["XIV","Поміркованість","Temperance","рівновага","balance","#6fb0e0","#e2f2fd"],
+["XV","Диявол","The Devil","спокуси","temptation","#2a1216","#5a2a30"],
+["XVI","Вежа","The Tower","раптові зміни","sudden upheaval","#121528","#3a4070"],
+["XVII","Зірка","The Star","надія","hope","#142a5c","#4a74c8"],
+["XVIII","Місяць","The Moon","ілюзії","illusion","#0f1b3d","#3a4a86"],
+["XIX","Сонце","The Sun","успіх","success","#f7b733","#fde9a8"],
+["XX","Суд","Judgement","покликання","the calling","#5aa0e0","#eef6ff"],
+["XXI","Світ","The World","завершення","completion","#4a90d9","#cfe7ff"]
+];
+// [аркан, UA, EN]
+const D=[
+[0,"Нова робота буде кращою за стару. І зарплата — вчасно.","Your next job will beat the last. And pay on time."],
+[0,"Стипендія в Оксфорді. Або тиждень у Карпатах без ноутбука.","A fellowship at Oxford. Or a week in the mountains without a laptop."],
+[0,"Ви нарешті поясните мамі, чим займаєтеся.","You'll finally explain to your mum what you do."],
+[1,"Ваш ШІ навчиться брати інтерв'ю сам. І говоритиме з ШІ спікера.","Your AI will learn to do interviews itself. With the speaker's AI."],
+[1,"Новий ноутбук. Від донорів. З гарантією.","A new laptop. Donor-funded. With a warranty."],
+[1,"Ваша Google-таблиця переживе чужі правки.","Your Google Sheet will survive other people's edits."],
+[2,"Джерело, що мовчало п'ять років, напише: «Є розмова».","A source silent for five years will text: \"We need to talk.\""],
+[2,"Потрібні документи самі прийдуть у Signal. З метаданими.","The documents you need will land in your Signal. Metadata included."],
+[2,"Ви знайдете ту саму цитату в архіві 2009 року.","You'll find that exact quote in the 2009 archive."],
+[3,"У 2027-му гонорари зростуть. На скільки — карти не кажуть.","Your fees will rise in 2027. By how much, the cards won't say."],
+[3,"Гонорар прийде раніше, ніж ви нагадаєте бухгалтерії.","Your fee will arrive before you chase accounting."],
+[3,"Читачі донатитимуть без нагадувань у кожному дописі.","Readers will donate without a reminder in every post."],
+[4,"Головред скаже «геніально» без жодного «але».","Your editor-in-chief will say \"brilliant\" with no \"but\"."],
+[4,"Посадовець відповість саме на ваше питання.","An official will answer the question you actually asked."],
+[4,"Акредитацію схвалять без уточнювальних питань.","Accreditation approved, no follow-up questions."],
+[5,"Ваша редакція отримає інституційне фінансування на три роки.","Your newsroom will get three years of core funding."],
+[5,"Грант схвалять з першого разу, а звіт напишеться сам. Майже.","Grant approved first time; the report writes itself. Almost."],
+[5,"Донор погодить зміну бюджету за один лист.","A donor will approve your budget change in one email."],
+[6,"Хтось дочитає вашу статтю до кінця. Він в окулярах.","Someone will read your story to the end. They wear glasses."],
+[6,"Коментарі під текстом будуть по суті. Усі три.","The comments will be on topic. All three of them."],
+[6,"Вас упізнають на вулиці. За текстами, не за скандалом.","You'll be recognised on the street. For your stories, not a scandal."],
+[7,"Дедлайн перенесуть. На вашу користь.","Your deadline will move. In your favour."],
+[7,"Візу на конференцію дадуть з першої спроби.","Your conference visa comes through first try."],
+[7,"Ексклюзив не зіллють за годину до публікації.","Your exclusive won't leak an hour before you publish."],
+[8,"Ваша редакція переживе ще один рік. Карти певні як ніколи.","Your newsroom will survive another year. The cards have never been surer."],
+[8,"Світло не вимкнуть посеред прямого ефіру.","The power won't cut out during your live broadcast."],
+[8,"Павербанк буде заряджений саме тоді, коли треба.","Your power bank will be charged exactly when needed."],
+[9,"Сенсація чекає в реєстрі, який ви ще не відкривали.","Your scoop is waiting in a registry you've never opened."],
+[9,"Відповідь на інфозапит буде змістовнішою за «інформація відсутня».","Your FOI request will get more than \"no such information\"."],
+[9,"Ваш фактчек урятує когось від ганьби. Може, й міністра.","Your fact-check will save someone's face. Maybe a minister's."],
+[10,"Підвищення вже в дорозі. Їде повільно, але їде.","A promotion is on its way. Slowly, but on its way."],
+[10,"Трафік не впаде навіть у серпні.","Traffic won't drop. Not even in August."],
+[10,"Карти кажуть «так». Кава каже: перевірте друге джерело.","The cards say yes. The coffee says: check a second source."],
+[11,"Суд стане на ваш бік. І навіть швидко.","The court will side with you. Quickly, even."],
+[11,"Вас процитують із посиланням і правильним прізвищем.","You'll be quoted with a link and your name spelled right."],
+[11,"Канали, що передрукують ваш текст, пошлються на джерело. Один точно.","Channels reposting your story will credit you. At least one."],
+[12,"Пресслужба відповість за п'ять робочих днів. Карти самі в шоці.","The press office will reply in five working days. Even the cards are shocked."],
+[12,"Спікер скаже найкращу цитату на 3-й хвилині, а не на 58-й.","The best quote will come in minute 3, not minute 58."],
+[12,"Відпустку не переб'ють термінові новини. Перші два дні.","Breaking news won't ruin your holiday. For two days."],
+[13,"Старий формат помре. Новий скопіюють усі конкуренти.","Your old format will die. Every rival will copy the new one."],
+[13,"Вас перестануть називати «блогером».","People will stop calling you \"a blogger\"."],
+[14,"Ви виспитеся. Один раз, але якісно.","You'll get a full night's sleep. Once, but properly."],
+[14,"Стіл — ближче до вікна, дедлайн — далі від дверей. Вероніка радить.","Desk nearer the window, deadline away from the door. Trust the feng shui."],
+[14,"Бухгалтерія не загубить ваш акт. Жодного разу за рік.","Accounting won't lose your invoice. Not once all year."],
+[15,"Facebook нарешті вас полюбить. Ненадовго, тож будьте готові.","Facebook will finally love you. Briefly, so be ready."],
+[15,"Відео набере мільйон. Вертикальне, звісно.","Your video will hit a million. Vertical, obviously."],
+[15,"SEO-заголовок не доведеться псувати.","You won't have to ruin your headline for SEO."],
+[16,"Ваше розслідування прочитають ті, про кого воно. Особливо вони.","The people in your investigation will read it. Especially them."],
+[16,"Ваше розслідування змінить закон. Хоча б одну кому.","Your investigation will change the law. At least one comma."],
+[16,"Ваш заголовок стане мемом. У хорошому сенсі.","Your headline will become a meme. In a good way."],
+[17,"У 2027-му ви напишете текст, яким пишатиметеся й через 10 років.","In 2027 you'll write a story you'll be proud of in 10 years."],
+[17,"Подкаст слухатиме більше людей, ніж ваша мама. Трохи більше.","More people than your mum will hear your podcast. A few more."],
+[18,"Wi-Fi у пресцентрі працюватиме. Принаймні так здаватиметься.","The press centre Wi-Fi will work. Or at least seem to."],
+[18,"Кактус біля монітора відлякає спам від пресслужб.","A cactus by your monitor will repel PR spam."],
+[19,"Пулітцерівський комітет уже шукає вашу адресу.","The Pulitzer board is looking up your address."],
+[19,"Видавництво саме подзвонить і запропонує книжку.","A publisher will call you with a book deal."],
+[19,"Ви запишете інтерв'ю, про яке мріяли з першого курсу.","You'll land the interview you've dreamed of since uni."],
+[19,"Колонку приймуть без правок. Карти перевірили двічі.","Your column will run unedited. The cards checked twice."],
+[20,"Шевченківська премія ближча, ніж здається. Репетируйте промову.","Journalists have won the Nobel Peace Prize before. There's room for one more."],
+[20,"Вас запросять викладати. І платитимуть не лише «досвідом».","You'll be asked to teach. And paid in money, not \"exposure\"."],
+[20,"Конкуренти процитують вас першими.","Your rivals will cite you first."],
+[21,"Головне на 2027-й карти не скажуть, щоб не наврочити. Але це про перемогу.","The cards won't say their biggest 2027 prediction, so as not to jinx it. It's about a just peace."]
+];
+const T={
+uk:{title:"Вероніка Феншуй",lead:"Ваше майбутнє на 2027 рік",go:"Витягнути карту на 2027",again:"Витягнути ще одну",back:"Вероніка Феншуй",backSub:"Таро для журналістів",sig:"— Вероніка Феншуй",
+ shareBtn:"Поширити передбачення",copy:"Скопіювати текст",copied:"Скопійовано",fail:"Не вдалося",
+ count:(n,m)=>"Зібрано "+n+" з "+m+" арканів",share:(a,t)=>"Вероніка Феншуй витягла мені на 2027 рік карту «"+a+"»: "+t+" Витягніть свою:",
+ foot:'Пародійна гра <a href="https://promedia.report">ПроМедіа</a>'},
+en:{title:"Media Tarot",lead:"Your future in 2027",go:"Draw my 2027 card",again:"Draw another",back:"Media Tarot",backSub:"Tarot for journalists",sig:"— Media Tarot",
+ shareBtn:"Share my card",copy:"Copy text",copied:"Copied",fail:"Couldn't copy",
+ count:(n,m)=>n+" of "+m+" arcana collected",share:(a,t)=>"Media Tarot drew me "+a+" for 2027: "+t+" Draw yours:",
+ foot:'A parody game by <a href="https://promedia.report">ProMedia</a>'}
+};
+function backArt(name,sub){
+  const g='url(#gg)';let m='';
+  for(let k=0;k<16;k++)m+=`<ellipse cx="0" cy="-62" rx="11" ry="26" transform="rotate(${k*22.5})" fill="none" stroke="${g}" stroke-width="1"/>`;
+  for(let k=0;k<32;k++){const a=k/32*6.283;m+=`<circle cx="${(Math.cos(a)*98).toFixed(1)}" cy="${(Math.sin(a)*98).toFixed(1)}" r="${k%2?1.2:2.2}" fill="#e9b949"/>`}
+  for(let k=0;k<8;k++)m+=`<path d="M0-118L5-104 0-96-5-104Z" transform="rotate(${k*45+22.5})" fill="#e9b949"/>`;
+  let r='';for(let k=0;k<24;k++){r+=`<path d="M0-${k%2?126:132}V-${k%2?118:116}" transform="rotate(${k*15})" stroke="#e9b949" stroke-width="1.2"/>`}
+  const moons=y=>[-2,-1,0,1,2].map((k,ix)=>{const x=145+k*30;const ph=[`<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="#e9b949"/><path d="M${x} ${y-7}a7 7 0 0 0 0 14a4 7 0 0 1 0-14z" fill="#e9b949"/>`,`<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="#e9b949"/><path d="M${x} ${y-7}a7 7 0 0 0 0 14z" fill="#e9b949"/>`,`<circle cx="${x}" cy="${y}" r="7.5" fill="#e9b949"/>`,`<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="#e9b949"/><path d="M${x} ${y-7}a7 7 0 0 1 0 14z" fill="#e9b949"/>`,`<circle cx="${x}" cy="${y}" r="7" fill="none" stroke="#e9b949"/><path d="M${x} ${y-7}a7 7 0 0 1 0 14a4 7 0 0 0 0-14z" fill="#e9b949"/>`];return ph[ix]}).join('');
+  const corner=(x,y,sx,sy)=>`<g transform="translate(${x} ${y}) scale(${sx} ${sy})" fill="none" stroke="${g}" stroke-width="1.3"><path d="M0 46Q0 0 46 0"/><path d="M8 46Q8 8 46 8" stroke-width=".7"/><path d="M14 30q8-2 10-10q2 8 10 10q-8 2-10 10q-2-8-10-10z" fill="#e9b949" stroke="none"/></g>`;
+  return `<defs><linearGradient id="gg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffe29a"/><stop offset=".5" stop-color="#d09a32"/><stop offset="1" stop-color="#7a4f12"/></linearGradient>
+  <pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><path d="M9 6l.8 2.2L12 9l-2.2.8L9 12l-.8-2.2L6 9l2.2-.8z" fill="#e9b949" opacity=".2"/></pattern>
+  <radialGradient id="bv" cx=".5" cy=".46" r=".75"><stop offset="0" stop-color="#55173a"/><stop offset=".6" stop-color="#2a0b1c"/><stop offset="1" stop-color="#14040d"/></radialGradient></defs>
+  <rect width="290" height="500" fill="url(#bv)"/><rect width="290" height="500" fill="url(#dots)"/>
+  <rect x="10" y="10" width="270" height="480" rx="12" fill="none" stroke="${g}" stroke-width="2.4"/><rect x="17" y="17" width="256" height="466" rx="8" fill="none" stroke="${g}" stroke-width=".8"/>
+  ${corner(17,17,1,1)}${corner(273,17,-1,1)}${corner(17,483,1,-1)}${corner(273,483,-1,-1)}
+  ${moons(56)}${moons(444)}
+  <g transform="translate(145 250)"><circle r="140" fill="#14040d55"/>${r}<circle r="112" fill="none" stroke="${g}" stroke-width="1.6"/><circle r="104" fill="none" stroke="${g}" stroke-width=".6"/>${m}
+   <circle r="40" fill="#1a0710" stroke="${g}" stroke-width="1.4"/><path d="M-34 0Q0-30 34 0Q0 30-34 0Z" fill="#2a0f1d" stroke="${g}" stroke-width="1.4"/><circle r="13" fill="${g}"/><circle r="5.5" fill="#14040d"/><circle cx="-4" cy="-4" r="2.4" fill="#fff" opacity=".8"/>
+   ${[...Array(12)].map((_,k)=>`<path d="M0-44V-52" transform="rotate(${k*30})" stroke="#e9b949" stroke-width="1.4"/>`).join('')}</g>
+  <text x="145" y="98" text-anchor="middle" font-family="Yeseva One,serif" font-size="20" fill="#e9b949">${name}</text>
+  <text x="145" y="412" text-anchor="middle" font-family="Yeseva One,serif" font-size="22" fill="#e9b949" letter-spacing="2">2027</text>`;
+}
+function paintBack(){const t=T[L];const h=backArt(t.back);$('backSvg').innerHTML=h;document.querySelectorAll('.under').forEach(u=>{u.innerHTML='<svg viewBox="0 0 290 500" style="width:100%;height:100%;display:block;border-radius:inherit" aria-hidden="true">'+h.replace(/id="(gg|dots|bv)"/g,'id="u$1"').replace(/url\(#(gg|dots|bv)\)/g,'url(#u$1)')+'</svg>'})}
+const SITE='https://tarot.promedia.report';
+const SLUG=['0','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','xx','xxi'];
+const cardUrl=()=>SITE+'/c/'+SLUG[cur[0]]+'/'+(L==='en'?'en/':'');
+const $=id=>document.getElementById(id);
+const card=$('card'),go=$('go'),share=$('share');
+const used=new Set(),got=new Set();let cur=null,busy=false,L='uk';
+function pick(){
+  let pool=D.map((d,i)=>i).filter(i=>!used.has(i)&&(!cur||D[i][0]!==cur[0]));
+  if(!pool.length){used.clear();pool=D.map((d,i)=>i).filter(i=>!cur||D[i][0]!==cur[0])}
+  const i=pool[Math.floor(Math.random()*pool.length)];used.add(i);return D[i];
+}
+function fit(){
+  const p=$('cText'),box=p.parentElement,h=card.querySelector('.front').clientHeight;if(!h)return;
+  let s=h*.046;p.style.fontSize=s+'px';
+  while(s>11&&p.scrollHeight>box.clientHeight){s-=.5;p.style.fontSize=s+'px'}
+}
+function face(){
+  if(!cur)return;const a=ARC[cur[0]],en=L==='en';
+  $('cNum').textContent=a[0];$('cName').textContent=en?a[2]:a[1];$('cText').textContent=en?cur[2]:cur[1];
+  $('cArt').innerHTML=`<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a[5]}"/><stop offset="1" stop-color="${a[6]}"/></linearGradient><clipPath id="ac"><path d="M0 200V96A100 96 0 0 1 200 96V200Z"/></clipPath></defs>
+  <g clip-path="url(#ac)"><rect width="200" height="200" fill="url(#sky)"/>${ARTX[cur[0]]}</g><path d="M1 199V96A99 95 0 0 1 199 96V199Z" fill="none" stroke="#a8771f" stroke-width="2.4"/><path d="M-5 200V96A105 101 0 0 1 205 96V200" fill="none" stroke="#a8771f" stroke-width=".8"/>${AST}`;
+  fit();
+}
+const ARTX=ART.map(s=>s);
+const AST=[...Array(9)].map((_,k)=>{const a=Math.PI*(1-k/8),x=100+Math.cos(a)*112,y=96-Math.sin(a)*108;return star(x,y,k%2?2.6:4,4,.35,'fill="#a8771f"')}).join('')+'<path fill="#a8771f" d="M-6 10a9 9 0 1 0 10 12a7 7 0 1 1-10-12zM206 10a9 9 0 1 1-10 12a7 7 0 1 0 10-12z"/>';
+function shareRow(){
+  const t=T[L];share.textContent='';if(!cur)return;
+  const b=document.createElement('button');b.type='button';b.className='ghost main';b.textContent=t.shareBtn;
+  b.addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:t.title,text:txt(),url:cardUrl()});return}}catch(e){if(e&&e.name==='AbortError')return}links()});
+  share.append(b);
+}
+function txt(){const a=ARC[cur[0]],en=L==='en';return T[L].share(a[0]+" · "+(en?a[2]:a[1]),en?cur[2]:cur[1])}
+function links(){
+  const t=T[L],s=txt(),u=encodeURIComponent(cardUrl()),x=encodeURIComponent(s);share.textContent='';
+  [["Facebook","https://www.facebook.com/sharer/sharer.php?u="+u],["Telegram","https://t.me/share/url?url="+u+"&text="+x],["X","https://x.com/intent/post?text="+x+"&url="+u],["LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+u]]
+   .forEach(([n,h])=>{const a=document.createElement('a');a.className='ghost';a.href=h;a.target='_blank';a.rel='noopener';a.textContent=n;share.append(a)});
+  const c=document.createElement('button');c.type='button';c.className='ghost';c.textContent=t.copy;
+  c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(s+' '+cardUrl());c.textContent=t.copied}catch(e){c.textContent=t.fail}setTimeout(()=>{c.textContent=T[L].copy},1800)});
+  share.append(c);
+}
+function counter(){}
+function draw(){
+  if(busy)return;busy=true;go.disabled=true;share.textContent='';
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
+  const open=card.classList.contains('flip');
+  const reveal=()=>{cur=pick();got.add(cur[0]);face();card.classList.add('lift');
+    setTimeout(()=>{card.classList.add('flip');setTimeout(()=>{card.classList.remove('lift');shareRow();counter();$('goTxt').textContent=T[L].again;busy=false;go.disabled=false},reduce?50:900)},reduce?0:350)};
+  if(open){card.classList.remove('flip');setTimeout(reveal,reduce?50:950)}else reveal();
+}
+function setLang(l){
+  L=l==='en'?'en':'uk';const t=T[L];
+  document.documentElement.lang=L;document.title=t.title;
+  $('tTitle').textContent=t.title;$('goTxt').textContent=cur?t.again:t.go;$('tFoot').innerHTML=t.foot;
+  paintBack();
+  $('lUk').setAttribute('aria-current',L==='uk');$('lEn').setAttribute('aria-current',L==='en');
+  face();if(cur&&!busy)shareRow();counter();
+  try{localStorage.setItem('vf-lang',L)}catch(e){}
+}
+go.addEventListener('click',draw);document.querySelector('.deck').addEventListener('click',draw);
+const ro=new ResizeObserver(fit);ro.observe(card);
+function fromHash(){const h=location.hash.slice(1);if(h==='en'||h==='uk'){setLang(h);return true}return false}
+window.addEventListener('hashchange',fromHash);
+if(!fromHash()){let s=null;try{s=localStorage.getItem('vf-lang')}catch(e){}setLang(s||(/^(uk|ru)/i.test(navigator.language||'')?'uk':'en'))}
+if(document.fonts)document.fonts.ready.then(fit);
+}
+</script>
+<style>
+.l{fill:none;stroke:#2a0b1c;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.g{fill:#e9b949;stroke:#2a0b1c;stroke-width:2;stroke-linejoin:round}
+.c{fill:#fbf3e2;stroke:#2a0b1c;stroke-width:2;stroke-linejoin:round}
+.k{fill:#2a0b1c}
+</style>
+</body>
+</html>

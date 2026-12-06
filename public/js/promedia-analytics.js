@@ -45,7 +45,8 @@
     "santa.promedia.report": "santa",
     "brief.promedia.report": "brief",
     "people.promedia.report": "people",
-    "brands.promedia.report": "brands"
+    "brands.promedia.report": "brands",
+    "tarot.promedia.report": "tarot"
   };
   var CONTENT_TYPES = ["article", "tool", "project", "vacancy", "event", "profile", "page"];
   var TOOL_SECTIONS = ["atlas", "ratings", "communities"];

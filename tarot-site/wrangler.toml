@@ -1,0 +1,13 @@
+# Гра «Вероніка Феншуй» / Media Tarot (tarot.promedia.report) — жартівливе таро для журналістів на 2027 рік.
+# Статичний сайт без збирання: файли лежать у tarot-site/public і роздаються як є.
+# Субдомен tarot.promedia.report прив'язується автоматично під час розгортання (custom domain, як у brands-site/).
+# Резервна адреса: promedia-tarot.a-ianitskyi.workers.dev.
+name = "promedia-tarot"
+compatibility_date = "2026-12-01"
+workers_dev = true
+routes = [{ pattern = "tarot.promedia.report", custom_domain = true }]
+
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"
+not_found_handling = "single-page-application"

@@ -1,0 +1,55 @@
+name: Deploy tarot.promedia.report
+
+# Гра «Вероніка Феншуй» / Media Tarot — статичні файли з tarot-site/public,
+# розгортаються як окремий воркер promedia-tarot із власним субдоменом.
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'tarot-site/**'
+      - '.github/workflows/deploy-tarot-site.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: promedia-tarot-production
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: npm
+      - name: Install locked dependencies
+        run: npm ci
+      - name: Deploy tarot worker
+        id: deploy
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+        run: |
+          npx wrangler deploy --config tarot-site/wrangler.toml 2>&1 | tee deploy.log
+          url=$(grep -oE 'https://[a-z0-9.-]+\.workers\.dev' deploy.log | head -1 || true)
+          echo "url=$url" >> "$GITHUB_OUTPUT"
+          echo "::notice title=tarot site URL::${url:-workers.dev URL not found in wrangler output}"
+      - name: Smoke test
+        if: steps.deploy.outputs.url != ''
+        run: |
+          base="${{ steps.deploy.outputs.url }}"
+          for i in $(seq 1 12); do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$base/?smoke=$GITHUB_RUN_ID-$i")
+            [ "$code" = 200 ] && break
+            echo "/ -> $code, чекаю…"; sleep 10
+          done
+          for p in / /c/xvii/ /c/xvii/en/ /img/og-share.jpg /favicon.svg; do
+            code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$base$p?smoke=$GITHUB_RUN_ID")
+            echo "$p -> $code"; test "$code" = 200
+          done
+          curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID" | grep -q 'id="card"'
