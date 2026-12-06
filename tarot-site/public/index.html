@@ -58,11 +58,11 @@ header p{margin:2px 0 0;color:var(--mute);font-size:14px}
 .deck .under{position:absolute;inset:0;border-radius:4% / 2.4%;overflow:hidden;background:#24091a;box-shadow:0 0 0 1px #e9b94944,0 8px 20px #0009}
 .deck .under:nth-child(1){transform:translate(7px,7px) rotate(2.2deg)}
 .deck .under:nth-child(2){transform:translate(3px,3px) rotate(-1.4deg)}
-.card{position:absolute;inset:0;transform-style:preserve-3d;transition:transform 1s cubic-bezier(.2,.8,.2,1)}
-.card.flip{transform:rotateY(180deg)}
+.card{position:absolute;inset:0;transition:transform .36s cubic-bezier(.4,0,.6,1)}
 .card.lift{transform:translateY(-4%) rotateZ(-2deg)}
-.card.flip.lift{transform:translateY(-4%) rotateY(180deg) rotateZ(2deg)}
-.face{position:absolute;inset:0;border-radius:4% / 2.4%;backface-visibility:hidden;-webkit-backface-visibility:hidden;overflow:hidden;container-type:size;
+.card.turn{transform:translateY(-4%) rotateY(90deg)}
+.card .front{display:none}.card.flip .front{display:grid}.card.flip .back{display:none}
+.face{position:absolute;inset:0;border-radius:4% / 2.4%;overflow:hidden;container-type:size;
  box-shadow:0 26px 50px #000c,0 0 0 1px #e9b94966}
 .back{background:#24091a}
 .back svg{display:block;width:100%;height:100%}
@@ -76,7 +76,7 @@ header p{margin:2px 0 0;color:var(--mute);font-size:14px}
       </div>
 
 <style>
-.front{transform:rotateY(180deg);color:var(--dk);display:grid;grid-template-rows:auto auto auto minmax(0,1fr);padding:6.4cqh 11cqw 6cqh;text-align:center;
+.front{color:var(--dk);grid-template-rows:auto auto auto minmax(0,1fr);padding:6.4cqh 11cqw 6cqh;text-align:center;
  background:radial-gradient(circle,#a8771f26 1px,transparent 1.4px) 0 0/14px 14px,radial-gradient(ellipse at 50% 40%,#fbf1dc,#ecd9b4 90%)}
 .front::before{content:"";position:absolute;inset:1.4cqh 2.4cqw;border:solid transparent;border-width:6.5cqw;border-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 90 90'%3E%3Cg fill='none' stroke='%23a8771f'%3E%3Crect x='2' y='2' width='86' height='86' stroke-width='2'/%3E%3Crect x='6' y='6' width='78' height='78' stroke-width='.7'/%3E%3Crect x='25' y='25' width='40' height='40' stroke-width='1.2'/%3E%3Cpath d='M6 22Q18 18 22 6M25 15a10 10 0 0 1 -10 10' stroke-width='.9'/%3E%3Cpath d='M84 22Q72 18 68 6M65 15a10 10 0 0 0 10 10M6 68Q18 72 22 84M25 75a10 10 0 0 0 -10 -10M84 68Q72 72 68 84M65 75a10 10 0 0 1 10 -10' stroke-width='.9'/%3E%3C/g%3E%3Cg fill='%23a8771f'%3E%3Cpath d='M15 9l1.6 4.4L21 15l-4.4 1.6L15 21l-1.6-4.4L9 15l4.4-1.6zM75 9l1.6 4.4L81 15l-4.4 1.6L75 21l-1.6-4.4L69 15l4.4-1.6zM15 69l1.6 4.4L21 75l-4.4 1.6L15 81l-1.6-4.4L9 75l4.4-1.6zM75 69l1.6 4.4L81 75l-4.4 1.6L75 81l-1.6-4.4L69 75l4.4-1.6z'/%3E%3Cpath d='M45 10l3 5.5-3 5.5-3-5.5zM45 69l3 5.5-3 5.5-3-5.5zM10 45l5.5-3 5.5 3-5.5 3zM69 45l5.5-3 5.5 3-5.5 3z'/%3E%3Ccircle cx='34' cy='15.5' r='1.3'/%3E%3Ccircle cx='56' cy='15.5' r='1.3'/%3E%3Ccircle cx='34' cy='74.5' r='1.3'/%3E%3Ccircle cx='56' cy='74.5' r='1.3'/%3E%3Ccircle cx='15.5' cy='34' r='1.3'/%3E%3Ccircle cx='15.5' cy='56' r='1.3'/%3E%3Ccircle cx='74.5' cy='34' r='1.3'/%3E%3Ccircle cx='74.5' cy='56' r='1.3'/%3E%3C/g%3E%3C/svg%3E") 30 round;pointer-events:none}
 .num{font:400 4cqh/1 "Yeseva One",serif;color:#8a5a10;margin-bottom:1.4cqh;display:flex;align-items:center;justify-content:center;gap:2.4cqw}
@@ -345,11 +345,12 @@ function links(){
 function counter(){}
 function draw(){
   if(busy)return;busy=true;go.disabled=true;share.textContent='';
-  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches;
-  const open=card.classList.contains('flip');
-  const reveal=()=>{cur=pick();got.add(cur[0]);face();card.classList.add('lift');
-    setTimeout(()=>{card.classList.add('flip');setTimeout(()=>{card.classList.remove('lift');shareRow();counter();$('goTxt').textContent=T[L].again;busy=false;go.disabled=false},reduce?50:900)},reduce?0:350)};
-  if(open){card.classList.remove('flip');setTimeout(reveal,reduce?50:950)}else reveal();
+  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,T1=reduce?0:360;
+  // Перевертання у два півоберти: на ребрі (90°) міняємо сторону — без backface-visibility, яку Chrome малює ненадійно.
+  const turn=(toFront,next)=>{card.classList.add('turn');setTimeout(()=>{card.classList.toggle('flip',toFront);card.classList.remove('turn');setTimeout(next,T1)},T1)};
+  const done=()=>{card.classList.remove('lift');shareRow();counter();$('goTxt').textContent=T[L].again;busy=false;go.disabled=false};
+  const reveal=()=>{cur=pick();got.add(cur[0]);face();card.classList.add('lift');setTimeout(()=>turn(true,()=>{fit();setTimeout(done,reduce?0:250)}),reduce?0:300)};
+  if(card.classList.contains('flip'))turn(false,reveal);else reveal();
 }
 function setLang(l){
   L=l==='en'?'en':'uk';const t=T[L];
