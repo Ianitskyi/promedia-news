@@ -27,7 +27,7 @@ export const RULES = {
   "cover-licence": "Обкладинка без адреси першоджерела й ліцензії (або позначки «власне фото/зображення ProMedia»)",
   "tag-translation": "Тег без перекладу англійською чи кримськотатарською (TAG_LABELS_EN / TAG_LABELS_CRH)",
   "wikipedia": "Посилання на wikipedia.org як джерело",
-  "banned-source": "Посилання на джерело з чорного списку редакції (hvylya.net — рішення Андрія Яніцького, 03.12.2026)",
+  "banned-source": "Посилання на джерело з чорного списку редакції (hvylya.net — рішення Андрія Яніцького, 03.12.2026; glavcom.ua, strana.ua / strana.today / strana.news — рішення 07.12.2026)",
   "crimean-tatar-hyphen": "«кримсько-татарськ…» через дефіс — правильно «кримськотатарськ…»",
   "initials": "Ініціали замість імені («А. Прізвище») — пишіть ім'я та прізвище повністю",
   "title-colon": "Двокрапка в заголовку новини",
@@ -130,7 +130,7 @@ export function lintArticle(a, { file = "" } = {}) {
   const allBodies = ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"].map(k => String(a[k] || "")).join("\n");
   const wiki = allBodies.match(/https?:\/\/[^\s)]*wikipedia\.org[^\s)]*/i);
   if (wiki) add("wikipedia", "error", wiki[0]);
-  const banned = allBodies.match(/https?:\/\/[^\s)]*hvylya\.net[^\s)]*/i);
+  const banned = allBodies.match(/https?:\/\/[^\s)]*(?:hvylya\.net|glavcom\.ua|strana\.(?:ua|today|news))[^\s)]*/i);
   if (banned) add("banned-source", "error", banned[0]);
 
   const ukText = [a.title, a.excerpt, body, caption].map(s => String(s || "")).join("\n");
