@@ -21,8 +21,8 @@
   "en": "Media education expert at the Academy of Ukrainian Press; author and editor of handbooks for journalists and teachers."
  },
  "bio": {
-  "uk": "Тетяна Іванова — українська експертка з медіаосвіти та медіаграмотності, співпрацює з Академією української преси (АУП). Вона авторка «Практичного посібника з медіаграмотності для мультиплікаторів» (2019) і співавторка посібника «EDU-AI: методика використання ШІ для викладачів комунікативного циклу» (2025).\n\nРазом із Сергієм Томіленком вона редагувала посібник «Журналістика під обстрілами: уроки з України» (2025) для журналістів прифронтових і деокупованих громад, який підготували Національна спілка журналістів України та АУП, і стала однією з його авторок. У листопаді 2026 року ProMedia внесло цей посібник до добірки найкращих книжок про журналістику.",
-  "en": "Tetiana Ivanova is a Ukrainian media education and media literacy expert who works with the Academy of Ukrainian Press (AUP). She wrote a practical media literacy handbook for trainers (2019) and co-wrote EDU-AI, a guide to AI for communications lecturers (2025).\n\nWith Serhii Tomilenko she edited, and co-wrote, Journalism Under Fire: Lessons from Ukraine (2025), a handbook for journalists in frontline and de-occupied communities prepared by the National Union of Journalists of Ukraine and AUP. In November 2026 ProMedia put the handbook on its list of the best books on journalism."
+  "uk": "Тетяна Іванова — українська експертка з медіаосвіти та медіаграмотності, співпрацює з Академією української преси (АУП). Разом зі Світланою Ізбаш написала практичний посібник «Методичні «родзинки» онлайн-тренінгу з медіаграмотності «Будь у тренді: МІГ в online!»» (2020), авторка посібника «Медіаграмотність та критичне мислення в процесі викладання дисциплін комунікативного циклу» (2024).\n\nРазом із Сергієм Томіленком вона редагувала посібник «Журналістика під обстрілами: уроки з України» (2025) для журналістів прифронтових і деокупованих громад, який підготували Національна спілка журналістів України та АУП, і стала однією з його авторок. У листопаді 2026 року ProMedia внесло цей посібник до добірки найкращих книжок про журналістику.",
+  "en": "Tetiana Ivanova is a Ukrainian media education and media literacy expert who works with the Academy of Ukrainian Press (AUP). With Svitlana Izbash she wrote a practical guide to online media literacy training (2020), and she wrote a 2024 guide to media literacy and critical thinking in teaching communications subjects.\n\nWith Serhii Tomilenko she edited, and co-wrote, Journalism Under Fire: Lessons from Ukraine (2025), a handbook for journalists in frontline and de-occupied communities prepared by the National Union of Journalists of Ukraine and AUP. In November 2026 ProMedia put the handbook on its list of the best books on journalism."
  },
  "sources": [
   {
@@ -30,17 +30,25 @@
    "url": "https://www.aup.com.ua/book-review/zhurnalistika-pid-obstrilami-uroki-z-u/"
   },
   {
-   "title": "Академія української преси: Практичний посібник з медіаграмотності для мультиплікаторів (2019)",
-   "url": "https://dystosvita.org.ua/mod/resource/view.php?id=939"
+   "title": "Журналістика під обстрілами: уроки з України (посібник, 2025), PDF",
+   "url": "https://repository.mu.edu.ua/jspui/bitstream/123456789/10609/1/ivanova_t_journalistika_pos_2025.pdf"
   },
   {
-   "title": "Академія української преси: EDU-AI",
-   "url": "https://www.aup.com.ua/book-review/edu-ai-metodika-vikoristannya-shi-dlya-viklad/"
+   "title": "Академія української преси: Іванова Т., Ізбаш С. Методичні «родзинки» онлайн-тренінгу з медіаграмотності (2020), PDF",
+   "url": "https://www.aup.com.ua/wp-content/uploads/2021/01/AUP_MIG.pdf"
+  },
+  {
+   "title": "Іванова Т. Медіаграмотність та критичне мислення в процесі викладання дисциплін комунікативного циклу (АУП, 2024), PDF",
+   "url": "https://znayshov.com/FR/30823/942.pdf"
   },
   {
    "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
    "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-06",
+ "nameEvidence": {
+  "url": "https://repository.mu.edu.ua/jspui/bitstream/123456789/10609/1/ivanova_t_journalistika_pos_2025.pdf",
+  "quote": "© Іванова Тетяна, Суркова Юлія, Юричко Андрій, 2025"
+ }
 }

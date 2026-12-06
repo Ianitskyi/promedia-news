@@ -21,8 +21,8 @@
   "en": "Author of the novel Drabyna, winner of BBC Ukrainian Book of the Year 2023; co-author of the OSCE Anti-Handbook for Journalists."
  },
  "bio": {
-  "uk": "Євгенія Кузнєцова — українська письменниця, редакторка й перекладачка, кандидатка філологічних наук: захистила дисертацію з літератури. Працює з текстами від журналістики й художньої прози до комунікаційних матеріалів для організацій.\n\nЇї роман «Драбина» став переможцем літературної премії «Книга року BBC — 2023».\n\nКузнєцова — одна з авторок «Антипосібника для журналістів» ОБСЄ (2018). У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
-  "en": "Yevheniia Kuznietsova is a Ukrainian writer, editor and translator with a doctorate in literature. She works with texts from journalism and fiction to communications materials for organisations.\n\nHer novel Drabyna (The Ladder) won the BBC Ukrainian Book of the Year award in 2023.\n\nShe co-wrote the OSCE Anti-Handbook for Journalists (2018). In November 2026 ProMedia put the Anti-Handbook on its list of the best books on journalism."
+  "uk": "Євгенія Кузнєцова — українська письменниця, редакторка й перекладачка, захистила дисертацію з літератури. Працює з текстами від журналістики й художньої прози до комунікаційних матеріалів для організацій.\n\nЇї роман «Драбина» став переможцем літературної премії «Книга року BBC — 2023».\n\nКузнєцова — одна з авторок «Антипосібника для журналістів» ОБСЄ (2018). У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
+  "en": "Yevheniia Kuznietsova is a Ukrainian writer, editor and translator who defended a dissertation in literature. She works with texts from journalism and fiction to communications materials for organisations.\n\nHer novel Drabyna (The Ladder) won the BBC Ukrainian Book of the Year award in 2023.\n\nShe co-wrote the OSCE Anti-Handbook for Journalists (2018). In November 2026 ProMedia put the Anti-Handbook on its list of the best books on journalism."
  },
  "facts": [
   [
@@ -44,5 +44,9 @@
    "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-06",
+ "nameEvidence": {
+  "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf",
+  "quote": "Олена Лептуга, Євгенія Кузнєцова, Анастасія Безверха, Марк Лівін, Дмитро Тужанський, Віктор Пічугін"
+ }
 }

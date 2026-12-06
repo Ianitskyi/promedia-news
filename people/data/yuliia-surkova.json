@@ -26,6 +26,10 @@
  },
  "sources": [
   {
+   "title": "Журналістика під обстрілами: уроки з України (посібник, 2025), PDF",
+   "url": "https://repository.mu.edu.ua/jspui/bitstream/123456789/10609/1/ivanova_t_journalistika_pos_2025.pdf"
+  },
+  {
    "title": "Академія української преси: Журналістика під обстрілами: уроки з України (2025)",
    "url": "https://www.aup.com.ua/book-review/zhurnalistika-pid-obstrilami-uroki-z-u/"
   },
@@ -34,5 +38,9 @@
    "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-06",
+ "nameEvidence": {
+  "url": "https://repository.mu.edu.ua/jspui/bitstream/123456789/10609/1/ivanova_t_journalistika_pos_2025.pdf",
+  "quote": "© Іванова Тетяна, Суркова Юлія, Юричко Андрій, 2025"
+ }
 }

@@ -1301,12 +1301,12 @@ export const PEOPLE = [
       "en": "Viktor Pichuhin"
     },
     "role": {
-      "uk": "харківський журналіст, голова «Громадського ТБ Харків»",
-      "en": "Kharkiv journalist, head of Hromadske TV Kharkiv"
+      "uk": "харківський журналіст, співавтор «Антипосібника для журналістів» ОБСЄ",
+      "en": "Kharkiv journalist, co-author of the OSCE Anti-Handbook for Journalists"
     },
     "summary": {
-      "uk": "Журналіст медіагрупи «Накипіло», тренер Академії Deutsche Welle, співавтор «Антипосібника для журналістів» ОБСЄ.",
-      "en": "Journalist at the Nakipelo media group, DW Akademie trainer; co-author of the OSCE Anti-Handbook for Journalists."
+      "uk": "Харківський журналіст; станом на 2018 рік — голова «Громадського ТБ Харків», журналіст медіагрупи «Накипіло», тренер Академії Deutsche Welle.",
+      "en": "Kharkiv journalist; as of 2018 head of Hromadske TV Kharkiv, journalist at the Nakipelo media group and a DW Akademie trainer."
     }
   },
   {

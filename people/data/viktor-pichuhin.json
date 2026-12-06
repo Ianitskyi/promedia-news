@@ -13,12 +13,12 @@
  },
  "aliases": [],
  "role": {
-  "uk": "харківський журналіст, голова «Громадського ТБ Харків»",
-  "en": "Kharkiv journalist, head of Hromadske TV Kharkiv"
+  "uk": "харківський журналіст, співавтор «Антипосібника для журналістів» ОБСЄ",
+  "en": "Kharkiv journalist, co-author of the OSCE Anti-Handbook for Journalists"
  },
  "summary": {
-  "uk": "Журналіст медіагрупи «Накипіло», тренер Академії Deutsche Welle, співавтор «Антипосібника для журналістів» ОБСЄ.",
-  "en": "Journalist at the Nakipelo media group, DW Akademie trainer; co-author of the OSCE Anti-Handbook for Journalists."
+  "uk": "Харківський журналіст; станом на 2018 рік — голова «Громадського ТБ Харків», журналіст медіагрупи «Накипіло», тренер Академії Deutsche Welle.",
+  "en": "Kharkiv journalist; as of 2018 head of Hromadske TV Kharkiv, journalist at the Nakipelo media group and a DW Akademie trainer."
  },
  "bio": {
   "uk": "Віктор Пічугін — харківський журналіст. Станом на 2018 рік очолював «Громадське ТБ Харків», працював у медіагрупі «Накипіло» і був тренером Академії Deutsche Welle.\n\nВін пише тексти, створює інфографіку, програмує; спеціалізується на нових форматах контенту для соцмереж і ботах для месенджерів.\n\nПічугін — один з авторів «Антипосібника для журналістів» ОБСЄ. У листопаді 2026 року ProMedia внесло «Антипосібник» до добірки найкращих книжок про журналістику.",
@@ -44,5 +44,9 @@
    "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-06",
+ "nameEvidence": {
+  "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf",
+  "quote": "Олена Лептуга, Євгенія Кузнєцова, Анастасія Безверха, Марк Лівін, Дмитро Тужанський, Віктор Пічугін"
+ }
 }
