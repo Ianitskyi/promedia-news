@@ -7516,12 +7516,12 @@ export const PEOPLE = [
   },
   {
     "slug": "tanjev-schultz",
-    "tag": "Танєв Шульц",
+    "tag": "Танев Шульц",
     "aliases": [
       "Танев Шульц"
     ],
     "name": {
-      "uk": "Танєв Шульц",
+      "uk": "Танев Шульц",
       "en": "Tanjev Schultz"
     },
     "role": {
