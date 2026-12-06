@@ -1,0 +1,142 @@
+{
+  "slug": "ssha-vystupyly-proty-planu-braty-zbir-na-bbc-z-korystuvachiv-netflix",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-06T06:11:01.628Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти, цифри й цитати збігаються з Reuters (4.12.2026) та ІМІ. Фактичних помилок і плагіату немає. Варто виправити назву британського міністерства (офіційно Department for Culture, Media and Sport, без «цифрових технологій»), сказати, де Метт Бріттін це говорив (інтерв'ю радіо BBC, 4 грудня), прибрати тавтологію в підписі до фото («Будинок … House») і не повторювати двічі, що остаточного рішення немає. Фото з Вікісховища коректне: No Swan So Fine, CC BY-SA 4.0, 22.08.2021.",
+    "factCheck": [
+      {
+        "claim": "Державний департамент США 4 грудня виступив проти поширення ліцензійного збору на користувачів стримінгів",
+        "status": "confirmed",
+        "evidence": "Reuters, 4.12.2026: Держдеп застеріг Британію, що поширення збору на користувачів Netflix тощо дискримінуватиме американські компанії.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+        "fix": ""
+      },
+      {
+        "claim": "Netflix, Disney+ і Amazon Prime Video; YouTube до переліку не ввійде (за даними британських медіа)",
+        "status": "confirmed",
+        "evidence": "У Reuters: «according to media reports», YouTube не включатимуть.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+        "fix": ""
+      },
+      {
+        "claim": "«Ми й надалі виступаємо проти заходів, які дискримінують американські компанії й водночас шкодять споживачам»",
+        "status": "confirmed",
+        "evidence": "Reuters: \"we continue to oppose measures that discriminate against US companies while also hurting consumers.\" Переклад точний.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+        "fix": ""
+      },
+      {
+        "claim": "Метт Бріттін: «спіраль занепаду»; аргументи за поширення збору є, але це «не завжди популярне» в країні й за її межами",
+        "status": "confirmed",
+        "evidence": "Reuters/ІМІ цитують «spiral of decline». За Reuters (передрук Malay Mail), 4 грудня в інтерв'ю радіо BBC він сказав: \"You can see why there's a case for extending the licence fee to cover those other services... that's not always popular, both domestically and internationally.\" У Бріттіна «ті інші сервіси», а не «сервіси за запитом». Це не помилка, але точніше писати «стримінгові сервіси».",
+        "sourceUrl": "https://www.malaymail.com/news/money/2026/12/04/bbc-chief-says-streaming-service-users-could-help-fund-the-broadcaster/245991",
+        "fix": "Вказати, де це прозвучало: «сказав в інтерв'ю радіо BBC». «Сервіси за запитом» замінити на «стримінгові сервіси»."
+      },
+      {
+        "claim": "Британське Міністерство цифрових технологій, культури, медіа і спорту",
+        "status": "doubtful",
+        "evidence": "Відомство з 2023 року називається Department for Culture, Media and Sport (DCMS): цифрові справи передали Міністерству науки, інновацій і технологій. ІМІ повторює стару назву.",
+        "sourceUrl": "https://www.gov.uk/government/organisations/department-for-culture-media-and-sport",
+        "fix": "«Британське Міністерство культури, медіа і спорту»."
+      },
+      {
+        "claim": "BBC має фінансуватися за моделлю, «сталою і справедливою для всіх, хто за неї платить»; остаточного рішення немає",
+        "status": "confirmed",
+        "evidence": "Reuters: \"must be funded by a model that is sustainable and fair to all those that are paying it\"; no final decisions have been made.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+        "fix": ""
+      },
+      {
+        "claim": "Збір становить 180 фунтів на рік; у липні BBC заявляла, що модель нестійка",
+        "status": "confirmed",
+        "evidence": "Reuters: збір £180 на рік; у липні BBC назвала модель фінансування нестійкою.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users",
+        "fix": ""
+      },
+      {
+        "claim": "BBC має заощадити 500 млн фунтів за три роки; журналісти наприкінці листопада проголосували за страйк",
+        "status": "confirmed",
+        "evidence": "Reuters (Malay Mail): £500 млн за три роки, до 2000 скорочень. Голосування NUJ тривало з 3 до 24 листопада (попередня новина ProMedia).",
+        "sourceUrl": "https://news.promedia.report/article/zhurnalisty-bbc-proholosuvaly-za-straik",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: No Swan So Fine / Вікісховище, CC BY-SA 4.0, серпень 2021",
+        "status": "confirmed",
+        "evidence": "Метадані Commons: автор No Swan So Fine, CC BY-SA 4.0, знято 22.08.2021, Broadcasting House з боку Portland Place.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broadcasting_House_from_Portland_Place,_August_2021_03.jpg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Будинок BBC Broadcasting House у Лондоні",
+        "problem": "Тавтологія: House уже означає «будинок».",
+        "fix": "«Broadcasting House — головна будівля BBC у Лондоні, серпень 2021 року.»"
+      },
+      {
+        "fragment": "Остаточного рішення, за словами уряду, ще немає.",
+        "problem": "Те саме повторено в абзаці про міністерство, де ця думка доречніша.",
+        "fix": "Прибрати речення з другого абзацу, а в абзаці про міністерство додати: «Остаточного рішення, за його словами, ще не ухвалили»."
+      },
+      {
+        "fragment": "на сервіси за запитом",
+        "problem": "Термін не з цитати, і для читача незвичний.",
+        "fix": "«на стримінгові сервіси»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні, тобто того, хто сказав першим.",
+        "fragment": "Генеральний директор BBC Метт Бріттін того ж дня сказав",
+        "fix": "Назвати, де він це сказав: «в інтерв'ю радіо BBC» (першоджерело, на яке посилається Reuters)."
+      },
+      {
+        "rule": "Іноземні назви організацій — українською, правильно.",
+        "fragment": "Міністерство цифрових технологій, культури, медіа і спорту",
+        "fix": "«Міністерство культури, медіа і спорту»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пояснити, хто сьогодні платить збір: домогосподарства, які дивляться телебачення наживо. Ті, хто лише дивиться стримінги, нині звільнені.",
+        "why": "Без цього іноземному читачеві незрозуміло, що саме змінилося б."
+      },
+      {
+        "suggestion": "Можна додати контекст: дохід від збору з 2017 року впав приблизно на чверть у реальних цінах (Reuters). Петицію проти ідеї підписали понад 1,1 млн людей.",
+        "why": "Показує масштаб проблеми й те, що рішення непопулярне в самій Британії."
+      },
+      {
+        "suggestion": "Додати, що Бріттін не здивувався реакції США: Вашингтон і раніше виступав проти податків на американські технологічні компанії.",
+        "why": "Підсилює новину голосом другої сторони й пояснює, чому реагують США."
+      }
+    ],
+    "headlineOptions": [
+      "США виступили проти плану брати збір на BBC з користувачів Netflix",
+      "Держдеп США застеріг Британію від збору на BBC з абонентів стримінгів",
+      "Netflix, Disney+ і Prime Video можуть фінансувати BBC. США проти",
+      "BBC шукає гроші в стримінгах, а США бачать у цьому дискримінацію"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Broadcasting House, головна будівля BBC (фото вже є, ліцензія й автор перевірені)",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Broadcasting_House_from_Portland_Place,_August_2021_03.jpg — No Swan So Fine, CC BY-SA 4.0"
+      },
+      {
+        "type": "photo",
+        "what": "Офіційний портрет Метта Бріттіна",
+        "whereInText": "Біля абзацу з його словами",
+        "sourceHint": "Медіацентр BBC (bbc.co.uk/mediacentre) з підписом «Фото: BBC» або Wikimedia Commons, якщо є вільна ліцензія"
+      }
+    ]
+  }
+}
