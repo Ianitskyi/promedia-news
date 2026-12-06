@@ -1,0 +1,110 @@
+{
+  "slug": "do-15-tysiach-ievro-na-zymu-dlia-nezalezhnykh-redaktsii-zaiavky-do-16-hrudnia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits; pass 2 on fixed text, minor fixes applied (headline 'українських' not added in UK/CRH per editor rule)",
+  "reviewedAt": "2026-12-06T08:58:15.300Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обидві фактичні помилки з першого проходу виправлено. «Море людей» більше не приписують наймання менеджера. Скрізь стоїть «до 15» медіа. IFRUM «офіційно запустили 19 вересня 2025 року». Рік індексу (2026) додано, цитата має правильну рамку («окрім надзвичайної допомоги, мета конкурсу»), DII-Ukraine пояснено. Усі суми, строки, дедлайн (16 грудня 2026, 23:59 за Києвом), посилання на форму, дата результатів, kyivpfc@rsf.org, ім'я та посада Луїзи Аллюен Біше збігаються з RSF. Дедлайн ще попереду (сьогодні 6 грудня), застарілого в тексті немає. Версії EN, CRH і DE збігаються з українською за фактами. Лишилися дрібниці. В українському заголовку досі немає слова «українських», хоча правило вимагає подачі не лише для України, і в EN та DE воно є. Ще є повтор «грант… сам грант» в одному реченні.",
+    "factCheck": [
+      {
+        "claim": "Конкурс оголосили 3 грудня; 150 тисяч євро від Представництва ЄС в Україні; від 5 до 15 тисяч євро на строк до шести місяців; гранти отримають до 15 медіа",
+        "status": "confirmed",
+        "evidence": "Новина RSF від 03.12.2026: 150 000 євро, фінансує Представництво ЄС в Україні, 5 000–15 000 євро, до шести місяців. В умовах конкурсу: «up to 15 media will receive financial support».",
+        "sourceUrl": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum",
+        "fix": ""
+      },
+      {
+        "claim": "Заявки через онлайн-форму до 23:59 за Києвом 16 грудня; витрати від 3 грудня; грант завершити до 31 липня 2027; оцінює експертна комісія IFRUM; результати до 31 січня 2027",
+        "status": "confirmed",
+        "evidence": "Умови конкурсу: «by December 16th, 2026, 23:59 (Kyiv time)», форма forms.gle/ymAfXUxL5423WsPW8, «Costs incurred from December 3rd, 2026 can be covered retroactively», «no later than July 31, 2027», «assessed by the IFRUM expert committee», результати до 31 січня 2027. Станом на 6 грудня 2026 дедлайн ще не минув.",
+        "sourceUrl": "https://rsf.org/sites/default/files/medias/file/2026/12/IFRUM%20media%20call%20December%202026%20EN.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Медіа має бути зареєстроване в Україні як юридична особа (ГО чи ТОВ), мати сталу команду, якісні матеріали в суспільних інтересах і реалістичний бюджет; перевагу дадуть медіа без підтримки інших програм",
+        "status": "confirmed",
+        "evidence": "Умови: «operate through a legal entity registered in Ukraine (NGO, LLC, etc.)», стала основна команда, якісний контент, реалістичний бюджет, пріоритет редакціям, чиї потреби не покривають інші програми. Серед критеріїв оцінювання є також редакційна незалежність, а в тексті її немає.",
+        "sourceUrl": "https://rsf.org/sites/default/files/medias/file/2026/12/IFRUM%20media%20call%20December%202026%20EN.pdf",
+        "fix": "За бажанням: «…мати сталу команду, бути редакційно незалежним, мати якісні матеріали в суспільних інтересах і реалістичний бюджет»."
+      },
+      {
+        "claim": "Луїза Аллюен Біше, директорка проєктів і реагування на надзвичайні ситуації RSF: окрім надзвичайної допомоги, мета конкурсу — «допомогти забезпечити доступ українським громадянам до надійної інформації навіть за найскладніших обставин»",
+        "status": "confirmed",
+        "evidence": "Український пресреліз RSF: посада «Директорка проєктів та реагування на надзвичайні ситуації RSF». Цитата дослівна. В англійській версії: «the goal is to help ensure that Ukrainian citizens retain access to reliable information…».",
+        "sourceUrl": "https://rsf.org/sites/default/files/medias/file/2026/12/CP%20IFRUM%20Winter_UA_0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "За словами RSF, частина журналістів працює без опалення й інтернету",
+        "status": "confirmed",
+        "evidence": "Пресреліз RSF: «Журналісти пишуть у темряві, без опалення та доступу до інтернету». Атрибуцію RSF додано, як радив перший прохід.",
+        "sourceUrl": "https://rsf.org/sites/default/files/medias/file/2026/12/CP%20IFRUM%20Winter_UA_0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "У 2026 році 22 редакції з десяти регіонів отримали 360 тисяч євро; розподіляли RSF, DII-Ukraine і Львівський медіафорум; деяким редакціям грант дав змогу найняти менеджера з диверсифікації доходів; «Море людей» налагодило партнерства, зокрема із сервісом таксі, і отримало кілька тисяч євро",
+        "status": "confirmed",
+        "evidence": "RSF: «For some newsrooms, the IFRUM grant has made it possible to recruit a manager…» стоїть окремо від прикладу «Моря людей», яке розвинуло комерційні партнерства й отримало кілька тисяч євро. Помилку першого проходу виправлено.",
+        "sourceUrl": "https://rsf.org/sites/default/files/medias/file/2026/12/CP%20IFRUM%20Winter_UA_0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "IFRUM офіційно запустили 19 вересня 2025 року в Лондоні з ініціативи RSF; фондом керують шість українських ГО, серед них ІМІ, «Детектор медіа» і Львівський медіафорум",
+        "status": "confirmed",
+        "evidence": "RSF: «the IFRUM was officially launched on 19 September at an event in London hosted by the EBRD» (новина опублікована 22.09.2025). Фондом керують ІМІ, Львівський медіафорум, «Детектор медіа», DII-Ukraine, Recovery Window і Media Development Foundation. У новині від 03.12.2026 RSF помилково датує запуск 22.09.2025, але 19 вересня підтверджує першоджерело про запуск.",
+        "sourceUrl": "https://rsf.org/en/london-ukrainian-press-freedom-ngos-and-rsf-officially-launch-international-fund-ukrainian-media",
+        "fix": ""
+      },
+      {
+        "claim": "У Світовому індексі свободи преси RSF за 2026 рік Україна посідає 55-те місце зі 180 країн",
+        "status": "confirmed",
+        "evidence": "RSF: 55-те місце зі 180, бал 66,10.",
+        "sourceUrl": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Грант може покрити й витрати, зроблені від 3 грудня, а сам грант має завершитися не пізніше 31 липня 2027 року.",
+        "problem": "Слово «грант» двічі в одному реченні. До того ж «грант має завершитися» звучить як калька. Таке саме повторення є в DE: «Die Förderung… die Förderung».",
+        "fix": "«Грант може покрити й витрати, зроблені від 3 грудня. Використати гроші треба до 31 липня 2027 року.» (DE: «…Ausgaben ab dem 3. Dezember abdecken; sie muss spätestens am 31. Juli 2027 enden.»)"
+      },
+      {
+        "fragment": "Über die Anträge entscheidet ein Expertengremium von IFRUM",
+        "problem": "У DE написано, що комісія «вирішує», а в оригіналі й UA — «оцінить» (assessed). Розбіжність дрібна.",
+        "fix": "DE: «Die Anträge bewertet ein Expertengremium von IFRUM…»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Аудиторія ширша за Україну: заголовок не має бути лише «українським»",
+        "fragment": "До 15 тисяч євро на зиму для незалежних редакцій, заявки до 16 грудня",
+        "fix": "«До 15 тисяч євро на зиму для незалежних українських редакцій, заявки до 16 грудня» (як в EN і DE). Так само в CRH: «Mustaqil ukrain redaktsiyalarına…»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати в лід, що це гроші ЄС через RSF: «…конкурс грантів на 150 тисяч євро від ЄС…».",
+        "why": "Головну цифру читач тоді побачить у першому абзаці. Це не обов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "До 15 тисяч євро на зиму для незалежних українських редакцій, заявки до 16 грудня",
+      "Українські редакції можуть отримати до 15 тисяч євро на зиму: заявки до 16 грудня",
+      "RSF і IFRUM дадуть українським медіа гранти на зиму, дедлайн 16 грудня"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Картка англійською: €150,000 total, €5,000–15,000 per outlet, up to 15 outlets, up to 6 months, deadline 16 December 23:59 Kyiv time, results by 31 January 2027",
+        "whereInText": "Після абзацу про суми",
+        "sourceHint": "Цифри лише з умов конкурсу RSF (PDF); Montserrat, кольори ProMedia"
+      }
+    ]
+  }
+}
