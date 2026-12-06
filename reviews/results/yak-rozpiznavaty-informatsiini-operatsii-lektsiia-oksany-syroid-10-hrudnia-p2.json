@@ -1,0 +1,40 @@
+{
+  "slug": "yak-rozpiznavaty-informatsiini-operatsii-lektsiia-oksany-syroid-10-hrudnia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "вечірня перевірка перед виходом",
+  "reviewedAt": "2026-12-06T19:05:41.021Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Перевірка перед виходом (вечірня перевірка 06.12, незалежний агент Claude). Допис Хартія-Хабу від 05.12 і афіша: дата, час (четвер, 10.12, 18:30), Київ, укриття, організатори й тема збігаються; скасування не знайдено. Додано обов'язкову реєстрацію й порядок надсилання адреси. Не підтверджено: «друга лекція» блоку і «з 2024-го — у «Хартії»» — винесено на рішення редактора.",
+    "factCheck": [
+      {
+        "claim": "Це друга лекція третього блоку",
+        "status": "unverifiable",
+        "evidence": "У дописі й на афіші лише «в межах третього блоку»",
+        "sourceUrl": "https://www.instagram.com/khartiia_hub/",
+        "fix": "«в межах третього блоку»"
+      },
+      {
+        "claim": "з 2024-го — у «Хартії»",
+        "status": "unverifiable",
+        "evidence": "DOU (27.04) підтверджує лише службу з квітня 2022 і посаду в KSE",
+        "sourceUrl": "",
+        "fix": "прибрати рік або дати джерело"
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Додати умови реєстрації",
+        "why": "без них читач не потрапить на захід"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
