@@ -1,0 +1,132 @@
+{
+  "slug": "pressekretarem-biloho-domu-stane-maikl-voltts",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: no credits",
+  "reviewedAt": "2026-12-06T06:12:43.691Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок у другій редакції немає: дата оголошення, 1 січня, цитата «blocker, tackler, fighter» (панель на Reagan National Defense Forum у суботу ввечері), причини відходу Керолайн Левітт і Кеті Захарії, а також історія із Signal збігаються з CBS News, Fox News і PBS. Залишилися дрібниці: допис у Truth Social варто дати прямим посиланням як першоджерело, а «наступного дня» прив'язати до американського часу. Ще треба прибрати кальку «політичні працівники» і замінити не підтверджене джерелом слово «формула». Фото на обкладинці правильне.",
+    "factCheck": [
+      {
+        "claim": "Трамп оголосив про призначення в Truth Social; за київським часом — вранці 5 грудня",
+        "status": "confirmed",
+        "evidence": "Fox News: оголошення «late Friday» (4 грудня), матеріал вийшов 4 грудня о 23:36 EST, тобто 5 грудня о 06:36 за Києвом. CBS теж згадує допис у Truth Social.",
+        "sourceUrl": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "fix": ""
+      },
+      {
+        "claim": "Пан Майкл обійме посаду 1 січня 2027 року",
+        "status": "confirmed",
+        "evidence": "Fox News: «will assume the role Jan. 1» (з допису Трампа). У CBS — «starting in January».",
+        "sourceUrl": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "fix": ""
+      },
+      {
+        "claim": "Наступного дня на оборонному форумі імені Рейгана Волтц сказав про «blocker, tackler, fighter»",
+        "status": "confirmed",
+        "evidence": "CBS: панель «Saturday night at the annual Reagan National Defense Forum», цитата дослівна: «the president knows that he is going to need a blocker, tackler, fighter in that position». Суботній вечір за каліфорнійським часом — це вже ранок 6 грудня за Києвом, тож «наступного дня» після «вранці 5 грудня за київським часом» читач може сприйняти неточно.",
+        "sourceUrl": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+        "fix": "Уточнити: «У суботу ввечері за каліфорнійським часом, на оборонному форумі імені Рейгана…» або «Наступного дня після оголошення…»."
+      },
+      {
+        "claim": "Трамп написав, що Волтц буде «справді чудовим прессекретарем»",
+        "status": "confirmed",
+        "evidence": "Fox News цитує допис: «I have no doubt that he will be a truly great Press Secretary».",
+        "sourceUrl": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "fix": ""
+      },
+      {
+        "claim": "Посада пустує з середини жовтня; Кеті Захарія пропрацювала менше тижня і, за даними Fox News, пішла на вимогу президента",
+        "status": "confirmed",
+        "evidence": "Fox: «since Oct. 13, when Katie Zacharia vacated the position at Trump's urging after only a week on the job». CBS: «removed from the job after less than a week». «На вимогу» — допустимий переклад «at Trump's urging», хоча «на наполягання» точніше.",
+        "sourceUrl": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role",
+        "fix": "За бажання: «пішла, бо на цьому наполягав президент»."
+      },
+      {
+        "claim": "Керолайн Левітт пішла наприкінці серпня, невдовзі після декретної відпустки, щоб більше часу проводити з родиною",
+        "status": "confirmed",
+        "evidence": "Fox: «Leavitt resigned in August shortly after returning from maternity leave… expressing a desire to spend more time with her family». CBS: «before leaving in late August».",
+        "sourceUrl": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+        "fix": ""
+      },
+      {
+        "claim": "Прессекретарями зазвичай стають фахівці з комунікацій чи політичні працівники, а не колишні конгресмени й посли, зауважує CBS News",
+        "status": "confirmed",
+        "evidence": "CBS: «Most White House press secretaries have backgrounds in communications or as political staffers, rather than as elected officials, and it is not typical for people to leave Cabinet-level roles like U.N. ambassador».",
+        "sourceUrl": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+        "fix": ""
+      },
+      {
+        "claim": "У березні 2025 року Джеффрі Ґолдберга додали до чату в Signal, де обговорювали удари по хуситах у Ємені; Волтц тоді був радником з нацбезпеки, навесні 2025 року взяв відповідальність, у травні 2025 року пішов з посади і згодом став послом в ООН",
+        "status": "confirmed",
+        "evidence": "PBS NewsHour (березень 2025) — про чат і Ґолдберга. CBS: Волтц «briefly served as… national security adviser last year before he was moved to the U.N. envoy role». Що він «взяв на себе повну відповідальність», Волтц сказав в ефірі Fox News у березні 2025 року. Пішов з посади 1 травня 2025 року.",
+        "sourceUrl": "https://www.pbs.org/newshour/show/top-trump-officials-accidentally-texted-u-s-war-plans-to-journalist-jeffrey-goldberg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "фахівці з комунікацій чи політичні працівники",
+        "problem": "«Політичні працівники» — калька з «political staffers», так не кажуть.",
+        "fix": "«…фахівці з комунікацій або люди з апарату політиків і партій…»"
+      },
+      {
+        "fragment": "так він переказав американську футбольну формулу «blocker, tackler, fighter»",
+        "problem": "У CBS немає слів про «футбольну формулу» — це тлумачення редакції, і читається воно важко. Тим більше що «fighter» — слово не з футболу.",
+        "fix": "«…потрібен той, хто „блокує, збиває з ніг і б'ється“ (в оригіналі — „blocker, tackler, fighter“, перші два слова — терміни з американського футболу)» або просто «(англ. „blocker, tackler, fighter“)»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела: посилаємося на сам пост у соцмережі",
+        "fragment": "Пан Дональд написав про це в Truth Social, повідомили CBS News і Fox News",
+        "fix": "Поставити посилання на сам допис Трампа в Truth Social на словах «написав про це в Truth Social». CBS і Fox залишити як джерело для контексту (Захарія, Левітт, оцінка CBS)."
+      },
+      {
+        "rule": "Посилаємося на того, хто першим сказав",
+        "fragment": "на оборонному форумі імені Рейгана пан Майкл сказав",
+        "fix": "Якщо Reagan Foundation виклала відео панелі (YouTube), дати посилання на нього. Якщо ні — прямо назвати CBS News як джерело цитати."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Назву форуму при першій згадці пояснити: «на щорічному Національному оборонному форумі імені Рейгана (Reagan National Defense Forum) у Каліфорнії».",
+        "why": "Правило про іноземні назви подій. Крім того, читачам за межами США назва нічого не скаже."
+      },
+      {
+        "suggestion": "Додати одне речення про те, хто такий Джеффрі Ґолдберг, ще в третьому абзаці, а не лише наприкінці. Або в третьому абзаці назвати його на ім'я.",
+        "why": "Заголовок і третій абзац інтригують «журналістом» і «головним редактором», але ім'я з'являється лише в останньому абзаці."
+      }
+    ],
+    "headlineOptions": [
+      "Прессекретарем Білого дому стане Майкл Волтц, через якого журналіст потрапив у Signal-чат",
+      "Майкл Волтц, який додав редактора The Atlantic у секретний чат, стане прессекретарем Трампа",
+      "Посол США в ООН Майкл Волтц з 1 січня вестиме брифінги Білого дому",
+      "Трамп призначив прессекретарем Майкла Волтца — героя скандалу із Signal-чатом"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Майкл Волтц на пресконференції 29.03.2023 (обкладинка). Файл перевірено: суспільне надбання, автор — офіс конгресмена Майкла Волтца, дата збігається з підписом.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Michael_Waltz_press_conference.jpg"
+      },
+      {
+        "type": "embed",
+        "what": "Скриншот або вставка допису Трампа в Truth Social з оголошенням",
+        "whereInText": "Після другого абзацу",
+        "sourceHint": "Акаунт @realDonaldTrump у Truth Social"
+      },
+      {
+        "type": "video",
+        "what": "Запис панелі Reagan National Defense Forum зі словами Волтца",
+        "whereInText": "Біля абзацу з цитатою «blocker, tackler, fighter», не впритул до фото",
+        "sourceHint": "YouTube-канал Reagan Foundation (якщо запис викладено)"
+      }
+    ]
+  }
+}
