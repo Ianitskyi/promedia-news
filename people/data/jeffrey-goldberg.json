@@ -1,0 +1,50 @@
+{
+  "slug": "jeffrey-goldberg",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джеффрі Ґолдберг",
+    "en": "Jeffrey Goldberg"
+  },
+  "sort": {
+    "uk": "Ґолдберг Джеффрі",
+    "en": "Goldberg Jeffrey"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "головний редактор журналу The Atlantic",
+    "en": "editor-in-chief of The Atlantic"
+  },
+  "summary": {
+    "uk": "Головний редактор The Atlantic, якого у 2025 році випадково додали до урядового Signal-чату про удари в Ємені.",
+    "en": "Editor-in-chief of The Atlantic who was accidentally added to a government Signal chat about strikes in Yemen in 2025."
+  },
+  "bio": {
+    "uk": "Джеффрі Ґолдберг — американський журналіст, головний редактор журналу The Atlantic. 24 березня 2025 року він розповів, що його випадково додали до закритого чату в месенджері Signal, де високопосадовці адміністрації Дональда Трампа обговорювали удари по хуситах у Ємені (PBS NewsHour). Відповідальність за це взяв на себе тодішній радник з нацбезпеки Майкл Волтц, якого в грудні 2026 року призначили прессекретарем Білого дому.",
+    "en": "Jeffrey Goldberg is an American journalist and editor-in-chief of The Atlantic. On 24 March 2025 he revealed that he had been accidentally added to a private Signal chat in which senior Trump administration officials discussed strikes on the Houthis in Yemen (PBS NewsHour). The then national security adviser Michael Waltz, named White House press secretary in December 2026, took responsibility."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "The Atlantic"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Goldberg"
+    ]
+  },
+  "sources": [
+    {
+      "title": "PBS NewsHour: Top Trump officials accidentally texted U.S. war plans to journalist Jeffrey Goldberg, 24.03.2025",
+      "url": "https://www.pbs.org/newshour/show/top-trump-officials-accidentally-texted-u-s-war-plans-to-journalist-jeffrey-goldberg"
+    },
+    {
+      "title": "CBS News: Trump names Mike Waltz as White House press secretary, 05.12.2026",
+      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    }
+  ],
+  "updated": "2026-12-06"
+}

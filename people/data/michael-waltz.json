@@ -1,0 +1,60 @@
+{
+  "slug": "michael-waltz",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Майкл Волтц",
+    "en": "Michael Waltz"
+  },
+  "sort": {
+    "uk": "Волтц Майкл",
+    "en": "Waltz Michael"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "посол США в ООН, призначений прессекретар Білого дому (з 1 січня 2027 року)",
+    "en": "US Ambassador to the UN, named White House press secretary (from 1 January 2027)"
+  },
+  "summary": {
+    "uk": "Посол США в ООН, якого Дональд Трамп у грудні 2026 року призначив прессекретарем Білого дому; 2025 року залишив посаду радника з нацбезпеки після скандалу із Signal-чатом.",
+    "en": "US Ambassador to the UN whom Donald Trump named White House press secretary in December 2026; he left the national security adviser post in 2025 after the Signal chat scandal."
+  },
+  "bio": {
+    "uk": "Майкл Волтц — колишній військовий і конгресмен, посол США в ООН. На початку другого терміну Дональда Трампа був радником президента з національної безпеки; у березні 2025 року головний редактор The Atlantic Джеффрі Ґолдберг розповів, що його випадково додали до чату в Signal, де високопосадовці обговорювали удари по хуситах у Ємені. Пан Майкл узяв на себе відповідальність і в травні 2025 року залишив посаду, а згодом став послом в ООН. 4 грудня 2026 року (за вашингтонським часом) Трамп оголосив, що пан Майкл стане прессекретарем Білого дому з 1 січня 2027 року. Наступного дня на Національному оборонному форумі імені Рейгана пан Майкл сказав, що на цій посаді президенту потрібен «blocker, tackler, fighter» (CBS News).",
+    "en": "Michael Waltz is a former Army officer and congressman and the US Ambassador to the UN. Early in Donald Trump's second term he was national security adviser; in March 2025 The Atlantic's editor-in-chief Jeffrey Goldberg revealed he had been accidentally added to a Signal chat in which senior officials discussed strikes on the Houthis in Yemen. Waltz took responsibility and left the post in May 2025, later becoming UN ambassador. On 4 December 2026 (Washington time) Trump announced that Waltz would become White House press secretary from 1 January 2027. The next day, at the Reagan National Defense Forum, Waltz said the president needs 'a blocker, tackler, fighter' in that position (CBS News)."
+  },
+  "facts": [
+    [
+      "Країна",
+      "США"
+    ],
+    [
+      "Посада",
+      "прессекретар Білого дому (з 2027)"
+    ]
+  ],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Michael_Waltz_press_conference.jpg/960px-Michael_Waltz_press_conference.jpg",
+    "author": "Office of Michael Waltz",
+    "license": "суспільне надбання",
+    "licenseUrl": "https://commons.wikimedia.org/wiki/File:Michael_Waltz_press_conference.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_Waltz_press_conference.jpg",
+    "sourceName": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "title": "CBS News: Trump names Mike Waltz as White House press secretary, 05.12.2026",
+      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+      "title": "Fox News: Trump taps UN Ambassador Mike Waltz for White House press secretary role, 04.12.2026",
+      "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+    },
+    {
+      "title": "PBS NewsHour: Top Trump officials accidentally texted U.S. war plans to journalist Jeffrey Goldberg, 24.03.2025",
+      "url": "https://www.pbs.org/newshour/show/top-trump-officials-accidentally-texted-u-s-war-plans-to-journalist-jeffrey-goldberg"
+    }
+  ],
+  "updated": "2026-12-06"
+}

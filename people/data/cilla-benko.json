@@ -1,0 +1,50 @@
+{
+  "slug": "cilla-benko",
+  "group": "intl",
+  "country": "Швеція",
+  "kind": "manager",
+  "name": {
+    "uk": "Сілла Бенкьо",
+    "en": "Cilla Benkö"
+  },
+  "sort": {
+    "uk": "Бенкьо Сілла",
+    "en": "Benkö Cilla"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "віцепрезидентка Європейської мовної спілки (EBU), керівниця Шведського радіо",
+    "en": "Vice-President of the European Broadcasting Union (EBU), head of Sveriges Radio"
+  },
+  "summary": {
+    "uk": "Віцепрезидентка Європейської мовної спілки й керівниця Шведського радіо (SR).",
+    "en": "Vice-President of the European Broadcasting Union and head of Sveriges Radio (SR)."
+  },
+  "bio": {
+    "uk": "Сілла Бенкьо — віцепрезидентка Європейської мовної спілки (EBU) і керівниця шведської суспільної радіокомпанії Sveriges Radio (SR). Її переобрали віцепрезиденткою в червні 2026 року на Генеральній асамблеї EBU в Празі (EBU).",
+    "en": "Cilla Benkö is Vice-President of the European Broadcasting Union (EBU) and head of the Swedish public radio broadcaster Sveriges Radio (SR). She was re-elected Vice-President at the EBU General Assembly in Prague in June 2026 (EBU)."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Європейська мовна спілка (EBU)"
+    ],
+    [
+      "Медіа",
+      "Sveriges Radio"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Benkö"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EBU: EBU Executive Board re-elected for 2027–2028, 04.12.2026",
+      "url": "https://www.ebu.ch/news/2026/12/ebu-executive-board-re-elected-for-2027-2028"
+    }
+  ],
+  "updated": "2026-12-06"
+}

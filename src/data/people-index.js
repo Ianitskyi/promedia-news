@@ -199,6 +199,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-dashko",
+    "tag": "Анастасія Дашко",
+    "aliases": [],
+    "name": {
+      "uk": "Анастасія Дашко",
+      "en": "Anastasiia Dashko"
+    },
+    "role": {
+      "uk": "кореспондентка «Суспільне Донбас»",
+      "en": "correspondent for Suspilne Donbas"
+    },
+    "summary": {
+      "uk": "Кореспондентка «Суспільне Донбас»; 5 грудня 2026 року її знімальна група потрапила під атаку російського дрона в Слов'янську.",
+      "en": "Suspilne Donbas correspondent whose crew came under a Russian drone attack in Sloviansk on 5 December 2026."
+    }
+  },
+  {
     "slug": "anastasiia-rudenko",
     "tag": "Анастасія Руденко",
     "aliases": [],
@@ -1185,6 +1202,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Миколаївська тележурналістка, яка документувала воєнні злочини росіян на Миколаївщині; головна редакторка «Суспільне Миколаїв».",
       "en": "Mykolaiv TV journalist who documented Russian war crimes in the region; editor-in-chief of Suspilne Mykolaiv."
+    }
+  },
+  {
+    "slug": "valentyna-troian",
+    "tag": "Валентина Троян",
+    "aliases": [],
+    "name": {
+      "uk": "Валентина Троян",
+      "en": "Valentyna Troian"
+    },
+    "role": {
+      "uk": "представниця Інституту масової інформації в Луганській області",
+      "en": "representative of the Institute of Mass Information (IMI) in Luhansk region"
+    },
+    "summary": {
+      "uk": "Представниця ІМІ в Луганській області, моніторить окупаційні медіа й порушення свободи слова.",
+      "en": "IMI's representative in Luhansk region who monitors occupation media and press-freedom violations."
     }
   },
   {
@@ -2208,6 +2242,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "delphine-ernotte-cunci",
+    "tag": "Дельфін Ернотт Кунсі",
+    "aliases": [],
+    "name": {
+      "uk": "Дельфін Ернотт Кунсі",
+      "en": "Delphine Ernotte Cunci"
+    },
+    "role": {
+      "uk": "президентка Європейської мовної спілки (EBU), керівниця France Télévisions",
+      "en": "President of the European Broadcasting Union (EBU), head of France Télévisions"
+    },
+    "summary": {
+      "uk": "Президентка Європейської мовної спілки й керівниця французької суспільної телекомпанії France Télévisions.",
+      "en": "President of the European Broadcasting Union and head of the French public broadcaster France Télévisions."
+    }
+  },
+  {
     "slug": "dan-kennedy",
     "tag": "Ден Кеннеді",
     "aliases": [],
@@ -2409,6 +2460,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній фінансовий директор The Washington Post, з лютого 2026 року очолює газету.",
       "en": "Former chief financial officer of The Washington Post, who has led the paper since February 2026."
+    }
+  },
+  {
+    "slug": "jeffrey-goldberg",
+    "tag": "Джеффрі Ґолдберг",
+    "aliases": [],
+    "name": {
+      "uk": "Джеффрі Ґолдберг",
+      "en": "Jeffrey Goldberg"
+    },
+    "role": {
+      "uk": "головний редактор журналу The Atlantic",
+      "en": "editor-in-chief of The Atlantic"
+    },
+    "summary": {
+      "uk": "Головний редактор The Atlantic, якого у 2025 році випадково додали до урядового Signal-чату про удари в Ємені.",
+      "en": "Editor-in-chief of The Atlantic who was accidentally added to a government Signal chat about strikes in Yemen in 2025."
     }
   },
   {
@@ -3825,6 +3893,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "karoline-leavitt",
+    "tag": "Керолайн Левітт",
+    "aliases": [],
+    "name": {
+      "uk": "Керолайн Левітт",
+      "en": "Karoline Leavitt"
+    },
+    "role": {
+      "uk": "колишня прессекретарка Білого дому",
+      "en": "former White House press secretary"
+    },
+    "summary": {
+      "uk": "Прессекретарка Білого дому в другому терміні Дональда Трампа; пішла з посади в серпні 2026 року.",
+      "en": "White House press secretary in Donald Trump's second term; left the post in August 2026."
+    }
+  },
+  {
+    "slug": "katie-zacharia",
+    "tag": "Кеті Захарія",
+    "aliases": [],
+    "name": {
+      "uk": "Кеті Захарія",
+      "en": "Katie Zacharia"
+    },
+    "role": {
+      "uk": "колишня прессекретарка Білого дому (жовтень 2026)",
+      "en": "former White House press secretary (October 2026)"
+    },
+    "summary": {
+      "uk": "Прессекретарка Білого дому, яка пропрацювала на посаді менше тижня в жовтні 2026 року.",
+      "en": "White House press secretary who served less than a week in October 2026."
+    }
+  },
+  {
     "slug": "katherine-hayles",
     "tag": "Кетрін Гейлз",
     "aliases": [
@@ -4362,6 +4464,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "michael-waltz",
+    "tag": "Майкл Волтц",
+    "aliases": [],
+    "name": {
+      "uk": "Майкл Волтц",
+      "en": "Michael Waltz"
+    },
+    "role": {
+      "uk": "посол США в ООН, призначений прессекретар Білого дому (з 1 січня 2027 року)",
+      "en": "US Ambassador to the UN, named White House press secretary (from 1 January 2027)"
+    },
+    "summary": {
+      "uk": "Посол США в ООН, якого Дональд Трамп у грудні 2026 року призначив прессекретарем Білого дому; 2025 року залишив посаду радника з нацбезпеки після скандалу із Signal-чатом.",
+      "en": "US Ambassador to the UN whom Donald Trump named White House press secretary in December 2026; he left the national security adviser post in 2025 after the Signal chat scandal."
+    }
+  },
+  {
     "slug": "maks-levin",
     "tag": "Макс Левін",
     "aliases": [
@@ -4851,6 +4970,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Авторка відео про знаменитостей і піар-стратегії компаній.",
       "en": "Creates videos analysing celebrities and corporate PR."
+    }
+  },
+  {
+    "slug": "matt-brittin",
+    "tag": "Метт Бріттін",
+    "aliases": [],
+    "name": {
+      "uk": "Метт Бріттін",
+      "en": "Matt Brittin"
+    },
+    "role": {
+      "uk": "генеральний директор BBC",
+      "en": "Director-General of the BBC"
+    },
+    "summary": {
+      "uk": "Генеральний директор BBC; у грудні 2026 року застеріг, що збереження нинішньої моделі фінансування загрожує суспільному мовленню «спіраллю занепаду».",
+      "en": "Director-General of the BBC who warned in December 2026 that keeping the current funding model risked a 'spiral of decline' for public service broadcasting."
     }
   },
   {
@@ -5988,6 +6124,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olha-milashych",
+    "tag": "Ольга Мілашич",
+    "aliases": [],
+    "name": {
+      "uk": "Ольга Мілашич",
+      "en": "Olha Milashych"
+    },
+    "role": {
+      "uk": "операторка «Суспільне Донбас»",
+      "en": "camera operator for Suspilne Donbas"
+    },
+    "summary": {
+      "uk": "Операторка «Суспільне Донбас»; 5 грудня 2026 року її знімальна група потрапила під атаку російського дрона в Слов'янську.",
+      "en": "Suspilne Donbas camera operator whose crew came under a Russian drone attack in Sloviansk on 5 December 2026."
+    }
+  },
+  {
     "slug": "olha-rudenko",
     "tag": "Ольга Руденко",
     "aliases": [
@@ -6845,6 +6998,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "serhii-kryvonos",
+    "tag": "Сергій Кривонос",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Кривонос",
+      "en": "Serhii Kryvonos"
+    },
+    "role": {
+      "uk": "колишній редактор газети «Новини Сватівщини», заочно засуджений за колабораційну діяльність",
+      "en": "former editor of the Novyny Svativshchyny newspaper, convicted in absentia of collaboration"
+    },
+    "summary": {
+      "uk": "Ексредактор районної газети з Луганщини; за даними ІМІ та прокуратури, після окупації очолив окупаційну газету. Двічі заочно засуджений в Україні.",
+      "en": "Former editor of a district newspaper in Luhansk region who, according to IMI and prosecutors, went on to head an occupation newspaper. Convicted twice in absentia in Ukraine."
+    }
+  },
+  {
     "slug": "serhii-mikhalkov",
     "tag": "Сергій Міхальков",
     "aliases": [],
@@ -6987,6 +7157,23 @@ export const PEOPLE = [
       "uk": "Пише про культуру й бере інтерв'ю у відомих людей для австралійського The Guardian.",
       "en": "Writes about culture and interviews public figures for Guardian Australia.",
       "de": "Schreibt über Kultur und interviewt Prominente für Guardian Australia."
+    }
+  },
+  {
+    "slug": "cilla-benko",
+    "tag": "Сілла Бенкьо",
+    "aliases": [],
+    "name": {
+      "uk": "Сілла Бенкьо",
+      "en": "Cilla Benkö"
+    },
+    "role": {
+      "uk": "віцепрезидентка Європейської мовної спілки (EBU), керівниця Шведського радіо",
+      "en": "Vice-President of the European Broadcasting Union (EBU), head of Sveriges Radio"
+    },
+    "summary": {
+      "uk": "Віцепрезидентка Європейської мовної спілки й керівниця Шведського радіо (SR).",
+      "en": "Vice-President of the European Broadcasting Union and head of Sveriges Radio (SR)."
     }
   },
   {
@@ -8193,6 +8380,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Представниця ІМІ на Харківщині.",
       "en": "Institute of Mass Information representative in Kharkiv region."
+    }
+  },
+  {
+    "slug": "yuliia-pidhola",
+    "tag": "Юлія Підгола",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Підгола",
+      "en": "Yuliia Pidhola"
+    },
+    "role": {
+      "uk": "кореспондентка «Суспільне Донбас»",
+      "en": "correspondent for Suspilne Donbas"
+    },
+    "summary": {
+      "uk": "Кореспондентка «Суспільне Донбас», яка 5 грудня 2026 року потрапила під атаку російського дрона в Слов'янську.",
+      "en": "Suspilne Donbas correspondent who came under a Russian drone attack in Sloviansk on 5 December 2026."
     }
   },
   {

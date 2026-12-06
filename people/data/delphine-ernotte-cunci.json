@@ -1,0 +1,50 @@
+{
+  "slug": "delphine-ernotte-cunci",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Дельфін Ернотт Кунсі",
+    "en": "Delphine Ernotte Cunci"
+  },
+  "sort": {
+    "uk": "Ернотт Кунсі Дельфін",
+    "en": "Ernotte Cunci Delphine"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "президентка Європейської мовної спілки (EBU), керівниця France Télévisions",
+    "en": "President of the European Broadcasting Union (EBU), head of France Télévisions"
+  },
+  "summary": {
+    "uk": "Президентка Європейської мовної спілки й керівниця французької суспільної телекомпанії France Télévisions.",
+    "en": "President of the European Broadcasting Union and head of the French public broadcaster France Télévisions."
+  },
+  "bio": {
+    "uk": "Дельфін Ернотт Кунсі — президентка Європейської мовної спілки (EBU), яка об'єднує суспільних мовників, і керівниця французької суспільної телекомпанії France Télévisions. У червні 2026 року на Генеральній асамблеї EBU в Празі її переобрали президенткою. У грудні 2026 року, після переобрання дев'ятьох членів Виконавчої ради, зокрема голови правління Суспільного Миколи Чернотицького, вона наголосила, що через тиск на суспільні медіа солідарність і співпраця між членами спілки особливо важливі (EBU).",
+    "en": "Delphine Ernotte Cunci is President of the European Broadcasting Union (EBU), the alliance of public service media, and head of the French public broadcaster France Télévisions. She was re-elected EBU President at the General Assembly in Prague in June 2026. In December 2026, after nine Executive Board members were re-elected, including Suspilne's CEO Mykola Chernotytskyi, she stressed that solidarity and collaboration among members matter more than ever given the pressure on public service media (EBU)."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Європейська мовна спілка (EBU)"
+    ],
+    [
+      "Медіа",
+      "France Télévisions"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Cunci"
+    ]
+  },
+  "sources": [
+    {
+      "title": "EBU: EBU Executive Board re-elected for 2027–2028, 04.12.2026",
+      "url": "https://www.ebu.ch/news/2026/12/ebu-executive-board-re-elected-for-2027-2028"
+    }
+  ],
+  "updated": "2026-12-06"
+}

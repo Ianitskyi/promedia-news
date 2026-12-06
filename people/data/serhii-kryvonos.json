@@ -1,0 +1,54 @@
+{
+  "slug": "serhii-kryvonos",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Сергій Кривонос",
+    "en": "Serhii Kryvonos"
+  },
+  "sort": {
+    "uk": "Кривонос Сергій",
+    "en": "Kryvonos Serhii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишній редактор газети «Новини Сватівщини», заочно засуджений за колабораційну діяльність",
+    "en": "former editor of the Novyny Svativshchyny newspaper, convicted in absentia of collaboration"
+  },
+  "summary": {
+    "uk": "Ексредактор районної газети з Луганщини; за даними ІМІ та прокуратури, після окупації очолив окупаційну газету. Двічі заочно засуджений в Україні.",
+    "en": "Former editor of a district newspaper in Luhansk region who, according to IMI and prosecutors, went on to head an occupation newspaper. Convicted twice in absentia in Ukraine."
+  },
+  "bio": {
+    "uk": "Сергій Кривонос — колишній редактор районної газети «Новини Сватівщини» (Луганська область). За даними ІМІ та прокуратури, у серпні 2022 року він добровільно очолив окупаційну газету «Сватовский вестник», підпорядковану «Луганьмедіа». У січні 2024 року суд заочно засудив його до п'яти років позбавлення волі з конфіскацією майна за зазіхання на територіальну цілісність України (заклики до участі в псевдореферендумі). У листопаді 2025 року Корольовський районний суд Житомира заочно призначив йому 12 років позбавлення волі з конфіскацією майна та забороною обіймати посади в органах влади на 12 років за колабораційну діяльність; тоді цей вирок, за даними ІМІ, ще не набрав законної сили. 2026 року російськомовний літературний конкурс «Лучшая книга года» в Берліні відзначив його дипломом, записавши автором з Росії (ІМІ).",
+    "en": "Serhii Kryvonos is a former editor of the district newspaper Novyny Svativshchyny in Luhansk region. According to IMI and prosecutors, in August 2022 he voluntarily took charge of the occupation newspaper Svatovsky Vestnik, run by Luganmedia. In January 2024 a court sentenced him in absentia to five years in prison with confiscation of property for encroaching on Ukraine's territorial integrity (calls to take part in a sham referendum). In November 2025 the Korolovskyi District Court in Zhytomyr sentenced him in absentia to 12 years in prison with confiscation of property and a 12-year ban on holding public office for collaboration; according to IMI, that verdict had not yet entered into force at the time. In 2026 a Russian-language literary contest in Berlin, 'Best Book of the Year', awarded him a diploma listing him as an author from Russia (IMI)."
+  },
+  "facts": [
+    [
+      "Регіон",
+      "Луганська область"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Kryvonos"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ІМІ: Засудженого в Україні ексредактора зі Сватового нагородив конкурс російськомовної літератури в Німеччині, 04.12.2026",
+      "url": "https://imi.org.ua/news/zasudzhenogo-v-ukrayini-eksredaktora-zi-svatovogo-nagorodyv-konkurs-rosiyskomovnoyi-literatury-v-nimechchyni"
+    },
+    {
+      "title": "Офіс генерального прокурора: вирок головному редактору окупаційної газети з Луганщини, 2024",
+      "url": "https://www.gp.gov.ua/ua/posts/golovnogo-redaktora-okupaciinoyi-gazeti-z-luganshhini-zasudzeno-do-5-rokiv-pozbavlennya-voli-za-publicni-zakliki-brati-ucast-u-psevdoreferendumi"
+    },
+    {
+      "title": "ІМІ: Суд заочно засудив ексредактора з Луганщини до 12 років ув'язнення, листопад 2025",
+      "url": "https://imi.org.ua/news/sud-zaochno-zasudyv-eksredaktora-z-luganshchyny-do-12-rokiv-uvyaznennya-za-spivpratsyu-z-okupantamy"
+    }
+  ],
+  "updated": "2026-12-06"
+}

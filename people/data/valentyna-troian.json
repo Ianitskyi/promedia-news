@@ -1,0 +1,54 @@
+{
+  "slug": "valentyna-troian",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Валентина Троян",
+    "en": "Valentyna Troian"
+  },
+  "sort": {
+    "uk": "Троян Валентина",
+    "en": "Troian Valentyna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "представниця Інституту масової інформації в Луганській області",
+    "en": "representative of the Institute of Mass Information (IMI) in Luhansk region"
+  },
+  "summary": {
+    "uk": "Представниця ІМІ в Луганській області, моніторить окупаційні медіа й порушення свободи слова.",
+    "en": "IMI's representative in Luhansk region who monitors occupation media and press-freedom violations."
+  },
+  "bio": {
+    "uk": "Валентина Троян — представниця Інституту масової інформації (ІМІ) в Луганській області. Під час моніторингу окупаційних телеграм-каналів вона виявила, що російськомовний літературний конкурс у Берліні нагородив заочно засудженого за колабораційну діяльність ексредактора «Новин Сватівщини» Сергія Кривоноса (ІМІ, грудень 2026). Пише для ІМІ й новини про українські медіа, зокрема про переобрання Миколи Чернотицького до Виконавчої ради EBU.",
+    "en": "Valentyna Troian is the Institute of Mass Information's (IMI) representative in Luhansk region. While monitoring occupation Telegram channels she found that a Russian-language literary contest in Berlin had awarded Serhii Kryvonos, a former editor of Novyny Svativshchyny convicted in absentia of collaboration (IMI, December 2026). She also writes news about Ukrainian media for IMI, including the re-election of Mykola Chernotytskyi to the EBU Executive Board."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Інститут масової інформації"
+    ],
+    [
+      "Регіон",
+      "Луганська область"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Troian"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ІМІ: Засудженого в Україні ексредактора зі Сватового нагородив конкурс російськомовної літератури в Німеччині, 04.12.2026",
+      "url": "https://imi.org.ua/news/zasudzhenogo-v-ukrayini-eksredaktora-zi-svatovogo-nagorodyv-konkurs-rosiyskomovnoyi-literatury-v-nimechchyni"
+    },
+    {
+      "title": "ІМІ: Миколу Чернотицького вчетверте обрали до Виконавчої ради EBU, 04.12.2026",
+      "url": "https://imi.org.ua/news/mykolu-chernotytskogo-vchetverte-obraly-do-vykonavchoyi-rady-yevropeyskoyi-movnoyi-spilky"
+    }
+  ],
+  "updated": "2026-12-06"
+}

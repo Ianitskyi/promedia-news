@@ -1,0 +1,46 @@
+{
+  "slug": "anastasiia-dashko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Анастасія Дашко",
+    "en": "Anastasiia Dashko"
+  },
+  "sort": {
+    "uk": "Дашко Анастасія",
+    "en": "Dashko Anastasiia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "кореспондентка «Суспільне Донбас»",
+    "en": "correspondent for Suspilne Donbas"
+  },
+  "summary": {
+    "uk": "Кореспондентка «Суспільне Донбас»; 5 грудня 2026 року її знімальна група потрапила під атаку російського дрона в Слов'янську.",
+    "en": "Suspilne Donbas correspondent whose crew came under a Russian drone attack in Sloviansk on 5 December 2026."
+  },
+  "bio": {
+    "uk": "Анастасія Дашко — кореспондентка «Суспільне Донбас». 5 грудня 2026 року її знімальна група знімала в Слов'янську сюжет про вшанування пам'яті керівника пошукового загону «Плацдарм» Олексія Юкова, коли російський дрон атакував автомобіль групи. Ніхто не постраждав, повідомив ІМІ. 27 листопада 2026 року та сама група вже переривала роботу в Слов'янську через російський дрон.",
+    "en": "Anastasiia Dashko is a correspondent for Suspilne Donbas. On 5 December 2026 her crew was filming a memorial for Oleksii Yukov, head of the Platsdarm search team, in Sloviansk when a Russian drone attacked the crew's car. No one was hurt, IMI reported. On 27 November 2026 the same crew had already had to stop work in Sloviansk because of a Russian drone."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Суспільне Донбас"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Dashko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ІМІ: У Слов'янську російський дрон атакував авто знімальної групи «Суспільне Донбас», 05.12.2026",
+      "url": "https://imi.org.ua/news/u-slovyansku-rosijskyj-dron-atakuvav-avto-znimalnoyi-grupy-suspilne-donbas"
+    }
+  ],
+  "updated": "2026-12-06"
+}

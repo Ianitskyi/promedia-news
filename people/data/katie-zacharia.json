@@ -1,0 +1,50 @@
+{
+  "slug": "katie-zacharia",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Кеті Захарія",
+    "en": "Katie Zacharia"
+  },
+  "sort": {
+    "uk": "Захарія Кеті",
+    "en": "Zacharia Katie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишня прессекретарка Білого дому (жовтень 2026)",
+    "en": "former White House press secretary (October 2026)"
+  },
+  "summary": {
+    "uk": "Прессекретарка Білого дому, яка пропрацювала на посаді менше тижня в жовтні 2026 року.",
+    "en": "White House press secretary who served less than a week in October 2026."
+  },
+  "bio": {
+    "uk": "Кеті Захарія змінила Керолайн Левітт на посаді прессекретарки Білого дому, але пропрацювала менше тижня: у середині жовтня 2026 року вона пішла, за даними Fox News, на вимогу президента. CBS News пише, що її критикували за роботу на брифінгах. Посада залишалася вакантною до призначення Майкла Волтца в грудні 2026 року.",
+    "en": "Katie Zacharia succeeded Karoline Leavitt as White House press secretary but served less than a week: in mid-October 2026 she left, according to Fox News at the president's urging. CBS News reported she had been criticised for her briefing-room performance. The post remained vacant until Michael Waltz was named in December 2026."
+  },
+  "facts": [
+    [
+      "Країна",
+      "США"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Zacharia"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CBS News: Trump names Mike Waltz as White House press secretary, 05.12.2026",
+      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+      "title": "Fox News: Trump taps UN Ambassador Mike Waltz for White House press secretary role, 04.12.2026",
+      "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+    }
+  ],
+  "updated": "2026-12-06"
+}

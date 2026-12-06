@@ -1,0 +1,50 @@
+{
+  "slug": "karoline-leavitt",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Керолайн Левітт",
+    "en": "Karoline Leavitt"
+  },
+  "sort": {
+    "uk": "Левітт Керолайн",
+    "en": "Leavitt Karoline"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишня прессекретарка Білого дому",
+    "en": "former White House press secretary"
+  },
+  "summary": {
+    "uk": "Прессекретарка Білого дому в другому терміні Дональда Трампа; пішла з посади в серпні 2026 року.",
+    "en": "White House press secretary in Donald Trump's second term; left the post in August 2026."
+  },
+  "bio": {
+    "uk": "Керолайн Левітт — прессекретарка Білого дому в другій адміністрації Дональда Трампа. Наприкінці серпня 2026 року, невдовзі після повернення з декретної відпустки, пішла з посади, пояснивши це бажанням більше часу проводити з родиною (Fox News, CBS News). У грудні 2026 року привітала призначення свого наступника Майкла Волтца.",
+    "en": "Karoline Leavitt was White House press secretary in Donald Trump's second administration. In late August 2026, shortly after returning from maternity leave, she stepped down, saying she wanted to spend more time with her family (Fox News, CBS News). In December 2026 she welcomed the appointment of Michael Waltz to the post."
+  },
+  "facts": [
+    [
+      "Країна",
+      "США"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Leavitt"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CBS News: Trump names Mike Waltz as White House press secretary, 05.12.2026",
+      "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
+    },
+    {
+      "title": "Fox News: Trump taps UN Ambassador Mike Waltz for White House press secretary role, 04.12.2026",
+      "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
+    }
+  ],
+  "updated": "2026-12-06"
+}

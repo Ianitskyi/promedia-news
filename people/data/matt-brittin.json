@@ -1,0 +1,46 @@
+{
+  "slug": "matt-brittin",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Метт Бріттін",
+    "en": "Matt Brittin"
+  },
+  "sort": {
+    "uk": "Бріттін Метт",
+    "en": "Brittin Matt"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "генеральний директор BBC",
+    "en": "Director-General of the BBC"
+  },
+  "summary": {
+    "uk": "Генеральний директор BBC; у грудні 2026 року застеріг, що збереження нинішньої моделі фінансування загрожує суспільному мовленню «спіраллю занепаду».",
+    "en": "Director-General of the BBC who warned in December 2026 that keeping the current funding model risked a 'spiral of decline' for public service broadcasting."
+  },
+  "bio": {
+    "uk": "Метт Бріттін — генеральний директор британської суспільної мовниці BBC. 4 грудня 2026 року, коли Державний департамент США виступив проти можливого поширення ліцензійного збору BBC на користувачів стримінгових сервісів, пан Метт в інтерв'ю радіо BBC сказав, що збереження нинішньої моделі загрожує суспільному мовленню «спіраллю занепаду», і визнав, що поширення збору на стримінги «не завжди популярне» (Reuters).",
+    "en": "Matt Brittin is Director-General of the BBC, the UK's public service broadcaster. On 4 December 2026, after the US State Department opposed a possible extension of the BBC licence fee to streaming users, he told BBC radio that keeping the current model risked a 'spiral of decline' in public service broadcasting and acknowledged that extending the fee to streaming services was 'not always popular' (Reuters)."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "BBC"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Brittin"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Reuters (через The Star): US warns Britain not to extend BBC TV licence to streaming users, 04.12.2026",
+      "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users"
+    }
+  ],
+  "updated": "2026-12-06"
+}

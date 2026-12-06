@@ -1,0 +1,46 @@
+{
+  "slug": "yuliia-pidhola",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Юлія Підгола",
+    "en": "Yuliia Pidhola"
+  },
+  "sort": {
+    "uk": "Підгола Юлія",
+    "en": "Pidhola Yuliia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "кореспондентка «Суспільне Донбас»",
+    "en": "correspondent for Suspilne Donbas"
+  },
+  "summary": {
+    "uk": "Кореспондентка «Суспільне Донбас», яка 5 грудня 2026 року потрапила під атаку російського дрона в Слов'янську.",
+    "en": "Suspilne Donbas correspondent who came under a Russian drone attack in Sloviansk on 5 December 2026."
+  },
+  "bio": {
+    "uk": "Юлія Підгола — кореспондентка регіональної філії Суспільного «Суспільне Донбас». 5 грудня 2026 року під час знімання сюжету на кладовищі в Слов'янську російський дрон скинув боєприпас біля автомобіля знімальної групи; уламки пробили лобове скло й пасажирське сидіння, на якому, за її словами, вона збиралася сидіти. Ніхто з групи не постраждав, повідомив ІМІ.",
+    "en": "Yuliia Pidhola is a correspondent for Suspilne Donbas, a regional branch of Ukraine's public broadcaster. On 5 December 2026, while the crew was filming at a cemetery in Sloviansk, a Russian drone dropped a munition near their car; fragments pierced the windscreen and the front passenger seat where, she said, she had planned to sit. No one was hurt, IMI reported."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Суспільне Донбас"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Pidhola"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ІМІ: У Слов'янську російський дрон атакував авто знімальної групи «Суспільне Донбас», 05.12.2026",
+      "url": "https://imi.org.ua/news/u-slovyansku-rosijskyj-dron-atakuvav-avto-znimalnoyi-grupy-suspilne-donbas"
+    }
+  ],
+  "updated": "2026-12-06"
+}

@@ -1,0 +1,46 @@
+{
+  "slug": "olha-milashych",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ольга Мілашич",
+    "en": "Olha Milashych"
+  },
+  "sort": {
+    "uk": "Мілашич Ольга",
+    "en": "Milashych Olha"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "операторка «Суспільне Донбас»",
+    "en": "camera operator for Suspilne Donbas"
+  },
+  "summary": {
+    "uk": "Операторка «Суспільне Донбас»; 5 грудня 2026 року її знімальна група потрапила під атаку російського дрона в Слов'янську.",
+    "en": "Suspilne Donbas camera operator whose crew came under a Russian drone attack in Sloviansk on 5 December 2026."
+  },
+  "bio": {
+    "uk": "Ольга Мілашич — операторка «Суспільне Донбас». 5 грудня 2026 року вона працювала разом із кореспондентками Анастасією Дашко та Юлією Підголою в Слов'янську, коли російський дрон атакував автомобіль знімальної групи. Ніхто не постраждав, повідомив ІМІ.",
+    "en": "Olha Milashych is a camera operator for Suspilne Donbas. On 5 December 2026 she was working in Sloviansk with correspondents Anastasiia Dashko and Yuliia Pidhola when a Russian drone attacked the crew's car. No one was hurt, IMI reported."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Суспільне Донбас"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Milashych"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ІМІ: У Слов'янську російський дрон атакував авто знімальної групи «Суспільне Донбас», 05.12.2026",
+      "url": "https://imi.org.ua/news/u-slovyansku-rosijskyj-dron-atakuvav-avto-znimalnoyi-grupy-suspilne-donbas"
+    }
+  ],
+  "updated": "2026-12-06"
+}
