@@ -86,7 +86,7 @@ header h1{font:700 clamp(28px,6.6vw,42px)/1.05 "Cormorant SC",Georgia,serif;marg
 .eng .ry{stroke:#e2c27a;stroke-width:.6;opacity:.55}.eng .st{fill:#f1e0b2}
 .eng .lt{font:600 15px "Cormorant SC",serif;fill:#f1e0b2}.eng .tiny{font:800 4.6px Manrope,sans-serif;fill:#b8423a}
 .eng .lv{font:800 15px Manrope,sans-serif;fill:#b8423a;letter-spacing:1px}.eng .air{font:800 12px Manrope,sans-serif;fill:#e05a4f;letter-spacing:1px}
-.eng .bk{font:800 11px Manrope,sans-serif;fill:#fff;letter-spacing:.8px}.eng .z{font:600 14px "Cormorant Garamond",serif;fill:#f1e0b2}
+.eng .bk{font:800 11px Manrope,sans-serif;fill:#fff;letter-spacing:.8px}.eng .bk2{font:800 6.4px Manrope,sans-serif;fill:#fff}.eng .tab{font:700 6px "Cormorant SC",serif;fill:#0b1230}.eng .cap{font:700 7.6px "Cormorant Garamond",serif;fill:#f1e0b2;font-style:italic}.eng .z{font:600 14px "Cormorant Garamond",serif;fill:#f1e0b2}
 </style>
 <main class="stage">
   <div class="deck" role="button" tabindex="-1" aria-label="Колода">
@@ -219,7 +219,7 @@ const used=new Set();let cur=null,busy=false,L='uk';
 const ARCH='M0 256V100A100 100 0 0 1 200 100V256Z';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function frame(n,name,art){
-  const fs=Math.min(21,215/(name.length*.62));
+  const fs=Math.min(21,196/(name.length*.64));
   return `<rect width="260" height="440" fill="#0b1230"/><rect width="260" height="440" fill="url(#dotsE)"/>
   <rect x="9" y="9" width="242" height="422" rx="9" fill="none" stroke="#e2c27a" stroke-width="1.4"/><rect x="14" y="14" width="232" height="412" rx="6" fill="none" stroke="#e2c27a" stroke-width=".6"/>
   ${[[22,22],[238,22],[22,418],[238,418]].map(([x,y])=>`<path fill="#e2c27a" d="M${x} ${y-7}Q${x} ${y} ${x+7} ${y}Q${x} ${y} ${x} ${y+7}Q${x} ${y} ${x-7} ${y}Q${x} ${y} ${x} ${y-7}Z"/>`).join('')}

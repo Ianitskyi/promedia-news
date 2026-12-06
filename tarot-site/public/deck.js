@@ -46,70 +46,90 @@ const corners=(a,b,c,d)=>`${cloud(34,82,.7)}${cloud(166,82,.7)}${cloud(30,224,.7
 const SKY1=[[22,22,2.8],[178,26,3.2],[150,70,1.8],[40,78,2.2],[14,130,1.8],[188,132,2]];
 
 const ART=[
-/*0 Стажер*/()=>`${sky([[30,30,2.4],[70,16,1.6],[120,40,1.8],[16,90,1.6]])}
-  ${rays(158,46,22,58,30)}<circle class="f3" cx="158" cy="46" r="18"/><circle class="o" cx="158" cy="46" r="13" stroke-width=".7"/>
+/*0 Стажер — алюзія: К. Д. Фрідріх, «Мандрівник над морем туману» (1818)*/()=>`${sky([[24,20,2.2],[66,12,1.6],[176,90,1.6]])}
+  ${rays(156,48,20,60,32)}<circle class="f3" cx="156" cy="48" r="16"/><circle class="o" cx="156" cy="48" r="11" stroke-width=".7"/>
+  <path class="sh" d="M0 150L22 128L40 142L66 112L90 144L118 120L140 140L168 116L200 138V180H0Z" opacity=".8"/>
+  <path class="f1" d="M0 156Q16 146 34 152T70 150T108 156T146 148T182 154T200 150V196H0Z" opacity=".92"/>
+  <path class="o" d="M8 164q14-5 28 0M60 160q16-5 32 0M120 162q18-5 36 0M24 178q20-6 40 0M100 176q20-6 40 0M150 184q16-5 32 0" stroke-width=".7"/>
+  <path class="f1" d="M0 186Q30 176 60 184T120 182T200 186V214H0Z" opacity=".75"/>
+  <path class="sh" d="M28 256L62 214L80 206L90 194L104 192L116 204L138 214L168 256Z"/>
+  <path class="o" d="M70 230l10-8M120 222l8 10M96 210l-4 14" stroke-width=".7"/>
+  <g transform="translate(100 178)">
+    <path class="o" d="M-4 14L-7 30M4 14L6 30" stroke-width="3"/>
+    <path class="dk" d="M-10 -24Q-17 -20 -17 -4L-19 16Q-9 22 0 20Q9 22 19 16L17 -4Q17 -20 10 -24Z"/>
+    <path class="o" d="M-12 0q12 5 24 0" stroke-width=".7"/>
+    <rect class="f2" x="-9" y="-22" width="18" height="20" rx="3"/><rect class="f1" x="-7" y="-14" width="14" height="6"/><text x="0" y="-9.6" text-anchor="middle" class="tiny">PRESS</text>
+    <circle class="dk" cx="0" cy="-32" r="8"/><path class="f1" d="M-6 -36Q0 -42 6 -36Q4 -40 0 -40Q-4 -40 -6 -36Z"/>
+    <path class="o" d="M16 -2L30 30" stroke-width="1.6"/>${I.cam(36,-10,.42,-10)}
+  </g>`,
+/*I Репортер — алюзія: статуя Свободи (1886): ручка замість смолоскипа, блокнот «2027» замість скрижалі*/()=>`${sky(SKY1)}
+  ${inf(56,34,.7)}
+  ${rays(132,30,12,50,28)}
+  <g transform="translate(100 150)">
+    <path class="f1" d="M10 -38L24 -100L32 -98L22 -36Z"/><circle class="f1" cx="28" cy="-102" r="5"/>
+    ${I.pen(30,-128,.55)}
+    <path class="f2" d="M-12 -40Q-24 -34 -24 -10L-28 44H28L22 -10Q20 -34 10 -40Z"/>
+    <path class="o" d="M-18 -20Q-4 -10 16 -30M-22 6Q0 14 20 -4M-24 30Q0 38 24 24" stroke-width=".8"/>
+    <path class="f1" d="M-22 -30L-36 -6L-30 -2L-16 -22Z"/>
+    <g transform="translate(-34 -6) rotate(-12)"><rect class="f1" x="-9" y="-14" width="18" height="24"/><text x="0" y="1" text-anchor="middle" class="tab">2027</text></g>
+    <path class="f1" d="M-6 -40Q0 -36 6 -40V-46H-6Z"/><circle class="f1" cx="0" cy="-54" r="9"/>
+    ${[...Array(7)].map((_,k)=>{const a=(-160+k*23.3)*Math.PI/180;return `<path class="f3" d="M${R2(Math.cos(a)*8)} ${R2(-54+Math.sin(a)*8)}L${R2(Math.cos(a)*20)} ${R2(-54+Math.sin(a)*20)}L${R2(Math.cos(a+.12)*8)} ${R2(-54+Math.sin(a+.12)*8)}Z"/>`}).join('')}
+  </g>
+  <path class="f2" d="M50 194H150V204H50Z"/><path class="sh" d="M56 204H144V256H56Z"/><path class="o" d="M64 216H136M64 244H136" stroke-width=".7"/>
+  ${I.cup(26,232,.7)}${I.mic(170,226,.7)}${I.cam(22,196,.5)}${I.quill(178,192,.6,10)}`,
+/*II Телеведуча — алюзія: Леонардо, «Мона Ліза» (1503–1519): складені руки, звивиста дорога й річка позаду; колони B і J — від Верховної Жриці*/()=>`${sky([[100,10,2.2],[64,22,1.4],[136,22,1.4]])}
+  <path class="sh" d="M30 128Q50 110 70 124T100 112T130 124T170 110V150H30Z" opacity=".8"/>
+  <path class="wt" d="M40 150Q60 140 52 132Q46 124 66 120" stroke-width=".8"/>
+  <path class="o" d="M150 150Q136 140 150 130T140 114" stroke-width="2" stroke-dasharray="4 3"/>
+  ${pillar(10,24,'dk','B')}${pillar(166,24,'f1','J')}
+  <path class="f2" d="M52 256L58 176Q62 150 100 146Q138 150 142 176L148 256Z"/>
+  <path class="o" d="M70 172Q100 190 130 172M66 200q34 16 68 0" stroke-width=".7"/>
+  <path class="dk" d="M74 152Q70 112 84 92Q100 76 116 92Q130 112 126 152Q118 146 116 130Q116 100 100 98Q84 100 84 130Q82 146 74 152Z"/>
+  <ellipse class="f1" cx="100" cy="114" rx="14" ry="18"/>
+  <path class="o" d="M94 112h3M103 112h3M96 124q4 3 8 0" stroke-width="1"/>
+  <path class="f1" d="M92 132h16v12H92Z"/>
+  <path class="f1" d="M68 214Q84 202 104 210Q124 204 136 214Q120 226 100 222Q80 226 68 214Z"/><path class="o" d="M84 208q6 6 2 12M118 208q-6 6-2 12" stroke-width=".7"/>
+  <circle class="f3" cx="112" cy="160" r="2.6"/><path class="o" d="M112 162q8 20 -4 46" stroke-width=".7"/>
+  <path class="f3" d="M88 72a12 12 0 0 0 24 0a9 9 0 0 1-24 0z"/>`,
+/*III Головна редакторка — алюзія: Боттічеллі, «Народження Венери» (1485): мушля, хвилі, вітер; замість квітів падають лайки*/()=>`
+  ${[...Array(12)].map((_,i)=>{const a=(200+i*140/11)*Math.PI/180;return spk(R2(100+Math.cos(a)*48),R2(70+Math.sin(a)*40),3.2)}).join('')}
+  ${cloud(24,116,.6)}<path class="o" d="M40 112q14 2 26 10M40 120q14 4 24 12M38 128q12 4 20 12" stroke-width=".9" stroke-dasharray="3 3"/>
+  ${I.heart(40,62,.7)}${I.heart(160,70,.6)}${I.heart(150,112,.55)}${I.heart(30,130,.5)}
+  ${water(214)}
+  ${(()=>{const n=11,pts=[...Array(n)].map((_,k)=>{const a=Math.PI*(1-k/(n-1));return [100+Math.cos(a)*58,236-Math.sin(a)*40]});let d=`M100 240L${R2(pts[0][0])} ${R2(pts[0][1])}`;for(let k=1;k<n;k++){const [x0,y0]=pts[k-1],[x1,y1]=pts[k],mx=(x0+x1)/2,my=(y0+y1)/2,dx=mx-100,dy=my-240,L=Math.hypot(dx,dy);d+=`Q${R2(mx+dx/L*7)} ${R2(my+dy/L*7)} ${R2(x1)} ${R2(y1)}`}d+='Z';return `<path class="f3" d="${d}"/>`+pts.slice(1,-1).map(([x,y])=>`<path d="M100 240L${R2(x)} ${R2(y)}" stroke="#7a5418" stroke-width="1" fill="none"/>`).join('')})()}<path class="f3" d="M92 238h16l-3 10h-10z"/>
+  <g transform="translate(100 196)">
+    <path class="f1" d="M-11 -76Q-20 -70 -18 -40Q-16 -16 -10 0H10Q16 -16 18 -40Q20 -70 11 -76Z"/>
+    <path class="o" d="M-8 -50q8 6 16 0M-6 -26q6 4 12 0" stroke-width=".7"/>
+    <path class="f3" d="M-10 -96Q-30 -90 -28 -60Q-26 -36 -16 -20Q-20 -50 -12 -70Q-4 -84 10 -90Z"/><path class="o" d="M-24 -84q-4 20 2 40M-18 -90q-6 24 2 50" stroke-width=".6"/>
+    <circle class="f1" cx="0" cy="-90" r="9"/>
+    ${I.redpen(16,-58,.8,25)}
+  </g>`,
+/*IV CEO медіа — алюзія: Енгр, «Наполеон на імператорському троні» (1806): фронтальна поза, круглий спинник, лаврова гілка*/()=>`${sky([[24,20,2.4],[176,22,2.6]])}
   ${mounts}
-  <path class="sh" d="M0 256V166Q20 160 44 168Q70 172 86 190L98 256Z"/><path class="o" d="M10 182Q30 178 48 186M20 204Q44 200 62 210" stroke-width=".7"/>
-  ${fig(110,186,1,{hair:true})}
-  <path class="o" stroke-width="1.6" d="M118 160L160 112"/>${I.cam(166,108,.52,-12)}
-  <rect class="f1" x="102" y="164" width="16" height="10" rx="1.5"/><text x="110" y="171.5" text-anchor="middle" class="tiny">PRESS</text><path class="o" d="M104 164L110 152 116 164" stroke-width=".6"/>
-  ${spk(88,150,5)}<path class="o" d="M90 160L100 168" stroke-width=".8"/>
-  ${I.quill(70,220,.4,-60)}`,
-/*I Репортер*/()=>`${sky(SKY1)}
-  ${inf(100,28)}
-  ${rays(100,108,34,96,32)}
-  ${I.pen(100,104,1)}
-  <path class="f2" d="M4 194H196V203H4Z"/><path class="sh" d="M10 203H190V240H10Z"/><path class="o" d="M10 240q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0q8 8 16 0" stroke-width=".8"/>
-  ${I.cup(40,182,.9)}
-  ${I.mic(86,174,.85)}
-  ${I.cam(146,178,.85)}
-  <path class="sh" d="M174 194h18l-2-12h-14z"/>${I.quill(184,158,.9,8)}
-  <path class="f1" d="M54 194l6-6h22l-2 6z"/>`,
-/*II Телеведуча*/()=>`${sky([[100,14,2.4],[60,24,1.6],[140,24,1.6]])}
-  <path class="f2" d="M34 60H166V230H34Z" opacity=".85"/>
-  ${[50,70,90,110,130,150].map((x,i)=>[80,110,140,170,200].map((y,j)=>`<rect class="scr" x="${x-6}" y="${y-5+(i%2)*8}" width="12" height="9" rx="1"/>`).join('')).join('')}
-  ${pillar(16,26,'dk','B')}${pillar(158,26,'f1','J')}
-  <g transform="translate(100 0)"><circle class="f1" cx="0" cy="58" r="8"/><path class="f3" d="M-16 58a12 12 0 0 1 10-12a9 9 0 0 0 0 24a12 12 0 0 1-10-12zM16 58a12 12 0 0 0-10-12a9 9 0 0 1 0 24a12 12 0 0 0 10-12z"/></g>
-  ${fig(100,150,1.15,{hair:true,robe:'f1',cape:true})}
-  ${I.mic(122,150,.6,15)}
-  <path class="f3" d="M70 236a30 12 0 0 0 60 0a24 8 0 0 1-60 0z"/>
-  <path class="f2" d="M40 248H160V256H40Z"/>`,
-/*III Головна редакторка*/()=>`
-  ${[...Array(12)].map((_,i)=>{const a=(200+i*140/11)*Math.PI/180;return spk(R2(100+Math.cos(a)*44),R2(76+Math.sin(a)*44),3.4)}).join('')}
-  
-  <path class="f2" d="M56 228V120Q56 102 74 102H126Q144 102 144 120V228Z"/>
-  ${fig(100,190,1.1,{hair:true,robe:'f1'})}
-  <path class="o" d="M80 200H120" stroke-width=".8"/>
-  <g transform="translate(150 196)"><path class="f3" d="M-16 -20H16V6Q16 20 0 26Q-16 20 -16 6Z"/>${I.heart(0,0,1.2)}</g>
-  ${[...Array(5)].map((_,i)=>`<ellipse class="f3" cx="38" cy="${230-i*6}" rx="14" ry="4"/>`).join('')}<ellipse class="f3" cx="22" cy="236" rx="12" ry="4"/>
-  ${[18,34,166,182,150].map((x,i)=>I.quill(x,236,.55,(i%2?8:-8))).join('')}
-  ${ground(240)}`,
-/*IV CEO медіа*/()=>`${sky([[24,20,2.4],[176,22,2.6]])}
-  ${mounts}
-  <path class="f2" d="M34 244V84Q34 64 54 64H146Q166 64 166 84V244Z"/><path class="o" d="M44 100H156M44 230H156" stroke-width=".7"/>
-  <g class="o" stroke-width="1.6"><path d="M54 70c-18 0-18 26 0 26c10 0 10-14 0-14"/><path d="M146 70c18 0 18 26 0 26c-10 0-10-14 0-14"/></g>
-  ${fig(100,190,1.15,{robe:'f1'})}
-  ${I.redpen(76,150,1.2,-10)}
-  <g transform="translate(124 156)"><circle class="f3" r="9"/><path class="o" d="M-9 0H9M0 -9Q5 0 0 9Q-5 0 0 -9" stroke-width=".7"/></g>
-  ${I.paper(150,226,.7,10)}${I.paper(52,228,.6,-12)}
-  <path class="o" d="M140 222q6-4 12 0t12 0" stroke="#c0392b" stroke-width="1.4"/>`,
+  <circle class="f3" cx="100" cy="118" r="62"/><circle class="dk" cx="100" cy="118" r="54"/>${[...Array(24)].map((_,k)=>{const a=k*15*Math.PI/180;return `<circle class="f3" cx="${R2(100+Math.cos(a)*58)}" cy="${R2(118+Math.sin(a)*58)}" r="1.8"/>`}).join('')}
+  <path class="f2" d="M38 248V150Q38 134 54 134H146Q162 134 162 150V248Z"/>
+  <g class="o" stroke-width="1.6"><path d="M50 140c-16 0-16 24 0 24c10 0 10-14 0-14"/><path d="M150 140c16 0 16 24 0 24c-10 0-10-14 0-14"/></g>
+  ${fig(100,196,1.2,{robe:'f1'})}
+  ${[...Array(7)].map((_,k)=>`<ellipse class="lf" cx="${R2(86+k*4.7)}" cy="${R2(136-Math.sin(k/6*Math.PI)*6)}" rx="2.4" ry="4.6" transform="rotate(${-60+k*20} ${R2(86+k*4.7)} ${R2(136-Math.sin(k/6*Math.PI)*6)})"/>`).join('')}
+  ${I.redpen(74,160,1.3,-8)}
+  <g transform="translate(126 170)"><circle class="f3" r="9"/><path class="o" d="M-9 0H9M0 -9Q5 0 0 9Q-5 0 0 -9" stroke-width=".7"/></g>
+  ${I.paper(160,230,.7,10)}${I.paper(42,232,.6,-12)}`,
 /*V Телевежа*/()=>`${sky(SKY1)}
   ${pillar(14,24,'f2')}${pillar(162,24,'f2')}
   ${I.tower(100,110,1.4)}
   ${g(100,226,1,0,`<g transform="rotate(35)"><circle class="f3" cx="0" cy="-34" r="7"/><path class="f3" d="M-2.5-27h5v40h-5zM2.5 6h7v5h-7z"/></g><g transform="rotate(-35)"><circle class="f1" cx="0" cy="-34" r="7"/><path class="f1" d="M-2.5-27h5v40h-5zM-2.5 6h-7v5h7z"/></g>`)}
   ${fig(52,236,.6)}${fig(148,236,.6)}
   <path class="f2" d="M40 248H160V256H40Z"/>`,
-/*VI Закохані в новини*/()=>`
-  ${rays(100,36,22,52,28)}<circle class="f3" cx="100" cy="36" r="18"/>
-  <path class="o" d="M80 36H60M120 36H140" stroke-width="2.4"/><rect class="f1" x="48" y="30" width="12" height="12"/><rect class="f1" x="140" y="30" width="12" height="12"/>
-  <path class="o" d="M100 58q-12 14 0 26q12 14 0 26" stroke-width=".8"/>
-  <path class="sh" d="M60 256L100 140L140 256Z" opacity=".8"/>
-  <path class="f2" d="M162 256V170"/><circle class="f2" cx="164" cy="150" r="26"/>${[0,1,2,3,4].map(i=>`<circle class="rd" cx="${150+i*7}" cy="${140+(i%2)*14}" r="3"/>`).join('')}<path class="o" d="M164 176V256" stroke-width="3"/>
-  ${fig(54,196,1,{hair:true,robe:'f1'})}${fig(142,196,1)}
-  ${I.paper(70,168,.55,12)}${I.phone(126,166,.8,-12)}
-  <path class="o" d="M46 150l-4-6M62 150l4-6M134 150l-4-6M150 150l4-6" stroke-width=".9"/>
-  ${spk(40,140,3)}${spk(158,138,3)}
-  ${ground(236)}`,
+/*VI Закохані в новини — алюзія: Клімт, «Поцілунок» (1908): спільний золотий плащ із візерунком, квітучий луг; читають одну газету*/()=>`
+  ${rays(100,30,16,40,24)}<circle class="f3" cx="100" cy="30" r="12"/><path class="o" d="M84 30H70M116 30H130" stroke-width="2"/><rect class="f1" x="62" y="25" width="9" height="10"/><rect class="f1" x="129" y="25" width="9" height="10"/>
+  <path class="f2" d="M0 216Q100 196 200 216V256H0Z"/>${[...Array(26)].map((_,k)=>`<circle class="${k%3?'f3':'rd'}" cx="${R2(6+k*7.4)}" cy="${R2(224+(k*37%22))}" r="2.4"/>`).join('')}
+  <path class="f3" d="M60 226Q50 150 70 96Q84 64 108 66Q136 70 142 110Q152 170 140 226Z"/>
+  ${[[72,110],[78,140],[70,170],[80,196],[90,124],[88,160]].map(([x,y])=>`<rect class="dk" x="${x}" y="${y}" width="9" height="16"/>`).join('')}
+  ${[[118,120],[128,146],[116,172],[130,196],[122,100]].map(([x,y])=>`<circle class="dk" cx="${x}" cy="${y}" r="6"/><circle class="f1" cx="${x}" cy="${y}" r="2.4"/>`).join('')}
+  <circle class="f1" cx="92" cy="80" r="11"/><path class="dk" d="M80 80Q80 64 94 66Q106 68 104 78Q96 70 84 82Z"/>
+  <circle class="f1" cx="112" cy="90" r="10"/><path class="f3" d="M102 90Q100 76 112 76Q124 78 122 88Q116 80 106 90Z"/>
+  ${I.paper(102,120,.9,-6)}
+  <path class="o" d="M98 72l-4-6M106 70l2-7M120 84l6-4" stroke-width=".9"/>`,
 /*VII ПТС*/()=>`
   <path class="o" d="M30 22H170" stroke-width="1.4"/>${[42,66,90,110,134,158].map(x=>star(x,34,6,6,.42,'f3')).join('')}<path class="o" d="M30 22q70 30 140 0" stroke-width=".7"/>
   <path class="sh" d="M0 150h20v-20h14v20h18v-30h16v30h70v-26h16v26h20v-18h14v18h12V200H0Z" opacity=".9"/>
@@ -127,38 +147,48 @@ const ART=[
   ${fig(50,196,1,{hair:true})}${I.heads(50,148,1.05)}
   <path class="o" d="M62 160Q80 150 90 132" stroke-width=".8" stroke-dasharray="2 3"/>
   ${ground(232)}`,
-/*IX Розслідувач*/()=>`${sky([[24,22,2.6],[176,18,3],[150,60,1.8],[40,74,2.2],[100,10,1.8],[188,96,2]])}
-  <path class="sh" d="M0 256V200L60 120L96 156L130 110L200 196V256Z"/><path class="o" d="M60 120L70 140M130 110L142 132" stroke-width=".8"/>
-  ${fig(104,150,1.05,{cape:true})}<path class="f2" d="M93 102Q104 86 115 102Q110 98 104 98Q98 98 93 102Z"/>
-  <path class="o" d="M136 86V210" stroke-width="2.6"/>
-  ${rays(70,98,18,40,16)}<path class="f3" d="M58 86h24l-3 24H61Z"/><path class="o" d="M70 86V76M64 76h12" stroke-width="1.2"/>${star(70,98,7,6,.5,'f1')}
-  <g transform="translate(148 222) rotate(-20)"><circle class="f1" r="10"/><circle class="scr" r="7"/><path class="o" d="M7 7L18 18" stroke-width="4"/></g>`,
-/*X Колесо Фортуни*/()=>`
+/*IX Розслідувач — алюзія: Діоген з ліхтарем удень шукає чесну людину; поруч його бочка*/()=>`
+  ${rays(160,40,18,52,28)}<circle class="f3" cx="160" cy="40" r="14"/>
+  ${[30,52,74].map(x=>`<path class="f1" d="M${x} 150V96h12v54z"/><path class="f1" d="M${x-3} 96h18v-6h-18z"/>`).join('')}<path class="f1" d="M24 90H96L60 72Z"/>
+  <path class="sh" d="M0 210Q100 198 200 210V256H0Z"/>
+  <g transform="translate(150 204) rotate(-8)"><ellipse class="f2" cx="0" cy="0" rx="34" ry="24"/><ellipse class="dk" cx="-30" cy="0" rx="6" ry="20"/><path class="o" d="M-18 -22v44M0 -24v48M18 -22v44" stroke-width=".8"/></g>
+  ${fig(96,186,1.1,{cape:true})}
+  <path class="f1" d="M88 152Q96 170 104 152Q100 160 96 160Q92 160 88 152Z"/>
+  <path class="o" d="M120 110V230" stroke-width="2.6"/>
+  ${rays(66,128,16,36,16)}<path class="f3" d="M56 118h20l-3 20H59Z"/><path class="o" d="M66 118V110M60 110h12M76 132L86 138" stroke-width="1.2"/>${star(66,128,6,6,.5,'f1')}
+  ${I.paper(40,226,.5,-14)}`,
+/*X Колесо Фортуни — алюзія: Майбрідж, «Кінь у русі» (1878): кадри скачущого коня на плівці навколо бобіни*/()=>`
   ${corners((x,y)=>I.cam(x,y,.42),(x,y)=>I.mic(x,y+4,.5),(x,y)=>I.quill(x,y,.45,-30),(x,y)=>I.laptop(x,y+2,.45))}
-  <circle class="f3" cx="100" cy="122" r="64"/><circle class="dk" cx="100" cy="122" r="58"/><circle class="f1" cx="100" cy="122" r="50"/>
-  ${[0,1,2,3,4].map(k=>{const a=k*72*Math.PI/180-Math.PI/2;return `<circle class="sh" cx="${R2(100+Math.cos(a)*28)}" cy="${R2(122+Math.sin(a)*28)}" r="13"/>`}).join('')}
-  <circle class="f3" cx="100" cy="122" r="8"/><circle class="dk" cx="100" cy="122" r="3"/>
-  ${[...Array(36)].map((_,k)=>{const a=k*10*Math.PI/180;return `<rect class="f1" x="${R2(100+Math.cos(a)*61-1.6)}" y="${R2(122+Math.sin(a)*61-1.6)}" width="3.2" height="3.2"/>`}).join('')}
-  <text x="100" y="54" text-anchor="middle" class="lt">T</text><text x="172" y="126" text-anchor="middle" class="lt">A</text><text x="100" y="200" text-anchor="middle" class="lt">R</text><text x="28" y="126" text-anchor="middle" class="lt">O</text>
-  <path class="o" d="M100 186q30 30 70 40" stroke-width="1"/><path class="o" d="M100 186q-30 30 -70 40" stroke-width="1"/>`,
-/*XI Фактчек*/()=>`
+  <circle class="dk" cx="100" cy="124" r="82" style="stroke:#e2c27a;stroke-width:1.2"/><circle class="dk" cx="100" cy="124" r="60" style="stroke:#e2c27a;stroke-width:1.2"/>
+  ${[...Array(10)].map((_,k)=>{const a=k*36;const rad=a*Math.PI/180,x=100+Math.cos(rad)*71,y=124+Math.sin(rad)*71;const legs=['M-6 3l-3 6M-2 3l1 6M5 3l3 6M8 2l4 5','M-6 3l-6 4M-2 3l-3 6M5 3l5 5M8 2l6 2','M-6 3l2 6M-2 3l-2 6M5 3l-2 6M8 2l-1 6','M-6 3l-7 1M-2 3l-6 3M5 3l7 3M8 2l7 0'][k%4];return `<g transform="translate(${R2(x)} ${R2(y)}) rotate(${a+90})"><rect class="f1" x="-14" y="-10" width="28" height="20"/><g transform="scale(.9)"><path class="dk" d="M-9 -2Q-8 -6 0 -5Q6 -6 9 -4L12 -9L15 -7L12 -2Q10 3 8 3H-6Q-10 2 -9 -2Z" style="stroke:none"/><path d="${legs}" stroke="#0b1230" stroke-width="1.3" fill="none"/><path d="M-9 -2L-13 2" stroke="#0b1230" stroke-width="1.2"/></g></g>`}).join('')}
+  ${[...Array(40)].map((_,k)=>{const a=k*9*Math.PI/180;return `<rect class="f1" x="${R2(100+Math.cos(a)*85-1.5)}" y="${R2(124+Math.sin(a)*85-1.5)}" width="3" height="3"/>`}).join('')}
+  <circle class="f3" cx="100" cy="124" r="44"/><circle class="dk" cx="100" cy="124" r="40"/>
+  ${[0,1,2,3,4].map(k=>{const a=k*72*Math.PI/180-Math.PI/2;return `<circle class="sh" cx="${R2(100+Math.cos(a)*22)}" cy="${R2(124+Math.sin(a)*22)}" r="10"/>`}).join('')}<circle class="f3" cx="100" cy="124" r="6"/>
+  <text x="100" y="40" text-anchor="middle" class="lt">T</text><text x="190" y="128" text-anchor="middle" class="lt">A</text><text x="100" y="220" text-anchor="middle" class="lt">R</text><text x="10" y="128" text-anchor="middle" class="lt">O</text>`,
+/*XI Фактчек — алюзія: Феміда з пов'язкою на очах; фактчекерка підняла пов'язку й дивиться в лупу*/()=>`
   <path class="f2" d="M30 40H170V240H30Z" opacity=".8"/>${pillar(10,22,'dk')}${pillar(168,22,'dk')}
-  ${fig(100,200,1.2,{robe:'f1'})}
-  ${I.pen(100,54,.55)}
-  <path class="o" stroke-width="1.6" d="M48 128H152M100 108V128"/><path class="o" d="M56 128l-16 34h32zM144 128l-16 34h32z"/>
-  <path class="f3" d="M38 162q18 12 36 0z"/><path class="f3" d="M126 162q18 12 36 0z"/>
-  ${I.paper(56,150,.42)}<path class="o" d="M50 146l4 4 8-9" stroke="#2f8f5b" stroke-width="2"/>
-  <g transform="translate(144 150)"><rect class="f1" x="-7" y="-9" width="14" height="18"/><path class="o" d="M-5-5l10 10M5-5l-10 10" stroke="#c0392b" stroke-width="1.8"/></g>
+  <g transform="translate(100 204)">
+    <path class="f1" d="M-12 -86Q-26 -80 -26 -52L-30 40H30L26 -52Q26 -80 12 -86Z"/><path class="o" d="M-18 -60Q0 -48 18 -60M-22 -20Q0 -8 22 -20M-26 16Q0 28 26 16" stroke-width=".7"/>
+    <path class="f1" d="M-6 -86Q0 -82 6 -86V-92H-6Z"/><circle class="f1" cx="0" cy="-100" r="10"/>
+    <path class="f3" d="M-11 -104H11V-98H-11Z" transform="rotate(-14 0 -101)"/><path class="f3" d="M8 -106q8 -8 16 -4q-6 2 -8 8z"/>
+    <circle class="dk" cx="-4" cy="-100" r="1.6"/>
+  </g>
+  <path class="o" stroke-width="1.6" d="M40 120H116M78 104V120"/><path class="o" d="M48 120l-14 30h28zM108 120l-14 30h28z"/>
+  <path class="f3" d="M34 150q14 10 28 0z"/><path class="f3" d="M94 150q14 10 28 0z"/>
+  ${I.paper(48,140,.34)}<path class="o" d="M43 137l3 3 6-7" stroke="#2f8f5b" stroke-width="2"/>
+  <g transform="translate(108 140)"><rect class="f1" x="-6" y="-7" width="12" height="14"/><path class="o" d="M-4-4l8 8M4-4l-8 8" stroke="#c0392b" stroke-width="1.6"/></g>
+  ${I.pen(140,118,.5,20)}
+  <g transform="translate(130 92)"><circle class="f1" r="9"/><circle class="scr" r="6.5"/><path class="o" d="M-6 6L-14 14" stroke-width="3.4"/></g>
   <path class="f2" d="M40 248H160V256H40Z"/>`,
-/*XII Втомлений*/()=>`${sky([[30,24,2.4],[170,30,2.6],[130,16,1.6]])}
-  <path class="f3" d="M168 56a18 18 0 1 1-14-28a14 14 0 0 0 14 28z"/>
-  <path class="o" d="M100 0V40" stroke-width="1"/><path class="f3" d="M82 40H118L110 52H90Z"/><path class="bm" d="M90 52L44 180H156L110 52Z"/>
-  ${I.clock(36,90,18)}<path class="o" d="M36 90L36 78M36 90L44 96" stroke-width="1.8"/>
-  <path class="f2" d="M14 200H186V210H14Z"/><path class="sh" d="M24 210H176V256H24Z"/>
-  ${I.laptop(132,182,1.05)}
-  <path class="f2" d="M58 200Q56 168 76 160Q96 156 104 172L110 200Z"/><path class="f1" d="M60 182Q72 168 102 178Q108 186 104 196H62Z"/><circle class="f1" cx="80" cy="170" r="11"/><path class="dk" d="M70 166Q72 154 84 156Q92 158 90 166Q82 162 70 166Z"/>
-  <text x="92" y="140" class="z">z</text><text x="102" y="126" class="z">z</text><text x="114" y="110" class="z">Z</text>
-  ${I.cup(30,190,.55)}${I.cup(178,190,.5)}${I.cup(48,192,.5,8)}`,
+/*XII Втомлений — алюзія: Гойя, «Сон розуму породжує чудовиськ» (1799): сплячий за столом, над ним сови й кажани*/()=>`
+  ${[[150,40],[176,74],[128,60],[160,104]].map(([x,y],k)=>`<g transform="translate(${x} ${y}) scale(${k%2?.8:1})"><ellipse class="f2" cx="0" cy="4" rx="9" ry="12"/><path class="f2" d="M-9 -4L-6 -14L-2 -6H2L6 -14L9 -4Z"/><circle class="f1" cx="-4" cy="-2" r="3.2"/><circle class="f1" cx="4" cy="-2" r="3.2"/><circle class="dk" cx="-4" cy="-2" r="1.2"/><circle class="dk" cx="4" cy="-2" r="1.2"/><path class="f3" d="M-1 2L0 5L1 2Z"/></g>`).join('')}
+  ${[[60,40],[96,26],[40,80],[110,90]].map(([x,y])=>`<path class="dk" d="M${x} ${y}q-8-8-18-4q6 2 6 8q-6-2-10 2q8 0 10 4q4-6 12-10q8 4 12 10q2-4 10-4q-4-4-10-2q0-6 6-8q-10-4-18 4z" style="stroke:#e2c27a;stroke-width:.8"/>`).join('')}
+  <path class="f2" d="M14 196H186V206H14Z"/><path class="sh" d="M24 206H176V256H24Z"/>
+  <rect class="dk" x="58" y="218" width="84" height="22" style="stroke:#e2c27a"/><text x="100" y="228" text-anchor="middle" class="cap">Сон редакції</text><text x="100" y="236.5" text-anchor="middle" class="cap">народжує фейки</text>
+  ${I.laptop(146,180,.95)}
+  <path class="f2" d="M54 196Q52 160 74 152Q96 148 104 166L110 196Z"/><path class="f1" d="M56 180Q70 164 104 174Q110 184 106 194H58Z"/><circle class="f1" cx="78" cy="160" r="12"/><path class="dk" d="M66 156Q68 142 82 144Q92 146 90 156Q82 150 66 156Z"/>
+  <path class="f1" d="M28 196q2-14 14-16q6-6 10 2q4 8-2 14z"/><path class="o" d="M34 186l-3-6M44 182l3-6" stroke-width=".8"/>
+  ${I.cup(178,190,.45)}`,
 /*XIII Дедлайн*/()=>`${sky([[30,24,2.6],[170,30,3],[100,14,2],[64,60,2],[140,58,2.2]])}
   ${rays(100,212,58,108,25,180,360)}
   ${I.clock(100,212,52)}<path class="o" stroke-width="3" d="M100 212L97 184"/><path class="o" stroke-width="2" d="M100 212L100 172"/><circle class="f3" cx="100" cy="212" r="4"/>
@@ -167,49 +197,66 @@ const ART=[
   <path class="f2" d="M156 256V128H194V256Z"/><path class="f2" d="M152 128h46v-10h-7v6h-6v-6h-7v6h-6v-6h-7v6h-6v-6h-7Z"/><path class="dk" d="M168 168a7 7 0 0 1 14 0v14h-14Z"/><path class="dk" d="M168 206a7 7 0 0 1 14 0v14h-14Z"/>
   <path class="o" stroke-width="2.4" d="M64 34V126"/><circle class="f3" cx="64" cy="32" r="3.5"/>
   <path class="dk" d="M65 38H126L116 56L126 74H65Z"/><path class="f1" d="M86 46h16l-8 10 8 10H86l8-10Z"/>`,
-/*XIV Тайм-менеджмент*/()=>`${sky([[30,24,2.4],[176,20,2.6]])}
-  ${rays(168,212,12,34,18)}<path class="f3" d="M150 222a18 18 0 0 1 36 0z"/><path class="o" d="M120 240Q140 228 160 222" stroke-width=".8"/>
-  <path class="f1" d="M84 70L30 40L48 120ZM116 70L170 40L152 120Z"/><path class="o" d="M40 56L80 80M44 76L82 88M46 96L82 98M160 56L120 80M156 76L118 88M154 96L118 98" stroke-width=".7"/>
-  ${fig(100,150,1.25,{robe:'f1',halo:true})}
-  <g transform="translate(100 112)"><path class="f3" d="M-6 -8h12l-6 8 6 8h-12l6-8z"/></g>
-  ${I.cup(62,132,.7,-35)}${I.cup(138,160,.7)}
-  <path class="o" d="M72 122Q100 104 128 150" stroke="#6b3a1a" stroke-width="3.2"/>
-  ${water(226)}
-  ${[[22,214],[34,222],[46,212]].map(([x,y])=>`<path class="f3" d="M${x} ${y}l-4-8 4 2 4-2z"/><path class="o" d="M${x} ${y}v14" stroke-width=".8"/>`).join('')}`,
-/*XV Штучний інтелект*/()=>`${sky([[30,24,2],[170,26,2.2]])}
-  ${rays(100,92,48,100,36)}
-  <path class="f2" d="M58 150H142V200H58Z"/><path class="o" d="M58 160H142M58 190H142" stroke-width=".7"/>
-  <rect class="dk" x="50" y="44" width="100" height="98" rx="12"/><rect class="scr" x="58" y="52" width="84" height="72" rx="5"/>
-  <path class="f3" d="M60 46L50 20L72 40ZM140 46L150 20L128 40Z"/>
-  <circle class="f1" cx="82" cy="80" r="8"/><circle class="f1" cx="118" cy="80" r="8"/><circle class="dk" cx="82" cy="80" r="3"/><circle class="dk" cx="118" cy="80" r="3"/>
-  <path class="o" d="M82 102q18 10 36 0" stroke-width="1.6"/><rect class="f3" x="96" y="128" width="8" height="10"/>
-  <path class="o" d="M68 112h10M122 112h10" stroke-width=".7"/>
-  ${I.bubble(36,120,.9)}${I.bubble(166,110,.9)}
-  ${[0,1,2,3].map(i=>`<circle class="o" cx="${60-i*7}" cy="${200+i*6}" r="3.4" stroke-width="1.2"/><circle class="o" cx="${140+i*7}" cy="${200+i*6}" r="3.4" stroke-width="1.2"/>`).join('')}
-  ${fig(30,224,.7,{hair:true})}${fig(170,224,.7)}
-  ${ground(238)}`,
-/*XVI Breaking*/()=>`${sky([[30,30,2.2],[176,60,2.6],[150,16,1.6]])}
-  <path class="o" d="M30 20Q60 10 80 24" stroke-width=".8"/>
-  <path class="f3" d="M120 2L98 52h18L88 104l42-60h-20L132 2z"/>
-  ${mounts}
-  <path class="f1" d="M66 256V82H134V256Z"/><path class="o" d="M66 130H134M66 180H134M66 230H134" stroke-width=".7"/>
-  <g transform="translate(118 56) rotate(-28)"><path class="f3" d="M-26 16l8-22 9 12 9-16 9 16 9-12 8 22z"/></g>
-  <rect class="rd" x="56" y="140" width="88" height="20"/><text x="100" y="154" text-anchor="middle" class="bk">BREAKING</text>
-  <path class="dk" d="M84 106a8 8 0 0 1 16 0v14H84ZM104 106a8 8 0 0 1 16 0v14h-16ZM82 196a8 8 0 0 1 16 0v14H82ZM102 196a8 8 0 0 1 16 0v14h-16Z"/>
-  <path class="fl" d="M84 106q-14-10-8-24 6 10 12 14M120 100q14-10 8-24-6 10-12 14"/>
-  ${I.paper(30,120,.55,-28)}${I.paper(168,170,.5,32)}${I.paper(40,196,.45,18)}${I.paper(160,96,.4,-12)}`,
-/*XVII Зірка*/()=>`${rays(100,62,46,76,32)}
-  ${star(100,62,40,8,.42,'f3')}${star(100,62,18,8,.45,'f1')}
-  ${[[30,34],[170,34],[20,92],[180,92],[50,116],[150,116],[100,6]].map(([x,y])=>star(x,y,7,8,.38,'f1')).join('')}
-  ${[0,1,2].map(c=>[0,1].map(r=>{const x=20+c*56,y=138+r*42;return I.monitor(x,y)+star(x+24,y+15,6,8,.4,'st')+`<path class="o" stroke-width=".7" d="M${x+8} ${y+24}h${12+c*4}"/>`}).join('')).join('')}
-  <path class="f2" d="M30 220h140v6H30Z"/><path class="o" d="M60 226v6M100 226v6M140 226v6"/>
-  ${water(236)}`,
-/*XVIII Місяць*/()=>`${sky([[20,20,2],[180,24,2.4],[40,70,1.6],[160,74,1.8]])}
-  ${rays(100,52,32,50,28)}<circle class="f3" cx="100" cy="52" r="30"/><circle class="sky" cx="114" cy="46" r="26" style="stroke:#e2c27a;stroke-width:1"/><circle class="o" cx="84" cy="48" r="1.8"/><path class="o" d="M80 60q4 3 8 0" stroke-width=".9"/>
-  ${[70,92,110,130].map((x,i)=>`<path class="f3" d="M${x} ${96+i%2*8}q3 6 0 9q-3-3 0-9z"/>`).join('')}
-  ${I.lamp(26,96,.9,12)}${I.lamp(174,96,.9,-12)}
+/*XIV Тайм-менеджмент — алюзія: Вермеєр, «Молочниця» (бл. 1658): світло з вікна, жінка переливає — тут каву з джезви в горнятко; годинник на стіні*/()=>`
+  <path class="f2" d="M0 0H200V256H0Z" opacity=".55"/>
+  <path class="f1" d="M10 30H62V140H10Z"/><path class="o" d="M36 30V140M10 66H62M10 102H62" stroke-width="1"/>${[[14,34],[40,34],[14,70],[40,70],[14,106],[40,106]].map(([x,y])=>`<path class="o" d="M${x} ${y+14}L${x+18} ${y+4}" stroke-width=".5"/>`).join('')}
+  <path class="bm" d="M62 40L150 120L150 220L62 140Z"/>
+  ${I.clock(160,52,16)}<path class="o" d="M160 52V42M160 52L168 56" stroke-width="1.6"/>
+  <path class="f2" d="M10 200H190V210H10Z"/><path class="sh" d="M16 210H184V256H16Z"/>
+  <g transform="translate(104 196)">
+    <path class="f2" d="M-20 -60Q-30 -54 -30 -30L-34 4H34L28 -30Q26 -54 16 -60Z"/>
+    <path class="f1" d="M-18 -40Q-20 -10 -16 4H18Q22 -12 18 -40Q0 -34 -18 -40Z"/>
+    <path class="f1" d="M-8 -60Q0 -56 8 -60V-66H-8Z"/><circle class="f1" cx="0" cy="-76" r="10"/><path class="f1" d="M-12 -80Q-10 -94 2 -92Q14 -90 12 -78Q4 -88 -12 -80Z"/>
+    <path class="f1" d="M-26 -44L-44 -30L-40 -24L-20 -36Z"/>
+  </g>
+  <g transform="translate(58 166) rotate(-36)"><path class="f3" d="M-8 -10H8L10 10H-10Z"/><path class="o" d="M8 -6H22" stroke-width="2"/></g>
+  <path class="o" d="M48 170Q46 186 50 190" stroke="#6b3a1a" stroke-width="2.6"/>
+  ${I.cup(52,196,.6)}
+  <path class="f1" d="M130 196q4-12 22-10q10 2 10 10z"/><path class="o" d="M136 192q8-4 18 0" stroke-width=".7"/>
+  ${I.paper(176,190,.4,8)}`,
+/*XV Штучний інтелект — алюзія: Мікеланджело, «Створення Адама» (1512): людська рука й рука машини майже торкаються; ріжки на екрані — від Диявола*/()=>`${sky([[30,24,2],[170,200,2.2],[100,16,1.6]])}
+  ${cloud(150,70,2)}
+  <rect class="dk" x="122" y="34" width="56" height="44" rx="7" style="stroke:#e2c27a"/><rect class="scr" x="128" y="40" width="44" height="32" rx="3"/>
+  <circle class="f1" cx="142" cy="54" r="4"/><circle class="f1" cx="158" cy="54" r="4"/><path class="o" d="M142 64q8 5 16 0" stroke-width="1.2"/>
+  <path class="f3" d="M128 36L122 20L136 32ZM172 36L178 20L164 32Z"/>
+  <path class="f2" d="M126 84L96 112L104 120L134 94Z"/><path class="o" d="M110 96h6M104 104h6" stroke-width=".7"/>
+  <path class="f1" d="M96 112L88 116L86 120L92 119L98 120Z"/>
+  ${spk(82,124,7)}
+  <path class="sh" d="M0 256V178Q40 160 80 172Q120 186 150 200L200 214V256Z"/>
+  <g transform="translate(40 168)">
+    <path class="f1" d="M-14 -6Q-4 -18 18 -14Q32 -10 36 4L6 14Q-12 10 -14 -6Z"/>
+    <path class="f1" d="M22 -12L52 -40L58 -36L30 -6Z"/><path class="f1" d="M52 -40L66 -46L68 -42L58 -36Z"/>
+    <circle class="f1" cx="-16" cy="-16" r="9"/><path class="dk" d="M-24 -18Q-22 -30 -12 -28Q-6 -26 -8 -20Q-16 -24 -24 -18Z"/>
+    <path class="o" d="M0 -4q12 6 24 0" stroke-width=".7"/>
+  </g>
+  ${I.bubble(30,100,.8)}${I.bubble(176,124,.7)}`,
+/*XVI Breaking — алюзія: Хокусай, «Велика хвиля в Канаґаві» (бл. 1831): гребінь хвилі з газет, човен з репортерами; удалині вежа з BREAKING і блискавкою*/()=>`${sky([[30,20,2],[60,40,1.6],[100,12,1.8]])}
+  <path class="f3" d="M168 30L156 54h9L150 82l24-32h-10L176 30z"/>
+  <path class="f1" d="M150 160V86H178V160Z"/><rect class="rd" x="144" y="104" width="40" height="11"/><text x="164" y="112.5" text-anchor="middle" class="bk2">BREAKING</text>
+  <path class="f3" d="M144 80l6-10 6 6 6-10 6 10 6-6 6 10z" transform="rotate(-24 162 78) translate(8 -8)"/>
+  <path class="sh" d="M120 160L150 136L176 160Z" opacity=".8"/>
+  <path class="wt" d="M0 256V168Q30 150 52 116Q70 82 104 70Q138 62 150 84Q124 76 108 92Q96 106 112 118Q128 126 120 140Q110 132 98 142Q80 160 96 190Q120 220 200 210V256Z"/>
+  <path class="o" d="M20 200Q40 170 58 140M34 216Q56 186 74 150M56 232Q74 206 86 176M12 182Q28 160 42 132" stroke-width=".8"/>
+  ${[[106,72,-20],[122,66,-5],[138,70,14],[148,82,40],[96,80,-40],[112,90,-60]].map(([x,y,r])=>`<g transform="translate(${x} ${y}) rotate(${r})"><rect class="f1" x="-6" y="-8" width="12" height="16"/><path class="o" d="M-4 -5h8M-4 -1h8M-4 3h6" stroke-width=".5"/></g>`).join('')}
+  <path class="f2" d="M118 210Q150 202 186 212L178 222H126Z"/>${fig(140,204,.32)}${fig(156,206,.32)}${fig(170,207,.32)}`,
+/*XVII Зірка — алюзія: Ван Гог, «Зоряна ніч» (1889): закручене небо, кипарис, місяць; замість вікон містечка — монітори*/()=>`
+  ${[[60,60,18],[120,40,14],[150,90,12]].map(([x,y,r])=>`<path class="o" d="M${x-r} ${y}a${r} ${r} 0 1 1 ${r} ${r}a${r*.6} ${r*.6} 0 1 1 ${-r*.6} ${-r*.6}" stroke-width="1"/>`).join('')}
+  <path class="o" d="M0 110Q40 90 70 110T140 100T200 112M0 126Q50 104 90 124T200 128" stroke-width=".8"/>
+  ${[[100,66,24],[30,30,8],[172,28,9],[20,92,6],[176,140,7],[136,128,6]].map(([x,y,r])=>`<circle class="o" cx="${x}" cy="${y}" r="${r*1.8}" stroke-width=".7"/><circle class="o" cx="${x}" cy="${y}" r="${r*1.35}" stroke-width=".5"/>${star(x,y,r,8,.42,r>20?'f3':'f1')}`).join('')}
+  <path class="f3" d="M190 30a14 14 0 1 1-12-20a10 10 0 0 0 12 20z"/>
+  ${[0,1,2].map(c=>[0,1].map(r=>{const x=58+c*46,y=164+r*34;return I.monitor(x,y,40,28)+star(x+20,y+12,5,8,.4,'st')}).join('')).join('')}
+  <path class="f2" d="M60 230h134v5H60Z"/>
+  <path class="sh" d="M30 256Q18 200 26 150Q32 110 38 84Q44 112 50 150Q58 200 48 256Z"/><path class="o" d="M36 100q-6 30 0 60M42 120q4 30 0 60M32 180q6 30 0 60" stroke-width=".7"/>
+  ${water(240)}`,
+/*XVIII Місяць — алюзія: Мельєс, «Подорож на Місяць» (1902): у око місяцю влетіла кінокамера; студійні лампи, стежка, камери на штативах*/()=>`${sky([[20,20,2],[180,24,2.4],[40,70,1.6],[160,74,1.8]])}
+  ${rays(100,58,36,54,28)}<circle class="f3" cx="100" cy="58" r="34"/>
+  <path class="o" d="M84 46q5-4 10 0M92 70q8 6 18 0M100 54v8" stroke-width="1.4" stroke="#0b1230"/>
+  <circle class="dk" cx="89" cy="50" r="2.4"/>
+  <g transform="translate(116 46) rotate(30)">${I.cam(0,0,.5)}</g><path class="o" d="M112 40l-8-6M120 38l2-9M124 48l8-3" stroke-width="1" stroke="#0b1230"/>
+  ${[70,92,110,130].map((x,i)=>`<path class="f3" d="M${x} ${100+i%2*8}q3 6 0 9q-3-3 0-9z"/>`).join('')}
+  ${I.lamp(24,100,.85,12)}${I.lamp(176,100,.85,-12)}
   <path class="o" d="M100 250Q86 220 104 196T96 140" stroke-width="2.4" stroke-dasharray="6 5"/>
-  ${I.cam(58,170,.62,-18)}${I.tripod(58,180,.9)}${I.cam(142,170,.62,18)}${I.tripod(142,180,.9)}
+  ${I.cam(56,176,.55,-18)}${I.tripod(56,186,.8)}${I.cam(144,176,.55,18)}${I.tripod(144,186,.8)}
   ${water(232)}`,
 /*XIX Сонце*/()=>`${rays(100,66,44,98,40)}
   <circle class="f3" cx="100" cy="66" r="42"/><circle class="o" cx="100" cy="66" r="34" stroke-width=".7"/>
@@ -226,15 +273,19 @@ const ART=[
   ${I.laptop(46,222,1)}${I.laptop(154,222,1)}${I.laptop(100,236,.9)}
   ${fig(46,200,.6,{hair:true})}${fig(154,200,.6)}${fig(100,214,.55)}
   <path class="o" d="M30 176l-6-8M62 176l6-8M138 176l-6-8M170 176l6-8" stroke-width=".9"/>`,
-/*XXI Світ*/()=>`
+/*XXI Світ — алюзія: Леонардо, «Вітрувіанська людина» (бл. 1490): коло і квадрат, руки в двох положеннях; у руках ручка й мікрофон*/()=>`
   ${corners((x,y)=>I.cam(x,y,.42),(x,y)=>I.mic(x,y+4,.5),(x,y)=>I.quill(x,y,.45,-30),(x,y)=>I.laptop(x,y+2,.45))}
-  <ellipse class="o" cx="100" cy="124" rx="52" ry="84" stroke-width="12" stroke="#2a4a2a"/>
-  ${[...Array(28)].map((_,k)=>{const a=k*Math.PI*2/28,x=100+Math.cos(a)*52,y=124+Math.sin(a)*84,ang=a*180/Math.PI+90;return `<ellipse class="lf" cx="${R2(x)}" cy="${R2(y)}" rx="4.5" ry="9" transform="rotate(${R2(ang+30)} ${R2(x)} ${R2(y)})"/>`}).join('')}
-  <path class="rd" d="M92 36l8 6 8-6-4 10 4 10-8-6-8 6 4-10zM92 202l8 6 8-6-4 10 4 10-8-6-8 6 4-10z"/>
-  ${fig(100,148,1.1,{hair:true,robe:'f1'})}
-  <path class="f2" d="M80 128Q100 116 120 132Q118 150 112 160Q96 146 86 150Z" opacity=".9"/>
-  ${I.pen(76,112,.34,-30)}${I.pen(124,112,.34,30)}
-  ${spk(100,60,4)}`
+  <ellipse class="o" cx="100" cy="128" rx="58" ry="58" stroke-width="10" stroke="#2a4a2a"/>
+  ${[...Array(30)].map((_,k)=>{const a=k*Math.PI*2/30,x=100+Math.cos(a)*58,y=128+Math.sin(a)*58,ang=a*180/Math.PI+90;return `<ellipse class="lf" cx="${R2(x)}" cy="${R2(y)}" rx="4" ry="8" transform="rotate(${R2(ang+30)} ${R2(x)} ${R2(y)})"/>`}).join('')}
+  <path class="rd" d="M92 62l8 6 8-6-4 10 4 10-8-6-8 6 4-10z"/>
+  <rect class="o" x="54" y="86" width="92" height="92" stroke-width=".9"/><circle class="o" cx="100" cy="128" r="48" stroke-width=".9"/>
+  <g transform="translate(100 128)">
+    <path class="o" d="M-46 -14L46 -14" stroke-width="5" stroke="#f1e0b2"/><path class="o" d="M-40 -34L0 -14L40 -34" stroke-width="4" stroke="#f1e0b2" opacity=".55"/>
+    <path class="o" d="M-6 30L-10 50M6 30L10 50" stroke-width="5" stroke="#f1e0b2"/><path class="o" d="M-6 30L-30 46M6 30L30 46" stroke-width="4" stroke="#f1e0b2" opacity=".55"/>
+    <path class="f1" d="M-10 -20H10L8 32H-8Z"/><circle class="f1" cx="0" cy="-30" r="9"/><path class="dk" d="M-9 -32Q-8 -42 0 -42Q8 -42 9 -32Q4 -38 0 -38Q-4 -38 -9 -32Z"/>
+    ${I.pen(-50,-30,.28,-90)}${I.mic(52,-18,.4)}
+  </g>`
+
 ];
 
 // Зворот: об'єктив-діафрагма в центрі, медійні знаки по колу, REC угорі, рівень звуку внизу
