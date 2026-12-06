@@ -20,7 +20,7 @@ export const LEAD_MAX_WORDS = 30;
 export const RULES = {
   "excerpt": "Немає ліду для картки (excerpt)",
   "lead-length": `Лід (перший абзац bodyMd) довший за ${LEAD_MAX_WORDS} слів`,
-  "highlight": "Під маркером ==…== має бути рівно одна фраза",
+  "highlight": "Під маркером ==…== — щонайменше одна фраза, у довгих текстах приблизно одна на 500 слів",
   "tech-notes": "Немає технічних приміток після роздільника ---",
   "photo-caption": "Після --- немає підпису фото з «Фото:» чи «Зображення:»",
   "ai-note": "Після --- немає примітки про автоматичну генерацію тексту",
@@ -94,9 +94,12 @@ export function lintArticle(a, { file = "" } = {}) {
     }
   }
 
-  // Рівно одна фраза під ==…==.
+  // Фраза під ==…==: щонайменше одна, у довгих текстах — приблизно одна на 500 слів
+  // (рішення Андрія Яніцького, 06.12.2026; раніше — рівно одна).
   const highlights = main.match(/==[^=\n][^\n]*?==/g) || [];
-  if (highlights.length !== 1) add("highlight", "error", highlights.slice(0, 3).join(" | "), `знайдено ${highlights.length}`);
+  const bodyWords = main.split(/\s+/).filter(Boolean).length;
+  const maxHighlights = Math.max(1, Math.ceil(bodyWords / 500));
+  if (highlights.length < 1 || highlights.length > maxHighlights) add("highlight", "error", highlights.slice(0, 3).join(" | "), `знайдено ${highlights.length}, допустимо 1–${maxHighlights} на ${bodyWords} слів`);
 
   // Технічні примітки після ---.
   if (notes == null) add("tech-notes", "error");
