@@ -284,23 +284,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "anastasiia-yurychko",
-    "tag": "Анастасія Юричко",
-    "aliases": [],
-    "name": {
-      "uk": "Анастасія Юричко",
-      "en": "Anastasiia Yurychko"
-    },
-    "role": {
-      "uk": "співавторка посібника «Журналістика під обстрілами: уроки з України»",
-      "en": "co-author of the handbook Journalism Under Fire: Lessons from Ukraine"
-    },
-    "summary": {
-      "uk": "Одна з авторок посібника для журналістів прифронтових і деокупованих громад (НСЖУ, Академія української преси, 2025).",
-      "en": "Co-author of a handbook for journalists in frontline and de-occupied communities (NUJU, Academy of Ukrainian Press, 2025)."
-    }
-  },
-  {
     "slug": "anat-ben-david",
     "tag": "Анат Бен-Давид",
     "aliases": [],
@@ -462,6 +445,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Отець Андрій Шестак очолює Школу журналістики та комунікацій Українського католицького університету.",
       "en": "Father Andrii Shestak heads the School of Journalism and Communications at the Ukrainian Catholic University."
+    }
+  },
+  {
+    "slug": "andrii-yurychko",
+    "tag": "Андрій Юричко",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Юричко",
+      "en": "Andrii Yurychko"
+    },
+    "role": {
+      "uk": "медіатренер Академії української преси, кандидат філологічних наук",
+      "en": "media trainer at the Academy of Ukrainian Press, PhD in philology"
+    },
+    "summary": {
+      "uk": "Медіатренер Академії української преси, співавтор посібника «Журналістика під обстрілами: уроки з України» (2025).",
+      "en": "Media trainer at the Academy of Ukrainian Press, co-author of the handbook Journalism Under Fire: Lessons from Ukraine (2025)."
     }
   },
   {

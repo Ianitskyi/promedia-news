@@ -1,0 +1,57 @@
+{
+ "slug": "andrii-yurychko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Андрій Юричко",
+  "en": "Andrii Yurychko"
+ },
+ "sort": {
+  "uk": "Юричко Андрій",
+  "en": "Yurychko Andrii"
+ },
+ "aliases": [],
+ "formerSlugs": [
+  "anastasiia-yurychko"
+ ],
+ "nameEvidence": {
+  "url": "https://repository.mu.edu.ua/jspui/bitstream/123456789/10609/1/ivanova_t_journalistika_pos_2025.pdf",
+  "quote": "© Іванова Тетяна, Суркова Юлія, Юричко Андрій, 2025"
+ },
+ "role": {
+  "uk": "медіатренер Академії української преси, кандидат філологічних наук",
+  "en": "media trainer at the Academy of Ukrainian Press, PhD in philology"
+ },
+ "summary": {
+  "uk": "Медіатренер Академії української преси, співавтор посібника «Журналістика під обстрілами: уроки з України» (2025).",
+  "en": "Media trainer at the Academy of Ukrainian Press, co-author of the handbook Journalism Under Fire: Lessons from Ukraine (2025)."
+ },
+ "bio": {
+  "uk": "Андрій Юричко — журналіст, медіатренер Академії української преси, кандидат філологічних наук. Працює на кафедрі військової журналістики Військового інституту Київського національного університету імені Тараса Шевченка; серед його наукових інтересів — медіаграмотність, кризові комунікації та інформаційні маніпуляції. Разом із Тетяною Івановою та Юлією Сурковою написав посібник «Журналістика під обстрілами: уроки з України» (2025), який Національна спілка журналістів України та Академія української преси підготували на основі консультацій для 20 редакцій із прифронтових регіонів. Для локальних медіа з прифронтових і деокупованих територій проводив навчання з розвитку цифрових платформ. У листопаді 2026 року ProMedia внесло посібник до добірки найкращих книжок про журналістику.",
+  "en": "Andrii Yurychko is a journalist, a media trainer at the Academy of Ukrainian Press and holds a PhD in philology. He works at the Department of Military Journalism of the Military Institute of Taras Shevchenko National University of Kyiv; his research interests include media literacy, crisis communications and information manipulation. With Tetiana Ivanova and Yuliia Surkova he wrote the handbook Journalism Under Fire: Lessons from Ukraine (2025), prepared by the National Union of Journalists of Ukraine and the Academy of Ukrainian Press from consultations with 20 newsrooms in frontline regions. He has trained local media from frontline and de-occupied areas in developing digital platforms. In November 2026 ProMedia put the handbook on its list of the best books on journalism."
+ },
+ "sources": [
+  {
+   "title": "Журналістика під обстрілами: уроки з України (посібник, 2025), PDF",
+   "url": "https://repository.mu.edu.ua/jspui/bitstream/123456789/10609/1/ivanova_t_journalistika_pos_2025.pdf"
+  },
+  {
+   "title": "Академія української преси: Журналістика під обстрілами: уроки з України (2025)",
+   "url": "https://www.aup.com.ua/book-review/zhurnalistika-pid-obstrilami-uroki-z-u/"
+  },
+  {
+   "title": "Військовий інститут КНУ імені Тараса Шевченка, кафедра військової журналістики: Юричко Андрій Васильович",
+   "url": "https://mil.knu.ua/uploads/p_94_35688755.pdf"
+  },
+  {
+   "title": "НСЖУ: медіатренер Андрій Юричко провів навчання з розвитку цифрових платформ для прифронтових видань",
+   "url": "https://nsju.org/novini/neobhidnyj-hab-yakyj-nadavav-by-lokalnij-presi-tehnichnu-pidtrymku-mediatrener-andrij-yurychko-proviv-navchannya-z-rozvytku-czyfrovyh-platform-dlya-pryfrontovyh-vydan"
+  },
+  {
+   "title": "ПроМедіа: 10 найкращих книжок про журналістику за версією ProMedia",
+   "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
+  }
+ ],
+ "updated": "2026-12-06"
+}

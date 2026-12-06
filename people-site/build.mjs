@@ -50,6 +50,20 @@ function loadPeople() {
     }
     if (slugs.has(p.slug)) throw new Error(`Дубль slug: ${p.slug}`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(p.updated)) throw new Error(`${p.slug}: дата оновлення має бути YYYY-MM-DD`);
+    // Правило Андрія Яніцького (06.12.2026, після випадку «Анастасія Юричко»): ім'я людини в досьє —
+    // лише з джерела, де воно написане повністю. Ініціали («Юричко А.») не розгортаємо здогадом.
+    // Для досьє, створених чи оновлених з 07.12.2026, обов'язкове nameEvidence {url, quote}
+    // (якщо поле вже задане — перевіряємо його й раніше):
+    // quote — дослівний рядок із джерела, де є і ім'я, і прізвище з name.uk (або name.en).
+    if (p.updated >= "2026-12-06" && (p.nameEvidence || p.updated >= "2026-12-07")) {
+      const ev = p.nameEvidence;
+      if (!ev || !/^https?:\/\//.test(ev.url || "") || !ev.quote) throw new Error(`${p.slug}: немає nameEvidence {url, quote} — дослівної цитати з джерела, де ім'я написане повністю (правило 06.12.2026)`);
+      const words = n => String(n || "").toLowerCase().replace(/[’'ʼ]/g, "").split(/\s+/).filter(Boolean);
+      const quote = ev.quote.toLowerCase().replace(/[’'ʼ]/g, "");
+      const stem = w => w.slice(0, Math.max(3, w.length - 2));
+      const ok = [p.name.uk, p.name.en].some(n => { const w = words(n); return w.length >= 2 && w.every(x => quote.includes(stem(x))); });
+      if (!ok) throw new Error(`${p.slug}: nameEvidence.quote не містить повного імені й прізвища «${p.name.uk}» — ініціалів недостатньо (правило 06.12.2026)`);
+    }
     slugs.add(p.slug);
   }
   return people;
@@ -441,6 +455,10 @@ async function main() {
   };
   mkdirSync(join(DIST, "api"), { recursive: true });
   writeFileSync(join(DIST, "api", "people.json"), JSON.stringify(apiOut, null, 2));
+  // Старі адреси перейменованих досьє (поле formerSlugs) — воркер віддає 301 на нову адресу
+  // (06.12.2026: «Анастасія Юричко» → Андрій Юричко).
+  const redirects = Object.fromEntries(people.flatMap(p => (p.formerSlugs || []).map(old => [old, p.slug])));
+  writeFileSync(join(DIST, "api", "redirects.json"), JSON.stringify(redirects, null, 2));
   const urls = LANGS.flatMap(lang => [`${prefix(lang)}/`, ...people.map(p => `${prefix(lang)}/${p.slug}/`)]);
   writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
   writeFileSync(join(DIST, "404.html"), shell({ lang: "uk", title: "Сторінку не знайдено — Люди ПроМедіа", description: "", path: "/", body: `<main class="pp-wrap pp-person"><p class="pp-back"><a href="/">${T.uk.back}</a></p><h1>Сторінку не знайдено</h1></main>` }));
