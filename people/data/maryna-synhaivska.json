@@ -1,53 +1,57 @@
 {
-  "slug": "maryna-synhaivska",
-  "group": "ua",
-  "country": "Україна",
-  "kind": "journalist",
-  "name": {
-    "uk": "Марина Сингаївська",
-    "en": "Maryna Synhaivska"
-  },
-  "sort": {
-    "uk": "Сингаївська Марина",
-    "en": "Synhaivska Maryna"
-  },
-  "aliases": [],
-  "role": {
-    "uk": "заступниця головного редактора LB.ua",
-    "en": "Deputy editor-in-chief of LB.ua"
-  },
-  "summary": {
-    "uk": "Заступниця головного редактора LB.ua.",
-    "en": "Deputy editor-in-chief of the Ukrainian outlet LB.ua."
-  },
-  "bio": {
-    "uk": "Марина Сингаївська — заступниця головного редактора LB.ua.\n\n2 грудня 2026 року на презентації дослідження «Гендерний профіль українських медіа — 2026» розповіла, що в редакції LB.ua лишилося близько 10% чоловіків, а найбільша потреба колег — постійна психологічна підтримка, і закликала державу підтримувати медіа інституційно.",
-    "en": "Maryna Synhaivska is deputy editor-in-chief of LB.ua.\n\nAt the presentation of the study Gender Profile of Ukrainian Media 2026 on 2 December 2026, she said that men now make up only about 10% of the LB.ua newsroom, that her colleagues most need ongoing psychological support, and called on the state to provide institutional support for the media."
-  },
-  "facts": [
-    [
-      "Посада",
-      "заступниця головного редактора LB.ua"
-    ]
+ "slug": "maryna-synhaivska",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Марина Сингаївська",
+  "en": "Maryna Synhaivska"
+ },
+ "sort": {
+  "uk": "Сингаївська Марина",
+  "en": "Synhaivska Maryna"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "заступниця головного редактора LB.ua",
+  "en": "Deputy editor-in-chief of LB.ua"
+ },
+ "summary": {
+  "uk": "Заступниця головного редактора LB.ua.",
+  "en": "Deputy editor-in-chief of the Ukrainian outlet LB.ua."
+ },
+ "bio": {
+  "uk": "Марина Сингаївська — заступниця головного редактора LB.ua.\n\n2 грудня 2026 року на презентації дослідження «Гендерний профіль українських медіа — 2026» розповіла, що в редакції LB.ua лишилося близько 10% чоловіків, а найбільша потреба колег — постійна психологічна підтримка, і закликала державу підтримувати медіа інституційно.",
+  "en": "Maryna Synhaivska is deputy editor-in-chief of LB.ua.\n\nAt the presentation of the study Gender Profile of Ukrainian Media 2026 on 2 December 2026, she said that men now make up only about 10% of the LB.ua newsroom, that her colleagues most need ongoing psychological support, and called on the state to provide institutional support for the media."
+ },
+ "facts": [
+  [
+   "Посада",
+   "заступниця головного редактора LB.ua"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Сингаївська",
+   "Synhaivska"
   ],
-  "photo": {
-    "wiki": [],
-    "check": [
-      "Сингаївська",
-      "Synhaivska"
-    ],
-    "url": "https://news.promedia.report/img/news/hendernyi-profil-2026-maryna-synhaivska-portret.jpg",
-    "caption": {
-      "uk": "Фото: ГО «Жінки в медіа».",
-      "en": "Photo: Women in Media NGO."
-    },
-    "article": "rivnist-na-paperi-ie-protsedur-brakuie"
+  "url": "https://news.promedia.report/img/news/hendernyi-profil-2026-maryna-synhaivska-portret.jpg",
+  "caption": {
+   "uk": "Фото: ГО «Жінки в медіа».",
+   "en": "Photo: Women in Media NGO."
   },
-  "sources": [
-    {
-      "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
-      "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
-    }
-  ],
-  "updated": "2026-12-03"
+  "article": "rivnist-na-paperi-ie-protsedur-brakuie"
+ },
+ "sources": [
+  {
+   "title": "LB.ua: Автори — Марина Сингаївська, заступниця головного редактора",
+   "url": "https://lb.ua/author"
+  },
+  {
+   "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
+   "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+  }
+ ],
+ "updated": "2026-12-03"
 }

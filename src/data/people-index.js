@@ -1474,10 +1474,10 @@ export const PEOPLE = [
   },
   {
     "slug": "vlada-liberova",
-    "tag": "Влада Либерова",
+    "tag": "Влада Ліберова",
     "aliases": [],
     "name": {
-      "uk": "Влада Либерова",
+      "uk": "Влада Ліберова",
       "en": "Vlada Liberova"
     },
     "role": {
@@ -1485,7 +1485,7 @@ export const PEOPLE = [
       "en": "Photographer"
     },
     "summary": {
-      "uk": "Влада Либерова — українська фотографка, працює разом із чоловіком Костянтином Либеровим.",
+      "uk": "Влада Ліберова — українська фотографка, працює разом із чоловіком Костянтином Ліберовим.",
       "en": "Vlada Liberova is a Ukrainian photographer who works together with her husband Kostiantyn Liberov."
     }
   },
@@ -4026,10 +4026,10 @@ export const PEOPLE = [
   },
   {
     "slug": "kostiantyn-liberov",
-    "tag": "Костянтин Либеров",
+    "tag": "Костянтин Ліберов",
     "aliases": [],
     "name": {
-      "uk": "Костянтин Либеров",
+      "uk": "Костянтин Ліберов",
       "en": "Kostiantyn Liberov"
     },
     "role": {
@@ -4037,7 +4037,7 @@ export const PEOPLE = [
       "en": "Photographer"
     },
     "summary": {
-      "uk": "Костянтин Либеров — український фотограф, працює разом із дружиною Владою Либеровою.",
+      "uk": "Костянтин Ліберов — український фотограф, працює разом із дружиною Владою Ліберовою.",
       "en": "Kostiantyn Liberov is a Ukrainian photographer who works together with his wife Vlada Liberova."
     }
   },
@@ -6782,12 +6782,12 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "sabir-boussaadia",
-    "tag": "Сабір Буссаадія",
+    "slug": "sabir-boussadia",
+    "tag": "Сабір Буссадія",
     "aliases": [],
     "name": {
-      "uk": "Сабір Буссаадія",
-      "en": "Sabir Boussaadia"
+      "uk": "Сабір Буссадія",
+      "en": "Sabir Boussadia"
     },
     "role": {
       "uk": "регіональний директор Press Emblem Campaign (PEC) для Близького Сходу, Північної Африки та Магрибу",

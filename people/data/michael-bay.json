@@ -1,56 +1,60 @@
 {
-  "slug": "michael-bay",
-  "group": "intl",
-  "country": "США",
-  "kind": "other",
-  "name": {
-    "uk": "Майкл Бей",
-    "en": "Michael Bay"
-  },
-  "sort": {
-    "uk": "Бей Майкл",
-    "en": "Bay Michael"
-  },
-  "aliases": [],
-  "role": {
-    "uk": "американський кінорежисер і продюсер",
-    "en": "American film director and producer"
-  },
-  "summary": {
-    "uk": "Американський режисер бойовиків, автор фільму 6 Underground, через сцену з якого суд у Флоренції стягнув відшкодування з Netflix.",
-    "en": "American action-film director whose film 6 Underground led a Florence court to order damages against Netflix."
-  },
-  "bio": {
-    "uk": "Майкл Бей — американський кінорежисер і продюсер, відомий гучними бойовиками. 2019 року на Netflix вийшов його фільм 6 Underground з Раяном Рейнольдсом у головній ролі. 2026 року Апеляційний суд Флоренції зобов'язав італійську структуру Netflix і дві кінокомпанії відшкодувати Міністерству культури Італії 420 тисяч євро за сцену з цього фільму, у якій герої глузують зі статуї Давида роботи Мікеланджело.",
-    "en": "Michael Bay is an American film director and producer known for big-budget action films. His film 6 Underground, starring Ryan Reynolds, was released on Netflix in 2019. In 2026 the Florence Court of Appeal ordered Netflix's Italian arm and two film companies to pay Italy's Ministry of Culture €420,000 over a scene in the film in which the characters mock Michelangelo's statue of David."
-  },
-  "facts": [
-    [
-      "Країна",
-      "США"
-    ],
-    [
-      "Сфера",
-      "кіно"
-    ]
+ "slug": "michael-bay",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Майкл Бей",
+  "en": "Michael Bay"
+ },
+ "sort": {
+  "uk": "Бей Майкл",
+  "en": "Bay Michael"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський кінорежисер і продюсер",
+  "en": "American film director and producer"
+ },
+ "summary": {
+  "uk": "Американський режисер бойовиків, автор фільму 6 Underground, через сцену з якого суд у Флоренції стягнув відшкодування з Netflix.",
+  "en": "American action-film director whose film 6 Underground led a Florence court to order damages against Netflix."
+ },
+ "bio": {
+  "uk": "Майкл Бей — американський кінорежисер і продюсер, відомий гучними бойовиками. 2019 року на Netflix вийшов його фільм 6 Underground з Раяном Рейнольдсом у головній ролі. 2026 року Апеляційний суд Флоренції зобов'язав італійську структуру Netflix і дві кінокомпанії відшкодувати Міністерству культури Італії 420 тисяч євро за сцену з цього фільму, у якій герої глузують зі статуї Давида роботи Мікеланджело.",
+  "en": "Michael Bay is an American film director and producer known for big-budget action films. His film 6 Underground, starring Ryan Reynolds, was released on Netflix in 2019. In 2026 the Florence Court of Appeal ordered Netflix's Italian arm and two film companies to pay Italy's Ministry of Culture €420,000 over a scene in the film in which the characters mock Michelangelo's statue of David."
+ },
+ "facts": [
+  [
+   "Країна",
+   "США"
   ],
-  "photo": {
-    "wiki": [
-      "en:Michael Bay"
-    ],
-    "check": [
-      "Bay"
-    ]
-  },
-  "sources": [
-    {
-      "title": "Corte d'Appello di Firenze, sentenza n. 2906/2026",
-      "url": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf"
-    },
-    {
-      "title": "Netflix відшкодує Італії 420 тисяч євро за жарт про геніталії статуї Давида",
-      "url": "https://news.promedia.report/article/netflix-vidshkoduie-italii-420-tysiach-ievro-za-zhart-pro-henitalii-statui-davyda"
-    }
+  [
+   "Сфера",
+   "кіно"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Michael Bay"
   ],
-  "updated": "2026-12-05"
+  "check": [
+   "Bay"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Euronews: Netflix multata a Firenze per la battuta sul David di Michelangelo (01.12.2026)",
+   "url": "https://it.euronews.com/2026/12/01/netflix-multata-a-firenze-per-battuta-sul-pene-del-david-di-michelangelo-oltre-400mila-eur"
+  },
+  {
+   "title": "Corte d'Appello di Firenze, sentenza n. 2906/2026",
+   "url": "https://www.medialaws.eu/wp-content/uploads/2026/11/CdA_Firenze_2906_2026_David_Netflix_anonimizzata.pdf"
+  },
+  {
+   "title": "Netflix відшкодує Італії 420 тисяч євро за жарт про геніталії статуї Давида",
+   "url": "https://news.promedia.report/article/netflix-vidshkoduie-italii-420-tysiach-ievro-za-zhart-pro-henitalii-statui-davyda"
+  }
+ ],
+ "updated": "2026-12-05"
 }

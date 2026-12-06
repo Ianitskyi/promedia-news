@@ -4,11 +4,11 @@
   "country": "Україна",
   "kind": "journalist",
   "name": {
-    "uk": "Влада Либерова",
+    "uk": "Влада Ліберова",
     "en": "Vlada Liberova"
   },
   "sort": {
-    "uk": "Либерова Влада",
+    "uk": "Ліберова Влада",
     "en": "Liberova Vlada"
   },
   "aliases": [],
@@ -17,11 +17,11 @@
     "en": "Photographer"
   },
   "summary": {
-    "uk": "Влада Либерова — українська фотографка, працює разом із чоловіком Костянтином Либеровим.",
+    "uk": "Влада Ліберова — українська фотографка, працює разом із чоловіком Костянтином Ліберовим.",
     "en": "Vlada Liberova is a Ukrainian photographer who works together with her husband Kostiantyn Liberov."
   },
   "bio": {
-    "uk": "Влада Либерова — українська фотографка, працює разом із чоловіком Костянтином Либеровим. У листопаді 2026 року подружжю написали з фейкового акаунта від імені журналістки Олесі Біди з проханням передавати фото й відео наслідків ударів, повідомив «Детектор медіа».",
+    "uk": "Влада Ліберова — українська фотографка, працює разом із чоловіком Костянтином Ліберовим. У листопаді 2026 року подружжю написали з фейкового акаунта від імені журналістки Олесі Біди з проханням передавати фото й відео наслідків ударів, повідомив «Детектор медіа».",
     "en": "Vlada Liberova is a Ukrainian photographer who works together with her husband Kostiantyn Liberov. In November 2026 the couple were contacted by a fake account posing as journalist Olesia Bida asking for photos and videos of strike aftermath, Detector Media reported."
   },
   "facts": [
@@ -33,7 +33,7 @@
   "photo": {
     "wiki": [],
     "check": [
-      "Либерова",
+      "Ліберова",
       "Liberova"
     ]
   },
@@ -47,5 +47,9 @@
       "url": "https://news.promedia.report/article/nevidomi-vid-imeni-zhurnalistiv-vymaniuiut-u-fotohrafiv-znimky-udariv"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-06",
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/254215/2026-11-23-nevidomi-stvoryly-feykovyy-instagram-akaunt-zhurnalistky-olesi-bidy-dlya-otrymannya-foto-naslidkiv-atak-rosii/",
+    "quote": "зверталися до фотографів Влади й Костянтина Ліберових"
+  }
 }
