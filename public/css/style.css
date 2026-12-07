@@ -1617,7 +1617,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .article-aside-popular ol { list-style: none; counter-reset: pop; margin: 0; padding: 0; }
   .article-aside-popular li { counter-increment: pop; display: grid; grid-template-columns: 22px 1fr; align-items: baseline; padding: 7px 0; font-size: 15px; line-height: 1.35; }
   .article-aside-popular li::before { content: counter(pop) "."; color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
-  .article-aside-popular a { color: var(--ink); text-decoration: none; font-weight: 500; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
+  .article-aside-popular a { color: var(--ink); text-decoration: none; font-weight: 500; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
   .article-aside-popular a:hover { color: #b36a00; }
   .article-aside-sticky { position: sticky; top: 90px; display: flex; flex-direction: column; gap: 10px; }
   .article-aside-service { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: var(--ink); color: #fff; text-decoration: none; border-radius: 6px; border-left: 3px solid var(--accent); }
