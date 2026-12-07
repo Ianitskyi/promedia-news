@@ -1,0 +1,180 @@
+{
+  "slug": "pisni-shcho-narodylysia-z-novyn-chastyna-1",
+  "kind": "article",
+  "pass": 3,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "9e48ce3ca8052bc649d475133e4ebacb9b22cf41",
+  "reviewedAt": "2026-12-07T09:43:39.047Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Simon & Garfunkel released Parsley, Sage, Rosemary and Thyme in 1966; the final track is \"7 O'Clock News/Silent Night\" which layers a spoken news bulletin over \"Silent Night\". The spoken bulletin on the original recording was read by Los Angeles radio DJ Charlie O'Donnell. (See: album liner notes and music history sources such as AllMusic, American Songwriter.)",
+        "claim": "Оригінальний трек Simon & Garfunkel 1966 року \"7 O'Clock News/Silent Night\" містить накладення дикторського випуску новин, прочитаного Чарлі О'Доннеллом.",
+        "sourceUrl": "https://americansongwriter.com/todays-song-for-christmas-2020-simon-garfunkel-silent-night/?nb=1",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Parsley, Sage, Rosemary and Thyme release date and tracklist are standard discography facts (1966). (See: record label discography pages / AllMusic).",
+        "claim": "Альбом Parsley, Sage, Rosemary and Thyme вийшов 1966 року і містить трек \"7 O'Clock News/Silent Night\" як фінальну композицію.",
+        "sourceUrl": "",
+        "status": "confirmed",
+        "fix": "Додати посилання на авторитетний дискографічний ресурс (наприклад, AllMusic або оригінальні лейбл-матеріали)."
+      },
+      {
+        "evidence": "Concordia Ball (Ball der Presse/Concordia) history pages state founding dates and interruptions; the Concordia Ball site gives a history page referencing mid-19th century founding and interruptions during Anschluss. (See: concordiaball.at/history.html).",
+        "claim": "Товариство журналістів і письменників «Конкордія» у Відні заснували 1859 року; бал переривали під час авторитарного режиму та після аншлюсу 1938 року, а відновили 1960 року.",
+        "sourceUrl": "https://concordiaball.at/history.html",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Johann Strauss II composed many waltzes including Morgenblätter (Op. 279). Sources on the Strauss/Offenbach pieces for Concordia ball are uneven; Sin80 (music site) mentions Morgenblätter and a story about an Offenbach waltz called Abendblätter. Primary historic sources (contemporary press from 1864 or musicological literature) should be cited for the specific anecdote that both composers dedicated waltzes and committee named them \"Evening Papers\"/\"Morning Papers\" and that Offenbach's waltz was conducted by Strauss.",
+        "claim": "На бал 12 січня 1864 року Оффенбах присвятив новий вальс «Конкордії», йому дали назву Abendblätter; Штраус написав вальс Morgenblätter, і Оффенбаха не було на балу, а його вальс диригував Штраус.",
+        "sourceUrl": "https://sin80.com/en/work/johann-strauss-II-morning-journals",
+        "status": "doubtful",
+        "fix": "Потрібно знайти і підкріпити цю розповідь першоджерелом (газетні рецензії 1864 року або авторитетний музикознавчий ресурс). Якщо першоджерело не доступне — позначити як легенда/переказ організаторів балу й чітко вказати це."
+      },
+      {
+        "evidence": "Photographic and historical records identify the 1930 Marion, Indiana lynching of Thomas Shipp and Abram Smith; photographer Lawrence Beitler took a well-known photograph. NPR and Britannica articles confirm that the photograph inspired the poem/song Strange Fruit by Abel Meeropol (published under Lewis Allan) and later recorded by Billie Holiday in 1939.",
+        "claim": "7 серпня 1930 року в Маріоні повісили Томаса Шиппа й Абрама Сміта; фотографія Лоуренса Бейтлера надихнула Абеля Міропола (Abel Meeropol) на вірш, опублікований під псевдонімом Lewis Allan, який ліг в основу пісні Strange Fruit, записаної Біллі Голідей 1939 року.",
+        "sourceUrl": "https://www.npr.org/2010/08/06/129025516/strange-fruit-anniversary-of-a-lynching",
+        "status": "confirmed",
+        "fix": "Відредагувати транслітерацію імені автора вірша: Abel Meeropol (або Абель Міропол українською) — у тексті варто вказати оригінальне написання латиницею у першій згадці."
+      },
+      {
+        "evidence": "Telstar was launched 10 July 1962 from Cape Canaveral; it carried television signals across the Atlantic and is credited with opening the era of global satellite television (NASA history). The Tornados' instrumental \"Telstar\", produced by Joe Meek, reached number one in the US before the Beatles did. CBS and NASA coverage document the JFK press conference being relayed via satellite.",
+        "claim": "10 липня 1962 року з мису Канаверал запустили Telstar, перший супутник, що передав телесигнал через Атлантику; 23 липня відбулася перша публічна трансляція, у тому числі фрагмент пресконференції Джона Кеннеді. Композитор Джо Мік написав інструментальну композицію Telstar, яку записала The Tornados, і вона очолила американський чарт перед Різдвом 1962.",
+        "sourceUrl": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television",
+        "status": "confirmed",
+        "fix": "Додати посилання на довідку щодо дати першої трансатлантичної телепрограми (23 липня) і на пісню The Tornados (джерело про чарт і Joe Meek — наприклад, Billboard / uDiscover / музичні енциклопедії)."
+      },
+      {
+        "evidence": "John Lennon recalled that a Daily Mail newspaper was on his piano when he started writing \"A Day in the Life\"; Beatles Anthology and interviews document that Lennon incorporated news items including the death of Tara Browne and a local story about potholes into the lyrics. Tara Browne's name spelled 'Tara' or 'Tara' Browne (commonly spelled Tara Browne); the text writes 'Тара Браун' but had 'Тари Брауна' in one place — check Ukrainian case. The Beatles Bible and Rolling Stone discuss these sources.",
+        "claim": "Джон Леннон почав писати \"A Day in the Life\", коли перед ним на піаніно стояла газета Daily Mail, і дві замітки (про Тару Браун і про ями в Блекберні) потрапили до тексту пісні; The Beatles почали запис 19 січня 1967 року.",
+        "sourceUrl": "https://beatlesbible.com/1967/01/17/john-lennon-begins-writing-a-day-in-the-life",
+        "status": "confirmed",
+        "fix": "Уточнити транслітерацію імені: Tara Browne (Тара Броун або Тара Браун) — перевірити оригінальне написання і вживати один варіант. Додати пряме посилання на цитату з Beatles Anthology, де Lennon говорить про Daily Mail."
+      },
+      {
+        "evidence": "The article lists its sources at the end (American Songwriter, Concordia Ball site, Sin80, NPR, Britannica, NASA, CBS, uDiscover Music, Ultimate Classic Rock, Rolling Stone, Beatles Bible) — some are secondary. ProMedia editorial rules require tracing to first sources (original posts, primary documents). Several anecdotes (особливо історія з Оффенбахом) lack cited primary sources in the text.",
+        "claim": "Текст іноді посилається на другорядні або популярні видання замість першоджерел; деякі ключові факти не підкріплені першоджерелами.",
+        "sourceUrl": "",
+        "status": "doubtful",
+        "fix": "Знайти й додати першоджерела: листівки/програми балу 1864, пресрелізи/лібрето Simon & Garfunkel або оригінальні інтерв'ю, первинні архіви щодо Оффенбаха/Штрауса, оригінальну публікацію в The New York Teacher (для Meeropol), архіви NASA/British Pathé для Telstar тощо."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "«Тиха ніч» під випуск новин, вальс для балу журналістів, фото в журналі, перший телевізійний супутник і газета на піаніно в Леннона.",
+        "problem": "Це речення — нагромадження прикладів без дієслова; не зовсім зрозумілий синтаксис для першого абзацу-гачка.",
+        "fix": "Зробити яснішим: коротке речення-гачок, наприклад: «П’ять відомих пісень народилися з новин: від „Тихої ночі“ під випуск новин до газети на піаніно Джона Леннона.»"
+      },
+      {
+        "fragment": "Він повідомляє про смерть коміка **Ленні Брюса**, про марш **Мартіна Лютера Кінга** в Цицеро під Чикаго, про обвинувачення **Річарда Спека** у вбивстві.",
+        "problem": "Зайво узагальнено «він повідомляє» без вказівки, хто саме це 'він' (диктор). Також стилістично краще уникати великої купи імен у підряд без джерела поруч.",
+        "fix": "Вказати прямо: «Диктор читає короткі повідомлення про смерть коміка Ленні Брюса, марш Мартіна Лютера Кінга в Цицеро…» і додати посилання на транскрипт/джерело звукового запису, якщо доступно."
+      },
+      {
+        "fragment": "Найстаріша з них — про журналістський бал.",
+        "problem": "Невизначене вказання — читач може не одразу зрозуміти, що 'найстаріша' означає серед згаданих історій у статті.",
+        "fix": "Уточнити: «Найстаріша історія в цій добірці — про журналістський бал у Відні (1864).»"
+      },
+      {
+        "fragment": "Абель Міропол",
+        "problem": "Транслітерація імені автора вірша Strange Fruit виконана неконсистентно. Найпоширеніше написання англійською — Abel Meeropol (псевдонім Lewis Allan).",
+        "fix": "Використати узгоджену транскрипцію: «Абел Мірополь (Abel Meeropol), який писав під псевдонімом Lewis Allan» або «Abel Meeropol (укр. Абель Мірополь)». Дати латиницю при першій згадці."
+      },
+      {
+        "fragment": "У номері від 17 січня писали про суд щодо опіки над двома дітьми **Тари Брауна**, 21-річного спадкоємця пивної імперії Guinness",
+        "problem": "Ім'я по-українськи подане як «Тари Брауна» в родовому відмінку — треба узгодити транслітерацію та відмінок.",
+        "fix": "Перевірити написання імені: Tara Browne (Тара Браун); подати ім'я в називному відмінку при першій згадці й латиницею у дужках."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Звучить фортепіано, і два голоси починають «Тиху ніч». Майже одразу поверх різдвяного гімну вступає диктор вечірніх новин.",
+        "likelySource": "American Songwriter article about 7 O'Clock News/Silent Night",
+        "kind": "close_paraphrase",
+        "fix": "Потрібно перефразувати власними словами або прямо цитувати й вказати першоджерело. Додати посилання на первинний запис/транскрипт або liner notes, якщо використовуєте деталі з рецензії."
+      },
+      {
+        "fragment": "Нью-йоркський шкільний учитель **Абель Міропол** побачив фото лінчування і написав вірш. 1937 року його надрукував учительський журнал The New York Teacher під псевдонімом автора Льюїс Аллан.",
+        "likelySource": "NPR / Britannica articles about Strange Fruit",
+        "kind": "close_paraphrase",
+        "fix": "Якщо текст використовує хронологію й формулювання з цих джерел — перефразуйте й обов'язково наведіть першоджерело (The New York Teacher, 1937) або атрибуцію статті, що дає ці деталі."
+      },
+      {
+        "fragment": "Запуск так вразив британського продюсера **Джо Міка**, що він написав інструментальну композицію Telstar і записав її з гуртом The Tornados.",
+        "likelySource": "uDiscover Music / NASA / музичні довідники",
+        "kind": "close_paraphrase",
+        "fix": "Додати пряме посилання на інтерв'ю або біографічне джерело про Joe Meek і створення Telstar; при перефразуванні уникати речень, що повторюють структуру оригінальної статті."
+      }
+    ],
+    "summary": "Текст цікава підбірка музичних історій із медійним бекграундом і в цілому містить правильні ключові факти (Simon & Garfunkel, Strange Fruit, Telstar, A Day in the Life). Однак є кілька претензій: потрібно підтвердити деякі історичні деталі першоджерелами (особливо епізод 1864 року з Оффенбахом і Штраусом), виправити транслітерацію імен (Abel Meeropol, Tara Browne), додати прямі першоджерела (наприклад, Beatles Anthology для цитати Леннона, оригінальну публікацію в The New York Teacher для Meeropol), і перефразувати фрагменти, що близько повторюють формулювання з використаних популярних джерел. Стилістично варто посилити лід (з перших рядків має бути зрозуміло, що саме робить добірка) і виправити кілька незграбних речень. Також потрібно додати точні посилання на дискографічні й архівні матеріали.",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons / IMSLP / авторські архіви",
+        "what": "Фотографія титульної сторінки видання вальсу Johann Strauss II — 'Morgenblätter', 1864 (для секції про бал 'Конкордія')",
+        "whereInText": "Параграф з описом балу 1864 року",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Знімок Лоуренса Бейтлера з архівів; публічні архіви і музейні колекції (Library of Congress / NMAAHC)",
+        "what": "Оригінальна фотографія лінчування в Маріоні (Beitler photo)",
+        "whereInText": "Параграф про 1930 рік і Strange Fruit",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "NASA, British Pathé, або National Archives (архівні кадри випробувань Telstar і трансляцій)",
+        "what": "Кадри/фото запуску Telstar і пресконференції JFK, яку передав супутник",
+        "whereInText": "Секція про Telstar (1962)",
+        "type": "video"
+      },
+      {
+        "sourceHint": "Обкладинка/фото з Beatles Anthology або офіційних архівів The Beatles / Apple Corps",
+        "what": "Фото Джона Леннона за піаніно або скан випуску Daily Mail, який нібито стояв на його піаніно",
+        "whereInText": "Секція про A Day in the Life (1967)",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Пісні, що народилися з новин: від щоденного огляду до хіта в чартах",
+      "Коли газети й телевізор надихали мелодії: 5 пісень, які почалися з новин",
+      "Медіа як джерело музичних ідей: від вальсу на журналістському балу до \"A Day in the Life\""
+    ],
+    "presentation": [
+      {
+        "suggestion": "Переписати перший абзац-лід так, щоб одразу було зрозуміло, що це добірка пісень, натхнених конкретними медійними подіями; дати короткий опис формату (хронологічно).",
+        "why": "Сильний лід допомагає читачу швидко зрозуміти фокус і вирішити, чи читати далі."
+      },
+      {
+        "suggestion": "Кожну історію оформити у блок: 1) заголовок з роком, 2) короткий факт (що сталося), 3) джерело (першоджерело/архів), 4) музичний приклад (вбудоване відео або посилання).",
+        "why": "Структуровані блоки полегшують сприйняття й відповідають редакційним правилам ProMedia."
+      },
+      {
+        "suggestion": "Виноску або помітку при цитаті Леннона: додати пряму цитату з Beatles Anthology і посилання на сторінку/сторінки, де вона є.",
+        "why": "Твердження про джерело натхнення музиканта є ключовим і має бути підкріпленим першоджерелом."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "Так звучить 7 O'Clock News/Silent Night, останній трек альбому Parsley, Sage, Rosemary and Thyme, який дует Simon & Garfunkel видав 1966 року.",
+        "rule": "При першій згадці людини вказати повне ім'я і найвищу посаду/роль у тексті; при посиланні на твір — навести першоджерело (лінер-ноти / архів).",
+        "fix": "Зробити 'Пол Саймон і Арт Ґарфанкел' першим словом у реченні й додати посилання на дискографію або оригінальні liner notes."
+      },
+      {
+        "fragment": "Джерела: American Songwriter, сайт балу «Конкордія», Sin80, NPR, Британська енциклопедія, NASA, CBS News, uDiscover Music, Ultimate Classic Rock, Rolling Stone, The Beatles Bible.",
+        "rule": "Завжди копати до першого джерела; в списку джерел вказати прямі посилання на першоджерела там, де вони існують.",
+        "fix": "Замість загального списку додати інлайнові посилання на оригінальні джерела (наприклад, Beatles Anthology, The New York Teacher 1937 публікація, архівні програми Concordia Ball 1864 тощо)."
+      },
+      {
+        "fragment": "Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіА» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.",
+        "rule": "ПроМедіА згадується як ГО «ПроМедіА» (ProMedia) при першій згадці, але у тексті треба уникати друкарських помилок у назві організації.",
+        "fix": "Уточнити написання ГО «ПроМедіа» (ProMedia) згідно з правилами і виправити, якщо є помилка."
+      }
+    ]
+  }
+}
