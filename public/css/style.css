@@ -1610,10 +1610,14 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .article-aside { display: flex; flex-direction: column; gap: 28px; align-self: stretch; padding-top: 30px; }
   .article-aside-title { margin: 0 0 12px; font-size: 12px; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--ink); display: flex; align-items: center; gap: 10px; }
   .article-aside-title::before { content: ""; width: 22px; height: 3px; background: var(--accent); flex: none; }
+  /* «Найчитаніше» — картка в стилі трендів Bluesky (owner, 2026-12-07). */
+  .article-aside-popular { background: var(--card); border: 1px solid var(--border); border-radius: 14px; padding: 16px 16px 10px; }
+  .article-aside-popular-title { margin: 0 0 8px; display: flex; align-items: center; gap: 7px; font-size: 15.5px; line-height: 1.25; font-weight: 800; white-space: nowrap; letter-spacing: 0; text-transform: none; color: var(--ink); }
+  .article-aside-popular-icon { flex: none; color: var(--accent-dark); }
   .article-aside-popular ol { list-style: none; counter-reset: pop; margin: 0; padding: 0; }
-  .article-aside-popular li { counter-increment: pop; display: grid; grid-template-columns: 26px 1fr; padding: 10px 0; border-top: 1px solid var(--border); font-size: 15px; line-height: 1.4; font-weight: 500; }
-  .article-aside-popular li::before { content: counter(pop); color: var(--accent-dark); font-weight: 600; }
-  .article-aside-popular a { color: var(--ink); text-decoration: none; font-weight: 500; }
+  .article-aside-popular li { counter-increment: pop; display: grid; grid-template-columns: 22px 1fr; align-items: baseline; padding: 7px 0; font-size: 15px; line-height: 1.35; }
+  .article-aside-popular li::before { content: counter(pop) "."; color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
+  .article-aside-popular a { color: var(--ink); text-decoration: none; font-weight: 500; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; line-clamp: 2; overflow: hidden; }
   .article-aside-popular a:hover { color: #b36a00; }
   .article-aside-sticky { position: sticky; top: 90px; display: flex; flex-direction: column; gap: 10px; }
   .article-aside-service { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: var(--ink); color: #fff; text-decoration: none; border-radius: 6px; border-left: 3px solid var(--accent); }

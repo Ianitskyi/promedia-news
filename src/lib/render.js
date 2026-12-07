@@ -2059,7 +2059,7 @@ function articleAuthorLd(tags, lang) {
   return PROMEDIA_ORG_LD;
 }
 
-export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = [] }) {
+export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
@@ -2141,7 +2141,12 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
 
 // Права колонка статті на десктопі (owner, 2026-11-22): «Найчитаніше», підписка на розсилку
 // і липкий блок плоских банерів сервісів ПроМедіа; з 2026-12-02 у липкому блоці ще «Медіабренди» і соцмережі. На мобільних колонку приховано.
-const ASIDE_POPULAR_LABEL = { uk: "Найчитаніше за місяць", en: "Most read this month", crh: "Ay içinde en çoq oqulğanlar", de: "Meistgelesen in diesem Monat", pl: "Najczęściej czytane w tym miesiącu", fr: "Les plus lus ce mois-ci" };
+// З 07.12.2026 — картка в стилі трендів Bluesky; період у підписі той, за який справді рахували.
+const ASIDE_POPULAR_LABEL = {
+  week: { uk: "Найчитаніше за тиждень", en: "Most read this week", crh: "Afta içinde en çoq oqulğanlar", de: "Meistgelesen dieser Woche", pl: "Najczęściej czytane w tym tygodniu", fr: "Les plus lus de la semaine" },
+  month: { uk: "Найчитаніше за місяць", en: "Most read this month", crh: "Ay içinde en çoq oqulğanlar", de: "Meistgelesen in diesem Monat", pl: "Najczęściej czytane w tym miesiącu", fr: "Les plus lus ce mois-ci" }
+};
+const TREND_ICON = `<svg class="article-aside-popular-icon" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true" focusable="false"><path d="M3 17l6-6 4 4 7-7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 8h6v6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
 // «Проєкти», а не «Сервіси» (owner, 2026-12-03).
 const ASIDE_SERVICES_LABEL = { uk: "Проєкти ПроМедіа", en: "ProMedia projects", crh: "ProMedia leyhaları", de: "ProMedia-Projekte", pl: "Projekty ProMedia", fr: "Projets de ProMedia" };
 const BRANDS_ASIDE_URL = BRANDS_BASE_URL || "https://brands.promedia.report";
@@ -2173,9 +2178,10 @@ const ASIDE_SERVICES = [
 ];
 
 function articleAside(popular, lang) {
-  const items = (popular || []).slice(0, 10);
+  const items = (popular?.items || []).slice(0, 7);
+  const label = ASIDE_POPULAR_LABEL[popular?.period === "week" ? "week" : "month"];
   const popularHtml = items.length ? `<section class="article-aside-block article-aside-popular">
-      <h2 class="article-aside-title">${escapeHtml(pick(ASIDE_POPULAR_LABEL, lang))}</h2>
+      <h2 class="article-aside-popular-title">${TREND_ICON}<span>${escapeHtml(pick(label, lang))}</span></h2>
       <ol>${items.map(a => `<li><a href="${langPrefix(lang)}/article/${escapeHtml(a.slug)}">${escapeHtml(articleTitle(a, lang))}</a></li>`).join("")}</ol>
     </section>` : "";
   const services = ASIDE_SERVICES.filter(sv => !sv.langs || sv.langs.includes(lang)).map(sv => `<a class="article-aside-service article-aside-service--${sv.key}" href="${escapeHtml(pick(sv.url, lang))}">
