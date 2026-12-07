@@ -1355,6 +1355,9 @@ const NAV_LABELS = {
 // Адреси сусідніх сайтів мережі для кожної мови. Communities, research і
 // atlas і рейтинг журфаків мають crh-версію; promedia.report — ні, тож
 // кримськотатарський читач потрапляє на його українську версію.
+// guide.promedia.report has no DNS record yet; the guide is served from GitHub Pages (uk + en only).
+const COMMUNITY_GUIDE_URL = "https://ianitskyi.github.io/promedia-community-guide/";
+
 const NETWORK_URLS = {
   communities: { uk: "https://communities.promedia.report/", en: "https://communities.promedia.report/en/", crh: "https://communities.promedia.report/crh/" },
   ratings: { uk: "https://ratings.promedia.report/", en: "https://ratings.promedia.report/en/", crh: "https://ratings.promedia.report/crh/" },
@@ -1793,7 +1796,7 @@ function mosaicPromoTemplates(lang) {
   }, lang);
   return ["guide", "ratings"].map(project => {
     const [brand, title, action] = copy[project];
-    const href = project === "guide" ? "https://guide.promedia.report/" + (lang === "uk" ? "" : extLang(lang) + "/") : NETWORK_URLS.ratings[extLang(lang)];
+    const href = project === "guide" ? COMMUNITY_GUIDE_URL + (lang === "uk" ? "" : "en/") : NETWORK_URLS.ratings[extLang(lang)];
     const graphic = project === "guide"
       ? '<path d="M22 32Q48 19 70 34Q94 19 120 32V121Q94 108 70 123Q48 108 22 121Z"/><path d="M70 34V123M33 47L56 45M33 59L56 57M84 45L108 47M84 57L108 59"/>'
       : '<path d="M22 128H126M30 128V88H51V128M65 128V60H86V128M100 128V29H121V128"/><path d="M24 62L62 35L82 43L119 10"/>';
