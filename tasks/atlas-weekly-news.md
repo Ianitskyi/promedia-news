@@ -7,7 +7,8 @@
 КРОК 1. Перевір результат Action
 Підключи Ianitskyi/promedia-atlas (access: read) — promedia-news уже склоновано (див. COMMON.md).
 gh run list -R Ianitskyi/promedia-atlas --workflow update-registry.yml -L 1 --json status,conclusion,createdAt,databaseId
-- Запуск старший за 6 годин → PushNotification «⚠️ Атлас: щотижнева перевірка реєстру Нацради сьогодні не запускалася. Перевір GitHub Actions у promedia-atlas.» і заверши.
+(Завдання запускається щопонеділка о 23:47 за Києвом — рішення Андрія Яніцького, 07.12.2026: GitHub запускає розклад Action із запізненням, зазвичай увечері між 20:00 і 22:00 UTC. Новина, що вийде після 00:00, сама переноситься на 07:00.)
+- Останній запуск створено не сьогодні (дата createdAt за UTC раніша за сьогоднішній понеділок) → PushNotification «⚠️ Атлас: щотижнева перевірка реєстру Нацради сьогодні не запускалася. Перевір GitHub Actions у promedia-atlas.» і заверши.
 - Ще не completed → чекай по 5 хвилин, до 3 разів.
 - conclusion = failure → gh run view <id> -R Ianitskyi/promedia-atlas --log-failed | tail -40, і PushNotification «⚠️ Атлас: оновлення реєстру Нацради не вдалося — [причина одним реченням]» (типові: портал недоступний; «Unexpected size change» — потрібна ручна перевірка файлу; «Source changed under the same date»). Заверши.
 - success і в лозі (gh run view <id> --log) є «No new snapshot» → нічого не надсилай, тихо заверши.

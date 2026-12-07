@@ -11,7 +11,7 @@
 | ProMedia: незалежна перевірка якості новин (+ перевірка запланованих перед виходом) | щодня 20:43 | `promedia-qa-evening.md`, `promedia-prepublish-refresh.md` |
 | ProMedia: пост для LinkedIn за матеріалами сайту | пн і чт 08:41 | `promedia-linkedin.md` |
 | Тижневий звіт: читачі мовних версій сайту ПроМедіа | пн 09:47 | `promedia-language-report.md` |
-| Нацрада — реєстр медіа → Atlas → новина | пн 11:47 | `atlas-weekly-news.md` |
+| Нацрада — реєстр медіа → Atlas → новина | пн 23:47 | `atlas-weekly-news.md` |
 | BRIEF: ранковий сторож випуску | щодня 07:56 | `brief-watchdog.md` |
 
 
