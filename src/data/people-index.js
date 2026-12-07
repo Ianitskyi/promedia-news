@@ -5371,6 +5371,28 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nataliia-lygachova",
+    "tag": "Наталія Лигачова",
+    "aliases": [
+      "Наталія Лігачова",
+      "Наталя Лігачова",
+      "Nataliya Ligachova",
+      "Nataliia Lyhachova"
+    ],
+    "name": {
+      "uk": "Наталія Лигачова",
+      "en": "Nataliia Lygachova"
+    },
+    "role": {
+      "uk": "шеф-редакторка «Детектора медіа»",
+      "en": "Editor-in-chief of Detector Media"
+    },
+    "summary": {
+      "uk": "Медіаекспертка, засновниця «Телекритики» (2001), з 2016 року — «Детектора медіа», головного українського видання-«вочдога» медіа.",
+      "en": "Media expert who founded Telekrytyka in 2001 and, since 2016, has led its successor Detector Media, Ukraine's leading media watchdog."
+    }
+  },
+  {
     "slug": "nataliia-movshovych",
     "tag": "Наталія Мовшович",
     "aliases": [],
