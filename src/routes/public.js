@@ -16,16 +16,11 @@ const POPULAR_TTL_MS = 10 * 60 * 1000;
 const popularMemo = new Map();
 
 // «Найчитаніше» у правій колонці (owner, 07.12.2026 — у стилі трендів Bluesky):
-// 7 позицій за переглядами GA4 за тиждень; якщо свіжих за тиждень менше п'яти — за місяць.
-// Підпис блоку завжди відповідає реальному періоду ("week" / "month").
+// 7 найчитаніших (GA4) за останні 30 днів, без поточної новини.
 export const POPULAR_ASIDE_SIZE = 7;
-const POPULAR_WEEK_MIN = 5;
-export function pickPopular(list, excludeId, now = Date.now()) {
-  const pool = (list || []).filter(a => a.id !== excludeId);
-  const weekAgo = now - 7 * 24 * 60 * 60 * 1000;
-  const week = pool.filter(a => Date.parse(a.published_at) >= weekAgo);
-  if (week.length >= POPULAR_WEEK_MIN) return { period: "week", items: week.slice(0, POPULAR_ASIDE_SIZE) };
-  return { period: "month", items: pool.slice(0, POPULAR_ASIDE_SIZE) };
+export function pickPopular(list, excludeId) {
+  const items = (list || []).filter(a => a.id !== excludeId).slice(0, POPULAR_ASIDE_SIZE);
+  return { period: "month", items };
 }
 
 async function popularList(db, lang) {
@@ -34,7 +29,7 @@ async function popularList(db, lang) {
   if (hit && Date.now() - hit.at < POPULAR_TTL_MS) return hit.list;
   try {
     const { results } = await db.prepare(
-      "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, published_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[key] || "") + " AND published_at >= datetime('now', '-30 days') ORDER BY COALESCE(av.ga4_views, 0) DESC, published_at DESC LIMIT 40"
+      "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, published_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[key] || "") + " AND published_at >= datetime('now', '-30 days') ORDER BY COALESCE(av.ga4_views, 0) DESC, published_at DESC LIMIT 8"
     ).all();
     const list = results || [];
     popularMemo.set(key, { at: Date.now(), list });
@@ -494,7 +489,7 @@ ${entries.join("\n")}
     const [relatedMediaNames, relatedUniversities, popularArticles] = await Promise.all([
       fetchRelatedMediaNames(relatedIds, env, baseUrl),
       fetchRelatedUniversities(relatedIds, env, baseUrl),
-      // «Найчитаніше» у правій колонці: найпопулярніші (GA4) за тиждень (або місяць), без поточної.
+      // «Найчитаніше» у правій колонці: найпопулярніші (GA4) за місяць, без поточної.
       // Список однаковий для всіх статей, тож тримаємо його в пам'яті воркера 10 хвилин,
       // а не читаємо з D1 на кожній сторінці (27.11.2026 — ліміт читань).
       popularList(db, lang).then(list => pickPopular(list, article.id))
