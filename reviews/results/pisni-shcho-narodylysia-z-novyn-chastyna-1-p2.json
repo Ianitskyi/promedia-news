@@ -1,0 +1,169 @@
+{
+  "slug": "pisni-shcho-narodylysia-z-novyn-chastyna-1",
+  "kind": "article",
+  "pass": 2,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "8b83ff356d2c2ab157590482a7a7ae46d2a6fd9e",
+  "reviewedAt": "2026-12-07T09:42:43.935Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Simon & Garfunkel, album Parsley, Sage, Rosemary and Thyme (1966); track 7 O'Clock News/Silent Night includes recited news items read by radio personality Charlie O'Donnell. American Songwriter article cites these details.",
+        "claim": "7 O'Clock News/Silent Night is on the 1966 album Parsley, Sage, Rosemary and Thyme; news items read by Charlie O'Donnell; song juxtaposes 'Silent Night' with news about Lenny Bruce, Martin Luther King march in Cicero, and charges against Richard Speck.",
+        "sourceUrl": "https://americansongwriter.com/todays-song-for-christmas-2020-simon-garfunkel-silent-night/?nb=1",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Concordia Ball official history page recounts foundation and interruptions; Sin80 (music reference) describes Strauss/Oefferbach waltzes and titles Abendblätter/Morgenblätter; IMSLP has scans of original publications.",
+        "claim": "Press club Concordia (founded 1859) organized a journalists' ball in Vienna; on 12 January 1864 Offenbach dedicated an unnamed waltz and Strauss the waltz Morgenblätter; committee named Offenbach's Abendblätter and Strauss's Morgenblätter; Offenbach absent and Strauss conducted Offenbach's waltz.",
+        "sourceUrl": "https://concordiaball.at/history.html",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "NPR story on the Marion lynching (1930) names victims Thomas Shipp and Abram Smith and photographer Lawrence Beitler; British and US reference works corroborate.",
+        "claim": "On 7 August 1930 a lynch mob in Marion, Indiana hanged Thomas Shipp and Abram Smith; photographer Lawrence Beitler took a now-famous photograph.",
+        "sourceUrl": "https://www.npr.org/2010/08/06/129025516/strange-fruit-anniversary-of-a-lynching",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Encyclopaedia Britannica article on 'Strange Fruit' credits teacher Abel Meeropol (published as Lewis Allan) writing the poem after seeing the photograph; Billie Holiday recorded the song in 1939.",
+        "claim": "Abel Meeropol saw the photograph and wrote the poem that became 'Strange Fruit', published under the pseudonym Lewis Allan; Billie Holiday recorded the song in 1939.",
+        "sourceUrl": "https://www.britannica.com/topic/Strange-Fruit-song",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "NASA history page: Telstar launched 10 July 1962 from Cape Canaveral; first public transatlantic TV transmissions followed; CBS News also recounts Telstar carrying footage including a Kennedy press conference.",
+        "claim": "Telstar was launched 10 July 1962 from Cape Canaveral; it relayed television, telephone conversations and facsimiles; first public transatlantic TV programme was 23 July 1962 with a Kennedy press conference seen in Europe.",
+        "sourceUrl": "https://www.nasa.gov/history/telstar-opened-era-of-global-satellite-television",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Multiple music histories (e.g., uDiscover Music) credit Joe Meek as the producer/composer behind 'Telstar' and say the Tornados' 'Telstar' reached #1 on Billboard HOT 100 in Dec 1962; BBC and other sources confirm they were the first British group to top US chart before Beatles.",
+        "claim": "The instrumental 'Telstar' (inspired by the Telstar satellite) was written/produced by Joe Meek and recorded by The Tornados; it reached number one in the US in December 1962, making The Tornados the first British group to top US charts before the Beatles.",
+        "sourceUrl": "https://www.udiscovermusic.com/stories/telstar-the-tornados-joe-meek-story/",
+        "status": "confirmed",
+        "fix": "Replace 'Джо Міка' with correct name 'Джо Мік (Joe Meek)' and note his role as producer/composer."
+      },
+      {
+        "evidence": "The Beatles Anthology contains Lennon recollections; Ultimate Classic Rock cites Lennon saying the Daily Mail was on the piano while he wrote 'A Day in the Life'. The Beatles Bible entry for 17 January 1967 documents the newspaper items (Tara/Tara Browne and Blackburn potholes) and recording start date.",
+        "claim": "John Lennon recalled that a copy of the Daily Mail was on the piano while he was writing 'A Day in the Life'; the Daily Mail items that inspired lyrics were about Tara Browne's (spelling) court story and a Blackburn council report of 4,000 potholes; Beatles began recording the song 19 January 1967.",
+        "sourceUrl": "https://ultimateclassicrock.com/newspaper-beatles-a-day-in-the-life/",
+        "status": "confirmed",
+        "fix": "Correct the name spelling to 'Tara Browne' (not 'Tara Brown')."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Абель Міропол",
+        "problem": "Ім'я написано неправильно (замість 'Абель Міропол' має бути 'Abel Meeropol'), але важливіше — транслітерація та правильне ім'я. У тексті використано 'Міропол' замість 'Меєропол' або 'Міропол' — англомовні джерела вказують 'Abel Meeropol'.",
+        "fix": "Замінити на 'Абель Міропол (Abel Meeropol)' або усталену українську транскрипцію 'Абель Міропол' — але передусім перевірити і привести як 'Абель Міропол (Abel Meeropol)'."
+      },
+      {
+        "fragment": "Джо Міка",
+        "problem": "Невірна передача імені Joe Meek — 'Джо Міка' некоректно відтворює ім'я та може вводити в оману.",
+        "fix": "Замінити на 'Джо Мік (Joe Meek)' або 'Joe Meek (Джо Мік)' та зазначити його як продюсера/композитора пісні 'Telstar'."
+      },
+      {
+        "fragment": "Тара Брауна",
+        "problem": "Ім'я написано 'Тара Брауна' — правильне прізвище спадкоємця Guinness англомовних джерел: 'Tara Browne'.",
+        "fix": "Замінити на 'Тара Браун (Tara Browne)' з приміткою про вік і статус, як у джерелі."
+      },
+      {
+        "fragment": "«Я писав A Day in the Life, а Daily Mail стояла переді мною на піаніно»",
+        "problem": "Цитата подана без точної посилання на першоджерело (The Beatles Anthology). Також в українській частині імена та посади не оформлені за редакційними правилами (перша згадка — ім'я й посада жирним).",
+        "fix": "Додати посилання на The Beatles Anthology як першоджерело цитати і оформити перші згадки людей за правилами ProMedia (ім'я й найвища посада/рід діяльності жирним)."
+      },
+      {
+        "fragment": "Він повідомляє про смерть коміка Ленні Брюса, про марш Мартіна Лютера Кінга в Цицеро під Чикаго...",
+        "problem": "Назви географічних об'єктів і подій мають бути чіткі: 'Cicero, Illinois' варто перекласти як 'Цицеро (Іллінойс, США)'. Також варто вказати джерело конкретних оголошень (текст читався з конкретного архівного повідомлення).",
+        "fix": "Уточнити географію та додати джерело стенограми/тексту дикторського прочитання на треку."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Звучить фортепіано, і два голоси починають «Тиху ніч». Майже одразу поверх різдвяного гімну вступає диктор вечірніх новин.",
+        "likelySource": "American Songwriter / інші рецензії на 7 O'Clock News/Silent Night",
+        "kind": "close_paraphrase",
+        "fix": "Перефразувати власними словами і вказати, що опис базується на прослуховуванні треку й на джерелі (American Songwriter)."
+      },
+      {
+        "fragment": "Нью-йоркський шкільний учитель Абель Міропол побачив фото лінчування і написав вірш. 1937 року його надрукував учительський журнал The New York Teacher під псевдонімом автора Льюїс Аллан.",
+        "likelySource": "Britannica, NPR",
+        "kind": "close_paraphrase",
+        "fix": "Зробити явне посилання на первинне джерело публікації в The New York Teacher або на надійний біографічний довідник і перефразувати."
+      }
+    ],
+    "summary": "Текст розповідає п'ять історій пісень, які надихнулися медіа: Simon & Garfunkel (1966), вальси 1864 року у Відні (Offenbach/Strauß), 'Strange Fruit' (натхненна фотографією лінчування, 1930), 'Telstar' (інструментал, 1962) і 'A Day in the Life' (The Beatles, 1967). Загалом джерела в основному вказані, але є кілька фактичних помилок в іменах (Abel Meeropol, Joe Meek, Tara Browne) і стилістичні невідповідності редакційним правилам ProMedia.",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons / IMSLP / архіви",
+        "what": "Обкладинка альбому Parsley, Sage, Rosemary and Thyme або кадр/скрінштейн обкладинки",
+        "whereInText": "Блок про 7 O'Clock News/Silent Night (перший розділ)",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "IMSLP / Wikimedia Commons (public domain скани партитур 1864)",
+        "what": "Скан титульної сторінки видання Morgenblätter (1864)",
+        "whereInText": "Розділ про 1864 рік (під 이미 вже є картинка — перевірити джерело і підпис)",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "NPR або Library of Congress (архівний файл фотографії), з попередженням про чутливий контент",
+        "what": "Фотографія лінчування в Маріон, Індіана, знімок Lawrence Beitler (чутливе зображення)",
+        "whereInText": "Розділ про 1939 / Strange Fruit (підкреслити етичну примітку щодо контенту)",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "NASA image library / British Pathé",
+        "what": "Фото/кадр супутника Telstar або кінохроніка показу пресконференції JFK через Telstar",
+        "whereInText": "Розділ про Telstar (1962)",
+        "type": "video"
+      },
+      {
+        "sourceHint": "The Beatles / Apple Corps (офіційні архіви)",
+        "what": "Фотографія Джона Ленона за піаніно або вирізка з Daily Mail (як ілюстрація теми)",
+        "whereInText": "Розділ про 1967 і 'A Day in the Life'",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Пісні, що народилися з газет і телехронік: як новини стали музикою",
+      "Вальс, лінчування, супутник, газета на піаніно: 5 пісень, народжених із медіа",
+      "Коли новини входили в музику: від 1864 до 1967"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Почати матеріал із короткого натграфа (одного-двох речень), що чітко відповідає на питання 'що сталося' — наприклад: 'Кілька відомих пісень народилися прямо з газетних заголовків, репортажів і фотографій.'",
+        "why": "Зараз лід трохи описовий; чіткий гачок допоможе читачеві одразу зрозуміти тему."
+      },
+      {
+        "suggestion": "Упорядкувати кожен розділ за схемою: що сталося → джерело/першоджерело → як це стало піснею → лінк/посилання на аудіо чи відео.",
+        "why": "Відповідає редакційним правилам ProMedia: що, де, коли → звідки ми це знаємо → цитата/подробиці → контекст."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "Імена в тексті (наприклад, Пол Саймон, Арт Ґарфанкел) — жирні, але без посад",
+        "rule": "Перша згадка людини має бути ім'я і прізвище жирним плюс найвища посада/рід діяльності (наприклад, 'Пол Саймон — американський співак і автор пісень').",
+        "fix": "Додати до кожної першої згадки коротку ідентифікацію (посаду/професію) і зберегти жирний шрифт для імені."
+      },
+      {
+        "fragment": "Джерела у списку внизу (American Songwriter, сайт балу «Конкордія», Sin80, NPR...)",
+        "rule": "Потрібно посилатися на ПЕРШОДЖЕРЕЛА в тексті поруч із твердженням, не лише в кінці списку; уникаємо посилань на агрегатори.",
+        "fix": "Вставити прямі посилання на першоджерела (наприклад, The Beatles Anthology для цитати Ленона, оригінальну публікацію в The New York Teacher або на архівне джерело, якщо доступне)."
+      },
+      {
+        "fragment": "Використано 'Абель Міропол' та 'Джо Міка' і 'Тара Брауна'",
+        "rule": "Кожне ім'я має бути точно перевірено з першоджерела; якщо ім'я не знайдено, позначити ❌.",
+        "fix": "Виправити всі транскрипції імен згідно з надійними джерелами: 'Abel Meeropol' → 'Абель Міропол/Мірополь (вказати правильну транслітерацію)', 'Joe Meek' → 'Джо Мік', 'Tara Browne' → 'Тара Браун'."
+      }
+    ]
+  }
+}
