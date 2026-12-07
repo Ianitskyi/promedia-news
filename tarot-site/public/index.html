@@ -30,7 +30,7 @@
 :root[data-theme=light],:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html,body{height:100%}
-body{margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto;
+body{margin:0;height:100vh;height:100dvh;overflow:hidden;display:grid;grid-template-rows:auto minmax(0,1fr) auto auto auto;
  background:radial-gradient(ellipse 60% 50% at 50% 46%,#26103a 0%,#140a20 60%,#07040c 100%);color:var(--ink);font:16px/1.5 Manrope,system-ui,sans-serif}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 #bg{position:fixed;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
@@ -112,11 +112,26 @@ header h1{font:700 clamp(28px,6.6vw,42px)/1.05 "Cormorant SC",Georgia,serif;marg
 .btn::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,#fff7 50%,transparent);animation:sheen 4.5s ease-in-out infinite}
 @keyframes sheen{0%,70%{left:-60%}100%{left:130%}}
 .btn svg{width:14px;height:14px;flex:none}
+.btn.done{background:transparent;color:#e2c27a;box-shadow:0 0 0 1px #e2c27a88;cursor:default;opacity:1}.btn.done::after{display:none}.btn.done svg path{fill:#e2c27a}
 .btn:hover{filter:brightness(1.06)}.btn:active{transform:scale(.98)}.btn:disabled{opacity:.8;cursor:wait}
 .btn:focus-visible,.ghost:focus-visible{outline:3px solid #6fb4ff;outline-offset:3px}
 footer{text-align:center;color:#a8907f;font-size:13px;padding:8px 16px max(10px,env(safe-area-inset-bottom));line-height:1.35}
 footer a{color:var(--gold)}
 </style>
+<style>
+.spread{display:flex;justify-content:center;gap:8px;padding:2px 16px 4px;min-height:74px;align-items:flex-end}
+.slot{width:40px;aspect-ratio:260/440;border-radius:4px;border:1px dashed #e2c27a55;background:#0b123066;padding:0;position:relative;overflow:hidden;flex:none}
+.slot.on{border:0;cursor:pointer;box-shadow:0 4px 10px #000a,0 0 0 1px #e2c27a88;transition:transform .2s,box-shadow .2s}
+.slot.on:hover{transform:translateY(-3px)}
+.slot.cur{transform:translateY(-6px);box-shadow:0 6px 14px #000c,0 0 0 2px #f1d27f}
+.slot svg{position:absolute;inset:0;width:100%;height:100%;display:block}
+.slot:focus-visible{outline:3px solid #6fb4ff;outline-offset:2px}
+.fly{position:fixed;z-index:20;border-radius:4.5% / 2.7%;overflow:hidden;transform-origin:0 0;pointer-events:none;box-shadow:0 18px 40px #000c}
+.fly svg{position:absolute;inset:0;width:100%;height:100%}
+.deck.empty .under{display:none}
+@media (max-height:600px){.spread{min-height:58px}.slot{width:32px}}
+</style>
+<div class="spread" id="spread" role="group"></div>
 <section class="ctl">
   <div class="share" id="share"></div>
   <button class="btn" id="go" type="button"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0l1.3 3.7L10 5 6.3 6.3 5 10 3.7 6.3 0 5l3.7-1.3z" fill="#7a4f12"/></svg><span id="goTxt">Витягнути карту на 2027</span><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0l1.3 3.7L10 5 6.3 6.3 5 10 3.7 6.3 0 5l3.7-1.3z" fill="#7a4f12"/></svg></button>
@@ -203,11 +218,11 @@ const D=[
 [21,"Ваші тексти стануть популярними за кордоном. Їх перекладуть усіма мовами світу.","Your stories will become popular abroad. They'll be translated into every language in the world."]
 ];
 const T={
-uk:{title:"Вероніка Феншуй",go:"Витягнути карту на 2027",again:"Витягнути ще одну",back:"Вероніка Феншуй",
+uk:{title:"Вероніка Феншуй",go:"Витягнути карту на 2027",next:n=>"Наступна карта · ще "+n,done:"Нові карти — завтра",hand:"Ваші карти на сьогодні",open:"Відкрити карту",back:"Вероніка Феншуй",
  shareBtn:"Поширити передбачення",copy:"Скопіювати текст",copied:"Скопійовано",fail:"Не вдалося",
  share:(a,t)=>"Вероніка Феншуй витягла мені на 2027 рік карту «"+a+"»: "+t+" Витягніть свою:",
  foot:'Пародійна гра <a href="https://promedia.report">ПроМедіа</a>'},
-en:{title:"Media Tarot",go:"Draw my 2027 card",again:"Draw another",back:"Media Tarot",
+en:{title:"Media Tarot",go:"Draw my 2027 card",next:n=>"Next card · "+n+" left",done:"New cards tomorrow",hand:"Your cards for today",open:"Open card",back:"Media Tarot",
  shareBtn:"Share my card",copy:"Copy text",copied:"Copied",fail:"Couldn't copy",
  share:(a,t)=>"Media Tarot drew me "+a+" for 2027: "+t+" Draw yours:",
  foot:'A parody game by <a href="https://promedia.report">ProMedia</a>'}
@@ -216,7 +231,13 @@ const SITE='https://tarot.promedia.report';
 const SLUG=['0','i','ii','iii','iv','v','vi','vii','viii','ix','x','xi','xii','xiii','xiv','xv','xvi','xvii','xviii','xix','xx','xxi'];
 const $=id=>document.getElementById(id);
 const card=$('card'),go=$('go'),share=$('share');
-const used=new Set();let cur=null,busy=false,L='uk';
+let cur=null,busy=false,L='uk';
+// Ліміт: 5 карт на день на пристрій (зберігається в браузері; опівночі за місцевим часом — нова п'ятірка).
+const DAILY=5;
+const today=()=>{const d=new Date();return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0')};
+let hand=[],view=-1;
+try{const st=JSON.parse(localStorage.getItem('vf-hand')||'null');if(st&&st.day===today()&&Array.isArray(st.hand))hand=st.hand.filter(i=>Number.isInteger(i)&&D[i]).slice(0,DAILY)}catch(e){}
+const save=()=>{try{localStorage.setItem('vf-hand',JSON.stringify({day:today(),hand}))}catch(e){}};
 const ARCH='M0 256V100A100 100 0 0 1 200 100V256Z';
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function frame(n,name,art){
@@ -232,20 +253,26 @@ function frame(n,name,art){
   <text x="130" y="${284+fs*.34}" text-anchor="middle" font-family="Cormorant SC,serif" font-weight="700" font-size="${fs.toFixed(1)}" fill="#e2c27a" paint-order="stroke" stroke="#0b1230" stroke-width="9">${esc(name)}</text>`;
 }
 function pick(){
-  let pool=D.map((d,i)=>i).filter(i=>!used.has(i)&&(!cur||D[i][0]!==cur[0]));
-  if(!pool.length){used.clear();pool=D.map((d,i)=>i).filter(i=>!cur||D[i][0]!==cur[0])}
-  const i=pool[Math.floor(Math.random()*pool.length)];used.add(i);return D[i];
+  const arcs=new Set(hand.map(i=>D[i][0]));
+  const pool=D.map((d,i)=>i).filter(i=>!arcs.has(D[i][0]));
+  return pool[Math.floor(Math.random()*pool.length)];
 }
 function fit(){
   const p=$('cText'),box=p.parentElement,h=card.clientHeight;if(!h||!cur)return;
   const cs=getComputedStyle(box),avH=box.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),avW=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
   let s=Math.min(h*.05,22);p.style.fontSize=s+'px';
-  while(s>11&&(p.offsetHeight>avH||p.scrollWidth>avW)){s-=.5;p.style.fontSize=s+'px'}
+  // +1 px: scrollWidth округлюється до цілого, тож без запасу текст «не вміщався» і шрифт падав до мінімуму.
+  while(s>11&&(p.offsetHeight>avH+1||p.scrollWidth>avW+1)){s-=.5;p.style.fontSize=s+'px'}
 }
 function face(){
   if(!cur)return;const a=ARC[cur[0]],en=L==='en',name=en?a[2]:a[1];
   $('frontSvg').innerHTML=frame(a[0],name,ART[cur[0]]());$('frontSvg').setAttribute('aria-label',a[0]+' · '+name);
-  $('cText').textContent=en?cur[2]:cur[1];fit();
+  $('cText').textContent=en?cur[2]:cur[1];
+  // Підбираємо розмір шрифту ще до показу лиця карти — інакше текст на мить з'являвся великим.
+  const fr=card.querySelector('.front'),hidden=!card.classList.contains('flip');
+  if(hidden){fr.style.display='block';fr.style.visibility='hidden'}
+  fit();
+  if(hidden){fr.style.display='';fr.style.visibility=''}
 }
 function paintBack(){
   const h=BACK(T[L].back);$('backSvg').innerHTML=h;
@@ -267,24 +294,61 @@ function links(){
   c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(s+' '+cardUrl());c.textContent=t.copied}catch(e){c.textContent=t.fail}setTimeout(()=>{c.textContent=T[L].copy},1800)});
   share.append(c);
 }
+function label(){
+  const t=T[L],left=DAILY-hand.length;
+  $('goTxt').textContent=left<=0?t.done:hand.length?t.next(left):t.go;
+  go.disabled=busy||left<=0;go.classList.toggle('done',left<=0);
+  document.querySelector('.deck').classList.toggle('empty',left<=0);
+}
+function renderSpread(){
+  const sp=$('spread'),t=T[L];sp.setAttribute('aria-label',t.hand);sp.textContent='';
+  for(let k=0;k<DAILY;k++){
+    if(k<hand.length){
+      const d=D[hand[k]],a=ARC[d[0]],name=L==='en'?a[2]:a[1];
+      const b=document.createElement('button');b.type='button';b.className='slot on'+(k===view?' cur':'');
+      b.setAttribute('aria-label',t.open+': '+a[0]+' · '+name);
+      b.innerHTML='<svg viewBox="0 0 260 440" class="eng" aria-hidden="true">'+frame(a[0],name,ART[d[0]]())+'</svg>';
+      b.addEventListener('click',()=>showSlot(k));sp.append(b);
+    }else{const e=document.createElement('span');e.className='slot';e.setAttribute('aria-hidden','true');sp.append(e)}
+  }
+}
+const RM=()=>matchMedia('(prefers-reduced-motion:reduce)').matches;
+// Перевертання у два півоберти: на ребрі (90°) міняємо сторону — без backface-visibility, яку Chrome малює ненадійно.
+function turn(toFront,next,mid){const T1=RM()?0:360;card.classList.add('turn');setTimeout(()=>{if(mid)mid();card.classList.toggle('flip',toFront);card.classList.remove('turn');setTimeout(next,T1)},T1)}
+function showSlot(k){
+  if(busy||k===view)return;busy=true;label();share.textContent='';
+  turn(true,()=>{busy=false;renderSpread();shareRow();label()},()=>{view=k;cur=D[hand[k]];face()});
+}
+// Відкладаємо відкриту карту в ряд унизу: її копія «летить» у свою комірку.
+function layAside(next){
+  if(!card.classList.contains('flip')||view<0){next();return}
+  const slot=$('spread').children[view],from=card.getBoundingClientRect();
+  const fly=document.createElement('div');fly.className='fly';fly.innerHTML=$('frontSvg').outerHTML;
+  Object.assign(fly.style,{left:from.left+'px',top:from.top+'px',width:from.width+'px',height:from.height+'px'});
+  document.body.append(fly);card.classList.remove('flip');
+  if(RM()||!slot||!fly.animate){fly.remove();next();return}
+  const to=slot.getBoundingClientRect(),sc=to.width/from.width;
+  fly.animate([{transform:'none',opacity:1},{transform:`translate(${to.left-from.left}px,${to.top-from.top}px) scale(${sc})`,opacity:.9}],{duration:520,easing:'cubic-bezier(.4,0,.2,1)'}).onfinish=()=>{fly.remove();next()};
+}
 function draw(){
-  if(busy)return;busy=true;go.disabled=true;share.textContent='';
-  const reduce=matchMedia('(prefers-reduced-motion:reduce)').matches,T1=reduce?0:360;
-  // Перевертання у два півоберти: на ребрі (90°) міняємо сторону — без backface-visibility, яку Chrome малює ненадійно.
-  const turn=(toFront,next)=>{card.classList.add('turn');setTimeout(()=>{card.classList.toggle('flip',toFront);card.classList.remove('turn');setTimeout(next,T1)},T1)};
-  const done=()=>{card.classList.remove('lift');shareRow();$('goTxt').textContent=T[L].again;busy=false;go.disabled=false};
-  const reveal=()=>{cur=pick();face();card.classList.add('lift');setTimeout(()=>turn(true,()=>{fit();setTimeout(done,reduce?0:250)}),reduce?0:300)};
-  if(card.classList.contains('flip'))turn(false,reveal);else reveal();
+  if(busy||hand.length>=DAILY)return;busy=true;label();share.textContent='';
+  const reveal=()=>{
+    const di=pick();hand.push(di);save();view=-1;renderSpread();
+    cur=D[di];face();card.classList.add('lift');
+    setTimeout(()=>turn(true,()=>setTimeout(()=>{card.classList.remove('lift');view=hand.length-1;busy=false;renderSpread();shareRow();label()},RM()?0:250)),RM()?0:300);
+  };
+  layAside(reveal);
 }
 function setLang(l){
   L=l==='en'?'en':'uk';const t=T[L];
   document.documentElement.lang=L;document.title=t.title;
-  $('tTitle').textContent=t.title;$('goTxt').textContent=cur?t.again:t.go;$('tFoot').innerHTML=t.foot;
+  $('tTitle').textContent=t.title;$('tFoot').innerHTML=t.foot;label();
   $('lUk').setAttribute('aria-current',L==='uk');$('lEn').setAttribute('aria-current',L==='en');
-  paintBack();face();if(cur&&!busy)shareRow();
+  paintBack();face();renderSpread();if(cur&&!busy)shareRow();
   try{localStorage.setItem('vf-lang',L)}catch(e){}
 }
 go.addEventListener('click',draw);document.querySelector('.deck').addEventListener('click',draw);
+if(hand.length){view=hand.length-1;cur=D[hand[view]];card.classList.add('flip')}
 const ro=new ResizeObserver(fit);ro.observe(card);
 // Тло: нічне небо гравюрою — зорі, сузір'я і коло астролябії позаду колоди. Малюється на полотні (canvas):
 // велика фонова SVG-картинка в Chrome промальовувалась шматками.
