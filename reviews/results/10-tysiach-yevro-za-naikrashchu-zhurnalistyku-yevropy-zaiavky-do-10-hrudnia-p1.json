@@ -1,0 +1,203 @@
+{
+  "slug": "10-tysiach-yevro-za-naikrashchu-zhurnalistyku-yevropy-zaiavky-do-10-hrudnia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: internal_error",
+  "reviewedAt": "2026-12-07T01:41:20.710Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Майже всі факти підтверджуються сайтом премії: п'ять категорій, 10 000 євро в кожній, спеціальна відзнака, період публікацій з 1.12.2025 до 31.12.2026, дедлайн 10 грудня 2026, 12:00 CET (13:00 за Києвом), відкриття 1 листопада, правило «два з трьох», 46 держав Ради Європи разом із Білоруссю й Росією, правила формату, мови, пейволу, ШІ, журі з п'яти людей, Лісабон-2026, заснування 2012 року. Треба виправити три речі. Подати роботу за колегу можна лише тоді, коли автор не може зробити це сам через безпеку чи логістику. У підготовчому комітеті 27 людей, а не «близько трьох десятків». Оцінку «одна з найпрестижніших» ніхто з джерел не дає, тож її слід прибрати або комусь приписати.",
+    "factCheck": [
+      {
+        "claim": "Заявки до 10 грудня, 13:00 за Києвом (12:00 за центральноєвропейським часом)",
+        "status": "confirmed",
+        "evidence": "«Entries close 10 December 2026 at 12:00 CET». У грудні Київ UTC+2, CET UTC+1, тож 13:00 за Києвом правильно.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": ""
+      },
+      {
+        "claim": "Конкурс відкрили 1 листопада",
+        "status": "confirmed",
+        "evidence": "FAQ: «Entries open November 1 each year»; анонс відкриття конкурсу 2027 року на головній сторінці датовано 1 листопада 2026.",
+        "sourceUrl": "https://www.europeanpressprize.com/awards/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Матеріали, опубліковані з 1 грудня 2025-го до 31 грудня 2026 року",
+        "status": "confirmed",
+        "evidence": "«publication date between 1 December 2025 and 31 December 2026».",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": ""
+      },
+      {
+        "claim": "П'ять категорій: Distinguished Reporting, Innovation, Investigative Reporting, Public Discourse, Migration Journalism",
+        "status": "confirmed",
+        "evidence": "Назви збігаються. Public Discourse у FAQ описано як «textual interpretation of the world (formerly the Opinion Award)», тож пояснення «для колонок і аналітики» допустиме.",
+        "sourceUrl": "https://www.europeanpressprize.com/awards/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Переможець у кожній категорії отримує 10 тисяч євро. Журі також може вручити спеціальну відзнаку",
+        "status": "confirmed",
+        "evidence": "FAQ: «five awards of 10,000 euros each»; Special Award від Panel of Judges вручають з 2013 року.",
+        "sourceUrl": "https://www.europeanpressprize.com/awards/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Цього року змінилися правила… два з трьох умов",
+        "status": "confirmed",
+        "evidence": "FAQ: «From this season, a project must meet at least two of these criteria». Три умови передано точно.",
+        "sourceUrl": "https://www.europeanpressprize.com/awards/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Усі 46 держав — членів Ради Європи, зокрема Україну, а також Білорусь і Росію",
+        "status": "confirmed",
+        "evidence": "«all 46 Council of Europe member countries, plus Belarus and Russia». Україна — член Ради Європи.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": ""
+      },
+      {
+        "claim": "Правила формату, один проєкт на категорію, до трьох текстів у «Публічній дискусії», лише одна частина серії",
+        "status": "confirmed",
+        "evidence": "Усе збігається зі сторінкою Before you enter. Уточнення: на кожен із трьох текстів у Public Discourse подають окрему форму.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": "За бажання: «…у „Публічній дискусії“ — до трьох текстів, на кожен окрема заявка»."
+      },
+      {
+        "claim": "Мова оригіналу + англійський переклад, машинний переклад (DeepL), логін і пароль для пейволу",
+        "status": "confirmed",
+        "evidence": "Базовий машинний переклад приймають, якщо немає професійного. Посилання мають бути доступні поза пейволом, а якщо це неможливо, журі дають логін і пароль.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": "Точніше: «Посилання має відкриватися без пейволу. Якщо це неможливо, журі треба дати логін і пароль»."
+      },
+      {
+        "claim": "Біографія до 150 слів; опис проєкту та методології (кожен до 250 слів); посилання; файл Word; контакти людини для рекомендації",
+        "status": "confirmed",
+        "evidence": "Bio max 150 words; summary і methodology по 250 слів; Word-файл; supporting referee. У формі є ще опис впливу (impact, до 250 слів) і файл з англійським перекладом.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": "Додати пункти: «опис впливу матеріалу (до 250 слів)» і «англійський переклад»."
+      },
+      {
+        "claim": "Подати роботу можна й за колегу",
+        "status": "doubtful",
+        "evidence": "Подати за іншу людину можна лише тоді, коли сам автор не може цього зробити через безпеку чи логістику («if the entrant cannot submit due to safety or logistical constraints»). Допомагає бюро премії. Без цієї умови фраза вводить в оману.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": "«Якщо авторка чи автор не можуть подати заявку самі, наприклад з міркувань безпеки, це може зробити інша людина. Допомагає бюро премії: info@europeanpressprize.com»."
+      },
+      {
+        "claim": "Використовували штучний інтелект «прозоро, етично й відповідально»",
+        "status": "confirmed",
+        "evidence": "«agree that they have used AI transparently, ethically, and responsibly». Переклад точний.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": ""
+      },
+      {
+        "claim": "Підготовчий комітет — близько трьох десятків журналістів і редакторів",
+        "status": "doubtful",
+        "evidence": "На сторінці названо 27 членів підготовчого комітету. «Близько трьох десятків» — неточне округлення. Голова комітету — Cristian Lupsa (FAQ).",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": "«…підготовчий комітет із 27 журналістів і редакторів з різних країн»."
+      },
+      {
+        "claim": "Три етапи відбору, доки в кожній категорії не залишиться до п'яти фіналістів",
+        "status": "confirmed",
+        "evidence": "FAQ: «Three rounds of judging, reducing entries to no more than five per category». Окрему сторінку Judging Process відкрити не вдалося, але те, що раунди проводить саме PrepCom, випливає з контексту FAQ. Шортлист оголошують на International Journalism Festival у Перуджі.",
+        "sourceUrl": "https://www.europeanpressprize.com/awards/faq/",
+        "fix": "Можна додати: «Короткий список оголошують на Міжнародному фестивалі журналістики в Перуджі»."
+      },
+      {
+        "claim": "Переможців обирає журі з п'яти людей",
+        "status": "confirmed",
+        "evidence": "На сторінці названо 5 членів Panel of Judges.",
+        "sourceUrl": "https://www.europeanpressprize.com/before-you-enter/",
+        "fix": ""
+      },
+      {
+        "claim": "Церемонія зазвичай у травні або червні, номінантів запрошують на неї особисто",
+        "status": "confirmed",
+        "evidence": "FAQ: «normally takes place in May or June each year. All nominees are asked to attend». Слово «особисто» трохи підсилює формулювання.",
+        "sourceUrl": "https://www.europeanpressprize.com/awards/faq/",
+        "fix": "«…і всіх номінантів запрошують на церемонію»."
+      },
+      {
+        "claim": "Церемонію 2026 року провели в Лісабоні",
+        "status": "confirmed",
+        "evidence": "На головній сторінці: «The European Press Prize Lisbon 2026».",
+        "sourceUrl": "https://www.europeanpressprize.com/",
+        "fix": ""
+      },
+      {
+        "claim": "Заснували 2012 року незалежні фонди, які володіють медіа",
+        "status": "confirmed",
+        "evidence": "MDIF, 24.05.2012: премію заснували сім європейських медійних фондів, «the foundations behind the Prize own news media». Серед засновників були The Guardian Foundation і Thomson Reuters Foundation, а The Scott Trust тоді не було, тож список партнерів не слід читати як список засновників.",
+        "sourceUrl": "https://www.mdif.org/news/media-foundations-launch-european-press-prize/",
+        "fix": "Варто дати посилання на анонс 2012 року (MDIF) як джерело дати заснування, бо сайт премії її не називає."
+      },
+      {
+        "claim": "Одна з найпрестижніших журналістських нагород континенту",
+        "status": "unverifiable",
+        "evidence": "У джерелах такої оцінки немає. Це оцінка без атрибуції.",
+        "sourceUrl": "https://www.europeanpressprize.com/",
+        "fix": "Прибрати або замінити фактом: «Премію вручають з 2013 року» чи «Щороку на неї подають сотні робіт» (кількість — лише з джерелом)."
+      },
+      {
+        "claim": "Партнери: The Scott Trust (власник The Guardian), фонди Politiken і Jyllands-Posten, The Irish Times Trust, MDIF, iMEdD, Robert Bosch Stiftung",
+        "status": "confirmed",
+        "evidence": "Усі є в переліку партнерів на головній сторінці. Там також є Stichting Democratie & Media і Vereniging Veronica, тож «серед» коректно. The Scott Trust володіє Guardian Media Group, якій належить The Guardian.",
+        "sourceUrl": "https://www.europeanpressprize.com/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Після дедлайну заявки в три етапи відбирає підготовчий комітет",
+        "problem": "Порядок слів важкий для читання; далі одразу «Він відбирає» — повтор дієслова.",
+        "fix": "«Після дедлайну підготовчий комітет із 27 журналістів і редакторів з різних країн у три етапи скорочує список, доки в кожній категорії не залишиться до п'яти фіналістів»."
+      },
+      {
+        "fragment": "одну з найпрестижніших журналістських нагород континенту",
+        "problem": "Оціночне кліше без джерела.",
+        "fix": "Прибрати або підкріпити фактом із джерелом."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Іноземні назви організацій — українською з поясненням при першій згадці",
+        "fragment": "грецька iMEdD; німецький Robert Bosch Stiftung",
+        "fix": "«грецька некомерційна організація iMEdD (Incubator for Media Education and Development)»; «німецький Фонд Роберта Боша (Robert Bosch Stiftung)»; «британський фонд The Scott Trust»."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "заснували 2012 року незалежні фонди, які володіють медіа",
+        "fix": "Сайт премії рік заснування не називає. Додати посилання на анонс запуску 2012 року (mdif.org)."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У першому абзаці сказати, хто може подаватися, наприклад «журналісти з України теж можуть подаватися».",
+        "why": "Для українського читача це головне. Зараз це видно лише в середині тексту."
+      },
+      {
+        "suggestion": "Дати пряме посилання на форму заявки та адресу бюро для запитань.",
+        "why": "До дедлайну лишилося три дні, і читачеві треба діяти швидко."
+      }
+    ],
+    "headlineOptions": [
+      "10 тисяч євро за найкращу журналістику Європи: заявки на European Press Prize — до 10 грудня",
+      "Європейська премія преси приймає заявки до 10 грудня: українські журналісти теж можуть подаватися",
+      "До 10 грудня: як подати роботу на Європейську премію преси і виграти 10 тисяч євро"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Фото з церемонії European Press Prize у Лісабоні 2026 року з підписом автора",
+        "whereInText": "Біля абзацу про церемонію",
+        "sourceHint": "Офіційний сайт чи соцмережі премії (з авторством фотографа) або Wikimedia Commons"
+      }
+    ]
+  }
+}
