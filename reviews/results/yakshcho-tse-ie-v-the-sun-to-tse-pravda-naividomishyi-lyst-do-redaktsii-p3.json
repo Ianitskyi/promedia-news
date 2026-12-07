@@ -1,0 +1,182 @@
+{
+  "slug": "yakshcho-tse-ie-v-the-sun-to-tse-pravda-naividomishyi-lyst-do-redaktsii",
+  "kind": "article",
+  "pass": 3,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "3e6aee6d8728a40df66da24fc462709606582247",
+  "reviewedAt": "2026-12-07T10:01:04.305Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "The Sun, 21 September 1897 — original editorial titled \"Is There a Santa Claus?\" printed in The Sun's editorial page on 21 September 1897; text available in public-domain reprints (e.g., Public Domain Review collection page and scans of The Sun)",
+        "claim": "The Sun published the editorial answering Virginia O'Hanlon on 21 September 1897.",
+        "sourceUrl": "https://publicdomainreview.org/collection/yes-virginia-there-is-a-santa-claus-1897/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "The full text of the editorial and scans are reproduced by several repositories (Public Domain Review, Library of Congress collections and other public-domain reprints).",
+        "claim": "The editorial's opening line \"Yes, Virginia, there is a Santa Claus\" (and its variants) and the passage about \"most real things in the world\" are from Francis P. Church's 1897 editorial.",
+        "sourceUrl": "https://publicdomainreview.org/collection/yes-virginia-there-is-a-santa-claus-1897/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Fordham University news item on Francis Pharcellus Church (Fordham maintains a page discussing Church and the editorial).",
+        "claim": "Francis Pharcellus Church was the author who wrote the editorial for The Sun, and he was an older correspondent with Civil War reporting background.",
+        "sourceUrl": "https://news.fordham.edu/?p=36846",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Biographical entries on Francis Pharcellus Church (e.g., historical newspapers and Fordham summary). Church was born 1839 and died 1906; his authorship of the editorial was only publicly associated with him later.",
+        "claim": "Readers learned Church was the author only after his death in 1906; The Sun did not disclose editorial writers' names at the time.",
+        "sourceUrl": "https://news.fordham.edu/?p=36846",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "CBS News feature on 'Yes, Virginia' summarises Virginia O'Hanlon's later life, her career in education, and her death in 1971 aged 81; WNYC profile corroborates details about her school work.",
+        "claim": "Virginia O'Hanlon grew up, became an educator, worked in New York schools (including as an assistant principal in Brooklyn), and died in 1971 at age 81; her family retained the original handwritten letter.",
+        "sourceUrl": "https://www.cbsnews.com/news/yes-virginia-the-story-behind-the-letter-about-santa-claus/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "WNYC story that summarises the history and notes that the original manuscript is kept by the family and that she worked in schools.",
+        "claim": "The original handwritten letter is still kept by Virginia's family.",
+        "sourceUrl": "https://www.wnyc.org/story/103271-yes-virginia/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Public Domain Review and other sources note that the editorial became frequently reprinted and inspired later adaptations (films, books).",
+        "claim": "The editorial is one of the most reprinted editorials in the English-language press and later inspired films, TV programs and books.",
+        "sourceUrl": "https://publicdomainreview.org/collection/yes-virginia-there-is-a-santa-claus-1897/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "The article attributes the 'If it's in The Sun it's true' quote to Virginia's father, Philip O'Hanlon; multiple sources (CBS, Public Domain Review) report Philip O'Hanlon as her father and the family story, though the exact quoted wording varies between retellings.",
+        "claim": "Virginia's father, Philip O'Hanlon, told her to ask The Sun, reportedly saying something like 'If it's in The Sun, it's true.'",
+        "sourceUrl": "https://www.cbsnews.com/news/yes-virginia-the-story-behind-the-letter-about-santa-claus/",
+        "status": "confirmed",
+        "fix": "Note: exact punctuation/wording of the father's line differs in retellings; present as family anecdote rather than verbatim authoritative quote if precision matters."
+      },
+      {
+        "evidence": "The original editorial in The Sun is unsigned; attribution to Church became known through later accounts. Several institutional pages (Fordham) explain The Sun's house rule on unsigned editorials.",
+        "claim": "The Sun printed the reply unsigned — the editorial page did not carry Church's byline.",
+        "sourceUrl": "https://publicdomainreview.org/collection/yes-virginia-there-is-a-santa-claus-1897/",
+        "status": "confirmed",
+        "fix": ""
+      }
+    ],
+    "style": [
+      {
+        "fragment": "1897 року восьмирічна дівчинка спитала нью-йоркську газету, чи існує Санта-Клаус.",
+        "problem": "Стислий гачок добре працює, але варто вказати ім'я одразу — краще: '1897 року восьмирічна Вірджинія О'Генлон спитала...'.",
+        "fix": "Додати ім'я при першій згадці: '1897 року восьмирічна Вірджинія О'Генлон спитала...' щоб читач одразу знав, про кого йдеться."
+      },
+      {
+        "fragment": "Тато, лікар Філіп О'Генлон, прямої відповіді не дав і, за родинною історією, порадив написати в газету — нью-йоркську газету The Sun.",
+        "problem": "Фрагмент містить невпорядковану конструкцію і повтор 'газету'.",
+        "fix": "Переписати: 'Тато, лікар Філіп О'Генлон, не дав прямої відповіді й, за родинною переказом, порадив їй написати в нью-йоркську газету The Sun.'"
+      },
+      {
+        "fragment": "Лист кілька тижнів пролежав у редакції без відповіді, і Вірджинія, як сама потім згадувала, встигла про нього забути, пише історик журналістики В. Джозеф Кемпбелл.",
+        "problem": "Речення довге, пасивна конструкція 'пролежав' і зайве 'пише історик...'.",
+        "fix": "Розбити на два речення і помістити джерело ближче до факту: 'За словами історика журналістики В. Джозефа Кемпбелла, лист кілька тижнів пролежав у редакції без відповіді. Вірджинія пізніше згадувала, що встигла про нього забути.'"
+      },
+      {
+        "fragment": "==І довіру на кшталт «якщо це написано там, то це правда» доводиться заробляти щодня.==",
+        "problem": "Добре виділена думка — стильно. Але фраза 'на кшталт' слабшає формулювання.",
+        "fix": "Замінити на сильнішу форму: 'І довіру типу «якщо це написано там, то це правда» потрібно заробляти щодня.'"
+      },
+      {
+        "fragment": "Хай у ваших домівках цього Різдва буде те, про що писав Черч, — любов, щедрість і відданість.",
+        "problem": "Фінал персональний, звернення до читача у контексті новини/історії робить тон легким загравальним; для ProMedia можна зберегти, але розглянути нейтральніший фінал.",
+        "fix": "Якщо стиль ProMedia передбачає менш емоційний фінал, замінити на коротке підсумування-рефлексію для журналістів."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "«Так, Вірджиніє, Санта-Клаус існує. Він існує так само певно, як існують любов, щедрість і відданість...\"",
+        "likelySource": "Текст редакційної колонки Франсіса Черча (The Sun, 1897), публічно доступний (Public Domain Review et al.)",
+        "kind": "verbatim",
+        "fix": "Цитата подається як цитата й не виділена лапками в українському текст (зараз у лапках). Переклад потребує позначення як переклад оригіналу 1897 року і вказання джерела (The Sun, 21 September 1897). Якщо переклад дослівний — зберегти і додати пряме посилання на оригінал; якщо це адаптація — позначити 'перекладено/адаптовано ProMedia'."
+      },
+      {
+        "fragment": "Лист кілька тижнів пролежав у редакції без відповіді, і Вірджинія, як сама потім згадувала, встигла про нього забути, пише історик журналістики В. Джозеф Кемпбелл.",
+        "likelySource": "Статті та есе Кемпбелла та інші перекази історії",
+        "kind": "close_paraphrase",
+        "fix": "Якщо запропонований речення близько повторює формулювання Кемпбелла, додати пряме посилання на конкретну публікацію Кемпбелла (URL до статті або есе) й перефразувати для уникнення надто близького слідування."
+      }
+    ],
+    "summary": "Текст правильно викладає ключові факти історії: дитячий лист Вірджинії О'Генлон 1897 року, відповідь редакції The Sun (21 вересня 1897), авторство Франсіса Ф. Черча, подальша доля листа й Вірджинії, а також значення історії для журналістської довіри. Більшість суттєвих фактів підтверджуються джерелами, вказаними в матеріалі (Public Domain Review, Fordham, CBS, WNYC). Потрібні дрібні стилістичні правки, уточнення щодо формулювання цитат і джерел, а також невелике уточнення: батьківська фраза слугує родинним переказом і її точна форма в різних джерелах відрізняється.",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Скан сторінки The Sun, 21 September 1897 (публічний домен)",
+        "what": "Обкладинка: вирізка з колонкою «Is There a Santa Claus?\" від The Sun, 21 Sep 1897 (скан оригінального номеру).",
+        "whereInText": "під шапкою або в підписі до примітки 'Обкладинка' у футері",
+        "type": "document"
+      },
+      {
+        "sourceHint": "Вікісховище / Wikimedia Commons (суспільне надбання)",
+        "what": "Фотопортрет Франсіса Ф. Черча поруч із абзацом 'Хто відповів дитині'.",
+        "whereInText": "біля розділу 'Хто відповів дитині'",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Wikimedia Commons (фото Вірджинії О'Генлон у суспільному надбанні)",
+        "what": "Рукописний лист або фотографія Вірджинії поруч із блоком 'Що сталося з Вірджинією' або у початку матеріалу.",
+        "whereInText": "біля розділу 'Що сталося з Вірджинією' або під шапкою",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Архівні документальні записи чи короткий YouTube-кліп з уривком адаптації 'Yes, Virginia' (якщо ліцензія дозволяє вставку) — перевіряти права окремо",
+        "what": "Короткий відеофрагмент або трейлер однієї з телеадаптацій статті (щоб ілюструвати культурний вплив).",
+        "whereInText": "в блоці 'Як лист став традицією' як доповнення",
+        "type": "video"
+      }
+    ],
+    "headlineOptions": [
+      "«Якщо це є в The Sun, то це правда»: історія найвідомішого листа до редакції",
+      "«Так, Вірджиниє»: як 1897 року редакція The Sun відповіла дитині і що це говорить про довіру до преси",
+      "Лист, який став традицією: історія звернення Вірджинії О'Генлон до The Sun",
+      "«Yes, Virginia»: як маленьке питання переросло у найпередрукованішу редакційну колонку"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Перегрупувати перший абзац — назвати Вірджинію відразу й коротко вказати суть і дати (1897, The Sun, 21 September).",
+        "why": "Читач має з першого рядка зрозуміти, хто запитав, куди і про що — прискорює занурення."
+      },
+      {
+        "suggestion": "У розділі з цитатами Черча вказати, що подано переклад редакції та дати посилання на оригінальний англійський текст.",
+        "why": "Забезпечує прозорість і дозволяє читачу перевірити первинне джерело; відповідає правилу посилатися на першоджерело."
+      },
+      {
+        "suggestion": "Уточнити формулювання про слова батька як 'родинний переказ' і не подавати їх як документально зафіксовану пряму цитату в оригінальному вигляді.",
+        "why": "Різні джерела подають цю фразу в кількох варіантах — краще позначити її як анекдот/переказ."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "Тато, лікар Філіп О'Генлон, прямої відповіді не дав і, за родинною історією, порадив написати в газету — нью-йоркську газету The Sun.",
+        "rule": "Ім'я кожної людини звіряємо з джерелом; при першій згадці надаємо повне ім'я й посаду. Не залишаємо ініціали або варіанти.",
+        "fix": "Підтвердити повне ім'я і посаду (Philip O'Hanlon — лікар) джерелом; написати 'Тато, лікар Філіп О'Генлон' при першій згадці (як уже зроблено), але підтягнути підтвердження у примітці або посиланні."
+      },
+      {
+        "fragment": "Джерела: The Sun, 21 вересня 1897 року; В. Джозеф Кемпбелл; Фордгемський університет; CBS News; WNYC; Public Domain Review.",
+        "rule": "Завжди копаємо до першого джерела. Посилання на передруки чи огляди — недостатньо, якщо доступний оригінал.",
+        "fix": "Додати посилання на скан чи текст першоджерела (The Sun, 21 Sep 1897) прямо в розділ \"Джерела\"; якщо використовували переклади, вказати, що це переклад ProMedia."
+      },
+      {
+        "fragment": "Hvylya (hvylya.net) — у чорному списку редакції.",
+        "rule": "Не використовувати джерела зі списку заборонених; якщо факт є лише там — не писати.",
+        "fix": "Жодних згадок — перевірено: в тексті немає посилань на Hvylya. Якщо підготовчий матеріал опирався на інші агрегатори, пошукати першоджерела."
+      }
+    ]
+  }
+}
