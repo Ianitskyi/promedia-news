@@ -1,0 +1,148 @@
+{
+  "slug": "feikovu-rozmovu-makrona-i-bernema-poshyryly-45-saitiv-pravdy",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "0d3f20876106c8d3cb6fdbd6a7162503e6e100d8",
+  "reviewedAt": "2026-12-07T21:33:15.484Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Alliance4Europe / CeMAS briefing “The Fabricated Macron–Burnham Transcript” (published 5 December 2026) states the analysis of Meltwater data (1–4 December 2026), describes propagation via the Pravda network, and gives counts / percentages cited in тексту (includes data about number of items analysed and AI tests).",
+        "claim": "Звіт 5 грудня оприлюднили Alliance4Europe і CeMAS; вони проаналізували 91 749 публікацій 29 мовами за 1–4 грудня, зібраних Meltwater.",
+        "sourceUrl": "https://alliance4europe.eu/report/the-fabricated-macron-burnham-transcript-a-russian-operation-against-the-uk-france-and-europe",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Alliance4Europe / CeMAS report documents coordinated amplification in the Pravda network and shows many Pravda-site postings (report and report summary pages). The report describes initial posting and amplification by Russian state and pro-Kremlin channels.",
+        "claim": "Фейкову «стенограму» поширили 45 сайтів прокремлівської мережі «Правда».",
+        "sourceUrl": "https://alliance4europe.eu/report/the-fabricated-macron-burnham-transcript-a-russian-operation-against-the-uk-france-and-europe",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Alliance4Europe / CeMAS report: two tests of five AI assistants on 4 December; percentages and examples in the briefing (says ~1/5 of AI answers cited Kremlin-linked sources; gives platform breakdowns including Perplexity/ChatGPT figures).",
+        "claim": "ШІ-чатботи в кожній п'ятій відповіді посилалися на кремлівські медіа; у Perplexity таких відповідей — 41%, у ChatGPT — 2%.",
+        "sourceUrl": "https://alliance4europe.eu/report/the-fabricated-macron-burnham-transcript-a-russian-operation-against-the-uk-france-and-europe",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Alliance4Europe / CeMAS briefing and related coverage (Meduza, AFP, PopFake) say the alleged transcript first appeared online around 30 Nov–1 Dec 2026 (Medium account / Japanese-language post) and was amplified on 2 December by Russian channels. Medium account later suspended, according to reporting (Meduza).",
+        "claim": "Документ з'явився спочатку як анонімний допис (Medium / японська публікація) 30 листопада — 2 грудня, потім російські канали підхопили його 2 грудня.",
+        "sourceUrl": "https://alliance4europe.eu/report/the-fabricated-macron-burnham-transcript-a-russian-operation-against-the-uk-france-and-europe; https://meduza.io/en/news/2026/12/04/blogging-platform-medium-suspends-account-that-posted-a-transcript-of-a-fabricated-conversation",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Allied reports (Alliance4Europe/CeMAS) and news coverage (Meduza, DisinfoWatch, AP, PopFake) state London and Paris denied authenticity; Russian officials amplified it. CeMAS attributes operation to Russian state with 'high confidence'.",
+        "claim": "Лондон і Париж назвали документ підробкою; Москва — справжнім; CeMAS «з високою впевненістю» вважає, що за операцією стоїть російська влада.",
+        "sourceUrl": "https://alliance4europe.eu/report/the-fabricated-macron-burnham-transcript-a-russian-operation-against-the-uk-france-and-europe; https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Detector.Media article (5 Dec 2026) reports unknown persons contacted a Le Figaro journalist in Signal pretending to be a Le Monde journalist; it cites Le Monde as source (and is consistent with Alliance4Europe mentioning attempts to influence journalists).",
+        "claim": "3 грудня невідомі від імені журналістки Le Monde написали в Signal журналістці Le Figaro з метою 'відбілити' Росію — про це повідомив 'Детектор медіа' з посиланням на Le Monde.",
+        "sourceUrl": "https://detector.media/infospace/article/254514/2026-12-05-nevidomi-vid-imeni-zhurnalistky-le-monde-namagalysya-vidbilyty-rosiyu-shchodo-feyku-pro-makrona-ta-bernema/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Wikimedia Commons page for Simon Dawson / Number 10 photos documents images from 3 September 2026 of Andy Burnham meeting Emmanuel Macron; images licensed under OGL v3 via Number 10 / Flickr upload.",
+        "claim": "Підпис фото: 'Simon Dawson / Number 10 / Вікісховище (OGL 3)' — фото зустрічі Burnham та Macron 3 вересня 2026 є на Wikimedia Commons з такими даними.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Prime_Minister_Andy_Burnham_meets_Emmanuel_Macron_%2855506125921%29.jpg",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Several media reports (Meduza, PopFake, AFP and others) corroborate that independent fact-checks found the transcript fabricated; PopFake summary confirms high confidence in forgery and notes timing differences in source dates.",
+        "claim": "Розмови не було — фактчекери й медіа назвали документ фейком; фактчеки й журналістські розслідування вказують на ознаки підробки.",
+        "sourceUrl": "https://popfake.com/checks/macron-burnham-fake-call-kaliningrad-dec-2026/; https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Multiple outlets (Meduza, EK Strategies, DisinfoWatch) report that senior Russian figures (Medvedev) and Kremlin officials amplified the story and made threats/comments; EK Strategies timeline cites specific Russian statements.",
+        "claim": "Після поширення фейку Кремль, міністр закордонних справ Росії Сергій Лавров і Дмитро Медведєв публічно підтримали версію про справжність документа.",
+        "sourceUrl": "https://ekstrategies.org/articles/the-kremlins-macron-burnham-campaign-diplomatic-games-or-a-stark-signal-of-escalation/pdf#page=12; https://meduza.io/en/news/2026/12/03/russian-propaganda-doesn-t-warrant-a-response-paris-follows-london-in-calling-macron-burnham-conversation-fake",
+        "status": "confirmed",
+        "fix": ""
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Фейкову «стенограму» розмови Еммануеля Макрона й Енді Бернема поширили 45 сайтів прокремлівської мережі «Правда», а ШІ-чатботи в кожній п'ятій відповіді про неї посилалися на кремлівські медіа, з'ясували європейські дослідники.",
+        "problem": "Речення довге, кілька важливих цифр і тверджень в одному абзаці — читач може не відразу зрозуміти джерело кожного твердження.",
+        "fix": "Розділити на два короткі речення: (1) звіт Alliance4Europe/CeMAS — про 45 сайтів мережі 'Правда'; (2) окрема фраза — про частку відповідей ШІ, із посиланням на розділ звіту про тест ШІ."
+      },
+      {
+        "fragment": "==«У перші години історії, поки не з'явилися фактчеки, медіа, що стоять за неправдою, — серед небагатьох доступних джерел»==, — пишуть автори звіту.",
+        "problem": "Виділення маркером ==…== є за правилами, але цитата мусить бути точною й мати посилання на сторінку й сторінку звіту; зараз посилання є в заголовних джерелах, але поруч із цитатою краще вказати сторінку/розділ звіту.",
+        "fix": "Додати сторінку/секцію в цитаті або виноску (наприклад: Alliance4Europe/CeMAS, 'AI assistant testing' section, p. X)."
+      },
+      {
+        "fragment": "Очільниця британської розвідки MI6 Блейз Метревелі 5 грудня назвала цю історію «цілком фейковою» ...",
+        "problem": "Ім'я і написання можуть бути різними в міжнародних джерелах (Blaze / Blaise Metreveli / Metreweli / Metreveli). Потрібно уніфікувати транслітерацію та підкріпити прямим посиланням на висловлювання/пресреліз або інтерв'ю.",
+        "fix": "Уточнити ім'я за первинним джерелом (пряма цитата або виступ); у тексті подати повне ім'я англійською при першій згадці: Blaze Metreveli (Head of MI6), і дати посилання на виступ на Doha Forum / офіційний реліз або надійне репортажне джерело."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Текст у цілому відповідає змісту звіту Alliance4Europe / CeMAS і репортажам інших медіа: документ про нібиту розмову Macron–Burnham — фальшивка, її швидко підхопила мережа «Правда» й російські держмедіа; дослідники протестували п'ять ШІ‑асистентів і зафіксували, що частина відповідей посилалася на кремлівські джерела; також зафіксована спроба вплинути на журналістів через повідомлення в Signal. Основні факти підтверджуються першоджерелом (звіт Alliance4Europe/CeMAS) і репортажами (Meduza, PopFake, Detector.Media).",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons (No 10 / Simon Dawson)",
+        "what": "Фото зустрічі Енді Бернема й Еммануеля Макрона, 3 вересня 2026 — для ілюстрації зустрічі, на яку посилаються в тексті.",
+        "whereInText": "Підписи під фінальним блоком (зараз там уже є фото-підпис).",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Alliance4Europe report (прикріплені графіки / таблиці) або створити інфографіку на основі їхніх даних",
+        "what": "Інфографіка: схема поширення фейку (тимчасова шкала: анонімний пост → російські канали → мережа 'Правда'); кругова діаграма — частки джерел у ШІ‑відповідях (згідно зі звітом).",
+        "whereInText": "Після абзацу 'Як поширювали фальшивку' або поруч із секцією про ШІ‑відповіді.",
+        "type": "infographic"
+      },
+      {
+        "sourceHint": "Записи виступу / пресреліз MI6 або надійне агентство (Reuters, AFP) — для ілюстрації цитати очільниці MI6",
+        "what": "Відео або цитата з виступу Blaze Metreveli (Doha Forum, 5 Dec 2026) або посилання на репортажи Reuters/AFP.",
+        "whereInText": "Побічно в абзаці з цитатою MI6; внизу як джерело цитати.",
+        "type": "video"
+      }
+    ],
+    "headlineOptions": [
+      "Як фейк про розмову Макрона і Бернема став дипломатичним скандалом — розслідування Alliance4Europe і CeMAS",
+      "Фейкова «стенограма» Macron–Burnham: як мережа «Правда» й ШІ поширили підробку",
+      "45 сайтів мережі 'Правда' і відповіді ШІ: хто підхопив фейк про Macron та Burnham"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Виділити в натграфі (перших 2–3 реченнях) ключову суть: що сталося, хто це встановив (Alliance4Europe/CeMAS), і чому це важливо (дипломатичний резонанс / вплив ШІ).",
+        "why": "Читачі мають зрозуміти з першого абзацу: що саме фейк, хто це довів і які наслідки."
+      },
+      {
+        "suggestion": "Після опису фактів додати короткий блок 'Що радять експерти' з трьома пунктами практичних рекомендацій (звіту): відстежувати й архівувати, блокувати дзеркала, регулювати цитування державних медіа в ШІ.",
+        "why": "Чітко відділяє факти від рекомендацій і робить текст корисним для читача."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "«Очільниця британської розвідки MI6 Блейз Метревелі»",
+        "rule": "Ім'я та посаду кожної згаданої людини треба верифікувати за першоджерелом; при першій згадці подати англійську форму і посилання на джерело виступу/заяви.",
+        "fix": "Уточнити транслітерацію та дати посилання на первинне джерело виступу (наприклад, репортаж Reuters / офіційний стенограм). Використати 'Blaze Metreveli' або точну форму, як у першоджерелі."
+      },
+      {
+        "fragment": "«Фото: Simon Dawson / Number 10 / Вікісховище (OGL 3).»",
+        "rule": "Підпис фото має містити точний кредит, ліцензію й посилання на сторінку файлу на Wikimedia Commons.",
+        "fix": "Додати посилання на сторінку файлу Commons і вказати ліцензію 'Open Government Licence v3.0' або іншу зазначену на сторінці файлу."
+      },
+      {
+        "fragment": "Джерела в кінці: 'За матеріалами [звіту Alliance4Europe і CeMAS], «Детектора медіа» та Le Monde.'",
+        "rule": "По можливості давати прямі посилання на першоджерела (звіт, релізи, первинні пости), а не на переспіви.",
+        "fix": "Додати прямі посилання на розділи звіту, посилання на сторінку CeMAS (якщо є), і на публікацію Le Monde, якщо її цитуєте; якщо Le Monde — першоджерело прикладу Signal, вставити пряму ссылку на матеріал Le Monde."
+      }
+    ]
+  }
+}
