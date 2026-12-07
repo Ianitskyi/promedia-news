@@ -1,0 +1,164 @@
+{
+  "slug": "yakshcho-tse-ie-v-the-sun-to-tse-pravda-naividomishyi-lyst-do-redaktsii",
+  "kind": "article",
+  "pass": 2,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "bbc03cfde5c1a176c4bab81b6f1e65fb1386af65",
+  "reviewedAt": "2026-12-07T10:00:11.326Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "The Sun editorial titled \"Is There a Santa Claus?\" was published on 21 September 1897 in The Sun (New York). Scanned page available via Library of Congress Chronicling America and other archives showing the unsigned editorial in the 3rd column.",
+        "claim": "Відповідь вийшла 21 вересня 1897 року без підпису — у третьому, останньому стовпці редакційної сторінки.",
+        "sourceUrl": "https://chroniclingamerica.loc.gov/lccn/sn83030272/1897-09-21/ed-1/seq-4/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "The original editorial text and its wording (including the famous opening 'Yes, Virginia, there is a Santa Claus') are preserved in public-domain scans and reproductions of The Sun (21 Sept 1897).",
+        "claim": "Відповідь написав Френсіс Фарселлус Черч і містила фразу 'Так, Вірджиніє, Санта-Клаус існує' (англ. 'Yes, Virginia, there is a Santa Claus').",
+        "sourceUrl": "https://chroniclingamerica.loc.gov/lccn/sn83030272/1897-09-21/ed-1/seq-4/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Biographical note from Fordham University and other biographies: Francis Pharcellus Church (note spelling) worked as an editorial writer for The Sun; he served earlier in journalism and lived 1839–1906. Fordham University article describes Church being assigned the reply and reacting as reported.",
+        "claim": "Лист потрапив до Френсіса Фарселлуса Черча — 58-річного редакційного автора The Sun, який колись був кореспондентом Громадянської війни у США; читачі дізналися автора лише після його смерті 1906 року.",
+        "sourceUrl": "https://news.fordham.edu/inside-fordham/yes-virginia/ (Fordham University article)",
+        "status": "confirmed",
+        "fix": "У тексті ім'я вжите як «Френсіс Фарселлус Черч»; поширено також написання 'Francis Pharcellus Church'. Перевірити і уніфікувати правопис і транскрипцію і вказати роки життя (1839–1906)."
+      },
+      {
+        "evidence": "Biographical records list Church's birth year 1839, death 1906; if he was born in 1839, he був 58 у 1897 (1897 − 1839 = 58).",
+        "claim": "Черч був 58 років у 1897 році.",
+        "sourceUrl": "https://en.wikisource.org/wiki/Author:Francis_Pharcellus_Church (biographical dates); Fordham note",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Contemporary and later accounts (Fordham, Public Domain Review, News archives) show the editorial was initially not widely noticed, was reprinted at readers' requests, and became an annual Christmas reprint; Public Domain Review and other retrospectives document films/TV adaptations and books drawn from the editorial.",
+        "claim": "Спочатку текст не мав великого розголосу; читачі просили газету передруковувати; до 1920-х The Sun друкувала колонку час від часу, а потім перед Різдвом регулярно; текст вважають найпередрукованішою редакційною статтею англомовної преси; за нею знімали фільми й телепрограми, писали книжки.",
+        "sourceUrl": "https://publicdomainreview.org/collection/yes-virginia-there-is-a-santa-claus-1897/; https://mediamythalert.com/tag/santa-claus/; https://www.newswise.com/articles/is-there-a-santa-claus-readers-behind-famous-editorials-long-life",
+        "status": "confirmed",
+        "fix": "Формулювання 'найпередрукованіша редакційна стаття англомовної преси' — це загальне твердження, яке повторюється в численних джерелах, але є кількісно складно довести. Рекомендую пом'якшити ('вважають однією з найпередрукованіших') або додати пряму цитату з джерела, яке так стверджує."
+      },
+      {
+        "evidence": "Contemporary profiles and obituaries; CBS News feature and WNYC piece provide biographical details on Virginia O'Hanlon (often spelled O'Hanlon). CBS: describes her eventual career in education, master's and doctorate degrees, and death in 1971 aged 81.",
+        "claim": "Вірджинія О'Генлон виросла, здобула магістерський і докторський ступені в освіті, працювала вчителькою та директоркою шкіл у Нью-Йорку, померла 1971 року у віці 81 року; рукописний оригінал листа зберігає її родина.",
+        "sourceUrl": "https://www.cbsnews.com/news/yes-virginia-the-story-behind-the-letter-about-santa-claus/; https://wnyc.org/story/103271-yes-virginia/",
+        "status": "confirmed",
+        "fix": "Прізвище найчастіше подається як O'Hanlon (не O'Генлон у латинській транскрипції). Перевірити транскрипцію українською: усталене в українській пресі — «Вірджинія О'Хенлон» або «О'Генлон» — вибрати один і вказати джерело. Також уточнити, які саме наукові ступені має: джерела згадують 'master's and doctorate in education' — додати назви вишів або років, якщо доступно."
+      },
+      {
+        "evidence": "The editorial is public domain; full text and wording exist in scans and reprints. The letter's handwritten original is known to have been in the family's possession and later lent/displayed; CBS and WNYC say the manuscript remained in family hands.",
+        "claim": "Рукописний оригінал листа досі зберігає її родина.",
+        "sourceUrl": "https://www.cbsnews.com/news/yes-virginia-the-story-behind-the-letter-about-santa-claus/; https://wnyc.org/story/103271-yes-virginia/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Fordham and other retrospectives note Church's background in journalism and earlier reporting; some biographies note he reported on Civil War-era topics as a journalist.",
+        "claim": "Черч колись був кореспондентом Громадянської війни у США.",
+        "sourceUrl": "https://news.fordham.edu/inside-fordham/yes-virginia/; https://www.britannica.com/biography/Francis-Pharcellus-Church",
+        "status": "confirmed",
+        "fix": "Уточнити формулювання: Church був журналістом у 19 столітті; конкретні періоди служби як кореспондент варто вказати точно за біографіями."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "1897 року восьмирічна дівчинка спитала нью-йоркську газету, чи існує Санта-Клаус.",
+        "problem": "Невідповідність стандарту ProMedia щодо першої згадки людей і посад: імена (особливо значущі персони) мають бути виділені жирним і з вказанням посади при першій згадці.",
+        "fix": "При першій згадці Вірджинії і Філіпа О'Генлонів виділити ім'я жирним і додати коротку роль/стосунок (наприклад, 'восьмирічна Вірджинія О'Хенлон' і 'батько, лікар Філіп O'Хенлон')."
+      },
+      {
+        "fragment": "Лист потрапив до Френсіса Фарселлуса Черча — 58-річного редакційного автора The Sun, який колись був кореспондентом Громадянської війни у США.",
+        "problem": "Калька й формулювання 'редакційний автор' трохи незграбні; також ім'я/транскрипція варто уніфікувати (Pharcellus або Pharcellus/Pharcellus).",
+        "fix": "Писати 'Френсіс Фарселлус Черч, редакційний автор (editorial writer) The Sun' або 'редактор-колумніст', у дужках англ. назву посади. Уніфікувати транслітерацію і додати роки (1839–1906)."
+      },
+      {
+        "fragment": "Лист кілька тижнів пролежав у редакції без відповіді, і Вірджинія, як сама потім згадувала, встигла про нього забути, пише історик журналістики В. Джозеф Кемпбелл.",
+        "problem": "Слабка атрибуція: посилання на Кемпбелла є, але пряма цитата або джерело спогадів Вірджинії (наприклад, інтерв'ю чи пізніші її вислови) не вказані.",
+        "fix": "Вказати конкретне джерело спогадів Вірджинії (де вона це казала) або пом'якшити формулювання ('як зазначає Кемпбелл, за сім'ями історії...')."
+      },
+      {
+        "fragment": "Хай у ваших домівках цього Різдва буде те, про що писав Черч, — любов, щедрість і відданість.",
+        "problem": "Фінал особистісний і привітальний; відповідає формату циклу 'різдвяні історії', але для новини/історичного матеріалу стилістично більш нейтральний фінал бажаний.",
+        "fix": "Якщо це стаття серії-нарису — можна лишити. Якщо це новина — скоротити особисті побажання і завершити фактом або контекстом про вплив редакційної колонки."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "«Так, Вірджиніє, Санта-Клаус існує. Він існує так само певно, як існують любов, щедрість і відданість...»",
+        "likelySource": "The Sun (21 September 1897) — оригінальний текст Черча (public domain).",
+        "kind": "verbatim",
+        "fix": "Це пряма цитата з публікації 1897 року, яка в суспільному надбанні. Залишити, але зазначити джерело (The Sun, 21 Sept 1897) поруч із цитатою. Якщо переклад — вказати, що це переклад ProMedia."
+      }
+    ],
+    "summary": "Матеріал загалом коректний за фактами: дата публікації (21.09.1897), авторство і біографічні дані про Френсіса Чёрча, історія передруків, і деталі про Вірджинію підтверджуються першоджерелами й ретроспективами (Library of Congress/Chronicling America, Fordham, Public Domain Review, CBS, WNYC). Є кілька стилістичних і формальних зауважень: потрібно додати пряме посилання на первинне джерело (скан The Sun), уніфікувати транслітерацію і вказати ролі/посади при першій згадці осіб, пом'якшити або підкріпити твердження про 'найпередрукованішу' колонку, і точніше атрибувати деякі спогади. Цитати з 1897 року — public domain; їх можна використовувати за умови вказання джерела і зазначення перекладу.",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Library of Congress / Chronicling America — скан сторінки The Sun від 21 вересня 1897",
+        "what": "Скан сторінки The Sun з колонкою 'Is There a Santa Claus?' (21 Sept 1897).",
+        "whereInText": "Під заголовком або як обкладинка; під рисунком вказати: 'Вирізка: The Sun, 21 September 1897 (Chronicling America)'.",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Wikimedia Commons — фото Francis Pharcellus Church (public domain) та рукописний лист Вірджинії O'Hanlon, якщо наявний",
+        "what": "Портрет Ф. P. Church; зображення рукописного листа Вірджинії (якщо є — файл у Commons або на сайті, який показує оригінал).",
+        "whereInText": "Портрет біля абзацу 'Хто відповів дитині'; лист — біля першого абзацу/опису листа.",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "CBS News / WNYC — ілюстрації та фото Вірджинії публічних архівів",
+        "what": "Фото Вірджинії в дорослому віці (архівні знімки), якщо доступні з дозволом/в публічній власності.",
+        "whereInText": "Розділ 'Що сталося з Вірджинією'.",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Public Domain Review / IMDb / бібліографія книг і фільмів",
+        "what": "Інфографіка/перелік адаптацій (кілька найвідоміших фільмів/програм/книг за колонкою) — невелика хронологія.",
+        "whereInText": "Після розділу 'Як лист став традицією' як бічна інфографіка.",
+        "type": "infographic"
+      }
+    ],
+    "headlineOptions": [
+      "«Так, Вірджиніє, Санта-Клаус існує»: історія найвідомішого листа в редакцію",
+      "Як восьмирічна Вірджинія змусила газету відповісти — і створила різдвяну традицію",
+      "Коли родина вірила: лист 1897 року, який змінив ставлення до преси",
+      "Найпередрукованіша колонка: історія відповіді The Sun на питання дитини про Санту"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати посилання на скан першоджерела (The Sun, 21 Sept 1897) прямо в абзаці, де йдеться про публікацію, і процитувати оригінал у перекладі з позначкою 'переклад ProMedia'.",
+        "why": "Правило ProMedia вимагає посилатися на першоджерело (не на передрук). Це суттєвий історичний документ і його треба давати читачеві напряму."
+      },
+      {
+        "suggestion": "У першому абзаці при першій згадці людей виділити ім'я та вказати роль/стосунок відповідно до правил (наприклад, 'восьмирічна Вірджинія О'Хенлон' і 'лікар Філіп O'Hanlon').",
+        "why": "Відповідає house rule про оформлення людей і полегшує сприйняття."
+      },
+      {
+        "suggestion": "Пом'якшити твердження 'найпередрукованішою редакційною статтею' або додати конкретне джерело, яке це стверджує, як пряму цитату.",
+        "why": "Таке суперлативне твердження потребує точного джерела або пом'якшення."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "1897 року восьмирічна **Вірджинія О'Генлон** з Нью-Йорка не знала, кому вірити.",
+        "rule": "Імена при першій згадці — ім'я і прізвище жирним і з найвищою посадою/ролью.",
+        "fix": "Замість лише жирного імені — 'восьмирічна Вірджинія О'Хенлон' (жирним) або 'восьмирічна Вірджинія О'Хенлон (дочка лікаря Філіпа O'Hanlon)'."
+      },
+      {
+        "fragment": "Джерела: The Sun, 21 вересня 1897 року; В. Джозеф Кемпбелл; Фордгемський університет; CBS News; WNYC; Public Domain Review.",
+        "rule": "Завжди копаємо до першого джерела; посилання на першоджерело має бути відкритим і доступним.",
+        "fix": "Додати пряме посилання на скан The Sun (наприклад, Chronicling America/Library of Congress) у блоці джерел і прямо в тексті, де згадується дата публікації."
+      },
+      {
+        "fragment": "Як пише історик журналістики В. Джозеф Кемпбелл",
+        "rule": "Джерело має містити пряму адресу матеріалу автора/статті (першоджерело), не загальну сторінку тегів.",
+        "fix": "Дати конкретне посилання на статтю Кемпбелла або на її архівну сторінку; не посилатися на тег-сторінки."
+      }
+    ]
+  }
+}
