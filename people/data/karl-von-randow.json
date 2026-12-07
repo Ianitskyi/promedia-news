@@ -1,0 +1,47 @@
+{
+  "slug": "karl-von-randow",
+  "group": "intl",
+  "country": "Нова Зеландія",
+  "kind": "other",
+  "name": {
+    "uk": "Карл фон Рандов",
+    "en": "Karl von Randow"
+  },
+  "sort": {
+    "uk": "фон Рандов Карл",
+    "en": "von Randow Karl"
+  },
+  "role": {
+    "uk": "співзасновник Letterboxd",
+    "en": "Co-founder of Letterboxd"
+  },
+  "summary": {
+    "uk": "Новозеландський веброзробник, який 2011 року разом із Метью Бʼюкененом заснував соцмережу для кіноманів Letterboxd.",
+    "en": "New Zealand web developer who co-founded the film fans' social network Letterboxd in 2011 with Matthew Buchanan."
+  },
+  "bio": {
+    "uk": "Карл фон Рандов — новозеландський вебдизайнер, співзасновник Letterboxd. Разом із Метью Бʼюкененом він запустив сервіс 2011 року.\n\n7 грудня 2026 року The New York Times Company оголосила, що купує Letterboxd за 330 мільйонів доларів; засновники залишаються в команді, що керує сервісом.",
+    "en": "Karl von Randow is a New Zealand web designer and co-founder of Letterboxd. He launched the service with Matthew Buchanan in 2011.\n\nOn 7 December 2026 The New York Times Company announced it was buying Letterboxd for $330 million; the founders remain part of the team running the service."
+  },
+  "facts": [
+    [
+      "Заснував",
+      "Letterboxd (2011, разом із Метью Бʼюкененом)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Mezha: The New York Times may acquire film social network Letterboxd",
+      "url": "https://mezha.ua/en/news/new-york-times-letterboxd-316936/"
+    },
+    {
+      "title": "ПроМедіа: Чому The New York Times купує соцмережу для кіноманів за 330 мільйонів доларів",
+      "url": "https://news.promedia.report/article/the-new-york-times-kupuie-letterboxd-za-330-milioniv-dolariv"
+    }
+  ],
+  "updated": "2026-12-08",
+  "nameEvidence": {
+    "url": "https://mezha.ua/en/news/new-york-times-letterboxd-316936/",
+    "quote": "Letterboxd co-founders Matthew Buchanan and Karl von Randow"
+  }
+}

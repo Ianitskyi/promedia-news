@@ -1,0 +1,55 @@
+{
+  "slug": "matthew-buchanan",
+  "group": "intl",
+  "country": "Нова Зеландія",
+  "kind": "manager",
+  "name": {
+    "uk": "Метью Бʼюкенен",
+    "en": "Matthew Buchanan"
+  },
+  "sort": {
+    "uk": "Бʼюкенен Метью",
+    "en": "Buchanan Matthew"
+  },
+  "role": {
+    "uk": "співзасновник і генеральний директор Letterboxd",
+    "en": "Co-founder and CEO of Letterboxd"
+  },
+  "summary": {
+    "uk": "Новозеландський вебдизайнер, який 2011 року разом із Карлом фон Рандовом заснував Letterboxd — соцмережу, де мільйони людей ведуть щоденники фільмів і пишуть рецензії.",
+    "en": "New Zealand web designer who co-founded Letterboxd in 2011 with Karl von Randow — a social network where millions of people keep film diaries and write reviews."
+  },
+  "bio": {
+    "uk": "Метью Бʼюкенен — новозеландський вебдизайнер, співзасновник і генеральний директор Letterboxd. Сервіс він заснував 2011 року разом із Карлом фон Рандовом. 2023 року контрольний пакет Letterboxd купив канадський холдинг Tiny.\n\n7 грудня 2026 року The New York Times Company оголосила, що купує Letterboxd за 330 мільйонів доларів. Пан Метью назвав The New York Times «ідеальним довгостроковим домом» для сервісу; він і далі керуватиме Letterboxd з Окленда.",
+    "en": "Matthew Buchanan is a New Zealand web designer, co-founder and CEO of Letterboxd. He founded the service in 2011 with Karl von Randow. In 2023 the Canadian holding company Tiny bought a controlling stake in Letterboxd.\n\nOn 7 December 2026 The New York Times Company announced it was buying Letterboxd for $330 million. Buchanan called The New York Times \"the ideal long-term home\" for the service; he will continue to run Letterboxd from Auckland."
+  },
+  "facts": [
+    [
+      "Посада",
+      "співзасновник і генеральний директор Letterboxd"
+    ],
+    [
+      "Заснував",
+      "Letterboxd (2011)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TechCrunch: The New York Times is acquiring Letterboxd for $330M",
+      "url": "https://techcrunch.com/2026/12/07/the-new-york-times-is-acquiring-letterboxd-for-330m/"
+    },
+    {
+      "title": "Fast Company: Letterboxd is launching a curated streaming service for indie films",
+      "url": "https://www.fastcompany.com/91335254/letterboxd-on-demand-video-store"
+    },
+    {
+      "title": "ПроМедіа: Чому The New York Times купує соцмережу для кіноманів за 330 мільйонів доларів",
+      "url": "https://news.promedia.report/article/the-new-york-times-kupuie-letterboxd-za-330-milioniv-dolariv"
+    }
+  ],
+  "updated": "2026-12-08",
+  "nameEvidence": {
+    "url": "https://www.fastcompany.com/91335254/letterboxd-on-demand-video-store",
+    "quote": "Letterboxd CEO Matthew Buchanan said"
+  }
+}

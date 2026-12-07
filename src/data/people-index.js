@@ -3746,6 +3746,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "karl-von-randow",
+    "tag": "Карл фон Рандов",
+    "aliases": [],
+    "name": {
+      "uk": "Карл фон Рандов",
+      "en": "Karl von Randow"
+    },
+    "role": {
+      "uk": "співзасновник Letterboxd",
+      "en": "Co-founder of Letterboxd"
+    },
+    "summary": {
+      "uk": "Новозеландський веброзробник, який 2011 року разом із Метью Бʼюкененом заснував соцмережу для кіноманів Letterboxd.",
+      "en": "New Zealand web developer who co-founded the film fans' social network Letterboxd in 2011 with Matthew Buchanan."
+    }
+  },
+  {
     "slug": "casper-grathwohl",
     "tag": "Каспер Ґратвол",
     "aliases": [],
@@ -4956,6 +4973,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "meredith-kopit-levien",
+    "tag": "Мередіт Копіт Левієн",
+    "aliases": [],
+    "name": {
+      "uk": "Мередіт Копіт Левієн",
+      "en": "Meredith Kopit Levien"
+    },
+    "role": {
+      "uk": "президентка й генеральна директорка The New York Times Company",
+      "en": "President and CEO of The New York Times Company"
+    },
+    "summary": {
+      "uk": "Очолює The New York Times Company; розвиває компанію не лише як новинне медіа, а й як набір лайфстайл-продуктів — ігор, оглядів товарів, спорту, а тепер і кіно.",
+      "en": "Leads The New York Times Company, building it not only as a news organisation but as a bundle of lifestyle products — games, product reviews, sport and now film."
+    }
+  },
+  {
     "slug": "meredith-lynch",
     "tag": "Мередіт Лінч",
     "aliases": [],
@@ -5004,6 +5038,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Власник нью-йоркської галереї, де 1862 року показали «Мертвих під Антітемом».",
       "en": "Owner of the New York gallery that showed “The Dead of Antietam” in 1862."
+    }
+  },
+  {
+    "slug": "matthew-buchanan",
+    "tag": "Метью Бʼюкенен",
+    "aliases": [],
+    "name": {
+      "uk": "Метью Бʼюкенен",
+      "en": "Matthew Buchanan"
+    },
+    "role": {
+      "uk": "співзасновник і генеральний директор Letterboxd",
+      "en": "Co-founder and CEO of Letterboxd"
+    },
+    "summary": {
+      "uk": "Новозеландський вебдизайнер, який 2011 року разом із Карлом фон Рандовом заснував Letterboxd — соцмережу, де мільйони людей ведуть щоденники фільмів і пишуть рецензії.",
+      "en": "New Zealand web designer who co-founded Letterboxd in 2011 with Karl von Randow — a social network where millions of people keep film diaries and write reviews."
     }
   },
   {
