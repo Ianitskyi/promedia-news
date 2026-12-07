@@ -50,6 +50,7 @@ const CATEGORIES = ["Ексклюзив", "Новини", "Статті", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "захист джерел": "source protection",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "pressure on media", "демократія": "democracy", "Слов'янськ": "Sloviansk", "стримінг": "streaming", "Європейська мовна спілка": "European Broadcasting Union", "колабораціонізм": "collaborationism", "окупація": "occupation", "Луганщина": "Luhansk region", "Білий дім": "White House",
   "Різдвяні історії": "Christmas stories",
   "Різдвяні історії 1/6": "Christmas stories 1/6",
@@ -369,6 +370,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "захист джерел": "menbalarnı qorçalav",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "mediyağa basqı", "демократія": "demokratiya", "Слов'янськ": "Slovyansk", "стримінг": "striming", "Європейська мовна спілка": "Avropa Yayın Birligi", "колабораціонізм": "kollaboratsionizm", "окупація": "işğal", "Луганщина": "Luhansk vilâyeti", "Білий дім": "Beyaz Ev",
   "Різдвяні історії": "Milad hikâyeleri",
   "Різдвяні історії 1/6": "Milad hikâyeleri 1/6",
@@ -662,6 +664,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "захист джерел": "Quellenschutz",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "Druck auf Medien", "демократія": "Demokratie", "Слов'янськ": "Slowjansk", "стримінг": "Streaming", "Європейська мовна спілка": "Europäische Rundfunkunion", "колабораціонізм": "Kollaboration", "окупація": "Besatzung", "Луганщина": "Oblast Luhansk", "Білий дім": "Weißes Haus",
   "Різдвяні історії": "Weihnachtsgeschichten",
   "Різдвяні історії 1/6": "Weihnachtsgeschichten 1/6",
@@ -796,6 +799,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "захист джерел": "ochrona źródeł",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "presja na media", "демократія": "demokracja", "Слов'янськ": "Słowiańsk", "стримінг": "streaming", "Європейська мовна спілка": "Europejska Unia Nadawców", "колабораціонізм": "kolaboracja", "окупація": "okupacja", "Луганщина": "obwód ługański", "Білий дім": "Biały Dom",
   "Різдвяні історії": "Historie świąteczne",
   "Різдвяні історії 1/6": "Historie świąteczne 1/6",
@@ -891,6 +895,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "захист джерел": "protection des sources",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "pression sur les médias", "демократія": "démocratie", "Слов'янськ": "Sloviansk", "стримінг": "streaming", "Європейська мовна спілка": "Union européenne de radio-télévision", "колабораціонізм": "collaboration", "окупація": "occupation", "Луганщина": "oblast de Louhansk", "Білий дім": "Maison-Blanche",
   "Різдвяні історії": "Histoires de Noël",
   "Різдвяні історії 1/6": "Histoires de Noël 1/6",
