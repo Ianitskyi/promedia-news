@@ -76,8 +76,9 @@ header h1{font:700 clamp(28px,6.6vw,42px)/1.05 "Cormorant SC",Georgia,serif;marg
 .card.lift{transform:translateY(-4%) rotateZ(-2deg)}
 .card.turn{transform:translateY(-4%) rotateY(90deg)}
 .card .front{display:none}.card.flip .front{display:block}.card.flip .back{display:none}
-.txt{position:absolute;left:12%;right:12%;top:78.5%;bottom:5.5%;display:grid;place-items:center;text-align:center;overflow:hidden}
-.txt p{margin:0;color:#f3e3b5;font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.22;text-wrap:balance}
+.txt{position:absolute;left:7%;right:7%;top:68.6%;bottom:5.6%;display:grid;place-items:center;text-align:center;overflow:hidden;padding:2% 5%;border-radius:5px;
+ background:linear-gradient(180deg,#f1d27f 0%,#deaa45 55%,#c48e2c 100%);box-shadow:inset 0 0 0 1px #fff3c466,inset 0 0 0 4px #c48e2c,inset 0 0 0 5px #7a4f1299,0 0 0 1px #7a4f12}
+.txt p{margin:0;color:#1a0d06;font-family:Manrope,system-ui,sans-serif;font-weight:800;line-height:1.28;text-wrap:balance}
 /* гравюра: класи малюнків із deck.js */
 .eng .sky{fill:#0b1230}.eng .o{fill:none;stroke:#e2c27a;stroke-width:1;stroke-linecap:round;stroke-linejoin:round}
 .eng .f1,.eng .f2,.eng .f3,.eng .sh,.eng .dk,.eng .scr,.eng .wt,.eng .rd,.eng .lf{stroke:#e2c27a;stroke-width:1;stroke-linejoin:round}
@@ -225,10 +226,10 @@ function frame(n,name,art){
   ${[[22,22],[238,22],[22,418],[238,418]].map(([x,y])=>`<path fill="#e2c27a" d="M${x} ${y-7}Q${x} ${y} ${x+7} ${y}Q${x} ${y} ${x} ${y+7}Q${x} ${y} ${x-7} ${y}Q${x} ${y} ${x} ${y-7}Z"/>`).join('')}
   <circle cx="130" cy="30" r="14" fill="#0b1230" stroke="#e2c27a" stroke-width="1"/><text x="130" y="35" text-anchor="middle" font-family="Cormorant SC,serif" font-weight="700" font-size="${n.length>3?11:14}" fill="#e2c27a">${n}</text>
   <path d="M40 30H112M148 30H220" stroke="#e2c27a" stroke-width=".6"/>
-  <g transform="translate(30 50)"><g clip-path="url(#clipA)"><rect class="sky" width="200" height="256"/><rect width="200" height="256" fill="url(#dotsE)"/>${art}</g>
+  <g transform="translate(44 47) scale(.86)"><g clip-path="url(#clipA)"><rect class="sky" width="200" height="256"/><rect width="200" height="256" fill="url(#dotsE)"/>${art}</g>
   <path d="${ARCH}" fill="none" stroke="#e2c27a" stroke-width="1.4"/><path d="M-5 256V100A105 105 0 0 1 205 100V256" fill="none" stroke="#e2c27a" stroke-width=".6"/></g>
-  <path d="M34 326H226" stroke="#e2c27a" stroke-width=".6"/>
-  <text x="130" y="${326+fs*.34}" text-anchor="middle" font-family="Cormorant SC,serif" font-weight="700" font-size="${fs.toFixed(1)}" fill="#e2c27a" paint-order="stroke" stroke="#0b1230" stroke-width="9">${esc(name)}</text>`;
+  <path d="M34 284H226" stroke="#e2c27a" stroke-width=".6"/>
+  <text x="130" y="${284+fs*.34}" text-anchor="middle" font-family="Cormorant SC,serif" font-weight="700" font-size="${fs.toFixed(1)}" fill="#e2c27a" paint-order="stroke" stroke="#0b1230" stroke-width="9">${esc(name)}</text>`;
 }
 function pick(){
   let pool=D.map((d,i)=>i).filter(i=>!used.has(i)&&(!cur||D[i][0]!==cur[0]));
@@ -237,8 +238,9 @@ function pick(){
 }
 function fit(){
   const p=$('cText'),box=p.parentElement,h=card.clientHeight;if(!h||!cur)return;
-  let s=h*.04;p.style.fontSize=s+'px';
-  while(s>11&&(p.scrollHeight>box.clientHeight||p.scrollWidth>box.clientWidth)){s-=.5;p.style.fontSize=s+'px'}
+  const cs=getComputedStyle(box),avH=box.clientHeight-parseFloat(cs.paddingTop)-parseFloat(cs.paddingBottom),avW=box.clientWidth-parseFloat(cs.paddingLeft)-parseFloat(cs.paddingRight);
+  let s=Math.min(h*.05,22);p.style.fontSize=s+'px';
+  while(s>11&&(p.offsetHeight>avH||p.scrollWidth>avW)){s-=.5;p.style.fontSize=s+'px'}
 }
 function face(){
   if(!cur)return;const a=ARC[cur[0]],en=L==='en',name=en?a[2]:a[1];
