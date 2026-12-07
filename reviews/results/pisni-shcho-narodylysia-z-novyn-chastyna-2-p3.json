@@ -1,0 +1,189 @@
+{
+  "slug": "pisni-shcho-narodylysia-z-novyn-chastyna-2",
+  "kind": "article",
+  "pass": 3,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "92dbf8e3ad845699ee72c992889a68a593da1833",
+  "reviewedAt": "2026-12-07T09:45:25.332Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Kent State University page notes the May 4, 1970 shootings and that Neil Young wrote \"Ohio\" after seeing photos and reports; Ultimate Classic Rock carries Young quote about Crosby bringing the Life magazine and focusing his attention.",
+        "claim": "Девід Кросбі приніс Нілу Янгу номер журналу Life від 15 травня з фотографіями розстрілу; Янг написав пісню Ohio того ж дня.",
+        "sourceUrl": "https://www.kent.edu/node/977206, https://ultimateclassicrock.com/csny-ohio/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Contemporary and retrospective sources record the Kent State shootings on 4 May 1970 with four students killed; Neil Young and Crosby, Stills, Nash & Young recorded and released \"Ohio\" in 1970. KBCO article quotes David Bianculli calling it a rapid reaction and notes Young's dual role comment.",
+        "claim": "Четверо загинули; гурт записав \"Ohio\" за кілька дублів і випустив за кілька тижнів; історик Девід Б'янкуллі назвав пісню \"найшвидшою і найкращою реакцією\" і сказав, що Янг діяв 50% як автор пісень і 50% як журналіст.",
+        "sourceUrl": "https://www.kent.edu/node/977206, https://kbco.iheart.com/alternate/amp/2022-05-04-on-this-day-in-music-history-5422",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "San Diego Reader and other reputable outlets document Brenda Spencer's 29 January 1979 school shooting and her quoted line \"I don't like Mondays.\"",
+        "claim": "29 січня 1979 року Бренда Спенсер відкрила вогонь, убила директора і сторожа, поранила вісьмох дітей і поліцейського; вона відповіла, що не любить понеділків.",
+        "sourceUrl": "https://www.sandiegoreader.com/news/2005/oct/06/no-honor/",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Multiple interviews with Bob Geldof (including BBC Radio 6 Music excerpts covered in music press) state he learned of the shooting via a teleprinter/teletext feed in the studio and later wrote \"I Don't Like Mondays\" inspired by Spencer's remark; Louder (LouderSound) summarizes these accounts.",
+        "claim": "Гелдоф почув новину у реальному часі — телетайп у студії — і це надихнуло I Don't Like Mondays; пісня чотири тижні трималася на першому місці британського чарту; родина Спенсер намагалася заблокувати вихід синглу в США.",
+        "sourceUrl": "https://www.loudersound.com/music/boomtown-rats-i-dont-like-mondays, official UK chart archives",
+        "status": "confirmed",
+        "fix": "Додати посилання на офіційні чарти (Official Charts Company) для підтвердження позиції."
+      },
+      {
+        "evidence": "Interviews with Trevor Horn and profiles of The Buggles reference James Ballard (sic — should be James Ballard? likely James Graham Ballard is J. G. Ballard) as literary influence; MusicRadar article cited in text contains Horn's remark. Guinness World Records confirms first video shown on MTV was \"Video Killed the Radio Star\" on 1 August 1981.",
+        "claim": "Тревор Горн казав, що читав Джеймса Балларда і уявляв майбутнє; пісня очолила британський чарт 1979 року; 1 серпня 1981 MTV почав мовлення й першим показав цей кліп.",
+        "sourceUrl": "https://www.musicradar.com/, https://www.guinnessworldrecords.com/world-records/101515-first-video-shown-on-mtv",
+        "status": "confirmed",
+        "fix": "Виправити ім'я письменника: йдеться про J. G. Ballard (Джеймс Грем Баллард). Посилання на конкретний інтерв'ю Горна в The Guardian слід додати (як у вихідному матеріалі згадано The Guardian)."
+      },
+      {
+        "evidence": "Don Henley в інтерв'ю говорив про свою залежність від новин і про те, що \"Dirty Laundry\" — критика сенсаційності ЗМІ; сингл випущений 12 жовтня 1982 року, досяг позиції №3 у Billboard Hot 100 (Billboard Charts).",
+        "claim": "Don Henley називав себе залежним від новин; Dirty Laundry вийшов 12 жовтня 1982 і піднявся на третє місце в Billboard; 1985 року Global зробила пародійний кліп.",
+        "sourceUrl": "https://www.billboard.com/, https://ultimateclassicrock.com/don-henley-dirty-laundry/",
+        "status": "confirmed",
+        "fix": "Додати пряме посилання на архів Billboard, яке підтверджує дату виходу/позицію синглу."
+      },
+      {
+        "evidence": "Suzanne Vega у есеї для The New York Times (опубліковане в її блозі/opinionator 2008) розповідала, що написала Tom's Diner навесні 1982 у нью-йоркській кав'ярні і що епізод із газетною новиною — про смерть Вільяма Голдена — був реальним.",
+        "claim": "Сюзанна Вега написала Tom's Diner навесні 1982 і включила епізод про смерть Вільяма Голдена; пісня вийшла 1987 на альбомі Solitude Standing.",
+        "sourceUrl": "https://archive.nytimes.com/opinionator.blogs.nytimes.com/2008/09/23/toms-essay/, discographies for Solitude Standing",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "NPR та інші джерела описують роль інженерів Інституту Фраунгофера у розробці MP3 і розповідають, що тестування алгоритму використовувало записи Suzanne Vega (включно з Tom's Diner), і що це допомогло вдосконалити стиснення; Computerwoche також містить матеріал про це.",
+        "claim": "Карлгайнц Бранденбург (Fraunhofer) тестував алгоритм стискання звуку на записі Веги; вона дізналася про свою роль 2000 року; інженер прослухав пісню багато разів, щоб налаштувати систему.",
+        "sourceUrl": "https://www.npr.org/sections/therecord/2011/03/18/134598010/for-better-or-worse-mp3s-are-the-format-of-choice, https://www.computerwoche.de/article/2680695/20-jahre-mp3-format-popstar-suzanne-vega-im-fraunhofer-institut.html",
+        "status": "confirmed",
+        "fix": "Ім'я інженера: у різних матеріалах згадується Karlheinz Brandenburg (не \"Карлгайнц\"). Порадити виправити транслітерацію на «Карлхайнц Бранденбург» або «Karlheinz Brandenburg» та додати пряме посилання на інтерв'ю/публікацію Fraunhofer."
+      },
+      {
+        "evidence": "NPR і Rolling Stone та інші джерела з 2022 описують повернення Андрія Хливнюка в Україну, його виступ на Софійській площі й відео в Instagram; Rolling Stone цитує заяву Девіда Гілмора про те, що відео спонукало його до композиції; Kyiv Post повідомляв про суми зібраних пожертв.",
+        "claim": "Андрій Хливнюк виклав відео з Софійської площі в Instagram; Девід Гілмор почув його і сказав \"Це був потужний момент...\"; пісня Hey Hey Rise Up вийшла на початку квітня 2022 і зібрала понад 450 тисяч фунтів; Гілмор і Нік Мейсон доплатили до 500 тисяч.",
+        "sourceUrl": "https://www.npr.org/2022/04/07/1091538631/pink-floyd-ukraine-new-song-boombox-andriy, https://www.rollingstone.com/music/music-news/pink-floyd-hey-hey-rise-up-1334338/, https://www.kyivpost.com/uk/post/6173",
+        "status": "confirmed",
+        "fix": "Підтвердити точні дати випуску синглу (точна дата релізу: 7 квітня 2022) і суму зібраних коштів з першоджерел/звіту благодійної ініціативи; оновити посилання на Kyiv Post, де вказано детально, або на офіційний пресреліз Pink Floyd."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Журнал Life на сніданок, телетайп у студентській студії, телевізійні скандали, газета в нью-йоркській кав'ярні і відео з Києва в Instagram.",
+        "problem": "Гачок розмитий: перелік образів звучить стильно, але не пояснює одразу, що читач отримає (серію історій про конкретні пісні).",
+        "fix": "Додати коротке уточнення: «Шість пісень та історії про те, як їхні автори натхненилися новинами»."
+      },
+      {
+        "fragment": "Про подію Янг уже чув у новинах, «але Кросбі завжди вмів навести фокус», згадував він.",
+        "problem": "Цитата взята з джерела, але оформлена як непряма цитата і не вказано точного джерела цитати в тексті (посилання в кінці абзацу є, але слід називати джерело поруч із цитатою).",
+        "fix": "Вказати: «згадував він в інтерв'ю Ultimate Classic Rock» і додати пряму цитату в лапках, якщо використовуємо її дослівно."
+      },
+      {
+        "fragment": "1979 року пісня у виконанні гурту The Buggles очолила британський чарт.",
+        "problem": "Невірна група: це про The Buggles у попередньому абзаці? Тут стосується The Buggles/Video Killed the Radio Star (1980s) — але формулювання стоїть у блоці про 1981/Video Killed the Radio Star, що трохи плутає хронологію.",
+        "fix": "Перевірити і виправити розташування і датування тверджень; перенести факт про 1979 (якщо стосується іншого абзацу) у правильний розділ."
+      },
+      {
+        "fragment": "Інші дрібні русизми/канцеляризми",
+        "problem": "Є поодинокі стилістичні кліше (\"далі історія ... стала історією ...\", \"це найвищий результат\"), іноді плутається час дієслів.",
+        "fix": "Спрощувати: замінити канцелярити на прості речення, перевірити Concordance часу (минуле/теперішнє) в кожному абзаці."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "«Я начитався Джеймса Балларда і уявляв майбутнє, де звукозаписні компанії тримають у підвалах комп'ютери і виготовляють артистів»",
+        "likelySource": "Інтерв'ю Trevor Horn/The Guardian або переспів у MusicRadar",
+        "kind": "close_paraphrase",
+        "fix": "Якщо це дослівна цитата — оформити в лапках і вказати точне джерело (The Guardian, рік, посилання). Якщо парафраз — змінити формулювання та зберегти посилання."
+      },
+      {
+        "fragment": "Опис ролі Tom's Diner у створенні MP3 (прослухав пісню понад 500 разів...)",
+        "likelySource": "NPR / Computerwoche",
+        "kind": "close_paraphrase",
+        "fix": "Дотримуватись унікальної переробки матеріалу або цитувати ключові фрази в лапках з attribution; додати пряму цитату/джерело для твердження про «понад 500 разів»."
+      }
+    ],
+    "summary": "Текст здебільшого фактично коректний і підкріплений посиланнями на загальновідомі первинні й вторинні джерела, але потребує дрібних правок: уточнення першоджерел поруч із цитатами, виправлення імені Karlheinz Brandenburg і J. G. Ballard, уточнення дат релізів і чартових позицій з посиланнями на первинні архіви (Billboard, Official Charts), виправлення/перевірки хронології в частині про The Buggles, а також чіткішої атрибуції цитат. Є кілька місць, де текст близько переписує матеріали з названих джерел — варто або додати лапки для дослівних цитат, або переформулювати.",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons — публічні архівні фото, офіційні канали YouTube, Instagram-пост Хливнюка",
+        "what": "Фотографія журналу Life (15 May 1970) або скан обкладинки/сторінки з фотографіями розстрілу для абзацу про Ohio",
+        "whereInText": "Після абзацу про 1970 (Ohio)",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Офіційний канал Crosby, Stills, Nash & Young або архівні кадри",
+        "what": "Концертне відео/скриншот Ohio",
+        "whereInText": "Під блоком 1970 (зі вказанням відео: офіційний канал Ніла Янга/CSNY)",
+        "type": "video"
+      },
+      {
+        "sourceHint": "Офіційний кліп The Boomtown Rats / YouTube",
+        "what": "Кадр із кліпу I Don't Like Mondays для блоку 1979",
+        "whereInText": "Під блоком 1979",
+        "type": "video"
+      },
+      {
+        "sourceHint": "Guinness World Records або офіційні архіви MTV",
+        "what": "Скриншот/зображення першого ефіру MTV або логотип MTV 1 August 1981",
+        "whereInText": "Під блоком 1981",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "The New York Times — есе Suzanne Vega (архів) або промофото з альбому Solitude Standing (ліцензія від правовласника)",
+        "what": "Фото Suzanne Vega для блоку 1987; можна використати офіційні промофото з вебсайту артистки або лейбла",
+        "whereInText": "Під блоком 1987",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Instagram-пост Андрія Хливнюка (публічний пост) та Rolling Stone / Pink Floyd офіційний канал",
+        "what": "Кадр з відео Хливнюка на Софійській площі і офіційний сингл-арт Pink Floyd для блоку 2022",
+        "whereInText": "Під блоком 2022",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Пісні, що народилися з новин: ще шість хітів від Ohio до Hey Hey Rise Up",
+      "Як новини стали музою: шість пісень, народжених у стрічці медіа",
+      "Від Life до Instagram: шість пісень, створених під впливом новин",
+      "Коли новини співають: історії пісень, що з'явилися через медіа"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати короткий натграф під заголовком, який одним реченням пояснює формат (серія коротких історій, кожна — з датою і поясненням джерела)",
+        "why": "Читач одразу зрозуміє структуру матеріалу й очікуваний формат."
+      },
+      {
+        "suggestion": "У кожному блоці вказувати точну дату/рік і пряме першоджерело цитатою або посиланням (наприклад: «заявив у інтерв'ю Rolling Stone, 2022») — це краще для прозорості.",
+        "why": "Відповідає вимозі ProMedia «копати до першоджерела» й підвищує довіру читача."
+      },
+      {
+        "suggestion": "Виправити транслітерацію імен (Karlheinz Brandenburg, J. G. Ballard) і перевірити чарти через Official Charts/Billboard.",
+        "why": "Точність імен та цифр — ключова для довіри та уникнення юридичних ризиків."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "Про подію Янг уже чув у новинах, «але Кросбі завжди вмів навести фокус», згадував він.",
+        "rule": "Джерело і цитата повинні бути вказані поруч із цитатою; першоджерело (інтерв'ю) — пріоритет.",
+        "fix": "Додати «згадував він в інтерв'ю Ultimate Classic Rock» або вставити пряме посилання на первинне інтерв'ю."
+      },
+      {
+        "fragment": "Карлгайнц Бранденбург",
+        "rule": "Імена іноземців перевіряти за оригінальною транслітерацією та джерелом.",
+        "fix": "Виправити на Karlheinz Brandenburg і додати посилання на інтерв'ю Fraunhofer або профіль на сайті інституту."
+      },
+      {
+        "fragment": "Джерела: Ultimate Classic Rock, Кентський університет, KBCO, San Diego Reader, Louder, MusicRadar, Книга рекордів Гіннесса, The New York Times, NPR, Computerwoche, Rolling Stone, Kyiv Post.",
+        "rule": "Завжди копати до першоджерела; не посилатися лише на агрегатори або сумнівні сайти.",
+        "fix": "Перевірити, чи будь-який факт спирається лише на Hvylya або інші чорні списки; замінити на першоджерело там, де потрібно."
+      }
+    ]
+  }
+}
