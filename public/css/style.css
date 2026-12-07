@@ -1633,6 +1633,23 @@ h1, h2, h3, h4 { line-height: 1.2; }
   }
 }
 
+/* Головна на комп'ютері — три колонки (owner, 07.12.2026): фото головної на половину ширини,
+   стрічка «Останні» (7 заголовків) і права колонка, як у статтях. На планшетах права колонка
+   ховається (лишаються головна + 7 заголовків), телефон — без змін. */
+@media (min-width: 621px) {
+  .feed-lead--long .feed-lead-item--extra:not(.feed-lead-item--extra-long) { display: flex; }
+}
+@media (min-width: 1100px) {
+  .wrap.magazine-home--three { max-width: 1280px; }
+  .home-layout { display: grid; grid-template-columns: minmax(0, 1fr) 270px; gap: 36px; align-items: start; }
+  .home-layout-main { min-width: 0; }
+  .home-aside { padding-top: 8px; }
+  .feed-lead--long { gap: 32px; }
+  .feed-lead--long .feed-lead-side { flex: 1 1 270px; padding: 16px 18px; }
+  .feed-lead--long .feed-lead-item { padding: 12px 0; gap: 5px; }
+  .feed-lead--long .feed-lead-item a { font-size: 15px; line-height: 1.3; }
+}
+
 /* Вертикальні обкладинки (книжки тощо) не розтягуємо на весь екран (23.11.2026). */
 .article-cover { max-height: 640px; }
 

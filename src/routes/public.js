@@ -29,7 +29,7 @@ async function popularList(db, lang) {
   if (hit && Date.now() - hit.at < POPULAR_TTL_MS) return hit.list;
   try {
     const { results } = await db.prepare(
-      "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, published_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[key] || "") + " AND published_at >= datetime('now', '-30 days') ORDER BY COALESCE(av.ga4_views, 0) DESC, published_at DESC LIMIT 8"
+      "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, published_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[key] || "") + " AND published_at >= datetime('now', '-30 days') ORDER BY COALESCE(av.ga4_views, 0) DESC, published_at DESC LIMIT 16"
     ).all();
     const list = results || [];
     popularMemo.set(key, { at: Date.now(), list });
@@ -543,7 +543,9 @@ ${entries.join("\n")}
     if (!tag && !topic && !top) {
       pinnedArticle = results.find(a => a.pinned_at) || await db.prepare(query.replace(" WHERE status = 'published'", " WHERE " + pinActiveSql() + " AND status = 'published'").replace(/LIMIT \d+$/, "LIMIT 1")).bind(...binds).first();
     }
-    return html(renderHomepage({ articles: results, leadArticle, pinnedArticle, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl }));
+    // Права колонка загальної стрічки: «Найчитаніше за місяць» (без повторів — у renderHomepage).
+    const popularArticles = !tag && !topic && !top ? { period: "month", items: await popularList(db, lang) } : null;
+    return html(renderHomepage({ articles: results, leadArticle, pinnedArticle, popularArticles, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl }));
   }
 
   return null;

@@ -6,7 +6,7 @@ import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261204cc";
+const ASSET_V = "20261207h3";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1811,13 +1811,18 @@ function mosaicPromoTemplates(lang) {
   }).join("");
 }
 
-export function renderHomepage({ articles, lang, activeTag, activeTopic, activeSort, baseUrl, leadArticle, pinnedArticle }) {
+export function renderHomepage({ articles, lang, activeTag, activeTopic, activeSort, baseUrl, leadArticle, pinnedArticle, popularArticles = null }) {
   const copy = pick(PRACTICE_COPY, lang);
   const prefix = langPrefix(lang);
   const topic = PRACTICE_TOPICS.find(item => item.id === activeTopic);
   const filtered = Boolean(activeTag || topic || activeSort);
   const heading = (title, href, label) => `<div class="practice-heading"><h2>${escapeHtml(title)}</h2>${href ? `<a href="${escapeHtml(href)}">${escapeHtml(label || copy.all)} ↗</a>` : ""}</div>`;
   let list = `<p class="empty-state">${pick(NO_ARTICLES_LABEL, lang)}</p>`;
+  // Загальна стрічка на комп'ютері — три колонки (owner, 07.12.2026): головна з фото на половину
+  // ширини, поруч стрічка «Останні» (7 заголовків), справа — та сама колонка, що в статтях
+  // («Найчитаніше за місяць», далі «Проєкти ПроМедіа»). Розділи, теги й «Топ» — як раніше.
+  const threeCol = !filtered && !topic;
+  let popularShown = null;
   const mosaic = (items, withPromo, mobileListed) => {
     const cells = items.map((a, i) => `<div class="mosaic-cell${mobileListed?.has(a.slug) ? " mosaic-cell--mobile-listed" : ""}" data-published="${escapeHtml(a.published_at || "")}">${articleCard(a, lang, baseUrl, articleCardVariant(a, i % 4 === 2 ? "text" : "visual"), !filtered)}</div>`);
     // Atlas promo a few cards lower, so it does not sit right under the newsletter strip (owner, 2026-11-20).
@@ -1847,15 +1852,25 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     const remaining = articles.filter(a => a.slug !== hero.slug && (!pinned || a.slug !== pinned.slug));
     // На комп'ютері поруч із головною 5 заголовків, на мобільному — 9 (разом із головною 10).
     const side = pinned ? [pinned, ...remaining.slice(0, 8)] : remaining.slice(0, 9);
-    const rest = remaining.slice(pinned ? 4 : 5);
-    const mobileListed = new Set(side.slice(5).map(a => a.slug));
+    // У три колонки поруч із головною 7 заголовків (на телефоні — 9, як і раніше).
+    const shownOnDesktop = threeCol ? 7 : 5;
+    const rest = remaining.slice(pinned ? shownOnDesktop - 1 : shownOnDesktop);
+    const mobileListed = new Set(side.slice(shownOnDesktop).map(a => a.slug));
+    if (threeCol && popularArticles) {
+      // «Найчитаніше» не повторює головну й заголовки, які вже видно поруч.
+      const seen = new Set([hero.slug, ...side.slice(0, shownOnDesktop).map(a => a.slug)]);
+      popularShown = { ...popularArticles, items: (popularArticles.items || []).filter(a => !seen.has(a.slug)).slice(0, 7) };
+    }
     const tagHeading = filtered && !activeSort && !CATEGORY_NAV_LABELS[activeTag] ? heading(tagLabel(activeTag, lang), null) : "";
-    list = tagHeading + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
+    list = tagHeading + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered, threeCol) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
   }
-  const bodyHtml = `<main class="wrap practice-home magazine-home">
+  const archiveLink = !filtered && articles.length ? `<p class="archive-link"><a href="${prefix}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a></p>` : "";
+  const content = threeCol && articles.length
+    ? `<div class="home-layout"><div class="home-layout-main">${list}${archiveLink}</div>${articleAside(popularShown, lang, "home-aside")}</div>`
+    : `${list}${archiveLink}`;
+  const bodyHtml = `<main class="wrap practice-home magazine-home${threeCol && articles.length ? " magazine-home--three" : ""}">
     ${topic ? "" : categoryNav(lang, activeTag, activeSort)}
-    ${list}
-    ${!filtered && articles.length ? `<p class="archive-link"><a href="${prefix}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a></p>` : ""}
+    ${content}
   </main>${!filtered && articles.length ? mosaicPromoTemplates(lang) : ""}<script defer src="/js/promedia-mosaic.js?v=${ASSET_V}"></script><script defer src="/js/promedia-feed-more.js?v=${ASSET_V}"></script>`;
   return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: copy.intro,
     url: `${baseUrl}${prefix}/${activeTag ? `?tag=${encodeURIComponent(activeTag)}` : topic ? `?topic=${topic.id}` : activeSort === "top" ? "?sort=top" : ""}`, lang, bodyHtml });
@@ -1883,7 +1898,7 @@ function leadMeta(article, lang, timeMode = "feed") {
 }
 
 // Блок угорі стрічки — такий самий, як на promedia.report.
-function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true) {
+function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true, long = false) {
   const isPinned = (a) => Boolean(pinnedSlug) && a.slug === pinnedSlug;
   const href = (a) => `${baseUrl}${langPrefix(lang)}/article/${escapeHtml(a.slug)}`;
   const title = articleTitle(hero, lang);
@@ -1914,9 +1929,9 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
       <ol class="feed-lead-list">${newer.map(a => item(a, "")).join("")}</ol>
     </aside>` : "";
   const aside = side.length ? `<aside class="feed-lead-side" aria-label="${escapeHtml(pick(isTop ? LEAD_SIDE_TOP_LABEL : LEAD_SIDE_LABEL, lang))}">
-      <ol class="feed-lead-list">${side.map((a, i) => item(a, `${isNewer(a) ? " feed-lead-item--newer" : ""}${i >= 5 ? " feed-lead-item--extra" : ""}`)).join("")}</ol>
+      <ol class="feed-lead-list">${side.map((a, i) => item(a, `${isNewer(a) ? " feed-lead-item--newer" : ""}${i >= 5 ? " feed-lead-item--extra" : ""}${long && i >= 7 ? " feed-lead-item--extra-long" : ""}`)).join("")}</ol>
     </aside>` : "";
-  return `<section class="feed-lead" aria-label="${escapeHtml(pick(TOP_STORIES_ARIA, lang))}">
+  return `<section class="feed-lead${long ? " feed-lead--long" : ""}" aria-label="${escapeHtml(pick(TOP_STORIES_ARIA, lang))}">
     ${newerBlock}
     <article class="feed-lead-main${media ? " feed-lead-main--media" : ""}${media && articleCoverMetadata(hero, lang).hideMobile ? " feed-lead-main--no-mobile-photo" : ""}">
       ${media}
@@ -2177,7 +2192,7 @@ const ASIDE_SERVICES = [
     text: { uk: "Новини та історія окупованого Криму. Крим — це Україна", en: "News and history of occupied Crimea. Crimea is Ukraine", crh: "İşğal etilgen Qırımnıñ haberleri ve tarihı. Qırım — Ukrayina", de: "Nachrichten und Geschichte der besetzten Krim. Die Krim ist Ukraine", pl: "Wiadomości i historia okupowanego Krymu. Krym to Ukraina", fr: "Actualités et histoire de la Crimée occupée. La Crimée, c’est l’Ukraine" } }
 ];
 
-function articleAside(popular, lang) {
+function articleAside(popular, lang, extraClass = "") {
   const items = (popular?.items || []).slice(0, 7);
   const label = ASIDE_POPULAR_LABEL[popular?.period === "week" ? "week" : "month"];
   const popularHtml = items.length ? `<section class="article-aside-block article-aside-popular">
@@ -2188,7 +2203,7 @@ function articleAside(popular, lang) {
         <strong>${escapeHtml(pick(sv.title, lang))} <span aria-hidden="true">↗</span></strong>
         <span>${escapeHtml(pick(sv.text, lang))}</span>
       </a>`).join("");
-  return `<aside class="article-aside" aria-label="${escapeHtml(pick(ASIDE_SERVICES_LABEL, lang))}">
+  return `<aside class="article-aside${extraClass ? ` ${extraClass}` : ""}" aria-label="${escapeHtml(pick(ASIDE_SERVICES_LABEL, lang))}">
     ${popularHtml}
     ${newsletterSlot(lang, "sidebar")}
     <div class="article-aside-sticky">
