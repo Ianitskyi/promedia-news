@@ -50,6 +50,7 @@ const CATEGORIES = ["Ексклюзив", "Новини", "Статті", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "креатори": "creators",
   "захист джерел": "source protection",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "pressure on media", "демократія": "democracy", "Слов'янськ": "Sloviansk", "стримінг": "streaming", "Європейська мовна спілка": "European Broadcasting Union", "колабораціонізм": "collaborationism", "окупація": "occupation", "Луганщина": "Luhansk region", "Білий дім": "White House",
   "Різдвяні історії": "Christmas stories",
@@ -370,6 +371,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "креатори": "kreatorlar",
   "захист джерел": "menbalarnı qorçalav",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "mediyağa basqı", "демократія": "demokratiya", "Слов'янськ": "Slovyansk", "стримінг": "striming", "Європейська мовна спілка": "Avropa Yayın Birligi", "колабораціонізм": "kollaboratsionizm", "окупація": "işğal", "Луганщина": "Luhansk vilâyeti", "Білий дім": "Beyaz Ev",
   "Різдвяні історії": "Milad hikâyeleri",
