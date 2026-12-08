@@ -13,6 +13,7 @@
 
 import { socialCover } from "./render.js";
 import { markdownToPlainText } from "./markdown.js";
+import { isSocialQuietTime } from "./quietHours.js";
 
 const API = "https://graph.threads.net/v1.0";
 const SITE = "https://news.promedia.report";
@@ -129,6 +130,8 @@ export function pickImage(article) {
 
 export async function runThreadsAutopost(env, now = new Date(), fetchImpl = fetch) {
   if (!threadsEnabled(env)) return { skipped: "not_configured" };
+  // З 20:00 до 08:00 за Києвом не постимо (src/lib/quietHours.js).
+  if (isSocialQuietTime(now)) return { skipped: "quiet_hours" };
   const db = env.DB;
   await ensureTables(db);
   const nowIso = now.toISOString();

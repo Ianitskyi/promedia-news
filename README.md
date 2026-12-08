@@ -338,3 +338,8 @@ Production-режим `npm run import:promedia` потребує Cloudflare та
 - **Bluesky**: заголовок і лід (до 300 символів) плюс картка посилання з обкладинкою.
   Секрети `BLUESKY_HANDLE` і `BLUESKY_APP_PASSWORD` (пароль застосунку, не основний).
 - Стан: `/api/social-status`; `?check=1` ще й перевіряє вхід у мережі.
+
+### Тиха пора для соцмереж
+
+З 20:00 до 08:00 за Києвом автопостинг у Threads, Telegram і Bluesky нічого не публікує
+(`src/lib/quietHours.js`). Новини, що вийшли ввечері, ідуть уранці по черзі.

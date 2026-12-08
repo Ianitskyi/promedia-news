@@ -14,6 +14,7 @@
 
 import { markdownToPlainText } from "./markdown.js";
 import { articleUrl, pickImage } from "./threads.js";
+import { isSocialQuietTime } from "./quietHours.js";
 
 const QUIET_MS = 2 * 60 * 60 * 1000;
 const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
@@ -223,6 +224,8 @@ async function runNetwork(net, env, now, fetchImpl) {
 export async function runSocialAutopost(env, now = new Date(), fetchImpl = fetch) {
   const active = NETWORKS.filter(n => n.enabled(env));
   if (!active.length) return { skipped: "not_configured" };
+  // З 20:00 до 08:00 за Києвом не постимо (src/lib/quietHours.js).
+  if (isSocialQuietTime(now)) return { skipped: "quiet_hours" };
   await ensureTables(env.DB);
   const out = {};
   for (const net of active) out[net.name] = await runNetwork(net, env, now, fetchImpl);
