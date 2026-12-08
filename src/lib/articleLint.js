@@ -34,6 +34,10 @@ export const RULES = {
   "latin-in-quotes": "Латинська назва в лапках «…» — в українському тексті латинські назви пишемо без лапок (Immediacy, or The Style of Too Late Capitalism, The Guardian)",
   "law-enforcement-russia": "«правоохоронці/правоохоронні» поруч із Росією — так російські силові структури не називаємо",
   "broken-link": "Зламане посилання: адреса в дужках не починається з https:// (зайвий символ, напр. «]($https://…)»), тож на сайті лишаються квадратні дужки",
+  "crh-glossary": "Кримськотатарська версія не за глосарієм: «mediya» (не «media»), «Ukrayina» (не «Ukraina»), «ProMedia İCT» (не «ProMedia CT») — рішення Андрія Яніцького, 08.12.2026",
+  "lang-link": "Посилання на сайти мережі ProMedia в англійській чи кримськотатарській версії має вести на ту саму мову (/en/, /crh/) — рішення Андрія Яніцького, 08.12.2026",
+  "bare-url": "Гола адреса в дужках «(https://…)» у тексті — замініть на назву з посиланням, напр. «[IFJ](https://…)» (рішення Андрія Яніцького, 08.12.2026)",
+  "cover-source": "cover.sourceUrl веде на загальну сторінку (facebook.com/story.php, головна сайту), а не на конкретний допис чи сторінку фото (рішення Андрія Яніцького, 08.12.2026)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 
@@ -163,6 +167,46 @@ export function lintArticle(a, { file = "" } = {}) {
   }
 
   if (!isArticle(a) && a.cardStyle === "hero" && !String(a.heroDecision || "").trim()) add("hero", "error");
+
+  // Правила за вечірньою перевіркою 08.12.2026 (рішення Андрія Яніцького).
+  const stripUrls = t => String(t || "").replace(/\]\([^)]*\)/g, "]").replace(/https?:\/\/\S+/g, "");
+  // Кримськотатарський глосарій: mediya, Ukrayina, ProMedia İCT (власні назви з великої «Media» не чіпаємо).
+  const crhText = ["titleCrh", "excerptCrh", "bodyMdCrh"].map(k => stripUrls(a[k])).join("\n")
+    + "\n" + stripUrls(typeof c.caption === "object" ? c.caption?.crh : "");
+  // Пропускаємо слова в лапках «…» і частини власних назв (попереднє слово з великої літери чи цифри:
+  // Detektor media, Lviv media forum, 1+1 media).
+  const crhNoQuotes = crhText.replace(/«[^«»\n]*»/g, m => " ".repeat(m.length));
+  for (const m of crhNoQuotes.matchAll(/(?<![\p{L}\p{N}_./-])media(?!n)\p{L}*|(?<![\p{L}])Ukraina\p{L}*|ProMedia CT\b/gu)) {
+    if (/^media/.test(m[0])) {
+      const prev = crhNoQuotes.slice(0, m.index).match(/(\S+)\s+$/);
+      if (prev) prev[1] = prev[1].replace(/^[\[(*]+/, "");
+      if (prev && /^[\p{Lu}\p{N}+]/u.test(prev[1]) && !/[.!?:;]$/.test(prev[1])) continue;
+    }
+    add("crh-glossary", "error", snippet(crhText, m.index, m[0].length));
+    break;
+  }
+  // Посилання на сайти мережі — тією самою мовою.
+  for (const [key, lang] of [["bodyMdEn", "en"], ["bodyMdCrh", "crh"]]) {
+    const text = String(a[key] || "");
+    const re = /https:\/\/(?:people|news)\.promedia\.report\/(?!(?:en|crh|uk|de|pl|fr)\/)(?!img\/)[^)\s]+/;
+    const m = text.match(re);
+    if (m && !/news\.promedia\.report\/?$/.test(m[0])) { add("lang-link", "error", m[0], key); }
+  }
+  // Гола адреса в дужках поза markdown-посиланням.
+  for (const key of ["bodyMd", "bodyMdEn", "bodyMdCrh"]) {
+    const text = String(a[key] || "");
+    const m = text.match(/(^|[^\]])\((https?:\/\/[^)\s]+)\)/m);
+    if (m) { add("bare-url", "error", m[2], key); break; }
+  }
+  // Першоджерело обкладинки — конкретна сторінка.
+  if (c.sourceUrl) {
+    try {
+      const u = new URL(String(c.sourceUrl));
+      const generic = (/(^|\.)facebook\.com$/.test(u.hostname) && /^\/(story\.php|permalink\.php)?$/.test(u.pathname) && !u.search)
+        || ((u.pathname === "/" || u.pathname === "") && !u.search);
+      if (generic) add("cover-source", "warning", c.sourceUrl);
+    } catch { /* некоректну адресу ловить cover-licence */ }
+  }
 
   // Винятки з обґрунтуванням.
   const exceptions = Array.isArray(a.lintExceptions) ? a.lintExceptions : [];
