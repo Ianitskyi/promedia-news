@@ -1,0 +1,54 @@
+# Перевірка: za-rik-zahynuly-24-zhurnalisty-naimenshe-z-1990-roku-mfzh, прохід 1
+
+Рецензент: chatgpt (gpt-5-mini) · 2026-12-08T17:48:49.853Z
+
+**Вердикт:** 🟡 дрібні правки
+
+Текст у цілому вірно передає ключові положення пресрелізу IFJ від 7 грудня 2026 року: 24 вбитих журналісти в 2026 році (найменше з 1990), 475 ув'язнених, регіональний розподіл смертей і в'язнів, та цитата президента IFJ. Проблеми: неузгоджена транслітерація імені президента IFJ, слабкий наративний початок (джерело й дата краще в першому реченні), невеликий стильовий недолік у виділенні ключової статистики, і треба уточнити/зазначити потенційну помилку у формулюванні IFJ щодо «Republic of China» (можливо, помилка першоджерела).
+
+## Фактчекінг
+
+- ✅ Міжнародна федерація журналістів нарахувала 24 вбитих від початку 2026 року журналістів і медійників. Це найменше відтоді, як федерація почала вести такий список у 1990 році. — IFJ press release, 7 December 2026: "IFJ records 24 journalists killed this year ..."; paragraph noting 24 killings and lowest number since 1990. (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ Попередній перелік МФЖ оприлюднила 7 грудня, напередодні Дня прав людини (10 грудня). Серед загиблих — три жінки. — IFJ press release, 7 December 2026: "released on 7 December its preliminary list ... recording 24 killings including three women" and date line 07 December 2026. (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ Торік федерація у такому самому попередньому звіті нарахувала 111 загиблих (у попередньому звіті 9 грудня 2025) і 533 ув'язнених. — IFJ press release: "In last year’s preliminary report released on 9 December 2025, the IFJ documented 111 deaths ... and 533 imprisoned journalists." (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ Половина загиблих цього року — 12 людей — припадає на Близький Схід і арабський світ: по п'ятеро в Газі та Лівані, ще двоє в Ємені. — IFJ press release: breakdown lines showing Middle East and Arab World 12 (five in Gaza, five in Lebanon, two in Yemen). (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ В Азійсько-Тихоокеанському регіоні загинули восьмеро: четверо на Філіппінах, двоє в Індії, по одному в Бангладеш і Пакистані. — IFJ press release: Asia Pacific (8) — four in the Philippines, two in India, one in Bangladesh, one in Pakistan. (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ Ще двоє журналістів загинули в Колумбії, один — у Сомалі. У Європі федерація зафіксувала одну загибель — в Україні, внаслідок війни. — IFJ press release: Americas (2) — two killings in Colombia; Africa (1) — one in Somalia; Europe (1) — one in Ukraine (as result of the war). (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ За ґратами в усьому світі зараз 475 журналістів. Найбільше ув'язнених медійників у Китаї — 123, ще 7 у Гонконзі. Далі в Азії М'янма (37) і В'єтнам (28). — IFJ press release: "The IFJ has also released the list of 475 journalists in jail ..." and section lines with country numbers (China 123 + 7 in Hong Kong, Myanmar 37, Vietnam 28). (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ У Європі за ґратами 145 медійників, зокрема в Азербайджані (39), Росії (37), Україні (26), Туреччині (25) і Білорусі (17). — IFJ press release: Europe — 145 journalists held, with country breakdown including Azerbaijan (39), Russian Federation (37), Turkey (25), Ukraine (26), Belarus (17). (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ⚠️ Президентка МФЖ Зуліана Лайнес звернула увагу ... «Нам потрібен міжнародний інструмент...". Федерація виступає за ухвалення Конвенції ООН про безпеку та незалежність журналістів. — IFJ press release: line quoting IFJ President Zuliana Lainez and her statement urging an international instrument/convention. (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1) → **Ім'я треба подати так, як у першоджерелі: IFJ пише Zuliana Lainez. В українському тексті рекомендую: «Зуліана Лаінез (Zuliana Lainez)», або «Зуліана Лайнез» — узгодити транслітерацію. Перевірте правильну українську передачу і єдину орфографію проєкту.**
+- ✅ Текст: "Платформа Ради Європи ... задокументувала в Європі 212 нападів..." і щодо "Китаю — 123". — IFJ press release: "The IFJ has also released the list of 475 journalists in jail ... the Republic of China stands out as the world’s worst country ..." (text uses 'Republic of China'). (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1) → **Примітка: IFJ у тексті англійською інколи вживає формулювання «Republic of China» — це помилка IFJ (можливо, мається на увазі People’s Republic of China). Ми посилаємося на IFJ як першоджерело, але радимо запитати IFJ уточнення (або процитувати без перефразування) якщо текст виходить під нашим логотипом.**
+- ✅ Крім того, МФЖ окремо згадує три смерті внаслідок нещасних випадків — в Іраку, Судані та США. — IFJ press release: "The IFJ also recorded three accidental deaths of journalists in Iraq, Sudan and the United States." (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+- ✅ МФЖ опублікувала перелік (доступні файли скачування). — IFJ press release: line noting "Download the list of journalists and media workers killed in 2026" and "Download the list of journalists and media workers in jail in 2026." (https://www.ifj.org/media-centre/news/detail/category/press-releases/article/ifj-records-24-journalists-killed-this-year-amid-declining-press-freedom-and-worsening-labour-rights-1)
+
+## Стиль
+
+- «Міжнародна федерація журналістів (МФЖ) нарахувала 24 вбитих ...»: Перший абзац не відповідає стандартній структурі новини ProMedia: відсутні джерело й дата прямо в першому реченні. → **Виносьте в першому реченні: що сталося, де/коли і звідки — наприклад: «Міжнародна федерація журналістів (IFJ) повідомила 7 грудня 2026 року, що від початку 2026 року загинули 24 журналісти — найменше з 1990 року.»**
+- «Президентка МФЖ **Зуліана Лайнес**»: Транслітерація імені не узгоджена з першоджерелом. IFJ в англійському тексті пише Zuliana Lainez. → **Ужити український варіант, узгоджений з правилами редакції: «Зуліана Лаінез (Zuliana Lainez)» або «Зуліана Лайнез», та використати фемінітив "Президентка IFJ". Прослідкуйте одну форму в усьому тексті.**
+- «==За ґратами в усьому світі зараз 475 журналістів==»: Зайве виділення маркером однієї цифри-статистики без ключового контексту — ProMedia вимагає, щоб одна ключова думка була виділена, але краще виділити речення, що ілюструє суть (наприклад, що чисельність знизилася з 533 до 475). → **Виділити речення із порівнянням торішніх і поточних даних: ==За ґратами в усьому світі зараз 475 журналістів — менше, ніж 533 у 2025 році.==**
+- «Платформа Ради Європи з безпеки журналістів, на яку посилається МФЖ...»: Формулювання не називає платформу повною назвою й не дає прямого посилання на джерело; ProMedia вимагає в реченні вказувати джерело. → **Переформулювати: «За даними Платформи Ради Європи з безпеки журналістів (Council of Europe Platform for the Safety of Journalists), цього року в Європі задокументовано 212 нападів ...», і додати посилання на платформу.**
+
+## Правила редакції
+
+- Ім'я кожної людини звіряємо з джерелом, де воно написане повністю. Якщо ім'я не вказано в першоджерелі — зазначити це явно.: «Ім'я загиблого у звіті не названо.» → **Залишити формулювання як є, але додати: «IFJ у своєму списку не наводить імені загиблого в Україні (див. список для завантаження).»**
+- Хвиля у чорному списку — не цитувати.: «Посилання на Hvylya (hvylya.net) — в тексті його немає.» → **Немає посилання на Хвилю в матеріалі — добре. Якщо додавати місцеві медіа як підтвердження, уникати Hvylya.**
+- Технічні примітки мають бути в кінці після лінії '---' курсивом (ProMedia правило).: «Цей текст згенеровано автоматично ... Рішення про публікацію ухвалив Андрій Яніцький.» → **Перенести або оформити технічну примітку належним чином (після '---', курсивом).**
+
+## Подача
+
+- Перенести дату й посилання на IFJ у перше речення (наратив "хто, коли, що"). (Читач має одразу зрозуміти джерело й часові рамки; це стандарт для ProMedia.)
+- Уточнити транслітерацію імені голови IFJ і додати в дужках англійське написання (Zuliana Lainez). (Відповідність до першоджерела й уникнення помилок у іменах (правило: ім'я звірити з джерелом).)
+- Додати прямі завантажувані посилання на списки IFJ (Killed List, Jail List) та вказати дату публікації (7 December 2026). (ProMedia вимагає посилання на першоджерело; читачі можуть перевірити дані списків.)
+
+## Варіанти заголовка
+
+- IFJ: у 2026 році загинули 24 журналісти — найменше з 1990 року
+- МФЖ: 24 загиблих медійники у 2026 — спад порівняно з 2025; 475 — за ґратами
+- 24 убиті в 2026 році — IFJ зафіксувала найнижчий показник від 1990-го
+
+## Ілюстрації
+
+- [photo] Фото Меморіалу репортерів у Байє (фрагмент з викарбуваними іменами) — Обкладинка / після першого абзацу; де взяти: Wikimedia Commons — Memorial to journalists killed in service, Bayeux (photo)
+- [document] Посилання на PDF зі списком загиблих і списком ув'язнених (скрін або кнопка «Download» поруч із абзацом «Джерело») — Після абзацу, де згадується оприлюднення IFJ 7 грудня; додати кнопки "Завантажити список"; де взяти: IFJ — press release and downloadable lists
+- [infographic] Іконографіка (одна англійська інфографіка) з ключовими цифрами: 24 убитих; 475 ув'язнених; 212 нападів у Європі; регіональна карта з цифрами — Під блоком з регіональним розподілом; де взяти: Council of Europe Platform for the Safety of Journalists (Platform) — статистика 212 нападів
+
