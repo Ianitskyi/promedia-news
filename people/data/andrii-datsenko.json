@@ -1,0 +1,57 @@
+{
+  "slug": "andrii-datsenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Андрій Даценко",
+    "en": "Andrii Datsenko"
+  },
+  "sort": {
+    "uk": "Даценко Андрій",
+    "en": "Datsenko Andrii"
+  },
+  "aliases": [
+    "Andrew Datsenko"
+  ],
+  "role": {
+    "uk": "співзасновник Element Agency",
+    "en": "co-founder of Element Agency"
+  },
+  "summary": {
+    "uk": "Співзасновник і керівник команди української веб-агенції Element Agency, яка разом із Rayon.in.ua розробляє ШІ-інструменти для редакції.",
+    "en": "Co-founder and team lead of the Ukrainian web agency Element Agency, which develops AI tools for the newsroom together with Rayon.in.ua."
+  },
+  "bio": {
+    "uk": "Андрій Даценко — співзасновник і керівник команди української веб-агенції Element Agency.\n\nНа West Media Forum у Луцьку 5 грудня 2026 року він представив інструменти, які агенція розробляє разом із мережею гіперлокальних медіа Rayon.in.ua: систему оцифрування друкованих архівів із чатботом для пошуку в них і ШІ-асистентку редакції «Рая».",
+    "en": "Andrii Datsenko is co-founder and team lead of the Ukrainian web agency Element Agency.\n\nAt West Media Forum in Lutsk on 5 December 2026 he presented tools the agency develops together with the hyperlocal media network Rayon.in.ua: a system for digitising print archives with a chatbot to search them, and the newsroom AI assistant Raia."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Element Agency, співзасновник"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/rayon-shi-arkhiv-datsenko.jpg",
+    "author": "West Media Forum",
+    "license": "фото надали організатори West Media Forum для поширення",
+    "sourceUrl": "https://drive.google.com/drive/folders/1Xr-z0J8Jz1yFd9ALZpRZUtWRn0SpQkJL",
+    "sourceName": "West Media Forum"
+  },
+  "nameEvidence": {
+    "url": "https://ua.linkedin.com/in/andrewdatsenko",
+    "quote": "Andrew Datsenko … I'm Andriy, co-founder and team lead of Element Agency"
+  },
+  "sources": [
+    {
+      "title": "Andrew Datsenko — LinkedIn",
+      "url": "https://ua.linkedin.com/in/andrewdatsenko"
+    },
+    {
+      "title": "Мережа Rayon.in.ua оцифрувала 35 тисяч старих публікацій і зробила чатбот для пошуку в архіві",
+      "url": "https://news.promedia.report/article/merezha-rayon-in-ua-otsyfruvala-35-tysiach-starykh-publikatsii"
+    }
+  ],
+  "updated": "2026-12-08"
+}

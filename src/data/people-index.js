@@ -378,6 +378,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-datsenko",
+    "tag": "Андрій Даценко",
+    "aliases": [
+      "Andrew Datsenko"
+    ],
+    "name": {
+      "uk": "Андрій Даценко",
+      "en": "Andrii Datsenko"
+    },
+    "role": {
+      "uk": "співзасновник Element Agency",
+      "en": "co-founder of Element Agency"
+    },
+    "summary": {
+      "uk": "Співзасновник і керівник команди української веб-агенції Element Agency, яка разом із Rayon.in.ua розробляє ШІ-інструменти для редакції.",
+      "en": "Co-founder and team lead of the Ukrainian web agency Element Agency, which develops AI tools for the newsroom together with Rayon.in.ua."
+    }
+  },
+  {
     "slug": "andrii-ivanets",
     "tag": "Андрій Іванець",
     "aliases": [],
