@@ -1,0 +1,222 @@
+{
+  "slug": "promedia-zapustyla-zhartivlyve-taro-dlia-zhurnalistiv",
+  "kind": "news",
+  "pass": 3,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "ChatGPT бачить код гри лише частково (обрізаний перегляд файлів), тож не зміг звірити цитати й кількість передбачень; повну звірку з кодом зробив окремий агент Claude",
+  "reviewedAt": "2026-12-08T09:59:02.051Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Ключові факти тексту збігаються з кодом гри; живий сайт tarot.promedia.report побайтово збігається з локальною копією index.html. Підтверджено: 22 аркани з правильною класичною нумерацією; 66 передбачень (по 3 на аркан, у Дедлайну 4, у Світу 2); дослівні цитати й карти, до яких вони належать; ліміт DAILY=5 і нова п'ятірка опівночі; алюзії на статую Свободи, «Мону Лізу», Гойю й Хокусая; золото на темно-синьому; поширення в соцмережі й месенджери та картинка 1080×1920 для сторіз; версії УКР і ENG. Фактичних помилок немає. Неточності подачі: «від Стажера до Дедлайну» звучить як межі колоди (остання карта — Світ); фраза про Перемогу — одне з передбачень карти «Світ»; немає опису в alt зображення «Дедлайн».",
+    "factCheck": [
+      {
+        "claim": "В основі гри — 22 Старші аркани класичної колоди таро",
+        "status": "confirmed",
+        "evidence": "Масив ARC в index.html має 22 записи від 0 до XXI; у deck.js 22 малюнки.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "Блазень став Стажером, Маг — Репортером, Верховна Жриця — Телеведучою, Повішений — Втомленим, Смерть — Дедлайном, а Диявол — Штучним інтелектом",
+        "status": "confirmed",
+        "evidence": "ARC: 0 Стажер, I Репортер, II Телеведуча, XII Втомлений, XIII Дедлайн, XV Штучний інтелект — збігається з класичною нумерацією.",
+        "sourceUrl": "https://tarot.promedia.report/",
+        "fix": ""
+      },
+      {
+        "claim": "Усього в колоді 66 передбачень",
+        "status": "confirmed",
+        "evidence": "Масив D містить 66 записів.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "кожне відповідає значенню своєї карти",
+        "status": "unverifiable",
+        "evidence": "Оцінка, а не факт; більшість передбачень обіграє значення аркана.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": "«…і кожне, за задумом авторів, обігрує значення своєї карти»."
+      },
+      {
+        "claim": "Розслідувач … обіцяє, що «джерела, які роками мовчали, напишуть: „Є розмова“»",
+        "status": "confirmed",
+        "evidence": "D: [9,\"Джерела, які роками мовчали, напишуть: «Є розмова».\"]; ARC IX = Розслідувач; малюнок — Діоген із ліхтарем.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Дедлайн запевняє, що «дедлайни боятимуться вас, а не ви їх»",
+        "status": "confirmed",
+        "evidence": "D: [13,\"Дедлайни боятимуться вас, а не ви їх.\"].",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "На день можна витягнути п'ять карт… нова п'ятірка відкривається опівночі",
+        "status": "confirmed",
+        "evidence": "const DAILY=5; ключ дня today() — локальна дата.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "кожна відкладається в ряд",
+        "status": "confirmed",
+        "evidence": "layAside() і renderSpread() з 5 комірками.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "Карти намальовані в стилі нічної гравюри, золотом на темно-синьому",
+        "status": "confirmed",
+        "evidence": "Коментар у deck.js «у стилі нічного гравірування»; кольори #0b1230 і #e2c27a.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Медійні предмети: мікрофони, камери, ноутбуки, пера й горнятка кави",
+        "status": "confirmed",
+        "evidence": "Бібліотека предметів у deck.js: mic, cam, laptop, quill, pen, cup.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Репортер позує як статуя Свободи, тільки замість смолоскипа тримає ручку",
+        "status": "confirmed",
+        "evidence": "Коментар у deck.js: «ручка замість смолоскипа».",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Телеведуча сидить як «Мона Ліза»",
+        "status": "confirmed",
+        "evidence": "Коментар у deck.js: «II Телеведуча — алюзія: Леонардо, «Мона Ліза»».",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Втомлений спить за столом, як герой офорта Гойї",
+        "status": "confirmed",
+        "evidence": "Коментар у deck.js про «Сон розуму породжує чудовиськ».",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Breaking — це «Велика хвиля» Хокусая, тільки з газет",
+        "status": "confirmed",
+        "evidence": "Коментар у deck.js: «гребінь хвилі з газет».",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/deck.js",
+        "fix": ""
+      },
+      {
+        "claim": "Передбаченням можна поділитися в соцмережах і месенджерах; картинка для Instagram і сторіз",
+        "status": "confirmed",
+        "evidence": "NETS: Facebook, Telegram, Viber, WhatsApp, Threads, X, LinkedIn, Bluesky; makeImage() — PNG 1080×1920.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "Є українська й англійська версії",
+        "status": "confirmed",
+        "evidence": "Перемикач УКР/ENG; тексти UA та EN у D.",
+        "sourceUrl": "https://tarot.promedia.report/",
+        "fix": ""
+      },
+      {
+        "claim": "головне передбачення … про Перемогу",
+        "status": "confirmed",
+        "evidence": "D: [21,\"Головне на 2027-й карти не скажуть, щоб не наврочити. Але це про Перемогу.\"] — одне з двох передбачень карти «Світ».",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": "Сказати, що це передбачення карти «Світ»."
+      },
+      {
+        "claim": "(лід) передбачає зарплати, сенсації та Шевченківську премію",
+        "status": "confirmed",
+        "evidence": "Передбачення [0], [3], [9], [20].",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": ""
+      },
+      {
+        "claim": "(лід) від Стажера до Дедлайну",
+        "status": "doubtful",
+        "evidence": "Остання карта — Світ (XXI), Дедлайн — XIII.",
+        "sourceUrl": "https://github.com/Ianitskyi/promedia-news/blob/main/tarot-site/public/index.html",
+        "fix": "«від Стажера до Світу»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "від Стажера до Дедлайну",
+        "problem": "Читається як перша й остання карти колоди.",
+        "fix": "«від Стажера до Світу»"
+      },
+      {
+        "fragment": "кожне відповідає значенню своєї карти",
+        "problem": "Оцінка подана як факт.",
+        "fix": "«кожне за задумом обігрує значення своєї карти»"
+      },
+      {
+        "fragment": "Жартівливий жанр не скасовує серйозного побажання",
+        "problem": "Не видно, що це передбачення з гри (карта «Світ»).",
+        "fix": "«Є в колоді й серйозне передбачення. Карта «Світ» каже: …»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Ілюстрація: alt описує зображення",
+        "fragment": "![Карта «Дедлайн» з гри «Вероніка Феншуй»]",
+        "fix": "Додати опис зображення."
+      },
+      {
+        "rule": "Ілюстрація: alt точно описує зображення",
+        "fragment": "ведуча зі складеними руками на тлі дороги й річки",
+        "fix": "«на тлі звивистої дороги, між двома колонами»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати дату запуску гри.",
+        "why": "Блок «що, де, коли»."
+      },
+      {
+        "suggestion": "Прямо сказати, що ProMedia пише про власний проєкт.",
+        "why": "Прозорість щодо конфлікту інтересів."
+      },
+      {
+        "suggestion": "Згадати, що гра пародійна і що її код відкритий.",
+        "why": "Жанр і першоджерело."
+      },
+      {
+        "suggestion": "Поставити ілюстрації ближче до відповідних абзаців.",
+        "why": "Ілюстрація біля абзацу, якого стосується."
+      }
+    ],
+    "headlineOptions": [
+      "ProMedia запустила жартівливе таро для журналістів на 2027 рік",
+      "Стажер, Дедлайн і Штучний інтелект: ProMedia створила таро для журналістів",
+      "«Дедлайни боятимуться вас»: що передбачає журналістам жартівливе таро ProMedia",
+      "Вероніка Феншуй ворожить журналістам: 66 передбачень на 2027 рік"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Знімок екрана гри з рядом із п'яти відкритих карт",
+        "whereInText": "Після абзацу про п'ять карт на день",
+        "sourceHint": "Знімок екрана tarot.promedia.report"
+      },
+      {
+        "type": "photo",
+        "what": "Приклад картинки 1080×1920 для сторіз",
+        "whereInText": "Біля абзацу про поширення",
+        "sourceHint": "Кнопка «Картинка для Instagram і сторіз» у грі"
+      },
+      {
+        "type": "document",
+        "what": "Посилання на відкритий код гри",
+        "whereInText": "В абзаці з адресою гри",
+        "sourceHint": "https://github.com/Ianitskyi/promedia-news"
+      }
+    ]
+  }
+}
