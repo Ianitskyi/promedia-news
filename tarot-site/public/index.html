@@ -132,6 +132,25 @@ footer a{color:var(--gold)}
 @media (max-height:600px){.spread{min-height:58px}.slot{width:32px}}
 </style>
 <div class="spread" id="spread" role="group"></div>
+<style>
+.sheet{position:fixed;inset:0;z-index:30;display:grid;align-items:end;justify-items:center;background:#05030acc;opacity:0;transition:opacity .2s}
+.sheet[hidden]{display:none}.sheet.on{opacity:1}
+.sheet-card{width:min(560px,100%);background:#120a1e;border:1px solid #e2c27a66;border-bottom:0;border-radius:18px 18px 0 0;padding:18px 16px max(16px,env(safe-area-inset-bottom));transform:translateY(20px);transition:transform .2s}
+.sheet.on .sheet-card{transform:none}
+.sheet h2{margin:0 0 12px;font:700 24px/1.1 "Cormorant SC",serif;color:var(--gold);text-align:center}
+.sgrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.sbtn{display:flex;align-items:center;gap:10px;min-height:48px;padding:0 14px;border-radius:12px;border:1px solid #e2c27a44;background:#1c1230;color:var(--ink);font:700 15px Manrope,sans-serif;text-decoration:none;cursor:pointer;text-align:left}
+.sbtn.wide{grid-column:1/-1;background:linear-gradient(180deg,#f1d27f,#d29a36);color:#1a0d06;border-color:#7a4f12}
+.sbtn:hover{border-color:#e2c27a}.sbtn:focus-visible,.sclose:focus-visible{outline:3px solid #6fb4ff;outline-offset:2px}
+.sbtn:disabled{opacity:.7;cursor:wait}
+.dot{width:12px;height:12px;border-radius:50%;flex:none;background:#e2c27a}
+.dot.img{background:radial-gradient(circle at 30% 30%,#feda75,#d62976 55%,#4f5bd5)}.dot.more{background:#c4ad9c}.dot.copy{background:#e2c27a}
+.smsg{min-height:20px;margin:10px 2px 0;color:#c4ad9c;font-size:14px;text-align:center}
+.sclose{display:block;width:100%;margin-top:8px;min-height:46px;border-radius:12px;border:1px solid #e2c27a66;background:transparent;color:var(--gold);font:700 15px Manrope,sans-serif;cursor:pointer}
+</style>
+<div class="sheet" id="sheet" hidden role="dialog" aria-modal="true" aria-labelledby="sheetT">
+  <div class="sheet-card"><h2 id="sheetT"></h2><div class="sgrid" id="sgrid"></div><p class="smsg" id="smsg" aria-live="polite"></p><button type="button" class="sclose" id="sclose"></button></div>
+</div>
 <section class="ctl">
   <div class="share" id="share"></div>
   <button class="btn" id="go" type="button"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0l1.3 3.7L10 5 6.3 6.3 5 10 3.7 6.3 0 5l3.7-1.3z" fill="#7a4f12"/></svg><span id="goTxt">Витягнути карту на 2027</span><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M5 0l1.3 3.7L10 5 6.3 6.3 5 10 3.7 6.3 0 5l3.7-1.3z" fill="#7a4f12"/></svg></button>
@@ -219,11 +238,11 @@ const D=[
 ];
 const T={
 uk:{title:"Вероніка Феншуй",go:"Витягнути карту на 2027",next:n=>"Наступна карта · ще "+n,done:"Нові карти — завтра",hand:"Ваші карти на сьогодні",open:"Відкрити карту",back:"Вероніка Феншуй",
- shareBtn:"Поширити передбачення",copy:"Скопіювати текст",copied:"Скопійовано",fail:"Не вдалося",
+ shareBtn:"Поширити передбачення",copy:"Скопіювати текст",copied:"Скопійовано",fail:"Не вдалося",sheet:"Поширити передбачення",img:"Картинка для Instagram і сторіз",imgHint:"Збережіть картинку й додайте її в Instagram, Stories чи будь-куди",more:"Інші застосунки",close:"Закрити",making:"Готую картинку…",mine:"Моя карта на 2027 рік",saved:"Картинку збережено",
  share:(a,t)=>"Вероніка Феншуй витягла мені на 2027 рік карту «"+a+"»: "+t+" Витягніть свою:",
  foot:'Пародійна гра <a href="https://promedia.report">ПроМедіа</a>'},
 en:{title:"Media Tarot",go:"Draw my 2027 card",next:n=>"Next card · "+n+" left",done:"New cards tomorrow",hand:"Your cards for today",open:"Open card",back:"Media Tarot",
- shareBtn:"Share my card",copy:"Copy text",copied:"Copied",fail:"Couldn't copy",
+ shareBtn:"Share my card",copy:"Copy text",copied:"Copied",fail:"Couldn't copy",sheet:"Share my card",img:"Image for Instagram & Stories",imgHint:"Save the image and post it to Instagram, Stories or anywhere",more:"Other apps",close:"Close",making:"Making the image…",mine:"My card for 2027",saved:"Image saved",
  share:(a,t)=>"Media Tarot drew me "+a+" for 2027: "+t+" Draw yours:",
  foot:'A parody game by <a href="https://promedia.report">ProMedia</a>'}
 };
@@ -283,16 +302,69 @@ function txt(){const a=ARC[cur[0]],en=L==='en';return T[L].share(a[0]+" · "+(en
 function shareRow(){
   const t=T[L];share.textContent='';if(!cur)return;
   const b=document.createElement('button');b.type='button';b.className='ghost main';b.textContent=t.shareBtn;
-  b.addEventListener('click',async()=>{try{if(navigator.share){await navigator.share({title:t.title,text:txt(),url:cardUrl()});return}}catch(e){if(e&&e.name==='AbortError')return}links()});
-  share.append(b);
+  b.addEventListener('click',openSheet);share.append(b);
 }
-function links(){
-  const t=T[L],s=txt(),u=encodeURIComponent(cardUrl()),x=encodeURIComponent(s);share.textContent='';
-  [["Facebook","https://www.facebook.com/sharer/sharer.php?u="+u],["Telegram","https://t.me/share/url?url="+u+"&text="+x],["X","https://x.com/intent/post?text="+x+"&url="+u],["LinkedIn","https://www.linkedin.com/sharing/share-offsite/?url="+u]]
-   .forEach(([n,h])=>{const a=document.createElement('a');a.className='ghost';a.href=h;a.target='_blank';a.rel='noopener';a.textContent=n;share.append(a)});
-  const c=document.createElement('button');c.type='button';c.className='ghost';c.textContent=t.copy;
-  c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(s+' '+cardUrl());c.textContent=t.copied}catch(e){c.textContent=t.fail}setTimeout(()=>{c.textContent=T[L].copy},1800)});
-  share.append(c);
+// Власне меню поширення: прямі посилання в соцмережі й месенджери (на комп'ютері системне меню вміє лише копіювати),
+// картинка-сторіз для Instagram і системне меню телефону як «Інші застосунки».
+const NETS=[
+ ["Facebook","#1877f2",(u,x)=>"https://www.facebook.com/sharer/sharer.php?u="+u],
+ ["Telegram","#2aabee",(u,x)=>"https://t.me/share/url?url="+u+"&text="+x],
+ ["Viber","#7360f2",(u,x)=>"viber://forward?text="+x+"%20"+u],
+ ["WhatsApp","#25d366",(u,x)=>"https://wa.me/?text="+x+"%20"+u],
+ ["Threads","#ffffff",(u,x)=>"https://www.threads.net/intent/post?text="+x+"%20"+u],
+ ["X","#ffffff",(u,x)=>"https://x.com/intent/post?text="+x+"&url="+u],
+ ["LinkedIn","#0a66c2",(u,x)=>"https://www.linkedin.com/sharing/share-offsite/?url="+u],
+ ["Bluesky","#1185fe",(u,x)=>"https://bsky.app/intent/compose?text="+x+"%20"+u]
+];
+function openSheet(){
+  const t=T[L],s=txt(),url=cardUrl(),u=encodeURIComponent(url),x=encodeURIComponent(s),g=$('sgrid');
+  $('sheetT').textContent=t.sheet;$('sclose').textContent=t.close;g.textContent='';$('smsg').textContent='';
+  const im=document.createElement('button');im.type='button';im.className='sbtn wide';im.innerHTML='<b class="dot img"></b><span></span>';im.querySelector('span').textContent=t.img;
+  im.addEventListener('click',()=>shareImage(im));g.append(im);
+  NETS.forEach(([n,c,f])=>{const a=document.createElement('a');a.className='sbtn';a.href=f(u,x);a.target='_blank';a.rel='noopener';a.innerHTML='<b class="dot"></b><span></span>';a.querySelector('b').style.background=c;a.querySelector('span').textContent=n;g.append(a)});
+  if(navigator.share){const m=document.createElement('button');m.type='button';m.className='sbtn';m.innerHTML='<b class="dot more"></b><span></span>';m.querySelector('span').textContent=t.more;
+    m.addEventListener('click',async()=>{try{await navigator.share({title:t.title,text:s,url})}catch(e){}});g.append(m)}
+  const c=document.createElement('button');c.type='button';c.className='sbtn';c.innerHTML='<b class="dot copy"></b><span></span>';c.querySelector('span').textContent=t.copy;
+  c.addEventListener('click',async()=>{try{await navigator.clipboard.writeText(s+' '+url);c.querySelector('span').textContent=t.copied}catch(e){c.querySelector('span').textContent=t.fail}setTimeout(()=>{c.querySelector('span').textContent=T[L].copy},1800)});
+  g.append(c);
+  const sh=$('sheet');sh.hidden=false;requestAnimationFrame(()=>sh.classList.add('on'));im.focus();
+}
+function closeSheet(){const sh=$('sheet');sh.classList.remove('on');setTimeout(()=>{sh.hidden=true},200)}
+// Картинка 1080×1920: нічне небо, карта, передбачення на золотій плашці, адреса гри.
+async function makeImage(){
+  const t=T[L],en=L==='en',W=1080,H=1920,c=document.createElement('canvas');c.width=W;c.height=H;const x=c.getContext('2d');
+  await Promise.all(['700 64px "Cormorant SC"','800 40px Manrope','600 36px Manrope'].map(f=>document.fonts.load(f).catch(()=>{})));
+  const img=new Image();img.src='img/cards/'+SLUG[cur[0]]+'-'+L+'.jpg';await img.decode();
+  const gr=x.createRadialGradient(W/2,H*.45,0,W/2,H*.45,H*.75);gr.addColorStop(0,'#2a1640');gr.addColorStop(.55,'#140a22');gr.addColorStop(1,'#06040b');x.fillStyle=gr;x.fillRect(0,0,W,H);
+  let seed=7;const rnd=()=>(seed=(seed*16807)%2147483647)/2147483647;
+  for(let i=0;i<420;i++){x.globalAlpha=.25+rnd()*.55;x.fillStyle=rnd()<.7?'#e2c27a':'#fff';x.beginPath();x.arc(rnd()*W,rnd()*H,rnd()<.08?2.4:rnd()*1.3+.4,0,7);x.fill()}
+  x.globalAlpha=1;x.textAlign='center';x.fillStyle='#e2c27a';
+  x.font='700 92px "Cormorant SC", Georgia, serif';x.fillText(t.title,W/2,170);
+  x.font='600 40px Manrope, sans-serif';x.fillStyle='#f3e7d3';x.fillText(t.mine,W/2,236);
+  const cw=780,ch=cw*440/260,cx=(W-cw)/2,cy=300,r=cw*.045;
+  x.save();x.shadowColor='rgba(0,0,0,.6)';x.shadowBlur=60;x.shadowOffsetY=24;x.fillStyle='#0b1230';x.beginPath();x.roundRect(cx,cy,cw,ch,r);x.fill();x.restore();
+  x.save();x.beginPath();x.roundRect(cx,cy,cw,ch,r);x.clip();x.drawImage(img,cx,cy,cw,ch);x.restore();
+  x.strokeStyle='rgba(226,194,122,.6)';x.lineWidth=2;x.beginPath();x.roundRect(cx,cy,cw,ch,r);x.stroke();
+  // текст на плашці (ті самі пропорції, що й у грі)
+  const px=cx+cw*.07+cw*.86*.05,pw=cw*.86*.9,py=cy+ch*.686,ph=ch*(1-.686-.056),text=en?cur[2]:cur[1];
+  let fs=54,lines=[];
+  const wrap=()=>{x.font=`800 ${fs}px Manrope, sans-serif`;lines=[];let line='';for(const w of text.split(' ')){const tt=line?line+' '+w:w;if(x.measureText(tt).width>pw&&line){lines.push(line);line=w}else line=tt}lines.push(line)};
+  for(wrap();fs>26&&lines.length*fs*1.28>ph*.86;){fs-=2;wrap()}
+  x.fillStyle='#1a0d06';const lh=fs*1.28;let ty=py+ph/2-(lines.length-1)*lh/2+fs*.34;
+  for(const l of lines){x.fillText(l,W/2,ty);ty+=lh}
+  x.fillStyle='#e2c27a';x.font='800 44px Manrope, sans-serif';x.fillText('tarot.promedia.report',W/2,H-120);
+  x.fillStyle='#c4ad9c';x.font='600 32px Manrope, sans-serif';x.fillText(en?'A parody game by ProMedia':'Пародійна гра ПроМедіа',W/2,H-68);
+  return new Promise(res=>c.toBlob(res,'image/png'));
+}
+async function shareImage(btn){
+  const t=T[L],sp=btn.querySelector('span'),old=sp.textContent;sp.textContent=t.making;btn.disabled=true;
+  try{
+    const blob=await makeImage(),name=(L==='en'?'Media-Tarot-2027-':'Veronika-Fenshui-2027-')+SLUG[cur[0]].toUpperCase()+'.png';
+    const file=new File([blob],name,{type:'image/png'});
+    if(navigator.canShare&&navigator.canShare({files:[file]})){try{await navigator.share({files:[file],text:txt()+' '+cardUrl()})}catch(e){}}
+    else{const a=document.createElement('a');a.href=URL.createObjectURL(blob);a.download=name;document.body.append(a);a.click();setTimeout(()=>{URL.revokeObjectURL(a.href);a.remove()},4000);$('smsg').textContent=t.saved+'. '+t.imgHint+'.'}
+  }catch(e){$('smsg').textContent=t.fail}
+  sp.textContent=old;btn.disabled=false;
 }
 function label(){
   const t=T[L],left=DAILY-hand.length;
@@ -347,6 +419,7 @@ function setLang(l){
   paintBack();face();renderSpread();if(cur&&!busy)shareRow();
   try{localStorage.setItem('vf-lang',L)}catch(e){}
 }
+$('sclose').addEventListener('click',closeSheet);$('sheet').addEventListener('click',e=>{if(e.target.id==='sheet')closeSheet()});addEventListener('keydown',e=>{if(e.key==='Escape'&&!$('sheet').hidden)closeSheet()});
 go.addEventListener('click',draw);document.querySelector('.deck').addEventListener('click',draw);
 if(hand.length){view=hand.length-1;cur=D[hand[view]];card.classList.add('flip')}
 const ro=new ResizeObserver(fit);ro.observe(card);
