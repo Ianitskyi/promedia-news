@@ -1,0 +1,48 @@
+{
+  "slug": "dmytro-zinchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Дмитро Зінчук",
+    "en": "Dmytro Zinchuk"
+  },
+  "sort": {
+    "uk": "Зінчук Дмитро",
+    "en": "Zinchuk Dmytro"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "тимлід проєктів ГО «Інтерньюз-Україна»",
+    "en": "Project team lead at Internews-Ukraine"
+  },
+  "summary": {
+    "uk": "Провідний експерт з розвитку медіа і тимлід проєктів ГО «Інтерньюз-Україна»; представляв дослідження «Українські медіа: споживання новин і довіра у 2026 році».",
+    "en": "Senior media development expert and project team lead at Internews-Ukraine; presented the study Ukrainian Media: News Consumption and Trust in 2026."
+  },
+  "bio": {
+    "uk": "Дмитро Зінчук — провідний експерт з розвитку медіа і тимлід проєктів ГО «Інтерньюз-Україна».\n\nНа West Media Forum у Луцьку 5 грудня 2026 року він представив дослідження «Українські медіа: споживання новин і довіра у 2026 році» і пояснював, навіщо редакціям і донорам дані про аудиторію.",
+    "en": "Dmytro Zinchuk is a senior media development expert and project team lead at Internews-Ukraine.\n\nAt West Media Forum in Lutsk on 5 December 2026 he presented the study Ukrainian Media: News Consumption and Trust in 2026 and explained why newsrooms and donors need audience data."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ГО «Інтерньюз-Україна», тимлід проєктів"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.b-future.org/en/speaker/dmytro-zinchuk",
+    "quote": "Dmytro Zinchuk is a Project Team Lead at Internews Ukraine"
+  },
+  "sources": [
+    {
+      "title": "Dmytro Zinchuk — B-Future",
+      "url": "https://www.b-future.org/en/speaker/dmytro-zinchuk"
+    },
+    {
+      "title": "«Це тільки твоя гіпотеза». Навіщо медіа дослідження і навіщо дослідникам медіа",
+      "url": "https://news.promedia.report/article/tse-tilky-tvoia-hipoteza-navishcho-media-doslidzhennia-i-navishcho-doslidnykam-media"
+    }
+  ],
+  "updated": "2026-12-08"
+}

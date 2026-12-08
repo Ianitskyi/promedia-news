@@ -1,0 +1,56 @@
+{
+  "slug": "andrii-vdovychenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Андрій Вдовиченко",
+    "en": "Andrii Vdovychenko"
+  },
+  "sort": {
+    "uk": "Вдовиченко Андрій",
+    "en": "Vdovychenko Andrii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "генеральний директор «Бурда Медіа Україна»",
+    "en": "CEO of Burda Media Ukraine"
+  },
+  "summary": {
+    "uk": "Генеральний директор видавництва «Бурда Медіа Україна» і віцепрезидент Української асоціації медіабізнесу.",
+    "en": "CEO of the publisher Burda Media Ukraine and vice-president of the Ukrainian Association of Media Business."
+  },
+  "bio": {
+    "uk": "Андрій Вдовиченко — генеральний директор видавництва «Бурда Медіа Україна» і віцепрезидент Української асоціації медіабізнесу (УАМБ).\n\nНа West Media Forum у Луцьку 5 грудня 2026 року він представив експертне опитування УАМБ про диверсифікацію доходів медіа.",
+    "en": "Andrii Vdovychenko is CEO of the publisher Burda Media Ukraine and vice-president of the Ukrainian Association of Media Business (UAMB).\n\nAt West Media Forum in Lutsk on 5 December 2026 he presented UAMB's expert survey on how media diversify their revenue."
+  },
+  "facts": [
+    [
+      "Посада",
+      "генеральний директор «Бурда Медіа Україна»"
+    ],
+    [
+      "Також",
+      "віцепрезидент УАМБ"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.fipp.com/news/andrii-vdovychenko-of-burda-media-ukraine-talks-about-the-perils-of-publishing-during-the-russian-invasion/",
+    "quote": "Andrii Vdovychenko of Burda Media Ukraine talks about the perils of publishing during the Russian invasion"
+  },
+  "sources": [
+    {
+      "title": "FIPP: Andrii Vdovychenko of Burda Media Ukraine talks about the perils of publishing during the Russian invasion",
+      "url": "https://www.fipp.com/news/andrii-vdovychenko-of-burda-media-ukraine-talks-about-the-perils-of-publishing-during-the-russian-invasion/"
+    },
+    {
+      "title": "Редакторський портал: Економіка локальних медіа",
+      "url": "https://redactor.in.ua/2026/03/09/ekonomika-lokalnyh-media-de-zakinchuyetsya-donorstvo-i-pochynayetsya-biznes/"
+    },
+    {
+      "title": "«Це тільки твоя гіпотеза». Навіщо медіа дослідження і навіщо дослідникам медіа",
+      "url": "https://news.promedia.report/article/tse-tilky-tvoia-hipoteza-navishcho-media-doslidzhennia-i-navishcho-doslidnykam-media"
+    }
+  ],
+  "updated": "2026-12-08"
+}

@@ -13,25 +13,25 @@
   },
   "aliases": [],
   "role": {
-    "uk": "медіааналітикиня ГО «Жінки в медіа»",
-    "en": "Media analyst at the NGO Women in Media"
+    "uk": "керівниця досліджень ГО «Інтерньюз-Україна»",
+    "en": "Head of research at Internews-Ukraine"
   },
   "summary": {
     "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
     "en": "Media analyst at the NGO Women in Media and head of research at Internews-Ukraine; co-author of the report Gender Profile of Ukrainian Media 2026."
   },
   "bio": {
-    "uk": "Ольга Білоусенко — медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна».\n\nВона співавторка звіту «Гендерний профіль українських медіа — 2026», який підготували Національна рада України з питань телебачення і радіомовлення та ГО «Жінки в медіа». 2 грудня 2026 року представила його результати в Києві.",
-    "en": "Olha Bilousenko is a media analyst at the NGO Women in Media and head of research at Internews-Ukraine.\n\nShe co-authored the report Gender Profile of Ukrainian Media 2026, prepared by the National Council of Ukraine on Television and Radio Broadcasting and Women in Media, and presented its results in Kyiv on 2 December 2026."
+    "uk": "Ольга Білоусенко — медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна».\n\nВона співавторка звіту «Гендерний профіль українських медіа — 2026», який підготували Національна рада України з питань телебачення і радіомовлення та ГО «Жінки в медіа». 2 грудня 2026 року представила його результати в Києві.\n\n5 грудня 2026 року на West Media Forum у Луцьку вона модерувала панель «Дослідження пропонують рішення: навіщо ми досліджуємо українські медіа й що це дає на практиці».",
+    "en": "Olha Bilousenko is a media analyst at the NGO Women in Media and head of research at Internews-Ukraine.\n\nShe co-authored the report Gender Profile of Ukrainian Media 2026, prepared by the National Council of Ukraine on Television and Radio Broadcasting and Women in Media, and presented its results in Kyiv on 2 December 2026.\n\nOn 5 December 2026 at West Media Forum in Lutsk she moderated the panel Research Offers Solutions: Why We Study Ukrainian Media and What It Gives Us in Practice."
   },
   "facts": [
     [
       "Посада",
-      "медіааналітикиня ГО «Жінки в медіа»"
+      "керівниця досліджень ГО «Інтерньюз-Україна»"
     ],
     [
       "Також",
-      "керівниця досліджень ГО «Інтерньюз-Україна»"
+      "медіааналітикиня ГО «Жінки в медіа»"
     ]
   ],
   "photo": {
@@ -55,7 +55,15 @@
     {
       "title": "ProMedia: Рівність на папері є, процедур бракує. Дослідження гендерного профілю українських медіа",
       "url": "https://news.promedia.report/article/rivnist-na-paperi-ie-protsedur-brakuie"
+    },
+    {
+      "title": "«Це тільки твоя гіпотеза». Навіщо медіа дослідження і навіщо дослідникам медіа",
+      "url": "https://news.promedia.report/article/tse-tilky-tvoia-hipoteza-navishcho-media-doslidzhennia-i-navishcho-doslidnykam-media"
     }
   ],
-  "updated": "2026-12-03"
+  "updated": "2026-12-08",
+  "nameEvidence": {
+    "url": "https://detector.media/community/article/245964/2025-11-30-olga-bilousenko-yde-z-posady-kerivnytsi-viddilu-doslidzhen-lvivskogo-mediaforumu/",
+    "quote": "Ольга Білоусенко йде з посади керівниці відділу досліджень Львівського медіафоруму"
+  }
 }

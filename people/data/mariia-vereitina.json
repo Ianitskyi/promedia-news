@@ -1,0 +1,48 @@
+{
+  "slug": "mariia-vereitina",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Марія Вереітіна",
+    "en": "Mariia Vereitina"
+  },
+  "sort": {
+    "uk": "Вереітіна Марія",
+    "en": "Vereitina Mariia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "керівниця напряму стратегічних партнерств DII Ukraine",
+    "en": "Head of strategic partnerships at DII Ukraine"
+  },
+  "summary": {
+    "uk": "Керівниця напряму стратегічних партнерств громадської організації DII Ukraine; представила дослідження про формати співпраці онлайн-медіа та бізнесу.",
+    "en": "Head of strategic partnerships at the NGO DII Ukraine; presented a study on formats of cooperation between online media and business."
+  },
+  "bio": {
+    "uk": "Марія Вереітіна — керівниця напряму стратегічних партнерств громадської організації DII Ukraine (колишній Донецький інститут інформації).\n\nНа West Media Forum у Луцьку 5 грудня 2026 року вона представила дослідницький проєкт «Словник і практичний посібник з форматів співпраці між онлайн-медіа та бізнесом».",
+    "en": "Mariia Vereitina is head of strategic partnerships at the NGO DII Ukraine (formerly the Donetsk Institute of Information).\n\nAt West Media Forum in Lutsk on 5 December 2026 she presented the research project A Glossary and Practical Guide to Formats of Cooperation between Online Media and Business."
+  },
+  "facts": [
+    [
+      "Організація",
+      "DII Ukraine, стратегічні партнерства"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://dii.dn.ua/vid-zamovlennya-do-partnerstva-dii-ukraine-prezentuvala-na-donbas-media-forum-doslidzhennya-spivpratsi-onlajn-media-ta-biznesu/",
+    "quote": "Модерувала дискусію Марія Вереітіна, керівниця напряму стратегічних партнерств DII Ukraine."
+  },
+  "sources": [
+    {
+      "title": "DII Ukraine: Від замовлення до партнерства",
+      "url": "https://dii.dn.ua/vid-zamovlennya-do-partnerstva-dii-ukraine-prezentuvala-na-donbas-media-forum-doslidzhennya-spivpratsi-onlajn-media-ta-biznesu/"
+    },
+    {
+      "title": "«Це тільки твоя гіпотеза». Навіщо медіа дослідження і навіщо дослідникам медіа",
+      "url": "https://news.promedia.report/article/tse-tilky-tvoia-hipoteza-navishcho-media-doslidzhennia-i-navishcho-doslidnykam-media"
+    }
+  ],
+  "updated": "2026-12-08"
+}

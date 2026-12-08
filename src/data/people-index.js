@@ -378,6 +378,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-vdovychenko",
+    "tag": "Андрій Вдовиченко",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Вдовиченко",
+      "en": "Andrii Vdovychenko"
+    },
+    "role": {
+      "uk": "генеральний директор «Бурда Медіа Україна»",
+      "en": "CEO of Burda Media Ukraine"
+    },
+    "summary": {
+      "uk": "Генеральний директор видавництва «Бурда Медіа Україна» і віцепрезидент Української асоціації медіабізнесу.",
+      "en": "CEO of the publisher Burda Media Ukraine and vice-president of the Ukrainian Association of Media Business."
+    }
+  },
+  {
     "slug": "andrii-datsenko",
     "tag": "Андрій Даценко",
     "aliases": [
@@ -2777,6 +2794,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-zinchuk",
+    "tag": "Дмитро Зінчук",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Зінчук",
+      "en": "Dmytro Zinchuk"
+    },
+    "role": {
+      "uk": "тимлід проєктів ГО «Інтерньюз-Україна»",
+      "en": "Project team lead at Internews-Ukraine"
+    },
+    "summary": {
+      "uk": "Провідний експерт з розвитку медіа і тимлід проєктів ГО «Інтерньюз-Україна»; представляв дослідження «Українські медіа: споживання новин і довіра у 2026 році».",
+      "en": "Senior media development expert and project team lead at Internews-Ukraine; presented the study Ukrainian Media: News Consumption and Trust in 2026."
+    }
+  },
+  {
     "slug": "dmytro-kozlov",
     "tag": "Дмитро Козлов",
     "aliases": [],
@@ -4704,6 +4738,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-vereitina",
+    "tag": "Марія Вереітіна",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Вереітіна",
+      "en": "Mariia Vereitina"
+    },
+    "role": {
+      "uk": "керівниця напряму стратегічних партнерств DII Ukraine",
+      "en": "Head of strategic partnerships at DII Ukraine"
+    },
+    "summary": {
+      "uk": "Керівниця напряму стратегічних партнерств громадської організації DII Ukraine; представила дослідження про формати співпраці онлайн-медіа та бізнесу.",
+      "en": "Head of strategic partnerships at the NGO DII Ukraine; presented a study on formats of cooperation between online media and business."
+    }
+  },
+  {
     "slug": "mark-alfano",
     "tag": "Марк Альфано",
     "aliases": [],
@@ -6187,8 +6238,8 @@ export const PEOPLE = [
       "en": "Olha Bilousenko"
     },
     "role": {
-      "uk": "медіааналітикиня ГО «Жінки в медіа»",
-      "en": "Media analyst at the NGO Women in Media"
+      "uk": "керівниця досліджень ГО «Інтерньюз-Україна»",
+      "en": "Head of research at Internews-Ukraine"
     },
     "summary": {
       "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
