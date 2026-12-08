@@ -180,11 +180,11 @@ const ART=[
   ${I.pen(140,118,.5,20)}
   <g transform="translate(130 92)"><circle class="f1" r="9"/><circle class="scr" r="6.5"/><path class="o" d="M-6 6L-14 14" stroke-width="3.4"/></g>
   <path class="f2" d="M40 248H160V256H40Z"/>`,
-/*XII Втомлений — алюзія: Гойя, «Сон розуму породжує чудовиськ» (1799): сплячий за столом, над ним сови й кажани*/()=>`
+/*XII Втомлений — алюзія: Гойя, «Сон розуму породжує чудовиськ» (1799): сплячий за столом, над ним сови й кажани*/(lang)=>`
   ${[[150,40],[176,74],[128,60],[160,104]].map(([x,y],k)=>`<g transform="translate(${x} ${y}) scale(${k%2?.8:1})"><ellipse class="f2" cx="0" cy="4" rx="9" ry="12"/><path class="f2" d="M-9 -4L-6 -14L-2 -6H2L6 -14L9 -4Z"/><circle class="f1" cx="-4" cy="-2" r="3.2"/><circle class="f1" cx="4" cy="-2" r="3.2"/><circle class="dk" cx="-4" cy="-2" r="1.2"/><circle class="dk" cx="4" cy="-2" r="1.2"/><path class="f3" d="M-1 2L0 5L1 2Z"/></g>`).join('')}
   ${[[60,40],[96,26],[40,80],[110,90]].map(([x,y])=>`<path class="dk" d="M${x} ${y}q-8-8-18-4q6 2 6 8q-6-2-10 2q8 0 10 4q4-6 12-10q8 4 12 10q2-4 10-4q-4-4-10-2q0-6 6-8q-10-4-18 4z" style="stroke:#e2c27a;stroke-width:.8"/>`).join('')}
   <path class="f2" d="M14 196H186V206H14Z"/><path class="sh" d="M24 206H176V256H24Z"/>
-  <rect class="dk" x="58" y="218" width="84" height="22" style="stroke:#e2c27a"/><text x="100" y="228" text-anchor="middle" class="cap">Сон редакції</text><text x="100" y="236.5" text-anchor="middle" class="cap">народжує фейки</text>
+  <rect class="dk" x="58" y="218" width="84" height="22" style="stroke:#e2c27a"/><text x="100" y="228" text-anchor="middle" class="cap">${lang==='en'?'The sleep of the newsroom':'Сон редакції'}</text><text x="100" y="236.5" text-anchor="middle" class="cap">${lang==='en'?'produces fakes':'народжує фейки'}</text>
   ${I.laptop(146,180,.95)}
   <path class="f2" d="M54 196Q52 160 74 152Q96 148 104 166L110 196Z"/><path class="f1" d="M56 180Q70 164 104 174Q110 184 106 194H58Z"/><circle class="f1" cx="78" cy="160" r="12"/><path class="dk" d="M66 156Q68 142 82 144Q92 146 90 156Q82 150 66 156Z"/>
   <path class="f1" d="M28 196q2-14 14-16q6-6 10 2q4 8-2 14z"/><path class="o" d="M34 186l-3-6M44 182l3-6" stroke-width=".8"/>

@@ -285,7 +285,7 @@ function fit(){
 }
 function face(){
   if(!cur)return;const a=ARC[cur[0]],en=L==='en',name=en?a[2]:a[1];
-  $('frontSvg').innerHTML=frame(a[0],name,ART[cur[0]]());$('frontSvg').setAttribute('aria-label',a[0]+' · '+name);
+  $('frontSvg').innerHTML=frame(a[0],name,ART[cur[0]](L));$('frontSvg').setAttribute('aria-label',a[0]+' · '+name);
   $('cText').textContent=en?cur[2]:cur[1];
   // Підбираємо розмір шрифту ще до показу лиця карти — інакше текст на мить з'являвся великим.
   const fr=card.querySelector('.front'),hidden=!card.classList.contains('flip');
@@ -379,7 +379,7 @@ function renderSpread(){
       const d=D[hand[k]],a=ARC[d[0]],name=L==='en'?a[2]:a[1];
       const b=document.createElement('button');b.type='button';b.className='slot on'+(k===view?' cur':'');
       b.setAttribute('aria-label',t.open+': '+a[0]+' · '+name);
-      b.innerHTML='<svg viewBox="0 0 260 440" class="eng" aria-hidden="true">'+frame(a[0],name,ART[d[0]]())+'</svg>';
+      b.innerHTML='<svg viewBox="0 0 260 440" class="eng" aria-hidden="true">'+frame(a[0],name,ART[d[0]](L))+'</svg>';
       b.addEventListener('click',()=>showSlot(k));sp.append(b);
     }else{const e=document.createElement('span');e.className='slot';e.setAttribute('aria-hidden','true');sp.append(e)}
   }
