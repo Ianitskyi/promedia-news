@@ -1362,8 +1362,8 @@ const NAV_LABELS = {
 // Адреси сусідніх сайтів мережі для кожної мови. Communities, research і
 // atlas і рейтинг журфаків мають crh-версію; promedia.report — ні, тож
 // кримськотатарський читач потрапляє на його українську версію.
-// guide.promedia.report has no DNS record yet; the guide is served from GitHub Pages (uk + en only).
-const COMMUNITY_GUIDE_URL = "https://ianitskyi.github.io/promedia-community-guide/";
+// Посібник зі створення спільнот (власник, 08.12.2026): тільки на домені ПроМедіа, не GitHub. Є uk + en.
+const COMMUNITY_GUIDE_URL = "https://research.promedia.report/community-guide/";
 
 const NETWORK_URLS = {
   communities: { uk: "https://communities.promedia.report/", en: "https://communities.promedia.report/en/", crh: "https://communities.promedia.report/crh/" },

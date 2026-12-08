@@ -69,6 +69,9 @@
   const samePath=(targetLang)=>{
     const alt=document.querySelector('link[rel="alternate"][hreflang="'+targetLang+'"]');
     if(alt&&alt.href)return alt.href;
+    if(location.hostname==="research.promedia.report"&&location.pathname.includes("/community-guide/")){
+      return "https://research.promedia.report/community-guide/"+(targetLang==="uk"?"":"en/");
+    }
     if(location.hostname==="research.promedia.report"&&location.pathname.includes("/membership-guide/")){
       return targetLang==="uk"?"https://research.promedia.report/membership-guide/":"https://research.promedia.report/"+targetLang+"/";
     }
