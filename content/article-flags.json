@@ -6,5 +6,9 @@
   },
   "vid-mykolaia-do-novoho-roku-shist-rizdviakykh-istorii-media": {
     "cardStyle": "hero"
+  },
+  "zhurnalistka-rubryky-initsiiuvala-poriatunok-tyhrytsi-na-kyivshchyni": {
+    "isImportant": true,
+    "cardStyle": "text"
   }
 }
