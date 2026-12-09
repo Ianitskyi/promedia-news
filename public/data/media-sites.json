@@ -1,71 +1,76 @@
 {
- "atlas-8f13a3b57f4d3f": "https://4vlada.com/",
- "atlas-a05b1cc7008c76": {
-  "name": "Перший міський"
- },
- "atlas-b5df53ff189de9": {
-  "site": "https://suspilne.media/",
-  "name": "Суспільне"
- },
- "atlas-ukrainska-pravda": {
-  "site": "https://www.pravda.com.ua/",
-  "name": "Українська правда"
- },
- "atlas-34ad5d9f302983": {
-  "name": "Новий Чернігів"
- },
- "atlas-27b7d112ac9f10": {
-  "site": "https://www.slidstvo.info/",
-  "name": "Слідство.Інфо"
- },
- "atlas-d4cd3b7fe667a6": {
-  "site": "https://nikcenter.org/",
-  "name": "NikCenter"
- },
- "atlas-3971f2ae49d18a": {
-  "site": "https://suspilne.media/mykolaiv/",
-  "name": "Суспільне Миколаїв"
- },
- "atlas-549cdb294ad783": {
-  "site": "https://nv.ua/",
-  "name": "NV"
- },
- "atlas-4047ea5acc1711": {
-  "site": "https://zhar.info/",
-  "name": "ЖАР.INFO"
- },
- "atlas-d1865d5c0ead03": {
-  "site": "https://incentre.zp.ua/",
-  "name": "Запорізький центр розслідувань"
- },
- "atlas-a85efa7c00944e": {
-  "site": "https://www.ukrainer.net/",
-  "name": "Ukraїner"
- },
- "atlas-72c620f5caa93b": {
-  "site": "https://detector.media/",
-  "name": "Детектор медіа"
- },
- "atlas-7ee5edcf51919e": {
-  "site": "https://www.kyivpost.com/",
-  "name": "Kyiv Post"
- },
- "media-zn-ua": {
-  "site": "https://zn.ua/ukr/",
-  "name": "Дзеркало тижня (ZN.UA)",
-  "city": "м. Київ"
- },
- "atlas-6495f94ecdf5b3": {
-  "site": "https://localhistory.org.ua/",
-  "name": "Локальна історія"
- },
- "media-promedia": {
-  "site": "https://promedia.report/",
-  "name": "ProMedia",
-  "city": "м. Київ"
- },
- "atlas-36e871fc182b45": {
-  "site": "https://intent.press/",
-  "name": "Інтент"
- }
+  "atlas-8f13a3b57f4d3f": "https://4vlada.com/",
+  "atlas-a05b1cc7008c76": {
+    "name": "Перший міський"
+  },
+  "atlas-b5df53ff189de9": {
+    "site": "https://suspilne.media/",
+    "name": "Суспільне"
+  },
+  "atlas-ukrainska-pravda": {
+    "site": "https://www.pravda.com.ua/",
+    "name": "Українська правда"
+  },
+  "atlas-34ad5d9f302983": {
+    "name": "Новий Чернігів"
+  },
+  "atlas-27b7d112ac9f10": {
+    "site": "https://www.slidstvo.info/",
+    "name": "Слідство.Інфо"
+  },
+  "atlas-d4cd3b7fe667a6": {
+    "site": "https://nikcenter.org/",
+    "name": "NikCenter"
+  },
+  "atlas-3971f2ae49d18a": {
+    "site": "https://suspilne.media/mykolaiv/",
+    "name": "Суспільне Миколаїв"
+  },
+  "atlas-549cdb294ad783": {
+    "site": "https://nv.ua/",
+    "name": "NV"
+  },
+  "atlas-4047ea5acc1711": {
+    "site": "https://zhar.info/",
+    "name": "ЖАР.INFO"
+  },
+  "atlas-d1865d5c0ead03": {
+    "site": "https://incentre.zp.ua/",
+    "name": "Запорізький центр розслідувань"
+  },
+  "atlas-a85efa7c00944e": {
+    "site": "https://www.ukrainer.net/",
+    "name": "Ukraїner"
+  },
+  "atlas-72c620f5caa93b": {
+    "site": "https://detector.media/",
+    "name": "Детектор медіа"
+  },
+  "atlas-7ee5edcf51919e": {
+    "site": "https://www.kyivpost.com/",
+    "name": "Kyiv Post"
+  },
+  "media-zn-ua": {
+    "site": "https://zn.ua/ukr/",
+    "name": "Дзеркало тижня (ZN.UA)",
+    "city": "м. Київ"
+  },
+  "atlas-6495f94ecdf5b3": {
+    "site": "https://localhistory.org.ua/",
+    "name": "Локальна історія"
+  },
+  "media-promedia": {
+    "site": "https://promedia.report/",
+    "name": "ProMedia",
+    "city": "м. Київ"
+  },
+  "atlas-36e871fc182b45": {
+    "site": "https://intent.press/",
+    "name": "Інтент"
+  },
+  "west-media-forum": {
+    "name": "West Media Forum",
+    "site": "https://wmf.com.ua/",
+    "city": "Луцьк"
+  }
 }

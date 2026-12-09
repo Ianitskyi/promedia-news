@@ -383,6 +383,7 @@ const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort()
   .map(f => [priority(f), f]).sort((x, y) => x[0] - y[0] || (x[1] < y[1] ? -1 : 1)).map(x => x[1]);
 // Apply existing articles' display changes before the archive scan can time out.
 applyArticleFlags(true);
+applyRelatedMedia(true);
 for (const f of files) {
   // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
   // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
@@ -653,16 +654,20 @@ d1(`UPDATE articles SET published_at = (SELECT s.published_at_run FROM scheduled
 // (зокрема з адмінки): content/related-media.json — { "slug": ["atlas-…", "univ:…"] }.
 // Змінює лише related_media_ids, текст не чіпає. Кожен список застосовується один раз,
 // тож пізніші правки в адмінці не перезаписуються.
-const RELATED_FILE = join(DIR, '..', 'related-media.json');
-let related = {};
-try { related = JSON.parse(readFileSync(RELATED_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
-for (const [slug, ids] of Object.entries(related)) {
-  if (slug.startsWith('_') || !Array.isArray(ids)) continue;
-  const value = JSON.stringify(ids);
-  const marker = `related_media:${slug}:${value}`;
-  d1(`UPDATE articles SET related_media_ids = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(marker)});`);
-  console.log(`Related media for ${slug}: ${value}`);
+function applyRelatedMedia(existingOnly) {
+  const RELATED_FILE = join(DIR, '..', 'related-media.json');
+  let related = {};
+  try { related = JSON.parse(readFileSync(RELATED_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+  for (const [slug, ids] of Object.entries(related)) {
+    if (slug.startsWith('_') || !Array.isArray(ids)) continue;
+    if (EXISTING_SLUGS.has(slug) !== existingOnly) continue;
+    const value = JSON.stringify(ids);
+    const marker = `related_media:${slug}:${value}`;
+    d1(`UPDATE articles SET related_media_ids = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
+    console.log(`Related media for ${slug}: ${value}`);
+  }
 }
+applyRelatedMedia(false);
 
 // Позначки для вже опублікованих новин (зокрема з адмінки), без зміни тексту:
 // content/article-flags.json — { "slug": { "isImportant": true } }. «Важлива новина» = помаранчевий
