@@ -458,6 +458,20 @@ for (const f of files) {
     if (scheduledFor) {
       d1(SCHEDULE_TABLE_SQL);
       d1(`UPDATE scheduled_publications SET publish_at = ${q(scheduledFor)} WHERE slug = ${q(a.slug)} AND done = 0 AND publish_at != ${q(scheduledFor)}`);
+    } else if (a.urgent && a.publishAt) {
+      // Publish an explicitly expedited item only while its scheduled draft is still pending.
+      const now = q(new Date().toISOString());
+      const slug = q(a.slug);
+      d1(SCHEDULE_TABLE_SQL);
+      d1(`UPDATE articles SET status = 'published', published_at = ${now}, updated_at = ${now}
+        WHERE slug = ${slug} AND status = 'draft' AND deleted_at IS NULL
+          AND EXISTS (SELECT 1 FROM scheduled_publications WHERE slug = ${slug} AND done = 0);
+      UPDATE scheduled_publications SET done = 1, published_at_run = ${now}
+        WHERE slug = ${slug} AND done = 0
+          AND EXISTS (SELECT 1 FROM articles WHERE slug = ${slug} AND status = 'published' AND published_at = ${now});`);
+      const row = d1(`SELECT status, published_at FROM articles WHERE slug = ${slug} AND deleted_at IS NULL`)[0];
+      if (row?.status !== 'published') throw Error('Expedited publication not verified for ' + a.slug);
+      console.log(`Published ${a.slug} at ${row.published_at}.`);
     }
     // An approved revision is applied once, then admin edits stay authoritative.
     const marker = a.revision ? `article_revision:${a.slug}:${a.revision}` : null;

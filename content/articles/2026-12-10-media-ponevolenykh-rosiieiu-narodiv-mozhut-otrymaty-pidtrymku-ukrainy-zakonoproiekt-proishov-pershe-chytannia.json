@@ -21,12 +21,13 @@
     "url": "/img/news/2026-12-10-verkhovna-rada-11402.jpg"
   },
   "preparedAt": "2026-12-09",
-  "publishAt": "2026-12-10T09:00:00+02:00",
+  "publishAt": "2026-12-09T21:48:38.577Z",
   "approvedInChat": "Андрій Яніцький, 09.12.2026: «Публікуй зараз без черги». Подальше доручення: доопрацювати й випустити в загальній черзі.",
   "tags": [
     "Новини"
   ],
   "decision": "Andrii Ianitskyi",
   "cardStyle": "auto",
-  "isImportant": false
+  "isImportant": false,
+  "urgent": true
 }
