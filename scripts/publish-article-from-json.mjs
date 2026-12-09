@@ -265,7 +265,9 @@ let LEGACY = new Set();
 try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'legacy-exempt.json'), 'utf8')).files); } catch {}
 const gateFailures = [];
 // Один запит на всі slug, щоб перевірка не подвоювала кількість звернень до D1 (час запуску).
-const EXISTING_SLUGS = new Set(d1('SELECT slug FROM articles').map(r => r.slug));
+const existingArticles = d1('SELECT slug, status FROM articles');
+const draftSlugs = new Set(existingArticles.filter(row => row.status === 'draft').map(row => row.slug));
+const EXISTING_SLUGS = new Set(existingArticles.map(row => row.slug));
 // Нічні години: якщо момент when припадає на 00:00–06:59 за Києвом, повертає 07:00 того ж київського дня.
 function quietHoursEnd(when) {
   const p = Object.fromEntries(new Intl.DateTimeFormat('en-GB', {timeZone: 'Europe/Kyiv', hourCycle: 'h23',
@@ -374,6 +376,7 @@ function markApprovalApplied(a, fp) {
 const priority = (f) => {
   try {
     const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
+    if (a.urgent && a.publishAt && Date.parse(a.publishAt) <= Date.now() && draftSlugs.has(a.slug)) return -1;
     if (!EXISTING_SLUGS.has(a.slug)) return 0;
     if (a.revision && !APPLIED_REVISIONS.has(`article_revision:${a.slug}:${a.revision}`)) return 1;
   } catch (_) { /* помилку покаже основний цикл */ }
