@@ -10,7 +10,6 @@
   "excerptCrh": "Neşriyat Grok’nı işlep çıqarğan şirketni öz materiallarını suniy zekâ modellerini ögretmek ve çatbot cevaplarında qullanmaq içün izinsiz alğanında qabaatlay.",
   "bodyMdCrh": "The New York Times şirketi 2026 senesi 7 dekabrde SpaceX şirketiniñ bir bölügi olğan SpaceX Super Intelligence’qa (SpaceXSI) qarşı [dava açtı](https://storage.courtlistener.com/recap/gov.uscourts.cand.485993/gov.uscourts.cand.485993.1.0.pdf). Neşriyat Grok çatbotını işlep çıqarğan şirket, suniy zekâ modellerini ögretmek içün, onıñ materiallarını izinsiz qullanğanını iddia ete.\n\n5:26-cv-15533 nomeralı davanı AQŞnıñ Şimaliy Kaliforniya federal rayon mahkemesi köre. Neşriyatnıñ iddiasına köre, Grok qullanıcılarnıñ suallerine cevap berüv içün de The New York Times materiallarını qullana. Dava arizasında çatbot materiallarnıñ bazı parçalarını sözbe-söz qaytarğan misaller ketirile. Olarnıñ arasında abunelik ile oqulğan yazılar da bar.\n\n==Neşriyat mahkemeden tazminat tayin etmesini ve SpaceXSI şirketine neşriyatnıñ materiallarını içere olğan modeller ile ögretüv malümatı toplularını yoq etmege emir bermesini istey.== Dava arizasında tazminatnıñ miqdarı kösterilmegen.\n\nSpaceXSI [Reuters](https://www.reuters.com/world/new-york-times-sues-musks-spacexsi-copyright-infringement-over-ai-training-2026-12-08/) agentliginiñ izaat berüv talebine deral cevap bermedi. The New York Times öz materiallarını suniy zekânı ögretmek içün qullanğanları sebebinden OpenAI ve Microsoft şirketlerine qarşı da dava açqan edi. O dava 2023 senesi açıldı.\n\n---\n\n*Nyu-Yorkta The New York Times binası. Foto: Michal Osmenda / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_New_York_Times_%282499903005%29.jpg) ([CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)).*\n\n*Metin ProMedia İCT içün suniy zekâ yardımınen azırlandı ve qırımtatar tiline tercime etildi. Tercimeni til saibi kontrol etmedi. Neşir qararını Andrii Ianitskyi qabul etti.*",
   "cover": {
-    "remoteUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/The_New_York_Times_%282499903005%29.jpg/1280px-The_New_York_Times_%282499903005%29.jpg",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_%282499903005%29.jpg",
     "licence": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/",
     "alt": "Будівля The New York Times у Нью-Йорку",
@@ -18,7 +17,8 @@
       "uk": "Будівля The New York Times у Нью-Йорку. Фото: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).",
       "en": "The New York Times Building in New York City. Photo: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).",
       "crh": "Nyu-Yorkta The New York Times binası. Foto: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0)."
-    }
+    },
+    "url": "/img/news/2026-12-10-new-york-times-building.jpg"
   },
   "preparedAt": "2026-12-09",
   "publishAt": "2026-12-10T11:00:00+02:00",
