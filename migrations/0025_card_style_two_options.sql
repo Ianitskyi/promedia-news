@@ -1,2 +1,3 @@
--- Лише два варіанти картки: «З фото на першій» (hero) і «Без фото на першій» (auto).
-UPDATE articles SET card_style = 'auto' WHERE card_style IN ('image', 'text');
+-- Цей файл виконує кожен деплой. Прибираємо лише застарілий стиль image.
+-- Явне text редакції не скидаємо: воно забороняє фото навіть у мовній стрічці без головної новини.
+UPDATE articles SET card_style = 'auto' WHERE card_style = 'image';
