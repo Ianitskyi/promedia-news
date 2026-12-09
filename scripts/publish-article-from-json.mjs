@@ -245,8 +245,13 @@ function bodyUpdates(a) {
 }
 
 // The same limit for revisions: each translated body goes in its own UPDATE, guarded by the revision marker.
+function hasCompleteTranslation(title, body) {
+  return typeof title === 'string' && Boolean(title.trim()) &&
+    typeof body === 'string' && Boolean(body.trim());
+}
+
 function revisionBodyUpdates(a, marker) {
-  return [['body_md_en', a.bodyMdEn], ['body_md_crh', a.bodyMdCrh], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : undefined], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : undefined], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : undefined]]
+  return [['body_md_en', hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? a.bodyMdEn : undefined], ['body_md_crh', hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? a.bodyMdCrh : undefined], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : undefined], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : undefined], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : undefined]]
     .filter(([, v]) => v !== undefined)
     .map(([col, v]) => `UPDATE articles SET ${col} = ${q(v)} WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});`).join('\n    ');
 }
@@ -376,6 +381,8 @@ const priority = (f) => {
 };
 const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort()
   .map(f => [priority(f), f]).sort((x, y) => x[0] - y[0] || (x[1] < y[1] ? -1 : 1)).map(x => x[1]);
+// Apply existing articles' display changes before the archive scan can time out.
+applyArticleFlags(true);
 for (const f of files) {
   // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
   // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
@@ -504,7 +511,7 @@ for (const f of files) {
     // Запланована (ще прихована) новина стає головною лише в момент виходу: попередню головну
     // знімає keepSingleLead у src/lib/scheduler.js, а не ця правка (29.11.2026).
     // Лише два варіанти: «З фото на першій» (hero) і звичайна картка (auto).
-    if (a.cardStyle && a.cardStyle !== 'hero') a.cardStyle = 'auto';
+    if (a.cardStyle && !['hero', 'text'].includes(a.cardStyle)) a.cardStyle = 'auto';
     const raise = a.cardStyle === 'hero' && a.raiseToTop === a.revision;
     const cardStyle = a.cardStyle === 'hero' && !raise ? null : a.cardStyle;
     // Німецька (titleDe/excerptDe/bodyMdDe) і польська (titlePl/excerptPl/bodyMdPl, з 29.11.2026) версії з JSON
@@ -512,8 +519,9 @@ for (const f of files) {
     // Порожній relatedMediaIds у правці не стирає картки медіа, додані через content/related-media.json
     // (03.12.2026: так зникла картка «Європейської правди»). Прибрати картки — порожнім списком у related-media.json.
     const updatedAt = new Date().toISOString();
-    const sql = `UPDATE articles SET title = ${q(a.title)}, title_en = ${q(a.titleEn)}, title_crh = ${q(a.titleCrh)},
-      excerpt = ${q(a.excerpt || '')}, excerpt_en = ${q(a.excerptEn)}, excerpt_crh = ${q(a.excerptCrh)},
+    const sql = `UPDATE articles SET title = ${q(a.title)}, excerpt = ${q(a.excerpt || '')},
+      ${hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? `title_en = ${q(a.titleEn)}, excerpt_en = ${q(a.excerptEn)},` : ''}
+      ${hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? `title_crh = ${q(a.titleCrh)}, excerpt_crh = ${q(a.excerptCrh)},` : ''}
       body_md = ${q(a.bodyMd)},
       ${a.titleDe ? `title_de = ${q(a.titleDe)}, excerpt_de = ${q(a.excerptDe || '')}, de_translated_at = ${q(updatedAt)},` : ''}
       ${a.titlePl ? `title_pl = ${q(a.titlePl)}, excerpt_pl = ${q(a.excerptPl || '')}, pl_translated_at = ${q(updatedAt)},` : ''}
@@ -659,25 +667,29 @@ for (const [slug, ids] of Object.entries(related)) {
 // Позначки для вже опублікованих новин (зокрема з адмінки), без зміни тексту:
 // content/article-flags.json — { "slug": { "isImportant": true } }. «Важлива новина» = помаранчевий
 // заголовок (is_important). Кожен набір застосовується один раз, тож пізніші правки в адмінці не перезаписуються.
-const FLAGS_FILE = join(DIR, '..', 'article-flags.json');
-let flags = {};
-try { flags = JSON.parse(readFileSync(FLAGS_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
-for (const [slug, f] of Object.entries(flags)) {
-  if (slug.startsWith('_') || !f || typeof f !== 'object') continue;
-  const sets = [];
-  if (f.isImportant !== undefined) sets.push(['is_important', f.isImportant ? 1 : 0]);
-  // "cardStyle": "hero" тут — «з фото на смартфоні»: попередню головну НЕ знімає. На комп'ютері головною
-  // лишається найсвіжіша з hero, а ця стоїть у списку заголовків без фото; на телефоні — з фото.
-  if (f.cardStyle !== undefined) {
-    if (!['hero', 'image', 'text', 'auto'].includes(f.cardStyle)) throw Error(`article-flags: bad cardStyle for ${slug}`);
-    sets.push(['card_style', f.cardStyle]);
-  }
-  for (const [col, value] of sets) {
-    const marker = `article_flags:${slug}:${col}=${value}`;
-    d1(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(marker)});`);
-    console.log(`Flags for ${slug}: ${col}=${value}`);
+function applyArticleFlags(existingOnly) {
+  const FLAGS_FILE = join(DIR, '..', 'article-flags.json');
+  let flags = {};
+  try { flags = JSON.parse(readFileSync(FLAGS_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+  for (const [slug, f] of Object.entries(flags)) {
+    if (slug.startsWith('_') || !f || typeof f !== 'object') continue;
+    if (EXISTING_SLUGS.has(slug) !== existingOnly) continue;
+    const sets = [];
+    if (f.isImportant !== undefined) sets.push(['is_important', f.isImportant ? 1 : 0]);
+    // "cardStyle": "hero" тут — «з фото на смартфоні»: попередню головну НЕ знімає. На комп'ютері головною
+    // лишається найсвіжіша з hero, а ця стоїть у списку заголовків без фото; на телефоні — з фото.
+    if (f.cardStyle !== undefined) {
+      if (!['hero', 'image', 'text', 'auto'].includes(f.cardStyle)) throw Error(`article-flags: bad cardStyle for ${slug}`);
+      sets.push(['card_style', f.cardStyle]);
+    }
+    for (const [col, value] of sets) {
+      const marker = `article_flags:${slug}:${col}=${value}`;
+      d1(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
+      console.log(`Flags for ${slug}: ${col}=${value}`);
+    }
   }
 }
+applyArticleFlags(false);
 
 // "pinned": true — закріпити новину вгорі стрічки (знімає закріплення з попередньої);
 // "pinnedUntil": "2026-12-04" — до кінця якого дня (за Києвом) висить закріплення;
