@@ -1846,7 +1846,8 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
       // The editor's lead story may be older than the newest 60; it still leads.
       const featured = articles.filter(a => a.card_style === "hero");
       if (!featured.length && leadArticle) { featured.push(leadArticle); articles = [leadArticle, ...articles]; }
-      hero = featured.length ? featured.reduce((latest, article) => (article.published_at || "") > (latest.published_at || "") ? article : latest) : articles[0];
+      // A locale may not have a translated hero. Never promote a text-only card over a photo-eligible story.
+      hero = featured.length ? featured.reduce((latest, article) => (article.published_at || "") > (latest.published_at || "") ? article : latest) : (articles.find(a => a.card_style !== "text") || articles[0]);
     } else {
       // Правило «великої картинки» (card_style = hero) діє лише в загальній стрічці
       // й на promedia.report. У розділах («Новини», «Статті», «Топ», теги) головною
@@ -1899,7 +1900,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
   const isPinned = (a) => Boolean(pinnedSlug) && a.slug === pinnedSlug;
   const href = (a) => `${baseUrl}${langPrefix(lang)}/article/${escapeHtml(a.slug)}`;
   const title = articleTitle(hero, lang);
-  const cover = articleCover(hero, lang);
+  const cover = hero.card_style === "text" ? "" : articleCover(hero, lang);
   const heroMeta = articleCoverMetadata(hero, lang);
   const heroVideo = coverVideoUrl(heroMeta);
   const media = cover ? `<a class="feed-lead-media${liveClasses(heroMeta)}${heroVideo ? " pm-video-frame" : ""}${seriesFrameClass(articleTags(hero))}" href="${href(hero)}">
