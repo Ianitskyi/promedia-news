@@ -10,5 +10,8 @@
   "zhurnalistka-rubryky-initsiiuvala-poriatunok-tyhrytsi-na-kyivshchyni": {
     "isImportant": true,
     "cardStyle": "text"
+  },
+  "tse-tilky-tvoia-hipoteza-navishcho-media-doslidzhennia-i-navishcho-doslidnykam-media": {
+    "cardStyle": "hero"
   }
 }
