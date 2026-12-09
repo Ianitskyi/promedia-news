@@ -17,13 +17,30 @@
     "alt": "Афіша дня відкритих дверей ШЖК УКУ: дві жінки, дата 10 грудня, 16:00, світлиця К2",
     "caption": {
       "uk": "Афіша дня відкритих дверей. Зображення: Школа журналістики та комунікацій УКУ.",
-      "en": "Open day poster. Image: UCU School of Journalism and Communications."
+      "en": "Open day poster. Image: UCU School of Journalism and Communications.",
+      "crh": "Açıq qapılar kününiñ afişası. Resim: UKUnıñ Gazetecilik ve kommunikatsiya mektebi.",
+      "de": "Plakat zum Tag der offenen Tür. Bild: Schule für Journalismus und Kommunikation der UCU.",
+      "pl": "Plakat dnia otwartego. Ilustracja: Szkoła Dziennikarstwa i Komunikacji UCU.",
+      "fr": "Affiche de la journée portes ouvertes. Image : École de journalisme et de communication de l’UCU."
     }
   },
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "auto",
   "preparedAt": "2026-12-09",
-  "revision": "2026-12-09-uku-open-day",
-  "approvedInChat": "Андрій Яніцький, 09.12.2026: «Форма відкриваєтсья, можна публікувати»; формат: звичайний анонс; афішу надав редактор."
+  "revision": "2026-12-09-uku-open-day-translations",
+  "approvedInChat": "Андрій Яніцький, 09.12.2026: «Форма відкриваєтсья, можна публікувати»; формат: звичайний анонс; афішу надав редактор.",
+  "titleCrh": "UKUnıñ gazetecilik mektebi 10 dekabrde açıq qapılar kününi keçirecek",
+  "excerptCrh": "Lvivde ve onlayn «Mediya kommunikatsiyaları» magistratura programmasını taqdim etecekler. Fama qurucısı Mariana Malachivska-Danchak lektsiya oquycaq.",
+  "bodyMdCrh": "Ukrayina katolik universitetiniñ (UKU) Gazetecilik ve kommunikatsiya mektebi «Mediya kommunikatsiyaları» magistratura programmasını ve içtimaiy faydağa yöneltilgen tasil proyektini — «Trymatysia Svitla»nı — taqdim etecek. Tedbirde Lvivde ya da onlayn iştirak etmek mümkün.\n\nMektepniñ ilânına köre, sotsiologiya ilimleri namzeti ve Fama tedqiqat agentliginiñ qurucısı Mariana Malachivska-Danchak da lektsiya oquycaq. Qave molasında talebeler, ocalar ve mezunlarnen laqırdı etmek mümkün olacaq.\n\n**Ne vaqıt ve qayda:** 10 dekabr, saat 16:00–18:30 (Kyiv vaqıtı), UKUnıñ 2-nci kolegiumınıñ talebe salonı, Kozelnytska soq. 2A, Lviv, ya da onlayn. ==İştirak bedava==, amma [qayd olunmaq kerek](https://sjc.ucu.edu.ua/events/zymovyy-den-vidkrytyh-dverey-u-shzhk/).\n\n---\n\n*Açıq qapılar kününiñ afişası. Resim: UKUnıñ Gazetecilik ve kommunikatsiya mektebi.*\n\n*Metin teşkilatçılarnıñ ilânı esasında suniy zekâ yardımınen azırlandı ve qırımtatar tiline tercime etildi. Tercimeni til saibi kontrol etmedi. Neşir qararını Andrii Ianitskyi qabul etti.*",
+  "titleDe": "Die Journalistenschule der UCU veranstaltet am 10. Dezember einen Tag der offenen Tür",
+  "excerptDe": "Die Schule stellt in Lwiw und online ihren Masterstudiengang Medienkommunikation vor. Mariana Malachivska-Danchak, Gründerin von Fama, hält einen Vortrag.",
+  "bodyMdDe": "Die Schule für Journalismus und Kommunikation der Ukrainischen Katholischen Universität (UCU) stellt ihren Masterstudiengang Medienkommunikation und das Service-Learning-Projekt Trymatysia Svitla vor. Die Teilnahme ist vor Ort in Lwiw oder online möglich.\n\nLaut Ankündigung der Schule steht auch ein Vortrag von Mariana Malachivska-Danchak auf dem Programm. Sie hat in Soziologie promoviert und die Forschungsagentur Fama gegründet. In der Kaffeepause können sich die Gäste mit Studierenden, Lehrenden und Ehemaligen austauschen.\n\n**Wann und wo:** 10. Dezember, 16:00–18:30 Uhr (Kyjiwer Zeit), studentischer Aufenthaltsraum des UCU-Kollegiums 2, Kozelnytska-Straße 2A, Lwiw, oder online. ==Die Teilnahme ist kostenlos==, eine [Anmeldung ist erforderlich](https://sjc.ucu.edu.ua/events/zymovyy-den-vidkrytyh-dverey-u-shzhk/).\n\n---\n\n*Plakat zum Tag der offenen Tür. Bild: Schule für Journalismus und Kommunikation der UCU.*\n\n*Dieser Text wurde auf Grundlage der Ankündigung mit KI-Unterstützung erstellt. Die Entscheidung über die Veröffentlichung traf Andrii Ianitskyi.*",
+  "titlePl": "Szkoła dziennikarstwa UCU organizuje 10 grudnia dzień otwarty",
+  "excerptPl": "Szkoła przedstawi studia magisterskie z komunikacji medialnej we Lwowie i online. W programie jest też wykład Mariany Malachivskiej-Danchak, założycielki Fama.",
+  "bodyMdPl": "Szkoła Dziennikarstwa i Komunikacji Ukraińskiego Uniwersytetu Katolickiego (UCU) przedstawi studia magisterskie z komunikacji medialnej i projekt nauki przez zaangażowanie społeczne Trymatysia Svitla. W wydarzeniu można uczestniczyć we Lwowie lub online.\n\nJak poinformowała szkoła, w programie jest również wykład Mariany Malachivskiej-Danchak, doktorki socjologii i założycielki agencji badawczej Fama. Podczas przerwy kawowej będzie można porozmawiać ze studentami, wykładowcami i absolwentami szkoły.\n\n**Kiedy i gdzie:** 10 grudnia, 16:00–18:30 (czasu kijowskiego), świetlica studencka w Kolegium 2 UCU, ul. Kozelnytska 2A we Lwowie, lub online. ==Udział jest bezpłatny==, ale [obowiązuje rejestracja](https://sjc.ucu.edu.ua/events/zymovyy-den-vidkrytyh-dverey-u-shzhk/).\n\n---\n\n*Plakat dnia otwartego. Ilustracja: Szkoła Dziennikarstwa i Komunikacji UCU.*\n\n*Tekst przygotowano z pomocą AI na podstawie komunikatu organizatorów. Decyzję o publikacji podjął Andrii Ianitskyi.*",
+  "titleFr": "L’école de journalisme de l’UCU organise une journée portes ouvertes le 10 décembre",
+  "excerptFr": "L’école présentera son master en communication médiatique à Lviv et en ligne. Mariana Malachivska-Danchak, fondatrice de Fama, donnera une conférence.",
+  "bodyMdFr": "L’École de journalisme et de communication de l’Université catholique ukrainienne (UCU) présentera son master en communication médiatique et le projet d’apprentissage par l’engagement citoyen Trymatysia Svitla. Il sera possible d’y assister à Lviv ou en ligne.\n\nL’école annonce également une conférence de Mariana Malachivska-Danchak, docteure en sociologie et fondatrice de l’agence de recherche Fama. La pause-café permettra aux visiteurs d’échanger avec les étudiants, les enseignants et les diplômés de l’école.\n\n**Date et lieu :** le 10 décembre, de 16 h à 18 h 30 (heure de Kyiv), dans le salon étudiant du Collège 2 de l’UCU, 2A rue Kozelnytska, à Lviv, ou en ligne. ==La participation est gratuite==, mais [l’inscription est obligatoire](https://sjc.ucu.edu.ua/events/zymovyy-den-vidkrytyh-dverey-u-shzhk/).\n\n---\n\n*Affiche de la journée portes ouvertes. Image : École de journalisme et de communication de l’UCU.*\n\n*Ce texte a été préparé avec l’aide de l’IA à partir de l’annonce des organisateurs. La décision de publication a été prise par Andrii Ianitskyi.*",
+  "coverRevision": "2026-12-09-uku-open-day-translations"
 }
