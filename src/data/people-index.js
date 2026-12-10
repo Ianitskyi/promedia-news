@@ -2802,12 +2802,12 @@ export const PEOPLE = [
       "en": "Dmytro Zinchuk"
     },
     "role": {
-      "uk": "тимлід проєктів ГО «Інтерньюз-Україна»",
-      "en": "Project team lead at Internews-Ukraine"
+      "uk": "провідний експерт з розвитку медіа ГО «Інтерньюз-Україна»",
+      "en": "Senior media development expert at Internews-Ukraine"
     },
     "summary": {
-      "uk": "Провідний експерт з розвитку медіа і тимлід проєктів ГО «Інтерньюз-Україна»; представляв дослідження «Українські медіа: споживання новин і довіра у 2026 році».",
-      "en": "Senior media development expert and project team lead at Internews-Ukraine; presented the study Ukrainian Media: News Consumption and Trust in 2026."
+      "uk": "Провідний експерт з розвитку медіа ГО «Інтерньюз-Україна»; представляв дослідження «Українські медіа: споживання новин і довіра у 2026 році».",
+      "en": "Senior media development expert at Internews-Ukraine; presented the study Ukrainian Media: News Consumption and Trust in 2026."
     }
   },
   {
@@ -3828,8 +3828,8 @@ export const PEOPLE = [
       "en": "Co-founder of Letterboxd"
     },
     "summary": {
-      "uk": "Новозеландський веброзробник, який 2011 року разом із Метью Бʼюкененом заснував соцмережу для кіноманів Letterboxd.",
-      "en": "New Zealand web developer who co-founded the film fans' social network Letterboxd in 2011 with Matthew Buchanan."
+      "uk": "Новозеландський вебдизайнер, який 2011 року разом із Метью Бʼюкененом заснував соцмережу для кіноманів Letterboxd.",
+      "en": "New Zealand web designer who co-founded the film fans' social network Letterboxd in 2011 with Matthew Buchanan."
     }
   },
   {
