@@ -3322,6 +3322,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevheniia-kravchuk",
+    "tag": "Євгенія Кравчук",
+    "aliases": [],
+    "name": {
+      "uk": "Євгенія Кравчук",
+      "en": "Yevheniia Kravchuk"
+    },
+    "role": {
+      "uk": "народна депутатка, заступниця голови Комітету Верховної Ради з питань гуманітарної та інформаційної політики",
+      "en": "MP and deputy chair of the Verkhovna Rada Committee on Humanitarian and Information Policy"
+    },
+    "summary": {
+      "uk": "Народна депутатка IX скликання. Очолює підкомітет з питань інформаційної політики та європейської інтеграції.",
+      "en": "Member of Ukraine’s ninth parliament. She chairs the subcommittee on information policy and European integration."
+    }
+  },
+  {
     "slug": "yevheniia-kuznietsova",
     "tag": "Євгенія Кузнєцова",
     "aliases": [],
@@ -5928,6 +5945,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст «Слідства.Інфо», пише про корупцію та силові структури.",
       "en": "Slidstvo.Info journalist covering corruption and the security agencies."
+    }
+  },
+  {
+    "slug": "oleh-nalyvaiko",
+    "tag": "Олег Наливайко",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Наливайко",
+      "en": "Oleh Nalyvaiko"
+    },
+    "role": {
+      "uk": "голова Держкомтелерадіо",
+      "en": "chair of the State Committee for Television and Radio Broadcasting"
+    },
+    "summary": {
+      "uk": "Очолює Держкомтелерадіо з березня 2014 року. У 2012–2014 роках очолював Національну спілку журналістів України.",
+      "en": "Has chaired the State Committee for Television and Radio Broadcasting since March 2014. He led the National Union of Journalists of Ukraine from 2012 to 2014."
     }
   },
   {

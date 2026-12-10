@@ -1,0 +1,42 @@
+{
+  "slug": "oleh-nalyvaiko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Олег Наливайко",
+    "en": "Oleh Nalyvaiko"
+  },
+  "sort": {
+    "uk": "Наливайко Олег",
+    "en": "Nalyvaiko Oleh"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "голова Держкомтелерадіо",
+    "en": "chair of the State Committee for Television and Radio Broadcasting"
+  },
+  "summary": {
+    "uk": "Очолює Держкомтелерадіо з березня 2014 року. У 2012–2014 роках очолював Національну спілку журналістів України.",
+    "en": "Has chaired the State Committee for Television and Radio Broadcasting since March 2014. He led the National Union of Journalists of Ukraine from 2012 to 2014."
+  },
+  "bio": {
+    "uk": "Очолює Держкомтелерадіо з березня 2014 року. У 2012–2014 роках очолював Національну спілку журналістів України.\n\nВерховна Рада призначила Наливайка головою Держкомтелерадіо 17 березня 2014 року.",
+    "en": "Has chaired the State Committee for Television and Radio Broadcasting since March 2014. He led the National Union of Journalists of Ukraine from 2012 to 2014.\n\nUkraine’s parliament appointed Nalyvaiko to chair the committee on 17 March 2014."
+  },
+  "nameEvidence": {
+    "url": "https://comin.gov.ua/persons/oleg-nalivayko",
+    "quote": "Наливайко Олег Ігорович"
+  },
+  "sources": [
+    {
+      "title": "Держкомтелерадіо: офіційна біографія Олега Наливайка",
+      "url": "https://comin.gov.ua/persons/oleg-nalivayko"
+    },
+    {
+      "title": "Верховна Рада: призначення Олега Наливайка",
+      "url": "https://www.rada.gov.ua/documents/app_position/actual_app_position/237541.html"
+    }
+  ],
+  "updated": "2026-12-10"
+}

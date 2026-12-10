@@ -1,0 +1,46 @@
+{
+  "slug": "yevheniia-kravchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Євгенія Кравчук",
+    "en": "Yevheniia Kravchuk"
+  },
+  "sort": {
+    "uk": "Кравчук Євгенія",
+    "en": "Kravchuk Yevheniia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "народна депутатка, заступниця голови Комітету Верховної Ради з питань гуманітарної та інформаційної політики",
+    "en": "MP and deputy chair of the Verkhovna Rada Committee on Humanitarian and Information Policy"
+  },
+  "summary": {
+    "uk": "Народна депутатка IX скликання. Очолює підкомітет з питань інформаційної політики та європейської інтеграції.",
+    "en": "Member of Ukraine’s ninth parliament. She chairs the subcommittee on information policy and European integration."
+  },
+  "bio": {
+    "uk": "Народна депутатка IX скликання. Очолює підкомітет з питань інформаційної політики та європейської інтеграції.\n\nУ січні 2026 року її обрали головою підкомітету Парламентської асамблеї Ради Європи з питань медіа та інформаційного суспільства.",
+    "en": "Member of Ukraine’s ninth parliament. She chairs the subcommittee on information policy and European integration.\n\nIn January 2026, she was elected chair of the Parliamentary Assembly of the Council of Europe’s Sub-Committee on Media and Information Society."
+  },
+  "nameEvidence": {
+    "url": "https://people.rada.gov.ua/body/view/mp-sn112_skl9",
+    "quote": "Кравчук Євгенія Михайлівна"
+  },
+  "sources": [
+    {
+      "title": "Верховна Рада: депутатський профіль Євгенії Кравчук",
+      "url": "https://people.rada.gov.ua/body/view/mp-sn112_skl9"
+    },
+    {
+      "title": "Верховна Рада: склад Комітету з питань гуманітарної та інформаційної політики",
+      "url": "https://w2.rada.gov.ua/pls/site2/p_komity?pidid=3005"
+    },
+    {
+      "title": "Верховна Рада: обрання Євгенії Кравчук головою підкомітету ПАРЄ",
+      "url": "https://www.rada.gov.ua/news/news_kom/270118.html"
+    }
+  ],
+  "updated": "2026-12-10"
+}
