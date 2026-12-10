@@ -1,0 +1,46 @@
+{
+  "slug": "oksana-davydenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Оксана Давиденко",
+    "en": "Oksana Davydenko"
+  },
+  "sort": {
+    "uk": "Давиденко Оксана",
+    "en": "Davydenko Oksana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "членкиня Нацради",
+    "en": "member of the National Council"
+  },
+  "summary": {
+    "uk": "Призначена 9 грудня 2026 року за квотою президента. До призначення працювала заступницею директора з правових питань Starlight Media.",
+    "en": "Appointed on 9 December 2026 under the presidential quota. Previously deputy legal director at Starlight Media."
+  },
+  "bio": {
+    "uk": "Призначена 9 грудня 2026 року за квотою президента. До призначення працювала заступницею директора з правових питань Starlight Media.\n\nУ 2026 році Нацрада називала її членкинею правління органу співрегулювання у сфері аудіовізуальних медіасервісів. Також включила її до колегії експертів із питань мовлення у дні пам’яті.",
+    "en": "Appointed on 9 December 2026 under the presidential quota. Previously deputy legal director at Starlight Media.\n\nIn 2026 the Council identified her as a board member of the audiovisual co-regulatory body. It also appointed her to an expert panel on broadcasting on remembrance days."
+  },
+  "nameEvidence": {
+    "url": "https://www.president.gov.ua/documents/12072026-62789",
+    "quote": "ДАВИДЕНКО Оксану Миколаївну"
+  },
+  "sources": [
+    {
+      "title": "Указ Президента України від 9 грудня 2026 року",
+      "url": "https://www.president.gov.ua/documents/12072026-62789"
+    },
+    {
+      "title": "Нацрада: професійні ролі Давиденко",
+      "url": "https://webportal.nrada.gov.ua/spivregulyuvannya-media-pershyj-rik-roboty-zdobutky-ta-vyklyky-obgovoryly-na-donbas-media-forum/"
+    },
+    {
+      "title": "Нацрада: склад експертної колегії",
+      "url": "https://webportal.nrada.gov.ua/dvi-publichni-osoby-rf-stvoryuyut-zagrozu-natsbezpetsi-ukrayiny-zatverdzheno-sklad-kolegiyi-ekspertiv-rezultaty-zasidannya-vid-23-lypnya/"
+    }
+  ],
+  "updated": "2026-12-10"
+}

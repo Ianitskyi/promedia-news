@@ -1,0 +1,50 @@
+{
+  "slug": "hanna-litvishchenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Ганна Літвіщенко",
+    "en": "Hanna Litvishchenko"
+  },
+  "sort": {
+    "uk": "Літвіщенко Ганна",
+    "en": "Litvishchenko Hanna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "членкиня Нацради",
+    "en": "member of the National Council"
+  },
+  "summary": {
+    "uk": "Призначена 9 грудня 2026 року за квотою президента. Раніше очолювала юридичне управління Нацради.",
+    "en": "Appointed on 9 December 2026 under the presidential quota. Previously headed the Council’s legal department."
+  },
+  "bio": {
+    "uk": "Призначена 9 грудня 2026 року за квотою президента. Раніше очолювала юридичне управління Нацради.\n\nУ 2023 році представляла ТРК «РІО» у робочій групі зі створення органу співрегулювання аудіовізуальних медіа. У 2025 році Нацрада називала її членкинею правління цього органу.",
+    "en": "Appointed on 9 December 2026 under the presidential quota. Previously headed the Council’s legal department.\n\nIn 2023 she represented broadcaster RIO on the working group forming the audiovisual co-regulatory body. In 2025 the Council identified her as a board member of that body."
+  },
+  "nameEvidence": {
+    "url": "https://www.president.gov.ua/documents/12082026-62793",
+    "quote": "ЛІТВІЩЕНКО Ганну Олександрівну"
+  },
+  "sources": [
+    {
+      "title": "Указ Президента України від 9 грудня 2026 року",
+      "url": "https://www.president.gov.ua/documents/12082026-62793"
+    },
+    {
+      "title": "Нацрада: юридичне управління",
+      "url": "https://webportal.nrada.gov.ua/ganna-litvishhenko-zakonoproyekt-pro-media-spryamovanyj-na-balans-mizh-interesamy-derzhavy-industriyi-i-audytoriyi/"
+    },
+    {
+      "title": "Нацрада: робоча група",
+      "url": "https://webportal.nrada.gov.ua/zavershyvsya-pershyj-etap-stvorennya-organiv-spilnogo-regulyuvannya-u-troh-sferah-audiovizualnij-audialnij-ta-onlajn-media/"
+    },
+    {
+      "title": "Нацрада: правління органу співрегулювання",
+      "url": "https://webportal.nrada.gov.ua/anton-gladun-dyrektor-organu-spilnogo-regulyuvannya-u-sferi-audiovizualnyh-mediaservisiv/"
+    }
+  ],
+  "updated": "2026-12-10"
+}

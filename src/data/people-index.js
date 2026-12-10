@@ -1224,6 +1224,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valentyn-koval",
+    "tag": "Валентин Коваль",
+    "aliases": [],
+    "name": {
+      "uk": "Валентин Коваль",
+      "en": "Valentyn Koval"
+    },
+    "role": {
+      "uk": "перший заступник голови Нацради у попередньому складі",
+      "en": "former first deputy chair of the National Council"
+    },
+    "summary": {
+      "uk": "Призначений до Нацради за президентською квотою у 2016 році та знову в березні 2020 року. Не отримав нового призначення у грудні 2026 року.",
+      "en": "Appointed under the presidential quota in 2016 and again in March 2020. He was not reappointed in December 2026."
+    }
+  },
+  {
     "slug": "valentyna-hurova",
     "tag": "Валентина Гурова",
     "aliases": [],
@@ -1813,6 +1830,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Директорка Департаменту стратегічних комунікацій та промоції української культури Міністерства культури України; кандидатка в члени Нацради за квотою Верховної Ради.",
       "en": "Director of the Department of Strategic Communications and Promotion of Ukrainian Culture at Ukraine's Ministry of Culture; candidate for the National Council on Television and Radio Broadcasting under the parliamentary quota."
+    }
+  },
+  {
+    "slug": "hanna-litvishchenko",
+    "tag": "Ганна Літвіщенко",
+    "aliases": [],
+    "name": {
+      "uk": "Ганна Літвіщенко",
+      "en": "Hanna Litvishchenko"
+    },
+    "role": {
+      "uk": "членкиня Нацради",
+      "en": "member of the National Council"
+    },
+    "summary": {
+      "uk": "Призначена 9 грудня 2026 року за квотою президента. Раніше очолювала юридичне управління Нацради.",
+      "en": "Appointed on 9 December 2026 under the presidential quota. Previously headed the Council’s legal department."
     }
   },
   {
@@ -5838,6 +5872,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oksana-davydenko",
+    "tag": "Оксана Давиденко",
+    "aliases": [],
+    "name": {
+      "uk": "Оксана Давиденко",
+      "en": "Oksana Davydenko"
+    },
+    "role": {
+      "uk": "членкиня Нацради",
+      "en": "member of the National Council"
+    },
+    "summary": {
+      "uk": "Призначена 9 грудня 2026 року за квотою президента. До призначення працювала заступницею директора з правових питань Starlight Media.",
+      "en": "Appointed on 9 December 2026 under the presidential quota. Previously deputy legal director at Starlight Media."
+    }
+  },
+  {
     "slug": "oksana-pokalchuk",
     "tag": "Оксана Покальчук",
     "aliases": [],
@@ -6210,6 +6261,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Тренерка Академії Deutsche Welle, головна редакторка харківського медіа Nakipelo.ua, головна редакторка «Антипосібника для журналістів» ОБСЄ.",
       "en": "DW Akademie trainer, editor-in-chief of the Kharkiv outlet Nakipelo.ua and chief editor of the OSCE Anti-Handbook for Journalists."
+    }
+  },
+  {
+    "slug": "olena-nitsko",
+    "tag": "Олена Ніцко",
+    "aliases": [],
+    "name": {
+      "uk": "Олена Ніцко",
+      "en": "Olena Nitsko"
+    },
+    "role": {
+      "uk": "членкиня Нацради",
+      "en": "member of the National Council"
+    },
+    "summary": {
+      "uk": "Уперше призначена до Нацради у квітні 2020 року, перепризначена 9 грудня 2026 року. У грудні 2021 року її обрали відповідальною секретаркою регулятора.",
+      "en": "First appointed in April 2020 and reappointed on 9 December 2026. Elected the Council’s executive secretary in December 2021."
     }
   },
   {
@@ -7850,6 +7918,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tetiana-rudenko",
+    "tag": "Тетяна Руденко",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Руденко",
+      "en": "Tetiana Rudenko"
+    },
+    "role": {
+      "uk": "членкиня Нацради",
+      "en": "member of the National Council"
+    },
+    "summary": {
+      "uk": "Уперше призначена до Нацради у травні 2020 року, перепризначена 9 грудня 2026 року.",
+      "en": "First appointed in May 2020 and reappointed on 9 December 2026."
+    }
+  },
+  {
     "slug": "tetiana-troshchynska",
     "tag": "Тетяна Трощинська",
     "aliases": [],
@@ -8707,6 +8792,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Автор роману «Танго смерті»; навесні 2025 року через його колонку в «Збручі» стався найгучніший внутрішній конфлікт Українського ПЕН.",
       "en": "Author of the novel Tango of Death; in spring 2025 his column in Zbruch sparked PEN Ukraine's loudest internal conflict."
+    }
+  },
+  {
+    "slug": "yurii-zinevych",
+    "tag": "Юрій Зіневич",
+    "aliases": [],
+    "name": {
+      "uk": "Юрій Зіневич",
+      "en": "Yurii Zinevych"
+    },
+    "role": {
+      "uk": "член Нацради у попередньому складі",
+      "en": "former member of the National Council"
+    },
+    "summary": {
+      "uk": "Призначений до Нацради за президентською квотою у 2019 році та знову в березні 2020 року. Не отримав нового призначення у грудні 2026 року.",
+      "en": "Appointed under the presidential quota in 2019 and again in March 2020. He was not reappointed in December 2026."
     }
   },
   {

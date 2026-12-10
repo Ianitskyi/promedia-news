@@ -1,0 +1,42 @@
+{
+  "slug": "yurii-zinevych",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Юрій Зіневич",
+    "en": "Yurii Zinevych"
+  },
+  "sort": {
+    "uk": "Зіневич Юрій",
+    "en": "Zinevych Yurii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "член Нацради у попередньому складі",
+    "en": "former member of the National Council"
+  },
+  "summary": {
+    "uk": "Призначений до Нацради за президентською квотою у 2019 році та знову в березні 2020 року. Не отримав нового призначення у грудні 2026 року.",
+    "en": "Appointed under the presidential quota in 2019 and again in March 2020. He was not reappointed in December 2026."
+  },
+  "bio": {
+    "uk": "Призначений до Нацради за президентською квотою у 2019 році та знову в березні 2020 року. Не отримав нового призначення у грудні 2026 року.\n\nУ 1997–2002 роках працював адміністратором редакції «Студії 1+1», із березня 2002-го до жовтня 2003-го працював там юристом.",
+    "en": "Appointed under the presidential quota in 2019 and again in March 2020. He was not reappointed in December 2026.\n\nHe was a newsroom administrator at Studio 1+1 from 1997 to 2002 and worked there as a lawyer from March 2002 to October 2003."
+  },
+  "nameEvidence": {
+    "url": "https://webportal.nrada.gov.ua/members/zinevych-yurij-myhajlovych/",
+    "quote": "Зіневич Юрій Михайлович"
+  },
+  "sources": [
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/zinevych-yurij-myhajlovych/"
+    },
+    {
+      "title": "Нацрада: роки роботи і призначення",
+      "url": "https://webportal.nrada.gov.ua/pro-natsionalnu-radu/"
+    }
+  ],
+  "updated": "2026-12-10"
+}

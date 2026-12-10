@@ -1,0 +1,42 @@
+{
+  "slug": "tetiana-rudenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Тетяна Руденко",
+    "en": "Tetiana Rudenko"
+  },
+  "sort": {
+    "uk": "Руденко Тетяна",
+    "en": "Rudenko Tetiana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "членкиня Нацради",
+    "en": "member of the National Council"
+  },
+  "summary": {
+    "uk": "Уперше призначена до Нацради у травні 2020 року, перепризначена 9 грудня 2026 року.",
+    "en": "First appointed in May 2020 and reappointed on 9 December 2026."
+  },
+  "bio": {
+    "uk": "Уперше призначена до Нацради у травні 2020 року, перепризначена 9 грудня 2026 року.\n\nУ 2009–2020 роках працювала у «Кварталі 95» і очолювала відділ реклами та зв’язків із громадськістю. У 2019–2020 роках була директоркою «ЙОД.МЕДІА».",
+    "en": "First appointed in May 2020 and reappointed on 9 December 2026.\n\nShe worked at Kvartal 95 from 2009 to 2020 and led its advertising and public relations department. She was director of YOD.MEDIA from 2019 to 2020."
+  },
+  "nameEvidence": {
+    "url": "https://www.president.gov.ua/documents/12102026-62801",
+    "quote": "РУДЕНКО Тетяну Сергіївну"
+  },
+  "sources": [
+    {
+      "title": "Указ Президента України від 9 грудня 2026 року",
+      "url": "https://www.president.gov.ua/documents/12102026-62801"
+    },
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/rudenko-tetyana-sergiyivna/"
+    }
+  ],
+  "updated": "2026-12-10"
+}

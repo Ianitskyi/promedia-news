@@ -1,0 +1,42 @@
+{
+  "slug": "olena-nitsko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Олена Ніцко",
+    "en": "Olena Nitsko"
+  },
+  "sort": {
+    "uk": "Ніцко Олена",
+    "en": "Nitsko Olena"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "членкиня Нацради",
+    "en": "member of the National Council"
+  },
+  "summary": {
+    "uk": "Уперше призначена до Нацради у квітні 2020 року, перепризначена 9 грудня 2026 року. У грудні 2021 року її обрали відповідальною секретаркою регулятора.",
+    "en": "First appointed in April 2020 and reappointed on 9 December 2026. Elected the Council’s executive secretary in December 2021."
+  },
+  "bio": {
+    "uk": "Уперше призначена до Нацради у квітні 2020 року, перепризначена 9 грудня 2026 року. У грудні 2021 року її обрали відповідальною секретаркою регулятора.\n\nУ 1998–2011 роках працювала в рекламі, маркетингу та зв’язках із громадськістю у «Студії 1+1». У 2011–2020 роках очолювала маркетинг у компанії, що управляє кінотеатрами Cinema City.",
+    "en": "First appointed in April 2020 and reappointed on 9 December 2026. Elected the Council’s executive secretary in December 2021.\n\nFrom 1998 to 2011 she worked in advertising, marketing and public relations at Studio 1+1. From 2011 to 2020 she led marketing at the company operating Cinema City cinemas."
+  },
+  "nameEvidence": {
+    "url": "https://www.president.gov.ua/documents/12092026-62797",
+    "quote": "НІЦКО Олену Анатоліївну"
+  },
+  "sources": [
+    {
+      "title": "Указ Президента України від 9 грудня 2026 року",
+      "url": "https://www.president.gov.ua/documents/12092026-62797"
+    },
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/nitsko-olena-anatoliyivna/"
+    }
+  ],
+  "updated": "2026-12-10"
+}
