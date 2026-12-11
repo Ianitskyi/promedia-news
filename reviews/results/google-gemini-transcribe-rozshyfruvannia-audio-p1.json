@@ -1,0 +1,138 @@
+{
+  "slug": "google-gemini-transcribe-rozshyfruvannia-audio",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5-mini",
+  "requestCommit": "fe109185c1f06120048f93ce501519145a267e96",
+  "reviewedAt": "2026-12-11T15:18:41.385Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Blog post on Google's site: \"Dec 10, 2026\" and description of Gemini Transcribe Live 1 and Gemini Transcribe 1, incl. up to 1,000 custom terms, word-level timestamps, and use on YouTube/Shorts.",
+        "claim": "Google представив модель 10 грудня.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "confirmed",
+        "fix": "У тексті в першому абзаці вкажіть повне джерело й дату (Google, 10 грудня 2026)."
+      },
+      {
+        "evidence": "Google blog: \"Gemini Transcribe Live 1 supports 88 languages and Gemini Transcribe 1 supports 93 languages.\"",
+        "claim": "Нова модель Google Gemini Transcribe 1 підтримує 93 мови, зокрема українську.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "confirmed",
+        "fix": "Залишити, але додати посилання на блог як першоджерело. За можливості — додати формулювання \"за інформацією Google\"."
+      },
+      {
+        "evidence": "Google blog: \"transcribes recordings up to eight hours long\" and documentation: \"long-form audio processing up to 8 hours.\"",
+        "claim": "До восьми годин інтерв’ю, подкасту чи пресконференції можна розшифрувати за один запит.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/; https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Google blog and docs: word-level timestamps and ability to add up to 1,000 custom terms (custom vocabulary).",
+        "claim": "Часові мітки дають змогу швидко знайти цитату ... До запиту можна додати до тисячі власних термінів.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/; https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Google blog: \"For recordings under 15 minutes, Gemini Transcribe 1 can separate up to 8 speakers.\" Documentation: same.",
+        "claim": "Модель позначає репліки до восьми мовців у записах тривалістю до 15 хвилин.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/; https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Google blog and docs: Gemini Transcribe Live 1 for live/streaming transcription; both models available via Google AI Studio and Gemini API; Google says models used for automatic captions on YouTube (including Shorts).",
+        "claim": "Одночасно Google випустив Gemini Transcribe Live 1 ... Обидві моделі доступні в Google AI Studio та через Gemini API. Нові моделі також використовують для автоматичних субтитрів YouTube, зокрема в Shorts.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/; https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Wikimedia Commons file page: author Guillaume Bonzoms, CC0 1.0, file title 'Enregistrement d'un podcast.jpg'.",
+        "claim": "Ілюстративне фото: запис подкасту. Guillaume Bonzoms / Wikimedia Commons, CC0 1.0.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Enregistrement_d%27un_podcast.jpg",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Google documentation (Gemini Transcribe 1 page): states \"Gemini Transcribe 1 is Google's speech transcription model family for converting speech to text in more than 85 languages\" and the blog gives precise counts (88/93).",
+        "claim": "Документація каже \"more than 85 languages\"; блог дає детальнішу інформацію — 93.",
+        "sourceUrl": "https://docs.cloud.google.com/gemini/platform/models/gemini/transcribe-1; https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+        "status": "confirmed",
+        "fix": "У тексті можна вказати, що офіційна документація описує модель як \"понад 85 мов\", а блог Google уточнює — 93 мови."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "До восьми годин інтерв’ю, подкасту чи пресконференції можна розшифрувати за один запит і отримати часову мітку до кожного слова.",
+        "problem": "Цей абзац хороший фактично, але не вказує джерело й дату релізу; читачеві варто з перших рядків знати, хто саме і коли анонсував продукт.",
+        "fix": "Додати: \"За повідомленням Google (10 грудня 2026) ...\" або посилання на блог у першому абзаці."
+      },
+      {
+        "fragment": "Точність на українськомовних інтерв’ю «ПроМедіа» не тестувало.",
+        "problem": "Фраза стисло інформує, але виглядає як ремарка в кінці — краще уточнити, чи планується тестування, або помістити в кінець матеріалу як примітку.",
+        "fix": "Залишити, але переформулювати: \"ProMedia не тестувало точність моделі на українських записах\" та поставити в розділ 'Що відомо' або як окремий абзац."
+      },
+      {
+        "fragment": "Ілюстративне фото: запис подкасту. Guillaume Bonzoms / Wikimedia Commons, CC0 1.0.",
+        "problem": "Підпис коректний, але стиль ProMedia вимагає: 'Фото: Guillaume Bonzoms / Wikimedia Commons (CC0 1.0)'.",
+        "fix": "Переформатувати підпис згідно з правилами: 'Фото: Guillaume Bonzoms / Wikimedia Commons (CC0 1.0)'."
+      },
+      {
+        "fragment": "Якщо потрібно розрізнити, хто що сказав, діє окреме обмеження: модель позначає репліки до восьми мовців у записах тривалістю до 15 хвилин.",
+        "problem": "Речення зрозуміле, але стилістично громіздке.",
+        "fix": "Скоротити: 'Щоб визначати, хто говорить, модель може розмежувати до 8 мовців у записах до 15 хвилин.'"
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Текст в цілому відповідає офіційним джерелам Google: Gemini Transcribe 1 і Gemini Transcribe Live 1 анонсовані 10 грудня 2026, Transcribe 1 обробляє до 8 годин аудіо і підтримує 93 мови, до 1 000 кастомних термінів і розпізнавання до 8 мовців у записах до 15 хвилин. Ілюстрація з Wikimedia Commons ліцензована CC0. Потрібно додати явне посилання на блог Google у перший абзац і уточнити згадку про кількість мов (docs vs блог). Стилістично — дрібні правки під формат ProMedia.",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons, сторінка файлу",
+        "what": "Фото: людина (задній план) з навушниками і мікрофоном — ілюстрація запису подкасту",
+        "whereInText": "Під заголовком або в перших абзацах як ілюстративне фото",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Google випустив Gemini Transcribe 1: розшифровка до 8 годин і 1 000 кастомних термінів",
+      "Нова модель Google Transcribe 1 розшифровує до 8 годин і підтримує 93 мови",
+      "Gemini Transcribe 1: слово-до-слова таймкоди, розпізнавання до 8 мовців і автоматичні субтитри для YouTube"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Почати матеріал з чіткої інтро-рядка, який містить хто, що, коли і джерело (Google, 10 грудня 2026).",
+        "why": "Читач відразу бачить релевантність і першоджерело — відповідає правилам ProMedia про «що, де, коли → звідки ми це знаємо»."
+      },
+      {
+        "suggestion": "Додати блок 'Що важливо знати' з короткими тезами: 8 годин в одному запиті; до 1 000 термінів; до 8 мовців у записах до 15 хв.; доступ через AI Studio і Gemini API; застосування в YouTube.",
+        "why": "Такий блок полегшує сприйняття ключових фактів і добре працює для технічних новин."
+      },
+      {
+        "suggestion": "Перемістити ремарку про те, що ProMedia не тестувало точність, в окремий абзац «Тестування» або 'Що ProMedia не перевіряло'.",
+        "why": "Чіткіше відокремлює факт (оголошення Google) від власних застережень редакції."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "Google представив модель 10 грудня.",
+        "rule": "Вказувати перше джерело і дату прямо в матеріалі; джерелом має бути офіційний пост/документ.",
+        "fix": "Додати 'за повідомленням Google (10 грудня 2026)' і посилання на блог Google у першому абзаці."
+      },
+      {
+        "fragment": "Gemini Transcribe 1 підтримує 93 мови, зокрема українську.",
+        "rule": "Якщо число походить від офіційного блогу — послатися на нього; якщо документація формулює інакше (наприклад 'more than 85'), в тексті варто відобразити обидва формулювання або вибрати точне згідно з джерелом.",
+        "fix": "Додати уточнення: 'Доки документація згадує \"понад 85\" мов, блог Google уточнює — 93 мови.'"
+      },
+      {
+        "fragment": "Ілюстративне фото: Guillaume Bonzoms / Wikimedia Commons, CC0 1.0.",
+        "rule": "Підпис фото має бути у форматі ProMedia: 'Фото: Автор / Джерело (ліцензія)'.",
+        "fix": "Переформатувати підпис на 'Фото: Guillaume Bonzoms / Wikimedia Commons (CC0 1.0)'."
+      }
+    ]
+  }
+}
