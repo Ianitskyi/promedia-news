@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Індія": "India", "Боллівуд": "Bollywood", "сценаристи": "screenwriters", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Lebanon", "зниклі безвісти": "missing persons", "безкарність": "impunity",
   "креатори": "creators",
   "захист джерел": "source protection",
@@ -377,6 +378,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Індія": "Hindistan", "Боллівуд": "Bollivud", "сценаристи": "ssenaristler", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Lübnan", "зниклі безвісти": "ğayıp olğanlar", "безкарність": "cezasızlıq",
   "креатори": "kreatorlar",
   "захист джерел": "menbalarnı qorçalav",
@@ -676,6 +678,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Індія": "Indien", "Боллівуд": "Bollywood", "сценаристи": "Drehbuchautoren", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Libanon", "зниклі безвісти": "Vermisste", "безкарність": "Straflosigkeit",
   "захист джерел": "Quellenschutz",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "Druck auf Medien", "демократія": "Demokratie", "Слов'янськ": "Slowjansk", "стримінг": "Streaming", "Європейська мовна спілка": "Europäische Rundfunkunion", "колабораціонізм": "Kollaboration", "окупація": "Besatzung", "Луганщина": "Oblast Luhansk", "Білий дім": "Weißes Haus",
@@ -813,6 +816,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Індія": "Indie", "Боллівуд": "Bollywood", "сценаристи": "scenarzyści", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Liban", "зниклі безвісти": "zaginieni", "безкарність": "bezkarność",
   "захист джерел": "ochrona źródeł",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "presja na media", "демократія": "demokracja", "Слов'янськ": "Słowiańsk", "стримінг": "streaming", "Європейська мовна спілка": "Europejska Unia Nadawców", "колабораціонізм": "kolaboracja", "окупація": "okupacja", "Луганщина": "obwód ługański", "Білий дім": "Biały Dom",
@@ -911,6 +915,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Індія": "Inde", "Боллівуд": "Bollywood", "сценаристи": "scénaristes", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Liban", "зниклі безвісти": "personnes disparues", "безкарність": "impunité",
   "захист джерел": "protection des sources",
   "Ольга Руденко": "Olga Rudenko", "тиск на медіа": "pression sur les médias", "демократія": "démocratie", "Слов'янськ": "Sloviansk", "стримінг": "streaming", "Європейська мовна спілка": "Union européenne de radio-télévision", "колабораціонізм": "collaboration", "окупація": "occupation", "Луганщина": "oblast de Louhansk", "Білий дім": "Maison-Blanche",
