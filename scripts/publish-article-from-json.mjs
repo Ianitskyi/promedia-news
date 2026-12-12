@@ -752,6 +752,13 @@ function applyArticleFlags(existingOnly) {
       d1(`UPDATE articles SET tags = json_insert(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END, '$[#]', ${q(tag)}) WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(articles.tags) THEN articles.tags ELSE '[]' END) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
       console.log(`Flags for ${slug}: +tag ${tag}`);
     }
+    // "removeTags": ["Ексклюзив"] — зняти тег(и) з уже опублікованої новини (рішення Андрія Яніцького, 12.12.2026:
+    // «Ексклюзив» лише на статтях і власних матеріалах, не на новинах із посиланням на інші джерела). Один раз на тег.
+    for (const tag of Array.isArray(f.removeTags) ? f.removeTags : []) {
+      const marker = `article_flags:${slug}:removeTag=${tag}`;
+      d1(`UPDATE articles SET tags = (SELECT json_group_array(value) FROM json_each(articles.tags) WHERE value <> ${q(tag)}) WHERE slug = ${q(slug)} AND json_valid(tags) AND EXISTS (SELECT 1 FROM json_each(articles.tags) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
+      console.log(`Flags for ${slug}: -tag ${tag}`);
+    }
     for (const [col, value] of sets) {
       const marker = `article_flags:${slug}:${col}=${value}`;
       d1(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
