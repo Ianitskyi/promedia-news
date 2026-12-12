@@ -114,21 +114,28 @@ export function reviewInstructions(rules) {
 
 // Економний режим (рішення Андрія Яніцького, 01.12.2026: «давай будемо економніше»).
 // Найдорожче — вебпошук (10 $ за 1000 запитів + знайдений текст), тож:
-//   - новина: дешева gpt-6-luna (gpt-5-mini вимкнено 11.12.2026), низьке зусилля, не більше 3 пошуків;
-//   - стаття, прохід 1: gpt-5.4-mini, до 6 пошуків (головний фактчек);
-//   - стаття, проходи 2+: gpt-6-luna без пошуку — перевіряють виправлений текст (стиль, подача, правила),
-//     факти вже звірено в першому проході.
+// Рішення Андрія Яніцького 13.12.2026 («зменшити до 5–10 $ на місяць»): у кінці запиту — тексти першоджерел
+// (scripts/lib/source-texts.mjs), тож вебпошук вмикаємо лише тоді, коли якесь джерело не завантажилось
+// (рядок «(текст не отримано…» або розділу текстів немає взагалі) — і тоді не більше 2 пошуків.
+//   - новина: дешева gpt-6-luna, низьке зусилля;
+//   - стаття, прохід 1: gpt-5.4-mini (головний фактчек);
+//   - стаття, проходи 2+: найдешевша gpt-5.4-nano — стиль, подача, правила; факти звірено в першому проході.
+export function sourcesMissing(text) {
+  return !/<!-- SOURCE-TEXTS -->/.test(text) || /\(текст не отримано:/.test(text);
+}
+
 export function reviewPlan(env, text) {
   const head = text.slice(0, 2000);
   const isArticle = /^kind:\s*article\b/m.test(head);
   const pass = Number((head.match(/^pass:\s*(\d+)/m) || [])[1] || 1);
+  const searches = sourcesMissing(text) ? 2 : 0;
   if (!isArticle) {
-    return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-6-luna", "gpt-5.4-mini"], effort: "low", searches: 3 };
+    return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-6-luna", "gpt-5.4-mini"], effort: "low", searches };
   }
   if (pass <= 1) {
-    return { models: [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4-mini", "gpt-6-luna"], effort: "medium", searches: 5 };
+    return { models: [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4-mini", "gpt-6-luna"], effort: "medium", searches };
   }
-  return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-6-luna", "gpt-5.4-mini"], effort: "low", searches: 0 };
+  return { models: [env.OPENAI_REVIEW_MODEL_STYLE || "gpt-5.4-nano", "gpt-6-luna"], effort: "low", searches: 0 };
 }
 
 export function reviewModels(env, text) {
