@@ -2111,6 +2111,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ghassan-halwani",
+    "tag": "Ґассан Халвані",
+    "aliases": [],
+    "name": {
+      "uk": "Ґассан Халвані",
+      "en": "Ghassan Halwani"
+    },
+    "role": {
+      "uk": "ліванський аніматор і режисер",
+      "en": "Lebanese animator and filmmaker"
+    },
+    "summary": {
+      "uk": "Бейрутський аніматор і режисер, автор фільму Erased, Ascent of the Invisible (2018) про зниклих безвісти під час громадянської війни в Лівані.",
+      "en": "Beirut-based animator and filmmaker, director of Erased, Ascent of the Invisible (2018) about those who disappeared during Lebanon's civil war."
+    }
+  },
+  {
     "slug": "gerda-taro",
     "tag": "Ґерда Таро",
     "aliases": [
@@ -3171,6 +3188,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Критик фотографії, який 2014 року поставив під сумнів легенду про 11 уцілілих кадрів Роберта Капи з дня «Д».",
       "en": "Photography critic who in 2014 questioned the legend of Robert Capa's 11 surviving D-Day frames."
+    }
+  },
+  {
+    "slug": "elie-yazbek",
+    "tag": "Елі Язбек",
+    "aliases": [],
+    "name": {
+      "uk": "Елі Язбек",
+      "en": "Elie Yazbek"
+    },
+    "role": {
+      "uk": "професор Університету Святого Йосифа в Бейруті, дослідник кіно",
+      "en": "Professor at Saint Joseph University of Beirut, film scholar"
+    },
+    "summary": {
+      "uk": "Ліванський кінознавець, директор докторської школи гуманітарних і суспільних наук Університету Святого Йосифа в Бейруті; досліджує кіно, цензуру й пам'ять про війну.",
+      "en": "Lebanese film scholar, director of the Doctoral School of Human and Social Sciences at Saint Joseph University of Beirut; researches cinema, censorship and memory of war."
+    }
+  },
+  {
+    "slug": "eliane-raheb",
+    "tag": "Еліан Рагеб",
+    "aliases": [],
+    "name": {
+      "uk": "Еліан Рагеб",
+      "en": "Eliane Raheb"
+    },
+    "role": {
+      "uk": "ліванська режисерка документального кіно",
+      "en": "Lebanese documentary filmmaker"
+    },
+    "summary": {
+      "uk": "Ліванська документалістка, авторка фільму Sleepless Nights (2012) про колишнього розвідника християнського ополчення й матір зниклого бійця.",
+      "en": "Lebanese documentary filmmaker, director of Sleepless Nights (2012) about a former Christian militia intelligence officer and the mother of a missing fighter."
     }
   },
   {
@@ -4486,6 +4537,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lokman-slim",
+    "tag": "Локман Слім",
+    "aliases": [],
+    "name": {
+      "uk": "Локман Слім",
+      "en": "Lokman Slim"
+    },
+    "role": {
+      "uk": "ліванський видавець, колумніст і громадський діяч (1962–2021)",
+      "en": "Lebanese publisher, columnist and activist (1962–2021)"
+    },
+    "summary": {
+      "uk": "Ліванський видавець, політичний коментатор і правозахисник, співзасновник центру UMAM D&R і співрежисер фільму Massaker; один із найвідоміших критиків «Хезболли». Убитий у лютому 2021 року.",
+      "en": "Lebanese publisher, political commentator and human rights defender, co-founder of UMAM D&R and co-director of Massaker; one of Hezbollah's best-known critics. Killed in February 2021."
+    }
+  },
+  {
     "slug": "laura-davison",
     "tag": "Лора Девісон",
     "aliases": [],
@@ -5480,6 +5548,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Британська журналістка даних та ілюстраторка, лауреатка Пулітцерівської премії 2023 року; з грудня 2026 року — перша публічна художниця-резидентка мерії Нью-Йорка.",
       "en": "British data journalist and illustrator, 2023 Pulitzer Prize winner; since December 2026 the first Public Artist in Residence at the New York City Mayor's Office."
+    }
+  },
+  {
+    "slug": "monika-borgmann",
+    "tag": "Моніка Боргманн",
+    "aliases": [],
+    "name": {
+      "uk": "Моніка Боргманн",
+      "en": "Monika Borgmann"
+    },
+    "role": {
+      "uk": "документалістка, співзасновниця центру UMAM D&R у Бейруті",
+      "en": "Documentary filmmaker, co-founder of UMAM D&R in Beirut"
+    },
+    "summary": {
+      "uk": "Німецька журналістка й документалістка, яка працює в Лівані; разом із чоловіком Локманом Слімом заснувала центр документації та досліджень UMAM D&R і зняла фільм Massaker.",
+      "en": "German journalist and documentary filmmaker working in Lebanon; with her husband Lokman Slim she founded the UMAM Documentation and Research centre and co-directed Massaker."
     }
   },
   {

@@ -1,0 +1,73 @@
+{
+  "slug": "lokman-slim",
+  "group": "intl",
+  "country": "Ліван",
+  "kind": "journalist",
+  "name": {
+    "uk": "Локман Слім",
+    "en": "Lokman Slim"
+  },
+  "sort": {
+    "uk": "Слім Локман",
+    "en": "Slim Lokman"
+  },
+  "role": {
+    "uk": "ліванський видавець, колумніст і громадський діяч (1962–2021)",
+    "en": "Lebanese publisher, columnist and activist (1962–2021)"
+  },
+  "summary": {
+    "uk": "Ліванський видавець, політичний коментатор і правозахисник, співзасновник центру UMAM D&R і співрежисер фільму Massaker; один із найвідоміших критиків «Хезболли». Убитий у лютому 2021 року.",
+    "en": "Lebanese publisher, political commentator and human rights defender, co-founder of UMAM D&R and co-director of Massaker; one of Hezbollah's best-known critics. Killed in February 2021."
+  },
+  "bio": {
+    "uk": "Локман Слім — ліванський видавець, колумніст, політичний коментатор і правозахисник. Народився 1962 року в Харет-Хрейку, південному передмісті Бейрута.\n\nУлітку 2004 року разом із дружиною, німецькою документалісткою Монікою Боргманн, заснував центр документації та досліджень «Умам» (UMAM D&R) у родинному домі. Центр збирає архіви й створює базу даних про загиблих і зниклих безвісти під час громадянської війни 1975–1990 років. Разом із пані Монікою і Германом Тайссеном зняв фільм Massaker (2005) про учасників різанини в таборах Сабра і Шатіла, а згодом — фільм Tadmor про катування в сирійських в'язницях.\n\nБув одним із найрізкіших критиків «Хезболли» та сирійського режиму, отримував погрози. Увечері 3 лютого 2021 року зник на півдні Лівану, а 4 лютого його знайшли застреленим у власній машині. Комітет захисту журналістів закликав з'ясувати, чи не вбили його через журналістську діяльність. За даними Amnesty International, станом на 2023 рік у справі не було ані підозрюваних, ані арештів.",
+    "en": "Lokman Slim was a Lebanese publisher, columnist, political commentator and human rights defender. He was born in 1962 in Haret Hreik, a southern suburb of Beirut.\n\nIn summer 2004 he and his wife, the German documentary filmmaker Monika Borgmann, founded the UMAM Documentation and Research centre (UMAM D&R) in his family home. The centre collects archives and builds a database of those killed or disappeared during the 1975–1990 civil war. With Ms Borgmann and Hermann Theissen he co-directed Massaker (2005), about perpetrators of the Sabra and Shatila massacre, and later Tadmor, about torture in Syrian prisons.\n\nHe was one of the sharpest critics of Hezbollah and the Syrian regime and received threats. He went missing in southern Lebanon on the evening of 3 February 2021 and was found shot dead in his car on 4 February. The Committee to Protect Journalists urged the authorities to establish whether he was killed for his journalism. According to Amnesty International, as of 2023 there had been no charges or arrests."
+  },
+  "facts": [
+    [
+      "Організація",
+      "UMAM D&R (співзасновник, 2004)"
+    ],
+    [
+      "Загинув",
+      "4 лютого 2021 року"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Lokman Slim"
+    ],
+    "check": [
+      "Slim",
+      "Lokman"
+    ]
+  },
+  "sources": [
+    {
+      "title": "CPJ: Lokman Slim",
+      "url": "https://cpj.org/data/people/lokman-slim/"
+    },
+    {
+      "title": "CPJ: Lebanese columnist, Hezbollah critic Lokman Slim shot and killed (2021)",
+      "url": "https://cpj.org/?p=81127"
+    },
+    {
+      "title": "Front Line Defenders: Lokman Slim",
+      "url": "https://frontlinedefenders.org/en/profile/lokman-slim"
+    },
+    {
+      "title": "medico international: When truth is a provocation (2021)",
+      "url": "https://www.medico.de/en/when-truth-is-a-provocation-18101"
+    },
+    {
+      "title": "Amnesty International: Killers of activist Lokman Slim must be brought to justice (2023)",
+      "url": "https://www.amnesty.org/en/latest/news/2023/02/lebanon-killers-of-activist-lokman-slim-must-be-brought-to-justice/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://cpj.org/data/people/lokman-slim/",
+    "quote": "Lebanese political commentator, columnist, and activist Lokman Slim went missing"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

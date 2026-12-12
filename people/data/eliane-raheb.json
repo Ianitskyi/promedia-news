@@ -1,0 +1,52 @@
+{
+  "slug": "eliane-raheb",
+  "group": "intl",
+  "country": "Ліван",
+  "kind": "other",
+  "name": {
+    "uk": "Еліан Рагеб",
+    "en": "Eliane Raheb"
+  },
+  "sort": {
+    "uk": "Рагеб Еліан",
+    "en": "Raheb Eliane"
+  },
+  "role": {
+    "uk": "ліванська режисерка документального кіно",
+    "en": "Lebanese documentary filmmaker"
+  },
+  "summary": {
+    "uk": "Ліванська документалістка, авторка фільму Sleepless Nights (2012) про колишнього розвідника християнського ополчення й матір зниклого бійця.",
+    "en": "Lebanese documentary filmmaker, director of Sleepless Nights (2012) about a former Christian militia intelligence officer and the mother of a missing fighter."
+  },
+  "bio": {
+    "uk": "Еліан Рагеб — ліванська режисерка документального кіно, народилася 1972 року.\n\nСеред її ранніх робіт — фільм This is Lebanon. Її перший повнометражний документальний фільм Sleepless Nights («Безсонні ночі», 2012) зводить Асаада Шафтарі, колишнього високопосадовця розвідки християнського ополчення «Ліванські сили», який публічно покаявся, і Мар'ям Саїді, матір бійця-підлітка, що зник 1982 року. Світова прем'єра відбулася на кінофестивалі в Сан-Себастьяні 2012 року; фільм показували, зокрема, в Дубаї та Карлових Варах.\n\nЗа словами режисерки, після показів родини зниклих і правнича організація The Legal Agenda використали фільм у суді як доказ існування двох масових поховань.",
+    "en": "Eliane Raheb is a Lebanese documentary filmmaker, born in 1972.\n\nHer earlier work includes This is Lebanon. Her first feature documentary Sleepless Nights (2012) brings together Assaad Shaftari, a former senior intelligence officer of the Christian Lebanese Forces militia who publicly repented, and Maryam Saiidi, the mother of a teenage fighter who disappeared in 1982. It premiered at the San Sebastián film festival in 2012 and screened in Dubai and Karlovy Vary, among others.\n\nAccording to the director, after screenings families of the missing and the legal organisation The Legal Agenda used the film in court as evidence of two mass graves."
+  },
+  "facts": [
+    [
+      "Фільм",
+      "Sleepless Nights (2012)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Karlovy Vary IFF: Sleepless Nights",
+      "url": "https://www.kviff.com/en/programme/film/33/15486-probdele-noci"
+    },
+    {
+      "title": "San Sebastián Festival 2012: Sleepless Nights",
+      "url": "https://www.sansebastianfestival.com/2012/sections_and_films/new_directors/7/4645/in"
+    },
+    {
+      "title": "Jadaliyya: New Texts Out Now — Eliane Raheb, Sleepless Nights (2013)",
+      "url": "https://www.jadaliyya.com/Details/29699"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.sansebastianfestival.com/2012/sections_and_films/new_directors/7/4645/in",
+    "quote": "this documentary by Eliane Raheb looks closely at war wounds"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

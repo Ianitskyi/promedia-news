@@ -1385,6 +1385,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "umam-dr",
+    "tag": "Умам",
+    "aliases": [
+      "UMAM D&R",
+      "UMAM",
+      "«Умам»"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Ліван",
+    "name": {
+      "uk": "Умам",
+      "en": "UMAM D&R"
+    },
+    "type": {
+      "uk": "ліванський центр документації та досліджень",
+      "en": "Lebanese documentation and research centre"
+    },
+    "summary": {
+      "uk": "Бейрутський центр документації та досліджень, який збирає архіви й свідчення про громадянську війну в Лівані; заснували Моніка Боргманн і Локман Слім.",
+      "en": "Beirut documentation and research centre collecting archives and testimony about Lebanon's civil war; founded by Monika Borgmann and Lokman Slim."
+    }
+  },
+  {
     "slug": "unian",
     "tag": "УНІАН",
     "aliases": [

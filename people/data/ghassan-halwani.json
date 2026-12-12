@@ -1,0 +1,56 @@
+{
+  "slug": "ghassan-halwani",
+  "group": "intl",
+  "country": "Ліван",
+  "kind": "other",
+  "name": {
+    "uk": "Ґассан Халвані",
+    "en": "Ghassan Halwani"
+  },
+  "sort": {
+    "uk": "Халвані Ґассан",
+    "en": "Halwani Ghassan"
+  },
+  "role": {
+    "uk": "ліванський аніматор і режисер",
+    "en": "Lebanese animator and filmmaker"
+  },
+  "summary": {
+    "uk": "Бейрутський аніматор і режисер, автор фільму Erased, Ascent of the Invisible (2018) про зниклих безвісти під час громадянської війни в Лівані.",
+    "en": "Beirut-based animator and filmmaker, director of Erased, Ascent of the Invisible (2018) about those who disappeared during Lebanon's civil war."
+  },
+  "bio": {
+    "uk": "Ґассан Халвані — аніматор і режисер, живе й працює в Бейруті. Після короткометражного анімаційного фільму Jibraltar (2005) працював переважно разом з ліванськими й арабськими режисерами, драматургами, художниками, видавцями й музикантами.\n\n2012 року почав працювати над темою зниклих безвісти й масових поховань у Лівані. Результатом став його перший повнометражний фільм Erased, Ascent of the Invisible (2018). Режисер починає з викрадення знайомої людини, свідком якого був 35 років тому, і шукає сліди зниклих у старих фото й під шарами афіш на стінах Бейрута. Фільм показували на міжнародних фестивалях, зокрема в Каїрі та Глазго.",
+    "en": "Ghassan Halwani is an animator and filmmaker who lives and works in Beirut. After the short animated film Jibraltar (2005), he mainly collaborated with Lebanese and Arab filmmakers, playwrights, artists, publishers and musicians.\n\nIn 2012 he began working on the issue of the disappeared and mass graves in Lebanon. The result was his first feature, Erased, Ascent of the Invisible (2018). The director starts from the kidnapping of a man he knew, which he witnessed 35 years earlier, and searches for traces of the disappeared in old photographs and under layers of posters on Beirut's walls. The film screened at international festivals, including Cairo and Glasgow."
+  },
+  "facts": [
+    [
+      "Фільми",
+      "Jibraltar (2005), Erased, Ascent of the Invisible (2018)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "DokuFest 2019: Erased, Ascent of the Invisible",
+      "url": "https://dokufest.com/en/festival/2019/film/erasedascent-of-the-invisible"
+    },
+    {
+      "title": "ArteEast ArteArchive: Erased, Ascent of the Invisible",
+      "url": "https://watch.eventive.org/artearchive/play/62a7cc19f57a3900ceef727d/62a24283edd86300ec38fe84"
+    },
+    {
+      "title": "The Hollywood Reporter: Erased, Ascent of the Invisible review (2018)",
+      "url": "https://www.hollywoodreporter.com/review/erased-ascent-invisible-1164893"
+    },
+    {
+      "title": "Frieze: Ghassan Halwani's first feature is a filmic memorial to Lebanon's disappeared (2019)",
+      "url": "https://www.frieze.com/article/ghassan-halwanis-first-feature-filmic-memorial-lebanons-disappeared"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pcd.flp.ps/node/2343",
+    "quote": "Ghassan Halwani is an animator and filmmaker based in Beirut."
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "umam-dr",
+  "group": "intl",
+  "country": "Ліван",
+  "kind": "ngo",
+  "name": {
+    "uk": "Умам",
+    "en": "UMAM D&R"
+  },
+  "sort": {
+    "uk": "Умам",
+    "en": "UMAM D&R"
+  },
+  "aliases": [
+    "UMAM D&R",
+    "UMAM",
+    "«Умам»"
+  ],
+  "match": [
+    "UMAM",
+    "«Умам»",
+    "«Умаму»",
+    "umam-dr.org"
+  ],
+  "type": {
+    "uk": "ліванський центр документації та досліджень",
+    "en": "Lebanese documentation and research centre"
+  },
+  "summary": {
+    "uk": "Бейрутський центр документації та досліджень, який збирає архіви й свідчення про громадянську війну в Лівані; заснували Моніка Боргманн і Локман Слім.",
+    "en": "Beirut documentation and research centre collecting archives and testimony about Lebanon's civil war; founded by Monika Borgmann and Lokman Slim."
+  },
+  "bio": {
+    "uk": "«Умам» (UMAM Documentation and Research, UMAM D&R) — некомерційний центр документації та досліджень у Харет-Хрейку, південному передмісті Бейрута. Його влітку 2004 року заснували ліванський видавець і громадський діяч Локман Слім і німецька документалістка Моніка Боргманн у родинному домі пана Локмана.\n\nЦентр збирає візуальні й письмові архіви про громадянську війну 1975–1990 років і з 2005 року створює базу даних про загиблих і зниклих безвісти. У просторі «Ангар» він проводить виставки, кінопокази й дискусії. Пані Моніка пояснювала, що центр з'явився, бо жодна державна установа не дає інформації про злочини війни і шукати документи доводиться приватно.\n\nУ лютому 2021 року Локмана Сліма вбили на півдні Лівану; центр продовжує роботу під керівництвом Моніки Боргманн.",
+    "en": "UMAM Documentation and Research (UMAM D&R) is a non-profit documentation and research centre in Haret Hreik, a southern suburb of Beirut. It was founded in summer 2004 by the Lebanese publisher and activist Lokman Slim and the German documentary filmmaker Monika Borgmann in Mr Slim's family home.\n\nThe centre collects visual and written archives about the 1975–1990 civil war and since 2005 has been building a database of those killed or disappeared. Its Hangar space hosts exhibitions, screenings and debates. Ms Borgmann has explained that the centre was set up because no state agency provides information about wartime crimes, so records have to be sought privately.\n\nLokman Slim was killed in southern Lebanon in February 2021; the centre continues its work under Monika Borgmann."
+  },
+  "website": "https://www.umam-dr.org/EN/",
+  "sources": [
+    {
+      "title": "UMAM D&R (official website)",
+      "url": "https://www.umam-dr.org/EN/"
+    },
+    {
+      "title": "Front Line Defenders: Lokman Slim",
+      "url": "https://frontlinedefenders.org/en/profile/lokman-slim"
+    },
+    {
+      "title": "medico international: When truth is a provocation (2021)",
+      "url": "https://www.medico.de/en/when-truth-is-a-provocation-18101"
+    },
+    {
+      "title": "Elie Yazbek. Counter-archives and the politics of visibility. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261512252"
+    }
+  ],
+  "updated": "2026-12-12"
+}

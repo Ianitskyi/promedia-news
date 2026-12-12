@@ -1,0 +1,68 @@
+{
+  "slug": "monika-borgmann",
+  "group": "intl",
+  "country": "Німеччина / Ліван",
+  "kind": "journalist",
+  "name": {
+    "uk": "Моніка Боргманн",
+    "en": "Monika Borgmann"
+  },
+  "sort": {
+    "uk": "Боргманн Моніка",
+    "en": "Borgmann Monika"
+  },
+  "role": {
+    "uk": "документалістка, співзасновниця центру UMAM D&R у Бейруті",
+    "en": "Documentary filmmaker, co-founder of UMAM D&R in Beirut"
+  },
+  "summary": {
+    "uk": "Німецька журналістка й документалістка, яка працює в Лівані; разом із чоловіком Локманом Слімом заснувала центр документації та досліджень UMAM D&R і зняла фільм Massaker.",
+    "en": "German journalist and documentary filmmaker working in Lebanon; with her husband Lokman Slim she founded the UMAM Documentation and Research centre and co-directed Massaker."
+  },
+  "bio": {
+    "uk": "Моніка Боргманн — німецька журналістка й режисерка документального кіно, яка живе й працює в Бейруті.\n\nУлітку 2004 року разом із чоловіком, ліванським видавцем і громадським діячем Локманом Слімом, вона заснувала центр документації та досліджень «Умам» (UMAM D&R). Центр збирає архіви й свідчення про громадянську війну в Лівані та проводить виставки, покази й дискусії в просторі «Ангар» у південному передмісті Бейрута.\n\nРазом із Локманом Слімом і Германом Тайссеном зняла документальний фільм Massaker (2005) — інтерв'ю з учасниками різанини в таборах Сабра і Шатіла 1982 року. Фільм отримав приз ФІПРЕССІ в програмі «Панорама» Берлінського кінофестивалю 2005 року. Пізніше подружжя зняло фільм Tadmor про катування в сирійських в'язницях.\n\nПісля вбивства Локмана Сліма в лютому 2021 року пані Моніка продовжує роботу «Умаму» й домагається розслідування; за даними Amnesty International, станом на 2023 рік у справі не було ані підозрюваних, ані арештів.",
+    "en": "Monika Borgmann is a German journalist and documentary filmmaker who lives and works in Beirut.\n\nIn summer 2004 she and her husband, the Lebanese publisher and activist Lokman Slim, founded the UMAM Documentation and Research centre (UMAM D&R). It collects archives and testimony about Lebanon's civil war and holds exhibitions, screenings and debates in its Hangar space in Beirut's southern suburbs.\n\nWith Lokman Slim and Hermann Theissen she co-directed the documentary Massaker (2005), built on interviews with perpetrators of the 1982 Sabra and Shatila massacre. It won the FIPRESCI prize in the Panorama section of the 2005 Berlinale. The couple later made Tadmor, about torture in Syrian prisons.\n\nSince Lokman Slim was killed in February 2021, Ms Borgmann has continued UMAM's work and pressed for an investigation; according to Amnesty International, as of 2023 there had been no charges or arrests."
+  },
+  "facts": [
+    [
+      "Організація",
+      "UMAM D&R (співзасновниця, 2004)"
+    ],
+    [
+      "Фільми",
+      "Massaker (2005), Tadmor"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Monika Borgmann"
+    ],
+    "check": [
+      "Borgmann"
+    ]
+  },
+  "sources": [
+    {
+      "title": "medico international: When truth is a provocation (2021)",
+      "url": "https://www.medico.de/en/when-truth-is-a-provocation-18101"
+    },
+    {
+      "title": "Swiss Films: Massaker",
+      "url": "https://swissfilms.ch/en/movie/massaker/77692C6E976F484A9F58083CB9B97F4F"
+    },
+    {
+      "title": "Heinrich Böll Foundation: Statement on the assassination of Lokman Slim",
+      "url": "https://lb.boell.org/en/node/3041"
+    },
+    {
+      "title": "Amnesty International: Killers of activist Lokman Slim must be brought to justice (2023)",
+      "url": "https://www.amnesty.org/en/latest/news/2023/02/lebanon-killers-of-activist-lokman-slim-must-be-brought-to-justice/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://cpj.org/data/people/lokman-slim/",
+    "quote": "according to his wife, Monika Borgmann, who spoke to"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

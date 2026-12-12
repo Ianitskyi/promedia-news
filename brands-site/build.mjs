@@ -37,6 +37,7 @@ const REQUIRED = ["slug", "group", "country", "kind", "name", "sort", "type", "s
 
 // Назви країн англійською (і для кримськотатарської версії, поки немає перекладу). Нову країну додайте сюди.
 const COUNTRY_EN = {
+  "Ліван": "Lebanon",
   "Україна": "Ukraine", "США": "United States", "Велика Британія": "United Kingdom", "Франція": "France", "Німеччина": "Germany",
   "Італія": "Italy", "Іспанія": "Spain", "Португалія": "Portugal", "Нідерланди": "Netherlands", "Бельгія": "Belgium", "Ірландія": "Ireland",
   "Швейцарія": "Switzerland", "Швеція": "Sweden", "Норвегія": "Norway", "Чехія": "Czech Republic", "Словаччина": "Slovakia", "Польща": "Poland",

@@ -1,0 +1,56 @@
+{
+  "slug": "elie-yazbek",
+  "group": "intl",
+  "country": "Ліван",
+  "kind": "expert",
+  "name": {
+    "uk": "Елі Язбек",
+    "en": "Elie Yazbek"
+  },
+  "sort": {
+    "uk": "Язбек Елі",
+    "en": "Yazbek Elie"
+  },
+  "role": {
+    "uk": "професор Університету Святого Йосифа в Бейруті, дослідник кіно",
+    "en": "Professor at Saint Joseph University of Beirut, film scholar"
+  },
+  "summary": {
+    "uk": "Ліванський кінознавець, директор докторської школи гуманітарних і суспільних наук Університету Святого Йосифа в Бейруті; досліджує кіно, цензуру й пам'ять про війну.",
+    "en": "Lebanese film scholar, director of the Doctoral School of Human and Social Sciences at Saint Joseph University of Beirut; researches cinema, censorship and memory of war."
+  },
+  "bio": {
+    "uk": "Елі Язбек — ліванський кінознавець і викладач. Здобув освіту в галузі кіно в Університеті Святого Йосифа в Бейруті, 2008 року захистив докторську дисертацію в Університеті Нова Сорбонна (Париж III).\n\nУ 2011–2020 роках очолював Інститут театральних, аудіовізуальних і кінематографічних студій (IESAV) Університету Святого Йосифа, де викладає режисуру й теорію кіно. Тепер — директор докторської школи гуманітарних і суспільних наук цього університету.\n\nПише про історію кінематографічної цензури в Лівані. 2026 року в журналі Media, Culture & Society вийшла його стаття про те, як ліванське документальне кіно стало «контрархівом» війни, яку держава після амністії 1991 року так і не розслідувала.",
+    "en": "Elie Yazbek is a Lebanese film scholar and lecturer. He studied cinema at Saint Joseph University of Beirut and received his doctorate from Sorbonne Nouvelle University (Paris III) in 2008.\n\nFrom 2011 to 2020 he headed the university's Institute of Theater, Audiovisual and Cinematic Studies (IESAV), where he teaches film directing and film theory. He now directs the university's Doctoral School of Human and Social Sciences.\n\nHe writes on the history of film censorship in Lebanon. In 2026, Media, Culture & Society published his article on how Lebanese documentary cinema became a \"counter-archive\" of a war the state never investigated after the 1991 amnesty."
+  },
+  "facts": [
+    [
+      "Університет",
+      "Університет Святого Йосифа (Бейрут)"
+    ],
+    [
+      "Дисертація",
+      "Нова Сорбонна (Париж III), 2008"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "USJ: Elie Yazbek",
+      "url": "https://usj.edu.lb/en/node/1000027832"
+    },
+    {
+      "title": "JRFM: Elie Yazbek, author biography",
+      "url": "https://jrfm.eu/index.php/ojs_jrfm/article/view/430"
+    },
+    {
+      "title": "Elie Yazbek. Counter-archives and the politics of visibility. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261512252"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://usj.edu.lb/en/node/1000027832",
+    "quote": "Elie Yazbek is the director at the Doctoral school for human and social sciences (EDSHS) at Saint-Joseph University of Beirut, Lebanon."
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}
