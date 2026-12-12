@@ -47,7 +47,8 @@ const SITE_EYEBROW = {
 const OG_LOCALE = { uk: "uk_UA", en: "en_US", crh: "crh_UA", de: "de_DE", pl: "pl_PL", fr: "fr_FR" };
 const HTML_LOCALE_LABEL = { uk: "Мова / Language", en: "Мова / Language", crh: "Til / Language", de: "Sprache / Language", pl: "Język / Language", fr: "Langue / Language" };
 const LANG_BUTTON_LABEL = { uk: "UA", en: "EN", crh: "QT", de: "DE", pl: "PL", fr: "FR" };
-const CATEGORIES = ["Ексклюзив", "Новини", "Статті", "Пресреліз", "Анонс"];
+// «Анонс» об'єднано з «Можливостями» (рішення Андрія Яніцького, 12.12.2026): кнопка «Можливості» стоїть окремо, після «Усі».
+const CATEGORIES = ["Ексклюзив", "Новини", "Статті", "Пресреліз"];
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
@@ -1166,7 +1167,9 @@ function linkPeopleInBody(html, tags, lang) {
 // with a distinct, muted tag colour so readers don't take it for our own reporting.
 // An announcement (upcoming event) gets a muted green tag the same way.
 const PRESS_RELEASE_KEY = tagLookupKey("Пресреліз");
-const ANNOUNCEMENT_KEY = tagLookupKey("Анонс");
+// З 12.12.2026 анонси — це «Можливості»; старий тег «Анонс» розпізнаємо так само (база могла ще не оновитися).
+const ANNOUNCEMENT_KEY = tagLookupKey("Можливості");
+const LEGACY_ANNOUNCEMENT_KEY = tagLookupKey("Анонс");
 // «Статті» (long reads) get a muted violet tag, matching the «Статті» chip on the home page.
 const ARTICLES_KEY = tagLookupKey("Статті");
 // «Ексклюзив» — власні тексти ПроМедіа (не компіляція з інших видань): помітний тег кольору бренду.
@@ -1178,7 +1181,7 @@ function isPressRelease(tags) {
   return tags.some(t => tagLookupKey(t) === PRESS_RELEASE_KEY);
 }
 function isAnnouncement(tags) {
-  return tags.some(t => tagLookupKey(t) === ANNOUNCEMENT_KEY);
+  return tags.some(t => tagLookupKey(t) === ANNOUNCEMENT_KEY || tagLookupKey(t) === LEGACY_ANNOUNCEMENT_KEY);
 }
 
 // Серія «Різдвяні історії ❄» (погоджено 03.12.2026): плашка у рядку дати — сніжинка (Tabler ti-snowflake) +
@@ -1200,7 +1203,7 @@ function seriesBadge(tags, lang) {
 function specialTagClass(tag) {
   const key = tagLookupKey(tag);
   if (key === PRESS_RELEASE_KEY) return " article-tag--press";
-  if (key === ANNOUNCEMENT_KEY) return " article-tag--announce";
+  if (key === ANNOUNCEMENT_KEY || key === LEGACY_ANNOUNCEMENT_KEY) return " article-tag--announce";
   if (key === ARTICLES_KEY) return " article-tag--articles";
   if (key === EXCLUSIVE_KEY) return " article-tag--exclusive";
   return "";
@@ -1922,7 +1925,8 @@ const PINNED_LABEL = { uk: "Закріплено", en: "Pinned", crh: "Bekitilge
 const LEAD_SIDE_TOP_LABEL = { uk: "Найчитаніші", en: "Most read", crh: "Eñ çoq oqulğanlar", de: "Meistgelesen", pl: "Najczęściej czytane", fr: "Les plus lus" };
 const LEAD_RUBRICS = {
   "Пресреліз": { uk: "Пресреліз", en: "Press release", crh: "Basın bildirisi", de: "Pressemitteilung", pl: "Komunikat prasowy", fr: "Communiqué de presse" },
-  "Анонс": { uk: "Анонс", en: "Announcement", crh: "İlân", de: "Ankündigung", pl: "Zapowiedź", fr: "Annonce" },
+  "Можливості": { uk: "Можливості", en: "Opportunities", crh: "İmkânlar", de: "Chancen", pl: "Możliwości", fr: "Opportunités" },
+  "Анонс": { uk: "Можливості", en: "Opportunities", crh: "İmkânlar", de: "Chancen", pl: "Możliwości", fr: "Opportunités" },
   "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości", fr: "Actualités" },
   "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły", fr: "Articles" },
   "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia", fr: "Déclarations" }
@@ -1930,8 +1934,8 @@ const LEAD_RUBRICS = {
 
 function leadMeta(article, lang, timeMode = "feed") {
   const tags = JSON.parse(article.tags || "[]");
-  const key = tags.includes("Пресреліз") ? "Пресреліз" : tags.includes("Анонс") ? "Анонс" : tags.find(t => LEAD_RUBRICS[t]);
-  const kind = key === "Пресреліз" ? " feed-lead-rubric--press" : key === "Анонс" ? " feed-lead-rubric--announce" : key && key !== "Новини" ? " feed-lead-rubric--alt" : "";
+  const key = tags.includes("Пресреліз") ? "Пресреліз" : tags.includes("Можливості") ? "Можливості" : tags.includes("Анонс") ? "Анонс" : tags.find(t => LEAD_RUBRICS[t]);
+  const kind = key === "Пресреліз" ? " feed-lead-rubric--press" : key === "Можливості" || key === "Анонс" ? " feed-lead-rubric--announce" : key && key !== "Новини" ? " feed-lead-rubric--alt" : "";
   const rubric = key ? `<span class="feed-lead-rubric${kind}">${escapeHtml(pick(LEAD_RUBRICS[key], lang))}</span> · ` : "";
   const exclusive = isExclusive(tags) ? `<span class="feed-lead-exclusive">${escapeHtml(tagLabel("Ексклюзив", lang))}</span> · ` : "";
   const series = seriesBadge(tags, lang);

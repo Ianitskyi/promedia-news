@@ -518,6 +518,8 @@ ${entries.join("\n")}
   // GET / (homepage, optional ?tag=)
   if (pagePath === "/" && request.method === "GET") {
     const tag = url.searchParams.get("tag");
+    // «Анонс» об'єднано з «Можливостями» (12.12.2026): старі посилання ведуть на новий розділ.
+    if (tag === "Анонс") return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}/?tag=${encodeURIComponent("Можливості")}`, 301);
     let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, is_important, card_style, deadline_at, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
     if (LANG_READY[lang]) query += LANG_READY[lang];
     const binds = [];

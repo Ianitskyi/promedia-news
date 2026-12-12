@@ -46,7 +46,7 @@
 
   var RUBRICS = {
     "Пресреліз": { uk: "Пресреліз", en: "Press release", crh: "Basın bildirisi", de: "Pressemitteilung", pl: "Komunikat prasowy", fr: "Communiqué de presse" },
-    "Анонс": { uk: "Анонс", en: "Announcement", crh: "İlân", de: "Ankündigung", pl: "Zapowiedź", fr: "Annonce" },
+    "Можливості": { uk: "Можливості", en: "Opportunities", crh: "İmkânlar", de: "Chancen", pl: "Możliwości", fr: "Opportunités" },
     "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości", fr: "Actualités" },
     "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły", fr: "Articles" },
     "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia", fr: "Déclarations" }
@@ -63,7 +63,8 @@
     var tags = Array.isArray(item.tags) ? item.tags : [];
     // A press release is labelled as such even if it also carries a regular rubric.
     if (tags.indexOf("Пресреліз") !== -1) return { key: "Пресреліз", label: RUBRICS["Пресреліз"][lang] || "Пресреліз" };
-    if (tags.indexOf("Анонс") !== -1) return { key: "Анонс", label: RUBRICS["Анонс"][lang] || "Анонс" };
+    // «Анонс» об'єднано з «Можливостями» (12.12.2026); старий тег показуємо як «Можливості».
+    if (tags.indexOf("Можливості") !== -1 || tags.indexOf("Анонс") !== -1) return { key: "Можливості", label: RUBRICS["Можливості"][lang] || "Можливості" };
     for (var i = 0; i < tags.length; i += 1) {
       if (RUBRICS[tags[i]]) return { key: tags[i], label: RUBRICS[tags[i]][lang] || tags[i] };
     }
@@ -102,7 +103,7 @@
     var line = el("p", "pm-news-lead-meta");
     var r = rubric(item, lang);
     if (r) {
-      line.appendChild(el("span", "pm-news-lead-rubric" + (r.key === "Пресреліз" ? " pm-news-lead-rubric--press" : r.key === "Анонс" ? " pm-news-lead-rubric--announce" : r.key === "Новини" ? "" : " pm-news-lead-rubric--alt"), r.label));
+      line.appendChild(el("span", "pm-news-lead-rubric" + (r.key === "Пресреліз" ? " pm-news-lead-rubric--press" : r.key === "Можливості" ? " pm-news-lead-rubric--announce" : r.key === "Новини" ? "" : " pm-news-lead-rubric--alt"), r.label));
       line.appendChild(document.createTextNode(" · "));
     }
     // Час у поясі читача рахує promedia-time.js (03.12.2026); тут — запасний текст.
