@@ -1014,6 +1014,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "reporters-without-borders",
+    "tag": "Репортери без кордонів",
+    "aliases": [
+      "RSF",
+      "Reporters Without Borders",
+      "Reporters sans frontières"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Франція",
+    "name": {
+      "uk": "Репортери без кордонів",
+      "en": "Reporters Without Borders (RSF)"
+    },
+    "type": {
+      "uk": "міжнародна організація на захист свободи преси",
+      "en": "international press freedom organisation"
+    },
+    "summary": {
+      "uk": "Міжнародна неурядова організація зі штаб-квартирою в Парижі, що захищає журналістів і щороку складає Всесвітній індекс свободи преси.",
+      "en": "Paris-based international NGO that defends journalists and publishes the annual World Press Freedom Index."
+    }
+  },
+  {
     "slug": "rubryka",
     "tag": "Рубрика",
     "aliases": [],
@@ -1485,6 +1509,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Український суспільно-політичний журнал і новинний сайт, заснований 2006 року.",
       "en": "Ukrainian news magazine and website founded in 2006."
+    }
+  },
+  {
+    "slug": "hokkaido-shimbun",
+    "tag": "Хоккайдо сімбун",
+    "aliases": [
+      "Hokkaido Shimbun",
+      "北海道新聞"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Японія",
+    "name": {
+      "uk": "Хоккайдо сімбун",
+      "en": "Hokkaido Shimbun"
+    },
+    "type": {
+      "uk": "японська регіональна щоденна газета",
+      "en": "Japanese regional daily newspaper"
+    },
+    "summary": {
+      "uk": "Найбільша газета острова Гоккайдо на півночі Японії, виходить із 1887 року; редакція — у Саппоро.",
+      "en": "The largest newspaper of Hokkaido in northern Japan, published since 1887 and based in Sapporo."
     }
   },
   {

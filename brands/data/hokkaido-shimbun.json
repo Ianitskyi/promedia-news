@@ -1,0 +1,67 @@
+{
+  "slug": "hokkaido-shimbun",
+  "group": "intl",
+  "country": "Японія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Хоккайдо сімбун",
+    "en": "Hokkaido Shimbun"
+  },
+  "sort": {
+    "uk": "Хоккайдо сімбун",
+    "en": "Hokkaido Shimbun"
+  },
+  "aliases": [
+    "Hokkaido Shimbun",
+    "北海道新聞"
+  ],
+  "match": [
+    "Хоккайдо сімбун",
+    "Hokkaido Shimbun"
+  ],
+  "type": {
+    "uk": "японська регіональна щоденна газета",
+    "en": "Japanese regional daily newspaper"
+  },
+  "summary": {
+    "uk": "Найбільша газета острова Гоккайдо на півночі Японії, виходить із 1887 року; редакція — у Саппоро.",
+    "en": "The largest newspaper of Hokkaido in northern Japan, published since 1887 and based in Sapporo."
+  },
+  "bio": {
+    "uk": "«Хоккайдо сімбун» (Hokkaido Shimbun) — японська щоденна газета, яку видає компанія The Hokkaido Shimbun Press у Саппоро, головному місті острова Гоккайдо. Газета веде історію з 20 січня 1887 року. Ранковий випуск, за даними Japan ABC на січень 2025 року, мав наклад близько 730 тисяч примірників.\n\nУ жовтні 2026 року ФСБ затримала на Сахаліні кореспондента газети Юкі Імаї й звинуватила його в шпигунстві. Редакція звинувачення відкидає й наголошує на своїй незалежності від уряду Японії; ProMedia стежить за цією справою."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1887"
+    ],
+    [
+      "Штаб-квартира",
+      "Саппоро"
+    ],
+    [
+      "Видавець",
+      "The Hokkaido Shimbun Press"
+    ]
+  ],
+  "website": "https://www.hokkaido-np.co.jp",
+  "wiki": [
+    "en:Hokkaido Shimbun",
+    "ja:北海道新聞"
+  ],
+  "sources": [
+    {
+      "title": "Сайт «Хоккайдо сімбун»",
+      "url": "https://www.hokkaido-np.co.jp"
+    },
+    {
+      "title": "CPJ: Moscow court extends detention of jailed Japanese journalist Yuki Imai until March",
+      "url": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/"
+    },
+    {
+      "title": "ПроМедіа: «Я просто журналіст». Москва залишила японського кореспондента під вартою до березня",
+      "url": "https://news.promedia.report/article/yaponskyi-koresponent-imai-moskva"
+    }
+  ],
+  "updated": "2026-12-12"
+}

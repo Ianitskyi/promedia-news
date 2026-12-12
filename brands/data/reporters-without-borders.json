@@ -1,0 +1,62 @@
+{
+  "slug": "reporters-without-borders",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "ngo",
+  "name": {
+    "uk": "Репортери без кордонів",
+    "en": "Reporters Without Borders (RSF)"
+  },
+  "sort": {
+    "uk": "Репортери без кордонів",
+    "en": "Reporters Without Borders"
+  },
+  "aliases": [
+    "RSF",
+    "Reporters Without Borders",
+    "Reporters sans frontières"
+  ],
+  "match": [
+    "Репортери без кордонів",
+    "«Репортери без кордонів»",
+    "Reporters Without Borders",
+    "RSF"
+  ],
+  "type": {
+    "uk": "міжнародна організація на захист свободи преси",
+    "en": "international press freedom organisation"
+  },
+  "summary": {
+    "uk": "Міжнародна неурядова організація зі штаб-квартирою в Парижі, що захищає журналістів і щороку складає Всесвітній індекс свободи преси.",
+    "en": "Paris-based international NGO that defends journalists and publishes the annual World Press Freedom Index."
+  },
+  "bio": {
+    "uk": "«Репортери без кордонів» (Reporters sans frontières, RSF) — міжнародна неурядова організація, заснована 1985 року у Франції; штаб-квартира — у Парижі. Організація документує напади на журналістів, їхні арешти й убивства, допомагає переслідуваним медійникам і щороку публікує Всесвітній індекс свободи преси.\n\nУ новинах ПроМедіа RSF — часте джерело про переслідування журналістів, зокрема в Росії: у грудні 2026 року організація засудила продовження арешту японського журналіста Юкі Імаї й вимагала його негайного звільнення."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1985"
+    ],
+    [
+      "Штаб-квартира",
+      "Париж"
+    ]
+  ],
+  "website": "https://rsf.org",
+  "wiki": [
+    "en:Reporters Without Borders",
+    "uk:Репортери без кордонів"
+  ],
+  "sources": [
+    {
+      "title": "Сайт RSF",
+      "url": "https://rsf.org"
+    },
+    {
+      "title": "RSF: Russia: RSF condemns extended detention of Japanese journalist Yuki Imai",
+      "url": "https://rsf.org/en/russia-rsf-condemns-extended-detention-japanese-journalist-yuki-imai"
+    }
+  ],
+  "updated": "2026-12-12"
+}
