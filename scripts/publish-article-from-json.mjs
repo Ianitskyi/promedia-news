@@ -397,7 +397,33 @@ const priority = (f) => {
 };
 const files = readdirSync(DIR).filter(f => f.endsWith('.json')).sort()
   .map(f => [priority(f), f]).sort((x, y) => x[0] - y[0] || (x[1] < y[1] ? -1 : 1)).map(x => x[1]);
+// Дедлайни можливостей (виконується НА ПОЧАТКУ: повний прохід по файлах обривається за 15 хв, 12.12.2026) (розділ «Можливості», рішення Андрія Яніцького 12.12.2026): поле "deadline" у JSON →
+// articles.deadline_at (UTC). Це службове поле (порядок у розділі й плашка «Дедлайн … · лишилося N днів»),
+// у відбиток погодження не входить, тож синхронізується на кожному запуску без нової ревізії.
+// "deadline": null — прибрати дедлайн. Без поля — не чіпаємо.
+function syncDeadlines() {
+  const stmts = [];
+  for (const f of files) {
+    let a; try { a = JSON.parse(readFileSync(join(DIR, f), 'utf8')); } catch { continue; }
+    if (!a.slug || !('deadline' in a)) continue;
+    let at = null;
+    if (a.deadline !== null) {
+      const r = resolveDeadline(a.deadline);
+      if (r.error) { console.log(`::error::${a.slug}: ${r.error}`); process.exitCode = 1; continue; }
+      at = r.at;
+    }
+    stmts.push(`UPDATE articles SET deadline_at = ${q(at)} WHERE slug = ${q(a.slug)} AND deadline_at IS NOT ${q(at)};`);
+  }
+  if (stmts.length) {
+    const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'deadlines.sql');
+    writeFileSync(sqlFile, stmts.join('\n'));
+    d1(sqlFile, true);
+    console.log(`Deadlines synced: ${stmts.length}`);
+  }
+}
+
 // Apply existing articles' display changes before the archive scan can time out.
+syncDeadlines();
 applyArticleFlags(true);
 applyRelatedMedia(true);
 for (const f of files) {
@@ -698,31 +724,8 @@ function applyRelatedMedia(existingOnly) {
   }
 }
 applyRelatedMedia(false);
+syncDeadlines();
 
-// Дедлайни можливостей (розділ «Можливості», рішення Андрія Яніцького 12.12.2026): поле "deadline" у JSON →
-// articles.deadline_at (UTC). Це службове поле (порядок у розділі й плашка «Дедлайн … · лишилося N днів»),
-// у відбиток погодження не входить, тож синхронізується на кожному запуску без нової ревізії.
-// "deadline": null — прибрати дедлайн. Без поля — не чіпаємо.
-{
-  const stmts = [];
-  for (const f of files) {
-    let a; try { a = JSON.parse(readFileSync(join(DIR, f), 'utf8')); } catch { continue; }
-    if (!a.slug || !('deadline' in a)) continue;
-    let at = null;
-    if (a.deadline !== null) {
-      const r = resolveDeadline(a.deadline);
-      if (r.error) { console.log(`::error::${a.slug}: ${r.error}`); process.exitCode = 1; continue; }
-      at = r.at;
-    }
-    stmts.push(`UPDATE articles SET deadline_at = ${q(at)} WHERE slug = ${q(a.slug)} AND deadline_at IS NOT ${q(at)};`);
-  }
-  if (stmts.length) {
-    const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'deadlines.sql');
-    writeFileSync(sqlFile, stmts.join('\n'));
-    d1(sqlFile, true);
-    console.log(`Deadlines synced: ${stmts.length}`);
-  }
-}
 
 // Позначки для вже опублікованих новин (зокрема з адмінки), без зміни тексту:
 // content/article-flags.json — { "slug": { "isImportant": true } }. «Важлива новина» = помаранчевий

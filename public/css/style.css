@@ -1732,15 +1732,12 @@ video.feed-lead-photo { background: transparent; }
 .deadline-badge--closed { color: var(--muted); }
 .deadline-badge--closed time, .deadline-badge--closed .deadline-badge-text { background: #efeff4; }
 .article-page .deadline-badge { font-size: 14px; margin: 0 0 8px; }
-.opportunities-intro { color: var(--muted); font-size: 15px; margin: 6px 0 18px; max-width: 720px; }
-.opportunities-subheading { font-family: var(--serif); font-size: 18px; color: var(--ink); margin: 22px 0 12px; }
-.opportunities-subheading--closed { color: var(--muted); }
-.opportunities-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; }
-.opportunities-closed { margin-top: 40px; }
-.opportunities-closed > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; }
-.opportunities-closed > summary::-webkit-details-marker { display: none; }
-.opportunities-closed > summary::after { content: "▾"; font-size: 14px; transition: transform .2s; }
-.opportunities-closed[open] > summary::after { transform: rotate(180deg); }
+.visually-hidden { position: absolute !important; width: 1px; height: 1px; margin: -1px; padding: 0; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+.opportunities-archive { margin-top: 36px; border-top: 1px solid var(--border); padding-top: 18px; }
+.opportunities-archive > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; font-family: var(--serif); font-size: 18px; font-weight: 700; color: var(--muted); margin-bottom: 16px; }
+.opportunities-archive > summary::-webkit-details-marker { display: none; }
+.opportunities-archive > summary::after { content: "▾"; font-size: 14px; transition: transform .2s; }
+.opportunities-archive[open] > summary::after { transform: rotate(180deg); }
+.opportunities-archive .article-card { opacity: .75; }
+.opportunities-archive .article-card:hover { opacity: 1; }
 .opportunities-count { font-size: 13px; font-weight: 700; background: #efeff4; border-radius: var(--radius-pill); padding: 1px 9px; }
-.opportunities-closed .article-card { opacity: .72; }
-.opportunities-closed .article-card:hover { opacity: 1; }

@@ -57,7 +57,7 @@ test("opportunities page: nav chip, open block before closed block, badges on ca
   const art = (slug, title, day, pub) => ({ slug, title, excerpt: "Опис", tags: JSON.stringify(["Новини", "Можливості"]), published_at: pub, deadline_at: O.resolveDeadline(day).at });
   const html = R.renderHomepage({ articles: [art("a", "Пізня: дедлайн 2 лютого", "2099-02-02", "2026-12-10T10:00:00Z"), art("b", "Минула: дедлайн 4 грудня", "2026-12-04", "2026-12-01T10:00:00Z"), art("c", "Близька: дедлайн 30 грудня", "2098-12-30", "2026-11-20T10:00:00Z")], lang: "uk", activeTag: "Можливості", baseUrl: "https://news.promedia.report" });
   assert.match(html, /category-link--opportunities active/);
-  const [openPart, closedPart] = html.split("Завершені");
+  const [openPart, closedPart] = html.split("opportunities-archive");
   assert.ok(openPart.indexOf("Близька") < openPart.indexOf("Пізня"));
   assert.ok(closedPart.includes("Минула") && !openPart.includes("Минула"));
   assert.match(html, /class="deadline-badge/);

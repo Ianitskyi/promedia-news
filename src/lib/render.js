@@ -1605,6 +1605,7 @@ const OPPORTUNITIES_INTRO = {
   fr: "Subventions, bourses, formations, concours et prix pour journalistes et médias. Les dates limites les plus proches en premier."
 };
 const OPPORTUNITIES_OPEN = { uk: "Актуальні", en: "Open now", crh: "Aktual", de: "Offen", pl: "Aktualne", fr: "En cours" };
+const OPPORTUNITIES_ARCHIVE = { uk: "Архів", en: "Archive", crh: "Arhiv", de: "Archiv", pl: "Archiwum", fr: "Archives" };
 const OPPORTUNITIES_CLOSED = { uk: "Завершені", en: "Closed", crh: "Tamamlanğanlar", de: "Abgelaufen", pl: "Zakończone", fr: "Clôturées" };
 const OPPORTUNITIES_NONE_OPEN = { uk: "Зараз відкритих можливостей немає — нові з'являються щотижня.", en: "No open opportunities right now — new ones appear every week.", crh: "Şimdi açıq imkânlar yoq — yañıları er afta peyda ola.", de: "Gerade keine offenen Ausschreibungen — jede Woche kommen neue hinzu.", pl: "Teraz nie ma otwartych możliwości — nowe pojawiają się co tydzień.", fr: "Aucune opportunité ouverte pour l’instant — de nouvelles arrivent chaque semaine." };
 
@@ -1872,15 +1873,12 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     return cells.length ? `<div class="article-grid restored-feed">${cells.join("")}</div>` : "";
   };
   if (activeTag === OPPORTUNITY_TAG) {
-    // Розділ «Можливості»: за дедлайном, а не за датою публікації; завершені — окремим блоком унизу.
+    // Розділ «Можливості» (рішення Андрія Яніцького, 12.12.2026): та сама стрічка, що й на головній, без підзаголовків;
+    // актуальні — за дедлайном (найближчий перший), завершені — згорнутим «Архівом» унизу (на сторінці, тож їх бачать пошуковики).
     const { open, closed } = splitOpportunities(articles);
-    const grid = items => `<div class="article-grid opportunities-grid">${items.map(a => `<div class="mosaic-cell">${articleCard(a, lang, baseUrl, "visual", false)}</div>`).join("")}</div>`;
-    list = `<section class="opportunities">
-      ${heading(pick(OPPORTUNITIES_LABEL, lang), null)}
-      <h3 class="opportunities-subheading">${escapeHtml(pick(OPPORTUNITIES_OPEN, lang))}</h3>
-      ${open.length ? grid(open) : `<p class="empty-state">${escapeHtml(pick(OPPORTUNITIES_NONE_OPEN, lang))}</p>`}
-      ${closed.length ? `<details class="opportunities-closed"><summary class="opportunities-subheading opportunities-subheading--closed">${escapeHtml(pick(OPPORTUNITIES_CLOSED, lang))} <span class="opportunities-count">${closed.length}</span></summary>${grid(closed)}</details>` : ""}
-    </section>`;
+    list = `<h1 class="visually-hidden">${escapeHtml(pick(OPPORTUNITIES_LABEL, lang))}</h1>
+      ${open.length ? mosaic(open, false, null) : `<p class="empty-state">${escapeHtml(pick(OPPORTUNITIES_NONE_OPEN, lang))}</p>`}
+      ${closed.length ? `<details class="opportunities-archive" ontoggle="window.dispatchEvent(new Event('resize'))"><summary>${escapeHtml(pick(OPPORTUNITIES_ARCHIVE, lang))} <span class="opportunities-count">${closed.length}</span></summary>${mosaic(closed, false, null)}</details>` : ""}`;
   } else if (articles.length && topic) {
     list = heading(pick(topic.labels, lang), `${prefix}/`) + `<div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
   } else if (articles.length) {
