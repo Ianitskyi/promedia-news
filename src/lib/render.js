@@ -1609,17 +1609,21 @@ const OPPORTUNITIES_ARCHIVE = { uk: "Архів", en: "Archive", crh: "Arhiv", d
 const OPPORTUNITIES_CLOSED = { uk: "Завершені", en: "Closed", crh: "Tamamlanğanlar", de: "Abgelaufen", pl: "Zakończone", fr: "Clôturées" };
 const OPPORTUNITIES_NONE_OPEN = { uk: "Зараз відкритих можливостей немає — нові з'являються щотижня.", en: "No open opportunities right now — new ones appear every week.", crh: "Şimdi açıq imkânlar yoq — yañıları er afta peyda ola.", de: "Gerade keine offenen Ausschreibungen — jede Woche kommen neue hinzu.", pl: "Teraz nie ma otwartych możliwości — nowe pojawiają się co tydzień.", fr: "Aucune opportunité ouverte pour l’instant — de nouvelles arrivent chaque semaine." };
 
+// Рубрики у фільтрі на головній. «Новини» й «Статті» окремими вкладками не показуємо —
+// досить «Усі» та «Ексклюзив» (рішення Андрія Яніцького, 12.12.2026). Самі теги лишаються.
+const NAV_CATEGORIES = ["Ексклюзив", "Пресреліз"];
+
 const TOP_NAV_LABEL = { uk: "Топ", en: "Top", crh: "Top", de: "Top", pl: "Top", fr: "Top" };
 
 function categoryNav(lang, activeTag, activeSort) {
-  const labels = { all: pick(ALL_LABEL, lang), ...Object.fromEntries(CATEGORIES.map(category => [category, pick(CATEGORY_NAV_LABELS[category], lang)])) };
+  const labels = { all: pick(ALL_LABEL, lang), ...Object.fromEntries(NAV_CATEGORIES.map(category => [category, pick(CATEGORY_NAV_LABELS[category], lang)])) };
   const allHref = `${langPrefix(lang)}/`;
   const items = [
     `<a class="category-link${!activeTag && !activeSort ? " active" : ""}" href="${allHref}">${labels.all}</a>`,
     // «Можливості» — одразу після «Усі», виділена (рішення Андрія Яніцького, 12.12.2026).
     `<a class="category-link category-link--opportunities${activeTag === OPPORTUNITY_TAG ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(OPPORTUNITY_TAG)}">${pick(OPPORTUNITIES_LABEL, lang)}</a>`,
     `<a class="category-link category-link--top${activeSort === "top" ? " active" : ""}" href="${langPrefix(lang)}/?sort=top">${pick(TOP_NAV_LABEL, lang)}</a>`,
-    ...CATEGORIES.map((category) => {
+    ...NAV_CATEGORIES.map((category) => {
       const query = `?tag=${encodeURIComponent(category)}`;
       return `<a class="category-link category-link--${CATEGORY_NAV_KIND[category]}${activeTag === category ? " active" : ""}" href="${langPrefix(lang)}/${query}">${labels[category]}</a>`;
     })
@@ -1905,7 +1909,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     const side = pinned ? [pinned, ...remaining.slice(0, 8)] : remaining.slice(0, 9);
     const rest = remaining.slice(pinned ? 4 : 5);
     const mobileListed = new Set(side.slice(5).map(a => a.slug));
-    const tagHeading = filtered && !activeSort && !CATEGORY_NAV_LABELS[activeTag] ? heading(tagLabel(activeTag, lang), null) : "";
+    const tagHeading = filtered && !activeSort && !NAV_CATEGORIES.includes(activeTag) ? heading(tagLabel(activeTag, lang), null) : "";
     list = tagHeading + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
   }
   const bodyHtml = `<main class="wrap practice-home magazine-home">
