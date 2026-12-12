@@ -175,6 +175,22 @@
    "tags": [
     "коворкінг"
    ]
+  },
+  {
+   "id": "vakansiia",
+   "label": "Вакансії в медіа",
+   "group": "work",
+   "tags": [
+    "вакансії"
+   ]
+  },
+  {
+   "id": "frilans",
+   "label": "Фриланс і замовлення",
+   "group": "work",
+   "tags": [
+    "фриланс"
+   ]
   }
  ],
  "orgs": [
@@ -386,6 +402,19 @@
    ]
   },
   {
+   "id": "promedia-jobs",
+   "name": "ProMedia Jobs",
+   "url": "https://jobs.promedia.report/",
+   "watch": [
+    "https://jobs.promedia.report/"
+   ],
+   "about": "Вакансії у сфері медіа, журналістики, маркетингу, реклами, PR, комунікацій і контенту. Публікують лише оголошення з указаною зарплатою.",
+   "contact": "",
+   "needs": [
+    "vakansiia"
+   ]
+  },
+  {
    "id": "derzhkomteleradio",
    "name": "Державна виплата через Держкомтелерадіо",
    "url": "https://zaxid.net/kabmin_pochinaye_viplati_simyam_zagiblih_zhurnalistiv_n1625923",
@@ -505,6 +534,10 @@
   {
    "id": "space",
    "label": "Простір"
+  },
+  {
+   "id": "work",
+   "label": "Робота"
   }
  ]
 }
