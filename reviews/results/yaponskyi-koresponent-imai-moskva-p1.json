@@ -1,0 +1,214 @@
+{
+  "slug": "yaponskyi-koresponent-imai-moskva",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "OpenAI: gpt-5-mini deprecated",
+  "reviewedAt": "2026-12-12T03:49:06.016Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти підтверджено: суд, дати, строк арешту, вік, покарання, CPJ, Гершкович, Курили. Є дві проблеми з фактами, які треба виправити до показу. (1) Протест Японії 10 грудня. Посилання на AP (wsbtv.com) цього не підтверджує: AP наводить лише слова генсекретаря кабміну Мінору Кіхари, що відхилення апеляції — «вкрай прикро», і обіцянку домагатися звільнення. (2) Помахав рукою журналіст на засіданні Мосміськсуду 8 грудня (Новая газета Европа, Nippon.com), а про уклін не пише жодне доступне джерело. Сайт The Japan Times не відкрився. Дрібніше: слова CPJ переказано неточно, Японія претендує не на всі Курили, бракує року й «уперше» для візиту Путіна, заяву МЗС Росії не названо і не дано на неї посилання.",
+    "factCheck": [
+      {
+        "claim": "Лефортовський районний суд Москви 9 грудня продовжив до 13 березня 2027 року арешт Юкі Імаї",
+        "status": "confirmed",
+        "evidence": "CPJ: Lefortovo District Court extended pretrial detention on December 9 until March 13, 2027; те саме пишуть AP, Reuters/ThePrint і The Standard.",
+        "sourceUrl": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+        "fix": ""
+      },
+      {
+        "claim": "34-річний репортер «Хоккайдо сімбун»; ув'язнений у СІЗО «Лефортово»",
+        "status": "confirmed",
+        "evidence": "CPJ: 34, Hokkaido Shimbun, held in Lefortovo detention center.",
+        "sourceUrl": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+        "fix": ""
+      },
+      {
+        "claim": "Загрожує від 10 до 20 років ув'язнення",
+        "status": "confirmed",
+        "evidence": "CPJ: could face 10 to 20 years in prison if convicted.",
+        "sourceUrl": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+        "fix": ""
+      },
+      {
+        "claim": "На засіданні він заперечив звинувачення й сказав, що він лише журналіст",
+        "status": "confirmed",
+        "evidence": "AP: на засіданні 9 грудня він по відеозв'язку попросив переказати дружині й доньці, що з ним усе гаразд, і сказав, що він «just a journalist». The Standard: «reiterated his innocence». CPJ цитує ці слова за The Moscow Times. Окремого «заперечив звинувачення» CPJ не пише, тож суть підтверджено, а точніше подати його власними словами.",
+        "sourceUrl": "https://www.wsbtv.com/news/world/moscow-court-orders/33OMOEBFFE533PSUTQSHPSZNJQ/",
+        "fix": "Краще дати пряму цитату: «Перекажіть дружині й доньці, що зі мною все гаразд, я просто журналіст»."
+      },
+      {
+        "claim": "8 грудня Московський міський суд відхилив скаргу журналіста на арешт",
+        "status": "confirmed",
+        "evidence": "AP: у вівторок Moscow City Court rejected his appeal; Новая газета Европа від 8.12: Мосгорсуд відхилив апеляцію. Сайт The Japan Times не відкрився, тож посилання на нього не перевірено.",
+        "sourceUrl": "https://www.wsbtv.com/news/world/moscow-court-orders/33OMOEBFFE533PSUTQSHPSZNJQ/",
+        "fix": "Якщо посилання на The Japan Times не відкриється, послатися на AP."
+      },
+      {
+        "claim": "Пан Юкі брав участь у засіданні по відеозв'язку й помахав рукою та вклонився японським репортерам у залі",
+        "status": "doubtful",
+        "evidence": "Помахав рукою він на засіданні Мосміськсуду 8 грудня: звук вимкнули, а він помахав присутнім (Новая газета Европа, Nippon.com). Про уклін не пише жодне доступне джерело, а The Japan Times не відкрився. По відеозв'язку він брав участь в обох засіданнях.",
+        "sourceUrl": "https://novayagazeta.eu/articles/2026/12/08/iaponskogo-zhurnalista-iuki-imai-ostavili-pod-strazhei-po-delu-o-shpionazhe-news",
+        "fix": "«На засіданні 8 грудня, закритому для преси, крім оголошення рішення, пан Юкі з'явився по відеозв'язку з ізолятора й помахав рукою присутнім у залі». «Вклонився» прибрати, якщо The Japan Times цього не підтвердить."
+      },
+      {
+        "claim": "Фіона О'Браєн, регіональна директорка CPJ у Європі та Центральній Азії; «Журналістика — не злочин»; негайно й беззастережно звільнити",
+        "status": "confirmed",
+        "evidence": "CPJ: Fiona O'Brien, Regional Director for Europe and Central Asia; «Journalism is not a crime»; «immediately and unconditionally release him».",
+        "sourceUrl": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+        "fix": ""
+      },
+      {
+        "claim": "Вона наголосила, що звинувачення в шпигунстві й тривале ув'язнення до суду — знайомі прийоми Кремля",
+        "status": "doubtful",
+        "evidence": "У CPJ — «detention and manufacturing of espionage charges are familiar tactics in the Kremlin's playbook». Ідеться про сфабриковані звинувачення, а не про «тривале ув'язнення до суду».",
+        "sourceUrl": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+        "fix": "«Вона наголосила, що арешти журналістів і сфабриковані звинувачення в шпигунстві — знайомі прийоми Кремля»."
+      },
+      {
+        "claim": "Уряд Японії 10 грудня, як повідомляє AP, рішуче протестував і знову вимагав звільнити свого громадянина",
+        "status": "wrong",
+        "evidence": "Матеріал AP за посиланням не згадує ні протесту, ні 10 грудня. Там генсекретар кабміну Мінору Кіхара каже, що «вкрай прикро», що апеляцію відхилили, і Японія й далі домагатиметься якнайшвидшого звільнення. Reuters/ThePrint пише лише загально: Japan has protested the detention.",
+        "sourceUrl": "https://www.wsbtv.com/news/world/moscow-court-orders/33OMOEBFFE533PSUTQSHPSZNJQ/",
+        "fix": "«Генеральний секретар кабінету міністрів Японії **Мінору Кіхара** назвав «вкрай прикрим» те, що апеляцію відхилили, і пообіцяв і далі домагатися якнайшвидшого звільнення журналіста, повідомляє Associated Press». Дату 10 грудня й «рішуче протестував» прибрати."
+      },
+      {
+        "claim": "ФСБ затримала його 13 жовтня в Южно-Сахалінську; наступного дня він мав летіти додому після двох років роботи",
+        "status": "confirmed",
+        "evidence": "CPJ і Nippon.com: затриманий 13 жовтня; RSF: 14 жовтня мав летіти з Южно-Сахалінська до Токіо через Пекін; Ехо: затриманий у Южно-Сахалінську. Al Jazeera пише «the day he was due to return», але це розбіжність у формулюванні.",
+        "sourceUrl": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+        "fix": ""
+      },
+      {
+        "claim": "Москва стверджує, що він збирав відомості про її оборонні можливості",
+        "status": "confirmed",
+        "evidence": "AP, Al Jazeera, Reuters: collecting intelligence on Russia's defence capabilities.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist",
+        "fix": ""
+      },
+      {
+        "claim": "2 грудня МЗС Росії заявило, що журналіст нібито займався не журналістською діяльністю",
+        "status": "confirmed",
+        "evidence": "Al Jazeera від 2.12: речниця МЗС Марія Захарова сказала, що Імаї діяв «counter to the stated objectives of journalistic work». У тексті не названо, хто це сказав, і немає посилання.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist",
+        "fix": "«…а 2 грудня речниця МЗС Росії Марія Захарова заявила, що журналіст діяв «всупереч заявленим цілям журналістської роботи»» — з посиланням на заяву МЗС Росії або на Al Jazeera."
+      },
+      {
+        "claim": "Наприкінці листопада дружина Нодзомі Імаї звернулася з листом із проханням повернути чоловіка до маленької доньки",
+        "status": "confirmed",
+        "evidence": "CPJ: лист опубліковано 26 листопада; попередня новина ProMedia цитує «please return this dear dad to his little daughter». Нодзомі Імаї — журналістка «Майніті сімбун».",
+        "sourceUrl": "https://news.promedia.report/article/yaponskomu-zhurnalistu-v-rosii-zahrozhuie-20-rokiv-za-shpyhunstvo",
+        "fix": "Додати посаду: «дружина журналіста, журналістка газети «Майніті сімбун» **Нодзомі Імаї**»."
+      },
+      {
+        "claim": "У серпні Володимир Путін відвідав Курильські острови, які СРСР захопив наприкінці Другої світової і на які досі претендує Японія",
+        "status": "doubtful",
+        "evidence": "Al Jazeera: Путін уперше відвідав Курили в серпні 2026 року, острови захопили 1945 року. Але Японія претендує лише на чотири південні острови («Північні території»), а не на всі Курили.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist",
+        "fix": "«…у серпні 2026 року Володимир Путін уперше відвідав Курильські острови, які СРСР захопив 1945 року; на чотири південні з них досі претендує Японія»."
+      },
+      {
+        "claim": "Найгучніший арешт іноземного журналіста в Росії відтоді, як 2023 року затримали Евана Гершковича",
+        "status": "confirmed",
+        "evidence": "Al Jazeera і Reuters: highest-profile foreign reporter detained since Gershkovich's 2023 arrest.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/2/russia-says-detained-japanese-reporter-was-not-operating-as-a-journalist",
+        "fix": ""
+      },
+      {
+        "claim": "Гершковича засудили до 16 років колонії, а 2024 року звільнили під час обміну в'язнями",
+        "status": "confirmed",
+        "evidence": "AP: його звільнили під час обміну в'язнями в серпні 2024 року. Вирок у 16 років суворого режиму (липень 2024) — загальновідомий факт.",
+        "sourceUrl": "https://www.wsbtv.com/news/world/moscow-court-orders/33OMOEBFFE533PSUTQSHPSZNJQ/",
+        "fix": ""
+      },
+      {
+        "claim": "2019 року з російської в'язниці вийшов кореспондент «Укрінформу» Роман Сущенко, якого Москва називала шпигуном",
+        "status": "confirmed",
+        "evidence": "Сущенка, паризького кореспондента «Укрінформу», засудили в Росії за «шпигунство» і звільнили під час обміну 7 вересня 2019 року; досьє ProMedia відкривається.",
+        "sourceUrl": "https://people.promedia.report/roman-sushchenko",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Тепер йому загрожує до 20 років ув'язнення",
+        "problem": "«Тепер» підказує, що покарання загрожує лише після цього рішення, хоча стаття про шпигунство загрожувала йому від самого затримання.",
+        "fix": "«Йому загрожує до 20 років ув'язнення» або «Суд продовжив арешт ще на три місяці»."
+      },
+      {
+        "fragment": "нібито займався не журналістською діяльністю",
+        "problem": "Подвійне дистанціювання («нібито» + переказ) і невдалий переклад.",
+        "fix": "Подати як пряму цитату Захарової з атрибуцією (див. фактчек)."
+      },
+      {
+        "fragment": "Москва залишила японського кореспондента під вартою",
+        "problem": "«Москва» — це суд, а не держава загалом; для заголовка допустимо, але точніше «Російський суд».",
+        "fix": "«Суд у Москві залишив японського журналіста під вартою до березня»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей при першій згадці — з найвищою посадою",
+        "fragment": "дружина журналіста **Нодзомі Імаї**",
+        "fix": "«дружина журналіста, журналістка «Майніті сімбун» **Нодзомі Імаї**»."
+      },
+      {
+        "rule": "Джерело називаємо в реченні; копаємо до першого джерела",
+        "fragment": "2 грудня МЗС Росії заявило",
+        "fix": "Назвати Марію Захарову й дати посилання на заяву або на Al Jazeera."
+      },
+      {
+        "rule": "Копаємо до першого джерела, не посилаємося на передруки",
+        "fragment": "[повідомляє](https://www.wsbtv.com/…) агенція Associated Press",
+        "fix": "wsbtv.com — передрук матеріалу AP; краще посилання на apnews.com з тим самим матеріалом, якщо воно доступне."
+      },
+      {
+        "rule": "Російські заяви не є доказом; звинувачення — з атрибуцією",
+        "fragment": "Москва стверджує, що він збирав відомості",
+        "fix": "Дотримано. Можна додати, що прем'єр-міністерка Японії Санае Такаїті заперечує, що Японія шпигує в Росії."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати голос RSF, адже організацію згадано як джерело: Жанна Кавельє, очільниця відділу Східної Європи й Центральної Азії RSF, назвала продовження арешту «ще однією ілюстрацією невпинного наступу Кремля» і застерегла, що журналісти не мають ставати заручниками геополітики.",
+        "why": "Зараз RSF згадано без жодних слів від неї; цитата підсилює контекст."
+      },
+      {
+        "suggestion": "Додати, що посол Японії Акіра Муто відвідав журналіста в листопаді й сказав, що той здається здоровим; редакція найняла йому адвокатів.",
+        "why": "Читачеві важливо знати, чи має затриманий доступ до консула й захисту (RSF)."
+      },
+      {
+        "suggestion": "У 2-му абзаці дати пряму цитату Імаї з засідання 9 грудня замість переказу.",
+        "why": "Вона вже є в заголовку; в тексті її варто подати повністю, з контекстом (дружина й донька)."
+      }
+    ],
+    "headlineOptions": [
+      "«Я просто журналіст»: суд у Москві залишив японського репортера під вартою до березня",
+      "Японському журналістові Юкі Імаї продовжили арешт у Москві до 13 березня",
+      "Росія тримає японського журналіста в «Лефортово» ще три місяці: йому загрожує до 20 років",
+      "«Перекажіть дружині, що я в порядку»: японський журналіст у російському суді"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Юкі Імаї (уже є: фото Нодзомі Імаї з публікації CPJ)",
+        "whereInText": "Після ліду",
+        "sourceHint": "CPJ, «Courtesy of Nozomi Imai»"
+      },
+      {
+        "type": "photo",
+        "what": "Кадр Юкі Імаї на екрані під час засідання Мосміськсуду 8 грудня",
+        "whereInText": "Біля абзацу про апеляцію 8 грудня",
+        "sourceHint": "Telegram-канал SOTAvision (t.me/sotavisionmedia/67413) або «Слово защите» — з підписом автора й медіа"
+      },
+      {
+        "type": "map",
+        "what": "Мапа: Южно-Сахалінськ і Курильські острови (чотири південні острови, на які претендує Японія)",
+        "whereInText": "Біля абзацу про Курили",
+        "sourceHint": "Wikimedia Commons, вільна ліцензія; інфографіка лише англійською"
+      }
+    ]
+  }
+}
