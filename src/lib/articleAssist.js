@@ -150,7 +150,7 @@ export async function generateArticleAssist(env, article) {
       "Content-Type": "application/json"
     },
     body: JSON.stringify({
-      model: env.OPENAI_MODEL || "gpt-5-mini",
+      model: env.OPENAI_MODEL || "gpt-6-luna",
       store: false,
       input: [
         {

@@ -15,11 +15,11 @@ test("review schema is valid for OpenAI strict mode", () => strictOk(REVIEW_SCHE
 
 test("economy plan: search only where it matters", () => {
   const news = reviewPlan({}, "---\nkind: news\npass: 1\n---\n");
-  assert.deepEqual([news.models[0], news.searches, news.effort], ["gpt-5-mini", 3, "low"]);
+  assert.deepEqual([news.models[0], news.searches, news.effort], ["gpt-6-luna", 3, "low"]);
   const a1 = reviewPlan({}, "---\nkind: article\npass: 1\n---\n");
   assert.deepEqual([a1.models[0], a1.searches], ["gpt-5.4-mini", 6]);
   const a3 = reviewPlan({}, "---\nkind: article\npass: 3\n---\n");
-  assert.deepEqual([a3.models[0], a3.searches], ["gpt-5-mini", 0]);
+  assert.deepEqual([a3.models[0], a3.searches], ["gpt-6-luna", 0]);
   assert.equal(reviewModels({ OPENAI_REVIEW_MODEL_NEWS: "x" }, "kind: news")[0], "x");
 });
 

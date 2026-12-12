@@ -114,21 +114,21 @@ export function reviewInstructions(rules) {
 
 // Економний режим (рішення Андрія Яніцького, 01.12.2026: «давай будемо економніше»).
 // Найдорожче — вебпошук (10 $ за 1000 запитів + знайдений текст), тож:
-//   - новина: дешева gpt-5-mini, низьке зусилля, не більше 3 пошуків;
+//   - новина: дешева gpt-6-luna (gpt-5-mini вимкнено 11.12.2026), низьке зусилля, не більше 3 пошуків;
 //   - стаття, прохід 1: gpt-5.4-mini, до 6 пошуків (головний фактчек);
-//   - стаття, проходи 2+: gpt-5-mini без пошуку — перевіряють виправлений текст (стиль, подача, правила),
+//   - стаття, проходи 2+: gpt-6-luna без пошуку — перевіряють виправлений текст (стиль, подача, правила),
 //     факти вже звірено в першому проході.
 export function reviewPlan(env, text) {
   const head = text.slice(0, 2000);
   const isArticle = /^kind:\s*article\b/m.test(head);
   const pass = Number((head.match(/^pass:\s*(\d+)/m) || [])[1] || 1);
   if (!isArticle) {
-    return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-5-mini", "gpt-5.4-mini"], effort: "low", searches: 3 };
+    return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-6-luna", "gpt-5.4-mini"], effort: "low", searches: 3 };
   }
   if (pass <= 1) {
-    return { models: [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4-mini", "gpt-5-mini"], effort: "medium", searches: 6 };
+    return { models: [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4-mini", "gpt-6-luna"], effort: "medium", searches: 6 };
   }
-  return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-5-mini", "gpt-5.4-mini"], effort: "low", searches: 0 };
+  return { models: [env.OPENAI_REVIEW_MODEL_NEWS || "gpt-6-luna", "gpt-5.4-mini"], effort: "low", searches: 0 };
 }
 
 export function reviewModels(env, text) {
