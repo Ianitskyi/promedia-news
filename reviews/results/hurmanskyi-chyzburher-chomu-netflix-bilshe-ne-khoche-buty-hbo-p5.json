@@ -1,0 +1,199 @@
+{
+  "slug": "hurmanskyi-chyzburher-chomu-netflix-bilshe-ne-khoche-buty-hbo",
+  "kind": "article",
+  "pass": 5,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Фінальний прохід з вебпошуком: gpt-6-luna у проходах 2–4 без пошуку не міг перевірити події 2026 року",
+  "reviewedAt": "2026-12-12T15:54:07.790Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Переказ точно передає аргумент Вейна: три етапи (HBO-ідентичність до 2014 р., «усе — якість» з 2015 р., «гурманський чизбургер» і риторика проти престижу з 2023–2024 рр.), висновок «мати і те, й інше» і паралель з Ґітліном. Цитати й числа (14→589, 100 млн, 5 млрд, 650 млн, три «Еммі», 1983, 1996) збігаються з текстом статті. Плагіату немає: близькі до Вейна місця перекладені й атрибутовані («пише пан Майкл»). Треба виправити: 1) Пейтон Меннінг не вів SNL — він з'явився гостем у рубриці Weekend Update (29.01.2022); помилка перейшла зі статті Вейна; 2) авторство метафори Джинні Гау Вейн підтверджує посиланням на IndieWire (Chapman 2023), а не на The New Yorker; Bridgerton як приклад у Вейна відсутній; 3) у Сарандоса йдеться про нагадування попередніх серій і анонси, а не про рекламні паузи; 4) Тед Сарандос ніде не названий співгендиректором Netflix (найвища посада); Грег Пітерс — співгендиректор, не «співголова»; 5) у ліді в лапках «престижне елітне телебачення», а в цитаті — «програмування». Кадрові зміни жовтня 2026 р. підтверджені.",
+    "factCheck": [
+      {
+        "claim": "Емілі в Парижі Сарандос назвав «високоякісним телебаченням», бо про серіал говорив Пейтон Меннінг, «коли вів шоу Saturday Night Live»",
+        "status": "wrong",
+        "evidence": "Вейн (с. 9) пише «when hosting Saturday Night Live» з посиланням на Dowd 2022 (NYT). Насправді 29 січня 2022 р. Меннінг з'явився гостем у рубриці Weekend Update (ведучим того випуску був Віллем Дефо) і жартував, що пропустив плей-оф НФЛ через Emily in Paris. Ведучим SNL Меннінг був лише 2007 р., до виходу серіалу.",
+        "sourceUrl": "https://www.rollingstone.com/tv/tv-news/snl-peyton-manning-emily-in-paris-1292558/",
+        "fix": "«…про нього захоплено говорив колишній квотербек Пейтон Меннінг, коли з'явився в рубриці Weekend Update шоу Saturday Night Live»."
+      },
+      {
+        "claim": "Метафору «гурманського чизбургера», «за даними журналу The New Yorker, вигадала віцепрезидентка компанії Джинні Гау»; «Приклад — Bridgerton»",
+        "status": "doubtful",
+        "evidence": "Вейн (с. 10) приписує авторство Джинні Гау з посиланням на Chapman 2023 (IndieWire, «Netflix TV leader Bela Bajaria's secret to success»), а посаду дає як Head of Scripted Series for the US and Canada. З The New Yorker (Syme 2023) у Вейна лише слова пані Бели «premium and commercial at the same time». Bridgerton як приклад «чизбургера» у Вейна немає. Профіль The New Yorker відкрити не вдалося (потрібен дозвіл), тож чи є там Гау і Bridgerton, не перевірено.",
+        "sourceUrl": "https://www.indiewire.com/features/general/netflix-bela-bajaria-intellectual-1234797453/",
+        "fix": "Або звірити з профілем The New Yorker і залишити, якщо там є і Гау, і Bridgerton; або написати: «Її, за даними IndieWire, вигадала Джинні Гау, яка керує серіалами Netflix у США й Канаді» (з посиланням на IndieWire), а Bridgerton прибрати чи дати з окремим джерелом."
+      },
+      {
+        "claim": "Сарандос пояснював, що «без рекламних пауз і анонсів у серії більше часу на саму історію»",
+        "status": "doubtful",
+        "evidence": "У Вейна (с. 7, Romano 2013) Сарандос говорить про відмову від «recaps and teasers» — нагадувань про попередні серії й анонсів — через що «storytelling time on Netflix can be twenty percent longer». Про рекламні паузи в цитаті нічого немає.",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": "«…що без нагадувань про попередні серії й анонсів у серії на 20% більше часу на саму історію…»"
+      },
+      {
+        "claim": "Грег Пітерс — «співголова компанії»",
+        "status": "doubtful",
+        "evidence": "Вейн: «co-CEO Greg Peters». «Співголова» в українській означає co-chair, а це інша посада.",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": "«співгендиректор Netflix Грег Пітерс»."
+      },
+      {
+        "claim": "Лід: «пан Тед назвав «престижне елітне телебачення» бутиковим бізнесом»",
+        "status": "doubtful",
+        "evidence": "Цитата: «Prestige elite programming… It's a boutique business» (García-Navarro, NYT, 25.05.2024). У тілі тексту вже правильно: «престижне елітне програмування». У лапках у ліді — неточність.",
+        "sourceUrl": "https://www.nytimes.com/2024/05/25/magazine/ted-sarandos-netflix-interview.html",
+        "fix": "«…назвав «престижне елітне програмування» бутиковим бізнесом» або прибрати лапки."
+      },
+      {
+        "claim": "Мета Netflix — «стати HBO швидше, ніж HBO стане Netflix» (Сарандос, 2013)",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 7: «goal is to become HBO faster than HBO can become us» (Hass 2013, GQ). Сарандос тоді був chief content officer.",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": ""
+      },
+      {
+        "claim": "Виступ на форумі Film Independent 2013 р. про «золоту добу телебачення»; три «Еммі» House of Cards того ж року",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 2: keynote at the 2013 Independent Film Forum (IndieWire, FIND Forum); «three Emmy award wins for House of Cards that year» (режисура, кастинг, операторська робота 2013 р.).",
+        "sourceUrl": "https://www.indiewire.com/features/craft/read-the-speech-that-sent-a-wake-up-call-to-tv-and-film-studios-netflix-chief-ted-sarandos-explains-his-companys-success-at-the-find-forum-33408/",
+        "fix": ""
+      },
+      {
+        "claim": "Кількість власних прем'єр зросла з 14 у 2014 р. до 589 у 2024 р. (What's on Netflix)",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 2, посилання Morley 2025; заголовок What's on Netflix: «589 New Originals Released». Цифру 14 за 2014 р. подано за Вейном (сторінку сайту відкрити не вдалося).",
+        "sourceUrl": "https://www.whats-on-netflix.com/news/netflix-library-by-the-numbers-2024/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитати «якість для кожного глядача різна» (2015), «якість у масштабі», «споживацький погляд на якість», Ginny & Georgia, «якість — це те, що глядачі полюблять»",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 8–9: Landau 2016 (інтерв'ю 2015 р.), Belloni 2025 («You can do quality at scale»), García-Navarro 2024 (NYT), Ellwood 2024.",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": ""
+      },
+      {
+        "claim": "Реаліті-шоу про знайомства може бути таким самим «престижним», як драма; угода з WWE на 5 млрд доларів на 10 років; «більше різноманіття і більше якості»",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 9: Shaw 2023 (The Ultimatum, Love is Blind); «$5 billion dollar partnership with WWE»; Netflix Q4 2023 earnings call. Десятирічний строк угоди щодо Raw (січень 2024 р.) загальновідомий.",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": ""
+      },
+      {
+        "claim": "Кенья Барріс 2021 р. пішов від угоди на 100 млн доларів і сказав The Hollywood Reporter, що Netflix «став CBS»",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 2: «less than 3 years after signing a $100 million overall deal… Netflix became CBS» (Rose 2021, THR). CBS — мережа з найпопулярнішим праймтаймом і найстаршою аудиторією (Porter 2024, 2025a).",
+        "sourceUrl": "https://www.hollywoodreporter.com/tv/tv-features/kenya-barris-studio-netflix-1234971965/",
+        "fix": ""
+      },
+      {
+        "claim": "Сарандос у The Times: «ми про те, щоб подобатися глядачам, а не критикам»; пані Бела 2025 р. у Лос-Анджелесі: «ніхто не знає, що таке престижне ТБ», вечірки в Нью-Йорку й Лос-Анджелесі; «робимо більше престижного телебачення, ніж будь-коли»",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 10–11: Turvill 2024 (The Times); White 2025 (Deadline): «industry event in Los Angeles», «dinner parties in New York and L.A.», «[t]oday, we're making more prestige TV than ever» + номінації «Еммі» та «Золотий глобус». Дрібниця: Вейн пише «industry event», «презентація» — допустимо; «dinner parties» точніше «званих вечерях».",
+        "sourceUrl": "https://deadline.com/2025/01/netflix-prestige-tv-bela-bajaria-1236272403/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата про 650 мільйонів людей і бутиковий бізнес",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 11, García-Navarro 2024: «…It's a boutique business. And we're currently programming for about 650 million people around the world».",
+        "sourceUrl": "https://www.nytimes.com/2024/05/25/magazine/ted-sarandos-netflix-interview.html",
+        "fix": ""
+      },
+      {
+        "claim": "Нору Скіннер 2024 р. переманили з HBO віцепрезиденткою з драматичних серіалів, щоб робити «вишукані престижні драми»",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 12: «in March 2024, the company hired Nora Skinner away from HBO. As VP of Drama Series… deliver exquisite prestige dramas» (Andreeva 2024a, Deadline).",
+        "sourceUrl": "https://deadline.com/2024/03/nora-skinner-netflix-vp-drama-series-hbo-1235856161/",
+        "fix": ""
+      },
+      {
+        "claim": "Ґітлін, Inside Prime Time (1983), цитата Арнольда Беккера, віцепрезидента CBS з досліджень; керівники Netflix десять років кажуть подібне, «хіба що м'якше»",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 12 (Gitlin 1983: 31). У Вейна «perhaps in a slightly more nuanced fashion» — «м'якше» допустимо, хоча точніше «тонше» чи «з більшими застереженнями»; у Вейна також «perhaps» — можна додати «мабуть».",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": "За бажання: «…кажуть приблизно те саме, хіба що, мабуть, тонше»."
+      },
+      {
+        "claim": "Netflix, за даними самої компанії, знімає в понад 50 країнах",
+        "status": "confirmed",
+        "evidence": "Вейн, с. 13: «producing content in more than 50 countries (Sarandos, 2026)» — прес-реліз The Netflix Effect, 12.05.2026.",
+        "sourceUrl": "https://about.netflix.com/news/the-netflix-effect",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні 2026 р., на тлі скорочення близько тисячі працівників, Netflix оголосив, що пані Бела йде, а директором з контенту стає колишній керівник Walt Disney Television Пітер Райс",
+        "status": "confirmed",
+        "evidence": "Netflix, 15.10.2026: Пітер Райс — Chief Content Officer з 26 жовтня; раніше Chairman of Walt Disney Television і Chairman of General Entertainment The Walt Disney Company; Бела Баджарія йде після майже 10 років. Про скорочення ~1000 робочих місць пишуть TheWrap, Variety і What's on Netflix («as 1,000 Jobs Are Cut»).",
+        "sourceUrl": "https://about.netflix.com/en/news/peter-rice-named-netflix-chief-content-officer",
+        "fix": ""
+      },
+      {
+        "claim": "Стаття вийшла 4 грудня 2026 р. у Media, Culture & Society у відкритому доступі CC BY 4.0; автор — з Університету Еразма Роттердамського",
+        "status": "confirmed",
+        "evidence": "PDF статті: Erasmus University Rotterdam, позначка CC BY, DOI 10.1177/01634437261514357. Дату онлайн-публікації взято з технічного завдання; сторінку журналу відкрити не вдалося.",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": ""
+      },
+      {
+        "claim": "«А що таке «якісна аудиторія» стримінгу, незрозуміло: для реклами й передплати потрібні всі»",
+        "status": "doubtful",
+        "evidence": "Вейн (с. 12) пише лише «What constitutes a quality streaming audience, however, remains unclear». Пояснення «для реклами й передплати потрібні всі» — додане редакцією, а в тексті воно стоїть у межах переказу думки Вейна («Пан Майкл бачить…»).",
+        "sourceUrl": "https://doi.org/10.1177/01634437261514357",
+        "fix": "Прибрати пояснення після двокрапки або винести його як окрему думку редакції, не приписуючи Вейну."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Ситуацію змінив насамперед кабельний канал HBO. Він жив з передплати",
+        "problem": "«Жив з передплати» — розмовне, трохи неточне; HBO — преміальний кабельний канал.",
+        "fix": "«Ситуацію змінив насамперед преміальний кабельний канал HBO. Він заробляв на передплаті, а не на рекламі…»"
+      },
+      {
+        "fragment": "глядач не так обирає те, що хоче дивитися, як відкидає те, що його дратує",
+        "problem": "У Вейна «choose what they don't want to watch» — відкидає те, чого не хоче дивитися; «дратує» трохи загострює.",
+        "fix": "«…як відкидає те, чого дивитися не хоче»."
+      },
+      {
+        "fragment": "на форумі незалежного кіно Film Independent 2013 року",
+        "problem": "Film Independent — організація; захід називався Film Independent Forum (FIND Forum).",
+        "fix": "«на форумі Film Independent Forum, який проводить організація незалежного кіно Film Independent, 2013 року» або «на форумі незалежного кіно FIND Forum 2013 року»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "При першій згадці — ім'я, прізвище жирним і найвища посада",
+        "fragment": "тодішній директор Netflix з контенту **Тед Сарандос**",
+        "fix": "Додати, що тепер він співгендиректор Netflix: «тодішній директор Netflix з контенту, а нині співгендиректор компанії **Тед Сарандос**»."
+      },
+      {
+        "rule": "При першій згадці — найвища посада, актуальна на час публікації",
+        "fragment": "Директорка Netflix з контенту **Бела Баджарія**",
+        "fix": "З огляду на фінальний абзац краще: «Тодішня директорка Netflix з контенту **Бела Баджарія**» (вона пішла в жовтні 2026 р.)."
+      },
+      {
+        "rule": "Посада людини при першій згадці",
+        "fragment": "віцепрезидентка компанії **Джинні Гау**",
+        "fix": "За Вейном: «керівниця серіалів Netflix у США й Канаді **Джинні Гау**» (або посада з джерела, на яке посилатиметеся)."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Заголовок «Чому Netflix більше не хоче бути HBO» трохи спрощує висновок Вейна: компанія хоче і престижу, і масовості («have it both ways»). Можна залишити, бо в тексті є розділ «Мати і те, й інше», але варіант нижче точніший.",
+        "why": "Заголовок не має перекручувати суть: Вейн показує, що Netflix відмовився від мови престижу, але не від самого престижу."
+      },
+      {
+        "suggestion": "Речення про українські медіа («стримінги дедалі частіше замовляють серіали в Європі…») не має джерела. Варто дати факт або посилання (наприклад, на Idiz 2024 з бібліографії Вейна про те, як Netflix переносить американську модель виробництва в Європу).",
+        "why": "Зараз це твердження редакції без доказу, поруч із фактами зі статті."
+      }
+    ],
+    "headlineOptions": [
+      "Гурманський чизбургер. Як Netflix розлюбив «престижне телебачення»",
+      "«Ніхто не знає, що таке престижне ТБ». Як Netflix переписав поняття якості",
+      "Від House of Cards до Emily in Paris. Дослідження про те, як Netflix говорить про якість"
+    ],
+    "illustration": []
+  }
+}
