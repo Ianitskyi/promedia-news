@@ -1,0 +1,150 @@
+{
+  "slug": "novyi-bos-u-bolivudi-yak-netflix-zrobyv-shouranera-vazhlyvishym-za-rezhysera",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "7c9d91038ab9c3aa4dec2b5859b8f4e54089d87e",
+  "reviewedAt": "2026-12-12T19:01:59.014Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "На сторінці SAGE вказано: Research article, First published online December 4, 2026, title “Platform-led institutionalization and creative labor in Indian screen production”, authors Priyam Sinha and Smith Mehta. ([journals.sagepub.com](https://journals.sagepub.com/doi/10.1177/01634437261512261))",
+        "claim": "Їхня стаття вийшла 4 грудня в Media, Culture & Society, у відкритому доступі.",
+        "sourceUrl": "https://journals.sagepub.com/doi/10.1177/01634437261512261",
+        "status": "confirmed",
+        "fix": "Без змін. За потреби можна лише точніше назвати журнал у першій згадці: Media, Culture & Society."
+      },
+      {
+        "evidence": "У методології статті зазначено 35 in-depth, semi-structured interviews; 12 screenwriters, 9 directors, 8 producers, 6 editors; interviews were conducted between July 2023 and November 2025. ([journals.sagepub.com](https://journals.sagepub.com/doi/10.1177/01634437261512261?utm_source=openai))",
+        "claim": "З липня 2023 до листопада 2025 року автори провели 35 глибинних інтерв'ю; серед співрозмовників — 12 сценаристів, 9 режисерів, 8 продюсерів і 6 монтажерів.",
+        "sourceUrl": "https://journals.sagepub.com/doi/10.1177/01634437261512261",
+        "status": "confirmed",
+        "fix": "Без змін."
+      },
+      {
+        "evidence": "Офіційний Netflix-пост каже, що трейлер Mismatched вийшов 5 листопада 2020 року, серіал стартував 20 листопада 2020 року, а у складі — Prajakta Koli. ([about.netflix.com](https://about.netflix.com/en/news/a-little-lost-and-all-things-love-with-netflixs-mismatched))",
+        "claim": "Серіал Mismatched вийшов у листопаді 2020 року; у ньому брала участь Праджакта Колі.",
+        "sourceUrl": "https://about.netflix.com/en/news/a-little-lost-and-all-things-love-with-netflixs-mismatched",
+        "status": "confirmed",
+        "fix": "Без змін."
+      },
+      {
+        "evidence": "Офіційний Amazon India-пост повідомляє: трейлер Call Me Bae оприлюднено 20 серпня 2024 року, серіал доступний з 6 вересня 2024 року; це web series debut Ananya Panday. ([aboutamazon.in](https://www.aboutamazon.in/news/entertainment/call-me-bae-trailer-ananya-panday-prime-video))",
+        "claim": "Call Me Bae вийшов на Prime Video у вересні 2024 року; це вебсеріальний дебют Ананьї Пандей.",
+        "sourceUrl": "https://www.aboutamazon.in/news/entertainment/call-me-bae-trailer-ananya-panday-prime-video",
+        "status": "confirmed",
+        "fix": "Без змін."
+      },
+      {
+        "evidence": "Офіційний сайт International Emmy Awards повідомляє, що 23 листопада 2020 року Delhi Crime здобув Drama Series і це був перший Emmy для програми з Індії. ([iemmys.tv](https://www.iemmys.tv/2020-international-emmy-winners-announced-live-at-ceremony-held-from-new-york-city/?utm_source=openai))",
+        "claim": "2020 року Delhi Crime став першим індійським шоу, яке отримало International Emmy у категорії драматичного серіалу.",
+        "sourceUrl": "https://www.iemmys.tv/2020-international-emmy-winners-announced-live-at-ceremony-held-from-new-york-city/",
+        "status": "confirmed",
+        "fix": "Краще трохи уточнити формулювання: не просто “першим індійським шоу”, а “першою програмою з Індії, що перемогла в категорії Drama Series” — це точніше до першоджерела."
+      },
+      {
+        "evidence": "У доступному нам фрагменті статті SAGE є опис теми та методології, але не видно повного тексту цитати “Шоуранер важливіший за режисера”. ([journals.sagepub.com](https://journals.sagepub.com/doi/10.1177/01634437261512261))",
+        "claim": "«Шоуранер важливіший за режисера», — сказав дослідникам продюсер одного з індійських серіалів Netflix.",
+        "sourceUrl": "https://journals.sagepub.com/doi/10.1177/01634437261512261",
+        "status": "unverifiable",
+        "fix": "Або звірити дослівну цитату в повному тексті статті, або перефразувати без лапок, якщо точне формулювання не підтверджується доступним джерелом."
+      },
+      {
+        "evidence": "У доступних джерелах ми підтвердили сам факт номінації/перемоги Delhi Crime, але не знайшли першоджерела для твердження про Sacred Games у 2019 році в межах цього перегляду. ([iemmys.tv](https://www.iemmys.tv/2020-international-emmy-winners-announced-live-at-ceremony-held-from-new-york-city/?utm_source=openai))",
+        "claim": "2019 року на Міжнародну премію «Еммі» номінували серіал Sacred Games.",
+        "sourceUrl": "https://www.iemmys.tv/2020-international-emmy-winners-announced-live-at-ceremony-held-from-new-york-city/",
+        "status": "unverifiable",
+        "fix": "Підтвердити номінацію Sacred Games окремим першоджерелом International Emmy або прибрати цю деталь, якщо вона не критична для логіки тексту."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Новий бос у Болівуді.",
+        "problem": "Орфографічна помилка: має бути “Боллівуді” з двома “л”.",
+        "fix": "Виправити заголовок і всі повтори на “Боллівуді”."
+      },
+      {
+        "fragment": "В індустрії, де режисера десятиліттями називали «капітаном корабля»",
+        "problem": "Штамп і трохи затерта метафора; звучить газетно-клішовано.",
+        "fix": "Замінити на простіше й точніше формулювання без штампу, наприклад: “В індустрії, де режисер традиційно мав вирішальне слово...”."
+      },
+      {
+        "fragment": "проводять через зірку історії",
+        "problem": "Незграбна калька; фраза звучить неприродно українською.",
+        "fix": "Краще: “просувають історії через зірку”, “продають історії через зірку” або “подають історії через зірковий каст”."
+      },
+      {
+        "fragment": "без кінця приймати відгуки",
+        "problem": "Розмовно й трохи тавтологічно.",
+        "fix": "Краще: “постійно отримувати правки” або “безперервно працювати з відгуками”."
+      },
+      {
+        "fragment": "у великому кіно",
+        "problem": "Розмовна, не дуже точна формула для новинного стилю.",
+        "fix": "Краще: “у повнометражному кіно” або “в кінотеатральному прокаті”."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Текст загалом сильний і добре спирається на першоджерела, але перед редактором треба прибрати кілька речей: виправити “Болівуді” на “Боллівуді”, замінити службовий плейсхолдер обкладинки, звірити дослівність однієї цитати, а також дати окреме першоджерело для згадки про Sacred Games, якщо її лишати.",
+    "verdict": "minor_fixes",
+    "illustration": [
+      {
+        "sourceHint": "SAGE / сторінка статті з DOI",
+        "what": "Обкладинка-студійний кадр не потрібен; краще використати реальний скрин першої сторінки або титульного блоку статті як документ, бо матеріал про дослідження, а не про зірок.",
+        "whereInText": "На початку матеріалу, замість службового плейсхолдера “Обкладинка: ⚠️ ПОТРІБНА”.",
+        "type": "document"
+      },
+      {
+        "sourceHint": "Netflix India / офіційний трейлер Mismatched або сторінка About Netflix",
+        "what": "Офіційний кадр або трейлер Mismatched, щоб підкріпити блок про writers’ room, сценарні “біблії” і приклад індійського стримінгу.",
+        "whereInText": "У блоці після підзаголовка “Що привезли платформи” або біля абзацу про Mismatched.",
+        "type": "video"
+      },
+      {
+        "sourceHint": "Amazon / офіційна сторінка About Amazon India",
+        "what": "Офіційний трейлер або still із Call Me Bae з Ананьєю Пандей.",
+        "whereInText": "У блоці “Зірки приносять цифри”.",
+        "type": "video"
+      },
+      {
+        "sourceHint": "International Emmy Awards / офіційний winner page або офіційний кадр серіалу Delhi Crime",
+        "what": "Офіційний візуал перемоги Delhi Crime на International Emmy або кадр серіалу з легального джерела.",
+        "whereInText": "У блоці “Мірило — «Еммі»”.",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Як Netflix підняв шоуранера над режисером в індійських серіалах",
+      "Шоуранер замість режисера: що змінив Netflix в індійському стримінгу",
+      "Індійські серіали Netflix: чому влада перейшла до шоуранера",
+      "Платформи, зірки й шоуранери: як змінюється індійська серійна індустрія"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Переробити заголовок без слова “Боллівуд”, якщо матеріал насправді про ширшу індійську screen industry.",
+        "why": "Зараз заголовок обіцяє історію саме про Боллівуд, а текст значно ширший — про стримінги, writers’ rooms, showrunners і телевізійну/OTT-індустрію Індії."
+      },
+      {
+        "suggestion": "Підняти у перший абзац явне означення, що це дослідження на основі інтерв’ю.",
+        "why": "Так читач одразу розуміє жанр і джерельну базу, а не доходить до цього лише з третього абзацу."
+      },
+      {
+        "suggestion": "Замість сирих YouTube-посилань зробити нормальні вбудовані плеєри або оформлені відеовставки з підписами.",
+        "why": "Зараз виглядає як технічний чорновик, а не готова публікація."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "*Обкладинка: ⚠️ ПОТРІБНА (див. службове).*",
+        "rule": "Службові плейсхолдери не можна лишати в публічному тексті.",
+        "fix": "Замінити на реальну обкладинку з джерелом і підписом або прибрати до фінальної верстки."
+      },
+      {
+        "fragment": "[стаття](https://doi.org/10.1177/01634437261512261)",
+        "rule": "Не варто маскувати першоджерело як голий лінк у тілі новини, якщо можна назвати його словами.",
+        "fix": "Сформулювати так: “У статті Priyam Sinha та Smith Mehta в Media, Culture & Society...” і лише потім дати посилання в редакторському полі чи підвалі."
+      }
+    ]
+  }
+}
