@@ -734,6 +734,9 @@ function applyArticleFlags(existingOnly) {
   const FLAGS_FILE = join(DIR, '..', 'article-flags.json');
   let flags = {};
   try { flags = JSON.parse(readFileSync(FLAGS_FILE, 'utf8')); } catch (e) { if (e.code !== 'ENOENT') throw e; }
+  // Усі позначки — одним пакетом SQL (12.12.2026): поштучні запити (~3 с кожен) на ~250 новинах не вкладалися
+  // в 15 хвилин запуску, і до кінця списку черга не доходила.
+  const stmts = [];
   for (const [slug, f] of Object.entries(flags)) {
     if (slug.startsWith('_') || !f || typeof f !== 'object') continue;
     if (EXISTING_SLUGS.has(slug) !== existingOnly) continue;
@@ -749,21 +752,24 @@ function applyArticleFlags(existingOnly) {
     // Кожен тег додається один раз; якщо потім тег приберуть в адмінці, повторно він не з'явиться.
     for (const tag of Array.isArray(f.addTags) ? f.addTags : []) {
       const marker = `article_flags:${slug}:addTag=${tag}`;
-      d1(`UPDATE articles SET tags = json_insert(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END, '$[#]', ${q(tag)}) WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(articles.tags) THEN articles.tags ELSE '[]' END) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
-      console.log(`Flags for ${slug}: +tag ${tag}`);
+      stmts.push(`UPDATE articles SET tags = json_insert(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END, '$[#]', ${q(tag)}) WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(articles.tags) THEN articles.tags ELSE '[]' END) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
     }
     // "removeTags": ["Ексклюзив"] — зняти тег(и) з уже опублікованої новини (рішення Андрія Яніцького, 12.12.2026:
     // «Ексклюзив» лише на статтях і власних матеріалах, не на новинах із посиланням на інші джерела). Один раз на тег.
     for (const tag of Array.isArray(f.removeTags) ? f.removeTags : []) {
       const marker = `article_flags:${slug}:removeTag=${tag}`;
-      d1(`UPDATE articles SET tags = (SELECT json_group_array(value) FROM json_each(articles.tags) WHERE value <> ${q(tag)}) WHERE slug = ${q(slug)} AND json_valid(tags) AND EXISTS (SELECT 1 FROM json_each(articles.tags) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
-      console.log(`Flags for ${slug}: -tag ${tag}`);
+      stmts.push(`UPDATE articles SET tags = (SELECT json_group_array(value) FROM json_each(articles.tags) WHERE value <> ${q(tag)}) WHERE slug = ${q(slug)} AND json_valid(tags) AND EXISTS (SELECT 1 FROM json_each(articles.tags) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
     }
     for (const [col, value] of sets) {
       const marker = `article_flags:${slug}:${col}=${value}`;
-      d1(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
-      console.log(`Flags for ${slug}: ${col}=${value}`);
+      stmts.push(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
     }
+  }
+  if (stmts.length) {
+    const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'flags.sql');
+    writeFileSync(sqlFile, stmts.join('\n'));
+    d1(sqlFile, true);
+    console.log(`Article flags applied in one batch: ${stmts.length} statements (existingOnly=${existingOnly})`);
   }
 }
 applyArticleFlags(false);
