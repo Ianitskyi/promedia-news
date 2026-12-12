@@ -3030,6 +3030,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "evan-gershkovich",
+    "tag": "Еван Гершкович",
+    "aliases": [
+      "Евен Гершкович",
+      "Еван Ґершкович"
+    ],
+    "name": {
+      "uk": "Еван Гершкович",
+      "en": "Evan Gershkovich"
+    },
+    "role": {
+      "uk": "американський журналіст, репортер The Wall Street Journal, колишній в'язень Кремля",
+      "en": "American journalist, The Wall Street Journal reporter, former Kremlin prisoner"
+    },
+    "summary": {
+      "uk": "Репортер The Wall Street Journal, якого 2023 року затримали в Росії за звинуваченням у шпигунстві й засудили до 16 років; звільнений під час обміну в'язнями 2024 року.",
+      "en": "Wall Street Journal reporter detained in Russia in 2023 on espionage charges and sentenced to 16 years; freed in a 2024 prisoner swap."
+    }
+  },
+  {
     "slug": "edward-murrow",
     "tag": "Едвард Марроу",
     "aliases": [
@@ -8310,6 +8330,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Автор класичної книжки «Перша жертва» — історії воєнних кореспондентів від Кримської війни до наших днів.",
       "en": "Author of the classic book “The First Casualty”, a history of war correspondents from the Crimean War onwards."
+    }
+  },
+  {
+    "slug": "fiona-obrien",
+    "tag": "Фіона О'Браєн",
+    "aliases": [],
+    "name": {
+      "uk": "Фіона О'Браєн",
+      "en": "Fiona O'Brien"
+    },
+    "role": {
+      "uk": "регіональна директорка Комітету захисту журналістів (CPJ) у Європі та Центральній Азії",
+      "en": "Regional Director for Europe and Central Asia, Committee to Protect Journalists (CPJ)"
+    },
+    "summary": {
+      "uk": "Очолює напрям Європи та Центральної Азії в Комітеті захисту журналістів (CPJ).",
+      "en": "Leads the Europe and Central Asia programme at the Committee to Protect Journalists (CPJ)."
     }
   },
   {

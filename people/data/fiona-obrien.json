@@ -1,0 +1,46 @@
+{
+ "slug": "fiona-obrien",
+ "group": "intl",
+ "country": "Велика Британія",
+ "kind": "official",
+ "name": {
+  "uk": "Фіона О'Браєн",
+  "en": "Fiona O'Brien"
+ },
+ "sort": {
+  "uk": "О'Браєн Фіона",
+  "en": "O'Brien Fiona"
+ },
+ "role": {
+  "uk": "регіональна директорка Комітету захисту журналістів (CPJ) у Європі та Центральній Азії",
+  "en": "Regional Director for Europe and Central Asia, Committee to Protect Journalists (CPJ)"
+ },
+ "summary": {
+  "uk": "Очолює напрям Європи та Центральної Азії в Комітеті захисту журналістів (CPJ).",
+  "en": "Leads the Europe and Central Asia programme at the Committee to Protect Journalists (CPJ)."
+ },
+ "bio": {
+  "uk": "Фіона О'Браєн — регіональна директорка Комітету захисту журналістів (CPJ) у Європі та Центральній Азії. У грудні 2026 року від імені CPJ закликала Росію негайно й беззастережно звільнити японського журналіста Юкі Імаї.",
+  "en": "Fiona O'Brien is the Committee to Protect Journalists' Regional Director for Europe and Central Asia. In December 2026, on behalf of CPJ, she called on Russia to release Japanese journalist Yuki Imai immediately and unconditionally."
+ },
+ "nameEvidence": {
+  "url": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+  "quote": "CPJ’s Regional Director for Europe and Central Asia Fiona O’Brien said"
+ },
+ "facts": [
+  [
+   "Організація",
+   "Комітет захисту журналістів (CPJ)"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
+ "sources": [
+  {
+   "title": "CPJ: Moscow court extends detention of jailed Japanese journalist Yuki Imai until March, 09.12.2026",
+   "url": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/"
+  }
+ ],
+ "updated": "2026-12-12"
+}

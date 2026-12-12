@@ -24,8 +24,8 @@
   "en": "Reporter for the Japanese newspaper Hokkaido Shimbun. Detained in Russia in October 2026 on espionage charges, which the newspaper and the Japanese government deny."
  },
  "bio": {
-  "uk": "Юкі Імаї — репортер японської регіональної газети «Хоккайдо сімбун». 13 жовтня 2026 року його затримали в Южно-Сахалінську на Далекому Сході Росії. Російська сторона, за даними The Moscow Times з посиланням на ТАСС, стверджує, що журналіст збирав розвідувальні дані про обороноздатність Росії. «Хоккайдо сімбун» і уряд Японії звинувачення заперечують.\n\nПана Юкі утримують у московському слідчому ізоляторі «Лефортово» щонайменше до 12 грудня 2026 року; у разі обвинувального вироку йому загрожує до 20 років ув'язнення. Посол Японії в Росії Акіра Муто відвідав його в листопаді 2026 року — це була друга консульська зустріч від часу затримання.",
-  "en": "Yuki Imai is a reporter for the Japanese regional newspaper Hokkaido Shimbun. On 13 October 2026 he was detained in Yuzhno-Sakhalinsk in Russia's Far East. According to The Moscow Times, citing TASS, the Russian side claims he was collecting intelligence on Russia's defence capabilities. The Hokkaido Shimbun and the Japanese government deny the accusations.\n\nMr Imai is held in Moscow's Lefortovo pre-trial detention centre until at least 12 December 2026; if convicted, he faces up to 20 years in prison. Japan's ambassador to Russia, Akira Muto, visited him in November 2026, the second consular meeting since his detention."
+  "uk": "Юкі Імаї — репортер японської регіональної газети «Хоккайдо сімбун». 13 жовтня 2026 року його затримали в Южно-Сахалінську на Далекому Сході Росії. Російська сторона, за даними The Moscow Times з посиланням на ТАСС, стверджує, що журналіст збирав розвідувальні дані про обороноздатність Росії. «Хоккайдо сімбун» і уряд Японії звинувачення заперечують.\n\nПана Юкі утримують у московському слідчому ізоляторі «Лефортово» щонайменше до 12 грудня 2026 року; у разі обвинувального вироку йому загрожує до 20 років ув'язнення. Посол Японії в Росії Акіра Муто відвідав його в листопаді 2026 року — це була друга консульська зустріч від часу затримання.\n\n8 грудня 2026 року Московський міський суд відхилив його скаргу на арешт, а 9 грудня Лефортовський районний суд продовжив тримання під вартою до 13 березня 2027 року. Комітет захисту журналістів (CPJ) і «Репортери без кордонів» (RSF) вимагають негайно звільнити журналіста; уряд Японії заявив протест. Якщо суд визнає пана Юкі винним, йому загрожує від 10 до 20 років ув'язнення.",
+  "en": "Yuki Imai is a reporter for the Japanese regional newspaper Hokkaido Shimbun. On 13 October 2026 he was detained in Yuzhno-Sakhalinsk in Russia's Far East. According to The Moscow Times, citing TASS, the Russian side claims he was collecting intelligence on Russia's defence capabilities. The Hokkaido Shimbun and the Japanese government deny the accusations.\n\nMr Imai is held in Moscow's Lefortovo pre-trial detention centre until at least 12 December 2026; if convicted, he faces up to 20 years in prison. Japan's ambassador to Russia, Akira Muto, visited him in November 2026, the second consular meeting since his detention.\n\nOn 8 December 2026 the Moscow City Court rejected his appeal against the arrest, and on 9 December the Lefortovo District Court extended his detention until 13 March 2027. The Committee to Protect Journalists (CPJ) and Reporters Without Borders (RSF) demand his immediate release; Japan's government protested. If convicted, Mr Imai faces 10 to 20 years in prison."
  },
  "facts": [
   [
@@ -52,7 +52,23 @@
   {
    "title": "ПроМедіа: Японському журналісту в Росії загрожує 20 років за «шпигунство»",
    "url": "https://news.promedia.report/article/yaponskomu-zhurnalistu-v-rosii-zahrozhuie-20-rokiv-za-shpyhunstvo"
+  },
+  {
+   "title": "CPJ: Moscow court extends detention of jailed Japanese journalist Yuki Imai until March, 09.12.2026",
+   "url": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/"
+  },
+  {
+   "title": "RSF: Russia: RSF condemns extended detention of Japanese journalist Yuki Imai",
+   "url": "https://rsf.org/en/russia-rsf-condemns-extended-detention-japanese-journalist-yuki-imai"
+  },
+  {
+   "title": "ПроМедіа: «Я просто журналіст». Москва залишила японського кореспондента під вартою до березня",
+   "url": "https://news.promedia.report/article/yaponskyi-koresponent-imai-moskva"
   }
  ],
- "updated": "2026-11-29"
+ "updated": "2026-12-12",
+ "nameEvidence": {
+  "url": "https://cpj.org/2026/12/moscow-court-extends-detention-of-jailed-japanese-journalist-yuki-imai-until-march/",
+  "quote": "Moscow court extends detention of jailed Japanese journalist Yuki Imai until March"
+ }
 }

@@ -1,0 +1,59 @@
+{
+ "slug": "evan-gershkovich",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Еван Гершкович",
+  "en": "Evan Gershkovich"
+ },
+ "sort": {
+  "uk": "Гершкович Еван",
+  "en": "Gershkovich Evan"
+ },
+ "aliases": [
+  "Евен Гершкович",
+  "Еван Ґершкович"
+ ],
+ "role": {
+  "uk": "американський журналіст, репортер The Wall Street Journal, колишній в'язень Кремля",
+  "en": "American journalist, The Wall Street Journal reporter, former Kremlin prisoner"
+ },
+ "summary": {
+  "uk": "Репортер The Wall Street Journal, якого 2023 року затримали в Росії за звинуваченням у шпигунстві й засудили до 16 років; звільнений під час обміну в'язнями 2024 року.",
+  "en": "Wall Street Journal reporter detained in Russia in 2023 on espionage charges and sentenced to 16 years; freed in a 2024 prisoner swap."
+ },
+ "bio": {
+  "uk": "Еван Гершкович — американський журналіст, репортер The Wall Street Journal.\n\n2023 року його затримали в Росії за звинуваченням у шпигунстві; журналіст і редакція звинувачення заперечували. Російський суд засудив його до 16 років ув'язнення, а 2024 року пана Евана звільнили під час обміну в'язнями.",
+  "en": "Evan Gershkovich is an American journalist and reporter for The Wall Street Journal.\n\nIn 2023 he was arrested in Russia on espionage charges, which he and his newspaper denied. A Russian court sentenced him to 16 years in prison; in 2024 he was freed in a prisoner exchange."
+ },
+ "nameEvidence": {
+  "url": "https://kuwaittimes.com/article/51581/world/japan-urges-impartial-treatment-of-journalist-arrested-in-russia/",
+  "quote": "US journalist Evan Gershkovich was arrested in Russia on espionage charges"
+ },
+ "facts": [
+  [
+   "Редакція",
+   "The Wall Street Journal"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Evan Gershkovich"
+  ],
+  "check": [
+   "Gershkovich"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Kuwait Times (AFP): Japan urges ‘impartial treatment’ of journalist arrested in Russia",
+   "url": "https://kuwaittimes.com/article/51581/world/japan-urges-impartial-treatment-of-journalist-arrested-in-russia/"
+  },
+  {
+   "title": "ПроМедіа: «Я просто журналіст». Москва залишила японського кореспондента під вартою до березня",
+   "url": "https://news.promedia.report/article/yaponskyi-koresponent-imai-moskva"
+  }
+ ],
+ "updated": "2026-12-12"
+}
