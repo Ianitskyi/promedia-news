@@ -311,7 +311,19 @@ function reviewGate(a, f) {
       .sort((x, y) => x.pass - y.pass);
   } catch {}
   if (recs.length < need) return `потрібно ${need} незалежн. перевірок, є ${recs.length}`;
-  if (recs[recs.length - 1].result.verdict === 'major_fixes') return 'останній прохід перевірки — major_fixes (обов\'язкові правки не підтверджено)';
+  const last = recs[recs.length - 1];
+  if (last.result.verdict === 'major_fixes') {
+    // Рішення Андрія Яніцького 12.12.2026: представник ПроМедіа, який погоджує матеріал, може після
+    // перегляду кожного зауваження останнього проходу випустити текст попри вердикт major_fixes.
+    // Рішення записують у JSON: "factcheckOverride": {name, role, at, quote, session, pass, reason};
+    // pass — номер саме цього (останнього) проходу, тож новий прохід вимагає нового рішення.
+    const o = a.factcheckOverride;
+    const ok = o && typeof o === 'object' && Number(o.pass) === Number(last.pass)
+      && [o.name, o.quote, o.reason].every(v => typeof v === 'string' && v.trim());
+    if (!ok) return 'останній прохід перевірки — major_fixes (обов\'язкові правки не підтверджено). ' +
+      `Випустити попри вердикт можна лише з "factcheckOverride" для проходу ${last.pass} (ім'я, дослівне рішення, причина)`;
+    console.log(`::notice::${a.slug}: вердикт фактчеку (прохід ${last.pass}) — major_fixes; публікацію попри нього погодив(ла) ${o.name}${o.role ? ', ' + o.role : ''}${o.at ? ', ' + o.at : ''}: «${o.quote}». Причина: ${o.reason}`);
+  }
   return '';
 }
 

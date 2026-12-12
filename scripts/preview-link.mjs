@@ -29,7 +29,11 @@ const recs = readdirSync('reviews/results').filter(x => x.startsWith(a.slug + '-
   .map(x => JSON.parse(readFileSync(join('reviews/results', x), 'utf8'))).filter(r => r.slug === a.slug).sort((x, y) => x.pass - y.pass);
 const need = (a.tags || []).includes('Статті') ? 3 : 1;
 if (recs.length < need) { console.log(`⚠ Фактчек ще не зроблено (потрібно ${need}, є ${recs.length}). Це нормально до погодження Андрієм (порядок з 07.12.2026: погодження → фактчек → переклад → публікація); без фактчеку новина не вийде.`); }
-else if (recs[recs.length - 1].result?.verdict === 'major_fixes') { console.log('✗ Останній прохід перевірки — major_fixes.'); bad = true; }
+else if (recs[recs.length - 1].result?.verdict === 'major_fixes') {
+  const o = a.factcheckOverride, lastPass = recs[recs.length - 1].pass;
+  if (o && Number(o.pass) === Number(lastPass) && o.name && o.quote && o.reason) console.log(`✓ Останній прохід — major_fixes, але публікацію попри вердикт погодив(ла) ${o.name}: «${o.quote}».`);
+  else { console.log('✗ Останній прохід перевірки — major_fixes.'); bad = true; }
+}
 else console.log(`✓ Незалежна перевірка: ${recs.length} прох., останній — ${recs[recs.length - 1].result.verdict} (${recs[recs.length - 1].reviewer}).`);
 
 const git = (...x) => execFileSync('git', x, {encoding: 'utf8'}).trim();
