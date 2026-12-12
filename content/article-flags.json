@@ -1,5 +1,5 @@
 {
-  "_comment": "Позначки для вже опублікованих новин без зміни тексту. isImportant — «Важлива новина» (помаранчевий заголовок). cardStyle: hero — фото на смартфоні, попередню головну не знімає (на комп'ютері головна — найсвіжіша з hero). Кожен запис застосовується один раз.",
+  "_comment": "Позначки для вже опублікованих новин без зміни тексту. isImportant — «Важлива новина» (помаранчевий заголовок). cardStyle: hero — фото на смартфоні, попередню головну не знімає (на комп'ютері головна — найсвіжіша з hero). Кожен запис застосовується один раз. addTags: [\"Ексклюзив\"] — дописати тег до опублікованої новини (один раз).",
   "myroslava-gongadze-zavzhdy-vynykaie-tochka-kypinnia-koly-bezdiialnist-hirsha-za-": {
     "isImportant": false,
     "cardStyle": "hero"
@@ -9,9 +9,1227 @@
   },
   "zhurnalistka-rubryky-initsiiuvala-poriatunok-tyhrytsi-na-kyivshchyni": {
     "isImportant": true,
-    "cardStyle": "text"
+    "cardStyle": "text",
+    "addTags": [
+      "Ексклюзив"
+    ]
   },
   "tse-tilky-tvoia-hipoteza-navishcho-media-doslidzhennia-i-navishcho-doslidnykam-media": {
     "cardStyle": "hero"
+  },
+  "frantsuzku-zhurnalistku-zvynuvatyly-u-vyhadanii-poizdtsi-do-pivnichnoi-korei": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "tysiachovesna-prohrama-pryfrontovi-relokovani-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "viina-yak-rutyna-shcho-pyshut-hazety-iaki-chytaiut-rosiiski-soldaty": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-zakonno-tsytuvaty-rosiiski-dzherela-vorkshop-irrp-21-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yaponskyi-koresponent-imai-moskva": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "google-gemini-transcribe-rozshyfruvannia-audio": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kolumbiiskyi-universytet-povertaie-zhurnalistyku-dlia-bakalavriv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kodak-vidnovliuie-vyrobnytstvo-mikrofilmiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zelenskyi-pryznachyv-chotyrokh-chlenkyn-natsrady": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "koly-zhurnalistyka-staie-prykryttiam-rozvidnyky-z-preskartamy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "derzhbiudzhet-2027-vydatky-na-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "the-new-york-times-podala-do-sudu-na-spacexsi-cherez-grok": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zelenskyi-vidpoviv-na-petytsiiu-pro-vidkrytu-preskonferentsiiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukrainian-press-photo-2027-pryiom-zaiavok-z-15-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "media-ponevolenykh-rosiieiu-narodiv-mozhut-otrymaty-pidtrymku-ukrainy-zakonoproiekt-proishov-pershe-chytannia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "umba-media-business-check-up-16-18-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "shkola-zhurnalistyky-uku-den-vidkrytykh-dverei-10-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "the-new-york-times-kupuie-letterboxd-za-330-milioniv-dolariv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "za-rik-zahynuly-24-zhurnalisty-naimenshe-z-1990-roku-mfzh": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "cheska-politsiia-vyluchyla-telefony-zhurnalistiv-denik-alarm": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "feikovu-rozmovu-makrona-i-bernema-poshyryly-45-saitiv-pravdy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukrainska-pravda-nabrala-10-tysiach-platnykh-peredplatnykiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pro-shcho-150-mediinykiv-dva-dni-hovoryly-v-lutsku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "10-tysiach-yevro-za-naikrashchu-zhurnalistyku-yevropy-zaiavky-do-10-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "olha-rudenko-v-the-new-yorker-rozpovila-pro-tysk-na-ukrainski-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "nataliia-lygachova-nazvala-slova-premiera-pro-media-katastrofichnymy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pomerantsev-holovnyi-naratyv-kremlia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-rozpiznavaty-informatsiini-operatsii-lektsiia-oksany-syroid-10-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rosiia-rizko-zbilshuie-biudzhet-na-dezinformatsiiu-ochilnytsia-mi6": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pressekretarem-biloho-domu-stane-maikl-voltts": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zaochno-zasudzhenoho-eksredaktora-z-luhanshchyny-vidznachyv-konkurs-u-berlini": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "holovu-suspilnoho-vchetverte-obraly-do-vykonavchoi-rady-ievropeiskoi-movnoi-spilky": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ssha-vystupyly-proty-planu-braty-zbir-na-bbc-z-korystuvachiv-netflix": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rosiiany-atakuvaly-dronom-znimalnu-hrupu-suspilne-donbas-u-sloviansku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "chy-ie-tse-krytychnym-ni-premier-koretskyi-poiasnyv-chomu-media-vtrachaiut-broniuvannia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "do-15-tysiach-ievro-na-zymu-dlia-nezalezhnykh-redaktsii-zaiavky-do-16-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-zmusyty-shi-pratsiuvaty-na-redaktsiiu-onlain-vorkshop-7-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "springer-nature-perestane-poshyriuvaty-rosiiski-naukovi-zhurnaly": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "slidstvo-info-zaiavliaie-pro-napad-na-zhurnalistok-pid-vidnem": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kytaiski-derzhmedia-dva-roky-vedut-kolonku-v-berliner-zeitung": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rozsliduvaty-okupatsiiu-vchytymut-u-kyievi-zaiavky-do-11-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "minoborony-rosii-movchyt-pro-vtraty-z-2022-roku-yikh-porakhuvaly-zhurnalisty": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "netflix-vidshkoduie-italii-420-tysiach-ievro-za-zhart-pro-henitalii-statui-davyda": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "do-4-5-tysiachi-ievro-na-zhurnalistyku-suspilnoho-interesu-zaiavky-do-1-sichnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "anonimnyi-virsh-z-yakoho-pochavsia-suchasnyi-santa": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "trybunal-za-kremlivski-hroshi-shcho-znaishly-zhurnalisty-kiborg": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "na-saiti-promedia-pishov-snih": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "der-spiegel-navchyvsia-peredbachaty-khto-z-peredplatnykiv-pide": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rosiiska-ataka-poshkodyla-tsentralnyi-ofis-suspilnoho-v-kyievi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kushner-podav-pozov-proty-avtora-knyzhky-pro-taiemni-rakhunky": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "unn-i-nabu-po-riznomu-poiasniuiut-obshuk-u-vlasnytsi-ahentstva": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "navishcho-merii-niu-iorka-zhurnalistka-danykh-z-pulittserivskoiu-premiieiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-merezhi-ziavyvsia-sait-dviinyk-kyiv-post": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-shi-bratyme-novyny-prosto-z-redaktsii-journalismai-provede-rozmovu-10-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "the-wall-street-journal-prosyt-stiahnuty-z-trampa-ponad-1-mln-sudovykh-vytrat": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pomer-maikl-kein-tsynichnyi-reporter-iz-tykhoho-amerykantsia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promprylad-klyche-v-ivano-frankivsk-media-z-mist-pid-obstrilamy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "khto-vyhadav-rozmovu-makrona-i-bernema-pro-kaliningrad": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "instagram-prybyraie-z-rekomendatsii-realistychni-shi-foto-bez-poznachky": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "business-insider-skorochuie-chvert-pratsivnykiv-cherez-padinnia-trafiku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "khto-zabrav-polovynu-vizytiv-na-ukrainski-novynni-saity": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zvukorezhyser-tsn-yakyi-pratsiuvav-na-1-1-z-1998-roku-zahynuv-na-fronti": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-korei-ostatochno-zasudyly-eksholovu-derzhtelekanalu-za-prybrani-tytry": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "veterantsi-alini-sarnatskii-pohrozhuiut-cherez-vystavu-pro-kvir-viiskovykh": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "visim-yevropeiskykh-redaktsii-obiednaly-arkhivy-dlia-shi-shcho-z-tsoho-vyishlo": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "3-4-miliona-liudei-dlia-yakykh-media-dosi-ne-prystosovani": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-vashyntoni-zatrymaly-korespondenta-rosiiskoho-pershoho-kanalu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zaborona-rnbo-pysaty-pro-naslidky-udariv-poky-ne-zoboviazuie-media-imi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zvidky-hromada-bere-hroshi-na-vidbudovu-i-khto-tse-vyrishuie": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "nova-poshta-zareiestruvala-svii-chervonyi-yak-torhovelnu-marku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "v-yes-zapratsiuvala-zaborona-shi-zastosunkiv-iaki-rozdiahaiut-liudei": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "chomu-tiktok-merezha-ne-vriatuvala-prorosiiskoho-kandydata-v-hahauzii": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "the-new-yorker-vyklav-u-vilnyi-dostup-film-pro-ukrainku-yaka-pishla-do-viiska": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pomer-vorren-baffet-roznoshchyk-hazet": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zhurnalistku-v-tekhasi-zaareshtuvaly-za-dopys-pro-brudnu-vodu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "slopaganda-yak-biznes-rozsliduvannia-politychnoho-shi-klikbeitu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "liudy-iaki-ne-mozhut-vidirvatysia-vid-chatgpt-i-claude-shukaiut-dopomohy-u-12-krokovii-prohrami": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zlyti-faily-propahandysta-duhana": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "redaktsii-bez-zhurnalistiv-yak-pratsiuiut-media-na-shi-ahentakh": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "biznes-platnykh-rozsylok-spovilniuietsia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "z-choho-pochalosia-promedia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "charli-bekket-zhurnalistyka-yaku-robliat-liudy-stane-premialnym-produktom": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "living-the-war-nabyraie-molodykh-dokumentalistiv-film-pro-zymu-v-kyievi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "sait-promedia-teper-dostupnyi-frantsuzkoiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "boty-napysaly-ponad-8-milioniv-komentariv-pid-video-ukrainskykh-novyn": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "prokuratura-vidkryla-spravu-pislia-zaiav-up-pro-tysk": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "slopaganda-slovo-2026-roku-za-versiieiu-oksfordskoho-slovnyka": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "mariia-ressa-svidchyt-proty-duterte": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "hranty-do-500-tysiach-dolariv-dlia-redaktsii-shcho-pyshut-pro-shtuchnyi-intelekt": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "media-development-foundation-vypustyla-haid-pro-shi-dlia-redaktsii": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "poselentsi-pobyly-zhurnalistiv-spiegel-i-handelsblatt": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "daria-kaleniuk-nazvala-pozbavlennia-media-statusu-krytychnosti-tyskom": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-pochuty-liudynu-za-obrazom-zirky-rozbyraiemo-interviu-pedro-paskalia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "lvivskyi-jam-factory-zvynuvachuiut-u-povtorenni-rosiiskykh-naratyviv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ievropeiska-prohrama-spilnoi-zhurnalistyky-2027-zaiavky-do-18-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "sbu-vidmovylasia-pokazaty-zhurnalistam-deklaratsiiu-henerala": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "skandynavska-schibsted-uviishla-do-pravlinnia-shi-koalitsii-media-spur": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "brytanske-onlain-vydannia-dispatch-pochalo-drukuvaty-hazetu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yunesko-i-wan-ifra-hotuiut-dlia-redaktsii-posibnyk-z-vidpovidalnoho-shi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kurs-iz-zupynky-krovotechi-dlia-zhurnalistiv-bezkoshtovno-kyiv-6-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "chomu-chekhy-zakhyshchaiut-svoho-suspilnoho-movnyka-a-ukraintsi-ni": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "minkult-pozbavyv-statusu-krytychnosti-ukrainsku-pravdu-nv-i-gvaru-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "70-tysiach-tsyfrovykh-peredplatnykiv-za-rik-keis-the-observer": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "media-i-biznes-shukaly-spilnu-movu-na-mediadni-premii-gongadze": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "sait-promedia-zahovoryv-polskoiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "mintsyfry-dopratsovuie-zakonoproiekt-pro-tsyfrovu-dostupnist": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pislia-zapytan-zhurnalista-arakhamii-v-radi-shukaly-khto-dopomih-yomu-proity": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yaponskomu-zhurnalistu-v-rosii-zahrozhuie-20-rokiv-za-shpyhunstvo": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "nepalski-zhurnalisty-vyishly-na-protest-proty-uriadu-balendry-shakha": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "fond-hazety-taz-zaproshuie-zhurnalistiv-na-pivroku-do-berlina": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "v-odesi-vdruhe-postrazhdala-studiia-intenta": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "spershu-kotyky-potim-polityka-kytai-vykorystovuie-threads-pered-vyboramy-na-taivani": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "crimea-chronicle-zapustyv-brauzernu-hru-pro-ataku-na-kerchenskyi-mist": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "10-naikrashchykh-knyzhok-pro-zhurnalistyku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-prosyt-komitet-svobody-slova-zaslukhaty-sbu-dbr-i-ogp-cherez-tysk-na-up": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rnbo-doruchyla-uriadu-zaboronyty-media-pysaty-pro-ruinuvannia-infrastruktury": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "uriad-brytanii-pidtrymav-zakonoproiekt-proty-slapp-pozoviv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "tysk-na-presu-v-hruzii-pereishov-u-sudy-i-bankivski-rakhunky-rsf": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "10-naikrashchykh-filmiv-pro-zhurnalistiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ievropeiska-premiia-presy-pryimaie-roboty-do-10-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-turechchyni-zatrymaly-veduchykh-halk-tv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "go-promedia-zaklykaie-vladu-rozsliduvaty-tysk-na-ukrainsku-pravdu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ij4eu-dast-do-50-tysiach-ievro-na-transkordonni-rozsliduvannia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "bilorus-z-1-hrudnia-obmezhyt-dostup-do-spotify-cherez-nesplachenyi-pdv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rt-znov-zbrekhaly-shcho-naspravdi-ye-u-failakh-usaid-pro-ukrainu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kazakhstanskoho-antykoruptsiinoho-blohera-zasudyly-do-10-rokiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "derzhportal-vidkrytykh-danykh-ne-pratsiuvav-mintsyfry-povidomylo-pro-onovlennia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "suspilne-dyskvalifikuvalo-hurt-z-vidboru-na-ievrobachennia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pec-iran-posylyv-represii-proty-zhurnalistiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "media-vuzol-zapustylo-sait": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "up-zaiavliaie-pro-tysk-cherez-rozsliduvannia-pro-arakhamiiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "piat-kanaliv-1plus1-media-znyknut-iz-suputnyka-astra-4a": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "na-mapi-rekomendovanykh-media-pobilshalo-redaktsii": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "menshe-seksu-bilshe-ekraniv-chy-vynni-smartfony": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "bezpekovyi-treninh-dlia-zhurnalistiv-pid-vidnem-zaiavky-do-21-hrudnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ymovirni-vlasnyky-trokh-telehram-kanaliv-u-zapasi-sbu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-whatsapp-zyavylysia-vidkladeni-povidomlennia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yevroparlament-zaklykav-chekhiiu-pereghlianuty-reformu-suspilnykh-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zhurnalisty-bbc-proholosuvaly-za-straik": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zhurnalistky-u-sviti-platiat-podviinu-tsinu-zvit-pec": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-zapustylo-nimetsku-versiiu-saitu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "chomu-fanaty-teilor-svift-nakynulysia-na-vanity-fair": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "fsb-zavzhdy-poruch-yandeks-predstavyv-novyi-shi-gadzhet": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukrainski-derzhorhany-kupuiut-amerykanskyi-shi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "lokalna-istoriia-zapustyla-spilnotu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "lvivskyi-mediaforum-nabyraie-mediinykiv-na-sichnevi-retryty-v-karpatakh": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "arkhiv-minoborony-zmushuie-viiskovykh-dubliuvaty-elektronnyi-oblik-na-paperi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-serbii-zatrymaly-vlasnyka-telekanalu-informer": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "mfzh-proponuie-mekhanizm-zakhystu-zhurnalistiv-vid-stezhennia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "chomu-amerykanskyi-pen-rozkolovsia-nadvoie": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukraina-vpershe-vidkryie-inshym-krainam-dostup-do-systemy-delta": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "chomu-bob-vudvord-zaklykav-dzheffa-bezosa-prodaty-the-washington-post": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-burkina-faso-shistom-zhurnalistam-vydaly-ordery-na-aresht": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "nevidomi-vid-imeni-zhurnalistiv-vymaniuiut-u-fotohrafiv-znimky-udariv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-stambuli-tysiachi-liudei-protestuvaly-proty-zakhoplennia-opozytsiinykh-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "lvivskyi-mediaforum-vidkryv-reiestratsiiu-na-lmf-2027": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "vid-danykh-do-istorii-treninh-irrp-shi-v-rozsliduvanniakh-kyiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "holovred-i-dyrektorka-chetvertoi-vlady-otrymaly-pohrozy-vbyvstvom": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kropyvnytskyi-pokaz-iliuziia-tykhoi-nochi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zakon-proty-slapp-prosiat-ukhvalyty-do-kintsia-roku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ilon-mask-investuvav-u-vlasnyka-cnn-i-cbs": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "mediaden-premii-gongadze-kmbs-kyiv-29-lystopada": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "khakery-fsb-zlamuiut-akaunty-zhurnalistiv-u-signal-i-telegram": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-vidstezhuvaty-hroshi-na-vidnovlennia-vorkshop-iwpr-lviv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-bilorusi-mediaanalitykyniu-zasudyly-do-10-rokiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "vidkryly-peredzamovlennia-na-novu-knyzhku-natalii-humeniuk": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "viina-u-vitalni-yak-zminiuvalasia-voienna-zhurnalistyka-u-1965-2026-rokakh": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-rehionalni-media-kontroliuiut-vladu-za-dopomohoiu-shi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "stypendiia-na-konferentsiiu-rozsliduvachiv-gijc-2027-rotterdam": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "na-fronti-zahynuv-sumskyi-fotohraf-yakyi-znimav-maidan": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "viktoriia-hubareva-predstavyla-v-yunesko-shkolu-ekolohichnoi-zhurnalistyky": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "politsiia-vidkryla-spravu-cherez-pohrozy-bihusu-i-lachenkovu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "sud-u-kyrhyzstani-dav-try-roky-za-repost-video-kloopu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "reklama-kazyno-v-telegram-bez-vikovoho-filtra-playcity-ne-shtrafuie": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukrainska-pravda-nabrala-8200-peredplatnykiv-za-piv-roku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "gta-6-za-pershu-dobu-zibrala-2-36-mlrd-dolariv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-multfilm-stav-symvolom-protestiv-u-chekhii": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "iak-viktoriia-hubareva-pyshe-pro-dovkillia-ta-riatuie-biloho-tyhra-na-kyivshchyn": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yak-the-kyiv-independent-zaluchylo-37-5-tysiachi-donatoriv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "turechchyna-zabrala-opozytsiinyi-sozcu-tv-pid-derzhavne-upravlinnia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "imi-lyshe-16-iz-50-onlain-media-rozkryvaiut-finansuvannia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "openai-uklala-uhodu-z-17-media-lvmh": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rosiiany-vbyly-v-odesi-prodiuserku-pershoho-miskoho": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "vydavets-daily-mail-uviishov-do-nato-novyn-proty-bezkontrolnoho-shi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "vid-vvs-do-suspilnoho-zhanna-bezpiatchuk-pro-mizhnarodnu-zhurnalistyku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-meksytsi-ta-kosta-rytsi-za-kilka-dniv-ubyly-dvokh-zhurnalistiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "minkult-ukrainy-proponuie-zbilshyty-pidtrymku-pryfrontovykh-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "prapor-zi-skatertyn-mify-voiennoi-zhurnalistyky-1914-1945-rokiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zhurnalisty-reuters-pohrozhuiut-straikom-cherez-shi-ta-zarplaty": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "zvit-lse-yak-12-redaktsii-vykorystaly-shi-dlia-utrymannia-chytachiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "bezpechna-gavan-stypendiia-v-amsterdami-dlia-zhurnalistiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "novyi-chernihiv-druhyi-rik-bez-biudzhetnykh-hroshei-na-zarplaty": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yordaniia-ta-irak-za-odyn-den-zablokuvaly-telegram": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yadra-na-dorozi-yak-xix-stolittia-narodylo-voiennu-zhurnalistyku": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "diana-butsko-prezentuie-knyzhku-pokrovsk-u-kyievi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "yes-zaprovadyv-novi-sanktsii-za-rosiisku-dezinformatsiiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "shveitsariia-vpershe-sudytyme-zhurnalista-za-zakonom-pro-bankivsku-taiemnytsiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-zapustyla-onlain-servis-taiemnyi-santa": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "nabu-iwpr-forum-zakonodavchi-propozytsii": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "atlas-media-onovleno-reiestr-natsrady-01-11-2026": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-prazi-sotni-tysiach-liudei-protestuvaly-proty-zminy-finansuvannia-suspilnykh-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "indoneziia-proponuie-zoboviazaty-tekhhihantiv-platyty-vydavtsiam-za-pokaz-novyn": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "kanada-planuie-zrobyty-pidtrymku-mistsevoi-zhurnalistyky-postiinoiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "andrii-shestak-naivazhchymy-vyklykamy-u-media-zalyshaiutsia-koshty-i-dovira-5": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "82-naibilshykh-novynnykh-saitiv-ssha-vtratyly-trafik-za-rik-press-gazette": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "u-kyievi-prezentuiut-knyhu-zhurnalista-oleksiia-hordieieva-relihiia-na-viini": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "vy-nedostatno-boitesia-katia-horchynska-pro-shi-ta-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "iak-ukraintsi-spozhyvaiut-media-u-2026-rotsi-doslidzhennia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ho-promedia-onovyla-reitynh-zhurfakiv-za-pidsumkamy-vstupnoi-kampanii": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-provela-navchannia-zi-shtuchnoho-intelektu-ta-avtomatyzatsii-dlia-zhurn": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "sofiia-skyba-dlia-rehionalnykh-media-spromozhnist-do-zmin-tse-pytannia-vyzhyvann": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "andrii-ianitskyi-koly-media-breshe-tse-mozhe-koshtuvaty-zhyttia": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "viktoriia-iermolaieva-my-ne-vyrishuiemo-za-audytoriiu-shcho-dumaty": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "anastasiia-simonova-tyzhden-voiennoho-kino-dopomahaie-tsyvilnym-rozumity-viiskov-5": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-zaklykaie-rozsliduvaty-zatrymannia-mykhaila-tkacha-i-iaroslava-bondaren": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-bere-uchast-u-donbas-media-forum-2026": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "1-zhovtnia-vidbudetsia-kruhlyi-stil-pro-podolannia-eidzhyzmu-v-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "atlas-media-instrument-dlia-doslidzhennia-zareiestrovanykh-media": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "festyval-iarmarok-kliuch-do-kharkova-media-nakypilo-zaproshuie-pidtrymaty-pryfro": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "media-dostup-provelo-ekskursiiu-kropyvnytskym-do-dnia-mista": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "dostup-media-anonsuie-ekskursiiu-kropyvnytskym-dlia-spilnoty": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "panakhyda-za-heorhiiem-gongadze-ta-vsima-zahyblymy-mediinykamy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "spilnota-dnipro-media-zibrala-ponad-100-uchasnykiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ho-promedia-pereklala-posibnyk-dlia-media-the-membership-guide-ukrainskoiu": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "the-kyiv-independent-rozpochali-kampaniyu-v-britaniyi": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "pechera-club-vypovnyvsia-rik-174-uchasnyky": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "irrp-zapustiv-servis-dopublikacijnogo-faktchekingu-zhurnalistskih-rozsliduvan-proof": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "rada-vidkrila-komiteti-dlya-zhurnalistiv": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukrayinska-studentka-povernulasya-z-yaponiyi-dodomu-pid-chas-vijni": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "karta-mediinykh-spilnot-ukrainy": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "fedorov-potribno-bulo-bilshe-spilkuvatisya-z-suspilstvom": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "analitiki-doslidili-stan-ukrayinskih-media-pid-chas-vijni": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "ukrayinski-media-demonstruyut-vinahidlivist-pid-podvijnim-tiskom": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "promedia-calls-to-allocate-uah-39-billion-to-suspilne-2027": {
+    "addTags": [
+      "Ексклюзив"
+    ]
+  },
+  "go-promedia-zapustila-rejting-zhurfakiv-ukrayini": {
+    "addTags": [
+      "Ексклюзив"
+    ]
   }
 }

@@ -745,6 +745,13 @@ function applyArticleFlags(existingOnly) {
       if (!['hero', 'image', 'text', 'auto'].includes(f.cardStyle)) throw Error(`article-flags: bad cardStyle for ${slug}`);
       sets.push(['card_style', f.cardStyle]);
     }
+    // "addTags": ["Ексклюзив"] — дописати тег(и) до вже опублікованої новини (наприкінці списку), якщо їх там ще немає.
+    // Кожен тег додається один раз; якщо потім тег приберуть в адмінці, повторно він не з'явиться.
+    for (const tag of Array.isArray(f.addTags) ? f.addTags : []) {
+      const marker = `article_flags:${slug}:addTag=${tag}`;
+      d1(`UPDATE articles SET tags = json_insert(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END, '$[#]', ${q(tag)}) WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(articles.tags) THEN articles.tags ELSE '[]' END) WHERE value = ${q(tag)}) AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
+      console.log(`Flags for ${slug}: +tag ${tag}`);
+    }
     for (const [col, value] of sets) {
       const marker = `article_flags:${slug}:${col}=${value}`;
       d1(`UPDATE articles SET ${col} = ${q(value)} WHERE slug = ${q(slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}); INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${q(marker)} WHERE EXISTS (SELECT 1 FROM articles WHERE slug = ${q(slug)});`);
