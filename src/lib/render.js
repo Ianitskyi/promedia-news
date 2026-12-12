@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261212o2";
+const ASSET_V = "20261213s2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -222,7 +222,7 @@ const TAG_LABELS_EN = {
   "вотчдоги": "watchdogs",
   "Львів": "Lviv",
   "стипендії": "fellowships",
-  "гранти": "grants",
+  "гранти": "grants", "коворкінг": "coworking", "релокація": "relocation",
   "SLAPP": "SLAPP",
   "Грузія": "Georgia",
   "Руставі 2": "Rustavi 2",
@@ -515,7 +515,7 @@ const TAG_LABELS_CRH = {
   "вотчдоги": "votçdoglar",
   "Львів": "Lviv",
   "стипендії": "stipendiyalar",
-  "гранти": "grantlar",
+  "гранти": "grantlar", "коворкінг": "kovorking", "релокація": "relokatsiya",
   "SLAPP": "SLAPP",
   "Грузія": "Gürcistan",
   "Тайвань": "Tayvan",
@@ -780,7 +780,7 @@ const TAG_LABELS_DE = {
   "Швейцарія": "Schweiz", "банківська таємниця": "Bankgeheimnis", "Таємний Санта": "Wichteln",
   "бізнес-моделі медіа": "Geschäftsmodelle für Medien", "розсилки": "Newsletter", "пейвол": "Paywall", "Можливості": "Chancen",
   "навчання": "Weiterbildung", "публічні фінанси": "öffentliche Finanzen", "відновлення": "Wiederaufbau",
-  "вотчдоги": "Watchdogs", "Львів": "Lwiw", "стипендії": "Stipendien", "гранти": "Fördermittel", "SLAPP": "SLAPP", "Грузія": "Georgien", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda", "премії": "Preise", "Європейська премія преси": "Europäischer Pressepreis", "Нідерланди": "Niederlande",
+  "вотчдоги": "Watchdogs", "Львів": "Lwiw", "стипендії": "Stipendien", "гранти": "Fördermittel", "коворкінг": "Coworking", "релокація": "Umzug", "SLAPP": "SLAPP", "Грузія": "Georgien", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda", "премії": "Preise", "Європейська премія преси": "Europäischer Pressepreis", "Нідерланди": "Niederlande",
   "комунальні медіа": "kommunale Medien", "Війна в об'єктиві": "Krieg im Objektiv",
   "історія журналістики": "Geschichte des Journalismus", "воєнна журналістика": "Kriegsjournalismus",
   "фотожурналістика": "Fotojournalismus", "ЄС": "EU", "євроінтеграція": "EU-Integration", "реформи": "Reformen", "податки": "Steuern", "Центр економічної стратегії": "Zentrum für Wirtschaftsstrategie", "санкції": "Sanktionen", "Гагаузія": "Gagausien", "Молдова": "Moldau", "вибори": "Wahlen", "ультраправі": "extreme Rechte", "дезінформація": "Desinformation", "боти": "Bots", "пропаганда": "Propaganda", "мова ворожнечі": "Hassrede",
@@ -880,7 +880,7 @@ const TAG_LABELS_PL = {
   "підзвітність влади": "rozliczalność władzy", "Мідас": "operacja Midas", "Карфаген": "Kartagina", "Швейцарія": "Szwajcaria",
   "банківська таємниця": "tajemnica bankowa", "Таємний Санта": "Tajemniczy Mikołaj", "бізнес-моделі медіа": "modele biznesowe mediów", "розсилки": "newslettery",
   "пейвол": "paywall", "Можливості": "Możliwości", "навчання": "szkolenia", "публічні фінанси": "finanse publiczne",
-  "відновлення": "odbudowa", "вотчдоги": "watchdogi", "Львів": "Lwów", "стипендії": "stypendia", "гранти": "granty", "SLAPP": "SLAPP",
+  "відновлення": "odbudowa", "вотчдоги": "watchdogi", "Львів": "Lwów", "стипендії": "stypendia", "гранти": "granty", "коворкінг": "coworking", "релокація": "relokacja", "SLAPP": "SLAPP",
   "Грузія": "Gruzja", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda",
   "премії": "nagrody", "Європейська премія преси": "Europejska Nagroda Prasowa", "Нідерланди": "Holandia",
   "комунальні медіа": "media komunalne", "Війна в об'єктиві": "Wojna w obiektywie", "історія журналістики": "historia dziennikarstwa",
@@ -981,7 +981,7 @@ const TAG_LABELS_FR = {
   "підзвітність влади": "redevabilité du pouvoir", "Мідас": "opération Midas", "Карфаген": "Carthage", "Швейцарія": "Suisse",
   "банківська таємниця": "secret bancaire", "Таємний Санта": "Père Noël secret", "бізнес-моделі медіа": "modèles économiques des médias", "розсилки": "newsletters",
   "пейвол": "paywall", "Можливості": "Opportunités", "навчання": "formation", "публічні фінанси": "finances publiques",
-  "відновлення": "reconstruction", "вотчдоги": "médias de vigilance", "Львів": "Lviv", "стипендії": "bourses", "гранти": "subventions", "SLAPP": "SLAPP",
+  "відновлення": "reconstruction", "вотчдоги": "médias de vigilance", "Львів": "Lviv", "стипендії": "bourses", "гранти": "subventions", "коворкінг": "coworking", "релокація": "relocalisation", "SLAPP": "SLAPP",
   "Грузія": "Géorgie", "Руставі 2": "Rustavi 2", "Імеді": "Imedi", "Мтаварі": "Mtavari", "Українська правда": "Ukrainska Pravda",
   "премії": "prix", "Європейська премія преси": "Prix européen de la presse", "Нідерланди": "Pays-Bas",
   "комунальні медіа": "médias municipaux", "Війна в об'єктиві": "La guerre dans l’objectif", "історія журналістики": "histoire du journalisme",
@@ -1626,6 +1626,40 @@ const OPPORTUNITIES_ARCHIVE = { uk: "Архів", en: "Archive", crh: "Arhiv", d
 const OPPORTUNITIES_CLOSED = { uk: "Завершені", en: "Closed", crh: "Tamamlanğanlar", de: "Abgelaufen", pl: "Zakończone", fr: "Clôturées" };
 const OPPORTUNITIES_NONE_OPEN = { uk: "Зараз відкритих можливостей немає — нові з'являються щотижня.", en: "No open opportunities right now — new ones appear every week.", crh: "Şimdi açıq imkânlar yoq — yañıları er afta peyda ola.", de: "Gerade keine offenen Ausschreibungen — jede Woche kommen neue hinzu.", pl: "Teraz nie ma otwartych możliwości — nowe pojawiają się co tydzień.", fr: "Aucune opportunité ouverte pour l’instant — de nouvelles arrivent chaque semaine." };
 
+// «Куди звернутися» в розділі «Можливості» (рішення Андрія Яніцького, 13.12.2026): фільтр за потребами
+// і довідник організацій (public/data/support-orgs.json, public/js/promedia-support-finder.js).
+// Поки лише українською. Потреби новини беремо з її тегів (поле tags у support-orgs.json дублює цей словник).
+const SUPPORT_NEED_TAGS = {
+  "безпека журналістів": "zakhyst", "тактична медицина": "zakhyst", "цифрова безпека": "tsyfra", "кібербезпека": "tsyfra",
+  "психологічна підтримка": "psykholoh", "ретрити": "retryt", "гранти": "hrant", "стипендії": "stypendiia",
+  "навчання": "navchannia", "премії": "premiia", "штучний інтелект": "shi", "розвиток спільнот": "spilnoty",
+  "бізнес-моделі медіа": "biznes", "медіа й бізнес": "biznes",
+  "коворкінг": "kovorkinh", "релокація": "relokatsiia"
+};
+function supportNeedsFor(article) {
+  let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}
+  const needs = new Set();
+  for (const t of tags) { const n = SUPPORT_NEED_TAGS[String(t).trim().toLocaleLowerCase("uk")]; if (n) needs.add(n); }
+  if (Array.isArray(article.support_needs)) article.support_needs.forEach(n => needs.add(n));
+  return [...needs];
+}
+function supportFinder(lang, part) {
+  if (lang !== "uk") return "";
+  if (part === "chips") return `<section class="support-finder" id="pm-support-finder" hidden>
+      <h2>Що вам потрібно?</h2>
+      <p class="sf-lead">Оберіть вид допомоги — покажемо відкриті можливості й організації, до яких варто звернутися.</p>
+      <div class="sf-groups"></div>
+      <div class="sf-panel" id="sf-panel" hidden></div>
+      <div class="sf-picked"></div>
+    </section>`;
+  return `<section class="support-orgs" id="pm-support-orgs" hidden>
+      <h2 class="sf-orgs-title">Організації, які допомагають постійно</h2>
+      <div class="sf-orgs"></div>
+      <p class="sf-updated"></p>
+    </section>
+    <script defer src="/js/promedia-support-finder.js?v=${ASSET_V}"></script>`;
+}
+
 // Рубрики у фільтрі на головній. «Новини» й «Статті» окремими вкладками не показуємо —
 // досить «Усі» та «Ексклюзив» (рішення Андрія Яніцького, 12.12.2026). Самі теги лишаються.
 const NAV_CATEGORIES = ["Ексклюзив", "Пресреліз"];
@@ -1888,7 +1922,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
   const heading = (title, href, label) => `<div class="practice-heading"><h2>${escapeHtml(title)}</h2>${href ? `<a href="${escapeHtml(href)}">${escapeHtml(label || copy.all)} ↗</a>` : ""}</div>`;
   let list = `<p class="empty-state">${pick(NO_ARTICLES_LABEL, lang)}</p>`;
   const mosaic = (items, withPromo, mobileListed) => {
-    const cells = items.map((a, i) => `<div class="mosaic-cell${mobileListed?.has(a.slug) ? " mosaic-cell--mobile-listed" : ""}" data-published="${escapeHtml(a.published_at || "")}">${articleCard(a, lang, baseUrl, articleCardVariant(a, i % 4 === 2 ? "text" : "visual"), !filtered)}</div>`);
+    const cells = items.map((a, i) => `<div class="mosaic-cell${mobileListed?.has(a.slug) ? " mosaic-cell--mobile-listed" : ""}" data-published="${escapeHtml(a.published_at || "")}"${activeTag === OPPORTUNITY_TAG ? ` data-needs="${escapeHtml(supportNeedsFor(a).join(" "))}"` : ""}>${articleCard(a, lang, baseUrl, articleCardVariant(a, i % 4 === 2 ? "text" : "visual"), !filtered)}</div>`);
     // Atlas promo a few cards lower, so it does not sit right under the newsletter strip (owner, 2026-11-20).
     if (withPromo) cells.splice(Math.min(6, cells.length), 0, `<div class="mosaic-cell mosaic-cell--promo">${projectPromo(lang, "atlas", "home-mosaic")}</div>`);
     return cells.length ? `<div class="article-grid restored-feed">${cells.join("")}</div>` : "";
@@ -1898,7 +1932,10 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     // актуальні — за дедлайном (найближчий перший), завершені — згорнутим «Архівом» унизу (на сторінці, тож їх бачать пошуковики).
     const { open, closed } = splitOpportunities(articles);
     list = `<h1 class="visually-hidden">${escapeHtml(pick(OPPORTUNITIES_LABEL, lang))}</h1>
+      ${supportFinder(lang, "chips")}
       ${open.length ? mosaic(open, false, null) : `<p class="empty-state">${escapeHtml(pick(OPPORTUNITIES_NONE_OPEN, lang))}</p>`}
+      ${open.length && lang === "uk" ? `<p class="empty-state" id="sf-opps-empty" hidden>Зараз відкритих можливостей під ці потреби немає. Нижче — організації, до яких можна звернутися.</p>` : ""}
+      ${supportFinder(lang, "orgs")}
       ${closed.length ? `<details class="opportunities-archive" ontoggle="window.dispatchEvent(new Event('resize'))"><summary>${escapeHtml(pick(OPPORTUNITIES_ARCHIVE, lang))} <span class="opportunities-count">${closed.length}</span></summary>${mosaic(closed, false, null)}</details>` : ""}`;
   } else if (articles.length && topic) {
     list = heading(pick(topic.labels, lang), `${prefix}/`) + `<div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
