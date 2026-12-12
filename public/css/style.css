@@ -1724,7 +1724,10 @@ video.feed-lead-photo { background: transparent; }
 @media (max-width: 640px) { .pm-xmas-frame::after { border-width: 7px; outline-offset: -13px; } .pm-xmas-frame::before { background-size: 28px, 20px; } }
 
 /* Розділ «Можливості» (12.12.2026): кнопка в рубриках, плашка дедлайну, актуальні й завершені. */
-.practice-home > .category-nav .category-link--opportunities { --chip-bg: #e6f3f6; --chip-fg: #22697a; --chip-on: #cfe7ee; }
+/* «Можливості» виділена: помаранчевий колір бренду, щоб кидалася в очі. */
+.practice-home > .category-nav .category-link--opportunities { --chip-bg: var(--accent); --chip-fg: var(--ink); --chip-on: var(--accent-dark); font-weight: 800; }
+.practice-home > .category-nav .category-link--opportunities::before { content: "★ "; }
+.practice-home > .category-nav .category-link--opportunities:hover, .practice-home > .category-nav .category-link--opportunities.active { color: #fff; }
 .deadline-badge { margin: 8px 0 0; font-size: 12.5px; font-weight: 700; line-height: 1.35; color: #22697a; }
 .deadline-badge time, .deadline-badge-text { display: inline-block; background: #e6f3f6; border-radius: var(--radius-pill); padding: 3px 10px; }
 .deadline-badge--closed { color: var(--muted); }

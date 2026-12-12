@@ -1612,12 +1612,13 @@ function categoryNav(lang, activeTag, activeSort) {
   const allHref = `${langPrefix(lang)}/`;
   const items = [
     `<a class="category-link${!activeTag && !activeSort ? " active" : ""}" href="${allHref}">${labels.all}</a>`,
+    // «Можливості» — одразу після «Усі», виділена (рішення Андрія Яніцького, 12.12.2026).
+    `<a class="category-link category-link--opportunities${activeTag === OPPORTUNITY_TAG ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(OPPORTUNITY_TAG)}">${pick(OPPORTUNITIES_LABEL, lang)}</a>`,
     `<a class="category-link category-link--top${activeSort === "top" ? " active" : ""}" href="${langPrefix(lang)}/?sort=top">${pick(TOP_NAV_LABEL, lang)}</a>`,
     ...CATEGORIES.map((category) => {
       const query = `?tag=${encodeURIComponent(category)}`;
       return `<a class="category-link category-link--${CATEGORY_NAV_KIND[category]}${activeTag === category ? " active" : ""}" href="${langPrefix(lang)}/${query}">${labels[category]}</a>`;
-    }),
-    `<a class="category-link category-link--opportunities${activeTag === OPPORTUNITY_TAG ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(OPPORTUNITY_TAG)}">${pick(OPPORTUNITIES_LABEL, lang)}</a>`
+    })
   ];
   return `<nav class="category-nav" aria-label="${pick(CATEGORY_NAV_ARIA, lang)}">${items.join("")}</nav>`;
 }
