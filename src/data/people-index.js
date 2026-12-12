@@ -873,6 +873,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bela-bajaria",
+    "tag": "Бела Баджарія",
+    "aliases": [],
+    "name": {
+      "uk": "Бела Баджарія",
+      "en": "Bela Bajaria"
+    },
+    "role": {
+      "uk": "колишня директорка Netflix з контенту",
+      "en": "Former Chief Content Officer of Netflix"
+    },
+    "summary": {
+      "uk": "Телевізійна менеджерка, яка майже десять років працювала в Netflix і у 2023–2026 роках була директоркою компанії з контенту.",
+      "en": "Television executive who spent nearly a decade at Netflix and served as its chief content officer from 2023 to 2026."
+    }
+  },
+  {
     "slug": "bernard-shaw",
     "tag": "Бернард Шоу",
     "aliases": [],
@@ -1979,6 +1996,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "greg-peters",
+    "tag": "Грег Пітерс",
+    "aliases": [],
+    "name": {
+      "uk": "Грег Пітерс",
+      "en": "Greg Peters"
+    },
+    "role": {
+      "uk": "співгендиректор Netflix",
+      "en": "Co-CEO of Netflix"
+    },
+    "summary": {
+      "uk": "Співгендиректор Netflix, який разом із Тедом Сарандосом керує компанією з 2023 року.",
+      "en": "Netflix co-CEO who has led the company together with Ted Sarandos since 2023."
+    }
+  },
+  {
     "slug": "hulnara-abdulaieva",
     "tag": "Гульнара Абдулаєва",
     "aliases": [
@@ -2565,6 +2599,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медійна менеджерка й редакторка, виконавча директорка Центру майбутнього журналістики Tow-Knight при Вищій школі журналістики Ньюмарка Міського університету Нью-Йорка.",
       "en": "Media executive and editor, executive director of the Tow-Knight Center for Journalism Futures at the Craig Newmark Graduate School of Journalism, CUNY."
+    }
+  },
+  {
+    "slug": "jinny-howe",
+    "tag": "Джинні Гау",
+    "aliases": [],
+    "name": {
+      "uk": "Джинні Гау",
+      "en": "Jinny Howe"
+    },
+    "role": {
+      "uk": "керівниця напряму серіалів Netflix у США й Канаді",
+      "en": "Head of Scripted Series for Netflix in the US and Canada"
+    },
+    "summary": {
+      "uk": "Менеджерка Netflix, якій приписують метафору «гурманського чизбургера» — дорогого серіалу для масового глядача.",
+      "en": "Netflix executive credited with the \"gourmet cheeseburger\" metaphor for an expensively made series for a mass audience."
     }
   },
   {
@@ -4034,6 +4085,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kenya-barris",
+    "tag": "Кенья Барріс",
+    "aliases": [],
+    "name": {
+      "uk": "Кенья Барріс",
+      "en": "Kenya Barris"
+    },
+    "role": {
+      "uk": "сценарист і продюсер, творець серіалу Black-ish",
+      "en": "Screenwriter and producer, creator of Black-ish"
+    },
+    "summary": {
+      "uk": "Американський сценарист і продюсер, творець серіалу Black-ish, який 2021 року пішов із Netflix, сказавши, що сервіс «став CBS».",
+      "en": "American screenwriter and producer, creator of Black-ish, who left Netflix in 2021 saying the service had \"become CBS\"."
+    }
+  },
+  {
     "slug": "karoline-leavitt",
     "tag": "Керолайн Левітт",
     "aliases": [],
@@ -4602,6 +4670,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський режисер бойовиків, автор фільму 6 Underground, через сцену з якого суд у Флоренції стягнув відшкодування з Netflix.",
       "en": "American action-film director whose film 6 Underground led a Florence court to order damages against Netflix."
+    }
+  },
+  {
+    "slug": "michael-wayne",
+    "tag": "Майкл Вейн",
+    "aliases": [],
+    "name": {
+      "uk": "Майкл Вейн",
+      "en": "Michael Wayne"
+    },
+    "role": {
+      "uk": "дослідник медіа, Університет Еразма Роттердамського",
+      "en": "Media scholar, Erasmus University Rotterdam"
+    },
+    "summary": {
+      "uk": "Дослідник медіаіндустрії з Університету Еразма Роттердамського, який вивчає, як Netflix і інші стримінгові сервіси говорять про аудиторію, успіх і якість.",
+      "en": "Media industry scholar at Erasmus University Rotterdam who studies how Netflix and other streaming services talk about audiences, success and quality."
     }
   },
   {
@@ -5854,6 +5939,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nora-skinner",
+    "tag": "Нора Скіннер",
+    "aliases": [],
+    "name": {
+      "uk": "Нора Скіннер",
+      "en": "Nora Skinner"
+    },
+    "role": {
+      "uk": "віцепрезидентка Netflix з драматичних серіалів",
+      "en": "Vice President of Drama Series at Netflix"
+    },
+    "summary": {
+      "uk": "Телевізійна менеджерка, яку Netflix 2024 року переманив з HBO на посаду віцепрезидентки з драматичних серіалів.",
+      "en": "Television executive whom Netflix hired away from HBO in 2024 as vice president of drama series."
+    }
+  },
+  {
     "slug": "audrey-azoulay",
     "tag": "Одрі Азуле",
     "aliases": [
@@ -6602,6 +6704,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджує російську пропаганду й інформаційні війни; автор книжок «Нічого правдивого і все можливе», «Це не пропаганда» та «Як виграти інформаційну війну».",
       "en": "Researches Russian propaganda and information warfare; author of Nothing Is True and Everything Is Possible, This Is Not Propaganda and How to Win an Information War."
+    }
+  },
+  {
+    "slug": "peter-rice",
+    "tag": "Пітер Райс",
+    "aliases": [],
+    "name": {
+      "uk": "Пітер Райс",
+      "en": "Peter Rice"
+    },
+    "role": {
+      "uk": "директор Netflix з контенту",
+      "en": "Chief Content Officer of Netflix"
+    },
+    "summary": {
+      "uk": "Колишній керівник Walt Disney Television, з 26 жовтня 2026 року — директор Netflix з контенту.",
+      "en": "Former chairman of Walt Disney Television, Netflix's chief content officer since 26 October 2026."
     }
   },
   {
@@ -7851,6 +7970,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ted-sarandos",
+    "tag": "Тед Сарандос",
+    "aliases": [],
+    "name": {
+      "uk": "Тед Сарандос",
+      "en": "Ted Sarandos"
+    },
+    "role": {
+      "uk": "співгендиректор Netflix",
+      "en": "Co-CEO of Netflix"
+    },
+    "summary": {
+      "uk": "Співгендиректор Netflix, який понад десять років керував контентом компанії й запускав її власне виробництво.",
+      "en": "Netflix co-CEO who ran the company's content for more than a decade and launched its original production."
+    }
+  },
+  {
     "slug": "taylor-lorenz",
     "tag": "Тейлор Лоренц",
     "aliases": [],
@@ -8043,6 +8179,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує програмами незалежних медіа Міжнародного інституту преси (IPI), який очолює консорціум грантової програми IJ4EU для транскордонних розслідувань.",
       "en": "Heads independent media programmes at the International Press Institute (IPI), which leads the IJ4EU grant programme for cross-border investigations."
+    }
+  },
+  {
+    "slug": "todd-gitlin",
+    "tag": "Тодд Ґітлін",
+    "aliases": [],
+    "name": {
+      "uk": "Тодд Ґітлін",
+      "en": "Todd Gitlin"
+    },
+    "role": {
+      "uk": "соціолог і дослідник медіа, автор книжки Inside Prime Time",
+      "en": "Sociologist and media scholar, author of Inside Prime Time"
+    },
+    "summary": {
+      "uk": "Американський соціолог і дослідник медіа (1943–2022), чия книжка Inside Prime Time (1983) стала класикою досліджень телебачення.",
+      "en": "American sociologist and media scholar (1943–2022) whose book Inside Prime Time (1983) became a classic of television studies."
     }
   },
   {

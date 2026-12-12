@@ -1,0 +1,56 @@
+{
+  "slug": "ted-sarandos",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Тед Сарандос",
+    "en": "Ted Sarandos"
+  },
+  "sort": {
+    "uk": "Сарандос Тед",
+    "en": "Sarandos Ted"
+  },
+  "role": {
+    "uk": "співгендиректор Netflix",
+    "en": "Co-CEO of Netflix"
+  },
+  "summary": {
+    "uk": "Співгендиректор Netflix, який понад десять років керував контентом компанії й запускав її власне виробництво.",
+    "en": "Netflix co-CEO who ran the company's content for more than a decade and launched its original production."
+  },
+  "bio": {
+    "uk": "Тед Сарандос — співгендиректор Netflix (разом із Грегом Пітерсом, з 2023 року). Раніше він був директором компанії з контенту: саме тоді Netflix почав власне виробництво, купивши 2011 року права на House of Cards.\n\n2013 року пан Тед казав, що мета Netflix — стати HBO швидше, ніж HBO стане Netflix. Згодом, як показав дослідник Майкл Вейн, він став говорити про якість «з погляду глядача», а 2024 року в інтерв'ю The New York Times назвав «престижне елітне програмування» бутиковим бізнесом.",
+    "en": "Ted Sarandos is co-CEO of Netflix (together with Greg Peters, since 2023). He was previously the company's chief content officer, the period when Netflix began its original production by buying the rights to House of Cards in 2011.\n\nIn 2013, Mr Sarandos said Netflix's goal was to become HBO faster than HBO could become Netflix. Later, as researcher Michael Wayne has shown, he began to speak of quality \"from the viewer's point of view\", and in a 2024 interview with The New York Times he called \"prestige elite programming\" a boutique business."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Netflix"
+    ],
+    [
+      "Посада",
+      "співгендиректор (з 2023 року)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "Bloomberg: Netflix's new co-CEOs answer all your questions (2023)",
+      "url": "https://www.bloomberg.com/news/newsletters/2023-01-21/netflix-ceo-reed-hastings-steps-down-interview-with-greg-peters-ted-sarandos"
+    },
+    {
+      "title": "The New York Times: The Netflix chief's plan to get you to binge even more (2024)",
+      "url": "https://www.nytimes.com/2024/05/25/magazine/ted-sarandos-netflix-interview.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.nytimes.com/2022/05/28/style/ted-sarandos-netflix.html",
+    "quote": "Ted Sarandos Talks About That Stock Drop, Backing Dave Chappelle and Hollywood Schadenfreude"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

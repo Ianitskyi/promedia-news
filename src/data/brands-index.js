@@ -3175,6 +3175,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "hbo",
+    "tag": "HBO",
+    "aliases": [
+      "Home Box Office"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "США",
+    "name": {
+      "uk": "HBO",
+      "en": "HBO"
+    },
+    "type": {
+      "uk": "американський платний кабельний телеканал",
+      "en": "US premium cable network"
+    },
+    "summary": {
+      "uk": "Американський платний кабельний канал, який із 1990-х став символом «якісного телебачення» — дорогих авторських серіалів на кшталт The Sopranos.",
+      "en": "US premium cable network that since the 1990s has been a byword for \"quality television\": expensive, authored series such as The Sopranos."
+    }
+  },
+  {
     "slug": "historia",
     "tag": "Historia",
     "aliases": [],

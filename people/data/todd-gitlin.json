@@ -1,0 +1,60 @@
+{
+  "slug": "todd-gitlin",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Тодд Ґітлін",
+    "en": "Todd Gitlin"
+  },
+  "sort": {
+    "uk": "Ґітлін Тодд",
+    "en": "Gitlin Todd"
+  },
+  "role": {
+    "uk": "соціолог і дослідник медіа, автор книжки Inside Prime Time",
+    "en": "Sociologist and media scholar, author of Inside Prime Time"
+  },
+  "summary": {
+    "uk": "Американський соціолог і дослідник медіа (1943–2022), чия книжка Inside Prime Time (1983) стала класикою досліджень телебачення.",
+    "en": "American sociologist and media scholar (1943–2022) whose book Inside Prime Time (1983) became a classic of television studies."
+  },
+  "bio": {
+    "uk": "Тодд Ґітлін (1943–2022) — американський соціолог, дослідник медіа, письменник і громадський активіст. Він викладав у Каліфорнійському університеті в Берклі, Нью-Йоркському університеті, а з 2002 року — в Колумбійському університеті, де був професором журналістики й соціології та очолював докторську програму з комунікацій.\n\nЙого книжка Inside Prime Time (1983) спирається на інтерв'ю з 200 людьми, які робили американське комерційне телебачення, і пояснює, як телемережі ухвалюють рішення про програму. До неї досі звертаються дослідники телебачення, зокрема Майкл Вейн у статті про Netflix.",
+    "en": "Todd Gitlin (1943–2022) was an American sociologist, media scholar, writer and activist. He taught at the University of California, Berkeley, New York University and, from 2002, Columbia University, where he was professor of journalism and sociology and chaired the PhD programme in communications.\n\nHis book Inside Prime Time (1983) draws on interviews with 200 people who made American commercial television and explains how the networks decide what goes on air. Television scholars still turn to it, including Michael Wayne in his article on Netflix."
+  },
+  "facts": [
+    [
+      "Книжки",
+      "The Whole World Is Watching (1980); Inside Prime Time (1983)"
+    ],
+    [
+      "Університет",
+      "Колумбійський університет (з 2002 року)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "Columbia Journalism School: Remembering Professor Todd Gitlin",
+      "url": "https://journalism.columbia.edu/news/remembering-professor-todd-gitlin"
+    },
+    {
+      "title": "On the Media (WNYC): Man of the Left",
+      "url": "https://wnycstudios.org/podcasts/otm/episodes/on-the-media-legacy-todd-gitlin"
+    },
+    {
+      "title": "Columbia University, Department of Sociology: In Memoriam: Todd Gitlin, 1943-2022",
+      "url": "https://sociology.columbia.edu/node/1136"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://sociology.columbia.edu/node/1136",
+    "quote": "In Memoriam: Todd Gitlin, 1943-2022"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

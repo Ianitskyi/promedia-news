@@ -1,0 +1,48 @@
+{
+  "slug": "nora-skinner",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Нора Скіннер",
+    "en": "Nora Skinner"
+  },
+  "sort": {
+    "uk": "Скіннер Нора",
+    "en": "Skinner Nora"
+  },
+  "role": {
+    "uk": "віцепрезидентка Netflix з драматичних серіалів",
+    "en": "Vice President of Drama Series at Netflix"
+  },
+  "summary": {
+    "uk": "Телевізійна менеджерка, яку Netflix 2024 року переманив з HBO на посаду віцепрезидентки з драматичних серіалів.",
+    "en": "Television executive whom Netflix hired away from HBO in 2024 as vice president of drama series."
+  },
+  "bio": {
+    "uk": "Нора Скіннер — телевізійна менеджерка. У березні 2024 року вона перейшла з HBO до Netflix на посаду віцепрезидентки з драматичних серіалів. За повідомленням Deadline, від неї чекали «вишуканих престижних драм» для Netflix.\n\nДослідник Майкл Вейн наводить її призначення як приклад того, що Netflix, попри риторику проти престижу, не відмовився від престижних серіалів.",
+    "en": "Nora Skinner is a television executive. In March 2024 she moved from HBO to Netflix as vice president of drama series. According to Deadline, she was expected to deliver \"exquisite prestige dramas\" for Netflix.\n\nResearcher Michael Wayne cites her appointment as an example of how Netflix, despite its anti-prestige rhetoric, has not given up on prestige series."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Netflix (з 2024 року); раніше HBO"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "Deadline: HBO executive Nora Skinner joins Netflix as VP drama series (2024)",
+      "url": "https://deadline.com/2024/03/nora-skinner-netflix-vp-drama-series-hbo-1235856161/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://deadline.com/2024/03/nora-skinner-netflix-vp-drama-series-hbo-1235856161/",
+    "quote": "HBO executive Nora Skinner joins Netflix as VP drama series"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

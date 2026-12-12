@@ -1,0 +1,52 @@
+{
+  "slug": "peter-rice",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Пітер Райс",
+    "en": "Peter Rice"
+  },
+  "sort": {
+    "uk": "Райс Пітер",
+    "en": "Rice Peter"
+  },
+  "role": {
+    "uk": "директор Netflix з контенту",
+    "en": "Chief Content Officer of Netflix"
+  },
+  "summary": {
+    "uk": "Колишній керівник Walt Disney Television, з 26 жовтня 2026 року — директор Netflix з контенту.",
+    "en": "Former chairman of Walt Disney Television, Netflix's chief content officer since 26 October 2026."
+  },
+  "bio": {
+    "uk": "Пітер Райс — телевізійний і кіноменеджер. Він був президентом Fox Searchlight Pictures, згодом президентом 21st Century Fox і генеральним директором Fox Networks Group, а потім очолював Walt Disney Television.\n\nУ жовтні 2026 року Netflix оголосив, що пан Пітер з 26 жовтня стає директором компанії з контенту замість Бели Баджарії. Він відповідає за глобальний контент Netflix: серіали, фільми, прямі трансляції.",
+    "en": "Peter Rice is a television and film executive. He was president of Fox Searchlight Pictures, later president of 21st Century Fox and CEO of Fox Networks Group, and then chairman of Walt Disney Television.\n\nIn October 2026, Netflix announced that Mr Rice would become its chief content officer from 26 October, replacing Bela Bajaria. He is responsible for Netflix's global content: series, films and live events."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Netflix (з 2026 року)"
+    ],
+    [
+      "Раніше",
+      "Walt Disney Television, 21st Century Fox"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Netflix: Peter Rice Named Netflix Chief Content Officer (2026)",
+      "url": "https://about.netflix.com/en/news/peter-rice-named-netflix-chief-content-officer"
+    },
+    {
+      "title": "Advanced Television: Rice named Netflix Chief Content Officer (2026)",
+      "url": "https://www.advanced-television.com/2026/10/16/rice-named-netflix-chief-content-officer/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://about.netflix.com/en/news/peter-rice-named-netflix-chief-content-officer",
+    "quote": "Peter Rice Named Netflix Chief Content Officer"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

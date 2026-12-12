@@ -1,0 +1,52 @@
+{
+  "slug": "greg-peters",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Грег Пітерс",
+    "en": "Greg Peters"
+  },
+  "sort": {
+    "uk": "Пітерс Грег",
+    "en": "Peters Greg"
+  },
+  "role": {
+    "uk": "співгендиректор Netflix",
+    "en": "Co-CEO of Netflix"
+  },
+  "summary": {
+    "uk": "Співгендиректор Netflix, який разом із Тедом Сарандосом керує компанією з 2023 року.",
+    "en": "Netflix co-CEO who has led the company together with Ted Sarandos since 2023."
+  },
+  "bio": {
+    "uk": "Грег Пітерс — співгендиректор Netflix, разом із Тедом Сарандосом, з 2023 року.\n\nПісля угоди Netflix із реслінг-компанією WWE пан Грег говорив, що трансляції наживо додають сервісу «більше різноманіття і більше якості». Дослідник Майкл Вейн наводить це як приклад того, як керівники Netflix називають якісним будь-який новий контент.",
+    "en": "Greg Peters has been co-CEO of Netflix, together with Ted Sarandos, since 2023.\n\nAfter Netflix's deal with the wrestling company WWE, Mr Peters said live events add \"more diversity and more quality\" to the service. Researcher Michael Wayne cites this as an example of how Netflix executives call any new content quality."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Netflix"
+    ],
+    [
+      "Посада",
+      "співгендиректор (з 2023 року)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "Bloomberg: Netflix's new co-CEOs answer all your questions (2023)",
+      "url": "https://www.bloomberg.com/news/newsletters/2023-01-21/netflix-ceo-reed-hastings-steps-down-interview-with-greg-peters-ted-sarandos"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://journals.sagepub.com/doi/10.1177/01634437261514357",
+    "quote": "co-CEO Greg Peters explicitly links a greater breadth of content with increasing quality"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

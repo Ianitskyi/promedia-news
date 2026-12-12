@@ -1,0 +1,52 @@
+{
+  "slug": "jinny-howe",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Джинні Гау",
+    "en": "Jinny Howe"
+  },
+  "sort": {
+    "uk": "Гау Джинні",
+    "en": "Howe Jinny"
+  },
+  "role": {
+    "uk": "керівниця напряму серіалів Netflix у США й Канаді",
+    "en": "Head of Scripted Series for Netflix in the US and Canada"
+  },
+  "summary": {
+    "uk": "Менеджерка Netflix, якій приписують метафору «гурманського чизбургера» — дорогого серіалу для масового глядача.",
+    "en": "Netflix executive credited with the \"gourmet cheeseburger\" metaphor for an expensively made series for a mass audience."
+  },
+  "bio": {
+    "uk": "Джинні Гау — керівниця напряму серіалів Netflix у США й Канаді. За даними журналу The New Yorker, саме вона називає ідеальні серіали Netflix на кшталт Bridgerton «гурманськими чизбургерами»: дорого знятими, але розрахованими на масову, а не елітну аудиторію.\n\nДослідник Майкл Вейн вважає цю метафору ключовою для того, як Netflix з 2023 року описує свій ідеальний контент.",
+    "en": "Jinny Howe is head of scripted series for Netflix in the US and Canada. According to The New Yorker, she is the one who calls ideal Netflix series such as Bridgerton \"gourmet cheeseburgers\": expensively made but aimed at a mass rather than an elite audience.\n\nResearcher Michael Wayne sees the metaphor as central to how Netflix has described its ideal content since 2023."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Netflix"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "IndieWire: Netflix TV leader Bela Bajaria's secret to success (2023)",
+      "url": "https://www.indiewire.com/features/general/netflix-bela-bajaria-intellectual-1234797453/"
+    },
+    {
+      "title": "The New Yorker: How much more Netflix can the world absorb? (2023)",
+      "url": "https://www.newyorker.com/magazine/2023/01/16/how-much-more-netflix-can-the-world-absorb-bela-bajaria"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.yahoo.com/entertainment/netflix-tv-leader-bela-bajaria-183047392.html",
+    "quote": "such as “Bridgerton,” which her vice president Jinny Howe refers to as “gourmet cheeseburgers.”"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

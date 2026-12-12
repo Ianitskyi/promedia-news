@@ -1,0 +1,64 @@
+{
+  "slug": "bela-bajaria",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Бела Баджарія",
+    "en": "Bela Bajaria"
+  },
+  "sort": {
+    "uk": "Баджарія Бела",
+    "en": "Bajaria Bela"
+  },
+  "role": {
+    "uk": "колишня директорка Netflix з контенту",
+    "en": "Former Chief Content Officer of Netflix"
+  },
+  "summary": {
+    "uk": "Телевізійна менеджерка, яка майже десять років працювала в Netflix і у 2023–2026 роках була директоркою компанії з контенту.",
+    "en": "Television executive who spent nearly a decade at Netflix and served as its chief content officer from 2023 to 2026."
+  },
+  "bio": {
+    "uk": "Бела Баджарія — американська телевізійна менеджерка. До Netflix вона очолювала Universal Television. У Netflix прийшла 2016 року, 2020-го стала керівницею глобального телебачення, а в січні 2023 року — директоркою компанії з контенту. Під її керівництвом виходили, зокрема, Squid Game і Bridgerton.\n\nУ жовтні 2026 року Netflix оголосив, що пані Бела залишає компанію, а директором з контенту стає Пітер Райс.\n\nПані Бела відома тезою, що якість — це те, що полюблять глядачі. 2025 року вона заявила, що «ніхто не знає, що таке престижне телебачення», і водночас наголошувала на кількості номінацій Netflix на «Еммі» та «Золотий глобус».",
+    "en": "Bela Bajaria is an American television executive. Before Netflix, she headed Universal Television. She joined Netflix in 2016, became head of global TV in 2020 and chief content officer in January 2023. Shows released under her leadership include Squid Game and Bridgerton.\n\nIn October 2026, Netflix announced that Ms Bajaria was leaving the company and that Peter Rice would become chief content officer.\n\nMs Bajaria is known for the view that quality is what audiences will love. In 2025 she said that \"nobody knows what prestige TV actually is\", while also stressing Netflix's number of Emmy and Golden Globe nominations."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Netflix (2016–2026)"
+    ],
+    [
+      "Посада",
+      "директорка з контенту (2023–2026)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "Deadline: Netflix still makes \"Prestige TV\", insists Bela Bajaria (2025)",
+      "url": "https://deadline.com/2025/01/netflix-prestige-tv-bela-bajaria-1236272403/"
+    },
+    {
+      "title": "Netflix: Peter Rice Named Netflix Chief Content Officer (2026)",
+      "url": "https://about.netflix.com/en/news/peter-rice-named-netflix-chief-content-officer"
+    },
+    {
+      "title": "exchange4media: Netflix names Peter Rice chief content officer as Bela Bajaria exits after decade (2026)",
+      "url": "https://www.exchange4media.com/people-movement-news/netflix-names-peter-rice-chief-content-officer-as-bela-bajaria-exits-after-decade-159204.html"
+    },
+    {
+      "title": "Deadline: Netflix shakeup: Cindy Holland exits as Bela Bajaria is named global head of TV (2020)",
+      "url": "https://deadline.com/2020/09/netflix-shakeup-cindy-holland-exits-bela-bajaria-named-global-head-of-tv-1234573225/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://deadline.com/2025/01/netflix-prestige-tv-bela-bajaria-1236272403/",
+    "quote": "his Chief Content Officer Bela Bajaria wants you to know that Netflix is still in the prestige TV space"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "michael-wayne",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "expert",
+  "name": {
+    "uk": "Майкл Вейн",
+    "en": "Michael Wayne"
+  },
+  "sort": {
+    "uk": "Вейн Майкл",
+    "en": "Wayne Michael"
+  },
+  "role": {
+    "uk": "дослідник медіа, Університет Еразма Роттердамського",
+    "en": "Media scholar, Erasmus University Rotterdam"
+  },
+  "summary": {
+    "uk": "Дослідник медіаіндустрії з Університету Еразма Роттердамського, який вивчає, як Netflix і інші стримінгові сервіси говорять про аудиторію, успіх і якість.",
+    "en": "Media industry scholar at Erasmus University Rotterdam who studies how Netflix and other streaming services talk about audiences, success and quality."
+  },
+  "bio": {
+    "uk": "Майкл Вейн — дослідник кафедри медіа та комунікації Університету Еразма Роттердамського (Нідерланди). Він вивчає індустрію стримінгу з позицій медіаіндустріальних досліджень: як керівники Netflix та інших сервісів пояснюють свої рішення, говорять про аудиторію, успіх і глобальні серіали.\n\n2026 року в журналі Media, Culture & Society вийшла його стаття про те, як керівники Netflix за 15 років відійшли від ідеї «якісного телебачення» в дусі HBO до риторики проти престижу. Раніше він писав про дані Netflix про аудиторію, «культурну автентичність» глобальних серіалів компанії та нішеві стримінгові сервіси.",
+    "en": "Michael Wayne is a researcher at the Department of Media and Communication of Erasmus University Rotterdam (the Netherlands). He studies the streaming industry from a media industry studies perspective: how executives at Netflix and other services explain their decisions and talk about audiences, success and global series.\n\nIn 2026, Media, Culture & Society published his article on how Netflix executives moved over 15 years from HBO-style \"quality television\" to anti-prestige rhetoric. He has previously written about Netflix audience data, the \"cultural authenticity\" of the company's global series and niche streaming services."
+  },
+  "facts": [
+    [
+      "Установа",
+      "Університет Еразма Роттердамського"
+    ],
+    [
+      "Тема",
+      "стримінг, Netflix, медіаіндустрія"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "Michael L. Wayne — Curriculum Vitae (Erasmus University Rotterdam)",
+      "url": "https://eur.academia.edu/MichaelWayne/CurriculumVitae"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://journals.sagepub.com/doi/10.1177/01634437261514357",
+    "quote": "Michael L. Wayne"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

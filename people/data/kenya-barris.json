@@ -1,0 +1,48 @@
+{
+  "slug": "kenya-barris",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Кенья Барріс",
+    "en": "Kenya Barris"
+  },
+  "sort": {
+    "uk": "Барріс Кенья",
+    "en": "Barris Kenya"
+  },
+  "role": {
+    "uk": "сценарист і продюсер, творець серіалу Black-ish",
+    "en": "Screenwriter and producer, creator of Black-ish"
+  },
+  "summary": {
+    "uk": "Американський сценарист і продюсер, творець серіалу Black-ish, який 2021 року пішов із Netflix, сказавши, що сервіс «став CBS».",
+    "en": "American screenwriter and producer, creator of Black-ish, who left Netflix in 2021 saying the service had \"become CBS\"."
+  },
+  "bio": {
+    "uk": "Кенья Барріс — американський сценарист і продюсер, творець серіалу Black-ish. Він підписав із Netflix угоду на 100 мільйонів доларів, але менш ніж за три роки пішов зі стримінгу, щоб запустити BET Studios.\n\nПояснюючи своє рішення виданню The Hollywood Reporter, пан Кенья сказав, що хоче робити сміливіші й інтелектуальніші речі, а Netflix хоче чогось посередині: «Netflix став CBS».",
+    "en": "Kenya Barris is an American screenwriter and producer, creator of Black-ish. He signed a 100-million-dollar deal with Netflix but left the streamer less than three years later to launch BET Studios.\n\nExplaining his decision to The Hollywood Reporter, Mr Barris said he wanted to do edgier, more highbrow things while Netflix wanted something down the middle: \"Netflix became CBS.\""
+  },
+  "facts": [
+    [
+      "Відомий за",
+      "Black-ish"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    },
+    {
+      "title": "The Hollywood Reporter: Kenya Barris on why he left his $100M Netflix deal to launch BET Studios (2021)",
+      "url": "https://www.hollywoodreporter.com/tv/tv-features/kenya-barris-studio-netflix-1234971965/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.hollywoodreporter.com/tv/tv-features/kenya-barris-studio-netflix-1234971965/",
+    "quote": "Kenya Barris on Why He Left His $100M Netflix Deal to Launch BET Studios"
+  },
+  "updated": "2026-12-12",
+  "aliases": []
+}

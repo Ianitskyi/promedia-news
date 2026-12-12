@@ -1,0 +1,51 @@
+{
+  "slug": "hbo",
+  "group": "intl",
+  "country": "США",
+  "kind": "tv",
+  "name": {
+    "uk": "HBO",
+    "en": "HBO"
+  },
+  "sort": {
+    "uk": "HBO",
+    "en": "HBO"
+  },
+  "aliases": [
+    "Home Box Office"
+  ],
+  "type": {
+    "uk": "американський платний кабельний телеканал",
+    "en": "US premium cable network"
+  },
+  "summary": {
+    "uk": "Американський платний кабельний канал, який із 1990-х став символом «якісного телебачення» — дорогих авторських серіалів на кшталт The Sopranos.",
+    "en": "US premium cable network that since the 1990s has been a byword for \"quality television\": expensive, authored series such as The Sopranos."
+  },
+  "bio": {
+    "uk": "HBO — американський кабельний телеканал, який живе з передплати, а не з реклами. Через це рейтинги для нього важили менше, ніж схвальні рецензії й розмови в індустрії. 1996 року канал запустив гасло «Це не телебачення» і почав робити дорогі, сміливі авторські драми, зокрема The Sopranos. Так HBO став синонімом «якісного телебачення».\n\nНа початку власного виробництва Netflix прямо заявляв, що хоче «стати HBO швидше, ніж HBO стане Netflix», але згодом відмовився від цієї мети, показав дослідник Майкл Вейн.",
+    "en": "HBO is a US cable network funded by subscriptions rather than advertising, so ratings mattered less to it than critical acclaim and industry buzz. In 1996 it launched the slogan \"It's Not TV\" and began making expensive, bold, authored dramas such as The Sopranos, becoming a byword for \"quality television\".\n\nIn the early days of its original production, Netflix openly said it wanted to \"become HBO faster than HBO can become us\", but later abandoned that goal, researcher Michael Wayne has shown."
+  },
+  "facts": [
+    [
+      "Гасло",
+      "It's Not TV (з 1996 року)"
+    ],
+    [
+      "Відомі серіали",
+      "The Sopranos"
+    ]
+  ],
+  "website": "https://www.hbo.com",
+  "wiki": [
+    "en:HBO",
+    "uk:HBO"
+  ],
+  "sources": [
+    {
+      "title": "Michael L. Wayne. Netflix, quality television, and the emergence of anti-prestige streaming discourse. Media, Culture & Society, 2026",
+      "url": "https://doi.org/10.1177/01634437261514357"
+    }
+  ],
+  "updated": "2026-12-12"
+}
