@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261213s3";
+const ASSET_V = "20261213s4";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1660,6 +1660,19 @@ function supportFinder(lang, part) {
     <script defer src="/js/promedia-support-finder.js?v=${ASSET_V}"></script>`;
 }
 
+// «Куди ще звернутися» під новиною-можливістю (рішення Андрія Яніцького, 13.12.2026): 2–3 організації
+// з довідника (public/data/support-orgs.json) з тими самими потребами, що й можливість (за її тегами).
+// Заповнює public/js/promedia-support-related.js. Поки лише українською.
+function supportRelated(article, tags, lang) {
+  if (lang !== "uk" || !tags.some(t => ["можливості", "анонс"].includes(String(t).trim().toLocaleLowerCase("uk")))) return "";
+  return `<section class="support-related" id="pm-support-related" data-needs="${escapeHtml(supportNeedsFor(article).join(" "))}" hidden>
+    <h2>Куди ще звернутися</h2>
+    <div class="sf-orgs"></div>
+    <p class="support-related-more"><a href="/?tag=${encodeURIComponent("Можливості")}">Усі можливості й організації за вашими потребами →</a></p>
+  </section>
+  <script defer src="/js/promedia-support-related.js?v=${ASSET_V}"></script>`;
+}
+
 // Рубрики у фільтрі на головній. «Новини» й «Статті» окремими вкладками не показуємо —
 // досить «Усі» та «Ексклюзив» (рішення Андрія Яніцького, 12.12.2026). Самі теги лишаються.
 const NAV_CATEGORIES = ["Ексклюзив", "Пресреліз"];
@@ -2211,6 +2224,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
+  ${supportRelated(article, tags, lang)}
   ${followBlock(lang, "article-end")}
   ${newsletterSlot(lang, "article-end")}
   ${peopleBox(tags, lang)}
