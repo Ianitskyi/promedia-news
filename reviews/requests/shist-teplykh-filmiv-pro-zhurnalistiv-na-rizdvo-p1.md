@@ -4,6 +4,8 @@ pass: 1
 slug: shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo
 sources:
   - https://www.tcm.com/articles/12743/christmas-in-connecticut-1945
+  - https://atlasobscura.com/articles/the-real-women-behind-christmas-in-connecticut
+  - https://www.poynter.org/business-work/2017/10-reasons-why-a-christmas-prince-gets-journalism-totally-wrong/
 ---
 ProMedia добрало шість різдвяних фільмів, герої яких працюють у газетах, журналах, на радіо й телебаченні, — для спокійного родинного перегляду на свята.
 
