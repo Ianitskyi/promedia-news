@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261212op";
+const ASSET_V = "20261212o2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -48,7 +48,7 @@ const OG_LOCALE = { uk: "uk_UA", en: "en_US", crh: "crh_UA", de: "de_DE", pl: "p
 const HTML_LOCALE_LABEL = { uk: "Мова / Language", en: "Мова / Language", crh: "Til / Language", de: "Sprache / Language", pl: "Język / Language", fr: "Langue / Language" };
 const LANG_BUTTON_LABEL = { uk: "UA", en: "EN", crh: "QT", de: "DE", pl: "PL", fr: "FR" };
 // «Анонс» об'єднано з «Можливостями» (рішення Андрія Яніцького, 12.12.2026): кнопка «Можливості» стоїть окремо, після «Усі».
-const CATEGORIES = ["Ексклюзив", "Новини", "Статті", "Пресреліз"];
+const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пресреліз"];
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
@@ -1877,10 +1877,9 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     const grid = items => `<div class="article-grid opportunities-grid">${items.map(a => `<div class="mosaic-cell">${articleCard(a, lang, baseUrl, "visual", false)}</div>`).join("")}</div>`;
     list = `<section class="opportunities">
       ${heading(pick(OPPORTUNITIES_LABEL, lang), null)}
-      <p class="opportunities-intro">${escapeHtml(pick(OPPORTUNITIES_INTRO, lang))}</p>
       <h3 class="opportunities-subheading">${escapeHtml(pick(OPPORTUNITIES_OPEN, lang))}</h3>
       ${open.length ? grid(open) : `<p class="empty-state">${escapeHtml(pick(OPPORTUNITIES_NONE_OPEN, lang))}</p>`}
-      ${closed.length ? `<h3 class="opportunities-subheading opportunities-subheading--closed">${escapeHtml(pick(OPPORTUNITIES_CLOSED, lang))}</h3><div class="opportunities-closed">${grid(closed)}</div>` : ""}
+      ${closed.length ? `<details class="opportunities-closed"><summary class="opportunities-subheading opportunities-subheading--closed">${escapeHtml(pick(OPPORTUNITIES_CLOSED, lang))} <span class="opportunities-count">${closed.length}</span></summary>${grid(closed)}</details>` : ""}
     </section>`;
   } else if (articles.length && topic) {
     list = heading(pick(topic.labels, lang), `${prefix}/`) + `<div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
@@ -1916,7 +1915,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     ${list}
     ${!filtered && articles.length ? `<p class="archive-link"><a href="${prefix}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a></p>` : ""}
   </main>${!filtered && articles.length ? mosaicPromoTemplates(lang) : ""}<script defer src="/js/promedia-mosaic.js?v=${ASSET_V}"></script><script defer src="/js/promedia-feed-more.js?v=${ASSET_V}"></script>`;
-  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: copy.intro,
+  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro,
     url: `${baseUrl}${prefix}/${activeTag ? `?tag=${encodeURIComponent(activeTag)}` : topic ? `?topic=${topic.id}` : activeSort === "top" ? "?sort=top" : ""}`, lang, bodyHtml });
 }
 

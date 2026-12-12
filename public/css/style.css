@@ -1726,7 +1726,6 @@ video.feed-lead-photo { background: transparent; }
 /* Розділ «Можливості» (12.12.2026): кнопка в рубриках, плашка дедлайну, актуальні й завершені. */
 /* «Можливості» виділена: помаранчевий колір бренду, щоб кидалася в очі. */
 .practice-home > .category-nav .category-link--opportunities { --chip-bg: var(--accent); --chip-fg: var(--ink); --chip-on: var(--accent-dark); font-weight: 800; }
-.practice-home > .category-nav .category-link--opportunities::before { content: "★ "; }
 .practice-home > .category-nav .category-link--opportunities:hover, .practice-home > .category-nav .category-link--opportunities.active { color: #fff; }
 .deadline-badge { margin: 8px 0 0; font-size: 12.5px; font-weight: 700; line-height: 1.35; color: #22697a; }
 .deadline-badge time, .deadline-badge-text { display: inline-block; background: #e6f3f6; border-radius: var(--radius-pill); padding: 3px 10px; }
@@ -1735,7 +1734,13 @@ video.feed-lead-photo { background: transparent; }
 .article-page .deadline-badge { font-size: 14px; margin: 0 0 8px; }
 .opportunities-intro { color: var(--muted); font-size: 15px; margin: 6px 0 18px; max-width: 720px; }
 .opportunities-subheading { font-family: var(--serif); font-size: 18px; color: var(--ink); margin: 22px 0 12px; }
-.opportunities-subheading--closed { color: var(--muted); margin-top: 40px; }
+.opportunities-subheading--closed { color: var(--muted); }
 .opportunities-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; }
+.opportunities-closed { margin-top: 40px; }
+.opportunities-closed > summary { cursor: pointer; list-style: none; display: inline-flex; align-items: center; gap: 8px; margin: 0 0 12px; }
+.opportunities-closed > summary::-webkit-details-marker { display: none; }
+.opportunities-closed > summary::after { content: "▾"; font-size: 14px; transition: transform .2s; }
+.opportunities-closed[open] > summary::after { transform: rotate(180deg); }
+.opportunities-count { font-size: 13px; font-weight: 700; background: #efeff4; border-radius: var(--radius-pill); padding: 1px 9px; }
 .opportunities-closed .article-card { opacity: .72; }
 .opportunities-closed .article-card:hover { opacity: 1; }
