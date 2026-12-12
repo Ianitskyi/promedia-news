@@ -3,7 +3,13 @@
 // «Незалежна перевірка»). Рецензент — ChatGPT через Worker (/api/editorial-review).
 //
 //   node scripts/editorial-review.mjs <draft.md> --slug <slug> --kind news|article --pass <N> \
-//        [--sources url1,url2] [--wait 900]
+//        [--sources url1,url2] [--source-texts file1.txt,file2.txt] [--no-fetch] [--dry] [--wait 900]
+//
+// Тексти джерел (рішення Андрія Яніцького, 12.12.2026, «варіант 2»): щоб рецензент звіряв факти з
+// першоджерелами, а не витрачав платні вебпошуки, скрипт сам завантажує сторінки з --sources і
+// додає їхній текст у кінець запиту (розділ «ТЕКСТИ ДЖЕРЕЛ ДЛЯ ЗВІРКИ»). Сторінки, які не віддаються
+// автоматично (The Guardian, PDF, стенограми відео), Claude зберігає у файли й передає через
+// --source-texts (перший рядок файлу може бути «URL: …»). --no-fetch вимикає завантаження.
 //
 // Що робить:
 //   1. кладе текст у reviews/requests/<slug>-p<N>.md (з шапкою kind/pass/sources), комітить і пушить;
@@ -14,6 +20,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { renderReviewMd } from "./lib/review-format.mjs";
+import { sourceTextsSection } from "./lib/source-texts.mjs";
 
 const API = process.env.PROMEDIA_REVIEW_API || "https://news.promedia.report/api/editorial-review";
 const args = process.argv.slice(2);
@@ -24,6 +31,8 @@ const kind = opt("kind", "news");
 const pass = Number(opt("pass", "1"));
 const sources = opt("sources").split(",").map(s => s.trim()).filter(Boolean);
 const waitSec = Number(opt("wait", "900"));
+const sourceTextFiles = opt("source-texts").split(",").map(s => s.trim()).filter(Boolean);
+const noFetch = args.includes("--no-fetch");
 
 if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].includes(kind) || !(pass >= 1)) {
   console.error("Usage: editorial-review.mjs <draft.md> --slug <slug> --kind news|article --pass <N> [--sources a,b]");
@@ -49,7 +58,10 @@ mkdirSync("reviews/requests", { recursive: true });
 mkdirSync("reviews/results", { recursive: true });
 const header = ["---", `kind: ${kind}`, `pass: ${pass}`, `slug: ${slug}`, "sources:",
   ...sources.map(s => `  - ${s}`), "---", ""].join("\n");
-writeFileSync(reqPath, header + readFileSync(draft, "utf8"));
+const requestText = header + readFileSync(draft, "utf8") +
+  await sourceTextsSection({ sources, files: sourceTextFiles, fetchPages: !noFetch });
+if (args.includes("--dry")) { console.log(requestText); process.exit(0); }  // лише показати запит, нічого не надсилати
+writeFileSync(reqPath, requestText);
 commitPush(`Перевірка тексту: ${slug}, прохід ${pass}`, [reqPath]);
 const commit = git("rev-parse", "HEAD");
 
