@@ -14,6 +14,7 @@ import {readFileSync, readdirSync, writeFileSync, mkdtempSync, existsSync} from 
 import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {resolvePinUntil} from '../src/lib/pinning.js';
+import {resolveDeadline} from '../src/lib/opportunities.js';
 import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
@@ -553,9 +554,9 @@ for (const f of files) {
       ${hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? `title_en = ${q(a.titleEn)}, excerpt_en = ${q(a.excerptEn)},` : ''}
       ${hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? `title_crh = ${q(a.titleCrh)}, excerpt_crh = ${q(a.excerptCrh)},` : ''}
       body_md = ${q(a.bodyMd)},
-      ${a.titleDe ? `title_de = ${q(a.titleDe)}, excerpt_de = ${q(a.excerptDe || '')}, de_translated_at = ${q(updatedAt)},` : ''}
-      ${a.titlePl ? `title_pl = ${q(a.titlePl)}, excerpt_pl = ${q(a.excerptPl || '')}, pl_translated_at = ${q(updatedAt)},` : ''}
-      ${a.titleFr ? `title_fr = ${q(a.titleFr)}, excerpt_fr = ${q(a.excerptFr || '')}, fr_translated_at = ${q(updatedAt)},` : ''}
+      ${a.titleDe ? `title_de = ${q(a.titleDe)}, ${a.excerptDe ? `excerpt_de = ${q(a.excerptDe)},` : ''} de_translated_at = ${q(updatedAt)},` : ''}
+      ${a.titlePl ? `title_pl = ${q(a.titlePl)}, ${a.excerptPl ? `excerpt_pl = ${q(a.excerptPl)},` : ''} pl_translated_at = ${q(updatedAt)},` : ''}
+      ${a.titleFr ? `title_fr = ${q(a.titleFr)}, ${a.excerptFr ? `excerpt_fr = ${q(a.excerptFr)},` : ''} fr_translated_at = ${q(updatedAt)},` : ''}
       tags = ${q(JSON.stringify(a.tags || []))},
       ${Array.isArray(a.relatedMediaIds) && a.relatedMediaIds.length ? `related_media_ids = ${q(JSON.stringify(a.relatedMediaIds))},` : ''}
       is_important = ${a.isImportant === undefined ? 'is_important' : (a.isImportant ? 1 : 0)},
@@ -697,6 +698,31 @@ function applyRelatedMedia(existingOnly) {
   }
 }
 applyRelatedMedia(false);
+
+// Дедлайни можливостей (розділ «Можливості», рішення Андрія Яніцького 12.12.2026): поле "deadline" у JSON →
+// articles.deadline_at (UTC). Це службове поле (порядок у розділі й плашка «Дедлайн … · лишилося N днів»),
+// у відбиток погодження не входить, тож синхронізується на кожному запуску без нової ревізії.
+// "deadline": null — прибрати дедлайн. Без поля — не чіпаємо.
+{
+  const stmts = [];
+  for (const f of files) {
+    let a; try { a = JSON.parse(readFileSync(join(DIR, f), 'utf8')); } catch { continue; }
+    if (!a.slug || !('deadline' in a)) continue;
+    let at = null;
+    if (a.deadline !== null) {
+      const r = resolveDeadline(a.deadline);
+      if (r.error) { console.log(`::error::${a.slug}: ${r.error}`); process.exitCode = 1; continue; }
+      at = r.at;
+    }
+    stmts.push(`UPDATE articles SET deadline_at = ${q(at)} WHERE slug = ${q(a.slug)} AND deadline_at IS NOT ${q(at)};`);
+  }
+  if (stmts.length) {
+    const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'deadlines.sql');
+    writeFileSync(sqlFile, stmts.join('\n'));
+    d1(sqlFile, true);
+    console.log(`Deadlines synced: ${stmts.length}`);
+  }
+}
 
 // Позначки для вже опублікованих новин (зокрема з адмінки), без зміни тексту:
 // content/article-flags.json — { "slug": { "isImportant": true } }. «Важлива новина» = помаранчевий

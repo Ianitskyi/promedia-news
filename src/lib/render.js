@@ -4,9 +4,10 @@ import { normalizePolish, normalizeFrench } from "./translateLang.js";
 import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
+import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261204cc";
+const ASSET_V = "20261212op";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1534,7 +1535,16 @@ function listenPlayer(article, lang) {
 function articleMeta(article, lang, now = Date.now(), timeMode = "feed") {
   let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}
   const series = seriesBadge(tags, lang);
-  return `<div class="article-meta"><p class="article-date">${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
+  return `${deadlineBadge(article, lang, now)}<div class="article-meta"><p class="article-date">${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
+}
+
+// Плашка дедлайну можливості (розділ «Можливості», 12.12.2026): «Дедлайн 1 січня · лишилося 20 днів».
+function deadlineBadge(article, lang, now = Date.now()) {
+  if (!article.deadline_at) return "";
+  const text = deadlineBadgeText(article.deadline_at, lang, new Date(now));
+  if (!text) return "";
+  const rolling = article.deadline_at === "rolling";
+  return `<p class="deadline-badge${!rolling && isExpired(article.deadline_at, new Date(now)) ? " deadline-badge--closed" : ""}">${rolling ? `<span class="deadline-badge-text">${escapeHtml(text)}</span>` : `<time datetime="${escapeHtml(article.deadline_at)}">${escapeHtml(text)}</time>`}</p>`;
 }
 
 function articleViews(article, lang, now = Date.now()) {
@@ -1580,6 +1590,21 @@ const CATEGORY_NAV_LABELS = {
   "Анонс": { uk: "Анонси", en: "Announcements", crh: "İlânlar", de: "Ankündigungen", pl: "Zapowiedzi", fr: "Annonces" }
 };
 
+// Той самий тег, що й OPPORTUNITY_TAG у ./opportunities.js (тут окремо, бо тести підставляють render.js без імпортів).
+const OPPORTUNITY_TAG = "Можливості";
+const OPPORTUNITIES_LABEL = { uk: "Можливості", en: "Opportunities", crh: "İmkânlar", de: "Chancen", pl: "Możliwości", fr: "Opportunités" };
+const OPPORTUNITIES_INTRO = {
+  uk: "Гранти, стипендії, тренінги, конкурси й премії для журналістів і медіа. Угорі — ті, де дедлайн найближчий.",
+  en: "Grants, fellowships, trainings, contests and awards for journalists and media. The nearest deadlines come first.",
+  crh: "Jurnalistler ve mediya içün grantlar, stipendiyalar, treningler, yarışlar ve mukâfatlar. Eñ yaqın soñ müddetler — yuqarıda.",
+  de: "Förderungen, Stipendien, Trainings, Wettbewerbe und Preise für Journalistinnen, Journalisten und Medien. Die nächsten Fristen stehen oben.",
+  pl: "Granty, stypendia, szkolenia, konkursy i nagrody dla dziennikarzy i mediów. Na górze — najbliższe terminy.",
+  fr: "Subventions, bourses, formations, concours et prix pour journalistes et médias. Les dates limites les plus proches en premier."
+};
+const OPPORTUNITIES_OPEN = { uk: "Актуальні", en: "Open now", crh: "Aktual", de: "Offen", pl: "Aktualne", fr: "En cours" };
+const OPPORTUNITIES_CLOSED = { uk: "Завершені", en: "Closed", crh: "Tamamlanğanlar", de: "Abgelaufen", pl: "Zakończone", fr: "Clôturées" };
+const OPPORTUNITIES_NONE_OPEN = { uk: "Зараз відкритих можливостей немає — нові з'являються щотижня.", en: "No open opportunities right now — new ones appear every week.", crh: "Şimdi açıq imkânlar yoq — yañıları er afta peyda ola.", de: "Gerade keine offenen Ausschreibungen — jede Woche kommen neue hinzu.", pl: "Teraz nie ma otwartych możliwości — nowe pojawiają się co tydzień.", fr: "Aucune opportunité ouverte pour l’instant — de nouvelles arrivent chaque semaine." };
+
 const TOP_NAV_LABEL = { uk: "Топ", en: "Top", crh: "Top", de: "Top", pl: "Top", fr: "Top" };
 
 function categoryNav(lang, activeTag, activeSort) {
@@ -1591,7 +1616,8 @@ function categoryNav(lang, activeTag, activeSort) {
     ...CATEGORIES.map((category) => {
       const query = `?tag=${encodeURIComponent(category)}`;
       return `<a class="category-link category-link--${CATEGORY_NAV_KIND[category]}${activeTag === category ? " active" : ""}" href="${langPrefix(lang)}/${query}">${labels[category]}</a>`;
-    })
+    }),
+    `<a class="category-link category-link--opportunities${activeTag === OPPORTUNITY_TAG ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(OPPORTUNITY_TAG)}">${pick(OPPORTUNITIES_LABEL, lang)}</a>`
   ];
   return `<nav class="category-nav" aria-label="${pick(CATEGORY_NAV_ARIA, lang)}">${items.join("")}</nav>`;
 }
@@ -1841,7 +1867,18 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     if (withPromo) cells.splice(Math.min(6, cells.length), 0, `<div class="mosaic-cell mosaic-cell--promo">${projectPromo(lang, "atlas", "home-mosaic")}</div>`);
     return cells.length ? `<div class="article-grid restored-feed">${cells.join("")}</div>` : "";
   };
-  if (articles.length && topic) {
+  if (activeTag === OPPORTUNITY_TAG) {
+    // Розділ «Можливості»: за дедлайном, а не за датою публікації; завершені — окремим блоком унизу.
+    const { open, closed } = splitOpportunities(articles);
+    const grid = items => `<div class="article-grid opportunities-grid">${items.map(a => `<div class="mosaic-cell">${articleCard(a, lang, baseUrl, "visual", false)}</div>`).join("")}</div>`;
+    list = `<section class="opportunities">
+      ${heading(pick(OPPORTUNITIES_LABEL, lang), null)}
+      <p class="opportunities-intro">${escapeHtml(pick(OPPORTUNITIES_INTRO, lang))}</p>
+      <h3 class="opportunities-subheading">${escapeHtml(pick(OPPORTUNITIES_OPEN, lang))}</h3>
+      ${open.length ? grid(open) : `<p class="empty-state">${escapeHtml(pick(OPPORTUNITIES_NONE_OPEN, lang))}</p>`}
+      ${closed.length ? `<h3 class="opportunities-subheading opportunities-subheading--closed">${escapeHtml(pick(OPPORTUNITIES_CLOSED, lang))}</h3><div class="opportunities-closed">${grid(closed)}</div>` : ""}
+    </section>`;
+  } else if (articles.length && topic) {
     list = heading(pick(topic.labels, lang), `${prefix}/`) + `<div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
   } else if (articles.length) {
     // Усі вкладки — як на promedia.report: головна новина з великим фото, поруч 5 наступних

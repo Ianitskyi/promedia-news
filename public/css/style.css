@@ -1722,3 +1722,17 @@ video.feed-lead-photo { background: transparent; }
 .pm-xmas-frame--article { border-radius: var(--radius-md); overflow: hidden; margin: 12px 0 20px; }
 .pm-xmas-frame--article .article-cover { margin: 0; display: block; border-radius: 0; }
 @media (max-width: 640px) { .pm-xmas-frame::after { border-width: 7px; outline-offset: -13px; } .pm-xmas-frame::before { background-size: 28px, 20px; } }
+
+/* Розділ «Можливості» (12.12.2026): кнопка в рубриках, плашка дедлайну, актуальні й завершені. */
+.practice-home > .category-nav .category-link--opportunities { --chip-bg: #e6f3f6; --chip-fg: #22697a; --chip-on: #cfe7ee; }
+.deadline-badge { margin: 8px 0 0; font-size: 12.5px; font-weight: 700; line-height: 1.35; color: #22697a; }
+.deadline-badge time, .deadline-badge-text { display: inline-block; background: #e6f3f6; border-radius: var(--radius-pill); padding: 3px 10px; }
+.deadline-badge--closed { color: var(--muted); }
+.deadline-badge--closed time, .deadline-badge--closed .deadline-badge-text { background: #efeff4; }
+.article-page .deadline-badge { font-size: 14px; margin: 0 0 8px; }
+.opportunities-intro { color: var(--muted); font-size: 15px; margin: 6px 0 18px; max-width: 720px; }
+.opportunities-subheading { font-family: var(--serif); font-size: 18px; color: var(--ink); margin: 22px 0 12px; }
+.opportunities-subheading--closed { color: var(--muted); margin-top: 40px; }
+.opportunities-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 22px; }
+.opportunities-closed .article-card { opacity: .72; }
+.opportunities-closed .article-card:hover { opacity: 1; }

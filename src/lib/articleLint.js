@@ -13,6 +13,7 @@
 //
 // Модуль спільний: Worker (сторінка перегляду) і Node (scripts/lint-article.mjs, publish-articles).
 
+import { isOpportunity, resolveDeadline, titleHasDeadline, expectedTitleSuffix } from "./opportunities.js";
 import { hasTagTranslation } from "./render.js";
 
 export const LEAD_MAX_WORDS = 30;
@@ -30,7 +31,9 @@ export const RULES = {
   "banned-source": "Посилання на джерело з чорного списку редакції (hvylya.net — рішення Андрія Яніцького, 03.12.2026; glavcom.ua, strana.ua / strana.today / strana.news — рішення 07.12.2026)",
   "crimean-tatar-hyphen": "«кримсько-татарськ…» через дефіс — правильно «кримськотатарськ…»",
   "initials": "Ініціали замість імені («А. Прізвище») — пишіть ім'я та прізвище повністю",
-  "title-colon": "Двокрапка в заголовку новини",
+  "title-colon": "Двокрапка в заголовку новини (виняток — «…: дедлайн 1 січня» у можливостях)",
+  "opportunity-deadline": "Можливість (тег «Можливості») без поля \"deadline\" — потрібна дата: \"2027-01-01\" або \"2027-01-01T18:00\"",
+  "opportunity-title": "Заголовок можливості має закінчуватися на «: дедлайн <день> <місяць>» з датою з поля \"deadline\" (рішення Андрія Яніцького, 12.12.2026)",
   "latin-in-quotes": "Латинська назва в лапках «…» — в українському тексті латинські назви пишемо без лапок (Immediacy, or The Style of Too Late Capitalism, The Guardian)",
   "law-enforcement-russia": "«правоохоронці/правоохоронні» поруч із Росією — так російські силові структури не називаємо",
   "broken-link": "Зламане посилання: адреса в дужках не починається з https:// (зайвий символ, напр. «]($https://…)»), тож на сайті лишаються квадратні дужки",
@@ -156,7 +159,17 @@ export function lintArticle(a, { file = "" } = {}) {
     }
   }
 
-  if (!isArticle(a) && /:/.test(String(a.title || ""))) add("title-colon", "error", a.title);
+  // Можливості (тренінги, конкурси, премії, стипендії, гранти — рішення Андрія Яніцького, 12.12.2026):
+  // поле "deadline" і заголовок «…: дедлайн 1 січня». Двокрапка перед «дедлайн» дозволена.
+  const opportunity = isOpportunity(a.tags);
+  let titleForColon = String(a.title || "");
+  if (opportunity) {
+    const r = a.deadline ? resolveDeadline(a.deadline) : { error: "немає" };
+    if (r.error) add("opportunity-deadline", "error", String(a.deadline || ""), r.error);
+    else if (!titleHasDeadline(a.title, r.at)) add("opportunity-title", "error", a.title, `очікується «…: ${expectedTitleSuffix(r.at)}»`);
+    titleForColon = titleForColon.replace(/: (дедлайн \d{1,2} \p{L}+( \d{4}( року)?)?|без дедлайну)$/u, "");
+  }
+  if (!isArticle(a) && /:/.test(titleForColon)) add("title-colon", "error", a.title);
 
   // «правоохорон*» в одному реченні з «Росі*».
   for (const sentence of ukText.split(/(?<=[.!?…])\s+|\n+/)) {
