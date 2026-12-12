@@ -23,11 +23,11 @@ test("deadline: date means end of that day in Kyiv; local time and offsets parse
 
 test("badge counts Kyiv days and marks closed opportunities", () => {
   const at = O.resolveDeadline("2026-12-16").at;
-  assert.equal(O.deadlineBadgeText(at, "uk", now), "Дедлайн 16 грудня · лишилося 4 дні");
-  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2026-12-12").at, "uk", now), "Дедлайн 12 грудня · сьогодні останній день");
-  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2026-12-13").at, "uk", now), "Дедлайн 13 грудня · лишився 1 день");
-  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2026-12-04").at, "uk", now), "Завершено · дедлайн 4 грудня");
-  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2027-02-02").at, "en", now), "Deadline 2 February 2027 · 52 days left");
+  assert.equal(O.deadlineBadgeText(at, "uk", now), "Лишилося 4 дні");
+  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2026-12-12").at, "uk", now), "Сьогодні останній день");
+  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2026-12-13").at, "uk", now), "Лишився 1 день");
+  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2026-12-04").at, "uk", now), "Завершено");
+  assert.equal(O.deadlineBadgeText(O.resolveDeadline("2027-02-02").at, "en", now), "52 days left");
 });
 
 test("open opportunities sort by nearest deadline, closed ones go below, newest deadline first", () => {

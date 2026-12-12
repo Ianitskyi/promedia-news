@@ -105,16 +105,17 @@ function leftLabel(n, lang) {
   return ukDays(n);
 }
 
-// Плашка на картці й на сторінці новини: «Дедлайн 1 січня · лишилося 20 днів» або «Завершено · дедлайн 4 грудня».
+// Плашка на картці й на сторінці новини (рішення Андрія Яніцького, 12.12.2026): дата вже є в заголовку
+// («…: дедлайн 1 січня»), тож у плашці лише скільки лишилося: «Лишилося 20 днів», «Сьогодні останній день»,
+// «Завершено». Для rolling плашки немає (у заголовку «…: без дедлайну»).
 export function deadlineBadgeText(deadlineAt, lang = "uk", now = new Date()) {
-  if (!deadlineAt) return "";
-  if (isRolling(deadlineAt)) return ROLLING_WORD[lang] || ROLLING_WORD.uk;
-  const date = formatDeadlineDay(deadlineAt, lang, now);
-  if (!date) return "";
-  const word = DEADLINE_WORD[lang] || DEADLINE_WORD.uk;
-  if (isExpired(deadlineAt, now)) return `${CLOSED_WORD[lang] || CLOSED_WORD.uk} · ${word.toLocaleLowerCase(LOCALE[lang] || "uk-UA")} ${date}`;
+  if (!deadlineAt || isRolling(deadlineAt)) return "";
+  if (!deadlineDay(deadlineAt)) return "";
+  if (isExpired(deadlineAt, now)) return CLOSED_WORD[lang] || CLOSED_WORD.uk;
   const n = daysLeft(deadlineAt, now);
-  return `${word} ${date}${n !== null && n >= 0 && n <= 60 ? ` · ${leftLabel(n, lang)}` : ""}`;
+  if (n === null || n < 0) return "";
+  const t = leftLabel(n, lang);
+  return t.charAt(0).toLocaleUpperCase(LOCALE[lang] || "uk-UA") + t.slice(1);
 }
 
 // Актуальні — за дедлайном (найближчий перший); без дедлайну — у кінці актуальних, за датою публікації.
