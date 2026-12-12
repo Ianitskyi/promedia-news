@@ -1741,15 +1741,24 @@ video.feed-lead-photo { background: transparent; }
 .opportunities-archive .article-card { opacity: .75; }
 .opportunities-archive .article-card:hover { opacity: 1; }
 .opportunities-count { font-size: 13px; font-weight: 700; background: #efeff4; border-radius: var(--radius-pill); padding: 1px 9px; }
-/* «Куди звернутися» у «Можливостях» (13.12.2026) */
-.support-finder { margin: 4px 0 22px; }
+/* «Що вам потрібно?» у «Можливостях» (13.12.2026): шість груп із випадними списками */
+.support-finder { margin: 4px 0 22px; position: relative; }
 .support-finder h2, .support-orgs h2 { font-size: 22px; line-height: 1.2; font-weight: 800; color: var(--ink); margin: 0 0 6px; }
 .sf-lead { margin: 0 0 12px; color: var(--muted); font-size: 15px; }
-.sf-chips { display: flex; flex-wrap: wrap; gap: 8px; }
-.sf-chip { font: inherit; font-size: 14px; font-weight: 600; min-height: 40px; padding: 7px 14px; border-radius: var(--radius-pill); border: 1.5px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer; }
-.sf-chip[aria-pressed="true"] { background: var(--ink); color: #fff; }
-.sf-chip:focus-visible, .sf-reset:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
-.sf-reset { font: inherit; font-size: 14px; font-weight: 700; background: none; border: 0; color: var(--accent-dark); cursor: pointer; padding: 10px 0 0; }
+.sf-groups { display: flex; flex-wrap: wrap; gap: 8px; }
+.sf-group { font: inherit; font-size: 14px; font-weight: 700; min-height: 42px; padding: 8px 14px; border-radius: var(--radius-pill); border: 1.5px solid var(--ink); background: var(--card); color: var(--ink); cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.sf-group[aria-expanded="true"] { background: var(--ink); color: #fff; }
+.sf-caret { font-size: 11px; transition: transform .2s; }
+.sf-group[aria-expanded="true"] .sf-caret { transform: rotate(180deg); }
+.sf-count { background: var(--accent); color: var(--ink); border-radius: var(--radius-pill); font-size: 12px; padding: 0 7px; }
+.sf-panel { margin-top: 10px; background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-md); box-shadow: 0 10px 30px rgba(13,12,92,.10); padding: 12px 16px; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: 2px 16px; }
+.sf-opt { display: flex; align-items: center; gap: 10px; min-height: 40px; font-size: 15px; cursor: pointer; }
+.sf-opt input { width: 18px; height: 18px; accent-color: var(--ink); }
+.sf-opt--all { grid-column: 1 / -1; font-weight: 700; border-bottom: 1px solid var(--border); }
+.sf-picked { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+.sf-pick { font: inherit; font-size: 13px; font-weight: 600; border: 0; border-radius: var(--radius-pill); background: var(--accent-tint); color: var(--ink); padding: 6px 12px; cursor: pointer; }
+.sf-reset { font: inherit; font-size: 13px; font-weight: 700; background: none; border: 0; color: var(--accent-dark); cursor: pointer; padding: 6px 4px; }
+.sf-group:focus-visible, .sf-pick:focus-visible, .sf-reset:focus-visible, .sf-opt input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .support-orgs { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 22px; }
 .sf-orgs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; margin-top: 12px; }
 .sf-card { background: var(--card); border: 1px solid var(--border); border-radius: var(--radius-md); padding: 18px; display: flex; flex-direction: column; gap: 10px; }
@@ -1762,8 +1771,8 @@ video.feed-lead-photo { background: transparent; }
 .sf-more { margin-top: auto; font-weight: 700; font-size: 14px; color: var(--ink); }
 .sf-updated, .sf-empty { color: var(--muted); font-size: 13px; margin-top: 14px; }
 @media (max-width: 860px) {
-  .sf-chips { display: grid; grid-template-rows: repeat(3, auto); grid-auto-flow: column; grid-auto-columns: max-content; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
-  .sf-chips::-webkit-scrollbar { display: none; }
-  .sf-chip { font-size: 13px; min-height: 38px; padding: 6px 12px; }
+  .sf-groups { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+  .sf-groups::-webkit-scrollbar { display: none; }
+  .sf-group { flex: none; font-size: 13px; min-height: 40px; }
   .support-finder h2, .support-orgs h2 { font-size: 20px; }
 }

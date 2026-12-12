@@ -4,58 +4,9 @@
  "note": "Довідник «Куди звернутися» для розділу «Можливості». Описи — з сайтів організацій. Оновлювати раз на три місяці. watch — сторінки, які щоденне завдання tasks/promedia-media-news.md переглядає в пошуках нових можливостей.",
  "needs": [
   {
-   "id": "zakhyst",
-   "label": "Бронежилет, шолом, аптечка",
-   "tags": [
-    "безпека журналістів",
-    "тактична медицина"
-   ]
-  },
-  {
-   "id": "tekhnika",
-   "label": "Техніка, живлення, зв'язок",
-   "tags": []
-  },
-  {
-   "id": "strakhuvannia",
-   "label": "Страхування",
-   "tags": []
-  },
-  {
-   "id": "yuryst",
-   "label": "Юридична консультація",
-   "tags": []
-  },
-  {
-   "id": "tsyfra",
-   "label": "Цифрова безпека, зламаний акаунт",
-   "tags": [
-    "цифрова безпека",
-    "кібербезпека"
-   ]
-  },
-  {
-   "id": "psykholoh",
-   "label": "Психологічна підтримка",
-   "tags": [
-    "психологічна підтримка"
-   ]
-  },
-  {
-   "id": "retryt",
-   "label": "Ретрит, відновлення",
-   "tags": [
-    "ретрити"
-   ]
-  },
-  {
-   "id": "hroshi",
-   "label": "Екстрена фінансова допомога",
-   "tags": []
-  },
-  {
    "id": "hrant",
    "label": "Грант для редакції",
+   "group": "money",
    "tags": [
     "гранти"
    ]
@@ -63,52 +14,162 @@
   {
    "id": "stypendiia",
    "label": "Стипендія для журналіста",
+   "group": "money",
    "tags": [
     "стипендії"
    ]
   },
   {
-   "id": "navchannia",
-   "label": "Навчання, менторство",
-   "tags": [
-    "навчання"
-   ]
+   "id": "hroshi",
+   "label": "Екстрена фінансова допомога",
+   "group": "money",
+   "tags": []
   },
   {
    "id": "premiia",
    "label": "Премії й конкурси",
+   "group": "money",
    "tags": [
     "премії"
    ]
   },
   {
-   "id": "kovorkinh",
-   "label": "Робоче місце, коворкінг",
-   "tags": []
+   "id": "zakhyst",
+   "label": "Бронежилет, шолом, аптечка",
+   "group": "safety",
+   "tags": [
+    "безпека журналістів",
+    "тактична медицина"
+   ]
   },
   {
-   "id": "relokatsiia",
-   "label": "Релокація, виїзд з окупації",
+   "id": "tsyfra",
+   "label": "Цифрова безпека, зламаний акаунт",
+   "group": "safety",
+   "tags": [
+    "цифрова безпека",
+    "кібербезпека"
+   ]
+  },
+  {
+   "id": "strakhuvannia",
+   "label": "Страхування",
+   "group": "safety",
    "tags": []
   },
   {
    "id": "akredytatsiia",
    "label": "Акредитація в ЗСУ",
+   "group": "safety",
+   "tags": []
+  },
+  {
+   "id": "relokatsiia",
+   "label": "Релокація, виїзд з окупації",
+   "group": "safety",
+   "tags": []
+  },
+  {
+   "id": "yuryst",
+   "label": "Юридична консультація",
+   "group": "law",
    "tags": []
   },
   {
    "id": "tysk",
-   "label": "Тиск, погрози, перешкоджання",
+   "label": "Тиск, погрози, онлайн-цькування",
+   "group": "law",
+   "tags": []
+  },
+  {
+   "id": "rozgolos",
+   "label": "Розголос і заступництво",
+   "group": "law",
    "tags": []
   },
   {
    "id": "etyka",
    "label": "Етична скарга",
+   "group": "law",
    "tags": []
   },
   {
    "id": "vtrata",
    "label": "Загибель або поранення колеги",
+   "group": "law",
+   "tags": []
+  },
+  {
+   "id": "psykholoh",
+   "label": "Психологічна підтримка",
+   "group": "care",
+   "tags": [
+    "психологічна підтримка"
+   ]
+  },
+  {
+   "id": "retryt",
+   "label": "Ретрит, відновлення",
+   "group": "care",
+   "tags": [
+    "ретрити"
+   ]
+  },
+  {
+   "id": "navchannia",
+   "label": "Навчання для журналістів",
+   "group": "expertise",
+   "tags": [
+    "навчання"
+   ]
+  },
+  {
+   "id": "komanda",
+   "label": "Навчання для команди редакції",
+   "group": "expertise",
+   "tags": []
+  },
+  {
+   "id": "konsultatsii",
+   "label": "Консультації для редакції",
+   "group": "expertise",
+   "tags": []
+  },
+  {
+   "id": "biznes",
+   "label": "Заробіток і бізнес-модель",
+   "group": "expertise",
+   "tags": [
+    "бізнес-моделі медіа",
+    "медіа й бізнес"
+   ]
+  },
+  {
+   "id": "shi",
+   "label": "Штучний інтелект у редакції",
+   "group": "expertise",
+   "tags": [
+    "штучний інтелект"
+   ]
+  },
+  {
+   "id": "spilnoty",
+   "label": "Розвиток спільнот і аудиторії",
+   "group": "expertise",
+   "tags": [
+    "розвиток спільнот"
+   ]
+  },
+  {
+   "id": "tekhnika",
+   "label": "Техніка, живлення, зв'язок",
+   "group": "tech",
+   "tags": []
+  },
+  {
+   "id": "kovorkinh",
+   "label": "Робоче місце, коворкінг",
+   "group": "tech",
    "tags": []
   }
  ],
@@ -132,7 +193,8 @@
     "kovorkinh",
     "relokatsiia",
     "akredytatsiia",
-    "vtrata"
+    "vtrata",
+    "rozgolos"
    ]
   },
   {
@@ -148,6 +210,7 @@
     "zakhyst",
     "yuryst",
     "tysk",
+    "rozgolos",
     "kovorkinh",
     "hrant"
    ]
@@ -165,7 +228,8 @@
     "zakhyst",
     "tekhnika",
     "hroshi",
-    "psykholoh"
+    "psykholoh",
+    "rozgolos"
    ]
   },
   {
@@ -193,6 +257,7 @@
     "hroshi",
     "hrant",
     "navchannia",
+    "konsultatsii",
     "retryt"
    ]
   },
@@ -207,6 +272,8 @@
    "contact": "",
    "needs": [
     "navchannia",
+    "konsultatsii",
+    "biznes",
     "psykholoh",
     "relokatsiia",
     "hrant",
@@ -226,7 +293,9 @@
     "strakhuvannia",
     "hrant",
     "hroshi",
-    "navchannia"
+    "navchannia",
+    "biznes",
+    "shi"
    ]
   },
   {
@@ -241,6 +310,21 @@
    ]
   },
   {
+   "id": "msm",
+   "name": "Mental Support for Media (Фундація «Суспільність»)",
+   "url": "https://www.support4media.com/",
+   "watch": [
+    "https://www.support4media.com/"
+   ],
+   "about": "Програма психологічної підтримки для редакцій і окремих журналістів, які працюють із чутливими темами: діагностика стану команди, навчання на перетині журналістики й психології, індивідуальні консультації з фахівцями та заходи з відновлення для команди в горах. Безоплатно за кошти партнерів або за кошти редакції.",
+   "contact": "Email: resiliencehub.ua@gmail.com",
+   "needs": [
+    "psykholoh",
+    "retryt",
+    "komanda"
+   ]
+  },
+  {
    "id": "pen",
    "name": "PEN Ukraine",
    "url": "https://suspilne.media/culture/1328692-pen-ukraine-zapustiv-programu-psihologicnoi-pidtrimki-dla-pismennikiv-i-zurnalistiv/",
@@ -251,6 +335,50 @@
    "contact": "",
    "needs": [
     "psykholoh"
+   ]
+  },
+  {
+   "id": "wim",
+   "name": "«Жінки в медіа»",
+   "url": "https://wim.org.ua/",
+   "watch": [
+    "https://wim.org.ua/"
+   ],
+   "about": "Громадська організація, що об'єднує жінок, які працюють у медіа. Протидіє онлайн-насильству та гендерній дезінформації щодо журналісток, веде мапу онлайн-атак на журналісток, допомагає редакціям запроваджувати політики рівності.",
+   "contact": "",
+   "needs": [
+    "tysk",
+    "navchannia",
+    "konsultatsii"
+   ]
+  },
+  {
+   "id": "dii",
+   "name": "DII-Ukraine",
+   "url": "https://dii.dn.ua/en",
+   "watch": [
+    "https://dii.dn.ua/en"
+   ],
+   "about": "Видає «Новини Донбасу», проводить Донбас Медіа Форум і об'єднує незалежні регіональні медіа в мережу DMF. Підтримує релоковані та регіональні редакції, зокрема тих, хто працює на аудиторію в окупації; разом з RSF і Львівським медіафорумом розподіляє гранти IFRUM.",
+   "contact": "",
+   "needs": [
+    "hrant",
+    "konsultatsii",
+    "relokatsiia"
+   ]
+  },
+  {
+   "id": "promedia",
+   "name": "ГО «ПроМедіа» (ProMedia)",
+   "url": "https://about.promedia.report/",
+   "watch": [],
+   "about": "Громадська організація, яка видає цей сайт. Консультує редакції, зокрема щодо розвитку спільнот навколо медіа та використання штучного інтелекту в редакційній роботі, і проводить навчання для колективів редакцій.",
+   "contact": "Email: info@promedia.report",
+   "needs": [
+    "konsultatsii",
+    "spilnoty",
+    "shi",
+    "komanda"
    ]
   },
   {
@@ -344,5 +472,31 @@
   "https://euneighbourseast.eu/uk/opportunities/",
   "https://houseofeurope.org.ua/en/opportunities",
   "https://www.ecpmf.eu/tag/ukraine/"
+ ],
+ "groups": [
+  {
+   "id": "money",
+   "label": "Гроші"
+  },
+  {
+   "id": "safety",
+   "label": "Безпека"
+  },
+  {
+   "id": "law",
+   "label": "Право й захист"
+  },
+  {
+   "id": "care",
+   "label": "Психологія й відновлення"
+  },
+  {
+   "id": "expertise",
+   "label": "Експертиза й навчання"
+  },
+  {
+   "id": "tech",
+   "label": "Техніка й простір"
+  }
  ]
 }

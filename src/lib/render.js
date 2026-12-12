@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261213s1";
+const ASSET_V = "20261213s2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1627,7 +1627,8 @@ const OPPORTUNITIES_NONE_OPEN = { uk: "Зараз відкритих можли�
 const SUPPORT_NEED_TAGS = {
   "безпека журналістів": "zakhyst", "тактична медицина": "zakhyst", "цифрова безпека": "tsyfra", "кібербезпека": "tsyfra",
   "психологічна підтримка": "psykholoh", "ретрити": "retryt", "гранти": "hrant", "стипендії": "stypendiia",
-  "навчання": "navchannia", "премії": "premiia"
+  "навчання": "navchannia", "премії": "premiia", "штучний інтелект": "shi", "розвиток спільнот": "spilnoty",
+  "бізнес-моделі медіа": "biznes", "медіа й бізнес": "biznes"
 };
 function supportNeedsFor(article) {
   let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}
@@ -1640,9 +1641,10 @@ function supportFinder(lang, part) {
   if (lang !== "uk") return "";
   if (part === "chips") return `<section class="support-finder" id="pm-support-finder" hidden>
       <h2>Що вам потрібно?</h2>
-      <p class="sf-lead">Позначте одну чи кілька потреб — покажемо відкриті можливості й організації, до яких варто звернутися.</p>
-      <div class="sf-chips"></div>
-      <button type="button" class="sf-reset" hidden>Скинути вибір</button>
+      <p class="sf-lead">Оберіть вид допомоги — покажемо відкриті можливості й організації, до яких варто звернутися.</p>
+      <div class="sf-groups"></div>
+      <div class="sf-panel" id="sf-panel" hidden></div>
+      <div class="sf-picked"></div>
     </section>`;
   return `<section class="support-orgs" id="pm-support-orgs" hidden>
       <h2 class="sf-orgs-title">Організації, які допомагають постійно</h2>
