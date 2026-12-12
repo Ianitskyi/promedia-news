@@ -4990,6 +4990,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "spravdi",
+    "tag": "SPRAVDI",
+    "aliases": [],
+    "group": "ua",
+    "kind": "factcheck",
+    "country": "Україна",
+    "name": {
+      "uk": "SPRAVDI",
+      "en": "SPRAVDI"
+    },
+    "type": {
+      "uk": "державний портал протидії дезінформації",
+      "en": "Ukrainian state portal countering disinformation"
+    },
+    "summary": {
+      "uk": "Портал Центру стратегічних комунікацій та інформаційної безпеки: спростування фейків, аналітика російської пропаганди, навчальні матеріали.",
+      "en": "Portal of Ukraine's Centre for Strategic Communication and Information Security: debunks, analysis of Russian propaganda and educational materials."
+    }
+  },
+  {
     "slug": "status",
     "tag": "Status",
     "aliases": [],

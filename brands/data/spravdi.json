@@ -1,0 +1,24 @@
+{
+  "slug": "spravdi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "factcheck",
+  "name": {"uk": "SPRAVDI", "en": "SPRAVDI"},
+  "sort": {"uk": "SPRAVDI", "en": "SPRAVDI"},
+  "type": {"uk": "державний портал протидії дезінформації", "en": "Ukrainian state portal countering disinformation"},
+  "summary": {
+    "uk": "Портал Центру стратегічних комунікацій та інформаційної безпеки: спростування фейків, аналітика російської пропаганди, навчальні матеріали.",
+    "en": "Portal of Ukraine's Centre for Strategic Communication and Information Security: debunks, analysis of Russian propaganda and educational materials."
+  },
+  "bio": {
+    "uk": "SPRAVDI веде Центр стратегічних комунікацій та інформаційної безпеки. Центр презентували 31 березня 2021 року як структуру при Міністерстві культури та інформаційної політики для протидії дезінформації, а 17 січня 2025 року зареєстрували як окрему державну установу. Власні матеріали портал поширює за ліцензією Creative Commons із зазначенням авторства. У грудні 2026 року SPRAVDI оприлюднив дослідження про те, як армійські газети Міноборони РФ нормалізують війну проти України."
+  },
+  "website": "https://spravdi.org",
+  "sources": [
+    {"title": "Сайт SPRAVDI", "url": "https://spravdi.org"},
+    {"title": "Кабмін: презентовано Центр стратегічних комунікацій та інформаційної безпеки (31.03.2021)", "url": "https://www.kmu.gov.ua/news/prezentovano-centr-strategichnih-komunikacij-ta-informacijnoyi-bezpeki"},
+    {"title": "Кабмін: завершено реєстрацію Центру як державної установи (17.01.2025)", "url": "https://www.kmu.gov.ua/news/mksk-zaversheno-reiestratsiiu-tsentru-stratehichnykh-komunikatsii-ta-informatsiinoi-bezpeky"},
+    {"title": "ProMedia: Війна як рутина. Що пишуть газети, які читають російські солдати", "url": "https://news.promedia.report/article/viina-yak-rutyna-shcho-pyshut-hazety-iaki-chytaiut-rosiiski-soldaty"}
+  ],
+  "updated": "2026-12-12"
+}
