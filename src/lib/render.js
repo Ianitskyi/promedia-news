@@ -221,7 +221,7 @@ const TAG_LABELS_EN = {
   "вотчдоги": "watchdogs",
   "Львів": "Lviv",
   "стипендії": "fellowships",
-  "гранти": "grants",
+  "гранти": "grants", "коворкінг": "coworking", "релокація": "relocation",
   "SLAPP": "SLAPP",
   "Грузія": "Georgia",
   "Руставі 2": "Rustavi 2",
@@ -513,7 +513,7 @@ const TAG_LABELS_CRH = {
   "вотчдоги": "votçdoglar",
   "Львів": "Lviv",
   "стипендії": "stipendiyalar",
-  "гранти": "grantlar",
+  "гранти": "grantlar", "коворкінг": "kovorking", "релокація": "relokatsiya",
   "SLAPP": "SLAPP",
   "Грузія": "Gürcistan",
   "Тайвань": "Tayvan",
@@ -777,7 +777,7 @@ const TAG_LABELS_DE = {
   "Швейцарія": "Schweiz", "банківська таємниця": "Bankgeheimnis", "Таємний Санта": "Wichteln",
   "бізнес-моделі медіа": "Geschäftsmodelle für Medien", "розсилки": "Newsletter", "пейвол": "Paywall", "Можливості": "Chancen",
   "навчання": "Weiterbildung", "публічні фінанси": "öffentliche Finanzen", "відновлення": "Wiederaufbau",
-  "вотчдоги": "Watchdogs", "Львів": "Lwiw", "стипендії": "Stipendien", "гранти": "Fördermittel", "SLAPP": "SLAPP", "Грузія": "Georgien", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda", "премії": "Preise", "Європейська премія преси": "Europäischer Pressepreis", "Нідерланди": "Niederlande",
+  "вотчдоги": "Watchdogs", "Львів": "Lwiw", "стипендії": "Stipendien", "гранти": "Fördermittel", "коворкінг": "Coworking", "релокація": "Umzug", "SLAPP": "SLAPP", "Грузія": "Georgien", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda", "премії": "Preise", "Європейська премія преси": "Europäischer Pressepreis", "Нідерланди": "Niederlande",
   "комунальні медіа": "kommunale Medien", "Війна в об'єктиві": "Krieg im Objektiv",
   "історія журналістики": "Geschichte des Journalismus", "воєнна журналістика": "Kriegsjournalismus",
   "фотожурналістика": "Fotojournalismus", "ЄС": "EU", "євроінтеграція": "EU-Integration", "реформи": "Reformen", "податки": "Steuern", "Центр економічної стратегії": "Zentrum für Wirtschaftsstrategie", "санкції": "Sanktionen", "Гагаузія": "Gagausien", "Молдова": "Moldau", "вибори": "Wahlen", "ультраправі": "extreme Rechte", "дезінформація": "Desinformation", "боти": "Bots", "пропаганда": "Propaganda", "мова ворожнечі": "Hassrede",
@@ -876,7 +876,7 @@ const TAG_LABELS_PL = {
   "підзвітність влади": "rozliczalność władzy", "Мідас": "operacja Midas", "Карфаген": "Kartagina", "Швейцарія": "Szwajcaria",
   "банківська таємниця": "tajemnica bankowa", "Таємний Санта": "Tajemniczy Mikołaj", "бізнес-моделі медіа": "modele biznesowe mediów", "розсилки": "newslettery",
   "пейвол": "paywall", "Можливості": "Możliwości", "навчання": "szkolenia", "публічні фінанси": "finanse publiczne",
-  "відновлення": "odbudowa", "вотчдоги": "watchdogi", "Львів": "Lwów", "стипендії": "stypendia", "гранти": "granty", "SLAPP": "SLAPP",
+  "відновлення": "odbudowa", "вотчдоги": "watchdogi", "Львів": "Lwów", "стипендії": "stypendia", "гранти": "granty", "коворкінг": "coworking", "релокація": "relokacja", "SLAPP": "SLAPP",
   "Грузія": "Gruzja", "Руставі 2": "Rustawi 2", "Імеді": "Imedi", "Мтаварі": "Mtawari", "Українська правда": "Ukrainska Pravda",
   "премії": "nagrody", "Європейська премія преси": "Europejska Nagroda Prasowa", "Нідерланди": "Holandia",
   "комунальні медіа": "media komunalne", "Війна в об'єктиві": "Wojna w obiektywie", "історія журналістики": "historia dziennikarstwa",
@@ -976,7 +976,7 @@ const TAG_LABELS_FR = {
   "підзвітність влади": "redevabilité du pouvoir", "Мідас": "opération Midas", "Карфаген": "Carthage", "Швейцарія": "Suisse",
   "банківська таємниця": "secret bancaire", "Таємний Санта": "Père Noël secret", "бізнес-моделі медіа": "modèles économiques des médias", "розсилки": "newsletters",
   "пейвол": "paywall", "Можливості": "Opportunités", "навчання": "formation", "публічні фінанси": "finances publiques",
-  "відновлення": "reconstruction", "вотчдоги": "médias de vigilance", "Львів": "Lviv", "стипендії": "bourses", "гранти": "subventions", "SLAPP": "SLAPP",
+  "відновлення": "reconstruction", "вотчдоги": "médias de vigilance", "Львів": "Lviv", "стипендії": "bourses", "гранти": "subventions", "коворкінг": "coworking", "релокація": "relocalisation", "SLAPP": "SLAPP",
   "Грузія": "Géorgie", "Руставі 2": "Rustavi 2", "Імеді": "Imedi", "Мтаварі": "Mtavari", "Українська правда": "Ukrainska Pravda",
   "премії": "prix", "Європейська премія преси": "Prix européen de la presse", "Нідерланди": "Pays-Bas",
   "комунальні медіа": "médias municipaux", "Війна в об'єктиві": "La guerre dans l’objectif", "історія журналістики": "histoire du journalisme",
@@ -1628,7 +1628,8 @@ const SUPPORT_NEED_TAGS = {
   "безпека журналістів": "zakhyst", "тактична медицина": "zakhyst", "цифрова безпека": "tsyfra", "кібербезпека": "tsyfra",
   "психологічна підтримка": "psykholoh", "ретрити": "retryt", "гранти": "hrant", "стипендії": "stypendiia",
   "навчання": "navchannia", "премії": "premiia", "штучний інтелект": "shi", "розвиток спільнот": "spilnoty",
-  "бізнес-моделі медіа": "biznes", "медіа й бізнес": "biznes"
+  "бізнес-моделі медіа": "biznes", "медіа й бізнес": "biznes",
+  "коворкінг": "kovorkinh", "релокація": "relokatsiia"
 };
 function supportNeedsFor(article) {
   let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}

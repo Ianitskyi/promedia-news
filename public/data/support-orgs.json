@@ -67,7 +67,9 @@
    "id": "relokatsiia",
    "label": "Релокація, виїзд з окупації",
    "group": "safety",
-   "tags": []
+   "tags": [
+    "релокація"
+   ]
   },
   {
    "id": "yuryst",
@@ -170,7 +172,9 @@
    "id": "kovorkinh",
    "label": "Робоче місце, коворкінг",
    "group": "space",
-   "tags": []
+   "tags": [
+    "коворкінг"
+   ]
   }
  ],
  "orgs": [
