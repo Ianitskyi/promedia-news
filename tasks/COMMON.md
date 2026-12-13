@@ -105,7 +105,7 @@ GitHub-доступ на запис уже є до всіх його репоз�
 | ProMedia-Ukraine/Journalism2026 | Рейтинг журфаків |
 | ProMedia-Ukraine/promedia-research | research.promedia.report |
 | ProMedia-Ukraine/vuzol | VUZOL |
-| ProMedia-Ukraine/promedia-jobs | вакансії |
+| ProMedia-Ukraine/promedia-jobs | вакансії — ЗАМОРОЖЕНО з 13.12.2026 (рішення Андрія Яніцького: до фінансування нічого не оновлюємо, сайт jobs.promedia.report запустимо окремо, коли будуть гроші) |
 | Ianitskyi/promedia-seo-gateway | SEO-шлюз |
 
 Якщо `add_repo` або push повертає відмову доступу — повідом Андрію дослівну помилку й назву
