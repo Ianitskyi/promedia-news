@@ -2260,6 +2260,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "gladys-taber",
+    "tag": "Ґледіс Тейбер",
+    "aliases": [
+      "Gladys Bagg Taber",
+      "Gladys Bagg"
+    ],
+    "name": {
+      "uk": "Ґледіс Тейбер",
+      "en": "Gladys Taber"
+    },
+    "role": {
+      "uk": "американська колумністка й письменниця",
+      "en": "American columnist and writer"
+    },
+    "summary": {
+      "uk": "Двадцять років вела в журналі Ladies' Home Journal колонку Diary of Domesticity про життя на фермі в Коннектикуті. Її вважають одним із можливих прообразів героїні фільму «Різдво в Коннектикуті» (1945).",
+      "en": "For two decades wrote the Diary of Domesticity column in Ladies' Home Journal about life on a Connecticut farm; seen as one possible model for the heroine of the 1945 film Christmas in Connecticut."
+    }
+  },
+  {
     "slug": "greg-piechota",
     "tag": "Ґреґ Пєхота",
     "aliases": [],

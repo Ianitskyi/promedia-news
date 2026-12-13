@@ -1,0 +1,59 @@
+{
+  "slug": "gladys-taber",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ґледіс Тейбер",
+    "en": "Gladys Taber"
+  },
+  "sort": {
+    "uk": "Тейбер Ґледіс",
+    "en": "Taber Gladys"
+  },
+  "aliases": [
+    "Gladys Bagg Taber",
+    "Gladys Bagg"
+  ],
+  "role": {
+    "uk": "американська колумністка й письменниця",
+    "en": "American columnist and writer"
+  },
+  "summary": {
+    "uk": "Двадцять років вела в журналі Ladies' Home Journal колонку Diary of Domesticity про життя на фермі в Коннектикуті. Її вважають одним із можливих прообразів героїні фільму «Різдво в Коннектикуті» (1945).",
+    "en": "For two decades wrote the Diary of Domesticity column in Ladies' Home Journal about life on a Connecticut farm; seen as one possible model for the heroine of the 1945 film Christmas in Connecticut."
+  },
+  "bio": {
+    "uk": "Ґледіс Тейбер (1899–1980) народилася в Колорадо-Спрінгс (штат Колорадо). З кінця 1930-х до кінця 1950-х вела колонку Diary of Domesticity («Щоденник домашнього життя») в Ladies' Home Journal, а з 1946 по 1958 рік була там помічницею редактора. У 1959–1967 роках писала колонку для журналу Family Circle.\n\nПисала про старий фермерський будинок Стілмедоу в Коннектикуті, де жила, і видала цикл книжок про нього. Atlas Obscura називає її колонку одним із можливих джерел натхнення для фільму «Різдво в Коннектикуті». Померла 1980 року в Гаянісі (штат Массачусетс)."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1899–1980"
+    ],
+    [
+      "Видання",
+      "Ladies' Home Journal, Family Circle"
+    ]
+  ],
+  "photo": null,
+  "nameEvidence": {
+    "url": "https://friendsofgladystaber.org/about-gladys-1",
+    "quote": "Gladys Taber"
+  },
+  "sources": [
+    {
+      "title": "Taber, Gladys (1899–1980), Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/women/encyclopedias-almanacs-transcripts-and-maps/taber-gladys-1899-1980"
+    },
+    {
+      "title": "Who Was Gladys Taber? — Friends of Gladys Taber",
+      "url": "https://friendsofgladystaber.org/about-gladys-1"
+    },
+    {
+      "title": "The Real Women Behind Christmas in Connecticut — Atlas Obscura",
+      "url": "https://atlasobscura.com/articles/the-real-women-behind-christmas-in-connecticut"
+    }
+  ],
+  "updated": "2026-12-13"
+}

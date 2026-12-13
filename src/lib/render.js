@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "skiing", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
   "Гаррі Поттер": "Harry Potter", "Джоан Роулінг": "J. K. Rowling", "таблоїди": "tabloids", "Ірина Данилович": "Iryna Danylovych", "Віктор Морозов": "Viktor Morozov",
@@ -383,6 +384,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "çañğı", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
   "Гаррі Поттер": "Harry Potter", "Джоан Роулінг": "J. K. Rowling", "таблоїди": "tabloidler", "Ірина Данилович": "Iryna Danylovych", "Віктор Морозов": "Viktor Morozov",
@@ -688,6 +690,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "Skifahren", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
   "гонзо-журналістика": "Gonzo-Journalismus", "Гантер Томпсон": "Hunter S. Thompson", "Роман Вінтонів": "Roman Vintoniv", "Богдан Кутєпов": "Bohdan Kutiepov", "Тетяна Коробова": "Tetiana Korobova", "Роман Скрипін": "Roman Skrypin",
@@ -829,6 +832,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "narciarstwo", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
   "гонзо-журналістика": "dziennikarstwo gonzo", "Гантер Томпсон": "Hunter S. Thompson", "Роман Вінтонів": "Roman Vintoniv", "Богдан Кутєпов": "Bohdan Kutiepov", "Тетяна Коробова": "Tetiana Korobova", "Роман Скрипін": "Roman Skrypin",
@@ -931,6 +935,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "ski", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
   "гонзо-журналістика": "journalisme gonzo", "Гантер Томпсон": "Hunter S. Thompson", "Роман Вінтонів": "Roman Vintoniv", "Богдан Кутєпов": "Bohdan Kutiepov", "Тетяна Коробова": "Tetiana Korobova", "Роман Скрипін": "Roman Skrypin",
