@@ -1,0 +1,151 @@
+{
+  "slug": "padav-smiiavsia-pysav-yak-zhurnalisty-staly-na-lyzhi",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "9c9d9ddccbc3cc34760b5beffcb684335d61fd98",
+  "reviewedAt": "2026-12-13T21:22:30.673Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Надані тексти підтверджують, що Doyle був у Давосі й захопився лижами там, але не підтверджують, що саме дружина хворіла на туберкульоз; навпаки, у BMJ-сніпеті сказано, що туберкульоз розвинувся в самого Doyle. ([bmj.com](https://www.bmj.com/content/bmj/1/5133/1341.full.pdf?utm_source=openai#page=1))",
+        "claim": "«Конан Дойл жив тоді у швейцарському Давосі, куди привіз на лікування хвору на туберкульоз дружину»",
+        "sourceUrl": "https://www.bmj.com/content/bmj/1/5133/1341.full.pdf#page=1",
+        "status": "wrong",
+        "fix": "Приберіть медичну причину або замініть її на джерельно підтверджену формулу: Doyle бував у Давосі й саме там захопився лижами."
+      },
+      {
+        "evidence": "У наданих текстах немає повного OCR першої сторінки з цією англійською фразою; сторінка Davos наводить іншу цитату з тієї самої статті. ([kitzbuehel.com](https://www.kitzbuehel.com/en/about-kitzbuehel/press/press-article/fireball-kitzbuehel-diamonds-are-forever/?utm_source=openai))",
+        "claim": "«На вигляд у парі лиж немає нічого особливо лихого...»",
+        "sourceUrl": "https://archive.org/details/StrandMagazine48",
+        "status": "unverifiable",
+        "fix": "Або візьміть точну цитату з першоджерела, або подайте думку як переказ без лапок."
+      },
+      {
+        "evidence": "Офіційна сторінка Давоса прямо каже, що репортаж Doyle у Strand Magazine був надзвичайно популярний, передруковувався кілька разів і заклав основу лижного буму в Давосі. ([kitzbuehel.com](https://www.kitzbuehel.com/en/about-kitzbuehel/press/press-article/fireball-kitzbuehel-diamonds-are-forever/?utm_source=openai))",
+        "claim": "«Цей репортаж передруковували кілька разів, і саме він заклав основу лижного буму в Давосі»",
+        "sourceUrl": "https://davos.ch/en/information/portrait-image/storybook/arthur-conan-doyle",
+        "status": "confirmed",
+        "fix": ""
+      },
+      {
+        "evidence": "Надані тексти підтверджують, що Hemingway у середині 1920-х бував у Montafon/Schruns і багато лижував, але не називають саме зими 1924/25 і 1925/26. ([tpl.ca](https://tpl.ca/blogs/post/research-in-our-always-available-archives/?utm_source=openai))",
+        "claim": "«Зими 1924/25 і 1925/26 років вони провели в австрійському містечку Шрунс»",
+        "sourceUrl": "https://www.piquenewsmagazine.com/opinion/hemingways-high-way-2505522",
+        "status": "unverifiable",
+        "fix": "Замість конкретних зим напишіть «у середині 1920-х» або підтягніть точніше першоджерело."
+      },
+      {
+        "evidence": "У джерелі про Hemingway названо A Moveable Feast і The Snows of Kilimanjaro; назви «Сніг у горах» у наданих текстах немає. ([tpl.ca](https://tpl.ca/blogs/post/research-in-our-always-available-archives/?utm_source=openai))",
+        "claim": "«...і в оповіданні „Сніг у горах“»",
+        "sourceUrl": "https://thesnowmag.com/hemingway/",
+        "status": "wrong",
+        "fix": "Якщо йдеться про The Snows of Kilimanjaro, перекладіть як «Сніги Кіліманджаро»; інакше приберіть цей твір."
+      },
+      {
+        "evidence": "Офіційний сайт Кіцбюеля називає Fleming майбутнім творцем Бонда і пише, що він жив у Кіцбюелі три роки в 1920-х; він не названий журналістом. ([kitzbuehel.com](https://www.kitzbuehel.com/ueber-kitzbuehel/presse/presseartikel/fireball-kitzbuehel-diamonds-are-forever/?utm_source=openai))",
+        "claim": "«1927 року ... ще один майбутній журналіст — Ієн Флемінґ»",
+        "sourceUrl": "https://www.kitzbuehel.com/ueber-kitzbuehel/presse/presseartikel/fireball-kitzbuehel-diamonds-are-forever/",
+        "status": "wrong",
+        "fix": "Замініть на «майбутній автор Джеймса Бонда» або «майбутній письменник»."
+      },
+      {
+        "evidence": "Жоден із наданих першоджерел цього не підтверджує; у наявних текстах про Fleming є лише його перебування в Кіцбюелі та пізніша Bond-історія. ([kitzbuehel.com](https://www.kitzbuehel.com/ueber-kitzbuehel/presse/presseartikel/fireball-kitzbuehel-diamonds-are-forever/?utm_source=openai))",
+        "claim": "«На початку 1930-х він працював кореспондентом агенції Reuters»",
+        "sourceUrl": "https://www.kitzbuehel.com/en/blog/ian-fleming-inventor-of-007-and-his-time-in-kitzbuehel",
+        "status": "unverifiable",
+        "fix": "Або дайте перше джерело про Reuters, або приберіть цей службовий факт."
+      },
+      {
+        "evidence": "Euronews прямо датують перший timed slalom у Mürren 21 January 1922 і описують, як він проходив. ([kitzbuehel.com](https://www.kitzbuehel.com/ueber-kitzbuehel/presse/presseartikel/fireball-kitzbuehel-diamonds-are-forever/?utm_source=openai))",
+        "claim": "«21 січня 1922 року ... відбулися перші змагання зі слалому на час»",
+        "sourceUrl": "https://www.euronews.com/travel/2022/01/15/murren-ski-resort-celebrates-100-anniversary-infamous-slalom-race",
+        "status": "confirmed",
+        "fix": ""
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Сьогодні гірськолижні курорти — від Альп до Карпат — заповнені людьми",
+        "problem": "Лід надто загальний і трохи штампований; він не одразу підводить до головної тези.",
+        "fix": "Почніть із чіткої тези: як саме письменники й журналісти допомогли популяризувати лижі."
+      },
+      {
+        "fragment": "правив роман «І сходить сонце»",
+        "problem": "Невдале дієслово, звучить як калька.",
+        "fix": "Краще: «допрацьовував роман „І сходить сонце“»."
+      },
+      {
+        "fragment": "лижний волоцюга",
+        "problem": "Розмовно-іронічно, але для нейтральної подачі трохи занадто побутово.",
+        "fix": "Краще: «лижний мандрівник», «лижний бродяга» або просто нейтральний опис без ярлика."
+      },
+      {
+        "fragment": "пари прапорців",
+        "problem": "Неприродно для слаломного опису; читачу легше сприймати «ворота» або просто «прапорці».",
+        "fix": "Замініть на «ворота», «пари воріт» або «прапорці на воротах»."
+      },
+      {
+        "fragment": "згодом",
+        "problem": "Повторюване службове слово, яке розмазує ритм тексту.",
+        "fix": "Частину таких зв’язок можна прибрати або замінити на конкретніші переходи."
+      },
+      {
+        "fragment": "1927 року в тирольському Кіцбюелі на лижі став ще один майбутній журналіст",
+        "problem": "Формулювання збиває тон і ще й містить фактичну помилку щодо ролі Fleming.",
+        "fix": "Переінакшіть на коротке й точне: «У 1920-х у Кіцбюелі бував майбутній автор Джеймса Бонда Ієн Флемінґ»."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Текст має сильну тему й добрий добір джерел, але потребує кількох суттєвих правок: неправильно подано деталь про хворобу дружини Конан Дойла, треба звірити точну цитату з першоджерелом, а Флемінґа не можна називати журналістом без окремого джерела. ([bmj.com](https://www.bmj.com/content/bmj/1/5133/1341.full.pdf?utm_source=openai#page=1))",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Internet Archive / The Strand Magazine (public domain scan).",
+        "what": "Чіткий скан або фрагмент сторінки з репортажем Doyle, бажано з видимим підписом чи заголовком.",
+        "whereInText": "Після абзацу про Davos і першу публікацію в Strand Magazine.",
+        "type": "document"
+      },
+      {
+        "sourceHint": "Wikimedia Commons або офіційний архів Montafon / Schruns / Hotel Taube з указанням автора.",
+        "what": "Архівне фото Hemingway у Schruns або в Montafon, щоб підсилити блок про його лижні зими.",
+        "whereInText": "Після першого абзацу блоку про Hemingway.",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Wikimedia Commons або офіційний туристичний сайт Mürren / Schilthorn із коректним кредитом.",
+        "what": "Фото пам'ятного знака Арнольдові Лунну або місця першого timed slalom.",
+        "whereInText": "Після абзацу про Lunn і Mürren.",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Як Конан Дойл, Гемінґвей і Лунн зробили лижі модними",
+      "Письменники на лижах: хто популяризував зимовий спорт у Європі",
+      "Від Давоса до Мюррена: як автори відкривали читачам лижі",
+      "Коли письменники стали лижниками: історії Конан Дойла, Гемінґвея та Лунна"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Переписати вступ у форматі nut graf: одразу сказати, що це історія про авторів, які популяризували лижі.",
+        "why": "Так читач із першого абзацу зрозуміє, навіщо ця добірка і яка в неї спільна рамка."
+      },
+      {
+        "suggestion": "Додати коротку хронологію або візуальну стрічку часу: 1894 → 1922 → 1920-ті → 1952.",
+        "why": "Текст стрибає між героями, а така рамка допоможе втримати логіку й темп."
+      },
+      {
+        "suggestion": "У кожному блоці перше речення має відразу пояснювати, чому саме цей герой важливий для історії лиж.",
+        "why": "Зараз частина фактів іде через кілька підходів до теми, а це розмиває фокус."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "⟦COMMONS:hem⟧ / ⟦COMMONS:lunn⟧",
+        "rule": "Службові плейсхолдери не можна залишати в публічному тексті; ілюстрація має бути реальним файлом із джерелом і кредитом.",
+        "fix": "Підставити конкретні зображення з Wikimedia Commons або офіційного архіву та вказати авторство."
+      }
+    ]
+  }
+}
