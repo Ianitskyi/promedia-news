@@ -950,6 +950,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "osvita-ua",
+    "tag": "Освіта.ua",
+    "aliases": [
+      "Osvita.ua"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Освіта.ua",
+      "en": "Osvita.ua"
+    },
+    "type": {
+      "uk": "український освітній портал",
+      "en": "Ukrainian education portal"
+    },
+    "summary": {
+      "uk": "Український освітній портал. Серед іншого публікує автобіографію Степана Бандери «Мої життєписні дані» (1959).",
+      "en": "Ukrainian education portal. Among other things it publishes Stepan Bandera's 1959 autobiography."
+    }
+  },
+  {
     "slug": "pershyi-miskyi",
     "tag": "Перший міський",
     "aliases": [],
@@ -2694,6 +2716,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dzieje-pl",
+    "tag": "dzieje.pl",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Польща",
+    "name": {
+      "uk": "dzieje.pl",
+      "en": "dzieje.pl"
+    },
+    "type": {
+      "uk": "історичний портал Музею історії Польщі",
+      "en": "history portal of the Museum of Polish History"
+    },
+    "summary": {
+      "uk": "Польський історичний портал Музею історії Польщі. Публікував текст історика Лукаша Старовейського про Варшавський процес над ОУН.",
+      "en": "Polish history portal of the Museum of Polish History. It published historian Łukasz Starowieyski's piece on the Warsaw trial of the OUN."
+    }
+  },
+  {
     "slug": "eko-turk",
     "tag": "Eko Türk",
     "aliases": [],
@@ -2791,6 +2833,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Незалежне онлайн-видання про політику Європейського Союзу, засноване 2000 року в Брюсселі.",
       "en": "Independent online outlet on EU politics, founded in Brussels in 2000."
+    }
+  },
+  {
+    "slug": "euromaidan-press",
+    "tag": "Euromaidan Press",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Euromaidan Press",
+      "en": "Euromaidan Press"
+    },
+    "type": {
+      "uk": "англомовне онлайн-видання про Україну",
+      "en": "English-language online outlet about Ukraine"
+    },
+    "summary": {
+      "uk": "Англомовне онлайн-видання про Україну. 2017 року оприлюднило з архіву ЦРУ англійський переклад інтерв'ю Степана Бандери кельнському радіо 1954 року.",
+      "en": "English-language online outlet about Ukraine. In 2017 it published, from CIA archives, the English translation of Stepan Bandera's 1954 interview to Cologne radio."
     }
   },
   {

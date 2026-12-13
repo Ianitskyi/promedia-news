@@ -1,0 +1,36 @@
+{
+  "slug": "dzieje-pl",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "online",
+  "name": {
+    "uk": "dzieje.pl",
+    "en": "dzieje.pl"
+  },
+  "sort": {
+    "uk": "dzieje.pl",
+    "en": "dzieje.pl"
+  },
+  "type": {
+    "uk": "історичний портал Музею історії Польщі",
+    "en": "history portal of the Museum of Polish History"
+  },
+  "summary": {
+    "uk": "Польський історичний портал Музею історії Польщі. Публікував текст історика Лукаша Старовейського про Варшавський процес над ОУН.",
+    "en": "Polish history portal of the Museum of Polish History. It published historian Łukasz Starowieyski's piece on the Warsaw trial of the OUN."
+  },
+  "bio": {
+    "uk": "dzieje.pl — польський історичний портал; матеріали на ньому позначено як матеріали Музею історії Польщі (MHP).\n\nНа порталі вийшов текст історика Лукаша Старовейського до 85-ї річниці вироку у Варшавському процесі над членами ОУН, зокрема про інтерес преси до процесу."
+  },
+  "website": "https://dzieje.pl",
+  "match": [
+    "dzieje.pl"
+  ],
+  "sources": [
+    {
+      "title": "dzieje.pl: Wyrok z konsekwencjami",
+      "url": "https://dzieje.pl/rozmaitosci-historyczne/wyrok-z-konsekwencjami-85-lat-temu-sad-skazal-zabojcow-ministra-pierackiego"
+    }
+  ],
+  "updated": "2026-12-13"
+}
