@@ -1,0 +1,59 @@
+{
+  "slug": "mykhailo-hrushevskyi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Михайло Грушевський",
+    "en": "Mykhailo Hrushevskyi"
+  },
+  "sort": {
+    "uk": "Грушевський Михайло",
+    "en": "Hrushevskyi Mykhailo"
+  },
+  "aliases": [
+    "Mykhailo Hrushevsky",
+    "Михайло Сергійович Грушевський"
+  ],
+  "role": {
+    "uk": "історик, публіцист, голова Української Центральної Ради (1866–1934)",
+    "en": "historian, publicist, head of the Ukrainian Central Rada (1866–1934)",
+    "de": "Historiker, Publizist, Vorsitzender der Ukrainischen Zentralrada (1866–1934)"
+  },
+  "summary": {
+    "uk": "Український історик, публіцист і державний діяч, голова Української Центральної Ради у 1917–1918 роках.",
+    "en": "Ukrainian historian, publicist and statesman; head of the Ukrainian Central Rada in 1917–1918."
+  },
+  "bio": {
+    "uk": "Михайло Грушевський (1866–1934) — український історик, організатор української науки, літературознавець, публіцист і письменник, громадсько-політичний і державний діяч. Народився в Холмі (нині Хелм, Польща), помер у Кисловодську, похований на Байковому цвинтарі в Києві.\n\nУ 1917–1918 роках очолював Українську Центральну Раду. Академік Всеукраїнської академії наук (1923) та АН СРСР (1929).\n\nУ матеріалах ПроМедіа згадується як адресат листів видавця Євгена Чикаленка про українську пресу.",
+    "en": "Mykhailo Hrushevskyi (1866–1934) was a Ukrainian historian, organiser of Ukrainian scholarship, literary scholar, publicist and writer, and a public, political and state figure. Born in Kholm (now Chełm, Poland), he died in Kislovodsk and is buried at Baikove Cemetery in Kyiv.\n\nIn 1917–1918 he headed the Ukrainian Central Rada. He was a member of the All-Ukrainian Academy of Sciences (1923) and the USSR Academy of Sciences (1929).\n\nIn ProMedia's materials he appears as the recipient of publisher Yevhen Chykalenko's letters about the Ukrainian press."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1866–1934"
+    ],
+    [
+      "Посада",
+      "голова Української Центральної Ради (1917–1918)"
+    ]
+  ],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Енциклопедія Сучасної України: Грушевський Михайло Сергійович",
+      "url": "https://esu.com.ua/article-32114"
+    },
+    {
+      "title": "ПроМедіа: Майстер-клас від Євгена Чикаленка",
+      "url": "https://news.promedia.report/article/maister-klas-vid-yevhena-chykalenka-yak-vesty-media-koly-hroshei-malo"
+    }
+  ],
+  "updated": "2026-12-13",
+  "nameEvidence": {
+    "url": "https://esu.com.ua/article-32114",
+    "quote": "Грушевський Михайло Сергійович. Енциклопедія Сучасної України"
+  }
+}

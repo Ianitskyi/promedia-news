@@ -5465,6 +5465,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykhailo-hrushevskyi",
+    "tag": "Михайло Грушевський",
+    "aliases": [
+      "Mykhailo Hrushevsky",
+      "Михайло Сергійович Грушевський"
+    ],
+    "name": {
+      "uk": "Михайло Грушевський",
+      "en": "Mykhailo Hrushevskyi"
+    },
+    "role": {
+      "uk": "історик, публіцист, голова Української Центральної Ради (1866–1934)",
+      "en": "historian, publicist, head of the Ukrainian Central Rada (1866–1934)",
+      "de": "Historiker, Publizist, Vorsitzender der Ukrainischen Zentralrada (1866–1934)"
+    },
+    "summary": {
+      "uk": "Український історик, публіцист і державний діяч, голова Української Центральної Ради у 1917–1918 роках.",
+      "en": "Ukrainian historian, publicist and statesman; head of the Ukrainian Central Rada in 1917–1918."
+    }
+  },
+  {
     "slug": "mykhailo-kryhel",
     "tag": "Михайло Кригель",
     "aliases": [],

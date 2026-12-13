@@ -15,6 +15,7 @@
 
 import { isOpportunity, resolveDeadline, titleHasDeadline, expectedTitleSuffix } from "./opportunities.js";
 import { hasTagTranslation } from "./render.js";
+import { PEOPLE } from "../data/people-index.js";
 
 export const LEAD_MAX_WORDS = 30;
 
@@ -41,6 +42,7 @@ export const RULES = {
   "lang-link": "Посилання на сайти мережі ProMedia в англійській чи кримськотатарській версії має вести на ту саму мову (/en/, /crh/) — рішення Андрія Яніцького, 08.12.2026",
   "bare-url": "Гола адреса в дужках «(https://…)» у тексті — замініть на назву з посиланням, напр. «[IFJ](https://…)» (рішення Андрія Яніцького, 08.12.2026)",
   "cover-source": "cover.sourceUrl веде на загальну сторінку (facebook.com/story.php, головна сайту), а не на конкретний допис чи сторінку фото (рішення Андрія Яніцького, 08.12.2026)",
+  "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 
@@ -75,6 +77,22 @@ function snippet(text, index, length) {
   const from = Math.max(0, index - 30);
   const to = Math.min(text.length, index + length + 30);
   return (from > 0 ? "…" : "") + text.slice(from, to).replace(/\s+/g, " ").trim() + (to < text.length ? "…" : "");
+}
+
+// Теги-імена людей (рішення Андрія Яніцького, 13.12.2026, випадок Івана Магуряка): якщо тег схожий на
+// «Ім'я Прізвище», а ім'я є серед імен у досьє, тег має збігатися з досьє (tag, name.uk або alias).
+// Для новин до 13.12.2026 — лише зауваження, щоб не блокувати оновлення старих матеріалів.
+export const PERSON_DOSSIER_SINCE = "2026-12-13";
+const PERSON_TAG = /^[А-ЯІЇЄҐ][а-яіїєґ'’-]+(?: [А-ЯІЇЄҐ][а-яіїєґ'’-]+){1,2}$/u;
+const KNOWN_PEOPLE = new Set();
+const GIVEN_NAMES = new Set(["Іван", "Олександр", "Олександра", "Андрій", "Ольга", "Наталія", "Марія", "Михайло", "Сергій", "Юлія"]);
+for (const p of PEOPLE) {
+  for (const n of [p.tag, p.name?.uk, ...(p.aliases || [])]) if (n) KNOWN_PEOPLE.add(n);
+  const first = String(p.name?.uk || "").split(" ")[0];
+  if (first) GIVEN_NAMES.add(first);
+}
+export function personTagsWithoutDossier(tags) {
+  return (tags || []).filter(t => PERSON_TAG.test(t) && GIVEN_NAMES.has(t.split(" ")[0]) && !KNOWN_PEOPLE.has(t));
 }
 
 export function lintArticle(a, { file = "" } = {}) {
@@ -131,6 +149,12 @@ export function lintArticle(a, { file = "" } = {}) {
   for (const tag of a.tags || []) {
     const missing = ["en", "crh"].filter(lang => !hasTagTranslation(tag, lang));
     if (missing.length) add("tag-translation", "error", tag, missing.join(", ").toUpperCase());
+  }
+
+  // Досьє людей з тегів.
+  const articleDate = String(a.publishAt || "").slice(0, 10) || (String(file).match(/^\d{4}-\d{2}-\d{2}/) || [""])[0];
+  for (const tag of personTagsWithoutDossier(a.tags)) {
+    add("person-dossier", articleDate && articleDate < PERSON_DOSSIER_SINCE ? "warning" : "error", tag);
   }
 
   // Заборонене.
