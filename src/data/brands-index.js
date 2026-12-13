@@ -445,6 +445,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dilo",
+    "tag": "Діло",
+    "aliases": [
+      "«Діло»"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Діло",
+      "en": "Dilo"
+    },
+    "type": {
+      "uk": "найстаріша українська щоденна газета Галичини (1880–1939)",
+      "en": "oldest Ukrainian daily newspaper in Galicia (1880–1939)"
+    },
+    "summary": {
+      "uk": "Українська газета, що виходила у Львові з 1880 по 1939 рік, з 1888 року — щодня. Найдавніший український щоденник Галичини.",
+      "en": "Ukrainian newspaper published in Lviv from 1880 to 1939, daily from 1888. The oldest Ukrainian daily in Galicia."
+    }
+  },
+  {
     "slug": "dostup-media",
     "tag": "Доступ. Медіа",
     "aliases": [
