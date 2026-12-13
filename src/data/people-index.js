@@ -1079,6 +1079,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bohdan-chaikivskyi",
+    "tag": "Богдан Чайківський",
+    "aliases": [],
+    "name": {
+      "uk": "Богдан Чайківський",
+      "en": "Bohdan Chaikivskyi"
+    },
+    "role": {
+      "uk": "співзасновник рекламної агенції «Фама», видавничий менеджер",
+      "en": "co-founder of the Fama advertising agency, publishing manager"
+    },
+    "summary": {
+      "uk": "Співвласник і керівник львівської рекламної агенції «Фама» (1937–1939), автор спогадів про неї. В еміграції понад 30 років був фінансовим референтом видавничої асоціації «Пролог» у Нью-Йорку.",
+      "en": "Co-owner and manager of the Fama advertising agency in Lviv (1937–1939) and author of a memoir about it. In exile he served for over 30 years as financial officer of the Prolog publishing association in New York."
+    }
+  },
+  {
     "slug": "borys-hrinchenko",
     "tag": "Борис Грінченко",
     "aliases": [],
@@ -7605,6 +7622,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Власний кореспондент «Укрінформу» у Франції, якого 2016 року затримали в Москві й засудили за «шпигунство» в закритому процесі; звільнений під час обміну 2019 року.",
       "en": "Ukrinform correspondent in France detained in Moscow in 2016 and convicted of “espionage” in a closed trial; freed in a 2019 exchange."
+    }
+  },
+  {
+    "slug": "roman-shukhevych",
+    "tag": "Роман Шухевич",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Шухевич",
+      "en": "Roman Shukhevych"
+    },
+    "role": {
+      "uk": "співзасновник рекламної агенції «Фама»",
+      "en": "co-founder of the Fama advertising agency"
+    },
+    "summary": {
+      "uk": "Інженер, діяч ОУН, згодом Головний командир УПА. 1937 року разом із Богданом Чайківським заснував у Львові рекламну агенцію «Фама» — одну з перших українських рекламних фірм у Галичині.",
+      "en": "Engineer and OUN member, later Commander-in-Chief of the UPA. In 1937 he and Bohdan Chaikivskyi founded the Fama advertising agency in Lviv, one of the first Ukrainian advertising firms in Galicia."
     }
   },
   {

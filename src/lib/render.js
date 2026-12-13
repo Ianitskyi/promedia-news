@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261213s6";
+const ASSET_V = "20261214s1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -53,7 +53,7 @@ const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
   "історія": "history",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Shukhevych",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Shukhevych", "Богдан Чайківський": "Bohdan Chaikivskyi", "Фама": "Fama", 
   "ЦПД": "CCD", "мережа «Правда»": "the Pravda network", "нові медіа": "new media",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -388,7 +388,7 @@ const TAG_LABELS_EN = {
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
   "історія": "tarih",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Şuheviç",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Şuheviç", "Богдан Чайківський": "Bogdan Çaykivskıy", "Фама": "Fama", 
   "ЦПД": "Dezinformatsiyağa qarşı mubareze merkezi", "мережа «Правда»": "«Pravda» şebekesi", "нові медіа": "yañı mediyalar",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -697,7 +697,7 @@ const TAG_LABELS_CRH = {
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
   "історія": "Geschichte",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Schuchewytsch",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Schuchewytsch", "Богдан Чайківський": "Bohdan Tschajkiwskyj", "Фама": "Fama", 
   "ЦПД": "Zentrum gegen Desinformation", "мережа «Правда»": "Pravda-Netzwerk", "нові медіа": "neue Medien",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -842,7 +842,7 @@ const TAG_LABELS_DE = {
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
   "історія": "historia",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Szuchewycz",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Szuchewycz", "Богдан Чайківський": "Bohdan Czajkiwski", "Фама": "Fama", 
   "ЦПД": "Centrum Przeciwdziałania Dezinformacji", "мережа «Правда»": "sieć „Prawda”", "нові медіа": "nowe media",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -948,7 +948,7 @@ const TAG_LABELS_PL = {
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
   "історія": "histoire",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Choukhevytch",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Choukhevytch", "Богдан Чайківський": "Bohdan Tchaïkivsky", "Фама": "Fama", 
   "ЦПД": "Centre de lutte contre la désinformation", "мережа «Правда»": "réseau Pravda", "нові медіа": "nouveaux médias",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",

@@ -1560,6 +1560,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "fama",
+    "tag": "Фама",
+    "aliases": [
+      "«Фама»",
+      "ФАМА"
+    ],
+    "group": "ua",
+    "kind": "agency",
+    "country": "Україна",
+    "name": {
+      "uk": "Фама",
+      "en": "Fama"
+    },
+    "type": {
+      "uk": "українська рекламна агенція у Львові (1937–1939)",
+      "en": "Ukrainian advertising agency in Lviv (1937–1939)"
+    },
+    "summary": {
+      "uk": "Рекламна агенція, яку 1937 року заснували у Львові Роман Шухевич і Богдан Чайківський. Розміщувала оголошення в пресі, робила вітрини, вивіски, кінорекламу й працювала на українські кооперативи.",
+      "en": "Advertising agency founded in Lviv in 1937 by Roman Shukhevych and Bohdan Chaikivskyi. It placed press ads, dressed shop windows, made signs and cinema ads, and worked for Ukrainian co-operatives."
+    }
+  },
+  {
     "slug": "fokus",
     "tag": "Фокус",
     "aliases": [],
