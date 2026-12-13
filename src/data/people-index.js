@@ -3677,6 +3677,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ivan-mahuriak",
+    "tag": "Іван Магуряк",
+    "aliases": [
+      "Ivan Maguryak",
+      "Іван Магуряк"
+    ],
+    "name": {
+      "uk": "Іван Магуряк",
+      "en": "Ivan Mahuriak"
+    },
+    "role": {
+      "uk": "воєнний кореспондент, ведучий «Воєнного дайджесту» Українського Радіо",
+      "en": "war correspondent, host of Ukrainian Radio's «Military Digest»",
+      "de": "Kriegsberichterstatter, Moderator des «Militär-Digests» von Ukrainisches Radio"
+    },
+    "summary": {
+      "uk": "Воєнний кореспондент. У 2021–2026 роках працював на сайті 24 Каналу, з 2026 року — на Українському Радіо, де веде «Воєнний дайджест».",
+      "en": "War correspondent. Worked for the Channel 24 website from 2021 to 2026; since 2026 at Ukrainian Radio, where he hosts «Military Digest»."
+    }
+  },
+  {
     "slug": "ihor-aleksandrov",
     "tag": "Ігор Александров",
     "aliases": [],
