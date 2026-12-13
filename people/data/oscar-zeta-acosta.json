@@ -1,0 +1,62 @@
+{
+  "slug": "oscar-zeta-acosta",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Оскар Зета Акоста",
+    "en": "Oscar Zeta Acosta"
+  },
+  "sort": {
+    "uk": "Акоста Оскар Зета",
+    "en": "Acosta Oscar Zeta"
+  },
+  "role": {
+    "uk": "американський адвокат, письменник і активіст руху чикано",
+    "en": "American attorney, author and Chicano Movement activist"
+  },
+  "summary": {
+    "uk": "Адвокат і активіст руху американців мексиканського походження, прототип Доктора Гонзо у «Страху і відразі в Лас-Вегасі» Гантера Томпсона.",
+    "en": "An attorney and Chicano Movement activist, the real-life model for Dr. Gonzo in Hunter S. Thompson's Fear and Loathing in Las Vegas."
+  },
+  "bio": {
+    "uk": "Оскар Зета Акоста народився 1935 року, був адвокатом і активістом руху чикано. Дружба з Гантером Томпсоном дала матеріал для «Страху і відрази в Лас-Вегасі», де Акосту виведено як самоанського адвоката Доктора Гонзо, пише видавництво Penguin Random House.\n\n1974 року Акоста зник у Мексиці; його вважають загиблим.",
+    "en": "Born in 1935, Oscar Zeta Acosta was an attorney and an activist in the Chicano Movement. His friendship with Hunter S. Thompson provided material for Fear and Loathing in Las Vegas, in which Acosta appears as the Samoan attorney Dr. Gonzo, according to Penguin Random House.\n\nAcosta disappeared in Mexico in 1974 and is presumed dead."
+  },
+  "facts": [
+    [
+      "Відомий як",
+      "прототип Доктора Гонзо"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Oscar Zeta Acosta"
+    ],
+    "check": [
+      "attorney",
+      "Chicano",
+      "activist"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.penguinrandomhouse.com/authors/92/oscar-zeta-acosta/",
+    "quote": "Born in 1935, Oscar Zeta Acosta was an activist in the Chicano Movement and an attorney."
+  },
+  "sources": [
+    {
+      "title": "Penguin Random House: Oscar Zeta Acosta",
+      "url": "https://www.penguinrandomhouse.com/authors/92/oscar-zeta-acosta/"
+    },
+    {
+      "title": "NBC News: Documentary on 'Dr. Gonzo' captures Oscar Zeta Acosta's wild ride",
+      "url": "https://www.nbcnews.com/news/latino/documentary-dr-gonzo-captures-oscar-zeta-acosta-s-wild-ride-n859201"
+    },
+    {
+      "title": "ПроМедіа: Гонзо-журналістика. Коли нейтральність не працює",
+      "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
+    }
+  ],
+  "updated": "2026-12-13",
+  "aliases": []
+}

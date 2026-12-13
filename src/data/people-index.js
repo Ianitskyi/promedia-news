@@ -1961,6 +1961,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hunter-thompson",
+    "tag": "Гантер Томпсон",
+    "aliases": [],
+    "name": {
+      "uk": "Гантер Томпсон",
+      "en": "Hunter S. Thompson"
+    },
+    "role": {
+      "uk": "американський журналіст і письменник, засновник гонзо-журналістики",
+      "en": "American journalist and author, founder of gonzo journalism"
+    },
+    "summary": {
+      "uk": "Американський журналіст, із репортажу якого про Кентуккі Дербі 1970 року почалася гонзо-журналістика; автор «Страху і відрази в Лас-Вегасі».",
+      "en": "The American journalist whose 1970 Kentucky Derby report launched gonzo journalism; author of Fear and Loathing in Las Vegas."
+    }
+  },
+  {
     "slug": "henry-crabb-robinson",
     "tag": "Генрі Крабб Робінсон",
     "aliases": [],
@@ -6767,6 +6784,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює англомовне видання The Kyiv Independent; лауреатка Премії Ґонґадзе 2026.",
       "en": "Editor-in-chief of The Kyiv Independent; 2026 Gongadze Prize laureate."
+    }
+  },
+  {
+    "slug": "oscar-zeta-acosta",
+    "tag": "Оскар Зета Акоста",
+    "aliases": [],
+    "name": {
+      "uk": "Оскар Зета Акоста",
+      "en": "Oscar Zeta Acosta"
+    },
+    "role": {
+      "uk": "американський адвокат, письменник і активіст руху чикано",
+      "en": "American attorney, author and Chicano Movement activist"
+    },
+    "summary": {
+      "uk": "Адвокат і активіст руху американців мексиканського походження, прототип Доктора Гонзо у «Страху і відразі в Лас-Вегасі» Гантера Томпсона.",
+      "en": "An attorney and Chicano Movement activist, the real-life model for Dr. Gonzo in Hunter S. Thompson's Fear and Loathing in Las Vegas."
     }
   },
   {

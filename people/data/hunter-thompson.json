@@ -1,0 +1,70 @@
+{
+  "slug": "hunter-thompson",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Гантер Томпсон",
+    "en": "Hunter S. Thompson"
+  },
+  "sort": {
+    "uk": "Томпсон Гантер",
+    "en": "Thompson Hunter S."
+  },
+  "role": {
+    "uk": "американський журналіст і письменник, засновник гонзо-журналістики",
+    "en": "American journalist and author, founder of gonzo journalism"
+  },
+  "summary": {
+    "uk": "Американський журналіст, із репортажу якого про Кентуккі Дербі 1970 року почалася гонзо-журналістика; автор «Страху і відрази в Лас-Вегасі».",
+    "en": "The American journalist whose 1970 Kentucky Derby report launched gonzo journalism; author of Fear and Loathing in Las Vegas."
+  },
+  "bio": {
+    "uk": "Гантер Томпсон — американський журналіст і письменник. 1970 року він написав для журналу Scanlan's Monthly репортаж «Кентуккі Дербі — розбещене й порочне», після якого його манеру назвали гонзо, пише Britannica.\n\n«Страх і відразу в Лас-Вегасі» журнал Rolling Stone надрукував у двох номерах у листопаді 1971 року з ілюстраціями Ральфа Стедмана. Прототипом адвоката Доктора Гонзо в книжці став Оскар Зета Акоста.",
+    "en": "Hunter S. Thompson was an American journalist and author. In 1970 he wrote \"The Kentucky Derby Is Decadent and Depraved\" for Scanlan's Monthly, after which his manner was dubbed gonzo, according to Britannica.\n\nRolling Stone published Fear and Loathing in Las Vegas in two issues in November 1971 with illustrations by Ralph Steadman. The attorney Dr. Gonzo in the book was based on Oscar Zeta Acosta."
+  },
+  "facts": [
+    [
+      "Жанр",
+      "гонзо-журналістика"
+    ],
+    [
+      "Книжка",
+      "«Страх і відраза в Лас-Вегасі» (1971)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Hunter S. Thompson"
+    ],
+    "check": [
+      "journalist",
+      "gonzo",
+      "author"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.penguinrandomhouse.com/authors/92/oscar-zeta-acosta/",
+    "quote": "His friendship with Hunter S. Thompson provided fodder for that author’s best-known work, Fear and Loathing in Las Vegas, in which Acosta was dramatized as the eccentric Samoan attorney Dr. Gonzo."
+  },
+  "sources": [
+    {
+      "title": "Britannica: Gonzo journalism",
+      "url": "https://www.britannica.com/art/gonzo-journalism"
+    },
+    {
+      "title": "Rolling Stone: How Hunter S. Thompson Became a Legend",
+      "url": "https://au.rollingstone.com/culture/culture-news/rolling-stone-at-50-how-hunter-s-thompson-became-a-legend-1902/amp/"
+    },
+    {
+      "title": "Penguin Random House: Oscar Zeta Acosta",
+      "url": "https://www.penguinrandomhouse.com/authors/92/oscar-zeta-acosta/"
+    },
+    {
+      "title": "ПроМедіа: Гонзо-журналістика. Коли нейтральність не працює",
+      "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
+    }
+  ],
+  "updated": "2026-12-13",
+  "aliases": []
+}
