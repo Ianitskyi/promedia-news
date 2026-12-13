@@ -40,7 +40,7 @@
   "weekendOk": true,
   "preparedAt": "2026-12-01",
   "refreshedAt": "2026-12-13",
-  "revision": "2026-12-13-v2",
+  "revision": "2026-12-13-v3",
   "factcheckOverride": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
@@ -59,5 +59,6 @@
       "file": "Oscar Zeta Acosta, Las Vegas 1971.jpg",
       "width": 814
     }
-  }
+  },
+  "coverRevision": "2026-12-13-v3"
 }
