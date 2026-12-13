@@ -190,6 +190,26 @@ export function markdownToHtml(md) {
       continue;
     }
 
+    // Інтерактивна вставка (13.12.2026): [embed](/embeds/<назва>) — власна сторінка сайту з public/embeds/
+    // (карта, інтерактивна діаграма) в iframe. Лише свої адреси /embeds/…, зовнішні не вставляємо.
+    // Висоту сторінка повідомляє сама (postMessage pmEmbedHeight). Рядок курсивом під нею — підпис.
+    const embedLine = line.match(/^\[embed\]\((\/embeds\/[a-z0-9-]+(?:\.html)?(?:\?[a-z0-9=&_-]*)?)\)$/i);
+    if (embedLine) {
+      flushParagraph(); flushList();
+      let captionAt = i + 1;
+      if (!(lines[captionAt] || "").trim() && /^\*[^*].*[^*]\*$/.test((lines[captionAt + 1] || "").trim())) captionAt++;
+      const next = (lines[captionAt] || "").trim();
+      const caption = /^\*[^*].*[^*]\*$/.test(next) ? next.slice(1, -1) : "";
+      if (caption) i = captionAt;
+      const src = embedLine[1];
+      htmlBlocks.push('<figure class="article-embed"><iframe class="article-embed-frame" src="' + escapeHtml(src) +
+        '" loading="lazy" title="' + escapeHtml(caption.replace(/[*_]/g, "") || "Інтерактивна графіка") + '"></iframe>' +
+        (caption ? '<figcaption class="article-caption">' + inline(caption) + "</figcaption>" : "") +
+        '<script>(function(f){window.addEventListener("message",function(e){if(e.origin!==location.origin||!e.data||!e.data.pmEmbedHeight)return;' +
+        'document.querySelectorAll("iframe.article-embed-frame").forEach(function(x){if(x.contentWindow===e.source)x.style.height=Math.ceil(e.data.pmEmbedHeight)+"px"})})})();</script></figure>');
+      continue;
+    }
+
     const youtube = line.match(/^\[youtube\]\((https?:\/\/[^\s)]+)\)$/i);
     if (youtube) {
       flushParagraph(); flushList();
