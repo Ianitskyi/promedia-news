@@ -20,7 +20,7 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { renderReviewMd } from "./lib/review-format.mjs";
-import { sourceTextsSection } from "./lib/source-texts.mjs";
+import { sourceTextsSection, splitSources } from "./lib/source-texts.mjs";
 
 const API = process.env.PROMEDIA_REVIEW_API || "https://news.promedia.report/api/editorial-review";
 const args = process.argv.slice(2);
@@ -29,7 +29,7 @@ const draft = args[0];
 const slug = opt("slug");
 const kind = opt("kind", "news");
 const pass = Number(opt("pass", "1"));
-const sources = opt("sources").split(",").map(s => s.trim()).filter(Boolean);
+const sources = splitSources(opt("sources"));
 const waitSec = Number(opt("wait", "900"));
 const sourceTextFiles = opt("source-texts").split(",").map(s => s.trim()).filter(Boolean);
 const noFetch = args.includes("--no-fetch");

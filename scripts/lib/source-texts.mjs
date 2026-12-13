@@ -3,7 +3,12 @@
 // які редакція передає разом із чернеткою, а платний вебпошук лишається лише для перевірки поза ними.
 import { readFileSync } from "node:fs";
 
-const PER_SOURCE = 20_000, TOTAL_SOURCES = 110_000;
+const PER_SOURCE = 12_000, TOTAL_SOURCES = 130_000;
+
+// Адреси через кому; кома всередині адреси (…/85454,Zabojstwo…) не розриває її — ділимо лише перед http.
+export function splitSources(s) {
+  return String(s || "").split(/,(?=\s*https?:\/\/)/).map(x => x.trim()).filter(Boolean);
+}
 // Чесний підпис бота: сайти, які не пускають ботів, не обходимо — їхній текст Claude передає через --source-texts.
 const BROWSER_UA = "ProMediaNewsBot/1.0 (+https://promedia.report)";
 
@@ -52,6 +57,10 @@ export async function sourceTextsSection({ sources = [], files = [], fetchPages 
     }
     let t = it.text.slice(0, PER_SOURCE);
     if (total + t.length > TOTAL_SOURCES) t = t.slice(0, Math.max(0, TOTAL_SOURCES - total));
+    if (t.length < 300) {
+      console.error(`Джерело не вмістилося в ліміт запиту: ${it.url}`);
+      return `### Джерело ${n + 1}: ${it.url}\n(текст не отримано: не вмістився в ліміт запиту; за потреби перевір вебпошуком)`;
+    }
     total += t.length;
     console.error(`Джерело додано (${t.length} знаків${it.manual ? ", з файлу" : ""}): ${it.url}`);
     return `### Джерело ${n + 1}: ${it.url}\n\n${t}${t.length < it.text.length ? "\n[…текст скорочено]" : ""}`;
