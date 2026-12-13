@@ -3868,6 +3868,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ivan-franko",
+    "tag": "Іван Франко",
+    "aliases": [],
+    "name": {
+      "uk": "Іван Франко",
+      "en": "Ivan Franko"
+    },
+    "role": {
+      "uk": "письменник, журналіст, редактор",
+      "en": "writer, journalist and editor"
+    },
+    "summary": {
+      "uk": "Український письменник і журналіст. Десять років, з 1887 до 1897 року, працював у львівському польськомовному щоденнику Kurjer Lwowski.",
+      "en": "Ukrainian writer and journalist. For ten years, from 1887 to 1897, he worked at the Lviv Polish-language daily Kurjer Lwowski."
+    }
+  },
+  {
     "slug": "ihor-aleksandrov",
     "tag": "Ігор Александров",
     "aliases": [],

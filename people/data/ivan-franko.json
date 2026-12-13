@@ -1,0 +1,58 @@
+{
+  "slug": "ivan-franko",
+  "group": "ua",
+  "kind": "journalist",
+  "name": {
+    "uk": "Іван Франко",
+    "en": "Ivan Franko"
+  },
+  "sort": {
+    "uk": "Франко Іван",
+    "en": "Franko Ivan"
+  },
+  "role": {
+    "uk": "письменник, журналіст, редактор",
+    "en": "writer, journalist and editor"
+  },
+  "summary": {
+    "uk": "Український письменник і журналіст. Десять років, з 1887 до 1897 року, працював у львівському польськомовному щоденнику Kurjer Lwowski.",
+    "en": "Ukrainian writer and journalist. For ten years, from 1887 to 1897, he worked at the Lviv Polish-language daily Kurjer Lwowski."
+  },
+  "bio": {
+    "uk": "Іван Франко (1856–1916) — український письменник, поет, журналіст і редактор. Народився 27 серпня 1856 року в Нагуєвичах на Дрогобиччині, помер 28 травня 1916 року у Львові.\n\nРедагував український журнал «Зоря», разом із дружиною Ольгою видавав журнал «Житє і слово». З липня 1887 року десять років працював у львівському польськомовному щоденнику Kurjer Lwowski, де вийшло понад три з половиною сотні його статей і заміток. Пішов із газети після скандалу навколо його статті «Поет зради» про Адама Міцкевича (1897)."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1856–1916"
+    ],
+    [
+      "Видання",
+      "Kurjer Lwowski, «Зоря», «Житє і слово»"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Ivan Franko"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.encyclopediaofukraine.com/pages%5CF%5CR%5CFrankoIvan.htm",
+    "quote": "Franko, Ivan (pseuds: Dzhedzhalyk, Zhyvyi, Kremin, Myron, etc), b 27 August 1856 in Nahuievychi"
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia of Ukraine: Franko, Ivan",
+      "url": "https://www.encyclopediaofukraine.com/pages%5CF%5CR%5CFrankoIvan.htm"
+    },
+    {
+      "title": "Автобіографія Івана Франка, 1909",
+      "url": "https://www.i-franko.name/uk/Biography/CurriculumVitae1909.html"
+    },
+    {
+      "title": "Слово Просвіти: В наймах у сусідів",
+      "url": "http://slovoprosvity.org/2017/09/21/v-najmah-u-susidiv-polskomovnyj-dorobok-ivana-franka/"
+    }
+  ],
+  "updated": "2026-12-13"
+}
