@@ -135,8 +135,14 @@ export function reviewPlan(env, text) {
   if (pass <= 1) {
     return { models: [env.OPENAI_REVIEW_MODEL_ARTICLE || "gpt-5.4-mini", "gpt-6-luna"], effort: "medium", searches };
   }
-  return { models: [env.OPENAI_REVIEW_MODEL_STYLE || "gpt-5.4-nano", "gpt-6-luna"], effort: "low", searches: 0 };
+  return { models: [env.OPENAI_REVIEW_MODEL_STYLE || "gpt-5.4-nano", "gpt-6-luna"], effort: "low", searches: 0, styleOnly: true };
 }
+
+// Проходи 2+ статті — лише стиль і правила (13.12.2026: nano повторював фактчек і ставив 🔴 за «немає в уривку»).
+export const STYLE_PASS_NOTE = "\n\nЦЕ ПРОХІД СТИЛЮ (2-й або 3-й). Факти вже звірено в першому проході з першоджерелами. " +
+  "Не повторюй фактчек: у facts/claims познач лише явні внутрішні суперечності або помилки, які видно без джерел; " +
+  "не став ❔ і не вимагай джерел для тверджень, яких немає в наданих уривках. " +
+  "Вердикт «обов'язкові правки» — лише за порушення правил редакції або явну фактичну помилку; інакше — «дрібні правки» або «готово».";
 
 export function reviewModels(env, text) {
   return reviewPlan(env, text).models;
@@ -163,7 +169,7 @@ async function startOpenAIModel(env, model, instructions, text, withSearch, plan
     store: true,
     reasoning: { effort: plan.effort },
     input: [
-      { role: "system", content: [{ type: "input_text", text: instructions }] },
+      { role: "system", content: [{ type: "input_text", text: instructions + (plan.styleOnly ? STYLE_PASS_NOTE : "") }] },
       { role: "user", content: [{ type: "input_text", text }] }
     ],
     text: { format: { type: "json_schema", name: "promedia_editorial_review", strict: true, schema: REVIEW_SCHEMA } }
