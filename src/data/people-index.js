@@ -700,6 +700,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "arnold-lunn",
+    "tag": "Арнольд Лунн",
+    "aliases": [
+      "сер Арнольд Лунн"
+    ],
+    "name": {
+      "uk": "Арнольд Лунн",
+      "en": "Arnold Lunn"
+    },
+    "role": {
+      "uk": "британський лижник, письменник, редактор British Ski Year Book",
+      "en": "British skier, writer and editor of the British Ski Year Book"
+    },
+    "summary": {
+      "uk": "Один із перших лижних журналістів, понад пів століття редагував British Ski Year Book. 1922 року в Мюррені провів перші змагання зі слалому на час.",
+      "en": "One of the first ski journalists, who edited the British Ski Year Book for over half a century. In 1922 he set the first timed slalom race in Mürren."
+    }
+  },
+  {
     "slug": "artem-chapai",
     "tag": "Артем Чапай",
     "aliases": [
@@ -761,6 +780,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Видавець The New York Times з 2018 року, представник родини, яка володіє газетою понад століття; публічно захищає свободу преси.",
       "en": "Publisher of The New York Times since 2018, from the family that has controlled the paper for more than a century; a public defender of press freedom."
+    }
+  },
+  {
+    "slug": "arthur-conan-doyle",
+    "tag": "Артур Конан Дойл",
+    "aliases": [
+      "Конан Дойл",
+      "Артур Конан-Дойл"
+    ],
+    "name": {
+      "uk": "Артур Конан Дойл",
+      "en": "Arthur Conan Doyle"
+    },
+    "role": {
+      "uk": "британський письменник і лікар, автор історій про Шерлока Голмса",
+      "en": "British writer and physician, creator of Sherlock Holmes"
+    },
+    "summary": {
+      "uk": "Автор історій про Шерлока Голмса, які друкував лондонський The Strand Magazine. 1894 року написав для цього журналу один із перших британських репортажів про лижі.",
+      "en": "Creator of Sherlock Holmes, whose stories appeared in London's The Strand Magazine. In 1894 he wrote one of the first British reports on skiing for the same magazine."
     }
   },
   {

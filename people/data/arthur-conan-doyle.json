@@ -1,0 +1,62 @@
+{
+  "slug": "arthur-conan-doyle",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "writer",
+  "name": {
+    "uk": "Артур Конан Дойл",
+    "en": "Arthur Conan Doyle"
+  },
+  "sort": {
+    "uk": "Конан Дойл Артур",
+    "en": "Conan Doyle Arthur"
+  },
+  "aliases": [
+    "Конан Дойл",
+    "Артур Конан-Дойл"
+  ],
+  "role": {
+    "uk": "британський письменник і лікар, автор історій про Шерлока Голмса",
+    "en": "British writer and physician, creator of Sherlock Holmes"
+  },
+  "summary": {
+    "uk": "Автор історій про Шерлока Голмса, які друкував лондонський The Strand Magazine. 1894 року написав для цього журналу один із перших британських репортажів про лижі.",
+    "en": "Creator of Sherlock Holmes, whose stories appeared in London's The Strand Magazine. In 1894 he wrote one of the first British reports on skiing for the same magazine."
+  },
+  "bio": {
+    "uk": "Артур Конан Дойл (1859–1930) народився в Единбурзі, вивчав медицину й працював лікарем. Світову славу йому принесли історії про детектива Шерлока Голмса, які з 1891 року друкував лондонський The Strand Magazine.\n\nУ 1890-х він жив у швейцарському Давосі, де лікувалася його дружина, і захопився лижами. Його стаття An Alpine Pass on \"Ski\" вийшла в The Strand Magazine у грудні 1894 року."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1859–1930"
+    ],
+    [
+      "Видання",
+      "The Strand Magazine"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Arthur Conan Doyle"
+    ],
+    "check": [
+      "Doyle"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.britannica.com/biography/Arthur-Conan-Doyle",
+    "quote": "Sir Arthur Conan Doyle"
+  },
+  "sources": [
+    {
+      "title": "Britannica: Sir Arthur Conan Doyle",
+      "url": "https://www.britannica.com/biography/Arthur-Conan-Doyle"
+    },
+    {
+      "title": "Davos: Arthur Conan Doyle",
+      "url": "https://davos.ch/en/information/portrait-image/storybook/arthur-conan-doyle"
+    }
+  ],
+  "updated": "2026-12-13"
+}

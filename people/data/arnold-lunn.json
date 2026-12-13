@@ -1,0 +1,61 @@
+{
+  "slug": "arnold-lunn",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Арнольд Лунн",
+    "en": "Arnold Lunn"
+  },
+  "sort": {
+    "uk": "Лунн Арнольд",
+    "en": "Lunn Arnold"
+  },
+  "aliases": [
+    "сер Арнольд Лунн"
+  ],
+  "role": {
+    "uk": "британський лижник, письменник, редактор British Ski Year Book",
+    "en": "British skier, writer and editor of the British Ski Year Book"
+  },
+  "summary": {
+    "uk": "Один із перших лижних журналістів, понад пів століття редагував British Ski Year Book. 1922 року в Мюррені провів перші змагання зі слалому на час.",
+    "en": "One of the first ski journalists, who edited the British Ski Year Book for over half a century. In 1922 he set the first timed slalom race in Mürren."
+  },
+  "bio": {
+    "uk": "Арнольд Лунн (1888–1974) — британський лижник і письменник. Понад п'ятдесят років редагував щорічник British Ski Year Book.\n\n21 січня 1922 року у швейцарському Мюррені розставив пари прапорців для перших змагань зі слалому на час, 1924 року заснував там клуб «Кандагар». Домігся визнання слалому й швидкісного спуску офіційними дисциплінами. 1952 року був посвячений у лицарі."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1888–1974"
+    ],
+    [
+      "Видання",
+      "British Ski Year Book"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Arnold Lunn"
+    ],
+    "check": [
+      "Lunn"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.britannica.com/biography/Arnold-Lunn",
+    "quote": "Sir Arnold Lunn"
+  },
+  "sources": [
+    {
+      "title": "The Ski Journal",
+      "url": "https://digital.theskijournal.com/volume-eleven-issue-three/page-53"
+    },
+    {
+      "title": "Euronews: Mürren celebrates 100 years of slalom",
+      "url": "https://www.euronews.com/travel/2022/01/15/murren-ski-resort-celebrates-100-anniversary-infamous-slalom-race"
+    }
+  ],
+  "updated": "2026-12-13"
+}
