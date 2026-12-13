@@ -1,0 +1,196 @@
+{
+  "slug": "yak-ihry-navchyly-media-utrymuvaty-uvahu",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "93c90d2c199ea8db5027a5de9e0a2081814ad133",
+  "reviewedAt": "2026-12-13T22:17:11.483Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "Офіційний Xbox-матеріал прямо вказує на запуск Xbox 360 22 листопада 2005 року.",
+        "claim": "«Двадцять другого листопада 2005 року в магазинах з'явилася приставка Xbox 360».",
+        "sourceUrl": "https://www.xbox.com/en-us/xbox-25th-anniversary",
+        "status": "confirmed",
+        "fix": "Можна лишати, але краще посилатися саме на офіційний Xbox/Microsoft-матеріал, а не на непрямі згадки."
+      },
+      {
+        "evidence": "Microsoft Learn описує achievements як system-wide mechanism, який Xbox Live запровадив у 2005 році, і окремо згадує єдиний Gamerscore для всіх платформ.",
+        "claim": "«Xbox 360 вперше зробила єдину систему досягнень для всіх ігор на платформі».",
+        "sourceUrl": "https://learn.microsoft.com/en-us/gaming/xbox-live/achievements-2017/achievements",
+        "status": "confirmed",
+        "fix": "Факт коректний; можна навіть трохи стиснути формулювання, щоб не перевантажувати речення."
+      },
+      {
+        "evidence": "У наданих джерелах немає тексту про запуск trophies на PlayStation 3 у 2008 році.",
+        "claim": "«PlayStation 3 додала власні «трофеї» у 2008 році».",
+        "sourceUrl": "",
+        "status": "unverifiable",
+        "fix": "Додайте першоджерело про запуск trophies на PS3 або приберіть точний рік."
+      },
+      {
+        "evidence": "N4G передруковує текст Xbox Engineering Blog і цитує його дослівно; уміст підтверджує, що звук achievements додали в останній момент і що його чути понад 4 млн разів на день.",
+        "claim": "«За словами інженерів Xbox, сповіщення про досягнення і «щасливий звук» до нього додали в останній момент перед запуском приставки».",
+        "sourceUrl": "https://n4g.com/news/565068/xbox-engineering-blog-how-achievements-work",
+        "status": "confirmed",
+        "fix": "Замініть лінк на першоджерело Xbox Engineering Blog / xbox.com. N4G тут лише передрук."
+      },
+      {
+        "evidence": "У PopSci наведено цитату з інтерв'ю Loren Brichter у The Guardian про те, що pull-to-refresh є addictive; сам PopSci — вторинний переказ.",
+        "claim": "«Сам пан Лорен у жовтні 2017 року визнав у розмові з The Guardian: «Pull-to-refresh викликає залежність»».",
+        "sourceUrl": "https://www.popsci.com/smartphone-gadget-addiction",
+        "status": "confirmed",
+        "fix": "Потрібно посилатися на першоджерело інтерв'ю The Guardian, а не на PopSci-переказ."
+      },
+      {
+        "evidence": "Engadget описує Justin.tv як сервіс 2007 року, а також те, що 2011-го з нього виокремили Twitch; там же згадується покупка Amazon за 970 мільйонів доларів.",
+        "claim": "«У 2007 році Джастін Кан та Еммет Шир запустили Justin.tv... У 2011 році компанія виділила їх в окремий сайт — Twitch».",
+        "sourceUrl": "https://www.engadget.com/2014-09-01-twitch-explainer.html",
+        "status": "confirmed",
+        "fix": "Факт підтверджується; бажано зберегти саме це джерело як основне."
+      },
+      {
+        "evidence": "У наданому тексті Engadget є згадка про Amazon і 970 мільйонів доларів, але не видно точного місяця закриття угоди.",
+        "claim": "«а Twitch у серпні 2014 року купив Amazon за 970 мільйонів доларів».",
+        "sourceUrl": "https://www.engadget.com/2014-09-01-twitch-explainer.html",
+        "status": "unverifiable",
+        "fix": "Або приберіть точний місяць, або дайте окреме першоджерело на дату закриття угоди."
+      },
+      {
+        "evidence": "Знайдені свіжі джерела підтверджують, що Twitch у 2014 році перетнув позначку 100 мільйонів щомісячних глядачів / unique viewers, тобто формулювання про понад 100 мільйонів на місяць є коректним для 2015 року в тексті.",
+        "claim": "«До 2015 року платформа мала понад сто мільйонів глядачів на місяць».",
+        "sourceUrl": "https://www.houstonchronicle.com/business/article/Twitch-hits-milestone-100-million-monthly-viewers-6049423.php",
+        "status": "confirmed",
+        "fix": "Краще уточнити, що це були monthly unique viewers, а не просто «глядачі»."
+      },
+      {
+        "evidence": "The Kyiv Independent у своєму About пише про понад 35 000 memberів, а help center підтверджує доступ до Discord для певних рівнів членства.",
+        "claim": "«Спільнота The Kyiv Independent — це понад 35 тисяч людей» і «редакція відкрила закритий сервер у Discord».",
+        "sourceUrl": "https://kyivindependent.com/about/",
+        "status": "confirmed",
+        "fix": "Факт підтверджений, але варто окремо й чітко назвати, що Discord доступний не всім, а лише визначеним рівням членства."
+      },
+      {
+        "evidence": "Help center The Kyiv Independent прямо каже, що community chat on Discord доступний для Champion, Believer, Insider and Partner plans.",
+        "claim": "«...можна спілкуватися між собою і напряму з журналістами й редакторами».",
+        "sourceUrl": "https://kyivindependent.com/help-center/membership-benefits/how-can-i-join-discord",
+        "status": "confirmed",
+        "fix": "Добре було б у тексті коротко уточнити, для яких саме членів це доступно."
+      },
+      {
+        "evidence": "Нейробібліографія AlexNet підтверджує саму роботу й результати на ImageNet, але в поданому абстракті немає ні двох GTX 580, ні п'яти-шістьох днів навчання.",
+        "claim": "«Навчали мережу не на суперкомп'ютері, а на двох звичайних ігрових відеокартах Nvidia GTX 580 — п'ять-шість днів».",
+        "sourceUrl": "https://papers.nips.cc/paper_files/paper/2012/hash/c399862d3b9d6b76c8436e924a68c45b-Abstract.html",
+        "status": "unverifiable",
+        "fix": "Або знайдіть повний текст статті / додаткове першоджерело для цих деталей, або спростіть до «на GPU» без конкретних моделі та часу."
+      },
+      {
+        "evidence": "Complex пише, що в Astronomical у Fortnite взяли участь понад 12 мільйонів одночасних гравців.",
+        "claim": "«...у грі Fortnite відбувся віртуальний концерт Astronomical: за даними Complex, його одночасно відвідали понад 12 мільйонів гравців».",
+        "sourceUrl": "https://www.complex.com/music/2020/04/travis-scott-astronomical-full-event-video",
+        "status": "confirmed",
+        "fix": "Факт підтверджено."
+      },
+      {
+        "evidence": "Digiday підтверджує, що NYT купила Wordle в січні 2022 року і використала ігри як воронку для підписок.",
+        "claim": "«The New York Times... у січні 2022 року, коли газета купила Wordle».",
+        "sourceUrl": "https://digiday.com/media/new-york-times-looks-to-gaming-vertical-to-grow-subscriptions",
+        "status": "confirmed",
+        "fix": "Факт підтверджено; краще лишити саме це джерело як основне."
+      },
+      {
+        "evidence": "Syndicated AP-матеріал на News4Jax підтверджує 4,2 мільярда ігор у Wordle у 2025 році.",
+        "claim": "«Лише 2025 року у Wordle зіграли 4,2 мільярда разів».",
+        "sourceUrl": "https://www.news4jax.com/business/2026/01/21/this-just-in-from-the-new-york-times-its-first-2-player-game-and-an-evolving-business-model/",
+        "status": "confirmed",
+        "fix": "Факт коректний, але це передрук AP: краще знайти й дати пряме AP-першоджерело, а не локальний синдикований копійований текст."
+      },
+      {
+        "evidence": "SEC-матеріали NYT підтверджують 12.33 million total subscribers as of September 30, 2025.",
+        "claim": "«Наприкінці вересня 2025 року The New York Times мала 12,33 мільйона передплатників».",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/71691/000007169125000124/pressrelease09302025.htm",
+        "status": "confirmed",
+        "fix": "Факт підтверджений."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Ти не знаєш, що з'явиться цього разу",
+        "problem": "Порушення редакційного правила: у тексті має бути лише «ви», не «ти».",
+        "fix": "Замінити на «Ви не знаєте, що з'явиться цього разу...» або на безособову конструкцію."
+      },
+      {
+        "fragment": "Далі механіки пішли в маси.",
+        "problem": "Кліше й розмовна калька; звучить занадто загально для пояснювального тексту.",
+        "fix": "Краще: «Далі ці механіки стали масовими» або «Потім їх підхопили масові сервіси»."
+      },
+      {
+        "fragment": "Коротке «плінк»",
+        "problem": "Слово звучить неприродно для українського новинного стилю.",
+        "fix": "Краще «дзінь», «пінг» або просто «короткий звук сповіщення»."
+      },
+      {
+        "fragment": "Сам пан Лорен",
+        "problem": "Зайва розмовність і трохи кострубате формулювання після першої згадки.",
+        "fix": "Краще повторити прізвище: «Сам Бріхтер...» або «Сам Лорен Бріхтер...»."
+      },
+      {
+        "fragment": "Компанія навіть «поховала» сову",
+        "problem": "Надто мемний, майже таблоїдний тон для пояснювальної статті.",
+        "fix": "Краще: «компанія навіть зробила жартівливий ролик про завершення стрика Дуо»."
+      },
+      {
+        "fragment": "Платформа мала понад сто мільйонів глядачів на місяць",
+        "problem": "Трохи неакуратна конструкція; платформа не «має глядачів».",
+        "fix": "Краще: «у Twitch було понад сто мільйонів щомісячних глядачів»."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Текст сильний за задумом і структурою, але потребує жорсткішого джерельного очищення: кілька лінків ведуть на передруки, є щонайменше два непідтверджені або недостатньо підтверджені факти, а також кілька мовних збоїв, зокрема «ти» замість «ви».",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons із вільною ліцензією або офіційні медіа-матеріали Xbox",
+        "what": "Фото Xbox 360 або кадр зі сповіщенням про achievement; можна поставити після першого абзацу чи в блоці про Xbox 360.",
+        "whereInText": "На початку, біля абзацу про запуск Xbox 360 і звук досягнення.",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Wikimedia Commons",
+        "what": "Фото ігрового автомата з важелем / one-armed bandit, щоб візуально підсилити порівняння з pull-to-refresh.",
+        "whereInText": "У розділі 2, поруч із поясненням жесту pull-to-refresh.",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Офіційний YouTube-канал Duolingo",
+        "what": "Вбудувати відео «A message from Duolingo's CEO» і/або «Duo the Owl Is Giving Back Old Streaks».",
+        "whereInText": "У розділі 1, біля абзацу про «смерть» сови та повернення стріка.",
+        "type": "video"
+      },
+      {
+        "sourceHint": "Офіційна сторінка The New York Times Games або App Store-сторінка застосунку",
+        "what": "Скріншот NYT Games із бейджами, стріками, статистикою або таблицею друзів.",
+        "whereInText": "У розділі 6, біля абзацу про ігри як воронку для підписок і функції застосунку.",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Як відеоігри навчили медіа втримувати увагу",
+      "Від Xbox до Wordle: як ігрові механіки потрапили в медіа",
+      "Як ігри стали інструментом соцмереж, стрімів і новин",
+      "Чому медіа копіюють відеоігри, щоб тримати нас на гачку"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додайте коротший і жорсткіший натграф у вступі: що саме ви покажете далі — achievements, pull-to-refresh, стріки, Twitch chat, Discord, Wordle.",
+        "why": "Так читач швидше зрозуміє карту тексту, а не лише загальну тему."
+      },
+      {
+        "suggestion": "Приберіть сирі плейсхолдери на кшталт ⟦COMMONS:bandit⟧ і замініть їх на реальні файли, підписи й ліцензії; сам P.S. краще винести в окремий промо-блок або зробити менш нав'язливим.",
+        "why": "Зараз це не production-ready і збиває ритм фіналу."
+      }
+    ],
+    "houseRules": []
+  }
+}
