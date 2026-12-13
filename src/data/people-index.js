@@ -9051,6 +9051,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "frantsysk-salskyi",
+    "tag": "Франциск Сальський",
+    "aliases": [
+      "святий Франциск Сальський",
+      "François de Sales"
+    ],
+    "name": {
+      "uk": "Франциск Сальський",
+      "en": "Francis de Sales"
+    },
+    "role": {
+      "uk": "святий, єпископ Женеви, покровитель журналістів і письменників",
+      "en": "saint, Bishop of Geneva, patron of journalists and writers"
+    },
+    "summary": {
+      "uk": "Католицький святий, якого Пій XI 1923 року проголосив небесним покровителем журналістів і письменників. Писав і поширював листівки для тих, хто не приходив на його проповіді.",
+      "en": "Catholic saint whom Pius XI proclaimed the heavenly patron of journalists and writers in 1923. He wrote and distributed leaflets for those who would not come to his sermons."
+    }
+  },
+  {
     "slug": "freddie-frinton",
     "tag": "Фредді Фринтон",
     "aliases": [],

@@ -1,0 +1,63 @@
+{
+  "slug": "frantsysk-salskyi",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "other",
+  "name": {
+    "uk": "Франциск Сальський",
+    "en": "Francis de Sales"
+  },
+  "sort": {
+    "uk": "Сальський Франциск",
+    "en": "Sales Francis de"
+  },
+  "aliases": [
+    "святий Франциск Сальський",
+    "François de Sales"
+  ],
+  "role": {
+    "uk": "святий, єпископ Женеви, покровитель журналістів і письменників",
+    "en": "saint, Bishop of Geneva, patron of journalists and writers"
+  },
+  "summary": {
+    "uk": "Католицький святий, якого Пій XI 1923 року проголосив небесним покровителем журналістів і письменників. Писав і поширював листівки для тих, хто не приходив на його проповіді.",
+    "en": "Catholic saint whom Pius XI proclaimed the heavenly patron of journalists and writers in 1923. He wrote and distributed leaflets for those who would not come to his sermons."
+  },
+  "bio": {
+    "uk": "Франциск Сальський (1567–1622) народився 21 серпня 1567 року в Савойському герцогстві, вивчав право, але обрав священство. У 1595–1596 роках, коли мешканці кальвіністського краю Шабле не приходили на його проповіді, він щодня писав і поширював для них листівки; згодом ці тексти зібрали в книжку «Контроверзи». Свою найвідомішу книжку «Вступ до побожного життя» (1609) написав французькою для мирян.\n\n1602 року став єпископом Женеви з кафедрою в Аннесі. Помер 28 грудня 1622 року в Ліоні, канонізований 1665 року, 1877 року проголошений Учителем Церкви. 26 січня 1923 року Пій XI в енцикліці Rerum omnium perturbationem проголосив його небесним покровителем усіх письменників і звернувся до католицьких журналістів. День пам'яті — 24 січня."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1567–1622"
+    ],
+    [
+      "Покровитель журналістів",
+      "з 1923 року"
+    ],
+    [
+      "День пам'яті",
+      "24 січня"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Francis de Sales"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html",
+    "quote": "such a character as St. Francis de Sales possessed was a gift of nature"
+  },
+  "sources": [
+    {
+      "title": "Пій XI, Rerum omnium perturbationem (1923)",
+      "url": "https://www.vatican.va/content/pius-xi/en/encyclicals/documents/hf_p-xi_enc_26011923_rerum-omnium-perturbationem.html"
+    },
+    {
+      "title": "Encyclopedia.com: François de Sales",
+      "url": "https://www.encyclopedia.com/history/encyclopedias-almanacs-transcripts-and-maps/francois-de-sales-1567-1622"
+    }
+  ],
+  "updated": "2026-12-13"
+}
