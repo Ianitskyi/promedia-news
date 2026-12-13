@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "ЦПД": "CCD", "мережа «Правда»": "the Pravda network", "нові медіа": "new media",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "skiing", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
@@ -384,6 +385,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "ЦПД": "Dezinformatsiyağa qarşı mubareze merkezi", "мережа «Правда»": "«Pravda» şebekesi", "нові медіа": "yañı mediyalar",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "çañğı", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
@@ -690,6 +692,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "ЦПД": "Zentrum gegen Desinformation", "мережа «Правда»": "Pravda-Netzwerk", "нові медіа": "neue Medien",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "Skifahren", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
@@ -832,6 +835,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "ЦПД": "Centrum Przeciwdziałania Dezinformacji", "мережа «Правда»": "sieć „Prawda”", "нові медіа": "nowe media",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "narciarstwo", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
@@ -935,6 +939,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "ЦПД": "Centre de lutte contre la désinformation", "мережа «Правда»": "réseau Pravda", "нові медіа": "nouveaux médias",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
   "лижі": "ski", "Артур Конан Дойл": "Arthur Conan Doyle", "Ернест Гемінґвей": "Ernest Hemingway", "Арнольд Лунн": "Arnold Lunn", "Ієн Флемінґ": "Ian Fleming",
