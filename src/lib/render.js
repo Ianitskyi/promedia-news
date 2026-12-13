@@ -52,6 +52,12 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "новинні пустелі": "news deserts",
+  "Пенні Абернаті": "Penny Abernathy",
+  "Меган Рубадо": "Meghan Rubado",
+  "Джей Дженнінгс": "Jay Jennings",
+  "Фонд розвитку медіа": "Media Development Foundation",
+  "Тисячовесна": "Tysiachovesna",
   "історія": "history",
   "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Shukhevych", "Богдан Чайківський": "Bohdan Chaikivskyi", "Фама": "Fama", 
   "ЦПД": "CCD", "мережа «Правда»": "the Pravda network", "нові медіа": "new media",
@@ -387,6 +393,12 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "новинні пустелі": "haber çölleri",
+  "Пенні Абернаті": "Penny Abernathy",
+  "Меган Рубадо": "Meghan Rubado",
+  "Джей Дженнінгс": "Jay Jennings",
+  "Фонд розвитку медіа": "Mediya İnkişaf Fondu",
+  "Тисячовесна": "Tysiachovesna",
   "історія": "tarih",
   "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Şuheviç", "Богдан Чайківський": "Bogdan Çaykivskıy", "Фама": "Fama", 
   "ЦПД": "Dezinformatsiyağa qarşı mubareze merkezi", "мережа «Правда»": "«Pravda» şebekesi", "нові медіа": "yañı mediyalar",
