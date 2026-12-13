@@ -1,0 +1,42 @@
+{
+  "slug": "tomash-matrashek",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "expert",
+  "name": {
+    "uk": "Томаш Матрашек",
+    "en": "Tomash Matrashek"
+  },
+  "sort": {
+    "uk": "Матрашек Томаш",
+    "en": "Matrashek Tomash"
+  },
+  "role": {
+    "uk": "польський історик",
+    "en": "Polish historian"
+  },
+  "summary": {
+    "uk": "Польський історик, автор тексту про ОУН і вбивство Броніслава Пєрацького на ZAXID.NET.",
+    "en": "Polish historian, author of a piece on the OUN and the assassination of Bronisław Pieracki for ZAXID.NET."
+  },
+  "bio": {
+    "uk": "Томаш Матрашек — польський історик.\n\n2010 року написав для ZAXID.NET текст про ОУН і вбивство міністра внутрішніх справ Польщі Броніслава Пєрацького."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Польща"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://zaxid.net/oun_i_vbivstvo_bronislava_pyeratskogo_n1110318",
+    "quote": "Томаш Матрашек"
+  },
+  "sources": [
+    {
+      "title": "ZAXID.NET",
+      "url": "https://zaxid.net/oun_i_vbivstvo_bronislava_pyeratskogo_n1110318"
+    }
+  ],
+  "updated": "2026-12-13"
+}

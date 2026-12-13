@@ -1,0 +1,41 @@
+{
+  "slug": "anatolii-vlasiuk",
+  "group": "ua",
+  "kind": "journalist",
+  "name": {
+    "uk": "Анатолій Власюк",
+    "en": "Anatolii Vlasiuk"
+  },
+  "sort": {
+    "uk": "Власюк Анатолій",
+    "en": "Vlasiuk Anatolii"
+  },
+  "role": {
+    "uk": "журналіст, редактор газети «Тустань»",
+    "en": "journalist, editor of the Tustan newspaper"
+  },
+  "summary": {
+    "uk": "Журналіст, редактор газети «Тустань» (Борислав). Писав в «Українській правді» про автобіографію Степана Бандери.",
+    "en": "Journalist and editor of the Tustan newspaper in Boryslav. Wrote for Ukrainska Pravda about Stepan Bandera's autobiography."
+  },
+  "bio": {
+    "uk": "Анатолій Власюк — журналіст, редактор газети «Тустань» у Бориславі на Львівщині.\n\n1 січня 2013 року в «Українській правді» написав колонку про автобіографію «Мої життєписні дані», яку Степан Бандера склав у квітні 1959 року для американського генерального консульства в Мюнхені."
+  },
+  "facts": [
+    [
+      "Видання",
+      "«Тустань»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.pravda.com.ua/columns/2013/01/01/6980799/",
+    "quote": "Анатолій Власюк редактор газети \"Тустань\", Борислав, Львівська область"
+  },
+  "sources": [
+    {
+      "title": "Українська правда",
+      "url": "https://www.pravda.com.ua/columns/2013/01/01/6980799/"
+    }
+  ],
+  "updated": "2026-12-13"
+}

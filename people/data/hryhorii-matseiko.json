@@ -1,0 +1,50 @@
+{
+  "slug": "hryhorii-matseiko",
+  "group": "ua",
+  "kind": "other",
+  "name": {
+    "uk": "Григорій Мацейко",
+    "en": "Hryhorii Matseiko"
+  },
+  "sort": {
+    "uk": "Мацейко Григорій",
+    "en": "Matseiko Hryhorii"
+  },
+  "role": {
+    "uk": "бойовик ОУН",
+    "en": "OUN militant"
+  },
+  "summary": {
+    "uk": "Бойовик ОУН, який 15 червня 1934 року у Варшаві вбив міністра внутрішніх справ Польщі Броніслава Пєрацького.",
+    "en": "OUN militant who killed Polish Interior Minister Bronisław Pieracki in Warsaw on 15 June 1934."
+  },
+  "bio": {
+    "uk": "Григорій Мацейко (1913–1966) — львівський друкар, бойовик Організації українських націоналістів.\n\n15 червня 1934 року у Варшаві смертельно поранив міністра внутрішніх справ Польщі Броніслава Пєрацького й утік, пише історик Томаш Матрашек. Виконавця, за словами Святослава Липовецького, Бандера підбирав сам."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1913–1966"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Hryhoriy Matseiko"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://zaxid.net/oun_i_vbivstvo_bronislava_pyeratskogo_n1110318",
+    "quote": "Григорій Мацейко"
+  },
+  "sources": [
+    {
+      "title": "ZAXID.NET: Томаш Матрашек",
+      "url": "https://zaxid.net/oun_i_vbivstvo_bronislava_pyeratskogo_n1110318"
+    },
+    {
+      "title": "Texty.org.ua: Бандера у фотографіях",
+      "url": "https://texty.org.ua/articles/17475/Bandera_u_fotografijah_15_myttevostej_z_zhytta-17475/"
+    }
+  ],
+  "updated": "2026-12-13"
+}

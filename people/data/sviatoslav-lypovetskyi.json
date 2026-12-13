@@ -1,0 +1,44 @@
+{
+  "slug": "sviatoslav-lypovetskyi",
+  "group": "ua",
+  "kind": "expert",
+  "name": {
+    "uk": "Святослав Липовецький",
+    "en": "Sviatoslav Lypovetskyi"
+  },
+  "sort": {
+    "uk": "Липовецький Святослав",
+    "en": "Lypovetskyi Sviatoslav"
+  },
+  "role": {
+    "uk": "історик, публіцист",
+    "en": "historian and writer"
+  },
+  "summary": {
+    "uk": "Український історик і публіцист, автор текстів про Степана Бандеру та ОУН для Texty.org.ua і «Дзеркала тижня».",
+    "en": "Ukrainian historian and writer who has written about Stepan Bandera and the OUN for Texty.org.ua and Dzerkalo Tyzhnia."
+  },
+  "bio": {
+    "uk": "Святослав Липовецький — український історик і публіцист.\n\nПисав про Степана Бандеру, напад на пошту в Городку 1932 року та Варшавський процес для Texty.org.ua і «Дзеркала тижня»."
+  },
+  "facts": [],
+  "nameEvidence": {
+    "url": "https://texty.org.ua/articles/17475/Bandera_u_fotografijah_15_myttevostej_z_zhytta-17475/",
+    "quote": "Святослав ЛИПОВЕЦЬКИЙ"
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: Городок 1932",
+      "url": "https://texty.org.ua/articles/8795/Gorodok_1932_nevdalyj_terakt_stav_pochatkom_uspishnoji-8795/"
+    },
+    {
+      "title": "Texty.org.ua: Бандера у фотографіях",
+      "url": "https://texty.org.ua/articles/17475/Bandera_u_fotografijah_15_myttevostej_z_zhytta-17475/"
+    },
+    {
+      "title": "Дзеркало тижня",
+      "url": "https://zn.ua/ukr/HISTORY/oboroncha-gvardiya-_.html"
+    }
+  ],
+  "updated": "2026-12-13"
+}

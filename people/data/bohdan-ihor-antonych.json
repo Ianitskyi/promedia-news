@@ -1,0 +1,50 @@
+{
+  "slug": "bohdan-ihor-antonych",
+  "group": "ua",
+  "kind": "writer",
+  "name": {
+    "uk": "Богдан-Ігор Антонич",
+    "en": "Bohdan-Ihor Antonych"
+  },
+  "sort": {
+    "uk": "Антонич Богдан-Ігор",
+    "en": "Antonych Bohdan-Ihor"
+  },
+  "role": {
+    "uk": "поет",
+    "en": "poet"
+  },
+  "summary": {
+    "uk": "Український поет. Серед інших писав про події в Городку 1932 року.",
+    "en": "Ukrainian poet. Among others, he wrote about the 1932 events in Horodok."
+  },
+  "bio": {
+    "uk": "Богдан-Ігор Антонич (1909–1937) — український поет.\n\nTexty.org.ua називає його серед найвидатніших тогочасних літераторів, які відгукнулися на події в Городку 1932 року."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1909–1937"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Bohdan Ihor Antonych"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/1575459.html",
+    "quote": "Богдан-Ігор Антонич народився на Лемківщині 5 жовтня 1909 року"
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: Городок 1932",
+      "url": "https://texty.org.ua/articles/8795/Gorodok_1932_nevdalyj_terakt_stav_pochatkom_uspishnoji-8795/"
+    },
+    {
+      "title": "Радіо Свобода",
+      "url": "https://www.radiosvoboda.org/a/1575459.html"
+    }
+  ],
+  "updated": "2026-12-13"
+}

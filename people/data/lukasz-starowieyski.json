@@ -1,0 +1,42 @@
+{
+  "slug": "lukasz-starowieyski",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "expert",
+  "name": {
+    "uk": "Лукаш Старовейський",
+    "en": "Łukasz Starowieyski"
+  },
+  "sort": {
+    "uk": "Старовейський Лукаш",
+    "en": "Starowieyski Łukasz"
+  },
+  "role": {
+    "uk": "польський історик, автор dzieje.pl",
+    "en": "Polish historian, author at dzieje.pl"
+  },
+  "summary": {
+    "uk": "Польський історик, автор порталу dzieje.pl Музею історії Польщі. Писав про Варшавський процес над убивцями міністра Пєрацького.",
+    "en": "Polish historian and author at dzieje.pl, the Museum of Polish History's portal. He has written about the Warsaw trial of minister Pieracki's assassins."
+  },
+  "bio": {
+    "uk": "Лукаш Старовейський — польський історик, автор порталу dzieje.pl Музею історії Польщі.\n\n2021 року написав для порталу текст до 85-ї річниці вироку у Варшавському процесі над ОУН."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Польща"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://dzieje.pl/rozmaitosci-historyczne/wyrok-z-konsekwencjami-85-lat-temu-sad-skazal-zabojcow-ministra-pierackiego",
+    "quote": "Łukasz Starowieyski"
+  },
+  "sources": [
+    {
+      "title": "dzieje.pl",
+      "url": "https://dzieje.pl/rozmaitosci-historyczne/wyrok-z-konsekwencjami-85-lat-temu-sad-skazal-zabojcow-ministra-pierackiego"
+    }
+  ],
+  "updated": "2026-12-13"
+}

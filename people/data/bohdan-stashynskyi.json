@@ -1,0 +1,46 @@
+{
+  "slug": "bohdan-stashynskyi",
+  "group": "ua",
+  "kind": "other",
+  "name": {
+    "uk": "Богдан Сташинський",
+    "en": "Bohdan Stashynskyi"
+  },
+  "sort": {
+    "uk": "Сташинський Богдан",
+    "en": "Stashynskyi Bohdan"
+  },
+  "role": {
+    "uk": "агент КДБ",
+    "en": "KGB agent"
+  },
+  "summary": {
+    "uk": "Агент КДБ, який 15 жовтня 1959 року вбив Степана Бандеру в Мюнхені.",
+    "en": "KGB agent who killed Stepan Bandera in Munich on 15 October 1959."
+  },
+  "bio": {
+    "uk": "Богдан Сташинський — агент КДБ. 15 жовтня 1959 року в Мюнхені вбив Степана Бандеру, вистріливши в нього отрутою з пістолета-шприца, пише NV."
+  },
+  "facts": [
+    [
+      "Рік убивства Бандери",
+      "1959"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Bohdan Stashynsky"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://nv.ua/ukr/project/holos-ukrajinskoho-natsionalizmu-2517015.html",
+    "quote": "Богдан Сташинський"
+  },
+  "sources": [
+    {
+      "title": "NV: Голос українського націоналізму",
+      "url": "https://nv.ua/ukr/project/holos-ukrajinskoho-natsionalizmu-2517015.html"
+    }
+  ],
+  "updated": "2026-12-13"
+}

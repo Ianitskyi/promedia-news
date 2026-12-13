@@ -1,0 +1,45 @@
+{
+  "slug": "dariia-hnatkivska",
+  "group": "ua",
+  "kind": "other",
+  "name": {
+    "uk": "Дарія Гнатківська",
+    "en": "Dariia Hnatkivska"
+  },
+  "sort": {
+    "uk": "Гнатківська Дарія",
+    "en": "Hnatkivska Dariia"
+  },
+  "role": {
+    "uk": "учасниця ОУН, підсудна Варшавського процесу",
+    "en": "OUN member, defendant at the Warsaw trial"
+  },
+  "summary": {
+    "uk": "Учасниця ОУН, одна з підсудних Варшавського процесу 1935–1936 років. Разом зі Степаном Бандерою відмовилася говорити в суді польською.",
+    "en": "OUN member and one of the defendants at the 1935–1936 Warsaw trial. Like Stepan Bandera, she refused to speak Polish in court."
+  },
+  "bio": {
+    "uk": "Дарія Гнатківська (1912–1989) — учасниця Організації українських націоналістів.\n\nНа Варшавському процесі 1935–1936 років сиділа на лаві підсудних разом зі Степаном Бандерою і, як і він, відмовилася відповідати польською, пише тижневик The Warsaw Weekly."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1912–1989"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://unwla.org/pdf-publications/our-life-magazine-1989-april-04/page/6",
+    "quote": "СВ. ПАМ’ЯТІ ДАРІЇ ГНАТКІВСЬКОЇ-ЛЕБЕДЬ"
+  },
+  "sources": [
+    {
+      "title": "The Warsaw Weekly, 1935, № 46",
+      "url": "https://jbc.bj.uj.edu.pl/Content/937099"
+    },
+    {
+      "title": "Наше життя, 1989, квітень",
+      "url": "https://unwla.org/pdf-publications/our-life-magazine-1989-april-04/page/6"
+    }
+  ],
+  "updated": "2026-12-13"
+}

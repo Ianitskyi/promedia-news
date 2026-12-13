@@ -1,0 +1,50 @@
+{
+  "slug": "oleh-olzhych",
+  "group": "ua",
+  "kind": "writer",
+  "name": {
+    "uk": "Олег Ольжич",
+    "en": "Oleh Olzhych"
+  },
+  "sort": {
+    "uk": "Ольжич Олег",
+    "en": "Olzhych Oleh"
+  },
+  "role": {
+    "uk": "поет, діяч ОУН",
+    "en": "poet and OUN activist"
+  },
+  "summary": {
+    "uk": "Поет і діяч ОУН (справжнє прізвище Кандиба). Серед інших писав про події в Городку 1932 року.",
+    "en": "Poet and OUN activist (born Kandyba). Among others, he wrote about the 1932 events in Horodok."
+  },
+  "bio": {
+    "uk": "Олег Ольжич (справжнє прізвище Кандиба, 1907–1944) — український поет і діяч Організації українських націоналістів.\n\nTexty.org.ua називає його серед літераторів, які відгукнулися на події в Городку 1932 року. Загинув у німецькому концтаборі Заксенгаузен."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1907–1944"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Oleh Olzhych"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://texty.org.ua/articles/8795/Gorodok_1932_nevdalyj_terakt_stav_pochatkom_uspishnoji-8795/",
+    "quote": "Олега Кандиби-Ольжича"
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: Городок 1932",
+      "url": "https://texty.org.ua/articles/8795/Gorodok_1932_nevdalyj_terakt_stav_pochatkom_uspishnoji-8795/"
+    },
+    {
+      "title": "Texty.org.ua: Бандера у фотографіях",
+      "url": "https://texty.org.ua/articles/17475/Bandera_u_fotografijah_15_myttevostej_z_zhytta-17475/"
+    }
+  ],
+  "updated": "2026-12-13"
+}

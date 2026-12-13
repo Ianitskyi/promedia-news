@@ -1,0 +1,51 @@
+{
+  "slug": "kai-struve",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "expert",
+  "name": {
+    "uk": "Кай Струве",
+    "en": "Kai Struve"
+  },
+  "sort": {
+    "uk": "Струве Кай",
+    "en": "Struve Kai"
+  },
+  "role": {
+    "uk": "німецький історик, Університет Галле-Віттенберг",
+    "en": "German historian, Martin Luther University Halle-Wittenberg"
+  },
+  "summary": {
+    "uk": "Німецький історик з Університету Мартіна Лютера в Галле-Віттенберзі, автор аналізу про Степана Бандеру для Ukraine-Analysen (2022).",
+    "en": "German historian at Martin Luther University Halle-Wittenberg and author of a 2022 analysis of Stepan Bandera for Ukraine-Analysen."
+  },
+  "bio": {
+    "uk": "Кай Струве — німецький історик, працює в Університеті Мартіна Лютера в Галле-Віттенберзі.\n\n2022 року опублікував у Ukraine-Analysen (видання поширює Федеральний центр політичної освіти bpb) аналіз «Степан Бандера: історія, пам'ять і пропаганда»."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Німеччина"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "de:Kai Struve"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.bpb.de/themen/europa/ukraine-analysen/nr-270/",
+    "quote": "Dr. Kai Struve, Von Kai Struve (Martin-Luther-Universität Halle-Wittenberg)"
+  },
+  "sources": [
+    {
+      "title": "bpb.de: Ukraine-Analysen 270",
+      "url": "https://bpb.de/themen/europa/ukraine-analysen/nr-270/509748/analyse-stepan-bandera-geschichte-erinnerung-und-propaganda/"
+    },
+    {
+      "title": "Open Access LMU",
+      "url": "https://epub.ub.uni-muenchen.de/122680/"
+    }
+  ],
+  "updated": "2026-12-13"
+}

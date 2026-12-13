@@ -1,0 +1,46 @@
+{
+  "slug": "olena-teliha",
+  "group": "ua",
+  "kind": "writer",
+  "name": {
+    "uk": "Олена Теліга",
+    "en": "Olena Teliha"
+  },
+  "sort": {
+    "uk": "Теліга Олена",
+    "en": "Teliha Olena"
+  },
+  "role": {
+    "uk": "поетка, публіцистка",
+    "en": "poet and essayist"
+  },
+  "summary": {
+    "uk": "Українська поетка й публіцистка. Серед інших писала про напад ОУН на пошту в Городку 1932 року.",
+    "en": "Ukrainian poet and essayist. Among other things, she wrote about the OUN's 1932 raid on the post office in Horodok."
+  },
+  "bio": {
+    "uk": "Олена Теліга (1906–1942) — українська поетка й публіцистка.\n\nTexty.org.ua називає її серед літераторів, які відгукнулися на події в Городку 1932 року, коли бойовики ОУН невдало напали на пошту, а Василя Біласа й Дмитра Данилишина стратили."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1906–1942"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Olena Teliha"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://texty.org.ua/articles/8795/Gorodok_1932_nevdalyj_terakt_stav_pochatkom_uspishnoji-8795/",
+    "quote": "Олени Теліги"
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: Городок 1932",
+      "url": "https://texty.org.ua/articles/8795/Gorodok_1932_nevdalyj_terakt_stav_pochatkom_uspishnoji-8795/"
+    }
+  ],
+  "updated": "2026-12-13"
+}

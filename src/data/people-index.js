@@ -301,6 +301,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anatolii-vlasiuk",
+    "tag": "Анатолій Власюк",
+    "aliases": [],
+    "name": {
+      "uk": "Анатолій Власюк",
+      "en": "Anatolii Vlasiuk"
+    },
+    "role": {
+      "uk": "журналіст, редактор газети «Тустань»",
+      "en": "journalist, editor of the Tustan newspaper"
+    },
+    "summary": {
+      "uk": "Журналіст, редактор газети «Тустань» (Борислав). Писав в «Українській правді» про автобіографію Степана Бандери.",
+      "en": "Journalist and editor of the Tustan newspaper in Boryslav. Wrote for Ukrainska Pravda about Stepan Bandera's autobiography."
+    }
+  },
+  {
     "slug": "andrzej-poczobut",
     "tag": "Анджей Почобут",
     "aliases": [
@@ -462,6 +479,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст і літературознавець, останній редактор «Ради»; 1920 року — міністр закордонних справ УНР.",
       "en": "Journalist and literary scholar, Rada's last editor; in 1920 foreign minister of the Ukrainian People's Republic."
+    }
+  },
+  {
+    "slug": "andrii-sadovyi",
+    "tag": "Андрій Садовий",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Садовий",
+      "en": "Andrii Sadovyi"
+    },
+    "role": {
+      "uk": "міський голова Львова",
+      "en": "mayor of Lviv"
+    },
+    "summary": {
+      "uk": "Міський голова Львова з 2006 року. 26 лютого 2022 року назвав коктейлі Молотова «бандера-смузі».",
+      "en": "Mayor of Lviv since 2006. On 26 February 2022 he called Molotov cocktails 'Bandera smoothies'."
     }
   },
   {
@@ -1062,6 +1096,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bohdan-stashynskyi",
+    "tag": "Богдан Сташинський",
+    "aliases": [],
+    "name": {
+      "uk": "Богдан Сташинський",
+      "en": "Bohdan Stashynskyi"
+    },
+    "role": {
+      "uk": "агент КДБ",
+      "en": "KGB agent"
+    },
+    "summary": {
+      "uk": "Агент КДБ, який 15 жовтня 1959 року вбив Степана Бандеру в Мюнхені.",
+      "en": "KGB agent who killed Stepan Bandera in Munich on 15 October 1959."
+    }
+  },
+  {
+    "slug": "bohdan-ihor-antonych",
+    "tag": "Богдан-Ігор Антонич",
+    "aliases": [],
+    "name": {
+      "uk": "Богдан-Ігор Антонич",
+      "en": "Bohdan-Ihor Antonych"
+    },
+    "role": {
+      "uk": "поет",
+      "en": "poet"
+    },
+    "summary": {
+      "uk": "Український поет. Серед інших писав про події в Городку 1932 року.",
+      "en": "Ukrainian poet. Among others, he wrote about the 1932 events in Horodok."
+    }
+  },
+  {
     "slug": "borys-hrinchenko",
     "tag": "Борис Грінченко",
     "aliases": [],
@@ -1169,6 +1237,23 @@ export const PEOPLE = [
       "uk": "Досліджує використання штучного інтелекту в китайських інформаційних операціях.",
       "en": "Researches the use of artificial intelligence in Chinese information operations.",
       "de": "Erforscht den Einsatz künstlicher Intelligenz in chinesischen Informationsoperationen."
+    }
+  },
+  {
+    "slug": "bronislaw-pieracki",
+    "tag": "Броніслав Пєрацький",
+    "aliases": [],
+    "name": {
+      "uk": "Броніслав Пєрацький",
+      "en": "Bronisław Pieracki"
+    },
+    "role": {
+      "uk": "міністр внутрішніх справ Польщі",
+      "en": "Polish Minister of the Interior"
+    },
+    "summary": {
+      "uk": "Міністр внутрішніх справ Польщі, якого 15 червня 1934 року у Варшаві вбив бойовик ОУН Григорій Мацейко.",
+      "en": "Polish Minister of the Interior, assassinated in Warsaw on 15 June 1934 by OUN militant Hryhorii Matseiko."
     }
   },
   {
@@ -1382,6 +1467,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка AP, яка разом із Мстиславом Черновим і Євгеном Малолєткою документувала облогу Маріуполя у 2022 році.",
       "en": "AP journalist who, with Mstyslav Chernov and Yevhen Maloletka, documented the siege of Mariupol in 2022."
+    }
+  },
+  {
+    "slug": "vasyl-bilas",
+    "tag": "Василь Білас",
+    "aliases": [],
+    "name": {
+      "uk": "Василь Білас",
+      "en": "Vasyl Bilas"
+    },
+    "role": {
+      "uk": "бойовик ОУН",
+      "en": "OUN militant"
+    },
+    "summary": {
+      "uk": "Бойовик ОУН, учасник нападу на пошту в Городку 1932 року. Його страту ОУН перетворила на масову кампанію.",
+      "en": "OUN militant who took part in the 1932 raid on the Horodok post office. The OUN turned his execution into a mass campaign."
     }
   },
   {
@@ -2125,6 +2227,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hryhorii-matseiko",
+    "tag": "Григорій Мацейко",
+    "aliases": [],
+    "name": {
+      "uk": "Григорій Мацейко",
+      "en": "Hryhorii Matseiko"
+    },
+    "role": {
+      "uk": "бойовик ОУН",
+      "en": "OUN militant"
+    },
+    "summary": {
+      "uk": "Бойовик ОУН, який 15 червня 1934 року у Варшаві вбив міністра внутрішніх справ Польщі Броніслава Пєрацького.",
+      "en": "OUN militant who killed Polish Interior Minister Bronisław Pieracki in Warsaw on 15 June 1934."
+    }
+  },
+  {
     "slug": "hulnara-abdulaieva",
     "tag": "Гульнара Абдулаєва",
     "aliases": [
@@ -2366,6 +2485,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керівниця управління розвитку корпоративної культури Суспільного мовлення.",
       "en": "Head of corporate culture development at Ukraine's public broadcaster Suspilne."
+    }
+  },
+  {
+    "slug": "dariia-hnatkivska",
+    "tag": "Дарія Гнатківська",
+    "aliases": [],
+    "name": {
+      "uk": "Дарія Гнатківська",
+      "en": "Dariia Hnatkivska"
+    },
+    "role": {
+      "uk": "учасниця ОУН, підсудна Варшавського процесу",
+      "en": "OUN member, defendant at the Warsaw trial"
+    },
+    "summary": {
+      "uk": "Учасниця ОУН, одна з підсудних Варшавського процесу 1935–1936 років. Разом зі Степаном Бандерою відмовилася говорити в суді польською.",
+      "en": "OUN member and one of the defendants at the 1935–1936 Warsaw trial. Like Stepan Bandera, she refused to speak Polish in court."
     }
   },
   {
@@ -3049,6 +3185,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-danylyshyn",
+    "tag": "Дмитро Данилишин",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Данилишин",
+      "en": "Dmytro Danylyshyn"
+    },
+    "role": {
+      "uk": "бойовик ОУН",
+      "en": "OUN militant"
+    },
+    "summary": {
+      "uk": "Бойовик ОУН, учасник нападу на пошту в Городку 1932 року. Його страту ОУН перетворила на масову кампанію.",
+      "en": "OUN militant who took part in the 1932 raid on the Horodok post office. The OUN turned his execution into a mass campaign."
+    }
+  },
+  {
     "slug": "dmytro-zinchuk",
     "tag": "Дмитро Зінчук",
     "aliases": [],
@@ -3614,6 +3767,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevhen-yashchuk",
+    "tag": "Євген Ящук",
+    "aliases": [],
+    "name": {
+      "uk": "Євген Ящук",
+      "en": "Yevhen Yashchuk"
+    },
+    "role": {
+      "uk": "історик, аспірант Оксфордського університету",
+      "en": "historian, DPhil student at the University of Oxford"
+    },
+    "summary": {
+      "uk": "Український історик, аспірант Оксфордського університету. Автор есею в Baltic Worlds про те, як образ Бандери живе в українських мемах.",
+      "en": "Ukrainian historian and DPhil student at the University of Oxford. Author of a Baltic Worlds essay on how Bandera lives on in Ukrainian memes."
+    }
+  },
+  {
     "slug": "yevhenii-sakun",
     "tag": "Євгеній Сакун",
     "aliases": [],
@@ -4092,6 +4262,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Чеський журналіст, колишній працівник BBC. Його призначення на чолі Чеського телебачення наприкінці 2000 року спричинило «телевізійну кризу» і масові протести.",
       "en": "Czech journalist and former BBC employee whose appointment as head of Czech Television at the end of 2000 triggered the 'Czech TV crisis' and mass protests."
+    }
+  },
+  {
+    "slug": "kai-struve",
+    "tag": "Кай Струве",
+    "aliases": [],
+    "name": {
+      "uk": "Кай Струве",
+      "en": "Kai Struve"
+    },
+    "role": {
+      "uk": "німецький історик, Університет Галле-Віттенберг",
+      "en": "German historian, Martin Luther University Halle-Wittenberg"
+    },
+    "summary": {
+      "uk": "Німецький історик з Університету Мартіна Лютера в Галле-Віттенберзі, автор аналізу про Степана Бандеру для Ukraine-Analysen (2022).",
+      "en": "German historian at Martin Luther University Halle-Wittenberg and author of a 2022 analysis of Stepan Bandera for Ukraine-Analysen."
     }
   },
   {
@@ -4802,6 +4989,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перший журналіст, проти якого у Швейцарії висунули обвинувачення за законом про банківську таємницю.",
       "en": "The first journalist charged under Switzerland's banking secrecy law."
+    }
+  },
+  {
+    "slug": "lukasz-starowieyski",
+    "tag": "Лукаш Старовейський",
+    "aliases": [],
+    "name": {
+      "uk": "Лукаш Старовейський",
+      "en": "Łukasz Starowieyski"
+    },
+    "role": {
+      "uk": "польський історик, автор dzieje.pl",
+      "en": "Polish historian, author at dzieje.pl"
+    },
+    "summary": {
+      "uk": "Польський історик, автор порталу dzieje.pl Музею історії Польщі. Писав про Варшавський процес над убивцями міністра Пєрацького.",
+      "en": "Polish historian and author at dzieje.pl, the Museum of Polish History's portal. He has written about the Warsaw trial of minister Pieracki's assassins."
     }
   },
   {
@@ -5585,6 +5789,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mieczyslaw-lepecki",
+    "tag": "Мечислав Лепецький",
+    "aliases": [],
+    "name": {
+      "uk": "Мечислав Лепецький",
+      "en": "Mieczysław Lepecki"
+    },
+    "role": {
+      "uk": "ад'ютант маршала Пілсудського",
+      "en": "adjutant to Marshal Piłsudski"
+    },
+    "summary": {
+      "uk": "Ад'ютант маршала Юзефа Пілсудського. Згадував, що вбивство міністра Пєрацького люди при владі сприйняли як убивство друга.",
+      "en": "Adjutant to Marshal Józef Piłsudski. He recalled that people in power saw the killing of minister Pieracki as the murder of a friend."
+    }
+  },
+  {
     "slug": "mzia-amaglobeli",
     "tag": "Мзія Амаглобелі",
     "aliases": [
@@ -5602,6 +5823,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновниця незалежних видань Batumelebi і Netgazeti, лауреатка премії Сахарова 2025 року. Відбуває дворічне ув'язнення після суду, який RSF вважає несправедливим.",
       "en": "Founder of the independent outlets Batumelebi and Netgazeti and a 2025 Sakharov Prize laureate. Serving a two-year sentence after a trial RSF considers unfair."
+    }
+  },
+  {
+    "slug": "mykola-lebed",
+    "tag": "Микола Лебедь",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Лебедь",
+      "en": "Mykola Lebed"
+    },
+    "role": {
+      "uk": "діяч ОУН",
+      "en": "OUN activist"
+    },
+    "summary": {
+      "uk": "Діяч ОУН, один з організаторів замаху на міністра Броніслава Пєрацького. На Варшавському процесі 1935–1936 років відмовився говорити польською.",
+      "en": "OUN activist and one of the organisers of the assassination of minister Bronisław Pieracki. At the 1935–1936 Warsaw trial he refused to speak Polish."
+    }
+  },
+  {
+    "slug": "mykola-lemyk",
+    "tag": "Микола Лемик",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Лемик",
+      "en": "Mykola Lemyk"
+    },
+    "role": {
+      "uk": "бойовик ОУН",
+      "en": "OUN militant"
+    },
+    "summary": {
+      "uk": "Бойовик ОУН, який 1933 року застрелив у Львові співробітника радянського консульства. Виконавця, за словами історика Святослава Липовецького, підбирав сам Бандера.",
+      "en": "OUN militant who shot an employee of the Soviet consulate in Lviv in 1933. According to historian Sviatoslav Lypovetskyi, Bandera chose him personally."
     }
   },
   {
@@ -6458,6 +6713,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-olzhych",
+    "tag": "Олег Ольжич",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Ольжич",
+      "en": "Oleh Olzhych"
+    },
+    "role": {
+      "uk": "поет, діяч ОУН",
+      "en": "poet and OUN activist"
+    },
+    "summary": {
+      "uk": "Поет і діяч ОУН (справжнє прізвище Кандиба). Серед інших писав про події в Городку 1932 року.",
+      "en": "Poet and OUN activist (born Kandyba). Among others, he wrote about the 1932 events in Horodok."
+    }
+  },
+  {
     "slug": "oleh-onysko",
     "tag": "Олег Онисько",
     "aliases": [],
@@ -6720,6 +6992,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Уперше призначена до Нацради у квітні 2020 року, перепризначена 9 грудня 2026 року. У грудні 2021 року її обрали відповідальною секретаркою регулятора.",
       "en": "First appointed in April 2020 and reappointed on 9 December 2026. Elected the Council’s executive secretary in December 2021."
+    }
+  },
+  {
+    "slug": "olena-teliha",
+    "tag": "Олена Теліга",
+    "aliases": [],
+    "name": {
+      "uk": "Олена Теліга",
+      "en": "Olena Teliha"
+    },
+    "role": {
+      "uk": "поетка, публіцистка",
+      "en": "poet and essayist"
+    },
+    "summary": {
+      "uk": "Українська поетка й публіцистка. Серед інших писала про напад ОУН на пошту в Городку 1932 року.",
+      "en": "Ukrainian poet and essayist. Among other things, she wrote about the OUN's 1932 raid on the post office in Horodok."
     }
   },
   {
@@ -7523,6 +7812,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roman-shukhevych",
+    "tag": "Роман Шухевич",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Шухевич",
+      "en": "Roman Shukhevych"
+    },
+    "role": {
+      "uk": "діяч ОУН, головнокомандувач УПА",
+      "en": "OUN activist, commander-in-chief of the UPA"
+    },
+    "summary": {
+      "uk": "Діяч ОУН, згодом головнокомандувач Української повстанської армії. За даними польського Інституту національної пам'яті, керував замахом на Тадеуша Голувка 1931 року.",
+      "en": "OUN activist and later commander-in-chief of the Ukrainian Insurgent Army. According to Poland's Institute of National Remembrance, he directed the 1931 assassination of Tadeusz Hołówko."
+    }
+  },
+  {
     "slug": "ros-atkins",
     "tag": "Рос Аткінс",
     "aliases": [],
@@ -7665,6 +7971,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Письменниця й журналістка з Криму, авторка романів «Лазар» і «Дім солі», членкиня Українського ПЕН.",
       "en": "Writer and journalist from Crimea, author of the novels Lazarus and The House of Salt, member of PEN Ukraine."
+    }
+  },
+  {
+    "slug": "sviatoslav-lypovetskyi",
+    "tag": "Святослав Липовецький",
+    "aliases": [],
+    "name": {
+      "uk": "Святослав Липовецький",
+      "en": "Sviatoslav Lypovetskyi"
+    },
+    "role": {
+      "uk": "історик, публіцист",
+      "en": "historian and writer"
+    },
+    "summary": {
+      "uk": "Український історик і публіцист, автор текстів про Степана Бандеру та ОУН для Texty.org.ua і «Дзеркала тижня».",
+      "en": "Ukrainian historian and writer who has written about Stepan Bandera and the OUN for Texty.org.ua and Dzerkalo Tyzhnia."
     }
   },
   {
@@ -8059,6 +8382,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "stepan-bandera",
+    "tag": "Степан Бандера",
+    "aliases": [],
+    "name": {
+      "uk": "Степан Бандера",
+      "en": "Stepan Bandera"
+    },
+    "role": {
+      "uk": "провідник ОУН",
+      "en": "leader of the OUN"
+    },
+    "summary": {
+      "uk": "Провідник Організації українських націоналістів. Будував підпільну пресу ОУН, керував її масовими кампаніями, на Варшавському процесі 1935–1936 років перетворив суд на трибуну.",
+      "en": "Leader of the Organisation of Ukrainian Nationalists. He organised the OUN's underground press and mass campaigns and turned the 1935–1936 Warsaw trial into a platform."
+    }
+  },
+  {
     "slug": "stephen-capus",
     "tag": "Стівен Капус",
     "aliases": [
@@ -8183,6 +8523,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Автор книжки «Між світом і мною», колишній кореспондент The Atlantic; співзасновник PEN Writes US.",
       "en": "Author of Between the World and Me and former correspondent for The Atlantic; co-founder of PEN Writes US."
+    }
+  },
+  {
+    "slug": "tadeusz-holowko",
+    "tag": "Тадеуш Голувко",
+    "aliases": [],
+    "name": {
+      "uk": "Тадеуш Голувко",
+      "en": "Tadeusz Hołówko"
+    },
+    "role": {
+      "uk": "польський політик",
+      "en": "Polish politician"
+    },
+    "summary": {
+      "uk": "Польський політик з табору Юзефа Пілсудського, прихильник польсько-українського порозуміння. 1931 року його вбили бойовики ОУН.",
+      "en": "Polish politician from Józef Piłsudski's camp and an advocate of Polish-Ukrainian reconciliation. OUN militants killed him in 1931."
     }
   },
   {
@@ -8660,6 +9017,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновник Denník N, відповідає за цифровий напрям видання й платформу передплат REMP.",
       "en": "Co-founder of Denník N, responsible for its digital operations and the REMP subscription platform."
+    }
+  },
+  {
+    "slug": "tomash-matrashek",
+    "tag": "Томаш Матрашек",
+    "aliases": [],
+    "name": {
+      "uk": "Томаш Матрашек",
+      "en": "Tomash Matrashek"
+    },
+    "role": {
+      "uk": "польський історик",
+      "en": "Polish historian"
+    },
+    "summary": {
+      "uk": "Польський історик, автор тексту про ОУН і вбивство Броніслава Пєрацького на ZAXID.NET.",
+      "en": "Polish historian, author of a piece on the OUN and the assassination of Bronisław Pieracki for ZAXID.NET."
     }
   },
   {
@@ -9507,6 +9881,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Народний депутат від партії «Голос», перший заступник голови фінансового комітету Верховної Ради. Веде власні канали в соцмережах і розслідує, хто стоїть за анонімними телеграм-каналами.",
       "en": "MP from the Holos party and first deputy chair of the Verkhovna Rada's finance committee. Runs his own social media channels and investigates who is behind anonymous Telegram channels."
+    }
+  },
+  {
+    "slug": "yaroslav-stetsko",
+    "tag": "Ярослав Стецько",
+    "aliases": [],
+    "name": {
+      "uk": "Ярослав Стецько",
+      "en": "Yaroslav Stetsko"
+    },
+    "role": {
+      "uk": "діяч ОУН, заступник Бандери",
+      "en": "OUN activist, Bandera's deputy"
+    },
+    "summary": {
+      "uk": "Заступник Степана Бандери, який 30 червня 1941 року проголосив у Львові Акт відновлення Української держави.",
+      "en": "Stepan Bandera's deputy, who proclaimed the restoration of the Ukrainian state in Lviv on 30 June 1941."
     }
   },
   {

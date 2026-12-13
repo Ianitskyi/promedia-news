@@ -1,0 +1,55 @@
+{
+  "slug": "bronislaw-pieracki",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "official",
+  "name": {
+    "uk": "Броніслав Пєрацький",
+    "en": "Bronisław Pieracki"
+  },
+  "sort": {
+    "uk": "Пєрацький Броніслав",
+    "en": "Pieracki Bronisław"
+  },
+  "role": {
+    "uk": "міністр внутрішніх справ Польщі",
+    "en": "Polish Minister of the Interior"
+  },
+  "summary": {
+    "uk": "Міністр внутрішніх справ Польщі, якого 15 червня 1934 року у Варшаві вбив бойовик ОУН Григорій Мацейко.",
+    "en": "Polish Minister of the Interior, assassinated in Warsaw on 15 June 1934 by OUN militant Hryhorii Matseiko."
+  },
+  "bio": {
+    "uk": "Броніслав Пєрацький (1895–1934) — польський політик, міністр внутрішніх справ Польщі.\n\n15 червня 1934 року у Варшаві його смертельно поранив бойовик ОУН Григорій Мацейко. Через це вбивство відбувся Варшавський процес 1935–1936 років над Степаном Бандерою та іншими членами ОУН."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1895–1934"
+    ],
+    [
+      "Країна",
+      "Польща"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Bronisław Pieracki"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://zaxid.net/oun_i_vbivstvo_bronislava_pyeratskogo_n1110318",
+    "quote": "Броніслава Пєрацького"
+  },
+  "sources": [
+    {
+      "title": "ZAXID.NET: Томаш Матрашек",
+      "url": "https://zaxid.net/oun_i_vbivstvo_bronislava_pyeratskogo_n1110318"
+    },
+    {
+      "title": "dzieje.pl: Лукаш Старовейський",
+      "url": "https://dzieje.pl/rozmaitosci-historyczne/wyrok-z-konsekwencjami-85-lat-temu-sad-skazal-zabojcow-ministra-pierackiego"
+    }
+  ],
+  "updated": "2026-12-13"
+}

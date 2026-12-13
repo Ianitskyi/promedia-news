@@ -1,0 +1,58 @@
+{
+  "slug": "stepan-bandera",
+  "group": "ua",
+  "kind": "other",
+  "name": {
+    "uk": "Степан Бандера",
+    "en": "Stepan Bandera"
+  },
+  "sort": {
+    "uk": "Бандера Степан",
+    "en": "Bandera Stepan"
+  },
+  "role": {
+    "uk": "провідник ОУН",
+    "en": "leader of the OUN"
+  },
+  "summary": {
+    "uk": "Провідник Організації українських націоналістів. Будував підпільну пресу ОУН, керував її масовими кампаніями, на Варшавському процесі 1935–1936 років перетворив суд на трибуну.",
+    "en": "Leader of the Organisation of Ukrainian Nationalists. He organised the OUN's underground press and mass campaigns and turned the 1935–1936 Warsaw trial into a platform."
+  },
+  "bio": {
+    "uk": "Степан Бандера (1909–1959) — провідник Організації українських націоналістів. Народився 1 січня 1909 року в Старому Угринові на Калущині в родині греко-католицького священника.\n\nНа початку 1930-х відповідав в ОУН за доставку підпільних видань до Галичини, згодом очолив її пропагандистську роботу, а 1933 року став крайовим провідником. 1934 року його заарештувала польська поліція, на Варшавському процесі 1935–1936 років засудили до смертної кари, яку замінили довічним ув'язненням. Вийшов із в'язниці у вересні 1939 року. 1941 року німці заарештували його після проголошення Акта 30 червня. 15 жовтня 1959 року агент КДБ Богдан Сташинський убив Бандеру в Мюнхені."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1909–1959"
+    ],
+    [
+      "Організація",
+      "ОУН"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Stepan Bandera"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://osvita.ua/vnz/reports/history/4694/",
+    "quote": "Степан Бандера"
+  },
+  "sources": [
+    {
+      "title": "Автобіографія Степана Бандери (Освіта.ua)",
+      "url": "https://osvita.ua/vnz/reports/history/4694/"
+    },
+    {
+      "title": "NV: Голос українського націоналізму",
+      "url": "https://nv.ua/ukr/project/holos-ukrajinskoho-natsionalizmu-2517015.html"
+    },
+    {
+      "title": "bpb.de: Kai Struve",
+      "url": "https://bpb.de/themen/europa/ukraine-analysen/nr-270/509748/analyse-stepan-bandera-geschichte-erinnerung-und-propaganda/"
+    }
+  ],
+  "updated": "2026-12-13"
+}

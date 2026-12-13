@@ -1,0 +1,50 @@
+{
+  "slug": "andrii-sadovyi",
+  "group": "ua",
+  "kind": "official",
+  "name": {
+    "uk": "Андрій Садовий",
+    "en": "Andrii Sadovyi"
+  },
+  "sort": {
+    "uk": "Садовий Андрій",
+    "en": "Sadovyi Andrii"
+  },
+  "role": {
+    "uk": "міський голова Львова",
+    "en": "mayor of Lviv"
+  },
+  "summary": {
+    "uk": "Міський голова Львова з 2006 року. 26 лютого 2022 року назвав коктейлі Молотова «бандера-смузі».",
+    "en": "Mayor of Lviv since 2006. On 26 February 2022 he called Molotov cocktails 'Bandera smoothies'."
+  },
+  "bio": {
+    "uk": "Андрій Садовий (нар. 1968) — український політик, міський голова Львова з 2006 року.\n\n26 лютого 2022 року, на початку повномасштабного вторгнення Росії, назвав коктейлі Молотова «бандера-смузі». Ця назва, як пише історик Євген Ящук у журналі Baltic Worlds, пішла на значки, кружки й напої."
+  },
+  "facts": [
+    [
+      "Посада",
+      "міський голова Львова"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Andriy Sadovyi"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://zaxid.net/andriy_sadoviy_vidreaguvav_na_provokatsiyu_polskogo_politika_u_lvovi_n1604692",
+    "quote": "Міський голова Львова Андрій Садовий"
+  },
+  "sources": [
+    {
+      "title": "Baltic Worlds: Yevhen Yashchuk",
+      "url": "https://balticworlds.com/catching-the-specter-stepan-bandera-between-myth-meme-death-and-memory-in-war-turn-ukraine/"
+    },
+    {
+      "title": "ZAXID.NET",
+      "url": "https://zaxid.net/andriy_sadoviy_vidreaguvav_na_provokatsiyu_polskogo_politika_u_lvovi_n1604692"
+    }
+  ],
+  "updated": "2026-12-13"
+}
