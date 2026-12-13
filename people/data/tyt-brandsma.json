@@ -1,0 +1,58 @@
+{
+  "slug": "tyt-brandsma",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "journalist",
+  "name": {
+    "uk": "Тит Брандсма",
+    "en": "Titus Brandsma"
+  },
+  "sort": {
+    "uk": "Брандсма Тит",
+    "en": "Brandsma Titus"
+  },
+  "aliases": [
+    "святий Тит Брандсма"
+  ],
+  "role": {
+    "uk": "священник-кармеліт, журналіст, церковний радник католицьких журналістів Нідерландів",
+    "en": "Carmelite priest, journalist and church adviser to Dutch Catholic journalists"
+  },
+  "summary": {
+    "uk": "Нідерландський священник-кармеліт і журналіст. Виступив проти обов'язкового друку нацистської пропаганди в католицьких газетах, загинув у Дахау 1942 року. Канонізований 2022 року; журналісти пропонують зробити його покровителем професії.",
+    "en": "Dutch Carmelite priest and journalist. He opposed the compulsory printing of Nazi propaganda in Catholic newspapers and died in Dachau in 1942. Canonised in 2022; journalists have proposed him as patron of the profession."
+  },
+  "bio": {
+    "uk": "Тит Брандсма — нідерландський священник-кармеліт, який писав для католицької преси й був церковним радником католицьких журналістів у Нідерландах.\n\nПід час нацистської окупації виступив проти обов'язкового друку нацистської пропаганди в католицьких газетах. Його заарештували, і 26 липня 1942 року він загинув у концтаборі Дахау. Папа Франциск канонізував його 15 травня 2022 року. Того ж року понад 60 журналістів, акредитованих при Ватикані, запропонували зробити його покровителем журналістів, і Папа, за повідомленням Ордену кармелітів, висловив цій ідеї «повну підтримку». Офіційного документа про це не з'явилося."
+  },
+  "facts": [
+    [
+      "Помер",
+      "26 липня 1942, Дахау"
+    ],
+    [
+      "Канонізований",
+      "15 травня 2022"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Titus Brandsma"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://ocarm.org/en/item/6023",
+    "quote": "Life Story of Titus Brandsma"
+  },
+  "sources": [
+    {
+      "title": "Орден кармелітів",
+      "url": "https://ocarm.org/en/item/6023"
+    },
+    {
+      "title": "Catholic News Agency: Titus Brandsma — a new patron saint of journalism?",
+      "url": "https://www.ncregister.com/cna/titus-brandsma-a-new-patron-saint-of-journalism"
+    }
+  ],
+  "updated": "2026-12-13"
+}

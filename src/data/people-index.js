@@ -8658,6 +8658,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tyt-brandsma",
+    "tag": "Тит Брандсма",
+    "aliases": [
+      "святий Тит Брандсма"
+    ],
+    "name": {
+      "uk": "Тит Брандсма",
+      "en": "Titus Brandsma"
+    },
+    "role": {
+      "uk": "священник-кармеліт, журналіст, церковний радник католицьких журналістів Нідерландів",
+      "en": "Carmelite priest, journalist and church adviser to Dutch Catholic journalists"
+    },
+    "summary": {
+      "uk": "Нідерландський священник-кармеліт і журналіст. Виступив проти обов'язкового друку нацистської пропаганди в католицьких газетах, загинув у Дахау 1942 року. Канонізований 2022 року; журналісти пропонують зробити його покровителем професії.",
+      "en": "Dutch Carmelite priest and journalist. He opposed the compulsory printing of Nazi propaganda in Catholic newspapers and died in Dachau in 1942. Canonised in 2022; journalists have proposed him as patron of the profession."
+    }
+  },
+  {
     "slug": "thibaut-bruttin",
     "tag": "Тібо Брюттен",
     "aliases": [],
