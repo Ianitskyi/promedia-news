@@ -1038,6 +1038,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "rozbudova-natsii",
+    "tag": "Розбудова нації",
+    "aliases": [
+      "«Розбудова нації»"
+    ],
+    "group": "ua",
+    "kind": "magazine",
+    "country": "Україна",
+    "name": {
+      "uk": "Розбудова нації",
+      "en": "Rozbudova natsii"
+    },
+    "type": {
+      "uk": "ідеологічний журнал Проводу українських націоналістів (1928–1934)",
+      "en": "ideological journal of the Leadership of Ukrainian Nationalists (1928–1934)"
+    },
+    "summary": {
+      "uk": "Ідеологічний журнал Проводу українських націоналістів, що виходив у Празі 1928–1934 років. Заборонений у Польщі, СРСР і Румунії, ввозився контрабандою.",
+      "en": "Ideological journal of the Leadership of Ukrainian Nationalists, published in Prague in 1928–1934. Banned in Poland, the USSR and Romania, it was smuggled in."
+    }
+  },
+  {
     "slug": "rubryka",
     "tag": "Рубрика",
     "aliases": [],
@@ -1160,6 +1182,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське видання про суди, право й правосуддя.",
       "en": "Ukrainian outlet on courts, law and justice."
+    }
+  },
+  {
+    "slug": "surma",
+    "tag": "Сурма",
+    "aliases": [
+      "«Сурма»"
+    ],
+    "group": "ua",
+    "kind": "magazine",
+    "country": "Україна",
+    "name": {
+      "uk": "Сурма",
+      "en": "Surma"
+    },
+    "type": {
+      "uk": "підпільний місячник УВО та ОУН (1927–1934)",
+      "en": "underground monthly of the UVO and OUN (1927–1934)"
+    },
+    "summary": {
+      "uk": "Підпільний місячник Української військової організації, з 1929 року орган ОУН. Друкувався в Берліні й Каунасі, контрабандою ввозився до Західної України.",
+      "en": "Underground monthly of the Ukrainian Military Organization and, from 1929, of the OUN. Printed in Berlin and Kaunas and smuggled into Western Ukraine."
     }
   },
   {
@@ -1599,6 +1643,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Агенція журналістських розслідувань з Рівного.",
       "en": "Investigative journalism agency from Rivne."
+    }
+  },
+  {
+    "slug": "shliakh-peremohy",
+    "tag": "Шлях перемоги",
+    "aliases": [
+      "«Шлях перемоги»"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Шлях перемоги",
+      "en": "Shliakh peremohy"
+    },
+    "type": {
+      "uk": "тижнева газета ОУН (бандерівців), заснована 1954 року в Мюнхені",
+      "en": "weekly of the OUN (Bandera faction), founded in Munich in 1954"
+    },
+    "summary": {
+      "uk": "Тижнева газета ОУН (бандерівців), яку з 1954 року видавало мюнхенське «Українське видавництво». 1954 року надрукувала український переклад інтерв'ю Степана Бандери кельнському радіо.",
+      "en": "Weekly of the OUN (Bandera faction), published from 1954 by the Ukrainian Publishing House in Munich. In 1954 it printed a Ukrainian translation of Stepan Bandera's interview to Cologne radio."
     }
   },
   {
@@ -5651,6 +5717,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Ділова газета, яку видає Dow Jones з 1889 року; з 2007 року належить News Corp Руперта Мердока.",
       "en": "Business daily published by Dow Jones since 1889; part of Rupert Murdoch's News Corp since 2007."
+    }
+  },
+  {
+    "slug": "the-warsaw-weekly",
+    "tag": "The Warsaw Weekly",
+    "aliases": [],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Польща",
+    "name": {
+      "uk": "The Warsaw Weekly",
+      "en": "The Warsaw Weekly"
+    },
+    "type": {
+      "uk": "англомовний тижневик у Варшаві 1930-х",
+      "en": "English-language weekly in 1930s Warsaw"
+    },
+    "summary": {
+      "uk": "Англомовний тижневик, що виходив у Варшаві в 1930-х. 1935 року детально описав Варшавський процес над членами ОУН.",
+      "en": "English-language weekly published in Warsaw in the 1930s. In 1935 it reported in detail on the Warsaw trial of OUN members."
     }
   },
   {

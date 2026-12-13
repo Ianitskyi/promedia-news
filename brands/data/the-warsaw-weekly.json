@@ -1,0 +1,49 @@
+{
+  "slug": "the-warsaw-weekly",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "newspaper",
+  "name": {
+    "uk": "The Warsaw Weekly",
+    "en": "The Warsaw Weekly"
+  },
+  "sort": {
+    "uk": "Warsaw Weekly",
+    "en": "Warsaw Weekly"
+  },
+  "type": {
+    "uk": "англомовний тижневик у Варшаві 1930-х",
+    "en": "English-language weekly in 1930s Warsaw"
+  },
+  "summary": {
+    "uk": "Англомовний тижневик, що виходив у Варшаві в 1930-х. 1935 року детально описав Варшавський процес над членами ОУН.",
+    "en": "English-language weekly published in Warsaw in the 1930s. In 1935 it reported in detail on the Warsaw trial of OUN members."
+  },
+  "bio": {
+    "uk": "The Warsaw Weekly — англомовний тижневик, що виходив у Варшаві. Його числа оцифрувала Ягеллонська цифрова бібліотека.\n\nУ № 46 від 22 листопада 1935 року тижневик описав перший день Варшавського процесу над членами ОУН, зокрема відмову Степана Бандери відповідати суду польською."
+  },
+  "facts": [
+    [
+      "Мова",
+      "англійська"
+    ],
+    [
+      "Місто",
+      "Варшава"
+    ]
+  ],
+  "match": [
+    "Warsaw Weekly"
+  ],
+  "sources": [
+    {
+      "title": "Ягеллонська цифрова бібліотека: The Warsaw Weekly, № 46 (1935)",
+      "url": "https://jbc.bj.uj.edu.pl/Content/937099"
+    },
+    {
+      "title": "Ягеллонська цифрова бібліотека: The Warsaw Weekly, 3 травня 1935",
+      "url": "https://jbc.bj.uj.edu.pl/Content/937070"
+    }
+  ],
+  "updated": "2026-12-13"
+}

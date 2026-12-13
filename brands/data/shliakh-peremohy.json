@@ -1,0 +1,65 @@
+{
+  "slug": "shliakh-peremohy",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Шлях перемоги",
+    "en": "Shliakh peremohy"
+  },
+  "sort": {
+    "uk": "Шлях перемоги",
+    "en": "Shliakh peremohy"
+  },
+  "type": {
+    "uk": "тижнева газета ОУН (бандерівців), заснована 1954 року в Мюнхені",
+    "en": "weekly of the OUN (Bandera faction), founded in Munich in 1954"
+  },
+  "summary": {
+    "uk": "Тижнева газета ОУН (бандерівців), яку з 1954 року видавало мюнхенське «Українське видавництво». 1954 року надрукувала український переклад інтерв'ю Степана Бандери кельнському радіо.",
+    "en": "Weekly of the OUN (Bandera faction), published from 1954 by the Ukrainian Publishing House in Munich. In 1954 it printed a Ukrainian translation of Stepan Bandera's interview to Cologne radio."
+  },
+  "bio": {
+    "uk": "«Шлях перемоги» — тижнева газета ОУН (бандерівців). Її видавало «Українське видавництво», засноване ОУН у Мюнхені 1954 року. Редакція містилася в Мюнхені на Ліндвурмштрасе; на першій шпальті числа від 21 березня 1954 року видавцем зазначено Євгена Рена, відповідальним редактором — Ярослава Бенцаля.\n\nУ числах від 19 і 26 грудня 1954 року газета надрукувала український переклад інтерв'ю Степана Бандери Північно-західному німецькому радіо в Кельні. Ці числа в англійському перекладі зберігаються в архіві ЦРУ."
+  },
+  "facts": [
+    [
+      "Заснована",
+      "1954, Мюнхен"
+    ],
+    [
+      "Видавець",
+      "Українське видавництво"
+    ],
+    [
+      "Періодичність",
+      "щотижня"
+    ]
+  ],
+  "aliases": [
+    "«Шлях перемоги»"
+  ],
+  "match": [
+    "«Шлях перемоги»",
+    "«Шляху перемоги»"
+  ],
+  "sources": [
+    {
+      "title": "Encyclopedia of Ukraine: Ukrainske Vydavnytstvo (Munich)",
+      "url": "https://www.encyclopediaofukraine.com/pages%5CU%5CK%5CUkrainskeVydavnytstvoMunich.htm"
+    },
+    {
+      "title": "«Шлях перемоги», 21 березня 1954 (Diasporiana)",
+      "url": "https://diasporiana.org.ua/wp-content/uploads/books/14972/file.pdf"
+    },
+    {
+      "title": "CIA Reading Room: Shlyakh Peremohy, 26.12.1954",
+      "url": "https://www.cia.gov/readingroom/docs/BANDERA%2C%20STEFAN_0027.pdf"
+    },
+    {
+      "title": "NV: Голос українського націоналізму",
+      "url": "https://nv.ua/ukr/project/holos-ukrajinskoho-natsionalizmu-2517015.html"
+    }
+  ],
+  "updated": "2026-12-13"
+}
