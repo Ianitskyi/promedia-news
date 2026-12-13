@@ -1,0 +1,72 @@
+{
+  "slug": "ivan-mahuriak",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Іван Магуряк",
+    "en": "Ivan Mahuriak"
+  },
+  "sort": {
+    "uk": "Магуряк Іван",
+    "en": "Mahuriak Ivan"
+  },
+  "aliases": [
+    "Ivan Maguryak",
+    "Іван Магуряк"
+  ],
+  "role": {
+    "uk": "воєнний кореспондент, ведучий «Воєнного дайджесту» Українського Радіо",
+    "en": "war correspondent, host of Ukrainian Radio's «Military Digest»",
+    "de": "Kriegsberichterstatter, Moderator des «Militär-Digests» von Ukrainisches Radio"
+  },
+  "summary": {
+    "uk": "Воєнний кореспондент. У 2021–2026 роках працював на сайті 24 Каналу, з 2026 року — на Українському Радіо, де веде «Воєнний дайджест».",
+    "en": "War correspondent. Worked for the Channel 24 website from 2021 to 2026; since 2026 at Ukrainian Radio, where he hosts «Military Digest»."
+  },
+  "bio": {
+    "uk": "Іван Магуряк — український журналіст, воєнний кореспондент. Магістр журналістики Львівського національного університету імені Івана Франка.\n\nУ 2021 — червні 2026 року працював на сайті 24 Каналу: був редактором стрічки новин, автором аналітики, згодом воєнним кореспондентом. Висвітлював роботу Сил оборони в Донецькій, Харківській, Дніпропетровській і Запорізькій областях — роботу бригад, життя військових і прифронтових міст. 2025 року нагороджений Грамотою Верховної Ради України.\n\nЗ 2026 року працює на Українському Радіо Суспільного мовлення. З 11 грудня 2026 року веде щотижневу програму «Воєнний дайджест» про новини бригад і підрозділів Сил оборони.",
+    "en": "Ivan Mahuriak is a Ukrainian journalist and war correspondent. He holds a master's degree in journalism from Ivan Franko National University of Lviv.\n\nFrom 2021 to June 2026 he worked for the Channel 24 website as a news-feed editor, an analysis writer and later a war correspondent. He covered the work of Ukraine's Defence Forces in the Donetsk, Kharkiv, Dnipropetrovsk and Zaporizhzhia regions — brigades, soldiers' lives and frontline cities. In 2025 he was awarded a Certificate of Honour of the Verkhovna Rada of Ukraine.\n\nSince 2026 he has worked at Ukrainian Radio (Suspilne). Since 11 December 2026 he has hosted the weekly programme «Military Digest» about news from the brigades and units of the Defence Forces."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Україна"
+    ],
+    [
+      "Редакція",
+      "Українське Радіо"
+    ],
+    [
+      "Програма",
+      "«Воєнний дайджест»"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/2026-12-12-ivan-mahuriak.jpg",
+    "caption": {
+      "uk": "Фото: Суспільне Мовлення.",
+      "en": "Photo: Suspilne."
+    },
+    "article": "voienkor-mahuriak-vede-voiennyi-daidzhest-na-ukrainskomu-radio"
+  },
+  "sources": [
+    {
+      "title": "Суспільне Мовлення: «Воєнний дайджест» — новий проєкт Українського Радіо, 11.12.2026",
+      "url": "https://corp.suspilne.media/novyny/76479-voyennyj-dajdzhest-novyj-proyekt-ukrayinskogo-radio-pro-najvazhlyvishi-novyny-syl-oborony-ukrayiny/"
+    },
+    {
+      "title": "24 Канал: Іван Магуряк, сторінка автора",
+      "url": "https://24tv.ua/ivan-maguryak_tag9066/"
+    },
+    {
+      "title": "ПроМедіа: Воєнкор Магуряк веде воєнний дайджест на Українському Радіо",
+      "url": "https://news.promedia.report/article/voienkor-mahuriak-vede-voiennyi-daidzhest-na-ukrainskomu-radio"
+    }
+  ],
+  "updated": "2026-12-13",
+  "nameEvidence": {
+    "url": "https://24tv.ua/ivan-maguryak_tag9066/",
+    "quote": "Іван Магуряк"
+  }
+}
