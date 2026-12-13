@@ -1,0 +1,62 @@
+{
+ "slug": "rasmus-wallbridge",
+ "group": "intl",
+ "country": "Данія",
+ "kind": "other",
+ "name": {
+  "uk": "Расмус Воллбрідж",
+  "en": "Rasmus Wallbridge"
+ },
+ "sort": {
+  "uk": "Воллбрідж Расмус",
+  "en": "Wallbridge Rasmus"
+ },
+ "aliases": [
+  "Rasmus Wallbridge"
+ ],
+ "role": {
+  "uk": "данський комік",
+  "en": "Danish comedian",
+  "de": "dänischer Komiker"
+ },
+ "summary": {
+  "uk": "Данський комік, головний герой розіграшу телеканалу TV 2 «Всі люблять Расмуса» (2026), який порівнюють із «Шоу Трумана».",
+  "en": "Danish comedian, the unwitting subject of TV 2's 2026 hoax series Alle elsker Rasmus (Everyone Loves Rasmus), likened to The Truman Show."
+ },
+ "bio": {
+  "uk": "Расмус Воллбрідж — данський комік. 2026 року він чотири місяці вірив, що разом із телеведучим Мартіном Йоганнесом Ларсеном готує комедійний горор, а насправді його таємно знімали для розважального серіалу телеканалу TV 2 «Всі люблять Расмуса» (Alle elsker Rasmus).\n\nСеріал вийшов 26 жовтня 2026 року і за кілька днів зник з ефіру після хвилі критики. TV 2 вибачився перед ним, а в грудні 2026 року визнав, що комік опинився під неприйнятним тиском і не мав реального вибору, коли вирішував, чи погоджуватися на показ. Про пережите пан Расмус розповів у подкасті Genstart данської суспільної мовниці DR.",
+  "en": "Rasmus Wallbridge is a Danish comedian. In 2026 he spent four months believing he was developing a comedy horror film with TV host Martin Johannes Larsen, while in fact he was being secretly filmed for TV 2's entertainment series Alle elsker Rasmus (Everyone Loves Rasmus).\n\nThe series came out on 26 October 2026 and was pulled within days after a backlash. TV 2 apologised to him and in December 2026 admitted he had been put under unreasonable pressure and had no real choice when deciding whether to agree to the broadcast. He spoke about the experience on Genstart, a podcast of Danish public broadcaster DR."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Данія"
+  ],
+  [
+   "Діяльність",
+   "комедія"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
+ "sources": [
+  {
+   "title": "TV 2 Danmark: TV 2 undskylder for 'Alle elsker Rasmus', 31.10.2026",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15260934/tv-2-undskylder-for-alle-elsker-rasmus?lang=da"
+  },
+  {
+   "title": "TV 2 Danmark: Intern undersøgelse af 'Alle elsker Rasmus' viser alvorlige fejl fra TV 2, 10.12.2026",
+   "url": "https://via.ritzau.dk/pressemeddelelse/15341441/intern-undersogelse-af-alle-elsker-rasmus-viser-alvorlige-fejl-fra-tv-2?lang=da"
+  },
+  {
+   "title": "ProMedia: Розіграш у дусі «Шоу Трумана» коштував данському телеканалу трьох керівниць",
+   "url": "https://news.promedia.report/article/spravzhnie-shou-trumana-rozihrash-komika-koshtuvav-tv-2-dyrektoriv"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://via.ritzau.dk/pressemeddelelse/15260934/tv-2-undskylder-for-alle-elsker-rasmus?lang=da",
+  "quote": "Jeg vil gerne give en uforbeholden undskyldning til Rasmus Wallbridge"
+ },
+ "updated": "2026-12-13"
+}

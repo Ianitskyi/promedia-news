@@ -594,6 +594,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anne-engdal-stig-christensen",
+    "tag": "Анне Енґдаль Стіґ Крістенсен",
+    "aliases": [
+      "Anne Engdal Stig Christensen"
+    ],
+    "name": {
+      "uk": "Анне Енґдаль Стіґ Крістенсен",
+      "en": "Anne Engdal Stig Christensen"
+    },
+    "role": {
+      "uk": "генеральна директорка данського телеканалу TV 2 у 2019–2026 роках",
+      "en": "CEO of Danish broadcaster TV 2 in 2019–2026",
+      "de": "Generaldirektorin des dänischen Senders TV 2 (2019–2026)"
+    },
+    "summary": {
+      "uk": "Генеральна директорка данського телеканалу TV 2 з 2019 року; у грудні 2026 року оголосила про відставку після скандалу із серіалом «Всі люблять Расмуса».",
+      "en": "CEO of Danish broadcaster TV 2 from 2019; announced her resignation in December 2026 after the scandal over the series Alle elsker Rasmus."
+    }
+  },
+  {
     "slug": "anton-protsiuk",
     "tag": "Антон Процюк",
     "aliases": [],
@@ -5303,6 +5323,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "martin-johannes-larsen",
+    "tag": "Мартін Йоганнес Ларсен",
+    "aliases": [
+      "Martin Johannes Larsen"
+    ],
+    "name": {
+      "uk": "Мартін Йоганнес Ларсен",
+      "en": "Martin Johannes Larsen"
+    },
+    "role": {
+      "uk": "данський телеведучий",
+      "en": "Danish TV host",
+      "de": "dänischer Fernsehmoderator"
+    },
+    "summary": {
+      "uk": "Данський телеведучий, багаторічний творчий партнер коміка Расмуса Воллбріджа; брав участь у розіграші TV 2 «Всі люблять Расмуса» (2026).",
+      "en": "Danish TV host and longtime creative partner of comedian Rasmus Wallbridge; took part in TV 2's 2026 hoax series Alle elsker Rasmus."
+    }
+  },
+  {
     "slug": "marcin-swiecicki",
     "tag": "Марцін Свєнціцький",
     "aliases": [
@@ -7111,6 +7151,26 @@ export const PEOPLE = [
       "uk": "Працює в коледжі медіа та зв'язків із громадськістю Університету Ліва в Абу-Дабі.",
       "en": "Works at the Media and Public Relations College of Liwa University in Abu Dhabi.",
       "de": "Arbeitet am College für Medien und Öffentlichkeitsarbeit der Liwa University in Abu Dhabi."
+    }
+  },
+  {
+    "slug": "rasmus-wallbridge",
+    "tag": "Расмус Воллбрідж",
+    "aliases": [
+      "Rasmus Wallbridge"
+    ],
+    "name": {
+      "uk": "Расмус Воллбрідж",
+      "en": "Rasmus Wallbridge"
+    },
+    "role": {
+      "uk": "данський комік",
+      "en": "Danish comedian",
+      "de": "dänischer Komiker"
+    },
+    "summary": {
+      "uk": "Данський комік, головний герой розіграшу телеканалу TV 2 «Всі люблять Расмуса» (2026), який порівнюють із «Шоу Трумана».",
+      "en": "Danish comedian, the unwitting subject of TV 2's 2026 hoax series Alle elsker Rasmus (Everyone Loves Rasmus), likened to The Truman Show."
     }
   },
   {

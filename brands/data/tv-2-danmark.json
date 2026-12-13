@@ -1,0 +1,62 @@
+{
+  "slug": "tv-2-danmark",
+  "group": "intl",
+  "country": "Данія",
+  "kind": "tv",
+  "name": {
+    "uk": "TV 2",
+    "en": "TV 2"
+  },
+  "sort": {
+    "uk": "TV 2 (Данія)",
+    "en": "TV 2 (Denmark)"
+  },
+  "aliases": [
+    "TV 2 Danmark",
+    "TV2 Danmark"
+  ],
+  "match": [],
+  "articles": [
+    "spravzhnie-shou-trumana-rozihrash-komika-koshtuvav-tv-2-dyrektoriv"
+  ],
+  "type": {
+    "uk": "данський суспільний телеканал",
+    "en": "Danish public service broadcaster"
+  },
+  "summary": {
+    "uk": "Данський державний телеканал, що працює як суспільний мовник на комерційних засадах.",
+    "en": "Danish state-owned broadcaster running public service on commercial terms."
+  },
+  "bio": {
+    "uk": "TV 2 Danmark належить данській державі й працює як суспільний мовник на комерційних засадах. Крім телеканалів, має стримінг TV 2 Play і сайт tv2.dk; за власними даними, щотижня охоплює понад 80% данців.\n\nВосени 2026 року TV 2 опинився в центрі скандалу через серіал-розіграш «Всі люблять Расмуса» (Alle elsker Rasmus): комік Расмус Воллбрідж чотири місяці не знав, що його таємно знімають. Телеканал зняв серіал, вибачився, а внутрішнє розслідування визнало серйозні помилки. Посади залишили контент-директорка, програмна директорка й генеральна директорка Анне Енґдаль Стіґ Крістенсен."
+  },
+  "facts": [
+    [
+      "Статус",
+      "суспільний мовник (державна власність)"
+    ]
+  ],
+  "website": "https://tv2.dk",
+  "wiki": [
+    "en:TV 2 (Denmark)"
+  ],
+  "sources": [
+    {
+      "title": "TV 2 Danmark: TV 2 undskylder for 'Alle elsker Rasmus', 31.10.2026",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15260934/tv-2-undskylder-for-alle-elsker-rasmus?lang=da"
+    },
+    {
+      "title": "TV 2 Danmark: Intern undersøgelse af 'Alle elsker Rasmus' viser alvorlige fejl fra TV 2, 10.12.2026",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15341441/intern-undersogelse-af-alle-elsker-rasmus-viser-alvorlige-fejl-fra-tv-2?lang=da"
+    },
+    {
+      "title": "TV 2 Danmark: Anne Engdal Stig Christensen stopper på TV 2, 04.12.2026",
+      "url": "https://via.ritzau.dk/pressemeddelelse/15330964/anne-engdal-stig-christensen-stopper-pa-tv-2?lang=da"
+    },
+    {
+      "title": "ProMedia: Розіграш у дусі «Шоу Трумана» коштував данському телеканалу трьох керівниць",
+      "url": "https://news.promedia.report/article/spravzhnie-shou-trumana-rozihrash-komika-koshtuvav-tv-2-dyrektoriv"
+    }
+  ],
+  "updated": "2026-12-13"
+}

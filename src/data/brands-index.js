@@ -5756,6 +5756,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tv-2-danmark",
+    "tag": "TV 2",
+    "aliases": [
+      "TV 2 Danmark",
+      "TV2 Danmark"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Данія",
+    "name": {
+      "uk": "TV 2",
+      "en": "TV 2"
+    },
+    "type": {
+      "uk": "данський суспільний телеканал",
+      "en": "Danish public service broadcaster"
+    },
+    "summary": {
+      "uk": "Данський державний телеканал, що працює як суспільний мовник на комерційних засадах.",
+      "en": "Danish state-owned broadcaster running public service on commercial terms."
+    }
+  },
+  {
     "slug": "tv-pirveli",
     "tag": "TV Pirveli",
     "aliases": [

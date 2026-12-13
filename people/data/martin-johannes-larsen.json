@@ -1,0 +1,54 @@
+{
+ "slug": "martin-johannes-larsen",
+ "group": "intl",
+ "country": "Данія",
+ "kind": "other",
+ "name": {
+  "uk": "Мартін Йоганнес Ларсен",
+  "en": "Martin Johannes Larsen"
+ },
+ "sort": {
+  "uk": "Ларсен Мартін Йоганнес",
+  "en": "Larsen Martin Johannes"
+ },
+ "aliases": [
+  "Martin Johannes Larsen"
+ ],
+ "role": {
+  "uk": "данський телеведучий",
+  "en": "Danish TV host",
+  "de": "dänischer Fernsehmoderator"
+ },
+ "summary": {
+  "uk": "Данський телеведучий, багаторічний творчий партнер коміка Расмуса Воллбріджа; брав участь у розіграші TV 2 «Всі люблять Расмуса» (2026).",
+  "en": "Danish TV host and longtime creative partner of comedian Rasmus Wallbridge; took part in TV 2's 2026 hoax series Alle elsker Rasmus."
+ },
+ "bio": {
+  "uk": "Мартін Йоганнес Ларсен — данський телеведучий і багаторічний творчий партнер коміка Расмуса Воллбріджа. 2026 року він знав про розіграш телеканалу TV 2 «Всі люблять Расмуса» (Alle elsker Rasmus) і брав у ньому участь: пан Расмус чотири місяці вірив, що вони разом готують комедійний горор.\n\nПісля скандалу пан Мартін вибачився в Instagram і написав, що заплатив за свою помилку дружбою, яка багато для нього означала.",
+  "en": "Martin Johannes Larsen is a Danish TV host and a longtime creative partner of comedian Rasmus Wallbridge. In 2026 he was in on TV 2's hoax series Alle elsker Rasmus (Everyone Loves Rasmus), in which Wallbridge spent four months believing the two were developing a comedy horror film.\n\nAfter the scandal Larsen apologised on Instagram, writing that his mistake had cost him a friendship that meant a lot to him."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Данія"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
+ "sources": [
+  {
+   "title": "Euro Weekly News: Danish comedian's dream film turns into a four-month nightmare, 12.11.2026",
+   "url": "https://euroweeklynews.com/2026/11/12/danish-comedians-dream-film-turns-into-a-four-month-nightmare-as-149-people-fool-him/"
+  },
+  {
+   "title": "ProMedia: Розіграш у дусі «Шоу Трумана» коштував данському телеканалу трьох керівниць",
+   "url": "https://news.promedia.report/article/spravzhnie-shou-trumana-rozihrash-komika-koshtuvav-tv-2-dyrektoriv"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://euroweeklynews.com/2026/11/12/danish-comedians-dream-film-turns-into-a-four-month-nightmare-as-149-people-fool-him/",
+  "quote": "his longtime creative partner Martin Johannes Larsen"
+ },
+ "updated": "2026-12-13"
+}
