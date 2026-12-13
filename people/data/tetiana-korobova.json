@@ -1,0 +1,51 @@
+{
+  "slug": "tetiana-korobova",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Тетяна Коробова",
+    "en": "Tetiana Korobova"
+  },
+  "sort": {
+    "uk": "Коробова Тетяна",
+    "en": "Korobova Tetiana"
+  },
+  "role": {
+    "uk": "політична публіцистка",
+    "en": "Political columnist"
+  },
+  "summary": {
+    "uk": "Політична публіцистка, через передруки статей якої 2003 року допитували журналістів регіональних газет, а 2004-го порізали наклад дніпропетровської газети «Лица».",
+    "en": "A political columnist whose reprinted articles led to regional journalists being questioned in 2003 and to a print run of the Dnipropetrovsk newspaper Litsa being shredded in 2004."
+  },
+  "bio": {
+    "uk": "Тетяна Коробова — українська журналістка, політична публіцистка. Навесні 2003 року Генеральна прокуратура порушила кримінальну справу через публікації, і журналістів регіональних газет, які передруковували її статті, викликали на допити; у червні 2003 року справу закрили, повідомляло Радіо Свобода.\n\nУ вересні 2004 року в друкарні знищили майже половину накладу дніпропетровської газети «Лица» з її статтею, писала «Українська правда».",
+    "en": "Tetiana Korobova is a Ukrainian journalist and political columnist. In the spring of 2003 the Prosecutor General's Office opened a criminal case over publications, and journalists at regional newspapers that reprinted her articles were summoned for questioning; the case was closed in June 2003, Radio Svoboda reported.\n\nIn September 2004 almost half the print run of the Dnipropetrovsk newspaper Litsa carrying her article was destroyed at the printing house, Ukrainska Pravda wrote."
+  },
+  "facts": [],
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/901052.html",
+    "quote": "І так само без емоцій відповідала журналістка Тетяна Коробова."
+  },
+  "sources": [
+    {
+      "title": "Радіо Свобода: «Вечірня Свобода», 12.04.2003",
+      "url": "https://www.radiosvoboda.org/a/901052.html"
+    },
+    {
+      "title": "Радіо Свобода: Генпрокуратура закрила справу (червень 2003)",
+      "url": "https://www.radiosvoboda.org/a/904241.html"
+    },
+    {
+      "title": "Українська правда: Газету зі статтею Коробової порізали на шматки (15.09.2004)",
+      "url": "https://www.pravda.com.ua/news/2004/09/15/3002451/"
+    },
+    {
+      "title": "ПроМедіа: Гонзо-журналістика. Коли нейтральність не працює",
+      "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
+    }
+  ],
+  "updated": "2026-12-13",
+  "aliases": [],
+  "kind": "journalist"
+}

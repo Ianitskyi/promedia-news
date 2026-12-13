@@ -1,0 +1,62 @@
+{
+  "slug": "roman-vintoniv",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Роман Вінтонів",
+    "en": "Roman Vintoniv"
+  },
+  "sort": {
+    "uk": "Вінтонів Роман",
+    "en": "Vintoniv Roman"
+  },
+  "role": {
+    "uk": "журналіст, автор образу Майкла Щура («Телебачення Торонто»)",
+    "en": "Journalist, creator of the Michael Shchur persona (Toronto Television)"
+  },
+  "summary": {
+    "uk": "Журналіст, який 2010 року прийшов до Верховної Ради в костюмі зайця, а згодом створив сатиричний образ Майкла Щура й канал «Телебачення Торонто».",
+    "en": "A journalist who came to the Verkhovna Rada in a hare costume in 2010 and later created the satirical persona Michael Shchur and the Toronto Television channel."
+  },
+  "bio": {
+    "uk": "Роман Вінтонів — український журналіст. 21 грудня 2010 року він прийшов до Верховної Ради в костюмі зайця й брав коментарі в депутатів, писала «Українська правда».\n\nНайбільш відомий завдяки образу Майкла Щура на «Телебаченні Торонто». Наприкінці 2016 року запустив шоу «#@)₴?$0 з Майклом Щуром», повідомляв «Детектор медіа».\n\nПісля початку повномасштабного вторгнення Росії долучився до 112-ї бригади територіальної оборони, писав «Телеграф» у березні 2025 року.",
+    "en": "Roman Vintoniv is a Ukrainian journalist. On 21 December 2010 he came to the Verkhovna Rada in a hare costume and collected comments from MPs, Ukrainska Pravda reported.\n\nHe is best known for the persona Michael Shchur on Toronto Television. At the end of 2016 he launched the show «#@)₴?$0 with Michael Shchur», Detector Media reported.\n\nAfter the start of Russia's full-scale invasion he joined the 112th Territorial Defence Brigade, Telegraf wrote in March 2025."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "«Телебачення Торонто»"
+    ],
+    [
+      "Образ",
+      "Майкл Щур"
+    ]
+  ],
+  "aliases": [
+    "Майкл Щур"
+  ],
+  "nameEvidence": {
+    "url": "https://news.telegraf.com.ua/ukr/ukraina/2025-03-11/5901458-telebachennya-toronto-zalishilos-bez-maykla-shchura-z-pochatku-viyni-de-zaraz-roman-vintoniv-i-shcho-pro-nogo-vidomo",
+    "quote": "Роман Вінтонів - відомий український журналіст, який став відомим завдяки образу Майкла Щура на Телебаченні Торонто."
+  },
+  "sources": [
+    {
+      "title": "Українська правда: журналіст у костюмі зайця у Верховній Раді (21.12.2010)",
+      "url": "https://www.pravda.com.ua/news/2010/12/21/5698605/"
+    },
+    {
+      "title": "Детектор медіа: Майкл Щур запускає нову програму про новини",
+      "url": "https://detector.media/production/article/120038/2016-10-26-maykl-shchur-zapuskaie-novu-programu-pro-novyny-onovleno/"
+    },
+    {
+      "title": "Телеграф: де зараз Роман Вінтонів",
+      "url": "https://news.telegraf.com.ua/ukr/ukraina/2025-03-11/5901458-telebachennya-toronto-zalishilos-bez-maykla-shchura-z-pochatku-viyni-de-zaraz-roman-vintoniv-i-shcho-pro-nogo-vidomo"
+    },
+    {
+      "title": "ПроМедіа: Гонзо-журналістика. Коли нейтральність не працює",
+      "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
+    }
+  ],
+  "updated": "2026-12-13",
+  "kind": "journalist"
+}

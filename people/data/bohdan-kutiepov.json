@@ -1,0 +1,60 @@
+{
+  "slug": "bohdan-kutiepov",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Богдан Кутєпов",
+    "en": "Bohdan Kutiepov"
+  },
+  "sort": {
+    "uk": "Кутєпов Богдан",
+    "en": "Kutiepov Bohdan"
+  },
+  "role": {
+    "uk": "журналіст, відеограф",
+    "en": "Journalist, videographer"
+  },
+  "summary": {
+    "uk": "Журналіст і відеограф, відомий прямими ефірами з вулиць на Громадському; 2025 року мобілізований до війська.",
+    "en": "A journalist and videographer known for his live street broadcasts on Hromadske; mobilised into the army in 2025."
+  },
+  "bio": {
+    "uk": "Богдан Кутєпов — український журналіст і відеограф. Після Революції гідності знімав для hromadske документальні фільми, а в червні 2021 року звільнився з редакції, писав «Детектор медіа». Вів на hromadske прямі ефіри «Нічна варта з Кутєповим».\n\n2019 року редакційна рада Громадського засудила його допис у Facebook про журналістів і рекомендувала оголосити йому догану, повідомляв Ukranews.\n\nУ листопаді 2023 року як відеограф долучився до команди «Української правди», де знімав документальний серіал про бойових медиків 56-ї бригади. 2025 року його мобілізували; у квітні він завершив базову загальновійськову підготовку, писав «Апостроф».",
+    "en": "Bohdan Kutiepov is a Ukrainian journalist and videographer. After the Revolution of Dignity he made documentaries for hromadske and left the newsroom in June 2021, Detector Media wrote. On hromadske he hosted the live broadcasts \"Night Watch with Kutiepov\".\n\nIn 2019 Hromadske's editorial board condemned his Facebook post about journalists and recommended a reprimand, Ukranews reported.\n\nIn November 2023 he joined Ukrainska Pravda as a videographer, filming a documentary series about combat medics of the 56th Brigade. He was mobilised in 2025 and completed basic military training in April, Apostrophe wrote."
+  },
+  "facts": [
+    [
+      "Редакції",
+      "hromadske (до 2021), «Українська правда» (з 2023)"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/220011/2023-11-30-bogdan-kutiepov-yak-videograf-doluchyvsya-do-komandy-ukrainskoi-pravdy/",
+    "quote": "Богдан Кутєпов — український журналіст, відеограф."
+  },
+  "sources": [
+    {
+      "title": "Детектор медіа: Богдан Кутєпов як відеограф долучився до команди «Української правди»",
+      "url": "https://detector.media/infospace/article/220011/2023-11-30-bogdan-kutiepov-yak-videograf-doluchyvsya-do-komandy-ukrainskoi-pravdy/"
+    },
+    {
+      "title": "Ukranews: рішення редакційної ради Громадського щодо Кутєпова",
+      "url": "https://ukranews.com/ua/news/655156-gromadske-shhodo-kutyepovu-vyneslo-rishennya"
+    },
+    {
+      "title": "Апостроф: Кутєпов після мобілізації завершив базову підготовку (08.04.2025)",
+      "url": "https://apostrophe.ua/society/nochnoy-ujas-nekotoryih-instruktorov-i-zvezda-kursa-jurnalist-kutepov-posle-mobilizatsii-otchitalsya-o-gotovnosti-k-frontu.html"
+    },
+    {
+      "title": "hromadske: «Нічна варта з Кутєповим», 21.11.2017",
+      "url": "https://www.youtube.com/watch?v=9O-MBEkZ3yA"
+    },
+    {
+      "title": "ПроМедіа: Гонзо-журналістика. Коли нейтральність не працює",
+      "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
+    }
+  ],
+  "updated": "2026-12-13",
+  "aliases": [],
+  "kind": "journalist"
+}

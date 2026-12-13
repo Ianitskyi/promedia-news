@@ -967,6 +967,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bohdan-kutiepov",
+    "tag": "Богдан Кутєпов",
+    "aliases": [],
+    "name": {
+      "uk": "Богдан Кутєпов",
+      "en": "Bohdan Kutiepov"
+    },
+    "role": {
+      "uk": "журналіст, відеограф",
+      "en": "Journalist, videographer"
+    },
+    "summary": {
+      "uk": "Журналіст і відеограф, відомий прямими ефірами з вулиць на Громадському; 2025 року мобілізований до війська.",
+      "en": "A journalist and videographer known for his live street broadcasts on Hromadske; mobilised into the army in 2025."
+    }
+  },
+  {
     "slug": "bohdan-lohvynenko",
     "tag": "Богдан Логвиненко",
     "aliases": [
@@ -7216,6 +7233,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roman-vintoniv",
+    "tag": "Роман Вінтонів",
+    "aliases": [
+      "Майкл Щур"
+    ],
+    "name": {
+      "uk": "Роман Вінтонів",
+      "en": "Roman Vintoniv"
+    },
+    "role": {
+      "uk": "журналіст, автор образу Майкла Щура («Телебачення Торонто»)",
+      "en": "Journalist, creator of the Michael Shchur persona (Toronto Television)"
+    },
+    "summary": {
+      "uk": "Журналіст, який 2010 року прийшов до Верховної Ради в костюмі зайця, а згодом створив сатиричний образ Майкла Щура й канал «Телебачення Торонто».",
+      "en": "A journalist who came to the Verkhovna Rada in a hare costume in 2010 and later created the satirical persona Michael Shchur and the Toronto Television channel."
+    }
+  },
+  {
     "slug": "roman-kulchynskyi",
     "tag": "Роман Кульчинський",
     "aliases": [
@@ -8177,6 +8213,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Експертка Академії української преси з медіаосвіти, авторка й редакторка посібників для журналістів і викладачів.",
       "en": "Media education expert at the Academy of Ukrainian Press; author and editor of handbooks for journalists and teachers."
+    }
+  },
+  {
+    "slug": "tetiana-korobova",
+    "tag": "Тетяна Коробова",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Коробова",
+      "en": "Tetiana Korobova"
+    },
+    "role": {
+      "uk": "політична публіцистка",
+      "en": "Political columnist"
+    },
+    "summary": {
+      "uk": "Політична публіцистка, через передруки статей якої 2003 року допитували журналістів регіональних газет, а 2004-го порізали наклад дніпропетровської газети «Лица».",
+      "en": "A political columnist whose reprinted articles led to regional journalists being questioned in 2003 and to a print run of the Dnipropetrovsk newspaper Litsa being shredded in 2004."
     }
   },
   {
