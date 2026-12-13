@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Гаррі Поттер": "Harry Potter", "Джоан Роулінг": "J. K. Rowling", "таблоїди": "tabloids", "Ірина Данилович": "Iryna Danylovych", "Віктор Морозов": "Viktor Morozov",
   "гонзо-журналістика": "gonzo journalism", "Гантер Томпсон": "Hunter S. Thompson", "Роман Вінтонів": "Roman Vintoniv", "Богдан Кутєпов": "Bohdan Kutiepov", "Тетяна Коробова": "Tetiana Korobova", "Роман Скрипін": "Roman Skrypin",
   "Індія": "India", "Боллівуд": "Bollywood", "сценаристи": "screenwriters", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Lebanon", "зниклі безвісти": "missing persons", "безкарність": "impunity",
@@ -379,6 +380,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Гаррі Поттер": "Harry Potter", "Джоан Роулінг": "J. K. Rowling", "таблоїди": "tabloidler", "Ірина Данилович": "Iryna Danylovych", "Віктор Морозов": "Viktor Morozov",
   "гонзо-журналістика": "gonzo jurnalistikası", "Гантер Томпсон": "Hunter S. Thompson", "Роман Вінтонів": "Roman Vintoniv", "Богдан Кутєпов": "Bohdan Kutiepov", "Тетяна Коробова": "Tetiana Korobova", "Роман Скрипін": "Roman Skrypin",
   "Індія": "Hindistan", "Боллівуд": "Bollivud", "сценаристи": "ssenaristler", "Пріям Сінха": "Priyam Sinha", "Сміт Мехта": "Smith Mehta",
   "Ліван": "Lübnan", "зниклі безвісти": "ğayıp olğanlar", "безкарність": "cezasızlıq",

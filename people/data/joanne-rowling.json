@@ -1,0 +1,46 @@
+{
+  "slug": "joanne-rowling",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Джоан Роулінг",
+    "en": "J. K. Rowling"
+  },
+  "sort": {
+    "uk": "Роулінг Джоан",
+    "en": "Rowling J. K."
+  },
+  "aliases": [
+    "J. K. Rowling",
+    "JK Rowling",
+    "Joanne Rowling"
+  ],
+  "role": {
+    "uk": "британська письменниця, авторка книжок про Гаррі Поттера",
+    "en": "British writer, author of the Harry Potter books"
+  },
+  "summary": {
+    "uk": "Авторка книжок про Гаррі Поттера; 2011 року свідчила перед комісією Левесона про тиск таблоїдів на її родину.",
+    "en": "Author of the Harry Potter books; in 2011 she testified to the Leveson Inquiry about tabloid intrusion into her family's life."
+  },
+  "bio": {
+    "uk": "Джоан Роулінг — британська письменниця, авторка семи книжок про Гаррі Поттера. У книжках є власна медіасистема: газета «Щоденний віщун», таблоїдна журналістка Ріта Скітер, журнал «Базікало» і підпільне радіо «Поттерівський дозор».\n\n24 листопада 2011 року пані Джоан свідчила перед комісією судді Браяна Левесона, яка розслідувала звичаї британської преси. Вона розповіла, що журналіст підклав лист для неї в шкільний рюкзак її п'ятирічної доньки, і що вона близько 50 разів судилася чи скаржилася на газети через вторгнення в приватність.",
+    "en": "J. K. Rowling is a British writer, author of the seven Harry Potter books, whose wizarding world has its own media: the Daily Prophet, tabloid reporter Rita Skeeter, The Quibbler and the underground radio show Potterwatch.\n\nOn 24 November 2011 she testified to the Leveson Inquiry into the culture and ethics of the British press, describing how a journalist put a letter for her in her five-year-old daughter's schoolbag and saying she had taken action against newspapers about 50 times over privacy and misreporting."
+  },
+  "nameEvidence": {
+    "url": "https://www.cbsnews.com/news/jk-rowling-i-was-a-hostage-to-uk-press",
+    "quote": "Author J.K. Rowling told a U.K. media ethics inquiry"
+  },
+  "sources": [
+    {
+      "title": "CBS News: J.K. Rowling: I was a \"hostage\" to U.K. press",
+      "url": "https://www.cbsnews.com/news/jk-rowling-i-was-a-hostage-to-uk-press"
+    },
+    {
+      "title": "Discover Leveson: hearing of 24 November 2011",
+      "url": "https://discoverleveson.com/hearing/2011-11-24/930"
+    }
+  ],
+  "updated": "2026-12-13"
+}

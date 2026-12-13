@@ -1,0 +1,49 @@
+{
+  "slug": "iryna-danylovych",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ірина Данилович",
+    "en": "Iryna Danylovych"
+  },
+  "sort": {
+    "uk": "Данилович Ірина",
+    "en": "Danylovych Iryna"
+  },
+  "aliases": [
+    "Iryna Danylovych",
+    "Irina Danilovich"
+  ],
+  "role": {
+    "uk": "громадянська журналістка й медсестра з Криму, політв'язень Росії",
+    "en": "Crimean civic journalist and nurse, political prisoner of Russia"
+  },
+  "summary": {
+    "uk": "Громадянська журналістка з окупованого Криму, авторка проєкту «Кримська медицина без покриву»; ув'язнена Росією з 2022 року.",
+    "en": "Civic journalist from occupied Crimea, author of the project Crimean Medicine Without a Cover; imprisoned by Russia since 2022."
+  },
+  "bio": {
+    "uk": "Ірина Данилович — медсестра й громадянська журналістка з Криму, авторка проєкту «Кримська медицина без покриву». Співпрацювала з незалежними медіа, зокрема з проєктами «INжир» і «Кримський процес».\n\n29 квітня 2022 року її викрали співробітники ФСБ. Підконтрольний Росії суд засудив її майже до семи років ув'язнення за звинуваченням у поводженні з вибухівкою; правозахисники пов'язують справу з її публікаціями про проблеми кримської медицини. У колонії пані Ірина повністю втратила слух на ліве вухо.",
+    "en": "Iryna Danylovych is a nurse and civic journalist from Crimea, author of the project Crimean Medicine Without a Cover, who worked with independent outlets including INzhyr and Crimean Process.\n\nShe was abducted by the FSB on 29 April 2022. A Russian-controlled court sentenced her to almost seven years in prison on explosives charges; human rights groups link the case to her reporting on problems in Crimean healthcare. In the penal colony she lost hearing in her left ear."
+  },
+  "nameEvidence": {
+    "url": "https://pen.org.ua/en/iryna-danylovych",
+    "quote": "Danylovych Iryna"
+  },
+  "sources": [
+    {
+      "title": "PEN Ukraine: Danylovych Iryna",
+      "url": "https://pen.org.ua/en/iryna-danylovych"
+    },
+    {
+      "title": "CPJ: Iryna Danylovych",
+      "url": "https://cpj.org/data/people/iryna-danilovich/"
+    },
+    {
+      "title": "Front Line Defenders: Iryna Danylovych",
+      "url": "https://frontlinedefenders.org/en/profile/iryna-danylovych"
+    }
+  ],
+  "updated": "2026-12-13"
+}

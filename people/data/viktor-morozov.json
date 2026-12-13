@@ -1,0 +1,44 @@
+{
+  "slug": "viktor-morozov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Віктор Морозов",
+    "en": "Viktor Morozov"
+  },
+  "sort": {
+    "uk": "Морозов Віктор",
+    "en": "Morozov Viktor"
+  },
+  "aliases": [
+    "Viktor Morozov"
+  ],
+  "role": {
+    "uk": "перекладач і музикант, автор українського перекладу книжок про Гаррі Поттера",
+    "en": "translator and musician, translator of the Harry Potter books into Ukrainian"
+  },
+  "summary": {
+    "uk": "Перекладач книжок про Гаррі Поттера українською, музикант, співзасновник театру-студії «Не журись!».",
+    "en": "Translator of the Harry Potter books into Ukrainian, musician and co-founder of the Ne Zhurys! theatre studio."
+  },
+  "bio": {
+    "uk": "Віктор Морозов народився 1950 року в Кременці. Перекладач з англійської та музикант. Навчався у Львівському університеті, але на останньому курсі його виключили за публікацію в самвидавному альманасі «Скриня».\n\n1988 року разом з Андрієм Панчишиним і Юрієм Винничуком заснував театр-студію «Не журись!». Переклав українською книжки про Гаррі Поттера — назви «Щоденний віщун», «Базікало» та інші ProMedia наводить за його перекладом.",
+    "en": "Viktor Morozov was born in 1950 in Kremenets. He is a translator from English and a musician. He studied at Lviv University but was expelled in his final year for publishing in the samizdat almanac Skrynia.\n\nIn 1988 he co-founded the Ne Zhurys! theatre studio with Andrii Panchyshyn and Yurii Vynnychuk. He translated the Harry Potter books into Ukrainian."
+  },
+  "nameEvidence": {
+    "url": "https://pen.org.ua/en/members/morozov-viktor",
+    "quote": "Morozov Viktor"
+  },
+  "sources": [
+    {
+      "title": "PEN Ukraine: Morozov Viktor",
+      "url": "https://pen.org.ua/en/members/morozov-viktor"
+    },
+    {
+      "title": "24 Канал: інтерв'ю Віктора Морозова про переклад «Гаррі Поттера»",
+      "url": "https://24tv.ua/trends24/garri-potter-chomu-ukrayinskiy-pereklad-ne-drukuvali-2-roki_n2945162"
+    }
+  ],
+  "updated": "2026-12-13"
+}

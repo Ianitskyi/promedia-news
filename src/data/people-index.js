@@ -1380,6 +1380,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viktor-morozov",
+    "tag": "Віктор Морозов",
+    "aliases": [
+      "Viktor Morozov"
+    ],
+    "name": {
+      "uk": "Віктор Морозов",
+      "en": "Viktor Morozov"
+    },
+    "role": {
+      "uk": "перекладач і музикант, автор українського перекладу книжок про Гаррі Поттера",
+      "en": "translator and musician, translator of the Harry Potter books into Ukrainian"
+    },
+    "summary": {
+      "uk": "Перекладач книжок про Гаррі Поттера українською, музикант, співзасновник театру-студії «Не журись!».",
+      "en": "Translator of the Harry Potter books into Ukrainian, musician and co-founder of the Ne Zhurys! theatre studio."
+    }
+  },
+  {
     "slug": "viktor-pichuhin",
     "tag": "Віктор Пічугін",
     "aliases": [],
@@ -2653,6 +2672,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "joanne-rowling",
+    "tag": "Джоан Роулінг",
+    "aliases": [
+      "J. K. Rowling",
+      "JK Rowling",
+      "Joanne Rowling"
+    ],
+    "name": {
+      "uk": "Джоан Роулінг",
+      "en": "J. K. Rowling"
+    },
+    "role": {
+      "uk": "британська письменниця, авторка книжок про Гаррі Поттера",
+      "en": "British writer, author of the Harry Potter books"
+    },
+    "summary": {
+      "uk": "Авторка книжок про Гаррі Поттера; 2011 року свідчила перед комісією Левесона про тиск таблоїдів на її родину.",
+      "en": "Author of the Harry Potter books; in 2011 she testified to the Leveson Inquiry about tabloid intrusion into her family's life."
+    }
+  },
+  {
     "slug": "jodie-ginsberg",
     "tag": "Джоді Гінзберг",
     "aliases": [
@@ -3877,6 +3917,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кандидатка історичних наук, старша наукова співробітниця Інституту української археографії та джерелознавства НАН України; упорядниця щоденників Євгена Чикаленка.",
       "en": "PhD in history, senior researcher at the Institute of Ukrainian Archaeography and Source Studies of the National Academy of Sciences of Ukraine; editor of Yevhen Chykalenko's diaries."
+    }
+  },
+  {
+    "slug": "iryna-danylovych",
+    "tag": "Ірина Данилович",
+    "aliases": [
+      "Iryna Danylovych",
+      "Irina Danilovich"
+    ],
+    "name": {
+      "uk": "Ірина Данилович",
+      "en": "Iryna Danylovych"
+    },
+    "role": {
+      "uk": "громадянська журналістка й медсестра з Криму, політв'язень Росії",
+      "en": "Crimean civic journalist and nurse, political prisoner of Russia"
+    },
+    "summary": {
+      "uk": "Громадянська журналістка з окупованого Криму, авторка проєкту «Кримська медицина без покриву»; ув'язнена Росією з 2022 року.",
+      "en": "Civic journalist from occupied Crimea, author of the project Crimean Medicine Without a Cover; imprisoned by Russia since 2022."
     }
   },
   {
