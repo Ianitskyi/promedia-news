@@ -190,6 +190,17 @@ export function markdownToHtml(md) {
       continue;
     }
 
+    // «Читайте також» (13.12.2026, рішення Андрія Яніцького): окремий рядок
+    // [Читайте також: Заголовок](https://…) — внутрішній банер на дотичний матеріал, а не згадка в тексті.
+    // Мітка — те, що до двокрапки (Read also / Okuñız da / Lesen Sie auch / Czytaj także / À lire aussi).
+    const readAlso = line.match(/^\[(Читайте також|Read also|Okuñız da|Lesen Sie auch|Czytaj także|À lire aussi):\s*([^\]]+)\]\((https?:\/\/[^\s)]+)\)$/i);
+    if (readAlso) {
+      flushParagraph(); flushList();
+      htmlBlocks.push('<aside class="read-also"><span class="read-also__label">' + escapeHtml(readAlso[1]) + '</span>' +
+        '<a class="read-also__link" href="' + escapeHtml(readAlso[3]) + '">' + inline(readAlso[2]) + '</a></aside>');
+      continue;
+    }
+
     // Інтерактивна вставка (13.12.2026): [embed](/embeds/<назва>) — власна сторінка сайту з public/embeds/
     // (карта, інтерактивна діаграма) в iframe. Лише свої адреси /embeds/…, зовнішні не вставляємо.
     // Висоту сторінка повідомляє сама (postMessage pmEmbedHeight). Рядок курсивом під нею — підпис.
