@@ -2038,6 +2038,9 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
   const copy = pick(PRACTICE_COPY, lang);
   const prefix = langPrefix(lang);
   const topic = PRACTICE_TOPICS.find(item => item.id === activeTopic);
+  const dossier = activeTag && !topic && (brandForTag(activeTag) || personForTag(activeTag));
+  const summary = dossier?.summary;
+  const tagIntro = summary && (summary[lang] || summary[extLang(lang)] || summary.en || summary.uk);
   const topicIntro = topic ? pick(TOPIC_DESCRIPTIONS[topic.id], lang) : "";
   const filtered = Boolean(activeTag || topic || activeSort);
   const heading = (title, href, label) => `<div class="practice-heading"><h2>${escapeHtml(title)}</h2>${href ? `<a href="${escapeHtml(href)}">${escapeHtml(label || copy.all)} ↗</a>` : ""}</div>`;
@@ -2086,14 +2089,14 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     const rest = remaining.slice(pinned ? 4 : 5);
     const mobileListed = new Set(side.slice(5).map(a => a.slug));
     const tagHeading = filtered && !activeSort && !NAV_CATEGORIES.includes(activeTag) ? heading(tagLabel(activeTag, lang), null) : "";
-    list = tagHeading + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
+    list = tagHeading + (dossier ? peopleBox([activeTag], lang) + mediaBrandsBox([activeTag], lang) : "") + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
   }
   const bodyHtml = `<main class="wrap practice-home magazine-home">
     ${topic ? "" : categoryNav(lang, activeTag, activeSort)}
     ${list}
     ${!filtered && articles.length ? `<p class="archive-link"><a href="${prefix}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a></p>` : ""}
   </main>${!filtered && articles.length ? mosaicPromoTemplates(lang) : ""}<script defer src="/js/promedia-mosaic.js?v=${ASSET_V}"></script><script defer src="/js/promedia-feed-more.js?v=${ASSET_V}"></script>`;
-  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: topicIntro || (activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro),
+  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: tagIntro || topicIntro || (activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro),
     jsonLd: topic && !activeTag && articles.length ? {
       "@context": "https://schema.org", "@type": "CollectionPage",
       name: pick(topic.labels, lang), description: topicIntro, inLanguage: lang,
