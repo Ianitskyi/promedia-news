@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Індекс карт усіх сайтів ПроМедіа (план навігації, 07.12.2026). Новий піддомен = рядок тут. -->
+<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <sitemap><loc>https://promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://news.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://projects.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://about.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://research.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://data.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://tools.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://games.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://atlas.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://communities.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://ratings.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://people.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://brands.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://tarot.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://jobs.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://events.promedia.report/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://news.promedia.report/news-sitemap.xml</loc></sitemap>
+</sitemapindex>

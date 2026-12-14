@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://data.promedia.report/sitemap.xml

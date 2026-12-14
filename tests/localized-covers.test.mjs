@@ -56,29 +56,48 @@ test('Santa preset prepares three language covers without saving or publishing a
  for(const lang of ['uk','en','crh'])assert(action.includes('lang:"'+lang+'"'));
  assert(!/api\(|fetch\(|publish/.test(action));assert.match(source,/coverImageUrlCrh: fields.coverImageUrlCrh.value/);
 });
-test('The shared header links to Santa on desktop and mobile only in Ukrainian',()=>{
- for(const lang of ['uk','en','crh']){
-  const definitions=new Map();class Element{getAttribute(){return null;}}
-  runInNewContext(read('public/js/promedia-global-shell.js'),{HTMLElement:Element,URL,
-   location:{hostname:'news.promedia.report',pathname:lang==='uk'?'/':'/'+lang+'/',href:'https://news.promedia.report/'},
-   document:{documentElement:{lang},getElementById:()=>null,querySelector:()=>null,createElement:()=>({}),head:{appendChild(){}}},
-   customElements:{get:n=>definitions.get(n),define:(n,c)=>definitions.set(n,c)}});
-  const Header=definitions.get('promedia-global-header'),header=new Header();header.connectedCallback();
-  assert.equal((header.innerHTML.match(/href="https:\/\/santa.promedia.report\/"/g)||[]).length,lang==='uk'?2:0);
-  assert.equal(header.innerHTML.includes(lang==='uk'?'>Санта</a>':'>Santa</a>'),lang==='uk');
+// План навігації (власник, 07 і 13.12.2026): окремі проєкти зібрано у вітрини «Дані», «Інструменти», «Ігри».
+const shellFor=(lang,host='news.promedia.report')=>{
+ const definitions=new Map();class Element{getAttribute(){return null;}}
+ runInNewContext(read('public/js/promedia-global-shell.js'),{HTMLElement:Element,URL,
+  location:{hostname:host,pathname:lang==='uk'?'/':'/'+lang+'/',href:'https://'+host+'/'},
+  document:{documentElement:{lang},getElementById:()=>null,querySelector:()=>null,createElement:()=>({setAttribute(){}}),head:{appendChild(){}},body:{prepend(){}}},
+  window:{matchMedia:()=>({matches:false})},
+  customElements:{get:n=>definitions.get(n),define:(n,c)=>definitions.set(n,c)}});
+ const header=new (definitions.get('promedia-global-header'))();header.connectedCallback();
+ const footer=new (definitions.get('promedia-global-footer'))();footer.connectedCallback();
+ return {header:header.innerHTML,footer:footer.innerHTML};
+};
+test('The secondary menu groups projects into Data, Tools and Games hubs on desktop and mobile',()=>{
+ for(const [lang,prefix,labels] of [['uk','',['Дані','Інструменти','Ігри']],['en','en/',['Data','Tools','Games']],['crh','crh/',['Malümatlar','Aletler','Oyunlar']],['de','en/',['Daten','Werkzeuge','Spiele']]]){
+  const {header}=shellFor(lang);
+  for(const [hub,label] of [['data',labels[0]],['tools',labels[1]],['games',labels[2]]]){
+   assert.equal((header.match(new RegExp('href="https://'+hub+'\\.promedia\\.report/'+prefix+'"','g'))||[]).length,2,lang+' '+hub);
+   assert(header.includes('>'+label+'</a>'),lang+' '+label);
+  }
+  for(const gone of ['santa','tarot','atlas','communities','ratings','people','brands'])assert(!header.includes('https://'+gone+'.promedia.report'),lang+' '+gone);
  }
 });
-
-test('Brief is linked from the secondary menu, without a header button',()=>{
+test('A project highlights its hub in the secondary menu',()=>{
+ for(const [host,hub] of [['atlas.promedia.report','data'],['tarot.promedia.report','games'],['events.promedia.report','tools'],['news.promedia.report','news']]){
+  const {header}=shellFor('uk',host);
+  assert.match(header,new RegExp('class="active" href="https://'+(hub==='news'?'news':hub)+'\\.promedia\\.report/"'),host);
+ }
+});
+test('BRIEF is in the secondary menu only in Ukrainian, without a header button',()=>{
+ for(const lang of ['uk','en','crh','de','pl','fr']){
+  const {header}=shellFor(lang);
+  assert.equal(header.includes('class="" href="https://brief.promedia.report/">BRIEF</a>'),lang==='uk',lang);
+  assert.equal(header.includes('data-pm-brief'),false,lang);
+ }
+});
+test('The footer site map lists every project; Santa, Jobs and BRIEF only in Ukrainian',()=>{
  for(const lang of ['uk','en','crh']){
-  const definitions=new Map();class Element{getAttribute(){return null;}}
-  runInNewContext(read('public/js/promedia-global-shell.js'),{HTMLElement:Element,URL,
-   location:{hostname:'news.promedia.report',pathname:lang==='uk'?'/':'/'+lang+'/',href:'https://news.promedia.report/'},
-   document:{documentElement:{lang},getElementById:()=>null,querySelector:()=>null,createElement:()=>({}),head:{appendChild(){}}},
-   customElements:{get:n=>definitions.get(n),define:(n,c)=>definitions.set(n,c)}});
-  const Header=definitions.get('promedia-global-header'),header=new Header();header.connectedCallback();
-  assert.equal(header.innerHTML.includes('class="" href="https://brief.promedia.report/">Brief</a>'),true,lang);
-  assert.equal(header.innerHTML.includes('data-pm-brief'),false,lang);
+  const {footer}=shellFor(lang);
+  assert(footer.includes('class="pm-global-sitemap"'),lang);
+  for(const host of ['atlas','communities','ratings','people','brands','events','tarot','research','data','tools','games'])assert(footer.includes('https://'+host+'.promedia.report'),lang+' '+host);
+  assert(footer.includes('crimeachronicle.com/'+(lang==='uk'?'uk':'en')+'/games/'),lang);
+  for(const host of ['santa','jobs','brief'])assert.equal(footer.includes('https://'+host+'.promedia.report/'),lang==='uk',lang+' '+host);
  }
 });
 

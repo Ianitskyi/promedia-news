@@ -46,7 +46,10 @@
     "brief.promedia.report": "brief",
     "people.promedia.report": "people",
     "brands.promedia.report": "brands",
-    "tarot.promedia.report": "tarot"
+    "tarot.promedia.report": "tarot",
+    "data.promedia.report": "data",
+    "tools.promedia.report": "tools",
+    "games.promedia.report": "games"
   };
   var CONTENT_TYPES = ["article", "tool", "project", "vacancy", "event", "profile", "page"];
   var TOOL_SECTIONS = ["atlas", "ratings", "communities"];

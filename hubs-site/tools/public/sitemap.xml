@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://tools.promedia.report/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tools.promedia.report/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.promedia.report/en/"/>
+    <xhtml:link rel="alternate" hreflang="crh" href="https://tools.promedia.report/crh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.promedia.report/"/>
+  </url>
+  <url>
+    <loc>https://tools.promedia.report/en/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tools.promedia.report/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.promedia.report/en/"/>
+    <xhtml:link rel="alternate" hreflang="crh" href="https://tools.promedia.report/crh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.promedia.report/"/>
+  </url>
+  <url>
+    <loc>https://tools.promedia.report/crh/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://tools.promedia.report/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://tools.promedia.report/en/"/>
+    <xhtml:link rel="alternate" hreflang="crh" href="https://tools.promedia.report/crh/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://tools.promedia.report/"/>
+  </url>
+</urlset>
