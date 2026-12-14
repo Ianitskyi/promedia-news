@@ -229,6 +229,19 @@ async function fetchRelatedUniversities(allIds, env, baseUrl) {
 export async function handlePublicRoute(request, env, url) {
   const lang = getLang(url);
   const pagePath = stripLangPrefix(url.pathname);
+  if (request.method === "GET" || request.method === "HEAD") {
+    // Historical /en/de/, /en/pl/ and /en/fr/ links. Keep the inner edition
+    // and the original query string, including encoded Cyrillic tags.
+    if (lang === "en" && /^\/(de|pl|fr)\/(?:article\/[a-z0-9-]+)?$/.test(pagePath)) {
+      return Response.redirect(url.origin + pagePath + url.search, 301);
+    }
+    if (lang !== "uk" && /^\/rozsylka\/?$/.test(pagePath)) {
+      return Response.redirect(url.origin + "/rozsylka/" + url.search, 301);
+    }
+    if (url.pathname === "/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab") {
+      return Response.redirect(url.origin + "/article" + url.pathname + url.search, 301);
+    }
+  }
   const isPage = request.method === "GET" && (pagePath === "/" || /^\/article\/[a-z0-9-]+$/.test(pagePath) || /^\/archive(\/\d+)?\/?$/.test(pagePath));
   if (isPage) {
     const redirect = legacyLangRedirect(url);
