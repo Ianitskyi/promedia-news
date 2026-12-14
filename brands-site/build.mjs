@@ -415,7 +415,7 @@ function brandPage(b, wikiInfo, mentions, lang, related = []) {
     <p class="pp-note">${esc(t.note)} <a href="${CONTACTS}">${t.fix}</a>.</p>
   </article>
 </main>`;
-  return shell({ lang, title: `${name} — ${t.siteTitle}`, description: textFor(b.summary, lang), path: `/${b.slug}/`, body });
+  return shell({ lang, title: `${name} — ${textFor(b.type, lang)} | ProMedia`, description: textFor(b.summary, lang), path: `/${b.slug}/`, body });
 }
 
 // ---------- outputs ----------
