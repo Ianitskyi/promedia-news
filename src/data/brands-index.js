@@ -4497,11 +4497,19 @@ export const BRANDS = [
     },
     "type": {
       "uk": "американське суспільне радіо",
-      "en": "US public radio network"
+      "en": "US public radio network",
+      "crh": "AQŞ cemaat radiosı",
+      "de": "Öffentliches Radio in den USA",
+      "pl": "Radio publiczne w USA",
+      "fr": "Radio publique américaine"
     },
     "summary": {
       "uk": "Американська некомерційна мережа суспільного радіо, заснована 1970 року.",
-      "en": "US non-profit public radio network founded in 1970."
+      "en": "US non-profit public radio network founded in 1970.",
+      "crh": "NPR — 1970 senesi AQŞta qurulğan, kâr maqsadı olmağan cemaat radiosı şebekesi.",
+      "de": "NPR ist ein 1970 gegründetes gemeinnütziges Netzwerk öffentlicher Radiosender in den USA.",
+      "pl": "NPR to amerykańska sieć radia publicznego działająca od 1970 roku jako organizacja non profit.",
+      "fr": "NPR est un réseau américain de radio publique à but non lucratif fondé en 1970."
     }
   },
   {
