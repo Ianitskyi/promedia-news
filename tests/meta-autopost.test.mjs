@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { DatabaseSync } from "node:sqlite";
-import { runSocialAutopost, refreshInstagramToken, instagramText } from "../src/lib/socialPost.js";
+import { runSocialAutopost, instagramText, pageToken } from "../src/lib/socialPost.js";
 
 function d1(db) {
   return { prepare(sql) { let args = []; const st = {
@@ -22,17 +22,18 @@ const ok = b => new Response(JSON.stringify(b), { status: 200, headers: { "conte
 function fakeMeta(log) {
   return async (url, opts = {}) => {
     const u = String(url); log.push({ u, body: opts.body ? String(opts.body) : "" });
-    if (u.includes("graph.facebook.com") && u.includes("/feed")) return ok({ id: "123_456" });
-    if (u.includes("/me?")) return ok({ user_id: "17841", username: "promediaua" });
+    if (u.includes("/oauth/access_token")) return ok({ access_token: "long-user" });
+    if (u.includes("/999?fields=access_token")) return ok({ access_token: "page-forever" });
+    if (u.includes("/999?fields=instagram_business_account")) return ok({ instagram_business_account: { id: "17841", username: "promediaua" } });
+    if (u.includes("/999/feed")) return ok({ id: "123_456" });
     if (u.includes("/17841/media_publish")) return ok({ id: "M1" });
     if (u.includes("/17841/media")) return ok({ id: "C1" });
     if (u.includes("/C1?fields=status_code")) return ok({ status_code: "FINISHED" });
     if (u.includes("/M1?fields=permalink")) return ok({ permalink: "https://www.instagram.com/p/abc/" });
-    if (u.includes("refresh_access_token")) return ok({ access_token: "fresh" });
     return new Response("{}", { status: 404 });
   };
 }
-const ENV = db => ({ DB: d1(db), FACEBOOK_PAGE_ID: "999", FACEBOOK_PAGE_TOKEN: "pt", INSTAGRAM_ACCESS_TOKEN: "it" });
+const ENV = db => ({ DB: d1(db), FACEBOOK_PAGE_ID: "999", FACEBOOK_USER_TOKEN: "short-user-token-1", FACEBOOK_APP_SECRET: "sec", INSTAGRAM_ENABLED: "1" });
 
 test("Facebook і Instagram постять нову новину по разу", async () => {
   const { db, add } = setup(); const env = ENV(db); const log = [];
@@ -58,11 +59,21 @@ test("Instagram без JPEG-обкладинки пропускає новину
   assert.equal(db.prepare("SELECT status FROM social_posts WHERE network='instagram'").get().status, "error");
 });
 
-test("токен Instagram продовжується раз на тиждень і далі береться з бази", async () => {
+test("користувацький токен обмінюється на безстроковий токен сторінки один раз", async () => {
   const { db } = setup(); const env = ENV(db); const log = [];
-  assert.equal(await refreshInstagramToken(env, new Date("2026-12-15T03:17:00Z"), fakeMeta(log)), true);
-  assert.equal(await refreshInstagramToken(env, new Date("2026-12-16T03:17:00Z"), fakeMeta(log)), null);
-  assert.equal(db.prepare("SELECT value FROM social_state WHERE network='instagram' AND key='access_token'").get().value, "fresh");
+  assert.equal(await pageToken(env, fakeMeta(log)), "page-forever");
+  assert.equal(await pageToken(env, fakeMeta(log)), "page-forever");
+  assert.equal(log.filter(l => l.u.includes("/oauth/access_token")).length, 1);
+  // Новий токен у Cloudflare — новий обмін.
+  env.FACEBOOK_USER_TOKEN = "short-user-token-2";
+  await pageToken(env, fakeMeta(log));
+  assert.equal(log.filter(l => l.u.includes("/oauth/access_token")).length, 2);
+});
+
+test("Instagram вимкнений без INSTAGRAM_ENABLED", async () => {
+  const { db } = setup(); const env = ENV(db); delete env.INSTAGRAM_ENABLED;
+  const r = await runSocialAutopost(env, new Date("2026-12-15T08:00:00Z"), fakeMeta([]));
+  assert.ok(r.facebook && !r.instagram);
 });
 
 test("підпис Instagram вказує, де шукати повний текст", () => {

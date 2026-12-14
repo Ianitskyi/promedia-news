@@ -42,8 +42,7 @@ bucket_name = "promedia-news-images"
 #   TELEGRAM_BOT_TOKEN — токен бота від @BotFather (бот — адмін каналу @promedia_report), src/lib/socialPost.js
 #   TELEGRAM_CHAT_ID — необов'язково, типово @promedia_report
 #   BLUESKY_HANDLE, BLUESKY_APP_PASSWORD — акаунт ПроМедіа в Bluesky і пароль застосунку (не основний пароль)
-#   FACEBOOK_PAGE_ID, FACEBOOK_PAGE_TOKEN — сторінка ПроМедіа у Facebook (безстроковий токен сторінки)
-#   INSTAGRAM_ACCESS_TOKEN — Instagram @promediaua (60 днів, Worker продовжує сам)
+#   FACEBOOK_USER_TOKEN + FACEBOOK_APP_SECRET (або FACEBOOK_PAGE_TOKEN) — Facebook-сторінка й Instagram ПроМедіа (src/lib/socialPost.js)
 #   THREADS_ACCESS_TOKEN — довгий (60 днів) токен Threads з дозволами threads_basic і threads_content_publish
 #   RESET_EMAIL_FROM — підтверджена адреса відправника, наприклад: ProMedia <news@promedia.report>
 
