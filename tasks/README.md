@@ -5,10 +5,10 @@
 
 | Завдання (назва в розкладі) | Розклад (Київ) | Файл |
 |---|---|---|
-| Ранковий добір новин для news.promedia.report | щодня 07:37 | `promedia-morning-digest.md` |
+| Ранковий добір новин для news.promedia.report (+ перевірка якості вчорашніх текстів) | пн–пт 07:37 | `promedia-morning-digest.md`, `promedia-qa-evening.md` |
 | ProMedia: новини про медіа і свободу слова | **вимкнено 12.12.2026** (теми покриває ранковий добір) | `promedia-media-news.md` |
 | ProMedia: переклади новин DE/PL/FR (Claude) | щодня 20:19 (раз на добу, до 8 новин на мову; лише архів і те, що не переклав OpenAI) | `promedia-translations.md` |
-| ProMedia: незалежна перевірка якості новин (+ перевірка запланованих перед виходом) | щодня 20:43 | `promedia-qa-evening.md`, `promedia-prepublish-refresh.md` |
+| ProMedia: незалежна перевірка якості новин | **вимкнено 15.12.2026** (перенесена в ранковий добір) | `promedia-qa-evening.md`, `promedia-prepublish-refresh.md` |
 | ProMedia: пост для LinkedIn за матеріалами сайту | **вимкнено 12.12.2026** | `promedia-linkedin.md` |
 | Тижневий звіт: читачі мовних версій сайту ПроМедіа | пн 09:47 | `promedia-language-report.md` |
 | Нацрада — реєстр медіа → Atlas → новина | пн 23:47 | `atlas-weekly-news.md` |
