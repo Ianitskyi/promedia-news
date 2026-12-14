@@ -1,0 +1,55 @@
+{
+ "slug": "liubov-yaniuk",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Любов Янюк",
+  "en": "Liubov Yaniuk"
+ },
+ "sort": {
+  "uk": "Янюк Любов",
+  "en": "Yaniuk Liubov"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка відділу промисловості газети «Радянська Україна» (1986)",
+  "en": "Journalist, industry desk of Radianska Ukraina (1986)"
+ },
+ "summary": {
+  "uk": "Журналістка газети «Радянська Україна», яка однією з перших поїхала на ЧАЕС після аварії 1986 року; цензура викреслила з її тексту найгостріше свідчення.",
+  "en": "Journalist of Radianska Ukraina who was among the first to travel to the Chornobyl plant after the 1986 accident; censors cut the sharpest testimony from her text."
+ },
+ "bio": {
+  "uk": "Любов Янюк — журналістка відділу промисловості газети «Радянська Україна».\n\nЗа спогадами журналіста Михайла Сороки, вона однією з перших поїхала в Чорнобиль після аварії — 7 травня 1986 року. Заступник секретаря парткому станції на її запитання, чи це Хіросіма, відповів, що «набагато гірше». Цю відповідь цензура з тексту викреслила.",
+  "en": "Liubov Yaniuk was a journalist on the industry desk of the newspaper Radianska Ukraina.\n\nAccording to journalist Mykhailo Soroka, she was among the first to go to Chornobyl after the accident, on 7 May 1986. Asked whether this was Hiroshima, the plant's deputy party secretary told her it was \"much worse\". Censors cut that answer from her text."
+ },
+ "facts": [
+  [
+   "Редакція",
+   "«Радянська Україна», відділ промисловості"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Янюк",
+   "Yaniuk"
+  ]
+ },
+ "sources": [
+  {
+   "title": "«Факти»: Відчайдушно і безшабашно: як журналісти в 1986 році розповіли правду про аварію на ЧАЕС",
+   "url": "https://fakty.com.ua/ua/ukraine/20210426-vidchajdushno-i-bezshabashno-yak-zhurnalisty-v-1986-rotsi-rozpovily-pravdu-pro-avariyu-na-chaes/"
+  },
+  {
+   "title": "ProMedia: Чорнобильська плівка, за яку режисер заплатив життям",
+   "url": "https://news.promedia.report/article/chornobylska-plivka-za-yaku-rezhyser-zaplatyv-zhyttiam"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://fakty.com.ua/ua/ukraine/20210426-vidchajdushno-i-bezshabashno-yak-zhurnalisty-v-1986-rotsi-rozpovily-pravdu-pro-avariyu-na-chaes/",
+  "quote": "Також Сорока пригадує журналіста відділу промисловості газети Радянська Україна Любов Янюк, яка однією з перших 7 травня поїхала в Чорнобиль."
+ },
+ "updated": "2026-12-14"
+}

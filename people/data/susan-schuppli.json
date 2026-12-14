@@ -1,0 +1,70 @@
+{
+ "slug": "susan-schuppli",
+ "group": "intl",
+ "country": "Велика Британія",
+ "kind": "expert",
+ "name": {
+  "uk": "Сьюзен Шупплі",
+  "en": "Susan Schuppli"
+ },
+ "sort": {
+  "uk": "Шупплі Сьюзен",
+  "en": "Schuppli Susan"
+ },
+ "aliases": [
+  "Susan Schuppli"
+ ],
+ "role": {
+  "uk": "професорка, директорка Centre for Research Architecture (Goldsmiths, Лондонський університет)",
+  "en": "Professor and Director, Centre for Research Architecture, Goldsmiths, University of London"
+ },
+ "summary": {
+  "uk": "Дослідниця й художниця, авторка книжки Material Witness: Media, Forensics, Evidence (MIT Press, 2020), де фільм «Чорнобиль: хроніка важких тижнів» названо найнебезпечнішим фільмом у світі.",
+  "en": "Artist-researcher, author of Material Witness: Media, Forensics, Evidence (MIT Press, 2020), which calls Chernobyl: Chronicle of Difficult Weeks the most dangerous film in the world."
+ },
+ "bio": {
+  "uk": "Сьюзен Шупплі — художниця-дослідниця й авторка, професорка та директорка Centre for Research Architecture в Голдсмітському коледжі Лондонського університету. Голова правління дослідницької агенції Forensic Architecture, раніше — її старша наукова співробітниця й координаторка проєктів.\n\nДосліджує матеріальні докази — від війн і конфліктів до екологічних катастроф і змін клімату. Її книжка Material Witness: Media, Forensics, Evidence вийшла в MIT Press 2020 року; в уривку, який опублікував MIT Press Reader, вона розбирає кадри фільму Володимира Шевченка, засвічені радіацією.\n\nЛауреатка ICP Infinity Award (2016).",
+  "en": "Susan Schuppli is an artist-researcher and writer, Professor and Director of the Centre for Research Architecture at Goldsmiths, University of London. She is Board Chair of the research agency Forensic Architecture, where she was previously Senior Research Fellow and Project Co-ordinator.\n\nHer work examines material evidence from war and conflict to environmental disasters and climate change. Her book Material Witness: Media, Forensics, Evidence was published by MIT Press in 2020; in an excerpt published by MIT Press Reader she analyses the radiation-exposed frames of Volodymyr Shevchenko's film.\n\nShe received the ICP Infinity Award in 2016."
+ },
+ "facts": [
+  [
+   "Посада",
+   "директорка Centre for Research Architecture, Goldsmiths"
+  ],
+  [
+   "Книжка",
+   "Material Witness (MIT Press, 2020)"
+  ]
+ ],
+ "photo": {
+  "wiki": [
+   "en:Susan Schuppli"
+  ],
+  "check": [
+   "Schuppli"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Goldsmiths: Centre for Research Architecture staff",
+   "url": "https://www.gold.ac.uk/architecture/staff/"
+  },
+  {
+   "title": "Goldsmiths: Professor Susan Schuppli",
+   "url": "https://www.gold.ac.uk/art/people/schuppli-susan/"
+  },
+  {
+   "title": "MIT Press Reader: The Most Dangerous Film in the World",
+   "url": "https://thereader.mitpress.mit.edu/the-most-dangerous-film-in-the-world"
+  },
+  {
+   "title": "ProMedia: Чорнобильська плівка, за яку режисер заплатив життям",
+   "url": "https://news.promedia.report/article/chornobylska-plivka-za-yaku-rezhyser-zaplatyv-zhyttiam"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.gold.ac.uk/architecture/staff/",
+  "quote": "Susan Schuppli is an artist-researcher and writer."
+ },
+ "updated": "2026-12-14"
+}

@@ -1,0 +1,63 @@
+{
+ "slug": "oleksandr-butko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Олександр Бутко",
+  "en": "Oleksandr Butko"
+ },
+ "sort": {
+  "uk": "Бутко Олександр",
+  "en": "Butko Oleksandr"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "радіожурналіст, генеральний директор телеканалу «Тоніс» (2016)",
+  "en": "Radio journalist; general director of Tonis TV (2016)"
+ },
+ "summary": {
+  "uk": "У 1986 році — завідувач відділу промисловості редакції «Останні вісті» Українського радіо, очолював спецгрупу радіожурналістів, яка висвітлювала аварію на ЧАЕС.",
+  "en": "In 1986 head of the industry desk of Ukrainian Radio's Ostanni Visti newsroom; led a special group of radio journalists covering the Chornobyl accident."
+ },
+ "bio": {
+  "uk": "Олександр Бутко — журналіст. 1986 року працював завідувачем відділу промисловості редакції «Останні вісті» Українського радіо.\n\nЗа його спогадами, 28 квітня 1986 року в ранковому ефірі «Останніх вістей» запустили нову рубрику «Відвертий мікрофон». Слухачі почали масово дзвонити й питати, що сталося в Чорнобилі, і через 10–15 хвилин прямий ефір вимкнули; рубрика проіснувала один день.\n\nПотім Бутко очолив спецгрупу з п'яти журналістів Українського радіо, яка висвітлювала ліквідацію аварії; разом із Василем Бирзулом їздив до Чорнобиля. Держкомтелерадіо згадує його серед журналістів, які створили документальний літопис про Чорнобиль. 2016 року, коли Радіо Свобода записало його спогади, був генеральним директором телеканалу «Тоніс».",
+  "en": "Oleksandr Butko is a journalist. In 1986 he headed the industry desk of Ukrainian Radio's Ostanni Visti (Latest News) newsroom.\n\nHe recalls that on 28 April 1986 a new segment, Frank Microphone, was launched in the morning news. Listeners flooded the lines asking what had happened at Chornobyl, and the live broadcast was cut after 10–15 minutes; the segment lasted a single day.\n\nButko then led a special group of five Ukrainian Radio journalists covering the clean-up, and travelled to Chornobyl with Vasyl Byrzul. The State Committee for Television and Radio lists him among the journalists who created the documentary record of Chornobyl. In 2016, when Radio Liberty recorded his recollections, he was general director of Tonis TV."
+ },
+ "facts": [
+  [
+   "1986",
+   "завідувач відділу промисловості «Останніх вістей» Українського радіо"
+  ],
+  [
+   "2016",
+   "генеральний директор телеканалу «Тоніс»"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Бутко",
+   "Butko"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Радіо Свобода: Слухачі Українського радіо зі звісткою про Чорнобиль випередили журналістів",
+   "url": "https://www.radiosvoboda.org/a/27707045.html"
+  },
+  {
+   "title": "Уряд України: У Держкомтелерадіо вшанували пам'ять учасників ліквідації наслідків аварії на ЧАЕС",
+   "url": "https://www.kmu.gov.ua/news/248995125"
+  },
+  {
+   "title": "ProMedia: Чорнобильська плівка, за яку режисер заплатив життям",
+   "url": "https://news.promedia.report/article/chornobylska-plivka-za-yaku-rezhyser-zaplatyv-zhyttiam"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.radiosvoboda.org/a/27707045.html",
+  "quote": "генеральний директор телеканалу «Тоніс» Олександр Бутко"
+ },
+ "updated": "2026-12-14"
+}
