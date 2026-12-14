@@ -47,7 +47,7 @@ var D={"period":{"uk":"7–13 грудня 2026 року","en":"7–13 December 
 var L=(new URLSearchParams(location.search).get('lang')||'uk'), li={uk:0,en:1,crh:2}[L]; if(li==null){L='uk';li=0}
 document.documentElement.lang=L;
 var T={uk:['Звідки грали у «Вероніку Феншуй»','Кількість людей за країнами, ','Світ','Європа','людей','Дані: Google Analytics, tarot.promedia.report · ProMedia','Наведіть або натисніть на країну'],
- en:['Where people played Veronika Fenshui','Number of people by country, ','World','Europe','people','Data: Google Analytics, tarot.promedia.report · ProMedia','Hover over or tap a country'],
+ en:['Where people played Media Tarot','Number of people by country, ','World','Europe','people','Data: Google Analytics, tarot.promedia.report · ProMedia','Hover over or tap a country'],
  crh:['«Veronika Fenşuy» oyununı qaydan oynadılar','Memleketler boyunca insan sayısı, ','Dünya','Avropa','insan','Malümat: Google Analytics, tarot.promedia.report · ProMedia','Memleketniñ üstüne kelip basıñız']}[L];
 function pl(n){if(L==='en')return n===1?'person':'people';if(L==='crh')return 'insan';var a=n%10,b=n%100;return a===1&&b!==11?'людина':(a>=2&&a<=4&&(b<12||b>14)?'людини':'людей')}
 var $=function(i){return document.getElementById(i)};
