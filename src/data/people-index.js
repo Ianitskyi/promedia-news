@@ -375,6 +375,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andreas-riedl",
+    "tag": "Андреас Рідль",
+    "aliases": [],
+    "name": {
+      "uk": "Андреас Рідль",
+      "en": "Andreas Riedl"
+    },
+    "role": {
+      "uk": "дослідник журналістики, Аугсбурзький університет",
+      "en": "journalism researcher, University of Augsburg"
+    },
+    "summary": {
+      "uk": "Німецький дослідник журналістики з кафедри медіа, знань і комунікації Аугсбурзького університету.",
+      "en": "German journalism researcher at the Department of Media, Knowledge and Communication, University of Augsburg."
+    }
+  },
+  {
     "slug": "andrej-babis",
     "tag": "Андрей Бабіш",
     "aliases": [],
@@ -9044,6 +9061,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "thomas-hanitzsch",
+    "tag": "Томас Ганіч",
+    "aliases": [],
+    "name": {
+      "uk": "Томас Ганіч",
+      "en": "Thomas Hanitzsch"
+    },
+    "role": {
+      "uk": "професор комунікації, Мюнхенський університет Людвіга-Максиміліана; керівник Worlds of Journalism Study",
+      "en": "professor of communication, LMU Munich; head of the Worlds of Journalism Study"
+    },
+    "summary": {
+      "uk": "Німецький дослідник журналістики, професор Мюнхенського університету Людвіга-Максиміліана, керівник міжнародного дослідження Worlds of Journalism Study.",
+      "en": "German journalism scholar, professor at LMU Munich and head of the international Worlds of Journalism Study."
+    }
+  },
+  {
     "slug": "tomas-bella",
     "tag": "Томаш Белла",
     "aliases": [
@@ -9293,6 +9327,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює напрям Європи та Центральної Азії в Комітеті захисту журналістів (CPJ).",
       "en": "Leads the Europe and Central Asia programme at the Committee to Protect Journalists (CPJ)."
+    }
+  },
+  {
+    "slug": "folker-hanusch",
+    "tag": "Фолкер Гануш",
+    "aliases": [],
+    "name": {
+      "uk": "Фолкер Гануш",
+      "en": "Folker Hanusch"
+    },
+    "role": {
+      "uk": "професор журналістики, Віденський університет",
+      "en": "professor of journalism, University of Vienna"
+    },
+    "summary": {
+      "uk": "Дослідник журналістики з Віденського університету, співредактор книжки за підсумками Worlds of Journalism Study і співавтор рамки для вивчення периферії журналістики.",
+      "en": "Journalism scholar at the University of Vienna, co-editor of the book based on the Worlds of Journalism Study and co-author of a framework for studying the periphery of journalism."
     }
   },
   {

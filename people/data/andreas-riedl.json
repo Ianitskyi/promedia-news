@@ -1,0 +1,53 @@
+{
+  "slug": "andreas-riedl",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "expert",
+  "name": {
+    "uk": "Андреас Рідль",
+    "en": "Andreas Riedl"
+  },
+  "sort": {
+    "uk": "Рідль Андреас",
+    "en": "Riedl Andreas"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "дослідник журналістики, Аугсбурзький університет",
+    "en": "journalism researcher, University of Augsburg"
+  },
+  "summary": {
+    "uk": "Німецький дослідник журналістики з кафедри медіа, знань і комунікації Аугсбурзького університету.",
+    "en": "German journalism researcher at the Department of Media, Knowledge and Communication, University of Augsburg."
+  },
+  "bio": {
+    "uk": "Андреас Рідль — дослідник журналістики з кафедри медіа, знань і комунікації Аугсбурзького університету (Німеччина). Вивчає журналістські ролі та очікування аудиторії від журналістики.\n\nПерший автор статті «Мапування периферії журналістики» (Digital Journalism, 2026) — порівняльного дослідження фактчекерів, інфлюенсерів, медійних стартапів, альтернативних і корпоративних медіа у восьми країнах Європи."
+  },
+  "facts": [
+    [
+      "Посада",
+      "дослідник, Аугсбурзький університет"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Riedl"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Mapping the Periphery of Journalism (Digital Journalism, 2026)",
+      "url": "https://doi.org/10.1080/21670811.2026.2767823"
+    },
+    {
+      "title": "Хто тепер журналіст? Європейські науковці опитали фактчекерів, блогерів і стартапи",
+      "url": "https://news.promedia.report/article/khto-teper-zhurnalist-naukovtsi-opytaly-faktchekeriv-blohieriv-i-startapy"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://doi.org/10.1080/21670811.2026.2767823",
+    "quote": "CONTACT Andreas A. Riedl andreas.riedl@uni-a.de Department of Media, Knowledge & Communication, University of Augsburg"
+  }
+}
