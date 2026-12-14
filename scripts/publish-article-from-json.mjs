@@ -19,6 +19,7 @@ import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
+import {reviewsNeeded} from './lib/review-gate.mjs';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
 const PEOPLE_DIR = join(process.cwd(), 'people', 'data');
@@ -258,9 +259,10 @@ function revisionBodyUpdates(a, marker) {
 }
 
 
-// Правило Андрія Яніцького (01.12.2026): нова новина виходить лише після незалежної перевірки
-// іншою ШІ (reviews/results/<slug>-p<N>.json): новина — принаймні 1 прохід, стаття («Статті») —
-// принаймні 3. Останній прохід не може мати вердикт major_fixes. Див. scripts/editorial-review.mjs.
+// Правило Андрія Яніцького (01.12.2026, змінено 14.12.2026): нова новина виходить лише після незалежної
+// перевірки іншою ШІ (reviews/results/<slug>-p<N>.json). З 14.12.2026 — 2 проходи для новин і статей
+// (прохід 1 → виправлення → прохід 2 → виправлення → публікація). Вердикт проходу публікацію не блокує:
+// це підказка для виправлень, а не заборона. Див. scripts/editorial-review.mjs, reviewsNeeded().
 const REVIEW_DIR = join(process.cwd(), 'reviews', 'results');
 let LEGACY = new Set();
 try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'legacy-exempt.json'), 'utf8')).files); } catch {}
@@ -303,7 +305,6 @@ function reviewGate(a, f) {
     if (day === 'Sat' || day === 'Sun') return 'статті у вихідні не публікуємо — перенесіть publishAt на понеділок 07:00';
   }
   if (LEGACY.has(f)) return '';
-  const need = (a.tags || []).includes('Статті') ? 3 : 1;
   let recs = [];
   try {
     recs = readdirSync(REVIEW_DIR).filter(x => x.startsWith(a.slug + '-p') && x.endsWith('.json'))
@@ -311,19 +312,11 @@ function reviewGate(a, f) {
       .filter(r => r.slug === a.slug && r.result && r.result.verdict)
       .sort((x, y) => x.pass - y.pass);
   } catch {}
+  const need = reviewsNeeded(recs);
   if (recs.length < need) return `потрібно ${need} незалежн. перевірок, є ${recs.length}`;
   const last = recs[recs.length - 1];
   if (last.result.verdict === 'major_fixes') {
-    // Рішення Андрія Яніцького 12.12.2026: представник ПроМедіа, який погоджує матеріал, може після
-    // перегляду кожного зауваження останнього проходу випустити текст попри вердикт major_fixes.
-    // Рішення записують у JSON: "factcheckOverride": {name, role, at, quote, session, pass, reason};
-    // pass — номер саме цього (останнього) проходу, тож новий прохід вимагає нового рішення.
-    const o = a.factcheckOverride;
-    const ok = o && typeof o === 'object' && Number(o.pass) === Number(last.pass)
-      && [o.name, o.quote, o.reason].every(v => typeof v === 'string' && v.trim());
-    if (!ok) return 'останній прохід перевірки — major_fixes (обов\'язкові правки не підтверджено). ' +
-      `Випустити попри вердикт можна лише з "factcheckOverride" для проходу ${last.pass} (ім'я, дослівне рішення, причина)`;
-    console.log(`::notice::${a.slug}: вердикт фактчеку (прохід ${last.pass}) — major_fixes; публікацію попри нього погодив(ла) ${o.name}${o.role ? ', ' + o.role : ''}${o.at ? ', ' + o.at : ''}: «${o.quote}». Причина: ${o.reason}`);
+    console.log(`::notice::${a.slug}: останній прохід фактчеку (${last.pass}) — major_fixes; з 14.12.2026 вердикт публікацію не блокує.`);
   }
   return '';
 }
