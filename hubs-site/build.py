@@ -107,7 +107,7 @@ HUBS = {
                             "en": "Profiles of journalists and other people ProMedia writes about, compiled from open sources. Each profile shows when it was last updated.",
                             "crh": "ProMedia yazğan jurnalistler ve diger insanlar aqqında dosyeler. Malümat açıq menbalardan toplandı.",
                         },
-                        "img": "https://people.promedia.report/og-people.png",
+                        "img": "https://data.promedia.report/img/people.jpg",
                         "url": {l: loc("people.promedia.report", l) for l in LANGS},
                     },
                     {
@@ -118,7 +118,7 @@ HUBS = {
                             "en": "Profiles of media brands from around the world mentioned in ProMedia's news: agencies, newspapers, TV channels, online outlets and investigative newsrooms.",
                             "crh": "ProMedia haberlerinde añılğan dünya mediya brendleri aqqında dosyeler. Malümat açıq menbalardan toplandı.",
                         },
-                        "img": "https://brands.promedia.report/og-brands.png",
+                        "img": "https://data.promedia.report/img/brands.jpg",
                         "url": {l: loc("brands.promedia.report", l) for l in LANGS},
                     },
                 ],
