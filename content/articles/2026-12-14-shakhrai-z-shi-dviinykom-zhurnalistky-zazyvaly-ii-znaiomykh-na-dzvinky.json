@@ -16,7 +16,6 @@
     "безпека журналістів"
   ],
   "cover": {
-    "remoteUrl": "https://pressgazette.co.uk/wp-content/uploads/sites/7/2026/12/godsil-e1796810467131-800x418.png",
     "sourceUrl": "https://pressgazette.co.uk/news/criminals-impersonated-journalist-with-video-avatar-after-hacking-linkedin-account/",
     "licence": "фото з матеріалу Press Gazette (джерело новини), використано з посиланням",
     "alt": "Журналістка Джилліан Годсіл",
@@ -24,10 +23,11 @@
       "uk": "Джилліан Годсіл. Фото: Press Gazette.",
       "en": "Gillian Godsil. Photo: Press Gazette.",
       "crh": "Gillian Godsil. Fotoresim: Press Gazette."
-    }
+    },
+    "url": "/img/news/gillian-godsil.png"
   },
   "isImportant": false,
-  "publishAt": "2026-12-14T00:45:00+02:00",
+  "publishAt": "2026-12-15T13:00:00+02:00",
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
   "cardStyle": "image",
