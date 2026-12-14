@@ -2211,8 +2211,8 @@ function brandRows(tags, lang, media = []) {
   const rows = brands.map((b) => {
     const href = `${base}${langPrefix(extLang(lang))}/${b.slug}/`;
     const name = lang === "uk" ? b.name.uk : (b.name.en || b.name.uk);
-    const type = lang === "uk" ? b.type.uk : (b.type.en || b.type.uk);
-    const summary = lang === "uk" ? b.summary.uk : (b.summary.en || b.summary.uk);
+    const type = b.type[lang] || b.type.en || b.type.uk;
+    const summary = b.summary[lang] || b.summary.en || b.summary.uk;
     const initials = String(b.name.en || b.name.uk).replace(/^(The|Le|La|Les)\s+/i, "").replace(/[«»"'.]/g, " ").split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join("").toUpperCase();
     return `<li class="people-box-item media-box-item">
       <a class="people-box-photo media-box-logo" href="${escapeHtml(href)}" aria-hidden="true" tabindex="-1"><span>${escapeHtml(initials)}</span><img src="${escapeHtml(`${base}/logo/${b.slug}`)}" alt="" loading="lazy" onerror="this.remove()"></a>
