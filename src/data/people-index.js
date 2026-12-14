@@ -2570,6 +2570,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dasha-shchaslyva",
+    "tag": "Даша Щаслива",
+    "aliases": [
+      "Даша Счастливая",
+      "Дарія Щаслива"
+    ],
+    "name": {
+      "uk": "Даша Щаслива",
+      "en": "Dasha Shchaslyva"
+    },
+    "role": {
+      "uk": "журналістка, телеведуча, авторка YouTube-каналу «Даша Счастливая»",
+      "en": "journalist, TV presenter, author of the YouTube channel Dasha Schastlivaya"
+    },
+    "summary": {
+      "uk": "Українська журналістка й телеведуча, вела ефіри на телеканалі «Прямий». З 2022 року веде YouTube-канал «Даша Счастливая».",
+      "en": "Ukrainian journalist and TV presenter who has hosted broadcasts on the Priamyi channel. Since 2022 she has run the YouTube channel Dasha Schastlivaya."
+    }
+  },
+  {
     "slug": "david-bartlett",
     "tag": "Девід Бартлетт",
     "aliases": [],
@@ -6924,6 +6944,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksii-honcharenko",
+    "tag": "Олексій Гончаренко",
+    "aliases": [
+      "Гончаренко",
+      "Алексей Гончаренко",
+      "Oleksiy Goncharenko"
+    ],
+    "name": {
+      "uk": "Олексій Гончаренко",
+      "en": "Oleksii Honcharenko"
+    },
+    "role": {
+      "uk": "народний депутат від «Європейської солідарності», політик і YouTube-блогер",
+      "en": "MP from European Solidarity, politician and YouTube blogger"
+    },
+    "summary": {
+      "uk": "Український політик з Одеси, народний депутат з 2014 року (фракція «Європейська солідарність»). Водночас — один із найпопулярніших політичних блогерів: веде російськомовний YouTube-канал «Алексей Гончаренко».",
+      "en": "Ukrainian politician from Odesa, MP since 2014 (European Solidarity faction). He is also one of the most popular political bloggers, running the Russian-language YouTube channel Aleksei Goncharenko."
+    }
+  },
+  {
     "slug": "oleksii-hordieiev",
     "tag": "Олексій Гордєєв",
     "aliases": [
@@ -7803,6 +7844,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновник і у 1985–2008 роках генеральний секретар «Репортерів без кордонів»; згодом ультраправий політик.",
       "en": "Co-founder and, in 1985–2008, secretary general of Reporters Without Borders; later a far-right politician."
+    }
+  },
+  {
+    "slug": "robert-brovdi",
+    "tag": "Роберт Бровді",
+    "aliases": [
+      "Мадяр",
+      "Роберт «Мадяр» Бровді",
+      "Madyar"
+    ],
+    "name": {
+      "uk": "Роберт Бровді",
+      "en": "Robert Brovdi"
+    },
+    "role": {
+      "uk": "командувач Сил безпілотних систем ЗСУ, автор YouTube-каналу «МАДЯР»",
+      "en": "Commander of Ukraine's Unmanned Systems Forces, author of the MADIAR YouTube channel"
+    },
+    "summary": {
+      "uk": "Український військовий, майор ЗСУ на позивний «Мадяр», засновник підрозділу «Птахи Мадяра», з червня 2025 року — командувач Сил безпілотних систем. Веде YouTube-канал «МАДЯР».",
+      "en": "Ukrainian serviceman, a major in the Armed Forces known by the call sign Madyar, founder of the Magyar's Birds unit and since June 2025 Commander of the Unmanned Systems Forces. Runs the MADIAR YouTube channel."
     }
   },
   {

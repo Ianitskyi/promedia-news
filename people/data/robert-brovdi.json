@@ -1,0 +1,70 @@
+{
+  "slug": "robert-brovdi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Роберт Бровді",
+    "en": "Robert Brovdi"
+  },
+  "sort": {
+    "uk": "Бровді Роберт",
+    "en": "Brovdi Robert"
+  },
+  "aliases": [
+    "Мадяр",
+    "Роберт «Мадяр» Бровді",
+    "Madyar"
+  ],
+  "role": {
+    "uk": "командувач Сил безпілотних систем ЗСУ, автор YouTube-каналу «МАДЯР»",
+    "en": "Commander of Ukraine's Unmanned Systems Forces, author of the MADIAR YouTube channel"
+  },
+  "summary": {
+    "uk": "Український військовий, майор ЗСУ на позивний «Мадяр», засновник підрозділу «Птахи Мадяра», з червня 2025 року — командувач Сил безпілотних систем. Веде YouTube-канал «МАДЯР».",
+    "en": "Ukrainian serviceman, a major in the Armed Forces known by the call sign Madyar, founder of the Magyar's Birds unit and since June 2025 Commander of the Unmanned Systems Forces. Runs the MADIAR YouTube channel."
+  },
+  "bio": {
+    "uk": "Роберт Бровді — майор Збройних сил України, відомий за позивним «Мадяр». Народився 1975 року в Ужгороді. На військовій службі з лютого 2022 року; заснував підрозділ ударних дронів «Птахи Мадяра», який за два роки виріс до бригади безпілотних систем. Указом президента від 3 червня 2025 року призначений командувачем Сил безпілотних систем ЗСУ.\n\nПан Роберт активно комунікує з аудиторією сам: веде Telegram-канал і YouTube-канал «МАДЯР», де, зокрема, оприлюднював плани реформування безпілотних військ. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал «МАДЯР» зібрав 66,3 мільйона переглядів — на 69% більше, ніж роком раніше, і зростав саме завдяки довгим відео.",
+    "en": "Robert Brovdi is a major in the Armed Forces of Ukraine known by the call sign Madyar. He was born in 1975 in Uzhhorod. He has served since February 2022 and founded the strike drone unit Magyar's Birds, which grew into an unmanned systems brigade within two years. A presidential decree of 3 June 2025 appointed him Commander of the Unmanned Systems Forces.\n\nHe communicates with the public himself, running a Telegram channel and the MADIAR YouTube channel, where among other things he has published plans to reform the drone forces. According to the Tyshchuk Digital HUB agency, the MADIAR channel drew 66.3 million views in January–August 2026, 69% more than a year earlier, growing specifically thanks to long videos."
+  },
+  "facts": [
+    [
+      "Посада",
+      "командувач Сил безпілотних систем ЗСУ (з червня 2025)"
+    ],
+    [
+      "Канал",
+      "«МАДЯР» (YouTube)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Brovdi"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Суспільне: Роберт «Мадяр» Бровді приступив до обов'язків командувача СБС",
+      "url": "https://suspilne.media/1040513-robert-madar-brovdi-pristupiv-do-obovazkiv-komanduvaca-sil-bezpilotnih-sistem-zsu/"
+    },
+    {
+      "title": "Мілітарний: Сили безпілотних систем очолив Роберт «Мадяр» Бровді",
+      "url": "https://militarnyi.com/uk/news/syly-bezpilotnyh-system-ocholyv-robert-madyar-brovdi/"
+    },
+    {
+      "title": "Обозреватель: Роберт Бровді (Мадяр)",
+      "url": "https://www.obozrevatel.com/ukr/person/robert-brovdi-madyar.htm"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.obozrevatel.com/ukr/person/robert-brovdi-madyar.htm",
+    "quote": "Роберт Бровді народився 9 серпня 1975 року в Ужгороді у Закарпатській області."
+  }
+}
