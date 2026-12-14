@@ -71,10 +71,15 @@
       "url": "https://imi.org.ua/wp-content/uploads/2025/10/imi-annual-report-2024.pdf"
     }
   ],
-  "updated": "2026-11-27",
+  "updated": "2026-12-15",
   "logo": {
     "src": "https://brands.promedia.report/logos/imi.png",
     "sourceName": "Інститут масової інформації",
     "sourceUrl": "https://imi.org.ua"
+  },
+  "support": {
+    "uk": "Медійна громадська організація, що працює з 1996 року і є партнером «Репортерів без кордонів» в Україні. З 2014 року забезпечує журналістів засобами захисту для відряджень у зону бойових дій, має медіаюристів і мережу регіональних хабів «Медіабаза», фіксує порушення свободи слова. Представники ІМІ працюють у 20 регіонах.",
+    "en": "Protective gear for trips to combat zones (since 2014), media lawyers, the Mediabaza network of regional hubs and monitoring of press-freedom violations; representatives in 20 regions.",
+    "url": "https://imi.org.ua/about"
   }
 }

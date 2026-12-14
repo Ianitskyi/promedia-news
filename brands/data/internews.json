@@ -1,0 +1,47 @@
+{
+  "slug": "internews",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "Internews",
+    "en": "Internews"
+  },
+  "sort": {
+    "uk": "Internews",
+    "en": "Internews"
+  },
+  "aliases": [],
+  "match": [
+    "Internews International",
+    "internews.org"
+  ],
+  "type": {
+    "uk": "міжнародна організація підтримки медіа",
+    "en": "international media development organisation"
+  },
+  "summary": {
+    "uk": "Міжнародна організація підтримки незалежних медіа; в Україні, зокрема, веде проєкт FAIR Media Ukraine для прифронтових редакцій.",
+    "en": "International media development organisation; in Ukraine it runs, among other things, the EU-funded FAIR Media Ukraine project for frontline newsrooms."
+  },
+  "bio": {
+    "uk": "Internews — міжнародна організація підтримки незалежних медіа.\n\nВ Україні веде проєкт FAIR Media Ukraine, який фінансує Європейський Союз: гранти для редакцій з 11 прифронтових областей і підтримка розслідувальної журналістики."
+  },
+  "website": "https://internews.org",
+  "sources": [
+    {
+      "title": "EEAS: Building stronger frontline media and informed communities",
+      "url": "https://www.eeas.europa.eu/delegations/ukraine/building-stronger-frontline-media-and-informed-communities_en"
+    }
+  ],
+  "wiki": [
+    "en:Internews"
+  ],
+  "support": {
+    "uk": "Проєкт FAIR Media Ukraine, який фінансує ЄС: гранти для редакцій з 11 прифронтових областей і підтримка розслідувальної журналістики.",
+    "en": "FAIR Media Ukraine, an EU-funded project: grants for newsrooms in 11 frontline regions and support for investigative journalism.",
+    "url": "https://www.eeas.europa.eu/delegations/ukraine/building-stronger-frontline-media-and-informed-communities_en"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

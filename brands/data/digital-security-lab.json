@@ -1,0 +1,48 @@
+{
+  "slug": "digital-security-lab",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Лабораторія цифрової безпеки",
+    "en": "Digital Security Lab Ukraine"
+  },
+  "sort": {
+    "uk": "Лабораторія цифрової безпеки",
+    "en": "Digital Security Lab Ukraine"
+  },
+  "aliases": [
+    "DSLU"
+  ],
+  "match": [
+    "Лабораторія цифрової безпеки",
+    "Лабораторії цифрової безпеки",
+    "Digital Security Lab",
+    "dslua.org"
+  ],
+  "type": {
+    "uk": "українська організація з цифрової безпеки",
+    "en": "Ukrainian digital security organisation"
+  },
+  "summary": {
+    "uk": "Команда фахівців з цифрової безпеки та свободи інтернету, що допомагає журналістам, правозахисникам і активістам.",
+    "en": "Team of digital security and internet freedom specialists helping journalists, human rights defenders and activists."
+  },
+  "bio": {
+    "uk": "Лабораторія цифрової безпеки (Digital Security Lab Ukraine) — команда фахівців з цифрової безпеки та свободи інтернету.\n\nДопомагає журналістам, правозахисникам і активістам розв'язувати проблеми цифрової безпеки: консультує, проводить аудити, допомагає захистити акаунти й пристрої."
+  },
+  "website": "https://dslua.org",
+  "sources": [
+    {
+      "title": "Сайт Лабораторії цифрової безпеки",
+      "url": "https://dslua.org/"
+    }
+  ],
+  "support": {
+    "uk": "Допомагає журналістам, правозахисникам і активістам розв'язувати проблеми цифрової безпеки: консультації, аудити, захист акаунтів і пристроїв.",
+    "en": "Helps journalists, human rights defenders and activists with digital security: consultations, audits, securing accounts and devices.",
+    "url": "https://dslua.org"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "dii-ukraine",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "DII-Ukraine",
+    "en": "DII-Ukraine"
+  },
+  "sort": {
+    "uk": "DII-Ukraine",
+    "en": "DII-Ukraine"
+  },
+  "aliases": [],
+  "match": [
+    "DII-Ukraine",
+    "dii.dn.ua"
+  ],
+  "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+  },
+  "summary": {
+    "uk": "Громадська організація, що видає «Новини Донбасу», проводить Донбас Медіа Форум і об'єднує незалежні регіональні медіа в мережу.",
+    "en": "NGO that publishes Novyny Donbasu, runs the Donbas Media Forum and unites independent regional media in a network."
+  },
+  "bio": {
+    "uk": "DII-Ukraine видає «Новини Донбасу», проводить Донбас Медіа Форум і об'єднує незалежні регіональні медіа в мережу DMF.\n\nПідтримує релоковані та регіональні редакції, зокрема тих, хто працює на аудиторію в окупації. Разом з RSF і Львівським медіафорумом розподіляє гранти Міжнародного фонду відновлення українських медіа (IFRUM)."
+  },
+  "website": "https://dii.dn.ua",
+  "sources": [
+    {
+      "title": "Сайт DII-Ukraine",
+      "url": "https://dii.dn.ua/en"
+    }
+  ],
+  "support": {
+    "uk": "Підтримує релоковані та регіональні редакції, зокрема тих, хто працює на аудиторію в окупації; разом з RSF і Львівським медіафорумом розподіляє гранти IFRUM.",
+    "en": "Supports relocated and regional newsrooms, including those serving audiences in occupied areas; distributes IFRUM grants together with RSF and Lviv Media Forum.",
+    "url": "https://dii.dn.ua/en"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

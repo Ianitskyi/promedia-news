@@ -1770,12 +1770,21 @@ video.feed-lead-photo { background: transparent; }
 .sf-tag--hit { background: var(--accent-tint); color: var(--ink); font-weight: 700; }
 .sf-card .sf-contact { color: var(--muted); font-size: 13px; }
 .sf-more { margin-top: auto; font-weight: 700; font-size: 14px; color: var(--ink); }
+/* Картка організації = картка медіабренду: логотип у кружечку (рішення Андрія Яніцького, 15.12.2026) */
+.sf-head { display: flex; align-items: center; gap: 12px; }
+.sf-logo { position: relative; flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; background: var(--accent-tint); color: var(--ink); font-weight: 800; font-size: 15px; text-decoration: none; }
+.sf-logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 7px; box-sizing: border-box; background: #fff; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--border); }
+.sf-card h3 a { color: inherit; text-decoration: none; }
+.sf-card h3 a:hover { text-decoration: underline; }
+.sf-card .sf-type { color: var(--muted); font-size: 13px; line-height: 1.3; margin-top: 2px; }
+.sf-card .sf-links { margin-top: auto; font-weight: 700; font-size: 14px; }
+.sf-links a { color: var(--ink); }
 .support-related { margin: 34px 0 10px; padding: 22px; background: var(--accent-tint); border-radius: var(--radius-lg); }
 .support-related[hidden] { display: none; }
 .support-related h2 { font-size: 22px; line-height: 1.2; font-weight: 800; color: var(--ink); margin: 0; }
 .support-related .sf-orgs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
 .support-related .sf-card { padding: 16px; gap: 8px; }
-.support-related .sf-card > p:not(.sf-contact) { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.support-related .sf-card > p:not(.sf-contact):not(.sf-links) { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .support-related .sf-tag--hit { background: var(--accent); }
 .support-related-more { margin: 14px 0 0; font-weight: 700; font-size: 15px; }
 .support-related-more a { color: var(--ink); }

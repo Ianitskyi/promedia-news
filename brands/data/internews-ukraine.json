@@ -1,0 +1,47 @@
+{
+  "slug": "internews-ukraine",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Internews Ukraine",
+    "en": "Internews Ukraine"
+  },
+  "sort": {
+    "uk": "Internews Ukraine",
+    "en": "Internews Ukraine"
+  },
+  "aliases": [
+    "Інтерньюз-Україна"
+  ],
+  "match": [
+    "Internews Ukraine",
+    "Інтерньюз-Україна",
+    "internews.ua"
+  ],
+  "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+  },
+  "summary": {
+    "uk": "Українська громадська організація, що веде Український фонд медіа та суспільства для підтримки незалежних медіа.",
+    "en": "Ukrainian NGO running the Ukrainian Media and Society Fund to support independent media."
+  },
+  "bio": {
+    "uk": "Internews Ukraine — українська громадська організація.\n\nВеде Український фонд медіа та суспільства для підтримки незалежних медіа та учасників інформаційного простору під час війни."
+  },
+  "website": "https://internews.ua",
+  "sources": [
+    {
+      "title": "Internews Ukraine: Media and Society Fund",
+      "url": "https://internews.ua/en/opportunity/media-and-society-fund"
+    }
+  ],
+  "support": {
+    "uk": "Український фонд медіа та суспільства — підтримка незалежних медіа та учасників інформаційного простору під час війни.",
+    "en": "The Ukrainian Media and Society Fund supports independent media and other actors of the information space during the war.",
+    "url": "https://internews.ua/en/opportunity/media-and-society-fund"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

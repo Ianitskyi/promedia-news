@@ -1,0 +1,47 @@
+{
+  "slug": "ifpim",
+  "group": "intl",
+  "country": "—",
+  "kind": "ngo",
+  "name": {
+    "uk": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+    "en": "International Fund for Public Interest Media (IFPIM)"
+  },
+  "sort": {
+    "uk": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+    "en": "International Fund for Public Interest Media (IFPIM)"
+  },
+  "aliases": [
+    "IFPIM"
+  ],
+  "match": [
+    "IFPIM",
+    "International Fund for Public Interest Media",
+    "ifpim.org"
+  ],
+  "type": {
+    "uk": "міжнародний грантовий фонд для медіа",
+    "en": "international grant fund for media"
+  },
+  "summary": {
+    "uk": "Міжнародний фонд, що дає незалежним медіа гранти на фінансову сталість і журналістику суспільного інтересу.",
+    "en": "International fund giving independent media grants for financial sustainability and public-interest journalism."
+  },
+  "bio": {
+    "uk": "Міжнародний фонд для медіа суспільного інтересу (IFPIM) підтримує незалежні медіа в різних країнах.\n\nДля незалежних медіа Вірменії, Молдови та України має дворічні гранти на фінансову сталість і журналістику суспільного інтересу."
+  },
+  "website": "https://ifpim.org",
+  "sources": [
+    {
+      "title": "Сайт IFPIM",
+      "url": "https://ifpim.org/"
+    }
+  ],
+  "support": {
+    "uk": "Дає незалежним медіа Вірменії, Молдови та України дворічні гранти на фінансову сталість і журналістику суспільного інтересу.",
+    "en": "Two-year grants for financial sustainability and public-interest journalism for independent media in Armenia, Moldova and Ukraine.",
+    "url": "https://ifpim.org"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

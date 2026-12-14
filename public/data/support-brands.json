@@ -1,0 +1,385 @@
+{
+ "note": "Згенеровано: node brands-site/build.mjs --index-only з brands/data і public/data/support-orgs.json. Не редагуйте вручну.",
+ "brands": [
+  {
+   "slug": "nsju",
+   "mono": "НСЖУ",
+   "name": {
+    "uk": "Національна спілка журналістів України",
+    "en": "National Union of Journalists of Ukraine (NUJU)"
+   },
+   "type": {
+    "uk": "всеукраїнська професійна спілка журналістів",
+    "en": "Ukrainian national journalists' union"
+   },
+   "support": {
+    "uk": "Центри журналістської солідарності НСЖУ: Київ, Львів і Чернівці, Івано-Франківськ, Харків, Запоріжжя, Дніпро та точка присутності в Сумах. Дають спорядження й техніку в тимчасове користування, разову екстрену матеріальну допомогу, юридичну гарячу лінію, консультації щодо грантів, переселення та виїзду з окупації, коворкінг зі Starlink. Звернутися може будь-який український журналіст або іноземний, який працює в Україні.",
+    "en": "NUJU Journalists' Solidarity Centres in Kyiv, Lviv, Chernivtsi, Ivano-Frankivsk, Kharkiv, Zaporizhzhia, Dnipro and Sumy: protective gear and equipment on loan, one-off emergency aid, a legal hotline, advice on grants, relocation and leaving occupied areas, coworking with Starlink.",
+    "url": "https://nsju.org/czentry-zhurnalistskoyi-solidarnosti/"
+   },
+   "website": "https://nsju.org",
+   "url": "https://brands.promedia.report/nsju/"
+  },
+  {
+   "slug": "imi",
+   "mono": "ІМІ",
+   "name": {
+    "uk": "Інститут масової інформації",
+    "en": "Institute of Mass Information"
+   },
+   "type": {
+    "uk": "українська громадська медійна організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "Медійна громадська організація, що працює з 1996 року і є партнером «Репортерів без кордонів» в Україні. З 2014 року забезпечує журналістів засобами захисту для відряджень у зону бойових дій, має медіаюристів і мережу регіональних хабів «Медіабаза», фіксує порушення свободи слова. Представники ІМІ працюють у 20 регіонах.",
+    "en": "Protective gear for trips to combat zones (since 2014), media lawyers, the Mediabaza network of regional hubs and monitoring of press-freedom violations; representatives in 20 regions.",
+    "url": "https://imi.org.ua/about"
+   },
+   "website": "https://imi.org.ua",
+   "url": "https://brands.promedia.report/imi/"
+  },
+  {
+   "slug": "reporters-without-borders",
+   "mono": "RSF",
+   "name": {
+    "uk": "Репортери без кордонів",
+    "en": "Reporters Without Borders (RSF)"
+   },
+   "type": {
+    "uk": "міжнародна організація на захист свободи преси",
+    "en": "international press freedom organisation"
+   },
+   "support": {
+    "uk": "Центр свободи преси «Репортерів без кордонів» у Києві позичає або дарує шоломи, бронежилети, аптечки, детектори дронів і павербанки. Служба допомоги RSF може дати екстрений грант, а в Києві працює психологиня для медійників.",
+    "en": "RSF's Press Freedom Centre in Kyiv lends or donates helmets, body armour, first-aid kits, drone detectors and power banks; RSF's assistance desk can give emergency grants, and a psychologist for media workers is available in Kyiv.",
+    "url": "https://rsf.org/en/press-freedom-centers"
+   },
+   "website": "https://rsf.org",
+   "url": "https://brands.promedia.report/reporters-without-borders/"
+  },
+  {
+   "slug": "ifrum",
+   "mono": "IFRUM",
+   "name": {
+    "uk": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+    "en": "International Fund for Ukrainian Media (IFRUM)"
+   },
+   "type": {
+    "uk": "грантовий фонд для українських медіа",
+    "en": "grant fund for Ukrainian media"
+   },
+   "support": {
+    "uk": "Дає гранти незалежним редакціям. Фонд ініціювали «Репортери без кордонів», а ведуть українські організації: ІМІ, Львівський медіафорум, «Детектор медіа», DII-Ukraine, Фундація розвитку медіа, «Вікно відновлення», Асоціація «Незалежні регіональні видавці України» і Суспільне.",
+    "en": "Grants for independent newsrooms. Initiated by RSF and run by Ukrainian organisations including IMI, Lviv Media Forum, Detector Media, DII-Ukraine, MDF, Recovery Window, AIRPU and Suspilne.",
+    "url": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum"
+   },
+   "website": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum",
+   "url": "https://brands.promedia.report/ifrum/"
+  },
+  {
+   "slug": "lviv-media-forum",
+   "mono": "LMF",
+   "name": {
+    "uk": "Львівський медіафорум",
+    "en": "Lviv Media Forum"
+   },
+   "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "З лютого 2022 року веде Програму невідкладної підтримки медіа для редакцій і журналістів-фрилансерів. Проводить конкурси на сталість редакцій, навчання, консультації та ретрити для медійних команд.",
+    "en": "Since February 2022 it has run an emergency support programme for newsrooms and freelance journalists, plus sustainability grants, training, consultations and retreats for media teams.",
+    "url": "https://lvivmediaforum.com/en/page/programa-nevidkladnoyi-pidtrymky-media-vid-lvivskogo-mediaforumu-hto-ta-yak-mozhe-otrymaty-dopomogu"
+   },
+   "website": "https://lvivmediaforum.com",
+   "url": "https://brands.promedia.report/lviv-media-forum/"
+  },
+  {
+   "slug": "media-development-foundation",
+   "mono": "MDF",
+   "name": {
+    "uk": "Media Development Foundation",
+    "en": "Media Development Foundation"
+   },
+   "type": {
+    "uk": "українська громадська медійна організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "Менторить редакції з менеджменту, контенту й монетизації, надає психологічну підтримку, допомагає з евакуацією та релокацією. Разом з Антикорупційною ініціативою ЄС проводить малі гранти для розслідувань, а для медійників до 25 років — стипендію Fellowship for Mediamakers.",
+    "en": "Mentors newsrooms on management, content and monetisation, offers psychological support and helps with evacuation and relocation; small investigative grants with the EU Anti-Corruption Initiative and a Fellowship for Mediamakers under 25.",
+    "url": "https://www.mediadevelopmentfoundation.org/en/"
+   },
+   "website": "https://mediadevelopmentfoundation.org.ua",
+   "url": "https://brands.promedia.report/media-development-foundation/"
+  },
+  {
+   "slug": "airpu",
+   "mono": "AIRPU",
+   "name": {
+    "uk": "Асоціація «Незалежні регіональні видавці України»",
+    "en": "Association of Independent Regional Publishers of Ukraine (AIRPU)"
+   },
+   "type": {
+    "uk": "об'єднання регіональних видань",
+    "en": "association of regional publishers"
+   },
+   "support": {
+    "uk": "Програми інституційної підтримки «Сильніші разом», екстреної підтримки регіональних медіа, «План Б» та «Інноваційні медіа України», навчання для медіаменеджерів і Міжнародний фонд страхування журналістів, які працюють у небезпечних умовах.",
+    "en": "Institutional support (Stronger Together), emergency support for regional media, Plan B and Innovative Media of Ukraine programmes, training for media managers and an international insurance fund for journalists working in dangerous conditions.",
+    "url": "https://airpu.org"
+   },
+   "website": "https://airpu.org",
+   "url": "https://brands.promedia.report/airpu/"
+  },
+  {
+   "slug": "digital-security-lab",
+   "mono": "DSLU",
+   "name": {
+    "uk": "Лабораторія цифрової безпеки",
+    "en": "Digital Security Lab Ukraine"
+   },
+   "type": {
+    "uk": "українська організація з цифрової безпеки",
+    "en": "Ukrainian digital security organisation"
+   },
+   "support": {
+    "uk": "Допомагає журналістам, правозахисникам і активістам розв'язувати проблеми цифрової безпеки: консультації, аудити, захист акаунтів і пристроїв.",
+    "en": "Helps journalists, human rights defenders and activists with digital security: consultations, audits, securing accounts and devices.",
+    "url": "https://dslua.org"
+   },
+   "website": "https://dslua.org",
+   "url": "https://brands.promedia.report/digital-security-lab/"
+  },
+  {
+   "slug": "mental-support-for-media",
+   "mono": "MS",
+   "name": {
+    "uk": "Mental Support for Media",
+    "en": "Mental Support for Media"
+   },
+   "type": {
+    "uk": "програма психологічної підтримки медійників",
+    "en": "psychological support programme for media workers"
+   },
+   "support": {
+    "uk": "Діагностика стану команди, навчання на перетині журналістики й психології, індивідуальні консультації з фахівцями та заходи з відновлення для команди в горах. Безоплатно за кошти партнерів або за кошти редакції.",
+    "en": "Team well-being assessment, training at the intersection of journalism and psychology, individual sessions with specialists and recovery retreats in the mountains; free (partner-funded) or paid by the newsroom.",
+    "url": "https://www.support4media.com"
+   },
+   "website": "https://www.support4media.com",
+   "url": "https://brands.promedia.report/mental-support-for-media/"
+  },
+  {
+   "slug": "pen-ukraine",
+   "mono": "PU",
+   "name": {
+    "uk": "PEN Ukraine",
+    "en": "PEN Ukraine"
+   },
+   "type": {
+    "uk": "українська правозахисна організація письменників і журналістів",
+    "en": "Ukrainian writers' and journalists' association"
+   },
+   "support": {
+    "uk": "Програма психологічної підтримки для письменників і журналістів, які працюють в умовах війни: до п'яти безкоштовних індивідуальних консультацій онлайн або наживо в Києві та Львові. Реєстрація — через анкету, доки є місця.",
+    "en": "Psychological support for writers and journalists working during the war: up to five free individual sessions online or in person in Kyiv and Lviv; register via a form while places last.",
+    "url": "https://suspilne.media/culture/1328692-pen-ukraine-zapustiv-programu-psihologicnoi-pidtrimki-dla-pismennikiv-i-zurnalistiv/"
+   },
+   "website": "https://pen.org.ua",
+   "url": "https://brands.promedia.report/pen-ukraine/"
+  },
+  {
+   "slug": "women-in-media",
+   "mono": "ЖВ",
+   "name": {
+    "uk": "«Жінки в медіа»",
+    "en": "Women in Media"
+   },
+   "type": {
+    "uk": "громадська організація жінок, які працюють у медіа",
+    "en": "NGO of women working in the media"
+   },
+   "support": {
+    "uk": "Протидіє онлайн-насильству та гендерній дезінформації щодо журналісток, веде мапу онлайн-атак на журналісток, допомагає редакціям запроваджувати політики рівності.",
+    "en": "Counters online violence and gendered disinformation against women journalists, maps online attacks on them and helps newsrooms adopt equality policies.",
+    "url": "https://wim.org.ua"
+   },
+   "website": "https://wim.org.ua",
+   "url": "https://brands.promedia.report/women-in-media/"
+  },
+  {
+   "slug": "dii-ukraine",
+   "mono": "DU",
+   "name": {
+    "uk": "DII-Ukraine",
+    "en": "DII-Ukraine"
+   },
+   "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "Підтримує релоковані та регіональні редакції, зокрема тих, хто працює на аудиторію в окупації; разом з RSF і Львівським медіафорумом розподіляє гранти IFRUM.",
+    "en": "Supports relocated and regional newsrooms, including those serving audiences in occupied areas; distributes IFRUM grants together with RSF and Lviv Media Forum.",
+    "url": "https://dii.dn.ua/en"
+   },
+   "website": "https://dii.dn.ua",
+   "url": "https://brands.promedia.report/dii-ukraine/"
+  },
+  {
+   "slug": "promedia",
+   "mono": "PR",
+   "name": {
+    "uk": "ProMedia",
+    "en": "ProMedia"
+   },
+   "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "Консультує редакції, зокрема щодо розвитку спільнот навколо медіа та використання штучного інтелекту в редакційній роботі, і проводить навчання для колективів редакцій.",
+    "en": "Consults newsrooms, including on community building around media and the use of AI in editorial work, and trains newsroom teams.",
+    "url": "https://about.promedia.report/"
+   },
+   "website": "https://promedia.report",
+   "url": "https://brands.promedia.report/promedia/"
+  },
+  {
+   "slug": "derzhkomteleradio",
+   "mono": "ДЕ",
+   "name": {
+    "uk": "Держкомтелерадіо",
+    "en": "State Committee for Television and Radio Broadcasting of Ukraine"
+   },
+   "type": {
+    "uk": "центральний орган виконавчої влади",
+    "en": "central executive body"
+   },
+   "support": {
+    "uk": "Одноразова допомога у разі загибелі або поранення журналіста під час виконання професійних обов'язків. Сума прив'язана до прожиткового мінімуму.",
+    "en": "One-off state aid when a journalist is killed or injured on duty; the amount is tied to the subsistence minimum.",
+    "url": "https://zaxid.net/kabmin_pochinaye_viplati_simyam_zagiblih_zhurnalistiv_n1625923"
+   },
+   "website": "https://comin.kmu.gov.ua",
+   "url": "https://brands.promedia.report/derzhkomteleradio/"
+  },
+  {
+   "slug": "cje",
+   "mono": "КЖЕ",
+   "name": {
+    "uk": "Комісія з журналістської етики",
+    "en": "Commission on Journalism Ethics"
+   },
+   "type": {
+    "uk": "орган саморегулювання журналістів",
+    "en": "journalists' self-regulatory body"
+   },
+   "support": {
+    "uk": "Розглядає скарги на порушення Кодексу етики українського журналіста.",
+    "en": "Reviews complaints about breaches of the Code of Ethics of Ukrainian Journalists.",
+    "url": "https://cje.org.ua"
+   },
+   "website": "https://cje.org.ua",
+   "url": "https://brands.promedia.report/cje/"
+  },
+  {
+   "slug": "ims",
+   "mono": "IMS",
+   "name": {
+    "uk": "IMS (International Media Support)",
+    "en": "International Media Support (IMS)"
+   },
+   "type": {
+    "uk": "данська організація підтримки медіа",
+    "en": "Danish media development organisation"
+   },
+   "support": {
+    "uk": "Проводить конкурси грантів для медіа суспільного інтересу, зокрема місцевих редакцій у небезпечних районах і медіа, що роблять розслідування та фактчекінг.",
+    "en": "Grant calls for public-interest media, including local newsrooms in dangerous areas and investigative and fact-checking outlets.",
+    "url": "https://www.mediasupport.org"
+   },
+   "website": "https://www.mediasupport.org",
+   "url": "https://brands.promedia.report/ims/"
+  },
+  {
+   "slug": "ifpim",
+   "mono": "IFPIM",
+   "name": {
+    "uk": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+    "en": "International Fund for Public Interest Media (IFPIM)"
+   },
+   "type": {
+    "uk": "міжнародний грантовий фонд для медіа",
+    "en": "international grant fund for media"
+   },
+   "support": {
+    "uk": "Дає незалежним медіа Вірменії, Молдови та України дворічні гранти на фінансову сталість і журналістику суспільного інтересу.",
+    "en": "Two-year grants for financial sustainability and public-interest journalism for independent media in Armenia, Moldova and Ukraine.",
+    "url": "https://ifpim.org"
+   },
+   "website": "https://ifpim.org",
+   "url": "https://brands.promedia.report/ifpim/"
+  },
+  {
+   "slug": "internews",
+   "mono": "IN",
+   "name": {
+    "uk": "Internews",
+    "en": "Internews"
+   },
+   "type": {
+    "uk": "міжнародна організація підтримки медіа",
+    "en": "international media development organisation"
+   },
+   "support": {
+    "uk": "Проєкт FAIR Media Ukraine, який фінансує ЄС: гранти для редакцій з 11 прифронтових областей і підтримка розслідувальної журналістики.",
+    "en": "FAIR Media Ukraine, an EU-funded project: grants for newsrooms in 11 frontline regions and support for investigative journalism.",
+    "url": "https://www.eeas.europa.eu/delegations/ukraine/building-stronger-frontline-media-and-informed-communities_en"
+   },
+   "website": "https://internews.org",
+   "url": "https://brands.promedia.report/internews/"
+  },
+  {
+   "slug": "internews-ukraine",
+   "mono": "IU",
+   "name": {
+    "uk": "Internews Ukraine",
+    "en": "Internews Ukraine"
+   },
+   "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "Український фонд медіа та суспільства — підтримка незалежних медіа та учасників інформаційного простору під час війни.",
+    "en": "The Ukrainian Media and Society Fund supports independent media and other actors of the information space during the war.",
+    "url": "https://internews.ua/en/opportunity/media-and-society-fund"
+   },
+   "website": "https://internews.ua",
+   "url": "https://brands.promedia.report/internews-ukraine/"
+  },
+  {
+   "slug": "journlab",
+   "mono": "ЛЖ",
+   "name": {
+    "uk": "Лабораторія журналістики суспільного інтересу",
+    "en": "Public Interest Journalism Lab"
+   },
+   "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+   },
+   "support": {
+    "uk": "Стипендії «Голоси України» разом з Європейським центром свободи преси та медіа — для журналістів і редакцій з регіонів, які найбільше постраждали від війни.",
+    "en": "Voices of Ukraine stipends, with the European Centre for Press and Media Freedom, for journalists and newsrooms from the regions hit hardest by the war.",
+    "url": "https://www.journlab.online/en/stypendiji"
+   },
+   "website": "https://www.journlab.online",
+   "url": "https://brands.promedia.report/journlab/"
+  }
+ ]
+}
