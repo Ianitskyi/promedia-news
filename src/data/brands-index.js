@@ -423,6 +423,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "opora",
+    "tag": "Громадянська мережа ОПОРА",
+    "aliases": [
+      "ОПОРА",
+      "OPORA"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Громадянська мережа ОПОРА",
+      "en": "Civil Network OPORA"
+    },
+    "type": {
+      "uk": "українська громадська організація й аналітичний центр",
+      "en": "Ukrainian civil society organisation and think tank"
+    },
+    "summary": {
+      "uk": "Українська громадська мережа й аналітичний центр, що з 2006 року спостерігає за виборами, досліджує дезінформацію та політичну участь українців.",
+      "en": "Ukrainian civil network and think tank that has observed elections since 2006 and researches disinformation and political participation."
+    }
+  },
+  {
     "slug": "detektor-media",
     "tag": "Детектор медіа",
     "aliases": [
