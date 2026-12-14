@@ -542,13 +542,14 @@ ${entries.slice(0, 1000).join("\n")}
     // Count matching stories across languages before applying the current locale or feed limit.
     let availability;
     if (tag || topic) {
-      availability = await db.prepare(`
+      const { results: counts } = await db.prepare(`
         SELECT count(*) AS total, count(nullif(title_de, '')) AS de,
           count(nullif(title_pl, '')) AS pl, count(nullif(title_fr, '')) AS fr
         FROM articles WHERE status = 'published' AND deleted_at IS NULL
           AND julianday(published_at) <= julianday('now')${filters}
-      `).bind(...binds).first();
-      if (!availability.total) return unindexedPage(renderNotFound(lang, baseUrl), 404);
+      `).bind(...binds).all();
+      availability = counts[0];
+      if (tag && !topic && !availability.total) return unindexedPage(renderNotFound(lang, baseUrl), 404);
     }
     query += filters;
     if (LANG_READY[lang]) query += LANG_READY[lang];
