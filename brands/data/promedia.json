@@ -38,6 +38,10 @@
     "en": "Consults newsrooms, including on community building around media and the use of AI in editorial work, and trains newsroom teams.",
     "url": "https://about.promedia.report/"
   },
-  "logoFromSite": true,
-  "updated": "2026-12-15"
+  "updated": "2026-12-15",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/promedia.svg",
+    "sourceName": "ProMedia",
+    "sourceUrl": "https://promedia.report"
+  }
 }

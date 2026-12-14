@@ -526,7 +526,10 @@ async function main() {
   cpSync(join(ROOT, "brands-site", "assets"), DIST, { recursive: true });
   if (!OFFLINE) {
     let got = 0;
-    for (const b of brands.filter(x => x.logoFromSite && x.website && !x.logo?.src && !wiki[x.slug]?.logo)) {
+    // noWikiLogo: true — у Вікіданих не той логотип (напр. фото посвідчення замість емблеми НСЖУ).
+    for (const b of brands.filter(x => x.noWikiLogo && wiki[x.slug]?.logo && !x.logo?.src)) wiki[b.slug].logo = null;
+    // Логотип із сайту має перевагу над Вікіданими; якщо не вийшло — лишається логотип з Вікіданих.
+    for (const b of brands.filter(x => x.logoFromSite && x.website && !x.logo?.src)) {
       try {
         const logo = await siteLogo(b);
         if (logo) { wiki[b.slug] = { ...(wiki[b.slug] || { pages: [] }), logo }; got++; }
