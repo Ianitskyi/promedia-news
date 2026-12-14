@@ -426,6 +426,9 @@ function syncDeadlines() {
 syncDeadlines();
 applyArticleFlags(true);
 applyRelatedMedia(true);
+// Швидкий пропуск уже опублікованих (14.12.2026): раніше на кожну статтю йшло три окремі запити до D1
+// (~5 с), і за ~250 статей запуск перевищував 15 хвилин і скасовувався. Тепер — уже зібрані вище EXISTING_SLUGS і APPLIED_REVISIONS;
+// для слагів, яких немає в списку, лишається звичайна перевірка.
 for (const f of files) {
   // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
   // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
@@ -495,7 +498,7 @@ for (const f of files) {
       continue;
     }
   }
-  if (d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
+  if (EXISTING_SLUGS.has(a.slug) || d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
     // Still waiting: if the editor moved "publishAt", move the scheduled time too.
     if (scheduledFor) {
       d1(SCHEDULE_TABLE_SQL);
@@ -517,8 +520,7 @@ for (const f of files) {
     }
     // An approved revision is applied once, then admin edits stay authoritative.
     const marker = a.revision ? `article_revision:${a.slug}:${a.revision}` : null;
-    d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
-    if (!marker || d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
+    if (!marker || APPLIED_REVISIONS.has(marker) || d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
       console.log(`Skip ${a.slug}: already exists.`);
       continue;
     }
