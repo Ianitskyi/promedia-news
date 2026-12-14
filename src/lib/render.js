@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261214s1";
+const ASSET_V = "20261215c1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2331,6 +2331,17 @@ function articleAuthorLd(tags, lang) {
   return PROMEDIA_ORG_LD;
 }
 
+// Коментарі читачів (П3). Сторінка лишається однаковою для всіх і кешується;
+// стан входу й коментарі підвантажує /js/promedia-comments.js із некешованих /api/reader, /api/comments.
+const COMMENTS_TITLE = { uk: "Коментарі", en: "Comments", crh: "Comments", de: "Kommentare", pl: "Komentarze", fr: "Commentaires" };
+function commentsSection(article, lang) {
+  return `<section class="article-comments" id="comments" data-article="${escapeHtml(article.slug)}" data-lang="${escapeHtml(lang)}" aria-labelledby="comments-title">
+    <h2 id="comments-title">${escapeHtml(pick(COMMENTS_TITLE, lang))}</h2>
+    <div class="article-comments-app"></div>
+  </section>
+  <script defer src="/js/promedia-comments.js?v=${ASSET_V}"></script>`;
+}
+
 function articleEditions(article, lang) {
   const names = { uk: "Українська", en: "English", crh: "Qırımtatarca", de: "Deutsch", pl: "Polski", fr: "Français" };
   const links = LANGS.filter(code => code !== lang && (code === "uk" || article["title_" + code] && article["body_md_" + code]))
@@ -2339,7 +2350,7 @@ function articleEditions(article, lang) {
   return `<p class="article-back article-editions">${links.join(" · ")}</p>`;
 }
 
-export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null }) {
+export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, comments = false }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
@@ -2380,6 +2391,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${PRACTICE_TOPICS.filter(topic => topic.tags.some(tag => tags.includes(tag)))
     .map(topic => `<a class="article-tag" href="${langPrefix(lang)}/?topic=${topic.id}">${escapeHtml(pick(topic.labels, lang))} →</a>`).join(" ")}
   ${articleEditions(article, lang)}
+  ${comments ? commentsSection(article, lang) : ""}
   ${supportRelated(article, tags, lang)}
   ${followBlock(lang, "article-end")}
   ${newsletterSlot(lang, "article-end")}
