@@ -494,7 +494,7 @@ ${entries.join("\n")}
       // а не читаємо з D1 на кожній сторінці (27.11.2026 — ліміт читань).
       popularList(db, lang).then(list => pickPopular(list, article.id))
     ]);
-    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles }));
+    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, comments: env.READER_ACCOUNTS_ENABLED === "true" }));
   }
 
 

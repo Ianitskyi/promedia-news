@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261213s6";
+const ASSET_V = "20261214c1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2222,7 +2222,18 @@ function articleAuthorLd(tags, lang) {
   return PROMEDIA_ORG_LD;
 }
 
-export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null }) {
+// Коментарі читачів (П3). Сторінка лишається однаковою для всіх і кешується;
+// стан входу й коментарі підвантажує /js/promedia-comments.js із некешованих /api/reader, /api/comments.
+const COMMENTS_TITLE = { uk: "Коментарі", en: "Comments", crh: "Comments", de: "Kommentare", pl: "Komentarze", fr: "Commentaires" };
+function commentsSection(article, lang) {
+  return `<section class="article-comments" id="comments" data-article="${escapeHtml(article.slug)}" data-lang="${escapeHtml(lang)}" aria-labelledby="comments-title">
+    <h2 id="comments-title">${escapeHtml(pick(COMMENTS_TITLE, lang))}</h2>
+    <div class="article-comments-app"></div>
+  </section>
+  <script defer src="/js/promedia-comments.js?v=${ASSET_V}"></script>`;
+}
+
+export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, comments = false }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
@@ -2259,6 +2270,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
+  ${comments ? commentsSection(article, lang) : ""}
   ${supportRelated(article, tags, lang)}
   ${followBlock(lang, "article-end")}
   ${newsletterSlot(lang, "article-end")}
