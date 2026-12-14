@@ -7175,6 +7175,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olha-tyshchuk-volska",
+    "tag": "Ольга Тищук-Вольська",
+    "aliases": [
+      "Ольга Тищук",
+      "Olha Tyshchuk"
+    ],
+    "name": {
+      "uk": "Ольга Тищук-Вольська",
+      "en": "Olha Tyshchuk-Volska"
+    },
+    "role": {
+      "uk": "керівниця агенції Tyshchuk Digital HUB, експертка з розвитку YouTube-каналів",
+      "en": "head of the Tyshchuk Digital HUB agency, YouTube channel development expert"
+    },
+    "summary": {
+      "uk": "Українська експертка з розвитку YouTube-каналів, власниця і керівниця агенції Tyshchuk Digital HUB. Щороку складає рейтинг інформаційних блогерів на YouTube.",
+      "en": "Ukrainian YouTube channel development expert, owner and head of the Tyshchuk Digital HUB agency. Compiles an annual ranking of news and politics bloggers on YouTube."
+    }
+  },
+  {
     "slug": "oscar-zeta-acosta",
     "tag": "Оскар Зета Акоста",
     "aliases": [],
