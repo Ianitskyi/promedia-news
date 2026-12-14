@@ -1,4 +1,4 @@
-import { renderHomepage, renderArticlePage, renderNewsletterPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
+import { renderHomepage, renderArticlePage, renderNewsletterPage, renderRulesPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
 import { handlePublicPushRoute } from "../lib/push.js";
 import { ukrainianTypographyReplacer } from "../lib/typography.js";
 import { pinActiveSql, pinnedAtSelectSql } from "../lib/pinning.js";
@@ -237,6 +237,9 @@ export async function handlePublicRoute(request, env, url) {
     }
     if (lang !== "uk" && /^\/rozsylka\/?$/.test(pagePath)) {
       return Response.redirect(url.origin + "/rozsylka/" + url.search, 301);
+    }
+    if (lang !== "uk" && /^\/rules\/?$/.test(pagePath)) {
+      return Response.redirect(url.origin + "/rules/" + url.search, 301);
     }
     if (url.pathname === "/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab") {
       return Response.redirect(url.origin + "/article" + url.pathname + url.search, 301);
@@ -488,6 +491,12 @@ ${entries.slice(0, 1000).join("\n")}
   if ((url.pathname === "/rozsylka" || url.pathname === "/rozsylka/") && request.method === "GET") {
     if (url.pathname === "/rozsylka") return Response.redirect(`${url.origin}/rozsylka/${url.search}`, 301);
     return html(renderNewsletterPage({ baseUrl }));
+  }
+
+  // GET /rules/ — правила обговорень (лише українською).
+  if ((url.pathname === "/rules" || url.pathname === "/rules/") && request.method === "GET") {
+    if (url.pathname === "/rules") return Response.redirect(`${url.origin}/rules/${url.search}`, 301);
+    return html(renderRulesPage({ baseUrl }));
   }
 
   // GET /article/:slug
