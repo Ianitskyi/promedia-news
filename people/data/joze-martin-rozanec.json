@@ -1,0 +1,53 @@
+{
+ "slug": "joze-martin-rozanec",
+ "group": "intl",
+ "kind": "expert",
+ "name": {
+  "uk": "Йоже Мартін Рожанец",
+  "en": "Jože Martin Rožanec"
+ },
+ "sort": {
+  "uk": "Рожанец Йоже Мартін",
+  "en": "Rožanec Jože Martin"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "генеральний директор стартапу Black Sheep Meedia",
+  "en": "CEO of the start-up Black Sheep Meedia"
+ },
+ "summary": {
+  "uk": "Очолює Black Sheep Meedia — стартап, який допомагає медіакомпаніям використовувати ШІ в роботі редакцій і з аудиторією.",
+  "en": "Heads Black Sheep Meedia, a start-up helping media companies use AI in newsroom workflows and audience engagement."
+ },
+ "bio": {
+  "uk": "Йоже Мартін Рожанец — генеральний директор Black Sheep Meedia, стартапу, який допомагає медіакомпаніям використовувати ШІ й програмні інструменти для роботи редакцій і залучення аудиторії.\n\nУ грудні 2026 року на вебінарі WAN-IFRA він сказав, що пошуковий трафік до медіаплатформ за два роки впав на 46%.",
+  "en": "Jože Martin Rožanec is CEO of Black Sheep Meedia, a start-up that helps media companies use AI and software to improve newsroom workflows and audience engagement.\n\nIn December 2026, at a WAN-IFRA webinar, he said search traffic to media platforms had fallen by 46% over two years."
+ },
+ "facts": [
+  [
+   "Компанія",
+   "Black Sheep Meedia"
+  ],
+  [
+   "Сфера",
+   "ШІ в редакціях"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Rožanec"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/",
+  "quote": "according to Jože Martin Rožanec, CEO of Black Sheep Meedia"
+ },
+ "sources": [
+  {
+   "title": "WAN-IFRA: How AI could personalise the news homepage for every reader",
+   "url": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/"
+  }
+ ],
+ "updated": "2026-12-14"
+}

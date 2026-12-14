@@ -1,0 +1,54 @@
+{
+ "slug": "tarjei-gilbrant",
+ "group": "intl",
+ "country": "Норвегія",
+ "kind": "expert",
+ "name": {
+  "uk": "Тар'єй Гілбрант",
+  "en": "Tarjei Gilbrant"
+ },
+ "sort": {
+  "uk": "Гілбрант Тар'єй",
+  "en": "Gilbrant Tarjei"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "генеральний директор і співзасновник норвезької технологічної компанії Kilkaya",
+  "en": "CEO and co-founder of the Norwegian technology company Kilkaya"
+ },
+ "summary": {
+  "uk": "Керує норвезькою компанією Kilkaya, яка робить аналітику й інструменти персоналізації для новинних видань.",
+  "en": "Leads Kilkaya, a Norwegian company that builds analytics and personalisation tools for news publishers."
+ },
+ "bio": {
+  "uk": "Тар'єй Гілбрант — генеральний директор і співзасновник норвезької технологічної компанії Kilkaya, яка робить аналітику й інструменти для новинних видань.\n\nУ грудні 2026 року на вебінарі WAN-IFRA він розповів, як клієнт Kilkaya, норвезька газета Finansavisen, персоналізувала головну сторінку, і переходи з неї зросли з 40% до 60%.",
+  "en": "Tarjei Gilbrant is CEO and co-founder of the Norwegian technology company Kilkaya, which builds analytics and tools for news publishers.\n\nIn December 2026, at a WAN-IFRA webinar, he described how Kilkaya's client, the Norwegian newspaper Finansavisen, personalised its homepage and raised click-through from 40% to 60%."
+ },
+ "facts": [
+  [
+   "Компанія",
+   "Kilkaya"
+  ],
+  [
+   "Сфера",
+   "аналітика, персоналізація"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Gilbrant"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/",
+  "quote": "said Tarjei Gilbrant, CEO and co-founder of Norwegian technology company Kilkaya"
+ },
+ "sources": [
+  {
+   "title": "WAN-IFRA: How AI could personalise the news homepage for every reader",
+   "url": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/"
+  }
+ ],
+ "updated": "2026-12-14"
+}

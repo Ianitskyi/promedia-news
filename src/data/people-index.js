@@ -4219,6 +4219,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "joze-martin-rozanec",
+    "tag": "Йоже Мартін Рожанец",
+    "aliases": [],
+    "name": {
+      "uk": "Йоже Мартін Рожанец",
+      "en": "Jože Martin Rožanec"
+    },
+    "role": {
+      "uk": "генеральний директор стартапу Black Sheep Meedia",
+      "en": "CEO of the start-up Black Sheep Meedia"
+    },
+    "summary": {
+      "uk": "Очолює Black Sheep Meedia — стартап, який допомагає медіакомпаніям використовувати ШІ в роботі редакцій і з аудиторією.",
+      "en": "Heads Black Sheep Meedia, a start-up helping media companies use AI in newsroom workflows and audience engagement."
+    }
+  },
+  {
     "slug": "kai-struve",
     "tag": "Кай Струве",
     "aliases": [],
@@ -8588,6 +8605,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній політичний редактор Süddeutsche Zeitung, з 2016 року професор Університету Йоганна Гутенберга в Майнці.",
       "en": "Former political editor at Süddeutsche Zeitung; professor at Johannes Gutenberg University Mainz since 2016."
+    }
+  },
+  {
+    "slug": "tarjei-gilbrant",
+    "tag": "Тар'єй Гілбрант",
+    "aliases": [],
+    "name": {
+      "uk": "Тар'єй Гілбрант",
+      "en": "Tarjei Gilbrant"
+    },
+    "role": {
+      "uk": "генеральний директор і співзасновник норвезької технологічної компанії Kilkaya",
+      "en": "CEO and co-founder of the Norwegian technology company Kilkaya"
+    },
+    "summary": {
+      "uk": "Керує норвезькою компанією Kilkaya, яка робить аналітику й інструменти персоналізації для новинних видань.",
+      "en": "Leads Kilkaya, a Norwegian company that builds analytics and personalisation tools for news publishers."
     }
   },
   {
