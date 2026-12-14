@@ -4087,6 +4087,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-subota",
+    "tag": "Ірина Субота",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Субота",
+      "en": "Iryna Subota"
+    },
+    "role": {
+      "uk": "експертка з досліджень і протидії дезінформації",
+      "en": "disinformation research and counter-FIMI expert"
+    },
+    "summary": {
+      "uk": "Київська дослідниця дезінформації. 2026 року проаналізувала, звідки мережа «Правда» бере тексти для свого українського сегмента.",
+      "en": "Kyiv-based disinformation researcher. In 2026 she analysed where the Pravda network gets the texts for its Ukrainian segment."
+    }
+  },
+  {
     "slug": "irma-dimitradze",
     "tag": "Ірма Дімітрадзе",
     "aliases": [

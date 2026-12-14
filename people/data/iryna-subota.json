@@ -1,0 +1,39 @@
+{
+  "slug": "iryna-subota",
+  "group": "ua",
+  "kind": "expert",
+  "name": {
+    "uk": "Ірина Субота",
+    "en": "Iryna Subota"
+  },
+  "sort": {
+    "uk": "Субота Ірина",
+    "en": "Subota Iryna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "експертка з досліджень і протидії дезінформації",
+    "en": "disinformation research and counter-FIMI expert"
+  },
+  "summary": {
+    "uk": "Київська дослідниця дезінформації. 2026 року проаналізувала, звідки мережа «Правда» бере тексти для свого українського сегмента.",
+    "en": "Kyiv-based disinformation researcher. In 2026 she analysed where the Pravda network gets the texts for its Ukrainian segment."
+  },
+  "bio": {
+    "uk": "Ірина Субота — експертка з досліджень і протидії дезінформації та іноземному маніпулюванню інформацією (FIMI) з Києва. Працювала аналітикинею Центру стратегічних комунікацій та інформаційної безпеки, писала про те, як російська пропаганда поляризує українське суспільство.\n\nУ грудні 2026 року на українському сайті Європейської обсерваторії журналістики вийшов її аналіз українського сегмента мережі «Правда» (Portal Kombat), підготовлений разом із колегами з Грузії, Молдови й Естонії.",
+    "en": "Iryna Subota is a Kyiv-based expert in researching and countering disinformation and foreign information manipulation and interference (FIMI). She worked as an analyst at Ukraine's Centre for Strategic Communications and Information Security and wrote about how Russian propaganda polarises Ukrainian society.\n\nIn December 2026 the Ukrainian site of the European Journalism Observatory published her analysis of the Ukrainian segment of the Pravda network (Portal Kombat), prepared with colleagues from Georgia, Moldova and Estonia."
+  },
+  "facts": [
+    ["Місто", "Київ"],
+    ["Сфера", "дослідження дезінформації, FIMI"]
+  ],
+  "nameEvidence": {
+    "url": "https://www.unian.ua/editor/irina-subota",
+    "quote": "Ірина Субота аналітик Центру стратегічних комунікацій та інформаційної безпеки"
+  },
+  "sources": [
+    {"title": "Європейська обсерваторія журналістики: «Троянський кінь» мережі вебсайтів Pravda", "url": "https://ua.ejo-online.eu/9511/mediadoslidzhennia/troianskyi-kin-merezhi-vebsaitiv-pravda"},
+    {"title": "УНІАН: профіль автора", "url": "https://www.unian.ua/editor/irina-subota"}
+  ],
+  "updated": "2026-12-14"
+}
