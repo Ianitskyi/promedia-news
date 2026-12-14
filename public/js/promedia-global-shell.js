@@ -140,8 +140,9 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-mobile-panel .pm-global-mobile-socials a{display:grid;place-items:center;width:36px;height:36px;padding:0;color:var(--pm-shell-ink)}
 .pm-global-mobile-socials svg{width:19px;height:19px;fill:currentColor}
 .pm-brief-bar{display:flex;align-items:center;gap:12px;min-height:38px;padding:5px clamp(18px,4vw,64px);background:var(--pm-shell-ink);color:#fff;font:500 13px/1.3 Montserrat,Arial,sans-serif;box-sizing:border-box}
-.pm-brief-bar__play{flex:0 0 auto;display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:4px;background:none;color:var(--pm-shell-accent);cursor:pointer}
-.pm-brief-bar__play svg{width:16px;height:16px;fill:currentColor;display:block}
+/* Icon sits right next to «BRIEF», like part of the logo (owner, 15.12.2026). */
+.pm-brief-bar__play{flex:0 0 auto;display:grid;place-items:center;width:20px;height:28px;margin-right:-7px;padding:0;border:0;border-radius:3px;background:none;color:var(--pm-shell-accent);cursor:pointer}
+.pm-brief-bar__play svg{width:15px;height:15px;fill:currentColor;display:block}
 .pm-brief-bar__play[hidden]{display:none}.pm-brief-bar__play:focus-visible{outline:2px solid #fff;outline-offset:2px}
 .pm-brief-bar__name{font-weight:800;letter-spacing:.06em}
 .pm-brief-bar__text{color:#d9d8f2}
