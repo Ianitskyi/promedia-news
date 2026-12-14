@@ -163,7 +163,7 @@ function previewArticleRow(article, commit) {
     slug: article.slug,
     title: article.title,
     excerpt: article.excerpt || "",
-    body_md: previewBody(article),
+    body_md: previewBody(article).replace(/\]\(\/img\//g, `](${REPO_RAW}/${commit}/public/img/`),
     cover_image_url: coverPreviewUrl(article, commit),
     cover_crop_data: JSON.stringify(meta),
     tags: JSON.stringify(article.tags || []),
