@@ -1,7 +1,8 @@
 // «Що вам потрібно?» у розділі «Можливості» (рішення Андрія Яніцького, 13.12.2026).
 // Сім груп допомоги (гроші, безпека, юрист, психолог, освіта, техніка, простір) — у кожній
 // випадний список конкретних потреб. Обрані потреби фільтрують відкриті можливості (data-needs на
-// .mosaic-cell, render.js бере його з тегів новини) і довідник організацій (/data/support-orgs.json).
+// .mosaic-cell, render.js бере його з тегів новини) і довідник організацій (/data/support-orgs.json —
+// лише slug медіабренду й потреби; назва, логотип і опис — з Медіабрендів, /data/support-brands.json).
 (() => {
   const root = document.getElementById("pm-support-finder");
   if (!root) return;
@@ -10,7 +11,22 @@
   const KEY = "pm-support-needs";
   const $ = s => document.querySelector(s);
   const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
-  let data, label = {}, openGroup = null, sel = new Set();
+  let data, brands = {}, label = {}, openGroup = null, sel = new Set();
+
+  // Картка організації = картка медіабренду: логотип у кружечку, назва з посиланням на досьє, опис допомоги
+  // з досьє (поле support). Окремого довідника організацій немає (рішення Андрія Яніцького, 15.12.2026).
+  const BR = "https://brands.promedia.report";
+  const card = (o, b, tags) => `
+      <article class="sf-card">
+        <div class="sf-head">
+          <a class="sf-logo" href="${esc(b.url)}" aria-hidden="true" tabindex="-1"><span>${esc(b.mono)}</span><img src="${BR}/logo/${esc(b.slug)}" alt="" loading="lazy" onerror="this.remove()"></a>
+          <div><h3><a href="${esc(b.url)}">${esc(b.name.uk)}</a></h3><p class="sf-type">${esc(b.type.uk)}</p></div>
+        </div>
+        <p>${esc(b.support.uk)}</p>
+        <div class="sf-tags">${tags}</div>
+        ${o.contact ? `<p class="sf-contact">${esc(o.contact)}</p>` : ""}
+        <p class="sf-links"><a href="${esc(b.url)}">Досьє в Медіабрендах</a>${b.support.url || b.website ? ` · <a href="${esc(b.support.url || b.website)}" target="_blank" rel="noopener">Сайт ↗</a>` : ""}</p>
+      </article>`;
   try { (JSON.parse(localStorage.getItem(KEY)) || []).forEach(x => sel.add(x)); } catch (_) {}
 
   const inGroup = g => data.needs.filter(n => n.group === g);
@@ -47,14 +63,7 @@
     const score = o => o.needs.filter(n => sel.has(n)).length;
     const orgs = sel.size ? data.orgs.filter(score).sort((a, b) => score(b) - score(a)) : data.orgs;
     $(".sf-orgs-title").textContent = sel.size ? "Вам можуть допомогти" : "Організації, які допомагають постійно";
-    $(".sf-orgs").innerHTML = orgs.length ? orgs.map(o => `
-      <article class="sf-card">
-        <h3>${esc(o.name)}</h3>
-        <p>${esc(o.about)}</p>
-        <div class="sf-tags">${o.needs.filter(n => label[n]).map(n => `<span class="sf-tag${sel.has(n) ? " sf-tag--hit" : ""}">${esc(label[n])}</span>`).join("")}</div>
-        ${o.contact ? `<p class="sf-contact">${esc(o.contact)}</p>` : ""}
-        <a class="sf-more" href="${esc(o.url)}" target="_blank" rel="noopener">Детальніше на сайті ↗</a>
-      </article>`).join("") : `<p class="sf-empty">Для цього поєднання потреб організацій немає. Спробуйте зняти одну з позначок.</p>`;
+    $(".sf-orgs").innerHTML = orgs.length ? orgs.map(o => card(o, brands[o.brand], o.needs.filter(n => label[n]).map(n => `<span class="sf-tag${sel.has(n) ? " sf-tag--hit" : ""}">${esc(label[n])}</span>`).join(""))).join("") : `<p class="sf-empty">Для цього поєднання потреб організацій немає. Спробуйте зняти одну з позначок.</p>`;
     try { localStorage.setItem(KEY, JSON.stringify([...sel])); } catch (_) {}
   }
 
@@ -76,7 +85,9 @@
   document.addEventListener("keydown", e => { if (e.key === "Escape" && openGroup) { openGroup = null; drawControls(); } });
   document.addEventListener("click", e => { if (openGroup && !e.composedPath().includes(root)) { openGroup = null; drawControls(); } });
 
-  fetch("/data/support-orgs.json").then(r => r.json()).then(d => {
+  Promise.all(["/data/support-orgs.json", "/data/support-brands.json"].map(u => fetch(u).then(r => r.json()))).then(([d, sb]) => {
+    sb.brands.forEach(b => { brands[b.slug] = b; });
+    d.orgs = d.orgs.filter(o => brands[o.brand]);
     data = d;
     label = Object.fromEntries(d.needs.map(n => [n.id, n.label]));
     sel = new Set([...sel].filter(x => label[x]));

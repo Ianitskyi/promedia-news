@@ -1,6 +1,26 @@
 // Згенеровано: node brands-site/build.mjs --index-only. Не редагуйте вручну — правте brands/data/*.json.
 export const BRANDS = [
   {
+    "slug": "women-in-media",
+    "tag": "«Жінки в медіа»",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "«Жінки в медіа»",
+      "en": "Women in Media"
+    },
+    "type": {
+      "uk": "громадська організація жінок, які працюють у медіа",
+      "en": "NGO of women working in the media"
+    },
+    "summary": {
+      "uk": "Громадська організація, що об'єднує жінок у медіа й протидіє онлайн-насильству та гендерній дезінформації щодо журналісток.",
+      "en": "NGO uniting women in the media and countering online violence and gendered disinformation against women journalists."
+    }
+  },
+  {
     "slug": "021-rs",
     "tag": "021.rs",
     "aliases": [],
@@ -184,6 +204,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Інформаційна агенція Міністерства оборони України.",
       "en": "News agency of Ukraine's Ministry of Defence."
+    }
+  },
+  {
+    "slug": "airpu",
+    "tag": "Асоціація «Незалежні регіональні видавці України»",
+    "aliases": [
+      "AIRPU"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Асоціація «Незалежні регіональні видавці України»",
+      "en": "Association of Independent Regional Publishers of Ukraine (AIRPU)"
+    },
+    "type": {
+      "uk": "об'єднання регіональних видань",
+      "en": "association of regional publishers"
+    },
+    "summary": {
+      "uk": "Асоціація, що об'єднує локальні онлайн-медіа та регіональні видання й має програми їхньої підтримки.",
+      "en": "Association uniting local online media and regional publications, with support programmes for them."
     }
   },
   {
@@ -443,6 +485,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Українська громадська мережа й аналітичний центр, що з 2006 року спостерігає за виборами, досліджує дезінформацію та політичну участь українців.",
       "en": "Ukrainian civil network and think tank that has observed elections since 2006 and researches disinformation and political participation."
+    }
+  },
+  {
+    "slug": "derzhkomteleradio",
+    "tag": "Держкомтелерадіо",
+    "aliases": [],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Держкомтелерадіо",
+      "en": "State Committee for Television and Radio Broadcasting of Ukraine"
+    },
+    "type": {
+      "uk": "центральний орган виконавчої влади",
+      "en": "central executive body"
+    },
+    "summary": {
+      "uk": "Державний комітет телебачення і радіомовлення України; зокрема, виплачує одноразову допомогу в разі загибелі або поранення журналістів.",
+      "en": "Ukraine's State Committee for Television and Radio Broadcasting; among other things, pays one-off aid when journalists are killed or injured."
     }
   },
   {
@@ -747,6 +809,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "cje",
+    "tag": "Комісія з журналістської етики",
+    "aliases": [
+      "КЖЕ"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Комісія з журналістської етики",
+      "en": "Commission on Journalism Ethics"
+    },
+    "type": {
+      "uk": "орган саморегулювання журналістів",
+      "en": "journalists' self-regulatory body"
+    },
+    "summary": {
+      "uk": "Орган саморегулювання українських журналістів, що розглядає скарги на порушення Кодексу етики українського журналіста.",
+      "en": "Self-regulatory body of Ukrainian journalists that reviews complaints about breaches of the Code of Ethics of Ukrainian Journalists."
+    }
+  },
+  {
     "slug": "committee-to-protect-journalists",
     "tag": "Комітет захисту журналістів",
     "aliases": [
@@ -789,6 +873,72 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "journlab",
+    "tag": "Лабораторія журналістики суспільного інтересу",
+    "aliases": [
+      "JournLab"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Лабораторія журналістики суспільного інтересу",
+      "en": "Public Interest Journalism Lab"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Українська громадська організація; разом з Європейським центром свободи преси та медіа дає стипендії «Голоси України».",
+      "en": "Ukrainian NGO; together with the European Centre for Press and Media Freedom it runs the Voices of Ukraine stipends."
+    }
+  },
+  {
+    "slug": "digital-security-lab",
+    "tag": "Лабораторія цифрової безпеки",
+    "aliases": [
+      "DSLU"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Лабораторія цифрової безпеки",
+      "en": "Digital Security Lab Ukraine"
+    },
+    "type": {
+      "uk": "українська організація з цифрової безпеки",
+      "en": "Ukrainian digital security organisation"
+    },
+    "summary": {
+      "uk": "Команда фахівців з цифрової безпеки та свободи інтернету, що допомагає журналістам, правозахисникам і активістам.",
+      "en": "Team of digital security and internet freedom specialists helping journalists, human rights defenders and activists."
+    }
+  },
+  {
+    "slug": "lviv-media-forum",
+    "tag": "Львівський медіафорум",
+    "aliases": [
+      "LMF"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Львівський медіафорум",
+      "en": "Lviv Media Forum"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Львівська громадська організація, що проводить однойменний форум і з 2022 року веде Програму невідкладної підтримки медіа.",
+      "en": "Lviv-based NGO that runs the Lviv Media Forum conference and, since 2022, an emergency support programme for media."
+    }
+  },
+  {
     "slug": "mezha",
     "tag": "Межа",
     "aliases": [],
@@ -826,6 +976,48 @@ export const BRANDS = [
     "summary": {
       "uk": "Миколаївське онлайн-медіа, засноване Олегом Деренюгою.",
       "en": "Mykolaiv online outlet founded by Oleh Dereniuha."
+    }
+  },
+  {
+    "slug": "ifrum",
+    "tag": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+      "en": "International Fund for Ukrainian Media (IFRUM)"
+    },
+    "type": {
+      "uk": "грантовий фонд для українських медіа",
+      "en": "grant fund for Ukrainian media"
+    },
+    "summary": {
+      "uk": "Фонд, який ініціювали «Репортери без кордонів», а ведуть українські медійні організації; дає гранти незалежним редакціям.",
+      "en": "Fund initiated by Reporters Without Borders and run by Ukrainian media organisations; gives grants to independent newsrooms."
+    }
+  },
+  {
+    "slug": "ifpim",
+    "tag": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+    "aliases": [
+      "IFPIM"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+      "en": "International Fund for Public Interest Media (IFPIM)"
+    },
+    "type": {
+      "uk": "міжнародний грантовий фонд для медіа",
+      "en": "international grant fund for media"
+    },
+    "summary": {
+      "uk": "Міжнародний фонд, що дає незалежним медіа гранти на фінансову сталість і журналістику суспільного інтересу.",
+      "en": "International fund giving independent media grants for financial sustainability and public-interest journalism."
     }
   },
   {
@@ -890,6 +1082,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Харківська незалежна медіагрупа зі спільнотою прихильників.",
       "en": "Kharkiv independent media group with a supporters' community."
+    }
+  },
+  {
+    "slug": "nsju",
+    "tag": "Національна спілка журналістів України",
+    "aliases": [
+      "НСЖУ",
+      "NUJU"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Національна спілка журналістів України",
+      "en": "National Union of Journalists of Ukraine (NUJU)"
+    },
+    "type": {
+      "uk": "всеукраїнська професійна спілка журналістів",
+      "en": "Ukrainian national journalists' union"
+    },
+    "summary": {
+      "uk": "Найбільша професійна спілка журналістів України; з 2022 року має мережу Центрів журналістської солідарності, які допомагають медійникам під час війни.",
+      "en": "Ukraine's largest professional union of journalists; since 2022 it runs a network of Journalists' Solidarity Centres helping media workers during the war."
     }
   },
   {
@@ -2745,6 +2960,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dii-ukraine",
+    "tag": "DII-Ukraine",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "DII-Ukraine",
+      "en": "DII-Ukraine"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Громадська організація, що видає «Новини Донбасу», проводить Донбас Медіа Форум і об'єднує незалежні регіональні медіа в мережу.",
+      "en": "NGO that publishes Novyny Donbasu, runs the Donbas Media Forum and unites independent regional media in a network."
+    }
+  },
+  {
     "slug": "dispatch",
     "tag": "Dispatch",
     "aliases": [],
@@ -3564,6 +3799,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ims",
+    "tag": "IMS (International Media Support)",
+    "aliases": [
+      "IMS"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Данія",
+    "name": {
+      "uk": "IMS (International Media Support)",
+      "en": "International Media Support (IMS)"
+    },
+    "type": {
+      "uk": "данська організація підтримки медіа",
+      "en": "Danish media development organisation"
+    },
+    "summary": {
+      "uk": "Данська організація підтримки медіа з офісом у Києві; проводить конкурси грантів для медіа суспільного інтересу.",
+      "en": "Danish media development organisation with an office in Kyiv; runs grant calls for public-interest media."
+    }
+  },
+  {
     "slug": "informer",
     "tag": "Informer",
     "aliases": [],
@@ -3601,6 +3858,48 @@ export const BRANDS = [
     "summary": {
       "uk": "Швейцарський фінансовий сайт журналіста Лукаса Гессіга, відомий публікаціями про банки Цюриха.",
       "en": "Swiss financial news site by journalist Lukas Hässig, known for reporting on Zurich banks."
+    }
+  },
+  {
+    "slug": "internews",
+    "tag": "Internews",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Internews",
+      "en": "Internews"
+    },
+    "type": {
+      "uk": "міжнародна організація підтримки медіа",
+      "en": "international media development organisation"
+    },
+    "summary": {
+      "uk": "Міжнародна організація підтримки незалежних медіа; в Україні, зокрема, веде проєкт FAIR Media Ukraine для прифронтових редакцій.",
+      "en": "International media development organisation; in Ukraine it runs, among other things, the EU-funded FAIR Media Ukraine project for frontline newsrooms."
+    }
+  },
+  {
+    "slug": "internews-ukraine",
+    "tag": "Internews Ukraine",
+    "aliases": [
+      "Інтерньюз-Україна"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Internews Ukraine",
+      "en": "Internews Ukraine"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Українська громадська організація, що веде Український фонд медіа та суспільства для підтримки незалежних медіа.",
+      "en": "Ukrainian NGO running the Ukrainian Media and Society Fund to support independent media."
     }
   },
   {
@@ -4224,6 +4523,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "mental-support-for-media",
+    "tag": "Mental Support for Media",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Mental Support for Media",
+      "en": "Mental Support for Media"
+    },
+    "type": {
+      "uk": "програма психологічної підтримки медійників",
+      "en": "psychological support programme for media workers"
+    },
+    "summary": {
+      "uk": "Програма Фундації «Суспільність» з психологічної підтримки редакцій і журналістів, які працюють із чутливими темами.",
+      "en": "Programme of the Suspilnist Foundation providing psychological support to newsrooms and journalists covering sensitive topics."
+    }
+  },
+  {
     "slug": "mezzo",
     "tag": "Mezzo",
     "aliases": [],
@@ -4747,6 +5066,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "pen-ukraine",
+    "tag": "PEN Ukraine",
+    "aliases": [
+      "Український ПЕН"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "PEN Ukraine",
+      "en": "PEN Ukraine"
+    },
+    "type": {
+      "uk": "українська правозахисна організація письменників і журналістів",
+      "en": "Ukrainian writers' and journalists' association"
+    },
+    "summary": {
+      "uk": "Українська організація, що об'єднує письменників, журналістів, перекладачів і видавців та захищає свободу слова.",
+      "en": "Ukrainian association of writers, journalists, translators and publishers defending freedom of expression."
+    }
+  },
+  {
     "slug": "people",
     "tag": "People",
     "aliases": [],
@@ -4930,6 +5271,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Британське галузеве видання про журналістику й медіабізнес, що виходить з 1965 року.",
       "en": "UK trade publication about journalism and the news business, published since 1965."
+    }
+  },
+  {
+    "slug": "promedia",
+    "tag": "ProMedia",
+    "aliases": [
+      "ПроМедіа"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "ProMedia",
+      "en": "ProMedia"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Громадська організація «ПроМедіа», яка видає цей сайт і підтримує незалежні медіа.",
+      "en": "Ukrainian NGO ProMedia, publisher of this site, supporting independent media."
     }
   },
   {

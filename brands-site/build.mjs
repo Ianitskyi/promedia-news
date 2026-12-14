@@ -31,7 +31,7 @@ const LANGS = ["uk", "en", "crh"];
 const MONTHS = ["січня", "лютого", "березня", "квітня", "травня", "червня", "липня", "серпня", "вересня", "жовтня", "листопада", "грудня"];
 const MONTHS_EN = ["January", "February", "March", "April", "May", "June", "July", "August", "September", "October", "November", "December"];
 const MONTHS_CRH = ["yanvar", "fevral", "mart", "aprel", "mayıs", "iyun", "iyul", "avgust", "sentâbr", "oktâbr", "noyabr", "dekabr"];
-const KINDS = ["agency", "newspaper", "magazine", "tv", "radio", "online", "investigative", "factcheck", "trade", "group", "ngo"];
+const KINDS = ["agency", "newspaper", "magazine", "tv", "radio", "online", "investigative", "factcheck", "trade", "group", "ngo", "gov"];
 // Скільки карток і згадок показувати до кнопки «Показати всі» / «Ще N згадок».
 const PREVIEW = 5;
 const REQUIRED = ["slug", "group", "country", "kind", "name", "sort", "type", "summary", "bio", "sources", "updated"];
@@ -73,6 +73,7 @@ export function loadBrands(dir = DATA) {
     if (!["ua", "intl"].includes(b.group)) throw new Error(`${b.slug}: group має бути ua або intl`);
     if (!/^\d{4}-\d{2}-\d{2}$/.test(b.updated)) throw new Error(`${b.slug}: дата оновлення має бути YYYY-MM-DD`);
     if (!b.bio.uk) throw new Error(`${b.slug}: немає bio.uk`);
+    if (b.support && !b.support.uk) throw new Error(`${b.slug}: у полі support немає тексту uk`);
     slugs.add(b.slug);
   }
   return brands;
@@ -239,9 +240,9 @@ function firstLetter(s, alphabets) {
 function plural(n, forms) { return forms[(n % 10 === 1 && n % 100 !== 11) ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2]; }
 
 const KIND_LABELS = {
-  uk: { agency: "Агенції", newspaper: "Газети", magazine: "Журнали", tv: "Телебачення", radio: "Радіо", online: "Онлайн-медіа", investigative: "Розслідувальні", factcheck: "Фактчекінг", trade: "Про медіа", group: "Медіагрупи", ngo: "Медійні організації" },
-  en: { agency: "Agencies", newspaper: "Newspapers", magazine: "Magazines", tv: "Television", radio: "Radio", online: "Online", investigative: "Investigative", factcheck: "Fact-checking", trade: "Media trade", group: "Media groups", ngo: "Media organisations" },
-  crh: { agency: "Ajansları", newspaper: "Gazetalar", magazine: "Mecmualar", tv: "Televidenie", radio: "Radio", online: "Onlayn mediya", investigative: "Tedqiqat", factcheck: "Faktçeking", trade: "Mediya aqqında", group: "Mediya gruppaları", ngo: "Mediya teşkilâtları" }
+  uk: { agency: "Агенції", newspaper: "Газети", magazine: "Журнали", tv: "Телебачення", radio: "Радіо", online: "Онлайн-медіа", investigative: "Розслідувальні", factcheck: "Фактчекінг", trade: "Про медіа", group: "Медіагрупи", ngo: "Медійні організації", gov: "Державні органи" },
+  en: { agency: "Agencies", newspaper: "Newspapers", magazine: "Magazines", tv: "Television", radio: "Radio", online: "Online", investigative: "Investigative", factcheck: "Fact-checking", trade: "Media trade", group: "Media groups", ngo: "Media organisations", gov: "State bodies" },
+  crh: { agency: "Ajansları", newspaper: "Gazetalar", magazine: "Mecmualar", tv: "Televidenie", radio: "Radio", online: "Onlayn mediya", investigative: "Tedqiqat", factcheck: "Faktçeking", trade: "Mediya aqqında", group: "Mediya gruppaları", ngo: "Mediya teşkilâtları", gov: "Devlet organları" }
 };
 
 const T = {
@@ -406,6 +407,7 @@ function brandPage(b, wikiInfo, mentions, lang, related = []) {
       </div>
     </header>
     <p class="pp-summary">${esc(textFor(b.summary, lang))}</p>
+    ${supportSection(b, lang)}
     ${bio}
     ${facts}
     ${mentionHtml}
@@ -416,6 +418,19 @@ function brandPage(b, wikiInfo, mentions, lang, related = []) {
   </article>
 </main>`;
   return shell({ lang, title: `${name} — ${textFor(b.type, lang)} | ProMedia`, description: textFor(b.summary, lang), path: `/${b.slug}/`, body });
+}
+
+// «Як допомагає медіа» — для організацій з довідника «Куди звернутися» в «Можливостях» (рішення Андрія Яніцького, 15.12.2026).
+const SUPPORT_T = {
+  uk: { title: "Як допомагає медіа", more: "Детальніше на сайті організації", all: "Усі організації й можливості за вашими потребами" },
+  en: { title: "How it helps the media", more: "Details on the organisation's site", all: "All organisations and opportunities" },
+  crh: { title: "Mediyağa nasıl yardım ete", more: "Teşkilâtnıñ saytında tafsilât", all: "Bütün teşkilâtlar ve imkânlar" }
+};
+function supportSection(b, lang) {
+  if (!b.support) return "";
+  const t = SUPPORT_T[lang];
+  const text = b.support[lang] || b.support.en || b.support.uk;
+  return `<section class="pp-facts bb-support"><h2>${t.title}</h2><p>${esc(text)}</p><p>${b.support.url ? `<a href="${esc(b.support.url)}" rel="noopener">${t.more} ↗</a> · ` : ""}<a href="${NEWS}${prefix(lang)}/?tag=${encodeURIComponent("Можливості")}">${t.all} →</a></p></section>`;
 }
 
 // ---------- outputs ----------
@@ -429,6 +444,61 @@ function writeNewsIndex(brands) {
   mkdirSync(dirname(file), { recursive: true });
   writeFileSync(file, `// Згенеровано: node brands-site/build.mjs --index-only. Не редагуйте вручну — правте brands/data/*.json.\nexport const BRANDS = ${JSON.stringify(index, null, 2)};\n`);
   console.log(`src/data/brands-index.js: ${index.length} брендів`);
+  writeSupportBrands(brands);
+}
+
+// Довідник «Куди звернутися» в «Можливостях» (public/data/support-orgs.json) містить лише slug медіабренду й потреби.
+// Назву, опис допомоги й посилання беремо з досьє — окремого довідника організацій немає (рішення Андрія Яніцького, 15.12.2026).
+export function supportBrands(brands, orgs) {
+  const bySlug = new Map(brands.map(b => [b.slug, b]));
+  return orgs.map(o => {
+    const b = bySlug.get(o.brand);
+    if (!b) throw new Error(`support-orgs.json: організації ${o.brand} немає в Медіабрендах — спершу створіть досьє brands/data/${o.brand}.json`);
+    if (!b.support?.uk) throw new Error(`${b.slug}: для довідника «Куди звернутися» потрібне поле support.uk`);
+    const abbr = (b.name.uk.match(/\(([\p{Lu}\d-]{2,5})\)/u) || [])[1] || (b.aliases || []).find(a => /^[\p{Lu}\d]{2,5}$/u.test(a));
+    return { slug: b.slug, mono: abbr || monogram(b.name.uk), name: b.name, type: b.type, support: b.support, website: b.website || null, url: `${SITE}/${b.slug}/` };
+  });
+}
+function writeSupportBrands(brands) {
+  const src = join(ROOT, "public", "data", "support-orgs.json");
+  if (!existsSync(src)) return;
+  const out = supportBrands(brands, JSON.parse(readFileSync(src, "utf8")).orgs);
+  writeFileSync(join(ROOT, "public", "data", "support-brands.json"), JSON.stringify({ note: "Згенеровано: node brands-site/build.mjs --index-only з brands/data і public/data/support-orgs.json. Не редагуйте вручну.", brands: out }, null, 1) + "\n");
+  console.log(`public/data/support-brands.json: ${out.length} організацій`);
+}
+
+// Логотип із сайту організації (поле logoFromSite: true): шукаємо на головній сторінці apple-touch-icon або іконку
+// від 96 px і кладемо в dist/logos/<slug>.<ext>. Не вийшло — лишається монограма. Працює лише в повній збірці (GitHub Actions).
+async function siteLogo(b) {
+  const get = (u, ms = 15000) => fetch(u, { headers: { "user-agent": "Mozilla/5.0 (compatible; ProMediaBrands/1.0; +https://brands.promedia.report)" }, redirect: "follow", signal: AbortSignal.timeout(ms) });
+  const page = await get(b.website);
+  if (!page.ok) throw new Error(`HTTP ${page.status}`);
+  const html = (await page.text()).slice(0, 400000);
+  const base = page.url || b.website;
+  const cands = [];
+  for (const tag of html.match(/<link\b[^>]*>/gi) || []) {
+    const rel = (tag.match(/\brel\s*=\s*["']([^"']+)["']/i) || [])[1]?.toLowerCase() || "";
+    const href = (tag.match(/\bhref\s*=\s*["']([^"']+)["']/i) || [])[1];
+    if (!href || !/icon/.test(rel)) continue;
+    const size = Math.max(0, ...((tag.match(/\bsizes\s*=\s*["']([^"']+)["']/i) || [])[1] || "").split(/\s+/).map(x => parseInt(x, 10) || 0));
+    const score = /apple-touch-icon/.test(rel) ? Math.max(size, 180) : /\.svg(\?|$)/i.test(href) ? 512 : size;
+    if (score >= 96) cands.push({ url: new URL(href, base).href, score });
+  }
+  cands.push({ url: new URL("/apple-touch-icon.png", base).href, score: 1 });
+  for (const c of cands.sort((x, y) => y.score - x.score)) {
+    try {
+      const r = await get(c.url);
+      const type = (r.headers.get("content-type") || "").split(";")[0];
+      if (!r.ok || !/^image\/(png|jpeg|webp|svg\+xml|x-icon|vnd\.microsoft\.icon)$/.test(type)) continue;
+      const buf = Buffer.from(await r.arrayBuffer());
+      if (buf.length < 200 || buf.length > 600000) continue;
+      const ext = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp", "image/svg+xml": "svg" }[type] || "ico";
+      mkdirSync(join(DIST, "logos"), { recursive: true });
+      writeFileSync(join(DIST, "logos", `${b.slug}-site.${ext}`), buf);
+      return { src: `${SITE}/logos/${b.slug}-site.${ext}`, author: "", license: "", licenseUrl: "", sourceName: b.name.uk, sourceUrl: b.website };
+    } catch (_) { /* наступний кандидат */ }
+  }
+  return null;
 }
 
 async function main() {
@@ -454,6 +524,17 @@ async function main() {
   if (existsSync(DIST)) rmSync(DIST, { recursive: true, force: true });
   mkdirSync(DIST, { recursive: true });
   cpSync(join(ROOT, "brands-site", "assets"), DIST, { recursive: true });
+  if (!OFFLINE) {
+    let got = 0;
+    for (const b of brands.filter(x => x.logoFromSite && x.website && !x.logo?.src && !wiki[x.slug]?.logo)) {
+      try {
+        const logo = await siteLogo(b);
+        if (logo) { wiki[b.slug] = { ...(wiki[b.slug] || { pages: [] }), logo }; got++; }
+        else console.warn(`  ${b.slug}: на сайті не знайшли логотипа`);
+      } catch (err) { console.warn(`  ${b.slug}: логотип із сайту — ${err.message}`); }
+    }
+    console.log(`Логотипи з сайтів організацій: ${got}`);
+  }
 
   for (const lang of LANGS) {
     const base = lang === "uk" ? DIST : join(DIST, lang);

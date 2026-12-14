@@ -1,0 +1,47 @@
+{
+  "slug": "derzhkomteleradio",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "Держкомтелерадіо",
+    "en": "State Committee for Television and Radio Broadcasting of Ukraine"
+  },
+  "sort": {
+    "uk": "Держкомтелерадіо",
+    "en": "State Committee for Television and Radio Broadcasting of Ukraine"
+  },
+  "aliases": [],
+  "match": [
+    "Держкомтелерадіо",
+    "Державний комітет телебачення і радіомовлення"
+  ],
+  "type": {
+    "uk": "центральний орган виконавчої влади",
+    "en": "central executive body"
+  },
+  "summary": {
+    "uk": "Державний комітет телебачення і радіомовлення України; зокрема, виплачує одноразову допомогу в разі загибелі або поранення журналістів.",
+    "en": "Ukraine's State Committee for Television and Radio Broadcasting; among other things, pays one-off aid when journalists are killed or injured."
+  },
+  "bio": {
+    "uk": "Державний комітет телебачення і радіомовлення України (Держкомтелерадіо) — центральний орган виконавчої влади.\n\nЧерез нього держава виплачує одноразову допомогу в разі загибелі або поранення журналіста під час виконання професійних обов'язків; сума прив'язана до прожиткового мінімуму."
+  },
+  "website": "https://comin.kmu.gov.ua",
+  "sources": [
+    {
+      "title": "Zaxid.net: Кабмін починає виплати сім'ям загиблих журналістів",
+      "url": "https://zaxid.net/kabmin_pochinaye_viplati_simyam_zagiblih_zhurnalistiv_n1625923"
+    }
+  ],
+  "wiki": [
+    "uk:Державний комітет телебачення і радіомовлення України"
+  ],
+  "support": {
+    "uk": "Одноразова допомога у разі загибелі або поранення журналіста під час виконання професійних обов'язків. Сума прив'язана до прожиткового мінімуму.",
+    "en": "One-off state aid when a journalist is killed or injured on duty; the amount is tied to the subsistence minimum.",
+    "url": "https://zaxid.net/kabmin_pochinaye_viplati_simyam_zagiblih_zhurnalistiv_n1625923"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

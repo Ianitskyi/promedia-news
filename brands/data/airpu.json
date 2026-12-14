@@ -1,0 +1,48 @@
+{
+  "slug": "airpu",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Асоціація «Незалежні регіональні видавці України»",
+    "en": "Association of Independent Regional Publishers of Ukraine (AIRPU)"
+  },
+  "sort": {
+    "uk": "Асоціація «Незалежні регіональні видавці України»",
+    "en": "Association of Independent Regional Publishers of Ukraine (AIRPU)"
+  },
+  "aliases": [
+    "AIRPU"
+  ],
+  "match": [
+    "AIRPU",
+    "Незалежні регіональні видавці України",
+    "Незалежних регіональних видавців України",
+    "airpu.org"
+  ],
+  "type": {
+    "uk": "об'єднання регіональних видань",
+    "en": "association of regional publishers"
+  },
+  "summary": {
+    "uk": "Асоціація, що об'єднує локальні онлайн-медіа та регіональні видання й має програми їхньої підтримки.",
+    "en": "Association uniting local online media and regional publications, with support programmes for them."
+  },
+  "bio": {
+    "uk": "Асоціація «Незалежні регіональні видавці України» (AIRPU) об'єднує локальні онлайн-медіа та регіональні видання.\n\nМає програми інституційної підтримки «Сильніші разом», екстреної підтримки регіональних медіа, «План Б» та «Інноваційні медіа України», навчання для медіаменеджерів, а також Міжнародний фонд страхування журналістів, які працюють у небезпечних умовах."
+  },
+  "website": "https://airpu.org",
+  "sources": [
+    {
+      "title": "Сайт AIRPU",
+      "url": "https://airpu.org/"
+    }
+  ],
+  "support": {
+    "uk": "Програми інституційної підтримки «Сильніші разом», екстреної підтримки регіональних медіа, «План Б» та «Інноваційні медіа України», навчання для медіаменеджерів і Міжнародний фонд страхування журналістів, які працюють у небезпечних умовах.",
+    "en": "Institutional support (Stronger Together), emergency support for regional media, Plan B and Innovative Media of Ukraine programmes, training for media managers and an international insurance fund for journalists working in dangerous conditions.",
+    "url": "https://airpu.org"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

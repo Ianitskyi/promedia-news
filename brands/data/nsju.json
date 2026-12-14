@@ -1,0 +1,58 @@
+{
+  "slug": "nsju",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Національна спілка журналістів України",
+    "en": "National Union of Journalists of Ukraine (NUJU)"
+  },
+  "sort": {
+    "uk": "Національна спілка журналістів України",
+    "en": "National Union of Journalists of Ukraine (NUJU)"
+  },
+  "aliases": [
+    "НСЖУ",
+    "NUJU"
+  ],
+  "match": [
+    "НСЖУ",
+    "Національна спілка журналістів України",
+    "Національної спілки журналістів України",
+    "Національною спілкою журналістів України",
+    "National Union of Journalists of Ukraine",
+    "nsju.org"
+  ],
+  "type": {
+    "uk": "всеукраїнська професійна спілка журналістів",
+    "en": "Ukrainian national journalists' union"
+  },
+  "summary": {
+    "uk": "Найбільша професійна спілка журналістів України; з 2022 року має мережу Центрів журналістської солідарності, які допомагають медійникам під час війни.",
+    "en": "Ukraine's largest professional union of journalists; since 2022 it runs a network of Journalists' Solidarity Centres helping media workers during the war."
+  },
+  "bio": {
+    "uk": "Національна спілка журналістів України (НСЖУ) — всеукраїнська професійна організація журналістів.\n\nПісля повномасштабного вторгнення Росії спілка створила мережу Центрів журналістської солідарності: у Києві, Львові, Чернівцях, Івано-Франківську, Харкові, Запоріжжі, Дніпрі та точку присутності в Сумах. Центри видають спорядження й техніку в тимчасове користування, надають екстрену матеріальну допомогу, юридичні та психологічні консультації, допомагають із переселенням і виїздом з окупації, мають коворкінги."
+  },
+  "website": "https://nsju.org",
+  "sources": [
+    {
+      "title": "НСЖУ: Центри журналістської солідарності",
+      "url": "https://nsju.org/czentry-zhurnalistskoyi-solidarnosti/"
+    },
+    {
+      "title": "Сайт НСЖУ",
+      "url": "https://nsju.org"
+    }
+  ],
+  "wiki": [
+    "uk:Національна спілка журналістів України"
+  ],
+  "support": {
+    "uk": "Центри журналістської солідарності НСЖУ: Київ, Львів і Чернівці, Івано-Франківськ, Харків, Запоріжжя, Дніпро та точка присутності в Сумах. Дають спорядження й техніку в тимчасове користування, разову екстрену матеріальну допомогу, юридичну гарячу лінію, консультації щодо грантів, переселення та виїзду з окупації, коворкінг зі Starlink. Звернутися може будь-який український журналіст або іноземний, який працює в Україні.",
+    "en": "NUJU Journalists' Solidarity Centres in Kyiv, Lviv, Chernivtsi, Ivano-Frankivsk, Kharkiv, Zaporizhzhia, Dnipro and Sumy: protective gear and equipment on loan, one-off emergency aid, a legal hotline, advice on grants, relocation and leaving occupied areas, coworking with Starlink.",
+    "url": "https://nsju.org/czentry-zhurnalistskoyi-solidarnosti/"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

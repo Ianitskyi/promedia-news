@@ -102,6 +102,8 @@ img { max-width: 100%; }
 .bb-logo--mono { background: var(--accent-tint); border-color: transparent; }
 .bb-logo--big { width: 140px; height: 140px; border-radius: 22px; }
 .bb-logo--big .bb-mono { font-size: 44px; }
+.bb-support p { margin: 0 0 8px; font-size: 15px; line-height: 1.55; }
+.bb-support a { font-weight: 700; }
 .bb-logo--big img { inset: 14px; width: calc(100% - 28px); height: calc(100% - 28px); }
 .bb-meta { margin-top: 4px; font-size: 11.5px; color: var(--muted); }
 .bb-head { display: grid; grid-template-columns: 140px 1fr; gap: 26px; align-items: center; margin: 10px 0 22px; }

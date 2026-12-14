@@ -1,0 +1,50 @@
+{
+  "slug": "cje",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Комісія з журналістської етики",
+    "en": "Commission on Journalism Ethics"
+  },
+  "sort": {
+    "uk": "Комісія з журналістської етики",
+    "en": "Commission on Journalism Ethics"
+  },
+  "aliases": [
+    "КЖЕ"
+  ],
+  "match": [
+    "Комісія з журналістської етики",
+    "Комісії з журналістської етики",
+    "cje.org.ua"
+  ],
+  "type": {
+    "uk": "орган саморегулювання журналістів",
+    "en": "journalists' self-regulatory body"
+  },
+  "summary": {
+    "uk": "Орган саморегулювання українських журналістів, що розглядає скарги на порушення Кодексу етики українського журналіста.",
+    "en": "Self-regulatory body of Ukrainian journalists that reviews complaints about breaches of the Code of Ethics of Ukrainian Journalists."
+  },
+  "bio": {
+    "uk": "Комісія з журналістської етики — орган саморегулювання українських журналістів.\n\nРозглядає скарги на порушення Кодексу етики українського журналіста."
+  },
+  "website": "https://cje.org.ua",
+  "sources": [
+    {
+      "title": "Сайт Комісії з журналістської етики",
+      "url": "https://cje.org.ua/"
+    }
+  ],
+  "wiki": [
+    "uk:Комісія з журналістської етики"
+  ],
+  "support": {
+    "uk": "Розглядає скарги на порушення Кодексу етики українського журналіста.",
+    "en": "Reviews complaints about breaches of the Code of Ethics of Ukrainian Journalists.",
+    "url": "https://cje.org.ua"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

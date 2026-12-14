@@ -1,0 +1,57 @@
+{
+  "slug": "lviv-media-forum",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Львівський медіафорум",
+    "en": "Lviv Media Forum"
+  },
+  "sort": {
+    "uk": "Львівський медіафорум",
+    "en": "Lviv Media Forum"
+  },
+  "aliases": [
+    "LMF"
+  ],
+  "match": [
+    "Львівський медіафорум",
+    "Львівського медіафоруму",
+    "Львівському медіафорумі",
+    "Львівським медіафорумом",
+    "Lviv Media Forum",
+    "lvivmediaforum.com"
+  ],
+  "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+  },
+  "summary": {
+    "uk": "Львівська громадська організація, що проводить однойменний форум і з 2022 року веде Програму невідкладної підтримки медіа.",
+    "en": "Lviv-based NGO that runs the Lviv Media Forum conference and, since 2022, an emergency support programme for media."
+  },
+  "bio": {
+    "uk": "Львівський медіафорум — громадська організація зі Львова, відома однойменною щорічною конференцією для медійників.\n\nЗ лютого 2022 року веде Програму невідкладної підтримки медіа для редакцій і журналістів-фрилансерів, проводить конкурси на сталість редакцій, навчання, консультації та ретрити для медійних команд. Разом з іншими українськими організаціями веде Міжнародний фонд відновлення українських медіа (IFRUM)."
+  },
+  "website": "https://lvivmediaforum.com",
+  "sources": [
+    {
+      "title": "Львівський медіафорум: Програма невідкладної підтримки медіа",
+      "url": "https://lvivmediaforum.com/en/page/programa-nevidkladnoyi-pidtrymky-media-vid-lvivskogo-mediaforumu-hto-ta-yak-mozhe-otrymaty-dopomogu"
+    },
+    {
+      "title": "Сайт Львівського медіафоруму",
+      "url": "https://lvivmediaforum.com"
+    }
+  ],
+  "wiki": [
+    "uk:Львівський медіафорум"
+  ],
+  "support": {
+    "uk": "З лютого 2022 року веде Програму невідкладної підтримки медіа для редакцій і журналістів-фрилансерів. Проводить конкурси на сталість редакцій, навчання, консультації та ретрити для медійних команд.",
+    "en": "Since February 2022 it has run an emergency support programme for newsrooms and freelance journalists, plus sustainability grants, training, consultations and retreats for media teams.",
+    "url": "https://lvivmediaforum.com/en/page/programa-nevidkladnoyi-pidtrymky-media-vid-lvivskogo-mediaforumu-hto-ta-yak-mozhe-otrymaty-dopomogu"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "ifrum",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+    "en": "International Fund for Ukrainian Media (IFRUM)"
+  },
+  "sort": {
+    "uk": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+    "en": "International Fund for Ukrainian Media (IFRUM)"
+  },
+  "aliases": [],
+  "match": [
+    "IFRUM",
+    "Міжнародний фонд відновлення українських медіа",
+    "Міжнародного фонду відновлення українських медіа"
+  ],
+  "type": {
+    "uk": "грантовий фонд для українських медіа",
+    "en": "grant fund for Ukrainian media"
+  },
+  "summary": {
+    "uk": "Фонд, який ініціювали «Репортери без кордонів», а ведуть українські медійні організації; дає гранти незалежним редакціям.",
+    "en": "Fund initiated by Reporters Without Borders and run by Ukrainian media organisations; gives grants to independent newsrooms."
+  },
+  "bio": {
+    "uk": "Міжнародний фонд відновлення українських медіа (IFRUM) ініціювали «Репортери без кордонів» (RSF). Фонд ведуть українські організації: Інститут масової інформації, Львівський медіафорум, «Детектор медіа», DII-Ukraine, Фундація розвитку медіа, «Вікно відновлення», Асоціація «Незалежні регіональні видавці України» і Суспільне.\n\nФонд дає гранти незалежним українським редакціям."
+  },
+  "website": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum",
+  "sources": [
+    {
+      "title": "RSF: IFRUM",
+      "url": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum"
+    }
+  ],
+  "support": {
+    "uk": "Дає гранти незалежним редакціям. Фонд ініціювали «Репортери без кордонів», а ведуть українські організації: ІМІ, Львівський медіафорум, «Детектор медіа», DII-Ukraine, Фундація розвитку медіа, «Вікно відновлення», Асоціація «Незалежні регіональні видавці України» і Суспільне.",
+    "en": "Grants for independent newsrooms. Initiated by RSF and run by Ukrainian organisations including IMI, Lviv Media Forum, Detector Media, DII-Ukraine, MDF, Recovery Window, AIRPU and Suspilne.",
+    "url": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

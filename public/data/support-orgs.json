@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-15",
  "nextUpdate": "2027-03",
- "note": "Довідник «Куди звернутися» для розділу «Можливості». Описи — з сайтів організацій. Оновлювати раз на три місяці. watch — сторінки, які щоденне завдання tasks/promedia-media-news.md переглядає в пошуках нових можливостей.",
+ "note": "Довідник «Куди звернутися» для розділу «Можливості». Організації — лише медіабренди з brands/data (назва, опис допомоги в полі support, логотип беруться звідти; рішення Андрія Яніцького, 15.12.2026). Тут лише: brand (slug досьє), потреби, контакт і сторінки watch, які щоденне завдання tasks/promedia-media-news.md переглядає в пошуках нових можливостей. Оновлювати раз на три місяці.",
  "needs": [
   {
    "id": "hrant",
@@ -179,14 +179,7 @@
  ],
  "orgs": [
   {
-   "id": "nsju-czs",
-   "name": "Центри журналістської солідарності НСЖУ",
-   "url": "https://nsju.org/czentry-zhurnalistskoyi-solidarnosti/",
-   "watch": [
-    "https://nsju.org/anonsy/"
-   ],
-   "about": "Мережа Національної спілки журналістів України: Київ, Львів і Чернівці, Івано-Франківськ, Харків, Запоріжжя, Дніпро та точка присутності в Сумах. Дають спорядження й техніку в тимчасове користування, разову екстрену матеріальну допомогу, юридичну гарячу лінію, консультації щодо грантів, переселення та виїзду з окупації, коворкінг зі Starlink. Звернутися може будь-який український журналіст або іноземний, який працює в Україні.",
-   "contact": "Київ: 050 680 52 04 (вул. Хрещатик, 27-а). Перед візитом краще зателефонувати.",
+   "brand": "nsju",
    "needs": [
     "zakhyst",
     "tekhnika",
@@ -199,17 +192,14 @@
     "akredytatsiia",
     "vtrata",
     "rozgolos"
+   ],
+   "contact": "Київ: 050 680 52 04 (вул. Хрещатик, 27-а). Перед візитом краще зателефонувати.",
+   "watch": [
+    "https://nsju.org/anonsy/"
    ]
   },
   {
-   "id": "imi",
-   "name": "Інститут масової інформації (ІМІ)",
-   "url": "https://imi.org.ua/about",
-   "watch": [
-    "https://imi.org.ua/announcements"
-   ],
-   "about": "Медійна громадська організація, що працює з 1996 року і є партнером «Репортерів без кордонів» в Україні. З 2014 року забезпечує журналістів засобами захисту для відряджень у зону бойових дій, має медіаюристів і мережу регіональних хабів «Медіабаза», фіксує порушення свободи слова. Представники ІМІ працюють у 20 регіонах.",
-   "contact": "Телефон: (050) 447-70-63.",
+   "brand": "imi",
    "needs": [
     "zakhyst",
     "yuryst",
@@ -217,63 +207,51 @@
     "rozgolos",
     "kovorkinh",
     "hrant"
+   ],
+   "contact": "Телефон: (050) 447-70-63.",
+   "watch": [
+    "https://imi.org.ua/announcements"
    ]
   },
   {
-   "id": "rsf-kyiv",
-   "name": "Центр свободи преси «Репортерів без кордонів» у Києві",
-   "url": "https://rsf.org/en/press-freedom-centers",
-   "watch": [
-    "https://rsf.org/en/country/ukraine"
-   ],
-   "about": "Міжнародна організація «Репортери без кордонів» (RSF) позичає або дарує шоломи, бронежилети, аптечки, детектори дронів і павербанки. Її служба допомоги може дати екстрений грант, а в Києві працює психологиня для медійників.",
-   "contact": "Email: kyivpfc@rsf.org",
+   "brand": "reporters-without-borders",
    "needs": [
     "zakhyst",
     "tekhnika",
     "hroshi",
     "psykholoh",
     "rozgolos"
+   ],
+   "contact": "Email: kyivpfc@rsf.org",
+   "watch": [
+    "https://rsf.org/en/country/ukraine"
    ]
   },
   {
-   "id": "ifrum",
-   "name": "Міжнародний фонд відновлення українських медіа (IFRUM)",
-   "url": "https://rsf.org/en/russia-s-war-ukraine-rsf-continues-support-ukrainian-media-through-dedicated-fund-ifrum",
-   "watch": [],
-   "about": "Фонд, який ініціювали «Репортери без кордонів», а ведуть українські організації: ІМІ, Львівський медіафорум, «Детектор медіа», DII-Ukraine, Фундація розвитку медіа, «Вікно відновлення», Асоціація «Незалежні регіональні видавці України» і Суспільне. Дає гранти незалежним редакціям.",
-   "contact": "",
+   "brand": "ifrum",
    "needs": [
     "hrant",
     "hroshi"
-   ]
+   ],
+   "contact": "",
+   "watch": []
   },
   {
-   "id": "lmf",
-   "name": "Львівський медіафорум",
-   "url": "https://lvivmediaforum.com/en/page/programa-nevidkladnoyi-pidtrymky-media-vid-lvivskogo-mediaforumu-hto-ta-yak-mozhe-otrymaty-dopomogu",
-   "watch": [
-    "https://lvivmediaforum.com/"
-   ],
-   "about": "З лютого 2022 року веде Програму невідкладної підтримки медіа для редакцій і журналістів-фрилансерів. Проводить конкурси на сталість редакцій, навчання, консультації та ретрити для медійних команд.",
-   "contact": "Email: info@lvivmediaforum.com",
+   "brand": "lviv-media-forum",
    "needs": [
     "hroshi",
     "hrant",
     "navchannia",
     "konsultatsii",
     "retryt"
+   ],
+   "contact": "Email: info@lvivmediaforum.com",
+   "watch": [
+    "https://lvivmediaforum.com/"
    ]
   },
   {
-   "id": "mdf",
-   "name": "Фундація розвитку медіа (MDF)",
-   "url": "https://www.mediadevelopmentfoundation.org/en/",
-   "watch": [
-    "https://www.mediadevelopmentfoundation.org/en/"
-   ],
-   "about": "Працює з 2013 року. Менторить редакції з менеджменту, контенту й монетизації, надає психологічну підтримку, допомагає з евакуацією та релокацією. Разом з Антикорупційною ініціативою ЄС проводить малі гранти для розслідувань, а для медійників до 25 років — стипендію Fellowship for Mediamakers.",
-   "contact": "",
+   "brand": "media-development-foundation",
    "needs": [
     "navchannia",
     "konsultatsii",
@@ -282,17 +260,14 @@
     "relokatsiia",
     "hrant",
     "stypendiia"
+   ],
+   "contact": "",
+   "watch": [
+    "https://www.mediadevelopmentfoundation.org/en/"
    ]
   },
   {
-   "id": "airpu",
-   "name": "Асоціація «Незалежні регіональні видавці України»",
-   "url": "https://airpu.org/",
-   "watch": [
-    "https://airpu.org/"
-   ],
-   "about": "Об'єднує локальні онлайн-медіа та регіональні видання. Має програми інституційної підтримки «Сильніші разом», екстреної підтримки регіональних медіа, «План Б» та «Інноваційні медіа України», навчання для медіаменеджерів і Міжнародний фонд страхування журналістів, які працюють у небезпечних умовах.",
-   "contact": "",
+   "brand": "airpu",
    "needs": [
     "strakhuvannia",
     "hrant",
@@ -300,175 +275,140 @@
     "navchannia",
     "biznes",
     "shi"
+   ],
+   "contact": "",
+   "watch": [
+    "https://airpu.org/"
    ]
   },
   {
-   "id": "dslua",
-   "name": "Лабораторія цифрової безпеки",
-   "url": "https://dslua.org/",
-   "watch": [],
-   "about": "Команда фахівців з цифрової безпеки та свободи інтернету. Допомагає журналістам, правозахисникам і активістам розв'язувати проблеми цифрової безпеки: консультації, аудити, захист акаунтів і пристроїв.",
-   "contact": "",
+   "brand": "digital-security-lab",
    "needs": [
     "tsyfra"
-   ]
+   ],
+   "contact": "",
+   "watch": []
   },
   {
-   "id": "msm",
-   "name": "Mental Support for Media (Фундація «Суспільність»)",
-   "url": "https://www.support4media.com/",
-   "watch": [
-    "https://www.support4media.com/"
-   ],
-   "about": "Програма психологічної підтримки для редакцій і окремих журналістів, які працюють із чутливими темами: діагностика стану команди, навчання на перетині журналістики й психології, індивідуальні консультації з фахівцями та заходи з відновлення для команди в горах. Безоплатно за кошти партнерів або за кошти редакції.",
-   "contact": "Email: resiliencehub.ua@gmail.com",
+   "brand": "mental-support-for-media",
    "needs": [
     "psykholoh",
     "retryt",
     "komanda"
+   ],
+   "contact": "Email: resiliencehub.ua@gmail.com",
+   "watch": [
+    "https://www.support4media.com/"
    ]
   },
   {
-   "id": "pen",
-   "name": "PEN Ukraine",
-   "url": "https://suspilne.media/culture/1328692-pen-ukraine-zapustiv-programu-psihologicnoi-pidtrimki-dla-pismennikiv-i-zurnalistiv/",
-   "watch": [
-    "https://pen.org.ua/"
-   ],
-   "about": "Програма психологічної підтримки для письменників і журналістів, які працюють в умовах війни: до п'яти безкоштовних індивідуальних консультацій онлайн або наживо в Києві та Львові. Реєстрація — через анкету, доки є місця.",
-   "contact": "",
+   "brand": "pen-ukraine",
    "needs": [
     "psykholoh"
+   ],
+   "contact": "",
+   "watch": [
+    "https://pen.org.ua/"
    ]
   },
   {
-   "id": "wim",
-   "name": "«Жінки в медіа»",
-   "url": "https://wim.org.ua/",
-   "watch": [
-    "https://wim.org.ua/"
-   ],
-   "about": "Громадська організація, що об'єднує жінок, які працюють у медіа. Протидіє онлайн-насильству та гендерній дезінформації щодо журналісток, веде мапу онлайн-атак на журналісток, допомагає редакціям запроваджувати політики рівності.",
-   "contact": "",
+   "brand": "women-in-media",
    "needs": [
     "tysk",
     "navchannia",
     "konsultatsii"
+   ],
+   "contact": "",
+   "watch": [
+    "https://wim.org.ua/"
    ]
   },
   {
-   "id": "dii",
-   "name": "DII-Ukraine",
-   "url": "https://dii.dn.ua/en",
-   "watch": [
-    "https://dii.dn.ua/en"
-   ],
-   "about": "Видає «Новини Донбасу», проводить Донбас Медіа Форум і об'єднує незалежні регіональні медіа в мережу DMF. Підтримує релоковані та регіональні редакції, зокрема тих, хто працює на аудиторію в окупації; разом з RSF і Львівським медіафорумом розподіляє гранти IFRUM.",
-   "contact": "",
+   "brand": "dii-ukraine",
    "needs": [
     "hrant",
     "konsultatsii",
     "relokatsiia"
+   ],
+   "contact": "",
+   "watch": [
+    "https://dii.dn.ua/en"
    ]
   },
   {
-   "id": "promedia",
-   "name": "ГО «ПроМедіа» (ProMedia)",
-   "url": "https://about.promedia.report/",
-   "watch": [],
-   "about": "Громадська організація, яка видає цей сайт. Консультує редакції, зокрема щодо розвитку спільнот навколо медіа та використання штучного інтелекту в редакційній роботі, і проводить навчання для колективів редакцій.",
-   "contact": "Email: info@promedia.report",
+   "brand": "promedia",
    "needs": [
     "konsultatsii",
     "spilnoty",
     "shi",
     "komanda"
-   ]
+   ],
+   "contact": "Email: info@promedia.report",
+   "watch": []
   },
   {
-   "id": "derzhkomteleradio",
-   "name": "Державна виплата через Держкомтелерадіо",
-   "url": "https://zaxid.net/kabmin_pochinaye_viplati_simyam_zagiblih_zhurnalistiv_n1625923",
-   "watch": [],
-   "about": "Одноразова допомога у разі загибелі або поранення журналіста під час виконання професійних обов'язків. Сума прив'язана до прожиткового мінімуму.",
-   "contact": "",
+   "brand": "derzhkomteleradio",
    "needs": [
     "vtrata"
-   ]
+   ],
+   "contact": "",
+   "watch": []
   },
   {
-   "id": "cje",
-   "name": "Комісія з журналістської етики",
-   "url": "https://cje.org.ua/",
-   "watch": [],
-   "about": "Розглядає скарги на порушення Кодексу етики українського журналіста.",
-   "contact": "",
+   "brand": "cje",
    "needs": [
     "etyka"
-   ]
+   ],
+   "contact": "",
+   "watch": []
   },
   {
-   "id": "ims",
-   "name": "IMS (International Media Support)",
-   "url": "https://www.mediasupport.org/",
+   "brand": "ims",
+   "needs": [
+    "hrant"
+   ],
+   "contact": "",
    "watch": [
     "https://www.mediasupport.org/news/"
-   ],
-   "about": "Данська організація з офісом у Києві. Проводить конкурси грантів для медіа суспільного інтересу, зокрема місцевих редакцій у небезпечних районах і медіа, що роблять розслідування та фактчекінг.",
-   "contact": "",
-   "needs": [
-    "hrant"
    ]
   },
   {
-   "id": "ifpim",
-   "name": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
-   "url": "https://ifpim.org/",
+   "brand": "ifpim",
+   "needs": [
+    "hrant"
+   ],
+   "contact": "",
    "watch": [
     "https://ifpim.org/"
+   ]
+  },
+  {
+   "brand": "internews",
+   "needs": [
+    "hrant"
    ],
-   "about": "Дає незалежним медіа Вірменії, Молдови та України дворічні гранти на фінансову сталість і журналістику суспільного інтересу.",
    "contact": "",
-   "needs": [
-    "hrant"
-   ]
+   "watch": []
   },
   {
-   "id": "internews-fair",
-   "name": "Internews International: FAIR Media Ukraine",
-   "url": "https://www.eeas.europa.eu/delegations/ukraine/building-stronger-frontline-media-and-informed-communities_en",
-   "watch": [],
-   "about": "Проєкт, який фінансує ЄС: гранти для редакцій з 11 прифронтових областей і підтримка розслідувальної журналістики.",
-   "contact": "",
+   "brand": "internews-ukraine",
    "needs": [
     "hrant"
-   ]
-  },
-  {
-   "id": "internews-ua",
-   "name": "Internews Ukraine: Український фонд медіа та суспільства",
-   "url": "https://internews.ua/en/opportunity/media-and-society-fund",
+   ],
+   "contact": "",
    "watch": [
     "https://internews.ua/en/opportunity"
-   ],
-   "about": "Фонд української громадської організації Internews Ukraine для підтримки незалежних медіа та учасників інформаційного простору під час війни.",
-   "contact": "",
-   "needs": [
-    "hrant"
    ]
   },
   {
-   "id": "voices",
-   "name": "«Голоси України»",
-   "url": "https://www.journlab.online/en/stypendiji",
-   "watch": [
-    "https://www.journlab.online/en/stypendiji"
-   ],
-   "about": "Стипендії Лабораторії журналістики суспільного інтересу та Європейського центру свободи преси та медіа для журналістів і редакцій з регіонів, які найбільше постраждали від війни.",
-   "contact": "",
+   "brand": "journlab",
    "needs": [
     "stypendiia",
     "hroshi"
+   ],
+   "contact": "",
+   "watch": [
+    "https://www.journlab.online/en/stypendiji"
    ]
   }
  ],
