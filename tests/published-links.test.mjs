@@ -31,3 +31,19 @@ test("Legacy paths preserve language and query and never redirect an unknown art
     assert.equal(res.headers.get("location"),expected === null ? null : origin + expected + "/article/demo?ref=test");
   }
 });
+
+test("Double prefixes and newsletter shortcuts resolve in one hop", async () => {
+  for (const code of ["de","pl","fr"]) {
+    for (const suffix of ["/?tag=Кейт+Джуліан","/?sort=top","/article/demo","/"]) {
+      const url = new URL("https://news.promedia.report/en/" + code + suffix);
+      for (const method of ["GET","HEAD"]) {
+        const res = await handlePublicRoute(new Request(url,{method}),{},url);
+        assert.equal(res.status,301);
+        assert.equal(res.headers.get("location"),url.href.replace("/en/","/"));
+      }
+    }
+  }
+  const url = new URL("https://news.promedia.report/en/rozsylka/?ref=test");
+  const res = await handlePublicRoute(new Request(url),{},url);
+  assert.equal(res.headers.get("location"),url.origin+"/rozsylka/?ref=test");
+});
