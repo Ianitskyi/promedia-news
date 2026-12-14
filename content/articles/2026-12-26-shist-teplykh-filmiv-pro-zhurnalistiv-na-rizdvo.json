@@ -23,9 +23,9 @@
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
-  "cardStyle": "image",
+  "cardStyle": "hero",
   "tts": false,
-  "publishAt": "2026-12-26T10:00:00+02:00",
+  "publishAt": "2026-12-26T07:00:00+02:00",
   "revision": "2026-12-13-v1",
   "titleEn": "Six heartwarming films about journalists for Christmas",
   "excerptEn": "Columnists, a radio host and TV people: ProMedia has picked six Christmas films about people in the media, with no heavy topics, for watching with the family.",
@@ -48,5 +48,6 @@
     "session": "claude.ai, проєкт ProMedia News",
     "pass": 2,
     "reason": "Фактичних помилок не знайдено; рецензент просив першоджерела замість оглядів TCM/BFI/Еберта. Правки p1 внесено."
-  }
+  },
+  "heroDecision": "Андрій Яніцький, 14.12.2026 22:17: «має вийти з великою фотографією… 26 грудня о 7-й поставимо»"
 }
