@@ -10,6 +10,7 @@
 // Логотипи беремо лише з вільними ліцензіями (CC BY, CC BY-SA, CC0, суспільне надбання), інакше — монограма.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync, cpSync } from "node:fs";
+import { publishedLinks, filterMentions, relatedProfiles } from "../shared/published-links.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -89,8 +90,8 @@ function loadArticles() {
     const prev = map.get(a.slug) || {};
     const body = a.bodyMd || a.body_md || "";
     map.set(a.slug, {
-      slug: a.slug, title: a.title || prev.title, titleEn: a.titleEn || prev.titleEn, titleCrh: a.titleCrh || prev.titleCrh,
-      date: prev.date || f.slice(0, 10), text: body ? `${a.title || ""}\n${body}` : prev.text || ""
+      slug: a.slug, title: prev.title || a.title, titleEn: prev.titleEn || a.titleEn, titleCrh: a.titleCrh || prev.titleCrh,
+      date: prev.date || f.slice(0, 10), text: prev.text || (body ? `${a.title || ""}\n${body}` : "")
     });
   }
   return map;
@@ -376,7 +377,7 @@ ${sorted.map(b => card(b, wiki[b.slug]?.logo, (mentions.get(b.slug) || []).lengt
   return shell({ lang, title: t.siteTitle, description: t.lead, path: "/", body });
 }
 
-function brandPage(b, wikiInfo, mentions, lang) {
+function brandPage(b, wikiInfo, mentions, lang, related = []) {
   const t = T[lang];
   const name = nameFor(b, lang);
   const other = lang === "uk" ? (b.name.en !== b.name.uk ? b.name.en : "") : (b.name.uk !== b.name.en ? b.name.uk : "");
@@ -408,6 +409,7 @@ function brandPage(b, wikiInfo, mentions, lang) {
     ${bio}
     ${facts}
     ${mentionHtml}
+    ${related.length ? `<section class="pp-mentions"><h2>${esc({ uk: "Люди у цих матеріалах", en: "People in these stories", crh: "Bu haberlerdeki insanlar" }[lang])}</h2><ul>${related.map(person => `<li><a href="${PEOPLE}${prefix(lang)}/${esc(person.slug)}/">${esc(person.name[lang] || person.name.en || person.name.uk)}</a></li>`).join("")}</ul></section>` : ""}
     ${sources}
     ${logoCredit}
     <p class="pp-note">${esc(t.note)} <a href="${CONTACTS}">${t.fix}</a>.</p>
@@ -437,6 +439,12 @@ async function main() {
   if (INDEX_ONLY) return;
   const articles = loadArticles();
   const mentions = mentionsByBrand(brands, articles);
+  filterMentions(mentions, publishedLinks());
+  const mapping = JSON.parse(readFileSync(join(ROOT, "people", "article-people.json"), "utf8"));
+  const profiles = new Map(readdirSync(join(ROOT, "people", "data")).filter(f => f.endsWith(".json")).map(f => {
+    const p = JSON.parse(readFileSync(join(ROOT, "people", "data", f), "utf8"));
+    return [p.slug, p];
+  }));
   const silent = brands.filter(b => !mentions.get(b.slug).length).map(b => b.slug);
   if (silent.length) console.warn(`Без згадок у новинах (${silent.length}): ${silent.join(", ")}`);
   const wiki = await resolveAllWiki(brands);
@@ -453,7 +461,7 @@ async function main() {
     writeFileSync(join(base, "index.html"), indexPage(brands, wiki, mentions, lang));
     for (const b of brands) {
       mkdirSync(join(base, b.slug), { recursive: true });
-      writeFileSync(join(base, b.slug, "index.html"), brandPage(b, wiki[b.slug], mentions.get(b.slug) || [], lang));
+      writeFileSync(join(base, b.slug, "index.html"), brandPage(b, wiki[b.slug], mentions.get(b.slug) || [], lang, relatedProfiles(mentions.get(b.slug) || [], mapping, profiles)));
     }
   }
 
