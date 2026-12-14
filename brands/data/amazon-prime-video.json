@@ -1,0 +1,62 @@
+{
+  "slug": "amazon-prime-video",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Amazon Prime Video",
+    "en": "Amazon Prime Video"
+  },
+  "sort": {
+    "uk": "Amazon Prime Video",
+    "en": "Amazon Prime Video"
+  },
+  "aliases": [
+    "Prime Video"
+  ],
+  "match": [
+    "Amazon Prime Video",
+    "Prime Video",
+    "primevideo.com"
+  ],
+  "type": {
+    "uk": "стримінговий сервіс Amazon",
+    "en": "Amazon's streaming service"
+  },
+  "summary": {
+    "uk": "Стримінговий сервіс фільмів, серіалів і спортивних трансляцій компанії Amazon; працює з 2006 року.",
+    "en": "Amazon's streaming service for films, series and live sport; launched in 2006."
+  },
+  "bio": {
+    "uk": "Amazon Prime Video — стримінговий сервіс американської компанії Amazon. Він запрацював 7 вересня 2006 року у США під назвою Amazon Unbox, згодом кілька разів змінював назву й 2016 року став доступний майже в усьому світі.\n\nСервіс активно купує права на спорт. З сезону 2022 року Prime Video — ексклюзивний дім «Футболу в четвер увечері» (Thursday Night Football) Національної футбольної ліги США (NFL); це перший пакет NFL, який дістався стримінговому сервісу ексклюзивно.\n\nУ грудні 2026 року Amazon Prime Video, за даними медіа, брала участь у торгах за права на чоловічі чемпіонати світу з футболу 2030 і 2034 років у США, але програла Netflix."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "2006"
+    ],
+    [
+      "Власник",
+      "Amazon"
+    ]
+  ],
+  "website": "https://www.primevideo.com",
+  "wiki": [
+    "en:Amazon Prime Video"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Amazon Prime Video",
+      "url": "https://en.wikipedia.org/wiki/Amazon_Prime_Video"
+    },
+    {
+      "title": "NFL Football Operations: Prime Video — home of Thursday Night Football from 2022",
+      "url": "https://operations.nfl.com/updates/football-ops/nfl-announces-amazon-prime-video-as-home-of-thursday-night-football-beginning-in-2022"
+    },
+    {
+      "title": "Netflix заплатить до $4 млрд за чемпіонати світу з футболу у США",
+      "url": "https://news.promedia.report/article/netflix-otrymav-prava-na-chs-2030-i-chs-2034-u-ssha"
+    }
+  ],
+  "updated": "2026-12-14"
+}

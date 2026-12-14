@@ -1824,6 +1824,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "amazon-prime-video",
+    "tag": "Amazon Prime Video",
+    "aliases": [
+      "Prime Video"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Amazon Prime Video",
+      "en": "Amazon Prime Video"
+    },
+    "type": {
+      "uk": "стримінговий сервіс Amazon",
+      "en": "Amazon's streaming service"
+    },
+    "summary": {
+      "uk": "Стримінговий сервіс фільмів, серіалів і спортивних трансляцій компанії Amazon; працює з 2006 року.",
+      "en": "Amazon's streaming service for films, series and live sport; launched in 2006."
+    }
+  },
+  {
     "slug": "amazonia-real",
     "tag": "Amazônia Real",
     "aliases": [],
@@ -3233,6 +3255,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Американський кабельний новинний телеканал, заснований 1996 року; належить Fox Corporation.",
       "en": "US cable news channel launched in 1996 and owned by Fox Corporation."
+    }
+  },
+  {
+    "slug": "fox-sports",
+    "tag": "Fox Sports",
+    "aliases": [],
+    "group": "intl",
+    "kind": "tv",
+    "country": "США",
+    "name": {
+      "uk": "Fox Sports",
+      "en": "Fox Sports"
+    },
+    "type": {
+      "uk": "спортивний підрозділ американської Fox Corporation",
+      "en": "sports division of the US Fox Corporation"
+    },
+    "summary": {
+      "uk": "Спортивний підрозділ Fox Corporation, заснований 1994 року; готує спортивні трансляції для телемережі Fox і каналів FS1 та FS2.",
+      "en": "Sports division of Fox Corporation, founded in 1994; produces sports broadcasts for the Fox network and the FS1 and FS2 channels."
     }
   },
   {
