@@ -1,0 +1,112 @@
+{
+  "slug": "za-tyzhden-u-veroniku-fenshui-zihraly-169-liudei",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Дані Google Analytics закриті, ChatGPT не має до них доступу; звірку з GA зробив окремий агент Claude через ProMedia Pulse",
+  "reviewedAt": "2026-12-14T05:19:00.368Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Усі цифри звірено з Google Analytics (ProMedia Pulse, tarot.promedia.report, 7–13.12.2026): 169 людей, 233 перегляди; по днях 15, 26, 85, 35, 9, 3, 3; напряму 127, Facebook 24, Instagram 9, Google 5, Threads 3; UA 157, EN 26; Україна 136, США 14, Ірландія 4, Німеччина й Нідерланди по 3. Графік і мапа збігаються з GA, Крим на мапі в складі України. Вердикт major_fixes — через правило «Контекст обов'язковий» (не пояснено, що таке ГО «ПроМедіа») та інфографіку українською; дрібна неточність у ліді щодо Німеччини й Нідерландів.",
+    "factCheck": [
+      {
+        "claim": "З 7 по 13 грудня в гру зіграли 169 людей",
+        "status": "confirmed",
+        "evidence": "GA: users 169.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "233 перегляди",
+        "status": "confirmed",
+        "evidence": "GA: pageviews 233.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Пік 9 грудня — 85; 10 грудня — 35; наприкінці менше десяти",
+        "status": "confirmed",
+        "evidence": "GA по днях: 15, 26, 85, 35, 9, 3, 3.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Новину про гру опублікували 9 грудня",
+        "status": "confirmed",
+        "evidence": "datePublished 2026-12-09.",
+        "sourceUrl": "https://news.promedia.report/article/promedia-zapustyla-zhartivlyve-taro-dlia-zhurnalistiv",
+        "fix": ""
+      },
+      {
+        "claim": "Джерела: напряму 127, Facebook близько 24, Instagram 9, Google 5, Threads 3",
+        "status": "confirmed",
+        "evidence": "GA sources.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "UA 157, EN 26",
+        "status": "confirmed",
+        "evidence": "GA pages by title; сума більша за 169 — частина відкривала обидві.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": "Пояснити, що частина людей відкривала обидві версії."
+      },
+      {
+        "claim": "Країни",
+        "status": "confirmed",
+        "evidence": "GA топ-10 країн.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Лід: після України — США, Ірландія й Німеччина",
+        "status": "doubtful",
+        "evidence": "Німеччина й Нідерланди мають по 3.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": "Назвати й Нідерланди."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "в день анонсу, 9 грудня",
+        "problem": "Гра працювала з 7 грудня; «анонс» можна зрозуміти як запуск.",
+        "fix": "«9 грудня, коли ми написали про гру»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий (14.12.2026)",
+        "fragment": "ГО «ПроМедіа» (ProMedia) підбила підсумки",
+        "fix": "Пояснити, що таке ProMedia і як працює гра."
+      },
+      {
+        "rule": "Інфографіка лише англійською (03.12.2026)",
+        "fragment": "/img/news/veronika-fenshui-tyzhden-dni.jpg",
+        "fix": "Перемалювати графік англійською."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Мапу відкривати у вигляді «Світ».",
+        "why": "США — друга країна."
+      },
+      {
+        "suggestion": "Пояснення методики перенести ближче до цифри 169.",
+        "why": "Обмеження даних — при першій цифрі."
+      }
+    ],
+    "headlineOptions": [
+      "За тиждень у таро «Вероніка Феншуй» зіграли 169 людей"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Графік людей по днях англійською",
+        "whereInText": "Після абзацу про пік",
+        "sourceHint": "GA daily"
+      }
+    ]
+  }
+}
