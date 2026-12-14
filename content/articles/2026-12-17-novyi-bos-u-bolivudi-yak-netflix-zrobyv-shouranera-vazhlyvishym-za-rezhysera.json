@@ -1,7 +1,7 @@
 {
   "slug": "novyi-bos-u-bolivudi-yak-netflix-zrobyv-shouranera-vazhlyvishym-za-rezhysera",
   "revision": "2026-12-12-v1",
-  "publishAt": "2026-12-17T07:00:00+02:00",
+  "publishAt": "2026-12-26T07:00:00+02:00",
   "cardStyle": "hero",
   "isImportant": false,
   "tts": false,
@@ -65,5 +65,6 @@
     "pass": 5,
     "reason": "Проходи 2–5 рецензент робив без доступу до повного тексту статті; цитати й вибірку звірено з PDF (с. 3, 6, 7, 9); номінацію Sacred Games підтверджує передрук Variety. Зауваження редактор переглянув."
   },
-  "weekendOk": true
+  "weekendOk": true,
+  "weekendDecision": "Андрій Яніцький, 14.12.2026 20:48: «давай статті розводити на вихідні»"
 }
