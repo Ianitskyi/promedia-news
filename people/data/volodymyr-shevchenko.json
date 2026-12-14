@@ -1,0 +1,77 @@
+{
+ "slug": "volodymyr-shevchenko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Володимир Шевченко",
+  "en": "Volodymyr Shevchenko"
+ },
+ "sort": {
+  "uk": "Шевченко Володимир",
+  "en": "Shevchenko Volodymyr"
+ },
+ "aliases": [
+  "Володимир Микитович Шевченко"
+ ],
+ "role": {
+  "uk": "режисер-документаліст студії «Укркінохроніка»",
+  "en": "Documentary director at the Ukrkinokhronika studio"
+ },
+ "summary": {
+  "uk": "Режисер фільму «Чорнобиль: хроніка важких тижнів» (1986) — першого фільму, знятого безпосередньо на місці аварії на ЧАЕС. Помер від променевої хвороби 1987 року.",
+  "en": "Director of Chernobyl: Chronicle of Difficult Weeks (1986), the first film shot at the site of the Chornobyl accident. He died of radiation sickness in 1987."
+ },
+ "bio": {
+  "uk": "Володимир Микитович Шевченко — режисер-документаліст Української студії хронікально-документальних фільмів («Укркінохроніка»), заслужений діяч мистецтв УРСР.\n\nУ травні 1986 року він за власним бажанням поїхав знімати на Чорнобильську АЕС і працював там і як режисер, і як оператор. Його група дісталася станції 14 травня 1986 року — того дня, коли Михайло Горбачов уперше заговорив про аварію по телебаченню. Частину кадрів засвітила радіація, і Шевченко лишив їх у фільмі.\n\nФільм «Чорнобиль: хроніка важких тижнів» вийшов на екрани в лютому 1987 року. 2017 року його разом з іншими документами про аварію внесли до реєстру ЮНЕСКО «Пам'ять світу».\n\nШевченко помер від променевої хвороби 30 березня 1987 року. Похований на Байковому кладовищі в Києві.",
+  "en": "Volodymyr Shevchenko was a documentary director at the Ukrainian Studio of Documentary Chronicle Films (Ukrkinokhronika) and an Honoured Art Worker of the Ukrainian SSR.\n\nIn May 1986 he volunteered to film at the Chornobyl nuclear power plant, working as both director and cameraman. His crew reached the plant on 14 May 1986, the day Mikhail Gorbachev first spoke about the accident on television. Radiation exposed some of the frames, and Shevchenko kept them in the film.\n\nChernobyl: Chronicle of Difficult Weeks reached screens in February 1987. In 2017 it was added, with other documents about the accident, to UNESCO's Memory of the World Register.\n\nShevchenko died of radiation sickness on 30 March 1987 and is buried at Baikove Cemetery in Kyiv."
+ },
+ "facts": [
+  [
+   "Помер",
+   "30 березня 1987, Київ"
+  ],
+  [
+   "Студія",
+   "«Укркінохроніка»"
+  ],
+  [
+   "Головний фільм",
+   "«Чорнобиль: хроніка важких тижнів» (1986)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Шевченко",
+   "Shevchenko"
+  ]
+ },
+ "sources": [
+  {
+   "title": "«Гордон»: Могилу всесвітньо відомого режисера відшукали в Києві",
+   "url": "https://gordonua.com/ukr/section-bulvar/news/news-bolisnyy-symvol-vykarbuvaly-na-yoho-mohyli-ukrayinets-pomer-znyavshy-naynebezpechnishyy-film-u-sviti-25-04-2026.html"
+  },
+  {
+   "title": "Dovzhenko Centre: Chernobyl: Chronicle of Difficult Weeks",
+   "url": "https://dovzhenkocentre.org/en/?p=11846"
+  },
+  {
+   "title": "Українська правда. Життя: «Чорнобиль: хроніка важких тижнів». Як фільм-документ отримав світове значення",
+   "url": "https://life.pravda.com.ua/culture/2017/12/13/227903/"
+  },
+  {
+   "title": "Ігор Малишевський: Володимир Шевченко. Від Кулунди до Чорнобиля (chtyvo.org.ua)",
+   "url": "https://shron1.chtyvo.org.ua/Malyshevskyi_Ihor/Volodymyr_Shevchenko_Vid_Kulundy_do_Chornobylia.pdf"
+  },
+  {
+   "title": "ProMedia: Чорнобильська плівка, за яку режисер заплатив життям",
+   "url": "https://news.promedia.report/article/chornobylska-plivka-za-yaku-rezhyser-zaplatyv-zhyttiam"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://gordonua.com/ukr/section-bulvar/news/news-bolisnyy-symvol-vykarbuvaly-na-yoho-mohyli-ukrayinets-pomer-znyavshy-naynebezpechnishyy-film-u-sviti-25-04-2026.html",
+  "quote": "Український режисер-документаліст Володимир Шевченко був першим у світі кінематографістом, який зняв стрічку про Чорнобильську трагедію"
+ },
+ "updated": "2026-12-14"
+}

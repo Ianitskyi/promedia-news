@@ -1,0 +1,55 @@
+{
+ "slug": "valeriia-voronianska",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Валерія Воронянська",
+  "en": "Valeriia Voronianska"
+ },
+ "sort": {
+  "uk": "Воронянська Валерія",
+  "en": "Voronianska Valeriia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "режисерка",
+  "en": "Film director"
+ },
+ "summary": {
+  "uk": "Режисерка, дружина режисера Володимира Шевченка, автора фільму «Чорнобиль: хроніка важких тижнів».",
+  "en": "Film director; wife of director Volodymyr Shevchenko, who made Chernobyl: Chronicle of Difficult Weeks."
+ },
+ "bio": {
+  "uk": "Валерія Воронянська — режисерка, дружина режисера-документаліста Володимира Шевченка.\n\nЇй Шевченко писав листи з лікарні, де лікувався від променевої хвороби після зйомок на ЧАЕС у 1986 році. Її свідчення про хворобу чоловіка наводить видання «Гордон».\n\nПомерла 24 березня 2022 року. Похована на Байковому кладовищі в Києві поруч із чоловіком.",
+  "en": "Valeriia Voronianska was a film director and the wife of documentary director Volodymyr Shevchenko.\n\nShevchenko wrote to her from hospital, where he was treated for radiation sickness after filming at the Chornobyl plant in 1986. Gordon cites her account of his illness.\n\nShe died on 24 March 2022 and is buried beside her husband at Baikove Cemetery in Kyiv."
+ },
+ "facts": [
+  [
+   "Померла",
+   "24 березня 2022"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Воронянська",
+   "Voronianska"
+  ]
+ },
+ "sources": [
+  {
+   "title": "«Гордон»: Могилу всесвітньо відомого режисера відшукали в Києві",
+   "url": "https://gordonua.com/ukr/section-bulvar/news/news-bolisnyy-symvol-vykarbuvaly-na-yoho-mohyli-ukrayinets-pomer-znyavshy-naynebezpechnishyy-film-u-sviti-25-04-2026.html"
+  },
+  {
+   "title": "ProMedia: Чорнобильська плівка, за яку режисер заплатив життям",
+   "url": "https://news.promedia.report/article/chornobylska-plivka-za-yaku-rezhyser-zaplatyv-zhyttiam"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://gordonua.com/ukr/section-bulvar/news/news-bolisnyy-symvol-vykarbuvaly-na-yoho-mohyli-ukrayinets-pomer-znyavshy-naynebezpechnishyy-film-u-sviti-25-04-2026.html",
+  "quote": "Його дружина, режисерка Валерія Воронянська зізнавалася, що при операції легені чоловіка просто розсипалися."
+ },
+ "updated": "2026-12-14"
+}

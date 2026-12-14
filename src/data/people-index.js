@@ -1402,6 +1402,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valeriia-voronianska",
+    "tag": "Валерія Воронянська",
+    "aliases": [],
+    "name": {
+      "uk": "Валерія Воронянська",
+      "en": "Valeriia Voronianska"
+    },
+    "role": {
+      "uk": "режисерка",
+      "en": "Film director"
+    },
+    "summary": {
+      "uk": "Режисерка, дружина режисера Володимира Шевченка, автора фільму «Чорнобиль: хроніка важких тижнів».",
+      "en": "Film director; wife of director Volodymyr Shevchenko, who made Chernobyl: Chronicle of Difficult Weeks."
+    }
+  },
+  {
     "slug": "vasylysa-stepanenko",
     "tag": "Василиса Степаненко",
     "aliases": [],
@@ -1470,6 +1487,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України.",
       "en": "Head of the unit for countering illegal content at the Cyber Police Department of Ukraine's National Police."
+    }
+  },
+  {
+    "slug": "viktor-kripchenko",
+    "tag": "Віктор Кріпченко",
+    "aliases": [
+      "Віктор Крипченко",
+      "Viktor Krypchenko"
+    ],
+    "name": {
+      "uk": "Віктор Кріпченко",
+      "en": "Viktor Kripchenko"
+    },
+    "role": {
+      "uk": "кінооператор «Укркінохроніки», згодом телеоператор",
+      "en": "Cameraman at Ukrkinokhronika, later in television"
+    },
+    "summary": {
+      "uk": "Кінооператор, один з операторів фільму «Чорнобиль: хроніка важких тижнів» (1986). Заслужений діяч мистецтв України, лауреат Шевченківської премії.",
+      "en": "Cinematographer, one of the cameramen of Chernobyl: Chronicle of Difficult Weeks (1986); Honoured Art Worker of Ukraine and Shevchenko Prize laureate."
     }
   },
   {
@@ -1847,6 +1884,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Головний редактор рівненської агенції журналістських розслідувань «Четверта влада».",
       "en": "Editor-in-chief of Chetverta Vlada, an investigative journalism agency in Rivne."
+    }
+  },
+  {
+    "slug": "volodymyr-shevchenko",
+    "tag": "Володимир Шевченко",
+    "aliases": [
+      "Володимир Микитович Шевченко"
+    ],
+    "name": {
+      "uk": "Володимир Шевченко",
+      "en": "Volodymyr Shevchenko"
+    },
+    "role": {
+      "uk": "режисер-документаліст студії «Укркінохроніка»",
+      "en": "Documentary director at the Ukrkinokhronika studio"
+    },
+    "summary": {
+      "uk": "Режисер фільму «Чорнобиль: хроніка важких тижнів» (1986) — першого фільму, знятого безпосередньо на місці аварії на ЧАЕС. Помер від променевої хвороби 1987 року.",
+      "en": "Director of Chernobyl: Chronicle of Difficult Weeks (1986), the first film shot at the site of the Chornobyl accident. He died of radiation sickness in 1987."
     }
   },
   {
@@ -4929,6 +4985,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "liubov-yaniuk",
+    "tag": "Любов Янюк",
+    "aliases": [],
+    "name": {
+      "uk": "Любов Янюк",
+      "en": "Liubov Yaniuk"
+    },
+    "role": {
+      "uk": "журналістка відділу промисловості газети «Радянська Україна» (1986)",
+      "en": "Journalist, industry desk of Radianska Ukraina (1986)"
+    },
+    "summary": {
+      "uk": "Журналістка газети «Радянська Україна», яка однією з перших поїхала на ЧАЕС після аварії 1986 року; цензура викреслила з її тексту найгостріше свідчення.",
+      "en": "Journalist of Radianska Ukraina who was among the first to travel to the Chornobyl plant after the 1986 accident; censors cut the sharpest testimony from her text."
+    }
+  },
+  {
     "slug": "liudmyla-kucher",
     "tag": "Людмила Кучер",
     "aliases": [],
@@ -5781,6 +5854,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykhailo-soroka",
+    "tag": "Михайло Сорока",
+    "aliases": [],
+    "name": {
+      "uk": "Михайло Сорока",
+      "en": "Mykhailo Soroka"
+    },
+    "role": {
+      "uk": "журналіст, автор блогу на сайті Укрінформу",
+      "en": "Journalist, blogger at Ukrinform"
+    },
+    "summary": {
+      "uk": "Журналіст; у 1984–1990 роках завідував сектором преси Київського міськкому Компартії України. Пише й розповідає про те, як преса висвітлювала аварію на ЧАЕС.",
+      "en": "Journalist; in 1984–1990 he headed the press sector of the Kyiv city committee of the Communist Party of Ukraine. He writes and speaks about how the press covered the Chornobyl accident."
+    }
+  },
+  {
     "slug": "mykhailo-tkach",
     "tag": "Михайло Ткач",
     "aliases": [],
@@ -6574,6 +6664,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Львівський журналіст і редактор, у журналістиці з 1992 року; очолював «Поступ», «Львівську газету», TVI.ua і ZAXID.NET, з 2023 року — в NGL.media.",
       "en": "Lviv-based journalist and editor in journalism since 1992; led Postup, Lvivska Gazeta, TVI.ua and ZAXID.NET, and has worked at NGL.media since 2023."
+    }
+  },
+  {
+    "slug": "oleksandr-butko",
+    "tag": "Олександр Бутко",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Бутко",
+      "en": "Oleksandr Butko"
+    },
+    "role": {
+      "uk": "радіожурналіст, генеральний директор телеканалу «Тоніс» (2016)",
+      "en": "Radio journalist; general director of Tonis TV (2016)"
+    },
+    "summary": {
+      "uk": "У 1986 році — завідувач відділу промисловості редакції «Останні вісті» Українського радіо, очолював спецгрупу радіожурналістів, яка висвітлювала аварію на ЧАЕС.",
+      "en": "In 1986 head of the industry desk of Ukrainian Radio's Ostanni Visti newsroom; led a special group of radio journalists covering the Chornobyl accident."
     }
   },
   {
@@ -8280,6 +8387,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює Гільдію журналістів Нью-Йорка — профспілку працівників медіа, що представляє зокрема журналістів Reuters.",
       "en": "Leads The NewsGuild of New York, the media workers' union that represents, among others, Reuters journalists."
+    }
+  },
+  {
+    "slug": "susan-schuppli",
+    "tag": "Сьюзен Шупплі",
+    "aliases": [
+      "Susan Schuppli"
+    ],
+    "name": {
+      "uk": "Сьюзен Шупплі",
+      "en": "Susan Schuppli"
+    },
+    "role": {
+      "uk": "професорка, директорка Centre for Research Architecture (Goldsmiths, Лондонський університет)",
+      "en": "Professor and Director, Centre for Research Architecture, Goldsmiths, University of London"
+    },
+    "summary": {
+      "uk": "Дослідниця й художниця, авторка книжки Material Witness: Media, Forensics, Evidence (MIT Press, 2020), де фільм «Чорнобиль: хроніка важких тижнів» названо найнебезпечнішим фільмом у світі.",
+      "en": "Artist-researcher, author of Material Witness: Media, Forensics, Evidence (MIT Press, 2020), which calls Chernobyl: Chronicle of Difficult Weeks the most dangerous film in the world."
     }
   },
   {
