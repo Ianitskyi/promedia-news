@@ -1165,7 +1165,7 @@ function peopleBox(tags, lang) {
   const people = tags.map(personForTag).filter(p => p && !seen.has(p.slug) && seen.add(p.slug));
   if (!people.length) return "";
   const base = PEOPLE_BASE_URL.replace(/\/$/, "");
-  const prefix = lang === "en" || AI_LANGS.has(lang) ? "/en" : "";
+  const prefix = langPrefix(extLang(lang));
   const items = people.map((p) => {
     const name = lang === "uk" ? p.name.uk : (p.name.en || p.name.uk);
     const role = lang === "en" || AI_LANGS.has(lang) ? (p.role[lang] || p.role.en || p.role.uk) : p.role.uk;
@@ -1405,6 +1405,7 @@ function baseHead({ title, description, url, ogImage, lang, ogType, publishedAt,
   return `
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="/css/style.css?v=${ASSET_V}" />
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -1435,7 +1436,7 @@ ${hasPl ? `<link rel="alternate" hreflang="pl" href="${escapeHtml(plUrl)}" />` :
 ${hasFr ? `<link rel="alternate" hreflang="fr" href="${escapeHtml(frUrl)}" />` : ""}
 <link rel="alternate" hreflang="x-default" href="${escapeHtml(ukUrl)}" />
 <link rel="icon" href="/favicon.png" type="image/png" />
-<link rel="stylesheet" href="/css/style.css?v=${ASSET_V}" />`;
+`;
 }
 
 const NAV_ARIA = { uk: "Проєкти ПроМедіа", en: "ProMedia projects", crh: "ProMedia leyhaları", de: "ProMedia-Projekte", pl: "Projekty ProMedia", fr: "Projets de ProMedia" };
@@ -2128,7 +2129,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
       <img class="feed-lead-blur" src="${escapeHtml(cover)}" alt="" aria-hidden="true" />
       ${heroVideo
         ? loopVideoTag({ src: heroVideo, poster: cover, className: "feed-lead-photo", style: articleFocalStyle(hero, lang, "desktop"), label: articleCoverAlt(hero, lang, title), lang })
-        : `<img class="feed-lead-photo" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />`}
+        : `<img class="feed-lead-photo" fetchpriority="high" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />`}
       ${heroVideo ? animatedBadge(heroMeta, lang) : ""}
     </a>` : "";
   const excerpt = articleExcerpt(hero, lang);
@@ -2282,7 +2283,28 @@ function personLd(slug, lang) {
   const p = (typeof PEOPLE !== "undefined" && Array.isArray(PEOPLE) ? PEOPLE : []).find(x => x.slug === slug);
   if (!p) return undefined;
   const base = (PEOPLE_BASE_URL || "https://people.promedia.report").replace(/\/$/, "");
-  return { "@type": "Person", name: lang === "uk" ? p.name.uk : (p.name.en || p.name.uk), url: `${base}${lang === "en" || AI_LANGS.has(lang) ? "/en" : ""}/${p.slug}/` };
+  return { "@type": "Person", name: lang === "uk" ? p.name.uk : (p.name.en || p.name.uk), "@id": `${base}/${p.slug}/#person`, url: `${base}${langPrefix(extLang(lang))}/${p.slug}/` };
+}
+
+// Only explicitly tagged profiles. Aliases of one entity share a stable identifier.
+function mentionedProfiles(tags, lang) {
+  const entities = new Map();
+  for (const tag of tags) {
+    const person = PEOPLE_BASE_URL && personForTag(tag);
+    if (person) {
+      const entry = personLd(person.slug, lang);
+      if (entry) entities.set(entry["@id"], entry);
+    }
+    const brand = BRANDS_BASE_URL && brandForTag(tag);
+    if (brand) {
+      const base = BRANDS_BASE_URL.replace(/\/$/, "");
+      const id = `${base}/${brand.slug}/#brand`;
+      entities.set(id, { "@type": "Brand", "@id": id,
+        name: lang === "uk" ? brand.name.uk : (brand.name.en || brand.name.uk),
+        url: `${base}${langPrefix(extLang(lang))}/${brand.slug}/` });
+    }
+  }
+  return entities.size ? [...entities.values()] : undefined;
 }
 
 function articleAuthorLd(tags, lang) {
@@ -2319,7 +2341,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const coverImg = coverUrl
     ? (coverVideo
       ? `<span class="pm-live-frame pm-live-frame--article pm-video-frame${liveClasses(coverMeta)}">${loopVideoTag({ src: coverVideo, poster: coverUrl, className: "article-cover", style: articleFocalStyle(article, lang, "desktop"), label: coverAlt, lang })}${animatedBadge(coverMeta, lang)}</span>`
-      : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
+      : liveFrame(coverMeta, `<img class="article-cover" fetchpriority="high" loading="eager" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
     : "";
   const coverFramed = coverImg && seriesFrameClass(tags) ? `<span class="pm-xmas-frame pm-xmas-frame--article">${coverImg}</span>` : coverImg;
   const cover = coverImg && coverCaptionText
@@ -2373,6 +2395,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
       dateModified: article.updated_at || article.published_at || undefined,
       image: coverUrl ? [...new Set([preview, coverUrl].filter(Boolean).map(src => new URL(src, articleUrl).href))] : undefined,
       keywords: tags.join(", ") || undefined,
+      mentions: mentionedProfiles(tags, lang),
       author: articleAuthorLd(tags, lang),
       editor: personLd(EDITOR_IN_CHARGE, lang),
       publisher: { "@type": "Organization", name: "ГО «ПроМедіа»", url: "https://promedia.report",
