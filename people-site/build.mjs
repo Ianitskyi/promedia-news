@@ -407,7 +407,7 @@ function personPage(p, photo, mentions, lang, related = []) {
     <p class="pp-note">${esc(t.note)} <a href="${CONTACTS}">${t.fix}</a>.</p>
   </article>
 </main>`;
-  return shell({ lang, title: `${name} — ${t.siteTitle}`, description: textFor(p.summary, lang), path: `/${p.slug}/`, body, image: photo?.src,
+  return shell({ lang, title: `${name} — ${textFor(p.role, lang)} | ProMedia`, description: textFor(p.summary, lang), path: `/${p.slug}/`, body, image: photo?.src,
     profile: {
       "@context": "https://schema.org", "@type": "ProfilePage",
       url: SITE + prefix(lang) + "/" + p.slug + "/", inLanguage: lang, dateModified: p.updated,
