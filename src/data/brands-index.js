@@ -2635,6 +2635,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "der-spiegel",
+    "tag": "Der Spiegel",
+    "aliases": [
+      "Spiegel",
+      "Шпіґель"
+    ],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Der Spiegel",
+      "en": "Der Spiegel"
+    },
+    "type": {
+      "uk": "німецький суспільно-політичний тижневик",
+      "en": "German weekly news magazine"
+    },
+    "summary": {
+      "uk": "Німецький суспільно-політичний тижневик із Гамбурга, перший номер якого вийшов 4 січня 1947 року в Ганновері.",
+      "en": "German weekly news magazine based in Hamburg; its first issue came out in Hanover on 4 January 1947."
+    }
+  },
+  {
     "slug": "deutsche-welle",
     "tag": "Deutsche Welle",
     "aliases": [
