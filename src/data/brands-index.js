@@ -6175,6 +6175,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tyshchuk-digital-hub",
+    "tag": "Tyshchuk Digital HUB",
+    "aliases": [
+      "TDHub",
+      "Tyshchuk Digital Hub"
+    ],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "Tyshchuk Digital HUB",
+      "en": "Tyshchuk Digital HUB"
+    },
+    "type": {
+      "uk": "київська агенція з розвитку YouTube-каналів медіа й авторів",
+      "en": "Kyiv-based agency that develops YouTube channels for media and creators"
+    },
+    "summary": {
+      "uk": "Київська агенція, заснована 2023 року, яка допомагає медіа й авторам розвивати YouTube-канали та сторінки в соцмережах. Очолює Ольга Тищук-Вольська. Щороку складає рейтинг інформаційних блогерів.",
+      "en": "Kyiv-based agency founded in 2023 that helps media and creators grow their YouTube channels and social media pages. Headed by Olha Tyshchuk-Volska. Compiles an annual ranking of news and politics bloggers."
+    }
+  },
+  {
     "slug": "ua-news",
     "tag": "UA.NEWS",
     "aliases": [],

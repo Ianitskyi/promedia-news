@@ -1,0 +1,38 @@
+{
+  "slug": "tyshchuk-digital-hub",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "group",
+  "name": {
+    "uk": "Tyshchuk Digital HUB",
+    "en": "Tyshchuk Digital HUB"
+  },
+  "sort": {
+    "uk": "Tyshchuk Digital HUB",
+    "en": "Tyshchuk Digital HUB"
+  },
+  "aliases": ["TDHub", "Tyshchuk Digital Hub"],
+  "match": ["Tyshchuk Digital HUB", "Tyshchuk Digital Hub", "TDHub"],
+  "type": {
+    "uk": "київська агенція з розвитку YouTube-каналів медіа й авторів",
+    "en": "Kyiv-based agency that develops YouTube channels for media and creators"
+  },
+  "summary": {
+    "uk": "Київська агенція, заснована 2023 року, яка допомагає медіа й авторам розвивати YouTube-канали та сторінки в соцмережах. Очолює Ольга Тищук-Вольська. Щороку складає рейтинг інформаційних блогерів.",
+    "en": "Kyiv-based agency founded in 2023 that helps media and creators grow their YouTube channels and social media pages. Headed by Olha Tyshchuk-Volska. Compiles an annual ranking of news and politics bloggers."
+  },
+  "bio": {
+    "uk": "Tyshchuk Digital HUB — київська агенція, заснована 2023 року. Її команда, як описує себе сама агенція, — сертифіковані фахівці з розвитку авторів на YouTube і у Facebook. Серед клієнтів — українські медіа й організації: Суспільне, «5 канал», «Еспресо», «Факти», OBOZ.UA, «Подробиці», «Вікна», Hit FM, «Наше радіо», «Опора».\n\nВласниця і керівниця агенції — Ольга Тищук-Вольська. Агенція другий рік поспіль складає рейтинг інформаційних блогерів, яких дивляться українці, на основі даних сервісу аналітики SubSub; рейтинг за січень–серпень 2026 року оприлюднено в грудні 2026-го."
+  },
+  "facts": [
+    ["Місто", "Київ"],
+    ["Засновано", "2023"],
+    ["Керівниця", "Ольга Тищук-Вольська"]
+  ],
+  "sources": [
+    {"title": "Cases.media: Tyshchuk Digital Hub", "url": "https://cases.media/en/tyshchuk-digital-hub"},
+    {"title": "Mezha.ua: подкаст «Сигнал і Шум» з Ольгою Тищук, CEO Tyshchuk Digital Hub", "url": "https://mezha.ua/blogs/skilki-naspravdi-zaroblyayut-na-youtube-shantazh-straykami-ta-chi-varto-yti-v-shorts-noviy-vipusk-podkastu-signal-i-shum-317103/amp/"},
+    {"title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році", "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"}
+  ],
+  "updated": "2026-12-14"
+}
