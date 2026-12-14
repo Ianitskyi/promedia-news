@@ -4,7 +4,6 @@ pass: 1
 slug: google-shukaie-dyrektora-shchob-zapustyty-reklamu-v-chatboti-gemini
 sources:
   - https://google.com/about/careers/applications/jobs/results/91092632792376006-director
-  - https://androidauthority.com/google-job-listing-gemini-app-ads-3743703
 ---
 # Google шукає директора, щоб запустити рекламу в чатботі Gemini
 
@@ -24,7 +23,7 @@ TBIJ зауважує, що реклама в Gemini може викликати
 
 *Інтерфейс чатбота Gemini. Скриншот: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*
 *Цитати перекладено з англійської.*
-*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*
+*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*
 
 
 <!-- SOURCE-TEXTS -->
@@ -78,6 +77,3 @@ If you have a need that requires accommodation, please let us know by completing
 Google is a global company and, in order to facilitate efficient collaboration and communication globally, English proficiency is a requirement for all roles unless stated otherwise in the job posting.
 To all recruitment agencies: Google does not accept agency resumes. Please do not forward resumes to our jobs alias, Google employees, or any other organization location. Google is not responsible for any fees related to unsolicited resumes.
 Equity is granted exclusively and discretionarily by Alphabet Inc. on the basis of an agreement concluded between you and Alphabet Inc. Alphabet Inc. is your sole contractual partner with respect to equity grants. GSU grants are not guaranteed, are discretionary, are subject to approval by the Alphabet Inc. board of directors or its delegate, the terms of the relevant Alphabet Inc. stock plan, and your grant agreement. They have no impact on statutory payments. Current or past grants do not confer an acquired right.
-
-### Джерело 3: https://androidauthority.com/google-job-listing-gemini-app-ads-3743703
-(текст не отримано: HTTP 403; за потреби перевір вебпошуком)
