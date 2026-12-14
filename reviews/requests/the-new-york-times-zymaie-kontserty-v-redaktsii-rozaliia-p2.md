@@ -4,7 +4,6 @@ pass: 2
 slug: the-new-york-times-zymaie-kontserty-v-redaktsii-rozaliia
 sources:
   - https://consequence.net/2026/12/rosalia-new-york-times-new-live-music-series/
-  - https://www.npr.org/2019/10/01/762030044/the-best-of-the-very-beginning-of-tiny-desk-concerts
   - https://pulitzercenter.org/people/sam-dolnick
   - https://www.sec.gov/Archives/edgar/data/0000071691/000007169126000039/pressrelease9302026.htm
 ---
@@ -70,7 +69,15 @@ The New York Times має 13,76 мільйона передплатників, �
 - The @nytimes X account on 10 Dec 2026 linked this video as the full performance.
 
 
-### Джерело 4: https://consequence.net/2026/12/rosalia-new-york-times-new-live-music-series/
+### Джерело 4: https://www.npr.org/2019/10/01/762030044/the-best-of-the-very-beginning-of-tiny-desk-concerts
+
+(Сторінка віддала HTTP 503. Витяг з пошукової видачі 14.12.2026, не дослівний текст.)
+- Bob Boilen (NPR Music) writes that the very first Tiny Desk concert took place in April 2008, featuring Laura Gibson.
+- The series started after NPR Music's Stephen Thompson and Bob Boilen went to see Laura Gibson at SXSW in 2008.
+Додатково (NPR, 02.10.2023, https://www.npr.org/2023/10/02/1203097429/bob-boilen-the-tiny-desk-mastermind-retires-from-npr-after-35-years): Bob's desk is the Tiny Desk; Boilen with Stephen Thompson started the concerts in 2008; they take place on the fourth floor of NPR headquarters (Washington, D.C.).
+
+
+### Джерело 5: https://consequence.net/2026/12/rosalia-new-york-times-new-live-music-series/
 
 The New York Times is expanding its music coverage with a new live performance series, and Rosal&iacute;a appears set to be the artist kicking things off. Titled “Popcast: Encore,” the new series is scheduled to premiere on Thursday, with the Spanish superstar expected to perform songs from her acclaimed album LUX .
 An extension of the newspaper’s popular music podcast, “Popcast: Encore” will see hosts Jon Caramanica and Joe Coscarelli incorporate live musical performances into their interview format. A teaser shared on social media has pointed to Rosal&iacute;a as the inaugural guest of the series.
@@ -81,9 +88,6 @@ The New York Times ’ fascination with Rosal&iacute;a extends beyond her music.
 The upcoming appearance comes on the heels of another historic achievement for Rosal&iacute;a, who last month became the first woman to win Album of the Year at the Latin Grammys three times . The artist is also heading into the 2027 Grammy Awards with nine nominations , including Album of the Year.
 View this post on Instagram
 Load More
-
-### Джерело 5: https://www.npr.org/2019/10/01/762030044/the-best-of-the-very-beginning-of-tiny-desk-concerts
-(текст не отримано: HTTP 503; за потреби перевір вебпошуком)
 
 ### Джерело 6: https://pulitzercenter.org/people/sam-dolnick
 
