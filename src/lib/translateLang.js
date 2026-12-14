@@ -110,8 +110,19 @@ export const CYRILLIC_RE = /[\u0400-\u04FF]/;
 // Кирилиця допустима лише як коротка цитата (до 3 слів поспіль, напр. „Вперёд, Россия!”).
 const LINK_RE = /\]\(([^)\s]+)/g;
 const CYR_RUN_RE = /[\u0400-\u04FF]+(?:[\s«»„”“"'’.,:;!?()–—-]+[\u0400-\u04FF]+){3,}/;
+// Інфографіка мовами (рішення Андрія Яніцького, 14.12.2026): в українському тексті — українська версія
+// діаграми (файл «…-uk.png»), у всіх інших мовах — англійська («…-en.png»). Автопереклад DE/PL/FR іде
+// з українського тексту, тож після перекладу підставляємо англійські файли.
+const IMG_LANG_RE = /(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp|svg)(?=[)\s])/gi;
+export function localizeInfographics(md) {
+  return String(md || "").replace(/(\]\([^)\s]*?)-uk\.(png|jpe?g|webp|svg)(?=[)\s])/gi, "$1-en.$2");
+}
+const sameInfographic = (md) => String(md || "").replace(IMG_LANG_RE, "$1-uk.$3");
+
 export function translationProblems(sourceBody, body) {
   const problems = [];
+  sourceBody = sameInfographic(sourceBody);
+  body = sameInfographic(body);
   const have = new Set([...String(body || "").matchAll(LINK_RE)].map((m) => m[1]));
   const lost = [...String(sourceBody || "").matchAll(LINK_RE)].map((m) => m[1]).filter((u) => !have.has(u));
   if (lost.length) problems.push(`links lost: ${lost.slice(0, 5).join(", ")}`);
@@ -325,6 +336,7 @@ export async function runTranslation(env, lang, { projects = false, articles = f
       const table = kind === "project" ? "projects" : "articles";
       try {
         const tr = await translateTo(env, lang, kind, row);
+        if (tr[`body_md_${lang}`]) tr[`body_md_${lang}`] = localizeInfographics(tr[`body_md_${lang}`]);
         if (kind === "article") {
           const problems = translationProblems(row.body_md, tr[`body_md_${lang}`]);
           if (problems.length) throw new Error(`Translation rejected: ${problems.join("; ")}`);
