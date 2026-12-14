@@ -1,0 +1,64 @@
+{
+  "slug": "mykola-davydiuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Микола Давидюк",
+    "en": "Mykola Davydiuk"
+  },
+  "sort": {
+    "uk": "Давидюк Микола",
+    "en": "Davydiuk Mykola"
+  },
+  "aliases": [
+    "Давидюк"
+  ],
+  "role": {
+    "uk": "політолог, директор аналітичного центру «Політика», автор YouTube-каналу",
+    "en": "political scientist, director of the Polityka think tank, YouTube author"
+  },
+  "summary": {
+    "uk": "Український політолог, кандидат політичних наук, директор аналітичного центру «Політика» і автор популярного YouTube-каналу про політику.",
+    "en": "Ukrainian political scientist with a PhD, director of the Polityka think tank and author of a popular YouTube channel about politics."
+  },
+  "bio": {
+    "uk": "Микола Давидюк — український політолог, кандидат політичних наук. Навчався в Київському педагогічному університеті імені Драгоманова, стажувався в Гарвардській школі державного управління імені Кеннеді. Очолює аналітичний центр «Політика», заснував «Форум нових політичних лідерів», ініціював кампанію бойкоту російського ринку.\n\nАвтор книжок «Як працює путінська пропаганда» і «Як зробити Україну успішною». Веде популярний YouTube-канал про політику; 2024 року журнал «Фокус» включив його до топ-50 блогерів України. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року його канал зібрав 133,5 мільйона переглядів і був четвертим серед інформаційних блогерів.",
+    "en": "Mykola Davydiuk is a Ukrainian political scientist with a PhD. He studied at the Drahomanov Pedagogical University in Kyiv and was a visiting fellow at Harvard's Kennedy School of Government. He heads the Polityka think tank, founded the New Political Leaders Forum and initiated the campaign to boycott the Russian market.\n\nHe is the author of the books How Putin's Propaganda Works and How to Make Ukraine Successful. He runs a popular YouTube channel about politics; in 2024 the magazine Fokus named him among Ukraine's top 50 bloggers. According to the Tyshchuk Digital HUB agency, his channel drew 133.5 million views in January–August 2026, fourth among news and politics bloggers."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директор аналітичного центру «Політика»"
+    ],
+    [
+      "Книжки",
+      "«Як працює путінська пропаганда», «Як зробити Україну успішною»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Davydiuk"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ibidem: Mykola Davydiuk",
+      "url": "https://www.ibidem.eu/Mykola-Davydiuk.html"
+    },
+    {
+      "title": "24 канал: Микола Давидюк",
+      "url": "https://24tv.ua/mikola-davidyuk_tag9861/"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.ibidem.eu/Mykola-Davydiuk.html",
+    "quote": "Mykola Davydiuk studied at the Drahomanov Pedagogical University of Kyiv and holds a PhD in political science."
+  }
+}

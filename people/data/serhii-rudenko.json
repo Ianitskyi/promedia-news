@@ -1,0 +1,58 @@
+{
+  "slug": "serhii-rudenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Сергій Руденко",
+    "en": "Serhii Rudenko"
+  },
+  "sort": {
+    "uk": "Руденко Сергій",
+    "en": "Rudenko Serhii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, публіцист, автор книжки «Зеленський без гриму», YouTube-блогер",
+    "en": "journalist, author of Zelensky Without Make-Up, YouTube blogger"
+  },
+  "summary": {
+    "uk": "Український журналіст і письменник, співзасновник книжкового порталу «Буквоїд», автор книжок про українську політику. З 2021 року веде власний YouTube-канал.",
+    "en": "Ukrainian journalist and writer, co-founder of the book portal Bukvoid and author of books on Ukrainian politics. Has run his own YouTube channel since 2021."
+  },
+  "bio": {
+    "uk": "Сергій Руденко — український журналіст і письменник, народився 1970 року на Сумщині, вивчав журналістику в Київському університеті. Працював у газетах і на радіо, у 1996–2002 роках був кореспондентом Радіо Свобода, потім головним редактором кількох видань, зокрема телеканалу TVi; з 2015 року — ведучий і головний редактор сайту «Еспресо». Писав колонки для Deutsche Welle. 2008 року з партнерами заснував книжковий портал «Буквоїд».\n\nАвтор книжок про українську політику, серед них «Зеленський без гриму» (2021) і «Бій за Київ» (2022). З 2021 року веде власний YouTube-канал. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал зібрав 53,8 мільйона переглядів — майже вп'ятеро більше, ніж роком раніше, здебільшого завдяки Shorts.",
+    "en": "Serhii Rudenko is a Ukrainian journalist and writer, born in 1970 in Sumy oblast, who studied journalism at Kyiv University. He worked for newspapers and radio, was a Radio Liberty correspondent in 1996–2002 and then editor-in-chief of several outlets, including the TV channel TVi; from 2015 he presented on Espreso TV and edited its website. He has written columns for Deutsche Welle. In 2008 he co-founded the book portal Bukvoid.\n\nHe is the author of books on Ukrainian politics, including Zelensky Without Make-Up (2021) and Battle for Kyiv (2022). He has run his own YouTube channel since 2021. According to the Tyshchuk Digital HUB agency, the channel drew 53.8 million views in January–August 2026, almost five times more than a year earlier, largely thanks to Shorts."
+  },
+  "facts": [
+    [
+      "Книжки",
+      "«Зеленський без гриму», «Бій за Київ»"
+    ],
+    [
+      "Проєкт",
+      "книжковий портал «Буквоїд»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Rudenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Сайт Сергія Руденка: профіль",
+      "url": "https://rudenko.kiev.ua/persons/rudenko-serhii-profile"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://rudenko.kiev.ua/persons/rudenko-serhii-profile",
+    "quote": "Since 2021, Serhii Rudenko has been leading his own channel on Youtube"
+  }
+}

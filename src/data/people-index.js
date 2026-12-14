@@ -1743,6 +1743,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vitalii-portnykov",
+    "tag": "Віталій Портников",
+    "aliases": [
+      "Портников",
+      "Vitaly Portnikov"
+    ],
+    "name": {
+      "uk": "Віталій Портников",
+      "en": "Vitalii Portnikov"
+    },
+    "role": {
+      "uk": "журналіст, публіцист, письменник, автор YouTube-каналів",
+      "en": "journalist, columnist, writer, YouTube author"
+    },
+    "summary": {
+      "uk": "Український журналіст, публіцист і письменник, з 1990 року співпрацює з Радіо Свобода. Лауреат Шевченківської премії (2023). Веде україномовний і російськомовний YouTube-канали.",
+      "en": "Ukrainian journalist, columnist and writer who has worked with Radio Liberty since 1990. Shevchenko Prize laureate (2023). Runs a Ukrainian-language and a Russian-language YouTube channel."
+    }
+  },
+  {
     "slug": "vlada-liberova",
     "tag": "Влада Ліберова",
     "aliases": [],
@@ -1829,6 +1849,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Юрист Інституту масової інформації, який коментує медійне законодавство, доступ до публічних реєстрів і тиск на журналістів.",
       "en": "Lawyer at the Institute of Mass Information who comments on media law, access to public registers and pressure on journalists."
+    }
+  },
+  {
+    "slug": "volodymyr-zolkin",
+    "tag": "Володимир Золкін",
+    "aliases": [
+      "Золкін",
+      "Zolkin"
+    ],
+    "name": {
+      "uk": "Володимир Золкін",
+      "en": "Volodymyr Zolkin"
+    },
+    "role": {
+      "uk": "журналіст, блогер, автор інтерв'ю з російськими полоненими",
+      "en": "journalist and blogger known for interviews with Russian prisoners of war"
+    },
+    "summary": {
+      "uk": "Український журналіст і блогер, відомий інтерв'ю з російськими військовополоненими на YouTube з березня 2022 року. У серпні 2026 року мобілізувався до ЗСУ.",
+      "en": "Ukrainian journalist and blogger known for YouTube interviews with Russian prisoners of war since March 2022. Joined the Armed Forces of Ukraine in August 2026."
     }
   },
   {
@@ -5882,6 +5922,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykola-davydiuk",
+    "tag": "Микола Давидюк",
+    "aliases": [
+      "Давидюк"
+    ],
+    "name": {
+      "uk": "Микола Давидюк",
+      "en": "Mykola Davydiuk"
+    },
+    "role": {
+      "uk": "політолог, директор аналітичного центру «Політика», автор YouTube-каналу",
+      "en": "political scientist, director of the Polityka think tank, YouTube author"
+    },
+    "summary": {
+      "uk": "Український політолог, кандидат політичних наук, директор аналітичного центру «Політика» і автор популярного YouTube-каналу про політику.",
+      "en": "Ukrainian political scientist with a PhD, director of the Polityka think tank and author of a popular YouTube channel about politics."
+    }
+  },
+  {
     "slug": "mykola-chernotytskyi",
     "tag": "Микола Чернотицький",
     "aliases": [],
@@ -7051,6 +7110,46 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olena-trybushna",
+    "tag": "Олена Трибушна",
+    "aliases": [
+      "Трибушна"
+    ],
+    "name": {
+      "uk": "Олена Трибушна",
+      "en": "Olena Trybushna"
+    },
+    "role": {
+      "uk": "журналістка, головна редакторка й ведуча YouTube-каналу «Є питання»",
+      "en": "journalist, editor-in-chief and host of the YouTube channel Ye Pytannia"
+    },
+    "summary": {
+      "uk": "Українська журналістка, колишня головна редакторка «24 каналу», головна редакторка й ведуча YouTube-каналу «Є питання».",
+      "en": "Ukrainian journalist, former editor-in-chief of 24 Kanal, editor-in-chief and host of the YouTube channel Ye Pytannia."
+    }
+  },
+  {
+    "slug": "olesia-batsman",
+    "tag": "Олеся Бацман",
+    "aliases": [
+      "Алеся Бацман",
+      "Бацман",
+      "Alesia Batsman"
+    ],
+    "name": {
+      "uk": "Олеся Бацман",
+      "en": "Olesia Batsman"
+    },
+    "role": {
+      "uk": "журналістка, головна редакторка видання «Гордон», авторка YouTube-каналу",
+      "en": "journalist, editor-in-chief of the Gordon outlet, YouTube author"
+    },
+    "summary": {
+      "uk": "Українська журналістка й телеведуча, головна редакторка інтернет-видання «Гордон». Веде власний YouTube-канал «Алеся Бацман».",
+      "en": "Ukrainian journalist and TV presenter, editor-in-chief of the online outlet Gordon. Runs her own YouTube channel, Alesia Batsman."
+    }
+  },
+  {
     "slug": "olesia-bida",
     "tag": "Олеся Біда",
     "aliases": [],
@@ -7871,6 +7970,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roman-tsymbaliuk",
+    "tag": "Роман Цимбалюк",
+    "aliases": [
+      "Цимбалюк"
+    ],
+    "name": {
+      "uk": "Роман Цимбалюк",
+      "en": "Roman Tsymbaliuk"
+    },
+    "role": {
+      "uk": "журналіст, кореспондент УНІАН, автор YouTube-каналу",
+      "en": "journalist, UNIAN correspondent, YouTube author"
+    },
+    "summary": {
+      "uk": "Український журналіст, власний кореспондент агентства УНІАН у Росії, автор публіцистичного YouTube-каналу. На початку 2022 року виїхав із Росії через загрозу безпеці.",
+      "en": "Ukrainian journalist, UNIAN's correspondent in Russia and author of a YouTube commentary channel. In early 2022 he left Russia citing a threat to his safety."
+    }
+  },
+  {
     "slug": "roman-shukhevych",
     "tag": "Роман Шухевич",
     "aliases": [],
@@ -8227,6 +8345,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "serhii-rudenko",
+    "tag": "Сергій Руденко",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Руденко",
+      "en": "Serhii Rudenko"
+    },
+    "role": {
+      "uk": "журналіст, публіцист, автор книжки «Зеленський без гриму», YouTube-блогер",
+      "en": "journalist, author of Zelensky Without Make-Up, YouTube blogger"
+    },
+    "summary": {
+      "uk": "Український журналіст і письменник, співзасновник книжкового порталу «Буквоїд», автор книжок про українську політику. З 2021 року веде власний YouTube-канал.",
+      "en": "Ukrainian journalist and writer, co-founder of the book portal Bukvoid and author of books on Ukrainian politics. Has run his own YouTube channel since 2021."
+    }
+  },
+  {
     "slug": "serhii-sydorenko",
     "tag": "Сергій Сидоренко",
     "aliases": [
@@ -8263,6 +8398,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Запорізький журналіст-розслідувач, очолює Запорізький центр розслідувань (ЗЦР).",
       "en": "Zaporizhzhia investigative journalist who heads the Zaporizhzhia Investigations Center (ZIC)."
+    }
+  },
+  {
+    "slug": "serhii-sternenko",
+    "tag": "Сергій Стерненко",
+    "aliases": [
+      "Стерненко",
+      "STERNENKO"
+    ],
+    "name": {
+      "uk": "Сергій Стерненко",
+      "en": "Serhii Sternenko"
+    },
+    "role": {
+      "uk": "громадський діяч, волонтер, автор YouTube-каналу STERNENKO",
+      "en": "civic activist, volunteer, author of the STERNENKO YouTube channel"
+    },
+    "summary": {
+      "uk": "Український громадський діяч і волонтер, автор YouTube-каналу STERNENKO з понад двома мільйонами підписників. У 2026 році був радником міністра оборони з питань застосування дронів.",
+      "en": "Ukrainian civic activist and volunteer, author of the STERNENKO YouTube channel with over two million subscribers. In 2026 he served as an adviser to the defence minister on the use of drones."
     }
   },
   {
@@ -8729,6 +8884,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній політичний редактор Süddeutsche Zeitung, з 2016 року професор Університету Йоганна Гутенберга в Майнці.",
       "en": "Former political editor at Süddeutsche Zeitung; professor at Johannes Gutenberg University Mainz since 2016."
+    }
+  },
+  {
+    "slug": "taras-berezovets",
+    "tag": "Тарас Березовець",
+    "aliases": [
+      "Березовець"
+    ],
+    "name": {
+      "uk": "Тарас Березовець",
+      "en": "Taras Berezovets"
+    },
+    "role": {
+      "uk": "журналіст, політтехнолог, засновник Berta Communications, YouTube-блогер",
+      "en": "journalist, political consultant, founder of Berta Communications, YouTube blogger"
+    },
+    "summary": {
+      "uk": "Український журналіст і політтехнолог із Керчі, засновник консалтингової компанії Berta Communications і проєкту «Вільний Крим». Веде YouTube-канал.",
+      "en": "Ukrainian journalist and political consultant from Kerch, founder of the consultancy Berta Communications and the Free Crimea project. Runs a YouTube channel."
     }
   },
   {

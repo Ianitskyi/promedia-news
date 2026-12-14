@@ -1,0 +1,60 @@
+{
+  "slug": "olena-trybushna",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Олена Трибушна",
+    "en": "Olena Trybushna"
+  },
+  "sort": {
+    "uk": "Трибушна Олена",
+    "en": "Trybushna Olena"
+  },
+  "aliases": [
+    "Трибушна"
+  ],
+  "role": {
+    "uk": "журналістка, головна редакторка й ведуча YouTube-каналу «Є питання»",
+    "en": "journalist, editor-in-chief and host of the YouTube channel Ye Pytannia"
+  },
+  "summary": {
+    "uk": "Українська журналістка, колишня головна редакторка «24 каналу», головна редакторка й ведуча YouTube-каналу «Є питання».",
+    "en": "Ukrainian journalist, former editor-in-chief of 24 Kanal, editor-in-chief and host of the YouTube channel Ye Pytannia."
+  },
+  "bio": {
+    "uk": "Олена Трибушна — українська журналістка. Була головною редакторкою «24 каналу»; на початку 2021 року очолила інформаційне мовлення телеканалу для окупованих територій, пояснивши, що його мета — повернути мешканцям окупованих територій українське телебачення. Співпрацювала з NV, де записувала інтерв'ю з політиками.\n\nНині — головна редакторка й ведуча YouTube-каналу «Є питання». За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал зібрав 42,3 мільйона переглядів — на 43% більше, ніж роком раніше.",
+    "en": "Olena Trybushna is a Ukrainian journalist. She was editor-in-chief of 24 Kanal; in early 2021 she took charge of news broadcasting at a TV channel for the occupied territories, saying its aim was to bring Ukrainian television back to their residents. She has worked with NV, recording interviews with politicians.\n\nShe is now editor-in-chief and host of the YouTube channel Ye Pytannia. According to the Tyshchuk Digital HUB agency, the channel drew 42.3 million views in January–August 2026, 43% more than a year earlier."
+  },
+  "facts": [
+    [
+      "Посада",
+      "головна редакторка YouTube-каналу «Є питання»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Trybushna"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NV: Олена Трибушна",
+      "url": "https://nv.ua/ukr/journalist_author/author2000046.html"
+    },
+    {
+      "title": "24 канал: Канал для окупованих територій розповідатиме, куди рухається Україна, — Трибушна",
+      "url": "https://24tv.ua/kanal_dlya_okupovanih_teritoriy_rozpovidatime_kudi_ruhayetsya_ukrayina__tribushna_n1258655/amp"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://24tv.ua/kanal_dlya_okupovanih_teritoriy_rozpovidatime_kudi_ruhayetsya_ukrayina__tribushna_n1258655/amp",
+    "quote": "ексголовна редакторка 24 каналу Олена Трибушна розповіла про свої завдання на новій посаді"
+  }
+}

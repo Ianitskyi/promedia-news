@@ -1,0 +1,66 @@
+{
+  "slug": "olesia-batsman",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Олеся Бацман",
+    "en": "Olesia Batsman"
+  },
+  "sort": {
+    "uk": "Бацман Олеся",
+    "en": "Batsman Olesia"
+  },
+  "aliases": [
+    "Алеся Бацман",
+    "Бацман",
+    "Alesia Batsman"
+  ],
+  "role": {
+    "uk": "журналістка, головна редакторка видання «Гордон», авторка YouTube-каналу",
+    "en": "journalist, editor-in-chief of the Gordon outlet, YouTube author"
+  },
+  "summary": {
+    "uk": "Українська журналістка й телеведуча, головна редакторка інтернет-видання «Гордон». Веде власний YouTube-канал «Алеся Бацман».",
+    "en": "Ukrainian journalist and TV presenter, editor-in-chief of the online outlet Gordon. Runs her own YouTube channel, Alesia Batsman."
+  },
+  "bio": {
+    "uk": "Олеся Бацман — українська журналістка й телеведуча, народилася 1984 року в Харкові, закінчила факультет журналістики Харківського університету імені Каразіна. Працювала в харківських медіа, згодом — редакторкою програм Савіка Шустера. З 2013 року — головна редакторка інтернет-видання «Гордон». Вела програми на телеканалі «112 Україна», у травні 2019 року пішла з нього.\n\nВідтоді розвиває власний YouTube-канал, який у січні 2021 року отримав «Срібну кнопку». У січні 2022 року разом із Дмитром Гордоном запустила на YouTube ток-шоу «Гордон». За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал «Алеся Бацман» зібрав 38,9 мільйона переглядів — на 90% більше, ніж роком раніше.",
+    "en": "Olesia Batsman is a Ukrainian journalist and TV presenter, born in 1984 in Kharkiv, who graduated in journalism from Karazin Kharkiv University. She worked for Kharkiv media and later edited Savik Shuster's programmes. Since 2013 she has been editor-in-chief of the online outlet Gordon. She hosted programmes on the 112 Ukraine channel and left it in May 2019.\n\nSince then she has developed her own YouTube channel, which received the Silver Button in January 2021. In January 2022 she and Dmytro Gordon launched the YouTube talk show Gordon. According to the Tyshchuk Digital HUB agency, her channel Alesia Batsman drew 38.9 million views in January–August 2026, 90% more than a year earlier."
+  },
+  "facts": [
+    [
+      "Посада",
+      "головна редакторка видання «Гордон»"
+    ],
+    [
+      "Канал",
+      "«Алеся Бацман» (YouTube)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Batsman"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Fraza: Олеся Бацман, біографія",
+      "url": "https://fraza.ua/olesya-baczman-biografiya-ta-czikavi-fakty-pro-zhurnalistku/"
+    },
+    {
+      "title": "Гордон: Бацман розповіла, чи розвиватиме кар'єру співачки, 23.10.2026",
+      "url": "https://gordonua.com/section-bulvar/newsamp-dima-kazhe-ty-chytala-komenty-pidy-pochytay-batsman-rozpovila-chy-bude-rozvyvaty-karyeru-spivachky-23-10-2026.html"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://fraza.ua/olesya-baczman-biografiya-ta-czikavi-fakty-pro-zhurnalistku/",
+    "quote": "Олеся Бацман — українська журналістка, телеведуча та головна редакторка інтернет-видання «ГОРДОН»."
+  }
+}

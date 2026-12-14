@@ -1,0 +1,65 @@
+{
+  "slug": "volodymyr-zolkin",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Володимир Золкін",
+    "en": "Volodymyr Zolkin"
+  },
+  "sort": {
+    "uk": "Золкін Володимир",
+    "en": "Zolkin Volodymyr"
+  },
+  "aliases": [
+    "Золкін",
+    "Zolkin"
+  ],
+  "role": {
+    "uk": "журналіст, блогер, автор інтерв'ю з російськими полоненими",
+    "en": "journalist and blogger known for interviews with Russian prisoners of war"
+  },
+  "summary": {
+    "uk": "Український журналіст і блогер, відомий інтерв'ю з російськими військовополоненими на YouTube з березня 2022 року. У серпні 2026 року мобілізувався до ЗСУ.",
+    "en": "Ukrainian journalist and blogger known for YouTube interviews with Russian prisoners of war since March 2022. Joined the Armed Forces of Ukraine in August 2026."
+  },
+  "bio": {
+    "uk": "Володимир Золкін — український журналіст і блогер, народився 1981 року в Києві. Став відомим після початку повномасштабного вторгнення: з 18 березня 2022 року публікує на своєму YouTube-каналі інтерв'ю з російськими військовополоненими, яким дають зателефонувати рідним. Через цю роботу регулярно отримує погрози від росіян.\n\nУ серпні 2026 року пан Володимир повідомив, що мобілізувався до Збройних сил України. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року його канал Volodymyr Zolkin зібрав 39,6 мільйона переглядів — на 60% менше, ніж роком раніше.",
+    "en": "Volodymyr Zolkin is a Ukrainian journalist and blogger, born in 1981 in Kyiv. He became known after the full-scale invasion: since 18 March 2022 he has published YouTube interviews with Russian prisoners of war, who are allowed to call their families. He regularly receives threats from Russians over this work.\n\nIn August 2026 he announced that he had joined the Armed Forces of Ukraine. According to the Tyshchuk Digital HUB agency, his channel Volodymyr Zolkin drew 39.6 million views in January–August 2026, 60% fewer than a year earlier."
+  },
+  "facts": [
+    [
+      "Канал",
+      "Volodymyr Zolkin (YouTube)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Zolkin"
+    ]
+  },
+  "sources": [
+    {
+      "title": "ТСН: Відомий український блогер мобілізувався до ЗСУ",
+      "url": "https://tsn.ua/ukrayina/vidomyy-ukrayinskyy-bloher-iakyy-brav-interviu-v-rosiyskykh-polonenykh-mobilizuvavsia-do-zsu-3150113.html"
+    },
+    {
+      "title": "Слово і діло: Блогер Золкін повідомив, що мобілізувався до лав ЗСУ, 17.08.2026",
+      "url": "https://www.slovoidilo.ua/2026/08/17/novyna/bezpeka/bloher-zolkin-povidomyv-mobilizuvavsya-lav-zsu"
+    },
+    {
+      "title": "УНІАН: Золкін розповів, як змінилися погрози росіян",
+      "url": "https://www.unian.ua/war/zolkin-yakiy-zapisuye-interv-yu-z-polonenimi-rozpoviv-yak-zminilisya-pogrozi-rosiyan-12849495.html"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://tsn.ua/ukrayina/vidomyy-ukrayinskyy-bloher-iakyy-brav-interviu-v-rosiyskykh-polonenykh-mobilizuvavsia-do-zsu-3150113.html",
+    "quote": "Блогер та журналіст Володимир Золкін став популярним завдяки інтерв’ю із російськими полоненими."
+  }
+}
