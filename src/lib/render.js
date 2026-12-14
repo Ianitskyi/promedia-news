@@ -2341,7 +2341,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const coverImg = coverUrl
     ? (coverVideo
       ? `<span class="pm-live-frame pm-live-frame--article pm-video-frame${liveClasses(coverMeta)}">${loopVideoTag({ src: coverVideo, poster: coverUrl, className: "article-cover", style: articleFocalStyle(article, lang, "desktop"), label: coverAlt, lang })}${animatedBadge(coverMeta, lang)}</span>`
-      : liveFrame(coverMeta, `<img class="article-cover" fetchpriority="high" loading="eager" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
+      : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" fetchpriority="high" loading="eager" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
     : "";
   const coverFramed = coverImg && seriesFrameClass(tags) ? `<span class="pm-xmas-frame pm-xmas-frame--article">${coverImg}</span>` : coverImg;
   const cover = coverImg && coverCaptionText
