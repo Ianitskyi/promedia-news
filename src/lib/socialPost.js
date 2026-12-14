@@ -17,7 +17,12 @@ import { articleUrl, pickImage } from "./threads.js";
 import { isSocialQuietTime } from "./quietHours.js";
 
 const QUIET_MS = 2 * 60 * 60 * 1000;
-const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000;
+// Новини, старші за добу, не постимо: після будь-якого збою мережа не «наздоганяє»
+// пропущене потоком старих новин (рішення 15.12.2026).
+const MAX_AGE_MS = 24 * 60 * 60 * 1000;
+// Після простою мережа продовжує лише з новин, опублікованих після цього моменту.
+// Bluesky мовчав 10–14.12.2026 через стерту змінну BLUESKY_HANDLE.
+export const RESUME_FROM = { bluesky: "2026-12-14T23:00:00Z" };
 const MAX_ATTEMPTS = 3;
 const BSKY = "https://bsky.social/xrpc";
 const BSKY_IMAGE_LIMIT = 976 * 1024;
@@ -307,7 +312,8 @@ async function runNetwork(net, env, now, fetchImpl) {
     return { started: nowIso };
   }
   const quietIso = new Date(now - QUIET_MS).toISOString();
-  const minPublished = new Date(Math.max(new Date(startAt), now - MAX_AGE_MS)).toISOString();
+  const resume = RESUME_FROM[net.name] ? new Date(RESUME_FROM[net.name]) : 0;
+  const minPublished = new Date(Math.max(new Date(startAt), resume, now - MAX_AGE_MS)).toISOString();
   const article = await db.prepare(
     `SELECT a.* FROM articles a
      WHERE a.status = 'published' AND a.deleted_at IS NULL
