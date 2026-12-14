@@ -5367,6 +5367,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "subsub",
+    "tag": "SubSub",
+    "aliases": [],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "SubSub",
+      "en": "SubSub"
+    },
+    "type": {
+      "uk": "київська компанія-партнер YouTube, сервіси для авторів і аналітика ринку YouTube",
+      "en": "Kyiv-based YouTube partner company offering creator services and YouTube market analytics"
+    },
+    "summary": {
+      "uk": "Київська компанія, сертифікований партнер YouTube, яка з 2013 року допомагає авторам розвивати й монетизувати канали. Її сервіс SubSub Analytics відстежує ринок YouTube.",
+      "en": "Kyiv-based company and certified YouTube partner that has helped creators grow and monetise their channels since 2013. Its SubSub Analytics service monitors the YouTube market."
+    }
+  },
+  {
     "slug": "surplus",
     "tag": "Surplus",
     "aliases": [],

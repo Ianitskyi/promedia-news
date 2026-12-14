@@ -1,0 +1,42 @@
+{
+  "slug": "subsub",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "group",
+  "name": {
+    "uk": "SubSub",
+    "en": "SubSub"
+  },
+  "sort": {
+    "uk": "SubSub",
+    "en": "SubSub"
+  },
+  "match": [
+    "SubSub"
+  ],
+  "type": {
+    "uk": "київська компанія-партнер YouTube, сервіси для авторів і аналітика ринку YouTube",
+    "en": "Kyiv-based YouTube partner company offering creator services and YouTube market analytics"
+  },
+  "summary": {
+    "uk": "Київська компанія, сертифікований партнер YouTube, яка з 2013 року допомагає авторам розвивати й монетизувати канали. Її сервіс SubSub Analytics відстежує ринок YouTube.",
+    "en": "Kyiv-based company and certified YouTube partner that has helped creators grow and monetise their channels since 2013. Its SubSub Analytics service monitors the YouTube market."
+  },
+  "bio": {
+    "uk": "SubSub — київська компанія, яка працює з авторами YouTube з 2013 року: пропонує цифрові продукти, експертні послуги й власну партнерську мережу для монетизації контенту. Компанія називає себе офіційним сертифікованим партнером YouTube.\n\nСеред її продуктів — SubSub Analytics, сервіс моніторингу YouTube-ринку: він показує дані не лише власного каналу, а й конкурентів і цілих ніш. На ці дані спираються огляди ринку, зокрема новинного YouTube в Україні, які публікує сама компанія, і рейтинг інформаційних блогерів агенції Tyshchuk Digital HUB."
+  },
+  "facts": [
+    ["Місто", "Київ"],
+    ["Працює з", "2013 року"],
+    ["Продукти", "SubSub Analytics, партнерська мережа SubSub Network"]
+  ],
+  "website": "https://subsub.io/uk",
+  "sources": [
+    {"title": "SubSub: про компанію", "url": "https://subsub.io/about-us"},
+    {"title": "YouTube Services Directory: SubSub", "url": "https://servicesdirectory.withyoutube.com/directory/subsub"},
+    {"title": "SubSub Analytics", "url": "https://subsub.io/uk/analytics"},
+    {"title": "SubSub: новинний YouTube України, розбір ринку за 2 квартал 2026", "url": "https://www.subsub.io/uk/blog/novinniy-youtube-ukrayini-povniy-rozbir-rinku-za-2-kvartal-2026"},
+    {"title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році", "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"}
+  ],
+  "updated": "2026-12-14"
+}
