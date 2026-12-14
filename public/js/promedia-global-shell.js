@@ -140,9 +140,9 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-mobile-panel .pm-global-mobile-socials a{display:grid;place-items:center;width:36px;height:36px;padding:0;color:var(--pm-shell-ink)}
 .pm-global-mobile-socials svg{width:19px;height:19px;fill:currentColor}
 .pm-brief-bar{display:flex;align-items:center;gap:12px;min-height:38px;padding:5px clamp(18px,4vw,64px);background:var(--pm-shell-ink);color:#fff;font:500 13px/1.3 Montserrat,Arial,sans-serif;box-sizing:border-box}
-.pm-brief-bar__play{flex:0 0 auto;display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:50%;background:var(--pm-shell-accent);color:var(--pm-shell-ink);font-size:11px;cursor:pointer}
+.pm-brief-bar__play{flex:0 0 auto;display:grid;place-items:center;width:28px;height:28px;padding:0;border:0;border-radius:4px;background:none;color:var(--pm-shell-accent);cursor:pointer}
+.pm-brief-bar__play svg{width:16px;height:16px;fill:currentColor;display:block}
 .pm-brief-bar__play[hidden]{display:none}.pm-brief-bar__play:focus-visible{outline:2px solid #fff;outline-offset:2px}
-.pm-brief-bar.is-playing .pm-brief-bar__play{background:#fff}
 .pm-brief-bar__name{font-weight:800;letter-spacing:.06em}
 .pm-brief-bar__text{color:#d9d8f2}
 .pm-brief-bar__meta{color:#b9b8dd;font-variant-numeric:tabular-nums;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;min-width:0}
@@ -220,12 +220,17 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
       if(lang==="uk"&&location.hostname!=="brief.promedia.report"&&typeof this.after==="function"&&!document.querySelector(".pm-brief-bar")){
         const bar=document.createElement("aside");
         bar.className="pm-brief-bar";bar.setAttribute("aria-label","BRIEF — аудіовипуск новин");
-        bar.innerHTML=`<button type="button" class="pm-brief-bar__play" aria-label="Слухати BRIEF" hidden>▶</button><span class="pm-brief-bar__name">BRIEF</span><span class="pm-brief-bar__text">Головні новини — послухати за 5 хвилин</span><span class="pm-brief-bar__meta"></span><a href="https://brief.promedia.report/"><span class="pm-brief-bar__long">Текст і джерела</span><span class="pm-brief-bar__short">Джерела</span> →</a>`;
+        bar.innerHTML=`<button type="button" class="pm-brief-bar__play" aria-label="Слухати BRIEF" hidden>${BRIEF_ICON.play}</button><span class="pm-brief-bar__name">BRIEF</span><span class="pm-brief-bar__text">Головні новини — послухати за 5 хвилин</span><span class="pm-brief-bar__meta"></span><a href="https://brief.promedia.report/"><span class="pm-brief-bar__long">Текст і джерела</span><span class="pm-brief-bar__short">Джерела</span> →</a>`;
         this.after(bar);
         briefBar(bar);
       }
     }
   }
+  // Plain orange triangle / pause bars, no circle (owner, 15.12.2026: «акуратніше»).
+  const BRIEF_ICON={
+    play:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5v13l11-6.5z"/></svg>',
+    pause:'<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 1.5h3.5v13H3zM9.5 1.5H13v13H9.5z"/></svg>'
+  };
   // The latest BRIEF edition plays right on the page; without it the bar stays a plain link.
   function briefBar(bar){
     const BRIEF="https://brief.promedia.report/";
@@ -246,7 +251,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
         const rest=document.createTextNode("");meta.append(label,rest);
         const audio=new Audio(BRIEF+d.audio);audio.preload="none";
         const show=()=>{rest.nodeValue=day+" · "+(audio.currentTime>0?fmt(audio.currentTime)+" / ":"")+fmt(audio.duration||d.duration_sec)};
-        const state=()=>{const on=!audio.paused;btn.textContent=on?"❚❚":"▶";btn.setAttribute("aria-label",on?"Пауза":"Слухати BRIEF");bar.classList.toggle("is-playing",on);show()};
+        const state=()=>{const on=!audio.paused;btn.innerHTML=on?BRIEF_ICON.pause:BRIEF_ICON.play;btn.setAttribute("aria-label",on?"Пауза":"Слухати BRIEF");bar.classList.toggle("is-playing",on);show()};
         // Listening statistics (owner, 2026-11-17): started, half, to the end — once per page view,
         // in the network's Google Analytics; nothing is sent after "Вимкнути аналітику".
         const sent={};
