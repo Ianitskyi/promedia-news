@@ -1,0 +1,62 @@
+{
+  "slug": "wirtschaftswoche",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "magazine",
+  "name": {
+    "uk": "WirtschaftsWoche",
+    "en": "WirtschaftsWoche"
+  },
+  "sort": {
+    "uk": "WirtschaftsWoche",
+    "en": "WirtschaftsWoche"
+  },
+  "aliases": [
+    "Wirtschaftswoche",
+    "WiWo"
+  ],
+  "type": {
+    "uk": "німецький діловий тижневик",
+    "en": "German business weekly"
+  },
+  "summary": {
+    "uk": "Німецький діловий тижневик із Дюссельдорфа, що веде історію з 1926 року; належить Handelsblatt Media Group.",
+    "en": "German business weekly from Düsseldorf, tracing its history to 1926; owned by Handelsblatt Media Group."
+  },
+  "bio": {
+    "uk": "WirtschaftsWoche — німецький тижневий журнал про економіку й бізнес з редакцією в Дюссельдорфі. Він веде історію від журналу Der deutsche Volkswirt, заснованого 1926 року. Видавець — Handelsblatt Media Group, яка видає й газету Handelsblatt.\n\nЗасновник лівого економічного журналу Surplus Лукас Шолле називає Handelsblatt і WirtschaftsWoche провідними діловими виданнями Німеччини, яким до Surplus не було лівої альтернативи."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1926"
+    ],
+    [
+      "Місто",
+      "Дюссельдорф"
+    ],
+    [
+      "Власник",
+      "Handelsblatt Media Group"
+    ]
+  ],
+  "website": "https://www.wiwo.de",
+  "wiki": [
+    "en:Wirtschaftswoche"
+  ],
+  "sources": [
+    {
+      "title": "eurotopics: Wirtschaftswoche",
+      "url": "https://eurotopics.net/en/148864/wirtschaftswoche"
+    },
+    {
+      "title": "DvH Medien: прес-реліз про керівництво (Handelsblatt Media Group)",
+      "url": "https://handelsblattgroup.com/wp-content/uploads/2024/04/2024-04-29-PM-DvHM-richtet-Fuehrung-neu-aus.pdf"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14"
+}

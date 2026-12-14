@@ -1,0 +1,63 @@
+{
+  "slug": "mariana-mazzucato",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "expert",
+  "name": {
+    "uk": "Маріана Мадзукато",
+    "en": "Mariana Mazzucato"
+  },
+  "sort": {
+    "uk": "Мадзукато Маріана",
+    "en": "Mazzucato Mariana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "економістка, професорка Університетського коледжу Лондона, колумністка Surplus",
+    "en": "economist, University College London professor, Surplus columnist"
+  },
+  "summary": {
+    "uk": "Економістка, професорка економіки інновацій і суспільної цінності в Університетському коледжі Лондона; писатиме колонки для англомовного Surplus.",
+    "en": "Economist, professor in the economics of innovation and public value at UCL; will write columns for the English-language Surplus."
+  },
+  "bio": {
+    "uk": "Маріана Мадзукато — економістка, професорка економіки інновацій і суспільної цінності в Університетському коледжі Лондона, засновниця й директорка його Інституту інновацій і суспільного призначення. Авторка книжок The Entrepreneurial State, The Value of Everything, Mission Economy і The Big Con.\n\nУ грудні 2026 року засновник Surplus Лукас Шолле назвав її серед економістів, які регулярно писатимуть колонки для англомовної версії журналу."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професорка Університетського коледжу Лондона"
+    ],
+    [
+      "Медіа",
+      "колумністка Surplus"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Mariana Mazzucato"
+    ],
+    "check": [
+      "Mazzucato"
+    ]
+  },
+  "sources": [
+    {
+      "title": "UCL: Institute Director — Mariana Mazzucato",
+      "url": "https://www.ucl.ac.uk/bartlett/public-purpose/people/institute-director-mariana-mazzucato"
+    },
+    {
+      "title": "Common Dreams: запуск англомовного Surplus",
+      "url": "https://www.commondreams.org/news/adam-tooze-substack"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.ucl.ac.uk/bartlett/public-purpose/people/institute-director-mariana-mazzucato",
+    "quote": "Mariana Mazzucato (PhD) is Professor in the Economics of Innovation and Public Value at UCL"
+  }
+}

@@ -2932,6 +2932,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "joseph-stiglitz",
+    "tag": "Джозеф Стігліц",
+    "aliases": [],
+    "name": {
+      "uk": "Джозеф Стігліц",
+      "en": "Joseph Stiglitz"
+    },
+    "role": {
+      "uk": "американський економіст, нобелівський лауреат, колумніст Surplus",
+      "en": "American economist, Nobel laureate, Surplus columnist"
+    },
+    "summary": {
+      "uk": "Американський економіст, лауреат Нобелівської премії з економіки 2001 року; писатиме колонки для англомовного Surplus.",
+      "en": "American economist, 2001 Nobel laureate in economics; will write columns for the English-language Surplus."
+    }
+  },
+  {
     "slug": "john-burn-murdoch",
     "tag": "Джон Берн-Мердок",
     "aliases": [
@@ -5343,6 +5360,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Заступниця головного редактора LB.ua.",
       "en": "Deputy editor-in-chief of the Ukrainian outlet LB.ua."
+    }
+  },
+  {
+    "slug": "mariana-mazzucato",
+    "tag": "Маріана Мадзукато",
+    "aliases": [],
+    "name": {
+      "uk": "Маріана Мадзукато",
+      "en": "Mariana Mazzucato"
+    },
+    "role": {
+      "uk": "економістка, професорка Університетського коледжу Лондона, колумністка Surplus",
+      "en": "economist, University College London professor, Surplus columnist"
+    },
+    "summary": {
+      "uk": "Економістка, професорка економіки інновацій і суспільної цінності в Університетському коледжі Лондона; писатиме колонки для англомовного Surplus.",
+      "en": "Economist, professor in the economics of innovation and public value at UCL; will write columns for the English-language Surplus."
     }
   },
   {
@@ -8973,6 +9007,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співавтор «Елементів журналістики», дев'ять років очолював Американський інститут преси, нині викладає в Мерілендському університеті.",
       "en": "Co-author of The Elements of Journalism; led the American Press Institute for nine years and now teaches at the University of Maryland."
+    }
+  },
+  {
+    "slug": "thomas-piketty",
+    "tag": "Тома Пікетті",
+    "aliases": [],
+    "name": {
+      "uk": "Тома Пікетті",
+      "en": "Thomas Piketty"
+    },
+    "role": {
+      "uk": "французький економіст, дослідник нерівності, колумніст Surplus",
+      "en": "French economist who studies inequality, Surplus columnist"
+    },
+    "summary": {
+      "uk": "Французький економіст, автор книжки «Капітал у XXI столітті»; писатиме колонки для англомовного Surplus.",
+      "en": "French economist, author of Capital in the Twenty-First Century; will write columns for the English-language Surplus."
     }
   },
   {
