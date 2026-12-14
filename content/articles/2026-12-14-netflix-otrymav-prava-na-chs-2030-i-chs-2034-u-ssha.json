@@ -6,6 +6,8 @@
   "tags": [
     "Новини",
     "Netflix",
+    "Fox Sports",
+    "Amazon Prime Video",
     "стримінг",
     "США"
   ],
@@ -22,7 +24,7 @@
   "relatedMediaIds": [],
   "isImportant": false,
   "cardStyle": "image",
-  "revision": "2026-12-14-v5-lead",
+  "revision": "2026-12-14-v6-brands",
   "decision": "Andrii Ianitskyi",
   "publishAt": "2026-12-14T21:55:00+02:00",
   "approvedBy": {
