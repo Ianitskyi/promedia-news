@@ -340,7 +340,7 @@ d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
 const APPLIED_REVISIONS = new Set(d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_revision:%'").map(r => r.name));
 const COMMIT = process.env.GITHUB_SHA || (() => { try { return execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(); } catch { return ''; } })();
 const awaitingApproval = [];
-const previewUrl = (a, f) => `${SITE}/admin/preview/${a.slug}?f=${encodeURIComponent(f)}&c=${COMMIT}`;
+const previewUrl = (a, f) => `${SITE}/admin/preview/${String(f).replace(/\.json$/, '')}/${COMMIT}`;
 
 async function approvalFingerprints(a) {
   const local = localCoverPath(a);

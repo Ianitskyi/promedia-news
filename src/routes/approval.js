@@ -1,6 +1,7 @@
 // Сторінка попереднього перегляду новини й кнопки «Погодити» / «Правки» (handoff 61, 02.12.2026).
 //
-//   GET  /admin/preview/<slug>?f=<файл.json>&c=<коміт>  — вигляд майбутньої новини + панель погодження
+//   GET  /admin/preview/<файл без .json>/<коміт>  — вигляд майбутньої новини (з 14.12.2026, без «?» і «&»:
+//        Андрієві в чаті посилання з «&» обрізалися). Старий вигляд /admin/preview/<slug>?f=<файл.json>&c=<коміт> теж працює.
 //                                                       (лише з логіном адмінки; інакше — форма входу).
 //   POST /api/admin/approvals                          — «Погодити» або «Правки» (лише роль admin).
 //   GET  /api/approvals/status?slug=&fp=&loose=        — для скрипта публікації: чи погоджено цей зміст.
@@ -304,11 +305,20 @@ const LOAD_ERRORS = {
 // сама зверстана сторінка-перегляд лишається. Щоб повернути панель — true (і APPROVAL_BUTTON_REQUIRED у publish-скрипті).
 const SHOW_APPROVAL_PANEL = false;
 
-async function previewPage(request, env, url, slug) {
+async function previewPage(request, env, url, slugArg, pathFile = "", pathCommit = "") {
   const user = await getCurrentUser(request, env);
   if (!user) return htmlResponse(loginPage(url.pathname + url.search), 401);
-  const file = url.searchParams.get("f") || "";
-  const commit = url.searchParams.get("c") || "";
+  const file = pathFile || url.searchParams.get("f") || "";
+  const commit = pathCommit || url.searchParams.get("c") || "";
+  let slug = slugArg;
+  if (pathFile) {
+    // Короткий вигляд: slug беремо з самого файлу, а файл має закінчуватися на slug.
+    if (!FILE_RE.test(file) || !COMMIT_RE.test(commit)) return errorPage(LOAD_ERRORS.bad_params, 404);
+    const text = await fetchRaw(commit, `content/articles/${file}`);
+    if (text == null) return errorPage(LOAD_ERRORS.not_found || "not_found", 404);
+    try { slug = String(JSON.parse(text).slug || ""); } catch { return errorPage(LOAD_ERRORS.bad_json || "bad_json", 404); }
+    if (!file.endsWith(`${slug}.json`)) return errorPage(LOAD_ERRORS.slug_mismatch || "slug_mismatch", 404);
+  }
   const draft = await loadDraft(slug, file, commit);
   if (draft.error) return errorPage(LOAD_ERRORS[draft.error] || draft.error, 404);
   const { article, content, fp } = draft;
@@ -455,6 +465,8 @@ async function readyApi(env) {
 }
 
 export async function handleApprovalRoute(request, env, url) {
+  const short = url.pathname.match(/^\/admin\/preview\/([a-z0-9][a-z0-9-]{0,200})\/([0-9a-f]{40})\/?$/);
+  if (short && request.method === "GET") return previewPage(request, env, url, "", `${short[1]}.json`, short[2]);
   const m = url.pathname.match(/^\/admin\/preview\/([a-z0-9-]+)\/?$/);
   if (m && request.method === "GET") return previewPage(request, env, url, m[1]);
   if (url.pathname === "/api/admin/approvals" && request.method === "POST") return saveDecision(request, env);

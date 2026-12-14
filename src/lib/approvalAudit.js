@@ -94,7 +94,7 @@ export async function auditPublished(env, { notify = true } = {}) {
       const list = fields.map(k => `- ${FIELD_LABELS[k] || k}`).join("\n");
       const ok = await sendMail(env, user?.email,
         `Опублікована новина не збігається з погодженою: ${row.title}`,
-        `Новина «${row.title}» на сайті відрізняється від версії, яку ви погодили ${ap.created_at.slice(0, 16).replace("T", " ")} (UTC).\n\nЩо відрізняється:\n${list}\n\nСторінка: ${SITE}/article/${ap.slug}\nПогоджена версія: ${SITE}/admin/preview/${ap.slug}?f=${encodeURIComponent(ap.file)}&c=${ap.commit_sha}\n\nЯкщо ви самі виправили новину в адмінці, нічого робити не треба.`);
+        `Новина «${row.title}» на сайті відрізняється від версії, яку ви погодили ${ap.created_at.slice(0, 16).replace("T", " ")} (UTC).\n\nЩо відрізняється:\n${list}\n\nСторінка: ${SITE}/article/${ap.slug}\nПогоджена версія: ${SITE}/admin/preview/${String(ap.file).replace(/\.json$/, '')}/${ap.commit_sha}\n\nЯкщо ви самі виправили новину в адмінці, нічого робити не треба.`);
       if (ok) {
         await env.DB.prepare("INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (?)").bind(marker).run();
         notified = true;

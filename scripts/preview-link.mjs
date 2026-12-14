@@ -7,7 +7,7 @@
 //   1) лінтер правил без помилок (src/lib/articleLint.js);
 //   2) чи є запис незалежної перевірки (reviews/results/<slug>-pN.json); до погодження її може ще не бути (лише попередження, 07.12.2026); останній прохід не major_fixes;
 //   3) файл (і власна обкладинка) уже в origin/main саме в цьому вигляді — Андрій погоджує версію на коміті.
-// Друкує відбиток і посилання /admin/preview/<slug>?f=…&c=<коміт>.
+// Друкує відбиток і посилання /admin/preview/<файл без .json>/<коміт>.
 import {readFileSync, readdirSync, existsSync} from 'node:fs';
 import {basename, join} from 'node:path';
 import {execFileSync} from 'node:child_process';
@@ -54,4 +54,4 @@ if (local) {
 const fp = await fingerprints(approvalContent(a, coverHash));
 if (bad) { console.log('\nПосилання не видаю: виправте пункти зі ✗.'); process.exit(1); }
 console.log(`\nВідбиток: ${fp.exact}`);
-console.log(`Перегляд: ${SITE}/admin/preview/${a.slug}?f=${encodeURIComponent(file)}&c=${commit}`);
+console.log(`Перегляд: ${SITE}/admin/preview/${file.replace(/\.json$/, '')}/${commit}`);
