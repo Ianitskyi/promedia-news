@@ -91,7 +91,9 @@ INSERT INTO upload_tokens (token_hash, expires_at) VALUES (${q(hash)}, ${q(expir
 }
 const stripHtml = html => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/\s+/g, ' ').trim();
 
-async function commonsInfo(file, width) {
+// fallbackAuthor — лише для файлів без автора на Вікісховищі (старі анонімні фото в суспільному надбанні):
+// "author" у bodyCommons / cover, рядок або {uk, en, crh}. Ліцензію однаково перевіряємо (15.12.2026).
+async function commonsInfo(file, width, fallbackAuthor) {
   const url = 'https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({
     action: 'query', format: 'json', prop: 'imageinfo', titles: 'File:' + file,
     iiprop: 'url|extmetadata|mime', iiurlwidth: String(width || 1600)
@@ -102,9 +104,10 @@ async function commonsInfo(file, width) {
   const info = page?.imageinfo?.[0];
   if (!info) throw Error('Commons file not found: ' + file);
   const meta = info.extmetadata || {};
-  const author = stripHtml(meta.Artist?.value);
   const licence = stripHtml(meta.LicenseShortName?.value);
   const licenceUrl = stripHtml(meta.LicenseUrl?.value);
+  let author = stripHtml(meta.Artist?.value);
+  if (!author && fallbackAuthor && /^Public domain/i.test(licence)) author = fallbackAuthor;
   if (!author) throw Error('Commons file has no author: ' + file);
   if (!/^(CC BY|CC0|Public domain)/i.test(licence) || /NC|ND/.test(licence)) {
     throw Error(`Licence "${licence}" is not allowed for ${file}`);
@@ -168,8 +171,8 @@ async function resolveBodyCommons(a) {
   if (!map || typeof map !== 'object') return;
   for (const [key, spec] of Object.entries(map)) {
     if (!/^[a-z0-9-]+$/.test(key) || !spec?.file) throw Error('Bad bodyCommons entry: ' + key);
-    const credit = await commonsInfo(spec.file, spec.width || 1600);
-    console.log(`Body photo ${key}: ${credit.page} — ${credit.author}, ${credit.licence}`);
+    const credit = await commonsInfo(spec.file, spec.width || 1600, spec.author);
+    console.log(`Body photo ${key}: ${credit.page} — ${typeof credit.author === "object" ? JSON.stringify(credit.author) : credit.author}, ${credit.licence}`);
     let url = null;
     try {
       const img = await fetch(credit.thumb, {headers: {'User-Agent': UA}});
@@ -189,7 +192,10 @@ async function resolveBodyCommons(a) {
     for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
       if (!a[k]) continue;
       a[k] = a[k].split(`⟦COMMONS:${key}⟧`).join(url);
-      for (const t of ['АВТОР', 'AUTHOR', 'MÜELLİF']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(credit.author);
+      const who = typeof credit.author === 'object'
+        ? (credit.author[{bodyMd: 'uk', bodyMdEn: 'en', bodyMdCrh: 'crh', bodyMdDe: 'de', bodyMdPl: 'pl', bodyMdFr: 'fr'}[k]] || credit.author.en || credit.author.uk)
+        : credit.author;
+      for (const t of ['АВТОР', 'AUTHOR', 'MÜELLİF']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(who);
       for (const t of ['ЛІЦЕНЗІЯ', 'LICENCE', 'LİTSENZİYA']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(lic);
     }
   }

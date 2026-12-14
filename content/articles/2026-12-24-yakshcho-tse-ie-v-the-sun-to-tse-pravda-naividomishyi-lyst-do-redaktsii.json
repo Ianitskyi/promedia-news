@@ -14,7 +14,12 @@
     },
     "virginia": {
       "file": "Virginia_O'Hanlon_(ca._1895).jpg",
-      "width": 800
+      "width": 800,
+      "author": {
+        "uk": "невідомий автор",
+        "en": "unknown author",
+        "crh": "belgisiz müellif"
+      }
     }
   },
   "tags": [
