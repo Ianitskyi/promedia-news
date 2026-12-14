@@ -16,6 +16,7 @@
 // а на добу — не більше DAILY_LIMIT нових перевірок.
 
 import { logAiUsage } from "./aiUsage.js";
+import { htmlToText } from "./htmlText.js";
 
 const REPO_RAW = "https://raw.githubusercontent.com/Ianitskyi/promedia-news";
 const RULES_PATH = "docs/EDITORIAL_REVIEW_RULES.md";
@@ -92,6 +93,42 @@ async function fetchRepoFile(commit, path) {
   const text = await res.text();
   if (text.length > MAX_TEXT) throw new Error("text_too_long");
   return text;
+}
+
+
+// Джерела, які скрипт не зміг завантажити з робочого середовища Claude (там мережа відкрита лише
+// для кількох сайтів), Worker довантажує сам — з Cloudflare відкривається майже весь інтернет.
+// Рішення Андрія Яніцького 14.12.2026: «Так, перенось». Ліміти: 12 000 знаків на джерело,
+// увесь запит — не більше MAX_TEXT; сайти, що не пускають ботів, не обходимо.
+const SOURCE_UA = "ProMediaNewsBot/1.0 (+https://promedia.report)";
+const PER_SOURCE = 12_000;
+const MISSING_RE = /### Джерело (\d+): (https?:\/\/\S+)\n\(текст не отримано:[^\n]*\)/g;
+
+async function fetchSourceForReview(url, fetcher) {
+  try {
+    const r = await fetcher(url, { signal: AbortSignal.timeout(15000), headers: { "User-Agent": SOURCE_UA, "Accept-Language": "uk,en;q=0.8" }, redirect: "follow" });
+    if (!r.ok) return null;
+    if (!/html|text\/plain/i.test(r.headers.get("content-type") || "")) return null;
+    const t = htmlToText(await r.text());
+    return t.length < 300 ? null : t;
+  } catch { return null; }
+}
+
+export async function fillMissingSources(text, fetcher = fetch) {
+  const missing = [...text.matchAll(MISSING_RE)].slice(0, 25);
+  if (!missing.length) return { text, filled: 0 };
+  const got = await Promise.all(missing.map(m => fetchSourceForReview(m[2], fetcher)));
+  let out = text, filled = 0;
+  missing.forEach((m, i) => {
+    const t = got[i];
+    if (!t) return;
+    const piece = t.slice(0, PER_SOURCE);
+    const block = `### Джерело ${m[1]}: ${m[2]}\n\n${piece}${piece.length < t.length ? "\n[…текст скорочено]" : ""}`;
+    if (out.length - m[0].length + block.length > MAX_TEXT) return;
+    out = out.replace(m[0], () => block);
+    filled++;
+  });
+  return { text: out, filled };
 }
 
 export function reviewInstructions(rules) {
@@ -242,6 +279,7 @@ async function startReview(request, env) {
   } catch (e) {
     return json({ error: "repo_fetch_failed", detail: e.message }, 400);
   }
+  text = (await fillMissingSources(text)).text;
 
   const now = new Date().toISOString();
   let started;

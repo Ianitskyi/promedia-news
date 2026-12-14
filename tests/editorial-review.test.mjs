@@ -65,3 +65,19 @@ test("usage logging never throws", async () => {
   await logAiUsage({ DB: { prepare: () => { throw new Error("db down"); } } }, "x", { usage: {} });
   await logAiUsage({}, "x", null);
 });
+
+test("fillMissingSources: Worker довантажує джерела, які скрипт не отримав", async () => {
+  const { fillMissingSources, sourcesMissing } = await import("../src/lib/editorialReview.js");
+  const body = "<html><body><article>" + "<p>OnlyFans paid creators $5.80 billion in fiscal 2024.</p>".repeat(20) + "</article></body></html>";
+  const fetcher = async url => url.includes("ok.example")
+    ? new Response(body, { headers: { "content-type": "text/html" } })
+    : new Response("nope", { status: 403 });
+  const text = "чернетка\n\n<!-- SOURCE-TEXTS -->\n## ТЕКСТИ ДЖЕРЕЛ\n\n### Джерело 1: https://ok.example/a\n(текст не отримано: HTTP 403; за потреби перевір вебпошуком)\n\n### Джерело 2: https://bad.example/b\n(текст не отримано: таймаут; за потреби перевір вебпошуком)";
+  const r = await fillMissingSources(text, fetcher);
+  assert.equal(r.filled, 1);
+  assert.match(r.text, /### Джерело 1: https:\/\/ok\.example\/a\n\nOnlyFans paid creators/);
+  assert.match(r.text, /### Джерело 2: https:\/\/bad\.example\/b\n\(текст не отримано: таймаут/);
+  assert.equal(sourcesMissing(r.text), true);
+  const none = await fillMissingSources("без джерел", fetcher);
+  assert.equal(none.filled, 0);
+});
