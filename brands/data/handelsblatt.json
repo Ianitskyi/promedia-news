@@ -1,0 +1,54 @@
+{
+  "slug": "handelsblatt",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Handelsblatt",
+    "en": "Handelsblatt"
+  },
+  "sort": {
+    "uk": "Handelsblatt",
+    "en": "Handelsblatt"
+  },
+  "type": {
+    "uk": "німецька ділова щоденна газета",
+    "en": "German business daily"
+  },
+  "summary": {
+    "uk": "Головна німецька ділова газета, виходить з 1946 року в Дюссельдорфі; належить Handelsblatt Media Group.",
+    "en": "Germany's leading business daily, published in Düsseldorf since 1946; owned by Handelsblatt Media Group."
+  },
+  "bio": {
+    "uk": "Handelsblatt — німецька щоденна газета про економіку, бізнес і фінанси, заснована 1946 року в Дюссельдорфі. Видавець — Handelsblatt Media Group, що входить до DvH Medien Дітера фон Гольцбрінка; та сама група видає тижневик WirtschaftsWoche.\n\nЗасновник лівого економічного журналу Surplus Лукас Шолле називає Handelsblatt і WirtschaftsWoche провідними діловими виданнями Німеччини, яким до Surplus не було лівої альтернативи."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1946"
+    ],
+    [
+      "Місто",
+      "Дюссельдорф"
+    ],
+    [
+      "Власник",
+      "Handelsblatt Media Group"
+    ]
+  ],
+  "website": "https://www.handelsblatt.com",
+  "wiki": [
+    "en:Handelsblatt"
+  ],
+  "sources": [
+    {
+      "title": "DvH Medien: прес-реліз про керівництво (Handelsblatt Media Group)",
+      "url": "https://handelsblattgroup.com/wp-content/uploads/2024/04/2024-04-29-PM-DvHM-richtet-Fuehrung-neu-aus.pdf"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14"
+}

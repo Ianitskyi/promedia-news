@@ -3356,6 +3356,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "handelsblatt",
+    "tag": "Handelsblatt",
+    "aliases": [],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Handelsblatt",
+      "en": "Handelsblatt"
+    },
+    "type": {
+      "uk": "німецька ділова щоденна газета",
+      "en": "German business daily"
+    },
+    "summary": {
+      "uk": "Головна німецька ділова газета, виходить з 1946 року в Дюссельдорфі; належить Handelsblatt Media Group.",
+      "en": "Germany's leading business daily, published in Düsseldorf since 1946; owned by Handelsblatt Media Group."
+    }
+  },
+  {
     "slug": "hbo",
     "tag": "HBO",
     "aliases": [
@@ -6236,6 +6256,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Технологічне видання про Windows, Xbox, ігри та продукти Microsoft; належить британській компанії Future.",
       "en": "Tech site covering Windows, Xbox, gaming and Microsoft products; owned by UK publisher Future."
+    }
+  },
+  {
+    "slug": "wirtschaftswoche",
+    "tag": "WirtschaftsWoche",
+    "aliases": [
+      "Wirtschaftswoche",
+      "WiWo"
+    ],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Німеччина",
+    "name": {
+      "uk": "WirtschaftsWoche",
+      "en": "WirtschaftsWoche"
+    },
+    "type": {
+      "uk": "німецький діловий тижневик",
+      "en": "German business weekly"
+    },
+    "summary": {
+      "uk": "Німецький діловий тижневик із Дюссельдорфа, що веде історію з 1926 року; належить Handelsblatt Media Group.",
+      "en": "German business weekly from Düsseldorf, tracing its history to 1926; owned by Handelsblatt Media Group."
     }
   },
   {
