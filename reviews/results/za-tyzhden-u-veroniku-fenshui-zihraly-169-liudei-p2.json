@@ -1,0 +1,72 @@
+{
+  "slug": "za-tyzhden-u-veroniku-fenshui-zihraly-169-liudei",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Дані Google Analytics закриті, ChatGPT не має до них доступу; звірку з GA зробив окремий агент Claude через ProMedia Pulse",
+  "reviewedAt": "2026-12-14T05:20:20.684Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Друга перевірка. Усі цифри ще раз звірено з Google Analytics через ProMedia Pulse (tarot.promedia.report, 7–13.12.2026), розбіжностей немає: 169 людей, 233 перегляди; по днях 15, 26, 85, 35, 9, 3, 3; напряму 127, Facebook 24, Instagram 9, Google 5, Threads 3; UA 157, EN 26; Україна 136, США 14, Ірландія 4, Німеччина й Нідерланди по 3. Усі зауваження першої перевірки виправлено: контекст про ProMedia і гру, методика вище, точний лід, пояснення суми мовних версій, графік англійською, мапа у вигляді «Світ», Крим у складі України. Нових проблем немає.",
+    "factCheck": [
+      {
+        "claim": "169 людей; 233 перегляди",
+        "status": "confirmed",
+        "evidence": "GA: users 169, pageviews 233.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Пік 9 грудня — 85; 10 грудня — 35; наприкінці менше десяти",
+        "status": "confirmed",
+        "evidence": "GA по днях: 15, 26, 85, 35, 9, 3, 3.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "9 грудня ми написали про гру",
+        "status": "confirmed",
+        "evidence": "datePublished 2026-12-09.",
+        "sourceUrl": "https://news.promedia.report/article/promedia-zapustyla-zhartivlyve-taro-dlia-zhurnalistiv",
+        "fix": ""
+      },
+      {
+        "claim": "До п'яти карт на день",
+        "status": "confirmed",
+        "evidence": "Код гри: const DAILY=5.",
+        "sourceUrl": "https://news.promedia.report/article/promedia-zapustyla-zhartivlyve-taro-dlia-zhurnalistiv",
+        "fix": ""
+      },
+      {
+        "claim": "ProMedia — громадська організація, яка підтримує незалежні регіональні медіа України і видає цей сайт",
+        "status": "confirmed",
+        "evidence": "Самоопис організації.",
+        "sourceUrl": "https://news.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Джерела, мовні версії, країни",
+        "status": "confirmed",
+        "evidence": "GA sources, pages, countries.",
+        "sourceUrl": "https://tarot.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Графік англійською і мапа",
+        "status": "confirmed",
+        "evidence": "Дані збігаються з GA; мапа відкривається у вигляді «Світ».",
+        "sourceUrl": "",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "За тиждень у таро «Вероніка Феншуй» зіграли 169 людей"
+    ],
+    "illustration": []
+  }
+}

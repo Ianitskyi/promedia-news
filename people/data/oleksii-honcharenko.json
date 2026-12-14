@@ -1,0 +1,70 @@
+{
+  "slug": "oleksii-honcharenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Олексій Гончаренко",
+    "en": "Oleksii Honcharenko"
+  },
+  "sort": {
+    "uk": "Гончаренко Олексій",
+    "en": "Honcharenko Oleksii"
+  },
+  "aliases": [
+    "Гончаренко",
+    "Алексей Гончаренко",
+    "Oleksiy Goncharenko"
+  ],
+  "role": {
+    "uk": "народний депутат від «Європейської солідарності», політик і YouTube-блогер",
+    "en": "MP from European Solidarity, politician and YouTube blogger"
+  },
+  "summary": {
+    "uk": "Український політик з Одеси, народний депутат з 2014 року (фракція «Європейська солідарність»). Водночас — один із найпопулярніших політичних блогерів: веде російськомовний YouTube-канал «Алексей Гончаренко».",
+    "en": "Ukrainian politician from Odesa, MP since 2014 (European Solidarity faction). He is also one of the most popular political bloggers, running the Russian-language YouTube channel Aleksei Goncharenko."
+  },
+  "bio": {
+    "uk": "Олексій Гончаренко — український політик, народився 1980 року в Одесі. У 2014 році був головою Одеської обласної ради, з листопада 2014 року — народний депутат від «Європейської солідарності». Працює в делегації Верховної Ради в Парламентській асамблеї Ради Європи.\n\nВодночас пан Олексій — активний блогер. Його YouTube-канал «Алексей Гончаренко» виходить російською й має понад мільйон підписників; він веде на ньому, зокрема, стріми із засідань парламенту. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал зібрав 35,9 мільйона переглядів — на 58% менше, ніж роком раніше. В рейтингу агенції канал позначено як україномовний.",
+    "en": "Oleksii Honcharenko is a Ukrainian politician, born in 1980 in Odesa. In 2014 he chaired the Odesa Oblast Council, and since November 2014 he has been an MP for European Solidarity. He serves in the Verkhovna Rada's delegation to the Parliamentary Assembly of the Council of Europe.\n\nHe is also an active blogger. His YouTube channel Aleksei Goncharenko is in Russian and has over a million subscribers; among other things he streams parliamentary sessions on it. According to the Tyshchuk Digital HUB agency, the channel drew 35.9 million views in January–August 2026, 58% fewer than a year earlier. The agency's ranking labels the channel as Ukrainian-language."
+  },
+  "facts": [
+    [
+      "Посада",
+      "народний депутат України (з 2014)"
+    ],
+    [
+      "Канал",
+      "«Алексей Гончаренко» (YouTube)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Honcharenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Слово і діло: Гончаренко Олексій Олексійович",
+      "url": "https://www.slovoidilo.ua/persony/honcharenko-oleksii-oleksiiovych"
+    },
+    {
+      "title": "The Page: Соцмережі депутатів",
+      "url": "https://thepage.ua/ua/news/cocmerezhi-deputativ-hto-ta-de-maye-storinki-sho-vikladayut-ta-chomu-rosijskoyu"
+    },
+    {
+      "title": "Слово і діло: як змінилася кількість підписників топових YouTube-блогерів, 2025",
+      "url": "https://www.slovoidilo.ua/2025/10/24/infografika/suspilstvo/yak-zminylasya-kilkist-pidpysnykiv-topovyx-youtube-bloheriv-yaki-rozpovidayut-pro-vijnu-ukrayini"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.slovoidilo.ua/2025/10/24/infografika/suspilstvo/yak-zminylasya-kilkist-pidpysnykiv-topovyx-youtube-bloheriv-yaki-rozpovidayut-pro-vijnu-ukrayini",
+    "quote": "на YouTube-каналі народного депутата від «Європейської солідарності» Олексія Гончаренка"
+  }
+}

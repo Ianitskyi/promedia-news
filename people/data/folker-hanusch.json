@@ -1,0 +1,57 @@
+{
+  "slug": "folker-hanusch",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "expert",
+  "name": {
+    "uk": "Фолкер Гануш",
+    "en": "Folker Hanusch"
+  },
+  "sort": {
+    "uk": "Гануш Фолкер",
+    "en": "Hanusch Folker"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "професор журналістики, Віденський університет",
+    "en": "professor of journalism, University of Vienna"
+  },
+  "summary": {
+    "uk": "Дослідник журналістики з Віденського університету, співредактор книжки за підсумками Worlds of Journalism Study і співавтор рамки для вивчення периферії журналістики.",
+    "en": "Journalism scholar at the University of Vienna, co-editor of the book based on the Worlds of Journalism Study and co-author of a framework for studying the periphery of journalism."
+  },
+  "bio": {
+    "uk": "Фолкер Гануш — дослідник журналістики з кафедри комунікації Віденського університету (Австрія). Разом з колегами розробив рамку для вивчення «периферійних акторів» журналістики — інфлюенсерів, блогерів, нових медійних проєктів.\n\nСпівредактор книжки Worlds of Journalism: Journalistic Cultures Around the Globe (2019) і співавтор статті «Мапування периферії журналістики» (Digital Journalism, 2026)."
+  },
+  "facts": [
+    [
+      "Посада",
+      "Віденський університет"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Hanusch"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Worlds of Journalism (Columbia University Press, 2019)",
+      "url": "https://www.degruyterbrill.com/document/doi/10.7312/hani18642/html"
+    },
+    {
+      "title": "Mapping the Periphery of Journalism (Digital Journalism, 2026)",
+      "url": "https://doi.org/10.1080/21670811.2026.2767823"
+    },
+    {
+      "title": "Хто тепер журналіст? Європейські науковці опитали фактчекерів, блогерів і стартапи",
+      "url": "https://news.promedia.report/article/khto-teper-zhurnalist-naukovtsi-opytaly-faktchekeriv-blohieriv-i-startapy"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.degruyterbrill.com/document/doi/10.7312/hani18642/html",
+    "quote": "Edited by: Thomas Hanitzsch , Folker Hanusch , Jyotika Ramaprasad and Arnold de Beer"
+  }
+}

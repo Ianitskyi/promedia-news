@@ -2,6 +2,7 @@ import { handlePublicRoute } from "./routes/public.js";
 import { handleAuthRoute } from "./routes/auth.js";
 import { handleAdminRoute } from "./routes/admin.js";
 import { handleReaderRoute } from "./routes/readers.js";
+import { purgeReaderData } from "./lib/readers.js";
 import { handleProjectsAdminRoute } from "./routes/projectsAdmin.js";
 import { handleProjectsPublicRoute } from "./routes/projects.js";
 import { handleAnalyticsRoute } from "./routes/analytics.js";
@@ -229,6 +230,8 @@ async function scheduled(event, env, ctx) {
     if (minute < 5) ctx.waitUntil(auditPublished(env).catch(e => console.error("approval-audit", e)));
     if (event.cron === "17 3 * * *") {
       ctx.waitUntil(refreshThreadsToken(env).catch(e => console.error("threads-token", e)));
+      // Коментарі читачів: відхилені й видалені та розглянуті скарги живуть місяць (src/lib/readers.js).
+      if (env.READER_ACCOUNTS_ENABLED === "true") ctx.waitUntil(purgeReaderData(env.DB).catch(e => console.error("reader-purge", e)));
       ctx.waitUntil(
         env.DB.prepare(
           "DELETE FROM articles WHERE deleted_at IS NOT NULL AND datetime(deleted_at) <= datetime('now', '-30 days')"

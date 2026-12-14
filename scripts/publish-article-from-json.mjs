@@ -19,6 +19,7 @@ import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
+import {reviewsNeeded} from './lib/review-gate.mjs';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
 const PEOPLE_DIR = join(process.cwd(), 'people', 'data');
@@ -258,9 +259,10 @@ function revisionBodyUpdates(a, marker) {
 }
 
 
-// Правило Андрія Яніцького (01.12.2026): нова новина виходить лише після незалежної перевірки
-// іншою ШІ (reviews/results/<slug>-p<N>.json): новина — принаймні 1 прохід, стаття («Статті») —
-// принаймні 3. Останній прохід не може мати вердикт major_fixes. Див. scripts/editorial-review.mjs.
+// Правило Андрія Яніцького (01.12.2026, змінено 14.12.2026): нова новина виходить лише після незалежної
+// перевірки іншою ШІ (reviews/results/<slug>-p<N>.json). З 14.12.2026 — 2 проходи для новин і статей
+// (прохід 1 → виправлення → прохід 2 → виправлення → публікація). Вердикт проходу публікацію не блокує:
+// це підказка для виправлень, а не заборона. Див. scripts/editorial-review.mjs, reviewsNeeded().
 const REVIEW_DIR = join(process.cwd(), 'reviews', 'results');
 let LEGACY = new Set();
 try { LEGACY = new Set(JSON.parse(readFileSync(join(process.cwd(), 'reviews', 'legacy-exempt.json'), 'utf8')).files); } catch {}
@@ -303,7 +305,6 @@ function reviewGate(a, f) {
     if (day === 'Sat' || day === 'Sun') return 'статті у вихідні не публікуємо — перенесіть publishAt на понеділок 07:00';
   }
   if (LEGACY.has(f)) return '';
-  const need = (a.tags || []).includes('Статті') ? 3 : 1;
   let recs = [];
   try {
     recs = readdirSync(REVIEW_DIR).filter(x => x.startsWith(a.slug + '-p') && x.endsWith('.json'))
@@ -311,19 +312,11 @@ function reviewGate(a, f) {
       .filter(r => r.slug === a.slug && r.result && r.result.verdict)
       .sort((x, y) => x.pass - y.pass);
   } catch {}
+  const need = reviewsNeeded(recs);
   if (recs.length < need) return `потрібно ${need} незалежн. перевірок, є ${recs.length}`;
   const last = recs[recs.length - 1];
   if (last.result.verdict === 'major_fixes') {
-    // Рішення Андрія Яніцького 12.12.2026: представник ПроМедіа, який погоджує матеріал, може після
-    // перегляду кожного зауваження останнього проходу випустити текст попри вердикт major_fixes.
-    // Рішення записують у JSON: "factcheckOverride": {name, role, at, quote, session, pass, reason};
-    // pass — номер саме цього (останнього) проходу, тож новий прохід вимагає нового рішення.
-    const o = a.factcheckOverride;
-    const ok = o && typeof o === 'object' && Number(o.pass) === Number(last.pass)
-      && [o.name, o.quote, o.reason].every(v => typeof v === 'string' && v.trim());
-    if (!ok) return 'останній прохід перевірки — major_fixes (обов\'язкові правки не підтверджено). ' +
-      `Випустити попри вердикт можна лише з "factcheckOverride" для проходу ${last.pass} (ім'я, дослівне рішення, причина)`;
-    console.log(`::notice::${a.slug}: вердикт фактчеку (прохід ${last.pass}) — major_fixes; публікацію попри нього погодив(ла) ${o.name}${o.role ? ', ' + o.role : ''}${o.at ? ', ' + o.at : ''}: «${o.quote}». Причина: ${o.reason}`);
+    console.log(`::notice::${a.slug}: останній прохід фактчеку (${last.pass}) — major_fixes; з 14.12.2026 вердикт публікацію не блокує.`);
   }
   return '';
 }
@@ -340,7 +333,7 @@ d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
 const APPLIED_REVISIONS = new Set(d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_revision:%'").map(r => r.name));
 const COMMIT = process.env.GITHUB_SHA || (() => { try { return execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(); } catch { return ''; } })();
 const awaitingApproval = [];
-const previewUrl = (a, f) => `${SITE}/admin/preview/${a.slug}?f=${encodeURIComponent(f)}&c=${COMMIT}`;
+const previewUrl = (a, f) => `${SITE}/admin/preview/${String(f).replace(/\.json$/, '')}/${COMMIT}`;
 
 async function approvalFingerprints(a) {
   const local = localCoverPath(a);
@@ -426,6 +419,9 @@ function syncDeadlines() {
 syncDeadlines();
 applyArticleFlags(true);
 applyRelatedMedia(true);
+// Швидкий пропуск уже опублікованих (14.12.2026): раніше на кожну статтю йшло три окремі запити до D1
+// (~5 с), і за ~250 статей запуск перевищував 15 хвилин і скасовувався. Тепер — уже зібрані вище EXISTING_SLUGS і APPLIED_REVISIONS;
+// для слагів, яких немає в списку, лишається звичайна перевірка.
 for (const f of files) {
   // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
   // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
@@ -495,7 +491,7 @@ for (const f of files) {
       continue;
     }
   }
-  if (d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
+  if (EXISTING_SLUGS.has(a.slug) || d1(`SELECT id FROM articles WHERE slug = ${q(a.slug)}`).length) {
     // Still waiting: if the editor moved "publishAt", move the scheduled time too.
     if (scheduledFor) {
       d1(SCHEDULE_TABLE_SQL);
@@ -517,8 +513,7 @@ for (const f of files) {
     }
     // An approved revision is applied once, then admin edits stay authoritative.
     const marker = a.revision ? `article_revision:${a.slug}:${a.revision}` : null;
-    d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
-    if (!marker || d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
+    if (!marker || APPLIED_REVISIONS.has(marker) || d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
       console.log(`Skip ${a.slug}: already exists.`);
       continue;
     }

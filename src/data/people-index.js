@@ -1,6 +1,23 @@
 // Згенеровано: node people-site/build.mjs --index-only. Не редагуйте вручну — правте people/data/*.json.
 export const PEOPLE = [
   {
+    "slug": "adam-tooze",
+    "tag": "Адам Туз",
+    "aliases": [],
+    "name": {
+      "uk": "Адам Туз",
+      "en": "Adam Tooze"
+    },
+    "role": {
+      "uk": "історик економіки, професор Колумбійського університету, видавець Surplus",
+      "en": "economic historian, Columbia University professor, publisher of Surplus"
+    },
+    "summary": {
+      "uk": "Британський історик економіки, професор Колумбійського університету в Нью-Йорку, автор блогу-розсилки Chartbook і один із видавців журналу Surplus.",
+      "en": "British economic historian, Columbia University professor in New York, author of the Chartbook newsletter and a publisher of Surplus magazine."
+    }
+  },
+  {
     "slug": "alex-jones",
     "tag": "Алекс Джонс",
     "aliases": [],
@@ -355,6 +372,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Польський економічний експерт, який коментує економіку України та польсько-українські бізнесові зв'язки; лектор Школи економічної журналістики Центру Мєрошевського у Львові (2026).",
       "en": "Polish economic expert who comments on Ukraine's economy and Polish-Ukrainian business ties; lecturer at the Mieroszewski Centre's School of Economic Journalism in Lviv (2026)."
+    }
+  },
+  {
+    "slug": "andreas-riedl",
+    "tag": "Андреас Рідль",
+    "aliases": [],
+    "name": {
+      "uk": "Андреас Рідль",
+      "en": "Andreas Riedl"
+    },
+    "role": {
+      "uk": "дослідник журналістики, Аугсбурзький університет",
+      "en": "journalism researcher, University of Augsburg"
+    },
+    "summary": {
+      "uk": "Німецький дослідник журналістики з кафедри медіа, знань і комунікації Аугсбурзького університету.",
+      "en": "German journalism researcher at the Department of Media, Knowledge and Communication, University of Augsburg."
     }
   },
   {
@@ -1079,6 +1113,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bohdan-chaikivskyi",
+    "tag": "Богдан Чайківський",
+    "aliases": [],
+    "name": {
+      "uk": "Богдан Чайківський",
+      "en": "Bohdan Chaikivskyi"
+    },
+    "role": {
+      "uk": "співзасновник рекламної агенції «Фама», видавничий менеджер",
+      "en": "co-founder of the Fama advertising agency, publishing manager"
+    },
+    "summary": {
+      "uk": "Співвласник і керівник львівської рекламної агенції «Фама» (1937–1939), автор спогадів про неї. В еміграції понад 30 років був фінансовим референтом видавничої асоціації «Пролог» у Нью-Йорку.",
+      "en": "Co-owner and manager of the Fama advertising agency in Lviv (1937–1939) and author of a memoir about it. In exile he served for over 30 years as financial officer of the Prolog publishing association in New York."
+    }
+  },
+  {
     "slug": "borys-hrinchenko",
     "tag": "Борис Грінченко",
     "aliases": [],
@@ -1385,6 +1436,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valeriia-voronianska",
+    "tag": "Валерія Воронянська",
+    "aliases": [],
+    "name": {
+      "uk": "Валерія Воронянська",
+      "en": "Valeriia Voronianska"
+    },
+    "role": {
+      "uk": "режисерка",
+      "en": "Film director"
+    },
+    "summary": {
+      "uk": "Режисерка, дружина режисера Володимира Шевченка, автора фільму «Чорнобиль: хроніка важких тижнів».",
+      "en": "Film director; wife of director Volodymyr Shevchenko, who made Chernobyl: Chronicle of Difficult Weeks."
+    }
+  },
+  {
     "slug": "vasylysa-stepanenko",
     "tag": "Василиса Степаненко",
     "aliases": [],
@@ -1453,6 +1521,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Начальник відділу з протидії протиправному контенту Департаменту кіберполіції Національної поліції України.",
       "en": "Head of the unit for countering illegal content at the Cyber Police Department of Ukraine's National Police."
+    }
+  },
+  {
+    "slug": "viktor-kripchenko",
+    "tag": "Віктор Кріпченко",
+    "aliases": [
+      "Віктор Крипченко",
+      "Viktor Krypchenko"
+    ],
+    "name": {
+      "uk": "Віктор Кріпченко",
+      "en": "Viktor Kripchenko"
+    },
+    "role": {
+      "uk": "кінооператор «Укркінохроніки», згодом телеоператор",
+      "en": "Cameraman at Ukrkinokhronika, later in television"
+    },
+    "summary": {
+      "uk": "Кінооператор, один з операторів фільму «Чорнобиль: хроніка важких тижнів» (1986). Заслужений діяч мистецтв України, лауреат Шевченківської премії.",
+      "en": "Cinematographer, one of the cameramen of Chernobyl: Chronicle of Difficult Weeks (1986); Honoured Art Worker of Ukraine and Shevchenko Prize laureate."
     }
   },
   {
@@ -1655,6 +1743,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vitalii-portnykov",
+    "tag": "Віталій Портников",
+    "aliases": [
+      "Портников",
+      "Vitaly Portnikov"
+    ],
+    "name": {
+      "uk": "Віталій Портников",
+      "en": "Vitalii Portnikov"
+    },
+    "role": {
+      "uk": "журналіст, публіцист, письменник, автор YouTube-каналів",
+      "en": "journalist, columnist, writer, YouTube author"
+    },
+    "summary": {
+      "uk": "Український журналіст, публіцист і письменник, з 1990 року співпрацює з Радіо Свобода. Лауреат Шевченківської премії (2023). Веде україномовний і російськомовний YouTube-канали.",
+      "en": "Ukrainian journalist, columnist and writer who has worked with Radio Liberty since 1990. Shevchenko Prize laureate (2023). Runs a Ukrainian-language and a Russian-language YouTube channel."
+    }
+  },
+  {
     "slug": "vlada-liberova",
     "tag": "Влада Ліберова",
     "aliases": [],
@@ -1744,6 +1852,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "volodymyr-zolkin",
+    "tag": "Володимир Золкін",
+    "aliases": [
+      "Золкін",
+      "Zolkin"
+    ],
+    "name": {
+      "uk": "Володимир Золкін",
+      "en": "Volodymyr Zolkin"
+    },
+    "role": {
+      "uk": "журналіст, блогер, автор інтерв'ю з російськими полоненими",
+      "en": "journalist and blogger known for interviews with Russian prisoners of war"
+    },
+    "summary": {
+      "uk": "Український журналіст і блогер, відомий інтерв'ю з російськими військовополоненими на YouTube з березня 2022 року. У серпні 2026 року мобілізувався до ЗСУ.",
+      "en": "Ukrainian journalist and blogger known for YouTube interviews with Russian prisoners of war since March 2022. Joined the Armed Forces of Ukraine in August 2026."
+    }
+  },
+  {
     "slug": "volodymyr-ivanov",
     "tag": "Володимир Іванов",
     "aliases": [
@@ -1830,6 +1958,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Головний редактор рівненської агенції журналістських розслідувань «Четверта влада».",
       "en": "Editor-in-chief of Chetverta Vlada, an investigative journalism agency in Rivne."
+    }
+  },
+  {
+    "slug": "volodymyr-shevchenko",
+    "tag": "Володимир Шевченко",
+    "aliases": [
+      "Володимир Микитович Шевченко"
+    ],
+    "name": {
+      "uk": "Володимир Шевченко",
+      "en": "Volodymyr Shevchenko"
+    },
+    "role": {
+      "uk": "режисер-документаліст студії «Укркінохроніка»",
+      "en": "Documentary director at the Ukrkinokhronika studio"
+    },
+    "summary": {
+      "uk": "Режисер фільму «Чорнобиль: хроніка важких тижнів» (1986) — першого фільму, знятого безпосередньо на місці аварії на ЧАЕС. Помер від променевої хвороби 1987 року.",
+      "en": "Director of Chernobyl: Chronicle of Difficult Weeks (1986), the first film shot at the site of the Chornobyl accident. He died of radiation sickness in 1987."
     }
   },
   {
@@ -2423,6 +2570,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dasha-shchaslyva",
+    "tag": "Даша Щаслива",
+    "aliases": [
+      "Даша Счастливая",
+      "Дарія Щаслива"
+    ],
+    "name": {
+      "uk": "Даша Щаслива",
+      "en": "Dasha Shchaslyva"
+    },
+    "role": {
+      "uk": "журналістка, телеведуча, авторка YouTube-каналу «Даша Счастливая»",
+      "en": "journalist, TV presenter, author of the YouTube channel Dasha Schastlivaya"
+    },
+    "summary": {
+      "uk": "Українська журналістка й телеведуча, вела ефіри на телеканалі «Прямий». З 2022 року веде YouTube-канал «Даша Счастливая».",
+      "en": "Ukrainian journalist and TV presenter who has hosted broadcasts on the Priamyi channel. Since 2022 she has run the YouTube channel Dasha Schastlivaya."
+    }
+  },
+  {
     "slug": "david-bartlett",
     "tag": "Девід Бартлетт",
     "aliases": [],
@@ -2839,6 +3006,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Професор комунікацій Американського університету, автор книжки Getting It Wrong про найвідоміші медійні міфи, зокрема «момент Кронкайта».",
       "en": "American University communication professor, author of Getting It Wrong on famous media myths, including the “Cronkite moment”."
+    }
+  },
+  {
+    "slug": "joseph-stiglitz",
+    "tag": "Джозеф Стігліц",
+    "aliases": [],
+    "name": {
+      "uk": "Джозеф Стігліц",
+      "en": "Joseph Stiglitz"
+    },
+    "role": {
+      "uk": "американський економіст, нобелівський лауреат, колумніст Surplus",
+      "en": "American economist, Nobel laureate, Surplus columnist"
+    },
+    "summary": {
+      "uk": "Американський економіст, лауреат Нобелівської премії з економіки 2001 року; писатиме колонки для англомовного Surplus.",
+      "en": "American economist, 2001 Nobel laureate in economics; will write columns for the English-language Surplus."
     }
   },
   {
@@ -4070,6 +4254,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-subota",
+    "tag": "Ірина Субота",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Субота",
+      "en": "Iryna Subota"
+    },
+    "role": {
+      "uk": "експертка з досліджень і протидії дезінформації",
+      "en": "disinformation research and counter-FIMI expert"
+    },
+    "summary": {
+      "uk": "Київська дослідниця дезінформації. 2026 року проаналізувала, звідки мережа «Правда» бере тексти для свого українського сегмента.",
+      "en": "Kyiv-based disinformation researcher. In 2026 she analysed where the Pravda network gets the texts for its Ukrainian segment."
+    }
+  },
+  {
     "slug": "irma-dimitradze",
     "tag": "Ірма Дімітрадзе",
     "aliases": [
@@ -4547,6 +4748,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kostiantyn-melnykov",
+    "tag": "Костянтин Мельников",
+    "aliases": [],
+    "name": {
+      "uk": "Костянтин Мельников",
+      "en": "Kostiantyn Melnykov"
+    },
+    "role": {
+      "uk": "пресофіцер 24-ї бригади імені Короля Данила, колишній воєнний кореспондент «Фактів» ICTV",
+      "en": "Press officer of the 24th King Danylo Brigade, former war correspondent for ICTV's Fakty"
+    },
+    "summary": {
+      "uk": "Колишній воєнний кореспондент ICTV, тепер пресофіцер 24-ї бригади. Перший лауреат премії імені Руслана Ганущака — за репортаж «Божевільня. Костянтинівка».",
+      "en": "Former ICTV war correspondent, now a press officer of the 24th Brigade. First winner of the Ruslan Hanushchak Award, for the documentary The Madhouse: Kostiantynivka."
+    }
+  },
+  {
     "slug": "chris-willman",
     "tag": "Кріс Віллман",
     "aliases": [],
@@ -4856,6 +5074,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lukas-scholle",
+    "tag": "Лукас Шолле",
+    "aliases": [],
+    "name": {
+      "uk": "Лукас Шолле",
+      "en": "Lukas Scholle"
+    },
+    "role": {
+      "uk": "засновник і головний редактор економічного медіа Surplus",
+      "en": "founder and editor-in-chief of the economics outlet Surplus"
+    },
+    "summary": {
+      "uk": "Німецький економіст, засновник берлінського економічного журналу Surplus, який 2026 року запускає англомовну версію.",
+      "en": "German economist who founded the Berlin economics magazine Surplus, which is launching an English edition in 2026."
+    }
+  },
+  {
     "slug": "lukasz-starowieyski",
     "tag": "Лукаш Старовейський",
     "aliases": [],
@@ -4892,6 +5127,23 @@ export const PEOPLE = [
       "uk": "Колишня воєнна кореспондентка й ведуча NPR, тепер веде розмови з відомими людьми для The New York Times.",
       "en": "Former war correspondent and NPR host who now interviews public figures for The New York Times.",
       "de": "Ehemalige Kriegsreporterin und NPR-Moderatorin, führt heute Gespräche mit bekannten Persönlichkeiten für die New York Times."
+    }
+  },
+  {
+    "slug": "liubov-yaniuk",
+    "tag": "Любов Янюк",
+    "aliases": [],
+    "name": {
+      "uk": "Любов Янюк",
+      "en": "Liubov Yaniuk"
+    },
+    "role": {
+      "uk": "журналістка відділу промисловості газети «Радянська Україна» (1986)",
+      "en": "Journalist, industry desk of Radianska Ukraina (1986)"
+    },
+    "summary": {
+      "uk": "Журналістка газети «Радянська Україна», яка однією з перших поїхала на ЧАЕС після аварії 1986 року; цензура викреслила з її тексту найгостріше свідчення.",
+      "en": "Journalist of Radianska Ukraina who was among the first to travel to the Chornobyl plant after the 1986 accident; censors cut the sharpest testimony from her text."
     }
   },
   {
@@ -5202,6 +5454,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Заступниця головного редактора LB.ua.",
       "en": "Deputy editor-in-chief of the Ukrainian outlet LB.ua."
+    }
+  },
+  {
+    "slug": "mariana-mazzucato",
+    "tag": "Маріана Мадзукато",
+    "aliases": [],
+    "name": {
+      "uk": "Маріана Мадзукато",
+      "en": "Mariana Mazzucato"
+    },
+    "role": {
+      "uk": "економістка, професорка Університетського коледжу Лондона, колумністка Surplus",
+      "en": "economist, University College London professor, Surplus columnist"
+    },
+    "summary": {
+      "uk": "Економістка, професорка економіки інновацій і суспільної цінності в Університетському коледжі Лондона; писатиме колонки для англомовного Surplus.",
+      "en": "Economist, professor in the economics of innovation and public value at UCL; will write columns for the English-language Surplus."
     }
   },
   {
@@ -5673,6 +5942,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykola-davydiuk",
+    "tag": "Микола Давидюк",
+    "aliases": [
+      "Давидюк"
+    ],
+    "name": {
+      "uk": "Микола Давидюк",
+      "en": "Mykola Davydiuk"
+    },
+    "role": {
+      "uk": "політолог, директор аналітичного центру «Політика», автор YouTube-каналу",
+      "en": "political scientist, director of the Polityka think tank, YouTube author"
+    },
+    "summary": {
+      "uk": "Український політолог, кандидат політичних наук, директор аналітичного центру «Політика» і автор популярного YouTube-каналу про політику.",
+      "en": "Ukrainian political scientist with a PhD, director of the Polityka think tank and author of a popular YouTube channel about politics."
+    }
+  },
+  {
     "slug": "mykola-chernotytskyi",
     "tag": "Микола Чернотицький",
     "aliases": [],
@@ -5744,6 +6032,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст і редактор, заступник головної редакторки «Української правди», член Наглядової ради Премії імені Георгія Ґонґадзе.",
       "en": "Journalist and editor, deputy editor-in-chief of Ukrainska Pravda and member of the Supervisory Board of the Georgiy Gongadze Prize."
+    }
+  },
+  {
+    "slug": "mykhailo-soroka",
+    "tag": "Михайло Сорока",
+    "aliases": [],
+    "name": {
+      "uk": "Михайло Сорока",
+      "en": "Mykhailo Soroka"
+    },
+    "role": {
+      "uk": "журналіст, автор блогу на сайті Укрінформу",
+      "en": "Journalist, blogger at Ukrinform"
+    },
+    "summary": {
+      "uk": "Журналіст; у 1984–1990 роках завідував сектором преси Київського міськкому Компартії України. Пише й розповідає про те, як преса висвітлювала аварію на ЧАЕС.",
+      "en": "Journalist; in 1984–1990 he headed the press sector of the Kyiv city committee of the Communist Party of Ukraine. He writes and speaks about how the press covered the Chornobyl accident."
     }
   },
   {
@@ -6543,6 +6848,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-butko",
+    "tag": "Олександр Бутко",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Бутко",
+      "en": "Oleksandr Butko"
+    },
+    "role": {
+      "uk": "радіожурналіст, генеральний директор телеканалу «Тоніс» (2016)",
+      "en": "Radio journalist; general director of Tonis TV (2016)"
+    },
+    "summary": {
+      "uk": "У 1986 році — завідувач відділу промисловості редакції «Останні вісті» Українського радіо, очолював спецгрупу радіожурналістів, яка висвітлювала аварію на ЧАЕС.",
+      "en": "In 1986 head of the industry desk of Ukrainian Radio's Ostanni Visti newsroom; led a special group of radio journalists covering the Chornobyl accident."
+    }
+  },
+  {
     "slug": "oleksandr-kots",
     "tag": "Олександр Коц",
     "aliases": [
@@ -6619,6 +6941,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Українська журналістка, яка загинула разом з оператором Fox News під обстрілом у Горенці 14 березня 2022 року.",
       "en": "Ukrainian journalist killed with a Fox News cameraman under shelling in Horenka on 14 March 2022."
+    }
+  },
+  {
+    "slug": "oleksii-honcharenko",
+    "tag": "Олексій Гончаренко",
+    "aliases": [
+      "Гончаренко",
+      "Алексей Гончаренко",
+      "Oleksiy Goncharenko"
+    ],
+    "name": {
+      "uk": "Олексій Гончаренко",
+      "en": "Oleksii Honcharenko"
+    },
+    "role": {
+      "uk": "народний депутат від «Європейської солідарності», політик і YouTube-блогер",
+      "en": "MP from European Solidarity, politician and YouTube blogger"
+    },
+    "summary": {
+      "uk": "Український політик з Одеси, народний депутат з 2014 року (фракція «Європейська солідарність»). Водночас — один із найпопулярніших політичних блогерів: веде російськомовний YouTube-канал «Алексей Гончаренко».",
+      "en": "Ukrainian politician from Odesa, MP since 2014 (European Solidarity faction). He is also one of the most popular political bloggers, running the Russian-language YouTube channel Aleksei Goncharenko."
     }
   },
   {
@@ -6808,6 +7151,46 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olena-trybushna",
+    "tag": "Олена Трибушна",
+    "aliases": [
+      "Трибушна"
+    ],
+    "name": {
+      "uk": "Олена Трибушна",
+      "en": "Olena Trybushna"
+    },
+    "role": {
+      "uk": "журналістка, головна редакторка й ведуча YouTube-каналу «Є питання»",
+      "en": "journalist, editor-in-chief and host of the YouTube channel Ye Pytannia"
+    },
+    "summary": {
+      "uk": "Українська журналістка, колишня головна редакторка «24 каналу», головна редакторка й ведуча YouTube-каналу «Є питання».",
+      "en": "Ukrainian journalist, former editor-in-chief of 24 Kanal, editor-in-chief and host of the YouTube channel Ye Pytannia."
+    }
+  },
+  {
+    "slug": "olesia-batsman",
+    "tag": "Олеся Бацман",
+    "aliases": [
+      "Алеся Бацман",
+      "Бацман",
+      "Alesia Batsman"
+    ],
+    "name": {
+      "uk": "Олеся Бацман",
+      "en": "Olesia Batsman"
+    },
+    "role": {
+      "uk": "журналістка, головна редакторка видання «Гордон», авторка YouTube-каналу",
+      "en": "journalist, editor-in-chief of the Gordon outlet, YouTube author"
+    },
+    "summary": {
+      "uk": "Українська журналістка й телеведуча, головна редакторка інтернет-видання «Гордон». Веде власний YouTube-канал «Алеся Бацман».",
+      "en": "Ukrainian journalist and TV presenter, editor-in-chief of the online outlet Gordon. Runs her own YouTube channel, Alesia Batsman."
+    }
+  },
+  {
     "slug": "olesia-bida",
     "tag": "Олеся Біда",
     "aliases": [],
@@ -6929,6 +7312,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює англомовне видання The Kyiv Independent; лауреатка Премії Ґонґадзе 2026.",
       "en": "Editor-in-chief of The Kyiv Independent; 2026 Gongadze Prize laureate."
+    }
+  },
+  {
+    "slug": "olha-tyshchuk-volska",
+    "tag": "Ольга Тищук-Вольська",
+    "aliases": [
+      "Ольга Тищук",
+      "Olha Tyshchuk"
+    ],
+    "name": {
+      "uk": "Ольга Тищук-Вольська",
+      "en": "Olha Tyshchuk-Volska"
+    },
+    "role": {
+      "uk": "керівниця агенції Tyshchuk Digital HUB, експертка з розвитку YouTube-каналів",
+      "en": "head of the Tyshchuk Digital HUB agency, YouTube channel development expert"
+    },
+    "summary": {
+      "uk": "Українська експертка з розвитку YouTube-каналів, власниця і керівниця агенції Tyshchuk Digital HUB. Щороку складає рейтинг інформаційних блогерів на YouTube.",
+      "en": "Ukrainian YouTube channel development expert, owner and head of the Tyshchuk Digital HUB agency. Compiles an annual ranking of news and politics bloggers on YouTube."
     }
   },
   {
@@ -7444,6 +7847,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "robert-brovdi",
+    "tag": "Роберт Бровді",
+    "aliases": [
+      "Мадяр",
+      "Роберт «Мадяр» Бровді",
+      "Madyar"
+    ],
+    "name": {
+      "uk": "Роберт Бровді",
+      "en": "Robert Brovdi"
+    },
+    "role": {
+      "uk": "командувач Сил безпілотних систем ЗСУ, автор YouTube-каналу «МАДЯР»",
+      "en": "Commander of Ukraine's Unmanned Systems Forces, author of the MADIAR YouTube channel"
+    },
+    "summary": {
+      "uk": "Український військовий, майор ЗСУ на позивний «Мадяр», засновник підрозділу «Птахи Мадяра», з червня 2025 року — командувач Сил безпілотних систем. Веде YouTube-канал «МАДЯР».",
+      "en": "Ukrainian serviceman, a major in the Armed Forces known by the call sign Madyar, founder of the Magyar's Birds unit and since June 2025 Commander of the Unmanned Systems Forces. Runs the MADIAR YouTube channel."
+    }
+  },
+  {
     "slug": "robert-capa",
     "tag": "Роберт Капа",
     "aliases": [
@@ -7608,6 +8032,42 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roman-tsymbaliuk",
+    "tag": "Роман Цимбалюк",
+    "aliases": [
+      "Цимбалюк"
+    ],
+    "name": {
+      "uk": "Роман Цимбалюк",
+      "en": "Roman Tsymbaliuk"
+    },
+    "role": {
+      "uk": "журналіст, кореспондент УНІАН, автор YouTube-каналу",
+      "en": "journalist, UNIAN correspondent, YouTube author"
+    },
+    "summary": {
+      "uk": "Український журналіст, власний кореспондент агентства УНІАН у Росії, автор публіцистичного YouTube-каналу. На початку 2022 року виїхав із Росії через загрозу безпеці.",
+      "en": "Ukrainian journalist, UNIAN's correspondent in Russia and author of a YouTube commentary channel. In early 2022 he left Russia citing a threat to his safety."
+    }
+  },
+  {
+    "slug": "roman-shukhevych",
+    "tag": "Роман Шухевич",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Шухевич",
+      "en": "Roman Shukhevych"
+    },
+    "role": {
+      "uk": "співзасновник рекламної агенції «Фама»",
+      "en": "co-founder of the Fama advertising agency"
+    },
+    "summary": {
+      "uk": "Інженер, діяч ОУН, згодом Головний командир УПА. 1937 року разом із Богданом Чайківським заснував у Львові рекламну агенцію «Фама» — одну з перших українських рекламних фірм у Галичині.",
+      "en": "Engineer and OUN member, later Commander-in-Chief of the UPA. In 1937 he and Bohdan Chaikivskyi founded the Fama advertising agency in Lviv, one of the first Ukrainian advertising firms in Galicia."
+    }
+  },
+  {
     "slug": "ros-atkins",
     "tag": "Рос Аткінс",
     "aliases": [],
@@ -7641,6 +8101,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Сценарист студії Rockstar Games, відповідає за сюжет і сценарії гри Grand Theft Auto VI.",
       "en": "Rockstar Games writer responsible for the story and writing of Grand Theft Auto VI."
+    }
+  },
+  {
+    "slug": "ruslan-hanushchak",
+    "tag": "Руслан Ганущак",
+    "aliases": [
+      "Ruslan Ganushchak"
+    ],
+    "name": {
+      "uk": "Руслан Ганущак",
+      "en": "Ruslan Hanushchak"
+    },
+    "role": {
+      "uk": "воєнний документаліст, оператор і фотограф; військовий 92-ї бригади ЗСУ",
+      "en": "War documentary filmmaker, cameraman and photographer; soldier of the 92nd Brigade"
+    },
+    "summary": {
+      "uk": "Знімав Майдан і війну з 2014 року — в «Азові», для ТСН, у 92-й бригаді. Загинув на Курщині 2025 року; його ім'я носить премія з документалістики.",
+      "en": "Filmed the Maidan and the war from 2014 — with Azov, for TSN and in the 92nd Brigade. Killed in Kursk Oblast in 2025; a documentary award bears his name."
     }
   },
   {
@@ -7928,6 +8407,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "serhii-rudenko",
+    "tag": "Сергій Руденко",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Руденко",
+      "en": "Serhii Rudenko"
+    },
+    "role": {
+      "uk": "журналіст, публіцист, автор книжки «Зеленський без гриму», YouTube-блогер",
+      "en": "journalist, author of Zelensky Without Make-Up, YouTube blogger"
+    },
+    "summary": {
+      "uk": "Український журналіст і письменник, співзасновник книжкового порталу «Буквоїд», автор книжок про українську політику. З 2021 року веде власний YouTube-канал.",
+      "en": "Ukrainian journalist and writer, co-founder of the book portal Bukvoid and author of books on Ukrainian politics. Has run his own YouTube channel since 2021."
+    }
+  },
+  {
     "slug": "serhii-sydorenko",
     "tag": "Сергій Сидоренко",
     "aliases": [
@@ -7964,6 +8460,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Запорізький журналіст-розслідувач, очолює Запорізький центр розслідувань (ЗЦР).",
       "en": "Zaporizhzhia investigative journalist who heads the Zaporizhzhia Investigations Center (ZIC)."
+    }
+  },
+  {
+    "slug": "serhii-sternenko",
+    "tag": "Сергій Стерненко",
+    "aliases": [
+      "Стерненко",
+      "STERNENKO"
+    ],
+    "name": {
+      "uk": "Сергій Стерненко",
+      "en": "Serhii Sternenko"
+    },
+    "role": {
+      "uk": "громадський діяч, волонтер, автор YouTube-каналу STERNENKO",
+      "en": "civic activist, volunteer, author of the STERNENKO YouTube channel"
+    },
+    "summary": {
+      "uk": "Український громадський діяч і волонтер, автор YouTube-каналу STERNENKO з понад двома мільйонами підписників. У 2026 році був радником міністра оборони з питань застосування дронів.",
+      "en": "Ukrainian civic activist and volunteer, author of the STERNENKO YouTube channel with over two million subscribers. In 2026 he served as an adviser to the defence minister on the use of drones."
     }
   },
   {
@@ -8232,6 +8748,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "susan-schuppli",
+    "tag": "Сьюзен Шупплі",
+    "aliases": [
+      "Susan Schuppli"
+    ],
+    "name": {
+      "uk": "Сьюзен Шупплі",
+      "en": "Susan Schuppli"
+    },
+    "role": {
+      "uk": "професорка, директорка Centre for Research Architecture (Goldsmiths, Лондонський університет)",
+      "en": "Professor and Director, Centre for Research Architecture, Goldsmiths, University of London"
+    },
+    "summary": {
+      "uk": "Дослідниця й художниця, авторка книжки Material Witness: Media, Forensics, Evidence (MIT Press, 2020), де фільм «Чорнобиль: хроніка важких тижнів» названо найнебезпечнішим фільмом у світі.",
+      "en": "Artist-researcher, author of Material Witness: Media, Forensics, Evidence (MIT Press, 2020), which calls Chernobyl: Chronicle of Difficult Weeks the most dangerous film in the world."
+    }
+  },
+  {
     "slug": "susie-wiles",
     "tag": "Сьюзі Вайлз",
     "aliases": [],
@@ -8411,6 +8946,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній політичний редактор Süddeutsche Zeitung, з 2016 року професор Університету Йоганна Гутенберга в Майнці.",
       "en": "Former political editor at Süddeutsche Zeitung; professor at Johannes Gutenberg University Mainz since 2016."
+    }
+  },
+  {
+    "slug": "taras-berezovets",
+    "tag": "Тарас Березовець",
+    "aliases": [
+      "Березовець"
+    ],
+    "name": {
+      "uk": "Тарас Березовець",
+      "en": "Taras Berezovets"
+    },
+    "role": {
+      "uk": "журналіст, політтехнолог, засновник Berta Communications, YouTube-блогер",
+      "en": "journalist, political consultant, founder of Berta Communications, YouTube blogger"
+    },
+    "summary": {
+      "uk": "Український журналіст і політтехнолог із Керчі, засновник консалтингової компанії Berta Communications і проєкту «Вільний Крим». Веде YouTube-канал.",
+      "en": "Ukrainian journalist and political consultant from Kerch, founder of the consultancy Berta Communications and the Free Crimea project. Runs a YouTube channel."
     }
   },
   {
@@ -8765,6 +9319,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "thomas-piketty",
+    "tag": "Тома Пікетті",
+    "aliases": [],
+    "name": {
+      "uk": "Тома Пікетті",
+      "en": "Thomas Piketty"
+    },
+    "role": {
+      "uk": "французький економіст, дослідник нерівності, колумніст Surplus",
+      "en": "French economist who studies inequality, Surplus columnist"
+    },
+    "summary": {
+      "uk": "Французький економіст, автор книжки «Капітал у XXI столітті»; писатиме колонки для англомовного Surplus.",
+      "en": "French economist, author of Capital in the Twenty-First Century; will write columns for the English-language Surplus."
+    }
+  },
+  {
     "slug": "thomas-brown",
     "tag": "Томас Браун",
     "aliases": [],
@@ -8779,6 +9350,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер, який розповідав про пропозицію The Boston Globe «пів року за долар».",
       "en": "Media executive who presented The Boston Globe's six-months-for-a-dollar offer."
+    }
+  },
+  {
+    "slug": "thomas-hanitzsch",
+    "tag": "Томас Ганіч",
+    "aliases": [],
+    "name": {
+      "uk": "Томас Ганіч",
+      "en": "Thomas Hanitzsch"
+    },
+    "role": {
+      "uk": "професор комунікації, Мюнхенський університет Людвіга-Максиміліана; керівник Worlds of Journalism Study",
+      "en": "professor of communication, LMU Munich; head of the Worlds of Journalism Study"
+    },
+    "summary": {
+      "uk": "Німецький дослідник журналістики, професор Мюнхенського університету Людвіга-Максиміліана, керівник міжнародного дослідження Worlds of Journalism Study.",
+      "en": "German journalism scholar, professor at LMU Munich and head of the international Worlds of Journalism Study."
     }
   },
   {
@@ -9031,6 +9619,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює напрям Європи та Центральної Азії в Комітеті захисту журналістів (CPJ).",
       "en": "Leads the Europe and Central Asia programme at the Committee to Protect Journalists (CPJ)."
+    }
+  },
+  {
+    "slug": "folker-hanusch",
+    "tag": "Фолкер Гануш",
+    "aliases": [],
+    "name": {
+      "uk": "Фолкер Гануш",
+      "en": "Folker Hanusch"
+    },
+    "role": {
+      "uk": "професор журналістики, Віденський університет",
+      "en": "professor of journalism, University of Vienna"
+    },
+    "summary": {
+      "uk": "Дослідник журналістики з Віденського університету, співредактор книжки за підсумками Worlds of Journalism Study і співавтор рамки для вивчення периферії журналістики.",
+      "en": "Journalism scholar at the University of Vienna, co-editor of the book based on the Worlds of Journalism Study and co-author of a framework for studying the periphery of journalism."
     }
   },
   {

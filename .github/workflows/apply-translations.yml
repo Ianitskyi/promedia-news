@@ -42,16 +42,17 @@ jobs:
           CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
           CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
           RESET: ${{ github.event.inputs.reset }}
+          APPLIED_LIST: ${{ runner.temp }}/applied.txt
         run: node scripts/apply-translations.mjs content/translations
+      # Лише щойно записані сторінки (усі ~500 перевірялися кілька хвилин). !cancelled(): якщо один файл
+      # відхилено, решта вже записані, і їх теж треба перевірити.
       - name: Check translated pages open
-        if: github.event.inputs.reset == ''
+        if: ${{ !cancelled() && github.event.inputs.reset == '' }}
+        env:
+          APPLIED_LIST: ${{ runner.temp }}/applied.txt
         run: |
+          [ -s "$APPLIED_LIST" ] || { echo "No new translations to check."; exit 0; }
           sleep 10
-          for d in content/translations/*/; do
-            lang=$(basename "$d")
-            for f in "$d"*.json; do
-              [ -e "$f" ] || continue
-              slug=$(node -e "console.log(require('./$f').slug)")
-              echo "/$lang/article/$slug: $(curl -s -o /dev/null -w '%{http_code}' "https://news.promedia.report/$lang/article/$slug")"
-            done
-          done
+          while read -r path; do
+            echo "$path: $(curl -s -o /dev/null -w '%{http_code}' "https://news.promedia.report$path")"
+          done < "$APPLIED_LIST"

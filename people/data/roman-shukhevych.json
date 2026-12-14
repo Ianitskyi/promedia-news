@@ -1,0 +1,61 @@
+{
+  "slug": "roman-shukhevych",
+  "group": "ua",
+  "kind": "other",
+  "name": {
+    "uk": "Роман Шухевич",
+    "en": "Roman Shukhevych"
+  },
+  "sort": {
+    "uk": "Шухевич Роман",
+    "en": "Shukhevych Roman"
+  },
+  "role": {
+    "uk": "співзасновник рекламної агенції «Фама»",
+    "en": "co-founder of the Fama advertising agency"
+  },
+  "summary": {
+    "uk": "Інженер, діяч ОУН, згодом Головний командир УПА. 1937 року разом із Богданом Чайківським заснував у Львові рекламну агенцію «Фама» — одну з перших українських рекламних фірм у Галичині.",
+    "en": "Engineer and OUN member, later Commander-in-Chief of the UPA. In 1937 he and Bohdan Chaikivskyi founded the Fama advertising agency in Lviv, one of the first Ukrainian advertising firms in Galicia."
+  },
+  "bio": {
+    "uk": "Роман Шухевич (1907–1950) народився в Краківці, закінчив Львівську політехніку. Після ув'язнення в 1934–1937 роках не міг знайти роботу й у березні 1937 року разом із Богданом Чайківським заснував у Львові рекламну агенцію «Фама». Як засуджений польським судом він не міг бути власником фірми й лишався її «тихим» співвласником: відповідав за зв'язки з українськими кооперативами й промисловцями, зокрема з «Центросоюзом».\n\n«Фама» розміщувала оголошення в пресі, робила вітрини, вивіски, кінорекламу, а частину прибутку передавала ОУН. У грудні 1938 року Шухевич поїхав до Карпатської України, залишивши агенцію на Чайківського. Згодом очолив Українську повстанську армію. Загинув 5 березня 1950 року в Білогорщі під Львовом у бою з агентами МДБ."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1907–1950"
+    ],
+    [
+      "Агенція",
+      "«Фама» (1937–1939)"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/roman-shukhevych-1938-portret.jpg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://localhistory.org.ua/texts/statti/pid-nagliadom-bogini-fami/",
+    "sourceName": "ЦДВР / «Локальна історія»"
+  },
+  "nameEvidence": {
+    "url": "https://www.istpravda.com.ua/articles/2011/02/8/22979/",
+    "quote": "Роман Шухевич"
+  },
+  "sources": [
+    {
+      "title": "«Літопис УПА», т. 45: спогади Богдана Чайківського",
+      "url": "https://resource.history.org.ua/item/0016009"
+    },
+    {
+      "title": "Історична правда: Рекламний бізнес Шухевича",
+      "url": "https://www.istpravda.com.ua/articles/2011/02/8/22979/"
+    },
+    {
+      "title": "Локальна історія: Під наглядом богині Фами",
+      "url": "https://localhistory.org.ua/texts/statti/pid-nagliadom-bogini-fami/"
+    }
+  ],
+  "updated": "2026-12-14"
+}

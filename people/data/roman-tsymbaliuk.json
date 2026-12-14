@@ -1,0 +1,64 @@
+{
+  "slug": "roman-tsymbaliuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Роман Цимбалюк",
+    "en": "Roman Tsymbaliuk"
+  },
+  "sort": {
+    "uk": "Цимбалюк Роман",
+    "en": "Tsymbaliuk Roman"
+  },
+  "aliases": [
+    "Цимбалюк"
+  ],
+  "role": {
+    "uk": "журналіст, кореспондент УНІАН, автор YouTube-каналу",
+    "en": "journalist, UNIAN correspondent, YouTube author"
+  },
+  "summary": {
+    "uk": "Український журналіст, власний кореспондент агентства УНІАН у Росії, автор публіцистичного YouTube-каналу. На початку 2022 року виїхав із Росії через загрозу безпеці.",
+    "en": "Ukrainian journalist, UNIAN's correspondent in Russia and author of a YouTube commentary channel. In early 2022 he left Russia citing a threat to his safety."
+  },
+  "bio": {
+    "uk": "Роман Цимбалюк — український журналіст, народився 1973 року в Кривому Розі. Був власним кореспондентом агентства УНІАН у Росії й роками залишався єдиним українським журналістом з акредитацією там; на пресконференціях Володимира Путіна ставив йому гострі запитання.\n\nПаралельно веде авторський публіцистичний YouTube-канал. Наприкінці 2021 року російські силові органи викликали його на допит через відео на цьому каналі, і на початку 2022 року пан Роман виїхав із Росії, пояснивши, що є загроза його безпеці. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал «Роман Цимбалюк» зібрав 121,9 мільйона переглядів.",
+    "en": "Roman Tsymbaliuk is a Ukrainian journalist, born in 1973 in Kryvyi Rih. He was the correspondent of the UNIAN news agency in Russia and for years the only accredited Ukrainian journalist there, known for sharp questions to Vladimir Putin at his press conferences.\n\nHe also runs a YouTube commentary channel. In late 2021 Russian security bodies summoned him for questioning over videos on that channel, and in early 2022 he left Russia, saying his safety was under threat. According to the Tyshchuk Digital HUB agency, his channel drew 121.9 million views in January–August 2026."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "УНІАН, YouTube-канал «Роман Цимбалюк»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Tsymbaliuk"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Укрінформ: Цимбалюк розповів, за що саме його переслідують у Росії",
+      "url": "https://www.ukrinform.ua/rubric-society/3369453-cimbaluk-rozpoviv-za-so-same-jogo-peresliduut-u-rosii.html"
+    },
+    {
+      "title": "LIGA.net: Український журналіст Цимбалюк: Я поїхав із Росії",
+      "url": "https://news.liga.net/ua/politics/news/tsimbalyuk-ya-uehal-iz-rossii-est-ugroza-moey-bezopasnosti"
+    },
+    {
+      "title": "Обозреватель: Роман Цимбалюк",
+      "url": "https://www.obozrevatel.com/person/roman-tsimbalyuk.htm"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-society/3369453-cimbaluk-rozpoviv-za-so-same-jogo-peresliduut-u-rosii.html",
+    "quote": "Власний кореспондент агентства УНІАН в РФ Роман Цимбалюк розповів"
+  }
+}

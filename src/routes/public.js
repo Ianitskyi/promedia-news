@@ -1,4 +1,4 @@
-import { renderHomepage, renderArticlePage, renderNewsletterPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
+import { renderHomepage, renderArticlePage, renderNewsletterPage, renderRulesPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
 import { handlePublicPushRoute } from "../lib/push.js";
 import { ukrainianTypographyReplacer } from "../lib/typography.js";
 import { pinActiveSql, pinnedAtSelectSql } from "../lib/pinning.js";
@@ -85,6 +85,15 @@ function corsJson(data, status) {
       "Cache-Control": "public, max-age=60"
     }
   });
+}
+
+// Error and temporarily empty pages must not advertise the home URL or translations.
+function unindexedPage(body, status) {
+  const markup = body.replace(/<link rel="alternate"[^>]*hreflang[^>]*>|<link rel="canonical"[^>]*>/g, "")
+    .replace(/<meta name="robots"[^>]*>/, '<meta name="robots" content="noindex, follow" />');
+  return new Response(markup, { status, headers: {
+    "Content-Type": "text/html; charset=utf-8", "X-Robots-Tag": "noindex", "Cache-Control": "no-store"
+  } });
 }
 
 function html(body) {
@@ -220,6 +229,22 @@ async function fetchRelatedUniversities(allIds, env, baseUrl) {
 export async function handlePublicRoute(request, env, url) {
   const lang = getLang(url);
   const pagePath = stripLangPrefix(url.pathname);
+  if (request.method === "GET" || request.method === "HEAD") {
+    // Historical /en/de/, /en/pl/ and /en/fr/ links. Keep the inner edition
+    // and the original query string, including encoded Cyrillic tags.
+    if (lang === "en" && /^\/(de|pl|fr)\/(?:article\/[a-z0-9-]+)?$/.test(pagePath)) {
+      return Response.redirect(url.origin + pagePath + url.search, 301);
+    }
+    if (lang !== "uk" && /^\/rozsylka\/?$/.test(pagePath)) {
+      return Response.redirect(url.origin + "/rozsylka/" + url.search, 301);
+    }
+    if (lang !== "uk" && /^\/rules\/?$/.test(pagePath)) {
+      return Response.redirect(url.origin + "/rules/" + url.search, 301);
+    }
+    if (url.pathname === "/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab") {
+      return Response.redirect(url.origin + "/article" + url.pathname + url.search, 301);
+    }
+  }
   const isPage = request.method === "GET" && (pagePath === "/" || /^\/article\/[a-z0-9-]+$/.test(pagePath) || /^\/archive(\/\d+)?\/?$/.test(pagePath));
   if (isPage) {
     const redirect = legacyLangRedirect(url);
@@ -253,7 +278,7 @@ Sitemap: ${baseUrl}/news-sitemap.xml
     const { results } = await db.prepare(`
       SELECT slug, published_at, updated_at, (title_de IS NOT NULL AND title_de != '') AS has_de, (title_pl IS NOT NULL AND title_pl != '') AS has_pl, (title_fr IS NOT NULL AND title_fr != '') AS has_fr
       FROM articles
-      WHERE status = 'published' AND deleted_at IS NULL
+      WHERE status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now')
       ORDER BY published_at DESC
     `).all();
     const forLangs = (path, withDe = true, withPl = false, withFr = false) => ({ uk: `${baseUrl}${path}`, en: `${baseUrl}/en${path}`, crh: `${baseUrl}/crh${path}`, ...(withDe ? { de: `${baseUrl}/de${path}` } : {}), ...(withPl ? { pl: `${baseUrl}/pl${path}` } : {}), ...(withFr ? { fr: `${baseUrl}/fr${path}` } : {}) });
@@ -285,7 +310,7 @@ ${entries.join("\n")}
       SELECT slug, title, title_en, title_de, title_pl, title_fr, published_at
       FROM articles
       WHERE status = 'published' AND deleted_at IS NULL
-        AND published_at >= datetime('now', '-2 days')
+        AND julianday(published_at) BETWEEN julianday('now', '-48 hours') AND julianday('now')
       ORDER BY published_at DESC
       LIMIT 1000
     `).all();
@@ -309,7 +334,7 @@ ${entries.join("\n")}
     return xml(`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
-${entries.join("\n")}
+${entries.slice(0, 1000).join("\n")}
 </urlset>
 `);
   }
@@ -468,11 +493,19 @@ ${entries.join("\n")}
     return html(renderNewsletterPage({ baseUrl }));
   }
 
+  // GET /rules/ — правила обговорень (лише українською).
+  if ((url.pathname === "/rules" || url.pathname === "/rules/") && request.method === "GET") {
+    if (url.pathname === "/rules") return Response.redirect(`${url.origin}/rules/${url.search}`, 301);
+    return html(renderRulesPage({ baseUrl }));
+  }
+
   // GET /article/:slug
-  const articleMatch = pagePath.match(/^\/article\/([a-z0-9-]+)$/);
+  // Normalize only known articles. A missing slug must remain a real 404.
+  const articlePath = lang === "uk" ? pagePath.replace(/^\/uk\/article\//, "/article/") : pagePath;
+  const articleMatch = articlePath.match(/^\/article\/([a-z0-9-]+)(?:\/|\.html)?$/);
   if (articleMatch && request.method === "GET") {
     const article = await db.prepare(
-      "SELECT articles.*, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE slug = ? AND status = 'published' AND deleted_at IS NULL"
+      "SELECT articles.*, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE slug = ? AND status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now')"
     ).bind(articleMatch[1]).first();
     // Німецького перекладу ще немає (з'явиться приблизно через 2 години після останньої правки) — показуємо англійську.
     if (article && lang === "de" && !article.title_de) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
@@ -480,10 +513,13 @@ ${entries.join("\n")}
     if (article && lang === "pl" && !article.title_pl) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
     if (article && lang === "fr" && !article.title_fr) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
     if (!article) {
-      return new Response(renderNotFound(lang, baseUrl), {
-        status: 404,
-        headers: { "Content-Type": "text/html; charset=utf-8" }
-      });
+      return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    }
+    const canonicalPath = (lang === "uk" ? "" : "/" + lang) + "/article/" + article.slug;
+    if (url.pathname !== canonicalPath) {
+      const target = new URL(canonicalPath, url.origin);
+      target.search = url.search;
+      return legacyLangRedirect(target) || Response.redirect(target.toString(), 301);
     }
     const relatedIds = parseJsonArray(article.related_media_ids);
     const [relatedMediaNames, relatedUniversities, popularArticles] = await Promise.all([
@@ -508,7 +544,7 @@ ${entries.join("\n")}
     const langFilter = LANG_READY[lang] || "";
     const total = (await db.prepare("SELECT COUNT(*) AS n FROM articles WHERE status = 'published' AND deleted_at IS NULL" + langFilter).first())?.n || 0;
     const pages = Math.max(1, Math.ceil(total / ARCHIVE_PAGE_SIZE));
-    if (page > pages) return new Response(renderNotFound(lang, baseUrl), { status: 404, headers: { "Content-Type": "text/html; charset=utf-8" } });
+    if (page > pages) return unindexedPage(renderNotFound(lang, baseUrl), 404);
     const { results } = await db.prepare(
       "SELECT slug, title, title_en, title_crh, title_de, title_pl, title_fr, tags, published_at FROM articles WHERE status = 'published' AND deleted_at IS NULL" + langFilter + " ORDER BY published_at DESC LIMIT ? OFFSET ?"
     ).bind(ARCHIVE_PAGE_SIZE, (page - 1) * ARCHIVE_PAGE_SIZE).all();
@@ -521,17 +557,32 @@ ${entries.join("\n")}
     // «Анонс» об'єднано з «Можливостями» (12.12.2026): старі посилання ведуть на новий розділ.
     if (tag === "Анонс") return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}/?tag=${encodeURIComponent("Можливості")}`, 301);
     let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, is_important, card_style, deadline_at, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
-    if (LANG_READY[lang]) query += LANG_READY[lang];
+    query += " AND julianday(published_at) <= julianday('now')";
+    let filters = "";
     const binds = [];
     if (tag) {
-      query += " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS tag_filter WHERE tag_filter.value = ?)";
+      filters += " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS tag_filter WHERE tag_filter.value = ?)";
       binds.push(tag);
     }
     const topic = PRACTICE_TOPICS.find(item => item.id === url.searchParams.get("topic"));
     if (topic) {
-      query += " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS topic_filter WHERE topic_filter.value IN (" + topic.tags.map(() => "?").join(",") + "))";
+      filters += " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS topic_filter WHERE topic_filter.value IN (" + topic.tags.map(() => "?").join(",") + "))";
       binds.push(...topic.tags);
     }
+    // Count matching stories across languages before applying the current locale or feed limit.
+    let availability;
+    if (tag || topic) {
+      const { results: counts } = await db.prepare(`
+        SELECT count(*) AS total, count(nullif(title_de, '')) AS de,
+          count(nullif(title_pl, '')) AS pl, count(nullif(title_fr, '')) AS fr
+        FROM articles WHERE status = 'published' AND deleted_at IS NULL
+          AND julianday(published_at) <= julianday('now')${filters}
+      `).bind(...binds).all();
+      availability = counts[0];
+      if (tag && !topic && !availability.total) return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    }
+    query += filters;
+    if (LANG_READY[lang]) query += LANG_READY[lang];
     // ?sort=top — the most-read stories first (GA4 views), newest first among equals.
     const top = !tag && !topic && url.searchParams.get("sort") === "top";
     // «Можливості» сортує рендер за дедлайном, тож тут беремо всі (з запасом), а не 60 найсвіжіших.
@@ -546,7 +597,11 @@ ${entries.join("\n")}
     if (!tag && !topic && !top) {
       pinnedArticle = results.find(a => a.pinned_at) || await db.prepare(query.replace(" WHERE status = 'published'", " WHERE " + pinActiveSql() + " AND status = 'published'").replace(/LIMIT \d+$/, "LIMIT 1")).bind(...binds).first();
     }
-    return html(renderHomepage({ articles: results, leadArticle, pinnedArticle, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl }));
+    const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
+    if (!availability) return html(markup);
+    if (!results.length) return unindexedPage(markup, 200);
+    return html(markup.replace(/<link rel="alternate" hreflang="(de|pl|fr)"[^>]*>/g,
+      (link, locale) => availability[locale] ? link : ""));
   }
 
   return null;

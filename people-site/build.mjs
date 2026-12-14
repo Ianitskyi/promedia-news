@@ -9,6 +9,7 @@
 // Ліцензії NC/ND і «добросовісне використання» відкидаємо.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync, cpSync } from "node:fs";
+import { publishedLinks, filterMentions, relatedProfiles } from "../shared/published-links.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -80,7 +81,7 @@ function loadArticles() {
     const a = JSON.parse(readFileSync(join(dir, f), "utf8"));
     const prev = map.get(a.slug) || {};
     const cover = a.cover?.url || prev.cover || "";
-    map.set(a.slug, { slug: a.slug, title: a.title || prev.title, titleEn: a.titleEn || prev.titleEn, titleCrh: a.titleCrh || prev.titleCrh, date: prev.date || f.slice(0, 10), cover });
+    map.set(a.slug, { slug: a.slug, title: prev.title || a.title, titleEn: prev.titleEn || a.titleEn, titleCrh: a.titleCrh || prev.titleCrh, date: prev.date || f.slice(0, 10), cover });
   }
   return map;
 }
@@ -289,7 +290,7 @@ const ALPHABETS = { uk: UK_ALPHABET, en: LAT_ALPHABET, crh: CRH_ALPHABET };
 const COLLATORS = { uk: ukCollator, en: enCollator, crh: crhCollator };
 const textFor = (field, lang) => lang === "crh" ? (field.crh || field.uk) : (field[lang] || field.uk);
 
-function shell({ lang, title, description, path, body, image }) {
+function shell({ lang, title, description, path, body, image, profile }) {
   const t = T[lang];
   const url = SITE + prefix(lang) + path;
   return `<!doctype html>
@@ -299,6 +300,7 @@ function shell({ lang, title, description, path, body, image }) {
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
+${profile ? `<script type="application/ld+json">${JSON.stringify(profile).replace(/</g, "\\u003c")}</script>` : ""}
 <link rel="canonical" href="${esc(url)}">
 <link rel="alternate" hreflang="uk" href="${esc(ALT_ORIGIN + path)}">
 <link rel="alternate" hreflang="en" href="${esc(ALT_ORIGIN + "/en" + path)}">
@@ -373,7 +375,7 @@ function photoBlock(photo, name, t) {
   return `<figure class="pp-photo"><img src="${esc(photo.src)}" alt="${esc(name)}"><figcaption>${t.photo}: ${credit}</figcaption></figure>`;
 }
 
-function personPage(p, photo, mentions, lang) {
+function personPage(p, photo, mentions, lang, related = []) {
   const t = T[lang];
   const name = nameFor(p, lang);
   const other = lang === "uk" ? p.name.en : p.name.uk;
@@ -400,11 +402,23 @@ function personPage(p, photo, mentions, lang) {
     ${bio}
     ${facts}
     ${mentionHtml}
+    ${related.length ? `<section class="pp-mentions"><h2>${esc({ uk: "Люди у цих матеріалах", en: "People in these stories", crh: "Bu haberlerdeki insanlar" }[lang])}</h2><ul>${related.map(person => `<li><a href="${prefix(lang)}/${esc(person.slug)}/">${esc(person.name[lang] || person.name.en || person.name.uk)}</a></li>`).join("")}</ul></section>` : ""}
     ${sources}
     <p class="pp-note">${esc(t.note)} <a href="${CONTACTS}">${t.fix}</a>.</p>
   </article>
 </main>`;
-  return shell({ lang, title: `${name} — ${t.siteTitle}`, description: textFor(p.summary, lang), path: `/${p.slug}/`, body, image: photo?.src });
+  return shell({ lang, title: `${name} — ${textFor(p.role, lang)} | ProMedia`, description: textFor(p.summary, lang), path: `/${p.slug}/`, body, image: photo?.src,
+    profile: {
+      "@context": "https://schema.org", "@type": "ProfilePage",
+      url: SITE + prefix(lang) + "/" + p.slug + "/", inLanguage: lang, dateModified: p.updated,
+      mainEntity: {
+        "@type": "Person", "@id": SITE + "/" + p.slug + "/#person", name,
+        alternateName: other && other !== name ? other : undefined,
+        description: textFor(p.summary, lang),
+        image: photo?.src ? new URL(photo.src, SITE).href : undefined
+      }
+    }
+  });
 }
 
 // ---------- outputs ----------
@@ -427,7 +441,11 @@ async function main() {
   writeNewsIndex(people);
   if (INDEX_ONLY) return;
   const articles = loadArticles();
-  const { byPerson } = articlesByPerson(articles);
+  const { mapping, byPerson } = articlesByPerson(articles);
+  const published = publishedLinks();
+  filterMentions(byPerson, published);
+  const profiles = new Map(people.map(p => [p.slug, p]));
+  for (const slug of articles.keys()) if (!published.has(slug)) articles.delete(slug);
   const photos = await resolvePhotos(people, articles);
 
   if (existsSync(DIST)) rmSync(DIST, { recursive: true, force: true });
@@ -440,7 +458,7 @@ async function main() {
     writeFileSync(join(base, "index.html"), indexPage(people, photos, lang));
     for (const p of people) {
       mkdirSync(join(base, p.slug), { recursive: true });
-      writeFileSync(join(base, p.slug, "index.html"), personPage(p, photos[p.slug], byPerson.get(p.slug) || [], lang));
+      writeFileSync(join(base, p.slug, "index.html"), personPage(p, photos[p.slug], byPerson.get(p.slug) || [], lang, relatedProfiles(byPerson.get(p.slug) || [], mapping, profiles, p.slug)));
     }
   }
 

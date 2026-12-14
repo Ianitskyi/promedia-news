@@ -1,0 +1,59 @@
+{
+  "slug": "thomas-piketty",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "expert",
+  "name": {
+    "uk": "Тома Пікетті",
+    "en": "Thomas Piketty"
+  },
+  "sort": {
+    "uk": "Пікетті Тома",
+    "en": "Piketty Thomas"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "французький економіст, дослідник нерівності, колумніст Surplus",
+    "en": "French economist who studies inequality, Surplus columnist"
+  },
+  "summary": {
+    "uk": "Французький економіст, автор книжки «Капітал у XXI столітті»; писатиме колонки для англомовного Surplus.",
+    "en": "French economist, author of Capital in the Twenty-First Century; will write columns for the English-language Surplus."
+  },
+  "bio": {
+    "uk": "Тома Пікетті — французький економіст, який досліджує нерівність доходів і багатства, автор книжки «Капітал у XXI столітті».\n\nУ грудні 2026 року засновник Surplus Лукас Шолле назвав його серед економістів, які регулярно писатимуть колонки для англомовної версії журналу."
+  },
+  "facts": [
+    [
+      "Сфера",
+      "нерівність, податки на багатство"
+    ],
+    [
+      "Медіа",
+      "колумніст Surplus"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Thomas Piketty"
+    ],
+    "check": [
+      "Piketty"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Common Dreams: запуск англомовного Surplus",
+      "url": "https://www.commondreams.org/news/adam-tooze-substack"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.commondreams.org/news/adam-tooze-substack",
+    "quote": "regular columns by progressive economists including Thomas Piketty"
+  }
+}

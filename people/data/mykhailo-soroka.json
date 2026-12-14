@@ -1,0 +1,59 @@
+{
+ "slug": "mykhailo-soroka",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Михайло Сорока",
+  "en": "Mykhailo Soroka"
+ },
+ "sort": {
+  "uk": "Сорока Михайло",
+  "en": "Soroka Mykhailo"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналіст, автор блогу на сайті Укрінформу",
+  "en": "Journalist, blogger at Ukrinform"
+ },
+ "summary": {
+  "uk": "Журналіст; у 1984–1990 роках завідував сектором преси Київського міськкому Компартії України. Пише й розповідає про те, як преса висвітлювала аварію на ЧАЕС.",
+  "en": "Journalist; in 1984–1990 he headed the press sector of the Kyiv city committee of the Communist Party of Ukraine. He writes and speaks about how the press covered the Chornobyl accident."
+ },
+ "bio": {
+  "uk": "Михайло Сорока — журналіст. У 1984–1990 роках завідував сектором преси Київського міськкому Компартії України.\n\nУ блозі на сайті Укрінформу «Чорнобиль. Як проривалась інформаційна блокада» він описав, як українські журналісти поступово відкривали світові правду про аварію на ЧАЕС. 2021 року в інтерв'ю «Фактам ICTV» пригадував, що в перші дні після аварії про неї не писала жодна газета, а цензура викреслювала з текстів найгостріші свідчення.",
+  "en": "Mykhailo Soroka is a journalist. From 1984 to 1990 he headed the press sector of the Kyiv city committee of the Communist Party of Ukraine.\n\nIn a blog post on Ukrinform, Chornobyl: How the Information Blockade Was Broken, he described how Ukrainian journalists gradually revealed the truth about the accident. In a 2021 interview with Fakty ICTV he recalled that no newspaper wrote about the accident in its first days and that censors cut the sharpest testimony from texts."
+ },
+ "facts": [
+  [
+   "1984–1990",
+   "завідувач сектору преси Київського міськкому КПУ"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Сорока",
+   "Soroka"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Укрінформ: Чорнобиль. Як проривалась інформаційна блокада",
+   "url": "https://www.ukrinform.ua/rubric-society/3234779-cornobil-ak-prorivalas-informacijna-blokada.html"
+  },
+  {
+   "title": "«Факти»: Відчайдушно і безшабашно: як журналісти в 1986 році розповіли правду про аварію на ЧАЕС",
+   "url": "https://fakty.com.ua/ua/ukraine/20210426-vidchajdushno-i-bezshabashno-yak-zhurnalisty-v-1986-rotsi-rozpovily-pravdu-pro-avariyu-na-chaes/"
+  },
+  {
+   "title": "ProMedia: Чорнобильська плівка, за яку режисер заплатив життям",
+   "url": "https://news.promedia.report/article/chornobylska-plivka-za-yaku-rezhyser-zaplatyv-zhyttiam"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://fakty.com.ua/ua/ukraine/20210426-vidchajdushno-i-bezshabashno-yak-zhurnalisty-v-1986-rotsi-rozpovily-pravdu-pro-avariyu-na-chaes/",
+  "quote": "Журналіст та завідувач сектору преси Київського міськкому Компартії України у 1984-1990 роках Михайло Сорока"
+ },
+ "updated": "2026-12-14"
+}

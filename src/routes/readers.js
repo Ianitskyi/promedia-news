@@ -6,6 +6,7 @@ import {
 } from "../lib/readerAuth.js";
 import {
   readerStats, rankLabel, initialCommentStatus, validateComment, validateDisplayName, awardCoins, revokeCoins,
+  deleteReaderAccount,
 } from "../lib/readers.js";
 import { getCurrentUser } from "../lib/auth.js";
 
@@ -130,7 +131,7 @@ export async function handleReaderRoute(request, env, url) {
     if (!article) return json({ comments: [] });
     const { results } = await db.prepare(
       `SELECT c.id, c.body, c.status, c.editors_pick, c.created_at, c.reader_id,
-              COALESCE(r.display_name, 'Видалений акаунт') AS author,
+              COALESCE(r.display_name, 'Автор видалив свій акаунт') AS author,
               (SELECT COUNT(*) FROM comment_helpful h WHERE h.comment_id = c.id) AS helpful
        FROM comments c LEFT JOIN readers r ON r.id = c.reader_id
        WHERE c.article_id = ? AND (c.status = 'approved' OR (c.status = 'pending' AND c.reader_id = ?))
@@ -200,7 +201,7 @@ async function handleModeration(request, env, url) {
       : `c.status = '${status}'`;
     const { results } = await db.prepare(
       `SELECT c.id, c.body, c.status, c.editors_pick, c.created_at, a.slug, a.title,
-              r.id AS reader_id, COALESCE(r.display_name, 'Видалений акаунт') AS author, r.blocked_at,
+              r.id AS reader_id, COALESCE(r.display_name, 'Автор видалив свій акаунт') AS author, r.blocked_at,
               (SELECT COUNT(*) FROM comment_reports cr WHERE cr.comment_id = c.id AND cr.resolved_at IS NULL) AS open_reports
        FROM comments c JOIN articles a ON a.id = c.article_id LEFT JOIN readers r ON r.id = c.reader_id
        WHERE ${where} ORDER BY c.created_at ASC LIMIT 200`
@@ -232,6 +233,16 @@ async function handleModeration(request, env, url) {
       return json({ ok: true });
     }
     return json({ error: "bad_action" }, 400);
+  }
+
+  // Видалення акаунта на прохання читача (лист на info@): лише адміністратор.
+  // Акаунт у спільному входi (Supabase) адміністратор видаляє окремо.
+  const del = url.pathname.match(/^\/api\/admin\/readers\/([0-9a-f-]{36})\/delete$/i);
+  if (del && request.method === "POST") {
+    if (user.role !== "admin") return json({ error: "forbidden" }, 403);
+    const body = await request.json().catch(() => ({}));
+    const ok = await deleteReaderAccount(db, del[1].toLowerCase(), { deleteComments: body.deleteComments === true });
+    return json(ok ? { ok: true } : { error: "not_found" }, ok ? 200 : 404);
   }
 
   const block = url.pathname.match(/^\/api\/admin\/readers\/([0-9a-f-]{36})\/(block|unblock)$/i);

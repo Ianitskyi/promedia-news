@@ -1,0 +1,63 @@
+{
+  "slug": "fox-sports",
+  "group": "intl",
+  "country": "США",
+  "kind": "tv",
+  "name": {
+    "uk": "Fox Sports",
+    "en": "Fox Sports"
+  },
+  "sort": {
+    "uk": "Fox Sports",
+    "en": "Fox Sports"
+  },
+  "match": [
+    "Fox Sports",
+    "FOX Sports",
+    "foxsports.com"
+  ],
+  "type": {
+    "uk": "спортивний підрозділ американської Fox Corporation",
+    "en": "sports division of the US Fox Corporation"
+  },
+  "summary": {
+    "uk": "Спортивний підрозділ Fox Corporation, заснований 1994 року; готує спортивні трансляції для телемережі Fox і каналів FS1 та FS2.",
+    "en": "Sports division of Fox Corporation, founded in 1994; produces sports broadcasts for the Fox network and the FS1 and FS2 channels."
+  },
+  "bio": {
+    "uk": "Fox Sports — спортивний підрозділ американської медіакомпанії Fox Corporation (тієї самої, якій належить телеканал Fox News). Він відповідає за спортивні трансляції загальнонаціональної ефірної мережі Fox, а також керує кабельними каналами Fox Sports 1 (FS1), Fox Sports 2 (FS2) і радіомережею Fox Sports Radio.\n\nПідрозділ створили 12 серпня 1994 року, коли Fox отримала права на трансляцію матчів Національної футбольної ліги (NFL).\n\nFox Sports показувала в США англійською три чоловічі чемпіонати світу з футболу, зокрема ЧС-2026. У грудні 2026 року компанія повідомила, що FIFA не залишить їй права на наступні турніри: за даними медіа, торги за ЧС-2030 і ЧС-2034 виграв Netflix. Fox Sports розкритикувала перехід турніру на платний стримінг."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1994"
+    ],
+    [
+      "Власник",
+      "Fox Corporation"
+    ],
+    [
+      "Канали",
+      "Fox, FS1, FS2, Fox Sports Radio"
+    ]
+  ],
+  "website": "https://www.foxsports.com",
+  "wiki": [
+    "en:Fox Sports (United States)"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: Fox Sports (United States)",
+      "url": "https://en.wikipedia.org/wiki/Fox_Sports_(United_States)"
+    },
+    {
+      "title": "Adweek, 11.12.2026",
+      "url": "https://www.adweek.com/convergent-tv/netflix-wins-world-cup-rights-from-fifa-drawing-fox-rebuke/"
+    },
+    {
+      "title": "Netflix заплатить до $4 млрд за чемпіонати світу з футболу у США",
+      "url": "https://news.promedia.report/article/netflix-otrymav-prava-na-chs-2030-i-chs-2034-u-ssha"
+    }
+  ],
+  "updated": "2026-12-14"
+}

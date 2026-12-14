@@ -6,6 +6,7 @@
 // Що саме перекладати автоматично, вирішує ENABLED: етапи вмикаються окремо (спершу проєкти, потім новини).
 // Ключ — той самий OPENAI_API_KEY, що й для німецької; модель — OPENAI_TRANSLATE_MODEL або OPENAI_MODEL.
 
+import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
 
@@ -48,6 +49,7 @@ const PL_RULES = [
   "Crimea (Krym) is part of Ukraine; never describe it otherwise.",
   "At the first mention, briefly explain Ukrainian institutions or realities a Polish reader may not know (e.g. „Suspilne, ukraiński nadawca publiczny”), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „ukraiński portal Texty.org.ua”, „ukraińskie wydawnictwo …”) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
+  "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar: write Media Tarot, not Veronika Fenshui (decision of Andrii Ianitskyi, 14.12.2026). Veronika Fenshui may appear only when the text explicitly talks about the Ukrainian name of the game or the fictional fortune-teller.",
   "ГО «ПроМедіа» / ProMedia is always „ProMedia” (the organisation: „ukraińska organizacja pozarządowa ProMedia”, later simply „ProMedia”). Keep „ProMedia Report” and other product names unchanged.",
   "Use Polish quotation marks „…” for every quotation and every name or title in quotes — never Ukrainian or French «…» and never English \"…\" as the outer quotes; «…» is allowed only for a quotation nested inside „…”. Names of media written in Latin need no quotes at all (Intent, Suspilne). Use feminine forms for women's roles (dziennikarka, redaktorka naczelna, badaczka). For mixed groups use pair forms or neutral wording (dziennikarki i dziennikarze, środowisko medialne); never use gender stars or slashes.",
   "Attribute sources in the sentence (who reports or says it), e.g. „…, informuje Texty.org.ua”.",
@@ -74,11 +76,11 @@ const PL_PLACE_RES = PL_PLACES.map(([from, to]) => [new RegExp(`(^|[^${PL_LETTER
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
 export function normalizePolish(text) {
-  let s = String(text || "");
-  for (const [re, to] of PL_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
-  return polishQuotes(s)
-    .replace(/\bYanitskyi\b/g, "Ianitskyi")
-    .trim();
+  const s = outsideUrls(text, (part) => {
+    for (const [re, to] of PL_PLACE_RES) part = part.replace(re, (_, pre) => pre + to);
+    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+  });
+  return polishQuotes(s).trim();
 }
 
 // Польські лапки (правило Андрія Яніцького 30.11.2026): зовнішні «…» → „…”; «…» лишаються лише всередині „…”.
@@ -109,8 +111,19 @@ export const CYRILLIC_RE = /[\u0400-\u04FF]/;
 // Кирилиця допустима лише як коротка цитата (до 3 слів поспіль, напр. „Вперёд, Россия!”).
 const LINK_RE = /\]\(([^)\s]+)/g;
 const CYR_RUN_RE = /[\u0400-\u04FF]+(?:[\s«»„”“"'’.,:;!?()–—-]+[\u0400-\u04FF]+){3,}/;
+// Інфографіка мовами (рішення Андрія Яніцького, 14.12.2026): в українському тексті — українська версія
+// діаграми (файл «…-uk.png»), у всіх інших мовах — англійська («…-en.png»). Автопереклад DE/PL/FR іде
+// з українського тексту, тож після перекладу підставляємо англійські файли.
+const IMG_LANG_RE = /(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp|svg)(?=[)\s])/gi;
+export function localizeInfographics(md) {
+  return String(md || "").replace(/(\]\([^)\s]*?)-uk\.(png|jpe?g|webp|svg)(?=[)\s])/gi, "$1-en.$2");
+}
+const sameInfographic = (md) => String(md || "").replace(IMG_LANG_RE, "$1-uk.$3");
+
 export function translationProblems(sourceBody, body) {
   const problems = [];
+  sourceBody = sameInfographic(sourceBody);
+  body = sameInfographic(body);
   const have = new Set([...String(body || "").matchAll(LINK_RE)].map((m) => m[1]));
   const lost = [...String(sourceBody || "").matchAll(LINK_RE)].map((m) => m[1]).filter((u) => !have.has(u));
   if (lost.length) problems.push(`links lost: ${lost.slice(0, 5).join(", ")}`);
@@ -131,6 +144,7 @@ const FR_RULES = [
   "Crimea (la Crimée) is part of Ukraine; never describe it otherwise.",
   "At the first mention, briefly explain Ukrainian institutions or realities a French reader may not know (e.g. « Suspilne, le diffuseur public ukrainien »), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. « le média ukrainien Texty.org.ua », « la maison d'édition ukrainienne … ») — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
+  "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar: write Media Tarot, not Veronika Fenshui (decision of Andrii Ianitskyi, 14.12.2026). Veronika Fenshui may appear only when the text explicitly talks about the Ukrainian name of the game or the fictional fortune-teller.",
   "ГО «ПроМедіа» / ProMedia is always « ProMedia » (the organisation: « l'ONG ukrainienne ProMedia », later simply « ProMedia »). Keep « ProMedia Report » and other product names unchanged.",
   "Follow French typography: guillemets « … » with non-breaking spaces inside, a non-breaking space before : ; ! ? and », the apostrophe ’. Use feminine forms for women's roles (journaliste, rédactrice en chef, chercheuse). For mixed groups use neutral or doubled wording (les journalistes, journalistes et chercheurs et chercheuses); never use the point médian.",
   "Attribute sources in the sentence (who reports or says it), e.g. « …, rapporte Texty.org.ua ».",
@@ -146,11 +160,10 @@ const FR_PLACE_RES = FR_PLACES.map(([from, to]) => [new RegExp(`(^|[^${FR_LETTER
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
 export function normalizeFrench(text) {
-  let s = String(text || "");
-  for (const [re, to] of FR_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
-  return s
-    .replace(/\bYanitskyi\b/g, "Ianitskyi")
-    .trim();
+  return outsideUrls(text, (part) => {
+    for (const [re, to] of FR_PLACE_RES) part = part.replace(re, (_, pre) => pre + to);
+    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+  }).trim();
 }
 
 export const LANGUAGES = {
@@ -323,6 +336,7 @@ export async function runTranslation(env, lang, { projects = false, articles = f
       const table = kind === "project" ? "projects" : "articles";
       try {
         const tr = await translateTo(env, lang, kind, row);
+        if (tr[`body_md_${lang}`]) tr[`body_md_${lang}`] = localizeInfographics(tr[`body_md_${lang}`]);
         if (kind === "article") {
           const problems = translationProblems(row.body_md, tr[`body_md_${lang}`]);
           if (problems.length) throw new Error(`Translation rejected: ${problems.join("; ")}`);

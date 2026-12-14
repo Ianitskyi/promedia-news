@@ -1,0 +1,11 @@
+# Вітрина розділу «Ігри» (games.promedia.report) — статичні сторінки, згенеровані hubs-site/build.py.
+# Картки ведуть на власні адреси проєктів (план навігації, Андрій Яніцький, 07 і 13.12.2026).
+# Резервна адреса: promedia-games.a-ianitskyi.workers.dev.
+name = "promedia-games"
+compatibility_date = "2026-12-01"
+workers_dev = true
+routes = [{ pattern = "games.promedia.report", custom_domain = true }]
+
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"

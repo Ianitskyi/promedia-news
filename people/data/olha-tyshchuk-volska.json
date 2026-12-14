@@ -1,0 +1,69 @@
+{
+  "slug": "olha-tyshchuk-volska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Ольга Тищук-Вольська",
+    "en": "Olha Tyshchuk-Volska"
+  },
+  "sort": {
+    "uk": "Тищук-Вольська Ольга",
+    "en": "Tyshchuk-Volska Olha"
+  },
+  "aliases": [
+    "Ольга Тищук",
+    "Olha Tyshchuk"
+  ],
+  "role": {
+    "uk": "керівниця агенції Tyshchuk Digital HUB, експертка з розвитку YouTube-каналів",
+    "en": "head of the Tyshchuk Digital HUB agency, YouTube channel development expert"
+  },
+  "summary": {
+    "uk": "Українська експертка з розвитку YouTube-каналів, власниця і керівниця агенції Tyshchuk Digital HUB. Щороку складає рейтинг інформаційних блогерів на YouTube.",
+    "en": "Ukrainian YouTube channel development expert, owner and head of the Tyshchuk Digital HUB agency. Compiles an annual ranking of news and politics bloggers on YouTube."
+  },
+  "bio": {
+    "uk": "Ольга Тищук-Вольська — експертка з розвитку YouTube-каналів, власниця і керівниця агенції Tyshchuk Digital HUB, заснованої 2023 року. Агенція допомагає медіа й авторам розвивати канали на YouTube і в соцмережах; серед її клієнтів — Суспільне, «5 канал», «Еспресо», «Факти», OBOZ.UA, Hit FM.\n\nПані Ольга другий рік поспіль складає рейтинг інформаційних блогерів, яких дивляться українці, на основі даних сервісу аналітики SubSub і публікує його у Facebook. У грудні 2025 року вона оцінила, що два канали Дмитра Гордона принесли йому щонайменше мільйон доларів на переглядах. Як гостя подкасту «Сигнал і Шум» розповідала, як влаштований і як заробляє український YouTube.",
+    "en": "Olha Tyshchuk-Volska is a YouTube channel development expert and the owner and head of Tyshchuk Digital HUB, an agency founded in 2023. The agency helps media and creators grow their channels on YouTube and social networks; its clients include Suspilne, 5 Kanal, Espreso, Fakty, OBOZ.UA and Hit FM.\n\nFor the second year running she has compiled a ranking of the news and politics bloggers Ukrainians watch, based on data from the SubSub analytics service, and published it on Facebook. In December 2025 she estimated that Dmytro Gordon's two channels earned him at least one million dollars from views. As a guest of the podcast Signal i Shum, she talked about how Ukrainian YouTube works and earns money."
+  },
+  "facts": [
+    [
+      "Посада",
+      "власниця і керівниця Tyshchuk Digital HUB"
+    ],
+    [
+      "Сфера",
+      "розвиток YouTube-каналів"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Tyshchuk"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Cases.media: Tyshchuk Digital Hub",
+      "url": "https://cases.media/en/tyshchuk-digital-hub"
+    },
+    {
+      "title": "dev.ua: Два YouTube-канали Гордона принесли йому щонайменше $1 млн за цей рік, 16.12.2025",
+      "url": "https://dev.ua/news/dva-youtube-kanaly-hordona-prynesly-iomu-shchonaimenshe-1-mln-za-tsei-rik-sternenko-ta-portnykov-zarobyly-vtrychi-menshe-khto-shche-v-topi-ukrainskoho-youtube-1765869746"
+    },
+    {
+      "title": "Mezha.ua: подкаст «Сигнал і Шум» з Ольгою Тищук",
+      "url": "https://mezha.ua/blogs/skilki-naspravdi-zaroblyayut-na-youtube-shantazh-straykami-ta-chi-varto-yti-v-shorts-noviy-vipusk-podkastu-signal-i-shum-317103/amp/"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube зріс, а хто втратив глядачів у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://dev.ua/news/dva-youtube-kanaly-hordona-prynesly-iomu-shchonaimenshe-1-mln-za-tsei-rik-sternenko-ta-portnykov-zarobyly-vtrychi-menshe-khto-shche-v-topi-ukrainskoho-youtube-1765869746",
+    "quote": "керівниця Tyshchuk Digital HUB Ольга Тищук-Вольська"
+  }
+}

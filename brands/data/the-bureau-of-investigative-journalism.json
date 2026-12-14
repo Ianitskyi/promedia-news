@@ -1,0 +1,57 @@
+{
+  "slug": "the-bureau-of-investigative-journalism",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "investigative",
+  "name": {
+    "uk": "The Bureau of Investigative Journalism",
+    "en": "The Bureau of Investigative Journalism"
+  },
+  "sort": {
+    "uk": "Bureau of Investigative Journalism",
+    "en": "Bureau of Investigative Journalism"
+  },
+  "aliases": [
+    "TBIJ"
+  ],
+  "type": {
+    "uk": "британська некомерційна розслідувальна редакція",
+    "en": "UK non-profit investigative newsroom"
+  },
+  "summary": {
+    "uk": "Британська некомерційна редакція журналістських розслідувань у Лондоні.",
+    "en": "UK non-profit investigative journalism newsroom based in London."
+  },
+  "bio": {
+    "uk": "The Bureau of Investigative Journalism (TBIJ) — незалежна некомерційна редакція журналістських розслідувань у Лондоні, заснована 2010 року. Вона працює на гроші благодійних фондів і читачів та публікує розслідування на своєму сайті й разом із партнерськими медіа.\n\n1 грудня 2026 року TBIJ повідомила про вакансію Google DeepMind: компанія шукає директора, який має «додати рекламу в застосунок Gemini». Після запиту редакції Google змінила назву вакансії, а опис залишила."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2010"
+    ],
+    [
+      "Місто",
+      "Лондон"
+    ],
+    [
+      "Модель",
+      "некомерційна, фонди й читачі"
+    ]
+  ],
+  "website": "https://www.thebureauinvestigates.com",
+  "wiki": [
+    "en:The Bureau of Investigative Journalism"
+  ],
+  "sources": [
+    {
+      "title": "The Bureau of Investigative Journalism, 01.12.2026",
+      "url": "https://www.thebureauinvestigates.com/stories/2026-12-01/google-to-roll-out-ads-on-gemini-and-use-chat-data-for-targeting"
+    },
+    {
+      "title": "Google змінила назву вакансії про рекламу в Gemini після запиту журналістів",
+      "url": "https://news.promedia.report/article/google-shukaie-dyrektora-shchob-zapustyty-reklamu-v-chatboti-gemini"
+    }
+  ],
+  "updated": "2026-12-14"
+}

@@ -1,0 +1,73 @@
+{
+  "slug": "serhii-sternenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Сергій Стерненко",
+    "en": "Serhii Sternenko"
+  },
+  "sort": {
+    "uk": "Стерненко Сергій",
+    "en": "Sternenko Serhii"
+  },
+  "aliases": [
+    "Стерненко",
+    "STERNENKO"
+  ],
+  "role": {
+    "uk": "громадський діяч, волонтер, автор YouTube-каналу STERNENKO",
+    "en": "civic activist, volunteer, author of the STERNENKO YouTube channel"
+  },
+  "summary": {
+    "uk": "Український громадський діяч і волонтер, автор YouTube-каналу STERNENKO з понад двома мільйонами підписників. У 2026 році був радником міністра оборони з питань застосування дронів.",
+    "en": "Ukrainian civic activist and volunteer, author of the STERNENKO YouTube channel with over two million subscribers. In 2026 he served as an adviser to the defence minister on the use of drones."
+  },
+  "bio": {
+    "uk": "Сергій Стерненко — український громадський діяч, волонтер і блогер. Його YouTube-канал STERNENKO, де він розбирає новини війни й політики, має понад два мільйони підписників.\n\nУ січні 2026 року міністр оборони Михайло Федоров призначив його своїм радником з питань підвищення ефективності застосування безпілотників на фронті. Згодом пан Сергій залишив цю посаду й зосередився на благодійному фонді «Спільнота Стерненка», який закуповує дрони для фронту.\n\nЗа даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал STERNENKO зібрав 226 мільйонів переглядів — на 64% більше, ніж роком раніше.",
+    "en": "Serhii Sternenko is a Ukrainian civic activist, volunteer and blogger. His YouTube channel STERNENKO, where he analyses war and political news, has over two million subscribers.\n\nIn January 2026 Defence Minister Mykhailo Fedorov appointed him as an adviser on making the use of drones at the front more effective. He later left the post to focus on the charitable foundation Spilnota Sternenka, which buys drones for the front.\n\nAccording to the Tyshchuk Digital HUB agency, the STERNENKO channel drew 226 million views in January–August 2026, 64% more than a year earlier."
+  },
+  "facts": [
+    [
+      "Канал",
+      "STERNENKO (YouTube)"
+    ],
+    [
+      "Фонд",
+      "«Спільнота Стерненка»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Sternenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Forbes Україна: Волонтер Сергій Стерненко став радником міністра оборони, 23.01.2026",
+      "url": "https://forbes.ua/news/volonter-sergiy-sternenko-stav-radnikom-ministra-oboroni-z-pitan-zastosuvannya-bpla-na-fronti-23012026-35743"
+    },
+    {
+      "title": "Міністерство оборони України: Сергій Стерненко призначений радником",
+      "url": "https://mod.gov.ua/news/sergij-sternenko-priznachenij-radnikom-z-pitan-pidvishhennya-vikoristannya-bp-la-na-fronti-mihajlo-fedorov"
+    },
+    {
+      "title": "DOU: інтерв'ю із Сергієм Стерненком на DOU Day Picnic 2026",
+      "url": "https://dou.ua/lenta/interviews/sternenko-about-technologies/"
+    },
+    {
+      "title": "ZAXID.NET: Міністр оборони призначив волонтера Сергія Стерненка своїм радником",
+      "url": "https://zaxid.net/ministr_oboroni_priznachiv_volontera_sergiya_sternenka_svoyi_radnikom_n1628654"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://forbes.ua/news/volonter-sergiy-sternenko-stav-radnikom-ministra-oboroni-z-pitan-zastosuvannya-bpla-na-fronti-23012026-35743",
+    "quote": "Громадський діяч та активіст Сергій Стерненко став радником з питань підвищення ефективності використання безпілотних літальних апаратів на фронті."
+  }
+}

@@ -423,6 +423,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "opora",
+    "tag": "Громадянська мережа ОПОРА",
+    "aliases": [
+      "ОПОРА",
+      "OPORA"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Громадянська мережа ОПОРА",
+      "en": "Civil Network OPORA"
+    },
+    "type": {
+      "uk": "українська громадська організація й аналітичний центр",
+      "en": "Ukrainian civil society organisation and think tank"
+    },
+    "summary": {
+      "uk": "Українська громадська мережа й аналітичний центр, що з 2006 року спостерігає за виборами, досліджує дезінформацію та політичну участь українців.",
+      "en": "Ukrainian civil network and think tank that has observed elections since 2006 and researches disinformation and political participation."
+    }
+  },
+  {
     "slug": "detektor-media",
     "tag": "Детектор медіа",
     "aliases": [
@@ -442,6 +465,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське видання й громадська організація, що з 2004 року аналізує медіа, медіаправо й дезінформацію.",
       "en": "Ukrainian outlet and NGO analysing media, media law and disinformation since 2004."
+    }
+  },
+  {
+    "slug": "dilo",
+    "tag": "Діло",
+    "aliases": [
+      "«Діло»"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Діло",
+      "en": "Dilo"
+    },
+    "type": {
+      "uk": "найстаріша українська щоденна газета Галичини (1880–1939)",
+      "en": "oldest Ukrainian daily newspaper in Galicia (1880–1939)"
+    },
+    "summary": {
+      "uk": "Українська газета, що виходила у Львові з 1880 по 1939 рік, з 1888 року — щодня. Найдавніший український щоденник Галичини.",
+      "en": "Ukrainian newspaper published in Lviv from 1880 to 1939, daily from 1888. The oldest Ukrainian daily in Galicia."
     }
   },
   {
@@ -1560,6 +1605,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "fama",
+    "tag": "Фама",
+    "aliases": [
+      "«Фама»",
+      "ФАМА"
+    ],
+    "group": "ua",
+    "kind": "agency",
+    "country": "Україна",
+    "name": {
+      "uk": "Фама",
+      "en": "Fama"
+    },
+    "type": {
+      "uk": "українська рекламна агенція у Львові (1937–1939)",
+      "en": "Ukrainian advertising agency in Lviv (1937–1939)"
+    },
+    "summary": {
+      "uk": "Рекламна агенція, яку 1937 року заснували у Львові Роман Шухевич і Богдан Чайківський. Розміщувала оголошення в пресі, робила вітрини, вивіски, кінорекламу й працювала на українські кооперативи.",
+      "en": "Advertising agency founded in Lviv in 1937 by Roman Shukhevych and Bohdan Chaikivskyi. It placed press ads, dressed shop windows, made signs and cinema ads, and worked for Ukrainian co-operatives."
+    }
+  },
+  {
     "slug": "fokus",
     "tag": "Фокус",
     "aliases": [],
@@ -1753,6 +1821,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське онлайн-медіа про Близький Схід, засноване 2012 року у Вашингтоні.",
       "en": "US digital outlet covering the Middle East, founded in Washington in 2012."
+    }
+  },
+  {
+    "slug": "amazon-prime-video",
+    "tag": "Amazon Prime Video",
+    "aliases": [
+      "Prime Video"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Amazon Prime Video",
+      "en": "Amazon Prime Video"
+    },
+    "type": {
+      "uk": "стримінговий сервіс Amazon",
+      "en": "Amazon's streaming service"
+    },
+    "summary": {
+      "uk": "Стримінговий сервіс фільмів, серіалів і спортивних трансляцій компанії Amazon; працює з 2006 року.",
+      "en": "Amazon's streaming service for films, series and live sport; launched in 2006."
     }
   },
   {
@@ -2590,6 +2680,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "der-spiegel",
+    "tag": "Der Spiegel",
+    "aliases": [
+      "Spiegel",
+      "Шпіґель"
+    ],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Der Spiegel",
+      "en": "Der Spiegel"
+    },
+    "type": {
+      "uk": "німецький суспільно-політичний тижневик",
+      "en": "German weekly news magazine"
+    },
+    "summary": {
+      "uk": "Німецький суспільно-політичний тижневик із Гамбурга, перший номер якого вийшов 4 січня 1947 року в Ганновері.",
+      "en": "German weekly news magazine based in Hamburg; its first issue came out in Hanover on 4 January 1947."
+    }
+  },
+  {
     "slug": "deutsche-welle",
     "tag": "Deutsche Welle",
     "aliases": [
@@ -3145,6 +3258,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "fox-sports",
+    "tag": "Fox Sports",
+    "aliases": [],
+    "group": "intl",
+    "kind": "tv",
+    "country": "США",
+    "name": {
+      "uk": "Fox Sports",
+      "en": "Fox Sports"
+    },
+    "type": {
+      "uk": "спортивний підрозділ американської Fox Corporation",
+      "en": "sports division of the US Fox Corporation"
+    },
+    "summary": {
+      "uk": "Спортивний підрозділ Fox Corporation, заснований 1994 року; готує спортивні трансляції для телемережі Fox і каналів FS1 та FS2.",
+      "en": "Sports division of Fox Corporation, founded in 1994; produces sports broadcasts for the Fox network and the FS1 and FS2 channels."
+    }
+  },
+  {
     "slug": "france-24",
     "tag": "France 24",
     "aliases": [],
@@ -3205,6 +3338,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "gemini",
+    "tag": "Gemini",
+    "aliases": [
+      "Google Gemini"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Gemini",
+      "en": "Gemini"
+    },
+    "type": {
+      "uk": "чатбот і ШІ-асистент Google",
+      "en": "Google's chatbot and AI assistant"
+    },
+    "summary": {
+      "uk": "Чатбот і ШІ-асистент Google, який розробляє Google DeepMind.",
+      "en": "Google's chatbot and AI assistant, developed by Google DeepMind."
+    }
+  },
+  {
     "slug": "global-voices",
     "tag": "Global Voices",
     "aliases": [],
@@ -3222,6 +3377,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Міжнародна мережа авторів і перекладачів, яка з 2005 року розповідає про події, що їх оминають великі медіа.",
       "en": "International network of writers and translators covering under-reported stories since 2005."
+    }
+  },
+  {
+    "slug": "google",
+    "tag": "Google",
+    "aliases": [
+      "Alphabet"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Google",
+      "en": "Google"
+    },
+    "type": {
+      "uk": "американська технологічна компанія",
+      "en": "US technology company"
+    },
+    "summary": {
+      "uk": "Американська технологічна компанія: пошукова система, YouTube, рекламні сервіси й ШІ-асистент Gemini.",
+      "en": "US technology company behind the search engine, YouTube, advertising services and the Gemini AI assistant."
     }
   },
   {
@@ -3262,6 +3439,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Турецький опозиційний новинний телеканал, який у жовтні 2026 року втратив незалежне керівництво.",
       "en": "Turkish opposition news channel that lost its independent management in October 2026."
+    }
+  },
+  {
+    "slug": "handelsblatt",
+    "tag": "Handelsblatt",
+    "aliases": [],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Handelsblatt",
+      "en": "Handelsblatt"
+    },
+    "type": {
+      "uk": "німецька ділова щоденна газета",
+      "en": "German business daily"
+    },
+    "summary": {
+      "uk": "Головна німецька ділова газета, виходить з 1946 року в Дюссельдорфі; належить Handelsblatt Media Group.",
+      "en": "Germany's leading business daily, published in Düsseldorf since 1946; owned by Handelsblatt Media Group."
     }
   },
   {
@@ -3882,6 +4079,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "linkedin",
+    "tag": "LinkedIn",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "LinkedIn",
+      "en": "LinkedIn"
+    },
+    "type": {
+      "uk": "професійна соцмережа",
+      "en": "professional social network"
+    },
+    "summary": {
+      "uk": "Американська соцмережа для професійних контактів і пошуку роботи, що належить Microsoft.",
+      "en": "US social network for professional contacts and job search, owned by Microsoft."
+    }
+  },
+  {
     "slug": "malaysiakini",
     "tag": "Malaysiakini",
     "aliases": [],
@@ -4386,11 +4603,19 @@ export const BRANDS = [
     },
     "type": {
       "uk": "американське суспільне радіо",
-      "en": "US public radio network"
+      "en": "US public radio network",
+      "crh": "AQŞ cemaat radiosı",
+      "de": "Öffentliches Radio in den USA",
+      "pl": "Radio publiczne w USA",
+      "fr": "Radio publique américaine"
     },
     "summary": {
       "uk": "Американська некомерційна мережа суспільного радіо, заснована 1970 року.",
-      "en": "US non-profit public radio network founded in 1970."
+      "en": "US non-profit public radio network founded in 1970.",
+      "crh": "NPR — 1970 senesi AQŞta qurulğan, kâr maqsadı olmağan cemaat radiosı şebekesi.",
+      "de": "NPR ist ein 1970 gegründetes gemeinnütziges Netzwerk öffentlicher Radiosender in den USA.",
+      "pl": "NPR to amerykańska sieć radia publicznego działająca od 1970 roku jako organizacja non profit.",
+      "fr": "NPR est un réseau américain de radio publique à but non lucratif fondé en 1970."
     }
   },
   {
@@ -5142,6 +5367,46 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "subsub",
+    "tag": "SubSub",
+    "aliases": [],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "SubSub",
+      "en": "SubSub"
+    },
+    "type": {
+      "uk": "київська компанія-партнер YouTube, сервіси для авторів і аналітика ринку YouTube",
+      "en": "Kyiv-based YouTube partner company offering creator services and YouTube market analytics"
+    },
+    "summary": {
+      "uk": "Київська компанія, сертифікований партнер YouTube, яка з 2013 року допомагає авторам розвивати й монетизувати канали. Її сервіс SubSub Analytics відстежує ринок YouTube.",
+      "en": "Kyiv-based company and certified YouTube partner that has helped creators grow and monetise their channels since 2013. Its SubSub Analytics service monitors the YouTube market."
+    }
+  },
+  {
+    "slug": "surplus",
+    "tag": "Surplus",
+    "aliases": [],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Surplus",
+      "en": "Surplus"
+    },
+    "type": {
+      "uk": "німецький економічний журнал",
+      "en": "German economics magazine"
+    },
+    "summary": {
+      "uk": "Берлінське економічне медіа з прогресивною позицією: журнал раз на два місяці, сайт, подкаст і розсилка; з грудня 2026 року запускає англомовну версію.",
+      "en": "Berlin-based progressive economics outlet: a bimonthly magazine, website, podcast and newsletter; launching an English edition from December 2026."
+    }
+  },
+  {
     "slug": "t24",
     "tag": "T24",
     "aliases": [],
@@ -5303,6 +5568,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Найбільша щоденна газета Бостона, заснована 1872 року.",
       "en": "Boston's largest daily newspaper, founded in 1872."
+    }
+  },
+  {
+    "slug": "the-bureau-of-investigative-journalism",
+    "tag": "The Bureau of Investigative Journalism",
+    "aliases": [
+      "TBIJ"
+    ],
+    "group": "intl",
+    "kind": "investigative",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "The Bureau of Investigative Journalism",
+      "en": "The Bureau of Investigative Journalism"
+    },
+    "type": {
+      "uk": "британська некомерційна розслідувальна редакція",
+      "en": "UK non-profit investigative newsroom"
+    },
+    "summary": {
+      "uk": "Британська некомерційна редакція журналістських розслідувань у Лондоні.",
+      "en": "UK non-profit investigative journalism newsroom based in London."
     }
   },
   {
@@ -5888,6 +6175,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tyshchuk-digital-hub",
+    "tag": "Tyshchuk Digital HUB",
+    "aliases": [
+      "TDHub",
+      "Tyshchuk Digital Hub"
+    ],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "Tyshchuk Digital HUB",
+      "en": "Tyshchuk Digital HUB"
+    },
+    "type": {
+      "uk": "київська агенція з розвитку YouTube-каналів медіа й авторів",
+      "en": "Kyiv-based agency that develops YouTube channels for media and creators"
+    },
+    "summary": {
+      "uk": "Київська агенція, заснована 2023 року, яка допомагає медіа й авторам розвивати YouTube-канали та сторінки в соцмережах. Очолює Ольга Тищук-Вольська. Щороку складає рейтинг інформаційних блогерів.",
+      "en": "Kyiv-based agency founded in 2023 that helps media and creators grow their YouTube channels and social media pages. Headed by Olha Tyshchuk-Volska. Compiles an annual ranking of news and politics bloggers."
+    }
+  },
+  {
     "slug": "ua-news",
     "tag": "UA.NEWS",
     "aliases": [],
@@ -6125,6 +6435,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Технологічне видання про Windows, Xbox, ігри та продукти Microsoft; належить британській компанії Future.",
       "en": "Tech site covering Windows, Xbox, gaming and Microsoft products; owned by UK publisher Future."
+    }
+  },
+  {
+    "slug": "wirtschaftswoche",
+    "tag": "WirtschaftsWoche",
+    "aliases": [
+      "Wirtschaftswoche",
+      "WiWo"
+    ],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Німеччина",
+    "name": {
+      "uk": "WirtschaftsWoche",
+      "en": "WirtschaftsWoche"
+    },
+    "type": {
+      "uk": "німецький діловий тижневик",
+      "en": "German business weekly"
+    },
+    "summary": {
+      "uk": "Німецький діловий тижневик із Дюссельдорфа, що веде історію з 1926 року; належить Handelsblatt Media Group.",
+      "en": "German business weekly from Düsseldorf, tracing its history to 1926; owned by Handelsblatt Media Group."
     }
   },
   {

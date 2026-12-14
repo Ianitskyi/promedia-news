@@ -1,0 +1,149 @@
+{
+  "slug": "yak-porno-navchylo-liudei-platyty-za-onlain-kontent-v2",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "ab0312cf2d35cd8e6589c19eb6b55e53b1d9371c",
+  "reviewedAt": "2026-12-14T09:27:22.777Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "У джерелі Los Angeles Business Journal сказано, що Danni’s Hard Drive — subscription-based adult entertainment service, заснований Danni Ashe; це було в 1995 році.",
+        "claim": "У 1995 році Денні Еш запустила платний сайт Danni's Hard Drive і стала однією з перших, хто заробляв в інтернеті на підписці.",
+        "sourceUrl": "https://labusinessjournal.com/news/fastrack-3/",
+        "status": "confirmed",
+        "fix": "Без фактичної правки."
+      },
+      {
+        "evidence": "Той самий матеріал LABJ пише, що щомісячний виторг зріс із близько $10,000 у 1995 році до $140,000 на момент публікації.",
+        "claim": "Виторг сайту зріс приблизно з 10 тисяч доларів на місяць у 1995 році до 140 тисяч.",
+        "sourceUrl": "https://labusinessjournal.com/news/fastrack-3/",
+        "status": "confirmed",
+        "fix": "Без фактичної правки."
+      },
+      {
+        "evidence": "У інтерв’ю PBS Ashe каже, що команда розробляла streaming video technology, hosting technologies, credit card scrubbing technologies та processing.",
+        "claim": "Компанії довелося самостійно розробляти технології потокового відео, хостингу й перевірки банківських карток.",
+        "sourceUrl": "https://www.pbs.org/wgbh/pages/frontline/shows/porn/interviews/ashe.html",
+        "status": "confirmed",
+        "fix": "Без фактичної правки."
+      },
+      {
+        "evidence": "Стаття Smithsonian пояснює, що ранні Betamax-касети записували до години, а ранні VHS — до двох годин.",
+        "claim": "Перші касети Betamax записували лише годину, а VHS — дві.",
+        "sourceUrl": "https://www.smithsonianmag.com/smithsonian-institution/this-revolutionary-but-largely-forgotten-video-recorder-debuted-50-years-ago-devoted-fans-say-the-machine-had-the-best-quality-of-its-time-180987794/",
+        "status": "confirmed",
+        "fix": "Без фактичної правки."
+      },
+      {
+        "evidence": "У джерелі LABJ/цієї ж історії live video chat sessions уже з’являються в 1997 році, тобто це не кінець 1990-х, а щонайпізніше середина десятиліття.",
+        "claim": "Ще наприкінці 1990-х Danni's Hard Drive запустив для передплатників живі відеочати з моделями.",
+        "sourceUrl": "https://labusinessjournal.com/news/fastrack-3/",
+        "status": "wrong",
+        "fix": "Замініть на точніший часовий маркер: або «у 1997 році», або «у середині 1990-х»."
+      },
+      {
+        "evidence": "У наданому тексті NPR/історія про AOL є недоступною, а знайдений пошук підтверджує лише загальну тезу про те, що перша частина вебу, яка почала заробляти, — це порно; конкретної фрази про AOL там немає.",
+        "claim": "В індустрії AOL навіть прозивали «домом, який збудував секс-чат».",
+        "sourceUrl": "https://www.npr.org/2010/03/07/124419606/thank-sex-for-making-the-internet-hot",
+        "status": "unverifiable",
+        "fix": "Або знайдіть і відкрийте первинну стенограму NPR із цією фразою, або приберіть цю деталь і залиште лише те, що підтверджується джерелом."
+      },
+      {
+        "evidence": "Офіційні фінансові дані OnlyFans за 2024 рік підтверджують $7.22 млрд gross fan payments, близько $5.8 млрд виплат авторам, 4.634 млн creator accounts і 377.5 млн fan accounts.",
+        "claim": "Найбільша платформа цієї моделі — OnlyFans, заснована у 2016 році; за фінансовий 2024 рік фанати заплатили авторам $7.22 млрд, а самі автори отримали $5.8 млрд; на платформі зареєстровано 4.6 млн акаунтів авторів і 377.5 млн акаунтів фанатів.",
+        "sourceUrl": "https://finance.yahoo.com/news/onlyfans-gross-revenue-rises-9-120109374.html",
+        "status": "confirmed",
+        "fix": "Числа підтверджуються, але в тексті краще замінити зламане/неживе посилання на актуальне джерело — річний звіт Fenix або іншу робочу публікацію з тими самими цифрами."
+      },
+      {
+        "evidence": "Netflix Tudum у своєму таймлайні вказує, що Pornhub стартував у травні 2007 року з Matt Keezer на чолі.",
+        "claim": "Pornhub запустив веб-розробник Метт Кізер 25 травня 2007 року.",
+        "sourceUrl": "https://www.netflix.com/tudum/articles/pornhub-history-legal-timeline",
+        "status": "confirmed",
+        "fix": "Без фактичної правки."
+      },
+      {
+        "evidence": "TechSpot і SiliconANGLE пишуть про бан Mastercard/Visa після матеріалу NYT та про падіння кількості відео з приблизно 13.5 млн до 4.7 млн після чистки контенту.",
+        "claim": "У грудні 2020 року Mastercard і Visa заборонили використовувати свої картки на сайті, а кількість відео скоротилася приблизно з 13,5 до 4,7 мільйона.",
+        "sourceUrl": "https://www.techspot.com/news/87930-mastercard-visa-cut-ties-pornhub-following-new-york.html",
+        "status": "confirmed",
+        "fix": "Без фактичної правки."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "у «Базі» від monobank",
+        "problem": "Локальний приклад без пояснення; для ширшої міжнародної аудиторії він виглядає незрозуміло.",
+        "fix": "Або коротко поясніть, що це за сервіс, або замініть на універсальніший приклад на кшталт paid community / membership platform."
+      },
+      {
+        "fragment": "[youtube](https://www.youtube.com/watch?v=WTAay-4QUuY)",
+        "problem": "Сирий лінк замість нормальної відеовставки; у готовому матеріалі це виглядає як технічний чернетковий артефакт.",
+        "fix": "Оформіть як справжню YouTube-вставку в CMS або приберіть лінк із тіла тексту й перенесіть його в технічний блок."
+      },
+      {
+        "fragment": "⟦COMMONS:card⟧",
+        "problem": "У тексті лишився плейсхолдер замість реального файлу, автора й ліцензії.",
+        "fix": "Підставте конкретне зображення, вкажіть автора, джерело й ліцензію; не залишайте службові маркери в публікації."
+      },
+      {
+        "fragment": "⟦COMMONS:modem⟧",
+        "problem": "Той самий незаповнений плейсхолдер для ілюстрації.",
+        "fix": "Замінити на реальний файл із Wikimedia Commons або на інше легальне фото з повним кредитом."
+      },
+      {
+        "fragment": "⟦COMMONS:aol⟧",
+        "problem": "Ілюстрація не готова до верстки: немає конкретного файла й кредиту.",
+        "fix": "Підібрати реальний файл, дати автора, ліцензію й переконатися, що він відповідає змісту абзацу."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Матеріал загалом добре зібраний і спирається на джерела, але є одна явна хронологічна помилка, одна непідтверджена відсилка до NPR/AOL та кілька незавершених ілюстративних плейсхолдерів. Після виправлення цих місць текст можна буде доводити до публікації.",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons або Smithsonian National Museum of American History",
+        "what": "Фото Betamax і VHS для блоку про міф навколо форматної війни.",
+        "whereInText": "У розділі «Міф про VHS і Betamax».",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Офіційний річний звіт Fenix/OnlyFans або інший первинний документ із фінансовими даними",
+        "what": "Скрин або проста документальна інфографіка з цифрами: gross fan payments, creator payouts, creator/fan accounts.",
+        "whereInText": "У блоці «Від вебкамери до OnlyFans».",
+        "type": "document"
+      },
+      {
+        "sourceHint": "Netflix Tudum або офіційний матеріал Netflix",
+        "what": "Кадр або офіційний трейлер Money Shot: The Pornhub Story.",
+        "whereInText": "У блоці «Pornhub і ціна масштабу».",
+        "type": "video"
+      }
+    ],
+    "headlineOptions": [
+      "Як порно навчило інтернет брати гроші з аудиторії",
+      "Порно, VHS і перші онлайн-підписки: що насправді змінило медіа",
+      "Як дорослий контент став лабораторією для онлайн-платежів",
+      "Від Danni Ashe до OnlyFans: як порно стало піонером платного інтернету"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Трохи точніше сформулювати перший абзац: не просто про «порно загалом», а про ранню монетизацію інтернету й те, чому це важливо для медіа-економіки.",
+        "why": "Так читач одразу розумітиме, що текст не про сенсацію, а про бізнес-модель, яка потім перейшла в mainstream media."
+      },
+      {
+        "suggestion": "Прибрати або пояснити локальні приклади, які можуть бути неочевидні міжнародному читачеві.",
+        "why": "У вас аудиторія ширша за Україну, і такі посилання не мають висіти без пояснення."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "Ще наприкінці 1990-х Danni's Hard Drive запустив для передплатників живі відеочати з моделями.",
+        "rule": "Точність дат у хронології обов’язкова.",
+        "fix": "Не узагальнюйте 1997 рік як «кінець 1990-х»; використайте точну дату або нейтральніше формулювання."
+      }
+    ]
+  }
+}

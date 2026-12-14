@@ -1,0 +1,59 @@
+{
+  "slug": "joseph-stiglitz",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Джозеф Стігліц",
+    "en": "Joseph Stiglitz"
+  },
+  "sort": {
+    "uk": "Стігліц Джозеф",
+    "en": "Stiglitz Joseph"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський економіст, нобелівський лауреат, колумніст Surplus",
+    "en": "American economist, Nobel laureate, Surplus columnist"
+  },
+  "summary": {
+    "uk": "Американський економіст, лауреат Нобелівської премії з економіки 2001 року; писатиме колонки для англомовного Surplus.",
+    "en": "American economist, 2001 Nobel laureate in economics; will write columns for the English-language Surplus."
+  },
+  "bio": {
+    "uk": "Джозеф Стігліц — американський економіст, професор Колумбійського університету, лауреат Нобелівської премії з економіки 2001 року, колишній головний економіст Світового банку.\n\nУ грудні 2026 року засновник Surplus Лукас Шолле назвав його серед економістів, які регулярно писатимуть колонки для англомовної версії журналу."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професор Колумбійського університету"
+    ],
+    [
+      "Медіа",
+      "колумніст Surplus"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Joseph Stiglitz"
+    ],
+    "check": [
+      "Stiglitz"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Common Dreams: запуск англомовного Surplus",
+      "url": "https://www.commondreams.org/news/adam-tooze-substack"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.commondreams.org/news/adam-tooze-substack",
+    "quote": "Marina Mazzucato, and Joseph Stiglitz"
+  }
+}

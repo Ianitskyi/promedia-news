@@ -16,6 +16,7 @@
 // а на добу — не більше DAILY_LIMIT нових перевірок.
 
 import { logAiUsage } from "./aiUsage.js";
+import { htmlToText } from "./htmlText.js";
 
 const REPO_RAW = "https://raw.githubusercontent.com/Ianitskyi/promedia-news";
 const RULES_PATH = "docs/EDITORIAL_REVIEW_RULES.md";
@@ -94,6 +95,42 @@ async function fetchRepoFile(commit, path) {
   return text;
 }
 
+
+// Джерела, які скрипт не зміг завантажити з робочого середовища Claude (там мережа відкрита лише
+// для кількох сайтів), Worker довантажує сам — з Cloudflare відкривається майже весь інтернет.
+// Рішення Андрія Яніцького 14.12.2026: «Так, перенось». Ліміти: 12 000 знаків на джерело,
+// увесь запит — не більше MAX_TEXT; сайти, що не пускають ботів, не обходимо.
+const SOURCE_UA = "ProMediaNewsBot/1.0 (+https://promedia.report)";
+const PER_SOURCE = 12_000;
+const MISSING_RE = /### Джерело (\d+): (https?:\/\/\S+)\n\(текст не отримано:[^\n]*\)/g;
+
+async function fetchSourceForReview(url, fetcher) {
+  try {
+    const r = await fetcher(url, { signal: AbortSignal.timeout(15000), headers: { "User-Agent": SOURCE_UA, "Accept-Language": "uk,en;q=0.8" }, redirect: "follow" });
+    if (!r.ok) return null;
+    if (!/html|text\/plain/i.test(r.headers.get("content-type") || "")) return null;
+    const t = htmlToText(await r.text());
+    return t.length < 300 ? null : t;
+  } catch { return null; }
+}
+
+export async function fillMissingSources(text, fetcher = fetch) {
+  const missing = [...text.matchAll(MISSING_RE)].slice(0, 25);
+  if (!missing.length) return { text, filled: 0 };
+  const got = await Promise.all(missing.map(m => fetchSourceForReview(m[2], fetcher)));
+  let out = text, filled = 0;
+  missing.forEach((m, i) => {
+    const t = got[i];
+    if (!t) return;
+    const piece = t.slice(0, PER_SOURCE);
+    const block = `### Джерело ${m[1]}: ${m[2]}\n\n${piece}${piece.length < t.length ? "\n[…текст скорочено]" : ""}`;
+    if (out.length - m[0].length + block.length > MAX_TEXT) return;
+    out = out.replace(m[0], () => block);
+    filled++;
+  });
+  return { text: out, filled };
+}
+
 export function reviewInstructions(rules) {
   return [
     "Ти — незалежний редактор-рецензент ProMedia (news.promedia.report), «медіа про медіа» з України.",
@@ -104,8 +141,9 @@ export function reviewInstructions(rules) {
     "3. СТИЛЬ і правила редакції (нижче). Канцелярит, кліше, тавтології, русизми, кальки, незрозумілі речення, невідповідність часу дієслова.",
     "4. ПОДАЧА. Чи зрозуміло з першого абзацу, що сталося; структура; заголовок (чіпкий, але не перекручує суть) — дай 2–4 варіанти заголовка; чого бракує читачеві; що зайве.",
     "5. ІЛЮСТРАЦІЇ. Які реальні фото, відео (YouTube-вставки), звук, інфографіку чи документи варто додати і куди саме; де їх законно взяти (Wikimedia Commons, офіційні сторінки, сторінки джерела з авторством). Ніколи не пропонуй генерувати зображення ШІ.",
+    "6. КОНТЕКСТ (обов'язково, рішення 14.12.2026). Уяви читача, який нічого не знає про тему. Чи пояснено, що це за організація, мережа, явище чи людина, звідки вони взялися і чому це важливо для України / для медіа? Якщо ні — це порушення правил редакції: додай пункт у rules (правило «Контекст обов'язковий», fragment — місце першої згадки, fix — чого бракує і де взяти) і постав verdict major_fixes.",
     "Усі коментарі пиши українською. Поле fragment — точна цитата з тексту (коротко). Якщо проблем у розділі немає — порожній масив.",
-    "verdict: ready — можна показувати редакторові; minor_fixes — дрібні правки; major_fixes — є фактичні помилки, плагіат або порушення правил, які обов'язково виправити.",
+    "verdict: ready — можна показувати редакторові; minor_fixes — дрібні правки; major_fixes — є фактичні помилки, плагіат, брак контексту або порушення правил, які обов'язково виправити.",
     "",
     "ПРАВИЛА РЕДАКЦІЇ:",
     rules
@@ -241,6 +279,7 @@ async function startReview(request, env) {
   } catch (e) {
     return json({ error: "repo_fetch_failed", detail: e.message }, 400);
   }
+  text = (await fillMissingSources(text)).text;
 
   const now = new Date().toISOString();
   let started;

@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261214c1";
+const ASSET_V = "20261215c1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -52,8 +52,16 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
+  "Комісія з журналістської етики": "Commission on Journalistic Ethics", "суди": "courts",
+  "новинні пустелі": "news deserts",
+  "Пенні Абернаті": "Penny Abernathy",
+  "Меган Рубадо": "Meghan Rubado",
+  "Джей Дженнінгс": "Jay Jennings",
+  "Фонд розвитку медіа": "Media Development Foundation",
+  "Тисячовесна": "Tysiachovesna",
   "історія": "history",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Shukhevych",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Shukhevych", "Богдан Чайківський": "Bohdan Chaikivskyi", "Діло": "Dilo", "Фама": "Fama", 
   "ЦПД": "CCD", "мережа «Правда»": "the Pravda network", "нові медіа": "new media",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -135,6 +143,10 @@ const TAG_LABELS_EN = {
   "прозорість медіа": "media transparency",
   "ІМІ": "IMI (Institute of Mass Information)",
   "Франція": "France",
+  "Австралія": "Australia",
+  "Єгипет": "Egypt",
+  "платформи": "platforms",
+  "журналістська етика": "journalism ethics",
   "ліцензування контенту": "content licensing",
   "міжнародна журналістика": "international journalism",
   "Наталія Левочко": "Nataliia Levochko",
@@ -327,6 +339,10 @@ const TAG_LABELS_EN = {
   "доступ журналістів": "journalist access",
   "парламент": "parliament",
   "фактчекінг": "fact-checking",
+  "інфлюенсери": "influencers",
+  "медійні стартапи": "news start-ups",
+  "альтернативні медіа": "alternative media",
+  "корпоративна журналістика": "corporate journalism",
   "журналістські розслідування": "investigative journalism",
   "ІРРП": "RPDI",
   "Суспільне": "Suspilne",
@@ -387,8 +403,16 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
+  "Комісія з журналістської етики": "Jurnalist etikası komissiyası", "суди": "mahkemeler",
+  "новинні пустелі": "haber çölleri",
+  "Пенні Абернаті": "Penny Abernathy",
+  "Меган Рубадо": "Meghan Rubado",
+  "Джей Дженнінгс": "Jay Jennings",
+  "Фонд розвитку медіа": "Mediya İnkişaf Fondu",
+  "Тисячовесна": "Tysiachovesna",
   "історія": "tarih",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Şuheviç",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Şuheviç", "Богдан Чайківський": "Bogdan Çaykivskıy", "Діло": "Dilo", "Фама": "Fama", 
   "ЦПД": "Dezinformatsiyağa qarşı mubareze merkezi", "мережа «Правда»": "«Pravda» şebekesi", "нові медіа": "yañı mediyalar",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -481,6 +505,10 @@ const TAG_LABELS_CRH = {
   "Збройні сили України": "Ukraina Silâlı Quvetleri",
   "Німеччина": "Almaniya",
   "Франція": "Frantsiya",
+  "Австралія": "Avstraliya",
+  "Єгипет": "Mısır",
+  "платформи": "platformalar",
+  "журналістська етика": "jurnalistika etikası",
   "Норвегія": "Norvegiya",
   "Кропивницький": "Kropyvnytskyi",
   "Доступ. Медіа": "Dostup. Media",
@@ -635,6 +663,10 @@ const TAG_LABELS_CRH = {
   "доступ журналістів": "jurnalistlerniñ irişimi",
   "парламент": "parlament",
   "фактчекінг": "faktçeking",
+  "інфлюенсери": "influenserler",
+  "медійні стартапи": "mediya startapları",
+  "альтернативні медіа": "alternativ mediya",
+  "корпоративна журналістика": "korporativ jurnalistika",
   "журналістські розслідування": "jurnalist teftişleri",
   "ІРРП": "RPDI",
   "Суспільне": "Suspilne",
@@ -696,8 +728,9 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Комісія з журналістської етики": "Kommission für journalistische Ethik", "суди": "Gerichte",
   "історія": "Geschichte",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Schuchewytsch",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Schuchewytsch", "Богдан Чайківський": "Bohdan Tschajkiwskyj", "Діло": "Dilo", "Фама": "Fama", 
   "ЦПД": "Zentrum gegen Desinformation", "мережа «Правда»": "Pravda-Netzwerk", "нові медіа": "neue Medien",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -824,6 +857,7 @@ const TAG_LABELS_DE = {
   "Україна": "Ukraine", "Японія": "Japan", "Данія": "Dänemark", "медійні спільноти": "Medien-Communitys", "локальні медіа": "Lokalmedien",
   "карта спільнот": "Community-Karte", "медіаправо": "Medienrecht", "Верховна Рада": "Werchowna Rada",
   "доступ журналістів": "Zugang für Journalisten", "парламент": "Parlament", "фактчекінг": "Faktencheck",
+  "інфлюенсери": "Influencer", "медійні стартапи": "Medien-Start-ups", "альтернативні медіа": "alternative Medien", "корпоративна журналістика": "Corporate Journalism",
   "журналістські розслідування": "investigativer Journalismus", "ІРРП": "RPDI", "державний бюджет": "Staatshaushalt",
   "медіаполітика": "Medienpolitik", "незалежні медіа": "unabhängige Medien", "членство": "Mitgliedschaft",
   "Велика Британія": "Großbritannien", "Чернігів": "Tschernihiw", "Індонезія": "Indonesien",
@@ -841,8 +875,9 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Комісія з журналістської етики": "Komisja Etyki Dziennikarskiej", "суди": "sądy",
   "історія": "historia",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Szuchewycz",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Szuchewycz", "Богдан Чайківський": "Bohdan Czajkiwski", "Діло": "Diło", "Фама": "Fama", 
   "ЦПД": "Centrum Przeciwdziałania Dezinformacji", "мережа «Правда»": "sieć „Prawda”", "нові медіа": "nowe media",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -931,6 +966,7 @@ const TAG_LABELS_PL = {
   "інтерв’ю": "wywiad", "студенти": "studenci", "Україна": "Ukraina", "Японія": "Japonia", "Данія": "Dania", "медійні спільноти": "społeczności medialne",
   "локальні медіа": "media lokalne", "карта спільнот": "mapa społeczności", "медіаправо": "prawo mediów", "Верховна Рада": "Rada Najwyższa",
   "доступ журналістів": "dostęp dziennikarzy", "парламент": "parlament", "фактчекінг": "fact-checking",
+  "інфлюенсери": "influencerzy", "медійні стартапи": "startupy medialne", "альтернативні медіа": "media alternatywne", "корпоративна журналістика": "dziennikarstwo korporacyjne",
   "журналістські розслідування": "dziennikarstwo śledcze", "ІРРП": "RPDI", "державний бюджет": "budżet państwa",
   "медіаполітика": "polityka medialna", "незалежні медіа": "niezależne media", "членство": "członkostwo",
   "Велика Британія": "Wielka Brytania", "Чернігів": "Czernihów", "Індонезія": "Indonezja", "авторське право": "prawo autorskie",
@@ -947,8 +983,9 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Комісія з журналістської етики": "Commission d’éthique journalistique", "суди": "tribunaux",
   "історія": "histoire",
-  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Choukhevytch",
+  "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Choukhevytch", "Богдан Чайківський": "Bohdan Tchaïkivsky", "Діло": "Dilo", "Фама": "Fama", 
   "ЦПД": "Centre de lutte contre la désinformation", "мережа «Правда»": "réseau Pravda", "нові медіа": "nouveaux médias",
   "Ґледіс Тейбер": "Gladys Taber",
   "Оскар Зета Акоста": "Oscar Zeta Acosta",
@@ -1038,6 +1075,7 @@ const TAG_LABELS_FR = {
   "інтерв’ю": "interview", "студенти": "étudiants", "Україна": "Ukraine", "Японія": "Japon", "Данія": "Danemark", "медійні спільноти": "communautés médiatiques",
   "локальні медіа": "médias locaux", "карта спільнот": "carte des communautés", "медіаправо": "droit des médias", "Верховна Рада": "Verkhovna Rada",
   "доступ журналістів": "accès des journalistes", "парламент": "parlement", "фактчекінг": "fact-checking",
+  "інфлюенсери": "influenceurs", "медійні стартапи": "start-up médiatiques", "альтернативні медіа": "médias alternatifs", "корпоративна журналістика": "journalisme d’entreprise",
   "журналістські розслідування": "journalisme d’investigation", "ІРРП": "RPDI", "державний бюджет": "budget de l’État",
   "медіаполітика": "politique des médias", "незалежні медіа": "médias indépendants", "членство": "adhésion",
   "Велика Британія": "Royaume-Uni", "Чернігів": "Tchernihiv", "Індонезія": "Indonésie", "авторське право": "droit d’auteur",
@@ -1140,7 +1178,7 @@ function peopleBox(tags, lang) {
   const people = tags.map(personForTag).filter(p => p && !seen.has(p.slug) && seen.add(p.slug));
   if (!people.length) return "";
   const base = PEOPLE_BASE_URL.replace(/\/$/, "");
-  const prefix = lang === "en" || AI_LANGS.has(lang) ? "/en" : "";
+  const prefix = langPrefix(extLang(lang));
   const items = people.map((p) => {
     const name = lang === "uk" ? p.name.uk : (p.name.en || p.name.uk);
     const role = lang === "en" || AI_LANGS.has(lang) ? (p.role[lang] || p.role.en || p.role.uk) : p.role.uk;
@@ -1380,6 +1418,7 @@ function baseHead({ title, description, url, ogImage, lang, ogType, publishedAt,
   return `
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="stylesheet" href="/css/style.css?v=${ASSET_V}" />
 <title>${escapeHtml(title)}</title>
 <meta name="description" content="${escapeHtml(description)}" />
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
@@ -1410,7 +1449,7 @@ ${hasPl ? `<link rel="alternate" hreflang="pl" href="${escapeHtml(plUrl)}" />` :
 ${hasFr ? `<link rel="alternate" hreflang="fr" href="${escapeHtml(frUrl)}" />` : ""}
 <link rel="alternate" hreflang="x-default" href="${escapeHtml(ukUrl)}" />
 <link rel="icon" href="/favicon.png" type="image/png" />
-<link rel="stylesheet" href="/css/style.css?v=${ASSET_V}" />`;
+`;
 }
 
 const NAV_ARIA = { uk: "Проєкти ПроМедіа", en: "ProMedia projects", crh: "ProMedia leyhaları", de: "ProMedia-Projekte", pl: "Projekty ProMedia", fr: "Projets de ProMedia" };
@@ -1881,6 +1920,41 @@ export const PRACTICE_TOPICS = [
   { id: "team", labels: { uk: "Розвивати команду", en: "Develop your team", crh: "Komandanı inkişaf ettirmek", de: "Team entwickeln", pl: "Rozwijać zespół", fr: "Développer l’équipe" }, tags: ["журналістська освіта", "освіта", "навчання", "безпека журналістів", "ейджизм"] }
 ];
 
+const TOPIC_DESCRIPTIONS = {
+  audience: {
+    uk: "Як редакції створюють спільноти, залучають читачів до роботи над матеріалами та розвивають програми членства.",
+    en: "How newsrooms build communities, involve readers in reporting and develop membership programmes.",
+    crh: "Redaktsiyalar toplulıqlarnı nasıl qura, oquyıcılarnı haber azırlamağa nasıl celp ete ve azalıq programlarını nasıl inkişaf ettire.",
+    de: "Wie Redaktionen Communitys aufbauen, Leserinnen und Leser an Recherchen beteiligen und Mitgliedschaftsprogramme entwickeln.",
+    pl: "Jak redakcje budują społeczności, angażują czytelników w pracę nad materiałami i rozwijają programy członkowskie.",
+    fr: "Comment les rédactions créent des communautés, associent les lecteurs aux enquêtes et développent des programmes d’adhésion."
+  },
+  money: {
+    uk: "Звідки медіа отримують гроші та як редакції поєднують підтримку читачів, гранти й партнерства з місцевим бізнесом.",
+    en: "How media outlets combine reader revenue, grants and partnerships with local businesses.",
+    crh: "Media oquyıcılarnıñ destegini, grantlarnı ve yerli biznesnen işbirligini nasıl birleştire.",
+    de: "Wie Medien Einnahmen aus der Leserschaft, Fördermittel und Partnerschaften mit lokalen Unternehmen kombinieren.",
+    pl: "Jak media łączą wsparcie czytelników, granty i współpracę z lokalnymi firmami.",
+    fr: "Comment les médias associent soutien des lecteurs, subventions et partenariats avec les entreprises locales."
+  },
+  technology: {
+    uk: "Як журналісти використовують штучний інтелект, аналізують відкриті дані й перевіряють факти. Приклади та інструменти для редакцій.",
+    en: "How journalists use AI, analyse open data and check facts. Tools and examples from newsrooms.",
+    crh: "Jurnalistler suniy zekânı nasıl qullana, açıq malümatnı nasıl talil ete ve faktlarnı nasıl teşkere. Redaktsiyalar içün aletler ve misaller.",
+    de: "Wie Journalisten KI einsetzen, offene Daten analysieren und Fakten prüfen. Werkzeuge und Beispiele aus Redaktionen.",
+    pl: "Jak dziennikarze wykorzystują sztuczną inteligencję, analizują otwarte dane i weryfikują fakty. Narzędzia i przykłady z redakcji.",
+    fr: "Comment les journalistes utilisent l’IA, analysent les données ouvertes et vérifient les faits. Outils et exemples en rédaction."
+  },
+  team: {
+    uk: "Де навчатися журналістики, як розвивати професійні навички й дбати про безпеку колег у редакції та під час відряджень.",
+    en: "Journalism education, professional development and ways to keep reporters safe in the newsroom and on assignment.",
+    crh: "Jurnalistika tahsili, meslekî inkişaf ve jurnalistlerniñ redaktsiyada ve iş seferinde telükesizligi.",
+    de: "Journalistische Ausbildung, Weiterbildung und Sicherheit für Reporter in der Redaktion und unterwegs.",
+    pl: "Edukacja dziennikarska, rozwój zawodowy i bezpieczeństwo reporterów w redakcji i w terenie.",
+    fr: "Formation au journalisme, développement professionnel et sécurité des journalistes en rédaction et sur le terrain."
+  }
+};
+
 function articleTags(article) {
   try { const tags = JSON.parse(article.tags || "[]"); return Array.isArray(tags) ? tags : []; } catch { return []; }
 }
@@ -1966,6 +2040,10 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
   const copy = pick(PRACTICE_COPY, lang);
   const prefix = langPrefix(lang);
   const topic = PRACTICE_TOPICS.find(item => item.id === activeTopic);
+  const dossier = activeTag && !topic && (brandForTag(activeTag) || personForTag(activeTag));
+  const summary = dossier?.summary;
+  const tagIntro = summary && (summary[lang] || summary[extLang(lang)] || summary.en || summary.uk);
+  const topicIntro = topic ? pick(TOPIC_DESCRIPTIONS[topic.id], lang) : "";
   const filtered = Boolean(activeTag || topic || activeSort);
   const heading = (title, href, label) => `<div class="practice-heading"><h2>${escapeHtml(title)}</h2>${href ? `<a href="${escapeHtml(href)}">${escapeHtml(label || copy.all)} ↗</a>` : ""}</div>`;
   let list = `<p class="empty-state">${pick(NO_ARTICLES_LABEL, lang)}</p>`;
@@ -1986,7 +2064,8 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
       ${supportFinder(lang, "orgs")}
       ${closed.length ? `<details class="opportunities-archive" ontoggle="window.dispatchEvent(new Event('resize'))"><summary>${escapeHtml(pick(OPPORTUNITIES_ARCHIVE, lang))} <span class="opportunities-count">${closed.length}</span></summary>${mosaic(closed, false, null)}</details>` : ""}`;
   } else if (articles.length && topic) {
-    list = heading(pick(topic.labels, lang), `${prefix}/`) + `<div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
+    list = `<div class="practice-heading"><h1 style="font-size:clamp(1.4rem,4vw,2rem);margin:0">${escapeHtml(pick(topic.labels, lang))}</h1><a href="${prefix}/">${escapeHtml(copy.all)} ↗</a></div>
+      <p class="archive-intro">${escapeHtml(topicIntro)}</p><div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
   } else if (articles.length) {
     // Усі вкладки — як на promedia.report: головна новина з великим фото, поруч 5 наступних
     // заголовків, далі мозаїка з рештою.
@@ -2012,14 +2091,23 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     const rest = remaining.slice(pinned ? 4 : 5);
     const mobileListed = new Set(side.slice(5).map(a => a.slug));
     const tagHeading = filtered && !activeSort && !NAV_CATEGORIES.includes(activeTag) ? heading(tagLabel(activeTag, lang), null) : "";
-    list = tagHeading + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
+    list = tagHeading + (dossier ? peopleBox([activeTag], lang) + mediaBrandsBox([activeTag], lang) : "") + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
   }
   const bodyHtml = `<main class="wrap practice-home magazine-home">
     ${topic ? "" : categoryNav(lang, activeTag, activeSort)}
     ${list}
     ${!filtered && articles.length ? `<p class="archive-link"><a href="${prefix}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a></p>` : ""}
   </main>${!filtered && articles.length ? mosaicPromoTemplates(lang) : ""}<script defer src="/js/promedia-mosaic.js?v=${ASSET_V}"></script><script defer src="/js/promedia-feed-more.js?v=${ASSET_V}"></script>`;
-  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro,
+  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: tagIntro || topicIntro || (activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro),
+    jsonLd: topic && !activeTag && articles.length ? {
+      "@context": "https://schema.org", "@type": "CollectionPage",
+      name: pick(topic.labels, lang), description: topicIntro, inLanguage: lang,
+      url: `${baseUrl}${prefix}/?topic=${topic.id}`,
+      mainEntity: { "@type": "ItemList", itemListElement: articles.map((a, i) => ({
+        "@type": "ListItem", position: i + 1, name: articleTitle(a, lang),
+        url: `${baseUrl}${prefix}/article/${a.slug}`
+      })) }
+    } : undefined,
     url: `${baseUrl}${prefix}/${activeTag ? `?tag=${encodeURIComponent(activeTag)}` : topic ? `?topic=${topic.id}` : activeSort === "top" ? "?sort=top" : ""}`, lang, bodyHtml });
 }
 
@@ -2057,7 +2145,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
       <img class="feed-lead-blur" src="${escapeHtml(cover)}" alt="" aria-hidden="true" />
       ${heroVideo
         ? loopVideoTag({ src: heroVideo, poster: cover, className: "feed-lead-photo", style: articleFocalStyle(hero, lang, "desktop"), label: articleCoverAlt(hero, lang, title), lang })
-        : `<img class="feed-lead-photo" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />`}
+        : `<img class="feed-lead-photo" fetchpriority="high" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />`}
       ${heroVideo ? animatedBadge(heroMeta, lang) : ""}
     </a>` : "";
   const excerpt = articleExcerpt(hero, lang);
@@ -2125,8 +2213,8 @@ function brandRows(tags, lang, media = []) {
   const rows = brands.map((b) => {
     const href = `${base}${langPrefix(extLang(lang))}/${b.slug}/`;
     const name = lang === "uk" ? b.name.uk : (b.name.en || b.name.uk);
-    const type = lang === "uk" ? b.type.uk : (b.type.en || b.type.uk);
-    const summary = lang === "uk" ? b.summary.uk : (b.summary.en || b.summary.uk);
+    const type = b.type[lang] || b.type.en || b.type.uk;
+    const summary = b.summary[lang] || b.summary.en || b.summary.uk;
     const initials = String(b.name.en || b.name.uk).replace(/^(The|Le|La|Les)\s+/i, "").replace(/[«»"'.]/g, " ").split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join("").toUpperCase();
     return `<li class="people-box-item media-box-item">
       <a class="people-box-photo media-box-logo" href="${escapeHtml(href)}" aria-hidden="true" tabindex="-1"><span>${escapeHtml(initials)}</span><img src="${escapeHtml(`${base}/logo/${b.slug}`)}" alt="" loading="lazy" onerror="this.remove()"></a>
@@ -2211,7 +2299,28 @@ function personLd(slug, lang) {
   const p = (typeof PEOPLE !== "undefined" && Array.isArray(PEOPLE) ? PEOPLE : []).find(x => x.slug === slug);
   if (!p) return undefined;
   const base = (PEOPLE_BASE_URL || "https://people.promedia.report").replace(/\/$/, "");
-  return { "@type": "Person", name: lang === "uk" ? p.name.uk : (p.name.en || p.name.uk), url: `${base}${lang === "en" || AI_LANGS.has(lang) ? "/en" : ""}/${p.slug}/` };
+  return { "@type": "Person", name: lang === "uk" ? p.name.uk : (p.name.en || p.name.uk), "@id": `${base}/${p.slug}/#person`, url: `${base}${langPrefix(extLang(lang))}/${p.slug}/` };
+}
+
+// Only explicitly tagged profiles. Aliases of one entity share a stable identifier.
+function mentionedProfiles(tags, lang) {
+  const entities = new Map();
+  for (const tag of tags) {
+    const person = PEOPLE_BASE_URL && personForTag(tag);
+    if (person) {
+      const entry = personLd(person.slug, lang);
+      if (entry) entities.set(entry["@id"], entry);
+    }
+    const brand = BRANDS_BASE_URL && brandForTag(tag);
+    if (brand) {
+      const base = BRANDS_BASE_URL.replace(/\/$/, "");
+      const id = `${base}/${brand.slug}/#brand`;
+      entities.set(id, { "@type": "Brand", "@id": id,
+        name: lang === "uk" ? brand.name.uk : (brand.name.en || brand.name.uk),
+        url: `${base}${langPrefix(extLang(lang))}/${brand.slug}/` });
+    }
+  }
+  return entities.size ? [...entities.values()] : undefined;
 }
 
 function articleAuthorLd(tags, lang) {
@@ -2233,10 +2342,19 @@ function commentsSection(article, lang) {
   <script defer src="/js/promedia-comments.js?v=${ASSET_V}"></script>`;
 }
 
+function articleEditions(article, lang) {
+  const names = { uk: "Українська", en: "English", crh: "Qırımtatarca", de: "Deutsch", pl: "Polski", fr: "Français" };
+  const links = LANGS.filter(code => code !== lang && (code === "uk" || article["title_" + code] && article["body_md_" + code]))
+    .map(code => `<a lang="${code}" hreflang="${code}" href="${langPrefix(code)}/article/${escapeHtml(article.slug)}">${names[code]}</a>`);
+  links.push(`<a href="${langPrefix(lang)}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a>`);
+  return `<p class="article-back article-editions">${links.join(" · ")}</p>`;
+}
+
 export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, comments = false }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
+  const preview = socialCover(article, lang);
   const { caption: coverCaptionText, bodyMd } = coverCaption(article, lang, localizedField(article, "body_md", lang));
   const tags = JSON.parse(article.tags || "[]");
   const bodyHtmlContent = linkPeopleInBody(markdownToHtml(bodyMd), tags, lang);
@@ -2250,7 +2368,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const coverImg = coverUrl
     ? (coverVideo
       ? `<span class="pm-live-frame pm-live-frame--article pm-video-frame${liveClasses(coverMeta)}">${loopVideoTag({ src: coverVideo, poster: coverUrl, className: "article-cover", style: articleFocalStyle(article, lang, "desktop"), label: coverAlt, lang })}${animatedBadge(coverMeta, lang)}</span>`
-      : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
+      : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" fetchpriority="high" loading="eager" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
     : "";
   const coverFramed = coverImg && seriesFrameClass(tags) ? `<span class="pm-xmas-frame pm-xmas-frame--article">${coverImg}</span>` : coverImg;
   const cover = coverImg && coverCaptionText
@@ -2270,6 +2388,9 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
+  ${PRACTICE_TOPICS.filter(topic => topic.tags.some(tag => tags.includes(tag)))
+    .map(topic => `<a class="article-tag" href="${langPrefix(lang)}/?topic=${topic.id}">${escapeHtml(pick(topic.labels, lang))} →</a>`).join(" ")}
+  ${articleEditions(article, lang)}
   ${comments ? commentsSection(article, lang) : ""}
   ${supportRelated(article, tags, lang)}
   ${followBlock(lang, "article-end")}
@@ -2285,7 +2406,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
     title: `${title} — ${pick(SITE_NAME, lang)}`,
     description: excerpt,
     url: articleUrl,
-    ogImage: socialCover(article, lang) || coverUrl || undefined,
+    ogImage: preview || coverUrl || undefined,
     ogType: "article",
     publishedAt: article.published_at,
     modifiedAt: article.updated_at || undefined,
@@ -2300,8 +2421,9 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
       url: articleUrl,
       datePublished: article.published_at || undefined,
       dateModified: article.updated_at || article.published_at || undefined,
-      image: coverUrl ? [new URL(coverUrl, articleUrl).toString()] : undefined,
+      image: coverUrl ? [...new Set([preview, coverUrl].filter(Boolean).map(src => new URL(src, articleUrl).href))] : undefined,
       keywords: tags.join(", ") || undefined,
+      mentions: mentionedProfiles(tags, lang),
       author: articleAuthorLd(tags, lang),
       editor: personLd(EDITOR_IN_CHARGE, lang),
       publisher: { "@type": "Organization", name: "ГО «ПроМедіа»", url: "https://promedia.report",
@@ -2393,6 +2515,75 @@ export function renderNewsletterPage({ baseUrl }) {
   <div data-pm-newsletter="page"><p class="newsletter-page-soon">Підписка відкриється найближчим часом.</p></div>
 </main>`;
   return pageShell({ title: "Розсилка ProMedia Report — ПроМедіа", description: "Головне про медіа та комунікації — раз на тиждень у вашій пошті.", url: `${baseUrl}/rozsylka/`, lang: "uk", bodyHtml });
+}
+
+// Правила спільноти (/rules/), затверджені 15.12.2026. Лише українською.
+export const RULES_UPDATED = "15 грудня 2026 року";
+export function renderRulesPage({ baseUrl }) {
+  const bodyHtml = `
+<main class="wrap article-page rules-page">
+  <p class="article-back"><a href="/">${pick(BACK_TO_NEWS_LABEL, "uk")}</a></p>
+  <h1>Правила обговорень на ПроМедіа</h1>
+  <div class="article-body">
+    <p>Коментарі на сайті новин ПроМедіа — місце, де читачі доповнюють новини власним досвідом, виправляють неточності й ставлять запитання. Ми хочемо, щоб тут було корисно і безпечно для всіх, тому домовляємося про кілька правил.</p>
+    <h2>Хто може коментувати</h2>
+    <ul>
+      <li>Коментувати можуть читачі з акаунтом ПроМедіа. Увійти можна за посиланням на пошту або через Google.</li>
+      <li>Біля коментаря видно лише ваше публічне ім'я і ранг. Електронну пошту ми не показуємо.</li>
+      <li>Публічне ім'я має бути вашим або чесним псевдонімом. Не можна видавати себе за іншу людину, редакцію, ПроМедіа чи модератора.</li>
+    </ul>
+    <h2>Що вітаємо</h2>
+    <ul>
+      <li>Доповнення до новини: факти, досвід, контекст — бажано з посиланням на джерело.</li>
+      <li>Повідомлення про помилку в тексті. Ми перевіримо. Виправлення, з якими погоджуємося, робимо відкрито, з приміткою під матеріалом.</li>
+      <li>Запитання до редакції й до інших читачів.</li>
+      <li>Незгоду і критику, зокрема на адресу ПроМедіа, якщо вони стосуються суті й висловлені без образ.</li>
+    </ul>
+    <h2>Що ми не публікуємо або видаляємо</h2>
+    <ol>
+      <li>Образи, погрози, цькування, мову ворожнечі щодо людей і груп.</li>
+      <li>Заклики до насильства, виправдання збройної агресії Росії проти України, воєнних злочинів чи окупації, російську пропаганду.</li>
+      <li>Інформацію, яка може зашкодити обороні чи безпеці людей: позиції військових, наслідки обстрілів до офіційних повідомлень, дані про людей на окупованих територіях.</li>
+      <li>Чужі персональні дані: адреси, телефони, документи, відомості про здоров'я і родину, фото без згоди.</li>
+      <li>Звинувачення людей у злочинах без джерел. Подавайте посилання на суд, офіційні дані чи журналістське розслідування.</li>
+      <li>Свідомо неправдиву інформацію і чутки, видані за факт.</li>
+      <li>Рекламу, спам, однакові повідомлення, посилання на шахрайські сайти.</li>
+      <li>Відверті сексуальні матеріали і будь-що, що стосується сексуальної експлуатації.</li>
+      <li>Порушення авторських прав: повні тексти чужих статей, чужі фото.</li>
+    </ol>
+    <h2>Як працює перевірка</h2>
+    <ul>
+      <li>Нові учасники починають з рангу «Читач». Їхні коментарі спершу переглядає редакція, і вони з'являються після перевірки.</li>
+      <li>Після першого схваленого коментаря ви стаєте «Стажером». Коментарі й далі перевіряються перед публікацією.</li>
+      <li>«Репортер» — читач, у якого щонайменше 5 схвалених коментарів, 100 монет і жодного відхиленого коментаря за останні 30 днів. Коментарі репортерів з'являються одразу, але редакція може прибрати їх, якщо вони порушують правила.</li>
+      <li>Відхилений коментар повертає з рангу «Репортер» до «Стажера» на 30 днів.</li>
+      <li>Редакція може позначити коментар як «Вибір редакції».</li>
+    </ul>
+    <h2>Монети</h2>
+    <ul>
+      <li>10 монет — за кожен схвалений коментар, 2 монети — коли інший читач позначив ваш коментар як корисний. Не більше 50 монет на день.</li>
+      <li>Якщо коментар згодом видалили за порушення, монети за нього скасовуються.</li>
+      <li>Монети і ранги показують вашу участь у спільноті. Вони не мають грошової вартості, їх не можна обміняти чи передати, і вони не дають доступу до редакційних чи службових розділів ПроМедіа.</li>
+    </ul>
+    <h2>Скарги на коментарі</h2>
+    <ul>
+      <li>Біля кожного коментаря є кнопка «Поскаржитися». Оберіть причину: спам, образа, неправдива інформація, чужі персональні дані або інше.</li>
+      <li>Скарги переглядає редакція. Ми не повідомляємо автору коментаря, хто на нього поскаржився.</li>
+    </ul>
+    <h2>Що буває за порушення</h2>
+    <ul>
+      <li>Коментар, що порушує правила, ми відхиляємо або видаляємо.</li>
+      <li>За повторні чи грубі порушення можемо заблокувати можливість коментувати. Погрози, заклики до насильства й сексуальна експлуатація — блокування одразу.</li>
+      <li>Якщо ви вважаєте, що коментар видалили чи вас заблокували помилково, напишіть нам на <a href="mailto:info@promedia.report">info@promedia.report</a>. Ми відповімо протягом 10 робочих днів.</li>
+    </ul>
+    <h2>Хто вирішує</h2>
+    <p>Коментарі модерують автори новин ПроМедіа і адміністратори сайту. Ми керуємося цими правилами і редакційними стандартами ПроМедіа. Ми не модеруємо за поглядами: відхиляємо коментар лише тоді, коли він порушує одне з правил вище.</p>
+    <h2>Куди писати</h2>
+    <p>Оскарження рішень модератора, повідомлення про помилки в новинах, право на відповідь і питання щодо персональних даних — <a href="mailto:info@promedia.report">info@promedia.report</a>. Як ми обробляємо дані акаунта й коментарів, пояснює <a href="https://promedia.report/privacy-policy/">Політика конфіденційності</a>.</p>
+    <p><em>Ці правила можуть змінюватися. Остання зміна: ${RULES_UPDATED}.</em></p>
+  </div>
+</main>`;
+  return pageShell({ title: "Правила обговорень — ПроМедіа", description: "Як працюють коментарі на сайті новин ПроМедіа: що вітаємо, що видаляємо, як працюють перевірка, монети і скарги.", url: `${baseUrl}/rules/`, lang: "uk", bodyHtml });
 }
 
 

@@ -1,0 +1,69 @@
+{
+  "slug": "vitalii-portnykov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Віталій Портников",
+    "en": "Vitalii Portnikov"
+  },
+  "sort": {
+    "uk": "Портников Віталій",
+    "en": "Portnikov Vitalii"
+  },
+  "aliases": [
+    "Портников",
+    "Vitaly Portnikov"
+  ],
+  "role": {
+    "uk": "журналіст, публіцист, письменник, автор YouTube-каналів",
+    "en": "journalist, columnist, writer, YouTube author"
+  },
+  "summary": {
+    "uk": "Український журналіст, публіцист і письменник, з 1990 року співпрацює з Радіо Свобода. Лауреат Шевченківської премії (2023). Веде україномовний і російськомовний YouTube-канали.",
+    "en": "Ukrainian journalist, columnist and writer who has worked with Radio Liberty since 1990. Shevchenko Prize laureate (2023). Runs a Ukrainian-language and a Russian-language YouTube channel."
+  },
+  "bio": {
+    "uk": "Віталій Портников — український журналіст, публіцист і письменник, народився 1967 року в Києві. Закінчив факультет журналістики Московського університету, зі студентських років співпрацював з київською газетою «Молодь України». З 1990 року співпрацює з Радіо Свобода, вів аналітичні програми на радіо й телебаченні.\n\nУ 2015–2017 роках був членом наглядової ради Суспільного. Лауреат премії «Золоте перо» Спілки журналістів України, премій імені Пилипа Орлика та Василя Стуса, Шевченківської премії (2023). Автор книжок «Богородиця у синагозі» та «В'язниця для янголів».\n\nУ рейтингу агенції Tyshchuk Digital HUB за січень–серпень 2026 року має два канали: україномовний «Віталій Портников» (118,5 мільйона переглядів) і російськомовний «Портников. Аргументы» (56,4 мільйона).",
+    "en": "Vitalii Portnikov is a Ukrainian journalist, columnist and writer, born in 1967 in Kyiv. He graduated from the journalism faculty of Moscow University and wrote for the Kyiv newspaper Molod Ukrainy as a student. Since 1990 he has worked with Radio Liberty and hosted analytical programmes on radio and television.\n\nIn 2015–2017 he sat on the supervisory board of Suspilne, Ukraine's public broadcaster. He has received the Golden Pen award of the National Union of Journalists of Ukraine, the Pylyp Orlyk and Vasyl Stus prizes and the Shevchenko Prize (2023).\n\nIn the Tyshchuk Digital HUB ranking for January–August 2026 he has two channels: the Ukrainian-language Vitalii Portnikov (118.5 million views) and the Russian-language Portnikov. Argumenty (56.4 million)."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Радіо Свобода, YouTube"
+    ],
+    [
+      "Нагороди",
+      "Шевченківська премія (2023), «Золоте перо», премія імені Василя Стуса"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Portnikov"
+    ]
+  },
+  "sources": [
+    {
+      "title": "LB.ua: Портников Віталій Едуардович",
+      "url": "https://lb.ua/file/person/2789_portnikov_vitaliy_eduardovich.html"
+    },
+    {
+      "title": "NV: Віталій Портников",
+      "url": "https://nv.ua/ukr/opinion_author/portnikov.html"
+    },
+    {
+      "title": "Радіо Свобода",
+      "url": "https://www.radiosvoboda.org/a/25230762.html"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/25230762.html",
+    "quote": "Журналіст Віталій Портников вітає заяву Ради директорів міжнародного мовлення США"
+  }
+}

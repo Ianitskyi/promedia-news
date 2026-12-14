@@ -1,0 +1,68 @@
+{
+  "slug": "taras-berezovets",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Тарас Березовець",
+    "en": "Taras Berezovets"
+  },
+  "sort": {
+    "uk": "Березовець Тарас",
+    "en": "Berezovets Taras"
+  },
+  "aliases": [
+    "Березовець"
+  ],
+  "role": {
+    "uk": "журналіст, політтехнолог, засновник Berta Communications, YouTube-блогер",
+    "en": "journalist, political consultant, founder of Berta Communications, YouTube blogger"
+  },
+  "summary": {
+    "uk": "Український журналіст і політтехнолог із Керчі, засновник консалтингової компанії Berta Communications і проєкту «Вільний Крим». Веде YouTube-канал.",
+    "en": "Ukrainian journalist and political consultant from Kerch, founder of the consultancy Berta Communications and the Free Crimea project. Runs a YouTube channel."
+  },
+  "bio": {
+    "uk": "Тарас Березовець — український журналіст і політтехнолог, народився 1975 року в Керчі. Закінчив факультет журналістики Київського університету імені Шевченка, Королівський коледж оборонних досліджень у Лондоні та магістратуру Кінгс-коледжу з міжнародних відносин. У 1999–2002 роках працював у Раді національної безпеки і оборони.\n\n2010 року заснував консалтингову компанію Berta Communications, 2014-го — проєкт «Вільний Крим»; автор книжки про анексію Криму. Вів програми на телеканалі «Прямий», пише колонки для українських видань. За даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року його канал зібрав 28,8 мільйона переглядів — на 35% менше, ніж роком раніше.",
+    "en": "Taras Berezovets is a Ukrainian journalist and political consultant, born in 1975 in Kerch. He graduated in journalism from Taras Shevchenko University in Kyiv, from the Royal College of Defence Studies in London and with a master's in international relations from King's College. In 1999–2002 he worked at the National Security and Defence Council.\n\nIn 2010 he founded the consultancy Berta Communications and in 2014 the Free Crimea project; he wrote a book on the annexation of Crimea. He hosted programmes on the Priamyi TV channel and writes columns for Ukrainian outlets. According to the Tyshchuk Digital HUB agency, his channel drew 28.8 million views in January–August 2026, 35% fewer than a year earlier."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Berta Communications"
+    ],
+    [
+      "Проєкт",
+      "«Вільний Крим»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Berezovets"
+    ]
+  },
+  "sources": [
+    {
+      "title": "LB.ua: Березовець Тарас",
+      "url": "https://lb.ua/file/person/2247_berezovets_taras.html"
+    },
+    {
+      "title": "Обозреватель: Тарас Березовець",
+      "url": "https://www.obozrevatel.com/ukr/person/taras-berezovets.htm"
+    },
+    {
+      "title": "Kyiv Post: Taras Berezovets",
+      "url": "https://archive.kyivpost.com/author/taras-berezovets"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.obozrevatel.com/ukr/person/taras-berezovets.htm",
+    "quote": "Тарас Березовець народився в Криму, в місті Керч, 1 березня 1975-го року."
+  }
+}

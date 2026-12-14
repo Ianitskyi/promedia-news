@@ -128,6 +128,11 @@ T = [
     ("Заяви", "Statements", "Beyanatlar"),
     ("Інтерв'ю Андрія Яніцького виданню «Довгий пес» про розсилку ProMedia Report", "Andrii Ianitskyi's interview with the Ukrainian outlet Dovhyi Pes (Longdog) about the ProMedia Report newsletter", "Andrii Ianitskyiniñ ProMedia Report bülteni aqqında «Dovhyi Pes» neşirine bergen intervyusı"),
     ("«Ніби кава у кафе»", "“Like coffee at a café”", "«Kafedeki qave kibi»"),
+    ("Відповідає за управління проєктами організації. Філологиня з Криму, працювала в регіональних виданнях, у 2012–2014 роках очолювала пресслужбу Севастопольської міської ради. Після окупації Криму Росією переїхала до Одеси, займалася копірайтингом і SMM, координувала міжнародну спортивну премію «Золотий Мангуст». З 2019 року живе в Миколаєві.",
+     "Responsible for the organisation's project management. A philologist from Crimea, she worked for regional media and from 2012 to 2014 headed the press office of Sevastopol City Council. After Russia occupied Crimea, she moved to Odesa, worked in copywriting and social media, and coordinated the international sports award Golden Mongoose (Zolotyi Mangust). She has lived in Mykolaiv since 2019.",
+     "Teşkilâtnıñ leyhalarını idare etüv içün mesuliyet taşıy. Qırımdan filolog, regional neşirlerde çalıştı, 2012–2014 senelerinde Aqyar şeer şurasınıñ matbuat hızmetine reberlik etti. Qırım Rusiye tarafından işğal etilgen soñ Odesağa köçti, kopirayting ve SMM ile oğraştı, «Altın Mangust» halqara sport mukâfatını koordinatsiya etti. 2019 senesinden berli Mykolaivde yaşay."),
+    ("Софія Завтонова", "Sofiia Zavtonova", "Sofiia Zavtonova"),
+    ("Управління проєктами", "Project management", "Leyhalarnı idare etüv"),
 ]
 
 # German, in the same order as T (26.11.2026). Machine-assisted translation, matched to the English column.
@@ -201,6 +206,9 @@ DE = [
     "Stellungnahmen",
     "Interview von Andrii Ianitskyi mit dem ukrainischen Medium Dovhyi Pes (Longdog) über den Newsletter ProMedia Report",
     "„Wie Kaffee im Café“",
+    'Verantwortlich für das Projektmanagement der Organisation. Philologin von der Krim, arbeitete für regionale Medien und leitete von 2012 bis 2014 die Pressestelle des Stadtrats von Sewastopol. Nach der Besetzung der Krim durch Russland zog sie nach Odesa, arbeitete als Texterin und im Social-Media-Bereich und koordinierte den internationalen Sportpreis „Goldener Mungo“ (Zolotyi Mangust). Seit 2019 lebt sie in Mykolajiw.',
+    'Sofiia Zavtonova',
+    'Projektmanagement',
 ]
 
 # Polish, in the same order as T (29.11.2026). Polish rules: CLAUDE_CODE_NEWS_EDITING.md, «Польська версія»
@@ -275,6 +283,9 @@ PL = [
     'Oświadczenia',
     'Andrii Ianitskyi – wywiad dla ukraińskiego medium Dovhyi Pes (Longdog) o newsletterze ProMedia Report',
     '„Jak kawa w kawiarni”',
+    'Odpowiada za zarządzanie projektami organizacji. Filolożka z Krymu, pracowała w mediach regionalnych, a w latach 2012–2014 kierowała biurem prasowym Rady Miejskiej Sewastopola. Po okupacji Krymu przez Rosję przeniosła się do Odessy, zajmowała się copywritingiem i mediami społecznościowymi, koordynowała międzynarodową nagrodę sportową „Złota Mangusta” (Zolotyi Mangust). Od 2019 roku mieszka w Mikołajowie.',
+    'Sofiia Zavtonova',
+    'Zarządzanie projektami',
 ]
 
 # French, in the same order as T (30.11.2026). Rules: CLAUDE_CODE_NEWS_EDITING.md, «Французька версія»
@@ -349,6 +360,9 @@ FR = [
     'Déclarations',
     'Andrii Ianitskyi – entretien avec le média ukrainien Dovhyi Pes (Longdog) sur la newsletter ProMedia Report',
     '« Comme un café au bistrot »',
+    'Responsable de la gestion des projets de l’organisation. Philologue originaire de Crimée, elle a travaillé pour des médias régionaux puis dirigé de 2012 à 2014 le service de presse du conseil municipal de Sébastopol. Après l’occupation de la Crimée par la Russie, elle s’est installée à Odessa, a travaillé dans la rédaction et les réseaux sociaux et coordonné le prix sportif international «\xa0Mangouste d’or\xa0» (Zolotyi Mangust). Elle vit à Mykolaïv depuis 2019.',
+    'Sofiia Zavtonova',
+    'Gestion de projets',
 ]
 
 assert len(DE) == len(T), (len(DE), len(T))

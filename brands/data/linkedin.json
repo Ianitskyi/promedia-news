@@ -1,0 +1,60 @@
+{
+  "slug": "linkedin",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "LinkedIn",
+    "en": "LinkedIn"
+  },
+  "sort": {
+    "uk": "LinkedIn",
+    "en": "LinkedIn"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "професійна соцмережа",
+    "en": "professional social network"
+  },
+  "summary": {
+    "uk": "Американська соцмережа для професійних контактів і пошуку роботи, що належить Microsoft.",
+    "en": "US social network for professional contacts and job search, owned by Microsoft."
+  },
+  "bio": {
+    "uk": "LinkedIn — соцмережа для професійних зв'язків: користувачі ведуть профілі з досвідом роботи, встановлюють контакти з колегами, шукають роботу й публікують дописи. Мережу запустили 2003 року, а 2016 року її купила корпорація Microsoft.\n\nДля журналістів LinkedIn — одне з місць, де шукають джерела, експертів і колег. З 20 грудня 2026 року LinkedIn прибирає з файлу експорту контактів електронні адреси, назви компаній і посади: у файлі залишаться лише імена, посилання на профілі й дати встановлення зв'язку. Компанія пояснює це кращим захистом приватності контактів."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "2003"
+    ],
+    [
+      "Власник",
+      "Microsoft (з 2016)"
+    ],
+    [
+      "Сфера",
+      "соцмережа, пошук роботи"
+    ]
+  ],
+  "website": "https://www.linkedin.com",
+  "wiki": [
+    "en:LinkedIn",
+    "uk:LinkedIn"
+  ],
+  "sources": [
+    {
+      "title": "LinkedIn Help: Download your account data",
+      "url": "https://www.linkedin.com/help/linkedin/answer/a1339364/download-your-account-data"
+    },
+    {
+      "title": "dev.ua, 04.12.2026",
+      "url": "https://dev.ua/news/linkedin-1796375065"
+    },
+    {
+      "title": "LinkedIn прибирає посади й компанії з експорту контактів",
+      "url": "https://news.promedia.report/article/linkedin-z-20-hrudnia-urizaie-eksport-kontaktiv-yak-zberehty-povnyi-spysok"
+    }
+  ],
+  "updated": "2026-12-14"
+}

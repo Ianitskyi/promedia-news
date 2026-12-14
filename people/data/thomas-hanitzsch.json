@@ -1,0 +1,61 @@
+{
+  "slug": "thomas-hanitzsch",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "expert",
+  "name": {
+    "uk": "Томас Ганіч",
+    "en": "Thomas Hanitzsch"
+  },
+  "sort": {
+    "uk": "Ганіч Томас",
+    "en": "Hanitzsch Thomas"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "професор комунікації, Мюнхенський університет Людвіга-Максиміліана; керівник Worlds of Journalism Study",
+    "en": "professor of communication, LMU Munich; head of the Worlds of Journalism Study"
+  },
+  "summary": {
+    "uk": "Німецький дослідник журналістики, професор Мюнхенського університету Людвіга-Максиміліана, керівник міжнародного дослідження Worlds of Journalism Study.",
+    "en": "German journalism scholar, professor at LMU Munich and head of the international Worlds of Journalism Study."
+  },
+  "bio": {
+    "uk": "Томас Ганіч — професор комунікації Мюнхенського університету Людвіга-Максиміліана (Німеччина). Очолює Worlds of Journalism Study — міжнародне порівняльне дослідження журналістів, у другій хвилі якого опитали понад 27 500 журналістів у 67 країнах.\n\nСпівредактор книжки Worlds of Journalism: Journalistic Cultures Around the Globe (2019) і довідника Handbook of Journalism Studies. У 2011–2014 роках був головним редактором наукового журналу Communication Theory."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професор, LMU Munich"
+    ],
+    [
+      "Проєкт",
+      "Worlds of Journalism Study"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Hanitzsch"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Сторінка Томаса Ганіча в LMU Munich",
+      "url": "https://www.sw.lmu.de/en/faculty-and-contact-partners/contact-page/thomas-hanitzsch-c8d7d5b3.html"
+    },
+    {
+      "title": "Mapping the Periphery of Journalism (Digital Journalism, 2026)",
+      "url": "https://doi.org/10.1080/21670811.2026.2767823"
+    },
+    {
+      "title": "Хто тепер журналіст? Європейські науковці опитали фактчекерів, блогерів і стартапи",
+      "url": "https://news.promedia.report/article/khto-teper-zhurnalist-naukovtsi-opytaly-faktchekeriv-blohieriv-i-startapy"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://www.sw.lmu.de/en/faculty-and-contact-partners/contact-page/thomas-hanitzsch-c8d7d5b3.html",
+    "quote": "Dr. Thomas Hanitzsch is Professor of Communication in the Department of Media and Communication at LMU Munich."
+  }
+}

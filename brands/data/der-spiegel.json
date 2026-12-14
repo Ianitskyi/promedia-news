@@ -1,0 +1,67 @@
+{
+  "slug": "der-spiegel",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "magazine",
+  "name": {
+    "uk": "Der Spiegel",
+    "en": "Der Spiegel"
+  },
+  "sort": {
+    "uk": "Spiegel",
+    "en": "Spiegel"
+  },
+  "aliases": [
+    "Spiegel",
+    "Шпіґель"
+  ],
+  "type": {
+    "uk": "німецький суспільно-політичний тижневик",
+    "en": "German weekly news magazine"
+  },
+  "summary": {
+    "uk": "Німецький суспільно-політичний тижневик із Гамбурга, перший номер якого вийшов 4 січня 1947 року в Ганновері.",
+    "en": "German weekly news magazine based in Hamburg; its first issue came out in Hanover on 4 January 1947."
+  },
+  "bio": {
+    "uk": "Der Spiegel — німецький суспільно-політичний тижневик. Перший номер вийшов 4 січня 1947 року в Ганновері, тоді в британській зоні окупації; видавцем і головним редактором був Рудольф Аугштайн. 1952 року редакція переїхала до Гамбурга, де працює й тепер.\n\nЗа свою історію журнал оприлюднив низку політичних скандалів у Німеччині. У 2026 році Der Spiegel запустив модель машинного навчання, яка передбачає відтік цифрових передплатників, і динамічний пейвол."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1947, Ганновер"
+    ],
+    [
+      "Редакція",
+      "Гамбург"
+    ],
+    [
+      "Засновник",
+      "Рудольф Аугштайн"
+    ]
+  ],
+  "website": "https://www.spiegel.de",
+  "wiki": [
+    "en:Der Spiegel",
+    "de:Der Spiegel"
+  ],
+  "sources": [
+    {
+      "title": "Hannover.de: DER SPIEGEL",
+      "url": "https://www.hannover.de/Kultur-Freizeit/Geschichte-Geschichten/Echt-hann%C3%B6versch/Zehn-Dinge/Zehn-Zeitschriften-aus-Hannover/DER-SPIEGEL"
+    },
+    {
+      "title": "Goethe-Institut: 70 Jahre „Der Spiegel“",
+      "url": "https://www.goethe.de/ins/ca/de/kul/loe/mag/20894053.html"
+    },
+    {
+      "title": "WAN-IFRA: Churn at Der Spiegel, part 2",
+      "url": "https://wan-ifra.org/2026/12/churn-at-der-spiegel-part-2-targeting-retention-offers/"
+    },
+    {
+      "title": "Сайт Der Spiegel",
+      "url": "https://www.spiegel.de"
+    }
+  ],
+  "updated": "2026-12-14"
+}

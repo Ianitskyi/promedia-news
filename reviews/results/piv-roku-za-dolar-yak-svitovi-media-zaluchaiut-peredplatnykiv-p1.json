@@ -1,0 +1,42 @@
+{
+  "slug": "piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "перевірка змін перед виходом",
+  "reviewedAt": "2026-12-14T19:03:19.636Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Перевірено лише зміни вечірньої перевірки 14.12 (Reach, «Українська правда», The Kyiv Independent; 5 мов). Цифри, дати й посилання підтверджені. Зауваження (уточнити «цифрові передплати на сайтах», атрибуцію до блогу INMA, додати джерела в кінці) внесені.",
+    "factCheck": [
+      {
+        "claim": "Reach: понад 50 тисяч платних цифрових передплатників у 19 брендів менш ніж за 9 місяців, перший пейвол на Manchester Evening News, ціль 75 тисяч",
+        "status": "confirmed",
+        "evidence": "Press Gazette, 19.08.2026",
+        "sourceUrl": "https://pressgazette.co.uk/news/reach-hits-50000-paid-subscribers-in-under-nine-months/",
+        "fix": ""
+      },
+      {
+        "claim": "«Українська правда»: понад 10 тисяч передплатників (8 грудня)",
+        "status": "confirmed",
+        "evidence": "Детектор медіа, коментар Боборикіна",
+        "sourceUrl": "https://detector.media/infospace/article/254568/2026-12-08-kilkist-platnykh-pidpysnykiv-ukrainskoi-pravdy-perevyshchyla-10-tysyach-za-sim-misyatsiv-pislya-zapusku-peyvolu/",
+        "fix": ""
+      },
+      {
+        "claim": "The Kyiv Independent: спільнота понад 40 тисяч (14 грудня)",
+        "status": "confirmed",
+        "evidence": "сторінка видання",
+        "sourceUrl": "https://kyivindependent.com/the-kyiv-independent-surpasses-40-000-members-worldwide/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "dasha-shchaslyva",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Даша Щаслива",
+    "en": "Dasha Shchaslyva"
+  },
+  "sort": {
+    "uk": "Щаслива Даша",
+    "en": "Shchaslyva Dasha"
+  },
+  "aliases": [
+    "Даша Счастливая",
+    "Дарія Щаслива"
+  ],
+  "role": {
+    "uk": "журналістка, телеведуча, авторка YouTube-каналу «Даша Счастливая»",
+    "en": "journalist, TV presenter, author of the YouTube channel Dasha Schastlivaya"
+  },
+  "summary": {
+    "uk": "Українська журналістка й телеведуча, вела ефіри на телеканалі «Прямий». З 2022 року веде YouTube-канал «Даша Счастливая».",
+    "en": "Ukrainian journalist and TV presenter who has hosted broadcasts on the Priamyi channel. Since 2022 she has run the YouTube channel Dasha Schastlivaya."
+  },
+  "bio": {
+    "uk": "Даша Щаслива — українська журналістка й телеведуча. Працювала ведучою на телебаченні, зокрема вела ефіри на телеканалі «Прямий». З 2022 року веде YouTube-канал «Даша Счастливая», орієнтований насамперед на російськомовну аудиторію.\n\nЗа даними агенції Tyshchuk Digital HUB, у січні–серпні 2026 року канал «Даша Счастливая» зібрав 75 мільйонів переглядів — на 46% менше, ніж роком раніше.",
+    "en": "Dasha Shchaslyva is a Ukrainian journalist and TV presenter. She has worked as a TV presenter, including on the Priamyi channel. Since 2022 she has run the YouTube channel Dasha Schastlivaya, aimed mainly at a Russian-speaking audience.\n\nAccording to the Tyshchuk Digital HUB agency, the channel drew 75 million views in January–August 2026, 46% fewer than a year earlier."
+  },
+  "facts": [
+    [
+      "Канал",
+      "«Даша Счастливая» (YouTube)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Shchaslyva"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Duflu: Даша Щаслива",
+      "url": "https://duflu.org.ua/?p=16125"
+    },
+    {
+      "title": "ПроМедіа: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році",
+      "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://duflu.org.ua/?p=16125",
+    "quote": "Даша Щаслива особисте життя завжди залишалося за щільною завісою, попри те, що її ефіри на телеканалі «Прямий» і YouTube-канал збирають сотні тисяч глядачів."
+  }
+}

@@ -4,9 +4,10 @@
 // бо тексти ще деякий час правлять після публікації. Спершу проєкти, потім новини (найсвіжіші першими).
 // Ключ — той самий OPENAI_API_KEY, що й для автоперекладу в адмінці.
 
+import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
-import { NEW_ONLY_SQL, translationProblems } from "./translateLang.js";
+import { NEW_ONLY_SQL, translationProblems, localizeInfographics } from "./translateLang.js";
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_KEY = "de_translate_lock";
 const LOCK_MINUTES = 12;
@@ -24,6 +25,7 @@ const RULES = [
   "Use established German place names where they exist: die Ukraine, Kyjiw, Lwiw, Charkiw, Odesa, Dnipro, Saporischschja, Mykolajiw, Cherson, die Krim. Crimea is part of Ukraine; never describe it otherwise.",
   "At the first mention, briefly explain Ukrainian institutions or realities a German reader may not know (e.g. „Suspilne, der öffentlich-rechtliche Rundfunk der Ukraine“), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „das ukrainische Medium Texty.org.ua“, „der ukrainische Verlag Lokalna Istorija“) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
+  "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar: write Media Tarot, not Veronika Fenshui (decision of Andrii Ianitskyi, 14.12.2026). Veronika Fenshui may appear only when the text explicitly talks about the Ukrainian name of the game or the fictional fortune-teller.",
   "ГО «ПроМедіа» / ProMedia is always „ProMedia“ (the organisation: „die NGO ProMedia“). Keep „ProMedia Report“ and other product names unchanged.",
   "When ProMedia selected, ranked or recommended something (e.g. „за версією ProMedia“, „добірка ProMedia“), say plainly that ProMedia chose it: „…, ausgewählt von ProMedia“, „laut ProMedia“. Never use a possessive („ProMedias 10 beste Filme“) that could suggest ProMedia made, owns or produced the films, books or works themselves.",
   "Write the Standard German of Germany, not Austrian or Swiss variants: Januar (never Jänner), Februar (never Feber). In genitive forms of personal names never insert a hyphen: Taylor Swifts Fans, not Taylor-Swifts Fans.",
@@ -59,7 +61,7 @@ function responseText(data) {
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму.
 export function normalizeGerman(text) {
-  return String(text || "")
+  return outsideUrls(text, (part) => part
     .replace(/\bJänner/g, "Januar")
     .replace(/\bFeber\b/g, "Februar")
     .replace(/\bKiew\b/g, "Kyjiw")
@@ -67,7 +69,7 @@ export function normalizeGerman(text) {
     .replace(/\bCharkow\b/g, "Charkiw")
     .replace(/\bOdessa\b/g, "Odesa")
     .replace(/\bYanitskyi\b/g, "Ianitskyi")
-    .replace(/\bJanizkyj\b/g, "Ianitskyi")
+    .replace(/\bJanizkyj\b/g, "Ianitskyi"))
     .trim();
 }
 
@@ -173,6 +175,7 @@ export async function runGermanTranslation(env, { maxItems = 6, budgetMs = 4 * 6
       const table = kind === "project" ? "projects" : "articles";
       try {
         const de = await translateToGerman(env, kind, row);
+        if (de.body_md_de) de.body_md_de = localizeInfographics(de.body_md_de);
         if (kind === "article") {
           const problems = translationProblems(row.body_md, de.body_md_de);
           if (problems.length) throw new Error(`Translation rejected: ${problems.join("; ")}`);

@@ -91,3 +91,36 @@ export async function revokeCoins(db, readerId, kind, ref) {
     `UPDATE reader_coins SET revoked_at = datetime('now') WHERE reader_id = ? AND kind = ? AND ref = ? AND revoked_at IS NULL`
   ).bind(readerId, kind, ref).run();
 }
+
+// ---------- Строки зберігання і видалення акаунта (рішення Андрія 14–15.12.2026) ----------
+
+export const DELETED_AUTHOR_LABEL = "Автор видалив свій акаунт";
+export const MODERATION_RETENTION_DAYS = 30; // відхилені/видалені коментарі й розглянуті скарги
+
+/**
+ * Видаляє акаунт читача на news. Опубліковані коментарі лишаються без імені
+ * (reader_id → NULL, підпис DELETED_AUTHOR_LABEL), якщо людина не попросила видалити й тексти.
+ * Сесії, монети й позначки «корисний» видаляються каскадом.
+ */
+export async function deleteReaderAccount(db, readerId, { deleteComments = false } = {}) {
+  if (deleteComments) await db.prepare(`DELETE FROM comments WHERE reader_id = ?`).bind(readerId).run();
+  else await db.prepare(`UPDATE comments SET reader_id = NULL WHERE reader_id = ?`).bind(readerId).run();
+  await db.prepare(`UPDATE comment_reports SET reader_id = NULL WHERE reader_id = ?`).bind(readerId).run();
+  await db.prepare(`DELETE FROM comment_helpful WHERE reader_id = ?`).bind(readerId).run();
+  await db.prepare(`DELETE FROM reader_coins WHERE reader_id = ?`).bind(readerId).run();
+  await db.prepare(`DELETE FROM reader_sessions WHERE reader_id = ?`).bind(readerId).run();
+  const res = await db.prepare(`DELETE FROM readers WHERE id = ?`).bind(readerId).run();
+  return (res?.meta?.changes ?? 0) > 0;
+}
+
+/** Щоденне прибирання: відхилені й видалені коментарі та розглянуті скарги старші за місяць, прострочені сесії. */
+export async function purgeReaderData(db, days = MODERATION_RETENTION_DAYS) {
+  const cutoff = `-${Number(days)} days`;
+  await db.prepare(`DELETE FROM comment_reports WHERE resolved_at IS NOT NULL AND datetime(resolved_at) <= datetime('now', ?)`).bind(cutoff).run();
+  const res = await db.prepare(
+    `DELETE FROM comments WHERE status IN ('rejected','removed') AND moderated_at IS NOT NULL AND datetime(moderated_at) <= datetime('now', ?)`
+  ).bind(cutoff).run();
+  await db.prepare(`DELETE FROM reader_sessions WHERE datetime(expires_at) <= datetime('now')`).bind().run();
+  await db.prepare(`DELETE FROM reader_login_states WHERE datetime(created_at) <= datetime('now', '-1 day')`).bind().run();
+  return res?.meta?.changes ?? 0;
+}

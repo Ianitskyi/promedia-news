@@ -10,15 +10,18 @@
     brief:"brief.promedia.report",
     people:"people.promedia.report",
     brands:"brands.promedia.report",
-    tarot:"tarot.promedia.report"
+    tarot:"tarot.promedia.report",
+    data:"data.promedia.report",
+    tools:"tools.promedia.report",
+    games:"games.promedia.report"
   };
   const L={
-    uk:{tarot:"Таро 2027",standards:"Редакційні стандарти",jurisdiction:"ProMedia — український сайт. Ми працюємо відповідно до законодавства України.",language:"Мова",partners:"Партнери та донори",projects:"Проєкти",about:"Про нас",contacts:"Контакти",news:"Новини",communities:"Карта спільнот",ratings:"Рейтинг журфаків",research:"Дослідження",atlas:"Атлас медіа",santa:"Санта",proof:"Proof",brief:"Brief",people:"Люди",brands:"Медіабренди",details:"Дані про організацію",official:"Офіційна назва",officialValue:"ГО «ПроМедіа»",reg:"Реєстраційний номер",address:"Юридична адреса",addressValue:"вул. Володимира Самійленка 19/44, Київ, Україна, 03118",chair:"Голова правління",chairValue:"Андрій Яніцький",privacy:"Приватність і cookie",analyticsOn:"Вимкнути аналітику",analyticsOff:"Увімкнути аналітику",support:"Підтримати ПроМедіа",donationOffer:"Умови пожертви",rights:"Усі права захищені"},
-    en:{tarot:"Media Tarot",standards:"Editorial standards",jurisdiction:"ProMedia is a Ukrainian website and operates under the laws of Ukraine.",language:"Language",partners:"Partners and donors",projects:"Projects",about:"About us",contacts:"Contacts",news:"News",communities:"Communities Map",ratings:"Journalism Schools",research:"Research",atlas:"Media Atlas",santa:"Santa",proof:"Proof",people:"People",brands:"Media brands",details:"Organization details",official:"Official name",officialValue:"NGO “ProMedia”",reg:"Registration number",address:"Legal address",addressValue:"19/44 Volodymyr Samiilenko St, Kyiv, Ukraine, 03118",chair:"Chair of the Board",chairValue:"Andrii Ianitskyi",privacy:"Privacy and cookies",analyticsOn:"Turn off analytics",analyticsOff:"Turn on analytics",support:"Support ProMedia",donationOffer:"Donation terms",rights:"All rights reserved"},
-    crh:{tarot:"Taro 2027",standards:"Redaktsiya standartları",jurisdiction:"ProMedia — ukrain saytı. Biz Ukrayina qanunçılığına muvafıq çalışamız.",language:"Til",partners:"Ortaqlar ve donorlar",projects:"Leyhalar",about:"Biz aqqımızda",contacts:"Kontaktlar",news:"Haberler",communities:"Cemaatlar haritası",ratings:"Jurnalistika fakülteleri reytingi",research:"Tedqiqatlar",atlas:"Mediya Atlası",santa:"Santa",proof:"Proof",people:"İnsanlar",brands:"Mediya brendleri",details:"Teşkilât aqqında malümat",official:"Resmiy adı",officialValue:"«ProMedia» İCT",reg:"Qayd nomeri",address:"Yuridik adres",addressValue:"Volodymyr Samiilenko soqağı, 19/44, Kyiv, Ukrayina, 03118",chair:"İdare Keñeşi reisi",chairValue:"Andrii Ianitskyi",privacy:"Mahremiyet ve cookie",analyticsOn:"Analitikanı söndürmek",analyticsOff:"Analitikanı qabuzmaq",support:"ProMediağa yardım et",donationOffer:"Bağış şartları",rights:"Er aqqı saqlıdır"},
-    de:{tarot:"Media Tarot",standards:"Redaktionelle Standards",jurisdiction:"ProMedia ist eine ukrainische Website und unterliegt ukrainischem Recht.",language:"Sprache",partners:"Partner und Förderer",projects:"Projekte",about:"Über uns",contacts:"Kontakt",news:"Nachrichten",communities:"Community-Karte",ratings:"Journalistik-Ranking",research:"Forschung",atlas:"Medienatlas",santa:"Santa",proof:"Proof",people:"Personen",brands:"Medienmarken",details:"Angaben zur Organisation",official:"Offizieller Name",officialValue:"NGO „ProMedia“",reg:"Registernummer",address:"Rechtliche Anschrift",addressValue:"Volodymyr-Samiilenko-Str. 19/44, 03118 Kyjiw, Ukraine",chair:"Vorstandsvorsitzender",chairValue:"Andrii Ianitskyi",privacy:"Datenschutz und Cookies",analyticsOn:"Analyse deaktivieren",analyticsOff:"Analyse aktivieren",support:"ProMedia unterstützen",donationOffer:"Spendenbedingungen",rights:"Alle Rechte vorbehalten"},
-    pl:{tarot:"Media Tarot",standards:"Standardy redakcyjne",jurisdiction:"ProMedia to ukraińska strona internetowa działająca zgodnie z prawem Ukrainy.",language:"Język",partners:"Partnerzy i darczyńcy",projects:"Projekty",about:"O nas",contacts:"Kontakt",news:"Wiadomości",communities:"Mapa społeczności",ratings:"Ranking kierunków dziennikarskich",research:"Badania",atlas:"Atlas mediów",santa:"Santa",proof:"Proof",people:"Ludzie",brands:"Marki medialne",details:"Dane organizacji",official:"Nazwa oficjalna",officialValue:"Organizacja pozarządowa „ProMedia”",reg:"Numer rejestracyjny",address:"Adres siedziby",addressValue:"ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",chair:"Prezes zarządu",chairValue:"Andrii Ianitskyi",privacy:"Prywatność i pliki cookie",analyticsOn:"Wyłącz analitykę",analyticsOff:"Włącz analitykę",support:"Wesprzyj ProMedia",donationOffer:"Warunki darowizny",rights:"Wszelkie prawa zastrzeżone"},
-    fr:{tarot:"Media Tarot",standards:"Normes éditoriales",jurisdiction:"ProMedia est un site ukrainien qui relève du droit ukrainien.",language:"Langue",partners:"Partenaires et donateurs",projects:"Projets",about:"À propos",contacts:"Contact",news:"Actualités",communities:"Carte des communautés",ratings:"Classement des écoles de journalisme",research:"Recherche",atlas:"Atlas des médias",santa:"Santa",proof:"Proof",people:"Personnes",brands:"Marques de médias",details:"Informations sur l’organisation",official:"Nom officiel",officialValue:"ONG « ProMedia »",reg:"Numéro d’enregistrement",address:"Adresse légale",addressValue:"19/44, rue Volodymyr-Samiilenko, 03118 Kyiv, Ukraine",chair:"Président du conseil d’administration",chairValue:"Andrii Ianitskyi",privacy:"Confidentialité et cookies",analyticsOn:"Désactiver les statistiques",analyticsOff:"Activer les statistiques",support:"Soutenir ProMedia",donationOffer:"Conditions du don",rights:"Tous droits réservés"}
+    uk:{data:"Дані",tools:"Інструменти",games:"Ігри",events:"Події",jobs:"Вакансії",sitemap:"Карта сайту",ccGames:"Ігри Crimea Chronicle",tarot:"Таро 2027",standards:"Редакційні стандарти",jurisdiction:"ProMedia — український сайт. Ми працюємо відповідно до законодавства України.",language:"Мова",partners:"Партнери та донори",projects:"Проєкти",about:"Про нас",contacts:"Контакти",news:"Новини",communities:"Карта спільнот",ratings:"Рейтинг журфаків",research:"Дослідження",atlas:"Атлас медіа",santa:"Санта",proof:"Proof",brief:"Brief",people:"Люди",brands:"Медіабренди",details:"Дані про організацію",official:"Офіційна назва",officialValue:"ГО «ПроМедіа»",reg:"Реєстраційний номер",address:"Юридична адреса",addressValue:"вул. Володимира Самійленка 19/44, Київ, Україна, 03118",chair:"Голова правління",chairValue:"Андрій Яніцький",privacy:"Приватність і cookie",analyticsOn:"Вимкнути аналітику",analyticsOff:"Увімкнути аналітику",support:"Підтримати ПроМедіа",donationOffer:"Умови пожертви",rights:"Усі права захищені"},
+    en:{data:"Data",tools:"Tools",games:"Games",events:"Events",jobs:"Jobs",sitemap:"Site map",ccGames:"Crimea Chronicle games",tarot:"Media Tarot",standards:"Editorial standards",jurisdiction:"ProMedia is a Ukrainian website and operates under the laws of Ukraine.",language:"Language",partners:"Partners and donors",projects:"Projects",about:"About us",contacts:"Contacts",news:"News",communities:"Communities Map",ratings:"Journalism Schools",research:"Research",atlas:"Media Atlas",santa:"Santa",proof:"Proof",people:"People",brands:"Media brands",details:"Organization details",official:"Official name",officialValue:"NGO “ProMedia”",reg:"Registration number",address:"Legal address",addressValue:"19/44 Volodymyr Samiilenko St, Kyiv, Ukraine, 03118",chair:"Chair of the Board",chairValue:"Andrii Ianitskyi",privacy:"Privacy and cookies",analyticsOn:"Turn off analytics",analyticsOff:"Turn on analytics",support:"Support ProMedia",donationOffer:"Donation terms",rights:"All rights reserved"},
+    crh:{data:"Malümatlar",tools:"Aletler",games:"Oyunlar",events:"Tedbirler",jobs:"Vakansiyalar",sitemap:"Sayt haritası",ccGames:"Crimea Chronicle oyunları",tarot:"Taro 2027",standards:"Redaktsiya standartları",jurisdiction:"ProMedia — ukrain saytı. Biz Ukrayina qanunçılığına muvafıq çalışamız.",language:"Til",partners:"Ortaqlar ve donorlar",projects:"Leyhalar",about:"Biz aqqımızda",contacts:"Kontaktlar",news:"Haberler",communities:"Cemaatlar haritası",ratings:"Jurnalistika fakülteleri reytingi",research:"Tedqiqatlar",atlas:"Mediya Atlası",santa:"Santa",proof:"Proof",people:"İnsanlar",brands:"Mediya brendleri",details:"Teşkilât aqqında malümat",official:"Resmiy adı",officialValue:"«ProMedia» İCT",reg:"Qayd nomeri",address:"Yuridik adres",addressValue:"Volodymyr Samiilenko soqağı, 19/44, Kyiv, Ukrayina, 03118",chair:"İdare Keñeşi reisi",chairValue:"Andrii Ianitskyi",privacy:"Mahremiyet ve cookie",analyticsOn:"Analitikanı söndürmek",analyticsOff:"Analitikanı qabuzmaq",support:"ProMediağa yardım et",donationOffer:"Bağış şartları",rights:"Er aqqı saqlıdır"},
+    de:{data:"Daten",tools:"Werkzeuge",games:"Spiele",events:"Veranstaltungen",jobs:"Jobs",sitemap:"Sitemap",ccGames:"Spiele von Crimea Chronicle",tarot:"Media Tarot",standards:"Redaktionelle Standards",jurisdiction:"ProMedia ist eine ukrainische Website und unterliegt ukrainischem Recht.",language:"Sprache",partners:"Partner und Förderer",projects:"Projekte",about:"Über uns",contacts:"Kontakt",news:"Nachrichten",communities:"Community-Karte",ratings:"Journalistik-Ranking",research:"Forschung",atlas:"Medienatlas",santa:"Santa",proof:"Proof",people:"Personen",brands:"Medienmarken",details:"Angaben zur Organisation",official:"Offizieller Name",officialValue:"NGO „ProMedia“",reg:"Registernummer",address:"Rechtliche Anschrift",addressValue:"Volodymyr-Samiilenko-Str. 19/44, 03118 Kyjiw, Ukraine",chair:"Vorstandsvorsitzender",chairValue:"Andrii Ianitskyi",privacy:"Datenschutz und Cookies",analyticsOn:"Analyse deaktivieren",analyticsOff:"Analyse aktivieren",support:"ProMedia unterstützen",donationOffer:"Spendenbedingungen",rights:"Alle Rechte vorbehalten"},
+    pl:{data:"Dane",tools:"Narzędzia",games:"Gry",events:"Wydarzenia",jobs:"Oferty pracy",sitemap:"Mapa strony",ccGames:"Gry Crimea Chronicle",tarot:"Media Tarot",standards:"Standardy redakcyjne",jurisdiction:"ProMedia to ukraińska strona internetowa działająca zgodnie z prawem Ukrainy.",language:"Język",partners:"Partnerzy i darczyńcy",projects:"Projekty",about:"O nas",contacts:"Kontakt",news:"Wiadomości",communities:"Mapa społeczności",ratings:"Ranking kierunków dziennikarskich",research:"Badania",atlas:"Atlas mediów",santa:"Santa",proof:"Proof",people:"Ludzie",brands:"Marki medialne",details:"Dane organizacji",official:"Nazwa oficjalna",officialValue:"Organizacja pozarządowa „ProMedia”",reg:"Numer rejestracyjny",address:"Adres siedziby",addressValue:"ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",chair:"Prezes zarządu",chairValue:"Andrii Ianitskyi",privacy:"Prywatność i pliki cookie",analyticsOn:"Wyłącz analitykę",analyticsOff:"Włącz analitykę",support:"Wesprzyj ProMedia",donationOffer:"Warunki darowizny",rights:"Wszelkie prawa zastrzeżone"},
+    fr:{data:"Données",tools:"Outils",games:"Jeux",events:"Événements",jobs:"Emplois",sitemap:"Plan du site",ccGames:"Jeux de Crimea Chronicle",tarot:"Media Tarot",standards:"Normes éditoriales",jurisdiction:"ProMedia est un site ukrainien qui relève du droit ukrainien.",language:"Langue",partners:"Partenaires et donateurs",projects:"Projets",about:"À propos",contacts:"Contact",news:"Actualités",communities:"Carte des communautés",ratings:"Classement des écoles de journalisme",research:"Recherche",atlas:"Atlas des médias",santa:"Santa",proof:"Proof",people:"Personnes",brands:"Marques de médias",details:"Informations sur l’organisation",official:"Nom officiel",officialValue:"ONG « ProMedia »",reg:"Numéro d’enregistrement",address:"Adresse légale",addressValue:"19/44, rue Volodymyr-Samiilenko, 03118 Kyiv, Ukraine",chair:"Président du conseil d’administration",chairValue:"Andrii Ianitskyi",privacy:"Confidentialité et cookies",analyticsOn:"Désactiver les statistiques",analyticsOff:"Activer les statistiques",support:"Soutenir ProMedia",donationOffer:"Conditions du don",rights:"Tous droits réservés"}
   };
   const lang=(()=>{
     const p=location.pathname.split("/").filter(Boolean)[0];
@@ -63,9 +66,22 @@
     // Гра «Вероніка Феншуй» / Media Tarot (власник, 07.12.2026): українською — #uk, решта мов — англійська версія #en.
     tarot:"https://tarot.promedia.report/"+(lang==="uk"?"#uk":"#en"),
     // Crimea Chronicle (власник, 03.12.2026) — сайт ПроМедіа про Крим; поки є українська, англійська й німецька, решта мов іде на англійську.
-    crimea:"https://crimeachronicle.com/"+({uk:"uk",de:"de"}[lang]||"en")+"/"
+    crimea:"https://crimeachronicle.com/"+({uk:"uk",de:"de"}[lang]||"en")+"/",
+    // Вітрини розділів (план навігації, власник, 07 і 13.12.2026): українська, англійська, кримськотатарська; решта мов — англійська.
+    data:localize("https://data.promedia.report"),
+    tools:localize("https://tools.promedia.report"),
+    games:localize("https://games.promedia.report"),
+    events:"https://events.promedia.report/",
+    jobs:"https://jobs.promedia.report/",
+    // Proof живе на сайті ІРРП українською; іншими мовами — сторінка проєкту ПроМедіа.
+    proof:lang==="uk"?"https://irrp.org.ua/proof":projectUrl+"project/servis-z-faktchekinhu-proof-na-zamovlennia-irrp",
+    // Ігри Crimea Chronicle є українською й англійською.
+    ccGames:"https://crimeachronicle.com/"+(lang==="uk"?"uk":"en")+"/games/"
   };
-  const current=Object.keys(HOSTS).find(k=>location.hostname===HOSTS[k])||"";
+  // Проєкт підсвічує свій розділ у другому меню: Атлас — «Дані», Санта — «Ігри» тощо.
+  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"games",tarot:"games","events.promedia.report":"tools","jobs.promedia.report":"tools"};
+  const hostKey=Object.keys(HOSTS).find(k=>location.hostname===HOSTS[k])||"";
+  const current=HUB_OF[hostKey]||HUB_OF[location.hostname]||hostKey;
   const samePath=(targetLang)=>{
     const alt=document.querySelector('link[rel="alternate"][hreflang="'+targetLang+'"]');
     if(alt&&alt.href)return alt.href;
@@ -149,6 +165,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-footer-contact{margin:0;padding:0;list-style:none}.pm-global-footer-contact li{margin:0 0 10px}
 .pm-global-footer a{color:#fff;text-decoration:none}.pm-global-footer a:hover{color:var(--pm-shell-accent)}
 .pm-global-footer-nav{display:flex;flex-direction:column;gap:9px}
+.pm-global-sitemap{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 28px;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18)}.pm-global-sitemap ul{list-style:none;margin:8px 0 0;padding:0}.pm-global-sitemap li{margin:6px 0}.pm-global-sitemap a{color:inherit;text-decoration:none;font-size:.9rem;opacity:.85}.pm-global-sitemap a:hover{opacity:1;text-decoration:underline}.pm-global-sitemap a.pm-global-sitemap-head{font-weight:800;font-size:.95rem;opacity:1;letter-spacing:.02em}@media(max-width:980px){.pm-global-sitemap{grid-template-columns:1fr 1fr}}
 .pm-global-partners{margin-top:34px;padding-top:26px;border-top:1px solid rgba(255,255,255,.18)}
 .pm-global-partners h3{margin:0 0 14px;color:#9da6c7;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}
 .pm-global-partners-grid{display:flex;flex-wrap:wrap;gap:10px}
@@ -172,9 +189,11 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
   }
   class PMHeader extends HTMLElement{
     connectedCallback(){
+      // Друге меню (план навігації, власник, 07 і 13.12.2026): окремі проєкти зібрано у вітрини «Дані», «Інструменти», «Ігри».
+      // BRIEF — лише в українській версії (назва не перекладається). Crimea Chronicle лишається окремим пунктом (рішення 03.12.2026).
       const sec=[
-        ["news",t.news,links.news],["communities",t.communities,links.communities],["ratings",t.ratings,links.ratings],["research",t.research,links.research],["atlas",t.atlas,links.atlas],["santa",t.santa,links.santa],["brief",t.brief||"Brief",links.brief],["people",t.people,links.people],["brands",t.brands,links.brands],["tarot",t.tarot,links.tarot],["crimea","Crimea Chronicle",links.crimea]
-      ].filter(([key]) => (key !== "santa" || lang === "uk") && (key !== "brief" || !LANG_HOSTS[lang])); // Санта — лише українською; BRIEF — у другому меню (власник, 17.11.2026), але не в німецькій версії (26.11.2026)
+        ["news",t.news,links.news],["data",t.data,links.data],["tools",t.tools,links.tools],["games",t.games,links.games],["research",t.research,links.research],["brief","BRIEF",links.brief],["crimea","Crimea Chronicle",links.crimea]
+      ].filter(([key]) => key !== "brief" || lang === "uk");
       const mobileMain=[[t.projects,projectUrl],[t.about,aboutUrl],[t.contacts,mainHome+"#contacts"]];
       // Німецька: розділи без німецької версії лишаються в меню й відкриваються англійською.
       // Видимої позначки «EN» немає — власникові вона не сподобалась (26.11.2026); лише hreflang і підказка.
@@ -289,6 +308,18 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
     {name:"Press Emblem Campaign",href:"https://www.pressemblem.ch/",img:"pec.png?v=2"},
     {name:"VUZOL",href:"https://vuzol.org.ua/",img:"vuzol.png"}
   ];
+  // Футер — повна карта сайту з усіма проєктами (план навігації, власник, 07.12.2026).
+  // Мовні правила ті самі, що й у меню: Санта й BRIEF — лише українською.
+  function siteMap(){
+    const col=(title,href,items)=>`<div class="pm-global-sitemap-col"><a class="pm-global-sitemap-head" href="${href}">${title}</a><ul>${items.filter(Boolean).map(([n,u])=>`<li><a href="${u}">${n}</a></li>`).join("")}</ul></div>`;
+    const uk=lang==="uk";
+    return `<nav class="pm-global-sitemap" aria-label="${t.sitemap}">`+
+      col(t.news,links.news,[[t.research,links.research],uk&&["BRIEF",links.brief],["Crimea Chronicle",links.crimea],[t.projects,projectUrl]])+
+      col(t.data,links.data,[[t.atlas,links.atlas],[t.communities,links.communities],[t.ratings,links.ratings],[t.people,links.people],[t.brands,links.brands]])+
+      col(t.tools,links.tools,[["Proof",links.proof]])+ // Події й Вакансії — після запуску (власник, 14.12.2026)
+      col(t.games,links.games,[[uk?"Вероніка Феншуй":t.tarot,links.tarot],uk&&["Таємний Санта",links.santa],[t.ccGames,links.ccGames]])+
+      `</nav>`;
+  }
   class PMFooter extends HTMLElement{
     connectedCallback(){
       // На телефоні дані про організацію згорнуті, на більших екранах — відкриті.
@@ -307,6 +338,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
         </div></div>
         <nav class="pm-global-footer-nav"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainBase+(lang==="uk"?"/editorial-standards/":"/en/editorial-standards/")}">${t.standards}</a><a href="${mainHome}#contacts">${t.contacts}</a><a href="${mainBase}${pagesPrefix}/support/">${t.support}</a><a href="${mainBase}${legalPrefix}/donation-offer/">${t.donationOffer}</a></nav>
       </div>
+      ${siteMap()}
       <div class="pm-global-partners"><h3>${t.partners}</h3><div class="pm-global-partners-grid">${PARTNERS.map(p=>`<a class="pm-global-partner${p.img?"":" pm-global-partner-text"}" href="${p.href}" target="_blank" rel="noopener">${p.img?`<img loading="lazy" decoding="async" src="https://promedia.report/assets/partners/${p.img}" alt="${p.name}">`:p.name}</a>`).join("")}</div></div>
       <details class="pm-global-org"${orgOpen?" open":""}><summary><h3>${t.details}</h3></summary><table>
         <tr><td>${t.official}</td><td>${t.officialValue}</td></tr>

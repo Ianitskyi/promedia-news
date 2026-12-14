@@ -1,0 +1,62 @@
+{
+  "slug": "google",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "Google",
+    "en": "Google"
+  },
+  "sort": {
+    "uk": "Google",
+    "en": "Google"
+  },
+  "aliases": [
+    "Alphabet"
+  ],
+  "type": {
+    "uk": "американська технологічна компанія",
+    "en": "US technology company"
+  },
+  "summary": {
+    "uk": "Американська технологічна компанія: пошукова система, YouTube, рекламні сервіси й ШІ-асистент Gemini.",
+    "en": "US technology company behind the search engine, YouTube, advertising services and the Gemini AI assistant."
+  },
+  "bio": {
+    "uk": "Google — американська технологічна компанія, заснована 1998 року. Відома насамперед пошуковою системою; їй також належать YouTube, рекламні сервіси, через які медіа заробляють на сайтах, і чатбот Gemini. З 2015 року Google входить до холдингу Alphabet. Головне джерело доходів компанії — реклама.\n\nУ грудні 2026 року британська редакція The Bureau of Investigative Journalism повідомила про вакансію Google DeepMind: компанія шукає директора, який має «додати рекламу в застосунок Gemini». Після запиту журналістів назву вакансії змінили, а опис залишили."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1998"
+    ],
+    [
+      "Материнська компанія",
+      "Alphabet (з 2015)"
+    ],
+    [
+      "Штаб-квартира",
+      "Маунтін-В'ю, Каліфорнія"
+    ]
+  ],
+  "website": "https://about.google",
+  "wiki": [
+    "en:Google",
+    "uk:Google"
+  ],
+  "sources": [
+    {
+      "title": "The Bureau of Investigative Journalism, 01.12.2026",
+      "url": "https://www.thebureauinvestigates.com/stories/2026-12-01/google-to-roll-out-ads-on-gemini-and-use-chat-data-for-targeting"
+    },
+    {
+      "title": "Google Careers: Director, Engineering, GeminiApp Monetization",
+      "url": "https://google.com/about/careers/applications/jobs/results/91092632792376006-director"
+    },
+    {
+      "title": "Google змінила назву вакансії про рекламу в Gemini після запиту журналістів",
+      "url": "https://news.promedia.report/article/google-shukaie-dyrektora-shchob-zapustyty-reklamu-v-chatboti-gemini"
+    }
+  ],
+  "updated": "2026-12-14"
+}
