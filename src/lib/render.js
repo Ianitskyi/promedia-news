@@ -1906,6 +1906,41 @@ export const PRACTICE_TOPICS = [
   { id: "team", labels: { uk: "Розвивати команду", en: "Develop your team", crh: "Komandanı inkişaf ettirmek", de: "Team entwickeln", pl: "Rozwijać zespół", fr: "Développer l’équipe" }, tags: ["журналістська освіта", "освіта", "навчання", "безпека журналістів", "ейджизм"] }
 ];
 
+const TOPIC_DESCRIPTIONS = {
+  audience: {
+    uk: "Як редакції створюють спільноти, залучають читачів до роботи над матеріалами та розвивають програми членства.",
+    en: "How newsrooms build communities, involve readers in reporting and develop membership programmes.",
+    crh: "Redaktsiyalar toplulıqlarnı nasıl qura, oquyıcılarnı haber azırlamağa nasıl celp ete ve azalıq programlarını nasıl inkişaf ettire.",
+    de: "Wie Redaktionen Communitys aufbauen, Leserinnen und Leser an Recherchen beteiligen und Mitgliedschaftsprogramme entwickeln.",
+    pl: "Jak redakcje budują społeczności, angażują czytelników w pracę nad materiałami i rozwijają programy członkowskie.",
+    fr: "Comment les rédactions créent des communautés, associent les lecteurs aux enquêtes et développent des programmes d’adhésion."
+  },
+  money: {
+    uk: "Звідки медіа отримують гроші та як редакції поєднують підтримку читачів, гранти й партнерства з місцевим бізнесом.",
+    en: "How media outlets combine reader revenue, grants and partnerships with local businesses.",
+    crh: "Media oquyıcılarnıñ destegini, grantlarnı ve yerli biznesnen işbirligini nasıl birleştire.",
+    de: "Wie Medien Einnahmen aus der Leserschaft, Fördermittel und Partnerschaften mit lokalen Unternehmen kombinieren.",
+    pl: "Jak media łączą wsparcie czytelników, granty i współpracę z lokalnymi firmami.",
+    fr: "Comment les médias associent soutien des lecteurs, subventions et partenariats avec les entreprises locales."
+  },
+  technology: {
+    uk: "Як журналісти використовують штучний інтелект, аналізують відкриті дані й перевіряють факти. Приклади та інструменти для редакцій.",
+    en: "How journalists use AI, analyse open data and check facts. Tools and examples from newsrooms.",
+    crh: "Jurnalistler suniy zekânı nasıl qullana, açıq malümatnı nasıl talil ete ve faktlarnı nasıl teşkere. Redaktsiyalar içün aletler ve misaller.",
+    de: "Wie Journalisten KI einsetzen, offene Daten analysieren und Fakten prüfen. Werkzeuge und Beispiele aus Redaktionen.",
+    pl: "Jak dziennikarze wykorzystują sztuczną inteligencję, analizują otwarte dane i weryfikują fakty. Narzędzia i przykłady z redakcji.",
+    fr: "Comment les journalistes utilisent l’IA, analysent les données ouvertes et vérifient les faits. Outils et exemples en rédaction."
+  },
+  team: {
+    uk: "Де навчатися журналістики, як розвивати професійні навички й дбати про безпеку колег у редакції та під час відряджень.",
+    en: "Journalism education, professional development and ways to keep reporters safe in the newsroom and on assignment.",
+    crh: "Jurnalistika tahsili, meslekî inkişaf ve jurnalistlerniñ redaktsiyada ve iş seferinde telükesizligi.",
+    de: "Journalistische Ausbildung, Weiterbildung und Sicherheit für Reporter in der Redaktion und unterwegs.",
+    pl: "Edukacja dziennikarska, rozwój zawodowy i bezpieczeństwo reporterów w redakcji i w terenie.",
+    fr: "Formation au journalisme, développement professionnel et sécurité des journalistes en rédaction et sur le terrain."
+  }
+};
+
 function articleTags(article) {
   try { const tags = JSON.parse(article.tags || "[]"); return Array.isArray(tags) ? tags : []; } catch { return []; }
 }
@@ -1991,6 +2026,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
   const copy = pick(PRACTICE_COPY, lang);
   const prefix = langPrefix(lang);
   const topic = PRACTICE_TOPICS.find(item => item.id === activeTopic);
+  const topicIntro = topic ? pick(TOPIC_DESCRIPTIONS[topic.id], lang) : "";
   const filtered = Boolean(activeTag || topic || activeSort);
   const heading = (title, href, label) => `<div class="practice-heading"><h2>${escapeHtml(title)}</h2>${href ? `<a href="${escapeHtml(href)}">${escapeHtml(label || copy.all)} ↗</a>` : ""}</div>`;
   let list = `<p class="empty-state">${pick(NO_ARTICLES_LABEL, lang)}</p>`;
@@ -2011,7 +2047,8 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
       ${supportFinder(lang, "orgs")}
       ${closed.length ? `<details class="opportunities-archive" ontoggle="window.dispatchEvent(new Event('resize'))"><summary>${escapeHtml(pick(OPPORTUNITIES_ARCHIVE, lang))} <span class="opportunities-count">${closed.length}</span></summary>${mosaic(closed, false, null)}</details>` : ""}`;
   } else if (articles.length && topic) {
-    list = heading(pick(topic.labels, lang), `${prefix}/`) + `<div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
+    list = `<div class="practice-heading"><h1 style="font-size:clamp(1.4rem,4vw,2rem);margin:0">${escapeHtml(pick(topic.labels, lang))}</h1><a href="${prefix}/">${escapeHtml(copy.all)} ↗</a></div>
+      <p class="archive-intro">${escapeHtml(topicIntro)}</p><div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
   } else if (articles.length) {
     // Усі вкладки — як на promedia.report: головна новина з великим фото, поруч 5 наступних
     // заголовків, далі мозаїка з рештою.
@@ -2044,7 +2081,16 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     ${list}
     ${!filtered && articles.length ? `<p class="archive-link"><a href="${prefix}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a></p>` : ""}
   </main>${!filtered && articles.length ? mosaicPromoTemplates(lang) : ""}<script defer src="/js/promedia-mosaic.js?v=${ASSET_V}"></script><script defer src="/js/promedia-feed-more.js?v=${ASSET_V}"></script>`;
-  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro,
+  return pageShell({ title: filtered ? `${topic ? pick(topic.labels, lang) : activeSort === "top" ? pick(TOP_NAV_LABEL, lang) : tagLabel(activeTag, lang)} — ПроМедіа` : `${pick({ uk: "ПроМедіа", en: "ProMedia", crh: "ProMedia" }, lang)}. ${copy.title}`, description: topicIntro || (activeTag === OPPORTUNITY_TAG ? pick(OPPORTUNITIES_INTRO, lang) : copy.intro),
+    jsonLd: topic && !activeTag && articles.length ? {
+      "@context": "https://schema.org", "@type": "CollectionPage",
+      name: pick(topic.labels, lang), description: topicIntro, inLanguage: lang,
+      url: `${baseUrl}${prefix}/?topic=${topic.id}`,
+      mainEntity: { "@type": "ItemList", itemListElement: articles.map((a, i) => ({
+        "@type": "ListItem", position: i + 1, name: articleTitle(a, lang),
+        url: `${baseUrl}${prefix}/article/${a.slug}`
+      })) }
+    } : undefined,
     url: `${baseUrl}${prefix}/${activeTag ? `?tag=${encodeURIComponent(activeTag)}` : topic ? `?topic=${topic.id}` : activeSort === "top" ? "?sort=top" : ""}`, lang, bodyHtml });
 }
 
@@ -2259,6 +2305,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
+  const preview = socialCover(article, lang);
   const { caption: coverCaptionText, bodyMd } = coverCaption(article, lang, localizedField(article, "body_md", lang));
   const tags = JSON.parse(article.tags || "[]");
   const bodyHtmlContent = linkPeopleInBody(markdownToHtml(bodyMd), tags, lang);
@@ -2292,6 +2339,8 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
+  ${PRACTICE_TOPICS.filter(topic => topic.tags.some(tag => tags.includes(tag)))
+    .map(topic => `<a class="article-tag" href="${langPrefix(lang)}/?topic=${topic.id}">${escapeHtml(pick(topic.labels, lang))} →</a>`).join(" ")}
   ${articleEditions(article, lang)}
   ${supportRelated(article, tags, lang)}
   ${followBlock(lang, "article-end")}
@@ -2307,7 +2356,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
     title: `${title} — ${pick(SITE_NAME, lang)}`,
     description: excerpt,
     url: articleUrl,
-    ogImage: socialCover(article, lang) || coverUrl || undefined,
+    ogImage: preview || coverUrl || undefined,
     ogType: "article",
     publishedAt: article.published_at,
     modifiedAt: article.updated_at || undefined,
@@ -2322,7 +2371,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
       url: articleUrl,
       datePublished: article.published_at || undefined,
       dateModified: article.updated_at || article.published_at || undefined,
-      image: coverUrl ? [new URL(coverUrl, articleUrl).toString()] : undefined,
+      image: coverUrl ? [...new Set([preview, coverUrl].filter(Boolean).map(src => new URL(src, articleUrl).href))] : undefined,
       keywords: tags.join(", ") || undefined,
       author: articleAuthorLd(tags, lang),
       editor: personLd(EDITOR_IN_CHARGE, lang),
