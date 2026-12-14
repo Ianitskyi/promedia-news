@@ -4,6 +4,7 @@
 // бо тексти ще деякий час правлять після публікації. Спершу проєкти, потім новини (найсвіжіші першими).
 // Ключ — той самий OPENAI_API_KEY, що й для автоперекладу в адмінці.
 
+import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
 import { NEW_ONLY_SQL, translationProblems, localizeInfographics } from "./translateLang.js";
@@ -60,7 +61,7 @@ function responseText(data) {
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму.
 export function normalizeGerman(text) {
-  return String(text || "")
+  return outsideUrls(text, (part) => part
     .replace(/\bJänner/g, "Januar")
     .replace(/\bFeber\b/g, "Februar")
     .replace(/\bKiew\b/g, "Kyjiw")
@@ -68,7 +69,7 @@ export function normalizeGerman(text) {
     .replace(/\bCharkow\b/g, "Charkiw")
     .replace(/\bOdessa\b/g, "Odesa")
     .replace(/\bYanitskyi\b/g, "Ianitskyi")
-    .replace(/\bJanizkyj\b/g, "Ianitskyi")
+    .replace(/\bJanizkyj\b/g, "Ianitskyi"))
     .trim();
 }
 

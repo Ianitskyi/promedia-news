@@ -41,20 +41,37 @@ function reset(spec) {
   }
 }
 
-function main() {
+// Стан перекладів одним запитом на кожні CHUNK новин. Раніше був окремий запит на кожен файл, і з ростом
+// архіву запуск (≈500 файлів — 18 хвилин) впирався в обмеження часу workflow у 20 хвилин.
+const CHUNK = 100;
+function fetchState(run, lang, slugs) {
+  const state = new Map();
+  for (let i = 0; i < slugs.length; i += CHUNK) {
+    const rows = run(`SELECT slug, COALESCE(updated_at, published_at) AS src,
+      title_${lang} AS cur_title, excerpt_${lang} AS cur_excerpt, ${lang}_translated_at AS tr_at
+      FROM articles WHERE deleted_at IS NULL AND slug IN (${slugs.slice(i, i + CHUNK).map(q).join(',')})`);
+    for (const row of rows) state.set(row.slug, row);
+  }
+  return state;
+}
+
+export function main(run = d1, root = ROOT) {
   if (process.env.RESET) { reset(process.env.RESET); return; }
-  let applied = 0, skipped = 0;
-  const failures = [];
+  let skipped = 0;
+  const applied = [], failures = [];
   for (const lang of LANGS) {
-    const dir = join(ROOT, lang);
+    const dir = join(root, lang);
     if (!existsSync(dir)) continue;
     const norm = NORMALIZE[lang];
+    const files = [];
     for (const f of readdirSync(dir).filter(x => x.endsWith('.json')).sort()) {
       const t = JSON.parse(readFileSync(join(dir, f), 'utf8'));
       if (t.lang && checkLang(t.lang) !== lang) { failures.push(`${f}: lang ${t.lang} in folder ${lang}`); continue; }
-      const [row] = d1(`SELECT id, slug, body_md, cover_crop_data, COALESCE(updated_at, published_at) AS src,
-        title_${lang} AS cur_title, excerpt_${lang} AS cur_excerpt, ${lang}_translated_at AS tr_at
-        FROM articles WHERE slug = ${q(t.slug)} AND deleted_at IS NULL`);
+      files.push(t);
+    }
+    const state = fetchState(run, lang, files.map(t => t.slug));
+    for (const t of files) {
+      const row = state.get(t.slug);
       if (!row) { console.log(`::warning::${t.slug}: article not found, skipped.`); skipped++; continue; }
       if (t.sourceUpdatedAt && Date.parse(row.src) > Date.parse(t.sourceUpdatedAt)) {
         console.log(`::warning::${t.slug} (${lang}): the original was edited after this translation (${row.src}); skipped — translate again.`);
@@ -63,30 +80,36 @@ function main() {
       const fresh = row.cur_title && row.tr_at && Date.parse(row.tr_at) >= Date.parse(row.src)
         && !CYRILLIC_RE.test(row.cur_title) && !CYRILLIC_RE.test(row.cur_excerpt || '');
       if (fresh) { console.log(`${t.slug} (${lang}): already translated, skipped.`); skipped++; continue; }
+      // Повний оригінал потрібен лише для тих, що справді записуємо.
+      const [full] = run(`SELECT id, body_md, cover_crop_data FROM articles WHERE slug = ${q(t.slug)} AND deleted_at IS NULL`);
+      if (!full) { console.log(`::warning::${t.slug}: article not found, skipped.`); skipped++; continue; }
       const tr = {title: norm(t.title), excerpt: norm(t.excerpt || ''), bodyMd: norm(t.bodyMd), coverCaption: t.coverCaption ? norm(t.coverCaption) : ''};
-      const errors = validate(tr, row);
+      const errors = validate(tr, full);
       if (errors.length) { failures.push(`${t.slug} (${lang}): ${errors.join('; ')}`); continue; }
       let meta = {};
-      try { meta = JSON.parse(row.cover_crop_data || '{}') || {}; } catch {}
+      try { meta = JSON.parse(full.cover_crop_data || '{}') || {}; } catch {}
       const sets = [[`title_${lang}`, tr.title], [`excerpt_${lang}`, tr.excerpt || null], [`body_md_${lang}`, tr.bodyMd]];
       if (tr.coverCaption && meta.caption?.uk) {
         meta.caption = {...meta.caption, [lang]: tr.coverCaption};
         sets.push(['cover_crop_data', JSON.stringify(meta)]);
       }
       // Кожна колонка — окремим UPDATE (ліміт розміру одного запиту D1); дата перекладу — останньою.
-      const sql = [...sets.map(([c, v]) => `UPDATE articles SET ${c} = ${q(v)} WHERE id = ${row.id};`),
-        `UPDATE articles SET ${lang}_translated_at = ${q(new Date().toISOString())} WHERE id = ${row.id};`,
-        `DELETE FROM translation_errors WHERE kind = 'article' AND item_id = ${row.id} AND lang = ${q(lang)};`].join('\n');
+      const sql = [...sets.map(([c, v]) => `UPDATE articles SET ${c} = ${q(v)} WHERE id = ${full.id};`),
+        `UPDATE articles SET ${lang}_translated_at = ${q(new Date().toISOString())} WHERE id = ${full.id};`,
+        `DELETE FROM translation_errors WHERE kind = 'article' AND item_id = ${full.id} AND lang = ${q(lang)};`].join('\n');
       const file = join(mkdtempSync(join(tmpdir(), 'tr-')), 'tr.sql');
       writeFileSync(file, sql);
-      d1(file, true);
+      run(file, true);
       console.log(`${t.slug} (${lang}): translation saved.`);
-      applied++;
+      applied.push(`/${lang}/article/${t.slug}`);
     }
   }
-  console.log(`Applied ${applied}, skipped ${skipped}, failed ${failures.length}.`);
+  console.log(`Applied ${applied.length}, skipped ${skipped}, failed ${failures.length}.`);
+  // Наступний крок workflow перевіряє, що відкриваються саме щойно записані сторінки.
+  if (process.env.APPLIED_LIST) writeFileSync(process.env.APPLIED_LIST, applied.map(p => `${p}\n`).join(''));
   for (const e of failures) console.log(`::error::${e}`);
-  if (failures.length) process.exit(1);
+  if (failures.length) process.exitCode = 1;
+  return {applied, skipped, failures};
 }
 
 if (import.meta.url === `file://${process.argv[1]}`) main();

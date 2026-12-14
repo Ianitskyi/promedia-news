@@ -6,6 +6,7 @@
 // Що саме перекладати автоматично, вирішує ENABLED: етапи вмикаються окремо (спершу проєкти, потім новини).
 // Ключ — той самий OPENAI_API_KEY, що й для німецької; модель — OPENAI_TRANSLATE_MODEL або OPENAI_MODEL.
 
+import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
 
@@ -75,11 +76,11 @@ const PL_PLACE_RES = PL_PLACES.map(([from, to]) => [new RegExp(`(^|[^${PL_LETTER
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
 export function normalizePolish(text) {
-  let s = String(text || "");
-  for (const [re, to] of PL_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
-  return polishQuotes(s)
-    .replace(/\bYanitskyi\b/g, "Ianitskyi")
-    .trim();
+  const s = outsideUrls(text, (part) => {
+    for (const [re, to] of PL_PLACE_RES) part = part.replace(re, (_, pre) => pre + to);
+    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+  });
+  return polishQuotes(s).trim();
 }
 
 // Польські лапки (правило Андрія Яніцького 30.11.2026): зовнішні «…» → „…”; «…» лишаються лише всередині „…”.
@@ -159,11 +160,10 @@ const FR_PLACE_RES = FR_PLACES.map(([from, to]) => [new RegExp(`(^|[^${FR_LETTER
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
 export function normalizeFrench(text) {
-  let s = String(text || "");
-  for (const [re, to] of FR_PLACE_RES) s = s.replace(re, (_, pre) => pre + to);
-  return s
-    .replace(/\bYanitskyi\b/g, "Ianitskyi")
-    .trim();
+  return outsideUrls(text, (part) => {
+    for (const [re, to] of FR_PLACE_RES) part = part.replace(re, (_, pre) => pre + to);
+    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+  }).trim();
 }
 
 export const LANGUAGES = {
