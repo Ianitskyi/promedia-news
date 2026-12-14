@@ -212,7 +212,7 @@ return '<a class="pm-hp-card" href="'+B+(lang==="uk"?"":"/"+lang)+'/project/'+en
 function pick(p,k){return lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k]):lang==="crh"?(p[k+"Crh"]||p[k]):p[k]}
 function e(s){return String(s||"").replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
 function d(iso){var p=String(iso).split("-");return p[2]+"."+p[1]+"."+p[0]}
-fetch(B+"/api/projects?featured=0&limit=100").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(data){var it=((data&&data.items)||[]).filter(function(p){return /^\d{4}-\d{2}-\d{2}$/.test(p.startDate||"")});if(!it.length)return;
+fetch(B+"/api/projects?featured=0&limit=100").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(data){var it=((data&&data.items)||[]).filter(function(p){return p.isKey&&/^\d{4}-\d{2}-\d{2}$/.test(p.startDate||"")});if(!it.length)return;
 var rows=[].slice.call(tl.querySelectorAll("li[data-date]"));
 it.forEach(function(p){var li=document.createElement("li"),url=B+pre+"/project/"+encodeURIComponent(p.slug),live=p.projectStatus==="active"?'<span class="tl-live">'+e(tl.dataset.live)+'</span>':"";li.setAttribute("data-date",p.startDate);
 if(p.isKey){li.className="imp";li.innerHTML='<time>'+d(p.startDate)+'</time><div><h3><a href="'+e(url)+'">'+e(pick(p,"title"))+'</a>'+live+'</h3>'+(pick(p,"excerpt")?'<p>'+e(pick(p,"excerpt"))+'</p>':'')+'</div>'}
