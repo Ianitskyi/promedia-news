@@ -1,0 +1,62 @@
+{
+  "slug": "kostiantyn-melnykov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Костянтин Мельников",
+    "en": "Kostiantyn Melnykov"
+  },
+  "sort": {
+    "uk": "Мельников Костянтин",
+    "en": "Melnykov Kostiantyn"
+  },
+  "nameEvidence": {
+    "url": "https://nsju.org/novini/pislya-pereglyadu-nashyh-video-protyvnyk-zdayetsya-v-polon-kerivnyk-pressluzhby-24-oyi-brygady-ivan-petrychak-pro-robotu-media-na-vijni/",
+    "quote": "Автор цього матеріалу Костянтин Мельников – колишній воєнний журналіст ICTV, а нині пресофіцер відділення комунікацій 24-ої бригади."
+  },
+  "role": {
+    "uk": "пресофіцер 24-ї бригади імені Короля Данила, колишній воєнний кореспондент «Фактів» ICTV",
+    "en": "Press officer of the 24th King Danylo Brigade, former war correspondent for ICTV's Fakty"
+  },
+  "summary": {
+    "uk": "Колишній воєнний кореспондент ICTV, тепер пресофіцер 24-ї бригади. Перший лауреат премії імені Руслана Ганущака — за репортаж «Божевільня. Костянтинівка».",
+    "en": "Former ICTV war correspondent, now a press officer of the 24th Brigade. First winner of the Ruslan Hanushchak Award, for the documentary The Madhouse: Kostiantynivka."
+  },
+  "bio": {
+    "uk": "Костянтин Мельников — український журналіст і військовий пресофіцер. Закінчив факультет журналістики Львівського національного університету імені Івана Франка (магістр).\n\nПочинав на регіональному телебаченні у Львові як випусковий редактор і ведучий суспільно-політичних програм і новин. 2016 року переїхав до Києва, де працював випусковим редактором розслідувальних проєктів. З 2019 року — у команді «Фактів» ICTV, знімав репортажі з передової як військовий кореспондент.\n\nТепер — пресофіцер відділення комунікацій 24-ї окремої механізованої бригади імені Короля Данила; коментує ситуацію на Костянтинівському й Часовоярському напрямках для «Суспільного», «Армія TV» та інших медіа. У квітні 2026 року отримав головну нагороду першої Премії з документалістики імені Руслана Ганущака за репортаж «Божевільня. Костянтинівка» — про бої за місто і цивільних, які там залишилися; стрічку обрали серед 117 робіт.",
+    "en": "Kostiantyn Melnykov is a Ukrainian journalist and military press officer. He holds a master's degree from the Faculty of Journalism of Ivan Franko National University of Lviv.\n\nHe began at regional television in Lviv as a news editor and host of current-affairs programmes and news. In 2016 he moved to Kyiv to work as an editor on investigative projects. From 2019 he was on the team of ICTV's Fakty, filming reports from the front line as a war correspondent.\n\nHe is now a press officer in the communications section of the 24th Separate Mechanised Brigade named after King Danylo and comments on the Kostiantynivka and Chasiv Yar directions for Suspilne, Army TV and other media. In April 2026 he received the main prize of the first Ruslan Hanushchak Documentary Award for The Madhouse: Kostiantynivka, a report on the battle for the city and the civilians who stayed; it was chosen from 117 entries."
+  },
+  "facts": [
+    ["Освіта", "ЛНУ імені Івана Франка, факультет журналістики"],
+    ["Редакції", "«Факти» ICTV; пресслужба 24-ї ОМБр"],
+    ["Нагорода", "Премія імені Руслана Ганущака (2026)"]
+  ],
+  "sources": [
+    {
+      "title": "Факти ICTV: Костянтин Мельников (профіль автора)",
+      "url": "https://fakty.com.ua/ua/by/kostyantyn-melnykov/"
+    },
+    {
+      "title": "НСЖУ: «Після перегляду наших відео противник здається в полон» (автор — Костянтин Мельников)",
+      "url": "https://nsju.org/novini/pislya-pereglyadu-nashyh-video-protyvnyk-zdayetsya-v-polon-kerivnyk-pressluzhby-24-oyi-brygady-ivan-petrychak-pro-robotu-media-na-vijni/"
+    },
+    {
+      "title": "Укрінформ: Оголосили перших лауреатів Премії з документалістики імені Руслана Ганущака",
+      "url": "https://www.ukrinform.ua/rubric-culture/4112794-ogolosili-persih-laureativ-premii-z-dokumentalistiki-imeni-ruslana-ganusaka.html"
+    },
+    {
+      "title": "УП. Життя: Премія з документалістики імені Ганущака вперше оголосила переможців",
+      "url": "https://life.pravda.com.ua/society/vruchili-premiyu-z-dokumentalistiki-imeni-ruslana-ganushchaka-314424/"
+    },
+    {
+      "title": "Донецька ОВА: фільм 24-ї бригади про Костянтинівку став лауреатом премії Руслана Ганущака",
+      "url": "https://dn.gov.ua/en/news/film-24-i-bryhady-pro-kostiantynivku-stav-laureatom-premii-ruslana-hanushchaka"
+    },
+    {
+      "title": "АрміяInform: «Ідуть наодинці, без мап та телефонів»",
+      "url": "https://armyinform.com.ua/2026/08/13/idut-naodynczi-bez-map-ta-telefoniv-rosijskyh-shturmovykiv-vedut-v-ataku-drony/"
+    }
+  ],
+  "updated": "2026-12-14"
+}

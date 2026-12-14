@@ -1,0 +1,75 @@
+{
+  "slug": "ruslan-hanushchak",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "memorial": true,
+  "life": "1970–2025",
+  "name": {
+    "uk": "Руслан Ганущак",
+    "en": "Ruslan Hanushchak"
+  },
+  "sort": {
+    "uk": "Ганущак Руслан",
+    "en": "Hanushchak Ruslan"
+  },
+  "aliases": [
+    "Ruslan Ganushchak"
+  ],
+  "nameEvidence": {
+    "url": "https://life.pravda.com.ua/projects/recviyem/viyna-zmusila-nas-zminitis-shchob-vryatuvati-ukrajinu-pam-yati-ruslana-ganushchaka-fotografa-dokumentalista-viyskovogo-308728/",
+    "quote": "Руслан Ганущак український журналіст, фотограф, оператор, документаліст, військовий репортер."
+  },
+  "role": {
+    "uk": "воєнний документаліст, оператор і фотограф; військовий 92-ї бригади ЗСУ",
+    "en": "War documentary filmmaker, cameraman and photographer; soldier of the 92nd Brigade"
+  },
+  "summary": {
+    "uk": "Знімав Майдан і війну з 2014 року — в «Азові», для ТСН, у 92-й бригаді. Загинув на Курщині 2025 року; його ім'я носить премія з документалістики.",
+    "en": "Filmed the Maidan and the war from 2014 — with Azov, for TSN and in the 92nd Brigade. Killed in Kursk Oblast in 2025; a documentary award bears his name."
+  },
+  "bio": {
+    "uk": "Руслан Ганущак — український журналіст, фотограф, оператор і воєнний документаліст з Івано-Франківська. Народився 14 квітня 1970 року на Прикарпатті, багато років професійно займався альпінізмом.\n\nЗнімав Революцію Гідності; відзняті матеріали передав до Генпрокуратури, їх використовують як докази у справах про злочини на Майдані. Восени 2014 року почав працювати воєнним оператором у пресслужбі батальйону «Азов» і документував бої в Широкиному, Гранітному, Бердянському, Лебединському та Мар'їнці. 2016 року зняв документальний фільм «Два дні в Іловайську»; його фільм про грузинських добровольців «Брат за брата» показували у США, Великій Британії та інших країнах.\n\nПісля початку повномасштабного вторгнення як кореспондент і оператор знімав бої на Київщині й Чернігівщині, працював із ТСН. Згодом вступив до 92-ї бригади ЗСУ й разом із підрозділом «CODE 9.2» зайшов на Курщину. Загинув 12 січня 2025 року внаслідок атаки російського FPV-дрона (деякі джерела називають 11 січня). Попрощалися з ним на Майдані Незалежності в Києві. За даними ІМІ, він став 96-м медійником, загиблим унаслідок війни Росії проти України.\n\nРодина й американський фонд FRAC заснували Фундацію документалістики Руслана Ганущака, яка вручає премію його імені; першу премію вручили в Києві у квітні 2026 року.",
+    "en": "Ruslan Hanushchak was a Ukrainian journalist, photographer, cameraman and war documentary filmmaker from Ivano-Frankivsk. He was born on 14 April 1970 in the Carpathian region and was a professional mountaineer for many years.\n\nHe filmed the Revolution of Dignity and handed his footage to the Prosecutor General's Office, where it is used as evidence in cases about crimes on the Maidan. In autumn 2014 he became a military cameraman in the press service of the Azov battalion, documenting the fighting in Shyrokyne, Hranitne, Berdianske, Lebedynske and Marinka. In 2016 he made the documentary Two Days in Ilovaisk; his film about Georgian volunteers, Brother for Brother, was shown in the US, the UK and elsewhere.\n\nAfter the full-scale invasion he covered the fighting in Kyiv and Chernihiv oblasts as a correspondent and cameraman, working with TSN. He later joined the 92nd Brigade and entered Kursk Oblast with the CODE 9.2 unit. He was killed on 12 January 2025 by a Russian FPV drone (some sources give 11 January). Ukraine said farewell to him on Maidan Nezalezhnosti in Kyiv. According to IMI, he was the 96th media worker killed as a result of Russia's war against Ukraine.\n\nHis family and the US-based FRAC fund set up the Ruslan Hanushchak Documentary Foundation, which gives an award in his name; the first award was presented in Kyiv in April 2026."
+  },
+  "facts": [
+    ["Роки життя", "14 квітня 1970 — 12 січня 2025"],
+    ["Фільми", "«Два дні в Іловайську» (2016), «Брат за брата»"],
+    ["Служба", "пресслужба «Азову» (з 2014), 92-га бригада ЗСУ"]
+  ],
+  "sources": [
+    {
+      "title": "УП. Життя: «Війна змусила нас змінитись, щоб врятувати Україну». Пам'яті Руслана Ганущака",
+      "url": "https://life.pravda.com.ua/projects/recviyem/viyna-zmusila-nas-zminitis-shchob-vryatuvati-ukrajinu-pam-yati-ruslana-ganushchaka-fotografa-dokumentalista-viyskovogo-308728/"
+    },
+    {
+      "title": "LB.ua: У Києві попрощалися із військовим фотографом та оператором Русланом Ганущаком",
+      "url": "https://lb.ua/society/2025/01/18/655905_kiievi_poproshchalisya_iz_viyskovim.html"
+    },
+    {
+      "title": "Укрінформ: Пам'яті телеоператора Руслана Ганущака",
+      "url": "https://www.ukrinform.ua/rubric-ato/3950860-pamati-teleoperatora-ruslana-ganusaka.html"
+    },
+    {
+      "title": "Ukrinform: War photographer and cameraman Ruslan Hanushchak killed in action",
+      "url": "https://www.ukrinform.net/amp/rubric-ato/3947775-war-photographer-and-cameraman-ruslan-hanushchak-killed-in-action.html"
+    },
+    {
+      "title": "Ukrainska Pravda: Ukrainian photographer, filmmaker and soldier Ruslan Hanushchak killed in action",
+      "url": "https://www.pravda.com.ua/eng/news/2025/01/12/7493180"
+    },
+    {
+      "title": "ТСН: На фронті загинув оператор ТСН Руслан Ганущак",
+      "url": "https://tsn.ua/exclusive/na-fronti-zaginuv-operator-tsn-ruslan-ganuschak-spogadi-koleg-ta-pobratimi-2746542.html"
+    },
+    {
+      "title": "НСЖУ: «Я вільний від страху смерті»: на війні загинув медійник і воїн Руслан Ганущак",
+      "url": "https://nsju.org/novini/ya-vilnyj-vid-strahu-smerti-na-vijni-zagynuv-medijnyk-i-voyin-ruslan-ganushhak"
+    },
+    {
+      "title": "Фундація документалістики Руслана Ганущака: премія",
+      "url": "https://ruslanganushchak.org/uk/award/"
+    }
+  ],
+  "updated": "2026-12-14"
+}

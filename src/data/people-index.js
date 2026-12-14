@@ -4688,6 +4688,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kostiantyn-melnykov",
+    "tag": "Костянтин Мельников",
+    "aliases": [],
+    "name": {
+      "uk": "Костянтин Мельников",
+      "en": "Kostiantyn Melnykov"
+    },
+    "role": {
+      "uk": "пресофіцер 24-ї бригади імені Короля Данила, колишній воєнний кореспондент «Фактів» ICTV",
+      "en": "Press officer of the 24th King Danylo Brigade, former war correspondent for ICTV's Fakty"
+    },
+    "summary": {
+      "uk": "Колишній воєнний кореспондент ICTV, тепер пресофіцер 24-ї бригади. Перший лауреат премії імені Руслана Ганущака — за репортаж «Божевільня. Костянтинівка».",
+      "en": "Former ICTV war correspondent, now a press officer of the 24th Brigade. First winner of the Ruslan Hanushchak Award, for the documentary The Madhouse: Kostiantynivka."
+    }
+  },
+  {
     "slug": "chris-willman",
     "tag": "Кріс Віллман",
     "aliases": [],
@@ -7884,6 +7901,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Сценарист студії Rockstar Games, відповідає за сюжет і сценарії гри Grand Theft Auto VI.",
       "en": "Rockstar Games writer responsible for the story and writing of Grand Theft Auto VI."
+    }
+  },
+  {
+    "slug": "ruslan-hanushchak",
+    "tag": "Руслан Ганущак",
+    "aliases": [
+      "Ruslan Ganushchak"
+    ],
+    "name": {
+      "uk": "Руслан Ганущак",
+      "en": "Ruslan Hanushchak"
+    },
+    "role": {
+      "uk": "воєнний документаліст, оператор і фотограф; військовий 92-ї бригади ЗСУ",
+      "en": "War documentary filmmaker, cameraman and photographer; soldier of the 92nd Brigade"
+    },
+    "summary": {
+      "uk": "Знімав Майдан і війну з 2014 року — в «Азові», для ТСН, у 92-й бригаді. Загинув на Курщині 2025 року; його ім'я носить премія з документалістики.",
+      "en": "Filmed the Maidan and the war from 2014 — with Azov, for TSN and in the 92nd Brigade. Killed in Kursk Oblast in 2025; a documentary award bears his name."
     }
   },
   {
