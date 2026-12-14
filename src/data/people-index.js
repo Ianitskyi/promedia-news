@@ -5038,6 +5038,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "madeleine-white",
+    "tag": "Мадлен Вайт",
+    "aliases": [],
+    "name": {
+      "uk": "Мадлен Вайт",
+      "en": "Madeleine White"
+    },
+    "role": {
+      "uk": "співзасновниця спільноти медійних фахівців Audiencers",
+      "en": "co-founder of the media professionals' community Audiencers"
+    },
+    "summary": {
+      "uk": "Співзасновниця Audiencers — спільноти, яка аналізує, як видання залучають, конвертують і утримують аудиторію; авторка оглядів пейволів і передплатних моделей.",
+      "en": "Co-founder of Audiencers, a community analysing how publishers engage, convert and retain audiences; author of reviews of paywalls and subscription models."
+    }
+  },
+  {
     "slug": "mike-benz",
     "tag": "Майк Бенц",
     "aliases": [

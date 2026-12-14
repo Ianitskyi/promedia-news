@@ -1,0 +1,57 @@
+{
+ "slug": "madeleine-white",
+ "group": "intl",
+ "kind": "expert",
+ "name": {
+  "uk": "Мадлен Вайт",
+  "en": "Madeleine White"
+ },
+ "sort": {
+  "uk": "Вайт Мадлен",
+  "en": "White Madeleine"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "співзасновниця спільноти медійних фахівців Audiencers",
+  "en": "co-founder of the media professionals' community Audiencers"
+ },
+ "summary": {
+  "uk": "Співзасновниця Audiencers — спільноти, яка аналізує, як видання залучають, конвертують і утримують аудиторію; авторка оглядів пейволів і передплатних моделей.",
+  "en": "Co-founder of Audiencers, a community analysing how publishers engage, convert and retain audiences; author of reviews of paywalls and subscription models."
+ },
+ "bio": {
+  "uk": "Мадлен Вайт — співзасновниця Audiencers, міжнародної спільноти фахівців із медіа, яка збирає кейси й порівняльні огляди того, як видання залучають, конвертують і утримують аудиторію.\n\nУ грудні 2026 року в прогнозах Nieman Lab на 2027 рік вона написала, що найцікавішими запусками передплати стануть не пейволи, а продукти поруч з основною передплатою.",
+  "en": "Madeleine White is a co-founder of Audiencers, an international community of media professionals that collects case studies and benchmarks of how publishers engage, convert and retain audiences.\n\nIn December 2026, in Nieman Lab's predictions for 2027, she wrote that the most interesting subscription launches would not be paywalls but products built around the core subscription."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Audiencers"
+  ],
+  [
+   "Сфера",
+   "передплата, пейволи, аудиторія"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "White"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+  "quote": "Madeleine White is cofounder of Audiencers."
+ },
+ "sources": [
+  {
+   "title": "Nieman Lab: Subscriptions stop being about access",
+   "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/"
+  },
+  {
+   "title": "Audiencers",
+   "url": "https://theaudiencers.com/"
+  }
+ ],
+ "updated": "2026-12-14"
+}
