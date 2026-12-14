@@ -11,7 +11,7 @@ import { handleApprovalRoute } from "./routes/approval.js";
 import { auditPublished } from "./lib/approvalAudit.js";
 import { aiCostsSummary } from "./lib/aiUsage.js";
 import { runThreadsAutopost, refreshThreadsToken, threadsStatus } from "./lib/threads.js";
-import { runSocialAutopost, socialStatus } from "./lib/socialPost.js";
+import { runSocialAutopost, socialStatus, refreshInstagramToken } from "./lib/socialPost.js";
 import { runGermanTranslation, germanStatus } from "./lib/translateDe.js";
 import { runLanguageTranslations, languageStatus, LANGUAGES } from "./lib/translateLang.js";
 import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie } from "./lib/autoLanguage.js";
@@ -222,6 +222,7 @@ async function scheduled(event, env, ctx) {
     if (minute < 5) ctx.waitUntil(auditPublished(env).catch(e => console.error("approval-audit", e)));
     if (event.cron === "17 3 * * *") {
       ctx.waitUntil(refreshThreadsToken(env).catch(e => console.error("threads-token", e)));
+      ctx.waitUntil(refreshInstagramToken(env).catch(e => console.error("instagram-token", e)));
       ctx.waitUntil(
         env.DB.prepare(
           "DELETE FROM articles WHERE deleted_at IS NOT NULL AND datetime(deleted_at) <= datetime('now', '-30 days')"

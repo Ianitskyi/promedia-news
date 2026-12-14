@@ -177,7 +177,121 @@ const bluesky = {
   }
 };
 
-export const NETWORKS = [telegram, bluesky];
+
+// --- Facebook-сторінка і Instagram (Meta, 15.12.2026) ------------------------------
+//   Facebook:  FACEBOOK_PAGE_ID і FACEBOOK_PAGE_TOKEN (безстроковий токен сторінки
+//              з дозволами pages_manage_posts, pages_read_engagement).
+//   Instagram: INSTAGRAM_ACCESS_TOKEN (Instagram API з входом через Instagram, дозвіл
+//              instagram_business_content_publish). Токен живе 60 днів; Worker сам
+//              продовжує його щотижня й тримає свіжий у social_state.
+const FB_API = "https://graph.facebook.com/v23.0";
+const IG_API = "https://graph.instagram.com/v23.0";
+const IG_WAIT_MS = 30 * 1000;
+const IG_REFRESH_EVERY_MS = 7 * 24 * 60 * 60 * 1000;
+
+// Facebook: заголовок і лід, посилання йде карткою (параметр link).
+export function facebookText(article) {
+  const title = (article.title || "").trim();
+  const ex = excerptOf(article);
+  return ex ? `${title}\n\n${clip(ex, 1500)}` : title;
+}
+
+// Instagram: посилання в підписі не клікабельні, тому — адреса сайту текстом.
+export function instagramText(article) {
+  const title = clip((article.title || "").trim(), 300);
+  const ex = excerptOf(article);
+  const tail = "\n\nПовний текст — на news.promedia.report (посилання в профілі)";
+  return ex ? `${title}\n\n${clip(ex, 1500)}${tail}` : `${title}${tail}`;
+}
+
+const facebook = {
+  name: "facebook",
+  enabled: env => Boolean(env.FACEBOOK_PAGE_ID && env.FACEBOOK_PAGE_TOKEN),
+  async post(env, article, fetchImpl) {
+    const body = new URLSearchParams({
+      message: facebookText(article), link: articleUrl(article.slug), access_token: env.FACEBOOK_PAGE_TOKEN
+    });
+    const r = await fetchImpl(`${FB_API}/${env.FACEBOOK_PAGE_ID}/feed`, { method: "POST", body });
+    const data = await jsonOrThrow(r, "page/feed");
+    return data.id ? `https://www.facebook.com/${data.id}` : null;
+  },
+  async checkAccount(env, fetchImpl) {
+    const r = await fetchImpl(`${FB_API}/${env.FACEBOOK_PAGE_ID}?fields=name,username&access_token=${encodeURIComponent(env.FACEBOOK_PAGE_TOKEN)}`);
+    const d = await jsonOrThrow(r, "page");
+    return d.username ? `${d.name} (@${d.username})` : d.name;
+  }
+};
+
+async function igToken(env) {
+  return (await getState(env.DB, "instagram", "access_token")) || env.INSTAGRAM_ACCESS_TOKEN;
+}
+async function igMe(env, token, fetchImpl) {
+  const r = await fetchImpl(`${IG_API}/me?fields=user_id,username&access_token=${encodeURIComponent(token)}`);
+  return jsonOrThrow(r, "me");
+}
+const sleep = ms => new Promise(res => setTimeout(res, ms));
+
+const instagram = {
+  name: "instagram",
+  enabled: env => Boolean(env.INSTAGRAM_ACCESS_TOKEN),
+  async post(env, article, fetchImpl, now, { waitMs = IG_WAIT_MS, pollMs = 3000 } = {}) {
+    const image = pickImage(article);
+    // Instagram приймає лише JPEG; без придатної обкладинки новину пропускаємо одразу.
+    if (!image || !/\.jpe?g$/i.test(new URL(image).pathname)) throw new Error("no_jpeg_cover");
+    const token = await igToken(env);
+    const me = await igMe(env, token, fetchImpl);
+    const igId = me.user_id || me.id;
+    const create = await fetchImpl(`${IG_API}/${igId}/media`, {
+      method: "POST",
+      body: new URLSearchParams({ image_url: image, caption: instagramText(article), access_token: token })
+    });
+    const container = (await jsonOrThrow(create, "media")).id;
+    // Чекаємо, поки Instagram обробить картинку.
+    const until = Date.now() + waitMs;
+    for (;;) {
+      const st = await jsonOrThrow(await fetchImpl(`${IG_API}/${container}?fields=status_code&access_token=${encodeURIComponent(token)}`), "status");
+      if (st.status_code === "FINISHED") break;
+      if (st.status_code === "ERROR" || st.status_code === "EXPIRED") throw new Error(`container ${st.status_code}`);
+      if (Date.now() > until) throw new Error("container timeout");
+      await sleep(pollMs);
+    }
+    const pub = await fetchImpl(`${IG_API}/${igId}/media_publish`, {
+      method: "POST", body: new URLSearchParams({ creation_id: container, access_token: token })
+    });
+    const mediaId = (await jsonOrThrow(pub, "media_publish")).id;
+    try {
+      const m = await jsonOrThrow(await fetchImpl(`${IG_API}/${mediaId}?fields=permalink&access_token=${encodeURIComponent(token)}`), "permalink");
+      return m.permalink || null;
+    } catch (_) { return null; }
+  },
+  async checkAccount(env, fetchImpl) {
+    const me = await igMe(env, await igToken(env), fetchImpl);
+    return "@" + me.username;
+  }
+};
+
+// Щотижня продовжуємо токен Instagram (живе 60 днів). Викликається з щоденного cron.
+export async function refreshInstagramToken(env, now = new Date(), fetchImpl = fetch) {
+  if (!instagram.enabled(env)) return null;
+  await ensureTables(env.DB);
+  const last = await getState(env.DB, "instagram", "token_refreshed_at");
+  if (last && now - new Date(last) < IG_REFRESH_EVERY_MS) return null;
+  const url = new URL("https://graph.instagram.com/refresh_access_token");
+  url.searchParams.set("grant_type", "ig_refresh_token");
+  url.searchParams.set("access_token", await igToken(env));
+  const res = await fetchImpl(url.toString());
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok || !data.access_token) {
+    await setState(env.DB, "instagram", "token_error", String(data.error?.message || `HTTP ${res.status}`).slice(0, 300));
+    return null;
+  }
+  await setState(env.DB, "instagram", "access_token", data.access_token);
+  await setState(env.DB, "instagram", "token_refreshed_at", now.toISOString());
+  await setState(env.DB, "instagram", "token_error", "");
+  return true;
+}
+
+export const NETWORKS = [telegram, bluesky, facebook, instagram];
 
 // --- Основний цикл ----------------------------------------------------------------
 
@@ -211,7 +325,7 @@ async function runNetwork(net, env, now, fetchImpl) {
     ).bind(net.name, article.slug, url, attempts, nowIso, nowIso).run();
     return { posted: article.slug, url };
   } catch (e) {
-    const next = attempts + 1;
+    const next = e.message === "no_jpeg_cover" ? MAX_ATTEMPTS : attempts + 1;
     await db.prepare(
       `INSERT INTO social_posts (network, slug, status, attempts, error, created_at) VALUES (?, ?, ?, ?, ?, ?)
        ON CONFLICT(network, slug) DO UPDATE SET status = excluded.status, attempts = excluded.attempts, error = excluded.error, created_at = excluded.created_at`
