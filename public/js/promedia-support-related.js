@@ -13,7 +13,7 @@
   const card = (o, b, tags) => `
       <article class="sf-card">
         <div class="sf-head">
-          <a class="sf-logo" href="${esc(b.url)}" aria-hidden="true" tabindex="-1"><span>${esc(b.mono)}</span><img src="${BR}/logo/${esc(b.slug)}" alt="" loading="lazy" onerror="this.remove()"></a>
+          <a class="sf-logo" href="${esc(b.url)}" aria-hidden="true" tabindex="-1"><span>${esc(b.mono)}</span><img src="${BR}/logo/${esc(b.slug)}" alt="" onerror="this.remove()"></a>
           <div><h3><a href="${esc(b.url)}">${esc(b.name.uk)}</a></h3><p class="sf-type">${esc(b.type.uk)}</p></div>
         </div>
         <p>${esc(b.support.uk)}</p>
