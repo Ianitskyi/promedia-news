@@ -478,10 +478,12 @@ ${entries.slice(0, 1000).join("\n")}
   }
 
   // GET /article/:slug
-  const articleMatch = pagePath.match(/^\/article\/([a-z0-9-]+)$/);
+  // Normalize only known articles. A missing slug must remain a real 404.
+  const articlePath = lang === "uk" ? pagePath.replace(/^\/uk\/article\//, "/article/") : pagePath;
+  const articleMatch = articlePath.match(/^\/article\/([a-z0-9-]+)(?:\/|\.html)?$/);
   if (articleMatch && request.method === "GET") {
     const article = await db.prepare(
-      "SELECT articles.*, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE slug = ? AND status = 'published' AND deleted_at IS NULL"
+      "SELECT articles.*, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE slug = ? AND status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now')"
     ).bind(articleMatch[1]).first();
     // Німецького перекладу ще немає (з'явиться приблизно через 2 години після останньої правки) — показуємо англійську.
     if (article && lang === "de" && !article.title_de) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
@@ -490,6 +492,12 @@ ${entries.slice(0, 1000).join("\n")}
     if (article && lang === "fr" && !article.title_fr) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
     if (!article) {
       return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    }
+    const canonicalPath = (lang === "uk" ? "" : "/" + lang) + "/article/" + article.slug;
+    if (url.pathname !== canonicalPath) {
+      const target = new URL(canonicalPath, url.origin);
+      target.search = url.search;
+      return legacyLangRedirect(target) || Response.redirect(target.toString(), 301);
     }
     const relatedIds = parseJsonArray(article.related_media_ids);
     const [relatedMediaNames, relatedUniversities, popularArticles] = await Promise.all([
