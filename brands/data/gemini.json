@@ -1,0 +1,61 @@
+{
+  "slug": "gemini",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Gemini",
+    "en": "Gemini"
+  },
+  "sort": {
+    "uk": "Gemini",
+    "en": "Gemini"
+  },
+  "aliases": [
+    "Google Gemini"
+  ],
+  "type": {
+    "uk": "чатбот і ШІ-асистент Google",
+    "en": "Google's chatbot and AI assistant"
+  },
+  "summary": {
+    "uk": "Чатбот і ШІ-асистент Google, який розробляє Google DeepMind.",
+    "en": "Google's chatbot and AI assistant, developed by Google DeepMind."
+  },
+  "bio": {
+    "uk": "Gemini — чатбот і ШІ-асистент компанії Google, конкурент ChatGPT від OpenAI. Його розробляє Google DeepMind, підрозділ Google зі штучного інтелекту. На початку 2024 року під назвою Gemini об'єднали попередній чатбот Google Bard і мовні моделі компанії.\n\nУ січні 2026 року, коли OpenAI оголосила про рекламу в ChatGPT, керівник Google DeepMind Деміс Гассабіс казав, що Google таких планів для Gemini не має. У грудні 2026 року британська редакція The Bureau of Investigative Journalism знайшла вакансію директора, який має «додати рекламу в застосунок Gemini»: моделі мають розпізнавати комерційні наміри людини в розмові з чатботом. Після запиту журналістів назву вакансії змінили з GeminiApp Ads на GeminiApp Monetization."
+  },
+  "facts": [
+    [
+      "Розробник",
+      "Google DeepMind"
+    ],
+    [
+      "Сфера",
+      "штучний інтелект, чатбот"
+    ]
+  ],
+  "website": "https://gemini.google.com",
+  "wiki": [
+    "en:Gemini (chatbot)",
+    "uk:Gemini (чат-бот)"
+  ],
+  "match": [
+    "re:\\bGemini\\b"
+  ],
+  "sources": [
+    {
+      "title": "The Bureau of Investigative Journalism, 01.12.2026",
+      "url": "https://www.thebureauinvestigates.com/stories/2026-12-01/google-to-roll-out-ads-on-gemini-and-use-chat-data-for-targeting"
+    },
+    {
+      "title": "Google Careers: Director, Engineering, GeminiApp Monetization",
+      "url": "https://google.com/about/careers/applications/jobs/results/91092632792376006-director"
+    },
+    {
+      "title": "Google змінила назву вакансії про рекламу в Gemini після запиту журналістів",
+      "url": "https://news.promedia.report/article/google-shukaie-dyrektora-shchob-zapustyty-reklamu-v-chatboti-gemini"
+    }
+  ],
+  "updated": "2026-12-14"
+}

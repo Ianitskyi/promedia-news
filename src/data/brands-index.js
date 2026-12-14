@@ -3296,6 +3296,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "gemini",
+    "tag": "Gemini",
+    "aliases": [
+      "Google Gemini"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Gemini",
+      "en": "Gemini"
+    },
+    "type": {
+      "uk": "чатбот і ШІ-асистент Google",
+      "en": "Google's chatbot and AI assistant"
+    },
+    "summary": {
+      "uk": "Чатбот і ШІ-асистент Google, який розробляє Google DeepMind.",
+      "en": "Google's chatbot and AI assistant, developed by Google DeepMind."
+    }
+  },
+  {
     "slug": "global-voices",
     "tag": "Global Voices",
     "aliases": [],
@@ -3313,6 +3335,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Міжнародна мережа авторів і перекладачів, яка з 2005 року розповідає про події, що їх оминають великі медіа.",
       "en": "International network of writers and translators covering under-reported stories since 2005."
+    }
+  },
+  {
+    "slug": "google",
+    "tag": "Google",
+    "aliases": [
+      "Alphabet"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Google",
+      "en": "Google"
+    },
+    "type": {
+      "uk": "американська технологічна компанія",
+      "en": "US technology company"
+    },
+    "summary": {
+      "uk": "Американська технологічна компанія: пошукова система, YouTube, рекламні сервіси й ШІ-асистент Gemini.",
+      "en": "US technology company behind the search engine, YouTube, advertising services and the Gemini AI assistant."
     }
   },
   {
@@ -3990,6 +4034,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське ділове й новинне онлайн-медіа з платною передплатою.",
       "en": "Ukrainian business and news outlet with a paywall."
+    }
+  },
+  {
+    "slug": "linkedin",
+    "tag": "LinkedIn",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "LinkedIn",
+      "en": "LinkedIn"
+    },
+    "type": {
+      "uk": "професійна соцмережа",
+      "en": "professional social network"
+    },
+    "summary": {
+      "uk": "Американська соцмережа для професійних контактів і пошуку роботи, що належить Microsoft.",
+      "en": "US social network for professional contacts and job search, owned by Microsoft."
     }
   },
   {
@@ -5442,6 +5506,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Найбільша щоденна газета Бостона, заснована 1872 року.",
       "en": "Boston's largest daily newspaper, founded in 1872."
+    }
+  },
+  {
+    "slug": "the-bureau-of-investigative-journalism",
+    "tag": "The Bureau of Investigative Journalism",
+    "aliases": [
+      "TBIJ"
+    ],
+    "group": "intl",
+    "kind": "investigative",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "The Bureau of Investigative Journalism",
+      "en": "The Bureau of Investigative Journalism"
+    },
+    "type": {
+      "uk": "британська некомерційна розслідувальна редакція",
+      "en": "UK non-profit investigative newsroom"
+    },
+    "summary": {
+      "uk": "Британська некомерційна редакція журналістських розслідувань у Лондоні.",
+      "en": "UK non-profit investigative journalism newsroom based in London."
     }
   },
   {
