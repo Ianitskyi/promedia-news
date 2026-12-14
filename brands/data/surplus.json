@@ -1,0 +1,57 @@
+{
+  "slug": "surplus",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "magazine",
+  "name": {
+    "uk": "Surplus",
+    "en": "Surplus"
+  },
+  "sort": {
+    "uk": "Surplus",
+    "en": "Surplus"
+  },
+  "type": {
+    "uk": "німецький економічний журнал",
+    "en": "German economics magazine"
+  },
+  "summary": {
+    "uk": "Берлінське економічне медіа з прогресивною позицією: журнал раз на два місяці, сайт, подкаст і розсилка; з грудня 2026 року запускає англомовну версію.",
+    "en": "Berlin-based progressive economics outlet: a bimonthly magazine, website, podcast and newsletter; launching an English edition from December 2026."
+  },
+  "bio": {
+    "uk": "Surplus заснував економіст Лукас Шолле на початку 2025 року в Берліні. Видавці — Адам Туз, Ізабелла Вебер і Моріс Гьофген. Журнал виходить раз на два місяці накладом близько 13 тисяч примірників, має майже 10 тисяч передплатників і з червня 2025 року приносить прибуток. Близько 96% доходу дають передплати.\n\n8 грудня 2026 року Surplus запустив у тестовому режимі англомовний сайт; повноцінний запуск заплановано на квітень 2027 року."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2025"
+    ],
+    [
+      "Місто",
+      "Берлін"
+    ]
+  ],
+  "website": "https://www.surplusmagazin.de",
+  "wiki": [
+    "en:Surplus Magazin"
+  ],
+  "match": [
+    "Surplus"
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: German economics magazine Surplus launches English-language edition",
+      "url": "https://pressgazette.co.uk/publishers/digital-journalism/german-economics-magazine-surplus-launches-english-language-edition/"
+    },
+    {
+      "title": "Surplus: автори й редакція",
+      "url": "https://explore.ghost.org/p/surplus-das-wirtschaftsmagazin"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14"
+}

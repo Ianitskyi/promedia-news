@@ -5233,6 +5233,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "surplus",
+    "tag": "Surplus",
+    "aliases": [],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Surplus",
+      "en": "Surplus"
+    },
+    "type": {
+      "uk": "німецький економічний журнал",
+      "en": "German economics magazine"
+    },
+    "summary": {
+      "uk": "Берлінське економічне медіа з прогресивною позицією: журнал раз на два місяці, сайт, подкаст і розсилка; з грудня 2026 року запускає англомовну версію.",
+      "en": "Berlin-based progressive economics outlet: a bimonthly magazine, website, podcast and newsletter; launching an English edition from December 2026."
+    }
+  },
+  {
     "slug": "t24",
     "tag": "T24",
     "aliases": [],

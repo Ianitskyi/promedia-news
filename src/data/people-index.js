@@ -1,6 +1,23 @@
 // Згенеровано: node people-site/build.mjs --index-only. Не редагуйте вручну — правте people/data/*.json.
 export const PEOPLE = [
   {
+    "slug": "adam-tooze",
+    "tag": "Адам Туз",
+    "aliases": [],
+    "name": {
+      "uk": "Адам Туз",
+      "en": "Adam Tooze"
+    },
+    "role": {
+      "uk": "історик економіки, професор Колумбійського університету, видавець Surplus",
+      "en": "economic historian, Columbia University professor, publisher of Surplus"
+    },
+    "summary": {
+      "uk": "Британський історик економіки, професор Колумбійського університету в Нью-Йорку, автор блогу-розсилки Chartbook і один із видавців журналу Surplus.",
+      "en": "British economic historian, Columbia University professor in New York, author of the Chartbook newsletter and a publisher of Surplus magazine."
+    }
+  },
+  {
     "slug": "alex-jones",
     "tag": "Алекс Джонс",
     "aliases": [],
@@ -4943,6 +4960,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перший журналіст, проти якого у Швейцарії висунули обвинувачення за законом про банківську таємницю.",
       "en": "The first journalist charged under Switzerland's banking secrecy law."
+    }
+  },
+  {
+    "slug": "lukas-scholle",
+    "tag": "Лукас Шолле",
+    "aliases": [],
+    "name": {
+      "uk": "Лукас Шолле",
+      "en": "Lukas Scholle"
+    },
+    "role": {
+      "uk": "засновник і головний редактор економічного медіа Surplus",
+      "en": "founder and editor-in-chief of the economics outlet Surplus"
+    },
+    "summary": {
+      "uk": "Німецький економіст, засновник берлінського економічного журналу Surplus, який 2026 року запускає англомовну версію.",
+      "en": "German economist who founded the Berlin economics magazine Surplus, which is launching an English edition in 2026."
     }
   },
   {

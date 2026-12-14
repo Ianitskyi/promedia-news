@@ -1,0 +1,63 @@
+{
+  "slug": "adam-tooze",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Адам Туз",
+    "en": "Adam Tooze"
+  },
+  "sort": {
+    "uk": "Туз Адам",
+    "en": "Tooze Adam"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "історик економіки, професор Колумбійського університету, видавець Surplus",
+    "en": "economic historian, Columbia University professor, publisher of Surplus"
+  },
+  "summary": {
+    "uk": "Британський історик економіки, професор Колумбійського університету в Нью-Йорку, автор блогу-розсилки Chartbook і один із видавців журналу Surplus.",
+    "en": "British economic historian, Columbia University professor in New York, author of the Chartbook newsletter and a publisher of Surplus magazine."
+  },
+  "bio": {
+    "uk": "Адам Туз — історик економіки, професор Колумбійського університету в Нью-Йорку. Він веде популярну розсилку Chartbook про економіку й політику.\n\nВін один із видавців німецького економічного журналу Surplus разом з економістами Ізабеллою Вебер і Морісом Гьофгеном. 8 грудня 2026 року оголосив запуск англомовної версії Surplus як платформи для прогресивних економічних дебатів."
+  },
+  "facts": [
+    [
+      "Посада",
+      "професор Колумбійського університету"
+    ],
+    [
+      "Медіа",
+      "Surplus, Chartbook"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Adam Tooze"
+    ],
+    "check": [
+      "Tooze"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Surplus: автори й редакція",
+      "url": "https://explore.ghost.org/p/surplus-das-wirtschaftsmagazin"
+    },
+    {
+      "title": "Common Dreams про запуск Surplus",
+      "url": "https://www.commondreams.org/news/adam-tooze-substack"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://explore.ghost.org/p/surplus-das-wirtschaftsmagazin",
+    "quote": "Adam Tooze ist Herausgeber von Surplus und Professor für Wirtschaftsgeschichte an der Columbia University in New York."
+  }
+}

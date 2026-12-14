@@ -1,0 +1,61 @@
+{
+  "slug": "lukas-scholle",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "editor",
+  "name": {
+    "uk": "Лукас Шолле",
+    "en": "Lukas Scholle"
+  },
+  "sort": {
+    "uk": "Шолле Лукас",
+    "en": "Scholle Lukas"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник і головний редактор економічного медіа Surplus",
+    "en": "founder and editor-in-chief of the economics outlet Surplus"
+  },
+  "summary": {
+    "uk": "Німецький економіст, засновник берлінського економічного журналу Surplus, який 2026 року запускає англомовну версію.",
+    "en": "German economist who founded the Berlin economics magazine Surplus, which is launching an English edition in 2026."
+  },
+  "bio": {
+    "uk": "Лукас Шолле — німецький економіст, засновник і головний редактор економічного медіа Surplus, яке з 2025 року виходить у Берліні як друкований журнал, сайт, подкаст і розсилка.\n\nУ грудні 2026 року він оголосив запуск англомовної версії Surplus для читачів у США, Канаді, Великій Британії, Австралії та ЄС і назвав її «прогресивною альтернативою» The Economist і Financial Times."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Surplus"
+    ],
+    [
+      "Посада",
+      "засновник, головний редактор"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Scholle"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Press Gazette: German economics magazine Surplus launches English-language edition",
+      "url": "https://pressgazette.co.uk/publishers/digital-journalism/german-economics-magazine-surplus-launches-english-language-edition/"
+    },
+    {
+      "title": "Surplus: автори й редакція",
+      "url": "https://explore.ghost.org/p/surplus-das-wirtschaftsmagazin"
+    },
+    {
+      "title": "Німецький Surplus хоче стати лівим The Economist для англомовного світу",
+      "url": "https://news.promedia.report/article/nimetskyi-surplus-khoche-staty-livym-the-economist"
+    }
+  ],
+  "updated": "2026-12-14",
+  "nameEvidence": {
+    "url": "https://explore.ghost.org/p/surplus-das-wirtschaftsmagazin",
+    "quote": "Lukas Scholle ist Ökonom, Gründer und Chefredakteur von Surplus."
+  }
+}
