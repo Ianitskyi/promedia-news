@@ -2239,6 +2239,14 @@ function articleAuthorLd(tags, lang) {
   return PROMEDIA_ORG_LD;
 }
 
+function articleEditions(article, lang) {
+  const names = { uk: "Українська", en: "English", crh: "Qırımtatarca", de: "Deutsch", pl: "Polski", fr: "Français" };
+  const links = LANGS.filter(code => code !== lang && (code === "uk" || article["title_" + code] && article["body_md_" + code]))
+    .map(code => `<a lang="${code}" hreflang="${code}" href="${langPrefix(code)}/article/${escapeHtml(article.slug)}">${names[code]}</a>`);
+  links.push(`<a href="${langPrefix(lang)}/archive/">${pick(ARCHIVE_LABEL, lang)} →</a>`);
+  return `<p class="article-back article-editions">${links.join(" · ")}</p>`;
+}
+
 export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
@@ -2276,6 +2284,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
+  ${articleEditions(article, lang)}
   ${supportRelated(article, tags, lang)}
   ${followBlock(lang, "article-end")}
   ${newsletterSlot(lang, "article-end")}
