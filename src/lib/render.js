@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261215o2";
+const ASSET_V = "20261215o3";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1791,6 +1791,7 @@ function articleCard(article, lang, baseUrl, variant, frontPage = true) {
   ${cover}
   <div class="article-card-body">
     ${tags.length ? tagLinks(tags, lang) : ""}
+    ${leadMeta(article, lang, "feed", " article-card-kicker")}
     <${cardVariant === "hero" ? "h1" : "h3"}><a href="${articleHref}">${escapeHtml(title)}</a></${cardVariant === "hero" ? "h1" : "h3"}>
     <p class="article-excerpt">${escapeHtml(excerpt)}</p>
     ${articleMeta(article, lang)}
@@ -2123,14 +2124,15 @@ const LEAD_RUBRICS = {
   "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia", fr: "Déclarations" }
 };
 
-function leadMeta(article, lang, timeMode = "feed") {
+// extraClass: у мобільній стрічці картки новин мають ту саму «шапку» (рубрика · час), що й список угорі.
+function leadMeta(article, lang, timeMode = "feed", extraClass = "") {
   const tags = JSON.parse(article.tags || "[]");
   const key = tags.includes("Пресреліз") ? "Пресреліз" : tags.includes("Можливості") ? "Можливості" : tags.includes("Анонс") ? "Анонс" : tags.find(t => LEAD_RUBRICS[t]);
   const kind = key === "Пресреліз" ? " feed-lead-rubric--press" : key === "Можливості" || key === "Анонс" ? " feed-lead-rubric--announce" : key && key !== "Новини" ? " feed-lead-rubric--alt" : "";
   const rubric = key ? `<span class="feed-lead-rubric${kind}">${escapeHtml(pick(LEAD_RUBRICS[key], lang))}</span> · ` : "";
   const exclusive = isExclusive(tags) ? `<span class="feed-lead-exclusive">${escapeHtml(tagLabel("Ексклюзив", lang))}</span> · ` : "";
   const series = seriesBadge(tags, lang);
-  return `<p class="feed-lead-meta">${exclusive}${rubric}${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>`;
+  return `<p class="feed-lead-meta${extraClass}">${exclusive}${rubric}${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>`;
 }
 
 // Блок угорі стрічки — такий самий, як на promedia.report.
