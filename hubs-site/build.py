@@ -134,30 +134,20 @@ HUBS = {
             "crh": "Aletler — mediyalar içün hızmetler | ProMedia",
         },
         "description": {
-            "uk": "Сервіси ПроМедіа для редакцій, громадських організацій і журналістів: події з реєстрацією та QR-квитками, фактчек розслідувань, вакансії із зарплатами.",
-            "en": "ProMedia services for newsrooms, NGOs and journalists: events with registration and QR tickets, and fact-checking of investigations.",
-            "crh": "ProMedianıñ redaktsiyalar, cemiyet teşkilâtları ve jurnalistler içün hızmetleri: qayd ve QR-biletler ile tedbirler, tahqiqatlarnıñ faktçekingi.",
+            "uk": "Сервіси ПроМедіа для редакцій, громадських організацій і журналістів, зокрема Proof — фактчекінг журналістських розслідувань.",
+            "en": "ProMedia services for newsrooms, NGOs and journalists, including Proof, a fact-checking service for investigations.",
+            "crh": "ProMedianıñ redaktsiyalar, cemiyet teşkilâtları ve jurnalistler içün hızmetleri, şu cümleden Proof — tahqiqatlarnıñ faktçekingi.",
         },
         "intro": {
-            "uk": "Сервіси, у яких працюють редакції, громадські організації та журналісти. Частина з них потребує реєстрації. Ми створюємо їх для власної роботи й відкриваємо для колег.",
-            "en": "Services for newsrooms, NGOs and journalists to work in. Some of them require registration. We build them for our own work and open them to colleagues.",
-            "crh": "Redaktsiyalar, cemiyet teşkilâtları ve jurnalistler çalışqan hızmetler. Olarnıñ bir qısmı qayd talap ete. Biz olarnı öz işimiz içün yaratamız ve meslekdaşlarğa açamız.",
+            "uk": "Сервіси, у яких працюють редакції, громадські організації та журналісти. Ми створюємо їх для власної роботи й відкриваємо для колег.",
+            "en": "Services for newsrooms, NGOs and journalists to work in. We build them for our own work and open them to colleagues.",
+            "crh": "Redaktsiyalar, cemiyet teşkilâtları ve jurnalistler çalışqan hızmetler. Biz olarnı öz işimiz içün yaratamız ve meslekdaşlarğa açamız.",
         },
         "blocks": [
             {
                 "title": None,
                 "items": [
-                    {
-                        "key": "events",
-                        "name": {"uk": "Події", "en": "Events", "crh": "Tedbirler"},
-                        "text": {
-                            "uk": "Реєстрація на події, відбір учасників, QR-квитки, check-in, зворотний зв'язок і аналітика — в одному місці.",
-                            "en": "Event registration, participant selection, QR tickets, check-in, feedback and analytics in one place.",
-                            "crh": "Tedbirlerge qayd, iştirakçilerni saylav, QR-biletler, check-in, keri bağ ve analitika — bir yerde.",
-                        },
-                        "img": "https://events.promedia.report/opengraph-image",
-                        "url": {l: "https://events.promedia.report/" for l in LANGS},
-                    },
+                    # Події (events) і Вакансії (jobs) ще в розробці — додати карткою, коли запрацюють (Андрій Яніцький, 14.12.2026).
                     {
                         "key": "proof",
                         "name": {"uk": "Proof", "en": "Proof", "crh": "Proof"},
@@ -173,15 +163,6 @@ HUBS = {
                             "en": project_page("servis-z-faktchekinhu-proof-na-zamovlennia-irrp", "en"),
                             "crh": project_page("servis-z-faktchekinhu-proof-na-zamovlennia-irrp", "crh"),
                         },
-                    },
-                    {
-                        "key": "jobs",
-                        "name": {"uk": "Вакансії", "en": "Jobs", "crh": "Vakansiyalar"},
-                        "text": {
-                            "uk": "Вакансії в медіа, журналістиці, маркетингу, PR і комунікаціях. Публікуємо лише оголошення з указаною зарплатою.",
-                        },
-                        "img": "https://jobs.promedia.report/img/og-share.png",
-                        "url": {"uk": "https://jobs.promedia.report/"},  # сайт лише українською
                     },
                 ],
             },

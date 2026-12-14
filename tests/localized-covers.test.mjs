@@ -91,13 +91,14 @@ test('BRIEF is in the secondary menu only in Ukrainian, without a header button'
   assert.equal(header.includes('data-pm-brief'),false,lang);
  }
 });
-test('The footer site map lists every project; Santa, Jobs and BRIEF only in Ukrainian',()=>{
+test('The footer site map lists every project; Santa and BRIEF only in Ukrainian',()=>{
  for(const lang of ['uk','en','crh']){
   const {footer}=shellFor(lang);
   assert(footer.includes('class="pm-global-sitemap"'),lang);
-  for(const host of ['atlas','communities','ratings','people','brands','events','tarot','research','data','tools','games'])assert(footer.includes('https://'+host+'.promedia.report'),lang+' '+host);
+  for(const host of ['atlas','communities','ratings','people','brands','tarot','research','data','tools','games'])assert(footer.includes('https://'+host+'.promedia.report'),lang+' '+host);
   assert(footer.includes('crimeachronicle.com/'+(lang==='uk'?'uk':'en')+'/games/'),lang);
-  for(const host of ['santa','jobs','brief'])assert.equal(footer.includes('https://'+host+'.promedia.report/'),lang==='uk',lang+' '+host);
+  for(const host of ['events','jobs'])assert(!footer.includes('https://'+host+'.promedia.report/'),lang+' '+host); // ще в розробці
+  for(const host of ['santa','brief'])assert.equal(footer.includes('https://'+host+'.promedia.report/'),lang==='uk',lang+' '+host);
  }
 });
 

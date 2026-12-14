@@ -309,14 +309,14 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
     {name:"VUZOL",href:"https://vuzol.org.ua/",img:"vuzol.png"}
   ];
   // Футер — повна карта сайту з усіма проєктами (план навігації, власник, 07.12.2026).
-  // Мовні правила ті самі, що й у меню: Санта, Вакансії й BRIEF — лише українською.
+  // Мовні правила ті самі, що й у меню: Санта й BRIEF — лише українською.
   function siteMap(){
     const col=(title,href,items)=>`<div class="pm-global-sitemap-col"><a class="pm-global-sitemap-head" href="${href}">${title}</a><ul>${items.filter(Boolean).map(([n,u])=>`<li><a href="${u}">${n}</a></li>`).join("")}</ul></div>`;
     const uk=lang==="uk";
     return `<nav class="pm-global-sitemap" aria-label="${t.sitemap}">`+
       col(t.news,links.news,[[t.research,links.research],uk&&["BRIEF",links.brief],["Crimea Chronicle",links.crimea],[t.projects,projectUrl]])+
       col(t.data,links.data,[[t.atlas,links.atlas],[t.communities,links.communities],[t.ratings,links.ratings],[t.people,links.people],[t.brands,links.brands]])+
-      col(t.tools,links.tools,[[t.events,links.events],["Proof",links.proof],uk&&[t.jobs,links.jobs]])+
+      col(t.tools,links.tools,[["Proof",links.proof]])+ // Події й Вакансії — після запуску (власник, 14.12.2026)
       col(t.games,links.games,[[uk?"Вероніка Феншуй":t.tarot,links.tarot],uk&&["Таємний Санта",links.santa],[t.ccGames,links.ccGames]])+
       `</nav>`;
   }
