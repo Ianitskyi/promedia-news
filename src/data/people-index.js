@@ -2395,12 +2395,12 @@ export const PEOPLE = [
       "en": "Gard Steiro"
     },
     "role": {
-      "uk": "голова Schibsted News Media",
-      "en": "head of Schibsted News Media"
+      "uk": "головний редактор VG, керівник Schibsted News Media",
+      "en": "editor-in-chief of VG, head of Schibsted News Media"
     },
     "summary": {
-      "uk": "Норвезький журналіст і редактор, колишній головний редактор газети VG, голова Schibsted News Media.",
-      "en": "Norwegian journalist and editor, former editor-in-chief of the newspaper VG, head of Schibsted News Media."
+      "uk": "Норвезький журналіст і редактор, головний редактор і генеральний директор газети VG, з жовтня 2026 року також керівник Schibsted News Media.",
+      "en": "Norwegian journalist and editor, editor-in-chief and chief executive of the newspaper VG, and since October 2026 also head of Schibsted News Media."
     }
   },
   {
