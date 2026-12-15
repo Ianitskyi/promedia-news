@@ -2880,6 +2880,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jeff-bezos",
+    "tag": "Джефф Безос",
+    "aliases": [
+      "Jeffrey Bezos",
+      "Джеффрі Безос"
+    ],
+    "name": {
+      "uk": "Джефф Безос",
+      "en": "Jeff Bezos"
+    },
+    "role": {
+      "uk": "засновник Amazon, власник The Washington Post",
+      "en": "Founder of Amazon, owner of The Washington Post"
+    },
+    "summary": {
+      "uk": "Засновник Amazon і Blue Origin, який у 2013 році купив The Washington Post.",
+      "en": "Founder of Amazon and Blue Origin who bought The Washington Post in 2013."
+    }
+  },
+  {
     "slug": "jeff-donofrio",
     "tag": "Джефф Д'Онофріо",
     "aliases": [
