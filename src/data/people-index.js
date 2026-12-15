@@ -5390,8 +5390,8 @@ export const PEOPLE = [
       "en": "Data analyst at NGL.media"
     },
     "summary": {
-      "uk": "Дата-аналітик львівського медіа NGL.media.",
-      "en": "Data analyst at the Lviv outlet NGL.media."
+      "uk": "Дата-аналітик українського розслідувального медіа NGL.media.",
+      "en": "Data analyst at the Ukrainian investigative outlet NGL.media."
     }
   },
   {
