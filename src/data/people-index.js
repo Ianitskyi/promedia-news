@@ -5618,6 +5618,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-turianytsia",
+    "tag": "Марія Туряниця",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Туряниця",
+      "en": "Mariia Turianytsia"
+    },
+    "role": {
+      "uk": "колишня менеджерка Спільноти Varosh",
+      "en": "former community manager at Varosh"
+    },
+    "summary": {
+      "uk": "Перша менеджерка Спільноти ужгородського медіа Varosh: разом із редакцією розпочала її розбудову.",
+      "en": "The first community manager at Varosh, an independent media outlet in Uzhhorod; she started building its reader community together with the newsroom."
+    }
+  },
+  {
     "slug": "mark-alfano",
     "tag": "Марк Альфано",
     "aliases": [],
