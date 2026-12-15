@@ -1,0 +1,69 @@
+{
+  "slug": "leslie-moonves",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Леслі Мунвес",
+    "en": "Leslie Moonves"
+  },
+  "sort": {
+    "uk": "Мунвес Леслі",
+    "en": "Moonves Leslie"
+  },
+  "aliases": [
+    "Лес Мунвес",
+    "Les Moonves"
+  ],
+  "role": {
+    "uk": "колишній голова й генеральний директор CBS",
+    "en": "former chairman and CEO of CBS"
+  },
+  "summary": {
+    "uk": "Американський телевізійний менеджер, який у 1995–2018 роках керував CBS.",
+    "en": "American television executive who ran CBS from 1995 to 2018."
+  },
+  "bio": {
+    "uk": "Леслі Мунвес — американський телевізійний менеджер. До CBS очолював телевізійний підрозділ Warner Bros. У 1995 році став президентом CBS Entertainment, з 1998 року — президентом і генеральним директором CBS, з 2003-го — головою й генеральним директором компанії, з 2016-го — головою ради директорів.\n\nУ 2016 році він сказав інвесторам, що кампанія Дональда Трампа може бути поганою для Америки, але дуже доброю для CBS. У вересні 2018 року пішов у відставку після звинувачень кількох жінок у сексуальних домаганнях.",
+    "en": "Leslie Moonves is an American television executive. Before CBS he headed Warner Bros. Television. In 1995 he became president of CBS Entertainment, from 1998 president and CEO of CBS, from 2003 chairman and CEO, and from 2016 chairman of the board.\n\nIn 2016 he told investors that Donald Trump's campaign may not be good for America but was very good for CBS. In September 2018 he resigned after several women accused him of sexual misconduct."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "CBS"
+    ],
+    [
+      "Роки в CBS",
+      "1995–2018"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Moonves"
+    ]
+  },
+  "sources": [
+    {
+      "title": "IMDb: Leslie Moonves",
+      "url": "https://m.imdb.com/name/nm0600800"
+    },
+    {
+      "title": "Biography.com: Les Moonves",
+      "url": "https://www.biography.com/people/les-moonves"
+    },
+    {
+      "title": "CNN Money: $1.9 billion worth of free media coverage for Trump, 15.03.2016",
+      "url": "https://money.cnn.com/2016/03/15/media/trump-free-media-coverage"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://m.imdb.com/name/nm0600800",
+    "quote": "Leslie Moonves is the former chairman and CEO of CBS Corporation."
+  }
+}

@@ -2826,6 +2826,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jacob-wasserman",
+    "tag": "Джейкоб Вассерман",
+    "aliases": [],
+    "name": {
+      "uk": "Джейкоб Вассерман",
+      "en": "Jacob Wasserman"
+    },
+    "role": {
+      "uk": "співкерівник вашингтонського бюро TMZ",
+      "en": "co-managing editor of TMZ DC"
+    },
+    "summary": {
+      "uk": "Репортер TMZ, який з 2026 року разом із Чарлі Коттоном веде вашингтонське бюро таблоїду.",
+      "en": "TMZ reporter who since 2026 has run the tabloid's Washington bureau with Charlie Cotton."
+    }
+  },
+  {
     "slug": "jacob-furedi",
     "tag": "Джейкоб Фуреді",
     "aliases": [],
@@ -5002,6 +5019,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "leslie-moonves",
+    "tag": "Леслі Мунвес",
+    "aliases": [
+      "Лес Мунвес",
+      "Les Moonves"
+    ],
+    "name": {
+      "uk": "Леслі Мунвес",
+      "en": "Leslie Moonves"
+    },
+    "role": {
+      "uk": "колишній голова й генеральний директор CBS",
+      "en": "former chairman and CEO of CBS"
+    },
+    "summary": {
+      "uk": "Американський телевізійний менеджер, який у 1995–2018 роках керував CBS.",
+      "en": "American television executive who ran CBS from 1995 to 2018."
+    }
+  },
+  {
     "slug": "letizia-ortiz",
     "tag": "Летиція Ортіс",
     "aliases": [
@@ -5019,6 +5056,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Працювала в EFE, Bloomberg TV, CNN+ і TVE; після заручин із принцом Філіпе залишила журналістику, з 2014 року — королева Іспанії.",
       "en": "Worked for EFE, Bloomberg TV, CNN+ and TVE; left journalism after her engagement to Prince Felipe and has been Queen of Spain since 2014."
+    }
+  },
+  {
+    "slug": "lena-chychenina",
+    "tag": "Лєна Чиченіна",
+    "aliases": [],
+    "name": {
+      "uk": "Лєна Чиченіна",
+      "en": "Lena Chychenina"
+    },
+    "role": {
+      "uk": "оглядачка «Детектора медіа»",
+      "en": "Detector Media columnist"
+    },
+    "summary": {
+      "uk": "Українська журналістка, оглядачка «Детектора медіа», пише критику телебачення й YouTube.",
+      "en": "Ukrainian journalist and Detector Media columnist who reviews television and YouTube."
     }
   },
   {
@@ -5598,6 +5652,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст, якого в США затримала імміграційна служба після висвітлення арештів мігрантів і депортувала до Сальвадору.",
       "en": "Journalist detained by US immigration authorities after covering arrests of migrants and deported to El Salvador."
+    }
+  },
+  {
+    "slug": "marichka-dovbenko",
+    "tag": "Марічка Довбенко",
+    "aliases": [],
+    "name": {
+      "uk": "Марічка Довбенко",
+      "en": "Marichka Dovbenko"
+    },
+    "role": {
+      "uk": "журналістка, блогерка, авторка інтерв'ю-проєкту «У ліжку»",
+      "en": "journalist and blogger, creator of the interview show U Lizhku"
+    },
+    "summary": {
+      "uk": "Українська журналістка й блогерка, авторка YouTube-проєкту «У ліжку», де гості дають інтерв'ю в ліжку.",
+      "en": "Ukrainian journalist and blogger, creator of the YouTube show U Lizhku (In Bed), where guests give interviews in bed."
     }
   },
   {
@@ -7086,6 +7157,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandra-shevchenko",
+    "tag": "Олександра Шевченко",
+    "aliases": [
+      "Саша Шевченко"
+    ],
+    "name": {
+      "uk": "Олександра Шевченко",
+      "en": "Oleksandra Shevchenko"
+    },
+    "role": {
+      "uk": "активістка руху FEMEN, колишня ведуча проєкту «ПМС» на Like.LB.ua",
+      "en": "FEMEN activist, former host of PMS on Like.LB.ua"
+    },
+    "summary": {
+      "uk": "Українська активістка руху FEMEN, у 2011 році — ведуча відеопроєкту «ПМС» на Like.LB.ua.",
+      "en": "Ukrainian FEMEN activist who in 2011 hosted the video project PMS on Like.LB.ua."
+    }
+  },
+  {
     "slug": "oleksii-honcharenko",
     "tag": "Олексій Гончаренко",
     "aliases": [
@@ -8319,6 +8409,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "savik-shuster",
+    "tag": "Савік Шустер",
+    "aliases": [],
+    "name": {
+      "uk": "Савік Шустер",
+      "en": "Savik Shuster"
+    },
+    "role": {
+      "uk": "журналіст, телеведучий, автор програм «Свобода слова» і «Шустер Live»",
+      "en": "journalist and TV host, creator of Svoboda Slova and Shuster Live"
+    },
+    "summary": {
+      "uk": "Журналіст і телеведучий, який з 2005 року вів в Україні політичні ток-шоу «Свобода слова» і «Шустер Live».",
+      "en": "Journalist and TV host who from 2005 ran the political talk shows Svoboda Slova and Shuster Live in Ukraine."
+    }
+  },
+  {
     "slug": "samantha-power",
     "tag": "Саманта Пауер",
     "aliases": [
@@ -8784,6 +8891,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Режисерка документального фільму «Квіти Марса» про військове кладовище у Львові та авторка мультимедійного проєкту «Квіти на Марсовому» про культуру пам'яті.",
       "en": "Director of the documentary Flowers of Mars about the military cemetery in Lviv and author of the multimedia project Flowers on the Field of Mars about the culture of memory."
+    }
+  },
+  {
+    "slug": "sonia-koshkina",
+    "tag": "Соня Кошкіна",
+    "aliases": [
+      "Ксенія Василенко"
+    ],
+    "name": {
+      "uk": "Соня Кошкіна",
+      "en": "Sonya Koshkina"
+    },
+    "role": {
+      "uk": "співвласниця й шеф-редакторка LB.ua",
+      "en": "co-owner and editor-in-chief of LB.ua"
+    },
+    "summary": {
+      "uk": "Українська журналістка, співвласниця й шеф-редакторка видання LB.ua («Лівий берег»).",
+      "en": "Ukrainian journalist, co-owner and editor-in-chief of LB.ua (Livyi Bereh)."
     }
   },
   {
@@ -10038,6 +10164,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "charlie-cotton",
+    "tag": "Чарлі Коттон",
+    "aliases": [],
+    "name": {
+      "uk": "Чарлі Коттон",
+      "en": "Charlie Cotton"
+    },
+    "role": {
+      "uk": "співкерівник вашингтонського бюро TMZ",
+      "en": "co-managing editor of TMZ DC"
+    },
+    "summary": {
+      "uk": "Австралійський журналіст TMZ, який з 2026 року разом із Джейкобом Вассерманом веде вашингтонське бюро таблоїду.",
+      "en": "Australian TMZ journalist who since 2026 has run the tabloid's Washington bureau with Jacob Wasserman."
+    }
+  },
+  {
     "slug": "shefika-hasprynska",
     "tag": "Шефіка Гаспринська",
     "aliases": [
@@ -10296,6 +10439,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перший африканець на чолі Міжнародної федерації журналістів; одночасно очолював Національну раду з питань преси Марокко.",
       "en": "The first African to lead the International Federation of Journalists; at the same time headed Morocco's National Press Council."
+    }
+  },
+  {
+    "slug": "yurii-butusov",
+    "tag": "Юрій Бутусов",
+    "aliases": [],
+    "name": {
+      "uk": "Юрій Бутусов",
+      "en": "Yurii Butusov"
+    },
+    "role": {
+      "uk": "журналіст, засновник і головний редактор «Цензор.НЕТ»",
+      "en": "journalist, founder and editor-in-chief of Censor.NET"
+    },
+    "summary": {
+      "uk": "Український журналіст, засновник і головний редактор сайту «Цензор.НЕТ»; мобілізувався до Нацгвардії.",
+      "en": "Ukrainian journalist, founder and editor-in-chief of Censor.NET; mobilised into the National Guard."
     }
   },
   {

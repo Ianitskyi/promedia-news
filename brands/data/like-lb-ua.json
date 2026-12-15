@@ -1,0 +1,44 @@
+{
+  "slug": "like-lb-ua",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Like.LB.ua",
+    "en": "Like.LB.ua"
+  },
+  "sort": {
+    "uk": "Like.LB.ua",
+    "en": "Like.LB.ua"
+  },
+  "type": {
+    "uk": "колишній портал LB.ua про знаменитостей",
+    "en": "former LB.ua celebrity portal"
+  },
+  "summary": {
+    "uk": "Портал про знаменитостей, який LB.ua запустив 2011 року разом із рухом FEMEN.",
+    "en": "Celebrity portal launched by LB.ua with the FEMEN movement in 2011."
+  },
+  "bio": {
+    "uk": "Like.LB.ua — портал про знаменитостей, який суспільно-політичне видання LB.ua («Лівий берег») запустило в серпні 2011 року разом із рухом FEMEN. Там виходив відеопроєкт «ПМС» («постмайданний синдром») з активісткою Олександрою Шевченко. З 2022 року сайт не оновлюється."
+  },
+  "sources": [
+    {
+      "title": "LB.ua і FEMEN запустили спільний проєкт, 11.08.2011",
+      "url": "https://lb.ua/society/2011/08/11/110057_lbua_i_femen_zapustili_sovmestn.html"
+    },
+    {
+      "title": "Like.LB.ua",
+      "url": "https://like.lb.ua/"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "aliases": [
+    "Like LB"
+  ],
+  "website": "https://like.lb.ua"
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "savik-shuster",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Савік Шустер",
+    "en": "Savik Shuster"
+  },
+  "sort": {
+    "uk": "Шустер Савік",
+    "en": "Shuster Savik"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, телеведучий, автор програм «Свобода слова» і «Шустер Live»",
+    "en": "journalist and TV host, creator of Svoboda Slova and Shuster Live"
+  },
+  "summary": {
+    "uk": "Журналіст і телеведучий, який з 2005 року вів в Україні політичні ток-шоу «Свобода слова» і «Шустер Live».",
+    "en": "Journalist and TV host who from 2005 ran the political talk shows Svoboda Slova and Shuster Live in Ukraine."
+  },
+  "bio": {
+    "uk": "Савік Шустер (народився 1952 року у Вільнюсі) — журналіст і телеведучий з канадським та італійським громадянством. З 1988 року працював на Радіо Свобода в Мюнхені й створив кореспондентську мережу радіостанції в СРСР, потім недовго — на російському телеканалі НТВ.\n\nЗ 2005 року працює в Україні: вів «Свободу слова» на ICTV, з 2008-го — ток-шоу «Шустер Live», яке виходило на кількох телеканалах, з 2015 до 2017 року — на власному каналі 3S.tv. У 2019 році повернувся з програмою «Свобода слова Савіка Шустера» на телеканалі «Україна». Заслужений журналіст України (2012).",
+    "en": "Savik Shuster (born 1952 in Vilnius) is a journalist and TV host with Canadian and Italian citizenship. From 1988 he worked for Radio Liberty in Munich and built its correspondent network in the USSR, then briefly worked for Russia's NTV.\n\nHe has worked in Ukraine since 2005: he hosted Svoboda Slova on ICTV and from 2008 the talk show Shuster Live, which aired on several channels and from 2015 to 2017 on his own channel 3S.tv. In 2019 he returned with Svoboda Slova Savika Shustera on the Ukraina channel. Honoured Journalist of Ukraine (2012)."
+  },
+  "facts": [
+    [
+      "Програми",
+      "«Свобода слова», «Шустер Live»"
+    ],
+    [
+      "Звання",
+      "заслужений журналіст України (2012)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Shuster"
+    ]
+  },
+  "sources": [
+    {
+      "title": "LB.ua: Досьє «Шустер Савік Михайлович»",
+      "url": "https://lb.ua/file/person/2161_shuster_savik_mihaylovich.html"
+    },
+    {
+      "title": "Telegraf: що відомо про Савіка Шустера, 26.07.2025",
+      "url": "https://news.telegraf.com.ua/ukr/ukraina/2025-07-26/5916003-zasluzheniy-zhurnalist-ukraini-khoch-i-rodom-ne-zvidsi-shcho-vidomo-zaraz-pro-savika-shustera-i-de-vin-perebuvae"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://lb.ua/file/person/2161_shuster_savik_mihaylovich.html",
+    "quote": "З 1988 року Савік Шустер був співробітником Радіо Свобода у Мюнхені"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "jacob-wasserman",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джейкоб Вассерман",
+    "en": "Jacob Wasserman"
+  },
+  "sort": {
+    "uk": "Вассерман Джейкоб",
+    "en": "Wasserman Jacob"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співкерівник вашингтонського бюро TMZ",
+    "en": "co-managing editor of TMZ DC"
+  },
+  "summary": {
+    "uk": "Репортер TMZ, який з 2026 року разом із Чарлі Коттоном веде вашингтонське бюро таблоїду.",
+    "en": "TMZ reporter who since 2026 has run the tabloid's Washington bureau with Charlie Cotton."
+  },
+  "bio": {
+    "uk": "Джейкоб Вассерман — репортер американського таблоїду TMZ, працював для нього в Лос-Анджелесі й Нью-Йорку, зокрема висвітлював суд над хіп-хоп продюсером Шоном Комбсом.\n\nУ квітні 2026 року разом із Чарлі Коттоном пан Джейкоб став співкерівником нового вашингтонського бюро TMZ DC.",
+    "en": "Jacob Wasserman is a reporter for the American tabloid TMZ who has worked for it in Los Angeles and New York, including covering the trial of hip-hop mogul Sean Combs.\n\nIn April 2026, together with Charlie Cotton, he became co-managing editor of the new TMZ DC bureau in Washington."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "TMZ"
+    ],
+    [
+      "Посада",
+      "співкерівник TMZ DC (з 2026)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Wasserman"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NPR: Celebrity culture is one thing. For TMZ, Congress is the new 'reality show', 06.08.2026",
+      "url": "https://npr.org/2026/08/06/nx-s1-5922731/tmz-congress"
+    },
+    {
+      "title": "Columbia Journalism Review: TMZ Goes to Washington, 01.06.2026",
+      "url": "https://www.cjr.org/feature/tmz-goes-to-washington-dc-harvey-levin-capitol-congress-charlie-cotton-jacob-wasserman-whca-dinner.php"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://npr.org/2026/08/06/nx-s1-5922731/tmz-congress",
+    "quote": "Cotton, a longtime producer for TMZ, and colleague Jacob Wasserman make up the new D.C. bureau"
+  }
+}

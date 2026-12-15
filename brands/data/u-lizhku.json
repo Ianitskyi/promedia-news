@@ -1,0 +1,39 @@
+{
+  "slug": "u-lizhku",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "У ліжку",
+    "en": "U Lizhku"
+  },
+  "sort": {
+    "uk": "У ліжку",
+    "en": "U Lizhku"
+  },
+  "type": {
+    "uk": "YouTube-проєкт інтерв'ю Марічки Довбенко",
+    "en": "Marichka Dovbenko's YouTube interview show"
+  },
+  "summary": {
+    "uk": "YouTube-проєкт журналістки Марічки Довбенко, у якому гості дають інтерв'ю в ліжку.",
+    "en": "Journalist Marichka Dovbenko's YouTube show in which guests give interviews in bed."
+  },
+  "bio": {
+    "uk": "«У ліжку» — авторський YouTube-проєкт журналістки й блогерки Марічки Довбенко: гості, серед них зірки й політики, дають інтерв'ю просто в ліжку. Оглядачка «Детектора медіа» Лєна Чиченіна у 2022 році писала, що грайлива подача перетворює серйозні розмови на комедію."
+  },
+  "sources": [
+    {
+      "title": "Детектор медіа: Шоу «У ліжку» як вияв безглуздя українського ютуба, 01.12.2022",
+      "url": "https://detector.media/kritika/article/205508/2022-12-01-shou-u-lizhku-yak-vyyav-bezghluzdya-ukrainskogo-yutuba/"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "match": [
+    "«У ліжку»"
+  ]
+}
