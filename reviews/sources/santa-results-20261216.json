@@ -15,19 +15,47 @@
   "historical_checks": [
     {
       "date": "2026-11-27",
+      "completed_games": 9,
       "completed_participations": 54,
-      "source": "ProMedia_Santa_Growth_2026-12-14.png, saved first-party summary; libfile_23b21c93be9c81918e2adc6abc08244b"
+      "source": "ProMedia saved counter readings, supplied by the organiser in earlier project conversations; 27 November–7 December readings restated on 7 December 2026. Historical participation charts ProMedia_Santa_Participation_2026-12-02.png (libfile_edd61ba409b48191b3112dcbf2fdd158) and ProMedia_Santa_Growth_2026-12-14.png (libfile_23b21c93be9c81918e2adc6abc08244b)."
+    },
+    {
+      "date": "2026-11-29",
+      "completed_games": 13,
+      "completed_participations": 98,
+      "source": "ProMedia saved counter readings, supplied by the organiser in earlier project conversations; 27 November–7 December readings restated on 7 December 2026. Historical participation charts ProMedia_Santa_Participation_2026-12-02.png (libfile_edd61ba409b48191b3112dcbf2fdd158) and ProMedia_Santa_Growth_2026-12-14.png (libfile_23b21c93be9c81918e2adc6abc08244b)."
+    },
+    {
+      "date": "2026-11-30",
+      "completed_games": 14,
+      "completed_participations": 120,
+      "source": "ProMedia saved counter readings, supplied by the organiser in earlier project conversations; 27 November–7 December readings restated on 7 December 2026. Historical participation charts ProMedia_Santa_Participation_2026-12-02.png (libfile_edd61ba409b48191b3112dcbf2fdd158) and ProMedia_Santa_Growth_2026-12-14.png (libfile_23b21c93be9c81918e2adc6abc08244b)."
+    },
+    {
+      "date": "2026-12-02",
+      "completed_games": 18,
+      "completed_participations": 160,
+      "source": "ProMedia saved counter readings, supplied by the organiser in earlier project conversations; 27 November–7 December readings restated on 7 December 2026. Historical participation charts ProMedia_Santa_Participation_2026-12-02.png (libfile_edd61ba409b48191b3112dcbf2fdd158) and ProMedia_Santa_Growth_2026-12-14.png (libfile_23b21c93be9c81918e2adc6abc08244b)."
+    },
+    {
+      "date": "2026-12-07",
+      "completed_games": 22,
+      "completed_participations": 192,
+      "source": "ProMedia saved counter readings, supplied by the organiser in earlier project conversations; 27 November–7 December readings restated on 7 December 2026. Historical participation charts ProMedia_Santa_Participation_2026-12-02.png (libfile_edd61ba409b48191b3112dcbf2fdd158) and ProMedia_Santa_Growth_2026-12-14.png (libfile_23b21c93be9c81918e2adc6abc08244b)."
     },
     {
       "date": "2026-12-14",
+      "completed_games": 37,
       "completed_participations": 381,
-      "source": "Same summary, observed 19:37 Kyiv"
+      "source": "ProMedia saved counter readings, supplied by the organiser in earlier project conversations; 27 November–7 December readings restated on 7 December 2026. Historical participation charts ProMedia_Santa_Participation_2026-12-02.png (libfile_edd61ba409b48191b3112dcbf2fdd158) and ProMedia_Santa_Growth_2026-12-14.png (libfile_23b21c93be9c81918e2adc6abc08244b)."
     },
     {
       "date": "2026-12-16",
+      "completed_games": 41,
       "completed_participations": 428,
       "source": "Live database snapshot above"
     }
   ],
-  "methodology": "santa_stats counts a game and its enrolled participants only when every result email and mandatory organizer report was accepted by the mail provider, then deletes game records. Counts are participations, not unique people or delivered gifts. Ongoing counts include all still-stored open/waiting games, including those without members and those past registration deadlines. Active profile count is 17 across six games. A snapshot, not a forecast."
+  "methodology": "santa_stats counts a game and its enrolled participants only when every result email and mandatory organizer report was accepted by the mail provider, then deletes game records. Counts are participations, not unique people or delivered gifts. Ongoing counts include all still-stored open/waiting games, including those without members and those past registration deadlines. Active profile count is 17 across six games. A snapshot, not a forecast.",
+  "history_note": "Seven recorded checks, not daily statistics. Original launch-day zero omitted: no independently verified launch-day counter reading. Earlier records include completed games as well as participations."
 }
