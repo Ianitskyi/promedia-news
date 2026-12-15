@@ -1037,6 +1037,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ben-nimmo",
+    "tag": "Бен Німмо",
+    "aliases": [],
+    "name": {
+      "uk": "Бен Німмо",
+      "en": "Ben Nimmo"
+    },
+    "role": {
+      "uk": "головний розслідувач команди розвідки й розслідувань OpenAI",
+      "en": "Principal investigator on OpenAI's Intelligence and Investigations team"
+    },
+    "summary": {
+      "uk": "Дослідник операцій впливу, головний розслідувач команди розвідки й розслідувань OpenAI.",
+      "en": "Influence-operations researcher, principal investigator on OpenAI's Intelligence and Investigations team."
+    }
+  },
+  {
     "slug": "bernard-shaw",
     "tag": "Бернард Шоу",
     "aliases": [],
@@ -8057,6 +8074,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський соціолог, який 1956 року разом із Дональдом Гортоном описав «парасоціальні стосунки» між глядачами й людьми з екрана.",
       "en": "American sociologist who, with Donald Horton, described 'para-social interaction' between viewers and on-screen personalities in 1956."
+    }
+  },
+  {
+    "slug": "richard-ngamita",
+    "tag": "Річард Нгаміта",
+    "aliases": [],
+    "name": {
+      "uk": "Річард Нгаміта",
+      "en": "Richard Ngamita"
+    },
+    "role": {
+      "uk": "дослідник загроз в Anthropic",
+      "en": "Threat researcher at Anthropic"
+    },
+    "summary": {
+      "uk": "Дослідник загроз в Anthropic, головний автор звіту про російську мережу, що вербувала іноземців за допомогою ШІ.",
+      "en": "Threat researcher at Anthropic and lead author of its report on a Russian network that used AI to recruit foreigners."
     }
   },
   {

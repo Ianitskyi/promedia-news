@@ -2249,6 +2249,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "anthropic",
+    "tag": "Anthropic",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Anthropic",
+      "en": "Anthropic"
+    },
+    "type": {
+      "uk": "американська компанія-розробник штучного інтелекту",
+      "en": "US artificial intelligence company"
+    },
+    "summary": {
+      "uk": "Американська компанія, розробник ШІ-моделі Claude.",
+      "en": "US company that develops the Claude AI model."
+    }
+  },
+  {
     "slug": "ara",
     "tag": "Ara",
     "aliases": [],
@@ -4693,6 +4713,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "meta",
+    "tag": "Meta",
+    "aliases": [
+      "Meta Platforms"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Meta",
+      "en": "Meta"
+    },
+    "type": {
+      "uk": "американська технологічна компанія",
+      "en": "US technology company"
+    },
+    "summary": {
+      "uk": "Американська технологічна компанія, власниця Facebook, Instagram, WhatsApp і Threads.",
+      "en": "US technology company that owns Facebook, Instagram, WhatsApp and Threads."
+    }
+  },
+  {
     "slug": "mezzo",
     "tag": "Mezzo",
     "aliases": [],
@@ -5173,6 +5215,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Міжнародна мережа журналістів-розслідувачів, заснована 2007 року в Сараєві; об'єднує десятки редакцій світу.",
       "en": "International investigative journalism network founded in Sarajevo in 2007, uniting dozens of newsrooms."
+    }
+  },
+  {
+    "slug": "openai",
+    "tag": "OpenAI",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "OpenAI",
+      "en": "OpenAI"
+    },
+    "type": {
+      "uk": "американська компанія-розробник штучного інтелекту",
+      "en": "US artificial intelligence company"
+    },
+    "summary": {
+      "uk": "Американська компанія, розробник чатбота ChatGPT.",
+      "en": "US company that develops the ChatGPT chatbot."
     }
   },
   {
