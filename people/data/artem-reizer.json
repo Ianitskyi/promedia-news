@@ -1,0 +1,41 @@
+{
+  "slug": "artem-reizer",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Артем Рейзер",
+    "en": "Artem Reizer"
+  },
+  "sort": {
+    "uk": "Рейзер Артем",
+    "en": "Reizer Artem"
+  },
+  "role": {
+    "uk": "представник НАЗК",
+    "en": "Representative of Ukraine’s National Agency on Corruption Prevention (NACP)"
+  },
+  "summary": {
+    "uk": "Представник Національного агентства з питань запобігання корупції (НАЗК), тренер для журналістів-розслідувачів.",
+    "en": "Representative of Ukraine’s National Agency on Corruption Prevention (NACP) who trains investigative journalists."
+  },
+  "bio": {
+    "uk": "Артем Рейзер представляє Національне агентство з питань запобігання корупції (НАЗК).\n\n11 грудня 2026 року на тренінгу Інституту розвитку регіональної преси (ІРРП) «Від даних до історії: ШІ в журналістських розслідуваннях» у Києві показав журналістам, як за допомогою ШІ та програмного інтерфейсу НАЗК (API) знаходити зачіпки для розслідувань.",
+    "en": "Artem Reizer represents Ukraine’s National Agency on Corruption Prevention (NACP).\n\nOn 11 December 2026, at the Regional Press Development Institute’s (RPDI) workshop “From Data to Story: AI in Investigative Journalism” in Kyiv, he showed journalists how to use AI and the agency’s application programming interface (API) to find leads for investigations."
+  },
+  "nameEvidence": {
+    "url": "https://news.promedia.report/docs/irrp-ai-training-programme-2026-12.pdf",
+    "quote": "Артем Рейзер НАЗК"
+  },
+  "sources": [
+    {
+      "title": "ІРРП: програма тренінгу «Від даних до історії: ШІ в журналістських розслідуваннях», 11–12.12.2026",
+      "url": "https://news.promedia.report/docs/irrp-ai-training-programme-2026-12.pdf"
+    },
+    {
+      "title": "ПроМедіа: У Києві журналісти вчилися застосовувати ШІ в розслідуваннях, 15.12.2026",
+      "url": "https://news.promedia.report/article/u-kyievi-zhurnalisty-vchylysia-zastosovuvaty-shi-v-rozsliduvanniakh"
+    }
+  ],
+  "updated": "2026-12-15"
+}

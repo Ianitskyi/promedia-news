@@ -745,6 +745,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "irrp",
+    "tag": "Інститут розвитку регіональної преси",
+    "aliases": [
+      "ІРРП",
+      "RPDI"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Інститут розвитку регіональної преси",
+      "en": "Regional Press Development Institute"
+    },
+    "type": {
+      "uk": "українська громадська медійна організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Київська неприбуткова громадська організація, яка підтримує професійні й незалежні медіа в Україні: навчання, юридична допомога, ресурсний центр.",
+      "en": "Kyiv-based non-profit that supports professional and independent media in Ukraine through training, legal aid and a resource centre."
+    }
+  },
+  {
     "slug": "interfax-ukraine",
     "tag": "Інтерфакс-Україна",
     "aliases": [
@@ -1509,12 +1532,12 @@ export const BRANDS = [
       "en": "Texty.org.ua"
     },
     "type": {
-      "uk": "українське медіа журналістики даних",
-      "en": "Ukrainian data journalism outlet"
+      "uk": "українське незалежне медіа журналістики даних",
+      "en": "Independent Ukrainian data journalism outlet"
     },
     "summary": {
-      "uk": "Українське онлайн-медіа журналістики даних texty.org.ua, засноване 2010 року.",
-      "en": "Ukrainian data journalism outlet texty.org.ua, founded in 2010."
+      "uk": "Незалежне всеукраїнське онлайн-видання texty.org.ua, засноване 2010 року; відоме проєктами журналістики даних.",
+      "en": "Independent Ukrainian online publication texty.org.ua, founded in 2010 and known for data journalism projects."
     }
   },
   {
@@ -4779,12 +4802,12 @@ export const BRANDS = [
       "en": "NGL.media"
     },
     "type": {
-      "uk": "львівське розслідувальне медіа",
-      "en": "Lviv investigative outlet"
+      "uk": "українське розслідувальне медіа",
+      "en": "Ukrainian investigative outlet"
     },
     "summary": {
-      "uk": "Львівське медіа, яке видає громадська організація «Львівська група».",
-      "en": "Lviv outlet published by the NGO Lviv Group."
+      "uk": "Незалежний антикорупційний центр: українське розслідувальне медіа, яке видає громадська організація «Львівська група».",
+      "en": "Independent anti-corruption centre: a Ukrainian investigative outlet published by the NGO Lviv Group."
     }
   },
   {

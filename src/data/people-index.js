@@ -790,6 +790,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "artem-reizer",
+    "tag": "Артем Рейзер",
+    "aliases": [],
+    "name": {
+      "uk": "Артем Рейзер",
+      "en": "Artem Reizer"
+    },
+    "role": {
+      "uk": "представник НАЗК",
+      "en": "Representative of Ukraine’s National Agency on Corruption Prevention (NACP)"
+    },
+    "summary": {
+      "uk": "Представник Національного агентства з питань запобігання корупції (НАЗК), тренер для журналістів-розслідувачів.",
+      "en": "Representative of Ukraine’s National Agency on Corruption Prevention (NACP) who trains investigative journalists."
+    }
+  },
+  {
     "slug": "artem-chapai",
     "tag": "Артем Чапай",
     "aliases": [
@@ -3832,6 +3849,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevheniia-drozdova",
+    "tag": "Євгенія Дроздова",
+    "aliases": [],
+    "name": {
+      "uk": "Євгенія Дроздова",
+      "en": "Yevheniia Drozdova"
+    },
+    "role": {
+      "uk": "заступниця головного редактора Texty.org.ua, керівниця напряму журналістики даних",
+      "en": "Deputy editor-in-chief and head of data journalism at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Заступниця головного редактора й керівниця напряму журналістики даних Texty.org.ua.",
+      "en": "Deputy editor-in-chief and head of data journalism at Texty.org.ua."
+    }
+  },
+  {
     "slug": "yevheniia-kravchuk",
     "tag": "Євгенія Кравчук",
     "aliases": [],
@@ -4208,8 +4242,8 @@ export const PEOPLE = [
       "en": "Inna Hadzynska"
     },
     "role": {
-      "uk": "авторка Texty.org.ua",
-      "en": "Author at Texty.org.ua"
+      "uk": "спеціальна кореспондентка Texty.org.ua",
+      "en": "Special correspondent at Texty.org.ua"
     },
     "summary": {
       "uk": "Журналістка українського медіа Texty.org.ua.",
@@ -5341,6 +5375,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один з авторів розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
       "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+    }
+  },
+  {
+    "slug": "maksym-pikho",
+    "tag": "Максим Піхо",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Піхо",
+      "en": "Maksym Pikho"
+    },
+    "role": {
+      "uk": "дата-аналітик NGL.media",
+      "en": "Data analyst at NGL.media"
+    },
+    "summary": {
+      "uk": "Дата-аналітик українського розслідувального медіа NGL.media.",
+      "en": "Data analyst at the Ukrainian investigative outlet NGL.media."
     }
   },
   {
