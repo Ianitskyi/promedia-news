@@ -23,7 +23,7 @@
   "cardStyle": "image",
   "pinned": true,
   "pinnedUntil": "2026-12-20",
-  "revision": "2026-12-15-v2",
+  "revision": "2026-12-15-v2-blue",
   "titleEn": "Military communications officers need equipment — ProMedia calls for donations",
   "excerptEn": "The communications team of the 3rd Army Corps' Aquila air defence regiment needs a camera, lighting, power supplies and an action camera. The target is UAH 200,000.",
   "bodyMdEn": "The Ukrainian NGO ProMedia is raising funds for filming equipment for the communications team of the 1030th Anti-Aircraft Missile and Artillery Regiment Aquila. ==The target is UAH 200,000.==\n\nWith this equipment, the military communications team will be able to create, gather and share important information.\n\nAquila is the air defence unit of Ukraine's 3rd Army Corps. It grew out of the anti-aircraft missile and artillery battalion of the 3rd Separate Assault Brigade, and in May 2026 the corps announced it was expanding the battalion into a regiment. Aquila protects infantry from enemy aircraft and tactical drones and intercepts Shahed drones heading for peaceful cities, [Militarnyi reports](https://militarnyi.com/uk/news/dyvizion-ppo-3-armijskogo-korpusu-akvila-masshtabuyetsya-do-polku/).\n\nWhat the communications team needs:\n\n- **camera and optics:** a Sony FX30 camera, a Sigma 17–40 mm lens, a Tilta cage, a K&F ND filter, a fisheye adapter for Sony, a Sony memory card;\n- **lighting:** a Godox RGB light, a softbox for it, a boom stand;\n- **power:** a V-mount battery, a V-mount plate, an internal battery, a power cable;\n- **action camera:** a GoPro Hero 12 Black with mounts, a case, batteries and a mini tripod;\n- **small items:** a DJI adapter for iPhone, a cable clamp.\n\nIf you have such equipment and are ready to hand it over to the military communications team, contact ProMedia in any way convenient for you: on [Facebook](https://www.facebook.com/promediaukraine), [Instagram](https://www.instagram.com/promediaua/), [Threads](https://www.threads.com/@promediaua) or by email at [info@promedia.report](mailto:info@promedia.report). The fundraising target will then go down.\n\nYou can help with a donation, by sharing this news, or by opening your own auxiliary jar for the fundraiser. We are grateful for any help.\n\nThe war goes on not only at the front line — it is also shaped in people's lives. And to change history, we need to record it.\n\n**Donation details** (funds go to the card of a serviceman of the Aquila regiment):\n\n- [Privat24](https://www.privat24.ua/send/kdjaw)\n- card: 5168 7521 6690 4923\n\n---\n\n*Cover: the fundraiser poster; the equipment shown is an illustration. Image: ProMedia NGO.*\n\n*This text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Sofiia Dubik.*",
@@ -35,8 +35,9 @@
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2026-12-15T21:37:00+02:00",
-    "quote": "Ревізія v2 (заголовок, тег «Пресреліз»): на варіанти заголовка — «2»; «І це не можливості, це прес-релізи постав.»; позначка «важлива» — «І можна важливим поставити помаранчевим.»",
-    "session": "claude.ai, проєкт «ProMedia News», сесія 15.12.2026 21:35"
-  }
+    "at": "2026-12-15T23:18:00+02:00",
+    "quote": "«Закріплене зараз на сайті повідомлення, не роби важливим, хай воно буде синім. Воно і так закріплено, і так кидається в очі.»",
+    "session": "claude.ai, проєкт ProMedia News, сесія d9cc0368-f85e-5301-87a1-c0395a32beaa"
+  },
+  "isImportant": false
 }
