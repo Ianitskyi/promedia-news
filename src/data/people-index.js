@@ -7016,6 +7016,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandra-dvoretska",
+    "tag": "Олександра Дворецька",
+    "aliases": [],
+    "name": {
+      "uk": "Олександра Дворецька",
+      "en": "Oleksandra Dvoretska"
+    },
+    "role": {
+      "uk": "правозахисниця",
+      "en": "human rights defender"
+    },
+    "summary": {
+      "uk": "Українська правозахисниця з Криму. Коментує законодавство про свободу мирних зібрань.",
+      "en": "Ukrainian human rights defender from Crimea. Comments on legislation on freedom of peaceful assembly."
+    }
+  },
+  {
     "slug": "oleksandra-kuvshynova",
     "tag": "Олександра Кувшинова",
     "aliases": [
