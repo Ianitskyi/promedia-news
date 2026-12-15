@@ -1,0 +1,45 @@
+{
+  "slug": "yevheniia-drozdova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Євгенія Дроздова",
+    "en": "Yevheniia Drozdova"
+  },
+  "sort": {
+    "uk": "Дроздова Євгенія",
+    "en": "Drozdova Yevheniia"
+  },
+  "role": {
+    "uk": "заступниця головного редактора Texty.org.ua, керівниця напряму журналістики даних",
+    "en": "Deputy editor-in-chief and head of data journalism at Texty.org.ua"
+  },
+  "summary": {
+    "uk": "Заступниця головного редактора й керівниця напряму журналістики даних Texty.org.ua.",
+    "en": "Deputy editor-in-chief and head of data journalism at Texty.org.ua."
+  },
+  "bio": {
+    "uk": "Євгенія Дроздова — заступниця головного редактора і керівниця напряму журналістики даних українського медіа Texty.org.ua.\n\n12 грудня 2026 року на тренінгу Інституту розвитку регіональної преси (ІРРП) «Від даних до історії: ШІ в журналістських розслідуваннях» у Києві провела заняття зі створення графіків за допомогою ШІ та коду, а потім — командну роботу учасників над візуалізаціями.",
+    "en": "Yevheniia Drozdova is deputy editor-in-chief and head of data journalism at the Ukrainian outlet Texty.org.ua.\n\nOn 12 December 2026 she led a session on creating charts with AI and code, followed by team work on visualisations, at the Regional Press Development Institute’s (RPDI) workshop “From Data to Story: AI in Investigative Journalism” in Kyiv."
+  },
+  "nameEvidence": {
+    "url": "https://texty.org.ua/p/about/",
+    "quote": "Заступниця головного редактора, керівниця напряму журналістики даних: Євгенія Дроздова"
+  },
+  "sources": [
+    {
+      "title": "Texty.org.ua: про нас",
+      "url": "https://texty.org.ua/p/about/"
+    },
+    {
+      "title": "ІРРП: програма тренінгу «Від даних до історії: ШІ в журналістських розслідуваннях», 11–12.12.2026",
+      "url": "https://news.promedia.report/docs/irrp-ai-training-programme-2026-12.pdf"
+    },
+    {
+      "title": "ПроМедіа: У Києві журналісти вчилися застосовувати ШІ в розслідуваннях, 15.12.2026",
+      "url": "https://news.promedia.report/article/u-kyievi-zhurnalisty-vchylysia-zastosovuvaty-shi-v-rozsliduvanniakh"
+    }
+  ],
+  "updated": "2026-12-15"
+}

@@ -1,0 +1,45 @@
+{
+  "slug": "maksym-pikho",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Максим Піхо",
+    "en": "Maksym Pikho"
+  },
+  "sort": {
+    "uk": "Піхо Максим",
+    "en": "Pikho Maksym"
+  },
+  "role": {
+    "uk": "дата-аналітик NGL.media",
+    "en": "Data analyst at NGL.media"
+  },
+  "summary": {
+    "uk": "Дата-аналітик львівського медіа NGL.media.",
+    "en": "Data analyst at the Lviv outlet NGL.media."
+  },
+  "bio": {
+    "uk": "Максим Піхо — дата-аналітик NGL.media, львівського медіа, яке розслідує діяльність місцевої влади й бізнесу.\n\n11 грудня 2026 року на тренінгу Інституту розвитку регіональної преси (ІРРП) «Від даних до історії: ШІ в журналістських розслідуваннях» у Києві провів сесії з аналізу даних у розслідуваннях і практичного застосування аналітичних інструментів та ШІ.\n\nМатеріали — на [сторінці автора на NGL.media](https://ngl.media/authors/maksim-piho/).",
+    "en": "Maksym Pikho is a data analyst at NGL.media, a Lviv outlet that investigates local authorities and businesses.\n\nOn 11 December 2026 he led sessions on data analysis in investigations and on the practical use of analytical tools and AI at the Regional Press Development Institute’s (RPDI) workshop “From Data to Story: AI in Investigative Journalism” in Kyiv.\n\nHis work is on [the author page at NGL.media](https://ngl.media/authors/maksim-piho/)."
+  },
+  "nameEvidence": {
+    "url": "https://ngl.media/redaktsiya/",
+    "quote": "Максим Піхо, дата-аналітик"
+  },
+  "sources": [
+    {
+      "title": "NGL.media: редакція",
+      "url": "https://ngl.media/redaktsiya/"
+    },
+    {
+      "title": "ІРРП: програма тренінгу «Від даних до історії: ШІ в журналістських розслідуваннях», 11–12.12.2026",
+      "url": "https://news.promedia.report/docs/irrp-ai-training-programme-2026-12.pdf"
+    },
+    {
+      "title": "ПроМедіа: У Києві журналісти вчилися застосовувати ШІ в розслідуваннях, 15.12.2026",
+      "url": "https://news.promedia.report/article/u-kyievi-zhurnalisty-vchylysia-zastosovuvaty-shi-v-rozsliduvanniakh"
+    }
+  ],
+  "updated": "2026-12-15"
+}

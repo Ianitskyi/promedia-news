@@ -745,6 +745,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "irrp",
+    "tag": "Інститут розвитку регіональної преси",
+    "aliases": [
+      "ІРРП",
+      "RPDI"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Інститут розвитку регіональної преси",
+      "en": "Regional Press Development Institute"
+    },
+    "type": {
+      "uk": "українська громадська медійна організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Київська неприбуткова громадська організація, яка підтримує професійні й незалежні медіа в Україні: навчання, юридична допомога, ресурсний центр.",
+      "en": "Kyiv-based non-profit that supports professional and independent media in Ukraine through training, legal aid and a resource centre."
+    }
+  },
+  {
     "slug": "interfax-ukraine",
     "tag": "Інтерфакс-Україна",
     "aliases": [
