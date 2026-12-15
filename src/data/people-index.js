@@ -233,6 +233,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-zazuliak",
+    "tag": "Анастасія Зазуляк",
+    "aliases": [
+      "Anastasiia Zazuliak",
+      "Anastasia Zazuliak"
+    ],
+    "name": {
+      "uk": "Анастасія Зазуляк",
+      "en": "Anastasiia Zazuliak"
+    },
+    "role": {
+      "uk": "колишня головна редакторка сайту 24 Каналу",
+      "en": "Former editor-in-chief of the 24 Kanal website"
+    },
+    "summary": {
+      "uk": "Українська медійниця, з 2018 року працювала на сайті 24 Каналу, згодом очолювала його редакцію.",
+      "en": "Ukrainian media manager who worked at the 24 Kanal website from 2018 and later headed its newsroom."
+    }
+  },
+  {
     "slug": "anastasiia-rudenko",
     "tag": "Анастасія Руденко",
     "aliases": [],
@@ -8044,6 +8064,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновниця й очільниця VUZOL — онлайн-медіа про історію української музики.",
       "en": "Founder and head of VUZOL, an online outlet about the history of Ukrainian music."
+    }
+  },
+  {
+    "slug": "roman-andreiko",
+    "tag": "Роман Андрейко",
+    "aliases": [
+      "Roman Andreiko",
+      "Roman Andreyko"
+    ],
+    "name": {
+      "uk": "Роман Андрейко",
+      "en": "Roman Andreiko"
+    },
+    "role": {
+      "uk": "генеральний директор ТРК «Люкс»",
+      "en": "CEO of TRK Lux media holding"
+    },
+    "summary": {
+      "uk": "Генеральний директор ТРК «Люкс» — холдингу, до якого входить 24 Канал.",
+      "en": "CEO of TRK Lux, the media holding that owns 24 Kanal."
     }
   },
   {

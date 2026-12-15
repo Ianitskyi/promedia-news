@@ -1,0 +1,51 @@
+{
+  "slug": "anastasiia-zazuliak",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Анастасія Зазуляк",
+    "en": "Anastasiia Zazuliak"
+  },
+  "sort": {
+    "uk": "Зазуляк Анастасія",
+    "en": "Zazuliak Anastasiia"
+  },
+  "aliases": [
+    "Anastasiia Zazuliak",
+    "Anastasia Zazuliak"
+  ],
+  "role": {
+    "uk": "колишня головна редакторка сайту 24 Каналу",
+    "en": "Former editor-in-chief of the 24 Kanal website"
+  },
+  "summary": {
+    "uk": "Українська медійниця, з 2018 року працювала на сайті 24 Каналу, згодом очолювала його редакцію.",
+    "en": "Ukrainian media manager who worked at the 24 Kanal website from 2018 and later headed its newsroom."
+  },
+  "bio": {
+    "uk": "Анастасія Зазуляк працювала на сайті 24 Каналу з 2018 року й була його головною редакторкою.\n\nУ травні 2026 року вона разом із заступниками пішла з редакції. Причиною назвала різне з керівництвом холдингу бачення стратегії майбутнього проєкту. За даними джерела «Детектора медіа», керівництво планувало запустити стрічку новин на основі ШІ.",
+    "en": "Anastasiia Zazuliak worked at the 24 Kanal website from 2018 and served as its editor-in-chief.\n\nIn May 2026 she left the newsroom together with her deputies, citing a different vision of the project's future strategy from the holding's management. A source told Detector Media that management planned to launch an AI-based news feed."
+  },
+  "facts": [
+    [
+      "Раніше",
+      "головна редакторка сайту 24 Каналу (до травня 2026)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Детектор медіа: Головна редакторка сайту 24 каналу Анастасія Зазуляк звільнилася разом з заступниками",
+      "url": "https://detector.media/infospace/article/250042/2026-05-26-golovna-redaktorka-saytu-24-kanalu-anastasiya-zazulyak-zvilnylasya-razom-z-zastupnykamy/"
+    },
+    {
+      "title": "24 Канал звільнив редактора соцмереж через ШІ-допис",
+      "url": "https://news.promedia.report/article/24-kanal-zvilnyv-redaktora-cherez-shi-dopys-pro-okupanta"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/250042/2026-05-26-golovna-redaktorka-saytu-24-kanalu-anastasiya-zazulyak-zvilnylasya-razom-z-zastupnykamy/",
+    "quote": "Головна редакторка сайту 24 каналу Анастасія Зазуляк і її заступники"
+  },
+  "updated": "2026-12-15"
+}
