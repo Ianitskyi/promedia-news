@@ -316,6 +316,48 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "bulvar-hordona",
+    "tag": "Бульвар Гордона",
+    "aliases": [
+      "Бульвар"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Бульвар Гордона",
+      "en": "Bulvar Gordona"
+    },
+    "type": {
+      "uk": "газета Дмитра Гордона",
+      "en": "Dmytro Gordon's newspaper"
+    },
+    "summary": {
+      "uk": "Газета Дмитра Гордона, яку Telegraf називає першою таблоїдною газетою України; тепер виходить в електронному вигляді.",
+      "en": "Dmytro Gordon's newspaper, described by Telegraf as Ukraine's first tabloid newspaper; now published electronically."
+    }
+  },
+  {
+    "slug": "v-hostiakh-u-hordona",
+    "tag": "В гостях у Гордона",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "В гостях у Гордона",
+      "en": "V gostyakh u Gordona"
+    },
+    "type": {
+      "uk": "YouTube-канал Дмитра Гордона",
+      "en": "Dmytro Gordon's YouTube channel"
+    },
+    "summary": {
+      "uk": "YouTube-канал інтерв'ю Дмитра Гордона, один із найпопулярніших серед українських політичних блогерів.",
+      "en": "Dmytro Gordon's YouTube interview channel, one of the most popular among Ukrainian political bloggers."
+    }
+  },
+  {
     "slug": "vecernje-novosti",
     "tag": "Вечірні новини",
     "aliases": [
@@ -1517,6 +1559,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tabloid",
+    "tag": "ТаблоID",
+    "aliases": [
+      "TabloID",
+      "Табло ID"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "ТаблоID",
+      "en": "TabloID"
+    },
+    "type": {
+      "uk": "сайт «Української правди» про знаменитостей",
+      "en": "Ukrainska Pravda's celebrity site"
+    },
+    "summary": {
+      "uk": "Сайт про знаменитостей і світське життя, проєкт «Української правди».",
+      "en": "Celebrity and society news site run by Ukrainska Pravda."
+    }
+  },
+  {
     "slug": "teksty",
     "tag": "Тексти",
     "aliases": [
@@ -1600,6 +1665,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Новинна служба телеканалу «1+1».",
       "en": "News service of the 1+1 TV channel."
+    }
+  },
+  {
+    "slug": "u-lizhku",
+    "tag": "У ліжку",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "У ліжку",
+      "en": "U Lizhku"
+    },
+    "type": {
+      "uk": "YouTube-проєкт інтерв'ю Марічки Довбенко",
+      "en": "Marichka Dovbenko's YouTube interview show"
+    },
+    "summary": {
+      "uk": "YouTube-проєкт журналістки Марічки Довбенко, у якому гості дають інтерв'ю в ліжку.",
+      "en": "Journalist Marichka Dovbenko's YouTube show in which guests give interviews in bed."
     }
   },
   {
@@ -1971,6 +2056,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Тижнева газета ОУН (бандерівців), яку з 1954 року видавало мюнхенське «Українське видавництво». 1954 року надрукувала український переклад інтерв'ю Степана Бандери кельнському радіо.",
       "en": "Weekly of the OUN (Bandera faction), published from 1954 by the Ukrainian Publishing House in Munich. In 1954 it printed a Ukrainian translation of Stepan Bandera's interview to Cologne radio."
+    }
+  },
+  {
+    "slug": "shuster-live",
+    "tag": "Шустер Live",
+    "aliases": [],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "Шустер Live",
+      "en": "Shuster Live"
+    },
+    "type": {
+      "uk": "політичне ток-шоу Савіка Шустера",
+      "en": "Savik Shuster's political talk show"
+    },
+    "summary": {
+      "uk": "Політичне ток-шоу Савіка Шустера, яке з 2008 року виходило на кількох українських телеканалах.",
+      "en": "Savik Shuster's political talk show, aired on several Ukrainian TV channels from 2008."
     }
   },
   {
@@ -4401,6 +4506,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "like-lb-ua",
+    "tag": "Like.LB.ua",
+    "aliases": [
+      "Like LB"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Like.LB.ua",
+      "en": "Like.LB.ua"
+    },
+    "type": {
+      "uk": "колишній портал LB.ua про знаменитостей",
+      "en": "former LB.ua celebrity portal"
+    },
+    "summary": {
+      "uk": "Портал про знаменитостей, який LB.ua запустив 2011 року разом із рухом FEMEN.",
+      "en": "Celebrity portal launched by LB.ua with the FEMEN movement in 2011."
+    }
+  },
+  {
     "slug": "linkedin",
     "tag": "LinkedIn",
     "aliases": [],
@@ -6472,6 +6599,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське онлайн-видання про Голлівуд і медіабізнес, яке 2009 року заснувала Шерон Ваксман.",
       "en": "US digital outlet covering Hollywood and the media business, founded by Sharon Waxman in 2009."
+    }
+  },
+  {
+    "slug": "tmz",
+    "tag": "TMZ",
+    "aliases": [
+      "TMZ DC"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "TMZ",
+      "en": "TMZ"
+    },
+    "type": {
+      "uk": "американський таблоїд про знаменитостей",
+      "en": "American celebrity tabloid"
+    },
+    "summary": {
+      "uk": "Американський сайт і телепрограма новин про знаменитостей, з 2026 року має бюро у Вашингтоні.",
+      "en": "American celebrity news website and TV show; since 2026 it has a Washington bureau."
     }
   },
   {

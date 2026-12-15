@@ -1,0 +1,50 @@
+{
+  "slug": "tmz",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "TMZ",
+    "en": "TMZ"
+  },
+  "sort": {
+    "uk": "TMZ",
+    "en": "TMZ"
+  },
+  "type": {
+    "uk": "американський таблоїд про знаменитостей",
+    "en": "American celebrity tabloid"
+  },
+  "summary": {
+    "uk": "Американський сайт і телепрограма новин про знаменитостей, з 2026 року має бюро у Вашингтоні.",
+    "en": "American celebrity news website and TV show; since 2026 it has a Washington bureau."
+  },
+  "bio": {
+    "uk": "TMZ — американське таблоїдне медіа про знаменитостей: сайт, телепрограма TMZ on TV (з 2007 року) і стрім TMZ Live. Заснував його 2005 року Гарві Левін, який досі є виконавчим продюсером.\n\nУ квітні 2026 року TMZ відкрив бюро у Вашингтоні — TMZ DC. Його репортери Чарлі Коттон і Джейкоб Вассерман розпитують конгресменів про хобі, родини й улюблені фільми, і за кілька місяців політики самі почали шукати з ними зустрічі."
+  },
+  "sources": [
+    {
+      "title": "About TMZ.com",
+      "url": "https://www.tmz.com/about/"
+    },
+    {
+      "title": "NPR: Celebrity culture is one thing. For TMZ, Congress is the new 'reality show', 06.08.2026",
+      "url": "https://npr.org/2026/08/06/nx-s1-5922731/tmz-congress"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "aliases": [
+    "TMZ DC"
+  ],
+  "website": "https://www.tmz.com",
+  "facts": [
+    [
+      "Заснування",
+      "2005, Гарві Левін"
+    ]
+  ]
+}

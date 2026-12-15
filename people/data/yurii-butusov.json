@@ -1,0 +1,66 @@
+{
+  "slug": "yurii-butusov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Юрій Бутусов",
+    "en": "Yurii Butusov"
+  },
+  "sort": {
+    "uk": "Бутусов Юрій",
+    "en": "Butusov Yurii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, засновник і головний редактор «Цензор.НЕТ»",
+    "en": "journalist, founder and editor-in-chief of Censor.NET"
+  },
+  "summary": {
+    "uk": "Український журналіст, засновник і головний редактор сайту «Цензор.НЕТ»; мобілізувався до Нацгвардії.",
+    "en": "Ukrainian journalist, founder and editor-in-chief of Censor.NET; mobilised into the National Guard."
+  },
+  "bio": {
+    "uk": "Юрій Бутусов (народився 1976 року в Києві) — український журналіст. Працював оглядачем «Дзеркала тижня», у 2004 році заснував новинний сайт «Цензор.НЕТ» і став його головним редактором. Відомий матеріалами про війну.\n\n18 лютого 2022 року в прямому ефірі «Шустер Live» назвав депутата від ОПЗЖ Нестора Шуфрича зрадником і вдарив його. Пізніше мобілізувався до Національної гвардії; NV представляє його командиром роти безпілотників 23-го штурмового полку Другого корпусу НГУ «Хартія».",
+    "en": "Yurii Butusov (born 1976 in Kyiv) is a Ukrainian journalist. He was a columnist at Dzerkalo Tyzhnia and in 2004 founded the news site Censor.NET, becoming its editor-in-chief. He is known for his reporting on the war.\n\nOn 18 February 2022, live on Shuster Live, he called OPZZh MP Nestor Shufrych a traitor and hit him. He later mobilised into the National Guard; NV describes him as commander of a drone company in the 23rd assault regiment of the Khartiia Second Corps."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Цензор.НЕТ»"
+    ],
+    [
+      "Посада",
+      "засновник і головний редактор"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Butusov"
+    ]
+  },
+  "sources": [
+    {
+      "title": "LB.ua: Досьє «Бутусов Юрій Євгенович»",
+      "url": "https://lb.ua/file/person/3227_butusov_yuriy_ievgenovich.html"
+    },
+    {
+      "title": "Суспільне: Журналіст Юрій Бутусов мобілізувався до Нацгвардії",
+      "url": "https://suspilne.media/1023493-zurnalist-urij-butusov-mobilizuvavsa-do-nacgvardii/"
+    },
+    {
+      "title": "NV: Юрій Бутусов, сторінка автора",
+      "url": "https://nv.ua/ukr/opinion_author/yuriy-butusov.html"
+    },
+    {
+      "title": "Радіо Свобода: Бутусов ударив Шуфрича в ефірі, 18.02.2022",
+      "url": "https://www.radiosvoboda.org/a/news-shufrych-pobyttya/31710737.html"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://suspilne.media/1023493-zurnalist-urij-butusov-mobilizuvavsa-do-nacgvardii/",
+    "quote": "Журналіст Юрій Бутусов мобілізувався до Нацгвардії"
+  }
+}

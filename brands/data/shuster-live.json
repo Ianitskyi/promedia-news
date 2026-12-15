@@ -1,0 +1,45 @@
+{
+  "slug": "shuster-live",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "Шустер Live",
+    "en": "Shuster Live"
+  },
+  "sort": {
+    "uk": "Шустер Live",
+    "en": "Shuster Live"
+  },
+  "type": {
+    "uk": "політичне ток-шоу Савіка Шустера",
+    "en": "Savik Shuster's political talk show"
+  },
+  "summary": {
+    "uk": "Політичне ток-шоу Савіка Шустера, яке з 2008 року виходило на кількох українських телеканалах.",
+    "en": "Savik Shuster's political talk show, aired on several Ukrainian TV channels from 2008."
+  },
+  "bio": {
+    "uk": "«Шустер Live» — політичне ток-шоу журналіста Савіка Шустера в прямому ефірі, яке з 2008 року виходило щоп'ятниці на кількох українських телеканалах, зокрема на «5 каналі» й Першому національному, а з 2015 року — на власному каналі Шустера 3S.tv. У ефірі програми не раз билися політики: 2012 року — В'ячеслав Кириленко й Вадим Колесніченко, у лютому 2022 року журналіст Юрій Бутусов ударив депутата Нестора Шуфрича."
+  },
+  "sources": [
+    {
+      "title": "LB.ua: Досьє «Шустер Савік Михайлович»",
+      "url": "https://lb.ua/file/person/2161_shuster_savik_mihaylovich.html"
+    },
+    {
+      "title": "Інтерфакс-Україна: «Шустер Live» вийде на 3S.tv",
+      "url": "https://interfax.com.ua/news/general/291598.html"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "match": [
+    "«Шустер Live»",
+    "Шустер Live",
+    "Шустер LIVE"
+  ]
+}
