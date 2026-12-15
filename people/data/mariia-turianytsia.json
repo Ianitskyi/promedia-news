@@ -1,0 +1,48 @@
+{
+  "slug": "mariia-turianytsia",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Марія Туряниця",
+    "en": "Mariia Turianytsia"
+  },
+  "sort": {
+    "uk": "Туряниця Марія",
+    "en": "Turianytsia Mariia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишня менеджерка Спільноти Varosh",
+    "en": "former community manager at Varosh"
+  },
+  "summary": {
+    "uk": "Перша менеджерка Спільноти ужгородського медіа Varosh: разом із редакцією розпочала її розбудову.",
+    "en": "The first community manager at Varosh, an independent media outlet in Uzhhorod; she started building its reader community together with the newsroom."
+  },
+  "bio": {
+    "uk": "Марія Туряниця — менеджерка Спільноти Varosh, незалежного онлайн-медіа з Ужгорода, до грудня 2026 року. Разом із редакцією розпочала розбудову Спільноти читачів і друзів медіа та, за словами Varosh, доклала максимум зусиль до її становлення й зростання.\n\nУ грудні 2026 року посаду обійняла Євгенія Ферлій.",
+    "en": "Mariia Turianytsia was the community manager at Varosh, an independent online media outlet in Uzhhorod, western Ukraine, until December 2026. Together with the newsroom she started building the outlet's community of readers and friends and, according to Varosh, did her utmost to help it take shape and grow.\n\nIn December 2026 she was succeeded by Yevheniia Ferlii."
+  },
+  "facts": [
+    [
+      "Посада",
+      "менеджерка Спільноти Varosh (до грудня 2026)"
+    ]
+  ],
+  "updated": "2026-12-16",
+  "sources": [
+    {
+      "title": "Varosh в Instagram: нова менеджерка Спільноти Varosh (15.12.2026)",
+      "url": "https://www.instagram.com/p/Dg-TRNjCB5J/"
+    },
+    {
+      "title": "ProMedia: Спільноту закарпатського медіа Varosh очолила нова менеджерка",
+      "url": "https://news.promedia.report/article/zakarpatske-media-varosh-maie-novu-menedzherku-spilnoty-chytachiv"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.instagram.com/p/Dg-TRNjCB5J/",
+    "quote": "Ми вдячні попередній менеджерці Спільноти Марії Туряниці"
+  }
+}

@@ -3957,6 +3957,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevheniia-ferlii",
+    "tag": "Євгенія Ферлій",
+    "aliases": [],
+    "name": {
+      "uk": "Євгенія Ферлій",
+      "en": "Yevheniia Ferlii"
+    },
+    "role": {
+      "uk": "менеджерка Спільноти Varosh",
+      "en": "Community manager at Varosh"
+    },
+    "summary": {
+      "uk": "Менеджерка Спільноти ужгородського медіа Varosh з грудня 2026 року, одна з перших учасниць Спільноти.",
+      "en": "Community manager at Varosh, an independent media outlet in Uzhhorod, since December 2026; one of the community's first members."
+    }
+  },
+  {
     "slug": "jelle-kamsma",
     "tag": "Єлле Камсма",
     "aliases": [],
@@ -5598,6 +5615,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керівниця напряму стратегічних партнерств громадської організації DII Ukraine; представила дослідження про формати співпраці онлайн-медіа та бізнесу.",
       "en": "Head of strategic partnerships at the NGO DII Ukraine; presented a study on formats of cooperation between online media and business."
+    }
+  },
+  {
+    "slug": "mariia-turianytsia",
+    "tag": "Марія Туряниця",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Туряниця",
+      "en": "Mariia Turianytsia"
+    },
+    "role": {
+      "uk": "колишня менеджерка Спільноти Varosh",
+      "en": "former community manager at Varosh"
+    },
+    "summary": {
+      "uk": "Перша менеджерка Спільноти ужгородського медіа Varosh: разом із редакцією розпочала її розбудову.",
+      "en": "The first community manager at Varosh, an independent media outlet in Uzhhorod; she started building its reader community together with the newsroom."
     }
   },
   {
@@ -8210,6 +8244,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Аналітичний редактор BBC News, ведучий Outside Source. 2017 року започаткував у BBC проєкт «50:50» за рівне представлення жінок у медіаконтенті.",
       "en": "BBC News analysis editor and presenter of Outside Source. In 2017 he started the BBC's 50:50 Project for equal representation of women in media content."
+    }
+  },
+  {
+    "slug": "rosana-tuzhanska",
+    "tag": "Росана Тужанська",
+    "aliases": [],
+    "name": {
+      "uk": "Росана Тужанська",
+      "en": "Rosana Tuzhanska"
+    },
+    "role": {
+      "uk": "співзасновниця й директорка медіа Varosh",
+      "en": "co-founder and director of Varosh"
+    },
+    "summary": {
+      "uk": "Журналістка й медіаменеджерка, співзасновниця й директорка незалежного медіа Varosh з Ужгорода, програмна директорка форуму Re:Open Zakarpattia.",
+      "en": "Journalist and media manager, co-founder and director of the independent outlet Varosh in Uzhhorod and programme director of the Re:Open Zakarpattia forum."
     }
   },
   {

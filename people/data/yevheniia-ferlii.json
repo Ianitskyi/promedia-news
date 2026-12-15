@@ -1,0 +1,56 @@
+{
+  "slug": "yevheniia-ferlii",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Євгенія Ферлій",
+    "en": "Yevheniia Ferlii"
+  },
+  "sort": {
+    "uk": "Ферлій Євгенія",
+    "en": "Ferlii Yevheniia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "менеджерка Спільноти Varosh",
+    "en": "Community manager at Varosh"
+  },
+  "summary": {
+    "uk": "Менеджерка Спільноти ужгородського медіа Varosh з грудня 2026 року, одна з перших учасниць Спільноти.",
+    "en": "Community manager at Varosh, an independent media outlet in Uzhhorod, since December 2026; one of the community's first members."
+  },
+  "bio": {
+    "uk": "Євгенія Ферлій — менеджерка Спільноти Varosh, незалежного онлайн-медіа з Ужгорода. Посаду обійняла в грудні 2026 року, змінивши Марію Туряницю. До того була серед перших учасниць Спільноти й долучалася до багатьох її активностей.\n\nРодом із Черкас, в Ужгороді живе з середини 2010-х. За її словами, до Varosh її привів перший випуск журналу видання.",
+    "en": "Yevheniia Ferlii is the community manager at Varosh, an independent online media outlet in Uzhhorod, western Ukraine. She took up the post in December 2026, succeeding Mariia Turianytsia, having been one of the community's first members.\n\nOriginally from Cherkasy, she has lived in Uzhhorod since the mid-2010s. She says the first issue of the outlet's magazine brought her to Varosh."
+  },
+  "facts": [
+    [
+      "Посада",
+      "менеджерка Спільноти Varosh (з грудня 2026)"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/varosh-yevheniia-ferlii.jpg",
+    "caption": {
+      "uk": "Фото: Instagram Varosh.",
+      "en": "Photo: Varosh on Instagram."
+    },
+    "article": "zakarpatske-media-varosh-maie-novu-menedzherku-spilnoty-chytachiv"
+  },
+  "updated": "2026-12-16",
+  "sources": [
+    {
+      "title": "Varosh в Instagram: нова менеджерка Спільноти Varosh (15.12.2026)",
+      "url": "https://www.instagram.com/p/Dg-TRNjCB5J/"
+    },
+    {
+      "title": "ProMedia: Спільноту закарпатського медіа Varosh очолила нова менеджерка",
+      "url": "https://news.promedia.report/article/zakarpatske-media-varosh-maie-novu-menedzherku-spilnoty-chytachiv"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.instagram.com/p/Dg-TRNjCB5J/",
+    "quote": "Нова менеджерка Спільноти Varosh — Євгенія Ферлій"
+  }
+}
