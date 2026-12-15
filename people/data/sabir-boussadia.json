@@ -29,11 +29,8 @@
     ]
   ],
   "photo": {
-    "wiki": [],
-    "check": [
-      "Boussadia",
-      "PEC"
-    ]
+    "url": "https://people.promedia.report/img/sabir-boussadia.jpg",
+    "sourceName": "Sabir Boussadia (Press Emblem Campaign)"
   },
   "sources": [
     {
@@ -53,7 +50,7 @@
       "url": "https://news.promedia.report/article/pec-iran-posylyv-represii-proty-zhurnalistiv"
     }
   ],
-  "updated": "2026-12-06",
+  "updated": "2026-12-15",
   "formerSlugs": [
     "sabir-boussaadia"
   ],
