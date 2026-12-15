@@ -1,0 +1,64 @@
+{
+  "slug": "jeff-bezos",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Джефф Безос",
+    "en": "Jeff Bezos"
+  },
+  "sort": {
+    "uk": "Безос Джефф",
+    "en": "Bezos Jeff"
+  },
+  "aliases": [
+    "Jeffrey Bezos",
+    "Джеффрі Безос"
+  ],
+  "role": {
+    "uk": "засновник Amazon, власник The Washington Post",
+    "en": "Founder of Amazon, owner of The Washington Post"
+  },
+  "summary": {
+    "uk": "Засновник Amazon і Blue Origin, який у 2013 році купив The Washington Post.",
+    "en": "Founder of Amazon and Blue Origin who bought The Washington Post in 2013."
+  },
+  "bio": {
+    "uk": "Джефф Безос заснував Amazon у 1994 році як інтернет-книгарню; тепер він очолює раду директорів компанії. У 2000 році заснував космічну компанію Blue Origin. За оцінкою Forbes на 1 грудня 2026 року, його статки — близько 377 млрд доларів.\n\nУ 2013 році Безос купив The Washington Post за 250 млн доларів у родини Ґрем. Перші роки газета росла, а з 2024 року пережила відмову від підтримки кандидатів у президенти, новий курс розділу думок і звільнення третини працівників у лютому 2026 року.",
+    "en": "Jeff Bezos founded Amazon in 1994 as an online bookstore and now chairs its board. In 2000 he founded the space company Blue Origin. Forbes estimated his fortune at about $377 billion on 1 December 2026.\n\nIn 2013 Bezos bought The Washington Post from the Graham family for $250 million. The paper grew in his first years as owner; since 2024 it has gone through the end of presidential endorsements, a new direction for its opinion section and the layoff of a third of its staff in February 2026."
+  },
+  "facts": [
+    [
+      "Заснував",
+      "Amazon (1994), Blue Origin (2000)"
+    ],
+    [
+      "Медіа",
+      "власник The Washington Post (з 2013)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "OPB / NPR: Bezos cuts one-third of Washington Post workforce",
+      "url": "https://www.opb.org/article/2026/02/04/bezos-orders-layoffs-washington-post/"
+    },
+    {
+      "title": "Forbes: The top 10 richest people in the world (December 2026)",
+      "url": "https://www.forbes.com.au/news/billionaires/the-top-10-richest-people-in-the-world-june-2026/"
+    },
+    {
+      "title": "Чому Боб Вудворд закликав Джеффа Безоса продати The Washington Post",
+      "url": "https://news.promedia.report/article/chomu-bob-vudvord-zaklykav-dzheffa-bezosa-prodaty-the-washington-post"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.opb.org/article/2026/02/04/bezos-orders-layoffs-washington-post/",
+    "quote": "The Washington Post moved Wednesday at the behest of owner Jeff Bezos to cut a third of its entire workforce."
+  },
+  "updated": "2026-12-15",
+  "photo": {
+    "wiki": [
+      "en:Jeff Bezos"
+    ]
+  }
+}
