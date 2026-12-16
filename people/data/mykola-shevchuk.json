@@ -1,0 +1,38 @@
+{
+  "slug": "mykola-shevchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Микола Шевчук",
+    "en": "Mykola Shevchuk"
+  },
+  "sort": {
+    "uk": "Шевчук Микола",
+    "en": "Shevchuk Mykola"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "керівник Інформаційного управління Апарату Верховної Ради",
+    "en": "Head of the Information Department, Verkhovna Rada Secretariat"
+  },
+  "summary": {
+    "uk": "Керівник Інформаційного управління Апарату Верховної Ради; кандидат у члени Нацради за квотою Верховної Ради (2026).",
+    "en": "Head of the Information Department of the Verkhovna Rada Secretariat; candidate for the National Council under the parliamentary quota (2026)."
+  },
+  "bio": {
+    "uk": "Керівник Інформаційного управління Апарату Верховної Ради України.\n\nУ 2026 році Асоціація правовласників та постачальників контенту висунула його кандидатом у члени Національної ради з питань телебачення і радіомовлення за квотою Верховної Ради. Профільний комітет визнав його відповідним вимогам.",
+    "en": "Head of the Information Department of the Secretariat of Ukraine's parliament.\n\nIn 2026 the Association of Rights Holders and Content Providers nominated him for the National Council for Television and Radio Broadcasting under the parliamentary quota. The parliamentary committee found him eligible."
+  },
+  "nameEvidence": {
+    "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf",
+    "quote": "Шевчук Микола Миколайович"
+  },
+  "sources": [
+    {
+      "title": "Комітет ВР з питань гуманітарної та інформаційної політики: проєкт подання щодо членів Нацради, 18.12.2026",
+      "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf"
+    }
+  ],
+  "updated": "2026-12-16"
+}

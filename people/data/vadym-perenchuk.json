@@ -1,0 +1,38 @@
+{
+  "slug": "vadym-perenchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Вадим Перенчук",
+    "en": "Vadym Perenchuk"
+  },
+  "sort": {
+    "uk": "Перенчук Вадим",
+    "en": "Perenchuk Vadym"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "начальник управління комунікації та зовнішніх зв'язків АРМА",
+    "en": "Head of Communications and External Relations, ARMA"
+  },
+  "summary": {
+    "uk": "Начальник управління комунікації та зовнішніх зв'язків АРМА; кандидат у члени Нацради за квотою Верховної Ради (2026).",
+    "en": "Head of Communications and External Relations at Ukraine's asset recovery agency ARMA; candidate for the National Council under the parliamentary quota (2026)."
+  },
+  "bio": {
+    "uk": "Начальник управління комунікації та зовнішніх зв'язків Національного агентства з питань виявлення, розшуку та управління активами (АРМА).\n\nУ 2026 році громадська спілка «Ініціатива Чисте небо» висунула його кандидатом у члени Національної ради з питань телебачення і радіомовлення за квотою Верховної Ради. Профільний комітет визнав його відповідним вимогам.",
+    "en": "Head of Communications and External Relations at the National Agency for Asset Recovery and Management (ARMA).\n\nIn 2026 the civic union Clear Sky Initiative nominated him for the National Council for Television and Radio Broadcasting under the parliamentary quota. The parliamentary committee found him eligible."
+  },
+  "nameEvidence": {
+    "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf",
+    "quote": "Перенчук Вадим Іванович"
+  },
+  "sources": [
+    {
+      "title": "Комітет ВР з питань гуманітарної та інформаційної політики: проєкт подання щодо членів Нацради, 18.12.2026",
+      "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf"
+    }
+  ],
+  "updated": "2026-12-16"
+}
