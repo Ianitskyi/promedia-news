@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
-updated: 6 December 2026
+updated: 16 December 2026
 updatedLabel: Updated
 ---
 
@@ -78,6 +78,8 @@ In particular, we constantly follow Russian and Chinese information operations â
 - **Screenshots of websites and documents** are used only to illustrate what we are writing about, with a caption saying whose site it is.
 - **Stock photos** are used only for general topics and are captioned "Illustrative photo", so readers do not mistake them for a picture of the event.
 - **Every photo has a caption:** who or what is in it, then the author, source and licence.
+- **Before publishing, we open every image.** We look at the exact file that will appear on the site and check that it shows what the story and caption say it does. A filename, search result description or alt text is not a substitute for looking at the image. If a file will not open or the picture does not match its caption, we replace it or publish the story without it.
+- **We check how readers will see the images.** Before publication, we preview the cover crop on mobile and desktop, along with the images and captions in the story. After publication, we open the public page and check that the images load. If the cover appears on the homepage, we check it there too.
 
 ## Corrections
 
