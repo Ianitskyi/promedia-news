@@ -2017,6 +2017,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tsentr-protydii-koruptsii",
+    "tag": "Центр протидії корупції",
+    "aliases": [
+      "ЦПК",
+      "AntAC"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр протидії корупції",
+      "en": "Anti-Corruption Action Centre"
+    },
+    "type": {
+      "uk": "антикорупційна організація, яка також робить власні медійні проєкти",
+      "en": "anti-corruption organisation that also runs its own media projects"
+    },
+    "summary": {
+      "uk": "Київська громадська організація, яка з 2012 року робить антикорупційні розслідування, адвокацію й власний відеоконтент про корупцію у владі.",
+      "en": "Kyiv-based NGO that has been producing anti-corruption investigations, advocacy and its own video content on corruption in government since 2012."
+    }
+  },
+  {
     "slug": "chetverta-vlada",
     "tag": "Четверта влада",
     "aliases": [],
