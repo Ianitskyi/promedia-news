@@ -1,0 +1,49 @@
+{
+  "slug": "europe-1",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "radio",
+  "name": {
+    "uk": "Europe 1",
+    "en": "Europe 1"
+  },
+  "sort": {
+    "uk": "Europe 1",
+    "en": "Europe 1"
+  },
+  "aliases": [
+    "Європа 1"
+  ],
+  "type": {
+    "uk": "французька приватна радіостанція",
+    "en": "French private radio station"
+  },
+  "summary": {
+    "uk": "Французька приватна загальнонаціональна радіостанція групи Lagardère, яку контролює мільярдер Венсан Болоре.",
+    "en": "French private national radio station of the Lagardère group, controlled by billionaire Vincent Bolloré."
+  },
+  "bio": {
+    "uk": "Europe 1 — французька приватна загальнонаціональна радіостанція, що належить групі Lagardère; групу контролює консервативний мільярдер Венсан Болоре. Після закриття RT France 2023 року постійною коментаторкою станції, як і телеканалу CNews, стала колишня очільниця RT France Ксенія Федорова. Коли МВС Франції 2026 року наказало її вислати, Lagardère разом із Canal+ назвали це серйозним ударом по свободі слова."
+  },
+  "facts": [
+    [
+      "Власник",
+      "група Lagardère"
+    ]
+  ],
+  "website": "https://www.europe1.fr",
+  "wiki": [
+    "en:Europe 1"
+  ],
+  "sources": [
+    {
+      "title": "La DH / AFP: Xenia Fedorova, la Russe que la France a à l'oeil (09.06.2026)",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/06/09/xenia-fedorova-la-russe-que-la-france-a-a-loeil-RENPCH536FA3RBSJ64LAX5J7PA/"
+    },
+    {
+      "title": "ПроМедіа: Прокуратура Парижа розслідує ексочільницю RT France через реєстр іноземного впливу",
+      "url": "https://news.promedia.report/article/prokuratura-paryzha-rozsliduie-eksochilnytsiu-rt-france"
+    }
+  ],
+  "updated": "2026-12-16"
+}

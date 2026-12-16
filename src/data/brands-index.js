@@ -3511,6 +3511,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "europe-1",
+    "tag": "Europe 1",
+    "aliases": [
+      "Європа 1"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Франція",
+    "name": {
+      "uk": "Europe 1",
+      "en": "Europe 1"
+    },
+    "type": {
+      "uk": "французька приватна радіостанція",
+      "en": "French private radio station"
+    },
+    "summary": {
+      "uk": "Французька приватна загальнонаціональна радіостанція групи Lagardère, яку контролює мільярдер Венсан Болоре.",
+      "en": "French private national radio station of the Lagardère group, controlled by billionaire Vincent Bolloré."
+    }
+  },
+  {
     "slug": "everyday",
     "tag": "EveryDay",
     "aliases": [],
@@ -6010,7 +6032,8 @@ export const BRANDS = [
     "tag": "RT",
     "aliases": [
       "Russia Today",
-      "Раша Тудей"
+      "Раша Тудей",
+      "RT France"
     ],
     "group": "intl",
     "kind": "tv",

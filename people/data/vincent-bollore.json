@@ -1,0 +1,59 @@
+{
+  "slug": "vincent-bollore",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Венсан Болоре",
+    "en": "Vincent Bolloré"
+  },
+  "sort": {
+    "uk": "Болоре Венсан",
+    "en": "Bolloré Vincent"
+  },
+  "aliases": [
+    "Венсан Боллоре",
+    "Vincent Bollore"
+  ],
+  "role": {
+    "uk": "французький мільярдер, власник медіагрупи (CNews, Europe 1, Fayard)",
+    "en": "French billionaire controlling a media group (CNews, Europe 1, Fayard)"
+  },
+  "summary": {
+    "uk": "Консервативний французький мільярдер, який контролює групу Canal+ з телеканалом CNews, а також Europe 1 і видавництво Fayard.",
+    "en": "Conservative French billionaire who controls the Canal+ group, including CNews, as well as Europe 1 and the Fayard publishing house."
+  },
+  "bio": {
+    "uk": "Венсан Болоре — консервативний французький мільярдер. Через свої компанії він контролює медіагрупу Canal+, до якої входить цілодобовий новинний телеканал CNews, а також Europe 1 (група Lagardère) і видавництво Fayard.\n\nПісля закриття RT France 2023 року колишня очільниця каналу Ксенія Федорова стала постійною коментаторкою його медіа. 2026 року Le Monde писала про її зростаючий вплив у медіагрупі Болоре, а Canal+ і Lagardère публічно захищали її, коли МВС Франції наказало вислати її з країни. 14 грудня 2026 року регулятор Arcom оштрафував CNews на рекордні 400 тисяч євро за програми про війну в Україні, у частині яких виступала пані Федорова."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "CNews, Europe 1, видавництво Fayard"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "Le Monde: L'influente Xenia Fedorova, ancienne directrice de RT France et désormais protégée de Vincent Bolloré (26.05.2026)",
+      "url": "https://www.lemonde.fr/politique/article/2026/05/26/l-influente-xenia-fedorova-ancienne-directrice-de-rt-france-et-desormais-protegee-de-vincent-bollore_6693959_823448.html"
+    },
+    {
+      "title": "La DH / AFP: Xenia Fedorova, la Russe que la France a à l'oeil (09.06.2026)",
+      "url": "https://www.dhnet.be/dernieres-depeches/2026/06/09/xenia-fedorova-la-russe-que-la-france-a-a-loeil-RENPCH536FA3RBSJ64LAX5J7PA/"
+    },
+    {
+      "title": "Puremédias: L'Arcom condamne CNews à deux amendes records (14.12.2026)",
+      "url": "https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452"
+    },
+    {
+      "title": "ПроМедіа: Прокуратура Парижа розслідує ексочільницю RT France через реєстр іноземного впливу",
+      "url": "https://news.promedia.report/article/prokuratura-paryzha-rozsliduie-eksochilnytsiu-rt-france"
+    }
+  ],
+  "updated": "2026-12-16",
+  "nameEvidence": {
+    "url": "https://www.lemonde.fr/politique/article/2026/05/26/l-influente-xenia-fedorova-ancienne-directrice-de-rt-france-et-desormais-protegee-de-vincent-bollore_6693959_823448.html",
+    "quote": "désormais protégée de Vincent Bolloré"
+  }
+}
