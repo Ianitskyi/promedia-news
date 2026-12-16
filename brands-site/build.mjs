@@ -1,5 +1,5 @@
 #!/usr/bin/env node
-// Будує сайт «Медіабренди ПроМедіа» (brands.promedia.report) з досьє у brands/data/*.json.
+// Будує сайт «Бренди ПроМедіа» (brands.promedia.report) з досьє у brands/data/*.json.
 //
 //   node brands-site/build.mjs              — повна збірка в brands-site/dist (з перевіркою Вікіпедії й логотипами з Вікісховища)
 //   node brands-site/build.mjs --offline    — без мережі: без посилань на Вікіпедію й без логотипів
@@ -247,41 +247,41 @@ const KIND_LABELS = {
 
 const T = {
   uk: {
-    title: "Медіабренди", siteTitle: "Медіабренди — ПроМедіа",
-    lead: "Досьє на медіабренди з усього світу, які ПроМедіа згадувала у своїх новинах: агенції, газети, телеканали, онлайн-медіа й розслідувальні редакції. Інформацію зібрано з відкритих джерел; біля кожного досьє — дата оновлення.",
+    title: "Бренди", siteTitle: "Бренди — ПроМедіа",
+    lead: "Досьє на бренди з усього світу, які ПроМедіа згадувала у своїх новинах: агенції, газети, телеканали, онлайн-медіа, розслідувальні редакції, а також організації, що працюють із медіа або роблять власні медійні проєкти. Інформацію зібрано з відкритих джерел; біля кожного досьє — дата оновлення.",
     search: "Пошук за назвою, країною чи типом", all: "Усі", ua: "Українські", intl: "Міжнародні", allKinds: "Усі типи",
-    updated: "Оновлено", mentions: "Згадки в новинах ПроМедіа", sources: "Джерела", facts: "Коротко", back: "← Усі медіабренди",
-    empty: "Нічого не знайдено.", count: n => `${n} ${plural(n, ["медіабренд", "медіабренди", "медіабрендів"])}`,
+    updated: "Оновлено", mentions: "Згадки в новинах ПроМедіа", sources: "Джерела", facts: "Коротко", back: "← Усі бренди",
+    empty: "Нічого не знайдено.", count: n => `${n} ${plural(n, ["бренд", "бренди", "брендів"])}`,
     mentionsCount: n => `${n} ${plural(n, ["згадка", "згадки", "згадок"])}`,
     note: "Досьє компілятивне: його складено з відкритих джерел, перелічених вище, і з матеріалів ПроМедіа.",
     fix: "Помітили неточність або хочете доповнити? Напишіть нам", logo: "Логотип", license: "ліцензія",
     country: "Країна", type: "Тип", website: "Сайт", bioLang: "", people: "Люди ПроМедіа", peopleLead: "Досьє на журналістів і медійників →",
-    showAll: n => `Показати всі ${n} ${plural(n, ["медіабренд", "медіабренди", "медіабрендів"])}`, moreMentions: n => `Ще ${n} ${plural(n, ["згадка", "згадки", "згадок"])}`
+    showAll: n => `Показати всі ${n} ${plural(n, ["бренд", "бренди", "брендів"])}`, moreMentions: n => `Ще ${n} ${plural(n, ["згадка", "згадки", "згадок"])}`
   },
   en: {
-    title: "Media brands", siteTitle: "Media brands — ProMedia",
-    lead: "Profiles of media brands from around the world that ProMedia has mentioned in its news: agencies, newspapers, TV channels, online outlets and investigative newsrooms, compiled from open sources.",
+    title: "Brands", siteTitle: "Brands — ProMedia",
+    lead: "Profiles of brands from around the world that ProMedia has mentioned in its news: agencies, newspapers, TV channels, online outlets, investigative newsrooms and organisations that work with media or run their own media projects, compiled from open sources.",
     search: "Search by name, country or type", all: "All", ua: "Ukrainian", intl: "International", allKinds: "All types",
-    updated: "Updated", mentions: "Mentioned in ProMedia News", sources: "Sources", facts: "At a glance", back: "← All media brands",
-    empty: "Nothing found.", count: n => `${n} ${n === 1 ? "media brand" : "media brands"}`,
+    updated: "Updated", mentions: "Mentioned in ProMedia News", sources: "Sources", facts: "At a glance", back: "← All brands",
+    empty: "Nothing found.", count: n => `${n} ${n === 1 ? "brand" : "brands"}`,
     mentionsCount: n => `${n} ${n === 1 ? "mention" : "mentions"}`,
     note: "This profile is compiled from the open sources listed above and from ProMedia materials.",
     fix: "Spotted an error or want to add something? Contact us", logo: "Logo", license: "licence",
     country: "Country", type: "Type", website: "Website", bioLang: "The full profile is currently available in Ukrainian.", people: "ProMedia People", peopleLead: "Profiles of journalists →",
-    showAll: n => `Show all ${n} media brands`, moreMentions: n => `${n} more ${n === 1 ? "mention" : "mentions"}`
+    showAll: n => `Show all ${n} brands`, moreMentions: n => `${n} more ${n === 1 ? "mention" : "mentions"}`
   },
   // Кримськотатарський інтерфейс: потрібна вичитка носієм мови.
   crh: {
-    title: "Mediya brendleri", siteTitle: "Mediya brendleri — ProMedia",
-    lead: "ProMedia haberlerinde añılğan dünya mediya brendleri aqqında dosyeler. Malümat açıq menbalardan toplandı.",
+    title: "Brendler", siteTitle: "Brendler — ProMedia",
+    lead: "ProMedia haberlerinde añılğan dünya brendleri aqqında dosyeler. Malümat açıq menbalardan toplandı.",
     search: "Adı, memleketi ya da tipi boyunca qıdıruv", all: "Episi", ua: "Ukrain", intl: "Halqara", allKinds: "Episi tipler",
-    updated: "Yañartıldı", mentions: "ProMedia haberlerinde", sources: "Menbalar", facts: "Qısqadan", back: "← Episi mediya brendleri",
-    empty: "Hiç bir şey tapılmadı.", count: n => `${n} mediya brendi`,
+    updated: "Yañartıldı", mentions: "ProMedia haberlerinde", sources: "Menbalar", facts: "Qısqadan", back: "← Episi brendler",
+    empty: "Hiç bir şey tapılmadı.", count: n => `${n} brend`,
     mentionsCount: n => `${n} añılma`,
     note: "Dosye yuqarıda kösterilgen açıq menbalardan ve ProMedia materiallarından toplandı.",
     fix: "Hata körseñiz ya da bir şey qoşmaq isteseñiz, bizge yazıñız", logo: "Logotip", license: "litsenziya",
     country: "Memleket", type: "Tip", website: "Sayt", bioLang: "Tam dosye şimdilik ukrain tilinde.", people: "ProMedia insanları", peopleLead: "Jurnalistler aqqında dosyeler →",
-    showAll: n => `Episi ${n} mediya brendini köster`, moreMentions: n => `Daa ${n} añılma`
+    showAll: n => `Episi ${n} brendni köster`, moreMentions: n => `Daa ${n} añılma`
   }
 };
 
@@ -453,7 +453,7 @@ export function supportBrands(brands, orgs) {
   const bySlug = new Map(brands.map(b => [b.slug, b]));
   return orgs.map(o => {
     const b = bySlug.get(o.brand);
-    if (!b) throw new Error(`support-orgs.json: організації ${o.brand} немає в Медіабрендах — спершу створіть досьє brands/data/${o.brand}.json`);
+    if (!b) throw new Error(`support-orgs.json: організації ${o.brand} немає в Брендах — спершу створіть досьє brands/data/${o.brand}.json`);
     if (!b.support?.uk) throw new Error(`${b.slug}: для довідника «Куди звернутися» потрібне поле support.uk`);
     const abbr = (b.name.uk.match(/\(([\p{Lu}\d-]{2,5})\)/u) || [])[1] || (b.aliases || []).find(a => /^[\p{Lu}\d]{2,5}$/u.test(a));
     return { slug: b.slug, mono: abbr || monogram(b.name.uk), name: b.name, type: b.type, support: b.support, website: b.website || null, url: `${SITE}/${b.slug}/` };
@@ -562,7 +562,7 @@ async function main() {
   writeFileSync(join(DIST, "api", "brands.json"), JSON.stringify(apiOut, null, 2));
   const urls = LANGS.flatMap(lang => [`${prefix(lang)}/`, ...brands.map(b => `${prefix(lang)}/${b.slug}/`)]);
   writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
-  writeFileSync(join(DIST, "404.html"), shell({ lang: "uk", title: "Сторінку не знайдено — Медіабренди ПроМедіа", description: "", path: "/", body: `<main class="pp-wrap pp-person"><p class="pp-back"><a href="/">${T.uk.back}</a></p><h1>Сторінку не знайдено</h1></main>` }));
+  writeFileSync(join(DIST, "404.html"), shell({ lang: "uk", title: "Сторінку не знайдено — Бренди ПроМедіа", description: "", path: "/", body: `<main class="pp-wrap pp-person"><p class="pp-back"><a href="/">${T.uk.back}</a></p><h1>Сторінку не знайдено</h1></main>` }));
   writeFileSync(join(DIST, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
   const total = [...mentions.values()].reduce((n, l) => n + l.length, 0);
   console.log(`Готово: ${brands.length} досьє, ${total} згадок → brands-site/dist`);
