@@ -41,7 +41,13 @@
     ],
     "check": [
       "Pyle"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Ernie_Pyle_cph.3b08817.jpg/500px-Ernie_Pyle_cph.3b08817.jpg",
+    "author": "Milton J. Pike",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ernie_Pyle_cph.3b08817.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -65,5 +71,9 @@
       "url": "https://news.promedia.report/article/prapor-zi-skatertyn-mify-voiennoi-zhurnalistyky-1914-1945-rokiv"
     }
   ],
-  "updated": "2026-11-18"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Ernie_Pyle",
+    "quote": "Ernest Taylor Pyle (August 3, 1900 – April 18, 1945) was an American journalist and war correspondent who is best known for his stories about ordinary American soldiers during World War II."
+  },
+  "updated": "2026-12-16"
 }

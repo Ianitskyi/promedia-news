@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://www.derstandard.at/consent/tcf/story/3000000234507/vorwuerfe-von-ex-vorstand-gegen-reporter-ohne-grenzen-praesident-fritz-hausjell",
+    "quote": "Aufdecker Michael Nikbakhsh berichtet in seinem Podcast Die Dunkelkammer über die Amtsführung von Kommunikationswissenschafter Fritz Hausjell als Präsident des gemeinnützigen Vereins Reporter ohne Grenzen Österreich, der sich für Pressefreiheit einsetzt."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Nikbakhsh_zIu2cjFP_400x400.jpg",
+    "author": "Schuellie",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikbakhsh_zIu2cjFP_400x400.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

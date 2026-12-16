@@ -43,5 +43,17 @@
       "url": "https://news.promedia.report/article/chomu-fanaty-teilor-svift-nakynulysia-na-vanity-fair"
     }
   ],
-  "updated": "2026-11-26"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Mark_Felt",
+    "quote": "For the film, see Mark Felt: The Man Who Brought Down the White House."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/FBI_photo_of_Mark_Felt.jpg/500px-FBI_photo_of_Mark_Felt.jpg",
+    "author": "Federal Bureau of Investigation",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:FBI_photo_of_Mark_Felt.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

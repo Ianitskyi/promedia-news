@@ -38,7 +38,13 @@
     "wiki": [],
     "check": [
       "Henry Livingston"
-    ]
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/66/Henry_Livingston_Jr.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Henry_Livingston_Jr.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -46,5 +52,9 @@
       "url": "https://www.britannica.com/topic/A-Visit-from-St-Nicholas"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Henry_Livingston_Jr.",
+    "quote": "Henry Livingston Jr. (October 13, 1748 – February 29, 1828) was an American poet, and has been proposed as being the uncredited author of the 1823 poem A Visit from St."
+  },
+  "updated": "2026-12-16"
 }

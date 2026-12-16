@@ -58,5 +58,17 @@
       "url": "https://meduza.io/feature/2024/11/04/prezident-moldovy-mayya-sandu-pereizbralas-na-vtoroy-srok-pobedu-ey-prinesli-golosa-diaspory"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Alexandr_Stoianoglo",
+    "quote": "Alexandr Stoianoglo (also Alexandru; Gagauz: Aleksandr Stoyanoglu; born 3 June 1967) is a Moldovan politician and former prosecutor."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Alexandr_STOIANOGLO%2C_Frac%C8%9Biunea_parlamentar%C4%83_%E2%80%9EAlternativa%E2%80%9D.jpg/500px-Alexandr_STOIANOGLO%2C_Frac%C8%9Biunea_parlamentar%C4%83_%E2%80%9EAlternativa%E2%80%9D.jpg",
+    "author": "Parlamentul Republicii Moldova | Pagina oficială",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexandr_STOIANOGLO,_Frac%C8%9Biunea_parlamentar%C4%83_%E2%80%9EAlternativa%E2%80%9D.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

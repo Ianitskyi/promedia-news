@@ -49,5 +49,17 @@
       "url": "https://news.promedia.report/article/chomu-bob-vudvord-zaklykav-dzheffa-bezosa-prodaty-the-washington-post"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/A._G._Sulzberger",
+    "quote": "Arthur Gregg Sulzberger (born August 5, 1980) is an American journalist, chairman of the New York Times Company, and publisher of its flagship newspaper, The New York Times."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d8/Interview_Arthur_Gregg_Sulzberger_and_Michel_Temer_-_Davos_-_24012018-_crop.jpg/500px-Interview_Arthur_Gregg_Sulzberger_and_Michel_Temer_-_Davos_-_24012018-_crop.jpg",
+    "author": "Beto Barata/PR",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Interview_Arthur_Gregg_Sulzberger_and_Michel_Temer_-_Davos_-_24012018-_crop.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

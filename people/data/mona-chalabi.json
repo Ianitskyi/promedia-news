@@ -49,5 +49,17 @@
       "url": "https://www.fastcompany.com/91651614/the-nyc-mayors-office-just-named-its-first-ever-artist-in-residence-mona-chalabi"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://www.nyc.gov/mayors-office/news/2026/12/mona-chalabi-named-first-ever-nyc-public-artist-in-residence-at-",
+    "quote": "Mona Chalabi Named First-Ever NYC Public Artist-in-Residence at the Mayor’s Office - NYC Mayor's Office"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Mona_Chalabi%2C_2013_%28cropped%29.jpg/500px-Mona_Chalabi%2C_2013_%28cropped%29.jpg",
+    "author": "FH JOANNEUM Journalismus und PR",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mona_Chalabi,_2013_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

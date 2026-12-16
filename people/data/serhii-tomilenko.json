@@ -40,7 +40,13 @@
       "НСЖУ",
       "журналіст",
       "спілк"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/%D0%A2%D0%BE%D0%BC%D1%96%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_-_16037948.jpg/500px-%D0%A2%D0%BE%D0%BC%D1%96%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_-_16037948.jpg",
+    "author": "Микола Василечко",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%A2%D0%BE%D0%BC%D1%96%D0%BB%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A1%D0%B5%D1%80%D0%B3%D1%96%D0%B9_%D0%90%D0%BD%D1%82%D0%BE%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_-_16037948.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -56,7 +62,11 @@
       "url": "https://news.promedia.report/article/panakhyda-za-heorhiiem-gongadze-ta-vsima-zahyblymy-mediinykamy"
     }
   ],
-  "updated": "2026-11-17",
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Sergiy_Tomilenko",
+    "quote": "Sergiy Antonovych Tomilenko (Ukrainian: Сергій Антонович Томіленко; born 18 March 1976) is a Ukrainian journalist and media manager."
+  },
+  "updated": "2026-12-16",
   "aliases": [],
   "kind": "journalist"
 }

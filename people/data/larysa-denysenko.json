@@ -41,5 +41,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/news-pavlyuk-denysenko-pen-vyyshly/33362689.html",
+    "quote": "Ілларіон Павлюк та Лариса Денисенко вийшли з ПЕН-клубу через рішення щодо Юрія Винничука"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Larysa_Denysenko-26_05_23_02.jpg/500px-Larysa_Denysenko-26_05_23_02.jpg",
+    "author": "Ангеліна Маменко",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Larysa_Denysenko-26_05_23_02.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

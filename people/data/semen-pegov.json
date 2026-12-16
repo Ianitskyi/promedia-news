@@ -39,5 +39,17 @@
       "url": "https://meduza.io/en/feature/2026/12/03/meduza-traces-a-fake-macron-burnham-transcript-about-blockading-kaliningrad-to-kremlin-linked-consultants-a-source-says-it-was-meant-to-sideline-europe-in-ukraine-peace-talks"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Semyon_Pegov",
+    "quote": "Semyon Vladimirovich Pegov (Russian: Семён Владимирович Пегов; born 9 September 1985) is a Russian military blogger and propagandist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Semen_Pegov_%282022%29.jpg/500px-Semen_Pegov_%282022%29.jpg",
+    "author": "Пресс-служба Президента России / ТАСС (Валерий Шарифулин)",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Semen_Pegov_(2022).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

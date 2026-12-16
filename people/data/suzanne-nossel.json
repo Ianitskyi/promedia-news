@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://www.publishersweekly.com/pw/print/20241104/96383-suzanne-nossel-departs-pen-america.html",
+    "quote": "Suzanne Nossel Departs PEN America"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Nossel.JPG/500px-Nossel.JPG",
+    "author": "Emma.connolly5",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nossel.JPG",
+    "sourceName": "Вікісховище"
+  }
 }

@@ -57,6 +57,14 @@
       "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
     }
   ],
-  "updated": "2026-12-13",
-  "kind": "journalist"
+  "updated": "2026-12-16",
+  "kind": "journalist",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Michael.shchur.jpg/500px-Michael.shchur.jpg",
+    "author": "Michael Shchur",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael.shchur.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

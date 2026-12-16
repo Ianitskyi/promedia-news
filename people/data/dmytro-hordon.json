@@ -50,5 +50,17 @@
       "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://uk.wikipedia.org/wiki/%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D0%BD_%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%BE_%D0%86%D0%BB%D0%BB%D1%96%D1%87",
+    "quote": "Дмитро́ Іллі́ч Гордо́н (нар. 21 жовтня 1967, Київ, Українська РСР, СРСР) — український журналіст, телеведучий, редактор газети «Бульвар Гордона» (1995—2019), засновник інтернет-видання «Гордон», власник двох «Золотих кнопок YouTube» за кількість підписників на його YouTube-каналах «Дмитрий Гордон» і «В гостях у Гордона», що перевищує 2 мільйони."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D0%BD_%28cropped%29.jpg/500px-%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D0%BD_%28cropped%29.jpg",
+    "author": "Dmitry Neymyrok",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%BC%D0%B8%D1%82%D1%80%D0%B8%D0%B9_%D0%93%D0%BE%D1%80%D0%B4%D0%BE%D0%BD_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

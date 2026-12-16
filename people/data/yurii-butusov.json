@@ -38,7 +38,13 @@
     "wiki": [],
     "check": [
       "Butusov"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/YuriyButusov.jpg/500px-YuriyButusov.jpg",
+    "author": "Mykola Swarnyk",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:YuriyButusov.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -58,7 +64,7 @@
       "url": "https://www.radiosvoboda.org/a/news-shufrych-pobyttya/31710737.html"
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "nameEvidence": {
     "url": "https://suspilne.media/1023493-zurnalist-urij-butusov-mobilizuvavsa-do-nacgvardii/",
     "quote": "Журналіст Юрій Бутусов мобілізувався до Нацгвардії"

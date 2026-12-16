@@ -45,7 +45,13 @@
   "wiki": [],
   "check": [
    "Yaroslav Zhelezniak"
-  ]
+  ],
+  "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/%D0%9D%D0%94%D0%A3_9_%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D0%BA_%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2_%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+  "author": "Верховна Рада України",
+  "license": "Attribution",
+  "licenseUrl": "",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%94%D0%A3_9_%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D0%BA_%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2_%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87.jpg",
+  "sourceName": "Вікісховище"
  },
  "sources": [
   {
@@ -65,5 +71,9 @@
    "url": "https://news.promedia.report/article/ymovirni-vlasnyky-trokh-telehram-kanaliv-u-zapasi-sbu"
   }
  ],
- "updated": "2026-11-26"
+ "nameEvidence": {
+  "url": "https://uk.wikipedia.org/wiki/%D0%96%D0%B5%D0%BB%D0%B5%D0%B7%D0%BD%D1%8F%D0%BA_%D0%AF%D1%80%D0%BE%D1%81%D0%BB%D0%B0%D0%B2_%D0%86%D0%B2%D0%B0%D0%BD%D0%BE%D0%B2%D0%B8%D1%87",
+  "quote": "Ярослав Іванович Железняк (нар. 20 жовтня 1989, місто Маріуполь Донецької області) — український політик, фахівець з комунікацій та взаємодії з урядом."
+ },
+ "updated": "2026-12-16"
 }

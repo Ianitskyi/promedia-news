@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://rfom.osce.org/node/582373",
+    "quote": "OSCE Representative on Freedom of the Media (RFoM), Jan Braathu, delivering his first report to the OSCE Permanent Council, 10 April 2025."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Jan_Braathu.jpg/500px-Jan_Braathu.jpg",
+    "author": "Arianit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jan_Braathu.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

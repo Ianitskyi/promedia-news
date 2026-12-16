@@ -34,7 +34,13 @@
     "wiki": [],
     "check": [
       "Brittin"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Matt_Brittin%2C_2018_%28cropped%29.jpg/500px-Matt_Brittin%2C_2018_%28cropped%29.jpg",
+    "author": "Web Summit (photo by Stephen McCarthy)",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Matt_Brittin,_2018_(cropped).jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -42,5 +48,9 @@
       "url": "https://www.thestar.com.my/tech/tech-news/2026/12/04/us-warns-britain-not-to-extend-bbc-tv-licence-to-streaming-users"
     }
   ],
-  "updated": "2026-12-06"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Matt_Brittin",
+    "quote": "Matthew John Brittin (born 1 September 1968)  is director-general of the BBC."
+  },
+  "updated": "2026-12-16"
 }

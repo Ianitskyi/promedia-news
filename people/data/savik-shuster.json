@@ -38,7 +38,13 @@
     "wiki": [],
     "check": [
       "Shuster"
-    ]
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/15/Shuster.jpg",
+    "author": "Телеканал «Інтер»",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Shuster.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -54,7 +60,7 @@
       "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "nameEvidence": {
     "url": "https://lb.ua/file/person/2161_shuster_savik_mihaylovich.html",
     "quote": "З 1988 року Савік Шустер був співробітником Радіо Свобода у Мюнхені"
