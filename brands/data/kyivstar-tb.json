@@ -1,0 +1,61 @@
+{
+  "slug": "kyivstar-tb",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Київстар ТБ",
+    "en": "Kyivstar TV"
+  },
+  "sort": {
+    "uk": "Київстар ТБ",
+    "en": "Kyivstar TV"
+  },
+  "aliases": [
+    "Kyivstar TV"
+  ],
+  "match": [
+    "Київстар ТБ",
+    "Kyivstar TV"
+  ],
+  "type": {
+    "uk": "українська платформа онлайн-телебачення",
+    "en": "Ukrainian online TV platform"
+  },
+  "summary": {
+    "uk": "Платформа кіно й телебачення, спільний проєкт мобільного оператора «Київстар» і медіагрупи «1+1 media». Працює з грудня 2019 року.",
+    "en": "Film and TV platform, a joint project of mobile operator Kyivstar and the 1+1 media group. Launched in December 2019."
+  },
+  "bio": {
+    "uk": "Київстар ТБ запустили в грудні 2019 року як спільний проєкт мобільного оператора «Київстар» і медіагрупи «1+1 media». Платформа об'єднала телеканали й відеотеку фільмів і серіалів і доступна абонентам будь-якого оператора.\n\nНа п'ятиріччя платформи в 2024 році Київстар ТБ заявив, що став другою стримінговою платформою в Україні. З 1 січня 2025 року платформа ексклюзивно показує канал Setanta Sports Premium, а з 1 січня 2027 року за ексклюзивною субліцензією отримує всі права Setanta Sports в Україні."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "грудень 2019"
+    ],
+    [
+      "Власники проєкту",
+      "«Київстар» і «1+1 media»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Інтерфакс-Україна: «Київстар ТБ» вийшов на 2-ге місце серед ОТТ-платформ",
+      "url": "https://interfax.com.ua/news/telecom/1033926.html"
+    },
+    {
+      "title": "Інтерфакс-Україна: запуск платформи «Київстар ТБ»",
+      "url": "https://interfax.com.ua/news/telecom/629801.html"
+    },
+    {
+      "title": "1+1 media: Київстар ТБ — ексклюзивний транслятор Setanta Sports Premium",
+      "url": "https://media.1plus1.ua/en/news/platforma-kino-ta-telebacennia-kiyivstar-tb-jedina-v-ukrayini-transliuvatime-novii-sportivnii-kanal-setanta-sports-premium"
+    },
+    {
+      "title": "Setanta Sports іде з України, її трансляції перейдуть до Київстар ТБ",
+      "url": "https://news.promedia.report/article/setanta-sports-prypyniaie-movlennia-v-ukraini"
+    }
+  ],
+  "updated": "2026-12-16"
+}

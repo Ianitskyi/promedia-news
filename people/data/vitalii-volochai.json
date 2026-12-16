@@ -1,0 +1,65 @@
+{
+ "slug": "vitalii-volochai",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Віталій Волочай",
+  "en": "Vitalii Volochai"
+ },
+ "sort": {
+  "uk": "Волочай Віталій",
+  "en": "Volochai Vitalii"
+ },
+ "aliases": [
+  "V1lat"
+ ],
+ "role": {
+  "uk": "спортивний і кіберспортивний коментатор, співзасновник Maincast",
+  "en": "sports and esports commentator, co-founder of Maincast"
+ },
+ "summary": {
+  "uk": "Український коментатор кіберспорту й спорту, відомий під ніком V1lat, співзасновник медіакомпанії Maincast.",
+  "en": "Ukrainian esports and sports commentator known as V1lat, co-founder of the media company Maincast."
+ },
+ "bio": {
+  "uk": "Віталій Волочай (V1lat) — коментатор кіберспорту й спорту і співзасновник української медіакомпанії Maincast. Після 2022 року Maincast зосередилася на українськомовних трансляціях і в листопаді 2024 року запустила телеканали Maincast Sport і Maincast.\n\nУ грудні 2026 року у своєму телеграм-каналі пояснив, що з закриттям Setanta Sports в Україні її телеканали зникнуть і з MEGOGO, і з кабельних мереж."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Maincast"
+  ],
+  [
+   "Нік",
+   "V1lat"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Forbes Україна: Maincast запускає два канали",
+   "url": "https://forbes.ua/news/kibersportivna-kompaniya-maincast-maksima-krippi-zapuskae-dva-kanali-dlya-ott-platform-ta-kabelnikh-operatoriv-13112024-24784"
+  },
+  {
+   "title": "Forbes Україна: кіберспортивний транслятор Maincast",
+   "url": "https://forbes.ua/innovations/kibersportivniy-translyator-maincast-stav-monopolistom-za-voenniy-rik-yak-yomu-dopomig-telemarafon-i-maks-krippa-27032023-12630"
+  },
+  {
+   "title": "dev.ua: V1lat розповів про бізнес-відносини з власником NAVI",
+   "url": "https://dev.ua/news/maks-krippa-ne-dosyt-publichna-liudyna-i-mene-tse-dyvuie-v1lat-rozpoviv-pro-biznes-vidnosyny-z-vlasnykom-navi"
+  },
+  {
+   "title": "Віталій Волочай у Telegram про Setanta Sports",
+   "url": "https://t.me/v1latsports/10931"
+  },
+  {
+   "title": "Setanta Sports іде з України, її трансляції перейдуть до Київстар ТБ",
+   "url": "https://news.promedia.report/article/setanta-sports-prypyniaie-movlennia-v-ukraini"
+  }
+ ],
+ "updated": "2026-12-16",
+ "nameEvidence": {
+  "url": "https://forbes.ua/news/kibersportivna-kompaniya-maincast-maksima-krippi-zapuskae-dva-kanali-dlya-ott-platform-ta-kabelnikh-operatoriv-13112024-24784",
+  "quote": "Запуск каналів запланований на 30 листопада 2024 року, сказав в інтерв`ю «Детектор медіа» співзасновник Maincast Віталій Волочай."
+ }
+}

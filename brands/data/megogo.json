@@ -1,0 +1,62 @@
+{
+  "slug": "megogo",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "MEGOGO",
+    "en": "MEGOGO"
+  },
+  "sort": {
+    "uk": "MEGOGO",
+    "en": "MEGOGO"
+  },
+  "aliases": [
+    "Megogo"
+  ],
+  "match": [
+    "MEGOGO",
+    "Megogo"
+  ],
+  "type": {
+    "uk": "український стримінговий сервіс",
+    "en": "Ukrainian streaming service"
+  },
+  "summary": {
+    "uk": "Український медіасервіс із фільмами, серіалами, телеканалами й спортивними трансляціями. Заснований у Києві 2011 року.",
+    "en": "Ukrainian media service with films, series, TV channels and sports broadcasts. Founded in Kyiv in 2011."
+  },
+  "bio": {
+    "uk": "MEGOGO запустився в Києві 22 листопада 2011 року. Засновник і генеральний директор — Володимир Боровик. У медіатеці сервісу телеканали, фільми, серіали, мультфільми, аудіокниги й подкасти, а також спортивні трансляції.\n\nУ лютому 2023 року MEGOGO вийшов на польський ринок; за даними Forbes Україна, сервіс працює в 14 країнах. У 2023 році MEGOGO підтвердив, що серед інвесторів проєкту є Степан Черновецький."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "22 листопада 2011, Київ"
+    ],
+    [
+      "Засновник",
+      "Володимир Боровик"
+    ]
+  ],
+  "website": "https://megogo.net",
+  "sources": [
+    {
+      "title": "Інтерфакс-Україна про MEGOGO",
+      "url": "https://interfax.com.ua/news/telecom/1046050.html"
+    },
+    {
+      "title": "DOU: Megogo планує розвиватися в Польщі",
+      "url": "https://dou.ua/lenta/news/plans-megogo-in-poland/"
+    },
+    {
+      "title": "Forbes Україна: Megogo підтвердив, що Степан Черновецький є інвестором проєкту",
+      "url": "https://forbes.ua/news/striming-servis-megogo-pidtverdiv-shcho-stepan-chernovetskiy-e-investorom-proektu-01082023-15168"
+    },
+    {
+      "title": "Setanta Sports іде з України, її трансляції перейдуть до Київстар ТБ",
+      "url": "https://news.promedia.report/article/setanta-sports-prypyniaie-movlennia-v-ukraini"
+    }
+  ],
+  "updated": "2026-12-16"
+}

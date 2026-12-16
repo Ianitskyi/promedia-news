@@ -852,6 +852,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "kyivstar-tb",
+    "tag": "Київстар ТБ",
+    "aliases": [
+      "Kyivstar TV"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Київстар ТБ",
+      "en": "Kyivstar TV"
+    },
+    "type": {
+      "uk": "українська платформа онлайн-телебачення",
+      "en": "Ukrainian online TV platform"
+    },
+    "summary": {
+      "uk": "Платформа кіно й телебачення, спільний проєкт мобільного оператора «Київстар» і медіагрупи «1+1 media». Працює з грудня 2019 року.",
+      "en": "Film and TV platform, a joint project of mobile operator Kyivstar and the 1+1 media group. Launched in December 2019."
+    }
+  },
+  {
     "slug": "kloop",
     "tag": "Клооп",
     "aliases": [
@@ -4657,6 +4679,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "maincast",
+    "tag": "Maincast",
+    "aliases": [
+      "Maincast Sport"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Maincast",
+      "en": "Maincast"
+    },
+    "type": {
+      "uk": "українська медіакомпанія кіберспортивних і спортивних трансляцій",
+      "en": "Ukrainian esports and sports broadcasting company"
+    },
+    "summary": {
+      "uk": "Українська медіакомпанія, що виробляє й транслює кіберспортивний і спортивний контент: OTT-платформа Maincast.tv, телеканали й канали на Twitch і YouTube.",
+      "en": "Ukrainian media company producing and broadcasting esports and sports content: the Maincast.tv OTT platform, TV channels and Twitch and YouTube channels."
+    }
+  },
+  {
     "slug": "malaysiakini",
     "tag": "Malaysiakini",
     "aliases": [],
@@ -4779,6 +4823,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Онлайн-платформа трансляцій класичної музики; за даними AFP, належить LVMH.",
       "en": "Online streaming platform for classical music; according to AFP, owned by LVMH."
+    }
+  },
+  {
+    "slug": "megogo",
+    "tag": "MEGOGO",
+    "aliases": [
+      "Megogo"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "MEGOGO",
+      "en": "MEGOGO"
+    },
+    "type": {
+      "uk": "український стримінговий сервіс",
+      "en": "Ukrainian streaming service"
+    },
+    "summary": {
+      "uk": "Український медіасервіс із фільмами, серіалами, телеканалами й спортивними трансляціями. Заснований у Києві 2011 року.",
+      "en": "Ukrainian media service with films, series, TV channels and sports broadcasts. Founded in Kyiv in 2011."
     }
   },
   {
@@ -5846,6 +5912,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Новинне медіа, яке 2022 року заснували колишній медіаоглядач The New York Times Бен Сміт і колишній CEO Bloomberg Media Джастін Сміт.",
       "en": "News outlet launched in 2022 by former New York Times media columnist Ben Smith and former Bloomberg Media CEO Justin Smith."
+    }
+  },
+  {
+    "slug": "setanta-sports",
+    "tag": "Setanta Sports",
+    "aliases": [
+      "Сетанта"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "Setanta Sports",
+      "en": "Setanta Sports"
+    },
+    "type": {
+      "uk": "спортивний телемовник і стримінговий сервіс",
+      "en": "sports broadcaster and streaming service"
+    },
+    "summary": {
+      "uk": "Спортивний мовник, заснований в Ірландії й нині підконтрольний грузинській Adjara Group. В Україні працював з 2019 року до 31 грудня 2026 року.",
+      "en": "Sports broadcaster founded in Ireland and now controlled by Georgia's Adjara Group. Operated in Ukraine from 2019 until 31 December 2026."
     }
   },
   {

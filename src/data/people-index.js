@@ -1020,6 +1020,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bacha-malazoniia",
+    "tag": "Бача Малазонія",
+    "aliases": [],
+    "name": {
+      "uk": "Бача Малазонія",
+      "en": "Bacha Malazonia"
+    },
+    "role": {
+      "uk": "генеральний директор Setanta Sports",
+      "en": "CEO of Setanta Sports"
+    },
+    "summary": {
+      "uk": "Генеральний директор спортивного мовника Setanta Sports, який 31 грудня 2026 року припиняє роботу в Україні.",
+      "en": "CEO of the sports broadcaster Setanta Sports, which ends its operations in Ukraine on 31 December 2026."
+    }
+  },
+  {
     "slug": "bela-bajaria",
     "tag": "Бела Баджарія",
     "aliases": [],
@@ -1773,6 +1790,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "До політики — воєнний кореспондент; 1899 року втік із бурського полону, працюючи на The Morning Post.",
       "en": "Before politics a war correspondent; escaped Boer captivity in 1899 while reporting for The Morning Post."
+    }
+  },
+  {
+    "slug": "vitalii-volochai",
+    "tag": "Віталій Волочай",
+    "aliases": [
+      "V1lat"
+    ],
+    "name": {
+      "uk": "Віталій Волочай",
+      "en": "Vitalii Volochai"
+    },
+    "role": {
+      "uk": "спортивний і кіберспортивний коментатор, співзасновник Maincast",
+      "en": "sports and esports commentator, co-founder of Maincast"
+    },
+    "summary": {
+      "uk": "Український коментатор кіберспорту й спорту, відомий під ніком V1lat, співзасновник медіакомпанії Maincast.",
+      "en": "Ukrainian esports and sports commentator known as V1lat, co-founder of the media company Maincast."
     }
   },
   {
