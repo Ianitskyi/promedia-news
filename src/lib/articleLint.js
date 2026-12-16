@@ -21,7 +21,7 @@ import { AUTO_RULES } from "../data/auto-rules.js";
 export const LEAD_MAX_WORDS = 30;
 
 // Правила, які lintExceptions не вимикає.
-export const NON_EXEMPTABLE = new Set(["cover-missing", "photo-caption"]);
+export const NON_EXEMPTABLE = new Set(["cover-missing"]);
 
 export const RULES = {
   "excerpt": "Немає ліду для картки (excerpt)",
@@ -311,7 +311,9 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
   const valid = new Map();
   for (const ex of exceptions) {
     const rule = String(ex?.rule || "");
-    if (NON_EXEMPTABLE.has(rule)) { issues.push({ rule: "lint-exception", level: "warning", message: `Правило «${rule}» не можна вимкнути винятком`, fragment: "" }); continue; }
+    // Без обкладинки виняток для підпису фото теж не діє (16.12.2026, новина про MDIF).
+    const noCover = !a.cover?.url && !a.cover?.remoteUrl && !a.cover?.commonsFile;
+    if (NON_EXEMPTABLE.has(rule) || (rule === "photo-caption" && noCover)) { issues.push({ rule: "lint-exception", level: "warning", message: `Правило «${rule}» не можна вимкнути винятком`, fragment: "" }); continue; }
     const why = String(ex?.why || "").trim();
     if (!RULES[rule]) issues.push({ rule: "lint-exception", level: "warning", message: `Невідоме правило у lintExceptions: «${rule}»`, fragment: "" });
     else if (!why) issues.push({ rule: "lint-exception", level: "warning", message: `Виняток «${rule}» без обґрунтування (why) не діє`, fragment: "" });
