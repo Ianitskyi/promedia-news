@@ -1,0 +1,25 @@
+{
+  "slug": "youtube-premium-nove-ikonky-cherha-na-televizori",
+  "title": "YouTube дав передплатникам Premium власні іконки й чергу на телевізорі",
+  "excerpt": "Передплатники YouTube Premium отримують шість нових функцій: іконки застосунку, чергу на телевізорі, до восьми стрічок і ШІ-помічника Ask Music.",
+  "bodyMd": "YouTube почав розгортати для передплатників Premium шість нових функцій: власні іконки застосунку, чергу на телевізорі, більше персоналізованих стрічок і ШІ-помічника в YouTube Music.\n\nПро це компанія написала в [дописі на сторінці спільноти YouTube](https://support.google.com/youtube/thread/481533711/new-youtube-premium-features-more-control-and-new-ways-to-watch-across-your-devices). Функції з'являтимуться в передплатників у всьому світі поступово.\n\nYouTube Premium — платна підписка на відеосервіс Google: вона прибирає рекламу, дає змогу дивитися відео у фоновому режимі й завантажувати їх для перегляду без інтернету. Нові можливості, за словами компанії, мають дати передплатникам більше контролю над тим, що й де вони дивляться. В окремих країнах і на окремих пристроях вони можуть запрацювати пізніше.\n\nЩо змінюється:\n\n- **Іконки застосунку.** На Android та iOS передплатники можуть замінити стандартну іконку YouTube на головному екрані смартфона однією з ексклюзивних. Серед них, як [пише](https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/) 9to5Google, — іконка з телевізором зі старого застосунку YouTube для iPhone і логотип 2010-х років. Розгортання іконок 10 грудня анонсував у X генеральний директор YouTube **Ніл Мохан**.\n- **Черга на телевізорі.** Додавати відео в чергу відтворення тепер можна й у застосунку YouTube для телевізорів — раніше ця функція працювала на Android та iOS.\n- **Режим «У дорозі» (On-the-go)** після запуску на Android став доступним і на iOS. Це спрощене керування відтворенням для тих, хто слухає подкасти й розмовні відео в русі.\n- **Персоналізовані стрічки (Custom Feeds).** Передплатники Premium можуть створити до восьми власних стрічок рекомендацій, користувачі без підписки — до трьох. Функція запускається на Android, iOS і у вебверсії.\n- **Автоматична швидкість (Auto speed)**, яка сама прискорює відтворення на повільних фрагментах, тепер підтримує більше мов. Які саме, компанія не уточнила.\n- **Ask Music.** У застосунку YouTube Music передплатники YouTube Premium і Music Premium — там, де сервіс доступний, — отримали {{Ask Music::ШІ-помічник, з яким можна розмовляти звичайною мовою, текстом чи голосом}}. Він складає мікси й плейлисти за описом, допомагає знаходити нових виконавців і подкасти та розповідає про улюблені треки.\n\nДля медіа й авторів подкастів ці зміни важливі тим, що YouTube дедалі більше конкурує зі Spotify та іншими аудіосервісами саме за слухачів подкастів. Ще в травні компанія [повідомляла](https://blog.youtube/news-and-events/new-youtube-premium-features-podcast-fans/), що в квітні 2026 року передплатники Premium ==переглянули понад 800 мільйонів годин подкастів==. Режим «У дорозі» й автоматичну швидкість тоді запускали саме як функції для подкастів.\n\n---\n\n*За матеріалами [YouTube](https://support.google.com/youtube/thread/481533711/new-youtube-premium-features-more-control-and-new-ways-to-watch-across-your-devices), [«Детектора медіа»](https://ms.detector.media/sotsmerezhi/post/39794/2026-12-16-yutub-zapustyv-nyzku-novykh-funktsiy-dlya-premium-pidpysnykiv/) та [9to5Google](https://9to5google.com/2026/12/10/youtube-premium-app-icons-rolling-out/).*\n\n*Ілюстративне фото. Фото: Christian Wiediger / Unsplash.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "YouTube",
+    "платформи",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "remoteUrl": "https://images.unsplash.com/photo-1548328928-34db1c5fcc1f?fm=jpg&q=80&w=1600&fit=crop",
+    "sourceUrl": "https://unsplash.com/photos/a-close-up-of-a-cell-phone-with-a-youtube-logo-on-it-usWE9pOuTfE",
+    "licence": "Unsplash License",
+    "alt": "Смартфон із логотипом YouTube на екрані",
+    "caption": {
+      "uk": "Ілюстративне фото. Фото: Christian Wiediger / Unsplash."
+    }
+  },
+  "relatedMediaIds": [],
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "cardStyle": "image"
+}
