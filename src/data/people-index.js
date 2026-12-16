@@ -1473,6 +1473,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valentyna-samar",
+    "tag": "Валентина Самар",
+    "aliases": [],
+    "name": {
+      "uk": "Валентина Самар",
+      "en": "Valentyna Samar"
+    },
+    "role": {
+      "uk": "засновниця й головна редакторка Центру журналістських розслідувань",
+      "en": "Founder and editor-in-chief of the Center for Journalistic Investigations"
+    },
+    "summary": {
+      "uk": "Журналістка-розслідувачка, яка спеціалізується на темах російської окупації Криму, колабораціонізму та воєнних злочинів Росії.",
+      "en": "Investigative journalist specialising in Russia's occupation of Crimea, collaborationism and Russian war crimes."
+    }
+  },
+  {
     "slug": "valentyna-troian",
     "tag": "Валентина Троян",
     "aliases": [],
