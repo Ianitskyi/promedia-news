@@ -41,8 +41,15 @@ if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].include
   process.exit(1);
 }
 
+import { writeReport } from "./learn.mjs";
 const git = (...a) => execFileSync("git", a, { encoding: "utf8" }).trim();
+// Навчання на помилках (16.12.2026): результат перевірки одразу оновлює learning/LESSONS.md.
+const withLessons = files => {
+  if (!files.some(f => f.startsWith("reviews/results/"))) return files;
+  try { writeReport(); return [...files, "learning/LESSONS.md"]; } catch (e) { console.error("LESSONS.md не оновлено:", e.message); return files; }
+};
 const commitPush = (msg, files) => {
+  files = withLessons(files);
   git("add", ...files);
   if (!git("status", "--porcelain", "--", ...files)) return;
   git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit",

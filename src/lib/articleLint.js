@@ -16,6 +16,7 @@
 import { isOpportunity, resolveDeadline, titleHasDeadline, expectedTitleSuffix } from "./opportunities.js";
 import { hasTagTranslation } from "./render.js";
 import { PEOPLE } from "../data/people-index.js";
+import { AUTO_RULES } from "../data/auto-rules.js";
 
 export const LEAD_MAX_WORDS = 30;
 
@@ -45,6 +46,24 @@ export const RULES = {
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
+// Правила, яких система навчилася сама (src/data/auto-rules.js, 16.12.2026).
+for (const r of AUTO_RULES) if (!RULES[r.id]) RULES[r.id] = r.message;
+
+// Текст у «…» і "…" замінюємо пробілами (позиції зберігаються) — там можуть бути назви й цитати.
+const blankQuoted = t => t.replace(/«[^«»\n]*»|"[^"\n]*"|“[^”\n]*”/g, m => " ".repeat(m.length));
+const stripLinks = t => String(t || "").replace(/\]\([^)]*\)/g, m => " ".repeat(m.length)).replace(/https?:\/\/\S+/g, m => " ".repeat(m.length));
+
+// Повертає перший збіг правила в новині: {field, index, match, text} або null.
+export function autoRuleMatch(rule, a) {
+  const re = new RegExp(rule.pattern, rule.flags || "");
+  for (const field of rule.fields || []) {
+    const text = stripLinks(a[field]);
+    const hay = rule.skipQuoted ? blankQuoted(text) : text;
+    const m = re.exec(hay);
+    if (m) return { field, index: m.index, match: m[0], text };
+  }
+  return null;
+}
 
 const OWN_COVER = /^власне (фото|зображення) promedia$/i;
 
@@ -243,6 +262,12 @@ export function lintArticle(a, { file = "" } = {}) {
         || ((u.pathname === "/" || u.pathname === "") && !u.search);
       if (generic) add("cover-source", "warning", c.sourceUrl);
     } catch { /* некоректну адресу ловить cover-licence */ }
+  }
+
+  // Правила, яких система навчилася сама.
+  for (const r of AUTO_RULES) {
+    const m = autoRuleMatch(r, a);
+    if (m) add(r.id, r.level === "error" ? "error" : "warning", snippet(m.text, m.index, m.match.length), m.field);
   }
 
   // Винятки з обґрунтуванням.

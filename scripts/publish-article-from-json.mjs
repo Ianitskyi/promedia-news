@@ -109,7 +109,9 @@ async function commonsInfo(file, width, fallbackAuthor) {
   let author = stripHtml(meta.Artist?.value);
   if (!author && fallbackAuthor && /^Public domain/i.test(licence)) author = fallbackAuthor;
   if (!author) throw Error('Commons file has no author: ' + file);
-  if (!/^(CC BY|CC0|Public domain)/i.test(licence) || /NC|ND/.test(licence)) {
+  // KOGL Type 1 (Корея, лише зазначення джерела, як CC BY) — дозволено з 16.12.2026: скрипт відхиляв
+  // фото з KTV-новини, і його доводилося завантажувати копією вручну (03.12.2026).
+  if (!/^(CC BY|CC0|Public domain|KOGL Type 1\b)/i.test(licence) || /NC|ND/.test(licence)) {
     throw Error(`Licence "${licence}" is not allowed for ${file}`);
   }
   return {author, licence, licenceUrl, thumb: info.thumburl || info.url, mime: info.mime, page: info.descriptionurl};
@@ -562,6 +564,14 @@ for (const f of files) {
           ? [`'$.${k}', json(${q(JSON.stringify({x: Number(p.x), y: Number(p.y)}))})`] : [];
       });
       if (sets.length) focusSql = `json_set(json_remove(CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END, '$.og'), ${sets.join(', ')})`;
+    }
+    // Підпис обкладинки без заміни фото (16.12.2026; випадок Імаї 12.12: «Фото: надане Нодзомі Імаї»
+    // не дійшло до картки, бо підпис оновлювався лише разом із новим фото). Кожна ревізія тепер
+    // записує cover.caption у cover_crop_data, якщо в підписі немає незаповнених ⟦…⟧.
+    const captionReady = a.cover?.caption && !/⟦[^⟧]+⟧/.test(JSON.stringify(a.cover.caption));
+    if (!newCover && captionReady) {
+      const base = focusSql || `CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END`;
+      focusSql = `json_set(${base}, '$.caption', json(${q(JSON.stringify(a.cover.caption))}))`;
     }
     // Editing a published article never moves it to the top: the order follows the first
     // publication date. It becomes the lead story again only when the editor asks for it,

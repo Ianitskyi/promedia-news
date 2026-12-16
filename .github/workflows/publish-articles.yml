@@ -10,9 +10,11 @@ on:
       - 'content/related-media.json'
       - 'content/article-flags.json'
       - 'scripts/publish-article-from-json.mjs'
+      - 'scripts/schedule-check.mjs'
       - 'src/lib/pinning.js'
       - 'src/lib/approval.js'
       - 'src/lib/articleLint.js'
+      - 'src/data/auto-rules.js'
       - 'approvals/**'
       - '.github/workflows/publish-articles.yml'
   workflow_dispatch:
@@ -71,6 +73,12 @@ jobs:
             echo "Approved and not yet published: $ready"
             if [ "$ready" -gt 0 ]; then echo "run=true" >> "$GITHUB_OUTPUT"; fi
           fi
+      # Конфлікти розкладу (16.12.2026): пауза < 1 год, ніч без "urgent", два великі матеріали за день.
+      # Лише попередження в журналі запуску; публікацію не зупиняє.
+      - if: github.event_name != 'schedule'
+        name: Check schedule
+        continue-on-error: true
+        run: node scripts/schedule-check.mjs
       - if: steps.due.outputs.run == 'true'
         uses: actions/setup-node@v4
         with:
@@ -112,9 +120,18 @@ jobs:
         run: sleep 20 && node scripts/check-article-pages.mjs
       - if: steps.due.outputs.run == 'true'
         name: Check public pages
+        # Лише новини, що вийшли чи змінювалися за останні 3 дні (16.12.2026): раніше крок обходив усі
+        # ~300 файлів × 3 мови (понад 900 запитів) і запуск обривався за лімітом 15 хв.
         run: |
-          for f in content/articles/*.json; do
-            slug=$(node -e "console.log(require('./$f').slug)")
+          slugs=$(node -e '
+            const fs = require("fs"), since = Date.now() - 3 * 864e5;
+            for (const f of fs.readdirSync("content/articles").filter(f => f.endsWith(".json"))) {
+              const a = JSON.parse(fs.readFileSync("content/articles/" + f, "utf8"));
+              const pub = Date.parse(a.publishAt || a.publishedAt || "");
+              const rev = Date.parse(String(a.revision || "").slice(0, 10));
+              if ((pub >= since && pub <= Date.now()) || rev >= since) console.log(a.slug);
+            }')
+          for slug in $slugs; do
             for prefix in "" "/en" "/crh"; do
               code=$(curl -s -o /dev/null -w '%{http_code}' "https://news.promedia.report${prefix}/article/${slug}" || true)
               echo "${prefix:-/uk} /article/${slug}: ${code}"
