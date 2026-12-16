@@ -11,10 +11,10 @@
     "медіа й бізнес",
     "штучний інтелект"
   ],
-  "cardStyle": "text",
+  "cardStyle": "image",
   "isImportant": false,
   "publishAt": "2026-12-16T19:00:00+02:00",
-  "revision": "2026-12-16-v1",
+  "revision": "2026-12-16-cover-logos",
   "preparedAt": "2026-12-16",
   "decision": "Andrii Ianitskyi",
   "approvedBy": {
@@ -40,10 +40,27 @@
   "titleFr": "MDIF présente dix idées pour les médias indépendants en 2027, dont deux venues d’Ukraine",
   "excerptFr": "L’abonnement payant d’Ukrainska Pravda et un projet spécial du média 20minut.ua de Ternopil figurent dans une sélection internationale d’innovations médiatiques de 2026.",
   "bodyMdFr": "L’abonnement payant d’Ukrainska Pravda et un projet spécial du média 20minut.ua de Ternopil figurent dans une sélection internationale d’innovations médiatiques de 2026.\n\nLe 15 décembre 2026, le [Fonds d’investissement pour le développement des médias (MDIF) a publié cette sélection](https://www.mdif.org/news/media-investor-ideas-for-2027/). Ce fonds d’investissement international à but non lucratif [finance les médias indépendants et leur apporte un soutien stratégique depuis 1995](https://www.mdif.org/).\n\nSelon MDIF, ==Ukrainska Pravda a attiré plus de 10 000 abonnés payants en un peu plus de sept mois==. Le média a instauré un accès payant après que la guerre a réduit ses recettes publicitaires, sans que son programme d’adhésion et les financements des donateurs aient pu compenser la perte.\n\nÀ Ternopil, le média 20minut.ua a lancé le projet commercial Brands of Ternopil. Au cours de l’année, la rédaction a réalisé 60 récits sur des entrepreneurs locaux et a obtenu une nouvelle source de revenus. Selon MDIF, le projet a touché plus de deux millions de personnes.\n\nHuit autres idées issues de la sélection de MDIF :\n\n- exploiter les récits journalistiques pour produire des documentaires et des films de fiction ;\n- développer des produits à partir d’études sur le public ;\n- associer les revenus des lecteurs à de nouvelles sources de revenus en impliquant les communautés dans le financement de nouveaux produits ;\n- collaborer avec des créateurs de contenu locaux ;\n- développer les abonnements payants avant de rencontrer des difficultés financières ;\n- créer des produits à partir des archives et de l’expertise des médias, notamment à l’aide de l’IA ;\n- associer les communautés locales à la collecte rémunérée de données ;\n- utiliser des livres pour présenter des entreprises aux investisseurs.\n\nLa sélection s’appuie sur l’expérience des entreprises et des médias avec lesquels travaille MDIF. Le fonds invite les médias indépendants et les investisseurs à s’intéresser à ces exemples, plutôt que de formuler des prévisions pour 2027.\n\n---\n\n*Ce texte a été créé automatiquement selon un cahier des charges de l’ONG ProMedia. La décision de publier a été prise par Andrii Ianitskyi.*",
-  "lintExceptions": [
-    {
-      "rule": "photo-caption",
-      "why": "Матеріал погоджено до публікації без ілюстрацій; підпису не існує. Чинний стандарт забороняє додавати непогоджене зображення."
+  "cover": {
+    "url": "/img/news/mdif-2027-logotypy.jpg",
+    "alt": "Логотипи MDIF, «Української правди» і «20 хвилин»",
+    "sourceUrl": "https://www.mdif.org/news/media-investor-ideas-for-2027/",
+    "licence": "офіційні логотипи організацій без змін (MDIF, «Українська правда», 20minut.ua); обкладинку погодив Андрій Яніцький 16.12.2026",
+    "caption": {
+      "uk": "Логотипи Фонду розвитку медіа (MDIF), «Української правди» і «20 хвилин». Зображення: MDIF, «Українська правда», 20minut.ua.",
+      "en": "Logos of the Media Development Investment Fund (MDIF), the Ukrainian outlet Ukrainska Pravda and the Ukrainian news network 20 Khvylyn. Images: MDIF, Ukrainska Pravda, 20minut.ua.",
+      "crh": "Mediya inkişafı fondu (MDIF), «Ukrainska pravda» ve «20 hvılın» logotipleri. Tasvir: MDIF, «Ukrainska pravda», 20minut.ua.",
+      "de": "Logos des Media Development Investment Fund (MDIF), des ukrainischen Mediums Ukrainska Prawda und des ukrainischen Nachrichtennetzwerks 20 Chwylyn. Bilder: MDIF, Ukrainska Prawda, 20minut.ua.",
+      "pl": "Logotypy Media Development Investment Fund (MDIF), ukraińskiego serwisu Ukraińska Prawda i ukraińskiej sieci informacyjnej 20 Chwylyn. Ilustracje: MDIF, Ukraińska Prawda, 20minut.ua.",
+      "fr": "Logos du Media Development Investment Fund (MDIF), du média ukrainien Ukrainska Pravda et du réseau d’information ukrainien 20 Khvylyn. Images : MDIF, Ukrainska Pravda, 20minut.ua."
     }
-  ]
+  },
+  "coverRevision": "2026-12-16-cover-logos",
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-16T20:17:00+02:00",
+    "quote": "Чудово",
+    "shown": "variant4-logos.jpg з підписом «Логотипи Фонду розвитку медіа (MDIF), «Української правди» і «20 хвилин». Зображення: MDIF, «Українська правда», 20minut.ua.»",
+    "session": "Claude, проєкт ProMedia News"
+  }
 }
