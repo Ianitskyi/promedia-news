@@ -73,13 +73,14 @@ In particular, we constantly follow Russian and Chinese information operations â
 
 ## Photos and copyright
 
+- **Only editor-approved images.** Before publication, the editor must explicitly approve each specific photograph or infographic, including the cover and images within the story. Approval of the text, the right to use an image or an AI recommendation is not a substitute for this approval. We never replace an approved image without fresh approval, even for an urgent release or after publication. If the required image is unavailable, we seek approval for a replacement or for publication without it.
 - **Real photos only.** We do not use AI-generated images or "illustrations".
 - **Legal sources.** Photos of the event or person from the primary source, our own photos, images under free licences (Wikimedia Commons, CC0, CC BY, CC BY-SA) and photos used with the author's permission. We do not use agency photos without a licence.
 - **Photos from public pages** of the person a text is about, and book covers in stories about those books, are used with the source credited.
 - **Screenshots of websites and documents** are used only to illustrate what we are writing about, with a caption saying whose site it is.
 - **Stock photos** are used only for general topics and are captioned "Illustrative photo", so readers do not mistake them for a picture of the event.
 - **Every photo has a caption:** who or what is in it, then the author, source and licence.
-- **Before publishing, we open every image.** We look at the exact file that will appear on the site and check that it shows what the story and caption say it does. A filename, search result description or alt text is not a substitute for looking at the image. If a file will not open or the picture does not match its caption, we replace it or publish the story without it.
+- **Before publishing, we open every image.** We look at the exact file that will appear on the site and check that it shows what the story and caption say it does. A filename, search result description or alt text is not a substitute for looking at the image. If a file will not open or the picture does not match its caption, we do not use it: a replacement or publication without it requires the editor's approval.
 - **We check how readers will see the images.** Before publication, we preview the cover crop on mobile and desktop, along with the images and captions in the story. After publication, we open the public page and check that the images load. If the cover appears on the homepage, we check it there too.
 
 ## Corrections
