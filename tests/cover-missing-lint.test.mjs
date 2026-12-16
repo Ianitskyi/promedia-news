@@ -12,3 +12,9 @@ test('новина без обкладинки не проходить лінт�
   assert.ok(r.issues.some(i => i.rule === 'cover-missing' && i.level === 'error'));
   assert.ok(r.issues.some(i => i.rule === 'photo-caption' && i.level === 'error'));
 });
+
+test('виняток photo-caption діє, якщо обкладинка є', () => {
+  const a = {...mdif, cover: {url: '/img/news/x.jpg', licence: 'власне фото ProMedia', caption: {uk: 'Х. Фото тут і далі: архів.'}}, lintExceptions: [{rule: 'photo-caption', why: 'підпис у cover.caption'}]};
+  const r = lintArticle(a, {file: 'x.json'});
+  assert.ok(!r.issues.some(i => i.rule === 'photo-caption' || i.rule === 'cover-missing'));
+});
