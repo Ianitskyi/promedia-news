@@ -39,6 +39,7 @@ We do not generate photos or illustrations with AI: our texts use only real phot
 - **Anonymous sources only as a last resort,** with an explanation of why the source is not named. A story never rests on anonymous sources alone, and anonymous criticism is not allowed.
 - **People are responsible.** Our headlines say who did something, not with what: "Russians killed…", not "A drone killed…".
 - **Headlines do not distort.** They match the text and the facts, without clickbait or promises the text does not keep.
+- **Self-contained headlines in every language.** When adapting news into other languages, we consider the target audience's context. If a story concerns Ukraine, Ukrainian institutions, legislation or local events, the geographical context must be clear from the headline itself. We name the country or city where needed. This applies to SEO headlines and meta descriptions as well.
 
 ## Language and respect
 

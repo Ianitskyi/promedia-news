@@ -231,7 +231,7 @@ export async function translateTo(env, lang, kind, source) {
       store: false,
       reasoning: { effort: "low" },
       input: [
-        { role: "system", content: [{ type: "input_text", text: cfg.rules }] },
+        { role: "system", content: [{ type: "input_text", text: cfg.rules + "\n" + "When adapting a story into any non-Ukrainian language (including Crimean Tatar), make the headline standalone for that audience. If the story concerns Ukraine, Ukrainian institutions, legislation or local events, explicitly name the relevant country or city in the headline whenever needed for understanding. Use only geographic context established in the source article; this is clarification, not a new fact. Apply the same rule to SEO headlines and descriptions. Before returning the translation, independently read the headline without the body and correct any missing geographic context." }] },
         { role: "user", content: [{ type: "input_text", text: JSON.stringify({ kind, ukrainianOriginal: original, englishReference: english }) }] }
       ],
       text: { format: { type: "json_schema", name: `promedia_${kind}_${lang}`, strict: true, schema: schemaFor(cols) } }
