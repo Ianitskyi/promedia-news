@@ -10,13 +10,19 @@
 //       додати правило лінтера в src/data/auto-rules.js (перевіряє приклади й рахує збіги в архіві)
 //   node scripts/learn.mjs check
 //       перевірити всі самонавчені правила на їхніх прикладах і показати збіги в архіві
+//   node scripts/learn.mjs from-review <reviews/results/….json>
+//       що з цієї перевірки вже траплялося раніше (друкують editorial-review.mjs і record-review.mjs самі)
+//   node scripts/learn.mjs today [--date YYYY-MM-DD]
+//       «Чого навчився сьогодні» — блок для вечірнього звіту
 //   node scripts/learn.mjs categories
 //       список категорій
 //
 // Команди лише пишуть файли; комітить і пушить сесія (разом зі своєю роботою).
 import { readFileSync, writeFileSync, appendFileSync, mkdirSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { CATEGORIES, categoryIds, harvest, renderLessons, reviewCountsByWeek } from "./lib/lessons.mjs";
+import { execFileSync } from "node:child_process";
+import { basename } from "node:path";
+import { CATEGORIES, FIRST_TIME_CATEGORIES, categoryIds, harvest, renderLessons, reviewCountsByWeek, reviewFeedback, todaySummary, topCategories } from "./lib/lessons.mjs";
 import { AUTO_RULES } from "../src/data/auto-rules.js";
 import { autoRuleMatch, RULES } from "../src/lib/articleLint.js";
 
@@ -27,8 +33,11 @@ const today = () => new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Kyiv" }
 
 export function writeReport(rules = AUTO_RULES) {
   mkdirSync(join(ROOT, "learning"), { recursive: true });
-  const md = renderLessons(harvest(ROOT), { today: today(), reviewsPerWeek: reviewCountsByWeek(ROOT), autoRules: rules });
+  const events = harvest(ROOT);
+  const md = renderLessons(events, { today: today(), reviewsPerWeek: reviewCountsByWeek(ROOT), autoRules: rules });
   writeFileSync(join(ROOT, "learning", "LESSONS.md"), md + "\n");
+  // П'ятірка найчастіших помилок за 30 днів — її обов'язково покриває selfCheck (scripts/lib/proofGates.mjs).
+  writeFileSync(join(ROOT, "learning", "top.json"), JSON.stringify({ generatedAt: today(), top: topCategories(events, today()) }, null, 1) + "\n");
   return md;
 }
 
@@ -82,7 +91,9 @@ function main() {
     writeReport();
     const same = harvest(ROOT).filter(e => e.category === category && e.source !== "review").length;
     console.log(`Записано. У категорії «${category}» уже ${same} помилок після перевірок.`);
-    if (same >= 2) console.log("⚠️ Помилка повторюється. Якщо її можна впізнати за текстом — додайте правило: node scripts/learn.mjs add-rule <rule.json>. Якщо ні — уточніть інструкцію (CLAUDE_CODE_NEWS_EDITING.md або tasks/) і запишіть це у звіті.");
+    // Вчимося з першого разу (16.12.2026, 22:51): правка редактора або категорія фактів/перекладу/імен/приміток.
+    if (rec.source === "editor" || FIRST_TIME_CATEGORIES.includes(category) || same >= 2) console.log("⚠️ Вчимося з першого разу: зроби правило ЗАРАЗ. Якщо помилку можна впізнати за текстом — node scripts/learn.mjs add-rule <rule.json>; якщо ні — коротке правило з прикладом у CLAUDE_CODE_NEWS_EDITING.md або tasks/. Згадай його у звіті.");
+    else if (same >= 2) console.log("⚠️ Помилка повторюється. Якщо її можна впізнати за текстом — додайте правило: node scripts/learn.mjs add-rule <rule.json>. Якщо ні — уточніть інструкцію (CLAUDE_CODE_NEWS_EDITING.md або tasks/) і запишіть це у звіті.");
     return;
   }
   if (cmd === "add-rule") {
@@ -99,6 +110,23 @@ function main() {
     console.log("Архів правило не блокує (лише нові матеріали й ревізії). Якщо збігів багато й це справжні помилки — виправте їх у тих самих полях. Запустіть npm test і закомітьте src/data/auto-rules.js та learning/.");
     return;
   }
+  if (cmd === "from-review") {
+    console.log(reviewFeedback(harvest(ROOT), basename(args[0] || ""), { today: today() }));
+    return;
+  }
+  if (cmd === "today") {
+    const day = opt("date", today());
+    const files = ["CLAUDE_CODE_NEWS_EDITING.md", "tasks", "standards", "docs/EDITORIAL_REVIEW_RULES.md", "PHOTO_RULES.md",
+      "src/lib/articleLint.js", "src/data/auto-rules.js", "scripts/publish-article-from-json.mjs"];
+    let ruleCommits = [];
+    try {
+      const next = new Date(Date.parse(day + "T00:00:00Z") + 864e5).toISOString().slice(0, 10);
+      ruleCommits = execFileSync("git", ["log", `--since=${day} 00:00 +0200`, `--until=${next} 00:00 +0200`, "--format=%s", "--", ...files], { encoding: "utf8" })
+        .split("\n").filter(Boolean).filter(l => /правил|лінтер|стандарт|урок|інструкці|доручення|заборон/i.test(l) && !/^Результат перевірки|^Перевірка тексту/.test(l));
+    } catch { /* без git — лише журнал */ }
+    console.log(todaySummary(harvest(ROOT), { today: day, ruleCommits, autoRules: AUTO_RULES }));
+    return;
+  }
   if (cmd === "check") {
     let bad = 0;
     for (const r of AUTO_RULES) {
@@ -108,7 +136,7 @@ function main() {
     }
     process.exit(bad ? 1 : 0);
   }
-  console.error("Команди: report | add | add-rule <rule.json> | check | categories");
+  console.error("Команди: report | add | add-rule <rule.json> | from-review <file> | today | check | categories");
   process.exit(1);
 }
 

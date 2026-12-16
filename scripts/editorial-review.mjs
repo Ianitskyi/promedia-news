@@ -42,11 +42,12 @@ if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].include
 }
 
 import { writeReport } from "./learn.mjs";
+import { harvest, reviewFeedback } from "./lib/lessons.mjs";
 const git = (...a) => execFileSync("git", a, { encoding: "utf8" }).trim();
 // Навчання на помилках (16.12.2026): результат перевірки одразу оновлює learning/LESSONS.md.
 const withLessons = files => {
   if (!files.some(f => f.startsWith("reviews/results/"))) return files;
-  try { writeReport(); return [...files, "learning/LESSONS.md"]; } catch (e) { console.error("LESSONS.md не оновлено:", e.message); return files; }
+  try { writeReport(); return [...files, "learning/LESSONS.md", "learning/top.json"]; } catch (e) { console.error("LESSONS.md не оновлено:", e.message); return files; }
 };
 const commitPush = (msg, files) => {
   files = withLessons(files);
@@ -110,3 +111,4 @@ writeFileSync(`reviews/results/${base}.md`, md);
 commitPush(`Результат перевірки: ${slug}, прохід ${pass} (${state.result.verdict})`,
   [`reviews/results/${base}.json`, `reviews/results/${base}.md`]);
 console.log(md);
+try { console.log(reviewFeedback(harvest(), `${base}.json`)); } catch (e) { console.error("Уроки не показано:", e.message); }

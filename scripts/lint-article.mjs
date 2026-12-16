@@ -9,6 +9,7 @@
 import {readFileSync, readdirSync} from 'node:fs';
 import {basename, join} from 'node:path';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
+import {proofErrors} from './lib/proofGates.mjs';
 
 const args = process.argv.slice(2);
 let paths = args.filter(a => !a.startsWith('--'));
@@ -31,5 +32,9 @@ for (const p of paths) {
   const report = lintArticle(JSON.parse(readFileSync(p, 'utf8')), {file: basename(p), linkedArticles});
   console.log(formatLintReport(report));
   if (!report.ok) failed++;
+  // Перевірки з доказом (selfCheck, реєстр джерел інфографіки) — нові матеріали, див. scripts/lib/proofGates.mjs.
+  const proof = proofErrors(JSON.parse(readFileSync(p, 'utf8')), basename(p));
+  for (const e of proof) console.log(`  ✗ ${e}`);
+  if (proof.length) failed++;
 }
 if (failed) { console.log(`\nПомилки в ${failed} файл(ах). Виправте або додайте "lintExceptions" з обґрунтуванням.`); process.exit(1); }

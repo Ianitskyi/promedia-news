@@ -19,6 +19,7 @@ import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
+import {proofErrors} from './lib/proofGates.mjs';
 import {reviewsNeeded} from './lib/review-gate.mjs';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
@@ -454,6 +455,14 @@ for (const f of files) {
       const gateError = reviewGate(a, f);
       if (gateError) {
         console.log(`::error::${a.slug}: не опубліковано — ${gateError}.`);
+        gateFailures.push(a.slug);
+        continue;
+      }
+      // Самоперевірка з доказом і реєстр джерел інфографіки (16.12.2026) — лише для нових файлів.
+      const proof = proofErrors(raw, f);
+      if (proof.length) {
+        for (const e of proof) console.log(`::error::${a.slug}: ${e}`);
+        console.log(`::error::${a.slug}: не опубліковано — перевірки з доказом (selfCheck / джерела інфографіки).`);
         gateFailures.push(a.slug);
         continue;
       }

@@ -83,3 +83,56 @@ test("розклад: найближче вільне вікно", () => {
   assert.equal(kyivParts(Date.parse("2027-07-01T07:00:00+03:00")).hour, 7);
   assert.equal(kyivIso(Date.parse("2027-07-01T07:00:00+03:00")), "2027-07-01T07:00:00+03:00");
 });
+
+import { checkSelfCheck, checkInfographicSources } from "../scripts/lib/proofGates.mjs";
+import { todaySummary, reviewFeedback, topCategories } from "../scripts/lib/lessons.mjs";
+
+const ART = {
+  title: "МКС видав ордер",
+  bodyMd: "**Міжнародний кримінальний суд (МКС)** у Гаазі видав ордер, [повідомив суд](https://icc.example/a). Рішення ухвалили 17 березня 2023 року, [пише Укрінформ](https://ukrinform.example/b).",
+};
+const TOP = ["context", "first-source"];
+const good = [
+  { lesson: "fact-sources", evidence: "Дата 17 березня 2023 — https://icc.example/a ; ордер — https://ukrinform.example/b" },
+  { lesson: "context", evidence: "Пояснив абревіатуру при першій згадці: «Міжнародний кримінальний суд (МКС) у Гаазі»" },
+  { lesson: "first-source", evidence: "Факт про ордер — із сайту самого суду https://icc.example/a, а не з переказу" },
+];
+
+test("selfCheck: правдивий доказ проходить", () => {
+  assert.deepEqual(checkSelfCheck({ ...ART, selfCheck: good }, TOP), []);
+});
+
+test("selfCheck: без пункту, вигадана цитата, відписка й чуже посилання не проходять", () => {
+  assert.match(checkSelfCheck({ ...ART }, TOP)[0], /немає selfCheck/);
+  const errs = checkSelfCheck({ ...ART, selfCheck: [
+    good[0],
+    { lesson: "context", evidence: "Пояснив абревіатуру: «Європейський суд з прав людини у Страсбурзі»" },
+    { lesson: "first-source", evidence: "перевірено" },
+  ] }, [...TOP, "names"]);
+  assert.ok(errs.some(e => /цитати немає в тексті/.test(e)));
+  assert.ok(errs.some(e => /відписка/.test(e)));
+  assert.ok(errs.some(e => /names/.test(e)));
+  const e2 = checkSelfCheck({ ...ART, selfCheck: [{ lesson: "fact-sources", evidence: "Усе з першоджерел, наприклад https://other.example/x і далі за списком" }, good[1], good[2]] }, TOP);
+  assert.ok(e2.some(e => /посилання немає в тексті/.test(e)));
+});
+
+test("інфографіка без реєстру джерел блокується, з реєстром — ні", () => {
+  assert.ok(checkInfographicSources({ bodyMd: "![x](/img/news/nova-khronolohiia-uk.png)" }).length);
+  assert.deepEqual(checkInfographicSources({ bodyMd: "![x](/img/news/samar-pravo-tot-khronolohiia-uk.png)" }), []);
+});
+
+test("уроки: зворотний зв'язок після перевірки, підсумок дня, п'ятірка", () => {
+  const ev = [
+    { date: "2026-12-16", slug: "a", file: "a-p1.json", source: "review", category: "context", wrong: "МКС" },
+    { date: "2026-12-10", slug: "b", file: "b-p1.json", source: "review", category: "context", wrong: "ІМІ" },
+    { date: "2026-12-16", slug: "a", file: "a-p1.json", source: "review", category: "fact-doubtful", wrong: "усі" },
+    { date: "2026-12-16", slug: "c", source: "editor", category: "fact-wrong", wrong: "1864 — Перша", right: "1864" },
+  ];
+  assert.match(reviewFeedback(ev, "a-p1.json", { today: "2026-12-16" }), /повтор \(1×/);
+  assert.match(reviewFeedback(ev, "a-p1.json", { today: "2026-12-16" }), /вперше — категорія «з першого разу»/);
+  const day = todaySummary(ev, { today: "2026-12-16", ruleCommits: ["Правило: жодного факту з пам'яті"] });
+  assert.match(day, /Чого навчився сьогодні/);
+  assert.match(day, /1864 — Перша/);
+  assert.match(day, /жодного факту з пам'яті/);
+  assert.deepEqual(topCategories(ev, "2026-12-16").slice(0, 2), ["context", "fact-doubtful"]);
+});

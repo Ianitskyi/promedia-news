@@ -44,7 +44,13 @@ export const CATEGORIES = [
     advice: "Якщо джерело каже обережніше або не каже взагалі — пиши так, як у джерелі, або прибери твердження." },
   { id: "plagiarism", title: "Дослівні збіги й близький переказ", re: null,
     advice: "Пиши своїми словами й власною структурою речення; дослівно — лише в лапках із атрибуцією." },
+  { id: "other", title: "Інші зауваження", re: null,
+    advice: "Зауваження без окремої категорії: дивись приклади; якщо їх стає багато — додай категорію в scripts/lib/lessons.mjs." },
 ];
+
+// «Вчимося з першого разу» (рішення Андрія Яніцького, 16.12.2026, 22:51): для цих категорій і для
+// будь-якої правки редактора правило (лінтер або інструкція) пишемо одразу, не чекаючи повтору.
+export const FIRST_TIME_CATEGORIES = ["fact-wrong", "fact-doubtful", "translation", "names", "notes"];
 
 const CAT = Object.fromEntries(CATEGORIES.map(c => [c.id, c]));
 export const categoryIds = () => CATEGORIES.map(c => c.id);
@@ -68,9 +74,9 @@ export function harvest(root = process.cwd()) {
     for (const f of readdirSync(dir).filter(f => f.endsWith(".json"))) {
       let rec; try { rec = JSON.parse(readFileSync(join(dir, f), "utf8")); } catch { continue; }
       const r = rec.result || {}, date = String(rec.reviewedAt || "").slice(0, 10), slug = rec.slug || f;
-      const ev = (category, wrong, right) => events.push({ date, slug, source: "review", category, wrong: cut(wrong), right: cut(right) });
-      for (const h of arr(r.houseRules)) { const c = classify(h.rule); if (c) ev(c, h.fragment, h.fix); }
-      for (const s of arr(r.style)) { const c = classify(s.problem); if (c) ev(c, s.fragment, s.fix); }
+      const ev = (category, wrong, right) => events.push({ date, slug, source: "review", file: f, category, wrong: cut(wrong), right: cut(right) });
+      for (const h of arr(r.houseRules)) ev(classify(h.rule) || "other", h.fragment, h.fix);
+      for (const s of arr(r.style)) ev(classify(s.problem) || "other", s.fragment, s.fix);
       for (const fc of arr(r.factCheck)) {
         const st = String(fc.status || "");
         if (FACT_WRONG.test(st)) ev("fact-wrong", fc.claim, fc.correction || fc.fix || fc.evidence);
@@ -109,7 +115,7 @@ export function renderLessons(events, { today = new Date().toISOString().slice(0
   const since = new Date(Date.parse(today + "T00:00:00Z") - days * 864e5).toISOString().slice(0, 10);
   const recent = events.filter(e => e.date && e.date >= since);
   const byCat = {};
-  for (const e of recent) (byCat[e.category] ||= []).push(e);
+  for (const e of recent) if (e.category !== "other") (byCat[e.category] ||= []).push(e);
   const ranked = Object.entries(byCat).sort((a, b) => b[1].length - a[1].length);
   const ruleByCat = {};
   for (const r of autoRules) (ruleByCat[r.category] ||= []).push(r.id);
@@ -164,4 +170,84 @@ export function renderLessons(events, { today = new Date().toISOString().slice(0
     out.push("");
   }
   return out.join("\n");
+}
+
+// Зворотний зв'язок одразу після перевірки: що з цього вже траплялося раніше (за 30 днів).
+// events — усі події; file — ім'я файла цієї перевірки в reviews/results.
+export function reviewFeedback(events, file, { today = new Date().toISOString().slice(0, 10), days = 30 } = {}) {
+  const since = new Date(Date.parse(today + "T00:00:00Z") - days * 864e5).toISOString().slice(0, 10);
+  const mine = events.filter(e => e.file === file);
+  if (!mine.length) return "Уроки: рецензент зауважень не мав.";
+  const slug = mine[0].slug;
+  const before = events.filter(e => e.file !== file && e.slug !== slug && e.date && e.date >= since);
+  const cats = {};
+  for (const e of mine) (cats[e.category] ||= []).push(e);
+  const out = ["", "## Уроки з цієї перевірки (scripts/learn.mjs)", ""];
+  for (const [id, list] of Object.entries(cats).sort((a, b) => b[1].length - a[1].length)) {
+    const c = CAT[id] || { title: id, advice: "" };
+    const prev = before.filter(e => e.category === id).length;
+    const first = FIRST_TIME_CATEGORIES.includes(id);
+    if (id === "other") {
+      out.push(`- **Інші зауваження** — ${list.length}×. Переглянь їх: якщо це нова закономірність (не одиничний випадок тексту), запиши правило з першого разу.`);
+      for (const e of list.slice(0, 3)) out.push(`  - «${e.wrong}»${e.right ? ` → ${e.right}` : ""}`);
+      continue;
+    }
+    const mark = prev ? `порушено наявне правило, повтор (${prev}× за ${days} днів в інших текстах)` : first ? "⚠️ вперше — категорія «з першого разу»" : "вперше";
+    out.push(`- **${c.title}** — ${list.length}× тут; ${mark}. ${c.advice}`);
+  }
+  out.push("");
+  out.push("Що робити: виправ текст. Повтор = правило вже є, його не дотримано: перечитай правило вище й перевір увесь текст на цю помилку, а не лише вказане місце. ⚠️ і нові закономірності з «Інших» — правило з першого разу (лінтер через `node scripts/learn.mjs add-rule`, якщо помилку видно з тексту; інакше — коротке правило з прикладом в інструкцію) і згадай його в чернетці. Зауваження вже записані в уроки автоматично.");
+  return out.join("\n");
+}
+
+// Підсумок дня для вечірнього звіту: «Чого навчився сьогодні».
+export function todaySummary(events, { today, ruleCommits = [], autoRules = [], days = 30 } = {}) {
+  const since = new Date(Date.parse(today + "T00:00:00Z") - days * 864e5).toISOString().slice(0, 10);
+  const todays = events.filter(e => e.date === today);
+  const earlier = events.filter(e => e.date && e.date >= since && e.date < today);
+  const journal = todays.filter(e => e.source !== "review");
+  const reviews = todays.filter(e => e.source === "review");
+  const newRules = autoRules.filter(r => r.addedAt === today);
+  const out = [`## Чого навчився сьогодні (${today})`, ""];
+  out.push(`**Коротко:** ${journal.length} уроків у журналі, ${ruleCommits.length + newRules.length} змін правил, ${reviews.length} зауважень рецензента в ${new Set(reviews.map(e => e.file)).size} перевірках.`);
+  out.push("");
+  if (journal.length) {
+    out.push("**Уроки (помилки після перевірки, правки редактора):**");
+    for (const e of journal) out.push(`- [${(CAT[e.category] || {}).title || e.category}] «${e.wrong}»${e.right ? ` → ${e.right}` : ""}`);
+    out.push("");
+  }
+  if (ruleCommits.length || newRules.length) {
+    out.push("**Нові або посилені правила:**");
+    for (const r of newRules) out.push(`- лінтер \`${r.id}\`: ${r.message}`);
+    for (const c of ruleCommits) out.push(`- ${c}`);
+    out.push("");
+  }
+  if (reviews.length) {
+    const cats = {};
+    for (const e of reviews) cats[e.category] = (cats[e.category] || 0) + 1;
+    out.push("**Що рецензент знаходив сьогодні (повтор = траплялося й раніше за 30 днів):**");
+    for (const [id, n] of Object.entries(cats).filter(([id]) => id !== "other").sort((a, b) => b[1] - a[1]).slice(0, 6)) {
+      const prev = earlier.filter(e => e.category === id).length;
+      out.push(`- ${(CAT[id] || {}).title || id} — ${n}×${prev ? ` · повтор (раніше ${prev}×)` : " · нове"}`);
+    }
+    out.push("");
+  }
+  const counts = {};
+  for (const e of reviews) if (e.category !== "other") counts[e.category] = (counts[e.category] || 0) + 1;
+  for (const e of journal) counts[e.category] = (counts[e.category] || 0) + 1;
+  const repeated = Object.entries(counts).filter(([id, n]) => n >= 3 || journal.filter(e => e.category === id).length >= 2)
+    .sort((a, b) => b[1] - a[1]).slice(0, 5);
+  out.push(repeated.length
+    ? `**Що повторилося сьогодні (3+ рази або двічі після перевірки):** ${repeated.map(([id, n]) => `${(CAT[id] || {}).title || id} (${n}×)`).join("; ")}.`
+    : "**Що повторилося сьогодні:** нічого суттєвого.");
+  return out.join("\n");
+}
+
+// Категорії, які selfCheck має покрити: п'ять найчастіших за 30 днів (без «Інших»; факти — окремим
+// обов'язковим пунктом fact-sources).
+export function topCategories(events, today, days = 30, n = 5) {
+  const since = new Date(Date.parse(today + "T00:00:00Z") - days * 864e5).toISOString().slice(0, 10);
+  const c = {};
+  for (const e of events) if (e.date && e.date >= since && !["other", "fact-wrong"].includes(e.category)) c[e.category] = (c[e.category] || 0) + 1;
+  return Object.entries(c).sort((a, b) => b[1] - a[1]).slice(0, n).map(([id]) => id);
 }
