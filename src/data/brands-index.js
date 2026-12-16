@@ -3109,7 +3109,7 @@ export const BRANDS = [
       "en": "Crimea Chronicle"
     },
     "type": {
-      "uk": "багатомовний онлайн-медіа про Крим",
+      "uk": "багатомовне онлайн-медіа про Крим",
       "en": "multilingual online outlet about Crimea"
     },
     "summary": {
