@@ -938,6 +938,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "krymska-pravozakhysna-hrupa",
+    "tag": "Кримська правозахисна група",
+    "aliases": [
+      "КПГ"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Кримська правозахисна група",
+      "en": "Crimean Human Rights Group"
+    },
+    "type": {
+      "uk": "українська правозахисна організація",
+      "en": "Ukrainian human rights NGO"
+    },
+    "summary": {
+      "uk": "Правозахисна організація, що з 2014 року документує порушення прав людини, воєнні злочини й злочини проти людяності в окупованому Криму.",
+      "en": "Human rights NGO documenting human rights violations, war crimes and crimes against humanity in occupied Crimea since 2014."
+    }
+  },
+  {
     "slug": "journlab",
     "tag": "Лабораторія журналістики суспільного інтересу",
     "aliases": [
@@ -1001,6 +1023,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Львівська громадська організація, що проводить однойменний форум і з 2022 року веде Програму невідкладної підтримки медіа.",
       "en": "Lviv-based NGO that runs the Lviv Media Forum conference and, since 2022, an emergency support programme for media."
+    }
+  },
+  {
+    "slug": "mipl",
+    "tag": "Медійна ініціатива за права людини",
+    "aliases": [
+      "МІПЛ",
+      "MIHR"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Медійна ініціатива за права людини",
+      "en": "Media Initiative for Human Rights"
+    },
+    "type": {
+      "uk": "українська правозахисна медійна організація",
+      "en": "Ukrainian human rights media NGO"
+    },
+    "summary": {
+      "uk": "Адвокаційно-медійна команда, яка моніторить судові процеси, пов'язані зі збройним конфліктом, і щотижня анонсує журналістам засідання у справах про війну.",
+      "en": "Advocacy and media team monitoring court cases related to the armed conflict and announcing war-case hearings to journalists every week."
     }
   },
   {
@@ -1195,6 +1240,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "nashi-hroshi",
+    "tag": "Наші гроші",
+    "aliases": [
+      "«Наші гроші»",
+      "Our Money"
+    ],
+    "group": "ua",
+    "kind": "investigative",
+    "country": "Україна",
+    "name": {
+      "uk": "Наші гроші",
+      "en": "Nashi Groshi"
+    },
+    "type": {
+      "uk": "українське розслідувальне онлайн-видання",
+      "en": "Ukrainian investigative online outlet"
+    },
+    "summary": {
+      "uk": "Онлайн-видання, яке з 2010 року розслідує корупцію в державних закупівлях. Засновники — Олекса Шалайський і Юрій Ніколов.",
+      "en": "Online outlet investigating corruption in public procurement since 2010, founded by Oleksa Shalaiskyi and Yurii Nikolov."
+    }
+  },
+  {
     "slug": "novyi-chernihiv",
     "tag": "Новий Чернігів",
     "aliases": [],
@@ -1336,6 +1404,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Українська інформаційна агенція й новинний сайт.",
       "en": "Ukrainian news agency and news site."
+    }
+  },
+  {
+    "slug": "rehionalnyi-tsentr-prav-liudyny",
+    "tag": "Регіональний центр прав людини",
+    "aliases": [
+      "РЦПЛ"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Регіональний центр прав людини",
+      "en": "Regional Center for Human Rights"
+    },
+    "type": {
+      "uk": "українська правозахисна організація",
+      "en": "Ukrainian human rights NGO"
+    },
+    "summary": {
+      "uk": "Правозахисна організація родом із Севастополя, яка аналізує порушення міжнародного гуманітарного права в окупованому Криму й готує подання до Міжнародного кримінального суду.",
+      "en": "Human rights NGO originally from Sevastopol that analyses violations of international humanitarian law in occupied Crimea and prepares submissions to the International Criminal Court."
     }
   },
   {
@@ -2014,6 +2104,50 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське онлайн-медіа, яке очолює Юрій Бутусов; багато пише про війну.",
       "en": "Ukrainian online outlet led by Yurii Butusov, with a strong focus on the war."
+    }
+  },
+  {
+    "slug": "tsentr-zhurnalistskykh-rozsliduvan",
+    "tag": "Центр журналістських розслідувань",
+    "aliases": [
+      "ЦЖР"
+    ],
+    "group": "ua",
+    "kind": "investigative",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр журналістських розслідувань",
+      "en": "Center for Journalist Investigations"
+    },
+    "type": {
+      "uk": "українська розслідувальна інформаційна агенція",
+      "en": "Ukrainian investigative news agency"
+    },
+    "summary": {
+      "uk": "Інформаційна агенція, заснована в Криму ще до окупації, що розслідує окупацію півострова, колабораціонізм, обхід санкцій і воєнні злочини Росії.",
+      "en": "News agency founded in Crimea before the occupation that investigates the occupation of the peninsula, collaborationism, sanctions evasion and Russian war crimes."
+    }
+  },
+  {
+    "slug": "zmina",
+    "tag": "Центр прав людини ZMINA",
+    "aliases": [
+      "ZMINA"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр прав людини ZMINA",
+      "en": "ZMINA Human Rights Centre"
+    },
+    "type": {
+      "uk": "українська правозахисна організація",
+      "en": "Ukrainian human rights NGO"
+    },
+    "summary": {
+      "uk": "Київська правозахисна організація, заснована 2012 року; з 2022 року документує воєнні злочини Росії на окупованих територіях, підтримує медіа й видає сайт zmina.info.",
+      "en": "Kyiv-based human rights NGO founded in 2012; since 2022 it documents Russian war crimes in the occupied territories, supports media and runs zmina.info."
     }
   },
   {

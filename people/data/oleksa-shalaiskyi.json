@@ -1,0 +1,36 @@
+{
+  "slug": "oleksa-shalaiskyi",
+  "group": "ua",
+  "country": "Україна",
+  "name": {"uk": "Олекса Шалайський", "en": "Oleksa Shalaiskyi"},
+  "sort": {"uk": "Шалайський Олекса", "en": "Shalaiskyi Oleksa"},
+  "aliases": ["Олексій Шалайський"],
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-society/4045190-u-kievi-poprosalisa-z-zurnalistom-oleksou-salajskim.html",
+    "quote": "Як повідомляв Укрінформ, Олекса Шалайський помер 4 жовтня від хвороби серця."
+  },
+  "role": {
+    "uk": "журналіст-розслідувач, співзасновник і головний редактор «Наших грошей» (1967–2025)",
+    "en": "investigative journalist, co-founder and editor-in-chief of Nashi Groshi (1967–2025)"
+  },
+  "summary": {
+    "uk": "Один із провідних українських журналістів-розслідувачів, співзасновник видання «Наші гроші», що викривало корупцію в державних закупівлях.",
+    "en": "One of Ukraine's leading investigative journalists, co-founder of Nashi Groshi, which exposed corruption in public procurement."
+  },
+  "bio": {
+    "uk": "Олекса Шалайський (1967–2025) народився у Львові. Кар'єру почав на зламі 1980–1990-х років у студентській газеті, потім працював у львівській «Ратуші», журналі «ПіК», на сайтах ForUm, ProUA і «Дзеркала тижня». Разом із Юрієм Ніколовим заснував онлайн-видання «Наші гроші», яке розслідує корупцію в державних закупівлях, і був його головним редактором.\n\nПомер 4 жовтня 2025 року у віці 58 років від хвороби серця.",
+    "en": "Oleksa Shalaiskyi (1967–2025) was born in Lviv. He began his career at the turn of the 1980s and 1990s at a student newspaper, then worked for Lviv's Ratusha, the magazine PiK, and the websites ForUm, ProUA and Dzerkalo Tyzhnia. With Yurii Nikolov he founded the online outlet Nashi Groshi, which investigates corruption in public procurement, and served as its editor-in-chief.\n\nHe died of a heart condition on 4 October 2025, aged 58."
+  },
+  "facts": [
+    ["Роки життя", "1967–2025"],
+    ["Редакція", "«Наші гроші» (співзасновник, головний редактор)"]
+  ],
+  "photo": {},
+  "sources": [
+    {"title": "Укрінформ: у Києві попрощалися з Олексою Шалайським, 2025", "url": "https://www.ukrinform.ua/rubric-society/4045190-u-kievi-poprosalisa-z-zurnalistom-oleksou-salajskim.html"},
+    {"title": "Forbes Україна: помер Олекса Шалайський, 2025", "url": "https://forbes.ua/news/pomer-oleksiy-shalayskiy-odin-iz-zasnovnikiv-proektu-nashi-groshi-04102025-33108"},
+    {"title": "Mind.ua: Олекса Шалайський про журналістику, 2021", "url": "https://mind.ua/kmbs_alumni/openmind/20228618-zhurnalist-hodit-po-sadu-z-apelsinami-vichavlyue-sik-iz-fruktiv-yaki-dozrili-i-jde-sobi-dali-olek"}
+  ],
+  "updated": "2026-12-16",
+  "kind": "journalist"
+}

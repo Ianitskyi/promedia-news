@@ -6991,6 +6991,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-baturin",
+    "tag": "Олег Батурін",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Батурін",
+      "en": "Oleh Baturin"
+    },
+    "role": {
+      "uk": "журналіст Центру журналістських розслідувань",
+      "en": "journalist at the Center for Journalist Investigations"
+    },
+    "summary": {
+      "uk": "Херсонський журналіст, якого російські окупанти утримували в полоні у березні 2022 року; розслідує депортацію українців з Херсонщини.",
+      "en": "Kherson journalist held captive by Russian occupiers in March 2022; investigates deportations of Ukrainians from Kherson region."
+    }
+  },
+  {
     "slug": "oleh-dereniuha",
     "tag": "Олег Деренюга",
     "aliases": [],
@@ -7075,6 +7092,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Львівський журналіст і редактор, у журналістиці з 1992 року; очолював «Поступ», «Львівську газету», TVI.ua і ZAXID.NET, з 2023 року — в NGL.media.",
       "en": "Lviv-based journalist and editor in journalism since 1992; led Postup, Lvivska Gazeta, TVI.ua and ZAXID.NET, and has worked at NGL.media since 2023."
+    }
+  },
+  {
+    "slug": "oleksa-shalaiskyi",
+    "tag": "Олекса Шалайський",
+    "aliases": [
+      "Олексій Шалайський"
+    ],
+    "name": {
+      "uk": "Олекса Шалайський",
+      "en": "Oleksa Shalaiskyi"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач, співзасновник і головний редактор «Наших грошей» (1967–2025)",
+      "en": "investigative journalist, co-founder and editor-in-chief of Nashi Groshi (1967–2025)"
+    },
+    "summary": {
+      "uk": "Один із провідних українських журналістів-розслідувачів, співзасновник видання «Наші гроші», що викривало корупцію в державних закупівлях.",
+      "en": "One of Ukraine's leading investigative journalists, co-founder of Nashi Groshi, which exposed corruption in public procurement."
     }
   },
   {
