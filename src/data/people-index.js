@@ -125,6 +125,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alisa-yurchenko",
+    "tag": "Аліса Юрченко",
+    "aliases": [],
+    "name": {
+      "uk": "Аліса Юрченко",
+      "en": "Alisa Yurchenko"
+    },
+    "role": {
+      "uk": "журналістка-розслідувачка The Kyiv Independent",
+      "en": "investigative reporter at The Kyiv Independent"
+    },
+    "summary": {
+      "uk": "Журналістка-розслідувачка The Kyiv Independent, яка спеціалізується на міжнародних розслідуваннях, зокрема про обхід санкцій і російський бізнес.",
+      "en": "Investigative reporter at The Kyiv Independent specialising in international investigations, including sanctions evasion and Russian business."
+    }
+  },
+  {
     "slug": "alona-bereza",
     "tag": "Альона Береза",
     "aliases": [
@@ -1793,6 +1810,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vitalii-husak",
+    "tag": "Віталій Гусак",
+    "aliases": [],
+    "name": {
+      "uk": "Віталій Гусак",
+      "en": "Vitalii Husak"
+    },
+    "role": {
+      "uk": "юрист, керівник юридичного напряму ІРРП",
+      "en": "lawyer, head of legal programmes at the Institute for Regional Press Development"
+    },
+    "summary": {
+      "uk": "Медіаюрист Інституту розвитку регіональної преси, який консультує журналістів-розслідувачів щодо доступу до інформації й правових ризиків публікацій.",
+      "en": "Media lawyer at the Institute for Regional Press Development who advises investigative journalists on access to information and the legal risks of publication."
+    }
+  },
+  {
     "slug": "vitalii-liaska",
     "tag": "Віталій Ляска",
     "aliases": [
@@ -2320,6 +2354,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Речник МЗС України з липня 2024 року; до державної служби — журналіст, продюсер німецького телеканалу ARD в Україні та власкор Укрінформу.",
       "en": "Spokesperson for Ukraine's Foreign Ministry since July 2024; formerly a journalist, ARD producer in Ukraine and Ukrinform correspondent."
+    }
+  },
+  {
+    "slug": "heorhii-shabaiev",
+    "tag": "Георгій Шабаєв",
+    "aliases": [],
+    "name": {
+      "uk": "Георгій Шабаєв",
+      "en": "Heorhii Shabaiev"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+      "en": "investigative journalist at Schemes (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач проєкту «Схеми» Радіо Свобода, який досліджує корупцію, діяльність посадовців і зв'язки бізнесу з Росією.",
+      "en": "Investigative journalist at RFE/RL's Schemes project who covers corruption, officials' conduct and business ties with Russia."
     }
   },
   {
@@ -4833,6 +4884,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишня очільниця Фонду Вікімедіа, з 2024 року керує NPR у час, коли громадське мовлення США втратило федеральне фінансування.",
       "en": "Former head of the Wikimedia Foundation who has led NPR since 2024, as US public broadcasting lost federal funding."
+    }
+  },
+  {
+    "slug": "kyrylo-ovsianyi",
+    "tag": "Кирило Овсяний",
+    "aliases": [],
+    "name": {
+      "uk": "Кирило Овсяний",
+      "en": "Kyrylo Ovsianyi"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+      "en": "investigative journalist at Schemes (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач «Схем», який працює з відкритими джерелами, супутниковими знімками й іншими OSINT-інструментами.",
+      "en": "Schemes investigative journalist who works with open sources, satellite imagery and other OSINT tools."
     }
   },
   {
