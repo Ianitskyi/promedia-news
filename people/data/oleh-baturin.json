@@ -2,8 +2,14 @@
   "slug": "oleh-baturin",
   "group": "ua",
   "country": "Україна",
-  "name": {"uk": "Олег Батурін", "en": "Oleh Baturin"},
-  "sort": {"uk": "Батурін Олег", "en": "Baturin Oleh"},
+  "name": {
+    "uk": "Олег Батурін",
+    "en": "Oleh Baturin"
+  },
+  "sort": {
+    "uk": "Батурін Олег",
+    "en": "Baturin Oleh"
+  },
   "aliases": [],
   "nameEvidence": {
     "url": "https://nsju.org/novini/ya-ne-zlamavsya-korespondent-gazety-novyj-den-oleg-baturin-na-svobodi",
@@ -22,14 +28,35 @@
     "en": "Oleh Baturin is a Kherson journalist, member of the National Union of Journalists of Ukraine and long-time correspondent of the newspaper Novyi Den. On 12 March 2022 Russian soldiers seized him at the bus station in Kakhovka; he spent eight days in captivity, where he was beaten and threatened with death.\n\nAs a journalist of the Center for Journalist Investigations he investigated how, on 4 November 2022, the occupiers removed 96 patients of the Dnipryany psychoneurological boarding home in Kherson region to Crimea and then to Russia."
   },
   "facts": [
-    ["Редакція", "Центр журналістських розслідувань"],
-    ["Раніше", "кореспондент газети «Новий день» (Каховка)"],
-    ["Полон", "12–20 березня 2022 року"]
+    [
+      "Редакція",
+      "Центр журналістських розслідувань"
+    ],
+    [
+      "Раніше",
+      "кореспондент газети «Новий день» (Каховка)"
+    ],
+    [
+      "Полон",
+      "12–20 березня 2022 року"
+    ]
   ],
-  "photo": {},
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-oleh-baturin.jpg",
+    "author": "Центр журналістських розслідувань",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://investigator.org.ua/ua/authors/oleg-baturin",
+    "sourceName": "Центр журналістських розслідувань"
+  },
   "sources": [
-    {"title": "НСЖУ: «Я не зламався» — Олег Батурін на свободі, 2022", "url": "https://nsju.org/novini/ya-ne-zlamavsya-korespondent-gazety-novyj-den-oleg-baturin-na-svobodi"},
-    {"title": "Центр журналістських розслідувань: How Russians Abducted Patients of Psychoneurological Houses in Kherson Region, 2025", "url": "https://investigator.org.ua/en/investigations/278211/"}
+    {
+      "title": "НСЖУ: «Я не зламався» — Олег Батурін на свободі, 2022",
+      "url": "https://nsju.org/novini/ya-ne-zlamavsya-korespondent-gazety-novyj-den-oleg-baturin-na-svobodi"
+    },
+    {
+      "title": "Центр журналістських розслідувань: How Russians Abducted Patients of Psychoneurological Houses in Kherson Region, 2025",
+      "url": "https://investigator.org.ua/en/investigations/278211/"
+    }
   ],
   "updated": "2026-12-16",
   "kind": "journalist"

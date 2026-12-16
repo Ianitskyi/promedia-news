@@ -41,7 +41,13 @@
       "окупація Криму, колабораціонізм, санкції, воєнні злочини"
     ]
   ],
-  "photo": {},
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-valentyna-samar.jpg",
+    "author": "Центр журналістських розслідувань",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://investigator.org.ua/en/authors/valentyna-samar",
+    "sourceName": "Центр журналістських розслідувань"
+  },
   "sources": [
     {
       "title": "Центр журналістських розслідувань: Valentyna Samar",

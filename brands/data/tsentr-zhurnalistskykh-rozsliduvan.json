@@ -57,5 +57,10 @@
       "url": "https://investigator.org.ua/ua/investigations/278211/"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-16",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/tsentr-zhurnalistskykh-rozsliduvan.png",
+    "sourceName": "Центр журналістських розслідувань",
+    "sourceUrl": "https://investigator.org.ua"
+  }
 }

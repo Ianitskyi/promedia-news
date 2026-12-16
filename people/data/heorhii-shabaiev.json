@@ -37,7 +37,13 @@
       "корупція, посадовці, зв'язки бізнесу з Росією"
     ]
   ],
-  "photo": {},
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-heorhii-shabaiev.jpg",
+    "author": "Радіо Свобода",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://www.rferl.org/author/georgiy-shabaev/r$ouqo",
+    "sourceName": "Радіо Свобода"
+  },
   "sources": [
     {
       "title": "RFE/RL: Heorhiy Shabayev",

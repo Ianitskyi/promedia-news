@@ -55,5 +55,10 @@
       "url": "https://ovd.info/en/ino/zmina-human-rights-center"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-16",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/zmina.png",
+    "sourceName": "Центр прав людини ZMINA",
+    "sourceUrl": "https://zmina.ua"
+  }
 }

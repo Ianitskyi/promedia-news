@@ -58,5 +58,10 @@
       "url": "https://mipl.org.ua/wp-content/uploads/2023/07/courts_intercative_ua.pdf"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-16",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/mipl.png",
+    "sourceName": "Медійна ініціатива за права людини",
+    "sourceUrl": "https://mipl.org.ua"
+  }
 }

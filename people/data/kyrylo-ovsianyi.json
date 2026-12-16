@@ -37,7 +37,13 @@
       "OSINT, геолокація, супутникові знімки"
     ]
   ],
-  "photo": {},
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-kyrylo-ovsianyi.jpg",
+    "author": "Радіо Свобода",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://www.rferl.org/author/kyrylo-ovsyaniy/pqjuq_",
+    "sourceName": "Радіо Свобода"
+  },
   "sources": [
     {
       "title": "ІРРП: програма Школи журналістських розслідувань для релокованих і прифронтових медіа, 16–20.12.2026",

@@ -37,7 +37,13 @@
       "санкції, російський бізнес, міжнародні розслідування"
     ]
   ],
-  "photo": {},
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-alisa-yurchenko.jpg",
+    "author": "The Kyiv Independent",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://www.kyivindependent.com/author/alisa",
+    "sourceName": "The Kyiv Independent"
+  },
   "sources": [
     {
       "title": "The Kyiv Independent: Alisa Yurchenko",
