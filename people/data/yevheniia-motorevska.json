@@ -67,5 +67,9 @@
     }
   ],
   "updated": "2026-12-16",
-  "kind": "journalist"
+  "kind": "journalist",
+  "nameEvidence": {
+    "url": "https://gijn.org/ua/istorii/rozsliduvati-j-viziti-ak-molodi-ukrainski-zurnalisti-pracuvali-pid-cas-najsuvorisoi-voennoi-zimi/",
+    "quote": "каже Євгенія Моторевська, очільниця відділу розслідувань воєнних злочинів у виданні The Kyiv Independent"
+  }
 }
