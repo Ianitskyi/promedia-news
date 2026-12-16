@@ -43,6 +43,8 @@ export const RULES = {
   "lang-link": "Посилання на сайти мережі ProMedia в англійській чи кримськотатарській версії має вести на ту саму мову (/en/, /crh/) — рішення Андрія Яніцького, 08.12.2026",
   "bare-url": "Гола адреса в дужках «(https://…)» у тексті — замініть на назву з посиланням, напр. «[IFJ](https://…)» (рішення Андрія Яніцького, 08.12.2026)",
   "cover-source": "cover.sourceUrl веде на загальну сторінку (facebook.com/story.php, головна сайту), а не на конкретний допис чи сторінку фото (рішення Андрія Яніцького, 08.12.2026)",
+  "expired-promo": "Посилання чи банер «Читайте також» на анонс або можливість, дедлайн чи дата якої вже минули — не просуваємо (рішення Андрія Яніцького, 16.12.2026)",
+  "evergreen-promo": "«Читайте також» веде на коротку новину — краще ставити довгий, постійно актуальний текст (статтю, пояснення, гайд) (рішення Андрія Яніцького, 16.12.2026)",
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
@@ -114,7 +116,7 @@ export function personTagsWithoutDossier(tags) {
   return (tags || []).filter(t => PERSON_TAG.test(t) && GIVEN_NAMES.has(t.split(" ")[0]) && !KNOWN_PEOPLE.has(t));
 }
 
-export function lintArticle(a, { file = "" } = {}) {
+export function lintArticle(a, { file = "", linkedArticles = null, now = null } = {}) {
   const issues = [];
   const add = (rule, level, fragment = "", detail = "") =>
     issues.push({ rule, level, message: RULES[rule] + (detail ? ` (${detail})` : ""), fragment });
@@ -268,6 +270,33 @@ export function lintArticle(a, { file = "" } = {}) {
   for (const r of AUTO_RULES) {
     const m = autoRuleMatch(r, a);
     if (m) add(r.id, r.level === "error" ? "error" : "warning", snippet(m.text, m.index, m.match.length), m.field);
+  }
+
+  // Що просуваємо посиланнями (рішення Андрія Яніцького, 16.12.2026): не анонси й можливості з минулим
+  // дедлайном; у «Читайте також» — краще довгі, постійно актуальні тексти. Працює, коли викликач передав
+  // linkedArticles (slug → {deadline, tags}) — scripts/lint-article.mjs читає їх з content/articles.
+  if (linkedArticles) {
+    const refTime = now ? new Date(now) : (a.publishAt && !isNaN(new Date(a.publishAt)) ? new Date(Math.max(Date.now(), new Date(a.publishAt).getTime())) : new Date());
+    const seen = new Set();
+    for (const field of ["bodyMd", "bodyMdEn", "bodyMdCrh"]) {
+      const body = String(a[field] || "");
+      const re = /\[([^\]]*)\]\(https?:\/\/news\.promedia\.report\/(?:[a-z]{2,3}\/)?article\/([a-z0-9-]+)[^)]*\)/gi;
+      let m;
+      while ((m = re.exec(body))) {
+        const slug = m[2];
+        const target = linkedArticles.get ? linkedArticles.get(slug) : linkedArticles[slug];
+        if (!target || slug === a.slug) continue;
+        const lineStart = body.lastIndexOf("\n", m.index) + 1;
+        const isBanner = /^\[(Читайте також|Read also|Okuñız da|Lesen Sie auch|Czytaj także|À lire aussi):/i.test(body.slice(lineStart, m.index + 1)) || /^(Читайте також|Read also|Okuñız da|Lesen Sie auch|Czytaj także|À lire aussi):/i.test(m[1]);
+        const key = `${slug}:${isBanner}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const dl = target.deadline ? resolveDeadline(target.deadline) : null;
+        const expired = dl && dl.at && !dl.rolling && new Date(dl.at).getTime() <= refTime.getTime();
+        if (expired) add("expired-promo", isBanner ? "error" : "warning", m[0].slice(0, 120), `дедлайн ${target.deadline} минув`);
+        else if (isBanner && !(target.tags || []).includes("Статті")) add("evergreen-promo", "warning", m[0].slice(0, 120));
+      }
+    }
   }
 
   // Винятки з обґрунтуванням.
