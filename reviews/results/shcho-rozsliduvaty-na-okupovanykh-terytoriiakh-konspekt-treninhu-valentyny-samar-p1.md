@@ -1,4 +1,4 @@
-# Перевірка: shcho-rozsliduvaty-na-okupovanykh-terytoriiakh-lektsiia-valentyny-samar, прохід 1
+# Перевірка: shcho-rozsliduvaty-na-okupovanykh-terytoriiakh-konspekt-treninhu-valentyny-samar, прохід 1
 
 Рецензент: chatgpt (gpt-5.4-mini) · 2026-12-16T18:04:32.778Z
 
