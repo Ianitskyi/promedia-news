@@ -1,0 +1,42 @@
+{
+  "slug": "taras-shevchenko-cedem",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Тарас Шевченко",
+    "en": "Taras Shevchenko"
+  },
+  "sort": {
+    "uk": "Шевченко Тарас",
+    "en": "Shevchenko Taras"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директор з розвитку Центру демократії та верховенства права",
+    "en": "Development Director, Centre for Democracy and Rule of Law"
+  },
+  "summary": {
+    "uk": "Медіаюрист, засновник Центру демократії та верховенства права, у 2020–2024 роках — заступник міністра культури та інформаційної політики. Кандидат у члени Нацради (2026).",
+    "en": "Media lawyer, founder of the Centre for Democracy and Rule of Law and Deputy Minister of Culture and Information Policy in 2020–2024. Candidate for the National Council (2026)."
+  },
+  "bio": {
+    "uk": "Медіаюрист, засновник і директор з розвитку ГО «Центр демократії та верховенства права» (ЦЕДЕМ, колишній Інститут медіа права). Співавтор законів «Про медіа», «Про доступ до публічної інформації», «Про Суспільне телебачення і радіомовлення України» та «Про рекламу». Співзасновник «Реанімаційного пакету реформ» і Руху ЧЕСНО.\n\nУ 2020–2024 роках — заступник міністра культури та інформаційної політики, з 2022 року — з питань європейської інтеграції; запускав Центр стратегічних комунікацій і проєкт медіаграмотності «Фільтр».\n\nУ 2026 році ЦЕДЕМ висунув його кандидатом у члени Національної ради з питань телебачення і радіомовлення за квотою Верховної Ради.",
+    "en": "Media lawyer, founder and development director of the Centre for Democracy and Rule of Law (CEDEM, formerly the Media Law Institute). Co-author of Ukraine's laws on media, access to public information, public broadcasting and advertising. Co-founder of the Reanimation Package of Reforms and the CHESNO Movement.\n\nIn 2020–2024 he was Deputy Minister of Culture and Information Policy, from 2022 responsible for European integration; he launched the Centre for Strategic Communications and the media literacy project Filter.\n\nIn 2026 CEDEM nominated him for the National Council for Television and Radio Broadcasting under the parliamentary quota."
+  },
+  "nameEvidence": {
+    "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf",
+    "quote": "Шевченко Тарас Сергійович"
+  },
+  "sources": [
+    {
+      "title": "ЦЕДЕМ: Taras Shevchenko",
+      "url": "https://cedem.org.ua/en/?p=45515"
+    },
+    {
+      "title": "Комітет ВР з питань гуманітарної та інформаційної політики: проєкт подання щодо членів Нацради, 18.12.2026",
+      "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf"
+    }
+  ],
+  "updated": "2026-12-16"
+}

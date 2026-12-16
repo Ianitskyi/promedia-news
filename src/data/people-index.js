@@ -1473,6 +1473,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vadym-perenchuk",
+    "tag": "Вадим Перенчук",
+    "aliases": [],
+    "name": {
+      "uk": "Вадим Перенчук",
+      "en": "Vadym Perenchuk"
+    },
+    "role": {
+      "uk": "начальник управління комунікації та зовнішніх зв'язків АРМА",
+      "en": "Head of Communications and External Relations, ARMA"
+    },
+    "summary": {
+      "uk": "Начальник управління комунікації та зовнішніх зв'язків АРМА; кандидат у члени Нацради за квотою Верховної Ради (2026).",
+      "en": "Head of Communications and External Relations at Ukraine's asset recovery agency ARMA; candidate for the National Council under the parliamentary quota (2026)."
+    }
+  },
+  {
     "slug": "valentyn-koval",
     "tag": "Валентин Коваль",
     "aliases": [],
@@ -5627,6 +5644,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maksym-onopriienko",
+    "tag": "Максим Онопрієнко",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Онопрієнко",
+      "en": "Maksym Onopriienko"
+    },
+    "role": {
+      "uk": "член Нацради",
+      "en": "Member of the National Council"
+    },
+    "summary": {
+      "uk": "Член Нацради з травня 2019 року за квотою Верховної Ради. Строк сплив у 2024 році, але нового члена на його місце парламент не призначив.",
+      "en": "Member of the National Council since May 2019 under the parliamentary quota. His term expired in 2024, but parliament has not appointed a successor."
+    }
+  },
+  {
     "slug": "maksym-pikho",
     "tag": "Максим Піхо",
     "aliases": [],
@@ -6309,6 +6343,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Голова правління Національної суспільної телерадіокомпанії України (Суспільне).",
       "en": "Chairman of the Board (CEO) of Suspilne, the National Public Broadcasting Company of Ukraine."
+    }
+  },
+  {
+    "slug": "mykola-shevchuk",
+    "tag": "Микола Шевчук",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Шевчук",
+      "en": "Mykola Shevchuk"
+    },
+    "role": {
+      "uk": "керівник Інформаційного управління Апарату Верховної Ради",
+      "en": "Head of the Information Department, Verkhovna Rada Secretariat"
+    },
+    "summary": {
+      "uk": "Керівник Інформаційного управління Апарату Верховної Ради; кандидат у члени Нацради за квотою Верховної Ради (2026).",
+      "en": "Head of the Information Department of the Verkhovna Rada Secretariat; candidate for the National Council under the parliamentary quota (2026)."
     }
   },
   {
@@ -7199,6 +7250,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-chernysh",
+    "tag": "Олег Черниш",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Черниш",
+      "en": "Oleh Chernysh"
+    },
+    "role": {
+      "uk": "заступник голови Нацради",
+      "en": "Deputy Chair of the National Council"
+    },
+    "summary": {
+      "uk": "Заступник голови Нацради, член регулятора за квотою Верховної Ради з 2014 до 2019 і з 2021 року. Строк повноважень сплив 15 грудня 2026 року.",
+      "en": "Deputy Chair of the National Council and a member under the parliamentary quota in 2014–2019 and since 2021. His term expired on 15 December 2026."
+    }
+  },
+  {
     "slug": "oleksa-shalaiskyi",
     "tag": "Олекса Шалайський",
     "aliases": [
@@ -7215,6 +7283,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один із провідних українських журналістів-розслідувачів, співзасновник видання «Наші гроші», що викривало корупцію в державних закупівлях.",
       "en": "One of Ukraine's leading investigative journalists, co-founder of Nashi Groshi, which exposed corruption in public procurement."
+    }
+  },
+  {
+    "slug": "oleksandr-burmahin",
+    "tag": "Олександр Бурмагін",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Бурмагін",
+      "en": "Oleksandr Burmahin"
+    },
+    "role": {
+      "uk": "член Нацради; кандидат на новий строк за квотою Верховної Ради",
+      "en": "Member of the National Council; candidate for a new term under the parliamentary quota"
+    },
+    "summary": {
+      "uk": "Медіаюрист, член Нацради з грудня 2021 року за квотою Верховної Ради. Його п'ятирічний строк сплив 15 грудня 2026 року; претендує на повторне призначення.",
+      "en": "Media lawyer and member of the National Council since December 2021 under the parliamentary quota. His five-year term expired on 15 December 2026; he is seeking reappointment."
     }
   },
   {
@@ -7662,6 +7747,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
       "en": "Media analyst at the NGO Women in Media and head of research at Internews-Ukraine; co-author of the report Gender Profile of Ukrainian Media 2026."
+    }
+  },
+  {
+    "slug": "olha-herasymiuk",
+    "tag": "Ольга Герасим'юк",
+    "aliases": [],
+    "name": {
+      "uk": "Ольга Герасим'юк",
+      "en": "Olha Herasymiuk"
+    },
+    "role": {
+      "uk": "голова Нацради",
+      "en": "Chair of the National Council"
+    },
+    "summary": {
+      "uk": "Голова Нацради з 2020 року, членкиня регулятора з 2014 року за квотою Верховної Ради. Строк її повноважень сплив 15 грудня 2026 року.",
+      "en": "Chair of the National Council since 2020 and a member since 2014 under the parliamentary quota. Her term expired on 15 December 2026."
     }
   },
   {
@@ -9495,6 +9597,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер зі Львова, який перетворив студентський блог The Ukrainians на медіакомпанію з кількома виданнями й програмою підтримки читачів.",
       "en": "Lviv-born media manager who turned the student blog The Ukrainians into a media company with several outlets and a reader membership programme."
+    }
+  },
+  {
+    "slug": "taras-shevchenko-cedem",
+    "tag": "Тарас Шевченко",
+    "aliases": [],
+    "name": {
+      "uk": "Тарас Шевченко",
+      "en": "Taras Shevchenko"
+    },
+    "role": {
+      "uk": "директор з розвитку Центру демократії та верховенства права",
+      "en": "Development Director, Centre for Democracy and Rule of Law"
+    },
+    "summary": {
+      "uk": "Медіаюрист, засновник Центру демократії та верховенства права, у 2020–2024 роках — заступник міністра культури та інформаційної політики. Кандидат у члени Нацради (2026).",
+      "en": "Media lawyer, founder of the Centre for Democracy and Rule of Law and Deputy Minister of Culture and Information Policy in 2020–2024. Candidate for the National Council (2026)."
     }
   },
   {

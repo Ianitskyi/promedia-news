@@ -1,0 +1,42 @@
+{
+  "slug": "oleksandr-burmahin",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Олександр Бурмагін",
+    "en": "Oleksandr Burmahin"
+  },
+  "sort": {
+    "uk": "Бурмагін Олександр",
+    "en": "Burmahin Oleksandr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "член Нацради; кандидат на новий строк за квотою Верховної Ради",
+    "en": "Member of the National Council; candidate for a new term under the parliamentary quota"
+  },
+  "summary": {
+    "uk": "Медіаюрист, член Нацради з грудня 2021 року за квотою Верховної Ради. Його п'ятирічний строк сплив 15 грудня 2026 року; претендує на повторне призначення.",
+    "en": "Media lawyer and member of the National Council since December 2021 under the parliamentary quota. His five-year term expired on 15 December 2026; he is seeking reappointment."
+  },
+  "bio": {
+    "uk": "Медіаюрист, член Національної ради з питань телебачення і радіомовлення. Верховна Рада призначила його 15 грудня 2021 року; п'ятирічний строк сплив 15 грудня 2026 року.\n\nДо Нацради з 2001 до 2021 року захищав права медіа й журналістів у національних судах і Європейському суді з прав людини, вів тренінги зі свободи вираження поглядів, працював експертом із Венеціанською комісією Ради Європи. У 2017–2021 роках був виконавчим директором ГО «Платформа прав людини», у 2019–2021 роках — членом Ради з питань свободи слова та захисту журналістів при Президентові.\n\nУ 2026 році ГО «Платформа прав людини» висунула його кандидатом на новий строк у Нацраді за квотою Верховної Ради.",
+    "en": "Media lawyer and member of Ukraine's National Council for Television and Radio Broadcasting. Parliament appointed him on 15 December 2021; his five-year term expired on 15 December 2026.\n\nFrom 2001 to 2021 he defended media and journalists in Ukrainian courts and at the European Court of Human Rights, trained journalists on freedom of expression and worked as an expert with the Council of Europe's Venice Commission. He was executive director of the NGO Human Rights Platform in 2017–2021 and a member of the President's Council on Freedom of Speech and Protection of Journalists in 2019–2021.\n\nIn 2026 Human Rights Platform nominated him for a new term under the parliamentary quota."
+  },
+  "nameEvidence": {
+    "url": "https://webportal.nrada.gov.ua/members/burmagin-oleksandr-oleksandrovych/",
+    "quote": "Бурмагін Олександр Олександрович"
+  },
+  "sources": [
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/burmagin-oleksandr-oleksandrovych/"
+    },
+    {
+      "title": "Комітет ВР з питань гуманітарної та інформаційної політики: проєкт подання щодо членів Нацради, 18.12.2026",
+      "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf"
+    }
+  ],
+  "updated": "2026-12-16"
+}
