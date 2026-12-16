@@ -44,18 +44,18 @@
     "Вікторія Рощина"
   ],
   "cover": {
-    "url": "/img/news/profesiia-bez-blysku-gazety.jpg",
+    "remoteUrl": "https://images.pexels.com/photos/5505718/pexels-photo-5505718.jpeg?auto=compress&cs=tinysrgb&w=2400",
     "alt": "Стос складених газет крупним планом",
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_stack_of_newspapers.jpg",
-    "licence": "CC BY-SA 2.0; автор Daniel R. Blume, Вікісховище",
-    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+    "sourceUrl": "https://www.pexels.com/photo/5505718/",
+    "licence": "Ліцензія Pexels; автор Mike van Schoonderwalt",
+    "licenceUrl": "https://www.pexels.com/license/",
     "caption": {
-      "uk": "Стос газет. Ілюстративне фото. Фото: Daniel R. Blume, CC BY-SA 2.0, Вікісховище.",
-      "en": "A stack of newspapers. Illustrative photo. Photo: Daniel R. Blume, CC BY-SA 2.0, Wikimedia Commons.",
-      "crh": "Gazetalar yığını. İllüstrativ foto. Foto: Daniel R. Blume, CC BY-SA 2.0, Vikimediya Commons.",
-      "de": "Ein Stapel Zeitungen. Symbolbild. Foto: Daniel R. Blume, CC BY-SA 2.0, Wikimedia Commons.",
-      "pl": "Stos gazet. Zdjęcie ilustracyjne. Fot. Daniel R. Blume, CC BY-SA 2.0, Wikimedia Commons.",
-      "fr": "Une pile de journaux. Photo d’illustration. Photo : Daniel R. Blume, CC BY-SA 2.0, Wikimedia Commons."
+      "uk": "Ілюстративне фото: стос газет. Фото: Mike van Schoonderwalt / Pexels.",
+      "en": "Illustrative photo: a stack of newspapers. Photo: Mike van Schoonderwalt / Pexels.",
+      "crh": "İllüstrativ fotoresim: gazetalar yığını. Fotoresim: Mike van Schoonderwalt / Pexels.",
+      "de": "Symbolbild: ein Stapel Zeitungen. Foto: Mike van Schoonderwalt / Pexels.",
+      "pl": "Zdjęcie ilustracyjne: stos gazet. Fot. Mike van Schoonderwalt / Pexels.",
+      "fr": "Photo d’illustration : une pile de journaux. Photo : Mike van Schoonderwalt / Pexels."
     }
   },
   "relatedMediaIds": [
