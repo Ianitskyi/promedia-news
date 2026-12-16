@@ -7,7 +7,10 @@
     "Пресреліз",
     "реклама",
     "штучний інтелект",
-    "США"
+    "США",
+    "Alliance for Audited Media",
+    "Local Media Consortium",
+    "IAB Tech Lab"
   ],
   "cover": {
     "url": "/img/news/aam-lmc-open-web-task-force-data-center.jpg",
@@ -24,7 +27,7 @@
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "image",
-  "revision": "2026-12-16-aam-lmc-v1",
+  "revision": "2026-12-16-aam-lmc-v2-brand-tags",
   "preparedAt": "2026-12-16",
   "titleEn": "US media associations to help publishers protect content from AI",
   "excerptEn": "AAM and LMC are launching the Open Web Task Force: publishers will learn to move advertising, subscriptions and data from the browser to their own servers.",
