@@ -11,13 +11,31 @@
   "cardStyle": "image",
   "bodyMd": "Інститут масової інформації (ІМІ) відніс дев'ять справ 2026 року до справ з ознаками тиску на редакції. Це найбільше за 2015–2026 роки.\n\nІМІ — медійна громадська організація, яка з 1995 року захищає свободу слова й журналістів в Україні.\n\nТакі позови називають SLAPP (стратегічні позови проти участі громадськості): їх використовують для юридичного й фінансового тиску, а сам тривалий процес виснажує редакції. Попередній максимум, вісім справ, був 2017 року, [повідомляє ІМІ](https://imi.org.ua/monitorings/imi-zafiksuvav-61-spravu-z-oznakamy-slapp-proty-media-v-ukrayini). ІМІ відносить справу до того року, коли вперше її зафіксував.\n\n==«Для SLAPP перемога не головне, важить сам процес»==, — [пояснює](https://imi.org.ua/news/imi-2026-rik-stav-rekordnym-za-kilkistyu-slapp-pozoviv-proty-media) керівник відділу медіаправа ІМІ **Володимир Зеленчук**.\n\nСеред позовів цього року: ПАТ «Центренерго» вимагає 1 мільйон гривень від редакції розслідувань Bihus.Info, а **Андрій Сокол**, якого, як пише ІМІ, підозрюють у перепродажі бойових дронів, вимагає 1 мільйон гривень від львівського медіа NGL.media.\n\nЗагалом за 12 років ІМІ нарахував 61 таку справу. 38 із 61 позивача — політики, посадовці, органи влади, державні чи комунальні підприємства, силовики, прокурори або судді. Медіа виграли 32 з 39 справ, де суд ухвалив рішення по суті.\n\nЗахистити від таких позовів журналістів і громадських активістів має [законопроєкт № 16117](https://www.coe.int/web/kyiv/-/ukraine-registers-draft-law-on-combating-slapp-lawsuits-developed-with-council-of-europe-support), який розробили за підтримки Ради Європи й зареєстрували у Верховній Раді 30 вересня 2026 року. Поки що це лише проєкт: він не забороняє подавати позови, але має дати судам змогу рано відхиляти явно необґрунтовані позови й зменшити фінансовий тягар для відповідачів.\n\n---\n\n*Суддівський молоток, ілюстративне фото. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
   "cover": {
-    "commonsFile": "Gavel (8890290708).jpg",
-    "width": 1000,
-    "alt": "Суддівський молоток",
+    "commonsFile": "Courtroom One Gavel - Flickr - Joe Gratz.jpg",
+    "width": 1280,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg",
+    "alt": "Дерев’яний суддівський молоток поруч із підставкою в залі суду",
     "caption": {
-      "uk": "Суддівський молоток, ілюстративне фото. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
-      "en": "A judge's gavel, illustrative photo. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
-      "crh": "Hakim çekici, illüstrativ fotoresim. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+      "uk": "Суддівський молоток, ілюстративне фото. Фото: Joe Gratz / Вікісховище, CC0 1.0.",
+      "en": "A judge’s gavel (illustrative photo). Photo: Joe Gratz / Wikimedia Commons, CC0 1.0.",
+      "crh": "Hakim çekici (illüstrativ fotoresim). Fotoresim: Joe Gratz / Wikimedia Commons, CC0 1.0.",
+      "de": "Richterhammer (Symbolfoto). Foto: Joe Gratz / Wikimedia Commons, CC0 1.0.",
+      "pl": "Młotek sędziowski (zdjęcie ilustracyjne). Fot.: Joe Gratz / Wikimedia Commons, CC0 1.0.",
+      "fr": "Marteau de juge (photo d’illustration). Photo : Joe Gratz / Wikimedia Commons, CC0 1.0."
+    },
+    "focus": {
+      "mobile": {
+        "x": 58,
+        "y": 59
+      },
+      "feed": {
+        "x": 58,
+        "y": 59
+      },
+      "social": {
+        "x": 58,
+        "y": 59
+      }
     }
   },
   "titleEn": "Ukrainian media hit by a record number of lawsuits in 2026",
@@ -31,12 +49,13 @@
   "tts": false,
   "relatedMediaIds": [],
   "publishAt": "2026-12-15T18:00:00+02:00",
-  "revision": "2026-12-15-v1",
+  "revision": "2026-12-16-v2-gavel-cover",
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
     "at": "2026-12-14T18:58:00+02:00",
     "quote": "«Окей» … «Українські медіа рекордно потерпають від юридичних позовів у 2026 році Краще» [ранковий добір] … «ок» [18:58, правки фактчеку]",
     "session": "claude.ai, проєкт ProMedia News"
-  }
+  },
+  "coverRevision": "2026-12-16-v2-gavel-cover"
 }
