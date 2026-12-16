@@ -31,7 +31,7 @@
       "головна редакторка, засновниця, керівниця мережі"
     ]
   ],
-  "updated": "2026-12-02",
+  "updated": "2026-12-17",
   "sources": [
     {
       "title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0 (02.12.2026)",
@@ -40,6 +40,14 @@
     {
       "title": "ПроМедіа: Онлайн-тренінг для регіональних медіа про міжнародну видимість",
       "url": "https://news.promedia.report/article/onlain-treninh-dlia-rehionalnykh-media-pro-mizhnarodnu-vydymist-reiestratsiia-do-4-hrudnia"
+    },
+    {
+      "title": "ПроМедіа: «Вікно Відновлення» зареєструвалося як онлайн-медіа (16.12.2026)",
+      "url": "https://news.promedia.report/article/vikno-vidnovlennia-zareiestruvalosia-yak-onlain-media"
     }
-  ]
+  ],
+  "nameEvidence": {
+    "url": "https://recovery.win/about",
+    "quote": "– розповідає координаторка медіамережі Анастасія Руденко."
+  }
 }

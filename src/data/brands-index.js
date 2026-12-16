@@ -380,6 +380,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vikno-vidnovlennia",
+    "tag": "Вікно Відновлення",
+    "aliases": [
+      "Recovery Window",
+      "recovery.win"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Вікно Відновлення",
+      "en": "Recovery Window"
+    },
+    "type": {
+      "uk": "мережа регіональних медіа й аналітичних центрів, громадська організація та онлайн-медіа",
+      "en": "network of regional media and think tanks, NGO and online media outlet"
+    },
+    "summary": {
+      "uk": "Медіамережа, що об'єднує понад 135 незалежних медіа, громадських організацій та аналітичних центрів і стежить за відбудовою України.",
+      "en": "Media network uniting more than 135 independent media outlets, NGOs and think tanks that monitors Ukraine's reconstruction."
+    }
+  },
+  {
     "slug": "hlavkom",
     "tag": "Главком",
     "aliases": [],
@@ -1214,6 +1237,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Харківська незалежна медіагрупа зі спільнотою прихильників.",
       "en": "Kharkiv independent media group with a supporters' community."
+    }
+  },
+  {
+    "slug": "natsrada",
+    "tag": "Національна рада України з питань телебачення і радіомовлення",
+    "aliases": [
+      "Нацрада",
+      "Національна рада"
+    ],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Національна рада України з питань телебачення і радіомовлення",
+      "en": "National Council of Ukraine on Television and Radio Broadcasting"
+    },
+    "type": {
+      "uk": "державний регулятор у сфері медіа",
+      "en": "state media regulator"
+    },
+    "summary": {
+      "uk": "Конституційний колегіальний орган, який наглядає за дотриманням законодавства про медіа, ліцензує мовників і реєструє медіа в Україні.",
+      "en": "Constitutional collegial body that oversees compliance with media legislation, licenses broadcasters and registers media in Ukraine."
     }
   },
   {
