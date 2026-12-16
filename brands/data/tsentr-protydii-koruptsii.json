@@ -1,0 +1,80 @@
+{
+  "slug": "tsentr-protydii-koruptsii",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Центр протидії корупції",
+    "en": "Anti-Corruption Action Centre"
+  },
+  "sort": {
+    "uk": "Центр протидії корупції",
+    "en": "Anti-Corruption Action Centre"
+  },
+  "aliases": [
+    "ЦПК",
+    "AntAC"
+  ],
+  "match": [
+    "re:Центр(у|ом|і)? протидії корупції",
+    "re:(?<![\\p{L}\\p{N}])ЦПК(?![\\p{L}\\p{N}])",
+    "AntAC",
+    "Anti-Corruption Action Centre",
+    "Anti-Corruption Action Center",
+    "antac.org.ua"
+  ],
+  "type": {
+    "uk": "українська антикорупційна громадська організація",
+    "en": "Ukrainian anti-corruption NGO"
+  },
+  "summary": {
+    "uk": "Київська громадська організація, яка з 2012 року робить антикорупційні розслідування, адвокацію й власний відеоконтент про корупцію у владі.",
+    "en": "Kyiv-based NGO that has been producing anti-corruption investigations, advocacy and its own video content on corruption in government since 2012."
+  },
+  "bio": {
+    "uk": "Центр протидії корупції (ЦПК) зареєстровано в Києві 2012 року. Організацію заснували Віталій Шабунін, який очолює правління, і Дар'я Каленюк, виконавча директорка. ЦПК виступає за прозорість і підзвітність державних органів.\n\nКрім аналітики й адвокації законів, ЦПК поширює свої розслідування через власні медіаканали. На YouTube-каналі організації виходять відео про корупційні справи й регулярні ефіри, які веде Віталій Шабунін, зокрема разом із журналістом Юрієм Ніколовим. Організація також веде Telegram-канал, сторінки у Facebook, X та Instagram.\n\nУ грудні 2026 року ЦПК застеріг, що постанова Кабміну про обмеження доступу до публічних електронних реєстрів закриє адреси нерухомості й кадастрові номери всіх власників і завадить журналістам перевіряти декларації посадовців."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2012, Київ"
+    ]
+  ],
+  "website": "https://antac.org.ua",
+  "wiki": [
+    "uk:Центр протидії корупції",
+    "en:Anti-Corruption Action Center"
+  ],
+  "sources": [
+    {
+      "title": "Сайт Центру протидії корупції",
+      "url": "https://antac.org.ua"
+    },
+    {
+      "title": "Opendatabot: ГО «Центр протидії корупції», дата реєстрації",
+      "url": "https://opendatabot.ua/c/38238280"
+    },
+    {
+      "title": "Sigrid Rausing Trust: Anti-Corruption Action Centre (AntAC)",
+      "url": "https://www.sigrid-rausing-trust.org/grantee/anti-corruption-action-centre-antac/"
+    },
+    {
+      "title": "NED: Anti-Corruption Action Center Pushes for Transparency in Ukraine",
+      "url": "https://ned.org/anti-corruption-action-center-pushes-for-transparency-in-ukraine"
+    },
+    {
+      "title": "ЦПК: прямий ефір на YouTube-каналі ЦПК, 13 липня 2025",
+      "url": "https://antac.org.ua/news/sprava-ofisu-prezydenta-proty-shabunina-priamyy-efir-tspk-pro-vsi-detali-sohodni-o-19-00/"
+    },
+    {
+      "title": "Telegram-канал ЦПК: відео Віталія Шабуніна та Юрія Ніколова на YouTube-каналі ЦПК",
+      "url": "https://t.me/s/fuckcorruption/3340"
+    },
+    {
+      "title": "ЦПК про постанову щодо закриття даних про нерухомість, 15 грудня 2026",
+      "url": "https://antac.org.ua/news/uryad-zelenskogo-planu%d1%94-zakriti-usi-dani-pro-neruhome-majno-cze-dopomozhe-sbushnikam-ta-inshim-chinovnikam-nabrehati-u-deklaracziyah-za-2026-rik/"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-16"
+}
