@@ -1,0 +1,46 @@
+{
+  "slug": "brad-greenwood",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Бред Грінвуд",
+    "en": "Brad Greenwood"
+  },
+  "sort": {
+    "uk": "Грінвуд Бред",
+    "en": "Greenwood Brad"
+  },
+  "role": {
+    "uk": "професор інформаційних систем, Університет Джорджа Мейсона",
+    "en": "Professor of information systems, George Mason University"
+  },
+  "summary": {
+    "uk": "Досліджує, як закриття місцевих газет у США пов'язане з корупцією.",
+    "en": "Studies how local newspaper closures in the US relate to corruption."
+  },
+  "bio": {
+    "uk": "Бред Грінвуд — професор інформаційних систем і управління операціями Коледжу бізнесу імені Дональда Костелло Університету Джорджа Мейсона (США). Разом із Тедом Мезерлі опублікував у журналі MIS Quarterly (2024) дослідження про те, що після закриття великої щоденної газети в окрузі ставало більше обвинувачень у корупції. 2025 року написав про це колонку для Columbia Journalism Review.",
+    "en": "Brad Greenwood is a professor of information systems and operations management at the Donald G. Costello College of Business, George Mason University (US). With Ted Matherly he published in MIS Quarterly (2024) a study finding that corruption charges rose after a major daily newspaper closed. In 2025 he wrote about it for the Columbia Journalism Review."
+  },
+  "facts": [
+    [
+      "Установа",
+      "Університет Джорджа Мейсона"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Columbia Journalism Review: When Local Newspapers Die, Corruption Festers, 2025",
+      "url": "https://www.cjr.org/analysis/local-newspapers-corruption.php"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.cjr.org/analysis/local-newspapers-corruption.php",
+    "quote": "Brad N. Greenwood is a professor of information systems and operations management"
+  },
+  "updated": "2026-12-16",
+  "aliases": [
+    "Brad N. Greenwood"
+  ]
+}
