@@ -57,5 +57,10 @@
     }
   ],
   "methodology": "santa_stats counts a game and its enrolled participants only when every result email and mandatory organizer report was accepted by the mail provider, then deletes game records. Counts are participations, not unique people or delivered gifts. Ongoing counts include all still-stored open/waiting games, including those without members and those past registration deadlines. Active profile count is 17 across six games. A snapshot, not a forecast.",
-  "history_note": "Seven recorded checks, not daily statistics. Original launch-day zero omitted: no independently verified launch-day counter reading. Earlier records include completed games as well as participations."
+  "history_note": "Seven recorded checks, not daily statistics. Original launch-day zero omitted: no independently verified launch-day counter reading. Earlier records include completed games as well as participations.",
+  "completed_games_reporting_date": "2026-12-15",
+  "reporting_date_verification": {
+    "checked": "2026-12-16",
+    "basis": "The mail provider metadata cover the interval from 14 December through the next draw after the snapshot. No transactional notifications were sent between 16 December 00:00 and 00:10 Kyiv; the last participant result before midnight was sent on 15 December at 16:41 Kyiv, and the next draw results were sent on 16 December at 00:28 Kyiv. Completed-game totals in the 00:10 snapshot therefore also describe the end of 15 December. Unfinished-game figures retain their explicit 16 December 00:10 snapshot date. No recipients, game names or email bodies are published."
+  }
 }
