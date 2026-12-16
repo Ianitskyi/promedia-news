@@ -2,7 +2,7 @@
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
 updated: 16 December 2026
-updatedLabel: Updated
+updatedLabel: Last updated
 ---
 
 ProMedia is "media about media": we cover journalism, media people and press freedom in Ukraine and around the world. The site is run by a small team at the Ukrainian NGO ProMedia. Here we explain openly the rules we work by, how we use artificial intelligence and how we correct mistakes.
