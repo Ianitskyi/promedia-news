@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Dinaw_Mengestu",
+    "quote": "Dinaw Mengestu - Wikipedia"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Dinaw_Mengestu_3041199.JPG/500px-Dinaw_Mengestu_3041199.JPG",
+    "author": "Slowking",
+    "license": "GFDL 1.2",
+    "licenseUrl": "http://www.gnu.org/licenses/old-licenses/fdl-1.2.html",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dinaw_Mengestu_3041199.JPG",
+    "sourceName": "Вікісховище"
+  }
 }

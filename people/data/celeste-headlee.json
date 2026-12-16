@@ -35,5 +35,17 @@
       "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/mistrust-of-national-outlets-will-grow/",
+    "quote": "Celeste Headlee is an assistant professor at Morgan State University’s School of Global Journalism and Communication."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Celeste_Headlee%2C_co-host_of_The_Takeaway%2C_April%2C_2012.jpg/500px-Celeste_Headlee%2C_co-host_of_The_Takeaway%2C_April%2C_2012.jpg",
+    "author": "Sheryl Victor Levy",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Celeste_Headlee,_co-host_of_The_Takeaway,_April,_2012.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

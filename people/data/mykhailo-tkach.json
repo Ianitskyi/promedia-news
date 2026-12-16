@@ -42,7 +42,13 @@
       "журналіст",
       "Українська правда",
       "розслід"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Mykhailo_Tkach-IMG_3322.jpg/500px-Mykhailo_Tkach-IMG_3322.jpg",
+    "author": "Дмитро Ларін",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mykhailo_Tkach-IMG_3322.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -66,7 +72,11 @@
       "url": "https://espreso.tv/kultura-laureatami-premii-imeni-georgiya-gongadze-2026-stali-olga-rudenko-ta-mikhaylo-tkach"
     }
   ],
-  "updated": "2026-11-17",
+  "nameEvidence": {
+    "url": "https://forbes.ua/news/u-vidni-vidpustili-zurnalista-mixaila-tkaca-mzs-ziasovuje-obstaviti-zatrimannia-09102026-42811",
+    "quote": "МЗС України підтвердило звільнення журналіста Михайла Ткача у Відні — Forbes.ua"
+  },
+  "updated": "2026-12-16",
   "aliases": [],
   "kind": "journalist"
 }

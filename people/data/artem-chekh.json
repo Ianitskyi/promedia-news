@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Artem_Chekh",
+    "quote": "Artem Chekh (born Artem Oleksandrovych Cherednyk; Ukrainian: Aртем Олександрович Чередник; born 13 June 1985) is a Ukrainian writer and journalist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/%D0%92%D0%9F_%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%A7%D0%B5%D1%85.jpg/500px-%D0%92%D0%9F_%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%A7%D0%B5%D1%85.jpg",
+    "author": "Участник:Russianname",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%92%D0%9F_%D0%90%D1%80%D1%82%D0%B5%D0%BC_%D0%A7%D0%B5%D1%85.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

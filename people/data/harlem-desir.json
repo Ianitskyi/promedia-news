@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Harlem_D%C3%A9sir",
+    "quote": "Harlem Jean-Philippe Désir (French: [aʁlɛm deziʁ]; born 25 November 1959) is a French politician who served as leader of the Socialist Party (PS) from 2012 to 2014."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Harlem_D%C3%A9sir_01.JPG/500px-Harlem_D%C3%A9sir_01.JPG",
+    "author": "Andy Mabbett",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Harlem_D%C3%A9sir_01.JPG",
+    "sourceName": "Вікісховище"
+  }
 }

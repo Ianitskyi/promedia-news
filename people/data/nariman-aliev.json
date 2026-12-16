@@ -51,5 +51,17 @@
       "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Nariman_Aliev",
+    "quote": "Nariman Ridvanovych Aliev (Ukrainian: Наріман Рідьванович Алієв, Crimean Tatar: Nariman Ridvan oğlu Aliyev) (born 15 December 1992) is a Ukrainian director and screenwriter of Crimean Tatar origin."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/04/Nariman_Aliev_%28cropped%29.jpg",
+    "author": "LeonNef",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nariman_Aliev_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

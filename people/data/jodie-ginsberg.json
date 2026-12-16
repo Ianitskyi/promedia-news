@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Jodie_Ginsberg",
+    "quote": "Jodie Ginsberg is a British journalist and the chief executive of the Committee to Protect Journalists, a position she has held since 2022."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Jodie_Ginsberg_at_the_International_Journalism_Festival_2024_in_Perugia%2C_Italy_%28cropped%29.jpg/500px-Jodie_Ginsberg_at_the_International_Journalism_Festival_2024_in_Perugia%2C_Italy_%28cropped%29.jpg",
+    "author": "Jay Dixit",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jodie_Ginsberg_at_the_International_Journalism_Festival_2024_in_Perugia,_Italy_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

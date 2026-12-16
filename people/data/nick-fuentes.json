@@ -41,5 +41,17 @@
       "url": "https://news.promedia.report/article/yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv"
     }
   ],
-  "updated": "2026-11-26"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Nick_Fuentes",
+    "quote": "Nicholas Joseph Fuentes (born August 18, 1998) is an American far-right political commentator, live streamer, and influencer."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/95/Nick_Fuentes_screencap_from_July_2022_virtual_debate.png",
+    "author": "Modern-Day Debate",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nick_Fuentes_screencap_from_July_2022_virtual_debate.png",
+    "sourceName": "Вікісховище"
+  }
 }

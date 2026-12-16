@@ -51,9 +51,17 @@
       "url": "https://news.promedia.report/article/norvezka-vg-otsiniuie-teksty-ne-lyshe-za-klikamy-a-i-za-unikalnistiu"
     }
   ],
-  "updated": "2026-12-15",
+  "updated": "2026-12-16",
   "nameEvidence": {
     "url": "https://kommunikasjon.ntb.no/pressemelding/19101487/gard-steiro-blir-ny-leder-for-schibsted-news-media?lang=no",
     "quote": "Gard Steiro blir ny leder for Schibsted News Media"
+  },
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NMD_2019_toppm%C3%B8tet_2019_13_%2846893491935%29_%28cropped%29.jpg/500px-NMD_2019_toppm%C3%B8tet_2019_13_%2846893491935%29_%28cropped%29.jpg",
+    "author": "Thor Brødreskift / Nordiske Mediedager",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:NMD_2019_toppm%C3%B8tet_2019_13_(46893491935)_(cropped).jpg",
+    "sourceName": "Вікісховище"
   }
 }

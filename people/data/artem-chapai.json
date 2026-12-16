@@ -48,5 +48,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Artem_Chapeye",
+    "quote": "Artem Chapeye (Ukrainian: Артем Чапай), the literary pseudonym of Anton Vasilyovich Vodyanyi (Ukrainian: Антон Васильович Водяний, born 2 December 1981), is a Ukrainian writer, reporter, translator, and activist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Artem_Chapeye_2015.jpg/500px-Artem_Chapeye_2015.jpg",
+    "author": "Rafał Komorowski",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Artem_Chapeye_2015.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

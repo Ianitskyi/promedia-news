@@ -47,5 +47,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Viet_Thanh_Nguyen",
+    "quote": "Viet Thanh Nguyen (Vietnamese: Nguyễn Thanh Việt; born March 13, 1971) is a South Vietnamese-born American professor and novelist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Viet_Thanh_Nguyen_at_the_2024_Library_of_Congress_National_Book_Festival_in_Washington%2C_D.C._on_August_24%2C_2024_%28cropped%29.jpg/500px-Viet_Thanh_Nguyen_at_the_2024_Library_of_Congress_National_Book_Festival_in_Washington%2C_D.C._on_August_24%2C_2024_%28cropped%29.jpg",
+    "author": "Library of Congress Life",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Viet_Thanh_Nguyen_at_the_2024_Library_of_Congress_National_Book_Festival_in_Washington,_D.C._on_August_24,_2024_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

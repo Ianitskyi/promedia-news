@@ -50,5 +50,17 @@
       "url": "https://news.promedia.report/article/hranty-do-500-tysiach-dolariv-dlia-redaktsii-shcho-pyshut-pro-shtuchnyi-intelekt"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Kevin_Roose",
+    "quote": "Kevin Burns Roose (born 1987 or 1988) is a San Francisco-based American author and journalist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Kevin_Roose.jpg/500px-Kevin_Roose.jpg",
+    "author": "Ståle Grut / NRKbeta",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Kevin_Roose.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

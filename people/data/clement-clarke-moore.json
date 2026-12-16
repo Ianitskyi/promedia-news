@@ -38,7 +38,13 @@
     "wiki": [],
     "check": [
       "Clement Clarke Moore"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore.png/500px-The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore.png",
+    "author": "Engraved by J. W. Evans",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Author_of_%27A_Visit_from_St._Nicholas%27_-_Clement_C._Moore.png",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -54,5 +60,9 @@
       "url": "https://blogs.loc.gov/loc/2020/12/a-visit-from-santa-who-you-might-not-recognize/"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://poets.org/poet/clement-clarke-moore",
+    "quote": "Clement Clarke Moore was born on July 15, 1779, in New York City.  He received a BA from Columbia College in 1798 and an MA in 1801."
+  },
+  "updated": "2026-12-16"
 }

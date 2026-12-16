@@ -35,5 +35,17 @@
       "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Gina_Chua",
+    "quote": "Gina Chua is a Singaporean journalist serving as the executive editor of the media startup Semafor, and executive director of the Tow-Knight Center at the Craig Newmark Graduate School of Journalism at the City University of New York."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Gina_Chua_at_CPJ%27s_NYC_headquarters.jpg/500px-Gina_Chua_at_CPJ%27s_NYC_headquarters.jpg",
+    "author": "CPJ Photos",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gina_Chua_at_CPJ%27s_NYC_headquarters.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

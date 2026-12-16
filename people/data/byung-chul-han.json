@@ -51,5 +51,17 @@
       "url": "https://news.promedia.report/article/vohnyshche-v-navushnykakh-chomu-my-hodynamy-dyvymosia-yak-liudy-rozmovliaiut"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Byung-Chul_Han",
+    "quote": "Byung-Chul Han (Korean: 한병철; born 1959) is a South Korean-born German philosopher, Catholic theologian and cultural theorist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2015_Byung-Chul_Han_%28cropped%292.jpg/500px-2015_Byung-Chul_Han_%28cropped%292.jpg",
+    "author": "ActuaLitté",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2015_Byung-Chul_Han_(cropped)2.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

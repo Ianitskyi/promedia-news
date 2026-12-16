@@ -50,10 +50,20 @@
       "url": "https://news.promedia.report/article/tramp-proty-presy-khto-vyhrav-khto-prohrav-a-khto-domovyvsia"
     }
   ],
-  "updated": "2026-11-28",
+  "nameEvidence": {
+    "url": "https://www.upi.com/Top_News/US/2026/11/10/court-upholds-voice-of-america-director-restoration/1601794351444",
+    "quote": "A federal appeals court ruled Tuesday that that a lower court’s order restoring Voice of America director Michael Abramowitz to his role should stand."
+  },
+  "updated": "2026-12-16",
   "photo": {
     "wiki": [
       "en:Michael Abramowitz"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Michael_J._Abramowitz%2C_president_of_Freedom_House_%282018%29.jpg/500px-Michael_J._Abramowitz%2C_president_of_Freedom_House_%282018%29.jpg",
+    "author": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Michael_J._Abramowitz,_president_of_Freedom_House_(2018).jpg",
+    "sourceName": "Вікісховище"
   }
 }

@@ -37,7 +37,13 @@
   "wiki": [],
   "check": [
    "Andrej Babiš"
-  ]
+  ],
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Andrej_Babi%C5%A1_2025_%28cropped%29.jpg/500px-Andrej_Babi%C5%A1_2025_%28cropped%29.jpg",
+  "author": "Vox España",
+  "license": "CC0",
+  "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Andrej_Babi%C5%A1_2025_(cropped).jpg",
+  "sourceName": "Вікісховище"
  },
  "sources": [
   {
@@ -57,5 +63,9 @@
    "url": "https://news.promedia.report/article/chomu-chekhy-zakhyshchaiut-svoho-suspilnoho-movnyka-a-ukraintsi-ni"
   }
  ],
- "updated": "2026-11-29"
+ "nameEvidence": {
+  "url": "https://en.wikipedia.org/wiki/Andrej_Babi%C5%A1",
+  "quote": "Andrej Babiš (born 2 September 1954) is a Czech politician and businessman who has been the prime minister of the Czech Republic since December 2025, having previously served as prime minister from 2017 to 2021."
+ },
+ "updated": "2026-12-16"
 }

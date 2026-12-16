@@ -60,5 +60,17 @@
       "url": "https://news.promedia.report/article/chomu-bob-vudvord-zaklykav-dzheffa-bezosa-prodaty-the-washington-post"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://uk.wikipedia.org/wiki/%D0%91%D0%BE%D0%B1_%D0%92%D1%83%D0%B4%D0%B2%D0%BE%D1%80%D0%B4",
+    "quote": "Боб Вудворд (англ. Robert Upshur «Bob» Woodwar; нар. 26 березня 1943(1943-03-26)[…] (83 роки), Женева  (Іллінойс, США)) — американський журналіст, редактор газети «The Washington Post» з 1971 року."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/DIG13846-061.jpg/500px-DIG13846-061.jpg",
+    "author": "Bob Woodward",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:DIG13846-061.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

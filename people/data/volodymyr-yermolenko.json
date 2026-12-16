@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie",
+    "quote": "Президент Українського ПЕН Володимир Єрмоленко розповів, що він і більшість Виконавчої ради голосували за виключення, але ПЕН — демократична спільнота, і рішення зборів треба поважати."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Yermolenko_2025.jpg/500px-Yermolenko_2025.jpg",
+    "author": "Олександра Оберенко",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yermolenko_2025.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

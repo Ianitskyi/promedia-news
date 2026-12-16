@@ -50,5 +50,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Robert_M%C3%A9nard",
+    "quote": "Robert Ménard (French: [ʁɔbɛʁ menaʁ]; born 6 July 1953) is a French politician and former journalist who has served as Mayor of Béziers since 2014."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Robert_M%C3%A9nard_Meeting_-0664.jpg/500px-Robert_M%C3%A9nard_Meeting_-0664.jpg",
+    "author": "Pablo029",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Robert_M%C3%A9nard_Meeting_-0664.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

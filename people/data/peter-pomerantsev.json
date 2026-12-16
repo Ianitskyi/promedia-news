@@ -29,7 +29,15 @@
   ],
   "photo": {
     "wiki": [],
-    "check": ["Pomerantsev"]
+    "check": [
+      "Pomerantsev"
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Peter_Pomerantsev_%282019%29%2C_FORUM_2000%2C_Prague.jpg/500px-Peter_Pomerantsev_%282019%29%2C_FORUM_2000%2C_Prague.jpg",
+    "author": "Jindřich Nosek (NoJin)",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Peter_Pomerantsev_(2019),_FORUM_2000,_Prague.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {"title": "Forbes Ukraine: інтерв'ю з Пітером Померанцевим, 04.07.2025", "url": "https://forbes.ua/svit/pozbaviti-putina-kontrolyu-yakikh-urokiv-vchit-ukrainu-propagandist-shcho-perekhitriv-gitlera-intervyu-z-pismennikom-piterom-pomerantsevim-04072025-31039"},
@@ -37,7 +45,7 @@
     {"title": "NAFO 69th Sniffing Brigade: Inside Putin's Propaganda Machine with Peter Pomerantsev, 25.11.2026", "url": "https://www.youtube.com/watch?v=pyGLAlR3xik"},
     {"title": "ПроМедіа: Пітер Померанцев розповів про головний наратив Кремля та інновації в пропаганді", "url": "https://news.promedia.report/article/pomerantsev-holovnyi-naratyv-kremlia"}
   ],
-  "updated": "2026-12-07",
+  "updated": "2026-12-16",
   "nameEvidence": {
     "url": "https://forbes.ua/svit/pozbaviti-putina-kontrolyu-yakikh-urokiv-vchit-ukrainu-propagandist-shcho-perekhitriv-gitlera-intervyu-z-pismennikom-piterom-pomerantsevim-04072025-31039",
     "quote": "Розповідає журналіст і письменник Пітер Померанцев"

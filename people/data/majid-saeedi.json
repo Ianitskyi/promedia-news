@@ -29,7 +29,15 @@
   ],
   "photo": {
     "wiki": [],
-    "check": ["Majid Saeedi"]
+    "check": [
+      "Majid Saeedi"
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Majid_Saeedi_Photographer.jpg/500px-Majid_Saeedi_Photographer.jpg",
+    "author": "Sahar410",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Majid_Saeedi_Photographer.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {"title": "Press Emblem Campaign: спецзвіт про репресії проти преси в Ірані, 27.11.2026", "url": "https://www.pressemblem.ch"},
@@ -37,5 +45,9 @@
     {"title": "ПроМедіа: Іран посилив репресії проти журналістів. Звіт PEC", "url": "https://news.promedia.report/article/pec-iran-posylyv-represii-proty-zhurnalistiv"}
   ],
   "aliases": ["Majid Saeedi"],
-  "updated": "2026-11-27"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Majid_Saeedi",
+    "quote": "Majid Saeedi (Persian: مجید سعیدی; born 1974) is an Iranian documentary photographer."
+  },
+  "updated": "2026-12-16"
 }

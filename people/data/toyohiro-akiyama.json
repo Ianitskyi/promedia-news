@@ -47,5 +47,17 @@
       "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Toyohiro_Akiyama",
+    "quote": "Toyohiro Akiyama (秋山 豊寛, Akiyama Toyohiro; 22 July 1942 – 26 August 2026) was a Japanese television journalist and academic who was a professor at Kyoto University of Art and Design."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Toyohiro-Akiyama-First-Japanese-Person-in-Space-1990.png/500px-Toyohiro-Akiyama-First-Japanese-Person-in-Space-1990.png",
+    "author": "NASA",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Toyohiro-Akiyama-First-Japanese-Person-in-Space-1990.png",
+    "sourceName": "Вікісховище"
+  }
 }
