@@ -125,6 +125,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alisa-yurchenko",
+    "tag": "Аліса Юрченко",
+    "aliases": [],
+    "name": {
+      "uk": "Аліса Юрченко",
+      "en": "Alisa Yurchenko"
+    },
+    "role": {
+      "uk": "журналістка-розслідувачка The Kyiv Independent",
+      "en": "investigative reporter at The Kyiv Independent"
+    },
+    "summary": {
+      "uk": "Журналістка-розслідувачка The Kyiv Independent, яка спеціалізується на міжнародних розслідуваннях, зокрема про обхід санкцій і російський бізнес.",
+      "en": "Investigative reporter at The Kyiv Independent specialising in international investigations, including sanctions evasion and Russian business."
+    }
+  },
+  {
     "slug": "alona-bereza",
     "tag": "Альона Береза",
     "aliases": [
@@ -1490,6 +1507,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valentyna-samar",
+    "tag": "Валентина Самар",
+    "aliases": [],
+    "name": {
+      "uk": "Валентина Самар",
+      "en": "Valentyna Samar"
+    },
+    "role": {
+      "uk": "засновниця й головна редакторка Центру журналістських розслідувань",
+      "en": "Founder and editor-in-chief of the Center for Journalistic Investigations"
+    },
+    "summary": {
+      "uk": "Журналістка-розслідувачка, яка спеціалізується на темах російської окупації Криму, колабораціонізму та воєнних злочинів Росії.",
+      "en": "Investigative journalist specialising in Russia's occupation of Crimea, collaborationism and Russian war crimes."
+    }
+  },
+  {
     "slug": "valentyna-troian",
     "tag": "Валентина Троян",
     "aliases": [],
@@ -1809,6 +1843,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український коментатор кіберспорту й спорту, відомий під ніком V1lat, співзасновник медіакомпанії Maincast.",
       "en": "Ukrainian esports and sports commentator known as V1lat, co-founder of the media company Maincast."
+    }
+  },
+  {
+    "slug": "vitalii-husak",
+    "tag": "Віталій Гусак",
+    "aliases": [],
+    "name": {
+      "uk": "Віталій Гусак",
+      "en": "Vitalii Husak"
+    },
+    "role": {
+      "uk": "юрист, керівник юридичного напряму ІРРП",
+      "en": "lawyer, head of legal programmes at the Institute for Regional Press Development"
+    },
+    "summary": {
+      "uk": "Медіаюрист Інституту розвитку регіональної преси, який консультує журналістів-розслідувачів щодо доступу до інформації й правових ризиків публікацій.",
+      "en": "Media lawyer at the Institute for Regional Press Development who advises investigative journalists on access to information and the legal risks of publication."
     }
   },
   {
@@ -2339,6 +2390,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Речник МЗС України з липня 2024 року; до державної служби — журналіст, продюсер німецького телеканалу ARD в Україні та власкор Укрінформу.",
       "en": "Spokesperson for Ukraine's Foreign Ministry since July 2024; formerly a journalist, ARD producer in Ukraine and Ukrinform correspondent."
+    }
+  },
+  {
+    "slug": "heorhii-shabaiev",
+    "tag": "Георгій Шабаєв",
+    "aliases": [],
+    "name": {
+      "uk": "Георгій Шабаєв",
+      "en": "Heorhii Shabaiev"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+      "en": "investigative journalist at Schemes (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач проєкту «Схеми» Радіо Свобода, який досліджує корупцію, діяльність посадовців і зв'язки бізнесу з Росією.",
+      "en": "Investigative journalist at RFE/RL's Schemes project who covers corruption, officials' conduct and business ties with Russia."
     }
   },
   {
@@ -4855,6 +4923,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kyrylo-ovsianyi",
+    "tag": "Кирило Овсяний",
+    "aliases": [],
+    "name": {
+      "uk": "Кирило Овсяний",
+      "en": "Kyrylo Ovsianyi"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+      "en": "investigative journalist at Schemes (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач «Схем», який працює з відкритими джерелами, супутниковими знімками й іншими OSINT-інструментами.",
+      "en": "Schemes investigative journalist who works with open sources, satellite imagery and other OSINT tools."
+    }
+  },
+  {
     "slug": "kim-philby",
     "tag": "Кім Філбі",
     "aliases": [
@@ -7010,6 +7095,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-baturin",
+    "tag": "Олег Батурін",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Батурін",
+      "en": "Oleh Baturin"
+    },
+    "role": {
+      "uk": "журналіст Центру журналістських розслідувань",
+      "en": "journalist at the Center for Journalist Investigations"
+    },
+    "summary": {
+      "uk": "Херсонський журналіст, якого російські окупанти утримували в полоні у березні 2022 року; розслідує депортацію українців з Херсонщини.",
+      "en": "Kherson journalist held captive by Russian occupiers in March 2022; investigates deportations of Ukrainians from Kherson region."
+    }
+  },
+  {
     "slug": "oleh-dereniuha",
     "tag": "Олег Деренюга",
     "aliases": [],
@@ -7094,6 +7196,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Львівський журналіст і редактор, у журналістиці з 1992 року; очолював «Поступ», «Львівську газету», TVI.ua і ZAXID.NET, з 2023 року — в NGL.media.",
       "en": "Lviv-based journalist and editor in journalism since 1992; led Postup, Lvivska Gazeta, TVI.ua and ZAXID.NET, and has worked at NGL.media since 2023."
+    }
+  },
+  {
+    "slug": "oleksa-shalaiskyi",
+    "tag": "Олекса Шалайський",
+    "aliases": [
+      "Олексій Шалайський"
+    ],
+    "name": {
+      "uk": "Олекса Шалайський",
+      "en": "Oleksa Shalaiskyi"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач, співзасновник і головний редактор «Наших грошей» (1967–2025)",
+      "en": "investigative journalist, co-founder and editor-in-chief of Nashi Groshi (1967–2025)"
+    },
+    "summary": {
+      "uk": "Один із провідних українських журналістів-розслідувачів, співзасновник видання «Наші гроші», що викривало корупцію в державних закупівлях.",
+      "en": "One of Ukraine's leading investigative journalists, co-founder of Nashi Groshi, which exposed corruption in public procurement."
     }
   },
   {

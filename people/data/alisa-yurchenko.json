@@ -1,0 +1,61 @@
+{
+  "slug": "alisa-yurchenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Аліса Юрченко",
+    "en": "Alisa Yurchenko"
+  },
+  "sort": {
+    "uk": "Юрченко Аліса",
+    "en": "Yurchenko Alisa"
+  },
+  "aliases": [],
+  "nameEvidence": {
+    "url": "https://www.kyivindependent.com/author/alisa",
+    "quote": "Alisa Yurchenko Investigative Reporter Alisa has been working as an investigative journalist and editor in Ukraine for over 10 years."
+  },
+  "role": {
+    "uk": "журналістка-розслідувачка The Kyiv Independent",
+    "en": "investigative reporter at The Kyiv Independent"
+  },
+  "summary": {
+    "uk": "Журналістка-розслідувачка The Kyiv Independent, яка спеціалізується на міжнародних розслідуваннях, зокрема про обхід санкцій і російський бізнес.",
+    "en": "Investigative reporter at The Kyiv Independent specialising in international investigations, including sanctions evasion and Russian business."
+  },
+  "bio": {
+    "uk": "Аліса Юрченко — українська журналістка-розслідувачка й редакторка з понад десятирічним досвідом. До 2014 року працювала в діловій пресі, зокрема в діловому тижневику Power of Money, створювала відеокурси для журналістів і активістів про пошук інформації у відкритих джерелах. З 2024 року — у The Kyiv Independent; серед її тем — обхід санкцій і вивезення вантажів з окупованих портів.\n\nУ грудні 2026 року — тренерка Школи журналістських розслідувань ІРРП: заняття про розслідування діяльності російського бізнесу під санкціями.",
+    "en": "Alisa Yurchenko is a Ukrainian investigative journalist and editor with more than ten years of experience. Before 2014 she worked in business media, including the weekly Power of Money, and created video courses for journalists and activists on finding information in open sources. She joined The Kyiv Independent in 2024; her topics include sanctions evasion and cargo shipped from occupied ports.\n\nIn December 2026 she taught at the Institute for Regional Press Development's investigative journalism school, on investigating sanctioned Russian business."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "The Kyiv Independent (з 2024)"
+    ],
+    [
+      "Теми",
+      "санкції, російський бізнес, міжнародні розслідування"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "The Kyiv Independent: Alisa Yurchenko",
+      "url": "https://www.kyivindependent.com/author/alisa"
+    },
+    {
+      "title": "RUSI: Alisa Yurchenko (Kysil)",
+      "url": "https://www.rusi.org/people/yurchenko"
+    },
+    {
+      "title": "ІРРП: програма Школи журналістських розслідувань для релокованих і прифронтових медіа, 16–20.12.2026",
+      "url": "https://news.promedia.report/docs/irrp-shkola-rozsliduvan-tot-programa-2026-12.pdf"
+    },
+    {
+      "title": "ПроМедіа: Що розслідувати на окупованих територіях — головне з лекції Валентини Самар",
+      "url": "https://news.promedia.report/article/shcho-rozsliduvaty-na-okupovanykh-terytoriiakh-lektsiia-valentyny-samar"
+    }
+  ],
+  "updated": "2026-12-16",
+  "kind": "journalist"
+}

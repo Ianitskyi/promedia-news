@@ -1,0 +1,57 @@
+{
+  "slug": "valentyna-samar",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Валентина Самар",
+    "en": "Valentyna Samar"
+  },
+  "sort": {
+    "uk": "Самар Валентина",
+    "en": "Samar Valentyna"
+  },
+  "aliases": [],
+  "nameEvidence": {
+    "url": "https://nsju.org/navchannya/krymski-zhurnalisty-rozsliduvachi-roblyat-spravu-oficzijnyh-obvynuvachuvachiv",
+    "quote": "З авдиторією спілкувалася головна редакторка інформаційної агенції «Центр журналістських розслідувань» Валентина Самар."
+  },
+  "role": {
+    "uk": "засновниця й головна редакторка Центру журналістських розслідувань",
+    "en": "Founder and editor-in-chief of the Center for Journalistic Investigations"
+  },
+  "summary": {
+    "uk": "Журналістка-розслідувачка, яка спеціалізується на темах російської окупації Криму, колабораціонізму та воєнних злочинів Росії.",
+    "en": "Investigative journalist specialising in Russia's occupation of Crimea, collaborationism and Russian war crimes."
+  },
+  "bio": {
+    "uk": "Валентина Самар — українська журналістка-розслідувачка, засновниця й головна редакторка інформаційної агенції «Центр журналістських розслідувань». Агенцію зареєстрували в Криму ще до російської окупації; вона розслідує окупацію півострова, колабораціонізм, обхід санкцій і воєнні злочини Росії.\n\nПані Валентина навчає журналістів розслідувати теми окупованих територій. 16 грудня 2026 року вона відкрила Школу журналістських розслідувань Інституту розвитку регіональної преси для релокованих і прифронтових медіа лекцією про окуповані території як об'єкт розслідування.",
+    "en": "Valentyna Samar is a Ukrainian investigative journalist, founder and editor-in-chief of the Center for Journalistic Investigations news agency. The agency was registered in Crimea before the Russian occupation; it investigates the occupation of the peninsula, collaborationism, sanctions evasion and Russian war crimes.\n\nShe trains journalists to investigate the occupied territories. On 16 December 2026 she opened the Institute for Regional Press Development's investigative journalism school for relocated and frontline media with a lecture on the occupied territories as a subject of investigation."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "Центр журналістських розслідувань"
+    ],
+    [
+      "Посада",
+      "засновниця й головна редакторка"
+    ],
+    [
+      "Теми",
+      "окупація Криму, колабораціонізм, санкції, воєнні злочини"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "Центр журналістських розслідувань: Valentyna Samar",
+      "url": "https://investigator.org.ua/en/authors/valentyna-samar"
+    },
+    {
+      "title": "НСЖУ: Кримські журналісти-розслідувачі роблять справу офіційних обвинувачувачів (2021)",
+      "url": "https://nsju.org/navchannya/krymski-zhurnalisty-rozsliduvachi-roblyat-spravu-oficzijnyh-obvynuvachuvachiv"
+    }
+  ],
+  "updated": "2026-12-16",
+  "kind": "journalist"
+}

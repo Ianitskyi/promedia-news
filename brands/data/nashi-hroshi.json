@@ -1,0 +1,62 @@
+{
+  "slug": "nashi-hroshi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "investigative",
+  "name": {
+    "uk": "Наші гроші",
+    "en": "Nashi Groshi"
+  },
+  "sort": {
+    "uk": "Наші гроші",
+    "en": "Nashi Groshi"
+  },
+  "aliases": [
+    "«Наші гроші»",
+    "Our Money"
+  ],
+  "match": [
+    "«Наші гроші»",
+    "«Наших грошей»",
+    "«Нашим грошам»",
+    "Nashi Groshi",
+    "nashigroshi.org"
+  ],
+  "type": {
+    "uk": "українське розслідувальне онлайн-видання",
+    "en": "Ukrainian investigative online outlet"
+  },
+  "summary": {
+    "uk": "Онлайн-видання, яке з 2010 року розслідує корупцію в державних закупівлях. Засновники — Олекса Шалайський і Юрій Ніколов.",
+    "en": "Online outlet investigating corruption in public procurement since 2010, founded by Oleksa Shalaiskyi and Yurii Nikolov."
+  },
+  "bio": {
+    "uk": "«Наші гроші» — українське онлайн-видання, яке аналізує державні закупівлі й фінансові дані та викриває корупційні схеми в тендерах. Його заснували журналісти Олекса Шалайський і Юрій Ніколов; Шалайський був головним редактором до своєї смерті в жовтні 2025 року. Розслідування видання про завищені ціни на харчування для ЗСУ у 2023 році призвели до кадрових змін у Міністерстві оборони."
+  },
+  "facts": [
+    [
+      "Засновники",
+      "Олекса Шалайський, Юрій Ніколов"
+    ],
+    [
+      "Теми",
+      "державні закупівлі, корупція"
+    ]
+  ],
+  "website": "https://nashigroshi.org/",
+  "sources": [
+    {
+      "title": "GIJN: Nashi Groshi (Ukraine)",
+      "url": "https://archive.gijn.org/?p=97085"
+    },
+    {
+      "title": "Fair.org.ua: Юрій Ніколов — «Наші гроші»",
+      "url": "https://www.fair.org.ua/iurii-nikolov-nashi-hroshi-shliakh-zhurnalista-rozsliduvacha/"
+    },
+    {
+      "title": "Forbes Україна: помер Олекса Шалайський, 2025",
+      "url": "https://forbes.ua/news/pomer-oleksiy-shalayskiy-odin-iz-zasnovnikiv-proektu-nashi-groshi-04102025-33108"
+    }
+  ],
+  "updated": "2026-12-16"
+}

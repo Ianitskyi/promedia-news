@@ -1,0 +1,61 @@
+{
+  "slug": "heorhii-shabaiev",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Георгій Шабаєв",
+    "en": "Heorhii Shabaiev"
+  },
+  "sort": {
+    "uk": "Шабаєв Георгій",
+    "en": "Shabaiev Heorhii"
+  },
+  "aliases": [],
+  "nameEvidence": {
+    "url": "https://nv.ua/video/show/30021",
+    "quote": "Георгій Шабаєв, журналіст «Схеми: корупція в деталях», на Radio NV про Віталія Борта"
+  },
+  "role": {
+    "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+    "en": "investigative journalist at Schemes (RFE/RL)"
+  },
+  "summary": {
+    "uk": "Журналіст-розслідувач проєкту «Схеми» Радіо Свобода, який досліджує корупцію, діяльність посадовців і зв'язки бізнесу з Росією.",
+    "en": "Investigative journalist at RFE/RL's Schemes project who covers corruption, officials' conduct and business ties with Russia."
+  },
+  "bio": {
+    "uk": "Георгій Шабаєв — журналіст-розслідувач проєкту «Схеми: корупція в деталях» української служби Радіо Свобода. Випускник Інституту журналістики Київського національного університету імені Тараса Шевченка, автор розслідувань про корупцію у владі, будівельній галузі й великих державних підприємствах, а також про зв'язки бізнесу з Росією.\n\nУ грудні 2026 року — тренер Школи журналістських розслідувань ІРРП для релокованих і прифронтових медіа: заняття про ідентифікацію колаборантів і представників окупаційних адміністрацій.",
+    "en": "Heorhii Shabaiev is an investigative journalist with Schemes, the investigative project of RFE/RL's Ukrainian Service. A graduate of the Institute of Journalism at Taras Shevchenko National University of Kyiv, he has investigated corruption in government, the construction industry and large state-owned companies, as well as business ties with Russia.\n\nIn December 2026 he taught at the Institute for Regional Press Development's investigative journalism school for relocated and frontline media, on identifying collaborators and members of occupation administrations."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Схеми» (Радіо Свобода)"
+    ],
+    [
+      "Теми",
+      "корупція, посадовці, зв'язки бізнесу з Росією"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "RFE/RL: Heorhiy Shabayev",
+      "url": "https://www.rferl.org/author/georgiy-shabaev/r$ouqo"
+    },
+    {
+      "title": "Radio NV: Георгій Шабаєв про нардепа з бізнесом в окупації",
+      "url": "https://nv.ua/video/show/30021"
+    },
+    {
+      "title": "ІРРП: програма Школи журналістських розслідувань для релокованих і прифронтових медіа, 16–20.12.2026",
+      "url": "https://news.promedia.report/docs/irrp-shkola-rozsliduvan-tot-programa-2026-12.pdf"
+    },
+    {
+      "title": "ПроМедіа: Що розслідувати на окупованих територіях — головне з лекції Валентини Самар",
+      "url": "https://news.promedia.report/article/shcho-rozsliduvaty-na-okupovanykh-terytoriiakh-lektsiia-valentyny-samar"
+    }
+  ],
+  "updated": "2026-12-16",
+  "kind": "journalist"
+}
