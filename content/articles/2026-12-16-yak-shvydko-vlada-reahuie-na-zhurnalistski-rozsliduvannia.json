@@ -65,5 +65,31 @@
   "publishAt": "2026-12-19T07:00:00+02:00",
   "revision": "2026-12-16-publish-1",
   "weekendOk": true,
-  "weekendDecision": "Андрій Яніцький, 14.12.2026 20:48: «давай статті розводити на вихідні»"
+  "weekendDecision": "Андрій Яніцький, 14.12.2026 20:48: «давай статті розводити на вихідні»",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "12 кейсів, 2 год 35 хв, 802 дні, теми 7/3/1/1 — звірено з табл. 1 PDF статті https://doi.org/10.21272/Obraz.2025.2(48)-93-106; 88 юрисдикцій, 45/34/18/8/17% — https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2019/gauging-global-impacts-panama-papers-three-years-later/index.html; 6,9% — https://www.cjr.org/analysis/local-newspapers-corruption.php; закриття справи Kongsberg 12.10.2026 — https://www.automotiveworld.com/news/kongsberg-automotive-cleared-in-russia-sanctions-inquiry/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Звинувачення без вироків не подаю як факт: таблицю прибрано, у кейсі «Схем» додано «злочину з боку компанії не встановили»; гіпотезу автора подано як «обережною гіпотезою, яку треба перевірити на більших даних»; оцінку Гамільтона — «може дати суспільству понад 100 доларів користі»."
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Дармостук — за PDF самої статті, Грейвс і Шаббір — за сторінкою звіту Інституту Reuters, Грінвуд — за його колонкою в CJR, Гамільтон — за інтерв'ю American Press Institute https://americanpressinstitute.org/investigative-journalism-james-t-hamilton/ (не за переказами)."
+    },
+    {
+      "lesson": "names",
+      "evidence": "Імена й посади звірено з першоджерелами: «Лукас Грейвс з Інституту вивчення журналістики Reuters при Оксфордському університеті» (acting Director of Research, 2019), «незалежна журналістка Набіла Шаббір» (freelance journalist), Грінвуд — Університет Джорджа Мейсона; Дармостук — асистент ННІЖ КНУ."
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено скорочення й незнайомі назви: «Національне антикорупційне бюро (НАБУ)», «Міжнародний консорціум журналістів-розслідувачів (ICIJ)», «норвезьким мовником NRK»; в англійській версії — міста (Cherkasy, a regional centre in central Ukraine)."
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст — власний переказ, без дослівних перекладів речень першоджерел; цитат-перекладів у тексті немає, висновки подано непрямою мовою з атрибуцією: «Офіційну реакцію влади, вважає дослідник» та «пише пан Ігор»."
+    }
+  ]
 }
