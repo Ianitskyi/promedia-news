@@ -1,0 +1,55 @@
+{
+  "slug": "iab-tech-lab",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "IAB Tech Lab",
+    "en": "IAB Tech Lab"
+  },
+  "sort": {
+    "uk": "IAB Tech Lab",
+    "en": "IAB Tech Lab"
+  },
+  "aliases": [
+    "IAB Technology Laboratory"
+  ],
+  "match": [
+    "IAB Tech Lab",
+    "iabtechlab.com"
+  ],
+  "type": {
+    "uk": "некомерційний консорціум, що розробляє технічні стандарти цифрової реклами",
+    "en": "non-profit consortium developing digital advertising technical standards"
+  },
+  "summary": {
+    "uk": "Некомерційний консорціум, який з 2014 року розробляє технічні стандарти для цифрової реклами, зокрема OpenRTB, ads.txt і VAST.",
+    "en": "Non-profit consortium that has developed technical standards for digital advertising since 2014, including OpenRTB, ads.txt and VAST."
+  },
+  "bio": {
+    "uk": "IAB Tech Lab — некомерційний дослідницький консорціум, який створило американське Бюро інтерактивної реклами (Interactive Advertising Bureau, IAB). Про його запуск оголосили у вересні 2014 року.\n\nКонсорціум розробляє технічні стандарти для цифрової реклами й допомагає компаніям їх упроваджувати. Серед його розробок — протокол аукціонів реклами в реальному часі OpenRTB, специфікація ads.txt проти шахрайства з рекламою, стандарт відеореклами VAST і Open Measurement SDK для вимірювань.\n\nIAB Tech Lab розвиває відкритий фреймворк Trusted Server, який переносить рекламні функції й роботу з даними з браузера на сервери видавця. Консорціум пообіцяв підтримати Open Web Task Force, яку в грудні 2026 року створили Alliance for Audited Media і Local Media Consortium."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2014"
+    ]
+  ],
+  "website": "https://iabtechlab.com",
+  "sources": [
+    {
+      "title": "IAB: IAB Tech Lab",
+      "url": "https://www.iab.com/techlab"
+    },
+    {
+      "title": "IAB Annual Report 2014",
+      "url": "https://www.iab.com/news/iab-annual-report-2014/"
+    },
+    {
+      "title": "Пресреліз AAM про Open Web Task Force, 16.12.2026",
+      "url": "https://news.promedia.report/article/aam-lmc-open-web-task-force"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-16"
+}

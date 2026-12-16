@@ -2190,6 +2190,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "alliance-for-audited-media",
+    "tag": "Alliance for Audited Media",
+    "aliases": [
+      "AAM"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Alliance for Audited Media",
+      "en": "Alliance for Audited Media"
+    },
+    "type": {
+      "uk": "некомерційна організація з аудиту медіа",
+      "en": "not-for-profit media assurance organization"
+    },
+    "summary": {
+      "uk": "Некомерційна організація, яка перевіряє дані й процеси в медіа та рекламі. Заснована 1914 року як Audit Bureau of Circulations.",
+      "en": "Not-for-profit organization that verifies data and processes in media and advertising. Founded in 1914 as the Audit Bureau of Circulations."
+    }
+  },
+  {
     "slug": "amazon-prime-video",
     "tag": "Amazon Prime Video",
     "aliases": [
@@ -3950,6 +3972,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "iab-tech-lab",
+    "tag": "IAB Tech Lab",
+    "aliases": [
+      "IAB Technology Laboratory"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "IAB Tech Lab",
+      "en": "IAB Tech Lab"
+    },
+    "type": {
+      "uk": "некомерційний консорціум, що розробляє технічні стандарти цифрової реклами",
+      "en": "non-profit consortium developing digital advertising technical standards"
+    },
+    "summary": {
+      "uk": "Некомерційний консорціум, який з 2014 року розробляє технічні стандарти для цифрової реклами, зокрема OpenRTB, ads.txt і VAST.",
+      "en": "Non-profit consortium that has developed technical standards for digital advertising since 2014, including OpenRTB, ads.txt and VAST."
+    }
+  },
+  {
     "slug": "il-messaggero",
     "tag": "Il Messaggero",
     "aliases": [],
@@ -4588,6 +4632,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Американська соцмережа для професійних контактів і пошуку роботи, що належить Microsoft.",
       "en": "US social network for professional contacts and job search, owned by Microsoft."
+    }
+  },
+  {
+    "slug": "local-media-consortium",
+    "tag": "Local Media Consortium",
+    "aliases": [
+      "LMC"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Local Media Consortium",
+      "en": "Local Media Consortium"
+    },
+    "type": {
+      "uk": "консорціум місцевих медійних компаній",
+      "en": "consortium of local media companies"
+    },
+    "summary": {
+      "uk": "Об'єднання понад 150 місцевих медійних компаній із США, Канади та Пуерто-Рико, яке укладає для них спільні цифрові партнерства.",
+      "en": "Alliance of more than 150 local media companies in the United States, Canada and Puerto Rico that negotiates joint digital partnerships for them."
     }
   },
   {
