@@ -1,0 +1,39 @@
+{
+  "slug": "nabeelah-shabbir",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Набіла Шаббір",
+    "en": "Nabeelah Shabbir"
+  },
+  "sort": {
+    "uk": "Шаббір Набіла",
+    "en": "Shabbir Nabeelah"
+  },
+  "role": {
+    "uk": "незалежна журналістка",
+    "en": "Freelance journalist"
+  },
+  "summary": {
+    "uk": "Журналістка, співавторка звіту Інституту Reuters про наслідки «Панамських документів».",
+    "en": "Journalist, co-author of the Reuters Institute report on the impact of the Panama Papers."
+  },
+  "bio": {
+    "uk": "Набіла Шаббір — журналістка, раніше працювала в The Guardian. 2019 року як незалежна журналістка разом із дослідником Лукасом Грейвсом підготувала для Інституту вивчення журналістики Reuters звіт про наслідки розслідування «Панамські документи».",
+    "en": "Nabeelah Shabbir is a journalist who previously worked at the Guardian. In 2019, as a freelance journalist, she co-authored with researcher Lucas Graves a Reuters Institute report on the impact of the Panama Papers investigation."
+  },
+  "facts": [],
+  "sources": [
+    {
+      "title": "Reuters Institute: Gauging the Global Impacts of the Panama Papers Three Years Later, 2019",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2019/gauging-global-impacts-panama-papers-three-years-later/index.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2019/gauging-global-impacts-panama-papers-three-years-later/index.html",
+    "quote": "Nabeelah Shabbir is a freelance journalist, formerly of the Guardian"
+  },
+  "updated": "2026-12-16",
+  "aliases": []
+}

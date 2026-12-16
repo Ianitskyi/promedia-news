@@ -1270,6 +1270,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "brad-greenwood",
+    "tag": "Бред Грінвуд",
+    "aliases": [
+      "Brad N. Greenwood"
+    ],
+    "name": {
+      "uk": "Бред Грінвуд",
+      "en": "Brad Greenwood"
+    },
+    "role": {
+      "uk": "професор інформаційних систем, Університет Джорджа Мейсона",
+      "en": "Professor of information systems, George Mason University"
+    },
+    "summary": {
+      "uk": "Досліджує, як закриття місцевих газет у США пов'язане з корупцією.",
+      "en": "Studies how local newspaper closures in the US relate to corruption."
+    }
+  },
+  {
     "slug": "brendan-carr",
     "tag": "Брендан Карр",
     "aliases": [
@@ -2995,6 +3014,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Британський журналіст, засновник видання великих репортажів Dispatch.",
       "en": "British journalist, founder of the long-form reporting outlet Dispatch."
+    }
+  },
+  {
+    "slug": "james-hamilton",
+    "tag": "Джеймс Гамільтон",
+    "aliases": [
+      "James T. Hamilton",
+      "Джеймс Т. Гамільтон"
+    ],
+    "name": {
+      "uk": "Джеймс Гамільтон",
+      "en": "James Hamilton"
+    },
+    "role": {
+      "uk": "економіст, дослідник журналістики, Стенфордський університет",
+      "en": "Economist and journalism scholar, Stanford University"
+    },
+    "summary": {
+      "uk": "Економіст, який підрахував, скільки користі суспільству дають журналістські розслідування.",
+      "en": "Economist who estimated the value of investigative journalism to society."
     }
   },
   {
@@ -5374,6 +5413,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lucas-graves",
+    "tag": "Лукас Грейвс",
+    "aliases": [],
+    "name": {
+      "uk": "Лукас Грейвс",
+      "en": "Lucas Graves"
+    },
+    "role": {
+      "uk": "дослідник журналістики, Інститут вивчення журналістики Reuters",
+      "en": "Journalism researcher, Reuters Institute for the Study of Journalism"
+    },
+    "summary": {
+      "uk": "Досліджує, як журналістські розслідування змінюють політику й підзвітність влади.",
+      "en": "Studies how investigative journalism affects policy and government accountability."
+    }
+  },
+  {
     "slug": "lukas-scholle",
     "tag": "Лукас Шолле",
     "aliases": [],
@@ -6613,6 +6669,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Оманський журналіст, якого переслідували через твіт; його суд відклали на час конгресу IFJ у Маскаті.",
       "en": "Omani journalist prosecuted over a tweet; his trial was postponed while the IFJ congress met in Muscat."
+    }
+  },
+  {
+    "slug": "nabeelah-shabbir",
+    "tag": "Набіла Шаббір",
+    "aliases": [],
+    "name": {
+      "uk": "Набіла Шаббір",
+      "en": "Nabeelah Shabbir"
+    },
+    "role": {
+      "uk": "незалежна журналістка",
+      "en": "Freelance journalist"
+    },
+    "summary": {
+      "uk": "Журналістка, співавторка звіту Інституту Reuters про наслідки «Панамських документів».",
+      "en": "Journalist, co-author of the Reuters Institute report on the impact of the Panama Papers."
     }
   },
   {
@@ -9631,6 +9704,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Дослідниця Ізраїльського інституту демократії, яка пише про вплив технологій і штучного інтелекту на демократію та вибори.",
       "en": "Israel Democracy Institute fellow who writes about the impact of technology and artificial intelligence on democracy and elections."
+    }
+  },
+  {
+    "slug": "ted-matherly",
+    "tag": "Тед Мезерлі",
+    "aliases": [],
+    "name": {
+      "uk": "Тед Мезерлі",
+      "en": "Ted Matherly"
+    },
+    "role": {
+      "uk": "дослідник, співавтор дослідження про закриття газет і корупцію",
+      "en": "Researcher, co-author of a study on newspaper closures and corruption"
+    },
+    "summary": {
+      "uk": "Співавтор дослідження про те, як закриття місцевих газет у США пов'язане з корупцією.",
+      "en": "Co-author of a study linking local newspaper closures in the US to corruption."
     }
   },
   {

@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "accountability", "публічні закупівлі": "public procurement",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
   "Комісія з журналістської етики": "Commission on Journalistic Ethics", "суди": "courts",
   "новинні пустелі": "news deserts",
@@ -406,6 +407,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "hesap berüvçilik", "публічні закупівлі": "umumiy satın aluvlar",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
   "Комісія з журналістської етики": "Jurnalist etikası komissiyası", "суди": "mahkemeler",
   "новинні пустелі": "haber çölleri",
@@ -735,6 +737,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "Rechenschaftspflicht", "публічні закупівлі": "öffentliche Beschaffung",
   "Комісія з журналістської етики": "Kommission für journalistische Ethik", "суди": "Gerichte",
   "історія": "Geschichte",
   "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Schuchewytsch", "Богдан Чайківський": "Bohdan Tschajkiwskyj", "Діло": "Dilo", "Фама": "Fama", 
@@ -882,6 +885,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "rozliczalność", "публічні закупівлі": "zamówienia publiczne",
   "Комісія з журналістської етики": "Komisja Etyki Dziennikarskiej", "суди": "sądy",
   "історія": "historia",
   "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Szuchewycz", "Богдан Чайківський": "Bohdan Czajkiwski", "Діло": "Diło", "Фама": "Fama", 
@@ -990,6 +994,7 @@ const TAG_LABELS_PL = {
 // Французькі назви тегів (30.11.2026). Міста: Kyiv, Lviv, Kharkiv, Odessa (правила — розділ «Французька версія»).
 // Нових тегів без перекладу tagLabel() показує англійською.
 const TAG_LABELS_FR = {
+  "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "redevabilité", "публічні закупівлі": "marchés publics",
   "Комісія з журналістської етики": "Commission d’éthique journalistique", "суди": "tribunaux",
   "історія": "histoire",
   "ОУН": "OUN", "Степан Бандера": "Stepan Bandera", "Роман Шухевич": "Roman Choukhevytch", "Богдан Чайківський": "Bohdan Tchaïkivsky", "Діло": "Dilo", "Фама": "Fama", 

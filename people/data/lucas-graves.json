@@ -1,0 +1,44 @@
+{
+  "slug": "lucas-graves",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "expert",
+  "name": {
+    "uk": "Лукас Грейвс",
+    "en": "Lucas Graves"
+  },
+  "sort": {
+    "uk": "Грейвс Лукас",
+    "en": "Graves Lucas"
+  },
+  "role": {
+    "uk": "дослідник журналістики, Інститут вивчення журналістики Reuters",
+    "en": "Journalism researcher, Reuters Institute for the Study of Journalism"
+  },
+  "summary": {
+    "uk": "Досліджує, як журналістські розслідування змінюють політику й підзвітність влади.",
+    "en": "Studies how investigative journalism affects policy and government accountability."
+  },
+  "bio": {
+    "uk": "Лукас Грейвс — дослідник журналістики. 2019 року, будучи виконувачем обов'язків директора з досліджень і старшим науковим співробітником Інституту вивчення журналістики Reuters при Оксфордському університеті, разом із журналісткою Набілою Шаббір підготував звіт про наслідки розслідування «Панамські документи» в 88 юрисдикціях.",
+    "en": "Lucas Graves is a journalism researcher. In 2019, as acting Director of Research and Senior Research Fellow at the Reuters Institute for the Study of Journalism at the University of Oxford, he co-authored with journalist Nabeelah Shabbir a report on the impact of the Panama Papers investigation across 88 jurisdictions."
+  },
+  "facts": [
+    [
+      "Установа (2019)",
+      "Інститут вивчення журналістики Reuters"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reuters Institute: Gauging the Global Impacts of the Panama Papers Three Years Later, 2019",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2019/gauging-global-impacts-panama-papers-three-years-later/index.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2019/gauging-global-impacts-panama-papers-three-years-later/index.html",
+    "quote": "Lucas Graves is acting Director of Research and Senior Research Fellow at the Reuters Institute for the Study of Journalism"
+  },
+  "updated": "2026-12-16",
+  "aliases": []
+}
