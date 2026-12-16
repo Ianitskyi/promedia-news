@@ -5153,12 +5153,12 @@ export const PEOPLE = [
       "en": "Xenia Fedorova"
     },
     "role": {
-      "uk": "колишня очільниця RT France, коментаторка медіа Венсана Болоре",
-      "en": "Former head of RT France, commentator for Vincent Bolloré's media"
+      "uk": "російська пропагандистка, колишня очільниця RT France",
+      "en": "Russian propagandist, former head of RT France"
     },
     "summary": {
-      "uk": "Російська медійниця, яка керувала RT France; у Франції її визнали ретранслятором кремлівської дезінформації, ЄС запровадив проти неї санкції.",
-      "en": "Russian media figure who ran RT France; France has called her a relay of Kremlin disinformation and the EU has sanctioned her."
+      "uk": "Російська пропагандистка, у 2017–2022 роках президентка RT France. Президент Франції Емманюель Макрон казав, що вона служить російській державній пропаганді; 2026 року Франція наказала вислати її, а ЄС запровадив проти неї санкції за маніпулювання інформацією.",
+      "en": "Russian propagandist, president of RT France in 2017–2022. French President Emmanuel Macron said she serves Russian state propaganda; in 2026 France ordered her expulsion and the EU sanctioned her for information manipulation."
     }
   },
   {
