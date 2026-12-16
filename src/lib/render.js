@@ -1121,7 +1121,7 @@ function personForTag(tag) {
   return PEOPLE_BY_TAG.get(tagLookupKey(tag)) || null;
 }
 
-// Медіабренди з розділу brands.promedia.report: тег новини = назва бренду (як у name.uk) або псевдонім.
+// Бренди з розділу brands.promedia.report: тег новини = назва бренду (як у name.uk) або псевдонім.
 const BRANDS_LIST = typeof BRANDS !== "undefined" && Array.isArray(BRANDS) ? BRANDS : [];
 const BRANDS_BASE_URL = typeof BRANDS_SITE_URL !== "undefined" ? BRANDS_SITE_URL : "";
 const BRANDS_BY_TAG = new Map();
@@ -2206,9 +2206,9 @@ function localizedAtlasUrl(url, lang) {
 const UNI_BOX_TITLE = { uk: "Університети в матеріалі", en: "Universities in this story", crh: "Bu materialdaki universitetler", de: "Universitäten in diesem Beitrag", pl: "Uczelnie w tym materiale", fr: "Universités citées" };
 const UNI_BOX_LINK = { uk: "У рейтингу журфаків", en: "In the journalism schools ranking", crh: "Jurnalistika fakülteleri reytinginde", de: "Im Journalistik-Ranking", pl: "W rankingu kierunków dziennikarskich", fr: "Dans le classement des écoles de journalisme" };
 
-// Картка «Медіабренди в матеріалі»: досьє з brands.promedia.report для брендів із тегів новини.
+// Картка «Бренди в матеріалі»: досьє з brands.promedia.report для брендів із тегів новини.
 // Бренди, які вже є в картці «Українські медіа в матеріалі» (Атлас / карта спільнот), не дублюємо.
-const BRANDS_BOX_TITLE = { uk: "Медіабренди в матеріалі", en: "Media brands in this story", crh: "Bu materialdaki mediya brendleri", de: "Medienmarken in diesem Beitrag", pl: "Marki medialne w tym materiale", fr: "Médias cités" };
+const BRANDS_BOX_TITLE = { uk: "Бренди в матеріалі", en: "Brands in this story", crh: "Bu materialdaki brendler", de: "Marken in diesem Beitrag", pl: "Marki w tym materiale", fr: "Marques citées" };
 const BRANDS_BOX_LINK = { uk: "Досьє", en: "Profile", crh: "Dosye", de: "Profil", pl: "Profil", fr: "Profil" };
 
 function brandRows(tags, lang, media = []) {
@@ -2287,7 +2287,7 @@ function mediaRows(media, lang) {
   return rows;
 }
 
-// Один блок «Медіабренди в матеріалі» (рішення Андрія Яніцького, 27.11.2026): спершу медіа з Атласу
+// Один блок «Бренди в матеріалі» (рішення Андрія Яніцького, 27.11.2026): спершу медіа з Атласу
 // й карти спільнот, далі решта брендів із досьє brands.promedia.report, без дублів.
 function mediaBrandsBox(tags, lang, media = []) {
   const rows = mediaRows(media, lang) + brandRows(tags, lang, media);
@@ -2458,10 +2458,10 @@ const ASIDE_SERVICES = [
   { key: "people", url: { uk: "https://people.promedia.report/", en: "https://people.promedia.report/", crh: "https://people.promedia.report/" },
     title: { uk: "Люди", en: "People", crh: "İnsanlar", de: "Personen", pl: "Ludzie", fr: "Personnes" },
     text: { uk: "Досьє журналістів, медійників і комунікаційників", en: "Profiles of journalists and media people", crh: "Jurnalistlerniñ dosyeleri", de: "Profile von Journalistinnen, Journalisten und Medienschaffenden", pl: "Profile dziennikarek, dziennikarzy i ludzi mediów", fr: "Portraits de journalistes et d’acteurs des médias" } },
-  // Банер «Медіабренди» (owner, 2026-12-02). Сайт досьє має uk/en/crh; решта мов іде на англійську.
+  // Банер «Бренди» (owner, 2026-12-02). Сайт досьє має uk/en/crh; решта мов іде на англійську.
   { key: "brands", url: { uk: `${BRANDS_ASIDE_URL}/`, en: `${BRANDS_ASIDE_URL}/en/`, crh: `${BRANDS_ASIDE_URL}/crh/` },
-    title: { uk: "Медіабренди", en: "Media brands", crh: "Mediya brendleri", de: "Medienmarken", pl: "Marki medialne", fr: "Marques médias" },
-    text: { uk: "Досьє українських медіа: історія, власники, команда", en: "Profiles of Ukrainian media: history, owners, team", crh: "Ukrain mediyalarınıñ dosyeleri", de: "Profile ukrainischer Medien: Geschichte, Eigentümer, Team", pl: "Profile ukraińskich mediów: historia, właściciele, zespół", fr: "Fiches des médias ukrainiens : histoire, propriétaires, équipe" } },
+    title: { uk: "Бренди", en: "Brands", crh: "Brendler", de: "Marken", pl: "Marki", fr: "Marques" },
+    text: { uk: "Досьє медіа й організацій: історія, власники, команда", en: "Profiles of media and organisations: history, owners, team", crh: "Mediya ve teşkilâtlarnıñ dosyeleri", de: "Profile von Medien und Organisationen: Geschichte, Eigentümer, Team", pl: "Profile mediów i organizacji: historia, właściciele, zespół", fr: "Fiches des médias et organisations : histoire, propriétaires, équipe" } },
   // BRIEF і Crimea Chronicle (owner, 2026-12-03). BRIEF — лише українською, тому, як і в меню мережі, не показуємо його
   // німецькою, польською й французькою. Crimea Chronicle має uk/en/de; решта мов іде на англійську.
   { key: "brief", langs: ["uk", "en", "crh"], url: { uk: "https://brief.promedia.report/" },

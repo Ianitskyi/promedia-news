@@ -4,7 +4,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
 
-    // /logo/<slug> — коротка адреса логотипа бренду (для блоку «Медіабренди в матеріалі» на news.promedia.report).
+    // /logo/<slug> — коротка адреса логотипа бренду (для блоку «Бренди в матеріалі» на news.promedia.report).
     const logo = url.pathname.match(/^\/logo\/([a-z0-9-]+)\/?$/);
     if (logo) {
       const res = await env.ASSETS.fetch(new Request(new URL("/api/brands.json", url), request));

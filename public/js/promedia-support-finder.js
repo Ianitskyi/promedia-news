@@ -25,7 +25,7 @@
         <p>${esc(b.support.uk)}</p>
         <div class="sf-tags">${tags}</div>
         ${o.contact ? `<p class="sf-contact">${esc(o.contact)}</p>` : ""}
-        <p class="sf-links"><a href="${esc(b.url)}">Досьє в Медіабрендах</a>${b.support.url || b.website ? ` · <a href="${esc(b.support.url || b.website)}" target="_blank" rel="noopener">Сайт ↗</a>` : ""}</p>
+        <p class="sf-links"><a href="${esc(b.url)}">Досьє в Брендах</a>${b.support.url || b.website ? ` · <a href="${esc(b.support.url || b.website)}" target="_blank" rel="noopener">Сайт ↗</a>` : ""}</p>
       </article>`;
   try { (JSON.parse(localStorage.getItem(KEY)) || []).forEach(x => sel.add(x)); } catch (_) {}
 

@@ -20,9 +20,9 @@
     return forms[(n % 10 === 1 && n % 100 !== 11) ? 0 : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? 1 : 2];
   }
   function countText(n) {
-    if (lang === "en") return n + (n === 1 ? " media brand" : " media brands");
-    if (lang === "crh") return n + " mediya brendi";
-    return n + " " + plural(n, ["медіабренд", "медіабренди", "медіабрендів"]);
+    if (lang === "en") return n + (n === 1 ? " brand" : " brands");
+    if (lang === "crh") return n + " brend";
+    return n + " " + plural(n, ["бренд", "бренди", "брендів"]);
   }
 
   function apply() {

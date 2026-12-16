@@ -19,7 +19,7 @@
         <p>${esc(b.support.uk)}</p>
         <div class="sf-tags">${tags}</div>
         ${o.contact ? `<p class="sf-contact">${esc(o.contact)}</p>` : ""}
-        <p class="sf-links"><a href="${esc(b.url)}">Досьє в Медіабрендах</a>${b.support.url || b.website ? ` · <a href="${esc(b.support.url || b.website)}" target="_blank" rel="noopener">Сайт ↗</a>` : ""}</p>
+        <p class="sf-links"><a href="${esc(b.url)}">Досьє в Брендах</a>${b.support.url || b.website ? ` · <a href="${esc(b.support.url || b.website)}" target="_blank" rel="noopener">Сайт ↗</a>` : ""}</p>
       </article>`;
   Promise.all(["/data/support-orgs.json", "/data/support-brands.json"].map(u => fetch(u).then(r => r.json()))).then(([d, sb]) => {
     const brands = Object.fromEntries(sb.brands.map(b => [b.slug, b]));
