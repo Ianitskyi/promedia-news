@@ -20,45 +20,104 @@
 
 export const AUTO_RULES = [
   {
-    id: "auto-crh-kyiv",
-    category: "translation",
-    level: "error",
-    fields: ["titleCrh", "excerptCrh", "bodyMdCrh"],
-    pattern: "(?<![\\p{L}])Kiyev\\p{L}*",
-    flags: "u",
-    skipQuoted: true,
-    message: "CRH: «Kiyev…» — за глосарієм Kyiv, Kyivde, Kyivden (docs/CRIMEAN_TATAR_TRANSLATION_RULES.md)",
-    why: "Повторювалося у вечірніх перевірках 03.12 і 05.12.2026; на 16.12 — 12 випадків у 8+ текстах.",
-    addedAt: "2026-12-16",
-    addedBy: "Claude (навчання на помилках)",
-    examples: { bad: ["Kiyevde qış aqqında", "Kiyev şeeri"], good: ["Kyivde qış aqqında", "Kyiv şeeri"] }
+    "id": "auto-crh-kyiv",
+    "category": "translation",
+    "level": "error",
+    "fields": [
+      "titleCrh",
+      "excerptCrh",
+      "bodyMdCrh"
+    ],
+    "pattern": "(?<![\\p{L}])Kiyev\\p{L}*",
+    "flags": "u",
+    "skipQuoted": true,
+    "message": "CRH: «Kiyev…» — за глосарієм Kyiv, Kyivde, Kyivden (docs/CRIMEAN_TATAR_TRANSLATION_RULES.md)",
+    "why": "Повторювалося у вечірніх перевірках 03.12 і 05.12.2026; на 16.12 — 12 випадків у 8+ текстах.",
+    "addedAt": "2026-12-16",
+    "addedBy": "Claude (навчання на помилках)",
+    "examples": {
+      "bad": [
+        "Kiyevde qış aqqında",
+        "Kiyev şeeri"
+      ],
+      "good": [
+        "Kyivde qış aqqında",
+        "Kyiv şeeri"
+      ]
+    }
   },
   {
-    id: "auto-crh-teknik",
-    category: "translation",
-    level: "error",
-    fields: ["bodyMdCrh"],
-    pattern: "(?<![\\p{L}])texnik vazife",
-    flags: "u",
-    skipQuoted: false,
-    message: "CRH: «texnik» — у кримськотатарській латиниці немає літери x, правильно «teknik vazifesine»",
-    why: "Шаблонна примітка з помилкою була в ~170 текстах (вечірня перевірка 05.12.2026).",
-    addedAt: "2026-12-16",
-    addedBy: "Claude (навчання на помилках)",
-    examples: { bad: ["ProMedia İCT-niñ texnik vazifesine köre"], good: ["ProMedia İCT-niñ teknik vazifesine köre"] }
+    "id": "auto-crh-teknik",
+    "category": "translation",
+    "level": "error",
+    "fields": [
+      "bodyMdCrh"
+    ],
+    "pattern": "(?<![\\p{L}])texnik vazife",
+    "flags": "u",
+    "skipQuoted": false,
+    "message": "CRH: «texnik» — у кримськотатарській латиниці немає літери x, правильно «teknik vazifesine»",
+    "why": "Шаблонна примітка з помилкою була в ~170 текстах (вечірня перевірка 05.12.2026).",
+    "addedAt": "2026-12-16",
+    "addedBy": "Claude (навчання на помилках)",
+    "examples": {
+      "bad": [
+        "ProMedia İCT-niñ texnik vazifesine köre"
+      ],
+      "good": [
+        "ProMedia İCT-niñ teknik vazifesine köre"
+      ]
+    }
   },
   {
-    id: "auto-en-kyiv",
-    category: "translation",
-    level: "warning",
-    fields: ["titleEn", "excerptEn", "bodyMdEn"],
-    pattern: "\\bKiev\\b",
-    flags: "",
-    skipQuoted: true,
-    message: "EN: «Kiev» — пишемо Kyiv (#CorrectUA); історичні назви на кшталт Kievskie Vedomosti лишаємо",
-    why: "Правило #CorrectUA; лише зауваження, бо можливі історичні назви й цитати.",
-    addedAt: "2026-12-16",
-    addedBy: "Claude (навчання на помилках)",
-    examples: { bad: ["a court in Kiev ruled"], good: ["a court in Kyiv ruled", "the newspaper Kievskie Vedomosti"] }
+    "id": "auto-en-kyiv",
+    "category": "translation",
+    "level": "warning",
+    "fields": [
+      "titleEn",
+      "excerptEn",
+      "bodyMdEn"
+    ],
+    "pattern": "\\bKiev\\b",
+    "flags": "",
+    "skipQuoted": true,
+    "message": "EN: «Kiev» — пишемо Kyiv (#CorrectUA); історичні назви на кшталт Kievskie Vedomosti лишаємо",
+    "why": "Правило #CorrectUA; лише зауваження, бо можливі історичні назви й цитати.",
+    "addedAt": "2026-12-16",
+    "addedBy": "Claude (навчання на помилках)",
+    "examples": {
+      "bad": [
+        "a court in Kiev ruled"
+      ],
+      "good": [
+        "a court in Kyiv ruled",
+        "the newspaper Kievskie Vedomosti"
+      ]
+    }
+  },
+  {
+    "id": "auto-uk-double-negation",
+    "category": "other",
+    "level": "warning",
+    "fields": [
+      "title",
+      "excerpt",
+      "bodyMd"
+    ],
+    "pattern": "(?<![\\p{L}])не\\s+\\p{L}+\\s+без(?![\\p{L}])",
+    "flags": "iu",
+    "skipQuoted": true,
+    "message": "Подвійне заперечення «не … без …» — перепишіть ствердно («вийшло лише зі змінами», а не «не вийшло без змін»)",
+    "why": "Правка редактора 17.12.2026 у новині про позов Міноборони Нідерландів до Volkskrant: «щоб розслідування не вийшло без змін» заплутувало читача.",
+    "addedAt": "2026-12-17",
+    "addedBy": "Claude (навчання на помилках)",
+    "examples": {
+      "bad": [
+        "щоб розслідування не вийшло без змін, яких вимагало відомство"
+      ],
+      "good": [
+        "щоб розслідування вийшло лише зі змінами, яких вимагало відомство"
+      ]
+    }
   }
 ];
