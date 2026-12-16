@@ -16,6 +16,7 @@
 import { isOpportunity, resolveDeadline, titleHasDeadline, expectedTitleSuffix } from "./opportunities.js";
 import { hasTagTranslation } from "./render.js";
 import { PEOPLE } from "../data/people-index.js";
+import { BRANDS } from "../data/brands-index.js";
 import { AUTO_RULES } from "../data/auto-rules.js";
 
 export const LEAD_MAX_WORDS = 30;
@@ -50,6 +51,7 @@ export const RULES = {
   "expired-promo": "Посилання чи банер «Читайте також» на анонс або можливість, дедлайн чи дата якої вже минули — не просуваємо (рішення Андрія Яніцького, 16.12.2026)",
   "evergreen-promo": "«Читайте також» веде на коротку новину — краще ставити довгий, постійно актуальний текст (статтю, пояснення, гайд) (рішення Андрія Яніцького, 16.12.2026)",
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
+  "brand-tag": "У тексті згадано організацію чи медіа з досьє на brands.promedia.report, але немає тегу з назвою бренду — без тегу блок «Бренди в матеріалі» під новиною не з'являється (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 // Правила, яких система навчилася сама (src/data/auto-rules.js, 16.12.2026).
@@ -118,6 +120,38 @@ for (const p of PEOPLE) {
 }
 export function personTagsWithoutDossier(tags) {
   return (tags || []).filter(t => PERSON_TAG.test(t) && GIVEN_NAMES.has(t.split(" ")[0]) && !KNOWN_PEOPLE.has(t));
+}
+
+// Досьє брендів (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC): блок «Бренди в матеріалі»
+// підтягується лише за тегом (brand.tag / aliases), а не за згадкою в тексті. Якщо назва бренду є в тексті,
+// а тегу немає — помилка для новин з 16.12.2026, для старіших лише зауваження.
+export const BRAND_TAG_SINCE = "2026-12-16";
+const escapeRe = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const BRAND_NAMES = [];
+for (const b of BRANDS || []) {
+  const names = new Set([b.tag, b.name?.uk, b.name?.en, ...(b.aliases || [])].filter(Boolean).map(n => String(n).replace(/[«»"]/g, "").trim()));
+  const keys = new Set([b.tag, ...(b.aliases || [])].filter(Boolean).map(n => String(n).replace(/[«»"]/g, "").trim().toLowerCase()));
+  for (const n of names) {
+    // Короткі назви (до 3 знаків) і назви з одного звичайного слова не шукаємо: забагато хибних збігів.
+    if (n.length < 4) continue;
+    BRAND_NAMES.push({ slug: b.slug, tag: b.tag, keys, re: new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRe(n)}(?=$|[^\\p{L}\\p{N}])`, "u") });
+  }
+}
+// Повертає {lead: [...], body: [...]}: бренди без тегу, згадані в заголовку чи ліді, і решта.
+// ProMedia (власна організація) не перевіряємо.
+export function brandsWithoutTag(a) {
+  const tagKeys = new Set((a.tags || []).map(t => String(t).replace(/[«»"]/g, "").trim().toLowerCase()));
+  const main = stripLinks(String(a.bodyMd || "").split(/\n---\n/)[0]);
+  const paras = main.split(/\n\s*\n/).map(p => p.trim()).filter(p => p && !/^(#|!\[)/.test(p));
+  const head = String(a.title || "") + "\n" + (paras[0] || "");
+  const lead = new Map(), body = new Map();
+  for (const b of BRAND_NAMES) {
+    if (b.slug === "promedia" || lead.has(b.slug)) continue;
+    if ([...b.keys].some(k => tagKeys.has(k))) continue;
+    if (b.re.test(head)) { lead.set(b.slug, b.tag); body.delete(b.slug); }
+    else if (!body.has(b.slug) && b.re.test(main)) body.set(b.slug, b.tag);
+  }
+  return { lead: [...lead.values()], body: [...body.values()] };
 }
 
 export function lintArticle(a, { file = "", linkedArticles = null, now = null } = {}) {
@@ -305,6 +339,13 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
       }
     }
   }
+
+  // Теги досьє брендів: бренд у заголовку чи ліді без тегу — помилка (для новин з 16.12.2026),
+  // бренд деінде в тексті — зауваження (джерела на кшталт Reuters не обов'язково тегувати).
+  const untagged = brandsWithoutTag(a);
+  const isNew = String(file || a.publishAt || "").slice(0, 10) >= BRAND_TAG_SINCE;
+  if (untagged.lead.length) add("brand-tag", isNew ? "error" : "warning", untagged.lead.join(", "), `у заголовку чи ліді; додайте тег(и): ${untagged.lead.join(", ")}`);
+  if (untagged.body.length) add("brand-tag", "warning", untagged.body.join(", "), `у тексті; додайте тег, якщо бренд — герой новини, а не лише джерело: ${untagged.body.join(", ")}`);
 
   // Винятки з обґрунтуванням.
   const exceptions = Array.isArray(a.lintExceptions) ? a.lintExceptions : [];
