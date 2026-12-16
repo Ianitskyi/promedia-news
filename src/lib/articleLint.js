@@ -20,6 +20,9 @@ import { AUTO_RULES } from "../data/auto-rules.js";
 
 export const LEAD_MAX_WORDS = 30;
 
+// Правила, які lintExceptions не вимикає.
+export const NON_EXEMPTABLE = new Set(["cover-missing", "photo-caption"]);
+
 export const RULES = {
   "excerpt": "Немає ліду для картки (excerpt)",
   "lead-length": `Лід (перший абзац bodyMd) довший за ${LEAD_MAX_WORDS} слів`,
@@ -27,6 +30,7 @@ export const RULES = {
   "tech-notes": "Немає технічних приміток після роздільника ---",
   "photo-caption": "Після --- немає підпису фото з «Фото:» чи «Зображення:»",
   "ai-note": "Після --- немає примітки про автоматичну генерацію тексту",
+  "cover-missing": "Новина без обкладинки: новини без фото не публікуємо, спершу Андрій Яніцький погоджує обкладинку з підписом (рішення від 25.11.2026; виняток через lintExceptions неможливий)",
   "cover-licence": "Обкладинка без адреси першоджерела й ліцензії (або позначки «власне фото/зображення ProMedia»)",
   "tag-translation": "Тег без перекладу англійською чи кримськотатарською (TAG_LABELS_EN / TAG_LABELS_CRH)",
   "wikipedia": "Посилання на wikipedia.org як джерело",
@@ -156,6 +160,9 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
 
   // Обкладинка: першоджерело й ліцензія.
   const c = a.cover || {};
+  // Новини без фото не публікуємо (рішення Андрія Яніцького, 25.11.2026; 16.12.2026 новину про MDIF
+  // випустили без обкладинки через виняток photo-caption). Це правило не можна вимкнути lintExceptions.
+  if (!c.url && !c.remoteUrl && !c.commonsFile) add("cover-missing", "error");
   if (c.url || c.remoteUrl) {
     const licence = String(c.licence || "").trim();
     if (!OWN_COVER.test(licence) && !(licence && /^https?:\/\//.test(String(c.sourceUrl || "")))) {
@@ -304,6 +311,7 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
   const valid = new Map();
   for (const ex of exceptions) {
     const rule = String(ex?.rule || "");
+    if (NON_EXEMPTABLE.has(rule)) { issues.push({ rule: "lint-exception", level: "warning", message: `Правило «${rule}» не можна вимкнути винятком`, fragment: "" }); continue; }
     const why = String(ex?.why || "").trim();
     if (!RULES[rule]) issues.push({ rule: "lint-exception", level: "warning", message: `Невідоме правило у lintExceptions: «${rule}»`, fragment: "" });
     else if (!why) issues.push({ rule: "lint-exception", level: "warning", message: `Виняток «${rule}» без обґрунтування (why) не діє`, fragment: "" });
