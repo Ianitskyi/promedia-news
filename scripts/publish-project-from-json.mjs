@@ -31,6 +31,23 @@ for (const f of files) {
   if (p.coverImageUrl && !/^\/img\/[a-z0-9/_-]+\.(jpe?g|png|webp)$/i.test(p.coverImageUrl)) throw Error('coverImageUrl must be a same-site /img/ path: ' + f);
   for (const d of [p.startDate, p.endDate]) if (d && !/^\d{4}-\d{2}-\d{2}$/.test(d)) throw Error('Dates must be YYYY-MM-DD in ' + f);
   if (d1(`SELECT id FROM projects WHERE slug = ${q(p.slug)}`).length) {
+    // Explicit, one-time results-only revision; never overwrite existing editorial results.
+    if (p.resultsRevision) {
+      const marker = `project_results_revision:${p.slug}:${p.resultsRevision}`;
+      d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
+      if (!d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
+        const fields = [['results_md','resultsMd'], ['results_md_en','resultsMdEn'], ['results_md_crh','resultsMdCrh'], ['results_md_de','resultsMdDe'], ['results_md_pl','resultsMdPl'], ['results_md_fr','resultsMdFr']].filter(([, key]) => typeof p[key] === 'string' && p[key].trim());
+        if (!p.resultsMd || !fields.length) throw Error('Missing results for ' + p.slug);
+        const row = d1(`SELECT ${fields.map(([col]) => col).join(', ')} FROM projects WHERE slug = ${q(p.slug)}`)[0];
+        if (!row || fields.some(([col, key]) => row[col] && String(row[col]).trim() && row[col] !== p[key])) throw Error('Existing results differ for ' + p.slug + '; stopped without overwriting');
+        const guard = fields.map(([col, key]) => `(COALESCE(TRIM(${col}), '') = '' OR ${col} = ${q(p[key])})`).join(' AND ');
+        d1(`UPDATE projects SET ${fields.map(([col, key]) => `${col} = ${q(p[key])}`).join(', ')}, updated_at = ${qs(new Date().toISOString())} WHERE slug = ${q(p.slug)} AND ${guard}`);
+        const after = d1(`SELECT ${fields.map(([col]) => col).join(', ')} FROM projects WHERE slug = ${q(p.slug)}`)[0];
+        if (!after || fields.some(([col, key]) => after[col] !== p[key])) throw Error('Results revision verification failed for ' + p.slug);
+        d1(`INSERT INTO editorial_data_fixes (name) VALUES (${q(marker)})`);
+        console.log(`Applied results revision ${p.resultsRevision} to ${p.slug}.`);
+      }
+    }
     // An approved revision of the titles, homepage flag, tags, start date and (optionally) cover is applied once per `revision`;
     // everything else stays with the admin panel.
     const marker = p.revision ? `project_revision:${p.slug}:${p.revision}` : null;
