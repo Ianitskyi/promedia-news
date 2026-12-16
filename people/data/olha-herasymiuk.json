@@ -38,5 +38,13 @@
       "url": "https://kompkd.rada.gov.ua/news/notice/77295.html"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/natsrada-herasymiuk-portret.jpg",
+    "author": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/oleg-chernysh-pro-protseduru-j-logiku-vyznachennya-terytorialnyh-kategorij-dlya-konkursiv/",
+    "sourceName": "Національна рада України з питань телебачення і радіомовлення"
+  }
 }

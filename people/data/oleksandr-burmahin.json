@@ -38,5 +38,13 @@
       "url": "https://kompkd.rada.gov.ua/uploads/documents/36122.pdf"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/natsrada-burmahin-portret.jpg",
+    "author": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/bezpeka-zhurnalistiv-pid-chas-vijny-natsionalna-rada-doluchylasya-do-obgovorennya-pytan-zahystu-medijnykiv/",
+    "sourceName": "Національна рада України з питань телебачення і радіомовлення"
+  }
 }

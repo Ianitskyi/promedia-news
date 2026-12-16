@@ -38,5 +38,13 @@
       "url": "https://kompkd.rada.gov.ua/news/notice/77295.html"
     }
   ],
-  "updated": "2026-12-16"
+  "updated": "2026-12-17",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/natsrada-chernysh-portret.jpg",
+    "author": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/mediareforma-v-umovah-vijny-oleg-chernysh-pro-zminy-na-rynku-ta-novi-vyklyky-dlya-regulyatora/",
+    "sourceName": "Національна рада України з питань телебачення і радіомовлення"
+  }
 }
