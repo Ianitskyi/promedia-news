@@ -23,15 +23,15 @@
   "cardStyle": "image",
   "revision": "2026-12-16-v1",
   "cover": {
-    "remoteUrl": "https://setantasports.com/wp-content/uploads/2022/11/logo-2.png",
     "sourceUrl": "https://setantasports.com/uk/",
-    "licence": "офіційний логотип Setanta Sports з сайту компанії (og:image) для новини про саму компанію",
-    "alt": "Логотип Setanta Sports",
+    "licence": "офіційний логотип Setanta Sports; файл надав і погодив редактор Андрій Яніцький (16.12.2026, 19:39) для новини про саму компанію",
+    "alt": "Логотип Setanta Sports: чорний напис на жовтому тлі",
     "caption": {
       "uk": "Логотип Setanta Sports. Зображення: [Setanta Sports](https://setantasports.com/uk/).",
       "en": "Setanta Sports logo. Image: [Setanta Sports](https://setantasports.com/uk/).",
       "crh": "Setanta Sports logotipi. Resim: [Setanta Sports](https://setantasports.com/uk/)."
-    }
+    },
+    "url": "/img/news/setanta-sports-logo-yellow.jpg"
   },
   "titleEn": "Setanta Sports to stop broadcasting in Ukraine; Kyivstar TV takes over its sports rights",
   "excerptEn": "On 31 December, sports broadcaster Setanta Sports ends broadcasting and operations in Ukraine. From 1 January 2027, its sports content will be available on Kyivstar TV under an exclusive sublicence.",
@@ -53,6 +53,6 @@
         "quote": "1. Окей 2. Шукай лого телеканалу"
       }
     ],
-    "coverApproval": "Лого https://setantasports.com/wp-content/uploads/2022/11/logo-2.png показано редакторові посиланням; погоджено 19:34 «Так»"
+    "coverApproval": "Жовте лого надіслав і погодив редактор у чаті 19:39 («Краще таке жовте лого»); файл /img/news/setanta-sports-logo-yellow.jpg"
   }
 }
