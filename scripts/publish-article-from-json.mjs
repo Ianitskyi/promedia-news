@@ -340,6 +340,23 @@ let APPROVAL_EXEMPT = new Set();
 try { APPROVAL_EXEMPT = new Set(JSON.parse(readFileSync(join(process.cwd(), 'approvals', 'legacy-exempt.json'), 'utf8')).files); } catch {}
 d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
 const APPLIED_REVISIONS = new Set(d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_revision:%'").map(r => r.name));
+// Правки без нової ревізії (17.12.2026, рішення Андрія Яніцького): стаття, що вже є в D1 (у розкладі чи
+// опублікована), бере зміни з файлу лише з новою "revision". Щоб правка не пропадала мовчки, запам'ятовуємо
+// відбиток файлу (заголовок, лід, текст, обкладинка з підписом), з яким його востаннє застосували, і кричимо,
+// якщо файл змінився, а ревізія та сама (випадок: «Професія без блиску» вийшла 17.12 зі старим текстом і фото).
+const SRC_MARKS = new Map();
+for (const {name} of d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_src:%'")) {
+  const [, slug, hash] = name.split(':');
+  if (!SRC_MARKS.has(slug)) SRC_MARKS.set(slug, new Set());
+  SRC_MARKS.get(slug).add(hash);
+}
+const srcBaseline = [];
+const staleEdits = [];
+async function srcHash(raw) { try { return (await approvalFingerprints(raw)).exact; } catch { return ''; } }
+const markSrc = async (slug, raw) => {
+  const h = await srcHash(raw);
+  if (h) d1(`INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(`article_src:${slug}:${h}`)})`);
+};
 const COMMIT = process.env.GITHUB_SHA || (() => { try { return execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(); } catch { return ''; } })();
 const awaitingApproval = [];
 const previewUrl = (a, f) => `${SITE}/admin/preview/${String(f).replace(/\.json$/, '')}/${COMMIT}`;
@@ -532,6 +549,14 @@ for (const f of files) {
     const marker = a.revision ? `article_revision:${a.slug}:${a.revision}` : null;
     if (!marker || APPLIED_REVISIONS.has(marker) || d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
       console.log(`Skip ${a.slug}: already exists.`);
+      const h = await srcHash(raw);
+      const seen = SRC_MARKS.get(a.slug);
+      if (h && !seen) srcBaseline.push(`article_src:${a.slug}:${h}`);
+      else if (h && !seen.has(h)) {
+        console.log(`::error::${a.slug}: файл змінено, але "revision" (${a.revision || '—'}) та сама — правки НЕ потрапили на сайт. ` +
+          `Підніміть "revision" (і "coverRevision", якщо змінилася обкладинка; нову обкладинку — файлом у public/img/news/).`);
+        staleEdits.push(a.slug);
+      }
       continue;
     }
     await resolveBodyCommons(a);
@@ -620,6 +645,7 @@ for (const f of files) {
     writeFileSync(sqlFile, sql);
     d1(sqlFile, true);
     markApprovalApplied(a, approvedFp);
+    await markSrc(a.slug, raw);
     console.log(`Updated ${a.slug} to revision ${a.revision}${raise ? ' and raised it to the lead story' : ''}.`);
     continue;
   }
@@ -688,6 +714,7 @@ for (const f of files) {
   const row = d1(`SELECT id, status FROM articles WHERE slug = ${q(a.slug)}`)[0];
   if (!row || row.status !== (scheduledFor ? 'draft' : 'published')) throw Error('Insert not verified for ' + a.slug);
   markApprovalApplied(a, approvedFp);
+  await markSrc(a.slug, raw);
   console.log(scheduledFor
     ? `Scheduled ${a.slug} (id ${row.id}): hidden draft, the site publishes it at ${scheduledFor}.`
     : `Published ${a.slug} (id ${row.id}).`);
@@ -814,6 +841,19 @@ function pinSql(a, marker) {
 writeFileSync(join(process.cwd(), '.not-published.json'), JSON.stringify([...awaitingApproval, ...gateFailures]));
 if (awaitingApproval.length) {
   console.log(`::notice::Чекають погодження Андрія (вийдуть автоматично після кнопки «Погодити»): ${awaitingApproval.join(', ')}`);
+}
+if (srcBaseline.length) {
+  const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'src-baseline.sql');
+  writeFileSync(sqlFile, srcBaseline.map(n => `INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(n)});`).join('\n'));
+  d1(sqlFile, true);
+  console.log(`Відбитки файлів записано для ${srcBaseline.length} матеріалів (перший запуск перевірки правок без ревізії).`);
+}
+if (staleEdits.length) {
+  const msg = `Правки без нової ревізії — НЕ на сайті: ${staleEdits.join(', ')}`;
+  console.log(`::error::${msg}`);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try { writeFileSync(process.env.GITHUB_STEP_SUMMARY, `### ⚠️ ${msg}\n\nПідніміть "revision" у цих файлах (рішення Андрія Яніцького, 17.12.2026).\n`, {flag: 'a'}); } catch {}
+  }
 }
 if (gateFailures.length) {
   console.log(`::error::Не пройшли перевірки (незалежна перевірка, лінтер правил або погодження): ${gateFailures.join(', ')}`);
