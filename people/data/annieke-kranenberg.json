@@ -1,0 +1,57 @@
+{
+  "slug": "annieke-kranenberg",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "journalist",
+  "name": {
+    "uk": "Анніке Краненберг",
+    "en": "Annieke Kranenberg"
+  },
+  "sort": {
+    "uk": "Краненберг Анніке",
+    "en": "Kranenberg Annieke"
+  },
+  "aliases": [
+    "Annieke Kranenberg"
+  ],
+  "role": {
+    "uk": "заступниця головного редактора de Volkskrant",
+    "en": "Deputy editor-in-chief of de Volkskrant"
+  },
+  "summary": {
+    "uk": "Нідерландська журналістка, заступниця головного редактора газети de Volkskrant; раніше була омбудсвумен газети.",
+    "en": "Dutch journalist, deputy editor-in-chief of de Volkskrant; formerly the paper's ombudswoman."
+  },
+  "bio": {
+    "uk": "Анніке Краненберг — нідерландська журналістка. Була омбудсвумен газети de Volkskrant, тобто представницею читачів у редакції, і писала колонки про журналістські рішення газети. З 1 вересня 2019 року входить до головної редакції de Volkskrant; станом на 2024 рік — заступниця головного редактора.\n\nУ грудні 2026 року від імені газети коментувала позов Міністерства оборони Нідерландів, яке через суд вимагало змінити розслідування про роль нідерландських спецслужб у війні Росії проти України."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "de Volkskrant"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://dpgmedia.h5mag.com/editorial-2024-en/volkskrant",
+    "quote": "Annieke Kranenberg Deputy editor-in-chief of de Volkskrant"
+  },
+  "sources": [
+    {
+      "title": "DPG Media: de Volkskrant Annual Editorial Report 2024",
+      "url": "https://dpgmedia.h5mag.com/editorial-2024-en/volkskrant"
+    },
+    {
+      "title": "INCT: Hoofdredactie van Volkskrant krijgt 5 leden (2019)",
+      "url": "https://inct.nl/news/pdf/6814"
+    },
+    {
+      "title": "BNNVARA Joop: Ombudsvrouw Volkskrant bepleit radicale koerswijziging",
+      "url": "https://www.bnnvara.nl/joop/artikelen/media-moeten-kappen-met-labels-marokkaan-allochtoon"
+    },
+    {
+      "title": "NOS: Defensie wil met kort geding Volkskrant-artikel over inlichtingendiensten tegenhouden",
+      "url": "https://nos.nl/artikel/2643235-defensie-wil-met-kort-geding-volkskrant-artikel-over-inlichtingendiensten-tegenhouden"
+    }
+  ],
+  "updated": "2026-12-17"
+}
