@@ -1,0 +1,61 @@
+{
+  "slug": "ruslan-rudukan",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "memorial": true,
+  "life": "1979–2026",
+  "name": {
+    "uk": "Руслан Рудукан",
+    "en": "Ruslan Rudukan"
+  },
+  "sort": {
+    "uk": "Рудукан Руслан",
+    "en": "Rudukan Ruslan"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, медіадизайнер, військовий",
+    "en": "Journalist, media designer and soldier"
+  },
+  "summary": {
+    "uk": "Журналіст і медіадизайнер з Умані, понад 20 років працював у черкаських та уманських виданнях; військовий 153-ї бригади, загинув 30 серпня 2026 року на Запоріжжі.",
+    "en": "Journalist and media designer from Uman with over 20 years in Cherkasy and Uman media; served in the 153rd Brigade and was killed on 30 August 2026 in Zaporizhzhia region."
+  },
+  "bio": {
+    "uk": "Руслан Рудукан народився 1 квітня 1979 року в Умані. 2001 року закінчив фізико-математичний факультет Уманського педагогічного університету. Понад 20 років працював у черкаських та уманських виданнях, зокрема у «Вечірніх Черкасах», пройшов шлях від журналістики до дизайну й верстки друкованих видань.\n\nВід початку повномасштабного вторгнення волонтерив, згодом служив у 153-й окремій механізованій бригаді й публікував короткі нотатки з фронту. Загинув 30 серпня 2026 року від удару керованої авіабомби поблизу Зарічного на Запоріжжі."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1 квітня 1979 — 30 серпня 2026"
+    ],
+    [
+      "Редакції",
+      "черкаські та уманські видання, «Вечірні Черкаси»"
+    ],
+    [
+      "Служба",
+      "153-тя окрема механізована бригада"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-society/4160443-na-fronti-zaginuv-zurnalist-ruslan-rudukan.html",
+    "quote": "Руслан Рудукан народився 1 квітня 1979 року в Умані Черкаської області."
+  },
+  "sources": [
+    {
+      "title": "Укрінформ: на фронті загинув журналіст Руслан Рудукан",
+      "url": "https://www.ukrinform.ua/rubric-society/4160443-na-fronti-zaginuv-zurnalist-ruslan-rudukan.html"
+    },
+    {
+      "title": "Цензор.НЕТ (EN): Ruslan Rudukan killed in action",
+      "url": "https://censor.net/en/news/4021765/ruslan-rudukan-journalist-and-soldier-killed-in-action"
+    },
+    {
+      "title": "УП.Життя, «RECвієм»: пам'яті Руслана Рудукана",
+      "url": "https://life.pravda.com.ua/projects/recviyem/pam-yati-zhurnalista-ta-viyskovogo-ruslana-rudukana-318515/"
+    }
+  ],
+  "updated": "2026-12-17"
+}

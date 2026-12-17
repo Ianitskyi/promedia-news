@@ -1,0 +1,69 @@
+{
+  "slug": "khrystyna-kotsira",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Христина Коціра",
+    "en": "Khrystyna Kotsira"
+  },
+  "sort": {
+    "uk": "Коціра Христина",
+    "en": "Kotsira Khrystyna"
+  },
+  "aliases": [
+    "Христина Коцира"
+  ],
+  "role": {
+    "uk": "журналістка, редакторка, письменниця",
+    "en": "Journalist, editor and writer"
+  },
+  "summary": {
+    "uk": "Журналістка й письменниця, у 2023–2025 роках головна редакторка hromadske; з грудня 2026 року — редакторка платформи пам'яті «RECвієм».",
+    "en": "Journalist and writer, editor-in-chief of hromadske in 2023–2025; editor of the REQuiem memorial platform since December 2026."
+  },
+  "bio": {
+    "uk": "Христина Коціра з 2004 по 2016 рік працювала репортеркою й редакторкою на телеканалах «Тоніс», СТБ та ICTV.\n\n2021 року як фрилансерка підготувала для hromadske мультимедійний репортаж «Позивний Домовина», який посів перше місце в номінації «Найкращий репортаж» конкурсу «Честь професії». Після цього стала операційною редакторкою hromadske, а з лютого 2023-го до січня 2025 року була його головною редакторкою. Наприкінці серпня 2026 року завершила роботу в hromadske після майже п'яти років у команді.\n\nАвторка роману «Яблука Єви» (КСД). У грудні 2026 року Премія імені Георгія Ґонґадзе оголосила, що Христина Коціра стала редакторкою «RECвієму» — платформи пам'яті журналістів і медійників, загиблих через війну Росії проти України."
+  },
+  "facts": [
+    [
+      "Редакції",
+      "«Тоніс», СТБ, ICTV, hromadske"
+    ],
+    [
+      "Головна редакторка hromadske",
+      "лютий 2023 — січень 2025"
+    ],
+    [
+      "Книжка",
+      "роман «Яблука Єви»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://detector.media/community/article/207410/2023-01-26-z-1-lyutogo-khrystyna-kotsira-stane-novoyu-golovnoyu-redaktorkoyu-hromadske/",
+    "quote": "Операційна редакторка hromadske Христина Коціра з 1 лютого 2023 року стане головною редакторкою каналу."
+  },
+  "sources": [
+    {
+      "title": "Детектор медіа: з 1 лютого Христина Коціра стане новою головною редакторкою hromadske",
+      "url": "https://detector.media/community/article/207410/2023-01-26-z-1-lyutogo-khrystyna-kotsira-stane-novoyu-golovnoyu-redaktorkoyu-hromadske/"
+    },
+    {
+      "title": "hromadske: профіль авторки",
+      "url": "https://hromadske.ua/suspilstvo/266386-rodyna-rodyna-vid-tata-poliaka-do-donky-ukrayinky-istoriia-pro-zemliu-deportatsiiu-i-ne-chorno-bili-vzayemyny"
+    },
+    {
+      "title": "ІМІ: Христина Коціра завершила роботу в hromadske",
+      "url": "https://imi.org.ua/news/programa-chatgpt-skazala"
+    },
+    {
+      "title": "Книгарня «Є»: «Яблука Єви», Христина Коціра",
+      "url": "https://book-ye.com.ua/hudozhnja-literatura/proza/suchasna-ukrayinska-proza/yabluka-yevy/"
+    },
+    {
+      "title": "Премія імені Георгія Ґонґадзе в LinkedIn: нова редакторка REQuiem",
+      "url": "https://www.linkedin.com/posts/ukrainian-journalist-and-author-khrystyna-share-7539355410890174465-yhHw/"
+    }
+  ],
+  "updated": "2026-12-17"
+}

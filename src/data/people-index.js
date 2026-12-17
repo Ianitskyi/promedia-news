@@ -4119,6 +4119,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevhenii-solovei",
+    "tag": "Євгеній Соловей",
+    "aliases": [
+      "Євген Соловей"
+    ],
+    "name": {
+      "uk": "Євгеній Соловей",
+      "en": "Yevhenii Solovei"
+    },
+    "role": {
+      "uk": "телеоператор ТСН, військовий",
+      "en": "TSN camera operator and soldier"
+    },
+    "summary": {
+      "uk": "Оператор ТСН, з 2014 року знімав війну разом із воєнкорами; 2022 року пішов добровольцем, служив пілотом дронів, загинув 27 березня 2026 року.",
+      "en": "TSN camera operator who filmed the war with correspondents from 2014; volunteered in 2022 as a drone pilot and was killed on 27 March 2026."
+    }
+  },
+  {
     "slug": "yevheniia-drozdova",
     "tag": "Євгенія Дроздова",
     "aliases": [],
@@ -5972,6 +5991,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-yivzhenko",
+    "tag": "Марія Ївженко",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Ївженко",
+      "en": "Mariia Yivzhenko"
+    },
+    "role": {
+      "uk": "журналістка",
+      "en": "Journalist"
+    },
+    "summary": {
+      "uk": "Журналістка NV Бізнес, писала про defence tech, ІТ і військові технології; загинула 25 вересня 2026 року внаслідок російського удару по бізнес-центру в Києві.",
+      "en": "NV Business journalist covering defence tech, IT and military technology; killed on 25 September 2026 in a Russian strike on a Kyiv business centre."
+    }
+  },
+  {
     "slug": "mariia-turianytsia",
     "tag": "Марія Туряниця",
     "aliases": [],
@@ -7485,6 +7521,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-nazarenko",
+    "tag": "Олександр Назаренко",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Назаренко",
+      "en": "Oleksandr Nazarenko"
+    },
+    "role": {
+      "uk": "редактор районної газети, військовий",
+      "en": "Local newspaper editor and soldier"
+    },
+    "summary": {
+      "uk": "Заслужений журналіст України, понад 20 років очолював Менську районну газету «Наше слово»; загинув на військовій службі.",
+      "en": "Honoured Journalist of Ukraine who led the Mena district newspaper Nashe Slovo for over 20 years; killed while serving in the army."
+    }
+  },
+  {
     "slug": "alexandr-stoianoglo",
     "tag": "Олександр Стояногло",
     "aliases": [
@@ -8685,6 +8738,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roman-zhuk",
+    "tag": "Роман Жук",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Жук",
+      "en": "Roman Zhuk"
+    },
+    "role": {
+      "uk": "фотограф, відеограф, екоактивіст, військовий",
+      "en": "Photographer, videographer, environmental activist and soldier"
+    },
+    "summary": {
+      "uk": "Фотограф і відеограф із Мукачева, екоактивіст; пішов добровольцем на фронт і загинув у травні 2022 року на Запоріжжі.",
+      "en": "Photographer and videographer from Mukachevo and environmental activist; volunteered for the army and was killed in Zaporizhzhia region in May 2022."
+    }
+  },
+  {
     "slug": "roman-kulchynskyi",
     "tag": "Роман Кульчинський",
     "aliases": [
@@ -8827,6 +8897,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Знімав Майдан і війну з 2014 року — в «Азові», для ТСН, у 92-й бригаді. Загинув на Курщині 2025 року; його ім'я носить премія з документалістики.",
       "en": "Filmed the Maidan and the war from 2014 — with Azov, for TSN and in the 92nd Brigade. Killed in Kursk Oblast in 2025; a documentary award bears his name."
+    }
+  },
+  {
+    "slug": "ruslan-rudukan",
+    "tag": "Руслан Рудукан",
+    "aliases": [],
+    "name": {
+      "uk": "Руслан Рудукан",
+      "en": "Ruslan Rudukan"
+    },
+    "role": {
+      "uk": "журналіст, медіадизайнер, військовий",
+      "en": "Journalist, media designer and soldier"
+    },
+    "summary": {
+      "uk": "Журналіст і медіадизайнер з Умані, понад 20 років працював у черкаських та уманських виданнях; військовий 153-ї бригади, загинув 30 серпня 2026 року на Запоріжжі.",
+      "en": "Journalist and media designer from Uman with over 20 years in Cherkasy and Uman media; served in the 153rd Brigade and was killed on 30 August 2026 in Zaporizhzhia region."
     }
   },
   {
@@ -10579,6 +10666,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновник платформи платних розсилок Substack, автор книжки «Як урятувати медіа».",
       "en": "Co-founder of the paid newsletter platform Substack and author of the book How to Save the Media."
+    }
+  },
+  {
+    "slug": "khrystyna-kotsira",
+    "tag": "Христина Коціра",
+    "aliases": [
+      "Христина Коцира"
+    ],
+    "name": {
+      "uk": "Христина Коціра",
+      "en": "Khrystyna Kotsira"
+    },
+    "role": {
+      "uk": "журналістка, редакторка, письменниця",
+      "en": "Journalist, editor and writer"
+    },
+    "summary": {
+      "uk": "Журналістка й письменниця, у 2023–2025 роках головна редакторка hromadske; з грудня 2026 року — редакторка платформи пам'яті «RECвієм».",
+      "en": "Journalist and writer, editor-in-chief of hromadske in 2023–2025; editor of the REQuiem memorial platform since December 2026."
     }
   },
   {
