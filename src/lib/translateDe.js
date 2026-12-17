@@ -7,6 +7,7 @@
 import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
+import { translateArticleDelta, saveSnapshot } from "./translateDelta.js";
 import { NEW_ONLY_SQL, translationProblems, localizeInfographics } from "./translateLang.js";
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_KEY = "de_translate_lock";
@@ -175,7 +176,10 @@ export async function runGermanTranslation(env, { maxItems = 6, budgetMs = 4 * 6
       const { kind, row } = job;
       const table = kind === "project" ? "projects" : "articles";
       try {
-        const de = await translateToGerman(env, kind, row);
+        // Новини: після правки перекладаємо лише змінені абзаци (рішення Андрія Яніцького, 17.12.2026).
+        const de = kind === "article"
+          ? (await translateArticleDelta(db, "de", row, (src) => translateToGerman(env, kind, src))).out
+          : await translateToGerman(env, kind, row);
         if (de.body_md_de) de.body_md_de = localizeInfographics(de.body_md_de);
         if (kind === "article") {
           const problems = translationProblems(row.body_md, de.body_md_de);
@@ -194,6 +198,7 @@ export async function runGermanTranslation(env, { maxItems = 6, budgetMs = 4 * 6
           `UPDATE ${table} SET ${cols.map(c => `${c} = ?`).join(", ")}, de_translated_at = ? WHERE id = ?`
         ).bind(...cols.map(c => de[c] || null), new Date().toISOString(), row.id).run();
         await db.prepare("DELETE FROM translation_errors WHERE kind = ? AND item_id = ? AND lang = 'de'").bind(kind, row.id).run();
+        if (kind === "article") await saveSnapshot(db, kind, row, "de");
         done.push(row.slug);
       } catch (err) {
         await db.prepare(

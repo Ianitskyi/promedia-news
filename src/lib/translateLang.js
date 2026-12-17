@@ -9,6 +9,7 @@
 import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
+import { translateArticleDelta, saveSnapshot } from "./translateDelta.js";
 
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_MINUTES = 12;
@@ -335,7 +336,10 @@ export async function runTranslation(env, lang, { projects = false, articles = f
       const { kind, row } = job;
       const table = kind === "project" ? "projects" : "articles";
       try {
-        const tr = await translateTo(env, lang, kind, row);
+        // Новини: після правки перекладаємо лише змінені абзаци (рішення Андрія Яніцького, 17.12.2026).
+        const tr = kind === "article"
+          ? (await translateArticleDelta(db, lang, row, (src) => translateTo(env, lang, kind, src))).out
+          : await translateTo(env, lang, kind, row);
         if (tr[`body_md_${lang}`]) tr[`body_md_${lang}`] = localizeInfographics(tr[`body_md_${lang}`]);
         if (kind === "article") {
           const problems = translationProblems(row.body_md, tr[`body_md_${lang}`]);
@@ -355,6 +359,7 @@ export async function runTranslation(env, lang, { projects = false, articles = f
           `UPDATE ${table} SET ${cols.map((c) => `${c} = ?`).join(", ")}, ${lang}_translated_at = ? WHERE id = ?`
         ).bind(...cols.map((c) => tr[c] || null), new Date().toISOString(), row.id).run();
         await db.prepare("DELETE FROM translation_errors WHERE kind = ? AND item_id = ? AND lang = ?").bind(kind, row.id, lang).run();
+        if (kind === "article") await saveSnapshot(db, kind, row, lang);
         if (kind === "article") { articlesThisRun++; await countArticle(db, lang); }
         done.push(row.slug);
       } catch (err) {
