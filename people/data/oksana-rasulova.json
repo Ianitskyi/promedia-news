@@ -35,7 +35,16 @@
   ],
   "photo": {
     "wiki": [],
-    "check": []
+    "check": [
+      "Расулов",
+      "Rasulova"
+    ],
+    "url": "https://news.promedia.report/img/news/dosie-oksana-rasulova.jpg",
+    "caption": {
+      "uk": "Фото з банера видавництва «Віхола».",
+      "en": "Photo from a banner by the Ukrainian publisher Vikhola."
+    },
+    "article": "vikhola-vidkryla-peredzamovlennia-knyzhky-oksany-rasulovoi-pro-travmu"
   },
   "nameEvidence": {
     "url": "https://mipl.org.ua/team/oksana-rasulova/",
