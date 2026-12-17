@@ -41,7 +41,7 @@ const COUNTRY_EN = {
   "Ліван": "Lebanon",
   "Україна": "Ukraine", "США": "United States", "Велика Британія": "United Kingdom", "Франція": "France", "Німеччина": "Germany",
   "Італія": "Italy", "Іспанія": "Spain", "Португалія": "Portugal", "Нідерланди": "Netherlands", "Бельгія": "Belgium", "Ірландія": "Ireland",
-  "Швейцарія": "Switzerland", "Швеція": "Sweden", "Норвегія": "Norway", "Чехія": "Czech Republic", "Словаччина": "Slovakia", "Польща": "Poland",
+  "Швейцарія": "Switzerland", "Швеція": "Sweden", "Норвегія": "Norway", "Чехія": "Czech Republic", "Словаччина": "Slovakia", "Польща": "Poland", "Латвія": "Latvia",
   "Білорусь": "Belarus", "Сербія": "Serbia", "Туреччина": "Turkey", "Росія": "Russia", "Ватикан": "Vatican City", "Ізраїль": "Israel",
   "Ірак": "Iraq", "Катар": "Qatar", "ОАЕ": "United Arab Emirates", "Індія": "India", "Індонезія": "Indonesia", "Малайзія": "Malaysia",
   "Філіппіни": "Philippines", "Тайвань": "Taiwan", "Киргизстан": "Kyrgyzstan", "Австралія": "Australia", "Бразилія": "Brazil",

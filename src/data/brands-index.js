@@ -4972,6 +4972,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "lsm",
+    "tag": "LSM",
+    "aliases": [
+      "Latvijas Sabiedriskais medijs",
+      "Латвійське суспільне медіа",
+      "LSM.lv"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "Латвія",
+    "name": {
+      "uk": "LSM",
+      "en": "Latvian Public Media"
+    },
+    "type": {
+      "uk": "латвійський суспільний мовник (радіо, телебачення, портал)",
+      "en": "Latvian public broadcaster (radio, television, news portal)"
+    },
+    "summary": {
+      "uk": "Суспільний мовник Латвії, утворений 1 січня 2025 року з Латвійського радіо й Латвійського телебачення; має портал новин LSM.lv.",
+      "en": "Latvia's public broadcaster, formed on 1 January 2025 from Latvian Radio and Latvian Television; runs the LSM.lv news portal."
+    }
+  },
+  {
     "slug": "maincast",
     "tag": "Maincast",
     "aliases": [
