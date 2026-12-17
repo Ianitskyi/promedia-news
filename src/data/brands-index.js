@@ -1742,7 +1742,9 @@ export const BRANDS = [
     "slug": "skhidnyi-variant",
     "tag": "Східний Варіант",
     "aliases": [
-      "Східний варіант"
+      "Східний варіант",
+      "ГО «Східний варіант»",
+      "ГО Східний Варіант"
     ],
     "group": "ua",
     "kind": "online",
