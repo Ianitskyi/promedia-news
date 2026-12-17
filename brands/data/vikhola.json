@@ -1,0 +1,70 @@
+{
+  "slug": "vikhola",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "publisher",
+  "name": {
+    "uk": "Віхола",
+    "en": "Vikhola"
+  },
+  "sort": {
+    "uk": "Віхола",
+    "en": "Vikhola"
+  },
+  "aliases": [
+    "Vikhola"
+  ],
+  "match": [
+    "«Віхола»",
+    "«Віхоли»",
+    "«Віхолою»",
+    "«Віхолі»",
+    "vikhola.com"
+  ],
+  "type": {
+    "uk": "українське книжкове видавництво",
+    "en": "Ukrainian book publisher"
+  },
+  "summary": {
+    "uk": "Київське видавництво, засноване 2020 року, яке видає переважно нон-фікшн українських авторів.",
+    "en": "Kyiv-based publisher founded in 2020 that mainly publishes non-fiction by Ukrainian authors."
+  },
+  "bio": {
+    "uk": "«Віхола» — київське книжкове видавництво, засноване в липні 2020 року. Його заснувала команда, яка пішла з видавництва «Наш формат» через конфлікт із його засновником, зокрема колишня директорка «Нашого формату» Ілона Замоцна й екс-редакторка Ольга Дубчак. Співвласниць шість: Ілона Замоцна, Ольга Дубчак, Марина Захарчук, Ірина Щепіна, Наталя Шнир і Вікторія Шелест; головна редакторка — Ольга Дубчак.\n\nВидавництво спеціалізується на нон-фікшні для дорослих від українських авторів: психологія, підприємництво, лайфстайл, науково-популярна література. За перші три роки «Віхола» видала 67 книжок загальним накладом понад 400 тисяч примірників. Її перша художня книжка, медичний трилер «Танці з кістками» Андрія Сем'янківа, 2022 року отримала премію «Книга року BBC».",
+    "en": "Vikhola is a Kyiv-based book publisher founded in July 2020 by a team that left the publisher Nash Format over a conflict with its founder, including Nash Format's former director Ilona Zamotsna and former editor Olha Dubchak. It has six co-owners: Ilona Zamotsna, Olha Dubchak, Maryna Zakharchuk, Iryna Shchepina, Natalia Shnyr and Viktoriia Shelest; Olha Dubchak is editor-in-chief.\n\nThe publisher specialises in adult non-fiction by Ukrainian authors: psychology, entrepreneurship, lifestyle and popular science. In its first three years it published 67 books with a total print run of more than 400,000 copies. Its first novel, the medical thriller Dancing with Bones by Andrii Semiankiv, won the BBC Book of the Year award in 2022."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "липень 2020, Київ"
+    ],
+    [
+      "Головна редакторка",
+      "Ольга Дубчак"
+    ],
+    [
+      "Профіль",
+      "нон-фікшн українських авторів"
+    ]
+  ],
+  "website": "https://vikhola.com/",
+  "sources": [
+    {
+      "title": "Forbes Україна: профайл «Віхола» (250 малих і середніх компаній 2023)",
+      "url": "https://forbes.ua/profile/vikhola-926"
+    },
+    {
+      "title": "Українська правда. Життя: Команда, яка залишила «Наш формат» через конфлікт, запускає власне видавництво, 29.07.2020",
+      "url": "https://life.pravda.com.ua/society/2020/07/29/241790/"
+    },
+    {
+      "title": "Український інститут книги: Віхола",
+      "url": "https://ubi.org.ua/en/bookmarket/publisher/vihola"
+    },
+    {
+      "title": "Суспільне: Запит на український нон-фікшн — досвід видавництва «Віхола»",
+      "url": "https://suspilne.media/204632-zapit-na-ukrainskij-non-fiksn-dosvid-vidavnictva-vihola/"
+    }
+  ],
+  "updated": "2026-12-17"
+}
