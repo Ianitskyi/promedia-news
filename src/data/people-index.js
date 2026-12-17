@@ -702,6 +702,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "annieke-kranenberg",
+    "tag": "Анніке Краненберг",
+    "aliases": [
+      "Annieke Kranenberg"
+    ],
+    "name": {
+      "uk": "Анніке Краненберг",
+      "en": "Annieke Kranenberg"
+    },
+    "role": {
+      "uk": "заступниця головного редактора de Volkskrant",
+      "en": "Deputy editor-in-chief of de Volkskrant"
+    },
+    "summary": {
+      "uk": "Нідерландська журналістка, заступниця головного редактора газети de Volkskrant; раніше була омбудсвумен газети.",
+      "en": "Dutch journalist, deputy editor-in-chief of de Volkskrant; formerly the paper's ombudswoman."
+    }
+  },
+  {
     "slug": "anton-protsiuk",
     "tag": "Антон Процюк",
     "aliases": [],

@@ -2496,6 +2496,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "anp",
+    "tag": "ANP",
+    "aliases": [
+      "Algemeen Nederlands Persbureau"
+    ],
+    "group": "intl",
+    "kind": "agency",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "ANP",
+      "en": "ANP"
+    },
+    "type": {
+      "uk": "нідерландська інформаційна агенція",
+      "en": "Dutch news agency"
+    },
+    "summary": {
+      "uk": "Найбільша інформаційна агенція Нідерландів, заснована 1934 року.",
+      "en": "The largest news agency in the Netherlands, founded in 1934."
+    }
+  },
+  {
     "slug": "anthropic",
     "tag": "Anthropic",
     "aliases": [],
@@ -3457,6 +3479,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Найбільша інформаційна агенція Німеччини, заснована 1949 року; належить німецьким медіакомпаніям.",
       "en": "Germany's largest news agency, founded in 1949 and owned by German media companies."
+    }
+  },
+  {
+    "slug": "dutchnews",
+    "tag": "DutchNews",
+    "aliases": [
+      "DutchNews.nl"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "DutchNews",
+      "en": "DutchNews"
+    },
+    "type": {
+      "uk": "англомовне онлайн-медіа про Нідерланди",
+      "en": "English-language online outlet about the Netherlands"
+    },
+    "summary": {
+      "uk": "Англомовний сайт новин про Нідерланди для іноземців, які не читають нідерландською; працює з 2006 року.",
+      "en": "English-language news site about the Netherlands for readers who do not speak Dutch, running since 2006."
     }
   },
   {
@@ -5375,6 +5419,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Миколаївське онлайн-медіа.",
       "en": "Mykolaiv online outlet."
+    }
+  },
+  {
+    "slug": "nos",
+    "tag": "NOS",
+    "aliases": [
+      "Nederlandse Omroep Stichting"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "NOS",
+      "en": "NOS"
+    },
+    "type": {
+      "uk": "нідерландський суспільний мовник (новини й спорт)",
+      "en": "Dutch public broadcaster for news and sport"
+    },
+    "summary": {
+      "uk": "Нідерландський суспільний мовник, який готує новини й спортивні програми для суспільного телебачення й радіо.",
+      "en": "Dutch public broadcaster producing news and sports programming for public television and radio."
     }
   },
   {

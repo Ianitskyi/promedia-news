@@ -1,0 +1,50 @@
+{
+  "slug": "nos",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "tv",
+  "name": {
+    "uk": "NOS",
+    "en": "NOS"
+  },
+  "sort": {
+    "uk": "NOS",
+    "en": "NOS"
+  },
+  "type": {
+    "uk": "нідерландський суспільний мовник (новини й спорт)",
+    "en": "Dutch public broadcaster for news and sport"
+  },
+  "summary": {
+    "uk": "Нідерландський суспільний мовник, який готує новини й спортивні програми для суспільного телебачення й радіо.",
+    "en": "Dutch public broadcaster producing news and sports programming for public television and radio."
+  },
+  "bio": {
+    "uk": "NOS (Nederlandse Omroep Stichting) — нідерландський суспільний мовник, який відповідає за новини й спорт на суспільних телеканалах і радіо. Заснований 29 травня 1969 року, штаб-квартира — у Гілверсумі. Головні програми — NOS Journaal, NOS Jeugdjournaal для дітей, NOS Studio Sport; разом із мовником NTR NOS робить програму Nieuwsuur."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1969"
+    ],
+    [
+      "Штаб-квартира",
+      "Гілверсум"
+    ]
+  ],
+  "website": "https://nos.nl",
+  "wiki": [
+    "en:Nederlandse Omroep Stichting",
+    "nl:Nederlandse Omroep Stichting"
+  ],
+  "sources": [
+    {
+      "title": "Вікіпедія: Nederlandse Omroep Stichting",
+      "url": "https://en.wikipedia.org/wiki/Nederlandse_Omroep_Stichting"
+    }
+  ],
+  "updated": "2026-12-17",
+  "aliases": [
+    "Nederlandse Omroep Stichting"
+  ]
+}
