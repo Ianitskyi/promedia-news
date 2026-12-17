@@ -64,6 +64,14 @@
   "cardStyle": "hero",
   "isImportant": false,
   "publishAt": "2026-12-17T07:00:00+02:00",
-  "revision": "2026-12-01-v2",
-  "decision": "Andrii Ianitskyi"
+  "revision": "2026-12-17-v3",
+  "decision": "Andrii Ianitskyi",
+  "coverRevision": "2026-12-17-v3",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-17T08:11:00+02:00",
+    "quote": "Андрій Яніцький погоджує. Окей. Наше з тобою оновлення. Будь ласка, застосуй ці оновлення до статті.",
+    "session": "claude.ai — поточна розмова в проєкті ProMedia News (URL сесії недоступний)"
+  }
 }
