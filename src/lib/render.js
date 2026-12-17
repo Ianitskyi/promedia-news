@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Вокс Україна": "Vox Ukraine",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "accountability", "публічні закупівлі": "public procurement",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
   "Комісія з журналістської етики": "Commission on Journalistic Ethics", "суди": "courts",
@@ -407,6 +408,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Вокс Україна": "Vox Ukraine",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "hesap berüvçilik", "публічні закупівлі": "umumiy satın aluvlar",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
   "Комісія з журналістської етики": "Jurnalist etikası komissiyası", "суди": "mahkemeler",
