@@ -809,6 +809,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "iwpr",
+    "tag": "Інститут висвітлення війни та миру (IWPR)",
+    "aliases": [
+      "IWPR",
+      "Інститут висвітлення війни та миру"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Інститут висвітлення війни та миру (IWPR)",
+      "en": "Institute for War & Peace Reporting (IWPR)"
+    },
+    "type": {
+      "uk": "міжнародна організація з підтримки журналістики",
+      "en": "international journalism support organisation"
+    },
+    "summary": {
+      "uk": "Міжнародна неприбуткова організація, що навчає журналістів і підтримує місцеві медіа в країнах, які переживають війни й кризи, зокрема в Україні.",
+      "en": "International non-profit that trains journalists and supports local media in countries facing war and crisis, including Ukraine."
+    }
+  },
+  {
     "slug": "imi",
     "tag": "Інститут масової інформації",
     "aliases": [
