@@ -403,6 +403,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vikhola",
+    "tag": "Віхола",
+    "aliases": [
+      "Vikhola"
+    ],
+    "group": "ua",
+    "kind": "publisher",
+    "country": "Україна",
+    "name": {
+      "uk": "Віхола",
+      "en": "Vikhola"
+    },
+    "type": {
+      "uk": "українське книжкове видавництво",
+      "en": "Ukrainian book publisher"
+    },
+    "summary": {
+      "uk": "Київське видавництво, засноване 2020 року, яке видає переважно нон-фікшн українських авторів.",
+      "en": "Kyiv-based publisher founded in 2020 that mainly publishes non-fiction by Ukrainian authors."
+    }
+  },
+  {
     "slug": "hlavkom",
     "tag": "Главком",
     "aliases": [],
