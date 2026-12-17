@@ -1,0 +1,60 @@
+{
+  "slug": "mariia-yivzhenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "memorial": true,
+  "name": {
+    "uk": "Марія Ївженко",
+    "en": "Mariia Yivzhenko"
+  },
+  "sort": {
+    "uk": "Ївженко Марія",
+    "en": "Yivzhenko Mariia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка",
+    "en": "Journalist"
+  },
+  "summary": {
+    "uk": "Журналістка NV Бізнес, писала про defence tech, ІТ і військові технології; загинула 25 вересня 2026 року внаслідок російського удару по бізнес-центру в Києві.",
+    "en": "NV Business journalist covering defence tech, IT and military technology; killed on 25 September 2026 in a Russian strike on a Kyiv business centre."
+  },
+  "bio": {
+    "uk": "Марія Ївженко працювала журналісткою у відділі «Бізнес» видання NV і писала про defence tech, українське ІТ та військові технології. За кілька місяців до загибелі перейшла до корпоративного сектору.\n\n25 вересня 2026 року вона загинула у 29 років внаслідок удару російського дрона по бізнес-центру в Києві, де працювала. За даними Інституту масової інформації, вона стала 138-ю медійницею, яка загинула внаслідок російської агресії проти України."
+  },
+  "facts": [
+    [
+      "Дата загибелі",
+      "25 вересня 2026"
+    ],
+    [
+      "Редакція",
+      "NV Бізнес"
+    ],
+    [
+      "Теми",
+      "defence tech, ІТ, військові технології"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://life.pravda.com.ua/society/u-kiyevi-cherez-ataku-po-biznes-centru-zaginula-mariya-jivzhenko-317942",
+    "quote": "У Києві через влучання БпЛА по бізнес-центру загинула 29-річна журналістка Марія Ївженко"
+  },
+  "sources": [
+    {
+      "title": "УП.Життя: у Києві загинула журналістка Марія Ївженко",
+      "url": "https://life.pravda.com.ua/society/u-kiyevi-cherez-ataku-po-biznes-centru-zaginula-mariya-jivzhenko-317942"
+    },
+    {
+      "title": "УП.Життя, «RECвієм»: пам'яті Марії Ївженко",
+      "url": "https://life.pravda.com.ua/projects/recviyem/pam-yati-zagibloji-zhurnalistki-mariji-jivzhenko-319007"
+    },
+    {
+      "title": "dev.ua: росіяни вбили ексжурналістку NV Марію Ївженко",
+      "url": "https://dev.ua/news/rosiiany-vbyly-eks-zhurnalistku-nv-mariiu-yivzhenko-iaka-pysala-pro-defence-tech-it-i-telekom-1790425284"
+    }
+  ],
+  "updated": "2026-12-17"
+}

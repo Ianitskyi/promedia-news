@@ -1,0 +1,52 @@
+{
+  "slug": "oleksandr-nazarenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "memorial": true,
+  "name": {
+    "uk": "Олександр Назаренко",
+    "en": "Oleksandr Nazarenko"
+  },
+  "sort": {
+    "uk": "Назаренко Олександр",
+    "en": "Nazarenko Oleksandr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "редактор районної газети, військовий",
+    "en": "Local newspaper editor and soldier"
+  },
+  "summary": {
+    "uk": "Заслужений журналіст України, понад 20 років очолював Менську районну газету «Наше слово»; загинув на військовій службі.",
+    "en": "Honoured Journalist of Ukraine who led the Mena district newspaper Nashe Slovo for over 20 years; killed while serving in the army."
+  },
+  "bio": {
+    "uk": "Олександр Назаренко народився 1 січня 1970 року в селі Білошицька Слобода на Чернігівщині. Після школи працював у редакції Семенівської районної газети, яку згодом перейменували на «Життя Семенівщини».\n\nУ вересні 2002 року став заступником редактора Менської районної газети «Наше слово», а згодом понад 20 років її очолював. Мав звання заслуженого журналіста України. Загинув, служачи в Збройних силах України; його історію розповіла платформа пам'яті «RECвієм»."
+  },
+  "facts": [
+    [
+      "Народився",
+      "1 січня 1970, Білошицька Слобода"
+    ],
+    [
+      "Редакція",
+      "«Наше слово» (Мена)"
+    ],
+    [
+      "Звання",
+      "заслужений журналіст України"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://life.pravda.com.ua/projects/recviyem/pam-yati-zhurnalista-ta-viyskovogo-oleksandra-nazarenka-318683/",
+    "quote": "Олександр Назаренко народився 1 січня 1970 року в селі Білошицька Слобода Чернігівської області."
+  },
+  "sources": [
+    {
+      "title": "УП.Життя, «RECвієм»: «Навіть у війську не перестав бути редактором»",
+      "url": "https://life.pravda.com.ua/projects/recviyem/pam-yati-zhurnalista-ta-viyskovogo-oleksandra-nazarenka-318683/"
+    }
+  ],
+  "updated": "2026-12-17"
+}
