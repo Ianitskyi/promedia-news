@@ -7198,6 +7198,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oksana-rasulova",
+    "tag": "Оксана Расулова",
+    "aliases": [],
+    "name": {
+      "uk": "Оксана Расулова",
+      "en": "Oksana Rasulova"
+    },
+    "role": {
+      "uk": "журналістка «Слідства.Інфо», дослідниця журналістики травми",
+      "en": "Journalist at Slidstvo.Info, researcher of trauma journalism"
+    },
+    "summary": {
+      "uk": "Журналістка «Слідства.Інфо», дослідниця й викладачка журналістики травми, авторка книжки «Формула травми».",
+      "en": "Slidstvo.Info journalist, researcher and teacher of trauma journalism, author of the book Formula of Trauma."
+    }
+  },
+  {
     "slug": "oksana-romaniuk",
     "tag": "Оксана Романюк",
     "aliases": [
