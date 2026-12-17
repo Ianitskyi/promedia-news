@@ -2339,6 +2339,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hanna-chabarai",
+    "tag": "Ганна Чабарай",
+    "aliases": [],
+    "name": {
+      "uk": "Ганна Чабарай",
+      "en": "Hanna Chabarai"
+    },
+    "role": {
+      "uk": "заступниця директорки Інституту масової інформації, керівниця відділу комунікацій",
+      "en": "Deputy Director and Head of Communications at the Institute of Mass Information"
+    },
+    "summary": {
+      "uk": "Заступниця директорки Інституту масової інформації (ІМІ), керівниця відділу комунікацій.",
+      "en": "Deputy Director of the Ukrainian Institute of Mass Information (IMI) and head of its communications department."
+    }
+  },
+  {
     "slug": "hanne-aho",
     "tag": "Ганне Ахо",
     "aliases": [
