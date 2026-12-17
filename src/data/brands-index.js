@@ -2419,6 +2419,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "agcom",
+    "tag": "AGCOM",
+    "aliases": [
+      "Autorità per le Garanzie nelle Comunicazioni",
+      "Італійський регулятор у сфері зв'язку"
+    ],
+    "group": "intl",
+    "kind": "gov",
+    "country": "Італія",
+    "name": {
+      "uk": "AGCOM",
+      "en": "AGCOM"
+    },
+    "type": {
+      "uk": "незалежний регулятор у сфері зв'язку й медіа",
+      "en": "independent communications and media regulator"
+    },
+    "summary": {
+      "uk": "Італійський незалежний регулятор, створений 1997 року: наглядає за телекомунікаціями, телебаченням, радіо й онлайн-платформами.",
+      "en": "Italy's independent regulator set up in 1997 to oversee telecommunications, broadcasting and online platforms."
+    }
+  },
+  {
     "slug": "al-jazeera",
     "tag": "Al Jazeera",
     "aliases": [

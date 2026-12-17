@@ -1,0 +1,60 @@
+{
+  "slug": "agcom",
+  "group": "intl",
+  "country": "Італія",
+  "kind": "gov",
+  "name": {
+    "uk": "AGCOM",
+    "en": "AGCOM"
+  },
+  "sort": {
+    "uk": "AGCOM",
+    "en": "AGCOM"
+  },
+  "aliases": [
+    "Autorità per le Garanzie nelle Comunicazioni",
+    "Італійський регулятор у сфері зв'язку"
+  ],
+  "match": [
+    "AGCOM",
+    "Agcom",
+    "Autorità per le Garanzie nelle Comunicazioni"
+  ],
+  "type": {
+    "uk": "незалежний регулятор у сфері зв'язку й медіа",
+    "en": "independent communications and media regulator"
+  },
+  "summary": {
+    "uk": "Італійський незалежний регулятор, створений 1997 року: наглядає за телекомунікаціями, телебаченням, радіо й онлайн-платформами.",
+    "en": "Italy's independent regulator set up in 1997 to oversee telecommunications, broadcasting and online platforms."
+  },
+  "bio": {
+    "uk": "Autorità per le Garanzie nelle Comunicazioni (AGCOM) заснована статтею 1 закону № 249 від 31 липня 1997 року, так званого закону Макканіко. До неї входять президент і четверо членів. За законом регулятор діє повністю автономно й незалежно.\n\nУ грудні 2026 року італійський парламент доручив AGCOM розробити технічні правила перевірки віку користувачів соцмереж і відеоплатформ після ухвалення заборони акаунтів для дітей до 13 років."
+  },
+  "facts": [
+    [
+      "Заснована",
+      "закон № 249 від 31 липня 1997 року"
+    ],
+    [
+      "Склад",
+      "президент і четверо членів"
+    ]
+  ],
+  "website": "https://www.agcom.it",
+  "wiki": [
+    "it:Autorità per le garanzie nelle comunicazioni"
+  ],
+  "sources": [
+    {
+      "title": "Camera dei deputati: L'Autorità per le Garanzie nelle Comunicazioni (AGCOM)",
+      "url": "https://temi.camera.it/leg19/temi/19_l-autorit-per-le-garanzie-nelle-comunicazioni-agcom.html"
+    },
+    {
+      "title": "ПроМедіа: Італія ухвалила закон про заборону соцмереж для дітей до 13 років",
+      "url": "https://news.promedia.report/article/italiia-ukhvalyla-zakon-pro-zaboronu-sotsmerezh-dlia-ditei-do-13-rokiv"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-18"
+}
