@@ -21,7 +21,7 @@
   },
   "decision": "Andrii Ianitskyi",
   "cardStyle": "image",
-  "revision": "2026-12-17-v1",
+  "revision": "2026-12-17-v2",
   "selfCheck": [
     {
       "lesson": "fact-sources",
@@ -64,6 +64,8 @@
     "textApproval": "«Ок публікуй» (14:58) на скорочену версію; правки після фактчеку показано «було → стало» й погоджено «Ок» (15:06)",
     "coverApproval": "Обкладинку commonsFile «Кабінет Міністрів України 01.jpg» (KyivMax / Вікісховище) показано файлом з підписом; погоджено «Ок» (15:06)",
     "factcheck": "2 проходи ChatGPT (reviews/results/efirni-media-bilshe-ne-otrymuiut-status-krytychnosti-avtomatychno-p1, -p2)",
-    "scheduleApproval": "«Ок» (15:06) на питання про найближче вільне вікно ~15:15"
-  }
+    "scheduleApproval": "«Ок» (15:06) на питання про найближче вільне вікно ~15:15",
+    "importantApproval": "«Зроби важливим» (15:52) — позначка «Важлива новина», ревізія 2026-12-17-v2"
+  },
+  "isImportant": true
 }
