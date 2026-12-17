@@ -34,7 +34,6 @@
     "Олексій Гордєєв"
   ],
   "cover": {
-    "remoteUrl": "https://images.pexels.com/photos/5505718/pexels-photo-5505718.jpeg?auto=compress&cs=tinysrgb&w=2400",
     "alt": "Стос складених газет крупним планом",
     "sourceUrl": "https://www.pexels.com/photo/5505718/",
     "licence": "Ліцензія Pexels; автор Mike van Schoonderwalt",
@@ -46,7 +45,8 @@
       "de": "Symbolbild: ein Stapel Zeitungen. Foto: Mike van Schoonderwalt / Pexels.",
       "pl": "Zdjęcie ilustracyjne: stos gazet. Fot. Mike van Schoonderwalt / Pexels.",
       "fr": "Photo d’illustration : une pile de journaux. Photo : Mike van Schoonderwalt / Pexels."
-    }
+    },
+    "url": "/img/news/profesiia-bez-blysku-stos-hazet-pexels.jpg"
   },
   "relatedMediaIds": [
     "atlas-c487b9d471b4ad",
@@ -55,9 +55,9 @@
   "cardStyle": "hero",
   "isImportant": false,
   "publishAt": "2026-12-17T07:00:00+02:00",
-  "revision": "2026-12-17-v5",
+  "revision": "2026-12-17-v6",
   "decision": "Andrii Ianitskyi",
-  "coverRevision": "2026-12-17-v3",
+  "coverRevision": "2026-12-17-v6",
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
