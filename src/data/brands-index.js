@@ -1739,6 +1739,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "skhidnyi-variant",
+    "tag": "Східний Варіант",
+    "aliases": [
+      "Східний варіант"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Східний Варіант",
+      "en": "Skhidnyi Variant"
+    },
+    "type": {
+      "uk": "онлайн-медіа про схід України",
+      "en": "online outlet covering eastern Ukraine"
+    },
+    "summary": {
+      "uk": "Інтернет-видання про схід України, зокрема про окуповані території. Газетою виходило з 2008 року, онлайн — з 2009-го.",
+      "en": "Online outlet covering eastern Ukraine, including the occupied territories. It began as a newspaper in 2008 and moved online in 2009."
+    }
+  },
+  {
     "slug": "tabloid",
     "tag": "ТаблоID",
     "aliases": [
