@@ -1,0 +1,70 @@
+{
+  "slug": "frantsiia-oshtrafuvala-meta-na-275-mln-ievro-za-perevirku-reklamy",
+  "title": "Франція оштрафувала Meta на 275 мільйонів євро",
+  "excerpt": "Управління з питань конкуренції Франції оштрафувало Meta на 275 мільйонів євро за те, що компанія обмежувала незалежним сервісам перевірки реклами доступ до своїх партнерських програм.",
+  "tags": [
+    "Новини",
+    "Meta",
+    "реклама",
+    "регулювання платформ",
+    "Франція"
+  ],
+  "cardStyle": "image",
+  "bodyMd": "Французький антимонопольний орган 15 грудня оштрафував Meta на 275 мільйонів євро за те, що компанія обмежувала незалежним сервісам перевірки реклами доступ до своїх партнерських програм.\n\nУправління з питань конкуренції Франції (Autorité de la concurrence) [повідомило](https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against), що Meta зловживала домінуванням на французькому ринку онлайн-реклами в соцмережах. За даними регулятора, Meta має понад 60% цього ринку, який 2025 року оцінили в 4,18 мільярда євро.\n\nЩоб {{перевіряти рекламу::Перевірка реклами — послуга для рекламодавців: незалежна компанія з'ясовує, чи оголошення справді побачили люди, а не боти, і чи не опинилося воно поруч із неприйнятним контентом, наприклад мовою ворожнечі}} на Facebook та Instagram, незалежні компанії мають потрапити до партнерських програм Meta, які дають доступ до даних про покази реклами. За висновком регулятора, умови доступу були несправедливими, і рекламодавці не могли обрати сервіс перевірки, якому довіряють.\n\nУ рішенні регулятор наводить внутрішній лист Meta 2017 року: «==Не думаю, що прийняти Adloox — стратегічна потреба для нас, але це, ймовірно, вб'є їхній бізнес==».\n\nФранцузька компанія Adloox (тепер P39 France), яка перевіряє рекламу, з жовтня 2016-го до серпня 2022 року неодноразово просила доступу до програм і щоразу отримувала відмову. Регулятор визнав ці відмови дискримінаційними. За його даними, Adloox перестала зростати, а згодом скоротила витрати й працівників.\n\nВіцепрезидентка регулятора **Анн Вахсманн Гігон** сказала журналістам, що розмір штрафу відображає навмисний характер практик, які тривали майже шість років, [повідомляє Reuters](https://www.thestar.com.my/tech/tech-news/2026/12/15/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market). Meta, за даними агенції, розчарована рішенням і розгляне подальші кроки, щойно його отримає.\n\nСправа почалася зі скарги Adloox у жовтні 2022 року. Після [тимчасових заходів](https://www.autoritedelaconcurrence.fr/en/press-release/online-ad-verification-autorite-de-la-concurrence-issues-interim-measures-against) регулятора Meta в липні 2023 року змінила критерії доступу й прийняла Adloox до програм.\n\nУ липні цього року регулятор також [тимчасовими заходами](https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-07/26mc01_version_publique.pdf) зобов'язав Meta відновити переговори з французькими виданнями про винагороду за використання їхніх матеріалів.\n\n---\n\n*Вивіска біля входу до штаб-квартири Meta. Менло-Парк, Каліфорнія, 12 травня 2022 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n*За матеріалами Управління з питань конкуренції Франції та Reuters.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "cover": {
+    "commonsFile": "Meta Headquarters Sign.jpg",
+    "width": 1080,
+    "alt": "Вивіска біля входу до штаб-квартири Meta в Менло-Парку",
+    "caption": {
+      "uk": "Вивіска біля входу до штаб-квартири Meta. Менло-Парк, Каліфорнія, 12 травня 2022 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
+      "en": "Entrance sign at Meta's headquarters. Menlo Park, California, 12 May 2022. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
+      "crh": "Meta-nıñ baş qararğâhına kiriş yanındaki levha. Menlo-Park, Kaliforniya, 2022 senesi 12 mayıs. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+    }
+  },
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "revision": "2026-12-17-v1",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«понад 60% цього ринку», «4,18 мільярда євро», «з жовтня 2016-го до серпня 2022 року» — прес-реліз регулятора https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against; «майже шість років» — Reuters https://www.thestar.com.my/tech/tech-news/2026/12/15/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Регулятор визнав ці відмови дискримінаційними» і «Adloox перестала зростати, а згодом скоротила витрати й працівників» — так у прес-релізі (зупинка зростання 2017–2018, падіння обороту й скорочення 2018–2019); причинного «через це» не пишемо; прибрав речення про апеляцію, якого немає в прес-релізі"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Факти рішення — прес-реліз регулятора https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against; тимчасові заходи 2023 — https://www.autoritedelaconcurrence.fr/en/press-release/online-ad-verification-autorite-de-la-concurrence-issues-interim-measures-against; липнева справа — рішення 26-MC-01 https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-07/26mc01_version_publique.pdf; Reuters на reuters.com не знайшовся, тому передрук із прямою позначкою Reuters"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Анн Вахсманн Гігон» — Anne Wachsmann Guigon, повне ім'я й посада vice president у тексті Reuters (thestar.com.my, bdnews24.com)"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснив «Управління з питань конкуренції Франції (Autorité de la concurrence)», довідка до «перевіряти рекламу», навіщо партнерські програми, хто така Adloox, зв'язок із медіа — липнева справа про винагороду виданням"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст переказано своїми словами; дослівно лише лист Meta 2017 року в лапках з атрибуцією «У рішенні регулятор наводить внутрішній лист Meta»"
+    }
+  ],
+  "titleEn": "France fines Meta €275 million",
+  "excerptEn": "France's competition authority has fined Meta €275 million for restricting independent ad verification companies' access to its partner programmes.",
+  "bodyMdEn": "France's competition authority fined Meta €275 million on 15 December for restricting independent ad verification companies' access to its partner programmes.\n\nThe French Competition Authority (Autorité de la concurrence) [said](https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against) that Meta had abused its dominant position in the French market for online advertising on social media. According to the regulator, Meta holds more than 60% of this market, which was valued at €4.18 billion in 2025.\n\nTo {{verify ads::Ad verification is a service for advertisers: an independent company checks whether ads were actually seen by people rather than bots, and whether they appeared next to unacceptable content such as hate speech}} on Facebook and Instagram, independent companies need to join Meta's partner programmes, which give access to data on ad impressions. The regulator found that the access conditions were unfair and that advertisers could not choose a verification service they trust.\n\nIn its decision, the regulator quotes an internal Meta email from 2017: \"==I don't think admitting Adloox is a strategic requirement for us, but it'll likely kill their business==\".\n\nThe French company Adloox (now P39 France), which verifies ads, repeatedly requested access to the programmes between October 2016 and August 2022 and was refused every time. The regulator found these refusals discriminatory. According to the regulator, Adloox stopped growing and later cut costs and staff.\n\nThe regulator's vice-president, **Anne Wachsmann Guigon**, told reporters that the size of the fine reflected the deliberate nature of practices that had lasted almost six years, [Reuters reports](https://www.thestar.com.my/tech/tech-news/2026/12/15/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market). According to the agency, Meta is disappointed by the decision and will consider its next steps once it has received it.\n\nThe case began with a complaint by Adloox in October 2022. Following the regulator's [interim measures](https://www.autoritedelaconcurrence.fr/en/press-release/online-ad-verification-autorite-de-la-concurrence-issues-interim-measures-against), Meta changed its access criteria in July 2023 and admitted Adloox to the programmes.\n\nIn July this year, the regulator also [imposed interim measures](https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-07/26mc01_version_publique.pdf) requiring Meta to resume negotiations with French publishers over remuneration for the use of their content.\n\n---\n\n*Entrance sign at Meta's headquarters. Menlo Park, California, 12 May 2022. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.*\n*Based on reporting by the French Competition Authority and Reuters.*\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Fransiya Meta-ğa 275 million avro cerime saldı",
+  "excerptCrh": "Fransiyanıñ raqabet boyunca idaresi Meta-ğa 275 million avro cerime saldı, çünki şirket mustaqil reklama teşkerüv hızmetleriniñ öz ortaqlıq programmalarına kirişini sıñırlağan.",
+  "bodyMdCrh": "Fransiyanıñ antimonopol organı 15 dekabrde Meta-ğa 275 million avro cerime saldı, çünki şirket mustaqil reklama teşkerüv hızmetleriniñ öz ortaqlıq programmalarına kirişini sıñırlağan.\n\nFransiyanıñ raqabet boyunca idaresi (Autorité de la concurrence) Meta Fransiyanıñ sotsial ağlardaki onlayn reklama bazarında üstün vaziyetinden suiistimal etkenini [bildirdi](https://www.autoritedelaconcurrence.fr/en/press-release/online-advertising-autorite-fines-meta-eu275-million-abusive-practices-against). Regulyatornıñ malümatına köre, Meta bu bazarnıñ 60%-tan ziyadesine saip, 2025 senesi bazarnıñ qıymeti 4,18 milliard avro olaraq qıymetlendi.\n\nFacebook ve Instagram-da {{reklamanı teşkermek::Reklama teşkerüvi — reklama berüvciler içün hızmet: mustaqil şirket ilânlarnı botlar degil, aqiqaten insanlar körgenini ve olar nefret tili kibi qabul etilmez kontent yanında çıqmağanını tikşere}} içün mustaqil şirketler Meta-nıñ ortaqlıq programmalarına kirmeli, bu programmalar reklama kösterüvleri aqqında malümatqa irişim bere. Regulyatornıñ hulâsasına köre, irişim şartları adaletsiz edi, reklama berüvciler ise işanğan teşkerüv hızmetini saylap olamadılar.\n\nQararda regulyator Meta-nıñ 2017 senesindeki iç mektübini ketire: «==Adloox-nı qabul etmek bizim içün strategik zaruriyet dep tüşünmeyim, amma bu, belki de, olarnıñ işini öldürir==».\n\nReklamanı teşkergen fransız Adloox (şimdi P39 France) şirketi 2016 senesi oktyabrden 2022 senesi avgustqa qadar programmalarğa irişim içün bir qaç kere muracaat etti ve er defa red aldı. Regulyator bu redlerni ayırıcı dep tanıdı. Onıñ malümatına köre, Adloox ösmekten toqtadı, soñra masraflarnı ve hızmetçilerni azalttı.\n\nRegulyatornıñ vitse-prezidentı **Anne Wachsmann Guigon** gazetacılarğa cerimeniñ miqdarı takriben altı yıl devam etken usullarnıñ qasten olğanını aks ettirgenini ayttı, [habar bere Reuters](https://www.thestar.com.my/tech/tech-news/2026/12/15/french-competition-watchdog-fines-meta-275-million-for-abusing-position-in-online-ad-market). Agentlikniñ malümatına köre, Meta qarardan memnun degil ve onı alğan soñ ileriki adımlarnı közden keçirecek.\n\nİş Adloox-nıñ 2022 senesi oktyabrdeki şikâyetinden başladı. Regulyatornıñ [muvaqqat tedbirlerinden](https://www.autoritedelaconcurrence.fr/en/press-release/online-ad-verification-autorite-de-la-concurrence-issues-interim-measures-against) soñ Meta 2023 senesi iyulde irişim kriteriylerini deñiştirdi ve Adloox-nı programmalarğa qabul etti.\n\nBu yıl iyulde regulyator ayrıca [muvaqqat tedbirler ile](https://www.autoritedelaconcurrence.fr/sites/default/files/integral_texts/2026-07/26mc01_version_publique.pdf) Meta-nı fransız neşirleri ile olarnıñ materiallarını qullanğanı içün mukâfat aqqında müzakerelerni yañıdan başlamağa mecbur etti.\n\n---\n\n*Meta-nıñ baş qararğâhına kiriş yanındaki levha. Menlo-Park, Kaliforniya, 2022 senesi 12 mayıs. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧.*\n*Fransiyanıñ raqabet boyunca idaresi ve Reuters materiallarına köre.*\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-17T23:45:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-17T23:06:00+02:00",
+    "quote": "Можна не так детально пересказувати, тут дуже багато пересказано, можна трошки і навіть скоротити текст. Але загалом публікуй, сьогодні можна вільне вікно 23:45 без питань.",
+    "session": "claude.ai, проєкт ProMedia News",
+    "cover": "Meta Headquarters Sign.jpg (Вікісховище), показано файлом Obkladynka-Meta-Headquarters-Sign.jpg у чаті"
+  }
+}
