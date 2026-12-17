@@ -1,0 +1,54 @@
+{
+  "slug": "michael-hirschorn",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Майкл Гіршорн",
+    "en": "Michael Hirschorn"
+  },
+  "sort": {
+    "uk": "Гіршорн Майкл",
+    "en": "Hirschorn Michael"
+  },
+  "aliases": [
+    "Гіршорн"
+  ],
+  "role": {
+    "uk": "медійний оглядач The New York Times",
+    "en": "media columnist at The New York Times"
+  },
+  "summary": {
+    "uk": "Американський редактор і телепродюсер, з листопада 2026 року — медійний оглядач The New York Times.",
+    "en": "American editor and TV producer, media columnist at The New York Times since November 2026."
+  },
+  "bio": {
+    "uk": "Майкл Гіршорн — американський журналіст, редактор і телепродюсер. Був редактором рубрики в журналі Esquire, виконавчим редактором журналу New York і головним редактором музичного журналу Spin. 1999 року став співзасновником сайту про медіаіндустрію Inside.com. На початку 2000-х керував програмуванням телеканалу VH1, 2008 року заснував продюсерську компанію Ish Entertainment, яка знімає реаліті-шоу й документальні фільми. Писав для журналу The Atlantic і кількох рубрик The New York Times. У вересні 2026 року газета оголосила, що він стане її медійним оглядачем; перший текст його колонки вийшов 15 грудня 2026 року (TheWrap, Talking Biz News).",
+    "en": "Michael Hirschorn is an American journalist, editor and TV producer. He was features editor at Esquire, executive editor of New York magazine and editor-in-chief of Spin. In 1999 he co-founded the media industry website Inside.com. In the early 2000s he headed programming at VH1, and in 2008 he founded the production company Ish Entertainment, which makes unscripted series and documentaries. He has written for The Atlantic and several sections of The New York Times. In September 2026 the paper named him its media columnist; his first column ran on 15 December 2026 (TheWrap, Talking Biz News)."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "The New York Times"
+    ],
+    [
+      "Компанія",
+      "Ish Entertainment"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "TheWrap: New York Times Revives Media Equation Column With Michael Hirschorn, 15.09.2026",
+      "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-michael-hirschorn-media-equation-columnist/"
+    },
+    {
+      "title": "Talking Biz News: NY Times taps Hirschorn to write media column, 15.09.2026",
+      "url": "https://talkingbiznews.com/highlighted-news/ny-times-taps-hirschorn-to-write-media-column/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.thewrap.com/media-platforms/journalism/new-york-times-michael-hirschorn-media-equation-columnist/",
+    "quote": "The New York Times is reviving its Media Equation column, naming media executive and writer Michael Hirschorn to the role."
+  },
+  "updated": "2026-12-17"
+}

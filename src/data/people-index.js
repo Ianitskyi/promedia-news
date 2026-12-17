@@ -1107,6 +1107,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ben-smith",
+    "tag": "Бен Сміт",
+    "aliases": [],
+    "name": {
+      "uk": "Бен Сміт",
+      "en": "Ben Smith"
+    },
+    "role": {
+      "uk": "співзасновник видання Semafor",
+      "en": "co-founder of Semafor"
+    },
+    "summary": {
+      "uk": "Американський журналіст, колишній головний редактор BuzzFeed News і медійний оглядач The New York Times, співзасновник Semafor.",
+      "en": "American journalist, former editor-in-chief of BuzzFeed News and New York Times media columnist, co-founder of Semafor."
+    }
+  },
+  {
     "slug": "bernard-shaw",
     "tag": "Бернард Шоу",
     "aliases": [],
@@ -5661,6 +5678,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Посол США в ООН, якого Дональд Трамп у грудні 2026 року призначив прессекретарем Білого дому; 2025 року залишив посаду радника з нацбезпеки після скандалу із Signal-чатом.",
       "en": "US Ambassador to the UN whom Donald Trump named White House press secretary in December 2026; he left the national security adviser post in 2025 after the Signal chat scandal."
+    }
+  },
+  {
+    "slug": "michael-hirschorn",
+    "tag": "Майкл Гіршорн",
+    "aliases": [
+      "Гіршорн"
+    ],
+    "name": {
+      "uk": "Майкл Гіршорн",
+      "en": "Michael Hirschorn"
+    },
+    "role": {
+      "uk": "медійний оглядач The New York Times",
+      "en": "media columnist at The New York Times"
+    },
+    "summary": {
+      "uk": "Американський редактор і телепродюсер, з листопада 2026 року — медійний оглядач The New York Times.",
+      "en": "American editor and TV producer, media columnist at The New York Times since November 2026."
     }
   },
   {
