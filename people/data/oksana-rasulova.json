@@ -20,12 +20,18 @@
     "en": "Slidstvo.Info journalist, researcher and teacher of trauma journalism, author of the book Formula of Trauma."
   },
   "bio": {
-    "uk": "Оксана Расулова — журналістка «Слідства.Інфо», дослідниця журналістики травми. Вивчала фізіологію людини та біологію в Інституті біології та медицини КНУ імені Тараса Шевченка, журналістику — у Школі журналістики УКУ.\n\nПрацювала в «Бабелі», «Лівому березі», Reporters, як фрилансерка писала для The Ukrainians, «Локальної історії», Liga.net. Керувала моніторингом судових процесів у справах щодо війни в Медійній ініціативі за права людини, співавторка книжки «Оленівка. Злочин. Пам'ять. Поламана система». Викладає журналістику травми в Media Development Foundation та Центрі освіти «Накипіло».\n\nУ грудні 2026 року видавництво «Віхола» відкрило передзамовлення її книжки «Формула травми. Як ПТСР змінює наші тіла й спільноти».",
-    "en": "Oksana Rasulova is a journalist at Slidstvo.Info and a researcher of trauma journalism. She studied human physiology and biology at the Institute of Biology and Medicine of Taras Shevchenko National University of Kyiv and journalism at the UCU School of Journalism.\n\nShe has worked for Babel, Livyi Bereh (LB.ua) and Reporters, and freelanced for The Ukrainians, Lokalna Istoriia and Liga.net. She led the monitoring of war-related court trials at the Media Initiative for Human Rights and co-authored the book Olenivka: Crime. Memory. Broken System. She teaches trauma journalism at the Media Development Foundation and the Nakypilo education centre.\n\nIn December 2026 the publisher Vikhola opened pre-orders for her book Formula of Trauma: How PTSD Changes Our Bodies and Communities."
+    "uk": "Оксана Расулова — журналістка «Слідства.Інфо», дослідниця журналістики травми. Для «Слідства.Інфо» пише, зокрема, про суди над російськими військовими за сексуальне насильство й про вербування українців російськими спецслужбами. Вивчала фізіологію людини та біологію в Інституті біології та медицини КНУ імені Тараса Шевченка, журналістику — у Школі журналістики УКУ.\n\nПрацювала в «Бабелі», «Лівому березі», Reporters, як фрилансерка писала для The Ukrainians, «Локальної історії», Liga.net. Керувала моніторингом судових процесів у справах щодо війни в Медійній ініціативі за права людини, співавторка книжки «Оленівка. Злочин. Пам'ять. Поламана система». Викладає журналістику травми в Media Development Foundation та Центрі освіти «Накипіло».\n\nУ грудні 2026 року видавництво «Віхола» відкрило передзамовлення її книжки «Формула травми. Як ПТСР змінює наші тіла й спільноти».",
+    "en": "Oksana Rasulova is a journalist at Slidstvo.Info and a researcher of trauma journalism. For Slidstvo.Info she covers, among other things, trials of Russian soldiers for sexual violence and the recruitment of Ukrainians by Russian intelligence services. She studied human physiology and biology at the Institute of Biology and Medicine of Taras Shevchenko National University of Kyiv and journalism at the UCU School of Journalism.\n\nShe has worked for Babel, Livyi Bereh (LB.ua) and Reporters, and freelanced for The Ukrainians, Lokalna Istoriia and Liga.net. She led the monitoring of war-related court trials at the Media Initiative for Human Rights and co-authored the book Olenivka: Crime. Memory. Broken System. She teaches trauma journalism at the Media Development Foundation and the Nakypilo education centre.\n\nIn December 2026 the publisher Vikhola opened pre-orders for her book Formula of Trauma: How PTSD Changes Our Bodies and Communities."
   },
   "facts": [
-    ["Організація", "«Слідство.Інфо»"],
-    ["Книжка", "«Формула травми. Як ПТСР змінює наші тіла й спільноти» («Віхола», 2027)"]
+    [
+      "Організація",
+      "«Слідство.Інфо»"
+    ],
+    [
+      "Книжка",
+      "«Формула травми. Як ПТСР змінює наші тіла й спільноти» («Віхола», 2027)"
+    ]
   ],
   "photo": {
     "wiki": [],
@@ -36,11 +42,24 @@
     "quote": "Оксана Расулова"
   },
   "sources": [
-    {"title": "МІПЛ: Оксана Расулова", "url": "https://mipl.org.ua/team/oksana-rasulova/"},
-    {"title": "Накипіло Освіта: Журналістика травми. Оксана Расулова", "url": "https://osvita.nakypilo.ua/zhurnalistyka-travmy-yak-ne-nashkodyty/"},
-    {"title": "«Слідство.Інфо»: Оксана Расулова", "url": "https://www.slidstvo.info/journalists/oksana-rasulova/"},
-    {"title": "Instagram Оксани Расулової: передзамовлення «Формули травми»", "url": "https://www.instagram.com/p/DhA6EznDdR1/"}
+    {
+      "title": "МІПЛ: Оксана Расулова",
+      "url": "https://mipl.org.ua/team/oksana-rasulova/"
+    },
+    {
+      "title": "Накипіло Освіта: Журналістика травми. Оксана Расулова",
+      "url": "https://osvita.nakypilo.ua/zhurnalistyka-travmy-yak-ne-nashkodyty/"
+    },
+    {
+      "title": "«Слідство.Інфо»: Оксана Расулова",
+      "url": "https://www.slidstvo.info/journalists/oksana-rasulova/"
+    },
+    {
+      "title": "Instagram Оксани Расулової: передзамовлення «Формули травми»",
+      "url": "https://www.instagram.com/p/DhA6EznDdR1/"
+    }
   ],
   "updated": "2026-12-17",
-  "kind": "journalist"
+  "kind": "journalist",
+  "article": "vikhola-vidkryla-peredzamovlennia-knyzhky-oksany-rasulovoi-pro-travmu"
 }
