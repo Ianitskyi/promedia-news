@@ -3228,6 +3228,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "de-volkskrant",
+    "tag": "de Volkskrant",
+    "aliases": [
+      "Volkskrant",
+      "De Volkskrant"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "de Volkskrant",
+      "en": "de Volkskrant"
+    },
+    "type": {
+      "uk": "нідерландська щоденна газета",
+      "en": "Dutch daily newspaper"
+    },
+    "summary": {
+      "uk": "Нідерландська щоденна ранкова газета, заснована 1919 року.",
+      "en": "Dutch daily morning newspaper founded in 1919."
+    }
+  },
+  {
     "slug": "deadline",
     "tag": "Deadline",
     "aliases": [
