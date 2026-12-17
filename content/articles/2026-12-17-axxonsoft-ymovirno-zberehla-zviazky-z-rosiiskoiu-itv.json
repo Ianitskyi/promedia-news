@@ -10,12 +10,12 @@
     "hromadske"
   ],
   "cover": {
-    "url": "/img/news/axxonsoft-kurinnyi-interfax-2026-12-02.jpg",
-    "sourceUrl": "https://interfax.com.ua/news/press-conference/1246179.html",
-    "licence": "фото з матеріалу «Інтерфакс-Україна», на який посилається новина",
-    "alt": "Двоє чоловіків сидять за столом на пресконференції на тлі логотипа «Інтерфакс-Україна»",
+    "url": "/img/news/axxonsoft-logo-cover.png",
+    "sourceUrl": "https://cdn.axxonsoft.com/images/logo.svg",
+    "licence": "логотип компанії з її офіційного сайту — виняток для логотипів у новинах про компанію (рішення Андрія Яніцького, 17.12.2026)",
+    "alt": "Логотип AxxonSoft на білому тлі",
     "caption": {
-      "uk": "Ліворуч — Олександр Курінний, директор і власник ТОВ «АККСОН СОФТ» (AxxonSoft Ukraine), на пресконференції в «Інтерфакс-Україна» 2 грудня 2026 року. Фото: [«Інтерфакс-Україна»](https://interfax.com.ua/news/press-conference/1246179.html)."
+      "uk": "Логотип AxxonSoft. Зображення: [AxxonSoft](https://www.axxonsoft.com/)."
     }
   },
   "decision": "Andrii Ianitskyi",
