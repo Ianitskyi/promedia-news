@@ -1,0 +1,69 @@
+{
+  "slug": "efirni-media-bilshe-ne-otrymuiut-status-krytychnosti-avtomatychno",
+  "title": "Ефірні медіа більше не отримують статус критичності автоматично",
+  "excerpt": "Тепер вони мають відповідати двом критеріям, один із яких — галузевий, від профільного міністерства.",
+  "bodyMd": "Кабінет Міністрів оновив правила бронювання військовозобов'язаних, [повідомило](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907) 17 грудня Міністерство економіки.\n\nРаніше ефірні медіа отримували статус критично важливих через згадку в переліку в постанові, [йдеться](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907) в повідомленні міністерства. Тепер вони мають відповідати двом критеріям, і ==один із них обов'язково має бути галузевим==. Якими будуть ці два критерії, у повідомленні не уточнили. Від статусу залежить, чи може редакція бронювати працівників від мобілізації.\n\nУряд також обмежив частку працівників, яких можна бронювати: для різних категорій установ і підприємств — до 95%, 85% або 75%. Привести кількість заброньованих до нових меж треба до 5 січня 2027 року.\n\n28 листопада Міністерство культури [позбавило статусу критичності](https://news.promedia.report/article/minkult-pozbavyv-statusu-krytychnosti-ukrainsku-pravdu-nv-i-gvaru-media) вісім організацій інформаційної сфери, зокрема «Українську правду» і NV.\n\n---\n\nЗа матеріалами: [Міністерство економіки](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907), [«Детектор медіа»](https://detector.media/infospace/article/254778/2026-12-17-kabmin-onovyv-pravyla-bronyuvannya-vidteper-efirni-media-mayut-pidtverdzhuvaty-krytychnist/)\n\nЦей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.",
+  "tags": [
+    "Новини",
+    "бронювання",
+    "критичність",
+    "свобода слова"
+  ],
+  "cover": {
+    "commonsFile": "Кабінет Міністрів України 01.jpg",
+    "width": 1600,
+    "alt": "Будинок уряду України в Києві, вигляд згори",
+    "caption": {
+      "uk": "Будинок уряду України на вулиці Грушевського в Києві, 2021 рік. Фото: KyivMax / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
+      "en": "The Government Building of Ukraine on Hrushevskoho Street in Kyiv, 2021. Photo: KyivMax / Wikimedia Commons, ⟦LICENCE⟧.",
+      "crh": "Kyivde Hruşevskiy soqağındaki Ukrayina Ükümet binası, 2021 senesi. Foto: KyivMax / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+    }
+  },
+  "decision": "Andrii Ianitskyi",
+  "cardStyle": "image",
+  "revision": "2026-12-17-v1",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«17 грудня Міністерство економіки», «до 95%, 85% або 75%», «до 5 січня 2027 року», «двом критеріям» — https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907; «через згадку в переліку в постанові» — також Мінекономіки; «вісім організацій інформаційної сфери» і 28 листопада — https://news.promedia.report/article/minkult-pozbavyv-statusu-krytychnosti-ukrainsku-pravdu-nv-i-gvaru-media та «Детектор медіа»"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Номера нової постанови немає ні в Мінекономіки, ні в «Детекторі медіа», тому не вказую; написав «Якими будуть ці два критерії, у повідомленні не уточнили»; дату 20 січня 2027 не включив, бо джерела описують її по-різному"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Усі факти про нові правила — з пресрелізу уряду https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907; «Детектор медіа» — лише в переліку матеріалів"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Імен людей у тексті немає; установи названо повністю: «повідомило 17 грудня Міністерство економіки», «28 листопада Міністерство культури»"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснив «Від статусу залежить, чи може редакція бронювати працівників від мобілізації» і додав контекст «28 листопада Міністерство культури позбавило статусу критичності»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст переказано власними словами без прямих цитат, напр. «Від статусу залежить, чи може редакція бронювати працівників від мобілізації» — власне пояснення"
+    }
+  ],
+  "titleEn": "Ukraine's broadcast media no longer get critical status automatically",
+  "excerptEn": "They now have to meet two criteria, one of which must be sector-specific, set by the relevant ministry.",
+  "bodyMdEn": "Ukraine's Cabinet of Ministers has updated the rules for exempting employees liable for military service from mobilisation, the [Ministry of Economy announced](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907) on 17 December.\n\nUntil now, broadcast media received the status of critically important enterprises because they were named in a list in a government resolution, [according to](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907) the ministry's announcement. They now have to meet two criteria, and ==one of them must be sector-specific==. The announcement does not say what the two criteria will be. Under Ukraine's martial law, this status determines whether a newsroom can exempt its staff from mobilisation.\n\nThe government has also capped the share of staff that can be exempted: up to 95%, 85% or 75% for different categories of institutions and enterprises. Employers must bring the number of exempted staff within the new limits by 5 January 2027.\n\nOn 28 November, Ukraine's Ministry of Culture [stripped critical status](https://news.promedia.report/en/article/minkult-pozbavyv-statusu-krytychnosti-ukrainsku-pravdu-nv-i-gvaru-media) from eight organisations in the information sector, including the Ukrainian outlets Ukrainska Pravda and NV.\n\n---\n\nSources: [Ministry of Economy of Ukraine](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907), [the Ukrainian outlet Detector Media](https://detector.media/infospace/article/254778/2026-12-17-kabmin-onovyv-pravyla-bronyuvannya-vidteper-efirni-media-mayut-pidtverdzhuvaty-krytychnist/)\n\nThis text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.",
+  "titleCrh": "Ukrayinada efir mediyalarına kritik mühimlik statusı endi avtomatik berilmey",
+  "excerptCrh": "Endi olar eki kriteriyge uyğun kelmeli, olardan biri — tarmaq kriteriyi, profil nazirlikten.",
+  "bodyMdCrh": "Ukrayina Nazirler Kabineti asker hızmetine mecbur adamlarnı bronlav qaidelerini yañıladı, dep dekabrniñ 17-nde Iqtisadiyat nazirligi [bildirdi](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907).\n\nEvelce efir mediyalarına qararnamedeki cedvelde añılğanı içün kritik mühim müessese statusı berile edi, dep [yazıla](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907) nazirlikniñ bildiriminde. Endi olar eki kriteriyge uyğun kelmeli ve ==olardan biri mecburiy surette tarmaq kriteriyi olmalı==. Bu eki kriteriy nasıl olacağı bildirimde añlatılmadı. Redaktsiyanıñ hadimlerini mobilizatsiyadan bronlay bilip-bilmegeni bu statusqa bağlı.\n\nÜkümet bronlanıp olğan hadimlerniñ payını da sıñırladı: müessese ve işhanelerniñ türlü kategoriyaları içün — 95%, 85% yaki 75%-ge qadar. Bronlanğanlarnıñ sayısını yañı sıñırlarğa 2027 senesi yanvarniñ 5-ne qadar keltirmek kerek.\n\nNoyabrniñ 28-nde Medeniyet nazirligi informatsiya saasındaki sekiz teşkilattan [kritik mühimlik statusını aldı](https://news.promedia.report/crh/article/minkult-pozbavyv-statusu-krytychnosti-ukrainsku-pravdu-nv-i-gvaru-media), olar arasında «Ukrainska Pravda» ve NV bar.\n\n---\n\nMenbalar: [Ukrayina Iqtisadiyat nazirligi](https://me.gov.ua/News/Detail/a6d1bacb-2dba-4ac1-9256-8cf8d40a3907), [«Detektor media»](https://detector.media/infospace/article/254778/2026-12-17-kabmin-onovyv-pravyla-bronyuvannya-vidteper-efirni-media-mayut-pidtverdzhuvaty-krytychnist/)\n\nBu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.",
+  "publishAt": "2026-12-17T15:15:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-17T15:06:00+02:00",
+    "quote": "Ок",
+    "session": "Поточна розмова Claude у проєкті ProMedia News на claude.ai (точний URL сесії недоступний)",
+    "textApproval": "«Ок публікуй» (14:58) на скорочену версію; правки після фактчеку показано «було → стало» й погоджено «Ок» (15:06)",
+    "coverApproval": "Обкладинку commonsFile «Кабінет Міністрів України 01.jpg» (KyivMax / Вікісховище) показано файлом з підписом; погоджено «Ок» (15:06)",
+    "factcheck": "2 проходи ChatGPT (reviews/results/efirni-media-bilshe-ne-otrymuiut-status-krytychnosti-avtomatychno-p1, -p2)",
+    "scheduleApproval": "«Ок» (15:06) на питання про найближче вільне вікно ~15:15"
+  }
+}
