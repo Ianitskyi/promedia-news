@@ -1,0 +1,70 @@
+{
+  "slug": "yes-oshtrafuvav-tiktok-na-1-91-milyarda-ievro",
+  "title": "ЄС оштрафував TikTok на 1,91 мільярда євро",
+  "excerpt": "Європейська комісія 17 грудня оштрафувала TikTok на 1,91 мільярда євро за те, що платформа не оцінила й не зменшила шкоду від функцій, які викликають залежність.",
+  "tags": [
+    "Новини",
+    "TikTok",
+    "ЄС",
+    "регулювання платформ",
+    "соцмережі"
+  ],
+  "cardStyle": "image",
+  "bodyMd": "Європейська комісія 17 грудня 2026 року оштрафувала TikTok на 1,91 мільярда євро за те, що платформа не оцінила й не зменшила шкоду від функцій, які викликають залежність.\n\nКомісія [оголосила про рішення](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854) в четвер. За її висновком, платформа знехтувала тим, як дизайн застосунку впливає на фізичне й психічне здоров'я користувачів, насамперед неповнолітніх і вразливих дорослих. Це найбільший штраф за {{Актом про цифрові послуги::Закон ЄС (Digital Services Act, DSA), який зобов'язує великі платформи оцінювати й зменшувати ризики своїх сервісів для користувачів}}: як [пише Euronews](https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features), він більш ніж утричі перевищує будь-який попередній.\n\nЙдеться насамперед про нескінченну стрічку, автоматичне відтворення відео й дуже персоналізовані рекомендації, [повідомляє CNBC](https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html).\n\n«==Дизайн TikTok, що викликає залежність, створює серйозні ризики для добробуту всіх користувачів==», — заявила виконавча віцепрезидентка Єврокомісії з питань технологічного суверенітету, безпеки й демократії **Генна Вірккунен**, [цитує The Next Web](https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design).\n\nКомісія вимагає від платформи вимкнути нескінченну стрічку, запровадити дієві перерви в користуванні й не допускати неповнолітніх до сервісу вночі. План змін TikTok має подати до кінця травня 2027 року. Якщо компанія вимог не виконає, їй можуть нараховувати щоденні штрафи до 5% середнього денного світового обороту.\n\nУ TikTok заявили, що рішуче не погоджуються з рішенням і оскаржать його в судах ЄС. «Комісія вирішила розглядати час, проведений на нашій платформі, так, ніби це пряма міра шкоди», — йдеться в заяві компанії, яку наводить Euronews. За словами компанії, Комісія припинила переговори, хоча ще минулого тижня обіцяла розглянути нові пропозиції платформи. Компанія нагадала, що для неповнолітніх уже діє щоденний ліміт у 60 хвилин, а нічні сповіщення вимкнено.\n\nПлатформа коротких відео TikTok належить пекінській компанії ByteDance. Розслідування щодо дизайну TikTok Комісія почала в лютому 2024 року, а попередні висновки [оприлюднила](https://euronews.com/2026/02/06/tiktoks-addictive-design-breaches-eu-law-commission-says) в лютому 2026-го. Перше [рішення про невідповідність вимогам](https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act) Акта про цифрові послуги Комісія ухвалила щодо соцмережі X: штраф становив 120 мільйонів євро.\n\n---\n\n*Логотип TikTok. Зображення: [TikTok](https://newsroom.tiktok.com/).*\n*За матеріалами Європейської комісії, Euronews, CNBC і The Next Web.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "revision": "2026-12-18-v1",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«1,91 мільярда євро» і «насамперед неповнолітніх і вразливих дорослих» — пресреліз https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854; «більш ніж утричі», «до кінця травня 2027 року», «до 5% середнього денного світового обороту», цитата TikTok — https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features; «120 мільйонів євро» — https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«можуть нараховувати щоденні штрафи» — у джерелі це можливість, не факт; «рішуче не погоджуються» — переклад strongly disagrees з Euronews; «оскаржать його в судах ЄС» — так пишуть Euronews і The Next Web"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Сума й суть рішення — з пресрелізу Комісії https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854; штраф X — з сайту Комісії https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act; Reuters (посилання редактора) інструмент не відкрив, тому в тексті посилання на Reuters немає"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Генна Вірккунен» — Henna Virkkunen, посада «виконавча віцепрезидентка Єврокомісії з питань технологічного суверенітету, безпеки й демократії» — The Next Web https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Довідка до «Актом про цифрові послуги» пояснює DSA; «TikTok належить пекінській компанії ByteDance»; передісторія з лютого 2024 року і перший штраф X для масштабу"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст переказано своїми словами; дослівно лише дві цитати в лапках з атрибуцією: «цитує The Next Web» (слова Генни Вірккунен) і «йдеться в заяві компанії»"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/2026-12-18-tiktok-logo-cover.jpg",
+    "sourceUrl": "https://p16-ttark.tiktokcdn-us.com/tos-useast5-i-1rzkm2vceq-tx/e51998c8a03608f2cd89bdd6497e2c26.png~tplv-1rzkm2vceq-default:0:0:q75.image",
+    "licence": "логотип компанії з її офіційного сайту (newsroom.tiktok.com) — виняток для логотипів у новинах про компанію (рішення Андрія Яніцького, 17.12.2026); обкладинку погодив Андрій Яніцький 18.12.2026",
+    "alt": "Логотип TikTok на білому тлі",
+    "caption": {
+      "uk": "Логотип TikTok. Зображення: [TikTok](https://newsroom.tiktok.com/).",
+      "en": "TikTok logo. Image: [TikTok](https://newsroom.tiktok.com/).",
+      "crh": "TikTok logotipi. Resim: [TikTok](https://newsroom.tiktok.com/)."
+    }
+  },
+  "titleEn": "EU fines TikTok €1.91 billion over addictive design",
+  "excerptEn": "On 17 December 2026 the European Commission fined TikTok €1.91 billion for failing to assess and mitigate the harm caused by features that drive addictive use.",
+  "bodyMdEn": "On 17 December 2026 the European Commission fined TikTok €1.91 billion for failing to assess and mitigate the harm caused by features that drive addictive use.\n\nThe Commission [announced the decision](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854) on Thursday. It found that the platform had disregarded how the app's design affects users' physical and mental health, especially minors and vulnerable adults. This is the largest fine under the {{Digital Services Act::An EU law (DSA) that requires large platforms to assess and mitigate the risks their services pose to users}}: as [Euronews reports](https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features), it is more than three times larger than any previous one.\n\nThe case concerns above all the infinite feed, autoplay and highly personalised recommendations, [CNBC reports](https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html).\n\n\"==TikTok's addictive design creates serious risks to the wellbeing of all users==,\" said **Henna Virkkunen**, the European Commission's Executive Vice-President for Tech Sovereignty, Security and Democracy, [as quoted by The Next Web](https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design).\n\nThe Commission requires the platform to switch off the infinite feed, introduce effective screen-time breaks and keep minors off the service at night. TikTok must submit a plan of changes by the end of May 2027. If it fails to comply, it may face daily penalty payments of up to 5% of its average daily worldwide turnover.\n\nTikTok said it strongly disagrees with the decision and will challenge it in the EU courts. \"The Commission has chosen to treat time spent on our platform as if it were a direct measure of harm,\" the company said in a statement quoted by Euronews. According to the company, the Commission broke off talks even though as recently as last week it had promised to consider the platform's new proposals. TikTok noted that a daily limit of 60 minutes already applies to minors and that night-time notifications are switched off.\n\nThe short-video platform TikTok is owned by the Beijing-based company ByteDance. The Commission opened its investigation into TikTok's design in February 2024 and [published](https://euronews.com/2026/02/06/tiktoks-addictive-design-breaches-eu-law-commission-says) its preliminary findings in February 2026. The Commission's first [non-compliance decision](https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act) under the Digital Services Act concerned the social network X: the fine was €120 million.\n\n---\n\n*TikTok logo. Image: [TikTok](https://newsroom.tiktok.com/).*\n*Based on reporting by the European Commission, Euronews, CNBC and The Next Web.*\n*This text was generated automatically on the instructions of the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*\n",
+  "titleCrh": "AB TikTok-nı 1,91 milyard evro cezağa tarttı",
+  "excerptCrh": "Avropa Komissiyası 2026 senesi 17 dekabrde TikTok-nı bağlılıq yaratqan funktsiyalardan zararnı qıymetlendirmegeni ve azaytmağanı içün 1,91 milyard evro cezağa tarttı.",
+  "bodyMdCrh": "Avropa Komissiyası 2026 senesi 17 dekabrde TikTok-nı bağlılıq yaratqan funktsiyalardan zararnı qıymetlendirmegeni ve azaytmağanı içün 1,91 milyard evro cezağa tarttı.\n\nKomissiya [qararnı bildirdi](https://ec.europa.eu/commission/presscorner/detail/en/ip_26_2854) cumaaqşamı. Onıñ neticesine köre, platforma ilâvenin dizaynı qullanıcılarnıñ, ilk növbede yaşı yetmegenlerniñ ve zayıf büyüklerniñ cismaniy ve ruhiy sağlığına nasıl tesir etkenini közge almadı. Bu — {{Raqamlı hızmetler aqqında aktı::AB qanunı (Digital Services Act, DSA), büyük platformalarnı öz hızmetleriniñ qullanıcılar içün riskalarını qıymetlendirmege ve azaytmağa mecbur ete}} boyunca eñ büyük ceza: [Euronews yazğanına](https://www.euronews.com/2026/12/17/eu-fines-tiktok-191-billion-and-orders-overhaul-of-addictive-features) köre, o evelki er birinden üç kereden ziyade büyük.\n\nLaf ilk növbede soñsuz lenta, videonıñ avtomatik oynatıluvı ve pek şahsiyleştirilgen tevsiyeler aqqında kete, [CNBC bildire](https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html).\n\n«==TikTok-nıñ bağlılıq yaratqan dizaynı bütün qullanıcılarnıñ refahı içün ciddiy riskalar yarata==», — dep bildirdi Avropa Komissiyasınıñ teknologik suverenitet, telükesizlik ve demokratiya meseleleri boyunca icra vitse-prezidenti **Henna Virkkunen**, [The Next Web ketire](https://thenextweb.com/news/eu-tiktok-dsa-fine-addictive-design).\n\nKomissiya platformadan soñsuz lentanı söndürmeni, qullanuvda faydalı tenefüsler kirsetmeni ve yaşı yetmegenlerni geceleri hızmetke yol bermemeni talap ete. Deñişmeler planını TikTok 2027 senesi mayısnıñ soñunace bermeli. Şirket talaplarnı yerine ketirmese, oña ortalama künlük dünya devriniñ 5 faizine qadar künlük cezalar esaplanıp olur.\n\nTikTok-ta qararnen qatiy razı olmağanlarını ve onı AB mahkemelerinde itiraz etecek olğanlarını bildirdiler. «Komissiya platformamızda keçirilgen vaqıtqa zararnıñ doğrudan-doğru ölçüsi kibi baqmağa qarar berdi», — denile Euronews ketirgen şirket beyanatında. Şirketniñ sözlerine köre, Komissiya, keçken afta platformanıñ yañı teklifleriniñ közden keçirecegini vade etse de, muzakerelerni toqtattı. Şirket yaşı yetmegenler içün endi 60 daqqalıq künlük sıñır qullanılğanını ve gecelik bildirimler söndürilgenini hatırlattı.\n\nQısqa videolar platforması TikTok Pekindeki ByteDance şirketine ait. TikTok dizaynı boyunca tahqiqatnı Komissiya 2024 senesi fevralde başladı, ilk neticelerni ise 2026 senesi fevralde [derc etti](https://euronews.com/2026/02/06/tiktoks-addictive-design-breaches-eu-law-commission-says). Raqamlı hızmetler aqqında aktınıñ talaplarına uyğun olmamaq aqqında Komissiyanıñ ilk [qararı](https://digital-strategy.ec.europa.eu/en/news/commission-fines-x-eu120-million-under-digital-services-act) X sotsial şebekesine ait edi: ceza 120 million evro olğan edi.\n\n---\n\n*TikTok logotipi. Resim: [TikTok](https://newsroom.tiktok.com/).*\n*Avropa Komissiyası, Euronews, CNBC ve The Next Web materiallarına köre.*\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*\n",
+  "publishAt": "2026-12-18T21:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-18T17:55:00+02:00",
+    "quote": "Текст: «давай тікток коли буде час» (17:47); обкладинка-логотип: «краще просто лого тікток» (17:47), «ок фото публікуй» (17:55)",
+    "session": "claude.ai, проєкт ProMedia News"
+  }
+}
