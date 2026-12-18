@@ -39,5 +39,9 @@
       "url": "https://bihus.info"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-bb63702de52ff3",
+    "atlas-7f7cf26be3f460"
+  ],
+  "updated": "2026-12-18"
 }

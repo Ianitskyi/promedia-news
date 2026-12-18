@@ -44,5 +44,8 @@
     "url": "https://www.journlab.online/en/stypendiji"
   },
   "logoFromSite": true,
-  "updated": "2026-12-15"
+  "atlas": [
+    "atlas-13812a82b3d7ac"
+  ],
+  "updated": "2026-12-18"
 }

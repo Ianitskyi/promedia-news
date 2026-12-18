@@ -42,5 +42,8 @@
       "url": "https://novyny.live"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-6b85b46e197e34"
+  ],
+  "updated": "2026-12-18"
 }

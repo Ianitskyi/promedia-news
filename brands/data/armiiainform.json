@@ -44,5 +44,8 @@
       "url": "https://armyinform.com.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-744d2bc8b43fa9"
+  ],
+  "updated": "2026-12-18"
 }

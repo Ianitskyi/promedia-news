@@ -32,5 +32,9 @@
       "url": "https://nakypilo.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-c487b9d471b4ad",
+    "atlas-445cdea5e9df81"
+  ],
+  "updated": "2026-12-18"
 }

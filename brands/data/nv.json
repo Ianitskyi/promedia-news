@@ -53,5 +53,8 @@
       "url": "https://nv.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-65a557e5874219"
+  ],
+  "updated": "2026-12-18"
 }
