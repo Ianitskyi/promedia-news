@@ -119,7 +119,7 @@ PAGE = f"""<!doctype html>
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>ProMedia Review 2026. Розбудова інфраструктури довіри — річний звіт ГО «ПроМедіа»</title>
+<title>ProMedia Review 2026. Розбудова інфраструктури довіри — попередній річний звіт ГО «ПроМедіа»</title>
 <meta name="description" content="Річний звіт ГО «ПроМедіа» за 2026 рік: навчання, консультації, дослідження й відкриті дані, спільноти, медіапроєкти, технологічний аудит і партнери.">
 <meta property="og:title" content="ProMedia Review 2026. Розбудова інфраструктури довіри">
 <meta property="og:description" content="Річний звіт ГО «ПроМедіа» за 2026 рік.">
@@ -152,6 +152,7 @@ p{{margin:0 0 16px;font-size:17px}}
 .hero h1 em{{font-style:normal;color:var(--accent)}}
 .hero p{{font-size:19px;margin:22px 0 0;color:rgba(255,255,255,.86);max-width:720px}}
 .hero .note{{font-size:14px;color:rgba(255,255,255,.6)}}
+.draft{{position:relative;z-index:1;margin-top:26px;max-width:760px;background:rgba(255,172,51,.16);border-left:4px solid var(--accent);padding:14px 18px;font-size:15px;line-height:1.5;color:#fff}}
 .btn{{display:inline-block;margin-top:28px;background:var(--accent);color:var(--ink);font-weight:800;text-decoration:none;padding:13px 24px;border-radius:6px;position:relative;z-index:1}}
 .btn.ghost{{background:none;color:#fff;border:1.5px solid rgba(255,255,255,.4);margin-left:10px}}
 .toc{{position:sticky;top:0;z-index:5;background:rgba(255,255,255,.97);border-bottom:1px solid var(--line)}}
@@ -221,10 +222,10 @@ td{{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:
 <promedia-global-header></promedia-global-header>
 
 <header class="hero"><div class="wrap">
- <div class="kicker">Річний звіт ГО «ПроМедіа» · 2026</div>
+ <div class="kicker">Річний звіт ГО «ПроМедіа» · 2026 · попередня редакція</div>
  <h1>ProMedia Review 2026. <em>Розбудова інфраструктури довіри</em></h1>
  <p>Навчання, дослідження й відкриті дані, спільноти, медіапроєкти та технології — що ми зробили за рік і куди рухаємося далі.</p>
- <p class="note">Редакція звіту станом на 18 грудня 2026 року; оновлення звіту буде після 31 грудня 2026 року.</p>
+ <div class="draft"><b>Попередній звіт для ознайомлення.</b> Звіт ще не затверджений Правлінням ГО «ПроМедіа»; дані й формулювання буде уточнено в остаточній редакції після 31 грудня 2026 року. Редакція станом на 18 грудня 2026 року.</div>
  <a class="btn" href="promedia-review-2026.pdf" download>Завантажити PDF</a><a class="btn ghost" href="/reports/">Усі звіти</a>
 </div></header>
 
