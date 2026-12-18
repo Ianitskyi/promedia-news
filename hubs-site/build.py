@@ -94,6 +94,16 @@ HUBS = {
                         "img": f"{PROJECTS}/img/projects/ranking.png",
                         "url": {l: loc("ratings.promedia.report", l) for l in LANGS},
                     },
+                    {
+                        "key": "budgets",
+                        "name": {"uk": "Видатки місцевих бюджетів на медіа"},
+                        "text": {
+                            "uk": "Скільки обласні, районні бюджети, бюджети громад і Києва витрачають на медіа: карта, рейтинг областей, пошук громади й динаміка по місяцях. Дані порталу «Відкритий бюджет», щомісячне оновлення.",
+                        },
+                        "img": "https://data.promedia.report/img/budgets.png",
+                        # Поки лише українською: інші мови картку не показують.
+                        "url": {"uk": "https://budgets.promedia.report/"},
+                    },
                 ],
             },
             {
