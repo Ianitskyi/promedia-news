@@ -1,0 +1,49 @@
+{
+  "slug": "checkfirst",
+  "group": "intl",
+  "country": "Фінляндія",
+  "kind": "investigative",
+  "name": {
+    "uk": "CheckFirst",
+    "en": "CheckFirst"
+  },
+  "sort": {
+    "uk": "CheckFirst",
+    "en": "CheckFirst"
+  },
+  "aliases": [
+    "Check First"
+  ],
+  "match": [
+    "CheckFirst",
+    "Check First",
+    "checkfirst.network"
+  ],
+  "type": {
+    "uk": "фінська компанія, що досліджує онлайн-дезінформацію",
+    "en": "Finnish company researching online disinformation"
+  },
+  "summary": {
+    "uk": "Фінська компанія, що досліджує російські інформаційні операції, зокрема мережу «Правда» й операцію Overload.",
+    "en": "Finnish company researching Russian information operations, including the Pravda network and Operation Overload."
+  },
+  "bio": {
+    "uk": "CheckFirst — фінська компанія, яка досліджує онлайн-дезінформацію. Разом із DFRLab вона створила онлайн-панель із даними про російську мережу «Правда», а разом із Reset Tech опублікувала серію звітів про прокремлівську пропагандистську операцію Overload.\n\nЗа звітом «Інтерньюз-Україна» (2026), CheckFirst і Reset Tech пов'язали телеграм-канал «Украина без вариантов» з мережею прокремлівських інформаційних маніпуляцій."
+  },
+  "website": "https://checkfirst.network",
+  "sources": [
+    {
+      "title": "DFRLab: Russia's Pravda network in numbers — Introducing the Pravda Dashboard",
+      "url": "https://dfrlab.org/the-pravda-network/"
+    },
+    {
+      "title": "CheckFirst: Operation Overload — an AI fuelled escalation of the Kremlin-linked propaganda effort",
+      "url": "https://checkfirst.network/?p=3021"
+    },
+    {
+      "title": "«Інтерньюз-Україна»: «За лаштунками українського сегменту Telegram» (2026)",
+      "url": "https://internews.ua/opportunity/telegram-research-2026"
+    }
+  ],
+  "updated": "2026-12-18"
+}

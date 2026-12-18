@@ -1,0 +1,44 @@
+{
+  "slug": "ukraina-bez-variantov",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "online",
+  "name": {
+    "uk": "Украина без вариантов",
+    "en": "Ukraina bez variantov"
+  },
+  "sort": {
+    "uk": "Украина без вариантов",
+    "en": "Ukraina bez variantov"
+  },
+  "aliases": [
+    "Україна без варіантів"
+  ],
+  "match": [
+    "«Украина без вариантов»",
+    "«Україна без варіантів»",
+    "Ukraina bez variantov"
+  ],
+  "type": {
+    "uk": "російський телеграм-канал",
+    "en": "Russian Telegram channel"
+  },
+  "summary": {
+    "uk": "Російський телеграм-канал, який дослідники CheckFirst і Reset Tech пов'язали з мережею прокремлівських інформаційних маніпуляцій.",
+    "en": "Russian Telegram channel that researchers at CheckFirst and Reset Tech linked to a network of pro-Kremlin information manipulation."
+  },
+  "bio": {
+    "uk": "«Украина без вариантов» («Україна без варіантів») — телеграм-канал, який звіт «Інтерньюз-Україна» «За лаштунками українського сегменту Telegram» (2026) називає російським проміжним каналом.\n\nЗа звітом, дослідники CheckFirst і Reset Tech раніше виявили канал у ширшій мережі Telegram, пов'язаній із прокремлівськими інформаційними маніпуляціями. 20 листопада 2025 року він поширив допис про «Міндічгейт» із посиланням на український канал «Резидент», а його публікацію того ж дня переслав білоруський «БелВПО»."
+  },
+  "sources": [
+    {
+      "title": "«Інтерньюз-Україна»: «За лаштунками українського сегменту Telegram» (2026)",
+      "url": "https://internews.ua/opportunity/telegram-research-2026"
+    },
+    {
+      "title": "MediaSapiens: огляд дослідження «Інтерньюз-Україна» про український сегмент Telegram, 17.12.2026",
+      "url": "https://ms.detector.media/sotsmerezhi/post/39796/2026-12-17-mobilizatsiya-insaydy-ta-reklama-rosiyskogo-bukmekera-doslidzhennya-internyuz-ukraina-pro-ukrainskyy-segment-telegramu/"
+    }
+  ],
+  "updated": "2026-12-18"
+}

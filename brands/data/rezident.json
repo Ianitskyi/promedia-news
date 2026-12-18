@@ -1,0 +1,42 @@
+{
+  "slug": "rezident",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Резидент",
+    "en": "Rezident"
+  },
+  "sort": {
+    "uk": "Резидент",
+    "en": "Rezident"
+  },
+  "match": [
+    "«Резидент»",
+    "«Резидента»",
+    "«Резиденту»",
+    "Rezident"
+  ],
+  "type": {
+    "uk": "український телеграм-канал",
+    "en": "Ukrainian Telegram channel"
+  },
+  "summary": {
+    "uk": "Український телеграм-канал; «Інтерньюз-Україна» включила його до вибірки дослідження FIMI в українському Telegram.",
+    "en": "Ukrainian Telegram channel included by Internews Ukraine in its study of FIMI in Ukrainian Telegram."
+  },
+  "bio": {
+    "uk": "«Резидент» — український телеграм-канал, один із 72 каналів, які «Інтерньюз-Україна» дослідила у звіті «За лаштунками українського сегменту Telegram» (2026).\n\nЗа звітом, канал разом із «Легитимным» подавав владу Володимира Зеленського як «внутрішню окупацію». 18 листопада 2025 року він поширив з власним коментарем допис «Сплетницы» про «Міндічгейт», на який потім послалися російські й білоруські канали."
+  },
+  "sources": [
+    {
+      "title": "«Інтерньюз-Україна»: «За лаштунками українського сегменту Telegram» (2026)",
+      "url": "https://internews.ua/opportunity/telegram-research-2026"
+    },
+    {
+      "title": "MediaSapiens: огляд дослідження «Інтерньюз-Україна» про український сегмент Telegram, 17.12.2026",
+      "url": "https://ms.detector.media/sotsmerezhi/post/39796/2026-12-17-mobilizatsiya-insaydy-ta-reklama-rosiyskogo-bukmekera-doslidzhennya-internyuz-ukraina-pro-ukrainskyy-segment-telegramu/"
+    }
+  ],
+  "updated": "2026-12-18"
+}

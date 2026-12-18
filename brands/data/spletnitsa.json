@@ -1,0 +1,42 @@
+{
+  "slug": "spletnitsa",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Сплетница",
+    "en": "Spletnitsa"
+  },
+  "sort": {
+    "uk": "Сплетница",
+    "en": "Spletnitsa"
+  },
+  "match": [
+    "«Сплетница»",
+    "«Сплетницы»",
+    "«Сплетницей»",
+    "Spletnitsa"
+  ],
+  "type": {
+    "uk": "український телеграм-канал",
+    "en": "Ukrainian Telegram channel"
+  },
+  "summary": {
+    "uk": "Український телеграм-канал; «Інтерньюз-Україна» включила його до вибірки дослідження FIMI в українському Telegram.",
+    "en": "Ukrainian Telegram channel included by Internews Ukraine in its study of FIMI in Ukrainian Telegram."
+  },
+  "bio": {
+    "uk": "«Сплетница» — український телеграм-канал, один із 72 каналів, які «Інтерньюз-Україна» дослідила у звіті «За лаштунками українського сегменту Telegram» (2026).\n\nЗа звітом, 18 листопада 2025 року канал опублікував допис про скандал, відомий як «Міндічгейт», який далі поширили «Резидент», російський канал «Украина без вариантов» і білоруський «БелВПО». Автори звіту також наводять допис каналу як приклад наративу про «нерівноцінну жертву»."
+  },
+  "sources": [
+    {
+      "title": "«Інтерньюз-Україна»: «За лаштунками українського сегменту Telegram» (2026)",
+      "url": "https://internews.ua/opportunity/telegram-research-2026"
+    },
+    {
+      "title": "MediaSapiens: огляд дослідження «Інтерньюз-Україна» про український сегмент Telegram, 17.12.2026",
+      "url": "https://ms.detector.media/sotsmerezhi/post/39796/2026-12-17-mobilizatsiya-insaydy-ta-reklama-rosiyskogo-bukmekera-doslidzhennya-internyuz-ukraina-pro-ukrainskyy-segment-telegramu/"
+    }
+  ],
+  "updated": "2026-12-18"
+}

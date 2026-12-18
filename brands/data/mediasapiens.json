@@ -1,0 +1,37 @@
+{
+  "slug": "mediasapiens",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "MediaSapiens",
+    "en": "MediaSapiens"
+  },
+  "sort": {
+    "uk": "MediaSapiens",
+    "en": "MediaSapiens"
+  },
+  "match": [
+    "MediaSapiens",
+    "ms.detector.media"
+  ],
+  "type": {
+    "uk": "видання «Детектора медіа» про медіа й комунікації",
+    "en": "Detector Media's publication on media and communications"
+  },
+  "summary": {
+    "uk": "Розділ «Детектора медіа» на ms.detector.media, що пише про медіа, соцмережі й комунікації.",
+    "en": "Detector Media's section at ms.detector.media covering media, social networks and communications."
+  },
+  "bio": {
+    "uk": "MediaSapiens — видання громадської організації «Детектор медіа», що працює на піддомені ms.detector.media і пише про медіа, соцмережі та комунікації.\n\nУ грудні 2026 року опублікувало огляд дослідження «Інтерньюз-Україна» «За лаштунками українського сегменту Telegram»."
+  },
+  "website": "https://ms.detector.media",
+  "sources": [
+    {
+      "title": "MediaSapiens: огляд дослідження «Інтерньюз-Україна» про український сегмент Telegram, 17.12.2026",
+      "url": "https://ms.detector.media/sotsmerezhi/post/39796/2026-12-17-mobilizatsiya-insaydy-ta-reklama-rosiyskogo-bukmekera-doslidzhennya-internyuz-ukraina-pro-ukrainskyy-segment-telegramu/"
+    }
+  ],
+  "updated": "2026-12-18"
+}

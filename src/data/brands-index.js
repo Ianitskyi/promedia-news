@@ -251,6 +251,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "belvpo",
+    "tag": "БелВПО",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Білорусь",
+    "name": {
+      "uk": "БелВПО",
+      "en": "BelVPO"
+    },
+    "type": {
+      "uk": "білоруський телеграм-канал",
+      "en": "Belarusian Telegram channel"
+    },
+    "summary": {
+      "uk": "Білоруський телеграм-канал (@Belarus_VPO), який «Інтерньюз-Україна» віднесла до підсилювачів FIMI.",
+      "en": "Belarusian Telegram channel (@Belarus_VPO) that Internews Ukraine classed as a FIMI amplifier."
+    }
+  },
+  {
     "slug": "belsat",
     "tag": "Белсат",
     "aliases": [
@@ -1542,6 +1562,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "rezident",
+    "tag": "Резидент",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Резидент",
+      "en": "Rezident"
+    },
+    "type": {
+      "uk": "український телеграм-канал",
+      "en": "Ukrainian Telegram channel"
+    },
+    "summary": {
+      "uk": "Український телеграм-канал; «Інтерньюз-Україна» включила його до вибірки дослідження FIMI в українському Telegram.",
+      "en": "Ukrainian Telegram channel included by Internews Ukraine in its study of FIMI in Ukrainian Telegram."
+    }
+  },
+  {
     "slug": "reporters-without-borders",
     "tag": "Репортери без кордонів",
     "aliases": [
@@ -1670,6 +1710,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське аналітичне медіа, яке стежить за виконанням обіцянок політиків.",
       "en": "Ukrainian analytical outlet tracking politicians' promises."
+    }
+  },
+  {
+    "slug": "spletnitsa",
+    "tag": "Сплетница",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Сплетница",
+      "en": "Spletnitsa"
+    },
+    "type": {
+      "uk": "український телеграм-канал",
+      "en": "Ukrainian Telegram channel"
+    },
+    "summary": {
+      "uk": "Український телеграм-канал; «Інтерньюз-Україна» включила його до вибірки дослідження FIMI в українському Telegram.",
+      "en": "Ukrainian Telegram channel included by Internews Ukraine in its study of FIMI in Ukrainian Telegram."
     }
   },
   {
@@ -1912,6 +1972,28 @@ export const BRANDS = [
     "summary": {
       "uk": "YouTube-проєкт журналістки Марічки Довбенко, у якому гості дають інтерв'ю в ліжку.",
       "en": "Journalist Marichka Dovbenko's YouTube show in which guests give interviews in bed."
+    }
+  },
+  {
+    "slug": "ukraina-bez-variantov",
+    "tag": "Украина без вариантов",
+    "aliases": [
+      "Україна без варіантів"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Росія",
+    "name": {
+      "uk": "Украина без вариантов",
+      "en": "Ukraina bez variantov"
+    },
+    "type": {
+      "uk": "російський телеграм-канал",
+      "en": "Russian Telegram channel"
+    },
+    "summary": {
+      "uk": "Російський телеграм-канал, який дослідники CheckFirst і Reset Tech пов'язали з мережею прокремлівських інформаційних маніпуляцій.",
+      "en": "Russian Telegram channel that researchers at CheckFirst and Reset Tech linked to a network of pro-Kremlin information manipulation."
     }
   },
   {
@@ -3051,6 +3133,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Французький діловий тижневик; за даними AFP, входить до медійного підрозділу LVMH.",
       "en": "French business weekly; according to AFP, part of LVMH's media division."
+    }
+  },
+  {
+    "slug": "checkfirst",
+    "tag": "CheckFirst",
+    "aliases": [
+      "Check First"
+    ],
+    "group": "intl",
+    "kind": "investigative",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "CheckFirst",
+      "en": "CheckFirst"
+    },
+    "type": {
+      "uk": "фінська компанія, що досліджує онлайн-дезінформацію",
+      "en": "Finnish company researching online disinformation"
+    },
+    "summary": {
+      "uk": "Фінська компанія, що досліджує російські інформаційні операції, зокрема мережу «Правда» й операцію Overload.",
+      "en": "Finnish company researching Russian information operations, including the Pravda network and Operation Overload."
     }
   },
   {
@@ -5149,6 +5253,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "mediasapiens",
+    "tag": "MediaSapiens",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "MediaSapiens",
+      "en": "MediaSapiens"
+    },
+    "type": {
+      "uk": "видання «Детектора медіа» про медіа й комунікації",
+      "en": "Detector Media's publication on media and communications"
+    },
+    "summary": {
+      "uk": "Розділ «Детектора медіа» на ms.detector.media, що пише про медіа, соцмережі й комунікації.",
+      "en": "Detector Media's section at ms.detector.media covering media, social networks and communications."
+    }
+  },
+  {
     "slug": "medical-dialogues",
     "tag": "Medical Dialogues",
     "aliases": [],
@@ -6212,6 +6336,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Некомерційна американська агенція новин про релігію, заснована 1934 року.",
       "en": "US non-profit news agency covering religion, founded in 1934."
+    }
+  },
+  {
+    "slug": "reset-tech",
+    "tag": "Reset Tech",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "Reset Tech",
+      "en": "Reset Tech"
+    },
+    "type": {
+      "uk": "організація, що досліджує дезінформацію на онлайн-платформах",
+      "en": "organisation researching disinformation on online platforms"
+    },
+    "summary": {
+      "uk": "Досліджує прокремлівські мережі на платформах, зокрема операцію Doppelganger у X.",
+      "en": "Researches pro-Kremlin networks on platforms, including the Doppelganger operation on X."
     }
   },
   {
