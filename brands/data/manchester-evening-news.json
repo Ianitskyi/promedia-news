@@ -1,0 +1,57 @@
+{
+  "slug": "manchester-evening-news",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Manchester Evening News",
+    "en": "Manchester Evening News"
+  },
+  "sort": {
+    "uk": "Manchester Evening News",
+    "en": "Manchester Evening News"
+  },
+  "aliases": [
+    "MEN"
+  ],
+  "type": {
+    "uk": "британська регіональна газета",
+    "en": "British regional newspaper"
+  },
+  "summary": {
+    "uk": "Регіональна газета Великого Манчестера, заснована 1868 року; належить видавцеві Reach.",
+    "en": "Regional newspaper for Greater Manchester, founded in 1868; owned by the publisher Reach."
+  },
+  "bio": {
+    "uk": "Manchester Evening News — щоденна регіональна газета Великого Манчестера. Перший номер вийшов 10 жовтня 1868 року; газету заснував манчестерський підприємець Мітчелл Генрі. Тепер вона належить британському видавцеві Reach.\n\nУ листопаді 2025 року Manchester Evening News першою серед видань Reach запустила платну цифрову передплату, а в грудні 2026 року зібрала 8 тисяч передплатників."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1868, Манчестер"
+    ],
+    [
+      "Власник",
+      "Reach"
+    ]
+  ],
+  "website": "https://www.manchestereveningnews.co.uk",
+  "wiki": [
+    "en:Manchester Evening News"
+  ],
+  "sources": [
+    {
+      "title": "Science Museum Group: Manchester Evening News Ltd",
+      "url": "https://collection.sciencemuseumgroup.org.uk/people/ap14441/manchester-evening-news-ltd"
+    },
+    {
+      "title": "Press Gazette: Court reporting and investigations help MEN hit 8,000 paying online readers",
+      "url": "https://pressgazette.co.uk/paywalls/manchester-evening-news-paywall-court-investigations-subscriptions-first-year-sarah-lester/"
+    }
+  ],
+  "updated": "2026-12-18",
+  "match": [],
+  "articles": [
+    "manchester-evening-news-zibrala-8-tysiach-peredplatnykiv"
+  ]
+}

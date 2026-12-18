@@ -3738,6 +3738,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "europe-1",
+    "tag": "Europe 1",
+    "aliases": [
+      "Європа 1"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Франція",
+    "name": {
+      "uk": "Europe 1",
+      "en": "Europe 1"
+    },
+    "type": {
+      "uk": "французька приватна радіостанція",
+      "en": "French private radio station"
+    },
+    "summary": {
+      "uk": "Французька приватна загальнонаціональна радіостанція групи Lagardère, яку контролює мільярдер Венсан Болоре.",
+      "en": "French private national radio station of the Lagardère group, controlled by billionaire Vincent Bolloré."
+    }
+  },
+  {
     "slug": "everyday",
     "tag": "EveryDay",
     "aliases": [],
@@ -5103,6 +5125,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Одне з перших незалежних онлайн-медіа Малайзії, засноване 1999 року; існує на кошти передплатників.",
       "en": "One of Malaysia's first independent online outlets, founded in 1999 and funded by subscribers."
+    }
+  },
+  {
+    "slug": "manchester-evening-news",
+    "tag": "Manchester Evening News",
+    "aliases": [
+      "MEN"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Manchester Evening News",
+      "en": "Manchester Evening News"
+    },
+    "type": {
+      "uk": "британська регіональна газета",
+      "en": "British regional newspaper"
+    },
+    "summary": {
+      "uk": "Регіональна газета Великого Манчестера, заснована 1868 року; належить видавцеві Reach.",
+      "en": "Regional newspaper for Greater Manchester, founded in 1868; owned by the publisher Reach."
     }
   },
   {
