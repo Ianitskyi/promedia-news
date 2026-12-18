@@ -3,49 +3,52 @@ kind: news
 pass: 1
 slug: prokuratura-paryzha-rozsliduie-eksochilnytsiu-rt-france
 sources:
-  - https://theins.ru/news/300711
-  - https://zona.media/news/2026/12/16/fedorova
+  - https://commons.wikimedia.org/wiki/File:Xenia_Fedorova_2018.png
+  - https://echofm.online/news/prokuratura-parizha-nachala-rassledovanie-protiv-byvshej-glavy-rt-france-ksenii-fyodorovoj
+  - https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng
+  - https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus
   - https://lcp.fr/index%2Ephp/actualites/le-gouvernement-gele-les-avoirs-de-la-chroniqueuse-russe-xenia-fedorova-qui-denonce-une
   - https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526037_compte-rendu.pdf
   - https://www.fontanka.ru/2026/12/16/76837384/
-  - https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC
-  - https://echofm.online/news/prokuratura-parizha-nachala-rassledovanie-protiv-byvshej-glavy-rt-france-ksenii-fyodorovoj
-  - https://zona.media/news/2026/07/29/fedorova
+  - https://www.hatvp.fr/la-haute-autorite/lencadrement-de-linfluence-etrangere/le-repertoire-de-linfluence-etrangere/
+  - https://www.lalibre.be/international/europe/2026/08/06/larrete-dexpulsion-pris-par-la-france-contre-xenia-fedorova-est-une-persecution-politique-X5ORXYH54FC3TICJKB2BBT7P6Q/
+  - https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html
   - https://www.letemps.ch/en/world/france/appeal-by-pro-kremlin-commentator-xenia-fedorova-against-her-expulsion-rejected-by-french-courts-while-she-is-abroad
-  - https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng
-  - https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus
-  - https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452
   - https://www.ozap.com/actu/amende-record-de-larcom-contre-cnews-la-chaine-conteste-la-sanction-et-annonce-un-recours-devant-le-conseil-detat/658454
+  - https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452
+  - https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC
+  - https://zona.media/news/2026/07/29/fedorova
+  - https://zona.media/news/2026/12/16/fedorova
 ---
 # Прокуратура Парижа розслідує діяльність ексочільниці RT France
 
-Ксенію Федорову підозрюють у тому, що вона діяла в інтересах Росії, але не внесла себе до французького реєстру іноземного впливу.
+Ксенію Федорову підозрюють у тому, що вона не внесла себе до французького реєстру іноземного впливу.
 
-Прокуратура Парижа 15 грудня відкрила попереднє розслідування щодо **Ксенії Федорової**, колишньої очільниці RT France. Її підозрюють у тому, що вона діяла в інтересах Росії, але не задекларувала цього.
+Прокуратура Парижа 15 грудня відкрила попереднє розслідування щодо **Ксенії Федорової**, колишньої очільниці RT France. Її підозрюють у неподанні обов'язкових відомостей про діяльність впливу від імені іноземного замовника.
 
-Розслідування веде секція паризької прокуратури, яка відповідає за захист основних свобод. Про це газета Le Monde повідомила з посиланням на саму прокуратуру, пише [The Insider](https://theins.ru/news/300711). Формально пані Ксенію підозрюють у тому, що вона, діючи від імені іноземного замовника, не подала обов'язкових відомостей до {{HATVP::Вищий орган з питань прозорості суспільного життя — незалежна державна установа Франції, яка веде реєстри лобістів та осіб, що діють на користь іноземних держав}}. Обвинувачення їй не висунуто.
+Розслідування веде секція паризької прокуратури, яка відповідає за захист основних свобод. Про це з посиланням на саму прокуратуру повідомила газета [Le Monde](https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html). Відомості такого типу подають до {{HATVP::Вищий орган з питань прозорості суспільного життя — незалежна державна установа Франції, яка веде реєстри лобістів та осіб, що діють на користь іноземних держав}}. Обвинувачення їй не висунули.
 
-Її адвокат **Емманюель Півніка** заявив Le Monde, що пані Ксенія вважає: в інтересах іноземного замовника вона не діяла, пише [«Медіазона»](https://zona.media/news/2026/12/16/fedorova). Сама вона раніше називала тиск на себе політичним переслідуванням і цензурою думок, які не збігаються з офіційною позицією, — так вона відреагувала в соцмережі X на заморожування своїх активів у липні, повідомляв французький парламентський телеканал [LCP](https://lcp.fr/index%2Ephp/actualites/le-gouvernement-gele-les-avoirs-de-la-chroniqueuse-russe-xenia-fedorova-qui-denonce-une).
+Її адвокат **Емманюель Півніка** заявив Le Monde, що його клієнтка вважає: в інтересах іноземного замовника вона не діяла, пише [«Медіазона»](https://zona.media/news/2026/12/16/fedorova). Сама вона 31 липня в соцмережі X назвала висилку й заморожування активів новою формою політичного тиску, мета якого — цензура думок, що не збігаються з офіційною позицією, повідомляв французький парламентський телеканал [LCP](https://lcp.fr/index%2Ephp/actualites/le-gouvernement-gele-les-avoirs-de-la-chroniqueuse-russe-xenia-fedorova-qui-denonce-une).
 
 ## Що за реєстр
 
-Реєстр іноземного впливу запровадив французький закон про запобігання іноземному втручанню 2024 року. Співавтором закону був депутат **Саша Ульє** (це зазначено, зокрема, у [протоколі юридичної комісії Національних зборів](https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526037_compte-rendu.pdf)). Саме він у червні 2026 року звернувся до прокуратури щодо пані Ксенії, повідомляє [«Фонтанка»](https://www.fontanka.ru/2026/12/16/76837384/). З 1 жовтня 2025 року люди й компанії, які ведуть у Франції діяльність впливу на замовлення держав поза ЄС, мають самі внести себе до реєстру HATVP і щокварталу звітувати про свою діяльність, нагадує [RFI](https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC).
+Реєстр іноземного впливу запровадив французький закон про запобігання іноземному втручанню 2024 року. Співавтором закону був депутат **Саша Ульє** (це зазначено, зокрема, у [протоколі юридичної комісії Національних зборів](https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526037_compte-rendu.pdf)). Саме він у червні 2026 року звернувся до прокуратури щодо пані Ксенії, повідомляє [«Фонтанка»](https://www.fontanka.ru/2026/12/16/76837384/). З 1 жовтня 2025 року люди й організації, які від імені держав поза ЄС або підконтрольних їм структур намагаються вплинути на державні рішення чи політику Франції, мають самі внести себе до [реєстру HATVP](https://www.hatvp.fr/la-haute-autorite/lencadrement-de-linfluence-etrangere/le-repertoire-de-linfluence-etrangere/). Щокварталу вони звітують про свою діяльність, нагадує [RFI](https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC).
 
-За даними Le Monde, на які посилається [«Ехо»](https://echofm.online/news/prokuratura-parizha-nachala-rassledovanie-protiv-byvshej-glavy-rt-france-ksenii-fyodorovoj), станом на 15 грудня в реєстрі було 14 записів, ще щодо 17 випадків тривають процедури через неподання відомостей. ==За відсутність реєстрації загрожує до трьох років ув'язнення і штраф до 45 тисяч євро.==
+За даними Le Monde, на які посилається [«Ехо»](https://echofm.online/news/prokuratura-parizha-nachala-rassledovanie-protiv-byvshej-glavy-rt-france-ksenii-fyodorovoj), станом на 15 грудня в реєстрі було 14 записів, ще щодо 17 випадків тривають процедури через неподання відомостей. ==За невиконання цих обов'язків людині загрожує до трьох років позбавлення волі і штраф до 45 тисяч євро.==
 
 ## Хто така Ксенія Федорова
 
-Пані Ксенія прийшла в російський державний телеканал RT (до 2009 року — Russia Today) 2005 року, а 2017-го очолила його французьку редакцію RT France. Канал припинив роботу на початку 2023 року після санкцій ЄС. Відтоді вона регулярно коментувала новини в медіа, які контролює французький мільярдер **Венсан Болоре**, — на телеканалі CNews і радіо Europe 1.
+Ксенія Федорова прийшла 2005 року в RT (до 2009 року — Russia Today) — російську державну міжнародну медіамережу, а 2017-го стала президенткою її французького підрозділу RT France. Канал припинив роботу на початку 2023 року після санкцій ЄС. Відтоді вона регулярно коментувала новини в медіа, які контролює французький мільярдер **Венсан Болоре**, — на телеканалі CNews і радіо Europe 1. Її дедалі помітніша роль у цих медіа викликала у Франції побоювання маніпуляцій публічною дискусією, зокрема перед президентськими виборами 2027 року, писала бельгійська газета [La Libre](https://www.lalibre.be/international/europe/2026/08/06/larrete-dexpulsion-pris-par-la-france-contre-xenia-fedorova-est-une-persecution-politique-X5ORXYH54FC3TICJKB2BBT7P6Q/) з посиланням на AFP.
 
-29 липня МВС Франції наказало вислати її з країни. У наказі пані Ксенію назвали ретранслятором дезінформаційних кампаній, якими керує російська влада, повідомляла [«Медіазона»](https://zona.media/news/2026/07/29/fedorova). Уряд також заморозив її активи у Франції на пів року. Власники CNews і Europe 1 — групи Canal+ і Lagardère — назвали висилку серйозним ударом по свободі слова. На початку серпня адміністративний суд Парижа відхилив її термінову скаргу на висилку, а її адвокат повідомив, що вона вже перебуває за кордоном, писала швейцарська газета [Le Temps](https://www.letemps.ch/en/world/france/appeal-by-pro-kremlin-commentator-xenia-fedorova-against-her-expulsion-rejected-by-french-courts-while-she-is-abroad).
+29 липня МВС Франції наказало вислати її з країни. У наказі її назвали ретранслятором дезінформаційних кампаній, якими керує російська влада, повідомляла [«Медіазона»](https://zona.media/news/2026/07/29/fedorova). Уряд також заморозив її активи у Франції на пів року. Власники CNews і Europe 1 — групи Canal+ і Lagardère — назвали висилку серйозним ударом по свободі слова. На початку серпня адміністративний суд Парижа відхилив її термінову скаргу на висилку, а її адвокат повідомив, що вона вже перебуває за кордоном, писала швейцарська газета [Le Temps](https://www.letemps.ch/en/world/france/appeal-by-pro-kremlin-commentator-xenia-fedorova-against-her-expulsion-rejected-by-french-courts-while-she-is-abroad).
 
-24 вересня Рада ЄС запровадила проти пані Ксенії санкції — заморожування активів і заборону в'їзду — за участь в іноземному маніпулюванні інформацією та втручанні ([рішення Ради ЄС](https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng)). У листопаді Росія у відповідь заборонила в'їзд депутатам Саші Ульє та Артюру Делапорту, а також журналістам Аріан Шемен і Полю Гого, повідомляв [Euronews](https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus).
+Окремо від французьких рішень 24 вересня Рада ЄС запровадила проти неї санкції — заморожування активів і заборону в'їзду — за участь в іноземному маніпулюванні інформацією та втручанні ([рішення Ради ЄС](https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng)). 11 листопада МЗС Росії оголосило, що у відповідь заборонило в'їзд депутатам Саші Ульє та Артюру Делапорту, а також журналістам Аріан Шемен і Полю Гого, повідомляв [Euronews](https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus).
 
-Напередодні відкриття розслідування, 14 грудня, французький медіарегулятор Arcom оштрафував CNews на 400 тисяч євро за сім програм про війну Росії проти України, які вийшли з вересня 2025 по травень 2026 року. У частині з них виступала пані Ксенія. Це найбільший штраф в історії каналу, а разом з іншим штрафом, ухваленим того ж дня за сюжети про Газу, — 650 тисяч євро, пише французьке медіавидання [Puremédias](https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452); тому в різних медіа трапляються обидві суми. CNews оскаржує рішення в Державній раді Франції й наполягає, що висловлювання пані Ксенії самі по собі не стали підставою для штрафу, повідомляє [Puremédias](https://www.ozap.com/actu/amende-record-de-larcom-contre-cnews-la-chaine-conteste-la-sanction-et-annonce-un-recours-devant-le-conseil-detat/658454).
+14 грудня, за день до відкриття розслідування, французький медіарегулятор Arcom оголосив про штраф для CNews на 400 тисяч євро за сім програм про війну Росії проти України, які вийшли від вересня 2025-го до травня 2026 року. У частині з них виступала пані Ксенія. Puremédias називає його найбільшим штрафом в історії каналу. Разом з іншим штрафом, оголошеним того ж дня за сюжети про Газу, CNews має сплатити 650 тисяч євро, пише французьке медіавидання [Puremédias](https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452). CNews оскаржує рішення в Державній раді Франції й наполягає, що висловлювання пані Ксенії самі по собі не стали підставою для штрафу, повідомляє [Puremédias](https://www.ozap.com/actu/amende-record-de-larcom-contre-cnews-la-chaine-conteste-la-sanction-et-annonce-un-recours-devant-le-conseil-detat/658454).
 
 ---
 
-*За матеріалами RFI, Le Monde, «Детектора медіа», «Медіазони», The Insider, Euronews, Puremédias, Le Temps і рішення Ради ЄС.*
+*За матеріалами Le Monde, RFI, «Медіазони», «Ехо», «Фонтанки», LCP, Euronews, Le Temps, La Libre, Puremédias, HATVP і рішення Ради ЄС.*
 
 *Фото: Ксенія Федорова у 2018 році. Thinkerview, [Вікісховище](https://commons.wikimedia.org/wiki/File:Xenia_Fedorova_2018.png), CC BY 4.0.*
 
@@ -54,95 +57,92 @@ sources:
 <!-- SOURCE-TEXTS -->
 ## ТЕКСТИ ДЖЕРЕЛ ДЛЯ ЗВІРКИ (не частина статті; стиль і правила до них не застосовуй)
 
-### Джерело 1: https://theins.ru/news/300711
+### Джерело 1: https://commons.wikimedia.org/wiki/File:Xenia_Fedorova_2018.png
 
-Available in English
-Парижская прокуратура начала расследование в отношении бывшей главы телеканала RT France Ксении Фёдоровой. Об этом со ссылкой на ведомство сообщила газета Le Monde.
-Фёдорову подозревают в том, что она работала в интересах Москвы, но при этом не зарегистрировалась в Высшем органе по прозрачности общественной жизни (HATVP).
-Расследование проводится в соответствии с законом, направленным на предотвращение иностранного вмешательства, который был принят в июне 2024 года. Именно он требует от физлиц и юрлиц, работающих в интересах стран вне ЕС, регистрироваться в HATVP и сообщать о своей работе французским властям. Отчет они должны подавать каждый квартал, за его отсутствие (как и за отсутствие регистрации) грозит штраф до 45 тысяч евро или до трех лет тюрьмы.
-С призывом провести расследование в отношении Фёдоровой французские депутаты обращались в прокуратуру еще летом этого года. После этого МВД Франции распорядилось выслать ее из страны. В документе о высылке, содержание которого приводили французские СМИ, ее называли проводником дезинформационных кампаний российских властей.
-Фёдорова возглавляла французское подразделение российского государственного телеканала RT с 2017-го. После запрета на вещание RT на территории Евросоюза она продолжила сотрудничать с французскими медиа — например, CNews. На этой неделе его оштрафовали в общей сложности на 400 тысяч евро из-за программ, в которых она принимала участие.
-Против самой Фёдоровой еще в сентябре ввел санкции Евросоюз. По оценке Брюсселя, она «транслировала нарративы, совпадающие с продвигаемыми российскими властями», в отношении российского вторжения.
-Статьи по теме
-ЕС ввел санкции против бывшей главы RT France Ксении Федоровой. Ее обвинили в распространении пророссийских нарративов 24 сентября 2026 г.
-Французский телеканал оштрафовали на рекордные €400 тысяч за эфиры о войне в Украине с бывшей главой RT France 15 декабря 2026 г.
+From Wikimedia Commons, the free media repository
+Size of this preview: 960 × 1,049 pixels . Other resolutions: 250 × 273 pixels | 500 × 547 pixels | 1,225 × 1,339 pixels .
+Original file (1,225 × 1,339 pixels, file size: 1.25 MB, MIME type: image/png )
+File information
+Structured data
+Captions
+Captions
+English Xenia Fedorova in 2018.
+French Xenia Fedorova en 2018
+Summary
+[ edit ]
+Description Xenia Fedorova 2018.png
+Français : Xenia Fedorova en 2018
+Date
+16 January 2018
+Source
+https://www.youtube.com/watch?v=jGBYRWEF5Pk&t=1195s
+Author
+Thinkerview
+Licensing
+[ edit ]
+This file is licensed under the Creative Commons Attribution 4.0 International license.
+Attribution: Thinkerview
+You are free:
+to share – to copy, distribute and transmit the work
+to remix – to adapt the work
+Under the following conditions:
+attribution – You must give appropriate credit, provide a link to the license, and indicate if changes were made. You may do so in any reasonable manner, but not in any way that suggests the licensor endorses you or your use.
+https://creativecommons.org/licenses/by/4.0 CC BY 4.0 Creative Commons Attribution 4.0 true true
+File history
+Click on a date/time to view the file as it appeared at that time.
+Date/Time Thumbnail Dimensions User Comment
+current 09:06, 24 June 2026 1,225 × 1,339 (1.25 MB) Harpocrate ( talk | contribs ) Uploaded a work by Thinkerview from https://www.youtube.com/watch?v=jGBYRWEF5Pk&t=1195s with UploadWizard
+You cannot overwrite this file.
+File usage on Commons
+The following page uses this file:
+Category:Xenia Fedorova
+File usage on other wikis
+The following other wikis use this file:
+Usage on ar.wikipedia.org
+كسينيا فيدوروفا
+Usage on arz.wikipedia.org
+كسينيا فيدوروفا
+Usage on en.wikipedia.org
+Xenia Fedorova
+Usage on es.wikipedia.org
+Wikiproyecto:Mujeres/Artículos faltantes/Columnistas
+Wikiproyecto:Mujeres/Artículos faltantes/Por época/1980-1989
+Usage on fr.wikipedia.org
+Xenia Fedorova
+Usage on it.wikipedia.org
+Ksenija Fëdorova
+Usage on ru.wikipedia.org
+Фёдорова, Ксения Владимировна
+Usage on tt.wikipedia.org
+Ксения Фёдорова
+Usage on www.wikidata.org
+Q16712948
+Metadata
+This file contains additional information such as Exif metadata which may have been added by the digital camera, scanner, or software program used to create or digitize it. If the file has been modified from its original state, some details such as the timestamp may not fully reflect those of the original file. The timestamp is only as accurate as the clock in the camera, and it may be completely wrong.
+Horizontal resolution 56.69 dpc
+Vertical resolution 56.69 dpc
+Structured data
+Items portrayed in this file
+depicts
+Xenia Fedorova
+copyright status
+copyrighted, dedicated to the public domain by copyright holder
+copyright license
+Creative Commons CC0 License
+source of file
+file available on the internet
+operator : YouTube
+described at URL : https://www.youtube.com/watch?v=jGBYRWEF5Pk&t=1195s
+inception
+16 January 2018
+media type
+image/png
+Retrieved from " https://commons.wikimedia.org/w/index.php?title=File:Xenia_Fedorova_2018.png&oldid=1281659014 "
+Category : Xenia Fedorova
+Hidden categories: CC-BY-4.0
+Creative Commons Attribution 4.0 with different SDC copyright license
 
-### Джерело 2: https://zona.media/news/2026/12/16/fedorova
-
-Новость
-16 декабря 2026, 17:06
-Франция начала расследование против экс‑главы RT France Ксении Федоровой
-Парижская прокуратура начала предварительное расследование в отношении Ксении Федоровой — бывшей руководительнице RT France, которую подозревают в том, что она не внесла себя в реестр иностранного влияния.
-Об этом пишет Le Monde . Газета также приводит позицию адвоката Федоровой: она считает, что не действовала в интересах иностранцев.
-Федорова руководила RT France до закрытия телеканала в 2023 году, впоследствии она стала регулярно комментировать новости в эфире канала CNews — за выпуски с ней, как отмечает RFI , медиарегулятор оштрафовала канал на 650 тысяч евро — их сочли российской пропагандой.
-Летом Франция решила выдворить Федорову, а в сентябре она попала под санкции Евросоюза.
-Как пишет RFI , с октября 2025 года во Франции действует закон, по которому люди и компании, действующие в интересах других стран не из Евросоюза, обязаны самостоятельно вписывать себя в соответствующий реестр и ежеквартально отчитываться о своей работе.
-По данным Le Monde , сейчас ведется 17 юридических процедур, связанных с непредоставлением отчетов.
-Связаться с редакцией
-Связаться с редакцией
-
-### Джерело 3: https://lcp.fr/index%2Ephp/actualites/le-gouvernement-gele-les-avoirs-de-la-chroniqueuse-russe-xenia-fedorova-qui-denonce-une
-
-Le gouvernement gèle les avoirs de la chroniqueuse russe Xenia Fedorova, qui dénonce "une pression politique"
-Actualité
-Image
-Xenia Fedorova en 2025 (XAVIER GALIANA / AFP)
-par Anne-Charlotte Dusseaulx , le Vendredi 31 juillet 2026 à 10:43
-Le gouvernement a gelé pour six mois les avoirs de Xenia Fedorova, déjà visée par une mesure d'expulsion, selon un arrêté paru vendredi au Journal officiel. La chroniqueuse russe dénonce une "censure des opinions qui ne correspondent pas au discours officiel".
-Après l'arrêté ministériel d'expulsion pris mercredi, le gouvernement a gelé pour six mois les avoirs de la chroniqueuse russe Xenia Fedorova, accusée d'être la voix du Kremlin dans des médias français, selon un arrêté paru vendredi 30 juillet au Journal officiel . Cet arrêté, qui "complète la mesure d'expulsion" adoptée mercredi par le ministère de l'Intérieur, vise à prévenir la commission de "nouveaux actes d'ingérence", explique le ministère de l’Économie et des Finances.
-Il s'agit d'empêcher la mise à disposition ou l'utilisation "de fonds ou ressources économiques au profit de cette personne et des personnes morales ou de toutes autres entités qu'elle contrôle, détient ou qui agissent sciemment pour son compte". Le gel, qui entre en vigueur immédiatement, est "renouvelable le cas échéant par la publication d'un nouvel arrêté", précise Bercy.
-L'avocat de Xenia Fedorova, Me Emmanuel Piwnica, a dénoncé auprès de l'AFP une "mesure manifestement illégale", qui "confirme l'acharnement à (son) encontre". "Elle n'est pas mieux justifiée que son expulsion", a-t-il affirmé.
-Xenia Fedorova dénonce " russophobie" et "censure"
-Dans la foulée, l'intéressée a personnellement réagi sur X ce vendredi à ces deux arrêtés pris à son encontre. "Nous assistons à une forme entièrement nouvelle de pression politique ayant un seul objectif, la censure des opinions qui ne correspondent pas au discours officiel", dénonce-t-elle. Xenia Fedorova y estime aussi "que le terrain d'une 'russophobie publiquement admise' a malheureusement été préparé depuis plusieurs années" et met en garde ses opposants : "Ceux qui célèbrent cette décision manquent de clairvoyance, car aujourd'hui, c'est moi, et demain, ce sera toute personne qui osera s'exprimer en dehors de la pensée unique."
-Tweet URL
-L'arrêté d'expulsion n'est "pas une atteinte à la liberté d'expression", avait de son côté affirmé jeudi sur BFMTV le ministre de l'Intérieur Laurent Nuñez. "C'est un arrêté qui est très motivé, qui fait référence à de nombreux propos qu'elle a pu tenir et qui systématiquement reprennent la propagande du Kremlin sur l'engagement de la France, sur ce qui se passe en Ukraine, sur les raisons, les motivations de l'agression russe en Ukraine. Systématiquement, elle reprend le verbatim au mot près de la Russie et elle intervient dans le débat politique français sur ces sujets", a développé le ministre vendredi sur RTL.
-Xenia Fedorova, qui était l'ancienne patronne de la chaîne d'État russe RT en France et qui intervient principalement sur CNews, Europe 1 et dans l'hebdomadaire le JDNews, est depuis mercredi assignée à résidence et doit pointer chaque jour au commissariat.
-Voir aussi
-Image
-La chroniqueuse Xenia Fedorova, accusée de relayer la propagande russe, visée par un arrêté d'expulsion du ministère de l'Intérieur
-Mercredi 29 juillet 2026
-Le fil info Assemblée
-Budget 2027: déficit, retraités, donations... Ce que contient la copie que le gouvernement veut faire adopter via le 49.3
-David Lisnard, Marine Le Pen, Ségolène Royal… Les phrases politiques distinguées comme les plus drôles de 2026
-Interdiction des réseaux sociaux aux moins de 15 ans: feu vert de Bruxelles, Macron veut le faire "le plus vite possible"
-
-### Джерело 4: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526037_compte-rendu.pdf
-(текст не отримано: тип application/pdf — передайте текст через --source-texts; за потреби перевір вебпошуком)
-
-### Джерело 5: https://www.fontanka.ru/2026/12/16/76837384/
-
-79 комментариев
-Ксения Федорова
-Источник: franceinfo / YouTube
-Парижская прокуратура начала предварительное расследование в отношении бывшей руководительницы телеканала RT France Ксении Федоровой. Журналистку подозревают в том, что она занималась деятельностью в интересах России, не декларируя ее в соответствии с французским законодательством. Об этом сообщает газета Le Monde со ссылкой на прокуратуру.
-Расследование ведет подразделение парижской прокуратуры, отвечающее за защиту основных свобод. С октября 2025 года во Франции действует закон, обязывающий лиц, занимающихся деятельностью по оказанию влияния по поручению иностранных заказчиков из-за пределов Евросоюза, регистрироваться в Высшем органе по обеспечению прозрачности общественной жизни (HATVP) и ежеквартально отчитываться о своей работе. Это аналог закона об иноагентах, примерно в таком же виде он существует и в США.
-Адвокат Федоровой Эммануэль Пивника отверг подозрения в адрес своей подзащитной.
-«Госпожа Федорова всегда утверждала, что ни в коем случае, вопреки тому, что говорится, она не действовала и не действует от имени иностранного заказчика», — заявил он в беседе с Le Monde. По словам адвоката, журналистка всегда работала независимо.
-Еще в июне депутат Национального собрания Франции Саша Улье обратился в прокуратуру с заявлением о том, что Федорова занимается деятельностью в интересах иностранного государства без соответствующей регистрации. За такое нарушение предусмотрено до трех лет лишения свободы и штраф в размере 45 тысяч евро.
-Федорова возглавляла RT France с 2017 года. После прекращения вещания телеканала в 2022 году она продолжила выступать во французских СМИ, в частности на телеканале CNews. С конца сентября этого года журналистка не появляется в его прямом эфире, однако телеканал продолжает транслировать записи ее прежних выступлений.
-14 декабря французский медиарегулятор Arcom оштрафовал CNews на 400 тысяч евро за нарушения, выявленные в семи передачах о конфликте на территории Украины, в которых участвовала Федорова. Телеканал намерен оспорить решение регулятора в Государственном совете Франции.
-В конце июля французские власти начали готовить высылку Федоровой в Россию. Основанием для такого решения стало то, что, по мнению французских властей, деятельность журналистки угрожала общественному порядку и подрывала фундаментальные интересы государства. Федорова попыталась оспорить решение о высылке, однако в начале августа суд в Париже отклонил ее жалобу.
-Читайте также
-Франция готовит высылку экс-главы RT Paris Ксении Федоровой
-В сентябре Евросоюз ввел персональные санкции в отношении бывшей главы RT France. В начале декабря во Франции также заблокировали telegram-канал главного редактора RT Маргариты Симоньян.
-Читайте также
-Во Франции заблокировали телеграм-канал Симоньян
-ПО ТЕМЕ
-Вячеслав Федоров
-Мировая политика
-RT Франция Париж Ксения Федорова СМИ
-Лайк
-26
-Смех
-Удивление
-Гнев
-Печаль
-Увидели опечатку? Выделите фрагмент и нажмите Ctrl+Enter
-
-### Джерело 6: https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC
-(текст не отримано: HTTP 403; за потреби перевір вебпошуком)
-
-### Джерело 7: https://echofm.online/news/prokuratura-parizha-nachala-rassledovanie-protiv-byvshej-glavy-rt-france-ksenii-fyodorovoj
+### Джерело 2: https://echofm.online/news/prokuratura-parizha-nachala-rassledovanie-protiv-byvshej-glavy-rt-france-ksenii-fyodorovoj
 
 Прокуратура Парижа начала расследование против бывшей главы RT France Ксении Фёдоровой
 Новости 16 декабря 2026
@@ -152,262 +152,10 @@ RT Франция Париж Ксения Федорова СМИ
 14 декабря медиарегулятор Arcom оштрафовал телеканал CNews на рекордные 400 тысяч евро за семь программ о войне в Украине с участием Фёдоровой. CNews оспаривает штраф в Государственном совете.
 В июле МВД Франции постановило выслать Фёдорову, назвав её ответственной за то, что RT France использовали для кампаний дезинформации российских властей. Её активы заморозили . CNews не исключал её возвращения в эфир, но глава МВД Лоран Нуньес предупредил канал об уголовном преследовании. В конце сентября ЕС ввёл против Фёдоровой санкции. С тех пор в прямом эфире CNews она не появляется, но канал повторяет её старые выступления. 9 декабря издательство Fayard, которое, как и CNews, принадлежит Венсану Боллоре, выпустило её книгу о православной архитектуре.
 
-### Джерело 8: https://zona.media/news/2026/07/29/fedorova
+### Джерело 3: https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng
+(текст не отримано: сторінка не віддала тексту; за потреби перевір вебпошуком)
 
-Новость
-29 июля 2026, 17:38
-Власти Франции постановили выслать из страны бывшую главредку RT France Ксению Федорову
-Франция высылает бывшую главредку телеканала RT France Ксению Федорову. Об этом со ссылкой на полицию страны сообщает газета Libération .
-В постановлении о депортации Федоровой говорится, что она «наносит ущерб фундаментальным интересам государства». Ее присутствие в стране французские власти оценили как «крайне серьезную и актуальную угрозу общественному порядку».
-Полиция Франции обвиняет экс-главредку RT France в «ретрансляции дезинформационных кампаний, управляемых российскими властями», цель которых — «детабилизация общественного порядка» и «подрыв доверия граждан к институтам».
-Телеканал RT France прекратил вещание в начале 2023 года после введения европейских санкций. Федорова продолжила жить во Франции и вскоре устроилась работать на французский консервативный телеканал CNews .
-Связаться с редакцией
-Связаться с редакцией
-
-### Джерело 9: https://www.letemps.ch/en/world/france/appeal-by-pro-kremlin-commentator-xenia-fedorova-against-her-expulsion-rejected-by-french-courts-while-she-is-abroad
-
-LT
-Le Temps avec l’AFP
-Published on 3 August 2026 at 14:56. / Updated on 3 August 2026 at 20:40.
-3 min. read
-Share
-Read later
-The content has been automatically translated using AI. Some sections may contain errors or remain in French. This feature is currently in testing; we welcome your feedback.
-Summary in 20 seconds
-The Paris administrative tribunal rejected Xenia Fedorova's urgent application to protect a fundamental freedom, on the grounds that extreme urgency had not been demonstrated.
-The commentator, accused of relaying Russian propaganda, was already abroad on holiday and refuses to return until the expulsion is suspended.
-The case is divisive: Canal+ and Lagardère denounce an attack on freedom of expression, while the government invokes the fight against foreign interference.
-This summary may have been written with the assistance of generative AI. Learn more
-The Paris administrative tribunal on Monday rejected an urgent application to protect a fundamental freedom filed by pro-Kremlin Russian commentator Xenia Fedorova against her expulsion, on the grounds that she had failed to demonstrate "extreme urgency", but her lawyer specified that she was already abroad and did not intend to return to France unless the expulsion order was suspended.
-"My client was already abroad, on holiday, when she was informed of the measures taken against her. She only intends to return to France once the expulsion order has been suspended or annulled," said her lawyer Emmanuel Piwnica in a statement sent to AFP.
-On Monday, the administrative tribunal noted that Xenia Fedorova, who has theoretically been under house arrest since Wednesday, had cited "no need to leave the Paris area", "sought no authorisation from the police prefect" and had merely "stated, without any detail, that the reporting obligation causes her inconvenience". Consequently, "the interim relief judge ruled that the condition of extreme urgency could not be deemed satisfied".
-The commentator's lawyer expressed his "deep regret"
-Accused of being "a conduit for disinformation campaigns orchestrated by the Russian authorities" to "destabilise public order" in France, the commentator — who appears mainly on CNews, Europe 1 and in the weekly JDNews — was last week made the subject of expulsion orders and an asset freeze.
-Read also: Pro-Russian propaganda, expulsion order, frozen assets… Five things to know about Xenia Fedorova
-"To obtain a stay of execution of these decisions, Xenia Fedorova, who had the choice between the urgent application for a stay of execution (référé-suspension), conditional on demonstrating urgency, and the urgent application to protect a fundamental freedom (référé-liberté), conditional on demonstrating extreme urgency justifying measures within forty-eight hours, chose to bring the latter action," the judges noted, according to a statement from the tribunal.
-However, this procedure "could not be limited to invoking presumptions that do not apply to her situation, but had to set out the serious personal consequences of the contested decisions for her, which she does not do in her application," they continued.
-The lawyer for the 45-year-old commentator expressed his "deep regret": Xenia Fedorova "intends to challenge this decision or take any appropriate action to defend her interests," said Mr Piwnica.
-Described as an "agent of influence" in the service of Russia
-Xenia Fedorova's growing prominence in the media outlets of conservative billionaire Vincent Bolloré had raised fears of manipulation of public debate, particularly during the campaign for the 2027 presidential election.
-To justify his expulsion order, Interior Minister Laurent Nuñez had pointed in particular to "numerous statements she has made that systematically echo Kremlin propaganda on France's involvement" and on "the motives behind Russia's aggression in Ukraine".
-Foreign Minister Jean-Noël Barrot had also described her as an "agent of influence". The asset freeze is intended to prevent the commission of "further acts of interference," the Economy Ministry had explained.
-Canal+ and Lagardère denounce an attack on freedom of expression
-"My behaviour […] consists of living in France for nearly ten years in compliance with the law, paying my taxes, but also having an opinion and expressing it as part of my work as a journalist," the former head of the Russian state channel RT in France had argued on X. RT's French-language service has been banned in the European Union since March 2022 and Russia's invasion of Ukraine.
-Her current employers, Canal+ and Lagardère, for their part denounced "a particularly serious attack on freedom of expression".
-The government's decision provoked divisions on the far right: while RN MP Thomas Ménagé said "she should not remain on French soil", Le Pen-aligned MEP Thierry Mariani deplored a government decision "that will perhaps finally succeed in silencing one of the rare dissenting voices in the French press who did not repeat the authorised official narrative on the conflict in Ukraine".
-Xenia Fedorova has already been barred from entering Germany, where she previously lived. The administrative tribunal noted that the rejection of her appeal "does not preclude Ms Fedorova from applying again to the judge hearing urgent applications to protect fundamental freedoms by setting out the particular circumstances of her situation […], nor from lodging an urgent application for a stay of execution (référé-suspension)".
-Justice
-Russia
-Media
-Share
-Read later
-🇬🇧 Starter offer
-Read Le Temps in your language — first month for CHF 5.–, cancel anytime.
-Subscribe for CHF 5.–
-
-### Джерело 10: https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng
-
-Decision - CFSP - 2026/2164 - EN - EUR-Lex
-&times;
-Skip to main content
-EUR-Lex
-Access to European Union law
-This document is an excerpt from the EUR-Lex website
-You are here
-EUROPA
-EUR-Lex home
-Decision - CFSP - 2026/2164 - EN - EUR-Lex
-Help
-Print
-Menu
-Use quotation marks to search for an "exact phrase". Append an asterisk ( * ) to a search term to find variations of it (transp * , 32019R * ). Use a question mark ( ? ) instead of a single character in your search term to find variations of it (ca ? e finds case, cane, care).
-Search tips
-Need more search options? Use the
-Advanced search
-Document 32026D2164
-Help
-Print
-Council Decision (CFSP) 2026/2164 of 24 September 2026 amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities
-Council Decision (CFSP) 2026/2164 of 24 September 2026 amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities
-Council Decision (CFSP) 2026/2164 of 24 September 2026 amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities
-ST/12828/2026/INIT
-OJ L, 2026/2164, 24.9.2026, ELI: http://data.europa.eu/eli/dec/2026/2164/oj
-(BG, ES, CS, DA, DE, ET, EL, EN, FR, GA, HR, IT, LV, LT, HU, MT, NL, PL, PT, RO, SK, SL, FI, SV)
-In force
-ELI: http://data.europa.eu/eli/dec/2026/2164/oj
-Expand all
-Collapse all
-Languages, formats and authentic version
-Language
-BG
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-GA
-HR
-IT
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-RO
-SK
-SL
-FI
-SV
-HTML
-EN
-Toggle Dropdown
-BG
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-GA
-HR
-IT
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-RO
-SK
-SL
-FI
-SV
-PDF - authentic OJ
-EN
-Toggle Dropdown
-BG
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-GA
-HR
-IT
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-RO
-SK
-SL
-FI
-SV
-e-signature
-EN
-Toggle Dropdown
-BG
-ES
-CS
-DA
-DE
-ET
-EL
-EN
-FR
-GA
-HR
-IT
-LV
-LT
-HU
-MT
-NL
-PL
-PT
-RO
-SK
-SL
-FI
-SV
-How to verify the authenticity of the Official Journal
-Multilingual display
-Text
-Official Journal
-of the European Union
-EN
-L series
-2026/2164
-24.9.2026
-COUNCIL DECISION (CFSP) 2026/2164
-of 24 September 2026
-amending Decision (CFSP) 2024/2643 concerning restrictive measures in view of Russia’s destabilising activities
-THE COUNCIL OF THE EUROPEAN UNION,
-Having regard to the Treaty on European Union, and in particular Article 29 thereof,
-Having regard to the proposal from the High Representative of the Union for Foreign Affairs and Security Policy,
-Whereas:
-(1)
-On 8 October 2024, the Council adopted Decision (CFSP) 2024/2643 ( 1 ) .
-(2)
-In its conclusions of 18 and 19 June 2026, the European Council condemned all recent hybrid attacks against the Union and its Member States. In light of the persistent hybrid campaigns by hostile actors, notably Russia and Belarus, the European Council called for increased and urgent efforts to strengthen resilience, enhance preparedness, protect critical infrastructure, and prevent, deter and respond to hybrid attacks.
-(3)
-The Union remains unwavering in its condemnation of Russia’s malicious activities directed against the Union, its Member States, international organisations and third countries.
-(4)
-In view of the gravity of the situation, the Council considers that one natural person should be added to the list of natural and legal persons, entities and bodies set out in Annex I to Decision (CFSP) 2024/2643.
-(5)
-Decision (CFSP) 2024/2643 should therefore be amended accordingly,
-HAS ADOPTED THIS DECISION:
-Article 1
-Annex I to Decision (CFSP) 2024/2643 is amended in accordance with the Annex to this Decision.
-Article 2
-This Decision shall enter into force on the date of its publication in the Official Journal of the European Union .
-Done at Brussels, 24 September 2026.
-For the Council
-The President
-P. BURKE
-( 1 ) Council Decision (CFSP) 2024/2643 of 8 October 2024 concerning restrictive measures in view of Russia’s destabilising activities ( OJ L, 2024/2643, 9.10.2024, ELI: http://data.europa.eu/eli/dec/2024/2643/oj ).
-ANNEX
-In Annex I to Decision (CFSP) 2024/2643, the following entry is added under the heading ‘A. Natural persons’:
-Name
-Identifying information
-Statement of reasons
-Date of listing
-‘81.
-Xenia Vladimirovna FEDOROVA
-(Russian: Ксения Владимировна ФЁДОРОВА)
-Function: Former President and Director of Information of Russia Today France (between 2017 and 2022), writer, journalist and columnist
-DOB: 26.12.1980
-Nationality: Russian
-Gender: female
-X account: https://x.com/xfedorova
-Instagram account: https://www.instagram.com/xfedorova
-Xenia Fedorova is a Russian media figure and former senior executive of Russia Today (RT) France who is active in the dissemination of pro-Russian narratives in France and the Union in the context of Russia’s war of aggression against Ukraine.
-Xenia Fedorova joined RT in 2005 and subsequently held senior positions within the RT media network. She headed Ruptly, RT’s Berlin-based video agency, from 2015 to 2017, before becoming President and Director of Information of RT France in 2017. In that capacity, Xenia Fedorova participated in the implementation and dissemination of RT France’s editorial line, including narratives aligned with those promoted by the Russian authorities.
-Following the suspension of RT’s broadcasting activities in the Union, Xenia Fedorova continued to disseminate in French media narratives aligned with those promoted by the Russian authorities concerning Russia’s war of aggression against Ukraine, European support for Ukraine, NATO and relations between Russia and the Union. In particular, Xenia Fedorova has portrayed Western and European support for Ukraine as prolonging the war, presented Russia as seeking peace while portraying Europe as pursuing confrontation, questioned established accounts concerning the unlawful transfer and deportation of Ukrainian children, and disseminated narratives portraying European and NATO policies as threats to European security.
-Since 2025, Xenia Fedorova has regularly contributed to several French media outlets, including CNews, Europe 1 and Le JDNews, through which she has continued to disseminate such narratives to a broad French audience. Xenia Fedorova has been publicly identified by the French authorities as relaying Kremlin disinformation. In July 2026, the French authorities also adopted an expulsion measure against her.
-Therefore, Xenia Fedorova is supporting, involved in and facilitating actions and policies attributable to the Government of the Russian Federation which undermine or threaten democracy and stability in the Union and in one of its Member States and in a third country by engaging in and supporting the use of information manipulation and interference.
-24.9.2026’
-ELI: http://data.europa.eu/eli/dec/2026/2164/oj
-ISSN 1977-0677 (electronic edition)
-Top
-Table of contents
-Hide table of contents
-
-### Джерело 11: https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus
+### Джерело 4: https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus
 
 Par&nbsp Alexander Kazakevich
 Publié le 11 novembre 2026 - 14:42 UTC+1 , Mis à jour
@@ -469,8 +217,179 @@ Suivez Euronews sur Google
 Etats-Unis
 Pourquoi le nouvel ambassadeur français a tant tardé à Washington
 
-### Джерело 12: https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452
+### Джерело 5: https://lcp.fr/index%2Ephp/actualites/le-gouvernement-gele-les-avoirs-de-la-chroniqueuse-russe-xenia-fedorova-qui-denonce-une
+
+Le gouvernement gèle les avoirs de la chroniqueuse russe Xenia Fedorova, qui dénonce "une pression politique"
+Actualité
+Image
+Xenia Fedorova en 2025 (XAVIER GALIANA / AFP)
+par Anne-Charlotte Dusseaulx , le Vendredi 31 juillet 2026 à 10:43
+Le gouvernement a gelé pour six mois les avoirs de Xenia Fedorova, déjà visée par une mesure d'expulsion, selon un arrêté paru vendredi au Journal officiel. La chroniqueuse russe dénonce une "censure des opinions qui ne correspondent pas au discours officiel".
+Après l'arrêté ministériel d'expulsion pris mercredi, le gouvernement a gelé pour six mois les avoirs de la chroniqueuse russe Xenia Fedorova, accusée d'être la voix du Kremlin dans des médias français, selon un arrêté paru vendredi 30 juillet au Journal officiel . Cet arrêté, qui "complète la mesure d'expulsion" adoptée mercredi par le ministère de l'Intérieur, vise à prévenir la commission de "nouveaux actes d'ingérence", explique le ministère de l’Économie et des Finances.
+Il s'agit d'empêcher la mise à disposition ou l'utilisation "de fonds ou ressources économiques au profit de cette personne et des personnes morales ou de toutes autres entités qu'elle contrôle, détient ou qui agissent sciemment pour son compte". Le gel, qui entre en vigueur immédiatement, est "renouvelable le cas échéant par la publication d'un nouvel arrêté", précise Bercy.
+L'avocat de Xenia Fedorova, Me Emmanuel Piwnica, a dénoncé auprès de l'AFP une "mesure manifestement illégale", qui "confirme l'acharnement à (son) encontre". "Elle n'est pas mieux justifiée que son expulsion", a-t-il affirmé.
+Xenia Fedorova dénonce " russophobie" et "censure"
+Dans la foulée, l'intéressée a personnellement réagi sur X ce vendredi à ces deux arrêtés pris à son encontre. "Nous assistons à une forme entièrement nouvelle de pression politique ayant un seul objectif, la censure des opinions qui ne correspondent pas au discours officiel", dénonce-t-elle. Xenia Fedorova y estime aussi "que le terrain d'une 'russophobie publiquement admise' a malheureusement été préparé depuis plusieurs années" et met en garde ses opposants : "Ceux qui célèbrent cette décision manquent de clairvoyance, car aujourd'hui, c'est moi, et demain, ce sera toute personne qui osera s'exprimer en dehors de la pensée unique."
+Tweet URL
+L'arrêté d'expulsion n'est "pas une atteinte à la liberté d'expression", avait de son côté affirmé jeudi sur BFMTV le ministre de l'Intérieur Laurent Nuñez. "C'est un arrêté qui est très motivé, qui fait référence à de nombreux propos qu'elle a pu tenir et qui systématiquement reprennent la propagande du Kremlin sur l'engagement de la France, sur ce qui se passe en Ukraine, sur les raisons, les motivations de l'agression russe en Ukraine. Systématiquement, elle reprend le verbatim au mot près de la Russie et elle intervient dans le débat politique français sur ces sujets", a développé le ministre vendredi sur RTL.
+Xenia Fedorova, qui était l'ancienne patronne de la chaîne d'État russe RT en France et qui intervient principalement sur CNews, Europe 1 et dans l'hebdomadaire le JDNews, est depuis mercredi assignée à résidence et doit pointer chaque jour au commissariat.
+Voir aussi
+Image
+La chroniqueuse Xenia Fedorova, accusée de relayer la propagande russe, visée par un arrêté d'expulsion du ministère de l'Intérieur
+Mercredi 29 juillet 2026
+Le fil info Assemblée
+Mobilisation du 19 décembre: le risque d'un "17 octobre bis"?
+Budget 2027: impôts, retraites, santé... Ce qui va changer pour vous l'année prochaine
+Présidentielle 2027: le dépôt d'une procuration désormais soumis à une date limite
+
+### Джерело 6: https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526037_compte-rendu.pdf
+(текст не отримано: тип application/pdf — передайте текст через --source-texts; за потреби перевір вебпошуком)
+
+### Джерело 7: https://www.fontanka.ru/2026/12/16/76837384/
+
+79 комментариев
+Ксения Федорова
+Источник: franceinfo / YouTube
+Парижская прокуратура начала предварительное расследование в отношении бывшей руководительницы телеканала RT France Ксении Федоровой. Журналистку подозревают в том, что она занималась деятельностью в интересах России, не декларируя ее в соответствии с французским законодательством. Об этом сообщает газета Le Monde со ссылкой на прокуратуру.
+Расследование ведет подразделение парижской прокуратуры, отвечающее за защиту основных свобод. С октября 2025 года во Франции действует закон, обязывающий лиц, занимающихся деятельностью по оказанию влияния по поручению иностранных заказчиков из-за пределов Евросоюза, регистрироваться в Высшем органе по обеспечению прозрачности общественной жизни (HATVP) и ежеквартально отчитываться о своей работе. Это аналог закона об иноагентах, примерно в таком же виде он существует и в США.
+Адвокат Федоровой Эммануэль Пивника отверг подозрения в адрес своей подзащитной.
+«Госпожа Федорова всегда утверждала, что ни в коем случае, вопреки тому, что говорится, она не действовала и не действует от имени иностранного заказчика», — заявил он в беседе с Le Monde. По словам адвоката, журналистка всегда работала независимо.
+Еще в июне депутат Национального собрания Франции Саша Улье обратился в прокуратуру с заявлением о том, что Федорова занимается деятельностью в интересах иностранного государства без соответствующей регистрации. За такое нарушение предусмотрено до трех лет лишения свободы и штраф в размере 45 тысяч евро.
+Федорова возглавляла RT France с 2017 года. После прекращения вещания телеканала в 2022 году она продолжила выступать во французских СМИ, в частности на телеканале CNews. С конца сентября этого года журналистка не появляется в его прямом эфире, однако телеканал продолжает транслировать записи ее прежних выступлений.
+14 декабря французский медиарегулятор Arcom оштрафовал CNews на 400 тысяч евро за нарушения, выявленные в семи передачах о конфликте на территории Украины, в которых участвовала Федорова. Телеканал намерен оспорить решение регулятора в Государственном совете Франции.
+В конце июля французские власти начали готовить высылку Федоровой в Россию. Основанием для такого решения стало то, что, по мнению французских властей, деятельность журналистки угрожала общественному порядку и подрывала фундаментальные интересы государства. Федорова попыталась оспорить решение о высылке, однако в начале августа суд в Париже отклонил ее жалобу.
+Читайте также
+Франция готовит высылку экс-главы RT Paris Ксении Федоровой
+В сентябре Евросоюз ввел персональные санкции в отношении бывшей главы RT France. В начале декабря во Франции также заблокировали telegram-канал главного редактора RT Маргариты Симоньян.
+Читайте также
+Во Франции заблокировали телеграм-канал Симоньян
+ПО ТЕМЕ
+Вячеслав Федоров
+Мировая политика
+RT Франция Париж Ксения Федорова СМИ
+Лайк
+26
+Смех
+10
+Удивление
+Гнев
+Печаль
+Увидели опечатку? Выделите фрагмент и нажмите Ctrl+Enter
+
+### Джерело 8: https://www.hatvp.fr/la-haute-autorite/lencadrement-de-linfluence-etrangere/le-repertoire-de-linfluence-etrangere/
+
+Les stratégies d’influence étrangère constituent une composante légitime des relations internationales. Elles visent à renforcer l’action et le positionnement d’un État sur la scène internationale, en promouvant ses propres intérêts auprès de représentants ou de l’opinion publique d’un autre État.
+En encadrant les activités d’influence étrangère qui y sont déclarées et rendues publiques, ce répertoire permet de mieux identifier et prévenir le risque d’ingérence étrangère, qui a pour objectif de déstabiliser les institutions d’un État et porter atteinte à l’intégrité de ses intérêts nationaux.
+Dès l’entrée en vigueur du décret d’application de la loi du 25 juillet 2024 visant à prévenir les ingérences étrangères en France, le 1er octobre 2025, toute personne agissant pour le compte d’un mandant étranger dans le but d’influencer une décision ou la conduite d’une politique publique doit s’inscrire sur un répertoire numérique, placé sous la gestion et le contrôle de la Haute Autorité pour la transparence de la vie publique.
+Qu’est-ce qu’une personne agissant pour le compte d’un mandant étranger ?
+Il s’agit d’une personne physique ou morale
+qui mène des actions visant à influencer les décisions publiques ou la conduite de toute politique publique élaborée, déterminée, ou conduite à l’échelle locale ou nationale ainsi que de la politique européenne ou étrangère de la France.
+pour le compte de puissances étrangères hors Union européenne — qu’il s’agisse d’un État, d’une personne morale dirigée, financée ou contrôlée par un tel État, ou encore d’un parti ou groupement politique étranger.
+Que devront-elles déclarer ?
+Les personnes enregistrées devront déclarer :
+Leur identité (dénomination, coordonnées, responsables, etc.) ;
+Les activités d’influence réalisées ;
+Les moyens mobilisés pour ces actions ;
+L’identité du mandant étranger concerné et la puissance étrangère pour laquelle l’activité est menée.
+Trois types d’activités d’influence étrangère sont visés par la loi :
+Les entrées en communication avec des responsables publics ;
+Les actions de communication à destination du public ;
+Les versements ou collectes de fonds sans contrepartie.
+Quelles seront les informations consultables ?
+Lors de leur inscription sur le répertoire, les personnes agissant pour le compte d’un mandant étranger devront fournir un ensemble d’informations précises. Celles-ci portent notamment sur l’identité de l’organisation (dénomination, coordonnées, identité des dirigeants) ainsi que sur les personnes employées pour mener les activités d’influence. Elles devront également indiquer les mandants pour le compte desquels ces actions sont menées, à savoir les puissances étrangères concernées, les entités qui sont directement ou indirectement dirigées, contrôlées ou financées pour plus de la moitié par une puissance étrangère, ainsi que les partis et groupements politiques étrangers hors Union Européenne.
+Une fois inscrites, les personnes agissant pour le compte d’un mandant étranger devront effectuer des déclarations régulières. Ainsi, chaque trimestre, les activités d’influence réalisées doivent être déclarées.
+Une fois par an, une déclaration des moyens mobilisés pour ces activités doit également être effectuée. Celle-ci comporte notamment le nombre de personnes employées dans le cadre de ces actions et le cas échéant le chiffre d’affaires généré par celles-ci pour chaque mandant. Le montant global des dépenses consacrées aux actions d’entrées en communication avec des responsables publics doit également être indiqué.
+Quelles sont les règles déontologiques applicables ?
+Les personnes physiques ou morales exerçant une activité d’influence pour le compte d’un mandant étranger sont soumises à un ensemble d’obligations déontologiques.
+Dans leurs relations avec les responsables publics, elles doivent indiquer leur identité, l’organisme pour lequel elles travaillent et les intérêts ou les entités qu’elles représentent. Elles doivent s’abstenir de proposer ou remettre tout avantage d’une valeur significative.
+Il leur est également interdit d’inciter des responsables publics à enfreindre les règles déontologiques qui leur sont applicables.
+Quel est le contrôle exercé par la Haute Autorité ?
+La Haute Autorité s’assure du respect des obligations déclaratives, notamment de la complétude et de l’exactitude des informations déclarées. Elle dispose d’un pouvoir de vérification sur pièces et sur place. Lorsqu’une personne ou entité ne s’est pas conformée à une demande de la Haute autorité, celle-ci peut prononcer une astreinte pouvant aller jusqu’à 1 000 euros par jour de retard.
+Les personnes physiques qui ne respectent pas leurs obligations s’exposent à une sanction pénale de 3 ans d’emprisonnement et de 45 000 euros d’amende. Les personnes morales s’exposent à une amende de 225 000 euros et aux peines d’exclusion des marchés publics, d’interdiction d’émission de chèques, de confiscation, d’affichage public de la peine et d’interdiction de recevoir toute aide publique pendant cinq ans ou plus.
+Partager l'article
+Partager sur Facebook
+Partager sur X (ex-Twitter)
+Partager sur Linkedin
+Copier le lien
+
+### Джерело 9: https://www.lalibre.be/international/europe/2026/08/06/larrete-dexpulsion-pris-par-la-france-contre-xenia-fedorova-est-une-persecution-politique-X5ORXYH54FC3TICJKB2BBT7P6Q/
+(текст не отримано: HTTP 410; за потреби перевір вебпошуком)
+
+### Джерело 10: https://www.lemonde.fr/politique/article/2026/12/15/xenia-fedorova-visee-par-une-enquete-pour-non-declaration-d-activites-d-influence-etrangere_6821915_823448.html
+(текст не отримано: HTTP 403; за потреби перевір вебпошуком)
+
+### Джерело 11: https://www.letemps.ch/en/world/france/appeal-by-pro-kremlin-commentator-xenia-fedorova-against-her-expulsion-rejected-by-french-courts-while-she-is-abroad
+
+LT
+Le Temps avec l’AFP
+Published on 3 August 2026 at 14:56. / Updated on 3 August 2026 at 20:40.
+3 min. read
+Share
+Read later
+The content has been automatically translated using AI. Some sections may contain errors or remain in French. This feature is currently in testing; we welcome your feedback.
+Summary in 20 seconds
+The Paris administrative tribunal rejected Xenia Fedorova's urgent application to protect a fundamental freedom, on the grounds that extreme urgency had not been demonstrated.
+The commentator, accused of relaying Russian propaganda, was already abroad on holiday and refuses to return until the expulsion is suspended.
+The case is divisive: Canal+ and Lagardère denounce an attack on freedom of expression, while the government invokes the fight against foreign interference.
+This summary may have been written with the assistance of generative AI. Learn more
+The Paris administrative tribunal on Monday rejected an urgent application to protect a fundamental freedom filed by pro-Kremlin Russian commentator Xenia Fedorova against her expulsion, on the grounds that she had failed to demonstrate "extreme urgency", but her lawyer specified that she was already abroad and did not intend to return to France unless the expulsion order was suspended.
+"My client was already abroad, on holiday, when she was informed of the measures taken against her. She only intends to return to France once the expulsion order has been suspended or annulled," said her lawyer Emmanuel Piwnica in a statement sent to AFP.
+On Monday, the administrative tribunal noted that Xenia Fedorova, who has theoretically been under house arrest since Wednesday, had cited "no need to leave the Paris area", "sought no authorisation from the police prefect" and had merely "stated, without any detail, that the reporting obligation causes her inconvenience". Consequently, "the interim relief judge ruled that the condition of extreme urgency could not be deemed satisfied".
+The commentator's lawyer expressed his "deep regret"
+Accused of being "a conduit for disinformation campaigns orchestrated by the Russian authorities" to "destabilise public order" in France, the commentator — who appears mainly on CNews, Europe 1 and in the weekly JDNews — was last week made the subject of expulsion orders and an asset freeze.
+Read also: Pro-Russian propaganda, expulsion order, frozen assets… Five things to know about Xenia Fedorova
+"To obtain a stay of execution of these decisions, Xenia Fedorova, who had the choice between the urgent application for a stay of execution (référé-suspension), conditional on demonstrating urgency, and the urgent application to protect a fundamental freedom (référé-liberté), conditional on demonstrating extreme urgency justifying measures within forty-eight hours, chose to bring the latter action," the judges noted, according to a statement from the tribunal.
+However, this procedure "could not be limited to invoking presumptions that do not apply to her situation, but had to set out the serious personal consequences of the contested decisions for her, which she does not do in her application," they continued.
+The lawyer for the 45-year-old commentator expressed his "deep regret": Xenia Fedorova "intends to challenge this decision or take any appropriate action to defend her interests," said Mr Piwnica.
+Described as an "agent of influence" in the service of Russia
+Xenia Fedorova's growing prominence in the media outlets of conservative billionaire Vincent Bolloré had raised fears of manipulation of public debate, particularly during the campaign for the 2027 presidential election.
+To justify his expulsion order, Interior Minister Laurent Nuñez had pointed in particular to "numerous statements she has made that systematically echo Kremlin propaganda on France's involvement" and on "the motives behind Russia's aggression in Ukraine".
+Foreign Minister Jean-Noël Barrot had also described her as an "agent of influence". The asset freeze is intended to prevent the commission of "further acts of interference," the Economy Ministry had explained.
+Canal+ and Lagardère denounce an attack on freedom of expression
+"My behaviour […] consists of living in France for nearly ten years in compliance with the law, paying my taxes, but also having an opinion and expressing it as part of my work as a journalist," the former head of the Russian state channel RT in France had argued on X. RT's French-language service has been banned in the European Union since March 2022 and Russia's invasion of Ukraine.
+Her current employers, Canal+ and Lagardère, for their part denounced "a particularly serious attack on freedom of expression".
+The government's decision provoked divisions on the far right: while RN MP Thomas Ménagé said "she should not remain on French soil", Le Pen-aligned MEP Thierry Mariani deplored a government decision "that will perhaps finally succeed in silencing one of the rare dissenting voices in the French press who did not repeat the authorised official narrative on the conflict in Ukraine".
+Xenia Fedorova has already been barred from entering Germany, where she previously lived. The administrative tribunal noted that the rejection of her appeal "does not preclude Ms Fedorova from applying again to the judge hearing urgent applications to protect fundamental freedoms by setting out the particular circumstances of her situation […], nor from lodging an urgent application for a stay of execution (référé-suspension)".
+Justice
+Russia
+Media
+Share
+Read later
+🇬🇧 Starter offer
+Read Le Temps in your language — first month for CHF 5.–, cancel anytime.
+Subscribe for CHF 5.–
+
+### Джерело 12: https://www.ozap.com/actu/amende-record-de-larcom-contre-cnews-la-chaine-conteste-la-sanction-et-annonce-un-recours-devant-le-conseil-detat/658454
 (текст не отримано: сторінка не віддала тексту; за потреби перевір вебпошуком)
 
-### Джерело 13: https://www.ozap.com/actu/amende-record-de-larcom-contre-cnews-la-chaine-conteste-la-sanction-et-annonce-un-recours-devant-le-conseil-detat/658454
+### Джерело 13: https://www.ozap.com/actu/la-plus-importante-amende-jamais-infligee-a-la-chaine-larcom-condamne-cnews-a-deux-amendes-records-pour-650000-euros-au-total/658452
 (текст не отримано: сторінка не віддала тексту; за потреби перевір вебпошуком)
+
+### Джерело 14: https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC
+(текст не отримано: HTTP 403; за потреби перевір вебпошуком)
+
+### Джерело 15: https://zona.media/news/2026/07/29/fedorova
+
+Новость
+29 июля 2026, 17:38
+Власти Франции постановили выслать из страны бывшую главредку RT France Ксению Федорову
+Франция высылает бывшую главредку телеканала RT France Ксению Федорову. Об этом со ссылкой на полицию страны сообщает газета Libération .
+В постановлении о депортации Федоровой говорится, что она «наносит ущерб фундаментальным интересам государства». Ее присутствие в стране французские власти оценили как «крайне серьезную и актуальную угрозу общественному порядку».
+Полиция Франции обвиняет экс-главредку RT France в «ретрансляции дезинформационных кампаний, управляемых российскими властями», цель которых — «детабилизация общественного порядка» и «подрыв доверия граждан к институтам».
+Телеканал RT France прекратил вещание в начале 2023 года после введения европейских санкций. Федорова продолжила жить во Франции и вскоре устроилась работать на французский консервативный телеканал CNews .
+Связаться с редакцией
+Связаться с редакцией
+
+### Джерело 16: https://zona.media/news/2026/12/16/fedorova
+
+Новость
+16 декабря 2026, 17:06
+Франция начала расследование против экс‑главы RT France Ксении Федоровой
+Парижская прокуратура начала предварительное расследование в отношении Ксении Федоровой — бывшей руководительнице RT France, которую подозревают в том, что она не внесла себя в реестр иностранного влияния.
+Об этом пишет Le Monde . Газета также приводит позицию адвоката Федоровой: она считает, что не действовала в интересах иностранцев.
+Федорова руководила RT France до закрытия телеканала в 2023 году, впоследствии она стала регулярно комментировать новости в эфире канала CNews — за выпуски с ней, как отмечает RFI , медиарегулятор оштрафовала канал на 650 тысяч евро — их сочли российской пропагандой.
+Летом Франция решила выдворить Федорову, а в сентябре она попала под санкции Евросоюза.
+Как пишет RFI , с октября 2025 года во Франции действует закон, по которому люди и компании, действующие в интересах других стран не из Евросоюза, обязаны самостоятельно вписывать себя в соответствующий реестр и ежеквартально отчитываться о своей работе.
+По данным Le Monde , сейчас ведется 17 юридических процедур, связанных с непредоставлением отчетов.
+Связаться с редакцией
+Связаться с редакцией
