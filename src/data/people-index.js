@@ -7931,6 +7931,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olesia-koval",
+    "tag": "Олеся Коваль",
+    "aliases": [],
+    "name": {
+      "uk": "Олеся Коваль",
+      "en": "Olesia Koval"
+    },
+    "role": {
+      "uk": "керівниця програми «Прозорі міста» Transparency International Ukraine",
+      "en": "Head of the Transparent Cities programme at Transparency International Ukraine"
+    },
+    "summary": {
+      "uk": "Журналістка й редакторка за освітою, колишня очільниця комунікаційного відділу Transparency International Ukraine. З березня 2024 року керує програмою «Прозорі міста», яка оцінює відкритість і підзвітність українських міст.",
+      "en": "A journalist and editor by training and former head of communications at Transparency International Ukraine. Since March 2024 she has led the Transparent Cities programme, which assesses the openness and accountability of Ukrainian cities."
+    }
+  },
+  {
     "slug": "olivier-robichaud",
     "tag": "Олів'є Робішо",
     "aliases": [],
