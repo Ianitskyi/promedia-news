@@ -1630,6 +1630,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jinghan-wang",
+    "tag": "Ван Цзінхань",
+    "aliases": [],
+    "name": {
+      "uk": "Ван Цзінхань",
+      "en": "Jinghan Wang"
+    },
+    "role": {
+      "uk": "дослідження медіа й комунікації; Школа гуманітарних наук Центрального південного університету (Чанша, Китай)",
+      "en": "media and communication research; School of Humanities, Central South University (Changsha, China)"
+    },
+    "summary": {
+      "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: Школа гуманітарних наук Центрального південного університету (Чанша, Китай).",
+      "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: School of Humanities, Central South University (Changsha, China)."
+    }
+  },
+  {
     "slug": "vasylysa-stepanenko",
     "tag": "Василиса Степаненко",
     "aliases": [],
@@ -10360,6 +10377,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "haofan-wu",
+    "tag": "У Хаофань",
+    "aliases": [],
+    "name": {
+      "uk": "У Хаофань",
+      "en": "Haofan Wu"
+    },
+    "role": {
+      "uk": "дослідження медіа й комунікації; Школа журналістики Комунікаційного університету Китаю (Пекін)",
+      "en": "media and communication research; School of Journalism, Communication University of China (Beijing)"
+    },
+    "summary": {
+      "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: Школа журналістики Комунікаційного університету Китаю (Пекін).",
+      "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: School of Journalism, Communication University of China (Beijing)."
+    }
+  },
+  {
     "slug": "ulrike-langer",
     "tag": "Ульріке Лангер",
     "aliases": [],
@@ -10790,6 +10824,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Австралійський журналіст TMZ, який з 2026 року разом із Джейкобом Вассерманом веде вашингтонське бюро таблоїду.",
       "en": "Australian TMZ journalist who since 2026 has run the tabloid's Washington bureau with Jacob Wasserman."
+    }
+  },
+  {
+    "slug": "jiang-shao",
+    "tag": "Шао Цзян",
+    "aliases": [],
+    "name": {
+      "uk": "Шао Цзян",
+      "en": "Jiang Shao"
+    },
+    "role": {
+      "uk": "дослідження медіа й комунікації; кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету",
+      "en": "media and communication research; Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University"
+    },
+    "summary": {
+      "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету.",
+      "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University."
     }
   },
   {
