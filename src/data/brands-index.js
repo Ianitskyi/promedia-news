@@ -1870,8 +1870,8 @@ export const BRANDS = [
       "en": "Ukrainian Telegram channel"
     },
     "summary": {
-      "uk": "Популярний анонімний український телеграм-канал.",
-      "en": "Popular anonymous Ukrainian Telegram channel."
+      "uk": "Популярний український телеграм-канал, зареєстрований у Нацраді як онлайн-медіа «Труха Україна».",
+      "en": "Popular Ukrainian Telegram channel, registered with the National Council as the online media outlet Trukha Ukraina."
     }
   },
   {
