@@ -42,5 +42,8 @@
       "url": "https://www.rbc.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-6a8f9326c91586"
+  ],
+  "updated": "2026-12-18"
 }

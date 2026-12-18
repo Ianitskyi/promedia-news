@@ -32,7 +32,10 @@
       "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
     }
   ],
-  "updated": "2026-12-15",
+  "atlas": [
+    "atlas-368b3318bdf237"
+  ],
+  "updated": "2026-12-18",
   "match": [
     "«Бульвар Гордона»",
     "«Бульвару Гордона»",

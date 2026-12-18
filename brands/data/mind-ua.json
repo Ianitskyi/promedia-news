@@ -33,5 +33,8 @@
       "url": "https://mind.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-7b6728bf2d7dd6"
+  ],
+  "updated": "2026-12-18"
 }

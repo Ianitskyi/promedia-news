@@ -47,5 +47,8 @@
       "url": "https://hromadske.radio"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-8fe93248e76aa9"
+  ],
+  "updated": "2026-12-18"
 }

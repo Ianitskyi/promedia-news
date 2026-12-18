@@ -46,5 +46,8 @@
       "url": "https://www.kyivpost.com"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-7ee5edcf51919e"
+  ],
+  "updated": "2026-12-18"
 }

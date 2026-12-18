@@ -71,7 +71,10 @@
       "url": "https://imi.org.ua/wp-content/uploads/2025/10/imi-annual-report-2024.pdf"
     }
   ],
-  "updated": "2026-12-15",
+  "atlas": [
+    "atlas-7a02c509e41980"
+  ],
+  "updated": "2026-12-18",
   "logo": {
     "src": "https://brands.promedia.report/logos/imi.png",
     "sourceName": "Інститут масової інформації",

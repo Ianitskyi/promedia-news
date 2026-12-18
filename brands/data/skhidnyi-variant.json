@@ -63,5 +63,8 @@
       "url": "https://v-variant.com.ua/"
     }
   ],
-  "updated": "2026-12-17"
+  "atlas": [
+    "atlas-783e57bba84abb"
+  ],
+  "updated": "2026-12-18"
 }

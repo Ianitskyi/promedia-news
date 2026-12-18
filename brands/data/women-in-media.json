@@ -41,5 +41,8 @@
     "url": "https://wim.org.ua"
   },
   "logoFromSite": true,
-  "updated": "2026-12-15"
+  "atlas": [
+    "atlas-0284e2f744dde4"
+  ],
+  "updated": "2026-12-18"
 }
