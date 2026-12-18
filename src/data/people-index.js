@@ -1701,6 +1701,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vincent-bollore",
+    "tag": "Венсан Болоре",
+    "aliases": [
+      "Венсан Боллоре",
+      "Vincent Bollore"
+    ],
+    "name": {
+      "uk": "Венсан Болоре",
+      "en": "Vincent Bolloré"
+    },
+    "role": {
+      "uk": "французький мільярдер, власник медіагрупи (CNews, Europe 1, Fayard)",
+      "en": "French billionaire controlling a media group (CNews, Europe 1, Fayard)"
+    },
+    "summary": {
+      "uk": "Консервативний французький мільярдер, який контролює групу Canal+ з телеканалом CNews, а також Europe 1 і видавництво Fayard.",
+      "en": "Conservative French billionaire who controls the Canal+ group, including CNews, as well as Europe 1 and the Fayard publishing house."
+    }
+  },
+  {
     "slug": "viktor-baiov",
     "tag": "Віктор Байов",
     "aliases": [],
@@ -5207,6 +5227,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолював «Репортерів без кордонів» з 2012 року до смерті в червні 2024 року.",
       "en": "Led Reporters Without Borders from 2012 until his death in June 2024."
+    }
+  },
+  {
+    "slug": "xenia-fedorova",
+    "tag": "Ксенія Федорова",
+    "aliases": [
+      "Ксенія Фьодорова",
+      "Ксения Федорова",
+      "Ksenia Fedorova"
+    ],
+    "name": {
+      "uk": "Ксенія Федорова",
+      "en": "Xenia Fedorova"
+    },
+    "role": {
+      "uk": "російська пропагандистка, колишня очільниця RT France",
+      "en": "Russian propagandist, former head of RT France"
+    },
+    "summary": {
+      "uk": "Російська пропагандистка, у 2017–2022 роках президентка RT France. Президент Франції Емманюель Макрон казав, що вона служить російській державній пропаганді; 2026 року Франція наказала вислати її, а ЄС запровадив проти неї санкції за маніпулювання інформацією.",
+      "en": "Russian propagandist, president of RT France in 2017–2022. French President Emmanuel Macron said she serves Russian state propaganda; in 2026 France ordered her expulsion and the EU sanctioned her for information manipulation."
     }
   },
   {
@@ -9057,6 +9098,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Міністерка у справах судів і правових послуг Великої Британії. 27 листопада 2026 року від імені уряду підтримала законопроєкт проти SLAPP-позовів.",
       "en": "UK Minister for Courts and Legal Services. On 27 November 2026 she backed the anti-SLAPP bill on behalf of the government."
+    }
+  },
+  {
+    "slug": "sacha-houlie",
+    "tag": "Саша Ульє",
+    "aliases": [
+      "Саша Улье"
+    ],
+    "name": {
+      "uk": "Саша Ульє",
+      "en": "Sacha Houlié"
+    },
+    "role": {
+      "uk": "депутат Національних зборів Франції, співавтор закону про запобігання іноземному втручанню",
+      "en": "Member of the French National Assembly, co-author of the law on preventing foreign interference"
+    },
+    "summary": {
+      "uk": "Французький депутат від партії Place publique, співавтор закону 2024 року про реєстр іноземного впливу.",
+      "en": "French MP from Place publique, co-author of the 2024 law that created the foreign influence register."
     }
   },
   {
