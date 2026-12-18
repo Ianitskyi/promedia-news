@@ -61,4 +61,6 @@
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
+  <url><loc>https://about.promedia.report/reports/</loc></url>
+  <url><loc>https://about.promedia.report/reports/2026/</loc></url>
 </urlset>

@@ -136,6 +136,7 @@ T = [
      "Teşkilâtnıñ leyhalarını idare etüv içün mesuliyet taşıy. Qırımdan filolog, regional neşirlerde çalıştı, 2012–2014 senelerinde Aqyar şeer şurasınıñ matbuat hızmetine reberlik etti. Qırım Rusiye tarafından işğal etilgen soñ Odesağa köçti, kopirayting ve SMM ile oğraştı, «Altın Mangust» halqara sport mukâfatını koordinatsiya etti. 2019 senesinden berli Mykolaivde yaşay."),
     ("Софія Завтонова", "Sofiia Zavtonova", "Sofiia Zavtonova"),
     ("Управління проєктами", "Project management", "Leyhalarnı idare etüv"),
+    ("Звіти", "Reports", "Raporlar"),
 ]
 
 # German, in the same order as T (26.11.2026). Machine-assisted translation, matched to the English column.
@@ -213,6 +214,7 @@ DE = [
     'Verantwortlich für das Projektmanagement der Organisation. Philologin von der Krim, arbeitete für regionale Medien und leitete von 2012 bis 2014 die Pressestelle des Stadtrats von Sewastopol. Nach der Besetzung der Krim durch Russland zog sie nach Odesa, arbeitete als Texterin und im Social-Media-Bereich und koordinierte den internationalen Sportpreis „Goldener Mungo“ (Zolotyi Mangust). Seit 2019 lebt sie in Mykolajiw.',
     'Sofiia Zavtonova',
     'Projektmanagement',
+    'Berichte',
 ]
 
 # Polish, in the same order as T (29.11.2026). Polish rules: CLAUDE_CODE_NEWS_EDITING.md, «Польська версія»
@@ -291,6 +293,7 @@ PL = [
     'Odpowiada za zarządzanie projektami organizacji. Filolożka z Krymu, pracowała w mediach regionalnych, a w latach 2012–2014 kierowała biurem prasowym Rady Miejskiej Sewastopola. Po okupacji Krymu przez Rosję przeniosła się do Odessy, zajmowała się copywritingiem i mediami społecznościowymi, koordynowała międzynarodową nagrodę sportową „Złota Mangusta” (Zolotyi Mangust). Od 2019 roku mieszka w Mikołajowie.',
     'Sofiia Zavtonova',
     'Zarządzanie projektami',
+    'Raporty',
 ]
 
 # French, in the same order as T (30.11.2026). Rules: CLAUDE_CODE_NEWS_EDITING.md, «Французька версія»
@@ -369,6 +372,7 @@ FR = [
     'Responsable de la gestion des projets de l’organisation. Philologue originaire de Crimée, elle a travaillé pour des médias régionaux puis dirigé de 2012 à 2014 le service de presse du conseil municipal de Sébastopol. Après l’occupation de la Crimée par la Russie, elle s’est installée à Odessa, a travaillé dans la rédaction et les réseaux sociaux et coordonné le prix sportif international «\xa0Mangouste d’or\xa0» (Zolotyi Mangust). Elle vit à Mykolaïv depuis 2019.',
     'Sofiia Zavtonova',
     'Gestion de projets',
+    'Rapports',
 ]
 
 assert len(DE) == len(T), (len(DE), len(T))
