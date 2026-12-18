@@ -21,6 +21,7 @@ import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/l
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
 import {proofErrors} from './lib/proofGates.mjs';
 import {reviewsNeeded} from './lib/review-gate.mjs';
+import {GAP_MIN, nextSlot, kyivIso} from './schedule-check.mjs';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
 const PEOPLE_DIR = join(process.cwd(), 'people', 'data');
@@ -351,6 +352,26 @@ for (const {name} of d1("SELECT name FROM editorial_data_fixes WHERE name LIKE '
   SRC_MARKS.get(slug).add(hash);
 }
 const srcBaseline = [];
+// Зайняті вікна розкладу (18.12.2026): заплановане (scheduled_publications, done = 0) і опубліковане
+// за останні 2 години. Читаємо з D1 один раз за запуск і доповнюємо тим, що поставили в цьому запуску.
+let occupied = null;
+function occupiedTimes() {
+  if (occupied) return occupied;
+  d1(SCHEDULE_TABLE_SQL);
+  const since = Date.now() - 2 * 3600000;
+  occupied = [
+    ...d1('SELECT slug, publish_at AS at FROM scheduled_publications WHERE done = 0'),
+    ...d1("SELECT slug, published_at AS at FROM articles WHERE status = 'published' AND deleted_at IS NULL ORDER BY published_at DESC LIMIT 40"),
+  ].map(r => ({slug: r.slug, t: Date.parse(r.at)})).filter(x => Number.isFinite(x.t) && x.t >= since);
+  return occupied;
+}
+// Перенесення, зроблені скриптом: "schedule_shift|<slug>|<publishAt з JSON>|<фактичний час UTC>".
+const SHIFT_PREFIX = 'schedule_shift|';
+const SHIFTS = new Map();
+for (const {name} of d1(`SELECT name FROM editorial_data_fixes WHERE name LIKE '${SHIFT_PREFIX}%' ORDER BY rowid`)) {
+  const [, slug, orig, to] = name.split('|');
+  SHIFTS.set(`${slug}|${orig}`, to);
+}
 const staleEdits = [];
 async function srcHash(raw) { try { return (await approvalFingerprints(raw)).exact; } catch { return ''; } }
 const markSrc = async (slug, raw) => {
@@ -451,6 +472,7 @@ applyRelatedMedia(true);
 for (const f of files) {
   // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
   // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
+  let pendingShift = null;
   try {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
   if (!a.slug || !a.title || !a.bodyMd) throw Error('Missing slug/title/bodyMd in ' + f);
@@ -516,6 +538,35 @@ for (const f of files) {
       scheduledFor = deferTo.toISOString();
       console.log(`${a.slug}: нічні години (00:00–07:00 за Києвом) — публікацію перенесено на ${scheduledFor}.`);
     }
+  }
+  // Пауза між матеріалами (рішення Андрія Яніцького 14.12.2026; замок у скрипті — 18.12.2026).
+  // Випадок 18.12: дві сесії паралельно поставили CPJ і AfD на 11:00, обидві вийшли одночасно.
+  // Нова публікація, ближча ніж за годину до вже запланованої чи опублікованої, переїжджає в найближче
+  // вільне вікно (07:00–23:59). Уже заплановане не зсуваємо: переїжджає той, хто прийшов пізніше.
+  // Виняток — "urgent": true, лише з прямими словами Андрія в "approvedBy.urgentQuote".
+  if (isNew && a.urgent && !String(a.approvedBy?.urgentQuote || '').trim()) {
+    console.log(`::error::${a.slug}: не опубліковано — "urgent": true без "approvedBy.urgentQuote" (прямі слова Андрія Яніцького про негайну публікацію).`);
+    gateFailures.push(a.slug);
+    continue;
+  }
+  if (isNew && !a.urgent) {
+    const when = scheduledFor ? Date.parse(scheduledFor) : Date.now();
+    const busy = occupiedTimes().filter(x => x.slug !== a.slug);
+    const near = busy.find(x => Math.abs(x.t - when) < GAP_MIN * 60000);
+    if (near) {
+      const free = nextSlot(busy, when);
+      if (!free) throw Error(`no free slot after ${new Date(when).toISOString()}`);
+      scheduledFor = new Date(free).toISOString();
+      console.log(`::notice::${a.slug}: ближче ніж за ${GAP_MIN} хв до «${near.slug}» — публікацію перенесено на ${kyivIso(free)}.`);
+    }
+  }
+  if (isNew && scheduledFor && a.publishAt && Date.parse(scheduledFor) !== Date.parse(a.publishAt)) {
+    pendingShift = `${SHIFT_PREFIX}${a.slug}|${a.publishAt}|${scheduledFor}`;
+  }
+  if (!isNew && scheduledFor && a.publishAt) {
+    // Перенесене скриптом (ніч або пауза) не повертаємо на час із JSON на наступних запусках.
+    const shifted = SHIFTS.get(`${a.slug}|${a.publishAt}`);
+    if (shifted) scheduledFor = shifted;
   }
   if (isNew && APPROVAL_EXEMPT.has(f)) {
     const gateError = reviewGate(a, f);
@@ -715,6 +766,9 @@ for (const f of files) {
   if (!row || row.status !== (scheduledFor ? 'draft' : 'published')) throw Error('Insert not verified for ' + a.slug);
   markApprovalApplied(a, approvedFp);
   await markSrc(a.slug, raw);
+  if (pendingShift) d1(`INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(pendingShift)})`);
+  if (scheduledFor) occupied?.push({slug: a.slug, t: Date.parse(scheduledFor)});
+  else occupied?.push({slug: a.slug, t: Date.now()});
   console.log(scheduledFor
     ? `Scheduled ${a.slug} (id ${row.id}): hidden draft, the site publishes it at ${scheduledFor}.`
     : `Published ${a.slug} (id ${row.id}).`);

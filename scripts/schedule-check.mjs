@@ -39,7 +39,7 @@ export function loadItems(dir) {
     try {
       const a = JSON.parse(readFileSync(join(dir, f), "utf8"));
       const t = Date.parse(a.publishAt || "");
-      return Number.isFinite(t) ? [{ file: f, slug: a.slug, t, urgent: Boolean(a.urgent), big: isBig(a) }] : [];
+      return Number.isFinite(t) ? [{ file: f, slug: a.slug, t, urgent: Boolean(a.urgent && String(a.approvedBy?.urgentQuote || "").trim()), big: isBig(a) }] : [];
     } catch { return []; }
   }).sort((x, y) => x.t - y.t);
 }
@@ -51,7 +51,8 @@ export function conflicts(items, now = Date.now()) {
     const k = kyivParts(i.t);
     if (k.hour < 7 && !i.urgent) out.push({ kind: "night", slug: i.slug, at: kyivIso(i.t), message: `вночі без "urgent": true — скрипт перенесе на 07:00` });
     const near = items.find(j => j !== i && Math.abs(j.t - i.t) < GAP_MIN * 60000 && (j.t < i.t || (j.t === i.t && j.slug < i.slug)));
-    if (near) out.push({ kind: "gap", slug: i.slug, at: kyivIso(i.t), message: `ближче ніж за ${GAP_MIN} хв до «${near.slug}» (${kyivIso(near.t)})` });
+    // "urgent": true з прямими словами Андрія — пауза не діє (рішення 18.12.2026).
+    if (near && !i.urgent && !near.urgent) out.push({ kind: "gap", slug: i.slug, at: kyivIso(i.t), message: `ближче ніж за ${GAP_MIN} хв до «${near.slug}» (${kyivIso(near.t)})` });
   }
   const bigByDay = {};
   for (const i of items.filter(i => i.big)) (bigByDay[kyivParts(i.t).day] ||= []).push(i);
@@ -86,7 +87,14 @@ function main() {
     console.log(t ? kyivIso(t) : "вільного вікна в найближчі 60 днів немає");
     return;
   }
-  const list = conflicts(items);
+  // --files a.json b.json — лише конфлікти, де бере участь хоч один із цих файлів (крок у воркфлоу:
+  // файли, змінені пушем; старі конфлікти, які скрипт публікації вже розвів, не повторюємо щоразу).
+  const fi = args.indexOf("--files");
+  const only = fi >= 0 ? new Set(args.slice(fi + 1).map(x => x.split("/").pop())) : null;
+  const bySlug = new Map(items.map(i => [i.slug, i.file]));
+  let list = conflicts(items);
+  if (only) list = list.filter(c => c.slug.split(", ").some(s => only.has(bySlug.get(s))) ||
+    (c.kind === "gap" && [...only].some(f => c.message.includes(`«${items.find(i => i.file === f)?.slug}»`))));
   if (!list.length) { console.log("Розклад без конфліктів."); return; }
   const gh = process.env.GITHUB_ACTIONS ? "::warning::" : "⚠️ ";
   for (const c of list) console.log(`${gh}${c.at} ${c.slug}: ${c.message}`);

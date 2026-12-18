@@ -33,6 +33,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Конфлікти розкладу (16.12.2026; обов'язкова з 18.12.2026, рішення Андрія Яніцького): пауза < 1 год,
+  # ніч без "urgent", два великі матеріали за день — серед файлів, змінених цим пушем. Окрема задача:
+  # запуск стає червоним (і приходить сповіщення), але публікацію інших новин не зупиняє. Новий матеріал
+  # із конфліктом скрипт публікації сам переносить у найближче вільне вікно.
+  schedule-check:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Check schedule
+        run: |
+          before="${{ github.event.before }}"
+          if git cat-file -e "$before^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only --diff-filter=AM "$before" "${{ github.sha }}" -- 'content/articles/*.json')
+            if [ -z "$files" ]; then echo "Матеріали в цьому пуші не змінювалися."; exit 0; fi
+            node scripts/schedule-check.mjs --files $files
+          else
+            node scripts/schedule-check.mjs
+          fi
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -73,12 +95,6 @@ jobs:
             echo "Approved and not yet published: $ready"
             if [ "$ready" -gt 0 ]; then echo "run=true" >> "$GITHUB_OUTPUT"; fi
           fi
-      # Конфлікти розкладу (16.12.2026): пауза < 1 год, ніч без "urgent", два великі матеріали за день.
-      # Лише попередження в журналі запуску; публікацію не зупиняє.
-      - if: github.event_name != 'schedule'
-        name: Check schedule
-        continue-on-error: true
-        run: node scripts/schedule-check.mjs
       - if: steps.due.outputs.run == 'true'
         uses: actions/setup-node@v4
         with:
