@@ -9090,11 +9090,11 @@ export const PEOPLE = [
       "en": "Sarah Lester"
     },
     "role": {
-      "uk": "головна редакторка британської газети Manchester Evening News",
+      "uk": "редакторка британської газети Manchester Evening News",
       "en": "editor of the British newspaper Manchester Evening News"
     },
     "summary": {
-      "uk": "Головна редакторка Manchester Evening News; запустила першу в групі Reach платну передплату.",
+      "uk": "Редакторка Manchester Evening News; запустила першу в групі Reach платну передплату.",
       "en": "Editor of the Manchester Evening News; launched the first paywall among Reach titles."
     }
   },
