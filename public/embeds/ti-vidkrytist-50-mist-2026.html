@@ -103,9 +103,10 @@ btn.addEventListener("click",function(){
   open=!open;tip.style.opacity=0;
   Array.prototype.forEach.call(chart.children,function(r,i){if(i>=SHOW){r.classList.toggle("hidden",!open);if(open){r.classList.add("reveal")}}});
   label();post();
+  if(!open){try{parent.postMessage({pmEmbedHeight:document.documentElement.scrollHeight},location.origin)}catch(e){}}
 });
 label();
-var wrap=document.querySelector(".wrap");function post(){var h=Math.ceil(wrap.getBoundingClientRect().height)+2;try{parent.postMessage({pmEmbedHeight:h},location.origin)}catch(e){}}if(window.ResizeObserver)new ResizeObserver(post).observe(wrap);
+function post(){var h=document.documentElement.scrollHeight;try{parent.postMessage({pmEmbedHeight:h},location.origin)}catch(e){}}
 window.addEventListener("load",post);window.addEventListener("resize",post);
 if(document.fonts&&document.fonts.ready)document.fonts.ready.then(post);
 post();

@@ -1,4 +1,4 @@
-# Джерела: «Відкритість 50 міських рад» (ti-vidkrytist-50-mist-uk.png, -en.png)
+# Джерела: «Відкритість 50 міських рад» (інтерактивна вставка public/embeds/ti-vidkrytist-50-mist-2026.html (UK, ?lang=en — EN); статичні ti-vidkrytist-50-mist-uk.png, -en.png — запасні)
 
 Намальовано 18.12.2026, Claude (Anthropic). Скрипт: `docs/infographic-sources/ti-vidkrytist-charts.py`.
 
