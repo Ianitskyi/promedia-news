@@ -251,26 +251,6 @@ export const BRANDS = [
     }
   },
   {
-    "slug": "belvpo",
-    "tag": "БелВПО",
-    "aliases": [],
-    "group": "intl",
-    "kind": "online",
-    "country": "Білорусь",
-    "name": {
-      "uk": "БелВПО",
-      "en": "BelVPO"
-    },
-    "type": {
-      "uk": "білоруський телеграм-канал",
-      "en": "Belarusian Telegram channel"
-    },
-    "summary": {
-      "uk": "Білоруський телеграм-канал (@Belarus_VPO), який «Інтерньюз-Україна» віднесла до підсилювачів FIMI.",
-      "en": "Belarusian Telegram channel (@Belarus_VPO) that Internews Ukraine classed as a FIMI amplifier."
-    }
-  },
-  {
     "slug": "belsat",
     "tag": "Белсат",
     "aliases": [
@@ -1562,26 +1542,6 @@ export const BRANDS = [
     }
   },
   {
-    "slug": "rezident",
-    "tag": "Резидент",
-    "aliases": [],
-    "group": "ua",
-    "kind": "online",
-    "country": "Україна",
-    "name": {
-      "uk": "Резидент",
-      "en": "Rezident"
-    },
-    "type": {
-      "uk": "український телеграм-канал",
-      "en": "Ukrainian Telegram channel"
-    },
-    "summary": {
-      "uk": "Український телеграм-канал; «Інтерньюз-Україна» включила його до вибірки дослідження FIMI в українському Telegram.",
-      "en": "Ukrainian Telegram channel included by Internews Ukraine in its study of FIMI in Ukrainian Telegram."
-    }
-  },
-  {
     "slug": "reporters-without-borders",
     "tag": "Репортери без кордонів",
     "aliases": [
@@ -1710,26 +1670,6 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське аналітичне медіа, яке стежить за виконанням обіцянок політиків.",
       "en": "Ukrainian analytical outlet tracking politicians' promises."
-    }
-  },
-  {
-    "slug": "spletnitsa",
-    "tag": "Сплетница",
-    "aliases": [],
-    "group": "ua",
-    "kind": "online",
-    "country": "Україна",
-    "name": {
-      "uk": "Сплетница",
-      "en": "Spletnitsa"
-    },
-    "type": {
-      "uk": "український телеграм-канал",
-      "en": "Ukrainian Telegram channel"
-    },
-    "summary": {
-      "uk": "Український телеграм-канал; «Інтерньюз-Україна» включила його до вибірки дослідження FIMI в українському Telegram.",
-      "en": "Ukrainian Telegram channel included by Internews Ukraine in its study of FIMI in Ukrainian Telegram."
     }
   },
   {
@@ -1972,28 +1912,6 @@ export const BRANDS = [
     "summary": {
       "uk": "YouTube-проєкт журналістки Марічки Довбенко, у якому гості дають інтерв'ю в ліжку.",
       "en": "Journalist Marichka Dovbenko's YouTube show in which guests give interviews in bed."
-    }
-  },
-  {
-    "slug": "ukraina-bez-variantov",
-    "tag": "Украина без вариантов",
-    "aliases": [
-      "Україна без варіантів"
-    ],
-    "group": "intl",
-    "kind": "online",
-    "country": "Росія",
-    "name": {
-      "uk": "Украина без вариантов",
-      "en": "Ukraina bez variantov"
-    },
-    "type": {
-      "uk": "російський телеграм-канал",
-      "en": "Russian Telegram channel"
-    },
-    "summary": {
-      "uk": "Російський телеграм-канал, який дослідники CheckFirst і Reset Tech пов'язали з мережею прокремлівських інформаційних маніпуляцій.",
-      "en": "Russian Telegram channel that researchers at CheckFirst and Reset Tech linked to a network of pro-Kremlin information manipulation."
     }
   },
   {
