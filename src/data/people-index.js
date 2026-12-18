@@ -9082,6 +9082,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sarah-lester",
+    "tag": "Сара Лестер",
+    "aliases": [],
+    "name": {
+      "uk": "Сара Лестер",
+      "en": "Sarah Lester"
+    },
+    "role": {
+      "uk": "редакторка британської газети Manchester Evening News",
+      "en": "editor of the British newspaper Manchester Evening News"
+    },
+    "summary": {
+      "uk": "Редакторка Manchester Evening News; запустила першу в групі Reach платну передплату.",
+      "en": "Editor of the Manchester Evening News; launched the first paywall among Reach titles."
+    }
+  },
+  {
     "slug": "sarah-sackman",
     "tag": "Сара Сакман",
     "aliases": [

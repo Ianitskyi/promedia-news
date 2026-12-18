@@ -3738,6 +3738,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "europe-1",
+    "tag": "Europe 1",
+    "aliases": [
+      "Європа 1"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Франція",
+    "name": {
+      "uk": "Europe 1",
+      "en": "Europe 1"
+    },
+    "type": {
+      "uk": "французька приватна радіостанція",
+      "en": "French private radio station"
+    },
+    "summary": {
+      "uk": "Французька приватна загальнонаціональна радіостанція групи Lagardère, яку контролює мільярдер Венсан Болоре.",
+      "en": "French private national radio station of the Lagardère group, controlled by billionaire Vincent Bolloré."
+    }
+  },
+  {
     "slug": "everyday",
     "tag": "EveryDay",
     "aliases": [],
@@ -5106,6 +5128,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "manchester-evening-news",
+    "tag": "Manchester Evening News",
+    "aliases": [
+      "MEN"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Manchester Evening News",
+      "en": "Manchester Evening News"
+    },
+    "type": {
+      "uk": "британська регіональна газета",
+      "en": "British regional newspaper"
+    },
+    "summary": {
+      "uk": "Регіональна газета Великого Манчестера, заснована 1868 року; належить видавцеві Reach.",
+      "en": "Regional newspaper for Greater Manchester, founded in 1868; owned by the publisher Reach."
+    }
+  },
+  {
     "slug": "media-development-foundation",
     "tag": "Media Development Foundation",
     "aliases": [
@@ -6323,7 +6367,8 @@ export const BRANDS = [
     "tag": "RT",
     "aliases": [
       "Russia Today",
-      "Раша Тудей"
+      "Раша Тудей",
+      "RT France"
     ],
     "group": "intl",
     "kind": "tv",
