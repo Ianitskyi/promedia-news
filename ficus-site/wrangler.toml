@@ -1,0 +1,26 @@
+# Гра «Редакційний фікус» / Newsroom Ficus (ficus.promedia.report) — тамагочі: фікус треба поливати щодня 7 днів поспіль.
+# Статичні файли лежать у ficus-site/public і роздаються як є; воркер обслуговує лише /api/*.
+# Кожен фікус зберігається в окремому Durable Object (SQLite), тож посилання на фікус працює з будь-якого пристрою,
+# і його можна надіслати другові, щоб той полив. Реєстрації немає: посилання і є ключем.
+# Субдомен ficus.promedia.report прив'язується автоматично під час розгортання (custom domain, як у tarot-site/).
+# Резервна адреса: promedia-ficus.a-ianitskyi.workers.dev.
+name = "promedia-ficus"
+main = "worker.js"
+compatibility_date = "2026-12-01"
+workers_dev = true
+routes = [{ pattern = "ficus.promedia.report", custom_domain = true }]
+
+[assets]
+directory = "./public"
+binding = "ASSETS"
+html_handling = "auto-trailing-slash"
+not_found_handling = "404-page"
+run_worker_first = ["/api/*"]
+
+[[durable_objects.bindings]]
+name = "FICUS"
+class_name = "Ficus"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["Ficus"]
