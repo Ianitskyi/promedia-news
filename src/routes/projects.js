@@ -119,6 +119,12 @@ export async function handleProjectsPublicRoute(request, env, url) {
   const path = pathMatch ? (url.pathname.replace(/^\/(en|crh|de|pl|fr)/, "") || "/") : url.pathname;
   const db = env.DB;
 
+  // Японська є лише в Новинах (19.12.2026): /ja/… на сайті проєктів — 302 на англійську версію,
+  // а не японська стрічка новин, яку інакше віддав би спільний маршрут.
+  if (isProjectsHost && /^\/ja(?=\/|$)/.test(url.pathname)) {
+    return Response.redirect(`${url.origin}/en${url.pathname.slice(3) || "/"}${url.search}`, 302);
+  }
+
   if (url.pathname === "/api/projects" && request.method === "OPTIONS") return corsJson({}, 204);
 
   if (url.pathname === "/api/projects" && request.method === "GET") {
