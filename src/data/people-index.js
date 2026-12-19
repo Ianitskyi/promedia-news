@@ -10391,6 +10391,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tetiana-zhuk",
+    "tag": "Тетяна Жук",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Жук",
+      "en": "Tetiana Zhuk"
+    },
+    "role": {
+      "uk": "бренд-менеджерка «Східного Варіанта»",
+      "en": "Brand manager at Skhidnyi Variant"
+    },
+    "summary": {
+      "uk": "Бренд-менеджерка онлайн-медіа «Східний Варіант»; у 2025–2026 роках відповідала за операційну роботу й розвиток його онлайн-магазину.",
+      "en": "Brand manager at the online outlet Skhidnyi Variant; in 2025–2026 she was responsible for the operations and development of its online shop."
+    }
+  },
+  {
     "slug": "tetiana-ivanova",
     "tag": "Тетяна Іванова",
     "aliases": [],
