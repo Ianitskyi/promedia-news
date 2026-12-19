@@ -6930,6 +6930,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nadiia-sorokolit",
+    "tag": "Надія Сороколіт",
+    "aliases": [],
+    "name": {
+      "uk": "Надія Сороколіт",
+      "en": "Nadiia Sorokolit"
+    },
+    "role": {
+      "uk": "операційна директорка «Кордон.Медіа»",
+      "en": "Chief operating officer of Kordon.Media"
+    },
+    "summary": {
+      "uk": "Операційна директорка сумського «Кордон.Медіа», з ініціативи якої 2024 року запустили спільноту «Друзі Кордону».",
+      "en": "COO of Sumy-based Kordon.Media; the Friends of Kordon community was launched in 2024 on her initiative."
+    }
+  },
+  {
     "slug": "nadia-kelm",
     "tag": "Надя Кельм",
     "aliases": [],
@@ -7666,6 +7683,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній генеральний прокурор Молдови, кандидат у президенти 2024 року. У листопаді 2026 року як незалежний кандидат виграв вибори глави Гагаузії.",
       "en": "Former prosecutor general of Moldova and 2024 presidential candidate. In November 2026 he won the election for head of Gagauzia as an independent."
+    }
+  },
+  {
+    "slug": "oleksandr-fesenko",
+    "tag": "Олександр Фесенко",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Фесенко",
+      "en": "Oleksandr Fesenko"
+    },
+    "role": {
+      "uk": "воєнкор і аналітик «Кордон.Медіа»",
+      "en": "War correspondent and analyst at Kordon.Media"
+    },
+    "summary": {
+      "uk": "Воєнний кореспондент і аналітик сумського «Кордон.Медіа», пише щоденні огляди ситуації на фронті Сумщини.",
+      "en": "War correspondent and analyst at Sumy-based Kordon.Media, writing regular updates on the front line in Sumy region."
     }
   },
   {

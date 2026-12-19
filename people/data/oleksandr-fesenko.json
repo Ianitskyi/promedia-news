@@ -1,0 +1,55 @@
+{
+  "slug": "oleksandr-fesenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Олександр Фесенко",
+    "en": "Oleksandr Fesenko"
+  },
+  "sort": {
+    "uk": "Фесенко Олександр",
+    "en": "Fesenko Oleksandr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "воєнкор і аналітик «Кордон.Медіа»",
+    "en": "War correspondent and analyst at Kordon.Media"
+  },
+  "summary": {
+    "uk": "Воєнний кореспондент і аналітик сумського «Кордон.Медіа», пише щоденні огляди ситуації на фронті Сумщини.",
+    "en": "War correspondent and analyst at Sumy-based Kordon.Media, writing regular updates on the front line in Sumy region."
+  },
+  "bio": {
+    "uk": "Олександр Фесенко — воєнкор і аналітик сумського медіа «Кордон.Медіа». За освітою хімік, інженер-технолог. Пише огляди ситуації на лінії фронту в Сумській області. Для спільноти «Друзі Кордону» проводив онлайн-зустріч про зброю, якою Росія атакує Суми."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Кордон.Медіа»"
+    ],
+    [
+      "Тема",
+      "фронт на Сумщині"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://kordon.media/yak-sumchany-zahyshhayut-ukrayinu-na-shidnyh-kordonah-istoriya-operatora-bpla/",
+    "quote": "Привіт! Мене звати Олександр Фесенко. За освітою - хімік, інженер-технолог. На Кордоні працюю воєнкором та аналітиком."
+  },
+  "sources": [
+    {
+      "title": "ПроМедіа: Коли офлайн-зустрічі стають розкішшю: як «Кордон.Медіа» розбудовує спільноту у прифронтовому місті (19.12.2026)",
+      "url": "https://news.promedia.report/article/koly-oflain-zustrichi-staiut-rozkishshiu-yak-kordon-media-rozbudovuie-spilnotu"
+    },
+    {
+      "title": "Кордон.Медіа: Як сумчани захищають Україну на східних кордонах: історія оператора БпЛА (профіль автора)",
+      "url": "https://kordon.media/yak-sumchany-zahyshhayut-ukrayinu-na-shidnyh-kordonah-istoriya-operatora-bpla/"
+    },
+    {
+      "title": "Кордон.Медіа: матеріали за темою «Фронт на Сумщині»",
+      "url": "https://kordon.media/tag/front-na-sumshhyni/"
+    }
+  ],
+  "updated": "2026-12-19"
+}

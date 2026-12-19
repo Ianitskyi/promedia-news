@@ -461,7 +461,7 @@ function supportSection(b, lang) {
 function writeNewsIndex(brands) {
   const index = brands.map(b => ({
     slug: b.slug, tag: b.name.uk, aliases: b.aliases || [], group: b.group, kind: b.kind, country: b.country,
-    name: b.name, type: b.type, summary: b.summary
+    name: b.name, type: b.type, summary: b.summary, ...(b.logo?.src ? { logo: b.logo.src } : {})
   })).sort((a, b) => ukCollator.compare(a.tag, b.tag));
   const file = join(ROOT, "src", "data", "brands-index.js");
   mkdirSync(dirname(file), { recursive: true });

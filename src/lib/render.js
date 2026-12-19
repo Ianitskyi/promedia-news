@@ -2226,8 +2226,10 @@ function brandRows(tags, lang, media = []) {
   if (!BRANDS_BASE_URL) return "";
   const shown = new Set((media || []).map(m => tagLookupKey(m && m.name)));
   const seen = new Set();
+  // Бренд, уже показаний карткою Атласу чи карти спільнот під будь-якою своєю назвою (name.uk, name.en, aliases), не дублюємо:
+  // «Кордон.Медіа» з Атласу й досьє Kordon.Media — одна картка (правка Андрія Яніцького, 19.12.2026).
   const brands = tags.map(brandForTag).filter(b => b && !seen.has(b.slug) && seen.add(b.slug)
-    && !shown.has(tagLookupKey(b.tag)) && !shown.has(tagLookupKey(b.name.en)));
+    && ![b.tag, b.name.uk, b.name.en, ...(b.aliases || [])].some(n => shown.has(tagLookupKey(n))));
   if (!brands.length) return "";
   const base = BRANDS_BASE_URL.replace(/\/$/, "");
   const rows = brands.map((b) => {
@@ -2281,6 +2283,9 @@ function mediaRows(media, lang) {
     const main = mapUrl || atlasUrl || m.website;
     const initials = String(m.name || "").replace(/[«»"'.]/g, "").split(/\s+/).filter(Boolean).map(w => w[0]).slice(0, 2).join("").toUpperCase();
     const website = m.website || c.website;
+    // Власний логотип із досьє бренду має перевагу над іконкою сайту.
+    const brand = brandForTag(m.name);
+    const logo = (brand && brand.logo) || m.logo || c.logo;
     const links = [
       atlasUrl ? `<a href="${escapeHtml(atlasUrl)}">${pick(MEDIA_BOX_ATLAS, lang)} →</a>` : "",
       mapUrl ? `<a href="${escapeHtml(mapUrl)}">${pick(MEDIA_BOX_MAP, lang)} →</a>` : "",
@@ -2288,7 +2293,7 @@ function mediaRows(media, lang) {
       brandDossierLink(m.name, lang)
     ].filter(Boolean).join("");
     return `<li class="people-box-item media-box-item">
-      <a class="people-box-photo media-box-logo" href="${escapeHtml(main)}" aria-hidden="true" tabindex="-1"><span>${escapeHtml(initials)}</span>${(m.logo || c.logo) ? `<img src="${escapeHtml(m.logo || c.logo)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</a>
+      <a class="people-box-photo media-box-logo" href="${escapeHtml(main)}" aria-hidden="true" tabindex="-1"><span>${escapeHtml(initials)}</span>${logo ? `<img src="${escapeHtml(logo)}" alt="" loading="lazy" onerror="this.remove()">` : ""}</a>
       <div><a class="people-box-name" href="${escapeHtml(main)}">${escapeHtml(m.name)}</a>
       ${city ? `<p class="people-box-role">${escapeHtml(city)}</p>` : ""}
       ${description ? `<p class="people-box-summary">${escapeHtml(description)}</p>` : ""}

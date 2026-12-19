@@ -26,5 +26,17 @@
     "uk": "17 липня 2026 року атака п'ятьма керованими авіабомбами пошкодила офіс і студію Kordon.Media в Сумах."
   },
   "sources": [],
-  "updated": "2026-11-25"
+  "updated": "2026-12-19",
+  "aliases": [
+    "Кордон.Медіа"
+  ],
+  "atlas": [
+    "atlas-c749ef620a5de8"
+  ],
+  "website": "https://kordon.media",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/kordon-media.jpg",
+    "sourceName": "Kordon.Media (YouTube)",
+    "sourceUrl": "https://kordon.media"
+  }
 }

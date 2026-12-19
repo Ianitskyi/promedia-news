@@ -875,7 +875,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Київська громадська організація, що з 1995 року захищає свободу слова й журналістів, моніторить медіа та складає Білий список якісних онлайн-медіа.",
       "en": "Kyiv-based NGO defending press freedom and journalists since 1995; monitors the media and compiles the Quality Media (White) List."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/imi.png"
   },
   {
     "slug": "irrp",
@@ -1159,7 +1160,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Адвокаційно-медійна команда, яка моніторить судові процеси, пов'язані зі збройним конфліктом, і щотижня анонсує журналістам засідання у справах про війну.",
       "en": "Advocacy and media team monitoring court cases related to the armed conflict and announcing war-case hearings to journalists every week."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/mipl.png"
   },
   {
     "slug": "mezha",
@@ -2309,7 +2311,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Інформаційна агенція, заснована в Криму ще до окупації, що розслідує окупацію півострова, колабораціонізм, обхід санкцій і воєнні злочини Росії.",
       "en": "News agency founded in Crimea before the occupation that investigates the occupation of the peninsula, collaborationism, sanctions evasion and Russian war crimes."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/tsentr-zhurnalistskykh-rozsliduvan.png"
   },
   {
     "slug": "zmina",
@@ -2331,7 +2334,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Київська правозахисна організація, заснована 2012 року; з 2022 року документує воєнні злочини Росії на окупованих територіях, підтримує медіа й видає сайт zmina.info.",
       "en": "Kyiv-based human rights NGO founded in 2012; since 2022 it documents Russian war crimes in the occupied territories, supports media and runs zmina.info."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/zmina.png"
   },
   {
     "slug": "tsentr-protydii-koruptsii",
@@ -3406,7 +3410,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Багатомовний сайт новин та історії окупованого Криму.",
       "en": "Multilingual news and history website about occupied Crimea."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/crimea-chronicle.png"
   },
   {
     "slug": "ctk",
@@ -4883,7 +4888,9 @@ export const BRANDS = [
   {
     "slug": "kordon-media",
     "tag": "Kordon.Media",
-    "aliases": [],
+    "aliases": [
+      "Кордон.Медіа"
+    ],
     "group": "ua",
     "kind": "online",
     "country": "Україна",
@@ -4898,7 +4905,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Сумське онлайн-медіа.",
       "en": "Sumy online outlet."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/kordon-media.jpg"
   },
   {
     "slug": "korkusuz",
@@ -6322,7 +6330,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Незалежна громадська організація з Женеви, яку заснували журналісти. Стежить за безпекою медійників у небезпечних регіонах і рахує загиблих.",
       "en": "Independent Geneva-based NGO founded by journalists. It monitors the safety of media workers in dangerous areas and counts those killed."
-    }
+    },
+    "logo": "https://promedia.report/assets/partners/pec.png?v=2"
   },
   {
     "slug": "press-gazette",
@@ -6364,7 +6373,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Громадська організація «ПроМедіа», яка видає цей сайт і підтримує незалежні медіа.",
       "en": "Ukrainian NGO ProMedia, publisher of this site, supporting independent media."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/promedia.svg"
   },
   {
     "slug": "public-policy",
