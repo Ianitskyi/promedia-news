@@ -1,0 +1,47 @@
+{
+  "slug": "techradar",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "online",
+  "name": {
+    "uk": "TechRadar",
+    "en": "TechRadar"
+  },
+  "sort": {
+    "uk": "TechRadar",
+    "en": "TechRadar"
+  },
+  "type": {
+    "uk": "британське онлайн-видання про технології",
+    "en": "British technology news and reviews website"
+  },
+  "summary": {
+    "uk": "Технологічне видання британської Future plc, засноване 2008 року; має редакції у Великій Британії, США й Австралії.",
+    "en": "Technology publication owned by Britain's Future plc, launched in 2008, with teams in the UK, US and Australia."
+  },
+  "bio": {
+    "uk": "TechRadar — онлайн-видання з новинами й оглядами технологій, яке належить британській видавничій компанії Future plc. Запущене 2008 року, у 2012 році відкрило редакції в США й Австралії. Має ліцензійні версії в кількох європейських країнах і дочірні сайти TechRadar Pro та TechRadar Gaming.",
+    "en": "TechRadar is an online technology news and reviews publication owned by British publisher Future plc. Launched in 2008, it opened teams in the US and Australia in 2012. It has licensed editions in several European countries and spin-offs TechRadar Pro and TechRadar Gaming."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2008"
+    ],
+    [
+      "Власник",
+      "Future plc"
+    ]
+  ],
+  "website": "https://www.techradar.com",
+  "wiki": [
+    "en:TechRadar"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: TechRadar",
+      "url": "https://en.wikipedia.org/wiki/TechRadar"
+    }
+  ],
+  "updated": "2026-12-19"
+}

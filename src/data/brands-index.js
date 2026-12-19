@@ -465,6 +465,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "gijn",
+    "tag": "Глобальна мережа журналістів-розслідувачів (GIJN)",
+    "aliases": [
+      "GIJN",
+      "Global Investigative Journalism Network"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Глобальна мережа журналістів-розслідувачів (GIJN)",
+      "en": "Global Investigative Journalism Network (GIJN)"
+    },
+    "type": {
+      "uk": "міжнародна асоціація організацій журналістів-розслідувачів",
+      "en": "international association of investigative journalism organisations"
+    },
+    "summary": {
+      "uk": "Мережа з понад 260 організацій-членів у 95 країнах; проводить Глобальну конференцію з розслідувальної журналістики.",
+      "en": "Network of 260+ member organisations in 95 countries; runs the Global Investigative Journalism Conference."
+    }
+  },
+  {
     "slug": "voice-of-america",
     "tag": "Голос Америки",
     "aliases": [
@@ -2611,6 +2634,48 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "american-journalism-review",
+    "tag": "American Journalism Review",
+    "aliases": [
+      "AJR"
+    ],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "American Journalism Review",
+      "en": "American Journalism Review"
+    },
+    "type": {
+      "uk": "американський журнал про журналістику (закритий 2015 року)",
+      "en": "US magazine about journalism (closed in 2015)"
+    },
+    "summary": {
+      "uk": "Журнал про медіа й журналістику, що виходив з 1977 до 2015 року.",
+      "en": "Magazine about media and journalism published from 1977 to 2015."
+    }
+  },
+  {
+    "slug": "android-authority",
+    "tag": "Android Authority",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Android Authority",
+      "en": "Android Authority"
+    },
+    "type": {
+      "uk": "англомовний сайт про мобільні технології та споживчу електроніку",
+      "en": "English-language site about mobile technology and consumer electronics"
+    },
+    "summary": {
+      "uk": "Технологічний сайт, заснований 2007 року; входить до Authority Media.",
+      "en": "Technology site founded in 2007, part of Authority Media."
+    }
+  },
+  {
     "slug": "anp",
     "tag": "ANP",
     "aliases": [
@@ -2987,11 +3052,32 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "carexpert",
+    "tag": "CarExpert",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Австралія",
+    "name": {
+      "uk": "CarExpert",
+      "en": "CarExpert"
+    },
+    "type": {
+      "uk": "австралійський автомобільний сайт",
+      "en": "Australian automotive website"
+    },
+    "summary": {
+      "uk": "Австралійський сайт оглядів і новин про авто, що допомагає купувати нові машини.",
+      "en": "Australian car reviews and news site that also helps buyers purchase new cars."
+    }
+  },
+  {
     "slug": "cbs-news",
     "tag": "CBS News",
     "aliases": [
       "CBS",
-      "Сі-Бі-Ес"
+      "Сі-Бі-Ес",
+      "CBS Mornings"
     ],
     "group": "intl",
     "kind": "tv",
@@ -3365,6 +3451,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "cybernews",
+    "tag": "Cybernews",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Литва",
+    "name": {
+      "uk": "Cybernews",
+      "en": "Cybernews"
+    },
+    "type": {
+      "uk": "литовське англомовне онлайн-видання про кібербезпеку й технології",
+      "en": "Lithuanian English-language cybersecurity and technology outlet"
+    },
+    "summary": {
+      "uk": "Видання про кібербезпеку з Вільнюса з власною дослідницькою командою; входить до медіагрупи Mediatech.",
+      "en": "Vilnius-based cybersecurity outlet with its own research team, part of the Mediatech media group."
+    }
+  },
+  {
     "slug": "daily-mail",
     "tag": "Daily Mail",
     "aliases": [
@@ -3429,6 +3535,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське видання про бізнес Голлівуду, засноване 2006 року; належить Penske Media.",
       "en": "US Hollywood business news site founded in 2006 and owned by Penske Media."
+    }
+  },
+  {
+    "slug": "decrypt",
+    "tag": "Decrypt",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Decrypt",
+      "en": "Decrypt"
+    },
+    "type": {
+      "uk": "американське онлайн-видання про криптовалюти, Web3 і ШІ",
+      "en": "US online publication about crypto, Web3 and AI"
+    },
+    "summary": {
+      "uk": "Видання про криптовалюти й ШІ, засноване 2018 року в межах інкубатора ConsenSys Mesh.",
+      "en": "Crypto and AI news site founded in 2018 within the ConsenSys Mesh incubator."
     }
   },
   {
@@ -4174,6 +4300,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "futurism",
+    "tag": "Futurism",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Futurism",
+      "en": "Futurism"
+    },
+    "type": {
+      "uk": "американський сайт новин науки й технологій",
+      "en": "US science and technology news website"
+    },
+    "summary": {
+      "uk": "Сайт про технології й науку з Нью-Йорка, заснований 2017 року; належить Recurrent Ventures.",
+      "en": "New York-based science and technology site founded in 2017, owned by Recurrent Ventures."
+    }
+  },
+  {
     "slug": "gazeta-ua",
     "tag": "Gazeta.ua",
     "aliases": [],
@@ -4501,6 +4647,30 @@ export const BRANDS = [
     "summary": {
       "uk": "Швейцарський фінансовий сайт журналіста Лукаса Гессіга, відомий публікаціями про банки Цюриха.",
       "en": "Swiss financial news site by journalist Lukas Hässig, known for reporting on Zurich banks."
+    }
+  },
+  {
+    "slug": "international-business-times",
+    "tag": "International Business Times",
+    "aliases": [
+      "IBTimes",
+      "IBTimes UK",
+      "IBT"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "International Business Times",
+      "en": "International Business Times"
+    },
+    "type": {
+      "uk": "американське онлайн-видання про бізнес і новини",
+      "en": "US online business and news publication"
+    },
+    "summary": {
+      "uk": "Онлайн-видання, засноване 2005 року; має кілька національних редакцій, зокрема британську IBTimes UK.",
+      "en": "Online publication launched in 2005 with several national editions, including IBTimes UK."
     }
   },
   {
@@ -6754,6 +6924,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "technews-tw",
+    "tag": "TechNews (科技新報)",
+    "aliases": [
+      "TechNews",
+      "科技新報"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Тайвань",
+    "name": {
+      "uk": "TechNews (科技新報)",
+      "en": "TechNews (Taiwan)"
+    },
+    "type": {
+      "uk": "тайванське онлайн-видання про технології",
+      "en": "Taiwanese technology news website"
+    },
+    "summary": {
+      "uk": "Тайванське видання про технології, напівпровідники й енергетику, засноване 2013 року.",
+      "en": "Taiwanese outlet covering technology, semiconductors and energy, founded in 2013."
+    }
+  },
+  {
     "slug": "techpowerup",
     "tag": "TechPowerUp",
     "aliases": [],
@@ -6771,6 +6964,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Технологічне видання про комп'ютерне залізо й ігри, відоме базою даних відеокарт і утилітою GPU-Z.",
       "en": "Tech site about PC hardware and games, known for its GPU database and the GPU-Z utility."
+    }
+  },
+  {
+    "slug": "techradar",
+    "tag": "TechRadar",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "TechRadar",
+      "en": "TechRadar"
+    },
+    "type": {
+      "uk": "британське онлайн-видання про технології",
+      "en": "British technology news and reviews website"
+    },
+    "summary": {
+      "uk": "Технологічне видання британської Future plc, засноване 2008 року; має редакції у Великій Британії, США й Австралії.",
+      "en": "Technology publication owned by Britain's Future plc, launched in 2008, with teams in the UK, US and Australia."
     }
   },
   {
@@ -7289,6 +7502,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Лондонська газета, заснована 1785 року; одна з найстаріших щоденних газет світу.",
       "en": "London daily founded in 1785, one of the world's oldest daily newspapers."
+    }
+  },
+  {
+    "slug": "the-verge",
+    "tag": "The Verge",
+    "aliases": [
+      "Verge"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "The Verge",
+      "en": "The Verge"
+    },
+    "type": {
+      "uk": "американське онлайн-видання про технології",
+      "en": "US technology news website"
+    },
+    "summary": {
+      "uk": "Технологічне видання з Нью-Йорка, засноване 2011 року; пише про ґаджети, науку, культуру й ШІ.",
+      "en": "New York-based technology publication launched in 2011, covering gadgets, science, culture and AI."
     }
   },
   {

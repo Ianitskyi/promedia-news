@@ -1,0 +1,53 @@
+{
+  "slug": "alex-volkov",
+  "group": "intl",
+  "kind": "expert",
+  "name": {
+    "uk": "Алекс Волков",
+    "en": "Alex Volkov"
+  },
+  "sort": {
+    "uk": "Волков Алекс",
+    "en": "Volkov Alex"
+  },
+  "aliases": [
+    "Alex Volkov"
+  ],
+  "role": {
+    "uk": "ведучий подкасту ThursdAI, ШІ-євангеліст Weights & Biases",
+    "en": "host of the ThursdAI podcast, AI Evangelist at Weights & Biases"
+  },
+  "summary": {
+    "uk": "Веде щотижневий подкаст і розсилку ThursdAI про штучний інтелект з 2023 року.",
+    "en": "Has hosted the weekly ThursdAI AI podcast and newsletter since 2023."
+  },
+  "bio": {
+    "uk": "Алекс Волков — ведучий ThursdAI, щотижневого подкасту й розсилки про штучний інтелект, які він веде з 2023 року: щочетверга виходить двогодинний прямий ефір із дослідниками, інженерами й засновниками компаній. Працює ШІ-євангелістом у Weights & Biases, очолює сервіс перекладу відео Targum.video і консультує з питань ШІ. У грудні 2026 року він перевірив, чи читає модель OpenAI GPT-6.3 Astra по губах: без додаткових програм вона правильно розпізнала 8,2% слів, із ними — 71,7%.",
+    "en": "Alex Volkov hosts ThursdAI, a weekly AI podcast and newsletter he has run since 2023, with a two-hour live show every Thursday featuring researchers, engineers and founders. He is an AI Evangelist at Weights & Biases, CEO of video translation service Targum.video and an independent AI consultant. In December 2026 he tested whether OpenAI's GPT-6.3 Astra can lip-read: alone it got 8.2% of words right, with extra tools 71.7%."
+  },
+  "facts": [
+    [
+      "Подкаст",
+      "ThursdAI"
+    ],
+    [
+      "X",
+      "@altryne"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ThursdAI: About",
+      "url": "https://thursdai.news/about"
+    },
+    {
+      "title": "Alex Volkov on X: Astra lip reading test",
+      "url": "https://x.com/altryne/status/2133065738084876742"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://thursdai.news/about",
+    "quote": "Alex Volkov is an AI Evangelist at Weights & Biases, CEO of Targum.video, and an independent AI consultant."
+  },
+  "updated": "2026-12-19"
+}

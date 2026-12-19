@@ -18,6 +18,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alex-volkov",
+    "tag": "Алекс Волков",
+    "aliases": [
+      "Alex Volkov"
+    ],
+    "name": {
+      "uk": "Алекс Волков",
+      "en": "Alex Volkov"
+    },
+    "role": {
+      "uk": "ведучий подкасту ThursdAI, ШІ-євангеліст Weights & Biases",
+      "en": "host of the ThursdAI podcast, AI Evangelist at Weights & Biases"
+    },
+    "summary": {
+      "uk": "Веде щотижневий подкаст і розсилку ThursdAI про штучний інтелект з 2023 року.",
+      "en": "Has hosted the weekly ThursdAI AI podcast and newsletter since 2023."
+    }
+  },
+  {
     "slug": "alex-jones",
     "tag": "Алекс Джонс",
     "aliases": [],
@@ -8680,6 +8699,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український військовий, майор ЗСУ на позивний «Мадяр», засновник підрозділу «Птахи Мадяра», з червня 2025 року — командувач Сил безпілотних систем. Веде YouTube-канал «МАДЯР».",
       "en": "Ukrainian serviceman, a major in the Armed Forces known by the call sign Madyar, founder of the Magyar's Birds unit and since June 2025 Commander of the Unmanned Systems Forces. Runs the MADIAR YouTube channel."
+    }
+  },
+  {
+    "slug": "robert-hart",
+    "tag": "Роберт Гарт",
+    "aliases": [
+      "Robert Hart"
+    ],
+    "name": {
+      "uk": "Роберт Гарт",
+      "en": "Robert Hart"
+    },
+    "role": {
+      "uk": "журналіст The Verge, пише про штучний інтелект",
+      "en": "The Verge reporter covering artificial intelligence"
+    },
+    "summary": {
+      "uk": "Лондонський журналіст The Verge, з вересня 2025 року пише про ШІ; раніше працював у Forbes.",
+      "en": "London-based The Verge reporter covering AI since September 2025; previously at Forbes."
     }
   },
   {

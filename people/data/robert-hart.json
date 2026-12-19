@@ -1,0 +1,54 @@
+{
+  "slug": "robert-hart",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Роберт Гарт",
+    "en": "Robert Hart"
+  },
+  "sort": {
+    "uk": "Гарт Роберт",
+    "en": "Hart Robert"
+  },
+  "aliases": [
+    "Robert Hart"
+  ],
+  "role": {
+    "uk": "журналіст The Verge, пише про штучний інтелект",
+    "en": "The Verge reporter covering artificial intelligence"
+  },
+  "summary": {
+    "uk": "Лондонський журналіст The Verge, з вересня 2025 року пише про ШІ; раніше працював у Forbes.",
+    "en": "London-based The Verge reporter covering AI since September 2025; previously at Forbes."
+  },
+  "bio": {
+    "uk": "Роберт Гарт — журналіст із Лондона. У вересні 2025 року The Verge найняла його висвітлювати штучний інтелект. До того він був старшим репортером Forbes і вів із лондонського бюро новини про науку, технології й здоров'я, а також писав про приватність для Lexology. У грудні 2026 року він перевірив вірусні демонстрації моделі OpenAI GPT-6.3 Astra: підтвердилося лише розпізнавання почерку за рухом ручки.",
+    "en": "Robert Hart is a London-based journalist. In September 2025 The Verge hired him to cover artificial intelligence. Before that he was a senior reporter at Forbes, leading breaking news on science, tech and health from the London desk, and a features writer on privacy for Lexology. In December 2026 he tested viral demos of OpenAI's GPT-6.3 Astra: only handwriting recognition from pen movement held up."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "The Verge"
+    ],
+    [
+      "Місто",
+      "Лондон"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Talking Biz News: Hart now covering AI for The Verge",
+      "url": "https://talkingbiznews.com/media-news/hart-now-covering-ai-for-the-verge/"
+    },
+    {
+      "title": "explainx: The Verge tested viral GPT-6.3 Astra clips",
+      "url": "https://explainx.ai/blog/verge-tested-viral-gpt-6-3-astra-surveillance-clips-handwriting-lip-reading-passwords-december-2026"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://talkingbiznews.com/media-news/hart-now-covering-ai-for-the-verge/",
+    "quote": "Robert Hart has been hired as a London-based reporter at The Verge covering all things artificial intelligence."
+  },
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "technews-tw",
+  "group": "intl",
+  "country": "Тайвань",
+  "kind": "online",
+  "name": {
+    "uk": "TechNews (科技新報)",
+    "en": "TechNews (Taiwan)"
+  },
+  "sort": {
+    "uk": "TechNews (科技新報)",
+    "en": "TechNews (Taiwan)"
+  },
+  "aliases": [
+    "TechNews",
+    "科技新報"
+  ],
+  "match": [
+    "TechNews",
+    "科技新報",
+    "technews.tw"
+  ],
+  "type": {
+    "uk": "тайванське онлайн-видання про технології",
+    "en": "Taiwanese technology news website"
+  },
+  "summary": {
+    "uk": "Тайванське видання про технології, напівпровідники й енергетику, засноване 2013 року.",
+    "en": "Taiwanese outlet covering technology, semiconductors and energy, founded in 2013."
+  },
+  "bio": {
+    "uk": "TechNews (科技新報) — тайванське китайськомовне онлайн-видання про технології. Засноване в другій половині 2013 року; у липні 2013-го з'явилася компанія Technews Inc., яку профінансували люди з науки, індустрії та медицини. Пише про ІТ, напівпровідники, енергетику, мобільні пристрої, біотехнології; має дочірні сайти про фінанси й споживчу техніку. Редакція — у Тайбеї.",
+    "en": "TechNews (科技新報) is a Taiwanese Chinese-language technology news site founded in the second half of 2013; Technews Inc. was set up in July 2013 with funding from people in academia, industry and medicine. It covers IT, semiconductors, energy, mobile devices and biotech and runs sister sites on finance and consumer tech. It is based in Taipei."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2013"
+    ],
+    [
+      "Місто",
+      "Тайбей"
+    ]
+  ],
+  "website": "https://technews.tw",
+  "sources": [
+    {
+      "title": "TechNews: 關於我們",
+      "url": "https://technews.tw/aboutus/"
+    },
+    {
+      "title": "TechNews: contact",
+      "url": "https://technews.tw/contact/"
+    }
+  ],
+  "updated": "2026-12-19"
+}
