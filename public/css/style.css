@@ -1837,4 +1837,6 @@ html:lang(ja) .article-body, html:lang(ja) .article-content { line-height: 1.85;
    виглядають більшими й щільнішими за латиницю. Зменшуємо лише японські знаки на 10% (ic-width 0.9 —
    ширина ієрогліфа 0,9 кегля); латиниця Montserrat (Kordon.Media, OCCRP) лишається свого розміру.
    Браузери без підтримки font-size-adjust показують заголовки як раніше. */
-html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { font-size-adjust: ic-width 0.9; line-height: 1.25; }
+html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { font-size-adjust: ic-width 0.9; line-height: 1.25; word-break: auto-phrase; text-wrap: balance; }
+/* word-break: auto-phrase — переноси між японськими словосполученнями, а не посеред слова (Chrome/Android);
+   text-wrap: balance — рядки заголовка рівної довжини, без одного знака на останньому рядку. */

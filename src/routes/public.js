@@ -352,6 +352,9 @@ ${entries.slice(0, 1000).join("\n")}
 
     let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, excerpt_ja, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, related_media_ids, is_important, card_style, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
     const binds = [];
+    // ?lang=de|pl|fr|ja — лише перекладене (кнопка «Показати ще» у мовних версіях, 19.12.2026).
+    const feedLang = url.searchParams.get("lang");
+    if (LANG_READY[feedLang]) query += LANG_READY[feedLang];
     if (tag) {
       query += " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS tag_filter WHERE tag_filter.value = ?)";
       binds.push(tag);
