@@ -2198,6 +2198,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "nieman-foundation",
+    "tag": "Фонд Німана",
+    "aliases": [
+      "Фонд журналістики Німана",
+      "Nieman Foundation for Journalism"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Фонд Німана",
+      "en": "Nieman Foundation"
+    },
+    "type": {
+      "uk": "фонд журналістики при Гарвардському університеті",
+      "en": "journalism foundation at Harvard University"
+    },
+    "summary": {
+      "uk": "Фонд при Гарвардському університеті, який з 1938 року дає журналістам стипендії Nieman і видає Nieman Lab, Nieman Reports і Nieman Storyboard.",
+      "en": "A Harvard foundation that has awarded Nieman Fellowships to journalists since 1938 and publishes Nieman Lab, Nieman Reports and Nieman Storyboard."
+    }
+  },
+  {
     "slug": "hokkaido-shimbun",
     "tag": "Хоккайдо сімбун",
     "aliases": [
@@ -5601,6 +5624,46 @@ export const BRANDS = [
     "summary": {
       "uk": "Видання Фонду Німана при Гарвардському університеті про інновації та майбутнє новин.",
       "en": "Harvard's Nieman Foundation outlet about innovation and the future of news."
+    }
+  },
+  {
+    "slug": "nieman-reports",
+    "tag": "Nieman Reports",
+    "aliases": [],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "Nieman Reports",
+      "en": "Nieman Reports"
+    },
+    "type": {
+      "uk": "американський журнал про журналістику",
+      "en": "US magazine about journalism"
+    },
+    "summary": {
+      "uk": "Сайт і щоквартальний друкований журнал Фонду Німана про головні виклики сучасної журналістики.",
+      "en": "The Nieman Foundation's website and quarterly print magazine on the key challenges of contemporary journalism."
+    }
+  },
+  {
+    "slug": "nieman-storyboard",
+    "tag": "Nieman Storyboard",
+    "aliases": [],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "Nieman Storyboard",
+      "en": "Nieman Storyboard"
+    },
+    "type": {
+      "uk": "американське видання про наративну журналістику",
+      "en": "US publication on narrative journalism"
+    },
+    "summary": {
+      "uk": "Видання Фонду Німана при Гарвардському університеті про наративну журналістику й нонфікшн.",
+      "en": "The Harvard Nieman Foundation's publication on narrative journalism and nonfiction storytelling."
     }
   },
   {

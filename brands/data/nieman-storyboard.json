@@ -1,0 +1,37 @@
+{
+ "slug": "nieman-storyboard",
+ "group": "intl",
+ "country": "США",
+ "kind": "trade",
+ "name": {
+  "uk": "Nieman Storyboard",
+  "en": "Nieman Storyboard"
+ },
+ "sort": {
+  "uk": "Nieman Storyboard",
+  "en": "Nieman Storyboard"
+ },
+ "type": {
+  "uk": "американське видання про наративну журналістику",
+  "en": "US publication on narrative journalism"
+ },
+ "summary": {
+  "uk": "Видання Фонду Німана при Гарвардському університеті про наративну журналістику й нонфікшн.",
+  "en": "The Harvard Nieman Foundation's publication on narrative journalism and nonfiction storytelling."
+ },
+ "bio": {
+  "uk": "Nieman Storyboard видає Фонд журналістики Німана при Гарвардському університеті. Видання показує видатні зразки наративної журналістики й досліджує майбутнє нонфікшн-оповіді: публікує інтерв'ю з авторами, розбори текстів і поради про техніку оповіді. Наприкінці року збирає добірку найкращого нонфікшну за рекомендаціями своєї спільноти."
+ },
+ "website": "https://niemanstoryboard.org",
+ "sources": [
+  {
+   "title": "Про Nieman Storyboard",
+   "url": "https://niemanstoryboard.org/about/"
+  },
+  {
+   "title": "Nieman Storyboard's Best of 2026",
+   "url": "https://niemanstoryboard.org/2026/12/18/nieman-storyboard-best-of-2026/"
+  }
+ ],
+ "updated": "2026-12-19"
+}
