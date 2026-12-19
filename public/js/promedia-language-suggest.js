@@ -35,7 +35,7 @@
     "promedia.report": { langs: ALL.concat("pl", "fr", "ja") }, // французька: головна (29.11.2026); японська — 19.12.2026
     // польська: головна (28.11.2026), проєкти й «Про нас» (29.11.2026)
     "news.promedia.report": { langs: ALL.concat("pl", "fr", "ja") }, // японська — лише Новини (19.12.2026)
-    "projects.promedia.report": { langs: ALL.concat("pl", "fr") },
+    "projects.promedia.report": { langs: ALL.concat("pl", "fr", "ja") }, // японська — 19.12.2026
     "about.promedia.report": { langs: ALL.concat("pl", "fr") },
     "ratings.promedia.report": { langs: ["uk", "en"] },
     "communities.promedia.report": { langs: ["uk", "en"], rootSlash: true },

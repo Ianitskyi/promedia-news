@@ -3,7 +3,7 @@
 # The script stops if an English string below is no longer found, so a changed text is never left untranslated.
 # Japanese rules: CLAUDE_CODE_NEWS_EDITING.md, section «Японська версія» (キーウ, ハルキウ, オデーサ; 「…」 quotes).
 # Japanese is machine translation without human proofreading (decision of Andrii Ianitskyi, 19.12.2026).
-# Stage 1: projects and «About us» are linked in English until their Japanese versions exist.
+# Projects are linked in Japanese (stage 2); «About us» is linked in English until its Japanese version exists.
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent / "static"
@@ -36,9 +36,14 @@ STRUCT = [
     ('lang="en";', 'lang="ja";'),
     ('function fmt(n){return lang==="en"?n.toLocaleString("en-US")', 'function fmt(n){return lang==="en"?n.toLocaleString("en-US"):lang==="ja"?n.toLocaleString("ja-JP")'),
     ('return lang==="en"?(p[k+"En"]||p[k])', 'return lang==="ja"?(p[k+"Ja"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k])'),
-    # Project pages are not in Japanese yet: cards link to the English version.
-    ('href="\'+B+(lang==="uk"?"":"/"+lang)+\'/project/\'', 'href="\'+B+(lang==="uk"?"":lang==="ja"?"/en":"/"+lang)+\'/project/\''),
-    ('/assets/js/static-site.js?v=20261118b', '/assets/js/static-site.js?v=20261219ja'),
+    # Project pages exist in Japanese (19.12.2026); untranslated ones redirect to English themselves.
+    ('data-base="https://projects.promedia.report/en/project/"', 'data-base="https://projects.promedia.report/ja/project/"'),
+    ('data-home="https://projects.promedia.report/en/"', 'data-home="https://projects.promedia.report/ja/"'),
+    ('/assets/js/static-site.js?v=20261118b', '/assets/js/static-site.js?v=20261219ja2'),
+]
+STRUCT_AFTER = [
+    # Remaining static links to the projects catalogue (server-rendered pills, «All projects»).
+    ('href="https://projects.promedia.report/en/"', 'href="https://projects.promedia.report/ja/"'),
 ]
 # Visible text (English → Japanese). Longer strings first.
 TEXT = [
@@ -73,7 +78,7 @@ TEXT = [
     (">Training<", ">研修<"),
     ('data-live="Ongoing"', 'data-live="進行中"'),
 ]
-s = apply(s, STRUCT + TEXT, "en/index.html")
+s = apply(s, STRUCT + TEXT + STRUCT_AFTER, "en/index.html")
 s = add_ja_hreflang(s, "")
 out = ROOT / "ja" / "index.html"
 out.parent.mkdir(exist_ok=True)
