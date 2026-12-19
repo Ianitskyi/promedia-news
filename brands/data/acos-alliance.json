@@ -1,0 +1,43 @@
+{
+  "slug": "acos-alliance",
+  "group": "intl",
+  "country": "—",
+  "kind": "ngo",
+  "name": {
+    "uk": "ACOS Alliance",
+    "en": "ACOS Alliance"
+  },
+  "sort": {
+    "uk": "ACOS Alliance",
+    "en": "ACOS Alliance"
+  },
+  "aliases": [
+    "ACOS",
+    "A Culture of Safety Alliance",
+    "Альянс ACOS"
+  ],
+  "type": {
+    "uk": "міжнародна коаліція медіа й правозахисних організацій з безпеки журналістів",
+    "en": "global coalition of news organisations and press freedom groups on journalist safety"
+  },
+  "summary": {
+    "uk": "Коаліція «Культура безпеки» з понад 160 організацій, які підписали Принципи безпеки журналістів-фрилансерів; навчає фрилансерів і місцевих журналістів.",
+    "en": "A Culture of Safety coalition of 160+ organisations that signed the Freelance Journalist Safety Principles; trains freelancers and local journalists."
+  },
+  "bio": {
+    "uk": "ACOS Alliance (A Culture of Safety, «Культура безпеки») — міжнародна коаліція медіаорганізацій, журналістських асоціацій і громадських організацій, що захищають свободу преси. Ідея її створення виникла після того, як улітку 2014 року в Сирії викрали й убили журналістів-фрилансерів Джеймса Фолі та Стівена Сотлоффа: у вересні 2014 року редактори зустрілися, щоб обговорити безпеку фрилансерів, а згодом волонтерський комітет написав Принципи безпеки журналістів-фрилансерів. Шість організацій, чиї представники їх готували, стали першими підписантами; за даними самої коаліції, нині їх понад 160. ACOS проводить безпекові курси й воркшопи для журналістів і редакторів, індивідуальні консультації, щорічну зустріч з координації безпеки, програму для редакцій і ШІ-інструмент JESS; у 2023–2025 роках її курси, воркшопи чи консультації пройшли понад 1300 журналістів і редакторів. Виконавча директорка — Елісабет Кантеньс, яка керує альянсом з 2016 року. У грудні 2026 року ACOS запропонував 10 безкоштовних місць для фрилансерів на тренінгу HEAT з FPV-дронами в Португалії.",
+    "en": "ACOS Alliance (A Culture of Safety) is a global coalition of news organisations, journalist associations and press freedom NGOs. The idea emerged after freelance journalists James Foley and Steven Sotloff were kidnapped and killed in Syria in summer 2014: editors met in September 2014 to discuss freelancers' safety, and a volunteer committee then drafted the Freelance Journalist Safety Principles. The six organisations whose representatives drafted them became the first signatories; according to the coalition, there are now more than 160. ACOS runs safety courses and workshops for journalists and editors, one-to-one safety clinics, an annual Safety Coordination Meeting, a newsroom programme and the JESS AI safety tool; in 2023–2025 more than 1,300 journalists and editors took its courses, workshops or consultations. Its executive director is Elisabet Cantenys, who has led the alliance since 2016. In December 2026 ACOS offered 10 free places for freelancers on a HEAT course with FPV drones in Portugal."
+  },
+  "facts": [
+    ["Підписанти", "понад 160 організацій"],
+    ["Виконавча директорка", "Елісабет Кантеньс (з 2016)"]
+  ],
+  "website": "https://www.acosalliance.org",
+  "sources": [
+    {"title": "ACOS Alliance: About ACOS", "url": "https://www.acosalliance.org/about-acos"},
+    {"title": "ACOS Alliance: HEAT with FPV drones — 10 free places for freelancers", "url": "https://www.acosalliance.org/post/heat-with-fpv-drones-acos-offering-10-free-places-for-freelancers-on-february-training"},
+    {"title": "Coalition Against Online Violence: Elisabet Cantenys", "url": "https://onlineviolenceresponsehub.org/caov-leadership-2022"},
+    {"title": "CUNY Newmark J-School: JESS AI tool", "url": "https://www.journalism.cuny.edu/2025/04/new-jess-ai-tool-seeks-to-democratize-journalist-safety-guidance/"}
+  ],
+  "updated": "2026-12-19"
+}

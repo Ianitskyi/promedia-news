@@ -2446,6 +2446,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "acos-alliance",
+    "tag": "ACOS Alliance",
+    "aliases": [
+      "ACOS",
+      "A Culture of Safety Alliance",
+      "Альянс ACOS"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "ACOS Alliance",
+      "en": "ACOS Alliance"
+    },
+    "type": {
+      "uk": "міжнародна коаліція медіа й правозахисних організацій з безпеки журналістів",
+      "en": "global coalition of news organisations and press freedom groups on journalist safety"
+    },
+    "summary": {
+      "uk": "Коаліція «Культура безпеки» з понад 160 організацій, які підписали Принципи безпеки журналістів-фрилансерів; навчає фрилансерів і місцевих журналістів.",
+      "en": "A Culture of Safety coalition of 160+ organisations that signed the Freelance Journalist Safety Principles; trains freelancers and local journalists."
+    }
+  },
+  {
     "slug": "afp",
     "tag": "AFP",
     "aliases": [
