@@ -1830,6 +1830,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viktoriia-yevtushenko",
+    "tag": "Вікторія Євтушенко",
+    "aliases": [],
+    "name": {
+      "uk": "Вікторія Євтушенко",
+      "en": "Viktoriia Yevtushenko"
+    },
+    "role": {
+      "uk": "менеджерка спільноти «Друзі Кордону» в «Кордон.Медіа»",
+      "en": "Community manager of Friends of Kordon at Kordon.Media"
+    },
+    "summary": {
+      "uk": "Менеджерка спільноти «Друзі Кордону» сумського медіа «Кордон.Медіа», журналістка й редакторка з понад 10-річним досвідом.",
+      "en": "Community manager of Friends of Kordon at the Sumy-based outlet Kordon.Media; a journalist and editor with more than 10 years of experience."
+    }
+  },
+  {
     "slug": "viktoriia-iermolaieva",
     "tag": "Вікторія Єрмолаєва",
     "aliases": [],

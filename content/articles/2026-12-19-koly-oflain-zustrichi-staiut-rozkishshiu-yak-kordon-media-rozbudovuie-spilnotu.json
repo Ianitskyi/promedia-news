@@ -10,7 +10,9 @@
   "Kordon.Media",
   "локальні медіа",
   "Суми",
-  "бізнес-моделі медіа"
+  "бізнес-моделі медіа",
+  "Вікторія Євтушенко",
+  "Софія Дубік"
  ],
  "cover": {
   "url": "/img/news/druzi-kordonu-kviz-05.jpg",
@@ -29,7 +31,7 @@
  ],
  "decision": "Софія Дубік",
  "isImportant": false,
- "revision": "2026-12-19-v7",
+ "revision": "2026-12-19-v8",
  "selfCheck": [
   {
    "lesson": "fact-sources",
