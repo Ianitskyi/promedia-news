@@ -18,9 +18,9 @@
   "sourceUrl": "https://drive.google.com/drive/folders/1N3bfBmIKqzpGcU_AXZ7gVT8LYN2-RfDF",
   "licence": "фото «Кордон.Медіа», надані Вікторією Євтушенко для публікації",
   "caption": {
-   "uk": "Спільнота «Друзі Кордону» на одній з офлайн-зустрічей. Фото: «Кордон.Медіа».",
-   "en": "The Friends of Kordon community at one of its offline meetings. Photo: Kordon.Media.",
-   "crh": "«Kordonnıñ dostları» cemaatı oflayn körüşüvlerinden birinde. Fotoresim: «Kordon.Media»."
+   "uk": "Команда «Кордон.Медіа». Фото: «Кордон.Медіа».",
+   "en": "The Kordon.Media team. Photo: Kordon.Media.",
+   "crh": "«Kordon.Media» ekipi. Fotoresim: «Kordon.Media»."
   }
  },
  "relatedMediaIds": [
@@ -29,7 +29,7 @@
  ],
  "decision": "Софія Дубік",
  "isImportant": false,
- "revision": "2026-12-19-v5",
+ "revision": "2026-12-19-v6",
  "selfCheck": [
   {
    "lesson": "fact-sources",
