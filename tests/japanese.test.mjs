@@ -55,3 +55,13 @@ test("Japanese routing: only translated stories, news site only", () => {
   assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report"\];/);
   assert.match(read(".github/workflows/deploy-worker.yml"), /ensure-language-columns\.mjs pl,fr,ja/);
 });
+
+test("Japanese: projects site has no Japanese — /ja/ redirects to English", async () => {
+  const { handleProjectsPublicRoute } = await import("../src/routes/projects.js");
+  const url = new URL("https://projects.promedia.report/ja/project/test?x=1");
+  const res = await handleProjectsPublicRoute(new Request(url), { DB: {} }, url);
+  assert.equal(res.status, 302);
+  assert.equal(res.headers.get("Location"), "https://projects.promedia.report/en/project/test?x=1");
+  const home = new URL("https://projects.promedia.report/ja");
+  assert.equal((await handleProjectsPublicRoute(new Request(home), { DB: {} }, home)).headers.get("Location"), "https://projects.promedia.report/en/");
+});
