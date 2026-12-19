@@ -85,5 +85,26 @@
     "joshua-darr": {
       "url": "https://www.niemanlab.org/images/Darr-Nieman-Photo.jpg"
     }
+  },
+  "bodyImagesApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-19T18:48:00+02:00",
+    "quote": "Океееей",
+    "files": [
+      "https://www.niemanlab.org/images/gretel-kahn-2026-1.jpg",
+      "https://www.niemanlab.org/images/emily-sweeney.jpg",
+      "https://www.niemanlab.org/images/jon-ralston-2026.jpg",
+      "https://www.niemanlab.org/images/stale-grut_photo-frittord_IljaCHendel-square.png",
+      "https://www.niemanlab.org/images/matt-karolian-3.jpg",
+      "https://www.niemanlab.org/images/emi-kolawole-2026.jpeg",
+      "https://www.niemanlab.org/images/joy_mayer_square.jpeg",
+      "https://www.niemanlab.org/images/tristan-werkmeister-2025.jpg",
+      "https://www.niemanlab.org/images/cindyroyal-1.jpg",
+      "https://www.niemanlab.org/images/miralowe-1.jpg",
+      "https://www.niemanlab.org/images/andydonohue.jpg",
+      "https://www.niemanlab.org/images/Darr-Nieman-Photo.jpg"
+    ],
+    "note": "12 портретів авторів у тексті (bodyRemote), показано в перегляді f97fdca; ілюстративні фото прибрано на прохання Андрія 18:46"
   }
 }
