@@ -7207,6 +7207,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "the-european-correspondent",
+    "tag": "The European Correspondent",
+    "aliases": [
+      "European Correspondent"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Бельгія",
+    "name": {
+      "uk": "The European Correspondent",
+      "en": "The European Correspondent"
+    },
+    "type": {
+      "uk": "некомерційне медіа, що створює журналістику для європейців",
+      "en": "not-for-profit media organisation creating journalism for Europeans"
+    },
+    "summary": {
+      "uk": "Щоденна розсилка про Європу з 2022 року; виходить кількома мовами, зокрема українською.",
+      "en": "Daily newsletter about Europe since 2022, published in several languages including Ukrainian."
+    }
+  },
+  {
     "slug": "the-fix",
     "tag": "The Fix",
     "aliases": [
