@@ -66,7 +66,7 @@ export function daysLeft(deadlineAt, now = new Date()) {
   return Math.round((b - a) / 86400000);
 }
 
-const LOCALE = { uk: "uk-UA", en: "en-GB", crh: "uk-UA", de: "de-DE", pl: "pl-PL", fr: "fr-FR" };
+const LOCALE = { uk: "uk-UA", en: "en-GB", crh: "uk-UA", de: "de-DE", pl: "pl-PL", fr: "fr-FR", ja: "ja-JP" };
 const CRH_MONTHS = ["yanvar", "fevral", "mart", "aprel", "mayıs", "iyun", "iyul", "avgust", "sentâbr", "oktâbr", "noyabr", "dekabr"];
 
 export function formatDeadlineDay(deadlineAt, lang = "uk", now = new Date()) {
@@ -80,9 +80,9 @@ export function formatDeadlineDay(deadlineAt, lang = "uk", now = new Date()) {
   return new Intl.DateTimeFormat(LOCALE[lang] || "uk-UA", opts).format(new Date(Date.UTC(y, m - 1, d))).replace(/\s*р\.$/, "");
 }
 
-const DEADLINE_WORD = { uk: "Дедлайн", en: "Deadline", crh: "Soñki müddet", de: "Frist", pl: "Termin", fr: "Date limite" };
-const ROLLING_WORD = { uk: "Без дедлайну", en: "No deadline", crh: "Soñki müddetsiz", de: "Ohne Frist", pl: "Bez terminu", fr: "Sans date limite" };
-const CLOSED_WORD = { uk: "Завершено", en: "Closed", crh: "Tamamlandı", de: "Abgelaufen", pl: "Zakończono", fr: "Clôturé" };
+const DEADLINE_WORD = { uk: "Дедлайн", en: "Deadline", crh: "Soñki müddet", de: "Frist", pl: "Termin", fr: "Date limite", ja: "締め切り" };
+const ROLLING_WORD = { uk: "Без дедлайну", en: "No deadline", crh: "Soñki müddetsiz", de: "Ohne Frist", pl: "Bez terminu", fr: "Sans date limite", ja: "締め切りなし" };
+const CLOSED_WORD = { uk: "Завершено", en: "Closed", crh: "Tamamlandı", de: "Abgelaufen", pl: "Zakończono", fr: "Clôturé", ja: "終了" };
 
 function ukDays(n) {
   const m10 = n % 10, m100 = n % 100;
@@ -96,12 +96,13 @@ function plDays(n) {
   return m10 >= 2 && m10 <= 4 && (m100 < 12 || m100 > 14) ? `zostały ${n} dni` : `zostało ${n} dni`;
 }
 function leftLabel(n, lang) {
-  if (n === 0) return { uk: "сьогодні останній день", en: "last day today", crh: "bugün soñ kün", de: "heute letzter Tag", pl: "dziś ostatni dzień", fr: "dernier jour aujourd’hui" }[lang] || "сьогодні останній день";
+  if (n === 0) return { uk: "сьогодні останній день", en: "last day today", crh: "bugün soñ kün", de: "heute letzter Tag", pl: "dziś ostatni dzień", fr: "dernier jour aujourd’hui", ja: "本日締め切り" }[lang] || "сьогодні останній день";
   if (lang === "en") return n === 1 ? "1 day left" : `${n} days left`;
   if (lang === "crh") return `${n} kün qaldı`;
   if (lang === "de") return n === 1 ? "noch 1 Tag" : `noch ${n} Tage`;
   if (lang === "pl") return plDays(n);
   if (lang === "fr") return n === 1 ? "1 jour restant" : `${n} jours restants`;
+  if (lang === "ja") return `残り${n}日`;
   return ukDays(n);
 }
 

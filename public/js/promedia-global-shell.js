@@ -21,24 +21,27 @@
     crh:{data:"Malümatlar",tools:"Aletler",games:"Oyunlar",events:"Tedbirler",jobs:"Vakansiyalar",sitemap:"Sayt haritası",ccGames:"Crimea Chronicle oyunları",tarot:"Taro 2027",standards:"Redaktsiya standartları",jurisdiction:"ProMedia — ukrain saytı. Biz Ukrayina qanunçılığına muvafıq çalışamız.",language:"Til",partners:"Ortaqlar ve donorlar",projects:"Leyhalar",about:"Biz aqqımızda",contacts:"Kontaktlar",news:"Haberler",communities:"Cemaatlar haritası",ratings:"Jurnalistika fakülteleri reytingi",research:"Tedqiqatlar",atlas:"Mediya Atlası",santa:"Santa",proof:"Proof",people:"İnsanlar",brands:"Brendler",details:"Teşkilât aqqında malümat",official:"Resmiy adı",officialValue:"«ProMedia» İCT",reg:"Qayd nomeri",address:"Yuridik adres",addressValue:"Volodymyr Samiilenko soqağı, 19/44, Kyiv, Ukrayina, 03118",chair:"İdare Keñeşi reisi",chairValue:"Andrii Ianitskyi",privacy:"Mahremiyet ve cookie",analyticsOn:"Analitikanı söndürmek",analyticsOff:"Analitikanı qabuzmaq",support:"ProMediağa yardım et",donationOffer:"Bağış şartları",rights:"Er aqqı saqlıdır"},
     de:{data:"Daten",tools:"Werkzeuge",games:"Spiele",events:"Veranstaltungen",jobs:"Jobs",sitemap:"Sitemap",ccGames:"Spiele von Crimea Chronicle",tarot:"Media Tarot",standards:"Redaktionelle Standards",jurisdiction:"ProMedia ist eine ukrainische Website und unterliegt ukrainischem Recht.",language:"Sprache",partners:"Partner und Förderer",projects:"Projekte",about:"Über uns",contacts:"Kontakt",news:"Nachrichten",communities:"Community-Karte",ratings:"Journalistik-Ranking",research:"Forschung",atlas:"Medienatlas",santa:"Santa",proof:"Proof",people:"Personen",brands:"Marken",details:"Angaben zur Organisation",official:"Offizieller Name",officialValue:"NGO „ProMedia“",reg:"Registernummer",address:"Rechtliche Anschrift",addressValue:"Volodymyr-Samiilenko-Str. 19/44, 03118 Kyjiw, Ukraine",chair:"Vorstandsvorsitzender",chairValue:"Andrii Ianitskyi",privacy:"Datenschutz und Cookies",analyticsOn:"Analyse deaktivieren",analyticsOff:"Analyse aktivieren",support:"ProMedia unterstützen",donationOffer:"Spendenbedingungen",rights:"Alle Rechte vorbehalten"},
     pl:{data:"Dane",tools:"Narzędzia",games:"Gry",events:"Wydarzenia",jobs:"Oferty pracy",sitemap:"Mapa strony",ccGames:"Gry Crimea Chronicle",tarot:"Media Tarot",standards:"Standardy redakcyjne",jurisdiction:"ProMedia to ukraińska strona internetowa działająca zgodnie z prawem Ukrainy.",language:"Język",partners:"Partnerzy i darczyńcy",projects:"Projekty",about:"O nas",contacts:"Kontakt",news:"Wiadomości",communities:"Mapa społeczności",ratings:"Ranking kierunków dziennikarskich",research:"Badania",atlas:"Atlas mediów",santa:"Santa",proof:"Proof",people:"Ludzie",brands:"Marki",details:"Dane organizacji",official:"Nazwa oficjalna",officialValue:"Organizacja pozarządowa „ProMedia”",reg:"Numer rejestracyjny",address:"Adres siedziby",addressValue:"ul. Wołodymyra Samijłenki 19/44, 03118 Kijów, Ukraina",chair:"Prezes zarządu",chairValue:"Andrii Ianitskyi",privacy:"Prywatność i pliki cookie",analyticsOn:"Wyłącz analitykę",analyticsOff:"Włącz analitykę",support:"Wesprzyj ProMedia",donationOffer:"Warunki darowizny",rights:"Wszelkie prawa zastrzeżone"},
-    fr:{data:"Données",tools:"Outils",games:"Jeux",events:"Événements",jobs:"Emplois",sitemap:"Plan du site",ccGames:"Jeux de Crimea Chronicle",tarot:"Media Tarot",standards:"Normes éditoriales",jurisdiction:"ProMedia est un site ukrainien qui relève du droit ukrainien.",language:"Langue",partners:"Partenaires et donateurs",projects:"Projets",about:"À propos",contacts:"Contact",news:"Actualités",communities:"Carte des communautés",ratings:"Classement des écoles de journalisme",research:"Recherche",atlas:"Atlas des médias",santa:"Santa",proof:"Proof",people:"Personnes",brands:"Marques",details:"Informations sur l’organisation",official:"Nom officiel",officialValue:"ONG « ProMedia »",reg:"Numéro d’enregistrement",address:"Adresse légale",addressValue:"19/44, rue Volodymyr-Samiilenko, 03118 Kyiv, Ukraine",chair:"Président du conseil d’administration",chairValue:"Andrii Ianitskyi",privacy:"Confidentialité et cookies",analyticsOn:"Désactiver les statistiques",analyticsOff:"Activer les statistiques",support:"Soutenir ProMedia",donationOffer:"Conditions du don",rights:"Tous droits réservés"}
+    fr:{data:"Données",tools:"Outils",games:"Jeux",events:"Événements",jobs:"Emplois",sitemap:"Plan du site",ccGames:"Jeux de Crimea Chronicle",tarot:"Media Tarot",standards:"Normes éditoriales",jurisdiction:"ProMedia est un site ukrainien qui relève du droit ukrainien.",language:"Langue",partners:"Partenaires et donateurs",projects:"Projets",about:"À propos",contacts:"Contact",news:"Actualités",communities:"Carte des communautés",ratings:"Classement des écoles de journalisme",research:"Recherche",atlas:"Atlas des médias",santa:"Santa",proof:"Proof",people:"Personnes",brands:"Marques",details:"Informations sur l’organisation",official:"Nom officiel",officialValue:"ONG « ProMedia »",reg:"Numéro d’enregistrement",address:"Adresse légale",addressValue:"19/44, rue Volodymyr-Samiilenko, 03118 Kyiv, Ukraine",chair:"Président du conseil d’administration",chairValue:"Andrii Ianitskyi",privacy:"Confidentialité et cookies",analyticsOn:"Désactiver les statistiques",analyticsOff:"Activer les statistiques",support:"Soutenir ProMedia",donationOffer:"Conditions du don",rights:"Tous droits réservés"},
+    ja:{data:"データ",tools:"ツール",games:"ゲーム",events:"イベント",jobs:"求人",sitemap:"サイトマップ",ccGames:"Crimea Chronicleのゲーム",tarot:"Media Tarot",standards:"編集基準",jurisdiction:"ProMediaはウクライナの法律に基づいて運営されるウクライナのサイトです。",language:"言語",partners:"パートナーと支援者",projects:"プロジェクト",about:"私たちについて",contacts:"連絡先",news:"ニュース",communities:"コミュニティ・マップ",ratings:"ジャーナリズム学部ランキング",research:"研究",atlas:"メディア・アトラス",santa:"Santa",proof:"Proof",people:"人物",brands:"ブランド",details:"団体情報",official:"正式名称",officialValue:"NGO「ProMedia」",reg:"登録番号",address:"所在地",addressValue:"ウクライナ、キーウ、ヴォロディーミル・サミイレンコ通り19/44、03118",chair:"理事長",chairValue:"Andrii Ianitskyi",privacy:"プライバシーとCookie",analyticsOn:"アクセス解析をオフにする",analyticsOff:"アクセス解析をオンにする",support:"ProMediaを支援する",donationOffer:"寄付の条件",rights:"All rights reserved"}
   };
   const lang=(()=>{
     const p=location.pathname.split("/").filter(Boolean)[0];
-    if(p==="en"||p==="crh"||p==="de"||p==="pl"||p==="fr") return p;
+    if(p==="en"||p==="crh"||p==="de"||p==="pl"||p==="fr"||p==="ja") return p;
     const h=(document.documentElement.lang||"").toLowerCase();
-    return h.startsWith("en")?"en":h.startsWith("crh")?"crh":h.startsWith("de")?"de":h.startsWith("pl")?"pl":h.startsWith("fr")?"fr":"uk";
+    return h.startsWith("en")?"en":h.startsWith("crh")?"crh":h.startsWith("de")?"de":h.startsWith("pl")?"pl":h.startsWith("fr")?"fr":h.startsWith("ja")?"ja":"uk";
   })();
   // Мови інтерфейсу мережі (власник, 26.11.2026): перемикач — один компактний список, щоб мов могло бути більше.
   // Німецька поки є лише в Новинах, Проєктах і «Про нас»; інші сайти німецькому читачеві відкриваються англійською.
   // Польська (з 28.11.2026) — головна promedia.report, Новини, Проєкти й «Про нас» (з 29.11.2026); розділи без польської відкриваються англійською.
   // Нова мова = рядок у LANG_NAMES, тексти в L і список сайтів у LANG_HOSTS.
-  const LANG_NAMES=[["uk","UA","Українська"],["en","EN","English"],["crh","QT","Qırımtatarca"],["de","DE","Deutsch"],["pl","PL","Polski"],["fr","FR","Français"]];
+  const LANG_NAMES=[["uk","UA","Українська"],["en","EN","English"],["crh","QT","Qırımtatarca"],["de","DE","Deutsch"],["pl","PL","Polski"],["fr","FR","Français"],["ja","JA","日本語"]];
   const DE_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"];
   const PL_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 29.11.2026
   // Французька (з 29.11.2026, етап 1) — поки лише головна promedia.report; решта сайтів відкривається англійською.
   const FR_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 30.11.2026
-  const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS,fr:FR_HOSTS};
+  // Японська (з 19.12.2026) — лише Новини; решта сайтів японському читачеві відкривається англійською.
+  const JA_HOSTS=["news.promedia.report"];
+  const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS,fr:FR_HOSTS,ja:JA_HOSTS};
   const langFor=(host)=>LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(host)?"en":lang;
   const t=L[lang];
   const analyticsOn=!/(?:^|;\s*)pm_analytics=denied(?:;|$)/.test(document.cookie);
@@ -47,7 +50,7 @@
   // Сторінки головного сайту (підтримка, умови пожертви, приватність) є всіма мовами, зокрема німецькою (з 26.11.2026).
   // Польською є лише головна й «Підтримати» (/pl/support/); умови пожертви й приватність — англійською.
   const pagesPrefix=prefix;
-  const legalPrefix=lang==="pl"||lang==="fr"?"/en":pagesPrefix; // умови пожертви й приватність польською та французькою немає
+  const legalPrefix=lang==="pl"||lang==="fr"||lang==="ja"?"/en":pagesPrefix; // умови пожертви й приватність польською та французькою немає
   const localize=(base)=>base+prefixFor(new URL(base).hostname)+"/";
   const mainBase="https://promedia.report";
   const mainHome=mainBase+(prefix||"")+"/";
@@ -92,7 +95,7 @@
       return targetLang==="uk"?"https://research.promedia.report/membership-guide/":"https://research.promedia.report/"+targetLang+"/";
     }
     const u=new URL(location.href);
-    let path=u.pathname.replace(/^\/(en|crh|de|pl|fr)(?=\/|$)/,"")||"/";
+    let path=u.pathname.replace(/^\/(en|crh|de|pl|fr|ja)(?=\/|$)/,"")||"/";
     const p=targetLang==="uk"?"":"/"+targetLang;
     return u.origin+p+(path==="/" ? "/" : path)+u.search+u.hash;
   };
@@ -205,7 +208,8 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
       const hasAlternates=!!document.querySelector('link[rel="alternate"][hreflang]');
       const plHere=PL_HOSTS.includes(location.hostname)&&(!hasAlternates||!!document.querySelector('link[rel="alternate"][hreflang="pl"]'));
       const frHere=FR_HOSTS.includes(location.hostname)&&(!hasAlternates||!!document.querySelector('link[rel="alternate"][hreflang="fr"]'));
-      const available=(this.getAttribute("data-langs")||"uk,en,crh"+(DE_HOSTS.includes(location.hostname)?",de":"")+(plHere?",pl":"")+(frHere?",fr":"")).split(",").map(x=>x.trim()).filter(Boolean);
+      const jaHere=JA_HOSTS.includes(location.hostname)&&(!hasAlternates||!!document.querySelector('link[rel="alternate"][hreflang="ja"]'));
+      const available=(this.getAttribute("data-langs")||"uk,en,crh"+(DE_HOSTS.includes(location.hostname)?",de":"")+(plHere?",pl":"")+(frHere?",fr":"")+(jaHere?",ja":"")).split(",").map(x=>x.trim()).filter(Boolean);
       const langs=LANG_NAMES.filter(([code])=>available.includes(code));
       const curLang=LANG_NAMES.find(([code])=>code===lang)||LANG_NAMES[0];
       const langMenu=langs.length>1?`<details class="pm-global-lang"><summary aria-label="${curLang[2]} — ${t.language}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>${curLang[1]}<svg class="pm-global-lang-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="pm-global-lang-list">${langs.map(([code,short,name])=>`<a href="${samePath(code)}" hreflang="${code}" lang="${code}"${code===lang?' aria-current="true"':""}><span>${short}</span>${name}</a>`).join("")}</div></details>`:"";
@@ -411,7 +415,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
         more.className = "pm-team-bio-toggle";
         more.setAttribute("aria-expanded", "false");
         more.setAttribute("aria-controls", rest.id);
-        more.textContent = lang === "en" ? "More" : lang === "crh" ? "Devamı" : lang === "de" ? "Mehr" : lang === "pl" ? "Więcej" : lang === "fr" ? "Plus" : "Далі";
+        more.textContent = lang === "en" ? "More" : lang === "crh" ? "Devamı" : lang === "de" ? "Mehr" : lang === "pl" ? "Więcej" : lang === "fr" ? "Plus" : lang === "ja" ? "もっと見る" : "Далі";
         more.addEventListener("click", () => {
           card.classList.add("pm-team-card-open");
           more.setAttribute("aria-expanded", "true");
@@ -466,7 +470,7 @@ body.homepage #services .eyebrow{display:none!important}
         const word = document.createElement("span");
         word.textContent = "Fikirleriñizni";
         contactHeading.replaceChildren(word, document.createTextNode(" muzakere eteyik"));
-      } else if (highlight) highlight.textContent = lang === "en" ? "ideas" : lang === "de" ? "Ideen" : lang === "pl" ? "pomysły" : lang === "fr" ? "idées" : "ідеї";
+      } else if (highlight) highlight.textContent = lang === "en" ? "ideas" : lang === "de" ? "Ideen" : lang === "pl" ? "pomysły" : lang === "fr" ? "idées" : lang === "ja" ? "アイデア" : "ідеї";
     }
     const services = document.getElementById("services");
     if (services) {

@@ -1823,3 +1823,13 @@ video.feed-lead-photo { background: transparent; }
   .magazine-home .restored-feed .article-card[data-content-kind="article"] { margin: 14px 0; }
   .magazine-home .restored-feed .mosaic-cell--promo { margin: 26px 0 14px; }
 }
+
+/* Японська версія (19.12.2026): у Montserrat немає японських знаків — для кана й кандзі беремо
+   системні японські шрифти (macOS/iOS — Hiragino, Windows — Yu Gothic/Meiryo, Android — Noto Sans CJK).
+   Латиниця лишається Montserrat. Переноси — за японськими правилами (line-break: strict). */
+html:lang(ja) {
+  --sans: "Montserrat", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  --serif: "Montserrat", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+}
+html:lang(ja) body { line-break: strict; word-break: normal; overflow-wrap: anywhere; }
+html:lang(ja) .article-body, html:lang(ja) .article-content { line-height: 1.85; }

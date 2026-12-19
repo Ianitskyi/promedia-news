@@ -9,14 +9,14 @@ import {join} from 'node:path';
 import {tmpdir} from 'node:os';
 import {d1, q, checkLang, LANGS} from './translation-common.mjs';
 import {SOURCES_TABLE_SQL} from '../src/lib/translateDelta.js';
-import {normalizePolish, normalizeFrench, CYRILLIC_RE, translationProblems} from '../src/lib/translateLang.js';
+import {normalizePolish, normalizeFrench, normalizeJapanese, CYRILLIC_RE, translationProblems} from '../src/lib/translateLang.js';
 import {normalizeGerman} from '../src/lib/translateDe.js';
 
-const NORMALIZE = {pl: normalizePolish, fr: normalizeFrench, de: normalizeGerman};
+const NORMALIZE = {pl: normalizePolish, fr: normalizeFrench, ja: normalizeJapanese, de: normalizeGerman};
 const ROOT = process.argv[2] || 'content/translations';
 // Локалізовані зображення (діаграми) мають той самий шлях із суфіксом мови: …-uk.png → …-de.png.
 // Для перевірки «links lost» такі шляхи вважаються тим самим посиланням.
-const sameImage = u => u.replace(/-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp)$/i, '-uk.$2');
+const sameImage = u => u.replace(/-(uk|en|crh|de|pl|fr|ja)\.(png|jpe?g|webp)$/i, '-uk.$2');
 const urlsOf = md => new Set([...String(md || '').matchAll(/\]\(([^)\s]+)/g)].map(m => sameImage(m[1])));
 
 export function validate(t, source) {
@@ -26,7 +26,7 @@ export function validate(t, source) {
   for (const [k, v] of Object.entries({title: t.title, excerpt: t.excerpt, coverCaption: t.coverCaption}))
     if (CYRILLIC_RE.test(v || '')) errors.push(`Cyrillic in ${k}`);
   // Локалізовані діаграми (…-de.png замість …-uk.png) — те саме посилання.
-  const normImgs = md => String(md || '').replace(/(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp)(?=[)\s])/gi, '$1-uk.$3');
+  const normImgs = md => String(md || '').replace(/(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr|ja)\.(png|jpe?g|webp)(?=[)\s])/gi, '$1-uk.$3');
   errors.push(...translationProblems(normImgs(source.body_md), normImgs(t.bodyMd)));
   return errors;
 }
