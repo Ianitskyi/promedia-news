@@ -1833,3 +1833,8 @@ html:lang(ja) {
 }
 html:lang(ja) body { line-break: strict; word-break: normal; overflow-wrap: anywhere; }
 html:lang(ja) .article-body, html:lang(ja) .article-content { line-height: 1.85; }
+/* Заголовки японською (19.12.2026): ієрогліфи й кана заповнюють увесь кегль і за того самого розміру
+   виглядають більшими й щільнішими за латиницю. Зменшуємо лише японські знаки на 10% (ic-width 0.9 —
+   ширина ієрогліфа 0,9 кегля); латиниця Montserrat (Kordon.Media, OCCRP) лишається свого розміру.
+   Браузери без підтримки font-size-adjust показують заголовки як раніше. */
+html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { font-size-adjust: ic-width 0.9; line-height: 1.25; }
