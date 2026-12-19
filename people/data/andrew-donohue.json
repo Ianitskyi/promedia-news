@@ -1,0 +1,45 @@
+{
+  "slug": "andrew-donohue",
+  "group": "intl",
+  "country": "США",
+  "kind": "editor",
+  "name": {
+    "uk": "Ендрю Донох'ю",
+    "en": "Andrew Donohue"
+  },
+  "sort": {
+    "uk": "Донох'ю Ендрю",
+    "en": "Donohue Andrew"
+  },
+  "role": {
+    "uk": "редактор розслідувань некомерційного видання CalMatters",
+    "en": "Investigative editor at CalMatters"
+  },
+  "summary": {
+    "uk": "Ендрю Донох'ю — редактор розслідувань некомерційного видання CalMatters. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Andrew Donohue — investigative editor at CalMatters. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Ендрю Донох'ю — редактор розслідувань некомерційного видання CalMatters.\n\nУ прогнозі для Nieman Lab на 2027 рік він передбачає, що редакції будь-якого розміру повернуться до розслідувань корупції.",
+    "en": "Andrew Donohue is investigative editor at CalMatters.\n\nIn his Nieman Lab prediction for 2027 he predicts that newsrooms of every size will return to corruption reporting."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/corruption-reporting-roars-back-into-style/",
+    "quote": "Andrew Donohue is the investigative editor at CalMatters."
+  },
+  "updated": "2026-12-19"
+}

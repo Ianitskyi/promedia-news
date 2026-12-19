@@ -1,0 +1,45 @@
+{
+  "slug": "mira-lowe",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Міра Лоу",
+    "en": "Mira Lowe"
+  },
+  "sort": {
+    "uk": "Лоу Міра",
+    "en": "Lowe Mira"
+  },
+  "role": {
+    "uk": "деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU)",
+    "en": "Dean of the School of Journalism & Graphic Communication at Florida A&M University"
+  },
+  "summary": {
+    "uk": "Міра Лоу — деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU). Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Mira Lowe — dean of the School of Journalism & Graphic Communication at Florida A&M University. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Міра Лоу — деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU).\n\nУ прогнозі для Nieman Lab на 2027 рік вона пише, що ШІ забирає рутинну роботу, яка була школою для молодих журналістів, тож професії доведеться заново вибудувати «драбину учнівства».",
+    "en": "Mira Lowe is dean of the School of Journalism & Graphic Communication at Florida A&M University.\n\nIn her Nieman Lab prediction for 2027 she writes that AI is taking over the routine work that used to train young journalists, so the profession will have to rebuild the apprenticeship ladder."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/journalism-will-rebuild-the-apprenticeship-ladder/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/collection/predictions-2027/",
+    "quote": "Mira Lowe"
+  },
+  "updated": "2026-12-19"
+}

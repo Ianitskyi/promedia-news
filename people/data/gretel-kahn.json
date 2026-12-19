@@ -23,8 +23,8 @@
     "en": "Panamanian journalist who writes about the future of journalism for the Reuters Institute for the Study of Journalism at the University of Oxford."
   },
   "bio": {
-    "uk": "Ґретел Кан — панамська журналістка, яка працює в редакційній команді Інституту Reuters з вивчення журналістики при Оксфордському університеті. Вона пише й редагує матеріали та розсилки інституту англійською та іспанською мовами — про штучний інтелект у медіа, фрилансерів, жінок-журналісток, які будують власну аудиторію онлайн, і журналістику в умовах війни.\n\nДо цього вона працювала в Канадській телерадіомовній корпорації (CBC) у Монреалі, де висвітлювала щоденні новини для радіо та сайту. 2024 року вела подкаст Оксфордського університету «AI and the Future of Audio» про штучний інтелект в аудіо.\n\n1 грудня 2026 року Nieman Lab передрукував її матеріал про редакції, у яких новини пишуть ШІ-агенти.",
-    "en": "Gretel Kahn is a Panamanian journalist on the editorial team of the Reuters Institute for the Study of Journalism at the University of Oxford. She writes and edits the institute's articles and newsletters in English and Spanish — on AI in the media, freelancing, women journalists building their own online audiences and journalism in wartime.\n\nShe previously worked for the Canadian Broadcasting Corporation (CBC) in Montreal, covering daily news for radio and web. In 2024 she hosted the University of Oxford podcast AI and the Future of Audio.\n\nOn 1 December 2026 Nieman Lab republished her piece on newsrooms where AI agents write the news."
+    "uk": "Ґретел Кан — панамська журналістка, яка працює в редакційній команді Інституту Reuters з вивчення журналістики при Оксфордському університеті. Вона пише й редагує матеріали та розсилки інституту англійською та іспанською мовами — про штучний інтелект у медіа, фрилансерів, жінок-журналісток, які будують власну аудиторію онлайн, і журналістику в умовах війни.\n\nДо цього вона працювала в Канадській телерадіомовній корпорації (CBC) у Монреалі, де висвітлювала щоденні новини для радіо та сайту. 2024 року вела подкаст Оксфордського університету «AI and the Future of Audio» про штучний інтелект в аудіо.\n\n1 грудня 2026 року Nieman Lab передрукував її матеріал про редакції, у яких новини пишуть ШІ-агенти.\n\nУ прогнозі для Nieman Lab на 2027 рік вона пише, що аудиторія вимагатиме доказів, що за текстом стоїть людина.",
+    "en": "Gretel Kahn is a Panamanian journalist on the editorial team of the Reuters Institute for the Study of Journalism at the University of Oxford. She writes and edits the institute's articles and newsletters in English and Spanish — on AI in the media, freelancing, women journalists building their own online audiences and journalism in wartime.\n\nShe previously worked for the Canadian Broadcasting Corporation (CBC) in Montreal, covering daily news for radio and web. In 2024 she hosted the University of Oxford podcast AI and the Future of Audio.\n\nOn 1 December 2026 Nieman Lab republished her piece on newsrooms where AI agents write the news.\n\nIn her Nieman Lab prediction for 2027 she writes that audiences will demand proof that a human is behind the text."
   },
   "facts": [
     [
@@ -56,7 +56,19 @@
     {
       "title": "ProMedia: Редакції без журналістів: як працюють медіа на ШІ-агентах",
       "url": "https://news.promedia.report/article/redaktsii-bez-zhurnalistiv-yak-pratsiuiut-media-na-shi-ahentakh"
+    },
+    {
+      "title": "Nieman Lab: Journalists will have to prove they're human",
+      "url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
     }
   ],
-  "updated": "2026-12-02"
+  "updated": "2026-12-19",
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/journalists-will-have-to-prove-theyre-human/",
+    "quote": "Gretel Kahn is a journalist at the Reuters Institute for the Study of Journalism."
+  }
 }

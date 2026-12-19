@@ -1,0 +1,45 @@
+{
+  "slug": "jon-ralston",
+  "group": "intl",
+  "country": "США",
+  "kind": "editor",
+  "name": {
+    "uk": "Джон Ралстон",
+    "en": "Jon Ralston"
+  },
+  "sort": {
+    "uk": "Ралстон Джон",
+    "en": "Ralston Jon"
+  },
+  "role": {
+    "uk": "засновник і очільник некомерційного видання The Nevada Independent",
+    "en": "Founder and CEO of the nonprofit site The Nevada Independent"
+  },
+  "summary": {
+    "uk": "Джон Ралстон — засновник і очільник некомерційного видання The Nevada Independent. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Jon Ralston — founder and CEO of the nonprofit site The Nevada Independent. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Джон Ралстон — засновник і очільник некомерційного видання The Nevada Independent.\n\nУ прогнозі для Nieman Lab на 2027 рік він пише, що «культура підтвердження», коли люди читають лише те, що збігається з їхніми поглядами, посилиться, а сайти, які лише вдають із себе медіа, використовуватимуть ШІ для маніпуляцій.",
+    "en": "Jon Ralston is founder and CEO of the nonprofit site The Nevada Independent.\n\nIn his Nieman Lab prediction for 2027 he writes that “validation culture” will get worse and that sites posing as news outlets will use AI to manipulate people."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/validation-culture-gets-worse/",
+    "quote": "Jon Ralston is founder and CEO of the nonprofit site The Nevada Independent."
+  },
+  "updated": "2026-12-19"
+}

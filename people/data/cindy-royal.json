@@ -1,0 +1,45 @@
+{
+  "slug": "cindy-royal",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Сінді Роял",
+    "en": "Cindy Royal"
+  },
+  "sort": {
+    "uk": "Роял Сінді",
+    "en": "Royal Cindy"
+  },
+  "role": {
+    "uk": "професорка Школи журналістики й масових комунікацій Університету штату Техас",
+    "en": "Professor in the School of Journalism and Mass Communication at Texas State University"
+  },
+  "summary": {
+    "uk": "Сінді Роял — професорка Школи журналістики й масових комунікацій Університету штату Техас. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Cindy Royal — professor in the School of Journalism and Mass Communication at Texas State University. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Сінді Роял — професорка Школи журналістики й масових комунікацій Університету штату Техас.\n\nУ прогнозі для Nieman Lab на 2027 рік вона пише, що журналістські програми поступово перетворяться на програми зі створення контенту й управління цифровими продуктами.",
+    "en": "Cindy Royal is professor in the School of Journalism and Mass Communication at Texas State University.\n\nIn her Nieman Lab prediction for 2027 she writes that journalism and mass communication degrees will gradually morph into content creation and product management programmes."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/journalism-and-mass-communication-degrees-morph-into-content-creation-and-product-management-programs/",
+    "quote": "Cindy Royal is a professor in the School of Journalism and Mass Communication at Texas State University."
+  },
+  "updated": "2026-12-19"
+}

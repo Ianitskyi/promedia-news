@@ -1,0 +1,44 @@
+{
+  "slug": "tristan-werkmeister",
+  "group": "intl",
+  "kind": "journalist",
+  "name": {
+    "uk": "Трістан Веркмайстер",
+    "en": "Tristan Werkmeister"
+  },
+  "sort": {
+    "uk": "Веркмайстер Трістан",
+    "en": "Werkmeister Tristan"
+  },
+  "role": {
+    "uk": "старший продюсер CNN, запрошений викладач City St George's, University of London",
+    "en": "Senior producer at CNN and visiting lecturer at City St George's, University of London"
+  },
+  "summary": {
+    "uk": "Трістан Веркмайстер — старший продюсер CNN, запрошений викладач City St George's, University of London. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Tristan Werkmeister — senior producer at CNN and visiting lecturer at City St George's, University of London. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Трістан Веркмайстер — старший продюсер CNN, запрошений викладач City St George's, University of London.\n\nУ прогнозі для Nieman Lab на 2027 рік він пише, що дедалі більше студентів приходять вивчати журналістику вже з мільйонними аудиторіями в соцмережах.",
+    "en": "Tristan Werkmeister is senior producer at CNN and visiting lecturer at City St George's, University of London.\n\nIn his Nieman Lab prediction for 2027 he writes that more and more students arrive at journalism school already with large social media followings."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/the-next-j-school-class-already-has-millions-of-followers/",
+    "quote": "Tristan Werkmeister is a senior producer at CNN and visiting lecturer at City St. George's, University of London."
+  },
+  "updated": "2026-12-19"
+}

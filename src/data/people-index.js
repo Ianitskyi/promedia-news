@@ -3403,6 +3403,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "joy-mayer",
+    "tag": "Джой Маєр",
+    "aliases": [],
+    "name": {
+      "uk": "Джой Маєр",
+      "en": "Joy Mayer"
+    },
+    "role": {
+      "uk": "виконавча директорка організації Trusting News",
+      "en": "Executive director of Trusting News"
+    },
+    "summary": {
+      "uk": "Джой Маєр — виконавча директорка організації Trusting News. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Joy Mayer — executive director of Trusting News. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "john-burn-murdoch",
     "tag": "Джон Берн-Мердок",
     "aliases": [
@@ -3457,6 +3474,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент CNN, який у ніч на 17 січня 1991 року разом з Арнеттом і Шоу наживо розповідав з Багдада про бомбардування.",
       "en": "CNN correspondent who, with Arnett and Shaw, reported live from Baghdad on the bombing on the night of 17 January 1991."
+    }
+  },
+  {
+    "slug": "jon-ralston",
+    "tag": "Джон Ралстон",
+    "aliases": [],
+    "name": {
+      "uk": "Джон Ралстон",
+      "en": "Jon Ralston"
+    },
+    "role": {
+      "uk": "засновник і очільник некомерційного видання The Nevada Independent",
+      "en": "Founder and CEO of the nonprofit site The Nevada Independent"
+    },
+    "summary": {
+      "uk": "Джон Ралстон — засновник і очільник некомерційного видання The Nevada Independent. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Jon Ralston — founder and CEO of the nonprofit site The Nevada Independent. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -3515,6 +3549,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Незалежна журналістка, яку 2026 року заарештували федеральні агенти через висвітлення протесту в церкві в Сент-Полі.",
       "en": "Independent journalist arrested by federal agents in 2026 over her coverage of a protest in a St. Paul church."
+    }
+  },
+  {
+    "slug": "joshua-darr",
+    "tag": "Джошуа Дарр",
+    "aliases": [],
+    "name": {
+      "uk": "Джошуа Дарр",
+      "en": "Joshua Darr"
+    },
+    "role": {
+      "uk": "директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету",
+      "en": "Director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University"
+    },
+    "summary": {
+      "uk": "Джошуа Дарр — директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Joshua Darr — director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -3995,6 +4046,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "emi-kolawole",
+    "tag": "Емі Колаволе",
+    "aliases": [],
+    "name": {
+      "uk": "Емі Колаволе",
+      "en": "Emi Kolawole"
+    },
+    "role": {
+      "uk": "співзасновниця й очільниця компанії Sublimate",
+      "en": "CEO and cofounder of Sublimate"
+    },
+    "summary": {
+      "uk": "Емі Колаволе — співзасновниця й очільниця компанії Sublimate. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Emi Kolawole — cEO and cofounder of Sublimate. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
+    "slug": "emily-sweeney",
+    "tag": "Емілі Свіні",
+    "aliases": [],
+    "name": {
+      "uk": "Емілі Свіні",
+      "en": "Emily Sweeney"
+    },
+    "role": {
+      "uk": "журналістка соціального відео The Boston Globe",
+      "en": "Social video journalist at The Boston Globe"
+    },
+    "summary": {
+      "uk": "Емілі Свіні — журналістка соціального відео The Boston Globe. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Emily Sweeney — social video journalist at The Boston Globe. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "andy-sullivan",
     "tag": "Енді Салліван",
     "aliases": [],
@@ -4009,6 +4094,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент Reuters у Вашингтоні, пише про внутрішню політику США; член переговорної команди профспілки.",
       "en": "Reuters correspondent in Washington covering US domestic policy; member of the union's bargaining committee."
+    }
+  },
+  {
+    "slug": "andrew-donohue",
+    "tag": "Ендрю Донох'ю",
+    "aliases": [],
+    "name": {
+      "uk": "Ендрю Донох'ю",
+      "en": "Andrew Donohue"
+    },
+    "role": {
+      "uk": "редактор розслідувань некомерційного видання CalMatters",
+      "en": "Investigative editor at CalMatters"
+    },
+    "summary": {
+      "uk": "Ендрю Донох'ю — редактор розслідувань некомерційного видання CalMatters. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Andrew Donohue — investigative editor at CalMatters. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -6495,6 +6597,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "matt-karolian",
+    "tag": "Метт Кароліан",
+    "aliases": [],
+    "name": {
+      "uk": "Метт Кароліан",
+      "en": "Matt Karolian"
+    },
+    "role": {
+      "uk": "віцепрезидент Boston Globe Media з платформ і ШІ",
+      "en": "Vice president of platforms and AI at Boston Globe Media"
+    },
+    "summary": {
+      "uk": "Метт Кароліан — віцепрезидент Boston Globe Media з платформ і ШІ. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Matt Karolian — vice president of platforms and AI at Boston Globe Media. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "mathew-brady",
     "tag": "Метью Брейді",
     "aliases": [],
@@ -6726,6 +6845,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Понад шість років відповідав за цифрову трансформацію держави, у січні–липні 2026 року очолював Міноборони.",
       "en": "Led Ukraine's digital transformation for over six years; Minister of Defence from January to July 2026."
+    }
+  },
+  {
+    "slug": "mira-lowe",
+    "tag": "Міра Лоу",
+    "aliases": [],
+    "name": {
+      "uk": "Міра Лоу",
+      "en": "Mira Lowe"
+    },
+    "role": {
+      "uk": "деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU)",
+      "en": "Dean of the School of Journalism & Graphic Communication at Florida A&M University"
+    },
+    "summary": {
+      "uk": "Міра Лоу — деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU). Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Mira Lowe — dean of the School of Journalism & Graphic Communication at Florida A&M University. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -9600,6 +9736,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "cindy-royal",
+    "tag": "Сінді Роял",
+    "aliases": [],
+    "name": {
+      "uk": "Сінді Роял",
+      "en": "Cindy Royal"
+    },
+    "role": {
+      "uk": "професорка Школи журналістики й масових комунікацій Університету штату Техас",
+      "en": "Professor in the School of Journalism and Mass Communication at Texas State University"
+    },
+    "summary": {
+      "uk": "Сінді Роял — професорка Школи журналістики й масових комунікацій Університету штату Техас. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Cindy Royal — professor in the School of Journalism and Mass Communication at Texas State University. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "scott-disavino",
     "tag": "Скотт ДіСавіно",
     "aliases": [],
@@ -9775,6 +9928,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновник і генеральний директор південноафриканського незалежного видання Daily Maverick.",
       "en": "Co-founder and CEO of the South African independent outlet Daily Maverick."
+    }
+  },
+  {
+    "slug": "stale-grut",
+    "tag": "Столе Ґрут",
+    "aliases": [],
+    "name": {
+      "uk": "Столе Ґрут",
+      "en": "Ståle Grut"
+    },
+    "role": {
+      "uk": "керівник напряму технологій і свободи слова у фонді Fritt Ord",
+      "en": "Project lead for technology and freedom of expression at the Fritt Ord Foundation"
+    },
+    "summary": {
+      "uk": "Столе Ґрут — керівник напряму технологій і свободи слова у фонді Fritt Ord. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Ståle Grut — project lead for technology and freedom of expression at the Fritt Ord Foundation. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -10522,6 +10692,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський футболіст, чоловік Тейлор Свіфт; у статті Vanity Fair фігурує як «Редвуд».",
       "en": "American football player and Taylor Swift's husband; called \"Redwood\" in Vanity Fair's piece."
+    }
+  },
+  {
+    "slug": "tristan-werkmeister",
+    "tag": "Трістан Веркмайстер",
+    "aliases": [],
+    "name": {
+      "uk": "Трістан Веркмайстер",
+      "en": "Tristan Werkmeister"
+    },
+    "role": {
+      "uk": "старший продюсер CNN, запрошений викладач City St George's, University of London",
+      "en": "Senior producer at CNN and visiting lecturer at City St George's, University of London"
+    },
+    "summary": {
+      "uk": "Трістан Веркмайстер — старший продюсер CNN, запрошений викладач City St George's, University of London. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Tristan Werkmeister — senior producer at CNN and visiting lecturer at City St George's, University of London. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {

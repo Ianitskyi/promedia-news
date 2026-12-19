@@ -1,0 +1,45 @@
+{
+  "slug": "emily-sweeney",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Емілі Свіні",
+    "en": "Emily Sweeney"
+  },
+  "sort": {
+    "uk": "Свіні Емілі",
+    "en": "Sweeney Emily"
+  },
+  "role": {
+    "uk": "журналістка соціального відео The Boston Globe",
+    "en": "Social video journalist at The Boston Globe"
+  },
+  "summary": {
+    "uk": "Емілі Свіні — журналістка соціального відео The Boston Globe. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Emily Sweeney — social video journalist at The Boston Globe. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Емілі Свіні — журналістка соціального відео The Boston Globe.\n\nВона розповіла, що 2026 року стала першою в The Boston Globe журналісткою соціального відео — після того, як завірусився її репортаж, де вона була в спортивній куртці й говорила з бостонським акцентом. У прогнозі для Nieman Lab на 2027 рік вона пише, що на тлі ШІ-контенту редакції цінуватимуть самобутність і місцевий колорит.",
+    "en": "Emily Sweeney is social video journalist at The Boston Globe.\n\nShe says she became The Boston Globe's first social video journalist in 2026 after a news report she delivered in a track jacket and with a Boston accent went viral. In her Nieman Lab prediction for 2027 she writes that, amid AI content, newsrooms will value the quirky and authentically local."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/amidst-the-ai-slop-newsrooms-will-embrace-the-weird-and-authentically-local/",
+    "quote": "Emily Sweeney is a social video journalist at The Boston Globe."
+  },
+  "updated": "2026-12-19"
+}
