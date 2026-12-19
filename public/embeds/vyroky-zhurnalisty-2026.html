@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Вироки 2026 року за злочини проти журналістів — ProMedia</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<!-- Дані: Єдиний державний реєстр судових рішень, вироки № 134225642, 135175954, 136529288, 136730965, 141383756.
+     Реєстр джерел: docs/infographic-sources/vyroky-zhurnalisty-2026.md -->
+<style>
+:root{--ink:#141414;--muted:#6f6f6f;--grid:#e1e5ea;--blue:#2b7de9;--orange:#f07836;--bg:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 4px 14px}
+.tile{display:flex;align-items:center;gap:16px;border:1.5px solid var(--grid);border-radius:12px;padding:14px 18px;margin:0 0 22px}
+.big{font-size:clamp(44px,11vw,64px);font-weight:800;line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
+.tl{font-size:16px;font-weight:600;line-height:1.35}
+.tl small{display:block;color:var(--muted);font-weight:500;font-size:14px;margin-top:2px}
+h2{font-size:clamp(20px,4.6vw,26px);line-height:1.2;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 10px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{display:inline-block;width:14px;height:12px;border-radius:2px}
+.row{display:grid;grid-template-columns:minmax(120px,40%) 1fr;align-items:center;gap:10px;min-height:46px;border-radius:6px;padding:2px 4px;cursor:default}
+.row:hover,.row:focus-visible{background:#f3f6fa;outline:none}
+.name{font-size:15px;line-height:1.25}
+.name small{display:block;color:var(--muted);font-size:12.5px}
+.track{position:relative;height:22px}
+.bar{position:absolute;left:0;top:2px;height:18px;border-radius:0 4px 4px 0;background:var(--blue)}
+.bar.rel{background:var(--orange)}
+.val{position:absolute;top:0;padding-left:6px;font-weight:700;font-size:14px;line-height:22px;white-space:nowrap;font-variant-numeric:tabular-nums}
+.val.rel{color:var(--orange)}.val.pr{color:var(--blue)}
+.tip{position:absolute;z-index:3;pointer-events:none;background:#fff;border:1px solid var(--grid);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;max-width:260px;opacity:0;transition:opacity .12s}
+.src{color:var(--muted);font-size:12px;line-height:1.5;margin:12px 0 0}
+.src a{color:var(--muted)}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="tile"><div class="big" id="n"></div><div class="tl" id="nl"></div></div>
+  <h2 id="t"></h2>
+  <p class="sub" id="s"></p>
+  <div class="legend"><span><i class="sw" style="background:var(--orange)"></i><span id="l1"></span></span><span><i class="sw" style="background:var(--blue)"></i><span id="l2"></span></span></div>
+  <div id="chart" role="list"></div>
+  <p class="src" id="src"></p>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+<script>
+(function(){
+var L=/[?&]lang=en\b/.test(location.search)?"en":"uk";
+var T={uk:{
+ nl:"вироків із позбавленням волі<small>з 5 ухвалених у 2026 році за статтями 171 і 345-1 КК</small>",
+ t:"Скільки минуло від події до вироку",s:"Роки від дати події, описаної у вироку, до дати вироку",
+ l1:"звільнено від покарання через давність",l2:"призначено покарання",y:" р.",ev:"Подія: ",vd:"Вирок: ",out:"Покарання: ",reg:"Вирок у реєстрі",
+ src:'Джерело: <a href="https://reyestr.court.gov.ua/" target="_blank" rel="noopener">Єдиний державний реєстр судових рішень</a>, вироки, оприлюднені з 1 січня по 19 грудня 2026 року. Інфографіка: ProMedia'},
+ en:{
+ nl:"sentences involving imprisonment<small>out of 5 handed down in Ukraine in 2026 under Articles 171 and 345-1 of the Criminal Code</small>",
+ t:"Years from incident to verdict",s:"Years between the date of the incident described in the verdict and the date of the verdict",
+ l1:"released from punishment: statute of limitations expired",l2:"punishment imposed",y:" yrs",ev:"Incident: ",vd:"Verdict: ",out:"Outcome: ",reg:"Verdict in the register",
+ src:'Source: <a href="https://reyestr.court.gov.ua/" target="_blank" rel="noopener">Unified State Register of Court Decisions of Ukraine</a>, verdicts published 1 January – 19 December 2026. Infographic: ProMedia'}}[L];
+// [місто uk, що сталося uk, місто en, що сталося en, дата події, дата вироку, звільнено через давність, покарання uk, покарання en, № у реєстрі]
+var D=[
+ ["Ужгород","перешкоджання і побої","Uzhhorod","obstruction and battery","2014-07-15","2026-11-11",1,"штраф 850 грн, звільнений через давність","UAH 850 fine, released: limitation period expired","141383756"],
+ ["Київ, Дніпровський суд","удар, середньої тяжкості ушкодження","Kyiv, Dniprovskyi court","assault, moderate bodily harm","2017-06-08","2026-05-13",1,"звільнений від покарання через давність","released from punishment: limitation period expired","136529288"],
+ ["Рівне","поховальний вінок під дверима","Rivne","funeral wreath left at the door","2023-07-03","2026-05-19",0,"пробаційний нагляд на 2 роки","2 years of probation supervision","136730965"],
+ ["Київ, Печерський суд","перешкоджання зйомці","Kyiv, Pecherskyi court","obstructing filming","2023-04-17","2026-03-25",0,"штраф 850 грн","UAH 850 fine","135175954"],
+ ["Чорноморськ","погроза розправою","Chornomorsk","threat of violence","2024-10-25","2026-02-20",0,"пробаційний нагляд на 2 роки","2 years of probation supervision","134225642"]];
+var PRISON=0;
+function yrs(a,b){return Math.round((new Date(b)-new Date(a))/(365.25*864e5)*10)/10}
+function num(x){return L==="uk"?String(x).replace(".",","):String(x)}
+function dt(s){var p=s.split("-");return L==="uk"?p[2]+"."+p[1]+"."+p[0]:p[2]+"/"+p[1]+"/"+p[0]}
+document.documentElement.lang=L;
+document.getElementById("n").textContent=PRISON;document.getElementById("nl").innerHTML=T.nl;
+document.getElementById("t").textContent=T.t;document.getElementById("s").textContent=T.s;
+document.getElementById("l1").textContent=T.l1;document.getElementById("l2").textContent=T.l2;
+document.getElementById("src").innerHTML=T.src;
+var rows=D.map(function(d){return {d:d,y:yrs(d[4],d[5])}}).sort(function(a,b){return b.y-a.y});
+var MAX=Math.max.apply(null,rows.map(function(r){return r.y}));
+var chart=document.getElementById("chart"),tip=document.getElementById("tip");
+rows.forEach(function(o){
+  var d=o.d,rel=d[6]?"rel":"pr",city=L==="en"?d[2]:d[0],what=L==="en"?d[3]:d[1],out=L==="en"?d[8]:d[7];
+  var r=document.createElement("div");r.className="row";r.setAttribute("role","listitem");r.tabIndex=0;
+  var f=o.y/MAX,w='calc((100% - 66px) * '+f.toFixed(4)+')';
+  r.innerHTML='<div class="name"></div><div class="track"><div class="bar '+(d[6]?"rel":"")+'" style="width:'+w+'"></div><div class="val '+rel+'" style="left:'+w+'"></div></div>';
+  var nm=r.querySelector(".name");nm.textContent=city;var sm=document.createElement("small");sm.textContent=what;nm.appendChild(sm);
+  r.querySelector(".val").textContent=num(o.y)+T.y;
+  r.setAttribute("aria-label",city+", "+what+": "+num(o.y)+T.y+". "+out);
+  function show(){tip.innerHTML="";var b=document.createElement("b");b.textContent=city;tip.appendChild(b);
+    [T.ev+dt(d[4]),T.vd+dt(d[5]),T.out+out,T.reg+" № "+d[9]].forEach(function(s){tip.appendChild(document.createElement("br"));tip.appendChild(document.createTextNode(s))});
+    var bx=r.getBoundingClientRect();tip.style.top=(bx.bottom+window.scrollY+4)+"px";
+    tip.style.left=Math.max(4,Math.min(bx.left+bx.width*0.35,window.innerWidth-270))+"px";tip.style.opacity=1}
+  function hide(){tip.style.opacity=0}
+  r.addEventListener("mouseenter",show);r.addEventListener("mouseleave",hide);r.addEventListener("focus",show);r.addEventListener("blur",hide);
+  r.addEventListener("click",function(){tip.style.opacity==="1"?hide():show()});
+  chart.appendChild(r);
+});
+var wrap=document.querySelector(".wrap");function post(){var h=Math.ceil(wrap.getBoundingClientRect().height)+2;try{parent.postMessage({pmEmbedHeight:h},location.origin)}catch(e){}}if(window.ResizeObserver)new ResizeObserver(post).observe(wrap);
+window.addEventListener("load",post);window.addEventListener("resize",post);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(post);
+post();
+})();
+</script>
+</body>
+</html>
