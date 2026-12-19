@@ -1055,6 +1055,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bianka-ferrari",
+    "tag": "Б'янка Феррарі",
+    "aliases": [],
+    "name": {
+      "uk": "Б'янка Феррарі",
+      "en": "Bianca Ferrari"
+    },
+    "role": {
+      "uk": "журналістка, авторка The European Correspondent",
+      "en": "journalist, contributor to The European Correspondent"
+    },
+    "summary": {
+      "uk": "Співавторка розслідування The European Correspondent про заробіток на ШІ-провокаціях у соцмережах (2026).",
+      "en": "Co-author of The European Correspondent's investigation into making money from AI rage bait on social media (2026)."
+    }
+  },
+  {
     "slug": "bari-weiss",
     "tag": "Барі Вайс",
     "aliases": [
@@ -4507,6 +4524,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує відділом «Репортерів без кордонів» у Східній Європі та Центральній Азії.",
       "en": "Heads the Eastern Europe and Central Asia desk of Reporters Without Borders."
+    }
+  },
+  {
+    "slug": "zhoana-suaresh",
+    "tag": "Жоана Суареш",
+    "aliases": [],
+    "name": {
+      "uk": "Жоана Суареш",
+      "en": "Joana Soares"
+    },
+    "role": {
+      "uk": "журналістка, авторка The European Correspondent",
+      "en": "journalist, contributor to The European Correspondent"
+    },
+    "summary": {
+      "uk": "Співавторка розслідування The European Correspondent про заробіток на ШІ-провокаціях у соцмережах (2026).",
+      "en": "Co-author of The European Correspondent's investigation into making money from AI rage bait on social media (2026)."
     }
   },
   {
