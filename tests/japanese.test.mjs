@@ -52,7 +52,7 @@ test("Japanese routing: only translated stories, news site only", () => {
   assert.match(worker, /host === "news\.promedia\.report" \? NEWS_LANGUAGES : SITE_LANGUAGES/);
   const shell = read("public/js/promedia-global-shell.js");
   assert.match(shell, /\["ja","JA","日本語"\]/);
-  assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report"\];/);
+  assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report","promedia\.report"\];/);
   assert.match(read(".github/workflows/deploy-worker.yml"), /ensure-language-columns\.mjs pl,fr,ja/);
 });
 
@@ -64,4 +64,17 @@ test("Japanese: projects site has no Japanese — /ja/ redirects to English", as
   assert.equal(res.headers.get("Location"), "https://projects.promedia.report/en/project/test?x=1");
   const home = new URL("https://projects.promedia.report/ja");
   assert.equal((await handleProjectsPublicRoute(new Request(home), { DB: {} }, home)).headers.get("Location"), "https://projects.promedia.report/en/");
+});
+
+test("Japanese homepage promedia.report/ja/ and support page are built and linked", () => {
+  const ja = read("main-site/static/ja/index.html");
+  assert.match(ja, /<html lang="ja"/);
+  assert.match(ja, /<link rel="canonical" href="https:\/\/promedia.report\/ja\/">/);
+  assert.match(ja, /news\.promedia\.report\/ja\/\?sort=top">トップ</);
+  assert.match(read("main-site/static/ja/support/index.html"), /<h1>ProMediaを支援する<\/h1>/);
+  for (const p of ["main-site/static/index.html", "main-site/static/en/index.html", "main-site/static/fr/index.html"]) {
+    assert.match(read(p), /hreflang="ja" href="https:\/\/promedia.report\/ja\/"/, p);
+  }
+  assert.match(read("main-site/static/sitemap.xml"), /https:\/\/promedia.report\/ja\//);
+  assert.match(read("main-site/static-worker.js"), /"fr", "ja"\]; \/\/ pl/);
 });
