@@ -1843,7 +1843,7 @@ export const PEOPLE = [
     },
     "summary": {
       "uk": "Менеджерка спільноти «Друзі Кордону» сумського медіа «Кордон.Медіа», журналістка й редакторка з понад 10-річним досвідом.",
-      "en": "Community manager of Friends of Kordon at the Sumy-based outlet Kordon.Media; a journalist and editor with more than 10 years of experience."
+      "en": "Community manager of Friends of Kordon at Kordon.Media, an outlet covering the Sumy region; a journalist and editor with more than 10 years of experience."
     }
   },
   {
