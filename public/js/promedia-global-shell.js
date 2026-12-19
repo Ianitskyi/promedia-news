@@ -39,8 +39,8 @@
   const PL_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 29.11.2026
   // Французька (з 29.11.2026, етап 1) — поки лише головна promedia.report; решта сайтів відкривається англійською.
   const FR_HOSTS=["promedia.report","www.promedia.report","news.promedia.report","projects.promedia.report","about.promedia.report"]; // + news, projects, about з 30.11.2026
-  // Японська (з 19.12.2026) — лише Новини; решта сайтів японському читачеві відкривається англійською.
-  const JA_HOSTS=["news.promedia.report"];
+  // Японська (з 19.12.2026): Новини й головна promedia.report; решта сайтів — англійською, доки немає японської версії.
+  const JA_HOSTS=["news.promedia.report","promedia.report"];
   const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS,fr:FR_HOSTS,ja:JA_HOSTS};
   const langFor=(host)=>LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(host)?"en":lang;
   const t=L[lang];

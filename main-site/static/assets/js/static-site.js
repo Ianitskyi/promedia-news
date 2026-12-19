@@ -115,12 +115,12 @@
 
         // Pills show short project names only; the full title stays on the project page.
         const SHORT_NAMES = [
-          { test: /санта|santa/i, uk: "Таємний Санта", en: "Secret Santa", crh: "Gizli Santa", de: "Wichteln", pl: "Tajemniczy Mikołaj", fr: "Père Noël secret" },
-          { test: /спільнот|communit/i, uk: "Карта медійних спільнот", en: "Media Communities Map", crh: "Media cemiyetleri haritası", de: "Karte der Medien-Communitys", pl: "Mapa społeczności medialnych", fr: "Carte des communautés médiatiques" },
-          { test: /атлас|atlas/i, uk: "Атлас медіа", en: "Media Atlas", crh: "Mediya Atlası", de: "Medienatlas", pl: "Atlas mediów", fr: "Atlas des médias" },
-          { test: /proof|фактчек|fact-?check/i, uk: "Proof", en: "Proof", crh: "Proof", de: "Proof", pl: "Proof", fr: "Proof" },
-          { test: /automation lab/i, uk: "AI and Automation Lab 2.0", en: "AI and Automation Lab 2.0", crh: "AI and Automation Lab 2.0", de: "AI and Automation Lab 2.0", pl: "AI and Automation Lab 2.0", fr: "AI and Automation Lab 2.0" },
-          { test: /журфак|journalism school|faculties of journalism/i, uk: "Рейтинг журфаків", en: "J-school ranking", crh: "Jurnalistika fakultetleri reytingi", de: "Journalistik-Ranking", pl: "Ranking kierunków dziennikarskich", fr: "Classement des écoles de journalisme" }
+          { test: /санта|santa/i, uk: "Таємний Санта", en: "Secret Santa", crh: "Gizli Santa", de: "Wichteln", pl: "Tajemniczy Mikołaj", fr: "Père Noël secret", ja: "シークレットサンタ" },
+          { test: /спільнот|communit/i, uk: "Карта медійних спільнот", en: "Media Communities Map", crh: "Media cemiyetleri haritası", de: "Karte der Medien-Communitys", pl: "Mapa społeczności medialnych", fr: "Carte des communautés médiatiques", ja: "メディア・コミュニティ・マップ" },
+          { test: /атлас|atlas/i, uk: "Атлас медіа", en: "Media Atlas", crh: "Mediya Atlası", de: "Medienatlas", pl: "Atlas mediów", fr: "Atlas des médias", ja: "メディア・アトラス" },
+          { test: /proof|фактчек|fact-?check/i, uk: "Proof", en: "Proof", crh: "Proof", de: "Proof", pl: "Proof", fr: "Proof", ja: "Proof" },
+          { test: /automation lab/i, uk: "AI and Automation Lab 2.0", en: "AI and Automation Lab 2.0", crh: "AI and Automation Lab 2.0", de: "AI and Automation Lab 2.0", pl: "AI and Automation Lab 2.0", fr: "AI and Automation Lab 2.0", ja: "AI and Automation Lab 2.0" },
+          { test: /журфак|journalism school|faculties of journalism/i, uk: "Рейтинг журфаків", en: "J-school ranking", crh: "Jurnalistika fakultetleri reytingi", de: "Journalistik-Ranking", pl: "Ranking kierunków dziennikarskich", fr: "Classement des écoles de journalisme", ja: "ジャーナリズム学部ランキング" }
         ];
         // Fixed order on the strip: Santa, Atlas, Communities map, J-school ranking, then the rest as they come.
         const ORDER = [/санта|santa/i, /атлас|atlas/i, /спільнот|communit/i, /журфак|journalism school|faculties of journalism/i];
@@ -139,6 +139,8 @@
             ? (p.titlePl || p.titleEn || p.title_en || p.title)
             : lang === "fr"
             ? (p.titleFr || p.titleEn || p.title_en || p.title)
+            : lang === "ja"
+            ? (p.titleJa || p.titleEn || p.title_en || p.title)
             : lang === "crh"
               ? (p.titleCrh || p.title_crh || p.title)
               : p.title;
@@ -188,6 +190,11 @@
           eyebrow: "Actualités",
           title: "Actualités de ProMedia",
           all: "Tous les contenus"
+        },
+        ja: {
+          eyebrow: "ニュース",
+          title: "ProMediaニュース",
+          all: "すべての記事"
         }
       }[lang] || {};
       const section = document.createElement("section");
