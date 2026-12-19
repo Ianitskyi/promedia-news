@@ -157,7 +157,7 @@ async function resolveBodyRemote(a) {
       // Одне фото не повинно зупиняти публікацію всіх новин: прибираємо його разом із підписом.
       console.log(`::warning::Body photo ${key} (${spec.url}) skipped: ${e.message}`);
     }
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
       if (!a[k]) continue;
       a[k] = url
         ? a[k].split(`⟦REMOTE:${key}⟧`).join(url)
@@ -194,11 +194,11 @@ async function resolveBodyCommons(a) {
     // Дужки в адресі ламають Markdown-картинку ![…](…) — кодуємо їх.
     url = String(url).replace(/\(/g, '%28').replace(/\)/g, '%29');
     const lic = credit.licenceUrl ? `[${credit.licence}](${credit.licenceUrl})` : credit.licence;
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
       if (!a[k]) continue;
       a[k] = a[k].split(`⟦COMMONS:${key}⟧`).join(url);
       const who = typeof credit.author === 'object'
-        ? (credit.author[{bodyMd: 'uk', bodyMdEn: 'en', bodyMdCrh: 'crh', bodyMdDe: 'de', bodyMdPl: 'pl', bodyMdFr: 'fr'}[k]] || credit.author.en || credit.author.uk)
+        ? (credit.author[{bodyMd: 'uk', bodyMdEn: 'en', bodyMdCrh: 'crh', bodyMdDe: 'de', bodyMdPl: 'pl', bodyMdFr: 'fr', bodyMdJa: 'ja'}[k]] || credit.author.en || credit.author.uk)
         : credit.author;
       for (const t of ['АВТОР', 'AUTHOR', 'MÜELLİF']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(who);
       for (const t of ['ЛІЦЕНЗІЯ', 'LICENCE', 'LİTSENZİYA']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(lic);
@@ -252,7 +252,7 @@ function coverMeta(a) {
 // Long articles in four languages exceed D1's per-statement limit (SQLITE_TOOBIG, 26.11.2026):
 // the INSERT carries only the Ukrainian body, and each translation is written by its own UPDATE.
 function bodyUpdates(a) {
-  return [['body_md_en', a.bodyMdEn], ['body_md_crh', a.bodyMdCrh], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : null], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : null], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : null]]
+  return [['body_md_en', a.bodyMdEn], ['body_md_crh', a.bodyMdCrh], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : null], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : null], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : null], ['body_md_ja', a.titleJa ? (a.bodyMdJa || '') : null]]
     .filter(([, v]) => v)
     .map(([col, v]) => `UPDATE articles SET ${col} = ${q(v)} WHERE slug = ${q(a.slug)};`).join('\n  ');
 }
@@ -264,7 +264,7 @@ function hasCompleteTranslation(title, body) {
 }
 
 function revisionBodyUpdates(a, marker) {
-  return [['body_md_en', hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? a.bodyMdEn : undefined], ['body_md_crh', hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? a.bodyMdCrh : undefined], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : undefined], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : undefined], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : undefined]]
+  return [['body_md_en', hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? a.bodyMdEn : undefined], ['body_md_crh', hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? a.bodyMdCrh : undefined], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : undefined], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : undefined], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : undefined], ['body_md_ja', a.titleJa ? (a.bodyMdJa || '') : undefined]]
     .filter(([, v]) => v !== undefined)
     .map(([col, v]) => `UPDATE articles SET ${col} = ${q(v)} WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});`).join('\n    ');
 }
@@ -622,7 +622,7 @@ for (const f of files) {
     let newCover = null;
     if (a.cover?.commonsFile) {
       const credit = await commonsInfo(a.cover.commonsFile, a.cover.width);
-      for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) if (a[k]) a[k] = fillCredit(a[k], credit);
+      for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) if (a[k]) a[k] = fillCredit(a[k], credit);
       fillCaption(a.cover, credit);
       if (coverDue) {
         newCover = credit.thumb;
@@ -635,7 +635,7 @@ for (const f of files) {
       newCover = a.cover.url;
       console.log(`New cover for ${a.slug}: ${a.cover.url}`);
     }
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
       if (a[k] && /⟦[^⟧]+⟧/.test(a[k])) throw Error(`Unfilled placeholder in ${k} of ${f}`);
     }
     // Лише новий кадр без заміни фото (04.12.2026, Мона Чалабі: автокадр обрав руку замість обличчя):
@@ -681,6 +681,7 @@ for (const f of files) {
       ${a.titleDe ? `title_de = ${q(a.titleDe)}, ${a.excerptDe ? `excerpt_de = ${q(a.excerptDe)},` : ''} de_translated_at = ${q(updatedAt)},` : ''}
       ${a.titlePl ? `title_pl = ${q(a.titlePl)}, ${a.excerptPl ? `excerpt_pl = ${q(a.excerptPl)},` : ''} pl_translated_at = ${q(updatedAt)},` : ''}
       ${a.titleFr ? `title_fr = ${q(a.titleFr)}, ${a.excerptFr ? `excerpt_fr = ${q(a.excerptFr)},` : ''} fr_translated_at = ${q(updatedAt)},` : ''}
+      ${a.titleJa ? `title_ja = ${q(a.titleJa)}, ${a.excerptJa ? `excerpt_ja = ${q(a.excerptJa)},` : ''} ja_translated_at = ${q(updatedAt)},` : ''}
       tags = ${q(JSON.stringify(a.tags || []))},
       ${Array.isArray(a.relatedMediaIds) && a.relatedMediaIds.length ? `related_media_ids = ${q(JSON.stringify(a.relatedMediaIds))},` : ''}
       is_important = ${a.isImportant === undefined ? 'is_important' : (a.isImportant ? 1 : 0)},
@@ -725,7 +726,7 @@ for (const f of files) {
   } else if (a.cover?.commonsFile) {
     const credit = await commonsInfo(a.cover.commonsFile, a.cover.width);
     console.log(`Cover: ${credit.page} — ${credit.author}, ${credit.licence}`);
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) if (a[k]) a[k] = fillCredit(a[k], credit);
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) if (a[k]) a[k] = fillCredit(a[k], credit);
     fillCaption(a.cover, credit);
     const img = await fetch(credit.thumb, {headers: {'User-Agent': UA}});
     if (!img.ok) throw Error('Cover download ' + img.status);
@@ -739,7 +740,7 @@ for (const f of files) {
       coverUrl = credit.thumb;
     }
   }
-  for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+  for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
     if (a[k] && /⟦[^⟧]+⟧/.test(a[k])) throw Error(`Unfilled placeholder in ${k} of ${f}`);
   }
   if (a.cover?.caption && /⟦[^⟧]+⟧/.test(JSON.stringify(a.cover.caption))) throw Error(`Unfilled placeholder in cover.caption of ${f}`);
@@ -748,12 +749,12 @@ for (const f of files) {
   const now = new Date().toISOString();
   const published = a.publishedAt || (a.publishAt ? new Date(a.publishAt).toISOString() : now);
   // Німецька (з 26.11.2026) і польська (з 29.11.2026) версії: якщо в JSON є titleDe/bodyMdDe чи titlePl/bodyMdPl —
-  // публікуємо їх одразу, без автоперекладу (і без денного ліміту польського архіву).
+  // публікуємо їх одразу, без автоперекладу (і без денного ліміту польського архіву). Так само французька й японська (19.12.2026).
   const sql = `INSERT INTO articles (slug, title, title_en, title_crh, excerpt, excerpt_en, excerpt_crh,
-    body_md, body_md_en, body_md_crh, title_de, excerpt_de, body_md_de, de_translated_at, title_pl, excerpt_pl, body_md_pl, pl_translated_at, title_fr, excerpt_fr, body_md_fr, fr_translated_at, cover_image_url, cover_crop_data, tags, related_media_ids, is_important, card_style, status, author_id,
+    body_md, body_md_en, body_md_crh, title_de, excerpt_de, body_md_de, de_translated_at, title_pl, excerpt_pl, body_md_pl, pl_translated_at, title_fr, excerpt_fr, body_md_fr, fr_translated_at, title_ja, excerpt_ja, body_md_ja, ja_translated_at, cover_image_url, cover_crop_data, tags, related_media_ids, is_important, card_style, status, author_id,
     published_at, created_at, updated_at)
   SELECT ${[a.slug, a.title, a.titleEn, a.titleCrh, a.excerpt || '', a.excerptEn, a.excerptCrh,
-    a.bodyMd, a.bodyMdEn ? '' : a.bodyMdEn, a.bodyMdCrh ? '' : a.bodyMdCrh, a.titleDe || null, a.titleDe ? (a.excerptDe || '') : null, a.titleDe ? '' : null, a.titleDe ? now : null, a.titlePl || null, a.titlePl ? (a.excerptPl || '') : null, a.titlePl ? '' : null, a.titlePl ? now : null, a.titleFr || null, a.titleFr ? (a.excerptFr || '') : null, a.titleFr ? '' : null, a.titleFr ? now : null, coverUrl, coverMeta(a),
+    a.bodyMd, a.bodyMdEn ? '' : a.bodyMdEn, a.bodyMdCrh ? '' : a.bodyMdCrh, a.titleDe || null, a.titleDe ? (a.excerptDe || '') : null, a.titleDe ? '' : null, a.titleDe ? now : null, a.titlePl || null, a.titlePl ? (a.excerptPl || '') : null, a.titlePl ? '' : null, a.titlePl ? now : null, a.titleFr || null, a.titleFr ? (a.excerptFr || '') : null, a.titleFr ? '' : null, a.titleFr ? now : null, a.titleJa || null, a.titleJa ? (a.excerptJa || '') : null, a.titleJa ? '' : null, a.titleJa ? now : null, coverUrl, coverMeta(a),
     JSON.stringify(a.tags || []), JSON.stringify(Array.isArray(a.relatedMediaIds) ? a.relatedMediaIds : [])].map(q).join(', ')}, ${a.isImportant ? 1 : 0}, ${q(a.cardStyle || 'auto')},
     ${scheduledFor ? "'draft'" : "'published'"}, ${Number(author.id)}, ${q(published)}, ${q(now)}, ${q(now)}
   WHERE NOT EXISTS (SELECT 1 FROM articles WHERE slug = ${q(a.slug)});

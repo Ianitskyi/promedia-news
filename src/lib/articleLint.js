@@ -169,7 +169,7 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
   if (leadWords > LEAD_MAX_WORDS) add("lead-length", "error", firstPara.slice(0, 120) + (firstPara.length > 120 ? "…" : ""), `${leadWords} слів`);
 
   // Зламані посилання в усіх мовних версіях: [текст](адреса), де адреса не https://, /…, mailto: чи службова.
-  for (const key of ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"]) {
+  for (const key of ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr", "bodyMdJa"]) {
     const text = String(a[key] || "");
     for (const m of text.matchAll(/\]\(([^)\s]*)\)/g)) {
       if (/^(https?:\/\/|\/|mailto:|⟦)/.test(m[1])) continue;
@@ -220,7 +220,7 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
   }
 
   // Заборонене.
-  const allBodies = ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"].map(k => String(a[k] || "")).join("\n");
+  const allBodies = ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr", "bodyMdJa"].map(k => String(a[k] || "")).join("\n");
   const wiki = allBodies.match(/https?:\/\/[^\s)]*wikipedia\.org[^\s)]*/i);
   if (wiki) add("wikipedia", "error", wiki[0]);
   const banned = allBodies.match(/https?:\/\/[^\s)]*(?:hvylya\.net|glavcom\.ua|strana\.(?:ua|today|news)|(?<![\w.-])112\.ua\b)[^\s)]*/i);
