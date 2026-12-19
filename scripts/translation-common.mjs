@@ -3,7 +3,7 @@
 import {execFileSync} from 'node:child_process';
 
 export const DB = 'promedia-news';
-export const LANGS = ['de', 'pl', 'fr'];
+export const LANGS = ['de', 'pl', 'fr', 'ja']; // ja — з 19.12.2026, лише новини
 
 export function d1(sqlOrFile, isFile = false) {
   const out = execFileSync('npx', ['wrangler', 'd1', 'execute', DB, '--remote', '--json', isFile ? '--file' : '--command', sqlOrFile],
