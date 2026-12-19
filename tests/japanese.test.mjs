@@ -15,9 +15,9 @@ test("Japanese: Ukrainian-based place names (Government of Japan, 31.03.2022), n
   assert.equal(normalizeJapanese(ok), ok, "URLs stay untouched");
 });
 
-test("Japanese: news only, with the same daily archive limit; projects are not translated", async () => {
+test("Japanese: news and projects, with the same daily archive limit for news", async () => {
   assert.equal(ENABLED.ja.articles, true);
-  assert.equal(ENABLED.ja.projects, false);
+  assert.equal(ENABLED.ja.projects, true);
   assert.equal(ENABLED.ja.articlesPerDay, 25);
   assert.ok(ENABLED.ja.maxArticlesPerRun <= 2);
   assert.equal(LANGUAGES.ja.name, "Japanese");
@@ -49,21 +49,26 @@ test("Japanese routing: only translated stories, news site only", () => {
   assert.match(pub, /lang === "ja" && !article\.title_ja\) return Response\.redirect\(`\$\{baseUrl\}\/en\/article/);
   assert.match(pub, /ja: JA_READY/);
   const worker = read("src/worker.js");
-  assert.match(worker, /host === "news\.promedia\.report" \? NEWS_LANGUAGES : SITE_LANGUAGES/);
+  assert.match(worker, /host === "news\.promedia\.report" \|\| host === "projects\.promedia\.report" \? NEWS_LANGUAGES : SITE_LANGUAGES/);
   const shell = read("public/js/promedia-global-shell.js");
   assert.match(shell, /\["ja","JA","日本語"\]/);
-  assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report","promedia\.report"\];/);
+  assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report","promedia\.report","projects\.promedia\.report"\];/);
   assert.match(read(".github/workflows/deploy-worker.yml"), /ensure-language-columns\.mjs pl,fr,ja/);
 });
 
-test("Japanese: projects site has no Japanese — /ja/ redirects to English", async () => {
+test("Japanese projects: untranslated project redirects to English, labels in Japanese", async () => {
   const { handleProjectsPublicRoute } = await import("../src/routes/projects.js");
-  const url = new URL("https://projects.promedia.report/ja/project/test?x=1");
-  const res = await handleProjectsPublicRoute(new Request(url), { DB: {} }, url);
+  const row = { slug: "test", title: "Тест", title_en: "Test", publication_status: "published", tags: "[]" };
+  const db = { prepare: () => ({ bind: () => ({ first: async () => row }) }) };
+  const url = new URL("https://projects.promedia.report/ja/project/test");
+  const res = await handleProjectsPublicRoute(new Request(url), { DB: db }, url);
   assert.equal(res.status, 302);
-  assert.equal(res.headers.get("Location"), "https://projects.promedia.report/en/project/test?x=1");
-  const home = new URL("https://projects.promedia.report/ja");
-  assert.equal((await handleProjectsPublicRoute(new Request(home), { DB: {} }, home)).headers.get("Location"), "https://projects.promedia.report/en/");
+  assert.equal(res.headers.get("Location"), "https://projects.promedia.report/en/project/test");
+  row.title_ja = "テスト"; row.excerpt_ja = "説明";
+  const page = await (await handleProjectsPublicRoute(new Request(url), { DB: db }, url)).text();
+  assert.match(page, /<html lang="ja">/);
+  assert.match(page, /hreflang="ja" href="https:\/\/projects.promedia.report\/ja\/project\/test"/);
+  assert.match(page, /テスト/);
 });
 
 test("Japanese homepage promedia.report/ja/ and support page are built and linked", () => {

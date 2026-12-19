@@ -10,13 +10,14 @@
 
   var KYIV = "Europe/Kyiv";
   var RELATIVE_MS = 3 * 60 * 60 * 1000;
-  var LOCALES = { uk: "uk-UA", en: "en-GB", de: "de-DE", pl: "pl-PL", fr: "fr-FR", crh: "uk-UA" };
+  var LOCALES = { uk: "uk-UA", en: "en-GB", de: "de-DE", pl: "pl-PL", fr: "fr-FR", ja: "ja-JP", crh: "uk-UA" };
   var WORDS = {
     uk: { now: "щойно", today: "Сьогодні", yesterday: "Вчора", kyiv: "за Києвом" },
     en: { now: "just now", today: "Today", yesterday: "Yesterday", kyiv: "Kyiv time" },
     de: { now: "gerade eben", today: "Heute", yesterday: "Gestern", kyiv: "Kyjiw" },
     pl: { now: "przed chwilą", today: "Dzisiaj", yesterday: "Wczoraj", kyiv: "czasu kijowskiego" },
     fr: { now: "à l’instant", today: "Aujourd’hui", yesterday: "Hier", kyiv: "heure de Kyiv" },
+    ja: { now: "たった今", today: "今日", yesterday: "昨日", kyiv: "キーウ時間" },
     crh: { now: "şimdi", today: "Bugün", yesterday: "Dün", kyiv: "Kyiv vaqtı" }
   };
   var CRH_MONTHS = ["yanvar", "fevral", "mart", "aprel", "mayıs", "iyün", "iyül", "avgust", "sentâbr", "oktâbr", "noyabr", "dekabr"];

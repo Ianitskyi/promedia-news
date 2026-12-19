@@ -30,7 +30,7 @@ export const OPENAI_NEW_ONLY_DAYS = 3;
 export const NEW_ONLY_SQL = (alias) => `datetime(${alias}.published_at) >= datetime('now', '-${OPENAI_NEW_ONLY_DAYS} days')`;
 export const PL_ARTICLES_PER_DAY = 25;
 export const FR_ARTICLES_PER_DAY = 25;
-// Японська (рішення Андрія Яніцького, 19.12.2026): лише новини (проєкти й інші сайти — англійською),
+// Японська (рішення Андрія Яніцького, 19.12.2026): новини й проєкти («Роби по черзі» — головна, проєкти, «Про нас»),
 // тільки переклад ШІ без людської вичитки, архів — з тим самим денним лімітом, що й польська та французька.
 export const JA_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
@@ -38,7 +38,7 @@ export const ENABLED = {
   // Французька, етап 3/3 (30.11.2026): проєкти й новини з тим самим денним лімітом архіву, що й у польської
   // (окремий лічильник). Разом польська й французька — не більше 4 новин за один запуск cron.
   fr: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: FR_ARTICLES_PER_DAY },
-  ja: { projects: false, articles: true, maxItemsPerRun: 2, maxArticlesPerRun: 2, articlesPerDay: JA_ARTICLES_PER_DAY }
+  ja: { projects: true, articles: true, maxItemsPerRun: 2, maxArticlesPerRun: 2, articlesPerDay: JA_ARTICLES_PER_DAY }
 };
 
 // ---------- Польська ----------
