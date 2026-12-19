@@ -18,3 +18,17 @@ export async function keepSingleLead(db, { id, slug }) {
   await db.prepare(id != null ? RESET_OTHER_LEADS_BY_ID_SQL : RESET_OTHER_LEADS_BY_SLUG_SQL).bind(key).run();
   return true;
 }
+
+// Значення card_style, яке записує правка вже опублікованого матеріалу з JSON
+// (scripts/publish-article-from-json.mjs). Позначку «головна», поставлену в адмінці,
+// правка з файлу не знімає: у JSON агенти пишуть "cardStyle": "auto" лише для того, щоб
+// стаття не стала головною під час першої публікації (19.12.2026 так злетіла головна,
+// яку Софія Дубік поставила в адмінці інтерв'ю «Кордон.Медіа»; рішення Андрія Яніцького).
+// Зняти позначку з файлу можна лише явно: "dropLead" з тим самим значенням, що й "revision".
+export function editCardStyleSql({ cardStyle, revision, raiseToTop, dropLead } = {}) {
+  if (cardStyle === "hero") return raiseToTop === revision ? "'hero'" : "card_style";
+  if (cardStyle === "text") return "'text'";
+  if (dropLead && dropLead === revision) return "'auto'";
+  if (cardStyle === "auto") return "CASE WHEN card_style = 'hero' THEN 'hero' ELSE 'auto' END";
+  return "card_style";
+}

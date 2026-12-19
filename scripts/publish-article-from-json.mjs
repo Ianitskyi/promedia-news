@@ -19,6 +19,7 @@ import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
+import {editCardStyleSql} from '../src/lib/leadStory.js';
 import {proofErrors} from './lib/proofGates.mjs';
 import {reviewsNeeded} from './lib/review-gate.mjs';
 import {GAP_MIN, nextSlot, kyivIso} from './schedule-check.mjs';
@@ -666,7 +667,8 @@ for (const f of files) {
     // Лише два варіанти: «З фото на першій» (hero) і звичайна картка (auto).
     if (a.cardStyle && !['hero', 'text'].includes(a.cardStyle)) a.cardStyle = 'auto';
     const raise = a.cardStyle === 'hero' && a.raiseToTop === a.revision;
-    const cardStyle = a.cardStyle === 'hero' && !raise ? null : a.cardStyle;
+    // Позначку «головна» з адмінки правка з файлу не знімає (19.12.2026), див. editCardStyleSql.
+    const cardStyleSql = editCardStyleSql(a);
     // Німецька (titleDe/excerptDe/bodyMdDe) і польська (titlePl/excerptPl/bodyMdPl, з 29.11.2026) версії з JSON
     // записуються разом із правкою; той самий час у *_translated_at і updated_at, щоб автопереклад їх не перезаписав.
     // Порожній relatedMediaIds у правці не стирає картки медіа, додані через content/related-media.json
@@ -682,7 +684,7 @@ for (const f of files) {
       tags = ${q(JSON.stringify(a.tags || []))},
       ${Array.isArray(a.relatedMediaIds) && a.relatedMediaIds.length ? `related_media_ids = ${q(JSON.stringify(a.relatedMediaIds))},` : ''}
       is_important = ${a.isImportant === undefined ? 'is_important' : (a.isImportant ? 1 : 0)},
-      card_style = ${cardStyle ? q(cardStyle) : 'card_style'},
+      card_style = ${cardStyleSql},
       ${newCover ? `cover_image_url = ${q(newCover)}, cover_crop_data = ${q(coverMeta(a))},` : ''}
       ${!newCover && focusSql ? `cover_crop_data = ${focusSql},` : ''}
       updated_at = ${q(updatedAt)}
