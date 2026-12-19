@@ -24,9 +24,9 @@ export default {
         return Response.redirect(`https://news.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}${rest || "/"}${url.search}`, 301);
       }
       if (section === "contacts") {
-        return Response.redirect(`https://about.promedia.report${lp(["en", "crh", "de", "pl", "fr"])}/`, 301);
+        return Response.redirect(`https://about.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}/`, 301);
       }
-      const base = `https://projects.promedia.report${lp(["en", "crh", "de", "pl", "fr"])}`;
+      const base = `https://projects.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}`;
       const slug = rest.match(/^\/([A-Za-z0-9-]+)\/?$/);
       if (slug && slug[1] !== "category") return Response.redirect(`${base}/project/${slug[1]}`, 301);
       return Response.redirect(`${base}/`, 301);

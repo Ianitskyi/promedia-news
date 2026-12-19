@@ -3,7 +3,7 @@
 # The script stops if an English string below is no longer found, so a changed text is never left untranslated.
 # Japanese rules: CLAUDE_CODE_NEWS_EDITING.md, section «Японська версія» (キーウ, ハルキウ, オデーサ; 「…」 quotes).
 # Japanese is machine translation without human proofreading (decision of Andrii Ianitskyi, 19.12.2026).
-# Projects are linked in Japanese (stage 2); «About us» is linked in English until its Japanese version exists.
+# Projects and «About us» exist in Japanese (19.12.2026); the header links come from the shared shell.
 import pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent / "static"

@@ -52,7 +52,7 @@ test("Japanese routing: only translated stories, news site only", () => {
   assert.match(worker, /host === "news\.promedia\.report" \|\| host === "projects\.promedia\.report" \? NEWS_LANGUAGES : SITE_LANGUAGES/);
   const shell = read("public/js/promedia-global-shell.js");
   assert.match(shell, /\["ja","JA","日本語"\]/);
-  assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report","promedia\.report","projects\.promedia\.report"\];/);
+  assert.match(shell, /const JA_HOSTS=\["news\.promedia\.report","promedia\.report","projects\.promedia\.report","about\.promedia\.report"\];/);
   assert.match(read(".github/workflows/deploy-worker.yml"), /ensure-language-columns\.mjs pl,fr,ja/);
 });
 
@@ -82,4 +82,13 @@ test("Japanese homepage promedia.report/ja/ and support page are built and linke
   }
   assert.match(read("main-site/static/sitemap.xml"), /https:\/\/promedia.report\/ja\//);
   assert.match(read("main-site/static-worker.js"), /"fr", "ja"\]; \/\/ pl/);
+});
+
+test("Japanese «About us» about.promedia.report/ja/ is built without Ukrainian text", () => {
+  const ja = read("about-site/public/ja/index.html");
+  assert.match(ja, /<html lang="ja">/);
+  assert.match(ja, /<h1>2025年から、ウクライナで<em>独立系メディア<\/em>と責任あるコミュニケーションを育てています<\/h1>/);
+  assert.match(read("about-site/public/index.html"), /hreflang="ja" href="https:\/\/about.promedia.report\/ja\/"/);
+  assert.match(read("about-site/public/sitemap.xml"), /<loc>https:\/\/about.promedia.report\/ja\/<\/loc>/);
+  assert.match(read("about-site/build-translations.py"), /for lang in \("en", "crh", "de", "pl", "fr", "ja"\):/);
 });

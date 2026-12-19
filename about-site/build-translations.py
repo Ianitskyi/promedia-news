@@ -1,4 +1,4 @@
-# Builds the English, Crimean Tatar, German and Polish versions of about.promedia.report from public/index.html.
+# Builds the English, Crimean Tatar, German, Polish, French and Japanese versions of about.promedia.report from public/index.html.
 # Run after every change to the Ukrainian page:  python3 about-site/build-translations.py
 # Each Ukrainian string that changed needs a new line in T below; the script stops if a string is missing.
 # The Crimean Tatar text is a draft for review by a native speaker (docs/CRIMEAN_TATAR_TRANSLATION_RULES.md).
@@ -375,13 +375,93 @@ FR = [
     'Rapports',
 ]
 
+# Japanese (19.12.2026): machine translation from the English column, no human proofreading (decision of Andrii Ianitskyi).
+# Names of people and media stay in Latin letters, as in the other languages; place names follow the Government of Japan (キーウ, オデーサ…).
+JA = [
+    "NGO「ProMedia」は、調査研究、オープンデータを活用したツール、研修を通じて、ウクライナの独立系メディアとコミュニケーションを育てています。私たちについて、成果、プロジェクト、チーム。",
+    "メディアと市民社会組織を強くします：メディア開発、調査研究、コミュニケーション、研修。",
+    "ProMediaは、ジャーナリストとコミュニケーションの専門家が設立した非政府組織です。ウクライナのメディアと市民社会組織が、読者をより深く理解し、新しいプロダクトを育て、組織のレジリエンスを高め、より強くなれるよう支援しています。",
+    "独立系メディアが自らと読者をより深く理解し、プロダクトを育て、コミュニティを築き、組織のレジリエンスを高めるお手伝いをします。",
+    "チームが根拠に基づいた判断を下せるよう、メディア市場、読者、コンテンツ、コミュニケーションを調査しています。",
+    "市民社会組織や社会的に重要な取り組みが、倫理基準を守りながら、自らの活動を分かりやすく説得力をもって伝えられるよう支援しています。",
+    "学術的なアプローチと実践を組み合わせた研修プログラムをつくっています：講義、セミナー、シミュレーションゲーム、チーム育成のためのラボ。",
+    "ジャーナリストのAndrii IanitskyiとAnna Rodichkinaが、メディアとコミュニケーションに関するニュースレターを始める。ここからProMediaというブランドが生まれた。",
+    "ニュースレターをもとに、メディアについての動画プロジェクト「Deadline」がYouTubeで始まる。",
+    "Kateryna HryshchenkoとAnastasiia SimonovaがAndriiとAnnaに加わる。志を同じくする4人で非政府組織を登録した。",
+    "メディア市場とジャーナリズム教育を調べるための、初めての独自オンラインツール",
+    "ウクライナのジャーナリズム学部ランキング、メディア・コミュニティ・マップ、メディア・アトラスを公開。",
+    "ジャーナリストと市民社会組織の関係者を対象に4回のワークショップを開催し、IWPRおよび地域報道発展研究所（IRRP）との共同プロジェクトを実施。",
+    "組織開発とファンドレイジングを担当。メディア・コミュニケーション・マネージャー。これまでにウクライナ国家雇用庁で広報責任者を務め、テレビ局Espresoでデジタルプラットフォームの開発を率い、キーウ経済大学（KSE）ジャーナリズム・センターとキーウ独立メディア労働組合の代表を務めた。",
+    "組織開発と倫理・職業基準の順守を担当。20年の経験を持つ編集者・ジャーナリスト。チャリティー・プロジェクトや大規模イベントを手がけてきた。オデーサのMilitary Film Weekの共同創設者。",
+    "チームでのコピーライティングとストーリーテリングを担当。ビジネス、経済、金融分野の取材経験を持つジャーナリスト・編集者。Forbes UkraineやInterfax-Ukraineなど、主要なビジネスメディアで長年働いてきた。",
+    "SNSとクリエイティブな動画コンテンツを担当。コミュニケーション、映像制作、デザインの経験を持つ。ビジュアルスタイルの開発から人々の物語づくりまでの技能を組み合わせ、組織の活動を読者にとってより身近で分かりやすいものにしている。",
+    "組織内のコミュニケーションを担当。以前はダニーロ王大学（イヴァーノ＝フランキーウシク）でコピーライターを務め、現在はウクライナ・カトリック大学（リヴィウ）の学生キャリアセンターでコミュニケーション担当として働いている。",
+    "NGO「ProMedia」、2027年予算で公共放送Suspilneに39億フリヴニャを配分するよう政府と議会に要請",
+    "NGO「ProMedia」、Mykhailo TkachとYaroslav Bondarenkoの拘束について捜査を求める",
+    "NGO「ProMedia」、6つの州のオープンデータへのアクセス回復を支持",
+    "政府と議会に対するNGO「ProMedia」の訴え",
+    "NGO「ProMedia」理事長Andrii Ianitskyi、ウクライナ情報サービスのインタビューで。",
+    "Anastasiia Simonova：「Military Film Weekは市民が兵士を理解する助けになる」",
+    "Andrii Ianitskyi：「メディアがうそをつけば、命が失われることもある」",
+    "二重の圧力の下で創意工夫を見せるウクライナのメディア",
+    "なぜメディア向け助成金コンテストが全国テレソンに取って代わるべきなのか（ウクライナ語）",
+    "厳しい冬を前に。ウクライナのメディアはどう働いているか",
+    "The Fix MediaによるAndrii Ianitskyiとの対話",
+    "ウクライナ情報サービスのインタビュー",
+    "Press Emblem CampaignへのAndrii Ianitskyiの寄稿",
+    "LIGA.netへのAndrii Ianitskyiの寄稿",
+    "メディアは民主主義のインフラである",
+    "と責任あるコミュニケーションを育てています",
+    "研修プログラムと共同プロジェクト",
+    "YouTubeの動画プロジェクト「Deadline」",
+    "NGO「ProMedia」",
+    "インタビュー：Sofiia Dubik",
+    "NGO「ProMedia」の声明",
+    "私たちについて — NGO「ProMedia」",
+    "ニュースレター「ProMedia Report」",
+    "戦略とパートナーシップ",
+    "2026年7月〜9月",
+    "ストーリーテリングと文章",
+    "方針と基準",
+    "ページの目次",
+    "動画とコンテンツ",
+    "メディア開発",
+    "インタビューを読む",
+    "Andrii Ianitskyi",
+    "Anastasiia Simonova",
+    "Anna Rodichkina",
+    "Kateryna Hryshchenko",
+    "Sofiia Dubik",
+    "独立系メディア",
+    "フォローする",
+    "すべてのプロジェクト",
+    "コミュニケーション",
+    "調査研究",
+    "メディアでの発言",
+    "私たちの活動",
+    "2025年から、ウクライナで",
+    "研修",
+    "2025年夏",
+    "歩み",
+    "プロジェクト",
+    "チーム",
+    "声明",
+    "ニュースレター「ProMedia Report」についての、ウクライナのメディアDovhyi Pes（Longdog）によるAndrii Ianitskyiへのインタビュー",
+    "「カフェでコーヒーを飲むように」",
+    "組織のプロジェクト管理を担当。クリミア出身の言語学者で、地域メディアで働いた後、2012年から2014年までセヴァストーポリ市議会の広報部長を務めた。ロシアによるクリミア占領後はオデーサに移り、コピーライティングとSNSの仕事をしながら、国際スポーツ賞「Golden Mongoose（Zolotyi Mangust）」の運営に携わった。2019年からミコラーイウ在住。",
+    "Sofiia Zavtonova",
+    "プロジェクト管理",
+    "報告書",
+]
+
 assert len(DE) == len(T), (len(DE), len(T))
 assert len(FR) == len(T), (len(FR), len(T))
 assert len(PL) == len(T), (len(PL), len(T))
+assert len(JA) == len(T), (len(JA), len(T))
 
 def build(lang):
-    col = {"en": 1, "crh": 2, "de": 3, "pl": 4, "fr": 5}[lang]
-    live = {"en": "Ongoing", "crh": "Devam ete", "de": "Laufend", "pl": "W toku", "fr": "En cours"}[lang]
+    col = {"en": 1, "crh": 2, "de": 3, "pl": 4, "fr": 5, "ja": 6}[lang]
+    live = {"en": "Ongoing", "crh": "Devam ete", "de": "Laufend", "pl": "W toku", "fr": "En cours", "ja": "進行中"}[lang]
     s = SRC
     # Structural switches: language, URLs, data attributes.
     s = s.replace('<html lang="uk">', f'<html lang="{lang}">', 1)
@@ -396,9 +476,14 @@ def build(lang):
     s = s.replace('<a class="pm-hp-all" href="https://projects.promedia.report/">', f'<a class="pm-hp-all" href="https://projects.promedia.report/{lang}/">', 1)
     # Crimean Tatar headline: "Ukrayinada <em>serbest mediyanı</em> ve ... inkişaf etemiz".
     # Project cards and the timeline read German fields from the projects API (falling back to English).
-    s = s.replace('return lang==="en"?(p[k+"En"]||p[k])', 'return lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k])')
-    for (uk, en, crh), de, pl, fr in zip(T, DE, PL, FR):
-        s = s.replace(uk, (None, en, crh, de, pl, fr)[col])
+    s = s.replace('return lang==="en"?(p[k+"En"]||p[k])', 'return lang==="ja"?(p[k+"Ja"]||p[k+"En"]||p[k]):lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k])')
+    for (uk, en, crh), de, pl, fr, ja in zip(T, DE, PL, FR, JA):
+        s = s.replace(uk, (None, en, crh, de, pl, fr, ja)[col])
+    if lang == "ja":
+        # Japanese has no spaces between words: the headline pieces join without them.
+        s = s.replace("2025年から、ウクライナで <em>独立系メディア</em> と", "2025年から、ウクライナで<em>独立系メディア</em>と")
+        # Japanese quotation marks 「…」 instead of the Ukrainian «…» left around translated titles.
+        s = re.sub(r"«([^«»<]*)»", r"「\1」", s)
     left = sorted(set(re.findall(r"[А-ЯҐЄІЇа-яґєії][^<>\"]*", re.sub(r"<script.*?</script>|<style.*?</style>", "", s, flags=re.S))))
     if left:
         sys.exit(f"{lang}: untranslated Ukrainian text left:\n" + "\n".join(left))
@@ -407,5 +492,5 @@ def build(lang):
     out.write_text(s, encoding="utf-8")
     print("wrote", out)
 
-for lang in ("en", "crh", "de", "pl", "fr"):
+for lang in ("en", "crh", "de", "pl", "fr", "ja"):
     build(lang)

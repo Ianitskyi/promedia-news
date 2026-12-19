@@ -17,6 +17,7 @@
 <link rel="alternate" hreflang="de" href="https://about.promedia.report/de/">
 <link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/">
 <link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/">
+<link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://about.promedia.report/assets/og-about.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -155,6 +156,10 @@ section{padding:72px 0}
  .pubs li{flex-direction:column;gap:2px}
  .pull q{font-size:20px}
 }
+
+/* Японська (19.12.2026): переноси між словосполученнями, а не посеред слова. */
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{word-break:auto-phrase;text-wrap:balance}
+html:lang(ja) q{quotes:"「" "」"}
 </style>
 </head>
 <body>
@@ -264,8 +269,10 @@ document.querySelectorAll('ul.pubs').forEach(function(ul){
  var n=ul.children.length;if(n<=5)return;
  ul.classList.add('is-collapsed');
  var b=document.createElement('button');b.type='button';b.className='pubs-more';
- b.textContent='Розгорнути ('+(n-5)+')';
- b.onclick=function(){var c=ul.classList.toggle('is-collapsed');b.textContent=c?'Розгорнути ('+(n-5)+')':'Згорнути';};
+ // Підпис мовою сторінки (19.12.2026: досі в усіх мовних версіях був український).
+ var L={uk:['Розгорнути','Згорнути'],en:['Show more','Show less'],crh:['Daa köster','Ğızla'],de:['Mehr anzeigen','Weniger anzeigen'],pl:['Pokaż więcej','Pokaż mniej'],fr:['Afficher plus','Afficher moins'],ja:['もっと見る','閉じる']}[(document.documentElement.lang||'uk').slice(0,3).replace(/-.*$/,'')]||['Розгорнути','Згорнути'];
+ b.textContent=L[0]+' ('+(n-5)+')';
+ b.onclick=function(){var c=ul.classList.toggle('is-collapsed');b.textContent=c?L[0]+' ('+(n-5)+')':L[1];};
  ul.after(b);
 });
 </script>
