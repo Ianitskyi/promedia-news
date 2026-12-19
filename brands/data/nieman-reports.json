@@ -1,0 +1,46 @@
+{
+ "slug": "nieman-reports",
+ "group": "intl",
+ "country": "США",
+ "kind": "trade",
+ "name": {
+  "uk": "Nieman Reports",
+  "en": "Nieman Reports"
+ },
+ "sort": {
+  "uk": "Nieman Reports",
+  "en": "Nieman Reports"
+ },
+ "type": {
+  "uk": "американський журнал про журналістику",
+  "en": "US magazine about journalism"
+ },
+ "summary": {
+  "uk": "Сайт і щоквартальний друкований журнал Фонду Німана про головні виклики сучасної журналістики.",
+  "en": "The Nieman Foundation's website and quarterly print magazine on the key challenges of contemporary journalism."
+ },
+ "bio": {
+  "uk": "Nieman Reports заснували 1947 року. Це сайт і щоквартальний друкований журнал Фонду журналістики Німана при Гарвардському університеті, де провідні журналісти пишуть про етику, цінності, інновації та найважливіші виклики професії. 2021 року видання отримало дві нагороди Mirror Awards."
+ },
+ "facts": [
+  [
+   "Заснування",
+   "1947"
+  ]
+ ],
+ "website": "https://niemanreports.org",
+ "wiki": [
+  "en:Nieman Reports"
+ ],
+ "sources": [
+  {
+   "title": "Про Nieman Reports",
+   "url": "https://niemanreports.org/about/"
+  },
+  {
+   "title": "Про Фонд Німана",
+   "url": "https://nieman.harvard.edu/about/"
+  }
+ ],
+ "updated": "2026-12-19"
+}

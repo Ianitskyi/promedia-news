@@ -1,0 +1,62 @@
+{
+ "slug": "nieman-foundation",
+ "group": "intl",
+ "country": "США",
+ "kind": "ngo",
+ "name": {
+  "uk": "Фонд Німана",
+  "en": "Nieman Foundation"
+ },
+ "sort": {
+  "uk": "Фонд Німана",
+  "en": "Nieman Foundation"
+ },
+ "aliases": [
+  "Фонд журналістики Німана",
+  "Nieman Foundation for Journalism"
+ ],
+ "match": [
+  "Фонд Німана",
+  "Фонду Німана",
+  "Фондом Німана",
+  "Фонд журналістики Німана",
+  "Фонду журналістики Німана",
+  "Nieman Foundation"
+ ],
+ "type": {
+  "uk": "фонд журналістики при Гарвардському університеті",
+  "en": "journalism foundation at Harvard University"
+ },
+ "summary": {
+  "uk": "Фонд при Гарвардському університеті, який з 1938 року дає журналістам стипендії Nieman і видає Nieman Lab, Nieman Reports і Nieman Storyboard.",
+  "en": "A Harvard foundation that has awarded Nieman Fellowships to journalists since 1938 and publishes Nieman Lab, Nieman Reports and Nieman Storyboard."
+ },
+ "bio": {
+  "uk": "Фонд заснували на кошти Агнес Валь Німан, вдови Луціуса Німана, головного редактора The Milwaukee Journal. Вона заповідала Гарвардському університету понад мільйон доларів, щоб «підносити й покращувати стандарти журналістики». З 1938 року стипендії Nieman отримали понад 1800 журналістів майже зі 100 країн: вони проводять академічний рік у Гарварді за власним планом навчання. Фонд видає Nieman Lab, Nieman Reports і Nieman Storyboard."
+ },
+ "facts": [
+  [
+   "Стипендії Nieman",
+   "з 1938 року"
+  ],
+  [
+   "Стипендіатів",
+   "понад 1800 майже зі 100 країн"
+  ]
+ ],
+ "website": "https://nieman.harvard.edu",
+ "wiki": [
+  "en:Nieman Foundation for Journalism"
+ ],
+ "sources": [
+  {
+   "title": "Про Фонд Німана",
+   "url": "https://nieman.harvard.edu/about/"
+  },
+  {
+   "title": "Історія Фонду Німана",
+   "url": "https://nieman.harvard.edu/about/history/"
+  }
+ ],
+ "updated": "2026-12-19"
+}
