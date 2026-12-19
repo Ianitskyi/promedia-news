@@ -4800,6 +4800,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-avramenko",
+    "tag": "Ірина Авраменко",
+    "aliases": [
+      "Iryna Avramenko"
+    ],
+    "name": {
+      "uk": "Ірина Авраменко",
+      "en": "Iryna Avramenko"
+    },
+    "role": {
+      "uk": "медіаекспертка Інституту демократії імені Пилипа Орлика, медіатренерка",
+      "en": "Media expert at the Pylyp Orlyk Institute for Democracy; media trainer"
+    },
+    "summary": {
+      "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
+      "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
+    }
+  },
+  {
     "slug": "iryna-danylovych",
     "tag": "Ірина Данилович",
     "aliases": [
@@ -7241,6 +7260,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка українського медіа Texty.org.ua.",
       "en": "Journalist at the Ukrainian outlet Texty.org.ua."
+    }
+  },
+  {
+    "slug": "nataliia-steblyna",
+    "tag": "Наталія Стеблина",
+    "aliases": [
+      "Nataliia Steblyna",
+      "Наталя Стеблина"
+    ],
+    "name": {
+      "uk": "Наталія Стеблина",
+      "en": "Nataliia Steblyna"
+    },
+    "role": {
+      "uk": "медіааналітикиня Інституту демократії імені Пилипа Орлика, професорка Донецького національного університету імені Василя Стуса",
+      "en": "Media analyst at the Pylyp Orlyk Institute for Democracy; professor at Vasyl' Stus Donetsk National University"
+    },
+    "summary": {
+      "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
+      "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
     }
   },
   {
