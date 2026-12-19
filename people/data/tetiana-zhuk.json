@@ -1,0 +1,52 @@
+{
+  "slug": "tetiana-zhuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Тетяна Жук",
+    "en": "Tetiana Zhuk"
+  },
+  "sort": {
+    "uk": "Жук Тетяна",
+    "en": "Zhuk Tetiana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "бренд-менеджерка «Східного Варіанта»",
+    "en": "Brand manager at Skhidnyi Variant"
+  },
+  "summary": {
+    "uk": "Бренд-менеджерка онлайн-медіа «Східний Варіант»; у 2025–2026 роках відповідала за операційну роботу й розвиток його онлайн-магазину.",
+    "en": "Brand manager at the online outlet Skhidnyi Variant; in 2025–2026 she was responsible for the operations and development of its online shop."
+  },
+  "bio": {
+    "uk": "Тетяна Жук — бренд-менеджерка онлайн-медіа «Східний Варіант», яке пише про схід України. У 2025–2026 роках вона відповідала за операційну роботу й розвиток онлайн-магазину видання.\n\nУ листопаді 2026 року розповіла «Вікну Відновлення», як редакція запускала магазин мерчу: скільки коштував старт, як влаштували оплату, доставку й облік і з якими ризиками зіткнулися. За її словами, лише близько 15% покупців уже знали медіа.",
+    "en": "Tetiana Zhuk is brand manager at Skhidnyi Variant, an online outlet covering eastern Ukraine. In 2025–2026 she was responsible for the operations and development of the outlet's online shop.\n\nIn November 2026 she told Recovery Window how the newsroom launched its merch shop: what the start cost, how payments, delivery and accounting were set up and what risks they faced. According to her, only about 15% of buyers already knew the outlet."
+  },
+  "facts": [
+    [
+      "Посада",
+      "бренд-менеджерка «Східного Варіанта»"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/skhidnyi-variant-mahazyn-tetiana-zhuk.jpg",
+    "author": "надала Тетяна Жук",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://recovery.win/article/11-krokiv-do-svogo-magazynu-dlya-media-dosvid-shidnogo-varianta-vid-ideyi-do-pershyh-prodazhiv",
+    "sourceName": "«Вікно Відновлення»"
+  },
+  "nameEvidence": {
+    "url": "https://recovery.win/article/11-krokiv-do-svogo-magazynu-dlya-media-dosvid-shidnogo-varianta-vid-ideyi-do-pershyh-prodazhiv",
+    "quote": "Бренд-менеджерка Тетяна Жук, яка у 2025-2026 роках відповідала за операційну роботу й розвиток онлайн-магазину"
+  },
+  "sources": [
+    {
+      "title": "Вікно Відновлення: 11 кроків до свого магазину для медіа",
+      "url": "https://recovery.win/article/11-krokiv-do-svogo-magazynu-dlya-media-dosvid-shidnogo-varianta-vid-ideyi-do-pershyh-prodazhiv"
+    }
+  ],
+  "updated": "2026-12-20"
+}
