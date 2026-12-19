@@ -9,6 +9,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
   <url>
@@ -19,6 +20,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
   <url>
@@ -29,6 +31,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
   <url>
@@ -39,6 +42,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
   <url>
@@ -49,6 +53,7 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
   <url>
@@ -59,6 +64,18 @@
     <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
     <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
     <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
+  </url>
+  <url>
+    <loc>https://about.promedia.report/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="uk" href="https://about.promedia.report/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://about.promedia.report/en/" />
+    <xhtml:link rel="alternate" hreflang="crh" href="https://about.promedia.report/crh/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://about.promedia.report/de/" />
+    <xhtml:link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://about.promedia.report/" />
   </url>
   <url><loc>https://about.promedia.report/reports/</loc></url>
