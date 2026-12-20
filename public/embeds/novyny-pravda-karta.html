@@ -15,10 +15,10 @@
 html,body{overflow:hidden;margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
 .wrap{max-width:720px;margin:0 auto;padding:14px 4px 12px}
 h2{font-size:clamp(20px,4.6vw,26px);line-height:1.2;font-weight:800;letter-spacing:-.02em;margin:0 0 12px}
-.lab{font-size:13px;font-weight:700;margin:10px 0 6px;display:flex;align-items:center;gap:7px}
+.lab{font-size:12px;font-weight:700;margin:8px 0 4px;display:flex;align-items:center;gap:7px}
 .dot{width:11px;height:11px;border-radius:50%;display:inline-block}
-.row{display:flex;flex-wrap:wrap;gap:6px}
-button{font:inherit;font-size:14px;font-weight:600;min-height:44px;padding:8px 12px;border-radius:10px;border:1.5px solid var(--grid);background:#fff;color:var(--ink);cursor:pointer;line-height:1.2}
+.row{display:flex;flex-wrap:wrap;gap:5px}
+button{font:inherit;font-size:13px;font-weight:600;min-height:34px;padding:5px 9px;border-radius:8px;border:1.5px solid var(--grid);background:#fff;color:var(--ink);cursor:pointer;line-height:1.2}
 button[aria-pressed=true].n{background:var(--blue);border-color:var(--blue);color:#fff}
 button[aria-pressed=true].p{background:var(--orange);border-color:var(--orange);color:#fff}
 button[aria-pressed=true].v{background:var(--violet);border-color:var(--violet);color:#fff}
@@ -26,7 +26,7 @@ button:focus-visible{outline:3px solid #141414;outline-offset:2px}
 .res{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap;margin:16px 0 2px}
 .km{font-size:clamp(40px,11vw,60px);font-weight:800;letter-spacing:-.03em;line-height:1;font-variant-numeric:tabular-nums}
 .unit{font-size:18px;font-weight:700}
-.path{font-size:14px;font-weight:500;line-height:1.4;margin:6px 0 10px;min-height:5.6em}
+.path{font-size:13px;font-weight:500;line-height:1.4;margin:6px 0 6px;min-height:4.2em}
 #cmp{min-height:2.8em}
 .map{position:relative;width:100%;aspect-ratio:1000/676;border:1.5px solid var(--grid);border-radius:12px;overflow:hidden}
 .map canvas,.map svg{position:absolute;inset:0;width:100%;height:100%}
@@ -56,7 +56,7 @@ var K=Math.cos(48.5*Math.PI/180),S=1000/((40.3-22)*K);
 function X(lon){return (lon-22)*K*S}function Y(lat){return (52.5-lat)*S}
 var cx=document.getElementById("cv").getContext("2d");cx.fillStyle="#9fb0c4";
 DATA.D.forEach(function(d){cx.fillRect(X(d[0])-1.5,Y(d[1])-1.5,3,3)});
-var short={yav:"Львівщина",ust:"Волинь",mly:"Рівненщина, Млинів",kor:"Рівненщина, Корець",kur:"Житомирщина",usm:"Новина, Коростенщина",od:"Одещина",dp:"Дніпропетровщина",vp:"Пулинська громада",vk:"Коростишівська громада"};
+var short={yav:"Яворів",ust:"Устилуг",mly:"Млинів",kor:"Корець",kur:"Курне",usm:"Новина · Коростень",od:"Одещина",dp:"Дніпропетровщина",vp:"Пулини",vk:"Коростишів"};
 var sel={n:"kur",p:"od"},sv=document.getElementById("sv"),NS="http://www.w3.org/2000/svg";
 function el(t,a){var e=document.createElementNS(NS,t);for(var k in a)e.setAttribute(k,a[k]);return e}
 function fmt(v){return String(v).replace(".",",")}
