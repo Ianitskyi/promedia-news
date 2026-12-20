@@ -53,7 +53,11 @@ for (const f of files) {
     const marker = p.revision ? `project_revision:${p.slug}:${p.revision}` : null;
     d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
     if (marker && !d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
-      d1(`UPDATE projects SET title = ${q(p.title)}, title_en = ${q(p.titleEn)}, title_crh = ${q(p.titleCrh)}, is_featured = ${p.isFeatured ? 1 : 0}, tags = ${qs(JSON.stringify(p.tags || []))}${p.isKey !== undefined ? `, is_key = ${p.isKey ? 1 : 0}` : ''}${p.startDate ? `, start_date = ${q(p.startDate)}` : ''}${p.coverImageUrl ? `, cover_image_url = ${q(p.coverImageUrl)}, cover_crop_data = NULL, cover_image_url_en = NULL, cover_crop_data_en = NULL` : ''}, updated_at = ${qs(new Date().toISOString())} WHERE slug = ${q(p.slug)}`);
+      d1(`UPDATE projects SET title = ${q(p.title)}, title_en = ${q(p.titleEn)}, title_crh = ${q(p.titleCrh)}, is_featured = ${p.isFeatured ? 1 : 0}, tags = ${qs(JSON.stringify(p.tags || []))}${p.isKey !== undefined ? `, is_key = ${p.isKey ? 1 : 0}` : ''}${p.startDate ? `, start_date = ${q(p.startDate)}` : ''}${p.coverImageUrl && !p.revisionKeepCover ? `, cover_image_url = ${q(p.coverImageUrl)}, cover_crop_data = NULL, cover_image_url_en = NULL, cover_crop_data_en = NULL` : ''}, updated_at = ${qs(new Date().toISOString())} WHERE slug = ${q(p.slug)}`);
+      // Optional title fixes for ready DE/PL/FR translations (titleRevisionDe/Pl/Fr), so they don't keep the old title.
+      for (const [L, Suf] of [['de', 'De'], ['pl', 'Pl'], ['fr', 'Fr']]) {
+        if (p['titleRevision' + Suf]) d1(`UPDATE projects SET title_${L} = ${q(p['titleRevision' + Suf])} WHERE slug = ${q(p.slug)}`);
+      }
       d1(`INSERT INTO editorial_data_fixes (name) VALUES (${q(marker)})`);
       console.log(`Applied revision ${p.revision} to ${p.slug}.`);
     } else {
