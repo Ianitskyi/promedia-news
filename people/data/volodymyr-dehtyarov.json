@@ -1,0 +1,35 @@
+{
+ "slug": "volodymyr-dehtyarov",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "expert",
+ "name": {"uk": "Володимир Дегтярьов", "en": "Volodymyr Dehtyarov"},
+ "sort": {"uk": "Дегтярьов Володимир", "en": "Dehtyarov Volodymyr"},
+ "aliases": [],
+ "role": {
+  "uk": "пресофіцер 2-го корпусу НГУ «Хартія», співзасновник комунікаційної агенції Newsfront",
+  "en": "press officer of the 2nd Corps of the National Guard of Ukraine Khartiia, co-founder of the Newsfront communications agency"
+ },
+ "summary": {
+  "uk": "Комунікаційник і військовослужбовець: співзасновник агенції Newsfront, пресофіцер корпусу «Хартія», викладає критичне мислення й аргументацію.",
+  "en": "Communications professional and serviceman: co-founder of the Newsfront agency, press officer of the Khartiia Corps, teaches critical thinking and argumentation."
+ },
+ "bio": {
+  "uk": "Володимир Дегтярьов — співзасновник комунікаційної агенції Newsfront. 2021 року, як директор агенції, провів у Veteran Hub тренінг із кризових комунікацій для фахівців зі зв'язків із громадськістю сектору безпеки й оборони.\n\nНині він військовослужбовець і пресофіцер 2-го корпусу Національної гвардії України «Хартія». Викладав критичне мислення, аналіз і аргументацію на курсах лідерства для головних сержантів «Хартії». У грудні 2026 року провів у київському Хартія-Хабі практикум про російські маніпуляції в межах Академії критичного мислення.",
+  "en": "Volodymyr Dehtyarov is a co-founder of the Newsfront communications agency. In 2021, as the agency's director, he ran a crisis communications training at Veteran Hub for public affairs specialists of the security and defence sector.\n\nHe now serves as press officer of the 2nd Corps of the National Guard of Ukraine Khartiia. He has taught critical thinking, analysis and argumentation on leadership courses for Khartiia's senior sergeants. In December 2026 he ran a workshop on Russian manipulation at the Khartiia Hub in Kyiv as part of the Academy of Critical Thinking."
+ },
+ "facts": [
+  ["Посада", "пресофіцер 2-го корпусу НГУ «Хартія»"],
+  ["Агенція", "Newsfront (співзасновник)"]
+ ],
+ "nameEvidence": {
+  "url": "https://armyinform.com.ua/2021/12/28/yak-reaguvaty-na-kryzovi-sytuacziyi-v-suchasnomu-informaczijnomu-prostori-navchaly-na-treningu-u-veteran-hub/",
+  "quote": "тренером курсу став Володимир Дегтярьов, директор однієї із найбільших українських PR-агенцій Newsfront"
+ },
+ "sources": [
+  {"title": "АрміяInform: тренінг із кризових комунікацій у Veteran Hub (2021)", "url": "https://armyinform.com.ua/2021/12/28/yak-reaguvaty-na-kryzovi-sytuacziyi-v-suchasnomu-informaczijnomu-prostori-navchaly-na-treningu-u-veteran-hub/"},
+  {"title": "Marketing Forum: спікери", "url": "https://marketingforum.com.ua/speakers/?speaker-name=yaroslav-koval%2C2017-05-07"},
+  {"title": "Хартія-Хаб в Instagram", "url": "https://www.instagram.com/khartiia_hub/"}
+ ],
+ "updated": "2026-12-21"
+}
