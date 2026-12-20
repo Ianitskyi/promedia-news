@@ -1,0 +1,55 @@
+{
+  "slug": "nataliia-steblyna",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Наталія Стеблина",
+    "en": "Nataliia Steblyna"
+  },
+  "sort": {
+    "uk": "Стеблина Наталія",
+    "en": "Steblyna Nataliia"
+  },
+  "aliases": [
+    "Nataliia Steblyna",
+    "Наталя Стеблина"
+  ],
+  "role": {
+    "uk": "медіааналітикиня Інституту демократії імені Пилипа Орлика, професорка Донецького національного університету імені Василя Стуса",
+    "en": "Media analyst at the Pylyp Orlyk Institute for Democracy; professor at Vasyl' Stus Donetsk National University"
+  },
+  "summary": {
+    "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
+    "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
+  },
+  "bio": {
+    "uk": "Наталія Стеблина — медіааналітикиня Інституту демократії імені Пилипа Орлика (ІДПО), професорка кафедри журналістики та соціальних комунікацій Донецького національного університету імені Василя Стуса, докторка політичних наук. 2025 року була запрошеною професоркою Європейського університету Віадріна (Німеччина).\n\nРазом з Іриною Авраменко написала дві книжки «Деконструктори правди» про те, як російські опозиційні медіа й лідери думок в екзилі говорять про війну Росії проти України (2024 і 2026).",
+    "en": "Nataliia Steblyna is a media analyst at the Pylyp Orlyk Institute for Democracy (POID), a professor at the Department of Journalism and Social Communication at Vasyl' Stus Donetsk National University and holds a doctorate in political science. In 2025 she was a visiting professor at European University Viadrina in Germany.\n\nWith Iryna Avramenko she wrote two books, Deconstructors of Truth, on how Russian opposition media and exiled opinion leaders talk about Russia's war against Ukraine (2024 and 2026)."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Інститут демократії імені Пилипа Орлика"
+    ],
+    [
+      "Книжки",
+      "«Деконструктори правди» (2024, 2026)"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.5.ua/suspilstvo/rozhevi-okuliary-shchodo-khoroshykh-russkikh-u-kyievi-prezentuvaly-doslidzhennia-pro-imperski-naratyvy-rosiiskoi-psevdoopozytsii-387719.html",
+    "quote": "аналітикині Інституту демократії імені Пилипа Орлика (ІДПО) Наталія Стеблина та Ірина Авраменко"
+  },
+  "sources": [
+    {
+      "title": "Інститут демократії імені Пилипа Орлика: «Деконструктори правди: російська «опозиція» між антипутінізмом та імперськістю» (2026), PDF",
+      "url": "https://idpo.org.ua/wp-content/uploads/2024/deconstructors_2_ukr_online.pdf"
+    },
+    {
+      "title": "5 канал: «Рожеві окуляри» щодо «хороших русскіх»: у Києві презентували дослідження про імперські наративи російської псевдоопозиції (15.12.2026)",
+      "url": "https://www.5.ua/suspilstvo/rozhevi-okuliary-shchodo-khoroshykh-russkikh-u-kyievi-prezentuvaly-doslidzhennia-pro-imperski-naratyvy-rosiiskoi-psevdoopozytsii-387719.html"
+    }
+  ],
+  "updated": "2026-12-20"
+}
