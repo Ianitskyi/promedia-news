@@ -1,0 +1,64 @@
+{
+  "slug": "ukrainska-sotsmerezha-dlia-likariv-zaluchyla-blyzko-6000-uchasnykiv",
+  "title": "Українська соцмережа для лікарів залучила близько 6000 учасників",
+  "excerpt": "У безплатному застосунку Heal.ua лікарі радяться щодо складних клінічних випадків. Про близько 6000 зареєстрованих медиків розповіла співвиконавча директорка Global Medical Knowledge Alliance Катерина Потапова.",
+  "bodyMd": "У безплатному застосунку Heal.ua, де лікарі радяться щодо складних клінічних випадків, зареєстровано близько 6000 медиків, розповіла **Катерина Потапова** [в інтерв'ю hromadske](https://hromadske.ua/zdorovya/275523-navishcho-medykam-svoia-sotsmereza-ta-iak-odyn-likar-moze-zminyty-dopomohu-dlia-milyoniv-interviu-z-katerynoiu-potapovoiu).\n\nПані Катерина — неврологиня і співвиконавча директорка громадської організації Global Medical Knowledge Alliance, яка працює над якістю медичної допомоги в Україні. Організація розробила застосунок разом з українською ІТ-студією Empat.\n\nЗа словами пані Катерини, Heal.ua — ==«такий онлайн-консиліум у пошуках відповіді»==. Лікар ставить запитання й додає результати аналізів без даних, за якими можна впізнати пацієнта. Сповіщення отримують колеги відповідної спеціальності, і вони відповідають текстом або відеодзвінком. Модератори з підтвердженим фахом можуть накласти «вето» на відповідь, інші лікарі — оцінити її.\n\nВідповідь отримують близько 98% запитів, сказала пані Катерина. У бібліотеці — до 1000 клінічних випадків, які можна шукати за ключовими словами. 94% користувачів — українські лікарі, 6% — іноземні. Найчастіше запитують сімейні лікарі, відповідають переважно вузькі спеціалісти. Листування між лікарями різними мовами перекладає інструмент штучного інтелекту від Google. У травні 2025 року користувачів у застосунку було понад 4500. Таку цифру Global Medical Knowledge Alliance навела у [зобов'язанні розширити Heal.ua](https://www.clintonfoundation.org/commitment/clinton-global-initiative/healua-app-peer-to-peer-medical-consults-for-ukraine/), яке опубліковано на сайті Фонду Клінтона.\n\nЗастосунок не призначений для невідкладних станів. Фінансують проєкт переважно гранти. Далі команда планує інтеграцію з базою UpToDate та джерелами на кшталт The Lancet, Nature і OpenEvidence, щоб ШІ підказував лікарям релевантні статті.\n\nGlobal Medical Knowledge Alliance і Empat [запустили застосунок](https://www.empat.tech/blog/healua-peer-to-peer-help-for-doctors-by-doctors) після початку повномасштабного вторгнення, щоб українські лікарі могли консультуватися з колегами з усього світу.\n\n---\n\n*Джерела: [hromadske](https://hromadske.ua/zdorovya/275523-navishcho-medykam-svoia-sotsmereza-ta-iak-odyn-likar-moze-zminyty-dopomohu-dlia-milyoniv-interviu-z-katerynoiu-potapovoiu), [Фонд Клінтона](https://www.clintonfoundation.org/commitment/clinton-global-initiative/healua-app-peer-to-peer-medical-consults-for-ukraine/), [Empat](https://www.empat.tech/blog/healua-peer-to-peer-help-for-doctors-by-doctors).*\n*Фото обкладинки: з особистого архіву Катерини Потапової / hromadske.*\n*Текст підготовлено за допомогою ШІ за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "hromadske"
+  ],
+  "cardStyle": "auto",
+  "preparedAt": "2026-12-20",
+  "cover": {
+    "url": "/img/news/heal-ua-potapova-vystup.jpg",
+    "alt": "Катерина Потапова з мікрофоном і телефоном у руці виступає на сцені, позаду банер HealUA",
+    "sourceUrl": "https://hromadske.ua/zdorovya/275523-navishcho-medykam-svoia-sotsmereza-ta-iak-odyn-likar-moze-zminyty-dopomohu-dlia-milyoniv-interviu-z-katerynoiu-potapovoiu",
+    "licence": "фото з інтерв'ю hromadske, на яке посилається новина (з особистого архіву Катерини Потапової, надано hromadske); обкладинку погодив Андрій Яніцький 20.12.2026",
+    "caption": {
+      "uk": "Катерина Потапова розповідає лікарям про застосунок Heal.ua. Фото: з особистого архіву Катерини Потапової / hromadske."
+    }
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-20T10:25:00+02:00",
+    "quote": "1 беремо",
+    "shown": "c4.jpg — https://hromadske.ua/static/content/thumbs/750x/7/80/tzkiev-8e43e3bd47da5eca3c20ee59e2389807.jpg"
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«близько 6000 медиків», «близько 98% запитів», «до 1000 клінічних випадків», «94% користувачів», «неврологиня і співвиконавча директорка» — https://hromadske.ua/zdorovya/275523-navishcho-medykam-svoia-sotsmereza-ta-iak-odyn-likar-moze-zminyty-dopomohu-dlia-milyoniv-interviu-z-katerynoiu-potapovoiu; «понад 4500» — https://www.clintonfoundation.org/commitment/clinton-global-initiative/healua-app-peer-to-peer-medical-consults-for-ukraine/; «запустили застосунок» — https://www.empat.tech/blog/healua-peer-to-peer-help-for-doctors-by-doctors"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«близько» й «до» перенесено з інтерв'ю без заокруглення; цифру про смертність з ATLS не брали, бо в інтерв'ю вона без джерела; точну дату запуску не пишемо, лише «після початку повномасштабного вторгнення», як у блозі Empat"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "цифри користувачів 2025 року — зі сторінки самого зобов'язання https://www.clintonfoundation.org/commitment/clinton-global-initiative/healua-app-peer-to-peer-medical-consults-for-ukraine/, а не з LinkedIn чи передруків; запуск — з блогу розробника Empat"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«розповіла **Катерина Потапова**» — повне ім'я з інтерв'ю hromadske; далі «За словами пані Катерини»; інших людей у тексті немає"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«громадської організації Global Medical Knowledge Alliance, яка працює над якістю медичної допомоги в Україні» і «з українською ІТ-студією Empat» — пояснення організацій"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«Лікар ставить запитання й додає результати аналізів» та решту переказано своїми словами; дослівно лише цитата «такий онлайн-консиліум у пошуках відповіді»"
+    }
+  ],
+  "revision": "2026-12-20-initial",
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "lintExceptions": [
+    {
+      "rule": "brand-tag",
+      "why": "Google згадано лише як постачальника інструменту перекладу, бренд не герой новини"
+    }
+  ]
+}
