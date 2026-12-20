@@ -9433,6 +9433,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sasha-miakisheva",
+    "tag": "Саша Мякішева",
+    "aliases": [],
+    "name": {
+      "uk": "Саша Мякішева",
+      "en": "Sasha Miakisheva"
+    },
+    "role": {
+      "uk": "авторка Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Авторка українського медіа журналістики даних Texty.org.ua.",
+      "en": "Author at the Ukrainian data journalism outlet Texty.org.ua."
+    }
+  },
+  {
     "slug": "sacha-houlie",
     "tag": "Саша Ульє",
     "aliases": [
