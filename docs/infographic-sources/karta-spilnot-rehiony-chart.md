@@ -8,3 +8,5 @@
 | Усього 63 записи (лічильник «63 спільноти» на сторінці) | https://communities.promedia.report/?lang=uk |
 | The Ukrainians Media прив'язано до Львова й Києва — сума за регіонами 64 | https://communities.promedia.report/data/communities.json |
 | Регіони без записів: Вінницька, Житомирська, Київська, Тернопільська, Чернівецька області, АР Крим (26 категорій фільтра мінус 20 із записами) | https://communities.promedia.report/js/i18n.js |
+
+Знімок даних станом на 20.12.2026 (до будь-яких правок того дня): https://github.com/Ianitskyi/promedia-communities/blob/3724c8a679ce34af547d524624d0d5c7206596df/data/communities.json
