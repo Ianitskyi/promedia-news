@@ -1,0 +1,55 @@
+{
+  "slug": "mykola-semena",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Микола Семена",
+    "en": "Mykola Semena"
+  },
+  "sort": {
+    "uk": "Семена Микола",
+    "en": "Semena Mykola"
+  },
+  "role": {
+    "uk": "кримський журналіст, секретар Національної спілки журналістів України (НСЖУ)",
+    "en": "Crimean journalist, secretary of the National Union of Journalists of Ukraine (NUJU)"
+  },
+  "summary": {
+    "uk": "Кримський журналіст, якого підконтрольний Росії суд у 2017 році засудив за статтю для «Крим.Реалії»; лауреат премії НСЖУ за захист свободи слова 2016 року.",
+    "en": "A Crimean journalist convicted in 2017 by a Russian-controlled court over an article for Krym.Realii; winner of the NUJU press freedom award in 2016."
+  },
+  "bio": {
+    "uk": "Микола Семена — один із найдосвідченіших кримських журналістів, заслужений журналіст України, автор кількох книжок. Писав, зокрема, для «Крим.Реалії», кримського проєкту Радіо Свобода.\n\n19 квітня 2016 року ФСБ провела в нього обшук і вилучила техніку та архів. 22 вересня 2017 року підконтрольний Росії суд у Сімферополі визнав його винним у «закликах до сепаратизму» через статтю для «Крим.Реалії» і засудив до двох з половиною років умовно із забороною публічної діяльності.\n\n2016 року став лауреатом Національної премії НСЖУ за захист свободи слова імені Ігоря Лубченка. Секретар НСЖУ; 2026 року запропонував присудити цю премію журналістці з Мелітополя Ірині Левченко.",
+    "en": "Mykola Semena is one of Crimea's most experienced journalists, an Honoured Journalist of Ukraine and the author of several books. Among others, he wrote for Krym.Realii, the Crimean project of Radio Liberty.\n\nOn 19 April 2016 the FSB searched his home and seized his equipment and archive. On 22 September 2017 a Russian-controlled court in Simferopol found him guilty of \"calls for separatism\" over an article for Krym.Realii and gave him a suspended sentence of two and a half years with a ban on public activity.\n\nIn 2016 he received the NUJU's Ihor Lubchenko National Award for the Protection of Freedom of Speech. As NUJU secretary, in 2026 he proposed giving the award to Melitopol journalist Iryna Levchenko."
+  },
+  "facts": [
+    [
+      "Регіон",
+      "Крим"
+    ],
+    [
+      "Організація",
+      "НСЖУ"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://nsju.org/novini/zhurnalistka-iryna-levchenko-stala-laureatkoyu-naczionalnoyi-premiyi-za-zahyst-svobody-slova/",
+    "quote": "Рішення ухвалено на розширеному засіданні Президії НСЖУ 18 грудня за пропозицією секретаря НСЖУ, лауреата премії 2016 року Миколи Семени."
+  },
+  "sources": [
+    {
+      "title": "Радіо Свобода: Микола Семена: історія політв'язня",
+      "url": "https://www.radiosvoboda.org/a/29271799.html"
+    },
+    {
+      "title": "Медіазона: Кримського публіциста Миколу Семену засудили умовно (22.09.2017)",
+      "url": "https://zona.media/news/2017/09/22/semena"
+    },
+    {
+      "title": "НСЖУ: Журналістка Ірина Левченко стала лауреаткою Національної премії за захист свободи слова",
+      "url": "https://nsju.org/novini/zhurnalistka-iryna-levchenko-stala-laureatkoyu-naczionalnoyi-premiyi-za-zahyst-svobody-slova/"
+    }
+  ],
+  "updated": "2026-12-21"
+}

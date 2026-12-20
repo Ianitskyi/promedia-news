@@ -4873,6 +4873,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-levchenko-melitopol",
+    "tag": "Ірина Левченко",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Левченко",
+      "en": "Iryna Levchenko"
+    },
+    "role": {
+      "uk": "журналістка з Мелітополя, цивільна заручниця Росії",
+      "en": "Journalist from Melitopol, a civilian hostage held by Russia"
+    },
+    "summary": {
+      "uk": "Журналістка з понад 40-річним стажем, членкиня НСЖУ. 2023 року російські силовики схопили її в окупованому Мелітополі, 2026 року окупаційний суд засудив її до 15 років за «шпигунство».",
+      "en": "A journalist with more than 40 years' experience and a member of the NUJU. Russian forces seized her in occupied Melitopol in 2023; in 2026 an occupation court sentenced her to 15 years for \"espionage\"."
+    }
+  },
+  {
     "slug": "iryna-subota",
     "tag": "Ірина Субота",
     "aliases": [],
@@ -6807,6 +6824,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український політолог, кандидат політичних наук, директор аналітичного центру «Політика» і автор популярного YouTube-каналу про політику.",
       "en": "Ukrainian political scientist with a PhD, director of the Polityka think tank and author of a popular YouTube channel about politics."
+    }
+  },
+  {
+    "slug": "mykola-semena",
+    "tag": "Микола Семена",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Семена",
+      "en": "Mykola Semena"
+    },
+    "role": {
+      "uk": "кримський журналіст, секретар Національної спілки журналістів України (НСЖУ)",
+      "en": "Crimean journalist, secretary of the National Union of Journalists of Ukraine (NUJU)"
+    },
+    "summary": {
+      "uk": "Кримський журналіст, якого підконтрольний Росії суд у 2017 році засудив за статтю для «Крим.Реалії»; лауреат премії НСЖУ за захист свободи слова 2016 року.",
+      "en": "A Crimean journalist convicted in 2017 by a Russian-controlled court over an article for Krym.Realii; winner of the NUJU press freedom award in 2016."
     }
   },
   {
