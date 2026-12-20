@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/chomu-fanaty-teilor-svift-nakynulysia-na-vanity-fair"
     }
   ],
-  "updated": "2026-11-26"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Travis_Kelce",
+    "quote": "Travis Michael Kelce was born on October 5, 1989, in Westlake, Ohio."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Travis_Kelce_in_the_Oval_Office_of_the_White_House_on_June_5%2C_2023_-_P20230605AS-0902_%28cropped%29.jpg",
+    "author": "Adam Schultz",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Travis_Kelce_in_the_Oval_Office_of_the_White_House_on_June_5,_2023_-_P20230605AS-0902_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

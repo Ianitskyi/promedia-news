@@ -1,0 +1,53 @@
+{
+  "slug": "matt-karolian",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Метт Кароліан",
+    "en": "Matt Karolian"
+  },
+  "sort": {
+    "uk": "Кароліан Метт",
+    "en": "Karolian Matt"
+  },
+  "role": {
+    "uk": "віцепрезидент Boston Globe Media з платформ і ШІ",
+    "en": "Vice president of platforms and AI at Boston Globe Media"
+  },
+  "summary": {
+    "uk": "Метт Кароліан — віцепрезидент Boston Globe Media з платформ і ШІ. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Matt Karolian — vice president of platforms and AI at Boston Globe Media. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Метт Кароліан — віцепрезидент Boston Globe Media з платформ і ШІ.\n\nУ прогнозі для Nieman Lab на 2027 рік він пише, що провідні видавці почнуть перетворюватися на інформаційні компанії.",
+    "en": "Matt Karolian is vice president of platforms and AI at Boston Globe Media.\n\nIn his Nieman Lab prediction for 2027 he writes that leading publishers will start organising themselves as information companies."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+    "quote": "Matt Karolian is vice president of platforms and AI at Boston Globe Media."
+  },
+  "updated": "2026-12-19",
+  "photo": {
+    "url": "https://www.niemanlab.org/images/matt-karolian-3.jpg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.niemanlab.org/2026/12/own-the-immaculate-bit/",
+    "sourceName": "Nieman Lab"
+  }
+}

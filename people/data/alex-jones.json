@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv"
     }
   ],
-  "updated": "2026-11-26"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Alex_Jones",
+    "quote": "Alexander Emerick Jones (born February 11, 1974) is an American far-right political commentator and conspiracy theorist."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Alex_Jones_%2853808242292%29_%28cropped%29.jpg/500px-Alex_Jones_%2853808242292%29_%28cropped%29.jpg",
+    "author": "Gage Skidmore from Surprise, AZ, United States of America",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alex_Jones_(53808242292)_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

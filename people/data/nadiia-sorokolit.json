@@ -1,0 +1,47 @@
+{
+  "slug": "nadiia-sorokolit",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Надія Сороколіт",
+    "en": "Nadiia Sorokolit"
+  },
+  "sort": {
+    "uk": "Сороколіт Надія",
+    "en": "Sorokolit Nadiia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "операційна директорка «Кордон.Медіа»",
+    "en": "Chief operating officer of Kordon.Media"
+  },
+  "summary": {
+    "uk": "Операційна директорка сумського «Кордон.Медіа», з ініціативи якої 2024 року запустили спільноту «Друзі Кордону».",
+    "en": "COO of Sumy-based Kordon.Media; the Friends of Kordon community was launched in 2024 on her initiative."
+  },
+  "bio": {
+    "uk": "Надія Сороколіт — операційна директорка сумського медіа «Кордон.Медіа». На Donbas Media Forum 2024 говорила про те, як робити якісну журналістику в умовах війни. За словами менеджерки спільноти Вікторії Євтушенко, спільноту «Друзі Кордону» запустили 2024 року з ініціативи Надії Сороколіт після її навчання в Kyiv Media School."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Кордон.Медіа»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://dii.dn.ua/yak-tse-robiti-yakisnu-zhurnalistiku-v-umovah-vijni-dmf-2024/",
+    "quote": "операційна директорка “Кордон.Медіа” (Сумська область) Надія Сороколіт"
+  },
+  "sources": [
+    {
+      "title": "ПроМедіа: Коли офлайн-зустрічі стають розкішшю: як «Кордон.Медіа» розбудовує спільноту у прифронтовому місті (19.12.2026)",
+      "url": "https://news.promedia.report/article/koly-oflain-zustrichi-staiut-rozkishshiu-yak-kordon-media-rozbudovuie-spilnotu"
+    },
+    {
+      "title": "Донецький інститут інформації: Як це — робити якісну журналістику в умовах війни? DMF 2024",
+      "url": "https://dii.dn.ua/yak-tse-robiti-yakisnu-zhurnalistiku-v-umovah-vijni-dmf-2024/"
+    }
+  ],
+  "updated": "2026-12-19"
+}

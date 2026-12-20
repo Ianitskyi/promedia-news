@@ -45,5 +45,9 @@
       "url": "https://fakty.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-4c915b3d864ea9",
+    "atlas-c12080b3bca341"
+  ],
+  "updated": "2026-12-18"
 }

@@ -39,5 +39,8 @@
       "url": "https://mezha.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-52c2ea10eb5a55"
+  ],
+  "updated": "2026-12-18"
 }

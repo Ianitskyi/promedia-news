@@ -36,5 +36,17 @@
     { "title": "Foreign Affairs: The Future of Ukraine's Drone Democracy", "url": "https://www.foreignaffairs.com/ukraine/future-ukraines-drone-democracy" },
     { "title": "W. W. Norton: The Drone Revolution", "url": "https://wwnorton.com/books/the-drone-revolution" }
   ],
-  "updated": "2026-11-23"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Nataliya_Gumenyuk",
+    "quote": "Nataliya Petrivna Gumenyuk (Ukrainian: Наталія Петрівна Гуменюк; alternate Romanization: Nataliia Humeniuk; born 1983)is a Ukrainian author, journalist, documentary filmmaker, public intellectual, focused on conflict reporting, global affairs, and human rights."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Nataliya_Gumenyuk_2026_%28cropped%29.jpg/500px-Nataliya_Gumenyuk_2026_%28cropped%29.jpg",
+    "author": "Lviv Media Forum",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nataliya_Gumenyuk_2026_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

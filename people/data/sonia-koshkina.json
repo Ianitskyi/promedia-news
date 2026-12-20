@@ -1,0 +1,74 @@
+{
+  "slug": "sonia-koshkina",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Соня Кошкіна",
+    "en": "Sonya Koshkina"
+  },
+  "sort": {
+    "uk": "Кошкіна Соня",
+    "en": "Koshkina Sonya"
+  },
+  "aliases": [
+    "Ксенія Василенко"
+  ],
+  "role": {
+    "uk": "співвласниця й шеф-редакторка LB.ua",
+    "en": "co-owner and editor-in-chief of LB.ua"
+  },
+  "summary": {
+    "uk": "Українська журналістка, співвласниця й шеф-редакторка видання LB.ua («Лівий берег»).",
+    "en": "Ukrainian journalist, co-owner and editor-in-chief of LB.ua (Livyi Bereh)."
+  },
+  "bio": {
+    "uk": "Соня Кошкіна (справжнє ім'я — Ксенія Василенко) — українська журналістка, співвласниця й шеф-редакторка інтернет-видання LB.ua («Лівий берег»). Веде на LB.ua авторську програму «Постскриптум».\n\nУ 2011 році LB.ua разом із рухом FEMEN запустив портал про знаменитостей Like.LB.ua; пані Соня тоді пояснювала, що суспільно-політичне видання вирішило паралельно писати про зірок. Журнал «Фокус» неодноразово включав її до сотні найвпливовіших жінок України.",
+    "en": "Sonya Koshkina (real name Kseniia Vasylenko) is a Ukrainian journalist, co-owner and editor-in-chief of the online outlet LB.ua (Livyi Bereh). She hosts the programme Postscriptum on LB.ua.\n\nIn 2011 LB.ua and the FEMEN movement launched the celebrity portal Like.LB.ua; she explained at the time that the socio-political outlet had decided to write about celebrities in parallel. Focus magazine has repeatedly included her among Ukraine's 100 most influential women."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "LB.ua"
+    ],
+    [
+      "Посада",
+      "шеф-редакторка"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Koshkina"
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Sonya_Koshkina_%282%29.jpg/500px-Sonya_Koshkina_%282%29.jpg",
+    "author": "Authorized Ukrainian TV channel «Inter» Youtube stream",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sonya_Koshkina_(2).jpg",
+    "sourceName": "Вікісховище"
+  },
+  "sources": [
+    {
+      "title": "LB.ua: Досьє «Кошкіна Соня»",
+      "url": "https://lb.ua/file/person/2174_koshkina_sonya.html"
+    },
+    {
+      "title": "LB.ua: Контакти редакції",
+      "url": "https://lb.ua/about/contacts"
+    },
+    {
+      "title": "LB.ua: LB.ua's Sonya Koshkina among top 100 most influential women in Ukraine, 18.10.2019",
+      "url": "https://en.lb.ua/news/2019/10/18/7994_lbuas_sonya_koshkina_among_top_100.html"
+    },
+    {
+      "title": "LB.ua і FEMEN запустили спільний проєкт, 11.08.2011",
+      "url": "https://lb.ua/society/2011/08/11/110057_lbua_i_femen_zapustili_sovmestn.html"
+    }
+  ],
+  "updated": "2026-12-16",
+  "nameEvidence": {
+    "url": "https://lb.ua/about/contacts",
+    "quote": "Соня Кошкіна — шеф-редактор"
+  }
+}

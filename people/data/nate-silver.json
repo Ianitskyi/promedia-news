@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Nate_Silver",
+    "quote": "Nathaniel Read Silver (born January 13, 1978) is an American statistician, political analyst, author, sports gambler, and poker player who analyzes baseball, basketball, football, and elections."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Nate_silver_poker.jpg/500px-Nate_silver_poker.jpg",
+    "author": "Nikita Sokolsky",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nate_silver_poker.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

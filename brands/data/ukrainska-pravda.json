@@ -69,5 +69,8 @@
       "url": "https://www.pravda.com.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-ukrainska-pravda"
+  ],
+  "updated": "2026-12-18"
 }

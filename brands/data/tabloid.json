@@ -1,0 +1,41 @@
+{
+  "slug": "tabloid",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "ТаблоID",
+    "en": "TabloID"
+  },
+  "sort": {
+    "uk": "ТаблоID",
+    "en": "TabloID"
+  },
+  "type": {
+    "uk": "сайт «Української правди» про знаменитостей",
+    "en": "Ukrainska Pravda's celebrity site"
+  },
+  "summary": {
+    "uk": "Сайт про знаменитостей і світське життя, проєкт «Української правди».",
+    "en": "Celebrity and society news site run by Ukrainska Pravda."
+  },
+  "bio": {
+    "uk": "ТаблоID — проєкт «Української правди» про знаменитостей і світське життя. Головними героями сайту часто були політики: він писав про брендові сумки, годинники й автомобілі посадовців, а також про акторські й видовищні вибрики депутатів."
+  },
+  "sources": [
+    {
+      "title": "ТаблоID",
+      "url": "https://tabloid.pravda.com.ua/"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "aliases": [
+    "TabloID",
+    "Табло ID"
+  ],
+  "website": "https://tabloid.pravda.com.ua"
+}

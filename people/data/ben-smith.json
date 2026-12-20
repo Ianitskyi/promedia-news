@@ -1,0 +1,52 @@
+{
+  "slug": "ben-smith",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Бен Сміт",
+    "en": "Ben Smith"
+  },
+  "sort": {
+    "uk": "Сміт Бен",
+    "en": "Smith Ben"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновник видання Semafor",
+    "en": "co-founder of Semafor"
+  },
+  "summary": {
+    "uk": "Американський журналіст, колишній головний редактор BuzzFeed News і медійний оглядач The New York Times, співзасновник Semafor.",
+    "en": "American journalist, former editor-in-chief of BuzzFeed News and New York Times media columnist, co-founder of Semafor."
+  },
+  "bio": {
+    "uk": "Бен Сміт — американський журналіст. Був головним редактором BuzzFeed News, а 2020 року перейшов до The New York Times як медійний оглядач (NBC News). На початку січня 2022 року пішов із газети, щоб разом із Джастіном Смітом, який залишив посаду гендиректора Bloomberg Media, заснувати нове медіа (Nieman Lab). Видання Semafor запустилося в жовтні 2022 року (Nieman Lab).",
+    "en": "Ben Smith is an American journalist. He was editor-in-chief of BuzzFeed News and in 2020 joined The New York Times as its media columnist (NBC News). In early January 2022 he left the paper to start a new outlet with Justin Smith, who stepped down as CEO of Bloomberg Media (Nieman Lab). Semafor launched in October 2022 (Nieman Lab)."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Semafor"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "NBC News: BuzzFeed editor Ben Smith to join New York Times as media columnist, 2020",
+      "url": "https://www.nbcnews.com/news/all/buzzfeed-editor-ben-smith-join-new-york-times-media-columnist-n1124796"
+    },
+    {
+      "title": "Nieman Lab: Ben Smith will leave The New York Times, 04.01.2022",
+      "url": "https://www.niemanlab.org/reading/ben-smith-will-leave-the-new-york-times/"
+    },
+    {
+      "title": "Nieman Lab: The media startup Semafor launches, 18.10.2022",
+      "url": "https://www.niemanlab.org/2022/10/the-media-startup-semafor-launches-with-a-more-honest-article-format-and-lots-of-global-ambition/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.nbcnews.com/news/all/buzzfeed-editor-ben-smith-join-new-york-times-media-columnist-n1124796",
+    "quote": "Ben Smith, editor-in-chief of BuzzFeed News, who built a respected news organization alongside the website's lighter content, will leave the company and join The New York Times"
+  },
+  "updated": "2026-12-17"
+}

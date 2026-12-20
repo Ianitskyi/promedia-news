@@ -43,5 +43,17 @@
       "url": "https://news.promedia.report/article/zhurnalist-miniaie-profesiiu-vid-uriadu-do-kosmosu"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Rados%C5%82aw_Sikorski",
+    "quote": "Radosław Tomasz \"Radek\" Sikorski (born 23 February 1963) is a Polish politician, journalist and statesman who has served as Minister of Foreign Affairs since 2023, previously holding the office between 2007 and 2014, which makes him the person to serve longest in the office."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Min._Rados%C5%82aw_Sikorski_2024_%28cropped%29.jpg/500px-Min._Rados%C5%82aw_Sikorski_2024_%28cropped%29.jpg",
+    "author": "Ministry of Foreign Affairs of Poland",
+    "license": "CC BY 3.0 pl",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/pl/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Min._Rados%C5%82aw_Sikorski_2024_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

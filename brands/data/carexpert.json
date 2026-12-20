@@ -1,0 +1,40 @@
+{
+  "slug": "carexpert",
+  "group": "intl",
+  "country": "Австралія",
+  "kind": "online",
+  "name": {
+    "uk": "CarExpert",
+    "en": "CarExpert"
+  },
+  "sort": {
+    "uk": "CarExpert",
+    "en": "CarExpert"
+  },
+  "type": {
+    "uk": "австралійський автомобільний сайт",
+    "en": "Australian automotive website"
+  },
+  "summary": {
+    "uk": "Австралійський сайт оглядів і новин про авто, що допомагає купувати нові машини.",
+    "en": "Australian car reviews and news site that also helps buyers purchase new cars."
+  },
+  "bio": {
+    "uk": "CarExpert — австралійський сайт про автомобілі компанії Car Expert Pty Ltd. Публікує огляди, порівняння й новини — за власними даними, понад 4 тисячі статей на рік — і допомагає купувати нові авто через мережу з понад 1200 дилерів, які платять сайту комісію. Заявляє про понад 2 мільйони відвідувань на місяць.",
+    "en": "CarExpert is an Australian automotive website run by Car Expert Pty Ltd. It publishes reviews, comparisons and news — more than 4,000 articles a year, it says — and helps buyers purchase new cars through a network of more than 1,200 dealers, who pay it a commission. It reports more than 2 million visits a month."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "Car Expert Pty Ltd"
+    ]
+  ],
+  "website": "https://www.carexpert.com.au",
+  "sources": [
+    {
+      "title": "CarExpert: About us",
+      "url": "https://www.carexpert.com.au/about-us"
+    }
+  ],
+  "updated": "2026-12-19"
+}

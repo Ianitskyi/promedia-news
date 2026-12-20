@@ -1,0 +1,51 @@
+{
+  "slug": "roman-andreiko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Роман Андрейко",
+    "en": "Roman Andreiko"
+  },
+  "sort": {
+    "uk": "Андрейко Роман",
+    "en": "Andreiko Roman"
+  },
+  "aliases": [
+    "Roman Andreiko",
+    "Roman Andreyko"
+  ],
+  "role": {
+    "uk": "генеральний директор ТРК «Люкс»",
+    "en": "CEO of TRK Lux media holding"
+  },
+  "summary": {
+    "uk": "Генеральний директор ТРК «Люкс» — холдингу, до якого входить 24 Канал.",
+    "en": "CEO of TRK Lux, the media holding that owns 24 Kanal."
+  },
+  "bio": {
+    "uk": "Роман Андрейко — генеральний директор ТРК «Люкс», до якої входять 24 Канал, «Люкс ФМ» і zaxid.net.\n\nУ 2026 році холдинг запровадив власну ШІ-платформу для підготовки новин. Після звільнень на сайті 24 Каналу пан Роман заперечував, що вони пов'язані лише з впровадженням ШІ.",
+    "en": "Roman Andreiko is CEO of TRK Lux, the holding that includes 24 Kanal, Lux FM and zaxid.net.\n\nIn 2026 the holding introduced its own AI platform for news production. After resignations at the 24 Kanal website, he denied that they were linked only to the introduction of AI."
+  },
+  "facts": [
+    [
+      "Посада",
+      "генеральний директор ТРК «Люкс»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Детектор медіа: Роман Андрейко — про звільнення на 24-му каналі, роль ШІ та зміни",
+      "url": "https://detector.media/rinok/article/250659/2026-06-22-roman-andreyko-pro-zvilnennya-na-24-mu-kanali-rol-shi-ta-zminy/"
+    },
+    {
+      "title": "24 Канал звільнив редактора соцмереж через ШІ-допис",
+      "url": "https://news.promedia.report/article/24-kanal-zvilnyv-redaktora-cherez-shi-dopys-pro-okupanta"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/250042/2026-05-26-golovna-redaktorka-saytu-24-kanalu-anastasiya-zazulyak-zvilnylasya-razom-z-zastupnykamy/",
+    "quote": "до гендиректора ТРК «Люкс» Романа Андрейка"
+  },
+  "updated": "2026-12-15"
+}

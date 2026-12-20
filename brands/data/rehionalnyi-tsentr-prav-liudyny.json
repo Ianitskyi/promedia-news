@@ -1,0 +1,61 @@
+{
+  "slug": "rehionalnyi-tsentr-prav-liudyny",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Регіональний центр прав людини",
+    "en": "Regional Center for Human Rights"
+  },
+  "sort": {
+    "uk": "Регіональний центр прав людини",
+    "en": "Regional Center for Human Rights"
+  },
+  "aliases": [
+    "РЦПЛ"
+  ],
+  "match": [
+    "Регіональний центр прав людини",
+    "Регіонального центру прав людини",
+    "Регіональним центром прав людини",
+    "Regional Center for Human Rights"
+  ],
+  "type": {
+    "uk": "українська правозахисна організація",
+    "en": "Ukrainian human rights NGO"
+  },
+  "summary": {
+    "uk": "Правозахисна організація родом із Севастополя, яка аналізує порушення міжнародного гуманітарного права в окупованому Криму й готує подання до Міжнародного кримінального суду.",
+    "en": "Human rights NGO originally from Sevastopol that analyses violations of international humanitarian law in occupied Crimea and prepares submissions to the International Criminal Court."
+  },
+  "bio": {
+    "uk": "Регіональний центр прав людини — українська громадська правозахисна організація, що походить із Севастополя. Її юристи аналізують порушення міжнародного гуманітарного права й прав людини в окупованому Криму: нав'язування російського громадянства, привласнення майна, примусовий призов, знищення культурної спадщини. Разом із прокуратурою АРК, Кримською правозахисною групою та Українською Гельсінською спілкою організація готувала повідомлення до Міжнародного кримінального суду, зокрема щодо призову кримчан до армії Росії та культурної спадщини Криму."
+  },
+  "facts": [
+    [
+      "Походження",
+      "Севастополь"
+    ],
+    [
+      "Тема",
+      "міжнародне гуманітарне право, Крим"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Радіо Свобода: повідомлення до МКС про призов у Криму",
+      "url": "https://www.radiosvoboda.org/a/pryzov-krymchan-do-armiji-rosiji-vоjennyj-zlochyn-prokuror/29569752.html"
+    },
+    {
+      "title": "ZAXID.NET: Україна повідомила МКС про злочини щодо культурної спадщини Криму",
+      "url": "https://zaxid.net/ukrayina_povidomila_gaazkiy_tribunal_pro_voyenni_zlochini_rf_shhodo_kulturnoyi_spadshhini_u_krimu_n1524167"
+    },
+    {
+      "title": "ОБСЄ: тези Регіонального центру прав людини для HDIM 2018",
+      "url": "https://www.osce.org/files/f/documents/7/0/496066.pdf"
+    }
+  ],
+  "updated": "2026-12-16",
+  "website": "https://rchr.org.ua/",
+  "logoFromSite": true
+}

@@ -40,7 +40,13 @@
       "МЗС",
       "речник",
       "дипломат"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Heorhii_Tykhyi.jpg/500px-Heorhii_Tykhyi.jpg",
+    "author": "Ministry of Foreign Affairs of Ukraine",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Heorhii_Tykhyi.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -60,7 +66,11 @@
       "url": "https://mfa.gov.ua/pres-centr/pres-sluzhba"
     }
   ],
-  "updated": "2026-11-23",
+  "nameEvidence": {
+    "url": "https://suspilne.media/791219-novim-recnikom-mzs-ukraini-stav-georgij-tihij-so-pro-nogo-vidomo/",
+    "quote": "Новим речником МЗС України став Георгій Тихий — Суспільне Новини"
+  },
+  "updated": "2026-12-16",
   "aliases": [],
   "kind": "official"
 }

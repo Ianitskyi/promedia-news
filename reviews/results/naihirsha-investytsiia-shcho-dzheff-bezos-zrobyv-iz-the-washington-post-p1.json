@@ -1,0 +1,221 @@
+{
+  "slug": "naihirsha-investytsiia-shcho-dzheff-bezos-zrobyv-iz-the-washington-post",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "084bcd2158ee4a087562380bfd6b70d6bc96f559",
+  "reviewedAt": "2026-12-15T00:51:35.062Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "У джерелі Status є цей епізод із вечерею в Мар-а-Лаго та цитатою про «найгіршу інвестицію» і «вони не слухають»; там же сказано, що про розмову стало відомо з книжки Regime Change у червні 2026 року.",
+        "claim": "У грудні 2024 року Джефф Безос на вечері з Дональдом Трампом назвав The Washington Post найгіршою інвестицією у своєму житті та сказав, що її люди «не слухають».",
+        "sourceUrl": "https://www.status.news/p/jeff-bezos-washington-post-donald-trump-dinner",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "Forbes і фрагмент про статки Безоса підтверджують, що він має близько 8% Amazon, володіє понад 878 млн акцій, а його статки на 1 грудня 2026 року становили близько $377 млрд; там же сказано, що він другий у світі після Ілона Маска. У тому ж профілі є дані про Blue Origin і про те, що Безос створив Amazon у 1994 році.",
+        "claim": "Безос — засновник Amazon, колишній CEO компанії, власник близько 8% акцій і другий найбагатший у світі.",
+        "sourceUrl": "https://www.forbes.com.au/news/billionaires/the-top-10-richest-people-in-the-world-june-2026/",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "OPB/NPR, PBS/AP і Fortune підтверджують, що The Washington Post у 2026 році скоротила третину штату, а бренд зазнав тяжкого удару; але точні цифри на кшталт «580 до понад тисячі», «утричі збільшилася кількість передплатників» і «чотири роки поспіль до 2019-го» у наданих текстах не зафіксовані.",
+        "claim": "За перші сім років Безос подвоїв редакцію, утричі збільшив кількість передплатників і зробив газету прибутковою на чотири роки поспіль.",
+        "sourceUrl": "https://www.pressgazette.co.uk/news/washington-post-plans-to-grow-newsroom-to-record-size-1000-journalists-in-2021-after-hitting-digital-ad-and-subscription-peaks/",
+        "status": "doubtful",
+        "fix": "Приберіть точні стартові/динамічні цифри або додайте першоджерело з історичною статистикою WP за 2013–2020 роки."
+      },
+      {
+        "evidence": "Надані джерела підтверджують, що Безос купив газету у 2013 році за $250 млн і що це приватна власність, але в текстах немає підтвердження саме про Nash Holdings.",
+        "claim": "The Washington Post Безос купив особисто через свою інвестиційну компанію Nash Holdings.",
+        "sourceUrl": "https://www.opb.org/article/2026/02/04/bezos-orders-layoffs-washington-post/",
+        "status": "unverifiable",
+        "fix": "Або дайте джерело, де прямо названо Nash Holdings, або приберіть цю деталь і лишіть лише перевірене: купівля 2013 року за $250 млн."
+      },
+      {
+        "evidence": "OPB/NPR, PBS/AP і TheWrap підтверджують, що після рішення Безоса не підтримувати кандидата на виборах у 2024 році сотні тисяч людей скасували підписку; TheWrap окремо пише про ще 75 тисяч скасувань після зміни редакційної лінії opinion pages.",
+        "claim": "Після скасування підтримки Камали Гарріс тисячі читачів масово скасували підписку, а згодом ще 75 тисяч відписалися після повороту opinion pages до «personal liberties» і «free markets».",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/the-washington-post-lost-60000-subscribers-layoffs-jeff-bezos/",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "TheWrap і Status підтверджують сам факт лютневого розвороту opinion section: Безос звузив мандат до free markets/personal liberties, а редактор розділу пішов. Але точні деталі про вік Адама О'Ніла і його попередню посаду в The Economist у наданих текстах відсутні.",
+        "claim": "Розділ думок очолив 33-річний Адам О'Ніл, до того — вашингтонський кореспондент The Economist.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/washington-post-opinion-editor-adam-oneal-exits/",
+        "status": "unverifiable",
+        "fix": "Приберіть вік і попередню посаду, якщо немає окремого джерела на біографічну довідку."
+      },
+      {
+        "evidence": "Source 1 (Status) підтверджує, що через рік після рішення Безоса про Harris endorsement у редакції сформувалося відчуття завершення «епохи О'Ніла», а до нової групи авторів увійшли Charles Lane, Rosie Gray, Gabe Fleisher, Ruy Teixeira та Elisabeth Rosenthal.",
+        "claim": "У грудні 2026 року The Washington Post оголосила понад десяток нових авторів для opinion section, а Марк Ласвелл став тимчасовим редактором.",
+        "sourceUrl": "https://www.status.news/p/washington-post-opinion-editor-jeff-bezos",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "TheGrio підтверджує, що Karen Attiah була звільнена у вересні 2025 року, у серпні 2026 року арбітр визнав звільнення безпідставним і зобов'язав поновити її, а в листопаді 2026 року вона сказала, що не повернеться.",
+        "claim": "Карен Аттія була звільнена, згодом виграла арбітраж і врешті відмовилася повертатися до The Washington Post.",
+        "sourceUrl": "https://thegrio.com/2026/11/09/karen-attiah-says-she-wont-return-to-washington-post-chooses-new-chapter-after-winning-fight/",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "У наданому тексті TheGrio немає згадки про Bluesky; там ідеться про колонку після вбивства Charlie Kirk і про визнання звільнення неправомірним.",
+        "claim": "Карен Аттія була звільнена саме за дописи в Bluesky після вбивства Чарлі Кірка.",
+        "sourceUrl": "https://thegrio.com/2026/11/09/karen-attiah-says-she-wont-return-to-washington-post-chooses-new-chapter-after-winning-fight/",
+        "status": "unverifiable",
+        "fix": "Або знайдіть першоджерело з деталлю про Bluesky, або лишіть нейтральніше: «була звільнена після реакції на вбивство Чарлі Кірка». "
+      },
+      {
+        "evidence": "CJR підтверджує, що в межах лютневих скорочень 2026 року закрили sports desk і books section, скоротили metro, а серед звільнених були Lizzie Johnson та інші кореспонденти; OPB каже, що постраждала третина всього штату, а metro down from more than 40 to about a dozen.",
+        "claim": "4 лютого 2026 року The Washington Post скоротила третину працівників, закрила спортивний і книжковий розділи, різко урізала відділ новин Вашингтона та закрила/розпустила українське й близькосхідне покриття.",
+        "sourceUrl": "https://www.cjr.org/news/layoffs-dismantling-washington-post-bezos-murray.php",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "OPB/PBS підтверджують, що Will Lewis оголосив про відставку, а Jeff D'Onofrio став тимчасовим видавцем; джерело також подає заяву Безоса про «roadmap» від читачів і дані як орієнтир.",
+        "claim": "Після масових звільнень Will Lewis пішов, а Jeff D'Onofrio став тимчасовим видавцем.",
+        "sourceUrl": "https://www.pbs.org/newshour/nation/days-after-big-layoffs-at-the-washington-post-publisher-will-lewis-says-hes-stepping-down",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "TheWrap підтверджує, що газета втратила 77 млн у 2023 році, 100 млн у 2024-му і до 125 млн у 2025-му. Тому точна сума залежить від того, яке саме число за 2025 рік ви берете.",
+        "claim": "У 2023–2025 роках The Washington Post втратила разом 277 млн доларів.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/washington-post-100-million-loss/",
+        "status": "doubtful",
+        "fix": "Або пишіть «щонайменше 277 млн», або перерахуйте суму з урахуванням верхньої межі 2025 року."
+      },
+      {
+        "evidence": "В матеріалах OPB/PBS і TheWrap є тільки грудень 2024-го, листопадові/грудневі реакції на рішення про endorsement та далі події 2025–2026 років. Формулювання «через рік» тут неточне щодо хронології.",
+        "claim": "Через рік після тієї вечері The Washington Post звільнила третину працівників.",
+        "sourceUrl": "https://www.pbs.org/newshour/nation/days-after-big-layoffs-at-the-washington-post-publisher-will-lewis-says-hes-stepping-down",
+        "status": "doubtful",
+        "fix": "Краще: «За 14 місяців після тієї вечері...» або просто назвіть точну дату — лютий 2026 року."
+      },
+      {
+        "evidence": "TheWrap про Adam O'Neal пише, що він іде наприкінці серпня; там же йдеться, що він повідомив про це «on Friday» і що його останній день — August 31.",
+        "claim": "31 липня 2026 року Адам О'Ніл несподівано оголосив, що йде.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/washington-post-opinion-editor-adam-oneal-exits/",
+        "status": "wrong",
+        "fix": "Замініть на 31 серпня 2026 року або на «влітку 2026 року». "
+      },
+      {
+        "evidence": "Status підтверджує лише те, що around Wednesday the paper announced more than a dozen new contributors, а internal appetite for Mark Lasswell exists. Точна дата й інтерпретація «кінець епохи О'Ніла» потребують прив’язки до конкретного первинного анонсу.",
+        "claim": "10 грудня газета оголосила про понад десяток нових авторів.",
+        "sourceUrl": "https://www.status.news/p/washington-post-opinion-editor-jeff-bezos",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "TheWrap лише переказує матеріал The New York Times про 60 тисяч скасувань і план скоротити бюджет редакції; у наданих текстах немає прямого першоджерела NYT.",
+        "claim": "За даними The New York Times, після лютийських звільнень ще понад 60 тисяч читачів скасували підписку, а Безос відхилив перший план скорочень.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/the-washington-post-lost-60000-subscribers-layoffs-jeff-bezos/",
+        "status": "unverifiable",
+        "fix": "Дайте пряме посилання на матеріал The New York Times або перефразуйте як переказ TheWrap, а не як цитування першоджерела."
+      },
+      {
+        "evidence": "У наданих текстах немає даних про 1,4 млн нових цифрових передплатників NYT у 2025 році чи про 12,8 млн загалом; є лише порівняння, що NYT зростає і купила The Athletic.",
+        "claim": "The New York Times у 2025 році отримала 1,4 млн нових цифрових передплатників — до 12,8 млн.",
+        "sourceUrl": "https://www.thewrap.com/media-platforms/journalism/washington-post-100-million-loss/",
+        "status": "unverifiable",
+        "fix": "Або додайте першоджерело на ці цифри, або приберіть їх."
+      },
+      {
+        "evidence": "У наданих текстах немає матеріалу про мемуари Боба Вудворда; отже, це твердження без перевірочного джерела в пакеті, який дала редакція.",
+        "claim": "У листопаді 2026 року Боб Вудворд у своїх мемуарах написав, що Безос має продати газету, якщо не вірить у неї.",
+        "sourceUrl": "https://www.status.news/p/washington-post-opinion-editor-jeff-bezos",
+        "status": "unverifiable",
+        "fix": "Потрібне окреме першоджерело: уривок із мемуарів або надійний матеріал, який прямо цитує Вудворда."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Через рік після тієї вечері",
+        "problem": "Неточний часовий маркер: від грудня 2024 до лютого 2026 минає понад рік, а не рівно рік.",
+        "fix": "Замініть на «За 14 місяців після тієї вечері» або просто на «У лютому 2026 року». "
+      },
+      {
+        "fragment": "31 липня 2026 року",
+        "problem": "Дата суперечить джерелу про відставку Адама О'Ніла.",
+        "fix": "Поставте «31 серпня 2026 року» або «влітку 2026 року». "
+      },
+      {
+        "fragment": "Захопливі історії для всієї Америки",
+        "problem": "Виглядає як точна внутрішня місія/слоган, але в наданих джерелах цього формулювання немає. У лапках це читається як пряма цитата.",
+        "fix": "Або дайте джерело на цю формулу, або приберіть лапки й перефразуйте як авторський опис."
+      },
+      {
+        "fragment": "зокрема через відповіді штучного інтелекту",
+        "problem": "Формулювання надто розмите і не збігається з джерелами, де йдеться про AI summaries і падіння сторінкового/новинного потоку.",
+        "fix": "Уточніть, що саме впало: search traffic, referrals чи story count; або приберіть причинно-наслідковий зв'язок, якщо його не підтверджено."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Матеріал тримається на сильній і зрозумілій лінії: від порятунку The Washington Post Безосом до його нинішнього руйнування. Але є один явний фактологічний збій із датою виходу Адама О'Ніла, а також кілька непідтверджених або змішаних цифр і деталей, які треба або звузити, або підперти першоджерелами. Контекст для читача в цілому є достатній.",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Офіційний YouTube-канал The New York Times Events або Getty/AP із дозволеним використанням",
+        "what": "Скрін або фото Джеффа Безоса на DealBook Summit як візуальний супровід до абзацу про його пояснення рішення.",
+        "whereInText": "біля абзацу, що починається з «Сам Безос пояснив рішення в грудні 2024 року...»",
+        "type": "video"
+      },
+      {
+        "sourceHint": "Офіційний X-акаунт Jeff Bezos / вбудовування допису з X",
+        "what": "Скріншот або embed допису Безоса про зміну opinion section у лютому 2025 року.",
+        "whereInText": "біля абзацу «У лютому 2025 року Безос оголосив у соцмережі X...»",
+        "type": "embed"
+      },
+      {
+        "sourceHint": "Associated Press або фото з офіційного newsroom/Washington Post, якщо є з авторством",
+        "what": "Фото/кадр із лютневих звільнень 2026 року або фасаду штаб-квартири The Washington Post.",
+        "whereInText": "біля блоку «Лютий 2026 року» або одразу після підзаголовка «Гроші»",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Як Джефф Безос перетворив The Washington Post на проблемну інвестицію",
+      "Від рятівника до руйнівника: що Безос зробив із The Washington Post",
+      "Найгірша інвестиція Безоса: історія The Washington Post",
+      "The Washington Post за Безоса: як газета втратила себе"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Почніть текст ще жорсткіше з однієї чіткої цифри й однієї дати: купівля 2013 року, потім скорочення 2026 року.",
+        "why": "Це одразу ставить читача в таймлайн і робить конфлікт зрозумілим із першого абзацу."
+      },
+      {
+        "suggestion": "Скоротіть біографічний блок про Безоса до найпотрібнішого.",
+        "why": "Для цієї історії важливіші не деталі про Amazon, а механіка його впливу на The Washington Post."
+      },
+      {
+        "suggestion": "Після блоку про opinion section дайте короткий підсумок: що саме змінилося в редакційній політиці і як це вдарило по підписках.",
+        "why": "Тут зараз багато фактів, але читачу не вистачає одного простого висновку посередині матеріалу."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "За даними The New York Times",
+        "rule": "Завжди копаємо до першого джерела; не посилаємося на перекази, якщо можна дістатися до оригіналу.",
+        "fix": "Для цифр про 60 тисяч скасувань і план скорочень поставте пряме посилання на NYT або прямо напишіть, що це переказ TheWrap."
+      },
+      {
+        "fragment": "Адам О'Ніл, до того — вашингтонський кореспондент The Economist",
+        "rule": "Ім'я, вік і біографічні дані людини треба звіряти з джерелом, де вони написані повністю.",
+        "fix": "Приберіть вік і попередню посаду, якщо немає окремого першоджерела на цю біографію."
+      },
+      {
+        "fragment": "Боб Вудворд",
+        "rule": "Будь-яке посилання на мемуари або книжкову цитату має мати окреме першоджерело.",
+        "fix": "Або додайте уривок/посилання на самі мемуари, або не згадуйте цей факт."
+      }
+    ]
+  }
+}

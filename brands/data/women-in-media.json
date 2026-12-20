@@ -1,0 +1,48 @@
+{
+  "slug": "women-in-media",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "«Жінки в медіа»",
+    "en": "Women in Media"
+  },
+  "sort": {
+    "uk": "Жінки в медіа»",
+    "en": "Women in Media"
+  },
+  "aliases": [],
+  "match": [
+    "«Жінки в медіа»",
+    "Women in Media",
+    "wim.org.ua"
+  ],
+  "type": {
+    "uk": "громадська організація жінок, які працюють у медіа",
+    "en": "NGO of women working in the media"
+  },
+  "summary": {
+    "uk": "Громадська організація, що об'єднує жінок у медіа й протидіє онлайн-насильству та гендерній дезінформації щодо журналісток.",
+    "en": "NGO uniting women in the media and countering online violence and gendered disinformation against women journalists."
+  },
+  "bio": {
+    "uk": "«Жінки в медіа» — громадська організація, що об'єднує жінок, які працюють у медіа.\n\nПротидіє онлайн-насильству та гендерній дезінформації щодо журналісток, веде мапу онлайн-атак на журналісток, допомагає редакціям запроваджувати політики рівності."
+  },
+  "website": "https://wim.org.ua",
+  "sources": [
+    {
+      "title": "Сайт «Жінки в медіа»",
+      "url": "https://wim.org.ua/"
+    }
+  ],
+  "support": {
+    "uk": "Протидіє онлайн-насильству та гендерній дезінформації щодо журналісток, веде мапу онлайн-атак на журналісток, допомагає редакціям запроваджувати політики рівності.",
+    "en": "Counters online violence and gendered disinformation against women journalists, maps online attacks on them and helps newsrooms adopt equality policies.",
+    "url": "https://wim.org.ua"
+  },
+  "logoFromSite": true,
+  "atlas": [
+    "atlas-0284e2f744dde4"
+  ],
+  "updated": "2026-12-18"
+}

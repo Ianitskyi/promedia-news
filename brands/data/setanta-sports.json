@@ -1,0 +1,70 @@
+{
+  "slug": "setanta-sports",
+  "group": "intl",
+  "country": "Грузія",
+  "kind": "tv",
+  "name": {
+    "uk": "Setanta Sports",
+    "en": "Setanta Sports"
+  },
+  "sort": {
+    "uk": "Setanta Sports",
+    "en": "Setanta Sports"
+  },
+  "aliases": [
+    "Сетанта"
+  ],
+  "match": [
+    "Setanta Sports",
+    "Setanta"
+  ],
+  "type": {
+    "uk": "спортивний телемовник і стримінговий сервіс",
+    "en": "sports broadcaster and streaming service"
+  },
+  "summary": {
+    "uk": "Спортивний мовник, заснований в Ірландії й нині підконтрольний грузинській Adjara Group. В Україні працював з 2019 року до 31 грудня 2026 року.",
+    "en": "Sports broadcaster founded in Ireland and now controlled by Georgia's Adjara Group. Operated in Ukraine from 2019 until 31 December 2026."
+  },
+  "bio": {
+    "uk": "Setanta Sports заснували на початку 1990-х в Ірландії Леонард Раян і Майкл О'Рурк. У 2021 році бізнес Setanta у Східній Європі, Центральній Азії та на Кавказі купила грузинська Adjara Group, а в січні 2022 року — й український. За даними Forbes Україна, у 2022 році мовник повністю належав Adjara Group, а головний офіс переїхав до Тбілісі.\n\nВ Україні Setanta Sports почала мовлення 2019 року з правами на англійську Прем'єр-лігу, мала канали Setanta Sports, Setanta Sports+ і Setanta Sports Premium, а в лютому 2022 року запустила власний стримінговий сервіс. За даними компанії, за цей час вона показала наживо понад 16 тисяч спортивних подій.\n\n31 грудня 2026 року Setanta Sports припиняє мовлення й роботу в Україні; з 1 січня 2027 року її права за ексклюзивною субліцензією переходять до Київстар ТБ."
+  },
+  "facts": [
+    [
+      "Засновано",
+      "на початку 1990-х, Ірландія"
+    ],
+    [
+      "Власник",
+      "Adjara Group (Грузія)"
+    ],
+    [
+      "В Україні",
+      "2019 — 31 грудня 2026"
+    ]
+  ],
+  "website": "https://setantasports.com/uk/",
+  "sources": [
+    {
+      "title": "Forbes Україна: Setanta Sports показала структуру власності, головний офіс переїхав до Тбілісі",
+      "url": "https://forbes.ua/news/setanta-sports-pokazala-strukturu-vlasnosti-golovniy-ofis-pereikhav-do-tbilisi-31082022-8033"
+    },
+    {
+      "title": "Broadband TV News: Adjarasport to buy Setanta Sports Eurasia",
+      "url": "https://www.broadbandtvnews.com/2021/02/09/adjarasport-to-buy-setanta-sports-eurasia/"
+    },
+    {
+      "title": "CEETV: Adjara Group finalizes acquisition of Setanta Ukraine",
+      "url": "https://ceetv.net/readItem?id=57422"
+    },
+    {
+      "title": "Setanta Sports у Telegram: заява про припинення роботи в Україні",
+      "url": "https://t.me/setantaukraine/20086"
+    },
+    {
+      "title": "Setanta Sports іде з України, її трансляції перейдуть до Київстар ТБ",
+      "url": "https://news.promedia.report/article/setanta-sports-prypyniaie-movlennia-v-ukraini"
+    }
+  ],
+  "updated": "2026-12-16"
+}

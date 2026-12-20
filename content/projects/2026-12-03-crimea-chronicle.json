@@ -32,5 +32,8 @@
     "медіа",
     "ШІ"
   ],
-  "isFeatured": true
+  "isFeatured": true,
+  "startDate": "2026-12-03",
+  "isKey": true,
+  "revision": "2026-12-15-key-timeline"
 }

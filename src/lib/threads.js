@@ -18,7 +18,7 @@ import { isSocialQuietTime } from "./quietHours.js";
 const API = "https://graph.threads.net/v1.0";
 const SITE = "https://news.promedia.report";
 const QUIET_MS = 2 * 60 * 60 * 1000;      // 2 години після останньої правки
-const MAX_AGE_MS = 7 * 24 * 60 * 60 * 1000; // новини, старші за тиждень, не постимо
+const MAX_AGE_MS = 24 * 60 * 60 * 1000; // новини, старші за добу, не постимо (15.12.2026; раніше тиждень)
 const CONTAINER_WAIT_MS = 30 * 1000;
 const REFRESH_EVERY_MS = 7 * 24 * 60 * 60 * 1000;
 const MAX_ATTEMPTS = 3;

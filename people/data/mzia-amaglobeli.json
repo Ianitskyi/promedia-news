@@ -45,7 +45,13 @@
     "wiki": [],
     "check": [
       "Mzia Amaglobeli"
-    ]
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Mzia_Amaglobeli_%28cropped%29.jpg",
+    "author": "Voice of America",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mzia_Amaglobeli_(cropped).jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -61,5 +67,9 @@
       "url": "https://news.promedia.report/article/svobodu-rozibraly-po-tsehlyni-urok-hruzii-dlia-ukrainy"
     }
   ],
-  "updated": "2026-11-29"
+  "nameEvidence": {
+    "url": "https://news.promedia.report/article/tysk-na-presu-v-hruzii-pereishov-u-sudy-i-bankivski-rakhunky-rsf",
+    "quote": "Засновниця видань Batumelebi і Netgazeti Мзія Амаглобелі, лауреатка премії Сахарова 2025 року, відбуває дворічне ув'язнення."
+  },
+  "updated": "2026-12-16"
 }

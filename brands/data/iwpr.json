@@ -1,0 +1,36 @@
+{
+  "slug": "iwpr",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "ngo",
+  "name": {
+    "uk": "Інститут висвітлення війни та миру (IWPR)",
+    "en": "Institute for War & Peace Reporting (IWPR)"
+  },
+  "sort": {
+    "uk": "Інститут висвітлення війни та миру (IWPR)",
+    "en": "Institute for War & Peace Reporting (IWPR)"
+  },
+  "aliases": ["IWPR", "Інститут висвітлення війни та миру"],
+  "match": ["IWPR", "Інститут висвітлення війни та миру", "Інституту висвітлення війни та миру", "Institute for War & Peace Reporting", "Institute for War and Peace Reporting", "iwpr.net"],
+  "type": {
+    "uk": "міжнародна організація з підтримки журналістики",
+    "en": "international journalism support organisation"
+  },
+  "summary": {
+    "uk": "Міжнародна неприбуткова організація, що навчає журналістів і підтримує місцеві медіа в країнах, які переживають війни й кризи, зокрема в Україні.",
+    "en": "International non-profit that trains journalists and supports local media in countries facing war and crisis, including Ukraine."
+  },
+  "bio": {
+    "uk": "Інститут висвітлення війни та миру (IWPR) — міжнародна неприбуткова організація, яка навчає професійних і громадянських журналістів, підтримує місцеві медіа та розширює доступ до достовірної інформації там, де триває війна чи криза. Головний офіс — у Лондоні.\n\nОрганізацію заснували 1991 року журналісти як бюлетень Yugofax про події на Балканах. Пізніше вона поширила роботу на інші гарячі точки, а 1998 року отримала нинішню назву й зареєструвалася як неурядова організація.\n\nВ Україні IWPR веде проєкти про висвітлення воєнних злочинів і судів над їхніми виконавцями, видав посібник для журналістів про конфліктно чутливе висвітлення воєнних злочинів. Також реалізує проєкт «Посилення громадського контролю», який фінансує Норвегія; у його межах медіамережа «Вікно Відновлення» проводить навчання й заходи для регіональних медіа."
+  },
+  "website": "https://iwpr.net",
+  "wiki": ["en:Institute_for_War_and_Peace_Reporting"],
+  "sources": [
+    {"title": "Сайт IWPR", "url": "https://iwpr.net/"},
+    {"title": "Вікіпедія: Institute for War and Peace Reporting", "url": "https://en.wikipedia.org/wiki/Institute_for_War_and_Peace_Reporting"},
+    {"title": "«Вікно Відновлення»: онлайн-тренінг Speak Up 2.0", "url": "https://recovery.win/news/onlajn-trening-speak-up-2-0-instrumenty-mizhnarodnoyi-vydymosti-dlya-predstavnykiv-regionalnyh-media"},
+    {"title": "«Вікно Відновлення»: сайд-івент URC 2027 в Естонії", "url": "https://recovery.win/article/mediamerezha-vikno-vidnovlennya-provede-oficzijnyj-sajd-ivent-urc-2027-v-estoniyi-zaproshuyemo-reyestruvatysya"}
+  ],
+  "updated": "2026-12-18"
+}

@@ -34,7 +34,13 @@
     "wiki": [],
     "check": [
       "Goldberg"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Jeffrey_Goldberg_2013_%281301030-M-EV637-116%29.jpg/500px-Jeffrey_Goldberg_2013_%281301030-M-EV637-116%29.jpg",
+    "author": "U.S. Secretary of Defense",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Jeffrey_Goldberg_2013_(1301030-M-EV637-116).jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -46,5 +52,9 @@
       "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/"
     }
   ],
-  "updated": "2026-12-06"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Jeffrey_Goldberg",
+    "quote": "Jeffrey Mark Goldberg (born 1965) is an American journalist who is the editor-in-chief of The Atlantic."
+  },
+  "updated": "2026-12-16"
 }

@@ -34,7 +34,13 @@
     "wiki": [],
     "check": [
       "Leavitt"
-    ]
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Official_portrait_of_Karoline_Leavitt%2C_2025.jpg",
+    "author": "White House Office of the Press Secretary",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Karoline_Leavitt,_2025.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -46,5 +52,9 @@
       "url": "https://www.foxnews.com/politics/trump-taps-un-ambassador-mike-waltz-white-house-press-secretary-role"
     }
   ],
-  "updated": "2026-12-06"
+  "nameEvidence": {
+    "url": "https://www.cbsnews.com/news/trump-mike-waltz-white-house-press-secretary/",
+    "quote": "Karoline Leavitt held the job for the first year-and-a-half of the second Trump administration, before leaving in late August."
+  },
+  "updated": "2026-12-16"
 }

@@ -1,0 +1,50 @@
+{
+  "slug": "lena-chychenina",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Лєна Чиченіна",
+    "en": "Lena Chychenina"
+  },
+  "sort": {
+    "uk": "Чиченіна Лєна",
+    "en": "Chychenina Lena"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "оглядачка «Детектора медіа»",
+    "en": "Detector Media columnist"
+  },
+  "summary": {
+    "uk": "Українська журналістка, оглядачка «Детектора медіа», пише критику телебачення й YouTube.",
+    "en": "Ukrainian journalist and Detector Media columnist who reviews television and YouTube."
+  },
+  "bio": {
+    "uk": "Лєна Чиченіна — оглядачка видання «Детектор медіа», пише в рубриці «Критика» про телебачення й YouTube-проєкти. У грудні 2022 року в колонці «Шоу „У ліжку“ як вияв безглуздя українського ютуба» критикувала проєкт Марічки Довбенко: на її думку, грайлива подача перетворює серйозні розмови на комедію, а ведуча часто погоджується з сумнівними тезами гостей.",
+    "en": "Lena Chychenina is a columnist at Detector Media who writes reviews of television and YouTube shows. In December 2022, in the column \"The show U Lizhku as a manifestation of the absurdity of Ukrainian YouTube\", she criticised Marichka Dovbenko's project, arguing that its playful style turns serious conversations into comedy and that the host often agrees with guests' dubious claims."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Детектор медіа»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Chychenina"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Детектор медіа: Шоу «У ліжку» як вияв безглуздя українського ютуба, 01.12.2022",
+      "url": "https://detector.media/kritika/article/205508/2022-12-01-shou-u-lizhku-yak-vyyav-bezghluzdya-ukrainskogo-yutuba/"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://detector.media/kritika/article/205508/2022-12-01-shou-u-lizhku-yak-vyyav-bezghluzdya-ukrainskogo-yutuba/",
+    "quote": "Автор: Лєна Чиченіна"
+  }
+}

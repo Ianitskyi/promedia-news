@@ -1,0 +1,53 @@
+{
+  "slug": "stale-grut",
+  "group": "intl",
+  "country": "Норвегія",
+  "kind": "expert",
+  "name": {
+    "uk": "Столе Ґрут",
+    "en": "Ståle Grut"
+  },
+  "sort": {
+    "uk": "Ґрут Столе",
+    "en": "Grut Ståle"
+  },
+  "role": {
+    "uk": "керівник напряму технологій і свободи слова у фонді Fritt Ord",
+    "en": "Project lead for technology and freedom of expression at the Fritt Ord Foundation"
+  },
+  "summary": {
+    "uk": "Столе Ґрут — керівник напряму технологій і свободи слова у фонді Fritt Ord. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Ståle Grut — project lead for technology and freedom of expression at the Fritt Ord Foundation. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Столе Ґрут — керівник напряму технологій і свободи слова у фонді Fritt Ord.\n\nУ прогнозі для Nieman Lab на 2027 рік він застерігає, що редакції будують роботу зі ШІ на тимчасових пільгах технологічних компаній, і радить переходити на відкриті моделі, що працюють на власних комп'ютерах редакцій.",
+    "en": "Ståle Grut is project lead for technology and freedom of expression at the Fritt Ord Foundation.\n\nIn his Nieman Lab prediction for 2027 he warns that newsrooms are building their AI work on temporary perks from tech companies and recommends moving to open models running on newsrooms' own computers."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+    "quote": "Ståle Grut is project lead for technology and freedom of expression at the Fritt Ord Foundation."
+  },
+  "updated": "2026-12-19",
+  "photo": {
+    "url": "https://www.niemanlab.org/images/stale-grut_photo-frittord_IljaCHendel-square.png",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.niemanlab.org/2026/12/journalism-escapes-the-ai-subsidy-trap/",
+    "sourceName": "Nieman Lab"
+  }
+}

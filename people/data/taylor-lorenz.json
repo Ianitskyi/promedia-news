@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://unherd.com/2026/08/the-slow-death-of-substack/",
+    "quote": "Four Substack successes, from left to right: Taylor Lorenz, Mehdi Hasan, Andrew Sullivan and Bari Weiss."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taylor_Lorenz_from_Digital_Dynamics_interview_in_2023.jpg/500px-Taylor_Lorenz_from_Digital_Dynamics_interview_in_2023.jpg",
+    "author": "Future in Review",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Taylor_Lorenz_from_Digital_Dynamics_interview_in_2023.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

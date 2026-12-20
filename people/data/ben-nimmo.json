@@ -1,0 +1,47 @@
+{
+  "slug": "ben-nimmo",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Бен Німмо",
+    "en": "Ben Nimmo"
+  },
+  "sort": {
+    "uk": "Німмо Бен",
+    "en": "Nimmo Ben"
+  },
+  "role": {
+    "uk": "головний розслідувач команди розвідки й розслідувань OpenAI",
+    "en": "Principal investigator on OpenAI's Intelligence and Investigations team"
+  },
+  "summary": {
+    "uk": "Дослідник операцій впливу, головний розслідувач команди розвідки й розслідувань OpenAI.",
+    "en": "Influence-operations researcher, principal investigator on OpenAI's Intelligence and Investigations team."
+  },
+  "bio": {
+    "uk": "Бен Німмо — головний розслідувач команди розвідки й розслідувань американської компанії OpenAI, розробника ChatGPT. Команда шукає й блокує тих, хто використовує продукти компанії для обману та операцій впливу.\n\nУ грудні 2026 року OpenAI разом з Anthropic і Meta повідомила про російську мережу, яка за допомогою штучного інтелекту обманом вербувала іноземців до армії Росії. «Ця операція намагалася обманом змусити людей ризикувати життям», — сказав тоді пан Бен агентству Reuters."
+  },
+  "facts": [
+    [
+      "Компанія",
+      "OpenAI"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Reuters: Russian firm used AI to lure foreign men to fight in Ukraine, AI companies say (15.12.2026)",
+      "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/"
+    },
+    {
+      "title": "ПроМедіа: Російська фірма вербувала іноземців на війну за допомогою Claude і ChatGPT",
+      "url": "https://news.promedia.report/article/rosiiska-firma-verbuvala-inozemtsiv-na-viinu-za-dopomohoiu-claude-i-chatgpt"
+    }
+  ],
+  "updated": "2026-12-16",
+  "aliases": [],
+  "nameEvidence": {
+    "url": "https://www.reuters.com/technology/russian-firm-used-ai-lure-foreign-men-fight-ukraine-ai-companies-say-2026-12-15/",
+    "quote": "said Ben Nimmo, principal investigator with OpenAI's Intelligence and Investigations team."
+  }
+}

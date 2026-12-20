@@ -1,0 +1,30 @@
+{
+  "slug": "hanna-chabarai",
+  "group": "ua",
+  "country": "Україна",
+  "name": {"uk": "Ганна Чабарай", "en": "Hanna Chabarai"},
+  "sort": {"uk": "Чабарай Ганна", "en": "Chabarai Hanna"},
+  "aliases": [],
+  "role": {
+    "uk": "заступниця директорки Інституту масової інформації, керівниця відділу комунікацій",
+    "en": "Deputy Director and Head of Communications at the Institute of Mass Information"
+  },
+  "summary": {
+    "uk": "Заступниця директорки Інституту масової інформації (ІМІ), керівниця відділу комунікацій.",
+    "en": "Deputy Director of the Ukrainian Institute of Mass Information (IMI) and head of its communications department."
+  },
+  "bio": {
+    "uk": "Ганна Чабарай — заступниця директорки Інституту масової інформації (ІМІ) і керівниця відділу комунікацій організації.\n\nУ червні 2026 року на круглому столі про роль медіа у відновленні під час Конференції з відновлення України URC 2026 у Ґданську пані Ганна запропонувала спрямовувати на медіа щонайменше 1% бюджетів проєктів відновлення.",
+    "en": "Hanna Chabarai is Deputy Director of the Institute of Mass Information (IMI) and head of its communications department.\n\nIn June 2026, at a round table on the role of media in recovery during the Ukraine Recovery Conference URC 2026 in Gdańsk, she proposed allocating at least 1% of recovery project budgets to media."
+  },
+  "facts": [["Організація", "Інститут масової інформації"], ["Посада", "заступниця директорки, керівниця відділу комунікацій"]],
+  "updated": "2026-12-18",
+  "sources": [
+    {"title": "ІМІ: команда", "url": "https://imi.org.ua/about"},
+    {"title": "«Вікно Відновлення»: висновки про роль медіа на URC 2026", "url": "https://recovery.win/article/rol-media-u-vidnovlenni-urc-2026"}
+  ],
+  "nameEvidence": {
+    "url": "https://recovery.win/article/rol-media-u-vidnovlenni-urc-2026",
+    "quote": "заступниця директорки «Інституту масової інформації» Ганна Чабарай"
+  }
+}

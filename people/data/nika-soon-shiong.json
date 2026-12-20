@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Nika_Soon-Shiong",
+    "quote": "Nika Soon-Shiong (born February 26, 1993) is an American politician and activist who served as a Public Safety Commissioner of West Hollywood from 2021 to 2022."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Nika_Soon-Shiong%2C_2022.png/500px-Nika_Soon-Shiong%2C_2022.png",
+    "author": "WeHoTV",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nika_Soon-Shiong,_2022.png",
+    "sourceName": "Вікісховище"
+  }
 }

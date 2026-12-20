@@ -1,0 +1,64 @@
+{
+  "slug": "local-media-consortium",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "Local Media Consortium",
+    "en": "Local Media Consortium"
+  },
+  "sort": {
+    "uk": "Local Media Consortium",
+    "en": "Local Media Consortium"
+  },
+  "aliases": [
+    "LMC"
+  ],
+  "match": [
+    "Local Media Consortium",
+    "LMC",
+    "localmediaconsortium.com"
+  ],
+  "type": {
+    "uk": "консорціум місцевих медійних компаній",
+    "en": "consortium of local media companies"
+  },
+  "summary": {
+    "uk": "Об'єднання понад 150 місцевих медійних компаній із США, Канади та Пуерто-Рико, яке укладає для них спільні цифрові партнерства.",
+    "en": "Alliance of more than 150 local media companies in the United States, Canada and Puerto Rico that negotiates joint digital partnerships for them."
+  },
+  "bio": {
+    "uk": "Local Media Consortium (LMC) — стратегічний альянс місцевих медійних компаній. Консорціум заснували 2006 року під назвою The Newspaper Consortium.\n\nЗа даними LMC, до нього входять понад 150 медійних компаній, які мають понад п'ять тисяч газет, радіо- й телестанцій та онлайн-медіа у США, Канаді та Пуерто-Рико. Сукупна аудиторія учасників — 200 мільйонів унікальних відвідувачів на місяць. Консорціум домовляється з технологічними компаніями, зокрема з Google і Meta, про спільні умови для всіх учасників.\n\nЗ 2018 року LMC очолює Френ Віллс. У грудні 2026 року консорціум разом з Alliance for Audited Media оголосив про створення Open Web Task Force."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2006 (як The Newspaper Consortium)"
+    ],
+    [
+      "Генеральна директорка",
+      "Френ Віллс (з 2018 року)"
+    ],
+    [
+      "Учасники",
+      "понад 150 медійних компаній"
+    ]
+  ],
+  "website": "https://www.localmediaconsortium.com",
+  "sources": [
+    {
+      "title": "Local Media Consortium, презентація 2014 року (SlideShare)",
+      "url": "https://pt.slideshare.net/LocalMediaConsortium/lmc-2014-naa-03172014-rc"
+    },
+    {
+      "title": "PR Newswire: Veteran Media Executive Fran Wills Named CEO of Local Media Consortium (27.06.2018)",
+      "url": "https://prnewswire.com/news-releases/veteran-media-executive-fran-wills-named-ceo-of-local-media-consortium-300673021.html"
+    },
+    {
+      "title": "Пресреліз AAM про Open Web Task Force, 16.12.2026",
+      "url": "https://news.promedia.report/article/aam-lmc-open-web-task-force"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-16"
+}

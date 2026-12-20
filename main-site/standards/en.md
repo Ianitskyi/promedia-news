@@ -1,8 +1,8 @@
 ---
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
-updated: 6 December 2026
-updatedLabel: Updated
+updated: 16 December 2026
+updatedLabel: Last updated
 ---
 
 ProMedia is "media about media": we cover journalism, media people and press freedom in Ukraine and around the world. The site is run by a small team at the Ukrainian NGO ProMedia. Here we explain openly the rules we work by, how we use artificial intelligence and how we correct mistakes.
@@ -39,6 +39,7 @@ We do not generate photos or illustrations with AI: our texts use only real phot
 - **Anonymous sources only as a last resort,** with an explanation of why the source is not named. A story never rests on anonymous sources alone, and anonymous criticism is not allowed.
 - **People are responsible.** Our headlines say who did something, not with what: "Russians killed…", not "A drone killed…".
 - **Headlines do not distort.** They match the text and the facts, without clickbait or promises the text does not keep.
+- **Self-contained headlines in every language.** When adapting news into other languages, we consider the target audience's context. If a story concerns Ukraine, Ukrainian institutions, legislation or local events, the geographical context must be clear from the headline itself. We name the country or city where needed. This applies to SEO headlines and meta descriptions as well.
 
 ## Language and respect
 
@@ -72,12 +73,15 @@ In particular, we constantly follow Russian and Chinese information operations �
 
 ## Photos and copyright
 
+- **Only editor-approved images.** Before publication, the editor must explicitly approve each specific photograph or infographic, including the cover and images within the story. Approval of the text, the right to use an image or an AI recommendation is not a substitute for this approval. We never replace an approved image without fresh approval, even for an urgent release or after publication. If the required image is unavailable, we seek approval for a replacement or for publication without it.
 - **Real photos only.** We do not use AI-generated images or "illustrations".
 - **Legal sources.** Photos of the event or person from the primary source, our own photos, images under free licences (Wikimedia Commons, CC0, CC BY, CC BY-SA) and photos used with the author's permission. We do not use agency photos without a licence.
 - **Photos from public pages** of the person a text is about, and book covers in stories about those books, are used with the source credited.
 - **Screenshots of websites and documents** are used only to illustrate what we are writing about, with a caption saying whose site it is.
 - **Stock photos** are used only for general topics and are captioned "Illustrative photo", so readers do not mistake them for a picture of the event.
 - **Every photo has a caption:** who or what is in it, then the author, source and licence.
+- **Before publishing, we open every image.** We look at the exact file that will appear on the site and check that it shows what the story and caption say it does. A filename, search result description or alt text is not a substitute for looking at the image. If a file will not open or the picture does not match its caption, we do not use it: a replacement or publication without it requires the editor's approval.
+- **We check how readers will see the images.** Before publication, we preview the cover crop on mobile and desktop, along with the images and captions in the story. After publication, we open the public page and check that the images load. If the cover appears on the homepage, we check it there too.
 
 ## Corrections
 

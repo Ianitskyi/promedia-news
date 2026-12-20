@@ -112,7 +112,14 @@
       field.value = JSON.stringify(state);
       if (initialized && options && typeof options.onChange === "function") options.onChange(normalize(state));
     }
-    function change() { state[active] = { x: Number(xInput.value), y: Number(yInput.value) }; draw(); }
+    // Ручна правка скасовує автопошук облич, що ще триває: інакше його результат (він довантажує
+    // MediaPipe з мережі, це кілька секунд) затер би кадр, який людина вже виставила сама (19.12.2026).
+    var autoRun = 0, autoButton, status;
+    function manual() {
+      autoRun++;
+      if (autoButton && autoButton.disabled) { autoButton.disabled = false; status.textContent = ""; }
+    }
+    function change() { manual(); state[active] = { x: Number(xInput.value), y: Number(yInput.value) }; draw(); }
     xInput.addEventListener("input", change); yInput.addEventListener("input", change);
     xInput.addEventListener("change", change); yInput.addEventListener("change", change);
     // A cached image can finish loading after the first draw. Redraw then so
@@ -120,6 +127,7 @@
     img.addEventListener("load", draw);
     stage.addEventListener("pointerdown", function (event) {
       if (!url) return;
+      manual();
       var startX = event.clientX, startY = event.clientY, initialX = state[active].x, initialY = state[active].y;
       stage.setPointerCapture(event.pointerId);
       function move(e) {
@@ -131,16 +139,15 @@
       function done() { stage.removeEventListener("pointermove", move); stage.removeEventListener("pointerup", done); stage.removeEventListener("pointercancel", done); }
       stage.addEventListener("pointermove", move); stage.addEventListener("pointerup", done); stage.addEventListener("pointercancel", done);
     });
-    var autoButton = document.createElement("button");
+    autoButton = document.createElement("button");
     autoButton.type = "button"; autoButton.className = "admin-btn secondary";
     autoButton.textContent = "Авто: знайти обличчя";
-    var status = document.createElement("span"); status.className = "admin-hint"; status.setAttribute("role", "status");
+    status = document.createElement("span"); status.className = "admin-hint"; status.setAttribute("role", "status");
     host.querySelector(".cover-editor-actions").appendChild(autoButton);
     host.querySelector(".cover-editor-actions").appendChild(status);
     function isDefault() {
       return formats.every(function (f) { return state[f.id].x === 50 && state[f.id].y === 50; });
     }
-    var autoRun = 0;
     function autoFocus(reason) {
       if (!url) return;
       var run = ++autoRun;
@@ -166,9 +173,9 @@
       }).then(function () { if (run === autoRun) autoButton.disabled = false; });
     }
     autoButton.addEventListener("click", function () { autoFocus("button"); });
-    host.querySelector(".cover-center").addEventListener("click", function () { state[active] = { x: 50, y: 50 }; draw(); });
+    host.querySelector(".cover-center").addEventListener("click", function () { manual(); state[active] = { x: 50, y: 50 }; draw(); });
     host.querySelector(".cover-all").addEventListener("click", function () {
-      var point = state[active]; formats.forEach(function (f) { state[f.id] = { x: point.x, y: point.y }; }); draw();
+      manual(); var point = state[active]; formats.forEach(function (f) { state[f.id] = { x: point.x, y: point.y }; }); draw();
     });
     draw();
     initialized = true;
@@ -179,6 +186,7 @@
       setImage: function (next) { var changed = (next || "") !== url; url = next || ""; draw(); if (changed && url) autoFocus("upload"); },
       getValue: function () { return normalize(field.value); },
       setValue: function (value) {
+        manual();
         state = normalize(value);
         altInput.value = state.alt || "";
         fitInput.checked = state.fit === "contain";

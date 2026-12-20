@@ -1770,12 +1770,21 @@ video.feed-lead-photo { background: transparent; }
 .sf-tag--hit { background: var(--accent-tint); color: var(--ink); font-weight: 700; }
 .sf-card .sf-contact { color: var(--muted); font-size: 13px; }
 .sf-more { margin-top: auto; font-weight: 700; font-size: 14px; color: var(--ink); }
+/* Картка організації = картка медіабренду: логотип у кружечку (рішення Андрія Яніцького, 15.12.2026) */
+.sf-head { display: flex; align-items: center; gap: 12px; }
+.sf-logo { position: relative; flex: none; display: grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; overflow: hidden; background: var(--accent-tint); color: var(--ink); font-weight: 800; font-size: 15px; text-decoration: none; }
+.sf-logo img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: 7px; box-sizing: border-box; background: #fff; border-radius: 50%; box-shadow: inset 0 0 0 1px var(--border); }
+.sf-card h3 a { color: inherit; text-decoration: none; }
+.sf-card h3 a:hover { text-decoration: underline; }
+.sf-card .sf-type { color: var(--muted); font-size: 13px; line-height: 1.3; margin-top: 2px; }
+.sf-card .sf-links { margin-top: auto; font-weight: 700; font-size: 14px; }
+.sf-links a { color: var(--ink); }
 .support-related { margin: 34px 0 10px; padding: 22px; background: var(--accent-tint); border-radius: var(--radius-lg); }
 .support-related[hidden] { display: none; }
 .support-related h2 { font-size: 22px; line-height: 1.2; font-weight: 800; color: var(--ink); margin: 0; }
 .support-related .sf-orgs { grid-template-columns: repeat(auto-fit, minmax(min(100%, 200px), 1fr)); }
 .support-related .sf-card { padding: 16px; gap: 8px; }
-.support-related .sf-card > p:not(.sf-contact) { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
+.support-related .sf-card > p:not(.sf-contact):not(.sf-links) { display: -webkit-box; -webkit-line-clamp: 4; -webkit-box-orient: vertical; overflow: hidden; }
 .support-related .sf-tag--hit { background: var(--accent); }
 .support-related-more { margin: 14px 0 0; font-weight: 700; font-size: 15px; }
 .support-related-more a { color: var(--ink); }
@@ -1815,3 +1824,39 @@ video.feed-lead-photo { background: transparent; }
 .comment-actions button, .comment-actions select { font: inherit; padding: 2px 8px; border-radius: 6px; border: 1px solid rgba(0,0,0,.2); background: transparent; }
 .comments-note { padding: 8px 12px; background: rgba(0,0,0,.05); border-radius: 8px; }
 @media (prefers-color-scheme: dark) { .comments-form button { background: #f2f2f0; color: #1d1d1b; } }
+
+/* Одна картка новини в мобільній стрічці (рішення Андрія Яніцького, 14.12.2026):
+   новини нижче блоку «Останні» виглядають так само, як у ньому — рубрика · час над заголовком,
+   заголовок 16px/1.3, відступи 14px, без зайвого проміжку між блоком і стрічкою. */
+.article-card-kicker { display: none; }
+@media (max-width: 620px) {
+  .magazine-home .feed-lead { margin-bottom: 0; }
+  .magazine-home .feed-lead + .pm-nl-slot:not([hidden]) { margin: 20px 0; }
+  .magazine-home .restored-feed { gap: 0; }
+  .magazine-home .restored-feed .article-card:is([data-content-kind="news"], [data-content-kind="statement"], [data-content-kind="press-release"], [data-content-kind="announcement"], [data-content-kind="other"]) { background: transparent; border: 0; border-bottom: 1px solid var(--border); border-radius: 0; box-shadow: none; }
+  .magazine-home .restored-feed .article-card:is([data-content-kind="news"], [data-content-kind="statement"], [data-content-kind="press-release"], [data-content-kind="announcement"], [data-content-kind="other"]) .article-card-body { padding: 14px 0; gap: 6px; }
+  .magazine-home .restored-feed .article-card:is([data-content-kind="news"], [data-content-kind="statement"], [data-content-kind="press-release"], [data-content-kind="announcement"], [data-content-kind="other"]) .article-card-media,
+  .magazine-home .restored-feed .article-card:is([data-content-kind="news"], [data-content-kind="statement"], [data-content-kind="press-release"], [data-content-kind="announcement"], [data-content-kind="other"]) .article-excerpt,
+  .magazine-home .restored-feed .article-card:is([data-content-kind="news"], [data-content-kind="statement"], [data-content-kind="press-release"], [data-content-kind="announcement"], [data-content-kind="other"]) .article-meta { display: none; }
+  .magazine-home .restored-feed .article-card .article-card-kicker { display: block; }
+  .magazine-home .restored-feed .article-card:is([data-content-kind="news"], [data-content-kind="statement"], [data-content-kind="press-release"], [data-content-kind="announcement"], [data-content-kind="other"]) h3 { font-size: 16px; line-height: 1.3; }
+  .magazine-home .restored-feed .article-card[data-content-kind="article"] { margin: 14px 0; }
+  .magazine-home .restored-feed .mosaic-cell--promo { margin: 26px 0 14px; }
+}
+
+/* Японська версія (19.12.2026): у Montserrat немає японських знаків — для кана й кандзі беремо
+   системні японські шрифти (macOS/iOS — Hiragino, Windows — Yu Gothic/Meiryo, Android — Noto Sans CJK).
+   Латиниця лишається Montserrat. Переноси — за японськими правилами (line-break: strict). */
+html:lang(ja) {
+  --sans: "Montserrat", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+  --serif: "Montserrat", "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic", "YuGothic", "Meiryo", "Noto Sans JP", "Noto Sans CJK JP", sans-serif;
+}
+html:lang(ja) body { line-break: strict; word-break: normal; overflow-wrap: anywhere; }
+html:lang(ja) .article-body, html:lang(ja) .article-content { line-height: 1.85; }
+/* Заголовки японською (19.12.2026): ієрогліфи й кана заповнюють увесь кегль і за того самого розміру
+   виглядають більшими й щільнішими за латиницю. Зменшуємо лише японські знаки на 10% (ic-width 0.9 —
+   ширина ієрогліфа 0,9 кегля); латиниця Montserrat (Kordon.Media, OCCRP) лишається свого розміру.
+   Браузери без підтримки font-size-adjust показують заголовки як раніше. */
+html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { font-size-adjust: ic-width 0.9; line-height: 1.25; word-break: auto-phrase; text-wrap: balance; }
+/* word-break: auto-phrase — переноси між японськими словосполученнями, а не посеред слова (Chrome/Android);
+   text-wrap: balance — рядки заголовка рівної довжини, без одного знака на останньому рядку. */

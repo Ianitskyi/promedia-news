@@ -1,0 +1,59 @@
+{
+  "slug": "anthropic",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "Anthropic",
+    "en": "Anthropic"
+  },
+  "sort": {
+    "uk": "Anthropic",
+    "en": "Anthropic"
+  },
+  "type": {
+    "uk": "американська компанія-розробник штучного інтелекту",
+    "en": "US artificial intelligence company"
+  },
+  "summary": {
+    "uk": "Американська компанія, розробник ШІ-моделі Claude.",
+    "en": "US company that develops the Claude AI model."
+  },
+  "bio": {
+    "uk": "Anthropic — американська компанія, заснована 2021 року в Сан-Франциско. Розробляє мовну модель і чатбот Claude. Компанія публікує звіти про те, як її продукти намагаються використати для шахрайства, кібератак та операцій впливу.\n\nУ грудні 2026 року ProMedia писала, що Anthropic разом із OpenAI і Meta заблокувала акаунти російської мережі, яка за допомогою штучного інтелекту обманом вербувала іноземців до армії Росії."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2021"
+    ],
+    [
+      "Штаб-квартира",
+      "Сан-Франциско"
+    ],
+    [
+      "Продукт",
+      "Claude"
+    ]
+  ],
+  "website": "https://www.anthropic.com",
+  "wiki": [
+    "en:Anthropic",
+    "uk:Anthropic"
+  ],
+  "sources": [
+    {
+      "title": "Сайт Anthropic",
+      "url": "https://www.anthropic.com"
+    },
+    {
+      "title": "Anthropic: Disrupting a deceptive recruitment operation (15.12.2026)",
+      "url": "https://www.anthropic.com/news/disrupting-deceptive-recruitment-russia"
+    },
+    {
+      "title": "Російська фірма вербувала іноземців на війну за допомогою Claude і ChatGPT",
+      "url": "https://news.promedia.report/article/rosiiska-firma-verbuvala-inozemtsiv-na-viinu-za-dopomohoiu-claude-i-chatgpt"
+    }
+  ],
+  "updated": "2026-12-16"
+}

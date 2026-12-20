@@ -37,7 +37,13 @@
     "wiki": [],
     "check": [
       "Shwartz Altshuler"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Tehilla_Shwartz_Altshuler.jpg/500px-Tehilla_Shwartz_Altshuler.jpg",
+    "author": "Tehilla Shwartz Altshuler",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tehilla_Shwartz_Altshuler.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -53,5 +59,9 @@
       "url": "https://news.promedia.report/article/vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu"
     }
   ],
-  "updated": "2026-12-04"
+  "nameEvidence": {
+    "url": "https://news.promedia.report/article/vid-amuletiv-do-dipfeikiv-yak-izrail-holosuvav-u-dobu-shtuchnoho-intelektu",
+    "quote": "У січні 2026 року старша наукова співробітниця Ізраїльського інституту демократії Тегілла Шварц Альтшулер написала в блозі для The Times of Israel, що вибори 27 жовтня стануть першими в Ізраїлі виборами доби штучного інтелекту."
+  },
+  "updated": "2026-12-16"
 }

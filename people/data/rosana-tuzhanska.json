@@ -1,0 +1,56 @@
+{
+  "slug": "rosana-tuzhanska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Росана Тужанська",
+    "en": "Rosana Tuzhanska"
+  },
+  "sort": {
+    "uk": "Тужанська Росана",
+    "en": "Tuzhanska Rosana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновниця й директорка медіа Varosh",
+    "en": "co-founder and director of Varosh"
+  },
+  "summary": {
+    "uk": "Журналістка й медіаменеджерка, співзасновниця й директорка незалежного медіа Varosh з Ужгорода, програмна директорка форуму Re:Open Zakarpattia.",
+    "en": "Journalist and media manager, co-founder and director of the independent outlet Varosh in Uzhhorod and programme director of the Re:Open Zakarpattia forum."
+  },
+  "bio": {
+    "uk": "Росана Тужанська — журналістка й медіаменеджерка із Закарпаття. 2012 року співзаснувала незалежне онлайн-медіа Varosh в Ужгороді, яке очолює як директорка.\n\n2020 року разом із командою заснувала щорічний форум Re:Open Zakarpattia і стала його програмною директоркою. У 2022–2024 роках керувала платформою «Тепле місто». Менторить регіональні медіа й громадські організації.",
+    "en": "Rosana Tuzhanska is a journalist and media manager from Zakarpattia in western Ukraine. In 2012 she co-founded Varosh, an independent online media outlet in Uzhhorod, which she runs as director.\n\nIn 2020 she and her team founded the annual Re:Open Zakarpattia forum, where she is programme director. From 2022 to 2024 she led the Teple Misto platform. She mentors regional media and civil society organisations."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Varosh (співзасновниця, 2012; директорка)"
+    ],
+    [
+      "Форум",
+      "Re:Open Zakarpattia (програмна директорка)"
+    ]
+  ],
+  "updated": "2026-12-16",
+  "sources": [
+    {
+      "title": "Книжковий Арсенал 2026: Rosana Tuzhanska",
+      "url": "https://book.artarsenal.in.ua/en/guest-2026/rosana-tuzhanska/"
+    },
+    {
+      "title": "International Journalism Festival 2025: Rosana Tuzhanska",
+      "url": "https://www.journalismfestival.com/speaker/rosana-tuzhanska"
+    },
+    {
+      "title": "ProMedia: Спільноту закарпатського медіа Varosh очолила нова менеджерка",
+      "url": "https://news.promedia.report/article/zakarpatske-media-varosh-maie-novu-menedzherku-spilnoty-chytachiv"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://book.artarsenal.in.ua/en/guest-2026/rosana-tuzhanska/",
+    "quote": "Rosana Tuzhanska"
+  }
+}

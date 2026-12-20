@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       lang:
-        description: 'Код мови (pl, fr)'
+        description: 'Код мови (pl, fr, ja)'
         required: true
         default: 'pl'
 

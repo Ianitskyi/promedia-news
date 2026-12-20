@@ -1,0 +1,54 @@
+{
+  "slug": "oleksandra-dvoretska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Олександра Дворецька",
+    "en": "Oleksandra Dvoretska"
+  },
+  "sort": {
+    "uk": "Дворецька Олександра",
+    "en": "Dvoretska Oleksandra"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "правозахисниця",
+    "en": "human rights defender"
+  },
+  "summary": {
+    "uk": "Українська правозахисниця з Криму. Коментує законодавство про свободу мирних зібрань.",
+    "en": "Ukrainian human rights defender from Crimea. Comments on legislation on freedom of peaceful assembly."
+  },
+  "bio": {
+    "uk": "Олександра Дворецька — кримська активістка й правозахисниця. Станом на 2018 рік вона очолювала Кримський правозахисний центр «Дія», з травня 2014 року була виконавчою директоркою благодійного фонду «Восток-SOS», який захищає внутрішньо переміщених осіб, а з 2012 року координувала мережу юридичних клінік Криму. Входила до міжнародних місій спостерігачів за дотриманням прав людини в Білорусі (2011) і за судами у справі про розстріл у Жанаозені в Казахстані (2012).\n\nУ грудні 2026 року пані Олександра критикувала законопроєкт Мін'юсту «Про свободу мирних зібрань»: на її думку, ухвалювати його під час воєнного стану недоцільно.",
+    "en": "Oleksandra Dvoretska is a Crimean activist and human rights defender. As of 2018, she headed the Crimean Human Rights Center \"Action\", had been executive director of the charitable foundation East-SOS, which protects internally displaced people, since May 2014, and had coordinated the network of Crimean legal clinics since 2012. She took part in international missions monitoring human rights in Belarus (2011) and court hearings on the Zhanaozen massacre in Kazakhstan (2012).\n\nIn December 2026 she criticised the Ministry of Justice's draft law on freedom of peaceful assembly, arguing that it should not be adopted under martial law."
+  },
+  "facts": [
+    [
+      "Сфера",
+      "права людини, свобода мирних зібрань"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Dvoretska"
+    ]
+  },
+  "sources": [
+    {
+      "title": "YES Annual Meeting 2018: Oleksandra Dvoretska",
+      "url": "https://www.yes-ukraine.org/ua/yes-annual-meetings/2018/participants/dvoretska"
+    },
+    {
+      "title": "ZMINA: В ОБСЄ розкритикували законопроєкт про свободу мирних зібрань, який підготував Мін'юст, 12.12.2026",
+      "url": "https://zmina.info/news/v-obsye-rozkrytykuvaly-zakonoproyekt-pro-svobodu-myrnyh-zibran-yakyj-pidgotuvav-minyust-yaka-pozycziya-pravozahysnykiv/"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://zmina.info/news/v-obsye-rozkrytykuvaly-zakonoproyekt-pro-svobodu-myrnyh-zibran-yakyj-pidgotuvav-minyust-yaka-pozycziya-pravozahysnykiv/",
+    "quote": "На переконання правозахисниці Олександри Дворецької"
+  }
+}

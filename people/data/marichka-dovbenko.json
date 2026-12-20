@@ -1,0 +1,58 @@
+{
+  "slug": "marichka-dovbenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Марічка Довбенко",
+    "en": "Marichka Dovbenko"
+  },
+  "sort": {
+    "uk": "Довбенко Марічка",
+    "en": "Dovbenko Marichka"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка, блогерка, авторка інтерв'ю-проєкту «У ліжку»",
+    "en": "journalist and blogger, creator of the interview show U Lizhku"
+  },
+  "summary": {
+    "uk": "Українська журналістка й блогерка, авторка YouTube-проєкту «У ліжку», де гості дають інтерв'ю в ліжку.",
+    "en": "Ukrainian journalist and blogger, creator of the YouTube show U Lizhku (In Bed), where guests give interviews in bed."
+  },
+  "bio": {
+    "uk": "Марічка Довбенко — українська журналістка й блогерка. На своєму YouTube-каналі веде інтерв'ю-проєкти, зокрема «У ліжку», де гості, серед них і політики, дають інтерв'ю просто в ліжку. Оглядачка «Детектора медіа» Лєна Чиченіна у 2022 році критикувала шоу за грайливу подачу, яка перетворює серйозні розмови на комедію. Відома також як учасниця шоу «Холостяк».\n\nУ квітні 2026 року пані Марічка заявила про погрози з боку команди Тараса Тополі, яка вимагала видалити інтерв'ю співака або його частини; вона відмовилася.",
+    "en": "Marichka Dovbenko is a Ukrainian journalist and blogger. On her YouTube channel she runs interview projects, including U Lizhku (In Bed), where guests, politicians among them, give interviews in bed. In 2022 Detector Media columnist Lena Chychenina criticised the show's playful style for turning serious conversations into comedy. She is also known as a participant in the reality show The Bachelor.\n\nIn April 2026 she said that singer Taras Topolia's team had threatened her, demanding that she delete his interview or parts of it; she refused."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "«У ліжку» (YouTube)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Dovbenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Gazeta.ua: Журналістка розповіла про погрози від команди Тараса Тополі, 08.04.2026",
+      "url": "https://gazeta.ua/articles/celebrities/_zurnalistka-rasskazala-ob-ugrozah-ot-komandy-tarasa-topoli-posle-intervyu/1247895"
+    },
+    {
+      "title": "Детектор медіа: Шоу «У ліжку» як вияв безглуздя українського ютуба, 01.12.2022",
+      "url": "https://detector.media/kritika/article/205508/2022-12-01-shou-u-lizhku-yak-vyyav-bezghluzdya-ukrainskogo-yutuba/"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://gazeta.ua/articles/celebrities/_zurnalistka-rasskazala-ob-ugrozah-ot-komandy-tarasa-topoli-posle-intervyu/1247895",
+    "quote": "Марічка Довбенко заявила про погрози з боку команди Тараса Тополі"
+  }
+}

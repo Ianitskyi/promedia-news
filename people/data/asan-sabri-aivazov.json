@@ -52,5 +52,17 @@
       "url": "https://news.promedia.report/article/zhyvym-pislia-areshtu-ne-vyidu-u-kyievi-prezentuvaly-knyhu-pro-rozstriliane-vidrodzhennia-krymskykh-tatar"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://news.promedia.report/article/zhyvym-pislia-areshtu-ne-vyidu-u-kyievi-prezentuvaly-knyhu-pro-rozstriliane-vidrodzhennia-krymskykh-tatar",
+    "quote": "Асан Сабрі Айвазов після смерті Ісмаїла Гаспринського Ісмаїл Гаспринський (1851–1914) — кримськотатарський просвітник, видавець і журналіст, засновник першої кримськотатарської газети 1914 року очолив «Терджиман» Tercüman («Терджиман», кримськотатарською — «Перекладач») — перша кримськотатарська газета."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Ayvazov.jpg/500px-Ayvazov.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ayvazov.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

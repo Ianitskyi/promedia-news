@@ -48,9 +48,9 @@ HUBS = {
             "crh": "Malümatlar — mediya aqqında bazalar ve qılavuzlar | ProMedia",
         },
         "description": {
-            "uk": "Відкриті бази й довідники ПроМедіа: Атлас медіа, Карта спільнот, Рейтинг журфаків, досьє на людей і медіабренди.",
-            "en": "ProMedia's open databases and directories: Media Atlas, Communities Map, Journalism Schools ranking, profiles of people and media brands.",
-            "crh": "ProMedianıñ açıq bazaları ve qılavuzları: Mediya Atlası, Cemaatlar haritası, jurnalistika fakülteleri reytingi, insanlar ve mediya brendleri aqqında dosyeler.",
+            "uk": "Відкриті бази й довідники ПроМедіа: Атлас медіа, Карта спільнот, Рейтинг журфаків, досьє на людей і бренди.",
+            "en": "ProMedia's open databases and directories: Media Atlas, Communities Map, Journalism Schools ranking, profiles of people and brands.",
+            "crh": "ProMedianıñ açıq bazaları ve qılavuzları: Mediya Atlası, Cemaatlar haritası, jurnalistika fakülteleri reytingi, insanlar ve brendler aqqında dosyeler.",
         },
         "intro": {
             "uk": "Відкриті бази й довідники ПроМедіа про українські та світові медіа. Ми збираємо їх із державних реєстрів, баз даних і відкритих джерел та регулярно оновлюємо. Їх можна переглядати, шукати й цитувати з посиланням на ПроМедіа.",
@@ -94,6 +94,16 @@ HUBS = {
                         "img": f"{PROJECTS}/img/projects/ranking.png",
                         "url": {l: loc("ratings.promedia.report", l) for l in LANGS},
                     },
+                    {
+                        "key": "budgets",
+                        "name": {"uk": "Видатки бюджетів на медіа"},
+                        "text": {
+                            "uk": "Скільки державний і місцеві бюджети витрачають на медіа і хто отримує ці гроші: програми держбюджету, карта й рейтинг громад, отримувачі коштів, оплата висвітлення діяльності влади. Дані «Відкритого бюджету» і Є-Data, щомісячне оновлення.",
+                        },
+                        "img": "https://data.promedia.report/img/budgets.png",
+                        # Поки лише українською: інші мови картку не показують.
+                        "url": {"uk": "https://budgets.promedia.report/"},
+                    },
                 ],
             },
             {
@@ -112,11 +122,11 @@ HUBS = {
                     },
                     {
                         "key": "brands",
-                        "name": {"uk": "Медіабренди", "en": "Media brands", "crh": "Mediya brendleri"},
+                        "name": {"uk": "Бренди", "en": "Brands", "crh": "Brendler"},
                         "text": {
-                            "uk": "Досьє на медіабренди з усього світу, які згадували Новини ПроМедіа: агенції, газети, телеканали, онлайн-медіа й розслідувальні редакції.",
-                            "en": "Profiles of media brands from around the world mentioned in ProMedia's news: agencies, newspapers, TV channels, online outlets and investigative newsrooms.",
-                            "crh": "ProMedia haberlerinde añılğan dünya mediya brendleri aqqında dosyeler. Malümat açıq menbalardan toplandı.",
+                            "uk": "Досьє на бренди з усього світу, які згадували Новини ПроМедіа: медіа, розслідувальні редакції та організації, що працюють із медіа або роблять власні медійні проєкти.",
+                            "en": "Profiles of brands from around the world mentioned in ProMedia's news: media outlets, investigative newsrooms and organisations that work with media or run their own media projects.",
+                            "crh": "ProMedia haberlerinde añılğan dünya brendleri aqqında dosyeler. Malümat açıq menbalardan toplandı.",
                         },
                         "img": "https://data.promedia.report/img/brands.jpg",
                         "url": {l: loc("brands.promedia.report", l) for l in LANGS},

@@ -45,5 +45,17 @@
       "url": "https://www.eurointegration.com.ua/articles/2023/05/2/7160789/"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Igor_Dodon",
+    "quote": "Igor Dodon (Romanian: [ˈiɡor doˈdon]; born 18 February 1975) is a Moldovan economist and politician who served as the 5th president of Moldova from 2016 to 2020."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Igor_DODON%2C_Frac%C8%9Biunea_parlamentar%C4%83_a_Partidului_Sociali%C8%99tilor_din_Republica_Moldova.jpg/500px-Igor_DODON%2C_Frac%C8%9Biunea_parlamentar%C4%83_a_Partidului_Sociali%C8%99tilor_din_Republica_Moldova.jpg",
+    "author": "Parlamentul Republicii Moldova | Pagina oficială",
+    "license": "CC0",
+    "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Igor_DODON,_Frac%C8%9Biunea_parlamentar%C4%83_a_Partidului_Sociali%C8%99tilor_din_Republica_Moldova.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

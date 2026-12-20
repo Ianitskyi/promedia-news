@@ -53,5 +53,8 @@
       "url": "https://babel.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-b19f1486757ea7"
+  ],
+  "updated": "2026-12-18"
 }

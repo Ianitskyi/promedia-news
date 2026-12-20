@@ -10,9 +10,11 @@ on:
       - 'content/related-media.json'
       - 'content/article-flags.json'
       - 'scripts/publish-article-from-json.mjs'
+      - 'scripts/schedule-check.mjs'
       - 'src/lib/pinning.js'
       - 'src/lib/approval.js'
       - 'src/lib/articleLint.js'
+      - 'src/data/auto-rules.js'
       - 'approvals/**'
       - '.github/workflows/publish-articles.yml'
   workflow_dispatch:
@@ -31,6 +33,28 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Конфлікти розкладу (16.12.2026; обов'язкова з 18.12.2026, рішення Андрія Яніцького): пауза < 1 год,
+  # ніч без "urgent", два великі матеріали за день — серед файлів, змінених цим пушем. Окрема задача:
+  # запуск стає червоним (і приходить сповіщення), але публікацію інших новин не зупиняє. Новий матеріал
+  # із конфліктом скрипт публікації сам переносить у найближче вільне вікно.
+  schedule-check:
+    if: github.event_name == 'push'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 50
+      - name: Check schedule
+        run: |
+          before="${{ github.event.before }}"
+          if git cat-file -e "$before^{commit}" 2>/dev/null; then
+            files=$(git diff --name-only --diff-filter=AM "$before" "${{ github.sha }}" -- 'content/articles/*.json')
+            if [ -z "$files" ]; then echo "Матеріали в цьому пуші не змінювалися."; exit 0; fi
+            node scripts/schedule-check.mjs --files $files
+          else
+            node scripts/schedule-check.mjs
+          fi
   publish:
     runs-on: ubuntu-latest
     timeout-minutes: 15
@@ -112,9 +136,18 @@ jobs:
         run: sleep 20 && node scripts/check-article-pages.mjs
       - if: steps.due.outputs.run == 'true'
         name: Check public pages
+        # Лише новини, що вийшли чи змінювалися за останні 3 дні (16.12.2026): раніше крок обходив усі
+        # ~300 файлів × 3 мови (понад 900 запитів) і запуск обривався за лімітом 15 хв.
         run: |
-          for f in content/articles/*.json; do
-            slug=$(node -e "console.log(require('./$f').slug)")
+          slugs=$(node -e '
+            const fs = require("fs"), since = Date.now() - 3 * 864e5;
+            for (const f of fs.readdirSync("content/articles").filter(f => f.endsWith(".json"))) {
+              const a = JSON.parse(fs.readFileSync("content/articles/" + f, "utf8"));
+              const pub = Date.parse(a.publishAt || a.publishedAt || "");
+              const rev = Date.parse(String(a.revision || "").slice(0, 10));
+              if ((pub >= since && pub <= Date.now()) || rev >= since) console.log(a.slug);
+            }')
+          for slug in $slugs; do
             for prefix in "" "/en" "/crh"; do
               code=$(curl -s -o /dev/null -w '%{http_code}' "https://news.promedia.report${prefix}/article/${slug}" || true)
               echo "${prefix:-/uk} /article/${slug}: ${code}"

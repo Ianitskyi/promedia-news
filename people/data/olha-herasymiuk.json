@@ -1,0 +1,50 @@
+{
+  "slug": "olha-herasymiuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Ольга Герасим'юк",
+    "en": "Olha Herasymiuk"
+  },
+  "sort": {
+    "uk": "Герасим'юк Ольга",
+    "en": "Herasymiuk Olha"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "голова Нацради",
+    "en": "Chair of the National Council"
+  },
+  "summary": {
+    "uk": "Голова Нацради з 2020 року, членкиня регулятора з 2014 року за квотою Верховної Ради. Строк її повноважень сплив 15 грудня 2026 року.",
+    "en": "Chair of the National Council since 2020 and a member since 2014 under the parliamentary quota. Her term expired on 15 December 2026."
+  },
+  "bio": {
+    "uk": "Голова Національної ради з питань телебачення і радіомовлення: вперше очолила її 22 квітня 2020 року, вдруге обрана 20 грудня 2021 року. Членкинею Нацради Верховна Рада призначила її 4 липня 2014 року, повторно — 15 грудня 2021 року. Строк повноважень сплив 15 грудня 2026 року.\n\nЗакінчила факультет журналістики Київського університету імені Тараса Шевченка. Працювала в газетах, журналах та агентстві УНІАН, була позаштатною кореспонденткою BBC, авторкою й ведучою «1+1», у 2005–2006 роках — генеральною продюсеркою «Студії 1+1». У 2006–2012 роках — народна депутатка V і VI скликань.",
+    "en": "Chair of Ukraine's National Council for Television and Radio Broadcasting since 22 April 2020, re-elected on 20 December 2021. Parliament appointed her to the Council on 4 July 2014 and again on 15 December 2021. Her term expired on 15 December 2026.\n\nA graduate of the journalism faculty of Kyiv University, she worked for newspapers, magazines and the UNIAN agency, freelanced for the BBC, and was a presenter at 1+1 and its general producer in 2005–2006. She was a member of parliament in 2006–2012."
+  },
+  "nameEvidence": {
+    "url": "https://webportal.nrada.gov.ua/members/gerasym-yuk-olga-volodymyrivna/",
+    "quote": "Герасим’юк Ольга Володимирівна"
+  },
+  "sources": [
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/gerasym-yuk-olga-volodymyrivna/"
+    },
+    {
+      "title": "Комітет ВР: оголошення про відбір на три посади членів Нацради, 22.09.2026",
+      "url": "https://kompkd.rada.gov.ua/news/notice/77295.html"
+    }
+  ],
+  "updated": "2026-12-17",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/natsrada-herasymiuk-portret.jpg",
+    "author": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/oleg-chernysh-pro-protseduru-j-logiku-vyznachennya-terytorialnyh-kategorij-dlya-konkursiv/",
+    "sourceName": "Національна рада України з питань телебачення і радіомовлення"
+  }
+}

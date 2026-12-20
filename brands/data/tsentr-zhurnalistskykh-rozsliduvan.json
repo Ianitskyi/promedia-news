@@ -1,0 +1,69 @@
+{
+  "slug": "tsentr-zhurnalistskykh-rozsliduvan",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "investigative",
+  "name": {
+    "uk": "Центр журналістських розслідувань",
+    "en": "Center for Journalist Investigations"
+  },
+  "sort": {
+    "uk": "Центр журналістських розслідувань",
+    "en": "Center for Journalist Investigations"
+  },
+  "aliases": [
+    "ЦЖР"
+  ],
+  "match": [
+    "Центр журналістських розслідувань",
+    "Центру журналістських розслідувань",
+    "Центром журналістських розслідувань",
+    "Center for Journalist Investigations",
+    "investigator.org.ua"
+  ],
+  "type": {
+    "uk": "українська розслідувальна інформаційна агенція",
+    "en": "Ukrainian investigative news agency"
+  },
+  "summary": {
+    "uk": "Інформаційна агенція, заснована в Криму ще до окупації, що розслідує окупацію півострова, колабораціонізм, обхід санкцій і воєнні злочини Росії.",
+    "en": "News agency founded in Crimea before the occupation that investigates the occupation of the peninsula, collaborationism, sanctions evasion and Russian war crimes."
+  },
+  "bio": {
+    "uk": "Центр журналістських розслідувань — українська інформаційна агенція, яку зареєстрували в Криму ще до російської окупації. Засновниця й головна редакторка — Валентина Самар. Редакція розслідує окупацію Криму й інших територій, політичних в'язнів, колабораціонізм, обхід санкцій і воєнні злочини Росії; її матеріали використовують правоохоронні органи України в кримінальних провадженнях.\n\nЖурналіст Центру Олег Батурін розслідував вивезення окупантами пацієнтів Дніпрянського психоневрологічного інтернату з Херсонщини до Криму й Росії у 2022 році."
+  },
+  "facts": [
+    [
+      "Головна редакторка",
+      "Валентина Самар"
+    ],
+    [
+      "Теми",
+      "Крим, окупація, санкції, воєнні злочини"
+    ]
+  ],
+  "website": "https://investigator.org.ua/",
+  "sources": [
+    {
+      "title": "НСЖУ: вебінар Валентини Самар про кримські розслідування, 2021",
+      "url": "https://nsju.org/navchannya/krymski-zhurnalisty-rozsliduvachi-roblyat-spravu-oficzijnyh-obvynuvachuvachiv"
+    },
+    {
+      "title": "Центр журналістських розслідувань: Valentyna Samar",
+      "url": "https://investigator.org.ua/en/authors/valentyna-samar"
+    },
+    {
+      "title": "Центр журналістських розслідувань: розслідування Олега Батуріна про Дніпрянський інтернат, 2025",
+      "url": "https://investigator.org.ua/ua/investigations/278211/"
+    }
+  ],
+  "atlas": [
+    "atlas-a0280b736c412e"
+  ],
+  "updated": "2026-12-18",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/tsentr-zhurnalistskykh-rozsliduvan.png",
+    "sourceName": "Центр журналістських розслідувань",
+    "sourceUrl": "https://investigator.org.ua"
+  }
+}

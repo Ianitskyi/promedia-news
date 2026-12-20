@@ -54,7 +54,15 @@
       "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
     }
   ],
-  "updated": "2026-12-13",
+  "updated": "2026-12-16",
   "aliases": [],
-  "kind": "journalist"
+  "kind": "journalist",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Bohdan_Kutiepov_-_2016-10-05_-_2.jpg/500px-Bohdan_Kutiepov_-_2016-10-05_-_2.jpg",
+    "author": "Andriy Makukha",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bohdan_Kutiepov_-_2016-10-05_-_2.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

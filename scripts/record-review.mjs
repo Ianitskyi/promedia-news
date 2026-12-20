@@ -9,6 +9,8 @@
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { renderReviewMd, validateResult } from "./lib/review-format.mjs";
+import { commitFilesToMain } from "./lib/push-to-main.mjs";
+import { harvest, reviewFeedback } from "./lib/lessons.mjs";
 
 const args = process.argv.slice(2);
 const opt = (name, def = "") => { const i = args.indexOf(`--${name}`); return i >= 0 ? args[i + 1] : def; };
@@ -29,11 +31,14 @@ const record = { slug, kind, pass, reviewer: "claude-independent", model: "indep
 const files = [`reviews/results/${base}.json`, `reviews/results/${base}.md`];
 writeFileSync(files[0], JSON.stringify(record, null, 2) + "\n");
 writeFileSync(files[1], renderReviewMd(record));
-git("add", ...files);
-git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit",
-  "--author=Andrii Ianitskyi <info@promedia.report>", "-m", `Результат перевірки (Claude): ${slug}, прохід ${pass} (${result.verdict})`);
-for (let i = 0; i < 3; i++) {
-  try { git("-c", "push.negotiate=true", "push", "origin", "HEAD:main"); break; }
-  catch (e) { if (i === 2) throw e; git("pull", "--rebase", "origin", "main"); }
-}
+// Навчання на помилках (16.12.2026): кожна перевірка одразу оновлює learning/LESSONS.md.
+// У main пушимо лише файли перевірки, а не всю поточну гілку (scripts/lib/push-to-main.mjs, 17.12.2026).
+commitFilesToMain(`Результат перевірки (Claude): ${slug}, прохід ${pass} (${result.verdict})`, files, {
+  regenerate: cwd => {
+    try { execFileSync("node", ["scripts/learn.mjs", "report"], { cwd, stdio: "ignore" }); return ["learning/LESSONS.md", "learning/top.json"]; }
+    catch (e) { console.error("LESSONS.md не оновлено:", e.message); return []; }
+  }
+});
 console.log(readFileSync(files[1], "utf8"));
+// Вчимося з першого разу (16.12.2026): що з цього вже траплялося раніше.
+try { console.log(reviewFeedback(harvest(), files[0].split("/").pop())); } catch (e) { console.error("Уроки не показано:", e.message); }

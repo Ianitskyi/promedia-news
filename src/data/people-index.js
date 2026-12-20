@@ -18,6 +18,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alex-volkov",
+    "tag": "Алекс Волков",
+    "aliases": [
+      "Alex Volkov"
+    ],
+    "name": {
+      "uk": "Алекс Волков",
+      "en": "Alex Volkov"
+    },
+    "role": {
+      "uk": "ведучий подкасту ThursdAI, ШІ-євангеліст Weights & Biases",
+      "en": "host of the ThursdAI podcast, AI Evangelist at Weights & Biases"
+    },
+    "summary": {
+      "uk": "Веде щотижневий подкаст і розсилку ThursdAI про штучний інтелект з 2023 року.",
+      "en": "Has hosted the weekly ThursdAI AI podcast and newsletter since 2023."
+    }
+  },
+  {
     "slug": "alex-jones",
     "tag": "Алекс Джонс",
     "aliases": [],
@@ -122,6 +141,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Українська письменниця й драматургиня, ветеранка, колишня ведуча «Громадського радіо» та «Радіо Київ», членкиня Українського ПЕН.",
       "en": "Ukrainian writer and playwright, war veteran, former host at Hromadske Radio and Radio Kyiv, member of PEN Ukraine."
+    }
+  },
+  {
+    "slug": "alisa-yurchenko",
+    "tag": "Аліса Юрченко",
+    "aliases": [],
+    "name": {
+      "uk": "Аліса Юрченко",
+      "en": "Alisa Yurchenko"
+    },
+    "role": {
+      "uk": "журналістка-розслідувачка The Kyiv Independent",
+      "en": "investigative reporter at The Kyiv Independent"
+    },
+    "summary": {
+      "uk": "Журналістка-розслідувачка The Kyiv Independent, яка спеціалізується на міжнародних розслідуваннях, зокрема про обхід санкцій і російський бізнес.",
+      "en": "Investigative reporter at The Kyiv Independent specialising in international investigations, including sanctions evasion and Russian business."
     }
   },
   {
@@ -230,6 +266,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондентка «Суспільне Донбас»; 5 грудня 2026 року її знімальна група потрапила під атаку російського дрона в Слов'янську.",
       "en": "Suspilne Donbas correspondent whose crew came under a Russian drone attack in Sloviansk on 5 December 2026."
+    }
+  },
+  {
+    "slug": "anastasiia-zazuliak",
+    "tag": "Анастасія Зазуляк",
+    "aliases": [
+      "Anastasiia Zazuliak",
+      "Anastasia Zazuliak"
+    ],
+    "name": {
+      "uk": "Анастасія Зазуляк",
+      "en": "Anastasiia Zazuliak"
+    },
+    "role": {
+      "uk": "колишня головна редакторка сайту 24 Каналу",
+      "en": "Former editor-in-chief of the 24 Kanal website"
+    },
+    "summary": {
+      "uk": "Українська медійниця, з 2018 року працювала на сайті 24 Каналу, згодом очолювала його редакцію.",
+      "en": "Ukrainian media manager who worked at the 24 Kanal website from 2018 and later headed its newsroom."
     }
   },
   {
@@ -665,6 +721,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "annieke-kranenberg",
+    "tag": "Анніке Краненберг",
+    "aliases": [
+      "Annieke Kranenberg"
+    ],
+    "name": {
+      "uk": "Анніке Краненберг",
+      "en": "Annieke Kranenberg"
+    },
+    "role": {
+      "uk": "заступниця головного редактора de Volkskrant",
+      "en": "Deputy editor-in-chief of de Volkskrant"
+    },
+    "summary": {
+      "uk": "Нідерландська журналістка, заступниця головного редактора газети de Volkskrant; раніше була омбудсвумен газети.",
+      "en": "Dutch journalist, deputy editor-in-chief of de Volkskrant; formerly the paper's ombudswoman."
+    }
+  },
+  {
     "slug": "anton-protsiuk",
     "tag": "Антон Процюк",
     "aliases": [],
@@ -787,6 +862,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один із перших лижних журналістів, понад пів століття редагував British Ski Year Book. 1922 року в Мюррені провів перші змагання зі слалому на час.",
       "en": "One of the first ski journalists, who edited the British Ski Year Book for over half a century. In 1922 he set the first timed slalom race in Mürren."
+    }
+  },
+  {
+    "slug": "artem-reizer",
+    "tag": "Артем Рейзер",
+    "aliases": [],
+    "name": {
+      "uk": "Артем Рейзер",
+      "en": "Artem Reizer"
+    },
+    "role": {
+      "uk": "представник НАЗК",
+      "en": "Representative of Ukraine’s National Agency on Corruption Prevention (NACP)"
+    },
+    "summary": {
+      "uk": "Представник Національного агентства з питань запобігання корупції (НАЗК), тренер для журналістів-розслідувачів.",
+      "en": "Representative of Ukraine’s National Agency on Corruption Prevention (NACP) who trains investigative journalists."
     }
   },
   {
@@ -963,6 +1055,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bianka-ferrari",
+    "tag": "Б'янка Феррарі",
+    "aliases": [],
+    "name": {
+      "uk": "Б'янка Феррарі",
+      "en": "Bianca Ferrari"
+    },
+    "role": {
+      "uk": "журналістка, авторка The European Correspondent",
+      "en": "journalist, contributor to The European Correspondent"
+    },
+    "summary": {
+      "uk": "Співавторка розслідування The European Correspondent про заробіток на ШІ-провокаціях у соцмережах (2026).",
+      "en": "Co-author of The European Correspondent's investigation into making money from AI rage bait on social media (2026)."
+    }
+  },
+  {
     "slug": "bari-weiss",
     "tag": "Барі Вайс",
     "aliases": [
@@ -983,6 +1092,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bacha-malazoniia",
+    "tag": "Бача Малазонія",
+    "aliases": [],
+    "name": {
+      "uk": "Бача Малазонія",
+      "en": "Bacha Malazonia"
+    },
+    "role": {
+      "uk": "генеральний директор Setanta Sports",
+      "en": "CEO of Setanta Sports"
+    },
+    "summary": {
+      "uk": "Генеральний директор спортивного мовника Setanta Sports, який 31 грудня 2026 року припиняє роботу в Україні.",
+      "en": "CEO of the sports broadcaster Setanta Sports, which ends its operations in Ukraine on 31 December 2026."
+    }
+  },
+  {
     "slug": "bela-bajaria",
     "tag": "Бела Баджарія",
     "aliases": [],
@@ -997,6 +1123,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Телевізійна менеджерка, яка майже десять років працювала в Netflix і у 2023–2026 роках була директоркою компанії з контенту.",
       "en": "Television executive who spent nearly a decade at Netflix and served as its chief content officer from 2023 to 2026."
+    }
+  },
+  {
+    "slug": "ben-nimmo",
+    "tag": "Бен Німмо",
+    "aliases": [],
+    "name": {
+      "uk": "Бен Німмо",
+      "en": "Ben Nimmo"
+    },
+    "role": {
+      "uk": "головний розслідувач команди розвідки й розслідувань OpenAI",
+      "en": "Principal investigator on OpenAI's Intelligence and Investigations team"
+    },
+    "summary": {
+      "uk": "Дослідник операцій впливу, головний розслідувач команди розвідки й розслідувань OpenAI.",
+      "en": "Influence-operations researcher, principal investigator on OpenAI's Intelligence and Investigations team."
+    }
+  },
+  {
+    "slug": "ben-smith",
+    "tag": "Бен Сміт",
+    "aliases": [],
+    "name": {
+      "uk": "Бен Сміт",
+      "en": "Ben Smith"
+    },
+    "role": {
+      "uk": "співзасновник видання Semafor",
+      "en": "co-founder of Semafor"
+    },
+    "summary": {
+      "uk": "Американський журналіст, колишній головний редактор BuzzFeed News і медійний оглядач The New York Times, співзасновник Semafor.",
+      "en": "American journalist, former editor-in-chief of BuzzFeed News and New York Times media columnist, co-founder of Semafor."
     }
   },
   {
@@ -1179,6 +1339,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Понад десять років очолював асоціацію Investigative Reporters and Editors, співавтор «Посібника з журналістських розслідувань».",
       "en": "Led Investigative Reporters and Editors for more than a decade; co-author of The Investigative Reporter's Handbook."
+    }
+  },
+  {
+    "slug": "brad-greenwood",
+    "tag": "Бред Грінвуд",
+    "aliases": [
+      "Brad N. Greenwood"
+    ],
+    "name": {
+      "uk": "Бред Грінвуд",
+      "en": "Brad Greenwood"
+    },
+    "role": {
+      "uk": "професор інформаційних систем, Університет Джорджа Мейсона",
+      "en": "Professor of information systems, George Mason University"
+    },
+    "summary": {
+      "uk": "Досліджує, як закриття місцевих газет у США пов'язане з корупцією.",
+      "en": "Studies how local newspaper closures in the US relate to corruption."
     }
   },
   {
@@ -1385,6 +1564,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vadym-perenchuk",
+    "tag": "Вадим Перенчук",
+    "aliases": [],
+    "name": {
+      "uk": "Вадим Перенчук",
+      "en": "Vadym Perenchuk"
+    },
+    "role": {
+      "uk": "начальник управління комунікації та зовнішніх зв'язків АРМА",
+      "en": "Head of Communications and External Relations, ARMA"
+    },
+    "summary": {
+      "uk": "Начальник управління комунікації та зовнішніх зв'язків АРМА; кандидат у члени Нацради за квотою Верховної Ради (2026).",
+      "en": "Head of Communications and External Relations at Ukraine's asset recovery agency ARMA; candidate for the National Council under the parliamentary quota (2026)."
+    }
+  },
+  {
     "slug": "valentyn-koval",
     "tag": "Валентин Коваль",
     "aliases": [],
@@ -1419,6 +1615,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valentyna-samar",
+    "tag": "Валентина Самар",
+    "aliases": [],
+    "name": {
+      "uk": "Валентина Самар",
+      "en": "Valentyna Samar"
+    },
+    "role": {
+      "uk": "засновниця й головна редакторка Центру журналістських розслідувань",
+      "en": "Founder and editor-in-chief of the Center for Journalistic Investigations"
+    },
+    "summary": {
+      "uk": "Журналістка-розслідувачка, яка спеціалізується на темах російської окупації Криму, колабораціонізму та воєнних злочинів Росії.",
+      "en": "Investigative journalist specialising in Russia's occupation of Crimea, collaborationism and Russian war crimes."
+    }
+  },
+  {
     "slug": "valentyna-troian",
     "tag": "Валентина Троян",
     "aliases": [],
@@ -1450,6 +1663,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Режисерка, дружина режисера Володимира Шевченка, автора фільму «Чорнобиль: хроніка важких тижнів».",
       "en": "Film director; wife of director Volodymyr Shevchenko, who made Chernobyl: Chronicle of Difficult Weeks."
+    }
+  },
+  {
+    "slug": "jinghan-wang",
+    "tag": "Ван Цзінхань",
+    "aliases": [],
+    "name": {
+      "uk": "Ван Цзінхань",
+      "en": "Jinghan Wang"
+    },
+    "role": {
+      "uk": "дослідження медіа й комунікації; Школа гуманітарних наук Центрального південного університету (Чанша, Китай)",
+      "en": "media and communication research; School of Humanities, Central South University (Changsha, China)"
+    },
+    "summary": {
+      "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: Школа гуманітарних наук Центрального південного університету (Чанша, Китай).",
+      "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: School of Humanities, Central South University (Changsha, China)."
     }
   },
   {
@@ -1504,6 +1734,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Ведучий головних новин Formula. 2026 року двічі відбував адміністративний арешт — 14 і 30 діб — за пости у Facebook про політиків «Грузинської мрії».",
       "en": "Anchor of Formula's main news programme. In 2026 he twice served administrative detention, for 14 and 30 days, over Facebook posts about Georgian Dream politicians."
+    }
+  },
+  {
+    "slug": "vincent-bollore",
+    "tag": "Венсан Болоре",
+    "aliases": [
+      "Венсан Боллоре",
+      "Vincent Bollore"
+    ],
+    "name": {
+      "uk": "Венсан Болоре",
+      "en": "Vincent Bolloré"
+    },
+    "role": {
+      "uk": "французький мільярдер, власник медіагрупи (CNews, Europe 1, Fayard)",
+      "en": "French billionaire controlling a media group (CNews, Europe 1, Fayard)"
+    },
+    "summary": {
+      "uk": "Консервативний французький мільярдер, який контролює групу Canal+ з телеканалом CNews, а також Europe 1 і видавництво Fayard.",
+      "en": "Conservative French billionaire who controls the Canal+ group, including CNews, as well as Europe 1 and the Fayard publishing house."
     }
   },
   {
@@ -1594,6 +1844,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Пише про науку й довкілля в «Рубриці», засновниця Школи екологічної журналістики рішень.",
       "en": "Covers science and the environment at Rubryka; founder of a School of Solutions-Oriented Environmental Journalism."
+    }
+  },
+  {
+    "slug": "viktoriia-yevtushenko",
+    "tag": "Вікторія Євтушенко",
+    "aliases": [],
+    "name": {
+      "uk": "Вікторія Євтушенко",
+      "en": "Viktoriia Yevtushenko"
+    },
+    "role": {
+      "uk": "менеджерка спільноти «Друзі Кордону» в «Кордон.Медіа»",
+      "en": "Community manager of Friends of Kordon at Kordon.Media"
+    },
+    "summary": {
+      "uk": "Менеджерка спільноти «Друзі Кордону» сумського медіа «Кордон.Медіа», журналістка й редакторка з понад 10-річним досвідом.",
+      "en": "Community manager of Friends of Kordon at Kordon.Media, an outlet covering the Sumy region; a journalist and editor with more than 10 years of experience."
     }
   },
   {
@@ -1719,6 +1986,42 @@ export const PEOPLE = [
     "summary": {
       "uk": "До політики — воєнний кореспондент; 1899 року втік із бурського полону, працюючи на The Morning Post.",
       "en": "Before politics a war correspondent; escaped Boer captivity in 1899 while reporting for The Morning Post."
+    }
+  },
+  {
+    "slug": "vitalii-volochai",
+    "tag": "Віталій Волочай",
+    "aliases": [
+      "V1lat"
+    ],
+    "name": {
+      "uk": "Віталій Волочай",
+      "en": "Vitalii Volochai"
+    },
+    "role": {
+      "uk": "спортивний і кіберспортивний коментатор, співзасновник Maincast",
+      "en": "sports and esports commentator, co-founder of Maincast"
+    },
+    "summary": {
+      "uk": "Український коментатор кіберспорту й спорту, відомий під ніком V1lat, співзасновник медіакомпанії Maincast.",
+      "en": "Ukrainian esports and sports commentator known as V1lat, co-founder of the media company Maincast."
+    }
+  },
+  {
+    "slug": "vitalii-husak",
+    "tag": "Віталій Гусак",
+    "aliases": [],
+    "name": {
+      "uk": "Віталій Гусак",
+      "en": "Vitalii Husak"
+    },
+    "role": {
+      "uk": "юрист, керівник юридичного напряму ІРРП",
+      "en": "lawyer, head of legal programmes at the Institute for Regional Press Development"
+    },
+    "summary": {
+      "uk": "Медіаюрист Інституту розвитку регіональної преси, який консультує журналістів-розслідувачів щодо доступу до інформації й правових ризиків публікацій.",
+      "en": "Media lawyer at the Institute for Regional Press Development who advises investigative journalists on access to information and the legal risks of publication."
     }
   },
   {
@@ -2126,6 +2429,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hanna-chabarai",
+    "tag": "Ганна Чабарай",
+    "aliases": [],
+    "name": {
+      "uk": "Ганна Чабарай",
+      "en": "Hanna Chabarai"
+    },
+    "role": {
+      "uk": "заступниця директорки Інституту масової інформації, керівниця відділу комунікацій",
+      "en": "Deputy Director and Head of Communications at the Institute of Mass Information"
+    },
+    "summary": {
+      "uk": "Заступниця директорки Інституту масової інформації (ІМІ), керівниця відділу комунікацій.",
+      "en": "Deputy Director of the Ukrainian Institute of Mass Information (IMI) and head of its communications department."
+    }
+  },
+  {
     "slug": "hanne-aho",
     "tag": "Ганне Ахо",
     "aliases": [
@@ -2249,6 +2569,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Речник МЗС України з липня 2024 року; до державної служби — журналіст, продюсер німецького телеканалу ARD в Україні та власкор Укрінформу.",
       "en": "Spokesperson for Ukraine's Foreign Ministry since July 2024; formerly a journalist, ARD producer in Ukraine and Ukrinform correspondent."
+    }
+  },
+  {
+    "slug": "heorhii-shabaiev",
+    "tag": "Георгій Шабаєв",
+    "aliases": [],
+    "name": {
+      "uk": "Георгій Шабаєв",
+      "en": "Heorhii Shabaiev"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+      "en": "investigative journalist at Schemes (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач проєкту «Схеми» Радіо Свобода, який досліджує корупцію, діяльність посадовців і зв'язки бізнесу з Росією.",
+      "en": "Investigative journalist at RFE/RL's Schemes project who covers corruption, officials' conduct and business ties with Russia."
     }
   },
   {
@@ -2378,12 +2715,12 @@ export const PEOPLE = [
       "en": "Gard Steiro"
     },
     "role": {
-      "uk": "голова Schibsted News Media",
-      "en": "head of Schibsted News Media"
+      "uk": "головний редактор VG, керівник Schibsted News Media",
+      "en": "editor-in-chief of VG, head of Schibsted News Media"
     },
     "summary": {
-      "uk": "Норвезький журналіст і редактор, колишній головний редактор газети VG, голова Schibsted News Media.",
-      "en": "Norwegian journalist and editor, former editor-in-chief of the newspaper VG, head of Schibsted News Media."
+      "uk": "Норвезький журналіст і редактор, головний редактор і генеральний директор газети VG, з жовтня 2026 року також керівник Schibsted News Media.",
+      "en": "Norwegian journalist and editor, editor-in-chief and chief executive of the newspaper VG, and since October 2026 also head of Schibsted News Media."
     }
   },
   {
@@ -2789,6 +3126,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jacob-wasserman",
+    "tag": "Джейкоб Вассерман",
+    "aliases": [],
+    "name": {
+      "uk": "Джейкоб Вассерман",
+      "en": "Jacob Wasserman"
+    },
+    "role": {
+      "uk": "співкерівник вашингтонського бюро TMZ",
+      "en": "co-managing editor of TMZ DC"
+    },
+    "summary": {
+      "uk": "Репортер TMZ, який з 2026 року разом із Чарлі Коттоном веде вашингтонське бюро таблоїду.",
+      "en": "TMZ reporter who since 2026 has run the tabloid's Washington bureau with Charlie Cotton."
+    }
+  },
+  {
     "slug": "jacob-furedi",
     "tag": "Джейкоб Фуреді",
     "aliases": [],
@@ -2803,6 +3157,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Британський журналіст, засновник видання великих репортажів Dispatch.",
       "en": "British journalist, founder of the long-form reporting outlet Dispatch."
+    }
+  },
+  {
+    "slug": "james-hamilton",
+    "tag": "Джеймс Гамільтон",
+    "aliases": [
+      "James T. Hamilton",
+      "Джеймс Т. Гамільтон"
+    ],
+    "name": {
+      "uk": "Джеймс Гамільтон",
+      "en": "James Hamilton"
+    },
+    "role": {
+      "uk": "економіст, дослідник журналістики, Стенфордський університет",
+      "en": "Economist and journalism scholar, Stanford University"
+    },
+    "summary": {
+      "uk": "Економіст, який підрахував, скільки користі суспільству дають журналістські розслідування.",
+      "en": "Economist who estimated the value of investigative journalism to society."
     }
   },
   {
@@ -2877,6 +3251,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Від імені IFJ відкидав звинувачення північноєвропейських спілок у 2023 році.",
       "en": "Rejected the Nordic unions' allegations on behalf of the IFJ in 2023."
+    }
+  },
+  {
+    "slug": "jeff-bezos",
+    "tag": "Джефф Безос",
+    "aliases": [
+      "Jeffrey Bezos",
+      "Джеффрі Безос"
+    ],
+    "name": {
+      "uk": "Джефф Безос",
+      "en": "Jeff Bezos"
+    },
+    "role": {
+      "uk": "засновник Amazon, власник The Washington Post",
+      "en": "Founder of Amazon, owner of The Washington Post"
+    },
+    "summary": {
+      "uk": "Засновник Amazon і Blue Origin, який у 2013 році купив The Washington Post.",
+      "en": "Founder of Amazon and Blue Origin who bought The Washington Post in 2013."
     }
   },
   {
@@ -3026,6 +3420,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "joy-mayer",
+    "tag": "Джой Маєр",
+    "aliases": [],
+    "name": {
+      "uk": "Джой Маєр",
+      "en": "Joy Mayer"
+    },
+    "role": {
+      "uk": "виконавча директорка організації Trusting News",
+      "en": "Executive director of Trusting News"
+    },
+    "summary": {
+      "uk": "Джой Маєр — виконавча директорка організації Trusting News. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Joy Mayer — executive director of Trusting News. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "john-burn-murdoch",
     "tag": "Джон Берн-Мердок",
     "aliases": [
@@ -3080,6 +3491,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент CNN, який у ніч на 17 січня 1991 року разом з Арнеттом і Шоу наживо розповідав з Багдада про бомбардування.",
       "en": "CNN correspondent who, with Arnett and Shaw, reported live from Baghdad on the bombing on the night of 17 January 1991."
+    }
+  },
+  {
+    "slug": "jon-ralston",
+    "tag": "Джон Ралстон",
+    "aliases": [],
+    "name": {
+      "uk": "Джон Ралстон",
+      "en": "Jon Ralston"
+    },
+    "role": {
+      "uk": "засновник і очільник некомерційного видання The Nevada Independent",
+      "en": "Founder and CEO of the nonprofit site The Nevada Independent"
+    },
+    "summary": {
+      "uk": "Джон Ралстон — засновник і очільник некомерційного видання The Nevada Independent. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Jon Ralston — founder and CEO of the nonprofit site The Nevada Independent. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -3138,6 +3566,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Незалежна журналістка, яку 2026 року заарештували федеральні агенти через висвітлення протесту в церкві в Сент-Полі.",
       "en": "Independent journalist arrested by federal agents in 2026 over her coverage of a protest in a St. Paul church."
+    }
+  },
+  {
+    "slug": "joshua-darr",
+    "tag": "Джошуа Дарр",
+    "aliases": [],
+    "name": {
+      "uk": "Джошуа Дарр",
+      "en": "Joshua Darr"
+    },
+    "role": {
+      "uk": "директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету",
+      "en": "Director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University"
+    },
+    "summary": {
+      "uk": "Джошуа Дарр — директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Joshua Darr — director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -3618,6 +4063,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "emi-kolawole",
+    "tag": "Емі Колаволе",
+    "aliases": [],
+    "name": {
+      "uk": "Емі Колаволе",
+      "en": "Emi Kolawole"
+    },
+    "role": {
+      "uk": "співзасновниця й очільниця компанії Sublimate",
+      "en": "CEO and cofounder of Sublimate"
+    },
+    "summary": {
+      "uk": "Емі Колаволе — співзасновниця й очільниця компанії Sublimate. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Emi Kolawole — cEO and cofounder of Sublimate. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
+    "slug": "emily-sweeney",
+    "tag": "Емілі Свіні",
+    "aliases": [],
+    "name": {
+      "uk": "Емілі Свіні",
+      "en": "Emily Sweeney"
+    },
+    "role": {
+      "uk": "журналістка соціального відео The Boston Globe",
+      "en": "Social video journalist at The Boston Globe"
+    },
+    "summary": {
+      "uk": "Емілі Свіні — журналістка соціального відео The Boston Globe. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Emily Sweeney — social video journalist at The Boston Globe. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "andy-sullivan",
     "tag": "Енді Салліван",
     "aliases": [],
@@ -3632,6 +4111,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент Reuters у Вашингтоні, пише про внутрішню політику США; член переговорної команди профспілки.",
       "en": "Reuters correspondent in Washington covering US domestic policy; member of the union's bargaining committee."
+    }
+  },
+  {
+    "slug": "andrew-donohue",
+    "tag": "Ендрю Донох'ю",
+    "aliases": [],
+    "name": {
+      "uk": "Ендрю Донох'ю",
+      "en": "Andrew Donohue"
+    },
+    "role": {
+      "uk": "редактор розслідувань некомерційного видання CalMatters",
+      "en": "Investigative editor at CalMatters"
+    },
+    "summary": {
+      "uk": "Ендрю Донох'ю — редактор розслідувань некомерційного видання CalMatters. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Andrew Donohue — investigative editor at CalMatters. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -3832,6 +4328,42 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevhenii-solovei",
+    "tag": "Євгеній Соловей",
+    "aliases": [
+      "Євген Соловей"
+    ],
+    "name": {
+      "uk": "Євгеній Соловей",
+      "en": "Yevhenii Solovei"
+    },
+    "role": {
+      "uk": "телеоператор ТСН, військовий",
+      "en": "TSN camera operator and soldier"
+    },
+    "summary": {
+      "uk": "Оператор ТСН, з 2014 року знімав війну разом із воєнкорами; 2022 року пішов добровольцем, служив пілотом дронів, загинув 27 березня 2026 року.",
+      "en": "TSN camera operator who filmed the war with correspondents from 2014; volunteered in 2022 as a drone pilot and was killed on 27 March 2026."
+    }
+  },
+  {
+    "slug": "yevheniia-drozdova",
+    "tag": "Євгенія Дроздова",
+    "aliases": [],
+    "name": {
+      "uk": "Євгенія Дроздова",
+      "en": "Yevheniia Drozdova"
+    },
+    "role": {
+      "uk": "заступниця головного редактора Texty.org.ua, керівниця напряму журналістики даних",
+      "en": "Deputy editor-in-chief and head of data journalism at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Заступниця головного редактора й керівниця напряму журналістики даних Texty.org.ua.",
+      "en": "Deputy editor-in-chief and head of data journalism at Texty.org.ua."
+    }
+  },
+  {
     "slug": "yevheniia-kravchuk",
     "tag": "Євгенія Кравчук",
     "aliases": [],
@@ -3880,6 +4412,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка-розслідувачка, яка з 2023 року очолює відділ розслідувань воєнних злочинів The Kyiv Independent.",
       "en": "Investigative journalist who has led The Kyiv Independent's War Crimes Investigations Unit since 2023."
+    }
+  },
+  {
+    "slug": "yevheniia-ferlii",
+    "tag": "Євгенія Ферлій",
+    "aliases": [],
+    "name": {
+      "uk": "Євгенія Ферлій",
+      "en": "Yevheniia Ferlii"
+    },
+    "role": {
+      "uk": "менеджерка Спільноти Varosh",
+      "en": "Community manager at Varosh"
+    },
+    "summary": {
+      "uk": "Менеджерка Спільноти ужгородського медіа Varosh з грудня 2026 року, одна з перших учасниць Спільноти.",
+      "en": "Community manager at Varosh, an independent media outlet in Uzhhorod, since December 2026; one of the community's first members."
     }
   },
   {
@@ -3975,6 +4524,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує відділом «Репортерів без кордонів» у Східній Європі та Центральній Азії.",
       "en": "Heads the Eastern Europe and Central Asia desk of Reporters Without Borders."
+    }
+  },
+  {
+    "slug": "zhoana-suaresh",
+    "tag": "Жоана Суареш",
+    "aliases": [],
+    "name": {
+      "uk": "Жоана Суареш",
+      "en": "Joana Soares"
+    },
+    "role": {
+      "uk": "журналістка, авторка The European Correspondent",
+      "en": "journalist, contributor to The European Correspondent"
+    },
+    "summary": {
+      "uk": "Співавторка розслідування The European Correspondent про заробіток на ШІ-провокаціях у соцмережах (2026).",
+      "en": "Co-author of The European Correspondent's investigation into making money from AI rage bait on social media (2026)."
     }
   },
   {
@@ -4208,8 +4774,8 @@ export const PEOPLE = [
       "en": "Inna Hadzynska"
     },
     "role": {
-      "uk": "авторка Texty.org.ua",
-      "en": "Author at Texty.org.ua"
+      "uk": "спеціальна кореспондентка Texty.org.ua",
+      "en": "Special correspondent at Texty.org.ua"
     },
     "summary": {
       "uk": "Журналістка українського медіа Texty.org.ua.",
@@ -4231,6 +4797,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кандидатка історичних наук, старша наукова співробітниця Інституту української археографії та джерелознавства НАН України; упорядниця щоденників Євгена Чикаленка.",
       "en": "PhD in history, senior researcher at the Institute of Ukrainian Archaeography and Source Studies of the National Academy of Sciences of Ukraine; editor of Yevhen Chykalenko's diaries."
+    }
+  },
+  {
+    "slug": "iryna-avramenko",
+    "tag": "Ірина Авраменко",
+    "aliases": [
+      "Iryna Avramenko"
+    ],
+    "name": {
+      "uk": "Ірина Авраменко",
+      "en": "Iryna Avramenko"
+    },
+    "role": {
+      "uk": "медіаекспертка Інституту демократії імені Пилипа Орлика, медіатренерка",
+      "en": "Media expert at the Pylyp Orlyk Institute for Democracy; media trainer"
+    },
+    "summary": {
+      "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
+      "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
     }
   },
   {
@@ -4472,6 +5057,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kateryna-potapova",
+    "tag": "Катерина Потапова",
+    "aliases": [],
+    "name": {
+      "uk": "Катерина Потапова",
+      "en": "Kateryna Potapova"
+    },
+    "role": {
+      "uk": "співвиконавча директорка Global Medical Knowledge Alliance, неврологиня",
+      "en": "Co-executive director of the Global Medical Knowledge Alliance, neurologist"
+    },
+    "summary": {
+      "uk": "Київська неврологиня, співвиконавча директорка громадської організації Global Medical Knowledge Alliance, керує застосунком для лікарів Heal.ua.",
+      "en": "Kyiv neurologist and co-executive director of the NGO Global Medical Knowledge Alliance; she leads the Heal.ua app for doctors."
+    }
+  },
+  {
     "slug": "kateryna-sereda",
     "tag": "Катерина Середа",
     "aliases": [],
@@ -4694,6 +5296,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kyrylo-ovsianyi",
+    "tag": "Кирило Овсяний",
+    "aliases": [],
+    "name": {
+      "uk": "Кирило Овсяний",
+      "en": "Kyrylo Ovsianyi"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+      "en": "investigative journalist at Schemes (RFE/RL)"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач «Схем», який працює з відкритими джерелами, супутниковими знімками й іншими OSINT-інструментами.",
+      "en": "Schemes investigative journalist who works with open sources, satellite imagery and other OSINT tools."
+    }
+  },
+  {
     "slug": "kim-philby",
     "tag": "Кім Філбі",
     "aliases": [
@@ -4819,6 +5438,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "xenia-fedorova",
+    "tag": "Ксенія Федорова",
+    "aliases": [
+      "Ксенія Фьодорова",
+      "Ксения Федорова",
+      "Ksenia Fedorova"
+    ],
+    "name": {
+      "uk": "Ксенія Федорова",
+      "en": "Xenia Fedorova"
+    },
+    "role": {
+      "uk": "російська пропагандистка, колишня очільниця RT France",
+      "en": "Russian propagandist, former head of RT France"
+    },
+    "summary": {
+      "uk": "Російська пропагандистка, у 2017–2022 роках президентка RT France. Президент Франції Емманюель Макрон казав, що вона служить російській державній пропаганді; 2026 року Франція наказала вислати її, а ЄС запровадив проти неї санкції за маніпулювання інформацією.",
+      "en": "Russian propagandist, president of RT France in 2017–2022. French President Emmanuel Macron said she serves Russian state propaganda; in 2026 France ordered her expulsion and the EU sanctioned her for information manipulation."
+    }
+  },
+  {
     "slug": "larysa-denysenko",
     "tag": "Лариса Денисенко",
     "aliases": [
@@ -4911,6 +5551,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "leslie-moonves",
+    "tag": "Леслі Мунвес",
+    "aliases": [
+      "Лес Мунвес",
+      "Les Moonves"
+    ],
+    "name": {
+      "uk": "Леслі Мунвес",
+      "en": "Leslie Moonves"
+    },
+    "role": {
+      "uk": "колишній голова й генеральний директор CBS",
+      "en": "former chairman and CEO of CBS"
+    },
+    "summary": {
+      "uk": "Американський телевізійний менеджер, який у 1995–2018 роках керував CBS.",
+      "en": "American television executive who ran CBS from 1995 to 2018."
+    }
+  },
+  {
     "slug": "letizia-ortiz",
     "tag": "Летиція Ортіс",
     "aliases": [
@@ -4928,6 +5588,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Працювала в EFE, Bloomberg TV, CNN+ і TVE; після заручин із принцом Філіпе залишила журналістику, з 2014 року — королева Іспанії.",
       "en": "Worked for EFE, Bloomberg TV, CNN+ and TVE; left journalism after her engagement to Prince Felipe and has been Queen of Spain since 2014."
+    }
+  },
+  {
+    "slug": "lena-chychenina",
+    "tag": "Лєна Чиченіна",
+    "aliases": [],
+    "name": {
+      "uk": "Лєна Чиченіна",
+      "en": "Lena Chychenina"
+    },
+    "role": {
+      "uk": "оглядачка «Детектора медіа»",
+      "en": "Detector Media columnist"
+    },
+    "summary": {
+      "uk": "Українська журналістка, оглядачка «Детектора медіа», пише критику телебачення й YouTube.",
+      "en": "Ukrainian journalist and Detector Media columnist who reviews television and YouTube."
     }
   },
   {
@@ -5071,6 +5748,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перший журналіст, проти якого у Швейцарії висунули обвинувачення за законом про банківську таємницю.",
       "en": "The first journalist charged under Switzerland's banking secrecy law."
+    }
+  },
+  {
+    "slug": "lucas-graves",
+    "tag": "Лукас Грейвс",
+    "aliases": [],
+    "name": {
+      "uk": "Лукас Грейвс",
+      "en": "Lucas Graves"
+    },
+    "role": {
+      "uk": "дослідник журналістики, Інститут вивчення журналістики Reuters",
+      "en": "Journalism researcher, Reuters Institute for the Study of Journalism"
+    },
+    "summary": {
+      "uk": "Досліджує, як журналістські розслідування змінюють політику й підзвітність влади.",
+      "en": "Studies how investigative journalism affects policy and government accountability."
     }
   },
   {
@@ -5289,6 +5983,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "michael-hirschorn",
+    "tag": "Майкл Гіршорн",
+    "aliases": [
+      "Гіршорн"
+    ],
+    "name": {
+      "uk": "Майкл Гіршорн",
+      "en": "Michael Hirschorn"
+    },
+    "role": {
+      "uk": "медійний оглядач The New York Times",
+      "en": "media columnist at The New York Times"
+    },
+    "summary": {
+      "uk": "Американський редактор і телепродюсер, з листопада 2026 року — медійний оглядач The New York Times.",
+      "en": "American editor and TV producer, media columnist at The New York Times since November 2026."
+    }
+  },
+  {
     "slug": "maks-levin",
     "tag": "Макс Левін",
     "aliases": [
@@ -5341,6 +6054,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один з авторів розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
       "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+    }
+  },
+  {
+    "slug": "maksym-onopriienko",
+    "tag": "Максим Онопрієнко",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Онопрієнко",
+      "en": "Maksym Onopriienko"
+    },
+    "role": {
+      "uk": "член Нацради",
+      "en": "Member of the National Council"
+    },
+    "summary": {
+      "uk": "Член Нацради з травня 2019 року за квотою Верховної Ради. Строк сплив у 2024 році, але нового члена на його місце парламент не призначив.",
+      "en": "Member of the National Council since May 2019 under the parliamentary quota. His term expired in 2024, but parliament has not appointed a successor."
+    }
+  },
+  {
+    "slug": "maksym-pikho",
+    "tag": "Максим Піхо",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Піхо",
+      "en": "Maksym Pikho"
+    },
+    "role": {
+      "uk": "дата-аналітик NGL.media",
+      "en": "Data analyst at NGL.media"
+    },
+    "summary": {
+      "uk": "Дата-аналітик українського розслідувального медіа NGL.media.",
+      "en": "Data analyst at the Ukrainian investigative outlet NGL.media."
     }
   },
   {
@@ -5493,6 +6240,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "marichka-dovbenko",
+    "tag": "Марічка Довбенко",
+    "aliases": [],
+    "name": {
+      "uk": "Марічка Довбенко",
+      "en": "Marichka Dovbenko"
+    },
+    "role": {
+      "uk": "журналістка, блогерка, авторка інтерв'ю-проєкту «У ліжку»",
+      "en": "journalist and blogger, creator of the interview show U Lizhku"
+    },
+    "summary": {
+      "uk": "Українська журналістка й блогерка, авторка YouTube-проєкту «У ліжку», де гості дають інтерв'ю в ліжку.",
+      "en": "Ukrainian journalist and blogger, creator of the YouTube show U Lizhku (In Bed), where guests give interviews in bed."
+    }
+  },
+  {
     "slug": "mariia-vereitina",
     "tag": "Марія Вереітіна",
     "aliases": [],
@@ -5507,6 +6271,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керівниця напряму стратегічних партнерств громадської організації DII Ukraine; представила дослідження про формати співпраці онлайн-медіа та бізнесу.",
       "en": "Head of strategic partnerships at the NGO DII Ukraine; presented a study on formats of cooperation between online media and business."
+    }
+  },
+  {
+    "slug": "mariia-yivzhenko",
+    "tag": "Марія Ївженко",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Ївженко",
+      "en": "Mariia Yivzhenko"
+    },
+    "role": {
+      "uk": "журналістка",
+      "en": "Journalist"
+    },
+    "summary": {
+      "uk": "Журналістка NV Бізнес, писала про defence tech, ІТ і військові технології; загинула 25 вересня 2026 року внаслідок російського удару по бізнес-центру в Києві.",
+      "en": "NV Business journalist covering defence tech, IT and military technology; killed on 25 September 2026 in a Russian strike on a Kyiv business centre."
+    }
+  },
+  {
+    "slug": "mariia-turianytsia",
+    "tag": "Марія Туряниця",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Туряниця",
+      "en": "Mariia Turianytsia"
+    },
+    "role": {
+      "uk": "колишня менеджерка Спільноти Varosh",
+      "en": "former community manager at Varosh"
+    },
+    "summary": {
+      "uk": "Перша менеджерка Спільноти ужгородського медіа Varosh: разом із редакцією розпочала її розбудову.",
+      "en": "The first community manager at Varosh, an independent media outlet in Uzhhorod; she started building its reader community together with the newsroom."
     }
   },
   {
@@ -5869,6 +6667,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "matt-karolian",
+    "tag": "Метт Кароліан",
+    "aliases": [],
+    "name": {
+      "uk": "Метт Кароліан",
+      "en": "Matt Karolian"
+    },
+    "role": {
+      "uk": "віцепрезидент Boston Globe Media з платформ і ШІ",
+      "en": "Vice president of platforms and AI at Boston Globe Media"
+    },
+    "summary": {
+      "uk": "Метт Кароліан — віцепрезидент Boston Globe Media з платформ і ШІ. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Matt Karolian — vice president of platforms and AI at Boston Globe Media. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "mathew-brady",
     "tag": "Метью Брейді",
     "aliases": [],
@@ -5978,6 +6793,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykola-shevchuk",
+    "tag": "Микола Шевчук",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Шевчук",
+      "en": "Mykola Shevchuk"
+    },
+    "role": {
+      "uk": "керівник Інформаційного управління Апарату Верховної Ради",
+      "en": "Head of the Information Department, Verkhovna Rada Secretariat"
+    },
+    "summary": {
+      "uk": "Керівник Інформаційного управління Апарату Верховної Ради; кандидат у члени Нацради за квотою Верховної Ради (2026).",
+      "en": "Head of the Information Department of the Verkhovna Rada Secretariat; candidate for the National Council under the parliamentary quota (2026)."
+    }
+  },
+  {
     "slug": "myroslava-gongadze",
     "tag": "Мирослава Ґонґадзе",
     "aliases": [
@@ -6083,6 +6915,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Понад шість років відповідав за цифрову трансформацію держави, у січні–липні 2026 року очолював Міноборони.",
       "en": "Led Ukraine's digital transformation for over six years; Minister of Defence from January to July 2026."
+    }
+  },
+  {
+    "slug": "mira-lowe",
+    "tag": "Міра Лоу",
+    "aliases": [],
+    "name": {
+      "uk": "Міра Лоу",
+      "en": "Mira Lowe"
+    },
+    "role": {
+      "uk": "деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU)",
+      "en": "Dean of the School of Journalism & Graphic Communication at Florida A&M University"
+    },
+    "summary": {
+      "uk": "Міра Лоу — деканка Школи журналістики й графічних комунікацій Аграрно-механічного університету Флориди (FAMU). Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Mira Lowe — dean of the School of Journalism & Graphic Communication at Florida A&M University. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -6231,6 +7080,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nabeelah-shabbir",
+    "tag": "Набіла Шаббір",
+    "aliases": [],
+    "name": {
+      "uk": "Набіла Шаббір",
+      "en": "Nabeelah Shabbir"
+    },
+    "role": {
+      "uk": "незалежна журналістка",
+      "en": "Freelance journalist"
+    },
+    "summary": {
+      "uk": "Журналістка, співавторка звіту Інституту Reuters про наслідки «Панамських документів».",
+      "en": "Journalist, co-author of the Reuters Institute report on the impact of the Panama Papers."
+    }
+  },
+  {
     "slug": "nadiia-babynska-virna",
     "tag": "Надія Бабинська-Вірна",
     "aliases": [
@@ -6267,6 +7133,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керівниця комунікацій англомовного видання The Kyiv Independent.",
       "en": "Head of communications at the Ukrainian English-language outlet The Kyiv Independent."
+    }
+  },
+  {
+    "slug": "nadiia-sorokolit",
+    "tag": "Надія Сороколіт",
+    "aliases": [],
+    "name": {
+      "uk": "Надія Сороколіт",
+      "en": "Nadiia Sorokolit"
+    },
+    "role": {
+      "uk": "операційна директорка «Кордон.Медіа»",
+      "en": "Chief operating officer of Kordon.Media"
+    },
+    "summary": {
+      "uk": "Операційна директорка сумського «Кордон.Медіа», з ініціативи якої 2024 року запустили спільноту «Друзі Кордону».",
+      "en": "COO of Sumy-based Kordon.Media; the Friends of Kordon community was launched in 2024 on her initiative."
     }
   },
   {
@@ -6394,6 +7277,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка українського медіа Texty.org.ua.",
       "en": "Journalist at the Ukrainian outlet Texty.org.ua."
+    }
+  },
+  {
+    "slug": "nataliia-steblyna",
+    "tag": "Наталія Стеблина",
+    "aliases": [
+      "Nataliia Steblyna",
+      "Наталя Стеблина"
+    ],
+    "name": {
+      "uk": "Наталія Стеблина",
+      "en": "Nataliia Steblyna"
+    },
+    "role": {
+      "uk": "медіааналітикиня Інституту демократії імені Пилипа Орлика, професорка Донецького національного університету імені Василя Стуса",
+      "en": "Media analyst at the Pylyp Orlyk Institute for Democracy; professor at Vasyl' Stus Donetsk National University"
+    },
+    "summary": {
+      "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
+      "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
     }
   },
   {
@@ -6721,6 +7624,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oksana-rasulova",
+    "tag": "Оксана Расулова",
+    "aliases": [],
+    "name": {
+      "uk": "Оксана Расулова",
+      "en": "Oksana Rasulova"
+    },
+    "role": {
+      "uk": "журналістка «Слідства.Інфо», дослідниця журналістики травми",
+      "en": "Journalist at Slidstvo.Info, researcher of trauma journalism"
+    },
+    "summary": {
+      "uk": "Журналістка «Слідства.Інфо», дослідниця й викладачка журналістики травми, авторка книжки «Формула травми».",
+      "en": "Slidstvo.Info journalist, researcher and teacher of trauma journalism, author of the book Formula of Trauma."
+    }
+  },
+  {
     "slug": "oksana-romaniuk",
     "tag": "Оксана Романюк",
     "aliases": [
@@ -6758,6 +7678,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Із січня 2024 року очолює напрям штучного інтелекту в медіагрупі SPIEGEL у Гамбурзі.",
       "en": "Head of artificial intelligence at the SPIEGEL Group in Hamburg since January 2024."
+    }
+  },
+  {
+    "slug": "oleh-baturin",
+    "tag": "Олег Батурін",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Батурін",
+      "en": "Oleh Baturin"
+    },
+    "role": {
+      "uk": "журналіст Центру журналістських розслідувань",
+      "en": "journalist at the Center for Journalist Investigations"
+    },
+    "summary": {
+      "uk": "Херсонський журналіст, якого російські окупанти утримували в полоні у березні 2022 року; розслідує депортацію українців з Херсонщини.",
+      "en": "Kherson journalist held captive by Russian occupiers in March 2022; investigates deportations of Ukrainians from Kherson region."
     }
   },
   {
@@ -6848,6 +7785,59 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-chernysh",
+    "tag": "Олег Черниш",
+    "aliases": [],
+    "name": {
+      "uk": "Олег Черниш",
+      "en": "Oleh Chernysh"
+    },
+    "role": {
+      "uk": "заступник голови Нацради",
+      "en": "Deputy Chair of the National Council"
+    },
+    "summary": {
+      "uk": "Заступник голови Нацради, член регулятора за квотою Верховної Ради з 2014 до 2019 і з 2021 року. Строк повноважень сплив 15 грудня 2026 року.",
+      "en": "Deputy Chair of the National Council and a member under the parliamentary quota in 2014–2019 and since 2021. His term expired on 15 December 2026."
+    }
+  },
+  {
+    "slug": "oleksa-shalaiskyi",
+    "tag": "Олекса Шалайський",
+    "aliases": [
+      "Олексій Шалайський"
+    ],
+    "name": {
+      "uk": "Олекса Шалайський",
+      "en": "Oleksa Shalaiskyi"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач, співзасновник і головний редактор «Наших грошей» (1967–2025)",
+      "en": "investigative journalist, co-founder and editor-in-chief of Nashi Groshi (1967–2025)"
+    },
+    "summary": {
+      "uk": "Один із провідних українських журналістів-розслідувачів, співзасновник видання «Наші гроші», що викривало корупцію в державних закупівлях.",
+      "en": "One of Ukraine's leading investigative journalists, co-founder of Nashi Groshi, which exposed corruption in public procurement."
+    }
+  },
+  {
+    "slug": "oleksandr-burmahin",
+    "tag": "Олександр Бурмагін",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Бурмагін",
+      "en": "Oleksandr Burmahin"
+    },
+    "role": {
+      "uk": "член Нацради; кандидат на новий строк за квотою Верховної Ради",
+      "en": "Member of the National Council; candidate for a new term under the parliamentary quota"
+    },
+    "summary": {
+      "uk": "Медіаюрист, член Нацради з грудня 2021 року за квотою Верховної Ради. Його п'ятирічний строк сплив 15 грудня 2026 року; претендує на повторне призначення.",
+      "en": "Media lawyer and member of the National Council since December 2021 under the parliamentary quota. His five-year term expired on 15 December 2026; he is seeking reappointment."
+    }
+  },
+  {
     "slug": "oleksandr-butko",
     "tag": "Олександр Бутко",
     "aliases": [],
@@ -6885,6 +7875,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-nazarenko",
+    "tag": "Олександр Назаренко",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Назаренко",
+      "en": "Oleksandr Nazarenko"
+    },
+    "role": {
+      "uk": "редактор районної газети, військовий",
+      "en": "Local newspaper editor and soldier"
+    },
+    "summary": {
+      "uk": "Заслужений журналіст України, понад 20 років очолював Менську районну газету «Наше слово»; загинув на військовій службі.",
+      "en": "Honoured Journalist of Ukraine who led the Mena district newspaper Nashe Slovo for over 20 years; killed while serving in the army."
+    }
+  },
+  {
     "slug": "alexandr-stoianoglo",
     "tag": "Олександр Стояногло",
     "aliases": [
@@ -6902,6 +7909,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній генеральний прокурор Молдови, кандидат у президенти 2024 року. У листопаді 2026 року як незалежний кандидат виграв вибори глави Гагаузії.",
       "en": "Former prosecutor general of Moldova and 2024 presidential candidate. In November 2026 he won the election for head of Gagauzia as an independent."
+    }
+  },
+  {
+    "slug": "oleksandr-fesenko",
+    "tag": "Олександр Фесенко",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Фесенко",
+      "en": "Oleksandr Fesenko"
+    },
+    "role": {
+      "uk": "воєнкор і аналітик «Кордон.Медіа»",
+      "en": "War correspondent and analyst at Kordon.Media"
+    },
+    "summary": {
+      "uk": "Воєнний кореспондент і аналітик сумського «Кордон.Медіа», пише щоденні огляди ситуації на фронті Сумщини.",
+      "en": "War correspondent and analyst at Sumy-based Kordon.Media, writing regular updates on the front line in Sumy region."
     }
   },
   {
@@ -6925,6 +7949,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandra-dvoretska",
+    "tag": "Олександра Дворецька",
+    "aliases": [],
+    "name": {
+      "uk": "Олександра Дворецька",
+      "en": "Oleksandra Dvoretska"
+    },
+    "role": {
+      "uk": "правозахисниця",
+      "en": "human rights defender"
+    },
+    "summary": {
+      "uk": "Українська правозахисниця з Криму. Коментує законодавство про свободу мирних зібрань.",
+      "en": "Ukrainian human rights defender from Crimea. Comments on legislation on freedom of peaceful assembly."
+    }
+  },
+  {
     "slug": "oleksandra-kuvshynova",
     "tag": "Олександра Кувшинова",
     "aliases": [
@@ -6941,6 +7982,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Українська журналістка, яка загинула разом з оператором Fox News під обстрілом у Горенці 14 березня 2022 року.",
       "en": "Ukrainian journalist killed with a Fox News cameraman under shelling in Horenka on 14 March 2022."
+    }
+  },
+  {
+    "slug": "oleksandra-shevchenko",
+    "tag": "Олександра Шевченко",
+    "aliases": [
+      "Саша Шевченко"
+    ],
+    "name": {
+      "uk": "Олександра Шевченко",
+      "en": "Oleksandra Shevchenko"
+    },
+    "role": {
+      "uk": "активістка руху FEMEN, колишня ведуча проєкту «ПМС» на Like.LB.ua",
+      "en": "FEMEN activist, former host of PMS on Like.LB.ua"
+    },
+    "summary": {
+      "uk": "Українська активістка руху FEMEN, у 2011 році — ведуча відеопроєкту «ПМС» на Like.LB.ua.",
+      "en": "Ukrainian FEMEN activist who in 2011 hosted the video project PMS on Like.LB.ua."
     }
   },
   {
@@ -7225,6 +8285,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olesia-koval",
+    "tag": "Олеся Коваль",
+    "aliases": [],
+    "name": {
+      "uk": "Олеся Коваль",
+      "en": "Olesia Koval"
+    },
+    "role": {
+      "uk": "керівниця програми «Прозорі міста» Transparency International Ukraine",
+      "en": "Head of the Transparent Cities programme at Transparency International Ukraine"
+    },
+    "summary": {
+      "uk": "Журналістка й редакторка за освітою, колишня очільниця комунікаційного відділу Transparency International Ukraine. З березня 2024 року керує програмою «Прозорі міста», яка оцінює відкритість і підзвітність українських міст.",
+      "en": "A journalist and editor by training and former head of communications at Transparency International Ukraine. Since March 2024 she has led the Transparent Cities programme, which assesses the openness and accountability of Ukrainian cities."
+    }
+  },
+  {
     "slug": "olivier-robichaud",
     "tag": "Олів'є Робішо",
     "aliases": [],
@@ -7256,6 +8333,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
       "en": "Media analyst at the NGO Women in Media and head of research at Internews-Ukraine; co-author of the report Gender Profile of Ukrainian Media 2026."
+    }
+  },
+  {
+    "slug": "olha-herasymiuk",
+    "tag": "Ольга Герасим'юк",
+    "aliases": [],
+    "name": {
+      "uk": "Ольга Герасим'юк",
+      "en": "Olha Herasymiuk"
+    },
+    "role": {
+      "uk": "голова Нацради",
+      "en": "Chair of the National Council"
+    },
+    "summary": {
+      "uk": "Голова Нацради з 2020 року, членкиня регулятора з 2014 року за квотою Верховної Ради. Строк її повноважень сплив 15 грудня 2026 року.",
+      "en": "Chair of the National Council since 2020 and a member since 2014 under the parliamentary quota. Her term expired on 15 December 2026."
     }
   },
   {
@@ -7828,6 +8922,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "richard-ngamita",
+    "tag": "Річард Нгаміта",
+    "aliases": [],
+    "name": {
+      "uk": "Річард Нгаміта",
+      "en": "Richard Ngamita"
+    },
+    "role": {
+      "uk": "дослідник загроз в Anthropic",
+      "en": "Threat researcher at Anthropic"
+    },
+    "summary": {
+      "uk": "Дослідник загроз в Anthropic, головний автор звіту про російську мережу, що вербувала іноземців за допомогою ШІ.",
+      "en": "Threat researcher at Anthropic and lead author of its report on a Russian network that used AI to recruit foreigners."
+    }
+  },
+  {
     "slug": "robert-menard",
     "tag": "Робер Менар",
     "aliases": [
@@ -7865,6 +8976,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український військовий, майор ЗСУ на позивний «Мадяр», засновник підрозділу «Птахи Мадяра», з червня 2025 року — командувач Сил безпілотних систем. Веде YouTube-канал «МАДЯР».",
       "en": "Ukrainian serviceman, a major in the Armed Forces known by the call sign Madyar, founder of the Magyar's Birds unit and since June 2025 Commander of the Unmanned Systems Forces. Runs the MADIAR YouTube channel."
+    }
+  },
+  {
+    "slug": "robert-hart",
+    "tag": "Роберт Гарт",
+    "aliases": [
+      "Robert Hart"
+    ],
+    "name": {
+      "uk": "Роберт Гарт",
+      "en": "Robert Hart"
+    },
+    "role": {
+      "uk": "журналіст The Verge, пише про штучний інтелект",
+      "en": "The Verge reporter covering artificial intelligence"
+    },
+    "summary": {
+      "uk": "Лондонський журналіст The Verge, з вересня 2025 року пише про ШІ; раніше працював у Forbes.",
+      "en": "London-based The Verge reporter covering AI since September 2025; previously at Forbes."
     }
   },
   {
@@ -7976,6 +9106,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "roman-andreiko",
+    "tag": "Роман Андрейко",
+    "aliases": [
+      "Roman Andreiko",
+      "Roman Andreyko"
+    ],
+    "name": {
+      "uk": "Роман Андрейко",
+      "en": "Roman Andreiko"
+    },
+    "role": {
+      "uk": "генеральний директор ТРК «Люкс»",
+      "en": "CEO of TRK Lux media holding"
+    },
+    "summary": {
+      "uk": "Генеральний директор ТРК «Люкс» — холдингу, до якого входить 24 Канал.",
+      "en": "CEO of TRK Lux, the media holding that owns 24 Kanal."
+    }
+  },
+  {
     "slug": "roman-vintoniv",
     "tag": "Роман Вінтонів",
     "aliases": [
@@ -7992,6 +9142,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст, який 2010 року прийшов до Верховної Ради в костюмі зайця, а згодом створив сатиричний образ Майкла Щура й канал «Телебачення Торонто».",
       "en": "A journalist who came to the Verkhovna Rada in a hare costume in 2010 and later created the satirical persona Michael Shchur and the Toronto Television channel."
+    }
+  },
+  {
+    "slug": "roman-zhuk",
+    "tag": "Роман Жук",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Жук",
+      "en": "Roman Zhuk"
+    },
+    "role": {
+      "uk": "фотограф, відеограф, екоактивіст, військовий",
+      "en": "Photographer, videographer, environmental activist and soldier"
+    },
+    "summary": {
+      "uk": "Фотограф і відеограф із Мукачева, екоактивіст; пішов добровольцем на фронт і загинув у травні 2022 року на Запоріжжі.",
+      "en": "Photographer and videographer from Mukachevo and environmental activist; volunteered for the army and was killed in Zaporizhzhia region in May 2022."
     }
   },
   {
@@ -8085,6 +9252,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "rosana-tuzhanska",
+    "tag": "Росана Тужанська",
+    "aliases": [],
+    "name": {
+      "uk": "Росана Тужанська",
+      "en": "Rosana Tuzhanska"
+    },
+    "role": {
+      "uk": "співзасновниця й директорка медіа Varosh",
+      "en": "co-founder and director of Varosh"
+    },
+    "summary": {
+      "uk": "Журналістка й медіаменеджерка, співзасновниця й директорка незалежного медіа Varosh з Ужгорода, програмна директорка форуму Re:Open Zakarpattia.",
+      "en": "Journalist and media manager, co-founder and director of the independent outlet Varosh in Uzhhorod and programme director of the Re:Open Zakarpattia forum."
+    }
+  },
+  {
     "slug": "rupert-humphries",
     "tag": "Руперт Гамфріс",
     "aliases": [
@@ -8123,6 +9307,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ruslan-rudukan",
+    "tag": "Руслан Рудукан",
+    "aliases": [],
+    "name": {
+      "uk": "Руслан Рудукан",
+      "en": "Ruslan Rudukan"
+    },
+    "role": {
+      "uk": "журналіст, медіадизайнер, військовий",
+      "en": "Journalist, media designer and soldier"
+    },
+    "summary": {
+      "uk": "Журналіст і медіадизайнер з Умані, понад 20 років працював у черкаських та уманських виданнях; військовий 153-ї бригади, загинув 30 серпня 2026 року на Запоріжжі.",
+      "en": "Journalist and media designer from Uman with over 20 years in Cherkasy and Uman media; served in the 153rd Brigade and was killed on 30 August 2026 in Zaporizhzhia region."
+    }
+  },
+  {
     "slug": "sabir-boussadia",
     "tag": "Сабір Буссадія",
     "aliases": [],
@@ -8137,6 +9338,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює регіональне бюро женевської організації Press Emblem Campaign, яка стежить за безпекою журналістів у зонах війн і конфліктів.",
       "en": "Heads the regional bureau of the Geneva-based Press Emblem Campaign, which monitors the safety of journalists in war and conflict zones."
+    }
+  },
+  {
+    "slug": "savik-shuster",
+    "tag": "Савік Шустер",
+    "aliases": [],
+    "name": {
+      "uk": "Савік Шустер",
+      "en": "Savik Shuster"
+    },
+    "role": {
+      "uk": "журналіст, телеведучий, автор програм «Свобода слова» і «Шустер Live»",
+      "en": "journalist and TV host, creator of Svoboda Slova and Shuster Live"
+    },
+    "summary": {
+      "uk": "Журналіст і телеведучий, який з 2005 року вів в Україні політичні ток-шоу «Свобода слова» і «Шустер Live».",
+      "en": "Journalist and TV host who from 2005 ran the political talk shows Svoboda Slova and Shuster Live in Ukraine."
     }
   },
   {
@@ -8179,6 +9397,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sarah-lester",
+    "tag": "Сара Лестер",
+    "aliases": [],
+    "name": {
+      "uk": "Сара Лестер",
+      "en": "Sarah Lester"
+    },
+    "role": {
+      "uk": "редакторка британської газети Manchester Evening News",
+      "en": "editor of the British newspaper Manchester Evening News"
+    },
+    "summary": {
+      "uk": "Редакторка Manchester Evening News; запустила першу в групі Reach платну передплату.",
+      "en": "Editor of the Manchester Evening News; launched the first paywall among Reach titles."
+    }
+  },
+  {
     "slug": "sarah-sackman",
     "tag": "Сара Сакман",
     "aliases": [
@@ -8198,6 +9433,42 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sasha-miakisheva",
+    "tag": "Саша Мякішева",
+    "aliases": [],
+    "name": {
+      "uk": "Саша Мякішева",
+      "en": "Sasha Miakisheva"
+    },
+    "role": {
+      "uk": "авторка Texty.org.ua",
+      "en": "Author at Texty.org.ua"
+    },
+    "summary": {
+      "uk": "Авторка українського медіа журналістики даних Texty.org.ua.",
+      "en": "Author at the Ukrainian data journalism outlet Texty.org.ua."
+    }
+  },
+  {
+    "slug": "sacha-houlie",
+    "tag": "Саша Ульє",
+    "aliases": [
+      "Саша Улье"
+    ],
+    "name": {
+      "uk": "Саша Ульє",
+      "en": "Sacha Houlié"
+    },
+    "role": {
+      "uk": "депутат Національних зборів Франції, співавтор закону про запобігання іноземному втручанню",
+      "en": "Member of the French National Assembly, co-author of the law on preventing foreign interference"
+    },
+    "summary": {
+      "uk": "Французький депутат від партії Place publique, співавтор закону 2024 року про реєстр іноземного впливу.",
+      "en": "French MP from Place publique, co-author of the 2024 law that created the foreign influence register."
+    }
+  },
+  {
     "slug": "svitlana-ostapa",
     "tag": "Світлана Остапа",
     "aliases": [],
@@ -8212,6 +9483,27 @@ export const PEOPLE = [
     "summary": {
       "uk": "Голова наглядової ради Національної суспільної телерадіокомпанії України (Суспільне).",
       "en": "Chair of the Supervisory Board of Suspilne, Ukraine's National Public Broadcasting Company."
+    }
+  },
+  {
+    "slug": "svitlana-riabova",
+    "tag": "Світлана Рябова",
+    "aliases": [
+      "Світлана Єгарміна",
+      "Світлана Рябова (Єгарміна)",
+      "Svitlana Yeharmina"
+    ],
+    "name": {
+      "uk": "Світлана Рябова",
+      "en": "Svitlana Riabova"
+    },
+    "role": {
+      "uk": "українська журналістка у Фінляндії, засновниця медіа Ukrainalaiset",
+      "en": "Ukrainian journalist in Finland, founder of Ukrainalaiset"
+    },
+    "summary": {
+      "uk": "Журналістка з Києва, яка 2026 року запустила у Фінляндії українське медіа Ukrainalaiset.fi.",
+      "en": "Journalist from Kyiv who launched the Ukrainian-language outlet Ukrainalaiset.fi in Finland in 2026."
     }
   },
   {
@@ -8572,6 +9864,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "cindy-royal",
+    "tag": "Сінді Роял",
+    "aliases": [],
+    "name": {
+      "uk": "Сінді Роял",
+      "en": "Cindy Royal"
+    },
+    "role": {
+      "uk": "професорка Школи журналістики й масових комунікацій Університету штату Техас",
+      "en": "Professor in the School of Journalism and Mass Communication at Texas State University"
+    },
+    "summary": {
+      "uk": "Сінді Роял — професорка Школи журналістики й масових комунікацій Університету штату Техас. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Cindy Royal — professor in the School of Journalism and Mass Communication at Texas State University. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "scott-disavino",
     "tag": "Скотт ДіСавіно",
     "aliases": [],
@@ -8605,6 +9914,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Режисерка документального фільму «Квіти Марса» про військове кладовище у Львові та авторка мультимедійного проєкту «Квіти на Марсовому» про культуру пам'яті.",
       "en": "Director of the documentary Flowers of Mars about the military cemetery in Lviv and author of the multimedia project Flowers on the Field of Mars about the culture of memory."
+    }
+  },
+  {
+    "slug": "sonia-koshkina",
+    "tag": "Соня Кошкіна",
+    "aliases": [
+      "Ксенія Василенко"
+    ],
+    "name": {
+      "uk": "Соня Кошкіна",
+      "en": "Sonya Koshkina"
+    },
+    "role": {
+      "uk": "співвласниця й шеф-редакторка LB.ua",
+      "en": "co-owner and editor-in-chief of LB.ua"
+    },
+    "summary": {
+      "uk": "Українська журналістка, співвласниця й шеф-редакторка видання LB.ua («Лівий берег»).",
+      "en": "Ukrainian journalist, co-owner and editor-in-chief of LB.ua (Livyi Bereh)."
     }
   },
   {
@@ -8728,6 +10056,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновник і генеральний директор південноафриканського незалежного видання Daily Maverick.",
       "en": "Co-founder and CEO of the South African independent outlet Daily Maverick."
+    }
+  },
+  {
+    "slug": "stale-grut",
+    "tag": "Столе Ґрут",
+    "aliases": [],
+    "name": {
+      "uk": "Столе Ґрут",
+      "en": "Ståle Grut"
+    },
+    "role": {
+      "uk": "керівник напряму технологій і свободи слова у фонді Fritt Ord",
+      "en": "Project lead for technology and freedom of expression at the Fritt Ord Foundation"
+    },
+    "summary": {
+      "uk": "Столе Ґрут — керівник напряму технологій і свободи слова у фонді Fritt Ord. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Ståle Grut — project lead for technology and freedom of expression at the Fritt Ord Foundation. Author of a Nieman Lab prediction for journalism in 2027."
     }
   },
   {
@@ -9002,6 +10347,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "taras-shevchenko-cedem",
+    "tag": "Тарас Шевченко",
+    "aliases": [],
+    "name": {
+      "uk": "Тарас Шевченко",
+      "en": "Taras Shevchenko"
+    },
+    "role": {
+      "uk": "директор з розвитку Центру демократії та верховенства права",
+      "en": "Development Director, Centre for Democracy and Rule of Law"
+    },
+    "summary": {
+      "uk": "Медіаюрист, засновник Центру демократії та верховенства права, у 2020–2024 роках — заступник міністра культури та інформаційної політики. Кандидат у члени Нацради (2026).",
+      "en": "Media lawyer, founder of the Centre for Democracy and Rule of Law and Deputy Minister of Culture and Information Policy in 2020–2024. Candidate for the National Council (2026)."
+    }
+  },
+  {
     "slug": "tehilla-shwartz-altshuler",
     "tag": "Тегілла Шварц Альтшулер",
     "aliases": [],
@@ -9016,6 +10378,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Дослідниця Ізраїльського інституту демократії, яка пише про вплив технологій і штучного інтелекту на демократію та вибори.",
       "en": "Israel Democracy Institute fellow who writes about the impact of technology and artificial intelligence on democracy and elections."
+    }
+  },
+  {
+    "slug": "ted-matherly",
+    "tag": "Тед Мезерлі",
+    "aliases": [],
+    "name": {
+      "uk": "Тед Мезерлі",
+      "en": "Ted Matherly"
+    },
+    "role": {
+      "uk": "дослідник, співавтор дослідження про закриття газет і корупцію",
+      "en": "Researcher, co-author of a study on newspaper closures and corruption"
+    },
+    "summary": {
+      "uk": "Співавтор дослідження про те, як закриття місцевих газет у США пов'язане з корупцією.",
+      "en": "Co-author of a study linking local newspaper closures in the US to corruption."
     }
   },
   {
@@ -9103,6 +10482,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співавторка звіту «Гендерний профіль українських медіа — 2026», авторка розділу про медійниць в умовах війни та цифровізації.",
       "en": "Co-author of the report Gender Profile of Ukrainian Media 2026 and author of its chapter on women in media amid war and digitalisation."
+    }
+  },
+  {
+    "slug": "tetiana-zhuk",
+    "tag": "Тетяна Жук",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Жук",
+      "en": "Tetiana Zhuk"
+    },
+    "role": {
+      "uk": "бренд-менеджерка «Східного Варіанта»",
+      "en": "Brand manager at Skhidnyi Variant"
+    },
+    "summary": {
+      "uk": "Бренд-менеджерка онлайн-медіа «Східний Варіант»; у 2025–2026 роках відповідала за операційну роботу й розвиток його онлайн-магазину.",
+      "en": "Brand manager at the online outlet Skhidnyi Variant; in 2025–2026 she was responsible for the operations and development of its online shop."
     }
   },
   {
@@ -9444,6 +10840,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tristan-werkmeister",
+    "tag": "Трістан Веркмайстер",
+    "aliases": [],
+    "name": {
+      "uk": "Трістан Веркмайстер",
+      "en": "Tristan Werkmeister"
+    },
+    "role": {
+      "uk": "старший продюсер CNN, запрошений викладач City St George's, University of London",
+      "en": "Senior producer at CNN and visiting lecturer at City St George's, University of London"
+    },
+    "summary": {
+      "uk": "Трістан Веркмайстер — старший продюсер CNN, запрошений викладач City St George's, University of London. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+      "en": "Tristan Werkmeister — senior producer at CNN and visiting lecturer at City St George's, University of London. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
     "slug": "thiago-medaglia",
     "tag": "Тьяго Медалья",
     "aliases": [],
@@ -9459,6 +10872,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст про довкілля й науку, заснував бразильське медіа Ambiental Media, яке розробляє власний MCP-сервер Jor-MCP.",
       "en": "Environmental and science journalist who founded the Brazilian outlet Ambiental Media, which is building its own MCP server, Jor-MCP."
+    }
+  },
+  {
+    "slug": "haofan-wu",
+    "tag": "У Хаофань",
+    "aliases": [],
+    "name": {
+      "uk": "У Хаофань",
+      "en": "Haofan Wu"
+    },
+    "role": {
+      "uk": "дослідження медіа й комунікації; Школа журналістики Комунікаційного університету Китаю (Пекін)",
+      "en": "media and communication research; School of Journalism, Communication University of China (Beijing)"
+    },
+    "summary": {
+      "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: Школа журналістики Комунікаційного університету Китаю (Пекін).",
+      "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: School of Journalism, Communication University of China (Beijing)."
     }
   },
   {
@@ -9805,6 +11235,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "khrystyna-kotsira",
+    "tag": "Христина Коціра",
+    "aliases": [
+      "Христина Коцира"
+    ],
+    "name": {
+      "uk": "Христина Коціра",
+      "en": "Khrystyna Kotsira"
+    },
+    "role": {
+      "uk": "журналістка, редакторка, письменниця",
+      "en": "Journalist, editor and writer"
+    },
+    "summary": {
+      "uk": "Журналістка й письменниця, у 2023–2025 роках головна редакторка hromadske; з грудня 2026 року — редакторка платформи пам'яті «RECвієм».",
+      "en": "Journalist and writer, editor-in-chief of hromadske in 2023–2025; editor of the REQuiem memorial platform since December 2026."
+    }
+  },
+  {
     "slug": "khrystyna-lysenko",
     "tag": "Христина Лисенко",
     "aliases": [],
@@ -9856,6 +11305,40 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновник і директор Polis — центру досліджень журналістики при Лондонській школі економіки, керівник проєкту JournalismAI.",
       "en": "Founding director of Polis, the journalism think tank at the London School of Economics, and director of the JournalismAI project."
+    }
+  },
+  {
+    "slug": "charlie-cotton",
+    "tag": "Чарлі Коттон",
+    "aliases": [],
+    "name": {
+      "uk": "Чарлі Коттон",
+      "en": "Charlie Cotton"
+    },
+    "role": {
+      "uk": "співкерівник вашингтонського бюро TMZ",
+      "en": "co-managing editor of TMZ DC"
+    },
+    "summary": {
+      "uk": "Австралійський журналіст TMZ, який з 2026 року разом із Джейкобом Вассерманом веде вашингтонське бюро таблоїду.",
+      "en": "Australian TMZ journalist who since 2026 has run the tabloid's Washington bureau with Jacob Wasserman."
+    }
+  },
+  {
+    "slug": "jiang-shao",
+    "tag": "Шао Цзян",
+    "aliases": [],
+    "name": {
+      "uk": "Шао Цзян",
+      "en": "Jiang Shao"
+    },
+    "role": {
+      "uk": "дослідження медіа й комунікації; кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету",
+      "en": "media and communication research; Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University"
+    },
+    "summary": {
+      "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету.",
+      "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University."
     }
   },
   {
@@ -10117,6 +11600,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перший африканець на чолі Міжнародної федерації журналістів; одночасно очолював Національну раду з питань преси Марокко.",
       "en": "The first African to lead the International Federation of Journalists; at the same time headed Morocco's National Press Council."
+    }
+  },
+  {
+    "slug": "yurii-butusov",
+    "tag": "Юрій Бутусов",
+    "aliases": [],
+    "name": {
+      "uk": "Юрій Бутусов",
+      "en": "Yurii Butusov"
+    },
+    "role": {
+      "uk": "журналіст, засновник і головний редактор «Цензор.НЕТ»",
+      "en": "journalist, founder and editor-in-chief of Censor.NET"
+    },
+    "summary": {
+      "uk": "Український журналіст, засновник і головний редактор сайту «Цензор.НЕТ»; мобілізувався до Нацгвардії.",
+      "en": "Ukrainian journalist, founder and editor-in-chief of Censor.NET; mobilised into the National Guard."
     }
   },
   {

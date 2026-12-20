@@ -1,0 +1,50 @@
+{
+  "slug": "american-journalism-review",
+  "group": "intl",
+  "country": "США",
+  "kind": "trade",
+  "name": {
+    "uk": "American Journalism Review",
+    "en": "American Journalism Review"
+  },
+  "sort": {
+    "uk": "American Journalism Review",
+    "en": "American Journalism Review"
+  },
+  "aliases": [
+    "AJR"
+  ],
+  "type": {
+    "uk": "американський журнал про журналістику (закритий 2015 року)",
+    "en": "US magazine about journalism (closed in 2015)"
+  },
+  "summary": {
+    "uk": "Журнал про медіа й журналістику, що виходив з 1977 до 2015 року.",
+    "en": "Magazine about media and journalism published from 1977 to 2015."
+  },
+  "bio": {
+    "uk": "American Journalism Review (AJR) — американський журнал про журналістику. Його заснував журналіст Роджер Кранц 1977 року під назвою Washington Journalism Review; видання припинило роботу 2015 року. У березні 2014 року AJR розповідав, як у Києві журналісти й волонтери складали подрібнені документи з офісу Сергія Курченка.",
+    "en": "American Journalism Review (AJR) was a US magazine about journalism, launched in 1977 by journalist Roger Kranz as the Washington Journalism Review; it ceased publication in 2015. In March 2014 AJR reported on how journalists and volunteers in Kyiv reassembled shredded documents from Serhiy Kurchenko's office."
+  },
+  "facts": [
+    [
+      "Роки виходу",
+      "1977–2015"
+    ]
+  ],
+  "website": "https://ajr.org",
+  "wiki": [
+    "en:American Journalism Review"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: American Journalism Review",
+      "url": "https://en.wikipedia.org/wiki/American_Journalism_Review"
+    },
+    {
+      "title": "AJR: Ukrainian journalists reassemble documents",
+      "url": "https://ajr.org/2014/03/21/ukranian-journalists-reassemble-documents"
+    }
+  ],
+  "updated": "2026-12-19"
+}

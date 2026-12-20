@@ -1,0 +1,66 @@
+{
+  "slug": "lsm",
+  "group": "intl",
+  "country": "Латвія",
+  "kind": "group",
+  "name": {
+    "uk": "LSM",
+    "en": "Latvian Public Media"
+  },
+  "sort": {
+    "uk": "LSM",
+    "en": "Latvian Public Media"
+  },
+  "aliases": [
+    "Latvijas Sabiedriskais medijs",
+    "Латвійське суспільне медіа",
+    "LSM.lv"
+  ],
+  "match": [
+    "Latvijas Sabiedriskais medijs",
+    "Латвійське суспільне медіа",
+    "Латвійського суспільного медіа",
+    "LSM.lv",
+    "re:(?<![\\p{L}\\p{N}])LSM(?![\\p{L}\\p{N}])"
+  ],
+  "type": {
+    "uk": "латвійський суспільний мовник (радіо, телебачення, портал)",
+    "en": "Latvian public broadcaster (radio, television, news portal)"
+  },
+  "summary": {
+    "uk": "Суспільний мовник Латвії, утворений 1 січня 2025 року з Латвійського радіо й Латвійського телебачення; має портал новин LSM.lv.",
+    "en": "Latvia's public broadcaster, formed on 1 January 2025 from Latvian Radio and Latvian Television; runs the LSM.lv news portal."
+  },
+  "bio": {
+    "uk": "Латвійське суспільне медіа (Latvijas Sabiedriskais medijs, LSM) почало працювати 1 січня 2025 року, коли об'єдналися Латвійське радіо й Латвійське телебачення. Портал суспільних медіа LSM.lv створили 2013 року.\n\nЗ 1 січня 2027 року LSM припиняє регулярно створювати контент російською: за змінами до закону про суспільні електронні медіа, російською мовник писатиме лише в надзвичайній ситуації, під час особливого стану й для цілеспрямованого спростування дезінформації. Російськомовний розділ LSM.lv закриють через місяць після 1 січня, архів збережуть. Контент англійською та українською LSM готуватиме й далі."
+  },
+  "facts": [
+    [
+      "Утворення",
+      "2025 (об'єднання Латвійського радіо й Латвійського телебачення)"
+    ],
+    [
+      "Портал",
+      "LSM.lv, з 2013 року"
+    ],
+    [
+      "Статус",
+      "суспільний мовник"
+    ]
+  ],
+  "website": "https://www.lsm.lv",
+  "wiki": [
+    "en:Public Broadcasting of Latvia"
+  ],
+  "sources": [
+    {
+      "title": "Про LSM (info.lsm.lv)",
+      "url": "https://info.lsm.lv/"
+    },
+    {
+      "title": "LSM: з 2027 року LSM припинить регулярне створення контенту російською",
+      "url": "https://rus.lsm.lv/statja/novosti/obschestvo/16.12.2026-latviiskoe-obshhestvennoe-smi-s-2027-goda-prekratit-reguliarnoe-sozdanie-soderzaniia-na-russkom-iazyke.a676473/"
+    }
+  ],
+  "updated": "2026-12-17"
+}

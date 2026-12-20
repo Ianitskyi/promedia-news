@@ -39,7 +39,13 @@
     ],
     "check": [
       "Deuze"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Mark_Deuze%2C_hoogleraar_Mediastudies_aan_de_Uva%2C_bij_de_NVJ_Nacht_van_de_Journalistiek_%2815351856586%29.jpg/500px-Mark_Deuze%2C_hoogleraar_Mediastudies_aan_de_Uva%2C_bij_de_NVJ_Nacht_van_de_Journalistiek_%2815351856586%29.jpg",
+    "author": "Sebastiaan ter Burg from Utrecht, The Netherlands",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mark_Deuze,_hoogleraar_Mediastudies_aan_de_Uva,_bij_de_NVJ_Nacht_van_de_Journalistiek_(15351856586).jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -59,5 +65,9 @@
       "url": "https://news.promedia.report/article/chomu-frylansery-po-riznomu-perezhyvaiut-nestabilnist"
     }
   ],
-  "updated": "2026-11-23"
+  "nameEvidence": {
+    "url": "https://www.uva.nl/shared-content/uva/en/news/professor-appointments/2013/04/dr-m.-deuze-professor-of-media-studies.html",
+    "quote": "Mark Deuze’s research covers two fields."
+  },
+  "updated": "2026-12-16"
 }

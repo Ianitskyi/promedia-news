@@ -1,0 +1,40 @@
+{
+  "slug": "v-hostiakh-u-hordona",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "В гостях у Гордона",
+    "en": "V gostyakh u Gordona"
+  },
+  "sort": {
+    "uk": "В гостях у Гордона",
+    "en": "V gostyakh u Gordona"
+  },
+  "type": {
+    "uk": "YouTube-канал Дмитра Гордона",
+    "en": "Dmytro Gordon's YouTube channel"
+  },
+  "summary": {
+    "uk": "YouTube-канал інтерв'ю Дмитра Гордона, один із найпопулярніших серед українських політичних блогерів.",
+    "en": "Dmytro Gordon's YouTube interview channel, one of the most popular among Ukrainian political bloggers."
+  },
+  "bio": {
+    "uk": "«В гостях у Гордона» — YouTube-канал журналіста Дмитра Гордона з довгими інтерв'ю з політиками, військовими й знаменитостями. У 2026 році канал мав 4,55 млн підписників, а Гордон третій рік поспіль очолює рейтинг українських YouTube-блогерів, які говорять про політику й війну, за даними Dengi.ua."
+  },
+  "sources": [
+    {
+      "title": "Dengi.ua: кого дивляться українці про політику та війну: топ YouTube-блогерів 2026 року",
+      "url": "https://dengi.ua/ua/suspilstvo/9763185-kogo-divlyatsya-ukrayintsi-pro-politiku-ta-vijnu-top-youtube-blogeriv-2026-roku"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "match": [
+    "«В гостях у Гордона»",
+    "В гостях у Гордона"
+  ]
+}

@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://uk.wikipedia.org/wiki/%D0%9A%D1%80%D1%96%D1%81%D1%82%D0%BE%D1%84_%D0%94%D0%B5%D0%BB%D1%83%D0%B0%D1%80",
+    "quote": "Крістоф Делуар (фр. Christophe Deloire, 22 травня 1971(19710522), Паре-ле-Моньяль — 8 червня 2024, Париж) — французький журналіст, керівник організації «Репортери без кордонів» (з 2012 року)."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Christophe_Deloire_par_Claude_Truong-Ngoc_novembre_2013.jpg/500px-Christophe_Deloire_par_Claude_Truong-Ngoc_novembre_2013.jpg",
+    "author": "Photo Claude TRUONG-NGOC",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Christophe_Deloire_par_Claude_Truong-Ngoc_novembre_2013.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

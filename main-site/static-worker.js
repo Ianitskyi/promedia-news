@@ -3,7 +3,7 @@ import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie, pathForLa
 // Мовні версії promedia.report (перша — типова, без префікса). Нова мова з'явилася
 // (наприклад, static/pl/) — допишіть її сюди, і новачків з такою мовою браузера
 // відкриватиме нею. Правило вибору мови — src/lib/autoLanguage.js.
-const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl", "fr"]; // pl — з 28.11.2026, fr — з 29.11.2026
+const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl", "fr", "ja"]; // pl — з 28.11.2026, fr — з 29.11.2026, ja — з 19.12.2026
 
 // Заглушка «Сайт оновлюється». Щоб прибрати — поставити false.
 const MAINTENANCE = false;
@@ -16,17 +16,17 @@ export default {
     // Старі адреси головного сайту (у т. ч. з мовним префіксом /en/, /crh/…) ведуть
     // туди, де ці розділи живуть тепер. Раніше /en/projects/… і /contacts давали 404,
     // а /projects/<slug> вело на неіснуючу адресу піддомену (Search Console, 30.11.2026).
-    const legacy = url.pathname.match(/^(?:\/(en|crh|de|pl|fr))?\/(news|projects|contacts)(\/.*)?$/);
+    const legacy = url.pathname.match(/^(?:\/(en|crh|de|pl|fr|ja))?\/(news|projects|contacts)(\/.*)?$/);
     if (legacy) {
       const [, l = "", section, rest = ""] = legacy;
       const lp = (supported) => (l && supported.includes(l) ? `/${l}` : l ? "/en" : "");
       if (section === "news") {
-        return Response.redirect(`https://news.promedia.report${lp(["en", "crh", "de", "pl", "fr"])}${rest || "/"}${url.search}`, 301);
+        return Response.redirect(`https://news.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}${rest || "/"}${url.search}`, 301);
       }
       if (section === "contacts") {
-        return Response.redirect(`https://about.promedia.report${lp(["en", "crh", "de", "pl", "fr"])}/`, 301);
+        return Response.redirect(`https://about.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}/`, 301);
       }
-      const base = `https://projects.promedia.report${lp(["en", "crh", "de", "pl", "fr"])}`;
+      const base = `https://projects.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}`;
       const slug = rest.match(/^\/([A-Za-z0-9-]+)\/?$/);
       if (slug && slug[1] !== "category") return Response.redirect(`${base}/project/${slug[1]}`, 301);
       return Response.redirect(`${base}/`, 301);

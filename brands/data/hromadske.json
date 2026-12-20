@@ -53,5 +53,9 @@
       "url": "https://hromadske.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-ebd7e6e101d3c5",
+    "atlas-260a7796af33eb"
+  ],
+  "updated": "2026-12-18"
 }

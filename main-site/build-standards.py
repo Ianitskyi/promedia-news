@@ -42,7 +42,7 @@ STYLE = """
 .pm-standards{padding:48px 0 70px;background:#fcfbf7;color:#0d0c5c}
 .pm-standards .container{max-width:860px;margin:0 auto;padding:0 20px}
 .pm-standards h1{font-size:clamp(2.2rem,5vw,3.4rem);font-weight:800;line-height:1.05;margin:0 0 12px;color:#0d0c5c}
-.pm-standards .pm-updated{margin:0 0 30px;color:#6b6c86;font-size:.95rem}
+.pm-standards .pm-updated{margin:28px 0 0;color:#6b6c86;font-size:.95rem}
 .pm-standards h2{font-size:1.45rem;line-height:1.2;margin:38px 0 12px;color:#0d0c5c}
 .pm-standards p,.pm-standards li{line-height:1.65;color:#31324d;font-size:1.05rem}
 .pm-standards p{margin:0 0 14px}
@@ -100,8 +100,8 @@ def page(lang, meta, body):
 <main class="pm-standards">
 <div class="container">
 <h1>{title}</h1>
-<p class="pm-updated">{html.escape(meta["updatedLabel"])}: {html.escape(meta["updated"])}</p>
 {body}
+<p class="pm-updated">{html.escape(meta["updatedLabel"])}: {html.escape(meta["updated"])}</p>
 </div>
 </main>
 <promedia-global-footer></promedia-global-footer>

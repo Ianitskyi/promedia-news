@@ -1,0 +1,53 @@
+{
+  "slug": "sarah-lester",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Сара Лестер",
+    "en": "Sarah Lester"
+  },
+  "sort": {
+    "uk": "Лестер Сара",
+    "en": "Lester Sarah"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "редакторка британської газети Manchester Evening News",
+    "en": "editor of the British newspaper Manchester Evening News"
+  },
+  "summary": {
+    "uk": "Редакторка Manchester Evening News; запустила першу в групі Reach платну передплату.",
+    "en": "Editor of the Manchester Evening News; launched the first paywall among Reach titles."
+  },
+  "bio": {
+    "uk": "Сара Лестер — редакторка британської регіональної газети Manchester Evening News, яка належить видавцеві Reach.\n\nУ листопаді 2025 року газета першою серед видань Reach запустила платну цифрову передплату. У грудні 2026 року пані Сара розповіла Press Gazette, що газета зібрала 8 тисяч передплатників, хоча на кінець року планувала 5 тисяч, і що найкраще до передплати спонукають судові репортажі, розслідування й тексти про футбол."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Manchester Evening News"
+    ],
+    [
+      "Сфера",
+      "регіональні медіа, передплата"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Lester"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Press Gazette: Court reporting and investigations help MEN hit 8,000 paying online readers",
+      "url": "https://pressgazette.co.uk/paywalls/manchester-evening-news-paywall-court-investigations-subscriptions-first-year-sarah-lester/"
+    }
+  ],
+  "updated": "2026-12-18",
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/paywalls/manchester-evening-news-paywall-court-investigations-subscriptions-first-year-sarah-lester/",
+    "quote": "Editor Sarah Lester"
+  }
+}

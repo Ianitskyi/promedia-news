@@ -1,0 +1,59 @@
+{
+  "slug": "openai",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "OpenAI",
+    "en": "OpenAI"
+  },
+  "sort": {
+    "uk": "OpenAI",
+    "en": "OpenAI"
+  },
+  "type": {
+    "uk": "американська компанія-розробник штучного інтелекту",
+    "en": "US artificial intelligence company"
+  },
+  "summary": {
+    "uk": "Американська компанія, розробник чатбота ChatGPT.",
+    "en": "US company that develops the ChatGPT chatbot."
+  },
+  "bio": {
+    "uk": "OpenAI — американська компанія, заснована 2015 року в Сан-Франциско. Розробляє чатбот ChatGPT, який вийшов наприкінці 2022 року, та інші ШІ-інструменти. Компанія регулярно звітує про заблоковані операції впливу й шахрайські мережі, що користувалися її продуктами.\n\nУ грудні 2026 року ProMedia писала, що OpenAI разом із Anthropic і Meta заблокувала акаунти російської мережі, яка за допомогою штучного інтелекту обманом вербувала іноземців до армії Росії."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2015"
+    ],
+    [
+      "Штаб-квартира",
+      "Сан-Франциско"
+    ],
+    [
+      "Продукт",
+      "ChatGPT"
+    ]
+  ],
+  "website": "https://openai.com",
+  "wiki": [
+    "en:OpenAI",
+    "uk:OpenAI"
+  ],
+  "sources": [
+    {
+      "title": "Сайт OpenAI",
+      "url": "https://openai.com"
+    },
+    {
+      "title": "OpenAI: Disrupting and warning of Russian deceptive war recruitment across the internet",
+      "url": "https://oai.link/disrupting-deceptive-war-recruitment-russia"
+    },
+    {
+      "title": "Російська фірма вербувала іноземців на війну за допомогою Claude і ChatGPT",
+      "url": "https://news.promedia.report/article/rosiiska-firma-verbuvala-inozemtsiv-na-viinu-za-dopomohoiu-claude-i-chatgpt"
+    }
+  ],
+  "updated": "2026-12-16"
+}

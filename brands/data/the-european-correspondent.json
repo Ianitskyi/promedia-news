@@ -1,0 +1,70 @@
+{
+  "slug": "the-european-correspondent",
+  "group": "intl",
+  "country": "Бельгія",
+  "kind": "online",
+  "name": {
+    "uk": "The European Correspondent",
+    "en": "The European Correspondent"
+  },
+  "sort": {
+    "uk": "European Correspondent",
+    "en": "European Correspondent"
+  },
+  "aliases": [
+    "European Correspondent"
+  ],
+  "match": [
+    "The European Correspondent",
+    "europeancorrespondent.com"
+  ],
+  "type": {
+    "uk": "некомерційне медіа, що створює журналістику для європейців",
+    "en": "not-for-profit media organisation creating journalism for Europeans"
+  },
+  "summary": {
+    "uk": "Щоденна розсилка про Європу з 2022 року; виходить кількома мовами, зокрема українською.",
+    "en": "Daily newsletter about Europe since 2022, published in several languages including Ukrainian."
+  },
+  "bio": {
+    "uk": "The European Correspondent описує себе як медійну організацію, що створює журналістику для європейців. Щоденну розсилку про найважливіші події в Європі запустили в листопаді 2022 року. Засновники — Карла Алленбах, Юліус Фінтельманн і Філіпп Крамер; організація зареєстрована в Бельгії як неприбуткова.\n\nКожен випуск — три-п'ять матеріалів і візуалізації даних. Тексти пишуть переважно волонтери з різних країн Європи. Крім англійської, видання виходить німецькою, французькою, італійською, іспанською, польською та українською. У червні 2025 року The European Correspondent отримало грант Європейської комісії приблизно на 2,16 мільйона євро на 24 місяці; на початку вересня 2025 року розсилку читали майже 70 тисяч підписників."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2022"
+    ],
+    [
+      "Штаб-квартира",
+      "Брюссель"
+    ],
+    [
+      "Мови",
+      "англійська, німецька, французька, італійська, іспанська, польська, українська"
+    ]
+  ],
+  "website": "https://europeancorrespondent.com",
+  "wiki": [
+    "en:The_European_Correspondent"
+  ],
+  "logoFromSite": true,
+  "sources": [
+    {
+      "title": "European Youth Press: The European Correspondent ASBL",
+      "url": "https://www.youthpress.org/members/the-european-correspondent"
+    },
+    {
+      "title": "Wikipedia: The European Correspondent",
+      "url": "https://en.wikipedia.org/wiki/The_European_Correspondent"
+    },
+    {
+      "title": "Press Gazette: Newsletter-based publisher gets huge boost from European Commission grant (04.09.2025)",
+      "url": "https://pressgazette.co.uk/newsletters/newsletter-based-publisher-gets-huge-boost-from-european-commission-grant/"
+    },
+    {
+      "title": "The European Correspondent: Who we are",
+      "url": "https://europeancorrespondent.com/team"
+    }
+  ],
+  "updated": "2026-12-20"
+}

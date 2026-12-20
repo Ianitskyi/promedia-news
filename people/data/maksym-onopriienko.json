@@ -1,0 +1,58 @@
+{
+  "slug": "maksym-onopriienko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Максим Онопрієнко",
+    "en": "Maksym Onopriienko"
+  },
+  "sort": {
+    "uk": "Онопрієнко Максим",
+    "en": "Onopriienko Maksym"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "член Нацради",
+    "en": "Member of the National Council"
+  },
+  "summary": {
+    "uk": "Член Нацради з травня 2019 року за квотою Верховної Ради. Строк сплив у 2024 році, але нового члена на його місце парламент не призначив.",
+    "en": "Member of the National Council since May 2019 under the parliamentary quota. His term expired in 2024, but parliament has not appointed a successor."
+  },
+  "bio": {
+    "uk": "Член Національної ради з питань телебачення і радіомовлення: Верховна Рада призначила його 30 травня 2019 року. У 2024 році профільний комітет оголосив відбір на його місце у зв'язку із завершенням строку; він сам теж подавався кандидатом. 31 жовтня 2024 року комітет рекомендував трьох кандидатів, згодом підтримав його звільнення, але Верховна Рада за це не голосувала, і він досі значиться серед членів Нацради.\n\nУ 2014–2019 роках був генеральним директором Запорізької незалежної телерадіокомпанії TV5. Раніше працював продюсером медіапроєктів, зокрема виконавчим продюсером української частини формату Big Brother Ukraine.",
+    "en": "Member of Ukraine's National Council for Television and Radio Broadcasting, appointed by parliament on 30 May 2019. In 2024 the parliamentary committee opened a selection for his seat as his term was ending; he applied too. Parliament appointed no one, and he is still listed as a member.\n\nIn 2014–2019 he was general director of the Zaporizhzhia independent broadcaster TV5. Earlier he worked as a media producer, including as executive producer on the Ukrainian side of Big Brother Ukraine."
+  },
+  "nameEvidence": {
+    "url": "https://webportal.nrada.gov.ua/members/onopriyenko-maksym-valentynovych/",
+    "quote": "Онопрієнко Максим Валентинович"
+  },
+  "sources": [
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/onopriyenko-maksym-valentynovych/"
+    },
+    {
+      "title": "Верховна Рада: кандидати на посаду члена Нацради, 2024",
+      "url": "https://www.rada.gov.ua/documents/kand_na_pos/nation_radaua_tvr/247931.html"
+    },
+    {
+      "title": "Детектор медіа: комітет рекомендував кандидатів у члени Нацради, 31.10.2024",
+      "url": "https://detector.media/rinok/article/234129/2024-10-31-komitet-vr-z-gumanitarnoi-ta-informpolityky-rekomenduvav-kandydativ-u-chleny-natsrady-deputaty-tsikavylys-vidklyuchennyam-kanaliv-ta-regulyuvannyam-platform/"
+    },
+    {
+      "title": "Детектор медіа: комітет підтримав звільнення Максима Онопрієнка, 18.11.2024",
+      "url": "https://detector.media/rinok/article/234853/2024-11-18-komitet-vr-z-gumanitarnoi-ta-informpolityky-pidtrymav-zvilnennya-chlena-natsrady-maksyma-onopriienka/"
+    }
+  ],
+  "updated": "2026-12-17",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/natsrada-onopriienko-portret.jpg",
+    "author": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/yak-zminyuyetsya-ukrayinskyj-mediaprostir-maksym-onopriyenko-pro-bezpeku-zhurnalistiv-i-doviru-audytoriyi/",
+    "sourceName": "Національна рада України з питань телебачення і радіомовлення"
+  }
+}

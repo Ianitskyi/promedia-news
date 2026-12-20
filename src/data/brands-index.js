@@ -1,6 +1,26 @@
 // Згенеровано: node brands-site/build.mjs --index-only. Не редагуйте вручну — правте brands/data/*.json.
 export const BRANDS = [
   {
+    "slug": "women-in-media",
+    "tag": "«Жінки в медіа»",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "«Жінки в медіа»",
+      "en": "Women in Media"
+    },
+    "type": {
+      "uk": "громадська організація жінок, які працюють у медіа",
+      "en": "NGO of women working in the media"
+    },
+    "summary": {
+      "uk": "Громадська організація, що об'єднує жінок у медіа й протидіє онлайн-насильству та гендерній дезінформації щодо журналісток.",
+      "en": "NGO uniting women in the media and countering online violence and gendered disinformation against women journalists."
+    }
+  },
+  {
     "slug": "021-rs",
     "tag": "021.rs",
     "aliases": [],
@@ -187,6 +207,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "airpu",
+    "tag": "Асоціація «Незалежні регіональні видавці України»",
+    "aliases": [
+      "AIRPU"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Асоціація «Незалежні регіональні видавці України»",
+      "en": "Association of Independent Regional Publishers of Ukraine (AIRPU)"
+    },
+    "type": {
+      "uk": "об'єднання регіональних видань",
+      "en": "association of regional publishers"
+    },
+    "summary": {
+      "uk": "Асоціація, що об'єднує локальні онлайн-медіа та регіональні видання й має програми їхньої підтримки.",
+      "en": "Association uniting local online media and regional publications, with support programmes for them."
+    }
+  },
+  {
     "slug": "babel",
     "tag": "Бабель",
     "aliases": [
@@ -274,6 +316,48 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "bulvar-hordona",
+    "tag": "Бульвар Гордона",
+    "aliases": [
+      "Бульвар"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Бульвар Гордона",
+      "en": "Bulvar Gordona"
+    },
+    "type": {
+      "uk": "газета Дмитра Гордона",
+      "en": "Dmytro Gordon's newspaper"
+    },
+    "summary": {
+      "uk": "Газета Дмитра Гордона, яку Telegraf називає першою таблоїдною газетою України; тепер виходить в електронному вигляді.",
+      "en": "Dmytro Gordon's newspaper, described by Telegraf as Ukraine's first tabloid newspaper; now published electronically."
+    }
+  },
+  {
+    "slug": "v-hostiakh-u-hordona",
+    "tag": "В гостях у Гордона",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "В гостях у Гордона",
+      "en": "V gostyakh u Gordona"
+    },
+    "type": {
+      "uk": "YouTube-канал Дмитра Гордона",
+      "en": "Dmytro Gordon's YouTube channel"
+    },
+    "summary": {
+      "uk": "YouTube-канал інтерв'ю Дмитра Гордона, один із найпопулярніших серед українських політичних блогерів.",
+      "en": "Dmytro Gordon's YouTube interview channel, one of the most popular among Ukrainian political bloggers."
+    }
+  },
+  {
     "slug": "vecernje-novosti",
     "tag": "Вечірні новини",
     "aliases": [
@@ -293,6 +377,51 @@ export const BRANDS = [
     "summary": {
       "uk": "Белградська щоденна газета, що виходить з 1953 року.",
       "en": "Belgrade daily newspaper published since 1953."
+    }
+  },
+  {
+    "slug": "vikno-vidnovlennia",
+    "tag": "Вікно Відновлення",
+    "aliases": [
+      "Recovery Window",
+      "recovery.win"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Вікно Відновлення",
+      "en": "Recovery Window"
+    },
+    "type": {
+      "uk": "мережа регіональних медіа й аналітичних центрів, громадська організація та онлайн-медіа",
+      "en": "network of regional media and think tanks, NGO and online media outlet"
+    },
+    "summary": {
+      "uk": "Медіамережа, що об'єднує понад 135 незалежних медіа, громадських організацій та аналітичних центрів і стежить за відбудовою України.",
+      "en": "Media network uniting more than 135 independent media outlets, NGOs and think tanks that monitors Ukraine's reconstruction."
+    }
+  },
+  {
+    "slug": "vikhola",
+    "tag": "Віхола",
+    "aliases": [
+      "Vikhola"
+    ],
+    "group": "ua",
+    "kind": "publisher",
+    "country": "Україна",
+    "name": {
+      "uk": "Віхола",
+      "en": "Vikhola"
+    },
+    "type": {
+      "uk": "українське книжкове видавництво",
+      "en": "Ukrainian book publisher"
+    },
+    "summary": {
+      "uk": "Київське видавництво, засноване 2020 року, яке видає переважно нон-фікшн українських авторів.",
+      "en": "Kyiv-based publisher founded in 2020 that mainly publishes non-fiction by Ukrainian authors."
     }
   },
   {
@@ -333,6 +462,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське новинне онлайн-медіа.",
       "en": "Ukrainian online news outlet."
+    }
+  },
+  {
+    "slug": "gijn",
+    "tag": "Глобальна мережа журналістів-розслідувачів (GIJN)",
+    "aliases": [
+      "GIJN",
+      "Global Investigative Journalism Network"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Глобальна мережа журналістів-розслідувачів (GIJN)",
+      "en": "Global Investigative Journalism Network (GIJN)"
+    },
+    "type": {
+      "uk": "міжнародна асоціація організацій журналістів-розслідувачів",
+      "en": "international association of investigative journalism organisations"
+    },
+    "summary": {
+      "uk": "Мережа з понад 260 організацій-членів у 95 країнах; проводить Глобальну конференцію з розслідувальної журналістики.",
+      "en": "Network of 260+ member organisations in 95 countries; runs the Global Investigative Journalism Conference."
     }
   },
   {
@@ -443,6 +595,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Українська громадська мережа й аналітичний центр, що з 2006 року спостерігає за виборами, досліджує дезінформацію та політичну участь українців.",
       "en": "Ukrainian civil network and think tank that has observed elections since 2006 and researches disinformation and political participation."
+    }
+  },
+  {
+    "slug": "derzhkomteleradio",
+    "tag": "Держкомтелерадіо",
+    "aliases": [],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Держкомтелерадіо",
+      "en": "State Committee for Television and Radio Broadcasting of Ukraine"
+    },
+    "type": {
+      "uk": "центральний орган виконавчої влади",
+      "en": "central executive body"
+    },
+    "summary": {
+      "uk": "Державний комітет телебачення і радіомовлення України; зокрема, виплачує одноразову допомогу в разі загибелі або поранення журналістів.",
+      "en": "Ukraine's State Committee for Television and Radio Broadcasting; among other things, pays one-off aid when journalists are killed or injured."
     }
   },
   {
@@ -660,6 +832,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "iwpr",
+    "tag": "Інститут висвітлення війни та миру (IWPR)",
+    "aliases": [
+      "IWPR",
+      "Інститут висвітлення війни та миру"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Інститут висвітлення війни та миру (IWPR)",
+      "en": "Institute for War & Peace Reporting (IWPR)"
+    },
+    "type": {
+      "uk": "міжнародна організація з підтримки журналістики",
+      "en": "international journalism support organisation"
+    },
+    "summary": {
+      "uk": "Міжнародна неприбуткова організація, що навчає журналістів і підтримує місцеві медіа в країнах, які переживають війни й кризи, зокрема в Україні.",
+      "en": "International non-profit that trains journalists and supports local media in countries facing war and crisis, including Ukraine."
+    }
+  },
+  {
     "slug": "imi",
     "tag": "Інститут масової інформації",
     "aliases": [
@@ -680,6 +875,30 @@ export const BRANDS = [
     "summary": {
       "uk": "Київська громадська організація, що з 1995 року захищає свободу слова й журналістів, моніторить медіа та складає Білий список якісних онлайн-медіа.",
       "en": "Kyiv-based NGO defending press freedom and journalists since 1995; monitors the media and compiles the Quality Media (White) List."
+    },
+    "logo": "https://brands.promedia.report/logos/imi.png"
+  },
+  {
+    "slug": "irrp",
+    "tag": "Інститут розвитку регіональної преси",
+    "aliases": [
+      "ІРРП",
+      "RPDI"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Інститут розвитку регіональної преси",
+      "en": "Regional Press Development Institute"
+    },
+    "type": {
+      "uk": "українська громадська медійна організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Київська неприбуткова громадська організація, яка підтримує професійні й незалежні медіа в Україні: навчання, юридична допомога, ресурсний центр.",
+      "en": "Kyiv-based non-profit that supports professional and independent media in Ukraine through training, legal aid and a resource centre."
     }
   },
   {
@@ -725,6 +944,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "kyivstar-tb",
+    "tag": "Київстар ТБ",
+    "aliases": [
+      "Kyivstar TV"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Київстар ТБ",
+      "en": "Kyivstar TV"
+    },
+    "type": {
+      "uk": "українська платформа онлайн-телебачення",
+      "en": "Ukrainian online TV platform"
+    },
+    "summary": {
+      "uk": "Платформа кіно й телебачення, спільний проєкт мобільного оператора «Київстар» і медіагрупи «1+1 media». Працює з грудня 2019 року.",
+      "en": "Film and TV platform, a joint project of mobile operator Kyivstar and the 1+1 media group. Launched in December 2019."
+    }
+  },
+  {
     "slug": "kloop",
     "tag": "Клооп",
     "aliases": [
@@ -744,6 +985,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Незалежне киргизьке медіа, засноване 2007 року; влада визнала його матеріали «екстремістськими».",
       "en": "Independent Kyrgyz outlet founded in 2007; the authorities have declared its content 'extremist'."
+    }
+  },
+  {
+    "slug": "cje",
+    "tag": "Комісія з журналістської етики",
+    "aliases": [
+      "КЖЕ"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Комісія з журналістської етики",
+      "en": "Commission on Journalism Ethics"
+    },
+    "type": {
+      "uk": "орган саморегулювання журналістів",
+      "en": "journalists' self-regulatory body"
+    },
+    "summary": {
+      "uk": "Орган саморегулювання українських журналістів, що розглядає скарги на порушення Кодексу етики українського журналіста.",
+      "en": "Self-regulatory body of Ukrainian journalists that reviews complaints about breaches of the Code of Ethics of Ukrainian Journalists."
     }
   },
   {
@@ -789,6 +1052,118 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "krymska-pravozakhysna-hrupa",
+    "tag": "Кримська правозахисна група",
+    "aliases": [
+      "КПГ"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Кримська правозахисна група",
+      "en": "Crimean Human Rights Group"
+    },
+    "type": {
+      "uk": "українська правозахисна організація",
+      "en": "Ukrainian human rights NGO"
+    },
+    "summary": {
+      "uk": "Правозахисна організація, що з 2014 року документує порушення прав людини, воєнні злочини й злочини проти людяності в окупованому Криму.",
+      "en": "Human rights NGO documenting human rights violations, war crimes and crimes against humanity in occupied Crimea since 2014."
+    }
+  },
+  {
+    "slug": "journlab",
+    "tag": "Лабораторія журналістики суспільного інтересу",
+    "aliases": [
+      "JournLab"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Лабораторія журналістики суспільного інтересу",
+      "en": "Public Interest Journalism Lab"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Українська громадська організація; разом з Європейським центром свободи преси та медіа дає стипендії «Голоси України».",
+      "en": "Ukrainian NGO; together with the European Centre for Press and Media Freedom it runs the Voices of Ukraine stipends."
+    }
+  },
+  {
+    "slug": "digital-security-lab",
+    "tag": "Лабораторія цифрової безпеки",
+    "aliases": [
+      "DSLU"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Лабораторія цифрової безпеки",
+      "en": "Digital Security Lab Ukraine"
+    },
+    "type": {
+      "uk": "українська організація з цифрової безпеки",
+      "en": "Ukrainian digital security organisation"
+    },
+    "summary": {
+      "uk": "Команда фахівців з цифрової безпеки та свободи інтернету, що допомагає журналістам, правозахисникам і активістам.",
+      "en": "Team of digital security and internet freedom specialists helping journalists, human rights defenders and activists."
+    }
+  },
+  {
+    "slug": "lviv-media-forum",
+    "tag": "Львівський медіафорум",
+    "aliases": [
+      "LMF"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Львівський медіафорум",
+      "en": "Lviv Media Forum"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Львівська громадська організація, що проводить однойменний форум і з 2022 року веде Програму невідкладної підтримки медіа.",
+      "en": "Lviv-based NGO that runs the Lviv Media Forum conference and, since 2022, an emergency support programme for media."
+    }
+  },
+  {
+    "slug": "mipl",
+    "tag": "Медійна ініціатива за права людини",
+    "aliases": [
+      "МІПЛ",
+      "MIHR"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Медійна ініціатива за права людини",
+      "en": "Media Initiative for Human Rights"
+    },
+    "type": {
+      "uk": "українська правозахисна медійна організація",
+      "en": "Ukrainian human rights media NGO"
+    },
+    "summary": {
+      "uk": "Адвокаційно-медійна команда, яка моніторить судові процеси, пов'язані зі збройним конфліктом, і щотижня анонсує журналістам засідання у справах про війну.",
+      "en": "Advocacy and media team monitoring court cases related to the armed conflict and announcing war-case hearings to journalists every week."
+    },
+    "logo": "https://brands.promedia.report/logos/mipl.png"
+  },
+  {
     "slug": "mezha",
     "tag": "Межа",
     "aliases": [],
@@ -826,6 +1201,48 @@ export const BRANDS = [
     "summary": {
       "uk": "Миколаївське онлайн-медіа, засноване Олегом Деренюгою.",
       "en": "Mykolaiv online outlet founded by Oleh Dereniuha."
+    }
+  },
+  {
+    "slug": "ifrum",
+    "tag": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Міжнародний фонд відновлення українських медіа (IFRUM)",
+      "en": "International Fund for Ukrainian Media (IFRUM)"
+    },
+    "type": {
+      "uk": "грантовий фонд для українських медіа",
+      "en": "grant fund for Ukrainian media"
+    },
+    "summary": {
+      "uk": "Фонд, який ініціювали «Репортери без кордонів», а ведуть українські медійні організації; дає гранти незалежним редакціям.",
+      "en": "Fund initiated by Reporters Without Borders and run by Ukrainian media organisations; gives grants to independent newsrooms."
+    }
+  },
+  {
+    "slug": "ifpim",
+    "tag": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+    "aliases": [
+      "IFPIM"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "Міжнародний фонд для медіа суспільного інтересу (IFPIM)",
+      "en": "International Fund for Public Interest Media (IFPIM)"
+    },
+    "type": {
+      "uk": "міжнародний грантовий фонд для медіа",
+      "en": "international grant fund for media"
+    },
+    "summary": {
+      "uk": "Міжнародний фонд, що дає незалежним медіа гранти на фінансову сталість і журналістику суспільного інтересу.",
+      "en": "International fund giving independent media grants for financial sustainability and public-interest journalism."
     }
   },
   {
@@ -893,6 +1310,52 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "natsrada",
+    "tag": "Національна рада України з питань телебачення і радіомовлення",
+    "aliases": [
+      "Нацрада",
+      "Національна рада"
+    ],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Національна рада України з питань телебачення і радіомовлення",
+      "en": "National Council of Ukraine on Television and Radio Broadcasting"
+    },
+    "type": {
+      "uk": "державний регулятор у сфері медіа",
+      "en": "state media regulator"
+    },
+    "summary": {
+      "uk": "Конституційний колегіальний орган, який наглядає за дотриманням законодавства про медіа, ліцензує мовників і реєструє медіа в Україні.",
+      "en": "Constitutional collegial body that oversees compliance with media legislation, licenses broadcasters and registers media in Ukraine."
+    }
+  },
+  {
+    "slug": "nsju",
+    "tag": "Національна спілка журналістів України",
+    "aliases": [
+      "НСЖУ",
+      "NUJU"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Національна спілка журналістів України",
+      "en": "National Union of Journalists of Ukraine (NUJU)"
+    },
+    "type": {
+      "uk": "всеукраїнська професійна спілка журналістів",
+      "en": "Ukrainian national journalists' union"
+    },
+    "summary": {
+      "uk": "Найбільша професійна спілка журналістів України; з 2022 року має мережу Центрів журналістської солідарності, які допомагають медійникам під час війни.",
+      "en": "Ukraine's largest professional union of journalists; since 2022 it runs a network of Journalists' Solidarity Centres helping media workers during the war."
+    }
+  },
+  {
     "slug": "nasha-niva",
     "tag": "Наша Ніва",
     "aliases": [
@@ -912,6 +1375,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Одне з найстаріших білоруських видань, засноване 1906 року; нині працює з-за кордону.",
       "en": "One of the oldest Belarusian publications, founded in 1906 and now working from exile."
+    }
+  },
+  {
+    "slug": "nashi-hroshi",
+    "tag": "Наші гроші",
+    "aliases": [
+      "«Наші гроші»",
+      "Our Money"
+    ],
+    "group": "ua",
+    "kind": "investigative",
+    "country": "Україна",
+    "name": {
+      "uk": "Наші гроші",
+      "en": "Nashi Groshi"
+    },
+    "type": {
+      "uk": "українське розслідувальне онлайн-видання",
+      "en": "Ukrainian investigative online outlet"
+    },
+    "summary": {
+      "uk": "Онлайн-видання, яке з 2010 року розслідує корупцію в державних закупівлях. Засновники — Олекса Шалайський і Юрій Ніколов.",
+      "en": "Online outlet investigating corruption in public procurement since 2010, founded by Oleksa Shalaiskyi and Yurii Nikolov."
     }
   },
   {
@@ -1056,6 +1542,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Українська інформаційна агенція й новинний сайт.",
       "en": "Ukrainian news agency and news site."
+    }
+  },
+  {
+    "slug": "rehionalnyi-tsentr-prav-liudyny",
+    "tag": "Регіональний центр прав людини",
+    "aliases": [
+      "РЦПЛ"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Регіональний центр прав людини",
+      "en": "Regional Center for Human Rights"
+    },
+    "type": {
+      "uk": "українська правозахисна організація",
+      "en": "Ukrainian human rights NGO"
+    },
+    "summary": {
+      "uk": "Правозахисна організація родом із Севастополя, яка аналізує порушення міжнародного гуманітарного права в окупованому Криму й готує подання до Міжнародного кримінального суду.",
+      "en": "Human rights NGO originally from Sevastopol that analyses violations of international humanitarian law in occupied Crimea and prepares submissions to the International Criminal Court."
     }
   },
   {
@@ -1279,6 +1787,53 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "skhidnyi-variant",
+    "tag": "Східний Варіант",
+    "aliases": [
+      "Східний варіант",
+      "ГО «Східний варіант»",
+      "ГО Східний Варіант"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Східний Варіант",
+      "en": "Skhidnyi Variant"
+    },
+    "type": {
+      "uk": "онлайн-медіа про схід України",
+      "en": "online outlet covering eastern Ukraine"
+    },
+    "summary": {
+      "uk": "Інтернет-видання про схід України, зокрема про окуповані території. Газетою виходило з 2008 року, онлайн — з 2009-го.",
+      "en": "Online outlet covering eastern Ukraine, including the occupied territories. It began as a newspaper in 2008 and moved online in 2009."
+    }
+  },
+  {
+    "slug": "tabloid",
+    "tag": "ТаблоID",
+    "aliases": [
+      "TabloID",
+      "Табло ID"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "ТаблоID",
+      "en": "TabloID"
+    },
+    "type": {
+      "uk": "сайт «Української правди» про знаменитостей",
+      "en": "Ukrainska Pravda's celebrity site"
+    },
+    "summary": {
+      "uk": "Сайт про знаменитостей і світське життя, проєкт «Української правди».",
+      "en": "Celebrity and society news site run by Ukrainska Pravda."
+    }
+  },
+  {
     "slug": "teksty",
     "tag": "Тексти",
     "aliases": [
@@ -1294,12 +1849,12 @@ export const BRANDS = [
       "en": "Texty.org.ua"
     },
     "type": {
-      "uk": "українське медіа журналістики даних",
-      "en": "Ukrainian data journalism outlet"
+      "uk": "українське незалежне медіа журналістики даних",
+      "en": "Independent Ukrainian data journalism outlet"
     },
     "summary": {
-      "uk": "Українське онлайн-медіа журналістики даних texty.org.ua, засноване 2010 року.",
-      "en": "Ukrainian data journalism outlet texty.org.ua, founded in 2010."
+      "uk": "Незалежне всеукраїнське онлайн-видання texty.org.ua, засноване 2010 року; відоме проєктами журналістики даних.",
+      "en": "Independent Ukrainian online publication texty.org.ua, founded in 2010 and known for data journalism projects."
     }
   },
   {
@@ -1340,8 +1895,8 @@ export const BRANDS = [
       "en": "Ukrainian Telegram channel"
     },
     "summary": {
-      "uk": "Популярний анонімний український телеграм-канал.",
-      "en": "Popular anonymous Ukrainian Telegram channel."
+      "uk": "Популярний український телеграм-канал, зареєстрований у Нацраді як онлайн-медіа «Труха Україна».",
+      "en": "Popular Ukrainian Telegram channel, registered with the National Council as the online media outlet Trukha Ukraina."
     }
   },
   {
@@ -1362,6 +1917,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Новинна служба телеканалу «1+1».",
       "en": "News service of the 1+1 TV channel."
+    }
+  },
+  {
+    "slug": "u-lizhku",
+    "tag": "У ліжку",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "У ліжку",
+      "en": "U Lizhku"
+    },
+    "type": {
+      "uk": "YouTube-проєкт інтерв'ю Марічки Довбенко",
+      "en": "Marichka Dovbenko's YouTube interview show"
+    },
+    "summary": {
+      "uk": "YouTube-проєкт журналістки Марічки Довбенко, у якому гості дають інтерв'ю в ліжку.",
+      "en": "Journalist Marichka Dovbenko's YouTube show in which guests give interviews in bed."
     }
   },
   {
@@ -1648,6 +2223,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "nieman-foundation",
+    "tag": "Фонд Німана",
+    "aliases": [
+      "Фонд журналістики Німана",
+      "Nieman Foundation for Journalism"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Фонд Німана",
+      "en": "Nieman Foundation"
+    },
+    "type": {
+      "uk": "фонд журналістики при Гарвардському університеті",
+      "en": "journalism foundation at Harvard University"
+    },
+    "summary": {
+      "uk": "Фонд при Гарвардському університеті, який з 1938 року дає журналістам стипендії Nieman і видає Nieman Lab, Nieman Reports і Nieman Storyboard.",
+      "en": "A Harvard foundation that has awarded Nieman Fellowships to journalists since 1938 and publishes Nieman Lab, Nieman Reports and Nieman Storyboard."
+    }
+  },
+  {
     "slug": "hokkaido-shimbun",
     "tag": "Хоккайдо сімбун",
     "aliases": [
@@ -1694,6 +2292,75 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tsentr-zhurnalistskykh-rozsliduvan",
+    "tag": "Центр журналістських розслідувань",
+    "aliases": [
+      "ЦЖР"
+    ],
+    "group": "ua",
+    "kind": "investigative",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр журналістських розслідувань",
+      "en": "Center for Journalist Investigations"
+    },
+    "type": {
+      "uk": "українська розслідувальна інформаційна агенція",
+      "en": "Ukrainian investigative news agency"
+    },
+    "summary": {
+      "uk": "Інформаційна агенція, заснована в Криму ще до окупації, що розслідує окупацію півострова, колабораціонізм, обхід санкцій і воєнні злочини Росії.",
+      "en": "News agency founded in Crimea before the occupation that investigates the occupation of the peninsula, collaborationism, sanctions evasion and Russian war crimes."
+    },
+    "logo": "https://brands.promedia.report/logos/tsentr-zhurnalistskykh-rozsliduvan.png"
+  },
+  {
+    "slug": "zmina",
+    "tag": "Центр прав людини ZMINA",
+    "aliases": [
+      "ZMINA"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр прав людини ZMINA",
+      "en": "ZMINA Human Rights Centre"
+    },
+    "type": {
+      "uk": "українська правозахисна організація",
+      "en": "Ukrainian human rights NGO"
+    },
+    "summary": {
+      "uk": "Київська правозахисна організація, заснована 2012 року; з 2022 року документує воєнні злочини Росії на окупованих територіях, підтримує медіа й видає сайт zmina.info.",
+      "en": "Kyiv-based human rights NGO founded in 2012; since 2022 it documents Russian war crimes in the occupied territories, supports media and runs zmina.info."
+    },
+    "logo": "https://brands.promedia.report/logos/zmina.png"
+  },
+  {
+    "slug": "tsentr-protydii-koruptsii",
+    "tag": "Центр протидії корупції",
+    "aliases": [
+      "ЦПК",
+      "AntAC"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр протидії корупції",
+      "en": "Anti-Corruption Action Centre"
+    },
+    "type": {
+      "uk": "антикорупційна організація, яка також робить власні медійні проєкти",
+      "en": "anti-corruption organisation that also runs its own media projects"
+    },
+    "summary": {
+      "uk": "Київська громадська організація, яка з 2012 року робить антикорупційні розслідування, адвокацію й власний відеоконтент про корупцію у владі.",
+      "en": "Kyiv-based NGO that has been producing anti-corruption investigations, advocacy and its own video content on corruption in government since 2012."
+    }
+  },
+  {
     "slug": "chetverta-vlada",
     "tag": "Четверта влада",
     "aliases": [],
@@ -1736,6 +2403,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "shuster-live",
+    "tag": "Шустер Live",
+    "aliases": [],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "Шустер Live",
+      "en": "Shuster Live"
+    },
+    "type": {
+      "uk": "політичне ток-шоу Савіка Шустера",
+      "en": "Savik Shuster's political talk show"
+    },
+    "summary": {
+      "uk": "Політичне ток-шоу Савіка Шустера, яке з 2008 року виходило на кількох українських телеканалах.",
+      "en": "Savik Shuster's political talk show, aired on several Ukrainian TV channels from 2008."
+    }
+  },
+  {
     "slug": "yandex",
     "tag": "Яндекс",
     "aliases": [
@@ -1759,6 +2446,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "acos-alliance",
+    "tag": "ACOS Alliance",
+    "aliases": [
+      "ACOS",
+      "A Culture of Safety Alliance",
+      "Альянс ACOS"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "ACOS Alliance",
+      "en": "ACOS Alliance"
+    },
+    "type": {
+      "uk": "міжнародна коаліція медіа й правозахисних організацій з безпеки журналістів",
+      "en": "global coalition of news organisations and press freedom groups on journalist safety"
+    },
+    "summary": {
+      "uk": "Коаліція «Культура безпеки» з понад 160 організацій, які підписали Принципи безпеки журналістів-фрилансерів; навчає фрилансерів і місцевих журналістів.",
+      "en": "A Culture of Safety coalition of 160+ organisations that signed the Freelance Journalist Safety Principles; trains freelancers and local journalists."
+    }
+  },
+  {
     "slug": "afp",
     "tag": "AFP",
     "aliases": [
@@ -1779,6 +2490,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Французька інформаційна агенція, наступниця заснованої 1835 року агенції Havas; працює під назвою AFP з 1944 року.",
       "en": "French news agency, successor to the Havas agency founded in 1835; operating as AFP since 1944."
+    }
+  },
+  {
+    "slug": "agcom",
+    "tag": "AGCOM",
+    "aliases": [
+      "Autorità per le Garanzie nelle Comunicazioni",
+      "Італійський регулятор у сфері зв'язку"
+    ],
+    "group": "intl",
+    "kind": "gov",
+    "country": "Італія",
+    "name": {
+      "uk": "AGCOM",
+      "en": "AGCOM"
+    },
+    "type": {
+      "uk": "незалежний регулятор у сфері зв'язку й медіа",
+      "en": "independent communications and media regulator"
+    },
+    "summary": {
+      "uk": "Італійський незалежний регулятор, створений 1997 року: наглядає за телекомунікаціями, телебаченням, радіо й онлайн-платформами.",
+      "en": "Italy's independent regulator set up in 1997 to oversee telecommunications, broadcasting and online platforms."
     }
   },
   {
@@ -1821,6 +2555,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське онлайн-медіа про Близький Схід, засноване 2012 року у Вашингтоні.",
       "en": "US digital outlet covering the Middle East, founded in Washington in 2012."
+    }
+  },
+  {
+    "slug": "alliance-for-audited-media",
+    "tag": "Alliance for Audited Media",
+    "aliases": [
+      "AAM"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Alliance for Audited Media",
+      "en": "Alliance for Audited Media"
+    },
+    "type": {
+      "uk": "некомерційна організація з аудиту медіа",
+      "en": "not-for-profit media assurance organization"
+    },
+    "summary": {
+      "uk": "Некомерційна організація, яка перевіряє дані й процеси в медіа та рекламі. Заснована 1914 року як Audit Bureau of Circulations.",
+      "en": "Not-for-profit organization that verifies data and processes in media and advertising. Founded in 1914 as the Audit Bureau of Circulations."
     }
   },
   {
@@ -1903,6 +2659,90 @@ export const BRANDS = [
     "summary": {
       "uk": "Американський журнал про історію США, що виходить із середини XX століття.",
       "en": "US history magazine published since the mid-20th century."
+    }
+  },
+  {
+    "slug": "american-journalism-review",
+    "tag": "American Journalism Review",
+    "aliases": [
+      "AJR"
+    ],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "American Journalism Review",
+      "en": "American Journalism Review"
+    },
+    "type": {
+      "uk": "американський журнал про журналістику (закритий 2015 року)",
+      "en": "US magazine about journalism (closed in 2015)"
+    },
+    "summary": {
+      "uk": "Журнал про медіа й журналістику, що виходив з 1977 до 2015 року.",
+      "en": "Magazine about media and journalism published from 1977 to 2015."
+    }
+  },
+  {
+    "slug": "android-authority",
+    "tag": "Android Authority",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Android Authority",
+      "en": "Android Authority"
+    },
+    "type": {
+      "uk": "англомовний сайт про мобільні технології та споживчу електроніку",
+      "en": "English-language site about mobile technology and consumer electronics"
+    },
+    "summary": {
+      "uk": "Технологічний сайт, заснований 2007 року; входить до Authority Media.",
+      "en": "Technology site founded in 2007, part of Authority Media."
+    }
+  },
+  {
+    "slug": "anp",
+    "tag": "ANP",
+    "aliases": [
+      "Algemeen Nederlands Persbureau"
+    ],
+    "group": "intl",
+    "kind": "agency",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "ANP",
+      "en": "ANP"
+    },
+    "type": {
+      "uk": "нідерландська інформаційна агенція",
+      "en": "Dutch news agency"
+    },
+    "summary": {
+      "uk": "Найбільша інформаційна агенція Нідерландів, заснована 1934 року.",
+      "en": "The largest news agency in the Netherlands, founded in 1934."
+    }
+  },
+  {
+    "slug": "anthropic",
+    "tag": "Anthropic",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Anthropic",
+      "en": "Anthropic"
+    },
+    "type": {
+      "uk": "американська компанія-розробник штучного інтелекту",
+      "en": "US artificial intelligence company"
+    },
+    "summary": {
+      "uk": "Американська компанія, розробник ШІ-моделі Claude.",
+      "en": "US company that develops the Claude AI model."
     }
   },
   {
@@ -2240,11 +3080,32 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "carexpert",
+    "tag": "CarExpert",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Австралія",
+    "name": {
+      "uk": "CarExpert",
+      "en": "CarExpert"
+    },
+    "type": {
+      "uk": "австралійський автомобільний сайт",
+      "en": "Australian automotive website"
+    },
+    "summary": {
+      "uk": "Австралійський сайт оглядів і новин про авто, що допомагає купувати нові машини.",
+      "en": "Australian car reviews and news site that also helps buyers purchase new cars."
+    }
+  },
+  {
     "slug": "cbs-news",
     "tag": "CBS News",
     "aliases": [
       "CBS",
-      "Сі-Бі-Ес"
+      "Сі-Бі-Ес",
+      "CBS Mornings"
     ],
     "group": "intl",
     "kind": "tv",
@@ -2327,6 +3188,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Французький діловий тижневик; за даними AFP, входить до медійного підрозділу LVMH.",
       "en": "French business weekly; according to AFP, part of LVMH's media division."
+    }
+  },
+  {
+    "slug": "checkfirst",
+    "tag": "CheckFirst",
+    "aliases": [
+      "Check First"
+    ],
+    "group": "intl",
+    "kind": "investigative",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "CheckFirst",
+      "en": "CheckFirst"
+    },
+    "type": {
+      "uk": "фінська компанія, що досліджує онлайн-дезінформацію",
+      "en": "Finnish company researching online disinformation"
+    },
+    "summary": {
+      "uk": "Фінська компанія, що досліджує російські інформаційні операції, зокрема мережу «Правда» й операцію Overload.",
+      "en": "Finnish company researching Russian information operations, including the Pravda network and Operation Overload."
     }
   },
   {
@@ -2545,13 +3428,14 @@ export const BRANDS = [
       "en": "Crimea Chronicle"
     },
     "type": {
-      "uk": "багатомовний онлайн-медіа про Крим",
+      "uk": "багатомовне онлайн-медіа про Крим",
       "en": "multilingual online outlet about Crimea"
     },
     "summary": {
       "uk": "Багатомовний сайт новин та історії окупованого Криму.",
       "en": "Multilingual news and history website about occupied Crimea."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/crimea-chronicle.png"
   },
   {
     "slug": "ctk",
@@ -2596,6 +3480,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "cybernews",
+    "tag": "Cybernews",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Литва",
+    "name": {
+      "uk": "Cybernews",
+      "en": "Cybernews"
+    },
+    "type": {
+      "uk": "литовське англомовне онлайн-видання про кібербезпеку й технології",
+      "en": "Lithuanian English-language cybersecurity and technology outlet"
+    },
+    "summary": {
+      "uk": "Видання про кібербезпеку з Вільнюса з власною дослідницькою командою; входить до медіагрупи Mediatech.",
+      "en": "Vilnius-based cybersecurity outlet with its own research team, part of the Mediatech media group."
+    }
+  },
+  {
     "slug": "daily-mail",
     "tag": "Daily Mail",
     "aliases": [
@@ -2618,6 +3522,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "de-volkskrant",
+    "tag": "de Volkskrant",
+    "aliases": [
+      "Volkskrant",
+      "De Volkskrant"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "de Volkskrant",
+      "en": "de Volkskrant"
+    },
+    "type": {
+      "uk": "нідерландська щоденна газета",
+      "en": "Dutch daily newspaper"
+    },
+    "summary": {
+      "uk": "Нідерландська щоденна ранкова газета, заснована 1919 року.",
+      "en": "Dutch daily morning newspaper founded in 1919."
+    }
+  },
+  {
     "slug": "deadline",
     "tag": "Deadline",
     "aliases": [
@@ -2637,6 +3564,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське видання про бізнес Голлівуду, засноване 2006 року; належить Penske Media.",
       "en": "US Hollywood business news site founded in 2006 and owned by Penske Media."
+    }
+  },
+  {
+    "slug": "decrypt",
+    "tag": "Decrypt",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Decrypt",
+      "en": "Decrypt"
+    },
+    "type": {
+      "uk": "американське онлайн-видання про криптовалюти, Web3 і ШІ",
+      "en": "US online publication about crypto, Web3 and AI"
+    },
+    "summary": {
+      "uk": "Видання про криптовалюти й ШІ, засноване 2018 року в межах інкубатора ConsenSys Mesh.",
+      "en": "Crypto and AI news site founded in 2018 within the ConsenSys Mesh incubator."
     }
   },
   {
@@ -2745,6 +3692,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dii-ukraine",
+    "tag": "DII-Ukraine",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "DII-Ukraine",
+      "en": "DII-Ukraine"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Громадська організація, що видає «Новини Донбасу», проводить Донбас Медіа Форум і об'єднує незалежні регіональні медіа в мережу.",
+      "en": "NGO that publishes Novyny Donbasu, runs the Donbas Media Forum and unites independent regional media in a network."
+    }
+  },
+  {
     "slug": "dispatch",
     "tag": "Dispatch",
     "aliases": [],
@@ -2804,6 +3771,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Найбільша інформаційна агенція Німеччини, заснована 1949 року; належить німецьким медіакомпаніям.",
       "en": "Germany's largest news agency, founded in 1949 and owned by German media companies."
+    }
+  },
+  {
+    "slug": "dutchnews",
+    "tag": "DutchNews",
+    "aliases": [
+      "DutchNews.nl"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "DutchNews",
+      "en": "DutchNews"
+    },
+    "type": {
+      "uk": "англомовне онлайн-медіа про Нідерланди",
+      "en": "English-language online outlet about the Netherlands"
+    },
+    "summary": {
+      "uk": "Англомовний сайт новин про Нідерланди для іноземців, які не читають нідерландською; працює з 2006 року.",
+      "en": "English-language news site about the Netherlands for readers who do not speak Dutch, running since 2006."
     }
   },
   {
@@ -2924,6 +3913,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Загальноєвропейський новинний телеканал, заснований 1993 року; мовить багатьма мовами.",
       "en": "Pan-European multilingual news channel founded in 1993."
+    }
+  },
+  {
+    "slug": "europe-1",
+    "tag": "Europe 1",
+    "aliases": [
+      "Європа 1"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Франція",
+    "name": {
+      "uk": "Europe 1",
+      "en": "Europe 1"
+    },
+    "type": {
+      "uk": "французька приватна радіостанція",
+      "en": "French private radio station"
+    },
+    "summary": {
+      "uk": "Французька приватна загальнонаціональна радіостанція групи Lagardère, яку контролює мільярдер Венсан Болоре.",
+      "en": "French private national radio station of the Lagardère group, controlled by billionaire Vincent Bolloré."
     }
   },
   {
@@ -3318,6 +4329,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "futurism",
+    "tag": "Futurism",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Futurism",
+      "en": "Futurism"
+    },
+    "type": {
+      "uk": "американський сайт новин науки й технологій",
+      "en": "US science and technology news website"
+    },
+    "summary": {
+      "uk": "Сайт про технології й науку з Нью-Йорка, заснований 2017 року; належить Recurrent Ventures.",
+      "en": "New York-based science and technology site founded in 2017, owned by Recurrent Ventures."
+    }
+  },
+  {
     "slug": "gazeta-ua",
     "tag": "Gazeta.ua",
     "aliases": [],
@@ -3544,6 +4575,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "iab-tech-lab",
+    "tag": "IAB Tech Lab",
+    "aliases": [
+      "IAB Technology Laboratory"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "IAB Tech Lab",
+      "en": "IAB Tech Lab"
+    },
+    "type": {
+      "uk": "некомерційний консорціум, що розробляє технічні стандарти цифрової реклами",
+      "en": "non-profit consortium developing digital advertising technical standards"
+    },
+    "summary": {
+      "uk": "Некомерційний консорціум, який з 2014 року розробляє технічні стандарти для цифрової реклами, зокрема OpenRTB, ads.txt і VAST.",
+      "en": "Non-profit consortium that has developed technical standards for digital advertising since 2014, including OpenRTB, ads.txt and VAST."
+    }
+  },
+  {
     "slug": "il-messaggero",
     "tag": "Il Messaggero",
     "aliases": [],
@@ -3561,6 +4614,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Римська щоденна газета, заснована 1878 року.",
       "en": "Rome daily newspaper founded in 1878."
+    }
+  },
+  {
+    "slug": "ims",
+    "tag": "IMS (International Media Support)",
+    "aliases": [
+      "IMS"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Данія",
+    "name": {
+      "uk": "IMS (International Media Support)",
+      "en": "International Media Support (IMS)"
+    },
+    "type": {
+      "uk": "данська організація підтримки медіа",
+      "en": "Danish media development organisation"
+    },
+    "summary": {
+      "uk": "Данська організація підтримки медіа з офісом у Києві; проводить конкурси грантів для медіа суспільного інтересу.",
+      "en": "Danish media development organisation with an office in Kyiv; runs grant calls for public-interest media."
     }
   },
   {
@@ -3601,6 +4676,72 @@ export const BRANDS = [
     "summary": {
       "uk": "Швейцарський фінансовий сайт журналіста Лукаса Гессіга, відомий публікаціями про банки Цюриха.",
       "en": "Swiss financial news site by journalist Lukas Hässig, known for reporting on Zurich banks."
+    }
+  },
+  {
+    "slug": "international-business-times",
+    "tag": "International Business Times",
+    "aliases": [
+      "IBTimes",
+      "IBTimes UK",
+      "IBT"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "International Business Times",
+      "en": "International Business Times"
+    },
+    "type": {
+      "uk": "американське онлайн-видання про бізнес і новини",
+      "en": "US online business and news publication"
+    },
+    "summary": {
+      "uk": "Онлайн-видання, засноване 2005 року; має кілька національних редакцій, зокрема британську IBTimes UK.",
+      "en": "Online publication launched in 2005 with several national editions, including IBTimes UK."
+    }
+  },
+  {
+    "slug": "internews",
+    "tag": "Internews",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Internews",
+      "en": "Internews"
+    },
+    "type": {
+      "uk": "міжнародна організація підтримки медіа",
+      "en": "international media development organisation"
+    },
+    "summary": {
+      "uk": "Міжнародна організація підтримки незалежних медіа; в Україні, зокрема, веде проєкт FAIR Media Ukraine для прифронтових редакцій.",
+      "en": "International media development organisation; in Ukraine it runs, among other things, the EU-funded FAIR Media Ukraine project for frontline newsrooms."
+    }
+  },
+  {
+    "slug": "internews-ukraine",
+    "tag": "Internews Ukraine",
+    "aliases": [
+      "Інтерньюз-Україна"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Internews Ukraine",
+      "en": "Internews Ukraine"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Українська громадська організація, що веде Український фонд медіа та суспільства для підтримки незалежних медіа.",
+      "en": "Ukrainian NGO running the Ukrainian Media and Society Fund to support independent media."
     }
   },
   {
@@ -3771,7 +4912,9 @@ export const BRANDS = [
   {
     "slug": "kordon-media",
     "tag": "Kordon.Media",
-    "aliases": [],
+    "aliases": [
+      "Кордон.Медіа"
+    ],
     "group": "ua",
     "kind": "online",
     "country": "Україна",
@@ -3786,7 +4929,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Сумське онлайн-медіа.",
       "en": "Sumy online outlet."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/kordon-media.jpg"
   },
   {
     "slug": "korkusuz",
@@ -4079,6 +5223,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "like-lb-ua",
+    "tag": "Like.LB.ua",
+    "aliases": [
+      "Like LB"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Like.LB.ua",
+      "en": "Like.LB.ua"
+    },
+    "type": {
+      "uk": "колишній портал LB.ua про знаменитостей",
+      "en": "former LB.ua celebrity portal"
+    },
+    "summary": {
+      "uk": "Портал про знаменитостей, який LB.ua запустив 2011 року разом із рухом FEMEN.",
+      "en": "Celebrity portal launched by LB.ua with the FEMEN movement in 2011."
+    }
+  },
+  {
     "slug": "linkedin",
     "tag": "LinkedIn",
     "aliases": [],
@@ -4099,6 +5265,74 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "local-media-consortium",
+    "tag": "Local Media Consortium",
+    "aliases": [
+      "LMC"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Local Media Consortium",
+      "en": "Local Media Consortium"
+    },
+    "type": {
+      "uk": "консорціум місцевих медійних компаній",
+      "en": "consortium of local media companies"
+    },
+    "summary": {
+      "uk": "Об'єднання понад 150 місцевих медійних компаній із США, Канади та Пуерто-Рико, яке укладає для них спільні цифрові партнерства.",
+      "en": "Alliance of more than 150 local media companies in the United States, Canada and Puerto Rico that negotiates joint digital partnerships for them."
+    }
+  },
+  {
+    "slug": "lsm",
+    "tag": "LSM",
+    "aliases": [
+      "Latvijas Sabiedriskais medijs",
+      "Латвійське суспільне медіа",
+      "LSM.lv"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "Латвія",
+    "name": {
+      "uk": "LSM",
+      "en": "Latvian Public Media"
+    },
+    "type": {
+      "uk": "латвійський суспільний мовник (радіо, телебачення, портал)",
+      "en": "Latvian public broadcaster (radio, television, news portal)"
+    },
+    "summary": {
+      "uk": "Суспільний мовник Латвії, утворений 1 січня 2025 року з Латвійського радіо й Латвійського телебачення; має портал новин LSM.lv.",
+      "en": "Latvia's public broadcaster, formed on 1 January 2025 from Latvian Radio and Latvian Television; runs the LSM.lv news portal."
+    }
+  },
+  {
+    "slug": "maincast",
+    "tag": "Maincast",
+    "aliases": [
+      "Maincast Sport"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Maincast",
+      "en": "Maincast"
+    },
+    "type": {
+      "uk": "українська медіакомпанія кіберспортивних і спортивних трансляцій",
+      "en": "Ukrainian esports and sports broadcasting company"
+    },
+    "summary": {
+      "uk": "Українська медіакомпанія, що виробляє й транслює кіберспортивний і спортивний контент: OTT-платформа Maincast.tv, телеканали й канали на Twitch і YouTube.",
+      "en": "Ukrainian media company producing and broadcasting esports and sports content: the Maincast.tv OTT platform, TV channels and Twitch and YouTube channels."
+    }
+  },
+  {
     "slug": "malaysiakini",
     "tag": "Malaysiakini",
     "aliases": [],
@@ -4116,6 +5350,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Одне з перших незалежних онлайн-медіа Малайзії, засноване 1999 року; існує на кошти передплатників.",
       "en": "One of Malaysia's first independent online outlets, founded in 1999 and funded by subscribers."
+    }
+  },
+  {
+    "slug": "manchester-evening-news",
+    "tag": "Manchester Evening News",
+    "aliases": [
+      "MEN"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Manchester Evening News",
+      "en": "Manchester Evening News"
+    },
+    "type": {
+      "uk": "британська регіональна газета",
+      "en": "British regional newspaper"
+    },
+    "summary": {
+      "uk": "Регіональна газета Великого Манчестера, заснована 1868 року; належить видавцеві Reach.",
+      "en": "Regional newspaper for Greater Manchester, founded in 1868; owned by the publisher Reach."
     }
   },
   {
@@ -4184,6 +5440,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "mediasapiens",
+    "tag": "MediaSapiens",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "MediaSapiens",
+      "en": "MediaSapiens"
+    },
+    "type": {
+      "uk": "видання «Детектора медіа» про медіа й комунікації",
+      "en": "Detector Media's publication on media and communications"
+    },
+    "summary": {
+      "uk": "Розділ «Детектора медіа» на ms.detector.media, що пише про медіа, соцмережі й комунікації.",
+      "en": "Detector Media's section at ms.detector.media covering media, social networks and communications."
+    }
+  },
+  {
     "slug": "medical-dialogues",
     "tag": "Medical Dialogues",
     "aliases": [],
@@ -4221,6 +5497,70 @@ export const BRANDS = [
     "summary": {
       "uk": "Онлайн-платформа трансляцій класичної музики; за даними AFP, належить LVMH.",
       "en": "Online streaming platform for classical music; according to AFP, owned by LVMH."
+    }
+  },
+  {
+    "slug": "megogo",
+    "tag": "MEGOGO",
+    "aliases": [
+      "Megogo"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "MEGOGO",
+      "en": "MEGOGO"
+    },
+    "type": {
+      "uk": "український стримінговий сервіс",
+      "en": "Ukrainian streaming service"
+    },
+    "summary": {
+      "uk": "Український медіасервіс із фільмами, серіалами, телеканалами й спортивними трансляціями. Заснований у Києві 2011 року.",
+      "en": "Ukrainian media service with films, series, TV channels and sports broadcasts. Founded in Kyiv in 2011."
+    }
+  },
+  {
+    "slug": "mental-support-for-media",
+    "tag": "Mental Support for Media",
+    "aliases": [],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Mental Support for Media",
+      "en": "Mental Support for Media"
+    },
+    "type": {
+      "uk": "програма психологічної підтримки медійників",
+      "en": "psychological support programme for media workers"
+    },
+    "summary": {
+      "uk": "Програма Фундації «Суспільність» з психологічної підтримки редакцій і журналістів, які працюють із чутливими темами.",
+      "en": "Programme of the Suspilnist Foundation providing psychological support to newsrooms and journalists covering sensitive topics."
+    }
+  },
+  {
+    "slug": "meta",
+    "tag": "Meta",
+    "aliases": [
+      "Meta Platforms"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Meta",
+      "en": "Meta"
+    },
+    "type": {
+      "uk": "американська технологічна компанія",
+      "en": "US technology company"
+    },
+    "summary": {
+      "uk": "Американська технологічна компанія, власниця Facebook, Instagram, WhatsApp і Threads.",
+      "en": "US technology company that owns Facebook, Instagram, WhatsApp and Threads."
     }
   },
   {
@@ -4460,12 +5800,12 @@ export const BRANDS = [
       "en": "NGL.media"
     },
     "type": {
-      "uk": "львівське розслідувальне медіа",
-      "en": "Lviv investigative outlet"
+      "uk": "українське розслідувальне медіа",
+      "en": "Ukrainian investigative outlet"
     },
     "summary": {
-      "uk": "Львівське медіа, яке видає громадська організація «Львівська група».",
-      "en": "Lviv outlet published by the NGO Lviv Group."
+      "uk": "Незалежний антикорупційний центр: українське розслідувальне медіа, яке видає громадська організація «Львівська група».",
+      "en": "Independent anti-corruption centre: a Ukrainian investigative outlet published by the NGO Lviv Group."
     }
   },
   {
@@ -4489,6 +5829,46 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "nieman-reports",
+    "tag": "Nieman Reports",
+    "aliases": [],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "Nieman Reports",
+      "en": "Nieman Reports"
+    },
+    "type": {
+      "uk": "американський журнал про журналістику",
+      "en": "US magazine about journalism"
+    },
+    "summary": {
+      "uk": "Сайт і щоквартальний друкований журнал Фонду Німана про головні виклики сучасної журналістики.",
+      "en": "The Nieman Foundation's website and quarterly print magazine on the key challenges of contemporary journalism."
+    }
+  },
+  {
+    "slug": "nieman-storyboard",
+    "tag": "Nieman Storyboard",
+    "aliases": [],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "Nieman Storyboard",
+      "en": "Nieman Storyboard"
+    },
+    "type": {
+      "uk": "американське видання про наративну журналістику",
+      "en": "US publication on narrative journalism"
+    },
+    "summary": {
+      "uk": "Видання Фонду Німана при Гарвардському університеті про наративну журналістику й нонфікшн.",
+      "en": "The Harvard Nieman Foundation's publication on narrative journalism and nonfiction storytelling."
+    }
+  },
+  {
     "slug": "nikcenter",
     "tag": "NikCenter",
     "aliases": [],
@@ -4506,6 +5886,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Миколаївське онлайн-медіа.",
       "en": "Mykolaiv online outlet."
+    }
+  },
+  {
+    "slug": "nos",
+    "tag": "NOS",
+    "aliases": [
+      "Nederlandse Omroep Stichting"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "NOS",
+      "en": "NOS"
+    },
+    "type": {
+      "uk": "нідерландський суспільний мовник (новини й спорт)",
+      "en": "Dutch public broadcaster for news and sport"
+    },
+    "summary": {
+      "uk": "Нідерландський суспільний мовник, який готує новини й спортивні програми для суспільного телебачення й радіо.",
+      "en": "Dutch public broadcaster producing news and sports programming for public television and radio."
     }
   },
   {
@@ -4707,6 +6109,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "openai",
+    "tag": "OpenAI",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "OpenAI",
+      "en": "OpenAI"
+    },
+    "type": {
+      "uk": "американська компанія-розробник штучного інтелекту",
+      "en": "US artificial intelligence company"
+    },
+    "summary": {
+      "uk": "Американська компанія, розробник чатбота ChatGPT.",
+      "en": "US company that develops the ChatGPT chatbot."
+    }
+  },
+  {
     "slug": "paris-match",
     "tag": "Paris Match",
     "aliases": [],
@@ -4744,6 +6166,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Гіперлокальне медіа про Печерський район Києва зі спільнотою Pechera Club.",
       "en": "Hyperlocal outlet about Kyiv's Pechersk district with the Pechera Club community."
+    }
+  },
+  {
+    "slug": "pen-ukraine",
+    "tag": "PEN Ukraine",
+    "aliases": [
+      "Український ПЕН"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "PEN Ukraine",
+      "en": "PEN Ukraine"
+    },
+    "type": {
+      "uk": "українська правозахисна організація письменників і журналістів",
+      "en": "Ukrainian writers' and journalists' association"
+    },
+    "summary": {
+      "uk": "Українська організація, що об'єднує письменників, журналістів, перекладачів і видавців та захищає свободу слова.",
+      "en": "Ukrainian association of writers, journalists, translators and publishers defending freedom of expression."
     }
   },
   {
@@ -4910,7 +6354,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Незалежна громадська організація з Женеви, яку заснували журналісти. Стежить за безпекою медійників у небезпечних регіонах і рахує загиблих.",
       "en": "Independent Geneva-based NGO founded by journalists. It monitors the safety of media workers in dangerous areas and counts those killed."
-    }
+    },
+    "logo": "https://promedia.report/assets/partners/pec.png?v=2"
   },
   {
     "slug": "press-gazette",
@@ -4931,6 +6376,29 @@ export const BRANDS = [
       "uk": "Британське галузеве видання про журналістику й медіабізнес, що виходить з 1965 року.",
       "en": "UK trade publication about journalism and the news business, published since 1965."
     }
+  },
+  {
+    "slug": "promedia",
+    "tag": "ProMedia",
+    "aliases": [
+      "ПроМедіа"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "ProMedia",
+      "en": "ProMedia"
+    },
+    "type": {
+      "uk": "українська медійна громадська організація",
+      "en": "Ukrainian media NGO"
+    },
+    "summary": {
+      "uk": "Громадська організація «ПроМедіа», яка видає цей сайт і підтримує незалежні медіа.",
+      "en": "Ukrainian NGO ProMedia, publisher of this site, supporting independent media."
+    },
+    "logo": "https://brands.promedia.report/logos/promedia.svg"
   },
   {
     "slug": "public-policy",
@@ -5100,6 +6568,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "reset-tech",
+    "tag": "Reset Tech",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "Reset Tech",
+      "en": "Reset Tech"
+    },
+    "type": {
+      "uk": "організація, що досліджує дезінформацію на онлайн-платформах",
+      "en": "organisation researching disinformation on online platforms"
+    },
+    "summary": {
+      "uk": "Досліджує прокремлівські мережі на платформах, зокрема операцію Doppelganger у X.",
+      "en": "Researches pro-Kremlin networks on platforms, including the Doppelganger operation on X."
+    }
+  },
+  {
     "slug": "reuters",
     "tag": "Reuters",
     "aliases": [],
@@ -5146,7 +6634,8 @@ export const BRANDS = [
     "tag": "RT",
     "aliases": [
       "Russia Today",
-      "Раша Тудей"
+      "Раша Тудей",
+      "RT France"
     ],
     "group": "intl",
     "kind": "tv",
@@ -5182,6 +6671,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Новинне медіа, яке 2022 року заснували колишній медіаоглядач The New York Times Бен Сміт і колишній CEO Bloomberg Media Джастін Сміт.",
       "en": "News outlet launched in 2022 by former New York Times media columnist Ben Smith and former Bloomberg Media CEO Justin Smith."
+    }
+  },
+  {
+    "slug": "setanta-sports",
+    "tag": "Setanta Sports",
+    "aliases": [
+      "Сетанта"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Грузія",
+    "name": {
+      "uk": "Setanta Sports",
+      "en": "Setanta Sports"
+    },
+    "type": {
+      "uk": "спортивний телемовник і стримінговий сервіс",
+      "en": "sports broadcaster and streaming service"
+    },
+    "summary": {
+      "uk": "Спортивний мовник, заснований в Ірландії й нині підконтрольний грузинській Adjara Group. В Україні працював з 2019 року до 31 грудня 2026 року.",
+      "en": "Sports broadcaster founded in Ireland and now controlled by Georgia's Adjara Group. Operated in Ukraine from 2019 until 31 December 2026."
     }
   },
   {
@@ -5447,6 +6958,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "technews-tw",
+    "tag": "TechNews (科技新報)",
+    "aliases": [
+      "TechNews",
+      "科技新報"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Тайвань",
+    "name": {
+      "uk": "TechNews (科技新報)",
+      "en": "TechNews (Taiwan)"
+    },
+    "type": {
+      "uk": "тайванське онлайн-видання про технології",
+      "en": "Taiwanese technology news website"
+    },
+    "summary": {
+      "uk": "Тайванське видання про технології, напівпровідники й енергетику, засноване 2013 року.",
+      "en": "Taiwanese outlet covering technology, semiconductors and energy, founded in 2013."
+    }
+  },
+  {
     "slug": "techpowerup",
     "tag": "TechPowerUp",
     "aliases": [],
@@ -5464,6 +6998,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Технологічне видання про комп'ютерне залізо й ігри, відоме базою даних відеокарт і утилітою GPU-Z.",
       "en": "Tech site about PC hardware and games, known for its GPU database and the GPU-Z utility."
+    }
+  },
+  {
+    "slug": "techradar",
+    "tag": "TechRadar",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "TechRadar",
+      "en": "TechRadar"
+    },
+    "type": {
+      "uk": "британське онлайн-видання про технології",
+      "en": "British technology news and reviews website"
+    },
+    "summary": {
+      "uk": "Технологічне видання британської Future plc, засноване 2008 року; має редакції у Великій Британії, США й Австралії.",
+      "en": "Technology publication owned by Britain's Future plc, launched in 2008, with teams in the UK, US and Australia."
     }
   },
   {
@@ -5650,6 +7204,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Британський тижневик про економіку й політику, що виходить з 1843 року; статті традиційно не підписують.",
       "en": "British weekly on economics and politics published since 1843, with traditionally unsigned articles."
+    }
+  },
+  {
+    "slug": "the-european-correspondent",
+    "tag": "The European Correspondent",
+    "aliases": [
+      "European Correspondent"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Бельгія",
+    "name": {
+      "uk": "The European Correspondent",
+      "en": "The European Correspondent"
+    },
+    "type": {
+      "uk": "некомерційне медіа, що створює журналістику для європейців",
+      "en": "not-for-profit media organisation creating journalism for Europeans"
+    },
+    "summary": {
+      "uk": "Щоденна розсилка про Європу з 2022 року; виходить кількома мовами, зокрема українською.",
+      "en": "Daily newsletter about Europe since 2022, published in several languages including Ukrainian."
     }
   },
   {
@@ -5985,6 +7561,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "the-verge",
+    "tag": "The Verge",
+    "aliases": [
+      "Verge"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "The Verge",
+      "en": "The Verge"
+    },
+    "type": {
+      "uk": "американське онлайн-видання про технології",
+      "en": "US technology news website"
+    },
+    "summary": {
+      "uk": "Технологічне видання з Нью-Йорка, засноване 2011 року; пише про ґаджети, науку, культуру й ШІ.",
+      "en": "New York-based technology publication launched in 2011, covering gadgets, science, culture and AI."
+    }
+  },
+  {
     "slug": "the-wall-street-journal",
     "tag": "The Wall Street Journal",
     "aliases": [
@@ -6086,6 +7684,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Американське онлайн-видання про Голлівуд і медіабізнес, яке 2009 року заснувала Шерон Ваксман.",
       "en": "US digital outlet covering Hollywood and the media business, founded by Sharon Waxman in 2009."
+    }
+  },
+  {
+    "slug": "tmz",
+    "tag": "TMZ",
+    "aliases": [
+      "TMZ DC"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "TMZ",
+      "en": "TMZ"
+    },
+    "type": {
+      "uk": "американський таблоїд про знаменитостей",
+      "en": "American celebrity tabloid"
+    },
+    "summary": {
+      "uk": "Американський сайт і телепрограма новин про знаменитостей, з 2026 року має бюро у Вашингтоні.",
+      "en": "American celebrity news website and TV show; since 2026 it has a Washington bureau."
     }
   },
   {
@@ -6236,6 +7856,29 @@ export const BRANDS = [
       "uk": "Український медіапроєкт, що з 2016 року досліджує й розповідає світові про Україну.",
       "en": "Ukrainian media project exploring Ukraine and telling the world about it since 2016."
     }
+  },
+  {
+    "slug": "ukrainalaiset",
+    "tag": "Ukrainalaiset",
+    "aliases": [
+      "Ukrainalaiset.fi"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "Ukrainalaiset",
+      "en": "Ukrainalaiset"
+    },
+    "type": {
+      "uk": "українське медіа про Фінляндію",
+      "en": "Ukrainian-language online outlet about Finland"
+    },
+    "summary": {
+      "uk": "Українське медіа про Фінляндію для українців у Фінляндії, Україні та інших країнах; запущене наприкінці жовтня 2026 року.",
+      "en": "Ukrainian-language outlet about Finland for Ukrainians in Finland, Ukraine and elsewhere, launched in late October 2026."
+    },
+    "logo": "https://brands.promedia.report/logos/ukrainalaiset.png"
   },
   {
     "slug": "ukraineworld",

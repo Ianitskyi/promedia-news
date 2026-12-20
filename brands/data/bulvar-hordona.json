@@ -1,0 +1,47 @@
+{
+  "slug": "bulvar-hordona",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Бульвар Гордона",
+    "en": "Bulvar Gordona"
+  },
+  "sort": {
+    "uk": "Бульвар Гордона",
+    "en": "Bulvar Gordona"
+  },
+  "type": {
+    "uk": "газета Дмитра Гордона",
+    "en": "Dmytro Gordon's newspaper"
+  },
+  "summary": {
+    "uk": "Газета Дмитра Гордона, яку Telegraf називає першою таблоїдною газетою України; тепер виходить в електронному вигляді.",
+    "en": "Dmytro Gordon's newspaper, described by Telegraf as Ukraine's first tabloid newspaper; now published electronically."
+  },
+  "bio": {
+    "uk": "«Бульвар Гордона» — газета журналіста Дмитра Гордона, яку видання Telegraf називає першою таблоїдною газетою України. Тепер виходить в електронному вигляді."
+  },
+  "sources": [
+    {
+      "title": "Telegraf: Перша таблоїдна газета України: яким був колись «Бульвар Гордона», 21.09.2025",
+      "url": "https://news.telegraf.com.ua/ukr/obshhestvo/2025-09-21/5921276-pervaya-tabloidnaya-gazeta-ukrainy-kakim-byl-kogda-to-bulvar-gordona-foto"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "atlas": [
+    "atlas-368b3318bdf237"
+  ],
+  "updated": "2026-12-18",
+  "match": [
+    "«Бульвар Гордона»",
+    "«Бульвару Гордона»",
+    "Бульвар Гордона"
+  ],
+  "aliases": [
+    "Бульвар"
+  ]
+}

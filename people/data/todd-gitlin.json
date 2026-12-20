@@ -55,6 +55,14 @@
     "url": "https://sociology.columbia.edu/node/1136",
     "quote": "In Memoriam: Todd Gitlin, 1943-2022"
   },
-  "updated": "2026-12-12",
-  "aliases": []
+  "updated": "2026-12-16",
+  "aliases": [],
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Todd_Gitlin_by_David_Shankbone_crop.jpg",
+    "author": "David Shankbone",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Todd_Gitlin_by_David_Shankbone_crop.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

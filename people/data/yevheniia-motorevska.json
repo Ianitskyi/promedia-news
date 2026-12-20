@@ -37,7 +37,13 @@
       "головна редакторка «Громадського» (2021–2023)"
     ]
   ],
-  "photo": {},
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-yevheniia-motorevska.jpg",
+    "author": "",
+    "license": "фото надіслав Андрій Яніцький для досьє",
+    "sourceUrl": "",
+    "sourceName": "Facebook (надіслано редакції ProMedia)"
+  },
   "sources": [
     {
       "title": "The Kyiv Independent: Yevheniia Motorevska",
@@ -60,6 +66,10 @@
       "url": "https://news.promedia.report/article/mediaden-premii-gongadze-v-mykolaievi"
     }
   ],
-  "updated": "2026-11-21",
-  "kind": "journalist"
+  "updated": "2026-12-16",
+  "kind": "journalist",
+  "nameEvidence": {
+    "url": "https://gijn.org/ua/istorii/rozsliduvati-j-viziti-ak-molodi-ukrainski-zurnalisti-pracuvali-pid-cas-najsuvorisoi-voennoi-zimi/",
+    "quote": "каже Євгенія Моторевська, очільниця відділу розслідувань воєнних злочинів у виданні The Kyiv Independent"
+  }
 }

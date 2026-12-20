@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://eldiariony.com/?p=1798313",
+    "quote": "A su llegada al cargo de Directora de la Unesco, la ex ministra francesa de Cultura Audrey Azoulay aplicó una política de “tolerancia cero” con estos casos y destituyó a La Rue antes de publicarse las conclusiones de la investigación."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Didier_Plowy_-_Audrey_Azoulay_%28cropped%29.jpg",
+    "author": "MCC / Didier Plowy",
+    "license": "CC BY-SA 3.0 fr",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/fr/deed.en",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Didier_Plowy_-_Audrey_Azoulay_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

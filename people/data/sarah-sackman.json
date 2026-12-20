@@ -42,7 +42,13 @@
     ],
     "check": [
       "Sarah Sackman"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Official_portrait_of_Sarah_Sackman_MP_crop_2.jpg/500px-Official_portrait_of_Sarah_Sackman_MP_crop_2.jpg",
+    "author": "©House of Commons",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Official_portrait_of_Sarah_Sackman_MP_crop_2.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -54,5 +60,9 @@
       "url": "https://news.promedia.report/article/uriad-brytanii-pidtrymav-zakonoproiekt-proty-slapp-pozoviv"
     }
   ],
-  "updated": "2026-11-28"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Sarah_Sackman",
+    "quote": "Sarah Rebecca Sackman  (born October, 1984), is a British Labour politician and barrister."
+  },
+  "updated": "2026-12-16"
 }

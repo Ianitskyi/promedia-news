@@ -1,0 +1,45 @@
+{
+  "slug": "reset-tech",
+  "group": "intl",
+  "country": "—",
+  "kind": "ngo",
+  "name": {
+    "uk": "Reset Tech",
+    "en": "Reset Tech"
+  },
+  "sort": {
+    "uk": "Reset Tech",
+    "en": "Reset Tech"
+  },
+  "match": [
+    "Reset Tech",
+    "reset.tech"
+  ],
+  "type": {
+    "uk": "організація, що досліджує дезінформацію на онлайн-платформах",
+    "en": "organisation researching disinformation on online platforms"
+  },
+  "summary": {
+    "uk": "Досліджує прокремлівські мережі на платформах, зокрема операцію Doppelganger у X.",
+    "en": "Researches pro-Kremlin networks on platforms, including the Doppelganger operation on X."
+  },
+  "bio": {
+    "uk": "Reset Tech — організація, що досліджує дезінформацію на онлайн-платформах. Її звіт «Verified Disinformation» описує мережу неавтентичних акаунтів у X, яку автори віднесли до російської операції Doppelganger. Разом із CheckFirst Reset Tech опублікувала серію звітів про прокремлівську операцію Overload.\n\nЗа звітом «Інтерньюз-Україна» (2026), CheckFirst і Reset Tech пов'язали телеграм-канал «Украина без вариантов» з мережею прокремлівських інформаційних маніпуляцій."
+  },
+  "website": "https://reset.tech",
+  "sources": [
+    {
+      "title": "Reset Tech: Verified Disinformation — How X Profits From the Rise of a Pro-Kremlin Network",
+      "url": "https://reset.tech/resources/verified-disinformation-research-report"
+    },
+    {
+      "title": "CheckFirst: Operation Overload",
+      "url": "https://checkfirst.network/?p=3021"
+    },
+    {
+      "title": "«Інтерньюз-Україна»: «За лаштунками українського сегменту Telegram» (2026)",
+      "url": "https://internews.ua/opportunity/telegram-research-2026"
+    }
+  ],
+  "updated": "2026-12-18"
+}

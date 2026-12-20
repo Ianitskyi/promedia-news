@@ -87,6 +87,31 @@
       off: "Analyse deaktivieren",
       more: "Mehr erfahren",
       offDone: "Die Analyse ist auf allen ProMedia-Websites deaktiviert."
+    },
+    // Польська, французька, японська (19.12.2026): досі показувався український банер.
+    pl: {
+      label: "Informacja o analityce",
+      body: "Korzystamy z Google Analytics, aby rozumieć, które materiały są przydatne dla czytelników. Możesz wyłączyć analitykę na wszystkich stronach ProMedia.",
+      ok: "OK",
+      off: "Wyłącz analitykę",
+      more: "Więcej",
+      offDone: "Analityka jest wyłączona na wszystkich stronach ProMedia."
+    },
+    fr: {
+      label: "Information sur l’analyse d’audience",
+      body: "Nous utilisons Google Analytics pour comprendre quels contenus sont utiles aux lecteurs. Vous pouvez désactiver l’analyse sur tous les sites de ProMedia.",
+      ok: "OK",
+      off: "Désactiver l’analyse",
+      more: "En savoir plus",
+      offDone: "L’analyse est désactivée sur tous les sites de ProMedia."
+    },
+    ja: {
+      label: "アクセス解析について",
+      body: "読者にとって役立つ記事を把握するため、Google Analyticsを使用しています。ProMediaのすべてのサイトでアクセス解析をオフにできます。",
+      ok: "OK",
+      off: "アクセス解析をオフにする",
+      more: "詳しく",
+      offDone: "ProMediaのすべてのサイトでアクセス解析をオフにしました。"
     }
   };
 
@@ -111,8 +136,11 @@
 
   function contentLanguage(pathname, htmlLang) {
     var first = String(pathname || "/").split("/").filter(Boolean)[0];
-    if (first === "en" || first === "crh" || first === "de") return first;
+    if (first === "en" || first === "crh" || first === "de" || first === "pl" || first === "fr" || first === "ja") return first;
     var lang = String(htmlLang || "").toLowerCase();
+    if (lang.indexOf("pl") === 0) return "pl";
+    if (lang.indexOf("fr") === 0) return "fr";
+    if (lang.indexOf("ja") === 0) return "ja";
     if (lang.indexOf("crh") === 0) return "crh";
     if (lang.indexOf("de") === 0) return "de";
     if (lang.indexOf("en") === 0) return "en";
@@ -122,7 +150,7 @@
   function contentType(section, pathname, hints) {
     hints = hints || {};
     if (hints.declared && CONTENT_TYPES.indexOf(hints.declared) !== -1) return hints.declared;
-    var path = String(pathname || "/").replace(/^\/(en|crh|de)(?=\/|$)/, "") || "/";
+    var path = String(pathname || "/").replace(/^\/(en|crh|de|pl|fr|ja)(?=\/|$)/, "") || "/";
     if (section === "news" && /^\/article\//.test(path)) return "article";
     if (section === "projects" && /^\/project\//.test(path)) return "project";
     if (section === "main" && /^\/projects\/(?!category\/)[^/]+/.test(path)) return "project";
@@ -400,7 +428,8 @@
     box.id = "pm-analytics-notice";
     box.setAttribute("role", "region");
     box.setAttribute("aria-label", t.label);
-    var privacy = "https://" + DOMAIN + (lang === "uk" ? "" : "/" + lang) + "/privacy-policy/";
+    var privacyLang = lang === "pl" || lang === "fr" || lang === "ja" ? "en" : lang;
+    var privacy = "https://" + DOMAIN + (privacyLang === "uk" ? "" : "/" + privacyLang) + "/privacy-policy/";
     var p = doc.createElement("p");
     p.textContent = t.body + " ";
     var more = doc.createElement("a");

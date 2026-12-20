@@ -17,6 +17,7 @@
 <link rel="alternate" hreflang="de" href="https://about.promedia.report/de/">
 <link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/">
 <link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/">
+<link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://about.promedia.report/assets/og-about.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -155,6 +156,10 @@ section{padding:72px 0}
  .pubs li{flex-direction:column;gap:2px}
  .pull q{font-size:20px}
 }
+
+/* Японська (19.12.2026): переноси між словосполученнями, а не посеред слова. */
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{word-break:auto-phrase;text-wrap:balance}
+html:lang(ja) q{quotes:"「" "」"}
 </style>
 </head>
 <body>
@@ -163,7 +168,7 @@ section{padding:72px 0}
 
 <div class="top"><div class="wrap">
  <nav aria-label="Page sections">
-  <a href="#directions">What we do</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#statements">Statements</a><a href="#voices">In their words</a>
+  <a href="#directions">What we do</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#statements">Statements</a><a href="/reports/">Reports</a><a href="#voices">In their words</a>
  </nav>
 </div></div>
 
@@ -192,7 +197,7 @@ section{padding:72px 0}
 <style id="pm-home-projects-style">.pm-hp-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px}.pm-hp-card{display:flex;flex-direction:column;border:1px solid #e2e2ec;border-radius:8px;overflow:hidden;background:#fff;text-decoration:none!important;color:#0d0c5c!important;transition:border-color .15s}.pm-hp-card:hover{border-color:#0d0c5c}.pm-hp-card img{display:block;width:100%;aspect-ratio:16/10;object-fit:cover;background:#f4f1ea}.pm-hp-body{display:flex;flex-direction:column;gap:6px;padding:14px 16px 18px}.pm-hp-period{font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#6b6b93}.pm-hp-period i{font-style:normal;color:#2e8b57}.pm-hp-period i::before{content:"";display:inline-block;width:7px;height:7px;margin:0 6px 1px 0;border-radius:50%;background:#2e8b57}.pm-hp-title{font-size:17px;font-weight:700;line-height:1.3}.pm-hp-all{display:inline-block;margin-top:18px;font-size:14px;font-weight:700;color:#0d0c5c!important;text-decoration:none!important}.pm-hp-all:hover{color:#b36a00!important}@media(max-width:991px){.pm-hp-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}}@media(max-width:575px){.pm-hp-title{font-size:15px}.pm-hp-body{padding:10px 12px 14px}.pm-hp-period{font-size:11px}}</style>
 <script>(function(){var g=document.getElementById("pm-hp-grid");if(!g)return;var lang=g.dataset.lang,live=g.dataset.live,B="https://projects.promedia.report";
 function e(s){return String(s||"").replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
-function pick(p,k){var c=k.charAt(0).toUpperCase()+k.slice(1);return lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k]):lang==="crh"?(p[k+"Crh"]||p[k]):p[k]}
+function pick(p,k){var c=k.charAt(0).toUpperCase()+k.slice(1);return lang==="ja"?(p[k+"Ja"]||p[k+"En"]||p[k]):lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k]):lang==="crh"?(p[k+"Crh"]||p[k]):p[k]}
 fetch(B+"/api/projects?featured=0&limit=4").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(d){var it=(d&&d.items)||[];if(!it.length)return;
 g.innerHTML=it.slice(0,4).map(function(p){var img=p.coverImageUrl?(/^https?:/.test(p.coverImageUrl)?p.coverImageUrl:B+p.coverImageUrl):"";var per=e(pick(p,"periodLabel")||"");var st=(p.projectStatus||"")==="active";
 return '<a class="pm-hp-card" href="'+B+(lang==="uk"?"":"/"+lang)+'/project/'+encodeURIComponent(p.slug)+'">'+(img?'<img loading="lazy" src="'+e(img)+'" alt="">':'')+'<div class="pm-hp-body"><span class="pm-hp-period">'+(st?'<i>'+e(live)+'</i>'+(per?' · '+per:''):per)+'</span><span class="pm-hp-title">'+e(pick(p,"title"))+'</span></div></a>'}).join("")}).catch(function(){})})();</script>
@@ -209,10 +214,10 @@ return '<a class="pm-hp-card" href="'+B+(lang==="uk"?"":"/"+lang)+'/project/'+en
 </div></section>
 
 <script>(function(){var tl=document.getElementById("pm-tl");if(!tl||!window.fetch)return;var B="https://projects.promedia.report",lang=tl.dataset.lang||"uk",pre=lang==="uk"?"":"/"+lang;
-function pick(p,k){return lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k]):lang==="crh"?(p[k+"Crh"]||p[k]):p[k]}
+function pick(p,k){return lang==="ja"?(p[k+"Ja"]||p[k+"En"]||p[k]):lang==="fr"?(p[k+"Fr"]||p[k+"En"]||p[k]):lang==="pl"?(p[k+"Pl"]||p[k+"En"]||p[k]):lang==="de"?(p[k+"De"]||p[k+"En"]||p[k]):lang==="en"?(p[k+"En"]||p[k]):lang==="crh"?(p[k+"Crh"]||p[k]):p[k]}
 function e(s){return String(s||"").replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
 function d(iso){var p=String(iso).split("-");return p[2]+"."+p[1]+"."+p[0]}
-fetch(B+"/api/projects?featured=0&limit=100").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(data){var it=((data&&data.items)||[]).filter(function(p){return /^\d{4}-\d{2}-\d{2}$/.test(p.startDate||"")});if(!it.length)return;
+fetch(B+"/api/projects?featured=0&limit=100").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(data){var it=((data&&data.items)||[]).filter(function(p){return p.isKey&&/^\d{4}-\d{2}-\d{2}$/.test(p.startDate||"")});if(!it.length)return;
 var rows=[].slice.call(tl.querySelectorAll("li[data-date]"));
 it.forEach(function(p){var li=document.createElement("li"),url=B+pre+"/project/"+encodeURIComponent(p.slug),live=p.projectStatus==="active"?'<span class="tl-live">'+e(tl.dataset.live)+'</span>':"";li.setAttribute("data-date",p.startDate);
 if(p.isKey){li.className="imp";li.innerHTML='<time>'+d(p.startDate)+'</time><div><h3><a href="'+e(url)+'">'+e(pick(p,"title"))+'</a>'+live+'</h3>'+(pick(p,"excerpt")?'<p>'+e(pick(p,"excerpt"))+'</p>':'')+'</div>'}
@@ -234,6 +239,7 @@ rows.sort(function(a,b){return a.getAttribute("data-date")<b.getAttribute("data-
 <section id="statements"><div class="wrap">
  <h2 class="eyebrow">Statements</h2>
  <ul class="pubs">
+  <li><time>11.12.2026</time><a href="https://news.promedia.report/en/article/promedia-pidtrymuie-vidnovlennia-vidkrytykh-danykh-shesty-oblastei">ProMedia NGO supports restoring access to open data from six regions<span>Statement by the NGO ProMedia</span></a></li>
   <li><time>10.10.2026</time><a href="https://news.promedia.report/en/article/promedia-zaklykaie-rozsliduvaty-zatrymannia-mykhaila-tkacha-i-iaroslava-bondaren">ProMedia NGO calls to investigate the detention of Mykhailo Tkach and Yaroslav Bondarenko<span>Statement by the NGO ProMedia</span></a></li>
   <li><time>25.07.2026</time><a href="https://news.promedia.report/en/article/promedia-calls-to-allocate-uah-39-billion-to-suspilne-2027">ProMedia NGO urges government and parliament to allocate UAH 3.9 billion for Suspilne in the 2027 budget<span>ProMedia NGO's appeal to the government and parliament</span></a></li>
  </ul>
@@ -263,8 +269,10 @@ document.querySelectorAll('ul.pubs').forEach(function(ul){
  var n=ul.children.length;if(n<=5)return;
  ul.classList.add('is-collapsed');
  var b=document.createElement('button');b.type='button';b.className='pubs-more';
- b.textContent='Розгорнути ('+(n-5)+')';
- b.onclick=function(){var c=ul.classList.toggle('is-collapsed');b.textContent=c?'Розгорнути ('+(n-5)+')':'Згорнути';};
+ // Підпис мовою сторінки (19.12.2026: досі в усіх мовних версіях був український).
+ var L={uk:['Розгорнути','Згорнути'],en:['Show more','Show less'],crh:['Daa köster','Ğızla'],de:['Mehr anzeigen','Weniger anzeigen'],pl:['Pokaż więcej','Pokaż mniej'],fr:['Afficher plus','Afficher moins'],ja:['もっと見る','閉じる']}[(document.documentElement.lang||'uk').slice(0,3).replace(/-.*$/,'')]||['Розгорнути','Згорнути'];
+ b.textContent=L[0]+' ('+(n-5)+')';
+ b.onclick=function(){var c=ul.classList.toggle('is-collapsed');b.textContent=c?L[0]+' ('+(n-5)+')':L[1];};
  ul.after(b);
 });
 </script>

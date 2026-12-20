@@ -1,0 +1,44 @@
+{
+ "slug": "haofan-wu",
+ "group": "intl",
+ "country": "Китай",
+ "kind": "other",
+ "name": {
+  "uk": "У Хаофань",
+  "en": "Haofan Wu"
+ },
+ "sort": {
+  "uk": "У Хаофань",
+  "en": "Wu Haofan"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження медіа й комунікації; Школа журналістики Комунікаційного університету Китаю (Пекін)",
+  "en": "media and communication research; School of Journalism, Communication University of China (Beijing)"
+ },
+ "summary": {
+  "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: Школа журналістики Комунікаційного університету Китаю (Пекін).",
+  "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: School of Journalism, Communication University of China (Beijing)."
+ },
+ "bio": {
+  "uk": "У Хаофань — серед авторів статті «Парадокс спростування: платформний антиінтелектуалізм і делегітимація експертів у китайській цифровій публічній сфері», яку 16 грудня 2026 року опублікував журнал Frontiers in Communication. Місце роботи, зазначене в статті: Школа журналістики Комунікаційного університету Китаю (Пекін).\n\nДослідження аналізує понад 40 тисяч текстів китайського інтернету про те, як академік Оуян Цзиюань спростував міф про «фальшиву» висадку американців на Місяць і сам став мішенню нападок.",
+  "en": "Haofan Wu is a co-author of \"The correction paradox: platformed anti-intellectualism and expert delegitimation in the Chinese digital public sphere\", published by Frontiers in Communication on 16 December 2026. Affiliation stated in the article: School of Journalism, Communication University of China (Beijing).\n\nThe study analyses more than 40,000 Chinese online texts about how academician Ouyang Ziyuan debunked the myth of a \"faked\" US Moon landing and became a target of attacks himself."
+ },
+ "facts": [
+  [
+   "Установа",
+   "Школа журналістики Комунікаційного університету Китаю (Пекін)"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Wu H., Wang J., Shao J. The correction paradox: platformed anti-intellectualism and expert delegitimation in the Chinese digital public sphere. Frontiers in Communication, 2026",
+   "url": "https://doi.org/10.3389/fcomm.2026.1895103"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1895103/full",
+  "quote": "Haofan Wu, Jinghan Wang and Jiang Shao"
+ },
+ "updated": "2026-12-18"
+}
