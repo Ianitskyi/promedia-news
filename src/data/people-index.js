@@ -9502,8 +9502,8 @@ export const PEOPLE = [
       "en": "Ukrainian journalist in Finland, founder of Ukrainalaiset"
     },
     "summary": {
-      "uk": "Журналістка з Харкова, яка 2026 року запустила у Фінляндії українське медіа Ukrainalaiset.fi.",
-      "en": "Journalist from Kharkiv who launched the Ukrainian-language outlet Ukrainalaiset.fi in Finland in 2026."
+      "uk": "Журналістка з Києва, яка 2026 року запустила у Фінляндії українське медіа Ukrainalaiset.fi.",
+      "en": "Journalist from Kyiv who launched the Ukrainian-language outlet Ukrainalaiset.fi in Finland in 2026."
     }
   },
   {
