@@ -114,7 +114,9 @@ async function commonsInfo(file, width, fallbackAuthor) {
   if (!author) throw Error('Commons file has no author: ' + file);
   // KOGL Type 1 (Корея, лише зазначення джерела, як CC BY) — дозволено з 16.12.2026: скрипт відхиляв
   // фото з KTV-новини, і його доводилося завантажувати копією вручну (03.12.2026).
-  if (!/^(CC BY|CC0|Public domain|KOGL Type 1\b)/i.test(licence) || /NC|ND/.test(licence)) {
+  // Free Art License (FAL, копілефт з обов'язковим зазначенням автора, як CC BY-SA) — дозволено з 20.12.2026
+  // явною командою Андрія Яніцького (08:35): через FAL втрачали багато фото (напр., берлінські портрети A.Savin).
+  if (!/^(CC BY|CC0|Public domain|KOGL Type 1\b|FAL\b|Free Art Licen[cs]e)/i.test(licence) || /NC|ND/.test(licence)) {
     throw Error(`Licence "${licence}" is not allowed for ${file}`);
   }
   return {author, licence, licenceUrl, thumb: info.thumburl || info.url, mime: info.mime, page: info.descriptionurl};
