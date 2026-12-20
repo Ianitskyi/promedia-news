@@ -7858,6 +7858,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ukrainalaiset",
+    "tag": "Ukrainalaiset",
+    "aliases": [
+      "Ukrainalaiset.fi"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "Ukrainalaiset",
+      "en": "Ukrainalaiset"
+    },
+    "type": {
+      "uk": "українськомовне онлайн-медіа про Фінляндію",
+      "en": "Ukrainian-language online outlet about Finland"
+    },
+    "summary": {
+      "uk": "Українськомовне медіа про Фінляндію для українців у Фінляндії, Україні та інших країнах; запущене наприкінці жовтня 2026 року.",
+      "en": "Ukrainian-language outlet about Finland for Ukrainians in Finland, Ukraine and elsewhere, launched in late October 2026."
+    },
+    "logo": "https://brands.promedia.report/logos/ukrainalaiset.png"
+  },
+  {
     "slug": "ukraineworld",
     "tag": "UkraineWorld",
     "aliases": [],

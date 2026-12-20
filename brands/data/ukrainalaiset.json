@@ -1,0 +1,59 @@
+{
+  "slug": "ukrainalaiset",
+  "group": "intl",
+  "country": "Фінляндія",
+  "kind": "online",
+  "name": {
+    "uk": "Ukrainalaiset",
+    "en": "Ukrainalaiset"
+  },
+  "sort": {
+    "uk": "Ukrainalaiset",
+    "en": "Ukrainalaiset"
+  },
+  "aliases": [
+    "Ukrainalaiset.fi"
+  ],
+  "match": [
+    "Ukrainalaiset",
+    "ukrainalaiset.fi"
+  ],
+  "type": {
+    "uk": "українськомовне онлайн-медіа про Фінляндію",
+    "en": "Ukrainian-language online outlet about Finland"
+  },
+  "summary": {
+    "uk": "Українськомовне медіа про Фінляндію для українців у Фінляндії, Україні та інших країнах; запущене наприкінці жовтня 2026 року.",
+    "en": "Ukrainian-language outlet about Finland for Ukrainians in Finland, Ukraine and elsewhere, launched in late October 2026."
+  },
+  "bio": {
+    "uk": "Ukrainalaiset (фінською — «українці») — українськомовне медіа про Фінляндію, яке наприкінці жовтня 2026 року запустила журналістка Світлана Рябова (Єгарміна). Медіа пише про безпеку Фінляндії й Північної Європи, протидію російському впливу, фінську підтримку України, фінську модель держави й бізнесу та життя українців у Фінляндії.\n\nЗа словами засновниці, на старті медіа не має фінансування й команди, а сайт працює в тестовій версії."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "жовтень 2026"
+    ],
+    [
+      "Засновниця",
+      "Світлана Рябова (Єгарміна)"
+    ]
+  ],
+  "website": "https://ukrainalaiset.fi",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/ukrainalaiset.png",
+    "sourceName": "Ukrainalaiset",
+    "sourceUrl": "https://ukrainalaiset.fi"
+  },
+  "sources": [
+    {
+      "title": "Ukrainalaiset.fi",
+      "url": "https://ukrainalaiset.fi"
+    },
+    {
+      "title": "ПроМедіа: Українська журналістка запустила у Фінляндії медіа Ukrainalaiset",
+      "url": "https://news.promedia.report/article/ukrainska-zhurnalistka-zapustyla-u-finliandii-media-ukrainalaiset"
+    }
+  ],
+  "updated": "2026-12-20"
+}

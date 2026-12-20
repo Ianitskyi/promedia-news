@@ -9486,6 +9486,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "svitlana-riabova",
+    "tag": "Світлана Рябова",
+    "aliases": [
+      "Світлана Єгарміна",
+      "Світлана Рябова (Єгарміна)",
+      "Svitlana Yeharmina"
+    ],
+    "name": {
+      "uk": "Світлана Рябова",
+      "en": "Svitlana Riabova"
+    },
+    "role": {
+      "uk": "українська журналістка у Фінляндії, засновниця медіа Ukrainalaiset",
+      "en": "Ukrainian journalist in Finland, founder of Ukrainalaiset"
+    },
+    "summary": {
+      "uk": "Журналістка з Харкова, яка 2026 року запустила у Фінляндії українськомовне медіа Ukrainalaiset.fi.",
+      "en": "Journalist from Kharkiv who launched the Ukrainian-language outlet Ukrainalaiset.fi in Finland in 2026."
+    }
+  },
+  {
     "slug": "svitlana-taratorina",
     "tag": "Світлана Тараторіна",
     "aliases": [],

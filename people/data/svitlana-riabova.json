@@ -1,0 +1,59 @@
+{
+  "slug": "svitlana-riabova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Світлана Рябова",
+    "en": "Svitlana Riabova"
+  },
+  "sort": {
+    "uk": "Рябова Світлана",
+    "en": "Riabova Svitlana"
+  },
+  "aliases": [
+    "Світлана Єгарміна",
+    "Світлана Рябова (Єгарміна)",
+    "Svitlana Yeharmina"
+  ],
+  "role": {
+    "uk": "українська журналістка у Фінляндії, засновниця медіа Ukrainalaiset",
+    "en": "Ukrainian journalist in Finland, founder of Ukrainalaiset"
+  },
+  "summary": {
+    "uk": "Журналістка з Харкова, яка 2026 року запустила у Фінляндії українськомовне медіа Ukrainalaiset.fi.",
+    "en": "Journalist from Kharkiv who launched the Ukrainian-language outlet Ukrainalaiset.fi in Finland in 2026."
+  },
+  "bio": {
+    "uk": "Світлана Рябова (Єгарміна) родом із Харкова, закінчила факультет філології Харківського національного університету імені Каразіна за спеціальністю «Журналістика». За її словами, у журналістиці вона близько 25 років: працювала в харківських медіа, у Києві — у ділових виданнях «Власть денег», «Експерт Україна» та Delo.ua, перед повномасштабним вторгненням — над корпоративним виданням Ferrexpo.\n\nУ Фінляндії навчалася на програмі для журналістів з іноземним досвідом в університеті прикладних наук Haaga-Helia, працювала з фінським суспільним мовником Yle. У межах програми інституту Fojo при Ліннеївському університеті дослідила, як фінські медіа писали про Україну. Наприкінці жовтня 2026 року запустила українськомовне медіа про Фінляндію Ukrainalaiset.fi."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Ukrainalaiset.fi (з жовтня 2026)"
+    ],
+    [
+      "Освіта",
+      "ХНУ імені В. Н. Каразіна, журналістика"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ПроМедіа: Українська журналістка запустила у Фінляндії медіа Ukrainalaiset",
+      "url": "https://news.promedia.report/article/ukrainska-zhurnalistka-zapustyla-u-finliandii-media-ukrainalaiset"
+    },
+    {
+      "title": "ІДПО: Фінські медіа про українську ідентичність (25.06.2025)",
+      "url": "https://idpo.org.ua/articles/6308-finski-media-pro-ukra%d1%97nsku-identichnist-na-tli-rosijsko-ukra%d1%97nskogo-konfliktu-analitichnij-oglyad.html"
+    },
+    {
+      "title": "Ukrainalaiset.fi",
+      "url": "https://ukrainalaiset.fi"
+    }
+  ],
+  "updated": "2026-12-20",
+  "nameEvidence": {
+    "url": "https://idpo.org.ua/articles/6308-finski-media-pro-ukra%d1%97nsku-identichnist-na-tli-rosijsko-ukra%d1%97nskogo-konfliktu-analitichnij-oglyad.html",
+    "quote": "Авторка: Світлана Єгарміна (Рябова), українська журналістка, яка мешкає та працює у Фінляндії."
+  }
+}
