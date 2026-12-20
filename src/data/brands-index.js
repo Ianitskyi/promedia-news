@@ -7871,11 +7871,11 @@ export const BRANDS = [
       "en": "Ukrainalaiset"
     },
     "type": {
-      "uk": "українськомовне онлайн-медіа про Фінляндію",
+      "uk": "українське медіа про Фінляндію",
       "en": "Ukrainian-language online outlet about Finland"
     },
     "summary": {
-      "uk": "Українськомовне медіа про Фінляндію для українців у Фінляндії, Україні та інших країнах; запущене наприкінці жовтня 2026 року.",
+      "uk": "Українське медіа про Фінляндію для українців у Фінляндії, Україні та інших країнах; запущене наприкінці жовтня 2026 року.",
       "en": "Ukrainian-language outlet about Finland for Ukrainians in Finland, Ukraine and elsewhere, launched in late October 2026."
     },
     "logo": "https://brands.promedia.report/logos/ukrainalaiset.png"
