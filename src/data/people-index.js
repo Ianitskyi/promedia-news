@@ -485,6 +485,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-borovyk",
+    "tag": "Андрій Боровик",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Боровик",
+      "en": "Andrii Borovyk"
+    },
+    "role": {
+      "uk": "виконавчий директор Transparency International Ukraine",
+      "en": "Executive Director of Transparency International Ukraine"
+    },
+    "summary": {
+      "uk": "Керує українським представництвом антикорупційного руху Transparency International з 2019 року; один із засновників коаліції RISE Ukraine. Регулярно коментує для медіа антикорупційні реформи й переговори про вступ до ЄС.",
+      "en": "Has led the Ukrainian chapter of the anti-corruption movement Transparency International since 2019 and is a co-founder of the RISE Ukraine coalition. A regular media commentator on anti-corruption reforms and EU accession talks."
+    }
+  },
+  {
     "slug": "andrii-vdovychenko",
     "tag": "Андрій Вдовиченко",
     "aliases": [],

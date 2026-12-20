@@ -7729,6 +7729,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "transparency-international-ukraine",
+    "tag": "Transparency International Ukraine",
+    "aliases": [
+      "TI Ukraine",
+      "ТІ Україна",
+      "Transparency International Україна"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Transparency International Ukraine",
+      "en": "Transparency International Ukraine"
+    },
+    "type": {
+      "uk": "антикорупційна організація, яка також веде власні медійні канали й дослідження",
+      "en": "anti-corruption organisation that also runs its own media channels and research"
+    },
+    "summary": {
+      "uk": "Українське представництво глобального антикорупційного руху Transparency International: аналітика, адвокація реформ, моніторинг публічних закупівель і прозорості міст.",
+      "en": "The Ukrainian chapter of the global anti-corruption movement Transparency International: analysis, reform advocacy, monitoring of public procurement and city transparency."
+    }
+  },
+  {
     "slug": "turkish-minute",
     "tag": "Turkish Minute",
     "aliases": [],
