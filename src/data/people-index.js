@@ -144,6 +144,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alina-stryzhak",
+    "tag": "Аліна Стрижак",
+    "aliases": [],
+    "name": {
+      "uk": "Аліна Стрижак",
+      "en": "Alina Stryzhak"
+    },
+    "role": {
+      "uk": "журналістка Центру протидії корупції",
+      "en": "journalist at the Anti-Corruption Action Centre"
+    },
+    "summary": {
+      "uk": "Журналістка Центру протидії корупції. У липні 2026 року суд заборонив їй, «Слідству.Інфо» і ЦПК оприлюднювати ще не опубліковане розслідування.",
+      "en": "Journalist at the Anti-Corruption Action Centre. In July 2026 a court prohibited her, Slidstvo.Info and the centre from publishing an investigation that had not yet been released."
+    }
+  },
+  {
     "slug": "alisa-yurchenko",
     "tag": "Аліса Юрченко",
     "aliases": [],
@@ -11672,6 +11689,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Призначений до Нацради за президентською квотою у 2019 році та знову в березні 2020 року. Не отримав нового призначення у грудні 2026 року.",
       "en": "Appointed under the presidential quota in 2019 and again in March 2020. He was not reappointed in December 2026."
+    }
+  },
+  {
+    "slug": "yurii-nikolov",
+    "tag": "Юрій Ніколов",
+    "aliases": [],
+    "name": {
+      "uk": "Юрій Ніколов",
+      "en": "Yurii Nikolov"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач, співзасновник проєкту «Наші гроші»",
+      "en": "investigative journalist, co-founder of the Nashi Hroshi project"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач, співзасновник проєкту «Наші гроші», який пише про державні закупівлі. Автор розслідувань про закупівлі Міністерства оборони.",
+      "en": "Investigative journalist and co-founder of Nashi Hroshi, a project covering public procurement. Author of investigations into Ministry of Defence procurement."
     }
   },
   {

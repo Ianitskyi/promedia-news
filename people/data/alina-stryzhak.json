@@ -1,0 +1,52 @@
+{
+  "slug": "alina-stryzhak",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Аліна Стрижак",
+    "en": "Alina Stryzhak"
+  },
+  "sort": {
+    "uk": "Стрижак Аліна",
+    "en": "Stryzhak Alina"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка Центру протидії корупції",
+    "en": "journalist at the Anti-Corruption Action Centre"
+  },
+  "summary": {
+    "uk": "Журналістка Центру протидії корупції. У липні 2026 року суд заборонив їй, «Слідству.Інфо» і ЦПК оприлюднювати ще не опубліковане розслідування.",
+    "en": "Journalist at the Anti-Corruption Action Centre. In July 2026 a court prohibited her, Slidstvo.Info and the centre from publishing an investigation that had not yet been released."
+  },
+  "bio": {
+    "uk": "Аліна Стрижак — журналістка Центру протидії корупції (ЦПК). 6 липня 2026 року Печерський районний суд Києва заборонив їй, агенції «Слідство.Інфо» та ЦПК оприлюднювати й поширювати розслідування про об'єкти нерухомості, які, за даними журналістів, належали брату директора Державного бюро розслідувань. За даними Інституту масової інформації, суд застосував захід забезпечення позову ще до того, як позов подали, а перед цим пані Аліна надсилала директору бюро запит із проханням прокоментувати встановлені журналістами факти.\n\nВ обох організаціях заявили, що розцінюють рішення як тиск на журналістів, і пообіцяли оскаржити ухвалу. Комітет захисту журналістів 9 липня 2026 року висловив занепокоєння цим рішенням. Про заборону згадують обидва тіньові звіти громадських організацій про виконання Україною вимог для вступу до ЄС за 2026 рік.",
+    "en": "Alina Stryzhak is a journalist at the Anti-Corruption Action Centre (AntAC), a Ukrainian NGO. On 6 July 2026 the Pecherskyi District Court of Kyiv prohibited her, the Ukrainian investigative agency Slidstvo.Info and AntAC from publishing and disseminating an investigation into real estate that, according to the journalists, belonged to the brother of the director of the State Bureau of Investigation. According to the Institute of Mass Information, the court applied an interim measure to secure a claim before the claim was filed; before that, Ms Stryzhak had sent the bureau's director a request to comment on the journalists' findings.\n\nBoth organisations said they regarded the ruling as pressure on journalists and promised to appeal. On 9 July 2026 the Committee to Protect Journalists expressed concern about the decision. The ban is mentioned in both 2026 civil society shadow reports on Ukraine's progress towards EU accession requirements."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Центр протидії корупції"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ІМІ: Суд заборонив «Слідству.Інфо» та ЦПК публікувати неоприлюднене розслідування, 07.07.2026",
+      "url": "https://imi.org.ua/news/sud-zaboronyv-slidstvu-info-ta-tspk-publikuvaty-ne-oprylyudnene-rozsliduvannya-pro-brata-golovy-dbr"
+    },
+    {
+      "title": "CPJ: Ukrainian court blocks publication of investigative report, 09.07.2026",
+      "url": "https://cpj.org/tags/alina-stryzhak/"
+    },
+    {
+      "title": "ІМІ: Війна і внутрішній тиск — тіньовий звіт для ЄС, 23.09.2026",
+      "url": "https://imi.org.ua/news/viyna-i-vnutrishniy-tysk-shcho-vidbuvayetsya-zi-svobodoyu-slova-v-ukrayini-tinovyy-zvit-dlya-yes"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://imi.org.ua/news/sud-zaboronyv-slidstvu-info-ta-tspk-publikuvaty-ne-oprylyudnene-rozsliduvannya-pro-brata-golovy-dbr",
+    "quote": "журналістка ЦПК Аліна Стрижак надіслала директору ДБР запит"
+  },
+  "updated": "2026-12-20"
+}
