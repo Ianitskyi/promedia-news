@@ -2907,6 +2907,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "darka-horova",
+    "tag": "Дарка Горова",
+    "aliases": [
+      "Darka Horova"
+    ],
+    "name": {
+      "uk": "Дарка Горова",
+      "en": "Darka Gorova"
+    },
+    "role": {
+      "uk": "співзасновниця української редакції Amal",
+      "en": "co-founder of Amal's Ukrainian newsroom"
+    },
+    "summary": {
+      "uk": "Журналістка й фотографка, співзасновниця української редакції Amal у Берліні.",
+      "en": "Journalist and photographer, co-founder of Amal's Ukrainian newsroom in Berlin."
+    }
+  },
+  {
     "slug": "dasha-shchaslyva",
     "tag": "Даша Щаслива",
     "aliases": [
@@ -3692,6 +3711,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український журналіст і інтерв'юер, ведучий програми «В гостях у Дмитра Гордона», засновник газети «Бульвар Гордона» та онлайн-видання «Гордон».",
       "en": "Ukrainian journalist and interviewer, host of the interview show V Hostiakh u Dmytra Hordona, founder of the newspaper Bulvar Hordona and the online outlet Gordon."
+    }
+  },
+  {
+    "slug": "dmytro-zania",
+    "tag": "Дмитро Заня",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Заня",
+      "en": "Dmytro Zania"
+    },
+    "role": {
+      "uk": "засновник Platform.ua",
+      "en": "founder of Platform.ua"
+    },
+    "summary": {
+      "uk": "Засновник онлайн-медіа для української діаспори Platform.ua.",
+      "en": "Founder of Platform.ua, an online outlet for the Ukrainian diaspora."
     }
   },
   {
@@ -6274,6 +6310,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-hurska",
+    "tag": "Марія Гурська",
+    "aliases": [
+      "Mariya Gurska",
+      "Maria Hurska"
+    ],
+    "name": {
+      "uk": "Марія Гурська",
+      "en": "Mariia Hurska"
+    },
+    "role": {
+      "uk": "керівниця Slawa TV, перша головна редакторка Sestry.eu",
+      "en": "head of Slawa TV, first editor-in-chief of Sestry.eu"
+    },
+    "summary": {
+      "uk": "Українська журналістка в Польщі, керівниця української редакції TVP Slawa TV.",
+      "en": "Ukrainian journalist in Poland, head of TVP's Ukrainian newsroom Slawa TV."
+    }
+  },
+  {
     "slug": "mariia-yivzhenko",
     "tag": "Марія Ївженко",
     "aliases": [],
@@ -7297,6 +7353,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
       "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
+    }
+  },
+  {
+    "slug": "nataliia-aharkova",
+    "tag": "Наталя Агаркова",
+    "aliases": [
+      "Наталія Агаркова"
+    ],
+    "name": {
+      "uk": "Наталя Агаркова",
+      "en": "Natalia Aharkova"
+    },
+    "role": {
+      "uk": "шеф-редакторка ProUkrainu.cz",
+      "en": "editor-in-chief of ProUkrainu.cz"
+    },
+    "summary": {
+      "uk": "Запорізька медіаменеджерка, яка в Чехії очолила україномовний сайт ProUkrainu.cz.",
+      "en": "Zaporizhzhia media manager who heads the Ukrainian-language site ProUkrainu.cz in Czechia."
     }
   },
   {
@@ -10482,6 +10557,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співавторка звіту «Гендерний профіль українських медіа — 2026», авторка розділу про медійниць в умовах війни та цифровізації.",
       "en": "Co-author of the report Gender Profile of Ukrainian Media 2026 and author of its chapter on women in media amid war and digitalisation."
+    }
+  },
+  {
+    "slug": "tetiana-voloshyna",
+    "tag": "Тетяна Волошина",
+    "aliases": [],
+    "name": {
+      "uk": "Тетяна Волошина",
+      "en": "Tetiana Voloshyna"
+    },
+    "role": {
+      "uk": "засновниця «Свого радіо» в Німеччині",
+      "en": "founder of Svoe Radio in Germany"
+    },
+    "summary": {
+      "uk": "Колишня працівниця українських радіостанцій, яка в Геттінгені запустила онлайн-радіо «Своє радіо».",
+      "en": "Former Ukrainian radio worker who launched the online station Svoe Radio in Göttingen."
     }
   },
   {

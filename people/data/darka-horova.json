@@ -1,0 +1,61 @@
+{
+  "slug": "darka-horova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Дарка Горова",
+    "en": "Darka Gorova"
+  },
+  "sort": {
+    "uk": "Горова Дарка",
+    "en": "Gorova Darka"
+  },
+  "aliases": [
+    "Darka Horova"
+  ],
+  "role": {
+    "uk": "співзасновниця української редакції Amal",
+    "en": "co-founder of Amal's Ukrainian newsroom"
+  },
+  "summary": {
+    "uk": "Журналістка й фотографка, співзасновниця української редакції Amal у Берліні.",
+    "en": "Journalist and photographer, co-founder of Amal's Ukrainian newsroom in Berlin."
+  },
+  "bio": {
+    "uk": "Дарка Горова до повномасштабного вторгнення редагувала портал про подорожі Lowcost.ua. У березні 2022 року приїхала до Берліна, вела медіа «Ґрунт» і працювала в німецькому тижневику Focus. Влітку 2022 року стала однією із засновниць української редакції Amal."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Amal (з 2022)"
+    ],
+    [
+      "Раніше",
+      "Lowcost.ua"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ZMINA: «Амаль» означає «надія» (22.03.2023)",
+      "url": "https://zmina.info/articles/amal-oznachaye-nadiya-yak-vijny-obyednaly-syrijskyh-afganskyh-iranskyh-ta-ukrayinskyh-zhurnalistiv-u-media-v-berlini/"
+    },
+    {
+      "title": "evangelisch.de: Amal, Ukraine! geht online (25.08.2022)",
+      "url": "https://www.evangelisch.de/inhalte/204982/25-08-2022/amal-ukraine-geht-online"
+    },
+    {
+      "title": "Українська правда. Життя: як українське медіа в Німеччині зшиває громаду (30.09.2026)",
+      "url": "https://life.pravda.com.ua/projects/you-ukraine/yak-ukrajinske-media-v-nimechchini-zshivaye-gromadu-318032/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21",
+  "nameEvidence": {
+    "url": "https://www.evangelisch.de/inhalte/204982/25-08-2022/amal-ukraine-geht-online",
+    "quote": "Die Journalisten Anton Dorokh, Darka Gorova und Nana Morozova habe die Inhalte lange vorbereitet"
+  }
+}

@@ -1,0 +1,63 @@
+{
+  "slug": "proukrainu",
+  "group": "intl",
+  "country": "Чехія",
+  "kind": "online",
+  "name": {
+    "uk": "ProUkrainu.cz",
+    "en": "ProUkrainu.cz"
+  },
+  "sort": {
+    "uk": "ProUkrainu.cz",
+    "en": "ProUkrainu.cz"
+  },
+  "aliases": [
+    "ProUkraїnu.cz",
+    "ProUkrainu"
+  ],
+  "match": [
+    "ProUkrainu.cz",
+    "ProUkraїnu.cz"
+  ],
+  "type": {
+    "uk": "україномовний сайт чеського видання Blesk",
+    "en": "Ukrainian-language site of Czech outlet Blesk"
+  },
+  "summary": {
+    "uk": "Україномовний сайт для українців у Чехії, який видання Blesk запустило у квітні 2022 року; шеф-редакторка — Наталя Агаркова.",
+    "en": "Ukrainian-language site for Ukrainians in Czechia launched by Blesk in April 2022; editor-in-chief Natalia Aharkova."
+  },
+  "bio": {
+    "uk": "ProUkrainu.cz запустило чеське видання Blesk (медіахолдинг CNC) у квітні 2022 року. Редакцію очолила журналістка й медіаменеджерка Наталя Агаркова; Blesk надав команді приміщення, техніку й зарплати. У серпні 2024 року сайт мав аудиторію понад 300 тисяч людей."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "квітень 2022"
+    ],
+    [
+      "Видавець",
+      "Blesk (CNC)"
+    ],
+    [
+      "Шеф-редакторка",
+      "Наталя Агаркова"
+    ]
+  ],
+  "website": "https://www.proukrainu.cz",
+  "sources": [
+    {
+      "title": "Blesk: Informace pro Ukrajince v ČR",
+      "url": "https://www.blesk.cz/informace-pro-ukrajince-v-cr"
+    },
+    {
+      "title": "НСЖУ: Запорізька журналістка заснувала в Чехії потужний сайт про Україну (28.08.2024)",
+      "url": "https://nsju.org/novini/zaporizka-zhurnalistka-zasnuvala-v-chehiyi-potuzhnyj-sajt-pro-ukrayinu/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

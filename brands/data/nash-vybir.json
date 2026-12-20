@@ -1,0 +1,51 @@
+{
+  "slug": "nash-vybir",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "online",
+  "name": {
+    "uk": "Наш вибір",
+    "en": "Nash Vybir"
+  },
+  "sort": {
+    "uk": "Наш вибір",
+    "en": "Nash Vybir"
+  },
+  "aliases": [
+    "Nasz Wybór",
+    "Our Choice"
+  ],
+  "match": [
+    "Наш вибір",
+    "Nasz Wybór"
+  ],
+  "type": {
+    "uk": "портал для українців у Польщі",
+    "en": "portal for Ukrainians in Poland"
+  },
+  "summary": {
+    "uk": "Портал для українців у Польщі, заснований 2011 року для трудових мігрантів.",
+    "en": "Portal for Ukrainians in Poland founded in 2011 for labour migrants."
+  },
+  "bio": {
+    "uk": "«Наш вибір» заснували 2011 року як портал для українських трудових мігрантів у Польщі. У листопаді 2025 року Media Diversity Institute писав, що видання нещодавно лишилося без підтримки великих донорів."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2011"
+    ]
+  ],
+  "website": "https://naszwybir.pl",
+  "sources": [
+    {
+      "title": "Media Diversity Institute: Ukrainian media in Poland (листопад 2025)",
+      "url": "https://www.media-diversity.org/ukrainian-media-in-poland-supporting-refugees-challenging-hostile-narratives-and-fighting-for-a-future/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

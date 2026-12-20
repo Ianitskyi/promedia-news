@@ -1,0 +1,54 @@
+{
+  "slug": "vpolshchi",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "online",
+  "name": {
+    "uk": "VPolshchi.pl",
+    "en": "VPolshchi.pl"
+  },
+  "sort": {
+    "uk": "VPolshchi.pl",
+    "en": "VPolshchi.pl"
+  },
+  "aliases": [
+    "ВПольщі"
+  ],
+  "match": [
+    "VPolshchi.pl",
+    "VPolshchi"
+  ],
+  "type": {
+    "uk": "україномовний сайт польського порталу Wirtualna Polska",
+    "en": "Ukrainian-language site of Polish portal Wirtualna Polska"
+  },
+  "summary": {
+    "uk": "Україномовний сайт, який Wirtualna Polska відкрила 27 лютого 2022 року для людей, що тікали від війни.",
+    "en": "Ukrainian-language site opened by Wirtualna Polska on 27 February 2022 for people fleeing the war."
+  },
+  "bio": {
+    "uk": "VPolshchi.pl польський портал Wirtualna Polska відкрив 27 лютого 2022 року, на четвертий день повномасштабного вторгнення: новини про війну й поради для тих, хто тікає до Польщі. За словами керівника холдингу, сайт зробили за 72 години."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "27 лютого 2022"
+    ],
+    [
+      "Видавець",
+      "Wirtualna Polska"
+    ]
+  ],
+  "website": "https://vpolshchi.pl",
+  "sources": [
+    {
+      "title": "Wirtualna Polska Holding: New WP service for Ukrainians",
+      "url": "https://holding.wp.pl/zrownowazony-rozwoj/nasze-dzialania/new-wp-service-for-ukrainians-6750385318071232"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

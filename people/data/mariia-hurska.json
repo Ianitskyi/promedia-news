@@ -1,0 +1,62 @@
+{
+  "slug": "mariia-hurska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Марія Гурська",
+    "en": "Mariia Hurska"
+  },
+  "sort": {
+    "uk": "Гурська Марія",
+    "en": "Hurska Mariia"
+  },
+  "aliases": [
+    "Mariya Gurska",
+    "Maria Hurska"
+  ],
+  "role": {
+    "uk": "керівниця Slawa TV, перша головна редакторка Sestry.eu",
+    "en": "head of Slawa TV, first editor-in-chief of Sestry.eu"
+  },
+  "summary": {
+    "uk": "Українська журналістка в Польщі, керівниця української редакції TVP Slawa TV.",
+    "en": "Ukrainian journalist in Poland, head of TVP's Ukrainian newsroom Slawa TV."
+  },
+  "bio": {
+    "uk": "Марія Гурська — українська журналістка й телеведуча, відома роботою на телеканалі «Еспресо». 2023 року стала першою головною редакторкою польського онлайн-журналу Sestry.eu. З березня 2025 року очолює Slawa TV — україномовну редакцію польського мовника TVP."
+  },
+  "facts": [
+    [
+      "Посада",
+      "керівниця Slawa TV (з 2025)"
+    ],
+    [
+      "Раніше",
+      "головна редакторка Sestry.eu"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Радіо Свобода: Польський мовник TVP запустив українську редакцію Slawa TV (03.03.2025)",
+      "url": "https://www.radiosvoboda.org/a/news-slava-tv-ukrayinska-redaktsiya-polshcha/33334430.html"
+    },
+    {
+      "title": "Kulczyk Foundation: анонс запуску Sestry (22.06.2023)",
+      "url": "https://kulczykfoundation.org.pl/en/news/projekty-miedzynarodowe/We_Would_Like_To_Announce_The_Launch_Of_Sestry_The_First_International_Online_Magazine_For_Women_From_Ukraine"
+    },
+    {
+      "title": "Детектор медіа: інтерв'ю з Марією Гурською (24.02.2026)",
+      "url": "https://detector.media/community/article/247898/2026-02-24-mariya-gurska-slawa-tv-my-bachymo-sotsiologiyu-yaka-pokazuie-nevtishni-tendentsii-ale-liderske-seredovyshche-polshchi-rishuche-pidtrymuie-ukrainu/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21",
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/news-slava-tv-ukrayinska-redaktsiya-polshcha/33334430.html",
+    "quote": "говорить керівниця проєкту Марія Гурська"
+  }
+}
