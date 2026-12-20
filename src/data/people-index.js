@@ -5057,6 +5057,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kateryna-potapova",
+    "tag": "Катерина Потапова",
+    "aliases": [],
+    "name": {
+      "uk": "Катерина Потапова",
+      "en": "Kateryna Potapova"
+    },
+    "role": {
+      "uk": "співвиконавча директорка Global Medical Knowledge Alliance, неврологиня",
+      "en": "Co-executive director of the Global Medical Knowledge Alliance, neurologist"
+    },
+    "summary": {
+      "uk": "Київська неврологиня, співвиконавча директорка громадської організації Global Medical Knowledge Alliance, керує застосунком для лікарів Heal.ua.",
+      "en": "Kyiv neurologist and co-executive director of the NGO Global Medical Knowledge Alliance; she leads the Heal.ua app for doctors."
+    }
+  },
+  {
     "slug": "kateryna-sereda",
     "tag": "Катерина Середа",
     "aliases": [],
