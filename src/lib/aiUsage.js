@@ -11,6 +11,7 @@ export const PRICES = {
   "gpt-5-nano": { input: 0.05, cached: 0.005, output: 0.4 },
   "gpt-5.4": { input: 2.5, cached: 0.25, output: 15 },
   "gpt-5.4-mini": { input: 0.75, cached: 0.075, output: 4.5 },
+  "gpt-5.4-nano": { input: 0.2, cached: 0.02, output: 1.25 }, // 20.12.2026: без цього рядка nano рахувався за ціною gpt-5
   "gpt-6-luna": { input: 0.1, cached: 0.01, output: 0.5 }
 };
 export const WEB_SEARCH_USD = 0.01; // 10 $ за 1000 пошукових запитів
