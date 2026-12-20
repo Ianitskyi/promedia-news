@@ -1,0 +1,64 @@
+{
+  "slug": "yurii-nikolov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Юрій Ніколов",
+    "en": "Yurii Nikolov"
+  },
+  "sort": {
+    "uk": "Ніколов Юрій",
+    "en": "Nikolov Yurii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст-розслідувач, співзасновник проєкту «Наші гроші»",
+    "en": "investigative journalist, co-founder of the Nashi Hroshi project"
+  },
+  "summary": {
+    "uk": "Журналіст-розслідувач, співзасновник проєкту «Наші гроші», який пише про державні закупівлі. Автор розслідувань про закупівлі Міністерства оборони.",
+    "en": "Investigative journalist and co-founder of Nashi Hroshi, a project covering public procurement. Author of investigations into Ministry of Defence procurement."
+  },
+  "bio": {
+    "uk": "Юрій Ніколов — журналіст-розслідувач і співзасновник проєкту «Наші гроші». Він автор статті про закупівлі харчування для військових за завищеними цінами в Міністерстві оборони; найвідоміший приклад із неї — яйця по 17 гривень за штуку. Публікується також у «Дзеркалі тижня».\n\nУ січні 2024 року пан Юрій заявив, що ввечері 14 січня до його квартири ломилися невідомі й кричали, щоб він ішов служити; журналіст пов'язав це зі своїми розслідуваннями корупції в Міноборони. 19 січня 2024 року LIGA.net повідомила, що Дарницька окружна прокуратура Києва розпочала провадження про перешкоджання його роботі.\n\nТіньовий звіт коаліції громадських організацій під координацією Лабораторії законодавчих ініціатив, оприлюднений у жовтні 2026 року, оцінив прогрес у розслідуванні залякування журналіста як обмежений.",
+    "en": "Yurii Nikolov is an investigative journalist and co-founder of the Nashi Hroshi project. He is the author of an article about overpriced food procurement for the military at the Ministry of Defence; its best-known example was eggs at 17 hryvnias apiece. He also writes for the Ukrainian weekly Dzerkalo Tyzhnia.\n\nIn January 2024 he said that on the evening of 14 January unknown people had tried to break into his flat and shouted at him to go and serve; he linked this to his investigations into corruption at the Ministry of Defence. On 19 January 2024 the Ukrainian outlet LIGA.net reported that the Darnytsia district prosecutor's office in Kyiv had opened proceedings over obstruction of his work.\n\nThe shadow report by a coalition of civil society organisations coordinated by the Agency for Legislative Initiatives, published in October 2026, assessed progress in investigating the intimidation of the journalist as limited."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "«Наші гроші» (співзасновник)"
+    ],
+    [
+      "Теми",
+      "державні закупівлі, корупція"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "LIGA.net: Прокуратура розпочала кримінальне провадження щодо погроз журналістові Ніколову, 19.01.2024",
+      "url": "https://news.liga.net/ua/politics/news/prokuratura-rozpochala-kryminalne-provadzhennia-shchodo-pohroz-zhurnalistovi-nikolovu"
+    },
+    {
+      "title": "LIGA.net: Журналіст Ніколов заявив, що до нього «ломились»",
+      "url": "https://news.liga.net/ua/politics/news/zhurnalist-nikolov-iakyi-rozsliduie-koruptsiiu-zaiavyv-shcho-do-noho-lomylys-politsiia-pereviriaie"
+    },
+    {
+      "title": "«Дзеркало тижня»: сторінка автора Юрія Ніколова",
+      "url": "https://zn.ua/ukr/author/yuriy-nikolov"
+    },
+    {
+      "title": "Forbes Ukraine: інтерв'ю з Юрієм Ніколовим, 21.01.2025",
+      "url": "https://forbes.ua/money/natenderili-chi-zarobili-yuriy-nikolov-pro-pravila-roboti-proektu-nashi-groshi-vpliv-rozsliduvan-na-derzhavni-tenderi-i-konflikt-z-oleksandrom-sokolovskim-iz-tekstil-kontrakt-21012025-26450"
+    },
+    {
+      "title": "Тіньовий звіт 2026 (скорочена версія), підрозділ «Свобода вираження поглядів»",
+      "url": "https://zmina.ua/wp-content/uploads/sites/2/2026/10/ali_shadowreport_short2026_ua.pdf"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://news.liga.net/ua/politics/news/prokuratura-rozpochala-kryminalne-provadzhennia-shchodo-pohroz-zhurnalistovi-nikolovu",
+    "quote": "перешкоджання роботі журналіста Юрія Ніколова"
+  },
+  "updated": "2026-12-20"
+}

@@ -144,6 +144,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alina-stryzhak",
+    "tag": "Аліна Стрижак",
+    "aliases": [],
+    "name": {
+      "uk": "Аліна Стрижак",
+      "en": "Alina Stryzhak"
+    },
+    "role": {
+      "uk": "журналістка Центру протидії корупції",
+      "en": "journalist at the Anti-Corruption Action Centre"
+    },
+    "summary": {
+      "uk": "Журналістка Центру протидії корупції. У липні 2026 року суд заборонив їй, «Слідству.Інфо» і ЦПК оприлюднювати ще не опубліковане розслідування.",
+      "en": "Journalist at the Anti-Corruption Action Centre. In July 2026 a court prohibited her, Slidstvo.Info and the centre from publishing an investigation that had not yet been released."
+    }
+  },
+  {
     "slug": "alisa-yurchenko",
     "tag": "Аліса Юрченко",
     "aliases": [],
@@ -482,6 +499,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаменеджер, який відповідає за стратегію й доходи «Української правди», зокрема за запуск платної підписки у 2026 році.",
       "en": "Media manager responsible for Ukrainska Pravda's strategy and revenue, including the launch of its paywall in 2026."
+    }
+  },
+  {
+    "slug": "andrii-borovyk",
+    "tag": "Андрій Боровик",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Боровик",
+      "en": "Andrii Borovyk"
+    },
+    "role": {
+      "uk": "виконавчий директор Transparency International Ukraine",
+      "en": "Executive Director of Transparency International Ukraine"
+    },
+    "summary": {
+      "uk": "Керує українським представництвом антикорупційного руху Transparency International з 2019 року; один із засновників коаліції RISE Ukraine. Регулярно коментує для медіа антикорупційні реформи й переговори про вступ до ЄС.",
+      "en": "Has led the Ukrainian chapter of the anti-corruption movement Transparency International since 2019 and is a co-founder of the RISE Ukraine coalition. A regular media commentator on anti-corruption reforms and EU accession talks."
     }
   },
   {
@@ -11655,6 +11689,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Призначений до Нацради за президентською квотою у 2019 році та знову в березні 2020 року. Не отримав нового призначення у грудні 2026 року.",
       "en": "Appointed under the presidential quota in 2019 and again in March 2020. He was not reappointed in December 2026."
+    }
+  },
+  {
+    "slug": "yurii-nikolov",
+    "tag": "Юрій Ніколов",
+    "aliases": [],
+    "name": {
+      "uk": "Юрій Ніколов",
+      "en": "Yurii Nikolov"
+    },
+    "role": {
+      "uk": "журналіст-розслідувач, співзасновник проєкту «Наші гроші»",
+      "en": "investigative journalist, co-founder of the Nashi Hroshi project"
+    },
+    "summary": {
+      "uk": "Журналіст-розслідувач, співзасновник проєкту «Наші гроші», який пише про державні закупівлі. Автор розслідувань про закупівлі Міністерства оборони.",
+      "en": "Investigative journalist and co-founder of Nashi Hroshi, a project covering public procurement. Author of investigations into Ministry of Defence procurement."
     }
   },
   {

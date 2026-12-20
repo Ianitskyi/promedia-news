@@ -1,0 +1,81 @@
+{
+  "slug": "transparency-international-ukraine",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Transparency International Ukraine",
+    "en": "Transparency International Ukraine"
+  },
+  "sort": {
+    "uk": "Transparency International Ukraine",
+    "en": "Transparency International Ukraine"
+  },
+  "aliases": [
+    "TI Ukraine",
+    "ТІ Україна",
+    "Transparency International Україна"
+  ],
+  "match": [
+    "Transparency International Ukraine",
+    "Transparency International Україна",
+    "TI Ukraine",
+    "ТІ Україна",
+    "ti-ukraine.org"
+  ],
+  "type": {
+    "uk": "антикорупційна організація, яка також веде власні медійні канали й дослідження",
+    "en": "anti-corruption organisation that also runs its own media channels and research"
+  },
+  "summary": {
+    "uk": "Українське представництво глобального антикорупційного руху Transparency International: аналітика, адвокація реформ, моніторинг публічних закупівель і прозорості міст.",
+    "en": "The Ukrainian chapter of the global anti-corruption movement Transparency International: analysis, reform advocacy, monitoring of public procurement and city transparency."
+  },
+  "bio": {
+    "uk": "Український осередок Transparency International, за даними організації, почав роботу 1999 року в Кропивницькому (тоді Кіровограді), а в жовтні 2014 року отримав повну акредитацію як представництво глобального руху. Виконавчий директор з 2019 року — Андрій Боровик.\n\nОрганізація адмініструвала створення системи електронних публічних закупівель Prozorro, а після передання її державі заснувала проєкт моніторингу закупівель DOZORRO. Вона також укладає рейтинги прозорості й підзвітності українських міст («Прозорі міста») і є співзасновницею коаліції RISE Ukraine, яка стежить за доброчесністю відбудови.\n\nTI Ukraine веде власні канали в Telegram, X, Instagram і Facebook. Організація входить до коаліції під координацією Лабораторії законодавчих ініціатив, яка щороку готує тіньовий звіт про виконання Україною вимог для вступу до ЄС; у звіті 2026 року її експерти писали частину про боротьбу з корупцією.",
+    "en": "The Ukrainian chapter of Transparency International, according to the organisation, began operating in 1999 in Kropyvnytskyi (then Kirovohrad) and received full accreditation as a chapter of the global movement in October 2014. Andrii Borovyk has been its executive director since 2019.\n\nThe organisation administered the creation of the Prozorro electronic public procurement system and, after handing it over to the state, founded the DOZORRO procurement monitoring project. It also compiles transparency and accountability rankings of Ukrainian cities (Transparent Cities) and co-founded the RISE Ukraine coalition, which monitors integrity in reconstruction.\n\nTI Ukraine runs its own channels on Telegram, X, Instagram and Facebook. It is part of the coalition coordinated by the Agency for Legislative Initiatives that prepares an annual shadow report on Ukraine's progress towards EU accession requirements; in the 2026 report its experts wrote the part on fighting corruption."
+  },
+  "facts": [
+    [
+      "Початок роботи",
+      "1999, Кропивницький"
+    ],
+    [
+      "Повна акредитація",
+      "жовтень 2014"
+    ],
+    [
+      "Виконавчий директор",
+      "Андрій Боровик (з 2019)"
+    ]
+  ],
+  "website": "https://ti-ukraine.org",
+  "sources": [
+    {
+      "title": "Transparency International Ukraine: Who we are",
+      "url": "https://ti-ukraine.org/en/about/"
+    },
+    {
+      "title": "Transparency International Ukraine: історія організації",
+      "url": "https://ti-ukraine.org/history/en/details.html"
+    },
+    {
+      "title": "Transparency International Ukraine: Annual Reports (канали організації)",
+      "url": "https://ti-ukraine.org/en/annual-reports/"
+    },
+    {
+      "title": "Transparency International Ukraine: публічні закупівлі, Prozorro і DOZORRO",
+      "url": "https://ti-ukraine.org/en/?p=7941"
+    },
+    {
+      "title": "TI Ukraine: ключові проблеми в боротьбі з корупцією з Тіньового звіту 2026",
+      "url": "https://ti-ukraine.org/news/klyuchovi-problemy-v-borotbi-z-koruptsiyeyu-z-tinovogo-zvitu-2026/"
+    },
+    {
+      "title": "ZMINA: Тіньовий звіт — 2026, склад коаліції",
+      "url": "https://zmina.ua/publication/tinovyj-zvit-do-rozdilu-23-pravosuddya-ta-fundamentalni-prava-ta-rozdilu-24-yustycziya-svoboda-ta-bezpeka-zvitu-yevropejskoyi-komisiyi-shhodo-ukrayiny-u-2025-roczi/"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-20"
+}
