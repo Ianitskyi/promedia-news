@@ -1,0 +1,61 @@
+{
+  "slug": "iryna-slavinska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ірина Славінська",
+    "en": "Iryna Slavinska"
+  },
+  "sort": {
+    "uk": "Славінська Ірина",
+    "en": "Slavinska Iryna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналістка, виконавча продюсерка Радіо Культура",
+    "en": "journalist, executive producer of Radio Kultura"
+  },
+  "summary": {
+    "uk": "Журналістка, радіоведуча й перекладачка, виконавча продюсерка Радіо Культура.",
+    "en": "Journalist, radio host and translator, executive producer of Ukraine's Radio Kultura."
+  },
+  "bio": {
+    "uk": "Ірина Славінська — українська журналістка, радіоведуча, літературознавиця й перекладачка з французької. На радіо працює з 2013 року: починала на «Громадському радіо», де вела програму «Антена». З 2018 року очолює команду Радіо Культура як виконавча продюсерка.\n\n2026 року відповідала за кураторську програму «Книжкового Арсеналу».",
+    "en": "Iryna Slavinska is a Ukrainian journalist, radio host, literary scholar and translator from French. She has worked in radio since 2013, starting at Hromadske Radio, where she hosted the programme Antenna. Since 2018 she has led the Radio Kultura team as executive producer.\n\nIn 2026 she curated the programme of the Book Arsenal festival in Kyiv."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "Радіо Культура (Суспільне)"
+    ],
+    [
+      "Раніше",
+      "«Громадське радіо»"
+    ]
+  ],
+  "photo": {},
+  "nameEvidence": {
+    "url": "https://suspilne.media/culture/1297423-pidstarkuvati-molodi-ludi-kuratorska-programa-irini-slavinskoi/",
+    "quote": "Ірина Славінська — журналістка, ведуча, перекладачка, літературознавиця та продюсерка Радіо Культура."
+  },
+  "sources": [
+    {
+      "title": "Суспільне Культура: кураторська програма Ірини Славінської",
+      "url": "https://suspilne.media/culture/1297423-pidstarkuvati-molodi-ludi-kuratorska-programa-irini-slavinskoi/"
+    },
+    {
+      "title": "Книжковий Арсенал: Iryna Slavinska",
+      "url": "https://book.artarsenal.in.ua/en/guest-2024/iryna-slavinska"
+    },
+    {
+      "title": "Громадське радіо: Iryna Slavinska",
+      "url": "https://hromadske.radio/en/persons/iryna-slavinska"
+    },
+    {
+      "title": "Суспільне Мовлення: про новорічний концерт (21.12.2026)",
+      "url": "https://corp.suspilne.media/novyny/76861-radio-kultura-ne-translyuvatyme-novorichnyj-kontsert-videnskoyi-filarmoniyi-1-sichnya/"
+    }
+  ],
+  "updated": "2026-12-22"
+}

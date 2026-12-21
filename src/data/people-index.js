@@ -4926,6 +4926,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-slavinska",
+    "tag": "Ірина Славінська",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Славінська",
+      "en": "Iryna Slavinska"
+    },
+    "role": {
+      "uk": "журналістка, виконавча продюсерка Радіо Культура",
+      "en": "journalist, executive producer of Radio Kultura"
+    },
+    "summary": {
+      "uk": "Журналістка, радіоведуча й перекладачка, виконавча продюсерка Радіо Культура.",
+      "en": "Journalist, radio host and translator, executive producer of Ukraine's Radio Kultura."
+    }
+  },
+  {
     "slug": "iryna-subota",
     "tag": "Ірина Субота",
     "aliases": [],

@@ -1567,6 +1567,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "radio-kultura",
+    "tag": "Радіо Культура",
+    "aliases": [],
+    "group": "ua",
+    "kind": "radio",
+    "country": "Україна",
+    "name": {
+      "uk": "Радіо Культура",
+      "en": "Radio Kultura"
+    },
+    "type": {
+      "uk": "радіостанція українського суспільного мовника",
+      "en": "radio station of Ukraine's public broadcaster"
+    },
+    "summary": {
+      "uk": "Радіостанція Суспільного про культуру.",
+      "en": "Culture radio station of the Ukrainian public broadcaster Suspilne."
+    }
+  },
+  {
     "slug": "radio-svoboda",
     "tag": "Радіо Свобода",
     "aliases": [
