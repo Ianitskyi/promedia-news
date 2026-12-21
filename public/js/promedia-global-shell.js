@@ -316,7 +316,9 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
     {name:"Lviv Media Forum",href:"https://lvivmediaforum.com/",img:"lmf.png"},
     {name:"Georgiy Gongadze Prize",href:"https://gongadzeprize.com.ua/",img:"gongadze.png"},
     {name:"Press Emblem Campaign",href:"https://www.pressemblem.ch/",img:"pec.png?v=2"},
-    {name:"VUZOL",href:"https://vuzol.org.ua/",img:"vuzol.png"}
+    {name:"VUZOL",href:"https://vuzol.org.ua/",img:"vuzol.png"},
+    // ElevenLabs Impact Program (21.12.2026): логотип і посилання — умова програми
+    {name:"ElevenLabs Impact Program",href:"https://elevenlabs.io/impact-program",img:"elevenlabs.svg"}
   ];
   // Футер — повна карта сайту з усіма проєктами (план навігації, власник, 07.12.2026).
   // Мовні правила ті самі, що й у меню: Санта й BRIEF — лише українською.
