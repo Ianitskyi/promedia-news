@@ -20,8 +20,8 @@
       "fr": "La carte de BRIEF pour les réseaux sociaux. Image : ProMedia."
     },
     "licence": "власне зображення ProMedia",
-    "urlEn": "/img/news/brief-social-card-en.png",
-    "altEn": "The BRIEF logo and the words “The day’s top news in 5 minutes, in audio. Verified Ukrainian media only. In Ukrainian”"
+    "urlEn": "/img/news/brief-social-card-en-v2.png",
+    "altEn": "The BRIEF logo and the words “The day’s top news in 5 minutes, in audio. Verified Ukrainian media only. In Ukrainian. Powered by ElevenLabs”"
   },
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
@@ -82,12 +82,12 @@
     "enCoverApproval": {
       "name": "Андрій Яніцький",
       "role": "голова ГО «ПроМедіа»",
-      "at": "2026-12-22T00:31:00+02:00",
-      "quote": "так",
-      "scope": "англійська обкладинка brief-social-card-en.png, мова випусків у перекладах, cover.urlEn у скрипті публікації",
+      "at": "2026-12-22T01:13:00+02:00",
+      "quote": "погоджено все, став зелену галку",
+      "scope": "англійська обкладинка brief-social-card-en-v2.png з написом «Powered by ElevenLabs»",
       "session": "claude.ai — розмова в проєкті ProMedia News, 22.12.2026"
     }
   },
-  "revision": "2026-12-22-v2-en-cover",
-  "coverEnRevision": "2026-12-22-v2-en-cover"
+  "revision": "2026-12-22-v3-en-cover",
+  "coverEnRevision": "2026-12-22-v3-en-cover"
 }
