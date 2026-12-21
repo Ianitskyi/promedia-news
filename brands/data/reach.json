@@ -20,7 +20,7 @@
     "en": "British publisher of newspapers and websites including the Daily Mirror and Daily Express."
   },
   "bio": {
-    "uk": "Reach — британський видавець регіональних і національних газет та сайтів. За словами директора з розвитку Девіда Бартлетта, 75% доходів компанія досі отримує від друку. Перші передплатні продукти Reach запустив наприкінці 2025 року."
+    "uk": "Reach — британський видавець регіональних і національних газет та сайтів. За словами директора з розвитку Девіда Бартлетта, 75% доходів компанія досі отримує від друку. Перший пейвол Reach запустив у листопаді 2025 року в Manchester Evening News, а в грудні 2026 року оголосив про 75 тисяч цифрових передплатників на 25 сайтах."
   },
   "facts": [
     [
@@ -38,16 +38,21 @@
       "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
     },
     {
+      "title": "Press Gazette: Reach to focus on ‘refining’ digital subs strategy in 2027 after meeting 75,000 target",
+      "url": "https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target/"
+    },
+    {
       "title": "Вікіпедія: Reach plc",
       "url": "https://en.wikipedia.org/wiki/Reach_plc"
     }
   ],
-  "updated": "2026-11-30",
+  "updated": "2026-12-22",
   "aliases": [
     "Reach plc"
   ],
   "match": [],
   "articles": [
-    "piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv"
+    "piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv",
+    "reach-zibrala-75-tysiach-tsyfrovykh-peredplatnykiv"
   ]
 }
