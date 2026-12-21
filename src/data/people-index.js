@@ -5911,6 +5911,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "liubov-tsybulska",
+    "tag": "Любов Цибульська",
+    "aliases": [],
+    "name": {
+      "uk": "Любов Цибульська",
+      "en": "Liubov Tsybulska"
+    },
+    "role": {
+      "uk": "експертка зі стратегічних комунікацій і гібридних загроз, засновниця ГО Join Ukraine",
+      "en": "strategic communications and hybrid threats expert, founder of the NGO Join Ukraine"
+    },
+    "summary": {
+      "uk": "Колишня журналістка, яка стала однією з провідних українських експерток із гібридних загроз. 2021 року очолила новостворений Центр стратегічних комунікацій та інформаційної безпеки, нині керує ГО Join Ukraine.",
+      "en": "A former journalist who became one of Ukraine's leading experts on hybrid threats. In 2021 she became head of the newly created Center for Strategic Communications and Information Security; she now runs the NGO Join Ukraine."
+    }
+  },
+  {
     "slug": "liubov-yaniuk",
     "tag": "Любов Янюк",
     "aliases": [],

@@ -1,0 +1,58 @@
+{
+  "slug": "liubov-tsybulska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Любов Цибульська",
+    "en": "Liubov Tsybulska"
+  },
+  "sort": {
+    "uk": "Цибульська Любов",
+    "en": "Tsybulska Liubov"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "експертка зі стратегічних комунікацій і гібридних загроз, засновниця ГО Join Ukraine",
+    "en": "strategic communications and hybrid threats expert, founder of the NGO Join Ukraine"
+  },
+  "summary": {
+    "uk": "Колишня журналістка, яка стала однією з провідних українських експерток із гібридних загроз. 2021 року очолила новостворений Центр стратегічних комунікацій та інформаційної безпеки, нині керує ГО Join Ukraine.",
+    "en": "A former journalist who became one of Ukraine's leading experts on hybrid threats. In 2021 she became head of the newly created Center for Strategic Communications and Information Security; she now runs the NGO Join Ukraine."
+  },
+  "bio": {
+    "uk": "Навчалася в Київському національному університеті імені Тараса Шевченка та Київському міжнародному університеті. Працювала журналісткою, редакторкою і сценаристкою на українських телеканалах.\n\nУ 2016–2017 роках очолювала пресслужбу віцепрем'єр-міністра з питань європейської та євроатлантичної інтеграції, була радницею зі стратегічних комунікацій віцепрем'єра та начальника Генерального штабу ЗСУ. Керувала Групою з аналізу гібридних загроз Українського кризового медіацентру.\n\nУ березні 2021 року очолила Центр стратегічних комунікацій та інформаційної безпеки при Міністерстві культури та інформаційної політики, згодом стала його радницею. Заснувала й очолює громадську організацію Join Ukraine. Пише колонки про російську пропаганду та гібридну війну для The Kyiv Independent, УНІАН, «Дзеркала тижня».\n\nУ грудні 2026 року закликала закрити Telegram в Україні та ухвалити законодавство про цифрову безпеку дітей.",
+    "en": "She studied at Taras Shevchenko National University of Kyiv and Kyiv International University, and worked as a journalist, editor and scriptwriter for Ukrainian TV channels.\n\nIn 2016–2017 she headed the press office of the Deputy Prime Minister for European and Euro-Atlantic Integration, and advised the Deputy Prime Minister and the Chief of the General Staff of Ukraine's Armed Forces on strategic communications. She led the Hybrid Warfare Analytical Group at the Ukraine Crisis Media Center.\n\nIn March 2021 she became head of the Center for Strategic Communications and Information Security under the Ministry of Culture and Information Policy, later serving as its adviser. She founded and heads the NGO Join Ukraine, and writes columns on Russian propaganda and hybrid warfare for The Kyiv Independent, UNIAN and Dzerkalo Tyzhnia.\n\nIn December 2026 she called for Telegram to be shut down in Ukraine and for legislation on children's digital safety."
+  },
+  "facts": [
+    ["Організація", "ГО Join Ukraine"],
+    ["Сфера", "стратегічні комунікації, гібридні загрози"]
+  ],
+  "nameEvidence": {
+    "url": "https://armyinform.com.ua/2021/03/19/czentr-strategichnyh-komunikaczij-ta-informaczijnoyi-bezpeky-pry-mkip-ocholyt-lyubov-czybulska/",
+    "quote": "Центр стратегічних комунікацій та інформаційної безпеки при МКІП очолить Любов Цибульська"
+  },
+  "sources": [
+    {
+      "title": "АрміяInform: Центр стратегічних комунікацій та інформаційної безпеки при МКІП очолить Любов Цибульська, 19.03.2021",
+      "url": "https://armyinform.com.ua/2021/03/19/czentr-strategichnyh-komunikaczij-ta-informaczijnoyi-bezpeky-pry-mkip-ocholyt-lyubov-czybulska/"
+    },
+    {
+      "title": "Книжковий Арсенал 2026: Liubov Tsybulska",
+      "url": "https://book.artarsenal.in.ua/en/guest-2026/liubov-tsybulska/"
+    },
+    {
+      "title": "The Kyiv Independent: сторінка авторки",
+      "url": "https://kyivindependent.com/author/liubov-tsybulska/"
+    },
+    {
+      "title": "УНІАН: профіль авторки",
+      "url": "https://www.unian.ua/editor/lyubov-cibulskaya"
+    },
+    {
+      "title": "ІМІ: Любов Цибульська закликала закрити Telegram та ухвалити закон про цифрову безпеку дітей, 21.12.2026",
+      "url": "https://imi.org.ua/news/lyubov-tsybulska-zaklykala-zakryty-telegram-ta-uhvalyty-zakon-pro-tsyfrovu-bezpeku-ditej"
+    }
+  ],
+  "updated": "2026-12-21"
+}

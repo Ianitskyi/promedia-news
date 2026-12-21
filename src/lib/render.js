@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Любов Цибульська": "Liubov Tsybulska",
   "Вокс Україна": "Vox Ukraine",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "accountability", "публічні закупівлі": "public procurement",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
@@ -410,6 +411,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Любов Цибульська": "Lübov Tsıbulska",
   "Вокс Україна": "Vox Ukraine",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "hesap berüvçilik", "публічні закупівлі": "umumiy satın aluvlar",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
@@ -743,6 +745,7 @@ const TAG_LABELS_CRH = {
 // Німецькі назви тегів (26.11.2026). Імен людей і брендів тут немає: для них беремо латиницю з TAG_LABELS_EN,
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
+  "Любов Цибульська": "Ljubow Zybulska",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "Rechenschaftspflicht", "публічні закупівлі": "öffentliche Beschaffung",
   "Комісія з журналістської етики": "Kommission für journalistische Ethik", "суди": "Gerichte",
   "історія": "Geschichte",
@@ -891,6 +894,7 @@ const TAG_LABELS_DE = {
 // Польські назви тегів (29.11.2026). Міста — офіційні польські назви (KSNG): Kijów, Lwów, Charków, Odessa.
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
+  "Любов Цибульська": "Lubow Cybulska",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "rozliczalność", "публічні закупівлі": "zamówienia publiczne",
   "Комісія з журналістської етики": "Komisja Etyki Dziennikarskiej", "суди": "sądy",
   "історія": "historia",
@@ -1010,6 +1014,7 @@ const TAG_LABELS_JA = {
 };
 
 const TAG_LABELS_FR = {
+  "Любов Цибульська": "Lioubov Tsyboulska",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "redevabilité", "публічні закупівлі": "marchés publics",
   "Комісія з журналістської етики": "Commission d’éthique journalistique", "суди": "tribunaux",
   "історія": "histoire",
