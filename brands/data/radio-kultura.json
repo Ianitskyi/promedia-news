@@ -1,0 +1,53 @@
+{
+  "slug": "radio-kultura",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "radio",
+  "name": {
+    "uk": "Радіо Культура",
+    "en": "Radio Kultura"
+  },
+  "sort": {
+    "uk": "Радіо Культура",
+    "en": "Radio Kultura"
+  },
+  "aliases": [],
+  "match": [
+    "Радіо Культура"
+  ],
+  "type": {
+    "uk": "радіостанція українського суспільного мовника",
+    "en": "radio station of Ukraine's public broadcaster"
+  },
+  "summary": {
+    "uk": "Радіостанція Суспільного про культуру.",
+    "en": "Culture radio station of the Ukrainian public broadcaster Suspilne."
+  },
+  "bio": {
+    "uk": "Радіо Культура — одна з радіостанцій Суспільного Мовлення, поруч з Українським Радіо та Радіо Промінь. Команду станції з 2018 року очолює виконавча продюсерка Ірина Славінська.\n\nУкраїнське Радіо й Радіо Культура співпрацюють з Європейською мовною спілкою (EBU) з 1994 року. З 2014 року станція передавала Новорічний концерт Віденської філармонії, а від трансляції 1 січня 2027 року відмовилася через російського диригента Тугана Сохієва."
+  },
+  "facts": [
+    [
+      "Мовник",
+      "Суспільне"
+    ],
+    [
+      "Виконавча продюсерка",
+      "Ірина Славінська"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Суспільне Мовлення: про новорічний концерт (21.12.2026)",
+      "url": "https://corp.suspilne.media/novyny/76861-radio-kultura-ne-translyuvatyme-novorichnyj-kontsert-videnskoyi-filarmoniyi-1-sichnya/"
+    },
+    {
+      "title": "Книжковий Арсенал: Iryna Slavinska",
+      "url": "https://book.artarsenal.in.ua/en/guest-2024/iryna-slavinska"
+    }
+  ],
+  "atlas": [
+    "atlas-99fba4183e9dd6"
+  ],
+  "updated": "2026-12-22"
+}
