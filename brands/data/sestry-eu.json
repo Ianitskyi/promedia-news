@@ -1,0 +1,66 @@
+{
+  "slug": "sestry-eu",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "magazine",
+  "name": {
+    "uk": "Sestry.eu",
+    "en": "Sestry.eu"
+  },
+  "sort": {
+    "uk": "Sestry.eu",
+    "en": "Sestry.eu"
+  },
+  "aliases": [
+    "Sestry",
+    "Сестри"
+  ],
+  "match": [
+    "Sestry.eu"
+  ],
+  "type": {
+    "uk": "онлайн-журнал для жінок з України та Польщі",
+    "en": "online magazine for women from Ukraine and Poland"
+  },
+  "summary": {
+    "uk": "Онлайн-журнал українською, польською та англійською, запущений у Польщі у вересні 2023 року.",
+    "en": "Online magazine in Ukrainian, Polish and English launched in Poland in September 2023."
+  },
+  "bio": {
+    "uk": "Sestry.eu ініціювали Media Liberation Fund і Kulczyk Foundation; серед засновників — колишні редакторки Gazeta Wyborcza. Першою головною редакторкою стала Марія Гурська. Видання вручає щорічну премію «Портрети сестринства». У листопаді 2025 року Media Diversity Institute писав, що Sestry.eu лишився без підтримки великих донорів."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "вересень 2023"
+    ],
+    [
+      "Ініціатори",
+      "Media Liberation Fund, Kulczyk Foundation"
+    ],
+    [
+      "Мови",
+      "українська, польська, англійська"
+    ]
+  ],
+  "website": "https://www.sestry.eu",
+  "sources": [
+    {
+      "title": "Kulczyk Foundation: анонс запуску Sestry (22.06.2023)",
+      "url": "https://kulczykfoundation.org.pl/en/news/projekty-miedzynarodowe/We_Would_Like_To_Announce_The_Launch_Of_Sestry_The_First_International_Online_Magazine_For_Women_From_Ukraine"
+    },
+    {
+      "title": "PAP: Sestry.eu і PAP розпочинають співпрацю",
+      "url": "https://www.pap.pl/aktualnosci/sestryeu-i-pap-rozpoczynaja-wspolprace"
+    },
+    {
+      "title": "Media Diversity Institute: Ukrainian media in Poland (листопад 2025)",
+      "url": "https://www.media-diversity.org/ukrainian-media-in-poland-supporting-refugees-challenging-hostile-narratives-and-fighting-for-a-future/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

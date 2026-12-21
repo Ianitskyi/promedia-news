@@ -1,0 +1,49 @@
+{
+  "slug": "ukraine-pulse",
+  "group": "intl",
+  "country": "Ірландія",
+  "kind": "online",
+  "name": {
+    "uk": "Ukraine Pulse",
+    "en": "Ukraine Pulse"
+  },
+  "sort": {
+    "uk": "Ukraine Pulse",
+    "en": "Ukraine Pulse"
+  },
+  "aliases": [
+    "Ukrainepuls"
+  ],
+  "match": [
+    "Ukraine Pulse"
+  ],
+  "type": {
+    "uk": "онлайн-медіа для українців за кордоном",
+    "en": "online outlet for Ukrainians abroad"
+  },
+  "summary": {
+    "uk": "Сайт з новинами й практичними порадами для українців за кордоном, який веде журналістка в Ірландії.",
+    "en": "Site with news and practical advice for Ukrainians abroad, run by a journalist in Ireland."
+  },
+  "bio": {
+    "uk": "Ukraine Pulse веде журналістка, яка приїхала до Ірландії 2022 року. Сайт публікує новини й практичні поради для українців за кордоном; заробляти редакція пробує на преміум-підписці, разових внесках, рекламі й платних консультаціях."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Ірландія"
+    ]
+  ],
+  "website": "https://www.ukrainepuls.com",
+  "sources": [
+    {
+      "title": "Ukraine Pulse: Історія створення медіа",
+      "url": "https://www.ukrainepuls.com/istoriya-stvorennya-media-ukraine-pulse/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

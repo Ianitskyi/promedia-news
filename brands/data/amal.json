@@ -1,0 +1,76 @@
+{
+  "slug": "amal",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "online",
+  "name": {
+    "uk": "Amal",
+    "en": "Amal"
+  },
+  "sort": {
+    "uk": "Amal",
+    "en": "Amal"
+  },
+  "aliases": [
+    "Amal Berlin",
+    "Amal, Berlin!",
+    "Amal Frankfurt",
+    "Amal News",
+    "Амаль"
+  ],
+  "match": [
+    "Amal Berlin",
+    "Amal Frankfurt",
+    "Amal News",
+    "Amal, Berlin"
+  ],
+  "type": {
+    "uk": "новинна платформа для мігрантів у Німеччині",
+    "en": "news platform for migrants in Germany"
+  },
+  "summary": {
+    "uk": "Новинна платформа в Німеччині арабською, мовами дарі й фарсі та, з серпня 2022 року, українською.",
+    "en": "News platform in Germany in Arabic, Dari/Farsi and, since August 2022, Ukrainian."
+  },
+  "bio": {
+    "uk": "Amal видає медійна організація Євангелічної церкви Німеччини (GEP). Українська версія берлінської редакції запрацювала в серпні 2022 року; серед перших її журналістів — Антон Дорох, Дарка Горова й Нана Морозова. У січні 2023 року Amal відкрив редакцію у Франкфурті-на-Майні, теж з українською версією. У вересні 2026 року платформа відзначила десятиріччя; її команда — 26 журналістів з арабських країн, Ірану, Афганістану та України."
+  },
+  "facts": [
+    [
+      "Українська версія",
+      "серпень 2022, Берлін"
+    ],
+    [
+      "Видавець",
+      "GEP"
+    ],
+    [
+      "Редакції",
+      "Берлін, Франкфурт-на-Майні"
+    ]
+  ],
+  "website": "https://amalnews.de/ua/",
+  "sources": [
+    {
+      "title": "evangelisch.de: Amal, Ukraine! geht online (25.08.2022)",
+      "url": "https://www.evangelisch.de/inhalte/204982/25-08-2022/amal-ukraine-geht-online"
+    },
+    {
+      "title": "evangelisch.de: рік Amal Frankfurt (10.01.2024)",
+      "url": "https://www.evangelisch.de/inhalte/225289/10-01-2024/nachrichten-fuer-gefluechtete-ein-jahr-amal-frankfurt"
+    },
+    {
+      "title": "evangelisch.de: десятиріччя Amal (24.09.2026)",
+      "url": "https://www.evangelisch.de/inhalte/259374/24-09-2026/journalismus-nicht-nur-fur-neuankommlinge"
+    },
+    {
+      "title": "ZMINA: «Амаль» означає «надія» (22.03.2023)",
+      "url": "https://zmina.info/articles/amal-oznachaye-nadiya-yak-vijny-obyednaly-syrijskyh-afganskyh-iranskyh-ta-ukrayinskyh-zhurnalistiv-u-media-v-berlini/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

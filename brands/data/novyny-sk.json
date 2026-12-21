@@ -1,0 +1,51 @@
+{
+  "slug": "novyny-sk",
+  "group": "intl",
+  "country": "Словаччина",
+  "kind": "online",
+  "name": {
+    "uk": "Novyny.sk",
+    "en": "Novyny.sk"
+  },
+  "sort": {
+    "uk": "Novyny.sk",
+    "en": "Novyny.sk"
+  },
+  "aliases": [],
+  "match": [
+    "Novyny.sk"
+  ],
+  "type": {
+    "uk": "україномовний портал The Slovak Spectator",
+    "en": "Ukrainian-language portal by The Slovak Spectator"
+  },
+  "summary": {
+    "uk": "Україномовний портал для українців у Словаччині, який The Slovak Spectator і Petit Press відкрили у квітні 2022 року.",
+    "en": "Ukrainian-language portal for Ukrainians in Slovakia opened by The Slovak Spectator and Petit Press in April 2022."
+  },
+  "bio": {
+    "uk": "Novyny.sk відкрили у квітні 2022 року англомовне видання The Slovak Spectator і видавництво Petit Press, щоб інформувати українців, які приїхали до Словаччини після початку повномасштабного вторгнення."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "квітень 2022"
+    ],
+    [
+      "Видавець",
+      "Petit Press / The Slovak Spectator"
+    ]
+  ],
+  "website": "https://novyny.sk",
+  "sources": [
+    {
+      "title": "The Slovak Spectator: About us",
+      "url": "https://spectator.sme.sk/doc/about-us"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}
