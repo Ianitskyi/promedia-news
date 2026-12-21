@@ -5410,12 +5410,12 @@ export const PEOPLE = [
       "en": "Kyrylo Sazonov"
     },
     "role": {
-      "uk": "журналіст і політичний оглядач із Донецька, блогер, військовослужбовець ЗСУ",
-      "en": "journalist and political commentator from Donetsk, blogger, serviceman of the Armed Forces of Ukraine"
+      "uk": "колишній журналіст із Донецька, блогер, військовослужбовець ЗСУ",
+      "en": "former journalist from Donetsk, blogger, serviceman of the Armed Forces of Ukraine"
     },
     "summary": {
-      "uk": "Журналіст і політичний оглядач із Донецька, автор YouTube-каналу «Кирило Правдоруб»; з 2022 року служив у ЗСУ. Помер у ніч на 21 грудня 2026 року.",
-      "en": "Journalist and political commentator from Donetsk, author of the YouTube channel Kyrylo Pravdorub; served in the Ukrainian army from 2022. Died on the night of 21 December 2026."
+      "uk": "Колишній журналіст із Донецька, блогер під псевдонімом Кирило Правдоруб; з 2022 року служив у ЗСУ. Помер у ніч на 21 грудня 2026 року.",
+      "en": "Former journalist from Donetsk and blogger known as Kyrylo Pravdorub; served in the Ukrainian army from 2022. Died on the night of 21 December 2026."
     }
   },
   {
