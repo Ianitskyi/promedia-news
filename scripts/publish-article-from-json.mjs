@@ -20,6 +20,7 @@ import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
 import {editCardStyleSql} from '../src/lib/leadStory.js';
+import {englishGate, englishReport} from './lib/englishGate.mjs';
 import {proofErrors} from './lib/proofGates.mjs';
 import {reviewsNeeded} from './lib/review-gate.mjs';
 import {GAP_MIN, nextSlot, kyivIso} from './schedule-check.mjs';
@@ -500,6 +501,13 @@ for (const f of files) {
         gateFailures.push(a.slug);
         continue;
       }
+      // Англійська версія обов'язкова до першої публікації (21.12.2026), див. scripts/lib/englishGate.mjs.
+      const noEn = englishGate(raw);
+      if (noEn) {
+        console.log(`::error::${a.slug}: не опубліковано — ${noEn}.`);
+        gateFailures.push(a.slug);
+        continue;
+      }
       // Самоперевірка з доказом і реєстр джерел інфографіки (16.12.2026) — лише для нових файлів.
       const proof = proofErrors(raw, f);
       if (proof.length) {
@@ -896,6 +904,24 @@ function pinSql(a, marker) {
     UPDATE articles SET pinned_at = ${q(new Date().toISOString())}, pinned_until = ${q(resolved.until)} WHERE slug = ${q(a.slug)}${guard};`;
 }
 
+// Нагадування про матеріали без англійської версії (21.12.2026, scripts/lib/englishGate.mjs).
+{
+  const all = [];
+  for (const f of readdirSync(DIR).filter(f => f.endsWith('.json'))) {
+    try { all.push({file: f, a: JSON.parse(readFileSync(join(DIR, f), 'utf8'))}); } catch {}
+  }
+  const report = englishReport(all);
+  for (const r of report) console.log(`::${r.level}::${r.message}`);
+  const errs = report.filter(r => r.level === 'error');
+  if (errs.length) {
+    const msg = `Без англійської версії: ${errs.map(r => r.slug).join(', ')}`;
+    console.log(`::error::${msg}`);
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      try { writeFileSync(process.env.GITHUB_STEP_SUMMARY, `### ⚠️ ${msg}\n\nДодайте titleEn, excerptEn, bodyMdEn і cover.caption.en та підніміть "revision" (правило 21.12.2026).\n`, {flag: 'a'}); } catch {}
+    }
+    process.exitCode = 1;
+  }
+}
 // Наступний крок workflow (scripts/check-article-pages.mjs) не має вимагати сторінок, які ще не вийшли.
 writeFileSync(join(process.cwd(), '.not-published.json'), JSON.stringify([...awaitingApproval, ...gateFailures]));
 if (awaitingApproval.length) {
