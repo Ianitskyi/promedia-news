@@ -51,7 +51,7 @@
     }
   ],
   "cover": {
-    "remoteUrl": "https://pressgazette.co.uk/wp-content/uploads/sites/7/2026/09/jonsladefomt-800x600.webp",
+    "url": "/img/news/jon-slade-press-gazette-2026.jpg",
     "sourceUrl": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
     "licence": "фото з медіа-джерела новини з підписом автора й видання (правило Андрія Яніцького, 25.11.2026)",
     "alt": "Джон Слейд, гендиректор Financial Times",
@@ -78,7 +78,7 @@
   "coverApproval": {
     "by": "Андрій Яніцький",
     "at": "2026-12-22T01:12:00+02:00",
-    "file": "https://pressgazette.co.uk/wp-content/uploads/sites/7/2026/09/jonsladefomt-800x600.webp",
+    "file": "/img/news/jon-slade-press-gazette-2026.jpg",
     "quote": "погоджено публікуй"
   }
 }
