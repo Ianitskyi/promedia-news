@@ -1,0 +1,53 @@
+{
+  "slug": "elevenlabs-pryiniala-promedia-do-svoiei-prohramy-dlia-neprybutkovykh-orhanizatsii",
+  "title": "ElevenLabs прийняла ProMedia до своєї програми для неприбуткових організацій",
+  "excerpt": "Компанія дала ГО «ПроМедіа» на рік безкоштовний доступ до своїх голосових технологій. Ними озвучують щоденний аудіовипуск BRIEF.",
+  "bodyMd": "Компанія ElevenLabs прийняла ГО «ПроМедіа» (ProMedia) до своєї [програми Impact Program](https://elevenlabs.io/impact-program). Про це вона повідомила листом 21 грудня 2026 року.\n\nElevenLabs розробляє голосові технології на основі штучного інтелекту. Організація отримала на рік безкоштовний тарифний план Pro: до 600 тисяч кредитів на місяць.\n\nProMedia — українська громадська організація, яку створили журналісти й фахівці з комунікацій. Вона підтримує незалежні медіа: досліджує медіаринок, навчає й розвиває відкриті інструменти.\n\nКредити ElevenLabs ProMedia використовує для [BRIEF](https://brief.promedia.report/) — аудіовипуску головних новин із перевірених українських медіа. Випуск виходить щоранку в будні, у кожної новини є посилання на першоджерело. Раніше ProMedia оплачувало найменший платний тариф ElevenLabs, і його вистачало приблизно на хвилину звуку на день. ==Тепер випуск BRIEF може тривати до п'яти хвилин.==\n\nПрограма Impact Program дає безкоштовний доступ до технологій ElevenLabs неприбутковим організаціям, людям, яким потрібні засоби доступності, а також викладачам і студентам.\n\n---\n\n*Зображення: головна сторінка BRIEF із плеєром щоденного випуску, скриншот ProMedia.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "ПроМедіа",
+    "ElevenLabs"
+  ],
+  "cover": {
+    "url": "/img/news/promedia-elevenlabs-brief.jpg",
+    "alt": "Головна сторінка BRIEF із плеєром щоденного випуску й підписом «Озвучено за підтримки ElevenLabs Impact Program»",
+    "caption": {
+      "uk": "Головна сторінка BRIEF із плеєром щоденного випуску. Скриншот: ProMedia."
+    },
+    "licence": "власне зображення ProMedia"
+  },
+  "relatedMediaIds": [],
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "cardStyle": "image",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«до 600 тисяч кредитів на місяць» і «на рік безкоштовний тарифний план Pro» — лист ElevenLabs Impact Program до ProMedia від 21.12.2026; опис програми — https://elevenlabs.io/impact-program (відкрив: free access for nonprofit organizations, individuals with accessibility needs, professors and students); «аудіовипуску головних новин із перевірених українських медіа» — https://brief.promedia.report/ (відкрив, плеєр і підпис ElevenLabs Impact Program є)"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«приблизно на хвилину звуку на день» — config/editorial.json і data/tts-usage.json репозиторію promedia-brief: тариф Starter 30 тис. кредитів, у грудні 675–1202 символи на випуск; «до п'яти хвилин» — daily.max_characters 5000 після переходу на Pro 21.12.2026"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Першоджерела: лист ElevenLabs до ProMedia, сторінка програми https://elevenlabs.io/impact-program, сайт https://brief.promedia.report/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено ElevenLabs: «ElevenLabs розробляє голосові технології на основі штучного інтелекту»; ProMedia: «українська громадська організація, яку створили журналісти й фахівці з комунікацій»; програму: «дає безкоштовний доступ до технологій ElevenLabs неприбутковим організаціям»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Імен людей у тексті немає, лише організації: «Компанія ElevenLabs прийняла» — перевірив, нікого не треба називати"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст власний, про власний проєкт: «Кредити ElevenLabs ProMedia використовує для BRIEF»"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрив 21.12.2026: https://elevenlabs.io/impact-program → сторінка ElevenLabs Impact Program; https://brief.promedia.report/ → головна BRIEF з випуском за 21.12.2026. Назва «ElevenLabs» і «Impact Program» — дослівно з листа й сторінки програми"
+    }
+  ]
+}
