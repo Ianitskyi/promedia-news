@@ -1,0 +1,52 @@
+{
+  "slug": "holos-diaspory",
+  "group": "intl",
+  "country": "Швейцарія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Голос діаспори",
+    "en": "Holos Diaspory"
+  },
+  "sort": {
+    "uk": "Голос діаспори",
+    "en": "Holos Diaspory"
+  },
+  "aliases": [
+    "Holos Diaspory"
+  ],
+  "match": [
+    "Голос діаспори"
+  ],
+  "type": {
+    "uk": "газета для українців у Швейцарії",
+    "en": "newspaper for Ukrainians in Switzerland"
+  },
+  "summary": {
+    "uk": "Незалежна газета для українців у Швейцарії, яку в березні 2026 року заснував Український культурний центр.",
+    "en": "Independent newspaper for Ukrainians in Switzerland founded in March 2026 by the Ukrainian Cultural Centre."
+  },
+  "bio": {
+    "uk": "«Голос діаспори» заснувала Асоціація «Український культурний центр у Швейцарії»; про запуск газети стало відомо в березні 2026 року."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "березень 2026"
+    ],
+    [
+      "Засновник",
+      "Український культурний центр у Швейцарії"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Детектор медіа: У Швейцарії з'явилася незалежна газета для українців «Голос діаспори» (26.03.2026)",
+      "url": "https://detector.media/infospace/article/248603/2026-03-26-u-shveytsarii-zyavylasya-nezalezhna-gazeta-dlya-ukraintsiv-golos-diaspory/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

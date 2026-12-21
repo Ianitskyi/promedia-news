@@ -512,6 +512,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "holos-diaspory",
+    "tag": "Голос діаспори",
+    "aliases": [
+      "Holos Diaspory"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Швейцарія",
+    "name": {
+      "uk": "Голос діаспори",
+      "en": "Holos Diaspory"
+    },
+    "type": {
+      "uk": "газета для українців у Швейцарії",
+      "en": "newspaper for Ukrainians in Switzerland"
+    },
+    "summary": {
+      "uk": "Незалежна газета для українців у Швейцарії, яку в березні 2026 року заснував Український культурний центр.",
+      "en": "Independent newspaper for Ukrainians in Switzerland founded in March 2026 by the Ukrainian Cultural Centre."
+    }
+  },
+  {
     "slug": "gordon",
     "tag": "Гордон",
     "aliases": [],
@@ -8085,6 +8107,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ucan-radio",
+    "tag": "UCAN Radio",
+    "aliases": [],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Канада",
+    "name": {
+      "uk": "UCAN Radio",
+      "en": "UCAN Radio"
+    },
+    "type": {
+      "uk": "українське цифрове радіо з Калгарі",
+      "en": "Ukrainian digital radio from Calgary"
+    },
+    "summary": {
+      "uk": "Україномовне цифрове радіо з Калгарі для українців у Канаді; засновник — Дмитро Господінов.",
+      "en": "Ukrainian-language digital radio from Calgary; founder Dmytro Gospodinov."
+    }
+  },
+  {
     "slug": "ukrainer",
     "tag": "Ukraїner",
     "aliases": [],
@@ -8267,6 +8309,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Нідерландське фахове видання про журналістику, пов'язане зі Спілкою журналістів Нідерландів (NVJ).",
       "en": "Dutch journalism trade outlet linked to the Netherlands Union of Journalists (NVJ)."
+    }
+  },
+  {
+    "slug": "vilni-media",
+    "tag": "Vilni Media",
+    "aliases": [
+      "Вільні Медіа (США)"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Vilni Media",
+      "en": "Vilni Media"
+    },
+    "type": {
+      "uk": "онлайн-медіа для українців у США",
+      "en": "online outlet for Ukrainians in the US"
+    },
+    "summary": {
+      "uk": "Новинний сайт для українських громад у США, який працює з весни 2024 року.",
+      "en": "News site for Ukrainian communities in the US, running since spring 2024."
     }
   },
   {
