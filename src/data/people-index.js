@@ -3581,6 +3581,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jon-slade",
+    "tag": "Джон Слейд",
+    "aliases": [],
+    "name": {
+      "uk": "Джон Слейд",
+      "en": "Jon Slade"
+    },
+    "role": {
+      "uk": "гендиректор газети Financial Times",
+      "en": "chief executive of the Financial Times"
+    },
+    "summary": {
+      "uk": "Джон Слейд — гендиректор газети Financial Times.",
+      "en": "Jon Slade is chief executive of the Financial Times."
+    }
+  },
+  {
     "slug": "jonathan-haidt",
     "tag": "Джонатан Гайдт",
     "aliases": [
@@ -3619,6 +3636,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Незалежна журналістка, яку 2026 року заарештували федеральні агенти через висвітлення протесту в церкві в Сент-Полі.",
       "en": "Independent journalist arrested by federal agents in 2026 over her coverage of a protest in a St. Paul church."
+    }
+  },
+  {
+    "slug": "joshi-herrmann",
+    "tag": "Джоші Геррманн",
+    "aliases": [],
+    "name": {
+      "uk": "Джоші Геррманн",
+      "en": "Joshi Herrmann"
+    },
+    "role": {
+      "uk": "засновник британського видавця місцевих медіа Mill Media",
+      "en": "founder of the British local media publisher Mill Media"
+    },
+    "summary": {
+      "uk": "Джоші Геррманн — засновник британського видавця місцевих медіа Mill Media.",
+      "en": "Joshi Herrmann is the founder of the British local media publisher Mill Media."
     }
   },
   {
@@ -4164,6 +4198,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Емілі Свіні — журналістка соціального відео The Boston Globe. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
       "en": "Emily Sweeney — social video journalist at The Boston Globe. Author of a Nieman Lab prediction for journalism in 2027."
+    }
+  },
+  {
+    "slug": "emma-callaghan",
+    "tag": "Емма Каллаган",
+    "aliases": [],
+    "name": {
+      "uk": "Емма Каллаган",
+      "en": "Emma Callaghan"
+    },
+    "role": {
+      "uk": "директорка з доходів британського видавця Reach",
+      "en": "chief revenue officer at the British publisher Reach"
+    },
+    "summary": {
+      "uk": "Емма Каллаган — директорка з доходів британського видавця Reach.",
+      "en": "Emma Callaghan is chief revenue officer at the British publisher Reach."
     }
   },
   {
@@ -5848,6 +5899,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює Національну спілку журналістів Великої Британії (NUJ) — профспілку, яка представляє журналістів і медійників.",
       "en": "Leads the UK's National Union of Journalists (NUJ), the trade union representing journalists and media workers."
+    }
+  },
+  {
+    "slug": "louis-dreyfus",
+    "tag": "Луї Дрейфус",
+    "aliases": [],
+    "name": {
+      "uk": "Луї Дрейфус",
+      "en": "Louis Dreyfus"
+    },
+    "role": {
+      "uk": "гендиректор французької газети Le Monde",
+      "en": "chief executive of the French newspaper Le Monde"
+    },
+    "summary": {
+      "uk": "Луї Дрейфус — гендиректор французької газети Le Monde.",
+      "en": "Louis Dreyfus is chief executive of the French newspaper Le Monde."
     }
   },
   {
@@ -8770,6 +8838,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "patty-hirsch",
+    "tag": "Патті Гірш",
+    "aliases": [],
+    "name": {
+      "uk": "Патті Гірш",
+      "en": "Patty Hirsch"
+    },
+    "role": {
+      "uk": "директорка з цифрових продуктів Bloomberg Media",
+      "en": "chief digital officer at Bloomberg Media"
+    },
+    "summary": {
+      "uk": "Патті Гірш — директорка з цифрових продуктів Bloomberg Media.",
+      "en": "Patty Hirsch is chief digital officer at Bloomberg Media."
+    }
+  },
+  {
     "slug": "peter-matjasic",
     "tag": "Петер Матяшич",
     "aliases": [],
@@ -8947,6 +9032,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолювала Vanity Fair вісім років, змінивши Грейдона Картера.",
       "en": "Led Vanity Fair for eight years after succeeding Graydon Carter."
+    }
+  },
+  {
+    "slug": "ramin-beheshti",
+    "tag": "Рамін Бехешті",
+    "aliases": [],
+    "name": {
+      "uk": "Рамін Бехешті",
+      "en": "Ramin Beheshti"
+    },
+    "role": {
+      "uk": "гендиректор медіакомпанії Caliber (раніше The News Movement)",
+      "en": "chief executive of the media company Caliber (formerly The News Movement)"
+    },
+    "summary": {
+      "uk": "Рамін Бехешті — гендиректор медіакомпанії Caliber (раніше The News Movement).",
+      "en": "Ramin Beheshti is chief executive of the media company Caliber (formerly The News Movement)."
     }
   },
   {
