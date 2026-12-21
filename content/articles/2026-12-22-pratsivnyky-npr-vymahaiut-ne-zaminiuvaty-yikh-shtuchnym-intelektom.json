@@ -1,0 +1,53 @@
+{
+ "slug": "pratsivnyky-npr-vymahaiut-ne-zaminiuvaty-yikh-shtuchnym-intelektom",
+ "title": "Працівники NPR вимагають не замінювати їх штучним інтелектом",
+ "excerpt": "Профспілка цифрових працівників американського громадського радіо хоче закріпити цю гарантію в колективному договорі. Керівництво поки що не погоджується.",
+ "bodyMd": "Профспілка цифрових працівників американського громадського радіо NPR вимагає записати в новому колективному договорі, що штучний інтелект (ШІ) не замінить людей.\n\nЛиста з цією вимогою вона надіслала 17 грудня генеральній директорці NPR **[Кетрін Маєр](https://people.promedia.report/katherine-maher)** та іншим керівникам. Про це [повідомило Current](https://current.org/2026/12/npr-digital-workers-push-for-ai-protections-in-new-contract/), американське видання про громадські медіа. Профспілка Digital Media United пропонує пряме формулювання: ==«NPR не замінюватиме працівників штучним інтелектом»==.\n\nНа думку профспілки, надмірна залежність від ШІ загрожує довірі до NPR, тож упроваджувати його треба разом із тими, хто з ним працюватиме. Ще одна вимога — обмежити використання ШІ для стеження за працівниками та оцінювання їхньої роботи.\n\nПеремовини тривають кілька місяців. За словами профспілки, певний поступ є, але вносити до договору заборону на заміну людей NPR відмовляється, обмежуючись усними запевненнями. Саме NPR не прокоментувало Current ці вимоги.\n\nПопередній договір працівники [схвалили в листопаді 2023 року](https://www.npr.org/about-npr/1211929464/nabet-cwa-npr-reach-agreement-on-cba-with-dmu).\n\nВ інших американських редакціях такі норми вже з'являються. Вони є приблизно в третині договорів медійної профспілки NewsGuild. Це близько 100 документів, [розповів Axios](https://www.axios.com/2026/12/08/journalism-ai-protections-labor-unions) її президент **Джон Шлосс**.\n\n---\n\n*Мікрофон із логотипом NPR у студії в штаб-квартирі радіо у Вашингтоні. Фото: Ted Eytan / Wikimedia Commons, CC BY-SA 2.0.*\n\n*За матеріалами [Current](https://current.org/2026/12/npr-digital-workers-push-for-ai-protections-in-new-contract/), [NPR](https://www.npr.org/about-npr/1211929464/nabet-cwa-npr-reach-agreement-on-cba-with-dmu) і [Axios](https://www.axios.com/2026/12/08/journalism-ai-protections-labor-unions).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "NPR",
+  "штучний інтелект",
+  "профспілки",
+  "Кетрін Маєр"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-22-v1",
+ "preparedAt": "2026-12-22",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«17 грудня», «кілька місяців», «усними запевненнями» — https://current.org/2026/12/npr-digital-workers-push-for-ai-protections-in-new-contract/ (стаття від п'ятниці 18.12.2026, лист надіслано в четвер); «в листопаді 2023 року» — https://www.npr.org/about-npr/1211929464/nabet-cwa-npr-reach-agreement-on-cba-with-dmu (ратифікація 9 листопада 2023); «приблизно в третині договорів», «близько 100 документів» — https://www.axios.com/2026/12/08/journalism-ai-protections-labor-unions"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "«За словами профспілки, певний поступ є» — позицію сторони подано з атрибуцією; «загрожує довірі» — так само обережно, як у джерелі."
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Лист передали редакції Current, тому посилаємося на неї: https://current.org/2026/12/npr-digital-workers-push-for-ai-protections-in-new-contract/. Дату договору взято із сайту самої NPR: https://www.npr.org/about-npr/1211929464/nabet-cwa-npr-reach-agreement-on-cba-with-dmu"
+  },
+  {
+   "lesson": "context",
+   "evidence": "«американського громадського радіо NPR», «американське видання про громадські медіа», «В інших американських редакціях такі норми вже з'являються» — пояснено, хто це і чому важливо."
+  },
+  {
+   "lesson": "names",
+   "evidence": "Katherine Maher — https://current.org/2026/12/npr-digital-workers-push-for-ai-protections-in-new-contract/; Jon Schleuss — https://www.axios.com/2026/12/08/journalism-ai-protections-labor-unions. У тексті «генеральній директорці NPR» і «її президент»."
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Єдина дослівна цитата — «NPR не замінюватиме працівників штучним інтелектом», решта переказана своїми словами."
+  }
+ ],
+ "cover": {
+  "url": "/img/news/tramp-media-npr.jpg",
+  "sourceUrl": "https://commons.wikimedia.org/",
+  "licence": "CC BY-SA 2.0",
+  "alt": "Мікрофон із логотипом NPR у студії",
+  "caption": {
+   "uk": "Мікрофон із логотипом NPR у студії в штаб-квартирі радіо у Вашингтоні. Фото: Ted Eytan / Wikimedia Commons, CC BY-SA 2.0."
+  }
+ }
+}
