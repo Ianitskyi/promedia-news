@@ -3949,7 +3949,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Компанія, що розробляє голосові технології на основі штучного інтелекту: синтез мовлення, дубляж, клонування голосу.",
       "en": "Company developing AI voice technology: speech synthesis, dubbing and voice cloning."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/elevenlabs.svg"
   },
   {
     "slug": "enfoque-informativo",
