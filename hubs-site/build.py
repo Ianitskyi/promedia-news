@@ -187,9 +187,9 @@ HUBS = {
             "crh": "ProMedia ve Crimea Chronicle oyunları",
         },
         "description": {
-            "uk": "Ігри ПроМедіа: таро для журналістів «Вероніка Феншуй», «Таємний Санта» для команд, а також «Кримський рейд» і квіз про Кримську війну від Crimea Chronicle.",
-            "en": "Games from ProMedia: Media Tarot for journalists, plus Crimea Raid and a quiz on the Crimean War from Crimea Chronicle.",
-            "crh": "ProMedia oyunları: jurnalistler içün Media Tarot, ayrıca Crimea Chronicle-dan «Qırım reydi» ve Qırım cenki aqqında kviz.",
+            "uk": "Ігри ПроМедіа: таро для журналістів «Вероніка Феншуй», гра «Скільки від Новин до Правди», «Таємний Санта» для команд, а також «Кримський рейд» і квіз про Кримську війну від Crimea Chronicle.",
+            "en": "Games from ProMedia: Media Tarot for journalists, the “How far is it from News to Truth” map game, plus Crimea Raid and a quiz on the Crimean War from Crimea Chronicle.",
+            "crh": "ProMedia oyunları: jurnalistler içün Media Tarot, «Haberlerden Doğrulıqqa ne qadar» harita oyunı, ayrıca Crimea Chronicle-dan «Qırım reydi» ve Qırım cenki aqqında kviz.",
         },
         "intro": {
             "uk": "Ігри для журналістів, команд і всіх, хто цікавиться медіа та історією. Деякі — жартома, деякі — про серйозне.",
@@ -213,6 +213,21 @@ HUBS = {
                             "uk": "https://tarot.promedia.report/#uk",
                             "en": "https://tarot.promedia.report/#en",
                             "crh": "https://tarot.promedia.report/#en",
+                        },
+                    },
+                    {
+                        "key": "novyny-pravda",
+                        "name": {"uk": "Скільки від Новин до Правди", "en": "How far is it from News to Truth", "crh": "Haberlerden Doğrulıqqa ne qadar"},
+                        "text": {
+                            "uk": "Гра на мапі України: оберіть одне із сіл Новини чи Новина й дізнайтеся, скільки кілометрів звідти до Правди — або до Видумки.",
+                            "en": "A game on the map of Ukraine: pick a village called Novyny (News) and see how many kilometres it is to Pravda (Truth) — or to Vydumka (Fiction).",
+                            "crh": "Ukrayina haritasında oyun: Novyny (Haberler) köylerinden birini saylañız ve andan Pravdağa (Doğrulıqqa) — yahut Vydumkağa (Uydurmağa) qaç kilometr olğanını bilip alıñız.",
+                        },
+                        "img": "https://news.promedia.report/img/news/novyna-znak-korosten-info.jpg",
+                        "url": {
+                            "uk": "https://news.promedia.report/article/vid-novyn-do-pravdy-mediini-sela",
+                            "en": "https://news.promedia.report/en/article/vid-novyn-do-pravdy-mediini-sela",
+                            "crh": "https://news.promedia.report/crh/article/vid-novyn-do-pravdy-mediini-sela",
                         },
                     },
                     {
