@@ -1,0 +1,48 @@
+{
+  "slug": "louis-dreyfus",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "manager",
+  "name": {
+    "uk": "Луї Дрейфус",
+    "en": "Louis Dreyfus"
+  },
+  "sort": {
+    "uk": "Дрейфус Луї",
+    "en": "Dreyfus Louis"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "гендиректор французької газети Le Monde",
+    "en": "chief executive of the French newspaper Le Monde"
+  },
+  "summary": {
+    "uk": "Луї Дрейфус — гендиректор французької газети Le Monde.",
+    "en": "Louis Dreyfus is chief executive of the French newspaper Le Monde."
+  },
+  "bio": {
+    "uk": "Луї Дрейфус — гендиректор французької газети Le Monde.\n\nУ грудні 2026 року він розповів Press Gazette, що Le Monde має 700 тисяч передплатників і 2027 року інвестуватиме в редакцію, зокрема в команду відео й аудіо, щоб залучити молодшу аудиторію.",
+    "en": "Louis Dreyfus is chief executive of the French newspaper Le Monde.\n\nIn December 2026 he told Press Gazette that Le Monde had 700,000 subscribers and would invest in its newsroom in 2027, particularly in video and audio staff, to reach a younger audience."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Le Monde"
+    ],
+    [
+      "Сфера",
+      "медіаменеджмент, передплата"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Video, creators, AI and quality: UK and US media leaders share plans for 2027",
+      "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+    "quote": "Louis Dreyfus, chief executive of Le Monde"
+  },
+  "updated": "2026-12-22"
+}

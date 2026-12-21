@@ -1,0 +1,47 @@
+{
+  "slug": "patty-hirsch",
+  "group": "intl",
+  "kind": "manager",
+  "name": {
+    "uk": "Патті Гірш",
+    "en": "Patty Hirsch"
+  },
+  "sort": {
+    "uk": "Гірш Патті",
+    "en": "Hirsch Patty"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директорка з цифрових продуктів Bloomberg Media",
+    "en": "chief digital officer at Bloomberg Media"
+  },
+  "summary": {
+    "uk": "Патті Гірш — директорка з цифрових продуктів Bloomberg Media.",
+    "en": "Patty Hirsch is chief digital officer at Bloomberg Media."
+  },
+  "bio": {
+    "uk": "Патті Гірш — директорка з цифрових продуктів Bloomberg Media.\n\nУ грудні 2026 року вона сказала Press Gazette, що медіа мають дивитися на передплатників як на результат, а не стратегію, і постійно розвивати продукт.",
+    "en": "Patty Hirsch is chief digital officer at Bloomberg Media.\n\nIn December 2026 she told Press Gazette that publishers should look at subscribers as an outcome, not a strategy, and keep developing the product."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Bloomberg Media"
+    ],
+    [
+      "Сфера",
+      "цифрові продукти, передплата"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Video, creators, AI and quality: UK and US media leaders share plans for 2027",
+      "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+    "quote": "Patty Hirsch, chief digital officer"
+  },
+  "updated": "2026-12-22"
+}

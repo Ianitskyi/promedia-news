@@ -1,0 +1,52 @@
+{
+  "slug": "jon-slade",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Джон Слейд",
+    "en": "Jon Slade"
+  },
+  "sort": {
+    "uk": "Слейд Джон",
+    "en": "Slade Jon"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "гендиректор газети Financial Times",
+    "en": "chief executive of the Financial Times"
+  },
+  "summary": {
+    "uk": "Джон Слейд — гендиректор газети Financial Times.",
+    "en": "Jon Slade is chief executive of the Financial Times."
+  },
+  "bio": {
+    "uk": "Джон Слейд — гендиректор газети Financial Times.\n\n2025 року він закликав створити «НАТО для новин», щоб видавці разом захищали свої інтереси. 2026 року Financial Times стала однією із засновниць коаліції SPUR, яка розробляє стандарти використання журналістики штучним інтелектом.",
+    "en": "Jon Slade is chief executive of the Financial Times.\n\nIn 2025 he called for a “NATO for news” so that publishers could defend their interests together. In 2026 the Financial Times co-founded SPUR, a coalition developing standards for how AI uses journalism."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Financial Times"
+    ],
+    [
+      "Сфера",
+      "медіаменеджмент, ШІ"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Video, creators, AI and quality: UK and US media leaders share plans for 2027",
+      "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/"
+    },
+    {
+      "title": "Press Gazette: UK news giants form ‘NATO for news’ group to control AI scraping",
+      "url": "https://pressgazette.co.uk/news/uk-news-giants-form-nato-for-news-group-to-defend-against-ai/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+    "quote": "Financial Times chief executive Jon Slade"
+  },
+  "updated": "2026-12-22"
+}

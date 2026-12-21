@@ -1,0 +1,48 @@
+{
+  "slug": "joshi-herrmann",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Джоші Геррманн",
+    "en": "Joshi Herrmann"
+  },
+  "sort": {
+    "uk": "Геррманн Джоші",
+    "en": "Herrmann Joshi"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник британського видавця місцевих медіа Mill Media",
+    "en": "founder of the British local media publisher Mill Media"
+  },
+  "summary": {
+    "uk": "Джоші Геррманн — засновник британського видавця місцевих медіа Mill Media.",
+    "en": "Joshi Herrmann is the founder of the British local media publisher Mill Media."
+  },
+  "bio": {
+    "uk": "Джоші Геррманн — засновник британського видавця місцевих медіа Mill Media.\n\nУ грудні 2026 року він розповів Press Gazette, що Mill Media має 20 тисяч платних учасників, а у 2027 році вперше планує серйозно інвестувати у відео.",
+    "en": "Joshi Herrmann is the founder of the British local media publisher Mill Media.\n\nIn December 2026 he told Press Gazette that Mill Media had 20,000 paying members and planned to invest properly in video for the first time in 2027."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Mill Media"
+    ],
+    [
+      "Сфера",
+      "місцеві медіа, передплата"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Video, creators, AI and quality: UK and US media leaders share plans for 2027",
+      "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+    "quote": "Joshi Herrmann, founder of Mill Media"
+  },
+  "updated": "2026-12-22"
+}
