@@ -9665,6 +9665,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "svitlana-maksymets",
+    "tag": "Світлана Максимець",
+    "aliases": [],
+    "name": {
+      "uk": "Світлана Максимець",
+      "en": "Svitlana Maksymets"
+    },
+    "role": {
+      "uk": "журналістка, головна редакторка «Вікенду у Києві»",
+      "en": "journalist, editor-in-chief of Vikend u Kyievi"
+    },
+    "summary": {
+      "uk": "Журналістка й краєзнавиця, головна редакторка інтернет-видання «Вікенд у Києві».",
+      "en": "Journalist and local historian, editor-in-chief of the Ukrainian online outlet Vikend u Kyievi."
+    }
+  },
+  {
     "slug": "svitlana-ostapa",
     "tag": "Світлана Остапа",
     "aliases": [],

@@ -1,0 +1,53 @@
+{
+  "slug": "vikend-u-kyievi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Вікенд у Києві",
+    "en": "Vikend u Kyievi"
+  },
+  "sort": {
+    "uk": "Вікенд у Києві",
+    "en": "Vikend u Kyievi"
+  },
+  "match": [
+    "Вікенд у Києві",
+    "«Вікенду у Києві»",
+    "weekend.today"
+  ],
+  "type": {
+    "uk": "інтернет-видання про життя Києва",
+    "en": "Ukrainian online outlet about life in Kyiv"
+  },
+  "summary": {
+    "uk": "Інтернет-видання про життя столиці, її мешканців і міські історії.",
+    "en": "Ukrainian online outlet about life in Kyiv, its residents and city stories."
+  },
+  "bio": {
+    "uk": "«Вікенд у Києві» — інтернет-видання про життя столиці: про місто, його жителів і дозвілля. Новин, які публікують інші київські видання, редакція не повторює, а шукає історії з минулого й сьогодення міста. За словами редакції, видання існує завдяки рекламним матеріалам, які позначає на сайті. Головна редакторка — Світлана Максимець."
+  },
+  "facts": [
+    [
+      "Головна редакторка",
+      "Світлана Максимець"
+    ]
+  ],
+  "website": "https://weekend.today",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/vikend-u-kyievi.png",
+    "sourceName": "Вікенд у Києві",
+    "sourceUrl": "https://weekend.today"
+  },
+  "sources": [
+    {
+      "title": "«Вікенд у Києві»: Про редакцію",
+      "url": "https://weekend.today/o-redakcii"
+    },
+    {
+      "title": "ProMedia: Facebook обмежив «Вікенд у Києві» вісьмома посиланнями на місяць",
+      "url": "https://news.promedia.report/article/facebook-obmezhyv-vikend-u-kyievi-vismoma-posylanniamy-na-misiats"
+    }
+  ],
+  "updated": "2026-12-22"
+}

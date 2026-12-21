@@ -380,6 +380,27 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vikend-u-kyievi",
+    "tag": "Вікенд у Києві",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Вікенд у Києві",
+      "en": "Vikend u Kyievi"
+    },
+    "type": {
+      "uk": "інтернет-видання про життя Києва",
+      "en": "Ukrainian online outlet about life in Kyiv"
+    },
+    "summary": {
+      "uk": "Інтернет-видання про життя столиці, її мешканців і міські історії.",
+      "en": "Ukrainian online outlet about life in Kyiv, its residents and city stories."
+    },
+    "logo": "https://brands.promedia.report/logos/vikend-u-kyievi.png"
+  },
+  {
     "slug": "vikno-vidnovlennia",
     "tag": "Вікно Відновлення",
     "aliases": [
