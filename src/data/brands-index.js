@@ -3929,6 +3929,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "elevenlabs",
+    "tag": "ElevenLabs",
+    "aliases": [
+      "Eleven Labs",
+      "Eleven Labs Inc."
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "ElevenLabs",
+      "en": "ElevenLabs"
+    },
+    "type": {
+      "uk": "компанія, що розробляє голосові технології на основі ШІ",
+      "en": "AI voice technology company"
+    },
+    "summary": {
+      "uk": "Компанія, що розробляє голосові технології на основі штучного інтелекту: синтез мовлення, дубляж, клонування голосу.",
+      "en": "Company developing AI voice technology: speech synthesis, dubbing and voice cloning."
+    }
+  },
+  {
     "slug": "enfoque-informativo",
     "tag": "Enfoque Informativo",
     "aliases": [],
