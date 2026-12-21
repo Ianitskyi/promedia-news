@@ -127,6 +127,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ali-walker",
+    "tag": "Алі Вокер",
+    "aliases": [
+      "Ali Walker",
+      "Alistair Walker"
+    ],
+    "name": {
+      "uk": "Алі Вокер",
+      "en": "Ali Walker"
+    },
+    "role": {
+      "uk": "старший редактор європейських новин Politico",
+      "en": "senior European news editor at POLITICO"
+    },
+    "summary": {
+      "uk": "Старший редактор європейських новин Politico, працює у виданні з 2016 року.",
+      "en": "Senior European news editor at POLITICO, with the outlet since 2016."
+    }
+  },
+  {
     "slug": "alina-sarnatska",
     "tag": "Аліна Сарнацька",
     "aliases": [],
@@ -3285,6 +3305,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Незалежна журналістка з округу Гендерсон у Техасі; 2026 року її заарештували за допис про брудну воду в місті Тринідад, велике журі відмовилося її обвинувачувати.",
       "en": "Independent journalist from Henderson County, Texas; arrested in 2026 over a post about dirty water in Trinidad, a grand jury declined to indict her."
+    }
+  },
+  {
+    "slug": "gerardo-fortuna",
+    "tag": "Джерардо Фортуна",
+    "aliases": [
+      "Gerardo Fortuna"
+    ],
+    "name": {
+      "uk": "Джерардо Фортуна",
+      "en": "Gerardo Fortuna"
+    },
+    "role": {
+      "uk": "журналіст Politico, автор розсилки Brussels Playbook",
+      "en": "POLITICO journalist, author of the Brussels Playbook newsletter"
+    },
+    "summary": {
+      "uk": "Журналіст Politico в Брюсселі, автор ранкової розсилки Brussels Playbook; раніше писав для Euronews та Euractiv.",
+      "en": "Brussels-based POLITICO journalist and author of the Brussels Playbook morning newsletter; previously wrote for Euronews and Euractiv."
     }
   },
   {

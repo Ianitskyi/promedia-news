@@ -1,0 +1,55 @@
+{
+  "slug": "ali-walker",
+  "group": "intl",
+  "country": "Бельгія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Алі Вокер",
+    "en": "Ali Walker"
+  },
+  "sort": {
+    "uk": "Вокер Алі",
+    "en": "Walker Ali"
+  },
+  "aliases": [
+    "Ali Walker",
+    "Alistair Walker"
+  ],
+  "role": {
+    "uk": "старший редактор європейських новин Politico",
+    "en": "senior European news editor at POLITICO"
+  },
+  "summary": {
+    "uk": "Старший редактор європейських новин Politico, працює у виданні з 2016 року.",
+    "en": "Senior European news editor at POLITICO, with the outlet since 2016."
+  },
+  "bio": {
+    "uk": "Алі Вокер — редактор родом із Шотландії, старший редактор європейських новин Politico. У виданні працює з 2016 року: починав у Брюсселі цифровим продюсером і дизайнером друкованої версії, був заступником випускового редактора, згодом очолив трансатлантичну команду термінових новин.\n\nУ грудні 2026 року бельгійські спецслужби повідомили, що пан Алі був ціллю комерційної шпигунської програми; чи був його телефон заражений, підтвердити не вдалося.",
+    "en": "Ali Walker, a native of Scotland, is senior European news editor at POLITICO. He joined the outlet in 2016 as a digital producer and print designer in Brussels, became deputy production editor and later led its transatlantic breaking news team.\n\nIn December 2026 Belgian intelligence services reported that he had been targeted with commercial spyware; investigators could not confirm that his phone was infected."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Politico"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Editor & Publisher: POLITICO names Alistair Walker editor, Global Breaking News",
+      "url": "https://editorandpublisher.com/stories/politico-names-alistair-walker-editor-global-breaking-news,252312"
+    },
+    {
+      "title": "LinkedIn: Ali Walker",
+      "url": "https://be.linkedin.com/in/aliwalker24"
+    },
+    {
+      "title": "Двох журналістів Politico в Брюсселі атакували шпигунською програмою",
+      "url": "https://news.promedia.report/article/dvokh-zhurnalistiv-politico-atakuvaly-shpyhunskoiu-prohramoiu"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://be.linkedin.com/in/aliwalker24",
+    "quote": "Ali Walker"
+  },
+  "updated": "2026-12-22"
+}

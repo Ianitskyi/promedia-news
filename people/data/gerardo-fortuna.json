@@ -1,0 +1,54 @@
+{
+  "slug": "gerardo-fortuna",
+  "group": "intl",
+  "country": "Бельгія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джерардо Фортуна",
+    "en": "Gerardo Fortuna"
+  },
+  "sort": {
+    "uk": "Фортуна Джерардо",
+    "en": "Fortuna Gerardo"
+  },
+  "aliases": [
+    "Gerardo Fortuna"
+  ],
+  "role": {
+    "uk": "журналіст Politico, автор розсилки Brussels Playbook",
+    "en": "POLITICO journalist, author of the Brussels Playbook newsletter"
+  },
+  "summary": {
+    "uk": "Журналіст Politico в Брюсселі, автор ранкової розсилки Brussels Playbook; раніше писав для Euronews та Euractiv.",
+    "en": "Brussels-based POLITICO journalist and author of the Brussels Playbook morning newsletter; previously wrote for Euronews and Euractiv."
+  },
+  "bio": {
+    "uk": "Джерардо Фортуна — журналіст, який працює в Брюсселі й пише про європейську політику. Він автор ранкової розсилки Politico Brussels Playbook. Раніше писав для Euronews, а в Euractiv був редактором напряму сільського господарства й довкілля.\n\nУ грудні 2026 року бельгійські спецслужби повідомили, що пан Джерардо став ціллю комерційної шпигунської програми: його конфіденційну розмову перехопили, а запис виклали на YouTube.",
+    "en": "Gerardo Fortuna is a Brussels-based journalist covering European politics. He is an author of POLITICO's Brussels Playbook morning newsletter. He previously wrote for Euronews and was agriculture and environment editor at Euractiv.\n\nIn December 2026 Belgian intelligence services reported that he had been targeted with commercial spyware: a confidential call of his was intercepted and the recording was posted on YouTube."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Politico"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Domani: Gerardo Fortuna",
+      "url": "https://www.editorialedomani.it/autore/-w3gyz2wr"
+    },
+    {
+      "title": "Euronews: Gerardo Fortuna",
+      "url": "https://www.euronews.com/profiles/2880"
+    },
+    {
+      "title": "Двох журналістів Politico в Брюсселі атакували шпигунською програмою",
+      "url": "https://news.promedia.report/article/dvokh-zhurnalistiv-politico-atakuvaly-shpyhunskoiu-prohramoiu"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.editorialedomani.it/autore/-w3gyz2wr",
+    "quote": "Gerardo Fortuna"
+  },
+  "updated": "2026-12-22"
+}
