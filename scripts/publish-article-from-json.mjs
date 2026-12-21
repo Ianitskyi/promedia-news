@@ -222,6 +222,15 @@ function fillCaption(cover, credit) {
 
 // Метадані обкладинки для cover_crop_data: alt, підпис і, за потреби, точки фокусу кадру
 // (cover.focus = {mobile, desktop, feed, social}, кожна {x, y} у відсотках) — ті самі, що виставляє адмінка.
+// Англійська обкладинка (22.12.2026, картка BRIEF): cover.urlEn (+ cover.altEn) показується в усіх версіях,
+// крім української. Для вже опублікованої новини — з "coverEnRevision" = "revision"; українська не змінюється.
+function englishCoverSql(a) {
+  if (!a.cover?.urlEn) return '';
+  if (!/^\/img\/[a-z0-9/_-]+\.(jpe?g|png|webp)$/i.test(a.cover.urlEn)) throw Error('cover.urlEn must be a same-site /img/ path: ' + a.slug);
+  if (!existsSync(join('public', a.cover.urlEn))) throw Error(`cover.urlEn file not found: public${a.cover.urlEn}`);
+  const meta = q(JSON.stringify({alt: a.cover.altEn || a.cover.alt || '', ...(a.cover.caption ? {caption: a.cover.caption} : {})}));
+  return ['en', 'crh'].map(l => `cover_image_url_${l} = ${q(a.cover.urlEn)}, cover_crop_data_${l} = ${meta}`).join(', ');
+}
 function coverMeta(a) {
   const c = a.cover || {};
   const meta = {};
@@ -698,6 +707,7 @@ for (const f of files) {
       card_style = ${cardStyleSql},
       ${newCover ? `cover_image_url = ${q(newCover)}, cover_crop_data = ${q(coverMeta(a))},` : ''}
       ${!newCover && focusSql ? `cover_crop_data = ${focusSql},` : ''}
+      ${a.coverEnRevision && a.coverEnRevision === a.revision && a.cover?.urlEn ? englishCoverSql(a) + ',' : ''}
       updated_at = ${q(updatedAt)}
     WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});
     ${revisionBodyUpdates(a, marker)}
@@ -768,6 +778,7 @@ for (const f of files) {
     JSON.stringify(a.tags || []), JSON.stringify(Array.isArray(a.relatedMediaIds) ? a.relatedMediaIds : [])].map(q).join(', ')}, ${a.isImportant ? 1 : 0}, ${q(a.cardStyle || 'auto')},
     ${scheduledFor ? "'draft'" : "'published'"}, ${Number(author.id)}, ${q(published)}, ${q(now)}, ${q(now)}
   WHERE NOT EXISTS (SELECT 1 FROM articles WHERE slug = ${q(a.slug)});
+  ${a.cover?.urlEn ? `UPDATE articles SET ${englishCoverSql(a)} WHERE slug = ${q(a.slug)};` : ''}
   ${bodyUpdates(a)}
   ${!scheduledFor && a.cardStyle === 'hero' ? `UPDATE articles SET card_style = 'auto' WHERE card_style = 'hero' AND status = 'published' AND slug <> ${q(a.slug)};` : ''}
   ${scheduledFor ? `${SCHEDULE_TABLE_SQL};
