@@ -23,7 +23,7 @@
     "licence": "фото з публічної сторінки Facebook (виняток за рішенням Андрія Яніцького)"
   },
   "decision": "Andrii Ianitskyi",
-  "isImportant": false,
+  "isImportant": true,
   "cardStyle": "image",
   "approvedBy": {
     "name": "Андрій Яніцький",
@@ -33,7 +33,9 @@
     "session": "Claude, проєкт ProMedia News",
     "urgentQuote": "Ок, став негайно",
     "changesQuote": "Ок, став негайно",
-    "changesAt": "2026-12-21T15:35:00+02:00"
+    "changesAt": "2026-12-21T15:35:00+02:00",
+    "importantQuote": "Я ж сказав, що це важливо. Чого ти важливою не виділив помаранчевим кольором заголовок?",
+    "importantAt": "2026-12-21T15:59:00+02:00"
   },
   "preparedAt": "2026-12-21",
   "selfCheck": [
@@ -70,5 +72,5 @@
   "bodyMdCrh": "Ukrain strategik kommunikatsiyalar mutehassısı **Lübov Tsıbulska** 13 yaşındaki qızı Terezanıñ vefat etkeni aqqında bildirdi. Anasınıñ sözlerine köre, qıznı intiharğa Telegramdaki cemaatler ketirdi.\n\n2021 senesi Lübov hanım Ukrayina Medeniyet ve informatsiya siyaseti nazirligi yanındaki Strategik kommunikatsiyalar ve informatsiya telükesizligi merkezine [reberlik etmege başladı](https://armyinform.com.ua/2021/03/19/czentr-strategichnyh-komunikaczij-ta-informaczijnoyi-bezpeky-pry-mkip-ocholyt-lyubov-czybulska/), şimdi ise Join Ukraine cemiyet teşkilatına reberlik ete. Facia aqqında o Facebookta yazdı, dep [bildire](https://imi.org.ua/news/lyubov-tsybulska-zaklykala-zakryty-telegram-ta-uhvalyty-zakon-pro-tsyfrovu-bezpeku-ditej) Ommaviy informatsiya institutı (OII) — ukrain mediya kontrol teşkilatı.\n\nLübov Tsıbulskanıñ ömür arqadaşı — brigada generalı, Ukrayina Qaramanı **Serhii Sobko**. O, 2026 senesiniñ avgust ayından berli Ukrayina Silâlı Quvetleri baş qumandanı Mykhailo Drapatyiniñ muavini vazifelerini [icra ete](https://espreso.tv/viyskovi-novyny-noviy-zastupnik-drapatogo-khto-takiy-general-sergiy-sobko-geroy-ukraini-i-prikhilnik-reform-u-zsu).\n\nLübov hanımnıñ sözlerine köre, qızı olğan inglizce telegram-kanallarda ve gruppalarda balalarnı özüne zarar ketirmege teşvik etkenler, ana-babağa yalan söylemege ve ana-baba nezaretini aylanıp keçmege ögretkenler, ilimge zıt nazariyelerni ve faşist körüşlerni yaydılar, ve ukrain askerlerine qarşı areketlerge cel ettiler. ==«Men emin olaraq ayta bilem ki, anda balalarnı belli bir programmalav ola»==, — dep yazdı o.\n\nAnası qızını Telegramnıñ zararına ve gruppalarda yazılğan şeylerniñ doğru olmağanına inandırmaq içün çoq vaqıt sarf etkenini ayttı, amma bir zamandan soñ qız oña inanmaz oldı. Şimdi qıznıñ cihazları tedqiq etile. Anda rus izi olğanı şimdilik tesbit etilmedi, amma Lübov hanımnıñ fikirince, o pek ihtimal ki edi.\n\nO, Telegramnı qapatmağa ve balalarnıñ dijital telükesizligi aqqında qanun qabul etmege çağırdı, böyle ğayıp yaşağan ana-babalardan ise oña yazmalarını rica etti.\n\nProMedia ailege taziyesini bildire.\n\n**Eger siz ya da balañız destekke muhtac olsañız (Ukrayinada):**\n\n- [Milliy balalar qaynar hattı](https://www.unicef.org/ukraine/stories/hot-lines): **116 111** (mobil telefondan) ya da **0 800 500 225** (mobil ya da sabit telefondan)\n- Eger ayatqa telüke olsa — **112**\n\n## ProMediada Telegram aqqında daa\n\n- [Ukrain telegram-kanallarında rus bukmekeriniñ reklaması tapıldı](https://news.promedia.report/crh/article/reklamu-rosiiskoho-bukmekera-znaishly-v-ukrainskykh-telegram-kanalakh)\n- [Üç büyük telegram-kanalınıñ ihtimalli saipleri SBU ihtiyatında](https://news.promedia.report/crh/article/ymovirni-vlasnyky-trokh-telehram-kanaliv-u-zapasi-sbu)\n- [Iordaniya ve Iraq bir künde Telegramnı blokladılar](https://news.promedia.report/crh/article/yordaniia-ta-irak-za-odyn-den-zablokuvaly-telegram)\n\n---\n\n*Fotoresim: Tereza, Lübov Tsıbulskanıñ qızı. Fotoresim: Lübov Tsıbulskanıñ Facebook saifesi.*\n\n*[OII](https://imi.org.ua/news/lyubov-tsybulska-zaklykala-zakryty-telegram-ta-uhvalyty-zakon-pro-tsyfrovu-bezpeku-ditej), [LB.ua](https://lb.ua/society/2026/12/21/789964_kerivnitsya_join_ukraine_lyubov.html), [Espreso](https://espreso.tv/viyskovi-novyny-noviy-zastupnik-drapatogo-khto-takiy-general-sergiy-sobko-geroy-ukraini-i-prikhilnik-reform-u-zsu), [ArmyInform](https://armyinform.com.ua/2021/03/19/czentr-strategichnyh-komunikaczij-ta-informaczijnoyi-bezpeky-pry-mkip-ocholyt-lyubov-czybulska/) ve [YUNİSEF](https://www.unicef.org/ukraine/stories/hot-lines) malümatlarına köre.*\n\n*Bu metin SZ yardımı ile ilk menbalarğa köre azırlandı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
   "urgent": true,
   "publishAt": "2026-12-21T15:45:00+02:00",
-  "revision": "2026-12-21-v1"
+  "revision": "2026-12-21-v2-important"
 }
