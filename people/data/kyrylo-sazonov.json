@@ -1,0 +1,64 @@
+{
+  "slug": "kyrylo-sazonov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Кирило Сазонов",
+    "en": "Kyrylo Sazonov"
+  },
+  "sort": {
+    "uk": "Сазонов Кирило",
+    "en": "Sazonov Kyrylo"
+  },
+  "aliases": [
+    "Кирило Правдоруб"
+  ],
+  "role": {
+    "uk": "колишній журналіст із Донецька, блогер, військовослужбовець ЗСУ",
+    "en": "former journalist from Donetsk, blogger, serviceman of the Armed Forces of Ukraine"
+  },
+  "summary": {
+    "uk": "Колишній журналіст із Донецька, блогер під псевдонімом Кирило Правдоруб; з 2022 року служив у ЗСУ. Помер у ніч на 21 грудня 2026 року.",
+    "en": "Former journalist from Donetsk and blogger known as Kyrylo Pravdorub; served in the Ukrainian army from 2022. Died on the night of 21 December 2026."
+  },
+  "bio": {
+    "uk": "Кирило Сазонов народився в Донецьку й працював там журналістом до 2014 року, коли місто захопила Росія. Повномасштабне вторгнення зустрів у Бучі: евакуював дружину й дітей і вступив до війська, розповідав він АрміяInform 2023 року. За його словами в інтерв'ю Армія FM (2025), спершу служив у добровольчому формуванні територіальної громади, згодом — у 41-й окремій механізованій бригаді, воював на Куп'янському напрямку, у Часовому Яру, на Сумщині й Курщині. У соцмережах був відомий під псевдонімом Кирило Правдоруб; його YouTube-канал мав 112 тисяч підписників. Помер у ніч на 21 грудня 2026 року; друг родини Костянтин Павлов назвав причиною хворобу серця, побратим Костянтин Прошинський — хвороби й травми, отримані на фронті.",
+    "en": "Kyrylo Sazonov was born in Donetsk and worked there as a journalist until 2014, when Russia seized the city. He met the full-scale invasion in Bucha, evacuated his wife and children and joined the army, he told ArmyInform in 2023. As he told Army FM in 2025, he first served in a territorial community volunteer unit and later in the 41st Separate Mechanised Brigade, fighting near Kupiansk, in Chasiv Yar and in the Sumy and Kursk regions. Online he was known as Kyrylo Pravdorub; his YouTube channel had 112,000 subscribers. He died on the night of 21 December 2026; family friend Kostiantyn Pavlov said the cause was heart disease, fellow soldier Kostiantyn Proshynskyi said it was illnesses and injuries sustained at the front."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Донецьк"
+    ],
+    [
+      "Псевдонім",
+      "Кирило Правдоруб"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Sazonov"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://armyinform.com.ua/2023/03/07/zminyv-gadzhet-na-avtomat-speczpryznachenecz-i-top-bloger-kyrylo-sazonov/",
+    "quote": "Кирило Сазонов — дуже відомий блогер та політичний експерт"
+  },
+  "sources": [
+    {
+      "title": "«Детектор медіа»: Помер військовий і блогер Кирило Сазонов, 21.12.2026",
+      "url": "https://detector.media/infospace/article/254855/2026-12-21-pomer-viyskovyy-i-bloger-kyrylo-sazonov/"
+    },
+    {
+      "title": "АрміяInform: «Змінив гаджет на автомат»: спецпризначенець і топ-блогер Кирило Сазонов, 07.03.2023",
+      "url": "https://armyinform.com.ua/2023/03/07/zminyv-gadzhet-na-avtomat-speczpryznachenecz-i-top-bloger-kyrylo-sazonov/"
+    },
+    {
+      "title": "Армія FM: «Наше головне завдання — вбити ворога і повернутись живими», 07.01.2025",
+      "url": "https://www.armyfm.com.ua/nashe-holovne-zavdannia--vbyty-voroha-i-povernutys-zhyvymy--viiskovosluzhbovets--ombr-kyrylo-sazonov/"
+    }
+  ],
+  "updated": "2026-12-21"
+}
