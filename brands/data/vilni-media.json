@@ -1,0 +1,49 @@
+{
+  "slug": "vilni-media",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Vilni Media",
+    "en": "Vilni Media"
+  },
+  "sort": {
+    "uk": "Vilni Media",
+    "en": "Vilni Media"
+  },
+  "aliases": [
+    "Вільні Медіа (США)"
+  ],
+  "match": [
+    "Vilni Media"
+  ],
+  "type": {
+    "uk": "онлайн-медіа для українців у США",
+    "en": "online outlet for Ukrainians in the US"
+  },
+  "summary": {
+    "uk": "Новинний сайт для українських громад у США, який працює з весни 2024 року.",
+    "en": "News site for Ukrainian communities in the US, running since spring 2024."
+  },
+  "bio": {
+    "uk": "Vilni Media створили українці в Америці; сайт працює з весни 2024 року. У команді — журналісти з України, а також автори-українці, американці українського походження й друзі України в США."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "весна 2024"
+    ]
+  ],
+  "website": "https://vilni-media.com",
+  "sources": [
+    {
+      "title": "Ukrainian Book Challenge: Media Partners — Vilni Media",
+      "url": "https://ukrainianbookchallenge.org/parent_type/media_partners"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

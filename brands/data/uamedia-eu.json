@@ -1,0 +1,48 @@
+{
+  "slug": "uamedia-eu",
+  "group": "intl",
+  "country": "—",
+  "kind": "online",
+  "name": {
+    "uk": "uamedia.eu",
+    "en": "uamedia.eu"
+  },
+  "sort": {
+    "uk": "uamedia.eu",
+    "en": "uamedia.eu"
+  },
+  "aliases": [
+    "UA Media"
+  ],
+  "match": [
+    "uamedia.eu"
+  ],
+  "type": {
+    "uk": "сайт для українців у країнах Європи (не оновлюється)",
+    "en": "site for Ukrainians in European countries (inactive)"
+  },
+  "summary": {
+    "uk": "Сайт для українців у 16 країнах, який перестав оновлюватися у вересні 2024 року.",
+    "en": "Site for Ukrainians in 16 countries that stopped updating in September 2024."
+  },
+  "bio": {
+    "uk": "uamedia.eu був розрахований на українців у 16 країнах. За даними Інституту масової інформації, сайт перестав оновлюватися у вересні 2024 року."
+  },
+  "facts": [
+    [
+      "Стан",
+      "не оновлюється з вересня 2024"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ІМІ: Забута діаспора (січень 2025)",
+      "url": "https://imi.org.ua/monitorings/zabuta-diaspora-yak-ukrayini-pobuduvaty-efektyvni-komunikatsiyi-zi-svoyimy-gromadyanamy-za-kordonom-i65955"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

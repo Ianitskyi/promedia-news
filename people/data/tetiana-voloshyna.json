@@ -1,0 +1,51 @@
+{
+  "slug": "tetiana-voloshyna",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Тетяна Волошина",
+    "en": "Tetiana Voloshyna"
+  },
+  "sort": {
+    "uk": "Волошина Тетяна",
+    "en": "Voloshyna Tetiana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновниця «Свого радіо» в Німеччині",
+    "en": "founder of Svoe Radio in Germany"
+  },
+  "summary": {
+    "uk": "Колишня працівниця українських радіостанцій, яка в Геттінгені запустила онлайн-радіо «Своє радіо».",
+    "en": "Former Ukrainian radio worker who launched the online station Svoe Radio in Göttingen."
+  },
+  "bio": {
+    "uk": "Тетяна Волошина раніше працювала на українських радіостанціях, зокрема на «Мелодія-ФМ». 2022 року виїхала з Києва до Німеччини; у Геттінгені працює вихователькою в дитсадку й викладає в українській школі. Власним коштом запустила онлайн-радіо з українською музикою «Своє радіо»."
+  },
+  "facts": [
+    [
+      "Проєкт",
+      "«Своє радіо»"
+    ],
+    [
+      "Місто",
+      "Геттінген"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ШоТам: Переселенка з України заснувала в Німеччині онлайн-радіо (27.04.2026)",
+      "url": "https://shotam.info/pereselenka-z-ukrainy-zapustyla-v-nimechchyni-onlayn-radio-z-ukrainskoiu-muzykoiu/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21",
+  "nameEvidence": {
+    "url": "https://shotam.info/pereselenka-z-ukrainy-zapustyla-v-nimechchyni-onlayn-radio-z-ukrainskoiu-muzykoiu/",
+    "quote": "Українка Тетяна Волошина власним коштом запустила у Німеччині"
+  }
+}

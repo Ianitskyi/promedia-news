@@ -1,0 +1,73 @@
+{
+  "slug": "slawa-tv",
+  "group": "intl",
+  "country": "Польща",
+  "kind": "tv",
+  "name": {
+    "uk": "Slawa TV",
+    "en": "Slawa TV"
+  },
+  "sort": {
+    "uk": "Slawa TV",
+    "en": "Slawa TV"
+  },
+  "aliases": [
+    "Slawa.tv",
+    "Sława TV",
+    "SLAWA TV"
+  ],
+  "match": [
+    "Slawa TV",
+    "Slawa.tv",
+    "Sława TV"
+  ],
+  "type": {
+    "uk": "україномовна редакція польського мовника TVP",
+    "en": "Ukrainian-language newsroom of Polish broadcaster TVP"
+  },
+  "summary": {
+    "uk": "Україномовна редакція польського мовника TVP, яка мовить з 3 березня 2025 року; керівниця — Марія Гурська.",
+    "en": "Ukrainian-language newsroom of Polish broadcaster TVP, on air since 3 March 2025, headed by Mariia Hurska."
+  },
+  "bio": {
+    "uk": "Slawa TV почала мовлення 3 березня 2025 року як україномовна редакція польського мовника TVP; спершу — окремою смугою на супутниковому каналі «Белсат». За даними самої редакції, її фінансує Міністерство закордонних справ Польщі.\n\nУ лютому 2026 року керівниця Марія Гурська розповідала «Детектору медіа», що редакція робить п'ять годин власного контенту на добу і з вересня 2026 року планує стати окремим цілодобовим каналом."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "3 березня 2025"
+    ],
+    [
+      "Керівниця",
+      "Марія Гурська"
+    ],
+    [
+      "Фінансування",
+      "МЗС Польщі"
+    ]
+  ],
+  "website": "https://slawa.tv",
+  "sources": [
+    {
+      "title": "Радіо Свобода: Польський мовник TVP запустив українську редакцію Slawa TV (03.03.2025)",
+      "url": "https://www.radiosvoboda.org/a/news-slava-tv-ukrayinska-redaktsiya-polshcha/33334430.html"
+    },
+    {
+      "title": "Детектор медіа: Slawa TV планує 2026 року стати цілодобовим каналом (24.02.2026)",
+      "url": "https://detector.media/infospace/article/247903/2026-02-24-slawa-tv-planuie-2026-roku-staty-tsilodobovym-kanalom/"
+    },
+    {
+      "title": "Детектор медіа: інтерв'ю з Марією Гурською (24.02.2026)",
+      "url": "https://detector.media/community/article/247898/2026-02-24-mariya-gurska-slawa-tv-my-bachymo-sotsiologiyu-yaka-pokazuie-nevtishni-tendentsii-ale-liderske-seredovyshche-polshchi-rishuche-pidtrymuie-ukrainu/"
+    },
+    {
+      "title": "YouTube-канал Slawa TV: опис відео про фінансування редакції",
+      "url": "https://www.youtube.com/watch?v=EcW11yC577o"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

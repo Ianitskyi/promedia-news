@@ -1,0 +1,55 @@
+{
+  "slug": "ucan-radio",
+  "group": "intl",
+  "country": "Канада",
+  "kind": "radio",
+  "name": {
+    "uk": "UCAN Radio",
+    "en": "UCAN Radio"
+  },
+  "sort": {
+    "uk": "UCAN Radio",
+    "en": "UCAN Radio"
+  },
+  "aliases": [],
+  "match": [
+    "UCAN Radio"
+  ],
+  "type": {
+    "uk": "українське цифрове радіо з Калгарі",
+    "en": "Ukrainian digital radio from Calgary"
+  },
+  "summary": {
+    "uk": "Україномовне цифрове радіо з Калгарі для українців у Канаді; засновник — Дмитро Господінов.",
+    "en": "Ukrainian-language digital radio from Calgary; founder Dmytro Gospodinov."
+  },
+  "bio": {
+    "uk": "UCAN Radio — україномовне цифрове радіо з Калгарі, яке транслює музику, новини, подкасти й шоу українською та англійською. Засновник Дмитро Господінов, сам іммігрант, розповідав, що половину доходу від реклами радіо віддає на підтримку України."
+  },
+  "facts": [
+    [
+      "Засновник",
+      "Дмитро Господінов"
+    ],
+    [
+      "Місто",
+      "Калгарі"
+    ]
+  ],
+  "website": "https://www.ucanradio.com",
+  "sources": [
+    {
+      "title": "UCAN Radio: Про нас",
+      "url": "https://www.ucanradio.com/pro-nas"
+    },
+    {
+      "title": "Innovate Calgary: UCAN Radio (22.04.2024)",
+      "url": "https://innovatecalgary.com/news/ucan-radio-empowering-ukrainians-in-canada-through-innovation-and-community/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

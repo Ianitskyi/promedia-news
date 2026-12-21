@@ -1,0 +1,50 @@
+{
+  "slug": "platform-ua",
+  "group": "intl",
+  "country": "—",
+  "kind": "online",
+  "name": {
+    "uk": "Platform.ua",
+    "en": "Platform.ua"
+  },
+  "sort": {
+    "uk": "Platform.ua",
+    "en": "Platform.ua"
+  },
+  "aliases": [],
+  "match": [
+    "Platform.ua"
+  ],
+  "type": {
+    "uk": "незалежне онлайн-медіа для української діаспори",
+    "en": "independent online outlet for the Ukrainian diaspora"
+  },
+  "summary": {
+    "uk": "Онлайн-медіа для українців у Великій Британії, Канаді та США, засноване Дмитром Занею; запрацювало 2025 року.",
+    "en": "Online outlet for Ukrainians in the UK, Canada and the US, founded by Dmytro Zania in 2025."
+  },
+  "bio": {
+    "uk": "Про запуск Platform.ua навесні 2025 року повідомив засновник Дмитро Заня. На старті в команді було троє людей, які працювали самостійно й вкладали власні кошти; серед можливих джерел доходу вони називали донати читачів і гранти."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "2025"
+    ],
+    [
+      "Засновник",
+      "Дмитро Заня"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Детектор медіа: За кордоном запрацювало незалежне онлайн-медіа для української діаспори (01.04.2025)",
+      "url": "https://detector.media/infospace/article/239595/2025-04-01-za-kordonom-zapratsyuvalo-nezalezhne-onlayn-media-dlya-ukrainskoi-diaspory/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}
