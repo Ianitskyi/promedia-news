@@ -1,0 +1,73 @@
+{
+  "slug": "vid-novyn-do-pravdy-mediini-sela",
+  "title": "Гра «Скільки від Новин до Правди»",
+  "excerpt": "В Україні є п'ять сіл Новини, село Новина і два села Правда. Оберіть на мапі свою пару й дізнайтеся, скільки між ними кілометрів.",
+  "bodyMd": "В Україні є п'ять сіл Новини, одне село Новина і два села Правда. ГО «ПроМедіа» (ProMedia) порахувала, скільки між ними їхати.\n\nУсі вони значаться в [Кодифікаторі адміністративно-територіальних одиниць](https://ukrstat.gov.ua/klasf/nac_kls/tab_kato.htm) — переліку всіх міст, селищ і сіл країни. Найкоротший шлях, за розрахунком маршрутизатора [OSRM](https://project-osrm.org/), — 394,7 кілометра: від Новин у Курненській громаді на Житомирщині до Правди у Слобідській громаді на Одещині. Найдовший — 1187,9 кілометра, від Новин під Яворовом на Львівщині до Правди на Дніпропетровщині.\n\nОберіть свою пару:\n\n[embed](/embeds/novyny-pravda-karta?lang=uk)\n*Оберіть одне із сіл Новини чи Новина, а тоді Правду чи Видумку, щоб побачити маршрут і відстань. Дані: КАТОТТГ, OpenStreetMap, OSRM. Мапа: ProMedia.*\n\nОкрім того, є дві Видумки, і обидві на Житомирщині. Від житомирських Новин до пулинської Видумки — 21,3 кілометра, 17 хвилин машиною. ==Від Новин до Видумки майже вдвадцятеро ближче, ніж до Правди.==\n\nА як живуть одні з Новин, показує відеосюжет каналу «Волинь ЗМІ»:\n\n[youtube](https://www.youtube.com/watch?v=T6uVzygLZig)\n\n---\n\n*Фото на обкладинці: В'їзний знак села Новина на Коростенщині. Фото: «Коростень-Інфо».*\n\n*Джерела: Кодифікатор адміністративно-територіальних одиниць та територій територіальних громад (редакція від 25 листопада 2026 року), маршрутизатор OSRM, OpenStreetMap.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Ексклюзив",
+    "ігри"
+  ],
+  "cover": {
+    "url": "/img/news/novyna-znak-korosten-info.jpg",
+    "licence": "фото сайту «Коростень-Інфо» (без відкритої ліцензії); файл надіслав і обрав Андрій Яніцький 21.12.2026",
+    "alt": "Жовто-червоний в'їзний знак «с. Новина» на постаменті з намальованими соняшниками",
+    "caption": {
+      "uk": "В'їзний знак села Новина на Коростенщині. Фото: «Коростень-Інфо».",
+      "en": "The entrance sign of the village of Novyna near Korosten. Photo: Korosten-Info.",
+      "crh": "Korosten yanındaki Novyna köyüniñ kiriş belgisi. Fotoresim: «Korosten-Info»."
+    },
+    "sourceUrl": "https://www.korosten-info.com/o-rajone/sela-korostenskogo-rajona/novina"
+  },
+  "relatedMediaIds": [],
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "cardStyle": "image",
+  "tts": false,
+  "publishAt": "2026-12-21T13:30:00+02:00",
+  "revision": "2026-12-21-v1",
+  "preparedAt": "2026-12-20",
+  "bodyCommons": {},
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Кількість сіл — з Кодифікатора https://ukrstat.gov.ua/klasf/nac_kls/tab_kato.htm (редакція 25.11.2026); відстані 394,7, 1187,9 і 21,3 км — розрахунок https://project-osrm.org/ від 20.12.2026."
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Співвідношення 394,7 : 21,3 = 18,5 подано як «майже вдвадцятеро ближче», а не «вдвадцятеро»."
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Кількість сіл узято з самого Кодифікатора, а не з переказів: «В Україні є п'ять сіл Новини, одне село Новина і два села Правда»; відстані пораховано самостійно в OSRM."
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що таке Кодифікатор: «переліку всіх міст, селищ і сіл країни»; маршрутизатор названо з посиланням на сайт OSRM."
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; назви громад і областей звірено з Кодифікатором: «Курненській громаді на Житомирщині», «Слобідській громаді на Одещині»."
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст власний і короткий, структура своя, чужих цитат немає; фраза «Від Новин до Видумки майже вдвадцятеро ближче» — наша."
+    }
+  ],
+  "titleEn": "The game “How far is it from News to Truth”",
+  "excerptEn": "Ukraine has five villages called Novyny (News), one called Novyna and two called Pravda (Truth). Pick a pair on the map and see how many kilometres lie between them.",
+  "bodyMdEn": "Ukraine has five villages called Novyny (“News”), one called Novyna (“A piece of news”) and two called Pravda (“Truth”). ProMedia has worked out how far apart they are.\n\nAll of them are listed in Ukraine’s [Codifier of administrative-territorial units](https://ukrstat.gov.ua/klasf/nac_kls/tab_kato.htm) — the official list of every city, town and village in the country. The shortest route, according to the [OSRM](https://project-osrm.org/) route planner, is 394.7 kilometres: from Novyny in the Kurne community in Zhytomyr region to Pravda in the Slobidka community in Odesa region. The longest is 1,187.9 kilometres, from Novyny near Yavoriv in Lviv region to Pravda in Dnipropetrovsk region.\n\nChoose your pair:\n\n[embed](/embeds/novyny-pravda-karta?lang=en)\n*Pick one of the villages called Novyny or Novyna, then Pravda (Truth) or Vydumka (Fiction), to see the route and the distance. Data: Ukraine’s Codifier, OpenStreetMap, OSRM. Map: ProMedia.*\n\nOn top of that, there are two villages called Vydumka (“Fiction”), and both are in Zhytomyr region. From the Novyny in Zhytomyr region to Vydumka in the Pulyny community it is 21.3 kilometres, a 17-minute drive. ==From News to Fiction is almost twenty times closer than to Truth.==\n\nAnd here is how people live in one of the villages called Novyny, in a video report by the Volyn ZMI channel:\n\n[youtube](https://www.youtube.com/watch?v=T6uVzygLZig)\n\n---\n\n*Cover photo: The entrance sign of the village of Novyna near Korosten. Photo: Korosten-Info.*\n\n*Sources: Codifier of administrative-territorial units and territories of territorial communities (version of 25 November 2026), the OSRM route planner, OpenStreetMap.*\n\n*This text was prepared with the help of AI on a brief from ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "«Haberlerden Doğrulıqqa ne qadar» oyunı",
+  "excerptCrh": "Ukrayinada Novyny (Haberler) adlı beş köy, Novyna adlı bir köy ve Pravda (Doğrulıq) adlı eki köy bar. Haritada öz çiftiñizni saylañız ve aralarında qaç kilometr olğanını bilip alıñız.",
+  "bodyMdCrh": "Ukrayinada Novyny («Haberler») adlı beş köy, Novyna («Haber») adlı bir köy ve Pravda («Doğrulıq») adlı eki köy bar. ProMedia olar arasında ne qadar yol olğanını esapladı.\n\nOlarnıñ episi Ukrayinanıñ [Memuriy-territorial birlikleri kodifikatorında](https://ukrstat.gov.ua/klasf/nac_kls/tab_kato.htm) yazılı — bu memleketniñ episi şeerleri, qasabaları ve köyleriniñ resmiy cedveli. [OSRM](https://project-osrm.org/) marşrut planlayıcısınıñ esabına köre, eñ qısqa yol 394,7 kilometr: Jıtomır vilâyetiniñ Kurne cemaatındaki Novynydan Odesa vilâyetiniñ Slobidka cemaatındaki Pravdağa qadar. Eñ uzun yol — 1187,9 kilometr, Lviv vilâyetinde Yavoriv yanındaki Novynydan Dnipropetrovsk vilâyetindeki Pravdağa qadar.\n\nÖz çiftiñizni saylañız:\n\n[embed](/embeds/novyny-pravda-karta?lang=crh)\n*Novyny ya da Novyna köylerinden birini, soñ Pravda (Doğrulıq) ya da Vydumka (Uydurma) köyüni saylañız — marşrut ve mesafe kösterilecek. Malümatlar: Kodifikator, OpenStreetMap, OSRM. Harita: ProMedia.*\n\nBundan ğayrı, Vydumka («Uydurma») adlı eki köy bar, ekisi de Jıtomır vilâyetinde. Jıtomır vilâyetindeki Novynydan Pulyny cemaatındaki Vydumkağa qadar — 21,3 kilometr, maşnada 17 daqqa. ==Haberlerden Uydurmağa qadar Doğrulıqqa qadardan taqriben yigirmi kere yaqın.==\n\nNovyny köylerinden birinde insanlar nasıl yaşağanını «Volyn ZMI» kanalınıñ video hikâyesi köstere:\n\n[youtube](https://www.youtube.com/watch?v=T6uVzygLZig)\n\n---\n\n*Qapaqtaki fotoresim: Korosten yanındaki Novyna köyüniñ kiriş belgisi. Fotoresim: «Korosten-Info».*\n\n*Menbalar: Memuriy-territorial birlikleri ve territorial cemaatlar territoriyaları kodifikatorı (25 noyabr 2026 senesi versiyası), OSRM marşrut planlayıcısı, OpenStreetMap.*\n\n*Bu metin ProMedia-nıñ vazifesine köre SZ yardımı ile azırlandı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-21T12:32:00+02:00",
+    "quote": "Це публікуй гру і додай її карточку в розділ ігри.",
+    "session": "Поточна розмова Claude у проєкті ProMedia News на claude.ai (точний URL сесії недоступний)",
+    "textApproval": "Текст після правок у чаті 20–21.12.2026 — «Це публікуй гру і додай її карточку в розділ ігри.» (12:32), «Тобто публікую в стрічці новин, ну і в розділ ігри теж.» (12:32); вихід сьогодні як новина, заголовок «Гра «Скільки від Новин до Правди»» — вибір у питанні (12:40)",
+    "coverApproval": "public/img/news/novyna-znak-korosten-info.jpg — фото надіслав сам Андрій у чат 21.12.2026 01:33; джерело https://www.korosten-info.com/o-rajone/sela-korostenskogo-rajona/novina",
+    "factcheck": "2 проходи ChatGPT (p1, p2), факти ✅ звірено з витягом КАТОТТГ і розрахунками OSRM. Відхилено стильові пропозиції, бо формулювання вписав або погодив редактор: «вдвадцятеро», «А як живуть одні з Новин», «Окрім того…», без пояснення OSRM (редактор прибрав «зайву деталізацію»), «394,7 кілометра» — правильна форма. Застереження щодо прав на фото «Коростень-Інфо» передано редакторові."
+  }
+}
