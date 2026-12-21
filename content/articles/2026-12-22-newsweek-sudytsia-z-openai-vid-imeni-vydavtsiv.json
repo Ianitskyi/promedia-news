@@ -27,7 +27,7 @@
  "selfCheck": [
   {
    "lesson": "fact-sources",
-   "evidence": "«17 грудня», «щонайменше десятки тисяч статей», «до 150 тисяч доларів», «знищення моделей», «сотні, а ймовірно, й тисячі», умови позову — https://www.cohenmilstein.com/wp-content/uploads/2026/12/Newsweek-et-al.-v.-OpenAI-Foundation-et-al.-Class-Action-Complaint.pdf; «заснованого 1933 року» — https://www.cohenmilstein.com/news/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/; «15 грудня» — https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/; «7 грудня» — штамп на позові NYT, його викладено в нашій новині https://news.promedia.report/article/the-new-york-times-podala-do-sudu-na-spacexsi-cherez-grok"
+   "evidence": "«17 грудня», «щонайменше десятки тисяч статей», «до 150 тисяч доларів», «знищення моделей», «сотні, а ймовірно, й тисячі», умови позову — https://www.cohenmilstein.com/wp-content/uploads/2026/12/Newsweek-et-al.-v.-OpenAI-Foundation-et-al.-Class-Action-Complaint.pdf; «заснований 1933 року» — https://www.cohenmilstein.com/news/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/; «15 грудня» — https://www.nytco.com/press/the-new-york-times-and-google-expand-relationship-to-include-a-i-content-agreement/; «7 грудня» — штамп на позові NYT, його викладено в нашій новині https://news.promedia.report/article/the-new-york-times-podala-do-sudu-na-spacexsi-cherez-grok"
   },
   {
    "lesson": "fact-doubtful",
@@ -35,7 +35,7 @@
   },
   {
    "lesson": "first-source",
-   "evidence": "Позовна заява https://www.cohenmilstein.com/wp-content/uploads/2026/12/Newsweek-et-al.-v.-OpenAI-Foundation-et-al.-Class-Action-Complaint.pdf і пресреліз юридичної фірми https://www.cohenmilstein.com/news/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/; «Відповідь наводить Press Gazette» — Reuters напряму не відкрито"
+   "evidence": "Позовна заява https://www.cohenmilstein.com/wp-content/uploads/2026/12/Newsweek-et-al.-v.-OpenAI-Foundation-et-al.-Class-Action-Complaint.pdf і пресреліз юридичної фірми https://www.cohenmilstein.com/news/newsweek-files-first-in-the-nation-copyright-class-action-against-openai/; «Відповідь OpenAI наводить Press Gazette» — Reuters напряму не відкрито"
   },
   {
    "lesson": "names",
