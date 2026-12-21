@@ -512,6 +512,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "holos-diaspory",
+    "tag": "Голос діаспори",
+    "aliases": [
+      "Holos Diaspory"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Швейцарія",
+    "name": {
+      "uk": "Голос діаспори",
+      "en": "Holos Diaspory"
+    },
+    "type": {
+      "uk": "газета для українців у Швейцарії",
+      "en": "newspaper for Ukrainians in Switzerland"
+    },
+    "summary": {
+      "uk": "Незалежна газета для українців у Швейцарії, яку в березні 2026 року заснував Український культурний центр.",
+      "en": "Independent newspaper for Ukrainians in Switzerland founded in March 2026 by the Ukrainian Cultural Centre."
+    }
+  },
+  {
     "slug": "gordon",
     "tag": "Гордон",
     "aliases": [],
@@ -1356,6 +1378,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "nash-vybir",
+    "tag": "Наш вибір",
+    "aliases": [
+      "Nasz Wybór",
+      "Our Choice"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Польща",
+    "name": {
+      "uk": "Наш вибір",
+      "en": "Nash Vybir"
+    },
+    "type": {
+      "uk": "портал для українців у Польщі",
+      "en": "portal for Ukrainians in Poland"
+    },
+    "summary": {
+      "uk": "Портал для українців у Польщі, заснований 2011 року для трудових мігрантів.",
+      "en": "Portal for Ukrainians in Poland founded in 2011 for labour migrants."
+    }
+  },
+  {
     "slug": "nasha-niva",
     "tag": "Наша Ніва",
     "aliases": [
@@ -1653,6 +1698,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Один із найстаріших приватних телеканалів Грузії, заснований 1994 року в місті Руставі; голос Революції троянд, з 2019 року належить Кібару Халваші.",
       "en": "One of Georgia's oldest private TV channels, founded in 1994 in the town of Rustavi; voice of the Rose Revolution, owned by Kibar Khalvashi since 2019."
+    }
+  },
+  {
+    "slug": "svoe-radio",
+    "tag": "Своє радіо",
+    "aliases": [
+      "Svoe Radio"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Своє радіо",
+      "en": "Svoe Radio"
+    },
+    "type": {
+      "uk": "онлайн-радіо з українською музикою в Німеччині",
+      "en": "online radio with Ukrainian music in Germany"
+    },
+    "summary": {
+      "uk": "Онлайн-радіо з українською музикою, яке Тетяна Волошина запустила власним коштом у Геттінгені.",
+      "en": "Online radio with Ukrainian music launched with her own money by Tetiana Voloshyna in Göttingen."
     }
   },
   {
@@ -2577,6 +2644,32 @@ export const BRANDS = [
     "summary": {
       "uk": "Некомерційна організація, яка перевіряє дані й процеси в медіа та рекламі. Заснована 1914 року як Audit Bureau of Circulations.",
       "en": "Not-for-profit organization that verifies data and processes in media and advertising. Founded in 1914 as the Audit Bureau of Circulations."
+    }
+  },
+  {
+    "slug": "amal",
+    "tag": "Amal",
+    "aliases": [
+      "Amal Berlin",
+      "Amal, Berlin!",
+      "Amal Frankfurt",
+      "Amal News",
+      "Амаль"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Amal",
+      "en": "Amal"
+    },
+    "type": {
+      "uk": "новинна платформа для мігрантів у Німеччині",
+      "en": "news platform for migrants in Germany"
+    },
+    "summary": {
+      "uk": "Новинна платформа в Німеччині арабською, мовами дарі й фарсі та, з серпня 2022 року, українською.",
+      "en": "News platform in Germany in Arabic, Dari/Farsi and, since August 2022, Ukrainian."
     }
   },
   {
@@ -5991,6 +6084,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "novyny-sk",
+    "tag": "Novyny.sk",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Словаччина",
+    "name": {
+      "uk": "Novyny.sk",
+      "en": "Novyny.sk"
+    },
+    "type": {
+      "uk": "україномовний портал The Slovak Spectator",
+      "en": "Ukrainian-language portal by The Slovak Spectator"
+    },
+    "summary": {
+      "uk": "Україномовний портал для українців у Словаччині, який The Slovak Spectator і Petit Press відкрили у квітні 2022 року.",
+      "en": "Ukrainian-language portal for Ukrainians in Slovakia opened by The Slovak Spectator and Petit Press in April 2022."
+    }
+  },
+  {
     "slug": "npr",
     "tag": "NPR",
     "aliases": [
@@ -6231,6 +6344,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "platform-ua",
+    "tag": "Platform.ua",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "—",
+    "name": {
+      "uk": "Platform.ua",
+      "en": "Platform.ua"
+    },
+    "type": {
+      "uk": "незалежне онлайн-медіа для української діаспори",
+      "en": "independent online outlet for the Ukrainian diaspora"
+    },
+    "summary": {
+      "uk": "Онлайн-медіа для українців у Великій Британії, Канаді та США, засноване Дмитром Занею; запрацювало 2025 року.",
+      "en": "Online outlet for Ukrainians in the UK, Canada and the US, founded by Dmytro Zania in 2025."
+    }
+  },
+  {
     "slug": "politico",
     "tag": "Politico",
     "aliases": [],
@@ -6401,6 +6534,29 @@ export const BRANDS = [
     "logo": "https://brands.promedia.report/logos/promedia.svg"
   },
   {
+    "slug": "proukrainu",
+    "tag": "ProUkrainu.cz",
+    "aliases": [
+      "ProUkraїnu.cz",
+      "ProUkrainu"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Чехія",
+    "name": {
+      "uk": "ProUkrainu.cz",
+      "en": "ProUkrainu.cz"
+    },
+    "type": {
+      "uk": "україномовний сайт чеського видання Blesk",
+      "en": "Ukrainian-language site of Czech outlet Blesk"
+    },
+    "summary": {
+      "uk": "Україномовний сайт для українців у Чехії, який видання Blesk запустило у квітні 2022 року; шеф-редакторка — Наталя Агаркова.",
+      "en": "Ukrainian-language site for Ukrainians in Czechia launched by Blesk in April 2022; editor-in-chief Natalia Aharkova."
+    }
+  },
+  {
     "slug": "public-policy",
     "tag": "Public Policy",
     "aliases": [],
@@ -6458,6 +6614,50 @@ export const BRANDS = [
     "summary": {
       "uk": "Французька радіостанція класичної музики й ділових новин, що належить LVMH.",
       "en": "French classical music and business news radio station owned by LVMH."
+    }
+  },
+  {
+    "slug": "radio-mriya-fm",
+    "tag": "Radio Mriya FM",
+    "aliases": [
+      "Радіо Мрія"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Канада",
+    "name": {
+      "uk": "Radio Mriya FM",
+      "en": "Radio Mriya FM"
+    },
+    "type": {
+      "uk": "українське онлайн-радіо в Канаді",
+      "en": "Ukrainian online radio in Canada"
+    },
+    "summary": {
+      "uk": "Онлайн-радіо, яке створили українці в Канаді.",
+      "en": "Online radio created by Ukrainians in Canada."
+    }
+  },
+  {
+    "slug": "radio-ukrajina",
+    "tag": "Rádio Ukrajina",
+    "aliases": [
+      "Radio Ukrajina"
+    ],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Чехія",
+    "name": {
+      "uk": "Rádio Ukrajina",
+      "en": "Rádio Ukrajina"
+    },
+    "type": {
+      "uk": "україномовна радіостанція в Празі (2022–2024)",
+      "en": "Ukrainian-language radio station in Prague (2022–2024)"
+    },
+    "summary": {
+      "uk": "Україномовне радіо в Празі, яке група Media Bohemia запустила 22 березня 2022 року; замовкло в червні 2024 року.",
+      "en": "Ukrainian-language radio in Prague launched by Media Bohemia on 22 March 2022; went silent in June 2024."
     }
   },
   {
@@ -6674,6 +6874,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sestry-eu",
+    "tag": "Sestry.eu",
+    "aliases": [
+      "Sestry",
+      "Сестри"
+    ],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Польща",
+    "name": {
+      "uk": "Sestry.eu",
+      "en": "Sestry.eu"
+    },
+    "type": {
+      "uk": "онлайн-журнал для жінок з України та Польщі",
+      "en": "online magazine for women from Ukraine and Poland"
+    },
+    "summary": {
+      "uk": "Онлайн-журнал українською, польською та англійською, запущений у Польщі у вересні 2023 року.",
+      "en": "Online magazine in Ukrainian, Polish and English launched in Poland in September 2023."
+    }
+  },
+  {
     "slug": "setanta-sports",
     "tag": "Setanta Sports",
     "aliases": [
@@ -6753,6 +6976,30 @@ export const BRANDS = [
     "summary": {
       "uk": "Британський цілодобовий новинний телеканал, що мовить з 1989 року; належить Sky (Comcast).",
       "en": "British 24-hour news channel on air since 1989, owned by Sky (Comcast)."
+    }
+  },
+  {
+    "slug": "slawa-tv",
+    "tag": "Slawa TV",
+    "aliases": [
+      "Slawa.tv",
+      "Sława TV",
+      "SLAWA TV"
+    ],
+    "group": "intl",
+    "kind": "tv",
+    "country": "Польща",
+    "name": {
+      "uk": "Slawa TV",
+      "en": "Slawa TV"
+    },
+    "type": {
+      "uk": "україномовна редакція польського мовника TVP",
+      "en": "Ukrainian-language newsroom of Polish broadcaster TVP"
+    },
+    "summary": {
+      "uk": "Україномовна редакція польського мовника TVP, яка мовить з 3 березня 2025 року; керівниця — Марія Гурська.",
+      "en": "Ukrainian-language newsroom of Polish broadcaster TVP, on air since 3 March 2025, headed by Mariia Hurska."
     }
   },
   {
@@ -7862,6 +8109,48 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "uamedia-eu",
+    "tag": "uamedia.eu",
+    "aliases": [
+      "UA Media"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "—",
+    "name": {
+      "uk": "uamedia.eu",
+      "en": "uamedia.eu"
+    },
+    "type": {
+      "uk": "сайт для українців у країнах Європи (не оновлюється)",
+      "en": "site for Ukrainians in European countries (inactive)"
+    },
+    "summary": {
+      "uk": "Сайт для українців у 16 країнах, який перестав оновлюватися у вересні 2024 року.",
+      "en": "Site for Ukrainians in 16 countries that stopped updating in September 2024."
+    }
+  },
+  {
+    "slug": "ucan-radio",
+    "tag": "UCAN Radio",
+    "aliases": [],
+    "group": "intl",
+    "kind": "radio",
+    "country": "Канада",
+    "name": {
+      "uk": "UCAN Radio",
+      "en": "UCAN Radio"
+    },
+    "type": {
+      "uk": "українське цифрове радіо з Калгарі",
+      "en": "Ukrainian digital radio from Calgary"
+    },
+    "summary": {
+      "uk": "Україномовне цифрове радіо з Калгарі для українців у Канаді; засновник — Дмитро Господінов.",
+      "en": "Ukrainian-language digital radio from Calgary; founder Dmytro Gospodinov."
+    }
+  },
+  {
     "slug": "ukrainer",
     "tag": "Ukraїner",
     "aliases": [],
@@ -7903,6 +8192,28 @@ export const BRANDS = [
       "en": "Ukrainian-language outlet about Finland for Ukrainians in Finland, Ukraine and elsewhere, launched in late October 2026."
     },
     "logo": "https://brands.promedia.report/logos/ukrainalaiset.png"
+  },
+  {
+    "slug": "ukraine-pulse",
+    "tag": "Ukraine Pulse",
+    "aliases": [
+      "Ukrainepuls"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Ірландія",
+    "name": {
+      "uk": "Ukraine Pulse",
+      "en": "Ukraine Pulse"
+    },
+    "type": {
+      "uk": "онлайн-медіа для українців за кордоном",
+      "en": "online outlet for Ukrainians abroad"
+    },
+    "summary": {
+      "uk": "Сайт з новинами й практичними порадами для українців за кордоном, який веде журналістка в Ірландії.",
+      "en": "Site with news and practical advice for Ukrainians abroad, run by a journalist in Ireland."
+    }
   },
   {
     "slug": "ukraineworld",
@@ -8025,6 +8336,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vilni-media",
+    "tag": "Vilni Media",
+    "aliases": [
+      "Вільні Медіа (США)"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Vilni Media",
+      "en": "Vilni Media"
+    },
+    "type": {
+      "uk": "онлайн-медіа для українців у США",
+      "en": "online outlet for Ukrainians in the US"
+    },
+    "summary": {
+      "uk": "Новинний сайт для українських громад у США, який працює з весни 2024 року.",
+      "en": "News site for Ukrainian communities in the US, running since spring 2024."
+    }
+  },
+  {
     "slug": "vogue",
     "tag": "Vogue",
     "aliases": [],
@@ -8042,6 +8375,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Один із найвідоміших модних журналів світу, належить Condé Nast.",
       "en": "One of the world's best-known fashion magazines, owned by Condé Nast."
+    }
+  },
+  {
+    "slug": "vpolshchi",
+    "tag": "VPolshchi.pl",
+    "aliases": [
+      "ВПольщі"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "Польща",
+    "name": {
+      "uk": "VPolshchi.pl",
+      "en": "VPolshchi.pl"
+    },
+    "type": {
+      "uk": "україномовний сайт польського порталу Wirtualna Polska",
+      "en": "Ukrainian-language site of Polish portal Wirtualna Polska"
+    },
+    "summary": {
+      "uk": "Україномовний сайт, який Wirtualna Polska відкрила 27 лютого 2022 року для людей, що тікали від війни.",
+      "en": "Ukrainian-language site opened by Wirtualna Polska on 27 February 2022 for people fleeing the war."
     }
   },
   {
