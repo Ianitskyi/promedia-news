@@ -4884,6 +4884,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ipso",
+    "tag": "IPSO",
+    "aliases": [
+      "Independent Press Standards Organisation"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "IPSO",
+      "en": "IPSO"
+    },
+    "type": {
+      "uk": "британський незалежний регулятор преси",
+      "en": "independent UK press regulator"
+    },
+    "summary": {
+      "uk": "Незалежний регулятор, який розглядає скарги на більшість британських газет і журналів.",
+      "en": "Independent regulator that handles complaints about most UK newspapers and magazines."
+    }
+  },
+  {
     "slug": "islandia",
     "tag": "Islandia",
     "aliases": [],
