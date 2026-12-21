@@ -5400,6 +5400,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kyrylo-sazonov",
+    "tag": "Кирило Сазонов",
+    "aliases": [
+      "Кирило Правдоруб"
+    ],
+    "name": {
+      "uk": "Кирило Сазонов",
+      "en": "Kyrylo Sazonov"
+    },
+    "role": {
+      "uk": "журналіст і політичний оглядач із Донецька, блогер, військовослужбовець ЗСУ",
+      "en": "journalist and political commentator from Donetsk, blogger, serviceman of the Armed Forces of Ukraine"
+    },
+    "summary": {
+      "uk": "Журналіст і політичний оглядач із Донецька, автор YouTube-каналу «Кирило Правдоруб»; з 2022 року служив у ЗСУ. Помер у ніч на 21 грудня 2026 року.",
+      "en": "Journalist and political commentator from Donetsk, author of the YouTube channel Kyrylo Pravdorub; served in the Ukrainian army from 2022. Died on the night of 21 December 2026."
+    }
+  },
+  {
     "slug": "kim-philby",
     "tag": "Кім Філбі",
     "aliases": [
@@ -5468,6 +5487,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній воєнний кореспондент ICTV, тепер пресофіцер 24-ї бригади. Перший лауреат премії імені Руслана Ганущака — за репортаж «Божевільня. Костянтинівка».",
       "en": "Former ICTV war correspondent, now a press officer of the 24th Brigade. First winner of the Ruslan Hanushchak Award, for the documentary The Madhouse: Kostiantynivka."
+    }
+  },
+  {
+    "slug": "kostiantyn-pavlov",
+    "tag": "Костянтин Павлов",
+    "aliases": [],
+    "name": {
+      "uk": "Костянтин Павлов",
+      "en": "Kostiantyn Pavlov"
+    },
+    "role": {
+      "uk": "колишній спецкор «Фактів тижня», військовий",
+      "en": "former special correspondent of Fakty Tyzhnia, serviceman"
+    },
+    "summary": {
+      "uk": "Колишній спеціальний кореспондент «Фактів тижня», тепер військовий.",
+      "en": "Former special correspondent of Fakty Tyzhnia, now serving in the army."
     }
   },
   {
