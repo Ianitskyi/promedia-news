@@ -1840,3 +1840,24 @@ html:lang(ja) .article-body, html:lang(ja) .article-content { line-height: 1.85;
 html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { font-size-adjust: ic-width 0.9; line-height: 1.25; word-break: auto-phrase; text-wrap: balance; }
 /* word-break: auto-phrase — переноси між японськими словосполученнями, а не посеред слова (Chrome/Android);
    text-wrap: balance — рядки заголовка рівної довжини, без одного знака на останньому рядку. */
+
+/* Коментарі читачів (П3) */
+.article-comments { margin: 40px 0 24px; padding-top: 24px; border-top: 1px solid rgba(0,0,0,.12); }
+.article-comments h2 { font-size: 1.3rem; margin: 0 0 12px; }
+.comments-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px; font-size: .95rem; }
+.comments-login { font-weight: 600; }
+.comments-link { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
+.comments-form textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid rgba(0,0,0,.25); border-radius: 8px; }
+.comments-form button { margin-top: 8px; padding: 8px 16px; border-radius: 8px; border: 0; background: #1d1d1b; color: #fff; font-weight: 600; cursor: pointer; }
+.comments-list { list-style: none; padding: 0; margin: 16px 0 0; }
+.comment { padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,.08); }
+.comment--pending { opacity: .7; }
+.comment--pick { border-left: 3px solid #d62828; padding-left: 12px; }
+.comment-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; font-size: .9rem; }
+.comment-head time { color: rgba(0,0,0,.55); }
+.comment-badge { font-size: .75rem; text-transform: uppercase; letter-spacing: .03em; padding: 1px 6px; border-radius: 4px; background: rgba(0,0,0,.07); }
+.comment-body { margin: 6px 0; white-space: pre-wrap; overflow-wrap: anywhere; }
+.comment-actions { display: flex; gap: 8px; font-size: .85rem; }
+.comment-actions button, .comment-actions select { font: inherit; padding: 2px 8px; border-radius: 6px; border: 1px solid rgba(0,0,0,.2); background: transparent; }
+.comments-note { padding: 8px 12px; background: rgba(0,0,0,.05); border-radius: 8px; }
+@media (prefers-color-scheme: dark) { .comments-form button { background: #f2f2f0; color: #1d1d1b; } }
