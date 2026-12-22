@@ -2,7 +2,7 @@
  "slug": "novi-modeli-claude-ridshe-vyhaduiut-fakty-ale-dosi-pomyliaiutsia",
  "title": "Нові моделі Claude рідше вигадують факти, але досі помиляються",
  "excerpt": "Одна з них уже доступна безплатно. Незалежний тест показав прогрес, але не в усьому.",
- "bodyMd": "Американська компанія Anthropic 21 грудня випустила дві нові моделі свого ШІ-помічника Claude — Opus 5.6 і Sonnet 5.6.\n\nSonnet 5.6 стала основною для тих, хто користується Claude безплатно, [повідомила компанія](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). Opus 5.6 доступна [лише за передплатою](https://www.notebookcheck.net/Claude-Opus-5-6-tops-an-independent-test-but-free-users-get-Sonnet.1485914.0.html).\n\nДля журналістів головне — точність. Її перевірила компанія Artificial Analysis, яка тестує моделі різних розробників. ==Коли Sonnet 5.6 не дала правильної відповіді, у 35% випадків вона помилилася, замість визнати, що не знає.== У попередньої версії було 43%. В Opus цей показник знизився з 50% до 31%, [ідеться в огляді Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6). Правильно Sonnet 5.6 відповіла на 72% запитань, Opus 5.6 — на 76%. Моделі тестували на максимальних налаштуваннях. Тож факти після ШІ однаково треба перевіряти.\n\nПрогрес є не в усьому. У тесті Artificial Analysis на складні офісні завдання обидві моделі поступилися своїм попередницям.\n\nAnthropic наводить і приклад стороннього тестувальника, якого не називає. Sonnet 5.6 перевірила 540 сторінок документів компанії та знайшла 94% навмисно доданих помилок, попередня версія — 65%.\n\nВодночас Anthropic обмежила нові моделі. Частину запитів із біології, криптографії та кібербезпеки вони блокують або передають старішим версіям. Компанія визнає, що це може завадити й корисній роботі. Найбільше критики викликало те, що Opus 5.6 не допомагає досліджувати, як навчати нові мовні моделі з нуля. Очільник платформи для розробників ШІ Hugging Face **Клеман Деланг** вважає, що так можливості ШІ зосереджуються в руках небагатьох, [пише SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).\n\n---\n\n*Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6), [SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/) і [Notebookcheck](https://www.notebookcheck.net/Claude-Opus-5-6-tops-an-independent-test-but-free-users-get-Sonnet.1485914.0.html).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
+ "bodyMd": "Американська компанія Anthropic 21 грудня випустила дві нові моделі свого ШІ-помічника Claude — Opus 5.6 і Sonnet 5.6.\n\nSonnet 5.6 стала основною для тих, хто користується Claude безплатно, [повідомила компанія](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). Opus 5.6 доступна [лише в платних планах](https://claude.com/pricing).\n\nДля журналістів головне — точність. Її перевірила компанія Artificial Analysis, яка тестує моделі різних розробників. У її тесті на знання фактів AA-Omniscience модель може відповісти або визнати, що не знає. ==Коли Sonnet 5.6 не дала правильної відповіді, у 35% випадків вона помилилася, а не визнала, що не знає.== У Sonnet 5.5 було 43%. В Opus цей показник знизився з 50% у версії 5.5 до 31% у новій, [ідеться в огляді Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6). Правильно Sonnet 5.6 відповіла на 72% запитань, Opus 5.6 — на 76%. Моделі тестували на максимальних налаштуваннях. Тож факти після ШІ однаково треба перевіряти.\n\nПрогрес є не в усьому. У тесті AA-Briefcase, де Artificial Analysis оцінює багатокрокову роботу з інформацією, обидві моделі поступилися своїм попередницям.\n\nAnthropic розповідає і про сторонній тест, але не каже, хто його провів. Sonnet 5.6 перевірила 540 сторінок корпоративних документів і знайшла 94% навмисно доданих помилок, попередня версія — 65%.\n\nВодночас Anthropic обмежила нові моделі. Частину запитів із біології, криптографії та кібербезпеки вони блокують або передають старішим версіям. Компанія визнає, що це може завадити й корисній роботі. Крім того, Opus 5.6 не допомагає досліджувати, як навчати нові мовні моделі з нуля: такі запити передають старішій версії. Чимало розробників і дослідників назвали це обмеження антиконкурентним, [пише SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).\n\n---\n\n*Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) і [SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
  "tags": [
   "Новини",
   "штучний інтелект",
@@ -12,12 +12,12 @@
  "relatedMediaIds": [],
  "isImportant": false,
  "cardStyle": "image",
- "revision": "2026-12-22-v1",
+ "revision": "2026-12-22-v3",
  "preparedAt": "2026-12-22",
  "selfCheck": [
   {
    "lesson": "fact-sources",
-   "evidence": "«21 грудня», «540 сторінок», «94%», «65%» — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6; «35%», «43%», «з 50% до 31%», «72%», «76%» — https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6; «лише за передплатою» — https://www.notebookcheck.net/Claude-Opus-5-6-tops-an-independent-test-but-free-users-get-Sonnet.1485914.0.html. Дослівний текст перших двох сторінок звірено"
+   "evidence": "«21 грудня», «540 сторінок», «94%», «65%» — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6; «35%», «43%», «знизився з 50% у версії 5.5 до 31%», «72%», «76%» — https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6; «лише в платних планах» — https://claude.com/pricing. Дослівний текст перших двох сторінок звірено"
   },
   {
    "lesson": "fact-doubtful",
@@ -25,19 +25,19 @@
   },
   {
    "lesson": "first-source",
-   "evidence": "Оголошення компанії https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 і звіт тестувальника https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6; допис Деланга в X не відкрито, тому «пише SiliconANGLE»"
+   "evidence": "Оголошення компанії https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 і звіт тестувальника https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6; про критику — власний матеріал видання https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
   },
   {
    "lesson": "context",
-   "evidence": "«Artificial Analysis, яка тестує моделі різних розробників», «платформи для розробників ШІ Hugging Face»"
+   "evidence": "«Artificial Analysis, яка тестує моделі різних розробників», «модель може відповісти або визнати, що не знає»"
   },
   {
    "lesson": "names",
-   "evidence": "«Очільник платформи для розробників ШІ Hugging Face **Клеман Деланг**» — Clément Delangue, Chief Executive, https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+   "evidence": "Людей у тексті немає; назви компаній і тесту з джерел: «У тесті AA-Briefcase, де Artificial Analysis оцінює»"
   },
   {
    "lesson": "plagiarism",
-   "evidence": "Переказ власною структурою, прямих цитат немає: «зосереджуються в руках небагатьох»"
+   "evidence": "Переказ власною структурою, прямих цитат немає: «назвали це обмеження антиконкурентним»"
   }
  ],
  "cover": {
@@ -48,5 +48,11 @@
   "caption": {
    "uk": "Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit)."
   }
+ },
+ "coverApproval": {
+  "by": "Андрій Яніцький",
+  "at": "2026-12-22T15:11:00+02:00",
+  "file": "/img/news/claude-logo-cover.jpg",
+  "quote": "погоджую,дозволяю"
  }
 }
