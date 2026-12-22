@@ -1,0 +1,66 @@
+{
+  "slug": "timo-hannikainen",
+  "group": "intl",
+  "country": "Фінляндія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Тімо Ганнікайнен",
+    "en": "Timo Hännikäinen"
+  },
+  "sort": {
+    "uk": "Ганнікайнен Тімо",
+    "en": "Hännikäinen Timo"
+  },
+  "aliases": [
+    "Timo Hannikainen",
+    "Тімо Ганнікяйнен"
+  ],
+  "role": {
+    "uk": "фінський письменник і перекладач, головний редактор онлайн-видання Sarastus",
+    "en": "Finnish writer and translator, editor-in-chief of the online publication Sarastus"
+  },
+  "summary": {
+    "uk": "Фінський письменник, есеїст і перекладач, головний редактор онлайн-видання Sarastus.",
+    "en": "Finnish writer, essayist and translator, editor-in-chief of the online publication Sarastus."
+  },
+  "bio": {
+    "uk": "Тімо Ганнікайнен народився 1979 року. Він есеїст, поет і перекладач, головний редактор онлайн-видання Sarastus, заснованого 2012 року. Перша поетична збірка, Istun vastapäätä, вийшла 2002 року. Серед інших книжок — есеї Ilman (2009) і Liberalismin petos (2012, разом із Томмі Мелендером).\n\n21 грудня 2026 року Апеляційний суд Гельсінкі визнав його винним у розпалюванні ворожнечі проти групи населення через статтю липня 2016 року «Як здійснити етнічну чистку?», автором якої він не був. Суд призначив 1400 євро штрафу й наказав видалити статтю. У червні 2024 року суд першої інстанції його виправдав, пославшись на свободу слова. Провину редактор заперечував."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Sarastus, головний редактор"
+    ],
+    [
+      "Книжки",
+      "Istun vastapäätä (2002), Ilman (2009), Liberalismin petos (2012, у співавторстві)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Helsingin Sanomat: Päätoimittaja tuomittiin muslimien joukkotuhonnalla fantasioivasta kirjoituksesta (22.12.2026)",
+      "url": "https://www.hs.fi/suomi/art-2000012497064.html"
+    },
+    {
+      "title": "Yle: Käräjäoikeus hylkäsi verkkojulkaisun päätoimittajan kiihottamissyytteen (04.06.2024)",
+      "url": "https://yle.fi/a/74-20008814/64-3-232572"
+    },
+    {
+      "title": "Kirjasampo: Hännikäinen, Timo",
+      "url": "https://kirjasampo.fi/fi/kulsa/kauno:person_123175964635216"
+    },
+    {
+      "title": "Kirjasampo: Ilman",
+      "url": "https://www.kirjasampo.fi/fi/kulsa/saha3:u21619de8-f75d-4d4f-a96f-7135af2e316f"
+    },
+    {
+      "title": "Daniel Sallamaa, Гельсінський університет: дослідження про позапарламентські праві рухи",
+      "url": "https://helda.helsinki.fi/server/api/core/bitstreams/975f1637-79ab-44b9-9cfe-c6d655a6dbb3/content"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.kirjasampo.fi/fi/kulsa/saha3:u21619de8-f75d-4d4f-a96f-7135af2e316f",
+    "quote": "Timo Hännikäinen (s.1979) on helsinkiläinen kirjailija ja päätoimittaja."
+  },
+  "updated": "2026-12-22"
+}

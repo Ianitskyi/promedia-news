@@ -11121,6 +11121,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "timo-hannikainen",
+    "tag": "Тімо Ганнікайнен",
+    "aliases": [
+      "Timo Hannikainen",
+      "Тімо Ганнікяйнен"
+    ],
+    "name": {
+      "uk": "Тімо Ганнікайнен",
+      "en": "Timo Hännikäinen"
+    },
+    "role": {
+      "uk": "фінський письменник і перекладач, головний редактор онлайн-видання Sarastus",
+      "en": "Finnish writer and translator, editor-in-chief of the online publication Sarastus"
+    },
+    "summary": {
+      "uk": "Фінський письменник, есеїст і перекладач, головний редактор онлайн-видання Sarastus.",
+      "en": "Finnish writer, essayist and translator, editor-in-chief of the online publication Sarastus."
+    }
+  },
+  {
     "slug": "timothy-large",
     "tag": "Тімоті Ларж",
     "aliases": [

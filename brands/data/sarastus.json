@@ -1,0 +1,66 @@
+{
+  "slug": "sarastus",
+  "group": "intl",
+  "country": "Фінляндія",
+  "kind": "online",
+  "name": {
+    "uk": "Sarastus",
+    "en": "Sarastus"
+  },
+  "sort": {
+    "uk": "Sarastus",
+    "en": "Sarastus"
+  },
+  "match": [
+    "Sarastus"
+  ],
+  "type": {
+    "uk": "фінське онлайн-видання, яке Yle називає ультраправим",
+    "en": "Finnish online publication described by Yle as far-right"
+  },
+  "summary": {
+    "uk": "Фінське онлайн-видання, засноване 2012 року. Yle називає його ультраправим, а саме воно — національним, європейським і радикальним.",
+    "en": "Finnish online publication founded in 2012. Yle describes it as far-right; it calls itself national, European and radical."
+  },
+  "bio": {
+    "uk": "Sarastus — фінське онлайн-видання, засноване 2012 року. Його головний редактор — письменник і перекладач Тімо Ганнікайнен. Суспільний мовник Yle називає Sarastus ультраправим. Саме видання описує себе як національне, європейське й радикальне і заявляє, що не пов'язане з жодною політичною організацією.\n\n21 грудня 2026 року Апеляційний суд Гельсінкі визнав головного редактора винним у розпалюванні ворожнечі проти групи населення через статтю липня 2016 року «Як здійснити етнічну чистку?», автором якої він не був. Суд призначив 1400 євро штрафу й наказав видалити статтю. У червні 2024 року суд першої інстанції його виправдав, пославшись на свободу слова. Провину редактор заперечував."
+  },
+  "facts": [
+    [
+      "Засноване",
+      "2012"
+    ],
+    [
+      "Головний редактор",
+      "Тімо Ганнікайнен"
+    ],
+    [
+      "Мова",
+      "фінська"
+    ]
+  ],
+  "logo": {
+    "src": "https://brands.promedia.report/logos/sarastus.png",
+    "sourceName": "Sarastus",
+    "sourceUrl": ""
+  },
+  "sources": [
+    {
+      "title": "Helsingin Sanomat: Päätoimittaja tuomittiin muslimien joukkotuhonnalla fantasioivasta kirjoituksesta (22.12.2026)",
+      "url": "https://www.hs.fi/suomi/art-2000012497064.html"
+    },
+    {
+      "title": "Yle: Käräjäoikeus hylkäsi verkkojulkaisun päätoimittajan kiihottamissyytteen (04.06.2024)",
+      "url": "https://yle.fi/a/74-20008814/64-3-232572"
+    },
+    {
+      "title": "Demokraatti: Sarastus-lehden muslimitekstit toivat kiihotustuomion (22.12.2026)",
+      "url": "https://www.demari.fi/sarastus-lehden-muslimitekstit-toivat-kiihotustuomion/"
+    },
+    {
+      "title": "Daniel Sallamaa, Гельсінський університет: дослідження про позапарламентські праві рухи",
+      "url": "https://helda.helsinki.fi/server/api/core/bitstreams/975f1637-79ab-44b9-9cfe-c6d655a6dbb3/content"
+    }
+  ],
+  "updated": "2026-12-22"
+}

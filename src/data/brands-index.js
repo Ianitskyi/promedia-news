@@ -7008,6 +7008,27 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sarastus",
+    "tag": "Sarastus",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "Sarastus",
+      "en": "Sarastus"
+    },
+    "type": {
+      "uk": "фінське онлайн-видання, яке Yle називає ультраправим",
+      "en": "Finnish online publication described by Yle as far-right"
+    },
+    "summary": {
+      "uk": "Фінське онлайн-видання, засноване 2012 року. Yle називає його ультраправим, а саме воно — національним, європейським і радикальним.",
+      "en": "Finnish online publication founded in 2012. Yle describes it as far-right; it calls itself national, European and radical."
+    },
+    "logo": "https://brands.promedia.report/logos/sarastus.png"
+  },
+  {
     "slug": "semafor",
     "tag": "Semafor",
     "aliases": [],
