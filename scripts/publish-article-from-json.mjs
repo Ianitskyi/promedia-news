@@ -21,6 +21,7 @@ import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/l
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
 import {editCardStyleSql} from '../src/lib/leadStory.js';
 import {englishGate, englishReport} from './lib/englishGate.mjs';
+import {altByLang, coverAltSql} from './lib/coverAlt.mjs';
 import {proofErrors} from './lib/proofGates.mjs';
 import {reviewsNeeded} from './lib/review-gate.mjs';
 import {GAP_MIN, nextSlot, kyivIso} from './schedule-check.mjs';
@@ -236,8 +237,8 @@ function coverMeta(a) {
   const meta = {};
   if (c.alt) meta.alt = c.alt;
   // Опис обкладинки іншими мовами: cover.altEn, cover.altCrh (показує articleCoverAlt у src/lib/render.js).
-  const altByLang = Object.fromEntries([['en', c.altEn], ['crh', c.altCrh]].filter(([, v]) => v));
-  if (Object.keys(altByLang).length) meta.altByLang = altByLang;
+  const alts = altByLang(c);
+  if (Object.keys(alts).length) meta.altByLang = alts;
   if (c.caption) meta.caption = c.caption;
   // «Живе» фото й відео-обкладинка (src/lib/liveMedia.js): cover.motion = "zoom+glint", cover.video = "/img/news/x.mp4".
   if (c.motion) {
@@ -681,6 +682,8 @@ for (const f of files) {
       const base = focusSql || `CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END`;
       focusSql = `json_set(${base}, '$.caption', json(${q(JSON.stringify(a.cover.caption))}))`;
     }
+    // Опис обкладинки (alt) без заміни фото — так само, як підпис (22.12.2026).
+    if (!newCover) focusSql = coverAltSql(a.cover, focusSql || `CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END`, q) || focusSql;
     // Editing a published article never moves it to the top: the order follows the first
     // publication date. It becomes the lead story again only when the editor asks for it,
     // by setting "raiseToTop" to the same value as this "revision".
