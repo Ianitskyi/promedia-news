@@ -85,7 +85,9 @@
   "role": "голова ГО «ПроМедіа»",
   "at": "2026-12-22T11:47:00+02:00",
   "quote": "Супер, публікуємо сьогодні о 16:00 великою фоткою",
-  "session": "https://claude.ai/code/session_01Xiv7EfLBvFSt7CedYYrtG3"
+  "session": "https://claude.ai/code/session_01Xiv7EfLBvFSt7CedYYrtG3",
+  "factcheckChangesQuote": "Окей, погоджено, роби.",
+  "factcheckChangesAt": "2026-12-22T11:54:00+02:00"
  },
  "coverApproval": {
   "by": "Андрій Яніцький",
