@@ -4077,6 +4077,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "edward-kennedy-ap",
+    "tag": "Едвард Кеннеді",
+    "aliases": [],
+    "name": {
+      "uk": "Едвард Кеннеді",
+      "en": "Edward Kennedy"
+    },
+    "role": {
+      "uk": "воєнний кореспондент Associated Press",
+      "en": "Associated Press war correspondent"
+    },
+    "summary": {
+      "uk": "Американський журналіст, який 1945 року повідомив про капітуляцію Німеччини всупереч ембарго військових.",
+      "en": "American journalist who reported Germany's surrender in 1945 in defiance of a military embargo."
+    }
+  },
+  {
     "slug": "edward-murrow",
     "tag": "Едвард Марроу",
     "aliases": [

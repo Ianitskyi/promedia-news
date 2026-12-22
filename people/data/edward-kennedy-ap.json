@@ -1,0 +1,51 @@
+{
+  "slug": "edward-kennedy-ap",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Едвард Кеннеді",
+    "en": "Edward Kennedy"
+  },
+  "sort": {
+    "uk": "Кеннеді Едвард",
+    "en": "Kennedy Edward"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "воєнний кореспондент Associated Press",
+    "en": "Associated Press war correspondent"
+  },
+  "summary": {
+    "uk": "Американський журналіст, який 1945 року повідомив про капітуляцію Німеччини всупереч ембарго військових.",
+    "en": "American journalist who reported Germany's surrender in 1945 in defiance of a military embargo."
+  },
+  "bio": {
+    "uk": "7 травня 1945 року Едвард Кеннеді був серед 17 журналістів, яких привезли до Реймса на підписання капітуляції Німеччини. Військові зобов'язали їх тримати новину в таємниці. Коли про капітуляцію оголосило німецьке радіо, він передав повідомлення без дозволу цензури.\n\nСоюзники вислали його з Франції, а агентство засудило його вчинок і звільнило. Згодом він працював редактором газети Santa Barbara News-Press і видавцем Monterey Peninsula Herald у Каліфорнії. Помер 1963 року. У 2012 році Associated Press публічно вибачилося за те, як із ним повелося.",
+    "en": "On 7 May 1945 Edward Kennedy was among 17 journalists taken to Reims to witness Germany's surrender. The military bound them to keep the news secret. After German radio announced the surrender, he filed the story without the censors' clearance.\n\nThe Allies expelled him from France, and the agency condemned his action and fired him. He later worked as managing editor of the Santa Barbara News-Press and publisher of the Monterey Peninsula Herald in California. He died in 1963. In 2012 the Associated Press publicly apologised for the way it had treated him."
+  },
+  "facts": [],
+  "nameEvidence": {
+    "url": "https://www.npr.org/sections/thetwo-way/2012/05/04/152009170/ap-apologizes-for-wwii-era-firing-of-reporter",
+    "quote": "Edward Kennedy was among a small group of reporters taken by Allied military officials to witness the May 7, 1945, surrender by German forces"
+  },
+  "sources": [
+    {
+      "title": "NPR: AP Apologizes For WWII-Era Firing Of Reporter (04.05.2012)",
+      "url": "https://www.npr.org/sections/thetwo-way/2012/05/04/152009170/ap-apologizes-for-wwii-era-firing-of-reporter"
+    },
+    {
+      "title": "RTÉ: First journalist to report Germany's WWII surrender given apology (04.05.2012)",
+      "url": "https://www.rte.ie/news/special-reports/2012/0504/319748-first-journalist-to-report-germanys-wwii-surrender-given-apology"
+    },
+    {
+      "title": "Bangor Daily News / AP: AP apologizes for firing reporter over WWII scoop (04.05.2012)",
+      "url": "https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/"
+    },
+    {
+      "title": "Portland Press Herald / AP (2012)",
+      "url": "https://www.pressherald.com/?p=278396"
+    }
+  ],
+  "updated": "2026-12-22"
+}
