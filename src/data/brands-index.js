@@ -7419,6 +7419,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "telegram-hr",
+    "tag": "Telegram.hr",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Хорватія",
+    "name": {
+      "uk": "Telegram.hr",
+      "en": "Telegram.hr"
+    },
+    "type": {
+      "uk": "хорватське онлайн-медіа",
+      "en": "Croatian online news outlet"
+    },
+    "summary": {
+      "uk": "Загребське онлайн-медіа, відоме розслідуваннями; з січня 2027 року випускатиме щоденну газету.",
+      "en": "Zagreb-based online outlet known for investigations; to launch a daily newspaper in January 2027."
+    }
+  },
+  {
     "slug": "tempo",
     "tag": "Tempo",
     "aliases": [],

@@ -1,0 +1,56 @@
+{
+  "slug": "telegram-hr",
+  "group": "intl",
+  "country": "Хорватія",
+  "kind": "online",
+  "name": {
+    "uk": "Telegram.hr",
+    "en": "Telegram.hr"
+  },
+  "sort": {
+    "uk": "Telegram.hr",
+    "en": "Telegram.hr"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "хорватське онлайн-медіа",
+    "en": "Croatian online news outlet"
+  },
+  "summary": {
+    "uk": "Загребське онлайн-медіа, відоме розслідуваннями; з січня 2027 року випускатиме щоденну газету.",
+    "en": "Zagreb-based online outlet known for investigations; to launch a daily newspaper in January 2027."
+  },
+  "bio": {
+    "uk": "Telegram.hr — хорватське онлайн-медіа із Загреба, засноване 2015 року. Відоме розслідуваннями. З месенджером Telegram не пов'язане.\n\n2023 року міноритарну частку в компанії-видавці придбав фонд Pluralis. У грудні 2026 року редакція набрала достатньо передплатників, щоб запустити щоденну друковану газету. Перший номер анонсовано на 11 січня 2027 року."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2015, Загреб"
+    ],
+    [
+      "Видавець",
+      "Presshaus (раніше Telegram Media Grupa)"
+    ]
+  ],
+  "website": "https://www.telegram.hr",
+  "sources": [
+    {
+      "title": "MDIF: Pluralis invests in leading Croatian digital media company Telegram",
+      "url": "https://www.mdif.org/news/pluralis-croatian-digital-telegram/"
+    },
+    {
+      "title": "Telegram.hr: Čitatelji odlučili: Telegram pokreće dnevne novine",
+      "url": "https://www.telegram.hr/vijesti/citatelji-odlucili-telegram-pokrece-dnevne-novine/"
+    },
+    {
+      "title": "Direktno.hr: Na hrvatsko tržište stižu nove dnevne novine",
+      "url": "https://direktno.hr/domovina/hrvatsko-trziste-stizu-nove-dnevne-novine-postojeci-model-portala-jako-ugrozen-410713/"
+    }
+  ],
+  "updated": "2026-12-22",
+  "match": [],
+  "articles": [
+    "khorvatske-onlain-media-telegram-hr-vypuskatyme-shchodennu-hazetu"
+  ]
+}

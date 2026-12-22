@@ -1,0 +1,57 @@
+{
+  "slug": "miran-pavic",
+  "group": "intl",
+  "country": "Хорватія",
+  "kind": "manager",
+  "name": {
+    "uk": "Міран Павич",
+    "en": "Miran Pavić"
+  },
+  "sort": {
+    "uk": "Павич Міран",
+    "en": "Pavić Miran"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновник і директор хорватського медіа Telegram.hr",
+    "en": "co-founder and director of the Croatian outlet Telegram.hr"
+  },
+  "summary": {
+    "uk": "Співзасновник і директор Telegram.hr; запускає щоденну газету на передплаті читачів.",
+    "en": "Co-founder and director of Telegram.hr; launching a daily newspaper backed by reader subscriptions."
+  },
+  "bio": {
+    "uk": "Міран Павич — співзасновник, співвласник і директор хорватського онлайн-медіа Telegram.hr та його видавця Presshaus.\n\nУ листопаді 2026 року медіа оголосило кампанію: щоденну друковану газету запустять, якщо читачі передплатять її наперед. У грудні потрібну кількість передплатників набрали."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Telegram.hr"
+    ],
+    [
+      "Сфера",
+      "медіаменеджмент, передплата"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Pavić"
+    ]
+  },
+  "sources": [
+    {
+      "title": "MDIF: Pluralis invests in leading Croatian digital media company Telegram",
+      "url": "https://www.mdif.org/news/pluralis-croatian-digital-telegram/"
+    },
+    {
+      "title": "Index.hr: Telegram pokreće tiskane dnevne novine",
+      "url": "https://www.index.hr/vijesti/clanak/telegram-pokrece-tiskane-dnevne-novine/2871167.aspx"
+    }
+  ],
+  "updated": "2026-12-22",
+  "nameEvidence": {
+    "url": "https://www.mdif.org/news/pluralis-croatian-digital-telegram/",
+    "quote": "said Miran Pavić, Telegram Chief Executive Officer."
+  }
+}
