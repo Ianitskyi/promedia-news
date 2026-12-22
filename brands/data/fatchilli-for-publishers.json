@@ -1,0 +1,50 @@
+{
+  "slug": "fatchilli-for-publishers",
+  "group": "intl",
+  "country": "Словаччина",
+  "kind": "trade",
+  "name": {
+    "uk": "FatChilli for Publishers",
+    "en": "FatChilli for Publishers"
+  },
+  "sort": {
+    "uk": "FatChilli for Publishers",
+    "en": "FatChilli for Publishers"
+  },
+  "aliases": [
+    "FatChilli"
+  ],
+  "type": {
+    "uk": "компанія, яка допомагає медіа заробляти, і галузевий блог",
+    "en": "company helping media earn revenue, and an industry blog"
+  },
+  "summary": {
+    "uk": "Словацька компанія, яка впроваджує в медіа систему передплати REMP і пише про медіабізнес.",
+    "en": "Slovak company that implements the REMP subscription platform for media and writes about the media business."
+  },
+  "bio": {
+    "uk": "FatChilli for Publishers — компанія з Братислави. Починала як студія веброзробки, яка робила сайти для медіа.\n\n2018 року почала допомагати словацькій газеті Denník N розвивати REMP — систему з відкритим кодом для роботи з читачами й передплатою. Відтоді впровадила її в десятках медіа в різних країнах. На своєму сайті публікує інтерв'ю та приклади з медіабізнесу."
+  },
+  "facts": [
+    [
+      "Штаб-квартира",
+      "Братислава"
+    ]
+  ],
+  "website": "https://fatchillimedia.com",
+  "sources": [
+    {
+      "title": "Google: історія партнера FatChilli",
+      "url": "https://google.co.in/ads/publisher/stories/fatchilli"
+    },
+    {
+      "title": "FatChilli for Publishers: про друковану газету Telegram.hr",
+      "url": "https://fatchillimedia.com/3569/telegram-hr-print-daily-crowdfunding-remp/"
+    }
+  ],
+  "updated": "2026-12-22",
+  "match": [],
+  "articles": [
+    "khorvatske-onlain-media-telegram-hr-vypuskatyme-shchodennu-hazetu"
+  ]
+}

@@ -7272,6 +7272,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "miran-pavic",
+    "tag": "Міран Павич",
+    "aliases": [],
+    "name": {
+      "uk": "Міран Павич",
+      "en": "Miran Pavić"
+    },
+    "role": {
+      "uk": "співзасновник і директор хорватського медіа Telegram.hr",
+      "en": "co-founder and director of the Croatian outlet Telegram.hr"
+    },
+    "summary": {
+      "uk": "Співзасновник і директор Telegram.hr; запускає щоденну газету на передплаті читачів.",
+      "en": "Co-founder and director of Telegram.hr; launching a daily newspaper backed by reader subscriptions."
+    }
+  },
+  {
     "slug": "michael-nikbakhsh",
     "tag": "Міхаель Нікбахш",
     "aliases": [

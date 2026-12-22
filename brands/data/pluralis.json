@@ -1,0 +1,54 @@
+{
+  "slug": "pluralis",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "group",
+  "name": {
+    "uk": "Pluralis",
+    "en": "Pluralis"
+  },
+  "sort": {
+    "uk": "Pluralis",
+    "en": "Pluralis"
+  },
+  "aliases": [
+    "Pluralis B.V."
+  ],
+  "type": {
+    "uk": "компанія, яка інвестує в незалежні медіа",
+    "en": "company investing in independent media"
+  },
+  "summary": {
+    "uk": "Нідерландська компанія, яка купує частки в незалежних європейських медіа, зокрема в «Українській правді».",
+    "en": "Dutch company that buys stakes in independent European media, including Ukrainska Pravda."
+  },
+  "bio": {
+    "uk": "Pluralis — компанія з Амстердама, яка інвестує в новинні медіа в європейських країнах, де під загрозою медійний плюралізм. Керує нею Фонд розвитку медіаінвестицій (MDIF). Серед акціонерів та інвесторів — Фонд короля Бодуена, Tinius Trust, Oak Foundation, Mediahuis та Erste Foundation. Компанія заявляє, що не втручається в редакційні рішення.\n\nPluralis має частки, зокрема, у словацькому видавці Petit Press, хорватському Presshaus, якому належить Telegram.hr, і в «Українській правді». Міноритарною співвласницею «Української правди» компанія стала в січні 2026 року."
+  },
+  "facts": [
+    [
+      "Штаб-квартира",
+      "Амстердам"
+    ]
+  ],
+  "website": "https://www.pluralis.media",
+  "sources": [
+    {
+      "title": "Pluralis: офіційний сайт",
+      "url": "https://www.pluralis.media/"
+    },
+    {
+      "title": "MDIF: Pluralis B.V. invests in leading Ukrainian media company Ukrainska Pravda",
+      "url": "https://www.mdif.org/news/pluralis-b-v-invests-in-leading-ukrainian-media-company-ukrainska-pravda/"
+    },
+    {
+      "title": "MDIF: Pluralis invests in leading Croatian digital media company Telegram",
+      "url": "https://www.mdif.org/news/pluralis-croatian-digital-telegram/"
+    }
+  ],
+  "updated": "2026-12-22",
+  "match": [],
+  "articles": [
+    "khorvatske-onlain-media-telegram-hr-vypuskatyme-shchodennu-hazetu"
+  ]
+}

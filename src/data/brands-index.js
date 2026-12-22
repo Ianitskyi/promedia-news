@@ -4199,6 +4199,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "fatchilli-for-publishers",
+    "tag": "FatChilli for Publishers",
+    "aliases": [
+      "FatChilli"
+    ],
+    "group": "intl",
+    "kind": "trade",
+    "country": "Словаччина",
+    "name": {
+      "uk": "FatChilli for Publishers",
+      "en": "FatChilli for Publishers"
+    },
+    "type": {
+      "uk": "компанія, яка допомагає медіа заробляти, і галузевий блог",
+      "en": "company helping media earn revenue, and an industry blog"
+    },
+    "summary": {
+      "uk": "Словацька компанія, яка впроваджує в медіа систему передплати REMP і пише про медіабізнес.",
+      "en": "Slovak company that implements the REMP subscription platform for media and writes about the media business."
+    }
+  },
+  {
     "slug": "filinfos",
     "tag": "FilInfos",
     "aliases": [],
@@ -6474,6 +6496,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "pluralis",
+    "tag": "Pluralis",
+    "aliases": [
+      "Pluralis B.V."
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "Pluralis",
+      "en": "Pluralis"
+    },
+    "type": {
+      "uk": "компанія, яка інвестує в незалежні медіа",
+      "en": "company investing in independent media"
+    },
+    "summary": {
+      "uk": "Нідерландська компанія, яка купує частки в незалежних європейських медіа, зокрема в «Українській правді».",
+      "en": "Dutch company that buys stakes in independent European media, including Ukrainska Pravda."
+    }
+  },
+  {
     "slug": "politico",
     "tag": "Politico",
     "aliases": [],
@@ -7417,6 +7461,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Онлайн-канал, який запустили журналісти Tele1 після передачі каналу під державне управління; закрився в жовтні 2026 року через вартість ліцензій.",
       "en": "Online channel launched by Tele1 journalists after the channel was placed under state administration; closed in October 2026 over licence costs."
+    }
+  },
+  {
+    "slug": "telegram-hr",
+    "tag": "Telegram.hr",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Хорватія",
+    "name": {
+      "uk": "Telegram.hr",
+      "en": "Telegram.hr"
+    },
+    "type": {
+      "uk": "хорватське онлайн-медіа",
+      "en": "Croatian online news outlet"
+    },
+    "summary": {
+      "uk": "Хорватське онлайн-медіа, відоме розслідуваннями; з січня 2027 року випускатиме щоденну газету.",
+      "en": "Croatian online outlet known for investigations; to launch a daily newspaper in January 2027."
     }
   },
   {
