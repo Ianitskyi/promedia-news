@@ -217,6 +217,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alona-yakhno",
+    "tag": "Альона Яхно",
+    "aliases": [],
+    "name": {
+      "uk": "Альона Яхно",
+      "en": "Alona Yakhno"
+    },
+    "role": {
+      "uk": "журналістка, блогерка",
+      "en": "journalist, blogger"
+    },
+    "summary": {
+      "uk": "Блогерка й політична оглядачка.",
+      "en": "Blogger and political commentator."
+    }
+  },
+  {
     "slug": "amal-khalil",
     "tag": "Амаль Халіль",
     "aliases": [
@@ -808,6 +825,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіааналітик і старший редактор The Fix, багаторічний редактор української Вікіпедії.",
       "en": "Media analyst and senior editor at The Fix; long-time Ukrainian Wikipedia editor."
+    }
+  },
+  {
+    "slug": "anton-shvets",
+    "tag": "Антон Швець",
+    "aliases": [],
+    "name": {
+      "uk": "Антон Швець",
+      "en": "Anton Shvets"
+    },
+    "role": {
+      "uk": "блогер, військовослужбовець",
+      "en": "blogger, serviceman"
+    },
+    "summary": {
+      "uk": "Блогер і економічний оглядач, співзасновник партії «Демократична Сокира».",
+      "en": "Blogger and economic commentator, co-founder of the Democratic Axe party."
     }
   },
   {
@@ -4522,6 +4556,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "yevgeniy-golovchenko",
+    "tag": "Євгеній Головченко",
+    "aliases": [],
+    "name": {
+      "uk": "Євгеній Головченко",
+      "en": "Yevgeniy Golovchenko"
+    },
+    "role": {
+      "uk": "дослідник дезінформації, Копенгагенський університет",
+      "en": "disinformation researcher, University of Copenhagen"
+    },
+    "summary": {
+      "uk": "Вивчає пропаганду, дезінформацію й цензуру в соцмережах.",
+      "en": "Studies propaganda, disinformation and censorship on social media."
+    }
+  },
+  {
     "slug": "yevhenii-sakun",
     "tag": "Євгеній Сакун",
     "aliases": [],
@@ -6374,6 +6425,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maksym-dvorovyi",
+    "tag": "Максим Дворовий",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Дворовий",
+      "en": "Maksym Dvorovyi"
+    },
+    "role": {
+      "uk": "старший юрист Лабораторії цифрової безпеки",
+      "en": "senior lawyer at the Digital Security Lab"
+    },
+    "summary": {
+      "uk": "Медіаюрист, фахівець із цифрових прав.",
+      "en": "Media lawyer specialising in digital rights."
+    }
+  },
+  {
     "slug": "maksym-dudchenko",
     "tag": "Максим Дудченко",
     "aliases": [],
@@ -7577,6 +7645,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nazar-tokar",
+    "tag": "Назар Токар",
+    "aliases": [],
+    "name": {
+      "uk": "Назар Токар",
+      "en": "Nazar Tokar"
+    },
+    "role": {
+      "uk": "програміст, керівник проєкту Kremlingram",
+      "en": "programmer, head of the Kremlingram project"
+    },
+    "summary": {
+      "uk": "Досліджує небезпеки Telegram і його зв'язки з Росією.",
+      "en": "Investigates the risks of Telegram and its ties to Russia."
+    }
+  },
+  {
     "slug": "narges-mohammadi",
     "tag": "Наргес Мохаммаді",
     "aliases": [],
@@ -8281,6 +8366,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-hlushchenko",
+    "tag": "Олександр Глущенко",
+    "aliases": [
+      "Alexander Gluschenko"
+    ],
+    "name": {
+      "uk": "Олександр Глущенко",
+      "en": "Oleksandr Hlushchenko"
+    },
+    "role": {
+      "uk": "медіаексперт, автор YouTube-проєкту «Переговорка»",
+      "en": "media expert, author of the YouTube project Perehovorka"
+    },
+    "summary": {
+      "uk": "Експерт із телекомунікацій і медіа; у 2016–2021 роках — член правління Інтернет Асоціації України.",
+      "en": "Telecom and media expert; board member of the Internet Association of Ukraine in 2016–2021."
+    }
+  },
+  {
     "slug": "oleksandr-kots",
     "tag": "Олександр Коц",
     "aliases": [
@@ -8506,6 +8610,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Консультант і тренер із впровадження генеративного штучного інтелекту, співведучий YouTube-шоу «ШО по ШІ?». Працював у Мінцифри над Дія.Бізнес і Дія.Освіта.",
       "en": "Consultant and trainer on implementing generative AI, co-host of the YouTube show «ШО по ШІ?» (What's Up with AI?). Worked on Diia.Business and Diia.Education at Ukraine's Ministry of Digital Transformation."
+    }
+  },
+  {
+    "slug": "oleksii-panych",
+    "tag": "Олексій Панич",
+    "aliases": [
+      "Oleksiy Panych"
+    ],
+    "name": {
+      "uk": "Олексій Панич",
+      "en": "Oleksii Panych"
+    },
+    "role": {
+      "uk": "філософ, перекладач, член Українського ПЕН",
+      "en": "philosopher, translator, member of PEN Ukraine"
+    },
+    "summary": {
+      "uk": "Філософ і перекладач; був членом Наглядової ради Суспільного.",
+      "en": "Philosopher and translator; former member of the Suspilne supervisory board."
     }
   },
   {
@@ -9960,6 +10083,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Голова наглядової ради Національної суспільної телерадіокомпанії України (Суспільне).",
       "en": "Chair of the Supervisory Board of Suspilne, Ukraine's National Public Broadcasting Company."
+    }
+  },
+  {
+    "slug": "svitlana-roiz",
+    "tag": "Світлана Ройз",
+    "aliases": [
+      "Svitlana Royz"
+    ],
+    "name": {
+      "uk": "Світлана Ройз",
+      "en": "Svitlana Roiz"
+    },
+    "role": {
+      "uk": "дитяча та сімейна психологиня, письменниця",
+      "en": "child and family psychologist, writer"
+    },
+    "summary": {
+      "uk": "Авторка книжок для дітей і батьків.",
+      "en": "Author of books for children and parents."
     }
   },
   {
@@ -12302,6 +12444,42 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
       "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
+    }
+  },
+  {
+    "slug": "yanina-sokolova",
+    "tag": "Яніна Соколова",
+    "aliases": [],
+    "name": {
+      "uk": "Яніна Соколова",
+      "en": "Yanina Sokolova"
+    },
+    "role": {
+      "uk": "журналістка, телеведуча",
+      "en": "journalist, TV presenter"
+    },
+    "summary": {
+      "uk": "Авторка YouTube-проєкту «Вечір з Яніною Соколовою» про фейки російської пропаганди.",
+      "en": "Author of a YouTube show debunking Russian propaganda."
+    }
+  },
+  {
+    "slug": "yaroslav-azhniuk",
+    "tag": "Ярослав Ажнюк",
+    "aliases": [
+      "Yaroslav Azhniuk"
+    ],
+    "name": {
+      "uk": "Ярослав Ажнюк",
+      "en": "Yaroslav Azhnyuk"
+    },
+    "role": {
+      "uk": "підприємець, засновник проєкту Kremlingram",
+      "en": "entrepreneur, founder of the Kremlingram project"
+    },
+    "summary": {
+      "uk": "Співзасновник Petcube; започаткував Kremlingram, який досліджує Telegram.",
+      "en": "Petcube co-founder; launched Kremlingram, which investigates Telegram."
     }
   },
   {

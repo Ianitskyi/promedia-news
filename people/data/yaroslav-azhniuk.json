@@ -1,0 +1,55 @@
+{
+ "slug": "yaroslav-azhniuk",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Ярослав Ажнюк",
+  "en": "Yaroslav Azhnyuk"
+ },
+ "sort": {
+  "uk": "Ажнюк Ярослав",
+  "en": "Azhnyuk Yaroslav"
+ },
+ "aliases": [
+  "Yaroslav Azhniuk"
+ ],
+ "role": {
+  "uk": "підприємець, засновник проєкту Kremlingram",
+  "en": "entrepreneur, founder of the Kremlingram project"
+ },
+ "summary": {
+  "uk": "Співзасновник Petcube; започаткував Kremlingram, який досліджує Telegram.",
+  "en": "Petcube co-founder; launched Kremlingram, which investigates Telegram."
+ },
+ "bio": {
+  "uk": "Ярослав Ажнюк — український підприємець, співзасновник компанії Petcube, засновник TheFourthLaw.ai.\n\nУ березні 2023 року опублікував в «Українській правді» колонку «Чому Україна не обмежує використання російського додатку Telegram?». У грудні 2023 року запустив проєкт Kremlingram, команда якого вивчає небезпеки Telegram за відкритими даними."
+ },
+ "facts": [
+  [
+   "Проєкт",
+   "Kremlingram (з 2023)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Ажнюк"
+  ]
+ },
+ "sources": [
+  {
+   "title": "AIN: Ярослав Ажнюк запустив проєкт про небезпеки Telegram",
+   "url": "https://ain.ua/2023/12/05/kremlingram-project/"
+  },
+  {
+   "title": "Українська правда: колонки Ярослава Ажнюка",
+   "url": "https://www.pravda.com.ua/authors/62193b9b5d276/"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://www.pravda.com.ua/authors/62193b9b5d276/",
+  "quote": "Ярослав Ажнюк"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "slug": "oleksandr-hlushchenko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "expert",
+ "name": {
+  "uk": "Олександр Глущенко",
+  "en": "Oleksandr Hlushchenko"
+ },
+ "sort": {
+  "uk": "Глущенко Олександр",
+  "en": "Hlushchenko Oleksandr"
+ },
+ "aliases": [
+  "Alexander Gluschenko"
+ ],
+ "role": {
+  "uk": "медіаексперт, автор YouTube-проєкту «Переговорка»",
+  "en": "media expert, author of the YouTube project Perehovorka"
+ },
+ "summary": {
+  "uk": "Експерт із телекомунікацій і медіа; у 2016–2021 роках — член правління Інтернет Асоціації України.",
+  "en": "Telecom and media expert; board member of the Internet Association of Ukraine in 2016–2021."
+ },
+ "bio": {
+  "uk": "Олександр Глущенко — український медіаексперт, експерт із цифрових технологій, автор YouTube-проєкту «Переговорка» та керівник телеканалу EQ tv про цифрову грамотність.\n\nУ 2016–2021 роках був членом правління Інтернет Асоціації України, у 2014–2019 роках — радником голови Національної ради з питань телебачення і радіомовлення."
+ },
+ "facts": [
+  [
+   "Проєкти",
+   "«Переговорка», EQ tv"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Глущенко"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Межа: колонка Олександра Глущенка",
+   "url": "https://mezha.ua/blogs/chi-dopomozhe-gpon-rezervniy-kanal-ta-starlink-pislya-atak-na-infrastrukturu-provayderiv-315587/"
+  },
+  {
+   "title": "Державний податковий університет: Олександр Глущенко",
+   "url": "https://dpu.edu.ua/vykladachi-inst-prava?view=article&id=10326:021-hlushchenko-oleksandr-leonidovych&catid=164"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://mezha.ua/blogs/chi-dopomozhe-gpon-rezervniy-kanal-ta-starlink-pislya-atak-na-infrastrukturu-provayderiv-315587/",
+  "quote": "Олександр Глущенко Експерт з цифрових технологій"
+ }
+}

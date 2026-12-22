@@ -1,0 +1,53 @@
+{
+ "slug": "maksym-dvorovyi",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "expert",
+ "name": {
+  "uk": "Максим Дворовий",
+  "en": "Maksym Dvorovyi"
+ },
+ "sort": {
+  "uk": "Дворовий Максим",
+  "en": "Dvorovyi Maksym"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "старший юрист Лабораторії цифрової безпеки",
+  "en": "senior lawyer at the Digital Security Lab"
+ },
+ "summary": {
+  "uk": "Медіаюрист, фахівець із цифрових прав.",
+  "en": "Media lawyer specialising in digital rights."
+ },
+ "bio": {
+  "uk": "Максим Дворовий — український юрист, фахівець із медіарегулювання й цифрових прав. З 2019 року працює в Лабораторії цифрової безпеки, до того, у 2015–2019 роках, — у Центрі демократії та верховенства права.\n\nЗ 2016 року консультує Раду Європи, ОБСЄ та ЮНЕСКО. Публікувався в «Детекторі медіа»."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Лабораторія цифрової безпеки"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Дворовий"
+  ]
+ },
+ "sources": [
+  {
+   "title": "LIGA.net: колонка про блокування Telegram",
+   "url": "https://www.liga.net/ua/society/opinion/zaborona-telehram-chy-realno-zablokuvaty-mesendzher-v-ukraini-iurydychno-ta-tekhnichno"
+  },
+  {
+   "title": "Детектор медіа: матеріали автора",
+   "url": "https://detector.media/authors/1139/"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://www.liga.net/ua/society/opinion/zaborona-telehram-chy-realno-zablokuvaty-mesendzher-v-ukraini-iurydychno-ta-tekhnichno",
+  "quote": "Максим Дворовий"
+ }
+}

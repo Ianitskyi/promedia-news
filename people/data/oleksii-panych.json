@@ -1,0 +1,55 @@
+{
+ "slug": "oleksii-panych",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "writer",
+ "name": {
+  "uk": "Олексій Панич",
+  "en": "Oleksii Panych"
+ },
+ "sort": {
+  "uk": "Панич Олексій",
+  "en": "Panych Oleksii"
+ },
+ "aliases": [
+  "Oleksiy Panych"
+ ],
+ "role": {
+  "uk": "філософ, перекладач, член Українського ПЕН",
+  "en": "philosopher, translator, member of PEN Ukraine"
+ },
+ "summary": {
+  "uk": "Філософ і перекладач; був членом Наглядової ради Суспільного.",
+  "en": "Philosopher and translator; former member of the Suspilne supervisory board."
+ },
+ "bio": {
+  "uk": "Олексій Панич — український філософ, перекладач, публіцист, доктор філософських наук, член Українського ПЕН. Народився 1960 року в Одесі, до 2013 року жив у Донецьку, з 2014 року — у Києві.\n\nБув членом Наглядової ради Національної суспільної телерадіокомпанії України. Переклав українською твори Чарльза Тейлора, Мірчі Еліаде, Тімоті Снайдера."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Український ПЕН"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Панич"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Meridian Czernowitz: Олексій Панич",
+   "url": "https://www.meridiancz.com/blog/oleksij-panych-ukrajina/"
+  },
+  {
+   "title": "Український ПЕН: Олексій Панич",
+   "url": "https://pen.org.ua/members/panych-oleksij"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://www.meridiancz.com/blog/oleksij-panych-ukrajina/",
+  "quote": "Олексій Панич (1960) – філософ, перекладач та громадський діяч"
+ }
+}
