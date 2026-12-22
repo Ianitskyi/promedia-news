@@ -1,6 +1,6 @@
 # Джерела: «Блокувати — ні, контролювати — так» (public/img/news/telegram-zaborona-opytuvannia-uk.png)
 
-Верстка: `docs/infographic-sources/telegram-zaborona-opytuvannia-uk.html` (Chrome headless, 1080×1350). Англійська версія — після погодження.
+Верстка: `docs/infographic-sources/telegram-zaborona-opytuvannia-uk.html` (Chrome headless, 1080×1350). Англійська версія — `-en`, 23.12.2026.
 
 | Пункт | Джерело |
 |---|---|

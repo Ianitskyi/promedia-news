@@ -1,6 +1,6 @@
 # Джерела: «Telegram — перший серед соцмереж» (public/img/news/telegram-dzherela-novyn-uk.png)
 
-Верстка: `docs/infographic-sources/telegram-dzherela-novyn-uk.html` (Chrome headless, 1080×1350). Англійська версія — після погодження.
+Верстка: `docs/infographic-sources/telegram-dzherela-novyn-uk.html` (Chrome headless, 1080×1350). Англійська версія — `-en`, 23.12.2026.
 
 | Пункт | Джерело |
 |---|---|
