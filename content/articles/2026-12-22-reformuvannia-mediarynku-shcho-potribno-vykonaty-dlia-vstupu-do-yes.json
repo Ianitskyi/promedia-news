@@ -18,7 +18,8 @@
     "Суспільне",
     "телемарафон",
     "Єдині новини",
-    "SLAPP"
+    "SLAPP",
+    "Марія Балицька"
   ],
   "cover": {
     "remoteUrl": "https://images.unsplash.com/photo-1559589688-6ba6beafe1e5?fm=jpg&q=80&w=2400&fit=crop",
@@ -44,12 +45,12 @@
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2026-12-22T11:33:00+02:00",
-    "quote": "Погоджую, і ту, що я докинув, теж.",
+    "at": "2026-12-22T11:38:00+02:00",
+    "quote": "Картку авторки теж можна завести, десь є в людей.",
     "session": "https://claude.ai/code/session_01Xiv7Ega7r3tnzFiYZDuMLA"
   },
   "publishAt": "2026-12-22T07:00:00+02:00",
-  "revision": "2026-12-22-photos-5",
+  "revision": "2026-12-22-author-6",
   "selfCheck": [
     {
       "lesson": "fact-sources",

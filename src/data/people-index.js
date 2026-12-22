@@ -6521,6 +6521,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-balytska",
+    "tag": "Марія Балицька",
+    "aliases": [
+      "Mariia Balytska"
+    ],
+    "name": {
+      "uk": "Марія Балицька",
+      "en": "Mariia Balytska"
+    },
+    "role": {
+      "uk": "аналітикиня «Вокс Україна», проєкт «Індекс реформ»",
+      "en": "Analyst at Vox Ukraine, Reform Index project"
+    },
+    "summary": {
+      "uk": "Аналітикиня «Вокс Україна», авторка огляду про те, які медійні реформи потрібні Україні для вступу до ЄС.",
+      "en": "Analyst at Vox Ukraine and author of an overview of the media reforms Ukraine needs for EU accession."
+    }
+  },
+  {
     "slug": "mariia-vereitina",
     "tag": "Марія Вереітіна",
     "aliases": [],
