@@ -1,0 +1,58 @@
+{
+  "slug": "chytachi-promedia-mozhut-komentuvaty-novyny",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-22T20:58:45.436Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Зауваження першого проходу враховано. Змінений абзац збігається з кодом сайту й Правилами обговорень, самоперевірка підтверджує сказане. Обкладинку переглянуто: файл той самий, погодження редактора для всіх мовних версій передано в завданні (22.12.2026, 22:56, «Так чудово»). Обов'язкових правок немає; для перекладених заголовків лишається нагадування про географічний контекст.",
+    "factCheck": [
+      {
+        "claim": "Читачі мають три ранги: «Читач», «Стажер» і «Репортер»",
+        "status": "confirmed",
+        "evidence": "RANKS у src/lib/readers.js і розділ «Як працює перевірка» в Правилах.",
+        "sourceUrl": "https://news.promedia.report/rules/",
+        "fix": ""
+      },
+      {
+        "claim": "Коментарі «Читачів» і «Стажерів» з'являються після перевірки редакцією, «Репортерів» — одразу",
+        "status": "confirmed",
+        "evidence": "initialCommentStatus() дає approved лише рангу reporter, решті — pending; у Правилах те саме.",
+        "sourceUrl": "https://news.promedia.report/rules/",
+        "fix": ""
+      },
+      {
+        "claim": "Правила пояснюють, як стати «Репортером» і чого редакція не публікує",
+        "status": "confirmed",
+        "evidence": "У Правилах є умови рангу «Репортер» і розділ «Що ми не публікуємо або видаляємо».",
+        "sourceUrl": "https://news.promedia.report/rules/",
+        "fix": ""
+      },
+      {
+        "claim": "Кроки входу, видимість пошти, цитата",
+        "status": "confirmed",
+        "evidence": "Ці частини тексту не змінилися після першого проходу, де їх звірено з кодом, Політикою конфіденційності та технічним завданням. Посаду «голова правління» дав редактор.",
+        "sourceUrl": "https://promedia.report/privacy-policy/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Географічний контекст у перекладених заголовках (на етап перекладу, український текст не змінювати)",
+        "fragment": "Читачі ProMedia відтепер можуть коментувати новини",
+        "fix": "В іншомовних заголовках назвати Україну, наприклад: «Ukraine's ProMedia opens its news site to reader comments»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Читачі ProMedia відтепер можуть коментувати новини",
+      "На сайті новин ProMedia з'явилися коментарі"
+    ],
+    "illustration": []
+  }
+}
