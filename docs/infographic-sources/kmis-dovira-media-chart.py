@@ -2,8 +2,8 @@
 import subprocess, tempfile, os
 Y=[2021,2022,2023,2024,2025,2026]
 T=[32,57,29,27,34,38]; D=[39,14,40,42,42,30]
-TX={'uk':dict(h='Недовіра до українських медіа впала до 30%',s='Частка опитаних, %',t='Довіряють',d='Не довіряють',f='Дані: КМІС, грудень 2026 року. Решта не визначилися або не відповіли.'),
-    'en':dict(h='Distrust in Ukrainian media falls to 30%',s='Share of respondents, %',t='Trust',d='Distrust',f='Data: KIIS, December 2026. The rest were undecided or did not answer.')}
+TX={'uk':dict(h='Чи довіряють українці медіа?',s='Частка опитаних, %',t='Довіряють',d='Не довіряють',f='Дані: КМІС, грудень 2026 року. Решта не визначилися або не відповіли.'),
+    'en':dict(h='Do Ukrainians trust their media?',s='Share of respondents, %',t='Trust',d='Distrust',f='Data: KIIS, December 2026. The rest were undecided or did not answer.')}
 NAVY,OR='#0f1160','#c47200'
 x=lambda i:130+i*216
 y=lambda v:1010-(v-5)*11.2
