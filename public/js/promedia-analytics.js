@@ -47,6 +47,7 @@
     "people.promedia.report": "people",
     "brands.promedia.report": "brands",
     "tarot.promedia.report": "tarot",
+    "breaking.promedia.report": "breaking",
     "data.promedia.report": "data",
     "tools.promedia.report": "tools",
     "games.promedia.report": "games"

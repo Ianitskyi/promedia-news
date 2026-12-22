@@ -187,7 +187,7 @@ HUBS = {
             "crh": "ProMedia ve Crimea Chronicle oyunları",
         },
         "description": {
-            "uk": "Ігри ПроМедіа: таро для журналістів «Вероніка Феншуй», гра «Скільки від Новин до Правди», «Таємний Санта» для команд, а також «Кримський рейд» і квіз про Кримську війну від Crimea Chronicle.",
+            "uk": "Ігри ПроМедіа: пазл з історичних шпальт Breaking News, таро для журналістів «Вероніка Феншуй», гра «Скільки від Новин до Правди», «Таємний Санта» для команд, а також «Кримський рейд» і квіз про Кримську війну від Crimea Chronicle.",
             "en": "Games from ProMedia: Media Tarot for journalists, the “How far is it from News to Truth” map game, plus Crimea Raid and a quiz on the Crimean War from Crimea Chronicle.",
             "crh": "ProMedia oyunları: jurnalistler içün Media Tarot, «Haberlerden Doğrulıqqa ne qadar» harita oyunı, ayrıca Crimea Chronicle-dan «Qırım reydi» ve Qırım cenki aqqında kviz.",
         },
@@ -200,6 +200,15 @@ HUBS = {
             {
                 "title": {"uk": "Ігри ПроМедіа", "en": "ProMedia games", "crh": "ProMedia oyunları"},
                 "items": [
+                    {
+                        "key": "breaking",
+                        "name": {"uk": "Breaking News"},
+                        "text": {
+                            "uk": "Пазл з історичних перших шпальт: «Титанік», перший супутник, убивство Кеннеді. Розбийте газету на друзки, складіть її назад і відкрийте наступний рівень.",
+                        },
+                        "img": "https://breaking.promedia.report/og-share.jpg",
+                        "url": {"uk": "https://breaking.promedia.report/"},  # поки лише українською
+                    },
                     {
                         "key": "tarot",
                         "name": {"uk": "Вероніка Феншуй", "en": "Media Tarot", "crh": "Media Tarot"},

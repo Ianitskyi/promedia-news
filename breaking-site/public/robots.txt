@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://breaking.promedia.report/sitemap.xml
