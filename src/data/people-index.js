@@ -2173,6 +2173,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "volodymyr-dehtyarov",
+    "tag": "Володимир Дегтярьов",
+    "aliases": [],
+    "name": {
+      "uk": "Володимир Дегтярьов",
+      "en": "Volodymyr Dehtyarov"
+    },
+    "role": {
+      "uk": "пресофіцер 2-го корпусу НГУ «Хартія», співзасновник комунікаційної агенції Newsfront",
+      "en": "press officer of the 2nd Corps of the National Guard of Ukraine Khartiia, co-founder of the Newsfront communications agency"
+    },
+    "summary": {
+      "uk": "Комунікаційник і військовослужбовець: співзасновник агенції Newsfront, пресофіцер корпусу «Хартія», викладає критичне мислення й аргументацію.",
+      "en": "Communications professional and serviceman: co-founder of the Newsfront agency, press officer of the Khartiia Corps, teaches critical thinking and argumentation."
+    }
+  },
+  {
     "slug": "volodymyr-yermolenko",
     "tag": "Володимир Єрмоленко",
     "aliases": [

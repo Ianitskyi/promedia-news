@@ -2354,6 +2354,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "khartiia-hub",
+    "tag": "Хартія-Хаб",
+    "aliases": [
+      "Хартія Хаб"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Хартія-Хаб",
+      "en": "Khartiia Hub"
+    },
+    "type": {
+      "uk": "просвітницький центр 2-го корпусу НГУ «Хартія»",
+      "en": "educational centre of the 2nd Corps of the National Guard of Ukraine Khartiia"
+    },
+    "summary": {
+      "uk": "Мережа просвітницьких просторів корпусу «Хартія» для взаємодії військових і цивільних: лекції, зокрема про російську пропаганду, підтримка ветеранів і родин військових.",
+      "en": "A network of educational spaces run by the Khartiia Corps where soldiers and civilians meet: lectures, including on Russian propaganda, and support for veterans and military families."
+    }
+  },
+  {
     "slug": "hokkaido-shimbun",
     "tag": "Хоккайдо сімбун",
     "aliases": [
