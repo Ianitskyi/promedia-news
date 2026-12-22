@@ -45,5 +45,8 @@
       "url": "https://www.liga.net"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-fefb83ac6f98de"
+  ],
+  "updated": "2026-12-18"
 }

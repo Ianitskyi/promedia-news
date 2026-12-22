@@ -1,0 +1,59 @@
+{
+ "slug": "kateryna-potapova",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "expert",
+ "name": {
+  "uk": "Катерина Потапова",
+  "en": "Kateryna Potapova"
+ },
+ "sort": {
+  "uk": "Потапова Катерина",
+  "en": "Potapova Kateryna"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "співвиконавча директорка Global Medical Knowledge Alliance, неврологиня",
+  "en": "Co-executive director of the Global Medical Knowledge Alliance, neurologist"
+ },
+ "summary": {
+  "uk": "Київська неврологиня, співвиконавча директорка громадської організації Global Medical Knowledge Alliance, керує застосунком для лікарів HealUA.",
+  "en": "Kyiv neurologist and co-executive director of the NGO Global Medical Knowledge Alliance; she leads the HealUA app for doctors."
+ },
+ "bio": {
+  "uk": "Катерина Потапова — київська неврологиня. Практикує в клініці й викладає в Національному медичному університеті імені Богомольця.\n\nВона співвиконавча директорка громадської організації Global Medical Knowledge Alliance, яка працює над якістю медичної допомоги в Україні. В організації керує проєктами HealUA — застосунком, де лікарі консультують одне одного щодо складних клінічних випадків, — і курсами з невідкладної допомоги при травмах ATLS.\n\nТакож членкиня й амбасадорка проєкту «Жінки в медицині».",
+  "en": "Kateryna Potapova is a Kyiv neurologist. She practises at a clinic and teaches at Bogomolets National Medical University.\n\nShe is co-executive director of the NGO Global Medical Knowledge Alliance, which works to improve the quality of medical care in Ukraine. There she leads HealUA, an app where doctors consult each other on complex clinical cases, and the ATLS trauma-care courses.\n\nShe is also a member and ambassador of the Women in Medicine project."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Global Medical Knowledge Alliance"
+  ],
+  [
+   "Фах",
+   "неврологиня"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Потапова",
+   "Potapova"
+  ]
+ },
+ "sources": [
+  {
+   "title": "hromadske: Навіщо медикам своя соцмережа — інтерв'ю з Катериною Потаповою, 18.12.2026",
+   "url": "https://hromadske.ua/zdorovya/275523-navishcho-medykam-svoia-sotsmereza-ta-iak-odyn-likar-moze-zminyty-dopomohu-dlia-milyoniv-interviu-z-katerynoiu-potapovoiu"
+  },
+  {
+   "title": "ProMedia: Українська соцмережа для лікарів залучила близько 6000 учасників",
+   "url": "https://news.promedia.report/article/ukrainska-sotsmerezha-dlia-likariv-zaluchyla-blyzko-6000-uchasnykiv"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://dev.ua/en/news/ukraintsi-stvoryly-zastosunok-dlia-likariv-healua-iakyi-vzhe-otrymav-vyznannia-na-web-summit-2024-1732716751",
+  "quote": "says Kateryna Potapova, Strategy Director of GMKA."
+ },
+ "updated": "2026-12-20"
+}

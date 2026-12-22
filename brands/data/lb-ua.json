@@ -46,5 +46,8 @@
       "url": "https://lb.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-0224c9150923ed"
+  ],
+  "updated": "2026-12-18"
 }

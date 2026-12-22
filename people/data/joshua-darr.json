@@ -1,0 +1,53 @@
+{
+  "slug": "joshua-darr",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Джошуа Дарр",
+    "en": "Joshua Darr"
+  },
+  "sort": {
+    "uk": "Дарр Джошуа",
+    "en": "Darr Joshua"
+  },
+  "role": {
+    "uk": "директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету",
+    "en": "Director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University"
+  },
+  "summary": {
+    "uk": "Джошуа Дарр — директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету. Автор прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Joshua Darr — director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Джошуа Дарр — директор Local NExT Lab, доцент Ньюгаузської школи публічних комунікацій Сірак'юзького університету.\n\nУ прогнозі для Nieman Lab на 2027 рік він очікує, що донори й політики вимагатимуть від місцевих медіа доказів суспільної користі, а не кліків.",
+    "en": "Joshua Darr is director of the Local NExT Lab and associate professor at the Newhouse School of Public Communications, Syracuse University.\n\nIn his Nieman Lab prediction for 2027 he expects funders and policymakers to ask local news outlets for evidence of public benefit rather than clicks."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/collection/predictions-2027/",
+    "quote": "Joshua P. Darr"
+  },
+  "updated": "2026-12-19",
+  "photo": {
+    "url": "https://www.niemanlab.org/images/Darr-Nieman-Photo.jpg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.niemanlab.org/2026/12/local-news-funding-builds-learning-in/",
+    "sourceName": "Nieman Lab"
+  }
+}

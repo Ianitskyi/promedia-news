@@ -1,0 +1,63 @@
+{
+  "slug": "alliance-for-audited-media",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "Alliance for Audited Media",
+    "en": "Alliance for Audited Media"
+  },
+  "sort": {
+    "uk": "Alliance for Audited Media",
+    "en": "Alliance for Audited Media"
+  },
+  "aliases": [
+    "AAM"
+  ],
+  "match": [
+    "Alliance for Audited Media",
+    "AAM",
+    "auditedmedia.com"
+  ],
+  "type": {
+    "uk": "некомерційна організація з аудиту медіа",
+    "en": "not-for-profit media assurance organization"
+  },
+  "summary": {
+    "uk": "Некомерційна організація, яка перевіряє дані й процеси в медіа та рекламі. Заснована 1914 року як Audit Bureau of Circulations.",
+    "en": "Not-for-profit organization that verifies data and processes in media and advertising. Founded in 1914 as the Audit Bureau of Circulations."
+  },
+  "bio": {
+    "uk": "Alliance for Audited Media (AAM) заснувала 1914 року американська Асоціація національних рекламодавців під назвою Audit Bureau of Circulations (ABC). Спершу організація перевіряла наклади друкованих видань, а тепер, за її словами, підтверджує дані й процеси в усій медійній і рекламній галузі.\n\nНинішню назву організація отримала 2012 року. AAM проводить аудити медіа, перевіряє дані й видає галузеві сертифікати, зокрема щодо безпеки брендів, вимірювань і етичного використання ШІ.\n\nУ грудні 2026 року AAM разом із Local Media Consortium оголосила про створення Open Web Task Force — робочої групи, яка допомагатиме видавцям переносити рекламу й дані з браузера на власні сервери."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1914"
+    ],
+    [
+      "Колишня назва",
+      "Audit Bureau of Circulations (ABC)"
+    ]
+  ],
+  "website": "https://auditedmedia.com",
+  "wiki": [
+    "en:Alliance for Audited Media"
+  ],
+  "sources": [
+    {
+      "title": "Who we are — Alliance for Audited Media",
+      "url": "https://auditedmedia.com/about/who-we-are"
+    },
+    {
+      "title": "Poynter: Audit Bureau of Circulations will rename itself the Alliance for Audited Media (15.11.2012)",
+      "url": "https://www.poynter.org/?p=195652"
+    },
+    {
+      "title": "Пресреліз AAM про Open Web Task Force, 16.12.2026",
+      "url": "https://news.promedia.report/article/aam-lmc-open-web-task-force"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-16"
+}

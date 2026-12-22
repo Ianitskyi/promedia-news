@@ -20,8 +20,8 @@
     "en": "Media executive launching Reach's subscription products."
   },
   "bio": {
-    "uk": "Девід Бартлетт — директор з розвитку (Director of Growth) британського видавця Reach. За його словами, Reach досі отримує 75% доходів від друку; перші передплатні продукти — Manchester United News і The Herald у Плімуті — компанія запустила наприкінці 2025 року і за пів року зібрала понад 50 тисяч передплатників.",
-    "en": "David Bartlett is Director of Growth at the British publisher Reach. He says Reach still earns 75% of revenue from print; its first subscription products, Manchester United News and The Herald in Plymouth, launched in late 2025 and gained more than 50,000 subscribers within six months."
+    "uk": "Девід Бартлетт — директор з розвитку (Director of Growth) британського видавця Reach, керує запуском цифрової передплати. За його словами, Reach досі отримує 75% доходів від друку. Перший пейвол компанія запустила в листопаді 2025 року в Manchester Evening News, а в грудні 2026 року оголосила про 75 тисяч цифрових передплатників.",
+    "en": "David Bartlett is Director of Growth at the British publisher Reach, where he leads the rollout of digital subscriptions. He says Reach still earns 75% of its revenue from print. The company launched its first paywall at the Manchester Evening News in November 2025 and announced 75,000 digital subscribers in December 2026."
   },
   "facts": [
     [
@@ -35,6 +35,10 @@
       "url": "https://www.inma.org/blogs/reader-revenue/post.cfm/news-companies-offer-new-strategies-for-subscription-growth"
     },
     {
+      "title": "Press Gazette: Reach to focus on ‘refining’ digital subs strategy in 2027 after meeting 75,000 target",
+      "url": "https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target/"
+    },
+    {
       "title": "ACE Subscriptions Day",
       "url": "https://www.acecirculation.com/subscriptions-seminar"
     },
@@ -43,5 +47,9 @@
       "url": "https://news.promedia.report/article/piv-roku-za-dolar-yak-svitovi-media-zaluchaiut-peredplatnykiv"
     }
   ],
-  "updated": "2026-11-30"
+  "updated": "2026-12-22",
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/paywalls/reach-to-focus-on-refining-digital-subs-strategy-in-2027-after-meeting-75000-target/",
+    "quote": "David Bartlett, director of growth at Reach"
+  }
 }

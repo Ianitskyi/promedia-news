@@ -1,0 +1,60 @@
+{
+  "slug": "oleksandra-shevchenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Олександра Шевченко",
+    "en": "Oleksandra Shevchenko"
+  },
+  "sort": {
+    "uk": "Шевченко Олександра",
+    "en": "Shevchenko Oleksandra"
+  },
+  "aliases": [
+    "Саша Шевченко"
+  ],
+  "role": {
+    "uk": "активістка руху FEMEN, колишня ведуча проєкту «ПМС» на Like.LB.ua",
+    "en": "FEMEN activist, former host of PMS on Like.LB.ua"
+  },
+  "summary": {
+    "uk": "Українська активістка руху FEMEN, у 2011 році — ведуча відеопроєкту «ПМС» на Like.LB.ua.",
+    "en": "Ukrainian FEMEN activist who in 2011 hosted the video project PMS on Like.LB.ua."
+  },
+  "bio": {
+    "uk": "Олександра Шевченко — українська активістка руху FEMEN. У 2011 році вела на порталі Like.LB.ua відеопроєкт «ПМС» («постмайданний синдром»), де перевіряла, чи готові люди роздягтися на знак протесту чи підтримки політичних рішень. У листопаді 2009 року вона прорвалася в ефір «Шустер Live» з плакатом «Брехня live».\n\nУ 2013 році разом з іншими активістками руху виїхала з України до Європи, щоб продовжити діяльність там.",
+    "en": "Oleksandra Shevchenko is a Ukrainian FEMEN activist. In 2011 she hosted the video project PMS (\"post-Maidan syndrome\") on the Like.LB.ua portal, testing whether people were ready to undress in protest or in support of political decisions. In November 2009 she broke onto the set of Shuster Live with a \"Lies live\" placard.\n\nIn 2013 she and other activists left Ukraine for Europe to continue their work there."
+  },
+  "facts": [
+    [
+      "Рух",
+      "FEMEN"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Shevchenko"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Радіо Свобода: активістки FEMEN втекли до Європи, 2013",
+      "url": "https://www.radiosvoboda.org/a/25091814.html"
+    },
+    {
+      "title": "Like.LB.ua: FEMEN Like, 31.08.2011",
+      "url": "http://like.lb.ua/exclusive/2011/08/31/776_FEMEN_Like.html"
+    },
+    {
+      "title": "Korrespondent.net: активістка FEMEN влаштувала скандал під час «Шустер Live», 2009",
+      "url": "https://korrespondent.net/ukraine/events/1022459-aktivistka-femen-ustroila-skandal-vo-vremya-shuster-live"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/25091814.html",
+    "quote": "активістки руху Яна Жданова, Ганна Гуцол і Олександра Шевченко втекли до Європи"
+  }
+}

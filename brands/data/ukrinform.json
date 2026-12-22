@@ -50,5 +50,8 @@
       "url": "https://www.ukrinform.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-c639a36b4db350"
+  ],
+  "updated": "2026-12-18"
 }

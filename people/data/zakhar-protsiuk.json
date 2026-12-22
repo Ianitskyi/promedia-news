@@ -19,7 +19,7 @@
     "en": "Media manager behind The Kyiv Independent's membership model; co-founder of The Fix."
   },
   "bio": {
-    "uk": "Захар Процюк — медіаменеджер, випускник Київського національного університету імені Тараса Шевченка. Співзаснував і був керівним редактором The Fix Media — видання про європейський медіаринок.\n\nУ 2022 році приєднався до The Kyiv Independent як директор з розвитку, згодом став операційним директором. Відповідає за роботу з аудиторією та доходи: понад 70% бюджету видання дають внески читачів, у 2025 році кількість платних членів перевищила 20 тисяч. У 2026 році видання запустило кампанію з залучення членів у Великій Британії."
+    "uk": "Захар Процюк — медіаменеджер, випускник Київського національного університету імені Тараса Шевченка. Співзаснував і був керівним редактором The Fix Media — видання про європейський медіаринок.\n\nУ 2022 році приєднався до The Kyiv Independent як директор з розвитку, згодом став операційним директором. Відповідає за роботу з аудиторією та доходи: понад 70% бюджету видання дають внески читачів, у 2025 році кількість платних членів перевищила 20 тисяч. У 2026 році видання запустило кампанію з залучення членів у Великій Британії, а в грудні 2026-го кількість членів перевищила 40 тисяч, і їхні внески забезпечують 75% фінансування редакції."
   },
   "facts": [
     [
@@ -55,9 +55,17 @@
     {
       "title": "Press Gazette: Kyiv Independent sees future beyond Ukraine in 'age of confrontation' (19.11.2026)",
       "url": "https://pressgazette.co.uk/news/kyiv-independent-sees-future-beyond-ukraine-in-age-of-confrontation/"
+    },
+    {
+      "title": "The Kyiv Independent: surpasses 40,000 members worldwide (14.12.2026)",
+      "url": "https://kyivindependent.com/the-kyiv-independent-surpasses-40-000-members-worldwide/"
     }
   ],
-  "updated": "2026-11-19",
+  "updated": "2026-12-15",
   "aliases": [],
-  "kind": "journalist"
+  "kind": "journalist",
+  "nameEvidence": {
+    "url": "https://kyivindependent.com/the-kyiv-independent-surpasses-40-000-members-worldwide/",
+    "quote": "said Zakhar Protsiuk, Chief Operating Officer of the Kyiv Independent."
+  }
 }

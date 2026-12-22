@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Agn%C3%A8s_Callamard",
+    "quote": "Agnès Paulette Solange Callamard (French pronunciation: [aɲɛs kalamaʁ]; born 14 March 1963) is a French human rights activist who is the Secretary General of Amnesty International."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Agn%C3%A8s_Callamard_-_Global_Conference_for_Media_Freedom_%2848249126867%29_%28cropped%29.jpg/500px-Agn%C3%A8s_Callamard_-_Global_Conference_for_Media_Freedom_%2848249126867%29_%28cropped%29.jpg",
+    "author": "Foreign and Commonwealth Office",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Agn%C3%A8s_Callamard_-_Global_Conference_for_Media_Freedom_(48249126867)_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

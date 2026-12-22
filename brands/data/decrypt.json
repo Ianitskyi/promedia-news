@@ -1,0 +1,48 @@
+{
+  "slug": "decrypt",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Decrypt",
+    "en": "Decrypt"
+  },
+  "sort": {
+    "uk": "Decrypt",
+    "en": "Decrypt"
+  },
+  "type": {
+    "uk": "американське онлайн-видання про криптовалюти, Web3 і ШІ",
+    "en": "US online publication about crypto, Web3 and AI"
+  },
+  "summary": {
+    "uk": "Видання про криптовалюти й ШІ, засноване 2018 року в межах інкубатора ConsenSys Mesh.",
+    "en": "Crypto and AI news site founded in 2018 within the ConsenSys Mesh incubator."
+  },
+  "bio": {
+    "uk": "Decrypt — американське онлайн-видання про криптовалюти, Web3 і штучний інтелект. Його 2018 року заснували журналіст Джош Квіттнер, Ілан Хазан і Раян Бубінскі в межах блокчейн-інкубатора ConsenSys Mesh. 2022 року видання відокремилося від інкубатора, залучивши 10 мільйонів доларів. У грудні 2023 року Axios повідомив про злиття Decrypt із медіакомпанією Rug Radio.",
+    "en": "Decrypt is a US online publication about crypto, Web3 and AI, founded in 2018 by journalist Josh Quittner, Ilan Hazan and Ryan Bubinski within the ConsenSys Mesh blockchain incubator. In 2022 it spun out after raising $10 million. In December 2023 Axios reported Decrypt's merger with media company Rug Radio."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2018"
+    ]
+  ],
+  "website": "https://decrypt.co",
+  "sources": [
+    {
+      "title": "Decrypt: About",
+      "url": "https://decrypt.co/about"
+    },
+    {
+      "title": "Business Wire: Decrypt Raises $10M",
+      "url": "https://www.businesswire.com/news/home/20220503005440/en/"
+    },
+    {
+      "title": "Axios: Decrypt merges with Rug Radio",
+      "url": "https://www.axios.com/2023/12/10/decrypt-rug-radio-merge-crypto"
+    }
+  ],
+  "updated": "2026-12-19"
+}

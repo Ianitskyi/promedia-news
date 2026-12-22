@@ -36,5 +36,8 @@
       "url": "https://rubryka.com"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-fc61adf8332719"
+  ],
+  "updated": "2026-12-18"
 }

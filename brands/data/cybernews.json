@@ -1,0 +1,52 @@
+{
+  "slug": "cybernews",
+  "group": "intl",
+  "country": "Литва",
+  "kind": "online",
+  "name": {
+    "uk": "Cybernews",
+    "en": "Cybernews"
+  },
+  "sort": {
+    "uk": "Cybernews",
+    "en": "Cybernews"
+  },
+  "type": {
+    "uk": "литовське англомовне онлайн-видання про кібербезпеку й технології",
+    "en": "Lithuanian English-language cybersecurity and technology outlet"
+  },
+  "summary": {
+    "uk": "Видання про кібербезпеку з Вільнюса з власною дослідницькою командою; входить до медіагрупи Mediatech.",
+    "en": "Vilnius-based cybersecurity outlet with its own research team, part of the Mediatech media group."
+  },
+  "bio": {
+    "uk": "Cybernews — англомовне онлайн-видання про кібербезпеку й технології. Основний офіс — у Вільнюсі, видання засноване на початку 2018 року. Його дослідницька команда шукає витоки даних і вразливості методами етичного хакінгу, редакційна — пише новини й аналітику. Cybernews входить до литовської медіагрупи Mediatech, яка, за її даними, з цього видання й почалася.",
+    "en": "Cybernews is an English-language cybersecurity and technology outlet based in Vilnius, established in early 2018. Its research team uses ethical hacking to find data leaks and vulnerabilities, while its editorial team publishes news and analysis. Cybernews is part of the Lithuanian media group Mediatech, which says it started with this outlet."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2018"
+    ],
+    [
+      "Офіс",
+      "Вільнюс"
+    ]
+  ],
+  "website": "https://cybernews.com",
+  "sources": [
+    {
+      "title": "Cybernews: About us",
+      "url": "https://cybernews.com/about-us/"
+    },
+    {
+      "title": "Dealroom: CyberNews",
+      "url": "https://app.dealroom.co/companies/cybernews"
+    },
+    {
+      "title": "Mediatech у рейтингу FT 1000",
+      "url": "https://ohsem.me/?p=189366"
+    }
+  ],
+  "updated": "2026-12-19"
+}

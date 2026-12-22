@@ -410,7 +410,7 @@ function personPage(p, photo, mentions, lang, related = []) {
   return shell({ lang, title: `${name} — ${textFor(p.role, lang)} | ProMedia`, description: textFor(p.summary, lang), path: `/${p.slug}/`, body, image: photo?.src,
     profile: {
       "@context": "https://schema.org", "@type": "ProfilePage",
-      url: SITE + prefix(lang) + "/" + p.slug + "/", inLanguage: lang, dateModified: p.updated,
+      url: SITE + prefix(lang) + "/" + p.slug + "/", inLanguage: lang, dateModified: `${p.updated}T00:00:00+02:00`, // Google ProfilePage вимагає дату з часом і поясом (ISO 8601)
       mainEntity: {
         "@type": "Person", "@id": SITE + "/" + p.slug + "/#person", name,
         alternateName: other && other !== name ? other : undefined,

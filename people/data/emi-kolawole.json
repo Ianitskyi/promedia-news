@@ -1,0 +1,52 @@
+{
+  "slug": "emi-kolawole",
+  "group": "intl",
+  "kind": "manager",
+  "name": {
+    "uk": "Емі Колаволе",
+    "en": "Emi Kolawole"
+  },
+  "sort": {
+    "uk": "Колаволе Емі",
+    "en": "Kolawole Emi"
+  },
+  "role": {
+    "uk": "співзасновниця й очільниця компанії Sublimate",
+    "en": "CEO and cofounder of Sublimate"
+  },
+  "summary": {
+    "uk": "Емі Колаволе — співзасновниця й очільниця компанії Sublimate. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Emi Kolawole — cEO and cofounder of Sublimate. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Емі Колаволе — співзасновниця й очільниця компанії Sublimate.\n\nУ прогнозі для Nieman Lab на 2027 рік вона очікує, що колишні журналісти разом з інженерами, які відповідали за безпеку ШІ у великих техкомпаніях, засновуватимуть нові ШІ-компанії.",
+    "en": "Emi Kolawole is cEO and cofounder of Sublimate.\n\nIn her Nieman Lab prediction for 2027 she expects former journalists to team up with responsible-AI specialists from big tech companies to found new AI companies."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+    "quote": "Emi Kolawole is CEO and cofounder of Sublimate."
+  },
+  "updated": "2026-12-19",
+  "photo": {
+    "url": "https://www.niemanlab.org/images/emi-kolawole-2026.jpeg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.niemanlab.org/2026/12/journalists-team-up-with-responsible-ai-talent-to-co-author-ais-next-chapter/",
+    "sourceName": "Nieman Lab"
+  }
+}

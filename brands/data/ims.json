@@ -1,0 +1,49 @@
+{
+  "slug": "ims",
+  "group": "intl",
+  "country": "Данія",
+  "kind": "ngo",
+  "name": {
+    "uk": "IMS (International Media Support)",
+    "en": "International Media Support (IMS)"
+  },
+  "sort": {
+    "uk": "IMS (International Media Support)",
+    "en": "International Media Support (IMS)"
+  },
+  "aliases": [
+    "IMS"
+  ],
+  "match": [
+    "International Media Support",
+    "mediasupport.org"
+  ],
+  "type": {
+    "uk": "данська організація підтримки медіа",
+    "en": "Danish media development organisation"
+  },
+  "summary": {
+    "uk": "Данська організація підтримки медіа з офісом у Києві; проводить конкурси грантів для медіа суспільного інтересу.",
+    "en": "Danish media development organisation with an office in Kyiv; runs grant calls for public-interest media."
+  },
+  "bio": {
+    "uk": "IMS (International Media Support) — данська організація підтримки незалежних медіа, має офіс у Києві.\n\nПроводить конкурси грантів для медіа суспільного інтересу, зокрема місцевих редакцій у небезпечних районах і медіа, що роблять розслідування та фактчекінг."
+  },
+  "website": "https://www.mediasupport.org",
+  "sources": [
+    {
+      "title": "Сайт IMS",
+      "url": "https://www.mediasupport.org/"
+    }
+  ],
+  "wiki": [
+    "en:International Media Support"
+  ],
+  "support": {
+    "uk": "Проводить конкурси грантів для медіа суспільного інтересу, зокрема місцевих редакцій у небезпечних районах і медіа, що роблять розслідування та фактчекінг.",
+    "en": "Grant calls for public-interest media, including local newsrooms in dangerous areas and investigative and fact-checking outlets.",
+    "url": "https://www.mediasupport.org"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

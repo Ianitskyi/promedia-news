@@ -1,0 +1,62 @@
+{
+  "slug": "krymska-pravozakhysna-hrupa",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Кримська правозахисна група",
+    "en": "Crimean Human Rights Group"
+  },
+  "sort": {
+    "uk": "Кримська правозахисна група",
+    "en": "Crimean Human Rights Group"
+  },
+  "aliases": [
+    "КПГ"
+  ],
+  "match": [
+    "Кримська правозахисна група",
+    "Кримської правозахисної групи",
+    "Кримською правозахисною групою",
+    "Crimean Human Rights Group",
+    "crimeahrg.org"
+  ],
+  "type": {
+    "uk": "українська правозахисна організація",
+    "en": "Ukrainian human rights NGO"
+  },
+  "summary": {
+    "uk": "Правозахисна організація, що з 2014 року документує порушення прав людини, воєнні злочини й злочини проти людяності в окупованому Криму.",
+    "en": "Human rights NGO documenting human rights violations, war crimes and crimes against humanity in occupied Crimea since 2014."
+  },
+  "bio": {
+    "uk": "Кримська правозахисна група (КПГ) — неурядова українська правозахисна організація з офісом у Києві. З 2014 року вона документує порушення прав людини, воєнні злочини та злочини проти людяності в Криму, публікує щомісячні й річні моніторингові огляди. Разом із прокуратурою АРК, Регіональним центром прав людини та Українською Гельсінською спілкою подавала до Міжнародного кримінального суду повідомлення про незаконний призов кримчан до армії Росії."
+  },
+  "facts": [
+    [
+      "Діє з",
+      "2014"
+    ],
+    [
+      "Тема",
+      "права людини в окупованому Криму"
+    ]
+  ],
+  "website": "https://crimeahrg.org/",
+  "sources": [
+    {
+      "title": "КПГ: огляд ситуації з правами людини в Криму, 2024",
+      "url": "https://crimeahrg.org/wp-content/uploads/2024/05/1_ua.pdf"
+    },
+    {
+      "title": "КПГ: річний огляд 2020",
+      "url": "https://crimeahrg.org/wp-content/uploads/2021/01/kpg-richnij-oglyad-2020.pdf"
+    },
+    {
+      "title": "Радіо Свобода: повідомлення до МКС про призов у Криму",
+      "url": "https://www.radiosvoboda.org/a/pryzov-krymchan-do-armiji-rosiji-vоjennyj-zlochyn-prokuror/29569752.html"
+    }
+  ],
+  "updated": "2026-12-16",
+  "logoFromSite": true
+}

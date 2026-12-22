@@ -49,5 +49,8 @@
       "url": "https://www.unian.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-41b381a40df04b"
+  ],
+  "updated": "2026-12-18"
 }

@@ -1,0 +1,50 @@
+{
+  "slug": "ipso",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "ngo",
+  "name": {
+    "uk": "IPSO",
+    "en": "IPSO"
+  },
+  "sort": {
+    "uk": "IPSO",
+    "en": "IPSO"
+  },
+  "type": {
+    "uk": "британський незалежний регулятор преси",
+    "en": "independent UK press regulator"
+  },
+  "summary": {
+    "uk": "Незалежний регулятор, який розглядає скарги на більшість британських газет і журналів.",
+    "en": "Independent regulator that handles complaints about most UK newspapers and magazines."
+  },
+  "bio": {
+    "uk": "IPSO (Independent Press Standards Organisation) працює з вересня 2014 року, коли замінила Комісію зі скарг на пресу (Press Complaints Commission). Організація розглядає скарги за Кодексом редакторів, навчає журналістів і допомагає людям, яких турбує надмірна увага преси.\n\nThe Guardian, The Independent і Financial Times до IPSO не входять."
+  },
+  "aliases": [
+    "Independent Press Standards Organisation"
+  ],
+  "facts": [
+    [
+      "Заснування",
+      "2014"
+    ]
+  ],
+  "website": "https://www.ipso.co.uk",
+  "sources": [
+    {
+      "title": "Сайт IPSO: чим займається організація",
+      "url": "https://www.ipso.co.uk/what-we-do/"
+    },
+    {
+      "title": "IPSO: відповіді на запитання про скарги",
+      "url": "https://www.ipso.co.uk/faqs/complaints/"
+    },
+    {
+      "title": "Press Gazette про заснування IPSO",
+      "url": "https://pressgazette.co.uk/?p=141930"
+    }
+  ],
+  "updated": "2026-12-22"
+}

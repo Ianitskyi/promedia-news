@@ -1,0 +1,62 @@
+{
+ "slug": "sasha-miakisheva",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Саша Мякішева",
+  "en": "Sasha Miakisheva"
+ },
+ "sort": {
+  "uk": "Мякішева Саша",
+  "en": "Miakisheva Sasha"
+ },
+ "role": {
+  "uk": "авторка Texty.org.ua",
+  "en": "Author at Texty.org.ua"
+ },
+ "summary": {
+  "uk": "Авторка українського медіа журналістики даних Texty.org.ua.",
+  "en": "Author at the Ukrainian data journalism outlet Texty.org.ua."
+ },
+ "bio": {
+  "uk": "Саша Мякішева пише для Texty.org.ua — українського медіа, що спеціалізується на журналістиці даних.\n\nУ грудні 2026 року на Texty.org.ua вийшло її дослідження «Як Росія повертає собі світовий спорт: прапори, мільйони й місця в керівництві спортивних організацій» — про те, як 40 міжнародних федерацій олімпійських видів спорту з 2022 року поверталися до співпраці з Росією. Раніше разом із колегами вона аналізувала риторику польського Сейму щодо України (з Андрієм Гарасимом, вересень 2026 року) та вступну кампанію на інженерні спеціальності (з Євгенією Дроздовою, листопад 2026 року).\n\nІнші матеріали — на [сторінці авторки на Texty.org.ua](https://texty.org.ua/author/sasha-mjakisheva/).",
+  "en": "Sasha Miakisheva writes for Texty.org.ua, a Ukrainian outlet specialising in data journalism.\n\nIn December 2026 Texty.org.ua published her study “How Russia is reclaiming world sport: flags, millions and seats in the leadership of sports organisations”, which traced how 40 international Olympic sports federations have resumed ties with Russia since 2022. Earlier, with colleagues, she analysed the Polish Sejm’s rhetoric on Ukraine (with Andrii Harasym, September 2026) and university admissions to engineering programmes (with Yevheniia Drozdova, November 2026).\n\nHer other work is on [the author page at Texty.org.ua](https://texty.org.ua/author/sasha-mjakisheva/)."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Texty.org.ua"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Мякішева",
+   "Miakisheva"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Texty.org.ua: матеріали автора «Саша Мякішева»",
+   "url": "https://texty.org.ua/author/sasha-mjakisheva/"
+  },
+  {
+   "title": "Texty.org.ua: Як Росія повертає собі світовий спорт: прапори, мільйони й місця в керівництві спортивних організацій, 10.12.2026",
+   "url": "https://texty.org.ua/articles/118836/"
+  },
+  {
+   "title": "Texty.org.ua: Від «геноциду» до політичного тиску на Україну. Як змінилася риторика польського Сейму за 15 років, 10.09.2026",
+   "url": "https://texty.org.ua/articles/118178/vid-henocydu-do-politychnoho-tysku-na-ukrayinu-yak-zminylasya-rytoryka-polskoho-sejmu-za-15-rokiv/"
+  },
+  {
+   "title": "Texty.org.ua: Чому Україна залишиться без інженерів. Аналіз вступної кампанії та пояснення експерта, 04.11.2026",
+   "url": "https://texty.org.ua/projects/118562/rynochok-ne-porishaye/"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://texty.org.ua/author/sasha-mjakisheva/",
+  "quote": "Матеріали автора Саша Мякішева"
+ },
+ "updated": "2026-12-20"
+}

@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/biznes-platnykh-rozsylok-spovilniuietsia"
     }
   ],
-  "updated": "2026-12-02"
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/newsletters-kept-alive-by-death-of-newsletters-discourse/",
+    "quote": "Popular Information writer Judd Legum pointed out that according to the media industry itself, newsletters have been hitting their peak since 2019:"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Judd_Legum_at_South_by_Southwest_2018_%2840199155125%29.jpg/500px-Judd_Legum_at_South_by_Southwest_2018_%2840199155125%29.jpg",
+    "author": "Fredrik Lundhag from Malmö, Sweden",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Judd_Legum_at_South_by_Southwest_2018_(40199155125).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

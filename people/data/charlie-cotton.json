@@ -1,0 +1,62 @@
+{
+  "slug": "charlie-cotton",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Чарлі Коттон",
+    "en": "Charlie Cotton"
+  },
+  "sort": {
+    "uk": "Коттон Чарлі",
+    "en": "Cotton Charlie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співкерівник вашингтонського бюро TMZ",
+    "en": "co-managing editor of TMZ DC"
+  },
+  "summary": {
+    "uk": "Австралійський журналіст TMZ, який з 2026 року разом із Джейкобом Вассерманом веде вашингтонське бюро таблоїду.",
+    "en": "Australian TMZ journalist who since 2026 has run the tabloid's Washington bureau with Jacob Wasserman."
+  },
+  "bio": {
+    "uk": "Чарлі Коттон — журналіст і давній продюсер американського таблоїду TMZ, родом з Австралії. Раніше він чергував в аеропорту Лос-Анджелеса, щоб брати інтерв'ю в знаменитостей.\n\nУ квітні 2026 року засновник TMZ Гарві Левін відправив його до Вашингтона: разом із Джейкобом Вассерманом пан Чарлі став співкерівником нового бюро TMZ DC, яке розпитує конгресменів про хобі, родини й улюблені фільми.",
+    "en": "Charlie Cotton is a journalist and longtime producer at the American tabloid TMZ, originally from Australia. He was previously stationed at Los Angeles airport to interview celebrities.\n\nIn April 2026 TMZ founder Harvey Levin sent him to Washington: together with Jacob Wasserman he became co-managing editor of the new TMZ DC bureau, which asks members of Congress about their hobbies, families and favourite films."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "TMZ"
+    ],
+    [
+      "Посада",
+      "співкерівник TMZ DC (з 2026)"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Cotton"
+    ]
+  },
+  "sources": [
+    {
+      "title": "NPR: Celebrity culture is one thing. For TMZ, Congress is the new 'reality show', 06.08.2026",
+      "url": "https://npr.org/2026/08/06/nx-s1-5922731/tmz-congress"
+    },
+    {
+      "title": "Columbia Journalism Review: TMZ Goes to Washington, 01.06.2026",
+      "url": "https://www.cjr.org/feature/tmz-goes-to-washington-dc-harvey-levin-capitol-congress-charlie-cotton-jacob-wasserman-whca-dinner.php"
+    },
+    {
+      "title": "ProMedia: Як журналісти перетворили політику на шоу-бізнес",
+      "url": "https://news.promedia.report/article/yak-zhurnalisty-peretvoryly-polityku-na-shou-biznes"
+    }
+  ],
+  "updated": "2026-12-15",
+  "nameEvidence": {
+    "url": "https://npr.org/2026/08/06/nx-s1-5922731/tmz-congress",
+    "quote": "TMZ's Charlie Cotton was chatting up with Georgia Democratic Sen. Jon Ossoff"
+  }
+}

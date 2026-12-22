@@ -13,7 +13,8 @@
   },
   "aliases": [
     "CBS",
-    "Сі-Бі-Ес"
+    "Сі-Бі-Ес",
+    "CBS Mornings"
   ],
   "match": [
     "CBS News",
@@ -46,5 +47,5 @@
       "url": "https://www.cbsnews.com"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-19"
 }

@@ -16,8 +16,13 @@
 import { isOpportunity, resolveDeadline, titleHasDeadline, expectedTitleSuffix } from "./opportunities.js";
 import { hasTagTranslation } from "./render.js";
 import { PEOPLE } from "../data/people-index.js";
+import { BRANDS } from "../data/brands-index.js";
+import { AUTO_RULES } from "../data/auto-rules.js";
 
 export const LEAD_MAX_WORDS = 30;
+
+// Правила, які lintExceptions не вимикає.
+export const NON_EXEMPTABLE = new Set(["cover-missing"]);
 
 export const RULES = {
   "excerpt": "Немає ліду для картки (excerpt)",
@@ -26,10 +31,11 @@ export const RULES = {
   "tech-notes": "Немає технічних приміток після роздільника ---",
   "photo-caption": "Після --- немає підпису фото з «Фото:» чи «Зображення:»",
   "ai-note": "Після --- немає примітки про автоматичну генерацію тексту",
+  "cover-missing": "Новина без обкладинки: новини без фото не публікуємо, спершу Андрій Яніцький погоджує обкладинку з підписом (рішення від 25.11.2026; виняток через lintExceptions неможливий)",
   "cover-licence": "Обкладинка без адреси першоджерела й ліцензії (або позначки «власне фото/зображення ProMedia»)",
   "tag-translation": "Тег без перекладу англійською чи кримськотатарською (TAG_LABELS_EN / TAG_LABELS_CRH)",
   "wikipedia": "Посилання на wikipedia.org як джерело",
-  "banned-source": "Посилання на джерело з чорного списку редакції (hvylya.net — рішення Андрія Яніцького, 03.12.2026; glavcom.ua, strana.ua / strana.today / strana.news — рішення 07.12.2026)",
+  "banned-source": "Посилання на джерело з чорного списку редакції (hvylya.net — рішення Андрія Яніцького, 03.12.2026; glavcom.ua, strana.ua / strana.today / strana.news — рішення 07.12.2026; 112.ua — рішення 15.12.2026)",
   "crimean-tatar-hyphen": "«кримсько-татарськ…» через дефіс — правильно «кримськотатарськ…»",
   "initials": "Ініціали замість імені («А. Прізвище») — пишіть ім'я та прізвище повністю",
   "title-colon": "Двокрапка в заголовку новини (виняток — «…: дедлайн 1 січня» у можливостях)",
@@ -42,9 +48,30 @@ export const RULES = {
   "lang-link": "Посилання на сайти мережі ProMedia в англійській чи кримськотатарській версії має вести на ту саму мову (/en/, /crh/) — рішення Андрія Яніцького, 08.12.2026",
   "bare-url": "Гола адреса в дужках «(https://…)» у тексті — замініть на назву з посиланням, напр. «[IFJ](https://…)» (рішення Андрія Яніцького, 08.12.2026)",
   "cover-source": "cover.sourceUrl веде на загальну сторінку (facebook.com/story.php, головна сайту), а не на конкретний допис чи сторінку фото (рішення Андрія Яніцького, 08.12.2026)",
+  "expired-promo": "Посилання чи банер «Читайте також» на анонс або можливість, дедлайн чи дата якої вже минули — не просуваємо (рішення Андрія Яніцького, 16.12.2026)",
+  "evergreen-promo": "«Читайте також» веде на коротку новину — краще ставити довгий, постійно актуальний текст (статтю, пояснення, гайд) (рішення Андрія Яніцького, 16.12.2026)",
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
+  "brand-tag": "У тексті згадано організацію чи медіа з досьє на brands.promedia.report, але немає тегу з назвою бренду — без тегу блок «Бренди в матеріалі» під новиною не з'являється (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
+// Правила, яких система навчилася сама (src/data/auto-rules.js, 16.12.2026).
+for (const r of AUTO_RULES) if (!RULES[r.id]) RULES[r.id] = r.message;
+
+// Текст у «…» і "…" замінюємо пробілами (позиції зберігаються) — там можуть бути назви й цитати.
+const blankQuoted = t => t.replace(/«[^«»\n]*»|"[^"\n]*"|“[^”\n]*”/g, m => " ".repeat(m.length));
+const stripLinks = t => String(t || "").replace(/\]\([^)]*\)/g, m => " ".repeat(m.length)).replace(/https?:\/\/\S+/g, m => " ".repeat(m.length));
+
+// Повертає перший збіг правила в новині: {field, index, match, text} або null.
+export function autoRuleMatch(rule, a) {
+  const re = new RegExp(rule.pattern, rule.flags || "");
+  for (const field of rule.fields || []) {
+    const text = stripLinks(a[field]);
+    const hay = rule.skipQuoted ? blankQuoted(text) : text;
+    const m = re.exec(hay);
+    if (m) return { field, index: m.index, match: m[0], text };
+  }
+  return null;
+}
 
 const OWN_COVER = /^власне (фото|зображення) promedia$/i;
 
@@ -95,7 +122,39 @@ export function personTagsWithoutDossier(tags) {
   return (tags || []).filter(t => PERSON_TAG.test(t) && GIVEN_NAMES.has(t.split(" ")[0]) && !KNOWN_PEOPLE.has(t));
 }
 
-export function lintArticle(a, { file = "" } = {}) {
+// Досьє брендів (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC): блок «Бренди в матеріалі»
+// підтягується лише за тегом (brand.tag / aliases), а не за згадкою в тексті. Якщо назва бренду є в тексті,
+// а тегу немає — помилка для новин з 16.12.2026, для старіших лише зауваження.
+export const BRAND_TAG_SINCE = "2026-12-16";
+const escapeRe = t => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const BRAND_NAMES = [];
+for (const b of BRANDS || []) {
+  const names = new Set([b.tag, b.name?.uk, b.name?.en, ...(b.aliases || [])].filter(Boolean).map(n => String(n).replace(/[«»"]/g, "").trim()));
+  const keys = new Set([b.tag, ...(b.aliases || [])].filter(Boolean).map(n => String(n).replace(/[«»"]/g, "").trim().toLowerCase()));
+  for (const n of names) {
+    // Короткі назви (до 3 знаків) і назви з одного звичайного слова не шукаємо: забагато хибних збігів.
+    if (n.length < 4) continue;
+    BRAND_NAMES.push({ slug: b.slug, tag: b.tag, keys, re: new RegExp(`(^|[^\\p{L}\\p{N}])${escapeRe(n)}(?=$|[^\\p{L}\\p{N}])`, "u") });
+  }
+}
+// Повертає {lead: [...], body: [...]}: бренди без тегу, згадані в заголовку чи ліді, і решта.
+// ProMedia (власна організація) не перевіряємо.
+export function brandsWithoutTag(a) {
+  const tagKeys = new Set((a.tags || []).map(t => String(t).replace(/[«»"]/g, "").trim().toLowerCase()));
+  const main = stripLinks(String(a.bodyMd || "").split(/\n---\n/)[0]);
+  const paras = main.split(/\n\s*\n/).map(p => p.trim()).filter(p => p && !/^(#|!\[)/.test(p));
+  const head = String(a.title || "") + "\n" + (paras[0] || "");
+  const lead = new Map(), body = new Map();
+  for (const b of BRAND_NAMES) {
+    if (b.slug === "promedia" || lead.has(b.slug)) continue;
+    if ([...b.keys].some(k => tagKeys.has(k))) continue;
+    if (b.re.test(head)) { lead.set(b.slug, b.tag); body.delete(b.slug); }
+    else if (!body.has(b.slug) && b.re.test(main)) body.set(b.slug, b.tag);
+  }
+  return { lead: [...lead.values()], body: [...body.values()] };
+}
+
+export function lintArticle(a, { file = "", linkedArticles = null, now = null } = {}) {
   const issues = [];
   const add = (rule, level, fragment = "", detail = "") =>
     issues.push({ rule, level, message: RULES[rule] + (detail ? ` (${detail})` : ""), fragment });
@@ -110,7 +169,7 @@ export function lintArticle(a, { file = "" } = {}) {
   if (leadWords > LEAD_MAX_WORDS) add("lead-length", "error", firstPara.slice(0, 120) + (firstPara.length > 120 ? "…" : ""), `${leadWords} слів`);
 
   // Зламані посилання в усіх мовних версіях: [текст](адреса), де адреса не https://, /…, mailto: чи службова.
-  for (const key of ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"]) {
+  for (const key of ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr", "bodyMdJa"]) {
     const text = String(a[key] || "");
     for (const m of text.matchAll(/\]\(([^)\s]*)\)/g)) {
       if (/^(https?:\/\/|\/|mailto:|⟦)/.test(m[1])) continue;
@@ -135,6 +194,9 @@ export function lintArticle(a, { file = "" } = {}) {
 
   // Обкладинка: першоджерело й ліцензія.
   const c = a.cover || {};
+  // Новини без фото не публікуємо (рішення Андрія Яніцького, 25.11.2026; 16.12.2026 новину про MDIF
+  // випустили без обкладинки через виняток photo-caption). Це правило не можна вимкнути lintExceptions.
+  if (!c.url && !c.remoteUrl && !c.commonsFile) add("cover-missing", "error");
   if (c.url || c.remoteUrl) {
     const licence = String(c.licence || "").trim();
     if (!OWN_COVER.test(licence) && !(licence && /^https?:\/\//.test(String(c.sourceUrl || "")))) {
@@ -158,10 +220,10 @@ export function lintArticle(a, { file = "" } = {}) {
   }
 
   // Заборонене.
-  const allBodies = ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr"].map(k => String(a[k] || "")).join("\n");
+  const allBodies = ["bodyMd", "bodyMdEn", "bodyMdCrh", "bodyMdDe", "bodyMdPl", "bodyMdFr", "bodyMdJa"].map(k => String(a[k] || "")).join("\n");
   const wiki = allBodies.match(/https?:\/\/[^\s)]*wikipedia\.org[^\s)]*/i);
   if (wiki) add("wikipedia", "error", wiki[0]);
-  const banned = allBodies.match(/https?:\/\/[^\s)]*(?:hvylya\.net|glavcom\.ua|strana\.(?:ua|today|news))[^\s)]*/i);
+  const banned = allBodies.match(/https?:\/\/[^\s)]*(?:hvylya\.net|glavcom\.ua|strana\.(?:ua|today|news)|(?<![\w.-])112\.ua\b)[^\s)]*/i);
   if (banned) add("banned-source", "error", banned[0]);
 
   const ukText = [a.title, a.excerpt, body, caption].map(s => String(s || "")).join("\n");
@@ -245,11 +307,54 @@ export function lintArticle(a, { file = "" } = {}) {
     } catch { /* некоректну адресу ловить cover-licence */ }
   }
 
+  // Правила, яких система навчилася сама.
+  for (const r of AUTO_RULES) {
+    const m = autoRuleMatch(r, a);
+    if (m) add(r.id, r.level === "error" ? "error" : "warning", snippet(m.text, m.index, m.match.length), m.field);
+  }
+
+  // Що просуваємо посиланнями (рішення Андрія Яніцького, 16.12.2026): не анонси й можливості з минулим
+  // дедлайном; у «Читайте також» — краще довгі, постійно актуальні тексти. Працює, коли викликач передав
+  // linkedArticles (slug → {deadline, tags}) — scripts/lint-article.mjs читає їх з content/articles.
+  if (linkedArticles) {
+    const refTime = now ? new Date(now) : (a.publishAt && !isNaN(new Date(a.publishAt)) ? new Date(Math.max(Date.now(), new Date(a.publishAt).getTime())) : new Date());
+    const seen = new Set();
+    for (const field of ["bodyMd", "bodyMdEn", "bodyMdCrh"]) {
+      const body = String(a[field] || "");
+      const re = /\[([^\]]*)\]\(https?:\/\/news\.promedia\.report\/(?:[a-z]{2,3}\/)?article\/([a-z0-9-]+)[^)]*\)/gi;
+      let m;
+      while ((m = re.exec(body))) {
+        const slug = m[2];
+        const target = linkedArticles.get ? linkedArticles.get(slug) : linkedArticles[slug];
+        if (!target || slug === a.slug) continue;
+        const lineStart = body.lastIndexOf("\n", m.index) + 1;
+        const isBanner = /^\[(Читайте також|Read also|Okuñız da|Lesen Sie auch|Czytaj także|À lire aussi):/i.test(body.slice(lineStart, m.index + 1)) || /^(Читайте також|Read also|Okuñız da|Lesen Sie auch|Czytaj także|À lire aussi):/i.test(m[1]);
+        const key = `${slug}:${isBanner}`;
+        if (seen.has(key)) continue;
+        seen.add(key);
+        const dl = target.deadline ? resolveDeadline(target.deadline) : null;
+        const expired = dl && dl.at && !dl.rolling && new Date(dl.at).getTime() <= refTime.getTime();
+        if (expired) add("expired-promo", isBanner ? "error" : "warning", m[0].slice(0, 120), `дедлайн ${target.deadline} минув`);
+        else if (isBanner && !(target.tags || []).includes("Статті")) add("evergreen-promo", "warning", m[0].slice(0, 120));
+      }
+    }
+  }
+
+  // Теги досьє брендів: бренд у заголовку чи ліді без тегу — помилка (для новин з 16.12.2026),
+  // бренд деінде в тексті — зауваження (джерела на кшталт Reuters не обов'язково тегувати).
+  const untagged = brandsWithoutTag(a);
+  const isNew = String(file || a.publishAt || "").slice(0, 10) >= BRAND_TAG_SINCE;
+  if (untagged.lead.length) add("brand-tag", isNew ? "error" : "warning", untagged.lead.join(", "), `у заголовку чи ліді; додайте тег(и): ${untagged.lead.join(", ")}`);
+  if (untagged.body.length) add("brand-tag", "warning", untagged.body.join(", "), `у тексті; додайте тег, якщо бренд — герой новини, а не лише джерело: ${untagged.body.join(", ")}`);
+
   // Винятки з обґрунтуванням.
   const exceptions = Array.isArray(a.lintExceptions) ? a.lintExceptions : [];
   const valid = new Map();
   for (const ex of exceptions) {
     const rule = String(ex?.rule || "");
+    // Без обкладинки виняток для підпису фото теж не діє (16.12.2026, новина про MDIF).
+    const noCover = !a.cover?.url && !a.cover?.remoteUrl && !a.cover?.commonsFile;
+    if (NON_EXEMPTABLE.has(rule) || (rule === "photo-caption" && noCover)) { issues.push({ rule: "lint-exception", level: "warning", message: `Правило «${rule}» не можна вимкнути винятком`, fragment: "" }); continue; }
     const why = String(ex?.why || "").trim();
     if (!RULES[rule]) issues.push({ rule: "lint-exception", level: "warning", message: `Невідоме правило у lintExceptions: «${rule}»`, fragment: "" });
     else if (!why) issues.push({ rule: "lint-exception", level: "warning", message: `Виняток «${rule}» без обґрунтування (why) не діє`, fragment: "" });

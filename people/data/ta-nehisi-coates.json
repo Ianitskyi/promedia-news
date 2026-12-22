@@ -51,5 +51,17 @@
       "url": "https://news.promedia.report/article/chomu-amerykanskyi-pen-rozkolovsia-nadvoie"
     }
   ],
-  "updated": "2026-11-25"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Ta-Nehisi_Coates",
+    "quote": "Ta-Nehisi Coates - Wikipedia"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Ta-Nehisi_Coates_at_the_2025_Edinburgh_International_Book_Festival-21_%28cropped%29.jpg/500px-Ta-Nehisi_Coates_at_the_2025_Edinburgh_International_Book_Festival-21_%28cropped%29.jpg",
+    "author": "Bryan Berlin",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ta-Nehisi_Coates_at_the_2025_Edinburgh_International_Book_Festival-21_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

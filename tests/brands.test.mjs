@@ -89,5 +89,5 @@ test("One media brands box: Atlas/map media first, then tagged brands, without d
   assert.ok(uk.includes("https://brands.promedia.report/logo/sozcu-tv"));
   const en = renderArticlePage({ article: dup, lang: "en", baseUrl: "https://news.promedia.report", relatedMediaNames: [] });
   assert.ok(en.includes('href="https://brands.promedia.report/en/cnn/"'));
-  assert.ok(en.includes("Media brands in this story"));
+  assert.ok(en.includes("Brands in this story"));
 });

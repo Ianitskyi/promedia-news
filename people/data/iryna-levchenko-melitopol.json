@@ -1,0 +1,51 @@
+{
+  "slug": "iryna-levchenko-melitopol",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ірина Левченко",
+    "en": "Iryna Levchenko"
+  },
+  "sort": {
+    "uk": "Левченко Ірина",
+    "en": "Levchenko Iryna"
+  },
+  "role": {
+    "uk": "журналістка з Мелітополя, цивільна заручниця Росії",
+    "en": "Journalist from Melitopol, a civilian hostage held by Russia"
+  },
+  "summary": {
+    "uk": "Журналістка з понад 40-річним стажем, членкиня НСЖУ. 2023 року російські силовики схопили її в окупованому Мелітополі, 2026 року окупаційний суд засудив її до 15 років за «шпигунство».",
+    "en": "A journalist with more than 40 years' experience and a member of the NUJU. Russian forces seized her in occupied Melitopol in 2023; in 2026 an occupation court sentenced her to 15 years for \"espionage\"."
+  },
+  "bio": {
+    "uk": "Ірина Левченко працює в журналістиці понад 40 років, вона членкиня Національної спілки журналістів України (НСЖУ). 2017 року спілка визнала її «Журналістом року». На початку повномасштабного вторгнення вона вже була на пенсії, але після окупації Мелітополя лишилася в місті, щоб доглядати літніх батьків.\n\n6 травня 2023 року російські силовики схопили її разом із чоловіком Олександром на вулиці в Мелітополі. За даними НСЖУ, у 2023 році її тримали в таємній в'язниці в будівлі колишнього психоневрологічного диспансеру й катували електричним струмом; там вона бачила журналістку Вікторію Рощину. Чоловіка звільнили в серпні 2024 року. Про те, що пані Ірину тримають у СІЗО окупованого Донецька, рідні дізналися в липні 2025 року.\n\n4 вересня 2026 року підконтрольний Росії «Запорізький обласний суд» засудив її до 15 років позбавлення волі за статтею про шпигунство; наприкінці вересня апеляцію відхилили. Вона має статус цивільної заручниці. 2026 року пані Ірина стала однією з лауреаток премії імені Анни Політковської від RAW in WAR, а в грудні — лауреаткою Національної премії НСЖУ за захист свободи слова імені Ігоря Лубченка.",
+    "en": "Iryna Levchenko has worked in journalism for more than 40 years and is a member of the National Union of Journalists of Ukraine (NUJU), which named her Journalist of the Year in 2017. When Russia launched its full-scale invasion she was already retired, but after Melitopol was occupied she stayed in the city to look after her elderly parents.\n\nOn 6 May 2023 Russian security forces seized her and her husband Oleksandr in the street in Melitopol. According to the NUJU, in 2023 she was held in a secret prison in a former psychiatric clinic building and tortured with electric shocks; there she saw journalist Viktoriia Roshchyna. Her husband was released in August 2024. Her family learned only in July 2025 that she was being held in a pre-trial detention centre in occupied Donetsk.\n\nOn 4 September 2026 the Russian-controlled \"Zaporizhzhia Regional Court\" sentenced her to 15 years in prison on espionage charges; her appeal was rejected at the end of September. She has the status of a civilian hostage. In 2026 she was among the recipients of RAW in WAR's Anna Politkovskaya Award, and in December the NUJU gave her its Ihor Lubchenko National Award for the Protection of Freedom of Speech."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Мелітополь"
+    ],
+    [
+      "Організація",
+      "НСЖУ"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://nsju.org/novini/zhurnalistka-iryna-levchenko-stala-laureatkoyu-naczionalnoyi-premiyi-za-zahyst-svobody-slova/",
+    "quote": "Правління Національної спілки журналістів України присудило Національну премію за захист свободи слова імені Ігоря Лубченка за 2026 рік журналістці з Мелітополя Ірині Левченко."
+  },
+  "sources": [
+    {
+      "title": "НСЖУ: Журналістка Ірина Левченко стала лауреаткою Національної премії за захист свободи слова",
+      "url": "https://nsju.org/novini/zhurnalistka-iryna-levchenko-stala-laureatkoyu-naczionalnoyi-premiyi-za-zahyst-svobody-slova/"
+    },
+    {
+      "title": "Novaya Gazeta Europe: Anna Politkovskaya Award goes to Ukrainian and Russian women journalists imprisoned by Russia",
+      "url": "https://novayagazeta.eu/en/articles/2026/10/05/anna-politkovskaya-award-goes-to-ukrainian-and-russian-women-journalists-imprisoned-by-russia-en-news"
+    }
+  ],
+  "updated": "2026-12-21"
+}

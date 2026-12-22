@@ -50,5 +50,17 @@
       "url": "https://news.promedia.report/article/kanal-pratsiuie-redaktsiia-bilshe-ne-vyrishuie-yak-turechchyna-beret-pid-kontrol-media"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Fatih_Altayl%C4%B1",
+    "quote": "Fatih Altaylı (born 20 September 1962) is a Turkish journalist, columnist, television presenter and media executive."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Fatih_Altayl%C4%B1.jpg",
+    "author": "Pervin Kaplan",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fatih_Altayl%C4%B1.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

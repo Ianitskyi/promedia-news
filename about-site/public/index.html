@@ -17,6 +17,7 @@
 <link rel="alternate" hreflang="de" href="https://about.promedia.report/de/">
 <link rel="alternate" hreflang="pl" href="https://about.promedia.report/pl/">
 <link rel="alternate" hreflang="fr" href="https://about.promedia.report/fr/">
+<link rel="alternate" hreflang="ja" href="https://about.promedia.report/ja/">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://about.promedia.report/assets/og-about.png?v=2">
 <meta name="robots" content="index, follow, max-image-preview:large">
@@ -155,6 +156,10 @@ section{padding:72px 0}
  .pubs li{flex-direction:column;gap:2px}
  .pull q{font-size:20px}
 }
+
+/* Японська (19.12.2026): переноси між словосполученнями, а не посеред слова. */
+html:lang(ja) h1,html:lang(ja) h2,html:lang(ja) h3{word-break:auto-phrase;text-wrap:balance}
+html:lang(ja) q{quotes:"「" "」"}
 </style>
 </head>
 <body>
@@ -163,7 +168,7 @@ section{padding:72px 0}
 
 <div class="top"><div class="wrap">
  <nav aria-label="Розділи сторінки">
-  <a href="#directions">Що робимо</a><a href="#projects">Проєкти</a><a href="#team">Команда</a><a href="#statements">Заяви</a><a href="#voices">Пряма мова</a>
+  <a href="#directions">Що робимо</a><a href="#projects">Проєкти</a><a href="#team">Команда</a><a href="#statements">Заяви</a><a href="/reports/">Звіти</a><a href="#voices">Пряма мова</a>
  </nav>
 </div></div>
 
@@ -212,7 +217,7 @@ return '<a class="pm-hp-card" href="'+B+(lang==="uk"?"":"/"+lang)+'/project/'+en
 function pick(p,k){return lang==="en"?(p[k+"En"]||p[k]):lang==="crh"?(p[k+"Crh"]||p[k]):p[k]}
 function e(s){return String(s||"").replace(/[&<>"']/g,function(m){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[m]})}
 function d(iso){var p=String(iso).split("-");return p[2]+"."+p[1]+"."+p[0]}
-fetch(B+"/api/projects?featured=0&limit=100").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(data){var it=((data&&data.items)||[]).filter(function(p){return /^\d{4}-\d{2}-\d{2}$/.test(p.startDate||"")});if(!it.length)return;
+fetch(B+"/api/projects?featured=0&limit=100").then(function(r){return r.ok?r.json():Promise.reject()}).then(function(data){var it=((data&&data.items)||[]).filter(function(p){return p.isKey&&/^\d{4}-\d{2}-\d{2}$/.test(p.startDate||"")});if(!it.length)return;
 var rows=[].slice.call(tl.querySelectorAll("li[data-date]"));
 it.forEach(function(p){var li=document.createElement("li"),url=B+pre+"/project/"+encodeURIComponent(p.slug),live=p.projectStatus==="active"?'<span class="tl-live">'+e(tl.dataset.live)+'</span>':"";li.setAttribute("data-date",p.startDate);
 if(p.isKey){li.className="imp";li.innerHTML='<time>'+d(p.startDate)+'</time><div><h3><a href="'+e(url)+'">'+e(pick(p,"title"))+'</a>'+live+'</h3>'+(pick(p,"excerpt")?'<p>'+e(pick(p,"excerpt"))+'</p>':'')+'</div>'}
@@ -234,6 +239,7 @@ rows.sort(function(a,b){return a.getAttribute("data-date")<b.getAttribute("data-
 <section id="statements"><div class="wrap">
  <h2 class="eyebrow">Заяви</h2>
  <ul class="pubs">
+  <li><time>11.12.2026</time><a href="https://news.promedia.report/article/promedia-pidtrymuie-vidnovlennia-vidkrytykh-danykh-shesty-oblastei">ГО «ПроМедіа» підтримує відновлення доступу до відкритих даних шести областей<span>Заява ГО «ПроМедіа»</span></a></li>
   <li><time>10.10.2026</time><a href="https://news.promedia.report/article/promedia-zaklykaie-rozsliduvaty-zatrymannia-mykhaila-tkacha-i-iaroslava-bondaren">ГО «ПроМедіа» закликає розслідувати затримання Михайла Ткача і Ярослава Бондаренка<span>Заява ГО «ПроМедіа»</span></a></li>
   <li><time>25.07.2026</time><a href="https://news.promedia.report/article/promedia-calls-to-allocate-uah-39-billion-to-suspilne-2027">ГО «ПроМедіа» закликає уряд і парламент передбачити 3,9 млрд грн на Суспільне у бюджеті 2027 року<span>Звернення ГО «ПроМедіа» до уряду й парламенту</span></a></li>
  </ul>
@@ -263,8 +269,10 @@ document.querySelectorAll('ul.pubs').forEach(function(ul){
  var n=ul.children.length;if(n<=5)return;
  ul.classList.add('is-collapsed');
  var b=document.createElement('button');b.type='button';b.className='pubs-more';
- b.textContent='Розгорнути ('+(n-5)+')';
- b.onclick=function(){var c=ul.classList.toggle('is-collapsed');b.textContent=c?'Розгорнути ('+(n-5)+')':'Згорнути';};
+ // Підпис мовою сторінки (19.12.2026: досі в усіх мовних версіях був український).
+ var L={uk:['Розгорнути','Згорнути'],en:['Show more','Show less'],crh:['Daa köster','Ğızla'],de:['Mehr anzeigen','Weniger anzeigen'],pl:['Pokaż więcej','Pokaż mniej'],fr:['Afficher plus','Afficher moins'],ja:['もっと見る','閉じる']}[(document.documentElement.lang||'uk').slice(0,3).replace(/-.*$/,'')]||['Розгорнути','Згорнути'];
+ b.textContent=L[0]+' ('+(n-5)+')';
+ b.onclick=function(){var c=ul.classList.toggle('is-collapsed');b.textContent=c?L[0]+' ('+(n-5)+')':L[1];};
  ul.after(b);
 });
 </script>

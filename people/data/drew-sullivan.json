@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Drew_Sullivan_%28journalist%29",
+    "quote": "Drew Sullivan is an American investigative journalist, editor, and publisher."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Drew_Sullivan_at_37th_Annual_ACFE_Global_Fraud_Conference%2C_July%2C_14%2C_2026_013.JPG/500px-Drew_Sullivan_at_37th_Annual_ACFE_Global_Fraud_Conference%2C_July%2C_14%2C_2026_013.JPG",
+    "author": "John Manard",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Drew_Sullivan_at_37th_Annual_ACFE_Global_Fraud_Conference,_July,_14,_2026_013.JPG",
+    "sourceName": "Вікісховище"
+  }
 }

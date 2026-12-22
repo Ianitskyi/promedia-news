@@ -44,7 +44,13 @@
     ],
     "check": [
       "Taro"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Gerda_Taro-Anonymous_crop.jpg/500px-Gerda_Taro-Anonymous_crop.jpg",
+    "author": "AnonymousUnknown author; cropped by Beyond My Ken (talk) 14:51, 15 August 2018 (UTC)",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Gerda_Taro-Anonymous_crop.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -60,5 +66,9 @@
       "url": "https://news.promedia.report/article/prapor-zi-skatertyn-mify-voiennoi-zhurnalistyky-1914-1945-rokiv"
     }
   ],
-  "updated": "2026-11-18"
+  "nameEvidence": {
+    "url": "https://en.ara.cat/sunday/the-investigation-that-gives-away-robert-capa_129_5862434.html",
+    "quote": "It is impossible to identify his face, and the slight lack of sharpness of the image allows one to intuit the urgency of a photographer who triggers the shutter at the same moment they are startled by the horror of the scene."
+  },
+  "updated": "2026-12-16"
 }

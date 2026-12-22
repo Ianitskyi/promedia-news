@@ -82,5 +82,11 @@
       "url": "https://ai-guide.mediadevelopmentfoundation.org/"
     }
   ],
-  "updated": "2026-12-01"
+  "updated": "2026-12-15",
+  "support": {
+    "uk": "Менторить редакції з менеджменту, контенту й монетизації, надає психологічну підтримку, допомагає з евакуацією та релокацією. Разом з Антикорупційною ініціативою ЄС проводить малі гранти для розслідувань, а для медійників до 25 років — стипендію Fellowship for Mediamakers.",
+    "en": "Mentors newsrooms on management, content and monetisation, offers psychological support and helps with evacuation and relocation; small investigative grants with the EU Anti-Corruption Initiative and a Fellowship for Mediamakers under 25.",
+    "url": "https://www.mediadevelopmentfoundation.org/en/"
+  },
+  "logoFromSite": true
 }

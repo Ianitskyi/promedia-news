@@ -42,7 +42,13 @@
  "photo": {
   "wiki": [
    "Lourdes Garcia-Navarro, May 2012 (cropped).jpg"
-  ]
+  ],
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Lourdes_Garcia-Navarro_%287268584446%29.jpg/500px-Lourdes_Garcia-Navarro_%287268584446%29.jpg",
+  "author": "Peabody Awards",
+  "license": "CC BY 2.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lourdes_Garcia-Navarro_(7268584446).jpg",
+  "sourceName": "Вікісховище"
  },
  "sources": [
   {
@@ -66,5 +72,9 @@
    "url": "https://news.promedia.report/article/yak-pochuty-liudynu-za-obrazom-zirky-rozbyraiemo-interviu-pedro-paskalia"
   }
  ],
- "updated": "2026-12-01"
+ "nameEvidence": {
+  "url": "https://en.wikipedia.org/wiki/Lulu_Garcia-Navarro",
+  "quote": "Lourdes Garcia-Navarro (also known as Lulu, London, 1972 or 1973) is a British-born American journalist who is an Opinion Audio podcast host for The New York Times."
+ },
+ "updated": "2026-12-16"
 }

@@ -1,0 +1,49 @@
+{
+  "slug": "radio-mriya-fm",
+  "group": "intl",
+  "country": "Канада",
+  "kind": "radio",
+  "name": {
+    "uk": "Radio Mriya FM",
+    "en": "Radio Mriya FM"
+  },
+  "sort": {
+    "uk": "Radio Mriya FM",
+    "en": "Radio Mriya FM"
+  },
+  "aliases": [
+    "Радіо Мрія"
+  ],
+  "match": [
+    "Radio Mriya FM",
+    "Mriya FM"
+  ],
+  "type": {
+    "uk": "українське онлайн-радіо в Канаді",
+    "en": "Ukrainian online radio in Canada"
+  },
+  "summary": {
+    "uk": "Онлайн-радіо, яке створили українці в Канаді.",
+    "en": "Online radio created by Ukrainians in Canada."
+  },
+  "bio": {
+    "uk": "Radio Mriya FM — онлайн-радіо, яке створили українці, що переїхали до Канади."
+  },
+  "facts": [
+    [
+      "Країна",
+      "Канада"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Platform.ua: Українці створили Radio Mriya FM у Канаді",
+      "url": "https://ua-platform.com/ukrainci-stvorili-radio-mriya-fm-u-kanadi-hotilosja-uvimknuti-shhos-svoie/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

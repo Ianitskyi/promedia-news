@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/chomu-fanaty-teilor-svift-nakynulysia-na-vanity-fair"
     }
   ],
-  "updated": "2026-11-26"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Anna_Wintour",
+    "quote": "Dame Anna Wintour (; born 3 November 1949) is a British-American media executive who served as editor-in-chief of Vogue from 1988 to 2025."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Anna_Wintour_in_2024_%28cropped%29.jpg",
+    "author": "UKinUSA",
+    "license": "CC BY-SA 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anna_Wintour_in_2024_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

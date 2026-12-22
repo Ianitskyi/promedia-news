@@ -41,18 +41,17 @@ if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].include
   process.exit(1);
 }
 
+import { commitFilesToMain } from "./lib/push-to-main.mjs";
+import { harvest, reviewFeedback } from "./lib/lessons.mjs";
 const git = (...a) => execFileSync("git", a, { encoding: "utf8" }).trim();
-const commitPush = (msg, files) => {
-  git("add", ...files);
-  if (!git("status", "--porcelain", "--", ...files)) return;
-  git("-c", "user.name=Claude", "-c", "user.email=noreply@anthropic.com", "commit",
-    "--author=Andrii Ianitskyi <info@promedia.report>", "-m", msg);
-  for (let i = 0; i < 3; i++) {
-    try { git("-c", "push.negotiate=true", "push", "origin", "HEAD:main"); return; }
-    catch { git("pull", "--rebase", "origin", "main"); }
-  }
-  throw new Error("git push failed");
+// Навчання на помилках (16.12.2026): результат перевірки одразу оновлює learning/LESSONS.md.
+// Пушимо в main лише файли перевірки, а не всю поточну гілку (scripts/lib/push-to-main.mjs, 17.12.2026).
+const lessonsIn = cwd => {
+  try { execFileSync("node", ["scripts/learn.mjs", "report"], { cwd, stdio: "ignore" }); return ["learning/LESSONS.md", "learning/top.json"]; }
+  catch (e) { console.error("LESSONS.md не оновлено:", e.message); return []; }
 };
+const commitPush = (msg, files) => commitFilesToMain(msg, files,
+  files.some(f => f.startsWith("reviews/results/")) ? { regenerate: lessonsIn } : {});
 
 const base = `${slug}-p${pass}`;
 const reqPath = `reviews/requests/${base}.md`;
@@ -64,8 +63,7 @@ const requestText = header + readFileSync(draft, "utf8") +
   await sourceTextsSection({ sources, files: sourceTextFiles, fetchPages: !noFetch });
 if (args.includes("--dry")) { console.log(requestText); process.exit(0); }  // лише показати запит, нічого не надсилати
 writeFileSync(reqPath, requestText);
-commitPush(`Перевірка тексту: ${slug}, прохід ${pass}`, [reqPath]);
-const commit = git("rev-parse", "HEAD");
+const commit = commitPush(`Перевірка тексту: ${slug}, прохід ${pass}`, [reqPath]);
 
 const post = await fetch(API, {
   method: "POST",
@@ -103,3 +101,4 @@ writeFileSync(`reviews/results/${base}.md`, md);
 commitPush(`Результат перевірки: ${slug}, прохід ${pass} (${state.result.verdict})`,
   [`reviews/results/${base}.json`, `reviews/results/${base}.md`]);
 console.log(md);
+try { console.log(reviewFeedback(harvest(), `${base}.json`)); } catch (e) { console.error("Уроки не показано:", e.message); }

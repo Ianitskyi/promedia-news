@@ -1,0 +1,72 @@
+{
+ "slug": "olesia-koval",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Олеся Коваль",
+  "en": "Olesia Koval"
+ },
+ "sort": {
+  "uk": "Коваль Олеся",
+  "en": "Koval Olesia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "керівниця програми «Прозорі міста» Transparency International Ukraine",
+  "en": "Head of the Transparent Cities programme at Transparency International Ukraine"
+ },
+ "summary": {
+  "uk": "Журналістка й редакторка за освітою, колишня очільниця комунікаційного відділу Transparency International Ukraine. З березня 2024 року керує програмою «Прозорі міста», яка оцінює відкритість і підзвітність українських міст.",
+  "en": "A journalist and editor by training and former head of communications at Transparency International Ukraine. Since March 2024 she has led the Transparent Cities programme, which assesses the openness and accountability of Ukrainian cities."
+ },
+ "bio": {
+  "uk": "Олеся Коваль здобула освіту журналістки й редакторки в Національному технічному університеті України «Київський політехнічний інститут імені Ігоря Сікорського». Працювала в кількох медіа, інформаційному агентстві й на телебаченні, а також комунікаційною менеджеркою Громадської ради контролю при НАБУ.\n\nУ Transparency International Ukraine пані Олеся працює з осені 2018 року. Спершу відповідала за комунікації антикорупційного напряму й напряму державної власності, згодом кілька років очолювала комунікаційний відділ організації, зокрема в перші десять місяців повномасштабного вторгнення. З березня 2024 року керує програмою «Прозорі міста».\n\nУ грудні 2026 року програма під її керівництвом оприлюднила оцінку відкритості 50 найбільших міст України в межах Європейського індексу міст. Пані Олеся також пише колонки для «Європейської правди» про відкритість місцевої влади та євроінтеграцію міст.",
+  "en": "Olesia Koval trained as a journalist and editor at the National Technical University of Ukraine \"Igor Sikorsky Kyiv Polytechnic Institute\". She worked for several media outlets, a news agency and television, and as communications manager of the Public Oversight Council at Ukraine's National Anti-Corruption Bureau (NABU).\n\nShe joined Transparency International Ukraine in autumn 2018, first handling communications for its anti-corruption and public property work, and later heading the organisation's communications department for several years, including the first ten months of the full-scale invasion. Since March 2024 she has led the Transparent Cities programme.\n\nIn December 2026 the programme published its assessment of the openness of Ukraine's 50 largest cities as part of the European City Index. Koval also writes columns for Yevropeiska Pravda on local government openness and cities' European integration."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Transparency International Ukraine"
+  ],
+  [
+   "Посада",
+   "керівниця програми «Прозорі міста» (з березня 2024)"
+  ],
+  [
+   "Освіта",
+   "КПІ ім. Ігоря Сікорського, журналістика й редагування"
+  ]
+ ],
+ "photo": {
+  "url": "https://news.promedia.report/img/news/olesia-koval-portret.jpg",
+  "author": "",
+  "license": "фото з офіційного сайту програми «Прозорі міста»",
+  "licenseUrl": "",
+  "sourceUrl": "https://transparentcities.in.ua/team",
+  "sourceName": "«Прозорі міста» Transparency International Ukraine"
+ },
+ "sources": [
+  {
+   "title": "Transparency International Ukraine: Olesia Koval (сторінка команди)",
+   "url": "https://ti-ukraine.org/en/team/olesia-koval/"
+  },
+  {
+   "title": "«Прозорі міста»: команда програми",
+   "url": "https://transparentcities.in.ua/team"
+  },
+  {
+   "title": "«Прозорі міста»: Лише 3 з 50 найбільших міст України виконали понад 80% вимог відкритості, 10.12.2026",
+   "url": "https://transparentcities.in.ua/news/lyshe-3-z-50-naibilshykh-mist-ukrainy-vykonaly-ponad-80-vymoh-vidkrytosti-doslidzhennia-ti-ukraine"
+  },
+  {
+   "title": "Європейська правда: колонки Олесі Коваль",
+   "url": "https://www.eurointegration.com.ua/authors/koval-olesya/"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://transparentcities.in.ua/news/lyshe-3-z-50-naibilshykh-mist-ukrainy-vykonaly-ponad-80-vymoh-vidkrytosti-doslidzhennia-ti-ukraine",
+  "quote": "пояснила керівниця програми Олеся Коваль"
+ },
+ "updated": "2026-12-18"
+}

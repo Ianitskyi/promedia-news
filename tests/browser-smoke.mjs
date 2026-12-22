@@ -11,6 +11,10 @@ try {
     '<input id="url" value="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'1200\' height=\'800\'%3E%3Crect width=\'1200\' height=\'800\' fill=\'teal\'/%3E%3C/svg%3E" />' +
     '<input id="crop" value="" /><div id="editor" class="cover-editor"></div></body></html>');
   await page.addStyleTag({ content: css });
+  // Пошук облич підміняємо повільним штучним (0,6 с), щоб тест не залежав від мережі (MediaPipe з CDN)
+  // і щоразу перевіряв гонку: ручна правка під час автопошуку не має затиратися (19.12.2026).
+  const slowFaces = "window.FaceDetector = class { detect() { return new Promise((r) => setTimeout(() => r([{ boundingBox: { x: 0, y: 0, width: 120, height: 80 } }]), 600)); } };";
+  await page.addScriptTag({ content: slowFaces });
   await page.addScriptTag({ content: cover });
   await page.evaluate(() => { window.editor = window.ProMediaCoverEditor.create("editor", "url", "crop"); });
   assert.equal(await page.locator(".cover-editor-tab").count(), 4);
@@ -26,6 +30,8 @@ try {
   assert.equal(await page.locator(".cover-y").inputValue(), "30");
   await page.getByText("Мобільний", { exact: false }).click();
   assert.equal(await page.locator(".cover-y").inputValue(), "80");
+  await page.waitForTimeout(900);
+  assert.deepEqual((await page.evaluate(() => window.editor.getValue())).mobile, {x:20,y:80}, "Late face detection must not overwrite a manual crop");
   const point = await page.evaluate(() => window.editor.getValue());
   assert.deepEqual(point.desktop, {x:70,y:30});
   assert.deepEqual(point.mobile, {x:20,y:80});
@@ -40,5 +46,16 @@ try {
   await page.evaluate(() => window.editor.setValue({mobile:{x:10,y:12},social:{x:80,y:70}}));
   assert.deepEqual((await page.evaluate(() => window.editor.getValue())).social, {x:80,y:70});
   assert.ok(fresh.desktop);
+  // Без ручних правок автопошук, як і раніше, сам виставляє кадр за обличчям для всіх форматів.
+  const auto = await browser.newPage({ viewport: { width: 1100, height: 850 } });
+  await auto.setContent('<!doctype html><html><body>' +
+    '<input id="url" value="data:image/svg+xml,%3Csvg xmlns=\'http://www.w3.org/2000/svg\' width=\'1200\' height=\'800\'%3E%3Crect width=\'1200\' height=\'800\' fill=\'teal\'/%3E%3C/svg%3E" />' +
+    '<input id="crop" value="" /><div id="editor" class="cover-editor"></div></body></html>');
+  await auto.addScriptTag({ content: slowFaces });
+  await auto.addScriptTag({ content: cover });
+  await auto.evaluate(() => { window.editor = window.ProMediaCoverEditor.create("editor", "url", "crop"); });
+  await auto.waitForTimeout(900);
+  const found = await auto.evaluate(() => window.editor.getValue());
+  for (const k of ["desktop","mobile","social","feed"]) assert.deepEqual(found[k], {x:5,y:5}, "Auto face crop still applies when nobody edited");
   console.log("Browser crop editor smoke test passed");
 } finally { await browser.close(); }

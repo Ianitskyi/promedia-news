@@ -9,6 +9,7 @@
 import { outsideUrls } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
+import { translateArticleDelta, saveSnapshot } from "./translateDelta.js";
 
 const SETTLE_SQL = "datetime('now', '-2 hours')";
 const LOCK_MINUTES = 12;
@@ -29,11 +30,15 @@ export const OPENAI_NEW_ONLY_DAYS = 3;
 export const NEW_ONLY_SQL = (alias) => `datetime(${alias}.published_at) >= datetime('now', '-${OPENAI_NEW_ONLY_DAYS} days')`;
 export const PL_ARTICLES_PER_DAY = 25;
 export const FR_ARTICLES_PER_DAY = 25;
+// Японська (рішення Андрія Яніцького, 19.12.2026): новини й проєкти («Роби по черзі» — головна, проєкти, «Про нас»),
+// тільки переклад ШІ без людської вичитки, архів — з тим самим денним лімітом, що й польська та французька.
+export const JA_ARTICLES_PER_DAY = 25;
 export const ENABLED = {
   pl: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: PL_ARTICLES_PER_DAY },
   // Французька, етап 3/3 (30.11.2026): проєкти й новини з тим самим денним лімітом архіву, що й у польської
   // (окремий лічильник). Разом польська й французька — не більше 4 новин за один запуск cron.
-  fr: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: FR_ARTICLES_PER_DAY }
+  fr: { projects: true, articles: true, maxItemsPerRun: 3, maxArticlesPerRun: 2, articlesPerDay: FR_ARTICLES_PER_DAY },
+  ja: { projects: true, articles: true, maxItemsPerRun: 2, maxArticlesPerRun: 2, articlesPerDay: JA_ARTICLES_PER_DAY }
 };
 
 // ---------- Польська ----------
@@ -114,7 +119,7 @@ const CYR_RUN_RE = /[\u0400-\u04FF]+(?:[\s«»„”“"'’.,:;!?()–—-]+[\u
 // Інфографіка мовами (рішення Андрія Яніцького, 14.12.2026): в українському тексті — українська версія
 // діаграми (файл «…-uk.png»), у всіх інших мовах — англійська («…-en.png»). Автопереклад DE/PL/FR іде
 // з українського тексту, тож після перекладу підставляємо англійські файли.
-const IMG_LANG_RE = /(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr)\.(png|jpe?g|webp|svg)(?=[)\s])/gi;
+const IMG_LANG_RE = /(\]\([^)\s]*?)-(uk|en|crh|de|pl|fr|ja)\.(png|jpe?g|webp|svg)(?=[)\s])/gi;
 export function localizeInfographics(md) {
   return String(md || "").replace(/(\]\([^)\s]*?)-uk\.(png|jpe?g|webp|svg)(?=[)\s])/gi, "$1-en.$2");
 }
@@ -166,6 +171,39 @@ export function normalizeFrench(text) {
   }).trim();
 }
 
+// ---------- Японська (19.12.2026) ----------
+// Назви міст — за рішенням уряду Японії від 31.03.2022 (МЗС Японії, press1_000813): за українською вимовою —
+// キーウ, ハルキウ, オデーサ, ドニプロ, ルハンシク, チョルノービリ; マリウポリ і クリミア не змінювалися.
+const JA_RULES = [
+  "You are a senior Japanese-language news editor and translator for ProMedia, a Ukrainian NGO that publishes news about media, journalism and communications.",
+  "Translate the Ukrainian original into natural Japanese in the plain written style of Japanese newspapers (である/だ調 in the body, concise headlines) for Japanese journalists, researchers, students and readers interested in Ukraine and media.",
+  "An English version of the same text is attached as a reference only: follow its spelling of organisations and media brands and its short explanations of Ukrainian realities. If the Ukrainian original and the English reference differ, the Ukrainian original wins.",
+  "Write Ukrainian personal names in katakana by their Ukrainian pronunciation, with ・ between given name and surname, in the order of the original (e.g. アンドリー・ヤニツキー). Japanese personal names are written in their usual kanji when the source makes them unambiguous; otherwise in katakana. Media brands written in Latin letters stay in Latin letters (Texty.org.ua, Suspilne, NHK, Yomiuri Shimbun may be written 読売新聞).",
+  "Ukrainian place names follow the decision of the Government of Japan of 31 March 2022 to use Ukrainian-based names: キーウ (never キエフ), ハルキウ (never ハリコフ), オデーサ (never オデッサ), ドニプロ (the city), ルハンシク (never ルガンスク), チョルノービリ (never チェルノブイリ), マリウポリ, クリミア, ウクライナ. For other places transliterate the Ukrainian (not Russian) pronunciation into katakana. Never use names imposed by Russia.",
+  "Crimea (クリミア) is part of Ukraine; never describe it otherwise.",
+  "At the first mention, briefly explain Ukrainian institutions or realities a Japanese reader may not know (e.g. ウクライナの公共放送局Suspilne), as the English reference does. Keep such explanations short and add no new facts.",
+  "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. ウクライナのメディアTexty.org.ua). Foreign media need no such label.",
+  "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar.",
+  "ГО «ПроМедіа» / ProMedia is always ProMedia in Latin letters (the organisation at the first mention: ウクライナのNGO「ProMedia」, later simply ProMedia).",
+  "Use Japanese punctuation 、 and 。, and Japanese quotation marks 「…」 for quotations (『…』 for a quotation inside a quotation and for titles of books, films and programmes). Numbers in Arabic numerals; large amounts with 万 and 億 where natural (e.g. 380万ドル). Dates as 2026年12月19日.",
+  "Attribute sources in the sentence (who reports or says it), e.g. …とTexty.org.uaが報じた.",
+  "Preserve Markdown exactly: headings, lists, blockquotes, tables, **bold**, *italics*, ==highlighted phrases== (keep the == markers around the corresponding Japanese phrase), word notes {{word::short note}} (translate both the word and the note, keep the {{ :: }} markers), links [text](url) with unchanged URLs, images ![alt](url) with unchanged URLs (translate alt text and captions), embedded video lines and the notes block after a line with ---. Keep paragraph breaks.",
+  "Translate everything that is Ukrainian prose; leave no Ukrainian or Russian words. Do not add, drop or soften facts, numbers, dates, quotes, links or legal caveats (allegations stay attributed: …とされる, …によると).",
+  "The excerpt is a Japanese SEO teaser under 90 characters. If the Ukrainian excerpt is empty, write one from the text.",
+  "Return empty strings for fields whose Ukrainian source is empty."
+].join("\n");
+
+// Російські форми назв, які модель іноді пише за старою звичкою, → форми уряду Японії (31.03.2022).
+const JA_PLACES = [["キエフ", "キーウ"], ["ハリコフ", "ハルキウ"], ["オデッサ", "オデーサ"], ["ルガンスク", "ルハンシク"], ["チェルノブイリ", "チョルノービリ"], ["ドニエプロペトロフスク", "ドニプロ"]];
+
+// Мінімальні виправлення того, що модель іноді пише по-своєму. Застосовується й до ручних перекладів.
+export function normalizeJapanese(text) {
+  return outsideUrls(text, (part) => {
+    for (const [from, to] of JA_PLACES) part = part.split(from).join(to);
+    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+  }).trim();
+}
+
 export const LANGUAGES = {
   pl: {
     code: "pl",
@@ -180,6 +218,15 @@ export const LANGUAGES = {
     rules: FR_RULES,
     normalize: normalizeFrench,
     aiNote: "Texte traduit avec l’aide de l’IA"
+  },
+  ja: {
+    code: "ja",
+    name: "Japanese",
+    rules: JA_RULES,
+    normalize: normalizeJapanese,
+    aiNote: "この記事はAIの支援によりウクライナ語から翻訳されました",
+    // Японський текст значно коротший в знаках, ніж український: «обрізаним» вважаємо коротший за 20%.
+    minLengthRatio: 0.2
   }
 };
 
@@ -231,7 +278,7 @@ export async function translateTo(env, lang, kind, source) {
       store: false,
       reasoning: { effort: "low" },
       input: [
-        { role: "system", content: [{ type: "input_text", text: cfg.rules }] },
+        { role: "system", content: [{ type: "input_text", text: cfg.rules + "\n" + "When adapting a story into any non-Ukrainian language (including Crimean Tatar), make the headline standalone for that audience. If the story concerns Ukraine, Ukrainian institutions, legislation or local events, explicitly name the relevant country or city in the headline whenever needed for understanding. Use only geographic context established in the source article; this is clarification, not a new fact. Apply the same rule to SEO headlines and descriptions. Before returning the translation, independently read the headline without the body and correct any missing geographic context." }] },
         { role: "user", content: [{ type: "input_text", text: JSON.stringify({ kind, ukrainianOriginal: original, englishReference: english }) }] }
       ],
       text: { format: { type: "json_schema", name: `promedia_${kind}_${lang}`, strict: true, schema: schemaFor(cols) } }
@@ -247,10 +294,10 @@ export async function translateTo(env, lang, kind, source) {
   for (const col of cols) out[`${col}_${lang}`] = original[col].trim() ? cfg.normalize(parsed[keyOf(col)]) : "";
   if (!out[`title_${lang}`]) throw new Error(`Empty ${cfg.name} title`);
   // Польська: кирилиця в заголовку чи лиді — переклад бракуємо (повтор через 6 годин).
-  if (lang === "pl" && (CYRILLIC_RE.test(out.title_pl) || CYRILLIC_RE.test(out.excerpt_pl || ""))) {
-    throw new Error("Polish title or excerpt contains Cyrillic");
+  if ((lang === "pl" || lang === "ja") && (CYRILLIC_RE.test(out[`title_${lang}`]) || CYRILLIC_RE.test(out[`excerpt_${lang}`] || ""))) {
+    throw new Error(`${cfg.name} title or excerpt contains Cyrillic`);
   }
-  if (original.body_md.trim() && out[`body_md_${lang}`].length < original.body_md.length * 0.5) {
+  if (original.body_md.trim() && out[`body_md_${lang}`].length < original.body_md.length * (cfg.minLengthRatio || 0.5)) {
     throw new Error(`${cfg.name} body looks truncated`);
   }
   return out;
@@ -335,7 +382,10 @@ export async function runTranslation(env, lang, { projects = false, articles = f
       const { kind, row } = job;
       const table = kind === "project" ? "projects" : "articles";
       try {
-        const tr = await translateTo(env, lang, kind, row);
+        // Новини: після правки перекладаємо лише змінені абзаци (рішення Андрія Яніцького, 17.12.2026).
+        const tr = kind === "article"
+          ? (await translateArticleDelta(db, lang, row, (src) => translateTo(env, lang, kind, src))).out
+          : await translateTo(env, lang, kind, row);
         if (tr[`body_md_${lang}`]) tr[`body_md_${lang}`] = localizeInfographics(tr[`body_md_${lang}`]);
         if (kind === "article") {
           const problems = translationProblems(row.body_md, tr[`body_md_${lang}`]);
@@ -355,6 +405,7 @@ export async function runTranslation(env, lang, { projects = false, articles = f
           `UPDATE ${table} SET ${cols.map((c) => `${c} = ?`).join(", ")}, ${lang}_translated_at = ? WHERE id = ?`
         ).bind(...cols.map((c) => tr[c] || null), new Date().toISOString(), row.id).run();
         await db.prepare("DELETE FROM translation_errors WHERE kind = ? AND item_id = ? AND lang = ?").bind(kind, row.id, lang).run();
+        if (kind === "article") await saveSnapshot(db, kind, row, lang);
         if (kind === "article") { articlesThisRun++; await countArticle(db, lang); }
         done.push(row.slug);
       } catch (err) {

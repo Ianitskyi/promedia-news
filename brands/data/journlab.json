@@ -1,0 +1,51 @@
+{
+  "slug": "journlab",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Лабораторія журналістики суспільного інтересу",
+    "en": "Public Interest Journalism Lab"
+  },
+  "sort": {
+    "uk": "Лабораторія журналістики суспільного інтересу",
+    "en": "Public Interest Journalism Lab"
+  },
+  "aliases": [
+    "JournLab"
+  ],
+  "match": [
+    "Лабораторія журналістики суспільного інтересу",
+    "Лабораторії журналістики суспільного інтересу",
+    "JournLab",
+    "journlab.online"
+  ],
+  "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+  },
+  "summary": {
+    "uk": "Українська громадська організація; разом з Європейським центром свободи преси та медіа дає стипендії «Голоси України».",
+    "en": "Ukrainian NGO; together with the European Centre for Press and Media Freedom it runs the Voices of Ukraine stipends."
+  },
+  "bio": {
+    "uk": "Лабораторія журналістики суспільного інтересу (JournLab) — українська громадська організація.\n\nРазом з Європейським центром свободи преси та медіа (ECPMF) дає стипендії «Голоси України» журналістам і редакціям з регіонів, які найбільше постраждали від війни."
+  },
+  "website": "https://www.journlab.online",
+  "sources": [
+    {
+      "title": "JournLab: стипендії «Голоси України»",
+      "url": "https://www.journlab.online/en/stypendiji"
+    }
+  ],
+  "support": {
+    "uk": "Стипендії «Голоси України» разом з Європейським центром свободи преси та медіа — для журналістів і редакцій з регіонів, які найбільше постраждали від війни.",
+    "en": "Voices of Ukraine stipends, with the European Centre for Press and Media Freedom, for journalists and newsrooms from the regions hit hardest by the war.",
+    "url": "https://www.journlab.online/en/stypendiji"
+  },
+  "logoFromSite": true,
+  "atlas": [
+    "atlas-13812a82b3d7ac"
+  ],
+  "updated": "2026-12-18"
+}

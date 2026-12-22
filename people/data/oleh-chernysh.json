@@ -1,0 +1,50 @@
+{
+  "slug": "oleh-chernysh",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Олег Черниш",
+    "en": "Oleh Chernysh"
+  },
+  "sort": {
+    "uk": "Черниш Олег",
+    "en": "Chernysh Oleh"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "заступник голови Нацради",
+    "en": "Deputy Chair of the National Council"
+  },
+  "summary": {
+    "uk": "Заступник голови Нацради, член регулятора за квотою Верховної Ради з 2014 до 2019 і з 2021 року. Строк повноважень сплив 15 грудня 2026 року.",
+    "en": "Deputy Chair of the National Council and a member under the parliamentary quota in 2014–2019 and since 2021. His term expired on 15 December 2026."
+  },
+  "bio": {
+    "uk": "Заступник голови Національної ради з питань телебачення і радіомовлення. Верховна Рада призначила його членом Нацради 4 липня 2014 року, звільнила 31 жовтня 2019 року і знову призначила 15 грудня 2021 року. Строк повноважень сплив 15 грудня 2026 року.\n\nДо Нацради працював у телебаченні: в об'єднанні «УНІКА-ТВ», директором із розвитку «Нового каналу» (1999–2006), у «Музичному телебаченні» та «Українській цифровій мережі», а в 2008–2014 роках керував департаментом розвитку мережі мовлення «Студії 1+1».",
+    "en": "Deputy Chair of Ukraine's National Council for Television and Radio Broadcasting. Parliament appointed him on 4 July 2014, dismissed him on 31 October 2019 and appointed him again on 15 December 2021. His term expired on 15 December 2026.\n\nBefore the Council he worked in television: at UNIKA-TV, as development director of Novyi Kanal (1999–2006), at Music Television and Ukrainian Digital Network, and in 2008–2014 as head of broadcast network development at Studio 1+1."
+  },
+  "nameEvidence": {
+    "url": "https://webportal.nrada.gov.ua/members/chernysh-oleg-mykolajovych-2/",
+    "quote": "Черниш Олег Миколайович"
+  },
+  "sources": [
+    {
+      "title": "Нацрада: офіційна біографія",
+      "url": "https://webportal.nrada.gov.ua/members/chernysh-oleg-mykolajovych-2/"
+    },
+    {
+      "title": "Комітет ВР: оголошення про відбір на три посади членів Нацради, 22.09.2026",
+      "url": "https://kompkd.rada.gov.ua/news/notice/77295.html"
+    }
+  ],
+  "updated": "2026-12-17",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/natsrada-chernysh-portret.jpg",
+    "author": "",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://webportal.nrada.gov.ua/mediareforma-v-umovah-vijny-oleg-chernysh-pro-zminy-na-rynku-ta-novi-vyklyky-dlya-regulyatora/",
+    "sourceName": "Національна рада України з питань телебачення і радіомовлення"
+  }
+}

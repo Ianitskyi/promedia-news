@@ -34,7 +34,13 @@
     ],
     "check": [
       "Ніковськ"
-    ]
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/8/86/Nikovsky_1920.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "Public domain",
+    "licenseUrl": "",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nikovsky_1920.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -42,6 +48,10 @@
       "url": "https://tyzhden.ua/rada-iedyna-shchodenna-ukrainska-hazeta-naddniprianshchyny-u-tsikavykh-faktakh-svoiei-vydavnychoi-istorii/"
     }
   ],
-  "updated": "2026-12-02",
+  "nameEvidence": {
+    "url": "https://tyzhden.ua/rada-iedyna-shchodenna-ukrainska-hazeta-naddniprianshchyny-u-tsikavykh-faktakh-svoiei-vydavnychoi-istorii/",
+    "quote": "Він запросив до співпраці з «Радою» ціле гроно талановитих авторів, справжніх майстрів пера у різноманітних жанрах — Сергія Єфремова, Олександра Олеся, Василя Доманицького, Михайла Лозинського, Модеста Левицького, Андрія Ніковського, Дмитра Дорошенка, Василя Короліва, Степана Васильченка та багато інших."
+  },
+  "updated": "2026-12-16",
   "kind": "journalist"
 }

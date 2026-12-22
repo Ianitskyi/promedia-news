@@ -10,7 +10,9 @@ const DE_READY = " AND title_de IS NOT NULL AND title_de != ''";
 const PL_READY = " AND title_pl IS NOT NULL AND title_pl != ''";
 // Французькою (/fr/, з 30.11.2026) — так само лише перекладене.
 const FR_READY = " AND title_fr IS NOT NULL AND title_fr != ''";
-const LANG_READY = { de: DE_READY, pl: PL_READY, fr: FR_READY };
+// Японською (/ja/, з 19.12.2026) — лише перекладене ШІ, лише новини.
+const JA_READY = " AND title_ja IS NOT NULL AND title_ja != ''";
+const LANG_READY = { de: DE_READY, pl: PL_READY, fr: FR_READY, ja: JA_READY };
 
 const POPULAR_TTL_MS = 10 * 60 * 1000;
 const popularMemo = new Map();
@@ -29,7 +31,7 @@ async function popularList(db, lang) {
   if (hit && Date.now() - hit.at < POPULAR_TTL_MS) return hit.list;
   try {
     const { results } = await db.prepare(
-      "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, published_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[key] || "") + " AND published_at >= datetime('now', '-30 days') ORDER BY COALESCE(av.ga4_views, 0) DESC, published_at DESC LIMIT 8"
+      "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, published_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[key] || "") + " AND published_at >= datetime('now', '-30 days') ORDER BY COALESCE(av.ga4_views, 0) DESC, published_at DESC LIMIT 8"
     ).all();
     const list = results || [];
     popularMemo.set(key, { at: Date.now(), list });
@@ -38,7 +40,7 @@ async function popularList(db, lang) {
     return hit ? hit.list : [];
   }
 }
-const LANG_PATH = /^\/(en|crh|de|pl|fr)(?=\/|$)/;
+const LANG_PATH = /^\/(en|crh|de|pl|fr|ja)(?=\/|$)/;
 
 function getLang(url) {
   const m = url.pathname.match(LANG_PATH);
@@ -57,7 +59,7 @@ function legacyLangRedirect(url) {
   const target = new URL(url);
   target.searchParams.delete("lang");
   const path = stripLangPrefix(target.pathname);
-  const prefix = lang === "en" || lang === "crh" || lang === "de" || lang === "pl" || lang === "fr" ? `/${lang}` : "";
+  const prefix = lang === "en" || lang === "crh" || lang === "de" || lang === "pl" || lang === "fr" || lang === "ja" ? `/${lang}` : "";
   target.pathname = path === "/" && prefix ? `${prefix}/` : prefix + path;
   return Response.redirect(target.toString(), 301);
 }
@@ -232,7 +234,7 @@ export async function handlePublicRoute(request, env, url) {
   if (request.method === "GET" || request.method === "HEAD") {
     // Historical /en/de/, /en/pl/ and /en/fr/ links. Keep the inner edition
     // and the original query string, including encoded Cyrillic tags.
-    if (lang === "en" && /^\/(de|pl|fr)\/(?:article\/[a-z0-9-]+)?$/.test(pagePath)) {
+    if (lang === "en" && /^\/(de|pl|fr|ja)\/(?:article\/[a-z0-9-]+)?$/.test(pagePath)) {
       return Response.redirect(url.origin + pagePath + url.search, 301);
     }
     if (lang !== "uk" && /^\/rozsylka\/?$/.test(pagePath)) {
@@ -276,21 +278,22 @@ Sitemap: ${baseUrl}/news-sitemap.xml
 
   if (url.pathname === "/sitemap.xml" && request.method === "GET") {
     const { results } = await db.prepare(`
-      SELECT slug, published_at, updated_at, (title_de IS NOT NULL AND title_de != '') AS has_de, (title_pl IS NOT NULL AND title_pl != '') AS has_pl, (title_fr IS NOT NULL AND title_fr != '') AS has_fr
+      SELECT slug, published_at, updated_at, (title_de IS NOT NULL AND title_de != '') AS has_de, (title_pl IS NOT NULL AND title_pl != '') AS has_pl, (title_fr IS NOT NULL AND title_fr != '') AS has_fr, (title_ja IS NOT NULL AND title_ja != '') AS has_ja
       FROM articles
       WHERE status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now')
       ORDER BY published_at DESC
     `).all();
-    const forLangs = (path, withDe = true, withPl = false, withFr = false) => ({ uk: `${baseUrl}${path}`, en: `${baseUrl}/en${path}`, crh: `${baseUrl}/crh${path}`, ...(withDe ? { de: `${baseUrl}/de${path}` } : {}), ...(withPl ? { pl: `${baseUrl}/pl${path}` } : {}), ...(withFr ? { fr: `${baseUrl}/fr${path}` } : {}) });
+    const forLangs = (path, withDe = true, withPl = false, withFr = false, withJa = false) => ({ uk: `${baseUrl}${path}`, en: `${baseUrl}/en${path}`, crh: `${baseUrl}/crh${path}`, ...(withDe ? { de: `${baseUrl}/de${path}` } : {}), ...(withPl ? { pl: `${baseUrl}/pl${path}` } : {}), ...(withFr ? { fr: `${baseUrl}/fr${path}` } : {}), ...(withJa ? { ja: `${baseUrl}/ja${path}` } : {}) });
     // Польська головна й архів — у sitemap, щойно є хоч один польський переклад.
     const anyPl = results.some((a) => a.has_pl);
     const anyFr = results.some((a) => a.has_fr);
-    const home = forLangs("/", true, anyPl, anyFr);
+    const anyJa = results.some((a) => a.has_ja);
+    const home = forLangs("/", true, anyPl, anyFr, anyJa);
     const entries = Object.keys(home).map((l) => sitemapUrl(home[l], home, ""));
-    const archive = forLangs("/archive/", true, anyPl, anyFr);
+    const archive = forLangs("/archive/", true, anyPl, anyFr, anyJa);
     Object.keys(archive).forEach((l) => entries.push(sitemapUrl(archive[l], archive, "")));
     results.forEach((article) => {
-      const urls = forLangs(`/article/${article.slug}`, Boolean(article.has_de), Boolean(article.has_pl), Boolean(article.has_fr));
+      const urls = forLangs(`/article/${article.slug}`, Boolean(article.has_de), Boolean(article.has_pl), Boolean(article.has_fr), Boolean(article.has_ja));
       const lastmod = sitemapDate(article.updated_at || article.published_at);
       Object.keys(urls).forEach((l) => entries.push(sitemapUrl(urls[l], urls, lastmod)));
     });
@@ -307,7 +310,7 @@ ${entries.join("\n")}
   // Назва видання має збігатися з назвою в Google Publisher Center.
   if (url.pathname === "/news-sitemap.xml" && request.method === "GET") {
     const { results } = await db.prepare(`
-      SELECT slug, title, title_en, title_de, title_pl, title_fr, published_at
+      SELECT slug, title, title_en, title_de, title_pl, title_fr, title_ja, published_at
       FROM articles
       WHERE status = 'published' AND deleted_at IS NULL
         AND julianday(published_at) BETWEEN julianday('now', '-48 hours') AND julianday('now')
@@ -330,6 +333,7 @@ ${entries.join("\n")}
       if (a.title_de) entries.push(item(`${baseUrl}/de/article/${a.slug}`, "de", a.title_de));
       if (a.title_pl) entries.push(item(`${baseUrl}/pl/article/${a.slug}`, "pl", a.title_pl));
       if (a.title_fr) entries.push(item(`${baseUrl}/fr/article/${a.slug}`, "fr", a.title_fr));
+      if (a.title_ja) entries.push(item(`${baseUrl}/ja/article/${a.slug}`, "ja", a.title_ja));
     });
     return xml(`<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
@@ -346,8 +350,11 @@ ${entries.slice(0, 1000).join("\n")}
     const important = url.searchParams.get("important");
     const limit = Math.min(parseInt(url.searchParams.get("limit") || "50", 10) || 50, 100);
 
-    let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, related_media_ids, is_important, card_style, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
+    let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, excerpt_ja, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, related_media_ids, is_important, card_style, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
     const binds = [];
+    // ?lang=de|pl|fr|ja — лише перекладене (кнопка «Показати ще» у мовних версіях, 19.12.2026).
+    const feedLang = url.searchParams.get("lang");
+    if (LANG_READY[feedLang]) query += LANG_READY[feedLang];
     if (tag) {
       query += " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS tag_filter WHERE tag_filter.value = ?)";
       binds.push(tag);
@@ -387,12 +394,14 @@ ${entries.slice(0, 1000).join("\n")}
       titleDe: a.title_de,
       titlePl: a.title_pl,
       titleFr: a.title_fr,
+      titleJa: a.title_ja,
       excerpt: a.excerpt,
       excerptEn: a.excerpt_en,
       excerptCrh: a.excerpt_crh,
       excerptDe: a.excerpt_de,
       excerptPl: a.excerpt_pl,
       excerptFr: a.excerpt_fr,
+      excerptJa: a.excerpt_ja,
       coverImageUrl: a.cover_image_url,
       coverImageUrlEn: a.cover_image_url_en,
       coverImageUrlCrh: a.cover_image_url_crh,
@@ -512,6 +521,7 @@ ${entries.slice(0, 1000).join("\n")}
     // Польського перекладу ще немає (архів перекладається поступово) — показуємо англійську.
     if (article && lang === "pl" && !article.title_pl) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
     if (article && lang === "fr" && !article.title_fr) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
+    if (article && lang === "ja" && !article.title_ja) return Response.redirect(`${baseUrl}/en/article/${article.slug}${url.search}`, 302);
     if (!article) {
       return unindexedPage(renderNotFound(lang, baseUrl), 404);
     }
@@ -546,7 +556,7 @@ ${entries.slice(0, 1000).join("\n")}
     const pages = Math.max(1, Math.ceil(total / ARCHIVE_PAGE_SIZE));
     if (page > pages) return unindexedPage(renderNotFound(lang, baseUrl), 404);
     const { results } = await db.prepare(
-      "SELECT slug, title, title_en, title_crh, title_de, title_pl, title_fr, tags, published_at FROM articles WHERE status = 'published' AND deleted_at IS NULL" + langFilter + " ORDER BY published_at DESC LIMIT ? OFFSET ?"
+      "SELECT slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, tags, published_at FROM articles WHERE status = 'published' AND deleted_at IS NULL" + langFilter + " ORDER BY published_at DESC LIMIT ? OFFSET ?"
     ).bind(ARCHIVE_PAGE_SIZE, (page - 1) * ARCHIVE_PAGE_SIZE).all();
     return html(renderArchivePage({ articles: results, lang, baseUrl, page, pages, total }));
   }
@@ -556,7 +566,7 @@ ${entries.slice(0, 1000).join("\n")}
     const tag = url.searchParams.get("tag");
     // «Анонс» об'єднано з «Можливостями» (12.12.2026): старі посилання ведуть на новий розділ.
     if (tag === "Анонс") return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}/?tag=${encodeURIComponent("Можливості")}`, 301);
-    let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, is_important, card_style, deadline_at, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
+    let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, excerpt_ja, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, is_important, card_style, deadline_at, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
     query += " AND julianday(published_at) <= julianday('now')";
     let filters = "";
     const binds = [];
@@ -574,7 +584,7 @@ ${entries.slice(0, 1000).join("\n")}
     if (tag || topic) {
       const { results: counts } = await db.prepare(`
         SELECT count(*) AS total, count(nullif(title_de, '')) AS de,
-          count(nullif(title_pl, '')) AS pl, count(nullif(title_fr, '')) AS fr
+          count(nullif(title_pl, '')) AS pl, count(nullif(title_fr, '')) AS fr, count(nullif(title_ja, '')) AS ja
         FROM articles WHERE status = 'published' AND deleted_at IS NULL
           AND julianday(published_at) <= julianday('now')${filters}
       `).bind(...binds).all();
@@ -600,7 +610,7 @@ ${entries.slice(0, 1000).join("\n")}
     const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
     if (!availability) return html(markup);
     if (!results.length) return unindexedPage(markup, 200);
-    return html(markup.replace(/<link rel="alternate" hreflang="(de|pl|fr)"[^>]*>/g,
+    return html(markup.replace(/<link rel="alternate" hreflang="(de|pl|fr|ja)"[^>]*>/g,
       (link, locale) => availability[locale] ? link : ""));
   }
 

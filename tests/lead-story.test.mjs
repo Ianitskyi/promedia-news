@@ -62,3 +62,24 @@ test("Cleanup migration keeps only the lead story shown on the front page", () =
   db.exec(sql);
   assert.deepEqual(leads(), ["current-lead", "draft-lead"], "running it again changes nothing");
 });
+
+test("Editing a published article from JSON keeps the lead set in the admin (19.12.2026)", async () => {
+  const { editCardStyleSql } = await import("../src/lib/leadStory.js");
+  const { db, add } = setup();
+  add(1, "interview", "hero");
+  add(2, "news", "auto");
+  const apply = (slug, a) => db.prepare(`UPDATE articles SET card_style = ${editCardStyleSql(a)} WHERE slug = ?`).run(slug);
+  const style = slug => db.prepare("SELECT card_style FROM articles WHERE slug = ?").get(slug).card_style;
+  apply("interview", { cardStyle: "auto", revision: "v9" });
+  assert.equal(style("interview"), "hero");
+  apply("news", { cardStyle: "auto", revision: "v2" });
+  assert.equal(style("news"), "auto");
+  apply("news", { cardStyle: "hero", revision: "v3" });
+  assert.equal(style("news"), "auto", "hero without raiseToTop is ignored on edits");
+  apply("news", { cardStyle: "hero", revision: "v4", raiseToTop: "v4" });
+  assert.equal(style("news"), "hero");
+  apply("interview", { cardStyle: "auto", revision: "v10", dropLead: "v10" });
+  assert.equal(style("interview"), "auto");
+  apply("news", { revision: "v5" });
+  assert.equal(style("news"), "hero", "no cardStyle leaves the column as is");
+});

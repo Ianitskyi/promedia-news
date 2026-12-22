@@ -1,0 +1,44 @@
+{
+  "slug": "mental-support-for-media",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Mental Support for Media",
+    "en": "Mental Support for Media"
+  },
+  "sort": {
+    "uk": "Mental Support for Media",
+    "en": "Mental Support for Media"
+  },
+  "aliases": [],
+  "match": [
+    "Mental Support for Media",
+    "support4media.com"
+  ],
+  "type": {
+    "uk": "програма психологічної підтримки медійників",
+    "en": "psychological support programme for media workers"
+  },
+  "summary": {
+    "uk": "Програма Фундації «Суспільність» з психологічної підтримки редакцій і журналістів, які працюють із чутливими темами.",
+    "en": "Programme of the Suspilnist Foundation providing psychological support to newsrooms and journalists covering sensitive topics."
+  },
+  "bio": {
+    "uk": "Mental Support for Media — програма психологічної підтримки Фундації «Суспільність» для редакцій і окремих журналістів, які працюють із чутливими темами.\n\nПрограма діагностує стан команди, навчає на перетині журналістики й психології, організовує індивідуальні консультації з фахівцями та заходи з відновлення для команд у горах. Працює безоплатно за кошти партнерів або за кошти редакції."
+  },
+  "website": "https://www.support4media.com",
+  "sources": [
+    {
+      "title": "Сайт Mental Support for Media",
+      "url": "https://www.support4media.com/"
+    }
+  ],
+  "support": {
+    "uk": "Діагностика стану команди, навчання на перетині журналістики й психології, індивідуальні консультації з фахівцями та заходи з відновлення для команди в горах. Безоплатно за кошти партнерів або за кошти редакції.",
+    "en": "Team well-being assessment, training at the intersection of journalism and psychology, individual sessions with specialists and recovery retreats in the mountains; free (partner-funded) or paid by the newsroom.",
+    "url": "https://www.support4media.com"
+  },
+  "logoFromSite": true,
+  "updated": "2026-12-15"
+}

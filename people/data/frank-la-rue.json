@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Frank_William_La_Rue",
+    "quote": "Frank La Rue (born 1952) is a Guatemalan labor and human rights law expert and served as United Nations Special Rapporteur on the promotion and protection of the right to freedom of opinion and expression, from August 2008 to August 2014."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Frank_larue_internet_rights_0c174_7711.jpg/500px-Frank_larue_internet_rights_0c174_7711.jpg",
+    "author": "Janwikifoto",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Frank_larue_internet_rights_0c174_7711.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

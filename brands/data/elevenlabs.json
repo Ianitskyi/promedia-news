@@ -1,0 +1,60 @@
+{
+  "slug": "elevenlabs",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "ElevenLabs",
+    "en": "ElevenLabs"
+  },
+  "sort": {
+    "uk": "ElevenLabs",
+    "en": "ElevenLabs"
+  },
+  "aliases": [
+    "Eleven Labs",
+    "Eleven Labs Inc."
+  ],
+  "type": {
+    "uk": "компанія, що розробляє голосові технології на основі ШІ",
+    "en": "AI voice technology company"
+  },
+  "summary": {
+    "uk": "Компанія, що розробляє голосові технології на основі штучного інтелекту: синтез мовлення, дубляж, клонування голосу.",
+    "en": "Company developing AI voice technology: speech synthesis, dubbing and voice cloning."
+  },
+  "bio": {
+    "uk": "ElevenLabs описує себе як компанію, що досліджує штучний інтелект і створює на його основі продукти. Відома насамперед синтезом мовлення: її голосами озвучують тексти, відео й аудіокниги. Юридична назва — Eleven Labs Inc., адреса в Нью-Йорку.\n\nЧерез програму Impact Program компанія дає безкоштовний доступ до своїх технологій неприбутковим організаціям, людям, яким потрібні засоби доступності, викладачам і студентам. У грудні 2026 року до програми прийняли BRIEF — щоденні аудіовипуски новин ГО «ПроМедіа» (ProMedia), які озвучують голоси ElevenLabs."
+  },
+  "facts": [
+    [
+      "Юридична назва",
+      "Eleven Labs Inc."
+    ],
+    [
+      "Адреса",
+      "Нью-Йорк, США"
+    ]
+  ],
+  "website": "https://elevenlabs.io",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/elevenlabs.svg",
+    "sourceName": "ElevenLabs (надано компанією)",
+    "sourceUrl": "https://elevenlabs.io/brand"
+  },
+  "sources": [
+    {
+      "title": "ElevenLabs: About",
+      "url": "https://elevenlabs.io/about"
+    },
+    {
+      "title": "ElevenLabs: Terms of Use",
+      "url": "https://elevenlabs.io/terms-of-use"
+    },
+    {
+      "title": "ElevenLabs Impact Program",
+      "url": "https://elevenlabs.io/impact-program"
+    }
+  ],
+  "updated": "2026-12-22"
+}

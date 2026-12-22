@@ -1,0 +1,76 @@
+{
+  "slug": "andrii-borovyk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Андрій Боровик",
+    "en": "Andrii Borovyk"
+  },
+  "sort": {
+    "uk": "Боровик Андрій",
+    "en": "Borovyk Andrii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "виконавчий директор Transparency International Ukraine",
+    "en": "Executive Director of Transparency International Ukraine"
+  },
+  "summary": {
+    "uk": "Керує українським представництвом антикорупційного руху Transparency International з 2019 року; один із засновників коаліції RISE Ukraine. Регулярно коментує для медіа антикорупційні реформи й переговори про вступ до ЄС.",
+    "en": "Has led the Ukrainian chapter of the anti-corruption movement Transparency International since 2019 and is a co-founder of the RISE Ukraine coalition. A regular media commentator on anti-corruption reforms and EU accession talks."
+  },
+  "bio": {
+    "uk": "Андрій Боровик працює в Transparency International Ukraine з 2016 року: спершу заступником виконавчого директора, а 11 січня 2019 року правління за результатами конкурсу призначило його виконавчим директором. 3 грудня 2025 року правління знову затвердило його на цій посаді на три роки.\n\nЗа даними організації, пан Андрій був членом комісії з переатестації при Офісі Генерального прокурора (2019) і комісії з відбору антикорупційних прокурорів (2020). Він один із засновників і член правління коаліції RISE Ukraine (з 2022 року). Раніше очолював відділ у підрозділі реформ Генеральної прокуратури й працював інвестиційним аналітиком. Закінчив економічний факультет Національного університету «Києво-Могилянська академія» і магістратуру Warwick Business School.\n\nПише колонки для «Української правди» й NV. У грудні 2026 року в інтерв'ю hromadske заявив, що з десяти пріоритетних антикорупційних кроків, які Україна зобов'язалася виконати протягом 2026 року, не зроблено майже нічого. Transparency International Ukraine — співавторка тіньового звіту громадських організацій про виконання Україною вимог для вступу до ЄС.",
+    "en": "Andrii Borovyk has worked at Transparency International Ukraine since 2016, first as deputy executive director; on 11 January 2019 the board appointed him executive director following a competition. On 3 December 2025 the board approved him for the post for another three years.\n\nAccording to the organisation, he was a member of the reattestation commission at the Prosecutor General's Office (2019) and of the commission selecting anti-corruption prosecutors (2020). He is a co-founder and board member of the RISE Ukraine coalition (since 2022). Earlier he headed a division in the reforms unit of the Prosecutor General's Office and worked as an investment analyst. He holds a degree in economics from the National University of Kyiv-Mohyla Academy and a master's from Warwick Business School.\n\nHe writes columns for Ukrainska Pravda and NV. In December 2026 he told the Ukrainian outlet hromadske that almost nothing had been done from the list of ten priority anti-corruption steps Ukraine committed to complete during 2026. Transparency International Ukraine is a co-author of a civil society shadow report on Ukraine's progress towards EU accession requirements."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Transparency International Ukraine"
+    ],
+    [
+      "Посада",
+      "виконавчий директор (з 2019)"
+    ],
+    [
+      "Освіта",
+      "НаУКМА, економіка; Warwick Business School"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Transparency International Ukraine: Andrii Borovyk (сторінка команди)",
+      "url": "https://ti-ukraine.org/en/team/andrii-borovyk/"
+    },
+    {
+      "title": "Transparency International Ukraine: сторінка автора Андрія Боровика",
+      "url": "https://ti-ukraine.org/author/borovyk"
+    },
+    {
+      "title": "TI Ukraine: правління призначило Андрія Боровика виконавчим директором (січень 2019)",
+      "url": "https://ti-ukraine.org/en/?p=9742"
+    },
+    {
+      "title": "TI Ukraine: правління затвердило Андрія Боровика на посаді виконавчого директора (грудень 2025)",
+      "url": "https://ti-ukraine.org/en/?p=31857"
+    },
+    {
+      "title": "hromadske: інтерв'ю з Андрієм Боровиком, 17.12.2026",
+      "url": "https://hromadske.ua/polityka/276101-zi-spysku-kachky-kos-mayze-nichoho-ne-vykonano-spivavtor-tinyovoho-zvitu-dlia-yes-andriy-borovyk-pro-buksuvannia-reform"
+    },
+    {
+      "title": "«Українська правда»: колонка Андрія Боровика, 26.04.2019",
+      "url": "https://www.pravda.com.ua/columns/2019/04/26/7213670/"
+    },
+    {
+      "title": "NV: сторінка автора Андрія Боровика",
+      "url": "https://nv.ua/ukr/opinion_author/andriy-borovik-2.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://hromadske.ua/polityka/276101-zi-spysku-kachky-kos-mayze-nichoho-ne-vykonano-spivavtor-tinyovoho-zvitu-dlia-yes-andriy-borovyk-pro-buksuvannia-reform",
+    "quote": "Андрій Боровик — виконавчий директор Transparency International Ukraine"
+  },
+  "updated": "2026-12-20"
+}

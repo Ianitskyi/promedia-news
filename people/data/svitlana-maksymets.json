@@ -1,0 +1,50 @@
+{
+  "slug": "svitlana-maksymets",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Світлана Максимець",
+    "en": "Svitlana Maksymets"
+  },
+  "sort": {
+    "uk": "Максимець Світлана",
+    "en": "Maksymets Svitlana"
+  },
+  "role": {
+    "uk": "журналістка, головна редакторка «Вікенду у Києві»",
+    "en": "journalist, editor-in-chief of Vikend u Kyievi"
+  },
+  "summary": {
+    "uk": "Журналістка й краєзнавиця, головна редакторка інтернет-видання «Вікенд у Києві».",
+    "en": "Journalist and local historian, editor-in-chief of the Ukrainian online outlet Vikend u Kyievi."
+  },
+  "bio": {
+    "uk": "Світлана Максимець — журналістка й краєзнавиця, головна редакторка інтернет-видання «Вікенд у Києві», яке розповідає про життя столиці та її мешканців.\n\nУ грудні 2026 року вона розповіла, що Facebook обмежив видання вісьмома публікаціями з посиланнями на місяць."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Вікенд у Києві» (weekend.today)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "«Вікенд у Києві»: Про редакцію",
+      "url": "https://weekend.today/o-redakcii"
+    },
+    {
+      "title": "ProMedia: Facebook обмежив «Вікенд у Києві» вісьмома посиланнями на місяць",
+      "url": "https://news.promedia.report/article/facebook-obmezhyv-vikend-u-kyievi-vismoma-posylanniamy-na-misiats"
+    },
+    {
+      "title": "Українське радіо: ефіри Марти Мольфар",
+      "url": "https://ukr.radio/prog-presenter.html?id=421&page=4"
+    }
+  ],
+  "updated": "2026-12-22",
+  "nameEvidence": {
+    "url": "https://weekend.today/o-redakcii",
+    "quote": "Світлана Максимець головна редакторка"
+  }
+}

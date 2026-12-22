@@ -1,0 +1,64 @@
+{
+  "slug": "zmina",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Центр прав людини ZMINA",
+    "en": "ZMINA Human Rights Centre"
+  },
+  "sort": {
+    "uk": "ZMINA",
+    "en": "ZMINA"
+  },
+  "aliases": [
+    "ZMINA"
+  ],
+  "match": [
+    "ZMINA",
+    "zmina.info",
+    "zmina.ua"
+  ],
+  "type": {
+    "uk": "українська правозахисна організація",
+    "en": "Ukrainian human rights NGO"
+  },
+  "summary": {
+    "uk": "Київська правозахисна організація, заснована 2012 року; з 2022 року документує воєнні злочини Росії на окупованих територіях, підтримує медіа й видає сайт zmina.info.",
+    "en": "Kyiv-based human rights NGO founded in 2012; since 2022 it documents Russian war crimes in the occupied territories, supports media and runs zmina.info."
+  },
+  "bio": {
+    "uk": "Центр прав людини ZMINA (раніше — Центр інформації про права людини) — громадська правозахисна організація, зареєстрована 2012 року в Києві. Працює у сфері свободи слова, пересування, протидії дискримінації, запобігання катуванням і боротьби з безкарністю, навчає журналістів правам людини. Після повномасштабного вторгнення зосередилася на документуванні воєнних злочинів і злочинів проти людяності на окупованих територіях; стала однією з ініціаторок коаліції «Україна. П'ята ранку». Видає медіапортал zmina.info. Росія у 2024 році визнала організацію «небажаною»."
+  },
+  "facts": [
+    [
+      "Заснована",
+      "2012"
+    ],
+    [
+      "Медіа",
+      "zmina.info"
+    ]
+  ],
+  "website": "https://zmina.ua/",
+  "sources": [
+    {
+      "title": "Укрінформ: автор ZMINA",
+      "url": "https://www.ukrinform.ua/authors/zmina.html"
+    },
+    {
+      "title": "ZMINA: звіт за 2019 рік",
+      "url": "https://zmina.ua/wp-content/uploads/sites/2/2021/03/zvit-2019.pdf"
+    },
+    {
+      "title": "ОВД-Инфо: ZMINA у списку «небажаних організацій»",
+      "url": "https://ovd.info/en/ino/zmina-human-rights-center"
+    }
+  ],
+  "updated": "2026-12-16",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/zmina.png",
+    "sourceName": "Центр прав людини ZMINA",
+    "sourceUrl": "https://zmina.ua"
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "slug": "yevhenii-solovei",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "memorial": true,
+  "name": {
+    "uk": "Євгеній Соловей",
+    "en": "Yevhenii Solovei"
+  },
+  "sort": {
+    "uk": "Соловей Євгеній",
+    "en": "Solovei Yevhenii"
+  },
+  "aliases": [
+    "Євген Соловей"
+  ],
+  "role": {
+    "uk": "телеоператор ТСН, військовий",
+    "en": "TSN camera operator and soldier"
+  },
+  "summary": {
+    "uk": "Оператор ТСН, з 2014 року знімав війну разом із воєнкорами; 2022 року пішов добровольцем, служив пілотом дронів, загинув 27 березня 2026 року.",
+    "en": "TSN camera operator who filmed the war with correspondents from 2014; volunteered in 2022 as a drone pilot and was killed on 27 March 2026."
+  },
+  "bio": {
+    "uk": "Євгеній Соловей працював телеоператором на УТ-1, згодом на «Інтері» та «1+1». З 2011 року був у команді ТСН, а з 2014 року разом із воєнкорами знімав війну в зоні бойових дій.\n\n2022 року добровольцем пішов до Збройних сил і служив пілотом дронів. Загинув 27 березня 2026 року. За даними Інституту масової інформації, він став 128-м медійником, загиблим через російську агресію."
+  },
+  "facts": [
+    [
+      "Дата загибелі",
+      "27 березня 2026"
+    ],
+    [
+      "Редакції",
+      "УТ-1, «Інтер», «1+1» (ТСН)"
+    ],
+    [
+      "Служба",
+      "пілот дронів"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://engage.org.ua/operator-tsn-ievhenii-solovei-zahynuv-na-fronti/",
+    "quote": "На фронті загинув оператор програми новин ТСН Євгеній Соловей."
+  },
+  "sources": [
+    {
+      "title": "Українська правда (EN): Yevhenii Solovei killed in action",
+      "url": "https://www.pravda.com.ua/eng/news/2026/04/01/8028146"
+    },
+    {
+      "title": "ІМІ: TSN cameraman Yevhen Solovey killed in action",
+      "url": "https://imi.org.ua/en/news/tsn-cameraman-serviceman-yevhen-solovey-killed-in-action"
+    },
+    {
+      "title": "УП.Життя, «RECвієм»: пам'яті Євгенія Солов'я",
+      "url": "https://life.pravda.com.ua/projects/recviyem/pam-yati-operatora-ta-viyskovosluzhbovcya-yevgeniya-solov-ya-318851"
+    }
+  ],
+  "updated": "2026-12-17"
+}

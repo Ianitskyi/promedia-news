@@ -1,0 +1,50 @@
+{
+  "slug": "the-verge",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "The Verge",
+    "en": "The Verge"
+  },
+  "sort": {
+    "uk": "The Verge",
+    "en": "The Verge"
+  },
+  "aliases": [
+    "Verge"
+  ],
+  "type": {
+    "uk": "американське онлайн-видання про технології",
+    "en": "US technology news website"
+  },
+  "summary": {
+    "uk": "Технологічне видання з Нью-Йорка, засноване 2011 року; пише про ґаджети, науку, культуру й ШІ.",
+    "en": "New York-based technology publication launched in 2011, covering gadgets, science, culture and AI."
+  },
+  "bio": {
+    "uk": "The Verge — американське онлайн-видання про технології зі штаб-квартирою на Мангеттені. Сайт запустили 1 листопада 2011 року. Публікує новини, огляди продуктів, гайди й подкасти. За даними Вікіпедії, з 2014 року головний редактор — Нілай Пател; оператором видання Вікіпедія називає компанію PMX Global, підрозділ Penske Media.",
+    "en": "The Verge is a US technology publication headquartered in Manhattan, launched on 1 November 2011. It publishes news, product reviews, guides and podcasts. According to Wikipedia, Nilay Patel has been editor-in-chief since 2014; Wikipedia names PMX Global, a unit of Penske Media, as its operator."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2011"
+    ],
+    [
+      "Штаб-квартира",
+      "Нью-Йорк"
+    ]
+  ],
+  "website": "https://www.theverge.com",
+  "wiki": [
+    "en:The Verge"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: The Verge",
+      "url": "https://en.wikipedia.org/wiki/The_Verge"
+    }
+  ],
+  "updated": "2026-12-19"
+}

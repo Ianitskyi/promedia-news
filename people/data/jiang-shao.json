@@ -1,0 +1,44 @@
+{
+ "slug": "jiang-shao",
+ "group": "intl",
+ "country": "Китай",
+ "kind": "other",
+ "name": {
+  "uk": "Шао Цзян",
+  "en": "Jiang Shao"
+ },
+ "sort": {
+  "uk": "Шао Цзян",
+  "en": "Shao Jiang"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження медіа й комунікації; кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету",
+  "en": "media and communication research; Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University"
+ },
+ "summary": {
+  "uk": "Серед авторів дослідження про «парадокс спростування» в китайському інтернеті (Frontiers in Communication, 2026). Місце роботи: кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету.",
+  "en": "Co-author of a study on the \"correction paradox\" in the Chinese internet (Frontiers in Communication, 2026). Affiliation: Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University."
+ },
+ "bio": {
+  "uk": "Шао Цзян — серед авторів статті «Парадокс спростування: платформний антиінтелектуалізм і делегітимація експертів у китайській цифровій публічній сфері», яку 16 грудня 2026 року опублікував журнал Frontiers in Communication. Місце роботи, зазначене в статті: кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету.\n\nДослідження аналізує понад 40 тисяч текстів китайського інтернету про те, як академік Оуян Цзиюань спростував міф про «фальшиву» висадку американців на Місяць і сам став мішенню нападок.",
+  "en": "Jiang Shao is a co-author of \"The correction paradox: platformed anti-intellectualism and expert delegitimation in the Chinese digital public sphere\", published by Frontiers in Communication on 16 December 2026. Affiliation stated in the article: Department of Journalism and Communication, College of Applied Arts and Science, Beijing Union University.\n\nThe study analyses more than 40,000 Chinese online texts about how academician Ouyang Ziyuan debunked the myth of a \"faked\" US Moon landing and became a target of attacks himself."
+ },
+ "facts": [
+  [
+   "Установа",
+   "кафедра журналістики й комунікації Коледжу прикладних мистецтв і наук Пекінського об'єднаного університету"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Wu H., Wang J., Shao J. The correction paradox: platformed anti-intellectualism and expert delegitimation in the Chinese digital public sphere. Frontiers in Communication, 2026",
+   "url": "https://doi.org/10.3389/fcomm.2026.1895103"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1895103/full",
+  "quote": "Haofan Wu, Jinghan Wang and Jiang Shao"
+ },
+ "updated": "2026-12-18"
+}

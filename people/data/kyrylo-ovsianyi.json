@@ -1,0 +1,59 @@
+{
+  "slug": "kyrylo-ovsianyi",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Кирило Овсяний",
+    "en": "Kyrylo Ovsianyi"
+  },
+  "sort": {
+    "uk": "Овсяний Кирило",
+    "en": "Ovsianyi Kyrylo"
+  },
+  "aliases": [],
+  "nameEvidence": {
+    "url": "https://news.promedia.report/docs/irrp-shkola-rozsliduvan-tot-programa-2026-12.pdf",
+    "quote": "Кирило Овсяний журналіст-розслідувач проєкту «Схеми» (Радіо Свобода)"
+  },
+  "role": {
+    "uk": "журналіст-розслідувач «Схем» (Радіо Свобода)",
+    "en": "investigative journalist at Schemes (RFE/RL)"
+  },
+  "summary": {
+    "uk": "Журналіст-розслідувач «Схем», який працює з відкритими джерелами, супутниковими знімками й іншими OSINT-інструментами.",
+    "en": "Schemes investigative journalist who works with open sources, satellite imagery and other OSINT tools."
+  },
+  "bio": {
+    "uk": "Кирило Овсяний — журналіст-розслідувач проєкту «Схеми» Радіо Свобода. Має досвід розслідувань із використанням відкритих джерел, супутникових знімків та інших OSINT-інструментів.\n\nУ грудні 2026 року — тренер Школи журналістських розслідувань ІРРП: заняття про OSINT, геолокацію, роботу із супутниковими знімками й перевірку фото та відео.",
+    "en": "Kyrylo Ovsianyi is an investigative journalist with Schemes, RFE/RL's investigative project. He has experience of investigations based on open sources, satellite imagery and other OSINT tools.\n\nIn December 2026 he taught at the Institute for Regional Press Development's investigative journalism school, on OSINT, geolocation, satellite imagery and verifying photos and videos."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Схеми» (Радіо Свобода)"
+    ],
+    [
+      "Напрям",
+      "OSINT, геолокація, супутникові знімки"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-kyrylo-ovsianyi.jpg",
+    "author": "Радіо Свобода",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://www.rferl.org/author/kyrylo-ovsyaniy/pqjuq_",
+    "sourceName": "Радіо Свобода"
+  },
+  "sources": [
+    {
+      "title": "ІРРП: програма Школи журналістських розслідувань для релокованих і прифронтових медіа, 16–20.12.2026",
+      "url": "https://news.promedia.report/docs/irrp-shkola-rozsliduvan-tot-programa-2026-12.pdf"
+    },
+    {
+      "title": "ПроМедіа: Що розслідувати на окупованих територіях. Головне з тренінгу Валентини Самар",
+      "url": "https://news.promedia.report/article/shcho-rozsliduvaty-na-okupovanykh-terytoriiakh-holovne-z-treninhu-valentyny-samar"
+    }
+  ],
+  "updated": "2026-12-16",
+  "kind": "journalist"
+}

@@ -1,0 +1,41 @@
+{
+  "slug": "bianka-ferrari",
+  "group": "intl",
+  "kind": "journalist",
+  "name": {
+    "uk": "Б'янка Феррарі",
+    "en": "Bianca Ferrari"
+  },
+  "sort": {
+    "uk": "Феррарі Б'янка",
+    "en": "Ferrari Bianca"
+  },
+  "role": {
+    "uk": "журналістка, авторка The European Correspondent",
+    "en": "journalist, contributor to The European Correspondent"
+  },
+  "summary": {
+    "uk": "Співавторка розслідування The European Correspondent про заробіток на ШІ-провокаціях у соцмережах (2026).",
+    "en": "Co-author of The European Correspondent's investigation into making money from AI rage bait on social media (2026)."
+  },
+  "bio": {
+    "uk": "Б'янка Феррарі пише для The European Correspondent — некомерційного медіа, що створює журналістику для європейців.\n\nУ грудні 2026 року разом із колегою вона опублікувала матеріал «Фабрика обурення: як заробити на ШІ-провокаціях» про акаунти, які заробляють на згенерованому ШІ провокаційному контенті для європейської аудиторії. Журналістки спиралися на дослідження Reset Tech і провели власне, знайшовши схожі акаунти в Instagram."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "The European Correspondent"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://europeancorrespondent.com/uk/r/fabryka-oburennia-shi-provokatsii",
+    "quote": "Bianca Ferrari , Joana Soares | 10 груд. 2026 р."
+  },
+  "sources": [
+    {
+      "title": "The European Correspondent: Фабрика обурення: як заробити на ШІ-провокаціях (10.12.2026)",
+      "url": "https://europeancorrespondent.com/uk/r/fabryka-oburennia-shi-provokatsii"
+    }
+  ],
+  "updated": "2026-12-20"
+}

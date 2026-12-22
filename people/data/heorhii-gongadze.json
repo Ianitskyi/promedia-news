@@ -48,7 +48,13 @@
       "Gongadze",
       "Гонгадзе",
       "Ґонґадзе"
-    ]
+    ],
+    "url": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Georgi_gongadse.jpg",
+    "author": "Unknown authorUnknown author",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Georgi_gongadse.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -72,7 +78,11 @@
       "url": "https://news.promedia.report/article/panakhyda-za-heorhiiem-gongadze-ta-vsima-zahyblymy-mediinykamy"
     }
   ],
-  "updated": "2026-11-17",
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Georgiy_Gongadze",
+    "quote": "Georgiy Ruslanovych Gongadze (21 May 1969 – 17 September 2000) was a Ukrainian journalist."
+  },
+  "updated": "2026-12-16",
   "kind": "journalist",
   "memorial": true,
   "life": "1969–2000"

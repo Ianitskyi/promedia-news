@@ -1,0 +1,53 @@
+{
+  "slug": "nataliia-aharkova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Наталя Агаркова",
+    "en": "Natalia Aharkova"
+  },
+  "sort": {
+    "uk": "Агаркова Наталя",
+    "en": "Aharkova Natalia"
+  },
+  "aliases": [
+    "Наталія Агаркова"
+  ],
+  "role": {
+    "uk": "шеф-редакторка ProUkrainu.cz",
+    "en": "editor-in-chief of ProUkrainu.cz"
+  },
+  "summary": {
+    "uk": "Запорізька медіаменеджерка, яка в Чехії очолила україномовний сайт ProUkrainu.cz.",
+    "en": "Zaporizhzhia media manager who heads the Ukrainian-language site ProUkrainu.cz in Czechia."
+  },
+  "bio": {
+    "uk": "Наталя Агаркова у 2007–2021 роках очолювала запорізьку телерадіокомпанію «Великий Луг», працювала над проєктами Незалежної асоціації мовників і з Фондом Thomson Reuters у програмі підтримки незалежних медіа Східного партнерства. У березні 2022 року переїхала до Чехії, де стала шеф-редакторкою сайту ProUkrainu.cz видання Blesk."
+  },
+  "facts": [
+    [
+      "Посада",
+      "шеф-редакторка ProUkrainu.cz"
+    ],
+    [
+      "Раніше",
+      "ТРК «Великий Луг» (2007–2021)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "НСЖУ: Запорізька журналістка заснувала в Чехії потужний сайт про Україну (28.08.2024)",
+      "url": "https://nsju.org/novini/zaporizka-zhurnalistka-zasnuvala-v-chehiyi-potuzhnyj-sajt-pro-ukrayinu/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21",
+  "nameEvidence": {
+    "url": "https://nsju.org/novini/zaporizka-zhurnalistka-zasnuvala-v-chehiyi-potuzhnyj-sajt-pro-ukrayinu/",
+    "quote": "Одна з них – Наталя Агаркова, журналістка та медіаменеджерка з багаторічним досвідом."
+  }
+}

@@ -1,0 +1,51 @@
+{
+ "slug": "bacha-malazoniia",
+ "group": "intl",
+ "country": "Грузія",
+ "kind": "manager",
+ "name": {
+  "uk": "Бача Малазонія",
+  "en": "Bacha Malazonia"
+ },
+ "sort": {
+  "uk": "Малазонія Бача",
+  "en": "Malazonia Bacha"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "генеральний директор Setanta Sports",
+  "en": "CEO of Setanta Sports"
+ },
+ "summary": {
+  "uk": "Генеральний директор спортивного мовника Setanta Sports, який 31 грудня 2026 року припиняє роботу в Україні.",
+  "en": "CEO of the sports broadcaster Setanta Sports, which ends its operations in Ukraine on 31 December 2026."
+ },
+ "bio": {
+  "uk": "Бача Малазонія — генеральний директор Setanta Sports, спортивного мовника, що належить грузинській Adjara Group. У грудні 2026 року він оголосив, що компанія призупиняє роботу в Україні, де мовила з 2019 року, — рішення, за його словами, ухвалили після ретельного аналізу перспектив бізнесу."
+ },
+ "facts": [
+  [
+   "Посада",
+   "генеральний директор Setanta Sports"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Главное: Setanta Sports припиняє роботу в Україні",
+   "url": "https://glavnoe.in.ua/news/setanta-sports-prypynyaye-robotu-v-ukrayini-prava-na-translyacziyi-perehodyat-do-kyivstar-tv"
+  },
+  {
+   "title": "Українські новини: Setanta Sports йде з України",
+   "url": "https://ukranews.com/ua/news/1194498-setanta-sports-yde-z-ukrainy-khto-pokazuvatyme-apl-i-formulu-1-ta-chy-povernut-hroshi-za-pidpysku"
+  },
+  {
+   "title": "Setanta Sports іде з України, її трансляції перейдуть до Київстар ТБ",
+   "url": "https://news.promedia.report/article/setanta-sports-prypyniaie-movlennia-v-ukraini"
+  }
+ ],
+ "updated": "2026-12-16",
+ "nameEvidence": {
+  "url": "https://glavnoe.in.ua/news/setanta-sports-prypynyaye-robotu-v-ukrayini-prava-na-translyacziyi-perehodyat-do-kyivstar-tv",
+  "quote": "Генеральний директор Setanta Sports Бача Малазонія пояснив, що рішення ухвалили після ретельного аналізу перспектив бізнесу в Україні."
+ }
+}

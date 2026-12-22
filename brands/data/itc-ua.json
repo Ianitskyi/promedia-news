@@ -38,5 +38,8 @@
       "url": "https://itc.ua"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-9ed61cfa6f4462"
+  ],
+  "updated": "2026-12-18"
 }

@@ -1,0 +1,52 @@
+{
+  "slug": "gijn",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "Глобальна мережа журналістів-розслідувачів (GIJN)",
+    "en": "Global Investigative Journalism Network (GIJN)"
+  },
+  "sort": {
+    "uk": "Глобальна мережа журналістів-розслідувачів (GIJN)",
+    "en": "Global Investigative Journalism Network (GIJN)"
+  },
+  "aliases": [
+    "GIJN",
+    "Global Investigative Journalism Network"
+  ],
+  "type": {
+    "uk": "міжнародна асоціація організацій журналістів-розслідувачів",
+    "en": "international association of investigative journalism organisations"
+  },
+  "summary": {
+    "uk": "Мережа з понад 260 організацій-членів у 95 країнах; проводить Глобальну конференцію з розслідувальної журналістики.",
+    "en": "Network of 260+ member organisations in 95 countries; runs the Global Investigative Journalism Conference."
+  },
+  "bio": {
+    "uk": "GIJN — міжнародна асоціація некомерційних організацій, що підтримують журналістські розслідування. За даними самої мережі, вона заснована 2003 року й об'єднує 266 організацій-членів у 95 країнах. Раз на два роки проводить Глобальну конференцію з розслідувальної журналістики, у якій від 2001 року взяли участь понад 8 тисяч журналістів зі 140 країн. Має безкоштовний ресурсний центр 14 мовами й службу допомоги журналістам. Виконавча директорка — Емілія Діас-Струк, яка 2023 року змінила Девіда Каплана. У 2014 році GIJN детально описувала роботу українських журналістів над YanukovychLeaks.",
+    "en": "GIJN is an international association of non-profit organisations supporting investigative journalism. According to the network, it was founded in 2003 and has 266 member organisations in 95 countries. It runs the biennial Global Investigative Journalism Conference, attended by more than 8,000 journalists from 140 countries since 2001, a free resource centre in 14 languages and a help desk. Its executive director is Emilia Díaz-Struck, who succeeded David Kaplan in 2023. In 2014 GIJN covered Ukrainian journalists' work on YanukovychLeaks."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2003"
+    ],
+    [
+      "Члени",
+      "266 організацій у 95 країнах"
+    ]
+  ],
+  "website": "https://gijn.org",
+  "sources": [
+    {
+      "title": "GIJN: About us",
+      "url": "https://gijn.org/about/about-us/"
+    },
+    {
+      "title": "GIJN: YanukovychLeaks",
+      "url": "https://gijn.org/?p=3019"
+    }
+  ],
+  "updated": "2026-12-19"
+}

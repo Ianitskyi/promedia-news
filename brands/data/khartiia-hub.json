@@ -1,0 +1,29 @@
+{
+ "slug": "khartiia-hub",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "ngo",
+ "name": {"uk": "Хартія-Хаб", "en": "Khartiia Hub"},
+ "sort": {"uk": "Хартія-Хаб", "en": "Khartiia Hub"},
+ "aliases": ["Хартія Хаб"],
+ "match": ["re:Хартія-Хаб\\p{L}*", "Khartiia Hub"],
+ "type": {"uk": "просвітницький центр 2-го корпусу НГУ «Хартія»", "en": "educational centre of the 2nd Corps of the National Guard of Ukraine Khartiia"},
+ "summary": {
+  "uk": "Мережа просвітницьких просторів корпусу «Хартія» для взаємодії військових і цивільних: лекції, зокрема про російську пропаганду, підтримка ветеранів і родин військових.",
+  "en": "A network of educational spaces run by the Khartiia Corps where soldiers and civilians meet: lectures, including on Russian propaganda, and support for veterans and military families."
+ },
+ "bio": {
+  "uk": "Хартія-Хаб — просвітницький центр 2-го корпусу Національної гвардії України «Хартія». Сам центр описує себе як простір взаємодії військових і цивільних, що має зміцнювати єдність суспільства; головні функції — просвітництво й освіта.\n\nХаби працюють у кількох містах, серед них Київ, Львів, Харків, Полтава, Івано-Франківськ, а з листопада 2026 року — Одеса. Основні напрями — освітня робота, підтримка ветеранів і родин військовослужбовців, співпраця з ветеранськими й громадськими організаціями. Львівський хаб провів понад 330 заходів.\n\nКиївський Хартія-Хаб регулярно проводить лекції й практикуми про російську пропаганду та інформаційні операції, зокрема в межах Академії критичного мислення."
+ },
+ "facts": [["Засновник", "2-й корпус НГУ «Хартія»"], ["Міста", "Київ, Львів, Харків, Полтава, Івано-Франківськ, Одеса"]],
+ "website": "https://www.instagram.com/khartiia_hub/",
+ "sources": [
+  {"title": "DOU: Хартія-Хаб шукає партнерів для нових просторів", "url": "https://dou.ua/goto/NEAD"},
+  {"title": "То є Львів: Садовий обговорив із Хартія-Хабами розвиток патріотичного виховання", "url": "https://inlviv.in.ua/lviv/sadovyj-obgovoryv-iz-hartiya-habamy-rozvytok-patriotychnogo-vyhovannya-molodi-u-lvovi"},
+  {"title": "Суспільне Полтава: Хартія-Хаб у Полтаві", "url": "https://suspilne.media/poltava/1044105-hartia-hab-u-poltavi-dla-kogo-stvorili-prosvitnickij-prostir/"},
+  {"title": "Суспільне Івано-Франківськ: в Івано-Франківську відкрили Хартія-Хаб", "url": "https://suspilne.media/ivano-frankivsk/1012201-v-ivano-frankivsku-vidkrili-prostir-hartia-hab/"},
+  {"title": "Губернський тиждень: в Одесі відкрили Хартія-Хаб", "url": "https://www.gweek.com.ua/2026/11/blog-post_282.html"},
+  {"title": "DOU: Запуск Бігоклубу Хартія-Хабу у Харкові", "url": "https://dou.ua/calendar/57922/"}
+ ],
+ "updated": "2026-12-21"
+}

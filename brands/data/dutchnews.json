@@ -1,0 +1,46 @@
+{
+  "slug": "dutchnews",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "online",
+  "name": {
+    "uk": "DutchNews",
+    "en": "DutchNews"
+  },
+  "sort": {
+    "uk": "DutchNews",
+    "en": "DutchNews"
+  },
+  "type": {
+    "uk": "англомовне онлайн-медіа про Нідерланди",
+    "en": "English-language online outlet about the Netherlands"
+  },
+  "summary": {
+    "uk": "Англомовний сайт новин про Нідерланди для іноземців, які не читають нідерландською; працює з 2006 року.",
+    "en": "English-language news site about the Netherlands for readers who do not speak Dutch, running since 2006."
+  },
+  "bio": {
+    "uk": "DutchNews.nl — англомовний сайт новин і щоденна розсилка про Нідерланди для міжнародних читачів, які не знають нідерландської. Працює з 2006 року. Видає Dutch News BV, яка з 1 січня 2026 року входить до групи IamExpat Media."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2006"
+    ],
+    [
+      "Мова",
+      "англійська"
+    ]
+  ],
+  "website": "https://www.dutchnews.nl",
+  "sources": [
+    {
+      "title": "DutchNews.nl: About us",
+      "url": "https://www.dutchnews.nl/about-us/"
+    }
+  ],
+  "updated": "2026-12-17",
+  "aliases": [
+    "DutchNews.nl"
+  ]
+}

@@ -35,5 +35,17 @@
       "url": "https://news.promedia.report/choho-mediinykam-chekaty-u-2027-rotsi-pershi-prohnozy-nieman-lab"
     }
   ],
-  "updated": "2026-12-03"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Sophia_Smith_Galer",
+    "quote": "Sophia Smith Galer (born 1 June 1994) is a British digital journalist, author, and TikTok influencer."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2022_-_Book_Summit_LS7_5947_%2852472562974%29_%28cropped%29.jpg/500px-2022_-_Book_Summit_LS7_5947_%2852472562974%29_%28cropped%29.jpg",
+    "author": "Web Summit",
+    "license": "CC BY 2.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:2022_-_Book_Summit_LS7_5947_(52472562974)_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }

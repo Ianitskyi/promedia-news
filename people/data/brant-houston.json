@@ -53,5 +53,17 @@
    "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
   }
  ],
- "updated": "2026-11-29"
+ "nameEvidence": {
+  "url": "https://media.illinois.edu/houston-brant/",
+  "quote": "Professor Brant Houston holds the John S. and James L."
+ },
+ "updated": "2026-12-16",
+ "photo": {
+  "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Brant_houston.jpg",
+  "author": "Ilbellodelweb999",
+  "license": "CC BY 3.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Brant_houston.jpg",
+  "sourceName": "Вікісховище"
+ }
 }

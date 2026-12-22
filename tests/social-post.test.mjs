@@ -35,20 +35,20 @@ const ENV = db => ({ DB: d1(db), TELEGRAM_BOT_TOKEN: "t", BLUESKY_HANDLE: "prome
 test("перший запуск лише ставить старт, потім постить нову новину в обидві мережі один раз", async () => {
   const { db, add } = setup();
   const env = ENV(db); const log = [];
-  const t0 = new Date("2026-12-07T10:00:00Z");
+  const t0 = new Date("2026-12-17T10:00:00Z");
   add("old", { pub: "2026-12-06T10:00:00Z" });
   assert.ok((await runSocialAutopost(env, t0, fakeFetch(log))).telegram.started);
-  add("fresh", { pub: "2026-12-07T10:30:00Z" });
+  add("fresh", { pub: "2026-12-17T10:30:00Z" });
   // ще не минуло 2 години після правки
-  assert.deepEqual((await runSocialAutopost(env, new Date("2026-12-07T11:00:00Z"), fakeFetch(log))).bluesky, { idle: true });
-  const r = await runSocialAutopost(env, new Date("2026-12-07T13:00:00Z"), fakeFetch(log));
+  assert.deepEqual((await runSocialAutopost(env, new Date("2026-12-17T11:00:00Z"), fakeFetch(log))).bluesky, { idle: true });
+  const r = await runSocialAutopost(env, new Date("2026-12-17T13:00:00Z"), fakeFetch(log));
   assert.equal(r.telegram.posted, "fresh");
   assert.equal(r.telegram.url, "https://t.me/promedia_report/7");
   assert.equal(r.bluesky.url, "https://bsky.app/profile/promedia.report/post/abc");
   const rec = JSON.parse(log.find(l => l.url.includes("createRecord")).body).record;
   assert.equal(rec.embed.external.uri, "https://news.promedia.report/article/fresh");
   assert.ok(rec.embed.external.thumb);
-  const again = await runSocialAutopost(env, new Date("2026-12-07T13:15:00Z"), fakeFetch(log));
+  const again = await runSocialAutopost(env, new Date("2026-12-17T13:15:00Z"), fakeFetch(log));
   assert.deepEqual(again, { telegram: { idle: true }, bluesky: { idle: true } });
 });
 
@@ -76,4 +76,15 @@ test("тексти вкладаються в ліміти й екранують 
   assert.ok(Array.from(tg.replace(/<[^>]+>/g, "")).length <= 1100);
   assert.match(tg, /&lt;заголовок&gt; &amp;/);
   assert.ok(Array.from(blueskyText(a)).length <= 300);
+});
+
+test("після простою новини, старші за добу, не постяться; Bluesky продовжує з RESUME_FROM", async () => {
+  const { db, add } = setup(); const env = ENV(db); const log = [];
+  await runSocialAutopost(env, new Date("2026-12-07T10:00:00Z"), fakeFetch(log));
+  add("tyzhden-tomu", { pub: "2026-12-11T10:00:00Z" });
+  add("uchora-vden", { pub: "2026-12-14T15:00:00Z" });
+  add("svizha", { pub: "2026-12-15T07:00:00Z" });
+  const r1 = await runSocialAutopost(env, new Date("2026-12-15T09:30:00Z"), fakeFetch(log));
+  assert.equal(r1.telegram.posted, "uchora-vden"); // тижнева не йде
+  assert.equal(r1.bluesky.posted, "svizha");       // Bluesky — лише після відновлення
 });

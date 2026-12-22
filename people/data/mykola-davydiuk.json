@@ -40,7 +40,13 @@
     "wiki": [],
     "check": [
       "Davydiuk"
-    ]
+    ],
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D1%8E%D0%BA_2019.jpg/500px-%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D1%8E%D0%BA_2019.jpg",
+    "author": "Nice Nicola",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:%D0%9C%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0_%D0%94%D0%B0%D0%B2%D0%B8%D0%B4%D1%8E%D0%BA_2019.jpg",
+    "sourceName": "Вікісховище"
   },
   "sources": [
     {
@@ -56,7 +62,7 @@
       "url": "https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub"
     }
   ],
-  "updated": "2026-12-14",
+  "updated": "2026-12-16",
   "nameEvidence": {
     "url": "https://www.ibidem.eu/Mykola-Davydiuk.html",
     "quote": "Mykola Davydiuk studied at the Drahomanov Pedagogical University of Kyiv and holds a PhD in political science."

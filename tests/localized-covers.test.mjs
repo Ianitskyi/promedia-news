@@ -14,6 +14,11 @@ test('Each language selects its own image and crop; missing translations fall ba
  assert.match(covers.articleFocalStyle(a,'crh','desktop'),/object-fit:contain.*55% 66%/);
  a.cover_image_url_crh=null;assert.equal(covers.articleCover(a,'crh'),'/uk.png');assert.equal(covers.articleCoverMetadata(a,'crh').alt,'UK');
 });
+test('English cover is used for every non-Ukrainian language',()=>{
+ const a={cover_image_url:'/uk.png',cover_image_url_en:'/en.png',cover_image_url_crh:'/en.png',cover_crop_data:'{"alt":"UK"}',cover_crop_data_en:'{"alt":"EN"}',cover_crop_data_crh:'{"alt":"EN"}'};
+ assert.equal(covers.articleCover(a,'uk'),'/uk.png');
+ for(const lang of ['en','crh','de','pl','fr','ja']){assert.equal(covers.articleCover(a,lang),'/en.png',lang);assert.equal(covers.articleCoverMetadata(a,lang).alt,'EN',lang);}
+});
 test('Admin API saves, reads, changes and clears Crimean Tatar cover independently',async()=>{
  const db=new DatabaseSync(':memory:');
  for(const name of readdirSync(new URL('../migrations/',import.meta.url)).filter(n=>n.endsWith('.sql')).sort()){

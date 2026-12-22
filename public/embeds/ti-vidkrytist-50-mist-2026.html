@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Відкритість 50 міських рад, 2026 — ProMedia</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<!-- Дані: «Прозорі міста» Transparency International Ukraine, Європейський індекс міст 2026, субіндекс «Відкритість»:
+     https://transparentcities.in.ua/european-city-index/2026/openness . Реєстр джерел: docs/infographic-sources/ti-vidkrytist-50-mist.md -->
+<style>
+:root{--ink:#141414;--muted:#6f6f6f;--grid:#e1e5ea;--blue:#2b7de9;--gray:#c8d3de;--orange:#f07836;--bg:#fff}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font-family:Montserrat,system-ui,sans-serif}
+.wrap{max-width:720px;margin:0 auto;padding:18px 4px 14px}
+h2{font-size:clamp(22px,5vw,30px);line-height:1.15;font-weight:800;letter-spacing:-.02em;margin:0 0 6px}
+.sub{color:var(--muted);font-size:15px;margin:0 0 12px}
+.legend{display:flex;gap:16px;flex-wrap:wrap;color:var(--muted);font-size:13px;margin:0 0 12px}
+.legend span{display:inline-flex;align-items:center;gap:6px}
+.tri{display:inline-block;width:0;height:0;border-left:6px solid transparent;border-right:6px solid transparent;border-bottom:10px solid var(--ink)}
+.avgkey{display:inline-block;width:0;height:14px;border-left:2px dashed var(--muted)}
+.chart{position:relative}
+.row{display:grid;grid-template-columns:minmax(110px,38%) 1fr;align-items:center;gap:10px;min-height:34px;border-radius:6px;padding:0 4px;cursor:default}
+.row:hover,.row:focus-visible{background:#f3f6fa;outline:none}.row:hover .val,.row:focus-visible .val{background:#f3f6fa}
+.name{font-size:15px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;display:flex;align-items:center;gap:6px}
+.rank{color:var(--muted);font-variant-numeric:tabular-nums;min-width:2.2ch;text-align:right;font-size:13px}
+.track{position:relative;height:22px}
+.bar{position:absolute;z-index:1;left:0;top:2px;height:18px;border-radius:0 4px 4px 0;background:var(--gray)}
+.bar.top{background:var(--blue)}.bar.low{background:var(--orange)}
+.val{position:absolute;z-index:2;background:var(--bg);padding-right:4px;top:0;font-weight:700;font-size:14px;line-height:22px;padding-left:6px;font-variant-numeric:tabular-nums}
+.val.top{color:var(--blue)}.val.low{color:var(--orange)}
+.avg{position:absolute;z-index:0;top:0;bottom:0;border-left:2px dashed var(--muted);pointer-events:none;opacity:.7}
+.hidden{display:none}
+button.more{display:block;margin:12px auto 4px;font:600 15px Montserrat,system-ui;color:var(--blue);background:#fff;border:1.5px solid var(--blue);border-radius:24px;padding:10px 20px;min-height:44px;cursor:pointer}
+button.more:hover{background:#eef4fd}
+button.more:focus-visible{outline:3px solid #9cc2f5;outline-offset:2px}
+.tip{position:absolute;z-index:3;pointer-events:none;background:#fff;border:1px solid var(--grid);box-shadow:0 4px 14px rgba(0,0,0,.12);border-radius:8px;padding:8px 10px;font-size:13px;line-height:1.4;max-width:240px;opacity:0;transition:opacity .12s}
+.tip b{font-size:14px}
+.src{color:var(--muted);font-size:12px;line-height:1.5;margin:10px 0 0}
+.src a{color:var(--muted)}
+@media (prefers-reduced-motion:no-preference){.row.reveal{animation:in .25s ease both}@keyframes in{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h2 id="t"></h2>
+  <p class="sub" id="s"></p>
+  <div class="legend"><span><i class="tri" aria-hidden="true"></i><span id="lf"></span></span><span><i class="avgkey" aria-hidden="true"></i><span id="la"></span></span></div>
+  <div class="chart" id="chart" role="list"></div>
+  <button class="more" id="more" aria-expanded="false" aria-controls="chart"></button>
+  <p class="src" id="src"></p>
+</div>
+<div class="tip" id="tip" role="tooltip"></div>
+<script>
+(function(){
+var L=/[?&]lang=en\b/.test(location.search)?"en":"uk";
+var T={uk:{t:"Відкритість 50 міських рад",s:"Бали зі 100, 2026",f:"прифронтові міста",a:"середнє — 50,1",
+ more:"Показати всі 50 міст",less:"Згорнути до п'ятірки",pts:"балів",place:"місце ",ind:"вимог виконано повністю: ",of:" з 30",fr:"прифронтове місто",
+ src:'Джерело: <a href="https://transparentcities.in.ua/european-city-index/2026/openness" target="_blank" rel="noopener">«Прозорі міста» Transparency International Ukraine</a>, Європейський індекс міст 2026. Інфографіка: ProMedia'},
+ en:{t:"Openness of 50 Ukrainian city councils",s:"Score out of 100, 2026",f:"frontline cities",a:"average 50.1",
+ more:"Show all 50 cities",less:"Show top 5 only",pts:"points",place:"rank ",ind:"requirements fully met: ",of:" of 30",fr:"frontline city",
+ src:'Source: <a href="https://transparentcities.in.ua/european-city-index/2026/openness" target="_blank" rel="noopener">Transparent Cities programme, Transparency International Ukraine</a>, European City Index 2026. Infographic: ProMedia'}}[L];
+// [місце, укр, англ, бал, повністю виконано індикаторів, прифронтове]
+var D=[[1,"Вінниця","Vinnytsia",85,25,0],[2,"Мукачево","Mukachevo",82,24,0],[3,"Житомир","Zhytomyr",81,25,0],[4,"Київ","Kyiv",74,23,0],
+[5,"Одеса","Odesa",72,22,1],[6,"Луцьк","Lutsk",69,20,0],[6,"Хмельницький","Khmelnytskyi",69,21,0],[8,"Полтава","Poltava",67,20,0],
+[9,"Кропивницький","Kropyvnytskyi",65,19,0],[10,"Запоріжжя","Zaporizhzhia",64,19,1],[11,"Дніпро","Dnipro",62,18,0],[12,"Миколаїв","Mykolaiv",58,17,1],
+[13,"Бровари","Brovary",57,17,0],[13,"Чернігів","Chernihiv",57,18,0],[15,"Львів","Lviv",56,17,0],[15,"Чернівці","Chernivtsi",56,18,0],
+[17,"Охтирка","Okhtyrka",54,15,1],[18,"Калуш","Kalush",53,17,0],[19,"Стрий","Stryi",52,16,0],[20,"Бориспіль","Boryspil",51,15,0],
+[20,"Шептицький","Sheptytskyi",51,15,0],[22,"Бердичів","Berdychiv",50,15,0],[22,"Кам'янське","Kamianske",50,15,0],[22,"Коростень","Korosten",50,14,0],
+[22,"Харків","Kharkiv",50,14,1],[26,"Кам'янець-Подільський","Kamianets-Podilskyi",47,14,0],[26,"Коломия","Kolomyia",47,15,0],[26,"Ужгород","Uzhhorod",47,14,0],
+[26,"Чорноморськ","Chornomorsk",47,13,1],[30,"Кривий Ріг","Kryvyi Rih",45,14,0],[31,"Павлоград","Pavlohrad",43,14,0],[31,"Самар","Samar",43,14,0],
+[33,"Біла Церква","Bila Tserkva",42,13,0],[33,"Олександрія","Oleksandriia",42,12,0],[33,"Сміла","Smila",42,12,0],[36,"Ніжин","Nizhyn",41,12,0],
+[37,"Суми","Sumy",40,11,1],[37,"Умань","Uman",40,11,0],[37,"Черкаси","Cherkasy",40,12,0],[40,"Горішні Плавні","Horishni Plavni",39,12,0],
+[40,"Дрогобич","Drohobych",39,12,0],[42,"Ізмаїл","Izmail",38,11,1],[43,"Івано-Франківськ","Ivano-Frankivsk",36,10,0],[44,"Ковель","Kovel",35,11,0],
+[44,"Рівне","Rivne",35,11,0],[46,"Кременчук","Kremenchuk",34,10,0],[47,"Первомайськ","Pervomaisk",31,9,0],[48,"Ірпінь","Irpin",28,9,0],
+[48,"Шостка","Shostka",28,10,1],[50,"Конотоп","Konotop",23,7,0]];
+var SHOW=5, open=false, AVG=50.1, MAX=100;
+document.documentElement.lang=L;
+document.getElementById("t").textContent=T.t;document.getElementById("s").textContent=T.s;
+document.getElementById("lf").textContent=T.f;document.getElementById("la").textContent=T.a;
+document.getElementById("src").innerHTML=T.src;
+var chart=document.getElementById("chart"),btn=document.getElementById("more"),tip=document.getElementById("tip");
+// значення стоїть праворуч від стовпця; шкала лишає місце під підпис
+var SCALE=88;
+D.forEach(function(d,i){
+  var cls=i<3?"top":i>=47?"low":"";
+  var r=document.createElement("div");r.className="row"+(i>=SHOW?" hidden":"");r.setAttribute("role","listitem");r.tabIndex=0;
+  var nm=L==="en"?d[2]:d[1];
+  r.innerHTML='<div class="name"><span class="rank">'+d[0]+'</span><span>'+nm+'</span>'+(d[5]?'<i class="tri" title="'+T.fr+'"></i>':'')+'</div>'+
+    '<div class="track"><div class="avg" style="left:'+(AVG/MAX*SCALE)+'%"></div><div class="bar '+cls+'" style="width:'+(d[3]/MAX*SCALE)+'%"></div>'+
+    '<div class="val '+cls+'" style="left:'+(d[3]/MAX*SCALE)+'%">'+d[3]+'</div></div>';
+  r.setAttribute("aria-label",nm+": "+d[3]+" "+T.pts+(d[5]?", "+T.fr:""));
+  var html='<b>'+nm+'</b><br>'+d[3]+' '+T.pts+' · '+T.place+d[0]+(L==='en'?' of 50':' з 50')+'<br>'+T.ind+d[4]+T.of+(d[5]?'<br>▲ '+T.fr:'');
+  function show(){tip.innerHTML=html;var b=r.getBoundingClientRect();var y=b.bottom+window.scrollY+4;tip.style.top=y+"px";
+    var x=Math.min(b.left+b.width*0.4,window.innerWidth-250);tip.style.left=Math.max(4,x)+"px";tip.style.opacity=1}
+  function hide(){tip.style.opacity=0}
+  r.addEventListener("mouseenter",show);r.addEventListener("mouseleave",hide);r.addEventListener("focus",show);r.addEventListener("blur",hide);
+  r.addEventListener("click",function(){tip.style.opacity==="1"?hide():show()});
+  chart.appendChild(r);
+});
+function label(){btn.textContent=open?T.less:T.more;btn.setAttribute("aria-expanded",String(open))}
+btn.addEventListener("click",function(){
+  open=!open;tip.style.opacity=0;
+  Array.prototype.forEach.call(chart.children,function(r,i){if(i>=SHOW){r.classList.toggle("hidden",!open);if(open){r.classList.add("reveal")}}});
+  label();post();
+});
+label();
+var wrap=document.querySelector(".wrap");function post(){var h=Math.ceil(wrap.getBoundingClientRect().height)+2;try{parent.postMessage({pmEmbedHeight:h},location.origin)}catch(e){}}if(window.ResizeObserver)new ResizeObserver(post).observe(wrap);
+window.addEventListener("load",post);window.addEventListener("resize",post);
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(post);
+post();
+})();
+</script>
+</body>
+</html>

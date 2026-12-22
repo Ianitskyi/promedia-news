@@ -1,0 +1,58 @@
+{
+  "slug": "sacha-houlie",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "official",
+  "name": {
+    "uk": "Саша Ульє",
+    "en": "Sacha Houlié"
+  },
+  "sort": {
+    "uk": "Ульє Саша",
+    "en": "Houlié Sacha"
+  },
+  "aliases": [
+    "Саша Улье"
+  ],
+  "role": {
+    "uk": "депутат Національних зборів Франції, співавтор закону про запобігання іноземному втручанню",
+    "en": "Member of the French National Assembly, co-author of the law on preventing foreign interference"
+  },
+  "summary": {
+    "uk": "Французький депутат від партії Place publique, співавтор закону 2024 року про реєстр іноземного впливу.",
+    "en": "French MP from Place publique, co-author of the 2024 law that created the foreign influence register."
+  },
+  "bio": {
+    "uk": "Саша Ульє — депутат Національних зборів Франції від партії Place publique. Він був співавтором закону 2024 року про запобігання іноземному втручанню, який зобов'язав людей і компанії, що діють в інтересах держав поза ЄС, реєструватися у Вищому органі з питань прозорості суспільного життя (HATVP).\n\nУ червні 2026 року він звернувся до прокуратури Парижа щодо колишньої очільниці RT France Ксенії Федорової, яка не внесла себе до цього реєстру; 15 грудня прокуратура відкрила попереднє розслідування. У листопаді 2026 року Росія у відповідь на висилку пані Федорової з Франції заборонила йому в'їзд."
+  },
+  "facts": [
+    [
+      "Партія",
+      "Place publique"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "Euronews: Affaire Xenia Fedorova : deux députés et deux journalistes français interdits d'entrée en Russie (11.11.2026)",
+      "url": "https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus"
+    },
+    {
+      "title": "Assemblée nationale: compte rendu de la commission des lois, 18.02.2026",
+      "url": "https://questions.assemblee-nationale.fr/dyn/17/comptes-rendus/cion_lois/l17cion_lois2526037_compte-rendu.pdf"
+    },
+    {
+      "title": "Фонтанка: Французская прокуратура начала расследование против Ксении Федоровой (16.12.2026)",
+      "url": "https://www.fontanka.ru/2026/12/16/76837384/"
+    },
+    {
+      "title": "ПроМедіа: Прокуратура Парижа розслідує ексочільницю RT France через реєстр іноземного впливу",
+      "url": "https://news.promedia.report/article/prokuratura-paryzha-rozsliduie-eksochilnytsiu-rt-france"
+    }
+  ],
+  "updated": "2026-12-16",
+  "nameEvidence": {
+    "url": "https://fr.euronews.com/2026/11/11/affaire-xenia-fedorova-deux-deputes-et-deux-journalistes-francais-interdits-dentree-en-rus",
+    "quote": "Les députés français Sacha Houlié et Arthur Delaporte"
+  }
+}

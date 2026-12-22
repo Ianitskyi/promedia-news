@@ -1,0 +1,93 @@
+{
+  "slug": "elevenlabs-pryiniala-promedia-do-svoiei-prohramy",
+  "title": "ElevenLabs підтримала аудіовипуски новин BRIEF від ProMedia",
+  "excerpt": "Щоденні аудіовипуски ГО «ПроМедіа» прийняли до програми ElevenLabs для суспільно корисних проєктів.",
+  "bodyMd": "Компанія ElevenLabs підтримала BRIEF — щоденні аудіовипуски новин ГО «ПроМедіа» (ProMedia). Проєкт прийняли до її [програми Impact Program](https://elevenlabs.io/impact-program): компанія повідомила про це в листі 21 грудня 2026 року.\n\n[BRIEF](https://brief.promedia.report/) — це головні новини з перевірених українських медіа за кілька хвилин. Випуск виходить щоранку в будні, у кожної новини є посилання на першоджерело. Озвучують його синтезовані голоси ElevenLabs. ==Завдяки підтримці випуск BRIEF тепер може тривати до п'яти хвилин.==\n\nПослухати, як звучить BRIEF, можна нижче — це випуск за 21 грудня:\n\n[audio](https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3)\n\n*BRIEF, випуск за 21 грудня 2026 року. Голоси: ElevenLabs.*\n\nElevenLabs розробляє технології штучного інтелекту для роботи з голосом. Через Impact Program компанія дає безкоштовний доступ до них неприбутковим організаціям, викладачам і студентам, а також людям, яким потрібні засоби доступності. За словами компанії, програма — для тих, хто використовує її технології, щоб змінювати суспільство на краще.\n\n![Головна сторінка BRIEF із плеєром щоденного випуску й підписом «Озвучено за підтримки ElevenLabs Impact Program»](/img/news/promedia-elevenlabs-brief.jpg)\n\n*Головна сторінка BRIEF із плеєром щоденного випуску. Скриншот: ProMedia.*\n\n[ProMedia](https://about.promedia.report/) — українська громадська організація, яку створили журналісти й фахівці з комунікацій. Вона підтримує незалежні медіа: досліджує медіаринок, навчає й розвиває відкриті інструменти.\n\n---\n\n*На обкладинці — картка BRIEF для соцмереж. Зображення: ProMedia.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "ПроМедіа",
+    "ElevenLabs"
+  ],
+  "cover": {
+    "url": "/img/news/brief-social-card.png",
+    "alt": "Логотип BRIEF і напис «Головні новини дня — за 5 хвилин, голосом»",
+    "caption": {
+      "uk": "Картка BRIEF для соцмереж. Зображення: ProMedia.",
+      "en": "The BRIEF social media card. Image: ProMedia.",
+      "crh": "BRIEF-niñ sotsial ağlar içün kartası. Resim: ProMedia.",
+      "de": "Die Social-Media-Karte von BRIEF. Bild: ProMedia.",
+      "pl": "Karta BRIEF do mediów społecznościowych. Obraz: ProMedia.",
+      "fr": "La carte de BRIEF pour les réseaux sociaux. Image : ProMedia."
+    },
+    "licence": "власне зображення ProMedia",
+    "urlEn": "/img/news/brief-social-card-en-v2.png",
+    "altEn": "The BRIEF logo and the words “The day’s top news in 5 minutes, in audio. Verified Ukrainian media only. In Ukrainian. Powered by ElevenLabs”"
+  },
+  "relatedMediaIds": [],
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "cardStyle": "image",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«Проєкт прийняли до її» і дата 21.12.2026 — лист ElevenLabs Impact Program до ProMedia; що підтримано саме BRIEF — слова Андрія Яніцького 21.12.2026; опис програми і «для тих, хто використовує її технології, щоб змінювати суспільство на краще» — https://elevenlabs.io/impact-program (сторінка: for the people and organizations using it to create meaningful change); «головні новини з перевірених українських медіа» — https://brief.promedia.report/; «Озвучують його синтезовані голоси ElevenLabs» — https://brief.promedia.report/ (під плеєром: синтезований голос ElevenLabs) і config/editorial.json BRIEF: tts_provider elevenlabs"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«тепер може тривати до п'яти хвилин» — config/editorial.json репозиторію promedia-brief, daily.max_characters 5000 після переходу на Pro 21.12.2026; умови (кредити) з тексту прибрано на прохання Андрія Яніцького"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Першоджерела: лист ElevenLabs до ProMedia, сторінка програми https://elevenlabs.io/impact-program, сайт https://brief.promedia.report/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено: «ElevenLabs розробляє технології штучного інтелекту для роботи з голосом»; «українська громадська організація, яку створили журналісти й фахівці з комунікацій» — https://about.promedia.report/ (сторінка: створену журналістами і фахівцями з комунікацій)"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Імен людей у тексті немає, лише організації: «Компанія ElevenLabs підтримала BRIEF» — нікого не треба називати"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст власний; слова компанії переказано з атрибуцією: «За словами компанії, програма»"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрив 21.12.2026: https://elevenlabs.io/impact-program → сторінка ElevenLabs Impact Program; https://brief.promedia.report/ → головна BRIEF з випуском за 21.12.2026. Назва «ElevenLabs» і «Impact Program» — дослівно з листа й сторінки програми; https://about.promedia.report/ → сторінка «Про нас» ГО «ПроМедіа»; аудіо https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3 → 200 audio/mpeg, файл випуску за 21.12.2026 з репозиторію BRIEF (той самий, що на brief.promedia.report)"
+    }
+  ],
+  "titleEn": "ElevenLabs backs BRIEF, daily audio news editions from Ukrainian NGO ProMedia",
+  "excerptEn": "ElevenLabs has accepted BRIEF, the daily Ukrainian news audio editions of NGO ProMedia, into its programme for projects that benefit society.",
+  "bodyMdEn": "ElevenLabs, a company that develops artificial intelligence technology for voice, has backed BRIEF — the daily audio news editions of ProMedia, a Ukrainian non-governmental organisation. The project was accepted into the company's [Impact Program](https://elevenlabs.io/impact-program): ElevenLabs announced this in a letter on 21 December 2026.\n\n[BRIEF](https://brief.promedia.report/) brings the main news from verified Ukrainian media outlets in a few minutes. The editions are in Ukrainian. They come out every weekday morning, and every story links to its original source. They are read by synthetic ElevenLabs voices. ==Thanks to this support, a BRIEF edition can now run for up to five minutes.==\n\nYou can hear what BRIEF sounds like below — this is the edition of 21 December:\n\n[audio](https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3)\n\n*BRIEF, edition of 21 December 2026, in Ukrainian. Voices: ElevenLabs.*\n\nThrough the Impact Program, ElevenLabs gives free access to its technology to non-profit organisations, professors and students, and people who need accessibility tools. According to the company, the programme is for those who use its technology to change society for the better.\n\n![The BRIEF homepage with the daily edition player and the line “Voiced with the support of the ElevenLabs Impact Program”](/img/news/promedia-elevenlabs-brief.jpg)\n\n*The BRIEF homepage with the daily edition player. Screenshot: ProMedia.*\n\n[ProMedia](https://about.promedia.report/en/) is a Ukrainian non-governmental organisation founded by journalists and communications specialists. It supports independent media: it researches the media market, runs training and develops open tools.\n\n---\n\n*Cover: the BRIEF social media card. Image: ProMedia.*\n\n*This text was generated automatically from a brief by the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "ElevenLabs ukrain ProMedia İCT-niñ BRIEF audio haber çıqışlarını desteklep çıqtı",
+  "excerptCrh": "ProMedia İCT-niñ kündelik audio haber çıqışları BRIEF ElevenLabs şirketiniñ cemiyet içün faydalı leyhalar programmasına qabul etildi.",
+  "bodyMdCrh": "Sesnen çalışqan suniy zekâ tehnologiyalarını işlep çıqarğan ElevenLabs şirketi ProMedia İCT-niñ kündelik audio haber çıqışları BRIEF-ni desteklep çıqtı. Leyha şirketniñ [Impact Program programmasına](https://elevenlabs.io/impact-program) qabul etildi: şirket bu aqta 2026 senesi dekabrniñ 21-nde mektüpte bildirdi.\n\n[BRIEF](https://brief.promedia.report/) — teftiş etilgen ukrain mediyalarından esas haberler bir qaç daqiqada. Çıqışlar ukrain tilinde. Olar er iş künü saba çıqa, er haberde birinci menbağa bağlantı bar. Olarnı ElevenLabs-niñ sentez sesleri oquy. ==Destek sayesinde BRIEF çıqışı endi beş daqiqağa qadar devam ete bile.==\n\nBRIEF-niñ nasıl sesleygenini aşağıda diñlemek mümkün — bu dekabrniñ 21-ndeki çıqış:\n\n[audio](https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3)\n\n*BRIEF, 2026 senesi dekabrniñ 21-ndeki çıqış, ukrain tilinde. Sesler: ElevenLabs.*\n\nImpact Program arqalı ElevenLabs öz tehnologiyalarına kâr gütmegen teşkilâtlarğa, ocalarğa ve talebelerge, ayrıca erişimlilik vastalarına ihtiyacı olğan insanlarğa parasız erişim bere. Şirketniñ sözlerine köre, programma öz tehnologiyalarını cemiyetni yahşılıqqa doğru deñiştirmek içün qullanğanlar içün.\n\n![BRIEF-niñ baş saifesi kündelik çıqış oynatıcısı ve «ElevenLabs Impact Program desteginen seslendirildi» yazısınen](/img/news/promedia-elevenlabs-brief.jpg)\n\n*BRIEF-niñ baş saifesi kündelik çıqış oynatıcısınen. Skrinşot: ProMedia.*\n\n[ProMedia](https://about.promedia.report/crh/) — gazeteciler ve kommunikatsiya mütehassısları tarafından yaratılğan ukrain cemiyet teşkilâtı. O, mustaqil mediyanı destekley: mediya bazarını tedqiq ete, talim keçire ve açıq aletler inkişaf ettire.\n\n---\n\n*Qapaqta — BRIEF-niñ sotsial ağlar içün kartası. Resim: ProMedia.*\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesi boyunca avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "titleDe": "ElevenLabs unterstützt BRIEF, die täglichen Audio-Nachrichten der ukrainischen NGO ProMedia",
+  "excerptDe": "ElevenLabs hat BRIEF, die täglichen ukrainischen Audio-Nachrichten der NGO ProMedia, in sein Programm für gemeinnützige Projekte aufgenommen.",
+  "bodyMdDe": "ElevenLabs, ein Unternehmen, das KI-Technologie für Stimmen entwickelt, unterstützt BRIEF – die täglichen Audio-Nachrichtenausgaben der ukrainischen Nichtregierungsorganisation ProMedia. Das Projekt wurde in das [Impact Program](https://elevenlabs.io/impact-program) des Unternehmens aufgenommen; ElevenLabs teilte dies am 21. Dezember 2026 in einem Brief mit.\n\n[BRIEF](https://brief.promedia.report/) bringt die wichtigsten Nachrichten aus geprüften ukrainischen Medien in wenigen Minuten. Die Ausgaben sind auf Ukrainisch. Sie erscheinen an jedem Werktag morgens, jede Meldung verlinkt auf die Originalquelle. Gesprochen werden sie von synthetischen Stimmen von ElevenLabs. ==Dank der Unterstützung kann eine BRIEF-Ausgabe jetzt bis zu fünf Minuten dauern.==\n\nWie BRIEF klingt, können Sie unten hören – das ist die Ausgabe vom 21. Dezember:\n\n[audio](https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3)\n\n*BRIEF, Ausgabe vom 21. Dezember 2026, auf Ukrainisch. Stimmen: ElevenLabs.*\n\nÜber das Impact Program gibt ElevenLabs gemeinnützigen Organisationen, Lehrenden und Studierenden sowie Menschen, die Hilfsmittel für Barrierefreiheit brauchen, kostenlosen Zugang zu seiner Technologie. Nach Angaben des Unternehmens richtet sich das Programm an alle, die seine Technologie nutzen, um die Gesellschaft zum Besseren zu verändern.\n\n![Die Startseite von BRIEF mit dem Player der täglichen Ausgabe und dem Hinweis „Vertont mit Unterstützung des ElevenLabs Impact Program“](/img/news/promedia-elevenlabs-brief.jpg)\n\n*Die Startseite von BRIEF mit dem Player der täglichen Ausgabe. Screenshot: ProMedia.*\n\n[ProMedia](https://about.promedia.report/de/) ist eine ukrainische Nichtregierungsorganisation, gegründet von Journalistinnen, Journalisten und Kommunikationsfachleuten. Sie unterstützt unabhängige Medien: Sie erforscht den Medienmarkt, bietet Schulungen an und entwickelt offene Werkzeuge.\n\n---\n\n*Titelbild: die Social-Media-Karte von BRIEF. Bild: ProMedia.*\n\n*Dieser Text wurde automatisch nach einer Vorgabe der NGO ProMedia erstellt. Über die Veröffentlichung hat Andrii Ianitskyi entschieden.*",
+  "titlePl": "ElevenLabs wspiera BRIEF – codzienne serwisy audio ukraińskiej organizacji ProMedia",
+  "excerptPl": "ElevenLabs przyjęło BRIEF, codzienne ukraińskie serwisy informacyjne audio organizacji ProMedia, do swojego programu dla projektów pożytecznych społecznie.",
+  "bodyMdPl": "Firma ElevenLabs, która rozwija technologie sztucznej inteligencji do pracy z głosem, wsparła BRIEF – codzienne serwisy informacyjne audio ukraińskiej organizacji pozarządowej ProMedia. Projekt przyjęto do jej programu [Impact Program](https://elevenlabs.io/impact-program): firma poinformowała o tym w liście z 21 grudnia 2026 roku.\n\n[BRIEF](https://brief.promedia.report/) to najważniejsze wiadomości ze sprawdzonych ukraińskich mediów w kilka minut. Wydania są w języku ukraińskim. Ukazują się w każdy dzień roboczy rano, a każda wiadomość ma link do pierwotnego źródła. Czytają je syntetyczne głosy ElevenLabs. ==Dzięki wsparciu wydanie BRIEF może teraz trwać do pięciu minut.==\n\nJak brzmi BRIEF, można posłuchać poniżej – to wydanie z 21 grudnia:\n\n[audio](https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3)\n\n*BRIEF, wydanie z 21 grudnia 2026 roku, po ukraińsku. Głosy: ElevenLabs.*\n\nW ramach Impact Program ElevenLabs daje bezpłatny dostęp do swoich technologii organizacjom non-profit, wykładowcom i studentom, a także osobom, które potrzebują narzędzi dostępności. Według firmy program jest dla tych, którzy wykorzystują jej technologie, by zmieniać społeczeństwo na lepsze.\n\n![Strona główna BRIEF z odtwarzaczem codziennego wydania i napisem „Udźwiękowiono dzięki wsparciu ElevenLabs Impact Program”](/img/news/promedia-elevenlabs-brief.jpg)\n\n*Strona główna BRIEF z odtwarzaczem codziennego wydania. Zrzut ekranu: ProMedia.*\n\n[ProMedia](https://about.promedia.report/pl/) to ukraińska organizacja pozarządowa założona przez dziennikarzy i specjalistów od komunikacji. Wspiera niezależne media: bada rynek medialny, prowadzi szkolenia i rozwija otwarte narzędzia.\n\n---\n\n*Na okładce – karta BRIEF do mediów społecznościowych. Obraz: ProMedia.*\n\n*Ten tekst został wygenerowany automatycznie na podstawie zlecenia organizacji pozarządowej ProMedia. Decyzję o publikacji podjął Andrii Ianitskyi.*",
+  "titleFr": "ElevenLabs soutient BRIEF, les journaux audio quotidiens de l’ONG ukrainienne ProMedia",
+  "excerptFr": "ElevenLabs a admis BRIEF, les journaux d’information audio quotidiens en ukrainien de l’ONG ProMedia, dans son programme pour les projets d’utilité sociale.",
+  "bodyMdFr": "ElevenLabs, une entreprise qui développe des technologies d’intelligence artificielle pour la voix, soutient BRIEF – les journaux d’information audio quotidiens de ProMedia, une organisation non gouvernementale ukrainienne. Le projet a été admis dans son [Impact Program](https://elevenlabs.io/impact-program) : l’entreprise l’a annoncé dans une lettre le 21 décembre 2026.\n\n[BRIEF](https://brief.promedia.report/) propose l’essentiel de l’actualité de médias ukrainiens vérifiés en quelques minutes. Les éditions sont en ukrainien. Elles paraissent chaque matin en semaine, et chaque information renvoie à sa source d’origine. Elles sont lues par des voix de synthèse d’ElevenLabs. ==Grâce à ce soutien, une édition de BRIEF peut désormais durer jusqu’à cinq minutes.==\n\nVous pouvez écouter BRIEF ci-dessous – voici l’édition du 21 décembre :\n\n[audio](https://cdn.jsdelivr.net/gh/Ianitskyi/promedia-brief@fdca65b54bdb653644cecacc6b13e43ddf973f4c/demo/2026-12-21-daily.mp3)\n\n*BRIEF, édition du 21 décembre 2026, en ukrainien. Voix : ElevenLabs.*\n\nGrâce à l’Impact Program, ElevenLabs offre un accès gratuit à ses technologies aux organisations à but non lucratif, aux enseignants et aux étudiants, ainsi qu’aux personnes qui ont besoin d’outils d’accessibilité. Selon l’entreprise, le programme s’adresse à celles et ceux qui utilisent ses technologies pour faire évoluer la société.\n\n![La page d’accueil de BRIEF avec le lecteur de l’édition quotidienne et la mention « Vocalisé avec le soutien de l’ElevenLabs Impact Program »](/img/news/promedia-elevenlabs-brief.jpg)\n\n*La page d’accueil de BRIEF avec le lecteur de l’édition quotidienne. Capture d’écran : ProMedia.*\n\n[ProMedia](https://about.promedia.report/fr/) est une organisation non gouvernementale ukrainienne fondée par des journalistes et des spécialistes de la communication. Elle soutient les médias indépendants : elle étudie le marché des médias, forme et développe des outils ouverts.\n\n---\n\n*En couverture : la carte de BRIEF pour les réseaux sociaux. Image : ProMedia.*\n\n*Ce texte a été généré automatiquement à partir d’un cahier des charges de l’ONG ProMedia. La décision de le publier a été prise par Andrii Ianitskyi.*",
+  "publishAt": "2026-12-21T20:30:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-21T20:10:00+02:00",
+    "quote": "Публікуй, все нормально, публікуй і погоджено все.",
+    "session": "claude.ai — розмова в проєкті ProMedia News, 21.12.2026",
+    "enCoverApproval": {
+      "name": "Андрій Яніцький",
+      "role": "голова ГО «ПроМедіа»",
+      "at": "2026-12-22T01:13:00+02:00",
+      "quote": "погоджено все, став зелену галку",
+      "scope": "англійська обкладинка brief-social-card-en-v2.png з написом «Powered by ElevenLabs»",
+      "session": "claude.ai — розмова в проєкті ProMedia News, 22.12.2026"
+    }
+  },
+  "revision": "2026-12-22-v3-en-cover",
+  "coverEnRevision": "2026-12-22-v3-en-cover"
+}

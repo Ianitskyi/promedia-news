@@ -1,0 +1,39 @@
+{
+  "slug": "ted-matherly",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Тед Мезерлі",
+    "en": "Ted Matherly"
+  },
+  "sort": {
+    "uk": "Мезерлі Тед",
+    "en": "Matherly Ted"
+  },
+  "role": {
+    "uk": "дослідник, співавтор дослідження про закриття газет і корупцію",
+    "en": "Researcher, co-author of a study on newspaper closures and corruption"
+  },
+  "summary": {
+    "uk": "Співавтор дослідження про те, як закриття місцевих газет у США пов'язане з корупцією.",
+    "en": "Co-author of a study linking local newspaper closures in the US to corruption."
+  },
+  "bio": {
+    "uk": "Тед Мезерлі — американський дослідник, на час роботи над дослідженням — співробітник Північно-Східного університету (США). Разом із Бредом Грінвудом опублікував у журналі MIS Quarterly (2024) статтю про те, як після закриття великих щоденних газет у США змінювалася кількість обвинувачень у корупції.",
+    "en": "Ted Matherly is an American researcher, at the time of the study at Northeastern University (US). With Brad Greenwood he published in MIS Quarterly (2024) a paper on how federal corruption charges changed after major US daily newspapers closed."
+  },
+  "facts": [],
+  "sources": [
+    {
+      "title": "Columbia Journalism Review: When Local Newspapers Die, Corruption Festers, 2025",
+      "url": "https://www.cjr.org/analysis/local-newspapers-corruption.php"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.cjr.org/analysis/local-newspapers-corruption.php",
+    "quote": "Along with my coauthor Ted Matherly, then of Northeastern University, I published a paper"
+  },
+  "updated": "2026-12-16",
+  "aliases": []
+}

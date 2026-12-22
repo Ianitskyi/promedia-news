@@ -1,0 +1,48 @@
+{
+  "slug": "emma-callaghan",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Емма Каллаган",
+    "en": "Emma Callaghan"
+  },
+  "sort": {
+    "uk": "Каллаган Емма",
+    "en": "Callaghan Emma"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директорка з доходів британського видавця Reach",
+    "en": "chief revenue officer at the British publisher Reach"
+  },
+  "summary": {
+    "uk": "Емма Каллаган — директорка з доходів британського видавця Reach.",
+    "en": "Emma Callaghan is chief revenue officer at the British publisher Reach."
+  },
+  "bio": {
+    "uk": "Емма Каллаган — директорка з доходів британського видавця Reach.\n\nУ грудні 2026 року вона сказала Press Gazette, що 2027-й стане роком журналістів, які водночас працюють як креатори. До мережі креаторів Reach тоді долучилися 100 журналістів компанії.",
+    "en": "Emma Callaghan is chief revenue officer at the British publisher Reach.\n\nIn December 2026 she told Press Gazette that 2027 would be the year of journalists who are also creators. At that point 100 of the company’s journalists had joined the Reach creator network."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Reach"
+    ],
+    [
+      "Сфера",
+      "медіабізнес, реклама, креатори"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Video, creators, AI and quality: UK and US media leaders share plans for 2027",
+      "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+    "quote": "Emma Callaghan, chief revenue officer"
+  },
+  "updated": "2026-12-22"
+}

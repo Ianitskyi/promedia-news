@@ -1,0 +1,53 @@
+{
+  "slug": "svoe-radio",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "radio",
+  "name": {
+    "uk": "Своє радіо",
+    "en": "Svoe Radio"
+  },
+  "sort": {
+    "uk": "Своє радіо",
+    "en": "Svoe Radio"
+  },
+  "aliases": [
+    "Svoe Radio"
+  ],
+  "match": [
+    "Своє радіо",
+    "Svoe Radio"
+  ],
+  "type": {
+    "uk": "онлайн-радіо з українською музикою в Німеччині",
+    "en": "online radio with Ukrainian music in Germany"
+  },
+  "summary": {
+    "uk": "Онлайн-радіо з українською музикою, яке Тетяна Волошина запустила власним коштом у Геттінгені.",
+    "en": "Online radio with Ukrainian music launched with her own money by Tetiana Voloshyna in Göttingen."
+  },
+  "bio": {
+    "uk": "«Своє радіо» запустила в Геттінгені Тетяна Волошина, яка раніше працювала на українських радіостанціях. Річна ліцензія на музику коштувала близько тисячі євро; через її умови станцію чути лише в Німеччині. У квітні 2026 року застосунок у App Store завантажили понад 700 людей."
+  },
+  "facts": [
+    [
+      "Засновниця",
+      "Тетяна Волошина"
+    ],
+    [
+      "Місто",
+      "Геттінген"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ШоТам: Переселенка з України заснувала в Німеччині онлайн-радіо (27.04.2026)",
+      "url": "https://shotam.info/pereselenka-z-ukrainy-zapustyla-v-nimechchyni-onlayn-radio-z-ukrainskoiu-muzykoiu/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

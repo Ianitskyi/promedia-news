@@ -21,6 +21,9 @@ import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie } from "./
 // Мовні версії news.promedia.report і projects.promedia.report (перша — типова, без префікса).
 // Нова мова з'явилася — допишіть її сюди, і новачків з такою мовою браузера відкриватиме нею.
 const SITE_LANGUAGES = ["uk", "en", "crh", "de", "pl", "fr"]; // pl — з 29.11.2026, fr — з 30.11.2026
+// Японська (з 19.12.2026) — Новини, а з того ж дня й Проєкти (переклад ШІ).
+const NEWS_LANGUAGES = [...SITE_LANGUAGES, "ja"];
+const siteLanguages = (host) => (host === "news.promedia.report" || host === "projects.promedia.report" ? NEWS_LANGUAGES : SITE_LANGUAGES);
 const AUTO_LANGUAGE_HOSTS = new Set(["news.promedia.report", "projects.promedia.report"]);
 
 const EDGE_CACHE_SECONDS = 120;
@@ -29,7 +32,7 @@ const EDGE_CACHE_SECONDS = 120;
 // тримаємо в кеші довше. Головна й статті лишаються на 2 хвилини, щоб правки
 // після публікації з'являлися швидко.
 function edgeCacheSeconds(url) {
-  const p = url.pathname.replace(/^\/(en|crh|de|pl|fr)(?=\/|$)/, "") || "/";
+  const p = url.pathname.replace(/^\/(en|crh|de|pl|fr|ja)(?=\/|$)/, "") || "/";
   const q = url.searchParams;
   if (p === "/sitemap.xml") return 3600;
   if (p === "/news-sitemap.xml") return 600;
@@ -67,9 +70,10 @@ export default {
     const url = new URL(request.url);
     if (!AUTO_LANGUAGE_HOSTS.has(url.hostname.toLowerCase())) return handleRequest(request, env, ctx, url);
     // Перший візит: відкриваємо мовою браузера (src/lib/autoLanguage.js).
-    const target = autoLanguageTarget(request, url, SITE_LANGUAGES);
-    if (target) return autoLanguageRedirect(url, SITE_LANGUAGES, target);
-    return withLanguageCookie(request, url, await handleRequest(request, env, ctx, url), SITE_LANGUAGES);
+    const languages = siteLanguages(url.hostname.toLowerCase());
+    const target = autoLanguageTarget(request, url, languages);
+    if (target) return autoLanguageRedirect(url, languages, target);
+    return withLanguageCookie(request, url, await handleRequest(request, env, ctx, url), languages);
   },
 
   scheduled

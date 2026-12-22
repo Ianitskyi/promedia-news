@@ -1,0 +1,91 @@
+{
+  "slug": "xenia-fedorova",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "other",
+  "name": {
+    "uk": "Ксенія Федорова",
+    "en": "Xenia Fedorova"
+  },
+  "sort": {
+    "uk": "Федорова Ксенія",
+    "en": "Fedorova Xenia"
+  },
+  "aliases": [
+    "Ксенія Фьодорова",
+    "Ксения Федорова",
+    "Ksenia Fedorova"
+  ],
+  "role": {
+    "uk": "російська пропагандистка, колишня очільниця RT France",
+    "en": "Russian propagandist, former head of RT France"
+  },
+  "summary": {
+    "uk": "Російська пропагандистка, у 2017–2022 роках президентка RT France. Президент Франції Емманюель Макрон казав, що вона служить російській державній пропаганді; 2026 року Франція наказала вислати її, а ЄС запровадив проти неї санкції за маніпулювання інформацією.",
+    "en": "Russian propagandist, president of RT France in 2017–2022. French President Emmanuel Macron said she serves Russian state propaganda; in 2026 France ordered her expulsion and the EU sanctioned her for information manipulation."
+  },
+  "bio": {
+    "uk": "Ксенія Федорова (уроджена Борчик) народилася 26 грудня 1980 року в Казані. З 2005 року працювала в російському державному телеканалі RT, 2015 року в Берлині очолила його відеоагентство Ruptly, а 2017-го стала президенткою RT France, яка припинила роботу на початку 2023 року після санкцій ЄС.\n\nПісля цього вона стала постійною коментаторкою медіа мільярдера Венсана Болоре — CNews і Europe 1; 2025 року видавництво Fayard випустило її книжку «Bannie» («Вигнана»). Сама вона заперечує, що є кремлівською пропагандисткою, і називає критику на свою адресу політично вмотивованою.\n\n29 липня 2026 року МВС Франції наказало вислати її з країни як ретранслятора дезінформаційних кампаній російської влади, уряд заморозив її активи на пів року. 24 вересня 2026 року Рада ЄС запровадила проти неї санкції за іноземне маніпулювання інформацією та втручання. 15 грудня 2026 року прокуратура Парижа відкрила попереднє розслідування через те, що вона не внесла себе до реєстру іноземного впливу."
+  },
+  "facts": [
+    [
+      "Народилася",
+      "26 грудня 1980, Казань"
+    ],
+    [
+      "RT France",
+      "президентка у 2017–2022 роках"
+    ],
+    [
+      "Санкції ЄС",
+      "з 24 вересня 2026"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/xenia-fedorova-2018-thinkerview.jpg",
+    "author": "Thinkerview",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xenia_Fedorova_2018.png",
+    "sourceName": "Вікісховище"
+  },
+  "sources": [
+    {
+      "title": "RFI: Во Франции в отношении Ксении Федоровой начато расследование (16.12.2026)",
+      "url": "https://www.rfi.fr/ru/%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D1%8F/20261216-%D0%B2%D0%BE-%D1%84%D1%80%D0%B0%D0%BD%D1%86%D0%B8%D0%B8-%D0%B2-%D0%BE%D1%82%D0%BD%D0%BE%D1%88%D0%B5%D0%BD%D0%B8%D0%B8-%D0%BA%D1%81%D0%B5%D0%BD%D0%B8%D0%B8-%D1%84%D0%B5%D0%B4%D0%BE%D1%80%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BD%D0%B0%D1%87%D0%B0%D1%82%D0%BE-%D1%80%D0%B0%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5-%D0%B8%D0%B7-%D0%B7%D0%B0-%D0%BD%D0%B5%D1%81%D0%BE%D0%BE%D0%B1%D1%89%D0%B5%D0%BD%D0%B8%D1%8F-%D0%BE-%D0%B4%D0%B5%D1%8F%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D0%B8-%D1%81%D0%B2%D1%8F%D0%B7%D0%B0%D0%BD%D0%BD%D0%BE%D0%B9-%D1%81-%D0%B8%D0%BD%D0%BE%D1%81%D1%82%D1%80%D0%B0%D0%BD%D0%BD%D1%8B%D0%BC-%D0%B2%D0%BB%D0%B8%D1%8F%D0%BD%D0%B8%D0%B5%D0%BC"
+    },
+    {
+      "title": "Детектор медіа: У Парижі розпочали розслідування щодо ексочільниці RT France (16.12.2026)",
+      "url": "https://detector.media/infospace/article/254765/2026-12-16-u-paryzhi-rozpochaly-rozsliduvannya-shchodo-eksochilnytsi-rt-france-ksenii-fedorovoi/"
+    },
+    {
+      "title": "Новая газета: Пропаганду вернут на родину (31.07.2026)",
+      "url": "https://novayagazeta.ru/articles/2026/07/31/propagandu-vernut-na-rodinu"
+    },
+    {
+      "title": "L'Essentiel de l'Éco: Pourquoi le groupe Bolloré continue de soutenir Xenia Fedorova",
+      "url": "https://lessentieldeleco.fr/8194-pourquoi-le-groupe-bollore-continue-de-soutenir-xenia-fedorova/"
+    },
+    {
+      "title": "EUR-Lex: Council Decision (CFSP) 2026/2164 of 24 September 2026",
+      "url": "https://eur-lex.europa.eu/eli/dec/2026/2164/oj/eng"
+    },
+    {
+      "title": "Le Monde: L'influente Xenia Fedorova (26.05.2026)",
+      "url": "https://www.lemonde.fr/politique/article/2026/05/26/l-influente-xenia-fedorova-ancienne-directrice-de-rt-france-et-desormais-protegee-de-vincent-bollore_6693959_823448.html"
+    },
+    {
+      "title": "ПроМедіа: Прокуратура Парижа розслідує ексочільницю RT France через реєстр іноземного впливу",
+      "url": "https://news.promedia.report/article/prokuratura-paryzha-rozsliduie-eksochilnytsiu-rt-france"
+    },
+    {
+      "title": "LCP: La chroniqueuse Xenia Fedorova visée par un arrêté d'expulsion (29.07.2026)",
+      "url": "https://lcp.fr/actualites/la-chroniqueuse-xenia-fedorova-accusee-de-relayer-la-propagande-russe-visee-par-un"
+    }
+  ],
+  "updated": "2026-12-16",
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/254765/2026-12-16-u-paryzhi-rozpochaly-rozsliduvannya-shchodo-eksochilnytsi-rt-france-ksenii-fedorovoi/",
+    "quote": "щодо колишньої очільниці RT France та оглядачки телеканалу CNews Ксенії Федорової"
+  }
+}

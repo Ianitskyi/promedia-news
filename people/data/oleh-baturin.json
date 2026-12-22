@@ -1,0 +1,63 @@
+{
+  "slug": "oleh-baturin",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Олег Батурін",
+    "en": "Oleh Baturin"
+  },
+  "sort": {
+    "uk": "Батурін Олег",
+    "en": "Baturin Oleh"
+  },
+  "aliases": [],
+  "nameEvidence": {
+    "url": "https://nsju.org/novini/ya-ne-zlamavsya-korespondent-gazety-novyj-den-oleg-baturin-na-svobodi",
+    "quote": "Відомий херсонський журналіст, кореспондент газети «Новий день» Олег Батурін, який зник 12 березня, звільнений."
+  },
+  "role": {
+    "uk": "журналіст Центру журналістських розслідувань",
+    "en": "journalist at the Center for Journalist Investigations"
+  },
+  "summary": {
+    "uk": "Херсонський журналіст, якого російські окупанти утримували в полоні у березні 2022 року; розслідує депортацію українців з Херсонщини.",
+    "en": "Kherson journalist held captive by Russian occupiers in March 2022; investigates deportations of Ukrainians from Kherson region."
+  },
+  "bio": {
+    "uk": "Олег Батурін — херсонський журналіст, член НСЖУ, багаторічний кореспондент газети «Новий день». 12 березня 2022 року російські військові схопили його на автостанції в Каховці; вісім днів він провів у полоні, де його били й погрожували вбити.\n\nЯк журналіст Центру журналістських розслідувань він розслідував, як 4 листопада 2022 року окупанти вивезли 96 пацієнтів Дніпрянського психоневрологічного інтернату на Херсонщині до Криму, а потім до Росії.",
+    "en": "Oleh Baturin is a Kherson journalist, member of the National Union of Journalists of Ukraine and long-time correspondent of the newspaper Novyi Den. On 12 March 2022 Russian soldiers seized him at the bus station in Kakhovka; he spent eight days in captivity, where he was beaten and threatened with death.\n\nAs a journalist of the Center for Journalist Investigations he investigated how, on 4 November 2022, the occupiers removed 96 patients of the Dnipryany psychoneurological boarding home in Kherson region to Crimea and then to Russia."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "Центр журналістських розслідувань"
+    ],
+    [
+      "Раніше",
+      "кореспондент газети «Новий день» (Каховка)"
+    ],
+    [
+      "Полон",
+      "12–20 березня 2022 року"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-oleh-baturin.jpg",
+    "author": "Центр журналістських розслідувань",
+    "license": "офіційне фото з сайту редакції",
+    "sourceUrl": "https://investigator.org.ua/ua/authors/oleg-baturin",
+    "sourceName": "Центр журналістських розслідувань"
+  },
+  "sources": [
+    {
+      "title": "НСЖУ: «Я не зламався» — Олег Батурін на свободі, 2022",
+      "url": "https://nsju.org/novini/ya-ne-zlamavsya-korespondent-gazety-novyj-den-oleg-baturin-na-svobodi"
+    },
+    {
+      "title": "Центр журналістських розслідувань: How Russians Abducted Patients of Psychoneurological Houses in Kherson Region, 2025",
+      "url": "https://investigator.org.ua/en/investigations/278211/"
+    }
+  ],
+  "updated": "2026-12-16",
+  "kind": "journalist"
+}

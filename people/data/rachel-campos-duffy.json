@@ -38,5 +38,17 @@
       "url": "https://news.promedia.report/article/yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv"
     }
   ],
-  "updated": "2026-11-26"
+  "nameEvidence": {
+    "url": "https://en.wikipedia.org/wiki/Rachel_Campos-Duffy",
+    "quote": "Rachel Campos-Duffy (née  Campos; born October 22, 1971) is an American conservative television personality."
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Rachel_Campos-Duffy_in_2025.jpg/500px-Rachel_Campos-Duffy_in_2025.jpg",
+    "author": "Gage Skidmore",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rachel_Campos-Duffy_in_2025.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

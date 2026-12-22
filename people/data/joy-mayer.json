@@ -1,0 +1,52 @@
+{
+  "slug": "joy-mayer",
+  "group": "intl",
+  "kind": "manager",
+  "name": {
+    "uk": "Джой Маєр",
+    "en": "Joy Mayer"
+  },
+  "sort": {
+    "uk": "Маєр Джой",
+    "en": "Mayer Joy"
+  },
+  "role": {
+    "uk": "виконавча директорка організації Trusting News",
+    "en": "Executive director of Trusting News"
+  },
+  "summary": {
+    "uk": "Джой Маєр — виконавча директорка організації Trusting News. Авторка прогнозу Nieman Lab для медіа на 2027 рік.",
+    "en": "Joy Mayer — executive director of Trusting News. Author of a Nieman Lab prediction for journalism in 2027."
+  },
+  "bio": {
+    "uk": "Джой Маєр — виконавча директорка організації Trusting News.\n\nУ прогнозі для Nieman Lab на 2027 рік вона пише, що журналістика креаторів стане просто журналістикою, а мірилом має бути не посада чи диплом, а те, чи працює людина точно, чесно й в інтересах суспільства.",
+    "en": "Joy Mayer is executive director of Trusting News.\n\nIn her Nieman Lab prediction for 2027 she writes that creator journalism will become just journalism, judged not by job titles or degrees but by whether the work is accurate, fair and in the public interest."
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027",
+      "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/"
+    },
+    {
+      "title": "Nieman Lab: Predictions for Journalism 2027 (collection)",
+      "url": "https://www.niemanlab.org/collection/predictions-2027/"
+    },
+    {
+      "title": "ProMedia: Довести, що ти людина. Нові прогнози Nieman Lab для медіа на 2027 рік",
+      "url": "https://news.promedia.report/article/dovesty-shcho-ty-liudyna-novi-prohnozy-nieman-lab-na-2027-rik"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
+    "quote": "Joy Mayer is executive director of Trusting News."
+  },
+  "updated": "2026-12-19",
+  "photo": {
+    "url": "https://www.niemanlab.org/images/joy_mayer_square.jpeg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.niemanlab.org/2026/12/creator-journalism-will-become-just-journalism/",
+    "sourceName": "Nieman Lab"
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "kostiantyn-pavlov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Костянтин Павлов",
+    "en": "Kostiantyn Pavlov"
+  },
+  "sort": {
+    "uk": "Павлов Костянтин",
+    "en": "Pavlov Kostiantyn"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишній спецкор «Фактів тижня», військовий",
+    "en": "former special correspondent of Fakty Tyzhnia, serviceman"
+  },
+  "summary": {
+    "uk": "Колишній спеціальний кореспондент «Фактів тижня», тепер військовий.",
+    "en": "Former special correspondent of Fakty Tyzhnia, now serving in the army."
+  },
+  "bio": {
+    "uk": "Костянтин Павлов — колишній спеціальний кореспондент «Фактів тижня», тепер військовий. 21 грудня 2026 року він повідомив у Facebook про смерть журналіста й блогера Кирила Сазонова, друга своєї родини, пише «Детектор медіа».",
+    "en": "Kostiantyn Pavlov is a former special correspondent of Fakty Tyzhnia who now serves in the army. On 21 December 2026 he announced on Facebook the death of journalist and blogger Kyrylo Sazonov, a friend of his family, Detector Media reported."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Факти тижня"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Pavlov"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/254855/2026-12-21-pomer-viyskovyy-i-bloger-kyrylo-sazonov/",
+    "quote": "Костянтин Павлов, колишній спецкор «Фактів тижня»"
+  },
+  "sources": [
+    {
+      "title": "«Детектор медіа»: Помер військовий і блогер Кирило Сазонов, 21.12.2026",
+      "url": "https://detector.media/infospace/article/254855/2026-12-21-pomer-viyskovyy-i-bloger-kyrylo-sazonov/"
+    }
+  ],
+  "updated": "2026-12-21"
+}

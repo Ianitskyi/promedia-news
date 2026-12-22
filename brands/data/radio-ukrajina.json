@@ -1,0 +1,73 @@
+{
+  "slug": "radio-ukrajina",
+  "group": "intl",
+  "country": "Чехія",
+  "kind": "radio",
+  "name": {
+    "uk": "Rádio Ukrajina",
+    "en": "Rádio Ukrajina"
+  },
+  "sort": {
+    "uk": "Rádio Ukrajina",
+    "en": "Rádio Ukrajina"
+  },
+  "aliases": [
+    "Radio Ukrajina"
+  ],
+  "match": [
+    "Rádio Ukrajina",
+    "Radio Ukrajina"
+  ],
+  "type": {
+    "uk": "україномовна радіостанція в Празі (2022–2024)",
+    "en": "Ukrainian-language radio station in Prague (2022–2024)"
+  },
+  "summary": {
+    "uk": "Україномовне радіо в Празі, яке група Media Bohemia запустила 22 березня 2022 року; замовкло в червні 2024 року.",
+    "en": "Ukrainian-language radio in Prague launched by Media Bohemia on 22 March 2022; went silent in June 2024."
+  },
+  "bio": {
+    "uk": "Rádio Ukrajina почало мовити з Праги 22 березня 2022 року. Його запустила група комерційних радіостанцій Media Bohemia, а в команді були українські ведучі. У травні 2022 року станція вийшла в цифровий ефір DAB+, наприкінці 2022 року з нього пішла й лишилася в інтернеті, а в червні 2024 року припинила мовлення."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "22 березня 2022, Прага"
+    ],
+    [
+      "Власник",
+      "Media Bohemia"
+    ],
+    [
+      "Кінець мовлення",
+      "червень 2024"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ČTK / České noviny: запуск Rádia Ukrajina",
+      "url": "https://www.ceskenoviny.cz/zpravy/2181277"
+    },
+    {
+      "title": "Lupa.cz: Rádio Ukrajina rozšířilo pokrytí (17.05.2022)",
+      "url": "https://www.lupa.cz/aktuality/radio-ukrajina-rozsirilo-pokryti-a-posililo-redakci/"
+    },
+    {
+      "title": "Médiář: Rádio Ukrajina opouští DAB",
+      "url": "https://www.mediar.cz/radio-ukrajina-opousti-dab-vysilat-bude-uz-jen-pres-web/"
+    },
+    {
+      "title": "HlídacíPes: Už rok v Česku vysílá Rádio Ukrajina (20.03.2023)",
+      "url": "https://hlidacipes.org/uz-rok-v-cesku-vysila-radio-ukrajina-puvodne-jsme-mysleli-ze-to-bude-na-par-tydnu/"
+    },
+    {
+      "title": "RadioProfesionál: Rádio Ukrajina ukončilo vysílání",
+      "url": "https://www.radioprofesional.cz/radio-ukrajina-ukoncilo-vysilani/"
+    },
+    {
+      "title": "ПроМедіа: Які українські медіа з'явилися за кордоном після 2022 року",
+      "url": "https://news.promedia.report/article/yaki-ukrainski-media-ziavylysia-za-kordonom-pislia-2022-roku"
+    }
+  ],
+  "updated": "2026-12-21"
+}

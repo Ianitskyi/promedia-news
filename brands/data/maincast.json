@@ -1,0 +1,73 @@
+{
+  "slug": "maincast",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Maincast",
+    "en": "Maincast"
+  },
+  "sort": {
+    "uk": "Maincast",
+    "en": "Maincast"
+  },
+  "aliases": [
+    "Maincast Sport"
+  ],
+  "match": [
+    "Maincast"
+  ],
+  "type": {
+    "uk": "українська медіакомпанія кіберспортивних і спортивних трансляцій",
+    "en": "Ukrainian esports and sports broadcasting company"
+  },
+  "summary": {
+    "uk": "Українська медіакомпанія, що виробляє й транслює кіберспортивний і спортивний контент: OTT-платформа Maincast.tv, телеканали й канали на Twitch і YouTube.",
+    "en": "Ukrainian media company producing and broadcasting esports and sports content: the Maincast.tv OTT platform, TV channels and Twitch and YouTube channels."
+  },
+  "bio": {
+    "uk": "Maincast — українська студія кіберспортивних трансляцій, яка згодом додала й спортивні; один зі співзасновників — коментатор Віталій Волочай. За даними dev.ua, частка в Maincast (25%) належить Максиму Кріппі, кінцевому бенефіціару кіберспортивної організації NAVI.\n\nУ листопаді 2024 року компанія запустила телеканали Maincast Sport і Maincast та власну спортивну OTT-платформу. З 2027 року Maincast показуватиме в Україні тенісні турніри WTA, які раніше транслювала Setanta Sports."
+  },
+  "facts": [
+    [
+      "Співзасновник",
+      "Віталій Волочай"
+    ],
+    [
+      "Телеканали",
+      "Maincast Sport, Maincast (з 2024)"
+    ]
+  ],
+  "website": "https://maincast.tv",
+  "sources": [
+    {
+      "title": "Forbes Україна: Maincast запускає два канали для OTT-платформ і кабельних операторів",
+      "url": "https://forbes.ua/news/kibersportivna-kompaniya-maincast-maksima-krippi-zapuskae-dva-kanali-dlya-ott-platform-ta-kabelnikh-operatoriv-13112024-24784"
+    },
+    {
+      "title": "Forbes Україна: кіберспортивний транслятор Maincast став монополістом за воєнний рік",
+      "url": "https://forbes.ua/innovations/kibersportivniy-translyator-maincast-stav-monopolistom-za-voenniy-rik-yak-yomu-dopomig-telemarafon-i-maks-krippa-27032023-12630"
+    },
+    {
+      "title": "dev.ua: V1lat розповів про бізнес-відносини з власником NAVI",
+      "url": "https://dev.ua/news/maks-krippa-ne-dosyt-publichna-liudyna-i-mene-tse-dyvuie-v1lat-rozpoviv-pro-biznes-vidnosyny-z-vlasnykom-navi"
+    },
+    {
+      "title": "Межа: OTOY став амбасадором трансляцій NBA на Maincast Sport",
+      "url": "https://mezha.ua/partner-news/otoy-stav-ambasadorom-translyaciy-nba-na-maincast-sport-310289/"
+    },
+    {
+      "title": "SportBusiness: WTA finds new home in Ukraine with Maincast",
+      "url": "https://www.sportbusiness.com/news/wta-finds-new-home-in-ukraine-with-maincast/"
+    },
+    {
+      "title": "Setanta Sports іде з України, її трансляції перейдуть до Київстар ТБ",
+      "url": "https://news.promedia.report/article/setanta-sports-prypyniaie-movlennia-v-ukraini"
+    }
+  ],
+  "atlas": [
+    "atlas-6c59673767abbf",
+    "atlas-f91d68bdadb396"
+  ],
+  "updated": "2026-12-18"
+}

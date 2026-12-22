@@ -52,9 +52,17 @@
    "url": "https://news.promedia.report/article/10-naikrashchykh-knyzhok-pro-zhurnalistyku"
   }
  ],
- "updated": "2026-12-06",
+ "updated": "2026-12-16",
  "nameEvidence": {
   "url": "https://www.osce.org/files/f/documents/8/9/398039.pdf",
   "quote": "Олена Лептуга, Євгенія Кузнєцова, Анастасія Безверха, Марк Лівін, Дмитро Тужанський, Віктор Пічугін"
+ },
+ "photo": {
+  "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Yevhenia_Kuznietsova_-_IMG_8926.jpg/500px-Yevhenia_Kuznietsova_-_IMG_8926.jpg",
+  "author": "Yevhenia Kuznietsova / Євгенія Кузнєцова",
+  "license": "CC BY-SA 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yevhenia_Kuznietsova_-_IMG_8926.jpg",
+  "sourceName": "Вікісховище"
  }
 }

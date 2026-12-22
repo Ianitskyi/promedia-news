@@ -1,0 +1,8 @@
+@font-face{font-family:M;src:url("file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf");font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#fff;font-family:M;color:#0f1160;position:relative}
+.bar{position:absolute;left:80px;top:70px;width:80px;height:8px;background:#da8a1a}
+h1{position:absolute;left:80px;top:105px;width:930px;font-size:58px;font-weight:700;line-height:1.17}
+.sub{color:#6b6f7e;font-size:30px;line-height:1.4;font-weight:400}
+.foot{position:absolute;left:80px;right:80px;border-top:2px solid #e3e5ea;padding-top:16px;color:#6b6f7e;font-size:21px;line-height:1.4}
+.brand{position:absolute;left:80px;right:80px;bottom:36px;display:flex;justify-content:space-between;font-size:28px;font-weight:700}
+.brand .l{color:#da8a1a}

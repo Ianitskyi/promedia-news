@@ -1,0 +1,50 @@
+{
+  "slug": "anp",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "agency",
+  "name": {
+    "uk": "ANP",
+    "en": "ANP"
+  },
+  "sort": {
+    "uk": "ANP",
+    "en": "ANP"
+  },
+  "type": {
+    "uk": "нідерландська інформаційна агенція",
+    "en": "Dutch news agency"
+  },
+  "summary": {
+    "uk": "Найбільша інформаційна агенція Нідерландів, заснована 1934 року.",
+    "en": "The largest news agency in the Netherlands, founded in 1934."
+  },
+  "bio": {
+    "uk": "ANP (Algemeen Nederlands Persbureau) — найбільша інформаційна агенція Нідерландів. Заснована 11 грудня 1934 року, штаб-квартира — у Гаазі. 2021 року агенцію в Talpa Network купив підприємець Кріс Омен."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1934"
+    ],
+    [
+      "Штаб-квартира",
+      "Гаага"
+    ]
+  ],
+  "website": "https://www.anp.nl",
+  "wiki": [
+    "en:Algemeen Nederlands Persbureau",
+    "nl:Algemeen Nederlands Persbureau"
+  ],
+  "sources": [
+    {
+      "title": "Вікіпедія: Algemeen Nederlands Persbureau",
+      "url": "https://en.wikipedia.org/wiki/Algemeen_Nederlands_Persbureau"
+    }
+  ],
+  "updated": "2026-12-17",
+  "aliases": [
+    "Algemeen Nederlands Persbureau"
+  ]
+}

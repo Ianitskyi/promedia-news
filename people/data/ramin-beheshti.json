@@ -1,0 +1,47 @@
+{
+  "slug": "ramin-beheshti",
+  "group": "intl",
+  "kind": "manager",
+  "name": {
+    "uk": "Рамін Бехешті",
+    "en": "Ramin Beheshti"
+  },
+  "sort": {
+    "uk": "Бехешті Рамін",
+    "en": "Beheshti Ramin"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "гендиректор медіакомпанії Caliber (раніше The News Movement)",
+    "en": "chief executive of the media company Caliber (formerly The News Movement)"
+  },
+  "summary": {
+    "uk": "Рамін Бехешті — гендиректор медіакомпанії Caliber (раніше The News Movement).",
+    "en": "Ramin Beheshti is chief executive of the media company Caliber (formerly The News Movement)."
+  },
+  "bio": {
+    "uk": "Рамін Бехешті — гендиректор медіакомпанії Caliber (раніше The News Movement).\n\nУ грудні 2026 року він розповів Press Gazette, що компанія запустила платформу SaySo, на якій креатори заробляють на своєму контенті, і посилюватиме ставку на креаторів у 2027 році.",
+    "en": "Ramin Beheshti is chief executive of the media company Caliber (formerly The News Movement).\n\nIn December 2026 he told Press Gazette that the company had launched SaySo, a platform where creators earn money from their content, and would step up its bet on creators in 2027."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "Caliber"
+    ],
+    [
+      "Сфера",
+      "медіабізнес, креатори"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Press Gazette: Video, creators, AI and quality: UK and US media leaders share plans for 2027",
+      "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://pressgazette.co.uk/news-leaders/news-industry-trends-2027/",
+    "quote": "Ramin Beheshti, CEO of Caliber"
+  },
+  "updated": "2026-12-22"
+}

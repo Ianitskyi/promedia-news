@@ -46,5 +46,17 @@
       "url": "https://news.promedia.report/article/khto-sterezhe-storozhiv-skandaly-v-mizhnarodnykh-mediinykh-orhanizatsiiakh"
     }
   ],
-  "updated": "2026-12-01"
+  "nameEvidence": {
+    "url": "https://www.derstandard.at/consent/tcf/story/3000000234507/vorwuerfe-von-ex-vorstand-gegen-reporter-ohne-grenzen-praesident-fritz-hausjell",
+    "quote": "Vorwürfe von Ex-Vorstand gegen Reporter-ohne-Grenzen-Präsident Fritz Hausjell - Medien - derStandard.at › Etat"
+  },
+  "updated": "2026-12-16",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ao._Univ.Prof._Fritz_Hausjell.jpg",
+    "author": "Emil Goldberg",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ao._Univ.Prof._Fritz_Hausjell.jpg",
+    "sourceName": "Вікісховище"
+  }
 }

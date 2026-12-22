@@ -1,0 +1,74 @@
+{
+  "slug": "mariia-balytska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Марія Балицька",
+    "en": "Mariia Balytska"
+  },
+  "sort": {
+    "uk": "Балицька Марія",
+    "en": "Balytska Mariia"
+  },
+  "aliases": [
+    "Mariia Balytska"
+  ],
+  "role": {
+    "uk": "аналітикиня «Вокс Україна», проєкт «Індекс реформ»",
+    "en": "Analyst at Vox Ukraine, Reform Index project"
+  },
+  "summary": {
+    "uk": "Аналітикиня «Вокс Україна», авторка огляду про те, які медійні реформи потрібні Україні для вступу до ЄС.",
+    "en": "Analyst at Vox Ukraine and author of an overview of the media reforms Ukraine needs for EU accession."
+  },
+  "bio": {
+    "uk": "Марія Балицька — аналітикиня проєкту «Індекс реформ» аналітичного центру «Вокс Україна». Пише про реформи, державне управління, економіку та наближення України до ЄС, працює з відкритими даними й переказує наукові статті для широкої аудиторії.\n\nКандидатка економічних наук: дисертацію захистила 2020 року в Київському національному університеті імені Тараса Шевченка. Серед її наукових інтересів — ринок фінансових послуг, цифровізація й фінансова грамотність.\n\nУ грудні 2026 року опублікувала огляд «Реформування медіаринку: що потрібно виконати для вступу до ЄС», який передрукувала ProMedia.",
+    "en": "Mariia Balytska is an analyst with the Reform Index project at Vox Ukraine, a Ukrainian analytical centre. She writes about reforms, public administration, the economy and Ukraine's path to the EU, works with open data and adapts academic papers for a general audience.\n\nShe holds a Candidate of Economic Sciences degree, defended in 2020 at Taras Shevchenko National University of Kyiv. Her research interests include the financial services market, digitalisation and financial literacy.\n\nIn December 2026 she published Reforming the Media Market: What Needs to Be Done for EU Accession, an overview republished by ProMedia."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Вокс Україна»"
+    ],
+    [
+      "Проєкт",
+      "«Індекс реформ»"
+    ],
+    [
+      "Науковий ступінь",
+      "кандидатка економічних наук (2020)"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-economy/4063503-migracijni-strasilki-ci-zagrozue-ukraini-napliv-trudovih-migrantiv.html",
+    "quote": "Марія Балицька, аналітикиня «Вокс Україна»"
+  },
+  "sources": [
+    {
+      "title": "Вокс Україна: сторінка авторки",
+      "url": "https://voxukraine.org/authors/mariya-balytska"
+    },
+    {
+      "title": "Вокс Україна: Індекс реформ, команда проєкту",
+      "url": "https://voxukraine.org/indeks-monitoryngu-reform"
+    },
+    {
+      "title": "Укрінформ: Міграційні страшилки: чи загрожує Україні наплив трудових мігрантів? (27.11.2025)",
+      "url": "https://www.ukrinform.ua/rubric-economy/4063503-migracijni-strasilki-ci-zagrozue-ukraini-napliv-trudovih-migrantiv.html"
+    },
+    {
+      "title": "ПроМедіа: Реформування медіаринку: що потрібно виконати для вступу до ЄС (22.12.2026)",
+      "url": "https://news.promedia.report/article/reformuvannia-mediarynku-shcho-potribno-vykonaty-dlia-vstupu-do-yes"
+    }
+  ],
+  "updated": "2026-12-22",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/mariia-balytska-portret.jpg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://voxukraine.org/authors/mariya-balytska",
+    "sourceName": "«Вокс Україна»"
+  }
+}

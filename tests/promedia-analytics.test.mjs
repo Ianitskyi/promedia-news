@@ -77,6 +77,8 @@ test('site_section is derived from the host', () => {
 
 test('content_language follows the path prefix, then <html lang>', () => {
   assert.equal(pure.contentLanguage('/en/article/x', 'uk'), 'en');
+  for (const l of ['pl', 'fr', 'ja']) assert.equal(pure.contentLanguage('/' + l + '/article/x', l), l);
+  assert.equal(pure.contentLanguage('/', 'ja'), 'ja');
   assert.equal(pure.contentLanguage('/crh/', 'uk'), 'crh');
   assert.equal(pure.contentLanguage('/research/report-crh.html', 'crh'), 'crh');
   assert.equal(pure.contentLanguage('/', 'en-GB'), 'en');

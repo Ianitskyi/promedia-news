@@ -1,0 +1,51 @@
+{
+  "slug": "futurism",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Futurism",
+    "en": "Futurism"
+  },
+  "sort": {
+    "uk": "Futurism",
+    "en": "Futurism"
+  },
+  "type": {
+    "uk": "американський сайт новин науки й технологій",
+    "en": "US science and technology news website"
+  },
+  "summary": {
+    "uk": "Сайт про технології й науку з Нью-Йорка, заснований 2017 року; належить Recurrent Ventures.",
+    "en": "New York-based science and technology site founded in 2017, owned by Recurrent Ventures."
+  },
+  "bio": {
+    "uk": "Futurism — американський сайт новин про науку й технології зі штаб-квартирою в Нью-Йорку. За даними Вікіпедії, його 2017 року заснували Алекс Клокус і Джордан Леджуан; 2019 року сайт купив Singularity University, а 2021-го — Recurrent Ventures, яку сам сайт називає материнською компанією. Пише про ШІ, космос, транспорт і здоров'я; заробляє на рекламі й партнерських посиланнях.",
+    "en": "Futurism is a New York-based science and technology news site. According to Wikipedia, it was founded in 2017 by Alex Klokus and Jordan Lejuwaan, acquired by Singularity University in 2019 and by Recurrent Ventures in 2021, which the site names as its parent company. It covers AI, space, transport and health and is funded by advertising and affiliate links."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2017"
+    ],
+    [
+      "Власник",
+      "Recurrent Ventures"
+    ]
+  ],
+  "website": "https://futurism.com",
+  "wiki": [
+    "en:Futurism (website)"
+  ],
+  "sources": [
+    {
+      "title": "Futurism: About",
+      "url": "https://futurism.com/about"
+    },
+    {
+      "title": "Wikipedia: Futurism",
+      "url": "https://en.wikipedia.org/wiki/Futurism_(website)"
+    }
+  ],
+  "updated": "2026-12-19"
+}

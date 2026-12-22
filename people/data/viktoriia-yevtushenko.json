@@ -1,0 +1,64 @@
+{
+  "slug": "viktoriia-yevtushenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Вікторія Євтушенко",
+    "en": "Viktoriia Yevtushenko"
+  },
+  "sort": {
+    "uk": "Євтушенко Вікторія",
+    "en": "Yevtushenko Viktoriia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "менеджерка спільноти «Друзі Кордону» в «Кордон.Медіа»",
+    "en": "Community manager of Friends of Kordon at Kordon.Media"
+  },
+  "summary": {
+    "uk": "Менеджерка спільноти «Друзі Кордону» сумського медіа «Кордон.Медіа», журналістка й редакторка з понад 10-річним досвідом.",
+    "en": "Community manager of Friends of Kordon at Kordon.Media, an outlet covering the Sumy region; a journalist and editor with more than 10 years of experience."
+  },
+  "bio": {
+    "uk": "Вікторія Євтушенко — менеджерка спільноти «Друзі Кордону» в «Кордон.Медіа», незалежному медіа про Сумщину. Понад 10 років працювала в медіа як журналістка та редакторка: очолювала редакції Kurkul.com та «Цукр», писала для Reporters, «ШоТам», nauka.ua, «Трибуни.Суми» та інших медіа.\n\nУ грудні 2026 року в інтерв'ю ПроМедіа пані Вікторія розповіла, як «Кордон.Медіа» розбудовує спільноту читачів у прифронтовому місті: у спільноті 111 учасників, через обстріли редакція переходить переважно на онлайн-зустрічі, а одним із головних викликів вона назвала обмеження платформи Monobase, через яку спільнота приймає внески."
+  },
+  "facts": [
+    [
+      "Організація",
+      "«Кордон.Медіа»"
+    ],
+    [
+      "Посада",
+      "менеджерка спільноти «Друзі Кордону»"
+    ],
+    [
+      "Місто",
+      "Суми"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Євтушенко",
+      "Yevtushenko"
+    ],
+    "url": "https://news.promedia.report/img/news/yevtushenko-square-1x1.jpg",
+    "caption": {
+      "uk": "Фото: «Кордон.Медіа».",
+      "en": "Photo: Kordon.Media."
+    },
+    "article": "koly-oflain-zustrichi-staiut-rozkishshiu-yak-kordon-media-rozbudovuie-spilnotu"
+  },
+  "sources": [
+    {
+      "title": "ПроМедіа: Коли офлайн-зустрічі стають розкішшю: як «Кордон.Медіа» розбудовує спільноту у прифронтовому місті (19.12.2026)",
+      "url": "https://news.promedia.report/article/koly-oflain-zustrichi-staiut-rozkishshiu-yak-kordon-media-rozbudovuie-spilnotu"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://news.promedia.report/article/koly-oflain-zustrichi-staiut-rozkishshiu-yak-kordon-media-rozbudovuie-spilnotu",
+    "quote": "Вікторія Євтушенко — менеджерка спільноти «Друзі Кордону» в «Кордон.Медіа», незалежному медіа про Сумщину."
+  },
+  "updated": "2026-12-19"
+}

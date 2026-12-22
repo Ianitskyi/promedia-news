@@ -1,0 +1,62 @@
+{
+  "slug": "yak-shvydko-vlada-reahuie-na-zhurnalistski-rozsliduvannia",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Фактчек окремим агентом Claude на прохання Андрія Яніцького («прогані через 2 перевірки», 16.12.2026 22:22); ChatGPT не запускали",
+  "reviewedAt": "2026-12-16T21:43:07.288Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Незалежний фактчек окремим агентом Claude (16.12.2026, версія 1 чернетки). Цифри й 12 рядків таблиці збігаються з першоджерелом; виявлено неточності, які виправлено у версії 2: кейс «Схем» (додано, що PST закрила розслідування щодо Kongsberg Automotive 12.10.2026), «65 округів» → судові округи, де закрилося 65 газет, атрибуція колонки CJR (лише Грінвуд), три твердження, яких автор не робив.",
+    "factCheck": [
+      {
+        "status": "confirmed",
+        "claim": "12 кейсів, лаги від 2 год 35 хв до 802 днів, теми 7/3/1/1",
+        "evidence": "PDF статті, табл. 1",
+        "sourceUrl": "https://obraz.sumdu.edu.ua/index.php/journal/article/download/260/266",
+        "fix": ""
+      },
+      {
+        "status": "wrong",
+        "claim": "«Схеми»: постачання зупинили в Норвегії",
+        "evidence": "Kongsberg Automotive розірвала співпрацю з Hidirusta Otomotiv; PST закрила розслідування 12.10.2026 без встановлення злочину",
+        "sourceUrl": "https://www.automotiveworld.com/news/kongsberg-automotive-cleared-in-russia-sanctions-inquiry/",
+        "fix": "Описати розірвання співпраці й закриття розслідування"
+      },
+      {
+        "status": "doubtful",
+        "claim": "Грінвуд і Мезерлі вивчили 65 округів",
+        "evidence": "Порівнювали федеральні судові округи, де закрилися 65 газет",
+        "sourceUrl": "https://www.cjr.org/analysis/local-newspapers-corruption.php",
+        "fix": "Переформулювати"
+      },
+      {
+        "status": "confirmed",
+        "claim": "Panama Papers: 88 юрисдикцій, 45/34/18/8/17%",
+        "evidence": "Звіт Інституту Reuters",
+        "sourceUrl": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/archive/publications/2019/gauging-global-impacts-panama-papers-three-years-later/index.html",
+        "fix": ""
+      },
+      {
+        "status": "confirmed",
+        "claim": "Гамільтон: понад 100 доларів користі на 1 долар",
+        "evidence": "Інтерв'ю American Press Institute",
+        "sourceUrl": "https://americanpressinstitute.org/investigative-journalism-james-t-hamilton/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Презумпція невинуватості",
+        "fragment": "таблиця кейсів",
+        "fix": "Звинувачення без вироків подати як твердження журналістів"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}

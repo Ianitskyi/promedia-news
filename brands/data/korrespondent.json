@@ -42,5 +42,8 @@
       "url": "https://korrespondent.net"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-96fb6f70bf9886"
+  ],
+  "updated": "2026-12-18"
 }

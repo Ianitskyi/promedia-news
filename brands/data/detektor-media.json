@@ -52,5 +52,8 @@
       "url": "https://detector.media"
     }
   ],
-  "updated": "2026-11-25"
+  "atlas": [
+    "atlas-72c620f5caa93b"
+  ],
+  "updated": "2026-12-18"
 }

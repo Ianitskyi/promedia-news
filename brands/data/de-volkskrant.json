@@ -1,0 +1,55 @@
+{
+  "slug": "de-volkskrant",
+  "group": "intl",
+  "country": "Нідерланди",
+  "kind": "newspaper",
+  "name": {
+    "uk": "de Volkskrant",
+    "en": "de Volkskrant"
+  },
+  "sort": {
+    "uk": "Volkskrant",
+    "en": "Volkskrant"
+  },
+  "type": {
+    "uk": "нідерландська щоденна газета",
+    "en": "Dutch daily newspaper"
+  },
+  "summary": {
+    "uk": "Нідерландська щоденна ранкова газета, заснована 1919 року.",
+    "en": "Dutch daily morning newspaper founded in 1919."
+  },
+  "bio": {
+    "uk": "de Volkskrant — нідерландська щоденна ранкова газета, яка виходить з 1919 року. 2025 року вона мала понад 320 тисяч активних передплат і була третьою за величиною газетою країни. У грудні 2026 року Міністерство оборони Нідерландів подало до суду, щоб газета змінила розслідування про роль нідерландських спецслужб у війні Росії проти України; сторони дійшли компромісу, і розслідування вийшло 15 грудня."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1919"
+    ]
+  ],
+  "website": "https://www.volkskrant.nl",
+  "wiki": [
+    "en:De Volkskrant",
+    "nl:de Volkskrant"
+  ],
+  "sources": [
+    {
+      "title": "Вікіпедія: De Volkskrant",
+      "url": "https://en.wikipedia.org/wiki/De_Volkskrant"
+    },
+    {
+      "title": "NOS: Defensie wil met kort geding Volkskrant-artikel over inlichtingendiensten tegenhouden",
+      "url": "https://nos.nl/artikel/2643235-defensie-wil-met-kort-geding-volkskrant-artikel-over-inlichtingendiensten-tegenhouden"
+    },
+    {
+      "title": "ANP / nieuws.nl: Volkskrant publiceert verhaal over diensten na compromis Defensie",
+      "url": "https://nieuws.nl/algemeen/volkskrant-publiceert-verhaal-over-diensten-na-compromis-defensie"
+    }
+  ],
+  "updated": "2026-12-17",
+  "aliases": [
+    "Volkskrant",
+    "De Volkskrant"
+  ]
+}

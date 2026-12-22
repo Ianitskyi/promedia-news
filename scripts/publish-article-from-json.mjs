@@ -19,7 +19,11 @@ import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
+import {editCardStyleSql} from '../src/lib/leadStory.js';
+import {englishGate, englishReport} from './lib/englishGate.mjs';
+import {proofErrors} from './lib/proofGates.mjs';
 import {reviewsNeeded} from './lib/review-gate.mjs';
+import {GAP_MIN, nextSlot, kyivIso} from './schedule-check.mjs';
 
 // Досьє з розділу «Люди»: для тегів-людей (картка «Люди в матеріалі», див. src/lib/personTags.js).
 const PEOPLE_DIR = join(process.cwd(), 'people', 'data');
@@ -91,7 +95,9 @@ INSERT INTO upload_tokens (token_hash, expires_at) VALUES (${q(hash)}, ${q(expir
 }
 const stripHtml = html => String(html || '').replace(/<[^>]+>/g, ' ').replace(/&amp;/g, '&').replace(/&quot;/g, '"').replace(/&#039;/g, "'").replace(/\s+/g, ' ').trim();
 
-async function commonsInfo(file, width) {
+// fallbackAuthor — лише для файлів без автора на Вікісховищі (старі анонімні фото в суспільному надбанні):
+// "author" у bodyCommons / cover, рядок або {uk, en, crh}. Ліцензію однаково перевіряємо (15.12.2026).
+async function commonsInfo(file, width, fallbackAuthor) {
   const url = 'https://commons.wikimedia.org/w/api.php?' + new URLSearchParams({
     action: 'query', format: 'json', prop: 'imageinfo', titles: 'File:' + file,
     iiprop: 'url|extmetadata|mime', iiurlwidth: String(width || 1600)
@@ -102,11 +108,16 @@ async function commonsInfo(file, width) {
   const info = page?.imageinfo?.[0];
   if (!info) throw Error('Commons file not found: ' + file);
   const meta = info.extmetadata || {};
-  const author = stripHtml(meta.Artist?.value);
   const licence = stripHtml(meta.LicenseShortName?.value);
   const licenceUrl = stripHtml(meta.LicenseUrl?.value);
+  let author = stripHtml(meta.Artist?.value);
+  if (!author && fallbackAuthor && /^Public domain/i.test(licence)) author = fallbackAuthor;
   if (!author) throw Error('Commons file has no author: ' + file);
-  if (!/^(CC BY|CC0|Public domain)/i.test(licence) || /NC|ND/.test(licence)) {
+  // KOGL Type 1 (Корея, лише зазначення джерела, як CC BY) — дозволено з 16.12.2026: скрипт відхиляв
+  // фото з KTV-новини, і його доводилося завантажувати копією вручну (03.12.2026).
+  // Free Art License (FAL, копілефт з обов'язковим зазначенням автора, як CC BY-SA) — дозволено з 20.12.2026
+  // явною командою Андрія Яніцького (08:35): через FAL втрачали багато фото (напр., берлінські портрети A.Savin).
+  if (!/^(CC BY|CC0|Public domain|KOGL Type 1\b|FAL\b|Free Art Licen[cs]e)/i.test(licence) || /NC|ND/.test(licence)) {
     throw Error(`Licence "${licence}" is not allowed for ${file}`);
   }
   return {author, licence, licenceUrl, thumb: info.thumburl || info.url, mime: info.mime, page: info.descriptionurl};
@@ -149,7 +160,7 @@ async function resolveBodyRemote(a) {
       // Одне фото не повинно зупиняти публікацію всіх новин: прибираємо його разом із підписом.
       console.log(`::warning::Body photo ${key} (${spec.url}) skipped: ${e.message}`);
     }
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
       if (!a[k]) continue;
       a[k] = url
         ? a[k].split(`⟦REMOTE:${key}⟧`).join(url)
@@ -168,8 +179,8 @@ async function resolveBodyCommons(a) {
   if (!map || typeof map !== 'object') return;
   for (const [key, spec] of Object.entries(map)) {
     if (!/^[a-z0-9-]+$/.test(key) || !spec?.file) throw Error('Bad bodyCommons entry: ' + key);
-    const credit = await commonsInfo(spec.file, spec.width || 1600);
-    console.log(`Body photo ${key}: ${credit.page} — ${credit.author}, ${credit.licence}`);
+    const credit = await commonsInfo(spec.file, spec.width || 1600, spec.author);
+    console.log(`Body photo ${key}: ${credit.page} — ${typeof credit.author === "object" ? JSON.stringify(credit.author) : credit.author}, ${credit.licence}`);
     let url = null;
     try {
       const img = await fetch(credit.thumb, {headers: {'User-Agent': UA}});
@@ -186,10 +197,13 @@ async function resolveBodyCommons(a) {
     // Дужки в адресі ламають Markdown-картинку ![…](…) — кодуємо їх.
     url = String(url).replace(/\(/g, '%28').replace(/\)/g, '%29');
     const lic = credit.licenceUrl ? `[${credit.licence}](${credit.licenceUrl})` : credit.licence;
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
       if (!a[k]) continue;
       a[k] = a[k].split(`⟦COMMONS:${key}⟧`).join(url);
-      for (const t of ['АВТОР', 'AUTHOR', 'MÜELLİF']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(credit.author);
+      const who = typeof credit.author === 'object'
+        ? (credit.author[{bodyMd: 'uk', bodyMdEn: 'en', bodyMdCrh: 'crh', bodyMdDe: 'de', bodyMdPl: 'pl', bodyMdFr: 'fr', bodyMdJa: 'ja'}[k]] || credit.author.en || credit.author.uk)
+        : credit.author;
+      for (const t of ['АВТОР', 'AUTHOR', 'MÜELLİF']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(who);
       for (const t of ['ЛІЦЕНЗІЯ', 'LICENCE', 'LİTSENZİYA']) a[k] = a[k].split(`⟦${t}:${key}⟧`).join(lic);
     }
   }
@@ -208,6 +222,15 @@ function fillCaption(cover, credit) {
 
 // Метадані обкладинки для cover_crop_data: alt, підпис і, за потреби, точки фокусу кадру
 // (cover.focus = {mobile, desktop, feed, social}, кожна {x, y} у відсотках) — ті самі, що виставляє адмінка.
+// Англійська обкладинка (22.12.2026, картка BRIEF): cover.urlEn (+ cover.altEn) показується в усіх версіях,
+// крім української. Для вже опублікованої новини — з "coverEnRevision" = "revision"; українська не змінюється.
+function englishCoverSql(a) {
+  if (!a.cover?.urlEn) return '';
+  if (!/^\/img\/[a-z0-9/_-]+\.(jpe?g|png|webp)$/i.test(a.cover.urlEn)) throw Error('cover.urlEn must be a same-site /img/ path: ' + a.slug);
+  if (!existsSync(join('public', a.cover.urlEn))) throw Error(`cover.urlEn file not found: public${a.cover.urlEn}`);
+  const meta = q(JSON.stringify({alt: a.cover.altEn || a.cover.alt || '', ...(a.cover.caption ? {caption: a.cover.caption} : {})}));
+  return ['en', 'crh'].map(l => `cover_image_url_${l} = ${q(a.cover.urlEn)}, cover_crop_data_${l} = ${meta}`).join(', ');
+}
 function coverMeta(a) {
   const c = a.cover || {};
   const meta = {};
@@ -241,7 +264,7 @@ function coverMeta(a) {
 // Long articles in four languages exceed D1's per-statement limit (SQLITE_TOOBIG, 26.11.2026):
 // the INSERT carries only the Ukrainian body, and each translation is written by its own UPDATE.
 function bodyUpdates(a) {
-  return [['body_md_en', a.bodyMdEn], ['body_md_crh', a.bodyMdCrh], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : null], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : null], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : null]]
+  return [['body_md_en', a.bodyMdEn], ['body_md_crh', a.bodyMdCrh], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : null], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : null], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : null], ['body_md_ja', a.titleJa ? (a.bodyMdJa || '') : null]]
     .filter(([, v]) => v)
     .map(([col, v]) => `UPDATE articles SET ${col} = ${q(v)} WHERE slug = ${q(a.slug)};`).join('\n  ');
 }
@@ -253,7 +276,7 @@ function hasCompleteTranslation(title, body) {
 }
 
 function revisionBodyUpdates(a, marker) {
-  return [['body_md_en', hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? a.bodyMdEn : undefined], ['body_md_crh', hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? a.bodyMdCrh : undefined], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : undefined], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : undefined], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : undefined]]
+  return [['body_md_en', hasCompleteTranslation(a.titleEn, a.bodyMdEn) ? a.bodyMdEn : undefined], ['body_md_crh', hasCompleteTranslation(a.titleCrh, a.bodyMdCrh) ? a.bodyMdCrh : undefined], ['body_md_de', a.titleDe ? (a.bodyMdDe || '') : undefined], ['body_md_pl', a.titlePl ? (a.bodyMdPl || '') : undefined], ['body_md_fr', a.titleFr ? (a.bodyMdFr || '') : undefined], ['body_md_ja', a.titleJa ? (a.bodyMdJa || '') : undefined]]
     .filter(([, v]) => v !== undefined)
     .map(([col, v]) => `UPDATE articles SET ${col} = ${q(v)} WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});`).join('\n    ');
 }
@@ -331,6 +354,43 @@ let APPROVAL_EXEMPT = new Set();
 try { APPROVAL_EXEMPT = new Set(JSON.parse(readFileSync(join(process.cwd(), 'approvals', 'legacy-exempt.json'), 'utf8')).files); } catch {}
 d1('CREATE TABLE IF NOT EXISTS editorial_data_fixes (name TEXT PRIMARY KEY)');
 const APPLIED_REVISIONS = new Set(d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_revision:%'").map(r => r.name));
+// Правки без нової ревізії (17.12.2026, рішення Андрія Яніцького): стаття, що вже є в D1 (у розкладі чи
+// опублікована), бере зміни з файлу лише з новою "revision". Щоб правка не пропадала мовчки, запам'ятовуємо
+// відбиток файлу (заголовок, лід, текст, обкладинка з підписом), з яким його востаннє застосували, і кричимо,
+// якщо файл змінився, а ревізія та сама (випадок: «Професія без блиску» вийшла 17.12 зі старим текстом і фото).
+const SRC_MARKS = new Map();
+for (const {name} of d1("SELECT name FROM editorial_data_fixes WHERE name LIKE 'article_src:%'")) {
+  const [, slug, hash] = name.split(':');
+  if (!SRC_MARKS.has(slug)) SRC_MARKS.set(slug, new Set());
+  SRC_MARKS.get(slug).add(hash);
+}
+const srcBaseline = [];
+// Зайняті вікна розкладу (18.12.2026): заплановане (scheduled_publications, done = 0) і опубліковане
+// за останні 2 години. Читаємо з D1 один раз за запуск і доповнюємо тим, що поставили в цьому запуску.
+let occupied = null;
+function occupiedTimes() {
+  if (occupied) return occupied;
+  d1(SCHEDULE_TABLE_SQL);
+  const since = Date.now() - 2 * 3600000;
+  occupied = [
+    ...d1('SELECT slug, publish_at AS at FROM scheduled_publications WHERE done = 0'),
+    ...d1("SELECT slug, published_at AS at FROM articles WHERE status = 'published' AND deleted_at IS NULL ORDER BY published_at DESC LIMIT 40"),
+  ].map(r => ({slug: r.slug, t: Date.parse(r.at)})).filter(x => Number.isFinite(x.t) && x.t >= since);
+  return occupied;
+}
+// Перенесення, зроблені скриптом: "schedule_shift|<slug>|<publishAt з JSON>|<фактичний час UTC>".
+const SHIFT_PREFIX = 'schedule_shift|';
+const SHIFTS = new Map();
+for (const {name} of d1(`SELECT name FROM editorial_data_fixes WHERE name LIKE '${SHIFT_PREFIX}%' ORDER BY rowid`)) {
+  const [, slug, orig, to] = name.split('|');
+  SHIFTS.set(`${slug}|${orig}`, to);
+}
+const staleEdits = [];
+async function srcHash(raw) { try { return (await approvalFingerprints(raw)).exact; } catch { return ''; } }
+const markSrc = async (slug, raw) => {
+  const h = await srcHash(raw);
+  if (h) d1(`INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(`article_src:${slug}:${h}`)})`);
+};
 const COMMIT = process.env.GITHUB_SHA || (() => { try { return execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(); } catch { return ''; } })();
 const awaitingApproval = [];
 const previewUrl = (a, f) => `${SITE}/admin/preview/${String(f).replace(/\.json$/, '')}/${COMMIT}`;
@@ -425,6 +485,7 @@ applyRelatedMedia(true);
 for (const f of files) {
   // Помилка в одному матеріалі (03.12.2026: Commons-файл без автора в різдвяній статті) не зупиняє
   // публікацію решти: записуємо її й переходимо до наступного файлу; наприкінці запуск усе одно падає.
+  let pendingShift = null;
   try {
   const a = JSON.parse(readFileSync(join(DIR, f), 'utf8'));
   if (!a.slug || !a.title || !a.bodyMd) throw Error('Missing slug/title/bodyMd in ' + f);
@@ -446,6 +507,21 @@ for (const f of files) {
       const gateError = reviewGate(a, f);
       if (gateError) {
         console.log(`::error::${a.slug}: не опубліковано — ${gateError}.`);
+        gateFailures.push(a.slug);
+        continue;
+      }
+      // Англійська версія обов'язкова до першої публікації (21.12.2026), див. scripts/lib/englishGate.mjs.
+      const noEn = englishGate(raw);
+      if (noEn) {
+        console.log(`::error::${a.slug}: не опубліковано — ${noEn}.`);
+        gateFailures.push(a.slug);
+        continue;
+      }
+      // Самоперевірка з доказом і реєстр джерел інфографіки (16.12.2026) — лише для нових файлів.
+      const proof = proofErrors(raw, f);
+      if (proof.length) {
+        for (const e of proof) console.log(`::error::${a.slug}: ${e}`);
+        console.log(`::error::${a.slug}: не опубліковано — перевірки з доказом (selfCheck / джерела інфографіки).`);
         gateFailures.push(a.slug);
         continue;
       }
@@ -483,6 +559,35 @@ for (const f of files) {
       console.log(`${a.slug}: нічні години (00:00–07:00 за Києвом) — публікацію перенесено на ${scheduledFor}.`);
     }
   }
+  // Пауза між матеріалами (рішення Андрія Яніцького 14.12.2026; замок у скрипті — 18.12.2026).
+  // Випадок 18.12: дві сесії паралельно поставили CPJ і AfD на 11:00, обидві вийшли одночасно.
+  // Нова публікація, ближча ніж за годину до вже запланованої чи опублікованої, переїжджає в найближче
+  // вільне вікно (07:00–23:59). Уже заплановане не зсуваємо: переїжджає той, хто прийшов пізніше.
+  // Виняток — "urgent": true, лише з прямими словами Андрія в "approvedBy.urgentQuote".
+  if (isNew && a.urgent && !String(a.approvedBy?.urgentQuote || '').trim()) {
+    console.log(`::error::${a.slug}: не опубліковано — "urgent": true без "approvedBy.urgentQuote" (прямі слова Андрія Яніцького про негайну публікацію).`);
+    gateFailures.push(a.slug);
+    continue;
+  }
+  if (isNew && !a.urgent) {
+    const when = scheduledFor ? Date.parse(scheduledFor) : Date.now();
+    const busy = occupiedTimes().filter(x => x.slug !== a.slug);
+    const near = busy.find(x => Math.abs(x.t - when) < GAP_MIN * 60000);
+    if (near) {
+      const free = nextSlot(busy, when);
+      if (!free) throw Error(`no free slot after ${new Date(when).toISOString()}`);
+      scheduledFor = new Date(free).toISOString();
+      console.log(`::notice::${a.slug}: ближче ніж за ${GAP_MIN} хв до «${near.slug}» — публікацію перенесено на ${kyivIso(free)}.`);
+    }
+  }
+  if (isNew && scheduledFor && a.publishAt && Date.parse(scheduledFor) !== Date.parse(a.publishAt)) {
+    pendingShift = `${SHIFT_PREFIX}${a.slug}|${a.publishAt}|${scheduledFor}`;
+  }
+  if (!isNew && scheduledFor && a.publishAt) {
+    // Перенесене скриптом (ніч або пауза) не повертаємо на час із JSON на наступних запусках.
+    const shifted = SHIFTS.get(`${a.slug}|${a.publishAt}`);
+    if (shifted) scheduledFor = shifted;
+  }
   if (isNew && APPROVAL_EXEMPT.has(f)) {
     const gateError = reviewGate(a, f);
     if (gateError) {
@@ -515,6 +620,14 @@ for (const f of files) {
     const marker = a.revision ? `article_revision:${a.slug}:${a.revision}` : null;
     if (!marker || APPLIED_REVISIONS.has(marker) || d1(`SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)}`).length) {
       console.log(`Skip ${a.slug}: already exists.`);
+      const h = await srcHash(raw);
+      const seen = SRC_MARKS.get(a.slug);
+      if (h && !seen) srcBaseline.push(`article_src:${a.slug}:${h}`);
+      else if (h && !seen.has(h)) {
+        console.log(`::error::${a.slug}: файл змінено, але "revision" (${a.revision || '—'}) та сама — правки НЕ потрапили на сайт. ` +
+          `Підніміть "revision" (і "coverRevision", якщо змінилася обкладинка; нову обкладинку — файлом у public/img/news/).`);
+        staleEdits.push(a.slug);
+      }
       continue;
     }
     await resolveBodyCommons(a);
@@ -528,7 +641,7 @@ for (const f of files) {
     let newCover = null;
     if (a.cover?.commonsFile) {
       const credit = await commonsInfo(a.cover.commonsFile, a.cover.width);
-      for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) if (a[k]) a[k] = fillCredit(a[k], credit);
+      for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) if (a[k]) a[k] = fillCredit(a[k], credit);
       fillCaption(a.cover, credit);
       if (coverDue) {
         newCover = credit.thumb;
@@ -541,7 +654,7 @@ for (const f of files) {
       newCover = a.cover.url;
       console.log(`New cover for ${a.slug}: ${a.cover.url}`);
     }
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
       if (a[k] && /⟦[^⟧]+⟧/.test(a[k])) throw Error(`Unfilled placeholder in ${k} of ${f}`);
     }
     // Лише новий кадр без заміни фото (04.12.2026, Мона Чалабі: автокадр обрав руку замість обличчя):
@@ -557,6 +670,14 @@ for (const f of files) {
       });
       if (sets.length) focusSql = `json_set(json_remove(CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END, '$.og'), ${sets.join(', ')})`;
     }
+    // Підпис обкладинки без заміни фото (16.12.2026; випадок Імаї 12.12: «Фото: надане Нодзомі Імаї»
+    // не дійшло до картки, бо підпис оновлювався лише разом із новим фото). Кожна ревізія тепер
+    // записує cover.caption у cover_crop_data, якщо в підписі немає незаповнених ⟦…⟧.
+    const captionReady = a.cover?.caption && !/⟦[^⟧]+⟧/.test(JSON.stringify(a.cover.caption));
+    if (!newCover && captionReady) {
+      const base = focusSql || `CASE WHEN json_valid(cover_crop_data) THEN cover_crop_data ELSE '{}' END`;
+      focusSql = `json_set(${base}, '$.caption', json(${q(JSON.stringify(a.cover.caption))}))`;
+    }
     // Editing a published article never moves it to the top: the order follows the first
     // publication date. It becomes the lead story again only when the editor asks for it,
     // by setting "raiseToTop" to the same value as this "revision".
@@ -565,7 +686,8 @@ for (const f of files) {
     // Лише два варіанти: «З фото на першій» (hero) і звичайна картка (auto).
     if (a.cardStyle && !['hero', 'text'].includes(a.cardStyle)) a.cardStyle = 'auto';
     const raise = a.cardStyle === 'hero' && a.raiseToTop === a.revision;
-    const cardStyle = a.cardStyle === 'hero' && !raise ? null : a.cardStyle;
+    // Позначку «головна» з адмінки правка з файлу не знімає (19.12.2026), див. editCardStyleSql.
+    const cardStyleSql = editCardStyleSql(a);
     // Німецька (titleDe/excerptDe/bodyMdDe) і польська (titlePl/excerptPl/bodyMdPl, з 29.11.2026) версії з JSON
     // записуються разом із правкою; той самий час у *_translated_at і updated_at, щоб автопереклад їх не перезаписав.
     // Порожній relatedMediaIds у правці не стирає картки медіа, додані через content/related-media.json
@@ -578,12 +700,14 @@ for (const f of files) {
       ${a.titleDe ? `title_de = ${q(a.titleDe)}, ${a.excerptDe ? `excerpt_de = ${q(a.excerptDe)},` : ''} de_translated_at = ${q(updatedAt)},` : ''}
       ${a.titlePl ? `title_pl = ${q(a.titlePl)}, ${a.excerptPl ? `excerpt_pl = ${q(a.excerptPl)},` : ''} pl_translated_at = ${q(updatedAt)},` : ''}
       ${a.titleFr ? `title_fr = ${q(a.titleFr)}, ${a.excerptFr ? `excerpt_fr = ${q(a.excerptFr)},` : ''} fr_translated_at = ${q(updatedAt)},` : ''}
+      ${a.titleJa ? `title_ja = ${q(a.titleJa)}, ${a.excerptJa ? `excerpt_ja = ${q(a.excerptJa)},` : ''} ja_translated_at = ${q(updatedAt)},` : ''}
       tags = ${q(JSON.stringify(a.tags || []))},
       ${Array.isArray(a.relatedMediaIds) && a.relatedMediaIds.length ? `related_media_ids = ${q(JSON.stringify(a.relatedMediaIds))},` : ''}
       is_important = ${a.isImportant === undefined ? 'is_important' : (a.isImportant ? 1 : 0)},
-      card_style = ${cardStyle ? q(cardStyle) : 'card_style'},
+      card_style = ${cardStyleSql},
       ${newCover ? `cover_image_url = ${q(newCover)}, cover_crop_data = ${q(coverMeta(a))},` : ''}
       ${!newCover && focusSql ? `cover_crop_data = ${focusSql},` : ''}
+      ${a.coverEnRevision && a.coverEnRevision === a.revision && a.cover?.urlEn ? englishCoverSql(a) + ',' : ''}
       updated_at = ${q(updatedAt)}
     WHERE slug = ${q(a.slug)} AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${q(marker)});
     ${revisionBodyUpdates(a, marker)}
@@ -595,6 +719,7 @@ for (const f of files) {
     writeFileSync(sqlFile, sql);
     d1(sqlFile, true);
     markApprovalApplied(a, approvedFp);
+    await markSrc(a.slug, raw);
     console.log(`Updated ${a.slug} to revision ${a.revision}${raise ? ' and raised it to the lead story' : ''}.`);
     continue;
   }
@@ -621,7 +746,7 @@ for (const f of files) {
   } else if (a.cover?.commonsFile) {
     const credit = await commonsInfo(a.cover.commonsFile, a.cover.width);
     console.log(`Cover: ${credit.page} — ${credit.author}, ${credit.licence}`);
-    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) if (a[k]) a[k] = fillCredit(a[k], credit);
+    for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) if (a[k]) a[k] = fillCredit(a[k], credit);
     fillCaption(a.cover, credit);
     const img = await fetch(credit.thumb, {headers: {'User-Agent': UA}});
     if (!img.ok) throw Error('Cover download ' + img.status);
@@ -635,7 +760,7 @@ for (const f of files) {
       coverUrl = credit.thumb;
     }
   }
-  for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr']) {
+  for (const k of ['bodyMd', 'bodyMdEn', 'bodyMdCrh', 'bodyMdDe', 'bodyMdPl', 'bodyMdFr', 'bodyMdJa']) {
     if (a[k] && /⟦[^⟧]+⟧/.test(a[k])) throw Error(`Unfilled placeholder in ${k} of ${f}`);
   }
   if (a.cover?.caption && /⟦[^⟧]+⟧/.test(JSON.stringify(a.cover.caption))) throw Error(`Unfilled placeholder in cover.caption of ${f}`);
@@ -644,15 +769,16 @@ for (const f of files) {
   const now = new Date().toISOString();
   const published = a.publishedAt || (a.publishAt ? new Date(a.publishAt).toISOString() : now);
   // Німецька (з 26.11.2026) і польська (з 29.11.2026) версії: якщо в JSON є titleDe/bodyMdDe чи titlePl/bodyMdPl —
-  // публікуємо їх одразу, без автоперекладу (і без денного ліміту польського архіву).
+  // публікуємо їх одразу, без автоперекладу (і без денного ліміту польського архіву). Так само французька й японська (19.12.2026).
   const sql = `INSERT INTO articles (slug, title, title_en, title_crh, excerpt, excerpt_en, excerpt_crh,
-    body_md, body_md_en, body_md_crh, title_de, excerpt_de, body_md_de, de_translated_at, title_pl, excerpt_pl, body_md_pl, pl_translated_at, title_fr, excerpt_fr, body_md_fr, fr_translated_at, cover_image_url, cover_crop_data, tags, related_media_ids, is_important, card_style, status, author_id,
+    body_md, body_md_en, body_md_crh, title_de, excerpt_de, body_md_de, de_translated_at, title_pl, excerpt_pl, body_md_pl, pl_translated_at, title_fr, excerpt_fr, body_md_fr, fr_translated_at, title_ja, excerpt_ja, body_md_ja, ja_translated_at, cover_image_url, cover_crop_data, tags, related_media_ids, is_important, card_style, status, author_id,
     published_at, created_at, updated_at)
   SELECT ${[a.slug, a.title, a.titleEn, a.titleCrh, a.excerpt || '', a.excerptEn, a.excerptCrh,
-    a.bodyMd, a.bodyMdEn ? '' : a.bodyMdEn, a.bodyMdCrh ? '' : a.bodyMdCrh, a.titleDe || null, a.titleDe ? (a.excerptDe || '') : null, a.titleDe ? '' : null, a.titleDe ? now : null, a.titlePl || null, a.titlePl ? (a.excerptPl || '') : null, a.titlePl ? '' : null, a.titlePl ? now : null, a.titleFr || null, a.titleFr ? (a.excerptFr || '') : null, a.titleFr ? '' : null, a.titleFr ? now : null, coverUrl, coverMeta(a),
+    a.bodyMd, a.bodyMdEn ? '' : a.bodyMdEn, a.bodyMdCrh ? '' : a.bodyMdCrh, a.titleDe || null, a.titleDe ? (a.excerptDe || '') : null, a.titleDe ? '' : null, a.titleDe ? now : null, a.titlePl || null, a.titlePl ? (a.excerptPl || '') : null, a.titlePl ? '' : null, a.titlePl ? now : null, a.titleFr || null, a.titleFr ? (a.excerptFr || '') : null, a.titleFr ? '' : null, a.titleFr ? now : null, a.titleJa || null, a.titleJa ? (a.excerptJa || '') : null, a.titleJa ? '' : null, a.titleJa ? now : null, coverUrl, coverMeta(a),
     JSON.stringify(a.tags || []), JSON.stringify(Array.isArray(a.relatedMediaIds) ? a.relatedMediaIds : [])].map(q).join(', ')}, ${a.isImportant ? 1 : 0}, ${q(a.cardStyle || 'auto')},
     ${scheduledFor ? "'draft'" : "'published'"}, ${Number(author.id)}, ${q(published)}, ${q(now)}, ${q(now)}
   WHERE NOT EXISTS (SELECT 1 FROM articles WHERE slug = ${q(a.slug)});
+  ${a.cover?.urlEn ? `UPDATE articles SET ${englishCoverSql(a)} WHERE slug = ${q(a.slug)};` : ''}
   ${bodyUpdates(a)}
   ${!scheduledFor && a.cardStyle === 'hero' ? `UPDATE articles SET card_style = 'auto' WHERE card_style = 'hero' AND status = 'published' AND slug <> ${q(a.slug)};` : ''}
   ${scheduledFor ? `${SCHEDULE_TABLE_SQL};
@@ -663,6 +789,10 @@ for (const f of files) {
   const row = d1(`SELECT id, status FROM articles WHERE slug = ${q(a.slug)}`)[0];
   if (!row || row.status !== (scheduledFor ? 'draft' : 'published')) throw Error('Insert not verified for ' + a.slug);
   markApprovalApplied(a, approvedFp);
+  await markSrc(a.slug, raw);
+  if (pendingShift) d1(`INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(pendingShift)})`);
+  if (scheduledFor) occupied?.push({slug: a.slug, t: Date.parse(scheduledFor)});
+  else occupied?.push({slug: a.slug, t: Date.now()});
   console.log(scheduledFor
     ? `Scheduled ${a.slug} (id ${row.id}): hidden draft, the site publishes it at ${scheduledFor}.`
     : `Published ${a.slug} (id ${row.id}).`);
@@ -785,10 +915,41 @@ function pinSql(a, marker) {
     UPDATE articles SET pinned_at = ${q(new Date().toISOString())}, pinned_until = ${q(resolved.until)} WHERE slug = ${q(a.slug)}${guard};`;
 }
 
+// Нагадування про матеріали без англійської версії (21.12.2026, scripts/lib/englishGate.mjs).
+{
+  const all = [];
+  for (const f of readdirSync(DIR).filter(f => f.endsWith('.json'))) {
+    try { all.push({file: f, a: JSON.parse(readFileSync(join(DIR, f), 'utf8'))}); } catch {}
+  }
+  const report = englishReport(all);
+  for (const r of report) console.log(`::${r.level}::${r.message}`);
+  const errs = report.filter(r => r.level === 'error');
+  if (errs.length) {
+    const msg = `Без англійської версії: ${errs.map(r => r.slug).join(', ')}`;
+    console.log(`::error::${msg}`);
+    if (process.env.GITHUB_STEP_SUMMARY) {
+      try { writeFileSync(process.env.GITHUB_STEP_SUMMARY, `### ⚠️ ${msg}\n\nДодайте titleEn, excerptEn, bodyMdEn і cover.caption.en та підніміть "revision" (правило 21.12.2026).\n`, {flag: 'a'}); } catch {}
+    }
+    process.exitCode = 1;
+  }
+}
 // Наступний крок workflow (scripts/check-article-pages.mjs) не має вимагати сторінок, які ще не вийшли.
 writeFileSync(join(process.cwd(), '.not-published.json'), JSON.stringify([...awaitingApproval, ...gateFailures]));
 if (awaitingApproval.length) {
   console.log(`::notice::Чекають погодження Андрія (вийдуть автоматично після кнопки «Погодити»): ${awaitingApproval.join(', ')}`);
+}
+if (srcBaseline.length) {
+  const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'src-baseline.sql');
+  writeFileSync(sqlFile, srcBaseline.map(n => `INSERT OR IGNORE INTO editorial_data_fixes (name) VALUES (${q(n)});`).join('\n'));
+  d1(sqlFile, true);
+  console.log(`Відбитки файлів записано для ${srcBaseline.length} матеріалів (перший запуск перевірки правок без ревізії).`);
+}
+if (staleEdits.length) {
+  const msg = `Правки без нової ревізії — НЕ на сайті: ${staleEdits.join(', ')}`;
+  console.log(`::error::${msg}`);
+  if (process.env.GITHUB_STEP_SUMMARY) {
+    try { writeFileSync(process.env.GITHUB_STEP_SUMMARY, `### ⚠️ ${msg}\n\nПідніміть "revision" у цих файлах (рішення Андрія Яніцького, 17.12.2026).\n`, {flag: 'a'}); } catch {}
+  }
 }
 if (gateFailures.length) {
   console.log(`::error::Не пройшли перевірки (незалежна перевірка, лінтер правил або погодження): ${gateFailures.join(', ')}`);

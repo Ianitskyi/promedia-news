@@ -1,0 +1,55 @@
+{
+  "slug": "james-hamilton",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Джеймс Гамільтон",
+    "en": "James Hamilton"
+  },
+  "sort": {
+    "uk": "Гамільтон Джеймс",
+    "en": "Hamilton James"
+  },
+  "role": {
+    "uk": "економіст, дослідник журналістики, Стенфордський університет",
+    "en": "Economist and journalism scholar, Stanford University"
+  },
+  "summary": {
+    "uk": "Економіст, який підрахував, скільки користі суспільству дають журналістські розслідування.",
+    "en": "Economist who estimated the value of investigative journalism to society."
+  },
+  "bio": {
+    "uk": "Джеймс Гамільтон — американський економіст, професор журналістики Стенфордського університету. 2016 року у видавництві Гарвардського університету вийшла його книжка «Детективи демократії» (Democracy's Detectives: The Economics of Investigative Journalism) про економіку журналістських розслідувань. За його підрахунками, кожен долар, вкладений у розслідування, може дати суспільству понад 100 доларів користі.",
+    "en": "James Hamilton is an American economist and professor of journalism at Stanford University. His 2016 book Democracy's Detectives: The Economics of Investigative Journalism (Harvard University Press) examines the economics of investigative reporting. He estimates that each dollar invested in an investigative story can generate over $100 in benefits to society."
+  },
+  "facts": [
+    [
+      "Установа",
+      "Стенфордський університет"
+    ],
+    [
+      "Книжка",
+      "«Детективи демократії» (2016)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "American Press Institute: interview with James T. Hamilton",
+      "url": "https://americanpressinstitute.org/investigative-journalism-james-t-hamilton/"
+    },
+    {
+      "title": "Columbia Journalism Review: Book aims to pin down economic return on investigative reporting, 2017",
+      "url": "https://www.cjr.org/q_and_a/investigative-reporting-value.php"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://americanpressinstitute.org/investigative-journalism-james-t-hamilton/",
+    "quote": "James T. Hamilton writes in his new book"
+  },
+  "updated": "2026-12-16",
+  "aliases": [
+    "James T. Hamilton",
+    "Джеймс Т. Гамільтон"
+  ]
+}

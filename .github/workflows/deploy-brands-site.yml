@@ -38,7 +38,7 @@ jobs:
       - name: Check that the news index matches brands/data
         run: |
           node brands-site/build.mjs --index-only
-          git diff --exit-code src/data/brands-index.js || { echo "::error::src/data/brands-index.js застарів — запустіть node brands-site/build.mjs --index-only"; exit 1; }
+          git diff --exit-code src/data/brands-index.js public/data/support-brands.json || { echo "::error::src/data/brands-index.js або public/data/support-brands.json застарів — запустіть node brands-site/build.mjs --index-only"; exit 1; }
       - name: Run brand tests
         run: node --test tests/brands.test.mjs
       # Нічний архів може ще не знати сьогоднішніх новин — беремо свіжий список із сайту.

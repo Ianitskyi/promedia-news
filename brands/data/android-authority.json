@@ -1,0 +1,40 @@
+{
+  "slug": "android-authority",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Android Authority",
+    "en": "Android Authority"
+  },
+  "sort": {
+    "uk": "Android Authority",
+    "en": "Android Authority"
+  },
+  "type": {
+    "uk": "англомовний сайт про мобільні технології та споживчу електроніку",
+    "en": "English-language site about mobile technology and consumer electronics"
+  },
+  "summary": {
+    "uk": "Технологічний сайт, заснований 2007 року; входить до Authority Media.",
+    "en": "Technology site founded in 2007, part of Authority Media."
+  },
+  "bio": {
+    "uk": "Android Authority — англомовний сайт про технології, заснований 2007 року. Співзасновники — Дерек Скотт (генеральний директор) і Дарсі Лакуві. Сайт входить до компанії Authority Media. Починав як ресурс про мобільні технології, згодом розширився на стримінгові сервіси, побутову техніку й ШІ. За власними даними, має понад 50 мільйонів користувачів на місяць.",
+    "en": "Android Authority is an English-language technology site founded in 2007 by Derek Scott (CEO) and Darcy LaCouvee. It is part of Authority Media. It began covering mobile technology and has expanded to streaming services, home devices and AI. It says it reaches more than 50 million users a month."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2007"
+    ]
+  ],
+  "website": "https://www.androidauthority.com",
+  "sources": [
+    {
+      "title": "Android Authority: About",
+      "url": "https://www.androidauthority.com/about/"
+    }
+  ],
+  "updated": "2026-12-19"
+}

@@ -1,0 +1,65 @@
+{
+  "slug": "roman-zhuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "memorial": true,
+  "life": "1987–2022",
+  "name": {
+    "uk": "Роман Жук",
+    "en": "Roman Zhuk"
+  },
+  "sort": {
+    "uk": "Жук Роман",
+    "en": "Zhuk Roman"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "фотограф, відеограф, екоактивіст, військовий",
+    "en": "Photographer, videographer, environmental activist and soldier"
+  },
+  "summary": {
+    "uk": "Фотограф і відеограф із Мукачева, екоактивіст; пішов добровольцем на фронт і загинув у травні 2022 року на Запоріжжі.",
+    "en": "Photographer and videographer from Mukachevo and environmental activist; volunteered for the army and was killed in Zaporizhzhia region in May 2022."
+  },
+  "bio": {
+    "uk": "Роман Жук народився 13 серпня 1987 року в Мукачеві. Був фотографом і відеографом, екоактивістом, одним із засновників волонтерського проєкту «Чисто.де», який прибирав річки, парки й водойми Закарпаття.\n\nЗ початком повномасштабного вторгнення пішов добровольцем на фронт, служив розвідником артилерійського взводу 128-ї окремої гірсько-штурмової Закарпатської бригади. Загинув 26 травня 2022 року під час артилерійського обстрілу біля Оріхова на Запоріжжі. Нагороджений орденом «За мужність» III ступеня."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "13 серпня 1987 — 26 травня 2022"
+    ],
+    [
+      "Місто",
+      "Мукачево"
+    ],
+    [
+      "Служба",
+      "128-ма окрема гірсько-штурмова бригада"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://suspilne.media/245310-u-mukacevi-poprosalisa-iz-poleglim-voinom-romanom-zukom/",
+    "quote": "Роман Жук — екоактивіст, волонтер, фотограф — загинув на війні, захищаючи Україну."
+  },
+  "sources": [
+    {
+      "title": "Суспільне: у Мукачеві попрощалися з Романом Жуком",
+      "url": "https://suspilne.media/245310-u-mukacevi-poprosalisa-iz-poleglim-voinom-romanom-zukom/"
+    },
+    {
+      "title": "ІМІ: Photographer and videographer Roman Zhuk killed in the war",
+      "url": "https://www.imi.org.ua/en/news/photographer-and-videographer-roman-zhuk-killed-in-the-war-with-russia-i45843"
+    },
+    {
+      "title": "Книга пам'яті: Roman S. Zhuk",
+      "url": "https://memorybook.org.ua/en/soldiers/roman-s-zhuk"
+    },
+    {
+      "title": "Укрінформ: пам'яті загиблого розвідника Романа Жука",
+      "url": "https://www.ukrinform.ua/rubric-ato/3653624-pamati-zagiblogo-rozvidnika-romana-zuka.html"
+    }
+  ],
+  "updated": "2026-12-17"
+}

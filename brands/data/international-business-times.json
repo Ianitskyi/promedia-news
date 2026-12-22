@@ -1,0 +1,48 @@
+{
+  "slug": "international-business-times",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "International Business Times",
+    "en": "International Business Times"
+  },
+  "sort": {
+    "uk": "International Business Times",
+    "en": "International Business Times"
+  },
+  "aliases": [
+    "IBTimes",
+    "IBTimes UK",
+    "IBT"
+  ],
+  "type": {
+    "uk": "американське онлайн-видання про бізнес і новини",
+    "en": "US online business and news publication"
+  },
+  "summary": {
+    "uk": "Онлайн-видання, засноване 2005 року; має кілька національних редакцій, зокрема британську IBTimes UK.",
+    "en": "Online publication launched in 2005 with several national editions, including IBTimes UK."
+  },
+  "bio": {
+    "uk": "International Business Times (IBTimes) — американське онлайн-видання з новинами про бізнес і коментарями. Запущене 2005 року, належить IBT Media; засновники — Етьєн Узак і Джонатан Девіс. За даними Вікіпедії, має редакції для Австралії, Індії, Сінгапуру, Великої Британії й США та міжнародну версію. Штаб-квартира — у Нью-Йорку.",
+    "en": "International Business Times (IBTimes) is a US online publication of business news and commentary, launched in 2005 and owned by IBT Media; it was founded by Etienne Uzac and Johnathan Davis. According to Wikipedia, it has editions for Australia, India, Singapore, the UK and the US, plus an international edition. It is headquartered in New York."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2005"
+    ]
+  ],
+  "website": "https://www.ibtimes.com",
+  "wiki": [
+    "en:International Business Times"
+  ],
+  "sources": [
+    {
+      "title": "Wikipedia: International Business Times",
+      "url": "https://en.wikipedia.org/wiki/International_Business_Times"
+    }
+  ],
+  "updated": "2026-12-19"
+}

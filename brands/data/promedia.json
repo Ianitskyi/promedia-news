@@ -1,0 +1,47 @@
+{
+  "slug": "promedia",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "ProMedia",
+    "en": "ProMedia"
+  },
+  "sort": {
+    "uk": "ProMedia",
+    "en": "ProMedia"
+  },
+  "aliases": [
+    "ПроМедіа"
+  ],
+  "match": [],
+  "type": {
+    "uk": "українська медійна громадська організація",
+    "en": "Ukrainian media NGO"
+  },
+  "summary": {
+    "uk": "Громадська організація «ПроМедіа», яка видає цей сайт і підтримує незалежні медіа.",
+    "en": "Ukrainian NGO ProMedia, publisher of this site, supporting independent media."
+  },
+  "bio": {
+    "uk": "ГО «ПроМедіа» (ProMedia) — українська громадська організація, яка видає сайт ProMedia і підтримує незалежні медіа.\n\nКонсультує редакції, зокрема щодо розвитку спільнот навколо медіа та використання штучного інтелекту в редакційній роботі, і проводить навчання для колективів редакцій."
+  },
+  "website": "https://promedia.report",
+  "sources": [
+    {
+      "title": "Про ProMedia",
+      "url": "https://about.promedia.report/"
+    }
+  ],
+  "support": {
+    "uk": "Консультує редакції, зокрема щодо розвитку спільнот навколо медіа та використання штучного інтелекту в редакційній роботі, і проводить навчання для колективів редакцій.",
+    "en": "Consults newsrooms, including on community building around media and the use of AI in editorial work, and trains newsroom teams.",
+    "url": "https://about.promedia.report/"
+  },
+  "updated": "2026-12-15",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/promedia.svg",
+    "sourceName": "ProMedia",
+    "sourceUrl": "https://promedia.report"
+  }
+}
