@@ -7434,8 +7434,8 @@ export const BRANDS = [
       "en": "Croatian online news outlet"
     },
     "summary": {
-      "uk": "Загребське онлайн-медіа, відоме розслідуваннями; з січня 2027 року випускатиме щоденну газету.",
-      "en": "Zagreb-based online outlet known for investigations; to launch a daily newspaper in January 2027."
+      "uk": "Хорватське онлайн-медіа, відоме розслідуваннями; з січня 2027 року випускатиме щоденну газету.",
+      "en": "Croatian online outlet known for investigations; to launch a daily newspaper in January 2027."
     }
   },
   {
