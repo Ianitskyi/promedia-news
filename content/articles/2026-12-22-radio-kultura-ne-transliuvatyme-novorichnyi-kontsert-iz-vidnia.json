@@ -14,7 +14,9 @@
   "cover": {
     "commonsFile": "Vienna Austria Golden-Hall-of-Musikverein-01.jpg",
     "width": 1600,
-    "alt": "Золота зала Віденського музичного товариства з люстрами й розписаною стелею",
+    "alt": "Золота зала Музікферайну у Відні: орган, порожня сцена з червоними квітами, люстри й розписана стеля",
+    "altEn": "The Golden Hall of the Musikverein in Vienna: the organ, an empty stage with red flowers, chandeliers and a painted ceiling",
+    "altCrh": "Vyanadaki Musikverein binasınıñ Altın zalı: organ, qırmızı çeçeklernen boş sahna, lüstralar ve resimli tavan",
     "caption": {
       "uk": "Золота зала Музікферайну у Відні, 6 січня 2017 року. Фото: CEphoto, Uwe Aranas / [Вікісховище](https://commons.wikimedia.org/wiki/File:Vienna_Austria_Golden-Hall-of-Musikverein-01.jpg), CC BY-SA 3.0.",
       "en": "The Golden Hall of the Musikverein in Vienna, 6 January 2017. Photo: CEphoto, Uwe Aranas / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Vienna_Austria_Golden-Hall-of-Musikverein-01.jpg), CC BY-SA 3.0.",
@@ -27,7 +29,7 @@
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "auto",
-  "revision": "2026-12-22-v1",
+  "revision": "2026-12-22-v2-alt",
   "selfCheck": [
     {
       "lesson": "fact-sources",

@@ -235,6 +235,9 @@ function coverMeta(a) {
   const c = a.cover || {};
   const meta = {};
   if (c.alt) meta.alt = c.alt;
+  // Опис обкладинки іншими мовами: cover.altEn, cover.altCrh (показує articleCoverAlt у src/lib/render.js).
+  const altByLang = Object.fromEntries([['en', c.altEn], ['crh', c.altCrh]].filter(([, v]) => v));
+  if (Object.keys(altByLang).length) meta.altByLang = altByLang;
   if (c.caption) meta.caption = c.caption;
   // «Живе» фото й відео-обкладинка (src/lib/liveMedia.js): cover.motion = "zoom+glint", cover.video = "/img/news/x.mp4".
   if (c.motion) {

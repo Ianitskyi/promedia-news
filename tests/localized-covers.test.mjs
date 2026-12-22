@@ -5,7 +5,7 @@ import {DatabaseSync} from 'node:sqlite';
 import {runInNewContext} from 'node:vm';
 const read=p=>readFileSync(new URL('../'+p,import.meta.url),'utf8');
 const renderSource=read('src/lib/render.js').replace(/^import .*?;\s*/gm,'').replace(/export /g,'');
-const covers=new Function(renderSource+';return {articleCover,articleCoverMetadata,articleFocalStyle};')();
+const covers=new Function(renderSource+';return {articleCover,articleCoverMetadata,articleFocalStyle,articleCoverAlt};')();
 test('Each language selects its own image and crop; missing translations fall back to Ukrainian',()=>{
  const a={cover_image_url:'/uk.png',cover_image_url_en:'/en.png',cover_image_url_crh:'/crh.png',cover_crop_data:'{"alt":"UK","desktop":{"x":11,"y":22}}',cover_crop_data_en:'{"alt":"EN","desktop":{"x":33,"y":44}}',cover_crop_data_crh:'{"alt":"QT","fit":"contain","desktop":{"x":55,"y":66}}'};
  for(const [lang,path,alt] of [['uk','/uk.png','UK'],['en','/en.png','EN'],['crh','/crh.png','QT']]){
@@ -18,6 +18,16 @@ test('English cover is used for every non-Ukrainian language',()=>{
  const a={cover_image_url:'/uk.png',cover_image_url_en:'/en.png',cover_image_url_crh:'/en.png',cover_crop_data:'{"alt":"UK"}',cover_crop_data_en:'{"alt":"EN"}',cover_crop_data_crh:'{"alt":"EN"}'};
  assert.equal(covers.articleCover(a,'uk'),'/uk.png');
  for(const lang of ['en','crh','de','pl','fr','ja']){assert.equal(covers.articleCover(a,lang),'/en.png',lang);assert.equal(covers.articleCoverMetadata(a,lang).alt,'EN',lang);}
+});
+test('Cover alt is in the page language; a Ukrainian alt never appears in other versions',()=>{
+ const alt=(meta,lang,extra={})=>covers.articleCoverAlt({cover_image_url:'/uk.png',cover_crop_data:JSON.stringify(meta),...extra},lang,'Title');
+ const m={alt:'Золота зала',altByLang:{en:'Golden Hall',crh:'Altın zal'}};
+ assert.equal(alt(m,'uk'),'Золота зала');assert.equal(alt(m,'en'),'Golden Hall');assert.equal(alt(m,'crh'),'Altın zal');
+ for(const lang of ['de','pl','fr','ja'])assert.equal(alt(m,lang),'Title',lang);
+ assert.equal(alt({alt:'Золота зала'},'en'),'Title');
+ assert.equal(alt({alt:'BRIEF card'},'en'),'BRIEF card');
+ assert.equal(alt({},'uk'),'Title');
+ assert.equal(alt({alt:'Українська'},'en',{cover_image_url_en:'/en.png',cover_crop_data_en:'{"alt":"EN"}'}),'EN');
 });
 test('Admin API saves, reads, changes and clears Crimean Tatar cover independently',async()=>{
  const db=new DatabaseSync(':memory:');
