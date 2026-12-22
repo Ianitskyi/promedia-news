@@ -1859,6 +1859,7 @@ html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { 
 .comment--pick { border-left: 3px solid #d62828; padding-left: 12px; }
 .comment-head { display: flex; flex-wrap: wrap; gap: 8px; align-items: baseline; font-size: .9rem; }
 .comment-head time { color: rgba(0,0,0,.55); }
+.comment-rank { font-weight: 600; color: var(--ink); }
 .comment:last-child { border-bottom: 0; }
 .comment-badge { font-size: .75rem; text-transform: uppercase; letter-spacing: .03em; padding: 1px 6px; border-radius: 4px; background: rgba(0,0,0,.07); }
 .comment-body { margin: 6px 0; white-space: pre-wrap; overflow-wrap: anywhere; }

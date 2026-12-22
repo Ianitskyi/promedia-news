@@ -198,3 +198,13 @@ test("a new comment is mailed to the newsroom without the reader's address; a ma
   globalThis.fetch = async () => { throw new Error("mail down"); };
   assert.equal((await post()).status, 201);
 });
+
+test("comment list shows the author's rank", async () => {
+  const { call, login, staffCookie } = await setup();
+  const cookie = await login(SUB);
+  const { id } = await (await call("/api/comments", { method: "POST", cookie, body: { article: "a1", body: "Перший" } })).json();
+  const list = async (c) => (await (await call("/api/comments?article=a1", { cookie: c })).json()).comments;
+  assert.equal((await list(cookie))[0].rank, "reader");
+  await call(`/api/admin/comments/${id}`, { method: "POST", cookie: staffCookie, body: { action: "approve" } });
+  assert.equal((await list())[0].rank, "intern");
+});

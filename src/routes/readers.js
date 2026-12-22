@@ -155,8 +155,11 @@ export async function handleReaderRoute(request, env, url, ctx) {
        WHERE c.article_id = ? AND (c.status = 'approved' OR (c.status = 'pending' AND c.reader_id = ?))
        ORDER BY c.editors_pick DESC, helpful DESC, c.created_at ASC LIMIT 200`
     ).bind(article.id, reader?.id ?? "").all();
+    // Ранг автора видно всім (Правила обговорень); кожного автора рахуємо один раз.
+    const ranks = new Map();
+    await Promise.all([...new Set(results.map((c) => c.reader_id).filter(Boolean))].map(async (id) => ranks.set(id, (await readerStats(db, id)).rank)));
     return json({
-      comments: results.map((c) => ({ id: c.id, body: c.body, author: c.author, createdAt: c.created_at, helpful: c.helpful, editorsPick: !!c.editors_pick, pending: c.status === "pending", mine: !!reader && c.reader_id === reader.id })),
+      comments: results.map((c) => ({ rank: ranks.get(c.reader_id) ?? null, id: c.id, body: c.body, author: c.author, createdAt: c.created_at, helpful: c.helpful, editorsPick: !!c.editors_pick, pending: c.status === "pending", mine: !!reader && c.reader_id === reader.id })),
     });
   }
 

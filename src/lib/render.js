@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261222c3";
+const ASSET_V = "20261222c4";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2395,7 +2395,7 @@ function articleEditions(article, lang) {
 
 // Коментарі читачів (П3). Сторінка лишається однаковою для всіх і кешується;
 // стан входу й коментарі підвантажує /js/promedia-comments.js із некешованих /api/reader, /api/comments.
-const COMMENTS_TITLE = { uk: "Коментарі", en: "Comments", crh: "Comments", de: "Kommentare", pl: "Komentarze", fr: "Commentaires", ja: "コメント" };
+const COMMENTS_TITLE = { uk: "Коментарі", en: "Comments", crh: "Yorumlar", de: "Kommentare", pl: "Komentarze", fr: "Commentaires", ja: "コメント" };
 function commentsSection(article, lang) {
   return `<section class="article-comments" id="comments" data-article="${escapeHtml(article.slug)}" data-lang="${escapeHtml(lang)}" aria-labelledby="comments-title">
     <h2 id="comments-title">${escapeHtml(pick(COMMENTS_TITLE, lang))}</h2>
@@ -2585,7 +2585,7 @@ export function renderRulesPage({ baseUrl }) {
     <p><strong>Коментарі щойно запрацювали, тож ці правила ще можуть змінюватися.</strong> Актуальна версія завжди на цій сторінці, дата останньої зміни — внизу.</p>
     <h2>Хто може коментувати</h2>
     <ul>
-      <li>Коментувати можуть читачі з акаунтом ПроМедіа. Увійти можна за посиланням на пошту або через Google.</li>
+      <li>Коментувати можуть читачі з акаунтом ПроМедіа. Увійти можна за посиланням на пошту, а згодом і через Google чи Facebook.</li>
       <li>Біля коментаря видно лише ваше публічне ім'я і ранг. Електронну пошту ми не показуємо.</li>
       <li>Публічне ім'я має бути вашим або чесним псевдонімом. Не можна видавати себе за іншу людину, редакцію, ПроМедіа чи модератора.</li>
     </ul>
