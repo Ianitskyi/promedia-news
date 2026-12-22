@@ -182,3 +182,19 @@ test("display name: a new reader is asked for a name, and the next login keeps i
   assert.equal(me.displayName, "Олена Тестова");
   assert.equal(me.needsName, false);
 });
+
+test("a new comment is mailed to the newsroom without the reader's address; a mail failure does not block it", async () => {
+  const { env, call, login } = await setup();
+  const cookie = await login(SUB);
+  Object.assign(env, { RESEND_API_KEY: "test", RESET_EMAIL_FROM: "news@example.test" });
+  const sent = [];
+  globalThis.fetch = async (u, init) => { sent.push(JSON.parse(init.body)); return new Response("{}"); };
+  const post = () => call("/api/comments", { method: "POST", cookie, body: { article: "a1", body: "Перевірка листа" } });
+  assert.equal((await post()).status, 201);
+  assert.equal(sent.length, 1);
+  assert.match(sent[0].text, /Перевірка листа/);
+  assert.match(sent[0].text, /\/admin\/comments/);
+  assert.doesNotMatch(JSON.stringify(sent[0]), /8f2b@example/);
+  globalThis.fetch = async () => { throw new Error("mail down"); };
+  assert.equal((await post()).status, 201);
+});
