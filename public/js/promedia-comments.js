@@ -31,7 +31,7 @@
     login: "Yorum yazmaq içün kiriñiz", logout: "Çıqmaq", placeholder: "Yorumıñız", send: "Yibermek",
     pending: "Moderatsiyanı bekley", helpful: "Faydalı", report: "Şikâyet etmek", pick: "Redaktsiyanıñ saylavı",
     sent: "Sağ oluñız! Yorum moderatsiyadan soñ peyda olacaq.", published: "Yorum neşir etildi.",
-    empty: "Yorumlar daa yoq.", you: "Siz", coins: "para", blocked: "Akkauntıñız içün yorum yazuv qapatıldı.",
+    empty: "Yorumlar daa yoq.", you: "Siz", coins: "moneta", blocked: "Akkauntıñız içün yorum yazuv qapatıldı.",
     rules: "Muzakere qaideleri", reasons: { spam: "Spam", abuse: "Aqaret", misinformation: "Yalan malümat", privacy: "Şahsiy malümat", other: "Başqa" },
     nameAsk: "Yorumnı angi adnen imzalaycaqsıñız?", nameHint: "Bu adnı başqa oquyıcılar körecek. Onı istegen vaqıt deñiştirmek mümkün.", nameSave: "Adnı saqlamaq", nameEdit: "Adnı deñiştirmek",
     nameErr: "Bu ad kelişmey: 2–40 işaret, bağlantısız ve «ProMedia» ya da «admin» kibi sözlersiz olmalı.",
