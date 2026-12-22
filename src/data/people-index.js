@@ -5016,6 +5016,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-kravchuk",
+    "tag": "Ірина Кравчук",
+    "aliases": [
+      "Iryna Kravchuk"
+    ],
+    "name": {
+      "uk": "Ірина Кравчук",
+      "en": "Iryna Kravchuk"
+    },
+    "role": {
+      "uk": "журналістка «Слідства.Інфо»",
+      "en": "journalist at Slidstvo.Info"
+    },
+    "summary": {
+      "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
+      "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
+    }
+  },
+  {
     "slug": "iryna-levchenko-melitopol",
     "tag": "Ірина Левченко",
     "aliases": [],
@@ -12191,6 +12210,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Видавець Follow the Money — розслідувального медіа без реклами, яке тримається на платних членах.",
       "en": "Publisher of Follow the Money, an ad-free investigative outlet funded by paying members."
+    }
+  },
+  {
+    "slug": "yana-korniichuk",
+    "tag": "Яна Корнійчук",
+    "aliases": [
+      "Yana Korniichuk"
+    ],
+    "name": {
+      "uk": "Яна Корнійчук",
+      "en": "Yana Korniichuk"
+    },
+    "role": {
+      "uk": "журналістка «Слідства.Інфо»",
+      "en": "journalist at Slidstvo.Info"
+    },
+    "summary": {
+      "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
+      "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
     }
   },
   {
