@@ -1,0 +1,75 @@
+{
+ "slug": "meta-planuvala-skupyty-20-milioniv-knyzhok",
+ "title": "Meta планувала скупити й відсканувати до 20 мільйонів книжок, щоб навчати ШІ",
+ "excerpt": "Про це свідчать внутрішні документи Meta, які оприлюднили в судових справах про авторські права.",
+ "bodyMd": "Американська компанія Meta планувала купити й відсканувати до 20 мільйонів друкованих книжок, щоб навчати на них штучний інтелект (ШІ). Щоб сторінки пройшли через сканер, книжкам зрізали б корінці.\n\nПро це йдеться у внутрішніх документах власниці Facebook та Instagram, які оприлюднили в межах судових справ про авторські права. Першим про проєкт [написало Politico](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), в Україні на нього звернуло увагу [видання «Читомо»](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/).\n\nПроєкт назвали Project Vellum. Його орієнтовна ціль — близько 20 мільйонів книжок, удвічі менше, ніж оцифрувала Google, [сказано в документі для керівництва Meta](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf). Там розглядали й можливість купити мільйон книжок за один-два тижні, заплативши від 20 до 80 мільйонів доларів. Наприкінці жовтня 2025 року на [слайді внутрішньої презентації](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf) були приблизні підсумки: 2,39 мільйона придбаних книжок і 1,23 мільйона відсканованих.\n\nРаніше компанія навчала моделі на книжках із піратських сайтів, [пише видання 404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai). Потім Meta від них відмовилася. У презентації послалися на [рішення американського суду](https://cdn.arstechnica.net/wp-content/uploads/2025/06/Bartz-v-Anthropic-Order-on-Fair-Use-6-23-25.pdf) від 23 червня 2025 року у справі іншого розробника ШІ, Anthropic, і переказали його так: ==вчити ШІ на книжках із піратських сайтів — «не окей», а купити книжку, зрізати корінець і відсканувати сторінки — «нормально»==.\n\n«Суди визнали цю практику добросовісним використанням, як ми бачили у справі Anthropic», — відповіли в Meta. У США ця норма за певних умов дозволяє брати чужі твори без згоди автора. На запитання Politico, чи триває проєкт досі, компанія не відповіла.\n\nВидавці, які судяться з Meta, вважають, що купувати книжки їй було дешевше, ніж платити за ліцензії. Адвокат **Меттью Баттерік**, який веде кілька справ проти ШІ-компаній, сказав Politico, що інші суди можуть не погодитися з рішенням щодо Anthropic.\n\n---\n\n*Сканер книжок в Internet Archive, некомерційній цифровій бібліотеці. Сан-Франциско, США, 23 лютого 2008 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n\n*Джерела: документи у справі Kadrey v. Meta ([презентація](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf), [документ для керівництва](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf)), [Politico, передрук на Yahoo](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), [404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai), [«Читомо»](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "cover": {
+  "commonsFile": "Internet Archive book scanner 1.jpg",
+  "width": 1600,
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Internet_Archive_book_scanner_1.jpg",
+  "alt": "Розгорнута книжка під склом у сканері",
+  "caption": {
+   "uk": "Сканер книжок в Internet Archive, некомерційній цифровій бібліотеці. Сан-Франциско, США, 23 лютого 2008 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
+   "en": "A book scanner at the Internet Archive, a non-profit digital library. San Francisco, US, 23 February 2008. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
+   "crh": "Internet Archive, kommertsiyasız raqamlı kitaphanesindeki kitap skaneri. San-Frantsisko, AQŞ, 2008 senesi fevralniñ 23-ü. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+  },
+  "altEn": "An open book under glass in a scanner",
+  "altCrh": "Skanerde cam astında açıq kitap"
+ },
+ "preparedAt": "2026-12-22",
+ "tags": [
+  "Новини",
+  "Meta",
+  "штучний інтелект",
+  "авторське право",
+  "книжки"
+ ],
+ "decision": "Andrii Ianitskyi",
+ "cardStyle": "image",
+ "isImportant": false,
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«2,39 мільйона придбаних книжок» і «1,23 мільйона відсканованих» — слайд 8, https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf; «20 мільйонів книжок», «від 20 до 80 мільйонів доларів» — https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "«Його орієнтовна ціль — близько 20 мільйонів книжок» — у документі likely in the range of; «розглядали й можливість купити мільйон книжок» — potentially; «приблизні підсумки» — на слайді approx"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Відкрито самі судові документи: https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf і https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf; Politico прочитано в передруку Yahoo https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html"
+  },
+  {
+   "lesson": "context",
+   "evidence": "«власниці Facebook та Instagram», «іншого розробника ШІ, Anthropic», «У США ця норма за певних умов дозволяє брати чужі твори без згоди автора»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "«**Меттью Баттерік**, який веде кілька справ проти ШІ-компаній» — Matthew Butterick, https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Власна структура; дослівно лише цитата «Суди визнали цю практику добросовісним використанням» і слова зі слайда «не окей», «нормально»"
+  }
+ ],
+ "revision": "2026-12-22-v2",
+ "titleEn": "Meta planned to buy and scan up to 20 million books to train AI",
+ "excerptEn": "The plan is described in internal Meta documents made public in US copyright lawsuits.",
+ "bodyMdEn": "The US company Meta planned to buy and scan up to 20 million printed books to train artificial intelligence (AI) on them. The books' spines would be cut off so that the pages could go through a scanner.\n\nThis is described in internal documents of the owner of Facebook and Instagram, made public as part of copyright lawsuits. [Politico](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html) was the first to report on the project, and in Ukraine it was picked up by [Chytomo](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/), a Ukrainian outlet covering books and publishing.\n\nThe project was named Project Vellum. Its approximate goal was about 20 million books, half as many as Google has digitised, [according to a document for Meta's leadership](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf). It also considered the possibility of buying a million books within one to two weeks for $20 million to $80 million. In late October 2025, a [slide in an internal presentation](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf) gave approximate totals: 2.39 million books purchased and 1.23 million scanned.\n\nThe company had previously trained its models on books from piracy sites, [404 Media reports](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai). Meta then stopped using them. The presentation referred to a [US court ruling](https://cdn.arstechnica.net/wp-content/uploads/2025/06/Bartz-v-Anthropic-Order-on-Fair-Use-6-23-25.pdf) of 23 June 2025 in the case of another AI developer, Anthropic, and summed it up this way: ==training AI on books from piracy sites is “not okay”, while buying a book, cutting off the spine and scanning the pages is “fine”==.\n\n“Courts have found this practice to be fair use, as we've seen with Anthropic,” Meta responded. In the US, this doctrine allows the use of other people's works without the author's consent under certain conditions. The company did not answer Politico's question about whether the project is still running.\n\nPublishers suing Meta believe that buying books was cheaper for the company than paying for licences. **Matthew Butterick**, a lawyer leading several cases against AI companies, told Politico that other courts may not agree with the Anthropic ruling.\n\n---\n\n*A book scanner at the Internet Archive, a non-profit digital library. San Francisco, US, 23 February 2008. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.*\n\n*Sources: documents in Kadrey v. Meta ([presentation](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf), [leadership document](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf)), [Politico, republished by Yahoo](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), [404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai), [Chytomo](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+ "titleCrh": "Meta suniy zekânı ögretmek içün 20 millionğa qadar kitap satın alıp skanerlemege planlaştırğan",
+ "excerptCrh": "Bu aqta AQŞta müelliflik aqqı boyunca mahkeme davalarında açıqlanğan Meta-nıñ iç vesiqalarında aytıla.",
+ "bodyMdCrh": "Amerikan Meta şirketi suniy zekânı (SZ) ögretmek içün 20 millionğa qadar basılğan kitapnı satın alıp skanerlemege planlaştırğan. Saifeler skanerden keçsin dep, kitaplarnıñ sırtını kesecek ediler.\n\nBu aqta Facebook ve Instagram saibi olğan şirketniñ iç vesiqalarında aytıla. Olar müelliflik aqqı boyunca mahkeme davaları çerçivesinde açıqlandı. Leyha aqqında birinci olıp [Politico yazdı](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), Ukrayinada ise oña [«Çıtomo» neşiri](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/) diqqat ayırdı.\n\nLeyhanıñ adı — Project Vellum. Onıñ taqribiy maqsadı — 20 millionğa yaqın kitap, bu Google raqamlaştırğan kitaplardan eki kere azdır, [dep aytıla Meta reberligi içün azırlanğan vesiqada](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf). Anda bir-eki afta içinde bir million kitapnı 20 milliondan 80 million dollarğa qadar satın almaq imkânı da baqıldı. 2025 senesi oktâbrniñ soñunda [iç taqdimatnıñ slaydında](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf) taqribiy neticeler bar edi: 2,39 million satın alınğan ve 1,23 million skanerlengen kitap.\n\nEvelde şirket modellerini pirat saytlarındaki kitaplarda ögrete edi, [dep yaza 404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai). Soñra Meta olardan vazgeçti. Taqdimatta diger SZ işlep çıqarıcısı Anthropic davasında 2025 senesi iyünniñ 23-nde çıqarılğan [amerikan mahkemesiniñ qararı](https://cdn.arstechnica.net/wp-content/uploads/2025/06/Bartz-v-Anthropic-Order-on-Fair-Use-6-23-25.pdf) añıla ve böyle añlatıla: ==SZnı pirat saytlarındaki kitaplarda ögretmek — «olmaz», kitapnı satın alıp, sırtını kesip, saifelerini skanerlemek ise — «olur»==.\n\n«Mahkemeler bu ameliyatnı adaletli qullanuv dep tanıdı, bunı Anthropic davasında kördik», — dep cevap berdiler Meta-da. AQŞta bu qaide belli şartlarda başqalarnıñ eserlerini müellifniñ razılığı olmadan qullanmağa izin bere. Politico-nıñ leyha alâ daa devam etkeni aqqındaki sualine şirket cevap bermedi.\n\nMeta-nen mahkemeleşken neşirciler, şirket içün kitap satın almaq litsenziyalar içün para tölemekten ucuzca edi, dep saya. SZ şirketlerine qarşı bir qaç davanı alıp barğan advokat **Matthew Butterick** Politico-ğa diger mahkemeler Anthropic boyunca qararnen razı olmaycağı mümkün, dep ayttı.\n\n---\n\n*Internet Archive, kommertsiyasız raqamlı kitaphanesindeki kitap skaneri. San-Frantsisko, AQŞ, 2008 senesi fevralniñ 23-ü. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧.*\n\n*Menbalar: Kadrey v. Meta davasınıñ vesiqaları ([taqdimat](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf), [reberlik içün vesiqa](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf)), [Politico, Yahoo-da qayta neşir etilgen](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), [404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai), [«Çıtomo»](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/).*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+ "approvedBy": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "at": "2026-12-22T15:29:00+02:00",
+  "quote": "окей, выпускай",
+  "session": "https://claude.ai/code/session_01Xiv7EfePHnFGuRQgErvTs4",
+  "previousApproval": "22.12.2026 15:18, «Так» — перший текст і обкладинка",
+  "coverApproval": "Internet Archive book scanner 1.jpg (Вікісховище) — файл показано в чаті; погоджено 22.12.2026 15:18, «Так»",
+  "factcheck": "2 проходи ChatGPT (gpt-6-luna); «було → стало» погоджено 22.12.2026 15:29",
+  "scheduleApproval": "18:00 або наступне вільне вікно"
+ },
+ "publishAt": "2026-12-22T18:00:00+02:00"
+}
