@@ -1,0 +1,54 @@
+{
+  "slug": "yana-korniichuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Яна Корнійчук",
+    "en": "Yana Korniichuk"
+  },
+  "sort": {
+    "uk": "Корнійчук Яна",
+    "en": "Korniichuk Yana"
+  },
+  "aliases": [
+    "Yana Korniichuk"
+  ],
+  "role": {
+    "uk": "журналістка «Слідства.Інфо»",
+    "en": "journalist at Slidstvo.Info"
+  },
+  "summary": {
+    "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
+    "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
+  },
+  "bio": {
+    "uk": "Яна Корнійчук працює в агенції журналістських розслідувань «Слідство.Інфо», у журналістиці — з 2019 року. Закінчила Інститут журналістики Київського національного університету імені Тараса Шевченка. Вона співавторка матеріалу про «Партію миру», опублікованого в грудні 2026 року.\n\n5 грудня 2026 року редакція повідомила про напад на журналісток під час роботи над цією темою в Бадені під Віднем. «Репортери без кордонів» закликали розслідувати напад.",
+    "en": "Yana Korniichuk works at the investigative journalism agency Slidstvo.Info and has been in journalism since 2019. She graduated from the Institute of Journalism at Taras Shevchenko National University of Kyiv. She co-authored its December 2026 story on the \"Party of Peace\".\n\nOn 5 December 2026 the newsroom reported an attack on its journalists while they were working on this topic in Baden near Vienna. Reporters Without Borders called for an investigation."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Слідство.Інфо»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Слідство.Інфо: Яна Корнійчук",
+      "url": "https://www.slidstvo.info/journalists/yana-kornijchuk/"
+    },
+    {
+      "title": "Слідство.Інфо: матеріал про «Партію миру»",
+      "url": "https://www.slidstvo.info/articles/prymyrennia-ukraintsiv-z-ukraintsiamy-ihor-mosiychuk-vadym-novynskyy-i-partiia-myru/"
+    },
+    {
+      "title": "ІМІ: заклик «Репортерів без кордонів»",
+      "url": "https://imi.org.ua/news/rsf-zaklykaly-rozsliduvaty-napad-na-zhurnalistok-slidstva-info-v-avstriyi"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.slidstvo.info/journalists/yana-kornijchuk/",
+    "quote": "Яна Корнійчук"
+  },
+  "updated": "2026-12-22"
+}

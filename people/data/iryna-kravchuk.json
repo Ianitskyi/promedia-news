@@ -1,0 +1,54 @@
+{
+  "slug": "iryna-kravchuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ірина Кравчук",
+    "en": "Iryna Kravchuk"
+  },
+  "sort": {
+    "uk": "Кравчук Ірина",
+    "en": "Kravchuk Iryna"
+  },
+  "aliases": [
+    "Iryna Kravchuk"
+  ],
+  "role": {
+    "uk": "журналістка «Слідства.Інфо»",
+    "en": "journalist at Slidstvo.Info"
+  },
+  "summary": {
+    "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
+    "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
+  },
+  "bio": {
+    "uk": "Ірина Кравчук працює в агенції журналістських розслідувань «Слідство.Інфо». Вона співавторка матеріалу про «Партію миру», опублікованого в грудні 2026 року.\n\n5 грудня 2026 року редакція повідомила про напад на журналісток під час роботи над цією темою в Бадені під Віднем. «Репортери без кордонів» закликали розслідувати напад.",
+    "en": "Iryna Kravchuk works at the investigative journalism agency Slidstvo.Info. She co-authored its December 2026 story on the \"Party of Peace\".\n\nOn 5 December 2026 the newsroom reported an attack on its journalists while they were working on this topic in Baden near Vienna. Reporters Without Borders called for an investigation."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Слідство.Інфо»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Слідство.Інфо: Ірина Кравчук",
+      "url": "https://www.slidstvo.info/journalists/iryna-kravchuk/"
+    },
+    {
+      "title": "Слідство.Інфо: матеріал про «Партію миру»",
+      "url": "https://www.slidstvo.info/articles/prymyrennia-ukraintsiv-z-ukraintsiamy-ihor-mosiychuk-vadym-novynskyy-i-partiia-myru/"
+    },
+    {
+      "title": "ІМІ: заклик «Репортерів без кордонів»",
+      "url": "https://imi.org.ua/news/rsf-zaklykaly-rozsliduvaty-napad-na-zhurnalistok-slidstva-info-v-avstriyi"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.slidstvo.info/journalists/iryna-kravchuk/",
+    "quote": "Ірина Кравчук"
+  },
+  "updated": "2026-12-22"
+}
