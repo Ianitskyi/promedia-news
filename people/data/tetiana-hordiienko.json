@@ -1,0 +1,49 @@
+{
+  "slug": "tetiana-hordiienko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Тетяна Гордієнко",
+    "en": "Tetiana Gordiienko"
+  },
+  "sort": {
+    "uk": "Гордієнко Тетяна",
+    "en": "Gordiienko Tetiana"
+  },
+  "aliases": [
+    "Tetiana Hordiienko"
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukma.edu.ua/index.php/aspirantura/novyny-aspirantury/5846-zakhyst-dysertatsii-tetiany-hordiienko-razova-spetsializovana-vchena-rada-phd-10507-061-26-06-2025-57",
+    "quote": "Гордієнко Тетяна Олександрівна, аспірантка четвертого року навчання кафедри «Могилянська школа журналістики»"
+  },
+  "role": {
+    "uk": "дослідниця медіа й цифрових платформ",
+    "en": "Media and digital platforms researcher"
+  },
+  "summary": {
+    "uk": "Захистила в НаУКМА дисертацію про те, як українці користувалися Telegram під час повномасштабного вторгнення.",
+    "en": "Defended a NaUKMA dissertation on how Ukrainians used Telegram during the full-scale invasion."
+  },
+  "bio": {
+    "uk": "Тетяна Гордієнко — українська дослідниця медіа. Навчалася в аспірантурі кафедри «Могилянська школа журналістики» Національного університету «Києво-Могилянська академія».\n\nУ вересні 2025 року захистила дисертацію The use of digital platforms in a crisis: the case of Telegram during the full-scale invasion of Ukraine 2022. Її науковою керівницею була Дарія Орлова. Робота спирається на 50 глибинних інтерв'ю: 40 з користувачами Telegram і 10 з редакторами та медійниками."
+  },
+  "facts": [
+    [
+      "Дисертація",
+      "про Telegram як джерело новин під час кризи (НаУКМА, 2025)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "НаУКМА: захист дисертації Тетяни Гордієнко",
+      "url": "https://www.ukma.edu.ua/index.php/aspirantura/novyny-aspirantury/5846-zakhyst-dysertatsii-tetiany-hordiienko-razova-spetsializovana-vchena-rada-phd-10507-061-26-06-2025-57"
+    },
+    {
+      "title": "Репозитарій НаУКМА: текст дисертації",
+      "url": "https://ekmair.ukma.edu.ua/handle/123456789/35103"
+    }
+  ],
+  "updated": "2026-12-22",
+  "kind": "expert"
+}

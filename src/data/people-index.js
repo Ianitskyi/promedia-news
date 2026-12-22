@@ -10962,6 +10962,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tetiana-hordiienko",
+    "tag": "Тетяна Гордієнко",
+    "aliases": [
+      "Tetiana Hordiienko"
+    ],
+    "name": {
+      "uk": "Тетяна Гордієнко",
+      "en": "Tetiana Gordiienko"
+    },
+    "role": {
+      "uk": "дослідниця медіа й цифрових платформ",
+      "en": "Media and digital platforms researcher"
+    },
+    "summary": {
+      "uk": "Захистила в НаУКМА дисертацію про те, як українці користувалися Telegram під час повномасштабного вторгнення.",
+      "en": "Defended a NaUKMA dissertation on how Ukrainians used Telegram during the full-scale invasion."
+    }
+  },
+  {
     "slug": "tetiana-zhuk",
     "tag": "Тетяна Жук",
     "aliases": [],
