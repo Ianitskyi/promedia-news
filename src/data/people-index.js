@@ -2997,6 +2997,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "darren-loucaides",
+    "tag": "Даррен Лукайдес",
+    "aliases": [],
+    "name": {
+      "uk": "Даррен Лукайдес",
+      "en": "Darren Loucaides"
+    },
+    "role": {
+      "uk": "журналіст, автор книжки про Telegram",
+      "en": "journalist, author of a book on Telegram"
+    },
+    "summary": {
+      "uk": "Автор книжки Killer App про Telegram і Павла Дурова.",
+      "en": "Author of Killer App, a book on Telegram and Pavel Durov."
+    }
+  },
+  {
     "slug": "dasha-shchaslyva",
     "tag": "Даша Щаслива",
     "aliases": [

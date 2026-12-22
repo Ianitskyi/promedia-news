@@ -1,0 +1,53 @@
+{
+ "slug": "darren-loucaides",
+ "group": "intl",
+ "country": "Іспанія",
+ "kind": "journalist",
+ "name": {
+  "uk": "Даррен Лукайдес",
+  "en": "Darren Loucaides"
+ },
+ "sort": {
+  "uk": "Лукайдес Даррен",
+  "en": "Loucaides Darren"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналіст, автор книжки про Telegram",
+  "en": "journalist, author of a book on Telegram"
+ },
+ "summary": {
+  "uk": "Автор книжки Killer App про Telegram і Павла Дурова.",
+  "en": "Author of Killer App, a book on Telegram and Pavel Durov."
+ },
+ "bio": {
+  "uk": "Даррен Лукайдес — журналіст, який живе в Барселоні. Пише для Coda Story.\n\nУ листопаді 2026 року видавництво Faber & Faber випустило його книжку Killer App: The Rise of Telegram and the Battle for the Future of the Internet — розслідування про Telegram і його засновника Павла Дурова."
+ },
+ "facts": [
+  [
+   "Книжка",
+   "Killer App (Faber & Faber, 2026)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Loucaides"
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Bookseller: Faber acquires Darren Loucaides' investigation into Telegram and Pavel Durov",
+   "url": "https://www.thebookseller.com/rights/faber-acquires-darren-loucaides-investigation-into-telegram-and-pavel-durov"
+  },
+  {
+   "title": "Coda Story: How Telegram became the favorite app of Sudan's alleged genocidaires",
+   "url": "https://www.codastory.com/authoritarian-tech/how-telegram-became-the-favorite-app-of-sudans-alleged-genocidaires/"
+  }
+ ],
+ "updated": "2026-12-22",
+ "nameEvidence": {
+  "url": "https://www.codastory.com/authoritarian-tech/how-telegram-became-the-favorite-app-of-sudans-alleged-genocidaires/",
+  "quote": "Darren Loucaides is a writer based in Barcelona."
+ }
+}
