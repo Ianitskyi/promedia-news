@@ -8,7 +8,7 @@ function d1() {
   const db = new DatabaseSync(":memory:");
   db.exec("PRAGMA foreign_keys = ON;");
   db.exec(readFileSync(new URL("../migrations/0001_init.sql", import.meta.url), "utf8"));
-  db.exec(readFileSync(new URL("../migrations/0041_reader_accounts.sql", import.meta.url), "utf8"));
+  db.exec(readFileSync(new URL("../migrations/0042_reader_accounts.sql", import.meta.url), "utf8"));
   const wrap = (sql) => {
     let args = [];
     const stmt = {
