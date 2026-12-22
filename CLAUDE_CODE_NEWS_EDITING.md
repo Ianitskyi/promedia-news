@@ -574,6 +574,11 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 перекладів (розділ «Порядок роботи з текстом» на початку інструкції). Андрій отримує короткий звіт
 перевірки, а якщо фактчек змінив зміст — «було → стало» на окреме «окей».
 
+**Хто перевіряє (рішення Андрія Яніцького, 22.12.2026): статті («Статті») — ChatGPT, новини — окремий агент Claude**,
+який не бачив, як писався текст. Кількість проходів не змінилася. `editorial-review.mjs --kind news` нічого не надсилає
+в OpenAI й завершується з кодом 2; результат новини записуємо `node scripts/record-review.mjs … --reason "Новини перевіряє Claude"`.
+Це правило має перевагу над старішими згадками про перевірку новин у ChatGPT.
+
 Без записаних перевірок `scripts/publish-article-from-json.mjs` нову новину **не опублікує**
 (матеріали до 01.12.2026 — у `reviews/legacy-exempt.json`).
 
@@ -581,9 +586,10 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 
 1. Написати чернетку (Markdown, українська версія), самому звірити з джерелами й погодити з Андрієм
    (усі його правки внесено, він сказав «окей»).
-2. Перевірка ChatGPT погодженого тексту:
-   `node scripts/editorial-review.mjs draft.md --slug <slug із JSON> --kind news|article --pass 1 --sources <url1,url2>`.
-   Скрипт кладе текст у `reviews/requests/`, Worker (`/api/editorial-review`, ключ OpenAI лише в
+2. Перевірка погодженого тексту. Новина — окремий агент Claude (як у розділі «Якщо ChatGPT недоступний»). Стаття — ChatGPT:
+   `node scripts/editorial-review.mjs draft.md --slug <slug із JSON> --kind article --pass 1 --sources <url1,url2>`.
+   Скрипт кладе текст у `reviews/requests/` і запускає GitHub Actions `editorial-review.yml` — лише від нього Worker приймає
+   запити (підпис GitHub, `src/lib/githubOidc.js`, 22.12.2026; окремого пароля немає). Worker (`/api/editorial-review`, ключ OpenAI лише в
    секретах Worker) перевіряє його з вебпошуком, результат лягає в `reviews/results/<slug>-p1.{json,md}`.
    **Тексти джерел у запиті (рішення Андрія Яніцького, 12.12.2026, «варіант 2»).** Скрипт сам завантажує
    сторінки з `--sources` і дописує їхній текст у кінець запиту (розділ «ТЕКСТИ ДЖЕРЕЛ ДЛЯ ЗВІРКИ»,

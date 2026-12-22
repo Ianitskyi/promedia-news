@@ -1,0 +1,38 @@
+name: Editorial review (ChatGPT, articles only)
+
+# Запускає фактчек СТАТТІ через ChatGPT (рішення Андрія Яніцького, 22.12.2026). Новини перевіряє окремий агент Claude.
+# Worker приймає запит лише з цього workflow на гілці main: токен підписує GitHub (src/lib/githubOidc.js).
+# Вручну запускати не треба — це робить scripts/editorial-review.mjs.
+on:
+  workflow_dispatch:
+    inputs:
+      path:
+        description: 'reviews/requests/<slug>-p<N>.md'
+        required: true
+      commit:
+        description: 'SHA коміту в main'
+        required: true
+
+permissions:
+  id-token: write
+
+jobs:
+  start:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Ask the Worker to start the review
+        env:
+          REQ_PATH: ${{ inputs.path }}
+          REQ_COMMIT: ${{ inputs.commit }}
+        run: |
+          set -euo pipefail
+          token=$(curl -sSf -H "Authorization: bearer $ACTIONS_ID_TOKEN_REQUEST_TOKEN" \
+            "$ACTIONS_ID_TOKEN_REQUEST_URL&audience=promedia-editorial-review" | jq -r .value)
+          echo "::add-mask::$token"
+          code=$(jq -n --arg path "$REQ_PATH" --arg commit "$REQ_COMMIT" '{path:$path,commit:$commit}' |
+            curl -sS -o response.json -w '%{http_code}' --max-time 120 -X POST \
+              -H "Authorization: Bearer $token" -H "Content-Type: application/json" --data-binary @- \
+              https://news.promedia.report/api/editorial-review)
+          echo "HTTP $code"; jq '{id,status,error,detail}' response.json || true
+          case "$code" in 200|202) ;; *) exit 1 ;; esac

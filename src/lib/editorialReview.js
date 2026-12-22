@@ -11,12 +11,16 @@
 //      docs/EDITORIAL_REVIEW_RULES.md, і ставить завдання в OpenAI (background mode).
 //      Ключ API ніде не передається: він лише в секретах Worker (OPENAI_API_KEY).
 //   3. GET /api/editorial-review?id=… — стан і результат (JSON).
-// Зловжити неможливо: рецензуються лише файли, які вже є в репозиторії (push мають
-// тільки редактори), повторний запит того самого файлу повертає збережений результат,
-// а на добу — не більше DAILY_LIMIT нових перевірок.
+// Рішення Андрія Яніцького, 22.12.2026:
+//   - ChatGPT перевіряє лише СТАТТІ (kind: article); новини перевіряє окремий агент Claude;
+//   - POST приймаємо лише з нашого GitHub Actions (.github/workflows/editorial-review.yml), підпис
+//     звіряє src/lib/githubOidc.js. Без цього будь-хто міг запускати платні перевірки.
+// Повторний запит того самого файлу повертає збережений результат, а на добу — не більше
+// DAILY_LIMIT нових перевірок.
 
 import { logAiUsage } from "./aiUsage.js";
 import { htmlToText } from "./htmlText.js";
+import { isTrustedReviewRequest } from "./githubOidc.js";
 
 const REPO_RAW = "https://raw.githubusercontent.com/Ianitskyi/promedia-news";
 const RULES_PATH = "docs/EDITORIAL_REVIEW_RULES.md";
@@ -183,6 +187,11 @@ export const STYLE_PASS_NOTE = "\n\nЦЕ ПРОХІД СТИЛЮ (2-й або 3-
   "не став ❔ і не вимагай джерел для тверджень, яких немає в наданих уривках. " +
   "Вердикт «обов'язкові правки» — лише за порушення правил редакції або явну фактичну помилку; інакше — «дрібні правки» або «готово».";
 
+// 22.12.2026: через ChatGPT ідуть лише статті.
+export function isArticleRequest(text) {
+  return /^---\r?\n(?:(?!---)[^\n]*\n)*?kind:\s*article\s*\r?\n/.test(text);
+}
+
 export function reviewModels(env, text) {
   return reviewPlan(env, text).models;
 }
@@ -280,6 +289,7 @@ async function startReview(request, env) {
   } catch (e) {
     return json({ error: "repo_fetch_failed", detail: e.message }, 400);
   }
+  if (!isArticleRequest(text)) return json({ error: "news_reviewed_by_claude" }, 422);
   text = (await fillMissingSources(text)).text;
 
   const now = new Date().toISOString();
@@ -294,7 +304,7 @@ async function startReview(request, env) {
     if (!started) {
       await env.DB.prepare(`INSERT OR REPLACE INTO editorial_reviews (id, path, commit_sha, status, error, created_at, updated_at)
         VALUES (?, ?, ?, 'failed', ?, ?, ?)`).bind(id, path, commit, e.message.slice(0, 500), now, now).run();
-      const credits = /credit|quota|billing/i.test(e.message);
+      const credits = /credit|quota|billing|spend limit/i.test(e.message);
       return json({ id, status: "failed", error: credits ? "openai_no_credits" : "openai_error", detail: e.message }, credits ? 402 : 502);
     }
   }
@@ -335,6 +345,7 @@ async function pollReview(env, id) {
 
 export async function handleEditorialReview(request, env, url) {
   if (url.pathname !== "/api/editorial-review") return null;
+  if (request.method === "POST" && !(await isTrustedReviewRequest(request))) return json({ error: "unauthorized" }, 401);
   await env.DB.prepare(TABLE_SQL).run();
   if (request.method === "POST") return startReview(request, env);
   if (request.method === "GET") return pollReview(env, url.searchParams.get("id") || "");

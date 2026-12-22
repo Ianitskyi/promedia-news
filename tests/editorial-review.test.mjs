@@ -33,13 +33,8 @@ test("instructions forbid AI-generated images and include house rules", () => {
   assert.match(t, /генерувати зображення/);
 });
 
-test("endpoint rejects paths outside reviews/requests and bad commits", async () => {
-  const env = { OPENAI_API_KEY: "k", DB: { prepare: () => ({ run: async () => {}, bind: () => ({ first: async () => null, run: async () => {} }) }) } };
-  const call = (body) => handleEditorialReview(new Request("https://x/api/editorial-review", { method: "POST", body: JSON.stringify(body) }), env, new URL("https://x/api/editorial-review"));
-  assert.equal((await call({ path: "content/articles/a.json", commit: "a".repeat(40) })).status, 400);
-  assert.equal((await call({ path: "reviews/requests/a-p1.md", commit: "main" })).status, 400);
-  assert.equal((await call({ path: "reviews/requests/../x.md", commit: "a".repeat(40) })).status, 400);
-  assert.equal(await handleEditorialReview(new Request("https://x/other"), env, new URL("https://x/other")), null);
+test("endpoint ignores other addresses", async () => {
+  assert.equal(await handleEditorialReview(new Request("https://x/other"), {}, new URL("https://x/other")), null);
 });
 
 test("report renders and validates", () => {

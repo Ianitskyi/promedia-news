@@ -2,7 +2,10 @@
 // Незалежна перевірка тексту перед показом Андрієві (див. CLAUDE_CODE_NEWS_EDITING.md, розділ
 // «Незалежна перевірка»). Рецензент — ChatGPT через Worker (/api/editorial-review).
 //
-//   node scripts/editorial-review.mjs <draft.md> --slug <slug> --kind news|article --pass <N> \
+// Рішення Андрія Яніцького, 22.12.2026: ChatGPT перевіряє лише СТАТТІ (--kind article). Для новин скрипт нічого
+// не надсилає й одразу завершується з кодом 2: перевірку робить окремий агент Claude (scripts/record-review.mjs).
+//
+//   node scripts/editorial-review.mjs <draft.md> --slug <slug> --kind article --pass <N> \
 //        [--sources url1,url2] [--source-texts file1.txt,file2.txt] [--no-fetch] [--dry] [--wait 900]
 //
 // Тексти джерел (рішення Андрія Яніцького, 12.12.2026, «варіант 2»): щоб рецензент звіряв факти з
@@ -15,12 +18,13 @@
 //
 // Що робить:
 //   1. кладе текст у reviews/requests/<slug>-p<N>.md (з шапкою kind/pass/sources), комітить і пушить;
-//   2. просить Worker перевірити саме цей коміт і чекає результату;
+//   2. запускає GitHub Actions «editorial-review.yml» (лише він має право просити Worker) і чекає результату;
 //   3. зберігає reviews/results/<slug>-p<N>.json (машинний) і .md (людський), комітить і пушить;
 //   4. друкує звіт. Код виходу: 0 — готово; 2 — немає кредитів OpenAI (тоді незалежну перевірку
 //      робить окремий агент Claude, результат записуємо через scripts/record-review.mjs); 1 — інша помилка.
 import { readFileSync, writeFileSync, mkdirSync } from "node:fs";
 import { execFileSync } from "node:child_process";
+import { createHash } from "node:crypto";
 import { renderReviewMd } from "./lib/review-format.mjs";
 import { sourceTextsSection, splitSources } from "./lib/source-texts.mjs";
 
@@ -39,6 +43,13 @@ const noFetch = args.includes("--no-fetch");
 if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].includes(kind) || !(pass >= 1)) {
   console.error("Usage: editorial-review.mjs <draft.md> --slug <slug> --kind news|article --pass <N> [--sources a,b]");
   process.exit(1);
+}
+
+if (kind !== "article" && !args.includes("--dry")) {
+  console.error("NEWS_BY_CLAUDE: новини перевіряє окремий агент Claude, а не ChatGPT (рішення Андрія Яніцького, 22.12.2026).\n" +
+    "Дайте агентові текст, тексти джерел і docs/EDITORIAL_REVIEW_RULES.md, а результат запишіть: node scripts/record-review.mjs result.json " +
+    `--slug ${slug} --kind news --pass ${pass} --reason "Новини перевіряє Claude"`);
+  process.exit(2);
 }
 
 import { commitFilesToMain } from "./lib/push-to-main.mjs";
@@ -65,32 +76,33 @@ if (args.includes("--dry")) { console.log(requestText); process.exit(0); }  // �
 writeFileSync(reqPath, requestText);
 const commit = commitPush(`Перевірка тексту: ${slug}, прохід ${pass}`, [reqPath]);
 
-const post = await fetch(API, {
-  method: "POST",
-  headers: { "Content-Type": "application/json" },
-  body: JSON.stringify({ path: reqPath, commit })
-});
-let state = await post.json().catch(() => ({}));
-if (state.error === "openai_no_credits" || post.status === 402) {
-  console.error("OPENAI_NO_CREDITS: на рахунку OpenAI немає кредитів. Зробіть незалежну перевірку агентом Claude і запишіть її: node scripts/record-review.mjs");
-  process.exit(2);
+// Той самий id, що й у Worker (startReview у src/lib/editorialReview.js).
+const id = createHash("sha256").update(`${commit}:${reqPath}`).digest("hex").slice(0, 32);
+const poll = async () => {
+  try { const res = await fetch(`${API}?id=${id}`); return res.ok ? await res.json() : { status: "waiting" }; }
+  catch { return { status: "waiting" }; }
+};
+const before = await poll();   // невдала спроба з минулого запуску не має зійти за нову відповідь
+const stale = s => s.status === "failed" && s.updatedAt === before.updatedAt;
+let state = before;
+if (before.status === "waiting" || before.status === "failed") {
+  execFileSync("gh", ["api", "-X", "POST", "repos/Ianitskyi/promedia-news/actions/workflows/editorial-review.yml/dispatches",
+    "-f", "ref=main", "-f", `inputs[path]=${reqPath}`, "-f", `inputs[commit]=${commit}`], { stdio: ["ignore", "ignore", "inherit"] });
 }
-if (!post.ok && post.status !== 202) {
-  console.error("Review request failed:", post.status, JSON.stringify(state));
-  process.exit(post.status === 503 ? 2 : 1);
-}
-
-const deadline = Date.now() + waitSec * 1000;
-while (state.status === "pending" && Date.now() < deadline) {
+const started = Date.now();
+const deadline = started + waitSec * 1000;
+while ((state.status === "waiting" || state.status === "pending" || stale(state)) && Date.now() < deadline) {
+  if (state.status !== "pending" && Date.now() - started > 5 * 60 * 1000) break;   // GitHub Actions так і не запустив перевірку
   await new Promise(r => setTimeout(r, 15000));
-  const res = await fetch(`${API}?id=${state.id}`);
-  state = await res.json().catch(() => state);
+  state = await poll();
   process.stderr.write(".");
 }
 process.stderr.write("\n");
 if (state.status !== "done") {
   console.error("Review not finished:", state.status, state.error || "");
-  process.exit(/credit|quota|billing/i.test(state.error || "") ? 2 : 1);
+  if (state.status === "waiting" || stale(state)) console.error("Перевірка не стартувала: дивіться журнал Actions → Editorial review.");
+  // Код 2 — гроші чи ліміт OpenAI: тоді статтю перевіряє окремий агент Claude.
+  process.exit(/credit|quota|billing|spend limit/i.test(state.error || "") ? 2 : 1);
 }
 
 const record = { slug, kind, pass, reviewer: "chatgpt", model: state.model, requestCommit: commit,
