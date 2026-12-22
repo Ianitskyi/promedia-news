@@ -6,12 +6,14 @@
   "tags": [
     "Новини",
     "мова ворожнечі",
-    "свобода слова"
+    "свобода слова",
+    "Sarastus",
+    "Тімо Ганнікайнен"
   ],
   "isImportant": false,
   "cardStyle": "image",
   "preparedAt": "2026-12-22",
-  "revision": "2026-12-22-v3",
+  "revision": "2026-12-22-v4",
   "tts": false,
   "cover": {
     "url": "/img/news/2026-12-22-sarastus-logo.jpg",
