@@ -55,3 +55,9 @@ crons = ["*/5 * * * *", "17 3 * * *"]
 # Cloudflare, стираються під час кожного деплою з репозиторію (07–12.12.2026 так зник BLUESKY_HANDLE).
 [vars]
 BLUESKY_HANDLE = "promedia.report"
+# Вхід читачів через спільний акаунт ПроМедіа (П3). Відкриті значення, не секрети.
+# Секрет клієнта READER_OAUTH_CLIENT_SECRET задається лише як Worker secret у Cloudflare.
+# Коментарі вмикає окремо READER_ACCOUNTS_ENABLED = "true" — поки не задано.
+READER_AUTH_ISSUER = "https://qnbomauufefkfdsrxnss.supabase.co/auth/v1"
+READER_OAUTH_CLIENT_ID = "66b8139b-595a-478e-bf7d-baa4d94628de"
+READER_OAUTH_REDIRECT_URI = "https://news.promedia.report/auth/reader/callback"
