@@ -48,6 +48,7 @@ export const RULES = {
   "lang-link": "Посилання на сайти мережі ProMedia в англійській чи кримськотатарській версії має вести на ту саму мову (/en/, /crh/) — рішення Андрія Яніцького, 08.12.2026",
   "bare-url": "Гола адреса в дужках «(https://…)» у тексті — замініть на назву з посиланням, напр. «[IFJ](https://…)» (рішення Андрія Яніцького, 08.12.2026)",
   "cover-source": "cover.sourceUrl веде на загальну сторінку (facebook.com/story.php, головна сайту), а не на конкретний допис чи сторінку фото (рішення Андрія Яніцького, 08.12.2026)",
+  "cover-alt": "Немає опису обкладинки (alt) усіма трьома мовами: cover.alt, cover.altEn, cover.altCrh — опишіть, що видно на фото (рішення Андрія Яніцького, 22.12.2026)",
   "expired-promo": "Посилання чи банер «Читайте також» на анонс або можливість, дедлайн чи дата якої вже минули — не просуваємо (рішення Андрія Яніцького, 16.12.2026)",
   "evergreen-promo": "«Читайте також» веде на коротку новину — краще ставити довгий, постійно актуальний текст (статтю, пояснення, гайд) (рішення Андрія Яніцького, 16.12.2026)",
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
@@ -153,6 +154,9 @@ export function brandsWithoutTag(a) {
   }
   return { lead: [...lead.values()], body: [...body.values()] };
 }
+
+// Опис обкладинки трьома мовами (рішення Андрія Яніцького, 22.12.2026): лише зауваження, публікацію не блокує.
+export const COVER_ALT_SINCE = "2026-12-22";
 
 export function lintArticle(a, { file = "", linkedArticles = null, now = null } = {}) {
   const issues = [];
@@ -305,6 +309,12 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
         || ((u.pathname === "/" || u.pathname === "") && !u.search);
       if (generic) add("cover-source", "warning", c.sourceUrl);
     } catch { /* некоректну адресу ловить cover-licence */ }
+  }
+
+  // Опис обкладинки українською, англійською і кримськотатарською.
+  if ((c.url || c.remoteUrl || c.commonsFile) && !(articleDate && articleDate < COVER_ALT_SINCE)) {
+    const noAlt = ["alt", "altEn", "altCrh"].filter(k => !String(c[k] || "").trim());
+    if (noAlt.length) add("cover-alt", "warning", "", `бракує: ${noAlt.map(k => "cover." + k).join(", ")}`);
   }
 
   // Правила, яких система навчилася сама.
