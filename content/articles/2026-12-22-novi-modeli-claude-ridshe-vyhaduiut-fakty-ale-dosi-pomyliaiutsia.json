@@ -1,0 +1,77 @@
+{
+ "slug": "novi-modeli-claude-ridshe-vyhaduiut-fakty-ale-dosi-pomyliaiutsia",
+ "title": "Нові моделі Claude рідше вигадують факти, але досі помиляються",
+ "excerpt": "Одна з них уже доступна безплатно. Незалежний тест показав прогрес, але не в усьому.",
+ "bodyMd": "Американська компанія Anthropic 21 грудня випустила дві нові моделі свого ШІ-помічника Claude — Opus 5.6 і Sonnet 5.6.\n\nSonnet 5.6 стала основною для тих, хто користується Claude безплатно, [повідомила компанія](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). Opus 5.6 доступна [лише в платних планах](https://claude.com/pricing).\n\nДля журналістів головне — точність. Її перевірила компанія Artificial Analysis, яка тестує моделі різних розробників. У її тесті на знання фактів AA-Omniscience модель може відповісти або визнати, що не знає. ==Коли Sonnet 5.6 не дала правильної відповіді, у 35% випадків вона помилилася, а не визнала, що не знає.== У Sonnet 5.5 було 43%. В Opus цей показник знизився з 50% у версії 5.5 до 31% у новій, [ідеться в огляді Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6). Правильно Sonnet 5.6 відповіла на 72% запитань, Opus 5.6 — на 76%. Моделі тестували на максимальних налаштуваннях. Тож факти після ШІ однаково треба перевіряти.\n\nПрогрес є не в усьому. У тесті AA-Briefcase, де Artificial Analysis оцінює багатокрокову роботу з інформацією, обидві моделі поступилися своїм попередницям.\n\nAnthropic розповідає і про сторонній тест, але не каже, хто його провів. Sonnet 5.6 перевірила 540 сторінок корпоративних документів і знайшла 94% навмисно доданих помилок, попередня версія — 65%.\n\nВодночас Anthropic обмежила нові моделі. Частину запитів із біології, криптографії та кібербезпеки вони блокують або передають старішим версіям. Компанія визнає, що це може завадити й корисній роботі. Крім того, Opus 5.6 не допомагає досліджувати, як навчати нові мовні моделі з нуля: такі запити передають старішій версії. Чимало розробників і дослідників назвали це обмеження антиконкурентним, [пише SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).\n\n---\n\n*Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) і [SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "штучний інтелект",
+  "Claude",
+  "Anthropic"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-22-v4",
+ "preparedAt": "2026-12-22",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«21 грудня», «540 сторінок», «94%», «65%» — https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6; «35%», «43%», «знизився з 50% у версії 5.5 до 31%», «72%», «76%» — https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6; «лише в платних планах» — https://claude.com/pricing. Дослівний текст перших двох сторінок звірено"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Обмеження тесту названо: «Моделі тестували на максимальних налаштуваннях»; спад показано: «обидві моделі поступилися своїм попередницям»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Оголошення компанії https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6 і звіт тестувальника https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6; про критику — власний матеріал видання https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/"
+  },
+  {
+   "lesson": "context",
+   "evidence": "«Artificial Analysis, яка тестує моделі різних розробників», «модель може відповісти або визнати, що не знає»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Людей у тексті немає; назви компаній і тесту з джерел: «У тесті AA-Briefcase, де Artificial Analysis оцінює»"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Переказ власною структурою, прямих цитат немає: «назвали це обмеження антиконкурентним»"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/claude-logo-cover.jpg",
+  "sourceUrl": "https://www.anthropic.com/press-kit",
+  "licence": "логотип з офіційного пресзбірника компанії в новині про цю компанію (правило Андрія Яніцького, 17.12.2026)",
+  "alt": "Логотип Claude на білому тлі",
+  "caption": {
+   "uk": "Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit).",
+   "en": "Claude logo. Image: [Anthropic](https://www.anthropic.com/press-kit).",
+   "crh": "Claude logotipi. Resim: [Anthropic](https://www.anthropic.com/press-kit)."
+  },
+  "altEn": "Claude logo on a white background",
+  "altCrh": "Beyaz fonda Claude logotipi"
+ },
+ "coverApproval": {
+  "by": "Андрій Яніцький",
+  "at": "2026-12-22T15:11:00+02:00",
+  "file": "/img/news/claude-logo-cover.jpg",
+  "quote": "погоджую,дозволяю"
+ },
+ "titleEn": "New Claude models make up facts less often but still get things wrong",
+ "excerptEn": "One of them is already available for free. An independent test found progress, but not across the board.",
+ "bodyMdEn": "On 21 December, the US company Anthropic released two new models of its AI assistant Claude: Opus 5.6 and Sonnet 5.6.\n\nSonnet 5.6 is now the default for people who use Claude for free, [the company said](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). Opus 5.6 is available [only on paid plans](https://claude.com/pricing).\n\nFor journalists, what matters most is accuracy. It was tested by Artificial Analysis, a company that evaluates models from different developers. In its factual knowledge test, AA-Omniscience, a model can either answer or admit that it does not know. ==When Sonnet 5.6 did not give a correct answer, in 35% of cases it got the answer wrong rather than admitting it did not know.== For Sonnet 5.5, the figure was 43%. For Opus, it fell from 50% in version 5.5 to 31% in the new one, [according to the Artificial Analysis review](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6). Sonnet 5.6 answered 72% of the questions correctly, and Opus 5.6 answered 76%. The models were tested at their maximum settings. Facts provided by AI therefore still need to be checked.\n\nNot everything has improved. In AA-Briefcase, a test in which Artificial Analysis assesses multi-step work with information, both models scored below their predecessors.\n\nAnthropic also describes an external test but does not say who carried it out. Sonnet 5.6 checked 540 pages of corporate documents and found 94% of the errors planted in them, compared with 65% for the previous version.\n\nAt the same time, Anthropic has placed limits on the new models. They block some requests related to biology, cryptography and cybersecurity, or pass them to older versions. The company acknowledges that this may also get in the way of useful work. In addition, Opus 5.6 does not help with research into how to train new language models from scratch: such requests are passed to an older version. Many developers and researchers have called this restriction anticompetitive, [SiliconANGLE reports](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).\n\n---\n\n*Claude logo. Image: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*Based on material from [Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) and [SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).*\n\n*This text was generated automatically to a brief from the NGO ProMedia and translated using Claude, a product of Anthropic, the company this story is about. The decision to publish was made by Andrii Ianitskyi.*",
+ "titleCrh": "Yañı Claude modelleri faktlarnı daa az uydura, amma alâ daa yañlışa",
+ "excerptCrh": "Olardan biri endi bedava qullanıla bile. Mustaqil test ilerilevni kösterdi, amma er şeyde degil.",
+ "bodyMdCrh": "Amerikan Anthropic şirketi 21 dekabrde Claude suniy zekâ yardımcısınıñ eki yañı modelini çıqardı: Opus 5.6 ve Sonnet 5.6.\n\nSonnet 5.6 Claude’nı bedava qullanğanlar içün esas model oldı, dep [bildirdi şirket](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6). Opus 5.6 [tek paralı planlarda](https://claude.com/pricing) bar.\n\nJurnalistler içün eñ müimi — doğrulıq. Onı çeşit şirketlerniñ modellerini teşkergen Artificial Analysis şirketi sınadı. Onıñ faktlarnı bilüv boyunca AA-Omniscience testinde model cevap bere ya da bilmegenini tanıy bile. ==Sonnet 5.6 doğru cevap bermegende, 35% allarda bilmegenini tanımadı, yañlış cevap berdi.== Sonnet 5.5’te bu kösterge 43% edi. Opus’ta o, 5.5 versiyasındaki 50%’ten yañı versiyada 31%’ge endi, [dep yazıla Artificial Analysis tedqiqatında](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6). Sonnet 5.6 suallerniñ 72%’ine, Opus 5.6 ise 76%’ine doğru cevap berdi. Modeller eñ yüksek sazlamalarda sınaldı. Demek, suniy zekâ bergen faktlarnı yine de teşkermek kerek.\n\nİlerilev er şeyde yoq. Artificial Analysis malümatnen çoq basamaqlı çalışuvnı qıymetlegen AA-Briefcase testinde eki model de evelki versiyalarından aşağı netice kösterdi.\n\nAnthropic tış bir test aqqında da ikâye ete, amma onı kim keçirgenini aytmay. Sonnet 5.6 korporativ vesiqalarnıñ 540 saifesini teşkerdi ve qasten qoşulğan hatalarnıñ 94%’ini taptı, evelki versiya ise 65%’ini.\n\nAynı vaqıtta Anthropic yañı modellerni sıñırladı. Olar biologiya, kriptografiya ve kiberhavfsızlıqqa dair suallerniñ bir qısmını blok ete ya da eski versiyalarğa yollay. Şirket bu faydalı işke de keder ete bilecegini tanıy. Bundan ğayrı, Opus 5.6 yañı til modellerini sıfırdan nasıl ögretmek kerekligini tedqiq etmege yardım etmey: böyle sualler eski versiyağa yollana. Çoq işlep çıqarıcı ve tedqiqatçı bu sıñırlavnı reqabetke qarşı dep adlandırdı, [dep yaza SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/).\n\n---\n\n*Claude logotipi. Resim: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*[Anthropic](https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6), [Artificial Analysis](https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6) ve [SiliconANGLE](https://siliconangle.com/2026/12/21/anthropic-ships-claude-opus-5-6-and-sonnet-5-6-amid-backlash-over-its-pretraining-block/) malzemeleri esasında.*\n\n*Bu metin «ProMedia» CT teknik vazifesi boyunca, haberde bahsi keçken Anthropic şirketiniñ mahsulatı olğan Claude yardımınen avtomatik şekilde azırlandı ve tercime etildi. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+ "approvedBy": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "at": "2026-12-22T15:14:00+02:00",
+  "quote": "15:11 «погоджую,дозволяю» (обкладинка, фактчек); 15:14 «Так» — на питання «Погоджуєте ці зміни й публікацію новини на news.promedia.report сьогодні о 17:00 або в наступне вільне вікно?»",
+  "session": "claude.ai, проєкт ProMedia News"
+ },
+ "decision": "Andrii Ianitskyi",
+ "publishAt": "2026-12-22T17:00:00+02:00"
+}
