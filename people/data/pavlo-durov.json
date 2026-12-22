@@ -1,0 +1,61 @@
+{
+ "slug": "pavlo-durov",
+ "group": "intl",
+ "country": "ОАЕ",
+ "kind": "other",
+ "name": {
+  "uk": "Павло Дуров",
+  "en": "Pavel Durov"
+ },
+ "sort": {
+  "uk": "Дуров Павло",
+  "en": "Durov Pavel"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "засновник і гендиректор Telegram, співзасновник «ВКонтакте»",
+  "en": "founder and CEO of Telegram, co-founder of VKontakte"
+ },
+ "summary": {
+  "uk": "Підприємець родом із Росії, засновник месенджера Telegram.",
+  "en": "Russian-born entrepreneur, founder of the Telegram messenger."
+ },
+ "bio": {
+  "uk": "Павло Дуров — підприємець, народився 1984 року в Санкт-Петербурзі. У 2006 році разом із братом запустив соцмережу «ВКонтакте», у 2013 році — месенджер Telegram.\n\nУ серпні 2024 року його затримали у Франції: слідство перевіряє, чи причетна платформа до злочинів її користувачів, зокрема шахрайства й наркоторгівлі. Дуров заперечує звинувачення; у березні 2025 року йому дозволили виїхати в Дубай. Станом на вересень 2026 року вироку немає.\n\nУ липні 2026 року ФСБ Росії звинуватила його у сприянні тероризму, заявивши, що Telegram не видаляв каналів, які нібито використовували українські спецслужби."
+ },
+ "facts": [
+  [
+   "Компанії",
+   "Telegram, раніше «ВКонтакте»"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Euronews: Дуров повернувся до Дубая під час французького розслідування",
+   "url": "https://www.euronews.com/2025/03/17/telegrams-ceo-durov-returns-to-dubai-amid-french-probe-into-alleged-criminal-activity"
+  },
+  {
+   "title": "Настоящее Время: справа проти Дурова в Росії",
+   "url": "https://www.currenttime.tv/a/33817627.html"
+  },
+  {
+   "title": "Who's Legacy: Pavel Durov",
+   "url": "https://whoslegacy.com/magazine/pavel-durov"
+  },
+  {
+   "title": "Martin Cid Magazine: Pavel Durov",
+   "url": "https://www.martincid.com/people/pavel-durov/"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.euronews.com/2025/03/17/telegrams-ceo-durov-returns-to-dubai-amid-french-probe-into-alleged-criminal-activity",
+  "quote": "Pavel Durov, the Russian-born founder of the messaging app Telegram"
+ },
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Дуров"
+  ]
+ },
+ "updated": "2026-12-23"
+}

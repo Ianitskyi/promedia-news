@@ -1,0 +1,63 @@
+{
+ "slug": "vitalii-deineha",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Віталій Дейнега",
+  "en": "Vitalii Deineha"
+ },
+ "sort": {
+  "uk": "Дейнега Віталій",
+  "en": "Deineha Vitalii"
+ },
+ "aliases": [
+  "Vitaliy Deynega"
+ ],
+ "role": {
+  "uk": "ексзаступник міністра оборони, засновник фонду «Повернись живим», блогер",
+  "en": "former deputy defence minister, founder of the Come Back Alive foundation, blogger"
+ },
+ "summary": {
+  "uk": "Журналіст і волонтер, засновник фонду «Повернись живим».",
+  "en": "Journalist and volunteer, founder of the Come Back Alive foundation."
+ },
+ "bio": {
+  "uk": "Віталій Дейнега — український журналіст, блогер і волонтер. У 2014 році заснував фонд «Повернись живим», один із найбільших фондів допомоги українським військовим, і очолював його до 2020 року.\n\nУ лютому — вересні 2023 року був заступником міністра оборони України з питань цифрового розвитку. З 2015 року веде блог в «Українській правді»."
+ },
+ "facts": [
+  [
+   "Організація",
+   "фонд «Повернись живим» (засновник)"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "ZMINA: журналіст і волонтер Віталій Дейнега став заступником міністра оборони",
+   "url": "https://zmina.info/news/zhurnalist-i-volonter-vitalij-dejnega-stav-zastupnykom-ministra-oborony-ukrayiny/"
+  },
+  {
+   "title": "Mind: досьє Віталія Дейнеги",
+   "url": "https://mind.ua/persons/4417-dejnega-vitalij-olegovich"
+  },
+  {
+   "title": "StopCor: досьє Віталія Дейнеги",
+   "url": "https://www.stopcor.org/ukr/dossier-person/person-vitalij-dejnega.html"
+  },
+  {
+   "title": "My.ua: Віталій Дейнега",
+   "url": "https://my.ua/uk/persons/vitalii-deinega"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://zmina.info/news/zhurnalist-i-volonter-vitalij-dejnega-stav-zastupnykom-ministra-oborony-ukrayiny/",
+  "quote": "Журналіст і волонтер Віталій Дейнега став заступником міністра оборони України"
+ },
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Дейнега"
+  ]
+ },
+ "updated": "2026-12-23"
+}

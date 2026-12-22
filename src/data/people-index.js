@@ -2113,6 +2113,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vitalii-deineha",
+    "tag": "Віталій Дейнега",
+    "aliases": [
+      "Vitaliy Deynega"
+    ],
+    "name": {
+      "uk": "Віталій Дейнега",
+      "en": "Vitalii Deineha"
+    },
+    "role": {
+      "uk": "ексзаступник міністра оборони, засновник фонду «Повернись живим», блогер",
+      "en": "former deputy defence minister, founder of the Come Back Alive foundation, blogger"
+    },
+    "summary": {
+      "uk": "Журналіст і волонтер, засновник фонду «Повернись живим».",
+      "en": "Journalist and volunteer, founder of the Come Back Alive foundation."
+    }
+  },
+  {
     "slug": "vitalii-liaska",
     "tag": "Віталій Ляска",
     "aliases": [
@@ -9084,6 +9103,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Чеський кіноісторик, який у міжнародній групі науковців досліджував, чому фільм «Три горішки для Попелюшки» став культовим у Німеччині й Норвегії.",
       "en": "Czech film historian who, in an international research group, studied why Three Wishes for Cinderella became a cult film in Germany and Norway."
+    }
+  },
+  {
+    "slug": "pavlo-durov",
+    "tag": "Павло Дуров",
+    "aliases": [],
+    "name": {
+      "uk": "Павло Дуров",
+      "en": "Pavel Durov"
+    },
+    "role": {
+      "uk": "засновник і гендиректор Telegram, співзасновник «ВКонтакте»",
+      "en": "founder and CEO of Telegram, co-founder of VKontakte"
+    },
+    "summary": {
+      "uk": "Підприємець родом із Росії, засновник месенджера Telegram.",
+      "en": "Russian-born entrepreneur, founder of the Telegram messenger."
     }
   },
   {
