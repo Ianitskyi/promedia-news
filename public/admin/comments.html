@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Модерація коментарів — ПроМедіа</title>
+<style>
+  body { font: 15px/1.5 system-ui, sans-serif; margin: 0 auto; max-width: 920px; padding: 24px; color: #1d1d1b; }
+  nav button { margin-right: 6px; padding: 6px 12px; border: 1px solid #bbb; background: #fff; border-radius: 6px; cursor: pointer; }
+  nav button[aria-pressed="true"] { background: #1d1d1b; color: #fff; }
+  .c { border: 1px solid #ddd; border-radius: 8px; padding: 12px 14px; margin: 12px 0; }
+  .meta { color: #666; font-size: 13px; }
+  .body { white-space: pre-wrap; margin: 8px 0; }
+  .acts button { margin-right: 6px; padding: 4px 10px; border-radius: 6px; border: 1px solid #bbb; background: #fff; cursor: pointer; }
+  .warn { color: #a3160d; font-weight: 600; }
+</style>
+</head>
+<body>
+<h1>Модерація коментарів</h1>
+<nav>
+  <button data-s="pending" aria-pressed="true">Чекають</button>
+  <button data-s="reported">Зі скаргами</button>
+  <button data-s="approved">Опубліковані</button>
+  <button data-s="rejected">Відхилені</button>
+  <button data-s="removed">Зняті</button>
+</nav>
+<div id="list" aria-live="polite"></div>
+<script>
+(function () {
+  let status = "pending";
+  const list = document.getElementById("list");
+  const el = (t, c, txt) => { const e = document.createElement(t); if (c) e.className = c; if (txt != null) e.textContent = txt; return e; };
+  async function act(id, action) {
+    await fetch(`/api/admin/comments/${id}`, { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify({ action }) });
+    load();
+  }
+  async function block(readerId, on) {
+    const reason = on ? prompt("Причина блокування (бачить лише редакція)") : "";
+    if (on && reason === null) return;
+    await fetch(`/api/admin/readers/${readerId}/${on ? "block" : "unblock"}`, { method: "POST", credentials: "same-origin", headers: { "content-type": "application/json" }, body: JSON.stringify({ reason }) });
+    load();
+  }
+  async function load() {
+    list.textContent = "Завантаження…";
+    const r = await fetch(`/api/admin/comments?status=${status}`, { credentials: "same-origin" });
+    if (r.status === 401) { location.href = "/admin/"; return; }
+    const { comments } = await r.json();
+    list.textContent = comments.length ? "" : "Порожньо.";
+    for (const c of comments) {
+      const box = el("div", "c");
+      const meta = el("div", "meta", `${c.author} · ${c.created_at} UTC · до статті «${c.title}»`);
+      if (c.open_reports) meta.append(" ", el("span", "warn", `скарг: ${c.open_reports}`));
+      if (c.blocked_at) meta.append(" ", el("span", "warn", "заблокований"));
+      const a = el("a", null, " відкрити"); a.href = `/article/${c.slug}#comments`; a.target = "_blank"; meta.append(a);
+      box.append(meta, el("p", "body", c.body));
+      const acts = el("div", "acts");
+      const btn = (label, fn) => { const b = el("button", null, label); b.onclick = fn; acts.append(b); };
+      if (c.status !== "approved") btn("Схвалити", () => act(c.id, "approve"));
+      if (c.status === "pending") btn("Відхилити", () => act(c.id, "reject"));
+      if (c.status === "approved") btn("Зняти", () => act(c.id, "remove"));
+      if (c.status === "approved") btn(c.editors_pick ? "Прибрати «Вибір редакції»" : "Вибір редакції", () => act(c.id, c.editors_pick ? "unpick" : "pick"));
+      if (c.open_reports) btn("Скарги безпідставні", () => act(c.id, "dismiss_reports"));
+      if (c.reader_id) btn(c.blocked_at ? "Розблокувати автора" : "Заблокувати автора", () => block(c.reader_id, !c.blocked_at));
+      box.append(acts);
+      list.append(box);
+    }
+  }
+  document.querySelectorAll("nav button").forEach((b) => b.onclick = () => {
+    status = b.dataset.s;
+    document.querySelectorAll("nav button").forEach((x) => x.setAttribute("aria-pressed", String(x === b)));
+    load();
+  });
+  load();
+})();
+</script>
+</body>
+</html>
