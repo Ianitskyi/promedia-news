@@ -27,7 +27,7 @@
     nameErr: "This name can’t be used: it needs 2 to 40 characters, with no links or words such as “ProMedia” or “admin”.",
     err: "Something went wrong. Please try again.", rate: "Too many comments. Try again in a few minutes.",
   }, crh: {
-    ranks: { reader: "Oquyıcı", intern: "Stajör", reporter: "Muhbir" },
+    ranks: { reader: "Oquyıcı", intern: "Stajyer", reporter: "Muhbir" },
     login: "Yorum yazmaq içün kiriñiz", logout: "Çıqmaq", placeholder: "Yorumıñız", send: "Yibermek",
     pending: "Moderatsiyanı bekley", helpful: "Faydalı", report: "Şikâyet etmek", pick: "Redaktsiyanıñ saylavı",
     sent: "Sağ oluñız! Yorum moderatsiyadan soñ peyda olacaq.", published: "Yorum neşir etildi.",
