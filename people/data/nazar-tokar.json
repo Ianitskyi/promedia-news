@@ -1,0 +1,53 @@
+{
+ "slug": "nazar-tokar",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Назар Токар",
+  "en": "Nazar Tokar"
+ },
+ "sort": {
+  "uk": "Токар Назар",
+  "en": "Tokar Nazar"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "програміст, керівник проєкту Kremlingram",
+  "en": "programmer, head of the Kremlingram project"
+ },
+ "summary": {
+  "uk": "Досліджує небезпеки Telegram і його зв'язки з Росією.",
+  "en": "Investigates the risks of Telegram and its ties to Russia."
+ },
+ "bio": {
+  "uk": "Назар Токар — український програміст і керівник проєкту Kremlingram, який досліджує небезпеки Telegram за відкритими джерелами. Веде блог Tokar.ua.\n\nУ 2024 році Texty.org.ua опублікували його статтю «Вісім доказів небезпеки телеграму — одного з найуспішніших російських проєктів»."
+ },
+ "facts": [
+  [
+   "Проєкти",
+   "Kremlingram, Tokar.ua"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Токар"
+  ]
+ },
+ "sources": [
+  {
+   "title": "dev.ua: керівник Kremlingram про збір даних",
+   "url": "https://dev.ua/news/nazar-tokar-pro-zbir-danykh-telegram-1725348157"
+  },
+  {
+   "title": "Texty.org.ua: вісім доказів небезпеки телеграму",
+   "url": "https://texty.org.ua/articles/112268/visim-dokaziv-nebezpeky-telehrama-odnoho-z-najuspishnishyh-rosijskyh-proektiv/"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://dev.ua/news/nazar-tokar-pro-zbir-danykh-telegram-1725348157",
+  "quote": "Назар Токар, програміст та керівник проєкту Kremlingram"
+ }
+}

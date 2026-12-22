@@ -1,0 +1,53 @@
+{
+ "slug": "alona-yakhno",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Альона Яхно",
+  "en": "Alona Yakhno"
+ },
+ "sort": {
+  "uk": "Яхно Альона",
+  "en": "Yakhno Alona"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка, блогерка",
+  "en": "journalist, blogger"
+ },
+ "summary": {
+  "uk": "Блогерка й політична оглядачка.",
+  "en": "Blogger and political commentator."
+ },
+ "bio": {
+  "uk": "Альона Яхно — українська журналістка, блогерка й політична оглядачка. Працювала журналісткою в українських медіа і пресекретаркою Київської прокуратури.\n\nПублікує колонки на сайтах телеканалу «Прямий» і «Телеграф», пише про політику й суспільство."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "політичні колонки, блог"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Яхно"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Прямий: Альона Яхно",
+   "url": "https://prm.ua/authors/alona-yakhno/"
+  },
+  {
+   "title": "Телеграф: Альона Яхно",
+   "url": "https://telegraf.com.ua/ukr/author-22875.html"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://prm.ua/authors/alona-yakhno/",
+  "quote": "Альона Яхно – відома українська блогерка та політичний оглядач"
+ }
+}

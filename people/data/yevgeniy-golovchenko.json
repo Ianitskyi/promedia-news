@@ -1,0 +1,53 @@
+{
+ "slug": "yevgeniy-golovchenko",
+ "group": "intl",
+ "country": "Данія",
+ "kind": "expert",
+ "name": {
+  "uk": "Євгеній Головченко",
+  "en": "Yevgeniy Golovchenko"
+ },
+ "sort": {
+  "uk": "Головченко Євгеній",
+  "en": "Golovchenko Yevgeniy"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідник дезінформації, Копенгагенський університет",
+  "en": "disinformation researcher, University of Copenhagen"
+ },
+ "summary": {
+  "uk": "Вивчає пропаганду, дезінформацію й цензуру в соцмережах.",
+  "en": "Studies propaganda, disinformation and censorship on social media."
+ },
+ "bio": {
+  "uk": "Євгеній Головченко — політолог, асистент-професор Копенгагенського університету. Вивчає дезінформацію, пропаганду й цензуру в соцмережах методами обчислювальних соціальних наук.\n\nАвтор дослідження про наслідки блокування «ВКонтакте» в Україні, опублікованого в The Journal of Politics (2022)."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "політична комунікація, дезінформація"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Головченко"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Копенгагенський університет: профіль",
+   "url": "https://researchprofiles.ku.dk/en/persons/yevgeniy-golovchenko/"
+  },
+  {
+   "title": "The Journal of Politics: про дослідження блокування «ВКонтакте»",
+   "url": "https://www.journals.uchicago.edu/journals/jop/pr/220310"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://researchprofiles.ku.dk/en/persons/yevgeniy-golovchenko/",
+  "quote": "Yevgeniy Golovchenko - University of Copenhagen Research Portal"
+ }
+}

@@ -1,0 +1,53 @@
+{
+ "slug": "anton-shvets",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Антон Швець",
+  "en": "Anton Shvets"
+ },
+ "sort": {
+  "uk": "Швець Антон",
+  "en": "Shvets Anton"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "блогер, військовослужбовець",
+  "en": "blogger, serviceman"
+ },
+ "summary": {
+  "uk": "Блогер і економічний оглядач, співзасновник партії «Демократична Сокира».",
+  "en": "Blogger and economic commentator, co-founder of the Democratic Axe party."
+ },
+ "bio": {
+  "uk": "Антон Швець — український блогер, військовослужбовець, економічний експерт. Співзасновник партії «Демократична Сокира».\n\nПублікує колонки в «Українській правді», NV і на сайті 24 Каналу."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "блог, економічні колонки"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Швець"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Українська правда: колонки Антона Швеця",
+   "url": "https://www.pravda.com.ua/authors/64c8c025b3573/"
+  },
+  {
+   "title": "24 Канал: Антон Швець",
+   "url": "https://24tv.ua/anton-shvets_tag10562/"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://www.pravda.com.ua/authors/64c8c025b3573/",
+  "quote": "Антон Швець - військовослужбовець, блогер, економічний експерт"
+ }
+}
