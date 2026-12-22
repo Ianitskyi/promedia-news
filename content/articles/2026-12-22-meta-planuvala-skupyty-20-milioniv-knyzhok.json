@@ -1,0 +1,53 @@
+{
+ "slug": "meta-planuvala-skupyty-20-milioniv-knyzhok",
+ "title": "Meta планувала скупити й розрізати до 20 мільйонів книжок, щоб навчати ШІ",
+ "excerpt": "Про це свідчать внутрішні документи компанії, які оприлюднили в судових справах про авторські права.",
+ "bodyMd": "Американська компанія Meta планувала купити й відсканувати до 20 мільйонів друкованих книжок, щоб навчати на них штучний інтелект (ШІ). Для швидкості книжкам мали зрізати корінці.\n\nПро це йдеться у внутрішніх документах власниці Facebook та Instagram, які оприлюднили в межах судових справ про авторські права. Першим про них [написало Politico](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), в Україні на них звернуло увагу [видання «Читомо»](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/).\n\nПроєкт назвали Project Vellum. Його ймовірна мета — 20 мільйонів книжок, половина того, що має Google, [сказано в документі для керівництва Meta](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf). Там розглядали й велику угоду: мільйон книжок за один-два тижні, від 20 до 80 мільйонів доларів. Наприкінці жовтня 2025 року на [слайді внутрішньої презентації](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf) було 2,39 мільйона придбаних книжок і 1,23 мільйона відсканованих.\n\nРаніше компанія навчала моделі на книжках із піратських сайтів, [пише видання 404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai). Відмовитися від них Meta вирішила після рішення американського суду у справі іншого розробника ШІ, Anthropic. У презентації його переказали так: ==вчити ШІ на книжках із піратських сайтів — «не окей», а купити книжку, зрізати корінець і відсканувати сторінки — «нормально»==.\n\n«Суди визнали цю практику добросовісним використанням, як ми бачили у справі Anthropic», — відповіли в Meta. У США ця норма за певних умов дозволяє брати чужі твори без згоди автора. Чи триває проєкт досі, компанія не сказала.\n\nВидавці, які судяться з Meta, вважають, що купувати книжки їй було дешевше, ніж платити за ліцензії. Адвокат **Меттью Баттерік**, який веде кілька справ проти ШІ-компаній, сказав Politico, що інші суди можуть не погодитися з рішенням щодо Anthropic.\n\n---\n\n*Сканер книжок в Internet Archive, некомерційній цифровій бібліотеці. Сан-Франциско, США, 23 лютого 2008 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n\n*Джерела: документи у справі Kadrey v. Meta ([презентація](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf), [документ для керівництва](https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf)), [Politico](https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html), [404 Media](https://404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai), [«Читомо»](https://chytomo.com/meta-planuvala-znyshchyty-do-20-miljoniv-knyzhok-dlia-navchannia-shi/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа».*",
+ "cover": {
+  "commonsFile": "Internet Archive book scanner 1.jpg",
+  "width": 1600,
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Internet_Archive_book_scanner_1.jpg",
+  "alt": "Розгорнута книжка під склом у сканері",
+  "caption": {
+   "uk": "Сканер книжок в Internet Archive, некомерційній цифровій бібліотеці. Сан-Франциско, США, 23 лютого 2008 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧."
+  }
+ },
+ "preparedAt": "2026-12-22",
+ "tags": [
+  "Новини",
+  "Meta",
+  "штучний інтелект",
+  "авторське право",
+  "книжки"
+ ],
+ "decision": "Andrii Ianitskyi",
+ "cardStyle": "image",
+ "isImportant": false,
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«2,39 мільйона придбаних книжок» і «1,23 мільйона відсканованих» — слайд 8, https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf; «20 мільйонів книжок», «від 20 до 80 мільйонів доларів» — https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "«ймовірна мета» — у документі likely in the range of; «Там розглядали й велику угоду» — potentially; що книжки викидали, у відкритих нам документах не сказано, тому «зрізати корінці»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Відкрито самі судові документи: https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.19.pdf і https://storage.courtlistener.com/recap/gov.uscourts.cand.415175/gov.uscourts.cand.415175.889.20.pdf; Politico прочитано в передруку Yahoo https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html"
+  },
+  {
+   "lesson": "context",
+   "evidence": "«власниці Facebook та Instagram», «іншого розробника ШІ, Anthropic», «У США ця норма за певних умов дозволяє брати чужі твори без згоди автора»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "«**Меттью Баттерік**, який веде кілька справ проти ШІ-компаній» — Matthew Butterick, https://www.yahoo.com/news/politics/articles/project-vellum-inside-meta-effort-100000838.html"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Власна структура; дослівно лише цитата «Суди визнали цю практику добросовісним використанням» і слова зі слайда «не окей», «нормально»"
+  }
+ ],
+ "revision": "2026-12-22-v1"
+}
