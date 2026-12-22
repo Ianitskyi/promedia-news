@@ -1,0 +1,162 @@
+{
+  "slug": "sud-zakryv-spravu-ostannoho-obvynuvachenoho-napad-na-skhemy",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-22T20:35:03.905Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок не знайдено, правки першого проходу внесено правильно. Потрібні дві дрібні правки: після вставки речення про «Схеми» займенник «його» став двозначним; прикінцеві примітки мають бути курсивом. Окремо треба оновити поле cover.licence: про погодження обкладинки 22.12.2026 о 22:32 відомо із завдання, самого погодження рецензент не бачив. Сторінки джерел прочитано через WebFetch, який дає переказ і короткі цитати, а не повний текст.",
+    "factCheck": [
+      {
+        "claim": "22 грудня Голосіївський районний суд Києва закрив провадження щодо Володимира Пікалова через строки давності, невинуватим не визнав; провини він не визнавав",
+        "status": "confirmed",
+        "evidence": "Радіо Свобода: «Пікалова звільнили від кримінальної відповідальності, але невинуватим не визнали». «Детектор медіа»: «Сам Пікалов своєї провини не визнавав».",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      },
+      {
+        "claim": "Заголовок: справа про напад на «Схеми» щодо останнього обвинуваченого",
+        "status": "confirmed",
+        "evidence": "Пікалов — останній із чотирьох обвинувачених; заголовок не приписує йому самого нападу.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      },
+      {
+        "claim": "Без покарання лишилися всі четверо обвинувачених",
+        "status": "confirmed",
+        "evidence": "«Раніше покарання уникли й інші троє обвинувачених». Штрафи першої інстанції пояснено в тексті.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      },
+      {
+        "claim": "Стаття 171; до війська 24 лютого 2022 року, у серпні розгляд зупинили",
+        "status": "confirmed",
+        "evidence": "Збігається в Радіо Свобода і «Детекторі медіа».",
+        "sourceUrl": "https://detector.media/infospace/article/254912/2026-12-22-sud-zakryv-provadzhennya-shchodo-ostannogo-obvynuvachenogo-u-spravi-pro-napad-na-skhemy-v-ukreksimbanku/",
+        "fix": ""
+      },
+      {
+        "claim": "Справу щодо трьох інших закрив у березні 2025 року Київський апеляційний суд: звільнив, але не виправдав",
+        "status": "confirmed",
+        "evidence": "Рішення від 17 березня 2025 року, строки давності; суд вини не встановив, але й не виправдав.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html",
+        "fix": ""
+      },
+      {
+        "claim": "Посади Ігоря Тельбізова й Олега Осіпова",
+        "status": "confirmed",
+        "evidence": "«директор департаменту банківської безпеки Ігор Тельбізов та начальник управління внутрішньої безпеки Олег Осіпов».",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      },
+      {
+        "claim": "Вересень 2022 року: штрафи 3400 гривень і по 1700 гривень",
+        "status": "confirmed",
+        "evidence": "Вирок від 14 вересня 2022 року, суми збігаються в усіх трьох джерелах.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html",
+        "fix": ""
+      },
+      {
+        "claim": "В апеляції просили на три роки заборонити Євгену Мецгеру керівні посади в органах влади, місцевого самоврядування та на державних і комунальних підприємствах",
+        "status": "confirmed",
+        "evidence": "Джерело називає органи державної влади, місцевого самоврядування, державні чи комунальні підприємства; строк — три роки.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Оксани Максименюк, її посада й роль",
+        "status": "confirmed",
+        "evidence": "Наведений фрагмент збігається; речення в джерелі триває, три крапки це позначають. Посада: «керівниця юридичного напрямку Інституту розвитку регіональної преси»; представляла «Схеми» в суді.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html",
+        "fix": ""
+      },
+      {
+        "claim": "Євген Мецгер, за даними Радіо Свобода, наказав охороні забрати камери",
+        "status": "confirmed",
+        "evidence": "«наказав охороні «забрати камери» в журналістів». Атрибуція правильна.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      },
+      {
+        "claim": "Сам пан Євген у суді це заперечував і казав, що його провокували",
+        "status": "confirmed",
+        "evidence": "Він казав, що «не давав ніяких вказівок відносно журналістів» і що його «начебто провокували». Ця позиція є в матеріалі 2025 року; у новинах від 22.12.2026 її не знайдено.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html",
+        "fix": ""
+      },
+      {
+        "claim": "Відеозапис стерли",
+        "status": "confirmed",
+        "evidence": "Камери й картки пам'яті відібрали, записане відео видалили.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html",
+        "fix": ""
+      },
+      {
+        "claim": "Знімальну групу не випускали близько години",
+        "status": "confirmed",
+        "evidence": "«Журналістів близько години не випускали з приміщення». Атрибуція правильна.",
+        "sourceUrl": "https://detector.media/infospace/article/254912/2026-12-22-sud-zakryv-provadzhennya-shchodo-ostannogo-obvynuvachenogo-u-spravi-pro-napad-na-skhemy-v-ukreksimbanku/",
+        "fix": ""
+      },
+      {
+        "claim": "Розслідування опублікували через три дні, 7 жовтня",
+        "status": "confirmed",
+        "evidence": "«7 жовтня 2021 року «Схеми» опублікували матеріал»; конфлікт був 4 жовтня.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      },
+      {
+        "claim": "Банер «Читайте також»",
+        "status": "confirmed",
+        "evidence": "Заголовок на сайті збігається дослівно.",
+        "sourceUrl": "https://news.promedia.report/article/vyroky-za-zlochyny-proty-zhurnalistiv-2026-bez-pozbavlennia-voli",
+        "fix": ""
+      },
+      {
+        "claim": "Чи набрала ухвала від 22 грудня законної сили",
+        "status": "unverifiable",
+        "evidence": "Тексту ухвали не бачили. У новині такого твердження немає, правка не потрібна.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-zakryttya-spravy-volodymyr-pikalov/33925907.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Голосіївський районний суд звільнив його від кримінальної відповідальності, бо минули строки давності, але невинуватим не визнав. Сам пан Володимир провини не визнавав.",
+        "problem": "Після вставленого речення «„Схеми“ — його проєкт…» слово «його» стоїть поруч із Радіо Свобода, а не з Володимиром Пікаловим.",
+        "fix": "Голосіївський районний суд звільнив пана Володимира від кримінальної відповідальності, бо минули строки давності, але невинуватим не визнав. Сам він провини не визнавав."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Технічні примітки — наприкінці після лінії ---, курсивом",
+        "fragment": "За матеріалами Радіо Свобода і «Детектора медіа». / Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа».",
+        "fix": "*За матеріалами Радіо Свобода і «Детектора медіа».* / *Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа».*"
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій (16.12.2026)",
+        "fragment": "cover.licence: «це зображення ще не погоджено»",
+        "fix": "Перед випуском замінити позначку на запис про погодження саме цього URL: дата, час 22.12.2026 22:32 і дослівні слова редактора."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "title",
+        "fix": "Під час перекладу додати підтверджений контекст: Київ або Україна, державний банк, Радіо Свобода."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку завантажено (1200×630) і переглянуто. Підпис збігається з підписом Радіо Свобода. Осіб звірено лише за цим підписом; автора знімка в отриманому тексті сторінки не названо.",
+        "whereInText": "обкладинка",
+        "sourceHint": "https://www.radiosvoboda.org/a/news-skhemy-napad-ukreksimbank-sud-zakryv-spravu/33350513.html"
+      }
+    ]
+  }
+}
