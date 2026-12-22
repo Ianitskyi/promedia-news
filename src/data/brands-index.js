@@ -2373,7 +2373,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Мережа просвітницьких просторів корпусу «Хартія» для взаємодії військових і цивільних: лекції, зокрема про російську пропаганду, підтримка ветеранів і родин військових.",
       "en": "A network of educational spaces run by the Khartiia Corps where soldiers and civilians meet: lectures, including on Russian propaganda, and support for veterans and military families."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/khartiia-hub.png"
   },
   {
     "slug": "hokkaido-shimbun",

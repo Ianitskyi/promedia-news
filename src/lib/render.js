@@ -1357,7 +1357,13 @@ function liveFrame(meta, imgHtml, extraClass = "") {
 }
 
 function articleCoverAlt(article, lang, fallback) {
-  return articleCoverMetadata(article, lang).alt || fallback;
+  // Опис обкладинки — мовою сторінки (рішення Андрія Яніцького, 22.12.2026): altByLang — з cover.altEn/altCrh;
+  // без перекладу іншомовна версія показує свій заголовок, а не український опис.
+  const meta = articleCoverMetadata(article, lang);
+  if (!lang || lang === "uk") return meta.alt || fallback;
+  const own = meta.altByLang && meta.altByLang[lang];
+  if (own) return own;
+  return meta.alt && !/[а-яіїєґ]/i.test(meta.alt) ? meta.alt : fallback;
 }
 
 function articleFocalStyle(article, lang, format) {

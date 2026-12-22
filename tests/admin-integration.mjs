@@ -71,6 +71,9 @@ try {
     await page.locator('#cover-url').evaluate(el => {el.value = "/img-storage/cover-uk.jpg";});
     await page.locator("#news-cover-crop .cover-x").evaluate(el => {el.value="65";el.dispatchEvent(new Event("input",{bubbles:true}));});
     await page.locator("#news-cover-crop .cover-y").evaluate(el => {el.value="35";el.dispatchEvent(new Event("input",{bubbles:true}));});
+    await page.locator("#news-cover-crop .cover-alt").fill("Золота зала");
+    await page.locator("#cover-alt-en").fill("Golden Hall");
+    await page.locator("#cover-alt-crh").fill("Altın zal");
     await page.locator("#editor-form button[type=submit]").click();
     await page.waitForFunction(() => location.hash === "#/dashboard");
     const save = writes.find(x => x.path === "/api/admin/articles");
@@ -79,6 +82,10 @@ try {
     assert.equal(payload.title, "Тестове повідомлення");
     assert.match(payload.bodyMd, /Тестова українська стаття/);
     assert.deepEqual(payload.coverCropData.desktop, {x:65,y:35});
+    assert.equal(payload.coverCropData.alt, "Золота зала");
+    assert.deepEqual(payload.coverCropData.altByLang, {en:"Golden Hall",crh:"Altın zal"}, "Cover alt translations must be saved");
+    const kept = await page.evaluate(() => window.ProMediaCoverEditor.normalize({alt:"UK",altByLang:{en:"EN",crh:" ",de:"DE"}}));
+    assert.deepEqual(kept.altByLang, {en:"EN"}, "The cover editor must not drop alt translations");
     assert.deepEqual(errors, [], "No uncaught browser errors");
     console.log("News create + payload + folded translations passed");
     await page.close();

@@ -56,6 +56,14 @@
       });
     });
     if (value && typeof value.alt === "string") result.alt = value.alt.slice(0, 500);
+    // Опис обкладинки іншими мовами (поля поруч із підписом) переживає збереження з адмінки (22.12.2026).
+    if (value && value.altByLang && typeof value.altByLang === "object") {
+      var altByLang = {};
+      ["en", "crh"].forEach(function (l) {
+        if (typeof value.altByLang[l] === "string" && value.altByLang[l].trim()) altByLang[l] = value.altByLang[l].trim().slice(0, 500);
+      });
+      if (Object.keys(altByLang).length) result.altByLang = altByLang;
+    }
     if (value && value.fit === "contain") result.fit = "contain";
     if (value && value.hideMobile === true) result.hideMobile = true;
     // «Живе» фото й відео-обкладинка (src/lib/liveMedia.js) переживають збереження з адмінки.
