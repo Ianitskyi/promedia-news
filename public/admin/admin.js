@@ -1471,6 +1471,11 @@
       '<input type="text" id="cover-caption-en" placeholder="English" value="' + escapeHtml(((a.coverCropData || {}).caption || {}).en || "") + '" />' +
       '<input type="text" id="cover-caption-crh" placeholder="Qırımtatarca" value="' + escapeHtml(((a.coverCropData || {}).caption || {}).crh || "") + '" />' +
       "</div>" +
+      '<div class="admin-field"><label>Опис зображення (alt) іншими мовами</label>' +
+      '<span class="admin-hint">Що видно на фото — для незрячих читачів і пошуковиків. Український опис — у полі «Опис зображення (alt)» під обкладинкою. Порожнє поле — ця мовна версія візьме свій заголовок.</span>' +
+      '<input type="text" id="cover-alt-en" aria-label="Опис зображення англійською" maxlength="500" placeholder="English" value="' + escapeHtml(((a.coverCropData || {}).altByLang || {}).en || "") + '" />' +
+      '<input type="text" id="cover-alt-crh" aria-label="Опис зображення кримськотатарською" maxlength="500" placeholder="Qırımtatarca" value="' + escapeHtml(((a.coverCropData || {}).altByLang || {}).crh || "") + '" />' +
+      "</div>" +
       '<div class="admin-field"><label>Обкладинка (англ, за потреби)</label>' +
       '<input type="file" id="cover-input-en" accept="image/*" />' +
       '<span class="admin-hint">За наявності англомовної версії зображення завантажте її сюди. Інакше використовуватиметься основна обкладинка.</span>' +
@@ -1781,6 +1786,12 @@
             if (el && el.value.trim()) caption[l] = el.value.trim().slice(0, 600);
           });
           if (Object.keys(caption).length) data.caption = caption;
+          var altByLang = {};
+          ["en", "crh"].forEach(function (l) {
+            var el = document.getElementById("cover-alt-" + l);
+            if (el && el.value.trim()) altByLang[l] = el.value.trim().slice(0, 500);
+          });
+          if (Object.keys(altByLang).length) data.altByLang = altByLang; else delete data.altByLang;
           var hideMobile = document.getElementById("cover-hide-mobile");
           if (hideMobile && hideMobile.checked) data.hideMobile = true; else delete data.hideMobile;
           var motion = document.getElementById("cover-motion");
