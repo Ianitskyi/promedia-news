@@ -77,6 +77,7 @@
     return '<div class="admin-section-nav">' +
       '<a class="admin-section-link' + (active === "news" ? " active" : "") + '" href="/admin#/dashboard">Новини</a>' +
       '<a class="admin-section-link' + (active === "projects" ? " active" : "") + '" href="/admin/projects.html">Проєкти</a>' +
+      '<a class="admin-section-link" href="/admin/comments.html">Коментарі</a>' +
       '<a class="admin-section-link' + (active === "research" ? " active" : "") + '" href="/admin#/subdomains">Дослідження</a>' +
     '</div>';
   }

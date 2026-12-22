@@ -52,6 +52,11 @@ export function validateDisplayName(raw) {
   return { ok: true, name };
 }
 
+/** Технічне ім'я, поки читач не вказав свого: «Читач 3717». */
+export function defaultDisplayName(readerId) {
+  return `Читач ${readerId.replace(/-/g, "").slice(0, 4).toUpperCase()}`;
+}
+
 /** Скільки монет ще можна нарахувати сьогодні з урахуванням денного ліміту. */
 export function cappedAmount(amount, earnedToday) {
   return Math.max(0, Math.min(amount, DAILY_COIN_CAP - earnedToday));

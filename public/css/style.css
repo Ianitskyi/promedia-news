@@ -1847,7 +1847,10 @@ html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { 
 .comments-bar { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; margin-bottom: 12px; font-size: .95rem; }
 .comments-login { font-weight: 600; }
 .comments-link { background: none; border: 0; padding: 0; color: inherit; text-decoration: underline; cursor: pointer; font: inherit; }
-.comments-form textarea { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid rgba(0,0,0,.25); border-radius: 8px; }
+.comments-form label { font-weight: 600; }
+.comments-form input { margin-top: 6px; }
+.comments-hint { margin: 6px 0 0; font-size: .9rem; }
+.comments-form textarea, .comments-form input { width: 100%; box-sizing: border-box; font: inherit; padding: 10px; border: 1px solid rgba(0,0,0,.25); border-radius: 8px; }
 .comments-form button { margin-top: 8px; padding: 8px 16px; border-radius: 8px; border: 0; background: #1d1d1b; color: #fff; font-weight: 600; cursor: pointer; }
 .comments-list { list-style: none; padding: 0; margin: 16px 0 0; }
 .comment { padding: 12px 0; border-bottom: 1px solid rgba(0,0,0,.08); }

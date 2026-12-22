@@ -6,7 +6,7 @@ import {
 } from "../lib/readerAuth.js";
 import {
   readerStats, rankLabel, initialCommentStatus, validateComment, validateDisplayName, awardCoins, revokeCoins,
-  deleteReaderAccount,
+  deleteReaderAccount, defaultDisplayName,
 } from "../lib/readers.js";
 import { getCurrentUser } from "../lib/auth.js";
 
@@ -45,10 +45,6 @@ export async function currentReader(request, env) {
     `SELECT r.id, r.display_name, r.blocked_at FROM reader_sessions s JOIN readers r ON r.id = s.reader_id
      WHERE s.token_hash = ? AND s.expires_at > datetime('now') AND r.deleted_at IS NULL`
   ).bind(hash).first();
-}
-
-function defaultDisplayName(sub) {
-  return `Читач ${sub.replace(/-/g, "").slice(0, 4).toUpperCase()}`;
 }
 
 export async function handleReaderRoute(request, env, url) {
@@ -93,6 +89,13 @@ export async function handleReaderRoute(request, env, url) {
       `INSERT INTO readers (id, display_name, email, last_login_at) VALUES (?, ?, ?, datetime('now'))
        ON CONFLICT(id) DO UPDATE SET email = excluded.email, last_login_at = datetime('now'), deleted_at = NULL`
     ).bind(identity.sub, defaultDisplayName(identity.sub), identity.email).run();
+    // Замість технічного «Читач 3717» беремо ім'я з профілю акаунта, якщо воно там є.
+    // Ім'я, яке читач уже вказав сам, вхід не змінює.
+    const profileName = validateDisplayName(identity.name);
+    if (profileName.ok) {
+      await db.prepare(`UPDATE readers SET display_name = ? WHERE id = ? AND display_name = ?`)
+        .bind(profileName.name, identity.sub, defaultDisplayName(identity.sub)).run();
+    }
     const token = randomToken(32);
     await db.prepare(`INSERT INTO reader_sessions (token_hash, reader_id, expires_at) VALUES (?, ?, datetime('now', ?))`)
       .bind(await sha256b64url(token), identity.sub, `+${SESSION_DAYS} days`).run();
@@ -112,7 +115,7 @@ export async function handleReaderRoute(request, env, url) {
   if (url.pathname === "/api/reader/me" && request.method === "GET") {
     if (!reader) return json({ loggedIn: false, loginUrl: "/auth/reader/login" });
     const s = await readerStats(db, reader.id);
-    return json({ loggedIn: true, displayName: reader.display_name, rank: s.rank, rankLabel: rankLabel(s.rank), coins: s.coins, blocked: !!reader.blocked_at });
+    return json({ loggedIn: true, displayName: reader.display_name, needsName: reader.display_name === defaultDisplayName(reader.id), rank: s.rank, rankLabel: rankLabel(s.rank), coins: s.coins, blocked: !!reader.blocked_at });
   }
   if (url.pathname === "/api/reader/me" && request.method === "POST") {
     if (!reader) return json({ error: "unauthenticated" }, 401);

@@ -11,6 +11,8 @@
     sent: "Дякуємо! Коментар з’явиться після модерації.", published: "Коментар опубліковано.",
     empty: "Коментарів ще немає. Будьте першими.", you: "Ви", coins: "монет", blocked: "Коментування для вашого акаунта вимкнено.",
     rules: "Правила спільноти", reasons: { spam: "Спам", abuse: "Образи", misinformation: "Неправда", privacy: "Особисті дані", other: "Інше" },
+    nameAsk: "Як вас підписати?", nameHint: "Це ім’я побачать інші читачі. Його можна змінити будь-коли.", nameSave: "Зберегти ім’я", nameEdit: "Змінити ім’я",
+    nameErr: "Це ім’я не підходить: потрібно від 2 до 40 символів, без посилань і слів «ПроМедіа», «редакція», «модератор».",
     err: "Не вдалося. Спробуйте ще раз.", rate: "Забагато коментарів поспіль. Спробуйте за кілька хвилин.",
   } : {
     login: "Sign in to comment", logout: "Sign out", placeholder: "Your comment", send: "Post",
@@ -18,12 +20,14 @@
     sent: "Thank you! Your comment will appear after moderation.", published: "Comment published.",
     empty: "No comments yet.", you: "You", coins: "coins", blocked: "Commenting is disabled for your account.",
     rules: "Community rules", reasons: { spam: "Spam", abuse: "Abuse", misinformation: "False information", privacy: "Personal data", other: "Other" },
+    nameAsk: "What name should we show?", nameHint: "Other readers will see this name. You can change it at any time.", nameSave: "Save name", nameEdit: "Change name",
+    nameErr: "This name can’t be used: it needs 2 to 40 characters, with no links or words such as “ProMedia” or “admin”.",
     err: "Something went wrong. Please try again.", rate: "Too many comments. Try again in a few minutes.",
   };
   const el = (tag, attrs = {}, text) => { const e = document.createElement(tag); Object.assign(e, attrs); if (text != null) e.textContent = text; return e; };
   const api = (path, opts = {}) => fetch(path, { credentials: "same-origin", headers: { "content-type": "application/json" }, ...opts });
 
-  async function render(message) {
+  async function render(message, editName = false) {
     app.textContent = "";
     let me, list;
     try {
@@ -34,7 +38,12 @@
 
     const bar = el("div", { className: "comments-bar" });
     if (me.loggedIn) {
-      bar.append(el("span", { className: "comments-me" }, `${me.displayName} · ${me.rankLabel} · ${me.coins} ${T.coins}`));
+      bar.append(el("span", { className: "comments-me" }, `${me.needsName ? "" : `${me.displayName} · `}${me.rankLabel} · ${me.coins} ${T.coins}`));
+      if (!me.needsName && !editName && !me.blocked) {
+        const edit = el("button", { type: "button", className: "comments-link" }, T.nameEdit);
+        edit.onclick = () => render(undefined, true);
+        bar.append(edit);
+      }
       const out = el("button", { type: "button", className: "comments-link" }, T.logout);
       out.onclick = async () => { await api("/auth/reader/logout", { method: "POST" }); render(); };
       bar.append(out);
@@ -45,7 +54,25 @@
     app.append(bar);
 
     if (me.loggedIn && me.blocked) app.append(el("p", { className: "comments-note" }, T.blocked));
-    else if (me.loggedIn) {
+    else if (me.loggedIn && (me.needsName || editName)) {
+      // Спершу ім'я, потім коментар: під «Читач 3717» не підписуємо.
+      const form = el("form", { className: "comments-form" });
+      const label = el("label", {}, T.nameAsk);
+      const input = el("input", { type: "text", name: "displayName", required: true, minLength: 2, maxLength: 40, autocomplete: "name", value: me.needsName ? "" : me.displayName });
+      label.append(input);
+      const note = el("p", { className: "comments-hint" }, T.nameHint);
+      note.setAttribute("aria-live", "polite");
+      const btn = el("button", { type: "submit" }, T.nameSave);
+      form.append(label, note, btn);
+      form.onsubmit = async (e) => {
+        e.preventDefault(); btn.disabled = true;
+        const r = await api("/api/reader/me", { method: "POST", body: JSON.stringify({ displayName: input.value }) }).catch(() => null);
+        if (r && r.ok) { render(); return; }
+        note.textContent = r && r.status === 400 ? T.nameErr : T.err;
+        btn.disabled = false;
+      };
+      app.append(form);
+    } else if (me.loggedIn) {
       const form = el("form", { className: "comments-form" });
       const ta = el("textarea", { name: "body", required: true, minLength: 2, maxLength: 2000, rows: 4, placeholder: T.placeholder });
       ta.setAttribute("aria-label", T.placeholder);
