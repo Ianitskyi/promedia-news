@@ -1,0 +1,145 @@
+{
+  "slug": "stypendiia-u-shvetsii-dlia-aspirantiv-i-vykladachiv-dedlain-17-sichnia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T23:11:51.366Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Фактичних помилок і плагіату не знайдено: дедлайн, умови, виплати, вимоги, тема Максима Дворового й дані про RWI збігаються з джерелами. Вердикт major_fixes спричинений лише правилом про ілюстрації: у полі cover.licence написано, що фото ще чекає погодження редактора. Коли погодження саме цього файлу підтверджено й зафіксовано, лишаються дрібні правки: послатися на умови на сайті самого RWI, а не на ГУРТ; сказати, що робити без сертифіката C1; прибрати узгодження «RWI почав»; уточнити «поштою»; назвати посаду Максима Дворового.",
+    "factCheck": [
+      {
+        "claim": "Заявки приймають до 17 січня 2027 року, 18:00 за Києвом",
+        "status": "confirmed",
+        "evidence": "«17 January 2027 (18:00 Kyiv time) – Application deadline»",
+        "sourceUrl": "https://rwi.careers.haileyhr.app/en-GB/job/707eb1a8-a838-4d04-b88e-764d54defae8/7bf74415-53e0-48f8-abf5-82bc1ab52d75/d1a6cd9f-1015-40b2-a6f5-033e056f6d29",
+        "fix": ""
+      },
+      {
+        "claim": "Програма триватиме з березня до червня; 60–90 днів у Лунді або робота з України з онлайн-наставником",
+        "status": "confirmed",
+        "evidence": "«The Academy runs from March to June 2027»; «Residency of 60 – 90 days at RWI in Lund» / «Remote research from Ukraine, with structured online mentorship»",
+        "sourceUrl": "https://rwi.careers.haileyhr.app/en-GB/job/707eb1a8-a838-4d04-b88e-764d54defae8/7bf74415-53e0-48f8-abf5-82bc1ab52d75/d1a6cd9f-1015-40b2-a6f5-033e056f6d29",
+        "fix": ""
+      },
+      {
+        "claim": "Для Лунда: стипендія, житло, медичне страхування, гроші на дорогу; для дистанційної участі виплат не вказано; бібліотека й наставництво — усім",
+        "status": "confirmed",
+        "evidence": "Розділ «What RWI Covers»: чотири пункти лише для residency; доступ до бібліотеки й mentorship — «All Academy Fellows»",
+        "sourceUrl": "https://rwi.careers.haileyhr.app/en-GB/job/707eb1a8-a838-4d04-b88e-764d54defae8/7bf74415-53e0-48f8-abf5-82bc1ab52d75/d1a6cd9f-1015-40b2-a6f5-033e056f6d29",
+        "fix": ""
+      },
+      {
+        "claim": "Подаватися можуть аспіранти, зокрема ті, хто здобуває другий докторський ступінь, і штатні викладачі на початку кар'єри",
+        "status": "confirmed",
+        "evidence": "«enrolled as a PhD student (including as a second doctoral degree seeker) or be a full-time early-career faculty member at a Ukrainian university»",
+        "sourceUrl": "https://rwi.careers.haileyhr.app/en-GB/job/707eb1a8-a838-4d04-b88e-764d54defae8/7bf74415-53e0-48f8-abf5-82bc1ab52d75/d1a6cd9f-1015-40b2-a6f5-033e056f6d29",
+        "fix": ""
+      },
+      {
+        "claim": "Перевагу матимуть теми про основоположні права з розділу 23; серед вимог ЄС — незалежність суспільного мовника й медіарегулятора, захист журналістів",
+        "status": "confirmed",
+        "evidence": "«Preference will be given to topics within the fundamental rights part of Chapter 23»; IBM 23.13, 23.13.1 і 23.13.2 у переліку вимог",
+        "sourceUrl": "https://www.eurointegration.com.ua/files/5/2/5256f03-23-benchmarks-eng.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні RWI почав іншу програму; Максим Дворовий — один із шести учасників і вивчає права українських користувачів на онлайн-платформах",
+        "status": "confirmed",
+        "evidence": "«In October 2026… launched its first Ukraine Research Fellowship Programme»; «six fellows»; «ways to secure Ukrainian users’ rights on online platforms»",
+        "sourceUrl": "https://rwi.lu.se/news/ukraine-research-fellowship-kicks-off/",
+        "fix": ""
+      },
+      {
+        "claim": "До заявки додають підтвердження англійської на рівні C1 або вище",
+        "status": "doubtful",
+        "evidence": "Документ справді названо в переліку, але умови дають виняток: «Applicants who cannot provide any of these should explain how they acquired their English proficiency in the motivation letter». У формі заявки поле підписано «Proof of English proficiency (not mandatory)». Твердження не хибне, але неповне: воно може відлякати тих, хто має право податися.",
+        "sourceUrl": "https://rwi.careers.haileyhr.app/en-GB/job/707eb1a8-a838-4d04-b88e-764d54defae8/7bf74415-53e0-48f8-abf5-82bc1ab52d75/d1a6cd9f-1015-40b2-a6f5-033e056f6d29",
+        "fix": "Після переліку документів додати: «Якщо підтвердження немає, у мотиваційному листі треба пояснити, де й як ви вивчили мову»."
+      },
+      {
+        "claim": "Проєкти, повністю або частково написані ШІ, відхилятимуть; надіслані електронною поштою заявки не реєструють; буде онлайн-співбесіда",
+        "status": "confirmed",
+        "evidence": "«Proposals that are fully or partly AI-generated… will be rejected»; «applications sent by email will not be registered»; «online interviews with shortlisted applicants»",
+        "sourceUrl": "https://rwi.careers.haileyhr.app/en-GB/job/707eb1a8-a838-4d04-b88e-764d54defae8/7bf74415-53e0-48f8-abf5-82bc1ab52d75/d1a6cd9f-1015-40b2-a6f5-033e056f6d29",
+        "fix": ""
+      },
+      {
+        "claim": "RWI заснована 1984 року при Лундському університеті й названа на честь шведського дипломата, який рятував євреїв в Угорщині",
+        "status": "confirmed",
+        "evidence": "«independent academic institution established at Lund University in Sweden in 1984»; «saved tens of thousands of Jews and other people at risk in Hungary at the end of World War II»",
+        "sourceUrl": "https://rwi.lu.se/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис обкладинки: зустріч учасників першої дослідницької програми RWI для України, 2026 рік",
+        "status": "confirmed",
+        "evidence": "Файл переглянуто візуально: семеро людей біля банера Raoul Wallenberg Institute, альт-текст відповідає кадру. Такий самий знімок стоїть на сторінці RWI про старт програми 22 жовтня 2026 року; автора фото сторінка не вказує. Поіменно людей ні сторінка, ні підпис не називають.",
+        "sourceUrl": "https://rwi.lu.se/news/ukraine-research-fellowship-kicks-off/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Подати заявку треба [на сайті RWI]… до 18:00 за Києвом: надіслані поштою не реєструють",
+        "problem": "Однина «заявку» не узгоджена з «надіслані», а «поштою» можна зрозуміти як паперову пошту. У джерелі — «by email».",
+        "fix": "«Подати заявку треба на сайті RWI до 18:00 за Києвом. Листи електронною поштою не враховують.»"
+      },
+      {
+        "fragment": "Вона названа на честь шведського дипломата",
+        "problem": "Ім'я дипломата не назване, читач має здогадатися, що це Рауль Валленберг.",
+        "fix": "«Вона названа на честь Рауля Валленберга — шведського дипломата, який…»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій (16.12.2026)",
+        "fragment": "чекає погодження редактора",
+        "fix": "Отримати явне погодження редактора саме для /img/news/2026-12-24-rwi-ukraine-fellowship.jpg, зафіксувати його дослівно й оновити cover.licence. Рецензент погодження не бачив. Якщо воно вже є, тексту це не змінює."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела; самоперевірка first-source неповна",
+        "fragment": "Умови інститут опублікував [на порталі ГУРТ]",
+        "fix": "Повний текст умов є на сторінці вакансії RWI, на яку новина вже посилається для подання. Написати: «Умови опубліковано [на сайті RWI]» з тим посиланням, а ГУРТ лишити хіба що як додаткову публікацію. Доказ first-source у selfCheck («Повний текст умов від RWI є на» ГУРТ) відповідно виправити."
+      },
+      {
+        "rule": "Абревіатуру іноземної організації не узгоджуємо в роді",
+        "fragment": "У жовтні RWI [почав іншу стипендійну програму",
+        "fix": "«У жовтні інститут почав іншу стипендійну програму для українських науковців»."
+      },
+      {
+        "rule": "Людина при першій згадці — з найвищою посадою",
+        "fragment": "медіаюрист [**Максим Дворовий**]",
+        "fix": "За досьє ProMedia: «старший юрист Лабораторії цифрової безпеки **Максим Дворовий**»."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Стипендія у Швеції для аспірантів і молодих викладачів: дедлайн 17 січня",
+        "fix": "Український заголовок можна лишити. У перекладах, SEO-заголовках і метаописах назвати Україну, наприклад: «Fellowship in Sweden for PhD students and early-career lecturers at Ukrainian universities: deadline 17 January»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Уточнити, що матеріали мають стосуватися курсу з офіційної програми університету, де працює чи навчається кандидат (чинного або запланованого).",
+        "why": "Це умова відбору: «Education projects must relate to a course that is or is planned to be a part of the official curriculum»."
+      },
+      {
+        "suggestion": "Назвати розділ 23 повністю: «Правосуддя та основоположні права».",
+        "why": "Читач без попередніх знань зрозуміє, про що цей розділ."
+      },
+      {
+        "suggestion": "У реченні про вимоги ЄС назвати, хто оприлюднив документ: «Європейська правда».",
+        "why": "Зараз видання згадано лише в технічній примітці, а посилання веде на його файл."
+      }
+    ],
+    "headlineOptions": [
+      "Стипендія у Швеції для аспірантів і молодих викладачів: дедлайн 17 січня",
+      "Стипендія у Швеції для аспірантів і викладачів на початку кар'єри: дедлайн 17 січня",
+      "Дослідження прав людини в Лунді або онлайн: дедлайн 17 січня"
+    ],
+    "illustration": []
+  }
+}
