@@ -1,0 +1,135 @@
+{
+  "slug": "sud-stiahuie-iz-zn-ua-i-zhurnalistky-461-tysiachu-hryven",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T23:09:43.915Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок в українському тексті немає: суми, дати, імена, посади й цитата збігаються з повним текстом ZN.UA. Аргумент про свободу слова підтверджено дослівно, правка першого проходу не потрібна. «Готують апеляцію» трохи сильніше за джерело: там «оскаржуватимуть». Англійська версія точна. У кримськотатарській одна помилка змісту (адвокат «не хотів» поновити строк замість «не просив») і хибне слово для застави. Кримськотатарську має вичитати носій мови: оцінки слів зроблено без словників, частково за вжитком у репозиторії. Обкладинку переглянуто, вона відповідає підпису й альт-тексту.",
+    "factCheck": [
+      {
+        "claim": "Суми 461 / 424 / майже 37 / 494,5 тисячі; 14 і 23 грудня; суддя Олексій Соколов",
+        "status": "confirmed",
+        "evidence": "461 254,63 = 424 363,85 + 36 890,78; разом із 33 280 — 494 534,63 грн. Публікація ZN.UA від 23.12.2026.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": ""
+      },
+      {
+        "claim": "Аргумент про загрозу свободі слова суд відхилив",
+        "status": "confirmed",
+        "evidence": "Дослівно в джерелі: «Суд відхилив аргументи редакції щодо загрози свободі слова, зазначивши, що розподіл витрат не є способом перегляду рішення по суті». Зауваження першого проходу знято.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": ""
+      },
+      {
+        "claim": "Адвокати відповідачів готують апеляцію; «Редакція готує апеляцію»",
+        "status": "doubtful",
+        "evidence": "У джерелі: «оскаржуватимуть його в апеляційному порядку», «будемо його оскаржувати». Намір підтверджено, підготовку скарги — ні.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": "Адвокати відповідачів оскаржуватимуть рішення в апеляції. У підзаголовку: «Редакція оскаржуватиме рішення»."
+      },
+      {
+        "claim": "Жовтневе рішення: дві новини, фрагменти, спростування; підозру підтверджено; оприлюднення імені порушило права; низка тверджень недостовірна",
+        "status": "confirmed",
+        "evidence": "Усе є в повному тексті ZN.UA від 17.11.2026.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-zobovjazav-znua-vidaliti-publikatsiji-pro-pidozrjuvanoho-nabu-dmitra-borzikh.html",
+        "fix": ""
+      },
+      {
+        "claim": "300 тисяч гонорару; дві експертизи й фіксація вебсторінок; сумніви адвокатів; відповідь суду",
+        "status": "confirmed",
+        "evidence": "300 000, 127 224 і 52 500 грн. До останньої суми входить і довідка про власника сайту; це несуттєве спрощення.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": ""
+      },
+      {
+        "claim": "28 тисяч, заяви 17 листопада, строк поновлено лише позивачеві",
+        "status": "confirmed",
+        "evidence": "Строк сплив 19 жовтня, повний текст отримали 16 листопада; адвокат редакції не просив поновити строк.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": ""
+      },
+      {
+        "claim": "Застереження щодо вини",
+        "status": "confirmed",
+        "evidence": "ZN.UA: «Винуватість Борзих судом не встановлена». Застереження є в усіх трьох версіях, версію НАБУ подано з атрибуцією.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": ""
+      },
+      {
+        "claim": "Юрист ІМІ в серпні побачив ознаки SLAPP",
+        "status": "confirmed",
+        "evidence": "Петро Стойнов, 11.08.2026: позов «містить усі класичні ознаки SLAPP».",
+        "sourceUrl": "https://imi.org.ua/monitorings/tsenzura-cherez-tsyvilnyj-pozov-chym-sprava-zn-ua-zagrozhuye-zhurnalitytsi",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: Хрестовий провулок, 2017, Rasal Hague, CC BY-SA 4.0",
+        "status": "confirmed",
+        "evidence": "Сторінка файлу: Хрестовий провулок, 4; 14.11.2017; автор і ліцензія збігаються. Кінцевий файл переглянуто.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pechersk_District_Court.jpg",
+        "fix": ""
+      },
+      {
+        "claim": "CRH: «çünki onıñ advokatı müddetni tiklemege istemegen edi»",
+        "status": "wrong",
+        "evidence": "Означає «не хотів поновити строк». В оригіналі й джерелі: не просив поновити.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html",
+        "fix": "çünki onıñ advokatı müddetni tiklemekni rica etmegen edi"
+      },
+      {
+        "claim": "CRH: «şübhe ve 10 million grivna zamin aqqındaki eki haberni»",
+        "status": "wrong",
+        "evidence": "Zamin — поручитель або гарант, а не застава. В інших новинах сайту застава — kefalet.",
+        "sourceUrl": "https://zn.ua/ukr/POLITICS/pecherskij-sud-zobovjazav-znua-vidaliti-publikatsiji-pro-pidozrjuvanoho-nabu-dmitra-borzikh.html",
+        "fix": "şübhe ve 10 million grivna kefalet aqqındaki eki haberni"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "EN: those involved gained unlawful access",
+        "problem": "У джерелі йдеться про підозрюваних; «those involved» натякає на встановлену участь.",
+        "fix": "the suspects gained unlawful access"
+      },
+      {
+        "fragment": "EN: its editor Inna Vedernikova",
+        "problem": "Може читатися як «головна редакторка».",
+        "fix": "one of its editors, Inna Vedernikova,"
+      },
+      {
+        "fragment": "CRH: ZN.UA neşiriniñ «advokat-hakerler işi» aqqındaki 12 neşirine",
+        "problem": "Одне слово означає і видання, і публікації.",
+        "fix": "ZN.UA-nıñ «advokat-hakerler işi» aqqındaki 12 materialına"
+      },
+      {
+        "fragment": "CRH: delilni ret etti",
+        "problem": "На сайті усталено «red etti».",
+        "fix": "delilni red etti"
+      },
+      {
+        "fragment": "CRH: Redaktsiya da oña 28 biñ grivna qaplanmasını istegen edi",
+        "problem": "«Oña» читається як інша особа.",
+        "fix": "Redaktsiya da özüne 28 biñ grivna qaplanmasını istegen edi"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Перша згадка людини — жирним",
+        "fragment": "редакторки Інни Ведернікової … адвоката Дмитра Борзих",
+        "fix": "Перенести жирний на перший абзац у всіх трьох версіях."
+      },
+      {
+        "rule": "Людей називаємо ім'ям і прізвищем",
+        "fragment": "Юрист Інституту масової інформації (ІМІ), який захищає права журналістів",
+        "fix": "**Петро Стойнов**, юрист Інституту масової інформації (ІМІ), що захищає права журналістів,"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
