@@ -1,11 +1,11 @@
 {
   "slug": "yandeks-skhovav-viiskovi-bazy-pid-namalovanym-lisom",
-  "revision": "2026-12-23-v3",
+  "revision": "2026-12-23-v4",
   "cardStyle": "image",
   "isImportant": false,
   "title": "Яндекс сховав російські військові об'єкти — і так видав їхнє розташування",
   "excerpt": "The New York Times знайшла на Яндекс.Картах 247 замаскованих російських військових об'єктів. 79 із них раніше не були відомі.",
-  "bodyMd": "Журналісти The New York Times знайшли на Яндекс.Картах 247 російських військових об'єктів, які сервіс приховав під намальованими лісами й полями.\n\nГазета показала їх у [відеорозслідуванні](https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html). Остаточну цифру 23 грудня навів один з авторів, **Арік Толер**, [у соцмережі X](https://x.com/AricToler/status/2135740241193357485). У самому відео йдеться щонайменше про 232 об'єкти: решту знайшли, коли його завершували.\n\n==79 об'єктів раніше не були відомі: їх видало саме маскування.== Багато з них пов'язані з протиповітряною обороною, [пише «Мілітарний»](https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/), український сайт про армію та озброєння.\n\nКоманда зібрала базу з понад 10 тисяч відомих військових об'єктів Росії. Штучний інтелект порівняв їхні знімки на різних картах, а журналісти перевірили результати вручну. Часто сервіс просто копіював сусідні ділянки лісу чи поля.\n\nЯндекс.Карти — найпопулярніший картографічний сервіс у Росії. Раніше він такі місця здебільшого розмивав, а з травня 2026 року почав замальовувати. Яндекс відмовився від коментарів, [повідомляє УНН](https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media).\n\nПан Арік працює в команді візуальних розслідувань The New York Times. До того він вісім років був у Bellingcat — міжнародній групі, що розслідує за відкритими даними.\n\n---\n\n*Фото: будівля The New York Times у Нью-Йорку. Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).*\n\n*За матеріалами The New York Times, допису Аріка Толера в X, «Мілітарного» та УНН.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалить Андрій Яніцький.*",
+  "bodyMd": "Журналісти The New York Times знайшли на Яндекс.Картах 247 російських військових об'єктів, які сервіс приховав під намальованими лісами й полями.\n\nГазета показала їх у [відеорозслідуванні](https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html). Остаточну цифру 23 грудня навів один з авторів, **Арік Толер**, [у соцмережі X](https://x.com/AricToler/status/2135740241193357485). У самому відео йдеться щонайменше про 232 об'єкти: решту знайшли, коли його завершували.\n\n==79 об'єктів раніше не були відомі: їх видало саме маскування.== Багато з них пов'язані з протиповітряною обороною, [пише «Мілітарний»](https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/), український сайт про армію та озброєння.\n\nКоманда зібрала базу з понад 10 тисяч відомих військових об'єктів Росії. Штучний інтелект порівняв їхні знімки на різних картах, а журналісти перевірили результати вручну. Часто сервіс просто копіював сусідні ділянки лісу чи поля.\n\n![Розчищений майданчик серед лісу на знімку Google і суцільний ліс на тому самому місці в Яндексі](/img/news/2026-12-23-yandeks-karty-google-yandex.jpg)\n*Та сама місцевість на картах Google (ліворуч) і Яндекса (праворуч). Фото: The New York Times.*\n\nЯндекс.Карти — найпопулярніший картографічний сервіс у Росії. Раніше він такі місця здебільшого розмивав, а з травня 2026 року почав замальовувати. Яндекс відмовився від коментарів, [повідомляє УНН](https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media).\n\nПан Арік працює в команді візуальних розслідувань The New York Times. До того він вісім років був у Bellingcat — міжнародній групі, що розслідує за відкритими даними.\n\n---\n\n*Фото: той самий об'єкт на двох знімках, праворуч — теперішній вигляд на Яндекс.Картах. The New York Times.*\n\n*За матеріалами The New York Times, допису Аріка Толера в X, «Мілітарного» та УНН.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалить Андрій Яніцький.*",
   "tags": [
     "Новини",
     "The New York Times",
@@ -15,17 +15,17 @@
     "штучний інтелект"
   ],
   "cover": {
-    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_%282499903005%29.jpg",
-    "licence": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/",
-    "alt": "Будівля The New York Times у Нью-Йорку",
+    "url": "/img/news/2026-12-23-yandeks-karty-cover.jpg",
+    "sourceUrl": "https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/",
+    "licence": "Кадр The New York Times, опублікований «Мілітарним»; використано для ілюстрації новини про це розслідування",
+    "alt": "Два супутникові знімки однієї місцевості: ліворуч видно розчищений майданчик, праворуч на його місці ліс",
+    "altEn": "Two satellite images of the same area: a cleared site is visible on the left, forest covers it on the right",
+    "altCrh": "Bir yerniñ eki sputnik resimi: solda açıq meydan körüne, sağda onıñ yerinde orman",
     "caption": {
-      "uk": "Будівля The New York Times у Нью-Йорку. Фото: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).",
-      "en": "The New York Times Building in New York City. Photo: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).",
-      "crh": "Nyu-Yorkta The New York Times binası. Foto: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0)."
-    },
-    "url": "/img/news/2026-12-10-new-york-times-building.jpg",
-    "altEn": "The New York Times Building in New York City",
-    "altCrh": "Nyu-Yorkta The New York Times binası"
+      "uk": "Той самий об'єкт на двох знімках: праворуч — теперішній вигляд на Яндекс.Картах. Фото: The New York Times.",
+      "en": "The same site in two images: on the right, how it looks on Yandex Maps now. Photo: The New York Times.",
+      "crh": "Aynı obyekt eki resimde: sağda — Yandex Haritalarındaki şimdiki körünişi. Foto: The New York Times."
+    }
   },
   "selfCheck": [
     {
