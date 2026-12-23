@@ -3187,7 +3187,7 @@ export const PEOPLE = [
       "en": "American film director"
     },
     "summary": {
-      "uk": "Американський режисер, автор фільму Mank. Відкрито говорить про використання ШІ на постпродакшені.",
+      "uk": "Американський режисер, зняв фільм Mank. Відкрито говорить про використання ШІ на постпродакшені.",
       "en": "American director of Mank who speaks openly about using AI in post-production."
     }
   },
