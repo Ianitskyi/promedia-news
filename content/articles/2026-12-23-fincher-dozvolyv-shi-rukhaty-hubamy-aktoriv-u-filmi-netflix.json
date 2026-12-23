@@ -13,7 +13,7 @@
  "relatedMediaIds": [],
  "isImportant": false,
  "cardStyle": "image",
- "revision": "2026-12-23-v2",
+ "revision": "2026-12-23-v3",
  "preparedAt": "2026-12-23",
  "selfCheck": [
   {
@@ -42,11 +42,12 @@
   }
  ],
  "cover": {
-  "commonsFile": "Netflix booth (36079051696).jpg",
-  "width": 1600,
-  "alt": "Стенд Netflix із великим логотипом на виставці",
+  "url": "/img/news/cliff-booth-brad-pitt-kadr.jpg",
+  "sourceUrl": "https://www.tvcentral.com.au/streaming/netflix-streaming/the-further-mis-adventures-of-cliff-booth-trailer-2-imax-tickets/",
+  "licence": "промокадр фільму, Netflix; у новині про цей фільм (рішення Андрія Яніцького, 04.12.2026); файл надіслав Андрій Яніцький 23.12.2026",
+  "alt": "Чоловік із вусами у світлій сорочці з візерунком дивиться на себе в дзеркало",
   "caption": {
-   "uk": "Стенд Netflix на фестивалі Comic-Con у Сан-Дієго, 2017 рік. Фото: Гейдж Скідмор / Вікісховище, CC BY-SA 2.0."
+   "uk": "Бред Пітт у ролі Кліффа Бута. Кадр із фільму The Further Mis-Adventures of Cliff Booth. Зображення: Netflix."
   }
  }
 }
