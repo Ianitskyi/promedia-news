@@ -3266,6 +3266,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jarrod-agen",
+    "tag": "Джаррод Аґен",
+    "aliases": [],
+    "name": {
+      "uk": "Джаррод Аґен",
+      "en": "Jarrod Agen"
+    },
+    "role": {
+      "uk": "призначений директор з комунікацій Білого дому",
+      "en": "incoming White House communications director"
+    },
+    "summary": {
+      "uk": "Американський комунікаційник, якого в грудні 2026 року призначили директором з комунікацій Білого дому.",
+      "en": "US communications professional named White House communications director in December 2026."
+    }
+  },
+  {
     "slug": "jake-tapper",
     "tag": "Джейк Таппер",
     "aliases": [

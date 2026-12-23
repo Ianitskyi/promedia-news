@@ -1,0 +1,60 @@
+{
+  "slug": "jarrod-agen",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Джаррод Аґен",
+    "en": "Jarrod Agen"
+  },
+  "sort": {
+    "uk": "Аґен Джаррод",
+    "en": "Agen Jarrod"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "призначений директор з комунікацій Білого дому",
+    "en": "incoming White House communications director"
+  },
+  "summary": {
+    "uk": "Американський комунікаційник, якого в грудні 2026 року призначили директором з комунікацій Білого дому.",
+    "en": "US communications professional named White House communications director in December 2026."
+  },
+  "bio": {
+    "uk": "На початку кар'єри Джаррод Аґен працював на телеканалі MSNBC. Згодом відповідав за комунікації губернатора Мічигану Ріка Снайдера й керував його апаратом. З лютого 2017 року був директором з комунікацій віцепрезидента Майка Пенса, потім працював у компанії Lockheed Martin. Очолював Національну раду з енергетичного домінування при Білому домі.\n\nУ 2021 році йому висунули обвинувачення в неправдивих свідченнях у справі про воду у Флінті. У жовтні 2022 року суд їх зняв, бо Верховний суд Мічигану визнав процедуру недійсною.",
+    "en": "Jarrod Agen began his career at MSNBC. He later ran communications for Michigan Governor Rick Snyder and served as his chief of staff. From February 2017 he was communications director to Vice President Mike Pence, then worked at Lockheed Martin. He led the National Energy Dominance Council at the White House.\n\nIn 2021 he was charged with perjury in the Flint water case. A court dismissed the charge in October 2022 after the Michigan Supreme Court found the procedure invalid."
+  },
+  "facts": [
+    [
+      "Країна",
+      "США"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Axios: Trump names Jarrod Agen as White House communications director, 22.12.2026",
+      "url": "https://www.axios.com/2026/12/22/trump-jarrod-agen-white-house-communications-director"
+    },
+    {
+      "title": "Білий дім (архів): призначення Джаррода Аґена, 01.02.2017",
+      "url": "https://trumpwhitehouse.archives.gov/briefings-statements/vice-president-mike-pence-announces-jarrod-agen-director-communications"
+    },
+    {
+      "title": "CBS News, 22.12.2026",
+      "url": "https://www.cbsnews.com/news/jarrod-agen-steven-cheung-white-house-communications-director/"
+    },
+    {
+      "title": "Генеральна прокуратура Мічигану, 14.01.2021",
+      "url": "https://www.michigan.gov/ag/news/press-releases/2021/01/14/nine-indicted-on-criminal-charges-in-flint-water-crisis-investigation"
+    },
+    {
+      "title": "NPR, 05.10.2022",
+      "url": "https://www.npr.org/2022/10/05/1126884708/a-michigan-judge-drops-felony-charges-against-7-people-in-flint-water-scandal"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://trumpwhitehouse.archives.gov/briefings-statements/vice-president-mike-pence-announces-jarrod-agen-director-communications",
+    "quote": "Vice President Mike Pence today announced the appointment of Jarrod Agen as Deputy Assistant to the President and Director of Communications to the Vice President."
+  },
+  "updated": "2026-12-23"
+}
