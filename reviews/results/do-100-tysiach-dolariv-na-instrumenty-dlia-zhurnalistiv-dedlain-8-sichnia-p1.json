@@ -1,0 +1,171 @@
+{
+  "slug": "do-100-tysiach-dolariv-na-instrumenty-dlia-zhurnalistiv-dedlain-8-sichnia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T23:00:34.739Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Умови програми, суми, дати й контакти відповідають сторінкам RJI, час вебінару переведено правильно, контекст про інститут є. Одна обов'язкова правка: проєкту Civic Space серед нинішніх стипендіатів на перевірених сторінках RJI немає. Проєкт із таким описом зветься Civic Share, і він ще в бета-версії. Решта зауважень необов'язкові. Після виправлення назви текст можна випускати.",
+    "factCheck": [
+      {
+        "claim": "Civic Space, спільна база документів, даних та інших матеріалів для редакцій і громад",
+        "status": "wrong",
+        "evidence": "Назви Civic Space немає на сторінці стипендіатів, у профілі авторки проєкту Mariann Martin і в анонсі набору. Там проєкт зветься Civic Memory Project, у дописі 17 серпня 2026 — Civic Strata, а в найновішому, 11 листопада 2026, — Civic Share: «Civic Share is a shared search and research hub where journalists, nonprofits, and advocates can upload, share and find information». Там же: «Civic Share is in beta».",
+        "sourceUrl": "https://rjionline.org/resources/platform/civic-share-lets-newsrooms-nonprofits-and-community-advocates-pool-their-research-data-and-documentation/",
+        "fix": "Civic Share, спільна база досліджень, даних і документів для редакцій, громадських організацій та активістів (зараз її тестують)"
+      },
+      {
+        "claim": "Newsroom Radar — система на основі ШІ, яка допомагає редакціям краще розуміти аудиторію",
+        "status": "confirmed",
+        "evidence": "«an AI-powered audience intelligence system»; авторка проєкту — Nikita Roy, набір 2026–2027.",
+        "sourceUrl": "https://rjionline.org/news/introducing-the-2026-2027-rji-fellows/",
+        "fix": ""
+      },
+      {
+        "claim": "Заявки до 8 січня 2027 року",
+        "status": "confirmed",
+        "evidence": "«Deadline to apply is January 8, 2027». Години й часового поясу на сторінці програми не вказано.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Стипендії восьмимісячні",
+        "status": "confirmed",
+        "evidence": "«at the end of the 8 month fellowship»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Подаватися можна з будь-якої країни",
+        "status": "confirmed",
+        "evidence": "«Nope! You can be located anywhere.» Україну окремо не названо, але обмежень за місцем немає.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Вимог до віку, професії чи досвіду немає",
+        "status": "confirmed",
+        "evidence": "«Nope! Our fellowships are open to everyone.»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Індивідуальна й інституційна — по 75 тисяч доларів, для нових технологій — 100 тисяч; три виплати",
+        "status": "confirmed",
+        "evidence": "Суми збігаються; виплати «in three payments based upon completion of deliverables». Інституційну отримує «organization or fellow».",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Технологія має бути основою проєкту, без якої він неможливий",
+        "status": "confirmed",
+        "evidence": "Сторінка вимагає, щоб технологія була ключовою для розв'язання проблеми, а рішення без неї — неможливим.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Результат безкоштовний, з відкритим кодом, одразу доступний журналістам у США; використання в інших країнах вітають",
+        "status": "confirmed",
+        "evidence": "«free, accessible and open-source»; «immediately available to any journalist in the US to utilize»; «(global is great too!)»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкт для одного штату чи міста навряд чи профінансують",
+        "status": "confirmed",
+        "evidence": "«focused on only one state or city are unlikely to be funded»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Статті, вебінари, план подальшого життя проєкту",
+        "status": "confirmed",
+        "evidence": "«You will publish articles», «host webinars», «ensure the long-term sustainability of your tool»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Старт 28 червня 2027 року зустріччю в інституті, далі дистанційно; кілька поїздок оплачують",
+        "status": "confirmed",
+        "evidence": "«Fellowship begins June 28th, 2027 with an in-person kickoff at RJI»; «We will fly you in a couple times, but we cover the cost of those trips». На окремій сторінці FAQ згадано один навчальний візит; текст спирається на сторінку програми.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "У лютому — докладніша анкета другого етапу",
+        "status": "confirmed",
+        "evidence": "«more in-depth second-round application», розсилка на початку — в середині лютого, на заповнення 2–3 тижні. Кому саме надішлють, не сказано; текст цього й не стверджує.",
+        "sourceUrl": "https://rjionline.org/frequently-asked-questions/",
+        "fix": ""
+      },
+      {
+        "claim": "Співбесіди з фіналістами 5–23 квітня",
+        "status": "confirmed",
+        "evidence": "«Finalist interviews: April 5-23, 2027»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Вебінар 6 січня о 19:00 за Києвом",
+        "status": "confirmed",
+        "evidence": "«January 6 @ 11am CT». Узимку CT = UTC−6, Київ = UTC+2, різниця 8 годин: 19:00.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Директорка з інновацій Кет Данкан, duncank@rjionline.org",
+        "status": "confirmed",
+        "evidence": "«Kat Duncan, Director of Innovation» на сторінці заявок; сайт Школи журналістики Міссурі дає ту саму посаду й займенник she, тож фемінітив обґрунтований.",
+        "sourceUrl": "https://journalism.missouri.edu/staff/kat-duncan",
+        "fix": ""
+      },
+      {
+        "claim": "Інститут створено 2004 року на грант Фонду Дональда Рейнольдса; працює при Школі журналістики Університету Міссурі",
+        "status": "confirmed",
+        "evidence": "«launched in 2004 with a grant of $31 million from the Donald W. Reynolds Foundation»; розташований у Missouri School of Journalism.",
+        "sourceUrl": "https://rjionline.org/about-rji/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Поставити запитання можна на вебінарі 6 січня о 19:00 за Києвом, реєстрація — на сторінці програми, або написати директорці",
+        "problem": "Вставка про реєстрацію розриває речення: «можна на вебінарі… або написати».",
+        "fix": "Запитання можна поставити на вебінарі 6 січня о 19:00 за Києвом (реєстрація — на сторінці програми) або в листі до директорки з інновацій інституту **Кет Данкан**: duncank@rjionline.org."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо з посиланням",
+        "fragment": "Серед проєктів нинішніх стипендіатів — Newsroom Radar",
+        "fix": "Необов'язково: поставити посилання на сторінку стипендіатів https://rjionline.org/fellowship-class/2026-2027/ або на допис про Civic Share. Зараз абзац без джерела, і в selfCheck доказу для назв проєктів теж немає."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що на анкету другого етапу дають 2–3 тижні",
+        "why": "Корисно для планування, є на сторінці програми. Необов'язково."
+      },
+      {
+        "suggestion": "Після виправлення перенести назву Civic Share в усі мовні версії; в англійському заголовку назвати RJI або США",
+        "why": "Помилкова назва розійдеться з перекладами, а іноземний читач має бачити, хто дає гроші."
+      }
+    ],
+    "headlineOptions": [
+      "До 100 тисяч доларів на інструменти для журналістів: дедлайн 8 січня",
+      "Стипендії RJI до 100 тисяч доларів на інструменти для редакцій: дедлайн 8 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто: білі літери rji на синьому квадраті, білий фон. Збігається з темою, підписом і альт-текстом. Заміна не потрібна.",
+        "whereInText": "обкладинка",
+        "sourceHint": "https://rjionline.org/"
+      }
+    ]
+  }
+}
