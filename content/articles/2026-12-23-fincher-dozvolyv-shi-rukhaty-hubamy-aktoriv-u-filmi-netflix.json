@@ -1,0 +1,52 @@
+{
+ "slug": "fincher-dozvolyv-shi-rukhaty-hubamy-aktoriv-u-filmi-netflix",
+ "title": "Фінчер дозволив ШІ рухати губами акторів у новому фільмі на Netflix",
+ "excerpt": "Стрічка з Бредом Піттом уже на стримінгу. Режисер розповів, що доручив штучному інтелекту, а Netflix захищає його від критиків.",
+ "bodyMd": "На Netflix 23 грудня [вийшов](https://media.netflix.com/en/only-on-netflix/82054606) фільм The Further Mis-Adventures of Cliff Booth, у якому використали ШІ. Режисер **Девід Фінчер** дозволив монтажеру підганяти рух губ акторів під звук з іншого дубля.\n\nПро це він розповів у подкасті The Big Picture американського медіа The Ringer, [пише](https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/) видання про кіновиробництво CineD. Якщо акторка чи актор краще виглядає в одному дублі, а краще звучить в іншому, їх поєднують. Коли губи не збігаються зі словами, кадр перекривають іншим або, «якщо доведеться», виправляють за допомогою ШІ. Скільки таких кадрів у фільмі, пан Девід не сказав.\n\n[youtube](https://www.youtube.com/watch?v=RjEZaUBbUvU)\n*Офіційний трейлер фільму. Відео: Netflix.*\n\nУ розмові з британською газетою The Telegraph, яку [цитує Variety](https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/), він додав, що ШІ поправляв перуки й напрямок погляду. Усіх акторів просканували, щоб створити їхніх цифрових двійників. Одну зі сцен на пляжі знімали без **Бреда Пітта** і **Скотта Каана**, їх додали згодом. Водночас змінювати саму гру режисер, за його словами, не може: ==«Поведінка священна»==.\n\nЧастина глядачів і критиків вважає, що деякі кадри у флешбеках згенеровані повністю, [пише IndieWire](https://www.indiewire.com/features/craft/generative-ai-tools-david-fincher-cliff-booth-1235229866/). Пан Девід цього прямо не підтвердив.\n\nСпівкерівник Netflix **Тед Сарандос** 7 грудня відповів критикам на конференції в Нью-Йорку. За його словами, [які наводить Variety](https://variety.com/2026/tv/news/why-netflix-ted-sarandos-hired-pamela-abdy-michael-de-luca-value-of-ai-1236967711/), більшість тих, хто сперечається про ШІ у фільмі, не може сказати, де саме він там є.\n\nСценарій написав **Квентін Тарантіно**. Це продовження його фільму Once Upon a Time in Hollywood, за роль у якому Бред Пітт отримав «Оскар».\n\n---\n\n*За матеріалами CineD, Variety та IndieWire.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "Netflix",
+  "кіно",
+  "штучний інтелект",
+  "Тед Сарандос"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-23-v1",
+ "preparedAt": "2026-12-23",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«На Netflix 23 грудня вийшов» — https://media.netflix.com/en/only-on-netflix/82054606; «поправляв перуки й напрямок погляду» — https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/; «пан Девід не сказав» — https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Описано дозвіл, а не факт: «дозволив монтажеру підганяти рух губ»; «цього прямо не підтвердив»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Подкаст не прослухано, The Telegraph закритий, тому переказ названо прямо: «яку цитує Variety» — https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено видання: «видання про кіновиробництво CineD», «з британською газетою The Telegraph»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Повні імена з посадами: «Режисер Девід Фінчер дозволив», «Співкерівник Netflix Тед Сарандос»"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Переказ своїми словами, дослівне лише в лапках: «Водночас змінювати саму гру режисер»"
+  }
+ ],
+ "cover": {
+  "commonsFile": "Netflix booth (36079051696).jpg",
+  "width": 1600,
+  "alt": "Стенд Netflix із великим логотипом на виставці",
+  "caption": {
+   "uk": "Стенд Netflix на фестивалі Comic-Con у Сан-Дієго, 2017 рік. Фото: Гейдж Скідмор / Вікісховище, CC BY-SA 2.0."
+  }
+ }
+}
