@@ -64,5 +64,10 @@
       "url": "https://news.promedia.report/article/u-kyievi-zhurnalisty-vchylysia-zastosovuvaty-shi-v-rozsliduvanniakh"
     }
   ],
-  "updated": "2026-12-15"
+  "updated": "2026-12-24",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/irrp.png",
+    "sourceName": "Інститут розвитку регіональної преси",
+    "sourceUrl": "https://old.irrp.org.ua/"
+  }
 }
