@@ -1,0 +1,131 @@
+{
+  "slug": "fincher-dozvolyv-shi-rukhaty-hubamy-aktoriv-u-filmi-netflix",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude (рішення 22.12.2026)",
+  "reviewedAt": "2026-12-23T07:25:53.811Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Зауваження першого проходу здебільшого виправлено: анонс, сцена на пляжі, формула про Netflix, конференція UBS і посилання на стенограму. «Оскар» Бреда Пітта підтверджено. Є одна нова неточність, однакова в трьох мовах: «Після показів в IMAX». Закиди з'явилися раніше, після ранніх показів, щонайменше 19 листопада, а прокат в IMAX почався 25 листопада. Її треба виправити до випуску. Англійська й кримськотатарська версії за фактами збігаються з українською; граматику кримськотатарської не оцінював. У досьє цифри правильні, є дрібні уточнення. НЕ ВІДКРИТО: IndieWire і Variety (закриті ще в першому проході, повторно не пробував), The Telegraph, сторінку-джерело обкладинки. Уривок IndieWire зі слів координатора («generative video artifacts», «key flashback moments») мій пошук не повернув, тому сам я його не бачив. Використано 6 вебвикликів.",
+    "factCheck": [
+      {
+        "claim": "«Після показів в IMAX частина глядачів і критиків помітила у флешбеках ознаки генеративного ШІ» / «After the IMAX screenings» / «IMAX kösterimlerinden soñ»",
+        "status": "doubtful",
+        "evidence": "Послідовність не підтверджується. CineD: глядачі ранніх показів звинуватили фільм «in the days before the release», прокат в IMAX почався 25 листопада. PetaPixel написав про критику 23 листопада, допис Патріка Томассо датований 19 листопада, ішлося про «early screenings». Формат ранніх показів джерела не називають.",
+        "sourceUrl": "https://petapixel.com/2026/11/23/david-finchers-new-movie-the-further-mis-adventures-of-cliff-booth-is-being-criticized-for-its-blatant-use-of-ai/",
+        "fix": "UA: «Після ранніх показів частина глядачів і критиків заявила про ознаки генеративного ШІ у флешбеках». EN: «After early screenings, some viewers and critics said they saw signs of generative AI in the flashbacks». CRH виправити так само."
+      },
+      {
+        "claim": "Про ознаки ШІ у флешбеках пише IndieWire",
+        "status": "unverifiable",
+        "evidence": "Статтю не відкрито. Уривок від координатора узгоджується з текстом, але сам я його не бачив. Суть частково підтверджує au.variety.com (сцена-флешбек з екіпажем). Сильне «згенеровані повністю» прибрано — правильно.",
+        "sourceUrl": "https://au.variety.com/2026/film/news/david-fincher-explains-ai-use-cliff-booth-42928/",
+        "fix": "Слово «помітила» подає закид як факт; краще «заявила про»."
+      },
+      {
+        "claim": "Ні пан Девід, ні Netflix цього не підтвердили",
+        "status": "confirmed",
+        "evidence": "CineD: твердження про конкретні кадри не підтвердили ні Фінчер, ні Netflix. Зауваження виправлено.",
+        "sourceUrl": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/",
+        "fix": ""
+      },
+      {
+        "claim": "Бред Пітт отримав «Оскар» за роль у Once Upon a Time in Hollywood",
+        "status": "confirmed",
+        "evidence": "Fox 9: найкращий актор другого плану, 92-га церемонія, 9 лютого 2020 року.",
+        "sourceUrl": "https://www.fox9.com/news/brad-pitt-wins-first-acting-oscar-at-the-92nd-academy-awards",
+        "fix": "Додати це посилання в selfCheck: там «Оскара» досі немає."
+      },
+      {
+        "claim": "Тед Сарандос 7 грудня заступився за фільм на конференції банку UBS у Нью-Йорку; більшість тих, хто сперечається, не може визначити, де саме ШІ",
+        "status": "confirmed",
+        "evidence": "Стенограма: «Most of the people who debate about it can't identify where it is». Місто — за au.variety.com. Обидва зауваження виправлено.",
+        "sourceUrl": "https://s22.q4cdn.com/959853165/files/doc_events/2026/Dec/07/Netflix-Inc-_Company-Conference-Presentation_2026-12-07_English-1.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Сцену на пляжі знімали без Бреда Пітта і Скотта Каана",
+        "status": "confirmed",
+        "evidence": "Збігається зі словами Фінчера в передруку Variety. Зауваження виправлено.",
+        "sourceUrl": "https://www.yahoo.com/entertainment/articles/david-fincher-made-digital-double-155304676.html",
+        "fix": ""
+      },
+      {
+        "claim": "Англійська версія: збіг фактів",
+        "status": "confirmed",
+        "evidence": "Дати, імена, посилання й атрибуції збігаються. Цитати «if we have to» та «The behavior is sacred» дослівні.",
+        "sourceUrl": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/",
+        "fix": "Лише речення про IMAX."
+      },
+      {
+        "claim": "Кримськотатарська версія: збіг фактів",
+        "status": "confirmed",
+        "evidence": "Дати, імена, посилання й зміст абзаців збігаються. «Netflix reberlerinden biri» — «один із керівників», трохи загальніше за «співкерівник», але не помилка.",
+        "sourceUrl": "",
+        "fix": "Лише речення про IMAX."
+      },
+      {
+        "claim": "Досьє Фінчера: Mank — десять номінацій на «Оскар» 2021 року, зокрема за режисуру",
+        "status": "confirmed",
+        "evidence": "ABC7: «led nominations to the 93rd Oscars with 10 nods»; Фінчер номінований за режисуру.",
+        "sourceUrl": "https://abc7.com/post/oscars-2021-full-list-of-nominations/10414258/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє Фінчера: «2026 року зняв для Netflix фільм…» / «In 2026 he directed…»",
+        "status": "doubtful",
+        "evidence": "Джерела підтверджують лише рік виходу, 2026, а не рік зйомок.",
+        "sourceUrl": "https://media.netflix.com/en/only-on-netflix/82054606",
+        "fix": "«2026 року вийшов його фільм для Netflix…» / «His Netflix film … was released in 2026»."
+      },
+      {
+        "claim": "Досьє Тарантіно: десять номінацій і дві нагороди 2020 року; сценарій продовження",
+        "status": "confirmed",
+        "evidence": "The Hollywood Reporter: десять номінацій, дві нагороди (актор другого плану, художня постановка). Сценарій — за Netflix.",
+        "sourceUrl": "https://www.hollywoodreporter.com/news/oscars-2020-how-once-a-time-hollywood-fared-1277346",
+        "fix": "В українській біографії «фільм … 2020 року отримав» можна прочитати як рік фільму. Краще: «На «Оскарі» 2020 року його фільм … мав десять номінацій і здобув дві нагороди»."
+      },
+      {
+        "claim": "Досьє Пітта: «Оскар» 2020 року за роль другого плану; повернувся до ролі в новому фільмі",
+        "status": "confirmed",
+        "evidence": "Fox 9 підтверджує нагороду, Netflix — роль Кліффа Бута. Fox 9 також згадує його як продюсера «12 років рабства».",
+        "sourceUrl": "https://www.fox9.com/news/brad-pitt-wins-first-acting-oscar-at-the-92nd-academy-awards",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє Пітта: Кліфф Бут — «каскадер»",
+        "status": "unverifiable",
+        "evidence": "Підстав вважати це хибним немає, але в отриманих мною викладах Fox 9 і Netflix цього слова немає.",
+        "sourceUrl": "https://media.netflix.com/en/only-on-netflix/82054606",
+        "fix": "Додати джерело, де це написано, або прибрати слово."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Американський режисер, автор фільму Mank",
+        "problem": "«Автор» неточно: ABC7 підтверджує лише режисуру.",
+        "fix": "«Американський режисер, зняв фільм Mank»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій (16.12.2026)",
+        "fragment": "\"quote\": \"Ну, давай публікуй, я погоджую цей самий.\"",
+        "fix": "Погодження тепер записано з файлом і цитатою. Із самої цитати не видно, якого зображення стосується «цей самий». Відповідальному за випуск підтвердити, що редакторові показали саме cliff-booth-brad-pitt-kadr.jpg."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Одним реченням пояснити, хто такий Девід Фінчер, наприклад через Mank: десять номінацій на «Оскар» 2021 року.",
+        "why": "Із першого проходу не враховано; тепер є перевірене джерело (ABC7)."
+      }
+    ],
+    "headlineOptions": [
+      "Фінчер дозволив ШІ рухати губами акторів у новому фільмі на Netflix"
+    ],
+    "illustration": []
+  }
+}
