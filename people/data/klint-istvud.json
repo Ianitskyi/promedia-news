@@ -1,0 +1,36 @@
+{
+ "slug": "klint-istvud",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {"uk": "Клінт Іствуд", "en": "Clint Eastwood"},
+ "sort": {"uk": "Іствуд Клінт", "en": "Eastwood Clint"},
+ "aliases": ["Clint Eastwood"],
+ "role": {
+  "uk": "американський режисер, актор і продюсер",
+  "en": "American film director, actor and producer"
+ },
+ "summary": {
+  "uk": "Американський режисер і актор, володар чотирьох «Оскарів». Знімав і про людей із медіа. Помер 22 грудня 2026 року.",
+  "en": "American director and actor, winner of four Academy Awards, whose films also portrayed people in the media. Died on 22 December 2026."
+ },
+ "bio": {
+  "uk": "Клінт Іствуд — американський режисер, актор і продюсер. Чотири «Оскари» отримав за режисуру й продюсування фільмів «Непрощений» і «Крихітка на мільйон».\n\nРежисерський дебют пана Клінта — Play Misty for Me (1971) про радіоведучого. У «Мостах округу Медісон» (1995) він зіграв фотографа National Geographic, а в True Crime (1999) — репортера Oakland Tribune. Через фільм «Річард Джуелл» (2019) власник газети The Atlanta Journal-Constitution погрожував судом: видання заперечувало те, як показано його репортерку Кеті Скраггс.\n\n1986 року пан Клінт став мером Кармела в Каліфорнії. Він помер там 22 грудня 2026 року у віці 96 років.",
+  "en": "Clint Eastwood was an American film director, actor and producer. He won four Academy Awards for directing and producing Unforgiven and Million Dollar Baby.\n\nHis first film as director was Play Misty for Me (1971), about a radio host. He played a National Geographic photographer in The Bridges of Madison County (1995) and an Oakland Tribune reporter in True Crime (1999). Over Richard Jewell (2019), the owner of The Atlanta Journal-Constitution threatened legal action, disputing the portrayal of its reporter Kathy Scruggs.\n\nHe became mayor of Carmel, California, in 1986 and died there on 22 December 2026 at the age of 96."
+ },
+ "facts": [["Країна", "США"]],
+ "photo": {"wiki": []},
+ "sources": [
+  {"title": "CBS News: Clint Eastwood, Oscar-winning icon of cinema, dies at age 96, 22.12.2026", "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/"},
+  {"title": "AFI Catalog: Play Misty for Me", "url": "https://catalog.afi.com/Film/53861-PLAY-MISTY-FOR-ME"},
+  {"title": "TCM: Play Misty for Me", "url": "https://tcm.com/tcmdb/title/24945/play-misty-for-me"},
+  {"title": "RogerEbert.com: The Bridges of Madison County", "url": "https://www.rogerebert.com/reviews/the-bridges-of-madison-county-1995"},
+  {"title": "RogerEbert.com: True Crime", "url": "https://www.rogerebert.com/reviews/true-crime-1999"},
+  {"title": "CNBC: суперечка газети й Warner Bros. про фільм «Річард Джуелл», 10.12.2019", "url": "https://www.cnbc.com/2019/12/10/newspaper-fights-warner-bros-richard-jewell-over-depiction-of-reporter.html"}
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://www.cbsnews.com/news/clint-eastwood-dies-age-96-oscar-winning-icon-cinema/",
+  "quote": "Clint Eastwood, Oscar-winning icon of cinema, dies at age 96"
+ }
+}
