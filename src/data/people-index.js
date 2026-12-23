@@ -1449,6 +1449,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "brad-pitt",
+    "tag": "Бред Пітт",
+    "aliases": [],
+    "name": {
+      "uk": "Бред Пітт",
+      "en": "Brad Pitt"
+    },
+    "role": {
+      "uk": "американський актор і кінопродюсер",
+      "en": "American actor and film producer"
+    },
+    "summary": {
+      "uk": "Американський актор і продюсер, лауреат «Оскара» за роль Кліффа Бута.",
+      "en": "American actor and producer who won an Oscar for playing Cliff Booth."
+    }
+  },
+  {
     "slug": "brendan-carr",
     "tag": "Брендан Карр",
     "aliases": [
@@ -3155,6 +3172,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджував походження «перевернутої піраміди» та журналістської об'єктивності.",
       "en": "Studied the origins of the inverted pyramid and journalistic objectivity."
+    }
+  },
+  {
+    "slug": "david-fincher",
+    "tag": "Девід Фінчер",
+    "aliases": [],
+    "name": {
+      "uk": "Девід Фінчер",
+      "en": "David Fincher"
+    },
+    "role": {
+      "uk": "американський кінорежисер",
+      "en": "American film director"
+    },
+    "summary": {
+      "uk": "Американський режисер, зняв фільм Mank. Відкрито говорить про використання ШІ на постпродакшені.",
+      "en": "American director of Mank who speaks openly about using AI in post-production."
     }
   },
   {
@@ -5462,6 +5496,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Бізнесмен, власник Halk TV; у жовтні 2026 року канал передали під державне управління в межах справи проти нього, яку він називає політичною.",
       "en": "Businessman and owner of Halk TV; in October 2026 the channel was placed under state administration in a case against him that he calls political."
+    }
+  },
+  {
+    "slug": "quentin-tarantino",
+    "tag": "Квентін Тарантіно",
+    "aliases": [],
+    "name": {
+      "uk": "Квентін Тарантіно",
+      "en": "Quentin Tarantino"
+    },
+    "role": {
+      "uk": "американський кінорежисер і сценарист",
+      "en": "American film director and screenwriter"
+    },
+    "summary": {
+      "uk": "Американський режисер і сценарист, автор фільму Once Upon a Time in Hollywood та сценарію його продовження.",
+      "en": "American director and screenwriter of Once Upon a Time in Hollywood and writer of its follow-up."
     }
   },
   {
