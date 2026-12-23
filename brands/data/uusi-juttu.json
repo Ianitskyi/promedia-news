@@ -1,0 +1,52 @@
+{
+  "slug": "uusi-juttu",
+  "group": "intl",
+  "country": "Фінляндія",
+  "kind": "online",
+  "name": {
+    "uk": "Uusi Juttu",
+    "en": "Uusi Juttu"
+  },
+  "sort": {
+    "uk": "Uusi Juttu",
+    "en": "Uusi Juttu"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "фінське онлайн-медіа",
+    "en": "Finnish online news outlet"
+  },
+  "summary": {
+    "uk": "Фінське онлайн-медіа без реклами, яке живе на внески учасників.",
+    "en": "Finnish ad-free online outlet funded by its members."
+  },
+  "bio": {
+    "uk": "Перші матеріали Uusi Juttu опублікувало 15 січня 2025 року. Співвласник медіа — данське Zetland. Після кампанії в листопаді 2025 року кількість учасників перевищила 30 тисяч, пише агенція LM Someco, яка працювала над кампанією."
+  },
+  "facts": [
+    [
+      "Запуск",
+      "січень 2025 року"
+    ]
+  ],
+  "website": "https://www.uusijuttu.fi",
+  "sources": [
+    {
+      "title": "LM Someco: Uusi Juttu",
+      "url": "https://lmsomeco.fi/uusi-juttu-jasenkampanja/"
+    },
+    {
+      "title": "Suomen Lehdistö: Uusi Juttu rakensi nollasta 16 000 jäsenen maksavan yleisön",
+      "url": "https://suomenlehdisto.fi/uusi-juttu-rakensi-nollasta-16-000-jasenen-maksavan-yleison-puolessa-vuodessa-miten-ihmeessa-sellainen-oli-mahdollista/"
+    },
+    {
+      "title": "FatChilli: Four publishers, one growth playbook",
+      "url": "https://fatchillimedia.com/2743/four-publishers-one-growth-playbook-the-guardian-dennik-n-uusi-juttu-kyiv-independent-perugia-2026/"
+    }
+  ],
+  "updated": "2026-12-24",
+  "match": [],
+  "articles": [
+    "prosyty-ale-ne-blahaty-yak-media-klychut-chytachiv-na-dopomohu"
+  ]
+}

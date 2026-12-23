@@ -8493,6 +8493,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "uusi-juttu",
+    "tag": "Uusi Juttu",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "Uusi Juttu",
+      "en": "Uusi Juttu"
+    },
+    "type": {
+      "uk": "фінське онлайн-медіа",
+      "en": "Finnish online news outlet"
+    },
+    "summary": {
+      "uk": "Фінське онлайн-медіа без реклами, яке живе на внески учасників.",
+      "en": "Finnish ad-free online outlet funded by its members."
+    }
+  },
+  {
     "slug": "vanity-fair",
     "tag": "Vanity Fair",
     "aliases": [],
@@ -8759,6 +8779,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Львівське новинне онлайн-видання.",
       "en": "Lviv-based online news outlet."
+    }
+  },
+  {
+    "slug": "zetland",
+    "tag": "Zetland",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Данія",
+    "name": {
+      "uk": "Zetland",
+      "en": "Zetland"
+    },
+    "type": {
+      "uk": "данське онлайн-медіа",
+      "en": "Danish online news outlet"
+    },
+    "summary": {
+      "uk": "Данське онлайн-медіа, яке живе переважно на внески учасників; співвласник фінського Uusi Juttu.",
+      "en": "Danish online outlet funded mostly by its members; co-owner of Finland's Uusi Juttu."
     }
   },
   {

@@ -1,0 +1,52 @@
+{
+  "slug": "zetland",
+  "group": "intl",
+  "country": "Данія",
+  "kind": "online",
+  "name": {
+    "uk": "Zetland",
+    "en": "Zetland"
+  },
+  "sort": {
+    "uk": "Zetland",
+    "en": "Zetland"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "данське онлайн-медіа",
+    "en": "Danish online news outlet"
+  },
+  "summary": {
+    "uk": "Данське онлайн-медіа, яке живе переважно на внески учасників; співвласник фінського Uusi Juttu.",
+    "en": "Danish online outlet funded mostly by its members; co-owner of Finland's Uusi Juttu."
+  },
+  "bio": {
+    "uk": "У 2019 році Zetland відкрито розповіло читачам про збитки й попросило привести нових учасників. Кампанія допомогла медіа вийти на невеликий прибуток, а її схему згодом узяли інші редакції, зокрема The Kyiv Independent."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "Копенгаген"
+    ]
+  ],
+  "website": "https://www.zetland.dk",
+  "sources": [
+    {
+      "title": "Membership Guide: How Zetland turned its members into powerful ambassadors",
+      "url": "https://membershipguide.org/case-study/how-zetland-turned-its-members-into-powerful-ambassadors-to-recruit-more-members/"
+    },
+    {
+      "title": "Zetland Media: Our story",
+      "url": "https://www.zetland.media/our-story"
+    },
+    {
+      "title": "FatChilli: Four publishers, one growth playbook",
+      "url": "https://fatchillimedia.com/2743/four-publishers-one-growth-playbook-the-guardian-dennik-n-uusi-juttu-kyiv-independent-perugia-2026/"
+    }
+  ],
+  "updated": "2026-12-24",
+  "match": [],
+  "articles": [
+    "prosyty-ale-ne-blahaty-yak-media-klychut-chytachiv-na-dopomohu"
+  ]
+}
