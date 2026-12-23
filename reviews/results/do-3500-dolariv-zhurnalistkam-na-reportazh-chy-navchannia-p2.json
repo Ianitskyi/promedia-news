@@ -1,0 +1,163 @@
+{
+  "slug": "do-3500-dolariv-zhurnalistkam-na-reportazh-chy-navchannia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T23:15:03.433Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Назву JAWS та обов'язки омбудсменки NPR виправлено правильно. Строк результатів ще неточний: у джерелі «by late February», тобто до кінця лютого, а не наприкінці. Також варто уточнити речення про різноманітність: це напрям самих грантів. Решта умов збігається з джерелами. Сторінку досьє people.promedia.report не відкрито; фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Про результати фонд планує повідомити наприкінці лютого",
+        "status": "doubtful",
+        "evidence": "Submittable: «The IWMF expects to inform grant recipients by late - February 2027». «By» означає крайній термін, а не час оголошення; повідомити можуть і раніше.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": "Про результати фонд планує повідомити до кінця лютого 2027 року."
+      },
+      {
+        "claim": "Також фонд підтримує ініціативи, які роблять журналістику різноманітнішою",
+        "status": "doubtful",
+        "evidence": "У джерелі це напрям саме цих грантів: список під рядком «Grants will support:» містить «Opportunities that promote diversity in journalism and help talented journalists from underrepresented backgrounds». У тексті схоже на загальну діяльність фонду.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": "Ще один напрям грантів — можливості, які роблять журналістику різноманітнішою й допомагають журналістам із недостатньо представлених груп."
+      },
+      {
+        "claim": "JAWS — американська спільнота журналісток",
+        "status": "doubtful",
+        "evidence": "Назву й суть підтверджено: сайт називає JAWS мережею жінок у журналістиці. Слова «американська» на відкритих сторінках прямо немає.",
+        "sourceUrl": "https://www.jaws.org/",
+        "fix": "спільнота журналісток (або підтвердити «американська» сторінкою JAWS)"
+      },
+      {
+        "claim": "Повна назва — Journalism & Women Symposium (JAWS)",
+        "status": "confirmed",
+        "evidence": "Саме так, зі знаком &, у підписі автора й у нижній частині сторінки.",
+        "sourceUrl": "https://www.jaws.org/news/jaws-member-alicia-lisa-shepard-advocate-for-ethical-journalism-dies-at-69",
+        "fix": ""
+      },
+      {
+        "claim": "Омбудсменка NPR відповідала на запитання й зауваження слухачів",
+        "status": "confirmed",
+        "evidence": "WEKU: «She responds to queries and comments from listeners».",
+        "sourceUrl": "https://www.weku.org/people/npr-alicia-c-shepard",
+        "fix": ""
+      },
+      {
+        "claim": "Омбудсменка NPR з 2007 до 2011 року",
+        "status": "confirmed",
+        "evidence": "Роки 2007–2011 наводять JAWS і Women's Media Center; WEKU: призначена в жовтні 2007 року, останній день — 31 травня 2011 року.",
+        "sourceUrl": "https://womensmediacenter.com/profile/alicia-shepard",
+        "fix": ""
+      },
+      {
+        "claim": "Працювала в IWMF старшою менеджеркою проєктів",
+        "status": "confirmed",
+        "evidence": "JAWS: «Former senior project manager for International Women's Media Foundation».",
+        "sourceUrl": "https://www.jaws.org/news/jaws-member-alicia-lisa-shepard-advocate-for-ethical-journalism-dies-at-69",
+        "fix": ""
+      },
+      {
+        "claim": "Померла 2023 року",
+        "status": "confirmed",
+        "evidence": "Women's Media Center: 1 квітня 2023 року; JAWS: 1953–2023.",
+        "sourceUrl": "https://womensmediacenter.com/profile/alicia-shepard",
+        "fix": ""
+      },
+      {
+        "claim": "До 3500 доларів на репортаж або професійний розвиток",
+        "status": "confirmed",
+        "evidence": "«Grants of up to $3,500… reporting projects or professional development opportunities».",
+        "sourceUrl": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+        "fix": ""
+      },
+      {
+        "claim": "Журналістки й небінарні журналісти з будь-якої країни, штатні й фрилансери",
+        "status": "confirmed",
+        "evidence": "«women and nonbinary journalists of all nationalities»; «freelance and staff journalists». Україна прямо не згадана, але обмежень за громадянством немає.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Тренінг, воркшоп, конференція, реєстраційний внесок і дорога",
+        "status": "confirmed",
+        "evidence": "«training, workshops, conferences, registration fees, and related travel expenses».",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Журналістика — основна професія, щонайменше три роки досвіду без стажувань",
+        "status": "confirmed",
+        "evidence": "«3+ years of professional journalism experience outside of internships».",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Заявка лише англійською, репортаж будь-якою мовою",
+        "status": "confirmed",
+        "evidence": "«applications will only be accepted in English»; «Reporting can be conducted in any language».",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Дедлайн 11 січня 2027 року, 23:59 за східноамериканським часом; у Києві 06:59 12 січня",
+        "status": "confirmed",
+        "evidence": "«Monday, January 11, 2027 at 11:59 PM EST»; переведення часу перевірено обчисленням.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Запитання про доступність — programs@iwmf.org",
+        "status": "confirmed",
+        "evidence": "«If you are experiencing any accessibility issues with the application process, please contact programs@iwmf.org».",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "IWMF — американська організація: гранти, екстрена допомога, тренінги з безпеки, премії",
+        "status": "confirmed",
+        "evidence": "Перелік допомоги є на сторінці «About»; поштова адреса — Меріленд, США.",
+        "sourceUrl": "https://www.iwmf.org/about/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Подати її треба",
+        "problem": "Займенник далеко від слова «заявка»: у попередньому реченні останнім названо репортаж.",
+        "fix": "Подати заявку треба"
+      },
+      {
+        "fragment": "Запитання про доступність подання можна надсилати",
+        "problem": "Калька, незрозуміло, про яку доступність ідеться.",
+        "fix": "Якщо через інвалідність чи інші бар'єри доступності складно заповнити заявку, пишіть на programs@iwmf.org."
+      },
+      {
+        "fragment": "Алісія Шепард** — американська журналістка й медіакритикиня",
+        "problem": "Теперішній час про померлу людину; про смерть читач дізнається лише в кінці абзацу.",
+        "fix": "**Алісія Шепард** (1953–2023) була американською журналісткою й медіакритикинею. Останнє речення «Померла 2023 року» тоді прибрати."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Технічні примітки: джерело названо точно",
+        "fragment": "[NPR](https://www.weku.org/people/npr-alicia-c-shepard)",
+        "fix": "Посилання веде на сайт станції WEKU, і NPR як автора біографії там не вказано. Написати «WEKU»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Перенести пояснення, що таке IWMF, у другий абзац.",
+        "why": "Читач одразу зрозуміє, хто дає гроші. Контекст у тексті є, тож це порада, а не порушення."
+      }
+    ],
+    "headlineOptions": [
+      "До 3500 доларів журналісткам на репортаж чи навчання: дедлайн 11 січня",
+      "Стипендія IWMF для журналісток з усього світу: до 3500 доларів, дедлайн 11 січня"
+    ],
+    "illustration": []
+  }
+}
