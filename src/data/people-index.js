@@ -5603,6 +5603,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "candice-odgers",
+    "tag": "Кендіс Оджерс",
+    "aliases": [
+      "Кендіс Оджерс",
+      "Candice Odgers"
+    ],
+    "name": {
+      "uk": "Кендіс Оджерс",
+      "en": "Candice Odgers"
+    },
+    "role": {
+      "uk": "психологиня, професорка Каліфорнійського університету в Ірвайні",
+      "en": "psychologist, professor at the University of California, Irvine"
+    },
+    "summary": {
+      "uk": "Досліджує психічне здоров'я підлітків і їхнє користування цифровими технологіями.",
+      "en": "Studies adolescent mental health and young people's use of digital technology."
+    }
+  },
+  {
     "slug": "kenya-barris",
     "tag": "Кенья Барріс",
     "aliases": [],

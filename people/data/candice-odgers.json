@@ -1,0 +1,32 @@
+{
+ "slug": "candice-odgers",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {"uk": "Кендіс Оджерс", "en": "Candice Odgers"},
+ "sort": {"uk": "Оджерс Кендіс", "en": "Odgers Candice"},
+ "aliases": ["Кендіс Оджерс", "Candice Odgers"],
+ "role": {
+  "uk": "психологиня, професорка Каліфорнійського університету в Ірвайні",
+  "en": "psychologist, professor at the University of California, Irvine"
+ },
+ "summary": {
+  "uk": "Досліджує психічне здоров'я підлітків і їхнє користування цифровими технологіями.",
+  "en": "Studies adolescent mental health and young people's use of digital technology."
+ },
+ "bio": {
+  "uk": "Кендіс Оджерс — професорка психологічних наук та інформатики Каліфорнійського університету в Ірвайні. Вона також співкерує програмою з розвитку дитини й мозку в Канадському інституті перспективних досліджень.\n\nОджерс критикує тезу, що соцмережі спричинили кризу психічного здоров'я підлітків, і виступає проти заборони соцмереж для них.",
+  "en": "Candice Odgers is a professor of psychological science and informatics at the University of California, Irvine. She also co-directs the Child & Brain Development Program at the Canadian Institute for Advanced Research.\n\nOdgers disputes the claim that social media caused the teen mental health crisis and opposes banning teenagers from it."
+ },
+ "facts": [],
+ "photo": {"wiki": [], "check": ["Odgers"]},
+ "sources": [
+  {"title": "University of California, Irvine: Candice Odgers", "url": "https://ics.uci.edu/people/candice-odgers"},
+  {"title": "Platformer: Why social media bans are gaining steam", "url": "https://www.platformer.news/social-media-bans-candice-odgers-haidt/"}
+ ],
+ "updated": "2026-12-24",
+ "nameEvidence": {
+  "url": "https://ics.uci.edu/people/candice-odgers",
+  "quote": "Candice Odgers is a Professor of Psychological Science and Informatics at the University of California Irvine"
+ }
+}
