@@ -13,7 +13,7 @@
   ],
   "cardStyle": "image",
   "isImportant": false,
-  "revision": "2026-12-23-v2",
+  "revision": "2026-12-23-v3",
   "selfCheck": [
     {
       "lesson": "fact-sources",
@@ -41,12 +41,12 @@
     }
   ],
   "cover": {
-    "url": "/img/news/white-house-podium-unsplash.jpg",
-    "sourceUrl": "https://unsplash.com/de/fotos/ein-podium-mit-fahnen-in-einem-raum-I306rDlvTYY",
-    "licence": "Unsplash License",
-    "alt": "Порожня трибуна президента США на тлі американських прапорів",
+    "url": "/img/news/jarrod-agen-fdd-2026.jpg",
+    "sourceUrl": "https://www.flickr.com/photos/147536743@N08/55101547678/",
+    "licence": "CC BY-SA 4.0",
+    "alt": "Четверо учасників дискусії сидять на сцені перед глядачами на тлі синього банера з логотипом FDD",
     "caption": {
-      "uk": "Ілюстративне фото: трибуна президента США в Білому домі. Фото: Fine Photographics / [Unsplash](https://unsplash.com/de/fotos/ein-podium-mit-fahnen-in-einem-raum-I306rDlvTYY)."
+      "uk": "Джаррод Аґен серед учасників симпозіуму про енергетику в американському аналітичному центрі FDD, 12 лютого 2026 року. Фото: [Джефф Сон / FDD](https://www.flickr.com/photos/147536743@N08/55101547678/), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)."
     }
   }
 }
