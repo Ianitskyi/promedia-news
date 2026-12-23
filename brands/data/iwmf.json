@@ -1,0 +1,48 @@
+{
+  "slug": "iwmf",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "Міжнародний жіночий медійний фонд (IWMF)",
+    "en": "International Women's Media Foundation (IWMF)"
+  },
+  "sort": {
+    "uk": "Міжнародний жіночий медійний фонд (IWMF)",
+    "en": "International Women's Media Foundation (IWMF)"
+  },
+  "aliases": [
+    "IWMF",
+    "International Women's Media Foundation"
+  ],
+  "type": {
+    "uk": "міжнародна організація підтримки журналісток",
+    "en": "international organisation supporting women journalists"
+  },
+  "summary": {
+    "uk": "Дає журналісткам гранти, стипендії та екстрену допомогу, проводить тренінги з безпеки й вручає премії.",
+    "en": "Offers women journalists grants, fellowships and emergency aid, runs safety training and gives awards."
+  },
+  "bio": {
+    "uk": "IWMF — американська організація, яка підтримує журналісток і небінарних журналістів у різних країнах. Вона дає гранти, стипендії та екстрену допомогу, проводить тренінги з безпеки, вручає премії й досліджує, що заважає жінкам очолювати медіа. Організацію 1990 року започаткувала група журналісток, серед яких була Джуді Вудрафф.",
+    "en": "The IWMF is a US-based organisation supporting women and nonbinary journalists around the world. It offers grants, fellowships and emergency aid, runs safety training, gives awards and researches barriers to women's leadership in the media. A group of women reporters, including Judy Woodruff, started it in 1990."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1990"
+    ]
+  ],
+  "website": "https://www.iwmf.org",
+  "sources": [
+    {
+      "title": "IWMF: About",
+      "url": "https://www.iwmf.org/about/"
+    },
+    {
+      "title": "PBS NewsHour: Джуді Вудрафф про IWMF, 27.10.2011",
+      "url": "https://www.pbs.org/newshour/politics/woodruff-4"
+    }
+  ],
+  "updated": "2026-12-24"
+}
