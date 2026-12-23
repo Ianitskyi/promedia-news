@@ -1,0 +1,51 @@
+{
+  "slug": "x",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "X (Twitter)",
+    "en": "X (Twitter)"
+  },
+  "sort": {
+    "uk": "X (Twitter)",
+    "en": "X (Twitter)"
+  },
+  "aliases": [
+    "Twitter"
+  ],
+  "match": [
+    "соцмережі X",
+    "соцмережа X",
+    "соцмережу X",
+    "Twitter"
+  ],
+  "type": {
+    "uk": "американська соціальна мережа",
+    "en": "US social network"
+  },
+  "summary": {
+    "uk": "Соціальна мережа, відома раніше як Twitter. Ілон Маск купив її 2022 року; тепер вона належить до групи SpaceX.",
+    "en": "Social network formerly known as Twitter. Elon Musk bought it in 2022; it is now part of the SpaceX group."
+  },
+  "bio": {
+    "uk": "X — американська соціальна мережа, яка раніше називалася Twitter. 2022 року її купив підприємець Ілон Маск.\n\nУ березні 2025 року X придбала компанія Маска xAI, розробниця чатбота Grok; угода оцінила соцмережу в 33 мільярди доларів. У лютому 2026 року саму xAI купила SpaceX, ще одна компанія Маска, тож X перейшла до її складу.",
+    "en": "X is a US social network formerly called Twitter. Entrepreneur Elon Musk bought it in 2022.\n\nIn March 2025 X was acquired by Musk's company xAI, the developer of the Grok chatbot, in a deal that valued the network at $33 billion. In February 2026 xAI itself was bought by SpaceX, another Musk company, which made X part of that group."
+  },
+  "website": "https://x.com",
+  "sources": [
+    {
+      "title": "Mashable / AOL: Elon Musk's SpaceX acquires Elon Musk's xAI, including social media platform X (2026)",
+      "url": "https://www.aol.com/articles/elon-musk-spacex-acquires-elon-121011959.html"
+    },
+    {
+      "title": "Quartz: What is xAI",
+      "url": "https://qz.com/what-is-xai-spacexai-elon-musk"
+    },
+    {
+      "title": "SiliconANGLE: Elon Musk confirms SpaceX has acquired xAI (2026)",
+      "url": "https://siliconangle.com/?p=729758"
+    }
+  ],
+  "updated": "2026-12-23"
+}

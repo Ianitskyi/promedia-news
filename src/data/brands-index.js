@@ -8700,6 +8700,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "x",
+    "tag": "X (Twitter)",
+    "aliases": [
+      "Twitter"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "X (Twitter)",
+      "en": "X (Twitter)"
+    },
+    "type": {
+      "uk": "американська соціальна мережа",
+      "en": "US social network"
+    },
+    "summary": {
+      "uk": "Соціальна мережа, відома раніше як Twitter. Ілон Маск купив її 2022 року; тепер вона належить до групи SpaceX.",
+      "en": "Social network formerly known as Twitter. Elon Musk bought it in 2022; it is now part of the SpaceX group."
+    }
+  },
+  {
     "slug": "yahoo-finance",
     "tag": "Yahoo Finance",
     "aliases": [],
