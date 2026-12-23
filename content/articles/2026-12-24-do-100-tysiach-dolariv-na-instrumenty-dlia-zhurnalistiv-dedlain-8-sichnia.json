@@ -6,14 +6,14 @@
  "tags": [
   "Можливості",
   "стипендії",
-  "Інститут журналістики Дональда Рейнольдса"
+  "RJI"
  ],
  "bodyMd": "Американський Інститут журналістики Дональда Рейнольдса (RJI) до 8 січня 2027 року приймає заявки на восьмимісячні стипендії для тих, хто хоче створити корисний інструмент для журналістів.\n\nУмови опубліковано на [сайті інституту](https://rjionline.org/about-rji-fellowships/). ==Жити у США не обов'язково: подаватися можна з будь-якої країни==, тож програма доступна й для України. Вимог до віку, професії чи досвіду немає.\n\nЄ три види стипендій:\n\n- **індивідуальна** — 75 тисяч доларів. Проєкт можна поєднувати з основною роботою чи фрилансом;\n- **інституційна** — 75 тисяч доларів. Учасник працює над проєктом усередині організації, а результат має стати в пригоді й іншим редакціям. Гроші отримує організація або сам учасник;\n- **для нових технологій** — 100 тисяч доларів. Йдеться про проєкти, які без новітньої технології неможливі.\n\nГроші мають допомогти покрити витрати на проєкт. Їх виплачують трьома частинами, після виконання етапів роботи.\n\nЗа вісім місяців треба розробити, випробувати й запустити інструмент, платформу або воркшоп. Результат має бути безкоштовним, з відкритим кодом і одразу доступним журналістам у США. Використання в інших країнах інститут вітає, а от проєкт для одного штату чи міста навряд чи профінансує. Учасники також пишуть статті про свою роботу, проводять вебінари й готують план, як проєкт житиме далі.\n\nНинішні стипендіати розробляють, зокрема, Newsroom Radar — систему на основі ШІ, яка допомагатиме редакціям краще розуміти аудиторію, і Civic Space — майбутню спільну базу документів, даних та інших матеріалів для редакцій і громад.\n\nПрограма стартує 28 червня 2027 року зустріччю в інституті, далі робота дистанційна. За час стипендії учасників кілька разів запрошують до інституту, дорогу він оплачує.\n\nЗаявку подають [онлайн](https://rji.submittable.com/submit). У лютому розішлють докладнішу анкету другого етапу, а співбесіди з фіналістами заплановано на 5–23 квітня. Запитання можна поставити на вебінарі 6 січня о 19:00 за Києвом (реєстрація — на сторінці програми) або в листі до директорки з інновацій інституту **[Кет Данкан](https://people.promedia.report/ket-dankan)**: duncank@rjionline.org.\n\nІнститут працює при Школі журналістики Університету Міссурі. Його [створили 2004 року](https://rjionline.org/about-rji/) на грант Фонду Дональда Рейнольдса, щоб підтримувати журналістику практичними інноваціями.\n\n---\n\n*Логотип Інституту журналістики Дональда Рейнольдса. Зображення: [RJI](https://rjionline.org/).*\n\n*За матеріалами [RJI](https://rjionline.org/about-rji-fellowships/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
  "isImportant": false,
  "cardStyle": "image",
  "tts": false,
  "preparedAt": "2026-12-24",
- "revision": "2026-12-24-chernetka",
+ "revision": "2026-12-24-v1",
  "selfCheck": [
   {
    "lesson": "fact-sources",
@@ -46,7 +46,35 @@
   "licence": "логотип організації з офіційного сайту; погоджено Андрієм Яніцьким 24.12.2026",
   "alt": "Синій логотип RJI на білому тлі",
   "caption": {
-   "uk": "Логотип Інституту журналістики Дональда Рейнольдса. Зображення: RJI."
-  }
- }
+   "uk": "Логотип Інституту журналістики Дональда Рейнольдса. Зображення: RJI.",
+   "en": "Logo of the Donald W. Reynolds Journalism Institute. Image: RJI.",
+   "crh": "Donald Reynolds jurnalistika institutınıñ logotipi. Resim: RJI."
+  },
+  "altEn": "Blue RJI logo on a white background",
+  "altCrh": "Beyaz fonda mavı RJI logotipi"
+ },
+ "titleEn": "US institute offers up to $100,000 to build tools for journalists: deadline 8 January",
+ "excerptEn": "The Reynolds Journalism Institute in the US is looking for projects that will help newsrooms. Fellows can work remotely from any country, including Ukraine.",
+ "bodyMdEn": "The Donald W. Reynolds Journalism Institute (RJI) in the United States is accepting applications until 8 January 2027 for eight-month fellowships for people who want to create a useful tool for journalists.\n\nThe terms are published on the [institute's website](https://rjionline.org/about-rji-fellowships/). ==You do not have to live in the US: applications are accepted from any country==, so the programme is open to people in Ukraine too. There are no requirements on age, profession or experience.\n\nThere are three types of fellowship:\n\n- **individual** — $75,000. The project can be combined with a main job or freelance work;\n- **institutional** — $75,000. The fellow works on the project inside an organisation, and the result should be useful to other newsrooms as well. The money goes to the organisation or to the fellow;\n- **emerging technology** — $100,000. This is for projects that would be impossible without emerging technology.\n\nThe money is meant to help cover project costs. It is paid in three parts, as stages of the work are completed.\n\nOver eight months, fellows must develop, test and launch a tool, platform or workshop. The result must be free, open-source and immediately available to journalists in the US. The institute welcomes use in other countries, but a project for a single state or city is unlikely to be funded. Fellows also write articles about their work, host webinars and prepare a plan for keeping the project going.\n\nCurrent fellows are developing, among other things, Newsroom Radar, an AI-based system that will help newsrooms understand their audiences better, and Civic Space, a future shared store of documents, data and other materials for newsrooms and communities.\n\nThe programme starts on 28 June 2027 with a meeting at the institute, after which the work is remote. Fellows are invited to the institute a few times during the fellowship, and it pays for the travel.\n\nApplications are submitted [online](https://rji.submittable.com/submit). A more detailed second-round application will be sent out in February, and interviews with finalists are planned for 5–23 April. Questions can be asked at a webinar on 6 January at 11:00 US Central Time (19:00 in Kyiv; registration is on the programme page) or by writing to the institute's director of innovation, **[Kat Duncan](https://people.promedia.report/en/ket-dankan)**: duncank@rjionline.org.\n\nThe institute is part of the Missouri School of Journalism at the University of Missouri. It was [set up in 2004](https://rjionline.org/about-rji/) with a grant from the Donald W. Reynolds Foundation to support journalism through practical innovation.\n\n---\n\n*Logo of the Donald W. Reynolds Journalism Institute. Image: [RJI](https://rjionline.org/).*\n\n*Source: [RJI](https://rjionline.org/about-rji-fellowships/).*\n\n*This text was automatically created according to a brief by ProMedia NGO. The decision to publish was made by Andrii Ianitskyi.*",
+ "titleCrh": "AQŞ institutı gazeteciler içün aletlerge 100 biñ dollarğace bere: soñki müddet 8 yanvar",
+ "excerptCrh": "AQŞ-taki Reynolds jurnalistika institutı redaktsiyalarğa faydalı leyhalar qıdıra. Er angi memleketten uzaqtan çalışmaq mümkün.",
+ "bodyMdCrh": "AQŞ-taki Donald Reynolds jurnalistika institutı (RJI) gazeteciler içün faydalı alet yaratmağa istegenlerge sekiz aylıq stipendiyalarğa arizalarnı 2027 senesi 8 yanvarge qadar qabul ete.\n\nŞartlar [institutnıñ saytında](https://rjionline.org/about-rji-fellowships/) dercetilgen. ==AQŞ-ta yaşamaq mecburiy degil: er angi memleketten ariza bermek mümkün==, demek, programma Ukrayina içün de açıq. Yaş, zenaat ya da tecribe boyunca talaplar yoq.\n\nStipendiyalarnıñ üç çeşiti bar:\n\n- **şahsiy** — 75 biñ dollar. Leyhanı esas iş ya da frilans ile birleştirmek mümkün;\n- **institutsional** — 75 biñ dollar. İştirakçi leyha üzerinde teşkilât içinde çalışa, netice ise başqa redaktsiyalarğa da faydalı olmalı. Paranı teşkilât ya da iştirakçiniñ özü ala;\n- **yañı tehnologiyalar içün** — 100 biñ dollar. Bu, eñ yañı tehnologiyasız mümkün olmağan leyhalar içün.\n\nPara leyha masraflarını qaplamağa yardım etmek kerek. Onı iş basamaqları bitken soñ üç qısımğa bölip töleyler.\n\nSekiz ay içinde alet, platforma ya da vorkşop azırlamaq, sınamaq ve işke tüşürmek kerek. Netice parasız, açıq kodlu ve AQŞ-taki gazetecilerge deral irişilir olmalı. Başqa memleketlerde qullanıluvını institut hoş köre, amma tek bir ştat ya da şeer içün leyhanı maliyeleştirmesi şübeli. İştirakçiler öz işi aqqında maqaleler de yazalar, vebinarlar keçireler ve leyhanıñ keleceki içün plan azırlaylar.\n\nŞimdiki stipendiatlar, şu cümleden, redaktsiyalarğa auditoriyanı daa yahşı añlamağa yardım etecek sun'iy zekâ esasındaki Newsroom Radar sistemasını ve redaktsiyalar ile cemaatlar içün vesiqa, malümat ve başqa materiallarnıñ kelecekteki ortaq bazası olğan Civic Space leyhasını işlep çıqaralar.\n\nProgramma 2027 senesi 28 iyünde instituttaki körüşüvden başlana, soñra iş uzaqtan devam ete. Stipendiya vaqtında iştirakçilerni bir qaç kere institutqa davet eteler, yol masraflarını institut töley.\n\nAriza [onlayn](https://rji.submittable.com/submit) berile. Fevralde ekinci basamaqnıñ daa tafsilâtlı anketası yollanacaq, finalistlernen subetler ise 5–23 aprelge planlaştırıldı. Suallerni 6 yanvarda Kyiv vaqtınen saat 19:00-da vebinarda (qayd — programma saifesinde) ya da institutnıñ innovatsiyalar müdiri **[Ket Dankanğa](https://people.promedia.report/crh/ket-dankan)** mektüpte bermek mümkün: duncank@rjionline.org.\n\nİnstitut Missuri universitetiniñ Jurnalistika mektebi yanında çalışa. Onı [2004 senesi](https://rjionline.org/about-rji/) Donald Reynolds fondınıñ grantına jurnalistikanı ameliy innovatsiyalarnen desteklemek içün yarattılar.\n\n---\n\n*Donald Reynolds jurnalistika institutınıñ logotipi. Resim: [RJI](https://rjionline.org/).*\n\n*Menba: [RJI](https://rjionline.org/about-rji-fellowships/).*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+ "coverApproval": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "session": "Claude, проєкт ProMedia News, чат «✅ Стипендії RJI для журналістів» (точний URL сеансу недоступний)",
+  "at": "2026-12-24T00:58:00+02:00",
+  "quote": "Ок публікуй погоджено",
+  "shown": "/img/news/2026-12-24-rji-logo.jpg — логотип RJI на білому тлі, підпис «Логотип Інституту журналістики Дональда Рейнольдса. Зображення: RJI.»"
+ },
+ "approvedBy": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "session": "Claude, проєкт ProMedia News, чат «✅ Стипендії RJI для журналістів» (точний URL сеансу недоступний)",
+  "at": "2026-12-24T01:05:00+02:00",
+  "quote": "Публікуй",
+  "atNote": "Текст і обкладинку погоджено о 00:58 («Ок публікуй погоджено»), правки після фактчеку й публікацію — о 01:05."
+ },
+ "decision": "Andrii Ianitskyi",
+ "publishAt": "2026-12-24T11:00:00+02:00"
 }

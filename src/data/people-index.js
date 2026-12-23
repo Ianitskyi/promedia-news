@@ -5637,6 +5637,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ket-dankan",
+    "tag": "Кет Данкан",
+    "aliases": [],
+    "name": {
+      "uk": "Кет Данкан",
+      "en": "Kat Duncan"
+    },
+    "role": {
+      "uk": "директорка з інновацій Інституту журналістики Дональда Рейнольдса (RJI)",
+      "en": "Director of Innovation at the Reynolds Journalism Institute (RJI)"
+    },
+    "summary": {
+      "uk": "Керує інноваційними програмами та професійними стипендіями RJI, колишня фоторедакторка й відеографка San Francisco Chronicle.",
+      "en": "Leads RJI's innovation programmes and professional fellowships; former photo editor and videographer at the San Francisco Chronicle."
+    }
+  },
+  {
     "slug": "katie-zacharia",
     "tag": "Кеті Захарія",
     "aliases": [],

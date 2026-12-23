@@ -898,6 +898,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "reynolds-journalism-institute",
+    "tag": "Інститут журналістики Дональда Рейнольдса",
+    "aliases": [
+      "RJI",
+      "Reynolds Journalism Institute"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Інститут журналістики Дональда Рейнольдса",
+      "en": "Donald W. Reynolds Journalism Institute"
+    },
+    "type": {
+      "uk": "інститут журналістики при Університеті Міссурі",
+      "en": "journalism institute at the University of Missouri"
+    },
+    "summary": {
+      "uk": "Американський інститут, який допомагає журналістам практичними інноваціями: дає стипендії, розробляє інструменти й проводить навчання.",
+      "en": "A US institute that supports journalists through practical innovation, offering fellowships, tools and training."
+    },
+    "logo": "https://news.promedia.report/img/news/2026-12-24-rji-logo.jpg"
+  },
+  {
     "slug": "imi",
     "tag": "Інститут масової інформації",
     "aliases": [
