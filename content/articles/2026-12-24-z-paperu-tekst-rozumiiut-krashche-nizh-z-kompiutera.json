@@ -1,0 +1,56 @@
+{
+  "slug": "z-paperu-tekst-rozumiiut-krashche-nizh-z-kompiutera",
+  "title": "З паперу текст розуміють краще, ніж з комп'ютера",
+  "excerpt": "Такий висновок аналізу 56 досліджень. Надійної різниці немає, якщо текст на екрані не треба прокручувати.",
+  "bodyMd": "Паперовий текст читачі розуміють трохи краще, ніж той самий на комп'ютері чи смартфоні, показав аналіз 56 досліджень.\n\n**Вірджинія Клінтон-Лізелл** і **Крістін Літцінгер** з Університету Північної Дакоти у США звели докупи результати експериментів, у яких порівнювали читання з паперу та з різних пристроїв. [Роботу](https://commons.und.edu/ehb-fac/107/) опублікував у січні 2026 року науковий журнал Education and Information Technologies.\n\nПеревагу паперу знаходили й раніше, а про роль прокручування попередні огляди давали різні відповіді. Цього разу автори порівняли пристрої ще й між собою і припускають, що річ може бути саме в прокручуванні, а не в екрані. Коли текст доводилося прокручувати, комп'ютери й планшети помітно програвали паперу. ==Без прокручування надійної різниці між папером і пристроями не було.==\n\nТож видавцям електронних книжок, на думку авторів, варто подумати про гортання сторінок.\n\nВисновки стосуються не всіх. [У більшості досліджень](https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac) студенти читали тексти на наукові теми англійською, а художні твори до аналізу не брали. Смартфони з папером порівнювали лише три роботи, тому ці дані менш надійні.\n\n---\n\n*Ілюстративне фото: ноутбук і книжка на столі, 13 лютого 2019 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n\n*За матеріалами [Education and Information Technologies](https://commons.und.edu/ehb-fac/107/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "дослідження",
+    "наука",
+    "смартфони"
+  ],
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "image",
+  "revision": "2026-12-23-v3",
+  "preparedAt": "2026-12-23",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«аналіз 56 досліджень», січень 2026 року, університет — https://commons.und.edu/ehb-fac/107/; «лише три роботи», студенти, англійська, прокручування — https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«річ може бути саме в прокручуванні» — у статті may be a key reason; «варто подумати про гортання сторінок» — may be useful; «трохи краще» — ефект 0,17 для комп'ютера і 0,26 для смартфона"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Відкрито сам текст дослідження: https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що це за аналіз: «звели докупи результати експериментів»; що нового: «Цього разу автори порівняли пристрої ще й між собою»; межі: «Висновки стосуються не всіх»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«**Вірджинія Клінтон-Лізелл** і **Крістін Літцінгер**» — Virginia Clinton-Lisell, Christine Litzinger, https://commons.und.edu/ehb-fac/107/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Прямих цитат немає; переказ власними словами: «Перевагу паперу знаходили й раніше»"
+    }
+  ],
+  "cover": {
+    "commonsFile": "Laptop or Book (33207130558).jpg",
+    "width": 1600,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laptop_or_Book_(33207130558).jpg",
+    "alt": "Старий ноутбук і товста закрита книжка поруч на столі",
+    "altEn": "An old laptop and a thick closed book side by side on a table",
+    "altCrh": "Stol üstünde yanaşa turğan eski noutbuk ve qalın qapalı kitap",
+    "caption": {
+      "uk": "Ілюстративне фото: ноутбук і книжка на столі, 13 лютого 2019 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
+      "en": "Illustrative photo: a laptop and a book on a table, 13 February 2019. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
+      "crh": "İllüstrativ fotoresim: stol üstünde noutbuk ve kitap, 2019 senesi fevralniñ 13-ü. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+    }
+  }
+}
