@@ -1,0 +1,179 @@
+{
+  "slug": "do-100-tysiach-dolariv-na-instrumenty-dlia-zhurnalistiv-dedlain-8-sichnia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T23:03:01.059Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Фактичних помилок в умовах програми немає: суми, дати, етапи, адреса й час вебінару збігаються зі сторінкою RJI. У тексті потрібні дрібні правки: проєкти стипендіатів ще створюються, а не вже працюють; гроші призначені на витрати проєкту; програма орієнтована на новини для місцевих спільнот. Вердикт «обов'язкові правки» — лише через правило про зображення: погодження обкладинки ще немає (так записано в полі licence). Після погодження логотипа й дрібних правок текст готовий.",
+    "factCheck": [
+      {
+        "claim": "Дедлайн 8 січня 2027 року, стипендії восьмимісячні",
+        "status": "confirmed",
+        "evidence": "«Deadline to apply is January 8, 2027»; «at the end of the 8 month fellowship». Годину й часовий пояс сторінка не називає.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Подаватися можна з будь-якої країни; вимог до віку, професії чи досвіду немає",
+        "status": "confirmed",
+        "evidence": "«Nope! You can be located anywhere»; на питання про вік, background і журналістську професію: «Nope! Our fellowships are open to everyone». Україну сторінка окремо не називає, текст подає це як висновок.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "75, 75 і 100 тисяч доларів, три виплати за результатами етапів",
+        "status": "confirmed",
+        "evidence": "«$75,000», «$75,000», «$100,000»; «in three payments based upon completion of deliverables»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Гроші інституційної стипендії отримує організація або сам учасник",
+        "status": "confirmed",
+        "evidence": "«paid directly to organization or fellow»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Результат безкоштовний, з відкритим кодом, доступний журналістам у США; проєкт для одного штату чи міста навряд чи профінансують",
+        "status": "confirmed",
+        "evidence": "«free, accessible and open-source»; «immediately available to any journalist in the US to utilize (global is great too!)»; «only one state or city are unlikely to be funded»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Newsroom Radar — система на основі ШІ, яка допомагає редакціям краще розуміти аудиторію",
+        "status": "doubtful",
+        "evidence": "Сторінка програми каже про майбутнє: стипендіати «are building», «Newsroom Radar will be an AI-powered audience intelligence system». Теперішній час «допомагає» створює враження, що інструмент уже працює.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": "«Newsroom Radar, система на основі ШІ, яка допомагатиме редакціям краще розуміти аудиторію»; перед переліком: «Нинішні стипендіати створюють, зокрема…»"
+      },
+      {
+        "claim": "Civic Space — назва проєкту спільної бази матеріалів",
+        "status": "confirmed",
+        "evidence": "Сторінка програми вживає саме Civic Space, двічі: «Civic Space: Civic Space will provide the foundation for civic collaboration across newsrooms and communities through shared access to documents, data…». Civic Share там немає. В оголошенні про стипендіатів схожий проєкт Маріанн Мартін (Mariann Martin) названо Civic Memory Project, тож назва, імовірно, змінювалася. Для тексту брати назву зі сторінки програми.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": "Назву лишити. Час — майбутній: «Civic Space, що дасть редакціям і громадам спільний доступ до документів, даних та інших матеріалів»"
+      },
+      {
+        "claim": "Старт 28 червня 2027 року зустріччю в інституті, далі дистанційно, дорогу оплачує інститут",
+        "status": "confirmed",
+        "evidence": "«begins June 28th, 2027 with an in-person kickoff at RJI»; «We will fly you in a couple times, but we cover the cost of those trips». Про проживання сторінка не каже, і текст його не обіцяє.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Анкета другого етапу в лютому, співбесіди 5–23 квітня",
+        "status": "confirmed",
+        "evidence": "«Early-mid February (you will have 2-3 weeks to fill out…)»; «Finalist interviews: April 5-23, 2027»",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Вебінар 6 січня о 19:00 за Києвом",
+        "status": "confirmed",
+        "evidence": "«January 6 @ 11am CT»; узимку CT = UTC−6, Київ = UTC+2, отже 19:00.",
+        "sourceUrl": "https://rjionline.org/about-rji-fellowships/",
+        "fix": ""
+      },
+      {
+        "claim": "Кет Данкан — директорка з інновацій; duncank@rjionline.org",
+        "status": "confirmed",
+        "evidence": "«Director of Innovation», «She leads the Professional Innovation Fellowships»; адреса збігається.",
+        "sourceUrl": "https://rjionline.org/person/kat-duncan/",
+        "fix": ""
+      },
+      {
+        "claim": "Інститут створили 2004 року на грант Фонду Дональда Рейнольдса",
+        "status": "confirmed",
+        "evidence": "«launched in 2004 with a grant of $31 million from the Donald W. Reynolds Foundation»",
+        "sourceUrl": "https://rjionline.org/about-rji/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє RJI: 31 мільйон доларів, приміщення у вересні 2008 року, 30,1 мільйона доларів 2012 року",
+        "status": "confirmed",
+        "evidence": "Усі три факти є на сторінці About RJI; 30,1 млн — «endowment gift» для постійного фінансування.",
+        "sourceUrl": "https://rjionline.org/about-rji/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє Кет Данкан: керує командою інновацій і стипендіями, викладає, Innovation in Focus, Women in Journalism Workshop, San Francisco Chronicle, магістерський ступінь",
+        "status": "confirmed",
+        "evidence": "Біографії RJI і Школи журналістики це підтверджують; обидві вживають she.",
+        "sourceUrl": "https://journalism.missouri.edu/staff/kat-duncan",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє Кет Данкан, summary: «Американська фото- й відеожурналістка» / «US photo and video journalist»",
+        "status": "unverifiable",
+        "evidence": "Обидві біографії описують роботу у США, але громадянства чи походження не називають. Фото- й відеожурналістика там — попередні посади.",
+        "sourceUrl": "https://rjionline.org/person/kat-duncan/",
+        "fix": "«Директорка з інновацій RJI, у минулому фоторедакторка й відеографка San Francisco Chronicle; керує професійними стипендіями інституту». Так само виправити англійську версію."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Технологія має бути основою проєкту, без якої він неможливий.",
+        "problem": "Не сказано, що йдеться саме про нову технологію, а «основою…, без якої» звучить незграбно.",
+        "fix": "«Проєкт має спиратися на нову технологію так, щоб без неї він був неможливий.»"
+      },
+      {
+        "fragment": "на сайті інституту … в інституті … до інституту … інститут вітає",
+        "problem": "Слово «інститут» часто повторюється.",
+        "fix": "Частину згадок замінити на RJI або «організатори»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "чекає погодження редактора",
+        "fix": "Показати редакторові саме файл /img/news/2026-12-24-rji-logo.jpg із підписом і зафіксувати дослівне погодження; до того не публікувати. Файл переглянуто: синій квадрат із білими літерами rji на білому тлі, збігається з підписом та альт-текстом. Той самий файл стоїть логотипом у досьє RJI."
+      },
+      {
+        "rule": "Твердження не сильніше, ніж у джерелі",
+        "fragment": "яка допомагає редакціям краще розуміти аудиторію",
+        "fix": "«яка допомагатиме»: проєкт ще створюють."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що стипендія має покривати витрати на проєкт.",
+        "why": "У джерелі: «to help cover the fellow's project costs». Без цього 75–100 тисяч можна сприйняти як особистий дохід."
+      },
+      {
+        "suggestion": "Додати, що RJI шукає ресурси для новин, орієнтованих на місцеві спільноти.",
+        "why": "Це перше речення сторінки програми («community-centered news»). Воно допоможе зрозуміти, чи підходить ідея."
+      },
+      {
+        "suggestion": "Для інституційної стипендії уточнити: учасник може бути працівником організації або домовитися з нею про партнерство.",
+        "why": "Це розширює коло тих, хто може податися."
+      },
+      {
+        "suggestion": "В анонсі додати про поїздки: «Працювати можна дистанційно з будь-якої країни, але кілька разів доведеться приїхати до США».",
+        "why": "Програма починається очною зустріччю; для заявників з України це суттєво."
+      },
+      {
+        "suggestion": "За бажанням: на анкету другого етапу дають 2–3 тижні.",
+        "why": "Корисно для планування."
+      }
+    ],
+    "headlineOptions": [
+      "До 100 тисяч доларів на інструменти для журналістів: дедлайн 8 січня",
+      "Американський інститут дасть до 100 тисяч доларів на інструменти для редакцій: дедлайн 8 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Будівля RJI в Університеті Міссурі — запасний варіант, якщо логотип не погодять",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Wikimedia Commons або сайт RJI; наявність, ліцензію й авторство не перевірено"
+      }
+    ]
+  }
+}
