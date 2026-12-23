@@ -1,0 +1,214 @@
+{
+  "slug": "yandeks-skhovav-viiskovi-bazy-pid-namalovanym-lisom",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T20:49:05.748Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Основні числа (247, 232, 79, понад 10 тисяч) підтверджують вторинні джерела. Відео NYT і допис у X прямо не перевірено: сторінки блокують автоматичне читання. Telegram «Агентства» і Meduza теж не відкрито: доступ не було надано. До показу редакторові треба виправити: твердження, що Яндекс.Карти «найпопулярніший» сервіс, без джерела; спрощений опис роботи ШІ; момент, коли знайшли решту об'єктів; заголовок, який приписує маскуванню викриття всіх об'єктів; брак пояснення, чому це важливо для України. Усі десять зображень переглянуто, підписи загалом відповідають кадрам.",
+    "factCheck": [
+      {
+        "claim": "NYT знайшла на Яндекс.Картах 247 замаскованих російських військових об'єктів",
+        "status": "confirmed",
+        "evidence": "UkrMedia називає 247 об'єктів. Сам допис Аріка Толера не відкрито.",
+        "sourceUrl": "https://ukrmedia.news/en/viyna/nyt-finds-247-russian-military-sites-yandex-maps/",
+        "fix": ""
+      },
+      {
+        "claim": "Остаточну цифру 23 грудня навів Арік Толер",
+        "status": "doubtful",
+        "evidence": "UkrMedia (23.12.2026) повідомляє про 247 і додає, що можуть знайтися ще об'єкти, тож цифра не остаточна. Дату й текст допису в X прямо не перевірено.",
+        "sourceUrl": "https://ukrmedia.news/en/viyna/nyt-finds-247-russian-military-sites-yandex-maps/",
+        "fix": "«Остаточну цифру» → «Оновлену цифру». Дату допису звірити вручну."
+      },
+      {
+        "claim": "У відео йдеться щонайменше про 232 об'єкти",
+        "status": "confirmed",
+        "evidence": "«Мілітарний» і УНН: щонайменше 232. Відео прямо не перевірено.",
+        "sourceUrl": "https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/",
+        "fix": ""
+      },
+      {
+        "claim": "Решту знайшли, коли відео завершували",
+        "status": "doubtful",
+        "evidence": "UkrMedia пише інакше: щонайменше ще 15 ділянок зафіксували після завершення роботи над відео. Формулювання самого Толера не перевірено.",
+        "sourceUrl": "https://ukrmedia.news/en/viyna/nyt-finds-247-russian-military-sites-yandex-maps/",
+        "fix": "«решту знайшли, коли його завершували» → «ще щонайменше 15 знайшли вже після роботи над відео» (або звірити з дописом у X)."
+      },
+      {
+        "claim": "79 об'єктів раніше не були відомі, їх видало маскування",
+        "status": "confirmed",
+        "evidence": "«Мілітарний»: щонайменше 79 раніше невідомих об'єктів. UkrMedia пов'язує їх виявлення з маскуванням.",
+        "sourceUrl": "https://ukrmedia.news/en/viyna/nyt-finds-247-russian-military-sites-yandex-maps/",
+        "fix": "Бажано «щонайменше 79»."
+      },
+      {
+        "claim": "Багато з 79 об'єктів пов'язані з протиповітряною обороною",
+        "status": "confirmed",
+        "evidence": "Так пише «Мілітарний»; УНН уточнює, що багато з них — нові засоби ППО біля Москви й Санкт-Петербурга.",
+        "sourceUrl": "https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/",
+        "fix": ""
+      },
+      {
+        "claim": "Команда зібрала базу з понад 10 тисяч відомих військових об'єктів Росії",
+        "status": "confirmed",
+        "evidence": "«Мілітарний» і UkrMedia: проаналізували понад 10 тисяч відомих об'єктів. УНН: журналісти склали базу з тисяч об'єктів.",
+        "sourceUrl": "https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/",
+        "fix": ""
+      },
+      {
+        "claim": "Штучний інтелект порівняв їхні знімки на різних картах, а журналісти перевірили результати вручну",
+        "status": "doubtful",
+        "evidence": "Неповно. За УНН, було два кроки: спершу ШІ порівняв знімки відомих об'єктів на Google Maps і Яндекс.Картах, потім — свіжі знімки Яндекса з архівними. Саме другий крок і ручна перевірка дали ще 79 випадків. З тексту виходить, що невідомі об'єкти знайшли в базі відомих.",
+        "sourceUrl": "https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media",
+        "fix": "«Штучний інтелект порівняв їхні знімки на Google Maps і Яндекс.Картах, а потім — свіжі знімки Яндекса зі старішими. Після ручної перевірки так знайшли ще 79 об'єктів»."
+      },
+      {
+        "claim": "Часто сервіс просто копіював сусідні ділянки лісу чи поля",
+        "status": "confirmed",
+        "evidence": "УНН: у багатьох випадках копіювали фрагменти сусіднього лісу або поля.",
+        "sourceUrl": "https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media",
+        "fix": ""
+      },
+      {
+        "claim": "Рязань: зникли майданчики, вертольоти й частина літаків, один літак лишився",
+        "status": "confirmed",
+        "evidence": "Збігається з UkrMedia, з переказом знімка екрана від редактора і з самими зображеннями. Допис прямо не перевірено.",
+        "sourceUrl": "https://ukrmedia.news/en/viyna/nyt-finds-247-russian-military-sites-yandex-maps/",
+        "fix": "Додати, що приклад напередодні знайшов колега Толера."
+      },
+      {
+        "claim": "Чи це експонат, чи макет-приманка, він ще не з'ясував",
+        "status": "confirmed",
+        "evidence": "Відповідає переказу знімка екрана, який надав редактор. Допис прямо не перевірено.",
+        "sourceUrl": "https://x.com/AricToler/status/2135740241193357485",
+        "fix": ""
+      },
+      {
+        "claim": "Яндекс.Карти — найпопулярніший картографічний сервіс у Росії",
+        "status": "unverifiable",
+        "evidence": "Жодне з наведених у тексті джерел цього не каже. Дані RocketData за 2025 рік: Яндекс.Карти 34%, Google Maps і 2ГІС по 33%, тобто майже порівну. «Мілітарний» дає інше: близько 50 млн користувачів на місяць.",
+        "sourceUrl": "https://incrussia.ru/news/bitva-geoservisov-kto-lidiruet-na-rossijskom-rynke-v-2025-godu/",
+        "fix": "«Яндекс.Карти — найпопулярніший картографічний сервіс у Росії» → «Яндекс.Карти — картографічний сервіс російської компанії «Яндекс», ним щомісяця користуються близько 50 мільйонів людей» із посиланням на «Мілітарний»."
+      },
+      {
+        "claim": "Раніше сервіс здебільшого розмивав такі місця, а з травня 2026 року почав замальовувати",
+        "status": "confirmed",
+        "evidence": "Так пише UkrMedia. УНН підтверджує лише травень 2026 року, а не попереднє розмивання.",
+        "sourceUrl": "https://ukrmedia.news/en/viyna/nyt-finds-247-russian-military-sites-yandex-maps/",
+        "fix": "Посилання на УНН не покриває першої частини; дати окреме джерело, наприклад матеріал про 119 розмитих об'єктів."
+      },
+      {
+        "claim": "Яндекс відмовився від коментарів",
+        "status": "confirmed",
+        "evidence": "УНН і UkrMedia пишуть про це однаково.",
+        "sourceUrl": "https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media",
+        "fix": ""
+      },
+      {
+        "claim": "Арік Толер працює в команді візуальних розслідувань NYT",
+        "status": "confirmed",
+        "evidence": "Профіль Oslo Freedom Forum називає його репортером цієї команди.",
+        "sourceUrl": "https://oslofreedomforum.com/speakers/aric-toler",
+        "fix": ""
+      },
+      {
+        "claim": "До того він вісім років був у Bellingcat",
+        "status": "confirmed",
+        "evidence": "Профіль Bellingcat: 2015–2023.",
+        "sourceUrl": "https://www.bellingcat.com/author/arictoler/",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на відео NYT і допис у X",
+        "status": "unverifiable",
+        "evidence": "Обидві сторінки блокують автоматичне читання, обходу не робили.",
+        "sourceUrl": "https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html",
+        "fix": "Відкрити обидва посилання вручну перед випуском."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Журналісти The New York Times знайшли на Яндекс.Картах 247 російських військових об'єктів",
+        "problem": "Перший абзац майже дослівно повторює підзаголовок.",
+        "fix": "У підзаголовку лишити 79 об'єктів і спосіб, а 247 дати в першому абзаці."
+      },
+      {
+        "fragment": "Зі знімка зникли вертолітні майданчики",
+        "problem": "Не сказано, що це знімок Яндекса.",
+        "fix": "«Зі знімка на Яндекс.Картах зникли…»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Яндекс.Карти — найпопулярніший картографічний сервіс у Росії",
+        "fix": "Бракує пояснення, чому це важливо для України. Додати з атрибуцією: після українських ударів московський суд 24 грудня 2024 року зобов'язав Яндекс приховати Рязанський НПЗ (https://militarnyi.com/en/news/yandex-conceals-119-objects-near-russia-s-western-border-on-maps/); аналітики вважають, що від України та союзників таке маскування навряд чи щось сховає (https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/)."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "пише «Мілітарний»",
+        "fix": "«Мілітарний» і УНН переказують NYT. Приписати факти самій NYT із посиланням на відео, коли людина звірить їх із відео."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "![Поле й край лісу на Яндекс.Картах, споруди не видно]",
+        "fix": "У наданих матеріалах немає погодження конкретних файлів. Зафіксувати погодження редактора для обкладинки й кожного з семи знімків."
+      },
+      {
+        "rule": "Географічний контекст заголовків",
+        "fragment": "Яндекс сховав російські військові об'єкти — і так видав їхнє розташування",
+        "fix": "Для перекладу лишити країну: «Russia's Yandex Maps hid 247 military sites, and the cover-up exposed 79 unknown ones»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Уточнити заголовок: маскування видало 79 раніше невідомих об'єктів, а не всі.",
+        "why": "Решту 168 із 247 звіряли за базою вже відомих об'єктів, тож «видав їхнє розташування» сильніше за джерела."
+      },
+      {
+        "suggestion": "Додати речення про передісторію: у червні 2026 року скандинавські й балтійські медіа нарахували 119 розмитих об'єктів, а в серпні Yle показала домальований ліс біля Кронштадта (https://ru.themoscowtimes.com/2026/08/17/yandeks-nachal-dorisovivat-les-na-kartah-dlya-sokritiya-rossiiskih-voennih-obektov-a203625).",
+        "why": "Читач побачить, що метод помітили раніше, а NYT показала його масштаб."
+      },
+      {
+        "suggestion": "У підписі до знімка Google пояснити, що на ньому споруди ще немає, бо він, імовірно, старіший.",
+        "why": "Зараз «вежі немає» можна прочитати так, ніби її приховав і Google. УНН пояснює, що на інших платформах знімки застарілі."
+      }
+    ],
+    "headlineOptions": [
+      "Яндекс замаскував військові об'єкти Росії — і видав 79 невідомих",
+      "Намальований ліс на Яндекс.Картах видав 79 невідомих військових об'єктів Росії",
+      "NYT: Яндекс.Карти сховали 247 військових об'єктів Росії під намальованими лісами й полями"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка: ліворуч розчищений майданчик серед лісу, праворуч на тому ж місці ліс і напис Yandex, current. Підпис відповідає кадру.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "/img/news/2026-12-23-yandeks-karty-cover.jpg; кадр NYT, право на використання підтвердити"
+      },
+      {
+        "type": "photo",
+        "what": "Три знімки вежі відповідають підписам. У підписах указати й власника знімка: Яндекс або Google.",
+        "whereInText": "Після абзацу про 79 об'єктів",
+        "sourceHint": "/img/news/2026-12-23-yandeks-vezha-teper.jpg, -ranishe.jpg, -google.jpg"
+      },
+      {
+        "type": "photo",
+        "what": "Дві обведені ділянки лісу однакові за формою й малюнком. Підпис відповідає кадру.",
+        "whereInText": "Після абзацу про метод",
+        "sourceHint": "/img/news/2026-12-23-yandeks-skopiiovanyi-lis.jpg"
+      },
+      {
+        "type": "photo",
+        "what": "Три знімки Рязані відповідають підписам: на теперішньому немає майданчиків і вертольотів, лишився один невеликий синій літак.",
+        "whereInText": "Після абзацу про Рязань",
+        "sourceHint": "/img/news/2026-12-23-riazan-aerodrom-yandeks-teper.jpg, -yandeks-ranishe.jpg, -google.jpg"
+      }
+    ]
+  }
+}
