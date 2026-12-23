@@ -1,0 +1,59 @@
+{
+  "slug": "inna-vedernikova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Інна Ведернікова",
+    "en": "Inna Vedernikova"
+  },
+  "sort": {
+    "uk": "Ведернікова Інна",
+    "en": "Vedernikova Inna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "редакторка відділу внутрішньої політики ZN.UA",
+    "en": "domestic politics editor at ZN.UA"
+  },
+  "summary": {
+    "uk": "Журналістка, редакторка відділу внутрішньої політики ZN.UA («Дзеркало тижня»). У журналістиці з 1998 року.",
+    "en": "Journalist and domestic politics editor at ZN.UA (Dzerkalo Tyzhnia). In journalism since 1998."
+  },
+  "bio": {
+    "uk": "Інна Ведернікова працює в журналістиці з 1998 року. У ZN.UA пише про внутрішню політику, державне управління, децентралізацію, право й антикорупційну тему. Авторка й ведуча циклу відеоінтерв'ю «ZN-Календар».\n\nУ грудні 2025 року увійшла до десятки журналістів року за опитуванням медійників, яке провів Інститут масової інформації.\n\nУ 2026 році разом із редакцією стала відповідачкою за позовом адвоката Дмитра Борзих через публікації про «справу адвокатів-хакерів». Юрист ІМІ побачив у справі ознаки SLAPP. 14 грудня Печерський районний суд Києва вирішив стягнути з неї майже 37 тисяч гривень судових витрат; її адвокат заявив про намір оскаржити рішення."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "ZN.UA («Дзеркало тижня»)"
+    ],
+    [
+      "У журналістиці",
+      "з 1998 року"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://zn.ua/ukr/author/inna__vedernikova2",
+    "quote": "Інна Ведернікова Редактор відділу внутрішньої політики ZN.UA"
+  },
+  "sources": [
+    {
+      "title": "ZN.UA: сторінка авторки",
+      "url": "https://zn.ua/ukr/author/inna__vedernikova2"
+    },
+    {
+      "title": "ZN.UA: Інна Ведернікова у списку журналістів 2025 року від ІМІ (24.12.2025)",
+      "url": "https://zn.ua/ukr/UKRAINE/redaktor-viddilu-vnutrishnoji-politiki-znua-inna-vedernikova-u-pereliku-zhurnalistiv-2025-roku-vid-imi.html"
+    },
+    {
+      "title": "ZN.UA: рішення про судові витрати (23.12.2026)",
+      "url": "https://zn.ua/ukr/POLITICS/pecherskij-sud-postanoviv-stjahnuti-iz-znua-ta-inni-vedernikovoji-ponad-461-tis-hrn-sudovikh-vitrat.html"
+    },
+    {
+      "title": "ІМІ: чим справа ZN.UA загрожує журналістиці (11.08.2026)",
+      "url": "https://imi.org.ua/monitorings/tsenzura-cherez-tsyvilnyj-pozov-chym-sprava-zn-ua-zagrozhuye-zhurnalitytsi"
+    }
+  ],
+  "updated": "2026-12-24"
+}

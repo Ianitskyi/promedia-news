@@ -5115,6 +5115,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "inna-vedernikova",
+    "tag": "Інна Ведернікова",
+    "aliases": [],
+    "name": {
+      "uk": "Інна Ведернікова",
+      "en": "Inna Vedernikova"
+    },
+    "role": {
+      "uk": "редакторка відділу внутрішньої політики ZN.UA",
+      "en": "domestic politics editor at ZN.UA"
+    },
+    "summary": {
+      "uk": "Журналістка, редакторка відділу внутрішньої політики ZN.UA («Дзеркало тижня»). У журналістиці з 1998 року.",
+      "en": "Journalist and domestic politics editor at ZN.UA (Dzerkalo Tyzhnia). In journalism since 1998."
+    }
+  },
+  {
     "slug": "inna-hadzynska",
     "tag": "Інна Гадзинська",
     "aliases": [],
