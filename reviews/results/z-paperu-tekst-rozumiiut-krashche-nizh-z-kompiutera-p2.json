@@ -1,0 +1,118 @@
+{
+  "slug": "z-paperu-tekst-rozumiiut-krashche-nizh-z-kompiutera",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T19:48:12.348Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Числа, імена, журнал, дата й обмеження збігаються з джерелом. Ланцюжка джерел немає, лід не сильніший за висновки. Варто виправити одне: слова «Цього разу автори окремо перевірили прокручування» звучать так, ніби раніше цього не робили, а стаття сама називає два попередні метааналізи, де прокручування вже перевіряли. Решта зауважень необов'язкові. Файл cov.jpg із робочої теки переглянуто: ноутбук і товста закрита книжка, це відповідає підпису. Кінцевий файл на сайті не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Паперовий текст розуміють трохи краще, ніж на комп'ютері чи смартфоні; аналіз 56 досліджень",
+        "status": "confirmed",
+        "evidence": "56 досліджень, 79 порівнянь. Проти паперу: комп'ютер g = 0,17, смартфон g = 0,26, обидві різниці надійні. Для планшетів (0,09) і електронних читанок (0,18) надійної різниці немає.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "Вірджинія Клінтон-Лізелл і Крістін Літцінгер з Університету Північної Дакоти у США",
+        "status": "confirmed",
+        "evidence": "Virginia Clinton-Lisell, Christine Litzinger, University of North Dakota.",
+        "sourceUrl": "https://commons.und.edu/ehb-fac/107/",
+        "fix": ""
+      },
+      {
+        "claim": "Роботу опублікував у січні 2026 року журнал Education and Information Technologies",
+        "status": "confirmed",
+        "evidence": "Дата публікації — 4 січня 2026 року, том 31, с. 1611–1643.",
+        "sourceUrl": "https://commons.und.edu/ehb-fac/107/",
+        "fix": ""
+      },
+      {
+        "claim": "Перевагу паперу знаходили й раніше",
+        "status": "confirmed",
+        "evidence": "У вступі названо кілька метааналізів, які знайшли невеликий негативний ефект екрана для нехудожніх текстів.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "Цього разу автори окремо перевірили прокручування",
+        "status": "doubtful",
+        "evidence": "Саму перевірку в роботі зроблено, але фраза натякає на новизну. У статті: «The need for scrolling was examined as a moderator in two meta-analyses» (Delgado et al., 2018; Salmerón et al., 2024). В одному прокручування посилювало відставання екрана, у другому різниці не знайшли. Нове тут інше: мережевий аналіз, який порівнює пристрої ще й між собою.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": "«Перевагу паперу знаходили й раніше, а про роль прокручування попередні огляди давали різні відповіді. Цього разу автори порівняли пристрої ще й між собою і припускають, що річ може бути саме в прокручуванні, а не в екрані»."
+      },
+      {
+        "claim": "Автори припускають, що річ може бути саме в прокручуванні",
+        "status": "confirmed",
+        "evidence": "У статті так само обережно: прокручування «may be a key reason for the negative effects of reading from screens».",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "Коли текст доводилося прокручувати, комп'ютери й планшети помітно програвали паперу",
+        "status": "confirmed",
+        "evidence": "Комп'ютер g = 0,35, планшет g = 0,38. Для смартфона (g = 0,48, p = 0,13) різниця ненадійна, і текст його тут слушно не називає.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "Без прокручування надійної різниці між папером і пристроями не було",
+        "status": "confirmed",
+        "evidence": "«there were no reliable differences between paper and any digital device»; g = 0,03–0,12.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "Видавцям електронних книжок варто подумати про гортання сторінок",
+        "status": "confirmed",
+        "evidence": "Вступ: результати можуть використати видавці електронних книжок. Висновок: тексти з гортанням замість прокручування «may be useful» — для студентів, які читають нехудожні тексти англійською. Це застереження є в наступному абзаці новини.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "У більшості досліджень студенти читали тексти на наукові теми англійською, художніх творів не брали",
+        "status": "confirmed",
+        "evidence": "«Most of the studies involved college students reading science texts in English»; аналіз навмисно обмежено нехудожніми (expository) текстами.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      },
+      {
+        "claim": "Смартфони з папером порівнювали лише три роботи, ці дані менш надійні",
+        "status": "confirmed",
+        "evidence": "«three studies compared smartphones to paper»; автори пишуть, що покладатися на дані про смартфони й читанки важко.",
+        "sourceUrl": "https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Необов'язково: пояснити, чому не брали художніх творів: «бо попередні дослідження не знайшли для них різниці між папером та екраном».",
+        "why": "Інакше читач може подумати, що це недогляд, а насправді це свідоме рішення авторів і корисний факт."
+      },
+      {
+        "suggestion": "Необов'язково: додати, що для планшетів загалом надійної різниці з папером немає.",
+        "why": "Перше речення називає лише комп'ютер і смартфон, а далі планшети «помітно програвали». Читач не дізнається, що це стосується тільки текстів із прокручуванням."
+      }
+    ],
+    "headlineOptions": [
+      "З паперу текст розуміють трохи краще, ніж з комп'ютера",
+      "Папір чи екран: розуміти текст може заважати прокручування",
+      "Аналіз 56 досліджень: без прокручування екран майже не поступається паперу"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Різниця з папером (Hedges' g) із прокручуванням і без нього для комп'ютера та планшета, підписи англійською. Потребує окремого погодження редактора.",
+        "whereInText": "Після абзацу про прокручування",
+        "sourceHint": "Повний текст статті, таблиці результатів, ліцензія CC BY 4.0: https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac"
+      }
+    ]
+  }
+}
