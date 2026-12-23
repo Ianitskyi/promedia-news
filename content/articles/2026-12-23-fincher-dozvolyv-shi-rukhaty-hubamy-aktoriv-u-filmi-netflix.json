@@ -1,0 +1,81 @@
+{
+ "slug": "fincher-dozvolyv-shi-rukhaty-hubamy-aktoriv-u-filmi-netflix",
+ "title": "Фінчер дозволив ШІ рухати губами акторів у новому фільмі на Netflix",
+ "excerpt": "Стрічка з Бредом Піттом уже на стримінгу. Режисер розповів, що доручив штучному інтелекту, а Netflix захищає фільм від критиків.",
+ "bodyMd": "На Netflix 23 грудня [вийшов](https://media.netflix.com/en/only-on-netflix/82054606) фільм The Further Mis-Adventures of Cliff Booth, у якому використали ШІ. Режисер **Девід Фінчер** дозволив монтажеру підганяти рух губ акторів під звук з іншого дубля.\n\nСценарій написав **Квентін Тарантіно**. Це продовження його фільму Once Upon a Time in Hollywood, за роль у якому **Бред Пітт** отримав «Оскар».\n\nПро роботу з ШІ пан Девід розповів у подкасті The Big Picture американського медіа The Ringer, [пише](https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/) видання про кіновиробництво CineD. Якщо акторка чи актор краще виглядає в одному дублі, а краще звучить в іншому, їх поєднують. Коли губи не збігаються зі словами, кадр перекривають іншим або, «якщо доведеться», виправляють за допомогою ШІ. Скільки таких кадрів у фільмі, пан Девід не сказав.\n\n[youtube](https://www.youtube.com/watch?v=RjEZaUBbUvU)\n*Офіційний трейлер фільму. Відео: Netflix.*\n\nУ розмові з британською газетою The Telegraph, яку [цитує Variety](https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/), він додав, що ШІ поправляв перуки й напрямок погляду. Усіх акторів просканували, щоб створити їхніх цифрових двійників. Сцену на пляжі знімали без Бреда Пітта і **Скотта Каана**, їх додали згодом. Водночас змінювати саму гру режисер, за його словами, не може: ==«Поведінка священна»==.\n\nПісля ранніх показів частина глядачів і критиків заявила про ознаки генеративного ШІ у флешбеках, [пише IndieWire](https://www.indiewire.com/features/craft/generative-ai-tools-david-fincher-cliff-booth-1235229866/). Ні пан Девід, ні Netflix цього не підтвердили.\n\nСпівкерівник Netflix **Тед Сарандос** 7 грудня заступився за фільм на конференції банку UBS у Нью-Йорку. Більшість тих, хто сперечається про ШІ у фільмі, не може визначити, де саме він там є, [сказав він](https://s22.q4cdn.com/959853165/files/doc_events/2026/Dec/07/Netflix-Inc-_Company-Conference-Presentation_2026-12-07_English-1.pdf).\n\n---\n\n*За матеріалами CineD, Variety, IndieWire та Netflix.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "Netflix",
+  "кіно",
+  "штучний інтелект",
+  "Девід Фінчер",
+  "Квентін Тарантіно",
+  "Бред Пітт",
+  "Тед Сарандос"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-23-v6",
+ "preparedAt": "2026-12-23",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«На Netflix 23 грудня вийшов» — https://media.netflix.com/en/only-on-netflix/82054606; «поправляв перуки й напрямок погляду» — https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/; «пан Девід не сказав» — https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/; «не може визначити, де саме він там є» — https://s22.q4cdn.com/959853165/files/doc_events/2026/Dec/07/Netflix-Inc-_Company-Conference-Presentation_2026-12-07_English-1.pdf; нагороду Бреда Пітта звірено за Fox 9 (92-га церемонія)"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Описано дозвіл, а не факт: «дозволив монтажеру підганяти рух губ»; «Ні пан Девід, ні Netflix цього не підтвердили»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Подкаст не прослухано, The Telegraph закритий, тому переказ названо прямо: «яку цитує Variety» — https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено видання: «видання про кіновиробництво CineD», «з британською газетою The Telegraph»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Повні імена з посадами: «Режисер Девід Фінчер дозволив», «Співкерівник Netflix Тед Сарандос»"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Переказ своїми словами, дослівне лише в лапках: «Водночас змінювати саму гру режисер»"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/cliff-booth-brad-pitt-kadr.jpg",
+  "sourceUrl": "https://www.tvcentral.com.au/streaming/netflix-streaming/the-further-mis-adventures-of-cliff-booth-trailer-2-imax-tickets/",
+  "licence": "промокадр фільму, Netflix; у новині про цей фільм (рішення Андрія Яніцького, 04.12.2026); файл надіслав Андрій Яніцький 23.12.2026",
+  "alt": "Чоловік із вусами у світлій сорочці з візерунком дивиться на себе в дзеркало",
+  "caption": {
+   "uk": "Бред Пітт у ролі Кліффа Бута. Кадр із фільму The Further Mis-Adventures of Cliff Booth. Зображення: Netflix.",
+   "en": "Brad Pitt as Cliff Booth. A still from The Further Mis-Adventures of Cliff Booth. Image: Netflix.",
+   "crh": "Brad Pitt Cliff Booth rolünde. The Further Mis-Adventures of Cliff Booth filminden kadr. Resim: Netflix."
+  },
+  "altEn": "A man with a moustache in a light patterned shirt looks at himself in a mirror",
+  "altCrh": "Naqışlı açıq tüsli kölmek kiygen mıyıqlı adam küzgüde özüne baqa"
+ },
+ "titleEn": "Fincher allowed AI to move actors' lips in his new Netflix film",
+ "excerptEn": "The film starring Brad Pitt is now streaming. The director has described what he entrusted to artificial intelligence, and Netflix is defending the film against its critics.",
+ "bodyMdEn": "The Further Mis-Adventures of Cliff Booth, a film that used AI, [came out](https://media.netflix.com/en/only-on-netflix/82054606) on Netflix on 23 December. Director **David Fincher** allowed his editor to match actors' lip movements to sound from a different take.\n\nThe screenplay is by **Quentin Tarantino**. The film is a follow-up to his Once Upon a Time in Hollywood, in which **Brad Pitt** played the role that won him an Oscar.\n\nMr Fincher spoke about working with AI on The Big Picture, a podcast from the US outlet The Ringer, [according to](https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/) the filmmaking publication CineD. If an actor looks better in one take but sounds better in another, the two are combined. When the lips do not match the words, the shot is covered with another one or, \"if we have to\", fixed with AI. Mr Fincher did not say how many such shots the film contains.\n\n[youtube](https://www.youtube.com/watch?v=RjEZaUBbUvU)\n*The film's official trailer. Video: Netflix.*\n\nIn an interview with the British newspaper The Telegraph, [quoted by Variety](https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/), he added that AI had adjusted wigs and eye lines. All the actors were scanned to create digital doubles of them. A beach scene was shot without Brad Pitt and **Scott Caan**, who were added later. At the same time, the director said he cannot change the performance itself: ==\"The behavior is sacred\"==.\n\nAfter early screenings, some viewers and critics said they saw signs of generative AI in the flashbacks, [IndieWire reports](https://www.indiewire.com/features/craft/generative-ai-tools-david-fincher-cliff-booth-1235229866/). Neither Mr Fincher nor Netflix has confirmed this.\n\nOn 7 December, Netflix co-CEO **Ted Sarandos** defended the film at a UBS bank conference in New York. Most of the people who debate the use of AI in the film cannot identify where it is, [he said](https://s22.q4cdn.com/959853165/files/doc_events/2026/Dec/07/Netflix-Inc-_Company-Conference-Presentation_2026-12-07_English-1.pdf).\n\n---\n\n*Based on material from CineD, Variety, IndieWire and Netflix.*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+ "titleCrh": "Fincher yañı Netflix filminde suniy zekâğa aktyorlarnıñ dudaqlarını areketlendirmege izin berdi",
+ "excerptCrh": "Brad Pitt oynağan film endi strimingde. Rejissör suniy zekâğa neni emanet etkenini ayttı, Netflix ise filmni tenqitçilerden qorçalay.",
+ "bodyMdCrh": "23 dekabrde Netflix'te suniy zekâ qullanılğan The Further Mis-Adventures of Cliff Booth filmi [çıqtı](https://media.netflix.com/en/only-on-netflix/82054606). Rejissör **David Fincher** montajcığa aktyorlarnıñ dudaq areketlerini başqa dubldeki seske uydurmağa izin berdi.\n\nStsenariyni **Quentin Tarantino** yazdı. Bu, onıñ Once Upon a Time in Hollywood filminiñ devamıdır. O filmdeki rolü içün **Brad Pitt** «Oskar» aldı.\n\nSuniy zekâ ile çalışuv aqqında David bey Amerikanıñ The Ringer mediasınıñ The Big Picture podkastında ayttı, dep [yaza](https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/) kino istisali aqqında CineD neşiri. Eger aktyor bir dublde daa yahşı körünse, başqasında ise sesi daa yahşı çıqsa, olarnı birleştireler. Dudaqlar sözlerge uymasa, kadrnı başqasınen qapatalar ya da, «kerek olsa», suniy zekâ yardımınen tüzeteler. Filmde böyle kadrlar qaç dane olğanını David bey aytmadı.\n\n[youtube](https://www.youtube.com/watch?v=RjEZaUBbUvU)\n*Filmniñ resmiy treyleri. Video: Netflix.*\n\n[Variety mısal ketirgen](https://variety.com/2026/film/news/david-fincher-ai-cliff-booth-brad-pitt-1236960878/) Britaniyanıñ The Telegraph gazetasınen subette o, suniy zekâ pariklerni ve baqış yönelişini tüzetkenini qoştı. Raqamlı eşlerini yaratmaq içün bütün aktyorlarnı skanladılar. Plâjdaki saneni Brad Pitt ve **Scott Caan** olmadan çıqardılar, olarnı soñra qoştılar. Bununnen beraber, rejissörniñ aytqanına köre, o, oyunnıñ özüni deñiştirip olamay: ==«Davranış muqaddestir»==.\n\nİlk kösterimlerden soñ seyirci ve tenqitçilerniñ bir qısmı fleşbeklerde generativ suniy zekâ alâmetleri olğanını bildirdi, dep [yaza IndieWire](https://www.indiewire.com/features/craft/generative-ai-tools-david-fincher-cliff-booth-1235229866/). Ne David bey, ne de Netflix bunı tasdıqlamadı.\n\n7 dekabrde Netflix reberlerinden biri **Ted Sarandos** Nyu-Yorkta UBS bankınıñ konferentsiyasında filmni qorçaladı. Filmde suniy zekâ qullanıluvı aqqında tartışqanlarnıñ çoqusı onıñ qayda olğanını belgilep olamay, [dedi o](https://s22.q4cdn.com/959853165/files/doc_events/2026/Dec/07/Netflix-Inc-_Company-Conference-Presentation_2026-12-07_English-1.pdf).\n\n---\n\n*CineD, Variety, IndieWire ve Netflix malümatlarına köre.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+ "coverApproval": {
+  "by": "Андрій Яніцький",
+  "at": "2026-12-23T09:18:00+02:00",
+  "file": "/img/news/cliff-booth-brad-pitt-kadr.jpg",
+  "quote": "Ну, давай публікуй, я погоджую цей самий."
+ },
+ "publishAt": "2026-12-23T12:00:00+02:00",
+ "approvedBy": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "at": "2026-12-23T09:26:00+02:00",
+  "quote": "09:18 «Ну, давай публікуй, я погоджую цей самий. Публікуй на вільне віконце.»; 09:26 «Погоджую.» — на чотири зміни після фактчеку й вихід о 12:00 або в наступне вільне вікно",
+  "session": "claude.ai, проєкт ProMedia News"
+ },
+ "decision": "Andrii Ianitskyi"
+}

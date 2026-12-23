@@ -62,14 +62,14 @@ async function latestApprovals(env) {
   return rows;
 }
 
-async function sendMail(env, to, subject, text) {
+export async function sendMail(env, to, subject, text) {
   if (!env.RESEND_API_KEY || !env.RESET_EMAIL_FROM || !to) return false;
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
     body: JSON.stringify({ from: env.RESET_EMAIL_FROM, to: [to], subject, text })
   });
-  if (!res.ok) console.error("approval audit mail failed", res.status, await res.text());
+  if (!res.ok) console.error("editorial mail failed", res.status, await res.text());
   return res.ok;
 }
 

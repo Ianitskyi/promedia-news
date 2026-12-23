@@ -6,14 +6,16 @@ import {
 } from "../lib/readerAuth.js";
 import {
   readerStats, rankLabel, initialCommentStatus, validateComment, validateDisplayName, awardCoins, revokeCoins,
-  deleteReaderAccount,
+  deleteReaderAccount, defaultDisplayName,
 } from "../lib/readers.js";
 import { getCurrentUser } from "../lib/auth.js";
+import { sendMail } from "../lib/approvalAudit.js";
 
 const READER_PATH = /^\/(auth\/reader|api\/reader|api\/comments)(\/|$)/;
 const ADMIN_PATH = /^\/api\/admin\/(comments|readers)(\/|$)/;
 const REPORT_REASONS = new Set(["spam", "abuse", "misinformation", "privacy", "other"]);
 const COMMENTS_PER_10_MIN = 5;
+const COMMENTS_NOTIFY_TO = "info@promedia.report";
 
 function json(data, status = 200, headers = {}) {
   return new Response(JSON.stringify(data), {
@@ -47,11 +49,20 @@ export async function currentReader(request, env) {
   ).bind(hash).first();
 }
 
-function defaultDisplayName(sub) {
-  return `Читач ${sub.replace(/-/g, "").slice(0, 4).toUpperCase()}`;
+/** Лист редакції про новий коментар (рішення Андрія Яніцького, 22.12.2026). Пошти читача в листі немає. */
+async function notifyNewComment(env, { origin, slug, title, author, body, pending }) {
+  try {
+    await sendMail(env, COMMENTS_NOTIFY_TO,
+      `${pending ? "Коментар на перевірку" : "Новий коментар"}: ${title}`,
+      `${author} пише до новини «${title}»:\n\n${body}\n\n` +
+      (pending ? "Коментар з'явиться на сайті, коли ви його схвалите.\n" : "Коментар уже на сайті: автор має ранг «Репортер».\n") +
+      `Модерація: ${origin}/admin/comments\nНовина: ${origin}/article/${slug}#comments\n`);
+  } catch (e) {
+    console.error("comment mail failed", String(e?.message || e)); // лист не має заважати коментарю
+  }
 }
 
-export async function handleReaderRoute(request, env, url) {
+export async function handleReaderRoute(request, env, url, ctx) {
   if (ADMIN_PATH.test(url.pathname)) return handleModeration(request, env, url);
   if (!READER_PATH.test(url.pathname)) return null;
   const cfg = readerAuthConfig(env);
@@ -93,6 +104,13 @@ export async function handleReaderRoute(request, env, url) {
       `INSERT INTO readers (id, display_name, email, last_login_at) VALUES (?, ?, ?, datetime('now'))
        ON CONFLICT(id) DO UPDATE SET email = excluded.email, last_login_at = datetime('now'), deleted_at = NULL`
     ).bind(identity.sub, defaultDisplayName(identity.sub), identity.email).run();
+    // Замість технічного «Читач 3717» беремо ім'я з профілю акаунта, якщо воно там є.
+    // Ім'я, яке читач уже вказав сам, вхід не змінює.
+    const profileName = validateDisplayName(identity.name);
+    if (profileName.ok) {
+      await db.prepare(`UPDATE readers SET display_name = ? WHERE id = ? AND display_name = ?`)
+        .bind(profileName.name, identity.sub, defaultDisplayName(identity.sub)).run();
+    }
     const token = randomToken(32);
     await db.prepare(`INSERT INTO reader_sessions (token_hash, reader_id, expires_at) VALUES (?, ?, datetime('now', ?))`)
       .bind(await sha256b64url(token), identity.sub, `+${SESSION_DAYS} days`).run();
@@ -112,7 +130,7 @@ export async function handleReaderRoute(request, env, url) {
   if (url.pathname === "/api/reader/me" && request.method === "GET") {
     if (!reader) return json({ loggedIn: false, loginUrl: "/auth/reader/login" });
     const s = await readerStats(db, reader.id);
-    return json({ loggedIn: true, displayName: reader.display_name, rank: s.rank, rankLabel: rankLabel(s.rank), coins: s.coins, blocked: !!reader.blocked_at });
+    return json({ loggedIn: true, displayName: reader.display_name, needsName: reader.display_name === defaultDisplayName(reader.id), rank: s.rank, rankLabel: rankLabel(s.rank), coins: s.coins, blocked: !!reader.blocked_at });
   }
   if (url.pathname === "/api/reader/me" && request.method === "POST") {
     if (!reader) return json({ error: "unauthenticated" }, 401);
@@ -137,8 +155,11 @@ export async function handleReaderRoute(request, env, url) {
        WHERE c.article_id = ? AND (c.status = 'approved' OR (c.status = 'pending' AND c.reader_id = ?))
        ORDER BY c.editors_pick DESC, helpful DESC, c.created_at ASC LIMIT 200`
     ).bind(article.id, reader?.id ?? "").all();
+    // Ранг автора видно всім (Правила обговорень); кожного автора рахуємо один раз.
+    const ranks = new Map();
+    await Promise.all([...new Set(results.map((c) => c.reader_id).filter(Boolean))].map(async (id) => ranks.set(id, (await readerStats(db, id)).rank)));
     return json({
-      comments: results.map((c) => ({ id: c.id, body: c.body, author: c.author, createdAt: c.created_at, helpful: c.helpful, editorsPick: !!c.editors_pick, pending: c.status === "pending", mine: !!reader && c.reader_id === reader.id })),
+      comments: results.map((c) => ({ rank: ranks.get(c.reader_id) ?? null, id: c.id, body: c.body, author: c.author, createdAt: c.created_at, helpful: c.helpful, editorsPick: !!c.editors_pick, pending: c.status === "pending", mine: !!reader && c.reader_id === reader.id })),
     });
   }
 
@@ -148,7 +169,7 @@ export async function handleReaderRoute(request, env, url) {
     const payload = await request.json().catch(() => ({}));
     const v = validateComment(payload.body);
     if (!v.ok) return json({ error: `comment_${v.error}` }, 400);
-    const article = await db.prepare(`SELECT id FROM articles WHERE slug = ? AND status = 'published'`).bind(String(payload.article || "")).first();
+    const article = await db.prepare(`SELECT id, slug, title FROM articles WHERE slug = ? AND status = 'published'`).bind(String(payload.article || "")).first();
     if (!article) return json({ error: "article_not_found" }, 404);
     const recent = await db.prepare(`SELECT COUNT(*) AS n FROM comments WHERE reader_id = ? AND created_at >= datetime('now','-10 minutes')`).bind(reader.id).first();
     if ((recent?.n ?? 0) >= COMMENTS_PER_10_MIN) return json({ error: "rate_limited" }, 429);
@@ -158,6 +179,8 @@ export async function handleReaderRoute(request, env, url) {
     const row = await db.prepare(`INSERT INTO comments (article_id, reader_id, body, status) VALUES (?, ?, ?, ?) RETURNING id`)
       .bind(article.id, reader.id, v.body, status).first();
     if (status === "approved") await awardCoins(db, reader.id, "comment_approved", `comment:${row.id}`);
+    const mail = notifyNewComment(env, { origin: url.origin, slug: article.slug, title: article.title, author: reader.display_name, body: v.body, pending: status === "pending" });
+    if (ctx?.waitUntil) ctx.waitUntil(mail); else await mail;
     return json({ ok: true, id: row.id, pending: status === "pending" }, 201);
   }
 

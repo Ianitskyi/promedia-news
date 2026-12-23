@@ -1,0 +1,112 @@
+{
+  "slug": "u-finliandii-redaktora-oshtrafuvaly-za-chuzhyi-tekst",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-22T20:45:26.740Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок у новині не знайдено: суд, дата, штраф, цитата, позиція захисту й строк давності збігаються з PDF Helsingin Sanomat. Зауваження першого проходу до тексту враховано, заглушок в обкладинці немає. Потрібна одна правка в новині: через будову речення самоопис видання читається як слова Yle. У досьє Sarastus не підтверджено заяву про незалежність від політичних організацій. Yle, Demokraatti, Kirjasampo і Helda прочитано через переказ інструмента; дослідження Helda — лише перші 100 тисяч знаків із 378 тисяч.",
+    "factCheck": [
+      {
+        "claim": "21 грудня Апеляційний суд Гельсінкі визнав редактора винним; 1400 євро штрафу; статтю наказано видалити",
+        "status": "confirmed",
+        "evidence": "HS: «tuomitsi maanantaina», 50 денних штрафів, 1 400 євро; текст наказано прибрати й знищити. Понеділок — 21 грудня 2026 року.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": ""
+      },
+      {
+        "claim": "Yle називає Sarastus ультраправим, а саме видання — національним, європейським і радикальним",
+        "status": "doubtful",
+        "evidence": "Обидва факти правильні, але самоопис наводить HS («Sarastus kertoo olevansa muun muassa…»), а не Yle. Речення можна прочитати так, ніби Yle називає видання національним, європейським і радикальним.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": "«Суспільний мовник Yle [називає](https://yle.fi/a/74-20008814/64-3-232572) Sarastus ультраправим. Саме видання описує себе як національне, європейське й радикальне»."
+      },
+      {
+        "claim": "Зміст статті липня 2016 року «Як здійснити етнічну чистку?»",
+        "status": "confirmed",
+        "evidence": "Відповідає HS: способи зменшити мусульманське населення, крайній варіант — вигнання або знищення всієї групи. Переклад заголовка точний.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «поширення ворожої думки»; мова ворожнечі без захисту свободи слова",
+        "status": "confirmed",
+        "evidence": "HS: «vihamielisen mielipiteen levittäminen»; «vihapuheena, joka ei nauti sananvapauden suojaa». Переклад точний.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": ""
+      },
+      {
+        "claim": "Прямих закликів до насильства немає, але воно подане як прийнятне",
+        "status": "confirmed",
+        "evidence": "HS передає саме такий висновок суду.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": ""
+      },
+      {
+        "claim": "Позиція пана Тімо",
+        "status": "confirmed",
+        "evidence": "Вигадана криза в далекому майбутньому; текст «erittäin provokatiivinen, mutta ei lainvastainen». Зайвий причинний зв'язок «бо» прибрано.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": ""
+      },
+      {
+        "claim": "У червні 2024 року суд першої інстанції виправдав редактора",
+        "status": "confirmed",
+        "evidence": "Повідомлення Yle датоване 4 червня 2024 року. HS пише «навесні 2024», Demokraatti — «влітку».",
+        "sourceUrl": "https://yle.fi/a/74-20008814/64-3-232572",
+        "fix": ""
+      },
+      {
+        "claim": "Триваючий злочин і строк давності",
+        "status": "confirmed",
+        "evidence": "HS: так вважали обидві інстанції; строк починається, коли текст перестає бути доступним. Останнє речення тепер не ширше за джерело.",
+        "sourceUrl": "https://www.hs.fi/suomi/art-2000012497064.html",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє Sarastus: видання заявляє, що не пов'язане з жодною політичною організацією",
+        "status": "unverifiable",
+        "evidence": "Цього немає в HS, переказах Yle і Demokraatti та прочитаній частині дослідження Sallamaa. Навпаки, дослідник пише, що центральна постать видання Тімо Ганнікайнен — член організації Suomen Sisu, а для видання пишуть й інші її члени.",
+        "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/975f1637-79ab-44b9-9cfe-c6d655a6dbb3/content",
+        "fix": "Прибрати «і заявляє, що не пов'язане з жодною політичною організацією» або вказати джерело заяви й поруч навести дані Sallamaa."
+      },
+      {
+        "claim": "Досьє: Sarastus засноване 2012 року",
+        "status": "confirmed",
+        "evidence": "Sallamaa: «vuonna 2012 perustettuun Sarastus-verkkolehteen».",
+        "sourceUrl": "https://helda.helsinki.fi/server/api/core/bitstreams/975f1637-79ab-44b9-9cfe-c6d655a6dbb3/content",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє людини: 1979 рік народження, есеїст, поет, перекладач, книжки",
+        "status": "confirmed",
+        "evidence": "Kirjasampo підтверджує фах, Istun vastapäätä (2002), Ilman (2009) і Liberalismin petos (2012, з Tommi Melender).",
+        "sourceUrl": "https://kirjasampo.fi/fi/kulsa/kauno:person_123175964635216",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Факт має мати джерело",
+        "fragment": "заснованого 2012 року",
+        "fix": "У досьє Тімо Ганнікайнена додати до sources дослідження Daniel Sallamaa: з перевіреного рік заснування Sarastus підтверджує саме воно."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажанням додати, що стаття конкретно описувала масове вбивство людей і використання тіл для енергії та добрив.",
+        "why": "Це є в HS і пояснює, чому суд визнав текст мовою ворожнечі."
+      }
+    ],
+    "headlineOptions": [
+      "У Фінляндії редактора оштрафували за чужий текст із мовою ворожнечі",
+      "У Фінляндії редактора оштрафували за статтю 2016 року про знищення мусульман"
+    ],
+    "illustration": []
+  }
+}

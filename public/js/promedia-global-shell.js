@@ -11,6 +11,7 @@
     people:"people.promedia.report",
     brands:"brands.promedia.report",
     tarot:"tarot.promedia.report",
+    breaking:"breaking.promedia.report",
     data:"data.promedia.report",
     tools:"tools.promedia.report",
     games:"games.promedia.report"
@@ -68,6 +69,8 @@
     brands:localize("https://brands.promedia.report"),
     // Гра «Вероніка Феншуй» / Media Tarot (власник, 07.12.2026): українською — #uk, решта мов — англійська версія #en.
     tarot:"https://tarot.promedia.report/"+(lang==="uk"?"#uk":"#en"),
+    // Гра-пазл Breaking News (власник, 22.12.2026) — поки лише українською.
+    breaking:"https://breaking.promedia.report/",
     // Crimea Chronicle (власник, 03.12.2026) — сайт ПроМедіа про Крим; поки є українська, англійська й німецька, решта мов іде на англійську.
     crimea:"https://crimeachronicle.com/"+({uk:"uk",de:"de"}[lang]||"en")+"/",
     // Вітрини розділів (план навігації, власник, 07 і 13.12.2026): українська, англійська, кримськотатарська; решта мов — англійська.
@@ -82,7 +85,7 @@
     ccGames:"https://crimeachronicle.com/"+(lang==="uk"?"uk":"en")+"/games/"
   };
   // Проєкт підсвічує свій розділ у другому меню: Атлас — «Дані», Санта — «Ігри» тощо.
-  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"games",tarot:"games","events.promedia.report":"tools","jobs.promedia.report":"tools"};
+  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"tools",tarot:"games",breaking:"games","events.promedia.report":"tools","jobs.promedia.report":"tools"};
   const hostKey=Object.keys(HOSTS).find(k=>location.hostname===HOSTS[k])||"";
   const current=HUB_OF[hostKey]||HUB_OF[location.hostname]||hostKey;
   const samePath=(targetLang)=>{
@@ -328,8 +331,8 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
     return `<nav class="pm-global-sitemap" aria-label="${t.sitemap}">`+
       col(t.news,links.news,[[t.research,links.research],uk&&["BRIEF",links.brief],["Crimea Chronicle",links.crimea],[t.projects,projectUrl]])+
       col(t.data,links.data,[[t.atlas,links.atlas],[t.communities,links.communities],[t.ratings,links.ratings],[t.people,links.people],[t.brands,links.brands]])+
-      col(t.tools,links.tools,[["Proof",links.proof]])+ // Події й Вакансії — після запуску (власник, 14.12.2026)
-      col(t.games,links.games,[[uk?"Вероніка Феншуй":t.tarot,links.tarot],uk&&["Таємний Санта",links.santa],[t.ccGames,links.ccGames]])+
+      col(t.tools,links.tools,[["Proof",links.proof],uk&&["Таємний Санта",links.santa]])+ // Події й Вакансії — після запуску (власник, 14.12.2026)
+      col(t.games,links.games,[[uk?"Вероніка Феншуй":t.tarot,links.tarot],uk&&["Breaking News",links.breaking],[t.ccGames,links.ccGames]])+
       `</nav>`;
   }
   class PMFooter extends HTMLElement{

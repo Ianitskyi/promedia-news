@@ -164,7 +164,7 @@ async function handleRequest(request, env, ctx, url) {
 
       // Акаунти читачів, коментарі, модерація (П3, src/routes/readers.js). Вимкнено без READER_ACCOUNTS_ENABLED.
       {
-        const res = await handleReaderRoute(request, env, url);
+        const res = await handleReaderRoute(request, env, url, ctx);
         if (res) return res;
       }
 

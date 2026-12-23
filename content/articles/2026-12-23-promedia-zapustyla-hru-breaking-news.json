@@ -1,0 +1,76 @@
+{
+  "slug": "promedia-zapustyla-hru-breaking-news",
+  "title": "ProMedia запустила гру Breaking News з історичними шпальтами",
+  "excerpt": "У безкоштовній браузерній грі треба скласти розбиті перші шпальти газет: від «Титаніка» до вбивства президента США Джона Кеннеді.",
+  "bodyMd": "Громадська організація «ПроМедіа» (ProMedia), яка підтримує незалежні медіа в Україні, запустила Breaking News — безкоштовну браузерну гру, у якій треба скласти розбиті перші шпальти газет про події, що змінили світ.\n\nЗіграти можна на [breaking.promedia.report](https://breaking.promedia.report) з телефона чи комп'ютера, без реєстрації. Гра українською, а шпальти — англійською. Назва обігрує два значення слова breaking: це і «термінові» новини, і «розбиті».\n\nУ грі шість рівнів, які відкриваються по черзі. ==Спершу шпальта розлітається, як скло, потім стає пазлом і мозаїкою, потрапляє в шредер, під ножиці, а наприкінці її рвуть на клаптики.== Змінюється й назва: Puzzling News, Scattered News, Shredded News, Cutting News, Torn News. Складність — приблизно 12, 30, 60 або 120 деталей. На гру є три підказки.\n\n![Ігрове поле: друзки газетної шпальти лежать обабіч порожньої рамки, унизу кнопки підказки та звуку](/img/news/promedia-breaking-news-rozbyta-shpalta.jpg)\n*Рівень «Скло»: шпальта The Evening World розлетілася на 12 друзок. Знімок екрана гри Breaking News, ProMedia.*\n\nУсього в грі 14 справжніх шпальт американських газет 1906–1963 років: The Evening World, New-York Tribune та The Evening Star з її недільним випуском The Sunday Star. Серед тем — початок обох світових воєн, перший супутник, поділ Берліна й убивство президента США **Джона Кеннеді**. Скани — з архіву [Chronicling America](https://www.loc.gov/collections/chronicling-america/) Бібліотеки Конгресу США.\n\nПісля складання гравець бачить коротку історію номера й посилання на оригінал. Наприклад, [The Evening World за 15 квітня 1912 року](https://www.loc.gov/item/sn83030193/1912-04-15/ed-1/) писала, що пасажирів «Титаніка» зняли, а корабель тоне і його буксирують. Насправді він [затонув ще вночі](https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts).\n\n![Складена перша шпальта The Evening World про «Титанік» із золотими швами, під нею коротка історія номера](/img/news/promedia-breaking-news-skladena-shpalta-v2.jpg)\n*Складена шпальта із золотими швами й коротка історія номера. Знімок екрана гри Breaking News, ProMedia.*\n\nІнша історія — про журналіста Associated Press **Едварда Кеннеді**. 1945 року він порушив ембарго військових і першим із журналістів союзників повідомив про капітуляцію Німеччини. Агентство його звільнило, а 2012 року [вибачилося](https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/).\n\nСкласти можна й власну картинку: вона залишається на пристрої гравця.\n\n---\n\n*Обкладинка: гра Breaking News: розбита перша шпальта The Evening World від 15 квітня 1912 року. Зображення: ProMedia, скан газети — Бібліотека Конгресу США.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "Ексклюзив",
+    "ПроМедіа",
+    "ігри",
+    "Едвард Кеннеді"
+  ],
+  "cover": {
+    "url": "/img/news/promedia-breaking-news-obkladynka.jpg",
+    "alt": "Обкладинка гри Breaking News: на синьому тлі розбита на друзки перша шпальта The Evening World із фото «Титаніка»",
+    "caption": {
+      "uk": "Гра Breaking News: розбита перша шпальта The Evening World від 15 квітня 1912 року. Зображення: ProMedia, скан газети — Бібліотека Конгресу США.",
+      "en": "The game Breaking News: the shattered front page of The Evening World of 15 April 1912. Image: ProMedia, newspaper scan: US Library of Congress.",
+      "crh": "Breaking News oyunı: The Evening World gazetasınıñ 1912 senesi aprel 15 künündeki parçalanğan birinci saifesi. Resim: ProMedia, gazeta skanı — AQŞ Kongressi kitaphanesi."
+    },
+    "licence": "власне зображення ProMedia",
+    "altEn": "Cover of the game Breaking News: on a blue background, the front page of The Evening World with a photo of the Titanic, shattered into shards",
+    "altCrh": "Breaking News oyunınıñ qapağı: mavı fonda The Evening World gazetasınıñ «Titanik» fotoresimli birinci saifesi parçalarğa bölüngen"
+  },
+  "isImportant": false,
+  "cardStyle": "image",
+  "preparedAt": "2026-12-22",
+  "revision": "2026-12-22-znimok-v2",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Рівні, складність, підказки, 14 шпальт — код і сама гра https://breaking.promedia.report; шпальта — https://www.loc.gov/item/sn83030193/1912-04-15/ed-1/; час загибелі «Титаніка» — https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Кількість деталей подано обережно: «приблизно 12, 30, 60 або 120 деталей»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Зміст шпальти звірено зі сканом https://www.loc.gov/item/sn83030193/1912-04-15/ed-1/: заголовки Titanic is reported sinking і Disabled ship under tow"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено назву: «це і «термінові» новини, і «розбиті»» та архів: «Бібліотеки Конгресу США»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Повне ім'я Edward Kennedy і роль звірено з текстом AP https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/; у новині «про журналіста Associated Press»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Історію переказано своїми словами: «Агентство його звільнило, а 2012 року»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок відповідає змісту: «безкоштовну браузерну гру, у якій треба скласти розбиті перші шпальти»"
+    }
+  ],
+  "decision": "Andrii Ianitskyi",
+  "titleEn": "Ukrainian NGO ProMedia launches Breaking News, a game with historic front pages",
+  "excerptEn": "A free browser game from Ukraine: piece together shattered newspaper front pages, from the Titanic to the assassination of US President John Kennedy.",
+  "bodyMdEn": "The Ukrainian NGO ProMedia, which supports independent media in Ukraine, has launched Breaking News, a free browser game in which players piece together shattered newspaper front pages about events that changed the world.\n\nIt can be played at [breaking.promedia.report](https://breaking.promedia.report) on a phone or a computer, with no registration. For now the game is available only in Ukrainian, while the front pages are in English. The name plays on two meanings of the word \"breaking\": urgent news and news that has been broken to pieces.\n\nThe game has six levels, unlocked one after another. ==First the front page shatters like glass, then it becomes a jigsaw puzzle and a mosaic, goes into a shredder and under the scissors, and in the end it is torn to scraps.== The name changes too: Puzzling News, Scattered News, Shredded News, Cutting News, Torn News. Players choose a difficulty of roughly 12, 30, 60 or 120 pieces. There are three hints per game.\n\n![The playing field: shards of a newspaper front page lie on both sides of an empty frame, with hint and sound buttons below](/img/news/promedia-breaking-news-rozbyta-shpalta.jpg)\n*The Glass level: the front page of The Evening World has shattered into 12 shards. Screenshot of the game Breaking News (in Ukrainian), ProMedia.*\n\nThe game contains 14 real front pages of American newspapers from 1906–1963: The Evening World, the New-York Tribune and The Evening Star with its Sunday edition, The Sunday Star. The topics include the start of both world wars, the first satellite, the division of Berlin and the assassination of US President **John Kennedy**. The scans come from the [Chronicling America](https://www.loc.gov/collections/chronicling-america/) archive of the US Library of Congress.\n\nOnce the page is assembled, the player sees a short history of the issue and a link to the original. For example, [The Evening World of 15 April 1912](https://www.loc.gov/item/sn83030193/1912-04-15/ed-1/) wrote that the passengers of the Titanic had been taken off, and that the ship was sinking and under tow. In fact it [had already sunk during the night](https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts).\n\n![The assembled front page of The Evening World about the Titanic with golden seams, and a short history of the issue below it](/img/news/promedia-breaking-news-skladena-shpalta-v2.jpg)\n*The assembled front page with golden seams and a short history of the issue. Screenshot of the game Breaking News (in Ukrainian), ProMedia.*\n\nAnother story is about the Associated Press journalist **Edward Kennedy**. In 1945 he broke a military embargo and became the first Allied journalist to report Germany's surrender. The agency fired him, and in 2012 it [apologised](https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/).\n\nPlayers can also piece together a picture of their own: it stays on their device.\n\n---\n\n*Cover: the game Breaking News: the shattered front page of The Evening World of 15 April 1912. Image: ProMedia, newspaper scan: US Library of Congress.*\n\n*This text was generated automatically to a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinada ProMedia tarihiy gazeta saifeleri ile Breaking News oyununı başlattı",
+  "excerptCrh": "Ukrayinadan parasız brauzer oyunı: gazetalarnıñ parçalanğan saifelerini toplamaq kerek — «Titanik»ten AQŞ prezidenti John Kennedyniñ öldürilüvine qadar.",
+  "bodyMdCrh": "Ukrayinada mustaqil mediyağa yardım etken ProMedia İCT Breaking News adlı parasız brauzer oyununı başlattı. Onda dünyanı deñiştirgen vaqialar aqqında gazetalarnıñ parçalanğan birinci saifelerini toplamaq kerek.\n\n[breaking.promedia.report](https://breaking.promedia.report) adresinde telefondan ya da kompyuterden, qayd olunmayıp oynamaq mümkün. Oyun şimdilik tek ukrain tilinde, gazeta saifeleri ise ingliz tilinde. Oyunnıñ adı breaking sözüniñ eki manasını oynay: bu em «acele», em de «parçalanğan» haberler.\n\nOyunda altı seviye bar, olar biri-biri artından açıla. ==Başta saife cam kibi parçalana, soñra pazl ve mozaika ola, şrederge ve qayçı altına tüşe, soñunda ise onı parça-parça yırtalar.== Adı da deñişe: Puzzling News, Scattered News, Shredded News, Cutting News, Torn News. Qıyınlıq — taqriben 12, 30, 60 ya da 120 parça. Bir oyunda üç yardım bar.\n\n![Oyun meydanı: gazeta saifesiniñ parçaları boş çerçiveniñ eki yanında yata, aşağıda yardım ve ses dögmeleri](/img/news/promedia-breaking-news-rozbyta-shpalta.jpg)\n*«Cam» seviyesi: The Evening World gazetasınıñ saifesi 12 parçağa bölündi. Breaking News oyunınıñ ekran resimi (ukrain tilinde), ProMedia.*\n\nOyunda Amerika gazetalarınıñ 1906–1963 seneleri çıqqan 14 aqiqiy birinci saifesi bar: The Evening World, New-York Tribune ve The Evening Star, onıñ bazar künü çıqqan sayısı The Sunday Star ile beraber. Mevzular arasında — eki dünya cenkiniñ başlanuvı, birinci sputnik, Berlinniñ bölünüvi ve AQŞ prezidenti **John Kennedyniñ** öldürilüvi. Skanlar AQŞ Kongressi kitaphanesiniñ [Chronicling America](https://www.loc.gov/collections/chronicling-america/) arhivinden alındı.\n\nSaifeni toplağan soñ oyuncı sayınıñ qısqa tarihını ve asılına bağlantını köre. Meselâ, [The Evening World gazetasınıñ 1912 senesi aprel 15 sayısı](https://www.loc.gov/item/sn83030193/1912-04-15/ed-1/) «Titanik» yolcularınıñ alınğanını, gemi ise batmaqta olğanını ve yedekke alınğanını yazğan edi. Aslında ise o [daa gece batqan edi](https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts).\n\n![The Evening World gazetasınıñ «Titanik» aqqındaki toplanğan birinci saifesi altın tikişler ile, altında sayınıñ qısqa tarihı](/img/news/promedia-breaking-news-skladena-shpalta-v2.jpg)\n*Altın tikişli toplanğan saife ve sayınıñ qısqa tarihı. Breaking News oyunınıñ ekran resimi (ukrain tilinde), ProMedia.*\n\nBaşqa bir tarih — Associated Press jurnalisti **Edward Kennedy** aqqında. 1945 senesi o, arbiylerniñ embargosını bozıp, müttefiq jurnalistler arasında birinci olıp Almaniyanıñ teslim olğanını haber etti. Agentlik onı işten boşattı, 2012 senesi ise [afu soradı](https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/).\n\nÖz resimiñizni de toplamaq mümkün: o, oyuncınıñ cihazında qala.\n\n---\n\n*Qapaq: Breaking News oyunı: The Evening World gazetasınıñ 1912 senesi aprel 15 künündeki parçalanğan birinci saifesi. Resim: ProMedia, gazeta skanı — AQŞ Kongressi kitaphanesi.*\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-23T09:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-22T23:03:00+02:00",
+    "quote": "якщо ти вважаєш, що це так краще, то давай, погоджено тоді",
+    "session": "Поточна розмова Claude у проєкті ProMedia News на claude.ai (точний URL сесії недоступний)",
+    "textApproval": "«Заголовок 2 ок, на завтра в пустий слот» (22:18); правки після фактчеку — «Окей, правки й усі три зображення. Погоджено» (22:40)",
+    "coverApproval": "promedia-breaking-news-obkladynka.jpg, promedia-breaking-news-rozbyta-shpalta.jpg, promedia-breaking-news-skladena-shpalta.jpg — «усі три зображення» (22:40); заміна вставного знімка на promedia-breaking-news-skladena-shpalta-v2.jpg — «давай, погоджено тоді» (23:03)"
+  }
+}

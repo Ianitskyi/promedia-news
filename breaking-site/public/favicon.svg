@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <!-- Перша шпальта, розколота навпіл: Breaking News -->
+  <rect width="64" height="64" rx="13" fill="#0d0c5c"/>
+  <defs><clipPath id="l"><path d="M0 0H37L27 24L36 36L25 64H0Z"/></clipPath><clipPath id="r"><path d="M42 0H64V64H31L42 35L33 23Z"/></clipPath>
+  <g id="p"><rect x="10" y="7" width="44" height="50" fill="#fff"/><rect x="10" y="7" width="44" height="17" fill="#ffac33"/><rect x="16" y="32" width="32" height="5" fill="#0d0c5c"/><rect x="16" y="43" width="32" height="5" fill="#0d0c5c"/></g></defs>
+  <g transform="translate(-3 2) rotate(-6 20 34)"><use href="#p" clip-path="url(#l)"/></g>
+  <g transform="translate(3 -1) rotate(6 44 30)"><use href="#p" clip-path="url(#r)"/></g>
+</svg>

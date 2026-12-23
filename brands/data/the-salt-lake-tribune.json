@@ -1,0 +1,58 @@
+{
+  "slug": "the-salt-lake-tribune",
+  "group": "intl",
+  "country": "США",
+  "kind": "newspaper",
+  "name": {
+    "uk": "The Salt Lake Tribune",
+    "en": "The Salt Lake Tribune"
+  },
+  "sort": {
+    "uk": "Salt Lake Tribune, The",
+    "en": "Salt Lake Tribune, The"
+  },
+  "aliases": [
+    "Salt Lake Tribune"
+  ],
+  "type": {
+    "uk": "американська неприбуткова газета",
+    "en": "US nonprofit newspaper"
+  },
+  "summary": {
+    "uk": "Газета зі штату Юта, яка 2019 року стала неприбутковою, а 2026 року зняла пейвол.",
+    "en": "Utah newspaper that became a nonprofit in 2019 and dropped its paywall in 2026."
+  },
+  "bio": {
+    "uk": "Редакція працює в Солт-Лейк-Сіті. У травні 2026 року вона відкрила новини для всіх і замінила цифрову передплату добровільним членством.\n\nУ листопаді 2026 року в газеті працювали 83 людини. Вона також видає The Southern Utah Tribune і The Moab Times-Independent.",
+    "en": "The newsroom is based in Salt Lake City. In May 2026 it made its news free to everyone and replaced digital subscriptions with voluntary membership.\n\nIn November 2026 it had 83 employees. It also publishes The Southern Utah Tribune and The Moab Times-Independent."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Солт-Лейк-Сіті"
+    ],
+    [
+      "Цифрові учасники",
+      "32 494 (жовтень 2026 року)"
+    ]
+  ],
+  "website": "https://www.sltrib.com",
+  "wiki": [
+    "en:The Salt Lake Tribune"
+  ],
+  "sources": [
+    {
+      "title": "The Salt Lake Tribune: річний звіт 2026",
+      "url": "https://www.sltrib.com/annual-report-2026/"
+    },
+    {
+      "title": "The Salt Lake Tribune: чому газета зняла пейвол, 15.05.2026",
+      "url": "https://www.sltrib.com/news/2026/05/15/why-salt-lake-tribune-dropped-its/"
+    },
+    {
+      "title": "Press Gazette, 22.12.2026",
+      "url": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/"
+    }
+  ],
+  "updated": "2026-12-23"
+}

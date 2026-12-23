@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Breaking News — складіть першу шпальту | ПроМедіа</title>
+<meta name="description" content="Розбийте історичну першу шпальту на друзки і складіть її назад. Шість рівнів, 14 газет: від «Титаніка» до вбивства Кеннеді. Гра від ПроМедіа.">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ПроМедіа">
+<meta property="og:locale" content="uk_UA">
+<meta property="og:url" content="https://breaking.promedia.report/">
+<meta property="og:title" content="Breaking News — складіть першу шпальту">
+<meta property="og:description" content="Розбийте історичну першу шпальту на друзки і складіть її назад. Шість рівнів, 14 газет: від «Титаніка» до вбивства Кеннеді. Гра від ПроМедіа.">
+<meta property="og:image" content="https://breaking.promedia.report/og-share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="https://breaking.promedia.report/">
+<script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
+<link rel="icon" href="favicon.svg?v=2" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--mat:#16157a;--ink:#0d0c5c;--soft:#54547f;--paper:#fcfbf7;--line:#dcd9ea;--acc:#ffac33}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--mat);font-family:Montserrat,Arial,sans-serif}body.play{overflow:hidden}
+#game{position:relative;height:max(100dvh - var(--sh,0px),560px);overflow:hidden;color:var(--ink);font:500 16px/1.4 Montserrat,system-ui,sans-serif;background-color:var(--mat);
+ background-image:linear-gradient(#ffffff2b 1px,transparent 1px),linear-gradient(90deg,#ffffff2b 1px,transparent 1px),linear-gradient(#ffffff12 1px,transparent 1px),linear-gradient(90deg,#ffffff12 1px,transparent 1px);
+ background-size:120px 120px,120px 120px,24px 24px,24px 24px}
+/* сніг сайту (канвас і кнопка прямо в body) під час гри ховаємо */
+body.play>canvas,body.play>button{display:none!important}
+/* під час гри поле закриває шапку й футер сайту */
+body.play #game{position:fixed;inset:0;height:auto;z-index:99999}
+:where(#game) :where(button,.up){font:inherit;color:inherit;cursor:pointer;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+:where(#game) :focus-visible,.up:focus-within{outline:3px solid #58b0ff;outline-offset:2px}
+.big{border:0;border-radius:10px;background:var(--acc);color:var(--ink);font-weight:800;min-height:52px;padding:10px 22px;box-shadow:0 3px 0 #c97b0d}
+.big:hover{background:#ffb94f}.big:active{transform:translateY(2px);box-shadow:0 1px 0 #c97b0d}
+.sec{border:1.5px solid var(--ink);border-radius:10px;background:transparent;font-weight:700;min-height:48px;padding:8px 16px}
+.sec:hover{background:#eceaf6}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<style>
+#cv{position:absolute;inset:0;width:100%;height:100%;outline-offset:-4px}
+body.play #cv{touch-action:none}
+.gh{position:absolute;left:0;right:0;top:0;height:52px;display:flex;align-items:center;gap:14px;padding:0 18px;color:#fff;pointer-events:none}
+.gh svg{width:30px;height:34px;flex:none}
+#ttl{font-weight:800;font-size:22px;line-height:1.05;margin:0;white-space:nowrap}
+.gh p{margin:2px 0 0;font-size:13px;font-weight:600;line-height:1.1;color:#d6d5f2}#ttl.new{animation:ttl .5s cubic-bezier(.2,1.5,.4,1)}@keyframes ttl{from{transform:scale(1.35) rotate(-3deg);opacity:0}}#ttl{transform-origin:0 50%}
+#stat{margin-left:auto;font-weight:700;font-size:16px;font-variant-numeric:tabular-nums;display:flex;gap:18px;white-space:nowrap}
+#drop{position:fixed;inset:12px;border:4px dashed var(--acc);border-radius:18px;background:#0d0c5ce0;color:#fff;display:grid;place-items:center;font-size:28px;font-weight:800;text-align:center;z-index:9;pointer-events:none}
+</style>
+<promedia-global-header></promedia-global-header>
+<main id="game">
+<canvas id="cv" tabindex="0" aria-label="Стіл із картинкою. Під час гри: N — наступна деталь, стрілки — рухати, R — повернути, Enter — покласти."></canvas>
+<div class="gh">
+  <svg viewBox="0 0 44 50" aria-hidden="true"><path d="M8 0h14a22 22 0 0 1 14 39v11l-9-6H0V8a8 8 0 0 1 8-8Z" fill="#fff"/><path d="M13 12.5v19a2 2 0 0 0 3 1.700l16-9.5a2 2 0 0 0 0-3.400l-16-9.5a2 2 0 0 0-3 1.700Z" fill="#ffac33"/></svg>
+  <div><h1 id="ttl" lang="en">Breaking News</h1><p>Складіть першу шпальту</p></div>
+  <div id="stat" hidden><span id="cnt"></span><span id="clock">0:00</span></div>
+</div>
+
+<style>
+#panel{position:absolute;right:14px;top:14px;bottom:14px;width:340px;background:var(--paper);border-radius:16px;box-shadow:0 18px 50px #05043f99;display:flex;flex-direction:column;overflow:hidden;transition:transform .45s cubic-bezier(.5,0,.2,1)}
+#panel.off{transform:translateX(420px);visibility:hidden;transition:transform .45s cubic-bezier(.5,0,.2,1),visibility 0s .45s}
+.scr{overflow-y:auto;padding:18px 20px 8px;flex:1}
+#panel h2{font-size:16px;font-weight:800;margin:0 0 8px}#panel #picName{font-size:21px;line-height:1.15;margin:0}
+#panel .grp{margin-bottom:18px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:10px}.two .sec{padding:6px 8px;font-size:14px;min-height:46px}
+.up{position:relative;display:grid;place-items:center;text-align:center}.up input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%;height:100%;font-size:16px}
+.hint{font-size:13px;color:var(--soft);margin:6px 0 0}
+.mods{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.mods button{border:2px solid var(--line);border-radius:10px;background:#fff;padding:6px 4px 7px;font-weight:700;font-size:14px;line-height:1.2}
+.mods [aria-pressed=true]{border-color:var(--ink);box-shadow:0 0 0 2px var(--acc)}
+.mods button{position:relative}.mods .lk,.mods .ok{display:none;position:absolute}.mods .lock{cursor:not-allowed;background:#eceaf3;color:#6a6a8c}.mods .lock canvas{filter:grayscale(1) blur(1.5px);opacity:.35}
+.mods .lock .lk{display:block;width:30px;height:30px;left:calc(50% - 15px);top:calc(50% - 26px);color:var(--ink)}.mods .done .ok{display:block;width:24px;height:24px;right:4px;top:4px;padding:4px;border-radius:50%;background:var(--ink);color:#fff}
+.mods canvas{display:block;width:100%;aspect-ratio:4/3;margin-bottom:3px}
+.lev{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border:2px solid var(--line);border-radius:10px;overflow:hidden;background:#fff}
+.lev button{border:0;background:none;min-height:46px;font-weight:700;font-size:16px}
+.lev button+button{border-left:1px solid var(--line)}
+.lev [aria-pressed=true]{background:var(--ink);color:#fff}
+.lev button:focus-visible{outline-offset:-3px}
+.chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;cursor:pointer;font-size:15px}
+.chk input{width:22px;height:22px;accent-color:var(--ink);flex:none;margin:0}
+.act{padding:16px 20px 14px;border-bottom:1px solid var(--line);display:grid}#go{font-size:22px;min-height:62px}
+@media(max-width:819px){
+ #panel{left:0;right:0;bottom:0;top:auto;width:auto;height:46%;border-radius:16px 16px 0 0}#panel.off{transform:translateY(105%)}
+ .scr{padding:12px 12px 2px}#panel .grp{margin-bottom:12px}#panel #picName{font-size:18px}.act{padding:12px 12px 12px}#go{font-size:20px;min-height:56px}.scr{padding-bottom:max(10px,env(safe-area-inset-bottom))}
+ .two{margin-top:8px}.two .sec{min-height:44px}
+ .mods{display:flex;overflow-x:auto;margin:0 -12px;padding:3px 12px;scrollbar-width:none}.mods button{flex:none;width:98px}
+ .gh{height:44px;padding:0 10px;gap:9px}.gh svg{width:25px;height:28px}#ttl{font-size:19px}.gh p{font-size:13px}body.play .gh p{display:none}
+ #bar{bottom:6px;padding:3px}#win{bottom:8px;padding:14px 16px;gap:10px}
+}
+</style>
+<section id="panel" aria-label="Налаштування гри">
+  <div class="act"><button class="big" id="go">Розбити</button></div>
+  <div id="duel"><h2 id="dT"></h2><p id="dP"></p><div class="tm"><span>Час, який треба побити</span><b id="dS"></b><span id="dH"></span></div><button class="sec" id="dN">Грати без виклику</button></div>
+  <div class="scr">
+    <div class="grp"><h2 id="picName">Шпальта</h2><p class="hint" id="picNote" aria-live="polite">Завантажую…</p>
+      <div class="two"><button class="sec" id="other">Інша шпальта</button><label class="sec up">Своя картинка<input type="file" id="file" accept="image/*"></label></div></div>
+    <div class="grp"><h2>Рівні</h2><div class="mods" id="mods"></div><p class="hint" id="modHint"></p></div>
+    <div class="grp"><h2>Скільки деталей</h2><div class="lev" id="lev"></div>
+      <label class="chk"><input type="checkbox" id="rot">Деталі ще й повернуті</label></div>
+  </div>
+</section>
+
+<style>
+#bar{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);display:flex;gap:4px;background:var(--paper);border-radius:14px;padding:5px;box-shadow:0 8px 28px #05043f99;max-width:calc(100% - 16px)}
+#bar button{border:0;background:none;border-radius:10px;min-height:46px;min-width:46px;padding:6px 12px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
+#bar button:hover{background:#eceaf6}#bar [aria-pressed=true]{background:var(--ink);color:#fff}
+#bar button:disabled{opacity:.4;cursor:default;background:none}#bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(max-width:819px){body.duel #duel{padding:12px 14px}#panel #dT{font-size:20px;margin:0 0 4px}#duel p{font-size:14px;margin:0 0 8px}.tm{padding:8px 14px;margin-bottom:10px;grid-template-columns:1fr auto;align-items:center;column-gap:12px}.tm b{font-size:32px;grid-row:1/3;grid-column:2}}
+@media(max-width:940px){#bar span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+#duel{display:none}body.duel #duel{display:block;padding:18px 20px;overflow-y:auto}body.duel .scr{display:none}
+#panel #dT{font-size:24px;line-height:1.12;margin:0 0 8px}#duel p{margin:0 0 14px}.tm{background:var(--ink);color:#fff;border-radius:12px;padding:12px 16px;margin-bottom:14px;display:grid;line-height:1.25;font-size:15px}.tm b{font-size:44px;font-weight:800;line-height:1.1;color:var(--acc);font-variant-numeric:tabular-nums}#duel .sec{width:100%}
+#duelForm{display:grid;gap:8px;margin:0}#duelForm label{font-weight:700;font-size:15px}#duelForm input{font:inherit;font-size:16px;width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}#dMsg{margin:0;font-size:14px;color:var(--soft)}
+#win{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--paper);border-radius:16px;padding:16px 20px;box-shadow:0 14px 44px #05043fb3;width:min(560px,calc(100% - 24px));display:grid;gap:12px;animation:up .5s cubic-bezier(.2,1.3,.4,1)}
+@keyframes up{from{transform:translate(-50%,120%)}}
+#win b{font-size:24px;font-weight:800;line-height:1.1;display:block}
+#win .row{display:flex;gap:10px;flex-wrap:wrap}#win .row button{flex:1 1 140px}
+#wF{margin:0;font-size:15px}#wF b{display:inline;font-size:inherit;line-height:inherit}#wF a{color:inherit;font-weight:700}#win b#wT{font-size:22px}
+</style>
+<nav id="bar" aria-label="Керування грою" hidden>
+  <button id="bPeek" aria-pressed="false" title="Підглянути"><svg viewBox="0 0 24 24"><path d="M2 12s3.5-6.5 10-6.5S22 12 22 12s-3.5 6.5-10 6.5S2 12 2 12Z"/><circle cx="12" cy="12" r="2.8"/></svg><span>Підглянути</span></button>
+  <button id="bHint" title="Підказка"><svg viewBox="0 0 24 24"><path d="M9 18h6M10 21.5h4M8.5 15A6.5 6.5 0 1 1 15.5 15c-.6.5-.8 1.2-.8 1.200H9.300S9.1 15.5 8.5 15Z"/></svg><span>Підказка</span><b id="hN">3</b></button>
+  <button id="bMix" title="Розкласти"><svg viewBox="0 0 24 24"><path d="M3 7h3.5L16 17h5M3 17h3.5l3-3.200M13 10l3-3h5M18.5 4.5 21 7l-2.5 2.5M18.5 14.5 21 17l-2.5 2.5"/></svg><span>Розкласти</span></button>
+  <button id="bSnd" aria-pressed="true" title="Звук"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5ZM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg><span>Звук</span></button>
+  <button id="bNew" title="Нова гра"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Нова гра</span></button>
+</nav>
+<section id="win" role="status" hidden><div><b id="wT"></b><span id="wS"></span></div><p id="wF"><b id="wE"></b><span id="wP"></span><a id="wL">Оригінал у Бібліотеці Конгресу</a></p><div class="row" id="wRow"><button class="big" id="wA">Ще раз</button><button class="sec" id="wD">Виклик другові</button><button class="sec" id="wN">Повторити рівень</button></div>
+  <form id="duelForm" hidden autocomplete="off"><label for="nm">Ваше ім’я, якщо хочете</label><input id="nm" maxlength="24" placeholder="Без імені"><div class="row"><button class="big">Надіслати</button><button class="sec" type="button" id="dBack">Назад</button></div><p id="dMsg" role="status"></p></form></section>
+<div id="drop" hidden>Відпустіть картинку тут</div>
+</main>
+<promedia-global-footer></promedia-global-footer>
+<script src="cuts.js?v=3"></script>
+<script src="covers.js?v=3"></script>
+<script src="game.js?v=3"></script>
+<script defer src="https://news.promedia.report/js/promedia-global-shell.js"></script>
+</body>
+</html>

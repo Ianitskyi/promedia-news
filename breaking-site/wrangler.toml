@@ -1,0 +1,10 @@
+# Гра-пазл Breaking News (breaking.promedia.report): історичні перші шпальти, які треба скласти.
+# Статичний сайт без збирання, як tarot-site: файли з breaking-site/public роздаються як є.
+# Субдомен прив'язується автоматично під час розгортання (custom domain).
+name = "promedia-breaking"
+compatibility_date = "2026-12-01"
+workers_dev = true
+routes = [{ pattern = "breaking.promedia.report", custom_domain = true }]
+
+[assets]
+directory = "./public"

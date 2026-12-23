@@ -1,0 +1,48 @@
+{
+  "slug": "ciel-hunter",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Сіл Гантер",
+    "en": "Ciel Hunter"
+  },
+  "sort": {
+    "uk": "Гантер Сіл",
+    "en": "Hunter Ciel"
+  },
+  "aliases": [
+    "Ciel Hunter"
+  ],
+  "role": {
+    "uk": "директорка з розвитку газети The Salt Lake Tribune",
+    "en": "chief development officer of The Salt Lake Tribune"
+  },
+  "summary": {
+    "uk": "Американська медіаменеджерка, яка відповідає в The Salt Lake Tribune за залучення коштів.",
+    "en": "American media manager in charge of fundraising at The Salt Lake Tribune."
+  },
+  "bio": {
+    "uk": "Народилася в Юті. 14 років працювала у Vice Media, де керувала глобальним напрямом контенту. Входила до ради директорів The Salt Lake Tribune, а у квітні 2023 року залишила її, щоб стати віцепрезиденткою газети з розвитку.",
+    "en": "A Utah native, she spent 14 years at Vice Media, where she became global head of content. She sat on the board of The Salt Lake Tribune and left it in April 2023 to become the newspaper's vice president of development."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "The Salt Lake Tribune: про призначення Сіл Гантер, 21.04.2023",
+      "url": "https://sltrib.com/artsliving/2023/04/21/ciel-hunter-moves-salt-lake"
+    },
+    {
+      "title": "Press Gazette, 22.12.2026",
+      "url": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/"
+    }
+  ],
+  "updated": "2026-12-23",
+  "nameEvidence": {
+    "url": "https://sltrib.com/artsliving/2023/04/21/ciel-hunter-moves-salt-lake",
+    "quote": "Ciel Hunter, who spent 14 years at Vice Media, has stepped down from the board"
+  }
+}

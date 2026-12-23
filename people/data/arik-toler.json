@@ -1,0 +1,63 @@
+{
+  "slug": "arik-toler",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Арік Толер",
+    "en": "Aric Toler"
+  },
+  "sort": {
+    "uk": "Толер Арік",
+    "en": "Toler Aric"
+  },
+  "nameEvidence": {
+    "url": "https://www.bellingcat.com/author/arictoler/",
+    "quote": "Aric Toler was a researcher and trainer at Bellingcat from 2015 to 2023"
+  },
+  "role": {
+    "uk": "американський журналіст команди візуальних розслідувань The New York Times",
+    "en": "US journalist on The New York Times Visual Investigations team"
+  },
+  "summary": {
+    "uk": "Журналіст The New York Times, який розслідує за відкритими даними. Раніше — перший директор із навчання та досліджень Bellingcat.",
+    "en": "New York Times journalist who works with open-source information. Formerly Bellingcat's first Director of Training and Research."
+  },
+  "bio": {
+    "uk": "Арік Толер вивчав російську літературу й мовознавство у США та Росії, 2013 року здобув магістерський ступінь зі славістики в Канзаському університеті.\n\nДо Bellingcat він прийшов волонтером 2014 року, після збиття літака рейсу MH17, а до того працював аналітиком у банку. З 2015 до 2023 року був у Bellingcat дослідником і тренером та став першим директором організації з навчання й досліджень. Він проводив тренінги, зокрема для російськомовних журналістів і дослідників.\n\nУ вересні 2023 року перейшов до команди візуальних розслідувань The New York Times. Ще до цього, навесні 2023-го, як позаштатний автор допомагав газеті встановити, хто виклав у Discord таємні документи Пентагону.\n\nУ грудні 2026 року розповів про розслідування газети: Яндекс.Карти приховали 247 російських військових об'єктів під намальованими лісами й полями.",
+    "en": "Aric Toler studied Russian literature and linguistics in the United States and Russia and received a master's degree in Slavic languages and literatures from the University of Kansas in 2013.\n\nHe started at Bellingcat as a volunteer in 2014, after the downing of flight MH17; before that he worked as an analyst at a bank. From 2015 to 2023 he was a researcher and trainer at Bellingcat and became its first Director of Training and Research. He ran workshops, including for Russian-speaking journalists and researchers.\n\nIn September 2023 he joined The New York Times Visual Investigations team. Earlier that year, as a freelancer, he helped the newspaper identify the person who had posted classified Pentagon documents on Discord.\n\nIn December 2026 he spoke about the newspaper's investigation which found that Yandex Maps had hidden 247 Russian military sites under fake forests and fields."
+  },
+  "facts": [
+    [
+      "The New York Times",
+      "команда візуальних розслідувань, з 2023 року"
+    ],
+    [
+      "Bellingcat",
+      "дослідник і тренер, перший директор із навчання та досліджень (2015–2023)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Bellingcat: сторінка автора",
+      "url": "https://www.bellingcat.com/author/arictoler/"
+    },
+    {
+      "title": "Editor & Publisher: The New York Times announces new hires in Video",
+      "url": "https://www.editorandpublisher.com/stories/the-new-york-times-announces-new-hires-in-video,245654"
+    },
+    {
+      "title": "Канзаський університет: Aric Toler",
+      "url": "https://iccae.ku.edu/aric-toler"
+    },
+    {
+      "title": "Wilson Center: Aric Toler",
+      "url": "https://www.wilsoncenter.org/person/aric-toler"
+    },
+    {
+      "title": "State of Digital Publishing: інтерв'ю з Аріком Толером",
+      "url": "https://www.stateofdigitalpublishing.com/digital-publishing/aric-toler-bellingcat/"
+    }
+  ],
+  "updated": "2026-12-23"
+}

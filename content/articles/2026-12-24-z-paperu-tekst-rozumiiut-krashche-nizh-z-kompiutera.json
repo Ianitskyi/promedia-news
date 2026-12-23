@@ -1,0 +1,76 @@
+{
+  "slug": "z-paperu-tekst-rozumiiut-krashche-nizh-z-kompiutera",
+  "title": "З паперу текст розуміють краще, ніж з комп'ютера",
+  "excerpt": "Такий висновок аналізу 56 досліджень. Надійної різниці немає, якщо текст на екрані не треба прокручувати.",
+  "bodyMd": "Паперовий текст читачі розуміють трохи краще, ніж той самий на комп'ютері чи смартфоні, показав аналіз 56 досліджень.\n\n**Вірджинія Клінтон-Лізелл** і **Крістін Літцінгер** з Університету Північної Дакоти у США звели докупи результати експериментів, у яких порівнювали читання з паперу та з різних пристроїв. [Роботу](https://commons.und.edu/ehb-fac/107/) опублікував у січні 2026 року науковий журнал Education and Information Technologies.\n\nПеревагу паперу знаходили й раніше, а про роль прокручування попередні огляди давали різні відповіді. Цього разу автори порівняли пристрої ще й між собою і припускають, що річ може бути саме в прокручуванні, а не в екрані. Коли текст доводилося прокручувати, комп'ютери й планшети помітно програвали паперу. ==Без прокручування надійної різниці між папером і пристроями не було.==\n\nТож видавцям електронних книжок, на думку авторів, варто подумати про гортання сторінок.\n\nВисновки стосуються не всіх. [У більшості досліджень](https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac) студенти читали тексти на наукові теми англійською, а художні твори до аналізу не брали. Смартфони з папером порівнювали лише три роботи, тому ці дані менш надійні.\n\n---\n\n*Ілюстративне фото: ноутбук і книжка на столі, 13 лютого 2019 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n\n*За матеріалами [Education and Information Technologies](https://commons.und.edu/ehb-fac/107/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "дослідження",
+    "наука",
+    "смартфони"
+  ],
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "image",
+  "revision": "2026-12-23-v3",
+  "preparedAt": "2026-12-23",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«аналіз 56 досліджень», січень 2026 року, університет — https://commons.und.edu/ehb-fac/107/; «лише три роботи», студенти, англійська, прокручування — https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«річ може бути саме в прокручуванні» — у статті may be a key reason; «варто подумати про гортання сторінок» — may be useful; «трохи краще» — ефект 0,17 для комп'ютера і 0,26 для смартфона"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Відкрито сам текст дослідження: https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що це за аналіз: «звели докупи результати експериментів»; що нового: «Цього разу автори порівняли пристрої ще й між собою»; межі: «Висновки стосуються не всіх»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«**Вірджинія Клінтон-Лізелл** і **Крістін Літцінгер**» — Virginia Clinton-Lisell, Christine Litzinger, https://commons.und.edu/ehb-fac/107/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Прямих цитат немає; переказ власними словами: «Перевагу паперу знаходили й раніше»"
+    }
+  ],
+  "cover": {
+    "commonsFile": "Laptop or Book (33207130558).jpg",
+    "width": 1600,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Laptop_or_Book_(33207130558).jpg",
+    "alt": "Старий ноутбук і товста закрита книжка поруч на столі",
+    "altEn": "An old laptop and a thick closed book side by side on a table",
+    "altCrh": "Stol üstünde yanaşa turğan eski noutbuk ve qalın qapalı kitap",
+    "caption": {
+      "uk": "Ілюстративне фото: ноутбук і книжка на столі, 13 лютого 2019 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
+      "en": "Illustrative photo: a laptop and a book on a table, 13 February 2019. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
+      "crh": "İllüstrativ fotoresim: stol üstünde noutbuk ve kitap, 2019 senesi fevralniñ 13-ü. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+    }
+  },
+  "titleEn": "People understand text better on paper than on a computer",
+  "excerptEn": "That is the conclusion of an analysis of 56 studies. There is no reliable difference if on-screen text does not need scrolling.",
+  "bodyMdEn": "Readers understand a text on paper slightly better than the same text on a computer or smartphone, an analysis of 56 studies has shown.\n\n**Virginia Clinton-Lisell** and **Christine Litzinger** of the University of North Dakota in the US pooled the results of experiments comparing reading on paper and on various devices. [The study](https://commons.und.edu/ehb-fac/107/) was published in January 2026 by the academic journal Education and Information Technologies.\n\nEarlier studies had also found an advantage for paper, but previous reviews gave differing answers about the role of scrolling. This time the authors also compared the devices with one another, and they suggest that the issue may be scrolling rather than the screen itself. When a text had to be scrolled, computers and tablets fell noticeably behind paper. ==Without scrolling, there was no reliable difference between paper and the devices.==\n\nE-book publishers, the authors believe, should therefore consider page-turning.\n\nThe findings do not apply to everyone. [In most of the studies](https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac), students read texts on science topics in English, and fiction was not included in the analysis. Only three studies compared smartphones with paper, so those data are less reliable.\n\n---\n\n*Illustrative photo: a laptop and a book on a table, 13 February 2019. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.*\n\n*Based on [Education and Information Technologies](https://commons.und.edu/ehb-fac/107/).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Kâğıttaki metin kompyuterdekinden yahşı añlaşıla",
+  "excerptCrh": "56 tedqiqatnıñ taliliniñ neticesi böyledir. Ekrandaki metinni aylandırmaq kerek olmasa, işançlı farq yoq.",
+  "bodyMdCrh": "Oquyıcılar kâğıttaki metinni kompyuterdeki ya da smartfondaki aynı metinden bir az yahşı añlaylar, dep kösterdi 56 tedqiqatnıñ talili.\n\nAQŞtaki Şimaliy Dakota universitetinden **Virginia Clinton-Lisell** ve **Christine Litzinger** kâğıttan ve çeşit cihazlardan oquvnı teñeştirgen tecribelerniñ neticelerini bir yerge topladılar. [Tedqiqatnı](https://commons.und.edu/ehb-fac/107/) 2026 senesi yanvarde Education and Information Technologies ilmiy jurnalı neşir etti.\n\nKâğıtnıñ üstünligi evel de tapılğan edi, amma metinni aylandıruvnıñ rolü aqqında evelki talillerniñ cevapları farqlı edi. Bu sefer müellifler cihazlarnı bir-birinen de teñeştirdiler ve mesele ekranda degil de, tam metinni aylandıruvda ola bile, dep tahmin eteler. Metinni aylandırmaq kerek olğanda, kompyuterler ve planşetler kâğıttan seziler derecede keride qaldı. ==Aylandıruv olmağanda kâğıt ve cihazlar arasında işançlı farq yoq edi.==\n\nBunıñ içün, müelliflerniñ fikrince, elektron kitap neşircileri saifelerni çevirüv usulı aqqında tüşünmek kerekler.\n\nNeticeler er keske ait degil. [Tedqiqatlarnıñ çoqusında](https://commons.und.edu/cgi/viewcontent.cgi?article=1106&context=ehb-fac) studentler ilmiy mevzulardaki metinlerni ingliz tilinde oqudılar, bediy eserler ise talilge kirsetilmedi. Smartfonlarnı kâğıtnen tek üç tedqiqat teñeştirdi, onıñ içün bu malümat daa az işançlı.\n\n---\n\n*İllüstrativ fotoresim: stol üstünde noutbuk ve kitap, 2019 senesi fevralniñ 13-ü. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧.*\n\n*[Education and Information Technologies](https://commons.und.edu/ehb-fac/107/) materiallarına köre.*\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-23T21:52:00+02:00",
+    "quote": "21:38 «Супер, готуй та став у загальну чергу»; 21:52 на обкладинку з підписом, зміни після фактчеку й найближче вікно: «Окей»",
+    "session": "https://claude.ai/code/session_01Xiv7EesV4rfAy4FrDjyU1x"
+  },
+  "coverApproval": {
+    "by": "Андрій Яніцький",
+    "at": "2026-12-23T21:52:00+02:00",
+    "file": "Laptop or Book (33207130558).jpg (Вікісховище)",
+    "quote": "«Окей» — на питання «Погоджуєте цю обкладинку з підписом, зміни в тексті й публікацію в найближче вільне вікно?»"
+  },
+  "publishAt": "2026-12-24T09:00:00+02:00"
+}

@@ -1,0 +1,62 @@
+{
+ "slug": "quentin-tarantino",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Квентін Тарантіно",
+  "en": "Quentin Tarantino"
+ },
+ "sort": {
+  "uk": "Тарантіно Квентін",
+  "en": "Tarantino Quentin"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський кінорежисер і сценарист",
+  "en": "American film director and screenwriter"
+ },
+ "summary": {
+  "uk": "Американський режисер і сценарист, автор фільму Once Upon a Time in Hollywood та сценарію його продовження.",
+  "en": "American director and screenwriter of Once Upon a Time in Hollywood and writer of its follow-up."
+ },
+ "bio": {
+  "uk": "Квентін Тарантіно — американський кінорежисер і сценарист. На «Оскарі» 2020 року його фільм Once Upon a Time in Hollywood мав десять номінацій і здобув дві нагороди. Написав сценарій продовження, The Further Mis-Adventures of Cliff Booth, яке зняв Девід Фінчер.",
+  "en": "Quentin Tarantino is an American film director and screenwriter. His film Once Upon a Time in Hollywood received ten nominations and won two awards at the 2020 Oscars. He wrote the screenplay for its follow-up, The Further Mis-Adventures of Cliff Booth, directed by David Fincher."
+ },
+ "facts": [
+  [
+   "Країна",
+   "США"
+  ],
+  [
+   "Сфера",
+   "кіно"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Тарантіно"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://media.netflix.com/en/only-on-netflix/82054606",
+  "quote": "Directed by David Fincher from a screenplay by Quentin Tarantino"
+ },
+ "sources": [
+  {
+   "title": "Netflix: The Further Mis-Adventures of Cliff Booth",
+   "url": "https://media.netflix.com/en/only-on-netflix/82054606"
+  },
+  {
+   "title": "The Hollywood Reporter: How Once Upon a Time in Hollywood fared at the 2020 Oscars",
+   "url": "https://www.hollywoodreporter.com/news/oscars-2020-how-once-a-time-hollywood-fared-1277346"
+  },
+  {
+   "title": "Фінчер дозволив ШІ рухати губами акторів у новому фільмі на Netflix",
+   "url": "https://news.promedia.report/article/fincher-dozvolyv-shi-rukhaty-hubamy-aktoriv-u-filmi-netflix"
+  }
+ ],
+ "updated": "2026-12-23"
+}

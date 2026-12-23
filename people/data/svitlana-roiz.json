@@ -1,0 +1,55 @@
+{
+ "slug": "svitlana-roiz",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "writer",
+ "name": {
+  "uk": "Світлана Ройз",
+  "en": "Svitlana Roiz"
+ },
+ "sort": {
+  "uk": "Ройз Світлана",
+  "en": "Roiz Svitlana"
+ },
+ "aliases": [
+  "Svitlana Royz"
+ ],
+ "role": {
+  "uk": "дитяча та сімейна психологиня, письменниця",
+  "en": "child and family psychologist, writer"
+ },
+ "summary": {
+  "uk": "Авторка книжок для дітей і батьків.",
+  "en": "Author of books for children and parents."
+ },
+ "bio": {
+  "uk": "Світлана Ройз — українська дитяча та сімейна психологиня, письменниця, авторка освітніх проєктів для батьків, педагогів, медиків і психологів.\n\nСеред її книжок — «Хто живе у мами в серці?» (2018), «Подорож страховиська» (2019), «Ключі сили» (2022)."
+ },
+ "facts": [
+  [
+   "Книжки",
+   "«Хто живе у мами в серці?», «Ключі сили»"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Ройз"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Видавництво Старого Лева: Світлана Ройз",
+   "url": "https://starylev.com.ua/old-lion/author/svitlana-roiz"
+  },
+  {
+   "title": "Книжковий Арсенал: Світлана Ройз",
+   "url": "https://book.artarsenal.in.ua/guest-2023/svitlana-rojz/"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://starylev.com.ua/old-lion/author/svitlana-roiz",
+  "quote": "Світлана Ройз – дитяча та сімейна психологиня, письменниця"
+ }
+}

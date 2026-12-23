@@ -217,6 +217,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alona-yakhno",
+    "tag": "Альона Яхно",
+    "aliases": [],
+    "name": {
+      "uk": "Альона Яхно",
+      "en": "Alona Yakhno"
+    },
+    "role": {
+      "uk": "журналістка, блогерка",
+      "en": "journalist, blogger"
+    },
+    "summary": {
+      "uk": "Блогерка й політична оглядачка.",
+      "en": "Blogger and political commentator."
+    }
+  },
+  {
     "slug": "amal-khalil",
     "tag": "Амаль Халіль",
     "aliases": [
@@ -811,6 +828,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anton-shvets",
+    "tag": "Антон Швець",
+    "aliases": [],
+    "name": {
+      "uk": "Антон Швець",
+      "en": "Anton Shvets"
+    },
+    "role": {
+      "uk": "блогер, військовослужбовець",
+      "en": "blogger, serviceman"
+    },
+    "summary": {
+      "uk": "Блогер і економічний оглядач, співзасновник партії «Демократична Сокира».",
+      "en": "Blogger and economic commentator, co-founder of the Democratic Axe party."
+    }
+  },
+  {
     "slug": "antoni-lallican",
     "tag": "Антоні Лаллікан",
     "aliases": [],
@@ -861,6 +895,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює Amnesty International з 2021 року; раніше керувала організацією Article 19 і була спецдоповідачкою ООН.",
       "en": "Has led Amnesty International since 2021; previously headed Article 19 and was a UN special rapporteur."
+    }
+  },
+  {
+    "slug": "arik-toler",
+    "tag": "Арік Толер",
+    "aliases": [],
+    "name": {
+      "uk": "Арік Толер",
+      "en": "Aric Toler"
+    },
+    "role": {
+      "uk": "американський журналіст команди візуальних розслідувань The New York Times",
+      "en": "US journalist on The New York Times Visual Investigations team"
+    },
+    "summary": {
+      "uk": "Журналіст The New York Times, який розслідує за відкритими даними. Раніше — перший директор із навчання та досліджень Bellingcat.",
+      "en": "New York Times journalist who works with open-source information. Formerly Bellingcat's first Director of Training and Research."
     }
   },
   {
@@ -1412,6 +1463,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджує, як закриття місцевих газет у США пов'язане з корупцією.",
       "en": "Studies how local newspaper closures in the US relate to corruption."
+    }
+  },
+  {
+    "slug": "brad-pitt",
+    "tag": "Бред Пітт",
+    "aliases": [],
+    "name": {
+      "uk": "Бред Пітт",
+      "en": "Brad Pitt"
+    },
+    "role": {
+      "uk": "американський актор і кінопродюсер",
+      "en": "American actor and film producer"
+    },
+    "summary": {
+      "uk": "Американський актор і продюсер, лауреат «Оскара» за роль Кліффа Бута.",
+      "en": "American actor and producer who won an Oscar for playing Cliff Booth."
     }
   },
   {
@@ -2076,6 +2144,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіаюрист Інституту розвитку регіональної преси, який консультує журналістів-розслідувачів щодо доступу до інформації й правових ризиків публікацій.",
       "en": "Media lawyer at the Institute for Regional Press Development who advises investigative journalists on access to information and the legal risks of publication."
+    }
+  },
+  {
+    "slug": "vitalii-deineha",
+    "tag": "Віталій Дейнега",
+    "aliases": [
+      "Vitaliy Deynega"
+    ],
+    "name": {
+      "uk": "Віталій Дейнега",
+      "en": "Vitalii Deineha"
+    },
+    "role": {
+      "uk": "ексзаступник міністра оборони, засновник фонду «Повернись живим», блогер",
+      "en": "former deputy defence minister, founder of the Come Back Alive foundation, blogger"
+    },
+    "summary": {
+      "uk": "Журналіст і волонтер, засновник фонду «Повернись живим».",
+      "en": "Journalist and volunteer, founder of the Come Back Alive foundation."
     }
   },
   {
@@ -2997,6 +3084,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "darren-loucaides",
+    "tag": "Даррен Лукайдес",
+    "aliases": [],
+    "name": {
+      "uk": "Даррен Лукайдес",
+      "en": "Darren Loucaides"
+    },
+    "role": {
+      "uk": "журналіст, автор книжки про Telegram",
+      "en": "journalist, author of a book on Telegram"
+    },
+    "summary": {
+      "uk": "Автор книжки Killer App про Telegram і Павла Дурова.",
+      "en": "Author of Killer App, a book on Telegram and Pavel Durov."
+    }
+  },
+  {
     "slug": "dasha-shchaslyva",
     "tag": "Даша Щаслива",
     "aliases": [
@@ -3085,6 +3189,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджував походження «перевернутої піраміди» та журналістської об'єктивності.",
       "en": "Studied the origins of the inverted pyramid and journalistic objectivity."
+    }
+  },
+  {
+    "slug": "david-fincher",
+    "tag": "Девід Фінчер",
+    "aliases": [],
+    "name": {
+      "uk": "Девід Фінчер",
+      "en": "David Fincher"
+    },
+    "role": {
+      "uk": "американський кінорежисер",
+      "en": "American film director"
+    },
+    "summary": {
+      "uk": "Американський режисер, зняв фільм Mank. Відкрито говорить про використання ШІ на постпродакшені.",
+      "en": "American director of Mank who speaks openly about using AI in post-production."
     }
   },
   {
@@ -3193,6 +3314,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський журналіст, засновник незалежної розсилки Popular Information.",
       "en": "US journalist, founder of the independent newsletter Popular Information."
+    }
+  },
+  {
+    "slug": "jarrod-agen",
+    "tag": "Джаррод Аґен",
+    "aliases": [],
+    "name": {
+      "uk": "Джаррод Аґен",
+      "en": "Jarrod Agen"
+    },
+    "role": {
+      "uk": "призначений директор з комунікацій Білого дому",
+      "en": "incoming White House communications director"
+    },
+    "summary": {
+      "uk": "Американський комунікаційник, якого в грудні 2026 року призначили директором з комунікацій Білого дому.",
+      "en": "US communications professional named White House communications director in December 2026."
     }
   },
   {
@@ -4077,6 +4215,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "edward-kennedy-ap",
+    "tag": "Едвард Кеннеді",
+    "aliases": [],
+    "name": {
+      "uk": "Едвард Кеннеді",
+      "en": "Edward Kennedy"
+    },
+    "role": {
+      "uk": "воєнний кореспондент Associated Press",
+      "en": "Associated Press war correspondent"
+    },
+    "summary": {
+      "uk": "Американський журналіст, який 1945 року повідомив про капітуляцію Німеччини всупереч ембарго військових.",
+      "en": "American journalist who reported Germany's surrender in 1945 in defiance of a military embargo."
+    }
+  },
+  {
     "slug": "edward-murrow",
     "tag": "Едвард Марроу",
     "aliases": [
@@ -4485,6 +4640,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Землевласник, агроном і меценат, який фінансував першу щоденну українську газету в Російській імперії.",
       "en": "Landowner, agronomist and patron who financed the first Ukrainian daily newspaper in the Russian Empire."
+    }
+  },
+  {
+    "slug": "yevgeniy-golovchenko",
+    "tag": "Євгеній Головченко",
+    "aliases": [],
+    "name": {
+      "uk": "Євгеній Головченко",
+      "en": "Yevgeniy Golovchenko"
+    },
+    "role": {
+      "uk": "дослідник дезінформації, Копенгагенський університет",
+      "en": "disinformation researcher, University of Copenhagen"
+    },
+    "summary": {
+      "uk": "Вивчає пропаганду, дезінформацію й цензуру в соцмережах.",
+      "en": "Studies propaganda, disinformation and censorship on social media."
     }
   },
   {
@@ -5016,6 +5188,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-kravchuk",
+    "tag": "Ірина Кравчук",
+    "aliases": [
+      "Iryna Kravchuk"
+    ],
+    "name": {
+      "uk": "Ірина Кравчук",
+      "en": "Iryna Kravchuk"
+    },
+    "role": {
+      "uk": "журналістка «Слідства.Інфо»",
+      "en": "journalist at Slidstvo.Info"
+    },
+    "summary": {
+      "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
+      "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
+    }
+  },
+  {
     "slug": "iryna-levchenko-melitopol",
     "tag": "Ірина Левченко",
     "aliases": [],
@@ -5342,6 +5533,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "quentin-tarantino",
+    "tag": "Квентін Тарантіно",
+    "aliases": [],
+    "name": {
+      "uk": "Квентін Тарантіно",
+      "en": "Quentin Tarantino"
+    },
+    "role": {
+      "uk": "американський кінорежисер і сценарист",
+      "en": "American film director and screenwriter"
+    },
+    "summary": {
+      "uk": "Американський режисер і сценарист, автор фільму Once Upon a Time in Hollywood та сценарію його продовження.",
+      "en": "American director and screenwriter of Once Upon a Time in Hollywood and writer of its follow-up."
+    }
+  },
+  {
     "slug": "kevin-roose",
     "tag": "Кевін Руз",
     "aliases": [],
@@ -5443,6 +5651,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Прессекретарка Білого дому, яка пропрацювала на посаді менше тижня в жовтні 2026 року.",
       "en": "White House press secretary who served less than a week in October 2026."
+    }
+  },
+  {
+    "slug": "keti-skrahhs",
+    "tag": "Кеті Скраггс",
+    "aliases": [
+      "Kathy Scruggs"
+    ],
+    "name": {
+      "uk": "Кеті Скраггс",
+      "en": "Kathy Scruggs"
+    },
+    "role": {
+      "uk": "американська журналістка, репортерка The Atlanta Journal-Constitution",
+      "en": "American journalist, reporter for The Atlanta Journal-Constitution"
+    },
+    "summary": {
+      "uk": "Репортерка газети з Атланти, яка писала про справу Річарда Джуелла. Померла 2001 року.",
+      "en": "Atlanta newspaper reporter who covered the Richard Jewell case. Died in 2001."
     }
   },
   {
@@ -5577,6 +5804,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський письменник, біблеїст і професор нью-йоркської Загальної теологічної семінарії, якому приписують вірш «Візит святого Миколая».",
       "en": "American writer, biblical scholar and professor at New York's General Theological Seminary, credited with the poem A Visit from St. Nicholas."
+    }
+  },
+  {
+    "slug": "klint-istvud",
+    "tag": "Клінт Іствуд",
+    "aliases": [
+      "Clint Eastwood"
+    ],
+    "name": {
+      "uk": "Клінт Іствуд",
+      "en": "Clint Eastwood"
+    },
+    "role": {
+      "uk": "американський режисер, актор і продюсер",
+      "en": "American film director, actor and producer"
+    },
+    "summary": {
+      "uk": "Американський режисер і актор, володар чотирьох «Оскарів». Знімав і про людей із медіа. Помер 22 грудня 2026 року.",
+      "en": "American director and actor, winner of four Academy Awards, whose films also portrayed people in the media. Died on 22 December 2026."
     }
   },
   {
@@ -6318,6 +6564,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст і сценарист із Запоріжжя, редактор і співведучий проєктів «Телебачення Торонто»; разом із режисером Наріманом Алієвим веде подкаст «Броманс».",
       "en": "Journalist and screenwriter from Zaporizhzhia, editor and co-host at Toronto Television; co-hosts the Bromance podcast with director Nariman Aliev."
+    }
+  },
+  {
+    "slug": "maksym-dvorovyi",
+    "tag": "Максим Дворовий",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Дворовий",
+      "en": "Maksym Dvorovyi"
+    },
+    "role": {
+      "uk": "старший юрист Лабораторії цифрової безпеки",
+      "en": "senior lawyer at the Digital Security Lab"
+    },
+    "summary": {
+      "uk": "Медіаюрист, фахівець із цифрових прав.",
+      "en": "Media lawyer specialising in digital rights."
     }
   },
   {
@@ -7524,6 +7787,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nazar-tokar",
+    "tag": "Назар Токар",
+    "aliases": [],
+    "name": {
+      "uk": "Назар Токар",
+      "en": "Nazar Tokar"
+    },
+    "role": {
+      "uk": "програміст, керівник проєкту Kremlingram",
+      "en": "programmer, head of the Kremlingram project"
+    },
+    "summary": {
+      "uk": "Досліджує небезпеки Telegram і його зв'язки з Росією.",
+      "en": "Investigates the risks of Telegram and its ties to Russia."
+    }
+  },
+  {
     "slug": "narges-mohammadi",
     "tag": "Наргес Мохаммаді",
     "aliases": [],
@@ -8194,6 +8474,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alexander-andreyev",
+    "tag": "Олександр Андреєв",
+    "aliases": [
+      "Aleksandr Andreyev"
+    ],
+    "name": {
+      "uk": "Олександр Андреєв",
+      "en": "Alexander Andreyev"
+    },
+    "role": {
+      "uk": "російський журналіст із Чити",
+      "en": "Russian journalist from Chita"
+    },
+    "summary": {
+      "uk": "Російський журналіст із Чити, колишній позаштатний автор Радіо Свобода. У грудні 2026 року засуджений у Росії до 13 років колонії за звинуваченням у державній зраді.",
+      "en": "Russian journalist from Chita and former Radio Free Europe/Radio Liberty freelancer. Sentenced in Russia in December 2026 to 13 years in a penal colony on treason charges."
+    }
+  },
+  {
     "slug": "oleksandr-burmahin",
     "tag": "Олександр Бурмагін",
     "aliases": [],
@@ -8225,6 +8524,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "У 1986 році — завідувач відділу промисловості редакції «Останні вісті» Українського радіо, очолював спецгрупу радіожурналістів, яка висвітлювала аварію на ЧАЕС.",
       "en": "In 1986 head of the industry desk of Ukrainian Radio's Ostanni Visti newsroom; led a special group of radio journalists covering the Chornobyl accident."
+    }
+  },
+  {
+    "slug": "oleksandr-hlushchenko",
+    "tag": "Олександр Глущенко",
+    "aliases": [
+      "Alexander Gluschenko"
+    ],
+    "name": {
+      "uk": "Олександр Глущенко",
+      "en": "Oleksandr Hlushchenko"
+    },
+    "role": {
+      "uk": "медіаексперт, автор YouTube-проєкту «Переговорка»",
+      "en": "media expert, author of the YouTube project Perehovorka"
+    },
+    "summary": {
+      "uk": "Експерт із телекомунікацій і медіа; у 2016–2021 роках — член правління Інтернет Асоціації України.",
+      "en": "Telecom and media expert; board member of the Internet Association of Ukraine in 2016–2021."
     }
   },
   {
@@ -8453,6 +8771,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Консультант і тренер із впровадження генеративного штучного інтелекту, співведучий YouTube-шоу «ШО по ШІ?». Працював у Мінцифри над Дія.Бізнес і Дія.Освіта.",
       "en": "Consultant and trainer on implementing generative AI, co-host of the YouTube show «ШО по ШІ?» (What's Up with AI?). Worked on Diia.Business and Diia.Education at Ukraine's Ministry of Digital Transformation."
+    }
+  },
+  {
+    "slug": "oleksii-panych",
+    "tag": "Олексій Панич",
+    "aliases": [
+      "Oleksiy Panych"
+    ],
+    "name": {
+      "uk": "Олексій Панич",
+      "en": "Oleksii Panych"
+    },
+    "role": {
+      "uk": "філософ, перекладач, член Українського ПЕН",
+      "en": "philosopher, translator, member of PEN Ukraine"
+    },
+    "summary": {
+      "uk": "Філософ і перекладач; був членом Наглядової ради Суспільного.",
+      "en": "Philosopher and translator; former member of the Suspilne supervisory board."
     }
   },
   {
@@ -8908,6 +9245,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Чеський кіноісторик, який у міжнародній групі науковців досліджував, чому фільм «Три горішки для Попелюшки» став культовим у Німеччині й Норвегії.",
       "en": "Czech film historian who, in an international research group, studied why Three Wishes for Cinderella became a cult film in Germany and Norway."
+    }
+  },
+  {
+    "slug": "pavlo-durov",
+    "tag": "Павло Дуров",
+    "aliases": [],
+    "name": {
+      "uk": "Павло Дуров",
+      "en": "Pavel Durov"
+    },
+    "role": {
+      "uk": "засновник і гендиректор Telegram, співзасновник «ВКонтакте»",
+      "en": "founder and CEO of Telegram, co-founder of VKontakte"
+    },
+    "summary": {
+      "uk": "Підприємець родом із Росії, засновник месенджера Telegram.",
+      "en": "Russian-born entrepreneur, founder of the Telegram messenger."
     }
   },
   {
@@ -9910,6 +10264,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "svitlana-roiz",
+    "tag": "Світлана Ройз",
+    "aliases": [
+      "Svitlana Royz"
+    ],
+    "name": {
+      "uk": "Світлана Ройз",
+      "en": "Svitlana Roiz"
+    },
+    "role": {
+      "uk": "дитяча та сімейна психологиня, письменниця",
+      "en": "child and family psychologist, writer"
+    },
+    "summary": {
+      "uk": "Авторка книжок для дітей і батьків.",
+      "en": "Author of books for children and parents."
+    }
+  },
+  {
     "slug": "svitlana-riabova",
     "tag": "Світлана Рябова",
     "aliases": [
@@ -10268,6 +10641,25 @@ export const PEOPLE = [
       "uk": "Пише про культуру й бере інтерв'ю у відомих людей для австралійського The Guardian.",
       "en": "Writes about culture and interviews public figures for Guardian Australia.",
       "de": "Schreibt über Kultur und interviewt Prominente für Guardian Australia."
+    }
+  },
+  {
+    "slug": "ciel-hunter",
+    "tag": "Сіл Гантер",
+    "aliases": [
+      "Ciel Hunter"
+    ],
+    "name": {
+      "uk": "Сіл Гантер",
+      "en": "Ciel Hunter"
+    },
+    "role": {
+      "uk": "директорка з розвитку газети The Salt Lake Tribune",
+      "en": "chief development officer of The Salt Lake Tribune"
+    },
+    "summary": {
+      "uk": "Американська медіаменеджерка, яка відповідає в The Salt Lake Tribune за залучення коштів.",
+      "en": "American media manager in charge of fundraising at The Salt Lake Tribune."
     }
   },
   {
@@ -10926,6 +11318,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tetiana-hordiienko",
+    "tag": "Тетяна Гордієнко",
+    "aliases": [
+      "Tetiana Hordiienko"
+    ],
+    "name": {
+      "uk": "Тетяна Гордієнко",
+      "en": "Tetiana Gordiienko"
+    },
+    "role": {
+      "uk": "дослідниця медіа й цифрових платформ",
+      "en": "Media and digital platforms researcher"
+    },
+    "summary": {
+      "uk": "Захистила в НаУКМА дисертацію про те, як українці користувалися Telegram під час повномасштабного вторгнення.",
+      "en": "Defended a NaUKMA dissertation on how Ukrainians used Telegram during the full-scale invasion."
+    }
+  },
+  {
     "slug": "tetiana-zhuk",
     "tag": "Тетяна Жук",
     "aliases": [],
@@ -11082,6 +11493,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Генеральний директор міжнародної організації Reporters Without Borders, яка щороку складає Індекс свободи преси.",
       "en": "Director General of Reporters Without Borders, which publishes the annual World Press Freedom Index."
+    }
+  },
+  {
+    "slug": "timo-hannikainen",
+    "tag": "Тімо Ганнікайнен",
+    "aliases": [
+      "Timo Hannikainen",
+      "Тімо Ганнікяйнен"
+    ],
+    "name": {
+      "uk": "Тімо Ганнікайнен",
+      "en": "Timo Hännikäinen"
+    },
+    "role": {
+      "uk": "фінський письменник і перекладач, головний редактор онлайн-видання Sarastus",
+      "en": "Finnish writer and translator, editor-in-chief of the online publication Sarastus"
+    },
+    "summary": {
+      "uk": "Фінський письменник, есеїст і перекладач, головний редактор онлайн-видання Sarastus.",
+      "en": "Finnish writer, essayist and translator, editor-in-chief of the online publication Sarastus."
     }
   },
   {
@@ -12191,6 +12622,61 @@ export const PEOPLE = [
     "summary": {
       "uk": "Видавець Follow the Money — розслідувального медіа без реклами, яке тримається на платних членах.",
       "en": "Publisher of Follow the Money, an ad-free investigative outlet funded by paying members."
+    }
+  },
+  {
+    "slug": "yana-korniichuk",
+    "tag": "Яна Корнійчук",
+    "aliases": [
+      "Yana Korniichuk"
+    ],
+    "name": {
+      "uk": "Яна Корнійчук",
+      "en": "Yana Korniichuk"
+    },
+    "role": {
+      "uk": "журналістка «Слідства.Інфо»",
+      "en": "journalist at Slidstvo.Info"
+    },
+    "summary": {
+      "uk": "Журналістка української агенції журналістських розслідувань «Слідство.Інфо».",
+      "en": "Journalist at the Ukrainian investigative journalism agency Slidstvo.Info."
+    }
+  },
+  {
+    "slug": "yanina-sokolova",
+    "tag": "Яніна Соколова",
+    "aliases": [],
+    "name": {
+      "uk": "Яніна Соколова",
+      "en": "Yanina Sokolova"
+    },
+    "role": {
+      "uk": "журналістка, телеведуча",
+      "en": "journalist, TV presenter"
+    },
+    "summary": {
+      "uk": "Авторка YouTube-проєкту «Вечір з Яніною Соколовою» про фейки російської пропаганди.",
+      "en": "Author of a YouTube show debunking Russian propaganda."
+    }
+  },
+  {
+    "slug": "yaroslav-azhniuk",
+    "tag": "Ярослав Ажнюк",
+    "aliases": [
+      "Yaroslav Azhniuk"
+    ],
+    "name": {
+      "uk": "Ярослав Ажнюк",
+      "en": "Yaroslav Azhnyuk"
+    },
+    "role": {
+      "uk": "підприємець, засновник проєкту Kremlingram",
+      "en": "entrepreneur, founder of the Kremlingram project"
+    },
+    "summary": {
+      "uk": "Співзасновник Petcube; започаткував Kremlingram, який досліджує Telegram.",
+      "en": "Petcube co-founder; launched Kremlingram, which investigates Telegram."
     }
   },
   {

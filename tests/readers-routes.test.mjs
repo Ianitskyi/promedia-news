@@ -171,3 +171,40 @@ test("reporter comments go live immediately; rate limit applies", async () => {
   for (let i = 0; i < 4; i++) await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: `ще ${i} коментар` } });
   assert.equal((await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "забагато" } })).status, 429);
 });
+
+test("display name: a new reader is asked for a name, and the next login keeps it", async () => {
+  const { call, login } = await setup();
+  const cookie = await login(SUB);
+  assert.equal((await (await call("/api/reader/me", { cookie })).json()).needsName, true);
+  const saved = await call("/api/reader/me", { method: "POST", cookie, body: { displayName: "Олена Тестова" } });
+  assert.equal(saved.status, 200);
+  const me = await (await call("/api/reader/me", { cookie: await login(SUB) })).json();
+  assert.equal(me.displayName, "Олена Тестова");
+  assert.equal(me.needsName, false);
+});
+
+test("a new comment is mailed to the newsroom without the reader's address; a mail failure does not block it", async () => {
+  const { env, call, login } = await setup();
+  const cookie = await login(SUB);
+  Object.assign(env, { RESEND_API_KEY: "test", RESET_EMAIL_FROM: "news@example.test" });
+  const sent = [];
+  globalThis.fetch = async (u, init) => { sent.push(JSON.parse(init.body)); return new Response("{}"); };
+  const post = () => call("/api/comments", { method: "POST", cookie, body: { article: "a1", body: "Перевірка листа" } });
+  assert.equal((await post()).status, 201);
+  assert.equal(sent.length, 1);
+  assert.match(sent[0].text, /Перевірка листа/);
+  assert.match(sent[0].text, /\/admin\/comments/);
+  assert.doesNotMatch(JSON.stringify(sent[0]), /8f2b@example/);
+  globalThis.fetch = async () => { throw new Error("mail down"); };
+  assert.equal((await post()).status, 201);
+});
+
+test("comment list shows the author's rank", async () => {
+  const { call, login, staffCookie } = await setup();
+  const cookie = await login(SUB);
+  const { id } = await (await call("/api/comments", { method: "POST", cookie, body: { article: "a1", body: "Перший" } })).json();
+  const list = async (c) => (await (await call("/api/comments?article=a1", { cookie: c })).json()).comments;
+  assert.equal((await list(cookie))[0].rank, "reader");
+  await call(`/api/admin/comments/${id}`, { method: "POST", cookie: staffCookie, body: { action: "approve" } });
+  assert.equal((await list())[0].rank, "intern");
+});

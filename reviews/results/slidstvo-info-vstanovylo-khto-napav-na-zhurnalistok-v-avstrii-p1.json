@@ -1,0 +1,211 @@
+{
+  "slug": "slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-22T19:56:03.309Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Основні факти підтверджено, послідовність подій у готелі передано правильно. Обов'язкових правок три, усі точкові: 1) звинувачення проти інших учасників зустрічі подано як факт, без атрибуції; 2) мету зустрічі подано як факт, хоча Ігор Мосійчук її заперечує; 3) його версію передано неточно («автори» замість «спікерів» каналу) і без визнання, що «Партія миру» сприяла організації. Також бракує контексту: сам Мосійчук називає себе головним у «Партії миру». Обкладинку переглянуто: вона збігається із зображенням «Слідства.Інфо», підпис відповідає кадру.",
+    "factCheck": [
+      {
+        "claim": "«Слідство.Інфо» заявило 21 грудня, що встановило особу нападника; імені не оприлюднило",
+        "status": "confirmed",
+        "evidence": "Матеріал від 21.12.2026: редакція встановила «особу чоловіка, який напав на журналістку Ірину Кравчук». Імені в тексті немає.",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Нападника на відео із заходу впізнала Ірина Кравчук",
+        "status": "confirmed",
+        "evidence": "«Згодом Ірина Кравчук упізнала нападника на відео із заходу».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Малопублічна людина з оточення Ігоря Мосійчука, дружина — колишня посадовиця",
+        "status": "confirmed",
+        "evidence": "«Чоловік — не надто публічна особа, а його дружина — колишня українська посадовиця»; «Це людина з оточення Ігоря Мосійчука» (друга цитата — у матеріалі про «Партію миру»).",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Дружина цього чоловіка перегородила журналістці дорогу на сходах",
+        "status": "confirmed",
+        "evidence": "«Редакція встановила його особу, а також особу жінки, яка перегородила журналістці дорогу на сходах. Вони — подружжя».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Телефонна розмова з подружжям",
+        "status": "confirmed",
+        "evidence": "«Чоловік сказав “ви щось не туди набрали”, а жінка, яка спочатку говорила українською, раптово перейшла на англійську і кинула слухавку».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Чоловік, який відбирав телефон, силою відчинив двері кабінки; утік, коли журналістка закричала",
+        "status": "confirmed",
+        "evidence": "Це та сама людина: «ззаду підійшов інший чоловік і спробував відібрати в неї телефон… Нападник попрямував за нею… нападник наздогнав її і силою відчинив двері». Не плутати з чоловіком, який стежив крізь скляні двері; у тексті їх не змішано.",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Імена, фото й опис передано посольству; прохання до правоохоронців і про записи камер",
+        "status": "confirmed",
+        "evidence": "Усе є в матеріалі «Слідства.Інфо».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Агенція ідентифікувала й інших учасників зустрічі, які хапали журналісток за руки, штовхали й закривали камеру",
+        "status": "doubtful",
+        "evidence": "Джерело це стверджує, але це слова сторони конфлікту, вироку немає. У новині підрядне речення звучить як установлений факт.",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": "Агенція каже, що ідентифікувала й інших учасників зустрічі, які, за її даними, заважали журналісткам працювати, зокрема хапали їх за руки."
+      },
+      {
+        "claim": "Приїхали до готелю в Бадені на зустріч «Партії миру»",
+        "status": "doubtful",
+        "evidence": "Редакція обережніша: «планувалося зустріч, зокрема, учасників організації “Партія миру”». Мосійчук заперечує: «Зазначений захід не був з'їздом так званої “Партії миру”».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": "Пані Ірина та її колега Яна Корнійчук приїхали до готелю в Бадені, де, за даними редакції, планували зустріч учасників «Партії миру»."
+      },
+      {
+        "claim": "Вимоги «Партії миру»: мирна угода, відмова від НАТО, припинення мобілізації",
+        "status": "confirmed",
+        "evidence": "Перелічені в матеріалі «Слідства.Інфо».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Поліція Нижньої Австрії не виявила ознак правопорушення; офіційних свідчень не взяли",
+        "status": "confirmed",
+        "evidence": "«не виявила на місці ознак правопорушення… правоохоронці не взяли у журналісток офіційних свідчень на місці події».",
+        "sourceUrl": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/",
+        "fix": ""
+      },
+      {
+        "claim": "Лист поліції від 7 грудня: слідів виламаних дверей не було, розслідування триває, його передано управлінню",
+        "status": "confirmed",
+        "evidence": "«не було виявлено ознак того, що двері були виламані або пошкоджені»; «розслідування було передано до Управління державної безпеки та боротьби з екстремізмом (LSE) Нижньої Австрії, і наразі розслідування інциденту триває». Точніше «не виявили», ніж «не було».",
+        "sourceUrl": "https://interfax.com.ua/news/general/1249620.html",
+        "fix": "…сказано, що ознак виламаних чи пошкоджених дверей поліцейські не виявили."
+      },
+      {
+        "claim": "Ігор Мосійчук «категорично» заперечує причетність і фізичне насильство",
+        "status": "confirmed",
+        "evidence": "«Категорично заперечую свою причетність до нападу… Жодних дій фізичного насильства стосовно зазначених осіб з мого боку не вчинялося».",
+        "sourceUrl": "https://interfax.com.ua/news/general/1249620.html",
+        "fix": ""
+      },
+      {
+        "claim": "Приватна зустріч друзів і авторів ютуб-каналу, а не з'їзд «Партії миру»",
+        "status": "wrong",
+        "evidence": "У джерелі: «приватною зустріччю друзів, журналістів, блогерів та спікерів YouTube-каналу “Маяк.Юей”». «Авторів» там немає. Пропущено й істотне: «“Партія миру” лише сприяла його організації».",
+        "sourceUrl": "https://interfax.com.ua/news/general/1249620.html",
+        "fix": "За його словами, у готелі друзі, журналісти, блогери та спікери ютуб-каналу «Маяк.Юей» приватно відзначали річницю каналу. «Партія миру», каже він, лише сприяла організації."
+      },
+      {
+        "claim": "«Репортери без кордонів» закликали розслідувати напад",
+        "status": "confirmed",
+        "evidence": "Допис RSF у X від 7.12.2026: «The authorities must launch an investigation to bring those…» (oEmbed показує текст із скороченням); повністю переказано в ІМІ.",
+        "sourceUrl": "https://x.com/RSF_inter/status/2129998624746852565",
+        "fix": ""
+      },
+      {
+        "claim": "Ми писали про напад у день події",
+        "status": "confirmed",
+        "evidence": "Новину ProMedia датовано 5.12.2026, 21:10 UTC.",
+        "sourceUrl": "https://news.promedia.report/article/slidstvo-info-zaiavliaie-pro-napad-na-zhurnalistok-pid-vidnem",
+        "fix": ""
+      },
+      {
+        "claim": "22 грудня агенція повідомила про службове розслідування щодо старшого дільничного",
+        "status": "confirmed",
+        "evidence": "Матеріал від 22.12.2026: «розпочали службове розслідування дій старшого дільничного офіцера».",
+        "sourceUrl": "https://www.slidstvo.info/news/sprava-pro-znyklyy-riukzak-natspolitsiia-rozpochala-vnutrishnie-rozsliduvannia-shchodo-dilnychnoho-pislia-rozsliduvannia-slidstva-info/",
+        "fix": ""
+      },
+      {
+        "claim": "Редакція підозрює, що дільничний міг привласнити частину грошей із рюкзака",
+        "status": "confirmed",
+        "evidence": "«Детектор медіа»: «підозрює старшого дільничного офіцера… в привласненні частини грошей з рюкзака журналіста, який той залишив неподалік Житнього ринку». Атрибуція й модальність у новині коректні.",
+        "sourceUrl": "https://detector.media/infospace/article/254911/2026-12-22-politsiya-rozpochala-sluzhbove-rozsliduvannya-shchodo-dilnychnogo-pislya-materialu-slidstvainfo-pro-znyknennya-groshey-z-ryukzaka-zhurnalista/",
+        "fix": ""
+      },
+      {
+        "claim": "Дільничний казав, що рюкзак обікрали безхатьки",
+        "status": "confirmed",
+        "evidence": "Першоджерело — «Слідство.Інфо»: «залишений поблизу кав'ярні рюкзак знайшли безхатьки, витягнули гроші та мультитул».",
+        "sourceUrl": "https://www.slidstvo.info/news/politseyskyy-ymovirno-pryvlasnyv-hroshi-zhurnalista-slidstva-info-a-kradizhku-povisyv-na-bezkhatka/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "які хапали журналісток за руки, штовхали й закривали камеру",
+        "likelySource": "https://www.slidstvo.info/news/slidstvo-info-vstanovylo-khto-napav-na-zhurnalistok-v-avstrii-materialy-peredaly-ofitsiynym-orhanam/ («хапали за руки, штовхали, намагалися вибити телефон і закривали камеру»)",
+        "kind": "close_paraphrase",
+        "fix": "Агенція каже, що ідентифікувала й інших учасників зустрічі, які, за її даними, заважали журналісткам працювати, зокрема хапали їх за руки."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "«Слідство.Інфо» має ще одну справу, у якій постраждалим називає свого журналіста, — у Києві.",
+        "problem": "Важке речення: не ясно, що сталося, і чому про це йдеться.",
+        "fix": "Ще одна справа стосується Києва: за словами редакції, з рюкзака її журналіста зникли гроші."
+      },
+      {
+        "fragment": "встановило нападника на свою журналістку",
+        "problem": "Незграбне сполучення: встановлюють особу, а не нападника.",
+        "fix": "«Слідство.Інфо» заявило, що з'ясувало, хто напав на його журналістку в Австрії"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Звинувачення без вироку — з атрибуцією",
+        "fragment": "Агенція ідентифікувала й інших учасників зустрічі, які хапали журналісток за руки, штовхали й закривали камеру.",
+        "fix": "Агенція каже, що ідентифікувала й інших учасників зустрічі, які, за її даними, заважали журналісткам працювати, зокрема хапали їх за руки."
+      },
+      {
+        "rule": "Твердження не сильніше, ніж у джерелі",
+        "fragment": "приїхали до готелю в Бадені на зустріч «Партії миру»",
+        "fix": "Пані Ірина та її колега Яна Корнійчук приїхали до готелю в Бадені, де, за даними редакції, планували зустріч учасників «Партії миру»."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "ексдепутата Ігоря Мосійчука",
+        "fix": "Пояснити його зв'язок із рухом: за словами «Слідства.Інфо», він каже, що головний у «Партії миру» (https://www.slidstvo.info/articles/prymyrennia-ukraintsiv-z-ukraintsiamy-ihor-mosiychuk-vadym-novynskyy-i-partiia-myru/). Без цього незрозуміло, чому важливе «оточення Мосійчука»."
+      },
+      {
+        "rule": "Посилання на перше джерело",
+        "fragment": "[закликала](https://imi.org.ua/…)",
+        "fix": "Послатися на допис самої RSF: https://x.com/RSF_inter/status/2129998624746852565"
+      },
+      {
+        "rule": "Посилання на перше джерело",
+        "fragment": "Сам дільничний, пише «Детектор медіа», казав, що рюкзак обікрали безхатьки.",
+        "fix": "Версію дільничного приписати «Слідству.Інфо» з посиланням https://www.slidstvo.info/news/politseyskyy-ymovirno-pryvlasnyv-hroshi-zhurnalista-slidstva-info-a-kradizhku-povisyv-na-bezkhatka/. «Детектор медіа», на який указав редактор, можна лишити в переліку джерел."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати до заперечення Мосійчука: «Слідство.Інфо» опублікувало відео, на якому, за словами редакції, він хапає Ірину Кравчук за руку.",
+        "why": "Читач побачить обидві версії. Подавати лише з атрибуцією; редакція пише: «опублікувала відео, на якому колишній нардеп Ігор Мосійчук хапає Ірину Кравчук за руку»."
+      },
+      {
+        "suggestion": "Перед випуском перевірити посилання на досьє Ірини Кравчук і Яни Корнійчук.",
+        "why": "На час перевірки обидві сторінки people.promedia.report віддають 404; файли досьє є в репозиторії, тож їх треба опублікувати не пізніше за новину."
+      }
+    ],
+    "headlineOptions": [
+      "«Слідство.Інфо» заявило, що з'ясувало, хто напав на його журналістку в Австрії",
+      "Напад на журналістку під Віднем: «Слідство.Інфо» каже, що встановило особу нападника",
+      "«Слідство.Інфо» передало посольству ім'я ймовірного нападника на журналістку в Австрії"
+    ],
+    "illustration": []
+  }
+}

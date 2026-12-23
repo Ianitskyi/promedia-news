@@ -1,0 +1,53 @@
+{
+ "slug": "yanina-sokolova",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Яніна Соколова",
+  "en": "Yanina Sokolova"
+ },
+ "sort": {
+  "uk": "Соколова Яніна",
+  "en": "Sokolova Yanina"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка, телеведуча",
+  "en": "journalist, TV presenter"
+ },
+ "summary": {
+  "uk": "Авторка YouTube-проєкту «Вечір з Яніною Соколовою» про фейки російської пропаганди.",
+  "en": "Author of a YouTube show debunking Russian propaganda."
+ },
+ "bio": {
+  "uk": "Яніна Соколова — українська журналістка й телеведуча. Починала в запорізькій пресі, з 2009 року працювала на «5 каналі», де вела програми «Кіно з Яніною Соколовою» та «Рандеву».\n\nУ жовтні 2018 року створила YouTube-проєкт «Вечір з Яніною Соколовою», який розвінчував фейки російської пропаганди. 22 грудня 2026 року закрила свій телеграм-канал із приблизно 30 тисячами підписників через безпекові ризики платформи."
+ },
+ "facts": [
+  [
+   "Проєкт",
+   "«Вечір з Яніною Соколовою»"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Соколова"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Парламент.UA: досьє",
+   "url": "https://parlament.ua/dossier/sokolova-yanina/"
+  },
+  {
+   "title": "Детектор медіа: Яніна Соколова закрила телеграм-канал",
+   "url": "https://detector.media/infospace/article/254907/2026-12-22-zhurnalistka-yanina-sokolova-zakryla-sviy-telegram-kanal/"
+  }
+ ],
+ "updated": "2026-12-23",
+ "nameEvidence": {
+  "url": "https://detector.media/infospace/article/254907/2026-12-22-zhurnalistka-yanina-sokolova-zakryla-sviy-telegram-kanal/",
+  "quote": "Журналістка Яніна Соколова закрила свій телеграм-канал"
+ }
+}

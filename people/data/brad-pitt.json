@@ -1,0 +1,66 @@
+{
+ "slug": "brad-pitt",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Бред Пітт",
+  "en": "Brad Pitt"
+ },
+ "sort": {
+  "uk": "Пітт Бред",
+  "en": "Pitt Brad"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський актор і кінопродюсер",
+  "en": "American actor and film producer"
+ },
+ "summary": {
+  "uk": "Американський актор і продюсер, лауреат «Оскара» за роль Кліффа Бута.",
+  "en": "American actor and producer who won an Oscar for playing Cliff Booth."
+ },
+ "bio": {
+  "uk": "Бред Пітт — американський актор і кінопродюсер. 2020 року отримав «Оскар» за найкращу чоловічу роль другого плану у фільмі Once Upon a Time in Hollywood, де зіграв каскадера Кліффа Бута. 2026 року повернувся до цієї ролі у фільмі Netflix The Further Mis-Adventures of Cliff Booth.",
+  "en": "Brad Pitt is an American actor and film producer. In 2020 he won the Oscar for best supporting actor for playing stuntman Cliff Booth in Once Upon a Time in Hollywood. In 2026 he returned to the role in the Netflix film The Further Mis-Adventures of Cliff Booth."
+ },
+ "facts": [
+  [
+   "Країна",
+   "США"
+  ],
+  [
+   "Сфера",
+   "кіно"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Пітт"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://media.netflix.com/en/only-on-netflix/82054606",
+  "quote": "Brad Pitt returns to his Academy Award-winning role as Cliff Booth"
+ },
+ "sources": [
+  {
+   "title": "Netflix: The Further Mis-Adventures of Cliff Booth",
+   "url": "https://media.netflix.com/en/only-on-netflix/82054606"
+  },
+  {
+   "title": "The Hollywood Reporter: How Once Upon a Time in Hollywood fared at the 2020 Oscars",
+   "url": "https://www.hollywoodreporter.com/news/oscars-2020-how-once-a-time-hollywood-fared-1277346"
+  },
+  {
+   "title": "Fox 9: Brad Pitt wins first acting Oscar",
+   "url": "https://www.fox9.com/news/brad-pitt-wins-first-acting-oscar-at-the-92nd-academy-awards"
+  },
+  {
+   "title": "Фінчер дозволив ШІ рухати губами акторів у новому фільмі на Netflix",
+   "url": "https://news.promedia.report/article/fincher-dozvolyv-shi-rukhaty-hubamy-aktoriv-u-filmi-netflix"
+  }
+ ],
+ "updated": "2026-12-23"
+}

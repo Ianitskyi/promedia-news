@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261222c1";
+const ASSET_V = "20261222c6";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2395,7 +2395,7 @@ function articleEditions(article, lang) {
 
 // Коментарі читачів (П3). Сторінка лишається однаковою для всіх і кешується;
 // стан входу й коментарі підвантажує /js/promedia-comments.js із некешованих /api/reader, /api/comments.
-const COMMENTS_TITLE = { uk: "Коментарі", en: "Comments", crh: "Comments", de: "Kommentare", pl: "Komentarze", fr: "Commentaires", ja: "コメント" };
+const COMMENTS_TITLE = { uk: "Коментарі", en: "Comments", crh: "Yorumlar", de: "Kommentare", pl: "Komentarze", fr: "Commentaires", ja: "コメント" };
 function commentsSection(article, lang) {
   return `<section class="article-comments" id="comments" data-article="${escapeHtml(article.slug)}" data-lang="${escapeHtml(lang)}" aria-labelledby="comments-title">
     <h2 id="comments-title">${escapeHtml(pick(COMMENTS_TITLE, lang))}</h2>
@@ -2574,7 +2574,7 @@ export function renderNewsletterPage({ baseUrl }) {
 }
 
 // Правила спільноти (/rules/), затверджені 15.12.2026. Лише українською.
-export const RULES_UPDATED = "15 грудня 2026 року";
+export const RULES_UPDATED = "22 грудня 2026 року";
 export function renderRulesPage({ baseUrl }) {
   const bodyHtml = `
 <main class="wrap article-page rules-page">
@@ -2582,9 +2582,10 @@ export function renderRulesPage({ baseUrl }) {
   <h1>Правила обговорень на ПроМедіа</h1>
   <div class="article-body">
     <p>Коментарі на сайті новин ПроМедіа — місце, де читачі доповнюють новини власним досвідом, виправляють неточності й ставлять запитання. Ми хочемо, щоб тут було корисно і безпечно для всіх, тому домовляємося про кілька правил.</p>
+    <p><strong>Коментарі щойно запрацювали, тож ці правила ще можуть змінюватися.</strong> Актуальна версія завжди на цій сторінці, дата останньої зміни — внизу.</p>
     <h2>Хто може коментувати</h2>
     <ul>
-      <li>Коментувати можуть читачі з акаунтом ПроМедіа. Увійти можна за посиланням на пошту або через Google.</li>
+      <li>Коментувати можуть читачі з акаунтом ПроМедіа. Увійти можна за посиланням на пошту, а згодом і через Google чи Facebook.</li>
       <li>Біля коментаря видно лише ваше публічне ім'я і ранг. Електронну пошту ми не показуємо.</li>
       <li>Публічне ім'я має бути вашим або чесним псевдонімом. Не можна видавати себе за іншу людину, редакцію, ПроМедіа чи модератора.</li>
     </ul>
@@ -2636,7 +2637,7 @@ export function renderRulesPage({ baseUrl }) {
     <p>Коментарі модерують автори новин ПроМедіа і адміністратори сайту. Ми керуємося цими правилами і редакційними стандартами ПроМедіа. Ми не модеруємо за поглядами: відхиляємо коментар лише тоді, коли він порушує одне з правил вище.</p>
     <h2>Куди писати</h2>
     <p>Оскарження рішень модератора, повідомлення про помилки в новинах, право на відповідь і питання щодо персональних даних — <a href="mailto:info@promedia.report">info@promedia.report</a>. Як ми обробляємо дані акаунта й коментарів, пояснює <a href="https://promedia.report/privacy-policy/">Політика конфіденційності</a>.</p>
-    <p><em>Ці правила можуть змінюватися. Остання зміна: ${RULES_UPDATED}.</em></p>
+    <p><em>Остання зміна правил: ${RULES_UPDATED}.</em></p>
   </div>
 </main>`;
   return pageShell({ title: "Правила обговорень — ПроМедіа", description: "Як працюють коментарі на сайті новин ПроМедіа: що вітаємо, що видаляємо, як працюють перевірка, монети і скарги.", url: `${baseUrl}/rules/`, lang: "uk", bodyHtml });

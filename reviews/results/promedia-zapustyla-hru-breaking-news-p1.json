@@ -1,0 +1,218 @@
+{
+  "slug": "promedia-zapustyla-hru-breaking-news",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-22T20:25:19.491Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Фактичних помилок у новині й досьє не знайдено, плагіату немає, стиль чистий. Вердикт major_fixes зумовлений лише правилом про обов’язковий контекст: не пояснено, що ProMedia — українська організація і чим вона займається. Це виправляє одне уточнення в першому абзаці. Також варто назвати Джона Кеннеді повністю в анонсі, додати країну в заголовки перекладів і послатися на текст самого AP. Сторінки loc.gov і npr.org напряму не відкрилися: шпальту звірено за зображенням у грі та OCR, NPR — за передруком NHPR.",
+    "factCheck": [
+      {
+        "claim": "Гра безкоштовна, браузерна, працює на breaking.promedia.report з телефона чи комп’ютера, без реєстрації",
+        "status": "confirmed",
+        "evidence": "Сайт відкривається (HTTP 200); його код збігається зі збереженим. У коді немає входу, реєстрації чи оплати, є окрема розкладка для екранів до 820 px. На реальному телефоні не перевіряв.",
+        "sourceUrl": "https://breaking.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Гра українською, а шпальти — англійською",
+        "status": "confirmed",
+        "evidence": "Інтерфейс у index.html та game.js українською (назви рівнів англійські); переглянуті скани англомовні.",
+        "sourceUrl": "https://breaking.promedia.report",
+        "fix": ""
+      },
+      {
+        "claim": "Шість рівнів відкриваються по черзі: скло, пазл, мозаїка, шредер, ножиці, клаптики",
+        "status": "confirmed",
+        "evidence": "MODES у game.js: glass, puzzle, mosaic, shred, scissors, paper саме в такому порядку; рівень відкрито, якщо i <= passed.",
+        "sourceUrl": "https://breaking.promedia.report/game.js",
+        "fix": ""
+      },
+      {
+        "claim": "Назви Puzzling, Scattered, Shredded, Cutting, Torn News",
+        "status": "confirmed",
+        "evidence": "Поле title у MODES збігається повністю.",
+        "sourceUrl": "https://breaking.promedia.report/game.js",
+        "fix": ""
+      },
+      {
+        "claim": "Приблизно 12, 30, 60 або 120 деталей; три підказки на гру",
+        "status": "confirmed",
+        "evidence": "LEVELS = [12, 30, 60, 120]; HINTS = 3, лічильник скидається на початку кожної гри. «Приблизно» доречне: сітка округлює кількість.",
+        "sourceUrl": "https://breaking.promedia.report/game.js",
+        "fix": ""
+      },
+      {
+        "claim": "14 справжніх шпальт американських газет 1906–1963 років: The Evening World, New-York Tribune, The Evening Star / The Sunday Star",
+        "status": "confirmed",
+        "evidence": "У covers.js 14 записів, від 18.04.1906 до 22.11.1963, саме ці назви. Усі 14 зображень завантажуються. На них верхня частина перших шпальт, а не вся сторінка.",
+        "sourceUrl": "https://breaking.promedia.report/covers.js",
+        "fix": ""
+      },
+      {
+        "claim": "Теми: початок обох світових воєн, перший супутник, поділ Берліна, убивство Джона Кеннеді",
+        "status": "confirmed",
+        "evidence": "Записи war1914, war1939, sputnik, berlin, kennedy.",
+        "sourceUrl": "https://breaking.promedia.report/covers.js",
+        "fix": ""
+      },
+      {
+        "claim": "Скани — з Chronicling America Бібліотеки Конгресу США",
+        "status": "confirmed",
+        "evidence": "У covers.js вказано це джерело та ідентифікатори LCCN, з яких гра будує посилання. Сайт loc.gov заблокував пряме відкриття сторінок номера, тож самі сторінки переглянути не вдалося.",
+        "sourceUrl": "https://www.loc.gov/collections/chronicling-america/",
+        "fix": ""
+      },
+      {
+        "claim": "Після складання гравець бачить коротку історію номера й посилання на оригінал",
+        "status": "confirmed",
+        "evidence": "Функція win() показує назву, дату, факт і посилання «Оригінал у Бібліотеці Конгресу»; це видно і на знімку екрана.",
+        "sourceUrl": "https://breaking.promedia.report/game.js",
+        "fix": ""
+      },
+      {
+        "claim": "The Evening World за 15 квітня 1912 року писала, що пасажирів «Титаніка» зняли, а корабель тоне і його буксирують",
+        "status": "confirmed",
+        "evidence": "На зображенні шпальти: «Liners take off passengers; Titanic is reported sinking», «Disabled ship under tow after hitting big iceberg». Розпізнаний текст збігається. Звірено за зображенням у грі та OCR; сторінка loc.gov не відкрилася.",
+        "sourceUrl": "https://www.loc.gov/item/sn83030193/1912-04-15/ed-1/",
+        "fix": ""
+      },
+      {
+        "claim": "Насправді «Титанік» затонув ще вночі",
+        "status": "confirmed",
+        "evidence": "Royal Museums Greenwich: зіткнення 14 квітня о 23:40, «15 April 1912 - 02.20: Titanic foundered».",
+        "sourceUrl": "https://www.rmg.co.uk/stories/maritime-history/rms-titanic-facts",
+        "fix": ""
+      },
+      {
+        "claim": "1945 року Едвард Кеннеді порушив ембарго військових і першим із журналістів союзників повідомив про капітуляцію Німеччини",
+        "status": "confirmed",
+        "evidence": "Текст AP у Bangor Daily News: повідомив «a full day ahead of the competition»; заголовок RTÉ: «First journalist to report Germany’s WWII surrender». Формулювання «із журналістів союзників» коректне: раніше про капітуляцію оголосило німецьке радіо.",
+        "sourceUrl": "https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/",
+        "fix": ""
+      },
+      {
+        "claim": "AP звільнило Кеннеді, а 2012 року вибачилося",
+        "status": "confirmed",
+        "evidence": "NPR (текст прочитано в передруку NHPR): AP «is apologizing for the way it condemned and then fired one of its correspondents»; «Kennedy was fired».",
+        "sourceUrl": "https://www.npr.org/sections/thetwo-way/2012/05/04/152009170/ap-apologizes-for-wwii-era-firing-of-reporter",
+        "fix": ""
+      },
+      {
+        "claim": "Власна картинка залишається на пристрої гравця",
+        "status": "confirmed",
+        "evidence": "Файл відкривається через URL.createObjectURL; у game.js немає запитів, які надсилали б його на сервер.",
+        "sourceUrl": "https://breaking.promedia.report/game.js",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: 7 травня 1945 року був серед 17 журналістів у Реймсі; військові зобов’язали тримати новину в таємниці",
+        "status": "confirmed",
+        "evidence": "AP: «Kennedy was one of 17 reporters taken to witness the ceremony»; RTÉ також називає 17; NPR: «swore the journalists to secrecy».",
+        "sourceUrl": "https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: передав повідомлення без дозволу цензури після оголошення німецького радіо",
+        "status": "confirmed",
+        "evidence": "AP: оголошення з Фленсбурга о 14:03, повідомлення Кеннеді вийшло о 15:37 за французьким часом.",
+        "sourceUrl": "https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: союзники вислали його з Франції, агентство засудило вчинок і звільнило",
+        "status": "confirmed",
+        "evidence": "NPR: «expelled from France by Allied forces. The AP condemned his actions. And Kennedy was fired».",
+        "sourceUrl": "https://www.npr.org/sections/thetwo-way/2012/05/04/152009170/ap-apologizes-for-wwii-era-firing-of-reporter",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: працював у Santa Barbara News-Press і був видавцем Monterey Peninsula Herald",
+        "status": "confirmed",
+        "evidence": "AP: спершу managing editor, потім publisher.",
+        "sourceUrl": "https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: помер 1963 року; 2012 року AP публічно вибачилося",
+        "status": "confirmed",
+        "evidence": "AP: загинув у дорожній пригоді 1963 року, у 58 років; вибачення виголосив керівник AP Том Керлі.",
+        "sourceUrl": "https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє, nameEvidence: цитата з NPR з повним ім’ям",
+        "status": "confirmed",
+        "evidence": "Цитата дослівно є в тексті NPR (звірено за передруком NHPR, бо npr.org віддав відмову в доступі).",
+        "sourceUrl": "https://www.npr.org/sections/thetwo-way/2012/05/04/152009170/ap-apologizes-for-wwii-era-firing-of-reporter",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "від землетрусу в Сан-Франциско до вбивства Кеннеді",
+        "problem": "У новині двоє Кеннеді, а в тегах стоїть саме Едвард Кеннеді. В анонсі без імені читач може їх сплутати.",
+        "fix": "від землетрусу в Сан-Франциско до вбивства президента США Джона Кеннеді"
+      },
+      {
+        "fragment": "порушив ембарго військових",
+        "problem": "Необов’язково: не кожен читач знає, що таке ембарго в журналістиці.",
+        "fix": "порушив ембарго військових — заборону оприлюднювати новину до дозволу"
+      },
+      {
+        "fragment": "працював редактором газети Santa Barbara News-Press",
+        "problem": "Досьє: українська версія менш точна за англійську й джерело (managing editor).",
+        "fix": "працював керівним редактором (managing editor) газети Santa Barbara News-Press"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов’язковий",
+        "fragment": "Громадська організація «ПроМедіа» (ProMedia) запустила Breaking News",
+        "fix": "Не сказано, що це українська організація і чим вона займається. Додати одне уточнення, наприклад: «Українська громадська організація «ПроМедіа» (ProMedia), яка допомагає медіа та громадським організаціям розвиватися, запустила…». Опис узяти з about.promedia.report або promedia.report. Там само чи в кінці одним реченням сказати, навіщо гра медійникам і читачам; це має підтвердити команда, не вигадувати."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "ProMedia запустила гру Breaking News з історичними шпальтами",
+        "fix": "Для іншомовних версій додати країну, наприклад: «Ukrainian NGO ProMedia launches Breaking News, a game built on historic front pages». Те саме в SEO-заголовках і метаописах. Український заголовок можна не змінювати."
+      },
+      {
+        "rule": "Людей називаємо ім’ям і прізвищем, при першій згадці з найвищою посадою",
+        "fragment": "убивство **Джона Кеннеді**",
+        "fix": "убивство президента США **Джона Кеннеді**; в анонсі теж назвати ім’я."
+      },
+      {
+        "rule": "Посилання на перше джерело",
+        "fragment": "а 2012 року [вибачилося]",
+        "fix": "NPR переказує повідомлення самого AP. Краще посилатися на текст AP: https://www.bangordailynews.com/2012/05/04/news/ap-apologizes-for-firing-reporter-over-wwii-scoop/ . Він також підтверджує, що Кеннеді випередив конкурентів на добу, чого в NPR прямо немає."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Уточнити, що у грі верхня частина перших шпальт, наприклад: «У грі 14 справжніх перших шпальт (їхня верхня частина)».",
+        "why": "Зображення обрізані: для номерів 07.05.1945 і 22.11.1963 це лише назва газети й головні заголовки. Уточнення бажане, не обов’язкове."
+      },
+      {
+        "suggestion": "Додати, коли гра запрацювала.",
+        "why": "З першого абзацу зрозуміло, що і де, але не коли. Точну дату має дати команда."
+      }
+    ],
+    "headlineOptions": [
+      "ProMedia запустила гру Breaking News з історичними шпальтами",
+      "Складіть першу шпальту: ProMedia запустила гру Breaking News",
+      "Від «Титаніка» до супутника: ProMedia запустила гру з розбитими шпальтами"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку й обидва знімки екрана візуально перевірено за файлами в репозиторії: зміст відповідає підписам, на лічильнику першого знімка «0 з 12», на другому золоті шви й історія номера. Погодження редактором саме цих трьох файлів у наданих матеріалах не видно, його треба підтвердити.",
+        "whereInText": "Обкладинка, після абзацу про рівні та після абзацу про «Титанік»",
+        "sourceHint": "Власні зображення ProMedia; скан — Бібліотека Конгресу США. Номер 1912 року старший за 95 років, тобто в суспільному надбанні за правилами loc.gov."
+      }
+    ]
+  }
+}

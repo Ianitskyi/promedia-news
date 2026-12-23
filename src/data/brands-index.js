@@ -7008,6 +7008,27 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sarastus",
+    "tag": "Sarastus",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Фінляндія",
+    "name": {
+      "uk": "Sarastus",
+      "en": "Sarastus"
+    },
+    "type": {
+      "uk": "фінське онлайн-видання, яке Yle називає ультраправим",
+      "en": "Finnish online publication described by Yle as far-right"
+    },
+    "summary": {
+      "uk": "Фінське онлайн-видання, засноване 2012 року. Yle називає його ультраправим, а саме воно — національним, європейським і радикальним.",
+      "en": "Finnish online publication founded in 2012. Yle describes it as far-right; it calls itself national, European and radical."
+    },
+    "logo": "https://brands.promedia.report/logos/sarastus.png"
+  },
+  {
     "slug": "semafor",
     "tag": "Semafor",
     "aliases": [],
@@ -7940,6 +7961,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "the-salt-lake-tribune",
+    "tag": "The Salt Lake Tribune",
+    "aliases": [
+      "Salt Lake Tribune"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "США",
+    "name": {
+      "uk": "The Salt Lake Tribune",
+      "en": "The Salt Lake Tribune"
+    },
+    "type": {
+      "uk": "американська неприбуткова газета",
+      "en": "US nonprofit newspaper"
+    },
+    "summary": {
+      "uk": "Газета зі штату Юта, яка 2019 року стала неприбутковою, а 2026 року зняла пейвол.",
+      "en": "Utah newspaper that became a nonprofit in 2019 and dropped its paywall in 2026."
+    }
+  },
+  {
     "slug": "the-telegraph",
     "tag": "The Telegraph",
     "aliases": [
@@ -8654,6 +8697,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Німецький діловий тижневик із Дюссельдорфа, що веде історію з 1926 року; належить Handelsblatt Media Group.",
       "en": "German business weekly from Düsseldorf, tracing its history to 1926; owned by Handelsblatt Media Group."
+    }
+  },
+  {
+    "slug": "x",
+    "tag": "X (Twitter)",
+    "aliases": [
+      "Twitter"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "X (Twitter)",
+      "en": "X (Twitter)"
+    },
+    "type": {
+      "uk": "американська соціальна мережа",
+      "en": "US social network"
+    },
+    "summary": {
+      "uk": "Соціальна мережа, відома раніше як Twitter. Ілон Маск купив її 2022 року; тепер вона належить до групи SpaceX.",
+      "en": "Social network formerly known as Twitter. Elon Musk bought it in 2022; it is now part of the SpaceX group."
     }
   },
   {

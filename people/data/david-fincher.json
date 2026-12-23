@@ -1,0 +1,66 @@
+{
+ "slug": "david-fincher",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Девід Фінчер",
+  "en": "David Fincher"
+ },
+ "sort": {
+  "uk": "Фінчер Девід",
+  "en": "Fincher David"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "американський кінорежисер",
+  "en": "American film director"
+ },
+ "summary": {
+  "uk": "Американський режисер, зняв фільм Mank. Відкрито говорить про використання ШІ на постпродакшені.",
+  "en": "American director of Mank who speaks openly about using AI in post-production."
+ },
+ "bio": {
+  "uk": "Девід Фінчер — американський кінорежисер. Його фільм Mank отримав десять номінацій на «Оскар» 2021 року, зокрема за найкращу режисуру. 2026 року на Netflix вийшов його фільм The Further Mis-Adventures of Cliff Booth за сценарієм Квентіна Тарантіно. Режисер розповів, як використовував у ньому штучний інтелект.",
+  "en": "David Fincher is an American film director. His film Mank received ten nominations at the 2021 Oscars, including best director. His film The Further Mis-Adventures of Cliff Booth, from a screenplay by Quentin Tarantino, was released on Netflix in 2026. He has described how he used artificial intelligence on it."
+ },
+ "facts": [
+  [
+   "Країна",
+   "США"
+  ],
+  [
+   "Сфера",
+   "кіно"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Фінчер"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://media.netflix.com/en/only-on-netflix/82054606",
+  "quote": "Directed by David Fincher from a screenplay by Quentin Tarantino"
+ },
+ "sources": [
+  {
+   "title": "Netflix: The Further Mis-Adventures of Cliff Booth",
+   "url": "https://media.netflix.com/en/only-on-netflix/82054606"
+  },
+  {
+   "title": "ABC7: 2021 Oscars nominees",
+   "url": "https://abc7.com/post/oscars-2021-full-list-of-nominations/10414258/"
+  },
+  {
+   "title": "CineD: David Fincher Explains AI Use in Cliff Booth",
+   "url": "https://www.cined.com/david-fincher-explains-ai-use-in-cliff-booth-re-lipped-takes-and-a-future-where-only-the-master-is-shot/"
+  },
+  {
+   "title": "Фінчер дозволив ШІ рухати губами акторів у новому фільмі на Netflix",
+   "url": "https://news.promedia.report/article/fincher-dozvolyv-shi-rukhaty-hubamy-aktoriv-u-filmi-netflix"
+  }
+ ],
+ "updated": "2026-12-23"
+}
