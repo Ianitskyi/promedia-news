@@ -7961,6 +7961,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "the-salt-lake-tribune",
+    "tag": "The Salt Lake Tribune",
+    "aliases": [
+      "Salt Lake Tribune"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "США",
+    "name": {
+      "uk": "The Salt Lake Tribune",
+      "en": "The Salt Lake Tribune"
+    },
+    "type": {
+      "uk": "американська неприбуткова газета",
+      "en": "US nonprofit newspaper"
+    },
+    "summary": {
+      "uk": "Газета зі штату Юта, яка 2019 року стала неприбутковою, а 2026 року зняла пейвол.",
+      "en": "Utah newspaper that became a nonprofit in 2019 and dropped its paywall in 2026."
+    }
+  },
+  {
     "slug": "the-telegraph",
     "tag": "The Telegraph",
     "aliases": [

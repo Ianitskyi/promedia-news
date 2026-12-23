@@ -10627,6 +10627,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ciel-hunter",
+    "tag": "Сіл Гантер",
+    "aliases": [
+      "Ciel Hunter"
+    ],
+    "name": {
+      "uk": "Сіл Гантер",
+      "en": "Ciel Hunter"
+    },
+    "role": {
+      "uk": "директорка з розвитку газети The Salt Lake Tribune",
+      "en": "chief development officer of The Salt Lake Tribune"
+    },
+    "summary": {
+      "uk": "Американська медіаменеджерка, яка відповідає в The Salt Lake Tribune за залучення коштів.",
+      "en": "American media manager in charge of fundraising at The Salt Lake Tribune."
+    }
+  },
+  {
     "slug": "cilla-benko",
     "tag": "Сілла Бенкьо",
     "aliases": [],
