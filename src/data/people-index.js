@@ -8419,6 +8419,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alexander-andreyev",
+    "tag": "Олександр Андреєв",
+    "aliases": [
+      "Aleksandr Andreyev"
+    ],
+    "name": {
+      "uk": "Олександр Андреєв",
+      "en": "Alexander Andreyev"
+    },
+    "role": {
+      "uk": "російський журналіст із Чити",
+      "en": "Russian journalist from Chita"
+    },
+    "summary": {
+      "uk": "Російський журналіст із Чити, колишній позаштатний автор Радіо Свобода. У грудні 2026 року засуджений у Росії до 13 років колонії за звинуваченням у державній зраді.",
+      "en": "Russian journalist from Chita and former Radio Free Europe/Radio Liberty freelancer. Sentenced in Russia in December 2026 to 13 years in a penal colony on treason charges."
+    }
+  },
+  {
     "slug": "oleksandr-burmahin",
     "tag": "Олександр Бурмагін",
     "aliases": [],

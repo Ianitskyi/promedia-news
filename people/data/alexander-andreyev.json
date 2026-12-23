@@ -1,0 +1,54 @@
+{
+  "slug": "alexander-andreyev",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Олександр Андреєв",
+    "en": "Alexander Andreyev"
+  },
+  "sort": {
+    "uk": "Андреєв Олександр",
+    "en": "Andreyev Alexander"
+  },
+  "aliases": [
+    "Aleksandr Andreyev"
+  ],
+  "role": {
+    "uk": "російський журналіст із Чити",
+    "en": "Russian journalist from Chita"
+  },
+  "summary": {
+    "uk": "Російський журналіст із Чити, колишній позаштатний автор Радіо Свобода. У грудні 2026 року засуджений у Росії до 13 років колонії за звинуваченням у державній зраді.",
+    "en": "Russian journalist from Chita and former Radio Free Europe/Radio Liberty freelancer. Sentenced in Russia in December 2026 to 13 years in a penal colony on treason charges."
+  },
+  "bio": {
+    "uk": "Олександр Андреєв — російський журналіст із Чити. На початку 2010-х був позаштатним автором російської служби Радіо Свобода, останній його матеріал там вийшов 2014 року. Співпрацював також із виданнями «Каспаров.Ru» і «МБХ медіа».\n\nПро його затримання стало відомо у квітні 2026 року. ФСБ стверджує, що він передавав Службі безпеки України дані для кібератак. 16 грудня 2026 року суд у Читі засудив його до 13 років колонії суворого режиму.",
+    "en": "Alexander Andreyev is a Russian journalist from Chita. In the early 2010s he freelanced for the Russian Service of Radio Free Europe/Radio Liberty; his last contribution appeared in 2014. He also worked with Kasparov.ru and MBKh Media.\n\nHis detention became known in April 2026. Russia's FSB claims he passed data for cyberattacks to the Security Service of Ukraine. On 16 December 2026 a court in Chita sentenced him to 13 years in a strict-regime penal colony."
+  },
+  "facts": [
+    [
+      "Вирок",
+      "13 років колонії суворого режиму (16.12.2026)"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.themoscowtimes.com/2026/12/23/russian-court-jails-ex-radio-free-europe-journalist-for-13-years-in-ukraine-a812604",
+    "quote": "The Federal Security Service (FSB) said the man, Alexander Andreyev, passed information via Telegram"
+  },
+  "sources": [
+    {
+      "title": "The Moscow Times",
+      "url": "https://www.themoscowtimes.com/2026/12/23/russian-court-jails-ex-radio-free-europe-journalist-for-13-years-in-ukraine-a812604"
+    },
+    {
+      "title": "«Підтримка політв'язнів. Меморіал»",
+      "url": "https://memopzk.org/news/byvshego-zhurnalista-iz-chity-prigovorili-k-13-godam/"
+    },
+    {
+      "title": "RFE/RL",
+      "url": "https://www.rferl.org/a/russia-fsb-freelancer-rferl-detained-treason/33728421.html"
+    }
+  ],
+  "updated": "2026-12-23"
+}
