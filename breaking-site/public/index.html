@@ -83,10 +83,10 @@ body.play #cv{touch-action:none}
 .lev button:focus-visible{outline-offset:-3px}
 .chk{display:flex;align-items:center;gap:10px;min-height:44px;font-weight:600;cursor:pointer;font-size:15px}
 .chk input{width:22px;height:22px;accent-color:var(--ink);flex:none;margin:0}
-.act{padding:12px 20px 16px;border-top:1px solid var(--line);display:grid;gap:10px}
+.act{padding:16px 20px 14px;border-bottom:1px solid var(--line);display:grid}#go{font-size:22px;min-height:62px}
 @media(max-width:819px){
  #panel{left:0;right:0;bottom:0;top:auto;width:auto;height:46%;border-radius:16px 16px 0 0}#panel.off{transform:translateY(105%)}
- .scr{padding:12px 12px 2px}#panel .grp{margin-bottom:12px}#panel #picName{font-size:18px}.act{padding:8px 12px max(10px,env(safe-area-inset-bottom))}
+ .scr{padding:12px 12px 2px}#panel .grp{margin-bottom:12px}#panel #picName{font-size:18px}.act{padding:12px 12px 12px}#go{font-size:20px;min-height:56px}.scr{padding-bottom:max(10px,env(safe-area-inset-bottom))}
  .two{margin-top:8px}.two .sec{min-height:44px}
  .mods{display:flex;overflow-x:auto;margin:0 -12px;padding:3px 12px;scrollbar-width:none}.mods button{flex:none;width:98px}
  .gh{height:44px;padding:0 10px;gap:9px}.gh svg{width:25px;height:28px}#ttl{font-size:19px}.gh p{font-size:13px}body.play .gh p{display:none}
@@ -94,6 +94,7 @@ body.play #cv{touch-action:none}
 }
 </style>
 <section id="panel" aria-label="Налаштування гри">
+  <div class="act"><button class="big" id="go">Розбити</button></div>
   <div class="scr">
     <div class="grp"><h2 id="picName">Шпальта</h2><p class="hint" id="picNote" aria-live="polite">Завантажую…</p>
       <div class="two"><button class="sec" id="other">Інша шпальта</button><label class="sec up">Своя картинка<input type="file" id="file" accept="image/*"></label></div></div>
@@ -101,7 +102,6 @@ body.play #cv{touch-action:none}
     <div class="grp"><h2>Скільки деталей</h2><div class="lev" id="lev"></div>
       <label class="chk"><input type="checkbox" id="rot">Деталі ще й повернуті</label></div>
   </div>
-  <div class="act"><button class="big" id="go">Розбити</button></div>
 </section>
 
 <style>
