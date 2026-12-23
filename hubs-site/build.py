@@ -144,7 +144,7 @@ HUBS = {
             "crh": "Aletler — mediyalar içün hızmetler | ProMedia",
         },
         "description": {
-            "uk": "Сервіси ПроМедіа для редакцій, громадських організацій і журналістів, зокрема Proof — фактчекінг журналістських розслідувань.",
+            "uk": "Сервіси ПроМедіа для редакцій, громадських організацій і журналістів, зокрема Proof — фактчекінг журналістських розслідувань — і «Таємний Санта» для команд.",
             "en": "ProMedia services for newsrooms, NGOs and journalists, including Proof, a fact-checking service for investigations.",
             "crh": "ProMedianıñ redaktsiyalar, cemiyet teşkilâtları ve jurnalistler içün hızmetleri, şu cümleden Proof — tahqiqatlarnıñ faktçekingi.",
         },
@@ -173,6 +173,15 @@ HUBS = {
                             "en": project_page("servis-z-faktchekinhu-proof-na-zamovlennia-irrp", "en"),
                             "crh": project_page("servis-z-faktchekinhu-proof-na-zamovlennia-irrp", "crh"),
                         },
+                    },
+                    {
+                        "key": "santa",
+                        "name": {"uk": "Таємний Санта"},
+                        "text": {
+                            "uk": "Безкоштовний онлайн-сервіс для анонімного обміну подарунками на зимові свята. Підходить командам, які працюють дистанційно.",
+                        },
+                        "img": "https://santa.promedia.report/social/santa-share-v1.png",
+                        "url": {"uk": "https://santa.promedia.report/"},  # Санта — лише українською
                     },
                 ],
             },
@@ -239,6 +248,7 @@ HUBS = {
                             "crh": "https://news.promedia.report/crh/article/vid-novyn-do-pravdy-mediini-sela",
                         },
                     },
+                    # Санта — інструмент; в «Іграх» лишається до кінця зимових свят, потім прибрати (Андрій Яніцький, 23.12.2026).
                     {
                         "key": "santa",
                         "name": {"uk": "Таємний Санта"},

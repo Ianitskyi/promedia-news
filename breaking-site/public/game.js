@@ -127,9 +127,40 @@ let result = {};
 
 /* ---------- розбивання ---------- */
 const STAGE = { glass: 900, puzzle: 750, scissors: 0, paper: 750, mosaic: 800, shred: 1500 };
+/* ---------- виклик другові ----------
+   Усе вміщається в адресі після «#»: шпальта, рівень, кількість деталей, зерно розрізу, точка удару, обрізка, поворот, час, підказки, ім'я.
+   Те саме зерно дає ті самі деталі, тож сервер не потрібен. */
+const VER = 'v1', track = (n, o) => { try { window.ProMediaAnalytics?.track(n, o) } catch {} };
+let duel = null, blow = null; // duel — прийнятий виклик; blow — куди вдарили цього разу
+const nameOk = s => String(s || '').replace(/[^\p{L}\p{M}\s'’.-]/gu, '').replace(/\s+/g, ' ').trim().slice(0, 24);
+const pack = s => btoa(String.fromCharCode(...new TextEncoder().encode(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+const unpack = s => { try { return new TextDecoder().decode(Uint8Array.from(atob(s.replace(/-/g, '+').replace(/_/g, '/')), c => c.charCodeAt(0))) } catch { return '' } };
+function duelLink(name) {
+  const a = [VER, pic.id, mode, level, seed, blow ? blow.join('_') : 'x', pic.part ? 1 : 0, rotOn ? 1 : 0, Math.max(1, Math.floor(tEnd / 1000)), hints, pack(nameOk(name))];
+  return location.origin + location.pathname + '#' + a.join('~');
+}
+function readDuel() {
+  const a = location.hash.slice(1).split('~'); if (a[0] !== VER || a.length < 10) return null;
+  const c = COVERS.find(q => q.id === a[1]), m = MODES.find(q => q.id === a[2]), n = +a[3], sd = +a[4], sec = +a[8], hn = +a[9], b = a[5] === 'x' ? null : a[5].split('_').map(Number);
+  if (!c || !m || !LEVELS.includes(n) || !Number.isInteger(sd) || sd < 0 || sd > 1e9 || !Number.isInteger(sec) || sec < 1 || sec > 86400 || !(hn >= 0 && hn <= HINTS) || b && (b.length !== 2 || !b.every(v => v >= 0 && v <= 1000))) return null;
+  return { cover: c, mode: m.id, level: n, seed: sd, blow: b, part: a[6] === '1' ? 1.2 : 0, rot: a[7] === '1', sec, hints: hn, name: nameOk(unpack(a[10] || '')) };
+}
+async function startDuel(d) {
+  duel = d; mode = d.mode; level = d.level; rotOn = d.rot; d.cover.src = `covers/${d.cover.id}.jpg`; document.body.classList.add('duel');
+  $('dT').textContent = d.name ? `${d.name} кидає вам виклик` : 'Вам кинули виклик';
+  $('dP').textContent = `${d.cover.name}, рівень «${M().name}», ${d.level} ${plural(d.level, 'деталь', 'деталі', 'деталей')}. Складіть ту саму шпальту з тих самих деталей.`;
+  $('dS').textContent = mmss(d.sec * 1000); $('dH').textContent = d.hints ? `і ${d.hints} ${plural(d.hints, 'підказка', 'підказки', 'підказок')}` : 'без підказок';
+  await choose(d.cover, d.part); track('challenge_open', { game: 'breaking', level: mode });
+}
+function endDuel() { // повертаємося до власних рівнів
+  if (!duel) return; duel = null; document.body.classList.remove('duel'); history.replaceState(null, '', location.pathname);
+  mode = MODES[Math.min(passed, MODES.length - 1)].id; level = LEVELS.includes(+store.get('level')) ? +store.get('level') : 12; rotOn = store.get('rot') === '1';
+}
+
 function breakIt(hit) {
   if (phase !== 'setup' || !img) return;
-  seed = Math.random() * 1e9 | 0; makeCut(hit); ac();
+  if (duel) { seed = duel.seed; hit = duel.blow } else seed = Math.random() * 1e9 | 0;
+  blow = hit ? hit.map(Math.round) : null; makeCut(blow); ac();
   markSeen(); full(true); phase = 'break'; $('panel').classList.add('off'); goView(480); buildSprites(); result = {}; scatter(cut.pieces.map((_, i) => i));
   const depth = cut.cuts ? Math.max(...cut.cuts.map(c => c.d)) + 1 : 0, step = depth ? Math.min(420, 2600 / depth) : 0;
   stage = { t: now() + (calm ? 0 : 520), d: calm ? 0 : depth ? depth * step : STAGE[mode], step, said: -1, c: cut.hit || [W / 2, H / 2] };
@@ -262,7 +293,14 @@ function win() {
   const nx = MODES[i + 1]; $('wT').textContent = M().done + (first ? nx ? ` Відкрито рівень «${nx.name}»` : ' Усі рівні пройдено' : '');
   $('wS').textContent = `${n} ${plural(n, 'деталь', 'деталі', 'деталей')} за ${mmss(tEnd)}` + (hints ? `, ${hints} ${plural(hints, 'підказка', 'підказки', 'підказок')}` : ', без підказок');
   $('wF').hidden = !pic.fact; if (pic.fact) { $('wE').textContent = `${pic.name}, ${day(pic.date)}`; $('wP').textContent = ' ' + pic.fact + ' '; $('wL').href = `https://www.loc.gov/item/${pic.lccn}/${pic.date}/ed-1/` }
-  $('wA').textContent = nx ? `Далі: ${nx.name}` : 'Нова шпальта'; $('win').hidden = false; goView(700);
+  $('wA').textContent = nx ? `Далі: ${nx.name}` : 'Нова шпальта'; $('wN').textContent = 'Повторити рівень';
+  if (duel) {
+    const d = duel.sec - Math.floor(tEnd / 1000), by = mmss(Math.abs(d) * 1000), who = duel.name || 'суперник';
+    $('wT').textContent = d > 0 ? 'Виклик пройдено!' : d < 0 ? `Не вистачило ${by}` : 'Нічия!';
+    $('wS').textContent = `Ваш час ${mmss(tEnd)}` + (hints ? `, ${hints} ${plural(hints, 'підказка', 'підказки', 'підказок')}` : ', без підказок') + `. Час, який треба було побити (${who}): ${mmss(duel.sec * 1000)}` + (duel.hints ? `, ${duel.hints} ${plural(duel.hints, 'підказка', 'підказки', 'підказок')}.` : ', без підказок.');
+    $('wA').textContent = d > 0 ? 'Грати далі' : 'Ще раз'; $('wN').textContent = d > 0 ? 'Ще раз' : 'Грати далі'; track('challenge_finish', { game: 'breaking', result: d > 0 ? 'win' : d < 0 ? 'loss' : 'draw' });
+  }
+  $('wD').hidden = !pic.fact; $('duelForm').hidden = true; $('wRow').hidden = false; $('win').hidden = false; goView(700);
 }
 function toSetup() { phase = 'setup'; groups = []; sprites = []; stage = null; sel = drag = null; $('win').hidden = $('bar').hidden = $('stat').hidden = true; $('panel').classList.remove('off'); makeCut(); full(false) }
 
@@ -302,8 +340,8 @@ function nextCover() {
   const c = bag.pop(); c.src = `covers/${c.id}.jpg`; return choose(c);
 }
 function markSeen() { if (!pic || !pic.fact) return; let s = []; try { s = JSON.parse(store.get('seen') || '[]') } catch {} if (!s.includes(pic.id)) store.set('seen', JSON.stringify([...s, pic.id])) }
-async function choose(p) {
-  const part = p.fact && !small() ? 1.2 : 0; try { if (!p.cv || p.part !== part) { p.cv = toCanvas(await load(p.src), part); p.part = part } } catch { $('picNote').textContent = p.fact ? 'Не вдалося завантажити шпальту. Перевірте з’єднання і спробуйте ще раз.' : 'Не вдалося відкрити цю картинку. Спробуйте JPG, PNG або WebP.'; return }
+async function choose(p, crop) {
+  const part = crop ?? (p.fact && !small() ? 1.2 : 0); try { if (!p.cv || p.part !== part) { p.cv = toCanvas(await load(p.src), part); p.part = part } } catch { $('picNote').textContent = p.fact ? 'Не вдалося завантажити шпальту. Перевірте з’єднання і спробуйте ще раз.' : 'Не вдалося відкрити цю картинку. Спробуйте JPG, PNG або WebP.'; return }
   pic = p; img = p.cv; const m = 1000 / Math.max(img.width, img.height); W = img.width * m; H = img.height * m; $('picName').textContent = p.name; $('picNote').textContent = p.fact ? `${p.paper}, ${day(p.date)}` : 'Залишається на вашому пристрої.'; if (phase !== 'setup') toSetup(); makeCut(); thumbs(); marks(); goView(0);
 }
 async function own(f) {
@@ -312,7 +350,7 @@ async function own(f) {
 }
 function marks() {
   document.querySelectorAll('#mods button').forEach((b, i) => { const ok = open(i); b.setAttribute('aria-pressed', b.dataset.id === mode); b.classList.toggle('lock', !ok); b.classList.toggle('done', i < passed); b.disabled = !ok; b.setAttribute('aria-label', MODES[i].name + (ok ? i < passed ? ', пройдено' : '' : `, закрито: спершу пройдіть рівень «${MODES[i - 1].name}»`)) });
-  document.querySelectorAll('#lev button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === level)); $('go').textContent = M().verb;
+  document.querySelectorAll('#lev button').forEach(b => b.setAttribute('aria-pressed', +b.dataset.n === level)); $('go').textContent = duel ? 'Прийняти виклик' : M().verb;
   if ($('ttl').textContent !== M().title) { $('ttl').textContent = M().title; $('ttl').classList.remove('new'); void $('ttl').offsetWidth; $('ttl').classList.add('new') }
   $('modHint').textContent = mode === 'glass' ? 'Можна розбити й самому: торкніться там, куди вдарити.' : passed < MODES.length ? `Пройдіть рівень «${MODES[passed].name}», щоб відкрити ${passed + 1 < MODES.length ? 'наступний рівень' : 'фінал'}.` : 'Усі рівні відкрито.';
 }
@@ -336,12 +374,24 @@ $('bHint').onclick = () => { if (hints >= HINTS) return; const L = groups.filter
 $('bMix').onclick = () => { const L = groups.filter(g => !g.locked && g.ps.length === 1); result = {}; scatterKeep(L) };
 function scatterKeep(L) { scatter(L.map(g => g.ps[0])); L.forEach(g => { const q = result[g.ps[0]], r = g.r; const c = R90(r, ...cut.pieces[g.ps[0]].c), e = R90(q.r, ...cut.pieces[g.ps[0]].c); glide(g, () => { g.x = q.x + e[0] - c[0]; g.y = q.y + e[1] - c[1] }, 500) }); dirty = true }
 $('bSnd').setAttribute('aria-pressed', sound); $('bSnd').onclick = e => { sound = !sound; store.set('sound', sound ? 1 : 0); e.currentTarget.setAttribute('aria-pressed', sound); if (sound) sfx.snap() };
-$('bNew').onclick = () => { toSetup(); if (pic.fact) nextCover() }; $('wN').onclick = () => { marks(); toSetup(); nextCover() };
-$('wA').onclick = () => { const i = MODES.indexOf(M()); if (MODES[i + 1]) mode = MODES[i + 1].id; marks(); toSetup(); nextCover() };
+const fresh = () => { endDuel(); marks(); toSetup(); nextCover() }, retry = () => { marks(); toSetup() }; // retry: той самий виклик ще раз
+$('bNew').onclick = () => { if (duel) return retry(); toSetup(); if (pic.fact) nextCover() };
+$('wN').onclick = () => duel && $('wN').textContent === 'Ще раз' ? retry() : fresh();
+$('wA').onclick = () => { if (duel) return $('wA').textContent === 'Ще раз' ? retry() : fresh(); const i = MODES.indexOf(M()); if (MODES[i + 1]) mode = MODES[i + 1].id; fresh() };
+$('dN').onclick = fresh;
+$('wD').onclick = () => { $('wRow').hidden = true; $('wF').hidden = true; $('duelForm').hidden = false; $('nm').value = store.get('name') || ''; $('dMsg').textContent = 'Друг отримає ту саму шпальту, ті самі деталі й ваш час.'; goView(300) };
+$('dBack').onclick = () => { $('duelForm').hidden = true; $('wRow').hidden = false; $('wF').hidden = !pic.fact; goView(300) };
+$('duelForm').onsubmit = async e => {
+  e.preventDefault(); const n = nameOk($('nm').value), url = duelLink(n), text = `Breaking News: ${pic.name}, мій час ${mmss(tEnd)}. Складете швидше?`; store.set('name', n); track('challenge_create', { game: 'breaking', level: mode });
+  if (navigator.share && matchMedia('(pointer:coarse)').matches) { try { await navigator.share({ title: 'Breaking News', text, url }); $('dMsg').textContent = 'Виклик надіслано.'; return } catch (x) { if (x.name === 'AbortError') return } }
+  try { await navigator.clipboard.writeText(text + ' ' + url); $('dMsg').textContent = 'Скопійовано. Вставте повідомлення другові в будь-який месенджер.' }
+  catch { $('dMsg').textContent = 'Скопіюйте посилання: '; const i = document.createElement('input'); i.readOnly = true; i.value = url; i.setAttribute('aria-label', 'Посилання на виклик'); $('dMsg').append(i); i.select() }
+};
 
 new ResizeObserver(() => { if ($('game').clientWidth !== vw || $('game').clientHeight !== vh) resize() }).observe($('game'));
 // висота шапки сайту, щоб гра вміщалася на екран під нею
 const shellH = () => { const t = document.body.classList.contains('play') ? null : $('game').getBoundingClientRect().top + scrollY; if (t !== null) document.documentElement.style.setProperty('--sh', Math.min(t, 200) + 'px') };
-new MutationObserver(shellH).observe(document.body, { childList: true }); addEventListener('load', shellH); addEventListener('resize', shellH); setTimeout(shellH, 1500); shellH(); marks(); resize(); nextCover(); frame();
+new MutationObserver(shellH).observe(document.body, { childList: true }); addEventListener('load', shellH); addEventListener('resize', shellH); setTimeout(shellH, 1500); shellH(); { const d = readDuel(); marks(); resize(); d ? startDuel(d) : nextCover() } frame();
+addEventListener('hashchange', () => { if (readDuel()) location.reload() });
 window.__game = { get s() { return { phase, groups, cut, view, sprites } }, drop, breakIt };
 }

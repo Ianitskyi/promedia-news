@@ -95,6 +95,7 @@ body.play #cv{touch-action:none}
 </style>
 <section id="panel" aria-label="Налаштування гри">
   <div class="act"><button class="big" id="go">Розбити</button></div>
+  <div id="duel"><h2 id="dT"></h2><p id="dP"></p><div class="tm"><span>Час, який треба побити</span><b id="dS"></b><span id="dH"></span></div><button class="sec" id="dN">Грати без виклику</button></div>
   <div class="scr">
     <div class="grp"><h2 id="picName">Шпальта</h2><p class="hint" id="picNote" aria-live="polite">Завантажую…</p>
       <div class="two"><button class="sec" id="other">Інша шпальта</button><label class="sec up">Своя картинка<input type="file" id="file" accept="image/*"></label></div></div>
@@ -109,7 +110,11 @@ body.play #cv{touch-action:none}
 #bar button{border:0;background:none;border-radius:10px;min-height:46px;min-width:46px;padding:6px 12px;font-weight:700;font-size:14px;display:flex;align-items:center;justify-content:center;gap:7px;white-space:nowrap}
 #bar button:hover{background:#eceaf6}#bar [aria-pressed=true]{background:var(--ink);color:#fff}
 #bar button:disabled{opacity:.4;cursor:default;background:none}#bar svg{width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round;flex:none}
+@media(max-width:819px){body.duel #duel{padding:12px 14px}#panel #dT{font-size:20px;margin:0 0 4px}#duel p{font-size:14px;margin:0 0 8px}.tm{padding:8px 14px;margin-bottom:10px;grid-template-columns:1fr auto;align-items:center;column-gap:12px}.tm b{font-size:32px;grid-row:1/3;grid-column:2}}
 @media(max-width:940px){#bar span{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}}
+#duel{display:none}body.duel #duel{display:block;padding:18px 20px;overflow-y:auto}body.duel .scr{display:none}
+#panel #dT{font-size:24px;line-height:1.12;margin:0 0 8px}#duel p{margin:0 0 14px}.tm{background:var(--ink);color:#fff;border-radius:12px;padding:12px 16px;margin-bottom:14px;display:grid;line-height:1.25;font-size:15px}.tm b{font-size:44px;font-weight:800;line-height:1.1;color:var(--acc);font-variant-numeric:tabular-nums}#duel .sec{width:100%}
+#duelForm{display:grid;gap:8px;margin:0}#duelForm label{font-weight:700;font-size:15px}#duelForm input{font:inherit;font-size:16px;width:100%;min-height:48px;padding:8px 12px;border:1.5px solid var(--ink);border-radius:10px;background:#fff;color:var(--ink)}#dMsg{margin:0;font-size:14px;color:var(--soft)}
 #win{position:absolute;left:50%;bottom:14px;transform:translateX(-50%);background:var(--paper);border-radius:16px;padding:16px 20px;box-shadow:0 14px 44px #05043fb3;width:min(560px,calc(100% - 24px));display:grid;gap:12px;animation:up .5s cubic-bezier(.2,1.3,.4,1)}
 @keyframes up{from{transform:translate(-50%,120%)}}
 #win b{font-size:24px;font-weight:800;line-height:1.1;display:block}
@@ -123,13 +128,14 @@ body.play #cv{touch-action:none}
   <button id="bSnd" aria-pressed="true" title="Звук"><svg viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5ZM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg><span>Звук</span></button>
   <button id="bNew" title="Нова гра"><svg viewBox="0 0 24 24"><path d="M5 5l14 14M19 5 5 19"/></svg><span>Нова гра</span></button>
 </nav>
-<section id="win" role="status" hidden><div><b id="wT"></b><span id="wS"></span></div><p id="wF"><b id="wE"></b><span id="wP"></span><a id="wL">Оригінал у Бібліотеці Конгресу</a></p><div class="row"><button class="big" id="wA">Ще раз</button><button class="sec" id="wN">Повторити рівень</button></div></section>
+<section id="win" role="status" hidden><div><b id="wT"></b><span id="wS"></span></div><p id="wF"><b id="wE"></b><span id="wP"></span><a id="wL">Оригінал у Бібліотеці Конгресу</a></p><div class="row" id="wRow"><button class="big" id="wA">Ще раз</button><button class="sec" id="wD">Виклик другові</button><button class="sec" id="wN">Повторити рівень</button></div>
+  <form id="duelForm" hidden autocomplete="off"><label for="nm">Ваше ім’я, якщо хочете</label><input id="nm" maxlength="24" placeholder="Без імені"><div class="row"><button class="big">Надіслати</button><button class="sec" type="button" id="dBack">Назад</button></div><p id="dMsg" role="status"></p></form></section>
 <div id="drop" hidden>Відпустіть картинку тут</div>
 </main>
 <promedia-global-footer></promedia-global-footer>
-<script src="cuts.js"></script>
-<script src="covers.js"></script>
-<script src="game.js"></script>
+<script src="cuts.js?v=3"></script>
+<script src="covers.js?v=3"></script>
+<script src="game.js?v=3"></script>
 <script defer src="https://news.promedia.report/js/promedia-global-shell.js"></script>
 </body>
 </html>
