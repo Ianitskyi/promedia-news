@@ -1,0 +1,172 @@
+{
+  "slug": "do-3500-dolariv-zhurnalistkam-na-reportazh-chy-navchannia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T23:11:56.268Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Умови стипендії, сума, дедлайн і київський час правильні. До показу редакторові треба виправити три місця: неточну назву JAWS, опис обов'язків омбудсменки NPR, якого немає в указаних джерелах, і «до кінця лютого» замість «наприкінці лютого». Правки короткі, структуру міняти не треба. У досьє фактичних помилок не знайдено, є дрібне уточнення. Обкладинку за адресою з JSON матеріалу відкрито й переглянуто. Сторінки джерел прочитано через WebFetch, який здебільшого дає переказ і короткі цитати, а не повний текст.",
+    "factCheck": [
+      {
+        "claim": "Стипендія до 3500 доларів на репортаж або професійний розвиток",
+        "status": "confirmed",
+        "evidence": "Сторінка IWMF: гранти до $3,500 на репортажні проєкти або професійний розвиток.",
+        "sourceUrl": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+        "fix": ""
+      },
+      {
+        "claim": "Подаватися можуть журналістки й небінарні журналісти з будь-якої країни, штатні й фрилансери",
+        "status": "confirmed",
+        "evidence": "IWMF: «open to women and nonbinary journalists of all nationalities». Форма допускає і штатних, і фрилансерів. Україна охоплена, бо обмежень за країною не вказано.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Кошти — на репортаж, тренінг, воркшоп чи конференцію, реєстраційний внесок і дорогу; також ініціативи з різноманітності",
+        "status": "confirmed",
+        "evidence": "Усе це є в переліку підтримуваних видів діяльності у формі.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Основна професія — журналістика, щонайменше три роки досвіду без стажувань; заявка лише англійською, репортаж будь-якою мовою",
+        "status": "confirmed",
+        "evidence": "Форма: 3+ роки професійного досвіду без стажувань, заявки лише англійською, репортаж будь-якою мовою.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Дедлайн 11 січня 2027 року, 23:59 за східноамериканським часом; у Києві 06:59 12 січня",
+        "status": "confirmed",
+        "evidence": "Форма: Monday, January 11, 2027, 11:59 PM EST. EST = UTC−5, Київ узимку = UTC+2, різниця 7 годин.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Про результати фонд планує повідомити до кінця лютого",
+        "status": "doubtful",
+        "evidence": "У формі — «late February 2027», тобто наприкінці лютого, а не будь-коли до його кінця.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": "Про результати фонд планує повідомити наприкінці лютого."
+      },
+      {
+        "claim": "Запитання про доступність подання — на programs@iwmf.org",
+        "status": "confirmed",
+        "evidence": "Адресу вказано у формі саме для допомоги з доступністю.",
+        "sourceUrl": "https://iwmf.submittable.com/submit/085b4ed1-4452-4d91-a9a4-1da0c371a40d/2026-alicia-c-shepard-legacy-fellowship",
+        "fix": ""
+      },
+      {
+        "claim": "Алісія Шепард була омбудсменкою NPR з 2007 до 2011 року",
+        "status": "confirmed",
+        "evidence": "Однаково подають JAWS і Women's Media Center.",
+        "sourceUrl": "https://www.jaws.org/news/jaws-member-alicia-lisa-shepard-advocate-for-ethical-journalism-dies-at-69",
+        "fix": ""
+      },
+      {
+        "claim": "розглядала скарги слухачів і оцінювала, чи дотримується редакція стандартів",
+        "status": "unverifiable",
+        "evidence": "Ні JAWS, ні Women's Media Center, ні IWMF обов'язків не описують. У колонці на сайті NPR Алісія Шепард пише про публічну конструктивну критику NPR і про стандарти, але не про скарги. Current (https://current.org/2007/09/npr-names-shepard-new-ombudsman/) згадує роботу з дедалі більшою кількістю листів.",
+        "sourceUrl": "https://www.npr.org/sections/publiceditor/2011/06/01/136833153/adios-npr",
+        "fix": "З 2007 до 2011 року вона була омбудсменкою американського громадського радіо NPR — публічно оцінювала й критикувала роботу його редакції. (Додати посилання на прощальну колонку Алісії Шепард на сайті NPR: https://www.npr.org/sections/publiceditor/2011/06/01/136833153/adios-npr)"
+      },
+      {
+        "claim": "Працювала в IWMF старшою менеджеркою проєктів",
+        "status": "confirmed",
+        "evidence": "JAWS: «Former senior project manager for International Women’s Media Foundation».",
+        "sourceUrl": "https://www.jaws.org/news/jaws-member-alicia-lisa-shepard-advocate-for-ethical-journalism-dies-at-69",
+        "fix": ""
+      },
+      {
+        "claim": "американська Асоціація журналісток JAWS",
+        "status": "wrong",
+        "evidence": "JAWS розшифровується як Journalism & Women Symposium; слова «асоціація» в назві немає, велика літера подає вигадану офіційну назву.",
+        "sourceUrl": "https://www.jaws.org/",
+        "fix": "розповідає Journalism & Women Symposium (JAWS), американська спільнота журналісток"
+      },
+      {
+        "claim": "Померла 2023 року",
+        "status": "confirmed",
+        "evidence": "Women's Media Center: 1953–2023, померла 1 квітня 2023 року. JAWS дає 1 квітня без року.",
+        "sourceUrl": "https://womensmediacenter.com/profile/alicia-shepard",
+        "fix": "Додати Women's Media Center до рядка «За матеріалами»: рік є саме там."
+      },
+      {
+        "claim": "IWMF дає гранти й екстрену допомогу, проводить тренінги з безпеки та вручає премії",
+        "status": "confirmed",
+        "evidence": "Усі чотири напрями є на сторінці About. Поштова адреса — у США.",
+        "sourceUrl": "https://www.iwmf.org/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє alisiia-shepard: дата смерті, книжка про Вудворда й Бернстіна, три премії Національного пресклубу, медіаетика в Джорджтауні",
+        "status": "confirmed",
+        "evidence": "JAWS і Women's Media Center; Джорджтаун є лише в JAWS (2007–2010).",
+        "sourceUrl": "https://www.jaws.org/news/jaws-member-alicia-lisa-shepard-advocate-for-ethical-journalism-dies-at-69",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє alisiia-shepard: «стипендію для журналісток» / «a fellowship for women journalists»",
+        "status": "doubtful",
+        "evidence": "IWMF: стипендія для жінок і небінарних журналістів.",
+        "sourceUrl": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/",
+        "fix": "uk: «стипендію для журналісток і небінарних журналістів»; en: «a fellowship for women and nonbinary journalists»."
+      },
+      {
+        "claim": "Досьє iwmf: заснування 1990 року групою журналісток, серед яких Джуді Вудрафф",
+        "status": "confirmed",
+        "evidence": "PBS: Джуді Вудрафф із групою репортерок заснували фонд 1990 року. На сторінці About року й засновниць немає.",
+        "sourceUrl": "https://www.pbs.org/newshour/politics/woodruff-4",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє iwmf: досліджує, що заважає жінкам очолювати медіа",
+        "status": "confirmed",
+        "evidence": "About: «we research the factors that allow journalism to remain dominated by men»; там само — про шлях до керівних посад. Це близький за змістом переказ.",
+        "sourceUrl": "https://www.iwmf.org/about/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Жодного факту «з пам'яті»: факт без перевіреного джерела — обов'язкова правка",
+        "fragment": "розглядала скарги слухачів і оцінювала, чи дотримується редакція стандартів",
+        "fix": "З 2007 до 2011 року вона була омбудсменкою американського громадського радіо NPR — публічно оцінювала й критикувала роботу його редакції. (Додати посилання на прощальну колонку Алісії Шепард на сайті NPR: https://www.npr.org/sections/publiceditor/2011/06/01/136833153/adios-npr)"
+      },
+      {
+        "rule": "Назви організацій — точно, з поясненням при першій згадці",
+        "fragment": "американська Асоціація журналісток JAWS",
+        "fix": "розповідає Journalism & Women Symposium (JAWS), американська спільнота журналісток"
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує сказане",
+        "fragment": "Про результати фонд планує повідомити до кінця лютого",
+        "fix": "У selfCheck (fact-doubtful) наведено «late February», а це «наприкінці лютого». Виправити текст і доказ."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати англійську назву при першій згадці: Міжнародний жіночий медійний фонд (International Women's Media Foundation, IWMF).",
+        "why": "Так читачка швидше знайде фонд і форму заявки. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "До 3500 доларів журналісткам на репортаж чи навчання: дедлайн 11 січня",
+      "Стипендія IWMF для журналісток з усього світу — до 3500 доларів, дедлайн 11 січня",
+      "IWMF дає журналісткам до 3500 доларів на репортаж або навчання: заявки до 11 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Наявна обкладинка — портрет Алісії Шепард. Файл завантажується (1300×738): усміхнена жінка в червоному кардигані сидить на лаві надворі. Ім'я особи звірено лише за назвою файлу IWMF; підпису й автора фото на сторінці немає. Додаткові зображення не потрібні.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
+      }
+    ]
+  }
+}
