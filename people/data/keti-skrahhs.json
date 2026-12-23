@@ -3,9 +3,17 @@
  "group": "intl",
  "country": "США",
  "kind": "journalist",
- "name": {"uk": "Кеті Скраггс", "en": "Kathy Scruggs"},
- "sort": {"uk": "Скраггс Кеті", "en": "Scruggs Kathy"},
- "aliases": ["Kathy Scruggs"],
+ "name": {
+  "uk": "Кеті Скраггс",
+  "en": "Kathy Scruggs"
+ },
+ "sort": {
+  "uk": "Скраггс Кеті",
+  "en": "Scruggs Kathy"
+ },
+ "aliases": [
+  "Kathy Scruggs"
+ ],
  "role": {
   "uk": "американська журналістка, репортерка The Atlanta Journal-Constitution",
   "en": "American journalist, reporter for The Atlanta Journal-Constitution"
@@ -15,14 +23,43 @@
   "en": "Atlanta newspaper reporter who covered the Richard Jewell case. Died in 2001."
  },
  "bio": {
-  "uk": "Кеті Скраггс — американська журналістка, репортерка газети The Atlanta Journal-Constitution. Вона повідомила, що охоронець Річард Джуелл є підозрюваним у справі про вибух під час Олімпіади 1996 року в Атланті; згодом підозри з нього зняли. Справу проти газети закрили 2011 року: було встановлено, що на момент публікації статті відповідали дійсності.\n\nПані Кеті померла 2001 року. У фільмі Клінта Іствуда «Річард Джуелл» (2019) її роль виконала Олівія Вайлд. Газета заперечувала те, що журналістка у фільмі пропонує агентові секс в обмін на інформацію: редактор заявив, що доказів цього немає.",
-  "en": "Kathy Scruggs was an American journalist and a reporter for The Atlanta Journal-Constitution. She reported that security guard Richard Jewell was a suspect in the 1996 Atlanta Olympics bombing; he was later cleared. The case against the paper was dropped in 2011, when it was determined that the articles were true when published.\n\nShe died in 2001. Olivia Wilde played her in Clint Eastwood's film Richard Jewell (2019). The newspaper disputed the film's depiction of her offering an agent sex for information; its editor said there was no evidence of this."
+  "uk": "Кеті Скраггс — американська журналістка, репортерка газети The Atlanta Journal-Constitution. Вона повідомила, що охоронець Річард Джуелл є підозрюваним у справі про вибух під час Олімпіади 1996 року в Атланті; згодом підозри з нього зняли. 2011 року апеляційний суд штату Джорджія став на бік газети: на момент публікації статті по суті відповідали дійсності. 2012 року Верховний суд штату відмовився переглядати справу.\n\nПані Кеті померла 2001 року. У фільмі Клінта Іствуда «Річард Джуелл» (2019) її роль виконала Олівія Вайлд. Газета заперечувала те, що журналістка у фільмі пропонує агентові секс в обмін на інформацію: редактор заявив, що доказів цього немає.",
+  "en": "Kathy Scruggs was an American journalist and a reporter for The Atlanta Journal-Constitution. She reported that security guard Richard Jewell was a suspect in the 1996 Atlanta Olympics bombing; he was later cleared. In 2011 the Georgia Court of Appeals ruled for the paper, finding the articles substantially true when published; in 2012 the state Supreme Court declined to review the case.\n\nShe died in 2001. Olivia Wilde played her in Clint Eastwood's film Richard Jewell (2019). The newspaper disputed the film's depiction of her offering an agent sex for information; its editor said there was no evidence of this."
  },
- "facts": [["Країна", "США"], ["Видання", "The Atlanta Journal-Constitution"]],
- "photo": {"wiki": []},
+ "facts": [
+  [
+   "Країна",
+   "США"
+  ],
+  [
+   "Видання",
+   "The Atlanta Journal-Constitution"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
  "sources": [
-  {"title": "CNBC: суперечка газети й Warner Bros. про фільм «Річард Джуелл», 10.12.2019", "url": "https://www.cnbc.com/2019/12/10/newspaper-fights-warner-bros-richard-jewell-over-depiction-of-reporter.html"},
-  {"title": "The Week: вимога газети додати застереження до фільму, 2019", "url": "https://theweek.com/speedreads/883171/newspaper-demands-accuracy-disclaimer-added-richard-jewell-over-reporters-portrayal"}
+  {
+   "title": "CNBC: суперечка газети й Warner Bros. про фільм «Річард Джуелл», 10.12.2019",
+   "url": "https://www.cnbc.com/2019/12/10/newspaper-fights-warner-bros-richard-jewell-over-depiction-of-reporter.html"
+  },
+  {
+   "title": "The Week: вимога газети додати застереження до фільму, 2019",
+   "url": "https://theweek.com/speedreads/883171/newspaper-demands-accuracy-disclaimer-added-richard-jewell-over-reporters-portrayal"
+  },
+  {
+   "title": "The Atlanta Journal-Constitution: про життя Кеті Скраггс",
+   "url": "https://www.ajc.com/news/local/the-ballad-kathy-scruggs/Ua5vSJBTHzkQfC1Lvs6snK/"
+  },
+  {
+   "title": "The Atlanta Journal-Constitution: рішення суду у справі Джуелла, 2011",
+   "url": "https://www.ajc.com/news/local/court-denies-appeal-jewell-suit/QKnKVWKTcZBtPsKrXSdoLN/"
+  },
+  {
+   "title": "Reporters Committee: про завершення справи, 2012",
+   "url": "https://reporterscommittee.org/2012/libelous-truth"
+  }
  ],
  "updated": "2026-12-23",
  "nameEvidence": {
