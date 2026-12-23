@@ -21,8 +21,8 @@
     "en": "US communications professional named White House communications director in December 2026."
   },
   "bio": {
-    "uk": "На початку кар'єри Джаррод Аґен працював на телеканалі MSNBC. Згодом відповідав за комунікації губернатора Мічигану Ріка Снайдера й керував його апаратом. З лютого 2017 року був директором з комунікацій віцепрезидента Майка Пенса, потім працював у компанії Lockheed Martin. Очолював Національну раду з енергетичного домінування при Білому домі.\n\nУ 2021 році йому висунули обвинувачення в неправдивих свідченнях у справі про воду у Флінті. У жовтні 2022 року суд їх зняв, бо Верховний суд Мічигану визнав процедуру недійсною.",
-    "en": "Jarrod Agen began his career at MSNBC. He later ran communications for Michigan Governor Rick Snyder and served as his chief of staff. From February 2017 he was communications director to Vice President Mike Pence, then worked at Lockheed Martin. He led the National Energy Dominance Council at the White House.\n\nIn 2021 he was charged with perjury in the Flint water case. A court dismissed the charge in October 2022 after the Michigan Supreme Court found the procedure invalid."
+    "uk": "На початку кар'єри Джаррод Аґен працював на телеканалі MSNBC. Згодом відповідав за комунікації губернатора Мічигану Ріка Снайдера й керував його апаратом. З лютого 2017 року був директором з комунікацій віцепрезидента Майка Пенса, потім працював у компанії Lockheed Martin. Був виконавчим директором Національної ради з енергетичного домінування при Білому домі.\n\nУ 2021 році йому висунули обвинувачення в неправдивих свідченнях у справі про воду у Флінті. У жовтні 2022 року суд їх зняв, бо Верховний суд Мічигану визнав процедуру недійсною. У жовтні 2023 року прокурори оголосили справи закритими.",
+    "en": "Jarrod Agen began his career at MSNBC. He later ran communications for Michigan Governor Rick Snyder and served as his chief of staff. From February 2017 he was communications director to Vice President Mike Pence, then worked at Lockheed Martin. He was executive director of the National Energy Dominance Council at the White House.\n\nIn 2021 he was charged with perjury in the Flint water case. A court dismissed the charge in October 2022 after the Michigan Supreme Court found the procedure invalid. Prosecutors declared the cases closed in October 2023."
   },
   "facts": [
     [
@@ -50,6 +50,10 @@
     {
       "title": "NPR, 05.10.2022",
       "url": "https://www.npr.org/2022/10/05/1126884708/a-michigan-judge-drops-felony-charges-against-7-people-in-flint-water-scandal"
+    },
+    {
+      "title": "Генеральна прокуратура Мічигану, 31.10.2023",
+      "url": "https://www.michigan.gov/ag/news/press-releases/2023/10/31/flint-water-prosecution-team-responds-to-michigan-supreme-courts-decision"
     }
   ],
   "nameEvidence": {
