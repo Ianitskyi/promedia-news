@@ -1,0 +1,48 @@
+{
+  "slug": "ket-dankan",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Кет Данкан",
+    "en": "Kat Duncan"
+  },
+  "sort": {
+    "uk": "Данкан Кет",
+    "en": "Duncan Kat"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директорка з інновацій Інституту журналістики Дональда Рейнольдса (RJI)",
+    "en": "Director of Innovation at the Reynolds Journalism Institute (RJI)"
+  },
+  "summary": {
+    "uk": "Керує інноваційними програмами та професійними стипендіями RJI, колишня фоторедакторка й відеографка San Francisco Chronicle.",
+    "en": "Leads RJI's innovation programmes and professional fellowships; former photo editor and videographer at the San Francisco Chronicle."
+  },
+  "bio": {
+    "uk": "Кет Данкан керує командою інновацій Інституту журналістики Дональда Рейнольдса при Університеті Міссурі та його професійними стипендіями, викладає у Школі журналістики цього університету. Вона започаткувала серію Innovation in Focus про нові технології для редакцій і воркшоп для жінок у журналістиці. До інституту працювала в San Francisco Chronicle фоторедакторкою, фотографкою та відеографкою. Має ступінь магістра з фотожурналістики Бостонського університету.",
+    "en": "Kat Duncan leads the innovation team and the professional fellowships at the Reynolds Journalism Institute, University of Missouri, and teaches at the Missouri School of Journalism. She started the Innovation in Focus series on new technology for newsrooms and the Women in Journalism Workshop. Before RJI she was a photo editor, photographer and videographer at the San Francisco Chronicle. She holds an M.A. in photojournalism from Boston University."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директорка з інновацій, RJI"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "RJI: Kat Duncan",
+      "url": "https://rjionline.org/person/kat-duncan/"
+    },
+    {
+      "title": "Missouri School of Journalism: Kat Duncan",
+      "url": "https://journalism.missouri.edu/staff/kat-duncan"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://rjionline.org/people/kat-duncan",
+    "quote": "As Director of Innovation Kat Duncan leads RJI’s innovation team and their initiatives, programs and workshops."
+  },
+  "updated": "2026-12-24"
+}
