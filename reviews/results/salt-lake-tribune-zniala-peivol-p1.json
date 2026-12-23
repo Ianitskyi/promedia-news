@@ -1,0 +1,180 @@
+{
+  "slug": "salt-lake-tribune-zniala-peivol",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T18:30:39.540Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Усі числа, дати, посада й імена збігаються з річним звітом The Salt Lake Tribune і матеріалом Press Gazette; фактичних помилок і плагіату не знайдено. Потрібні дрібні правки: пояснити, що таке пейвол і Press Gazette, уточнити підпис карикатури (вона про план зняти пейвол на початку 2026 року, а зняли його в травні), раніше сказати, що газета неприбуткова. Карикатуру переглянуто візуально у файлі c-slt-1038x778.jpg; кінцевий файл обкладинки в чернетці не перевірено.",
+    "factCheck": [
+      {
+        "claim": "У травні газета відкрила новини для всіх, до жовтня 90% передплатників далі платили, уже добровільно",
+        "status": "confirmed",
+        "evidence": "«90% of those who were subscribed to us in May have stayed with us through October, even though they no longer were required to pay»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Газета з американського штату Юта",
+        "status": "confirmed",
+        "evidence": "«the Utah-based newspaper»",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "Сіл Гантер — директорка газети з розвитку",
+        "status": "confirmed",
+        "evidence": "«Ciel Hunter, chief development officer»; жіночий рід підтверджує «she said». Вимову імені Ciel джерела не подають, тож транскрипція «Сіл» — вибір редакції.",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "Передплату автоматично перетворили на членство за тією самою ціною, кожен міг відмовитися",
+        "status": "confirmed",
+        "evidence": "«subscriptions were automatically converted to memberships at the same rate unless readers opted out»",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "У середньому близько 80 доларів на рік",
+        "status": "confirmed",
+        "evidence": "«an average of $80 a year»; до зняття пейволу — $79.90 на рік",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні 32 494 цифрових учасників, разом із передплатниками паперової версії, зареєстрованими на сайті",
+        "status": "confirmed",
+        "evidence": "«that number stands at 32,494 as of October. (This figure includes home delivery subscribers who have online accounts on our site…)»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Пожертви мають дати трохи більше половини доходу цьогоріч",
+        "status": "confirmed",
+        "evidence": "«Donations will make just over 50% of our income in 2026»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Цифрова передплата разом із внесками до 10 тисяч доларів: 4,39 млн проти 3,8 млн торік, прогноз",
+        "status": "confirmed",
+        "evidence": "«total revenue from digital subscriptions and donations under $10K will increase from $3.8 million last year to $4.39 million this year»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Гранти й великі пожертви: з 2,91 до 3,48 млн",
+        "status": "confirmed",
+        "evidence": "«$2.91 million last year, projected to be $3.48 million this year»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Нових платних читачів за місяць приходить менше, ніж до зняття пейволу; знижок більше немає",
+        "status": "confirmed",
+        "evidence": "«we have seen a decline in paying customer acquisition per month… we won’t run sales anymore»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Гроші надходять нерівномірно; дві великі й дві малі кампанії на рік",
+        "status": "confirmed",
+        "evidence": "«creating seasonal peaks and troughs…»; «two small campaigns a year and two big ones»",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "Перед внеском людина в середньому читає шість матеріалів",
+        "status": "confirmed",
+        "evidence": "«on average, people read six stories before deciding to donate»",
+        "sourceUrl": "https://www.sltrib.com/annual-report-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Учасникам пропонують розсилку, заходи, сувеніри та архів; команда пише листи від руки",
+        "status": "confirmed",
+        "evidence": "«access to archive content, merchandise, events, a members-only newsletter and commenting on articles»; «Writing handwritten letters, for example»",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "Сіл Гантер радить видавцям закласти на підготовку два-три роки",
+        "status": "confirmed",
+        "evidence": "«should allow two to three years to prepare through fundraising, tech investment and diversifying revenue streams»",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "Неприбуткова з 2019 року; перед зняттям пейволу зібрала 2,6 млн доларів — приблизно річний дохід від цифрової передплати",
+        "status": "confirmed",
+        "evidence": "«becoming a non-profit in 2019»; «fundraised $2.6m, matching its average annual digital subscription revenue»",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис: карикатура Пета Беглі на зняття пейволу",
+        "status": "doubtful",
+        "evidence": "Автор підтверджений («Picture: Pat Bagley/Salt Lake Tribune»). Але напис на малюнку — «S.L. Tribune to eliminate its paywall in early 2026»: це карикатура на план, а пейвол зняли в травні.",
+        "sourceUrl": "https://pressgazette.co.uk/paywalls/salt-lake-tribune-subscribers-donors-paywall/",
+        "fix": "Карикатура Пета Беглі на план газети зняти пейвол: куля для знесення з написом «'26» летить у цегляну стіну."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "мала 32 494 цифрових учасників",
+        "problem": "Після числа, що закінчується на 4, природніша форма — «учасники».",
+        "fix": "мала 32 494 цифрові учасники"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст: незнайомі поняття пояснюємо при першій згадці",
+        "fragment": "ніж до зняття пейволу",
+        "fix": "Слово «пейвол» у тексті з'являється лише в п'ятому абзаці й без пояснення. Пояснити в першому: «зняла пейвол, тобто платний доступ до матеріалів, і відкрила новини для всіх»."
+      },
+      {
+        "rule": "Контекст: організації пояснюємо при першій згадці",
+        "fragment": "[розповіла Press Gazette]",
+        "fix": "«розповіла британському виданню про медіа Press Gazette»; посилання лишити на назві."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Американська газета зняла пейвол і зберегла 90% платних читачів",
+        "fix": "Український заголовок достатній. У перекладах і SEO-заголовках зберегти країну: «US newspaper drops paywall, keeps 90% of paying readers»."
+      },
+      {
+        "rule": "Погодження зображення",
+        "fragment": "Карикатура Пета Беглі",
+        "fix": "Я не маю підтвердження, що редактор погодив саме цю карикатуру. Перед випуском показати йому кінцевий файл із підписом і зафіксувати погодження."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Перенести «неприбуткова з 2019 року» з останнього абзацу в перший або другий.",
+        "why": "Це пояснює, чому газета живе з пожертв і грантів; зараз читач дізнається про це наприкінці."
+      },
+      {
+        "suggestion": "Необов'язково: після речення про менше нових платних читачів додати, що за вересень і жовтень кампанії дали понад 1000 нових пожертв і регулярних членств.",
+        "why": "Звіт подає це поруч зі спадом, тож картина буде повнішою."
+      }
+    ],
+    "headlineOptions": [
+      "Американська газета зняла пейвол і зберегла 90% передплатників",
+      "Газета з Юти відкрила новини для всіх, і 90% передплатників далі платять",
+      "Без пейволу, але з грошима: 90% передплатників газети з Юти платять добровільно"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Запасний варіант: фото редакції в ніч виборів 3 листопада 2026 року, автор Francisco Kjolseth / The Salt Lake Tribune",
+        "whereInText": "Обкладинка, якщо карикатуру не погодять",
+        "sourceHint": "https://www.sltrib.com/annual-report-2026/ (потрібні погодження редактора й перевірка прав)"
+      }
+    ]
+  }
+}
