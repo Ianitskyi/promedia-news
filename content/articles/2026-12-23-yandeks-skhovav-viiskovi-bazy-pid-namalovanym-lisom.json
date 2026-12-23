@@ -1,0 +1,56 @@
+{
+  "slug": "yandeks-skhovav-viiskovi-bazy-pid-namalovanym-lisom",
+  "revision": "2026-12-23-v1",
+  "cardStyle": "image",
+  "isImportant": false,
+  "title": "Яндекс сховав військові бази під намальованим лісом. Журналісти знайшли 247",
+  "excerpt": "The New York Times знайшла на Яндекс.Картах 247 замаскованих російських військових об'єктів. 79 із них раніше не були відомі.",
+  "bodyMd": "Журналісти The New York Times знайшли на Яндекс.Картах 247 російських військових об'єктів, які сервіс приховав під намальованими лісами й полями.\n\nГазета показала їх у [відеорозслідуванні](https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html). Остаточну цифру 23 грудня навів один з авторів, **Арік Толер**, [у соцмережі X](https://x.com/AricToler/status/2135740241193357485). У самому відео йдеться щонайменше про 232 об'єкти: решту знайшли, коли його завершували.\n\n==79 об'єктів раніше не були відомі: їх видало саме маскування.== Багато з них пов'язані з протиповітряною обороною, [пише «Мілітарний»](https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/), український сайт про армію та озброєння.\n\nКоманда зібрала базу з понад 10 тисяч відомих військових об'єктів Росії. Штучний інтелект порівняв їхні знімки на різних картах, а журналісти перевірили результати вручну. Часто сервіс просто копіював сусідні ділянки лісу чи поля.\n\nЯндекс.Карти — найпопулярніший картографічний сервіс у Росії. Раніше він такі місця здебільшого розмивав, а з травня 2026 року почав замальовувати. Яндекс відмовився від коментарів, [повідомляє УНН](https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media).\n\nПан Арік працює в команді візуальних розслідувань The New York Times. До того він вісім років був у Bellingcat — міжнародній групі, що розслідує за відкритими даними.\n\n---\n\n*Фото: будівля The New York Times у Нью-Йорку. Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).*\n\n*За матеріалами The New York Times, допису Аріка Толера в X, «Мілітарного» та УНН.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалить Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "The New York Times",
+    "Яндекс",
+    "розслідування",
+    "Росія",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_New_York_Times_%282499903005%29.jpg",
+    "licence": "CC BY-SA 2.0 — https://creativecommons.org/licenses/by-sa/2.0/",
+    "alt": "Будівля The New York Times у Нью-Йорку",
+    "caption": {
+      "uk": "Будівля The New York Times у Нью-Йорку. Фото: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).",
+      "en": "The New York Times Building in New York City. Photo: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0).",
+      "crh": "Nyu-Yorkta The New York Times binası. Foto: Michal Osmenda / Wikimedia Commons (CC BY-SA 2.0)."
+    },
+    "url": "/img/news/2026-12-10-new-york-times-building.jpg",
+    "altEn": "The New York Times Building in New York City",
+    "altCrh": "Nyu-Yorkta The New York Times binası"
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«понад 10 тисяч відомих військових об'єктів», 232 і 79 — https://militarnyi.com/en/news/russia-camouflages-military-bases-with-forests-on-yandex-maps-helping-identify-79-new-sites/; відмова Яндекса від коментарів — https://unn.ua/en/news/yandex-maps-hid-more-than-230-military-facilities-across-russia-using-fake-forests-and-fields-media; 247 і різниця з 232 — ukrmedia.news. Допис у X і відео NYT не відкрилися, звірити до публікації."
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Раніше він такі місця здебільшого розмивав» — залишив обережне «здебільшого», як у переказі; «щонайменше про 232 об'єкти» — зберіг «щонайменше»."
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання ведуть на відео https://www.nytimes.com/video/world/asia/100000011353237/russian-map-platform-is-hiding-military-locations-online.html і допис https://x.com/AricToler/status/2135740241193357485; автоматично обидва не відкрилися, факти взято з переказів, які названо в тексті."
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснив «найпопулярніший картографічний сервіс у Росії» і «міжнародній групі, що розслідує за відкритими даними»."
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Арік Толер» — повне ім'я жирним при першій згадці; далі «Пан Арік працює в команді візуальних розслідувань»."
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«їх видало саме маскування» — власне формулювання; дослівних цитат у тексті немає."
+    }
+  ]
+}
