@@ -1,0 +1,59 @@
+{
+ "slug": "alisiia-shepard",
+ "group": "intl",
+ "country": "США",
+ "kind": "journalist",
+ "name": {
+  "uk": "Алісія Шепард",
+  "en": "Alicia Shepard"
+ },
+ "sort": {
+  "uk": "Шепард Алісія",
+  "en": "Shepard Alicia"
+ },
+ "aliases": [
+  "Alicia Shepard",
+  "Alicia C. Shepard",
+  "Lisa Shepard"
+ ],
+ "role": {
+  "uk": "американська журналістка, медіакритикиня, колишня омбудсменка NPR",
+  "en": "American journalist, media critic and former NPR ombudsman"
+ },
+ "summary": {
+  "uk": "Американська журналістка й медіакритикиня, омбудсменка NPR у 2007–2011 роках. Померла 1 квітня 2023 року.",
+  "en": "American journalist and media critic, NPR ombudsman from 2007 to 2011. Died on 1 April 2023."
+ },
+ "bio": {
+  "uk": "Алісія Шепард — американська журналістка, медіакритикиня й викладачка. З 2007 до 2011 року була омбудсменкою NPR.\n\nНаписала книжку Woodward and Bernstein: Life in the Shadow of Watergate про журналістів, які розслідували Вотергейт. Тричі отримувала премію Національного пресклубу США за медіакритику. Викладала медіаетику, зокрема в Джорджтаунському університеті, і працювала старшою менеджеркою проєктів у Міжнародному жіночому медійному фонді (IWMF).\n\nПомерла 1 квітня 2023 року. IWMF назвав на її честь стипендію для журналісток і небінарних журналістів.",
+  "en": "Alicia Shepard was an American journalist, media critic and educator. She was NPR's ombudsman from 2007 to 2011.\n\nShe wrote Woodward and Bernstein: Life in the Shadow of Watergate, about the reporters who investigated Watergate. She won the National Press Club's media criticism prize three times, taught media ethics at Georgetown University and elsewhere, and was a senior project manager at the International Women's Media Foundation (IWMF).\n\nShe died on 1 April 2023. The IWMF named a fellowship for women and nonbinary journalists after her."
+ },
+ "facts": [
+  [
+   "Країна",
+   "США"
+  ]
+ ],
+ "photo": {
+  "wiki": []
+ },
+ "sources": [
+  {
+   "title": "JAWS: про Алісію Шепард",
+   "url": "https://www.jaws.org/news/jaws-member-alicia-lisa-shepard-advocate-for-ethical-journalism-dies-at-69"
+  },
+  {
+   "title": "Women's Media Center: Alicia Shepard",
+   "url": "https://womensmediacenter.com/profile/alicia-shepard"
+  },
+  {
+   "title": "IWMF: Alicia C. Shepard Legacy Fellowship",
+   "url": "https://www.iwmf.org/programs/alicia-c-shepard-legacy-fellowship/"
+  }
+ ],
+ "updated": "2026-12-24",
+ "nameEvidence": {
+  "url": "https://womensmediacenter.com/profile/alicia-shepard",
+  "quote": "Alicia Shepard (1953 - 2023)"
+ }
+}

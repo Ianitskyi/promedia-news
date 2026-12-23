@@ -198,6 +198,27 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alisiia-shepard",
+    "tag": "Алісія Шепард",
+    "aliases": [
+      "Alicia Shepard",
+      "Alicia C. Shepard",
+      "Lisa Shepard"
+    ],
+    "name": {
+      "uk": "Алісія Шепард",
+      "en": "Alicia Shepard"
+    },
+    "role": {
+      "uk": "американська журналістка, медіакритикиня, колишня омбудсменка NPR",
+      "en": "American journalist, media critic and former NPR ombudsman"
+    },
+    "summary": {
+      "uk": "Американська журналістка й медіакритикиня, омбудсменка NPR у 2007–2011 роках. Померла 1 квітня 2023 року.",
+      "en": "American journalist and media critic, NPR ombudsman from 2007 to 2011. Died on 1 April 2023."
+    }
+  },
+  {
     "slug": "alona-bereza",
     "tag": "Альона Береза",
     "aliases": [
