@@ -1,0 +1,48 @@
+{
+  "slug": "v-ukrainskykh-onlain-media-pobilshalo-nezbalansovanykh-novyn-imi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T19:40:28.268Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Український текст готовий: обидві внесені правки відповідають звіту ІМІ, решта тексту не змінилася, нових помилок немає. Англійська версія збігається з українською в числах, назвах і групах; бажано виправити одне речення про підозру.",
+    "factCheck": [
+      {
+        "claim": "ІМІ вважає це помилкою: у заголовках не пояснили, що підозрюваного встановили самі журналісти",
+        "status": "confirmed",
+        "evidence": "Звіт називає це помилкою більшості досліджуваних медіа й указує на брак пояснення щодо ідентифікації в самих заголовках.",
+        "sourceUrl": "https://imi.org.ua/monitorings/novyny-pid-chas-vijny-analiz-standartiv-onlajn-media-v-chetvertomu-kvartali-2026-roku",
+        "fix": ""
+      },
+      {
+        "claim": "Частину порушень ІМІ пояснює неуважністю, а в системних бачить свідомий вибір редакцій",
+        "status": "confirmed",
+        "evidence": "Звіт говорить про недостатню ретельність і про свідомі редакційні рішення.",
+        "sourceUrl": "https://imi.org.ua/monitorings/novyny-pid-chas-vijny-analiz-standartiv-onlajn-media-v-chetvertomu-kvartali-2026-roku",
+        "fix": ""
+      },
+      {
+        "claim": "Числа, 25 назв, групи, вибірка й дати в українській та англійській версіях",
+        "status": "confirmed",
+        "evidence": "Звірено між собою та зі звітом, розбіжностей немає.",
+        "sourceUrl": "https://imi.org.ua/monitorings/novyny-pid-chas-vijny-analiz-standartiv-onlajn-media-v-chetvertomu-kvartali-2026-roku",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "EN: Most of the outlets put in their headlines the surname of a former government official who had been notified of a new suspicion",
+        "problem": "«Notified of a new suspicion» — калька, незрозуміла міжнародному читачеві. «Most of the outlets» після згадки про редакції з високими показниками читається як більшість саме з них, а в ІМІ — більшість усіх досліджених.",
+        "fix": "Most of the 25 outlets put in their headlines the surname of a former government official who had been served with a new notice of suspicion"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
