@@ -5637,6 +5637,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "keti-skrahhs",
+    "tag": "Кеті Скраггс",
+    "aliases": [
+      "Kathy Scruggs"
+    ],
+    "name": {
+      "uk": "Кеті Скраггс",
+      "en": "Kathy Scruggs"
+    },
+    "role": {
+      "uk": "американська журналістка, репортерка The Atlanta Journal-Constitution",
+      "en": "American journalist, reporter for The Atlanta Journal-Constitution"
+    },
+    "summary": {
+      "uk": "Репортерка газети з Атланти, яка писала про справу Річарда Джуелла. Померла 2001 року.",
+      "en": "Atlanta newspaper reporter who covered the Richard Jewell case. Died in 2001."
+    }
+  },
+  {
     "slug": "katherine-hayles",
     "tag": "Кетрін Гейлз",
     "aliases": [
@@ -5768,6 +5787,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський письменник, біблеїст і професор нью-йоркської Загальної теологічної семінарії, якому приписують вірш «Візит святого Миколая».",
       "en": "American writer, biblical scholar and professor at New York's General Theological Seminary, credited with the poem A Visit from St. Nicholas."
+    }
+  },
+  {
+    "slug": "klint-istvud",
+    "tag": "Клінт Іствуд",
+    "aliases": [
+      "Clint Eastwood"
+    ],
+    "name": {
+      "uk": "Клінт Іствуд",
+      "en": "Clint Eastwood"
+    },
+    "role": {
+      "uk": "американський режисер, актор і продюсер",
+      "en": "American film director, actor and producer"
+    },
+    "summary": {
+      "uk": "Американський режисер і актор, володар чотирьох «Оскарів». Знімав і про людей із медіа. Помер 22 грудня 2026 року.",
+      "en": "American director and actor, winner of four Academy Awards, whose films also portrayed people in the media. Died on 22 December 2026."
     }
   },
   {
