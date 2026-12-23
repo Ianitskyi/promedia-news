@@ -1,0 +1,58 @@
+{
+ "slug": "reynolds-journalism-institute",
+ "group": "intl",
+ "country": "США",
+ "kind": "ngo",
+ "name": {
+  "uk": "Інститут журналістики Дональда Рейнольдса",
+  "en": "Donald W. Reynolds Journalism Institute"
+ },
+ "sort": {
+  "uk": "Інститут журналістики Дональда Рейнольдса",
+  "en": "Reynolds Journalism Institute"
+ },
+ "aliases": [
+  "RJI",
+  "Reynolds Journalism Institute"
+ ],
+ "match": [
+  "Інститут журналістики Дональда Рейнольдса",
+  "Інституту журналістики Дональда Рейнольдса",
+  "Reynolds Journalism Institute"
+ ],
+ "type": {
+  "uk": "інститут журналістики при Університеті Міссурі",
+  "en": "journalism institute at the University of Missouri"
+ },
+ "summary": {
+  "uk": "Американський інститут, який допомагає журналістам практичними інноваціями: дає стипендії, розробляє інструменти й проводить навчання.",
+  "en": "A US institute that supports journalists through practical innovation, offering fellowships, tools and training."
+ },
+ "bio": {
+  "uk": "Інститут працює при Школі журналістики Університету Міссурі. Його створили 2004 року на грант Фонду Дональда Рейнольдса в 31 мільйон доларів, а власне приміщення він відкрив у вересні 2008 року. 2012 року фонд дав інституту ще 30,1 мільйона доларів. Професійні стипендії RJI отримують автори проєктів, які створюють безкоштовні інструменти з відкритим кодом для редакцій.",
+  "en": "The institute is part of the Missouri School of Journalism at the University of Missouri. It was launched in 2004 with a $31 million grant from the Donald W. Reynolds Foundation and opened its headquarters in September 2008. In 2012 the foundation gave it a further $30.1 million. RJI's professional fellowships go to people building free, open-source tools for newsrooms."
+ },
+ "facts": [
+  [
+   "Заснування",
+   "2004"
+  ]
+ ],
+ "website": "https://rjionline.org",
+ "logo": {
+  "src": "https://news.promedia.report/img/news/2026-12-24-rji-logo.jpg",
+  "sourceName": "RJI",
+  "sourceUrl": "https://rjionline.org/"
+ },
+ "sources": [
+  {
+   "title": "RJI: About",
+   "url": "https://rjionline.org/about-rji/"
+  },
+  {
+   "title": "RJI: Professional Innovation Fellowships",
+   "url": "https://rjionline.org/about-rji-fellowships/"
+  }
+ ],
+ "updated": "2026-12-24"
+}
