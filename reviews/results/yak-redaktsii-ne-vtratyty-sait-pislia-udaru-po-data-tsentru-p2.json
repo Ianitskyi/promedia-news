@@ -1,0 +1,147 @@
+{
+  "slug": "yak-redaktsii-ne-vtratyty-sait-pislia-udaru-po-data-tsentru",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T17:48:13.907Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкові зауваження першого проходу виправлено, числа, назви та ім'я збігаються з джерелами. Лишилися дві точкові правки, обидві пов'язані з переписаними фрагментами: виділене маркером речення втратило умову «у тому самому дата-центрі» й тепер звучить як хибне загальне правило, а порівняння ціни сервера узагальнено з досвіду однієї редакції на всю Україну. Після них текст можна показувати редакторові.",
+    "factCheck": [
+      {
+        "claim": "Посібник Львівського медіафоруму та Element Agency, українською й англійською",
+        "status": "confirmed",
+        "evidence": "На обкладинці в блоці «За реалізації» стоять обидва логотипи; сайт має версії UA та EN.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/uk",
+        "fix": ""
+      },
+      {
+        "claim": "Три рівні за складністю й вартістю",
+        "status": "confirmed",
+        "evidence": "Для кожного рівня вказано, хто потрібен і скільки це коштує. Зауваження першого проходу виправлено.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/uk",
+        "fix": ""
+      },
+      {
+        "claim": "Перший рівень: усім незалежно від розміру, один день, безкоштовні сервіси, адміністратор орієнтовно 100–300 доларів",
+        "status": "confirmed",
+        "evidence": "Рівень 1: «незалежно від розміру редакції», «Сервіси — безкоштовні», $100–300. Про один день сказано на головній сторінці посібника.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/level-1",
+        "fix": ""
+      },
+      {
+        "claim": "Окрема копія, менеджер паролів, щонайменше двоє людей, домен на редакцію чи юридичну особу",
+        "status": "confirmed",
+        "evidence": "Пункти 2.1, 3.1, 3.3 чекліста; про колишнього працівника чи агенцію — типова помилка 08 на головній сторінці.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/level-1",
+        "fix": ""
+      },
+      {
+        "claim": "Другий рівень: щоденне автоматичне копіювання, резервний сервер в іншому регіоні, 500–2000 доларів, 20–60 євро на місяць",
+        "status": "confirmed",
+        "evidence": "Пункти 1.1, 2.1 і блок «Орієнтовна вартість».",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/level-2",
+        "fix": ""
+      },
+      {
+        "claim": "Третій рівень: великі новинні медіа, година простою, від 5000 до понад 20 000 доларів, від 200 до понад 1000 євро на місяць",
+        "status": "confirmed",
+        "evidence": "Збігається з блоками «Що треба знати» та «Орієнтовна вартість». Верхні межі додано.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/level-3",
+        "fix": ""
+      },
+      {
+        "claim": "Якщо дата-центр знищено, разом із сайтом пропаде і його копія",
+        "status": "doubtful",
+        "evidence": "Посібник каже це лише про копії в тому самому дата-центрі: «Якщо бекапи лежать там само…» (рівень 1, пункт 1.1), «зберігаються в тому ж датацентрі» (помилка 01). Після правки ця умова зникла з абзацу. Окремо виділене речення суперечить пораді тримати копію деінде.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/uk",
+        "fix": "==Якщо копія лежить у тому самому дата-центрі, удар знищить її разом із сайтом.=="
+      },
+      {
+        "claim": "Помилка — не перевірити, чи сайт відновлюється з копії",
+        "status": "confirmed",
+        "evidence": "Помилка 03 у списку посібника.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/uk",
+        "fix": ""
+      },
+      {
+        "claim": "Перша таблиця: де що зберігається, хто відповідає, хто кого замінить",
+        "status": "confirmed",
+        "evidence": "Розділи «Інвентаризація» та «Ролі і контакти».",
+        "sourceUrl": "https://docs.google.com/spreadsheets/d/12ezVaTm39f_G5QlyfzT53IgCkhluYFNNBy_-JCmYoxM/edit?usp=sharing",
+        "fix": ""
+      },
+      {
+        "claim": "Друга таблиця: перші 15 хвилин, година, доба; Wayback Machine, якщо копії немає",
+        "status": "confirmed",
+        "evidence": "Етапи чек-листа й блок «Якщо бекапу немає».",
+        "sourceUrl": "https://docs.google.com/spreadsheets/d/1dMzgfi8GzUqUMzIgsLXLhLjAUOIQVfWavOa5ohT_V14/edit?usp=sharing",
+        "fix": ""
+      },
+      {
+        "claim": "Десять безкоштовних консультацій, info@lvivmediaforum.com",
+        "status": "confirmed",
+        "evidence": "Плашка внизу сторінок посібника.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/uk",
+        "fix": ""
+      },
+      {
+        "claim": "Серед уражених після осінніх ударів — MiroHost, Cosmonova, dline.ua та GigaCenter",
+        "status": "confirmed",
+        "evidence": "Перелік збігається з розділом «Про гайдлайн»; тепер є атрибуція авторам.",
+        "sourceUrl": "https://newsroom-resilience.lvivmediaforum.com/uk",
+        "fix": ""
+      },
+      {
+        "claim": "Після атаки на Київ 26 вересня сайт «Коло.News» не працював понад три доби; хостинг екстрено переніс дані до Німеччини; редакція обрала цю країну з міркувань безпеки",
+        "status": "confirmed",
+        "evidence": "Усе є в новині «Детектора медіа» зі слів головної редакторки. Помилку першої версії («довелося») виправлено.",
+        "sourceUrl": "https://detector.media/infospace/article/252948/2026-10-01-sayt-poltavskogo-media-kolonews-vidnovyv-robotu-pislya-zboyu-v-data-tsentri/",
+        "fix": ""
+      },
+      {
+        "claim": "Сервер у Німеччині вдвічі дорожчий, ніж в Україні",
+        "status": "doubtful",
+        "evidence": "Тетяна Цирульник порівнює лише власні витрати: «Сервер там коштує нам удвічі дорожче, ніж коштував український». У тексті це звучить як загальне співвідношення цін у двох країнах.",
+        "sourceUrl": "https://detector.media/infospace/article/252948/2026-10-01-sayt-poltavskogo-media-kolonews-vidnovyv-robotu-pislya-zboyu-v-data-tsentri/",
+        "fix": "Редакція обрала цю країну з міркувань безпеки, хоча тамтешній сервер обходиться їй удвічі дорожче за попередній, український,"
+      },
+      {
+        "claim": "Головна редакторка Тетяна Цирульник",
+        "status": "confirmed",
+        "evidence": "Ім'я, прізвище й посада збігаються.",
+        "sourceUrl": "https://detector.media/infospace/article/252948/2026-10-01-sayt-poltavskogo-media-kolonews-vidnovyv-robotu-pislya-zboyu-v-data-tsentri/",
+        "fix": ""
+      },
+      {
+        "claim": "Element Agency — діджитал-агенція; Львівський медіафорум — громадська організація зі щорічною міжнародною конференцією у Львові",
+        "status": "confirmed",
+        "evidence": "У наданих текстах цих описів немає. Їх підтвердив перший прохід за elt.ua та сторінкою Journalismfund Europe; у цьому проході повторно не перевірялося.",
+        "sourceUrl": "https://www.journalismfund.eu/LvivMediaForum-2026",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Як редакції не втратити сайт після удару по дата-центру",
+        "fix": "Український заголовок не змінювати. У перекладах, SEO-заголовках і метаописах назвати Україну, наприклад: «Ukrainian guide shows newsrooms how to keep their websites after a data center strike»."
+      },
+      {
+        "rule": "Кожне зображення погоджується окремо",
+        "fragment": "Обкладинка посібника «Як медіа не втратити свої дані»",
+        "fix": "Файл lmf-posibnyk-ne-vtratyty-dani.png переглянуто: зображення й підпис відповідають одне одному. Погодження редактором саме цього файлу в матеріалах перевірки не видно, його треба отримати до публікації."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Як редакції не втратити сайт після удару по дата-центру",
+      "Як медіа вберегти сайт і архів від удару по дата-центру: безкоштовний посібник"
+    ],
+    "illustration": []
+  }
+}
