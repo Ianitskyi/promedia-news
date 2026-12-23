@@ -898,6 +898,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "arik-toler",
+    "tag": "Арік Толер",
+    "aliases": [],
+    "name": {
+      "uk": "Арік Толер",
+      "en": "Aric Toler"
+    },
+    "role": {
+      "uk": "американський журналіст команди візуальних розслідувань The New York Times",
+      "en": "US journalist on The New York Times Visual Investigations team"
+    },
+    "summary": {
+      "uk": "Журналіст The New York Times, який розслідує за відкритими даними. Раніше — перший директор із навчання та досліджень Bellingcat.",
+      "en": "New York Times journalist who works with open-source information. Formerly Bellingcat's first Director of Training and Research."
+    }
+  },
+  {
     "slug": "harlem-desir",
     "tag": "Арлем Дезір",
     "aliases": [
