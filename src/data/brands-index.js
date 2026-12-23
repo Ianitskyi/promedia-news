@@ -942,7 +942,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Київська неприбуткова громадська організація, яка підтримує професійні й незалежні медіа в Україні: навчання, юридична допомога, ресурсний центр.",
       "en": "Kyiv-based non-profit that supports professional and independent media in Ukraine through training, legal aid and a resource centre."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/irrp.png"
   },
   {
     "slug": "interfax-ukraine",
