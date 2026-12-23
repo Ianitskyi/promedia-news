@@ -1,0 +1,44 @@
+{
+  "slug": "lukas-fila",
+  "group": "intl",
+  "country": "Словаччина",
+  "kind": "manager",
+  "name": {
+    "uk": "Лукаш Філа",
+    "en": "Lukáš Fila"
+  },
+  "sort": {
+    "uk": "Філа Лукаш",
+    "en": "Fila Lukáš"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директор видавництва словацької газети Denník N",
+    "en": "director of the publishing house of the Slovak newspaper Denník N"
+  },
+  "summary": {
+    "uk": "Пише читачам листи про фінанси й передплату Denník N.",
+    "en": "Writes letters to readers about Denník N's finances and subscriptions."
+  },
+  "bio": {
+    "uk": "У лютому 2025 року він розповів читачам про підсумки кампанії до десятиріччя газети: передплату спробували 24 тисячі людей."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Fila"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Denník N: List vydavateľa",
+      "url": "https://e.dennikn.sk/4463296/list-vydavatela-plnime-narodeninove-sluby"
+    }
+  ],
+  "updated": "2026-12-24",
+  "nameEvidence": {
+    "url": "https://e.dennikn.sk/4463296/list-vydavatela-plnime-narodeninove-sluby",
+    "quote": "Lukáš Fila, riaditeľ vydavateľstva"
+  }
+}

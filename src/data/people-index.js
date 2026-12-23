@@ -6312,6 +6312,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lukas-fila",
+    "tag": "Лукаш Філа",
+    "aliases": [],
+    "name": {
+      "uk": "Лукаш Філа",
+      "en": "Lukáš Fila"
+    },
+    "role": {
+      "uk": "директор видавництва словацької газети Denník N",
+      "en": "director of the publishing house of the Slovak newspaper Denník N"
+    },
+    "summary": {
+      "uk": "Пише читачам листи про фінанси й передплату Denník N.",
+      "en": "Writes letters to readers about Denník N's finances and subscriptions."
+    }
+  },
+  {
     "slug": "lulu-garcia-navarro",
     "tag": "Лулу Гарсія-Наварро",
     "aliases": [
@@ -12563,6 +12580,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український айтівець і один із ведучих подкасту УТ-2 — довгих розмов про суспільство, політику, історію, бізнес і технології.",
       "en": "Ukrainian IT professional and one of the hosts of the UT-2 podcast, which features long conversations on society, politics, history, business and technology."
+    }
+  },
+  {
+    "slug": "jakob-moll",
+    "tag": "Якоб Молль",
+    "aliases": [],
+    "name": {
+      "uk": "Якоб Молль",
+      "en": "Jakob Moll"
+    },
+    "role": {
+      "uk": "співзасновник данського медіа Zetland, міжнародний директор Zetland Media",
+      "en": "co-founder of the Danish outlet Zetland, International Director of Zetland Media"
+    },
+    "summary": {
+      "uk": "Керував Zetland, коли медіа відкрито розповіло читачам про збитки й попросило привести нових учасників.",
+      "en": "Led Zetland when it told readers openly about its losses and asked them to bring in new members."
     }
   },
   {

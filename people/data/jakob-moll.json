@@ -1,0 +1,48 @@
+{
+  "slug": "jakob-moll",
+  "group": "intl",
+  "country": "Данія",
+  "kind": "manager",
+  "name": {
+    "uk": "Якоб Молль",
+    "en": "Jakob Moll"
+  },
+  "sort": {
+    "uk": "Молль Якоб",
+    "en": "Moll Jakob"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "співзасновник данського медіа Zetland, міжнародний директор Zetland Media",
+    "en": "co-founder of the Danish outlet Zetland, International Director of Zetland Media"
+  },
+  "summary": {
+    "uk": "Керував Zetland, коли медіа відкрито розповіло читачам про збитки й попросило привести нових учасників.",
+    "en": "Led Zetland when it told readers openly about its losses and asked them to bring in new members."
+  },
+  "bio": {
+    "uk": "У червні 2019 року, як директор Zetland, він оприлюднив доходи й витрати редакції. Після літньої кампанії, у якій учасники запрошували знайомих, медіа вийшло на невеликий прибуток."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Moll"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Membership Guide: How Zetland turned its members into powerful ambassadors",
+      "url": "https://membershipguide.org/case-study/how-zetland-turned-its-members-into-powerful-ambassadors-to-recruit-more-members/"
+    },
+    {
+      "title": "Zetland Media: People",
+      "url": "https://www.zetland.media/people"
+    }
+  ],
+  "updated": "2026-12-24",
+  "nameEvidence": {
+    "url": "https://www.zetland.media/our-story",
+    "quote": "Lea Korsgaard, Jakob Moll and Tav Klitgaard."
+  }
+}
