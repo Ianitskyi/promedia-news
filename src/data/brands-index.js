@@ -1272,6 +1272,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "iwmf",
+    "tag": "Міжнародний жіночий медійний фонд (IWMF)",
+    "aliases": [
+      "IWMF",
+      "International Women's Media Foundation"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Міжнародний жіночий медійний фонд (IWMF)",
+      "en": "International Women's Media Foundation (IWMF)"
+    },
+    "type": {
+      "uk": "міжнародна організація підтримки журналісток",
+      "en": "international organisation supporting women journalists"
+    },
+    "summary": {
+      "uk": "Дає журналісткам гранти, стипендії та екстрену допомогу, проводить тренінги з безпеки й вручає премії.",
+      "en": "Offers women journalists grants, fellowships and emergency aid, runs safety training and gives awards."
+    }
+  },
+  {
     "slug": "ifrum",
     "tag": "Міжнародний фонд відновлення українських медіа (IFRUM)",
     "aliases": [],
