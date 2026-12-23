@@ -1,0 +1,113 @@
+{
+  "slug": "pew-za-novynamy-stezhyt-tretyna-amerykantsiv",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-23T19:10:07.497Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обидві внесені правки точні й відповідають даним Pew. Фактичних помилок немає. Лишилися дві дрібні мовні правки: уточнити, якого опитування стосується вибірка 3488 осіб, і прибрати збіг «більш… більше».",
+    "factCheck": [
+      {
+        "claim": "31% дорослих у США стежать за новинами завжди або майже завжди, у 2016 році — 51%; дані оприлюднено 21 грудня",
+        "status": "confirmed",
+        "evidence": "Pew: 51% → 31%, публікація від 21 грудня 2026 року.",
+        "sourceUrl": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "fix": ""
+      },
+      {
+        "claim": "Від серпня 2025 року показник знизився на 5 пунктів",
+        "status": "confirmed",
+        "evidence": "Таблиця Pew: 36% у серпні 2025 року, 31% у червні 2026-го.",
+        "sourceUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.21_follow-news_topline.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "40% — час від часу, 18% — зрідка, 11% — майже ніколи; останніх стало більш ніж удвічі більше: було 5%",
+        "status": "confirmed",
+        "evidence": "Таблиця Pew: 40, 18 і 11%; у 2016 році «майже ніколи» — 5%, тобто зростання у 2,2 раза.",
+        "sourceUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.21_follow-news_topline.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "30–49 років: 20% проти 46%, найбільше падіння; до 30 років — 14%; від 65 років — 53% проти 75%",
+        "status": "confirmed",
+        "evidence": "Pew: зниження на 26 пунктів у групі 30–49 років, на 13, 21 і 22 — в інших.",
+        "sourceUrl": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "fix": ""
+      },
+      {
+        "claim": "Республіканці: 57% → 31%; демократи: 49% → 34%",
+        "status": "confirmed",
+        "evidence": "Pew подає ці частки разом із тими, хто схиляється до партії; слово «прихильники» це передає.",
+        "sourceUrl": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "fix": ""
+      },
+      {
+        "claim": "2019: 60% переважно шукали новини; 2025: 50% шукали, 49% натрапляли випадково",
+        "status": "confirmed",
+        "evidence": "Цифри збігаються зі статтею Pew.",
+        "sourceUrl": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "fix": ""
+      },
+      {
+        "claim": "У вересні загальнонаціональним медіа бодай певною мірою довіряли 62%, на 6 пунктів більше, ніж торік; у 2016 році — 76%",
+        "status": "confirmed",
+        "evidence": "Pew: 56% у вересні 2025-го, 62% у вересні 2026-го, 76% у лютому 2016-го. Це сума відповідей «дуже довіряю» і «певною мірою довіряю» інформації від цих медіа. «Бодай певною мірою» точно передає цю суму.",
+        "sourceUrl": "https://www.pewresearch.org/short-reads/2026/11/02/americans-trust-in-information-from-news-organizations-has-risen-in-the-past-year/",
+        "fix": ""
+      },
+      {
+        "claim": "3488 дорослих, 22–28 червня 2026 року, похибка 1,8 пункту",
+        "status": "confirmed",
+        "evidence": "Таблиця Pew: ті самі вибірка, дати й похибка.",
+        "sourceUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.21_follow-news_topline.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Діаграми динаміки (українська й англійська)",
+        "status": "confirmed",
+        "evidence": "Підписані значення 51, 52, 37 і 31% та положення решти точок відповідають таблиці Pew.",
+        "sourceUrl": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/12/SR_26.12.21_follow-news_topline.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Діаграми за віком (українська й англійська)",
+        "status": "confirmed",
+        "evidence": "27/14, 46/20, 61/40, 75/53% — збігаються з Pew.",
+        "sourceUrl": "https://www.pewresearch.org/short-reads/2026/12/21/since-2016-americans-have-become-much-less-likely-to-say-they-closely-follow-the-news/",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: Visviva, січень 2020 року, CC0",
+        "status": "confirmed",
+        "evidence": "Автора, ліцензію CC0, дату 15.01.2020 і місце (К-стріт, Вашингтон) підтвердила головна сесія через API Вікісховища; рецензент сам сторінку не відкрив. Візуально файл відповідає підпису.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:The_Hill_vending_box_DC.jpg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Центр опитав 3488 дорослих 22–28 червня 2026 року.",
+        "problem": "Речення стоїть одразу після абзацу про довіру, але та цифра — з іншого опитування Pew (14–20 вересня, 5193 дорослих). Читач може віднести вибірку й похибку до 62%.",
+        "fix": "«Про увагу до новин центр опитав 3488 дорослих 22–28 червня 2026 року.» Друге речення не змінювати."
+      },
+      {
+        "fragment": "стало більш ніж удвічі більше: було 5%",
+        "problem": "Збіг «більш… більше».",
+        "fix": "«Частка останніх за десять років зросла більш ніж удвічі: було 5%.»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "За новинами постійно стежить лише третина американців",
+      "Американці дедалі менше стежать за новинами",
+      "За десять років частка американців, які постійно стежать за новинами, впала з 51% до 31%"
+    ],
+    "illustration": []
+  }
+}
