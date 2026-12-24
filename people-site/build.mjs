@@ -9,7 +9,7 @@
 // Ліцензії NC/ND і «добросовісне використання» відкидаємо.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync, cpSync } from "node:fs";
-import { publishedLinks, filterMentions, relatedProfiles } from "../shared/published-links.mjs";
+import { publishedLinks, publishedSources, filterMentions, relatedProfiles } from "../shared/published-links.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -444,6 +444,7 @@ async function main() {
   const { mapping, byPerson } = articlesByPerson(articles);
   const published = publishedLinks();
   filterMentions(byPerson, published);
+  for (const p of people) p.sources = publishedSources(p.sources, published);
   const profiles = new Map(people.map(p => [p.slug, p]));
   for (const slug of articles.keys()) if (!published.has(slug)) articles.delete(slug);
   const photos = await resolvePhotos(people, articles);
@@ -479,7 +480,9 @@ async function main() {
   writeFileSync(join(DIST, "api", "redirects.json"), JSON.stringify(redirects, null, 2));
   // Статичні ресурси віддаються раніше за воркер, тож 301 робимо файлом _redirects (Cloudflare static assets).
   writeFileSync(join(DIST, "_redirects"), Object.entries(redirects).flatMap(([from, to]) =>
-    ["", "/en", "/crh"].flatMap(pre => [`${pre}/${from}/ ${pre}/${to}/ 301`, `${pre}/${from} ${pre}/${to}/ 301`])).join("\n") + "\n");
+    ["", "/en", "/crh"].flatMap(pre => [`${pre}/${from}/ ${pre}/${to}/ 301`, `${pre}/${from} ${pre}/${to}/ 301`]))
+    // Досьє є лише uk / en / crh: адреси з іншими мовними префіксами ведуть на англійську (замість 404).
+    .concat(["de", "pl", "fr"].map(l => `/${l}/* /en/:splat 301`)).join("\n") + "\n");
   const urls = LANGS.flatMap(lang => [`${prefix(lang)}/`, ...people.map(p => `${prefix(lang)}/${p.slug}/`)]);
   writeFileSync(join(DIST, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map(u => `  <url><loc>${SITE}${u}</loc></url>`).join("\n")}\n</urlset>\n`);
   writeFileSync(join(DIST, "404.html"), shell({ lang: "uk", title: "Сторінку не знайдено — Люди ПроМедіа", description: "", path: "/", body: `<main class="pp-wrap pp-person"><p class="pp-back"><a href="/">${T.uk.back}</a></p><h1>Сторінку не знайдено</h1></main>` }));

@@ -1441,7 +1441,11 @@ function localizedUrls(url) {
   const u = new URL(url);
   u.searchParams.delete("lang");
   const path = u.pathname.replace(/^\/(en|crh|de|pl|fr|ja)(?=\/|$)/, "") || "/";
-  const withLang = (lang) => `${u.origin}${langPrefix(lang)}${path}${u.search}`;
+  // Параметри кодуємо так само, як у посиланнях (?tag=…%20…), а не через «+»: інакше canonical
+  // не збігається з адресою і Google бачить два варіанти кожного тегу (Search Console, 24.12.2026).
+  const query = [...u.searchParams]
+    .map(([k, v]) => `${encodeURIComponent(k)}=${encodeURIComponent(v).replace(/'/g, "%27")}`).join("&");
+  const withLang = (lang) => `${u.origin}${langPrefix(lang)}${path}${query ? `?${query}` : ""}`;
   return { ukUrl: withLang("uk"), enUrl: withLang("en"), crhUrl: withLang("crh"), deUrl: withLang("de"), plUrl: withLang("pl"), frUrl: withLang("fr"), jaUrl: withLang("ja") };
 }
 
@@ -2239,7 +2243,8 @@ const MEDIA_BOX_SITE = { uk: "Сайт", en: "Website", crh: "Sayt", de: "Websit
 
 function localizedAtlasUrl(url, lang) {
   if (!url || lang === "uk") return url;
-  return url.replace(/^(https:\/\/atlas\.promedia\.report)\//, `$1/${lang}/`);
+  // Атлас має лише uk / en / crh: з німецької, польської, французької та японської ведемо на англійську.
+  return url.replace(/^(https:\/\/atlas\.promedia\.report)\//, `$1/${extLang(lang)}/`);
 }
 
 // Картка «Університети в матеріалі»: посилання на сторінку закладу в рейтингу журфаків.
@@ -2279,7 +2284,7 @@ function brandRows(tags, lang, media = []) {
 
 function universitiesBox(universities, lang) {
   if (!universities || !universities.length) return "";
-  const base = `https://ratings.promedia.report${lang === "uk" ? "" : `/${lang}`}/university.html?id=`;
+  const base = `https://ratings.promedia.report${langPrefix(extLang(lang))}/university.html?id=`;
   const rows = universities.map((u) => {
     const href = base + encodeURIComponent(u.id);
     const name = lang === "uk" ? u.name : (u.nameEn || u.name);

@@ -10,7 +10,7 @@
 // Логотипи беремо лише з вільними ліцензіями (CC BY, CC BY-SA, CC0, суспільне надбання), інакше — монограма.
 
 import { readFileSync, writeFileSync, mkdirSync, readdirSync, rmSync, existsSync, cpSync } from "node:fs";
-import { publishedLinks, filterMentions, relatedProfiles } from "../shared/published-links.mjs";
+import { publishedLinks, publishedSources, filterMentions, relatedProfiles } from "../shared/published-links.mjs";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
 
@@ -532,7 +532,9 @@ async function main() {
   if (INDEX_ONLY) return;
   const articles = loadArticles();
   const mentions = mentionsByBrand(brands, articles);
-  filterMentions(mentions, publishedLinks());
+  const published = publishedLinks();
+  filterMentions(mentions, published);
+  for (const b of brands) b.sources = publishedSources(b.sources, published);
   const mapping = JSON.parse(readFileSync(join(ROOT, "people", "article-people.json"), "utf8"));
   const profiles = new Map(readdirSync(join(ROOT, "people", "data")).filter(f => f.endsWith(".json")).map(f => {
     const p = JSON.parse(readFileSync(join(ROOT, "people", "data", f), "utf8"));
