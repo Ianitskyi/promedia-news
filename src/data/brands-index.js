@@ -8810,6 +8810,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "youcontrol",
+    "tag": "YouControl",
+    "aliases": [
+      "Ю-Контрол"
+    ],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "YouControl",
+      "en": "YouControl"
+    },
+    "type": {
+      "uk": "українська компанія, що аналізує відкриті дані про бізнес",
+      "en": "Ukrainian company that analyses open data about businesses"
+    },
+    "summary": {
+      "uk": "Аналітична система для перевірки компаній, підприємців і людей за даними з понад 220 офіційних джерел.",
+      "en": "Analytical system for checking companies, entrepreneurs and individuals using data from more than 220 official sources."
+    }
+  },
+  {
     "slug": "zaxid-net",
     "tag": "Zaxid.net",
     "aliases": [],

@@ -1,0 +1,48 @@
+{
+  "slug": "youcontrol",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "group",
+  "name": {
+    "uk": "YouControl",
+    "en": "YouControl"
+  },
+  "sort": {
+    "uk": "YouControl",
+    "en": "YouControl"
+  },
+  "aliases": [
+    "Ю-Контрол"
+  ],
+  "match": [
+    "YouControl"
+  ],
+  "type": {
+    "uk": "українська компанія, що аналізує відкриті дані про бізнес",
+    "en": "Ukrainian company that analyses open data about businesses"
+  },
+  "summary": {
+    "uk": "Аналітична система для перевірки компаній, підприємців і людей за даними з понад 220 офіційних джерел.",
+    "en": "Analytical system for checking companies, entrepreneurs and individuals using data from more than 220 official sources."
+  },
+  "bio": {
+    "uk": "YouControl — українська система, яка збирає дані з відкритих джерел і формує досьє на компанії та підприємців. Її розробку почали в листопаді 2013 року, а компанію «Ю-Контрол» зареєстрували у вересні 2014 року. Засновник — Сергій Мільман.\n\nКомпанія заробляє на платних тарифах для бізнесу, а частину каталогів відкриває безкоштовно. У квітні 2022 року вона запустила платформу RuAssets, яка шукає російські й білоруські активи.\n\nУ грудні 2025 року представник YouControl виступив проти повного видалення даних про оборонні підприємства з відкритих джерел.",
+    "en": "YouControl is a Ukrainian system that collects data from open sources and compiles files on companies and entrepreneurs. Development began in November 2013, and the company was registered in September 2014. Its founder is Serhii Milman.\n\nThe company earns money from paid plans for businesses and keeps some of its catalogues free. In April 2022 it launched RuAssets, a platform that looks for Russian and Belarusian assets.\n\nIn December 2025 a YouControl representative spoke out against the complete removal of data about defence companies from open sources."
+  },
+  "website": "https://youcontrol.com.ua",
+  "sources": [
+    {
+      "title": "YouControl: про компанію",
+      "url": "https://youcontrol.com.ua/about_us/"
+    },
+    {
+      "title": "Forbes Україна: YouControl",
+      "url": "https://forbes.ua/profile/youcontrol-899"
+    },
+    {
+      "title": "YouControl: колонка Данила Глоби (2025)",
+      "url": "https://youcontrol.com.ua/articles/tini-nad-oboronkoiu-chomu-totalne-vydalennia-danykh-pro-oboronni-kompaniyi-%E2%80%94-pohana-ideia/"
+    }
+  ],
+  "updated": "2026-12-24"
+}
