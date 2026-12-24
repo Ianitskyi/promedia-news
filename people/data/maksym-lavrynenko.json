@@ -1,0 +1,51 @@
+{
+  "slug": "maksym-lavrynenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Максим Лавриненко",
+    "en": "Maksym Lavrynenko"
+  },
+  "sort": {
+    "uk": "Лавриненко Максим",
+    "en": "Lavrynenko Maksym"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник мережі телеграм-каналів «Труха», видавець сайту truexa.com",
+    "en": "founder of the Trukha Telegram channel network, publisher of truexa.com"
+  },
+  "summary": {
+    "uk": "Засновник і офіційний власник мережі телеграм-каналів «Труха», видавець її новинного сайту.",
+    "en": "Founder and official owner of the Trukha Telegram channel network and publisher of its news site."
+  },
+  "bio": {
+    "uk": "Максим Лавриненко створив «Труху» 2019 року як харківський телеграм-канал. Тепер це медіагрупа з десятками загальнонаціональних і регіональних каналів. У грудні 2026 року мережа запустила новинний сайт truexa.com, де він указаний як видавець.\n\nЖурналісти NGL.media та «Ґрунту» у 2023 році, а згодом «Українська правда» писали, що справжні власники мережі можуть бути іншими. Максим Лавриненко називає себе її власником і заперечує продаж."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Труха»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://truexa.com/about",
+    "quote": "Засновник – Максим Лавриненко."
+  },
+  "sources": [
+    {
+      "title": "«Труха»: про нас",
+      "url": "https://truexa.com/about"
+    },
+    {
+      "title": "«Детектор медіа»: «Труха» запустила власний новинний сайт (24.12.2026)",
+      "url": "https://detector.media/infospace/article/254956/2026-12-24-trukha-zapustyla-vlasnyy-novynnyy-sayt/"
+    },
+    {
+      "title": "«Детектор медіа»: про розслідування «Української правди» (24.12.2026)",
+      "url": "https://detector.media/infospace/article/254946/2026-12-24-arakhamiya-ta-eksnardep-abramovych-mozhut-buty-spivvlasnykamy-merezhi-trukha-ukrainska-pravda/"
+    }
+  ],
+  "updated": "2026-12-24"
+}
