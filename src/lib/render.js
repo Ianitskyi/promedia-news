@@ -2284,9 +2284,9 @@ function brandRows(tags, lang, media = []) {
 
 function universitiesBox(universities, lang) {
   if (!universities || !universities.length) return "";
-  const base = `https://ratings.promedia.report${langPrefix(extLang(lang))}/university.html?id=`;
+  const base = `https://ratings.promedia.report${langPrefix(extLang(lang))}/university/`;
   const rows = universities.map((u) => {
-    const href = base + encodeURIComponent(u.id);
+    const href = `${base}${encodeURIComponent(u.id)}/`;
     const name = lang === "uk" ? u.name : (u.nameEn || u.name);
     const initials = u.short || String(name).split(/\s+/).map(w => w[0]).slice(0, 2).join("");
     return `<li class="people-box-item media-box-item">
