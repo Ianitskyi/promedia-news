@@ -11,6 +11,15 @@ export function filterMentions(mapping, published) {
   for (const [key, list] of mapping) mapping.set(key, list.filter(a => published.has(a.slug)));
 }
 
+// Our own articles listed as a profile source stay hidden until they are published:
+// a scheduled or on-hold article must not leak its headline or produce a 404 link.
+export function publishedSources(sources, published) {
+  return (sources || []).filter(s => {
+    const m = String(s.url || "").match(/^https:\/\/news\.promedia\.report(?:\/(?:en|crh|de|pl|fr|ja))?\/article\/([^/?#]+)/);
+    return !m || published.has(m[1]);
+  });
+}
+
 // Co-mentions do not imply affiliation. Rank by the number of shared articles.
 export function relatedProfiles(mentions, index, profiles, exclude) {
   const scores = new Map();

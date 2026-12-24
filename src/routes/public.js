@@ -40,6 +40,7 @@ async function popularList(db, lang) {
     return hit ? hit.list : [];
   }
 }
+const MIN_INDEXED_TAG_STORIES = 3;
 const LANG_PATH = /^\/(en|crh|de|pl|fr|ja)(?=\/|$)/;
 
 function getLang(url) {
@@ -610,6 +611,9 @@ ${entries.slice(0, 1000).join("\n")}
     const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
     if (!availability) return html(markup);
     if (!results.length) return unindexedPage(markup, 200);
+    // Сторінка тегу з 1–2 матеріалами майже порожня: читачам показуємо, пошуковикам — noindex, follow
+    // (Search Console, 24.12.2026). Щойно матеріалів стане MIN_INDEXED_TAG_STORIES, вона індексується знову.
+    if (tag && !topic && results.length < MIN_INDEXED_TAG_STORIES) return unindexedPage(markup, 200);
     return html(markup.replace(/<link rel="alternate" hreflang="(de|pl|fr|ja)"[^>]*>/g,
       (link, locale) => availability[locale] ? link : ""));
   }

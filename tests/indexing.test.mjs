@@ -1,0 +1,50 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import { renderArticlePage, renderHomepage } from "../src/lib/render.js";
+import { handlePublicRoute } from "../src/routes/public.js";
+import { publishedSources } from "../shared/published-links.mjs";
+
+const baseUrl = "https://news.promedia.report";
+const story = (id) => ({ id, slug: `s${id}`, title: "Новина", title_en: "News", title_de: "Nachricht", body_md: "Текст", body_md_de: "Text",
+  tags: '["Слов\'янськ (місто)"]', card_style: "auto", published_at: "2026-12-01T10:00:00Z" });
+const canonical = (html) => html.match(/<link rel="canonical" href="([^"]+)"/)?.[1].replace(/&#39;/g, "'").replace(/&amp;/g, "&");
+
+test("Tag page canonical is exactly the address the browser requests for the tag link", () => {
+  for (const tag of ["Штучний інтелект", "Слов'янськ (місто)", "R&D + AI", 'Тег "із лапками"']) {
+    for (const [lang, prefix] of [["uk", ""], ["en", "/en"], ["de", "/de"]]) {
+      const html = renderHomepage({ articles: [story(1)], lang, activeTag: tag, baseUrl });
+      assert.equal(canonical(html), new URL(`${baseUrl}${prefix}/?tag=${encodeURIComponent(tag)}`).href);
+    }
+  }
+});
+
+test("Pages without parameters keep a clean canonical", () => {
+  assert.equal(canonical(renderHomepage({ articles: [story(1)], lang: "en", baseUrl })), `${baseUrl}/en/`);
+});
+
+test("Media and university cards link to English where the sister site has no such language", () => {
+  const media = [{ name: "Медіа", atlasUrl: "https://atlas.promedia.report/media/atlas-x" }];
+  const universities = [{ id: "ucu", name: "УКУ" }];
+  for (const [lang, prefix] of [["uk", ""], ["en", "/en"], ["crh", "/crh"], ["de", "/en"], ["pl", "/en"], ["fr", "/en"], ["ja", "/en"]]) {
+    const html = renderArticlePage({ article: story(1), lang, baseUrl, relatedMediaNames: media, relatedUniversities: universities });
+    assert.ok(html.includes(`"https://atlas.promedia.report${prefix}/media/atlas-x"`), lang);
+    assert.ok(html.includes(`"https://ratings.promedia.report${prefix}/university.html?id=ucu"`), lang);
+  }
+});
+
+test("Tag pages with one or two stories are noindex, three or more are indexed", async () => {
+  for (const [count, noindex] of [[1, true], [2, true], [3, false]]) {
+    const rows = Array.from({ length: count }, (_, i) => story(i + 1));
+    const DB = { prepare: (sql) => ({ bind: () => ({ all: async () => ({ results: /count\(\*\)/.test(sql) ? [{ total: count, de: count, pl: 0, fr: 0, ja: 0 }] : rows }) }) }) };
+    const url = new URL(`${baseUrl}/?tag=test`);
+    const res = await handlePublicRoute(new Request(url), { DB }, url);
+    assert.equal(res.status, 200);
+    assert.equal(res.headers.get("x-robots-tag") === "noindex", noindex);
+    assert.equal(/name="robots" content="noindex, follow"/.test(await res.text()), noindex);
+  }
+});
+
+test("Profile sources never expose our unpublished articles", () => {
+  const src = ["https://news.promedia.report/article/live", "https://news.promedia.report/en/article/draft", "https://news.promedia.report/article/draft", "https://example.org/article/draft"].map(url => ({ url }));
+  assert.deepEqual(publishedSources(src, new Set(["live"])).map(s => s.url), [src[0].url, src[3].url]);
+});
