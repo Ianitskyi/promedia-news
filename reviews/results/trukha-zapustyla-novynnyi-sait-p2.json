@@ -1,0 +1,137 @@
+{
+  "slug": "trukha-zapustyla-novynnyi-sait",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-24T16:56:25.925Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкові зауваження до тексту з першого проходу враховано, нові речення відповідають джерелам. У тексті новини суттєвих правок немає. Лишилися дві правки в картці «Труха». Оригінал «Української правди» рецензентові не відкрився: абзац звірено лише за переказом «Детектора медіа», тож перед випуском його має звірити людина.",
+    "factCheck": [
+      {
+        "claim": "NGL.media та «Ґрунт» у 2023 році: Максим Лавриненко, найімовірніше, не справжній власник",
+        "status": "confirmed",
+        "evidence": "Автори називають імовірним справжнім власником іншу людину й самі вживають «highly likely». Обережність передано правильно.",
+        "sourceUrl": "https://ngl.media/en/2023/09/05/trukha-true-colors-revealed/",
+        "fix": ""
+      },
+      {
+        "claim": "Максим Лавриненко наполягав, що мережа належить лише йому",
+        "status": "confirmed",
+        "evidence": "NGL.media: «I'm the only founder of the channel and its sole owner.»",
+        "sourceUrl": "https://ngl.media/en/2023/09/05/trukha-true-colors-revealed/",
+        "fix": ""
+      },
+      {
+        "claim": "Цього літа з'явилися повідомлення, що «Труху» купив криптопідприємець Микола Удянський; обидва заперечили",
+        "status": "confirmed",
+        "evidence": "The Page, 16.06.2026: заява Сергія Стерненка й публікація Forbes Україна про можливу угоду; Микола Удянський заперечив купівлю, Максим Лавриненко назвав повідомлення фейком.",
+        "sourceUrl": "https://thepage.ua/ua/news/truha-mogla-perejti-do-novogo-vlasnika-hto-takij-udyanskij",
+        "fix": ""
+      },
+      {
+        "claim": "Нацрада скасувала реєстрацію на звернення компаній",
+        "status": "confirmed",
+        "evidence": "«на звернення компаній»; 31 канал ТОВ і один ФОП.",
+        "sourceUrl": "https://webportal.nrada.gov.ua/informatsiya-pro-skasuvannya-reyestratsij-ta-anulyuvannya-litsenziyi-11/",
+        "fix": ""
+      },
+      {
+        "claim": "Посади Андрія Хрустальова за даними «Детектора медіа»",
+        "status": "confirmed",
+        "evidence": "Факт і атрибуція правильні.",
+        "sourceUrl": "https://detector.media/infospace/article/254956/2026-12-24-trukha-zapustyla-vlasnyy-novynnyy-sayt/",
+        "fix": ""
+      },
+      {
+        "claim": "19% споживачів новин — більше, ніж будь-яке інше джерело",
+        "status": "confirmed",
+        "evidence": "Forbes Україна: «Труху» називали найчастіше; далі «1+1» — 9%.",
+        "sourceUrl": "https://forbes.ua/news/kozen-piatii-ukrayinec-otrimuje-novini-cerez-si-telegram-zalisajetsia-liderom-sered-dzerel-doslidzennia-04112026-43503",
+        "fix": ""
+      },
+      {
+        "claim": "УП про можливих співвласників; заперечення Давида Арахамії",
+        "status": "confirmed",
+        "evidence": "Збігається з переказом «Детектора медіа». Оригінал УП рецензентові не відкрився.",
+        "sourceUrl": "https://detector.media/infospace/article/254946/2026-12-24-arakhamiya-ta-eksnardep-abramovych-mozhut-buty-spivvlasnykamy-merezhi-trukha-ukrainska-pravda/",
+        "fix": "Людина звіряє абзац з оригіналом https://www.pravda.com.ua/news/2026/12/23/8069208/; якщо там є відповіді Ігоря Абрамовича чи Антона Кравчука, додати їх."
+      },
+      {
+        "claim": "Севгіль Мусаєва заявляла про кампанію каналів «Трухи» проти редакції",
+        "status": "confirmed",
+        "evidence": "Звірено за новиною ProMedia від 27.11.2026; сама колонка не відкрилася.",
+        "sourceUrl": "https://news.promedia.report/article/up-zaiavliaie-pro-tysk-cherez-rozsliduvannia-pro-arakhamiiu",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє Максима Лавриненка",
+        "status": "confirmed",
+        "evidence": "Нове формулювання про засновника й джерело NGL.media правильні.",
+        "sourceUrl": "https://ngl.media/en/2023/09/05/trukha-true-colors-revealed/",
+        "fix": ""
+      },
+      {
+        "claim": "Картка: «скасувала ці реєстрації на звернення власників»",
+        "status": "doubtful",
+        "evidence": "Нацрада пише «на звернення компаній». У новині це вже виправлено, у картці — ні.",
+        "sourceUrl": "https://webportal.nrada.gov.ua/informatsiya-pro-skasuvannya-reyestratsij-ta-anulyuvannya-litsenziyi-11/",
+        "fix": "«скасувала ці реєстрації на звернення компаній»"
+      },
+      {
+        "claim": "Картка: реєстрація в січні 2026 року",
+        "status": "confirmed",
+        "evidence": "Forbes Україна, 09.01.2026: «Труха Україна», заявник — ФОП Лавриненко М. А. Цього джерела в sources немає, а «Детектор медіа» підтверджує лише лютий.",
+        "sourceUrl": "https://forbes.ua/news/telegram-kanali-trukha-ukraina-fk-metalist-ta-instagram-milevskogo-otrimati-status-onlayn-media-09012026-35407",
+        "fix": "Додати статтю Forbes Україна від 09.01.2026 до sources."
+      },
+      {
+        "claim": "Картка: заява Михайла Федорова в липні 2026 року",
+        "status": "confirmed",
+        "evidence": "Суспільне, 16.07.2026; фраза «системну інформаційну атаку» — із заголовка. 15 липня він підтвердив, що залишає посаду міністра оборони.",
+        "sourceUrl": "https://suspilne.media/1356654-hto-kupiv-truhu-fedorov-zaaviv-pro-sistemnu-informacijnu-ataku/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Пан Максим указаний на сайті як видавець.",
+        "problem": "Канцелярит; необов'язкова правка.",
+        "fix": "Видавець сайту — сам пан Максим."
+      },
+      {
+        "fragment": "серед трьох своїх основних джерел новин її назвали 19% споживачів новин",
+        "problem": "«Новин» двічі; необов'язкова правка.",
+        "fix": "серед трьох своїх основних джерел новин її назвали 19% тих, хто стежить за новинами"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Першоджерело треба відкрити",
+        "fragment": "«Українська правда» [написала](https://www.pravda.com.ua/news/2026/12/23/8069208/)",
+        "fix": "Перед випуском редактор відкриває сторінку УП і звіряє абзац. Якщо не вдасться, послатися на «Детектор медіа»."
+      },
+      {
+        "rule": "Географічний контекст заголовків для перекладу",
+        "fragment": "Мережа телеграм-каналів «Труха» запустила новинний сайт",
+        "fix": "Для перекладів: «Ukraine's Trukha Telegram network launches a news website». Українського заголовка це не стосується."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Мережа телеграм-каналів «Труха» запустила новинний сайт",
+      "«Труха» вийшла за межі Telegram і запустила новинний сайт"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Кінцевий файл обкладинки переглянуто: два портрети, порядок збігається з підписом на truexa.com/about. За повідомленням координатора, обкладинку надав і вибрав редактор. Логотип для картки медіа теж переглянуто: це напис «Труха» з жовтою блискавкою.",
+        "whereInText": "обкладинка",
+        "sourceHint": "https://truexa.com/about"
+      }
+    ]
+  }
+}
