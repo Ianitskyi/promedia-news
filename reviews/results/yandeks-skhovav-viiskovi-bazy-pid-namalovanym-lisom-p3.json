@@ -1,0 +1,91 @@
+{
+  "slug": "yandeks-skhovav-viiskovi-bazy-pid-namalovanym-lisom",
+  "kind": "news",
+  "pass": 3,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-24T13:46:12.540Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Перевірено лише новий абзац про YouControl і його місце в тексті. Фактичних помилок не знайдено: цитата, ім'я, посада й місяць збігаються зі сторінкою YouControl. Потрібні дрібні правки: дати джерело до речення про рішення уряду, переставити абзац, додати YouControl до рядка джерел, перенести абзац в англійську та кримськотатарську версії. Не прочитано: pravo.ua (помилка сайту), zakon.rada.gov.ua і thedefender.media (забороняють автоматичне читання). Текст самої постанови не звірено, лише повідомлення уряду та ЛІГА:ЗАКОН.",
+    "factCheck": [
+      {
+        "claim": "«зникнення компанії з публічного поля — не маскування, а сигнал»",
+        "status": "confirmed",
+        "evidence": "На сторінці: «Якщо коротко: зникнення компанії з публічного поля — не маскування, а сигнал.» Цитата дослівна.",
+        "sourceUrl": "https://youcontrol.com.ua/articles/tini-nad-oboronkoiu-chomu-totalne-vydalennia-danykh-pro-oboronni-kompaniyi-%E2%80%94-pohana-ideia/",
+        "fix": ""
+      },
+      {
+        "claim": "сигнал «для ворога, який стежить за змінами в базах даних»",
+        "status": "confirmed",
+        "evidence": "На сторінці: «Ворог аналізує зміни в базах даних: якщо компанія, яка роками існувала в реєстрах, раптом зникає…» Переказ точний.",
+        "sourceUrl": "https://youcontrol.com.ua/articles/tini-nad-oboronkoiu-chomu-totalne-vydalennia-danykh-pro-oboronni-kompaniyi-%E2%80%94-pohana-ideia/",
+        "fix": ""
+      },
+      {
+        "claim": "Заступник директора YouControl із правових питань Данило Глоба",
+        "status": "confirmed",
+        "evidence": "На сторінці: «заступник директора з правових питань компанії YouControl, адвокат, PhD», ім'я написане повністю.",
+        "sourceUrl": "https://youcontrol.com.ua/articles/tini-nad-oboronkoiu-chomu-totalne-vydalennia-danykh-pro-oboronni-kompaniyi-%E2%80%94-pohana-ideia/",
+        "fix": ""
+      },
+      {
+        "claim": "написав у грудні 2025 року",
+        "status": "confirmed",
+        "evidence": "Сторінка YouControl датована 18 грудня 2025 року. Там сказано, що статтю підготовлено спеціально для «Юридичної практики»; дату на pravo.ua звірити не вдалося.",
+        "sourceUrl": "https://youcontrol.com.ua/articles/tini-nad-oboronkoiu-chomu-totalne-vydalennia-danykh-pro-oboronni-kompaniyi-%E2%80%94-pohana-ideia/",
+        "fix": ""
+      },
+      {
+        "claim": "З жовтня 2025 року уряд дозволяє тимчасово обмежувати доступ до інформації про оборонні підприємства",
+        "status": "confirmed",
+        "evidence": "Уряд повідомив про рішення 3 жовтня 2025 року: обмеження діють на час воєнного стану. За ЛІГА:ЗАКОН, це постанова № 1257, чинна з 4 жовтня; критично важливі підприємства ОПК подають запит до Міноборони. Текст на zakon.rada.gov.ua не прочитано.",
+        "sourceUrl": "https://www.kmu.gov.ua/news/uriad-posyliuie-zakhyst-ukrainskykh-zbroiariv-vid-rosiiskykh-atak-i-dyversii",
+        "fix": ""
+      },
+      {
+        "claim": "Порядок чинний у грудні 2026 року (на це вказує теперішній час «дозволяє»)",
+        "status": "unverifiable",
+        "evidence": "Повідомлень про скасування не знайдено, а строк прив'язано до воєнного стану. Статус на zakon.rada.gov.ua перевірити не вдалося. У березні 2026 року Мінцифри оприлюднило окремий проєкт про обмеження доступу до реєстрів; у прочитаному № 1257 не згадано.",
+        "sourceUrl": "https://biz.ligazakon.net/news/239481_uryad-obmezhiv-dostup-do-danikh-z-publchnikh-restrv-pro-pdprimstva-opk",
+        "fix": "Відкрити картку постанови № 1257 вручну й перевірити позначку «Чинний»."
+      },
+      {
+        "claim": "YouControl заробляє на аналізі відкритих даних про бізнес",
+        "status": "confirmed",
+        "evidence": "Сервіс збирає дані офіційних реєстрів у досьє компаній; на сайті є розділ «Тарифи».",
+        "sourceUrl": "https://youcontrol.com.ua/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "З жовтня 2025 року уряд дозволяє тимчасово обмежувати доступ до інформації про оборонні підприємства.",
+        "fix": "З жовтня 2025 року уряд [дозволяє](https://www.kmu.gov.ua/news/uriad-posyliuie-zakhyst-ukrainskykh-zbroiariv-vid-rosiiskykh-atak-i-dyversii) на час воєнного стану обмежувати доступ до інформації про оборонні підприємства."
+      },
+      {
+        "rule": "Джерела в технічній примітці",
+        "fragment": "За матеріалами The New York Times, допису Аріка Толера в X, «Мілітарного» та УНН.",
+        "fix": "За матеріалами The New York Times, допису Аріка Толера в X, «Мілітарного», УНН, YouControl та Кабінету Міністрів України."
+      },
+      {
+        "rule": "Мовні версії відповідають українській",
+        "fragment": "В Україні про схожий ризик попереджала компанія YouControl",
+        "fix": "У полях bodyMdEn і bodyMdCrh цього абзацу немає. Додати переклад і так само оновити рядок джерел."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Поміняти місцями два останні абзаци: спершу «Пан Арік працює в команді…», потім абзац про YouControl.",
+        "why": "Зараз український контекст вклинюється між розповіддю про розслідування і довідкою про його автора, і «Пан Арік» звучить одразу після Данила Глоби."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
