@@ -1,0 +1,47 @@
+{
+  "slug": "andrii-khrustalov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Андрій Хрустальов",
+    "en": "Andrii Khrustalov"
+  },
+  "sort": {
+    "uk": "Хрустальов Андрій",
+    "en": "Khrustalov Andrii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "головний редактор новинного сайту «Труха»",
+    "en": "editor-in-chief of the Trukha news site"
+  },
+  "summary": {
+    "uk": "Головний редактор сайту «Труха». Раніше очолював «Кореспондент», «Комсомольську правду в Україні» та «Вести».",
+    "en": "Editor-in-chief of the Trukha news site. Previously headed Korrespondent, Komsomolskaya Pravda in Ukraine and Vesti."
+  },
+  "bio": {
+    "uk": "Андрій Хрустальов — головний редактор новинного сайту truexa.com, який мережа телеграм-каналів «Труха» запустила в грудні 2026 року. Пише про політику.\n\nЗа даними «Детектора медіа», у різний час очолював журнал «Кореспондент», тижневик «АиФ в Україні», газети «Взгляд» і «Комсомольська правда в Україні» та сайт «Вести»."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Труха»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://truexa.com/about",
+    "quote": "Головний редактор – Андрій Хрустальов."
+  },
+  "sources": [
+    {
+      "title": "«Труха»: про нас",
+      "url": "https://truexa.com/about"
+    },
+    {
+      "title": "«Детектор медіа»: «Труха» запустила власний новинний сайт (24.12.2026)",
+      "url": "https://detector.media/infospace/article/254956/2026-12-24-trukha-zapustyla-vlasnyy-novynnyy-sayt/"
+    }
+  ],
+  "updated": "2026-12-24"
+}

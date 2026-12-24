@@ -2047,13 +2047,14 @@ export const BRANDS = [
       "en": "Trukha"
     },
     "type": {
-      "uk": "український телеграм-канал",
-      "en": "Ukrainian Telegram channel"
+      "uk": "українська мережа телеграм-каналів і новинний сайт",
+      "en": "Ukrainian Telegram channel network and news site"
     },
     "summary": {
-      "uk": "Популярний український телеграм-канал, зареєстрований у Нацраді як онлайн-медіа «Труха Україна».",
-      "en": "Popular Ukrainian Telegram channel, registered with the National Council as the online media outlet Trukha Ukraina."
-    }
+      "uk": "Мережа українських телеграм-каналів, яка в грудні 2026 року запустила новинний сайт truexa.com.",
+      "en": "A network of Ukrainian Telegram channels that launched the news site truexa.com in December 2026."
+    },
+    "logo": "https://brands.promedia.report/logos/trukha.png"
   },
   {
     "slug": "tsn",

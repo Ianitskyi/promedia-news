@@ -664,6 +664,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-khrustalov",
+    "tag": "Андрій Хрустальов",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Хрустальов",
+      "en": "Andrii Khrustalov"
+    },
+    "role": {
+      "uk": "головний редактор новинного сайту «Труха»",
+      "en": "editor-in-chief of the Trukha news site"
+    },
+    "summary": {
+      "uk": "Головний редактор сайту «Труха». Раніше очолював «Кореспондент», «Комсомольську правду в Україні» та «Вести».",
+      "en": "Editor-in-chief of the Trukha news site. Previously headed Korrespondent, Komsomolskaya Pravda in Ukraine and Vesti."
+    }
+  },
+  {
     "slug": "andrii-shestak",
     "tag": "Андрій Шестак",
     "aliases": [
@@ -6690,6 +6707,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Один з авторів розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
       "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+    }
+  },
+  {
+    "slug": "maksym-lavrynenko",
+    "tag": "Максим Лавриненко",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Лавриненко",
+      "en": "Maksym Lavrynenko"
+    },
+    "role": {
+      "uk": "засновник мережі телеграм-каналів «Труха», видавець сайту truexa.com",
+      "en": "founder of the Trukha Telegram channel network, publisher of truexa.com"
+    },
+    "summary": {
+      "uk": "Засновник і офіційний власник мережі телеграм-каналів «Труха», видавець її новинного сайту.",
+      "en": "Founder and official owner of the Trukha Telegram channel network and publisher of its news site."
     }
   },
   {
