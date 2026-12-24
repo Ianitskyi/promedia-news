@@ -11,12 +11,12 @@
     "Рубрика"
   ],
   "cover": {
-    "url": "/img/news/2026-12-24-leopard-mini-rubryka.jpg",
+    "url": "/img/news/2026-12-24-khukhu-mini-kolazh.jpg",
     "sourceUrl": "https://rubryka.com/2026/12/24/kytajskyj-bloger-vidmovyvsya-vid-leoparda-yakogo-razom-z-tygrytseyu-utrymuvav-v-pryvatnomu-budynku-na-kyyivshhyni/",
-    "licence": "скриншот відео із соцмережі, опублікований у статті «Рубрики», на яку посилається новина; файл статті надав редактор 24.12.2026; кадр обрізано",
-    "alt": "Морда плямистого леопарда зблизька з відкритою пащею",
+    "licence": "колаж ProMedia: ліворуч фото Миколи Тимченка / «Рубрика», використане з дозволу правовласника (новина ProMedia 09.12.2026); праворуч скриншот відео із соцмережі зі статті «Рубрики», на яку посилається новина; кадри обрізано",
+    "alt": "Два фото поруч: ліворуч біла тигриця стоїть на соломі, праворуч плямистий леопард зблизька з відкритою пащею на сходах",
     "caption": {
-      "uk": "Леопард Міні на відео із соцмереж, уже без іклів. Фото: скриншот, [«Рубрика»](https://rubryka.com/2026/12/24/kytajskyj-bloger-vidmovyvsya-vid-leoparda-yakogo-razom-z-tygrytseyu-utrymuvav-v-pryvatnomu-budynku-na-kyyivshhyni/)."
+      "uk": "Ліворуч — тигриця Хуху в Центрі порятунку диких тварин, праворуч — леопард Міні на відео із соцмереж, уже без іклів. Фото: Микола Тимченко / [«Рубрика»](https://rubryka.com/2026/12/07/tygr/); скриншот — [«Рубрика»](https://rubryka.com/2026/12/24/kytajskyj-bloger-vidmovyvsya-vid-leoparda-yakogo-razom-z-tygrytseyu-utrymuvav-v-pryvatnomu-budynku-na-kyyivshhyni/). Колаж: ProMedia."
     },
     "focus": {
       "desktop": {
@@ -44,7 +44,7 @@
   ],
   "decision": "Andrii Ianitskyi",
   "preparedAt": "2026-12-24",
-  "revision": "2026-12-24-v6",
+  "revision": "2026-12-24-v7",
   "selfCheck": [
     {
       "lesson": "fact-sources",
