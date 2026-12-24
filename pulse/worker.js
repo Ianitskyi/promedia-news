@@ -1,3 +1,4 @@
+import { BOT_MAX_ENGAGED, BOT_MIN_SESSIONS, pickBotCountries } from "./bots.js";
 import { handleStat, isStatHost } from "./stat.js";
 // «Пульс ПроМедіа» — див. wrangler.toml.
 // Маршрути:
@@ -249,10 +250,45 @@ function periodOf({ days = 1, start_date = "", end_date = "" } = {}) {
   return { range: { startDate: d === 1 ? "today" : `${d - 1}daysAgo`, endDate: "today" }, label: d === 1 ? "сьогодні (за Києвом)" : `останні ${d} дн.` };
 }
 
-async function pulseToday(env, { host = "", days = 1, start_date = "", end_date = "" } = {}) {
+// Чистка від ботів (прохання Андрія Яніцького, 24.12.2026: «показуй статистику без Сінгапура, без ботів»).
+// GA4 не дає ознаки «бот» для окремого відвідувача, тому відсіюємо групи трафіку, а не людей:
+// прямі заходи (без джерела) з країни, де за період їх щонайменше BOT_MIN_SESSIONS і «залучених»
+// (10+ секунд або 2+ сторінки) менше ніж BOT_MAX_ENGAGED. Прямі заходи із Сінгапуру — завжди.
+// Відвідувачі з тієї ж країни, що прийшли з Google, соцмереж чи посилання, лишаються.
+// Україну не відсіюємо ніколи. Це оцінка, а не точний підрахунок.
+const exact = (fieldName, value) => ({ filter: { fieldName, stringFilter: { matchType: "EXACT", value } } });
+const allOf = (list) => (list.length ? { dimensionFilter: list.length === 1 ? list[0] : { andGroup: { expressions: list } } } : {});
+
+async function trafficFilter(env, dateRanges, host, bots) {
+  const base = host ? [exact("hostName", host)] : [];
+  if (bots === "include") return { filter: allOf(base), info: { bots: "include" } };
+  const direct = await ga(env, "runReport", {
+    dateRanges, dimensions: [{ name: "country" }],
+    metrics: [{ name: "sessions" }, { name: "engagedSessions" }, { name: "activeUsers" }],
+    orderBys: [{ metric: { metricName: "sessions" }, desc: true }], limit: 250,
+    ...allOf([...base, exact("sessionSource", "(direct)")]),
+  }).then(rowsOf);
+  const bad = pickBotCountries(direct);
+  const show = (r) => ({ country: r.country, sessions: r.sessions, users: r.activeUsers, engaged_pct: r.sessions ? Math.round(100 * r.engagedSessions / r.sessions) : 0 });
+  const cut = bad.length ? [{ notExpression: { andGroup: { expressions: [
+    exact("sessionSource", "(direct)"),
+    { filter: { fieldName: "country", inListFilter: { values: bad.map((r) => r.country) } } },
+  ] } } }] : [];
+  return {
+    filter: allOf([...base, ...cut]),
+    info: {
+      bots: "exclude",
+      rule: `Відсіяно прямі заходи з країн, де залучених менше ніж ${BOT_MAX_ENGAGED * 100}% (від ${BOT_MIN_SESSIONS} сеансів), і всі прямі заходи із Сінгапуру. Оцінка, не точний підрахунок.`,
+      excluded_direct: bad.map(show),
+      kept_direct: direct.filter((r) => !bad.includes(r)).slice(0, 10).map(show),
+    },
+  };
+}
+
+async function pulseToday(env, { host = "", days = 1, start_date = "", end_date = "", bots = "exclude" } = {}) {
   const per = periodOf({ days, start_date, end_date });
   const dateRanges = [per.range];
-  const filter = host ? { dimensionFilter: { filter: { fieldName: "hostName", stringFilter: { matchType: "EXACT", value: host } } } } : {};
+  const { filter, info } = await trafficFilter(env, dateRanges, host, bots);
   const rep = (dims, metrics, limit, extra = {}) =>
     ga(env, "runReport", {
       dateRanges, dimensions: dims.map((name) => ({ name })), metrics: metrics.map((name) => ({ name })),
@@ -271,6 +307,7 @@ async function pulseToday(env, { host = "", days = 1, start_date = "", end_date 
     period: per.label,
     scope: host || "усі сайти ПроМедіа",
     note: "Стандартні звіти GA4 оновлюються із затримкою (зазвичай кілька десятків хвилин).",
+    traffic_filter: info,
     users: t.activeUsers || 0,
     pageviews: t.screenPageViews || 0,
     sessions: t.sessions || 0,
@@ -504,11 +541,12 @@ async function todayPart(env, part, args) {
   if (part === "daily") {
     const per = periodOf(args);
     const host = args.host || "";
+    const { filter } = await trafficFilter(env, [per.range], host, args.bots);
     const rep = await ga(env, "runReport", {
       dateRanges: [per.range], dimensions: [{ name: "date" }],
       metrics: [{ name: "activeUsers" }, { name: "screenPageViews" }],
       orderBys: [{ dimension: { dimensionName: "date" } }], limit: 1000,
-      ...(host ? { dimensionFilter: { filter: { fieldName: "hostName", stringFilter: { matchType: "EXACT", value: host } } } } : {}),
+      ...filter,
     });
     return { rows: rowsOf(rep).map((r) => ({ date: `${r.date.slice(0, 4)}-${r.date.slice(4, 6)}-${r.date.slice(6, 8)}`, users: r.activeUsers, views: r.screenPageViews })) };
   }
@@ -542,6 +580,7 @@ const TOOLS = [
         days: { type: "integer", minimum: 1, maximum: 730, description: "1 — лише сьогодні (типово). Ігнорується, якщо задано start_date/end_date." },
         start_date: { type: "string", description: "Початок періоду: YYYY-MM-DD, today, yesterday або NdaysAgo." },
         end_date: { type: "string", description: "Кінець періоду: YYYY-MM-DD, today, yesterday або NdaysAgo." },
+        bots: { type: "string", enum: ["exclude", "include"], description: "exclude (типово) — без прямих заходів, схожих на ботів; що саме відсіяно, видно в traffic_filter. include — сирі дані GA4 (напр. для звіту донору, де потрібні повні цифри)." },
         part: { type: "string", enum: ["summary", "daily", "sites", "sources", "pages", "countries"], description: "Лише одна частина у вигляді {rows}; daily — читачі й перегляди по днях. Порожньо — усе разом." },
       },
       additionalProperties: false,
