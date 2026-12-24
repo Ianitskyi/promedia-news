@@ -1,0 +1,39 @@
+{
+  "slug": "poliska-pravda",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Поліська правда",
+    "en": "Poliska Pravda"
+  },
+  "sort": {
+    "uk": "Поліська правда",
+    "en": "Poliska Pravda"
+  },
+  "aliases": [],
+  "match": [
+    "«Поліська правда»"
+  ],
+  "type": {
+    "uk": "газета з Куликівки на Чернігівщині",
+    "en": "newspaper from Kulykivka, Chernihiv region"
+  },
+  "summary": {
+    "uk": "Колишня районна газета з Куликівки, яка припиняє вихід після майже 92 років.",
+    "en": "A former district newspaper from Kulykivka that is closing after almost 92 years."
+  },
+  "bio": {
+    "uk": "«Поліська правда» — газета із селища Куликівка на Чернігівщині, колишня районна. Її друкували майже 92 роки. У грудні 2026 року редакторка Валентина Селюк повідомила, що з січня 2027-го газета не виходитиме."
+  },
+  "sources": [
+    {
+      "title": "«Час Чернігівський»: На Чернігівщині припиняє друкуватись ще одна газета (22.12.2026)",
+      "url": "https://cntime.cn.ua/na-chernigivshini-pripinyaye-drukuvatis-she-odna-gazeta-article/"
+    }
+  ],
+  "atlas": [
+    "atlas-345cf296fb18b2"
+  ],
+  "updated": "2026-12-24"
+}

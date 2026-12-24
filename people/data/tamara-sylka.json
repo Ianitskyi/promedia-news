@@ -1,0 +1,47 @@
+{
+  "slug": "tamara-sylka",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Тамара Силка",
+    "en": "Tamara Sylka"
+  },
+  "sort": {
+    "uk": "Силка Тамара",
+    "en": "Sylka Tamara"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директорка й головна редакторка газети «Голос Присеймів'я» (Бахмач, Чернігівщина)",
+    "en": "director and editor-in-chief of the newspaper Holos Pryseimivia (Bakhmach, Chernihiv region)"
+  },
+  "summary": {
+    "uk": "Директорка й головна редакторка бахмацької газети «Голос Присеймів'я».",
+    "en": "Director and editor-in-chief of Holos Pryseimivia, a local newspaper in Bakhmach."
+  },
+  "bio": {
+    "uk": "Тамара Силка — директорка й головна редакторка газети «Голос Присеймів'я» з Бахмача на Чернігівщині.\n\nУ серпні 2026 року розповіла, що з 2027-го газета не виходитиме: доходи від реклами зменшилися, а грошей громади й грантової допомоги не вистачає."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Голос Присеймів'я»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://vestgazeta.com.ua/polityka/byudzhet-na-oficzioz-yak-desyat-gromad-chernigivshhyny-finansuyut-novyny-pro-sebe/",
+    "quote": "Директоркою і головною редакторкою бахмацької газети «Голос Присеймів’я» є Тамара Силка."
+  },
+  "sources": [
+    {
+      "title": "«Час Чернігівський»: «Боюся боргів» (19.08.2026)",
+      "url": "https://cntime.cn.ua/boyusya-borgiv-rajonni-gazeti-chernigivshini-mozhut-zakritisya-do-kincya-roku-article/"
+    },
+    {
+      "title": "«Вість»: Бюджет на офіціоз",
+      "url": "https://vestgazeta.com.ua/polityka/byudzhet-na-oficzioz-yak-desyat-gromad-chernigivshhyny-finansuyut-novyny-pro-sebe/"
+    }
+  ],
+  "updated": "2026-12-24"
+}

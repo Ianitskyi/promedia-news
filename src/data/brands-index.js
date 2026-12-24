@@ -555,6 +555,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "holos-pryseimivia",
+    "tag": "Голос Присеймів'я",
+    "aliases": [
+      "Голос Присеймів’я"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Голос Присеймів'я",
+      "en": "Holos Pryseimivia"
+    },
+    "type": {
+      "uk": "газета з Бахмача на Чернігівщині",
+      "en": "newspaper from Bakhmach, Chernihiv region"
+    },
+    "summary": {
+      "uk": "Колишня районна газета з Бахмача, яка не виходитиме з 2027 року.",
+      "en": "A former district newspaper from Bakhmach that will not come out from 2027."
+    }
+  },
+  {
     "slug": "gordon",
     "tag": "Гордон",
     "aliases": [],
@@ -1612,6 +1634,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Місцевий телеканал Одеси.",
       "en": "Local TV channel in Odesa."
+    }
+  },
+  {
+    "slug": "poliska-pravda",
+    "tag": "Поліська правда",
+    "aliases": [],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Поліська правда",
+      "en": "Poliska Pravda"
+    },
+    "type": {
+      "uk": "газета з Куликівки на Чернігівщині",
+      "en": "newspaper from Kulykivka, Chernihiv region"
+    },
+    "summary": {
+      "uk": "Колишня районна газета з Куликівки, яка припиняє вихід після майже 92 років.",
+      "en": "A former district newspaper from Kulykivka that is closing after almost 92 years."
     }
   },
   {
