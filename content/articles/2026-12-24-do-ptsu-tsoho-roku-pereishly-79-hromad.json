@@ -1,0 +1,70 @@
+{
+  "slug": "do-ptsu-tsoho-roku-pereishly-79-hromad",
+  "title": "До ПЦУ цього року перейшли 79 громад Московського патріархату",
+  "excerpt": "Це майже вп'ятеро менше, ніж 2023 року. Державна служба вважає УПЦ МП пов'язаною з російською церквою, яку ПАРЄ називає інструментом пропаганди. Сама УПЦ МП це оскаржує.",
+  "bodyMd": "Цього року до Православної церкви України (ПЦУ) перейшли 79 громад Української православної церкви Московського патріархату (УПЦ МП).\n\nТакі дані Єдиного державного реєстру 24 грудня [оприлюднив «Опендатабот»](https://opendatabot.ua/analytics/russian-church-2026), український сервіс відкритих даних. Найбільше переходів було 2023 року — 386, майже вп'ятеро більше.\n\nВ Україні діють дві великі православні церкви. ПЦУ створили у грудні 2018 року як незалежну від Москви. УПЦ МП історично пов'язана з Російською православною церквою (РПЦ).\n\nУ квітні 2024 року Парламентська асамблея Ради Європи (ПАРЄ) [закликала держави визнати](https://pace.coe.int/en/files/33511/html), що ==Кремль використовує РПЦ як інструмент російського впливу й пропаганди==. За три тижні до того Всесвітній російський народний собор, [організація під егідою РПЦ](https://www.ombudsman.gov.ua/news_details/ombudsman-ukrayini-rosijska-cerkva-ta-sumizhni-do-neyi-organizaciyi-grayut-za-pravilami-propagandi-kremlya), [ухвалив «наказ»](https://www.pravda.com.ua/news/2024/03/28/7448650/), у якому назвав війну проти України «священною». Засідання вів патріарх **Кирило**, очільник РПЦ.\n\n## Скільки громад лишилося\n\nВід початку повномасштабної війни, за даними реєстру, до ПЦУ перейшли 1013 громад із 8782. Державна служба з етнополітики та свободи совісті [називала більше число](https://interfax.com.ua/news/general/1134652.html): 1378 громад лише за 2022–2025 роки. Вона рахує ухвалені громадами рішення, а «Опендатабот» — дані реєстру.\n\nУ реєстрі лишаються 7742 громади УПЦ МП, ще 27 припинили або припиняють діяльність. Найбільше їх на Дніпропетровщині (520), Вінниччині (490) і Закарпатті (485). Зв'язок із Московським патріархатом прямо вказують у назві лише 18 громад. Ще 22 громади на Хмельниччині [прибрали з назв згадку про УПЦ](https://texty.org.ua/fragments/118958/v-ukrayini-zalyshayetsya-majzhe-8-tysyach-hromad-upc-mp-skilky-za-rik-perejshly-do-pcu/), але до ПЦУ не перейшли, пише Texty.org.ua.\n\n## Що кажуть держава і церква\n\nЗакон 2024 року забороняє в Україні РПЦ та {{афілійовані::Пов'язані з РПЦ за ознаками, які визначає закон.}} з нею організації. У серпні 2025 року Державна служба з етнополітики та свободи совісті [визнала УПЦ МП афілійованою з РПЦ](https://interfax.com.ua/news/general/1173920.html) і просить суд ліквідувати Київську митрополію, керівний центр церкви.\n\nУПЦ МП оскаржує це рішення, а вимоги служби називає втручанням у внутрішнє життя церкви. Ще у травні 2022 року її собор [заявив про незалежність від РПЦ](https://suspilne.media/244110-upc-zaavila-pro-nezaleznist-vid-moskovskogo-patriarhatu/) і засудив війну. Від «наказу» московського собору вона теж відмежувалася.\n\nУ жовтні 2026 року суд [відклав розгляд справи](https://interfax.com.ua/news/general/1215684.html) на невизначений термін. Адвокат церкви **Микита Чекман** пояснив, що матеріали передають до Верховного Суду через її скаргу на процесуальне рішення.\n\n---\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "пропаганда",
+    "Росія",
+    "релігія"
+  ],
+  "isImportant": false,
+  "cardStyle": "image",
+  "preparedAt": "2026-12-24",
+  "revision": "2026-12-24-v4",
+  "tts": false,
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«7742 громади УПЦ МП», «лише 18 громад», «386, майже вп'ятеро більше» — https://opendatabot.ua/analytics/russian-church-2026 (сторінка закрита для автоматичного читання: звірено за її уривком у пошуку та за переказами hromadske, Texty.org.ua й Еспресо; відкрити вручну до публікації); «визнала УПЦ МП афілійованою з РПЦ» — https://interfax.com.ua/news/general/1173920.html"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Розбіжність двох підрахунків пояснено: «Вона рахує ухвалені громадами рішення, а «Опендатабот» — дані реєстру» — https://interfax.com.ua/news/general/1134652.html"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Резолюція ПАРЄ 2540 — https://pace.coe.int/en/files/33511/html"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено «В Україні діють дві великі православні церкви» і «керівний центр церкви»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Адвокат церкви **Микита Чекман**» — https://interfax.com.ua/news/general/1215684.html"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказано своїми словами, дослівних цитат немає: «Засідання вів патріарх **Кирило**, очільник РПЦ»"
+    }
+  ],
+  "decision": "Andrii Ianitskyi",
+  "cover": {
+    "commonsFile": "PochaevInside.jpg",
+    "width": 1600,
+    "alt": "Білі храми й дзвіниця Почаївської лаври із золотими банями",
+    "caption": {
+      "uk": "Почаївська лавра на Тернопільщині, 2005 рік. Фото: Сергій Клименко / Вікісховище, CC BY-SA 3.0.",
+      "en": "The Pochaiv Lavra, an Orthodox monastery in the Ternopil region of western Ukraine, 2005. Photo: Serhii Klymenko / Wikimedia Commons, CC BY-SA 3.0.",
+      "crh": "Ternopil vilâyetindeki Poçaiv lavrası, 2005 senesi. Fotoresim: Serhii Klymenko / Wikimedia Commons, CC BY-SA 3.0."
+    },
+    "altEn": "White churches and the bell tower of the Pochaiv Lavra with golden domes",
+    "altCrh": "Poçaiv lavrasınıñ altın qubbeli beyaz kilseleri ve çañ qullesi"
+  },
+  "titleEn": "79 Ukrainian parishes left the Moscow-linked church in 2026",
+  "excerptEn": "That is almost five times fewer than in 2023. A Ukrainian state agency says the church is tied to the Russian Orthodox Church, which PACE calls a propaganda tool. The church disputes this in court.",
+  "bodyMdEn": "This year, 79 parishes of the Ukrainian Orthodox Church of the Moscow Patriarchate (UOC-MP) moved to the Orthodox Church of Ukraine (OCU).\n\nThe figures, drawn from Ukraine's Unified State Register, were [published on 24 December by Opendatabot](https://opendatabot.ua/analytics/russian-church-2026), a Ukrainian open data service. The peak came in 2023, with 386 moves, almost five times as many.\n\nUkraine has two large Orthodox churches. The OCU was created in December 2018 as a church independent of Moscow. The UOC-MP has historical ties to the Russian Orthodox Church (ROC).\n\nIn April 2024 the Parliamentary Assembly of the Council of Europe (PACE) [called on states to recognise](https://pace.coe.int/en/files/33511/html) that ==the Kremlin uses the ROC as an instrument of Russian influence and propaganda==. Three weeks earlier the World Russian People's Council, [an organisation under the auspices of the ROC](https://www.ombudsman.gov.ua/news_details/ombudsman-ukrayini-rosijska-cerkva-ta-sumizhni-do-neyi-organizaciyi-grayut-za-pravilami-propagandi-kremlya), had [adopted a “decree”](https://www.pravda.com.ua/news/2024/03/28/7448650/) calling the war against Ukraine “holy”. Patriarch **Kirill**, the head of the ROC, chaired the meeting.\n\n## How many parishes remain\n\nAccording to the register, 1,013 of 8,782 parishes have moved to the OCU since the start of Russia's full-scale invasion in February 2022. Ukraine's State Service for Ethnopolitics and Freedom of Conscience has [given a higher number](https://interfax.com.ua/news/general/1134652.html): 1,378 parishes in 2022–2025 alone. It counts decisions taken by parishes, while Opendatabot counts register data.\n\nThe register still lists 7,742 UOC-MP parishes; another 27 have closed or are closing. Most are in the Dnipropetrovsk region in the east (520), the Vinnytsia region in central Ukraine (490) and the Zakarpattia region in the far west (485). Only 18 parishes state a link to the Moscow Patriarchate in their name. Another 22 in the Khmelnytskyi region, in the west, [removed the mention of the UOC from their names](https://texty.org.ua/fragments/118958/v-ukrayini-zalyshayetsya-majzhe-8-tysyach-hromad-upc-mp-skilky-za-rik-perejshly-do-pcu/) but did not join the OCU, the Ukrainian outlet Texty.org.ua reports.\n\n## What the state and the church say\n\nA 2024 law bans the ROC and organisations {{affiliated::Linked to the ROC according to criteria set out in the law.}} with it in Ukraine. In August 2025 the State Service for Ethnopolitics and Freedom of Conscience [found the UOC-MP to be affiliated with the ROC](https://interfax.com.ua/news/general/1173920.html). It is asking a court to dissolve the Kyiv Metropolis, the church's governing centre.\n\nThe UOC-MP is challenging that finding and calls the agency's demands interference in the church's internal life. Back in May 2022 its council [declared independence from the ROC](https://suspilne.media/244110-upc-zaavila-pro-nezaleznist-vid-moskovskogo-patriarhatu/) and condemned the war. It also distanced itself from the Moscow council's “decree”.\n\nIn October 2026 the court [postponed the case](https://interfax.com.ua/news/general/1215684.html) indefinitely. The church's lawyer, **Mykyta Chekman**, said the case file was being sent to the Supreme Court because of the church's appeal against a procedural ruling.\n\n---\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Bu yıl Ukrayinada 79 cemaat Moskva patriarhlığınıñ kilsesinden ayrıldı",
+  "excerptCrh": "Bu, 2023 senesine nisbeten beş defağa yaqın azdır. Devlet hızmeti bu kilseni Rusiye kilsesinen bağlı saya, AŞPA ise Rusiye kilsesini propaganda aleti dep adlandıra. Kilse buña mahkemede itiraz ete.",
+  "bodyMdCrh": "Bu yıl Moskva patriarhlığınıñ Ukrayin Pravoslav Kilsesinden (UPK MP) Ukrayina Pravoslav Kilsesine (PKU) 79 cemaat keçti.\n\nBirleşik devlet reestriniñ bu malümatını 24 dekabrde Ukrayinanıñ açıq malümat servisi [Opendatabot derc etti](https://opendatabot.ua/analytics/russian-church-2026). Eñ çoq keçüv 2023 senesi oldı — 386, yani beş defağa yaqın ziyade.\n\nUkrayinada eki büyük pravoslav kilsesi bar. PKU 2018 senesi dekabrde Moskvadan mustaqil kilse olaraq qurulğan edi. UPK MP ise tarihiy ceetten Rus pravoslav kilsesinen (RPK) bağlıdır.\n\n2024 senesi aprelde Avropa Şurasınıñ Parlament Assambleyası (AŞPA) devletlerni ==Kreml RPK-ni Rusiye tesiri ve propagandasınıñ aleti olaraq qullanğanını== [tanımağa çağırdı](https://pace.coe.int/en/files/33511/html). Ondan üç afta evel Bütündünya rus halq toplaşuvı, [RPK imayesindeki teşkilât](https://www.ombudsman.gov.ua/news_details/ombudsman-ukrayini-rosijska-cerkva-ta-sumizhni-do-neyi-organizaciyi-grayut-za-pravilami-propagandi-kremlya), Ukrayinağa qarşı cenkni «muqaddes» dep adlandırğan [«emirni» qabul etti](https://www.pravda.com.ua/news/2024/03/28/7448650/). Toplaşuvnı RPK reberi patriarh **Kirill** alıp bardı.\n\n## Qaç cemaat qaldı\n\nReestr malümatına köre, keniş kölemli cenkniñ başından berli 8782 cemaatten 1013-i PKU-ge keçti. Etnosiyaset ve vicdan serbestligi devlet hızmeti [daa büyük sayı bildirgen edi](https://interfax.com.ua/news/general/1134652.html): tek 2022–2025 seneleri 1378 cemaat. Hızmet cemaatlarnıñ qabul etken qararlarını, Opendatabot ise reestr malümatını saya.\n\nReestrde UPK MP-niñ 7742 cemaatı qala, daa 27-si faaliyetini toqtattı ya da toqtatmaqta. Olarnıñ eñ çoqu Dnipropetrovsk (520), Vinnıtsâ (490) ve Zakarpattâ (485) vilâyetlerindedir. Moskva patriarhlığınen bağını adında tek 18 cemaat açıq köstere. Hmelnıtskıy vilâyetinde daa 22 cemaat [adından kilseniñ añılmasını çıqardı](https://texty.org.ua/fragments/118958/v-ukrayini-zalyshayetsya-majzhe-8-tysyach-hromad-upc-mp-skilky-za-rik-perejshly-do-pcu/), amma PKU-ge keçmedi, dep yaza Texty.org.ua.\n\n## Devlet ve kilse ne ayta\n\n2024 senesiniñ qanunı Ukrayinada RPK-ni ve oña {{bağlı::Qanunda belgilengen alâmetlerge köre RPK-nen bağlı.}} teşkilâtlarnı yasaq ete. 2025 senesi avgustta Etnosiyaset ve vicdan serbestligi devlet hızmeti UPK MP-ni [RPK-ge bağlı dep tanıdı](https://interfax.com.ua/news/general/1173920.html) ve mahkemeden kilseniñ idare merkezi olğan Kyiv mitropoliyasını lâğu etmekni rica ete.\n\nUPK MP bu qararğa mahkemede itiraz ete, hızmetniñ talaplarını ise kilseniñ içki ayatına qarışuv dep adlandıra. Daa 2022 senesi mayısta onıñ toplaşuvı [RPK-den mustaqil olğanını bildirdi](https://suspilne.media/244110-upc-zaavila-pro-nezaleznist-vid-moskovskogo-patriarhatu/) ve cenkni mahküm etti. Moskva toplaşuvınıñ «emrinden» de o, özüni ayırdı.\n\n2026 senesi oktâbrde mahkeme [işniñ baquvını](https://interfax.com.ua/news/general/1215684.html) belgisiz müddetke keçirdi. Kilse advokatı **Mykyta Chekman** añlatqanına köre, iş materialları kilseniñ protsessual qararğa qarşı şikâyeti sebebinden Yuqarı Mahkemege yollanıla.\n\n---\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-24T14:47:00+02:00",
+    "quote": "Окей, роби. Погоджую зміни і публікацію на News Pro Media.",
+    "session": "https://claude.ai/code/session_01Xiv7EeFAWqXQ586SWhn4yi"
+  },
+  "publishAt": "2026-12-24T15:00:00+02:00"
+}
