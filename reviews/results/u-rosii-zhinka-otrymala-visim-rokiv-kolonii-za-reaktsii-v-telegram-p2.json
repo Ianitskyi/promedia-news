@@ -1,0 +1,192 @@
+{
+  "slug": "u-rosii-zhinka-otrymala-visim-rokiv-kolonii-za-reaktsii-v-telegram",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T21:57:24.496Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Більшість правок першого проходу враховано, усі посилання відкрилися, заяву засудженої про підтримку влади підтверджено дослівно. Обов'язкова правка одна: слово «опозиційних» у заголовку, якому тепер прямо суперечить сам текст; остаточне рішення за редактором. Ще чотири уточнення: спосіб роботи силовиків подано як факт, а не можливість; імена під старими дописами можуть лишатися видимими; Telegram заперечував передачу саме даних листування; посилання про облігації треба замінити. Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Заголовок: «У Росії саджають опозиційних користувачів Telegram»",
+        "status": "doubtful",
+        "evidence": "Текст тепер сам суперечить заголовку: засуджена заявила, що позитивно ставиться до політики влади. Негативне ставлення їй приписує лише суд («имея негативное отношение к проводимой внешней и внутренней политике»). «Меморіал» не називає всіх фігурантів опозиційними.",
+        "sourceUrl": "https://2zovs.msk.sudrf.ru/modules.php?name=press_dep&op=1&did=470",
+        "fix": "У Росії саджають за платні реакції в Telegram"
+      },
+      {
+        "claim": "Анна Медведева заявила, що позитивно ставиться до політики російської влади",
+        "status": "confirmed",
+        "evidence": "Дослівно на сторінці суду: «показала, что положительно относится к внешней и внутренней политике» (далі — керівників органів влади).",
+        "sourceUrl": "https://2zovs.msk.sudrf.ru/modules.php?name=press_dep&op=1&did=470",
+        "fix": ""
+      },
+      {
+        "claim": "34 роки, Рязанська область, вісім років колонії, 173 рублі, конфіскація телефона й грошей, вирок можна оскаржити",
+        "status": "confirmed",
+        "evidence": "Усе є в повідомленні суду від 25.12.2026.",
+        "sourceUrl": "https://2zovs.msk.sudrf.ru/modules.php?name=press_dep&op=1&did=470",
+        "fix": ""
+      },
+      {
+        "claim": "Два канали; сто «зірок» у липні 2025 року; реакції з грудня 2025 до січня 2026 року; версія про сина",
+        "status": "confirmed",
+        "evidence": "Суд називає канали «РДК» і «Thule Signal / Алексей Лёвкин / Молоток из РДК», липень 2025 року та період із грудня 2025 до січня 2026 року; про сина: «когда играл на ее мобильном телефоне». Кількість «зірок» звірено в першому проході.",
+        "sourceUrl": "https://2zovs.msk.sudrf.ru/modules.php?name=press_dep&op=1&did=470",
+        "fix": ""
+      },
+      {
+        "claim": "Щонайменше 12 справ, перша восени 2025 року, три вироки",
+        "status": "confirmed",
+        "evidence": "Огляд від 9 грудня 2026 року містить усі три твердження.",
+        "sourceUrl": "https://memopzk.org/analytics/stars",
+        "fix": ""
+      },
+      {
+        "claim": "21 грудня стало відомо про вирок на 15 років; імені не назвали; РДК воює на боці України",
+        "status": "confirmed",
+        "evidence": "Meduza з посиланням на телеграм-канал «Тюремний адвокат».",
+        "sourceUrl": "https://meduza.io/news/2026/12/21/v-rossii-vynesli-prigovor-po-odnomu-iz-del-o-gosizmene-iz-za-zvezd-v-telegrame-podsudimyy-poluchil-15-let",
+        "fix": ""
+      },
+      {
+        "claim": "«Меморіал» у вересні попросив Павла Дурова зробити платні реакції анонімними",
+        "status": "confirmed",
+        "evidence": "Відкритий лист, новина від 22.09.2026.",
+        "sourceUrl": "https://zona.media/news/2026/09/22/telegram-stars",
+        "fix": ""
+      },
+      {
+        "claim": "23 грудня стало відомо, що Telegram прибрав назви каналів з історії витрат; адміністратори бачать відправників",
+        "status": "confirmed",
+        "evidence": "ОВД-Інфо: 23 грудня на це звернуло увагу видання «Код.ру».",
+        "sourceUrl": "https://ovd.info/express-news/2026/12/24/telegram-skryl-komu-rossiyane-otpravlyali-zvezdy-no-anonimnymi-reakcii-ne",
+        "fix": ""
+      },
+      {
+        "claim": "«Їхні імена також за замовчуванням приховані під дописами»",
+        "status": "doubtful",
+        "evidence": "Сказано надто широко. ОВД-Інфо застерігає: навіть коли опцію вимкнено, «ваше имя по-прежнему может отображаться под публикациями, которым вы ранее отправляли «звезды»». Без цього читач може хибно вважати себе в безпеці.",
+        "sourceUrl": "https://ovd.info/express-news/2026/12/24/telegram-skryl-komu-rossiyane-otpravlyali-zvezdy-no-anonimnymi-reakcii-ne",
+        "fix": "Їхні імена тепер за замовчуванням приховані й у списках найщедріших відправників, але під старими дописами можуть лишатися видимими."
+      },
+      {
+        "claim": "Лист 2013 року: 2011 рік, «ВКонтакте», заперечення авторства",
+        "status": "confirmed",
+        "evidence": "Газета датує листування груднем 2011 року; Владислав Циплухін і Георгій Лобушкін авторство заперечили.",
+        "sourceUrl": "https://novayagazeta.ru/articles/2013/03/27/54100-rukovodstvo-171-vkontakte-187-171-my-uzhe-neskolko-let-sotrudnichaem-s-fsb-i-otdelom-171-k-187-mvd-operativno-vydavaya-informatsiyu-o-tysyachah-polzovateley-nashey-seti-187",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 50 в'їздів у 2015–2021 роках; у Росії в день розблокування; «без вороття»",
+        "status": "confirmed",
+        "evidence": "IStories: витік бази «Кордон», 18 червня 2020 року був у Петербурзі; слова 2014 року «Нет пути назад». Посилання тепер веде на оригінал.",
+        "sourceUrl": "https://istories.media/news/2024/08/27/pavel-durov-priezzhal-v-rossiyu-bolee-50-raz-s-momenta-izgnaniya-v-2014-m/",
+        "fix": ""
+      },
+      {
+        "claim": "Інша фірма інженера мала серед замовників ФСБ; доказів щодо обслуговувальної компанії немає",
+        "status": "confirmed",
+        "evidence": "«one of its most important government clients is the FSB» (Electrotelecom); «There is no evidence that this company has worked with the Russian government or provided any data».",
+        "sourceUrl": "https://istories.media/en/stories/2025/06/10/telegram-fsb/",
+        "fix": ""
+      },
+      {
+        "claim": "У Telegram кажуть, що підрядники не мають доступу до даних",
+        "status": "confirmed",
+        "evidence": "Відповідь пресслужби Російській службі Бі-бі-сі в переказі Meduza.",
+        "sourceUrl": "https://meduza.io/en/news/2025/06/10/telegram-denies-allegations-that-contractors-handling-its-servers-have-ties-to-russian-intelligence",
+        "fix": ""
+      },
+      {
+        "claim": "Російський фонд заявив, що вклався в облігації Telegram; компанія заперечила",
+        "status": "confirmed",
+        "evidence": "Факт правильний, але сторінка «Медіазони» каже лише про вкладення в месенджер; облігації там згадують Павло Дуров та Ілля Перекопський. Заяву фонду саме про облігації наводить Meduza («РФПИ заявил о покупке облигаций Telegram»), там же є заперечення.",
+        "sourceUrl": "https://meduza.io/news/2021/03/23/rfpi-zayavil-o-pokupke-obligatsiy-telegram",
+        "fix": "Замінити посилання на слові «заявив» з https://zona.media/news/2021/03/23/rfpi на https://meduza.io/news/2021/03/23/rfpi-zayavil-o-pokupke-obligatsiy-telegram"
+      },
+      {
+        "claim": "Кирило Буданов заявив про доступ спецслужб до листування, навіть видаленого",
+        "status": "confirmed",
+        "evidence": "«Детектор медіа» переказує його слова і називає його начальником ГУР.",
+        "sourceUrl": "https://detector.media/infospace/article/232418/2024-09-20-vykorystannya-telegramu-obmezhyly-v-derzhavnykh-bezpekovykh-ta-viyskovykh-ustanovakh/",
+        "fix": ""
+      },
+      {
+        "claim": "Компанія відповіла, що ніколи не передавала даних жодній країні, зокрема Росії",
+        "status": "confirmed",
+        "evidence": "Радіо Свобода: «Telegram ніколи не надавав жодних даних для обміну повідомленнями жодній країні, включаючи Росію». Ідеться про дані листування, а не про будь-які дані; у тексті це обмеження загубилося.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-telegram-rnbo/33127760.html",
+        "fix": "Компанія відповіла, що ніколи не передавала даних листування жодній країні, зокрема Росії, а видалені повідомлення відновити неможливо."
+      },
+      {
+        "claim": "ФСБ у липні 2026 року звинуватила Павла Дурова у сприянні тероризму",
+        "status": "confirmed",
+        "evidence": "29 липня 2026 року, заочне обвинувачення.",
+        "sourceUrl": "https://www.svoboda.org/a/v-fsb-podtverdili-chto-protiv-durova-vozbuzhdeno-delo-o-terrorizme/33817397.html",
+        "fix": ""
+      },
+      {
+        "claim": "Силовики переглядають списки відправників, а потім вилучають телефони",
+        "status": "doubtful",
+        "evidence": "«Меморіал» описує перегляд каналів як можливість: «Сбор «доказательств» следствие может осуществлять путем простого осмотра таких каналов». Текст подає це як установлену практику.",
+        "sourceUrl": "https://memopzk.org/analytics/stars",
+        "fix": "За словами «Меморіалу», слідство може збирати докази, просто переглядаючи списки відправників під дописами. У людей також вилучають телефони."
+      },
+      {
+        "claim": "Kremlingram — українська група",
+        "status": "confirmed",
+        "evidence": "На сторінці за посиланням країну не вказано, але в нашій статті про Telegram групу названо українською, із засновником і керівником.",
+        "sourceUrl": "https://news.promedia.report/article/zaboronyty-telegram-arhumenty-za-i-proty",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання «Читайте також» і досьє Павла Дурова",
+        "status": "confirmed",
+        "evidence": "Обидві сторінки відкрилися, назва статті збігається.",
+        "sourceUrl": "https://people.promedia.report/pavlo-durov",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "сама обслуговувальна компанія",
+        "problem": "Важкий канцелярський зворот.",
+        "fix": "Доказів, що компанія, яка обслуговує мережу, працювала на російську владу чи передавала їй дані, видання не має."
+      },
+      {
+        "fragment": "силовикам вистачає й відкритих даних",
+        "problem": "Категоричніше за джерело, де перегляд каналів описано як можливість.",
+        "fix": "силовикам можуть стати в пригоді й відкриті дані"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заголовок не перекручує суть",
+        "fragment": "опозиційних користувачів",
+        "fix": "У Росії саджають за платні реакції в Telegram. Слово запропонував редактор, тож показати йому заяву засудженої з сайту суду й дочекатися рішення."
+      },
+      {
+        "rule": "Ілюстрації: погодження, авторство, візуальна перевірка",
+        "fragment": "У тексті на перевірку немає обкладинки; у файлі статті підпис має поля ⟦АВТОР⟧ і ⟦ЛІЦЕНЗІЯ⟧",
+        "fix": "Заповнити автора й ліцензію та отримати погодження саме цього фото до випуску. Фото не перевірено візуально."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати до переліку джерел «Радіо Свобода» 2024 року та сторінку Meduza про облігації.",
+        "why": "У тексті на них є посилання або буде після правки, а в переліку їх немає."
+      }
+    ],
+    "headlineOptions": [
+      "У Росії саджають за платні реакції в Telegram",
+      "Вісім років колонії за реакції в Telegram на 173 рублі: новий вирок у Росії",
+      "У Росії жінку засудили до восьми років за «зірки» в Telegram"
+    ],
+    "illustration": []
+  }
+}
