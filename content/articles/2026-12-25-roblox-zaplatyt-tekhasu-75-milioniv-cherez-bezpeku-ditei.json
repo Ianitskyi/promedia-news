@@ -11,11 +11,12 @@
   ],
   "cardStyle": "auto",
   "cover": {
-    "commonsFile": "2850 S. Delaware Street.jpg",
-    "width": 1600,
-    "alt": "Будівля штаб-квартири Roblox у Сан-Матео, Каліфорнія",
+    "url": "/img/news/roblox-logo-cover.jpg",
+    "alt": "Чорний логотип Roblox на білому тлі",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg",
+    "licence": "суспільне надбання (Вікісховище); логотип розміщено посередині на білому тлі, інших змін немає",
     "caption": {
-      "uk": "Штаб-квартира Roblox у Сан-Матео, Каліфорнія. Фото: Вікісховище."
+      "uk": "Логотип Roblox. Зображення: Roblox Corporation, [Вікісховище](https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg), суспільне надбання."
     }
   },
   "preparedAt": "2026-12-25",
