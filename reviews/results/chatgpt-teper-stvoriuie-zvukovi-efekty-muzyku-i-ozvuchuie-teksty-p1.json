@@ -1,0 +1,82 @@
+{
+  "slug": "chatgpt-teper-stvoriuie-zvukovi-efekty-muzyku-i-ozvuchuie-teksty",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T19:22:35.483Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти підтверджено. Виправити: склад тесту, формулювання 98,7%, дані навчання; додати обмеження режиму Instant. PDF прочитано повністю, решту сторінок — через WebFetch зі збережених копій. Умови логотипа не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Компанія застерігає, що запити для тесту були штучними й можуть не відображати звичайного користування.",
+        "status": "wrong",
+        "evidence": "synthetic requests and examples adapted from our existing voice safety evaluations; focus on specific safety risks and may not reflect typical use",
+        "sourceUrl": "https://deploymentsafety.openai.com/sound/sound.pdf",
+        "fix": "Тест зосереджений на окремих ризиках і може не відображати звичайного користування."
+      },
+      {
+        "claim": "фільтри разом зупинили 98,7% заборонених запитів",
+        "status": "doubtful",
+        "evidence": "Table 1, Overall, Blocked at either stage; база показника прямо не визначена, шість категорій",
+        "sourceUrl": "https://deploymentsafety.openai.com/sound/sound.pdf",
+        "fix": "хоча б один із двох фільтрів спрацював на 98,7% тестових запитів"
+      },
+      {
+        "claim": "музику для навчання моделі вона отримала за угодами про партнерство",
+        "status": "doubtful",
+        "evidence": "music data that we partner with third parties to access; решта — від людей і з відкритого інтернету",
+        "sourceUrl": "https://deploymentsafety.openai.com/sound/sound.pdf",
+        "fix": "Доступ отримала через партнерів; інші дані — з відкритого інтернету та від людей, які навчали модель."
+      },
+      {
+        "claim": "Функція доступна на всіх платних тарифах, у браузері та програмі для комп'ютера",
+        "status": "confirmed",
+        "evidence": "Правильно, але недоступна в Instant і має ліміти",
+        "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "fix": "Додати обмеження щодо Instant і кількості запитів."
+      },
+      {
+        "claim": "23 грудня",
+        "status": "confirmed",
+        "evidence": "Published December 23, 2026",
+        "sourceUrl": "https://deploymentsafety.openai.com/sound",
+        "fix": ""
+      },
+      {
+        "claim": "Без клонування голосу, пісень і стилю певного виконавця",
+        "status": "confirmed",
+        "evidence": "voice cloning isn't supported",
+        "sourceUrl": "https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex",
+        "fix": ""
+      },
+      {
+        "claim": "Уривок від 10 до 60 секунд; відсутність позначки нічого не доводить",
+        "status": "confirmed",
+        "evidence": "Сторінка перевірки OpenAI",
+        "sourceUrl": "https://openai.com/research/verify/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Людина її не чує, але може знайти спеціальна програма.",
+        "problem": "Пропущено додаток",
+        "fix": "Людина її не чує, але її може знайти спеціальна програма."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Примітка у версії для випуску — в минулому часі",
+        "fragment": "Рішення про публікацію ухвалює редактор.",
+        "fix": "Рішення про публікацію ухвалив редактор."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
