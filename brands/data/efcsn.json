@@ -1,0 +1,65 @@
+{
+  "slug": "efcsn",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "factcheck",
+  "name": {
+    "uk": "EFCSN",
+    "en": "EFCSN"
+  },
+  "sort": {
+    "uk": "EFCSN",
+    "en": "EFCSN"
+  },
+  "aliases": [
+    "European Fact-Checking Standards Network",
+    "Європейська мережа стандартів фактчекінгу"
+  ],
+  "type": {
+    "uk": "європейська мережа фактчекінгових організацій",
+    "en": "European network of fact-checking organisations"
+  },
+  "summary": {
+    "uk": "Об'єднує понад 60 фактчекінгових організацій, які працюють у Європі й дотримуються спільного Кодексу стандартів.",
+    "en": "Brings together more than 60 fact-checking organisations working in Europe that follow a shared Code of Standards."
+  },
+  "bio": {
+    "uk": "EFCSN (European Fact-Checking Standards Network, Європейська мережа стандартів фактчекінгу) — асоціація, до якої входять понад 60 фактчекінгових організацій, що працюють у Європі. Її основа — Європейський кодекс стандартів для незалежних фактчекінгових організацій, який 2022 року спільно написали понад 45 організацій. Щоб стати перевіреним членом, організація має відповідати цьому кодексу. Мережу очолює рада з 11 людей, яку обирають організації-члени; голова ради — Клара Хіменес Крус з іспанської Fundación Maldita.es. EFCSN проводить навчання й менторські програми, представляє фактчекерів у європейських обговореннях і видає гранти.",
+    "en": "EFCSN (European Fact-Checking Standards Network) is an association of more than 60 fact-checking organisations working in Europe. It is built on the European Code of Standards for Independent Fact-Checking Organisations, written jointly by more than 45 organisations in 2022. To become a verified member, an organisation must comply with the code. The network is led by an 11-member Governance Body elected by member organisations and chaired by Clara Jiménez Cruz of Spain's Fundación Maldita.es. EFCSN runs training and mentorship programmes, represents fact-checkers in European policy discussions and awards grants."
+  },
+  "facts": [
+    [
+      "Члени",
+      "понад 60 організацій"
+    ],
+    [
+      "Голова ради",
+      "Клара Хіменес Крус"
+    ],
+    [
+      "Адреса",
+      "Париж"
+    ]
+  ],
+  "website": "https://efcsn.com",
+  "sources": [
+    {
+      "title": "EFCSN: About",
+      "url": "https://efcsn.com/about/"
+    },
+    {
+      "title": "EFCSN: Governance Body",
+      "url": "https://efcsn.com/governance-body"
+    },
+    {
+      "title": "EFCSN: Code of Standards",
+      "url": "https://efcsn.com/code-of-standards/"
+    },
+    {
+      "title": "EFCSN: Emergency Response Support Grants",
+      "url": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-25"
+}
