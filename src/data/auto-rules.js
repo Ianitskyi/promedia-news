@@ -165,5 +165,36 @@ export const AUTO_RULES = [
     },
     "addedAt": "2026-12-23",
     "addedBy": "Claude (навчання на помилках)"
+  },
+  {
+    "id": "auto-russian-media-not-independent",
+    "category": "other",
+    "level": "error",
+    "fields": [
+      "title",
+      "excerpt",
+      "bodyMd",
+      "titleEn",
+      "excerptEn",
+      "bodyMdEn"
+    ],
+    "pattern": "незалежн\\p{L}* російськ\\p{L}* (?:видан|медіа|сайт|телеканал|радіо|редакц|онлайн)|російськ\\p{L}* незалежн\\p{L}* (?:видан|медіа|сайт|телеканал|радіо|редакц|онлайн)|independent Russian(?:-language)? (?:outlet|media|news|website|publication|TV|channel|newsroom)|Russian independent (?:outlet|media|news|website|publication|TV|channel|newsroom)",
+    "flags": "iu",
+    "skipQuoted": true,
+    "message": "Жодне російське видання не називаємо незалежним — пишемо «російське видання» (рішення Андрія Яніцького, 25.12.2026)",
+    "why": "25.12.2026: слово було в новині про Spotify і в п'яти опублікованих новинах грудня.",
+    "examples": {
+      "bad": [
+        "пише російське незалежне видання «Вёрстка»",
+        "the independent Russian outlet Meduza"
+      ],
+      "good": [
+        "пише російське видання «Вёрстка»",
+        "the Russian outlet Meduza",
+        "незалежне білоруське видання «Зеркало»"
+      ]
+    },
+    "addedAt": "2026-12-26",
+    "addedBy": "Claude (навчання на помилках)"
   }
 ];
