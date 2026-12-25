@@ -1,0 +1,80 @@
+{
+  "slug": "shi-hotuvatyme-suddiam-proiekty-rishen-pdr",
+  "title": "ШІ готуватиме суддям проєкти рішень у справах про порушення ПДР",
+  "excerpt": "Уряд підтримав пілотний проєкт для типових справ. Остаточне рішення ухвалюватиме суддя, а водії зможуть подати в «Дії» заяву про розгляд без своєї участі.",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "суди",
+    "цифровізація"
+  ],
+  "cardStyle": "image",
+  "bodyMd": "Уряд України підтримав пілотний проєкт, у якому штучний інтелект готуватиме для суддів проєкти постанов у типових справах про порушення правил дорожнього руху.\n\nПро це 25 грудня [повідомило Міністерство цифрової трансформації](https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv). Водії, які погоджуються з обставинами в протоколі, зможуть не їхати до суду. Заяву про розгляд без своєї участі вони подаватимуть у «Дії» — державному застосунку з документами й послугами. Дати запуску міністерство не назвало.\n\n==«ШІ лише допомагає, а фінальне слово завжди за людиною»==, — наголошують у Мінцифрі.\n\nПрацюватиме це так:\n\n- Поліція передає дані з протоколу до суду в електронному вигляді.\n- Система відбирає типові справи. ШІ шукає помилки в реквізитах і строках, підбирає закони та схожі рішення судів, а потім пише чернетку постанови.\n- Водій отримує сповіщення в «Дії» і переглядає обставини справи. Якщо згоден, подає заяву.\n- Далі вибір за суддею: погодити чернетку, виправити її чи відмовитися від неї й провести звичайний розгляд.\n- Про рішення водій дізнається з повідомлення в «Дії», там само можна сплатити штраф.\n\nЗа даними міністерства, українські суди щороку розглядають понад 900 тисяч адміністративних справ, а на одне рішення йде близько чотирьох годин.\n\nУ [проєкті постанови](https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf), який Мінцифра винесла на обговорення 29 червня, експеримент був розрахований на два роки. Він охоплював, зокрема, аварії з пошкодженням майна, залишення місця аварії і керування у стані сп'яніння. Для налаштування алгоритму поліція мала передати знеособлені архівні дані за 2022–2024 роки.\n\nНа початку червня про ініціативу міністерства говорив суддя Верховного Суду **Ян Берназюк**. Невирішеними, [ідеться на сайті суду](https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/), він назвав питання конституційності такого підходу, захисту приватності й «галюцинацій» ШІ, тобто вигаданих фактів. Якщо експеримент запустять, остаточне рішення, на думку пана Яна, однаково буде за суддею.\n\n---\n\n*Логотип Міністерства цифрової трансформації України. Зображення: [Мінцифра](https://thedigital.gov.ua).*\n\n*За матеріалами [Міністерства цифрової трансформації](https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv) та [Верховного Суду](https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "cover": {
+    "url": "/img/news/mintsyfra-logo.png",
+    "sourceUrl": "https://thedigital.gov.ua/assets/logo-DCOO0hWR.svg",
+    "licence": "логотип з офіційного сайту Міністерства цифрової трансформації України",
+    "alt": "Чорний квадрат із заокругленими кутами, на ньому білий тризуб",
+    "caption": {
+      "uk": "Логотип Міністерства цифрової трансформації України. Зображення: Мінцифра.",
+      "en": "Logo of the Ministry of Digital Transformation of Ukraine. Image: Ministry of Digital Transformation.",
+      "crh": "Ukrayina Raqamlı transformatsiya nazirliginiñ logotipi. Resim: Raqamlı transformatsiya nazirligi."
+    },
+    "altEn": "A black square with rounded corners bearing a white trident",
+    "altCrh": "Köşeleri tögerek qara kvadrat, üstünde beyaz tamğa"
+  },
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "revision": "2026-12-25-v3",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«понад 900 тисяч адміністративних справ» і «близько чотирьох годин» — https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv; «знеособлені архівні дані за 2022–2024 роки» і «розрахований на два роки» — https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf, пункти 1 і 6"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Дати запуску міністерство не назвало» — на сторінці лише «скоро». «експеримент був розрахований на два роки» подано як норму проєкту, бо текст ухваленої постанови не знайдено"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання ведуть на першоджерела: https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv (реліз Мінцифри), https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf (проєкт постанови), https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/ (повідомлення Верховного Суду)"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено «державному застосунку з документами й послугами» і «тобто вигаданих фактів»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«суддя Верховного Суду **Ян Берназюк**» — ім'я й посада зі сторінки Верховного Суду"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Дослівно взято лише «ШІ лише допомагає, а фінальне слово завжди за людиною», у лапках з атрибуцією; решту переказано"
+    }
+  ],
+  "titleEn": "AI to draft rulings for Ukrainian judges in traffic cases",
+  "excerptEn": "Ukraine's government has backed a pilot project for typical cases. A judge will make the final decision, and drivers will be able to use the Diia app to ask for a hearing in their absence.",
+  "bodyMdEn": "Ukraine's government has backed a pilot project in which artificial intelligence will draft rulings for judges in typical cases of traffic rule violations.\n\nThe [Ministry of Digital Transformation announced this](https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv) on 25 December. Drivers who agree with the circumstances set out in the police report will not have to travel to court. They will apply for a hearing in their absence through Diia, a state app for documents and public services. The ministry did not give a launch date.\n\n==“AI only helps, and the final word always belongs to a human,”== the ministry stresses.\n\nThis is how it will work:\n\n- Police send data from the report to the court electronically.\n- The system selects typical cases. AI looks for errors in the case details and deadlines, picks out laws and similar court decisions, and then writes a draft ruling.\n- The driver gets a notification in Diia and reviews the circumstances of the case. If they agree, they submit an application.\n- The choice is then up to the judge: approve the draft, correct it, or reject it and hold an ordinary hearing.\n- The driver learns of the decision from a notification in Diia and can pay the fine there too.\n\nAccording to the ministry, Ukrainian courts consider more than 900,000 administrative cases a year, and one decision takes about four hours.\n\nIn the [draft resolution](https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf), which the ministry put out for consultation on 29 June, the experiment was planned to last two years. It covered, among other things, accidents involving damage to property, leaving the scene of an accident and driving while intoxicated. Police were to hand over anonymised archive data for 2022–2024 to set up the algorithm.\n\nIn early June, Supreme Court judge **Yan Bernaziuk** spoke about the ministry's initiative. He described as unresolved the questions of whether such an approach is constitutional, how privacy would be protected and the risk of AI “hallucinations”, or invented facts, [the court's website says](https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/). If the experiment is launched, he believes the final decision will still rest with the judge.\n\n---\n\n*Logo of the Ministry of Digital Transformation of Ukraine. Image: [Ministry of Digital Transformation](https://thedigital.gov.ua).*\n\n*Based on information from the [Ministry of Digital Transformation](https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv) and the [Supreme Court](https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinada suniy zekâ yol areketi işleri boyunca akimlerge qarar leyhalarını azırlaycaq",
+  "excerptCrh": "Ükümet adiy işler içün pilot proyektni destekledi. Soñki qararnı akim çıqaracaq, aydavcılar ise «Diia»da işni özleri iştirak etmeden baqmaq aqqında ariza berip olacaqlar.",
+  "bodyMdCrh": "Ukrayina ükümeti pilot proyektni destekledi: onda suniy zekâ yol areketi qaidelerini bozuv aqqındaki adiy işler boyunca akimler içün qarar leyhalarını azırlaycaq.\n\nBu aqta 25 dekabrde [Raqamlı transformatsiya nazirligi bildirdi](https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv). Protokoldaki allarğa razı olğan aydavcılar mahkemege barmay bilecekler. İşni özleri iştirak etmeden baqmaq aqqında arizanı olar «Diia»da — vesiqalar ve hızmetler içün devlet ilâvesinde — berecekler. Nazirlik başlanuv kününi aytmadı.\n\n==«Suniy zekâ tek yardım ete, soñki söz ise er vaqıt insanda»==, — dep qayd eteler nazirlikte.\n\nBu böyle çalışacaq:\n\n- Polis protokoldaki malümatnı mahkemege elektron şekilde yollay.\n- Sistema adiy işlerni saylay. Suniy zekâ rekvizitlerde ve müddetlerde hatalarnı qıdıra, qanunlarnı ve oşağan mahkeme qararlarını tapa, soñra qararnıñ qaralamasını yaza.\n- Aydavcı «Diia»da bildirüv ala ve işniñ allarını közden keçire. Razı olsa, ariza bere.\n- Soñra saylav akimde: qaralamanı tasdıqlamaq, tüzetmek ya da ondan vazgeçip, adiy baquvnı keçirmek.\n- Qarar aqqında aydavcı «Diia»daki bildirüvden bile, anda cerimeni de tölemek mümkün.\n\nNazirlikniñ malümatına köre, Ukrayina mahkemeleri er yıl 900 biñden ziyade memuriy işni baqalar, bir qarar içün ise dört saatqa yaqın vaqıt kete.\n\nNazirlik 29 iyünde muzakerege çıqarğan [qarar leyhasında](https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf) eksperiment eki yılğa planlaştırılğan edi. O, başqalarınen beraber, mal-mülk zararlanğan qazalarnı, qaza yerini terk etüvni ve sarhoş alda maşina aydavnı qaplay edi. Algoritmni sazlamaq içün polis 2022–2024 seneleriniñ adsızlaştırılğan arhiv malümatını bermek kerek edi.\n\nİyün başında nazirlikniñ teşebbüsi aqqında Yuqarı Mahkeme akimi **Yan Bernaziuk** aytqan edi. O, böyle yanaşuvnıñ konstitutsiyağa uyğunlığı, şahsiy ayatnıñ qorçalanuvı ve suniy zekânıñ «gallütsinatsiyaları», yani uydurılğan faktlar meselelerini çezilmegen dep adlandırdı, [dep yazıla mahkemeniñ saytında](https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/). Yan beyniñ fikirince, eksperiment başlatılsa, soñki qarar episi bir akimde qalacaq.\n\n---\n\n*Ukrayina Raqamlı transformatsiya nazirliginiñ logotipi. Resim: [Raqamlı transformatsiya nazirligi](https://thedigital.gov.ua).*\n\n*[Raqamlı transformatsiya nazirligi](https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv) ve [Yuqarı Mahkeme](https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/) malümatlarına köre.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "decision": "Andrii Ianitskyi",
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-25T22:41:00+02:00",
+    "quote": "Погоджую текст новини та логотип Мінцифри на обкладинці для публікації.",
+    "shown": "/img/news/mintsyfra-logo.png, підпис «Логотип Міністерства цифрової трансформації України. Зображення: Мінцифра.»",
+    "session": "https://claude.ai/code/session_01Xiv7EfK2iHjFruWetwLaaq"
+  },
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-25T22:51:00+02:00",
+    "quote": "Погоджую ці зміни і публікацію новини в найближче вільне вікно.",
+    "session": "https://claude.ai/code/session_01Xiv7EfK2iHjFruWetwLaaq",
+    "atNote": "Текст і обкладинку погоджено о 22:41, зміни після фактчеку — о 22:51."
+  },
+  "publishAt": "2026-12-25T23:30:00+02:00"
+}
