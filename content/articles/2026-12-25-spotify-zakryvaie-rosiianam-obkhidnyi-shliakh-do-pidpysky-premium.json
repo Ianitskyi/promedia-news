@@ -1,0 +1,51 @@
+{
+  "slug": "spotify-zakryvaie-rosiianam-obkhidnyi-shliakh-do-pidpysky-premium",
+  "title": "Spotify закриває росіянам обхідний шлях до підписки Premium",
+  "excerpt": "Музичний сервіс скасовує платні підписки, які росіяни оформили через інші країни. Із Росії Spotify пішов після її вторгнення в Україну.",
+  "tags": [
+    "Новини",
+    "Spotify",
+    "Росія"
+  ],
+  "cardStyle": "auto",
+  "cover": {
+    "remoteUrl": "https://images.unsplash.com/photo-1551817958-795f9440ce4d?fm=jpg&q=80&w=1600&fit=crop",
+    "alt": "Золотистий iPhone із логотипом Spotify на екрані",
+    "sourceUrl": "https://unsplash.com/photos/gold-iphone-7-displaying-spotify-logo-wXU9yeANElg",
+    "licence": "Unsplash License",
+    "caption": {
+      "uk": "Ілюстративне фото. Логотип Spotify на екрані смартфона. Фото: Sara Kurfeß / Unsplash."
+    }
+  },
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "preparedAt": "2026-12-25",
+  "bodyMd": "Музичний сервіс Spotify, який пішов із Росії після її повномасштабного вторгнення в Україну, почав скасовувати росіянам платні підписки Premium, які вони оформили в обхід, через інші країни.\n\nПро це 25 грудня [повідомила](https://t.me/Wylsared/37843) редакція російського технологічного видання Wylsacom. Скільки підписок скасовано, невідомо.\n\nПісля 2022 року росіяни обходили обмеження: слухали Spotify через акаунти інших країн, а підписку оплачували через посередників, [пише](https://verstka.media/rossijskie-polzovateli-spotify-pozhalovalis-na-otmenu-premium-podpisok-iz-za-nesovpadeniya-regiona) російське незалежне видання «Вёрстка». Тепер їх [переводять](https://meduza.io/news/2026/12/25/spotify-nachal-otmenyat-premium-podpiski-rossiyan) на безкоштовну версію з рекламою, зазначає Meduza.\n\nУ листах сервіс пояснює, що підпискою користуються не в тій країні, де її придбали. Щоб повернути Premium, компанія радить ==платити способом, «дійсним у тій країні, де ви зараз перебуваєте»==. Лист [цитує](https://www.currenttime.tv/a/spotify-nachal-massovo-otmenyat-premium-podpiski-rossiyan/33927862.html) російськомовний телеканал «Настоящее время».\n\nПро скасування пишуть не лише росіяни: на Reddit 24–25 грудня з'явилися десятки схожих дописів, [зазначає](https://rozetked.me/news/50266-v-seti-poyavilis-zhaloby-na-otmenu-podpisok-spotify-premium) російське видання Rozetked. Дехто оформлював Premium через Індію чи Філіппіни, бо там він дешевший.\n\nУ березні 2022 року, у відповідь на російську агресію проти України, Spotify закрив офіс у Росії. Тоді ж через санкції та обмеження платіжних систем Premium для більшості російських передплатників став недоступним, [повідомляло](https://www.malaymail.com/news/money/2022/03/10/spotify-drops-paying-subscribers-in-russia/2046755) агентство AFP. 11 квітня компанія повністю зупинила роботу в країні. [Причиною назвала](https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/) нові російські закони, які обмежують доступ до інформації та свободу слова й загрожують безпеці працівників і слухачів.\n\n---\n\n*За матеріалами Wylsacom, «Вёрстки», Meduza, «Настоящего времени», Rozetked, AFP та Spotify.*\n\n*Цитату перекладено з російської.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалює Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«через санкції та обмеження платіжних систем» — https://www.malaymail.com/news/money/2022/03/10/spotify-drops-paying-subscribers-in-russia/2046755; «24–25 грудня з'явилися десятки схожих дописів» — https://rozetked.me/news/50266-v-seti-poyavilis-zhaloby-na-otmenu-podpisok-spotify-premium"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Скільки підписок скасовано, невідомо» — https://verstka.media/rossijskie-polzovateli-spotify-pozhalovalis-na-otmenu-premium-podpisok-iz-za-nesovpadeniya-regiona; санкціями скасування не називаємо, бо Spotify пояснює їх лише країною"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«закрив офіс у Росії», «11 квітня» — https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/; «десятки схожих дописів» — https://rozetked.me/news/50266-v-seti-poyavilis-zhaloby-na-otmenu-podpisok-spotify-premium"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Музичний сервіс Spotify, який пішов із Росії після її повномасштабного вторгнення в Україну» — контекст у ліді"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«редакція російського технологічного видання Wylsacom» — https://t.me/Wylsared/37843; людей у тексті немає"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«дійсним у тій країні, де ви зараз перебуваєте» — цитата з атрибуцією https://www.currenttime.tv/a/spotify-nachal-massovo-otmenyat-premium-podpiski-rossiyan/33927862.html; решта переказано своїми словами"
+    }
+  ],
+  "revision": "2026-12-25-v1"
+}
