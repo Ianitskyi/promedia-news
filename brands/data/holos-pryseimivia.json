@@ -1,0 +1,49 @@
+{
+  "slug": "holos-pryseimivia",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Голос Присеймів'я",
+    "en": "Holos Pryseimivia"
+  },
+  "sort": {
+    "uk": "Голос Присеймів'я",
+    "en": "Holos Pryseimivia"
+  },
+  "aliases": [
+    "Голос Присеймів’я"
+  ],
+  "match": [
+    "«Голос Присеймів'я»"
+  ],
+  "type": {
+    "uk": "газета з Бахмача на Чернігівщині",
+    "en": "newspaper from Bakhmach, Chernihiv region"
+  },
+  "summary": {
+    "uk": "Колишня районна газета з Бахмача, яка не виходитиме з 2027 року.",
+    "en": "A former district newspaper from Bakhmach that will not come out from 2027."
+  },
+  "bio": {
+    "uk": "«Голос Присеймів'я» — газета з Бахмача на Чернігівщині, колишня районна. Директорка й головна редакторка — Тамара Силка. У серпні 2026 року наклад становив 1210 примірників. З 2027 року газета не виходитиме."
+  },
+  "sources": [
+    {
+      "title": "«Час Чернігівський»: На Чернігівщині припиняє друкуватись ще одна газета (22.12.2026)",
+      "url": "https://cntime.cn.ua/na-chernigivshini-pripinyaye-drukuvatis-she-odna-gazeta-article/"
+    },
+    {
+      "title": "«Час Чернігівський»: «Боюся боргів» (19.08.2026)",
+      "url": "https://cntime.cn.ua/boyusya-borgiv-rajonni-gazeti-chernigivshini-mozhut-zakritisya-do-kincya-roku-article/"
+    },
+    {
+      "title": "«Вість»: Бюджет на офіціоз",
+      "url": "https://vestgazeta.com.ua/polityka/byudzhet-na-oficzioz-yak-desyat-gromad-chernigivshhyny-finansuyut-novyny-pro-sebe/"
+    }
+  ],
+  "atlas": [
+    "atlas-ed751997e82b73"
+  ],
+  "updated": "2026-12-24"
+}

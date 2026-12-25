@@ -1,0 +1,51 @@
+{
+  "slug": "valentyna-seliuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Валентина Селюк",
+    "en": "Valentyna Seliuk"
+  },
+  "sort": {
+    "uk": "Селюк Валентина",
+    "en": "Seliuk Valentyna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "редакторка газети «Поліська правда» (Куликівка, Чернігівщина)",
+    "en": "editor of the newspaper Poliska Pravda (Kulykivka, Chernihiv region)"
+  },
+  "summary": {
+    "uk": "Редакторка куликівської газети «Поліська правда», яка припиняє вихід із січня 2027 року.",
+    "en": "Editor of Poliska Pravda, a local newspaper that stops coming out in January 2027."
+  },
+  "bio": {
+    "uk": "Валентина Селюк — редакторка газети «Поліська правда» із селища Куликівка на Чернігівщині та директорка однойменного товариства. Очолювала газету вже тоді, коли та відзначала 80-річчя.\n\nУ грудні 2026 року повідомила, що газета припиняє вихід після майже 92 років."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Поліська правда»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://polvisti.com.ua/novyny/p%CA%BCyat-ukrayinskyh-mediaorganizaczij-i-majzhe-150-lokalnyh-redakczij-zaklykaly-vklyuchyty-do-planu-dij-uryadu-i-donoriv-zahody-z-pidtrymky-nezalezhnyh-media/",
+    "quote": "Директорка ТОВ «Поліська правда» (селище Куликівка Чернігівська область) Валентина Селюк"
+  },
+  "sources": [
+    {
+      "title": "«Час Чернігівський»: На Чернігівщині припиняє друкуватись ще одна газета (22.12.2026)",
+      "url": "https://cntime.cn.ua/na-chernigivshini-pripinyaye-drukuvatis-she-odna-gazeta-article/"
+    },
+    {
+      "title": "«Вісті Полтавського району»: відкритий лист локальних редакцій",
+      "url": "https://polvisti.com.ua/novyny/p%CA%BCyat-ukrayinskyh-mediaorganizaczij-i-majzhe-150-lokalnyh-redakczij-zaklykaly-vklyuchyty-do-planu-dij-uryadu-i-donoriv-zahody-z-pidtrymky-nezalezhnyh-media/"
+    },
+    {
+      "title": "Куликівська РДА: привітання «Поліської правди» з 80-річчям",
+      "url": "https://kuladm.cg.gov.ua/index.php?id=135171&tp=0"
+    }
+  ],
+  "updated": "2026-12-24"
+}

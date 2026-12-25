@@ -1,0 +1,55 @@
+{
+  "slug": "olena-kuzmenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Олена Кузьменко",
+    "en": "Olena Kuzmenko"
+  },
+  "sort": {
+    "uk": "Кузьменко Олена",
+    "en": "Kuzmenko Olena"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "редакторка газети «Вісті Сосниччини» (Сосниця, Чернігівщина)",
+    "en": "editor of the newspaper Visti Sosnychchyny (Sosnytsia, Chernihiv region)"
+  },
+  "summary": {
+    "uk": "Редакторка газети «Вісті Сосниччини», яку очолює з 2016 року.",
+    "en": "Editor of Visti Sosnychchyny, which she has headed since 2016."
+  },
+  "bio": {
+    "uk": "Олена Кузьменко з 2016 року очолює газету «Вісті Сосниччини», засновану 1917 року. Тижневик із восьми сторінок вона робить удвох із колегою.\n\nУ 2026 році збиралася закрити газету, але після звернень читачів передумала."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«Вісті Сосниччини»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://nsju.org/misczevi-media/zhyvemo-nadiyeyu-shho-nasha-gazeta-bagato-rokiv-i-sluzhytyme-lyudyam-redaktorka-vistej-sosnychchyny-olena-kuzmenko/",
+    "quote": "редакторка «Вістей Сосниччини» Олена Кузьменко"
+  },
+  "sources": [
+    {
+      "title": "«Час Чернігівський»: Редакторка збиралась закривати газету, але передумала (01.12.2026)",
+      "url": "https://cntime.cn.ua/sosnytska-hazeta-prodovzhyt-vykhodyty-article/"
+    },
+    {
+      "title": "«Час Чернігівський»: «Боюся боргів» (19.08.2026)",
+      "url": "https://cntime.cn.ua/boyusya-borgiv-rajonni-gazeti-chernigivshini-mozhut-zakritisya-do-kincya-roku-article/"
+    },
+    {
+      "title": "НСЖУ: «Живемо надією, що наша газета багато років і служитиме людям»",
+      "url": "https://nsju.org/misczevi-media/zhyvemo-nadiyeyu-shho-nasha-gazeta-bagato-rokiv-i-sluzhytyme-lyudyam-redaktorka-vistej-sosnychchyny-olena-kuzmenko/"
+    },
+    {
+      "title": "НСЖУ: Олена Кузьменко: «Людям таки необхідне друковане слово» (16.12.2022)",
+      "url": "https://nsju.org/zhurnalisty-vazhlyvi/olena-kuzmenko-lyudyam-taky-neobhidne-drukovane-slovo/"
+    }
+  ],
+  "updated": "2026-12-24"
+}

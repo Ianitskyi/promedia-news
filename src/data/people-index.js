@@ -1792,6 +1792,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valentyna-seliuk",
+    "tag": "Валентина Селюк",
+    "aliases": [],
+    "name": {
+      "uk": "Валентина Селюк",
+      "en": "Valentyna Seliuk"
+    },
+    "role": {
+      "uk": "редакторка газети «Поліська правда» (Куликівка, Чернігівщина)",
+      "en": "editor of the newspaper Poliska Pravda (Kulykivka, Chernihiv region)"
+    },
+    "summary": {
+      "uk": "Редакторка куликівської газети «Поліська правда», яка припиняє вихід із січня 2027 року.",
+      "en": "Editor of Poliska Pravda, a local newspaper that stops coming out in January 2027."
+    }
+  },
+  {
     "slug": "valentyna-troian",
     "tag": "Валентина Троян",
     "aliases": [],
@@ -8996,6 +9013,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olena-kuzmenko",
+    "tag": "Олена Кузьменко",
+    "aliases": [],
+    "name": {
+      "uk": "Олена Кузьменко",
+      "en": "Olena Kuzmenko"
+    },
+    "role": {
+      "uk": "редакторка газети «Вісті Сосниччини» (Сосниця, Чернігівщина)",
+      "en": "editor of the newspaper Visti Sosnychchyny (Sosnytsia, Chernihiv region)"
+    },
+    "summary": {
+      "uk": "Редакторка газети «Вісті Сосниччини», яку очолює з 2016 року.",
+      "en": "Editor of Visti Sosnychchyny, which she has headed since 2016."
+    }
+  },
+  {
     "slug": "olena-leptuha",
     "tag": "Олена Лептуга",
     "aliases": [],
@@ -11194,6 +11228,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка з Праги, авторка циклу LB.ua «Повернення імен» про українців в еміграції.",
       "en": "Prague-based journalist, author of LB.ua's series Returning Names about Ukrainians in exile."
+    }
+  },
+  {
+    "slug": "tamara-sylka",
+    "tag": "Тамара Силка",
+    "aliases": [],
+    "name": {
+      "uk": "Тамара Силка",
+      "en": "Tamara Sylka"
+    },
+    "role": {
+      "uk": "директорка й головна редакторка газети «Голос Присеймів'я» (Бахмач, Чернігівщина)",
+      "en": "director and editor-in-chief of the newspaper Holos Pryseimivia (Bakhmach, Chernihiv region)"
+    },
+    "summary": {
+      "uk": "Директорка й головна редакторка бахмацької газети «Голос Присеймів'я».",
+      "en": "Director and editor-in-chief of Holos Pryseimivia, a local newspaper in Bakhmach."
     }
   },
   {
