@@ -1,0 +1,118 @@
+{
+  "slug": "ukraina-zrobyla-krok-do-vyznannia-tsyfrovykh-dokumentiv-u-yes",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T19:46:56.077Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Суттєві зауваження першої перевірки враховано: Android 9, країни ЄС замість «за кордоном», атрибуція прем'єр-міністрові, пояснення «Дії», перебудовані близькі перекази. Лишилася одна змістова правка: обмеження «тільки в Україні» взято зі сторінки реєстрації на бета-тест, а подано як чинні умови після запуску. Ще дві правки дрібні. Заголовок фактично правильний.",
+    "factCheck": [
+      {
+        "claim": "За умовами на порталі «Дія», наразі скористатися гаманцем можна тільки в Україні й лише там, де установа чи компанія вже під'єдналася до системи",
+        "status": "doubtful",
+        "evidence": "Це умова бета-тесту в майбутньому часі: «наразі міжнародний цифровий гаманець працюватиме в експериментальному режимі лише на території України та з партнерами, які налаштували відповідну технічну підтримку». Сторінка досі каже «Готуємо до запуску» й містить стару вимогу Android 8.2. У новині про запуск і в дописі прем'єр-міністра цього обмеження немає.",
+        "sourceUrl": "https://diia.gov.ua/eudi-wallet",
+        "fix": "В [умовах бета-тесту](https://diia.gov.ua/eudi-wallet) йшлося, що гаманець працюватиме тільки в Україні й лише там, де установа чи компанія вже під'єдналася до системи."
+      },
+      {
+        "claim": "Телефон: iOS 16 чи Android 9 або новіші версії, блокування екрана",
+        "status": "confirmed",
+        "evidence": "Новина про запуск: «Android з версією 9 і новіше». Помилку виправлено.",
+        "sourceUrl": "https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet",
+        "fix": ""
+      },
+      {
+        "claim": "24 грудня e-Wallet запустили в експериментальному режимі",
+        "status": "confirmed",
+        "evidence": "Новина й допис датовані 24.12.2026; експериментальний режим названо в дописі.",
+        "sourceUrl": "https://t.me/Koretskyi_official/1606",
+        "fix": ""
+      },
+      {
+        "claim": "У країнах ЄС документи поки не діють: потрібні юридичні процедури та взаємне визнання",
+        "status": "confirmed",
+        "evidence": "Допис називає взаємне визнання наступним кроком і говорить про незавершені юридичні процедури; портал пише «Далі Україна та ЄС мають взаємно визнати цифрові документи». «Поки не діють» — коректний висновок із цього.",
+        "sourceUrl": "https://t.me/Koretskyi_official/1606",
+        "fix": ""
+      },
+      {
+        "claim": "За словами Сергія Корецького, тоді паперові копії в країнах ЄС українцям не знадобляться",
+        "status": "confirmed",
+        "evidence": "У дописі: користування «в країнах Євросоюзу без паперових копій» після завершення процедур.",
+        "sourceUrl": "https://t.me/Koretskyi_official/1606",
+        "fix": ""
+      },
+      {
+        "claim": "Документи громадян ЄС зможуть перевіряти в Україні",
+        "status": "confirmed",
+        "evidence": "У дописі йдеться саме про цифрові документи; у чернетці це слово випало.",
+        "sourceUrl": "https://t.me/Koretskyi_official/1606",
+        "fix": "А в Україні зможуть перевіряти цифрові документи громадян ЄС."
+      },
+      {
+        "claim": "У гаманці три документи: особа, водійське посвідчення, місце проживання",
+        "status": "confirmed",
+        "evidence": "PID, mDL і CoR перелічено в новині про запуск.",
+        "sourceUrl": "https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet",
+        "fix": ""
+      },
+      {
+        "claim": "Країни ЄС мають надати гаманці громадянам до кінця 2026 року",
+        "status": "confirmed",
+        "evidence": "«Member States will make wallets available to every citizen, resident and business by the end of 2026».",
+        "sourceUrl": "https://commission.europa.eu/topics/digital-economy-and-society/european-digital-identity_en",
+        "fix": ""
+      },
+      {
+        "claim": "Кроки активації та потрібні документи",
+        "status": "confirmed",
+        "evidence": "Збігаються з новиною про запуск.",
+        "sourceUrl": "https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet",
+        "fix": ""
+      },
+      {
+        "claim": "Запис на бета-тест відкрили 14 грудня; проєкт веде Мінцифра за підтримки ЄС",
+        "status": "confirmed",
+        "evidence": "Оголошення датоване 14.12.2026, виконавця й підтримку названо в ньому.",
+        "sourceUrl": "https://diia.gov.ua/news/tsyfrovi-dokumenty-ievropeiskoho-zrazka-v-dii-doluchaitesia-do-beta-testu",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "У «Дії» — державному застосунку з цифровими документами — 24 грудня в експериментальному режимі запустили e-Wallet — цифровий гаманець із документами",
+        "problem": "Три тире й двічі «документами» в одному реченні: перше речення новини важко читати.",
+        "fix": "24 грудня в «Дії», державному застосунку з цифровими документами, в експериментальному режимі запустили e-Wallet. Це цифровий гаманець для документів за стандартами ЄС."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Погодження ілюстрації",
+        "fragment": "Зразок цифрового посвідчення особи в e-Wallet",
+        "fix": "Збережену копію зображення зі сторінки джерела переглянуто: на ній телефони з National ID of Ukraine, підпис відповідає. Кінцевий файл обкладинки мені не надано: фото не перевірено візуально в чернетці. Потрібне погодження редактора саме на цей файл."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Україна зробила крок до визнання її цифрових документів у ЄС",
+        "fix": "Назва країни вже є; зберегти її в перекладі, наприклад: «Ukraine takes a step toward EU recognition of its digital documents»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Україна зробила крок до визнання її цифрових документів у ЄС",
+      "Україна запустила цифровий гаманець за стандартами ЄС"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Офіційне зображення e-Wallet: телефони з National ID of Ukraine",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet"
+      }
+    ]
+  }
+}
