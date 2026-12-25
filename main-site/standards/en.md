@@ -47,7 +47,7 @@ We do not generate photos or illustrations with AI: our texts use only real phot
 - **Full names, no initials.** At first mention we explain who each person is and why they matter to the story.
 - **We explain the unfamiliar.** For international readers we explain Ukrainian realities: where a city is, what an organisation does.
 - **We do not impose conclusions.** A news story ends with the last fact or the background, not with the newsroom's verdict.
-- **Language versions.** Texts are published in Ukrainian, English and Crimean Tatar, as well as German, Polish and French. Facts, figures and links are the same in every version.
+- **Language versions.** Texts are published in Ukrainian, English and Crimean Tatar, as well as German, Polish, French and Japanese. Facts, figures and links are the same in every version.
 
 ## Craft and storytelling techniques
 
