@@ -1,0 +1,170 @@
+{
+  "slug": "roblox-zaplatyt-tekhasu-75-milioniv-cherez-bezpeku-ditei",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T10:56:28.644Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Виправлення відповідають джерелам: голосовий чат, виняток для батьків, строк 2027 року, звинувачення Техасу й дата позову 21 грудня. Фактичних помилок не знайдено. Лишилися дві правки: двозначний виняток у виділеному реченні та заперечення Roblox без посилання на угоду. Решта зауважень необов'язкові. Кінцевий файл обкладинки переглянуто: чорний логотип Roblox на білому тлі, підпису відповідає; редактор погодив його 25.12.2026. Сторінку Вікісховища відкрити не вдалося, тож ліцензію повторно не звірено. Угоду й статті звірено через інструмент, який дає короткі цитати й переказ, а не повний текст.",
+    "factCheck": [
+      {
+        "claim": "Кожен користувач має підтвердити вік перед текстовим чи голосовим чатом",
+        "status": "confirmed",
+        "evidence": "П. 22: «every User, both new and existing, to complete Age Assurance to access Chat»; п. 8(d): «text and audio communications».",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Дорослі не зможуть спілкуватися з дітьми до 16 років, крім довірених друзів і батьків із прив'язаним акаунтом",
+        "status": "confirmed",
+        "evidence": "П. 23: «unless the two are Trusted Friends»; «A linked parent may Chat with their linked Minor User». Факт правильний, двозначне лише формулювання.",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": "==Дорослі не зможуть спілкуватися в чаті з дітьми до 16 років. Виняток — «довірені друзі» й батьки, чий акаунт прив'язаний до дитячого==."
+      },
+      {
+        "claim": "Дитині до 13 років потрібна згода батьків, щоб додати довіреного друга",
+        "status": "confirmed",
+        "evidence": "П. 25(a): «only with parental consent».",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Не пізніше кінця 2027 року Roblox має дати батькам змогу обмежувати час дітей до 16 років",
+        "status": "confirmed",
+        "evidence": "П. 54: «On or before December 31, 2027, Roblox will allow linked parents to set daily time limits… for their linked U16 User».",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Виконання перевірятиме незалежний оцінювач",
+        "status": "confirmed",
+        "evidence": "Пп. 80–83: незалежні оцінки після першого, третього й п'ятого років.",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "75 мільйонів доларів п'ятьма частинами до вересня 2030 року, 10 мільйонів із першої — на витрати прокуратури",
+        "status": "confirmed",
+        "evidence": "П. 9: п'ять платежів по 15 млн, останній — 1 вересня 2030 року; 10 млн із першого — на оплату юристів, розслідування й витрати прокуратури.",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Більшість вимог діятиме п'ять років",
+        "status": "confirmed",
+        "evidence": "П. 93: розділ VI діє п'ять років від підпису суду, «unless noted otherwise».",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Угоду ще має затвердити суд",
+        "status": "confirmed",
+        "evidence": "Рядок підпису судді порожній.",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Про угоду 23 грудня оголосив Кен Пакстон",
+        "status": "confirmed",
+        "evidence": "Дата релізу, ім'я й посада збігаються. Цитату Кена Пакстона повторно дослівно не звірено: інструмент дав переказ релізу; перша перевірка її підтвердила.",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation",
+        "fix": ""
+      },
+      {
+        "claim": "Техас подав позов у листопаді 2025 року; три звинувачення",
+        "status": "confirmed",
+        "evidence": "TechCrunch: «misrepresenting the effectiveness of its safety measures», «exposing children to sexually explicit content», «failing to adequately warn parents about the risk of sexual predators contacting their children». Реліз прокуратури викладає ті самі звинувачення.",
+        "sourceUrl": "https://techcrunch.com/2026/12/24/roblox-to-pay-75m-to-settle-texas-child-safety-lawsuit/",
+        "fix": ""
+      },
+      {
+        "claim": "Roblox заперечує звинувачення, угода не означає визнання провини",
+        "status": "confirmed",
+        "evidence": "П. 4: «Roblox denies Texas’s allegations»; п. 98: рішення не є визнанням. Посилання TechCrunch, що стоїть поруч, заперечення щодо Техасу не містить.",
+        "sourceUrl": "https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf",
+        "fix": "Roblox [заперечує](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf) звинувачення, і угода не означає визнання провини."
+      },
+      {
+        "claim": "138 мільйонів людей щодня",
+        "status": "confirmed",
+        "evidence": "AP наводить число з посиланням на компанію: «averages 138 million daily active users».",
+        "sourceUrl": "https://ktar.com/national-news/feds-2-states-sue-roblox-and-accuse-the-popular-game-of-deceiving-parents-that-it-is-safe-for-kids",
+        "fix": ""
+      },
+      {
+        "claim": "21 грудня позов подали комісія, Пенсильванія та Юта",
+        "status": "confirmed",
+        "evidence": "AP від вівторка, 22 грудня: «filed the lawsuit Monday».",
+        "sourceUrl": "https://ktar.com/national-news/feds-2-states-sue-roblox-and-accuse-the-popular-game-of-deceiving-parents-that-it-is-safe-for-kids",
+        "fix": ""
+      },
+      {
+        "claim": "Позов подано на Roblox і Девіда Базукі; звинувачення щодо безпеки дітей та обману батьків",
+        "status": "confirmed",
+        "evidence": "Реліз називає відповідачами компанію та її «co-founder and CEO» і викладає ці звинувачення.",
+        "sourceUrl": "https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety",
+        "fix": ""
+      },
+      {
+        "claim": "Відповідь Девіда Базукі",
+        "status": "confirmed",
+        "evidence": "У передрукованій заяві є перевірка віку, обмеження чату дорослих із дітьми, «It sends kids to platforms with fewer protections» і «one clear industry standard».",
+        "sourceUrl": "https://gamesbeat.com/roblox-ceos-reply-to-ftc-child-safety-lawsuit-dont-push-kids-off-the-safest-platforms/",
+        "fix": ""
+      },
+      {
+        "claim": "Попередження ювенальної поліції у квітні",
+        "status": "confirmed",
+        "evidence": "Укрінформ, 18 квітня 2026 року: серед платформ, якими часто користуються вербувальники, — Roblox.",
+        "sourceUrl": "https://www.ukrinform.ua/rubric-society/4113889-rosiani-verbuut-ditej-cerez-onlajnigri-uvenalna-policia.html",
+        "fix": ""
+      },
+      {
+        "claim": "Логотип — суспільне надбання",
+        "status": "unverifiable",
+        "evidence": "Сторінку Вікісховища відкрити не вдалося; перша перевірка статус підтвердила.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Roblox_Logo_2022.svg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "якщо вони не «довірені друзі» або батьки з прив'язаним акаунтом",
+        "problem": "Двозначно: заперечення «не» можна віднести лише до друзів. Також не видно, до чийого акаунта прив'язаний батьківський.",
+        "fix": "==Дорослі не зможуть спілкуватися в чаті з дітьми до 16 років. Виняток — «довірені друзі» й батьки, чий акаунт прив'язаний до дитячого==."
+      },
+      {
+        "fragment": "кожен користувач має підтвердити вік, перш ніж користуватися",
+        "problem": "Тавтологія «користувач — користуватися». Необов'язкова правка.",
+        "fix": "кожен користувач має підтвердити вік, перш ніж отримає доступ до текстового чи голосового чату"
+      },
+      {
+        "fragment": "Вони теж [звинувачують компанію]",
+        "problem": "Після вставки про Associated Press «вони» віддалилося від позивачів. Необов'язкова правка.",
+        "fix": "Позивачі теж [звинувачують компанію](https://www.ftc.gov/news-events/news/press-releases/2026/12/ftc-states-sue-roblox-putting-children-risk-online-sexual-predation-deceiving-users-about-safety)"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "Roblox заперечує звинувачення, і угода не означає визнання провини.",
+        "fix": "Roblox [заперечує](https://www.texasattorneygeneral.gov/sites/default/files/images/press/Roblox%20Settlement.pdf) звинувачення, і угода не означає визнання провини."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[нагадує TechCrunch]",
+        "fix": "Ті самі звинувачення є в релізі прокуратури, тож краще: «…про сексуальних зловмисників, [ідеться в заяві прокуратури](https://www.texasattorneygeneral.gov/news/releases/attorney-general-paxton-secures-75-million-settlement-roblox-protect-children-online-exploitation)». Тоді TechCrunch прибрати з джерел. Факти від цього не змінюються."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Roblox погодилася заплатити Техасу 75 мільйонів доларів у справі про безпеку дітей",
+      "Roblox заплатить Техасу 75 мільйонів доларів і обмежить чати дорослих із дітьми, якщо угоду затвердить суд"
+    ],
+    "illustration": []
+  }
+}
