@@ -1,0 +1,136 @@
+{
+  "slug": "do-15-tysiach-yevro-dlia-faktchekeriv",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T16:52:00.544Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкові зауваження першого проходу внесено правильно, хибних фактів не з'явилося. Контекст про мережу тепер у другому абзаці. Лишилася одна змістова правка: у реченні про українські організації «за місцем реєстрації» точніше за джерело, де сказано «based in». Також треба оновити застарілий доказ у selfCheck. Обкладинку відкрито за remoteUrl і переглянуто: вона відповідає підпису й альт-тексту. За повідомленням відповідального за випуск, редактор погодив її та текст словом «Окей» 25.12.2026 о 18:46. Правки після першого проходу закомічено о 18:50, тож додані твердження треба показати редакторові як «було → стало». Вигляд сторінки в попередньому перегляді не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Заявки до 31 грудня 2027 року або доки не закінчаться гроші",
+        "status": "confirmed",
+        "evidence": "«no later than 31 December 2027 or until funds are depleted».",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Бюджет 450 тисяч євро, фінансує ЄС, близько 30 грантів",
+        "status": "confirmed",
+        "evidence": "«Total budget… €450,000»; «approximately 30»; «Funded by the European Union».",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Грант покриває половину бюджету: щонайбільше 15 тисяч євро за вартості проєкту 30 тисяч",
+        "status": "confirmed",
+        "evidence": "Funding rate 50%; Maximum grant amount €15,000; Maximum project amount €30,000.",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "EFCSN — асоціація, до якої входять понад 60 фактчекінгових організацій, що працюють у Європі",
+        "status": "confirmed",
+        "evidence": "«coalition of over 60 fact-checking organisations working across Europe»; «an association of fact-checking organisations».",
+        "sourceUrl": "https://efcsn.com/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Основа мережі — кодекс стандартів, який 2022 року спільно написали понад 45 організацій",
+        "status": "confirmed",
+        "evidence": "«The Code was written collaboratively in 2022 by more than 45 fact-checking organisations»; члени зобов'язуються дотримуватися кодексу.",
+        "sourceUrl": "https://efcsn.com/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Україна є в переліку Єврокомісії",
+        "status": "confirmed",
+        "evidence": "V7.0 від 01.12.2025: Україна бере участь лише в цілях 1, 2, 4 і 5. Сторінка гранту посилається на перелік країн, але України й номера цілі не називає.",
+        "sourceUrl": "https://ec.europa.eu/info/funding-tenders/opportunities/docs/2021-2027/digital/guidance/list-3rd-country-participation_digital_en.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "тож за місцем реєстрації можуть податися й українські організації",
+        "status": "confirmed",
+        "evidence": "Висновок редакції з двох документів, логічний і обмежений географією. Проте умови кажуть «organisations must be based in…», про реєстрацію не йдеться. Прямого підтвердження EFCSN щодо України на сторінці немає.",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": "«…тож за цим критерієм підходять і українські організації»."
+      },
+      {
+        "claim": "У консорціумі всім вимогам відповідає кожен учасник",
+        "status": "confirmed",
+        "evidence": "«All members of the consortium must comply with all eligibility criteria».",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Членство не обов'язкове; треба дотримуватися кодексу на практиці й публікувати щонайменше чотири оригінальні перевірки на місяць",
+        "status": "confirmed",
+        "evidence": "«EFCSN certified… or… can demonstrate that they respect in practice the European Code of Standards»; «at least four human-authored, original fact-checking articles a month on average».",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "До восьми місяців; виплати двома половинами; рішення за три або 30 робочих днів",
+        "status": "confirmed",
+        "evidence": "Maximum grant duration 8 months; 50% / 50%; «3 working days for unpredictable crises and 30 working days for predictable and semi-predictable crises».",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Два види грантів і їхні напрями",
+        "status": "confirmed",
+        "evidence": "Усі названі напрями є в розділі Activities та серед прийнятних витрат.",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Заявку подають на грантовій платформі після реєстрації",
+        "status": "confirmed",
+        "evidence": "«you will need to register an account»; посилання з тексту працює і веде на сторінку входу. Саму форму без облікового запису не видно.",
+        "sourceUrl": "https://efcsn.com/funding-opportunities/efcsn-emergency-response-support-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє EFCSN: рада з 11 людей, яку обирають члени; голова — Клара Хіменес Крус; Париж",
+        "status": "confirmed",
+        "evidence": "«11 individuals»; «Chair of the EFCSN»; 122 rue Amelot, 75011 Paris.",
+        "sourceUrl": "https://efcsn.com/governance-body",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ застарів",
+        "fragment": "уточнити в EFCSN до публікації",
+        "fix": "У selfCheck (fact-doubtful) лишилася вимога, якої перший прохід не вважає умовою випуску, а текст уже робить висновок про українські організації. Записати: висновок стосується лише країни й спирається на умови конкурсу та перелік V7.0; EFCSN окремо цього не підтверджувала."
+      },
+      {
+        "rule": "Зміни після погодження: «було → стало»",
+        "fragment": "тож за місцем реєстрації можуть податися й українські організації",
+        "fix": "Текст погоджено о 18:46, правки внесено о 18:50. Показати редакторові нові твердження: абзац про мережу, речення про українські організації, вимогу до консорціуму. Дочекатися «окей» до перекладів і публікації."
+      },
+      {
+        "rule": "Географічний контекст заголовків для перекладу",
+        "fragment": "До 15 тисяч євро для фактчекерів: дедлайн 31 грудня 2027 року",
+        "fix": "Для англійської версії: «Up to €15,000 for fact-checkers in Europe: deadline 31 December 2027». Український заголовок змін не потребує."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажання додати: грант на підготовку організація може отримати один раз, на фактчекінг під час кризи — двічі, а третій можливий як виняток.",
+        "why": "Це допомагає спланувати, коли й на що подаватися. Пропозиція першого проходу, не внесена; для випуску не обов'язкова."
+      }
+    ],
+    "headlineOptions": [
+      "До 15 тисяч євро для фактчекерів: дедлайн 31 грудня 2027 року",
+      "До 15 тисяч євро на фактчекінг під час криз: дедлайн 31 грудня 2027 року"
+    ],
+    "illustration": []
+  }
+}
