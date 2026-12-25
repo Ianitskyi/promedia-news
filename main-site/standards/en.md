@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
-updated: 16 December 2026
+updated: 25 December 2026
 updatedLabel: Last updated
 ---
 
@@ -66,6 +66,7 @@ ProMedia, both as a non-governmental organisation and as a media outlet, stands 
 
 In particular, we constantly follow Russian and Chinese information operations — disinformation campaigns, fakes, look-alike news sites, AI-driven manipulation — and how governments, platforms, newsrooms and fact-checkers counter them.
 
+- **We are on Ukraine's side.** Our wording never takes the aggressor's side: we do not carry over the viewpoint of Russian sources or sympathise with Russians over the consequences of Russia's aggression against Ukraine.
 - **We don't amplify fakes.** We first state what is true, and only then briefly what the fake claims and who debunked it.
 - **We don't send traffic to propaganda.** We don't link to propaganda sites and channels or embed their videos; we link to research and debunks.
 - **Careful attribution.** We say who is behind a campaign only in the words of those who established it — intelligence services, governments, researchers — and with the level of confidence they stated.
