@@ -665,6 +665,13 @@ style, houseRules, presentation, headlineOptions, illustration). Агент са
 3. Кожна новина — файл `content/translations/<мова>/<slug>.json`: `{ "slug", "lang", "sourceUpdatedAt", "title", "excerpt", "bodyMd", "coverCaption" }` (`sourceUpdatedAt` — з черги, без змін; `coverCaption` — лише якщо в оригіналі є підпис до обкладинки).
 4. Push у main → workflow «Apply translations» пише в D1 лише колонки перекладу. Він відмовить, якщо в заголовку, лиді чи підписі є кирилиця або загубилося посилання; пропустить, якщо оригінал відредагували після перекладу (тоді перекласти наново).
 
+## Українські й російські слова в іншомовних версіях (правка Андрія Яніцького, 25.12.2026)
+
+Якщо в іншомовній версії лишаємо українське чи російське слово латинкою, при першій же згадці (зокрема в
+першому абзаці) пояснюємо в дужках, що воно означає і з якої воно мови. Приклад: «"nezalezhnaya" (from the
+Ukrainian word for "independent") rather than "nezavisimaya" (the Russian word for "independent")». Без цього
+іноземний читач не бачить різниці. У ліді, де місця мало, достатньо значення.
+
 ## Публічні редакційні стандарти (02.12.2026)
 
 - Сторінка: https://promedia.report/editorial-standards/ (UA) і https://promedia.report/en/editorial-standards/ (EN; на неї ведуть і CRH/DE/PL/FR). Посилання стоїть у спільному футері всіх сайтів (`public/js/promedia-global-shell.js`, мітка `standards`).
