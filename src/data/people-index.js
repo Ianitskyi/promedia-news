@@ -3661,11 +3661,13 @@ export const PEOPLE = [
     },
     "role": {
       "uk": "британська письменниця, авторка книжок про Гаррі Поттера",
-      "en": "British writer, author of the Harry Potter books"
+      "en": "British writer, author of the Harry Potter books",
+      "fr": "écrivaine britannique, autrice des livres Harry Potter"
     },
     "summary": {
       "uk": "Авторка книжок про Гаррі Поттера; 2011 року свідчила перед комісією Левесона про тиск таблоїдів на її родину.",
-      "en": "Author of the Harry Potter books; in 2011 she testified to the Leveson Inquiry about tabloid intrusion into her family's life."
+      "en": "Author of the Harry Potter books; in 2011 she testified to the Leveson Inquiry about tabloid intrusion into her family's life.",
+      "fr": "Autrice des livres Harry Potter ; en 2011, elle a témoigné devant la commission Leveson sur l’intrusion des tabloïds dans la vie de sa famille."
     }
   },
   {
