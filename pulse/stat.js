@@ -150,7 +150,8 @@ export async function handleStat(request, env, api) {
       const host = url.searchParams.get("host") || "";
       const days = Number(url.searchParams.get("days")) || 1;
       const start_date = url.searchParams.get("start") || "", end_date = url.searchParams.get("end") || "";
-      return send(await api.todayPart(env, "", { host, days, start_date, end_date }));
+      const bots = url.searchParams.get("bots") === "include" ? "include" : "exclude";
+      return send(await api.todayPart(env, "", { host, days, start_date, end_date, bots }));
     }
     if (url.pathname === "/api/history") return send(await api.pulseHistory(env, Number(url.searchParams.get("hours")) || 24));
   } catch (e) {
@@ -211,7 +212,9 @@ select,button{font:inherit;font-size:13px;padding:5px 9px;border:1px solid var(-
 <div class="ctl"><h2 style="margin:0">Звіт</h2>
  <select id="days"><option value="1">Сьогодні</option><option value="7">7 днів</option><option value="28">28 днів</option></select>
  <select id="host"><option value="">Усі сайти</option></select>
+ <select id="bots" aria-label="Боти"><option value="exclude">Без ботів</option><option value="include">З ботами</option></select>
  <span class="muted">Google віддає ці дані із затримкою</span></div>
+<p class="muted" id="botnote" style="margin:-4px 0 10px"></p>
 <div class="grid">
  <div class="box"><h2>Звідки прийшли</h2><ul class="bars" id="sources"></ul></div>
  <div class="box"><h2>Сайти</h2><ul class="bars" id="sites"></ul></div>
@@ -250,12 +253,13 @@ function loadNow(){return get('/api/now').then(function(d){var s=d.summary[0]||{
  bars('pages',d.pages,function(r){return r.title},'views',10);bars('cities',d.cities,function(r){return r.city},'users');bars('countries',d.countries,function(r){return r.country},'users');bars('devices',d.devices,function(r){return DEV[r.device]||r.device},'users')}).catch(function(e){$('lead').textContent='';$('lead').appendChild(el('span','err','Не вдалося отримати дані: '+e.message))})}
 function loadHistory(){return get('/api/history?hours=24').then(function(d){chart('history',d.rows.map(function(r){return{v:r.users,l:r.kyiv,t:r.kyiv}}),'Людей за 5 хвилин протягом доби')})}
 var hostsFilled=false;
-function loadToday(){var q='?days='+$('days').value+'&host='+encodeURIComponent($('host').value);return get('/api/today'+q).then(function(t){$('tu').textContent=fmt(t.users);$('tv').textContent=fmt(t.pageviews);
+function loadToday(){var q='?days='+$('days').value+'&host='+encodeURIComponent($('host').value)+'&bots='+$('bots').value;return get('/api/today'+q).then(function(t){$('tu').textContent=fmt(t.users);$('tv').textContent=fmt(t.pageviews);
+ var f=t.traffic_filter||{},ex=f.excluded_direct||[];$('botnote').textContent=f.bots==='include'?'Показано всі заходи, разом із ботами.':ex.length?'Не враховано '+fmt(ex.reduce(function(a,r){return a+r.sessions},0))+' заходів, схожих на ботів: '+ex.slice(0,6).map(function(r){return r.country+' '+fmt(r.sessions)}).join(', ')+'. Це оцінка. Блоки «зараз» — без цього фільтра.':'Заходів, схожих на ботів, не знайдено.';
  bars('sources',t.sources,function(r){return(SRC[r.source]||r.source)+(r.medium&&r.medium!=='(none)'&&r.medium!=='referral'?' · '+r.medium:'')},'sessions',10);
  bars('sites',t.sites,function(r){return r.host},'users',10);
  if(!hostsFilled&&t.sites&&t.sites.length){hostsFilled=true;t.sites.forEach(function(s){$('host').appendChild(new Option(s.host,s.host))})}
  var tb=$('top');tb.replaceChildren();(t.pages||[]).slice(0,15).forEach(function(p){var tr=el('tr'),td=el('td'),a=el('a',null,p.title||p.url);a.href=p.url;a.target='_blank';a.rel='noopener';td.appendChild(a);tr.append(td,el('td','n',fmt(p.views)),el('td','n',fmt(p.users)));tb.appendChild(tr)})})}
-$('days').addEventListener('change',loadToday);$('host').addEventListener('change',loadToday);
+$('days').addEventListener('change',loadToday);$('host').addEventListener('change',loadToday);$('bots').addEventListener('change',loadToday);
 loadNow();loadHistory();loadToday();
 setInterval(function(){if(document.visibilityState==='visible'){loadNow()}},60000);
 setInterval(function(){if(document.visibilityState==='visible'){loadHistory();loadToday()}},300000);

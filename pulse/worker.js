@@ -400,6 +400,9 @@ function todayText(t, title = "📅 <b>Підсумок дня</b>") {
   if (t.sites.length) lines.push("", "<b>Сайти:</b>", ...t.sites.slice(0, 6).map((s) => `• ${esc(s.host)} — ${num(s.users)}`));
   if (t.pages.length) lines.push("", "<b>Найпопулярніше:</b>", ...t.pages.slice(0, 5).map((p) => `• <a href="${esc(p.url)}">${esc(p.title || p.url)}</a> — ${num(p.views)}`));
   if (t.sources.length) lines.push("", "<b>Звідки:</b> " + t.sources.slice(0, 6).map((s) => `${esc(s.source)} ${num(s.sessions)}`).join(", "));
+  const cut = (t.traffic_filter?.excluded_direct || []).reduce((a, r) => a + r.sessions, 0);
+  if (t.traffic_filter?.bots === "include") lines.push("", "Разом із ботами. Без ботів — /today");
+  else if (cut) lines.push("", `Без ботів: не враховано ${num(cut)} підозрілих заходів. З ботами — /today all`);
   lines.push("", `<i>${esc(t.note)}</i>`);
   return lines.join("\n");
 }
@@ -432,7 +435,7 @@ async function handleTelegram(request, env) {
     }
     if (chatId !== registered) return new Response("ok"); // чужі чати ігноруємо
     if (/^\/now\b/.test(text)) await notify(env, nowText(await pulseNow(env)));
-    else if (/^\/today\b/.test(text)) await notify(env, todayText(await pulseToday(env), "📅 <b>Сьогодні</b>"));
+    else if (/^\/today\b/.test(text)) await notify(env, todayText(await pulseToday(env, { bots: /\s(all|усі|всі)$/iu.test(text) ? "include" : "exclude" }), "📅 <b>Сьогодні</b>"));
     else if (/^\/start\b/.test(text) || /^\/help\b/.test(text)) await notify(env, "Команди: /now — хто зараз на сайтах, /today — підсумок за сьогодні.");
   } catch (e) {
     await notify(env, `⚠️ ${esc(e.message)}`).catch(() => {});
