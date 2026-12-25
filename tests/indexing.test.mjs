@@ -28,7 +28,7 @@ test("Media and university cards link to English where the sister site has no su
   for (const [lang, prefix] of [["uk", ""], ["en", "/en"], ["crh", "/crh"], ["de", "/en"], ["pl", "/en"], ["fr", "/en"], ["ja", "/en"]]) {
     const html = renderArticlePage({ article: story(1), lang, baseUrl, relatedMediaNames: media, relatedUniversities: universities });
     assert.ok(html.includes(`"https://atlas.promedia.report${prefix}/media/atlas-x"`), lang);
-    assert.ok(html.includes(`"https://ratings.promedia.report${prefix}/university.html?id=ucu"`), lang);
+    assert.ok(html.includes(`"https://ratings.promedia.report${prefix}/university/ucu/"`), lang);
   }
 });
 
