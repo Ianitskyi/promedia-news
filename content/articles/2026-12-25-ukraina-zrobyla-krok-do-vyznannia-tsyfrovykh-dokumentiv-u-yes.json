@@ -1,0 +1,69 @@
+{
+  "slug": "ukraina-zrobyla-krok-do-vyznannia-tsyfrovykh-dokumentiv-u-yes",
+  "title": "Україна зробила крок до визнання її цифрових документів у ЄС",
+  "excerpt": "У «Дії» запрацював гаманець e-Wallet із трьома документами європейського зразка. У країнах ЄС вони поки не діють.",
+  "tags": [
+    "Новини",
+    "цифровізація",
+    "ЄС"
+  ],
+  "cardStyle": "auto",
+  "cover": {
+    "url": "/img/news/diia-e-wallet-tsyfrovi-dokumenty.png",
+    "alt": "Три смартфони із зразком українського цифрового посвідчення особи та прапором ЄС на екрані",
+    "sourceUrl": "https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet",
+    "licence": "офіційне зображення до новини порталу «Дія», без змін",
+    "caption": {
+      "uk": "Зразок цифрового посвідчення особи в e-Wallet. Зображення: [портал «Дія»](https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet).",
+      "en": "A sample digital ID in e-Wallet. Image: [Diia portal](https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet).",
+      "crh": "e-Walletteki raqamlı şahsiyet vesiqasınıñ nümünesi. Tasvir: [«Diia» portalı](https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet)."
+    },
+    "altEn": "Three smartphones showing a sample Ukrainian digital ID with the EU flag on screen",
+    "altCrh": "Ekranında Ukrayina raqamlı şahsiyet vesiqasınıñ nümünesi ve AB bayrağı olğan üç smartfon"
+  },
+  "preparedAt": "2026-12-25",
+  "bodyMd": "24 грудня в «Дії», державному застосунку з цифровими документами, в експериментальному режимі запустили e-Wallet. Це цифровий гаманець для документів за стандартами ЄС.\n\nПро запуск повідомили [портал «Дія»](https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet) і прем'єр-міністр України **Сергій Корецький** [у Telegram](https://t.me/Koretskyi_official/1606).\n\nПоки що в гаманці є посвідчення особи, водійське посвідчення та підтвердження місця проживання. ==У країнах ЄС вони поки не діють:== спершу Україна та Євросоюз мають завершити юридичні процедури й визнати цифрові документи одне одного. Тоді, за словами пана Сергія, паперові копії в країнах ЄС українцям не знадобляться. А в Україні зможуть перевіряти цифрові документи громадян ЄС.\n\nВ [умовах бета-тесту](https://diia.gov.ua/eudi-wallet) йшлося, що гаманець працюватиме тільки в Україні й лише там, де установа чи компанія вже під'єдналася до системи.\n\nСамі країни ЄС [мають надати](https://commission.europa.eu/topics/digital-economy-and-society/european-digital-identity_en) такі гаманці своїм громадянам до кінця 2026 року.\n\n### Як активувати\n\n- Оновіть «Дію» й відкрийте розділ e-Wallet у стрічці або галереї.\n- Підтвердьте особу «Дія.Підписом» — електронним підписом у застосунку.\n\nПотрібні податковий номер та ID-картка або біометричний закордонний паспорт. Іноземцям — посвідка на проживання в Україні. Посвідчення водія з'явиться, якщо воно вже є в «Дії». Телефон має працювати на iOS 16 чи Android 9 або новіших версіях, із налаштованим блокуванням екрана.\n\nЗапис на бета-тест гаманця [відкрили 14 грудня](https://diia.gov.ua/news/tsyfrovi-dokumenty-ievropeiskoho-zrazka-v-dii-doluchaitesia-do-beta-testu). Проєкт веде Міністерство цифрової трансформації за підтримки ЄС.\n\n---\n\n*Зображення: зразок цифрового посвідчення особи в e-Wallet, портал «Дія».*\n*Джерела: портал «Дія», Telegram Сергія Корецького, Європейська комісія.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа».*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Відкрито 25.12.2026: документи, вимоги (Android 9) й кроки активації — https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet; взаємне визнання як наступний крок — https://t.me/Koretskyi_official/1606; обмеження бета-тесту — https://diia.gov.ua/eudi-wallet; строк для країн ЄС — https://commission.europa.eu/topics/digital-economy-and-society/european-digital-identity_en"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Визнання ще немає, тому в тексті прямо: «У країнах ЄС вони поки не діють», а запуск названо експериментальним"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилаємося на сам допис прем'єра, а не на перекази медіа: https://t.me/Koretskyi_official/1606"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що таке «Дія»: «державному застосунку з цифровими документами», і додано, що роблять самі країни ЄС"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Посаду вказано за назвою його каналу: «прем'єр-міністр України Сергій Корецький»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Після фактчеку переписано близькі до допису речення, зокрема: «паперові копії в країнах ЄС українцям не знадобляться»"
+    }
+  ],
+  "titleEn": "Ukraine takes a step towards EU recognition of its digital documents",
+  "excerptEn": "The e-Wallet with three European-format documents is now live in Ukraine's Diia app. The documents are not yet valid in EU countries.",
+  "bodyMdEn": "On 24 December, e-Wallet was launched in experimental mode in Diia, the Ukrainian government's app for digital documents. It is a digital wallet for documents that follow EU standards.\n\nThe launch was announced by the [Diia portal](https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet) and by Ukraine's prime minister, **Serhii Koretskyi**, [on Telegram](https://t.me/Koretskyi_official/1606).\n\nFor now the wallet holds an ID, a driving licence and proof of residence. ==They are not yet valid in EU countries:== first, Ukraine and the European Union must complete legal procedures and recognise each other's digital documents. After that, Mr Koretskyi says, Ukrainians will not need paper copies in EU countries. Ukraine, in turn, will be able to check the digital documents of EU citizens.\n\nThe [beta test terms](https://diia.gov.ua/eudi-wallet) said the wallet would work only in Ukraine, and only where an institution or company had already connected to the system.\n\nEU countries themselves [must provide](https://commission.europa.eu/topics/digital-economy-and-society/european-digital-identity_en) such wallets to their citizens by the end of 2026.\n\n### How to activate it\n\n- Update Diia and open the e-Wallet section in the feed or gallery.\n- Confirm your identity with Diia.Signature, the app's electronic signature.\n\nYou need a Ukrainian taxpayer number and an ID card or a biometric passport for travel abroad. Foreigners need a Ukrainian residence permit. A driving licence will appear if it is already in Diia. The phone must run iOS 16 or Android 9, or a later version, with a screen lock set up.\n\nSign-up for the wallet's beta test [opened on 14 December](https://diia.gov.ua/news/tsyfrovi-dokumenty-ievropeiskoho-zrazka-v-dii-doluchaitesia-do-beta-testu). The project is run by Ukraine's Ministry of Digital Transformation with EU support.\n\n---\n\n*Image: a sample digital ID in e-Wallet, Diia portal.*\n*Sources: Diia portal, Serhii Koretskyi's Telegram, European Commission.*\n*This text was generated automatically to a brief from the NGO ProMedia.*",
+  "titleCrh": "Ukrayina raqamlı vesiqalarınıñ AB-de tanılmasına bir adım yaqınlaştı",
+  "excerptCrh": "«Diia»da Avropa nümünesindeki üç vesiqanen e-Wallet cüzdanı işlep başladı. AB memleketlerinde olar daa keçerli degil.",
+  "bodyMdCrh": "Dekabrniñ 24-nde «Diia»da, raqamlı vesiqalar içün devlet ilâvesinde, tecribe rejiminde e-Wallet işletilip başlandı. Bu, AB standartlarına uyğun vesiqalar içün raqamlı cüzdandır.\n\nBu aqta [«Diia» portalı](https://diia.gov.ua/news/tsyfrovi-dokumenty-za-standartamy-ies-uzhe-a-dii-zapuskaiemo-e-wallet) ve Ukrayina baş naziri **Serhii Koretskyi** [Telegramda](https://t.me/Koretskyi_official/1606) haber etti.\n\nŞimdilik cüzdanda şahsiyet vesiqası, aydavcı vesiqası ve yaşağan yeriniñ tasdıqı bar. ==AB memleketlerinde olar daa keçerli degil:== evelâ Ukrayina ve Avropa Birligi uquqiy proseduralarnı bitirip, biri-biriniñ raqamlı vesiqalarını tanımaq kerek. Serhii Koretskyi aytqanına köre, soñra ukrayinalılarğa AB memleketlerinde kâğıt kopiyalar kerek olmaycaq. Ukrayinada ise AB vatandaşlarınıñ raqamlı vesiqalarını teşkerip olacaqlar.\n\n[Beta-test şartlarında](https://diia.gov.ua/eudi-wallet) cüzdan tek Ukrayinada ve tek sistemağa qoşulğan müessise ya da şirketlerde işleycek dep yazılğan edi.\n\nAB memleketleri özleri de 2026 senesiniñ soñuna qadar vatandaşlarına böyle cüzdanlarnı [temin etmek kerek](https://commission.europa.eu/topics/digital-economy-and-society/european-digital-identity_en).\n\n### Nasıl faalleştirmeli\n\n- «Diia»nı yañartıñız ve lentada ya da galereyada e-Wallet bölügini açıñız.\n- Şahsiyetiñizni «Diia.Pidpys» — ilâvedeki elektron imza — ile tasdıqlañız.\n\nVergi numerası ve ID-karta ya da biometrik çetel pasportı kerek. Ecnebiylerge — Ukrayinada yaşamaq içün ruhset vesiqası. Aydavcı vesiqası «Diia»da endi bar olsa, peyda olur. Telefon iOS 16 ya da Android 9 ve ondan yañı versiyalarda işlemek, ekran kilitlemesi sazlanğan olmaq kerek.\n\nCüzdannıñ beta-testine yazıluv [dekabrniñ 14-nde açıldı](https://diia.gov.ua/news/tsyfrovi-dokumenty-ievropeiskoho-zrazka-v-dii-doluchaitesia-do-beta-testu). Leyhanı Ukrayina Raqamlı transformatsiya nazirligi AB desteginen alıp bara.\n\n---\n\n*Tasvir: e-Walletteki raqamlı şahsiyet vesiqasınıñ nümünesi, «Diia» portalı.*\n*Menbalar: «Diia» portalı, Serhii Koretskyiniñ Telegramı, Avropa Komissiyası.*\n*Bu metin «ProMedia» İCT-niñ tehnikiy vazifesine köre avtomatik şekilde azırlandı.*",
+  "publishAt": "2026-12-26T10:00:00+02:00",
+  "revision": "2026-12-26-v1",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T00:18:00+02:00",
+    "quote": "Погоджую",
+    "session": "https://claude.ai/code/session_01Xiv7EfGwTVAQnoAZrUhV7N",
+    "text": "«Ок» (25.12, 21:34) на текст і обкладинку; «Роби» (25.12, 21:42) на версію з новим заголовком; «Погоджую» (26.12, 00:18) на зміни після фактчеку й публікацію",
+    "cover": "diia-e-wallet-tsyfrovi-dokumenty.png, показано файлом у чаті 25.12.2026"
+  }
+}
