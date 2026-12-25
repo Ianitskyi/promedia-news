@@ -4044,6 +4044,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "efcsn",
+    "tag": "EFCSN",
+    "aliases": [
+      "European Fact-Checking Standards Network",
+      "Європейська мережа стандартів фактчекінгу"
+    ],
+    "group": "intl",
+    "kind": "factcheck",
+    "country": "Франція",
+    "name": {
+      "uk": "EFCSN",
+      "en": "EFCSN"
+    },
+    "type": {
+      "uk": "європейська мережа фактчекінгових організацій",
+      "en": "European network of fact-checking organisations"
+    },
+    "summary": {
+      "uk": "Об'єднує понад 60 фактчекінгових організацій, які працюють у Європі й дотримуються спільного Кодексу стандартів.",
+      "en": "Brings together more than 60 fact-checking organisations working in Europe that follow a shared Code of Standards."
+    }
+  },
+  {
     "slug": "eko-turk",
     "tag": "Eko Türk",
     "aliases": [],
