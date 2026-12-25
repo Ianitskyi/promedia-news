@@ -1,0 +1,221 @@
+{
+  "slug": "spotify-zakryvaie-rosiianam-obkhidnyi-shliakh-do-pidpysky-premium",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T22:09:24.655Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти підтверджено: скасування підписок, цитата з листа, вихід із Росії 11 квітня 2022 року, подвоєні внески, раунд Helsing на 600 млн євро, посади Даніеля Ека. Обов'язково: послабити заголовок і excerpt, повернути застереження «можливо» щодо слухачів, назвати Ека співзасновником, уточнити «не лише росіяни», пояснити російське видання Meduza і датувати дані про HX-2. Допис Wylsacom у Telegram відкрити не вдалося (ліміт сервісу, дві спроби); його зміст підтверджено лише через Meduza. Публічного коментаря Spotify про скасування в перевірених джерелах і пошуку немає.",
+    "factCheck": [
+      {
+        "claim": "25 грудня Wylsacom повідомила про скасування Premium росіянам",
+        "status": "unverifiable",
+        "evidence": "Допис t.me/Wylsared/37843 не відкрився: двічі ліміт сервісу завантаження. Meduza 25 грудня посилається на Wylsacom як на джерело, тож зміст підтверджено опосередковано. Дату й текст самого допису не звірено.",
+        "sourceUrl": "https://meduza.io/news/2026/12/25/spotify-nachal-otmenyat-premium-podpiski-rossiyan",
+        "fix": "Перед випуском відкрити допис і звірити дату та текст."
+      },
+      {
+        "claim": "Скільки підписок скасовано, невідомо",
+        "status": "confirmed",
+        "evidence": "«Вёрстка»: «Сколько аккаунтов затронули отмены, неизвестно»; офіційних даних про масштаб компанія не оприлюднила.",
+        "sourceUrl": "https://verstka.media/rossijskie-polzovateli-spotify-pozhalovalis-na-otmenu-premium-podpisok-iz-za-nesovpadeniya-regiona",
+        "fix": "Назвати джерело в реченні (див. plagiarism)."
+      },
+      {
+        "claim": "Росіяни користувалися акаунтами інших країн і платили через посередників",
+        "status": "confirmed",
+        "evidence": "Так пише «Вёрстка».",
+        "sourceUrl": "https://verstka.media/rossijskie-polzovateli-spotify-pozhalovalis-na-otmenu-premium-podpisok-iz-za-nesovpadeniya-regiona",
+        "fix": ""
+      },
+      {
+        "claim": "Росіян переводять на безкоштовну версію з рекламою",
+        "status": "confirmed",
+        "evidence": "Це пише Meduza; «Вёрстка» також повідомляє про безкоштовний тариф.",
+        "sourceUrl": "https://meduza.io/news/2026/12/25/spotify-nachal-otmenyat-premium-podpiski-rossiyan",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата з листа: «дійсним у тій країні, де ви зараз перебуваєте»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «используйте способ оплаты, действительный в той стране, где вы сейчас находитесь». Переклад точний. Лист також просить указати цю країну в налаштуваннях і попереджає, що Premium має бути там доступний.",
+        "sourceUrl": "https://www.currenttime.tv/a/spotify-nachal-massovo-otmenyat-premium-podpiski-rossiyan/33927862.html",
+        "fix": ""
+      },
+      {
+        "claim": "Офіційний коментар Spotify про скасування",
+        "status": "unverifiable",
+        "evidence": "«Вёрстка» і «Настоящее время» наводять лише лист користувачам; два пошукові запити публічної заяви не дали. Текст правильно спирається на лист.",
+        "sourceUrl": "https://verstka.media/rossijskie-polzovateli-spotify-pozhalovalis-na-otmenu-premium-podpisok-iz-za-nesovpadeniya-regiona",
+        "fix": ""
+      },
+      {
+        "claim": "На Reddit 24–25 грудня з'явилися десятки схожих дописів, пишуть не лише росіяни",
+        "status": "doubtful",
+        "evidence": "Rozetked: «Жалобы появляются не только в России: на Reddit можно увидеть десятки свежих тем от 24–25 декабря». Ідеться про місце, а не про громадянство: країн авторів не названо.",
+        "sourceUrl": "https://rozetked.me/news/50266-v-seti-poyavilis-zhaloby-na-otmenu-podpisok-spotify-premium",
+        "fix": "«Про скасування пишуть не лише в Росії: …»"
+      },
+      {
+        "claim": "Premium через Індію чи Філіппіни дешевший",
+        "status": "confirmed",
+        "evidence": "Rozetked називає обидві країни як приклади регіонів із нижчою ціною.",
+        "sourceUrl": "https://rozetked.me/news/50266-v-seti-poyavilis-zhaloby-na-otmenu-podpisok-spotify-premium",
+        "fix": ""
+      },
+      {
+        "claim": "У березні 2022 року Spotify закрив офіс у Росії",
+        "status": "confirmed",
+        "evidence": "Заява від 2 березня 2022 року: «We have closed our office in Russia indefinitely».",
+        "sourceUrl": "https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/",
+        "fix": ""
+      },
+      {
+        "claim": "Premium став недоступним для більшості російських передплатників через санкції та обмеження платіжних систем",
+        "status": "confirmed",
+        "evidence": "AFP: оплата неможлива «for the majority of Premium users in Russia»; причини — санкції та «new restrictions introduced by major payment providers».",
+        "sourceUrl": "https://www.malaymail.com/news/money/2022/03/10/spotify-drops-paying-subscribers-in-russia/2046755",
+        "fix": ""
+      },
+      {
+        "claim": "11 квітня компанія повністю зупинила роботу в Росії",
+        "status": "confirmed",
+        "evidence": "Оновлення від 7 квітня: «Spotify will fully suspend our service in Russia on April 11th». «Вёрстка» підтверджує цю дату.",
+        "sourceUrl": "https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/",
+        "fix": ""
+      },
+      {
+        "claim": "Російські закони загрожують безпеці працівників і слухачів",
+        "status": "doubtful",
+        "evidence": "У джерелі обережніше: «puts the safety of Spotify's employees and possibly even our listeners at risk».",
+        "sourceUrl": "https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/",
+        "fix": "«…і загрожують безпеці працівників, а можливо, й слухачів»."
+      },
+      {
+        "claim": "На кожну пожертву працівників компанія додає вдвічі більше",
+        "status": "confirmed",
+        "evidence": "«matching their donations two to one to support local humanitarian efforts»: два долари компанії на один долар працівника. Формулу передано правильно. У заяві теперішній час («we are matching»), а не обіцянка.",
+        "sourceUrl": "https://newsroom.spotify.com/2022-03-02/spotifys-statement-in-response-to-the-war-in-ukraine/",
+        "fix": "Замінити «пообіцяла … додавати» на «повідомила, що … додає»."
+      },
+      {
+        "claim": "У серпні до плейлиста UNITED24: Music For Ukraine додали посилання для пожертв",
+        "status": "confirmed",
+        "evidence": "Допис від 18 серпня 2022 року: плейлист перейменовано, посилання на UNITED24 поставлено вгорі.",
+        "sourceUrl": "https://newsroom.spotify.com/2022-08-18/spotify-mobilizes-fans-artists-and-our-music-for-ukraine-playlist-ahead-of-ukrainian-independence-day/",
+        "fix": ""
+      },
+      {
+        "claim": "Даніель Ек — засновник Spotify",
+        "status": "doubtful",
+        "evidence": "Засновників двоє: у документі компанії для SEC «our founders, Daniel Ek and Martin Lorentzon»; Music Business Worldwide називає Ека співзасновником.",
+        "sourceUrl": "https://www.musicbusinessworldwide.com/people/daniel-ek/",
+        "fix": "«Співзасновник і виконавчий голова Spotify»."
+      },
+      {
+        "claim": "Даніель Ек — виконавчий голова Spotify",
+        "status": "confirmed",
+        "evidence": "Обіймає посаду з 1 січня 2026 року, після відходу з посади CEO. Новіших змін пошук не показав.",
+        "sourceUrl": "https://www.siliconrepublic.com/business/spotify-daniel-ek-chairperson-ceo-audio-streaming-tech-investment",
+        "fix": ""
+      },
+      {
+        "claim": "Prima Materia очолила раунд, у якому Helsing залучила 600 млн євро",
+        "status": "confirmed",
+        "evidence": "Helsing, 17 червня 2025 року: «€600 million Series D funding round», «The round was led by Prima Materia». Це сума всього раунду; текст не видає її за внесок Ека.",
+        "sourceUrl": "https://helsing.ai/newsroom/helsing-raises-eur600m-to-invest-in-european-technological-sovereignty",
+        "fix": ""
+      },
+      {
+        "claim": "Даніель Ек — співголова ради директорів Helsing",
+        "status": "confirmed",
+        "evidence": "Helsing, 13 липня 2026 року: «Co-Chairmen Daniel Ek and Tom Enders».",
+        "sourceUrl": "https://helsing.ai/newsroom/helsing-raises-1-8bn-in-series-e",
+        "fix": ""
+      },
+      {
+        "claim": "Тисячі HX-2 уже працюють на фронті",
+        "status": "confirmed",
+        "evidence": "Helsing, 14 липня 2026 року: «thousands of systems are successfully deployed to the front lines». Це слова виробника пів року тому. Janes із посиланням на джерело в галузі пише про тисячі вильотів HX-2 від жовтня 2025 року.",
+        "sourceUrl": "https://helsing.ai/newsroom/helsing-expands-us-market-selecting-west-virginia-for-its-first-u-s-resilience-factory",
+        "fix": "«…у липні 2026 року компанія заявила, що на фронті в Україні вже тисячі таких дронів»."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Скільки підписок скасовано, невідомо.",
+        "likelySource": "https://verstka.media/rossijskie-polzovateli-spotify-pozhalovalis-na-otmenu-premium-podpisok-iz-za-nesovpadeniya-regiona",
+        "kind": "close_paraphrase",
+        "fix": "«Масштабу скасувань компанія не розкрила, пише «Вёрстка»» — з посиланням, а в наступному абзаці не повторювати його без потреби."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Тепер їх",
+        "problem": "«Їх» стоїть одразу після «посередників» і читається двозначно.",
+        "fix": "«Тепер таких користувачів переводять…»"
+      },
+      {
+        "fragment": "підписки Premium, які вони оформили в обхід, через інші країни",
+        "problem": "«В обхід» без додатка: незрозуміло, в обхід чого.",
+        "fix": "«підписки Premium, оформлені через інші країни»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст: видання пояснюємо при першій згадці",
+        "fragment": "зазначає Meduza",
+        "fix": "«зазначає російське видання Meduza»; слово «незалежне» не вживати."
+      },
+      {
+        "rule": "Контекст: організацію пояснюємо",
+        "fragment": "Музичний сервіс Spotify",
+        "fix": "«Шведський музичний сервіс Spotify» — іноземному читачеві ясніше, що це за компанія."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "/img/news/spotify-smartfon-v-rutsi.jpg",
+        "fix": "У матеріалах рецензії немає дослівного погодження саме цього файлу. Показати редакторові й зафіксувати погодження до випуску; без нього не публікувати."
+      },
+      {
+        "rule": "Географічний контекст перекладених заголовків",
+        "fragment": "Spotify закриває росіянам обхідний шлях до підписки Premium",
+        "fix": "Росію в заголовку названо, цього досить. Для перекладу: «Spotify cancels Russians' Premium subscriptions bought through other countries»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Послабити заголовок: «Spotify скасовує росіянам підписки Premium, оформлені через інші країни».",
+        "why": "«Закриває обхідний шлях» подає скасування як остаточну заборону. Джерела говорять про листи й скарги, масштаб невідомий."
+      },
+      {
+        "suggestion": "В excerpt: «Музичний сервіс почав скасовувати платні підписки…».",
+        "why": "«Скасовує підписки, які росіяни оформили» читається так, ніби скасовано всі. У ліді вже є точне «почав»."
+      },
+      {
+        "suggestion": "За бажанням додати, що гроші за скасовані підписки повертають (Rozetked).",
+        "why": "Корисна подробиця, якої в тексті немає."
+      },
+      {
+        "suggestion": "Редакторові варто знати: у січні 2026 року Bloomberg писав, що Україна призупинила нові замовлення HX-2 після проблем на випробуваннях; Helsing це заперечила. У текст вносити не обов'язково.",
+        "why": "Заява виробника про успіх на фронті мала публічні заперечення, хоча пізніші дані Janes свідчать про широке застосування."
+      }
+    ],
+    "headlineOptions": [
+      "Spotify скасовує росіянам підписки Premium, оформлені через інші країни",
+      "Spotify почав скасовувати росіянам Premium, куплений через інші країни",
+      "Росіянам, які купили Spotify Premium через інші країни, скасовують підписки"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто: рука тримає чорний смартфон, на екрані зелений логотип Spotify. Підпис і alt відповідають кадру, автор Garley Gibson і ліцензія Pexels підтверджені. Знімок позначено як ілюстративний, заміна не потрібна.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.pexels.com/photo/spotify-app-on-phone-in-hand-15693047/"
+      }
+    ]
+  }
+}
