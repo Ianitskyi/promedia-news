@@ -1,0 +1,177 @@
+{
+  "slug": "shi-hotuvatyme-suddiam-proiekty-rishen-pdr",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-25T20:44:55.456Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Основні факти підтверджено першоджерелами. Обов'язково виправити дві речі: лід на картці каже, що водії братимуть участь через «Дію», хоча йдеться про заяву про розгляд без участі; судді Верховного Суду приписано вимогу, якої на сайті суду немає. Ще одне речення про водіїв сильніше за джерело. Правки короткі. Тексту ухваленої постанови у відкритому доступі не знайдено, тож умови червневого проєкту правильно подано в минулому часі.",
+    "factCheck": [
+      {
+        "claim": "Уряд підтримав пілотний проєкт; ШІ готуватиме проєкти постанов у типових справах про порушення ПДР",
+        "status": "confirmed",
+        "evidence": "Мінцифра: уряд підтримав запуск пілотного проєкту; система відбирає типові справи, ШІ формує проєкт постанови.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": ""
+      },
+      {
+        "claim": "Лід: «водії зможуть брати участь через «Дію»»",
+        "status": "wrong",
+        "evidence": "У джерелі водій підтверджує в застосунку «заяву про розгляд справи без своєї участі». Лід каже протилежне і суперечить тексту новини.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": "Остаточне рішення ухвалюватиме суддя, а водії зможуть подати в «Дії» заяву про розгляд без своєї участі."
+      },
+      {
+        "claim": "«Водії, які погоджуються з протоколом, зможуть обійтися без поїздки до суду: усе відбуватиметься в «Дії»»",
+        "status": "doubtful",
+        "evidence": "Для цього водій має подати заяву, а суддя може відхилити проєкт і розглянути справу у звичайному порядку. «Усе» — сильніше за опис механізму: розглядає справу суддя, а не застосунок.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": "Водії, які погоджуються з обставинами в протоколі, зможуть не їхати до суду: заяву про розгляд без своєї участі вони подаватимуть у «Дії» — державному застосунку з документами й послугами."
+      },
+      {
+        "claim": "Повідомлення Мінцифри від 25 грудня; дати запуску не названо",
+        "status": "confirmed",
+        "evidence": "На сторінці: 25 грудня, 10:00; про початок сказано лише «скоро».",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «ШІ лише допомагає, а фінальне слово завжди за людиною»",
+        "status": "confirmed",
+        "evidence": "Дослівно збігається.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": ""
+      },
+      {
+        "claim": "П'ять кроків роботи системи",
+        "status": "confirmed",
+        "evidence": "Передання даних поліцією, відбір, перевірка реквізитів і строків, заява водія, три варіанти для судді, сплата штрафу в «Дії» — усе є на сторінці.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 900 тисяч адміністративних справ на рік і близько чотирьох годин на рішення",
+        "status": "confirmed",
+        "evidence": "Цифри збігаються, атрибуція міністерству правильна.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкт постанови Мінцифра оприлюднила раніше",
+        "status": "confirmed",
+        "evidence": "Повідомлення про оприлюднення датоване 29.06.2026, обговорення тривало до 14 липня.",
+        "sourceUrl": "https://thedigital.gov.ua/documents/legislation/povidomlennia-pro-opryliudnennia-proektu-postanovy-pro-realizatsiiu-eksperymentalnoho-proektu-stosovno-zdiysnennia-elektronnoho-sudochynstva",
+        "fix": "Бажано точніше: «який Мінцифра оприлюднила 29 червня»."
+      },
+      {
+        "claim": "Експеримент у проєкті розрахований на два роки",
+        "status": "confirmed",
+        "evidence": "Пункт 1 проєкту: протягом двох років з дня, наступного за опублікуванням повідомлення про технічну можливість.",
+        "sourceUrl": "https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкт охоплював, зокрема, аварії з пошкодженням майна, залишення місця ДТП, керування у стані сп'яніння",
+        "status": "confirmed",
+        "evidence": "У проєкті — статті 122-4, 124, частини 3 і 5 статті 126 та стаття 130 КУпАП. Розшифрування статей 122-4, 124 і 130 є в презентації судді; самого тексту КУпАП під час перевірки відкрити не вдалося.",
+        "sourceUrl": "https://court.gov.ua/storage/portal/supreme/prezent2026/166_AI_in_Specific_Judicial_Cases_bernaziuk.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Поліція мала передати знеособлені архівні дані за 2022–2024 роки для налаштування алгоритму",
+        "status": "confirmed",
+        "evidence": "Підпункт 2 пункту 6 проєкту.",
+        "sourceUrl": "https://storage.thedigital.gov.ua/files/e/be/8e8dfc2758de5367ad9647803106cbe6.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Ян Берназюк — суддя Верховного Суду",
+        "status": "confirmed",
+        "evidence": "Сайт суду так називає його посаду і в новині від 5 листопада 2026 року: суддя Верховного Суду у Касаційному адміністративному суді.",
+        "sourceUrl": "https://supreme.court.gov.ua/supreme/pres-centr/news/2128662/",
+        "fix": ""
+      },
+      {
+        "claim": "У червні суддя говорив про ризики ініціативи: «галюцинації» ШІ та захист приватності",
+        "status": "confirmed",
+        "evidence": "Новина від 4 червня 2026 року називає невирішені питання: конституційність, ризик «галюцинацій», захист приватності, баланс із доступністю правосуддя. Виступ був до оприлюднення проєкту 29 червня, він стосувався ініціативи загалом.",
+        "sourceUrl": "https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/",
+        "fix": "Додати конституційність: сайт суду називає її першою."
+      },
+      {
+        "claim": "«Остаточне рішення, наголосив пан Ян, має залишатися за суддею»",
+        "status": "doubtful",
+        "evidence": "На сайті: на думку спікера, якщо експеримент усе ж запустять, остаточне рішення «завжди залишатиметься за суддею». Це очікування, а не вимога, і слова «наголосив» там немає.",
+        "sourceUrl": "https://supreme.court.gov.ua/supreme/pres-centr/news/2041625/",
+        "fix": "Якщо експеримент запустять, остаточне рішення, на думку пана Яна, однаково буде за суддею."
+      },
+      {
+        "claim": "Умови ухваленої постанови (строк, статті, роль ШІ)",
+        "status": "unverifiable",
+        "evidence": "Тексту ухваленої постанови пошук не знайшов; номера чи умов немає ні в Мінцифри, ні у Forbes Ukraine. Новина й не стверджує, що умови проєкту збереглися.",
+        "sourceUrl": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "fix": "У тексті нічого не міняти; коли постанову опублікують, звірити строк і перелік статей."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "ШІ перевіряє реквізити й строки, добирає норми права та судову практику і пише проєкт постанови.",
+        "likelySource": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "kind": "close_paraphrase",
+        "fix": "ШІ шукає помилки в реквізитах і строках, підбирає закони та схожі рішення судів, а потім пише чернетку постанови."
+      },
+      {
+        "fragment": "Суддя підписує проєкт, редагує його або відхиляє і розглядає справу у звичайному порядку.",
+        "likelySource": "https://thedigital.gov.ua/news/postanovy-uriadu/spravy-pro-porushennia-pdr-bez-pokhodiv-do-sudu-uriad-pidtrymav-zapusk-shi-pomichnyka-dlia-suddiv",
+        "kind": "close_paraphrase",
+        "fix": "Далі вибір за суддею: погодити чернетку, виправити її чи відмовитися від неї й провести звичайний розгляд."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Рішення надходить у «Дію», там само можна сплатити штраф.",
+        "problem": "У джерелі в «Дію» надходить повідомлення про рішення.",
+        "fix": "Про рішення водій дізнається з повідомлення в «Дії», там само можна сплатити штраф."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Географічний контекст у заголовках іншомовних версій",
+        "fragment": "ШІ готуватиме суддям проєкти рішень у справах про порушення ПДР",
+        "fix": "Для перекладу додати країну, наприклад: AI to draft rulings for Ukrainian judges in traffic cases. Український заголовок можна лишити."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Необов'язково: додати, що 7 липня Ян Берназюк опублікував власний проєкт постанови, за яким ШІ не пропонує вини чи стягнення, а лише готує довідку для судді (https://constitutionalist.com.ua/proiekt-postanovy-kmu-pro-realizatsiiu-eksperymentalnoho-proiektu-shchodo-vykorystannia-tekhnolohij-shtuchnoho-intelektu-pid-chas-tekhnichnoho-opratsiuvannia-materialiv-okremykh-katehorij-sprav-pro-ad).",
+        "why": "Показує суть суперечки: чи може ШІ писати саме проєкт рішення. Це авторський текст судді, а не друга редакція Мінцифри, хоча деякі медіа подають його без цього уточнення."
+      },
+      {
+        "suggestion": "Поставити дату 29 червня біля проєкту постанови.",
+        "why": "Читач побачить, що умови піврічної давнини й могли змінитися."
+      }
+    ],
+    "headlineOptions": [
+      "ШІ готуватиме суддям проєкти рішень у справах про порушення ПДР",
+      "ШІ писатиме для суддів чернетки рішень у справах водіїв",
+      "В Україні ШІ допомагатиме суддям у справах про порушення ПДР"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Логотип Мінцифри, файл public/img/news/mintsyfra-logo.png, 1600×900. Відкрито: білий тризуб на чорному квадраті із заокругленими кутами, без тексту. Підпис темі відповідає; з логотипом на сайті міністерства файл окремо не звірено.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://thedigital.gov.ua"
+      },
+      {
+        "type": "document",
+        "what": "Сторінка обговорення з проєктом постанови, порядком і пояснювальною запискою",
+        "whereInText": "Абзац про проєкт постанови",
+        "sourceHint": "https://thedigital.gov.ua/documents/legislation/povidomlennia-pro-opryliudnennia-proektu-postanovy-pro-realizatsiiu-eksperymentalnoho-proektu-stosovno-zdiysnennia-elektronnoho-sudochynstva"
+      }
+    ]
+  }
+}
