@@ -42,5 +42,17 @@
       "url": "https://news.promedia.report/article/mfzh-proponuie-mekhanizm-zakhystu-zhurnalistiv-vid-stezhennia"
     }
   ],
-  "updated": "2026-11-25"
+  "updated": "2026-12-25",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/zuliana-lainez-ifj-paris-2026.jpg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.ifj.org/es/sala-de-prensa/noticias/detalle/category/centenary-congress-2026/article/zuliana-lainez-elegida-nueva-presidenta-fip-congreso-centenario-paris",
+    "sourceName": "IFJ"
+  },
+  "nameEvidence": {
+    "url": "https://www.ifj.org/es/sala-de-prensa/noticias/detalle/category/centenary-congress-2026/article/zuliana-lainez-elegida-nueva-presidenta-fip-congreso-centenario-paris",
+    "quote": "El 6 de mayo, Zuliana Lainez Otero, periodista peruana y presidenta de la Asociación Nacional de Periodistas del Perú (ANP), fue elegida presidenta de la Federación Internacional de Periodistas (FIP)"
+  }
 }
