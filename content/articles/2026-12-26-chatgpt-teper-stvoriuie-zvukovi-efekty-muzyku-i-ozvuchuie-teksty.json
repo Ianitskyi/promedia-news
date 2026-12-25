@@ -1,0 +1,53 @@
+{
+  "slug": "chatgpt-teper-stvoriuie-zvukovi-efekty-muzyku-i-ozvuchuie-teksty",
+  "title": "ChatGPT тепер створює звукові ефекти, музику й озвучує тексти",
+  "excerpt": "Функція доступна лише за передплатою. OpenAI позначає такі записи нечутним водяним знаком, але виявити його вдається не завжди.",
+  "tags": [
+    "Новини",
+    "OpenAI",
+    "ChatGPT",
+    "штучний інтелект"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "url": "/img/news/openai-logo-cover.jpg",
+    "sourceUrl": "https://images.ctfassets.net/kftzwdyauwt9/2Eg2mVAaPPlQed126yTcT7/880d37c01ee31e1cdd4c64ff34bea4e1/OAI_Public_Guidelines_011.png",
+    "licence": "офіційний логотип компанії зі сторінки openai.com/brand; світло-сіре тло файлу замінено на біле, розмір 1600×900",
+    "alt": "Напис OpenAI чорними літерами на білому тлі",
+    "altEn": "The word OpenAI in black letters on a white background",
+    "altCrh": "Beyaz fonda qara ariflernen OpenAI yazısı",
+    "caption": {
+      "uk": "Логотип OpenAI. Зображення: [OpenAI](https://openai.com/brand/).",
+      "en": "OpenAI logo. Image: [OpenAI](https://openai.com/brand/).",
+      "crh": "OpenAI logotipi. Resim: [OpenAI](https://openai.com/brand/)."
+    }
+  },
+  "preparedAt": "2026-12-25",
+  "bodyMd": "Чатбот ChatGPT навчився створювати звук за текстовим описом: шуми, інструментальну музику й мовлення. Опис нової моделі його розробник, американська компанія OpenAI, [оприлюднив 23 грудня](https://deploymentsafety.openai.com/sound).\n\nФункція доступна на всіх платних тарифах, у браузері та програмі для комп'ютера, [ідеться в довідці OpenAI](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex). Озвучити можна діалог або розповідь, але лише синтетичними голосами: копіювати голос конкретної людини інструмент не вміє. Пісень зі словами й музики в стилі певного виконавця він теж не створює. Завантажити власний запис, щоб прибрати шум чи змонтувати його, не можна.\n\nДля журналістів важливо, чи вдасться розпізнати такий звук. OpenAI додає до кожного запису SynthID — {{водяний знак::Прихована позначка у файлі. Людина її не чує, але може знайти спеціальна програма.}} компанії Google DeepMind. Перевірити аудіо можна на [сторінці OpenAI](https://openai.com/research/verify/), найкраще — уривок від 10 до 60 секунд. ==Якщо позначки не знайшли, це ще не доводить, що запис справжній==: вона могла пошкодитися, а звук із моделей інших компаній сервіс не розпізнає. У дуже коротких або змішаних з іншими звуками записах знак виявити важче, визнає OpenAI.\n\nСеред ризиків компанія називає шахрайство: наприклад, голос нібито працівника банку просить одноразовий пароль. Тому запит перевіряють до створення звуку, а готовий запис — перед тим, як віддати користувачеві. У власному випробуванні OpenAI ці два фільтри разом зупинили 98,7% заборонених запитів, [свідчить таблиця у звіті](https://deploymentsafety.openai.com/sound/sound.pdf). Компанія застерігає, що запити для тесту були штучними й можуть не відображати звичайного користування.\n\nЗа словами OpenAI, музику для навчання моделі вона отримала через партнерства. З ким саме, у звіті не сказано.\n\n---\n\n*Джерела: [звіт OpenAI про безпеку моделі](https://deploymentsafety.openai.com/sound), [довідка OpenAI](https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex), [сторінка перевірки OpenAI](https://openai.com/research/verify/).*\n\n*Обкладинка: логотип OpenAI. Зображення: [OpenAI](https://openai.com/brand/).*\n\n*Текст підготовлено за допомогою ШІ, а саме Claude — продукту компанії Anthropic, конкурента OpenAI. Рішення про публікацію ухвалює редактор.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«оприлюднив 23 грудня» — https://deploymentsafety.openai.com/sound; «98,7% заборонених запитів» — таблиця 1, https://deploymentsafety.openai.com/sound/sound.pdf; «від 10 до 60 секунд» — https://openai.com/research/verify/; «на всіх платних тарифах» — https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«можуть не відображати звичайного користування» — застереження OpenAI збережено, https://deploymentsafety.openai.com/sound"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "усі факти з документів OpenAI: https://deploymentsafety.openai.com/sound, https://deploymentsafety.openai.com/sound/sound.pdf, https://help.openai.com/en/articles/20001764-generating-sound-in-chatgpt-and-codex, https://openai.com/research/verify/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«його розробник, американська компанія OpenAI»; «водяний знак» пояснено довідкою"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«SynthID», «Google DeepMind» — написання зі сторінки https://deploymentsafety.openai.com/sound; людей у тексті немає"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«Серед ризиків компанія називає шахрайство» — переказано своїми словами, дослівних цитат немає"
+    }
+  ]
+}
