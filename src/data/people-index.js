@@ -2073,6 +2073,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vasyl-krat",
+    "tag": "Василь Крат",
+    "aliases": [],
+    "name": {
+      "uk": "Василь Крат",
+      "en": "Vasyl Krat"
+    },
+    "role": {
+      "uk": "суддя Верховного Суду у Касаційному цивільному суді",
+      "en": "judge of the Supreme Court's Civil Cassation Court"
+    },
+    "summary": {
+      "uk": "Суддя Верховного Суду з кінця 2017 року, фахівець із приватного права. Веде телеграм-канал «Трохи про приватне право».",
+      "en": "Supreme Court judge since late 2017 and private law specialist. He runs a Telegram channel about private law."
+    }
+  },
+  {
     "slug": "vakho-sanaia",
     "tag": "Вахо Санаїя",
     "aliases": [

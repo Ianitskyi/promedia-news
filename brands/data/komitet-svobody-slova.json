@@ -1,0 +1,64 @@
+{
+  "slug": "komitet-svobody-slova",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "Комітет Верховної Ради з питань свободи слова",
+    "en": "Verkhovna Rada Committee on Freedom of Speech"
+  },
+  "sort": {
+    "uk": "Комітет Верховної Ради з питань свободи слова",
+    "en": "Verkhovna Rada Committee on Freedom of Speech"
+  },
+  "aliases": [
+    "Комітет з питань свободи слова"
+  ],
+  "match": [
+    "Комітет Верховної Ради з питань свободи слова",
+    "Комітету Верховної Ради з питань свободи слова",
+    "Комітеті Верховної Ради з питань свободи слова",
+    "Комітет з питань свободи слова",
+    "Комітету з питань свободи слова",
+    "Комітет із питань свободи слова",
+    "Verkhovna Rada Committee on Freedom of Speech",
+    "komsvobslova.rada.gov.ua"
+  ],
+  "type": {
+    "uk": "парламентський комітет",
+    "en": "parliamentary committee"
+  },
+  "summary": {
+    "uk": "Комітет українського парламенту, який відповідає за свободу слова, право громадян на інформацію та захист прав журналістів.",
+    "en": "Committee of Ukraine's parliament responsible for freedom of speech, the public's right to information and the protection of journalists' rights."
+  },
+  "bio": {
+    "uk": "Комітет Верховної Ради України з питань свободи слова — один із парламентських комітетів. До його відання належать забезпечення свободи слова, права громадян на інформацію, гарантії діяльності засобів масової інформації та захист прав журналістів. Ці повноваження у IX скликанні визначила постанова Верховної Ради від 29 серпня 2019 року.\n\nЗ грудня 2023 року комітет очолює Ярослав Юрчишин. 24 листопада 2026 року комітет рекомендував ухвалити за основу законопроєкт № 16117 проти SLAPP-позовів."
+  },
+  "facts": [
+    [
+      "Статус",
+      "комітет Верховної Ради України"
+    ],
+    [
+      "Голова",
+      "Ярослав Юрчишин (з грудня 2023 року)"
+    ]
+  ],
+  "website": "https://komsvobslova.rada.gov.ua",
+  "sources": [
+    {
+      "title": "Комітет з питань свободи слова: предмети відання",
+      "url": "https://komsvobslova.rada.gov.ua/news/pro_Comitet/zagalna/72635.html"
+    },
+    {
+      "title": "Укрінформ: Юрчишин очолив Комітет ВР з питань свободи слова",
+      "url": "https://www.ukrinform.ua/rubric-polytics/3797863-urcisin-ocoliv-komitet-vr-z-pitan-svobodi-slova.html"
+    },
+    {
+      "title": "Верховна Рада: картка законопроєкту № 16117",
+      "url": "https://itd.rada.gov.ua/billinfo/Bills/Card/70850"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1144,6 +1144,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "komitet-svobody-slova",
+    "tag": "Комітет Верховної Ради з питань свободи слова",
+    "aliases": [
+      "Комітет з питань свободи слова"
+    ],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Комітет Верховної Ради з питань свободи слова",
+      "en": "Verkhovna Rada Committee on Freedom of Speech"
+    },
+    "type": {
+      "uk": "парламентський комітет",
+      "en": "parliamentary committee"
+    },
+    "summary": {
+      "uk": "Комітет українського парламенту, який відповідає за свободу слова, право громадян на інформацію та захист прав журналістів.",
+      "en": "Committee of Ukraine's parliament responsible for freedom of speech, the public's right to information and the protection of journalists' rights."
+    }
+  },
+  {
     "slug": "committee-to-protect-journalists",
     "tag": "Комітет захисту журналістів",
     "aliases": [

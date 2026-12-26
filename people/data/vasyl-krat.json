@@ -1,0 +1,46 @@
+{
+  "slug": "vasyl-krat",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Василь Крат",
+    "en": "Vasyl Krat"
+  },
+  "sort": {
+    "uk": "Крат Василь",
+    "en": "Krat Vasyl"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "суддя Верховного Суду у Касаційному цивільному суді",
+    "en": "judge of the Supreme Court's Civil Cassation Court"
+  },
+  "summary": {
+    "uk": "Суддя Верховного Суду з кінця 2017 року, фахівець із приватного права. Веде телеграм-канал «Трохи про приватне право».",
+    "en": "Supreme Court judge since late 2017 and private law specialist. He runs a Telegram channel about private law."
+  },
+  "bio": {
+    "uk": "Василь Крат — суддя Верховного Суду у Касаційному цивільному суді. Присягу склав наприкінці 2017 року. До того був доцентом кафедри цивільного права Національної юридичної академії імені Ярослава Мудрого.\n\nПише про приватне право для широкої аудиторії: веде телеграм-канал «Трохи про приватне право» і видає за його матеріалами інтерактивні збірники.\n\n21 грудня 2026 року на круглому столі про законопроєкт № 16117 проти SLAPP-позовів наголосив, що документ треба узгодити з цивільним законодавством, інакше він може не запрацювати на практиці.",
+    "en": "Vasyl Krat is a judge of the Supreme Court's Civil Cassation Court. He took the oath in late 2017. Before that he was an associate professor of civil law at the Yaroslav Mudryi National Law Academy.\n\nHe writes about private law for a wide audience: he runs a Telegram channel and publishes interactive digests based on it.\n\nOn 21 December 2026, at a round table on anti-SLAPP bill No. 16117, he said the document must be aligned with civil legislation or it may not work in practice."
+  },
+  "nameEvidence": {
+    "url": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/",
+    "quote": "Василь Крат, суддя Верховного Суду у Касаційному цивільному суді"
+  },
+  "sources": [
+    {
+      "title": "Верховний Суд: інтерв'ю Василя Крата Supreme Observer",
+      "url": "https://supreme.court.gov.ua/supreme/pres-centr/zmi/1593219/"
+    },
+    {
+      "title": "Судова влада України: збірник «Трохи про приватне право», 03.01.2025",
+      "url": "https://court.gov.ua/press/news/1731198"
+    },
+    {
+      "title": "Нацрада: круглий стіл про законопроєкт № 16117",
+      "url": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/"
+    }
+  ],
+  "updated": "2026-12-26"
+}
