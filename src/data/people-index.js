@@ -35,6 +35,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "adolph-ochs",
+    "tag": "Адольф Окс",
+    "aliases": [
+      "Adolph Simon Ochs",
+      "Адольф Саймон Окс"
+    ],
+    "name": {
+      "uk": "Адольф Окс",
+      "en": "Adolph Ochs"
+    },
+    "role": {
+      "uk": "видавець The New York Times (1896–1935)",
+      "en": "publisher of The New York Times (1896–1935)"
+    },
+    "summary": {
+      "uk": "Американський видавець, який 1896 року купив The New York Times і започаткував її різдвяний благодійний збір.",
+      "en": "American publisher who bought The New York Times in 1896 and started its Christmas charity appeal."
+    }
+  },
+  {
     "slug": "isaac-saul",
     "tag": "Айзек Сол",
     "aliases": [],
@@ -3646,6 +3666,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновник кінокомпанії Skydance, який очолив Paramount, а 2026 року — об'єднану з Warner Bros. Discovery медіагрупу, якій належать CNN і CBS.",
       "en": "Founder of the film company Skydance who took over Paramount and, in 2026, the group combined with Warner Bros. Discovery that owns CNN and CBS."
+    }
+  },
+  {
+    "slug": "david-conrad-perez",
+    "tag": "Девід Конрад-Перес",
+    "aliases": [
+      "David Conrad-Perez"
+    ],
+    "name": {
+      "uk": "Девід Конрад-Перес",
+      "en": "David Conrad-Pérez"
+    },
+    "role": {
+      "uk": "історик медіа, директор з досліджень Center for Media & Social Impact",
+      "en": "media historian, research director of the Center for Media & Social Impact"
+    },
+    "summary": {
+      "uk": "Американський історик медіа й колишній журналіст, автор книжки Fire in the Heart of the City.",
+      "en": "American media historian and former journalist, author of Fire in the Heart of the City."
     }
   },
   {

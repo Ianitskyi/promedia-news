@@ -1,0 +1,48 @@
+{
+  "slug": "david-conrad-perez",
+  "group": "intl",
+  "country": "США",
+  "kind": "expert",
+  "name": {
+    "uk": "Девід Конрад-Перес",
+    "en": "David Conrad-Pérez"
+  },
+  "sort": {
+    "uk": "Конрад-Перес Девід",
+    "en": "Conrad-Pérez David"
+  },
+  "aliases": [
+    "David Conrad-Perez"
+  ],
+  "role": {
+    "uk": "історик медіа, директор з досліджень Center for Media & Social Impact",
+    "en": "media historian, research director of the Center for Media & Social Impact"
+  },
+  "summary": {
+    "uk": "Американський історик медіа й колишній журналіст, автор книжки Fire in the Heart of the City.",
+    "en": "American media historian and former journalist, author of Fire in the Heart of the City."
+  },
+  "bio": {
+    "uk": "Девід Конрад-Перес — американський історик і колишній журналіст. Досліджує медіа, працю та благодійність. Директор з досліджень Center for Media & Social Impact в Американському університеті у Вашингтоні.\n\nАвтор книжки Fire in the Heart of the City (2026) про пожежу на фабриці Triangle і зародження сучасної благодійності у США.",
+    "en": "David Conrad-Pérez is an American historian and former journalist who studies media, labor and philanthropy. He is research director of the Center for Media & Social Impact at American University.\n\nHe is the author of Fire in the Heart of the City (2026), about the Triangle factory fire and the origins of modern charity in the United States."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Center for Media & Social Impact: David Conrad-Pérez",
+      "url": "https://cmsimpact.org/team/david-conrad"
+    },
+    {
+      "title": "Porchlight: David Conrad-Pérez",
+      "url": "https://www.porchlightbooks.com/pages/author/david_conrad-perez-18255280"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://cmsimpact.org/team/david-conrad",
+    "quote": "David Conrad-Pérez is research director at the Center for Media & Social Impact at American University"
+  },
+  "updated": "2026-12-26"
+}

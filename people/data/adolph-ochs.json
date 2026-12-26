@@ -1,0 +1,54 @@
+{
+  "slug": "adolph-ochs",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Адольф Окс",
+    "en": "Adolph Ochs"
+  },
+  "sort": {
+    "uk": "Окс Адольф",
+    "en": "Ochs Adolph"
+  },
+  "aliases": [
+    "Adolph Simon Ochs",
+    "Адольф Саймон Окс"
+  ],
+  "role": {
+    "uk": "видавець The New York Times (1896–1935)",
+    "en": "publisher of The New York Times (1896–1935)"
+  },
+  "summary": {
+    "uk": "Американський видавець, який 1896 року купив The New York Times і започаткував її різдвяний благодійний збір.",
+    "en": "American publisher who bought The New York Times in 1896 and started its Christmas charity appeal."
+  },
+  "bio": {
+    "uk": "Адольф Окс (1858–1935) — американський видавець. Народився в Цинциннаті. У двадцять років купив половину газети Chattanooga Times, а 1896 року придбав збиткову The New York Times.\n\nЗа Окса на першій сторінці з'явився девіз «Усі новини, гідні друку». 1912 року газета під його керівництвом уперше надрукувала історії ста найбідніших мешканців Нью-Йорка, з яких виріс її благодійний фонд.",
+    "en": "Adolph Ochs (1858–1935) was an American newspaper publisher. Born in Cincinnati, he bought a half interest in the Chattanooga Times at the age of 20 and acquired the loss-making New York Times in 1896.\n\nUnder Ochs the paper adopted the motto \"All the News That's Fit to Print\". In 1912 it first printed the stories of the hundred neediest people in New York, which grew into its charity fund."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Adolph Ochs"
+    ],
+    "check": [
+      "Ochs"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Tennessee Encyclopedia: Adolph Simon Ochs",
+      "url": "https://tennesseeencyclopedia.net/?p=1381"
+    },
+    {
+      "title": "University of Tennessee, Volopedia: Adolph Simon Ochs",
+      "url": "https://volopedia.lib.utk.edu/?p=3000"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://tennesseeencyclopedia.net/?p=1381",
+    "quote": "Adolph S. Ochs, along with Joseph Pulitzer and William Randolph Hearst, helped lay the foundation of modern American journalism"
+  },
+  "updated": "2026-12-26"
+}
