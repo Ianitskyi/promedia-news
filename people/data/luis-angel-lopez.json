@@ -1,0 +1,58 @@
+{
+ "slug": "luis-angel-lopez",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Луїс Анхель Лопес",
+  "en": "Luis Ángel López"
+ },
+ "sort": {
+  "uk": "Лопес Луїс Анхель",
+  "en": "López Luis Ángel"
+ },
+ "role": {
+  "uk": "кримінальний репортер газети Vanguardia de Veracruz",
+  "en": "Crime reporter for Vanguardia de Veracruz"
+ },
+ "summary": {
+  "uk": "29-річного мексиканського репортера застрелили в Поса-Ріці 11 червня 2026 року.",
+  "en": "29-year-old Mexican reporter shot dead in Poza Rica on 11 June 2026."
+ },
+ "bio": {
+  "uk": "Луїс Анхель Лопес — кримінальний репортер регіональної газети Vanguardia de Veracruz. 11 червня 2026 року близько першої ночі його застрелили невідомі в Поса-Ріці — на тій самій дорозі, де в січні вбили журналіста Карлоса Кастро. За даними мексиканських ЗМІ, він мав заходи державного захисту."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "11 червня 2026, Поса-Ріка"
+  ],
+  [
+   "Редакція",
+   "Vanguardia de Veracruz"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Luis Ángel López"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Amid spike in journalist killings in Mexico, CPJ urges federalizing cases",
+   "url": "https://cpj.org/2026/08/amid-spike-in-journalist-killings-in-mexico-cpj-urges-federalizing-cases-to-end-impunity/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/?p=607138",
+  "quote": "Luis Ángel López was shot and killed around 1 a.m. on June 11 in Poza Rica, Veracruz, according to news reports and a statement released by the CEAPP on Facebook the same day."
+ },
+ "updated": "2026-12-26"
+}

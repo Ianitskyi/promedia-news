@@ -1,0 +1,58 @@
+{
+ "slug": "roxana-guzman",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Роксана Гусман",
+  "en": "Roxana Guzmán"
+ },
+ "sort": {
+  "uk": "Гусман Роксана",
+  "en": "Guzmán Roxana"
+ },
+ "role": {
+  "uk": "засновниця новинної сторінки Pulso Informativo del Sureste (Веракрус)",
+  "en": "Founder of Pulso Informativo del Sureste (Veracruz)"
+ },
+ "summary": {
+  "uk": "Мексиканську журналістку викрали 2 червня 2026 року у Веракрусі; її рештки знайшли 3 липня.",
+  "en": "Mexican journalist abducted in Veracruz on 2 June 2026; her remains were found on 3 July."
+ },
+ "bio": {
+  "uk": "Роксана Гусман заснувала у Facebook новинну сторінку Pulso Informativo del Sureste. 2 червня 2026 року озброєні люди вдерлися до її дому у штаті Веракрус, і журналістка зникла. 3 липня її рештки знайшли в Молоакані, на південь від Нанчиталя, повідомила прокуратура Веракруса. За підозрою в її викраденні й убивстві затримали вісім людей, четверо з них — місцеві поліцейські, пише CPJ. Повне ім'я джерела подають по-різному."
+ },
+ "facts": [
+  [
+   "Загинула",
+   "червень 2026, Веракрус"
+  ],
+  [
+   "Редакція",
+   "Pulso Informativo del Sureste"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Roxana Guzmán"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Amid spike in journalist killings in Mexico, CPJ urges federalizing cases",
+   "url": "https://cpj.org/2026/08/amid-spike-in-journalist-killings-in-mexico-cpj-urges-federalizing-cases-to-end-impunity/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/?p=607138",
+  "quote": "Roxana Guzmán’s remains were found in Moloacán, a town south of Nanchital in Veracruz on Friday, July 3, according to a statement published by the Veracruz state prosecutor’s office (FGE)."
+ },
+ "updated": "2026-12-26"
+}

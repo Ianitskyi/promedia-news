@@ -1,0 +1,66 @@
+{
+ "slug": "miroslava-breach",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2017",
+ "name": {
+  "uk": "Мірослава Бріч",
+  "en": "Miroslava Breach"
+ },
+ "aliases": [
+  "Мірослава Бріч Вельдусеа",
+  "Miroslava Breach Velducea"
+ ],
+ "sort": {
+  "uk": "Бріч Мірослава",
+  "en": "Breach Miroslava"
+ },
+ "role": {
+  "uk": "кореспондентка La Jornada в штаті Чіуауа",
+  "en": "La Jornada correspondent in Chihuahua"
+ },
+ "summary": {
+  "uk": "Мексиканська журналістка, яку застрелили біля дому в місті Чіуауа 23 березня 2017 року.",
+  "en": "Mexican journalist shot dead outside her home in Chihuahua City on 23 March 2017."
+ },
+ "bio": {
+  "uk": "Мірослава Бріч Вельдусеа — мексиканська журналістка, з 1997 року кореспондентка газети La Jornada в штаті Чіуауа, також працювала з газетою Norte de Juárez. Писала про права людини, Сьєрра-Тараумару, наркоторгівлю й зв'язки місцевих політиків із кримінальним угрупованням Салазарів.\n\n23 березня 2017 року її застрелили біля власного дому в місті Чіуауа. 2021 року колишнього мера її рідного містечка Чініпас Уго Амеда Шульца засудили до восьми років як співучасника вбивства. Вбивство Бріч і слова Хав'єра Вальдеса про неї стали символом протестів мексиканських журналістів."
+ },
+ "facts": [
+  [
+   "Загинула",
+   "23 березня 2017, Чіуауа"
+  ],
+  [
+   "Редакція",
+   "La Jornada"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Miroslava Breach"
+  ]
+ },
+ "sources": [
+  {
+   "title": "La Jornada, 24.03.2017",
+   "url": "https://www.jornada.com.mx/2017/03/24/"
+  },
+  {
+   "title": "CPJ: Former Mexican mayor convicted for role in murder of reporter Miroslava Breach",
+   "url": "https://cpj.org/2021/06/former-mexican-mayor-convicted-for-role-in-murder-of-reporter-miroslava-breach/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.jornada.com.mx/2017/03/24/",
+  "quote": "Miroslava Breach Velducea, periodista de larga trayectoria cuyas colaboraciones en La Jornada comenzaron en julio de 1997, testimonió la escalada de violencia que ha caracterizado a Chihuahua con una creciente presencia del crimen organizado."
+ },
+ "updated": "2026-12-26"
+}

@@ -1,0 +1,64 @@
+{
+ "slug": "flip-colombia",
+ "group": "intl",
+ "country": "Колумбія",
+ "kind": "ngo",
+ "name": {
+  "uk": "Фонд за свободу преси (FLIP)",
+  "en": "Foundation for Press Freedom (FLIP)"
+ },
+ "sort": {
+  "uk": "Фонд за свободу преси",
+  "en": "Foundation for Press Freedom"
+ },
+ "aliases": [
+  "FLIP",
+  "Fundación para la Libertad de Prensa",
+  "Фонд за свободу преси"
+ ],
+ "match": [
+  "Фонд за свободу преси",
+  "FLIP",
+  "Fundación para la Libertad de Prensa"
+ ],
+ "type": {
+  "uk": "колумбійська організація на захист свободи преси",
+  "en": "Colombian press freedom organisation"
+ },
+ "summary": {
+  "uk": "Колумбійська неурядова організація, що з 1996 року документує напади на журналістів і захищає свободу преси.",
+  "en": "Colombian NGO that documents attacks on journalists and defends press freedom."
+ },
+ "bio": {
+  "uk": "Фонд за свободу преси (Fundación para la Libertad de Prensa, FLIP) — колумбійська неурядова організація, яка документує погрози, напади й убивства журналістів, надає їм юридичну допомогу й захист. FLIP веде реєстр убитих журналістів у Колумбії з 1977 року: у 2026 році організація рахувала понад 170 загиблих.\n\nОдин із членів правління й кореспондентів FLIP, журналіст Крістіан Еррера, був убитий у Кукуті 6 червня 2026 року. RSF називає FLIP своєю партнерською організацією."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Колумбія"
+  ],
+  [
+   "Реєстр убивств",
+   "з 1977 року"
+  ]
+ ],
+ "website": "https://flip.org.co",
+ "wiki": [
+  "es:Fundación para la Libertad de Prensa"
+ ],
+ "sources": [
+  {
+   "title": "Сайт FLIP",
+   "url": "https://flip.org.co"
+  },
+  {
+   "title": "El Espectador: Cúcuta es la ciudad más peligrosa para hacer periodismo en Colombia, según la Flip",
+   "url": "https://www.elespectador.com/judicial/cucuta-es-la-ciudad-mas-peligrosa-para-hacer-periodismo-en-colombia-segun-la-flip/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "updated": "2026-12-26"
+}
