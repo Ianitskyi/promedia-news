@@ -1,0 +1,109 @@
+{
+  "slug": "papa-lev-rizdvo-dity-ukrainy-shi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T19:02:20.413Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкових правок немає, помилки першого проходу виправлено. Є три дрібні: підзаголовок (граматика й «влада» замість «гонитви за владою»), атрибуція втрат у Києві, повтор «На Різдво… у різдвяному». Сторінки прочитано через WebFetch, який дає короткі цитати й переказ, а не повний текст. BBC і Telegram Зеленського не відкрито. Файл обкладинки переглянуто: на ньому Лев XIV; дату й місце зйомки за кадром не перевірити.",
+    "factCheck": [
+      {
+        "claim": "Підзаголовок: Папа застеріг не підкоряти людське життя економічним інтересам і владі",
+        "status": "doubtful",
+        "evidence": "Думка в проповіді є: «the tendency to subjugate human life to economic interests and the pursuit of power»; Син Божий «points us in the opposite direction». Але йдеться про гонитву за владою, а «підкоряти владі» читається як підкорення органам влади.",
+        "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+        "fix": "У різдвяній проповіді він виступив проти підкорення людського життя економічним інтересам і гонитві за владою."
+      },
+      {
+        "claim": "Виклики ШІ стають складнішими й нагальнішими",
+        "status": "confirmed",
+        "evidence": "«the challenges posed by artificial intelligence and technological progress become increasingly complex and urgent».",
+        "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+        "fix": ""
+      },
+      {
+        "claim": "Технології є прогресом лише тоді, коли їхнім мірилом лишається людина",
+        "status": "confirmed",
+        "evidence": "«can only truly be called progress insofar as they know how to “become flesh,” so to speak, recognizing the human person as the criterion of their own development».",
+        "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/homilies/2026/documents/20261225-messa-natale.html",
+        "fix": ""
+      },
+      {
+        "claim": "Діти України в темряві й холоді, дедалі більше цивільних жертв, діти Гази й Судану",
+        "status": "confirmed",
+        "evidence": "«the darkness and cold that children are enduring in Ukraine»; «civilian casualties are becoming ever more numerous»; Газа й Судан згадані.",
+        "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/messages/urbi/documents/20261225-urbi-et-orbi-natale.html",
+        "fix": ""
+      },
+      {
+        "claim": "Дезінформація існувала й раніше, але ШІ її потужно підсилив",
+        "status": "confirmed",
+        "evidence": "П. 132: «Disinformation did not begin with AI, yet today it finds a powerful amplifier in AI».",
+        "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
+        "fix": ""
+      },
+      {
+        "claim": "Папа за прозорий відбір контенту, серйозну журналістику й перевірку фактів",
+        "status": "confirmed",
+        "evidence": "П. 137: «the decision-making behind content selection and its development becomes more transparent»; «serious journalism»; «verification».",
+        "sourceUrl": "https://www.vatican.va/content/leo-xiv/en/encyclicals/documents/20260515-magnifica-humanitas.html",
+        "fix": ""
+      },
+      {
+        "claim": "Magnifica Humanitas — перша енцикліка, оприлюднена в травні, присвячена ШІ",
+        "status": "confirmed",
+        "evidence": "Vatican News: перша енцикліка, представлена 25 травня 2026 року.",
+        "sourceUrl": "https://www.vaticannews.va/en/pope/news/2026-05/pope-leo-xiv-magnifica-humanitas-presentation-ai-disarmament.print.html",
+        "fix": ""
+      },
+      {
+        "claim": "Лев XIV обговорив різдвяне припинення вогню із Зеленським за два дні до Різдва",
+        "status": "confirmed",
+        "evidence": "LB.ua, 23.12.2026: «режим припинення вогню на Різдво та новорічні свята». LB.ua переказує Telegram Зеленського; сам допис не відкрито.",
+        "sourceUrl": "https://lb.ua/news/2026/12/23/790584_zelenskiy_proviv_telefonnu.html",
+        "fix": ""
+      },
+      {
+        "claim": "Перемир'я тривало 48 годин, одразу після нього Росія вдарила по Києву балістикою",
+        "status": "confirmed",
+        "evidence": "ZN.UA: «різдвяного перемир’я, яке тривало 48 годин»; атака в ніч на 26 грудня. Допис ДСНС, за переказом WebFetch, про перемир'я не згадує.",
+        "sourceUrl": "https://zn.ua/ukr/war/balistichna-ataka-na-kijiv-zahinula-ljudina-13-poranenikh-dsns-pokazala-foto-naslidkiv.html",
+        "fix": ""
+      },
+      {
+        "claim": "Щонайменше одна людина загинула, понад десять поранені, повідомила ДСНС",
+        "status": "doubtful",
+        "evidence": "ДСНС: «одна людина загинула, ще тринадцять — постраждали». «Щонайменше» — не її слово. За ZN.UA, Кличко згодом сказав, що один із постраждалих помер у лікарні. Чи це друга смерть, стаття прямо не каже, тому «двоє загиблих» писати не можна.",
+        "sourceUrl": "https://t.me/dsns_telegram/83961",
+        "fix": "одна людина загинула, 13 поранені, [повідомила](https://t.me/dsns_telegram/83961) Державна служба з надзвичайних ситуацій (ДСНС). Згодом один із постраждалих помер у лікарні, [уточнив](https://zn.ua/ukr/war/balistichna-ataka-na-kijiv-zahinula-ljudina-13-poranenikh-dsns-pokazala-foto-naslidkiv.html) міський голова Києва **Віталій Кличко**."
+      },
+      {
+        "claim": "Чарльз III говорив про технології й людяність у різдвяному зверненні",
+        "status": "confirmed",
+        "evidence": "Новина ProMedia: звернення 25 грудня 2026 року, заклик не дати технологіям затьмарити людяність. Саме звернення не відкрито.",
+        "sourceUrl": "https://news.promedia.report/article/korol-charlz-zaklyk-ne-daty-tekhnolohiiam-zatmaryty-liudianist",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "У різдвяній проповіді він застеріг не підкоряти людське життя економічним інтересам і владі.",
+        "problem": "«Застерегти» вимагає «від чого»; «застеріг не підкоряти» негарно й двозначно.",
+        "fix": "У різдвяній проповіді він виступив проти підкорення людського життя економічним інтересам і гонитві за владою."
+      },
+      {
+        "fragment": "На Різдво про технології й людяність говорив у різдвяному зверненні й король",
+        "problem": "Повтор «На Різдво… у різдвяному».",
+        "fix": "Про технології й людяність у різдвяному зверненні [говорив](https://news.promedia.report/article/korol-charlz-zaklyk-ne-daty-tekhnolohiiam-zatmaryty-liudianist) і король Великої Британії **Чарльз III**."
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
