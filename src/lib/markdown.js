@@ -213,6 +213,23 @@ export function markdownToHtml(md) {
       continue;
     }
 
+    // Розгортний блок (26.12.2026, рішення Андрія Яніцького): довгий додаток (повний текст листа, документа),
+    // який читач розгортає й згортає сам, без JS. Синтаксис:
+    //   :::fold Заголовок
+    //   абзаци, списки, посилання…
+    //   :::
+    const foldOpen = line.match(/^:::fold\s+(.+)$/i);
+    if (foldOpen) {
+      flushParagraph(); flushList();
+      const inner = [];
+      let j = i + 1;
+      while (j < lines.length && lines[j].trim() !== ":::") inner.push(lines[j++]);
+      i = j;
+      htmlBlocks.push('<details class="article-fold"><summary>' + escapeHtml(foldOpen[1].trim()) + "</summary>" +
+        '<div class="article-fold__body">' + markdownToHtml(inner.join("\n")) + "</div></details>");
+      continue;
+    }
+
     // «Читайте також» (13.12.2026, рішення Андрія Яніцького): окремий рядок
     // [Читайте також: Заголовок](https://…) — внутрішній банер на дотичний матеріал, а не згадка в тексті.
     // Мітка — те, що до двокрапки (Read also / Okuñız da / Lesen Sie auch / Czytaj także / À lire aussi).
@@ -325,6 +342,7 @@ export function markdownToPlainText(md, maxLength) {
     .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
     .replace(/\[youtube\]\([^)]+\)/gi, "")
     .replace(/\[audio\]\([^)]+\)/gi, "")
+    .replace(/^:::fold\s[\s\S]*?^:::[ \t]*$/gim, "")
     .replace(/^:::(?:note)?.*$/gim, "")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/==([^\n]+?)==/g, "$1")
