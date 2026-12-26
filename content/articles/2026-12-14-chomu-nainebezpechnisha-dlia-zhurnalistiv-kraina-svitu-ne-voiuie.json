@@ -13,11 +13,12 @@
     "Комітет захисту журналістів"
   ],
   "cover": {
-    "commonsFile": "Demonstration against Javier Valdez murdering - May 16 2017 - Mexico City 05.jpg",
-    "alt": "Протест у Мехіко після вбивства журналіста Хав'єра Вальдеса, 16 травня 2017 року",
+    "url": "/img/news/meksyka-protest-valdez-2017.jpg",
+    "alt": "Свічки й плакати з фото Хав'єра Вальдеса та написом «Ні мовчанню!» на акції в Мехіко",
     "caption": {
-      "uk": "Протест у Мехіко наступного дня після вбивства Хав'єра Вальдеса, 16 травня 2017 року. Фото: Вікісховище."
+      "uk": "Акція в Мехіко наступного дня після вбивства Хав'єра Вальдеса, 16 травня 2017 року. Фото: ProtoplasmaKid, CC BY-SA 4.0, Вікісховище."
     },
+    "licence": "CC BY-SA 4.0, ProtoplasmaKid",
     "sourceUrl": "https://commons.wikimedia.org/wiki/File:Demonstration_against_Javier_Valdez_murdering_-_May_16_2017_-_Mexico_City_05.jpg"
   },
   "relatedMediaIds": [],
@@ -25,5 +26,5 @@
   "isImportant": false,
   "cardStyle": "hero",
   "tts": false,
-  "revision": "2026-12-26-v4"
+  "revision": "2026-12-26-v5"
 }
