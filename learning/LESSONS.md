@@ -68,6 +68,7 @@
 
 ## Останні помилки, знайдені після публікації чи редактором
 
+- 2026-12-26 [other] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Абзац про благодійність Роулінг для українських дітей у новині про відгуки на серіал» → Абзац прибрано (Бек про ставлення до України потрібен, коли новина пов'язана з Росією, війною чи санкціями; тут він не до теми)
 - 2026-12-26 [other] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Абзац про протест проти Роулінг у новині про відгуки на серіал» → Абзац прибрано (Побічна тема не працює на фокус новини)
 - 2026-12-26 [headline] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Новий «Гаррі Поттер» сподобався більшості критиків, але не всім» → Новий «Гаррі Поттер» сподобався більшості критиків («Більшості» вже означає, що є меншість: зайвий хвіст у заголовку)
 - 2026-12-26 [other] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Поки що всі оцінюють лише дві перші серії з восьми.» → Речення прибрано; у ліді: «після виходу перших двох серій» (Не пояснюємо очевидного: якщо вийшли дві серії, зрозуміло, що оцінюють саме їх)
@@ -82,7 +83,6 @@
 - 2026-12-25 [translation] harri-potter-i-zhovta-presa-shcho-roulinh-znala-pro-zhurnalistiv: «Joanne Rowling» → J. K. Rowling (у тексті латинкою (EN, CRH, DE, FR) авторське ім'я письменниці — J. K. Rowling, однаково в тексті, тегу й досьє)
 - 2026-12-25 [translation] yak-rosiiska-propahanda-peretvoriuie-ukrainski-slova-na-zbroiu: «media call Ukraine "nezalezhnaya" rather than "nezavisimaya"» → "nezalezhnaya" (from the Ukrainian word for "independent") rather than "nezavisimaya" (the Russian word for "independent") (В іншомовних версіях кожне українське чи російське слово латинкою пояснюємо в дужках при першій же згадці, зокрема в пе…)
 - 2026-12-24 [other] sud-vidmovyv-sternenku-v-pozovi-proty-opzzh: «Обкладинка: будівля суду» → Обкладинка: Сергій Стерненко, власне фото ProMedia (У новині про людину на обкладинці має бути ця людина; спершу шукаємо фото у власному архіві public/img/news)
-- 2026-12-24 [names] sud-vidmovyv-sternenku-v-pozovi-proty-opzzh: «Роман Маселко, нині член цієї ради» → згодом член цієї ради (Посаду взято з пошукового уривка за березень 2026 року, а повноваження завершилися 14 серпня 2026-го; чинну посаду звір…)
 
 ## Правила, яких система навчилася сама (src/data/auto-rules.js)
 
