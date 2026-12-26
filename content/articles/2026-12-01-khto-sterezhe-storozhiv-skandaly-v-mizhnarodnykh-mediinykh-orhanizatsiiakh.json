@@ -24,16 +24,15 @@
     "Amnesty International",
     "OCCRP",
     "Boulevard Voltaire",
-    "Kyiv Post",
     "Росія"
   ],
   "cover": {
     "remoteUrl": "https://static.kyivpost.com/storage/2026/05/07/c14e4f0da913be7842ea889b26c6709c.png?w=1600",
     "alt": "Делегація НСЖУ у футболках «Stop Russia. Save journalists» на конгресі Міжнародної федерації журналістів у Парижі",
     "caption": {
-      "uk": "Делегація Національної спілки журналістів України у футболках Stop Russia. Save journalists на конгресі Міжнародної федерації журналістів у Парижі, травень 2026 року. Фото: Сергій Томіленко / Kyiv Post.",
-      "en": "The delegation of the National Union of Journalists of Ukraine in \"Stop Russia. Save journalists\" T-shirts at the International Federation of Journalists' congress in Paris, May 2026. Photo: Serhiy Tomilenko / Kyiv Post.",
-      "crh": "Ukrayina Milliy jurnalistler birliginiñ delegatsiyası «Stop Russia. Save journalists» futbolkalarında Parijdeki Halqara jurnalistler federatsiyasınıñ kongressinde, 2026 senesi mayıs. Fotoresim: Serhiy Tomilenko / Kyiv Post."
+      "uk": "Делегація Національної спілки журналістів України у футболках Stop Russia. Save journalists на конгресі Міжнародної федерації журналістів у Парижі, травень 2026 року. Фото: НСЖУ.",
+      "en": "The delegation of the National Union of Journalists of Ukraine in \"Stop Russia. Save journalists\" T-shirts at the International Federation of Journalists' congress in Paris, May 2026. Photo: NUJU.",
+      "crh": "Ukrayina Milliy jurnalistler birliginiñ delegatsiyası «Stop Russia. Save journalists» futbolkalarında Parijdeki Halqara jurnalistler federatsiyasınıñ kongressinde, 2026 senesi mayıs. Fotoresim: NUJU."
     },
     "focus": {
       "mobile": {
@@ -52,7 +51,10 @@
         "x": 50,
         "y": 40
       }
-    }
+    },
+    "altEn": "The NUJU delegation in \"Stop Russia. Save journalists\" T-shirts at the International Federation of Journalists congress in Paris",
+    "altCrh": "NUJU delegatsiyası «Stop Russia. Save journalists» futbolkalarında, Halqara jurnalistler federatsiyasınıñ Parijdeki kongressinde",
+    "licence": "Фото НСЖУ (уточнив Андрій Яніцький, 26.12.2026, 03:39)"
   },
   "bodyCommons": {
     "menard": {
@@ -74,11 +76,37 @@
   "isImportant": false,
   "cardStyle": "hero",
   "publishAt": "2027-01-07T07:00:00+02:00",
-  "revision": "2026-12-16-v7",
-  "lintExceptions": [
-    {
-      "rule": "cover-licence",
-      "why": "Перенесення дати 16.12→07.01.2027 (рішення Андрія Яніцького, 16.12 00:06). Фото Сергія Томіленка з Kyiv Post — дозвіл і посилання на першоджерело уточнити під час оновлення тексту перед виходом."
-    }
-  ]
+  "revision": "2026-12-26-v8",
+  "lintExceptions": [],
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T03:39:00+02:00",
+    "quote": "Погоджую текст і фото. Фото Сергія Томіленка не з Київпоста, це НСЖУ. Можна написати, що це НСЖУ. Роби факт-чек.",
+    "session": "claude.ai, проєкт ProMedia News, чат «Хто стереже сторожів: вичитка статті»"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T03:39:00+02:00",
+    "quote": "Погоджую текст і фото. Фото Сергія Томіленка не з Київпоста, це НСЖУ. Можна написати, що це НСЖУ. Роби факт-чек.",
+    "session": "claude.ai, проєкт ProMedia News, чат «Хто стереже сторожів: вичитка статті»"
+  },
+  "photoApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T03:39:00+02:00",
+    "quote": "Погоджую текст і фото. Фото Сергія Томіленка не з Київпоста, це НСЖУ. Можна написати, що це НСЖУ. Роби факт-чек.",
+    "session": "claude.ai, проєкт ProMedia News, чат «Хто стереже сторожів: вичитка статті»",
+    "files": [
+      "/img/news/zuliana-lainez-ifj-paris-2026.jpg",
+      "/img/news/robert-menard-toulouse-2015.jpg",
+      "/img/news/frank-la-rue-stockholm-2010.jpg",
+      "/img/news/harlem-desir-osce-vienna-2017.jpg",
+      "/img/news/jodie-ginsberg-perugia-2024.jpg",
+      "/img/news/agnes-callamard-london-2019.jpg",
+      "/img/news/drew-sullivan-boston-2026.jpg"
+    ]
+  },
+  "preparedAt": "2026-12-26"
 }
