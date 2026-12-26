@@ -1,0 +1,54 @@
+{
+  "slug": "bbc-pokazala-foto-inshoi-zhinky-u-novyni-pro-vbyvstvo-bloherky",
+  "title": "BBC показала фото іншої жінки в новині про вбивство блогерки",
+  "excerpt": "Редакція замінила знімок і пояснила помилку неточним підписом від постачальника зображень.",
+  "bodyMd": "Британська телерадіокомпанія BBC у новині про вбивство південноафриканської блогерки показала фото іншої жінки. 25 грудня редакція повідомила, що замінила знімок.\n\nУ [виправленні під новиною](https://www.bbc.com/news/articles/c3ewwx2r91eko) BBC пояснює: помилка сталася через ==«неточний підпис, який надав постачальник зображень»==.\n\nХибне фото помітили користувачі соцмережі X і південноафриканська радіоведуча **Анеле Мдода**, пише [Briefly](https://briefly.co.za/people/262722-anele-mdoda-calls-bbc-world-using-wrong-photo-sbahle-mpisane-death-post/), новинний сайт із ПАР. За словами користувачів, на знімку була інша мешканка країни, і вона жива.\n\nНовина розповідала про **Сбахле Мпісане**, 33-річну фітнес-блогерку й учасницю реаліті-шоу. В Instagram за нею стежили близько 2,4 мільйона людей. Її тіло знайшли 24 грудня в Йоганнесбурзі. За даними поліції, жінку закололи, а мотив убивства поки невідомий, повідомляє південноафриканський телеканал [eNCA](https://www.enca.com/news-top-stories-videos/what-happened-sbahle-mpisane-police-piece-together-final-hours).\n\nBBC вже плутала людей через неправильний підпис. У жовтні 2020 року в сюжеті про депутатку британського парламенту **Апсану Бегум** телекомпанія показала відео з місцевою депутаткою **Лізою Бегум**. Архівний запис був хибно підписаний. BBC вибачилася й погодилася виплатити Лізі Бегум 30 тисяч фунтів, писала 2022 року британська газета [Eastern Eye](https://www.pressreader.com/uk/eastern-eye-uk/20220624/281681143555008).\n\n---\n\n*Broadcasting House — головна будівля BBC у Лондоні, серпень 2021 року. Фото: No Swan So Fine / [Вікісховище](https://commons.wikimedia.org/wiki/File:Broadcasting_House_from_Portland_Place,_August_2021_03.jpg), CC BY-SA 4.0.*\n\n*За матеріалами BBC, Briefly, eNCA та Eastern Eye.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалює Андрій Яніцький.*",
+  "cover": {
+    "commonsFile": "Broadcasting House from Portland Place, August 2021 03.jpg",
+    "width": 1600,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Broadcasting_House_from_Portland_Place,_August_2021_03.jpg",
+    "alt": "Broadcasting House, головна будівля BBC у Лондоні",
+    "altEn": "Broadcasting House, the BBC headquarters in London",
+    "altCrh": "Broadcasting House, BBC-niñ Londondaki baş binası",
+    "caption": {
+      "uk": "Broadcasting House — головна будівля BBC у Лондоні, серпень 2021 року. Фото: No Swan So Fine / [Вікісховище](https://commons.wikimedia.org/wiki/File:Broadcasting_House_from_Portland_Place,_August_2021_03.jpg), CC BY-SA 4.0."
+    }
+  },
+  "preparedAt": "2026-12-26",
+  "revision": "2026-12-26-v1",
+  "tags": [
+    "Новини",
+    "BBC",
+    "Велика Британія",
+    "редакційні стандарти",
+    "інфлюенсери"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«близько 2,4 мільйона людей» і виправлення від 25 грудня — PDF сторінки BBC від редактора (https://www.bbc.com/news/articles/c3ewwx2r91eko; сама сторінка для мене заблокована); «жінку закололи» — https://www.enca.com/news-top-stories-videos/what-happened-sbahle-mpisane-police-piece-together-final-hours і The Citizen; «30 тисяч фунтів» — https://www.pressreader.com/uk/eastern-eye-uk/20220624/281681143555008"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«За словами користувачів, на знімку була інша мешканка країни» — з атрибуцією; «мотив убивства поки невідомий» — за поліцією"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Помилку подано за самим виправленням BBC: https://www.bbc.com/news/articles/c3ewwx2r91eko. Briefly прочитано лише в пошуковій видачі, сторінка не відкрилася: https://briefly.co.za/people/262722-anele-mdoda-calls-bbc-world-using-wrong-photo-sbahle-mpisane-death-post/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено «Британська телерадіокомпанія BBC», «новинний сайт із ПАР», «південноафриканський телеканал»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«південноафриканська радіоведуча **Анеле Мдода**», «33-річну фітнес-блогерку й учасницю реаліті-шоу» — повні імена з джерел"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказ власними словами; дослівно лише «неточний підпис, який надав постачальник зображень» у лапках"
+    }
+  ]
+}
