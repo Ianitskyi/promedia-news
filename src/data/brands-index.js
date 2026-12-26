@@ -2650,6 +2650,28 @@ export const BRANDS = [
     "logo": "https://brands.promedia.report/logos/zmina.png"
   },
   {
+    "slug": "tsentr-protydii-dezinformatsii",
+    "tag": "Центр протидії дезінформації",
+    "aliases": [
+      "ЦПД"
+    ],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Центр протидії дезінформації",
+      "en": "Center for Countering Disinformation"
+    },
+    "type": {
+      "uk": "державний орган, що протидіє дезінформації",
+      "en": "state body countering disinformation"
+    },
+    "summary": {
+      "uk": "Робочий орган Ради національної безпеки і оборони України, створений 2021 року. Відстежує й спростовує російські фейки та інформаційні операції.",
+      "en": "A working body of Ukraine's National Security and Defense Council, created in 2021. It tracks and debunks Russian fakes and information operations."
+    }
+  },
+  {
     "slug": "tsentr-protydii-koruptsii",
     "tag": "Центр протидії корупції",
     "aliases": [
