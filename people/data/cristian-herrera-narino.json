@@ -1,0 +1,66 @@
+{
+ "slug": "cristian-herrera-narino",
+ "group": "intl",
+ "country": "Колумбія",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Крістіан Еррера",
+  "en": "Cristian Herrera"
+ },
+ "aliases": [
+  "Крістіан Ернандо Еррера Наріньо",
+  "Cristian Hernando Herrera Nariño"
+ ],
+ "sort": {
+  "uk": "Еррера Крістіан",
+  "en": "Herrera Cristian"
+ },
+ "role": {
+  "uk": "журналіст із Кукути, член правління FLIP",
+  "en": "Journalist from Cúcuta, board member of FLIP"
+ },
+ "summary": {
+  "uk": "Колумбійського журналіста, який мав державний захист, застрелили в Кукуті 6 червня 2026 року.",
+  "en": "Colombian journalist under state protection, shot dead in Cúcuta on 6 June 2026."
+ },
+ "bio": {
+  "uk": "Крістіан Ернандо Еррера Наріньо — колишній судовий репортер газет La Opinión і Q'hubo Cúcuta, керував онлайн-медіа Cúcuta Real і Cúcuta al Rojo Vivo, співпрацював із Noticias Cúcuta 75. Був кореспондентом і членом правління Фонду за свободу преси (FLIP). 6 червня 2026 року його застрелили в Кукуті на кордоні з Венесуелою, при родині. За даними RSF, він перебував під захистом держави; FLIP рахує його 171-м журналістом, убитим у Колумбії з 1977 року."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "6 червня 2026, Кукута"
+  ],
+  [
+   "Організація",
+   "FLIP (член правління)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Cristian Herrera"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Colombia: murder of state-protected journalist Cristian Hernando Herrera Nariño",
+   "url": "https://rsf.org/en/colombia-murder-state-protected-journalist-cristian-hernando-herrera-nariño-brings-calls-stronger"
+  },
+  {
+   "title": "El Espectador: Cúcuta es la ciudad más peligrosa para hacer periodismo",
+   "url": "https://www.elespectador.com/judicial/cucuta-es-la-ciudad-mas-peligrosa-para-hacer-periodismo-en-colombia-segun-la-flip/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://rsf.org/en/colombia-murder-state-protected-journalist-cristian-hernando-herrera-nariño-brings-calls-stronger",
+  "quote": "Reporters Without Borders (RSF) condemns the murder of Colombian journalist Cristian Hernando Herrera Nariño, who was shot dead on Saturday, 6 June in Cúcuta, a city on the border with Venezuela."
+ },
+ "updated": "2026-12-26"
+}

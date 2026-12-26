@@ -35,6 +35,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alex-serna",
+    "tag": "Алекс Серна",
+    "aliases": [],
+    "name": {
+      "uk": "Алекс Серна",
+      "en": "Alex Serna"
+    },
+    "role": {
+      "uk": "журналіст-еколог і активіст (Герреро)",
+      "en": "Environmental journalist and activist (Guerrero)"
+    },
+    "summary": {
+      "uk": "Мексиканський журналіст-еколог зник 20 червня 2026 року; його тіло знайшли в Сіуатанехо.",
+      "en": "Mexican environmental journalist who disappeared on 20 June 2026; his body was found in Zihuatanejo."
+    }
+  },
+  {
     "slug": "alexander-gardner",
     "tag": "Александер Гарднер",
     "aliases": [],
@@ -85,6 +102,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Дослідниця Reset Tech, авторка розслідувань про іноземні інформаційні операції, шахрайську рекламу та монетизований ШІ-клікбейт у соцмережах.",
       "en": "Reset Tech researcher who investigates foreign influence operations, scam advertising and monetized AI clickbait on social media."
+    }
+  },
+  {
+    "slug": "alejandro-leyva-aguilar",
+    "tag": "Алехандро Лейва Агілар",
+    "aliases": [
+      "Франсиско Алехандро Лейва Агілар",
+      "Francisco Alejandro Leyva Aguilar"
+    ],
+    "name": {
+      "uk": "Алехандро Лейва Агілар",
+      "en": "Alejandro Leyva Aguilar"
+    },
+    "role": {
+      "uk": "журналіст і колумніст, у 2016–2020 роках директор CORTV (Оахака)",
+      "en": "Journalist and columnist, director of CORTV in 2016–2020 (Oaxaca)"
+    },
+    "summary": {
+      "uk": "60-річного мексиканського журналіста застрелили в штаті Оахака 22 липня 2026 року.",
+      "en": "60-year-old Mexican journalist shot dead in Oaxaca on 22 July 2026."
     }
   },
   {
@@ -389,6 +426,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Прем'єр-міністр Чехії. Його уряд запропонував скасувати абонентську плату за суспільне мовлення й фінансувати Чеське телебачення й Чеське радіо з державного бюджету.",
       "en": "Prime Minister of the Czech Republic. His government proposed abolishing the licence fee for public broadcasting and funding Czech Television and Czech Radio from the state budget."
+    }
+  },
+  {
+    "slug": "andres-solis",
+    "tag": "Андрес Соліс",
+    "aliases": [],
+    "name": {
+      "uk": "Андрес Соліс",
+      "en": "Andrés Solís"
+    },
+    "role": {
+      "uk": "журналіст, член дорадчої ради мексиканського механізму захисту журналістів",
+      "en": "Journalist, member of the advisory council of Mexico's journalist protection mechanism"
+    },
+    "summary": {
+      "uk": "Мексиканський журналіст і експерт із захисту журналістів.",
+      "en": "Mexican journalist and expert on journalist protection."
     }
   },
   {
@@ -3901,6 +3955,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "junior-celestin",
+    "tag": "Жуніор Селестен",
+    "aliases": [],
+    "name": {
+      "uk": "Жуніор Селестен",
+      "en": "Junior Célestin"
+    },
+    "role": {
+      "uk": "репортер Radio Télévision Megastar (Порт-о-Пренс)",
+      "en": "Reporter for Radio Télévision Megastar (Port-au-Prince)"
+    },
+    "summary": {
+      "uk": "Гаїтянського репортера викрали в Порт-о-Пренсі 13 березня 2026 року; за даними RSF, імовірно страчений.",
+      "en": "Haitian reporter abducted in Port-au-Prince on 13 March 2026; presumed executed, according to RSF."
+    }
+  },
+  {
     "slug": "julie-majerczak",
     "tag": "Жюлі Мажерчак",
     "aliases": [],
@@ -4358,6 +4429,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "carlos-castro",
+    "tag": "Карлос Кастро",
+    "aliases": [],
+    "name": {
+      "uk": "Карлос Кастро",
+      "en": "Carlos Castro"
+    },
+    "role": {
+      "uk": "керівник новинного сайту Código Norte Veracruz",
+      "en": "Head of Código Norte Veracruz news site"
+    },
+    "summary": {
+      "uk": "25-річного мексиканського журналіста застрелили в ресторані в Поса-Ріці 8 січня 2026 року.",
+      "en": "25-year-old Mexican journalist shot dead in a restaurant in Poza Rica on 8 January 2026."
+    }
+  },
+  {
     "slug": "casper-grathwohl",
     "tag": "Каспер Ґратвол",
     "aliases": [],
@@ -4706,6 +4794,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "cristian-herrera-narino",
+    "tag": "Крістіан Еррера",
+    "aliases": [
+      "Крістіан Ернандо Еррера Наріньо",
+      "Cristian Hernando Herrera Nariño"
+    ],
+    "name": {
+      "uk": "Крістіан Еррера",
+      "en": "Cristian Herrera"
+    },
+    "role": {
+      "uk": "журналіст із Кукути, член правління FLIP",
+      "en": "Journalist from Cúcuta, board member of FLIP"
+    },
+    "summary": {
+      "uk": "Колумбійського журналіста, який мав державний захист, застрелили в Кукуті 6 червня 2026 року.",
+      "en": "Colombian journalist under state protection, shot dead in Cúcuta on 6 June 2026."
+    }
+  },
+  {
     "slug": "christophe-deloire",
     "tag": "Крістоф Делуар",
     "aliases": [
@@ -4957,6 +5065,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Відповідає в «Репортерах без кордонів» за проєкти й надзвичайну допомогу медіа, зокрема українським.",
       "en": "Oversees projects and emergency support for media, including Ukrainian outlets, at Reporters Without Borders."
+    }
+  },
+  {
+    "slug": "luis-angel-lopez",
+    "tag": "Луїс Анхель Лопес",
+    "aliases": [],
+    "name": {
+      "uk": "Луїс Анхель Лопес",
+      "en": "Luis Ángel López"
+    },
+    "role": {
+      "uk": "кримінальний репортер газети Vanguardia de Veracruz",
+      "en": "Crime reporter for Vanguardia de Veracruz"
+    },
+    "summary": {
+      "uk": "29-річного мексиканського репортера застрелили в Поса-Ріці 11 червня 2026 року.",
+      "en": "29-year-old Mexican reporter shot dead in Poza Rica on 11 June 2026."
     }
   },
   {
@@ -5650,6 +5775,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mateo-perez-rueda",
+    "tag": "Матео Перес Руеда",
+    "aliases": [],
+    "name": {
+      "uk": "Матео Перес Руеда",
+      "en": "Mateo Pérez Rueda"
+    },
+    "role": {
+      "uk": "засновник і директор видання El Confidente (Ярумаль, Антіокія)",
+      "en": "Founder and director of El Confidente (Yarumal, Antioquia)"
+    },
+    "summary": {
+      "uk": "Молодого колумбійського журналіста вбили в травні 2026 року, коли він висвітлював бої в Антіокії.",
+      "en": "Young Colombian journalist killed in May 2026 while covering clashes in Antioquia."
+    }
+  },
+  {
     "slug": "masha-gessen",
     "tag": "Маша Гессен",
     "aliases": [
@@ -5970,6 +6112,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Понад шість років відповідав за цифрову трансформацію держави, у січні–липні 2026 року очолював Міноборони.",
       "en": "Led Ukraine's digital transformation for over six years; Minister of Defence from January to July 2026."
+    }
+  },
+  {
+    "slug": "miroslava-breach",
+    "tag": "Мірослава Бріч",
+    "aliases": [
+      "Мірослава Бріч Вельдусеа",
+      "Miroslava Breach Velducea"
+    ],
+    "name": {
+      "uk": "Мірослава Бріч",
+      "en": "Miroslava Breach"
+    },
+    "role": {
+      "uk": "кореспондентка La Jornada в штаті Чіуауа",
+      "en": "La Jornada correspondent in Chihuahua"
+    },
+    "summary": {
+      "uk": "Мексиканська журналістка, яку застрелили біля дому в місті Чіуауа 23 березня 2017 року.",
+      "en": "Mexican journalist shot dead outside her home in Chihuahua City on 23 March 2017."
     }
   },
   {
@@ -7158,6 +7320,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "osnel-esperance",
+    "tag": "Оснель Есперанс",
+    "aliases": [],
+    "name": {
+      "uk": "Оснель Есперанс",
+      "en": "Osnel Espérance"
+    },
+    "role": {
+      "uk": "репортер Radio Uni FM (Порт-о-Пренс)",
+      "en": "Reporter for Radio Uni FM (Port-au-Prince)"
+    },
+    "summary": {
+      "uk": "Гаїтянського репортера викрали в Порт-о-Пренсі 13 березня 2026 року; за даними RSF, імовірно страчений.",
+      "en": "Haitian reporter abducted in Port-au-Prince on 13 March 2026; presumed executed, according to RSF."
+    }
+  },
+  {
     "slug": "ostap-yarysh",
     "tag": "Остап Яриш",
     "aliases": [],
@@ -7505,6 +7684,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "regina-martinez-perez",
+    "tag": "Регіна Мартінес",
+    "aliases": [
+      "Регіна Мартінес Перес",
+      "Regina Martínez Pérez"
+    ],
+    "name": {
+      "uk": "Регіна Мартінес",
+      "en": "Regina Martínez"
+    },
+    "role": {
+      "uk": "кореспондентка журналу Proceso у Веракрусі",
+      "en": "Proceso correspondent in Veracruz"
+    },
+    "summary": {
+      "uk": "Мексиканська журналістка-розслідувачка, яку знайшли вбитою у власному домі в Халапі 28 квітня 2012 року.",
+      "en": "Mexican investigative journalist found murdered in her home in Xalapa on 28 April 2012."
+    }
+  },
+  {
     "slug": "raymond-briggs",
     "tag": "Реймонд Бріггс",
     "aliases": [],
@@ -7593,6 +7792,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює секретаріат EFJ; підтримав виключення Спілки журналістів Росії з IFJ.",
       "en": "Heads the EFJ secretariat; supported the expulsion of the Russian Union of Journalists from the IFJ."
+    }
+  },
+  {
+    "slug": "ricardo-zuniga-rosas",
+    "tag": "Рікардо Суньїга",
+    "aliases": [
+      "Рікардо Суньїга Росас",
+      "Ricardo Zúñiga Rosas"
+    ],
+    "name": {
+      "uk": "Рікардо Суньїга",
+      "en": "Ricardo Zúñiga"
+    },
+    "role": {
+      "uk": "фотограф і місцевий журналіст (Пуебла)",
+      "en": "Photographer and local journalist (Puebla)"
+    },
+    "summary": {
+      "uk": "35-річного мексиканського фотографа й журналіста застрелили в штаті Пуебла 29 серпня 2026 року.",
+      "en": "35-year-old Mexican photographer and journalist shot dead in Puebla on 29 August 2026."
     }
   },
   {
@@ -7739,6 +7958,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "З 1979 року навчає журналістів писати в Інституті Пойнтера, автор книжки «Інструменти письма» (Writing Tools).",
       "en": "Has taught journalists to write at the Poynter Institute since 1979; author of Writing Tools."
+    }
+  },
+  {
+    "slug": "roxana-guzman",
+    "tag": "Роксана Гусман",
+    "aliases": [],
+    "name": {
+      "uk": "Роксана Гусман",
+      "en": "Roxana Guzmán"
+    },
+    "role": {
+      "uk": "засновниця новинної сторінки Pulso Informativo del Sureste (Веракрус)",
+      "en": "Founder of Pulso Informativo del Sureste (Veracruz)"
+    },
+    "summary": {
+      "uk": "Мексиканську журналістку викрали 2 червня 2026 року у Веракрусі; її рештки знайшли 3 липня.",
+      "en": "Mexican journalist abducted in Veracruz on 2 June 2026; her remains were found on 3 July."
     }
   },
   {
@@ -9027,6 +9263,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "tomas-beltran-conforme",
+    "tag": "Томас Бельтран Конформе",
+    "aliases": [],
+    "name": {
+      "uk": "Томас Бельтран Конформе",
+      "en": "Tomás Beltrán Conforme"
+    },
+    "role": {
+      "uk": "засновник і редактор новинної сторінки Calcetines (Кальсета)",
+      "en": "Founder and editor of Calcetines news page (Calceta)"
+    },
+    "summary": {
+      "uk": "Еквадорського журналіста застрелили біля дому в Кальсеті 8 листопада 2026 року.",
+      "en": "Ecuadorian journalist shot dead outside his home in Calceta on 8 November 2026."
+    }
+  },
+  {
     "slug": "thomas-brown",
     "tag": "Томас Браун",
     "aliases": [],
@@ -9426,6 +9679,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "javier-valdez-cardenas",
+    "tag": "Хав'єр Вальдес",
+    "aliases": [
+      "Хав'єр Вальдес Карденас",
+      "Javier Valdez Cárdenas"
+    ],
+    "name": {
+      "uk": "Хав'єр Вальдес",
+      "en": "Javier Valdez"
+    },
+    "role": {
+      "uk": "співзасновник тижневика Ríodoce, кореспондент La Jornada (Кульякан)",
+      "en": "Co-founder of Ríodoce weekly, La Jornada correspondent (Culiacán)"
+    },
+    "summary": {
+      "uk": "Мексиканський журналіст-розслідувач із Кульякана, якого вбили 15 травня 2017 року.",
+      "en": "Mexican investigative journalist from Culiacán, killed on 15 May 2017."
+    }
+  },
+  {
     "slug": "khaled-gamal",
     "tag": "Халед Гамаль",
     "aliases": [],
@@ -9459,6 +9732,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співзасновник платформи платних розсилок Substack, автор книжки «Як урятувати медіа».",
       "en": "Co-founder of the paid newsletter platform Substack and author of the book How to Save the Media."
+    }
+  },
+  {
+    "slug": "josue-martinez-contreras",
+    "tag": "Хосуе Мартінес",
+    "aliases": [
+      "Хосуе Мартінес Контрерас",
+      "Josué Martínez Contreras"
+    ],
+    "name": {
+      "uk": "Хосуе Мартінес",
+      "en": "Josué Martínez"
+    },
+    "role": {
+      "uk": "засновник новинного сайту Noticias San Martín Texmelucan (Пуебла)",
+      "en": "Founder of Noticias San Martín Texmelucan (Puebla)"
+    },
+    "summary": {
+      "uk": "39-річного мексиканського журналіста застрелили біля дому в штаті Пуебла 16 липня 2026 року.",
+      "en": "39-year-old Mexican journalist shot dead near his home in Puebla on 16 July 2026."
     }
   },
   {
@@ -9496,6 +9789,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Болгарський журналіст-розслідувач, колишній провідний розслідувач Bellingcat у темах про Росію, відомий розслідуваннями про російські спецслужби.",
       "en": "Bulgarian investigative journalist and former lead Russia investigator at Bellingcat, known for exposing Russian intelligence operations."
+    }
+  },
+  {
+    "slug": "juan-david-gamez",
+    "tag": "Хуан Давид Гамес",
+    "aliases": [],
+    "name": {
+      "uk": "Хуан Давид Гамес",
+      "en": "Juan David Gámez"
+    },
+    "role": {
+      "uk": "власник новинного порталу Táctica SS (Нуево-Леон)",
+      "en": "Owner of Táctica SS news site (Nuevo León)"
+    },
+    "summary": {
+      "uk": "Мексиканського журналіста застрелили в місті Гарсія (Нуево-Леон) 18 березня 2026 року.",
+      "en": "Mexican journalist shot dead in García, Nuevo León, on 18 March 2026."
     }
   },
   {
@@ -9872,6 +10182,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Польський економіст: досліджує міжнародну торгівлю, економіки Східної Європи та перспективи вступу України до ЄС. Заступник керівника команди світової економіки Польського економічного інституту (PIE).",
       "en": "Polish economist who researches international trade, the economies of Eastern Europe and the prospects of Ukraine's EU accession. Deputy head of the World Economy Team at the Polish Economic Institute (PIE)."
+    }
+  },
+  {
+    "slug": "jan-albert-hootsen",
+    "tag": "Ян-Альберт Хоотсен",
+    "aliases": [],
+    "name": {
+      "uk": "Ян-Альберт Хоотсен",
+      "en": "Jan-Albert Hootsen"
+    },
+    "role": {
+      "uk": "представник Комітету захисту журналістів (CPJ) у Мексиці",
+      "en": "Mexico representative of the Committee to Protect Journalists (CPJ)"
+    },
+    "summary": {
+      "uk": "Нідерландський журналіст у Мехіко, представник CPJ у Мексиці з 2016 року.",
+      "en": "Dutch journalist based in Mexico City, CPJ's Mexico representative since 2016."
     }
   },
   {

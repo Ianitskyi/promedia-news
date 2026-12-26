@@ -1,0 +1,62 @@
+{
+ "slug": "alejandro-leyva-aguilar",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Алехандро Лейва Агілар",
+  "en": "Alejandro Leyva Aguilar"
+ },
+ "aliases": [
+  "Франсиско Алехандро Лейва Агілар",
+  "Francisco Alejandro Leyva Aguilar"
+ ],
+ "sort": {
+  "uk": "Лейва Агілар Алехандро",
+  "en": "Leyva Aguilar Alejandro"
+ },
+ "role": {
+  "uk": "журналіст і колумніст, у 2016–2020 роках директор CORTV (Оахака)",
+  "en": "Journalist and columnist, director of CORTV in 2016–2020 (Oaxaca)"
+ },
+ "summary": {
+  "uk": "60-річного мексиканського журналіста застрелили в штаті Оахака 22 липня 2026 року.",
+  "en": "60-year-old Mexican journalist shot dead in Oaxaca on 22 July 2026."
+ },
+ "bio": {
+  "uk": "Франсиско Алехандро Лейва Агілар майже 30 років працював у журналістиці, писав колонку про політику Оахаки й у 2016–2020 роках очолював державну мережу радіо й телебачення CORTV. За рік до загибелі він офіційно заявив про погрози смертю. 22 липня 2026 року 60-річного журналіста застрелили в муніципалітеті Сан-Пабло-Етла (штат Оахака). RSF назвала його сьомим журналістом, убитим у Мексиці з початку року."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "22 липня 2026, Сан-Пабло-Етла"
+  ],
+  [
+   "Редакція",
+   "CORTV (2016–2020)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Alejandro Leyva Aguilar"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Mexico: seventh journalist murdered in 2026",
+   "url": "https://rsf.org/en/mexico-seventh-journalist-murdered-2026-killing-francisco-alejandro-leyva-exposes-glaring-failures"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://rsf.org/en/mexico-seventh-journalist-murdered-2026-killing-francisco-alejandro-leyva-exposes-glaring-failures",
+  "quote": "Francisco Alejandro Leyva Aguilar, aged 60, was shot dead on 22 July in the municipality of San Pablo Etla, in the state of Oaxaca."
+ },
+ "updated": "2026-12-26"
+}

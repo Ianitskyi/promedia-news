@@ -1,0 +1,60 @@
+{
+ "slug": "jan-albert-hootsen",
+ "group": "intl",
+ "country": "Нідерланди",
+ "kind": "journalist",
+ "name": {
+  "uk": "Ян-Альберт Хоотсен",
+  "en": "Jan-Albert Hootsen"
+ },
+ "sort": {
+  "uk": "Хоотсен Ян-Альберт",
+  "en": "Hootsen Jan-Albert"
+ },
+ "role": {
+  "uk": "представник Комітету захисту журналістів (CPJ) у Мексиці",
+  "en": "Mexico representative of the Committee to Protect Journalists (CPJ)"
+ },
+ "summary": {
+  "uk": "Нідерландський журналіст у Мехіко, представник CPJ у Мексиці з 2016 року.",
+  "en": "Dutch journalist based in Mexico City, CPJ's Mexico representative since 2016."
+ },
+ "bio": {
+  "uk": "Ян-Альберт Хоотсен — нідерландський журналіст, який живе в Мехіко. З 2016 року представляє Комітет захисту журналістів (CPJ) у Мексиці; також кореспондент нідерландської газети Trouw, публікувався в Newsweek і RTL Nieuws. Співавтор доповідей CPJ про безкарність за вбивства журналістів у Мексиці."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Комітет захисту журналістів (CPJ)"
+  ],
+  [
+   "Місто",
+   "Мехіко"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Jan-Albert Hootsen"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Jan-Albert Hootsen, CPJ Mexico Representative",
+   "url": "https://cpj.org/author/jan-albert-hootsen-cpj-mexico-correspondent/"
+  },
+  {
+   "title": "Just Security: Jan-Albert Hootsen",
+   "url": "https://justsecurity.org/author/hootsenjanalbert"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/author/jan-albert-hootsen-cpj-mexico-correspondent/amp/",
+  "quote": "Jan-Albert Hootsen, CPJ’s Mexico representative for the Americas program, works as a correspondent for Dutch newspaper Trouw, and regularly contributes to publications including Newsweek and RTL Nieuws."
+ },
+ "updated": "2026-12-26"
+}

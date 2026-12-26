@@ -1,0 +1,66 @@
+{
+ "slug": "regina-martinez-perez",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "1963–2012",
+ "name": {
+  "uk": "Регіна Мартінес",
+  "en": "Regina Martínez"
+ },
+ "aliases": [
+  "Регіна Мартінес Перес",
+  "Regina Martínez Pérez"
+ ],
+ "sort": {
+  "uk": "Мартінес Регіна",
+  "en": "Martínez Regina"
+ },
+ "role": {
+  "uk": "кореспондентка журналу Proceso у Веракрусі",
+  "en": "Proceso correspondent in Veracruz"
+ },
+ "summary": {
+  "uk": "Мексиканська журналістка-розслідувачка, яку знайшли вбитою у власному домі в Халапі 28 квітня 2012 року.",
+  "en": "Mexican investigative journalist found murdered in her home in Xalapa on 28 April 2012."
+ },
+ "bio": {
+  "uk": "Регіна Мартінес Перес — мексиканська журналістка, понад десять років кореспондентка національного журналу розслідувань Proceso у штаті Веракрус. Писала про наркокартелі та зв'язки організованої злочинності з посадовцями.\n\n28 квітня 2012 року її знайшли мертвою у власному домі в Халапі, столиці Веракруса. За вбивство засудили одну людину, але журналісти-розслідувачі знайшли серйозні вади в офіційному слідстві. 2020 року мережа Forbidden Stories разом із 60 журналістами з 25 медіа продовжила її розслідування в межах The Cartel Project."
+ },
+ "facts": [
+  [
+   "Загинула",
+   "28 квітня 2012, Халапа"
+  ],
+  [
+   "Редакція",
+   "Proceso"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Regina Martínez"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Body of Mexican journalist found beaten, strangled",
+   "url": "https://cpj.org/?p=19619"
+  },
+  {
+   "title": "Forbidden Stories: The buried truth of assassinated journalist Regina Martinez",
+   "url": "https://forbiddenstories.org/the-buried-truth-of-assassinated-journalist-regina-martinez/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/?p=19619",
+  "quote": "New York, April 30, 2012–Authorities must immediately investigate the murder of Mexican journalist Regina Martínez Pérez, determine the motive, and ensure the perpetrators are brought to justice, the Committee to Protect Journalists said today."
+ },
+ "updated": "2026-12-26"
+}

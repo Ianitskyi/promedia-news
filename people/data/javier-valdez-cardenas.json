@@ -1,0 +1,62 @@
+{
+ "slug": "javier-valdez-cardenas",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2017",
+ "name": {
+  "uk": "Хав'єр Вальдес",
+  "en": "Javier Valdez"
+ },
+ "aliases": [
+  "Хав'єр Вальдес Карденас",
+  "Javier Valdez Cárdenas"
+ ],
+ "sort": {
+  "uk": "Вальдес Хав'єр",
+  "en": "Valdez Javier"
+ },
+ "role": {
+  "uk": "співзасновник тижневика Ríodoce, кореспондент La Jornada (Кульякан)",
+  "en": "Co-founder of Ríodoce weekly, La Jornada correspondent (Culiacán)"
+ },
+ "summary": {
+  "uk": "Мексиканський журналіст-розслідувач із Кульякана, якого вбили 15 травня 2017 року.",
+  "en": "Mexican investigative journalist from Culiacán, killed on 15 May 2017."
+ },
+ "bio": {
+  "uk": "Хав'єр Вальдес Карденас — мексиканський журналіст із міста Кульякан (штат Сіналоа). 2003 року він співзаснував тижневик Ríodoce і роками писав про наркоторгівлю та Сіналоанський картель; був кореспондентом столичної газети La Jornada. Лауреат Міжнародної премії свободи преси Комітету захисту журналістів (CPJ).\n\n15 травня 2017 року його застрелили неподалік від редакції Ríodoce. За два місяці до того, після вбивства колеги Мірослави Бріч, він написав: «Нехай уб'ють нас усіх, якщо це смертний вирок за репортажі з цього пекла. Ні мовчанню». Виконавців убивства засудили в Мексиці; ймовірного замовника, за версією федеральної прокуратури, — Дамасо Лопеса Серрано — в Мексиці так і не судили."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "15 травня 2017, Кульякан"
+  ],
+  [
+   "Редакція",
+   "Ríodoce, La Jornada"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Javier Valdez"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Memory of Mexico's investigative reporter Javier Valdez will live on through his work",
+   "url": "https://cpj.org/?p=28809"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/?p=28809",
+  "quote": "Two months have passed since Javier Valdez Cárdenas, the Mexican investigative reporter and recipient of CPJ’s International Press Freedom Award, was murdered."
+ },
+ "updated": "2026-12-26"
+}
