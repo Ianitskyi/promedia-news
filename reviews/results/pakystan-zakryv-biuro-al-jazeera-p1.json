@@ -1,0 +1,155 @@
+{
+  "slug": "pakystan-zakryv-biuro-al-jazeera",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T18:54:29.748Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Суть новини передано правильно, заголовок не сильніший за факти. До показу треба виправити: слова міністра передано категоричніше, ніж в AP; серед загиблих пропущено військового; слова «негайно» немає в прочитаних джерелах; два посилання (Al Jazeera, «Репортери без кордонів») не підтверджують усього, що до них прив'язано; не сказано, хто напав на Реко-Дік, хоча конфлікт саме про назву нападників. Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "25 грудня влада закрила бюро в Ісламабаді",
+        "status": "confirmed",
+        "evidence": "AP: у четвер (24 грудня) Рада з інвестицій надіслала лист, у п'ятницю (25 грудня) телемережа написала в X, що посадовці закривають бюро. Arab News теж датує оголошення Ради четвергом.",
+        "sourceUrl": "https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack",
+        "fix": ""
+      },
+      {
+        "claim": "Її журналісти більше не можуть працювати в країні. Про це повідомила сама Al Jazeera",
+        "status": "doubtful",
+        "evidence": "Факт є у BBC: «Al Jazeera's journalists have been stopped from working with immediate effect». У статті Al Jazeera, на яку веде посилання, цього не знайдено.",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+        "fix": "Влада Пакистану 25 грудня закрила бюро катарської телемережі Al Jazeera в Ісламабаді. Її журналістам заборонили працювати, пише [BBC](https://www.bbc.com/news/articles/cqz00rxr929lo)."
+      },
+      {
+        "claim": "Телемережа вимагає негайно скасувати рішення",
+        "status": "doubtful",
+        "evidence": "BBC: «called for a reversal of the decision»; Arab News і AP теж пишуть про заклик скасувати. Слова «негайно» в отриманих текстах немає, а в статті Al Jazeera за посиланням не знайдено й самого заклику.",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+        "fix": "Телемережа закликає скасувати рішення і називає його… Послатися на BBC або Arab News."
+      },
+      {
+        "claim": "Цитата «серйозна ескалація, що підриває свободу преси й незалежність журналістики»",
+        "status": "confirmed",
+        "evidence": "«a serious escalation that undermines press freedom and the independence of journalism».",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau",
+        "fix": ""
+      },
+      {
+        "claim": "Дозволи 2016 і 2017 років, нового погодження немає попри нагадування; пояснення Ради з інвестицій",
+        "status": "confirmed",
+        "evidence": "Arab News: дозволи від 18 січня 2016 і 23 лютого 2017 року, немає «necessary approval» попри кілька нагадувань. AP додає, що дозволи прострочені.",
+        "sourceUrl": "https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096",
+        "fix": ""
+      },
+      {
+        "claim": "Напад на Реко-Дік у Белуджистані 5 грудня",
+        "status": "confirmed",
+        "evidence": "AP: бойовики напали 5 грудня на табір мідно-золотого проєкту Реко-Дік.",
+        "sourceUrl": "https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack",
+        "fix": ""
+      },
+      {
+        "claim": "Загинули троє іноземців і п'ятеро пакистанців",
+        "status": "doubtful",
+        "evidence": "Так пишуть BBC та Al Jazeera, але AP, на яке посилається абзац, повідомляє: «Eight hostages and a Pakistani soldier were killed, along with all seven attackers». Arab News теж називає дев'ять загиблих. Підрахунок неповний.",
+        "sourceUrl": "https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack",
+        "fix": "Тоді загинули восьмеро заручників — троє іноземців і п'ятеро пакистанців — та пакистанський військовий."
+      },
+      {
+        "claim": "Тарар назвав «вкрай осудним і неприйнятним» опис нападників як «бійців» і «сепаратистів»",
+        "status": "confirmed",
+        "evidence": "AP наводить ці слова як пряму мову міністра: «highly condemnable and unacceptable». BBC приписує їх міністерству, суперечності немає.",
+        "sourceUrl": "https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack",
+        "fix": ""
+      },
+      {
+        "claim": "Міністр запевняє, що питання дозволів із цими претензіями не пов'язане",
+        "status": "doubtful",
+        "evidence": "AP обережніше: «He suggested that the regulatory matter was separate from the government's objections to Al Jazeera's coverage».",
+        "sourceUrl": "https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack",
+        "fix": "Проте міністр дав зрозуміти, що питання дозволів окреме від цих претензій."
+      },
+      {
+        "claim": "9 грудня міністерство вимагало виправлення й не отримало відповіді",
+        "status": "confirmed",
+        "evidence": "BBC: уряд «demanded a correction» 9 грудня, відповіді не було, за даними міністерства. Дату й вимогу підтверджує AP.",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+        "fix": ""
+      },
+      {
+        "claim": "На початку серпня заблоковано сайт після матеріалів про протести й вибори (посилання на «Репортерів без кордонів»)",
+        "status": "doubtful",
+        "evidence": "Блокування підтверджене, але «Репортери без кордонів» пишуть про 2 серпня і звинувачення в сенсаційному висвітленні регіону. Зв'язок саме з матеріалами про протести й вибори та дату 3 серпня наводять BBC і Al Jazeera. «На початку серпня» — правильне формулювання.",
+        "sourceUrl": "https://rsf.org/en/pakistan-news-blackout-kashmir-symptomatic-intensifying-crackdown-media",
+        "fix": "На початку серпня Пакистан заблокував сайт Al Jazeera, звинувативши телемережу в сенсаційному висвітленні подій у підконтрольній йому частині Кашміру, повідомляла міжнародна організація «Репортери без кордонів». Там тривали протести й вибори."
+      },
+      {
+        "claim": "Серпневі правила: реєстрація іноземних медіа, дозвіл на роботу поза Ісламабадом, Карачі й Лахором",
+        "status": "confirmed",
+        "evidence": "Комітет захисту журналістів: реєстрація в міністерстві та довідка про відсутність заперечень для роботи поза трьома містами. «Репортери без кордонів» датують правила 4 серпня.",
+        "sourceUrl": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата правил про «ідеологію, суверенітет, безпеку чи громадський порядок Пакистану»",
+        "status": "confirmed",
+        "evidence": "«acts against the ideology, sovereignty, security or public order of Pakistan».",
+        "sourceUrl": "https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/",
+        "fix": ""
+      },
+      {
+        "claim": "Заголовок «Пакистан заборонив Al Jazeera»",
+        "status": "confirmed",
+        "evidence": "BBC: «Al Jazeera network banned from operating in Pakistan». Заголовок не сильніший за факти.",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqz00rxr929lo",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "повідомляє агентство AP",
+        "problem": "Абревіатуру не розшифровано.",
+        "fix": "повідомляє агентство Associated Press (AP)"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Al Jazeera висвітлювала напад на гірничий проєкт Реко-Дік",
+        "fix": "Додати після речення про загиблих: «Відповідальність за напад узяв на себе заборонений у Пакистані Фронт визволення Белуджистану.» (BBC: «the Balochistan Liberation Front claimed responsibility»; AP називає угруповання забороненим). Без цього незрозуміло, про чию назву сперечаються."
+      },
+      {
+        "rule": "Погодження й візуальна перевірка ілюстрацій",
+        "fragment": "Обкладинка: Логотип Al Jazeera",
+        "fix": "Фото не перевірено візуально: у чернетці немає назви кінцевого файлу. Перед випуском показати редакторові кінцеве зображення й отримати погодження."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати: «За словами телемережі, з 5 грудня в Пакистані були перебої з її англомовним ефіром і доступом до сайту» (BBC, Al Jazeera).",
+        "why": "Обмеження почалися в день нападу, ще до закриття бюро. Це важлива ланка історії."
+      },
+      {
+        "suggestion": "Для перекладів зберегти назву країни в заголовку: «Pakistan bans Al Jazeera».",
+        "why": "Географічний контекст уже є, його не можна втратити в перекладі."
+      }
+    ],
+    "headlineOptions": [
+      "Пакистан заборонив Al Jazeera",
+      "Пакистан закрив бюро Al Jazeera"
+    ],
+    "illustration": [
+      {
+        "type": "embed",
+        "what": "Допис Al Jazeera в X про закриття бюро",
+        "whereInText": "Після другого абзацу",
+        "sourceHint": "Офіційний акаунт Al Jazeera в X; допис згадує AP, сам допис я не відкривав"
+      }
+    ]
+  }
+}
