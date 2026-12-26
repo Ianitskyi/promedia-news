@@ -1,0 +1,60 @@
+{
+  "slug": "abel-meeropol",
+  "group": "intl",
+  "country": "США",
+  "kind": "writer",
+  "name": {
+    "uk": "Абель Міропол",
+    "en": "Abel Meeropol"
+  },
+  "sort": {
+    "uk": "Міропол Абель",
+    "en": "Meeropol Abel"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський поет, автор пісень і вчитель (1903–1986)",
+    "en": "American poet, songwriter and teacher (1903–1986)"
+  },
+  "summary": {
+    "uk": "Автор вірша й пісні Strange Fruit, які написав, побачивши газетне фото лінчування.",
+    "en": "Author of the poem and song Strange Fruit, written after he saw a photograph of a lynching."
+  },
+  "bio": {
+    "uk": "Абель Міропол (1903–1986) викладав у школі в Нью-Йорку, серед його учнів був письменник Джеймс Болдвін. Вірш проти лінчувань надрукував 1937 року під псевдонімом Льюїс Аллан, а згодом поклав на музику. Разом із дружиною всиновив двох синів Юліуса й Етель Розенбергів, страчених 1953 року.",
+    "en": "Abel Meeropol (1903–1986) taught at a high school in New York, where the writer James Baldwin was among his students. He published his anti-lynching poem in 1937 under the pen name Lewis Allan and later set it to music. He and his wife adopted the two sons of Julius and Ethel Rosenberg, who were executed in 1953."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1903–1986"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Abel Meeropol"
+    ],
+    "check": [
+      "Meeropol"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.npr.org/2012/09/05/158933012/the-strange-story-of-the-man-behind-strange-mouths",
+    "quote": "Abel Meeropol"
+  },
+  "sources": [
+    {
+      "title": "NPR",
+      "url": "https://www.npr.org/2012/09/05/158933012/the-strange-story-of-the-man-behind-strange-mouths"
+    },
+    {
+      "title": "Snopes: Strange Fruit",
+      "url": "https://www.snopes.com/fact-check/strange-fruit-james-baldwin/"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

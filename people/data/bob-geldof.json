@@ -1,0 +1,55 @@
+{
+  "slug": "bob-geldof",
+  "group": "intl",
+  "country": "Ірландія",
+  "kind": "other",
+  "name": {
+    "uk": "Боб Ґелдоф",
+    "en": "Bob Geldof"
+  },
+  "sort": {
+    "uk": "Ґелдоф Боб",
+    "en": "Geldof Bob"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "ірландський музикант і громадський діяч, колишній музичний журналіст",
+    "en": "Irish musician and activist, former music journalist"
+  },
+  "summary": {
+    "uk": "Лідер гурту The Boomtown Rats. Написав I Don't Like Mondays, дізнавшись про стрілянину в школі з телетайпа.",
+    "en": "Frontman of the Boomtown Rats who wrote I Don't Like Mondays after learning of a school shooting from a telex machine."
+  },
+  "bio": {
+    "uk": "Боб Ґелдоф народився 1951 року в Дубліні. Працював музичним журналістом у газеті Georgia Straight у Ванкувері, 1975 року повернувся до Ірландії та створив гурт The Boomtown Rats. Організатор благодійного проєкту Band Aid і концертів Live Aid (1985) на допомогу голодним в Африці.",
+    "en": "Bob Geldof was born in Dublin in 1951. He worked as a music journalist for the Georgia Straight in Vancouver and in 1975 returned to Ireland and formed the Boomtown Rats. He organised the Band Aid charity project and the 1985 Live Aid concerts for famine relief in Africa."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Bob Geldof"
+    ],
+    "check": [
+      "Geldof"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.rte.ie/archives/profiles/geldof-bob",
+    "quote": "Bob Geldof"
+  },
+  "sources": [
+    {
+      "title": "RTÉ Archives",
+      "url": "https://www.rte.ie/archives/profiles/geldof-bob"
+    },
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/geldof-bob"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

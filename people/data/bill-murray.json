@@ -1,0 +1,51 @@
+{
+  "slug": "bill-murray",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Білл Мюррей",
+    "en": "Bill Murray"
+  },
+  "sort": {
+    "uk": "Мюррей Білл",
+    "en": "Murray Bill"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський актор і комік",
+    "en": "American actor and comedian"
+  },
+  "summary": {
+    "uk": "Зіграв президента телемережі в комедії «Новорічні привиди» (1988).",
+    "en": "Played a TV network president in the comedy Scrooged (1988)."
+  },
+  "bio": {
+    "uk": "Білл Мюррей народився 1950 року в штаті Іллінойс. Починав у чиказькій трупі імпровізаторів Second City, у 1977–1980 роках був актором телешоу Saturday Night Live. Відомий за фільмами Caddyshack, Ghostbusters і Lost in Translation, за останній номінований на «Оскар».",
+    "en": "Bill Murray was born in Illinois in 1950. He started at Chicago's Second City improvisational troupe and was a cast member of Saturday Night Live in 1977–1980. He is known for Caddyshack, Ghostbusters and Lost in Translation, which brought him an Oscar nomination."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Bill Murray"
+    ],
+    "check": [
+      "Murray"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.kennedy-center.org/artists/m/mo-mz/bill-murray/",
+    "quote": "Bill Murray"
+  },
+  "sources": [
+    {
+      "title": "Kennedy Center",
+      "url": "https://www.kennedy-center.org/artists/m/mo-mz/bill-murray/"
+    },
+    {
+      "title": "Шість теплих фільмів про журналістів на Різдво",
+      "url": "https://news.promedia.report/article/shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo"
+    }
+  ],
+  "updated": "2026-12-26"
+}

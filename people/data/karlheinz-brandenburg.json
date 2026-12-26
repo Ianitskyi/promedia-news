@@ -1,0 +1,55 @@
+{
+  "slug": "karlheinz-brandenburg",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "expert",
+  "name": {
+    "uk": "Карлгайнц Бранденбург",
+    "en": "Karlheinz Brandenburg"
+  },
+  "sort": {
+    "uk": "Бранденбург Карлгайнц",
+    "en": "Brandenburg Karlheinz"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "німецький інженер і математик, один із творців формату MP3",
+    "en": "German engineer and mathematician, one of the creators of MP3"
+  },
+  "summary": {
+    "uk": "Налаштовував алгоритм стискання звуку на пісні Сюзанни Веги Tom's Diner.",
+    "en": "Fine-tuned the audio compression algorithm on Suzanne Vega's Tom's Diner."
+  },
+  "bio": {
+    "uk": "Карлгайнц Бранденбург народився 1954 року в Ерлангені. Вивчав електротехніку й математику в Університеті Ерлангена — Нюрнберга, де 1989 року захистив дисертацію про цифрове кодування звуку. Разом із командою Інституту Фраунгофера розробив формат MP3. У 2004–2019 роках очолював Інститут цифрових медіатехнологій Фраунгофера в Ільменау.",
+    "en": "Karlheinz Brandenburg was born in Erlangen in 1954. He studied electrical engineering and mathematics at the University of Erlangen-Nuremberg, where he received his PhD for work on digital audio coding in 1989. He developed MP3 with a team at Fraunhofer and headed the Fraunhofer Institute for Digital Media Technology in Ilmenau from 2004 to 2019."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Karlheinz Brandenburg"
+    ],
+    "check": [
+      "Brandenburg"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.iuk.fraunhofer.de/en/news-web/2024/-do-you-know-that-you-will-destroy-the-music-industry--.html",
+    "quote": "Karlheinz Brandenburg"
+  },
+  "sources": [
+    {
+      "title": "Fraunhofer",
+      "url": "https://www.iuk.fraunhofer.de/en/news-web/2024/-do-you-know-that-you-will-destroy-the-music-industry--.html"
+    },
+    {
+      "title": "Academia Europaea: CV",
+      "url": "https://www2.ae-info.org/ae/User/Brandenburg_Karlheinz/CV"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

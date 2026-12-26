@@ -1,6 +1,23 @@
 // Згенеровано: node people-site/build.mjs --index-only. Не редагуйте вручну — правте people/data/*.json.
 export const PEOPLE = [
   {
+    "slug": "abel-meeropol",
+    "tag": "Абель Міропол",
+    "aliases": [],
+    "name": {
+      "uk": "Абель Міропол",
+      "en": "Abel Meeropol"
+    },
+    "role": {
+      "uk": "американський поет, автор пісень і вчитель (1903–1986)",
+      "en": "American poet, songwriter and teacher (1903–1986)"
+    },
+    "summary": {
+      "uk": "Автор вірша й пісні Strange Fruit, які написав, побачивши газетне фото лінчування.",
+      "en": "Author of the poem and song Strange Fruit, written after he saw a photograph of a lynching."
+    }
+  },
+  {
     "slug": "adam-tooze",
     "tag": "Адам Туз",
     "aliases": [],
@@ -790,6 +807,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-khlyvniuk",
+    "tag": "Андрій Хливнюк",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Хливнюк",
+      "en": "Andriy Khlyvnyuk"
+    },
+    "role": {
+      "uk": "український музикант, соліст гурту «Бумбокс», військовий",
+      "en": "Ukrainian musician, frontman of BoomBox, serviceman"
+    },
+    "summary": {
+      "uk": "Його спів «Ой у лузі червона калина» на Софійській площі став основою пісні Pink Floyd Hey Hey Rise Up.",
+      "en": "His singing of Oi u luzi chervona kalyna on Sofiiska Square in Kyiv became the basis of Pink Floyd's Hey Hey Rise Up."
+    }
+  },
+  {
     "slug": "andrii-khrustalov",
     "tag": "Андрій Хрустальов",
     "aliases": [],
@@ -1153,6 +1187,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "art-garfunkel",
+    "tag": "Арт Ґарфанкел",
+    "aliases": [],
+    "name": {
+      "uk": "Арт Ґарфанкел",
+      "en": "Art Garfunkel"
+    },
+    "role": {
+      "uk": "американський співак",
+      "en": "American singer"
+    },
+    "summary": {
+      "uk": "Половина дуету Simon & Garfunkel, який 1966 року поєднав різдвяний гімн із випуском новин.",
+      "en": "Half of Simon & Garfunkel, the duo that set a Christmas carol against a news bulletin in 1966."
+    }
+  },
+  {
     "slug": "artem-reizer",
     "tag": "Артем Рейзер",
     "aliases": [],
@@ -1360,6 +1411,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "barbara-stanwyck",
+    "tag": "Барбара Стенвік",
+    "aliases": [],
+    "name": {
+      "uk": "Барбара Стенвік",
+      "en": "Barbara Stanwyck"
+    },
+    "role": {
+      "uk": "американська акторка (1907–1990)",
+      "en": "American actress (1907–1990)"
+    },
+    "summary": {
+      "uk": "Зіграла колумністку Елізабет Лейн у фільмі «Різдво в Коннектикуті» (1945).",
+      "en": "Played the columnist Elizabeth Lane in Christmas in Connecticut (1945)."
+    }
+  },
+  {
     "slug": "bari-weiss",
     "tag": "Барі Вайс",
     "aliases": [
@@ -1504,6 +1572,57 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "bill-murray",
+    "tag": "Білл Мюррей",
+    "aliases": [],
+    "name": {
+      "uk": "Білл Мюррей",
+      "en": "Bill Murray"
+    },
+    "role": {
+      "uk": "американський актор і комік",
+      "en": "American actor and comedian"
+    },
+    "summary": {
+      "uk": "Зіграв президента телемережі в комедії «Новорічні привиди» (1988).",
+      "en": "Played a TV network president in the comedy Scrooged (1988)."
+    }
+  },
+  {
+    "slug": "bill-forsyth",
+    "tag": "Білл Форсайт",
+    "aliases": [],
+    "name": {
+      "uk": "Білл Форсайт",
+      "en": "Bill Forsyth"
+    },
+    "role": {
+      "uk": "шотландський режисер і сценарист",
+      "en": "Scottish film director and screenwriter"
+    },
+    "summary": {
+      "uk": "Автор комедії «Радість і втіха» (1984) про радіоведучого з Глазго.",
+      "en": "Wrote and directed Comfort and Joy (1984), a comedy about a Glasgow radio host."
+    }
+  },
+  {
+    "slug": "billie-holiday",
+    "tag": "Біллі Голідей",
+    "aliases": [],
+    "name": {
+      "uk": "Біллі Голідей",
+      "en": "Billie Holiday"
+    },
+    "role": {
+      "uk": "американська джазова співачка",
+      "en": "American jazz singer"
+    },
+    "summary": {
+      "uk": "1939 року записала Strange Fruit, пісню проти лінчувань, натхнену фотографією.",
+      "en": "In 1939 recorded Strange Fruit, an anti-lynching song inspired by a photograph."
+    }
+  },
+  {
     "slug": "bob-woodward",
     "tag": "Боб Вудворд",
     "aliases": [
@@ -1522,6 +1641,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Разом із Карлом Бернстайном розкрив Вотергейтський скандал; автор понад двох десятків книжок про президентів США.",
       "en": "Broke the Watergate scandal with Carl Bernstein; author of more than two dozen books about US presidents."
+    }
+  },
+  {
+    "slug": "bob-geldof",
+    "tag": "Боб Ґелдоф",
+    "aliases": [],
+    "name": {
+      "uk": "Боб Ґелдоф",
+      "en": "Bob Geldof"
+    },
+    "role": {
+      "uk": "ірландський музикант і громадський діяч, колишній музичний журналіст",
+      "en": "Irish musician and activist, former music journalist"
+    },
+    "summary": {
+      "uk": "Лідер гурту The Boomtown Rats. Написав I Don't Like Mondays, дізнавшись про стрілянину в школі з телетайпа.",
+      "en": "Frontman of the Boomtown Rats who wrote I Don't Like Mondays after learning of a school shooting from a telex machine."
     }
   },
   {
@@ -1739,6 +1875,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Редакторка журналу Undark, викладачка Нью-Йоркського університету, авторка посібника з фактчекінгу.",
       "en": "Articles editor at Undark magazine, NYU instructor and author of a fact-checking guide."
+    }
+  },
+  {
+    "slug": "bruce-woolley",
+    "tag": "Брюс Вуллі",
+    "aliases": [],
+    "name": {
+      "uk": "Брюс Вуллі",
+      "en": "Bruce Woolley"
+    },
+    "role": {
+      "uk": "британський музикант і автор пісень",
+      "en": "British musician and songwriter"
+    },
+    "summary": {
+      "uk": "Співавтор пісні Video Killed the Radio Star, кліпом на яку відкрився телеканал MTV.",
+      "en": "Co-wrote Video Killed the Radio Star, the first video shown on MTV."
     }
   },
   {
@@ -2302,6 +2455,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент The Times у Кримській війні, якого називають «батьком» воєнних кореспондентів.",
       "en": "The Times correspondent in the Crimean War, regarded as the father of war correspondents."
+    }
+  },
+  {
+    "slug": "william-holden",
+    "tag": "Вільям Голден",
+    "aliases": [],
+    "name": {
+      "uk": "Вільям Голден",
+      "en": "William Holden"
+    },
+    "role": {
+      "uk": "американський актор (1918–1981)",
+      "en": "American actor (1918–1981)"
+    },
+    "summary": {
+      "uk": "Лауреат «Оскара». Газетна новина про його смерть потрапила в пісню Tom's Diner.",
+      "en": "Academy Award winner. A newspaper report of his death found its way into Tom's Diner."
     }
   },
   {
@@ -3408,6 +3578,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "david-bianculli",
+    "tag": "Девід Б'янкуллі",
+    "aliases": [],
+    "name": {
+      "uk": "Девід Б'янкуллі",
+      "en": "David Bianculli"
+    },
+    "role": {
+      "uk": "американський телекритик, професор Роуенського університету",
+      "en": "American TV critic, professor at Rowan University"
+    },
+    "summary": {
+      "uk": "Телекритик програми Fresh Air на NPR. Назвав пісню Ohio «найшвидшою і найкращою реакцією» на розстріл у Кенті.",
+      "en": "TV critic of NPR's Fresh Air who called Ohio the quickest and best reaction to the Kent State shootings."
+    }
+  },
+  {
     "slug": "david-bartlett",
     "tag": "Девід Бартлетт",
     "aliases": [],
@@ -3442,6 +3629,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "david-gilmour",
+    "tag": "Девід Гілмор",
+    "aliases": [],
+    "name": {
+      "uk": "Девід Гілмор",
+      "en": "David Gilmour"
+    },
+    "role": {
+      "uk": "британський музикант, гітарист Pink Floyd",
+      "en": "British musician, guitarist of Pink Floyd"
+    },
+    "summary": {
+      "uk": "Ініціатор пісні Hey Hey Rise Up на підтримку України.",
+      "en": "Initiated Hey Hey Rise Up, a Pink Floyd song in support of Ukraine."
+    }
+  },
+  {
     "slug": "david-ellison",
     "tag": "Девід Еллісон",
     "aliases": [
@@ -3459,6 +3663,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Засновник кінокомпанії Skydance, який очолив Paramount, а 2026 року — об'єднану з Warner Bros. Discovery медіагрупу, якій належать CNN і CBS.",
       "en": "Founder of the film company Skydance who took over Paramount and, in 2026, the group combined with Warner Bros. Discovery that owns CNN and CBS."
+    }
+  },
+  {
+    "slug": "david-crosby",
+    "tag": "Девід Кросбі",
+    "aliases": [],
+    "name": {
+      "uk": "Девід Кросбі",
+      "en": "David Crosby"
+    },
+    "role": {
+      "uk": "американський музикант (1941–2023)",
+      "en": "American musician (1941–2023)"
+    },
+    "summary": {
+      "uk": "Показав Нілові Янгу номер журналу Life із фото розстрілу студентів, після чого Янг написав пісню Ohio.",
+      "en": "Showed Neil Young the issue of Life with photographs of the Kent State shootings, after which Young wrote Ohio."
     }
   },
   {
@@ -3547,6 +3768,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Президентка Європейської мовної спілки й керівниця французької суспільної телекомпанії France Télévisions.",
       "en": "President of the European Broadcasting Union and head of the French public broadcaster France Télévisions."
+    }
+  },
+  {
+    "slug": "dan-aykroyd",
+    "tag": "Ден Екройд",
+    "aliases": [],
+    "name": {
+      "uk": "Ден Екройд",
+      "en": "Dan Aykroyd"
+    },
+    "role": {
+      "uk": "канадський актор, комік і сценарист",
+      "en": "Canadian actor, comedian and screenwriter"
+    },
+    "summary": {
+      "uk": "Один із першого складу телешоу Saturday Night Live, партнер Едді Мерфі в комедії «Помінялися місцями».",
+      "en": "Member of the original cast of Saturday Night Live and Eddie Murphy's co-star in Trading Places."
     }
   },
   {
@@ -3883,6 +4121,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "geoff-downes",
+    "tag": "Джефф Даунс",
+    "aliases": [],
+    "name": {
+      "uk": "Джефф Даунс",
+      "en": "Geoff Downes"
+    },
+    "role": {
+      "uk": "британський клавішник і автор пісень",
+      "en": "British keyboardist and songwriter"
+    },
+    "summary": {
+      "uk": "Співавтор пісні Video Killed the Radio Star, кліпом на яку відкрився телеканал MTV.",
+      "en": "Co-wrote Video Killed the Radio Star, the first video shown on MTV."
+    }
+  },
+  {
     "slug": "jeffrey-goldberg",
     "tag": "Джеффрі Ґолдберг",
     "aliases": [],
@@ -3932,6 +4187,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Менеджерка Netflix, якій приписують метафору «гурманського чизбургера» — дорогого серіалу для масового глядача.",
       "en": "Netflix executive credited with the \"gourmet cheeseburger\" metaphor for an expensively made series for a mass audience."
+    }
+  },
+  {
+    "slug": "joe-meek",
+    "tag": "Джо Мік",
+    "aliases": [],
+    "name": {
+      "uk": "Джо Мік",
+      "en": "Joe Meek"
+    },
+    "role": {
+      "uk": "британський музичний продюсер (1929–1967)",
+      "en": "British record producer (1929–1967)"
+    },
+    "summary": {
+      "uk": "Написав композицію Telstar, натхнений запуском першого супутника, що передав телесигнал через Атлантику.",
+      "en": "Wrote Telstar, inspired by the launch of the first satellite to relay television across the Atlantic."
     }
   },
   {
@@ -4028,6 +4300,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "john-belushi",
+    "tag": "Джон Белуші",
+    "aliases": [],
+    "name": {
+      "uk": "Джон Белуші",
+      "en": "John Belushi"
+    },
+    "role": {
+      "uk": "американський актор і комік (1949–1982)",
+      "en": "American actor and comedian (1949–1982)"
+    },
+    "summary": {
+      "uk": "Один із перших акторів Saturday Night Live. Те, як телебачення висвітлювало його смерть, обурило музиканта Дона Генлі.",
+      "en": "One of the first cast members of Saturday Night Live. Television coverage of his death angered the musician Don Henley."
+    }
+  },
+  {
     "slug": "john-burn-murdoch",
     "tag": "Джон Берн-Мердок",
     "aliases": [
@@ -4082,6 +4371,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент CNN, який у ніч на 17 січня 1991 року разом з Арнеттом і Шоу наживо розповідав з Багдада про бомбардування.",
       "en": "CNN correspondent who, with Arnett and Shaw, reported live from Baghdad on the bombing on the night of 17 January 1991."
+    }
+  },
+  {
+    "slug": "john-lennon",
+    "tag": "Джон Леннон",
+    "aliases": [],
+    "name": {
+      "uk": "Джон Леннон",
+      "en": "John Lennon"
+    },
+    "role": {
+      "uk": "британський музикант, учасник The Beatles (1940–1980)",
+      "en": "British musician, member of the Beatles (1940–1980)"
+    },
+    "summary": {
+      "uk": "Написав A Day in the Life за замітками з газети Daily Mail.",
+      "en": "Wrote A Day in the Life from items he read in the Daily Mail."
     }
   },
   {
@@ -4478,6 +4784,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "don-henley",
+    "tag": "Дон Генлі",
+    "aliases": [],
+    "name": {
+      "uk": "Дон Генлі",
+      "en": "Don Henley"
+    },
+    "role": {
+      "uk": "американський музикант, учасник гурту Eagles",
+      "en": "American musician, member of the Eagles"
+    },
+    "summary": {
+      "uk": "Автор пісні про телебачення, яке наживається на смерті знаменитостей.",
+      "en": "Wrote a song about television that profits from celebrity deaths."
+    }
+  },
+  {
     "slug": "don-lemon",
     "tag": "Дон Лемон",
     "aliases": [
@@ -4609,6 +4932,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент CBS, чиї прямі радіорепортажі з Лондона під час бомбардувань 1940 року почули мільйони американців.",
       "en": "CBS correspondent whose live radio reports from London during the 1940 bombing were heard by millions of Americans."
+    }
+  },
+  {
+    "slug": "eddie-murphy",
+    "tag": "Едді Мерфі",
+    "aliases": [],
+    "name": {
+      "uk": "Едді Мерфі",
+      "en": "Eddie Murphy"
+    },
+    "role": {
+      "uk": "американський актор і комік",
+      "en": "American actor and comedian"
+    },
+    "summary": {
+      "uk": "Зірка комедії «Помінялися місцями», яку щороку показують в Італії на Святвечір.",
+      "en": "Star of Trading Places, which Italian television shows every Christmas Eve."
     }
   },
   {
@@ -5174,6 +5514,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Одна з авторок розслідування KibOrg і OCCRP «Трибунал під егідою Кремля» (2026).",
       "en": "One of the authors of the KibOrg and OCCRP investigation Tribunal Under the Kremlin's Aegis (2026)."
+    }
+  },
+  {
+    "slug": "jacques-offenbach",
+    "tag": "Жак Оффенбах",
+    "aliases": [],
+    "name": {
+      "uk": "Жак Оффенбах",
+      "en": "Jacques Offenbach"
+    },
+    "role": {
+      "uk": "французький композитор німецького походження (1819–1880)",
+      "en": "German-born French composer (1819–1880)"
+    },
+    "summary": {
+      "uk": "Автор вальсу «Вечірні газети», який написав для балу віденського товариства журналістів «Конкордія».",
+      "en": "Composer of the waltz Abendblätter (Evening Papers), written for the ball of the Vienna journalists' society Concordia."
     }
   },
   {
@@ -5746,6 +6103,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "johann-strauss-ii",
+    "tag": "Йоганн Штраус-син",
+    "aliases": [],
+    "name": {
+      "uk": "Йоганн Штраус-син",
+      "en": "Johann Strauss II"
+    },
+    "role": {
+      "uk": "австрійський композитор (1825–1899)",
+      "en": "Austrian composer (1825–1899)"
+    },
+    "summary": {
+      "uk": "Автор вальсу «Ранкові газети», який написав для балу віденського товариства журналістів «Конкордія».",
+      "en": "Composer of the waltz Morgenblätter (Morning Papers), written for the ball of the Vienna journalists' society Concordia."
+    }
+  },
+  {
     "slug": "kai-struve",
     "tag": "Кай Струве",
     "aliases": [],
@@ -5848,6 +6222,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Новозеландський вебдизайнер, який 2011 року разом із Метью Бʼюкененом заснував соцмережу для кіноманів Letterboxd.",
       "en": "New Zealand web designer who co-founded the film fans' social network Letterboxd in 2011 with Matthew Buchanan."
+    }
+  },
+  {
+    "slug": "karlheinz-brandenburg",
+    "tag": "Карлгайнц Бранденбург",
+    "aliases": [],
+    "name": {
+      "uk": "Карлгайнц Бранденбург",
+      "en": "Karlheinz Brandenburg"
+    },
+    "role": {
+      "uk": "німецький інженер і математик, один із творців формату MP3",
+      "en": "German engineer and mathematician, one of the creators of MP3"
+    },
+    "summary": {
+      "uk": "Налаштовував алгоритм стискання звуку на пісні Сюзанни Веги Tom's Diner.",
+      "en": "Fine-tuned the audio compression algorithm on Suzanne Vega's Tom's Diner."
     }
   },
   {
@@ -6030,6 +6421,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kate-winslet",
+    "tag": "Кейт Вінслет",
+    "aliases": [],
+    "name": {
+      "uk": "Кейт Вінслет",
+      "en": "Kate Winslet"
+    },
+    "role": {
+      "uk": "британська акторка",
+      "en": "British actress"
+    },
+    "summary": {
+      "uk": "Лауреатка «Оскара». У фільмі «Відпустка за обміном» (2006) зіграла журналістку лондонської газети.",
+      "en": "Academy Award winner who played a London newspaper journalist in The Holiday (2006)."
+    }
+  },
+  {
     "slug": "kate-julian",
     "tag": "Кейт Джуліан",
     "aliases": [
@@ -6177,6 +6585,23 @@ export const PEOPLE = [
       "uk": "Досліджує, як цифрові технології змінюють людське мислення, читання й письмо. Авторка книжок «Як ми стали постлюдьми» (1999) і «Немислене» (2017).",
       "en": "Studies how digital technologies change human thinking, reading and writing. Author of \"How We Became Posthuman\" (1999) and \"Unthought\" (2017).",
       "de": "Erforscht, wie digitale Technologien menschliches Denken, Lesen und Schreiben verändern. Autorin von „How We Became Posthuman“ (1999) und „Unthought“ (2017)."
+    }
+  },
+  {
+    "slug": "katharine-hepburn",
+    "tag": "Кетрін Гепберн",
+    "aliases": [],
+    "name": {
+      "uk": "Кетрін Гепберн",
+      "en": "Katharine Hepburn"
+    },
+    "role": {
+      "uk": "американська акторка (1907–2003)",
+      "en": "American actress (1907–2003)"
+    },
+    "summary": {
+      "uk": "Чотириразова лауреатка «Оскара». У фільмі «Довідковий відділ» (1957) зіграла працівницю довідкового відділу телемережі.",
+      "en": "Four-time Academy Award winner who played a reference librarian at a TV network in Desk Set (1957)."
     }
   },
   {
@@ -6564,6 +6989,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "lenny-bruce",
+    "tag": "Ленні Брюс",
+    "aliases": [],
+    "name": {
+      "uk": "Ленні Брюс",
+      "en": "Lenny Bruce"
+    },
+    "role": {
+      "uk": "американський комік (1925–1966)",
+      "en": "American comedian (1925–1966)"
+    },
+    "summary": {
+      "uk": "Комік, чиї судові справи стали символом боротьби за свободу слова. Новина про його смерть звучить у пісні 7 O'Clock News/Silent Night.",
+      "en": "Comedian whose court cases became a symbol of the fight for free speech. News of his death is heard in 7 O'Clock News/Silent Night."
+    }
+  },
+  {
     "slug": "leslie-moonves",
     "tag": "Леслі Мунвес",
     "aliases": [
@@ -6738,6 +7180,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює Національну спілку журналістів Великої Британії (NUJ) — профспілку, яка представляє журналістів і медійників.",
       "en": "Leads the UK's National Union of Journalists (NUJ), the trade union representing journalists and media workers."
+    }
+  },
+  {
+    "slug": "lawrence-beitler",
+    "tag": "Лоуренс Бейтлер",
+    "aliases": [],
+    "name": {
+      "uk": "Лоуренс Бейтлер",
+      "en": "Lawrence Beitler"
+    },
+    "role": {
+      "uk": "американський фотограф (1885–1960)",
+      "en": "American photographer (1885–1960)"
+    },
+    "summary": {
+      "uk": "Автор знімка лінчування в місті Маріон 1930 року, з якого почалася пісня Strange Fruit.",
+      "en": "Took the 1930 photograph of a lynching in Marion that led to the song Strange Fruit."
     }
   },
   {
@@ -8497,6 +8956,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "natalie-wood",
+    "tag": "Наталі Вуд",
+    "aliases": [],
+    "name": {
+      "uk": "Наталі Вуд",
+      "en": "Natalie Wood"
+    },
+    "role": {
+      "uk": "американська акторка (1938–1981)",
+      "en": "American actress (1938–1981)"
+    },
+    "summary": {
+      "uk": "Те, як телебачення висвітлювало її смерть, обурило музиканта Дона Генлі.",
+      "en": "Television coverage of her death angered the musician Don Henley."
+    }
+  },
+  {
     "slug": "nataliia-humeniuk",
     "tag": "Наталія Гуменюк",
     "aliases": [
@@ -8701,6 +9177,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nick-mason",
+    "tag": "Нік Мейсон",
+    "aliases": [],
+    "name": {
+      "uk": "Нік Мейсон",
+      "en": "Nick Mason"
+    },
+    "role": {
+      "uk": "британський музикант, барабанщик Pink Floyd",
+      "en": "British musician, drummer of Pink Floyd"
+    },
+    "summary": {
+      "uk": "Співучасник запису пісні Hey Hey Rise Up на підтримку України.",
+      "en": "Played on Hey Hey Rise Up, a Pink Floyd song in support of Ukraine."
+    }
+  },
+  {
     "slug": "nic-newman",
     "tag": "Нік Ньюман",
     "aliases": [],
@@ -8841,6 +9334,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американський технологічний журналіст, який створив місцевий новинний сайт Tucson Daily Brief на основі штучного інтелекту.",
       "en": "American technology journalist who built the AI-powered local news site Tucson Daily Brief."
+    }
+  },
+  {
+    "slug": "neil-young",
+    "tag": "Ніл Янг",
+    "aliases": [],
+    "name": {
+      "uk": "Ніл Янг",
+      "en": "Neil Young"
+    },
+    "role": {
+      "uk": "канадський музикант",
+      "en": "Canadian musician"
+    },
+    "summary": {
+      "uk": "Автор пісні Ohio про розстріл студентів Кентського університету 1970 року.",
+      "en": "Wrote Ohio about the 1970 Kent State shootings."
     }
   },
   {
@@ -10145,6 +10655,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній керівник Walt Disney Television, з 26 жовтня 2026 року — директор Netflix з контенту.",
       "en": "Former chairman of Walt Disney Television, Netflix's chief content officer since 26 October 2026."
+    }
+  },
+  {
+    "slug": "paul-simon",
+    "tag": "Пол Саймон",
+    "aliases": [],
+    "name": {
+      "uk": "Пол Саймон",
+      "en": "Paul Simon"
+    },
+    "role": {
+      "uk": "американський музикант, автор пісень",
+      "en": "American singer-songwriter"
+    },
+    "summary": {
+      "uk": "Половина дуету Simon & Garfunkel, який 1966 року поєднав різдвяний гімн із випуском новин.",
+      "en": "Half of Simon & Garfunkel, the duo that set a Christmas carol against a news bulletin in 1966."
     }
   },
   {
@@ -11622,6 +12149,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "spencer-tracy",
+    "tag": "Спенсер Трейсі",
+    "aliases": [],
+    "name": {
+      "uk": "Спенсер Трейсі",
+      "en": "Spencer Tracy"
+    },
+    "role": {
+      "uk": "американський актор (1900–1967)",
+      "en": "American actor (1900–1967)"
+    },
+    "summary": {
+      "uk": "Дворазовий лауреат «Оскара». У фільмі «Довідковий відділ» (1957) зіграв інженера, який встановлює комп'ютер на телебаченні.",
+      "en": "Two-time Academy Award winner who played the engineer installing a computer at a TV network in Desk Set (1957)."
+    }
+  },
+  {
     "slug": "stacy-lee-kong",
     "tag": "Стейсі Лі Конг",
     "aliases": [],
@@ -11779,6 +12323,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Перша жінка на посаді голови апарату Білого дому (з січня 2025 року).",
       "en": "The first woman to serve as White House chief of staff (since January 2025)."
+    }
+  },
+  {
+    "slug": "suzanne-vega",
+    "tag": "Сюзанна Вега",
+    "aliases": [],
+    "name": {
+      "uk": "Сюзанна Вега",
+      "en": "Suzanne Vega"
+    },
+    "role": {
+      "uk": "американська співачка й авторка пісень",
+      "en": "American singer-songwriter"
+    },
+    "summary": {
+      "uk": "Авторка пісні Tom's Diner, на якій налаштовували формат MP3.",
+      "en": "Wrote Tom's Diner, the song used to fine-tune the MP3 format."
     }
   },
   {
@@ -12583,6 +13144,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "trevor-horn",
+    "tag": "Тревор Горн",
+    "aliases": [],
+    "name": {
+      "uk": "Тревор Горн",
+      "en": "Trevor Horn"
+    },
+    "role": {
+      "uk": "британський музикант і продюсер",
+      "en": "British musician and record producer"
+    },
+    "summary": {
+      "uk": "Співавтор і виконавець Video Killed the Radio Star, кліпом на яку відкрився телеканал MTV.",
+      "en": "Co-wrote and sang Video Killed the Radio Star, the first video shown on MTV."
+    }
+  },
+  {
     "slug": "tristan-werkmeister",
     "tag": "Трістан Веркмайстер",
     "aliases": [],
@@ -13141,6 +13719,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Австралійський журналіст TMZ, який з 2026 року разом із Джейкобом Вассерманом веде вашингтонське бюро таблоїду.",
       "en": "Australian TMZ journalist who since 2026 has run the tabloid's Washington bureau with Jacob Wasserman."
+    }
+  },
+  {
+    "slug": "charlie-odonnell",
+    "tag": "Чарлі О'Доннелл",
+    "aliases": [],
+    "name": {
+      "uk": "Чарлі О'Доннелл",
+      "en": "Charlie O'Donnell"
+    },
+    "role": {
+      "uk": "американський радіо- й телеведучий (1932–2010)",
+      "en": "American radio and television announcer (1932–2010)"
+    },
+    "summary": {
+      "uk": "Прочитав випуск новин у пісні 7 O'Clock News/Silent Night (1966). Багаторічний голос телегри Wheel of Fortune.",
+      "en": "Read the news bulletin in 7 O'Clock News/Silent Night (1966). Longtime voice of the game show Wheel of Fortune."
     }
   },
   {

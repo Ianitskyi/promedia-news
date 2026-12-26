@@ -1,0 +1,56 @@
+{
+  "slug": "johann-strauss-ii",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "other",
+  "name": {
+    "uk": "Йоганн Штраус-син",
+    "en": "Johann Strauss II"
+  },
+  "sort": {
+    "uk": "Штраус-син Йоганн",
+    "en": "Strauss Johann II"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "австрійський композитор (1825–1899)",
+    "en": "Austrian composer (1825–1899)"
+  },
+  "summary": {
+    "uk": "Автор вальсу «Ранкові газети», який написав для балу віденського товариства журналістів «Конкордія».",
+    "en": "Composer of the waltz Morgenblätter (Morning Papers), written for the ball of the Vienna journalists' society Concordia."
+  },
+  "bio": {
+    "uk": "Йоганн Штраус-син (1825–1899) народився у Відні в родині композитора. 1844 року створив власний оркестр. Найвідоміший за вальсами, зокрема «На прекрасному блакитному Дунаї», й оперетою «Летюча миша».",
+    "en": "Johann Strauss II (1825–1899) was born in Vienna into a composer's family and formed his own orchestra in 1844. He is best known for waltzes such as The Blue Danube and the operetta Die Fledermaus."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1825–1899"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Johann Strauss II"
+    ],
+    "check": [
+      "Strauss"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.worldhistory.org/audioplayer/en/1-21888",
+    "quote": "Johann Strauss II"
+  },
+  "sources": [
+    {
+      "title": "World History Encyclopedia",
+      "url": "https://www.worldhistory.org/audioplayer/en/1-21888"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

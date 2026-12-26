@@ -1,0 +1,60 @@
+{
+  "slug": "charlie-odonnell",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Чарлі О'Доннелл",
+    "en": "Charlie O'Donnell"
+  },
+  "sort": {
+    "uk": "О'Доннелл Чарлі",
+    "en": "O'Donnell Charlie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський радіо- й телеведучий (1932–2010)",
+    "en": "American radio and television announcer (1932–2010)"
+  },
+  "summary": {
+    "uk": "Прочитав випуск новин у пісні 7 O'Clock News/Silent Night (1966). Багаторічний голос телегри Wheel of Fortune.",
+    "en": "Read the news bulletin in 7 O'Clock News/Silent Night (1966). Longtime voice of the game show Wheel of Fortune."
+  },
+  "bio": {
+    "uk": "Чарлі О'Доннелл (1932–2010) був радіодиджеєм і ведучим новин у Лос-Анджелесі, а на телебаченні починав у музичній програмі American Bandstand. 28 років був голосом телегри Wheel of Fortune, оголошував церемонії «Оскара» й «Еммі».",
+    "en": "Charlie O'Donnell (1932–2010) was a radio DJ and newscaster in Los Angeles and began his television career on American Bandstand. For 28 years he was the voice of Wheel of Fortune, and he also announced the Oscar and Emmy ceremonies."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1932–2010"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Charlie O'Donnell"
+    ],
+    "check": [
+      "O'Donnell"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.emmys.com/node/33023",
+    "quote": "Charlie O'Donnell"
+  },
+  "sources": [
+    {
+      "title": "Television Academy",
+      "url": "https://www.emmys.com/node/33023"
+    },
+    {
+      "title": "The A.V. Club",
+      "url": "https://www.avclub.com/r-i-p-wheel-of-fortune-announcer-charlie-odonnell-1798222317"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "geoff-downes",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Джефф Даунс",
+    "en": "Geoff Downes"
+  },
+  "sort": {
+    "uk": "Даунс Джефф",
+    "en": "Downes Geoff"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський клавішник і автор пісень",
+    "en": "British keyboardist and songwriter"
+  },
+  "summary": {
+    "uk": "Співавтор пісні Video Killed the Radio Star, кліпом на яку відкрився телеканал MTV.",
+    "en": "Co-wrote Video Killed the Radio Star, the first video shown on MTV."
+  },
+  "bio": {
+    "uk": "Джефф Даунс народився в Стокпорті (Англія), навчався в Музичному коледжі Лідса. Разом із Тревором Горном створив гурт The Buggles, грав у Yes і став одним із засновників гурту Asia.",
+    "en": "Geoff Downes was born in Stockport, England, and studied at Leeds College of Music. He formed the Buggles with Trevor Horn, played with Yes and co-founded Asia."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Geoff Downes"
+    ],
+    "check": [
+      "Downes"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.loudersound.com/bands-artists/interviews/geoff-downes-prog-interview",
+    "quote": "Geoff Downes"
+  },
+  "sources": [
+    {
+      "title": "Louder: інтерв'ю Джеффа Даунса",
+      "url": "https://www.loudersound.com/bands-artists/interviews/geoff-downes-prog-interview"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

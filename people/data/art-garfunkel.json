@@ -1,0 +1,51 @@
+{
+  "slug": "art-garfunkel",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Арт Ґарфанкел",
+    "en": "Art Garfunkel"
+  },
+  "sort": {
+    "uk": "Ґарфанкел Арт",
+    "en": "Garfunkel Art"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський співак",
+    "en": "American singer"
+  },
+  "summary": {
+    "uk": "Половина дуету Simon & Garfunkel, який 1966 року поєднав різдвяний гімн із випуском новин.",
+    "en": "Half of Simon & Garfunkel, the duo that set a Christmas carol against a news bulletin in 1966."
+  },
+  "bio": {
+    "uk": "Арт Ґарфанкел народився 1941 року в Нью-Йорку, вивчав історію мистецтва в Колумбійському університеті. З Полом Саймоном познайомився в шостому класі, коли обоє грали в шкільній виставі «Аліса в Країні Див». 1990 року дует прийняли до Зали слави рок-н-ролу.",
+    "en": "Art Garfunkel was born in New York in 1941 and studied art history at Columbia University. He met Paul Simon in the sixth grade, when both performed in a school production of Alice in Wonderland. The duo entered the Rock and Roll Hall of Fame in 1990."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Art Garfunkel"
+    ],
+    "check": [
+      "Garfunkel"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.biography.com/musicians/art-garfunkel",
+    "quote": "Art Garfunkel"
+  },
+  "sources": [
+    {
+      "title": "Biography.com",
+      "url": "https://www.biography.com/musicians/art-garfunkel"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

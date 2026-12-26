@@ -1,0 +1,56 @@
+{
+  "slug": "david-crosby",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Девід Кросбі",
+    "en": "David Crosby"
+  },
+  "sort": {
+    "uk": "Кросбі Девід",
+    "en": "Crosby David"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський музикант (1941–2023)",
+    "en": "American musician (1941–2023)"
+  },
+  "summary": {
+    "uk": "Показав Нілові Янгу номер журналу Life із фото розстрілу студентів, після чого Янг написав пісню Ohio.",
+    "en": "Showed Neil Young the issue of Life with photographs of the Kent State shootings, after which Young wrote Ohio."
+  },
+  "bio": {
+    "uk": "Девід Кросбі (1941–2023) народився в Лос-Анджелесі. Був серед засновників гуртів The Byrds і Crosby, Stills & Nash, до якого згодом приєднався Ніл Янг.",
+    "en": "David Crosby (1941–2023) was born in Los Angeles. He was a founding member of the Byrds and of Crosby, Stills & Nash, which Neil Young later joined."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1941–2023"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:David Crosby"
+    ],
+    "check": [
+      "Crosby"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.songhall.org/profile/David_Crosby",
+    "quote": "David Crosby"
+  },
+  "sources": [
+    {
+      "title": "Songwriters Hall of Fame",
+      "url": "https://www.songhall.org/profile/David_Crosby"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

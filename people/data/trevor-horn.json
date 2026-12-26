@@ -1,0 +1,51 @@
+{
+  "slug": "trevor-horn",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Тревор Горн",
+    "en": "Trevor Horn"
+  },
+  "sort": {
+    "uk": "Горн Тревор",
+    "en": "Horn Trevor"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський музикант і продюсер",
+    "en": "British musician and record producer"
+  },
+  "summary": {
+    "uk": "Співавтор і виконавець Video Killed the Radio Star, кліпом на яку відкрився телеканал MTV.",
+    "en": "Co-wrote and sang Video Killed the Radio Star, the first video shown on MTV."
+  },
+  "bio": {
+    "uk": "Тревор Горн — співак і басист, який разом із Джеффом Даунсом створив гурт The Buggles. 1 серпня 1981 року їхній кліп Video Killed the Radio Star став першим в ефірі MTV. Згодом Горн співав у гурті Yes і працював музичним продюсером.",
+    "en": "Trevor Horn is a singer and bassist who formed the Buggles with Geoff Downes. On 1 August 1981 their Video Killed the Radio Star became the first video played on MTV. Horn later sang with Yes and worked as a record producer."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Trevor Horn"
+    ],
+    "check": [
+      "Horn"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://music.apple.com/gb/artist/the-buggles/1534861",
+    "quote": "Trevor Horn"
+  },
+  "sources": [
+    {
+      "title": "Apple Music: The Buggles",
+      "url": "https://music.apple.com/gb/artist/the-buggles/1534861"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

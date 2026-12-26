@@ -1,0 +1,51 @@
+{
+  "slug": "eddie-murphy",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Едді Мерфі",
+    "en": "Eddie Murphy"
+  },
+  "sort": {
+    "uk": "Мерфі Едді",
+    "en": "Murphy Eddie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський актор і комік",
+    "en": "American actor and comedian"
+  },
+  "summary": {
+    "uk": "Зірка комедії «Помінялися місцями», яку щороку показують в Італії на Святвечір.",
+    "en": "Star of Trading Places, which Italian television shows every Christmas Eve."
+  },
+  "bio": {
+    "uk": "Едді Мерфі народився 1961 року в Брукліні (Нью-Йорк). У 19 років, 1980-го, прийшов у телешоу Saturday Night Live. Знявся у фільмах 48 Hours, Trading Places і Beverly Hills Cop, озвучив Віслюка в «Шреку». 2015 року отримав Премію Марка Твена за американський гумор.",
+    "en": "Eddie Murphy was born in Brooklyn, New York, in 1961. In 1980, at the age of 19, he joined Saturday Night Live. He starred in 48 Hours, Trading Places and Beverly Hills Cop and voiced Donkey in Shrek. In 2015 he received the Mark Twain Prize for American Humor."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Eddie Murphy"
+    ],
+    "check": [
+      "Murphy"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.kennedy-center.org/artists/m/mo-mz/eddie-murphy/",
+    "quote": "Eddie Murphy"
+  },
+  "sources": [
+    {
+      "title": "Kennedy Center",
+      "url": "https://www.kennedy-center.org/artists/m/mo-mz/eddie-murphy/"
+    },
+    {
+      "title": "Той самий фільм щороку. Що світ дивиться на Різдво",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-26"
+}

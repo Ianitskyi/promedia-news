@@ -1,0 +1,55 @@
+{
+  "slug": "don-henley",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Дон Генлі",
+    "en": "Don Henley"
+  },
+  "sort": {
+    "uk": "Генлі Дон",
+    "en": "Henley Don"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський музикант, учасник гурту Eagles",
+    "en": "American musician, member of the Eagles"
+  },
+  "summary": {
+    "uk": "Автор пісні про телебачення, яке наживається на смерті знаменитостей.",
+    "en": "Wrote a song about television that profits from celebrity deaths."
+  },
+  "bio": {
+    "uk": "Дон Генлі народився 1947 року в Гілмері (штат Техас). Барабанщик і вокаліст, один із засновників гурту Eagles, після 1980 року виступав сольно. Створив природоохоронний Інститут озера Каддо в Техасі та проєкт Walden Woods.",
+    "en": "Don Henley was born in Gilmer, Texas, in 1947. A drummer and singer, he co-founded the Eagles and launched a solo career after 1980. He also founded the Caddo Lake Institute in Texas and the Walden Woods Project."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Don Henley"
+    ],
+    "check": [
+      "Henley"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://walden.org/biographies/don-henley",
+    "quote": "Don Henley"
+  },
+  "sources": [
+    {
+      "title": "The Walden Woods Project",
+      "url": "https://walden.org/biographies/don-henley"
+    },
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/dictionaries-thesauruses-pictures-and-press-releases/henley-don"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "joe-meek",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Джо Мік",
+    "en": "Joe Meek"
+  },
+  "sort": {
+    "uk": "Мік Джо",
+    "en": "Meek Joe"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський музичний продюсер (1929–1967)",
+    "en": "British record producer (1929–1967)"
+  },
+  "summary": {
+    "uk": "Написав композицію Telstar, натхнений запуском першого супутника, що передав телесигнал через Атлантику.",
+    "en": "Wrote Telstar, inspired by the launch of the first satellite to relay television across the Atlantic."
+  },
+  "bio": {
+    "uk": "Джо Мік (1929–1967) народився в Ньюенті (графство Глостершир), під час військової служби працював із радарами. Записував музику у власній квартирі-студії на Голловей-роуд у Лондоні. Його Telstar у виконанні гурту The Tornados очолила чарти Британії та США.",
+    "en": "Joe Meek (1929–1967) was born in Newent, Gloucestershire, and worked with radar during his national service. He recorded music in his flat and studio on Holloway Road in London. His Telstar, performed by the Tornados, topped the charts in Britain and the US."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1929–1967"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Joe Meek"
+    ],
+    "check": [
+      "Meek"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.udiscovermusic.com/stories/genius-of-joe-meek",
+    "quote": "Joe Meek"
+  },
+  "sources": [
+    {
+      "title": "uDiscover Music",
+      "url": "https://www.udiscovermusic.com/stories/genius-of-joe-meek"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

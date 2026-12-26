@@ -1,0 +1,60 @@
+{
+  "slug": "lenny-bruce",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Ленні Брюс",
+    "en": "Lenny Bruce"
+  },
+  "sort": {
+    "uk": "Брюс Ленні",
+    "en": "Bruce Lenny"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський комік (1925–1966)",
+    "en": "American comedian (1925–1966)"
+  },
+  "summary": {
+    "uk": "Комік, чиї судові справи стали символом боротьби за свободу слова. Новина про його смерть звучить у пісні 7 O'Clock News/Silent Night.",
+    "en": "Comedian whose court cases became a symbol of the fight for free speech. News of his death is heard in 7 O'Clock News/Silent Night."
+  },
+  "bio": {
+    "uk": "Ленні Брюс (1925–1966) народився в Мінеолі (штат Нью-Йорк) як Леонард Альфред Шнайдер. Його виступи неодноразово визнавали непристойними, а 1964 року за це засудили в Нью-Йорку. 2003 року губернатор штату Джордж Патакі посмертно помилував коміка, назвавши це підтвердженням відданості свободі слова.",
+    "en": "Lenny Bruce (1925–1966) was born Leonard Alfred Schneider in Mineola, New York. He was repeatedly arrested over his acts and convicted of obscenity in New York in 1964. In 2003 Governor George Pataki granted him a posthumous pardon, citing the state's commitment to the First Amendment."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1925–1966"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Lenny Bruce"
+    ],
+    "check": [
+      "Bruce"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://firstamendment.mtsu.edu/article/1052/lenny-bruce",
+    "quote": "Lenny Bruce"
+  },
+  "sources": [
+    {
+      "title": "First Amendment Encyclopedia",
+      "url": "https://firstamendment.mtsu.edu/article/1052/lenny-bruce"
+    },
+    {
+      "title": "SAGE, Encyclopedia of the First Amendment",
+      "url": "https://sk.sagepub.com/ency/edvol/embed/encyclopedia-of-the-first-amendment/chpt/bruce-lenny"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

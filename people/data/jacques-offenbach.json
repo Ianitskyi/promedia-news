@@ -1,0 +1,56 @@
+{
+  "slug": "jacques-offenbach",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "other",
+  "name": {
+    "uk": "Жак Оффенбах",
+    "en": "Jacques Offenbach"
+  },
+  "sort": {
+    "uk": "Оффенбах Жак",
+    "en": "Offenbach Jacques"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "французький композитор німецького походження (1819–1880)",
+    "en": "German-born French composer (1819–1880)"
+  },
+  "summary": {
+    "uk": "Автор вальсу «Вечірні газети», який написав для балу віденського товариства журналістів «Конкордія».",
+    "en": "Composer of the waltz Abendblätter (Evening Papers), written for the ball of the Vienna journalists' society Concordia."
+  },
+  "bio": {
+    "uk": "Жак Оффенбах (1819–1880) народився в Кельні, а прославився в Парижі комічними оперетами, зокрема «Орфей у пеклі» і «Прекрасна Єлена». Його остання робота — опера «Казки Гофмана».",
+    "en": "Jacques Offenbach (1819–1880) was born in Cologne and became famous in Paris for comic operettas such as Orpheus in the Underworld and La belle Hélène. His last work was the opera The Tales of Hoffmann."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1819–1880"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Jacques Offenbach"
+    ],
+    "check": [
+      "Offenbach"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://member.worldhistory.org/Jacques_Offenbach/",
+    "quote": "Jacques Offenbach"
+  },
+  "sources": [
+    {
+      "title": "World History Encyclopedia",
+      "url": "https://member.worldhistory.org/Jacques_Offenbach/"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

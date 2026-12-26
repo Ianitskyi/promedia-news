@@ -1,0 +1,56 @@
+{
+  "slug": "john-lennon",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Джон Леннон",
+    "en": "John Lennon"
+  },
+  "sort": {
+    "uk": "Леннон Джон",
+    "en": "Lennon John"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський музикант, учасник The Beatles (1940–1980)",
+    "en": "British musician, member of the Beatles (1940–1980)"
+  },
+  "summary": {
+    "uk": "Написав A Day in the Life за замітками з газети Daily Mail.",
+    "en": "Wrote A Day in the Life from items he read in the Daily Mail."
+  },
+  "bio": {
+    "uk": "Джон Леннон (1940–1980) народився в Ліверпулі. 1957 року познайомився з Полом Маккартні, і разом вони стали одним із найуспішніших авторських дуетів в історії музики. Після розпаду The Beatles записував сольні альбоми. Убитий у Нью-Йорку 8 грудня 1980 року.",
+    "en": "John Lennon (1940–1980) was born in Liverpool. In 1957 he met Paul McCartney, and they became one of the most successful songwriting partnerships in music. After the Beatles he recorded solo albums. He was killed in New York on 8 December 1980."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1940–1980"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:John Lennon"
+    ],
+    "check": [
+      "Lennon"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.biography.com/musicians/john-lennon",
+    "quote": "John Lennon"
+  },
+  "sources": [
+    {
+      "title": "Biography.com",
+      "url": "https://www.biography.com/musicians/john-lennon"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

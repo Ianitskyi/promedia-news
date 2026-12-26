@@ -1,0 +1,56 @@
+{
+  "slug": "spencer-tracy",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Спенсер Трейсі",
+    "en": "Spencer Tracy"
+  },
+  "sort": {
+    "uk": "Трейсі Спенсер",
+    "en": "Tracy Spencer"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський актор (1900–1967)",
+    "en": "American actor (1900–1967)"
+  },
+  "summary": {
+    "uk": "Дворазовий лауреат «Оскара». У фільмі «Довідковий відділ» (1957) зіграв інженера, який встановлює комп'ютер на телебаченні.",
+    "en": "Two-time Academy Award winner who played the engineer installing a computer at a TV network in Desk Set (1957)."
+  },
+  "bio": {
+    "uk": "Спенсер Трейсі (1900–1967) народився в Мілвокі (штат Вісконсин), 1923 року закінчив Американську академію драматичного мистецтва. Отримав «Оскар» за найкращу чоловічу роль два роки поспіль: за Captains Courageous (1937) і Boys Town (1938).",
+    "en": "Spencer Tracy (1900–1967) was born in Milwaukee, Wisconsin, and graduated from the American Academy of Dramatic Arts in 1923. He won the Best Actor Oscar two years in a row, for Captains Courageous (1937) and Boys Town (1938)."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1900–1967"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Spencer Tracy"
+    ],
+    "check": [
+      "Tracy"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/spencer-tracy",
+    "quote": "Spencer Tracy"
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/film-and-television-biographies/spencer-tracy"
+    },
+    {
+      "title": "Шість теплих фільмів про журналістів на Різдво",
+      "url": "https://news.promedia.report/article/shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo"
+    }
+  ],
+  "updated": "2026-12-26"
+}

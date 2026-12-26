@@ -1,0 +1,55 @@
+{
+  "slug": "billie-holiday",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Біллі Голідей",
+    "en": "Billie Holiday"
+  },
+  "sort": {
+    "uk": "Голідей Біллі",
+    "en": "Holiday Billie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американська джазова співачка",
+    "en": "American jazz singer"
+  },
+  "summary": {
+    "uk": "1939 року записала Strange Fruit, пісню проти лінчувань, натхнену фотографією.",
+    "en": "In 1939 recorded Strange Fruit, an anti-lynching song inspired by a photograph."
+  },
+  "bio": {
+    "uk": "Біллі Голідей — американська джазова співачка. 1939 року вперше заспівала Strange Fruit у нью-йоркському клубі, побоюючись реакції публіки, розповідає журналіст Девід Марголік, автор книжки про цю пісню. NPR називає її однією з найважливіших пісень XX століття.",
+    "en": "Billie Holiday was an American jazz singer. In 1939 she first performed Strange Fruit at a New York club, fearing how the crowd would react, according to the journalist David Margolick, who wrote a book about the song. NPR calls it one of the most important songs of the 20th century."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Billie Holiday"
+    ],
+    "check": [
+      "Holiday"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.npr.org/2012/12/30/168292529/the-strange-story-of-the-man-behind-strange-fruit",
+    "quote": "Billie Holiday"
+  },
+  "sources": [
+    {
+      "title": "NPR",
+      "url": "https://www.npr.org/2012/12/30/168292529/the-strange-story-of-the-man-behind-strange-fruit"
+    },
+    {
+      "title": "Jewish News: Strange Fruit",
+      "url": "https://jewishnews.timesofisrael.com/the-jewish-composer-behind-billie-holidays-song-of-the-century/"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

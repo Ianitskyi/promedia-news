@@ -1,0 +1,51 @@
+{
+  "slug": "dan-aykroyd",
+  "group": "intl",
+  "country": "Канада",
+  "kind": "other",
+  "name": {
+    "uk": "Ден Екройд",
+    "en": "Dan Aykroyd"
+  },
+  "sort": {
+    "uk": "Екройд Ден",
+    "en": "Aykroyd Dan"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "канадський актор, комік і сценарист",
+    "en": "Canadian actor, comedian and screenwriter"
+  },
+  "summary": {
+    "uk": "Один із першого складу телешоу Saturday Night Live, партнер Едді Мерфі в комедії «Помінялися місцями».",
+    "en": "Member of the original cast of Saturday Night Live and Eddie Murphy's co-star in Trading Places."
+  },
+  "bio": {
+    "uk": "Ден Екройд народився 1952 року в Оттаві (Канада). Прославився в першому складі телешоу Saturday Night Live, де разом із Джоном Белуші створив дует The Blues Brothers.",
+    "en": "Dan Aykroyd was born in Ottawa, Canada, in 1952. He rose to fame in the original cast of Saturday Night Live, where he and John Belushi created the Blues Brothers."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Dan Aykroyd"
+    ],
+    "check": [
+      "Aykroyd"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://admin.tcm.com/tcmdb/person/7418|0/Dan-Aykroyd",
+    "quote": "Dan Aykroyd"
+  },
+  "sources": [
+    {
+      "title": "Turner Classic Movies",
+      "url": "https://admin.tcm.com/tcmdb/person/7418|0/Dan-Aykroyd"
+    },
+    {
+      "title": "Той самий фільм щороку. Що світ дивиться на Різдво",
+      "url": "https://news.promedia.report/article/toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal"
+    }
+  ],
+  "updated": "2026-12-26"
+}

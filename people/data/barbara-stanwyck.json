@@ -1,0 +1,56 @@
+{
+  "slug": "barbara-stanwyck",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Барбара Стенвік",
+    "en": "Barbara Stanwyck"
+  },
+  "sort": {
+    "uk": "Стенвік Барбара",
+    "en": "Stanwyck Barbara"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американська акторка (1907–1990)",
+    "en": "American actress (1907–1990)"
+  },
+  "summary": {
+    "uk": "Зіграла колумністку Елізабет Лейн у фільмі «Різдво в Коннектикуті» (1945).",
+    "en": "Played the columnist Elizabeth Lane in Christmas in Connecticut (1945)."
+  },
+  "bio": {
+    "uk": "Барбара Стенвік (1907–1990) народилася в Брукліні (Нью-Йорк) як Рубі Стівенс. Знялася більш ніж у 80 фільмах, зокрема Stella Dallas і Double Indemnity, отримала телевізійні премії «Еммі» та почесний «Оскар».",
+    "en": "Barbara Stanwyck (1907–1990) was born Ruby Stevens in Brooklyn, New York. She appeared in more than 80 films, including Stella Dallas and Double Indemnity, and received Emmy Awards and an honorary Academy Award."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1907–1990"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Barbara Stanwyck"
+    ],
+    "check": [
+      "Stanwyck"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.biography.com/actors/barbara-stanwyck",
+    "quote": "Barbara Stanwyck"
+  },
+  "sources": [
+    {
+      "title": "Biography.com",
+      "url": "https://www.biography.com/actors/barbara-stanwyck"
+    },
+    {
+      "title": "Шість теплих фільмів про журналістів на Різдво",
+      "url": "https://news.promedia.report/article/shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo"
+    }
+  ],
+  "updated": "2026-12-26"
+}

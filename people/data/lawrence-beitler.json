@@ -1,0 +1,60 @@
+{
+  "slug": "lawrence-beitler",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Лоуренс Бейтлер",
+    "en": "Lawrence Beitler"
+  },
+  "sort": {
+    "uk": "Бейтлер Лоуренс",
+    "en": "Beitler Lawrence"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський фотограф (1885–1960)",
+    "en": "American photographer (1885–1960)"
+  },
+  "summary": {
+    "uk": "Автор знімка лінчування в місті Маріон 1930 року, з якого почалася пісня Strange Fruit.",
+    "en": "Took the 1930 photograph of a lynching in Marion that led to the song Strange Fruit."
+  },
+  "bio": {
+    "uk": "Лоуренс Бейтлер (1885–1960) був місцевим фотографом у Маріоні (штат Індіана). 7 серпня 1930 року сфотографував натовп біля тіл двох убитих чорношкірих юнаків, Томаса Шиппа й Абрама Сміта. NPR називає цей знімок найвідомішим зображенням лінчування в Америці.",
+    "en": "Lawrence Beitler (1885–1960) was a local photographer in Marion, Indiana. On 7 August 1930 he photographed the crowd by the bodies of two murdered Black men, Thomas Shipp and Abram Smith. NPR calls the picture the most iconic image of lynching in America."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1885–1960"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Lawrence Beitler"
+    ],
+    "check": [
+      "Beitler"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://pic.nypl.org/constituents/268136",
+    "quote": "Lawrence Beitler"
+  },
+  "sources": [
+    {
+      "title": "New York Public Library, Photographers' Identities Catalog",
+      "url": "https://pic.nypl.org/constituents/268136"
+    },
+    {
+      "title": "NPR: Strange Fruit, Anniversary of a Lynching",
+      "url": "https://www.npr.org/2010/08/06/129025516/strange-fruit-anniversary-of-a-lynching"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

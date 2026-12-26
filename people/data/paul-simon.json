@@ -1,0 +1,51 @@
+{
+  "slug": "paul-simon",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Пол Саймон",
+    "en": "Paul Simon"
+  },
+  "sort": {
+    "uk": "Саймон Пол",
+    "en": "Simon Paul"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський музикант, автор пісень",
+    "en": "American singer-songwriter"
+  },
+  "summary": {
+    "uk": "Половина дуету Simon & Garfunkel, який 1966 року поєднав різдвяний гімн із випуском новин.",
+    "en": "Half of Simon & Garfunkel, the duo that set a Christmas carol against a news bulletin in 1966."
+  },
+  "bio": {
+    "uk": "Пол Саймон народився 1941 року в Ньюарку (штат Нью-Джерсі), виріс у Нью-Йорку. З Артом Ґарфанкелом познайомився ще в школі. Дует прийняли до Зали слави рок-н-ролу 1990 року, самого Саймона — 2001-го. Серед його сольних альбомів — Graceland (1986).",
+    "en": "Paul Simon was born in Newark, New Jersey, in 1941 and grew up in New York. He met Art Garfunkel at school. The duo entered the Rock and Roll Hall of Fame in 1990 and Simon himself in 2001. His solo albums include Graceland (1986)."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Paul Simon"
+    ],
+    "check": [
+      "Simon"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.kennedy-center.org/artists/s/sa-sn/paul-simon/",
+    "quote": "Paul Simon"
+  },
+  "sources": [
+    {
+      "title": "Kennedy Center",
+      "url": "https://www.kennedy-center.org/artists/s/sa-sn/paul-simon/"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 1",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-1"
+    }
+  ],
+  "updated": "2026-12-26"
+}

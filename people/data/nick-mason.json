@@ -1,0 +1,51 @@
+{
+  "slug": "nick-mason",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Нік Мейсон",
+    "en": "Nick Mason"
+  },
+  "sort": {
+    "uk": "Мейсон Нік",
+    "en": "Mason Nick"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський музикант, барабанщик Pink Floyd",
+    "en": "British musician, drummer of Pink Floyd"
+  },
+  "summary": {
+    "uk": "Співучасник запису пісні Hey Hey Rise Up на підтримку України.",
+    "en": "Played on Hey Hey Rise Up, a Pink Floyd song in support of Ukraine."
+  },
+  "bio": {
+    "uk": "Нік Мейсон — барабанщик і один із засновників Pink Floyd. З 2018 року виступає з програмою ранніх пісень гурту. 2022 року разом із Девідом Гілмором доклав власних грошей до пожертв від пісні Hey Hey Rise Up, щоб на допомогу Україні вийшло 500 тисяч фунтів.",
+    "en": "Nick Mason is the drummer and a founding member of Pink Floyd. Since 2018 he has toured with the band's early songs. In 2022 he and David Gilmour added their own money to the proceeds of Hey Hey Rise Up to bring the donation for Ukraine to 500,000 pounds."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Nick Mason"
+    ],
+    "check": [
+      "Mason"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.rollingstone.com/t/pink-floyd/",
+    "quote": "Nick Mason"
+  },
+  "sources": [
+    {
+      "title": "Rolling Stone: Pink Floyd",
+      "url": "https://www.rollingstone.com/t/pink-floyd/"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,60 @@
+{
+  "slug": "natalie-wood",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Наталі Вуд",
+    "en": "Natalie Wood"
+  },
+  "sort": {
+    "uk": "Вуд Наталі",
+    "en": "Wood Natalie"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американська акторка (1938–1981)",
+    "en": "American actress (1938–1981)"
+  },
+  "summary": {
+    "uk": "Те, як телебачення висвітлювало її смерть, обурило музиканта Дона Генлі.",
+    "en": "Television coverage of her death angered the musician Don Henley."
+  },
+  "bio": {
+    "uk": "Наталі Вуд (1938–1981) народилася в Сан-Франциско, у кіно знімалася з п'яти років. Зіграла дівчинку, яка вчиться вірити в Санта-Клауса, у фільмі The Miracle on 34th Street (1947), згодом — головні ролі в Rebel Without a Cause (1955) і West Side Story (1961).",
+    "en": "Natalie Wood (1938–1981) was born in San Francisco and appeared in films from the age of five. She played the girl who learns to believe in Santa Claus in The Miracle on 34th Street (1947) and later starred in Rebel Without a Cause (1955) and West Side Story (1961)."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1938–1981"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Natalie Wood"
+    ],
+    "check": [
+      "Wood"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.biography.com/actors/natalie-wood",
+    "quote": "Natalie Wood"
+  },
+  "sources": [
+    {
+      "title": "Biography.com",
+      "url": "https://www.biography.com/actors/natalie-wood"
+    },
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/wood-natalie"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

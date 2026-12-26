@@ -1,0 +1,55 @@
+{
+  "slug": "bruce-woolley",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Брюс Вуллі",
+    "en": "Bruce Woolley"
+  },
+  "sort": {
+    "uk": "Вуллі Брюс",
+    "en": "Woolley Bruce"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський музикант і автор пісень",
+    "en": "British musician and songwriter"
+  },
+  "summary": {
+    "uk": "Співавтор пісні Video Killed the Radio Star, кліпом на яку відкрився телеканал MTV.",
+    "en": "Co-wrote Video Killed the Radio Star, the first video shown on MTV."
+  },
+  "bio": {
+    "uk": "Брюс Вуллі написав Video Killed the Radio Star разом із Тревором Горном і Джеффом Даунсом. Вуллі й Горн запропонували початкові ідеї пісні, згадував Даунс в інтерв'ю виданню Songfacts.",
+    "en": "Bruce Woolley wrote Video Killed the Radio Star with Trevor Horn and Geoff Downes. Woolley and Horn came up with the initial ideas for the song, Downes recalled in an interview with Songfacts."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Bruce Woolley"
+    ],
+    "check": [
+      "Woolley"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.loudersound.com/features/the-outer-limits-how-prog-were-buggles",
+    "quote": "Bruce Woolley"
+  },
+  "sources": [
+    {
+      "title": "Louder: The Buggles",
+      "url": "https://www.loudersound.com/features/the-outer-limits-how-prog-were-buggles"
+    },
+    {
+      "title": "Songfacts: інтерв'ю Джеффа Даунса",
+      "url": "https://www.songfacts.com/blog/interviews/geoff-downes-yes-asia-buggles"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

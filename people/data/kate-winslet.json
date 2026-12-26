@@ -1,0 +1,51 @@
+{
+  "slug": "kate-winslet",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Кейт Вінслет",
+    "en": "Kate Winslet"
+  },
+  "sort": {
+    "uk": "Вінслет Кейт",
+    "en": "Winslet Kate"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британська акторка",
+    "en": "British actress"
+  },
+  "summary": {
+    "uk": "Лауреатка «Оскара». У фільмі «Відпустка за обміном» (2006) зіграла журналістку лондонської газети.",
+    "en": "Academy Award winner who played a London newspaper journalist in The Holiday (2006)."
+  },
+  "bio": {
+    "uk": "Кейт Вінслет народилася 1975 року в Редінгу (Англія) в акторській родині. Дебютувала в кіно у фільмі Heavenly Creatures, світову славу принесла роль у «Титаніку» (1997). Отримала «Оскар» за фільм The Reader.",
+    "en": "Kate Winslet was born in Reading, England, in 1975 to a family of actors. Her first film was Heavenly Creatures, and Titanic (1997) made her internationally famous. She won an Oscar for The Reader."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Kate Winslet"
+    ],
+    "check": [
+      "Winslet"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.biography.com/actors/kate-winslet",
+    "quote": "Kate Winslet"
+  },
+  "sources": [
+    {
+      "title": "Biography.com",
+      "url": "https://www.biography.com/actors/kate-winslet"
+    },
+    {
+      "title": "Шість теплих фільмів про журналістів на Різдво",
+      "url": "https://news.promedia.report/article/shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo"
+    }
+  ],
+  "updated": "2026-12-26"
+}

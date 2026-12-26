@@ -1,0 +1,60 @@
+{
+  "slug": "william-holden",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Вільям Голден",
+    "en": "William Holden"
+  },
+  "sort": {
+    "uk": "Голден Вільям",
+    "en": "Holden William"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський актор (1918–1981)",
+    "en": "American actor (1918–1981)"
+  },
+  "summary": {
+    "uk": "Лауреат «Оскара». Газетна новина про його смерть потрапила в пісню Tom's Diner.",
+    "en": "Academy Award winner. A newspaper report of his death found its way into Tom's Diner."
+  },
+  "bio": {
+    "uk": "Вільям Голден (1918–1981) народився в О'Феллоні (штат Іллінойс). Перша велика роль — у фільмі Golden Boy (1939), згодом знявся в Sunset Boulevard (1950). Отримав «Оскар» за найкращу чоловічу роль у фільмі Stalag 17 (1953).",
+    "en": "William Holden (1918–1981) was born in O'Fallon, Illinois. His first major role was in Golden Boy (1939), and he later starred in Sunset Boulevard (1950). He won the Best Actor Oscar for Stalag 17 (1953)."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1918–1981"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:William Holden"
+    ],
+    "check": [
+      "Holden"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.tcm.com/articles/31584/william-holden-profile",
+    "quote": "William Holden"
+  },
+  "sources": [
+    {
+      "title": "Turner Classic Movies",
+      "url": "https://www.tcm.com/articles/31584/william-holden-profile"
+    },
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/movies/dictionaries-thesauruses-pictures-and-press-releases/holden-william"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

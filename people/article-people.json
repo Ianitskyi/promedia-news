@@ -902,7 +902,9 @@
     "uliana-lozan"
   ],
   "toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal": [
-    "raymond-briggs"
+    "raymond-briggs",
+    "eddie-murphy",
+    "dan-aykroyd"
   ],
   "rosiiska-ataka-poshkodyla-tsentralnyi-ofis-suspilnoho-v-kyievi": [
     "dmytro-kozlov"
@@ -1024,7 +1026,13 @@
     "anne-engdal-stig-christensen"
   ],
   "shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo": [
-    "gladys-taber"
+    "gladys-taber",
+    "barbara-stanwyck",
+    "katharine-hepburn",
+    "spencer-tracy",
+    "bill-forsyth",
+    "bill-murray",
+    "kate-winslet"
   ],
   "ukrainski-redaktsii-pokazhut-u-tallinni-mapu-stiikosti-media": [
     "anastasiia-rudenko"
@@ -1460,5 +1468,36 @@
     "yaroslav-yurchyshyn",
     "yevheniia-kravchuk",
     "vasyl-krat"
+  ],
+  "pisni-shcho-narodylysia-z-novyn-chastyna-1": [
+    "lenny-bruce",
+    "paul-simon",
+    "art-garfunkel",
+    "charlie-odonnell",
+    "jacques-offenbach",
+    "johann-strauss-ii",
+    "lawrence-beitler",
+    "abel-meeropol",
+    "billie-holiday",
+    "joe-meek",
+    "john-lennon"
+  ],
+  "pisni-shcho-narodylysia-z-novyn-chastyna-2": [
+    "david-crosby",
+    "neil-young",
+    "david-bianculli",
+    "bob-geldof",
+    "trevor-horn",
+    "geoff-downes",
+    "bruce-woolley",
+    "don-henley",
+    "john-belushi",
+    "natalie-wood",
+    "suzanne-vega",
+    "william-holden",
+    "karlheinz-brandenburg",
+    "andrii-khlyvniuk",
+    "david-gilmour",
+    "nick-mason"
   ]
 }

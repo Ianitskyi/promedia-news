@@ -1,0 +1,51 @@
+{
+  "slug": "bill-forsyth",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Білл Форсайт",
+    "en": "Bill Forsyth"
+  },
+  "sort": {
+    "uk": "Форсайт Білл",
+    "en": "Forsyth Bill"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "шотландський режисер і сценарист",
+    "en": "Scottish film director and screenwriter"
+  },
+  "summary": {
+    "uk": "Автор комедії «Радість і втіха» (1984) про радіоведучого з Глазго.",
+    "en": "Wrote and directed Comfort and Joy (1984), a comedy about a Glasgow radio host."
+  },
+  "bio": {
+    "uk": "Білл Форсайт народився 1946 року в Глазго. Зняв фільми Gregory's Girl (1981), Local Hero (1983) і Comfort and Joy (1984). Ці стрічки показали тогочасну Шотландію без звичних стереотипів, пише журнал Senses of Cinema.",
+    "en": "Bill Forsyth was born in Glasgow in 1946. He made Gregory's Girl (1981), Local Hero (1983) and Comfort and Joy (1984). His early films challenged traditional representations of Scotland, according to Senses of Cinema."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Bill Forsyth"
+    ],
+    "check": [
+      "Forsyth"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.sensesofcinema.com/2004/great-directors/forsyth/",
+    "quote": "Bill Forsyth"
+  },
+  "sources": [
+    {
+      "title": "Senses of Cinema: Bill Forsyth",
+      "url": "https://www.sensesofcinema.com/2004/great-directors/forsyth/"
+    },
+    {
+      "title": "Шість теплих фільмів про журналістів на Різдво",
+      "url": "https://news.promedia.report/article/shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo"
+    }
+  ],
+  "updated": "2026-12-26"
+}

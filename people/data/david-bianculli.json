@@ -1,0 +1,51 @@
+{
+  "slug": "david-bianculli",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Девід Б'янкуллі",
+    "en": "David Bianculli"
+  },
+  "sort": {
+    "uk": "Б'янкуллі Девід",
+    "en": "Bianculli David"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський телекритик, професор Роуенського університету",
+    "en": "American TV critic, professor at Rowan University"
+  },
+  "summary": {
+    "uk": "Телекритик програми Fresh Air на NPR. Назвав пісню Ohio «найшвидшою і найкращою реакцією» на розстріл у Кенті.",
+    "en": "TV critic of NPR's Fresh Air who called Ohio the quickest and best reaction to the Kent State shootings."
+  },
+  "bio": {
+    "uk": "Девід Б'янкуллі пише про телебачення з 1975 року. Працював у The Philadelphia Inquirer, New York Post і New York Daily News, а з 1987 року він телекритик програми Fresh Air на NPR. Викладає історію телебачення в Роуенському університеті (штат Нью-Джерсі), автор кількох книжок про телебачення.",
+    "en": "David Bianculli has written about television since 1975. He worked for The Philadelphia Inquirer, the New York Post and the New York Daily News and has been the TV critic of NPR's Fresh Air since 1987. He is a professor of television studies at Rowan University in New Jersey and the author of several books on television."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:David Bianculli"
+    ],
+    "check": [
+      "Bianculli"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://today.rowan.edu/news/2024/09/meet-david-bianculli.html",
+    "quote": "David Bianculli"
+  },
+  "sources": [
+    {
+      "title": "Rowan University",
+      "url": "https://today.rowan.edu/news/2024/09/meet-david-bianculli.html"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

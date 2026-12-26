@@ -1,0 +1,51 @@
+{
+  "slug": "andrii-khlyvniuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Андрій Хливнюк",
+    "en": "Andriy Khlyvnyuk"
+  },
+  "sort": {
+    "uk": "Хливнюк Андрій",
+    "en": "Khlyvnyuk Andriy"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "український музикант, соліст гурту «Бумбокс», військовий",
+    "en": "Ukrainian musician, frontman of BoomBox, serviceman"
+  },
+  "summary": {
+    "uk": "Його спів «Ой у лузі червона калина» на Софійській площі став основою пісні Pink Floyd Hey Hey Rise Up.",
+    "en": "His singing of Oi u luzi chervona kalyna on Sofiiska Square in Kyiv became the basis of Pink Floyd's Hey Hey Rise Up."
+  },
+  "bio": {
+    "uk": "Андрій Хливнюк народився 1979 року в Черкасах, закінчив Черкаський національний університет імені Богдана Хмельницького за фахом перекладача. Соліст і автор текстів гурту «Бумбокс». На початку повномасштабного вторгнення Росії перервав гастролі у США і пішов захищати Україну.",
+    "en": "Andriy Khlyvnyuk was born in Cherkasy in 1979 and trained as a translator at Bohdan Khmelnytsky National University of Cherkasy. He is the singer and lyricist of the Ukrainian band BoomBox. At the start of Russia's full-scale invasion he broke off a US tour to defend Ukraine."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Andriy Khlyvnyuk"
+    ],
+    "check": [
+      "Khlyvnyuk"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.fair.org.ua/?p=33827",
+    "quote": "Соліст Бумбокс Андрій Хливнюк: хто він і чим живе сьогодні"
+  },
+  "sources": [
+    {
+      "title": "Бульвар Гордона",
+      "url": "https://gordonua.com/ukr/bulvar/news/shcho-tse-za-sluzhba-taka-shcho-vipuskajut-khlivnjuk-vidpoviv-na-zakidi-shcho-buduchi-vijskovosluzhbovtsem-vijizhdzhaje-za-kordon-iz-kontsertami-1688163.html"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

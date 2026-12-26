@@ -1,0 +1,55 @@
+{
+  "slug": "suzanne-vega",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Сюзанна Вега",
+    "en": "Suzanne Vega"
+  },
+  "sort": {
+    "uk": "Вега Сюзанна",
+    "en": "Vega Suzanne"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американська співачка й авторка пісень",
+    "en": "American singer-songwriter"
+  },
+  "summary": {
+    "uk": "Авторка пісні Tom's Diner, на якій налаштовували формат MP3.",
+    "en": "Wrote Tom's Diner, the song used to fine-tune the MP3 format."
+  },
+  "bio": {
+    "uk": "Сюзанна Вега народилася 1959 року, виросла в Нью-Йорку, 1982 року закінчила Барнард-коледж. Із шістнадцяти років виступала в кав'ярнях Гринвіч-Вілледжу. Альбом Solitude Standing (1987) з піснями Luka і Tom's Diner увійшов до чартів США та Британії.",
+    "en": "Suzanne Vega was born in 1959, grew up in New York and graduated from Barnard College in 1982. She began performing in Greenwich Village coffeehouses at 16. Her album Solitude Standing (1987), with Luka and Tom's Diner, charted in the US and Britain."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Suzanne Vega"
+    ],
+    "check": [
+      "Vega"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/suzanne-vega",
+    "quote": "Suzanne Vega"
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/people/literature-and-arts/music-popular-and-jazz-biographies/suzanne-vega"
+    },
+    {
+      "title": "Encyclopedia.com: Women in World History",
+      "url": "https://www.encyclopedia.com/women/dictionaries-thesauruses-pictures-and-press-releases/vega-suzanne-1959"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "john-belushi",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Джон Белуші",
+    "en": "John Belushi"
+  },
+  "sort": {
+    "uk": "Белуші Джон",
+    "en": "Belushi John"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "американський актор і комік (1949–1982)",
+    "en": "American actor and comedian (1949–1982)"
+  },
+  "summary": {
+    "uk": "Один із перших акторів Saturday Night Live. Те, як телебачення висвітлювало його смерть, обурило музиканта Дона Генлі.",
+    "en": "One of the first cast members of Saturday Night Live. Television coverage of his death angered the musician Don Henley."
+  },
+  "bio": {
+    "uk": "Джон Белуші (1949–1982) народився в штаті Іллінойс у родині іммігрантів з Албанії. Був серед перших акторів телешоу Saturday Night Live. Разом із Деном Екройдом створив дует The Blues Brothers, про який 1980 року зняли однойменний фільм.",
+    "en": "John Belushi (1949–1982) was born in Illinois to Albanian immigrants. He was one of the first performers on Saturday Night Live. He and Dan Aykroyd created the Blues Brothers, the subject of a 1980 film of the same name."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1949–1982"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:John Belushi"
+    ],
+    "check": [
+      "Belushi"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.biography.com/actors/john-belushi",
+    "quote": "John Belushi"
+  },
+  "sources": [
+    {
+      "title": "Biography.com",
+      "url": "https://www.biography.com/actors/john-belushi"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "david-gilmour",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "other",
+  "name": {
+    "uk": "Девід Гілмор",
+    "en": "David Gilmour"
+  },
+  "sort": {
+    "uk": "Гілмор Девід",
+    "en": "Gilmour David"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "британський музикант, гітарист Pink Floyd",
+    "en": "British musician, guitarist of Pink Floyd"
+  },
+  "summary": {
+    "uk": "Ініціатор пісні Hey Hey Rise Up на підтримку України.",
+    "en": "Initiated Hey Hey Rise Up, a Pink Floyd song in support of Ukraine."
+  },
+  "bio": {
+    "uk": "Девід Гілмор народився 1946 року в Кембриджі. Наприкінці 1967 року приєднався до Pink Floyd. У квітні 2022 року разом із Ніком Мейсоном випустив пісню Hey Hey Rise Up із голосом Андрія Хливнюка. Виручені кошти передали на гуманітарну допомогу Україні.",
+    "en": "David Gilmour was born in Cambridge in 1946 and joined Pink Floyd at the end of 1967. In April 2022 he and Nick Mason released Hey Hey Rise Up with the voice of Andriy Khlyvnyuk. The proceeds went to humanitarian relief in Ukraine."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:David Gilmour"
+    ],
+    "check": [
+      "Gilmour"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://www.encyclopedia.com/arts/culture-magazines/gilmour-david",
+    "quote": "Gilmour, David"
+  },
+  "sources": [
+    {
+      "title": "Encyclopedia.com",
+      "url": "https://www.encyclopedia.com/arts/culture-magazines/gilmour-david"
+    },
+    {
+      "title": "Пісні, що народилися з новин. Частина 2",
+      "url": "https://news.promedia.report/article/pisni-shcho-narodylysia-z-novyn-chastyna-2"
+    }
+  ],
+  "updated": "2026-12-26"
+}
