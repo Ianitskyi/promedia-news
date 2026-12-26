@@ -1,0 +1,54 @@
+{
+ "slug": "patrick-winczewski",
+ "group": "intl",
+ "country": "Німеччина",
+ "kind": "other",
+ "name": {
+  "uk": "Патрік Вінчевскі",
+  "en": "Patrick Winczewski"
+ },
+ "sort": {
+  "uk": "Вінчевскі Патрік",
+  "en": "Winczewski Patrick"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "німецький актор дубляжу",
+  "en": "German voice actor"
+ },
+ "summary": {
+  "uk": "Патрік Вінчевскі — німецький актор дубляжу, голос Г'ю Гранта і Тома Круза.",
+  "en": "Patrick Winczewski is a German voice actor who dubs Hugh Grant and Tom Cruise."
+ },
+ "bio": {
+  "uk": "Патрік Вінчевскі — німецький актор дубляжу, голос Г'ю Гранта і Тома Круза. 2026 року виступив проти контракту Netflix з умовою про навчання ШІ на голосах акторів. Вважає дубляж мистецтвом, яке передає не лише слова, а й культурні відсилання та жарти.",
+  "en": "Patrick Winczewski is a German voice actor who dubs Hugh Grant and Tom Cruise. In 2026 he opposed a Netflix contract that allows AI to be trained on actors' voices. He sees dubbing as an art that carries over cultural references and jokes as well as words."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Німеччина"
+  ],
+  [
+   "Сфера",
+   "дубляж"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Вінчевскі"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+  "quote": "says Patrick Winczewski, the German voice actor for Hugh Grant and Tom Cruise"
+ },
+ "sources": [
+  {
+   "title": "BBC: German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo"
+  }
+ ],
+ "updated": "2026-12-26"
+}

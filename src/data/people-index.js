@@ -6720,6 +6720,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "claudia-urbschat-mingues",
+    "tag": "Клаудія Урбшат-Мінгес",
+    "aliases": [],
+    "name": {
+      "uk": "Клаудія Урбшат-Мінгес",
+      "en": "Claudia Urbschat-Mingues"
+    },
+    "role": {
+      "uk": "німецька акторка дубляжу",
+      "en": "German voice actor"
+    },
+    "summary": {
+      "uk": "Клаудія Урбшат-Мінгес — німецька акторка дубляжу, голос Анджеліни Джолі та Рейчел Вайс.",
+      "en": "Claudia Urbschat-Mingues is a German voice actor who dubs Angelina Jolie and Rachel Weisz."
+    }
+  },
+  {
     "slug": "clement-clarke-moore",
     "tag": "Клемент Кларк Мур",
     "aliases": [],
@@ -8242,6 +8259,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Молодого колумбійського журналіста вбили в травні 2026 року, коли він висвітлював бої в Антіокії.",
       "en": "Young Colombian journalist killed in May 2026 while covering clashes in Antioquia."
+    }
+  },
+  {
+    "slug": "matti-klemm",
+    "tag": "Матті Клемм",
+    "aliases": [],
+    "name": {
+      "uk": "Матті Клемм",
+      "en": "Matti Klemm"
+    },
+    "role": {
+      "uk": "німецький актор дубляжу",
+      "en": "German voice actor"
+    },
+    "summary": {
+      "uk": "Матті Клемм — німецький актор дубляжу, голос Джейсона Момоа і Магершали Алі.",
+      "en": "Matti Klemm is a German voice actor who dubs Jason Momoa and Mahershala Ali."
     }
   },
   {
@@ -10574,6 +10608,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Білоруський журналіст, який жив і працював в Україні; загинув від вибуху автомобіля в центрі Києва 20 липня 2016 року.",
       "en": "Belarusian journalist who lived and worked in Ukraine; killed by a car bomb in central Kyiv on 20 July 2016."
+    }
+  },
+  {
+    "slug": "patrick-winczewski",
+    "tag": "Патрік Вінчевскі",
+    "aliases": [],
+    "name": {
+      "uk": "Патрік Вінчевскі",
+      "en": "Patrick Winczewski"
+    },
+    "role": {
+      "uk": "німецький актор дубляжу",
+      "en": "German voice actor"
+    },
+    "summary": {
+      "uk": "Патрік Вінчевскі — німецький актор дубляжу, голос Г'ю Гранта і Тома Круза.",
+      "en": "Patrick Winczewski is a German voice actor who dubs Hugh Grant and Tom Cruise."
     }
   },
   {

@@ -1,0 +1,62 @@
+{
+ "slug": "matti-klemm",
+ "group": "intl",
+ "country": "Німеччина",
+ "kind": "other",
+ "name": {
+  "uk": "Матті Клемм",
+  "en": "Matti Klemm"
+ },
+ "sort": {
+  "uk": "Клемм Матті",
+  "en": "Klemm Matti"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "німецький актор дубляжу",
+  "en": "German voice actor"
+ },
+ "summary": {
+  "uk": "Матті Клемм — німецький актор дубляжу, голос Джейсона Момоа і Магершали Алі.",
+  "en": "Matti Klemm is a German voice actor who dubs Jason Momoa and Mahershala Ali."
+ },
+ "bio": {
+  "uk": "Матті Клемм — німецький актор дубляжу, голос Джейсона Момоа і Магершали Алі. Входить до об'єднання німецьких дикторів та акторів дубляжу VDS. У листопаді 2026 року оголосив, що подасть позов проти Netflix: за його словами, компанія навчала ШІ на його голосі без згоди.",
+  "en": "Matti Klemm is a German voice actor who dubs Jason Momoa and Mahershala Ali. He is a member of VDS, the association of German voice actors. In November 2026 he announced a lawsuit against Netflix, saying the company had trained AI on his voice without his consent."
+ },
+ "facts": [
+  [
+   "Країна",
+   "Німеччина"
+  ],
+  [
+   "Сфера",
+   "дубляж"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Клемм"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://www.sprecherverband.de/aktuelles/",
+  "quote": "Matti Klemm, VDS-Mitglied und bekannter Synchronsprecher (u.a. Jason Momoa und Mahersala Ali), wird Klage gegen Netflix einreichen."
+ },
+ "sources": [
+  {
+   "title": "VDS: Klage gegen Netflix",
+   "url": "https://www.sprecherverband.de/aktuelles/vds-mitglied-wird-bei-klage-gegen-netflix-von-der-gesellschaft-fuer-freiheitsrechte-unterstuetzt/"
+  },
+  {
+   "title": "GFF: Recht an der eigenen Stimme",
+   "url": "https://freiheitsrechte.org/themen/freiheit-im-digitalen-zeitalter/recht-an-der-eigenen-stimme"
+  },
+  {
+   "title": "BBC: German voice actors who fear being dubbed out of existence by AI",
+   "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo"
+  }
+ ],
+ "updated": "2026-12-26"
+}
