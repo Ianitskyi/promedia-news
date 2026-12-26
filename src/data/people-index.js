@@ -6720,23 +6720,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "claudia-urbschat-mingues",
-    "tag": "Клаудія Урбшат-Мінгес",
-    "aliases": [],
-    "name": {
-      "uk": "Клаудія Урбшат-Мінгес",
-      "en": "Claudia Urbschat-Mingues"
-    },
-    "role": {
-      "uk": "німецька акторка дубляжу",
-      "en": "German voice actor"
-    },
-    "summary": {
-      "uk": "Клаудія Урбшат-Мінгес — німецька акторка дубляжу, голос Анджеліни Джолі та Рейчел Вайс.",
-      "en": "Claudia Urbschat-Mingues is a German voice actor who dubs Angelina Jolie and Rachel Weisz."
-    }
-  },
-  {
     "slug": "clement-clarke-moore",
     "tag": "Клемент Кларк Мур",
     "aliases": [],
