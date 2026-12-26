@@ -1,0 +1,72 @@
+{
+  "slug": "zaboronenyi-sait-rt-vidkryvaietsia-v-usikh-krainakh-yevrosoiuzu",
+  "title": "Заборонений сайт RT відкривається в усіх країнах Євросоюзу",
+  "excerpt": "Дослідники знайшли 53 домени російського телеканалу. Більшості німецькомовних адрес немає в переліку, на який орієнтуються провайдери в Німеччині.",
+  "tags": [
+    "Новини",
+    "RT",
+    "пропаганда",
+    "Росія",
+    "ЄС",
+    "санкції",
+    "Google",
+    "Сабі Солтані"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "url": "/img/news/2026-12-27-rt-logo-cover.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Russia-today-logo.svg",
+    "licence": "суспільне надбання (простий логотип, Вікісховище); логотип розміщено посередині на білому тлі, 1600×900",
+    "alt": "Логотип телеканалу RT: чорні літери на зеленому квадраті",
+    "altEn": "RT logo: black letters on a green square",
+    "altCrh": "RT logotipi: yeşil kvadratta qara arifler",
+    "caption": {
+      "uk": "Логотип RT. Зображення: [Вікісховище](https://commons.wikimedia.org/wiki/File:Russia-today-logo.svg), суспільне надбання.",
+      "en": "RT logo. Image: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Russia-today-logo.svg), public domain.",
+      "crh": "RT logotipi. Resim: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Russia-today-logo.svg), cemaat mülki."
+    }
+  },
+  "preparedAt": "2026-12-27",
+  "bodyMd": "Новий англомовний сайт російського державного пропагандистського телеканалу RT відкривається в усіх 27 країнах Євросоюзу, хоча [мовлення RT там заборонили](https://euneighbourseast.eu/news/latest-news/eu-imposes-sanctions-on-state-owned-outlets-rt-russia-today-and-sputniks-broadcasting-in-the-eu/) ще в березні 2022 року через агресію Росії проти України.\n\nПро це 26 грудня [написав у соцмережі X](https://x.com/Sabi_SLTI/status/2136790094224699731) [**Сабі Солтані**](https://people.promedia.report/sabi-soltani), співзасновник іспанської компанії Golden Owl, яка збирає й аналізує відкриті дані. Його команда перевірила доступ із 75 точок в усіх країнах ЄС. Сайт завантажився в 71 випадку, у кожній країні — щонайменше раз.\n\nНову адресу RT зареєстрував 2 жовтня, а за десять днів оголосив про переїзд. Відвідувачів старого сайту туди перенаправляють автоматично. ==За запитом RT news, тобто за назвою каналу, новий сайт стоїть першим у Google у 26 країнах ЄС==, стверджує дослідник. Виняток — Ірландія, де його випереджає суспільний мовник RTÉ. Частину попередніх адрес RT пошук у Європі вже не показує: Google прибрав їх після юридичних запитів.\n\nЗагалом команда нарахувала 53 домени RT шістьма мовами. Деякі назви не видають власника: адреса одного німецькомовного сайту містить прізвище засновника WikiLeaks Джуліана Ассанжа. 47 доменів ведуть до мережі, зареєстрованої на «ТВ-Новости» — московську організацію, якій належить RT.\n\nЗа даними Golden Owl, із кінця жовтня до середини листопада на іншомовні сайти RT повернувся сервіс Google Analytics, який рахує відвідувачів. На російськомовному сайті його немає.\n\nПро прогалини в блокуванні писали й раніше. У лютому 2026 року німецька редакція Correctiv [знайшла понад 20 дзеркал німецькомовного RT](https://correctiv.org/faktencheck/hintergrund/2026/02/16/eu-sanktionen-inhalte-von-rt-de-erreichen-immer-noch-millionen-aufrufe/), які вільно відкривалися в Німеччині. За її даними, великі провайдери там здебільшого орієнтуються на перелік доменів від Федерального мережевого агентства. Останній датовано лютим 2025 року, і 26 із 35 німецькомовних доменів RT, які знайшла Golden Owl, у ньому немає. Решту дев'ять зареєстровано ще 2022 року, а з новіших німецькомовних доменів, які знайшла компанія, у переліку немає жодного.\n\n![Інфографіка: 53 домени RT за мовами — 35 німецькою, 8 іспанською, 6 англійською, 2 французькою, по одному арабською й сербською; 26 німецькомовних немає в переліку](/img/news/rt-domeny-movy-uk.png)\n*Інфографіка: ProMedia за даними Golden Owl.*\n\nСаме агентство [пояснює](https://bundesnetzagentur.de/DE/Fachthemen/Digitales/Schutz/Netzneutralitaet/DNSsperren/start.html), що перелік не є наказом: блокувати такі сайти провайдерів зобов'язує сам санкційний регламент ЄС. За виконання санкцій агентство, за його словами, не відповідає.\n\n---\n\n*За матеріалами Сабі Солтані (Golden Owl), Correctiv, Федерального мережевого агентства Німеччини.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«75 точок», «71 випадку», «53 домени RT шістьма мовами», «26 із 35 німецькомовних доменів» — https://x.com/Sabi_SLTI/status/2136790094224699731; «понад 20 дзеркал» — https://correctiv.org/faktencheck/hintergrund/2026/02/16/eu-sanktionen-inhalte-von-rt-de-erreichen-immer-noch-millionen-aufrufe/; «За виконання санкцій агентство, за його словами, не відповідає» — https://bundesnetzagentur.de/DE/Fachthemen/Digitales/Schutz/Netzneutralitaet/DNSsperren/start.html"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«тобто за назвою каналу» — уточнено, про який запит ідеться; «стверджує дослідник» — дані Golden Owl незалежно не перевірено: https://x.com/Sabi_SLTI/status/2136790094224699731"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«написав у соцмережі X» — допис автора й три інфографіки прочитано зі скриншотів редактора: https://x.com/Sabi_SLTI/status/2136790094224699731"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«через агресію Росії проти України» — причина заборони: https://euneighbourseast.eu/news/latest-news/eu-imposes-sanctions-on-state-owned-outlets-rt-russia-today-and-sputniks-broadcasting-in-the-eu/; «московську організацію, якій належить RT» — пояснено, хто власник"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Сабі Солтані» — Sabi Soltani у профілі автора https://x.com/Sabi_SLTI/status/2136790094224699731; «співзасновник» — посаду підтверджено під час першого фактчеку на сайті Vestbee"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«знайшла понад 20 дзеркал німецькомовного RT» — переказано своїми словами: https://correctiv.org/faktencheck/hintergrund/2026/02/16/eu-sanktionen-inhalte-von-rt-de-erreichen-immer-noch-millionen-aufrufe/"
+    }
+  ],
+  "titleEn": "RT's banned website can be opened in every EU country",
+  "excerptEn": "Researchers found 53 domains belonging to the Russian channel. Most of its German-language addresses are missing from the list that providers in Germany go by.",
+  "bodyMdEn": "The new English-language website of RT, Russia's state propaganda channel, can be opened in all 27 EU countries, even though [RT broadcasting was banned there](https://euneighbourseast.eu/news/latest-news/eu-imposes-sanctions-on-state-owned-outlets-rt-russia-today-and-sputniks-broadcasting-in-the-eu/) back in March 2022 over Russia's aggression against Ukraine.\n\n[**Sabi Soltani**](https://people.promedia.report/en/sabi-soltani), co-founder of the Spanish company Golden Owl, which collects and analyses open-source data, [wrote about this on X](https://x.com/Sabi_SLTI/status/2136790094224699731) on 26 December. His team tested access from 75 locations across all EU countries. The site loaded in 71 cases, at least once in every country.\n\nRT registered the new address on 2 October and announced the move ten days later. Visitors to the old site are redirected automatically. ==For the query RT news, that is, the channel's own name, the new site ranks first on Google in 26 EU countries==, the researcher says. The exception is Ireland, where the public broadcaster RTÉ is ahead of it. Some of RT's earlier addresses no longer appear in searches in Europe: Google removed them following legal requests.\n\nIn total, the team counted 53 RT domains in six languages. Some names give no hint of the owner: the address of one German-language site contains the surname of WikiLeaks founder Julian Assange. Forty-seven domains lead to a network registered to TV-Novosti, the Moscow organisation that owns RT.\n\nAccording to Golden Owl, Google Analytics, a service that counts visitors, returned to RT's foreign-language sites between late October and mid-November. It is absent from the Russian-language site.\n\nGaps in the blocking have been reported before. In February 2026, the German newsroom Correctiv [found more than 20 mirrors of the German-language RT](https://correctiv.org/faktencheck/hintergrund/2026/02/16/eu-sanktionen-inhalte-von-rt-de-erreichen-immer-noch-millionen-aufrufe/) that opened freely in Germany. It says the big providers there mostly go by a list of domains from the Federal Network Agency. The latest one is dated February 2025, and 26 of the 35 German-language RT domains found by Golden Owl are not on it. The other nine were registered back in 2022, and none of the newer German-language domains the company found is on the list.\n\n![Infographic: 53 RT domains by language: 35 German, 8 Spanish, 6 English, 2 French, 1 Arabic and 1 Serbian; 26 German-language domains are not on the list](/img/news/rt-domeny-movy-en.png)\n*Infographic: ProMedia, based on Golden Owl data.*\n\nThe agency itself [explains](https://bundesnetzagentur.de/DE/Fachthemen/Digitales/Schutz/Netzneutralitaet/DNSsperren/start.html) that the list is not an order: it is the EU sanctions regulation that obliges providers to block such sites. The agency says it is not responsible for enforcing the sanctions.\n\n---\n\n*Based on material from Sabi Soltani (Golden Owl), Correctiv and Germany's Federal Network Agency.*\n\n*This text was generated automatically to a brief by the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "RT-niñ yasaqlanğan saytı Avropa Birliginiñ bütün memleketlerinde açıla",
+  "excerptCrh": "Tedqiqatçılar Rusiye telekanalınıñ 53 domenini taptı. Almanca adreslerniñ çoqusı Almaniyadaki provayderler esas alğan cedvelde yoq.",
+  "bodyMdCrh": "Rusiyeniñ devlet propaganda telekanalı RT-niñ yañı inglizce saytı Avropa Birliginiñ 27 memleketiniñ episinde açıla. Albuki anda [RT yayını](https://euneighbourseast.eu/news/latest-news/eu-imposes-sanctions-on-state-owned-outlets-rt-russia-today-and-sputniks-broadcasting-in-the-eu/) 2022 senesi mart ayında, Rusiyeniñ Ukrayinağa qarşı tecavuzı sebebinden yasaqlanğan edi.\n\nBu aqta 26 dekabrde [X içtimaiy ağında yazdı](https://x.com/Sabi_SLTI/status/2136790094224699731) [**Sabi Soltani**](https://people.promedia.report/crh/sabi-soltani) — açıq malümatnı toplağan ve taalil etken İspaniya şirketi Golden Owl-nıñ kurucılarından biri. Onıñ ekibi Avropa Birliginiñ bütün memleketlerinde 75 noqtadan kirişni teşkerdi. Sayt 71 kere açıldı, er memlekette eñ azından bir kere.\n\nRT yañı adresni 2 oktâbrde qayd etti, on kün soñra ise köçkenini ilân etti. Eski saytnıñ ziyaretçileri yañı adreske avtomatik yollanıla. ==RT news sorğusı boyunca, yani kanalnıñ öz adı boyunca, yañı sayt Avropa Birliginiñ 26 memleketinde Google-da birinci yerde tura==, dey tedqiqatçı. İstisna — İrlandiya: anda cemaat yayıncısı RTÉ ondan ögde. RT-niñ evelki adresleriniñ bir qısmı Avropadaki qıdıruvda endi körünmey: Google olarnı uquqiy talaplardan soñ çıqardı.\n\nEkip toplam altı tilde 53 RT domenini saydı. Bazı adlar saibini belli etmey: almanca saytlardan biriniñ adresinde WikiLeaks kurucısı Julian Assange-nıñ soyadı bar. 47 domen RT-niñ saibi olğan Moskva teşkilâtı TV-Novosti adına qayd etilgen ağğa alıp bara.\n\nGolden Owl malümatına köre, oktâbr soñundan noyabr ortasınace RT-niñ çet tillerdeki saytlarına ziyaretçilerni sayğan Google Analytics hızmeti qaytıp keldi. Rusça saytta o yoq.\n\nBloklavdaki boşluqlar aqqında evel de yazğan ediler. 2026 senesi fevral ayında Almaniya redaktsiyası Correctiv [almanca RT-niñ 20-den ziyade küzgü-saytını taptı](https://correctiv.org/faktencheck/hintergrund/2026/02/16/eu-sanktionen-inhalte-von-rt-de-erreichen-immer-noch-millionen-aufrufe/), olar Almaniyada serbest açıla edi. Onıñ malümatına köre, andaki büyük provayderler çoqusı alda Federal ağ agentliginiñ domenler cedveline esaslana. Soñki cedvel 2025 senesi fevral ayına ait, ve Golden Owl tapqan 35 almanca RT domeninden 26-sı onda yoq. Qalğan doquzı 2022 senesi qayd etilgen, şirket tapqan daa yañı almanca domenlerden ise cedvelde iç biri yoq.\n\n![İnfografika: tiller boyunca 53 RT domeni — 35 almanca, 8 ispanca, 6 inglizce, 2 frenkçe, 1 arapça ve 1 sırpça; 26 almanca domen cedvelde yoq](/img/news/rt-domeny-movy-en.png)\n*İnfografika: ProMedia, Golden Owl malümatı esasında.*\n\nAgentlikniñ özü [añlata](https://bundesnetzagentur.de/DE/Fachthemen/Digitales/Schutz/Netzneutralitaet/DNSsperren/start.html): cedvel emir degil, böyle saytlarnı bloklamağa provayderlerni Avropa Birliginiñ sanktsiyalar reglamenti mecbur ete. Sanktsiyalarnıñ becerilmesi içün, onıñ sözlerine köre, agentlik mesüliyetli degil.\n\n---\n\n*Sabi Soltani (Golden Owl), Correctiv ve Almaniyanıñ Federal ağ agentligi malümatı esasında.*\n\n*Bu metin ProMedia İCT teknik vazifesine köre avtomatik azırlandı. Neşir etüv qararını Andrii Ianitskyi aldı.*",
+  "revision": "2026-12-27-v1",
+  "publishAt": "2026-12-27T08:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-27T00:49:00+02:00",
+    "quote": "Таак",
+    "session": "https://claude.ai/code/session_01Xiv7EejUqxbCw1MTRLSiZG"
+  }
+}

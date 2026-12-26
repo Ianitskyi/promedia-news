@@ -11452,6 +11452,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sabi-soltani",
+    "tag": "Сабі Солтані",
+    "aliases": [],
+    "name": {
+      "uk": "Сабі Солтані",
+      "en": "Sabi Soltani"
+    },
+    "role": {
+      "uk": "співзасновник і технічний директор компанії Golden Owl, дослідник інформаційних операцій",
+      "en": "co-founder and CTO of Golden Owl, researcher of information operations"
+    },
+    "summary": {
+      "uk": "Сабі Солтані — співзасновник і технічний директор іспанської компанії Golden Owl, досліджує інформаційні операції за відкритими даними.",
+      "en": "Sabi Soltani is co-founder and CTO of the Spanish company Golden Owl and researches information operations using open-source data."
+    }
+  },
+  {
     "slug": "sabir-boussadia",
     "tag": "Сабір Буссадія",
     "aliases": [],
