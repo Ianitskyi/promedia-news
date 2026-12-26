@@ -1701,6 +1701,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "poltavska-khvylia",
+    "tag": "Полтавська хвиля",
+    "aliases": [
+      "Poltava Wave"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Полтавська хвиля",
+      "en": "Poltavska Khvylia"
+    },
+    "type": {
+      "uk": "полтавське онлайн-медіа",
+      "en": "Poltava online outlet"
+    },
+    "summary": {
+      "uk": "Полтавське медіа корисних і конструктивних матеріалів, створене групою незалежних журналістів.",
+      "en": "Poltava outlet of useful and constructive journalism, founded by a group of independent journalists."
+    }
+  },
+  {
     "slug": "radio-kultura",
     "tag": "Радіо Культура",
     "aliases": [],

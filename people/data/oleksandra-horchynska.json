@@ -1,0 +1,59 @@
+{
+ "slug": "oleksandra-horchynska",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Олександра Горчинська",
+  "en": "Oleksandra Horchynska"
+ },
+ "sort": {
+  "uk": "Горчинська Олександра",
+  "en": "Horchynska Oleksandra"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка NV",
+  "en": "journalist at NV"
+ },
+ "summary": {
+  "uk": "Журналістка NV, пише на соціальні теми: права людини, інклюзія, гендерна рівність, ВПО, реабілітація ветеранів.",
+  "en": "NV journalist covering social issues: human rights, inclusion, gender equality, displaced people, veterans' rehabilitation."
+ },
+ "bio": {
+  "uk": "Олександра Горчинська — журналістка NV. Спеціалізується на соціальних темах: права людини, інклюзія, гендерна рівність, сексуальне насильство, пов'язане з конфліктом, внутрішнє переміщення й міграція, протидія домашньому насильству й дискримінації, здоров'я, реабілітація ветеранів і ветеранок.\n\nУ жовтні 2026 року NV опублікувало її дослідження про те, чому родини зниклих безвісти військових звертаються до езотериків і як цим користуються шахраї.\n\nЗакінчила Інститут журналістики КНУ імені Тараса Шевченка (2013). У листопаді 2019 року IJNet назвав її журналісткою місяця."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "NV"
+  ],
+  [
+   "Теми",
+   "права людини, інклюзія, гендерна рівність"
+  ]
+ ],
+ "nameEvidence": {
+  "url": "https://nv.ua/ukr/korrespondents/aleksandra-gorchinskaya.html",
+  "quote": "Олександра Горчинська Журналістка | NV"
+ },
+ "sources": [
+  {
+   "title": "NV: Олександра Горчинська, сторінка авторки",
+   "url": "https://nv.ua/ukr/korrespondents/aleksandra-gorchinskaya.html"
+  },
+  {
+   "title": "NV: Між надією та реальністю. Чому родини зниклих безвісти бійців йдуть до езотериків (13.10.2026)",
+   "url": "https://nv.ua/ukr/socium/znikli-bezvisti-viyskovi-yak-shahraji-duryat-rodini-ta-shcho-radyat-u-brigadi-rubizh-50646013.html"
+  }
+ ],
+ "updated": "2026-12-26",
+ "photo": {
+  "url": "https://news.promedia.report/img/news/oleksandra-horchynska.jpg",
+  "author": "",
+  "license": "",
+  "licenseUrl": "",
+  "sourceUrl": "https://www.facebook.com/photo.php?fbid=26488754297414477",
+  "sourceName": "Facebook Олександри Горчинської"
+ }
+}

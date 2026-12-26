@@ -1,0 +1,69 @@
+{
+ "slug": "anna-kaliuzhna",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Анна Калюжна",
+  "en": "Anna Kaliuzhna"
+ },
+ "sort": {
+  "uk": "Калюжна Анна",
+  "en": "Kaliuzhna Anna"
+ },
+ "aliases": [
+  "Anna Kalyuzhna"
+ ],
+ "role": {
+  "uk": "воєнна кореспондентка «Новинарні»",
+  "en": "war correspondent for Novynarnia"
+ },
+ "summary": {
+  "uk": "Воєнна кореспондентка «Новинарні»; 2026 року її матеріали виходили також на Slidstvo.Info і Texty.org.ua.",
+  "en": "War correspondent for Novynarnia; in 2026 her work also appeared on Slidstvo.Info and Texty.org.ua."
+ },
+ "bio": {
+  "uk": "Анна Калюжна — воєнна кореспондентка «Новинарні». 2026 року її матеріали виходили також на Slidstvo.Info, а в липні Texty.org.ua опублікували її розслідування зі свідченнями військових про загороджувальні загони й побиття в 225-му окремому штурмовому полку.\n\nУ березні 2026 року, після її допису у Facebook із критикою розширення штурмових полків і можливих зловживань у них, журналістка зазнала кампанії онлайн-цькування. Поліція відкрила провадження щодо погроз; Комітет захисту журналістів (CPJ) закликав українську владу ретельно розслідувати тиск на неї."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "«Новинарня»; також Slidstvo.Info, Texty.org.ua"
+  ],
+  [
+   "Тема",
+   "війна, репортажі з фронту"
+  ]
+ ],
+ "nameEvidence": {
+  "url": "https://imi.org.ua/en/news/police-opens-investigation-into-death-threats-to-anna-kaliuzhna",
+  "quote": "War correspondent Anna Kaliuzhna, who was targeted an online harrassment campaign in early March"
+ },
+ "sources": [
+  {
+   "title": "ІМІ: Police opens investigation into death threats to Anna Kaliuzhna (2026)",
+   "url": "https://imi.org.ua/en/news/police-opens-investigation-into-death-threats-to-anna-kaliuzhna"
+  },
+  {
+   "title": "CPJ: Journalist Anna Kalyuzhna harassed over Facebook post on Ukraine assault regiments (27.03.2026)",
+   "url": "https://cpj.org/2026/03/journalist-anna-kalyuzhna-harassed-over-facebook-post-on-ukraine-assault-regiments/"
+  },
+  {
+   "title": "Texty.org.ua: «Никаких своих не существует». Загороджувальні загони, «ями» і «дерево правди» — військові свідчать про 225-й полк (30.07.2026)",
+   "url": "https://texty.org.ua/articles/117979/"
+  },
+  {
+   "title": "«Новинарня»: Операція «Кит» (12.12.2026)",
+   "url": "https://novynarnia.com/2026/12/12/operatsiya-kyt-zvilnennya-komara/"
+  }
+ ],
+ "updated": "2026-12-26",
+ "photo": {
+  "url": "https://news.promedia.report/img/news/anna-kaliuzhna.jpg",
+  "author": "",
+  "license": "",
+  "licenseUrl": "",
+  "sourceUrl": "https://www.facebook.com/photo.php?fbid=2443569785806680",
+  "sourceName": "Facebook Анни Калюжної"
+ }
+}

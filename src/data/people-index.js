@@ -54,6 +54,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "akim-halimov",
+    "tag": "Акім Галімов",
+    "aliases": [],
+    "name": {
+      "uk": "Акім Галімов",
+      "en": "Akim Galimov"
+    },
+    "role": {
+      "uk": "журналіст, засновник фонду «Реальна історія»",
+      "en": "journalist, founder of the Real History foundation"
+    },
+    "summary": {
+      "uk": "Журналіст і автор історичних проєктів; його фонд «Реальна історія» опікується маєтком Покорщина в Козельці.",
+      "en": "Journalist and author of history projects; his Real History foundation looks after the Pokorshchyna estate in Kozelets."
+    }
+  },
+  {
     "slug": "alex-volkov",
     "tag": "Алекс Волков",
     "aliases": [
@@ -824,6 +841,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Багаторічна головна редакторка американського Vogue, нині керує контентом медіадому Condé Nast.",
       "en": "Long-time editor of American Vogue, now oversees content at Condé Nast."
+    }
+  },
+  {
+    "slug": "anna-kaliuzhna",
+    "tag": "Анна Калюжна",
+    "aliases": [
+      "Anna Kalyuzhna"
+    ],
+    "name": {
+      "uk": "Анна Калюжна",
+      "en": "Anna Kaliuzhna"
+    },
+    "role": {
+      "uk": "воєнна кореспондентка «Новинарні»",
+      "en": "war correspondent for Novynarnia"
+    },
+    "summary": {
+      "uk": "Воєнна кореспондентка «Новинарні»; 2026 року її матеріали виходили також на Slidstvo.Info і Texty.org.ua.",
+      "en": "War correspondent for Novynarnia; in 2026 her work also appeared on Slidstvo.Info and Texty.org.ua."
     }
   },
   {
@@ -7282,6 +7318,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-trystan",
+    "tag": "Марія Тристан",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Тристан",
+      "en": "Mariia Trystan"
+    },
+    "role": {
+      "uk": "журналістка «Полтавської хвилі», авторка трукрайм-проєкту «Чи боїшся ти темряви?»",
+      "en": "journalist at Poltavska Khvylia, author of the true crime project «Are You Afraid of the Dark?»"
+    },
+    "summary": {
+      "uk": "Журналістка полтавського медіа «Полтавська хвиля», авторка документального трукрайм-проєкту «Чи боїшся ти темряви?».",
+      "en": "Journalist at the Poltava outlet Poltavska Khvylia, author of the documentary true crime project «Are You Afraid of the Dark?»."
+    }
+  },
+  {
     "slug": "mariia-turianytsia",
     "tag": "Марія Туряниця",
     "aliases": [],
@@ -9079,6 +9132,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст The Kyiv Independent. 2023 року разом з Анною Миронюк отримав спеціальну відзнаку Європейської премії преси.",
       "en": "Journalist at The Kyiv Independent. In 2023, together with Anna Myroniuk, he received the European Press Prize Special Award."
+    }
+  },
+  {
+    "slug": "oleksandra-horchynska",
+    "tag": "Олександра Горчинська",
+    "aliases": [],
+    "name": {
+      "uk": "Олександра Горчинська",
+      "en": "Oleksandra Horchynska"
+    },
+    "role": {
+      "uk": "журналістка NV",
+      "en": "journalist at NV"
+    },
+    "summary": {
+      "uk": "Журналістка NV, пише на соціальні теми: права людини, інклюзія, гендерна рівність, ВПО, реабілітація ветеранів.",
+      "en": "NV journalist covering social issues: human rights, inclusion, gender equality, displaced people, veterans' rehabilitation."
     }
   },
   {

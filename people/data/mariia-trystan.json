@@ -1,0 +1,59 @@
+{
+ "slug": "mariia-trystan",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Марія Тристан",
+  "en": "Mariia Trystan"
+ },
+ "sort": {
+  "uk": "Тристан Марія",
+  "en": "Trystan Mariia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка «Полтавської хвилі», авторка трукрайм-проєкту «Чи боїшся ти темряви?»",
+  "en": "journalist at Poltavska Khvylia, author of the true crime project «Are You Afraid of the Dark?»"
+ },
+ "summary": {
+  "uk": "Журналістка полтавського медіа «Полтавська хвиля», авторка документального трукрайм-проєкту «Чи боїшся ти темряви?».",
+  "en": "Journalist at the Poltava outlet Poltavska Khvylia, author of the documentary true crime project «Are You Afraid of the Dark?»."
+ },
+ "bio": {
+  "uk": "Марія Тристан — журналістка медіа «Полтавська хвиля». Вона авторка документального трукрайм-проєкту «Чи боїшся ти темряви?»: історії про резонансні злочини й судові процеси виходять відео на YouTube і текстами на сайті видання."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "«Полтавська хвиля»"
+  ],
+  [
+   "Проєкт",
+   "«Чи боїшся ти темряви?»"
+  ]
+ ],
+ "nameEvidence": {
+  "url": "https://poltavawave.com.ua/ostanki-zniklogho-pidlitka-znaishli-chieriez-17-rokiv-vidieo/",
+  "quote": "Марія Тристан"
+ },
+ "sources": [
+  {
+   "title": "«Полтавська хвиля»: Останки зниклого підлітка знайшли через 17 років (14.12.2026)",
+   "url": "https://poltavawave.com.ua/ostanki-zniklogho-pidlitka-znaishli-chieriez-17-rokiv-vidieo/"
+  },
+  {
+   "title": "YouTube: плейлист «Чи боїшся ти темряви?»",
+   "url": "https://www.youtube.com/playlist?list=PLbo7GfS5nodsS-nv-DBVRVmrdxpsy6Dwt"
+  }
+ ],
+ "updated": "2026-12-26",
+ "photo": {
+  "url": "https://news.promedia.report/img/news/mariia-trystan.jpg",
+  "author": "",
+  "license": "",
+  "licenseUrl": "",
+  "sourceUrl": "https://www.facebook.com/photo.php?fbid=1979896879265794",
+  "sourceName": "Facebook Марії Тристан"
+ }
+}
