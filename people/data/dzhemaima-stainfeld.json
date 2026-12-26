@@ -1,0 +1,54 @@
+{
+  "slug": "dzhemaima-stainfeld",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "manager",
+  "name": {
+    "uk": "Джемайма Стайнфельд",
+    "en": "Jemimah Steinfeld"
+  },
+  "sort": {
+    "uk": "Стайнфельд Джемайма",
+    "en": "Steinfeld Jemimah"
+  },
+  "aliases": [
+    "Jemimah Steinfeld"
+  ],
+  "role": {
+    "uk": "очільниця організації Index on Censorship",
+    "en": "Chief executive of Index on Censorship"
+  },
+  "summary": {
+    "uk": "Керує Index on Censorship; раніше була головною редакторкою однойменного журналу.",
+    "en": "Leads Index on Censorship; previously editor-in-chief of its magazine."
+  },
+  "bio": {
+    "uk": "Джемайма Стайнфельд — очільниця лондонської організації Index on Censorship, яка захищає свободу слова. До призначення була головною редакторкою журналу Index on Censorship. Авторка книжки, досліджує Китай, жила й працювала в Шанхаї та Пекіні.\n\nУ грудні 2026 року повідомила лондонській поліції про погрози, які отримала після оголошення списку претендентів на звання тирана року.",
+    "en": "Jemimah Steinfeld is chief executive of Index on Censorship, a London-based organisation defending freedom of expression. Before her appointment she was editor-in-chief of Index on Censorship magazine. She is a published author and an expert on China, and has lived and worked in Shanghai and Beijing.\n\nIn December 2026 she reported threats to London police after the organisation published its Tyrant of the Year shortlist."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Index on Censorship"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Index on Censorship: про призначення очільниці",
+      "url": "https://www.indexoncensorship.org/?p=126582"
+    },
+    {
+      "title": "Index on Censorship: команда",
+      "url": "https://www.indexoncensorship.org/staff/"
+    },
+    {
+      "title": "The Guardian: Index on Censorship blocked by countries named on its 'tyrant of the year' list",
+      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.indexoncensorship.org/?p=126582",
+    "quote": "Jemimah Steinfeld will succeed Ruth Anderson"
+  },
+  "updated": "2026-12-26"
+}
