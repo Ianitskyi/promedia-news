@@ -34,7 +34,7 @@
   "isImportant": false,
   "cardStyle": "hero",
   "tts": false,
-  "publishAt": "2026-12-26T22:00:00+02:00",
+  "publishAt": "2026-12-26T20:35:00+02:00",
   "revision": "2026-12-26-v2",
   "titleEn": "The Hundred Neediest: how The New York Times has asked readers to help for 114 years",
   "excerptEn": "Shortly before Christmas 1912, the newspaper printed a hundred stories of poor New Yorkers. Its fund has raised more than $365 million since then.",
@@ -51,8 +51,10 @@
     "session": "claude.ai, проєкт ProMedia News",
     "schedule": {
       "at": "2026-12-26T20:35:00+02:00",
-      "quote": "Постав статтю великим фото о 22"
-    }
+      "quote": "Постав статтю великим фото о 22",
+      "note": "слова надійшли о 20:35, коли стаття вже вийшла; опубліковане не знімаємо"
+    },
+    "urgentQuote": "Зараз"
   },
   "selfCheck": [
     {
@@ -83,5 +85,6 @@
       "lesson": "links",
       "evidence": "Відкрито 26.12.2026: https://www.city-journal.org/html/behind-hundred-neediest-cases-12141.html (історія кампанії), https://catholiccharitiesny.org/news/new-york-times-neediest-cases-reporters-help-raise-millions/ (зустріч 1911 року), https://www.yahoo.com/news/us/articles/tragic-triangle-shirtwaist-fire-inspired-140420616.html (Леслі Ленковські про книжку), https://nytcommunitiesfund.org/wp-content/uploads/2026/09/TributeCard.pdf (картка фонду: 115-та кампанія, 365 млн)"
     }
-  ]
+  ],
+  "urgent": true
 }
