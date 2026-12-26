@@ -2345,6 +2345,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "virginia-ohanlon",
+    "tag": "Вірджинія О'Генлон",
+    "aliases": [
+      "Laura Virginia O'Hanlon Douglas"
+    ],
+    "name": {
+      "uk": "Вірджинія О'Генлон",
+      "en": "Virginia O'Hanlon"
+    },
+    "role": {
+      "uk": "американська педагогиня, авторка листа до The Sun про Санта-Клауса",
+      "en": "American educator, author of the letter to The Sun about Santa Claus"
+    },
+    "summary": {
+      "uk": "Восьмирічною 1897 року запитала нью-йоркську газету The Sun, чи існує Санта-Клаус. Відповідь редакції стала однією з найвідоміших газетних колонок.",
+      "en": "At the age of eight, in 1897, she asked the New York newspaper The Sun whether Santa Claus exists. The reply became one of the best-known newspaper editorials."
+    }
+  },
+  {
     "slug": "vitalii-volochai",
     "tag": "Віталій Волочай",
     "aliases": [
@@ -12865,6 +12884,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Французький журналіст BFMTV, загиблий 30 травня 2022 року біля Сєвєродонецька, коли знімав евакуацію.",
       "en": "French BFMTV journalist killed near Sievierodonetsk on 30 May 2022 while filming an evacuation."
+    }
+  },
+  {
+    "slug": "francis-pharcellus-church",
+    "tag": "Френсіс Фарселлус Черч",
+    "aliases": [
+      "Френсіс Черч"
+    ],
+    "name": {
+      "uk": "Френсіс Фарселлус Черч",
+      "en": "Francis Pharcellus Church"
+    },
+    "role": {
+      "uk": "американський журналіст і редактор (1839–1906)",
+      "en": "American journalist and editor (1839–1906)"
+    },
+    "summary": {
+      "uk": "Редакційний автор нью-йоркської газети The Sun, який 1897 року відповів восьмирічній Вірджинії О'Генлон: «Так, Вірджиніє, Санта-Клаус існує».",
+      "en": "Editorial writer at the New York newspaper The Sun who in 1897 answered eight-year-old Virginia O'Hanlon: \"Yes, Virginia, there is a Santa Claus.\""
     }
   },
   {

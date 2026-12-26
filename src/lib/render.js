@@ -52,6 +52,8 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Вірджинія О'Генлон": "Virginia O'Hanlon",
+  "Френсіс Фарселлус Черч": "Francis Pharcellus Church",
   "Любов Цибульська": "Liubov Tsybulska",
   "тварини": "animals",
   "Вокс Україна": "Vox Ukraine",
@@ -420,6 +422,8 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Вірджинія О'Генлон": "Virginia O'Hanlon",
+  "Френсіс Фарселлус Черч": "Francis Pharcellus Church",
   "Любов Цибульська": "Lübov Tsıbulska",
   "тварини": "hayvanlar",
   "Вокс Україна": "Vox Ukraine",
