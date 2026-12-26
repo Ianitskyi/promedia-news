@@ -1,0 +1,155 @@
+{
+  "slug": "index-on-censorship-zablokuvaly-v-turechchyni-ta-vietnami",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T02:18:55.356Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основа новини підтверджена текстом The Guardian. Грубих фактичних помилок немає, але до випуску треба: 1) виправити підпис фото, бо він читається так, ніби То Лам був президентом 8 травня 2025 року; 2) назвати його найвищу посаду; 3) дати атрибуцію твердженню про листи виборцям і блокуванню у В'єтнамі в підзаголовку; 4) уточнити абзац про 1968 рік і посилання в ньому; 5) датувати кількість голосів. Сторінки голосування, Гюрлека та İFÖD напряму не відкрилися: голоси й дати звірено лише за уривками.",
+    "factCheck": [
+      {
+        "claim": "Заголовок: «Туреччина та В'єтнам заблокували рейтинг «Тиран року»»",
+        "status": "confirmed",
+        "evidence": "Прямо, текст The Guardian: заголовок «blocked by countries named on its list». Щодо Туреччини є лист від влади. Щодо В'єтнаму блокування відоме зі слів організації, влада його не підтвердила. Заголовок не хибний, якщо в підзаголовку й тексті є атрибуція.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "Підзаголовок: сайт перестав відкриватися у В'єтнамі",
+        "status": "doubtful",
+        "evidence": "Прямо, The Guardian: організації повідомили, що сайт заблоковано. Підзаголовок подає це як встановлений факт.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": "Було: «Index on Censorship оголосила голосування, і її сайт перестав відкриватися у В'єтнамі, а сторінку зі списком закрила Туреччина.» → Стало: «Index on Censorship каже, що після початку голосування її сайт перестав відкриватися у В'єтнамі, а Туреччина закрила доступ до сторінки зі списком.»"
+      },
+      {
+        "claim": "Підпис: «Президент В'єтнаму То Лам, 8 травня 2025 року»",
+        "status": "doubtful",
+        "evidence": "Прямо, урядовий портал В'єтнаму: президентом То Лама обирали 22 травня 2024 року і знову 7 квітня 2026 року, а генеральним секретарем Компартії він є із 3 серпня 2024 року. На дату знімка президентом, наскільки мені відомо, був Лионг Кионг (дату його обрання окремим джерелом не звіряв), тож посада поруч із датою вводить в оману. Сторінка Вікісховища через WebFetch не відкрилася, тому дату й авторство знімка я не звірив; сам файл переглянув.",
+        "sourceUrl": "https://en.baochinhphu.vn/general-secretary-to-lam-unanimously-elected-as-state-president-of-viet-nam-111260407092432176.htm",
+        "fix": "Було: «Президент В'єтнаму То Лам, 8 травня 2025 року.» → Стало: «То Лам, нині президент В'єтнаму, 8 травня 2025 року.» У примітці під текстом: було «Фото: президент В'єтнаму То Лам, 8 травня 2025 року.» → стало «Фото: То Лам, нині президент В'єтнаму, 8 травня 2025 року.»"
+      },
+      {
+        "claim": "Людей, які проголосували за президента В'єтнаму, просили відкликати голос",
+        "status": "doubtful",
+        "evidence": "Прямо, The Guardian: це переказ повідомлень, які отримала організація. Хто надсилав листи виборцям, не сказано.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": "Було: «Людей, які проголосували за президента В'єтнаму, електронною поштою просили відкликати голос.» → Стало: «Організація також розповіла, що людям, які проголосували за президента В'єтнаму, надходили електронні листи з проханням відкликати голос. Хто їх надсилав, The Guardian не уточнює.»"
+      },
+      {
+        "claim": "1968 року Литвинов і Богораз звернулися до світу, їм відповів Спендер",
+        "status": "doubtful",
+        "evidence": "Суть правильна. Прямо, сайт Chronicle of Current Events: звернення «До світової громадськості» стосувалося суду над Гінзбургом і Галансковим, його надрукувала The Times, а Спендер зібрав підписи 16 інтелектуалів під телеграмою підтримки. Але сторінка Index, на яку посилається текст (за уривком), каже інакше: Спендер організував звернення. Тож посилання не підтверджує «відповів». Ідею видання Литвинов виклав у листі до Спендера від 8 серпня 1968 року.",
+        "sourceUrl": "https://chronicle-of-current-events.com/2020/08/17/letter-from-moscow-8-august-1968/",
+        "fix": "Було: «1968 року дисиденти **Павло Литвинов** і **Лариса Богораз** звернулися по підтримку до світу, їм відповів британський поет **Стівен Спендер**, а 1972 року вийшов перший номер журналу, [розповідає організація](https://www.indexoncensorship.org/history-of-index/).» → Стало: «1968 року дисиденти **Павло Литвинов** і **Лариса Богораз** закликали світ засудити несправедливий суд у Москві. Британський поет **Стівен Спендер** [зібрав підписи під телеграмою на їхню підтримку](https://chronicle-of-current-events.com/2020/08/17/letter-from-moscow-8-august-1968/), а згодом Литвинов запропонував йому створити видання про становище в СРСР. Перший номер журналу [вийшов 1972 року](https://www.indexoncensorship.org/history-of-index/).»"
+      },
+      {
+        "claim": "Понад 21 тисячу голосів, То Лам із великим відривом лідирує",
+        "status": "confirmed",
+        "evidence": "Лише за уривком: То Лам 21 166, МВС Британії 320, Гюрлек 58. Голосів решти номінантів в уривку немає. The Guardian прямо: понад 18 000 станом на минулу середу. Число змінюється, потрібна дата.",
+        "sourceUrl": "https://www.indexoncensorship.org/2026/12/who-is-2026s-tyrant-of-the-year/",
+        "fix": "Було: «він має понад 21 тисячу голосів» → Стало: «станом на 26 грудня він має понад 21 тисячу голосів». Перед випуском відкрити сторінку й оновити число."
+      },
+      {
+        "claim": "23 грудня турецька влада повідомила про закриття доступу до сторінки",
+        "status": "confirmed",
+        "evidence": "Прямо: The Guardian від четверга, 24 грудня, пише «on Wednesday», тобто 23 грудня. Diken 23 грудня також пише про блокування сторінки голосування.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "Акаунт у X не видно з Туреччини",
+        "status": "confirmed",
+        "evidence": "The Guardian прямо: X повідомила організацію про блокування. Diken прямо підтверджує з посиланням на İFÖD. Сама сторінка İFÖD не відкрилася, звірено за уривком. Поза Туреччиною акаунт не закритий, текст цього й не каже.",
+        "sourceUrl": "https://www.diken.com.tr/2026nin-tirani-kim-oylamasina-erisim-engeli-akin-gurlek-de-adaydi/",
+        "fix": ""
+      },
+      {
+        "claim": "В'єтнам: не відкривається весь сайт, відвідуваність впала на 90%, влада не зверталася",
+        "status": "confirmed",
+        "evidence": "Прямо, The Guardian. Про втрату доступу й падіння трафіку організацію повідомив сервіс Cloudflare. Атрибуція «за словами організації» достатня.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "Погрози, звернення до поліції й цитата Стайнфельд",
+        "status": "confirmed",
+        "evidence": "Прямо, The Guardian: Metropolitan police; «there is an easy way to avoid the moniker: don't act tyrannically». Переклад точний.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "11 претендентів; Лукашенко, іранський режим, МВС Британії",
+        "status": "confirmed",
+        "evidence": "The Guardian прямо: двоє названих і ще дев'ять. Повний перелік звірено за уривком.",
+        "sourceUrl": "https://www.indexoncensorship.org/2026/12/who-is-2026s-tyrant-of-the-year/",
+        "fix": ""
+      },
+      {
+        "claim": "Гюрлека внесли за тиск на ЛГБТК+ й арешти журналістів",
+        "status": "confirmed",
+        "evidence": "The Guardian прямо; сторінка номінанта лише за уривком.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "Путіна немає у списку 2026 року, був у 2022 і 2025",
+        "status": "confirmed",
+        "evidence": "2025: сторінку номінанта відкрито прямо. 2022 рік і згадка серед тих, хто не вмістився, лише за уривками.",
+        "sourceUrl": "https://www.indexoncensorship.org/?p=135575",
+        "fix": ""
+      },
+      {
+        "claim": "Голосування до 4 січня, переможець 8 січня",
+        "status": "confirmed",
+        "evidence": "Лише за уривками: Monday 4 January 2027; January 8.",
+        "sourceUrl": "https://www.indexoncensorship.org/2026/12/who-is-2026s-tyrant-of-the-year/",
+        "fix": ""
+      },
+      {
+        "claim": "Список із 2021 року, першим переміг Ердоган, торік Самія Сулуху Хассан",
+        "status": "confirmed",
+        "evidence": "Прямо, The Guardian.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "Донори: Open Society Foundations, Fritt Ord, Google, Meta",
+        "status": "confirmed",
+        "evidence": "Лише за уривком.",
+        "sourceUrl": "https://www.indexoncensorship.org/financial-information/",
+        "fix": ""
+      },
+      {
+        "claim": "Заява понад 130 організацій на другий день вторгнення",
+        "status": "confirmed",
+        "evidence": "Лише за уривком: 25 лютого 2022 року.",
+        "sourceUrl": "https://www.indexoncensorship.org/2022/02/statement-of-support-for-ukraine/",
+        "fix": ""
+      },
+      {
+        "claim": "Написання імен: То Лам, Акин Гюрлек, Джемайма Стайнфельд, Реджеп Таїп Ердоган, Самія Сулуху Хассан, Стівен Спендер",
+        "status": "confirmed",
+        "evidence": "Звірено з Tô Lâm, Akın Gürlek, Jemimah Steinfeld, Recep Tayyip Erdoğan, Samia Suluhu Hassan, Stephen Spender. Помилок у передачі немає.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Людина при першій згадці — з найвищою посадою",
+        "fragment": "президент В'єтнаму **То Лам**",
+        "fix": "Було: «серед них президент В'єтнаму **То Лам**» → Стало: «серед них генеральний секретар Компартії та президент В'єтнаму **То Лам**»"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Туреччина та В'єтнам заблокували рейтинг «Тиран року»"
+    ],
+    "illustration": []
+  }
+}
