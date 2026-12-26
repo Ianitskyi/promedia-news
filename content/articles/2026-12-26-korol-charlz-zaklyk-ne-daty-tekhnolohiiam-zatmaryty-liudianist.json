@@ -1,0 +1,69 @@
+{
+  "slug": "korol-charlz-zaklyk-ne-daty-tekhnolohiiam-zatmaryty-liudianist",
+  "title": "Король Чарльз закликав не дати технологіям затьмарити людяність",
+  "excerpt": "У різдвяному зверненні британський монарх говорив і про те, що відрізняє людину від машини.",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "Велика Британія"
+  ],
+  "cardStyle": "auto",
+  "cover": {
+    "url": "/img/news/korol-charlz-rizdviane-zvernennia-2026.jpg",
+    "alt": "Король Чарльз III у сірому костюмі говорить у камеру на тлі ялинки з вогниками та каміна",
+    "sourceUrl": "https://www.youtube.com/watch?v=bye4uCV6LD4",
+    "licence": "скриншот офіційного відео звернення, надіслав редактор 26.12.2026",
+    "caption": {
+      "uk": "Король Чарльз III під час різдвяного звернення. Скриншот: [відео королівської родини](https://www.youtube.com/watch?v=bye4uCV6LD4).",
+      "en": "King Charles III during his Christmas broadcast. Screenshot: [Royal Family video](https://www.youtube.com/watch?v=bye4uCV6LD4).",
+      "crh": "Qıral Charlz III Rojdestvo muracaatı vaqtında. Skrinşot: [qıral ailesiniñ videosı](https://www.youtube.com/watch?v=bye4uCV6LD4)."
+    },
+    "altEn": "King Charles III in a grey suit speaks to the camera in front of a lit Christmas tree and a fireplace",
+    "altCrh": "Boz kostümli qıral Charlz III çıraqlı çam ve ocaq ögünde kamerağa baqıp laf ete"
+  },
+  "preparedAt": "2026-12-26",
+  "bodyMd": "Король Великої Британії **Чарльз III** у різдвяному зверненні 25 грудня закликав не дозволити новим технологіям затьмарити людяність.\n\nПовний текст промови [опублікувало](https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html) видання The Independent. Можливості нових технологій король назвав майже безмежними: вони здатні принести і величезну користь, і велику шкоду. The Guardian [трактує](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) ці слова як застереження щодо штучного інтелекту.\n\n==«Білий жар технологій», сказав Чарльз III, не має затьмарити світло людяності в нас.== Як нагадує The Guardian, вислів про «білий жар» прославив колишній прем'єр-міністр **Гарольд Вільсон**.\n\n[youtube](https://www.youtube.com/watch?v=bye4uCV6LD4)\n\nКороль розповів, що під час поїздок зустрічає багато людей, які допомагають іншим. Таку самовідданість, переконаний він, не здатна відтворити жодна програма чи мікросхема.\n\nУ вересні Чарльз III зібрав представників галузі ШІ в маєтку Дамфріс-хаус у Шотландії. Після закритих обговорень, які проводив британський фонд Ditchley, з'явилися десять принципів розвитку ШІ. Їх [представили](https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai) 4 грудня в Букінгемському палаці. До роботи долучилися представники Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft, Amazon та інших великих компаній.\n\nСеред [принципів](https://ditchley-foundation.files.svdcdn.com/production/uploads/Documents/The-Dumfries-House-Principles-for-AI.pdf?v=1796666471&dm=1796666472) є важливий і для медіа: системи ШІ мають бути чесними та прозорими, говорити правду, наскільки можуть, і не приховувати, що вони ШІ та що саме створили. Регуляторних вимог документ не встановлює.\n\nЦього року звернення вперше записали в Гайгроуві, приватному маєтку короля. Перше різдвяне звернення британського монарха [виголосив](https://www.royal.uk/the-christmas-broadcast) по радіо 1932 року його прадід **Георг V**.\n\n---\n\n*Фото: король Чарльз III під час різдвяного звернення, скриншот відео королівської родини.*\n*Джерела: The Independent, The Guardian, фонд Ditchley, сайт британської королівської родини.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Перевірено 26.12.2026: текст промови The Independent звірено за передруком на Yahoo News; дата й учасники — https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai; 1932 рік і Георг V — https://www.royal.uk/the-christmas-broadcast; Гайгроув і Вільсон — стаття The Guardian (PDF від редактора)"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Король говорив про нові технології, а не прямо про ШІ, тому «трактує ці слова як застереження щодо штучного інтелекту» приписано The Guardian"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Принципи — за самим документом фонду: https://ditchley-foundation.files.svdcdn.com/production/uploads/Documents/The-Dumfries-House-Principles-for-AI.pdf?v=1796666471&dm=1796666472"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, звідки взялися принципи: «Після закритих обговорень, які проводив британський фонд Ditchley»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Імена й посади за The Guardian: «колишній прем'єр-міністр Гарольд Вільсон»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Промову переказано своїми словами: «не здатна відтворити жодна програма чи мікросхема»"
+    }
+  ],
+  "titleEn": "Britain's King Charles urges people not to let technology eclipse humanity",
+  "excerptEn": "In his Christmas broadcast, the British monarch also spoke about what sets people apart from machines.",
+  "bodyMdEn": "In his Christmas broadcast on 25 December, Britain's King **Charles III** urged people not to let new technologies eclipse humanity.\n\nThe full text of the speech was [published](https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html) by The Independent. The King described the potential of new technologies as almost limitless: they could bring enormous benefit, but also great harm. The Guardian [interprets](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity) these words as a warning about artificial intelligence.\n\n==The “white heat of technology”, Charles III said, must not eclipse the light of humanity within us.== As The Guardian recalls, the “white heat” phrase was made famous by former British prime minister **Harold Wilson**.\n\n[youtube](https://www.youtube.com/watch?v=bye4uCV6LD4)\n\nThe King said that on his travels he meets many people who help others. He is convinced that no program or microchip can reproduce such selflessness.\n\nIn September, Charles III brought together representatives of the AI sector at Dumfries House in Scotland. Ten principles for the development of AI emerged after confidential discussions run by the Ditchley Foundation, a British organisation. They were [presented](https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai) at Buckingham Palace on 4 December. Representatives of Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft, Amazon and other major companies contributed to the work.\n\nOne of the [principles](https://ditchley-foundation.files.svdcdn.com/production/uploads/Documents/The-Dumfries-House-Principles-for-AI.pdf?v=1796666471&dm=1796666472) matters for the media too: AI systems should be honest and transparent, tell the truth as best they can, and not hide that they are AI or what they have created. The document does not set regulatory requirements.\n\nThis year's message was recorded for the first time at Highgrove, the King's private residence. The first Christmas broadcast by a British monarch was [delivered](https://www.royal.uk/the-christmas-broadcast) on the radio in 1932 by his great-grandfather, **George V**.\n\n---\n\n*Photo: King Charles III during his Christmas broadcast, screenshot from the Royal Family's video.*\n*Sources: The Independent, The Guardian, the Ditchley Foundation, the British Royal Family's website.*\n*This text was generated automatically to a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Britaniya qıralı Charlz tehnologiyalarnıñ insaniylikni kölgede qaldırmamasına çağırdı",
+  "excerptCrh": "Rojdestvo muracaatında Britaniya monarhı insannı maşinadan ne ayırğanı aqqında da ayttı.",
+  "bodyMdCrh": "Büyük Britaniya qıralı **Charlz III** dekabrniñ 25-ndeki Rojdestvo muracaatında yañı tehnologiyalarnıñ insaniylikni kölgede qaldırmasına yol bermemege çağırdı.\n\nNutuqnıñ tolu metnini The Independent neşiri [derc etti](https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html). Qıral yañı tehnologiyalarnıñ imkânlarını deyerli sıñırsız dep adlandırdı: olar hem büyük fayda, hem büyük zarar ketire bile. The Guardian bu sözlerni suniy zekâ aqqında tenbi olaraq [añlata](https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity).\n\n==Charlz III aytqanına köre, «tehnologiyanıñ beyaz sıcağı» içimizdeki insaniylik yarığını kölgede qaldırmamaq kerek.== The Guardian hatırlatqanı kibi, «beyaz sıcaq» ifadesini Britaniyanıñ sabıq baş naziri **Harold Wilson** meşur etti.\n\n[youtube](https://www.youtube.com/watch?v=bye4uCV6LD4)\n\nQıral seferleri vaqtında başqalarğa yardım etken çoq insannen körüşkenini ikâye etti. O emin ki, böyle fedakârlıqnı iç bir programma ya da mikroshema tekrarlap olamaz.\n\nSentâbrde Charlz III suniy zekâ saasınıñ vekillerini Şotlandiyadaki Dumfries House mülkünde topladı. Britaniyanıñ Ditchley fondu keçirgen qapalı muzakerelerden soñ suniy zekânı inkişaf ettirmek içün on prensip peyda oldı. Olarnı dekabrniñ 4-nde Buckingham sarayında [taqdim ettiler](https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai). Bu işke Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft, Amazon ve diger büyük şirketlerniñ vekilleri qoşuldı.\n\n[Prensipler](https://ditchley-foundation.files.svdcdn.com/production/uploads/Documents/The-Dumfries-House-Principles-for-AI.pdf?v=1796666471&dm=1796666472) arasında mediya içün de müim olğanı bar: suniy zekâ sistemaları dürüst ve şeffaf olmaq, mümkün olğanı qadar aqiqatnı aytmaq, suniy zekâ olğanlarını ve ne yaratqanlarını gizlememek kerek. Vesiqa tertipke saluv talaplarını qoymay.\n\nBu yıl muracaat birinci kere qıralnıñ şahsiy mülkü Highgrove’da yazıldı. Britaniya monarhınıñ ilk Rojdestvo muracaatını 1932 senesi radioda onıñ qartbabasınıñ babası **Georg V** [ayttı](https://www.royal.uk/the-christmas-broadcast).\n\n---\n\n*Foto: qıral Charlz III Rojdestvo muracaatı vaqtında, qıral ailesiniñ videosından skrinşot.*\n*Menbalar: The Independent, The Guardian, Ditchley fondu, Britaniya qıral ailesiniñ saytı.*\n*Bu metin «ProMedia» İCT-niñ tehnikiy vazifesine köre avtomatik şekilde azırlandı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-26T11:00:00+02:00",
+  "revision": "2026-12-26-v1",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T03:05:00+02:00",
+    "quote": "Чудово, публікуй.",
+    "session": "https://claude.ai/code/session_01Xiv7EfL4USY1HMSjVc5mFY",
+    "text": "«Окей» (26.12, 02:55) на текст і обкладинку; «Чудово, публікуй.» (26.12, 03:05) на зміни після фактчеку й публікацію об 11:00 або в наступне вільне вікно",
+    "cover": "korol-charlz-rizdviane-zvernennia-2026.jpg, показано файлом у чаті 26.12.2026"
+  }
+}
