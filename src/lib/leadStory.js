@@ -25,10 +25,24 @@ export async function keepSingleLead(db, { id, slug }) {
 // стаття не стала головною під час першої публікації (19.12.2026 так злетіла головна,
 // яку Софія Дубік поставила в адмінці інтерв'ю «Кордон.Медіа»; рішення Андрія Яніцького).
 // Зняти позначку з файлу можна лише явно: "dropLead" з тим самим значенням, що й "revision".
+// Матеріал, який ще чекає виходу (не published), бере "hero" з файлу без "raiseToTop" (26.12.2026).
 export function editCardStyleSql({ cardStyle, revision, raiseToTop, dropLead } = {}) {
-  if (cardStyle === "hero") return raiseToTop === revision ? "'hero'" : "card_style";
+  if (cardStyle === "hero") return revision && raiseToTop === revision ? "'hero'" : "CASE WHEN status <> 'published' THEN 'hero' ELSE card_style END";
   if (cardStyle === "text") return "'text'";
   if (dropLead && dropLead === revision) return "'auto'";
   if (cardStyle === "auto") return "CASE WHEN card_style = 'hero' THEN 'hero' ELSE 'auto' END";
   return "card_style";
+}
+
+// Велике фото для запланованого матеріалу, якому "cardStyle": "hero" дописали у файл без нової
+// "revision" (26.12.2026: «Шість теплих фільмів» через це вийшли без великого фото). Діє лише до
+// виходу й один раз на матеріал, тож пізніший вибір в адмінці не перезаписується.
+export function scheduledHeroSql(slug) {
+  const s = `'${String(slug).replace(/'/g, "''")}'`;
+  const marker = `'scheduled_hero:${String(slug).replace(/'/g, "''")}'`;
+  const waiting = `EXISTS (SELECT 1 FROM articles a JOIN scheduled_publications p ON p.slug = a.slug
+    WHERE a.slug = ${s} AND a.status = 'draft' AND a.deleted_at IS NULL AND p.done = 0)`;
+  return `UPDATE articles SET card_style = 'hero' WHERE slug = ${s} AND ${waiting}
+    AND NOT EXISTS (SELECT 1 FROM editorial_data_fixes WHERE name = ${marker});
+  INSERT OR IGNORE INTO editorial_data_fixes (name) SELECT ${marker} WHERE ${waiting};`;
 }

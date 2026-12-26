@@ -83,3 +83,27 @@ test("Editing a published article from JSON keeps the lead set in the admin (19.
   apply("news", { revision: "v5" });
   assert.equal(style("news"), "hero", "no cardStyle leaves the column as is");
 });
+
+test("Hero added to the file of a scheduled article reaches the site before publication", async () => {
+  const { editCardStyleSql, scheduledHeroSql } = await import("../src/lib/leadStory.js");
+  const { db, add } = setup();
+  db.exec(SCHEDULE_TABLE_SQL);
+  db.exec("CREATE TABLE editorial_data_fixes (name TEXT PRIMARY KEY)");
+  add(1, "waiting", "auto", "draft");
+  add(2, "edited", "auto", "draft");
+  add(3, "out", "auto");
+  add(4, "plain-draft", "auto", "draft");
+  db.exec("INSERT INTO scheduled_publications (slug, publish_at, done) VALUES ('waiting', '2027-01-01', 0), ('out', '2026-12-01', 1)");
+  const style = slug => db.prepare("SELECT card_style FROM articles WHERE slug = ?").get(slug).card_style;
+  for (const slug of ["waiting", "out", "plain-draft"]) db.exec(scheduledHeroSql(slug));
+  assert.equal(style("waiting"), "hero");
+  assert.equal(style("out"), "auto", "published articles are not raised");
+  assert.equal(style("plain-draft"), "auto", "drafts without a schedule are left alone");
+  db.exec("UPDATE articles SET card_style = 'auto' WHERE slug = 'waiting'");
+  db.exec(scheduledHeroSql("waiting"));
+  assert.equal(style("waiting"), "auto", "a later choice in the admin panel stays");
+  const sql = editCardStyleSql({ cardStyle: "hero", revision: "v2" });
+  for (const slug of ["edited", "out"]) db.prepare(`UPDATE articles SET card_style = ${sql} WHERE slug = ?`).run(slug);
+  assert.equal(style("edited"), "hero");
+  assert.equal(style("out"), "auto");
+});

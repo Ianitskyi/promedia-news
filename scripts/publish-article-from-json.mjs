@@ -19,7 +19,7 @@ import {addPersonTags} from '../src/lib/personTags.js';
 import {COVER_MOTIONS, isVideoUrl} from '../src/lib/markdown.js';
 import {approvalContent, fingerprints, localCoverPath, sha256Hex} from '../src/lib/approval.js';
 import {lintArticle, formatLintReport} from '../src/lib/articleLint.js';
-import {editCardStyleSql} from '../src/lib/leadStory.js';
+import {editCardStyleSql, scheduledHeroSql} from '../src/lib/leadStory.js';
 import {englishGate, englishReport} from './lib/englishGate.mjs';
 import {altByLang, coverAltSql} from './lib/coverAlt.mjs';
 import {proofErrors} from './lib/proofGates.mjs';
@@ -479,8 +479,26 @@ function syncDeadlines() {
   }
 }
 
+// Велике фото для запланованих матеріалів, коли "hero" дописали у файл без нової "revision" (26.12.2026).
+function syncScheduledHero() {
+  const stmts = [];
+  for (const f of files) {
+    let a; try { a = JSON.parse(readFileSync(join(DIR, f), 'utf8')); } catch { continue; }
+    if (!a.slug || !a.publishAt || !(Date.parse(a.publishAt) > Date.now())) continue;
+    const style = a.cardStyle || ((a.tags || []).includes('Статті') ? 'hero' : 'auto');
+    if (style === 'hero') stmts.push(scheduledHeroSql(a.slug));
+  }
+  if (!stmts.length) return;
+  d1(SCHEDULE_TABLE_SQL);
+  const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'scheduled-hero.sql');
+  writeFileSync(sqlFile, stmts.join('\n'));
+  d1(sqlFile, true);
+  console.log(`Scheduled lead stories synced: ${stmts.length}`);
+}
+
 // Apply existing articles' display changes before the archive scan can time out.
 syncDeadlines();
+syncScheduledHero();
 applyArticleFlags(true);
 applyRelatedMedia(true);
 // Швидкий пропуск уже опублікованих (14.12.2026): раніше на кожну статтю йшло три окремі запити до D1
