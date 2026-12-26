@@ -1,0 +1,127 @@
+{
+  "slug": "aktory-dubliazhu-v-nimechchyni-zakhyshchaiut-holosy-vid-shi-netflix",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T18:56:22.394Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти, імена, дати, цифри й цитата Йонаса Каля збігаються з джерелами. Потрібні дві точкові правки: юридичний висновок VDS каже «недійсні або незаконні», а не просто «незаконні»; твердження, що умова про навчання ШІ лишається, спирається на BBC, а не на пресреліз BFFS, тож його треба атрибутувати.",
+    "factCheck": [
+      {
+        "claim": "З 1 січня Netflix більше платитиме акторам дубляжу за успішні фільми й серіали",
+        "status": "confirmed",
+        "evidence": "Пресреліз BFFS від 16.11.2026: угода діє з 01.01.2027, додаткові виплати за успішні постановки істотно зростають.",
+        "sourceUrl": "https://www.bffs.de/pressemitteilung-bffs-und-netflix-einigen-sich-in-neuer-vereinbarung-auf-verbesserte-folgeverguetungen-fuer-schauspielerinnen-im-deutschen-synchronbereich/",
+        "fix": ""
+      },
+      {
+        "claim": "Умова про навчання ШІ на голосах лишається",
+        "status": "doubtful",
+        "evidence": "Факт підтверджує BBC: угода не дає можливості заперечити проти навчання ШІ. Пресреліз BFFS, на який спирається наступний абзац, навчання ШІ прямо не згадує. У тексті джерело цього твердження не назване.",
+        "sourceUrl": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "fix": "У другому абзаці після речення про BFFS додати: «Відмовитися від навчання ШІ на своєму голосі нова угода не дозволяє, пише BBC»."
+      },
+      {
+        "claim": "Клонувати голос можна лише з окремої згоди і за гроші",
+        "status": "confirmed",
+        "evidence": "BFFS: окрема й прямо висловлена згода та належна оплата; правила захисту 2025 року діють далі.",
+        "sourceUrl": "https://www.bffs.de/pressemitteilung-bffs-und-netflix-einigen-sich-in-neuer-vereinbarung-auf-verbesserte-folgeverguetungen-fuer-schauspielerinnen-im-deutschen-synchronbereich/",
+        "fix": ""
+      },
+      {
+        "claim": "За навчання ШІ зазвичай не доплачують; хто не погодиться, може не отримати роботу",
+        "status": "confirmed",
+        "evidence": "BFFS: окрема оплата «in der Regel nicht vorgesehen»; «Im Zweifel kann eine Ablehnung dazu führen, dass du den Job nicht machen kannst». Сторінка описує угоду, чинну до 31.12.2026.",
+        "sourceUrl": "https://www.bffs.de/information-zu-bffs-netflix-vertraegen-zu-regeln-fuer-den-einsatz-von-ki/",
+        "fix": ""
+      },
+      {
+        "claim": "Частина акторів від початку 2026 року відмовляється працювати з Netflix",
+        "status": "confirmed",
+        "evidence": "DWDL: з початку січня; BBC: сотні акторів на початку року.",
+        "sourceUrl": "https://www.dwdl.de/nachrichten/105365/synchroshowdown_netflix_bald_ohne_deutsche_tonspur/",
+        "fix": ""
+      },
+      {
+        "claim": "Права щонайменше на 50 років",
+        "status": "confirmed",
+        "evidence": "VDS, 09.02.2026: «Netflix lässt sich Rechte für mindestens 50 Jahre einräumen».",
+        "sourceUrl": "https://www.sprecherverband.de/aktuelles/rechtsgutachten-netflix-vertrag-gefaehrdet-existenzgrundlage-deutscher-synchronsprecherinnen/",
+        "fix": ""
+      },
+      {
+        "claim": "Ключові умови контракту незаконні",
+        "status": "doubtful",
+        "evidence": "У джерелі: «unwirksam oder rechtswidrig», тобто недійсні або незаконні. Текст категоричніший за джерело.",
+        "sourceUrl": "https://www.sprecherverband.de/aktuelles/rechtsgutachten-netflix-vertrag-gefaehrdet-existenzgrundlage-deutscher-synchronsprecherinnen/",
+        "fix": "Замінити «а його ключові умови незаконні» на «а його ключові умови недійсні або незаконні»."
+      },
+      {
+        "claim": "На початку вересня VDS розповіло про скаргу до антимонопольного відомства",
+        "status": "confirmed",
+        "evidence": "Пресреліз від 02.09.2026: скаргу до Bundeskartellamt подано попереднього тижня.",
+        "sourceUrl": "https://www.sprecherverband.de/aktuelles/netflix-ki-training-vds-forciert-pruefung-durch-bundeskartellamt-und-datenschutzaufsicht/",
+        "fix": ""
+      },
+      {
+        "claim": "Матті Клемм запросив свої дані й дізнався, що його голос уже використовують для навчання ШІ, згоди не давав; GFF його підтримує",
+        "status": "confirmed",
+        "evidence": "Сторінка GFF це підтверджує; він озвучує Джейсона Момоа й готує позов.",
+        "sourceUrl": "https://freiheitsrechte.org/themen/freiheit-im-digitalen-zeitalter/recht-an-der-eigenen-stimme",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Йонаса Каля: «Голоси — це не сировина у вільному доступі»",
+        "status": "confirmed",
+        "evidence": "На сторінці VDS: «Stimmen sind kein frei verfügbarer Rohstoff». Каль — адвокат Клемма, фірма Spirit Legal.",
+        "sourceUrl": "https://www.sprecherverband.de/aktuelles/vds-mitglied-wird-bei-klage-gegen-netflix-von-der-gesellschaft-fuer-freiheitsrechte-unterstuetzt/",
+        "fix": ""
+      },
+      {
+        "claim": "Netflix позов не коментував, а dpa запевнив, що використовує ШІ за законом і дбає про захист акторів",
+        "status": "confirmed",
+        "evidence": "Horizont/dpa: про позов «äußerte sich Netflix zunächst nicht»; «im Einklang mit geltendem Recht»; захист акторів «wichtig». BBC теж відповіли, що не коментують справу, якої ще немає.",
+        "sourceUrl": "https://www.horizont.net/medien/nachrichten/ki-training-ohne-zustimmung-synchronsprecher-will-gegen-netflix-klagen-236457",
+        "fix": ""
+      },
+      {
+        "claim": "Netflix попереджав у листі про німецькі субтитри замість дубляжу",
+        "status": "confirmed",
+        "evidence": "DWDL цитує лист: через затримки з підписанням або тривалі заклики до бойкоту «Wir könnten gezwungen sein, auf deutsche Untertitel zurückzugreifen».",
+        "sourceUrl": "https://www.dwdl.de/nachrichten/105365/synchroshowdown_netflix_bald_ohne_deutsche_tonspur/",
+        "fix": ""
+      },
+      {
+        "claim": "Дублюють майже все; близько 1500 акторів спершу, половина тепер за оцінкою Патріка Вінчевскі (Том Круз, Г'ю Грант); справа Клемма дійде до суду в січні",
+        "status": "confirmed",
+        "evidence": "Усе є в тексті BBC (PDF): «Some 1,500», «believes half still oppose the deal», «will go to a German court next month».",
+        "sourceUrl": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст і назви організацій при першій згадці",
+        "fragment": "акторська профспілка BFFS; Їхнє об'єднання VDS",
+        "fix": "Розкрити назви: «Федеральна спілка акторів (BFFS)» і «Спілка німецьких дикторів (VDS), яка об'єднує близько 700 людей» (цифра — з пресрелізу VDS від 02.09.2026)."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Актори дубляжу в Німеччині захищають свої голоси від ШІ Netflix"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Погоджена обкладинка netflix-los-gatos-vyviska.jpg: переглянуто, у кадрі вказівник Netflix із написом Building E біля офісної будівлі. Відповідає темі.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "about.netflix.com; у підписі назвати місце (Лос-Ґатос) і джерело"
+      }
+    ]
+  }
+}
