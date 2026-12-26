@@ -1,0 +1,67 @@
+{
+  "slug": "tsentr-protydii-dezinformatsii",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "Центр протидії дезінформації",
+    "en": "Center for Countering Disinformation"
+  },
+  "sort": {
+    "uk": "Центр протидії дезінформації",
+    "en": "Center for Countering Disinformation"
+  },
+  "aliases": [
+    "ЦПД"
+  ],
+  "match": [
+    "ЦПД",
+    "Центр протидії дезінформації",
+    "Центру протидії дезінформації",
+    "Центром протидії дезінформації",
+    "Center for Countering Disinformation",
+    "cpd.gov.ua"
+  ],
+  "type": {
+    "uk": "державний орган, що протидіє дезінформації",
+    "en": "state body countering disinformation"
+  },
+  "summary": {
+    "uk": "Робочий орган Ради національної безпеки і оборони України, створений 2021 року. Відстежує й спростовує російські фейки та інформаційні операції.",
+    "en": "A working body of Ukraine's National Security and Defense Council, created in 2021. It tracks and debunks Russian fakes and information operations."
+  },
+  "bio": {
+    "uk": "Центр протидії дезінформації (ЦПД) — робочий орган Ради національної безпеки і оборони України (РНБО). Рішення створити його РНБО ухвалила 11 березня 2021 року, а 7 травня того ж року президент затвердив положення про Центр.\n\nЦентр публікує спростування фейків, аналітику про російські мережі інформаційного впливу, глосарій і посібники. У грудні 2026 року він повідомив про 83 сайти, що видають себе за незалежні місцеві медіа, і про ознаки скоординованих провокацій у київських Telegram-чатах. З 1 жовтня 2026 року обов'язки керівниці виконує Анаїт Хоперія."
+  },
+  "facts": [
+    [
+      "Статус",
+      "робочий орган РНБО"
+    ],
+    [
+      "Створено",
+      "рішенням РНБО від 11 березня 2021 року"
+    ],
+    [
+      "В. о. керівниці",
+      "Анаїт Хоперія (з 01.10.2026)"
+    ]
+  ],
+  "website": "https://cpd.gov.ua",
+  "sources": [
+    {
+      "title": "Указ Президента № 187/2021 «Питання Центру протидії дезінформації»",
+      "url": "https://www.president.gov.ua/documents/1872021-38841"
+    },
+    {
+      "title": "ЦПД: керівництво",
+      "url": "https://cpd.gov.ua/kerivnycztvo/"
+    },
+    {
+      "title": "ProMedia: ЦПД виявив 83 сайти, що вдають із себе місцеві медіа",
+      "url": "https://news.promedia.report/article/tspd-vyiavyv-83-saity-shcho-vdaiut-iz-sebe-mistsevi-media"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-26"
+}
