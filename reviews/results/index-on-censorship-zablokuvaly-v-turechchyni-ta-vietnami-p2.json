@@ -1,0 +1,78 @@
+{
+  "slug": "index-on-censorship-zablokuvaly-v-turechchyni-ta-vietnami",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T02:20:11.749Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено коректно, нових фактичних помилок у тексті немає. Лишилися дві дрібні правки: неясне «Її підтримують» після слова «журналу» і неповний альт-текст (на фото видно також російський прапор). Сторінки Index та İFÖD звірено лише за уривками.",
+    "factCheck": [
+      {
+        "claim": "Блокування в Туреччині та В'єтнамі, лист 23 грудня, падіння відвідуваності на 90%, листи виборцям, погрози, цитата Стайнфельд",
+        "status": "confirmed",
+        "evidence": "Прямо підтверджено текстом The Guardian; твердження про В'єтнам мають атрибуцію.",
+        "sourceUrl": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list",
+        "fix": ""
+      },
+      {
+        "claim": "То Лам — генеральний секретар Компартії та президент В'єтнаму",
+        "status": "confirmed",
+        "evidence": "Звірено в першому проході за урядовим порталом В'єтнаму; самостійно не відкривав.",
+        "sourceUrl": "https://en.baochinhphu.vn/general-secretary-to-lam-unanimously-elected-as-state-president-of-viet-nam-111260407092432176.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 21 тисячу голосів, То Лам лідирує",
+        "status": "confirmed",
+        "evidence": "За уривком: 21 166 проти 320 і 58; голосів решти номінантів в уривку немає. Дату зрізу свідомо не додано.",
+        "sourceUrl": "https://www.indexoncensorship.org/2026/12/who-is-2026s-tyrant-of-the-year/",
+        "fix": ""
+      },
+      {
+        "claim": "Путіна немає у списку 2026 року, був у 2022 і 2025, не перемагав",
+        "status": "confirmed",
+        "evidence": "За уривками: Путіна згадано серед тих, хто не вмістився; на сторінці 2025 року попередніми переможцями названо Лопеса Обрадора й Ердогана, 2025 року перемогла Самія Сулуху Хассан. Повного переліку за всі роки не відкрито.",
+        "sourceUrl": "https://www.indexoncensorship.org/2025/12/tyrant-of-the-year-2025/",
+        "fix": ""
+      },
+      {
+        "claim": "Литвинов, Богораз, телеграма Спендера, перший номер 1972 року",
+        "status": "confirmed",
+        "evidence": "Нове формулювання відповідає описаному в першому проході змісту сторінки Chronicle of Current Events і уривку з історії Index.",
+        "sourceUrl": "https://chronicle-of-current-events.com/2020/08/17/letter-from-moscow-8-august-1968/",
+        "fix": ""
+      },
+      {
+        "claim": "Донори та заява понад 130 організацій 25 лютого 2022 року",
+        "status": "confirmed",
+        "evidence": "За уривками.",
+        "sourceUrl": "https://www.indexoncensorship.org/financial-information/",
+        "fix": ""
+      },
+      {
+        "claim": "Обкладинка: То Лам, 8 травня 2025 року",
+        "status": "confirmed",
+        "evidence": "Кінцевий файл переглянуто: чоловік у навушнику за столом із мікрофоном. Позаду прапор В'єтнаму й біло-синьо-червоний прапор, схожий на російський; альт-текст згадує лише «червоний прапор». Дату й авторство за Вікісховищем не звірено.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:To_Lam_(2025-05-08).jpg",
+        "fix": "Було (cover.alt): «позаду нього червоний прапор» → Стало: «позаду нього прапори В'єтнаму та Росії»"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Її підтримують, зокрема, Open Society Foundations",
+        "problem": "Займенник не має ясного відповідника: попереднє речення закінчується словом «журналу».",
+        "fix": "Було: «Її підтримують, зокрема,» → Стало: «Організацію підтримують, зокрема,»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Туреччина та В'єтнам заблокували рейтинг «Тиран року»"
+    ],
+    "illustration": []
+  }
+}
