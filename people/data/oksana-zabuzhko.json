@@ -1,0 +1,60 @@
+{
+  "slug": "oksana-zabuzhko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "writer",
+  "name": {
+    "uk": "Оксана Забужко",
+    "en": "Oksana Zabuzhko"
+  },
+  "sort": {
+    "uk": "Забужко Оксана",
+    "en": "Zabuzhko Oksana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "письменниця, есеїстка, публіцистка",
+    "en": "Writer, essayist and public intellectual"
+  },
+  "summary": {
+    "uk": "Авторка романів «Польові дослідження з українського сексу» та «Музей покинутих секретів».",
+    "en": "Author of the novels \"Fieldwork in Ukrainian Sex\" and \"The Museum of Abandoned Secrets\"."
+  },
+  "bio": {
+    "uk": "Оксана Забужко — українська письменниця, есеїстка, публіцистка й літературознавиця, почесна докторка Львівського університету. Її твори перекладено понад 20 мовами. 2023 року ввійшла до списку 100 впливових жінок світу за версією BBC, 2024-го — до журі Берлінського міжнародного кінофестивалю.\n\n8 березня 2022 року виступила в Європейському парламенті у Страсбурзі. У лютому 2024-го та грудні 2026 року була гостею серії розмов «Що далі?» медіапроєкту Ukraїner.",
+    "en": "Oksana Zabuzhko is a Ukrainian writer, essayist, public intellectual and literary scholar, and an honorary doctor of Lviv University. Her work has been translated into more than 20 languages. She was on the BBC 100 Women list in 2023 and on the Berlin International Film Festival jury in 2024.\n\nOn 8 March 2022 she addressed the European Parliament in Strasbourg. In February 2024 and December 2026 she was a guest on the interview series \"What's next?\" by the Ukrainian media project Ukraїner."
+  },
+  "facts": [
+    [
+      "Романи",
+      "«Польові дослідження з українського сексу», «Музей покинутих секретів»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Ukraїner: розмова з Оксаною Забужко, 2024",
+      "url": "https://www.ukrainer.net/zabuzhko/"
+    },
+    {
+      "title": "Ukraїner: 26 думок Оксани Забужко, 2026",
+      "url": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/"
+    },
+    {
+      "title": "Європейський парламент: виступ 8 березня 2022 року",
+      "url": "https://www.flickr.com/photos/european_parliament/51926056138/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/",
+    "quote": "переконана письменниця, публіцистка та філософиня Оксана Забужко"
+  },
+  "updated": "2026-12-27",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-oksana-zabuzhko.jpg",
+    "author": "Elena Ternovaja",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Oksana_Zabuzhko_at_Berlinale_2024.jpg",
+    "sourceName": "Вікісховище"
+  }
+}
