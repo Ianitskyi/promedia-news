@@ -1,0 +1,68 @@
+{
+  "slug": "zbii-xbox-hravtsi-ne-mohly-zapustyty-kupleni-ihry",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T19:12:19.390Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок немає. Лід сильніший за джерело (виходить, що увійти не могли всі), решта — дрібниці. Дослівність цитати й фото рецензент не підтвердив.",
+    "factCheck": [
+      {
+        "claim": "Лід: користувачі не могли увійти",
+        "status": "doubtful",
+        "evidence": "BBC пише про some gamers щодо обох проблем",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
+        "fix": "Частина користувачів"
+      },
+      {
+        "claim": "Лишити людей без ігор",
+        "status": "doubtful",
+        "evidence": "У BBC locked out, тобто без доступу",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
+        "fix": "без доступу до ігор"
+      },
+      {
+        "claim": "Час, причина, «домашня» приставка, GTA 6, Sony, Аша Шарма",
+        "status": "confirmed",
+        "evidence": "BBC, CBS News, Windows Central, PlayStation Blog",
+        "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year",
+        "fix": ""
+      },
+      {
+        "claim": "Дослівність цитати Скотта Ван Вліта",
+        "status": "unverifiable",
+        "evidence": "Рецензент отримав лише переказ",
+        "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year",
+        "fix": "Звірити з англійським оригіналом"
+      },
+      {
+        "claim": "Фото: дата й авторство",
+        "status": "unverifiable",
+        "evidence": "Сторінка Вікісховища не відкрилася",
+        "sourceUrl": "",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "На «домашній» ігри",
+        "problem": "Пропущений іменник",
+        "fix": "На «домашній» приставці ігри"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Атрибуція з посиланням",
+        "fragment": "Аша Шарма в серпні казала BBC",
+        "fix": "Додати посилання на BBC"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
