@@ -1,0 +1,58 @@
+{
+  "slug": "virginia-ohanlon",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Вірджинія О'Генлон",
+    "en": "Virginia O'Hanlon"
+  },
+  "sort": {
+    "uk": "О'Генлон Вірджинія",
+    "en": "O'Hanlon Virginia"
+  },
+  "aliases": [
+    "Laura Virginia O'Hanlon Douglas"
+  ],
+  "role": {
+    "uk": "американська педагогиня, авторка листа до The Sun про Санта-Клауса",
+    "en": "American educator, author of the letter to The Sun about Santa Claus"
+  },
+  "summary": {
+    "uk": "Восьмирічною 1897 року запитала нью-йоркську газету The Sun, чи існує Санта-Клаус. Відповідь редакції стала однією з найвідоміших газетних колонок.",
+    "en": "At the age of eight, in 1897, she asked the New York newspaper The Sun whether Santa Claus exists. The reply became one of the best-known newspaper editorials."
+  },
+  "bio": {
+    "uk": "Вірджинія О'Генлон закінчила Гантерський коледж (1910) і магістратуру Колумбійського університету (1911), 1930 року захистила докторську дисертацію у Фордгемському університеті. Працювала в державних школах Нью-Йорка.\n\nЛисти про її дитяче запитання приходили до кінця життя, і вона відповідала, додаючи копію колонки Френсіса Черча. Померла 13 травня 1971 року у віці 81 року.",
+    "en": "Virginia O'Hanlon graduated from Hunter College (1910), took a master's degree at Columbia University (1911) and completed a doctorate at Fordham University in 1930. She worked in New York City public schools.\n\nLetters about her childhood question kept coming all her life, and she replied, enclosing a copy of Francis Church's editorial. She died on 13 May 1971 at the age of 81."
+  },
+  "facts": [
+    [
+      "Відома як",
+      "авторка листа до газети The Sun (1897)"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Virginia O'Hanlon"
+    ],
+    "check": [
+      "Hanlon"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://news.fordham.edu/?p=36846",
+    "quote": "Virginia O'Hanlon"
+  },
+  "sources": [
+    {
+      "title": "Fordham University: історія листа Вірджинії О'Генлон",
+      "url": "https://news.fordham.edu/?p=36846"
+    },
+    {
+      "title": "«Якщо це є в The Sun, то це правда»: найвідоміший лист до редакції",
+      "url": "https://news.promedia.report/article/yakshcho-tse-ie-v-the-sun-to-tse-pravda-naividomishyi-lyst-do-redaktsii"
+    }
+  ],
+  "updated": "2026-12-26"
+}

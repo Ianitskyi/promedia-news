@@ -1,0 +1,66 @@
+{
+  "slug": "francis-pharcellus-church",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Френсіс Фарселлус Черч",
+    "en": "Francis Pharcellus Church"
+  },
+  "sort": {
+    "uk": "Черч Френсіс Фарселлус",
+    "en": "Church Francis Pharcellus"
+  },
+  "aliases": [
+    "Френсіс Черч"
+  ],
+  "role": {
+    "uk": "американський журналіст і редактор (1839–1906)",
+    "en": "American journalist and editor (1839–1906)"
+  },
+  "summary": {
+    "uk": "Редакційний автор нью-йоркської газети The Sun, який 1897 року відповів восьмирічній Вірджинії О'Генлон: «Так, Вірджиніє, Санта-Клаус існує».",
+    "en": "Editorial writer at the New York newspaper The Sun who in 1897 answered eight-year-old Virginia O'Hanlon: \"Yes, Virginia, there is a Santa Claus.\""
+  },
+  "bio": {
+    "uk": "Френсіс Фарселлус Черч (1839–1906) народився в Рочестері (штат Нью-Йорк), 1859 року закінчив Колумбійський коледж. Під час Громадянської війни у США був воєнним кореспондентом газети The New York Times. Разом із братом Вільямом Черчем заснував літературний журнал The Galaxy.\n\nЗ 1874 року і до смерті працював у газеті The Sun. 21 вересня 1897 року вона надрукувала без підпису його відповідь на лист Вірджинії О'Генлон. Що автором був Черч, читачі дізналися лише після його смерті.",
+    "en": "Francis Pharcellus Church (1839–1906) was born in Rochester, New York, and graduated from Columbia College in 1859. During the American Civil War he was a war correspondent for The New York Times. With his brother William Church he founded the literary magazine The Galaxy.\n\nFrom 1874 until his death he worked at The Sun. On 21 September 1897 the paper printed, unsigned, his reply to Virginia O'Hanlon's letter. Readers learned that Church was the author only after his death."
+  },
+  "facts": [
+    [
+      "Роки життя",
+      "1839–1906"
+    ],
+    [
+      "Видання",
+      "The Sun, The New York Times, The Galaxy"
+    ]
+  ],
+  "photo": {
+    "wiki": [
+      "en:Francis Pharcellus Church"
+    ],
+    "check": [
+      "Church"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://encyclopedia.com/arts/educational-magazines/church-francis-pharcellus-1839-1906",
+    "quote": "Church, Francis Pharcellus 1839-1906"
+  },
+  "sources": [
+    {
+      "title": "Church, Francis Pharcellus 1839–1906, Encyclopedia.com",
+      "url": "https://encyclopedia.com/arts/educational-magazines/church-francis-pharcellus-1839-1906"
+    },
+    {
+      "title": "Fordham University: історія листа Вірджинії О'Генлон",
+      "url": "https://news.fordham.edu/?p=36846"
+    },
+    {
+      "title": "«Якщо це є в The Sun, то це правда»: найвідоміший лист до редакції",
+      "url": "https://news.promedia.report/article/yakshcho-tse-ie-v-the-sun-to-tse-pravda-naividomishyi-lyst-do-redaktsii"
+    }
+  ],
+  "updated": "2026-12-26"
+}
