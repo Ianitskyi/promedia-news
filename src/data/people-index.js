@@ -71,23 +71,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "akim-halimov",
-    "tag": "Акім Галімов",
-    "aliases": [],
-    "name": {
-      "uk": "Акім Галімов",
-      "en": "Akim Galimov"
-    },
-    "role": {
-      "uk": "журналіст, засновник фонду «Реальна історія»",
-      "en": "journalist, founder of the Real History foundation"
-    },
-    "summary": {
-      "uk": "Журналіст і автор історичних проєктів; його фонд «Реальна історія» опікується маєтком Покорщина в Козельці.",
-      "en": "Journalist and author of history projects; his Real History foundation looks after the Pokorshchyna estate in Kozelets."
-    }
-  },
-  {
     "slug": "alex-volkov",
     "tag": "Алекс Волков",
     "aliases": [

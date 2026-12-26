@@ -23,12 +23,26 @@
     "en": "Ukrainian journalist and producer at 1+1 media, founder and host of the Real History YouTube channel."
   },
   "bio": {
-    "uk": "Акім Галімов — український журналіст, продюсер 1+1 media, автор історичних проєктів. Серед них — «Україна. Повернення своєї історії» і «Таємниці великих українців».\n\n2022 року заснував проєкт «Реальна історія», який спростовує російські імперські міфи про Україну. У листопаді 2024 року його нагородили орденом «За заслуги» III ступеня.",
-    "en": "Akim Galimov is a Ukrainian journalist, producer at 1+1 media and author of history projects, including Ukraine: Reclaiming Its History and Secrets of Great Ukrainians.\n\nIn 2022 he founded Real History, a project that counters Russian imperial myths about Ukraine. In November 2024 he was awarded the Order of Merit, 3rd class."
+    "uk": "Акім Галімов — український журналіст, продюсер 1+1 media, автор історичних проєктів. Серед них — «Україна. Повернення своєї історії» і «Таємниці великих українців».\n\n2022 року заснував проєкт «Реальна історія», який спростовує російські імперські міфи про Україну. У листопаді 2024 року його нагородили орденом «За заслуги» III ступеня.\n\nЙого Фонд збереження національної спадщини «Реальна історія» із 2024 року опікується маєтком Покорщина в Козельці на Чернігівщині — козацькою садибою XVIII століття, пам'яткою національного значення. Восени 2026 року Чернігівська обласна рада передала садибний комплекс фонду в оренду на 49 років; фонд планує реставрацію й створення музейної інфраструктури.",
+    "en": "Akim Galimov is a Ukrainian journalist, producer at 1+1 media and author of history projects, including Ukraine: Reclaiming Its History and Secrets of Great Ukrainians.\n\nIn 2022 he founded Real History, a project that counters Russian imperial myths about Ukraine. In November 2024 he was awarded the Order of Merit, 3rd class.\n\nHis Real History national heritage foundation has looked after the Pokorshchyna estate in Kozelets, Chernihiv region — an 18th-century Cossack manor and a monument of national significance — since 2024. In autumn 2026 the Chernihiv regional council leased the estate to the foundation for 49 years; the foundation plans to restore it and open a museum."
   },
-  "facts": [],
+  "facts": [
+    [
+      "Фонд",
+      "«Реальна історія»"
+    ],
+    [
+      "Проєкт",
+      "маєток Покорщина, Козелець"
+    ]
+  ],
   "photo": {
-    "wiki": []
+    "url": "https://news.promedia.report/img/news/akim-halimov.jpg",
+    "author": "",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://www.facebook.com/photo.php?fbid=7471145779583530",
+    "sourceName": "Facebook Акіма Галімова"
   },
   "sources": [
     {
@@ -42,6 +56,10 @@
     {
       "title": "ТСН: новий історичний проєкт Акіма Галімова",
       "url": "https://tsn.ua/video/video-novini/akim-galimov-u-studiyi-snidanku-pro-noviy-istorichniy-proyekt-ukrayinski-palaci-zolota-doba.html"
+    },
+    {
+      "title": "ТСН: Маєток Покорщина на Чернігівщині переходить під опіку Акіма Галімова і його фонду на 49 років (16.11.2026)",
+      "url": "https://tsn.ua/ukrayina/mayetok-pokorshchyna-na-chernihivshchyni-perekhodyt-pid-opiku-akima-halimova-i-yoho-fondu-na-49-rokiv-3218239.html"
     }
   ],
   "nameEvidence": {
