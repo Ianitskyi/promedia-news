@@ -1,0 +1,215 @@
+{
+  "slug": "korol-charlz-zaklyk-ne-daty-tekhnolohiiam-zatmaryty-liudianist",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T00:58:20.201Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Фактичних помилок у тексті новини не знайдено: промову, дати, імена, десять принципів і учасників підтверджують джерела. Сам текст потребує лише дрібних правок: опис (excerpt) сильніший за джерело, посилання «The Independent» веде на передрук Yahoo, фразу про код і мікрочип перекладено майже дослівно без лапок. Вердикт major_fixes поставлено через правило про ілюстрації: у JSON записано, що скриншот надіслав редактор, але явного погодження саме цього кінцевого файлу немає. Якщо погодження є, його треба зафіксувати, і тоді вердикт — minor_fixes. Обкладинку переглянуто візуально. Саме відео не переглянуто: звірено назву, канал і кадри-мініатюри. Статтю The Guardian прочитано у PDF, а не на сайті.",
+    "factCheck": [
+      {
+        "claim": "Чарльз III у різдвяному зверненні 25 грудня закликав не дозволити новим технологіям затьмарити людяність",
+        "status": "confirmed",
+        "evidence": "У промові: «we must therefore never allow it to eclipse the brightest flame of all: that light of humanity within us». Дата — 25.12.2026.",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "fix": ""
+      },
+      {
+        "claim": "Різдвяне звернення британський монарх присвятив тому, що відрізняє людину від машини (excerpt)",
+        "status": "doubtful",
+        "evidence": "Це одна з тем: король сказав «This is what sets man apart from machine». Промова також про віру, Біблію, спільні цінності, візит до США. «Присвятив» — сильніше за джерело.",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "fix": "«У різдвяному зверненні британський монарх говорив і про те, що відрізняє людину від машини»."
+      },
+      {
+        "claim": "Повний текст промови опублікувало видання The Independent",
+        "status": "confirmed",
+        "evidence": "Yahoo News UK позначає матеріал як передрук The Independent (авторка Anna Loren). Оригінал на independent.co.uk містить той самий текст.",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "fix": "Поставити посилання на оригінал замість Yahoo."
+      },
+      {
+        "claim": "Можливості нових технологій майже безмежні: і величезна користь, і велика шкода",
+        "status": "confirmed",
+        "evidence": "«Their potential is almost limitless – both for tremendous good and also for great harm».",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "fix": ""
+      },
+      {
+        "claim": "The Guardian трактує ці слова як застереження щодо штучного інтелекту",
+        "status": "confirmed",
+        "evidence": "Заголовок: «warns against letting 'white heat' of AI eclipse…»; у лід винесено «artificial intelligence has the potential…». У самій промові слів AI чи artificial intelligence немає, тож атрибуція правильна.",
+        "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+        "fix": ""
+      },
+      {
+        "claim": "«Білий жар технологій» не має затьмарити світло людяності в нас",
+        "status": "confirmed",
+        "evidence": "«As the 'white heat of technology' burns ever brighter we must therefore never allow it to eclipse… that light of humanity within us».",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "fix": ""
+      },
+      {
+        "claim": "Вислів відомий у Британії завдяки колишньому прем'єр-міністрові Гарольду Вільсону",
+        "status": "confirmed",
+        "evidence": "The Guardian: «Echoing the famous words of the former prime minister Harold Wilson». Сама промова й The Independent Вільсона не згадують; рік і обставини вислову у відкритих джерелах не наведено.",
+        "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+        "fix": "Додати атрибуцію: «Як нагадує The Guardian, …»."
+      },
+      {
+        "claim": "Король зустрічає багато людей, які допомагають іншим; таку самовідданість не можна записати кодом чи вбудувати в мікрочип",
+        "status": "confirmed",
+        "evidence": "«meeting countless individuals…», «cannot be written in computer code or embedded in a microchip», «It is their selfless humanity; the desire to reach out to help others in need».",
+        "sourceUrl": "https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "fix": ""
+      },
+      {
+        "claim": "У вересні Чарльз III зібрав представників галузі ШІ в маєтку Дамфріс-хаус у Шотландії",
+        "status": "confirmed",
+        "evidence": "«In September, HM The King convened leading voices from the artificial intelligence sector at Dumfries House in Scotland».",
+        "sourceUrl": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+        "fix": ""
+      },
+      {
+        "claim": "На закритих обговореннях, які проводив Ditchley, напрацювали десять принципів",
+        "status": "confirmed",
+        "evidence": "«evolved through further confidential discussions facilitated by The Ditchley Foundation since September»; у документі десять пронумерованих принципів.",
+        "sourceUrl": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+        "fix": ""
+      },
+      {
+        "claim": "Принципи представили 4 грудня в Букінгемському палаці",
+        "status": "confirmed",
+        "evidence": "Реліз датовано «BUCKINGHAM PALACE, 4 December 2026»; подію відзначили прийомом короля в палаці.",
+        "sourceUrl": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+        "fix": ""
+      },
+      {
+        "claim": "До роботи долучилися фахівці Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft та Amazon",
+        "status": "confirmed",
+        "evidence": "«those who have contributed to the development of the Principles, including participants from Google DeepMind, Nvidia, OpenAI, Anthropic, Microsoft, Amazon and other major technology companies». Про підписання чи схвалення фонд не пише, і текст цього не стверджує.",
+        "sourceUrl": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai",
+        "fix": "Необов'язково: «представники» замість «фахівці» (у джерелі participants) і додати «та інших великих компаній»."
+      },
+      {
+        "claim": "Системи ШІ мають бути чесними та прозорими й говорити правду, наскільки можуть",
+        "status": "confirmed",
+        "evidence": "Принцип 7: «safe, honest, and transparent by design»; «should tell the truth as best they can, disclose what they are, what they are doing and what they have made».",
+        "sourceUrl": "https://ditchley-foundation.files.svdcdn.com/production/uploads/Documents/The-Dumfries-House-Principles-for-AI.pdf?v=1796666471&dm=1796666472",
+        "fix": ""
+      },
+      {
+        "claim": "Регуляторних вимог документ не встановлює",
+        "status": "confirmed",
+        "evidence": "«The aim of these principles is not to prescribe a regulatory system».",
+        "sourceUrl": "https://ditchley-foundation.files.svdcdn.com/production/uploads/Documents/The-Dumfries-House-Principles-for-AI.pdf?v=1796666471&dm=1796666472",
+        "fix": ""
+      },
+      {
+        "claim": "Звернення вперше записали в Гайгроуві, приватному маєтку короля",
+        "status": "confirmed",
+        "evidence": "The Guardian: «the first to be recorded at Highgrove House», «the king's private home away from his official residences».",
+        "sourceUrl": "https://www.theguardian.com/uk-news/2026/dec/25/kings-christmas-address-warns-against-letting-white-heat-of-ai-eclipse-light-of-humanity",
+        "fix": ""
+      },
+      {
+        "claim": "Традицію 1932 року започаткував його прадід Георг V, який виступив по радіо",
+        "status": "confirmed",
+        "evidence": "Сайт королівської родини: «started by The King's great-grandfather, King George V», 1932 рік, виступ на «wireless» із Сандрингему. У промові року немає.",
+        "sourceUrl": "https://www.royal.uk/the-christmas-broadcast",
+        "fix": "Додати посилання на royal.uk."
+      },
+      {
+        "claim": "Відео bye4uCV6LD4 — офіційне відео королівської родини",
+        "status": "confirmed",
+        "evidence": "YouTube oEmbed: назва «The King's Christmas Broadcast 2026», канал The Royal Family (@TheRoyalFamilyChannel). Мініатюри показують той самий костюм, краватку, ялинку й камін, що й обкладинка; точний кадр у відео не знайдено, бо відео не переглядали.",
+        "sourceUrl": "https://www.youtube.com/watch?v=bye4uCV6LD4",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "не можна записати комп'ютерним кодом чи вбудувати в мікрочип",
+        "likelySource": "Промова короля: «cannot be written in computer code or embedded in a microchip» — https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html",
+        "kind": "close_paraphrase",
+        "fix": "Атрибуція є, але це дослівний переклад. Узяти в лапки як цитату: Самовідданість, за його словами, «не можна записати комп'ютерним кодом чи вбудувати в мікрочип»."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Різдвяне звернення вперше записали в Гайгроуві",
+        "problem": "Двозначно: можна прочитати, ніби звернення загалом записали вперше.",
+        "fix": "«Цього року звернення вперше записали в Гайгроуві, приватному маєтку короля»."
+      },
+      {
+        "fragment": "Традицію 1932 року започаткував",
+        "problem": "Читається як «традицію 1932 року».",
+        "fix": "«Започаткував традицію його прадід Георг V: 1932 року він виступив по радіо»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій (16.12.2026)",
+        "fragment": "скриншот офіційного відео звернення, надіслав редактор 26.12.2026",
+        "fix": "Обов'язкова правка до випуску: показати редакторові кінцевий файл korol-charlz-rizdviane-zvernennia-2026.jpg і записати дослівне погодження. Те, що редактор надіслав файл, саме по собі не є зафіксованим погодженням."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела; не посилаємося на передруки",
+        "fragment": "[опублікувало](https://uk.news.yahoo.com/king-speech-read-charles-2026-151036588.html) видання The Independent",
+        "fix": "Замінити на оригінал: https://www.independent.co.uk/news/uk/home-news/kings-speech-2026-full-text-b3108417.html"
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує «переказано своїми словами»",
+        "fragment": "Промову переказано своїми словами: «не можна записати комп'ютерним кодом чи вбудувати в мікрочип»",
+        "fix": "Саме цей фрагмент — дослівний переклад. Оформити як цитату й виправити доказ у selfCheck."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "Традицію 1932 року започаткував його прадід Георг V, який виступив по радіо.",
+        "fix": "В абзаці немає джерела. Поставити посилання на https://www.royal.uk/the-christmas-broadcast"
+      },
+      {
+        "rule": "Людей при першій згадці — жирним",
+        "fragment": "його прадід Георг V",
+        "fix": "**Георг V** (Чарльза III і Гарольда Вільсона вже виділено)."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Король Чарльз закликав не дати технологіям затьмарити людяність",
+        "fix": "Для перекладів уточнити країну чи ім'я: «Britain's King Charles urges people not to let technology eclipse humanity»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У реченні про принцип для медіа додати, що ШІ має повідомляти, що він такий і що саме створив.",
+        "why": "Для медіа це найконкретніша частина сьомого принципу: вона стосується позначення створеного ШІ. Зараз її пропущено."
+      },
+      {
+        "suggestion": "Одним означенням пояснити, що таке Ditchley: фонд, який проводить закриті міжнародні дискусії.",
+        "why": "«Британський фонд» мало що каже читачеві без попередніх знань."
+      }
+    ],
+    "headlineOptions": [
+      "Король Чарльз закликав не дати технологіям затьмарити людяність",
+      "Король Чарльз у різдвяному зверненні застеріг від «білого жару технологій»",
+      "Чарльз III: нові технології можуть принести і велику користь, і велику шкоду"
+    ],
+    "illustration": [
+      {
+        "type": "video",
+        "what": "Офіційне відео звернення вже вставлено; канал The Royal Family підтверджено",
+        "whereInText": "Після абзацу про «білий жар технологій», залишити",
+        "sourceHint": "https://www.youtube.com/watch?v=bye4uCV6LD4"
+      },
+      {
+        "type": "photo",
+        "what": "Необов'язково: фото запуску принципів у Букінгемському палаці",
+        "whereInText": "Біля абзацу про Дамфріс-хаус",
+        "sourceHint": "https://www.ditchley.com/news/ditchley-launches-the-dumfries-house-principles-on-ai — автора й дозвіл треба з'ясувати, потрібне окреме погодження"
+      }
+    ]
+  }
+}
