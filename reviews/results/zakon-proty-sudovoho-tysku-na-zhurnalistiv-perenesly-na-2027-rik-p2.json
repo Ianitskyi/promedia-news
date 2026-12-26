@@ -1,0 +1,112 @@
+{
+  "slug": "zakon-proty-sudovoho-tysku-na-zhurnalistiv-perenesly-na-2027-rik",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T08:18:41.858Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено точно: заголовок, дек, умовне «має дозволити», закон про судоустрій, «суспільству», контекст про ЄС. Потрібна одна правка: «Його планують зареєструвати» читається як про Європейський акт, а не законопроєкт. Дві дрібні (необов'язкові): уточнити, що дев'ять справ ІМІ вперше зафіксував цьогоріч, і додати «народна депутатка» для Кравчук. Запозичень не виявлено. Фото переглянуто: на табличці «Ярослав Юрчишин», підпис відповідає.",
+    "factCheck": [
+      {
+        "claim": "Перше читання тепер очікують у січні–лютому 2027; раніше — до кінця 2026",
+        "status": "confirmed",
+        "evidence": "Нацрада",
+        "sourceUrl": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/",
+        "fix": ""
+      },
+      {
+        "claim": "«Має дозволити» швидко закривати справи й дати відповідачам правничу допомогу",
+        "status": "confirmed",
+        "evidence": "«Детектор медіа»: раннє закриття, безоплатна вторинна правнича допомога",
+        "sourceUrl": "https://detector.media/infospace/article/252919/",
+        "fix": ""
+      },
+      {
+        "claim": "ІМІ — громадська організація",
+        "status": "confirmed",
+        "evidence": "Сторінка «Хто ми»",
+        "sourceUrl": "https://imi.org.ua/about",
+        "fix": ""
+      },
+      {
+        "claim": "61 справа; дев'ять припали на цей рік, рекорд",
+        "status": "confirmed",
+        "evidence": "Цифри точні, але справи згруповано за роком першої фіксації ІМІ, а не подання позову",
+        "sourceUrl": "https://imi.org.ua/monitorings/imi-zafiksuvav-61-spravu-z-oznakamy-slapp-proty-media-v-ukrayini",
+        "fix": "Дев'ять із них ІМІ вперше зафіксував цьогоріч"
+      },
+      {
+        "claim": "Нерозв'язані питання: визначення, строки, правнича допомога, штрафи",
+        "status": "confirmed",
+        "evidence": "Нацрада",
+        "sourceUrl": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/",
+        "fix": ""
+      },
+      {
+        "claim": "Крат: ЦК, ЦПК, закон «Про судоустрій і статус суддів»",
+        "status": "confirmed",
+        "evidence": "Нацрада",
+        "sourceUrl": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/",
+        "fix": ""
+      },
+      {
+        "claim": "Висновки: комітет свободи слова 24.11, євроінтеграційний 17.12, головний комітет опрацьовує",
+        "status": "confirmed",
+        "evidence": "Картка законопроєкту",
+        "sourceUrl": "https://itd.rada.gov.ua/billinfo/Bills/Card/70850",
+        "fix": ""
+      },
+      {
+        "claim": "Кравчук — співавторка",
+        "status": "confirmed",
+        "evidence": "Серед ініціаторів у картці",
+        "sourceUrl": "https://itd.rada.gov.ua/billinfo/Bills/Card/70850",
+        "fix": ""
+      },
+      {
+        "claim": "Кравчук — заступниця голови Комітету з гуманітарної та інформаційної політики",
+        "status": "confirmed",
+        "evidence": "Досьє ProMedia (відкривається, 200); у джерелах новини посади немає, сторінка Ради не відкрилася (robots)",
+        "sourceUrl": "https://people.promedia.report/yevheniia-kravchuk/",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкт про EMFA планують зареєструвати в січні; обидва — в першому кластері",
+        "status": "confirmed",
+        "evidence": "Нацрада",
+        "sourceUrl": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Його планують зареєструвати в січні.",
+        "problem": "«Його» стоїть одразу після «акта… який захищає редакційну незалежність», тож читається, ніби в січні зареєструють сам Європейський акт",
+        "fix": "Відповідний законопроєкт планують зареєструвати в січні."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Найвища посада при першій згадці (необов'язково: у тексті не видно, що вона депутатка)",
+        "fragment": "заступниця голови Комітету з питань гуманітарної та інформаційної політики",
+        "fix": "народна депутатка, заступниця голови Комітету з питань гуманітарної та інформаційної політики"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Розгляд законопроєкту проти судового тиску на журналістів перенесли на 2027 рік"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Ярослав Юрчишин на круглому столі (наявна обкладинка)",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/"
+      }
+    ]
+  }
+}
