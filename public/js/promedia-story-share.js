@@ -23,7 +23,10 @@
   }
 
   function wrap(ctx, text, maxWidth, maxLines) {
-    var words = String(text).split(/\s+/), lines = [], line = "";
+    // Скорочення форми організації не відриваємо від назви: «ГО «ПроМедіа»» — в одному рядку (Андрій Яніцький, 26.12.2026).
+    // Ділимо лише за звичайними пробілами, тож нерозривний пробіл (\u00a0) тримає слова разом.
+    var glued = String(text).replace(/(^|[ \t])(ГО|ГС|БФ|МБФ|ВГО|ТОВ|ПП|ПрАТ|ПАТ|КП|NGO)[ \t]+/g, "$1$2\u00a0");
+    var words = glued.split(/[ \t\r\n]+/), lines = [], line = "";
     for (var i = 0; i < words.length; i++) {
       var test = line ? line + " " + words[i] : words[i];
       if (ctx.measureText(test).width > maxWidth && line) {
