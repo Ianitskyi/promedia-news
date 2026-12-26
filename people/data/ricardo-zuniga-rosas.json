@@ -1,0 +1,62 @@
+{
+ "slug": "ricardo-zuniga-rosas",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Рікардо Суньїга",
+  "en": "Ricardo Zúñiga"
+ },
+ "aliases": [
+  "Рікардо Суньїга Росас",
+  "Ricardo Zúñiga Rosas"
+ ],
+ "sort": {
+  "uk": "Суньїга Рікардо",
+  "en": "Zúñiga Ricardo"
+ },
+ "role": {
+  "uk": "фотограф і місцевий журналіст (Пуебла)",
+  "en": "Photographer and local journalist (Puebla)"
+ },
+ "summary": {
+  "uk": "35-річного мексиканського фотографа й журналіста застрелили в штаті Пуебла 29 серпня 2026 року.",
+  "en": "35-year-old Mexican photographer and journalist shot dead in Puebla on 29 August 2026."
+ },
+ "bio": {
+  "uk": "Рікардо Суньїга Росас — фотограф і місцевий журналіст, знімав культурні події й публікував фото, відео й зйомки з дрона у Facebook. У травні 2026 року він публічно повідомив, що невідомий вимагав припинити критику місцевої влади. 29 серпня 2026 року двоє чоловіків на мотоциклі застрелили 35-річного журналіста в його крамниці в селі Санта-Крус-Атопольтитлан (муніципалітет Теуїтсінго, Пуебла). RSF назвала його восьмим журналістом, убитим у Мексиці за рік."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "29 серпня 2026, Теуїтсінго (Пуебла)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Ricardo Zúñiga"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Mexico: Ricardo Zúñiga Rosas, eighth journalist murdered this year",
+   "url": "https://rsf.org/en/mexico-ricardo-z%C3%BA%C3%B1iga-rosas-eighth-journalist-murdered-year-publicly-reported-threats-linked-his"
+  },
+  {
+   "title": "CPJ: Ricardo Zúñiga shot dead in Puebla",
+   "url": "https://cpj.org/2026/09/ricardo-zuniga-shot-dead-in-puebla-sixth-mexican-journalist-killed-in-less-than-three-months/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://rsf.org/en/mexico-ricardo-z%C3%BA%C3%B1iga-rosas-eighth-journalist-murdered-year-publicly-reported-threats-linked-his",
+  "quote": "Ricardo Zúñiga Rosas, a 35-year-old photographer and local journalist, was killed on 29 August in the municipality of Tehuitzingo, in the state of Puebla, after publicly reporting threats linked to his reporting."
+ },
+ "updated": "2026-12-26"
+}

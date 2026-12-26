@@ -1,0 +1,54 @@
+{
+ "slug": "alex-serna",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Алекс Серна",
+  "en": "Alex Serna"
+ },
+ "sort": {
+  "uk": "Серна Алекс",
+  "en": "Serna Alex"
+ },
+ "role": {
+  "uk": "журналіст-еколог і активіст (Герреро)",
+  "en": "Environmental journalist and activist (Guerrero)"
+ },
+ "summary": {
+  "uk": "Мексиканський журналіст-еколог зник 20 червня 2026 року; його тіло знайшли в Сіуатанехо.",
+  "en": "Mexican environmental journalist who disappeared on 20 June 2026; his body was found in Zihuatanejo."
+ },
+ "bio": {
+  "uk": "Алекс Серна — мексиканський журналіст, активіст і автор контенту, писав про довкілля, воду й можливу корупцію в штаті Герреро. 20 червня 2026 року він зник, а 22 червня його тіло зі слідами катувань знайшли в курортному місті Сіуатанехо. Повне ім'я CPJ і RSF подають по-різному (Мануель Алехандро Мора Серна / Морено Серна)."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "червень 2026, Сіуатанехо"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Alex Serna"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Mexico",
+   "url": "https://cpj.org/mexico/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/mexico/",
+  "quote": "Alex Serna’s body was found June 22 in Zihuatanejo, in the southern state of Guerrero."
+ },
+ "updated": "2026-12-26"
+}

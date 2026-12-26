@@ -1,0 +1,62 @@
+{
+ "slug": "mateo-perez-rueda",
+ "group": "intl",
+ "country": "Колумбія",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Матео Перес Руеда",
+  "en": "Mateo Pérez Rueda"
+ },
+ "sort": {
+  "uk": "Перес Руеда Матео",
+  "en": "Pérez Rueda Mateo"
+ },
+ "role": {
+  "uk": "засновник і директор видання El Confidente (Ярумаль, Антіокія)",
+  "en": "Founder and director of El Confidente (Yarumal, Antioquia)"
+ },
+ "summary": {
+  "uk": "Молодого колумбійського журналіста вбили в травні 2026 року, коли він висвітлював бої в Антіокії.",
+  "en": "Young Colombian journalist killed in May 2026 while covering clashes in Antioquia."
+ },
+ "bio": {
+  "uk": "Матео Перес Руеда 2021 року заснував і очолював місцеве видання El Confidente в Ярумалі (департамент Антіокія). У травні 2026 року він поїхав до Брісеньйо висвітлювати бої колумбійської армії з угрупованням колишніх партизанів FARC, зник, а 8 травня його тіло знайшли. За даними CPJ, його вбили повстанці. Вік джерела подають по-різному: 24 (RSF) або 25 років (CPJ)."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "травень 2026, Брісеньйо (Антіокія)"
+  ],
+  [
+   "Редакція",
+   "El Confidente"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Mateo Pérez Rueda"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Colombia: RSF condemns the murder of Mateo Pérez Rueda",
+   "url": "https://www.ecoi.net/en/document/2140948.html"
+  },
+  {
+   "title": "CPJ: Mateo Pérez Rueda",
+   "url": "https://cpj.org/data/people/mateo-perez-rueda/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.ecoi.net/en/document/2140948.html",
+  "quote": "Mateo Pérez Rueda, 24, headed El Confidente, a local media outlet in Yarumal that he launched in 2021 and which counts 4,400 Facebook followers."
+ },
+ "updated": "2026-12-26"
+}

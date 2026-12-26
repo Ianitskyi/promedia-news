@@ -1457,6 +1457,11 @@ a.article-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px
 .article-cover-figure, .article-body .article-figure { margin: 0 0 22px; }
 .article-cover-figure .article-cover { margin-bottom: 0; }
 .article-body .article-figure img { display: block; margin: 0; }
+@media (max-width: 620px) {
+  .article-body .article-figure--chart { margin-left: -16px; margin-right: -16px; }
+  .article-body .article-figure--chart img { width: 100%; max-width: none; border-radius: 0; }
+  .article-body .article-figure--chart .article-caption { padding: 0 16px; }
+}
 .article-caption { margin: 7px 0 0; font-family: var(--sans); font-size: 12.5px; font-style: normal; line-height: 1.45; color: var(--muted); }
 .article-caption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }
 .article-caption em { font-style: normal; }
@@ -1802,6 +1807,11 @@ video.feed-lead-photo { background: transparent; }
 .read-also__label { display: block; font-size: .78em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-dark); margin-bottom: 4px; }
 .read-also__link { font-weight: 700; text-decoration: none; color: inherit; line-height: 1.35; }
 .read-also__link:hover { text-decoration: underline; }
+/* Блок «Від редакції» (:::note … :::), 26.12.2026 */
+.editor-note { margin: 2em 0 1.4em; padding: 18px 22px 6px; background: #e8f2fd; border: 2px solid #9cc4f0; border-left: 6px solid #257de0; border-radius: 10px; }
+.editor-note__label { display: block; font-size: .8em; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #1a5fae; margin-bottom: 8px; }
+.editor-note > p, .editor-note > figure { margin-top: 0; }
+.editor-note .article-figure { margin-left: 0; margin-right: 0; }
 .article-embed-frame { display: block; width: 100%; height: 640px; border: 0; background: #fff; }
 
 

@@ -1,0 +1,58 @@
+{
+ "slug": "osnel-esperance",
+ "group": "intl",
+ "country": "Гаїті",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Оснель Есперанс",
+  "en": "Osnel Espérance"
+ },
+ "sort": {
+  "uk": "Есперанс Оснель",
+  "en": "Espérance Osnel"
+ },
+ "role": {
+  "uk": "репортер Radio Uni FM (Порт-о-Пренс)",
+  "en": "Reporter for Radio Uni FM (Port-au-Prince)"
+ },
+ "summary": {
+  "uk": "Гаїтянського репортера викрали в Порт-о-Пренсі 13 березня 2026 року; за даними RSF, імовірно страчений.",
+  "en": "Haitian reporter abducted in Port-au-Prince on 13 March 2026; presumed executed, according to RSF."
+ },
+ "bio": {
+  "uk": "Оснель Есперанс — репортер Radio Uni FM, висвітлював новини, зокрема безпеку населення й рух банд у Порт-о-Пренсі. 13 березня 2026 року озброєні люди викрали його разом із колегою Жуніором Селестеном, коли вони працювали в центрі столиці Гаїті. За даними RSF, є вагомі підстави вважати, що обох стратили; тіл офіційно не знайдено."
+ },
+ "facts": [
+  [
+   "Викрадений",
+   "13 березня 2026, Порт-о-Пренс"
+  ],
+  [
+   "Редакція",
+   "Radio Uni FM"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Osnel Espérance"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Haiti: Portraits of Junior Célestin and Osnel Espérance",
+   "url": "https://rsf.org/en/haiti-portraits-junior-célestin-and-osnel-espérance-journalists-abducted-port-au-prince-and"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/?p=576524",
+  "quote": "Haitian journalist Osnel Espérance was abducted on March 13, 2026 while reporting in the capital city Port-au-Prince, along with fellow journalist Junior Célestin, according to Haitian media outlets Le Nouvelliste and VantBef Info"
+ },
+ "updated": "2026-12-26"
+}

@@ -2488,6 +2488,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "flip-colombia",
+    "tag": "Фонд за свободу преси (FLIP)",
+    "aliases": [
+      "FLIP",
+      "Fundación para la Libertad de Prensa",
+      "Фонд за свободу преси"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Колумбія",
+    "name": {
+      "uk": "Фонд за свободу преси (FLIP)",
+      "en": "Foundation for Press Freedom (FLIP)"
+    },
+    "type": {
+      "uk": "колумбійська організація на захист свободи преси",
+      "en": "Colombian press freedom organisation"
+    },
+    "summary": {
+      "uk": "Колумбійська неурядова організація, що з 1996 року документує напади на журналістів і захищає свободу преси.",
+      "en": "Colombian NGO that documents attacks on journalists and defends press freedom."
+    }
+  },
+  {
     "slug": "nieman-foundation",
     "tag": "Фонд Німана",
     "aliases": [
@@ -5079,7 +5103,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Лондонська неприбуткова організація, яка захищає свободу слова, видає журнал і проводить голосування в рейтингу «Тиран року».",
       "en": "London-based non-profit that defends freedom of expression, publishes a magazine and runs the Tyrant of the Year vote."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/index-on-censorship.png"
   },
   {
     "slug": "informer",

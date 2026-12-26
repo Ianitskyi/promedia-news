@@ -1,0 +1,56 @@
+{
+ "slug": "andres-solis",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "name": {
+  "uk": "Андрес Соліс",
+  "en": "Andrés Solís"
+ },
+ "sort": {
+  "uk": "Соліс Андрес",
+  "en": "Solís Andrés"
+ },
+ "role": {
+  "uk": "журналіст, член дорадчої ради мексиканського механізму захисту журналістів",
+  "en": "Journalist, member of the advisory council of Mexico's journalist protection mechanism"
+ },
+ "summary": {
+  "uk": "Мексиканський журналіст і експерт із захисту журналістів.",
+  "en": "Mexican journalist and expert on journalist protection."
+ },
+ "bio": {
+  "uk": "Андрес Соліс — мексиканський журналіст, член дорадчої ради федерального механізму захисту правозахисників і журналістів, автор «Посібника із самозахисту для журналістів». У 2026 році він розповів CPJ, що механізм останнім часом відхиляє близько 80% заявок на захист."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Дорадча рада механізму захисту (Мексика)"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Andrés Solís"
+  ]
+ },
+ "sources": [
+  {
+   "title": "La Nación (Парагвай): No hay una nota que valga la vida",
+   "url": "https://www.lanacion.com.py/gran-diario-domingo/2025/11/02/no-hay-una-nota-que-valga-la-vida/"
+  },
+  {
+   "title": "CPJ: Amid spike in journalist killings in Mexico",
+   "url": "https://cpj.org/2026/08/amid-spike-in-journalist-killings-in-mexico-cpj-urges-federalizing-cases-to-end-impunity/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.lanacion.com.py/gran-diario-domingo/2025/11/02/no-hay-una-nota-que-valga-la-vida/",
+  "quote": "El experto mexicano Andrés Solís habla del proceso que se vivió en su país, uno de los más riesgosos para el ejercicio del trabajo de prensa en el mundo, a fin de salvaguardar el derecho a la información y a su vez velar por la integridad de los periodistas."
+ },
+ "updated": "2026-12-26"
+}

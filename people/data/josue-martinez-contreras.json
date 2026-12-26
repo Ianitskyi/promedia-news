@@ -1,0 +1,62 @@
+{
+ "slug": "josue-martinez-contreras",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Хосуе Мартінес",
+  "en": "Josué Martínez"
+ },
+ "aliases": [
+  "Хосуе Мартінес Контрерас",
+  "Josué Martínez Contreras"
+ ],
+ "sort": {
+  "uk": "Мартінес Хосуе",
+  "en": "Martínez Josué"
+ },
+ "role": {
+  "uk": "засновник новинного сайту Noticias San Martín Texmelucan (Пуебла)",
+  "en": "Founder of Noticias San Martín Texmelucan (Puebla)"
+ },
+ "summary": {
+  "uk": "39-річного мексиканського журналіста застрелили біля дому в штаті Пуебла 16 липня 2026 року.",
+  "en": "39-year-old Mexican journalist shot dead near his home in Puebla on 16 July 2026."
+ },
+ "bio": {
+  "uk": "Хосуе Мартінес Контрерас заснував і очолював новинний сайт у Facebook Noticias San Martín Texmelucan. 16 липня 2026 року двоє чоловіків на мотоциклі застрелили 39-річного журналіста за кілька метрів від його дому в штаті Пуебла. CPJ назвав його четвертим журналістом, убитим у Мексиці за трохи більше ніж місяць."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "16 липня 2026, Пуебла"
+  ],
+  [
+   "Редакція",
+   "Noticias San Martín Texmelucan"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Josué Martínez"
+  ]
+ },
+ "sources": [
+  {
+   "title": "La Opinión: Los periodistas asesinados en 2026 en América Latina",
+   "url": "https://laopinion.com/2026/07/24/los-periodistas-asesinados-en-2026-en-america-latina"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.latintimes.com/espanol/mexico-ocupa-el-lugar-160-en-seguridad-para-periodistas-la-sip-explica-por-que-es-alarmante-545516",
+  "quote": "Josué Martínez Contreras, director de Noticias San Martín Texmelucan, asesinado a balazos en julio en Puebla"
+ },
+ "updated": "2026-12-26"
+}

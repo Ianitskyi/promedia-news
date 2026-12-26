@@ -1,0 +1,58 @@
+{
+ "slug": "carlos-castro",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Карлос Кастро",
+  "en": "Carlos Castro"
+ },
+ "sort": {
+  "uk": "Кастро Карлос",
+  "en": "Castro Carlos"
+ },
+ "role": {
+  "uk": "керівник новинного сайту Código Norte Veracruz",
+  "en": "Head of Código Norte Veracruz news site"
+ },
+ "summary": {
+  "uk": "25-річного мексиканського журналіста застрелили в ресторані в Поса-Ріці 8 січня 2026 року.",
+  "en": "25-year-old Mexican journalist shot dead in a restaurant in Poza Rica on 8 January 2026."
+ },
+ "bio": {
+  "uk": "Карлос Кастро керував новинним сайтом у Facebook Código Norte Veracruz і писав про кримінал у місті Поса-Ріка (штат Веракрус); також був кореспондентом місцевої газети Noreste. 8 січня 2026 року 25-річного журналіста застрелили, коли він обідав у ресторані в Поса-Ріці. За даними CPJ, у 2024 році він мав заходи державного захисту, але вони припинилися після того, як він виїхав із Веракруса."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "8 січня 2026, Поса-Ріка"
+  ],
+  [
+   "Редакція",
+   "Código Norte Veracruz"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Carlos Castro"
+  ]
+ },
+ "sources": [
+  {
+   "title": "CPJ: Mexican reporter’s death continues pattern of impunity",
+   "url": "https://cpj.org/2026/01/mexican-reporters-death-continues-pattern-of-impunity-after-6-journalists-killed-last-year/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/2026/01/mexican-reporters-death-continues-pattern-of-impunity-after-6-journalists-killed-last-year/",
+  "quote": "“The brutal killing of Carlos Castro is a shocking reminder of the violence against the press in Veracruz, one of the deadliest states in the country with the most violence against journalists in the western hemisphere,” said Jan-Albert Hootsen,"
+ },
+ "updated": "2026-12-26"
+}

@@ -263,7 +263,11 @@
   },
   "anonimnyi-virsh-z-yakoho-pochavsia-suchasnyi-santa": {
     "removeTags": [
-      "Ексклюзив"
+      "Ексклюзив",
+      "Різдвяні історії 1/6"
+    ],
+    "addTags": [
+      "Різдвяні історії 1/7"
     ]
   },
   "trybunal-za-kremlivski-hroshi-shcho-znaishly-zhurnalisty-kiborg": {
@@ -1269,5 +1273,38 @@
   },
   "promedia-zbyraie-200-tysiach-na-tekhniku-dlia-komunikatsiinykiv-ppo-akvila": {
     "isImportant": true
+  },
+  "toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal": {
+    "addTags": [
+      "Різдвяні історії 2/7"
+    ]
+  },
+  "yakshcho-tse-ie-v-the-sun-to-tse-pravda-naividomishyi-lyst-do-redaktsii": {
+    "removeTags": [
+      "Різдвяні історії 4/6"
+    ],
+    "addTags": [
+      "Різдвяні історії 3/7"
+    ]
+  },
+  "shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo": {
+    "addTags": [
+      "Різдвяні історії 4/7"
+    ]
+  },
+  "pisni-shcho-narodylysia-z-novyn-chastyna-1": {
+    "addTags": [
+      "Різдвяні історії 5/7"
+    ]
+  },
+  "pisni-shcho-narodylysia-z-novyn-chastyna-2": {
+    "addTags": [
+      "Різдвяні історії 6/7"
+    ]
+  },
+  "te-same-shcho-i-shchoroku-shcho-svit-dyvytsia-v-novorichnu-nich": {
+    "addTags": [
+      "Різдвяні історії 7/7"
+    ]
   }
 }

@@ -1,7 +1,7 @@
 ---
 title: Editorial standards
 description: How the ProMedia newsroom works: fact-checking, sourcing, impartiality, working with artificial intelligence and correcting mistakes.
-updated: 25 December 2026
+updated: 26 December 2026
 updatedLabel: Last updated
 ---
 
@@ -15,8 +15,8 @@ Most news stories on the site are written by artificial intelligence from a brie
 
 1. **The newsroom chooses the topic and the sources.** People decide what is news: AI publishes nothing on its own initiative.
 2. **AI writes a draft** to our standards: it checks facts against primary sources, names its sources and writes neutrally.
-3. **A second AI checks the text independently.** Before an editor sees it, the text is reviewed by a separate system that took no part in writing it: fact-checking, plagiarism, style and presentation. News stories are checked at least once, long articles three times.
-4. **A human makes the decision.** The editor reads the final version, makes changes and gives permission to publish. Without that permission, nothing is published.
+3. **A human makes the decision.** The editor reads the text, makes changes and gives permission to publish. Without that permission, nothing is published.
+4. **A second AI checks the text independently.** After the editor approves the text and before it is published, it is reviewed twice by a separate system that took no part in writing it: fact-checking, plagiarism, style and presentation. This applies to both news stories and articles. If the review changes the substance, the editor approves the changes again.
 5. **We label these texts.** Each one says that it was prepared with the help of AI and who made the decision to publish it.
 
 We do not generate photos or illustrations with AI: our texts use only real photographs, documents and data. The newsroom, not the machine, is responsible for every published text.
@@ -47,7 +47,7 @@ We do not generate photos or illustrations with AI: our texts use only real phot
 - **Full names, no initials.** At first mention we explain who each person is and why they matter to the story.
 - **We explain the unfamiliar.** For international readers we explain Ukrainian realities: where a city is, what an organisation does.
 - **We do not impose conclusions.** A news story ends with the last fact or the background, not with the newsroom's verdict.
-- **Language versions.** Texts are published in Ukrainian, English and Crimean Tatar, as well as German, Polish, French and Japanese. Facts, figures and links are the same in every version.
+- **Language versions.** Texts are published in Ukrainian, English and Crimean Tatar, as well as German, Polish, French and Japanese. Facts, figures and links are the same in every version. Japanese texts are translated by AI without human proofreading, and each of them carries a note about the AI translation.
 
 ## Craft and storytelling techniques
 

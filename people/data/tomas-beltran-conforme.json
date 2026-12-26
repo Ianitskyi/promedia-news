@@ -1,0 +1,62 @@
+{
+ "slug": "tomas-beltran-conforme",
+ "group": "intl",
+ "country": "Еквадор",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Томас Бельтран Конформе",
+  "en": "Tomás Beltrán Conforme"
+ },
+ "sort": {
+  "uk": "Бельтран Конформе Томас",
+  "en": "Beltrán Conforme Tomás"
+ },
+ "role": {
+  "uk": "засновник і редактор новинної сторінки Calcetines (Кальсета)",
+  "en": "Founder and editor of Calcetines news page (Calceta)"
+ },
+ "summary": {
+  "uk": "Еквадорського журналіста застрелили біля дому в Кальсеті 8 листопада 2026 року.",
+  "en": "Ecuadorian journalist shot dead outside his home in Calceta on 8 November 2026."
+ },
+ "bio": {
+  "uk": "Томас Бельтран Конформе 2023 року заснував у Facebook місцеву новинну сторінку Calcetines у місті Кальсета (провінція Манабі). У квітні 2026 року він звинуватив місцеву посадовицю в незаконному збагаченні, почав отримувати погрози й за допомогою RSF тимчасово виїхав; з 2025 року був у програмі захисту прокуратури. 8 листопада 2026 року озброєні люди застрелили його, коли він паркувався біля свого дому в Кальсеті."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "8 листопада 2026, Кальсета"
+  ],
+  [
+   "Редакція",
+   "Calcetines"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Tomás Beltrán Conforme"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Ecuador: Journalist Tomas Beltran murdered despite warnings and protective measures",
+   "url": "https://rsf.org/en/ecuador-journalist-tomas-beltran-murdered-despite-warnings-and-protective-measures"
+  },
+  {
+   "title": "CPJ: Tomás Beltrán Conforme",
+   "url": "https://cpj.org/data/people/tomas-beltran-conforme/"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://cpj.org/data/people/tomas-beltran-conforme/",
+  "quote": "Tomás Beltrán Conforme, the founder and editor of the online news site Calcetines, was shot and killed in the town of Calceta in western Ecuador on November 8, 2026, according to news reports and the Quito-based free press group Fundamedios."
+ },
+ "updated": "2026-12-26"
+}

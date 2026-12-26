@@ -1,0 +1,58 @@
+{
+ "slug": "junior-celestin",
+ "group": "intl",
+ "country": "Гаїті",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Жуніор Селестен",
+  "en": "Junior Célestin"
+ },
+ "sort": {
+  "uk": "Селестен Жуніор",
+  "en": "Célestin Junior"
+ },
+ "role": {
+  "uk": "репортер Radio Télévision Megastar (Порт-о-Пренс)",
+  "en": "Reporter for Radio Télévision Megastar (Port-au-Prince)"
+ },
+ "summary": {
+  "uk": "Гаїтянського репортера викрали в Порт-о-Пренсі 13 березня 2026 року; за даними RSF, імовірно страчений.",
+  "en": "Haitian reporter abducted in Port-au-Prince on 13 March 2026; presumed executed, according to RSF."
+ },
+ "bio": {
+  "uk": "Жуніор Селестен — репортер Radio Télévision Megastar, висвітлював політичні й культурні новини. Колеги описували його RSF як спокійного й відданого роботі журналіста. 13 березня 2026 року озброєні люди викрали його разом із колегою Оснелем Есперансом, коли вони працювали в центрі Порт-о-Пренса. За даними RSF, є вагомі підстави вважати, що обох стратили; тіл офіційно не знайдено."
+ },
+ "facts": [
+  [
+   "Викрадений",
+   "13 березня 2026, Порт-о-Пренс"
+  ],
+  [
+   "Редакція",
+   "Radio Télévision Megastar"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Junior Célestin"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Haiti: Portraits of Junior Célestin and Osnel Espérance",
+   "url": "https://rsf.org/en/haiti-portraits-junior-célestin-and-osnel-espérance-journalists-abducted-port-au-prince-and"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://wtop.com/world/2026/03/families-of-2-journalists-kidnapped-in-gang-controlled-area-of-haiti-plead-for-details/",
+  "quote": "Junior Célestin of Radio Television Megastar and Osnel Espérance of Radio Uni FM were reporting in downtown Port-au-Prince on Friday when they were taken, according to Radio Uni FM."
+ },
+ "updated": "2026-12-26"
+}

@@ -1,0 +1,58 @@
+{
+ "slug": "juan-david-gamez",
+ "group": "intl",
+ "country": "Мексика",
+ "kind": "journalist",
+ "memorial": true,
+ "life": "† 2026",
+ "name": {
+  "uk": "Хуан Давид Гамес",
+  "en": "Juan David Gámez"
+ },
+ "sort": {
+  "uk": "Гамес Хуан Давид",
+  "en": "Gámez Juan David"
+ },
+ "role": {
+  "uk": "власник новинного порталу Táctica SS (Нуево-Леон)",
+  "en": "Owner of Táctica SS news site (Nuevo León)"
+ },
+ "summary": {
+  "uk": "Мексиканського журналіста застрелили в місті Гарсія (Нуево-Леон) 18 березня 2026 року.",
+  "en": "Mexican journalist shot dead in García, Nuevo León, on 18 March 2026."
+ },
+ "bio": {
+  "uk": "Хуан Давид Гамес вів місцевий новинний сайт Táctica SS і писав про безпеку, корупцію, наркоугруповання й поліцейські операції в штаті Нуево-Леон. 18 березня 2026 року його застрелили в районі Валле-де-Лінкольн у місті Гарсія. За даними RSF, слідство розглядало погрози смертю, які журналіст отримував; державного захисту він не мав."
+ },
+ "facts": [
+  [
+   "Загинув",
+   "18 березня 2026, Гарсія (Нуево-Леон)"
+  ],
+  [
+   "Редакція",
+   "Táctica SS"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Juan David Gámez"
+  ]
+ },
+ "sources": [
+  {
+   "title": "RSF: Dos comunicadores baleados en dos días en México",
+   "url": "https://rsf.org/es/dos-comunicadores-baleados-en-dos-días-en-méxico-las-medidas-de-protección-siguen-siendo-precarias"
+  },
+  {
+   "title": "ПроМедіа: Чому бути журналістом у Мексиці небезпечно",
+   "url": "https://news.promedia.report/article/chomu-nainebezpechnisha-dlia-zhurnalistiv-kraina-svitu-ne-voiuie"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://rsf.org/es/dos-comunicadores-baleados-en-dos-días-en-méxico-las-medidas-de-protección-siguen-siendo-precarias",
+  "quote": "El 18 de marzo de 2026, Juan David Gámez fue asesinado a tiros en el barrio Valle de Lincoln, en García, en el estado norteño de Nuevo León."
+ },
+ "updated": "2026-12-26"
+}
