@@ -1,0 +1,52 @@
+{
+  "slug": "pakystan-zakryv-biuro-al-jazeera",
+  "title": "Пакистан закрив бюро Al Jazeera й заборонив телемережі працювати в країні",
+  "excerpt": "Влада посилається на документи й водночас обурюється тим, як катарська телемережа назвала бойовиків. Al Jazeera вимагає скасувати рішення.",
+  "tags": [
+    "Новини",
+    "Al Jazeera",
+    "цензура",
+    "свобода слова"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2026-12-26",
+  "bodyMd": "Влада Пакистану 25 грудня закрила бюро катарської телемережі Al Jazeera в Ісламабаді. Її журналісти більше не можуть працювати в країні.\n\nПро це повідомила [сама Al Jazeera](https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau). Телемережа вимагає негайно скасувати рішення і називає його ==«серйозною ескалацією, що підриває свободу преси й незалежність журналістики»==.\n\nОфіційна причина — документи. Дозволи на роботу бюро видали у 2016 та 2017 роках, а нового погодження телемережа не отримала попри нагадування, передає [Arab News](https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096) пояснення пакистанської Ради з інвестицій.\n\nВодночас влада незадоволена тим, як Al Jazeera висвітлювала напад на гірничий проєкт Реко-Дік у провінції Белуджистан 5 грудня. Тоді загинули троє іноземців і п'ятеро пакистанців. Міністр інформації **Аттаулла Тарар** назвав «вкрай осудним і неприйнятним» те, що телемережа писала про нападників як про «бійців» і «сепаратистів», [повідомляє агентство AP](https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack). Проте міністр запевняє, що питання дозволів із цими претензіями не пов'язане.\n\nЗа даними міністерства, 9 грудня воно вимагало від телемережі виправлення, але відповіді не отримало, пише [BBC](https://www.bbc.com/news/articles/cqz00rxr929lo).\n\nЦе не перший конфлікт. На початку серпня Пакистан заблокував сайт Al Jazeera після матеріалів про протести й вибори в підконтрольній йому частині Кашміру, повідомляла [міжнародна організація «Репортери без кордонів»](https://rsf.org/en/pakistan-news-blackout-kashmir-symptomatic-intensifying-crackdown-media).\n\nТого ж місяця влада зобов'язала іноземні медіа реєструватися й отримувати дозвіл на роботу журналістів за межами Ісламабада, Карачі й Лахора. Акредитацію можуть забрати за дії «проти ідеології, суверенітету, безпеки чи громадського порядку Пакистану», цитує правила [Комітет захисту журналістів](https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/).\n\n---\n\n*За матеріалами Al Jazeera, BBC, AP, Arab News, «Репортерів без кордонів» і Комітету захисту журналістів.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Заява телемережі, дата й цитата — https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau ; дозволи «у 2016 та 2017 роках» — https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096 ; «9 грудня воно вимагало від телемережі виправлення» — BBC, PDF від редактора"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Вимогу про виправлення подано зі слів відомства: «За даними міністерства, 9 грудня воно вимагало»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання на заяву самої телемережі: https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що це за медіа: «катарської телемережі Al Jazeera»; організацію названо повністю: «Репортери без кордонів»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Ім'я й посада за AP: «Міністр інформації **Аттаулла Тарар**»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Дослівно лише короткі цитати в лапках, зокрема «вкрай осудним і неприйнятним»"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/al-jazeera-logo-cover.jpg",
+    "alt": "Золотавий логотип Al Jazeera: арабська каліграфія у формі краплі на білому тлі",
+    "sourceUrl": "https://network.aljazeera.net/themes/custom/partner/logo.svg",
+    "licence": "логотип з офіційного сайту Al Jazeera Media Network; розміщено посередині на білому тлі, інших змін немає",
+    "caption": {
+      "uk": "Логотип Al Jazeera. Зображення: [Al Jazeera Media Network](https://network.aljazeera.net/en)."
+    },
+    "altEn": "Golden Al Jazeera logo: Arabic calligraphy in the shape of a drop on a white background",
+    "altCrh": "Al Jazeera altın logotipi: beyaz fonda tamçı şeklinde arab hattatlığı"
+  }
+}
