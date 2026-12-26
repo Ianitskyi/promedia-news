@@ -4971,8 +4971,8 @@ export const BRANDS = [
       "en": "British freedom of expression organisation"
     },
     "summary": {
-      "uk": "Лондонська неприбуткова організація, яка захищає свободу слова, видає журнал і щороку проводить голосування за тирана року.",
-      "en": "London-based non-profit that defends freedom of expression, publishes a magazine and runs the annual Tyrant of the Year vote."
+      "uk": "Лондонська неприбуткова організація, яка захищає свободу слова, видає журнал і проводить голосування в рейтингу «Тиран року».",
+      "en": "London-based non-profit that defends freedom of expression, publishes a magazine and runs the Tyrant of the Year vote."
     }
   },
   {
