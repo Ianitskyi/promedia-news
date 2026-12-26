@@ -30,6 +30,9 @@ function loadAtlas() {
 }
 export const ATLAS_CARDS = loadAtlas();
 const atlasUrl = (id, lang) => `${ATLAS}${lang === "uk" ? "" : "/" + lang}/media/${id}`;
+// Картки на Карті медійних спільнот (communities.promedia.report): id — поле "id" з data/communities.json репозиторію promedia-communities.
+const COMMUNITIES = "https://communities.promedia.report";
+const communitiesUrl = (id, lang) => `${COMMUNITIES}${lang === "uk" ? "" : "/" + lang}/media/?id=${encodeURIComponent(id)}`;
 const CONTACTS = "https://promedia.report/#contacts";
 const args = new Set(process.argv.slice(2));
 const OFFLINE = args.has("--offline");
@@ -85,6 +88,7 @@ export function loadBrands(dir = DATA) {
     if (!/^\d{4}-\d{2}-\d{2}$/.test(b.updated)) throw new Error(`${b.slug}: дата оновлення має бути YYYY-MM-DD`);
     if (!b.bio.uk) throw new Error(`${b.slug}: немає bio.uk`);
     if (b.support && !b.support.uk) throw new Error(`${b.slug}: у полі support немає тексту uk`);
+    if (b.communities !== undefined && (!Array.isArray(b.communities) || !b.communities.length || b.communities.some(id => typeof id !== "string" || !id.trim()))) throw new Error(`${b.slug}: communities — непорожній список id карток Карти спільнот`);
     if (b.atlas !== undefined) {
       if (!Array.isArray(b.atlas) || !b.atlas.length || b.atlas.some(id => !/^atlas-[a-z0-9-]+$/.test(id))) throw new Error(`${b.slug}: atlas — непорожній список ідентифікаторів atlas-…`);
       const unknown = ATLAS_CARDS.size ? b.atlas.filter(id => !ATLAS_CARDS.has(id)) : [];
@@ -271,7 +275,7 @@ const T = {
     mentionsCount: n => `${n} ${plural(n, ["згадка", "згадки", "згадок"])}`,
     note: "Досьє компілятивне: його складено з відкритих джерел, перелічених вище, і з матеріалів ПроМедіа.",
     fix: "Помітили неточність або хочете доповнити? Напишіть нам", logo: "Логотип", license: "ліцензія",
-    country: "Країна", type: "Тип", website: "Сайт", atlas: "Реєстр Нацради", bioLang: "", people: "Люди ПроМедіа", peopleLead: "Досьє на журналістів і медійників →",
+    country: "Країна", type: "Тип", website: "Сайт", atlas: "Реєстр Нацради", communities: "Карта спільнот", communityLink: "Спільнота медіа", bioLang: "", people: "Люди ПроМедіа", peopleLead: "Досьє на журналістів і медійників →",
     showAll: n => `Показати всі ${n} ${plural(n, ["бренд", "бренди", "брендів"])}`, moreMentions: n => `Ще ${n} ${plural(n, ["згадка", "згадки", "згадок"])}`
   },
   en: {
@@ -283,7 +287,7 @@ const T = {
     mentionsCount: n => `${n} ${n === 1 ? "mention" : "mentions"}`,
     note: "This profile is compiled from the open sources listed above and from ProMedia materials.",
     fix: "Spotted an error or want to add something? Contact us", logo: "Logo", license: "licence",
-    country: "Country", type: "Type", website: "Website", atlas: "National Council registry", bioLang: "The full profile is currently available in Ukrainian.", people: "ProMedia People", peopleLead: "Profiles of journalists →",
+    country: "Country", type: "Type", website: "Website", atlas: "National Council registry", communities: "Communities map", communityLink: "Media community", bioLang: "The full profile is currently available in Ukrainian.", people: "ProMedia People", peopleLead: "Profiles of journalists →",
     showAll: n => `Show all ${n} brands`, moreMentions: n => `${n} more ${n === 1 ? "mention" : "mentions"}`
   },
   // Кримськотатарський інтерфейс: потрібна вичитка носієм мови.
@@ -296,7 +300,7 @@ const T = {
     mentionsCount: n => `${n} añılma`,
     note: "Dosye yuqarıda kösterilgen açıq menbalardan ve ProMedia materiallarından toplandı.",
     fix: "Hata körseñiz ya da bir şey qoşmaq isteseñiz, bizge yazıñız", logo: "Logotip", license: "litsenziya",
-    country: "Memleket", type: "Tip", website: "Sayt", atlas: "Milliy Şura reyestri", bioLang: "Tam dosye şimdilik ukrain tilinde.", people: "ProMedia insanları", peopleLead: "Jurnalistler aqqında dosyeler →",
+    country: "Memleket", type: "Tip", website: "Sayt", atlas: "Milliy Şura reyestri", communities: "Cemiyetler haritası", communityLink: "Mediya cemiyeti", bioLang: "Tam dosye şimdilik ukrain tilinde.", people: "ProMedia insanları", peopleLead: "Jurnalistler aqqında dosyeler →",
     showAll: n => `Episi ${n} brendni köster`, moreMentions: n => `Daa ${n} añılma`
   }
 };
@@ -395,6 +399,13 @@ ${sorted.map(b => card(b, wiki[b.slug]?.logo, (mentions.get(b.slug) || []).lengt
 }
 
 // Посилання на картки Атласу медіа: там реєстраційні дані Нацради (особа чи компанія, на яку оформлено медіа, види діяльності).
+// Посилання на спільноту медіа на Карті медійних спільнот (рішення Андрія Яніцького, 26.12.2026).
+function communitiesRow(b, lang) {
+  if (!b.communities?.length) return "";
+  const links = b.communities.map(id => `<a href="${esc(communitiesUrl(id, lang))}">${T[lang].communityLink}</a> <span aria-hidden="true">↗</span>`);
+  return `<dt>${T[lang].communities}</dt><dd>${links.join("<br>")}</dd>`;
+}
+
 function atlasRow(b, lang) {
   if (!b.atlas?.length) return "";
   const links = b.atlas.map(id => `<a href="${atlasUrl(id, lang)}">${esc(ATLAS_CARDS.get(id)?.name || { uk: "Атлас медіа", en: "Media Atlas", crh: "Mediya Atlası" }[lang])}</a> <span aria-hidden="true">↗</span>`);
@@ -408,7 +419,7 @@ function brandPage(b, wikiInfo, mentions, lang, related = []) {
   const logo = wikiInfo?.logo;
   const factRows = [...(b.facts || [])];
   factRows.push([t.country, countryFor(b, lang)]);
-  const facts = `<section class="pp-facts"><h2>${t.facts}</h2><dl>${factRows.map(([k, v]) => `<dt>${esc(factKey(k, lang))}</dt><dd>${esc(v)}</dd>`).join("")}${b.website ? `<dt>${t.website}</dt><dd><a href="${esc(b.website)}" rel="noopener">${esc(hostOf(b.website))}</a></dd>` : ""}${atlasRow(b, lang)}</dl></section>`;
+  const facts = `<section class="pp-facts"><h2>${t.facts}</h2><dl>${factRows.map(([k, v]) => `<dt>${esc(factKey(k, lang))}</dt><dd>${esc(v)}</dd>`).join("")}${b.website ? `<dt>${t.website}</dt><dd><a href="${esc(b.website)}" rel="noopener">${esc(hostOf(b.website))}</a></dd>` : ""}${atlasRow(b, lang)}${communitiesRow(b, lang)}</dl></section>`;
   const mentionItem = a => `<li><a href="${NEWS}${prefix(lang)}/article/${a.slug}">${esc((lang === "en" && a.titleEn) || (lang === "crh" && a.titleCrh) || a.title)}</a>${a.date ? ` <time datetime="${a.date}">${fmtDate(a.date, lang)}</time>` : ""}</li>`;
   const restMentions = mentions.slice(PREVIEW);
   const mentionHtml = mentions.length ? `<section class="pp-mentions"><h2>${t.mentions}</h2><ul>${mentions.slice(0, PREVIEW).map(mentionItem).join("")}</ul>${restMentions.length ? `<details class="bb-details"><summary>${esc(t.moreMentions(restMentions.length))}</summary><ul>${restMentions.map(mentionItem).join("")}</ul></details>` : ""}</section>` : "";
@@ -581,6 +592,7 @@ async function main() {
       slug: b.slug, url: `${SITE}/${b.slug}/`, name: b.name, aliases: b.aliases || [], group: b.group, kind: b.kind, country: { uk: b.country, en: COUNTRY_EN[b.country] },
       type: b.type, summary: b.summary, website: b.website || null, updated: b.updated, logo: wiki[b.slug]?.logo || null,
       atlas: (b.atlas || []).map(id => ({ id, url: atlasUrl(id, "uk") })),
+      communities: (b.communities || []).map(id => ({ id, url: communitiesUrl(id, "uk") })),
       articles: (mentions.get(b.slug) || []).map(a => a.slug), sources: [...b.sources, ...(wiki[b.slug]?.pages || [])]
     }))
   };

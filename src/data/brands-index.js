@@ -21,28 +21,6 @@ export const BRANDS = [
     }
   },
   {
-    "slug": "realna-istoriia",
-    "tag": "«Реальна історія»",
-    "aliases": [
-      "Реальна історія"
-    ],
-    "group": "ua",
-    "kind": "online",
-    "country": "Україна",
-    "name": {
-      "uk": "«Реальна історія»",
-      "en": "Real History"
-    },
-    "type": {
-      "uk": "YouTube-канал про історію України",
-      "en": "YouTube channel about the history of Ukraine"
-    },
-    "summary": {
-      "uk": "Український проєкт і YouTube-канал Акіма Галімова про історію України.",
-      "en": "Ukrainian project and YouTube channel by Akim Galimov about the history of Ukraine."
-    }
-  },
-  {
     "slug": "yak-ne-staty-ovochem",
     "tag": "«Як не стати овочем»",
     "aliases": [
@@ -1701,6 +1679,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "poltavska-khvylia",
+    "tag": "Полтавська хвиля",
+    "aliases": [
+      "Poltava Wave"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Полтавська хвиля",
+      "en": "Poltavska Khvylia"
+    },
+    "type": {
+      "uk": "полтавське онлайн-медіа",
+      "en": "Poltava online outlet"
+    },
+    "summary": {
+      "uk": "Полтавське медіа корисних і конструктивних матеріалів, створене групою незалежних журналістів.",
+      "en": "Poltava outlet of useful and constructive journalism, founded by a group of independent journalists."
+    }
+  },
+  {
     "slug": "radio-kultura",
     "tag": "Радіо Культура",
     "aliases": [],
@@ -1762,6 +1762,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Українська інформаційна агенція й новинний сайт.",
       "en": "Ukrainian news agency and news site."
+    }
+  },
+  {
+    "slug": "realna-istoriia",
+    "tag": "Реальна історія",
+    "aliases": [
+      "Реальна історія з Акімом Галімовим"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Реальна історія",
+      "en": "Real History"
+    },
+    "type": {
+      "uk": "український YouTube-канал про історію і фонд збереження спадщини",
+      "en": "Ukrainian history YouTube channel and heritage foundation"
+    },
+    "summary": {
+      "uk": "YouTube-канал журналіста Акіма Галімова про історію України; однойменний фонд опікується маєтком Покорщина в Козельці.",
+      "en": "Journalist Akim Galimov's YouTube channel on Ukrainian history; the foundation of the same name looks after the Pokorshchyna estate in Kozelets."
     }
   },
   {
