@@ -13111,6 +13111,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "thomas-nast",
+    "tag": "Томас Наст",
+    "aliases": [],
+    "name": {
+      "uk": "Томас Наст",
+      "en": "Thomas Nast"
+    },
+    "role": {
+      "uk": "карикатурист Harper's Weekly",
+      "en": "cartoonist for Harper's Weekly"
+    },
+    "summary": {
+      "uk": "Американський політичний карикатурист XIX століття, один із творців сучасного образу Санта-Клауса.",
+      "en": "American political cartoonist of the 19th century who helped create the modern image of Santa Claus."
+    }
+  },
+  {
     "slug": "tomas-bella",
     "tag": "Томаш Белла",
     "aliases": [

@@ -1,0 +1,51 @@
+{
+  "slug": "thomas-nast",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Томас Наст",
+    "en": "Thomas Nast"
+  },
+  "sort": {
+    "uk": "Наст Томас",
+    "en": "Nast Thomas"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "карикатурист Harper's Weekly",
+    "en": "cartoonist for Harper's Weekly"
+  },
+  "summary": {
+    "uk": "Американський політичний карикатурист XIX століття, один із творців сучасного образу Санта-Клауса.",
+    "en": "American political cartoonist of the 19th century who helped create the modern image of Santa Claus."
+  },
+  "bio": {
+    "uk": "Томас Наст (1840–1902) — американський карикатурист. Народився в Ландау в Баварії, дитиною переїхав до Нью-Йорка. З 1862 до 1886 року малював для тижневика Harper's Weekly.\n\nВикривав корупцію нью-йоркського політика Вільяма Твіда, закріпив слона як символ Республіканської партії, зробив для журналу 33 малюнки із Сантою. Помер у Гуаякілі, де був генеральним консулом США.",
+    "en": "Thomas Nast (1840–1902) was an American cartoonist. Born in Landau, Bavaria, he moved to New York as a child and drew for Harper's Weekly from 1862 to 1886.\n\nHe campaigned against the corruption of the New York politician William Tweed, popularized the elephant as the symbol of the Republican Party and made 33 drawings of Santa for the magazine. He died in Guayaquil, where he was US consul general."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Thomas Nast"
+    ],
+    "check": [
+      "Nast"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Ohio State University: Thomas Nast",
+      "url": "https://library.osu.edu/site/thomasnast/thomas-nast-1840-1902/"
+    },
+    {
+      "title": "Массачусетське історичне товариство: Santa Claus in Camp",
+      "url": "https://masshist.org/object-of-the-month/objects/december-2020-2020-12-01"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://library.osu.edu/site/thomasnast/?p=275",
+    "quote": "Thomas Nast was born in Landau, Germany, on September 26, 1840"
+  },
+  "updated": "2026-12-26"
+}
