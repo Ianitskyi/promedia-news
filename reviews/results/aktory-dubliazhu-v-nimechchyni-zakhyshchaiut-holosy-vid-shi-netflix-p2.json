@@ -1,0 +1,85 @@
+{
+  "slug": "aktory-dubliazhu-v-nimechchyni-zakhyshchaiut-holosy-vid-shi-netflix",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T18:58:13.582Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Зауваження проходу 1 внесено, нові факти підтверджено. Лишилися дрібні мовні правки: двозначне «вона», рід абревіатури VDS, «За ним, контракт», повтор підзаголовка в першому абзаці. Варто також назвати фірму, що готувала висновок: у ній працює адвокат Матті Клемма.",
+    "factCheck": [
+      {
+        "claim": "Нова угода не змінює умов щодо ШІ (Serienjunkies)",
+        "status": "confirmed",
+        "evidence": "Стаття від 17.11.2026: «Die umstrittenen KI-Klauseln … bleiben unangetastet». Видання справді пише про серіали.",
+        "sourceUrl": "https://www.serienjunkies.de/news/serien/netflix-zahlt-deutschen-synchronsprechern-mehr-die-ki-klauseln-bleiben-94593744.html",
+        "fix": ""
+      },
+      {
+        "claim": "Клонувати голос можна лише з окремої згоди і за гроші",
+        "status": "confirmed",
+        "evidence": "Serienjunkies: цифрові копії й синтетичні голоси лише за прямою згодою та за окрему оплату.",
+        "sourceUrl": "https://www.serienjunkies.de/news/serien/netflix-zahlt-deutschen-synchronsprechern-mehr-die-ki-klauseln-bleiben-94593744.html",
+        "fix": ""
+      },
+      {
+        "claim": "Назва «Федеральна спілка акторів» (BFFS)",
+        "status": "confirmed",
+        "evidence": "Bundesverband Schauspiel e.V., «Die Schauspielgewerkschaft»; переклад прийнятний.",
+        "sourceUrl": "https://www.bffs.de/information-zu-bffs-netflix-vertraegen-zu-regeln-fuer-den-einsatz-von-ki/",
+        "fix": ""
+      },
+      {
+        "claim": "Назва «Спілка німецьких дикторів» (VDS)",
+        "status": "confirmed",
+        "evidence": "Verband Deutscher Sprecher:innen e.V.; переклад точний.",
+        "sourceUrl": "https://www.sprecherverband.de/aktuelles/rechtsgutachten-netflix-vertrag-gefaehrdet-existenzgrundlage-deutscher-synchronsprecherinnen/",
+        "fix": ""
+      },
+      {
+        "claim": "Ключові умови контракту недійсні або незаконні",
+        "status": "confirmed",
+        "evidence": "«Zentrale Klauseln des Vertrags sind unwirksam oder rechtswidrig».",
+        "sourceUrl": "https://www.sprecherverband.de/aktuelles/rechtsgutachten-netflix-vertrag-gefaehrdet-existenzgrundlage-deutscher-synchronsprecherinnen/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Умов щодо ШІ вона не змінює",
+        "problem": "«Вона» читається як профспілка, а не угода.",
+        "fix": "Умов щодо ШІ угода не змінює"
+      },
+      {
+        "fragment": "За ним, контракт дає компанії права",
+        "problem": "Незграбний зв'язок.",
+        "fix": "За цим висновком, контракт дає компанії права"
+      },
+      {
+        "fragment": "З січня компанія платитиме їм більше, але умова про навчання ШІ на голосах лишається. Німецький голос Джейсона Момоа готує позов.",
+        "problem": "Підзаголовок майже дослівно повторює перший абзац.",
+        "fix": "Частина акторів відмовляється працювати з компанією, а німецький голос Джейсона Момоа готує позов."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Абревіатуру іноземної організації не узгоджуємо в роді. Посилання лишити на слові «розповіла».",
+        "fragment": "На початку вересня VDS розповіло, що поскаржилося на Netflix",
+        "fix": "На початку вересня спілка розповіла, що поскаржилася на Netflix"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "«…замовило юридичний висновок» → «…замовило юридичний висновок у фірми Spirit Legal», а «сказав адвокат актора Йонас Каль» → «сказав адвокат актора Йонас Каль із тієї самої фірми Spirit Legal».",
+        "why": "Висновок готувала фірма, де працює адвокат Матті Клемма. Читачеві варто знати, що це не стороння оцінка."
+      }
+    ],
+    "headlineOptions": [
+      "Актори дубляжу в Німеччині захищають свої голоси від ШІ Netflix"
+    ],
+    "illustration": []
+  }
+}
