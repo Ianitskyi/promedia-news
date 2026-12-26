@@ -153,7 +153,10 @@ export function markdownToHtml(md) {
       const next = (lines[captionAt] || "").trim();
       const caption = /^\*[^*].*[^*]\*$/.test(next) ? next.slice(1, -1) : "";
       if (caption) i = captionAt;
-      htmlBlocks.push('<figure class="article-figure">' + inline(line) +
+      // Інфографіки й карти (alt починається з «Інфографіка» / «Карта» / «Infographic» / «Map»)
+      // на телефоні показуємо на всю ширину екрана, без бічних полів.
+      const isChart = /^(Інфографіка|Карта|Infographic|Map)(?=[\s:]|$)/i.test(image[1].trim());
+      htmlBlocks.push('<figure class="article-figure' + (isChart ? " article-figure--chart" : "") + '">' + inline(line) +
         (caption ? '<figcaption class="article-caption">' + inline(caption) + "</figcaption>" : "") + "</figure>");
       continue;
     }
