@@ -41,5 +41,10 @@
   "wiki": [
     "en:Index on Censorship"
   ],
-  "updated": "2026-12-26"
+  "updated": "2026-12-26",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/index-on-censorship.png",
+    "sourceName": "Index on Censorship",
+    "sourceUrl": "https://www.indexoncensorship.org"
+  }
 }

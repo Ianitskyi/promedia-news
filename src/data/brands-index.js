@@ -5079,7 +5079,8 @@ export const BRANDS = [
     "summary": {
       "uk": "Лондонська неприбуткова організація, яка захищає свободу слова, видає журнал і проводить голосування в рейтингу «Тиран року».",
       "en": "London-based non-profit that defends freedom of expression, publishes a magazine and runs the Tyrant of the Year vote."
-    }
+    },
+    "logo": "https://brands.promedia.report/logos/index-on-censorship.png"
   },
   {
     "slug": "informer",
