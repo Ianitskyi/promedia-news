@@ -245,7 +245,7 @@
         pa.setAttribute("tabindex", "-1");
         pa.setAttribute("aria-hidden", "true");
         var pimg = document.createElement("img");
-        pimg.src = absoluteNewsUrl(photo); pimg.alt = ""; pimg.loading = "lazy";
+        pimg.src = absoluteNewsUrl(item.coverMobile && photo === item.coverImageUrl ? item.coverMobile : photo); pimg.alt = ""; pimg.loading = "lazy";
         if (item.coverPosition) pimg.style.objectPosition = item.coverPosition.mobile;
         pa.appendChild(pimg);
         li.appendChild(pa);
@@ -284,7 +284,19 @@
       }
       if (hero.coverFit === "contain") { img.style.objectFit = "contain"; img.style.background = "#f1f2fa"; }
       img.className = "pm-news-lead-photo";
-      media.appendChild(img);
+      // Окрема версія для телефона (cover.variants.mobile): до 620 px браузер бере її замість широкого колажу.
+      if (hero.coverMobile && cover === hero.coverImageUrl) {
+        var pic = document.createElement("picture");
+        pic.style.display = "contents";
+        var source = document.createElement("source");
+        source.media = "(max-width: 620px)";
+        source.srcset = absoluteNewsUrl(hero.coverMobile);
+        pic.appendChild(source);
+        pic.appendChild(img);
+        media.appendChild(pic);
+      } else {
+        media.appendChild(img);
+      }
       // Відео-обкладинка (беззвучна петля): фото лишається постером; не вмикаємо при «зменшити рух» і економії трафіку.
       var reduceMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
       var saveData = navigator.connection && navigator.connection.saveData;
@@ -297,7 +309,7 @@
         video.src = absoluteNewsUrl(hero.coverVideo);
         video.setAttribute("aria-label", img.alt);
         video.style.cssText = img.style.cssText;
-        media.replaceChild(video, img);
+        img.parentNode.replaceChild(video, img);
         img = video;
         media.style.position = "relative";
         if (hero.coverAnimated) {
@@ -311,7 +323,7 @@
         var blur = document.createElement("img");
         blur.className = "pm-news-lead-blur";
         blur.src = img.src; blur.alt = ""; blur.setAttribute("aria-hidden", "true");
-        media.insertBefore(blur, img);
+        img.parentNode.insertBefore(blur, img);
         media.classList.add("pm-news-lead-media--portrait");
       });
       main.appendChild(media);

@@ -413,6 +413,8 @@ ${entries.slice(0, 1000).join("\n")}
       coverVideo: /^\/img(-storage)?\/[a-z0-9/_-]+\.(mp4|webm)$/i.test(coverMetadata(a.cover_crop_data).video || "") ? coverMetadata(a.cover_crop_data).video : "",
       coverAnimated: coverMetadata(a.cover_crop_data).animated === true,
       coverPosition: coverPosition(coverMetadata(a.cover_crop_data)),
+      // Окрема версія обкладинки для телефона (cover.variants.mobile, 26.12.2026) — для віджета на promedia.report.
+      coverMobile: /^\/img\/[\w./-]+\.(jpe?g|png|webp)$/i.test((coverMetadata(a.cover_crop_data).variants || {}).mobile || "") ? coverMetadata(a.cover_crop_data).variants.mobile : "",
       tags: parseJsonArray(a.tags),
       relatedMediaIds: parseJsonArray(a.related_media_ids),
       isImportant: Boolean(a.is_important),

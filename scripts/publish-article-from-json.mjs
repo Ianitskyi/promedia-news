@@ -261,7 +261,7 @@ function coverMeta(a) {
   // Версії обкладинки під екрани й соцмережі (26.12.2026): cover.variants = {mobile, social}, файли в public/img/.
   if (c.variants) {
     const v = {};
-    for (const k of ['mobile', 'social']) {
+    for (const k of ['mobile', 'social', 'story']) {
       const u = c.variants[k];
       if (!u) continue;
       if (!/^\/img\/[\w./-]+\.(jpe?g|png|webp)$/i.test(u) || !existsSync(join('public', u))) throw Error(`cover.variants.${k}: file not found in public/: ${u} (${a.slug})`);
