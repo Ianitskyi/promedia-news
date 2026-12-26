@@ -1,0 +1,97 @@
+{
+  "slug": "novyi-harri-potter-spodobavsia-bilshosti-krytykiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T03:36:13.465Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Числа, дати, імена й розклад підтверджено, хибних фактів немає. Бажано уточнити: 200 млн доларів TheWrap — це оцінка бюджету запуску з доходу компанії-виробника; фраза «найчарівніше телебачення» є лише в заголовку рецензії The Guardian; «бездушна спроба заробити» в автора TheWrap стоїть із застереженням «у найгіршому разі». Сторінку YouTube, досьє Роулінг і статтю для «Читайте також» рецензент відкрити не зміг.",
+    "factCheck": [
+      {
+        "claim": "«Найчарівніше телебачення, яке можна уявити», — так назвав серіал Майкл Гоґан",
+        "status": "doubtful",
+        "evidence": "Фраза є лише в заголовку рецензії, у тексті автора її немає.",
+        "sourceUrl": "https://www.aol.co.uk/articles/harry-potter-philosopher-stone-review-104550000.html",
+        "fix": "Приписати фразу заголовку рецензії."
+      },
+      {
+        "claim": "Він вважає серіал «бездушною спробою заробити»",
+        "status": "doubtful",
+        "evidence": "У тексті: «At worst, it's a soulless cash grab».",
+        "sourceUrl": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-review-hbo/",
+        "fix": "Додати «в найгіршому разі»."
+      },
+      {
+        "claim": "за 2024 і 2025 роки на серіал пішло приблизно 200 мільйонів доларів",
+        "status": "doubtful",
+        "evidence": "Це дохід Plum Jam Productions, який TheWrap трактує як бюджет запуску; HBO відмовилася від коментаря.",
+        "sourceUrl": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-tv-show-budget/",
+        "fix": "Подати як оцінку витрат на запуск."
+      },
+      {
+        "claim": "83% рецензій на Rotten Tomatoes, 80% у фільму 2001 року",
+        "status": "confirmed",
+        "evidence": "CBR: 83% із 23 рецензій, у фільму 80%.",
+        "sourceUrl": "https://www.cbr.com/hbo-harry-potter-season-1-rotten-tomatoes-score/",
+        "fix": ""
+      },
+      {
+        "claim": "69 балів зі 100 від критиків і 7,1 з 10 від глядачів",
+        "status": "confirmed",
+        "evidence": "Збігається зі сторінкою Metacritic у ніч на 26 грудня.",
+        "sourceUrl": "https://www.metacritic.com/tv/harry-potter/",
+        "fix": ""
+      },
+      {
+        "claim": "Фільм 2001 року коштував 125 мільйонів і зібрав понад мільярд",
+        "status": "confirmed",
+        "evidence": "Бюджет 125 000 000, збори за всі випуски 1 028 538 783 долари.",
+        "sourceUrl": "https://www.boxofficemojo.com/title/tt0241527/credits",
+        "fix": ""
+      },
+      {
+        "claim": "понад 277 мільйонів переглядів трейлера за 48 годин",
+        "status": "confirmed",
+        "evidence": "Дані HBO, наведені Collider.",
+        "sourceUrl": "https://collider.com/hbo-harry-potter-series-trailer-record-277-million-views/",
+        "fix": "Додати «за даними HBO»."
+      },
+      {
+        "claim": "Роулінг не прийшла на прем'єру 16 грудня через сімейні справи",
+        "status": "confirmed",
+        "evidence": "Підтверджено; вона також згадала, що не любить червоних доріжок.",
+        "sourceUrl": "https://www.fastcompany.com/91660017/harry-potter-hbo-series-has-been-mired-in-controversy-for-months-ahead-of-its-christmas-release-heres-the-latest",
+        "fix": ""
+      },
+      {
+        "claim": "щопонеділка о 3:00 до 8 лютого: 4, 11, 18 і 25 січня, 1 і 8 лютого",
+        "status": "confirmed",
+        "evidence": "Розклад підтверджують HBO Max і ZN.UA; усі дати — понеділки.",
+        "sourceUrl": "https://help.hbomax.com/ua-uk/Answer/Detail/000002823",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "На його думку, він ближчий до книжок і веселіший за фільми.",
+        "problem": "«Його» і «він» стосуються різного.",
+        "fix": "На думку критика, серіал ближчий до книжок і захопливіший за фільми."
+      },
+      {
+        "fragment": "Чейз Гатчинсон із TheWrap",
+        "problem": "Не сказано, хто це.",
+        "fix": "критик Чейз Гатчинсон з американського видання TheWrap"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Новий «Гаррі Поттер» сподобався більшості критиків"
+    ],
+    "illustration": []
+  }
+}
