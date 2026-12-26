@@ -2570,7 +2570,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   <p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
   <h1>${escapeHtml(title)}</h1>
   ${articleMeta(article, lang, Date.now(), "article").replace('<p class="article-date">', `<p class="article-date">${rubricTags.length ? rubricTags.map(t => `<a class="article-rubric${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join(" · ") + " · " : ""}`)}
-  ${articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl, coverFocus: coverFocusPoint(article, lang) })}
+  ${articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl: coverVariant(article, lang, "mobile") || coverUrl, coverFocus: coverFocusPoint(article, lang) })}
   ${cover}
   ${listenPlayer(article, lang)}
   <div class="article-body">${withGoogleSourceStrip(bodyHtmlContent, lang)}</div>
