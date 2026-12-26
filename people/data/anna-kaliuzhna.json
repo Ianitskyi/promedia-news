@@ -1,0 +1,53 @@
+{
+ "slug": "anna-kaliuzhna",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Анна Калюжна",
+  "en": "Anna Kaliuzhna"
+ },
+ "sort": {
+  "uk": "Калюжна Анна",
+  "en": "Kaliuzhna Anna"
+ },
+ "aliases": [
+  "Anna Kalyuzhna"
+ ],
+ "role": {
+  "uk": "воєнна кореспондентка Slidstvo.Info та «Новинарні»",
+  "en": "war correspondent for Slidstvo.Info and Novynarnia"
+ },
+ "summary": {
+  "uk": "Воєнна кореспондентка, пише з фронту для Slidstvo.Info та «Новинарні».",
+  "en": "War correspondent reporting from the front for Slidstvo.Info and Novynarnia."
+ },
+ "bio": {
+  "uk": "Анна Калюжна — воєнна кореспондентка, працює зі Slidstvo.Info та «Новинарнею».\n\nУ березні 2026 року, після її допису у Facebook із критикою розширення штурмових полків, журналістка зазнала кампанії онлайн-цькування. Поліція відкрила провадження щодо погроз; Комітет захисту журналістів (CPJ) закликав українську владу ретельно розслідувати тиск на неї."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "Slidstvo.Info, «Новинарня»"
+  ],
+  [
+   "Тема",
+   "війна, репортажі з фронту"
+  ]
+ ],
+ "nameEvidence": {
+  "url": "https://imi.org.ua/en/news/police-opens-investigation-into-death-threats-to-anna-kaliuzhna",
+  "quote": "War correspondent Anna Kaliuzhna, who was targeted an online harrassment campaign in early March"
+ },
+ "sources": [
+  {
+   "title": "ІМІ: Police opens investigation into death threats to Anna Kaliuzhna (2026)",
+   "url": "https://imi.org.ua/en/news/police-opens-investigation-into-death-threats-to-anna-kaliuzhna"
+  },
+  {
+   "title": "CPJ: Journalist Anna Kalyuzhna harassed over Facebook post on Ukraine assault regiments (27.03.2026)",
+   "url": "https://cpj.org/2026/03/journalist-anna-kalyuzhna-harassed-over-facebook-post-on-ukraine-assault-regiments/"
+  }
+ ],
+ "updated": "2026-12-26"
+}
