@@ -1546,6 +1546,20 @@ function coverCaption(article, lang, bodyMd) {
   return { caption: "", bodyMd };
 }
 
+// Окремі версії обкладинки під екрани й соцмережі (рішення Андрія Яніцького, 26.12.2026):
+// cover.variants у JSON → cover_crop_data.variants = {mobile: "/img/…" (4:3, телефон), social: "/img/…" (1200×630)}.
+function coverVariant(article, lang, key) {
+  const v = articleCoverMetadata(article, lang).variants;
+  const u = v && v[key];
+  return typeof u === "string" && /^\/img\/[\w./-]+\.(jpe?g|png|webp)$/i.test(u) ? u : "";
+}
+
+// На вузьких екранах (до 620 px) браузер бере мобільну версію; display:contents не ламає розмітку картки.
+function withMobileCover(article, lang, imgHtml) {
+  const m = coverVariant(article, lang, "mobile");
+  return m ? `<picture style="display:contents"><source media="(max-width: 620px)" srcset="${escapeHtml(m)}" />${imgHtml}</picture>` : imgHtml;
+}
+
 function articleCover(article, lang) {
   if (lang === "crh" && article.cover_image_url_crh) return article.cover_image_url_crh;
   return (lang === "en" || AI_LANGS.has(lang)) && article.cover_image_url_en
@@ -2315,7 +2329,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
       <img class="feed-lead-blur" src="${escapeHtml(cover)}" alt="" aria-hidden="true" />
       ${heroVideo
         ? loopVideoTag({ src: heroVideo, poster: cover, className: "feed-lead-photo", style: articleFocalStyle(hero, lang, "desktop"), label: articleCoverAlt(hero, lang, title), lang })
-        : `<img class="feed-lead-photo" fetchpriority="high" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-media--portrait')" />`}
+        : withMobileCover(hero, lang, `<img class="feed-lead-photo" fetchpriority="high" src="${escapeHtml(cover)}" alt="${escapeHtml(articleCoverAlt(hero, lang, title))}"${articleFocalStyle(hero, lang, "desktop")} loading="eager" onload="if(this.naturalHeight/this.naturalWidth>=0.9)(this.closest('.feed-lead-media')||this.parentNode).classList.add('feed-lead-media--portrait')" />`)}
       ${heroVideo ? animatedBadge(heroMeta, lang) : ""}
     </a>` : "";
   const excerpt = articleExcerpt(hero, lang);
@@ -2327,7 +2341,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
   // стоїть у стрічці з фото (фото в списку сховане на комп'ютері).
   const itemPhoto = (a) => {
     const c = frontPage && a.card_style === "hero" && !articleCoverMetadata(a, lang).hideMobile ? articleCover(a, lang) : "";
-    return c ? `<a class="feed-lead-item-photo" href="${href(a)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(c)}" alt=""${articleFocalStyle(a, lang, "feed")} loading="lazy" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-item-photo--portrait')" /></a>` : "";
+    return c ? `<a class="feed-lead-item-photo" href="${href(a)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(coverVariant(a, lang, "mobile") || c)}" alt=""${articleFocalStyle(a, lang, "feed")} loading="lazy" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-item-photo--portrait')" /></a>` : "";
   };
   const item = (a, extra) => { const photo = itemPhoto(a); return `<li class="feed-lead-item${a.is_important ? " feed-lead-item--important" : ""}${isPinned(a) ? " feed-lead-item--pinned" : ""}${photo ? " feed-lead-item--photo" : ""}${extra}">${pinMark(a)}${photo}${leadMeta(a, lang, isPinned(a) || isTop ? "feed" : "list")}<a href="${href(a)}">${escapeHtml(articleTitle(a, lang))}</a></li>`; };
   const newer = side.filter(isNewer);
@@ -2544,7 +2558,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const coverImg = coverUrl
     ? (coverVideo
       ? `<span class="pm-live-frame pm-live-frame--article pm-video-frame${liveClasses(coverMeta)}">${loopVideoTag({ src: coverVideo, poster: coverUrl, className: "article-cover", style: articleFocalStyle(article, lang, "desktop"), label: coverAlt, lang })}${animatedBadge(coverMeta, lang)}</span>`
-      : liveFrame(coverMeta, `<img class="article-cover" src="${escapeHtml(coverUrl)}" fetchpriority="high" loading="eager" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`, " pm-live-frame--article"))
+      : liveFrame(coverMeta, withMobileCover(article, lang, `<img class="article-cover" src="${escapeHtml(coverUrl)}" fetchpriority="high" loading="eager" alt="${escapeHtml(coverAlt)}"${articleFocalStyle(article, lang, "desktop")} />`), " pm-live-frame--article"))
     : "";
   const coverFramed = coverImg && seriesFrameClass(tags) ? `<span class="pm-xmas-frame pm-xmas-frame--article">${coverImg}</span>` : coverImg;
   const cover = coverImg && coverCaptionText
@@ -2583,7 +2597,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
     title: `${title} — ${pick(SITE_NAME, lang)}`,
     description: excerpt,
     url: articleUrl,
-    ogImage: preview || coverUrl || undefined,
+    ogImage: coverVariant(article, lang, "social") || preview || coverUrl || undefined,
     ogType: "article",
     publishedAt: article.published_at,
     modifiedAt: article.updated_at || undefined,

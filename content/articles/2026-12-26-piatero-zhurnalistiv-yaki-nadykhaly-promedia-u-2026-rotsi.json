@@ -22,7 +22,7 @@
     "Реальна історія"
   ],
   "cover": {
-    "url": "/img/news/piatero-zhurnalistiv-2026-cover-v3.jpg",
+    "url": "/img/news/piatero-zhurnalistiv-2026-cover-v4.jpg",
     "sourceUrl": "https://www.facebook.com/photo.php?fbid=7471145779583530",
     "licence": "колаж ProMedia з фото з публічних сторінок героїв у Facebook та Instagram (джерела кожного фото — у підписах у тексті); надіслав Андрій Яніцький 23.12.2026",
     "alt": "Колаж із п'яти портретів: Акім Галімов, Олександра Горчинська, Вікторія Губарева, Анна Калюжна, Марія Тристан",
@@ -32,7 +32,11 @@
       "crh": "Akim Galimov, Oleksandra Horçınska, Viktoriya Hubareva, Anna Kalüjna, Mariya Trıstan. Fotoresim: qaramanlarnıñ Facebook saifeleri; Viktoriya Hubarevanıñ Instagram saifesi."
     },
     "altEn": "Collage of five portraits: Akim Galimov, Oleksandra Horchynska, Viktoriia Hubareva, Anna Kaliuzhna, Mariia Trystan",
-    "altCrh": "Beş portretten kollaj: Akim Galimov, Oleksandra Horçınska, Viktoriya Hubareva, Anna Kalüjna, Mariya Trıstan"
+    "altCrh": "Beş portretten kollaj: Akim Galimov, Oleksandra Horçınska, Viktoriya Hubareva, Anna Kalüjna, Mariya Trıstan",
+    "variants": {
+      "mobile": "/img/news/piatero-zhurnalistiv-2026-cover-v4-mobile.jpg",
+      "social": "/img/news/piatero-zhurnalistiv-2026-cover-v4-social.jpg"
+    }
   },
   "relatedMediaIds": [
     "atlas-fc61adf8332719",
@@ -46,7 +50,7 @@
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "hero",
-  "revision": "2026-12-26-v10",
+  "revision": "2026-12-26-v11",
   "selfCheck": [
     {
       "lesson": "fact-sources",
@@ -118,7 +122,16 @@
       "quote": "А можна, щоб коли розгортаєш фотографії, фотографії виглядали нормально, а не так, як зараз.",
       "file": "piatero-zhurnalistiv-2026-cover-v3.jpg",
       "why": "та сама погоджена обкладинка, розмиті боки замінено світлим тлом сторінки (#f7f6fb); адаптацію під екран Андрій дозволив робити без окремого погодження (26.12.2026 16:13)"
+    },
+    "coverV4": {
+      "at": "2026-12-26T16:26:00+02:00",
+      "quote": "Зроби різні адаптивні картинки під різні розміри екранів, щоб воно вставлялося. Під поширення в соцмережах, щоб теж нормально відображалося.",
+      "files": [
+        "piatero-zhurnalistiv-2026-cover-v4.jpg",
+        "piatero-zhurnalistiv-2026-cover-v4-mobile.jpg",
+        "piatero-zhurnalistiv-2026-cover-v4-social.jpg"
+      ]
     }
   },
-  "coverRevision": "2026-12-26-v10"
+  "coverRevision": "2026-12-26-v11"
 }

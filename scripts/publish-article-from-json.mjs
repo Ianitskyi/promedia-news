@@ -258,6 +258,17 @@ function coverMeta(a) {
     if (!/анімац|анімова/i.test(c.caption?.uk || '')) throw Error(`cover.animated: say in cover.caption.uk that the photo is animated (${a.slug})`);
     meta.animated = true;
   }
+  // Версії обкладинки під екрани й соцмережі (26.12.2026): cover.variants = {mobile, social}, файли в public/img/.
+  if (c.variants) {
+    const v = {};
+    for (const k of ['mobile', 'social']) {
+      const u = c.variants[k];
+      if (!u) continue;
+      if (!/^\/img\/[\w./-]+\.(jpe?g|png|webp)$/i.test(u) || !existsSync(join('public', u))) throw Error(`cover.variants.${k}: file not found in public/: ${u} (${a.slug})`);
+      v[k] = u;
+    }
+    if (Object.keys(v).length) meta.variants = v;
+  }
   for (const k of ['mobile', 'desktop', 'feed', 'social']) {
     const pnt = c.focus?.[k];
     if (pnt && Number.isFinite(Number(pnt.x)) && Number.isFinite(Number(pnt.y))) meta[k] = {x: Number(pnt.x), y: Number(pnt.y)};
