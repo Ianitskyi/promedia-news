@@ -1,0 +1,112 @@
+{
+  "slug": "oksana-zabuzhko-piat-hodyn-hovoryla-z-ukrainer",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T22:42:29.713Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Дати, імена, тривалість і цитата підтверджені. Виправити «архіви, що зникають», пояснити, хто така Оксана Забужко та що таке Ukraїner, додати атрибуцію двом тезам і розкрити тему заголовка. Відео не переглянуто, перевірено за текстовою версією редакції.",
+    "factCheck": [
+      {
+        "claim": "архіви, що зникають",
+        "status": "wrong",
+        "evidence": "«інформація в інтернеті зачищається в режимі нон-стоп»; підшивка газет за 1918 рік доступна",
+        "sourceUrl": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/",
+        "fix": "інформацію, що зникає з інтернету"
+      },
+      {
+        "claim": "Заморожений фронт миром не вважає",
+        "status": "doubtful",
+        "evidence": "«Завершення війни, не замороження»",
+        "sourceUrl": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/",
+        "fix": "Замороження війни вона не вважає її завершенням"
+      },
+      {
+        "claim": "Європа зрозуміла, що американського захисту більше немає",
+        "status": "doubtful",
+        "evidence": "Оцінка письменниці подана як факт",
+        "sourceUrl": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/",
+        "fix": "Європа, за її спостереженням, уже не розраховує на американський захист"
+      },
+      {
+        "claim": "П'ять годин; останній випуск 2026 року",
+        "status": "confirmed",
+        "evidence": "RSS: 05:02:55",
+        "sourceUrl": "https://podcasters.spotify.com/pod/show/ukrainer8/episodes/ep-e3ut2od",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «Пристібаймо ремені…»",
+        "status": "confirmed",
+        "evidence": "Дослівний збіг, думка 4",
+        "sourceUrl": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/",
+        "fix": ""
+      },
+      {
+        "claim": "Юлія Тимошенко — журналістка й очільниця Ukraїner",
+        "status": "confirmed",
+        "evidence": "Вихідні дані сторінки",
+        "sourceUrl": "https://www.ukrainer.net/26-dumok-oksany-zabuzhko/",
+        "fix": ""
+      },
+      {
+        "claim": "Перша розмова вийшла в лютому 2024 року",
+        "status": "confirmed",
+        "evidence": "17 лютого 2024 року",
+        "sourceUrl": "https://www.ukrainer.net/zabuzhko/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "## Війна й пам'ять",
+        "problem": "У розділі немає нічого про пам'ять",
+        "fix": "## Війна й культура"
+      },
+      {
+        "fragment": "На швидке повернення спокою пані Оксана не сподівається",
+        "problem": "Тему заголовка не розкрито в тексті",
+        "fix": "Повоєнна доба, на думку пані Оксани, скінчилася"
+      },
+      {
+        "fragment": "Непокоїть і доля бібліотек.",
+        "problem": "Не пояснено, що не так; немає атрибуції",
+        "fix": "Додати причину й «каже вона»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Медіапроєкт Ukraїner випустив п'ятигодинну розмову з письменницею",
+        "fix": "Пояснити, що таке Ukraїner і хто така Оксана Забужко"
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Приклад — «Кассандра» Лесі Українки.",
+        "fix": "Пояснити драму"
+      },
+      {
+        "rule": "Підпис обкладинки — лише в cover.caption",
+        "fragment": "Рядок під ---",
+        "fix": "Прибрати рядок"
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Заголовок",
+        "fix": "У перекладах додати «українська письменниця»"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Викласти досьє Оксани Забужко до випуску новини або разом із нею",
+        "why": "Посилання зараз віддає 404"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
