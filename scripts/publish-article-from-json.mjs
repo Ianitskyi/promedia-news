@@ -324,13 +324,8 @@ function freshnessGate(a) {
 }
 
 function reviewGate(a, f) {
-  // Правило Андрія Яніцького (01.12.2026): статті («Статті») у суботу й неділю не виходять (економія).
-  // Виняток — лише "weekendOk": true у JSON, якщо Андрій окремо попросив.
-  if ((a.tags || []).includes('Статті') && !a.weekendOk) {
-    const when = a.publishAt ? new Date(a.publishAt) : new Date();
-    const day = new Intl.DateTimeFormat('en-US', {timeZone: 'Europe/Kyiv', weekday: 'short'}).format(when);
-    if (day === 'Sat' || day === 'Sun') return 'статті у вихідні не публікуємо — перенесіть publishAt на понеділок 07:00';
-  }
+  // Правило «статті у вихідні не виходять» (01.12.2026) скасовано: Рішення Андрія Яніцького, 26.12.2026 10:08: «Давай це правило про суботу і неділю приберемо, будемо публікувати щодня нові тексти.»
+  // Поле "weekendOk" більше не потрібне.
   if (LEGACY.has(f)) return '';
   let recs = [];
   try {
