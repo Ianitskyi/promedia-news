@@ -1,0 +1,83 @@
+{
+  "slug": "novyi-harri-potter-spodobavsia-bilshosti-krytykiv",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T03:38:11.260Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Чотири ключові місця звірено з джерелами, усі підтверджено. Варто додати застереження TheWrap про неповні витрати, дату біля 83% і назвати Box Office Mojo та ZN.UA в реченнях; «світова прем'єра» вжито у двох значеннях.",
+    "factCheck": [
+      {
+        "claim": "«Найчарівніше телебачення, яке можна уявити» — заголовок рецензії Майкла Гоґана в The Guardian",
+        "status": "confirmed",
+        "evidence": "Заголовок передруку AOL: the most magical TV imaginable.",
+        "sourceUrl": "https://www.aol.co.uk/articles/harry-potter-philosopher-stone-review-104550000.html",
+        "fix": ""
+      },
+      {
+        "claim": "Чейз Гатчинсон: у найгіршому разі це «бездушна спроба заробити»",
+        "status": "confirmed",
+        "evidence": "At worst, it's a soulless cash grab.",
+        "sourceUrl": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-review-hbo/",
+        "fix": ""
+      },
+      {
+        "claim": "Запуск серіалу обійшовся приблизно у 200 млн доларів",
+        "status": "confirmed",
+        "evidence": "Дохід Plum Jam Productions за 2024–2025 роки, близько 150 млн фунтів; видання застерігає, що звітність може не показувати всіх витрат.",
+        "sourceUrl": "https://www.thewrap.com/creative-content/tv-shows/harry-potter-hbo-tv-show-budget/",
+        "fix": "Додати застереження про неповні витрати."
+      },
+      {
+        "claim": "277 млн переглядів трейлера за 48 годин, рекорд для HBO",
+        "status": "confirmed",
+        "evidence": "Дані HBO, наведені Collider 27 березня 2026 року.",
+        "sourceUrl": "https://collider.com/hbo-harry-potter-series-trailer-record-277-million-views/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "позитивними були 83% рецензій",
+        "problem": "Немає дати показника.",
+        "fix": "станом на 25 грудня"
+      },
+      {
+        "fragment": "На думку критика, він ближчий до книжок",
+        "problem": "Неясно, кого стосується «він».",
+        "fix": "серіал ближчий"
+      },
+      {
+        "fragment": "пішло шість років і 40 тисяч прослуховувань",
+        "problem": "Неоднорідні речі.",
+        "fix": "Готували серіал шість років і провели 40 тисяч прослуховувань, пише The Guardian."
+      },
+      {
+        "fragment": "одночасно зі світовою прем'єрою",
+        "problem": "Світовою прем'єрою вище названо показ 16 грудня.",
+        "fix": "вийшов 25 грудня"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "понад мільярд; з українським дубляжем",
+        "fix": "Назвати Box Office Mojo і ZN.UA в реченнях."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Лишити або загальне правило розкладу, або перелік дат.",
+        "why": "Те саме сказано двічі."
+      }
+    ],
+    "headlineOptions": [
+      "Новий «Гаррі Поттер» сподобався більшості критиків"
+    ],
+    "illustration": []
+  }
+}
