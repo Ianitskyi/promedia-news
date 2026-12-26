@@ -1,0 +1,46 @@
+{
+  "slug": "hugo-travers",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "journalist",
+  "name": {
+    "uk": "Юґо Траверс",
+    "en": "Hugo Travers"
+  },
+  "sort": {
+    "uk": "Траверс Юґо",
+    "en": "Travers Hugo"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник медіа HugoDécrypte",
+    "en": "founder of HugoDécrypte"
+  },
+  "summary": {
+    "uk": "Французький журналіст, засновник медіа HugoDécrypte, яке пояснює новини молодій аудиторії.",
+    "en": "French journalist, founder of HugoDécrypte, which explains the news to young audiences."
+  },
+  "bio": {
+    "uk": "Юґо Траверс народився 1997 року. 2015 року, на першому курсі, створив YouTube-канал HugoDécrypte, щоб пояснювати новини молоді. Згодом канал виріс у медіа з власною редакцією.\n\nСеред тих, у кого він брав інтерв'ю, — Володимир Зеленський, Біллі Айліш і Крістофер Нолан.",
+    "en": "Hugo Travers was born in 1997. In 2015, as a first-year student, he created the YouTube channel HugoDécrypte to explain the news to young people. It has since grown into a media outlet with its own newsroom.\n\nHis interviewees include Volodymyr Zelenskyy, Billie Eilish and Christopher Nolan."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Allary Éditions: HugoDécrypte",
+      "url": "https://allary-editions.fr/collections/hugodecrypte"
+    },
+    {
+      "title": "RTBF: Rencontre avec HugoDécrypte",
+      "url": "https://www.rtbf.be/article/c-est-une-grosse-responsabilite-rencontre-avec-hugodecrypte-la-reference-de-l-information-chez-les-jeunes-11635270"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://allary-editions.fr/collections/hugodecrypte",
+    "quote": "Hugo Travers est le fondateur du média HugoDécrypte"
+  },
+  "updated": "2026-12-26"
+}

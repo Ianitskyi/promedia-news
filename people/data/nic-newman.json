@@ -1,0 +1,46 @@
+{
+  "slug": "nic-newman",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "expert",
+  "name": {
+    "uk": "Нік Ньюман",
+    "en": "Nic Newman"
+  },
+  "sort": {
+    "uk": "Ньюман Нік",
+    "en": "Newman Nic"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "старший науковий співробітник Інституту Reuters",
+    "en": "senior research associate at the Reuters Institute"
+  },
+  "summary": {
+    "uk": "Дослідник медіа, старший науковий співробітник Інституту Reuters при Оксфордському університеті, співавтор Digital News Report.",
+    "en": "Media researcher, senior research associate at the Reuters Institute at Oxford University and co-author of the Digital News Report."
+  },
+  "bio": {
+    "uk": "Нік Ньюман — британський дослідник медіа. З 2012 до 2025 року був провідним автором щорічного Digital News Report — великого опитування про те, як люди в різних країнах споживають новини.\n\nДо того 20 років працював журналістом, переважно в BBC. Був серед засновників сайту BBC News.",
+    "en": "Nic Newman is a media researcher. From 2012 to 2025 he was lead author of the annual Digital News Report, a major survey of how people in different countries consume news.\n\nBefore that he spent 20 years as a journalist, mainly at the BBC, where he was a founding member of the BBC News website."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Оксфордський університет: Nic Newman",
+      "url": "https://www.ox.ac.uk/news-and-events/find-an-expert/nic-newman"
+    },
+    {
+      "title": "Інститут Reuters: подкаст про Digital News Report 2026",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/news/our-podcast-digital-news-report-2026-episode-2-true-global-impact-news-creators"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.ox.ac.uk/news-and-events/find-an-expert/nic-newman",
+    "quote": "Nic Newman is a Senior Research Associate at the Reuters Institute for the Study of Journalism at Oxford University"
+  },
+  "updated": "2026-12-26"
+}

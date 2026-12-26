@@ -1,0 +1,46 @@
+{
+  "slug": "isaac-saul",
+  "group": "intl",
+  "country": "США",
+  "kind": "editor",
+  "name": {
+    "uk": "Айзек Сол",
+    "en": "Isaac Saul"
+  },
+  "sort": {
+    "uk": "Сол Айзек",
+    "en": "Saul Isaac"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник і виконавчий редактор Tangle",
+    "en": "founder and executive editor of Tangle"
+  },
+  "summary": {
+    "uk": "Американський журналіст, засновник і виконавчий редактор політичної розсилки Tangle.",
+    "en": "American journalist, founder and executive editor of the political newsletter Tangle."
+  },
+  "bio": {
+    "uk": "Айзек Сол — американський політичний журналіст. 2019 року заснував розсилку Tangle, яка збирає аргументи правих, лівих і центристів щодо головної теми дня. Починав, бо був розчарований політичною поляризацією в США.",
+    "en": "Isaac Saul is an American politics reporter. In 2019 he founded Tangle, a newsletter that gathers arguments from the right, left and centre on the main story of the day. He started it out of frustration with political polarisation in the United States."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Nieman Reports: De-Tangle-ing the News",
+      "url": "https://niemanreports.org/?p=17920"
+    },
+    {
+      "title": "Editor & Publisher: How Tangle is rebuilding trust in political news",
+      "url": "https://www.editorandpublisher.com/stories/how-tangle-is-rebuilding-trust-in-political-news-through-transparent-multi-perspective-reporting,261167"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://niemanreports.org/?p=17920",
+    "quote": "Isaac Saul, founder of the Tangle newsletter, delivers the news from diverse viewpoints"
+  },
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,49 @@
+{
+  "slug": "tangle",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Tangle",
+    "en": "Tangle"
+  },
+  "sort": {
+    "uk": "Tangle",
+    "en": "Tangle"
+  },
+  "aliases": [
+    "Tangle News"
+  ],
+  "type": {
+    "uk": "політична розсилка",
+    "en": "political newsletter"
+  },
+  "summary": {
+    "uk": "Американська політична розсилка, яка збирає аргументи правих, лівих і центристів.",
+    "en": "American political newsletter gathering arguments from the right, left and centre."
+  },
+  "bio": {
+    "uk": "Tangle — американська політична розсилка, яку 2019 року заснував журналіст Айзек Сол. Щодня збирає аргументи правих, лівих і центристів щодо однієї теми. Має також подкаст і YouTube-канал.\n\nЗа власними даними, розсилку читають понад 500 тисяч людей у понад 60 країнах. Виправлення публікують на початку випуску й рахують: на початку листопада 2026 року їх було 160.",
+    "en": "Tangle is an American political newsletter founded in 2019 by journalist Isaac Saul. Each day it gathers arguments from the right, left and centre on one topic. It also has a podcast and a YouTube channel.\n\nBy its own account, more than 500,000 people in over 60 countries read it. Corrections run at the top of the newsletter and are counted: by early November 2026 there had been 160."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Tangle: About",
+      "url": "https://www.readtangle.com/about/"
+    },
+    {
+      "title": "Tangle: випуск від 2 листопада 2026 року",
+      "url": "https://www.readtangle.com/haley-stevens-endorses-mike-rogers/"
+    },
+    {
+      "title": "Editor & Publisher: How Tangle is rebuilding trust in political news",
+      "url": "https://www.editorandpublisher.com/stories/how-tangle-is-rebuilding-trust-in-political-news-through-transparent-multi-perspective-reporting,261167"
+    }
+  ],
+  "updated": "2026-12-26",
+  "website": "https://www.readtangle.com",
+  "match": [
+    "re:\\bTangle\\b"
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "akim-galimov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Акім Галімов",
+    "en": "Akim Galimov"
+  },
+  "sort": {
+    "uk": "Галімов Акім",
+    "en": "Galimov Akim"
+  },
+  "aliases": [
+    "Akim Halimov"
+  ],
+  "role": {
+    "uk": "журналіст, продюсер 1+1 media, засновник «Реальної історії»",
+    "en": "journalist, producer at 1+1 media, founder of Real History"
+  },
+  "summary": {
+    "uk": "Український журналіст і продюсер 1+1 media, засновник і ведучий YouTube-каналу «Реальна історія».",
+    "en": "Ukrainian journalist and producer at 1+1 media, founder and host of the Real History YouTube channel."
+  },
+  "bio": {
+    "uk": "Акім Галімов — український журналіст, продюсер 1+1 media, автор історичних проєктів. Серед них — «Україна. Повернення своєї історії» і «Таємниці великих українців».\n\n2022 року заснував проєкт «Реальна історія», який спростовує російські імперські міфи про Україну. У листопаді 2024 року його нагородили орденом «За заслуги» III ступеня.",
+    "en": "Akim Galimov is a Ukrainian journalist, producer at 1+1 media and author of history projects, including Ukraine: Reclaiming Its History and Secrets of Great Ukrainians.\n\nIn 2022 he founded Real History, a project that counters Russian imperial myths about Ukraine. In November 2024 he was awarded the Order of Merit, 3rd class."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "1+1 media: Real History with foreign dubbing",
+      "url": "https://media.1plus1.ua/en/news/realna-istoriia-akima-galimova-vidteper-na-youtube-z-inozemnim-dubliazem"
+    },
+    {
+      "title": "1+1 media: Akim Galimov awarded the Order of Merit",
+      "url": "https://media.1plus1.ua/en/news/prodiusera-11-media-akima-galimova-nagorodzeno-ordenom-za-zaslugi-iii-stupenia"
+    },
+    {
+      "title": "ТСН: новий історичний проєкт Акіма Галімова",
+      "url": "https://tsn.ua/video/video-novini/akim-galimov-u-studiyi-snidanku-pro-noviy-istorichniy-proyekt-ukrayinski-palaci-zolota-doba.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://media.1plus1.ua/en/news/prodiusera-11-media-akima-galimova-nagorodzeno-ordenom-za-zaslugi-iii-stupenia",
+    "quote": "Among the awardees was Akim Galimov, producer of 1+1 media, founder of the Real History project"
+  },
+  "updated": "2026-12-26"
+}

@@ -18,6 +18,42 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "isaac-saul",
+    "tag": "Айзек Сол",
+    "aliases": [],
+    "name": {
+      "uk": "Айзек Сол",
+      "en": "Isaac Saul"
+    },
+    "role": {
+      "uk": "засновник і виконавчий редактор Tangle",
+      "en": "founder and executive editor of Tangle"
+    },
+    "summary": {
+      "uk": "Американський журналіст, засновник і виконавчий редактор політичної розсилки Tangle.",
+      "en": "American journalist, founder and executive editor of the political newsletter Tangle."
+    }
+  },
+  {
+    "slug": "akim-galimov",
+    "tag": "Акім Галімов",
+    "aliases": [
+      "Akim Halimov"
+    ],
+    "name": {
+      "uk": "Акім Галімов",
+      "en": "Akim Galimov"
+    },
+    "role": {
+      "uk": "журналіст, продюсер 1+1 media, засновник «Реальної історії»",
+      "en": "journalist, producer at 1+1 media, founder of Real History"
+    },
+    "summary": {
+      "uk": "Український журналіст і продюсер 1+1 media, засновник і ведучий YouTube-каналу «Реальна історія».",
+      "en": "Ukrainian journalist and producer at 1+1 media, founder and host of the Real History YouTube channel."
+    }
+  },
+  {
     "slug": "alex-volkov",
     "tag": "Алекс Волков",
     "aliases": [
@@ -463,6 +499,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст, редактор газети «Тустань» (Борислав). Писав в «Українській правді» про автобіографію Степана Бандери.",
       "en": "Journalist and editor of the Tustan newspaper in Boryslav. Wrote for Ukrainska Pravda about Stepan Bandera's autobiography."
+    }
+  },
+  {
+    "slug": "anatolii-sharii",
+    "tag": "Анатолій Шарій",
+    "aliases": [
+      "Шарій"
+    ],
+    "name": {
+      "uk": "Анатолій Шарій",
+      "en": "Anatolii Sharii"
+    },
+    "role": {
+      "uk": "проросійський блогер, засуджений за державну зраду",
+      "en": "pro-Russian blogger convicted of high treason"
+    },
+    "summary": {
+      "uk": "Проросійський блогер. У 2025 році український суд заочно засудив його до 15 років за державну зраду.",
+      "en": "Pro-Russian blogger. In 2025 a Ukrainian court sentenced him in absentia to 15 years for high treason."
     }
   },
   {
@@ -3315,6 +3370,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dave-jorgenson",
+    "tag": "Дейв Джорґенсон",
+    "aliases": [
+      "Дейв Йоргенсон"
+    ],
+    "name": {
+      "uk": "Дейв Джорґенсон",
+      "en": "Dave Jorgenson"
+    },
+    "role": {
+      "uk": "співзасновник Local News International",
+      "en": "co-founder of Local News International"
+    },
+    "summary": {
+      "uk": "Американський журналіст, який запустив і вів TikTok The Washington Post. Співзасновник медіа Local News International.",
+      "en": "American journalist who launched and fronted The Washington Post's TikTok. Co-founder of Local News International."
+    }
+  },
+  {
     "slug": "damon-kiesow",
     "tag": "Деймон Кізов",
     "aliases": [],
@@ -3532,6 +3606,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналістка, яку часто називають першою воєнною кореспонденткою; писала під псевдонімом Кора Монтгомері.",
       "en": "Journalist often called the first female war correspondent; wrote as Cora Montgomery."
+    }
+  },
+  {
+    "slug": "jason-blevins",
+    "tag": "Джейсон Блевінс",
+    "aliases": [],
+    "name": {
+      "uk": "Джейсон Блевінс",
+      "en": "Jason Blevins"
+    },
+    "role": {
+      "uk": "креативний відеодиректор The Kyiv Independent",
+      "en": "creative video director at the Kyiv Independent"
+    },
+    "summary": {
+      "uk": "Американський режисер-документаліст, креативний відеодиректор The Kyiv Independent.",
+      "en": "American documentary filmmaker, creative video director at the Kyiv Independent."
     }
   },
   {
@@ -3919,6 +4010,23 @@ export const PEOPLE = [
       "uk": "Досліджує вплив соцмереж і смартфонів на психічне здоров'я молоді, автор книжки «Тривожне покоління» (2024).",
       "en": "Researches the impact of social media and smartphones on young people's mental health; author of \"The Anxious Generation\" (2024).",
       "de": "Erforscht den Einfluss sozialer Medien und Smartphones auf die psychische Gesundheit junger Menschen; Autor von „Generation Angst“ (The Anxious Generation, 2024)."
+    }
+  },
+  {
+    "slug": "johnny-harris",
+    "tag": "Джонні Гарріс",
+    "aliases": [],
+    "name": {
+      "uk": "Джонні Гарріс",
+      "en": "Johnny Harris"
+    },
+    "role": {
+      "uk": "журналіст, автор YouTube-каналу, співзасновник Newpress",
+      "en": "journalist, YouTuber, co-founder of Newpress"
+    },
+    "summary": {
+      "uk": "Американський журналіст і автор YouTube-каналу, на який підписано понад 7,5 мільйона людей. Співзасновник компанії Newpress.",
+      "en": "American journalist and YouTuber with more than 7.5 million subscribers. Co-founder of Newpress."
     }
   },
   {
@@ -5201,6 +5309,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iz-harris",
+    "tag": "Із Гарріс",
+    "aliases": [],
+    "name": {
+      "uk": "Із Гарріс",
+      "en": "Iz Harris"
+    },
+    "role": {
+      "uk": "гендиректорка й виконавча продюсерка Newpress",
+      "en": "CEO and executive producer of Newpress"
+    },
+    "summary": {
+      "uk": "Гендиректорка й виконавча продюсерка компанії Newpress, яку заснувала разом із чоловіком Джонні Гаррісом.",
+      "en": "CEO and executive producer of Newpress, which she founded with her husband, Johnny Harris."
+    }
+  },
+  {
     "slug": "illarion-pavliuk",
     "tag": "Ілларіон Павлюк",
     "aliases": [
@@ -5986,6 +6111,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "cleo-abram",
+    "tag": "Клео Абрам",
+    "aliases": [],
+    "name": {
+      "uk": "Клео Абрам",
+      "en": "Cleo Abram"
+    },
+    "role": {
+      "uk": "відеожурналістка, авторка шоу Huge If True",
+      "en": "video journalist, creator of Huge If True"
+    },
+    "summary": {
+      "uk": "Американська відеожурналістка, авторка YouTube-шоу про науку й технології Huge If True. Раніше працювала у Vox.",
+      "en": "American video journalist, creator of the YouTube science and technology show Huge If True. Formerly at Vox."
+    }
+  },
+  {
     "slug": "klint-istvud",
     "tag": "Клінт Іствуд",
     "aliases": [
@@ -6346,6 +6488,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Генеральний директор Haaretz Digital — цифрового напряму ізраїльської газети Haaretz.",
       "en": "CEO of Haaretz Digital, the digital arm of the Israeli newspaper Haaretz."
+    }
+  },
+  {
+    "slug": "logan-paul",
+    "tag": "Логан Пол",
+    "aliases": [],
+    "name": {
+      "uk": "Логан Пол",
+      "en": "Logan Paul"
+    },
+    "role": {
+      "uk": "блогер, реслер WWE",
+      "en": "blogger, WWE wrestler"
+    },
+    "summary": {
+      "uk": "Американський блогер і реслер WWE.",
+      "en": "American blogger and WWE wrestler."
     }
   },
   {
@@ -8272,6 +8431,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "nic-newman",
+    "tag": "Нік Ньюман",
+    "aliases": [],
+    "name": {
+      "uk": "Нік Ньюман",
+      "en": "Nic Newman"
+    },
+    "role": {
+      "uk": "старший науковий співробітник Інституту Reuters",
+      "en": "senior research associate at the Reuters Institute"
+    },
+    "summary": {
+      "uk": "Дослідник медіа, старший науковий співробітник Інституту Reuters при Оксфордському університеті, співавтор Digital News Report.",
+      "en": "Media researcher, senior research associate at the Reuters Institute at Oxford University and co-author of the Digital News Report."
+    }
+  },
+  {
     "slug": "nick-ut",
     "tag": "Нік Ут",
     "aliases": [],
@@ -8487,6 +8663,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Призначена 9 грудня 2026 року за квотою президента. До призначення працювала заступницею директора з правових питань Starlight Media.",
       "en": "Appointed on 9 December 2026 under the presidential quota. Previously deputy legal director at Starlight Media."
+    }
+  },
+  {
+    "slug": "oksana-moroz",
+    "tag": "Оксана Мороз",
+    "aliases": [],
+    "name": {
+      "uk": "Оксана Мороз",
+      "en": "Oksana Moroz"
+    },
+    "role": {
+      "uk": "засновниця ініціативи «Як не стати овочем»",
+      "en": "founder of the How Not to Become a Vegetable initiative"
+    },
+    "summary": {
+      "uk": "Експертка з інформаційної гігієни, засновниця ініціативи «Як не стати овочем», авторка книжки «Нація овочів?».",
+      "en": "Information hygiene expert, founder of the How Not to Become a Vegetable initiative and author of the book Natsiia ovochiv?"
     }
   },
   {
@@ -11122,6 +11315,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "stephen-findeisen",
+    "tag": "Стівен Файндайзен",
+    "aliases": [
+      "Coffeezilla"
+    ],
+    "name": {
+      "uk": "Стівен Файндайзен",
+      "en": "Stephen Findeisen"
+    },
+    "role": {
+      "uk": "автор YouTube-каналу Coffeezilla",
+      "en": "creator of the Coffeezilla YouTube channel"
+    },
+    "summary": {
+      "uk": "Американський YouTube-автор, відомий як Coffeezilla. Розслідує шахрайство в інтернеті та криптовалютах.",
+      "en": "American YouTuber known as Coffeezilla. Investigates online and cryptocurrency scams."
+    }
+  },
+  {
     "slug": "styli-charalambous",
     "tag": "Стілі Хараламбус",
     "aliases": [],
@@ -12532,6 +12744,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Професор журналістики й медіаменеджменту в Лугано (Швейцарія), 2004 року заснував Європейську журналістську обсерваторію.",
       "en": "Professor of journalism and media management in Lugano, Switzerland; founded the European Journalism Observatory in 2004."
+    }
+  },
+  {
+    "slug": "hugo-travers",
+    "tag": "Юґо Траверс",
+    "aliases": [],
+    "name": {
+      "uk": "Юґо Траверс",
+      "en": "Hugo Travers"
+    },
+    "role": {
+      "uk": "засновник медіа HugoDécrypte",
+      "en": "founder of HugoDécrypte"
+    },
+    "summary": {
+      "uk": "Французький журналіст, засновник медіа HugoDécrypte, яке пояснює новини молодій аудиторії.",
+      "en": "French journalist, founder of HugoDécrypte, which explains the news to young audiences."
     }
   },
   {

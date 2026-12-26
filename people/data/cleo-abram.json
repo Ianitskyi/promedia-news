@@ -1,0 +1,46 @@
+{
+  "slug": "cleo-abram",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Клео Абрам",
+    "en": "Cleo Abram"
+  },
+  "sort": {
+    "uk": "Абрам Клео",
+    "en": "Abram Cleo"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "відеожурналістка, авторка шоу Huge If True",
+    "en": "video journalist, creator of Huge If True"
+  },
+  "summary": {
+    "uk": "Американська відеожурналістка, авторка YouTube-шоу про науку й технології Huge If True. Раніше працювала у Vox.",
+    "en": "American video journalist, creator of the YouTube science and technology show Huge If True. Formerly at Vox."
+  },
+  "bio": {
+    "uk": "Клео Абрам — американська відеожурналістка. Працювала у Vox, а 2022 року пішла, щоб робити власне YouTube-шоу про науку й технології Huge If True.\n\nУ квітні 2026 року на її канал було підписано 7,7 мільйона людей, а в команді працювало семеро. За словами пані Клео, шоу живе лише зі спонсорства.",
+    "en": "Cleo Abram is an American video journalist. She worked at Vox and left in 2022 to make her own YouTube show about science and technology, Huge If True.\n\nIn April 2026 her channel had 7.7 million subscribers and her team numbered seven. Abram says the show is funded exclusively by sponsorship."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "WP Creator: Creator Q+A: Cleo Abram",
+      "url": "https://wpcreator.washingtonpost.com/p/creator-q-a-cleo-abram"
+    },
+    {
+      "title": "Video Consortium: розмова з Клео Абрам, 2022 рік",
+      "url": "https://videoconsortium.org/mag/episode-8-cleo-abram"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://wpcreator.washingtonpost.com/p/creator-q-a-cleo-abram",
+    "quote": "Cleo Abram is a video journalist who worked at Vox before going independent"
+  },
+  "updated": "2026-12-26"
+}

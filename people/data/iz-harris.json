@@ -1,0 +1,46 @@
+{
+  "slug": "iz-harris",
+  "group": "intl",
+  "country": "США",
+  "kind": "manager",
+  "name": {
+    "uk": "Із Гарріс",
+    "en": "Iz Harris"
+  },
+  "sort": {
+    "uk": "Гарріс Із",
+    "en": "Harris Iz"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "гендиректорка й виконавча продюсерка Newpress",
+    "en": "CEO and executive producer of Newpress"
+  },
+  "summary": {
+    "uk": "Гендиректорка й виконавча продюсерка компанії Newpress, яку заснувала разом із чоловіком Джонні Гаррісом.",
+    "en": "CEO and executive producer of Newpress, which she founded with her husband, Johnny Harris."
+  },
+  "bio": {
+    "uk": "Із Гарріс — американська медіаменеджерка, гендиректорка й виконавча продюсерка Newpress. Компанію вона заснувала разом із чоловіком, журналістом Джонні Гаррісом. Публічно Newpress запустили в лютому 2026 року.",
+    "en": "Iz Harris is an American media executive, CEO and executive producer of Newpress. She founded the company with her husband, journalist Johnny Harris. Newpress launched publicly in February 2026."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: With Newpress, Iz and Johnny Harris incubate video journalism for the creator era",
+      "url": "https://www.niemanlab.org/2026/03/with-newpress-iz-and-johnny-harris-incubate-video-journalism-for-the-creator-era/"
+    },
+    {
+      "title": "Tubefilter: Johnny Harris is building Newpress to help others like him",
+      "url": "https://www.tubefilter.com/2026/03/12/johnny-harris-newpress-creator-journalist-production-company-platform/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.tubefilter.com/2026/03/12/johnny-harris-newpress-creator-journalist-production-company-platform/",
+    "quote": "He and his wife Iz Harris are behind Newpress, a company that is helping creator-journalists launch, expand, and monetize their own shows."
+  },
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "oksana-moroz",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Оксана Мороз",
+    "en": "Oksana Moroz"
+  },
+  "sort": {
+    "uk": "Мороз Оксана",
+    "en": "Moroz Oksana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновниця ініціативи «Як не стати овочем»",
+    "en": "founder of the How Not to Become a Vegetable initiative"
+  },
+  "summary": {
+    "uk": "Експертка з інформаційної гігієни, засновниця ініціативи «Як не стати овочем», авторка книжки «Нація овочів?».",
+    "en": "Information hygiene expert, founder of the How Not to Become a Vegetable initiative and author of the book Natsiia ovochiv?"
+  },
+  "bio": {
+    "uk": "Оксана Мороз — українська експертка з інформаційної гігієни, засновниця волонтерської ініціативи «Як не стати овочем». Авторка книжки «Нація овочів? Як інформація змінює мислення та поведінку українців».\n\nУ лютому 2025 року розповіла про третє дослідження українського інформаційного YouTube, яке ініціатива провела разом із SubSub: воно охопило 445 каналів.",
+    "en": "Oksana Moroz is a Ukrainian information hygiene expert and founder of the volunteer initiative How Not to Become a Vegetable. She is the author of a book on how information changes the way Ukrainians think and behave.\n\nIn February 2025 she wrote about the third study of Ukrainian news and politics channels on YouTube, which the initiative carried out with SubSub and which covered 445 channels."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Суспільне: експертка розповіла, як захиститися від фейків",
+      "url": "https://suspilne.media/120513-ekspertka-rozpovila-ak-zahistitisa-vid-fejkiv/"
+    },
+    {
+      "title": "АрміяInform: «Як не стати овочем?»",
+      "url": "https://armyinform.com.ua/2021/02/18/yak-ne-staty-ovochem-persh-za-vse-usvidomyty-bezkoshtovnoyi-informacziyi-ne-isnuye/"
+    },
+    {
+      "title": "«Детектор медіа»: як український YouTube перетворився на гіршу версію телебачення",
+      "url": "https://detector.media/infospace/article/238670/2025-02-28-lyakalky-arestovychi-ta-rosiyany-yak-ukrainskyy-youtube-peretvoryvsya-na-girshu-versiyu-telebachennya/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://armyinform.com.ua/2021/02/18/yak-ne-staty-ovochem-persh-za-vse-usvidomyty-bezkoshtovnoyi-informacziyi-ne-isnuye/",
+    "quote": "У цьому переконана Оксана Мороз — засновниця волонтерської ініціативи «Як не стати овочем»"
+  },
+  "updated": "2026-12-26"
+}

@@ -1,0 +1,50 @@
+{
+  "slug": "logan-paul",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Логан Пол",
+    "en": "Logan Paul"
+  },
+  "sort": {
+    "uk": "Пол Логан",
+    "en": "Paul Logan"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "блогер, реслер WWE",
+    "en": "blogger, WWE wrestler"
+  },
+  "summary": {
+    "uk": "Американський блогер і реслер WWE.",
+    "en": "American blogger and WWE wrestler."
+  },
+  "bio": {
+    "uk": "Логан Пол — американський блогер і реслер. У червні 2022 року підписав контракт із WWE, 2023-го виграв титул чемпіона США цієї організації.\n\nПросував гру CryptoZoo, яку блогер Стівен Файндайзен (Coffeezilla) назвав аферою. Пан Логан заперечував будь-які порушення й 2024 року подав позов про наклеп. У липні 2026 року сторони домовилися без вироку.",
+    "en": "Logan Paul is an American blogger and wrestler. He signed with WWE in June 2022 and won its United States Championship in 2023.\n\nHe promoted the game CryptoZoo, which YouTuber Stephen Findeisen (Coffeezilla) called a scam. Paul denied any wrongdoing and sued for defamation in 2024. In July 2026 the parties settled without a verdict."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "WWE: Logan Paul",
+      "url": "https://wwe.com/superstars/logan-paul"
+    },
+    {
+      "title": "Rolling Stone: Meet the YouTube Creator Busting Crypto Scams",
+      "url": "https://www.rollingstone.com/culture/culture-features/coffeezilla-youtube-busting-crypto-scam-1234711515/"
+    },
+    {
+      "title": "Settlement Insight: Paul v. Findeisen",
+      "url": "https://settlementinsight.com/logan-paul-cryptozoo-lawsuit"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.espn.com/wwe/story/_/id/34935710",
+    "quote": "Logan Paul biography, WWE titles and career accolades"
+  },
+  "updated": "2026-12-26"
+}

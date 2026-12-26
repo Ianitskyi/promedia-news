@@ -1,0 +1,46 @@
+{
+  "slug": "jason-blevins",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джейсон Блевінс",
+    "en": "Jason Blevins"
+  },
+  "sort": {
+    "uk": "Блевінс Джейсон",
+    "en": "Blevins Jason"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "креативний відеодиректор The Kyiv Independent",
+    "en": "creative video director at the Kyiv Independent"
+  },
+  "summary": {
+    "uk": "Американський режисер-документаліст, креативний відеодиректор The Kyiv Independent.",
+    "en": "American documentary filmmaker, creative video director at the Kyiv Independent."
+  },
+  "bio": {
+    "uk": "Джейсон Блевінс — режисер-документаліст зі США, креативний відеодиректор The Kyiv Independent. Його роботи виходили, зокрема, у The New Yorker, «Голосі Америки» й National Geographic.\n\nУ грудні 2024 року розкритикував відео Джонні Гарріса про війну в Україні.",
+    "en": "Jason Blevins is a documentary filmmaker from the United States and creative video director at the Kyiv Independent. His work has appeared in The New Yorker, Voice of America and National Geographic, among others.\n\nIn December 2024 he criticised Johnny Harris's video about the war in Ukraine."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "The Kyiv Independent: Jason Blevins",
+      "url": "https://kyivindependent.com/author/jason/"
+    },
+    {
+      "title": "The Kyiv Independent: YouTuber Johnny Harris' lens on Eastern Europe is distorted and irresponsible",
+      "url": "https://kyivindependent.com/youtuber-johnny-harris-lens-on-eastern-europe-is-distorted-and-irresponsible/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://kyivindependent.com/author/jason/",
+    "quote": "Jason Blevins is the Creative Video Director at the Kyiv Independent."
+  },
+  "updated": "2026-12-26"
+}

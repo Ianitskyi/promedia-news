@@ -1,0 +1,39 @@
+{
+  "slug": "newpress",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "Newpress",
+    "en": "Newpress"
+  },
+  "sort": {
+    "uk": "Newpress",
+    "en": "Newpress"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "компанія, що допомагає журналістам робити власні відеошоу",
+    "en": "company helping journalists make their own video shows"
+  },
+  "summary": {
+    "uk": "Американська продакшн-компанія і спільнота для журналістів, які роблять відео.",
+    "en": "American production company and community for journalists who make video."
+  },
+  "bio": {
+    "uk": "Newpress — американська продакшн-компанія і спільнота для журналістів-креаторів, яку заснували Джонні та Із Гарріс. Публічно запустилася в лютому 2026 року.\n\nКомпанія шукає журналістам спонсорів і наймає монтажерів, а права на шоу лишає за собою. Перші шоу — Search Party, Tunnel Vision і The Bigger Picture. Близько 95% доходу дають реклама і спонсори, підписка коштує 60 доларів на рік.\n\nNewpress залучила 12 мільйонів доларів інвестицій, повідомляє Editor & Publisher із посиланням на TheWrap. Від 1 березня 2027 року виконавчим продюсером компанії має стати Білл Оуенс, колишній виконавчий продюсер програми 60 Minutes.",
+    "en": "Newpress is an American production company and community for creator-journalists, founded by Johnny and Iz Harris. It launched publicly in February 2026.\n\nThe company finds sponsors and hires video editors for journalists and owns the rights to the shows. Its first shows are Search Party, Tunnel Vision and The Bigger Picture. About 95% of revenue comes from advertising and sponsorship; membership costs $60 a year.\n\nNewpress has raised $12 million, Editor & Publisher reports, citing TheWrap. Bill Owens, former executive producer of 60 Minutes, is due to join as executive producer on 1 March 2027."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Nieman Lab: With Newpress, Iz and Johnny Harris incubate video journalism for the creator era",
+      "url": "https://www.niemanlab.org/2026/03/with-newpress-iz-and-johnny-harris-incubate-video-journalism-for-the-creator-era/"
+    },
+    {
+      "title": "Editor & Publisher: Former 60 Minutes chief Bill Owens joins creator-led Newpress",
+      "url": "https://www.editorandpublisher.com/stories/former-60-minutes-chief-bill-owens-joins-creator-led-newpress,264168"
+    }
+  ],
+  "updated": "2026-12-26"
+}

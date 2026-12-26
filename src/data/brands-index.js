@@ -21,6 +21,50 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "realna-istoriia",
+    "tag": "«Реальна історія»",
+    "aliases": [
+      "Реальна історія"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "«Реальна історія»",
+      "en": "Real History"
+    },
+    "type": {
+      "uk": "YouTube-канал про історію України",
+      "en": "YouTube channel about the history of Ukraine"
+    },
+    "summary": {
+      "uk": "Український проєкт і YouTube-канал Акіма Галімова про історію України.",
+      "en": "Ukrainian project and YouTube channel by Akim Galimov about the history of Ukraine."
+    }
+  },
+  {
+    "slug": "yak-ne-staty-ovochem",
+    "tag": "«Як не стати овочем»",
+    "aliases": [
+      "Як не стати овочем"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "«Як не стати овочем»",
+      "en": "How Not to Become a Vegetable"
+    },
+    "type": {
+      "uk": "ініціатива з інформаційної гігієни",
+      "en": "information hygiene initiative"
+    },
+    "summary": {
+      "uk": "Українська волонтерська ініціатива Оксани Мороз, яка навчає розпізнавати маніпуляції.",
+      "en": "Oksana Moroz's Ukrainian volunteer initiative teaching people to recognise manipulation."
+    }
+  },
+  {
     "slug": "021-rs",
     "tag": "021.rs",
     "aliases": [],
@@ -4872,6 +4916,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "hugodecrypte",
+    "tag": "HugoDécrypte",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "Франція",
+    "name": {
+      "uk": "HugoDécrypte",
+      "en": "HugoDécrypte"
+    },
+    "type": {
+      "uk": "медіа для молоді в YouTube і соцмережах",
+      "en": "news outlet for young people on YouTube and social media"
+    },
+    "summary": {
+      "uk": "Французьке медіа Юґо Траверса, яке пояснює новини молодій аудиторії в соцмережах.",
+      "en": "Hugo Travers's French outlet explaining the news to young audiences on social media."
+    }
+  },
+  {
     "slug": "hurriyet-daily-news",
     "tag": "Hürriyet Daily News",
     "aliases": [],
@@ -4953,6 +5017,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Данська організація підтримки медіа з офісом у Києві; проводить конкурси грантів для медіа суспільного інтересу.",
       "en": "Danish media development organisation with an office in Kyiv; runs grant calls for public-interest media."
+    }
+  },
+  {
+    "slug": "independent-journalism-atlas",
+    "tag": "Independent Journalism Atlas",
+    "aliases": [],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "Independent Journalism Atlas",
+      "en": "Independent Journalism Atlas"
+    },
+    "type": {
+      "uk": "каталог незалежних журналістів",
+      "en": "directory of independent journalists"
+    },
+    "summary": {
+      "uk": "Каталог незалежних журналістів, запущений у США 2026 року.",
+      "en": "Directory of independent journalists launched in the United States in 2026."
     }
   },
   {
@@ -5292,6 +5376,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "kremlingram",
+    "tag": "Kremlingram",
+    "aliases": [],
+    "group": "ua",
+    "kind": "investigative",
+    "country": "Україна",
+    "name": {
+      "uk": "Kremlingram",
+      "en": "Kremlingram"
+    },
+    "type": {
+      "uk": "проєкт про небезпеки Telegram",
+      "en": "project on the dangers of Telegram"
+    },
+    "summary": {
+      "uk": "Український проєкт, який досліджує небезпеки Telegram.",
+      "en": "Ukrainian project investigating the dangers of Telegram."
+    }
+  },
+  {
     "slug": "krik",
     "tag": "KRIK",
     "aliases": [],
@@ -5623,6 +5727,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Об'єднання понад 150 місцевих медійних компаній із США, Канади та Пуерто-Рико, яке укладає для них спільні цифрові партнерства.",
       "en": "Alliance of more than 150 local media companies in the United States, Canada and Puerto Rico that negotiates joint digital partnerships for them."
+    }
+  },
+  {
+    "slug": "local-news-international",
+    "tag": "Local News International",
+    "aliases": [],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Local News International",
+      "en": "Local News International"
+    },
+    "type": {
+      "uk": "незалежне відеомедіа",
+      "en": "independent video news outlet"
+    },
+    "summary": {
+      "uk": "Американське медіа, яке розповідає новини короткими відео з гумором.",
+      "en": "American outlet that tells the news in short, humorous videos."
     }
   },
   {
@@ -6105,6 +6229,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Нью-йоркська газета, заснована 1801 року Александером Гамільтоном; належить News Corp.",
       "en": "New York daily founded by Alexander Hamilton in 1801; owned by News Corp."
+    }
+  },
+  {
+    "slug": "newpress",
+    "tag": "Newpress",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "Newpress",
+      "en": "Newpress"
+    },
+    "type": {
+      "uk": "компанія, що допомагає журналістам робити власні відеошоу",
+      "en": "company helping journalists make their own video shows"
+    },
+    "summary": {
+      "uk": "Американська продакшн-компанія і спільнота для журналістів, які роблять відео.",
+      "en": "American production company and community for journalists who make video."
     }
   },
   {
@@ -6779,6 +6923,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "project-c",
+    "tag": "Project C",
+    "aliases": [],
+    "group": "intl",
+    "kind": "trade",
+    "country": "США",
+    "name": {
+      "uk": "Project C",
+      "en": "Project C"
+    },
+    "type": {
+      "uk": "проєкт підтримки незалежних журналістів-креаторів",
+      "en": "support project for independent creator-journalists"
+    },
+    "summary": {
+      "uk": "Проєкт Ліз Келлі Нельсон, який допомагає журналістам працювати самостійно.",
+      "en": "Liz Kelly Nelson's project helping journalists work independently."
+    }
+  },
+  {
     "slug": "promedia",
     "tag": "ProMedia",
     "aliases": [
@@ -6800,6 +6964,26 @@ export const BRANDS = [
       "en": "Ukrainian NGO ProMedia, publisher of this site, supporting independent media."
     },
     "logo": "https://brands.promedia.report/logos/promedia.svg"
+  },
+  {
+    "slug": "proof-news",
+    "tag": "Proof News",
+    "aliases": [],
+    "group": "intl",
+    "kind": "investigative",
+    "country": "США",
+    "name": {
+      "uk": "Proof News",
+      "en": "Proof News"
+    },
+    "type": {
+      "uk": "неприбуткова редакція, що досліджує ШІ",
+      "en": "nonprofit newsroom investigating AI"
+    },
+    "summary": {
+      "uk": "Американська неприбуткова редакція, яка досліджує вплив штучного інтелекту на суспільство.",
+      "en": "American nonprofit newsroom investigating the social impact of artificial intelligence."
+    }
   },
   {
     "slug": "proukrainu",
@@ -7471,6 +7655,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Турецьке незалежне новинне онлайн-видання, засноване 2009 року.",
       "en": "Turkish independent online news outlet founded in 2009."
+    }
+  },
+  {
+    "slug": "tangle",
+    "tag": "Tangle",
+    "aliases": [
+      "Tangle News"
+    ],
+    "group": "intl",
+    "kind": "online",
+    "country": "США",
+    "name": {
+      "uk": "Tangle",
+      "en": "Tangle"
+    },
+    "type": {
+      "uk": "політична розсилка",
+      "en": "political newsletter"
+    },
+    "summary": {
+      "uk": "Американська політична розсилка, яка збирає аргументи правих, лівих і центристів.",
+      "en": "American political newsletter gathering arguments from the right, left and centre."
     }
   },
   {

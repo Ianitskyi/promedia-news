@@ -1,0 +1,52 @@
+{
+  "slug": "stephen-findeisen",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Стівен Файндайзен",
+    "en": "Stephen Findeisen"
+  },
+  "sort": {
+    "uk": "Файндайзен Стівен",
+    "en": "Findeisen Stephen"
+  },
+  "aliases": [
+    "Coffeezilla"
+  ],
+  "role": {
+    "uk": "автор YouTube-каналу Coffeezilla",
+    "en": "creator of the Coffeezilla YouTube channel"
+  },
+  "summary": {
+    "uk": "Американський YouTube-автор, відомий як Coffeezilla. Розслідує шахрайство в інтернеті та криптовалютах.",
+    "en": "American YouTuber known as Coffeezilla. Investigates online and cryptocurrency scams."
+  },
+  "bio": {
+    "uk": "Стівен Файндайзен — американський YouTube-автор, відомий як Coffeezilla. Розслідує шахрайство в інтернеті, зокрема з криптовалютами.\n\nПісля серії відео про гру CryptoZoo блогер Логан Пол 2024 року подав на нього позов про наклеп. У липні 2026 року сторони домовилися, і справу закрили. Умов не оприлюднили.",
+    "en": "Stephen Findeisen is an American YouTuber known as Coffeezilla. He investigates online scams, including those involving cryptocurrency.\n\nAfter his series of videos about the CryptoZoo game, blogger Logan Paul sued him for defamation in 2024. In July 2026 the parties settled and the case was dismissed. The terms were not made public."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Rolling Stone: Meet the YouTube Creator Busting Crypto Scams",
+      "url": "https://www.rollingstone.com/culture/culture-features/coffeezilla-youtube-busting-crypto-scam-1234711515/"
+    },
+    {
+      "title": "The Block: Logan Paul sues Coffeezilla for defamation",
+      "url": "https://www.theblock.co/post/302492/logan-paul-sues-coffeezilla-for-defamation-over-cryptozoo-coverage"
+    },
+    {
+      "title": "Settlement Insight: Paul v. Findeisen",
+      "url": "https://settlementinsight.com/logan-paul-cryptozoo-lawsuit"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.rollingstone.com/culture/culture-features/coffeezilla-youtube-busting-crypto-scam-1234711515/",
+    "quote": "Stephen Findeisen, better known as the YouTube star Coffeezilla"
+  },
+  "updated": "2026-12-26"
+}

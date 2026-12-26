@@ -1,0 +1,35 @@
+{
+  "slug": "kremlingram",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "investigative",
+  "name": {
+    "uk": "Kremlingram",
+    "en": "Kremlingram"
+  },
+  "sort": {
+    "uk": "Kremlingram",
+    "en": "Kremlingram"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "проєкт про небезпеки Telegram",
+    "en": "project on the dangers of Telegram"
+  },
+  "summary": {
+    "uk": "Український проєкт, який досліджує небезпеки Telegram.",
+    "en": "Ukrainian project investigating the dangers of Telegram."
+  },
+  "bio": {
+    "uk": "Kremlingram — український проєкт про небезпеки Telegram. Його створив підприємець Ярослав Ажнюк, а керує ним програміст Назар Токар.",
+    "en": "Kremlingram is a Ukrainian project on the dangers of Telegram. It was created by entrepreneur Yaroslav Azhniuk and is headed by programmer Nazar Tokar."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "dev.ua: керівник Kremlingram про збір даних у Telegram",
+      "url": "https://dev.ua/news/nazar-tokar-pro-zbir-danykh-telegram-1725348157"
+    }
+  ],
+  "updated": "2026-12-26"
+}

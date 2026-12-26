@@ -1,0 +1,44 @@
+{
+  "slug": "local-news-international",
+  "group": "intl",
+  "country": "США",
+  "kind": "online",
+  "name": {
+    "uk": "Local News International",
+    "en": "Local News International"
+  },
+  "sort": {
+    "uk": "Local News International",
+    "en": "Local News International"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "незалежне відеомедіа",
+    "en": "independent video news outlet"
+  },
+  "summary": {
+    "uk": "Американське медіа, яке розповідає новини короткими відео з гумором.",
+    "en": "American outlet that tells the news in short, humorous videos."
+  },
+  "bio": {
+    "uk": "Local News International — американське медіа, яке 2025 року заснували колишні працівники The Washington Post Дейв Джорґенсон, Майка Ґелман і Лорен Сакс. Розповідає новини короткими відео з гумором. Компанія також консультує інші медіа.\n\nНа сайті обіцяє не брати грошей у політиків і партій, позначати спонсорські відео й щороку публікувати джерела доходу.",
+    "en": "Local News International is an American outlet founded in 2025 by former Washington Post staff Dave Jorgenson, Micah Gelman and Lauren Saks. It tells the news in short, humorous videos and also advises other media companies.\n\nIts website pledges to take no money from politicians or parties, label sponsored videos and publish its sources of income every year."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Local News International: Transparency",
+      "url": "https://lni.media/transparency"
+    },
+    {
+      "title": "Local News International: 2025 Transparency Report",
+      "url": "https://lni.media/transparency/2025-transparency-report"
+    },
+    {
+      "title": "Press Gazette: How Dave Jorgenson took the Washington Post video audience with him",
+      "url": "https://pressgazette.co.uk/publishers/digital-journalism/how-dave-jorgenson-took-the-washington-post-video-audience-with-him/"
+    }
+  ],
+  "updated": "2026-12-26",
+  "website": "https://lni.media"
+}

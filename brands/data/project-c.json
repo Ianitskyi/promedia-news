@@ -1,0 +1,40 @@
+{
+  "slug": "project-c",
+  "group": "intl",
+  "country": "США",
+  "kind": "trade",
+  "name": {
+    "uk": "Project C",
+    "en": "Project C"
+  },
+  "sort": {
+    "uk": "Project C",
+    "en": "Project C"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "проєкт підтримки незалежних журналістів-креаторів",
+    "en": "support project for independent creator-journalists"
+  },
+  "summary": {
+    "uk": "Проєкт Ліз Келлі Нельсон, який допомагає журналістам працювати самостійно.",
+    "en": "Liz Kelly Nelson's project helping journalists work independently."
+  },
+  "bio": {
+    "uk": "Project C — проєкт, який 2024 року заснувала Ліз Келлі Нельсон. Допомагає журналістам, які йдуть із редакцій і працюють самостійно: має розсилку, курси, дослідження й закриту спільноту.",
+    "en": "Project C was founded in 2024 by Liz Kelly Nelson. It supports journalists who leave newsrooms to work independently, with a newsletter, courses, research and a members-only community."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Nieman Reports: How Are Creator Journalists Reaching Audiences Traditional Media Miss?",
+      "url": "https://niemanreports.org/liz-kelly-nelson-project-c-creator-journalists-social-media-gen-z-news-vertical-video/"
+    },
+    {
+      "title": "Online News Association: Project C",
+      "url": "https://www.journalists.org/sponsors/project-c"
+    }
+  ],
+  "updated": "2026-12-26",
+  "website": "https://projectc.beehiiv.com"
+}

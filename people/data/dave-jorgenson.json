@@ -1,0 +1,48 @@
+{
+  "slug": "dave-jorgenson",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Дейв Джорґенсон",
+    "en": "Dave Jorgenson"
+  },
+  "sort": {
+    "uk": "Джорґенсон Дейв",
+    "en": "Jorgenson Dave"
+  },
+  "aliases": [
+    "Дейв Йоргенсон"
+  ],
+  "role": {
+    "uk": "співзасновник Local News International",
+    "en": "co-founder of Local News International"
+  },
+  "summary": {
+    "uk": "Американський журналіст, який запустив і вів TikTok The Washington Post. Співзасновник медіа Local News International.",
+    "en": "American journalist who launched and fronted The Washington Post's TikTok. Co-founder of Local News International."
+  },
+  "bio": {
+    "uk": "Дейв Джорґенсон — американський журналіст і автор коротких відео. Працював у The Washington Post з 2017 до 2025 року, у травні 2019-го запустив TikTok газети й роками був його обличчям.\n\nУ липні 2025 року пішов із газети й разом із колишніми керівниками її відеовідділу Майкою Ґелманом і Лорен Сакс заснував Local News International.",
+    "en": "Dave Jorgenson is an American journalist and short-form video maker. He worked at The Washington Post from 2017 to 2025, launched its TikTok channel in May 2019 and was its face for years.\n\nIn July 2025 he left the paper and founded Local News International with Micah Gelman and Lauren Saks, who had run its video department."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Press Gazette: How Dave Jorgenson took the Washington Post video audience with him",
+      "url": "https://pressgazette.co.uk/publishers/digital-journalism/how-dave-jorgenson-took-the-washington-post-video-audience-with-him/"
+    },
+    {
+      "title": "ICFJ: Dave Jorgenson",
+      "url": "https://www.icfj.org/about/profiles/dave-jorgenson"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.icfj.org/about/profiles/dave-jorgenson",
+    "quote": "In May 2019, Dave Jorgenson launched the @WashingtonPost TikTok."
+  },
+  "updated": "2026-12-26"
+}
