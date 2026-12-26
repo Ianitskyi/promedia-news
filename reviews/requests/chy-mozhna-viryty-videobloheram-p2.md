@@ -29,31 +29,31 @@ sources:
 
 Мільйони людей дізнаються новини від незалежних авторів на YouTube. Дивимося, хто їм платить, звідки вони беруть факти і що роблять, коли помиляються.
 
-Американський відеоблогер **Джонні Гарріс**, на канал якого підписано понад 7,5 мільйона людей, у грудні 2024 року видалив своє відео про війну в Україні наступного дня після виходу.
+Американський відеоблогер **[Джонні Гарріс](https://people.promedia.report/johnny-harris)**, на канал якого підписано понад 7,5 мільйона людей, у грудні 2024 року видалив своє відео про війну в Україні наступного дня після виходу.
 
-Ролик називався Why People Blame America for the War in Ukraine («Чому люди звинувачують Америку у війні в Україні»). Креативний відеодиректор The Kyiv Independent **Джейсон Блевінс** у [колонці](https://kyivindependent.com/youtuber-johnny-harris-lens-on-eastern-europe-is-distorted-and-irresponsible/) для цього видання дорікнув авторові, що той повторює тези Кремля про розширення НАТО. Чому країни Центральної та Східної Європи самі захотіли до Альянсу, у відео не йшлося. Пан Джонні вибачився і визнав: він ==«оминув цінний погляд цих східноєвропейських країн»==.
+Ролик називався Why People Blame America for the War in Ukraine («Чому люди звинувачують Америку у війні в Україні»). Креативний відеодиректор англомовного видання The Kyiv Independent **[Джейсон Блевінс](https://people.promedia.report/jason-blevins)** у [колонці](https://kyivindependent.com/youtuber-johnny-harris-lens-on-eastern-europe-is-distorted-and-irresponsible/) дорікнув авторові, що той повторює тези Кремля про розширення НАТО. Чому країни Центральної та Східної Європи самі захотіли до Альянсу, у відео не йшлося. Пан Джонні вибачився і визнав: він ==«оминув цінний погляд цих східноєвропейських країн»==.
 
-Гарріс — один із найпомітніших журналістів, які пішли з редакцій на YouTube. У лютому 2026 року він і його дружина **Із Гарріс** публічно [запустили](https://www.niemanlab.org/2026/03/with-newpress-iz-and-johnny-harris-incubate-video-journalism-for-the-creator-era/) компанію Newpress, яка допомагає іншим журналістам робити власні шоу. Таким авторам вірять мільйони. Чи варто?
+Гарріс — один із найпомітніших журналістів, які пішли з редакцій на YouTube. У лютому 2026 року він і його дружина **[Із Гарріс](https://people.promedia.report/iz-harris)** публічно [запустили](https://www.niemanlab.org/2026/03/with-newpress-iz-and-johnny-harris-incubate-video-journalism-for-the-creator-era/) компанію Newpress, яка допомагає іншим журналістам робити власні шоу. Таким авторам вірять мільйони. Чи варто?
 
 ![Джонні Гарріс із шарфом на шиї їде на вантажному потязі пустелею](/img/news/johnny-harris-potiah.jpg)
 *Джонні Гарріс на заставці відео What I've been working on all year. Зображення: Johnny Harris, YouTube.*
 
 ## Новини від знайомого обличчя
 
-У середньому 27% опитаних у 48 країнах щотижня отримують новини від креаторів, тобто авторів, які ведуть власні канали в соцмережах. Такі дані Digital News Report 2026 [навів](https://reutersinstitute.politics.ox.ac.uk/news/our-podcast-digital-news-report-2026-episode-2-true-global-impact-news-creators) його співавтор **Нік Ньюман** з Інституту Reuters при Оксфордському університеті. Загалом люди довіряють креаторам менше, ніж традиційним медіа. Але ті, хто їх дивиться, ставлять їм вищі оцінки, ніж редакціям.
+У середньому 27% опитаних у 48 країнах щотижня отримують новини від креаторів, тобто авторів, які ведуть власні канали в соцмережах. Такі дані Digital News Report 2026 [навів](https://reutersinstitute.politics.ox.ac.uk/news/our-podcast-digital-news-report-2026-episode-2-true-global-impact-news-creators) його співавтор **[Нік Ньюман](https://people.promedia.report/nic-newman)** з Інституту Reuters при Оксфордському університеті. Загалом люди довіряють креаторам менше, ніж традиційним медіа. Але ті, хто їх дивиться, ставлять їм вищі оцінки, ніж редакціям.
 
-Дехто пропонує видавати перевіреним авторам щось на зразок сертифіката. **Ліз Келлі Нельсон**, засновниця Project C і співзасновниця каталогу незалежних журналістів Independent Journalism Atlas, [проти](https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/). Замість позначки вона радить глядачам чотири запитання: хто вам платить, яка ваша позиція, звідки ви це знаєте і що буде, коли ви помилитеся. Поставмо їх відомим відеокреаторам.
+Дехто пропонує видавати перевіреним авторам щось на зразок сертифіката. **[Ліз Келлі Нельсон](https://people.promedia.report/liz-kelly-nelson)**, засновниця Project C і співзасновниця каталогу незалежних журналістів Independent Journalism Atlas, [проти](https://www.niemanlab.org/2026/12/everyone-will-try-to-credential-news-creators-in-2027-nobody-should/). Замість позначки вона радить глядачам чотири запитання: хто вам платить, яка ваша позиція, звідки ви це знаєте і що буде, коли ви помилитеся. Поставмо їх відомим відеокреаторам.
 
 ## Хто вам платить?
 
-**Дейв Джорґенсон** роками вів TikTok газети The Washington Post, а 2025 року разом із двома колегами заснував власне медіа Local News International. Про звільнення він оголосив у ролику Dear Jeff Bezos («Дорогий Джеффе Безосе»), зверненому до власника газети.
+**[Дейв Джорґенсон](https://people.promedia.report/dave-jorgenson)** роками вів TikTok газети The Washington Post, а 2025 року разом із двома колегами [заснував](https://pressgazette.co.uk/publishers/digital-journalism/how-dave-jorgenson-took-the-washington-post-video-audience-with-him/) власне медіа Local News International, яке розповідає новини короткими жартівливими відео. Про звільнення він оголосив у ролику Dear Jeff Bezos («Дорогий Джеффе Безосе»), зверненому до власника газети.
 
 [youtube](https://www.youtube.com/watch?v=dW9-yE4KqtU)
 *Ролик Dear Jeff Bezos. Відео: Dave Jorgenson, YouTube.*
 
 Local News International [обіцяє](https://lni.media/transparency) не брати грошей у політиків і партій та позначати спонсорські відео. У [звіті за 2025 рік](https://lni.media/transparency/2025-transparency-report) джерела доходу названо поіменно: серед них грант The Omidyar Group і реклама бритв Harry's.
 
-**Клео Абрам**, колишня журналістка Vox, веде на YouTube шоу про науку й технології Huge If True. Вона [розповіла](https://wpcreator.washingtonpost.com/p/creator-q-a-cleo-abram) виданню WP Creator, що живе лише зі спонсорства. Тому, за її словами, глядач завжди має розуміти, де реклама, а де ні.
+**[Клео Абрам](https://people.promedia.report/cleo-abram)**, колишня журналістка Vox, веде на YouTube шоу про науку й технології Huge If True. Вона [розповіла](https://wpcreator.washingtonpost.com/p/creator-q-a-cleo-abram) виданню WP Creator, що живе лише зі спонсорства. Тому, за її словами, глядач завжди має розуміти, де реклама, а де ні.
 
 ![Клео Абрам на заставці відео про штучний інтелект](/img/news/cleo-abram-huge-if-true.jpg)
 *Клео Абрам на заставці відео What We Get Wrong About AI. Зображення: Cleo Abram, YouTube.*
@@ -66,40 +66,40 @@ Local News International [обіцяє](https://lni.media/transparency) не б�
 
 Одне відео Huge If True — це кілька сотень годин роботи команди із семи людей і розмови з провідними фахівцями галузі, каже пані Клео.
 
-Француз **Юґо Траверс** перетворив свій канал HugoDécrypte на справжню редакцію. За [даними](https://allary-editions.fr/collections/hugodecrypte) видавництва Allary Éditions, яке друкує його книжки, у команді 42 людини, і 16 із них мають французьку прес-картку. Серед його співрозмовників був **Володимир Зеленський**.
+Француз **[Юґо Траверс](https://people.promedia.report/hugo-travers)** перетворив свій канал HugoDécrypte на справжню редакцію. За [даними](https://allary-editions.fr/collections/hugodecrypte) видавництва Allary Éditions, яке друкує його книжки, у команді 42 людини, і 16 із них мають французьку прес-картку. Серед його співрозмовників був **Володимир Зеленський**.
 
 [youtube](https://www.youtube.com/watch?v=8QheH8fI2wI)
 *Інтерв'ю Юґо Траверса з Володимиром Зеленським. Відео: HugoDécrypte – Grands formats, YouTube.*
 
 За даними Інституту Reuters, HugoDécrypte охоплює 28% французів до 35 років, удвічі більше, ніж Le Monde.
 
-Показувати джерела вигідно й самим авторам. Редакція Proof News разом із дослідниками Sciences Po [показала](https://www.niemanlab.org/2026/10/creators-who-show-their-sources-build-trust-survey-finds/) двом тисячам американців короткі новинні відео. ==Найбільше довіру підвищував перелік джерел в описі ролика.==
+Показувати джерела вигідно й самим авторам. Американська неприбуткова редакція Proof News разом із дослідниками паризького університету Sciences Po [показала](https://www.niemanlab.org/2026/10/creators-who-show-their-sources-build-trust-survey-finds/) двом тисячам американців короткі новинні відео. ==Найбільше довіру підвищував перелік джерел в описі ролика.==
 
 ## Що буде, коли ви помилитеся?
 
-**Айзек Сол**, засновник американської розсилки Tangle, який тепер розвиває і YouTube-канал, [веде](https://www.quillmag.com/2026/12/03/creator-journalisms-next-move/) публічний лік своїх виправлень. У Tangle 13 працівників і пів мільйона підписників.
+**[Айзек Сол](https://people.promedia.report/isaac-saul)**, засновник американської розсилки Tangle, який тепер розвиває і YouTube-канал, веде публічний лік помилок. Виправлення стоять на початку випуску, щоб їх побачили всі, і мають номер: 2 листопада 2026 року розсилка [виправила](https://www.readtangle.com/haley-stevens-endorses-mike-rogers/) 160-ту помилку за свою історію. Tangle [читають](https://www.readtangle.com/about/) понад 500 тисяч людей.
 
 [youtube](https://www.youtube.com/watch?v=Rp-ZqbbqXQs)
 *Ролик Can an Unbiased Political News Business Succeed? Відео: Tangle News, YouTube.*
 
-Помилка чи різке слово можуть коштувати авторові суду. Американець **Стівен Файндайзен**, відомий як Coffeezilla, розслідує шахрайство в інтернеті. Він назвав аферою гру CryptoZoo блогера **Логана Пола**, і той 2024 року [подав позов](https://www.theblock.co/post/302492/logan-paul-sues-coffeezilla-for-defamation-over-cryptozoo-coverage) про наклеп. Пол [заперечував](https://www.rollingstone.com/culture/culture-features/coffeezilla-youtube-busting-crypto-scam-1234711515/) будь-які порушення. У липні 2026 року сторони [домовилися](https://settlementinsight.com/logan-paul-cryptozoo-lawsuit) без вироку, умов не розголосили.
+Помилка чи різке слово можуть коштувати авторові суду. Американець **[Стівен Файндайзен](https://people.promedia.report/stephen-findeisen)**, відомий як Coffeezilla, розслідує шахрайство в інтернеті. Він назвав аферою гру CryptoZoo блогера **[Логана Пола](https://people.promedia.report/logan-paul)**, і той 2024 року [подав позов](https://www.theblock.co/post/302492/logan-paul-sues-coffeezilla-for-defamation-over-cryptozoo-coverage) про наклеп. Пол [заперечував](https://www.rollingstone.com/culture/culture-features/coffeezilla-youtube-busting-crypto-scam-1234711515/) будь-які порушення. У липні 2026 року сторони [домовилися](https://settlementinsight.com/logan-paul-cryptozoo-lawsuit), і справу закрили без рішення суду. Умов не розголосили.
 
 ## Один YouTube, різні блогери
 
 Під словом «відеоблогер» ховаються дуже різні люди. Це добре видно на українському YouTube.
 
-Одні працюють на Росію. Блогера **Анатолія Шарія** Вінницький міський суд у червні 2025 року заочно засудив до 15 років за державну зраду. У жовтні вирок [підтвердив](https://suspilne.media/vinnytsia/1136754-vinnickij-apelacijnij-sud-zalisiv-bez-zmin-virok-sariu-ta-sevcovu/) апеляційний суд. Шарій [стверджує](https://gordonua.com/ukr/news/politics/sharija-viznali-vinnim-u-derzhzradi-sbu-zajavila-pro-bezpretsedentnu-spetskonfiskatsiju-joho-majna-1744623.html), що доказів його провини не надали.
+Одні працюють на Росію. Блогера **[Анатолія Шарія](https://people.promedia.report/anatolii-sharii)** Вінницький міський суд у червні 2025 року заочно засудив до 15 років за державну зраду. У жовтні вирок [підтвердив](https://suspilne.media/vinnytsia/1136754-vinnickij-apelacijnij-sud-zalisiv-bez-zmin-virok-sariu-ta-sevcovu/) апеляційний суд. Шарій [стверджує](https://gordonua.com/ukr/news/politics/sharija-viznali-vinnim-u-derzhzradi-sbu-zajavila-pro-bezpretsedentnu-spetskonfiskatsiju-joho-majna-1744623.html), що доказів його провини не надали.
 
-Інші живуть із сенсацій, як колись жовта преса. Ініціатива «Як не стати овочем» і компанія SubSub вивчили 445 великих суспільно-політичних каналів за 2024 рік. Лише в 37% із них маніпуляцій було небагато, [пише](https://detector.media/infospace/article/238670/2025-02-28-lyakalky-arestovychi-ta-rosiyany-yak-ukrainskyy-youtube-peretvoryvsya-na-girshu-versiyu-telebachennya/) у колонці про це дослідження **Оксана Мороз**. Ще 36 каналів були езотеричними, і їхні відео зібрали понад 1,8 мільярда переглядів.
+Інші живуть із сенсацій, як колись жовта преса. Волонтерська ініціатива з інформаційної гігієни «Як не стати овочем» і компанія SubSub, яка працює з авторами YouTube, вивчили 445 великих суспільно-політичних каналів за 2024 рік. Лише в 37% із них маніпуляцій було небагато, [пише](https://detector.media/infospace/article/238670/2025-02-28-lyakalky-arestovychi-ta-rosiyany-yak-ukrainskyy-youtube-peretvoryvsya-na-girshu-versiyu-telebachennya/) у колонці про це дослідження **[Оксана Мороз](https://people.promedia.report/oksana-moroz)**. Ще 36 каналів були езотеричними, і їхні відео зібрали понад 1,8 мільярда переглядів.
 
 [Читайте також: Хто з інформаційних блогерів на YouTube наростив перегляди у 2026 році](https://news.promedia.report/article/infoblohery-youtube-2026-reitynh-tdhub)
 
-Є й ті, хто просвіщає. Програміст **[Назар Токар](https://people.promedia.report/nazar-tokar)**, керівник проєкту Kremlingram, який досліджує небезпеки Telegram, на каналі [Tokar.ua](https://www.youtube.com/@Tokarua) розповідає про технології та безпеку в інтернеті.
+Є й ті, хто пояснює складне. Програміст **[Назар Токар](https://people.promedia.report/nazar-tokar)**, керівник [проєкту Kremlingram](https://dev.ua/news/nazar-tokar-pro-zbir-danykh-telegram-1725348157), який досліджує небезпеки Telegram, на каналі [Tokar.ua](https://www.youtube.com/@Tokarua) розповідає про технології та безпеку в інтернеті.
 
 [youtube](https://www.youtube.com/watch?v=QJkLa5L9i8I)
 *Назар Токар пояснює, як зменшити свій цифровий слід. Відео: Tokar.ua, YouTube.*
 
-Журналіст і продюсер **Акім Галімов** веде канал «Реальна історія». Його [мета](https://media.1plus1.ua/en/news/realna-istoriia-akima-galimova-vidteper-na-youtube-z-inozemnim-dubliazem) — поширювати правдиві факти про Україну на противагу російським імперським міфам. Нові випуски дублюють англійською, а частину — польською.
+Журналіст і продюсер **[Акім Галімов](https://people.promedia.report/akim-galimov)** веде канал «Реальна історія». Його [мета](https://media.1plus1.ua/en/news/realna-istoriia-akima-galimova-vidteper-na-youtube-z-inozemnim-dubliazem) — поширювати правдиві факти про Україну на противагу російським імперським міфам. Нові випуски дублюють англійською, а частину — польською.
 
 [youtube](https://www.youtube.com/watch?v=2PrthVAZRro)
 *«Вся історія України за 30 хвилин». Відео: «Реальна історія», YouTube.*
@@ -119,7 +119,7 @@ Local News International [обіцяє](https://lni.media/transparency) не б�
 
 *На обкладинці: Джонні Гарріс на заставці відео The Future of This Channel. Зображення: Johnny Harris, YouTube.*
 
-*За матеріалами Nieman Lab, The Kyiv Independent, Інституту Reuters, Local News International, WP Creator, Video Consortium, Allary Éditions, Quill, The Block, Rolling Stone, Settlement Insight, Суспільного, «Гордона», «Детектора медіа» і 1+1 media.*
+*За матеріалами Nieman Lab, The Kyiv Independent, Інституту Reuters, Local News International, WP Creator, Video Consortium, Allary Éditions, Press Gazette, Tangle, The Block, Rolling Stone, Settlement Insight, Суспільного, «Гордона», «Детектора медіа», dev.ua і 1+1 media.*
 
 *Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалює Андрій Яніцький.*
 
@@ -979,14 +979,14 @@ e y a p A
 Дайджест
 Лякалки, "арестовичі" та росіяни. Як український YouTube перетворився на гіршу версію телебачення
 28 Лютого 2025
-4868
+4869
 Інфопростір
 Дайджест
 28 Лютого 2025
 11:57
 Лякалки, "арестовичі" та росіяни. Як український YouTube перетворився на гіршу версію телебачення
 Оксана Мороз, для «Української правди»
-4868
+4869
 Додати ДМ як бажане джерело в Google
 "Хай квітне український Ютуб!". Цей слоган каналу "Історія без міфів" став своєрідним гаслом українського Ютубу. Історик Владлен Мараєв придумав його у 2020 році. Але в час засилля російських каналів не всі розуміли, як важливо популяризувати україномовні.
 Оригінал публікації на сайті «Української правди» за посиланням
