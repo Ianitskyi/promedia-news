@@ -1,0 +1,77 @@
+{
+  "slug": "pakystan-zakryv-biuro-al-jazeera",
+  "title": "Пакистан заборонив Al Jazeera",
+  "excerpt": "Влада посилається на документи й водночас обурюється тим, як катарська телемережа назвала бойовиків. Al Jazeera вимагає скасувати рішення.",
+  "tags": [
+    "Новини",
+    "Al Jazeera",
+    "цензура",
+    "свобода слова"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2026-12-26",
+  "bodyMd": "Влада Пакистану 25 грудня закрила бюро катарської телемережі Al Jazeera в Ісламабаді. Її журналістам заборонили працювати, пише [BBC](https://www.bbc.com/news/articles/cqz00rxr929lo).\n\nСама Al Jazeera [називає рішення](https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau) ==«серйозною ескалацією, що підриває свободу преси й незалежність журналістики»==. Телемережа вимагає негайно його скасувати й дати журналістам працювати вільно та безпечно, повідомляє видання [Arab News](https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096).\n\nОфіційна причина — документи. Дозволи на роботу бюро, видані у 2016 та 2017 роках, втратили чинність, а нового погодження телемережа не отримала попри нагадування. Так агентство Associated Press (AP) і Arab News переказують лист пакистанської Ради з інвестицій від 24 грудня.\n\nВодночас влада незадоволена тим, як Al Jazeera висвітлювала напад на гірничий проєкт Реко-Дік у провінції Белуджистан 5 грудня. Тоді загинули восьмеро заручників, троє з них іноземці, та пакистанський військовий. Відповідальність узяв на себе заборонений у країні Фронт визволення Белуджистану. Міністр інформації **Аттаулла Тарар** назвав «вартим рішучого осуду й неприйнятним» те, що телемережа писала про нападників як про «бійців» і «сепаратистів», [повідомляє AP на сайті The Times of Israel](https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack). Проте він дав зрозуміти, що питання дозволів окреме від цих претензій.\n\nЗа даними міністерства, 9 грудня воно вимагало від телемережі виправлення, але відповіді не отримало, пише BBC.\n\nЦе не перший конфлікт. На початку серпня Пакистан заблокував сайт Al Jazeera, коли телемережа писала про протести й вибори у підконтрольній Ісламабаду частині Кашміру. Міністерство інформації звинуватило її в сенсаційності, повідомляла [міжнародна організація «Репортери без кордонів»](https://rsf.org/en/pakistan-news-blackout-kashmir-symptomatic-intensifying-crackdown-media).\n\nТого ж місяця влада зобов'язала іноземні медіа реєструватися й отримувати дозвіл на роботу журналістів за межами Ісламабада, Карачі й Лахора. Акредитацію можуть забрати за дії «проти ідеології, суверенітету, безпеки чи громадського порядку Пакистану», цитує правила [Комітет захисту журналістів](https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/).\n\n---\n\n*За матеріалами Al Jazeera, BBC, AP, Arab News, «Репортерів без кордонів» і Комітету захисту журналістів.*\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Заява й цитата телемережі — https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau ; вимога скасувати рішення, лист «від 24 грудня» — https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096 ; «Її журналістам заборонили працювати» — BBC, PDF від редактора"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Вимогу про виправлення подано зі слів відомства: «За даними міністерства, 9 грудня воно вимагало»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання на заяву самої телемережі: https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що це за медіа: «катарської телемережі Al Jazeera»; організацію названо повністю: «Репортери без кордонів»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Ім'я й посада за AP: «Міністр інформації **Аттаулла Тарар**»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Дослівно лише короткі цитати в лапках, зокрема «вартим рішучого осуду й неприйнятним»"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/al-jazeera-logo-cover.jpg",
+    "alt": "Золотавий логотип Al Jazeera: арабська каліграфія у формі краплі на білому тлі",
+    "sourceUrl": "https://network.aljazeera.net/themes/custom/partner/logo.svg",
+    "licence": "логотип з офіційного сайту Al Jazeera Media Network; розміщено посередині на білому тлі, інших змін немає",
+    "caption": {
+      "uk": "Логотип Al Jazeera. Зображення: [Al Jazeera Media Network](https://network.aljazeera.net/en).",
+      "en": "Al Jazeera logo. Image: [Al Jazeera Media Network](https://network.aljazeera.net/en).",
+      "crh": "Al Jazeera logotipi. Resim: [Al Jazeera Media Network](https://network.aljazeera.net/en)."
+    },
+    "altEn": "Golden Al Jazeera logo: Arabic calligraphy in the shape of a drop on a white background",
+    "altCrh": "Al Jazeera altın logotipi: beyaz fonda tamçı şeklinde arab hattatlığı"
+  },
+  "titleEn": "Pakistan bans Al Jazeera",
+  "excerptEn": "The authorities cite paperwork while also objecting to how the Qatari network described militants. Al Jazeera demands that the decision be reversed.",
+  "bodyMdEn": "On 25 December the Pakistani authorities closed the Islamabad bureau of the Qatari television network Al Jazeera. Its journalists have been barred from working, [the BBC](https://www.bbc.com/news/articles/cqz00rxr929lo) writes.\n\nAl Jazeera itself [calls the decision](https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau) ==“a serious escalation that undermines press freedom and the independence of journalism”==. The network demands that it be reversed immediately and that its journalists be allowed to work freely and safely, [Arab News](https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096) reports.\n\nThe official reason is paperwork. The bureau's permits, issued in 2016 and 2017, have expired, and the network did not obtain a new approval despite reminders. That is how the Associated Press (AP) and Arab News describe a letter from Pakistan's Board of Investment dated 24 December.\n\nAt the same time, the authorities are unhappy with how Al Jazeera covered the attack on the Reko Diq mining project in Balochistan province on 5 December. Eight hostages, three of them foreigners, and a Pakistani soldier were killed. The Balochistan Liberation Front, which is banned in the country, claimed responsibility. Information Minister **Attaullah Tarar** called it “highly condemnable and unacceptable” that the network described the attackers as “fighters” and “separatists”, [AP reports on The Times of Israel website](https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack). He suggested, however, that the matter of the permits was separate from these objections.\n\nAccording to the ministry, on 9 December it demanded a correction from the network but received no response, the BBC writes.\n\nThis is not the first conflict. In early August Pakistan blocked Al Jazeera's website while the network was reporting on protests and elections in the part of Kashmir controlled by Islamabad. The information ministry accused it of sensationalism, [the international organisation Reporters Without Borders](https://rsf.org/en/pakistan-news-blackout-kashmir-symptomatic-intensifying-crackdown-media) reported.\n\nThat same month the authorities obliged foreign media to register and to obtain permission for journalists to work outside Islamabad, Karachi and Lahore. Accreditation can be withdrawn for “acts against the ideology, sovereignty, security or public order of Pakistan”, [the Committee to Protect Journalists](https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/) quotes the rules as saying.\n\n---\n\n*Based on reports by Al Jazeera, the BBC, AP, Arab News, Reporters Without Borders and the Committee to Protect Journalists.*\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Pakistan Al Jazeera telekanalını yasaq etti",
+  "excerptCrh": "Akimiyet vesiqalarnı sebep köstere, aynı vaqıtta Qatar teleşebekesiniñ silâlı kişilerni nasıl adlandırğanına narazılıq bildire. Al Jazeera qararnıñ lâğu etilmesini talap ete.",
+  "bodyMdCrh": "Dekabrniñ 25-nde Pakistan akimiyeti Qatar teleşebekesi Al Jazeeranıñ İslamabaddaki bürosını qapattı. Onıñ jurnalistlerine çalışmaq yasaq etildi, dep yaza [BBC](https://www.bbc.com/news/articles/cqz00rxr929lo).\n\nAl Jazeera özü [bu qararnı](https://www.aljazeera.com/news/2026/12/25/al-jazeera-condemns-pakistan-decision-to-close-its-islamabad-bureau) ==«matbuat serbestligini ve jurnalistikanıñ mustaqilligini sarsıtqan ciddiy keskinleşüv»== dep adlandıra. Teleşebeke qararnıñ deral lâğu etilmesini ve jurnalistlerge serbest ve telükesiz çalışmağa imkân berilmesini talap ete, dep bildire [Arab News](https://www.arabnews.pk/pakistan/al-jazeera-says-pakistan-office-closure-serious-escalation-urges-islamabad-to-reverse-decision-3011096).\n\nResmiy sebep — vesiqalar. Büronıñ 2016 ve 2017 senelerinde berilgen ruhsetnameleriniñ müddeti bitti, teleşebeke ise hatırlatuvlarğa baqmadan yañı ruhset almadı. Associated Press (AP) agentligi ve Arab News Pakistan İnvestitsiyalar şurasınıñ dekabrniñ 24-nde yazılğan mektübini böyle añlata.\n\nAynı vaqıtta akimiyet Al Jazeeranıñ dekabrniñ 5-nde Belucistan vilâyetindeki Reko Diq maden leyhasına yapılğan ücümni nasıl aydınlatqanından narazı. O vaqıt sekiz esir, olardan üçü ecnebiy, ve bir Pakistan arbiyi elâk oldı. Mesüliyetni memlekette yasaq etilgen Belucistan azatlıq cebesi öz üstüne aldı. Malümat naziri **Attaullah Tarar** teleşebekeniñ ücüm yapqanlarnı «cenkçiler» ve «separatistler» dep adlandırğanını «qattı tenqitke lâyıq ve qabul etilmez» dep saydı, [dep bildire AP The Times of Israel saytında](https://www.timesofisrael.com/pakistan-shuts-down-al-jazeera-bureau-after-dispute-over-coverage-of-deadly-attack). Amma o, ruhsetnameler meselesi bu narazılıqlardan ayrı olğanını añlattı.\n\nNazirlikniñ malümatına köre, dekabrniñ 9-nda o, teleşebekeden tüzetüv talap etti, amma cevap almadı, dep yaza BBC.\n\nBu birinci qarşılıq degil. Avgustnıñ başında, teleşebeke Keşmirniñ İslamabad kontrolindeki qısmında olğan narazılıq aktsiyaları ve saylavlar aqqında yazğanda, Pakistan Al Jazeeranıñ saytını blok etti. Malümat nazirligi onı sensatsiya peşinde olmaqnen qabaatladı, dep bildirgen edi [«Sıñırsız muhbirler» halqara teşkilâtı](https://rsf.org/en/pakistan-news-blackout-kashmir-symptomatic-intensifying-crackdown-media).\n\nAynı ayda akimiyet ecnebiy mediyanı qayd etilmege ve jurnalistlerniñ İslamabad, Karaçi ve Lahordan tış çalışması içün ruhset almağa mecbur etti. Akkreditatsiya «Pakistannıñ ideologiyasına, suverenitetine, telükesizligine ya da cemaat tertibine qarşı» areketler içün alınıp ola, dep qaidelerden iqtibas ketire [Jurnalistlerni qorçalav komiteti](https://cpj.org/2026/08/pakistan-introduces-sweeping-rules-to-restrict-foreign-media-amid-kashmir-unrest/).\n\n---\n\n*Al Jazeera, BBC, AP, Arab News, «Sıñırsız muhbirler» ve Jurnalistlerni qorçalav komiteti materiallarına köre.*\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T20:58:00+02:00",
+    "quote": "Погоджую публікуй",
+    "session": "https://claude.ai/code/session_01Xiv7Ee9M1otQzmKdfDiUc7",
+    "text": "«Так погоджую» (20:51) на заголовок, текст і обкладинку; «Погоджую публікуй» (20:58) на зміни після фактчеку й вихід о 23:00 або в наступне вільне вікно"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-26T20:51:00+02:00",
+    "quote": "Так погоджую",
+    "shown": "/img/news/al-jazeera-logo-cover.jpg, файл показано в чаті й у прев'ю a5344e1",
+    "session": "https://claude.ai/code/session_01Xiv7Ee9M1otQzmKdfDiUc7"
+  },
+  "publishAt": "2026-12-26T23:00:00+02:00"
+}
