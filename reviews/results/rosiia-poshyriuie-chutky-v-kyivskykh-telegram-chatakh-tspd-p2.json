@@ -1,0 +1,90 @@
+{
+  "slug": "rosiia-poshyriuie-chutky-v-kyivskykh-telegram-chatakh-tspd",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T08:27:58.753Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено точно: 82% і базу звірено з PDF, дати, атрибуцію, телефони й чатбот звірено з джерелами. Лишилася одна потрібна правка (двозначна порада про адміністраторів) і одна дрібна (повернути «зокрема»). Текст зрозумілий і не багатослівний.",
+    "factCheck": [
+      {
+        "claim": "ЦПД виявив ознаки узгодженого поширення дописів; 22–24 грудня, 55 чатів",
+        "status": "confirmed",
+        "evidence": "Збігається з постом ЦПД.",
+        "sourceUrl": "https://t.me/CenterCounteringDisinformation/19921",
+        "fix": ""
+      },
+      {
+        "claim": "ЦПД — робочий орган РНБО, створений 2021 року",
+        "status": "confirmed",
+        "evidence": "Указ № 106/2021 від 19.03.2021.",
+        "sourceUrl": "https://www.president.gov.ua/documents/1062021-37421",
+        "fix": ""
+      },
+      {
+        "claim": "Нацрада поширила застереження",
+        "status": "confirmed",
+        "evidence": "Є в тексті джерел.",
+        "sourceUrl": "https://nrada.gov.ua/naperedodni-rizdva-j-novogo-roku-rosiya-namagayetsya-destabilizuvaty-sytuatsiyu-cherez-mistsevi-ukrayinski-telegram-chaty/",
+        "fix": ""
+      },
+      {
+        "claim": "Атака 23 грудня пошкодила обладнання; 24 грудня в місті діяли аварійні відключення",
+        "status": "confirmed",
+        "evidence": "Зведення 25.12 та пост 24.12, 13:06.",
+        "sourceUrl": "https://t.me/Ukrenergo/5779",
+        "fix": ""
+      },
+      {
+        "claim": "16 грудня відбувся другий етап 78-го обміну",
+        "status": "confirmed",
+        "evidence": "АрміяInform.",
+        "sourceUrl": "https://armyinform.com.ua/2026/12/16/znachna-chastyna-vyzvolenyh-bula-v-poloni-z-2022-roku-koordshtab-povidomyv-detali-drugogo-etapu-obminu/",
+        "fix": ""
+      },
+      {
+        "claim": "82% споживачів новин 18–65 років у містах понад 50 тисяч отримували новини з Telegram-каналів улітку 2026 року",
+        "status": "confirmed",
+        "evidence": "PDF: «Телеграм канали 82», запитання про останні 30 днів, база «Споживачі новин, N=1571»; 18–65 років, міста 50 тис.+, поле 25.07–17.08.2026.",
+        "sourceUrl": "https://internews.ua/storage/app/media/ukrainski-mediaspozivannia-novin-i-dovira-u-2026-roci.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "СБУ: 1516, 0 800 501 482, чатбот spaly_fsb_bot; вербування неповнолітніх",
+        "status": "confirmed",
+        "evidence": "Збігається з постом ЦПД. На сайті СБУ окремо не перевіряв.",
+        "sourceUrl": "https://t.me/CenterCounteringDisinformation/19921",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Повідомляйте про сумнівні дописи адміністраторів чату.",
+        "problem": "Двозначно: читається як «повідомляйте про дописи, які зробили адміністратори».",
+        "fix": "Повідомляйте адміністраторам чату про сумнівні дописи."
+      },
+      {
+        "fragment": "На це вказує те, що ==схожі дописи з'являються в різних чатах одночасно==.",
+        "problem": "У ЦПД це лише одна з ознак («зокрема»); без цього слова вона виглядає єдиною.",
+        "fix": "На це вказує, зокрема, те, що ==схожі дописи з'являються в різних чатах одночасно==."
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Росія поширює чутки в київських Telegram-чатах, — ЦПД"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "scrolling-on-phone.jpg",
+        "whereInText": "обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Scrolling_on_phone.jpg"
+      }
+    ]
+  }
+}
