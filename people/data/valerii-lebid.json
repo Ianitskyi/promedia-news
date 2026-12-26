@@ -1,0 +1,59 @@
+{
+ "slug": "valerii-lebid",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "editor",
+ "name": {
+  "uk": "Валерій Лебідь",
+  "en": "Valerii Lebid"
+ },
+ "sort": {
+  "uk": "Лебідь Валерій",
+  "en": "Lebid Valerii"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "засновник кропивницького видання «Гречка»",
+  "en": "Founder of the Kropyvnytskyi outlet Grechka"
+ },
+ "summary": {
+  "uk": "Журналіст, засновник кропивницького онлайн-видання «Гречка».",
+  "en": "Journalist, founder of the Kropyvnytskyi online outlet Grechka."
+ },
+ "bio": {
+  "uk": "Валерій Лебідь — журналіст і засновник кропивницького онлайн-видання «Гречка», яке з'явилося 2008 року як блог місцевого осередку громадського руху «Не будь байдужим!». У колонці для «Детектора медіа» (2020) він розповідав, що назву видання дали на честь фокстер'єра Гречки однієї з активісток руху."
+ },
+ "facts": [
+  [
+   "Організація",
+   "«Гречка»"
+  ],
+  [
+   "Посада",
+   "засновник"
+  ],
+  [
+   "Місто",
+   "Кропивницький"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "MediaMaker: Смачна назва та великі амбіції. Що «Гречка» включає в медіаменю для Кропивницького",
+   "url": "https://mediamaker.me/shho-grechka-vklyuchaye-v-mediamenyu-dlya-kropyvnyczkogo-ta-yak-podaye-korysni-materialy-10820/"
+  },
+  {
+   "title": "«Детектор медіа»: Кропивницька «Гречка»: від блогу імені песика до найпопулярнішого онлайн-видання регіону (23.11.2020)",
+   "url": "https://detector.media/rinok/article/182717/2020-11-23-kropyvnytska-grechka-vid-blogu-imeni-pesyka-do-naypopulyarnishogo-onlayn-vydannya-regionu/"
+  },
+  {
+   "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
+   "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://mediamaker.me/shho-grechka-vklyuchaye-v-mediamenyu-dlya-kropyvnyczkogo-ta-yak-podaye-korysni-materialy-10820/",
+  "quote": "Його заснував місцевий активіст, журналіст Валерій Лебідь з командою однодумців."
+ },
+ "updated": "2026-12-26"
+}

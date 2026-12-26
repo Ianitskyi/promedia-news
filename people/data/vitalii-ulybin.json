@@ -1,0 +1,59 @@
+{
+ "slug": "vitalii-ulybin",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Віталій Улибін",
+  "en": "Vitalii Ulybin"
+ },
+ "sort": {
+  "uk": "Улибін Віталій",
+  "en": "Ulybin Vitalii"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "засновник і генеральний директор «Полтавської хвилі»",
+  "en": "Founder and CEO of Poltavska Khvylia"
+ },
+ "summary": {
+  "uk": "Засновник, генеральний директор і шеф-редактор полтавського медіа «Полтавська хвиля».",
+  "en": "Founder, CEO and chief editor of the Poltava outlet Poltavska Khvylia."
+ },
+ "bio": {
+  "uk": "Віталій Улибін — засновник і генеральний директор полтавського медіа «Полтавська хвиля»; у повідомленні видання про зміни в керівництві (липень 2026 року) його названо шеф-редактором.\n\nУ матеріалі ПроМедіа про тварин у медіа згадано його пса Мікроба."
+ },
+ "facts": [
+  [
+   "Організація",
+   "«Полтавська хвиля»"
+  ],
+  [
+   "Посада",
+   "засновник, CEO"
+  ],
+  [
+   "Місто",
+   "Полтава"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "«Полтавська хвиля»: Наша команда",
+   "url": "https://poltavawave.com.ua/team/"
+  },
+  {
+   "title": "«Полтавська хвиля»: У Полтавській Хвилі змінилися ролі керівництва (21.07.2026)",
+   "url": "https://poltavawave.com.ua/u-poltavskii-khvili-zminilisia-roli-kierivnitstva/"
+  },
+  {
+   "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
+   "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://poltavawave.com.ua/u-poltavskii-khvili-zminilisia-roli-kierivnitstva/",
+  "quote": "Водночас Валерія Литвин у ролі операційної директорки зосередиться на стратегічному розвитку, внутрішніх процесах та виконанні довгострокової стратегії видання до 2027 року разом із шеф-редактором Віталієм Улибіним."
+ },
+ "updated": "2026-12-26"
+}

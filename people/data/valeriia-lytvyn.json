@@ -1,0 +1,59 @@
+{
+ "slug": "valeriia-lytvyn",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Валерія Литвин",
+  "en": "Valeriia Lytvyn"
+ },
+ "sort": {
+  "uk": "Литвин Валерія",
+  "en": "Lytvyn Valeriia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "операційна директорка «Полтавської хвилі»",
+  "en": "Chief operating officer of Poltavska Khvylia"
+ },
+ "summary": {
+  "uk": "Операційна директорка полтавського медіа «Полтавська хвиля», до липня 2026 року — його головна редакторка.",
+  "en": "Chief operating officer of the Poltava outlet Poltavska Khvylia; until July 2026, its editor-in-chief."
+ },
+ "bio": {
+  "uk": "Валерія Литвин — операційна директорка полтавського медіа «Полтавська хвиля». Понад два з половиною роки була його головною редакторкою, а в липні 2026 року перейшла на нову посаду: тепер відповідає за стратегічний розвиток, внутрішні процеси й виконання стратегії видання до 2027 року. Тренерка медіашколи «Полтавської хвилі», спеціалізується на сенситивній журналістиці та журналістиці травми.\n\nУ матеріалі ПроМедіа про тварин у медіа згадано її пса Еклера."
+ },
+ "facts": [
+  [
+   "Організація",
+   "«Полтавська хвиля»"
+  ],
+  [
+   "Посада",
+   "операційна директорка"
+  ],
+  [
+   "Місто",
+   "Полтава"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "«Полтавська хвиля»: У Полтавській Хвилі змінилися ролі керівництва (21.07.2026)",
+   "url": "https://poltavawave.com.ua/u-poltavskii-khvili-zminilisia-roli-kierivnitstva/"
+  },
+  {
+   "title": "«Детектор медіа»: «Полтавська хвиля» повідомила про кадрові зміни в керівництві (21.07.2026)",
+   "url": "https://detector.media/infospace/article/251358/2026-07-21-poltavska-khvylya-povidomyla-pro-kadrovi-zminy-v-kerivnytstvi/"
+  },
+  {
+   "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
+   "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://poltavawave.com.ua/u-poltavskii-khvili-zminilisia-roli-kierivnitstva/",
+  "quote": "Водночас Валерія Литвин у ролі операційної директорки зосередиться на стратегічному розвитку, внутрішніх процесах та виконанні довгострокової стратегії видання до 2027 року разом із шеф-редактором Віталієм Улибіним."
+ },
+ "updated": "2026-12-26"
+}

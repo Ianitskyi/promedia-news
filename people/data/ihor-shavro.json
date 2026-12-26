@@ -1,0 +1,55 @@
+{
+ "slug": "ihor-shavro",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Ігор Шавро",
+  "en": "Ihor Shavro"
+ },
+ "sort": {
+  "uk": "Шавро Ігор",
+  "en": "Shavro Ihor"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "перекладач жестової мови телеканалу «Київ24»",
+  "en": "Sign language interpreter at Kyiv24 TV"
+ },
+ "summary": {
+  "uk": "Перекладач жестової мови київського телеканалу «Київ24».",
+  "en": "Sign language interpreter at the Kyiv TV channel Kyiv24."
+ },
+ "bio": {
+  "uk": "Ігор Шавро — перекладач жестової мови київського телеканалу «Київ24». Телеканал розповідав, що він забрав додому пса Вінсента, якого привезли до студії, і що в нього є бернський зенненхунд Джером."
+ },
+ "facts": [
+  [
+   "Організація",
+   "«Київ24»"
+  ],
+  [
+   "Посада",
+   "перекладач жестової мови"
+  ],
+  [
+   "Місто",
+   "Київ"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "«Київ24»: Не лише в кадрі: як «Київ24» та «Київ FM» стали одними з найбільш pet-friendly медіа (09.12.2026)",
+   "url": "https://tv.kyiv24.news/news/ne-lyshe-v-kadri-yak-kyyiv24-ta-kyyiv-fm-staly-odnymy-z-najbilsh-pet-friendly-media-a-tvaryny-chastynoyu-yih-komandy"
+  },
+  {
+   "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
+   "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://tv.kyiv24.news/news/ne-lyshe-v-kadri-yak-kyyiv24-ta-kyyiv-fm-staly-odnymy-z-najbilsh-pet-friendly-media-a-tvaryny-chastynoyu-yih-komandy",
+  "quote": "Перекладач жестової мови Ігор Шавро вже мав удома кількох тварин."
+ },
+ "updated": "2026-12-26"
+}

@@ -53,6 +53,7 @@ const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
   "Любов Цибульська": "Liubov Tsybulska",
+  "тварини": "animals",
   "Вокс Україна": "Vox Ukraine",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "accountability", "публічні закупівлі": "public procurement",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
@@ -412,6 +413,7 @@ const TAG_LABELS_EN = {
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
   "Любов Цибульська": "Lübov Tsıbulska",
+  "тварини": "hayvanlar",
   "Вокс Україна": "Vox Ukraine",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "hesap berüvçilik", "публічні закупівлі": "umumiy satın aluvlar",
   "Ольга Тищук-Вольська": "Olha Tyshchuk-Volska",
@@ -746,6 +748,7 @@ const TAG_LABELS_CRH = {
 // а нові теги без німецького перекладу показуємо англійською (не транслітом).
 const TAG_LABELS_DE = {
   "Любов Цибульська": "Ljubow Zybulska",
+  "тварини": "Tiere",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "Rechenschaftspflicht", "публічні закупівлі": "öffentliche Beschaffung",
   "Комісія з журналістської етики": "Kommission für journalistische Ethik", "суди": "Gerichte",
   "історія": "Geschichte",
@@ -895,6 +898,7 @@ const TAG_LABELS_DE = {
 // Нових тегів без перекладу tagLabel() показує англійською (як і німецькою).
 const TAG_LABELS_PL = {
   "Любов Цибульська": "Lubow Cybulska",
+  "тварини": "zwierzęta",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "rozliczalność", "публічні закупівлі": "zamówienia publiczne",
   "Комісія з журналістської етики": "Komisja Etyki Dziennikarskiej", "суди": "sądy",
   "історія": "historia",
@@ -1015,6 +1019,7 @@ const TAG_LABELS_JA = {
 
 const TAG_LABELS_FR = {
   "Любов Цибульська": "Lioubov Tsyboulska",
+  "тварини": "animaux",
   "Лукас Грейвс": "Lucas Graves", "Набіла Шаббір": "Nabeelah Shabbir", "Джеймс Гамільтон": "James Hamilton", "Тед Мезерлі": "Ted Matherly", "Бред Грінвуд": "Brad Greenwood", "підзвітність": "redevabilité", "публічні закупівлі": "marchés publics",
   "Комісія з журналістської етики": "Commission d’éthique journalistique", "суди": "tribunaux",
   "історія": "histoire",

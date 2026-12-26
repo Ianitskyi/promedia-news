@@ -1,0 +1,59 @@
+{
+ "slug": "otar-dovzhenko",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Отар Довженко",
+  "en": "Otar Dovzhenko"
+ },
+ "sort": {
+  "uk": "Довженко Отар",
+  "en": "Dovzhenko Otar"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "співзасновник LongDog Media (ДовгийПес)",
+  "en": "Co-founder of LongDog Media"
+ },
+ "summary": {
+  "uk": "Журналіст, співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес).",
+  "en": "Journalist, co-founder of the Lviv media consultancy LongDog Media."
+ },
+ "bio": {
+  "uk": "Отар Довженко — журналіст, співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес), яке разом із Людмилою Смоляр назвав на честь своїх такс Бімбуся й Марусі."
+ },
+ "facts": [
+  [
+   "Організація",
+   "LongDog Media"
+  ],
+  [
+   "Посада",
+   "співзасновник"
+  ],
+  [
+   "Місто",
+   "Львів"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "LongDog Media: Хто ми такі",
+   "url": "https://longdog.media/whoweare/"
+  },
+  {
+   "title": "MediaLab: Як придумати назву для медіа",
+   "url": "https://medialab.online/news/nazva-dlya-media/"
+  },
+  {
+   "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
+   "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://longdog.media/whoweare/",
+  "quote": "Ми — Людмила Смоляр і Отар Довженко."
+ },
+ "updated": "2026-12-26"
+}

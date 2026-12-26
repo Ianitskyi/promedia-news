@@ -1,0 +1,59 @@
+{
+ "slug": "liudmyla-smoliar",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Людмила Смоляр",
+  "en": "Liudmyla Smoliar"
+ },
+ "sort": {
+  "uk": "Смоляр Людмила",
+  "en": "Smoliar Liudmyla"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "співзасновниця LongDog Media (ДовгийПес)",
+  "en": "Co-founder of LongDog Media"
+ },
+ "summary": {
+  "uk": "Редакторка, співзасновниця львівського медіаконсалтингового бюро LongDog Media (ДовгийПес).",
+  "en": "Editor, co-founder of the Lviv media consultancy LongDog Media."
+ },
+ "bio": {
+  "uk": "Людмила Смоляр — редакторка, співзасновниця львівського медіаконсалтингового бюро LongDog Media (ДовгийПес), яке разом з Отаром Довженком назвала на честь своїх такс Бімбуся й Марусі."
+ },
+ "facts": [
+  [
+   "Організація",
+   "LongDog Media"
+  ],
+  [
+   "Посада",
+   "співзасновниця"
+  ],
+  [
+   "Місто",
+   "Львів"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "LongDog Media: Хто ми такі",
+   "url": "https://longdog.media/whoweare/"
+  },
+  {
+   "title": "MediaLab: Як придумати назву для медіа",
+   "url": "https://medialab.online/news/nazva-dlya-media/"
+  },
+  {
+   "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
+   "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://longdog.media/whoweare/",
+  "quote": "Ми — Людмила Смоляр і Отар Довженко."
+ },
+ "updated": "2026-12-26"
+}

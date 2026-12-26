@@ -1826,6 +1826,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valerii-lebid",
+    "tag": "Валерій Лебідь",
+    "aliases": [],
+    "name": {
+      "uk": "Валерій Лебідь",
+      "en": "Valerii Lebid"
+    },
+    "role": {
+      "uk": "засновник кропивницького видання «Гречка»",
+      "en": "Founder of the Kropyvnytskyi outlet Grechka"
+    },
+    "summary": {
+      "uk": "Журналіст, засновник кропивницького онлайн-видання «Гречка».",
+      "en": "Journalist, founder of the Kropyvnytskyi online outlet Grechka."
+    }
+  },
+  {
     "slug": "valeriia-voronianska",
     "tag": "Валерія Воронянська",
     "aliases": [],
@@ -1840,6 +1857,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Режисерка, дружина режисера Володимира Шевченка, автора фільму «Чорнобиль: хроніка важких тижнів».",
       "en": "Film director; wife of director Volodymyr Shevchenko, who made Chernobyl: Chronicle of Difficult Weeks."
+    }
+  },
+  {
+    "slug": "valeriia-lytvyn",
+    "tag": "Валерія Литвин",
+    "aliases": [],
+    "name": {
+      "uk": "Валерія Литвин",
+      "en": "Valeriia Lytvyn"
+    },
+    "role": {
+      "uk": "операційна директорка «Полтавської хвилі»",
+      "en": "Chief operating officer of Poltavska Khvylia"
+    },
+    "summary": {
+      "uk": "Операційна директорка полтавського медіа «Полтавська хвиля», до липня 2026 року — його головна редакторка.",
+      "en": "Chief operating officer of the Poltava outlet Poltavska Khvylia; until July 2026, its editor-in-chief."
     }
   },
   {
@@ -2259,6 +2293,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український журналіст, публіцист і письменник, з 1990 року співпрацює з Радіо Свобода. Лауреат Шевченківської премії (2023). Веде україномовний і російськомовний YouTube-канали.",
       "en": "Ukrainian journalist, columnist and writer who has worked with Radio Liberty since 1990. Shevchenko Prize laureate (2023). Runs a Ukrainian-language and a Russian-language YouTube channel."
+    }
+  },
+  {
+    "slug": "vitalii-ulybin",
+    "tag": "Віталій Улибін",
+    "aliases": [],
+    "name": {
+      "uk": "Віталій Улибін",
+      "en": "Vitalii Ulybin"
+    },
+    "role": {
+      "uk": "засновник і генеральний директор «Полтавської хвилі»",
+      "en": "Founder and CEO of Poltavska Khvylia"
+    },
+    "summary": {
+      "uk": "Засновник, генеральний директор і шеф-редактор полтавського медіа «Полтавська хвиля».",
+      "en": "Founder, CEO and chief editor of the Poltava outlet Poltavska Khvylia."
     }
   },
   {
@@ -5113,6 +5164,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ihor-shavro",
+    "tag": "Ігор Шавро",
+    "aliases": [],
+    "name": {
+      "uk": "Ігор Шавро",
+      "en": "Ihor Shavro"
+    },
+    "role": {
+      "uk": "перекладач жестової мови телеканалу «Київ24»",
+      "en": "Sign language interpreter at Kyiv24 TV"
+    },
+    "summary": {
+      "uk": "Перекладач жестової мови київського телеканалу «Київ24».",
+      "en": "Sign language interpreter at the Kyiv TV channel Kyiv24."
+    }
+  },
+  {
     "slug": "ian-fleming",
     "tag": "Ієн Флемінґ",
     "aliases": [
@@ -6510,6 +6578,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Виконавча керівниця мультимедійного проєкту Ukraїner, який розповідає про Україну та українців.",
       "en": "Executive director of Ukraїner, a Ukrainian multimedia project about Ukraine and its people."
+    }
+  },
+  {
+    "slug": "liudmyla-smoliar",
+    "tag": "Людмила Смоляр",
+    "aliases": [],
+    "name": {
+      "uk": "Людмила Смоляр",
+      "en": "Liudmyla Smoliar"
+    },
+    "role": {
+      "uk": "співзасновниця LongDog Media (ДовгийПес)",
+      "en": "Co-founder of LongDog Media"
+    },
+    "summary": {
+      "uk": "Редакторка, співзасновниця львівського медіаконсалтингового бюро LongDog Media (ДовгийПес).",
+      "en": "Editor, co-founder of the Lviv media consultancy LongDog Media."
     }
   },
   {
@@ -9332,6 +9417,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український журналіст у Вашингтоні, медійний радник команди адвокації американської організації Razom for Ukraine, автор книжки «Це Америка».",
       "en": "Ukrainian journalist based in Washington, D.C., Media Advisor on the Advocacy team of the US non-profit Razom for Ukraine, author of the book “This is America”."
+    }
+  },
+  {
+    "slug": "otar-dovzhenko",
+    "tag": "Отар Довженко",
+    "aliases": [],
+    "name": {
+      "uk": "Отар Довженко",
+      "en": "Otar Dovzhenko"
+    },
+    "role": {
+      "uk": "співзасновник LongDog Media (ДовгийПес)",
+      "en": "Co-founder of LongDog Media"
+    },
+    "summary": {
+      "uk": "Журналіст, співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес).",
+      "en": "Journalist, co-founder of the Lviv media consultancy LongDog Media."
     }
   },
   {
