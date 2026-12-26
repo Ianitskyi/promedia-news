@@ -1,0 +1,102 @@
+{
+  "slug": "zbii-xbox-hravtsi-ne-mohly-zapustyty-kupleni-ihry",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T19:11:01.796Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Час, причина збою, посади й зміст цитати підтверджені. Обов'язкове: банер веде на ще не опубліковану статтю; допис Ван Вліта в X і сторінку фото на Вікісховищі рецензент не зміг відкрити.",
+    "factCheck": [
+      {
+        "claim": "Збій 22 грудня з 12:30 до близько 19:00 за Києвом",
+        "status": "confirmed",
+        "evidence": "BBC: 10:30 GMT; CBS: 5:30 ET, відновлення близько полудня ET",
+        "sourceUrl": "https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/",
+        "fix": ""
+      },
+      {
+        "claim": "Причина — розсинхронізація хмарних серверів; посада й вибачення Скотта Ван Вліта",
+        "status": "confirmed",
+        "evidence": "Windows Central",
+        "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Скотта Ван Вліта",
+        "status": "doubtful",
+        "evidence": "Зміст підтверджує Windows Central, першоджерело в X не відкрилося",
+        "sourceUrl": "https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year",
+        "fix": "Звірити з дописом або лишити з атрибуцією Windows Central за рішенням редактора"
+      },
+      {
+        "claim": "«Домашня» приставка: ліцензії діють і без інтернету",
+        "status": "doubtful",
+        "evidence": "Деякі ігри треба хоч раз відкрити; автоматично «домашньою» стає єдина приставка",
+        "sourceUrl": "https://www.windowscentral.com/xbox-drm-explained",
+        "fix": "Пом'якшити й додати умову"
+      },
+      {
+        "claim": "Sony припиняє випуск дисків для нових ігор із січня 2028 року",
+        "status": "confirmed",
+        "evidence": "PlayStation Blog",
+        "sourceUrl": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles",
+        "fix": ""
+      },
+      {
+        "claim": "GTA 6 продається з кодом замість диска; слова Аші Шарми",
+        "status": "confirmed",
+        "evidence": "BBC (PDF)",
+        "sourceUrl": "https://www.bbc.com/news/articles/cqvggl7ee3j3o",
+        "fix": "Додати джерело в абзац"
+      },
+      {
+        "claim": "Автор, дата й ліцензія фото",
+        "status": "unverifiable",
+        "evidence": "Сторінка Вікісховища не відкрилася",
+        "sourceUrl": "",
+        "fix": "Перевірити перед публікацією"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Пан Скотт вибачився перед гравцями: «Ми ретельно вивчаємо…»",
+        "problem": "Після двокрапки не вибачення, а обіцянка",
+        "fix": "вибачився й додав"
+      },
+      {
+        "fragment": "на кожен сервіс окремо",
+        "problem": "Йдеться лише про уражені сервіси",
+        "fix": "на кожен сервіс, якого торкнувся збій"
+      },
+      {
+        "fragment": "Від дисків відмовляється і Sony, головний конкурент Xbox",
+        "problem": "Натякає, що від дисків відмовляється й Xbox; «головний конкурент» без джерела",
+        "fix": "Sony, яка випускає приставки PlayStation, відмовляється від дисків"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Посилання мають відкриватися",
+        "fragment": "Читайте також: Як ігри навчили медіа утримувати увагу",
+        "fix": "Стаття вийде 02.01.2027; замінити на опубліковану"
+      },
+      {
+        "rule": "Підпис фото",
+        "fragment": "Рядок із підписом під лінією",
+        "fix": "Прибрати, лишити cover.caption"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати речення, чому це важливо: збої лишають без ігор, які є лише в цифровому вигляді",
+        "why": "Бракує контексту"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
