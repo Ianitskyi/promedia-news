@@ -9468,6 +9468,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oksana-zabuzhko",
+    "tag": "Оксана Забужко",
+    "aliases": [],
+    "name": {
+      "uk": "Оксана Забужко",
+      "en": "Oksana Zabuzhko"
+    },
+    "role": {
+      "uk": "письменниця, есеїстка, публіцистка",
+      "en": "Writer, essayist and public intellectual"
+    },
+    "summary": {
+      "uk": "Авторка романів «Польові дослідження з українського сексу» та «Музей покинутих секретів».",
+      "en": "Author of the novels \"Fieldwork in Ukrainian Sex\" and \"The Museum of Abandoned Secrets\"."
+    }
+  },
+  {
     "slug": "oksana-moroz",
     "tag": "Оксана Мороз",
     "aliases": [],
