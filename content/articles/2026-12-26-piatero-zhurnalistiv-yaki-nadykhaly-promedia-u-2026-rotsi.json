@@ -10,7 +10,15 @@
     "Олександра Горчинська",
     "Вікторія Губарева",
     "Анна Калюжна",
-    "Марія Тристан"
+    "Марія Тристан",
+    "Рубрика",
+    "Новинарня",
+    "Слідство.Інфо",
+    "Тексти",
+    "NV",
+    "Полтавська хвиля",
+    "ТСН",
+    "Комітет захисту журналістів"
   ],
   "cover": {
     "url": "/img/news/piatero-zhurnalistiv-2026-cover.jpg",
@@ -23,11 +31,19 @@
     "altEn": "Collage of five portraits: Akim Galimov, Oleksandra Horchynska, Viktoriia Hubareva, Anna Kaliuzhna, Mariia Trystan",
     "altCrh": "Beş portretten kollaj: Akim Galimov, Oleksandra Horçınska, Viktoriya Hubareva, Anna Kalüjna, Mariya Trıstan"
   },
-  "relatedMediaIds": [],
+  "relatedMediaIds": [
+    "atlas-fc61adf8332719",
+    "atlas-00aace9ab17cbe",
+    "atlas-27b7d112ac9f10",
+    "atlas-70e9f24c545e2b",
+    "atlas-65a557e5874219",
+    "atlas-9f9bfebb7aaea8",
+    "atlas-a643c018c8e5f0"
+  ],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "auto",
-  "revision": "2026-12-26-v5",
+  "revision": "2026-12-26-v6",
   "selfCheck": [
     {
       "lesson": "fact-sources",
