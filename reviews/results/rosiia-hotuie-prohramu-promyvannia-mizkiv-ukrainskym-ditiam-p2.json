@@ -1,0 +1,80 @@
+{
+  "slug": "rosiia-hotuie-prohramu-promyvannia-mizkiv-ukrainskym-ditiam",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-26T01:04:56.071Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Усі зауваження першого проходу до тексту враховано правильно, нових фактичних помилок правки не внесли. До випуску лишається звірити ліцензію фото: сторінка Вікісховища рецензентові не відкрилася.",
+    "factCheck": [
+      {
+        "claim": "Одна з цілей програми… Ще два її напрями",
+        "status": "confirmed",
+        "evidence": "«одной из целей которой станет формирование у них «общероссийской гражданской идентичности»»; «три основных направления».",
+        "sourceUrl": "https://theins.ru/news/301094",
+        "fix": ""
+      },
+      {
+        "claim": "Документ підготувало Міністерство просвіти, оприлюднили 25 грудня",
+        "status": "confirmed",
+        "evidence": "«подготовленный Минпросвещения по поручению Владимира Путина»; «Проект опубликован 25 декабря».",
+        "sourceUrl": "https://theins.ru/news/301094",
+        "fix": ""
+      },
+      {
+        "claim": "за дорученнями Путіна",
+        "status": "confirmed",
+        "evidence": "«по поручениям Владимира Путина от октября 2024 года и января 2025 года».",
+        "sourceUrl": "https://theins.ru/news/301094",
+        "fix": ""
+      },
+      {
+        "claim": "Після того як він підпише указ, уряд матиме три місяці, щоб затвердити план заходів",
+        "status": "confirmed",
+        "evidence": "«После подписания указа Путиным правительство должно будет в течение трех месяцев утвердить конкретный план мероприятий».",
+        "sourceUrl": "https://theins.ru/news/301094",
+        "fix": ""
+      },
+      {
+        "claim": "Росія розмиває українську ідентичність дітей",
+        "status": "confirmed",
+        "evidence": "«erode their Ukrainian identity».",
+        "sourceUrl": "https://www.ohchr.org/en/press-releases/2026/12/un-commission-russian-authorities-committed-crime-against-humanity",
+        "fix": ""
+      },
+      {
+        "claim": "батькам погрожували позбавленням батьківських прав, якщо діти не ходитимуть до школи",
+        "status": "confirmed",
+        "evidence": "«Parents were threatened with losing their parental rights if their children did not attend school».",
+        "sourceUrl": "https://news.un.org/en/story/2026/12/1169007",
+        "fix": ""
+      },
+      {
+        "claim": "воєнні злочини — незаконна депортація і незаконне переміщення дітей",
+        "status": "confirmed",
+        "evidence": "Звірено за копією пресрелізу МКС від 17 березня 2023 року на legal-tools.org; сторінка icc-cpi.int не відкрилася.",
+        "sourceUrl": "https://www.legal-tools.org/doc/ux75v4/pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: Kremlin.ru / Вікісховище, CC BY 4.0",
+        "status": "unverifiable",
+        "evidence": "Сторінка категорії не відкрилася, пошук сторінки файлу не знайшов.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/Category:Maria_Lvova-Belova",
+        "fix": "Замінити посилання на категорію посиланням на сторінку конкретного файлу, звіривши там ліцензію."
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Росія готує програму промивання мізків українським дітям",
+      "Росія готує окрему програму виховання для дітей з окупованих територій України"
+    ],
+    "illustration": []
+  }
+}
