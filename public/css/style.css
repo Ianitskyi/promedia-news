@@ -1803,6 +1803,12 @@ video.feed-lead-photo { background: transparent; }
 
 /* Інтерактивна вставка [embed](/embeds/…) у тексті матеріалу (13.12.2026). */
 .article-embed { margin: 1.6em 0; }
+/* Розгортний блок :::fold у Markdown (повний текст листа чи документа). */
+.article-fold { margin: 12px 0; border: 1px solid var(--border); border-radius: 8px; }
+.article-fold > summary { padding: 14px 18px; font-weight: 700; line-height: 1.35; cursor: pointer; }
+.article-fold > summary:hover { text-decoration: underline; }
+.article-fold[open] > summary { border-bottom: 1px solid var(--border); }
+.article-fold__body { padding: 4px 18px 10px; }
 .read-also { margin: 1.6em 0; padding: 14px 18px; border-left: 4px solid var(--accent); background: var(--accent-tint); border-radius: 6px; }
 .read-also__label { display: block; font-size: .78em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-dark); margin-bottom: 4px; }
 .read-also__link { font-weight: 700; text-decoration: none; color: inherit; line-height: 1.35; }
