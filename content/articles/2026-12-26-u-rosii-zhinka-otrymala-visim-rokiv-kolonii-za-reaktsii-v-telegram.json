@@ -14,9 +14,9 @@
     "width": 1600,
     "alt": "Іконка застосунку Telegram на екрані смартфона",
     "caption": {
-      "uk": "Іконка застосунку Telegram на екрані смартфона. Фото: ⟦АВТОР⟧ / [Вікісховище](https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg), ліцензія ⟦ЛІЦЕНЗІЯ⟧.",
-      "en": "The Telegram app icon on a smartphone screen. Photo: ⟦AUTHOR⟧ / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg), licence ⟦LICENCE⟧.",
-      "crh": "Smartfon ekranında Telegram ilâvesiniñ ikonkası. Foto: ⟦MÜELLİF⟧ / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_(perspective_render)_(49896396508).jpg), litsenziya ⟦LİTSENZİYA⟧."
+      "uk": "Іконка застосунку Telegram на екрані смартфона. Фото: ⟦АВТОР⟧ / [Вікісховище](https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg), ліцензія ⟦ЛІЦЕНЗІЯ⟧.",
+      "en": "The Telegram app icon on a smartphone screen. Photo: ⟦AUTHOR⟧ / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg), licence ⟦LICENCE⟧.",
+      "crh": "Smartfon ekranında Telegram ilâvesiniñ ikonkası. Foto: ⟦MÜELLİF⟧ / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Telegram_app_icon_on_smartphone_screen_%28perspective_render%29_%2849896396508%29.jpg), litsenziya ⟦LİTSENZİYA⟧."
     },
     "altEn": "The Telegram app icon on a smartphone screen",
     "altCrh": "Smartfon ekranında Telegram ilâvesiniñ ikonkası"
@@ -49,7 +49,7 @@
       "evidence": "«Вона також заявила, що позитивно ставиться до політики російської влади» — повідомлення суду переказано своїми словами"
     }
   ],
-  "revision": "2026-12-26-v1",
+  "revision": "2026-12-27-v2",
   "publishAt": "2026-12-26T22:00:00+02:00",
   "titleEn": "Russia is jailing Telegram users over paid reactions",
   "excerptEn": "In the latest verdict, a woman got eight years in a penal colony for paid reactions worth 173 roubles. Human rights defenders know of at least 12 such cases.",
@@ -60,10 +60,10 @@
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2026-12-25T23:59:00+02:00",
-    "quote": "Погоджую",
+    "at": "2026-12-27T00:59:00+02:00",
+    "quote": "Так",
     "session": "https://claude.ai/code/session_01Xiv7EeZCj4ftjyRWePLzn7",
-    "text": "«Погоджую» (23:46) на текст і обкладинку; «Погоджую» (23:59) на зміни після фактчеку й новий заголовок; «І постав на завтра на пізній вечір» (23:51)",
+    "text": "«Погоджую» (23:46) на текст і обкладинку; «Погоджую» (23:59) на зміни після фактчеку й новий заголовок; «І постав на завтра на пізній вечір» (23:51); ревізія v2: «Так» (27.12.2026, 00:59) на виправлення підпису до обкладинки в усіх трьох мовах",
     "cover": "Telegram app icon on smartphone screen (perspective render) (49896396508).jpg, Вікісховище; показано у зверстаному перегляді 25.12.2026"
   }
 }
