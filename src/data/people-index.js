@@ -11522,6 +11522,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sarah-silverman",
+    "tag": "Сара Сільверман",
+    "aliases": [
+      "Sarah Silverman"
+    ],
+    "name": {
+      "uk": "Сара Сільверман",
+      "en": "Sarah Silverman"
+    },
+    "role": {
+      "uk": "американська комікеса, акторка й письменниця",
+      "en": "American comedian, actress and writer"
+    },
+    "summary": {
+      "uk": "Авторка мемуарів The Bedwetter; з 2023 року судиться з Meta через використання книжок для навчання ШІ.",
+      "en": "Author of the memoir The Bedwetter; has been suing Meta since 2023 over the use of books to train AI."
+    }
+  },
+  {
     "slug": "sasha-miakisheva",
     "tag": "Саша Мякішева",
     "aliases": [],
