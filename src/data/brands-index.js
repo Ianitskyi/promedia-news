@@ -1653,6 +1653,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "realna-istoriia",
+    "tag": "Реальна історія",
+    "aliases": [
+      "Реальна історія з Акімом Галімовим"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Реальна історія",
+      "en": "Real History"
+    },
+    "type": {
+      "uk": "український YouTube-канал про історію і фонд збереження спадщини",
+      "en": "Ukrainian history YouTube channel and heritage foundation"
+    },
+    "summary": {
+      "uk": "YouTube-канал журналіста Акіма Галімова про історію України; однойменний фонд опікується маєтком Покорщина в Козельці.",
+      "en": "Journalist Akim Galimov's YouTube channel on Ukrainian history; the foundation of the same name looks after the Pokorshchyna estate in Kozelets."
+    }
+  },
+  {
     "slug": "rehionalnyi-tsentr-prav-liudyny",
     "tag": "Регіональний центр прав людини",
     "aliases": [

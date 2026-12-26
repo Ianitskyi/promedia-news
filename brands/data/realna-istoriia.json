@@ -1,0 +1,19 @@
+{
+ "slug": "realna-istoriia",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "online",
+ "name": {"uk": "Реальна історія", "en": "Real History"},
+ "sort": {"uk": "Реальна історія", "en": "Real History"},
+ "aliases": ["Реальна історія з Акімом Галімовим"],
+ "match": ["«Реальна історія»", "«Реальної історії»", "«Реальну історію»"],
+ "type": {"uk": "український YouTube-канал про історію і фонд збереження спадщини", "en": "Ukrainian history YouTube channel and heritage foundation"},
+ "summary": {"uk": "YouTube-канал журналіста Акіма Галімова про історію України; однойменний фонд опікується маєтком Покорщина в Козельці.", "en": "Journalist Akim Galimov's YouTube channel on Ukrainian history; the foundation of the same name looks after the Pokorshchyna estate in Kozelets."},
+ "bio": {"uk": "«Реальна історія» — YouTube-канал про історію України, який заснував і веде журналіст і продюсер «1+1 медіа» Акім Галімов. За даними «1+1 медіа», це один із найбільших українських YouTube-каналів на історичні теми; з серпня 2025 року нові випуски готують з англійським, а частину — з польським дубляжем.\n\nОднойменний Фонд збереження національної спадщини «Реальна історія» із 2024 року опікується маєтком Покорщина в Козельці на Чернігівщині — пам'яткою національного значення. 2026 року Чернігівська обласна рада передала садибу фонду в оренду на 49 років."},
+ "facts": [["Засновник і ведучий", "Акім Галімов"], ["Платформа", "YouTube"], ["Фонд", "Фонд збереження національної спадщини «Реальна історія»"]],
+ "sources": [
+  {"title": "1+1 медіа: «Реальна історія» Акіма Галімова відтепер на YouTube з іноземним дубляжем (18.08.2025)", "url": "https://media.1plus1.ua/en/news/realna-istoriia-akima-galimova-vidteper-na-youtube-z-inozemnim-dubliazem"},
+  {"title": "ТСН: Маєток Покорщина на Чернігівщині переходить під опіку Акіма Галімова і його фонду на 49 років (16.11.2026)", "url": "https://tsn.ua/ukrayina/mayetok-pokorshchyna-na-chernihivshchyni-perekhodyt-pid-opiku-akima-halimova-i-yoho-fondu-na-49-rokiv-3218239.html"}
+ ],
+ "updated": "2026-12-26"
+}
