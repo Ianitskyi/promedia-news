@@ -397,6 +397,7 @@ const markSrc = async (slug, raw) => {
 };
 const COMMIT = process.env.GITHUB_SHA || (() => { try { return execFileSync('git', ['rev-parse', 'HEAD'], {encoding: 'utf8'}).trim(); } catch { return ''; } })();
 const awaitingApproval = [];
+const awaitingRefresh = []; // чекають оновлення фактів (preparedAt > 30 днів до виходу), не погодження
 const previewUrl = (a, f) => `${SITE}/admin/preview/${String(f).replace(/\.json$/, '')}/${COMMIT}`;
 
 async function approvalFingerprints(a) {
@@ -520,7 +521,7 @@ for (const f of files) {
     const stale = freshnessGate(a);
     if (stale) {
       console.log(`::warning::${a.slug}: чекає оновлення — ${stale}.`);
-      awaitingApproval.push(a.slug);
+      awaitingRefresh.push(a.slug);
       continue;
     }
   }
@@ -958,9 +959,12 @@ function pinSql(a, marker) {
   }
 }
 // Наступний крок workflow (scripts/check-article-pages.mjs) не має вимагати сторінок, які ще не вийшли.
-writeFileSync(join(process.cwd(), '.not-published.json'), JSON.stringify([...awaitingApproval, ...gateFailures]));
+writeFileSync(join(process.cwd(), '.not-published.json'), JSON.stringify([...awaitingApproval, ...awaitingRefresh, ...gateFailures]));
+if (awaitingRefresh.length) {
+  console.log(`::notice::Чекають оновлення фактів і refreshedAt (текст підготовлено понад 30 днів до виходу): ${awaitingRefresh.join(', ')}`);
+}
 if (awaitingApproval.length) {
-  console.log(`::notice::Чекають погодження Андрія (вийдуть автоматично після кнопки «Погодити»): ${awaitingApproval.join(', ')}`);
+  console.log(`::notice::Не опубліковано, чекають дії редакції (див. попередження вище): ${awaitingApproval.join(', ')}`);
 }
 if (srcBaseline.length) {
   const sqlFile = join(mkdtempSync(join(tmpdir(), 'sql-')), 'src-baseline.sql');
