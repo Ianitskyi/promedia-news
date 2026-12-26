@@ -264,10 +264,11 @@
   "anonimnyi-virsh-z-yakoho-pochavsia-suchasnyi-santa": {
     "removeTags": [
       "Ексклюзив",
-      "Різдвяні історії 1/6"
+      "Різдвяні історії 1/6",
+      "Різдвяні історії 1/7"
     ],
     "addTags": [
-      "Різдвяні історії 1/7"
+      "Різдвяні історії 1/9"
     ]
   },
   "trybunal-za-kremlivski-hroshi-shcho-znaishly-zhurnalisty-kiborg": {
@@ -1276,35 +1277,42 @@
   },
   "toi-samyi-film-shchoroku-chomu-svit-na-sviata-ne-peremykaie-kanal": {
     "addTags": [
-      "Різдвяні історії 2/7",
+      "Різдвяні історії 2/9",
       "Едді Мерфі",
       "Ден Екройд"
+    ],
+    "removeTags": [
+      "Різдвяні історії 2/7"
     ]
   },
   "yakshcho-tse-ie-v-the-sun-to-tse-pravda-naividomishyi-lyst-do-redaktsii": {
     "removeTags": [
-      "Різдвяні історії 4/6"
+      "Різдвяні історії 4/6",
+      "Різдвяні історії 3/7"
     ],
     "addTags": [
-      "Різдвяні історії 3/7",
+      "Різдвяні історії 3/9",
       "Вірджинія О'Генлон",
       "Френсіс Фарселлус Черч"
     ]
   },
   "shist-teplykh-filmiv-pro-zhurnalistiv-na-rizdvo": {
     "addTags": [
-      "Різдвяні історії 4/7",
+      "Різдвяні історії 4/9",
       "Барбара Стенвік",
       "Кетрін Гепберн",
       "Спенсер Трейсі",
       "Білл Форсайт",
       "Білл Мюррей",
       "Кейт Вінслет"
+    ],
+    "removeTags": [
+      "Різдвяні історії 4/7"
     ]
   },
   "pisni-shcho-narodylysia-z-novyn-chastyna-1": {
     "addTags": [
-      "Різдвяні історії 5/7",
+      "Різдвяні історії 6/9",
       "Ленні Брюс",
       "Пол Саймон",
       "Арт Ґарфанкел",
@@ -1316,11 +1324,14 @@
       "Біллі Голідей",
       "Джо Мік",
       "Джон Леннон"
+    ],
+    "removeTags": [
+      "Різдвяні історії 5/7"
     ]
   },
   "pisni-shcho-narodylysia-z-novyn-chastyna-2": {
     "addTags": [
-      "Різдвяні історії 6/7",
+      "Різдвяні історії 8/9",
       "Девід Кросбі",
       "Ніл Янг",
       "Девід Б'янкуллі",
@@ -1337,11 +1348,27 @@
       "Андрій Хливнюк",
       "Девід Гілмор",
       "Нік Мейсон"
+    ],
+    "removeTags": [
+      "Різдвяні історії 6/7"
     ]
   },
   "te-same-shcho-i-shchoroku-shcho-svit-dyvytsia-v-novorichnu-nich": {
     "addTags": [
+      "Різдвяні історії 9/9"
+    ],
+    "removeTags": [
       "Різдвяні історії 7/7"
+    ]
+  },
+  "sto-naibidnishykh-yak-the-new-york-times-prosyt-chytachiv-pro-dopomohu": {
+    "addTags": [
+      "Різдвяні історії 5/9"
+    ]
+  },
+  "yak-santa-klaus-voiuvav-na-botsi-pivnochi": {
+    "addTags": [
+      "Різдвяні історії 7/9"
     ]
   }
 }
