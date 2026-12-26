@@ -1,0 +1,48 @@
+{
+  "slug": "sarah-silverman",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Сара Сільверман",
+    "en": "Sarah Silverman"
+  },
+  "sort": {
+    "uk": "Сільверман Сара",
+    "en": "Silverman Sarah"
+  },
+  "aliases": [
+    "Sarah Silverman"
+  ],
+  "role": {
+    "uk": "американська комікеса, акторка й письменниця",
+    "en": "American comedian, actress and writer"
+  },
+  "summary": {
+    "uk": "Авторка мемуарів The Bedwetter; з 2023 року судиться з Meta через використання книжок для навчання ШІ.",
+    "en": "Author of the memoir The Bedwetter; has been suing Meta since 2023 over the use of books to train AI."
+  },
+  "bio": {
+    "uk": "Сара Сільверман — американська комікеса, акторка й письменниця, лауреатка двох премій «Еммі». Одну з них вона отримала 2014 року за сценарій свого стендапу We Are Miracles на каналі HBO. 2010 року вийшли її мемуари The Bedwetter, які стали бестселером The New York Times.\n\n7 липня 2023 року пані Сара разом із письменниками Крістофером Голденом і Річардом Кадрі подала позови проти OpenAI та Meta. Вони стверджують, що компанії без дозволу використали їхні книжки для навчання штучного інтелекту. У грудні 2026 року позивачі у справі проти Meta попросили суд без повного розгляду визнати, що компанія порушила авторські права, зокрема роздаючи піратські книжки через торенти.",
+    "en": "Sarah Silverman is an American comedian, actress and writer who has won two Emmy Awards, one of them in 2014 for writing her HBO stand-up special We Are Miracles. Her memoir The Bedwetter, published in 2010, was a New York Times bestseller.\n\nOn 7 July 2023 she and the writers Christopher Golden and Richard Kadrey sued OpenAI and Meta, alleging that the companies had used their books to train artificial intelligence without permission. In December 2026 the plaintiffs in the Meta case asked the court to rule without a full trial that the company had infringed copyright, including by sharing pirated books via torrents."
+  },
+  "nameEvidence": {
+    "url": "https://www.cbsnews.com/news/sarah-silverman-sues-openai-and-meta-over-copied-memoir-the-bedwetter/",
+    "quote": "Comedian and actor Sarah Silverman is suing OpenAI and Meta"
+  },
+  "sources": [
+    {
+      "title": "CBS News: Sarah Silverman sues OpenAI and Meta over copied memoir \"The Bedwetter\"",
+      "url": "https://www.cbsnews.com/news/sarah-silverman-sues-openai-and-meta-over-copied-memoir-the-bedwetter/"
+    },
+    {
+      "title": "AXS: About Sarah Silverman",
+      "url": "https://www.axs.com/artists/105891"
+    },
+    {
+      "title": "Клопотання письменників у справі Kadrey v. Meta, 16 грудня 2026 року",
+      "url": "https://torrentfreak.com/images/kadrey-meta-msj-897.pdf"
+    }
+  ],
+  "updated": "2026-12-26"
+}
