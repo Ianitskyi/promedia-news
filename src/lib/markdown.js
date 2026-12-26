@@ -190,6 +190,26 @@ export function markdownToHtml(md) {
       continue;
     }
 
+    // Блок «Від редакції» (26.12.2026, рішення Андрія Яніцького): помітна врізка на блакитному тлі в рамці,
+    // окремо від основного тексту (розкриття, примітка редакції). Синтаксис:
+    //   :::note Від редакції
+    //   абзаци, посилання, фото…
+    //   :::
+    // Мітка після «:::note» необов'язкова. Усередині — звичайна розмітка.
+    const noteOpen = line.match(/^:::note(?:\s+(.*))?$/i);
+    if (noteOpen) {
+      flushParagraph(); flushList();
+      const inner = [];
+      let j = i + 1;
+      while (j < lines.length && lines[j].trim() !== ":::") inner.push(lines[j++]);
+      i = j;
+      const label = (noteOpen[1] || "").trim();
+      htmlBlocks.push('<aside class="editor-note">' +
+        (label ? '<span class="editor-note__label">' + escapeHtml(label) + "</span>" : "") +
+        markdownToHtml(inner.join("\n")) + "</aside>");
+      continue;
+    }
+
     // «Читайте також» (13.12.2026, рішення Андрія Яніцького): окремий рядок
     // [Читайте також: Заголовок](https://…) — внутрішній банер на дотичний матеріал, а не згадка в тексті.
     // Мітка — те, що до двокрапки (Read also / Okuñız da / Lesen Sie auch / Czytaj także / À lire aussi).
@@ -302,6 +322,7 @@ export function markdownToPlainText(md, maxLength) {
     .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
     .replace(/\[youtube\]\([^)]+\)/gi, "")
     .replace(/\[audio\]\([^)]+\)/gi, "")
+    .replace(/^:::(?:note)?.*$/gim, "")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/==([^\n]+?)==/g, "$1")
     .replace(/\{\{([^{}\n]+?)::[^{}\n]+?\}\}/g, "$1")
