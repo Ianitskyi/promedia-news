@@ -31,7 +31,7 @@ def bars(fig, rows, note, rect=(0.40, 0.25, 0.54, 0.36)):
     for s in ax.spines.values(): s.set_visible(False)
     ax.tick_params(axis="y", length=0, pad=12)
     for tl in ax.get_yticklabels(): tl.set_fontproperties(SEMI); tl.set_fontsize(24); tl.set_color(INK); tl.set_linespacing(1.1)
-    if note: fig.text(0.94, rect[1] + rect[3] + 0.012, note, fontproperties=SEMI, fontsize=20, color=ORANGE, ha="right", va="bottom")
+    if note: fig.text(0.94, rect[1] + rect[3] + 0.004, note, fontproperties=SEMI, fontsize=20, color=ORANGE, ha="right", va="bottom")
 def save(fig, name): fig.savefig(f"{OUT}/{name}"); plt.close(fig)
 
 L = {
@@ -95,14 +95,14 @@ for lg, t in L.items():
     fig = frame(t["t1"], t["per"], t["src"], t["cr"]); card(fig, 0.06, 0.635, 0.88, 0.15)
     fig.text(0.1, 0.71, "35", fontproperties=BOLD, fontsize=70, color=INK, va="center")
     fig.text(0.33, 0.71, t["b1"], fontproperties=REG, fontsize=22, color=INK, va="center", linespacing=1.3)
-    bars(fig, t["r1"], t["n1"], (0.36, 0.27, 0.58, 0.31))
+    bars(fig, t["r1"], t["n1"], (0.36, 0.265, 0.58, 0.31))
     fig.text(0.06, 0.18, t["f1"], fontproperties=REG, fontsize=19, color=DIM, va="center", linespacing=1.4)
     save(fig, f"latam-zhurnalisty-2026-top5-{lg}.png")
     # 2 regions
     fig = frame(t["t2"], t["per"], t["src"], t["cr"]); card(fig, 0.06, 0.635, 0.88, 0.15)
     fig.text(0.1, 0.71, "51%", fontproperties=BOLD, fontsize=64, color=ORANGE, va="center")
     fig.text(0.4, 0.71, t["b2"], fontproperties=REG, fontsize=22, color=INK, va="center", linespacing=1.3)
-    bars(fig, t["r2"], t["n2"], (0.36, 0.28, 0.58, 0.325))
+    bars(fig, t["r2"], t["n2"], (0.36, 0.265, 0.58, 0.32))
     fig.text(0.06, 0.17, t["f2"], fontproperties=REG, fontsize=19, color=DIM, va="center", linespacing=1.4)
     save(fig, f"latam-zhurnalisty-2026-rehiony-{lg}.png")
     # 3 twenty years
