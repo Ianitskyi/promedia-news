@@ -761,12 +761,12 @@ export const PEOPLE = [
       "en": "Anna Kaliuzhna"
     },
     "role": {
-      "uk": "воєнна кореспондентка Slidstvo.Info та «Новинарні»",
-      "en": "war correspondent for Slidstvo.Info and Novynarnia"
+      "uk": "воєнна кореспондентка «Новинарні»",
+      "en": "war correspondent for Novynarnia"
     },
     "summary": {
-      "uk": "Воєнна кореспондентка, пише з фронту для Slidstvo.Info та «Новинарні».",
-      "en": "War correspondent reporting from the front for Slidstvo.Info and Novynarnia."
+      "uk": "Воєнна кореспондентка «Новинарні»; 2026 року її матеріали виходили також на Slidstvo.Info і Texty.org.ua.",
+      "en": "War correspondent for Novynarnia; in 2026 her work also appeared on Slidstvo.Info and Texty.org.ua."
     }
   },
   {

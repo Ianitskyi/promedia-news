@@ -15,20 +15,20 @@
   "Anna Kalyuzhna"
  ],
  "role": {
-  "uk": "воєнна кореспондентка Slidstvo.Info та «Новинарні»",
-  "en": "war correspondent for Slidstvo.Info and Novynarnia"
+  "uk": "воєнна кореспондентка «Новинарні»",
+  "en": "war correspondent for Novynarnia"
  },
  "summary": {
-  "uk": "Воєнна кореспондентка, пише з фронту для Slidstvo.Info та «Новинарні».",
-  "en": "War correspondent reporting from the front for Slidstvo.Info and Novynarnia."
+  "uk": "Воєнна кореспондентка «Новинарні»; 2026 року її матеріали виходили також на Slidstvo.Info і Texty.org.ua.",
+  "en": "War correspondent for Novynarnia; in 2026 her work also appeared on Slidstvo.Info and Texty.org.ua."
  },
  "bio": {
-  "uk": "Анна Калюжна — воєнна кореспондентка, працює зі Slidstvo.Info та «Новинарнею».\n\nУ березні 2026 року, після її допису у Facebook із критикою розширення штурмових полків, журналістка зазнала кампанії онлайн-цькування. Поліція відкрила провадження щодо погроз; Комітет захисту журналістів (CPJ) закликав українську владу ретельно розслідувати тиск на неї."
+  "uk": "Анна Калюжна — воєнна кореспондентка «Новинарні». 2026 року її матеріали виходили також на Slidstvo.Info, а в липні Texty.org.ua опублікували її розслідування зі свідченнями військових про загороджувальні загони й побиття в 225-му окремому штурмовому полку.\n\nУ березні 2026 року, після її допису у Facebook із критикою розширення штурмових полків і можливих зловживань у них, журналістка зазнала кампанії онлайн-цькування. Поліція відкрила провадження щодо погроз; Комітет захисту журналістів (CPJ) закликав українську владу ретельно розслідувати тиск на неї."
  },
  "facts": [
   [
    "Медіа",
-   "Slidstvo.Info, «Новинарня»"
+   "«Новинарня»; також Slidstvo.Info, Texty.org.ua"
   ],
   [
    "Тема",
@@ -47,6 +47,14 @@
   {
    "title": "CPJ: Journalist Anna Kalyuzhna harassed over Facebook post on Ukraine assault regiments (27.03.2026)",
    "url": "https://cpj.org/2026/03/journalist-anna-kalyuzhna-harassed-over-facebook-post-on-ukraine-assault-regiments/"
+  },
+  {
+   "title": "Texty.org.ua: «Никаких своих не существует». Загороджувальні загони, «ями» і «дерево правди» — військові свідчать про 225-й полк (30.07.2026)",
+   "url": "https://texty.org.ua/articles/117979/"
+  },
+  {
+   "title": "«Новинарня»: Операція «Кит» (12.12.2026)",
+   "url": "https://novynarnia.com/2026/12/12/operatsiya-kyt-zvilnennya-komara/"
   }
  ],
  "updated": "2026-12-26"
