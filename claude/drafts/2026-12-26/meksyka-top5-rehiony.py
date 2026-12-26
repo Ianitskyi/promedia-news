@@ -36,12 +36,12 @@ P = "1 грудня 2025 – 1 грудня 2026"
 chart("latam-zhurnalisty-2026-top5-uk.png", "Де вбивали журналістів:\nп'ять країн", "Журналісти, убиті через роботу,\n" + P,
       "35", "убитих у 15 країнах — найменше\nза 20 років (рік тому — 68)",
       [("Мексика", 9, ORANGE), ("Палестина", 4, BLUE), ("Ліван", 3, BLUE), ("Філіппіни", 3, BLUE), ("Ємен", 3, BLUE)],
-      "найбільше\nу світі", "Палестина й Ліван: RSF дає частки 11% і 9%\nіз 35 — це 4 і 3 журналісти",
+      "найбільше\nу світі", "Україна — 1 (Одеса, листопад 2026); від 2022 року — 17.\nRSF рахує лише журналістів, убитих через роботу.\nПалестина й Ліван: частки RSF 11% і 9% із 35 — це 4 і 3",
       "Джерело: «Репортери без кордонів» (RSF),\nрічний звіт 2026", "Інфографіка: ProMedia")
 chart("latam-zhurnalisty-2026-top5-en.png", "Where journalists were\nkilled: top five", "Journalists killed for their work,\n1 Dec 2025 – 1 Dec 2026",
       "35", "killed in 15 countries — the lowest\nin 20 years (68 a year earlier)",
       [("Mexico", 9, ORANGE), ("Palestine", 4, BLUE), ("Lebanon", 3, BLUE), ("Philippines", 3, BLUE), ("Yemen", 3, BLUE)],
-      "most in\nthe world", "Palestine and Lebanon: RSF gives shares of 11% and 9%\nof 35, i.e. 4 and 3 journalists",
+      "most in\nthe world", "Ukraine — 1 (Odesa, November 2026); 17 since 2022.\nRSF counts only journalists killed because of their work.\nPalestine and Lebanon: RSF shares of 11% and 9% of 35 — 4 and 3",
       "Source: Reporters Without Borders (RSF),\n2026 Round-up", "Infographic: ProMedia")
 chart("latam-zhurnalisty-2026-rehiony-uk.png", "Де вбивали журналістів:\nрегіони", "Журналісти, убиті через роботу,\n" + P,
       "51%", "убитих журналістів —\nу Латинській Америці (18 із 35)",
