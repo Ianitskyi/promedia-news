@@ -34,7 +34,7 @@
     "altEn": "Collage of five portraits: Akim Galimov, Oleksandra Horchynska, Viktoriia Hubareva, Anna Kaliuzhna, Mariia Trystan",
     "altCrh": "Beş portretten kollaj: Akim Galimov, Oleksandra Horçınska, Viktoriya Hubareva, Anna Kalüjna, Mariya Trıstan",
     "variants": {
-      "mobile": "/img/news/piatero-zhurnalistiv-2026-cover-v4-mobile.jpg",
+      "mobile": "/img/news/piatero-zhurnalistiv-2026-cover-v5-mobile.jpg",
       "social": "/img/news/piatero-zhurnalistiv-2026-cover-v4-social.jpg"
     }
   },
@@ -50,7 +50,7 @@
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "hero",
-  "revision": "2026-12-26-v11",
+  "revision": "2026-12-26-v12",
   "selfCheck": [
     {
       "lesson": "fact-sources",
@@ -133,5 +133,5 @@
       ]
     }
   },
-  "coverRevision": "2026-12-26-v11"
+  "coverRevision": "2026-12-26-v12"
 }
