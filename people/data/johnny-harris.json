@@ -1,0 +1,46 @@
+{
+  "slug": "johnny-harris",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Джонні Гарріс",
+    "en": "Johnny Harris"
+  },
+  "sort": {
+    "uk": "Гарріс Джонні",
+    "en": "Harris Johnny"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, автор YouTube-каналу, співзасновник Newpress",
+    "en": "journalist, YouTuber, co-founder of Newpress"
+  },
+  "summary": {
+    "uk": "Американський журналіст і автор YouTube-каналу, на який підписано понад 7,5 мільйона людей. Співзасновник компанії Newpress.",
+    "en": "American journalist and YouTuber with more than 7.5 million subscribers. Co-founder of Newpress."
+  },
+  "bio": {
+    "uk": "Джонні Гарріс — американський журналіст і відеоблогер. П'ять років працював у Vox, де робив відеосеріал Borders, а 2020 року пішов і зосередився на власному YouTube-каналі.\n\nУ грудні 2024 року він видалив відео про війну в Україні після критики й визнав, що оминув погляд східноєвропейських країн. У лютому 2026 року разом із дружиною Із Гарріс публічно запустив компанію Newpress, яка допомагає журналістам робити власні шоу.",
+    "en": "Johnny Harris is an American journalist and YouTuber. He spent five years at Vox, where he made the Borders video series, and left in 2020 to focus on his own YouTube channel.\n\nIn December 2024 he took down a video about the war in Ukraine after criticism and acknowledged that he had left out the perspective of Eastern European countries. In February 2026 he and his wife, Iz Harris, publicly launched Newpress, a company that helps journalists make their own shows."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Nieman Lab: With Newpress, Iz and Johnny Harris incubate video journalism for the creator era",
+      "url": "https://www.niemanlab.org/2026/03/with-newpress-iz-and-johnny-harris-incubate-video-journalism-for-the-creator-era/"
+    },
+    {
+      "title": "The Kyiv Independent: YouTuber Johnny Harris' lens on Eastern Europe is distorted and irresponsible",
+      "url": "https://kyivindependent.com/youtuber-johnny-harris-lens-on-eastern-europe-is-distorted-and-irresponsible/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.niemanlab.org/explanatory-video",
+    "quote": "That was the premise of Borders, Vox’s video series by Johnny Harris and producer Christina Thornell."
+  },
+  "updated": "2026-12-26"
+}

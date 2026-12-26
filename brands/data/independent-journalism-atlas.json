@@ -1,0 +1,35 @@
+{
+  "slug": "independent-journalism-atlas",
+  "group": "intl",
+  "country": "США",
+  "kind": "trade",
+  "name": {
+    "uk": "Independent Journalism Atlas",
+    "en": "Independent Journalism Atlas"
+  },
+  "sort": {
+    "uk": "Independent Journalism Atlas",
+    "en": "Independent Journalism Atlas"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "каталог незалежних журналістів",
+    "en": "directory of independent journalists"
+  },
+  "summary": {
+    "uk": "Каталог незалежних журналістів, запущений у США 2026 року.",
+    "en": "Directory of independent journalists launched in the United States in 2026."
+  },
+  "bio": {
+    "uk": "Independent Journalism Atlas — каталог незалежних журналістів. Його 2026 року заснували Ліз Келлі Нельсон, Джастін Бенк і Раян Келлетт.",
+    "en": "The Independent Journalism Atlas is a directory of independent journalists, founded in 2026 by Liz Kelly Nelson, Justin Bank and Ryan Kellett."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Nieman Reports: How Are Creator Journalists Reaching Audiences Traditional Media Miss?",
+      "url": "https://niemanreports.org/?p=21220"
+    }
+  ],
+  "updated": "2026-12-26"
+}

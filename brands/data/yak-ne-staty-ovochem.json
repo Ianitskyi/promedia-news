@@ -1,0 +1,44 @@
+{
+  "slug": "yak-ne-staty-ovochem",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "«Як не стати овочем»",
+    "en": "How Not to Become a Vegetable"
+  },
+  "sort": {
+    "uk": "Як не стати овочем",
+    "en": "How Not to Become a Vegetable"
+  },
+  "aliases": [
+    "Як не стати овочем"
+  ],
+  "type": {
+    "uk": "ініціатива з інформаційної гігієни",
+    "en": "information hygiene initiative"
+  },
+  "summary": {
+    "uk": "Українська волонтерська ініціатива Оксани Мороз, яка навчає розпізнавати маніпуляції.",
+    "en": "Oksana Moroz's Ukrainian volunteer initiative teaching people to recognise manipulation."
+  },
+  "bio": {
+    "uk": "«Як не стати овочем» — волонтерська ініціатива з інформаційної гігієни, яку заснувала Оксана Мороз. Вчить розпізнавати фейки й маніпуляції.\n\nРазом із SubSub досліджує український інформаційний YouTube: третя хвиля за 2024 рік охопила 445 каналів.",
+    "en": "How Not to Become a Vegetable is a volunteer information hygiene initiative founded by Oksana Moroz. It teaches people to recognise fakes and manipulation.\n\nWith SubSub it studies Ukrainian news and politics channels on YouTube: the third wave, for 2024, covered 445 channels."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "АрміяInform: «Як не стати овочем?»",
+      "url": "https://armyinform.com.ua/2021/02/18/yak-ne-staty-ovochem-persh-za-vse-usvidomyty-bezkoshtovnoyi-informacziyi-ne-isnuye/"
+    },
+    {
+      "title": "«Детектор медіа»: як український YouTube перетворився на гіршу версію телебачення",
+      "url": "https://detector.media/infospace/article/238670/2025-02-28-lyakalky-arestovychi-ta-rosiyany-yak-ukrainskyy-youtube-peretvoryvsya-na-girshu-versiyu-telebachennya/"
+    }
+  ],
+  "updated": "2026-12-26",
+  "match": [
+    "Як не стати овочем"
+  ]
+}

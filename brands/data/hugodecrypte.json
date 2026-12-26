@@ -1,0 +1,40 @@
+{
+  "slug": "hugodecrypte",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "online",
+  "name": {
+    "uk": "HugoDécrypte",
+    "en": "HugoDécrypte"
+  },
+  "sort": {
+    "uk": "HugoDécrypte",
+    "en": "HugoDécrypte"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "медіа для молоді в YouTube і соцмережах",
+    "en": "news outlet for young people on YouTube and social media"
+  },
+  "summary": {
+    "uk": "Французьке медіа Юґо Траверса, яке пояснює новини молодій аудиторії в соцмережах.",
+    "en": "Hugo Travers's French outlet explaining the news to young audiences on social media."
+  },
+  "bio": {
+    "uk": "HugoDécrypte — французьке медіа, яке виросло з YouTube-каналу Юґо Траверса, створеного 2015 року. За даними видавництва Allary Éditions, у команді 42 людини, і 16 із них мають прес-картку, а на всіх платформах медіа має понад 20 мільйонів підписників.\n\nЗа даними Digital News Report 2026, HugoDécrypte охоплює 28% французів до 35 років.",
+    "en": "HugoDécrypte is a French outlet that grew out of a YouTube channel created by Hugo Travers in 2015. According to the publisher Allary Éditions, it has a team of 42, including 16 press card holders, and more than 20 million followers across platforms.\n\nAccording to the Digital News Report 2026, HugoDécrypte reaches 28% of under-35s in France."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Allary Éditions: HugoDécrypte",
+      "url": "https://allary-editions.fr/collections/hugodecrypte"
+    },
+    {
+      "title": "Інститут Reuters: подкаст про Digital News Report 2026",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/news/our-podcast-digital-news-report-2026-episode-2-true-global-impact-news-creators"
+    }
+  ],
+  "updated": "2026-12-26",
+  "website": "https://www.youtube.com/@HugoDecrypte"
+}

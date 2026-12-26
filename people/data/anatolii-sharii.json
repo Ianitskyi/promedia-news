@@ -1,0 +1,52 @@
+{
+  "slug": "anatolii-sharii",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Анатолій Шарій",
+    "en": "Anatolii Sharii"
+  },
+  "sort": {
+    "uk": "Шарій Анатолій",
+    "en": "Sharii Anatolii"
+  },
+  "aliases": [
+    "Шарій"
+  ],
+  "role": {
+    "uk": "проросійський блогер, засуджений за державну зраду",
+    "en": "pro-Russian blogger convicted of high treason"
+  },
+  "summary": {
+    "uk": "Проросійський блогер. У 2025 році український суд заочно засудив його до 15 років за державну зраду.",
+    "en": "Pro-Russian blogger. In 2025 a Ukrainian court sentenced him in absentia to 15 years for high treason."
+  },
+  "bio": {
+    "uk": "Анатолій Шарій — проросійський блогер. У червні 2025 року Вінницький міський суд заочно засудив його до 15 років позбавлення волі з конфіскацією майна за державну зраду. Суд також постановив конфіскувати його YouTube-канал. 9 жовтня 2025 року апеляційний суд залишив вирок без змін.\n\nШарій стверджує, що доказів його провини не надали. Він живе за межами України.",
+    "en": "Anatolii Sharii is a pro-Russian blogger. In June 2025 the Vinnytsia City Court sentenced him in absentia to 15 years in prison with confiscation of property for high treason. The court also ordered the confiscation of his YouTube channel. On 9 October 2025 an appeal court upheld the verdict.\n\nSharii says no evidence of his guilt was presented. He lives outside Ukraine."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": []
+  },
+  "sources": [
+    {
+      "title": "Суспільне Вінниця: апеляційний суд залишив без змін вирок Шарію",
+      "url": "https://suspilne.media/vinnytsia/1136754-vinnickij-apelacijnij-sud-zalisiv-bez-zmin-virok-sariu-ta-sevcovu/"
+    },
+    {
+      "title": "«Гордон»: Шарія визнали винним у держзраді",
+      "url": "https://gordonua.com/ukr/news/politics/sharija-viznali-vinnim-u-derzhzradi-sbu-zajavila-pro-bezpretsedentnu-spetskonfiskatsiju-joho-majna-1744623.html"
+    },
+    {
+      "title": "Рух «Чесно»: Анатолій Шарій",
+      "url": "https://www.chesno.org/politician/166551/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.village.com.ua/village/life/edu-news/363451-anatoliya-shariya-zaochno-zasudili-do-15-rokiv-pozbavlennya-voli-za-derzhzradu",
+    "quote": "Анатолій Шарій"
+  },
+  "updated": "2026-12-26"
+}

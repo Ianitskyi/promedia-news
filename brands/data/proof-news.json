@@ -1,0 +1,40 @@
+{
+  "slug": "proof-news",
+  "group": "intl",
+  "country": "США",
+  "kind": "investigative",
+  "name": {
+    "uk": "Proof News",
+    "en": "Proof News"
+  },
+  "sort": {
+    "uk": "Proof News",
+    "en": "Proof News"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "неприбуткова редакція, що досліджує ШІ",
+    "en": "nonprofit newsroom investigating AI"
+  },
+  "summary": {
+    "uk": "Американська неприбуткова редакція, яка досліджує вплив штучного інтелекту на суспільство.",
+    "en": "American nonprofit newsroom investigating the social impact of artificial intelligence."
+  },
+  "bio": {
+    "uk": "Proof News — американська неприбуткова редакція, яку заснувала журналістка Джулія Ангвін. Досліджує вплив штучного інтелекту на суспільство й перевіряє гіпотези за зразком науки.\n\nУ 2026 році разом із дослідниками Sciences Po з'ясовувала, які позначки підвищують довіру до новинних відео.",
+    "en": "Proof News is an American nonprofit newsroom founded by journalist Julia Angwin. It investigates the social impact of artificial intelligence and tests hypotheses using methods modelled on science.\n\nIn 2026, with researchers from Sciences Po, it studied which labels raise trust in news videos."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Proof News: About",
+      "url": "https://www.proofnews.org/about/"
+    },
+    {
+      "title": "Nieman Lab: Creators who show their sources build trust, survey finds",
+      "url": "https://www.niemanlab.org/2026/10/creators-who-show-their-sources-build-trust-survey-finds/"
+    }
+  ],
+  "updated": "2026-12-26",
+  "website": "https://www.proofnews.org"
+}
