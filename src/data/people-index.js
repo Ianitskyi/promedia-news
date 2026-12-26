@@ -3643,6 +3643,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dzhemaima-stainfeld",
+    "tag": "Джемайма Стайнфельд",
+    "aliases": [
+      "Jemimah Steinfeld"
+    ],
+    "name": {
+      "uk": "Джемайма Стайнфельд",
+      "en": "Jemimah Steinfeld"
+    },
+    "role": {
+      "uk": "очільниця організації Index on Censorship",
+      "en": "Chief executive of Index on Censorship"
+    },
+    "summary": {
+      "uk": "Керує Index on Censorship; раніше була головною редакторкою однойменного журналу.",
+      "en": "Leads Index on Censorship; previously editor-in-chief of its magazine."
+    }
+  },
+  {
     "slug": "jennifer-combs",
     "tag": "Дженніфер Комбс",
     "aliases": [],

@@ -5040,6 +5040,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "index-on-censorship",
+    "tag": "Index on Censorship",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Index on Censorship",
+      "en": "Index on Censorship"
+    },
+    "type": {
+      "uk": "британська організація із захисту свободи слова",
+      "en": "British freedom of expression organisation"
+    },
+    "summary": {
+      "uk": "Лондонська неприбуткова організація, яка захищає свободу слова, видає журнал і проводить голосування в рейтингу «Тиран року».",
+      "en": "London-based non-profit that defends freedom of expression, publishes a magazine and runs the Tyrant of the Year vote."
+    }
+  },
+  {
     "slug": "informer",
     "tag": "Informer",
     "aliases": [],

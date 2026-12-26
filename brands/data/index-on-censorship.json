@@ -1,0 +1,45 @@
+{
+  "slug": "index-on-censorship",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "ngo",
+  "name": {
+    "uk": "Index on Censorship",
+    "en": "Index on Censorship"
+  },
+  "sort": {
+    "uk": "Index on Censorship",
+    "en": "Index on Censorship"
+  },
+  "match": [
+    "Index on Censorship",
+    "indexoncensorship.org"
+  ],
+  "type": {
+    "uk": "британська організація із захисту свободи слова",
+    "en": "British freedom of expression organisation"
+  },
+  "summary": {
+    "uk": "Лондонська неприбуткова організація, яка захищає свободу слова, видає журнал і проводить голосування в рейтингу «Тиран року».",
+    "en": "London-based non-profit that defends freedom of expression, publishes a magazine and runs the Tyrant of the Year vote."
+  },
+  "bio": {
+    "uk": "Index on Censorship — лондонська неприбуткова організація, яка захищає свободу слова й видає однойменний друкований журнал. Її очолює Джемайма Стайнфельд.\n\nІз 2021 року організація складає список претендентів на звання тирана року. У грудні 2026 року вона повідомила, що після цього її заблокували в Туреччині та В'єтнамі.",
+    "en": "Index on Censorship is a London-based non-profit that defends freedom of expression and publishes a print magazine of the same name. Its chief executive is Jemimah Steinfeld.\n\nSince 2021 it has compiled a Tyrant of the Year shortlist. In December 2026 it said it had been blocked in Turkey and Vietnam after publishing the list."
+  },
+  "website": "https://www.indexoncensorship.org",
+  "sources": [
+    {
+      "title": "The Guardian: Index on Censorship blocked by countries named on its 'tyrant of the year' list",
+      "url": "https://www.theguardian.com/world/2026/dec/24/index-on-censorship-blocked-turkey-vietnam-tyrant-of-the-year-list"
+    },
+    {
+      "title": "Сайт Index on Censorship",
+      "url": "https://www.indexoncensorship.org/"
+    }
+  ],
+  "wiki": [
+    "en:Index on Censorship"
+  ],
+  "updated": "2026-12-26"
+}
