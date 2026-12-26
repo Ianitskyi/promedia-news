@@ -9,7 +9,9 @@ OUT, CJ, WJ = sys.argv[1:4]
 F = "/home/claude/fonts/Montserrat-"
 REG, SEMI, BOLD = (FontProperties(fname=F + n + ".ttf") for n in ("Regular", "SemiBold", "ExtraBold"))
 BLUE, ORANGE, GREY, INK, DIM, CARD = "#257de0", "#f47230", "#7d868f", "#1d2733", "#3f4a55", "#f2f6fc"
-W, H = 10.8, 13.5
+W, H = 10.8, 18.0
+def fy(px): return 1 - px / 1800
+def fh(px): return px / 1800
 col = json.load(open(CJ)); world = json.load(open(WJ))
 HL = {"ANTIOQUIA", "NORTE DE SANTANDER"}
 halo = [pe.withStroke(linewidth=4, foreground="white")]
@@ -19,25 +21,25 @@ T = {"uk": dict(title="Колумбія: де вбили\nжурналістів
              ("Кукута", "Крістіан Еррера,\n6 червня 2026", 7.89, -72.50, -71.4, 6.2, "left"),
              ("Богота", "", 4.71, -74.07, -76.6, 3.4, "right")],
         cn={"Venezuela": ("ВЕНЕСУЕЛА", -66.0, 7.2), "Ecuador": ("ЕКВАДОР", -78.3, -1.6), "Peru": ("ПЕРУ", -75.0, -3.4), "Brazil": ("БРАЗИЛІЯ", -65.5, -2.0)},
-        src="Джерела: «Репортери без кордонів» (RSF),\nCPJ, Фонд за свободу преси (FLIP)", cr="Інфографіка:\nProMedia", leg="департаменти, де вбили журналістів"),
+        src="Джерела: «Репортери без кордонів» (RSF),\nCPJ, Фонд за свободу преси (FLIP)", cr="Інфографіка:\nProMedia", leg="департаменти, де вбили журналістів", wt="Колумбія на карті світу", wl="Колумбія"),
      "en": dict(title="Colombia: where journalists\nwere killed in 2026", big="171", bigt="journalists killed in Colombia\nsince 1977 (FLIP data)",
         dep={"ANTIOQUIA": ("ANTIOQUIA", -75.2, 5.95), "NORTE DE SANTANDER": ("NORTE DE\nSANTANDER", -73.4, 9.55)},
         pts=[("Briceño", "Mateo Pérez Rueda,\nMay 2026", 7.11, -75.55, -84.6, 6.9, "left"),
              ("Cúcuta", "Cristian Herrera,\n6 June 2026", 7.89, -72.50, -71.4, 6.2, "left"),
              ("Bogotá", "", 4.71, -74.07, -76.6, 3.4, "right")],
         cn={"Venezuela": ("VENEZUELA", -66.0, 7.2), "Ecuador": ("ECUADOR", -78.3, -1.6), "Peru": ("PERU", -75.0, -3.4), "Brazil": ("BRAZIL", -65.5, -2.0)},
-        src="Sources: Reporters Without Borders (RSF),\nCPJ, Foundation for Press Freedom (FLIP)", cr="Infographic:\nProMedia", leg="departments where journalists were killed")}
+        src="Sources: Reporters Without Borders (RSF),\nCPJ, Foundation for Press Freedom (FLIP)", cr="Infographic:\nProMedia", leg="departments where journalists were killed", wt="Colombia on the world map", wl="Colombia")}
 def polys(g):
     ps = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
     for p in ps: yield p[0]
 for lg, t in T.items():
     fig = plt.figure(figsize=(W, H), dpi=100); fig.patch.set_facecolor("white")
-    fig.patches.append(Rectangle((0, 0.985), 1, 0.015, transform=fig.transFigure, color=BLUE))
-    fig.text(0.06, 0.96, t["title"], fontproperties=BOLD, fontsize=40, color=INK, va="top", linespacing=1.12)
-    fig.patches.append(FancyBboxPatch((0.06, 0.70), 0.88, 0.11, boxstyle="round,pad=0,rounding_size=0.018", transform=fig.transFigure, facecolor=CARD, edgecolor="none"))
-    fig.text(0.1, 0.755, t["big"], fontproperties=BOLD, fontsize=58, color=ORANGE, va="center")
-    fig.text(0.33, 0.755, t["bigt"], fontproperties=REG, fontsize=21, color=INK, va="center", linespacing=1.3)
-    ax = fig.add_axes([0.0, 0.155, 1.0, 0.535]); ax.set_aspect(1.0, adjustable="datalim"); ax.axis("off")
+    fig.patches.append(Rectangle((0, fy(20)), 1, fh(20), transform=fig.transFigure, color=BLUE))
+    fig.text(0.06, fy(52), t["title"], fontproperties=BOLD, fontsize=40, color=INK, va="top", linespacing=1.12)
+    fig.patches.append(FancyBboxPatch((0.06, fy(400)), 0.88, fh(150), boxstyle="round,pad=0,rounding_size=0.018", transform=fig.transFigure, facecolor=CARD, edgecolor="none"))
+    fig.text(0.1, fy(325), t["big"], fontproperties=BOLD, fontsize=58, color=ORANGE, va="center")
+    fig.text(0.33, fy(325), t["bigt"], fontproperties=REG, fontsize=21, color=INK, va="center", linespacing=1.3)
+    ax = fig.add_axes([0.0, fy(1150), 1.0, fh(730)]); ax.set_aspect(1.0, adjustable="datalim"); ax.axis("off")
     ax.set_facecolor("white")
     for f in world["features"]:
         n = f["properties"]["NAME"]
@@ -56,9 +58,20 @@ for lg, t in T.items():
         ax.plot([lo, tx], [la, ty], color=INK, lw=1, zorder=4)
         ax.text(tx, ty, nm, fontproperties=BOLD, fontsize=21, color=INK, ha=ha, va="bottom", path_effects=halo, zorder=6)
         if note: ax.text(tx, ty - 0.1, note, fontproperties=REG, fontsize=17, color=DIM, ha=ha, va="top", path_effects=halo, zorder=6, linespacing=1.2)
-    fig.patches.append(Rectangle((0.06, 0.115), 0.055, 0.035, transform=fig.transFigure, color="#fbd3b9"))
-    fig.text(0.135, 0.1325, t["leg"], fontproperties=REG, fontsize=20, color=INK, va="center")
-    fig.text(0.06, 0.022, t["src"], fontproperties=REG, fontsize=17, color=GREY, va="bottom", linespacing=1.35)
-    fig.text(0.94, 0.022, t["cr"], fontproperties=SEMI, fontsize=17, color=BLUE, ha="right", va="bottom")
-    fig.savefig(f"{OUT}/latam-zhurnalisty-2026-mapa-kolumbii-{lg}.png"); plt.close(fig)
+    fig.patches.append(Rectangle((0.06, fy(1205)), 0.055, fh(46), transform=fig.transFigure, color="#fbd3b9"))
+    fig.text(0.135, fy(1182), t["leg"], fontproperties=REG, fontsize=20, color=INK, va="center")
+    fig.text(0.06, fy(1778), t["src"], fontproperties=REG, fontsize=17, color=GREY, va="bottom", linespacing=1.35)
+    fig.text(0.94, fy(1778), t["cr"], fontproperties=SEMI, fontsize=17, color=BLUE, ha="right", va="bottom")
+    fig.add_artist(plt.Line2D([0.06, 0.94], [fy(1245), fy(1245)], transform=fig.transFigure, color="#dfe5ec", lw=2))
+    fig.text(0.06, fy(1270), t["wt"], fontproperties=BOLD, fontsize=28, color=INK, va="top")
+    wx = fig.add_axes([0.02, fy(1700), 0.96, fh(390)]); wx.set_aspect(1.0); wx.axis("off")
+    for f in world["features"]:
+        n = f["properties"]["NAME"]
+        if n == "Antarctica": continue
+        for p in polys(f["geometry"]): wx.add_patch(Polygon(p, closed=True, facecolor=ORANGE if n == "Colombia" else "#dde3ea", edgecolor="white", lw=0.4))
+    wx.set_xlim(-168, 180); wx.set_ylim(-56, 80)
+    wx.plot(-73.5, 4.0, marker="o", ms=12, color=ORANGE, mec="white", mew=2, zorder=5)
+    wx.plot([-73.5, -125], [4.0, -10], color=ORANGE, lw=1.3)
+    wx.text(-125, -11, t["wl"], fontproperties=BOLD, fontsize=20, color=ORANGE, ha="center", va="top", path_effects=halo)
+    fig.savefig(f"{OUT}/latam-zhurnalisty-2026-mapa-kolumbii-{lg}-v2.png"); plt.close(fig)
 print("ok")
