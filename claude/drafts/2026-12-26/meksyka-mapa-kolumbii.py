@@ -21,14 +21,14 @@ T = {"uk": dict(title="Колумбія: де вбили\nжурналістів
              ("Кукута", "Крістіан Еррера,\n6 червня 2026", 7.89, -72.50, -71.4, 6.2, "left"),
              ("Богота", "", 4.71, -74.07, -76.6, 3.4, "right")],
         cn={"Venezuela": ("ВЕНЕСУЕЛА", -66.0, 7.2), "Ecuador": ("ЕКВАДОР", -78.3, -1.6), "Peru": ("ПЕРУ", -75.0, -3.4), "Brazil": ("БРАЗИЛІЯ", -65.5, -2.0)},
-        src="Джерела: «Репортери без кордонів» (RSF),\nCPJ, Фонд за свободу преси (FLIP)", cr="Інфографіка:\nProMedia", leg="департаменти, де вбили журналістів", wt="Колумбія на карті світу", wl="Колумбія"),
+        src="Джерела: «Репортери без кордонів» (RSF),\nCPJ, Фонд за свободу преси (FLIP)", cr="Інфографіка:\nProMedia", leg="департаменти, де вбили журналістів", wt="Латинська Америка на карті світу", ws="Країни регіону, де за рік убили журналістів (RSF)", wl=[("Мексика — 9", 23.6, -102.5, -114, 40, "right"), ("Гватемала — 2", 15.5, -90.3, -114, 24, "right"), ("Коста-Рика — 1", 9.9, -84.1, -114, 10, "right"), ("Колумбія — 2", 4.0, -73.5, -114, -4, "right"), ("Еквадор — 1", -1.5, -78.3, -114, -18, "right"), ("Перу — 2", -9.5, -75.0, -114, -32, "right"), ("Гаїті — 1", 19.0, -72.4, -40, 33, "left")]),
      "en": dict(title="Colombia: where journalists\nwere killed in 2026", big="171", bigt="journalists killed in Colombia\nsince 1977 (FLIP data)",
         dep={"ANTIOQUIA": ("ANTIOQUIA", -75.2, 5.95), "NORTE DE SANTANDER": ("NORTE DE\nSANTANDER", -73.4, 9.55)},
         pts=[("Briceño", "Mateo Pérez Rueda,\nMay 2026", 7.11, -75.55, -84.6, 6.9, "left"),
              ("Cúcuta", "Cristian Herrera,\n6 June 2026", 7.89, -72.50, -71.4, 6.2, "left"),
              ("Bogotá", "", 4.71, -74.07, -76.6, 3.4, "right")],
         cn={"Venezuela": ("VENEZUELA", -66.0, 7.2), "Ecuador": ("ECUADOR", -78.3, -1.6), "Peru": ("PERU", -75.0, -3.4), "Brazil": ("BRAZIL", -65.5, -2.0)},
-        src="Sources: Reporters Without Borders (RSF),\nCPJ, Foundation for Press Freedom (FLIP)", cr="Infographic:\nProMedia", leg="departments where journalists were killed", wt="Colombia on the world map", wl="Colombia")}
+        src="Sources: Reporters Without Borders (RSF),\nCPJ, Foundation for Press Freedom (FLIP)", cr="Infographic:\nProMedia", leg="departments where journalists were killed", wt="Latin America on the world map", ws="Countries in the region where journalists were killed this year (RSF)", wl=[("Mexico — 9", 23.6, -102.5, -114, 40, "right"), ("Guatemala — 2", 15.5, -90.3, -114, 24, "right"), ("Costa Rica — 1", 9.9, -84.1, -114, 10, "right"), ("Colombia — 2", 4.0, -73.5, -114, -4, "right"), ("Ecuador — 1", -1.5, -78.3, -114, -18, "right"), ("Peru — 2", -9.5, -75.0, -114, -32, "right"), ("Haiti — 1", 19.0, -72.4, -40, 33, "left")])}
 def polys(g):
     ps = g["coordinates"] if g["type"] == "MultiPolygon" else [g["coordinates"]]
     for p in ps: yield p[0]
@@ -63,15 +63,20 @@ for lg, t in T.items():
     fig.text(0.06, fy(1778), t["src"], fontproperties=REG, fontsize=17, color=GREY, va="bottom", linespacing=1.35)
     fig.text(0.94, fy(1778), t["cr"], fontproperties=SEMI, fontsize=17, color=BLUE, ha="right", va="bottom")
     fig.add_artist(plt.Line2D([0.06, 0.94], [fy(1245), fy(1245)], transform=fig.transFigure, color="#dfe5ec", lw=2))
-    fig.text(0.06, fy(1270), t["wt"], fontproperties=BOLD, fontsize=28, color=INK, va="top")
-    wx = fig.add_axes([0.02, fy(1700), 0.96, fh(390)]); wx.set_aspect(1.0); wx.axis("off")
+    fig.text(0.06, fy(1262), t["wt"], fontproperties=BOLD, fontsize=28, color=INK, va="top")
+    fig.text(0.06, fy(1305), t["ws"], fontproperties=REG, fontsize=18, color=DIM, va="top")
+    wx = fig.add_axes([0.02, fy(1705), 0.96, fh(355)]); wx.set_aspect(1.0); wx.axis("off")
+    LATAM = {"Argentina","Belize","Bolivia","Brazil","Chile","Colombia","Costa Rica","Cuba","Dominican Rep.","Ecuador","El Salvador","Guatemala","Guyana","Haiti","Honduras","Mexico","Nicaragua","Panama","Paraguay","Peru","Puerto Rico","Suriname","Uruguay","Venezuela"}
+    KILLED = {"Mexico": ORANGE, "Colombia": ORANGE, "Guatemala": "#f7a46f", "Peru": "#f7a46f", "Costa Rica": "#f7a46f", "Ecuador": "#f7a46f", "Haiti": "#f7a46f"}
     for f in world["features"]:
         n = f["properties"]["NAME"]
         if n == "Antarctica": continue
-        for p in polys(f["geometry"]): wx.add_patch(Polygon(p, closed=True, facecolor=ORANGE if n == "Colombia" else "#dde3ea", edgecolor="white", lw=0.4))
+        c = KILLED.get(n, "#fde6d6" if n in LATAM else "#e3e8ee")
+        for p in polys(f["geometry"]): wx.add_patch(Polygon(p, closed=True, facecolor=c, edgecolor="white", lw=0.4))
     wx.set_xlim(-168, 180); wx.set_ylim(-56, 80)
-    wx.plot(-73.5, 4.0, marker="o", ms=12, color=ORANGE, mec="white", mew=2, zorder=5)
-    wx.plot([-73.5, -125], [4.0, -10], color=ORANGE, lw=1.3)
-    wx.text(-125, -11, t["wl"], fontproperties=BOLD, fontsize=20, color=ORANGE, ha="center", va="top", path_effects=halo)
-    fig.savefig(f"{OUT}/latam-zhurnalisty-2026-mapa-kolumbii-{lg}-v2.png"); plt.close(fig)
+    for lab, la, lo, tx, ty, ha in t["wl"]:
+        wx.plot(lo, la, marker="o", ms=7, color=INK, mec="white", mew=1.2, zorder=5)
+        wx.plot([lo, tx], [la, ty], color=INK, lw=0.9, zorder=4)
+        wx.text(tx, ty, lab, fontproperties=BOLD, fontsize=16, color=INK, ha=ha, va="center", path_effects=halo, zorder=6)
+    fig.savefig(f"{OUT}/latam-zhurnalisty-2026-mapa-kolumbii-{lg}-v3.png"); plt.close(fig)
 print("ok")
