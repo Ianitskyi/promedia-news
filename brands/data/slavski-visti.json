@@ -1,0 +1,53 @@
+{
+  "slug": "slavski-visti",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Славські вісті",
+    "en": "Slavski Visti"
+  },
+  "sort": {
+    "uk": "Славські вісті",
+    "en": "Slavski Visti"
+  },
+  "aliases": [
+    "Славські Вісті"
+  ],
+  "match": [
+    "re:Славськ(?:і|их|им|ими) [Вв]іст(?:і|ей|ям|ями|ях)"
+  ],
+  "type": {
+    "uk": "газета Славської громади на Львівщині",
+    "en": "newspaper of the Slavske community, Lviv region"
+  },
+  "summary": {
+    "uk": "Друкована газета Славської територіальної громади в Стрийському районі Львівської області.",
+    "en": "A print newspaper of the Slavske territorial community in Stryi district, Lviv region."
+  },
+  "bio": {
+    "uk": "«Славські вісті» — друкована газета, яка на першій сторінці називає себе газетою Славської територіальної громади. Громада розташована в Стрийському районі Львівської області. Випуск № 21 датовано квітнем 2026 року: у ньому писали про бюджет громади, медицину й будівництво гірського курорту.\n\nЗа даними Transparency International Ukraine, Славська селищна рада витратила 440 тисяч гривень на друк газети, щоб висвітлювати діяльність ради та її виконавчих органів у 2022 році. Тоді видання мало виходити раз на місяць.\n\n24 жовтня 2024 року Нацрада скасувала реєстрацію газети «Славські вісті» з ідентифікатором R30-05003 на прохання заявниці. У реєстрі станом на 1 грудня 2026 року є газета з такою назвою та ідентифікатором R30-05562, територія розповсюдження — Славська селищна територіальна громада."
+  },
+  "sources": [
+    {
+      "title": "Transparency International Ukraine: які медіа передплачує держава",
+      "url": "https://ti-ukraine.org/blogs/buhgalteriya-rosijska-periodyka-i-vysvitlennya-svoyeyi-diyalnosti-yaki-media-peredplachuye-derzhava/"
+    },
+    {
+      "title": "«Детектор медіа»: які медіа передплачує держава (26.01.2023)",
+      "url": "https://detector.media/infospace/article/207390/2023-01-26-bukhgalteriya-rosiyska-periodyka-i-vysvitlennya-svoiei-roboty-yaki-media-peredplachuie-derzhava/"
+    },
+    {
+      "title": "ІМІ: Нацрада скасувала реєстрації 18 провайдерів і одного друкованого медіа (25.10.2024)",
+      "url": "https://imi.org.ua/news/natsrada-skasuvala-reyestratsiyi-18-provajderiv-i-odnogo-drukovanogo-media-i64504"
+    },
+    {
+      "title": "Атлас Медіа: картка «Славські вісті» з першою сторінкою випуску № 21 (квітень 2026 року)",
+      "url": "https://atlas.promedia.report/media/atlas-194e955780d67b"
+    }
+  ],
+  "atlas": [
+    "atlas-194e955780d67b"
+  ],
+  "updated": "2026-12-26"
+}

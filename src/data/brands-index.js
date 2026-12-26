@@ -1942,6 +1942,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "slavski-visti",
+    "tag": "Славські вісті",
+    "aliases": [
+      "Славські Вісті"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Славські вісті",
+      "en": "Slavski Visti"
+    },
+    "type": {
+      "uk": "газета Славської громади на Львівщині",
+      "en": "newspaper of the Slavske community, Lviv region"
+    },
+    "summary": {
+      "uk": "Друкована газета Славської територіальної громади в Стрийському районі Львівської області.",
+      "en": "A print newspaper of the Slavske territorial community in Stryi district, Lviv region."
+    }
+  },
+  {
     "slug": "slidstvo-info",
     "tag": "Слідство.Інфо",
     "aliases": [
