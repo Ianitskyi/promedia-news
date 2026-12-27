@@ -1,0 +1,169 @@
+{
+  "slug": "u-rosii-mem-pro-rozstril-nazvaly-provokatsiieiu-ukrainskykh-spetssluzhb",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T20:24:22.124Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Зауваження першого проходу виправлено: посилання ведуть на Раду ЄС, регламент 2024/417 і «Агентство», джерело розповіді про дзвінок названо, перше речення більше не повторює заголовок hromadske. Нових фактичних помилок немає. Лишилися дві необов'язкові стилістичні правки. Обкладинку редактор погоджує окремо, на вердикт це не вплинуло; до випуску потрібне його явне погодження.",
+    "factCheck": [
+      {
+        "claim": "Мізуліна звинуватила українські спецслужби у вірусному жарті та заявила про збір бази даних росіян через сайт (26 грудня)",
+        "status": "confirmed",
+        "evidence": "Допис від 26 грудня: «откровенная провокация украинских спецслужб. Через запись на сайте они собирают базу данных россиян».",
+        "sourceUrl": "https://t.me/ekaterina_mizulina/21519",
+        "fix": ""
+      },
+      {
+        "claim": "Доказів вона не навела",
+        "status": "confirmed",
+        "evidence": "У самому дописі доказів немає; Meduza: «Никаких доказательств связи сайта с украинскими спецслужбами она не привела».",
+        "sourceUrl": "https://meduza.io/feature/2026/12/26/pohozhe-memom-pro-gosrasstrel-zainteresovalis-vlasti-sayt-gde-v-shutku-zapisyvayutsya-na-rasstrel-mogut-ob-yavit-ekstremistskim-utverzhdaet-ego-razrabotchik",
+        "fix": ""
+      },
+      {
+        "claim": "Припустила, що до «записаних» може прийти поліція",
+        "status": "confirmed",
+        "evidence": "«в гости к записавшимся может прийти полиция с вопросами».",
+        "sourceUrl": "https://t.me/ekaterina_mizulina/21519",
+        "fix": ""
+      },
+      {
+        "claim": "Мем почався 15 грудня з допису в X «З 1 січня всіх росіян розстріляють»",
+        "status": "confirmed",
+        "evidence": "«С 1 января всех россиян расстреляют», — написал «Меня зовут Данила» 15 декабря. Те саме в Meduza.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "Найбільше «записів» зібрав «Держрозстріл»",
+        "status": "confirmed",
+        "evidence": "Записи рахують два сайти: майже 124 тисячі в Беляцького, понад 87 тисяч у другого.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "Сайт пародіює портал держпослуг і має позначку «сатиричний проєкт»",
+        "status": "confirmed",
+        "evidence": "Угорі сторінки: «Сатирический проект · не является государственным сервисом»; «Агентство»: «взяв за образец „Госуслуги“».",
+        "sourceUrl": "https://gosrasstrel-queue.web.app/",
+        "fix": ""
+      },
+      {
+        "claim": "«Розстрілювати» обіцяють конфеті з новорічної хлопавки",
+        "status": "confirmed",
+        "evidence": "«Расстрел проводится новогодней хлопушкой… выстрелить конфетти в потолок» — на самому сайті й у Meduza.",
+        "sourceUrl": "https://meduza.io/feature/2026/12/21/rossiyane-pod-konets-goda-ustali-ot-vsego-ocheredey-zapretov-i-ozhidaniya-kogda-uzhe-budet-luchshe-no-ne-ot-mrachnogo-yumora-naprimer-pro-rasstrel-s-1-yanvarya",
+        "fix": ""
+      },
+      {
+        "claim": "Данил Беляцький, 30 років, програміст, колишній курсант московського військового училища",
+        "status": "confirmed",
+        "evidence": "«30-летний Данил Беляцкий»; вступив до Московського вищого загальновійськового командного училища, навчався там у 2017–2018 роках; у Казахстані працює програмістом.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "2023 року виїхав до Казахстану через страх мобілізації; цитата «Воювати проти українців…»",
+        "status": "confirmed",
+        "evidence": "«В мае 2023 года… из-за опасений мобилизации: „Воевать против украинцев я никогда в жизни не хотел и не буду“». Переклад точний.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "До вечора 26 грудня майже 124 тисячі «записів»",
+        "status": "confirmed",
+        "evidence": "«к 19 часам было почти 124 тысячи записей» (субота, 26 грудня).",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "Оприлюднив код; імена й фото лишаються на пристроях користувачів",
+        "status": "confirmed",
+        "evidence": "«опубликовал код сайта. По его словам, имя и фото для талона остаются на устройстве пользователя». У тексті подано як його слова.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "Не пізніше 23 грудня з'явилася «Пам'ять» про жертв радянських репресій, політв'язнів і вбитих журналістів",
+        "status": "confirmed",
+        "evidence": "Дата — «Агентство». Розділи: «Жертвы репрессий», «Политзаключённые», «Памяти убитых» (журналісти, правозахисники, політики).",
+        "sourceUrl": "https://gosrasstrel-queue.web.app/memory.html",
+        "fix": ""
+      },
+      {
+        "claim": "26 грудня йому зателефонували з невідомого російського номера; цитата «Усе добре, усі посміялися…»; погроза визнати сайт екстремістським, а його — «іноагентом»",
+        "status": "confirmed",
+        "evidence": "«Агентство» (у суботу) і Meduza (26 декабря) подають дзвінок зі слів Беляцького; переклад цитати точний. Дата 27 грудня в hromadske розходиться з обома джерелами, у тексті ProMedia дата правильна.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "Не збирається видаляти сайт; додасть жертв бомбардувань українських міст і загиблих з обох боків",
+        "status": "confirmed",
+        "evidence": "«Я не откажусь от сайта и не буду его удалять… добавлю жертв бомбардировок украинских городов и погибших на войне с обеих сторон».",
+        "sourceUrl": "https://meduza.io/feature/2026/12/26/pohozhe-memom-pro-gosrasstrel-zainteresovalis-vlasti-sayt-gde-v-shutku-zapisyvayutsya-na-rasstrel-mogut-ob-yavit-ekstremistskim-utverzhdaet-ego-razrabotchik",
+        "fix": ""
+      },
+      {
+        "claim": "Автор першого допису: жарт для двохсот підписників, сайт не його, до України не причетний, акаунт закрив",
+        "status": "confirmed",
+        "evidence": "Цитата й скриншот — у дописі «Агентства»; посилання виправлено.",
+        "sourceUrl": "https://t.me/agentstvonews/18934",
+        "fix": ""
+      },
+      {
+        "claim": "«Ліга безпечного інтернету» — навколоурядова організація",
+        "status": "confirmed",
+        "evidence": "Рада ЄС, 29.01.2024: «the Russian para-governmental Safe Internet League».",
+        "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/29/global-human-rights-sanctions-regime-council-adds-four-persons-and-one-entity-to-eu-sanctions-list/",
+        "fix": ""
+      },
+      {
+        "claim": "Скаржиться силовим органам на російських блогерів і музикантів",
+        "status": "confirmed",
+        "evidence": "Регламент 2024/417, запис 21: «Safe Internet League makes official complaints to the Russian law enforcement agencies against Russian Internet content creators, i.e. bloggers, as well as musicians…». Посилання в тексті веде на цей документ.",
+        "sourceUrl": "https://eur-lex.europa.eu/eli/reg_impl/2024/417/oj",
+        "fix": ""
+      },
+      {
+        "claim": "У січні 2024 року ЄС запровадив санкції проти Ліги й Мізуліної за допомогу владі в цензурі",
+        "status": "confirmed",
+        "evidence": "29.01.2024. Прес-реліз: Ліга «aids the Russian government in enforcing censorship practices»; Мізуліну внесено за «serious and systematic abuses» свободи думки й вираження. У регламенті про неї теж сказано, що вона запроваджує цензуру в інтересах влади.",
+        "sourceUrl": "https://www.consilium.europa.eu/en/press/press-releases/2024/01/29/global-human-rights-sanctions-regime-council-adds-four-persons-and-one-entity-to-eu-sanctions-list/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Видаляти сайт він [не збирається]",
+        "problem": "У попередньому реченні діє «невідомий», тож «він» можна віднести до нього.",
+        "fix": "«Видаляти сайт пан Данил [не збирається]…»"
+      },
+      {
+        "fragment": "Його створив **Данил Беляцький**",
+        "problem": "Новий абзац починається із займенника, а перед ним ішлося про конфеті й хлопавку.",
+        "fix": "«Сайт створив **Данил Беляцький**…»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "У Росії назвали мем про розстріли провокацією українських спецслужб",
+      "Очільниця російської «Ліги безпечного інтернету» побачила в мемі про розстріли руку України",
+      "У Росії лякають поліцією тих, хто жартома записався на розстріл"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Скриншот допису Катерини Мізуліної від 26 грудня",
+        "whereInText": "Після другого абзацу",
+        "sourceHint": "https://t.me/ekaterina_mizulina/21519; лише після погодження редактором"
+      }
+    ]
+  }
+}
