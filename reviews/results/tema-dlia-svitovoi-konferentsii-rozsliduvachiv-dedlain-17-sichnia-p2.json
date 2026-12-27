@@ -1,0 +1,85 @@
+{
+  "slug": "tema-dlia-svitovoi-konferentsii-rozsliduvachiv-dedlain-17-sichnia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude (рішення 22.12.2026)",
+  "reviewedAt": "2026-12-27T11:06:19.763Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Усі зауваження проходу 1 враховано, нових фактичних помилок немає. Нові твердження підтверджено джерелами. Лишилася одна необов'язкова порада щодо першого речення. Обкладинку погодив редактор 27.12.2026; фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Конференція відбувається раз на два роки",
+        "status": "confirmed",
+        "evidence": "Сторінка «Про нас» GIJN: конференцію проводять кожні два роки.",
+        "sourceUrl": "https://gijn.org/about/about-us/",
+        "fix": ""
+      },
+      {
+        "claim": "2011 року її приймав Київ",
+        "status": "confirmed",
+        "evidence": "Київ (2011) є в переліку міст-господарів на сторінці «Про нас».",
+        "sourceUrl": "https://gijn.org/about/about-us/",
+        "fix": ""
+      },
+      {
+        "claim": "Збирають ідеї панельних дискусій, воркшопів і зустрічей для знайомств до 17 січня 2027 року",
+        "status": "confirmed",
+        "evidence": "Оголошення і форма називають три типи сесій (Panel, Workshop, Networking session) і той самий дедлайн.",
+        "sourceUrl": "https://docs.google.com/forms/d/1wNDmpxqqhL6EiCZK9hkmoKYIqUAy6aDsNQc_4EdbURY/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "Організатори просять, щоб серед спікерів були жінки й чоловіки з різних країн",
+        "status": "confirmed",
+        "evidence": "Форма: «Please suggest a gender-mixed panel», у варіантах кількості країн — від 2 до 5. Оголошення: «Для всіх сесій важливий гендерний і географічний баланс». «Просять» відповідає силі джерела.",
+        "sourceUrl": "https://docs.google.com/forms/d/1wNDmpxqqhL6EiCZK9hkmoKYIqUAy6aDsNQc_4EdbURY/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "Треба вказати від трьох до п'яти речей, яких навчаться слухачі",
+        "status": "confirmed",
+        "evidence": "Форма: «Please list 3 to 5 takeaways you expect participants to get as a result of attending your session.»",
+        "sourceUrl": "https://docs.google.com/forms/d/1wNDmpxqqhL6EiCZK9hkmoKYIqUAy6aDsNQc_4EdbURY/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "Наступна конференція — 19–23 жовтня 2027 року в Роттердамі, Нідерланди, разом із VVOJ",
+        "status": "confirmed",
+        "evidence": "Дати, місто, країна і партнер збігаються з оголошенням.",
+        "sourceUrl": "https://gijn.org/ua/istorii/zbir-idej-gijc27/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата про «розповідей про те, якими видатними були ваші попередні розслідування, та політичних дискусій»",
+        "status": "confirmed",
+        "evidence": "Дослівно збігається з українською версією оголошення.",
+        "sourceUrl": "https://gijn.org/ua/istorii/zbir-idej-gijc27/",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис: одна із сесій GIJC25, фото Західа Хасана",
+        "status": "confirmed",
+        "evidence": "GIJN: «На фото — одна із сесій GIJC25. Фото: Захід Хасан для GIJN.» Сам знімок візуально не перевірено.",
+        "sourceUrl": "https://gijn.org/ua/istorii/zbir-idej-gijc27/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "За бажанням перше речення: «Глобальна мережа журналістів-розслідувачів (GIJN) до 17 січня 2027 року запрошує пропонувати панельні дискусії, воркшопи й зустрічі для знайомств на її конференції в Роттердамі».",
+        "why": "Зараз «збирає ідеї … на своїй конференції» можна прочитати так, ніби ідеї збирають уже на самій конференції. Правка необов'язкова."
+      }
+    ],
+    "headlineOptions": [
+      "Запропонуйте тему для світової конференції розслідувачів: дедлайн 17 січня",
+      "Як виступити на світовій конференції розслідувачів: ідеї приймають до 17 січня"
+    ],
+    "illustration": []
+  }
+}
