@@ -1,0 +1,75 @@
+{
+  "slug": "grindr-i-tinder-rozvyvaiut-vlasnyi-shi",
+  "title": "Grindr і Tinder розвивають власний ШІ",
+  "excerpt": "Сторонніх ШІ-агентів застосунки для знайомств пускати не хочуть. Що думають самотні американці — на діаграмі.",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "Grindr",
+    "Tinder"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "cover": {
+    "url": "/img/news/tinder-smartfon-horyzontalne.jpg",
+    "sourceUrl": "https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM",
+    "licence": "Unsplash License; кадровано до 3:2",
+    "alt": "Рука тримає смартфон із логотипом Tinder на рожевому екрані",
+    "caption": {
+      "uk": "Застосунок Tinder на екрані смартфона. Фото: Міка Баумайстер / [Unsplash](https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM), кадровано.",
+      "en": "The Tinder app on a smartphone screen. Photo: Mika Baumeister / [Unsplash](https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM), cropped.",
+      "crh": "Smartfon ekranında Tinder qoşması. Fotoresim: Mika Baumeister / [Unsplash](https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM), kesilgen."
+    },
+    "altEn": "A hand holding a smartphone with the Tinder logo on a pink screen",
+    "altCrh": "El pembe ekranında Tinder logotipi olğan smartfonnı tuta",
+    "approved": {
+      "by": "Андрій Яніцький",
+      "at": "2026-12-28T01:24:00+02:00",
+      "quote": "Погоджую. (у відповідь на прохання погодити текст, обкладинку tinder-smartfon-horyzontalne.jpg і діаграму shi-znaiomstva-match українською й англійською)"
+    }
+  },
+  "preparedAt": "2026-12-28",
+  "bodyMd": "Grindr, застосунок для знайомств ЛГБТ-спільноти, не хоче пускати до себе сторонніх ШІ-агентів — програм, які пишуть і діють замість людини. Натомість компанія розвиває власний ШІ.\n\nГенеральний директор Grindr **Джордж Арісон** пояснив це в [подкасті Decoder видання The Verge](https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview) 30 листопада: люди хочуть ==«справжніх зв'язків і справжніх розмов зі справжніми людьми»==. Агента Muse від Meta він наразі теж заблокував би. Tinder, Hinge, Match та OkCupid також не дозволяють стороннім ШІ-інструментам спілкуватися з користувачами без дозволу, [пише Business Insider](https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12).\n\nВласний ШІ Grindr продає. 17 листопада компанія запустила в усьому світі підписку Edge за стартовою ціною 120 доларів на місяць. Вона добирає анкети під смак користувача, оцінює сумісність і ймовірність відповіді та повертає до давніх розмов, ідеться в [листі Grindr до акціонерів](https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm).\n\nTinder теж має власний ШІ: функція Chemistry радить анкети відповідно до інтересів користувача, [пише Associated Press](https://www.ctvnews.ca/sci-tech/article/ai-chatbots-hit-the-dating-scene-becoming-the-lovelorns-modern-day-cyrano/).\n\nСеред ідей, про які говорив пан Джордж, — ШІ-помічник у застосунку, згенеровані фото профілю для захисту особи й агенти, що шукатимуть пару в інших місцевостях, [переказує Global Dating Insights](https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/). За його словами, ШІ за півтора року втричі підвищив продуктивність розробників.\n\nЗастосунок для знайомств Bumble планував до кінця року відмовитися на окремих ринках від свайпів — гортання анкет пальцем, [писало The Next Web](https://thenextweb.com/news/bumble-men-first-move-messaging-change). Про сам намір очільниця компанії **Вітні Вулф Герд** [оголосила в травні](https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/). Компанія також [розробляє ШІ-помічницю Bee](https://techcrunch.com/2026/03/12/bumble-introduces-an-ai-dating-assistant-bee/), яка розпитує людину про цінності й цілі, щоб дібрати пару.\n\n![Інфографіка: 64% самотніх американців вважають, що ШІ може допомогти їм у знайомствах, 47% негативно ставляться до ШІ в романтичному контексті, 40% не зустрічалися б з людиною, яка користується ШІ-компаньйоном](/img/news/shi-znaiomstva-match-uk.png)\n*Інфографіка: ProMedia за даними Match Group.*\n\nСамотні американці ставляться до ШІ обережно. 64% опитаних віком 18–39 років вважають, що він може допомогти їм у знайомствах, але 47% негативно сприймають його в романтичному контексті, свідчить [опитування Match Group](https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/), власниці Tinder і Hinge. Двоє з п'яти не стали б зустрічатися з людиною, яка користується ШІ-компаньйоном — чатботом для спілкування.\n\n---\n\n*Обкладинка: застосунок Tinder на екрані смартфона. Фото: Міка Баумайстер / [Unsplash](https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM), кадровано.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«за стартовою ціною 120 доларів на місяць» — https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm; «64% опитаних віком 18–39 років» — https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/. Оригінали The Verge і Business Insider інструмент не відкриває: цитату звірено лише за передруками, треба звірити з оригіналом."
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Серед ідей, про які говорив пан Джордж» — це плани, а не готові функції: https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/; «Bumble планував до кінця року» — запуск не підтверджено."
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«негативно сприймають його в романтичному контексті» — посилання на саму компанію: https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«застосунок для знайомств ЛГБТ-спільноти», «власниці Tinder і Hinge», «чатботом для спілкування» — пояснено при першій згадці."
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Генеральний директор Grindr **Джордж Арісон**» — ім’я й посада за сайтом Grindr для інвесторів; «Очільниця компанії **Вітні Вулф Герд**» — https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«справжніх зв'язків і справжніх розмов зі справжніми людьми» — єдина дослівна цитата, решту переказано."
+    }
+  ],
+  "titleEn": "Grindr and Tinder are developing their own AI",
+  "excerptEn": "Dating apps do not want outside AI agents on their platforms. What US singles think is in the chart.",
+  "bodyMdEn": "Grindr, a dating app for the LGBTQ community, does not want to let in outside AI agents: programs that write and act in place of a person. Instead, the company is developing its own AI.\n\nGrindr CEO **George Arison** explained why on [The Verge's Decoder podcast](https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview) on 30 November: people want ==“real connections and real conversations with real people”==. For now, he would also block Meta's agent, Muse. Tinder, Hinge, Match and OkCupid likewise do not allow outside AI tools to chat with users without permission, [Business Insider reports](https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12).\n\nGrindr sells its own AI. On 17 November the company launched its Edge subscription worldwide at an introductory price of $120 a month. It picks profiles to suit the user's tastes, estimates compatibility and the likelihood of a reply, and brings back old conversations, according to [Grindr's letter to shareholders](https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm).\n\nTinder has its own AI too: a feature called Chemistry recommends profiles based on the user's interests, [the Associated Press reports](https://www.ctvnews.ca/sci-tech/article/ai-chatbots-hit-the-dating-scene-becoming-the-lovelorns-modern-day-cyrano/).\n\nAmong the ideas Arison discussed are an AI assistant inside the app, generated profile pictures to protect users' identity, and agents that would look for a partner in other areas, [according to Global Dating Insights](https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/). He said AI had tripled the productivity of the company's engineers in a year and a half.\n\nThe dating app Bumble planned to drop swiping, or flicking through profiles with a finger, in select markets by the end of the year, [The Next Web reported](https://thenextweb.com/news/bumble-men-first-move-messaging-change). The company's chief executive, **Whitney Wolfe Herd**, [announced the intention in May](https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/). Bumble is also [developing an AI assistant called Bee](https://techcrunch.com/2026/03/12/bumble-introduces-an-ai-dating-assistant-bee/), which asks people about their values and goals in order to find them a match.\n\n![Infographic: 64% of US singles can see AI helping them in dating, 47% view AI in romantic contexts negatively, 40% would refuse to date someone who uses an AI companion app](/img/news/shi-znaiomstva-match-en.png)\n*Infographic: ProMedia, based on Match Group data.*\n\nUS singles are cautious about AI. Of those surveyed aged 18 to 39, 64% can see it helping them in dating, but 47% view it negatively in romantic contexts, according to [a survey by Match Group](https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/), which owns Tinder and Hinge. Two in five would not date someone who uses an AI companion, a chatbot designed for conversation.\n\n---\n\n*Cover: the Tinder app on a smartphone screen. Photo: Mika Baumeister / [Unsplash](https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM), cropped.*\n\n*This text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Grindr ve Tinder öz suniy zekâsını inkişaf ettire",
+  "excerptCrh": "Tanışuv qoşmaları çetten kelgen suniy zekâ agentlerini kirsetmege istemey. AQŞtaki yalıñız insanlar ne tüşüne — diagrammada.",
+  "bodyMdCrh": "LGBT cemaati içün tanışuv qoşması olğan Grindr çetten kelgen suniy zekâ agentlerini — insan yerine yazğan ve areket etken programmalarnı — kirsetmege istemey. Bunıñ yerine şirket öz suniy zekâsını inkişaf ettire.\n\nGrindr baş direktorı **George Arison** bunı noyabrniñ 30-ında [The Verge neşiriniñ Decoder podkastında](https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview) añlattı: insanlar ==«kerçek insanlarnen kerçek bağlar ve kerçek subetler»== istey. Meta şirketiniñ Muse agentini de o, alâ daa, bloklar edi. Tinder, Hinge, Match ve OkCupid de çetten kelgen suniy zekâ aletlerine qullanıcılarnen izinsiz subetleşmege yol bermey, dep [yaza Business Insider](https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12).\n\nÖz suniy zekâsını Grindr sata. Noyabrniñ 17-sinde şirket bütün dünyada Edge abunesini başlattı, onıñ başlanğıç fiyatı — ayda 120 dollar. O, qullanıcınıñ zevqına köre anketalar saylay, uyğunlıqnı ve cevap ihtimalını bağalay, eski subetlerni qaytara, dep aytıla [Grindrniñ aktsiya saiplerine mektübinde](https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm).\n\nTinderniñ de öz suniy zekâsı bar: Chemistry funktsiyası qullanıcınıñ meraqlarına köre anketalar tevsiye ete, dep [yaza Associated Press](https://www.ctvnews.ca/sci-tech/article/ai-chatbots-hit-the-dating-scene-becoming-the-lovelorns-modern-day-cyrano/).\n\nGeorge bey aytqan fikirler arasında — qoşmada suniy zekâ yardımcısı, şahsiyetni qorçalamaq içün yaratılğan profil resimleri ve başqa yerlerde çift qıdıracaq agentler, dep [bildire Global Dating Insights](https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/). Onıñ sözlerine köre, suniy zekâ bir buçuq yıl içinde programmacılarnıñ semereliligini üç qat arttırdı.\n\nBumble tanışuv qoşması yıl soñuna qadar bazı bazarlarda svayplardan — anketalarnı parmaqnen çevirüvden — vazgeçmege planlaştıra edi, dep [yazğan edi The Next Web](https://thenextweb.com/news/bumble-men-first-move-messaging-change). Bu niyet aqqında şirket yolbaşçısı **Whitney Wolfe Herd** [mayısta ilân etti](https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/). Şirket [Bee suniy zekâ yardımcısını da işlep çıqara](https://techcrunch.com/2026/03/12/bumble-introduces-an-ai-dating-assistant-bee/): o, çift tapmaq içün insandan qıymetleri ve maqsatları aqqında soray.\n\n![İnfografika: AQŞtaki yalıñız insanlarnıñ 64% suniy zekâ olarğa tanışuvda yardım ete bile dep saya, 47% romantik kontekstte suniy zekâğa menfiy baqa, 40% suniy zekâ yoldaşını qullanğan insannen körüşmez edi](/img/news/shi-znaiomstva-match-en.png)\n*İnfografika: ProMedia, Match Group malümatlarına köre.*\n\nAQŞtaki yalıñız insanlar suniy zekâğa ihtiyatnen baqa. 18–39 yaşındaki soralğanlarnıñ 64% o tanışuvda yardım ete bile dep saya, amma 47% romantik kontekstte oña menfiy baqa, dep köstere Tinder ve Hinge saibi olğan [Match Group soravı](https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/). Beş kişiden ekisi suniy zekâ yoldaşını — subet içün çatbotnı — qullanğan insannen körüşmez edi.\n\n---\n\n*Qapaq: smartfon ekranında Tinder qoşması. Fotoresim: Mika Baumeister / [Unsplash](https://unsplash.com/photos/person-holding-black-samsung-android-smartphone-4xChyRlbyWM), kesilgen.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "decision": "Andrii Ianitskyi",
+  "revision": "2026-12-28-v1",
+  "publishAt": "2026-12-28T13:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T01:24:00+02:00",
+    "quote": "Погоджую.",
+    "factcheck": "2 проходи окремого агента Claude; невеликі правки внесено без повторного погодження (рішення Андрія Яніцького, 28.12.2026). Цитату Арісона, слова про Muse і заборони Match Group звірено лише за передруками Business Insider у пошуковій видачі, редактор про це знав"
+  }
+}
