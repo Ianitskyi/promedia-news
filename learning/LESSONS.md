@@ -9,10 +9,10 @@
 - 2026-12-27, u-par-ubyly-influenserku-z-2-4-miliona-pidpysnykiv: ««Не знаю, чи його послали мене вбити, чи що»» → «Не знаю, чи його послали мене вбити, чи що <…>, але мене це не похитнуло!»
 - 2026-12-27, the-wall-street-journal-znaishla-zakonomirnist-u-dyversiiakh: «Вибухи сталися на заводі вибухівки в Баричі» → на оборонному заводі в Баричі
 
-### 2. Не дійшли до першоджерела — 583×
+### 2. Не дійшли до першоджерела — 584×
 **Правило:** Перш ніж посилатися на переказ, знайди й відкрий першоджерело (заяву, документ, звіт, допис автора) і посилайся на нього.
+- 2026-12-27, the-wall-street-journal-znaishla-zakonomirnist-u-dyversiiakh: «В Україні на дослідження звернула увагу «Європейська правда»» → Речення прибрано, джерело — The Wall Street Journal
 - 2026-12-27, u-par-ubyly-influenserku-z-2-4-miliona-pidpysnykiv: «цитує допис видання» → Обидві цитати з Instagram узято через медіа. Якщо дописи доступні, послатися на них; я їх не відкривав.
-- 2026-12-27, the-wall-street-journal-znaishla-zakonomirnist-u-dyversiiakh: «[писала](https://news.liga.net/…)» → [писала](https://www.wsj.com/world/europe/airfield-attack-marked-opening-shot-in-putins-sabotage-campaign-against-europe-115dedd4) — це адреса оригіналу, на як…
 
 ### 3. Бракує контексту — 495×
 **Правило:** Кожну організацію, подію, посаду й абревіатуру пояснюємо при першій згадці так, ніби читач — не з України і не з медіасфери.
@@ -68,6 +68,8 @@
 
 ## Останні помилки, знайдені після публікації чи редактором
 
+- 2026-12-27 [other] the-wall-street-journal-znaishla-zakonomirnist-u-dyversiiakh: «Обкладинка: хмарочос редакції» → Обкладинка: згорілий торговий центр у Варшаві, про який ідеться в тексті (Правка редактора: фото будівлі «ні про що», потрібен кадр самої події)
+- 2026-12-27 [first-source] the-wall-street-journal-znaishla-zakonomirnist-u-dyversiiakh: «В Україні на дослідження звернула увагу «Європейська правда»» → Речення прибрано, джерело — The Wall Street Journal (Правка редактора: на видання, що переказало матеріал, не посилаємося, якщо знайшли першоджерело)
 - 2026-12-26 [other] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Абзац про благодійність Роулінг для українських дітей у новині про відгуки на серіал» → Абзац прибрано (Бек про ставлення до України потрібен, коли новина пов'язана з Росією, війною чи санкціями; тут він не до теми)
 - 2026-12-26 [other] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Абзац про протест проти Роулінг у новині про відгуки на серіал» → Абзац прибрано (Побічна тема не працює на фокус новини)
 - 2026-12-26 [headline] novyi-harri-potter-spodobavsia-bilshosti-krytykiv: «Новий «Гаррі Поттер» сподобався більшості критиків, але не всім» → Новий «Гаррі Поттер» сподобався більшості критиків («Більшості» вже означає, що є меншість: зайвий хвіст у заголовку)
@@ -81,8 +83,6 @@
 - 2026-12-25 [headline] musaieva-zaklykaie-inozemnykh-zhurnalistiv-rozsliduvaty-hrupu-monako: ««Українська правда» кличе іноземних журналістів…» → Севгіль Мусаєва закликає іноземних журналістів…; в іншомовних версіях — Ukrainska Pravda (Правка редактора: заклик від імені людини — у заголовку людина; іноземному читачеві зрозуміліша назва видання)
 - 2026-12-25 [headline] roblox-zaplatyt-tekhasu-75-milioniv-cherez-bezpeku-ditei: «Roblox погодилася заплатити Техасу 75 мільйонів доларів у справі про безпеку дітей» → Roblox погодилася сплатити 75 млн доларів у справі про безпеку дітей (Заголовок задовгий: зайва деталь (штат), «мільйонів» у заголовку скорочуємо до «млн»)
 - 2026-12-25 [translation] harri-potter-i-zhovta-presa-shcho-roulinh-znala-pro-zhurnalistiv: «Joanne Rowling» → J. K. Rowling (у тексті латинкою (EN, CRH, DE, FR) авторське ім'я письменниці — J. K. Rowling, однаково в тексті, тегу й досьє)
-- 2026-12-25 [translation] yak-rosiiska-propahanda-peretvoriuie-ukrainski-slova-na-zbroiu: «media call Ukraine "nezalezhnaya" rather than "nezavisimaya"» → "nezalezhnaya" (from the Ukrainian word for "independent") rather than "nezavisimaya" (the Russian word for "independent") (В іншомовних версіях кожне українське чи російське слово латинкою пояснюємо в дужках при першій же згадці, зокрема в пе…)
-- 2026-12-24 [other] sud-vidmovyv-sternenku-v-pozovi-proty-opzzh: «Обкладинка: будівля суду» → Обкладинка: Сергій Стерненко, власне фото ProMedia (У новині про людину на обкладинці має бути ця людина; спершу шукаємо фото у власному архіві public/img/news)
 
 ## Правила, яких система навчилася сама (src/data/auto-rules.js)
 
