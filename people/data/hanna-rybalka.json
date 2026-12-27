@@ -1,0 +1,53 @@
+{
+ "slug": "hanna-rybalka",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Ганна Рибалка",
+  "en": "Hanna Rybalka"
+ },
+ "sort": {
+  "uk": "Рибалка Ганна",
+  "en": "Rybalka Hanna"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "головна редакторка Viber і WhatsApp «5 каналу»",
+  "en": "editor of 5 Kanal's Viber and WhatsApp channels"
+ },
+ "summary": {
+  "uk": "Українська журналістка «5 каналу», відповідає за його канали у Viber і WhatsApp.",
+  "en": "Ukrainian journalist at 5 Kanal, in charge of its Viber and WhatsApp channels."
+ },
+ "bio": {
+  "uk": "Ганна Рибалка — українська журналістка «5 каналу». Очолювала Telegram-редакцію телеканалу, нині — головна редакторка його каналів у Viber і WhatsApp.\n\nУ лютому 2023 року повідомила Інституту масової інформації про кібербулінг після свого запитання президентові Володимиру Зеленському на пресконференції."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "«5 канал»"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Рибалка"
+  ]
+ },
+ "sources": [
+  {
+   "title": "«5 канал»: «Ми йдемо з Telegram»",
+   "url": "https://www.5.ua/suspilstvo/my-idemo-z-telegram-5-kanal-pershym-sered-ukrainskykh-televiziinykh-movnykiv-zakryvaie-svii-kanal-u-mesendzheri-ta-zaklykaie-koleh-zrobyty-te-same-388273.html"
+  },
+  {
+   "title": "«Еспресо»: журналістка «5 каналу» зазнала кібербулінгу",
+   "url": "https://espreso.tv/zhurnalistka-5-kanalu-zaznala-kiberbulingu-pislya-zapitannya-zelenskomu"
+  }
+ ],
+ "updated": "2026-12-27",
+ "nameEvidence": {
+  "url": "https://espreso.tv/zhurnalistka-5-kanalu-zaznala-kiberbulingu-pislya-zapitannya-zelenskomu",
+  "quote": "Журналістка 5 каналу Ганна Рибалка зазнала кібербулінгу"
+ }
+}

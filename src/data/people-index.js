@@ -3066,6 +3066,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hanna-rybalka",
+    "tag": "Ганна Рибалка",
+    "aliases": [],
+    "name": {
+      "uk": "Ганна Рибалка",
+      "en": "Hanna Rybalka"
+    },
+    "role": {
+      "uk": "головна редакторка Viber і WhatsApp «5 каналу»",
+      "en": "editor of 5 Kanal's Viber and WhatsApp channels"
+    },
+    "summary": {
+      "uk": "Українська журналістка «5 каналу», відповідає за його канали у Viber і WhatsApp.",
+      "en": "Ukrainian journalist at 5 Kanal, in charge of its Viber and WhatsApp channels."
+    }
+  },
+  {
     "slug": "hanna-chabarai",
     "tag": "Ганна Чабарай",
     "aliases": [],
@@ -5992,6 +6009,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Співавторка дослідження «Деконструктори правди» про російські опозиційні медіа й лідерів думок в екзилі.",
       "en": "Co-author of Deconstructors of Truth, a study of Russian opposition media and exiled opinion leaders."
+    }
+  },
+  {
+    "slug": "iryna-herasymova",
+    "tag": "Ірина Герасимова",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Герасимова",
+      "en": "Iryna Herasymova"
+    },
+    "role": {
+      "uk": "шеф-редакторка «5 каналу»",
+      "en": "editor-in-chief of 5 Kanal"
+    },
+    "summary": {
+      "uk": "Українська журналістка, шеф-редакторка телеканалу «5 канал».",
+      "en": "Ukrainian journalist, editor-in-chief of the TV channel 5 Kanal."
     }
   },
   {

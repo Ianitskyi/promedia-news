@@ -1,0 +1,57 @@
+{
+ "slug": "iryna-herasymova",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Ірина Герасимова",
+  "en": "Iryna Herasymova"
+ },
+ "sort": {
+  "uk": "Герасимова Ірина",
+  "en": "Herasymova Iryna"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "шеф-редакторка «5 каналу»",
+  "en": "editor-in-chief of 5 Kanal"
+ },
+ "summary": {
+  "uk": "Українська журналістка, шеф-редакторка телеканалу «5 канал».",
+  "en": "Ukrainian journalist, editor-in-chief of the TV channel 5 Kanal."
+ },
+ "bio": {
+  "uk": "Ірина Герасимова — українська журналістка, шеф-редакторка «5 каналу». У 2004–2005 роках працювала в «Інтерньюз-Україна».\n\nУ грудні 2026 року оголосила, що «5 канал» закриває свій Telegram-канал із міркувань безпеки."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "«5 канал»"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Герасимова"
+  ]
+ },
+ "sources": [
+  {
+   "title": "«5 канал»: «Ми йдемо з Telegram»",
+   "url": "https://www.5.ua/suspilstvo/my-idemo-z-telegram-5-kanal-pershym-sered-ukrainskykh-televiziinykh-movnykiv-zakryvaie-svii-kanal-u-mesendzheri-ta-zaklykaie-koleh-zrobyty-te-same-388273.html"
+  },
+  {
+   "title": "«5 канал»: контакти",
+   "url": "https://www.5.ua/about/kontakty/"
+  },
+  {
+   "title": "Колонка Ірини Герасимової для «Детектора медіа»",
+   "url": "https://my.ua/uk/news/cluster/2026-10-05-irina-gerasimova-za-25-rokiv-detektor-viishov-daleko-za-mezhi-mediinoyi-bulbashki"
+  }
+ ],
+ "updated": "2026-12-27",
+ "nameEvidence": {
+  "url": "https://www.5.ua/about/kontakty/",
+  "quote": "Шефредактор Ірина Герасимова"
+ }
+}
