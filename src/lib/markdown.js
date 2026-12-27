@@ -230,6 +230,25 @@ export function markdownToHtml(md) {
       continue;
     }
 
+    // Саундтрек до статті (28.12.2026, рішення Андрія Яніцького): блакитний блок, що згортається.
+    //   :::soundtrack Саундтрек до статті | Назва композиції
+    //   пояснення, [youtube](…), *підпис*
+    //   :::
+    // Згорнутий за замовчуванням; відео вантажиться лише після розгортання (iframe loading="lazy").
+    const trackOpen = line.match(/^:::soundtrack\s+([^|]+)\|\s*(.+)$/i);
+    if (trackOpen) {
+      flushParagraph(); flushList();
+      const inner = [];
+      let j = i + 1;
+      while (j < lines.length && lines[j].trim() !== ":::") inner.push(lines[j++]);
+      i = j;
+      htmlBlocks.push('<details class="article-soundtrack"><summary><span class="article-soundtrack__head">' +
+        '<span class="article-soundtrack__label">' + escapeHtml(trackOpen[1].trim()) + "</span>" +
+        '<span class="article-soundtrack__title">' + escapeHtml(trackOpen[2].trim()) + "</span></span></summary>" +
+        '<div class="article-soundtrack__body">' + markdownToHtml(inner.join("\n")) + "</div></details>");
+      continue;
+    }
+
     // «Читайте також» (13.12.2026, рішення Андрія Яніцького): окремий рядок
     // [Читайте також: Заголовок](https://…) — внутрішній банер на дотичний матеріал, а не згадка в тексті.
     // Мітка — те, що до двокрапки (Read also / Okuñız da / Lesen Sie auch / Czytaj także / À lire aussi).
@@ -342,7 +361,7 @@ export function markdownToPlainText(md, maxLength) {
     .replace(/!\[[^\]]*\]\([^)]+\)/g, "")
     .replace(/\[youtube\]\([^)]+\)/gi, "")
     .replace(/\[audio\]\([^)]+\)/gi, "")
-    .replace(/^:::fold\s[\s\S]*?^:::[ \t]*$/gim, "")
+    .replace(/^:::(?:fold|soundtrack)\s[\s\S]*?^:::[ \t]*$/gim, "")
     .replace(/^:::(?:note)?.*$/gim, "")
     .replace(/\[([^\]]+)\]\([^)]+\)/g, "$1")
     .replace(/==([^\n]+?)==/g, "$1")

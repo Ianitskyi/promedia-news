@@ -1882,3 +1882,18 @@ html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { 
 .comment-actions { display: flex; gap: 8px; font-size: .85rem; }
 .comment-actions button, .comment-actions select { font: inherit; padding: 2px 8px; border-radius: 6px; border: 1px solid rgba(0,0,0,.2); background: transparent; }
 .comments-note { padding: 8px 12px; background: #fff; border-radius: 8px; }
+
+/* Саундтрек до статті (:::soundtrack … :::), 28.12.2026: кольори блока «Від редакції», згортається. */
+.article-soundtrack { margin: 1.6em 0; background: #e8f2fd; border: 2px solid #9cc4f0; border-left: 6px solid #257de0; border-radius: 10px; }
+.article-soundtrack > summary { display: flex; align-items: center; gap: 14px; padding: 14px 18px; cursor: pointer; list-style: none; }
+.article-soundtrack > summary::-webkit-details-marker { display: none; }
+.article-soundtrack > summary::after { content: ""; flex: none; width: 10px; height: 10px; margin: -5px 4px 0 auto; border-right: 3px solid #1a5fae; border-bottom: 3px solid #1a5fae; transform: rotate(45deg); }
+.article-soundtrack[open] > summary::after { margin-top: 5px; transform: rotate(-135deg); }
+.article-soundtrack > summary:focus-visible { outline: 3px solid #257de0; outline-offset: 2px; border-radius: 8px; }
+.article-soundtrack__head { min-width: 0; }
+.article-soundtrack__label { display: block; font-size: .8em; font-weight: 800; letter-spacing: .05em; text-transform: uppercase; color: #1a5fae; margin-bottom: 4px; }
+.article-soundtrack__label::before { content: "\266A" / ""; margin-right: .5em; }
+.article-soundtrack__title { display: block; font-weight: 700; line-height: 1.3; }
+.article-soundtrack__body { padding: 0 18px 12px; }
+.article-soundtrack__body > p:first-child { margin-top: 0; }
+.article-soundtrack__body .article-video { margin-left: 0; margin-right: 0; }
