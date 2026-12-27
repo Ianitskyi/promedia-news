@@ -1,0 +1,79 @@
+{
+  "slug": "cid-media-group-30-rokiv",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T14:58:21.835Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Зауваження першого проходу до тексту виправлено, нових фактичних помилок немає. Лишилася одна дрібна правка: з речення про об'єднання газет виходить, ніби стара назва збереглася лише за сайтом, а об'єднана газета теж мала її в назві — «Твій вибір. Сім'я і дім». Обидва фото переглянуто: вони відповідають підписам. Сторінки читано через WebFetch, який подає перекази й короткі цитати; допис Facebook звірено за скриншотом.",
+    "factCheck": [
+      {
+        "claim": "Ювілей, дата першого номера, 62 медіа, склад холдингу, сім десятків у команді, вулиця в Луцьку",
+        "status": "confirmed",
+        "evidence": "Збігається зі скриншотом допису; дата є й на шпальті на фото. «Працівниць і працівників» погодив редактор.",
+        "sourceUrl": "https://www.facebook.com/share/1FwdQvUHNX/",
+        "fix": ""
+      },
+      {
+        "claim": "62 гіперлокальні медіа — здебільшого сайти окремих районів",
+        "status": "confirmed",
+        "evidence": "Число — з допису. У меню мережі 52 районні й міські сайти, решта — тематичні проєкти.",
+        "sourceUrl": "https://mykolaiv.rayon.in.ua/about-us",
+        "fix": ""
+      },
+      {
+        "claim": "Шеф-редакторка — Наталія Пахайчук",
+        "status": "confirmed",
+        "evidence": "Саме так ім'я й посаду подано на сторінці «Про нас».",
+        "sourceUrl": "https://mykolaiv.rayon.in.ua/about-us",
+        "fix": ""
+      },
+      {
+        "claim": "Іван Корсак розповідав: назву придумали на кухні із сином Віктором, матеріали готував сам, дві тисячі примірників добре розійшлися",
+        "status": "confirmed",
+        "evidence": "Це відповіді самого Івана Корсака в інтерв'ю; атрибуцію додано.",
+        "sourceUrl": "https://lutsk.rayon.in.ua/topics/380949-iakim-buv-pershii-ekzempliar-gazeti-simia-i-dim-i-hto-nad-nim-pratsiuvav",
+        "fix": ""
+      },
+      {
+        "claim": "2017 року холдинг відмовився від друкованих видань; друк став «надто дорогим задоволенням»",
+        "status": "confirmed",
+        "evidence": "«після девальвації гривні 2014 року принт став надто дорогим задоволенням»; «з 2017-го ми відмовилися від друкованих видань».",
+        "sourceUrl": "https://business.rayon.in.ua/topics/386603-media-tse-nasampered-biznes-direktor-cid-media-group-igor-denisevich-interviu",
+        "fix": ""
+      },
+      {
+        "claim": "Газету об'єднали з «Твоїм вибором», а під старою назвою працює сайт",
+        "status": "doubtful",
+        "evidence": "Об'єднання підтверджено, сайт працює. Але об'єднана газета дістала назву «Твій вибір. Сім'я і дім», тож протиставлення «а під старою назвою працює сайт» неточне.",
+        "sourceUrl": "https://shatsk.rayon.in.ua/news/46846-gazeta-simia-i-dim-bilshe-ne-vihoditime",
+        "fix": "Паперову «Сім'ю і дім» об'єднали з газетою «Твій вибір» в одне видання — «Твій вибір. Сім'я і дім». Сайт «Сім'я і дім» працює й далі."
+      },
+      {
+        "claim": "Номери до 2017 року включно оцифрували",
+        "status": "confirmed",
+        "evidence": "Архів в електронному вигляді за 1997–2017 роки, дві теки на Google Drive.",
+        "sourceUrl": "https://simya.com.ua/arhiv-gazety-sim-ya-i-dim/",
+        "fix": ""
+      },
+      {
+        "claim": "Холдинг належить до VolWest Group, яку створила родина Корсаків; Іван Корсак помер 2017 року",
+        "status": "confirmed",
+        "evidence": "Належність — на сторінці «Про нас» мережі; засновників групи й дату смерті (7 грудня 2017-го) називає «Детектор медіа».",
+        "sourceUrl": "https://detector.media/rinok/article/170737/2019-09-15-spadshchyna-ivana-korsaka-yak-rozvyvaietsya-sprava-zhyttya-znanogo-volynskogo-mediynyka/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Луцький медіахолдинг CID Media Group святкує 30 років"
+    ],
+    "illustration": []
+  }
+}
