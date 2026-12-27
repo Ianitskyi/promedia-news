@@ -1,0 +1,100 @@
+{
+  "slug": "u-hri-pro-kerchenskyi-mist-ziavylasia-tablytsia-rekordiv",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T11:23:49.128Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Хибних фактів немає. Основні зауваження першого проходу виправлено, обидва посилання останнього абзацу підтверджують сказане. Лишилася одна змістова правка: в останньому абзаці не сказано, що удари по мосту були українські. Також варто додати в selfCheck джерело про листопадові удари.",
+    "factCheck": [
+      {
+        "claim": "У листопаді 2026 року Керченський міст пошкодила серія ударів",
+        "status": "confirmed",
+        "evidence": "«У листопаді 2026 року серія українських ударів пошкодила автомобільну й залізничну частини мосту».",
+        "sourceUrl": "https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/",
+        "fix": "Додати слово «українських»."
+      },
+      {
+        "claim": "Керченський міст Росія збудувала після окупації Криму 2014 року",
+        "status": "confirmed",
+        "evidence": "«Керченський міст Росія збудувала після окупації Криму 2014 року й відкрила 2018-го».",
+        "sourceUrl": "https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/",
+        "fix": ""
+      },
+      {
+        "claim": "25 грудня автомобілі пустили, за кілька годин зупинили, а надвечір пустили знову",
+        "status": "confirmed",
+        "evidence": "Збігається: запустили вранці 25 грудня, за кілька годин перекрили, надвечір, за даними «Суспільного Крим», відновили.",
+        "sourceUrl": "https://crimeachronicle.com/uk/news/2026-12-26-kerch-bridge-cars-reopened-closed-again/",
+        "fix": ""
+      },
+      {
+        "claim": "Один гравець, Emperor of Knowledge, тримає всі чотири рекорди; «Керченський міст» — 3975",
+        "status": "confirmed",
+        "evidence": "GET 27.12.2026, 11:22 UTC: 3975, 6530, 4050, 6300; у кожній таблиці один запис.",
+        "sourceUrl": "https://crimeachronicle.com/api/scores",
+        "fix": "Перечитати таблицю безпосередньо перед публікацією."
+      },
+      {
+        "claim": "Оновлення 26 грудня, десятка найкращих, без реєстрації, порада брати псевдонім, чотири рівні, дві мови",
+        "status": "confirmed",
+        "evidence": "Усе є в дописі редакції.",
+        "sourceUrl": "https://crimeachronicle.com/uk/news/2026-12-26-crimea-raid-leaderboard/",
+        "fix": ""
+      },
+      {
+        "claim": "Запуск 29 листопада; спершу два рівні",
+        "status": "confirmed",
+        "evidence": "Допис від 29 листопада: «Другий рівень, «Склади», уже доступний».",
+        "sourceUrl": "https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/",
+        "fix": ""
+      },
+      {
+        "claim": "51 людина, 323 гри, 25 гравців, 91 перемога, 198 поразок",
+        "status": "confirmed",
+        "evidence": "У проході 2 не перевіряли: числа підтверджено за Google Analytics у проході 1.",
+        "sourceUrl": "",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст; чітко на українському боці",
+        "fragment": "У листопаді 2026 року його [пошкодила серія ударів]",
+        "fix": "У листопаді 2026 року його [пошкодила серія українських ударів](https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/)."
+      },
+      {
+        "rule": "Самоперевірка: повнота доказів",
+        "fragment": "selfCheck, fact-sources",
+        "fix": "Додати джерело про листопадові удари й будівництво мосту: https://crimeachronicle.com/uk/news/2026-11-29-crimea-raid-game/"
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "У грі про Керченський міст з'явилася таблиця рекордів",
+        "fix": "Український заголовок лишити; у перекладах, SEO-заголовках і метаописах додати окупований Крим."
+      },
+      {
+        "rule": "Зображення погоджує редактор",
+        "fragment": "crimea-raid-tablytsia-rekordiv.jpg",
+        "fix": "Рецензент не бачив записаного погодження цього файлу; отримати його до публікації."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "У грі про Керченський міст з'явилася таблиця рекордів"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто візуально: десантний катер, таблиця з Emperor of Knowledge (3975), кораблі в перископі. Підпис і альт-текст відповідають кадрам.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://crimeachronicle.com/games/crimea-raid/?l=uk"
+      }
+    ]
+  }
+}
