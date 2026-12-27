@@ -1,0 +1,54 @@
+{
+  "slug": "cid-media-group",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "group",
+  "name": {
+    "uk": "CID Media Group",
+    "en": "CID Media Group"
+  },
+  "sort": {
+    "uk": "CID Media Group",
+    "en": "CID Media Group"
+  },
+  "type": {
+    "uk": "луцький медіахолдинг",
+    "en": "Ukrainian media holding based in Lutsk"
+  },
+  "summary": {
+    "uk": "Медіахолдинг із Луцька: мережа Rayon.in.ua, «Таблоїд Волині», радіо «СіД FM» і портал «Сім'я і дім».",
+    "en": "Media holding in Lutsk, Ukraine: the Rayon.in.ua network, Tabloid Volyni, SiD FM radio and the Simia i Dim website."
+  },
+  "bio": {
+    "uk": "CID Media Group веде відлік від 27 грудня 1996 року, коли в Луцьку вийшов перший номер тижневика «Сім'я і дім». Газету заснував Іван Корсак. Від друку холдинг відмовився 2017 року.\n\nДо холдингу входять мережа гіперлокальних медіа Rayon.in.ua, сайт «Таблоїд Волині», радіо «СіД FM» і портал «Сім'я і дім». Він є частиною інвестиційної групи VolWest Group."
+  },
+  "facts": [
+    [
+      "Засновник",
+      "Іван Корсак"
+    ],
+    [
+      "Директор",
+      "Ігор Денисевич"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "CID Media Group у Facebook, 27.12.2026",
+      "url": "https://www.facebook.com/share/1FwdQvUHNX/"
+    },
+    {
+      "title": "Rayon.in.ua: 29 років CID Media Group",
+      "url": "https://rayon.in.ua/topics/860468-cid-media-group-29-rokiv-vid-volinskoi-gazeti-do-natsionalnoi-merezhi"
+    },
+    {
+      "title": "Район.Миколаїв: про нас",
+      "url": "https://mykolaiv.rayon.in.ua/about-us"
+    },
+    {
+      "title": "Бізнес.Район: інтерв'ю з директором",
+      "url": "https://business.rayon.in.ua/topics/386603-media-tse-nasampered-biznes-direktor-cid-media-group-igor-denisevich-interviu"
+    }
+  ],
+  "updated": "2026-12-27"
+}

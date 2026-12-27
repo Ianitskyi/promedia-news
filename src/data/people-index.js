@@ -5722,6 +5722,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ivan-korsak",
+    "tag": "Іван Корсак",
+    "aliases": [],
+    "name": {
+      "uk": "Іван Корсак",
+      "en": "Ivan Korsak"
+    },
+    "role": {
+      "uk": "журналіст, письменник, засновник CID Media Group",
+      "en": "journalist, writer, founder of CID Media Group"
+    },
+    "summary": {
+      "uk": "Волинський журналіст і письменник, засновник і перший редактор газети «Сім'я і дім», з якої виріс холдинг CID Media Group.",
+      "en": "Journalist and writer from Volyn, Ukraine, founder and first editor of the newspaper Simia i Dim, which grew into CID Media Group."
+    }
+  },
+  {
     "slug": "ivan-mahuriak",
     "tag": "Іван Магуряк",
     "aliases": [
@@ -5791,6 +5808,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджує, як влада реагує на журналістські розслідування.",
       "en": "Researches how the authorities respond to investigative journalism."
+    }
+  },
+  {
+    "slug": "ihor-denysevych",
+    "tag": "Ігор Денисевич",
+    "aliases": [],
+    "name": {
+      "uk": "Ігор Денисевич",
+      "en": "Ihor Denysevych"
+    },
+    "role": {
+      "uk": "директор CID Media Group",
+      "en": "director of CID Media Group"
+    },
+    "summary": {
+      "uk": "Директор луцького медіахолдингу CID Media Group, до якого входить мережа Rayon.in.ua.",
+      "en": "Director of CID Media Group, a media holding in Lutsk, Ukraine, that includes the Rayon.in.ua network."
     }
   },
   {

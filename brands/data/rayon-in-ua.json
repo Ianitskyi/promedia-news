@@ -1,0 +1,44 @@
+{
+  "slug": "rayon-in-ua",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Rayon.in.ua",
+    "en": "Rayon.in.ua"
+  },
+  "sort": {
+    "uk": "Rayon.in.ua",
+    "en": "Rayon.in.ua"
+  },
+  "aliases": [
+    "Район.in.ua"
+  ],
+  "type": {
+    "uk": "мережа гіперлокальних медіа",
+    "en": "Ukrainian network of hyperlocal media"
+  },
+  "summary": {
+    "uk": "Національна мережа гіперлокальних медіа з головним офісом у Луцьку: 62 видання.",
+    "en": "Ukrainian national network of 62 hyperlocal media outlets with its head office in Lutsk."
+  },
+  "bio": {
+    "uk": "Rayon.in.ua — національна мережа гіперлокальних медіа, частина CID Media Group. 2025 року їй виповнилося десять років. Окрім сайтів для окремих районів, мережа має тематичні видання, зокрема про бізнес, історію та медицину.\n\nРедакція організовує West Media Forum у Луцьку."
+  },
+  "website": "https://rayon.in.ua",
+  "sources": [
+    {
+      "title": "Rayon.in.ua: 29 років CID Media Group",
+      "url": "https://rayon.in.ua/topics/860468-cid-media-group-29-rokiv-vid-volinskoi-gazeti-do-natsionalnoi-merezhi"
+    },
+    {
+      "title": "Район.Луцьк: про нас",
+      "url": "https://lutsk.rayon.in.ua/about-us"
+    },
+    {
+      "title": "ProMedia: Rayon.in.ua оцифрувала 35 тисяч публікацій",
+      "url": "https://news.promedia.report/article/merezha-rayon-in-ua-otsyfruvala-35-tysiach-starykh-publikatsii"
+    }
+  ],
+  "updated": "2026-12-27"
+}

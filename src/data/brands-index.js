@@ -3617,6 +3617,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "cid-media-group",
+    "tag": "CID Media Group",
+    "aliases": [],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "CID Media Group",
+      "en": "CID Media Group"
+    },
+    "type": {
+      "uk": "луцький медіахолдинг",
+      "en": "Ukrainian media holding based in Lutsk"
+    },
+    "summary": {
+      "uk": "Медіахолдинг із Луцька: мережа Rayon.in.ua, «Таблоїд Волині», радіо «СіД FM» і портал «Сім'я і дім».",
+      "en": "Media holding in Lutsk, Ukraine: the Rayon.in.ua network, Tabloid Volyni, SiD FM radio and the Simia i Dim website."
+    }
+  },
+  {
     "slug": "civio",
     "tag": "Civio",
     "aliases": [],
@@ -7306,6 +7326,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Фактчекінговий проєкт сербської розслідувальної мережі KRIK.",
       "en": "Fact-checking project of the Serbian investigative network KRIK."
+    }
+  },
+  {
+    "slug": "rayon-in-ua",
+    "tag": "Rayon.in.ua",
+    "aliases": [
+      "Район.in.ua"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Rayon.in.ua",
+      "en": "Rayon.in.ua"
+    },
+    "type": {
+      "uk": "мережа гіперлокальних медіа",
+      "en": "Ukrainian network of hyperlocal media"
+    },
+    "summary": {
+      "uk": "Національна мережа гіперлокальних медіа з головним офісом у Луцьку: 62 видання.",
+      "en": "Ukrainian national network of 62 hyperlocal media outlets with its head office in Lutsk."
     }
   },
   {
