@@ -43,6 +43,94 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sid-fm",
+    "tag": "«СіД FM»",
+    "aliases": [
+      "СіД FM"
+    ],
+    "group": "ua",
+    "kind": "radio",
+    "country": "Україна",
+    "name": {
+      "uk": "«СіД FM»",
+      "en": "SiD FM"
+    },
+    "type": {
+      "uk": "луцька радіостанція",
+      "en": "Ukrainian radio station in Lutsk"
+    },
+    "summary": {
+      "uk": "Луцька радіостанція на частоті 102,4 FM, частина CID Media Group.",
+      "en": "Radio station in Lutsk, Ukraine, on 102.4 FM, part of CID Media Group."
+    }
+  },
+  {
+    "slug": "simia-i-dim",
+    "tag": "«Сім'я і дім»",
+    "aliases": [
+      "Сім'я і дім"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "«Сім'я і дім»",
+      "en": "Simia i Dim"
+    },
+    "type": {
+      "uk": "портал, колишній луцький тижневик",
+      "en": "Ukrainian website, formerly a weekly newspaper in Lutsk"
+    },
+    "summary": {
+      "uk": "Луцький тижневик, заснований 1996 року, нині онлайн-видання холдингу CID Media Group.",
+      "en": "Weekly newspaper founded in Lutsk, Ukraine, in 1996, now an online outlet of CID Media Group."
+    }
+  },
+  {
+    "slug": "tabloid-volyni",
+    "tag": "«Таблоїд Волині»",
+    "aliases": [
+      "Таблоїд Волині"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "«Таблоїд Волині»",
+      "en": "Tabloid Volyni"
+    },
+    "type": {
+      "uk": "розважальний сайт",
+      "en": "Ukrainian entertainment website covering Volyn region"
+    },
+    "summary": {
+      "uk": "Розважальне онлайн-видання про Волинь, частина CID Media Group.",
+      "en": "Entertainment website about Volyn region, Ukraine, part of CID Media Group."
+    }
+  },
+  {
+    "slug": "tvii-vybir",
+    "tag": "«Твій вибір»",
+    "aliases": [
+      "Твій вибір"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "«Твій вибір»",
+      "en": "Tvii Vybir"
+    },
+    "type": {
+      "uk": "волинська газета",
+      "en": "Ukrainian newspaper in Volyn region"
+    },
+    "summary": {
+      "uk": "Волинський обласний тижневик, з яким 2017 року об'єднали газету «Сім'я і дім».",
+      "en": "Regional weekly in Volyn, Ukraine, which merged with the newspaper Simia i Dim in 2017."
+    }
+  },
+  {
     "slug": "yak-ne-staty-ovochem",
     "tag": "«Як не стати овочем»",
     "aliases": [

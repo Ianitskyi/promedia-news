@@ -1,0 +1,53 @@
+{
+  "slug": "tvii-vybir",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "«Твій вибір»",
+    "en": "Tvii Vybir"
+  },
+  "sort": {
+    "uk": "Твій вибір",
+    "en": "Tvii Vybir"
+  },
+  "aliases": [
+    "Твій вибір"
+  ],
+  "type": {
+    "uk": "волинська газета",
+    "en": "Ukrainian newspaper in Volyn region"
+  },
+  "summary": {
+    "uk": "Волинський обласний тижневик, з яким 2017 року об'єднали газету «Сім'я і дім».",
+    "en": "Regional weekly in Volyn, Ukraine, which merged with the newspaper Simia i Dim in 2017."
+  },
+  "bio": {
+    "uk": "«Твій вибір» — волинський обласний тижневик. Засновник приватного підприємства, яке видавало газету, — Тарас Хотимчук. Наприкінці листопада 2017 року видання об'єднали з газетою «Сім'я і дім» під спільною назвою «Твій вибір. Сім'я і дім»."
+  },
+  "match": [
+    "«Твій вибір»",
+    "«Твого вибору»"
+  ],
+  "facts": [
+    [
+      "Засновник",
+      "Тарас Хотимчук"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Інститут масової інформації: преса Волині",
+      "url": "https://imi.org.ua/articles/vlasnik-jurnalist-auditoriya-vid-chogo-zalejit-kontent-volinskih-media-ch-2-presa-i212"
+    },
+    {
+      "title": "Район.Шацьк: об'єднання газет",
+      "url": "https://shatsk.rayon.in.ua/news/46846-gazeta-simia-i-dim-bilshe-ne-vihoditime"
+    },
+    {
+      "title": "«Волинь24»: об'єднання газет",
+      "url": "https://volyn24.com/news/93892-gazeta-simia-i-dim-mozhe-zakrytysia"
+    }
+  ],
+  "updated": "2026-12-27"
+}

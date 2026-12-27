@@ -2322,6 +2322,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viktor-korsak",
+    "tag": "Віктор Корсак",
+    "aliases": [],
+    "name": {
+      "uk": "Віктор Корсак",
+      "en": "Viktor Korsak"
+    },
+    "role": {
+      "uk": "підприємець, засновник Музею сучасного українського мистецтва Корсаків",
+      "en": "businessman, founder of the Korsaks' Museum of Contemporary Ukrainian Art"
+    },
+    "summary": {
+      "uk": "Луцький підприємець, син засновника CID Media Group Івана Корсака. Керував медіахолдингом після батька.",
+      "en": "Businessman from Lutsk, Ukraine, son of CID Media Group founder Ivan Korsak, who ran the media holding after his father."
+    }
+  },
+  {
     "slug": "viktor-kripchenko",
     "tag": "Віктор Кріпченко",
     "aliases": [
@@ -9104,6 +9121,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишня продюсерка Суспільного; у Мінкульті відповідає за європейську інтеграцію, зокрема за питання підтримки медіа.",
       "en": "Former Suspilne producer; at the Ministry of Culture she is responsible for European integration, including media support."
+    }
+  },
+  {
+    "slug": "nataliia-pakhaichuk",
+    "tag": "Наталія Пахайчук",
+    "aliases": [
+      "Наталя Пахайчук"
+    ],
+    "name": {
+      "uk": "Наталія Пахайчук",
+      "en": "Nataliia Pakhaichuk"
+    },
+    "role": {
+      "uk": "шеф-редакторка мережі Rayon.in.ua",
+      "en": "editor-in-chief of the Rayon.in.ua network"
+    },
+    "summary": {
+      "uk": "Журналістка, шеф-редакторка національної мережі гіперлокальних медіа Rayon.in.ua.",
+      "en": "Journalist, editor-in-chief of Rayon.in.ua, Ukraine's national network of hyperlocal media."
     }
   },
   {

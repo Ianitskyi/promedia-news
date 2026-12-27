@@ -1,0 +1,50 @@
+{
+  "slug": "sid-fm",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "radio",
+  "name": {
+    "uk": "«СіД FM»",
+    "en": "SiD FM"
+  },
+  "sort": {
+    "uk": "СіД FM",
+    "en": "SiD FM"
+  },
+  "aliases": [
+    "СіД FM"
+  ],
+  "type": {
+    "uk": "луцька радіостанція",
+    "en": "Ukrainian radio station in Lutsk"
+  },
+  "summary": {
+    "uk": "Луцька радіостанція на частоті 102,4 FM, частина CID Media Group.",
+    "en": "Radio station in Lutsk, Ukraine, on 102.4 FM, part of CID Media Group."
+  },
+  "bio": {
+    "uk": "«СіД FM» — радіостанція в Луцьку, мовить на частоті 102,4 FM. Її заснували 2004 року. За даними холдингу CID Media Group, до якого вона входить, станція була серед перших в Україні, що віддали більшість ефіру українським виконавцям."
+  },
+  "website": "https://www.facebook.com/SiDFm/",
+  "facts": [
+    [
+      "Частота",
+      "102,4 FM"
+    ],
+    [
+      "Власник",
+      "CID Media Group"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "«Детектор медіа»: колонка керівниць видань холдингу",
+      "url": "https://detector.media/rinok/article/170737/2019-09-15-spadshchyna-ivana-korsaka-yak-rozvyvaietsya-sprava-zhyttya-znanogo-volynskogo-mediynyka/"
+    },
+    {
+      "title": "CID Media Group у Facebook, 27.12.2026",
+      "url": "https://www.facebook.com/share/1FwdQvUHNX/"
+    }
+  ],
+  "updated": "2026-12-27"
+}

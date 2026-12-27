@@ -1,0 +1,46 @@
+{
+  "slug": "tabloid-volyni",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "«Таблоїд Волині»",
+    "en": "Tabloid Volyni"
+  },
+  "sort": {
+    "uk": "Таблоїд Волині",
+    "en": "Tabloid Volyni"
+  },
+  "aliases": [
+    "Таблоїд Волині"
+  ],
+  "type": {
+    "uk": "розважальний сайт",
+    "en": "Ukrainian entertainment website covering Volyn region"
+  },
+  "summary": {
+    "uk": "Розважальне онлайн-видання про Волинь, частина CID Media Group.",
+    "en": "Entertainment website about Volyn region, Ukraine, part of CID Media Group."
+  },
+  "bio": {
+    "uk": "«Таблоїд Волині» — розважальне онлайн-видання холдингу CID Media Group. Запустили його на початку 2015 року: до нього перейшла розважальна частина контенту газети «Сім'я і дім»."
+  },
+  "website": "https://volyn.tabloyid.com/",
+  "facts": [
+    [
+      "Власник",
+      "CID Media Group"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Rayon.in.ua: 29 років CID Media Group",
+      "url": "https://rayon.in.ua/topics/860468-cid-media-group-29-rokiv-vid-volinskoi-gazeti-do-natsionalnoi-merezhi"
+    },
+    {
+      "title": "«Детектор медіа»: спадщина Івана Корсака",
+      "url": "https://detector.media/rinok/article/170737/2019-09-15-spadshchyna-ivana-korsaka-yak-rozvyvaietsya-sprava-zhyttya-znanogo-volynskogo-mediynyka/"
+    }
+  ],
+  "updated": "2026-12-27"
+}
