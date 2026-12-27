@@ -1,0 +1,137 @@
+{
+  "slug": "uriad-khoche-sprostyty-oformlennia-dokumentiv-dlia-ukraintsiv-za-kordonom",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T21:21:36.742Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Фактичних помилок немає: посада, дата, строки, довідки й число Євростату збігаються з джерелами. До випуску треба переписати перше речення: воно майже повторює допис прем’єра. Також треба підтвердити погодження саме цього фото: у наданих мені матеріалах його немає. Решта правок дрібні.",
+    "factCheck": [
+      {
+        "claim": "Уряд схвалив законопроєкт, про це 27 грудня повідомили Сергій Корецький і Мін’юст",
+        "status": "confirmed",
+        "evidence": "Допис від 27.12.2026, канал підписано «Сергій Корецький | Премʼєр-міністр»; новина Мін’юсту на Урядовому порталі від 27.12.2026, 15:15",
+        "sourceUrl": "https://t.me/Koretskyi_official/1656",
+        "fix": ""
+      },
+      {
+        "claim": "Документ розробило Міністерство юстиції; рішення за Верховною Радою",
+        "status": "confirmed",
+        "evidence": "«розроблений Міністерством юстиції України законопроєкт»; «буде подано на розгляд Верховної Ради України»",
+        "sourceUrl": "https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv",
+        "fix": ""
+      },
+      {
+        "claim": "Іноземні свідоцтва визнають, але даних немає в реєстрі, що може ускладнювати послуги",
+        "status": "confirmed",
+        "evidence": "«за дотримання встановлених законодавством вимог визнаються дійсними»; «Це може ускладнювати отримання публічних послуг»",
+        "sourceUrl": "https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv",
+        "fix": ""
+      },
+      {
+        "claim": "Легше оформити виплати на дітей, народжених за кордоном, і спадщину",
+        "status": "confirmed",
+        "evidence": "«спростить оформлення соціальних виплат на дітей, народжених за кордоном, та вирішення питань спадщини в Україні»",
+        "sourceUrl": "https://t.me/Koretskyi_official/1656",
+        "fix": ""
+      },
+      {
+        "claim": "Іноземний документ і офіційний переклад, подання в Україні або в закордонній установі, добровільно",
+        "status": "confirmed",
+        "evidence": "«за бажанням громадян України»; «разом із належно засвідченим офіційним перекладом українською мовою»",
+        "sourceUrl": "https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv",
+        "fix": "Уточнити: «засвідчений офіційний переклад» і що йдеться про громадян України"
+      },
+      {
+        "claim": "Будь-який відділ ДРАЦС незалежно від місця проживання",
+        "status": "confirmed",
+        "evidence": "«закріпити можливість звертатися до будь-якого відділу ДРАЦС незалежно від місця реєстрації чи проживання»",
+        "sourceUrl": "https://t.me/Koretskyi_official/1656",
+        "fix": ""
+      },
+      {
+        "claim": "Дві довідки для дітей від одного року",
+        "status": "confirmed",
+        "evidence": "«дітей, яким уже виповнився один рік… дві додаткові довідки – з місця проживання дитини та про її перебування під наглядом закладу охорони здоров’я»",
+        "sourceUrl": "https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv",
+        "fix": ""
+      },
+      {
+        "claim": "Зміна імені: 3 → 1 місяць, за кордоном 6 → 3",
+        "status": "confirmed",
+        "evidence": "«із трьох місяців до одного, а в закордонних дипломатичних установах України – із шести до трьох місяців»",
+        "sourceUrl": "https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv",
+        "fix": ""
+      },
+      {
+        "claim": "4,38 мільйона людей мали тимчасовий захист у ЄС наприкінці жовтня",
+        "status": "confirmed",
+        "evidence": "4,38 млн на 31.10.2026, лише країни ЄС. Дані оціночні: для Чехії взято вересневе число",
+        "sourceUrl": "https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: Borys Zaitsev / Pexels, українські паспорти",
+        "status": "confirmed",
+        "evidence": "Кінцевий файл відкрито: два сині паспорти з написом «УКРАЇНА ПАСПОРТ / UKRAINE PASSPORT». Автор і ліцензія Pexels збігаються",
+        "sourceUrl": "https://www.pexels.com/photo/passports-on-white-surface-8061994/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Народження дитини, шлюб, розлучення чи смерть близької людини, зареєстровані в іншій країні, можна буде внести до українського реєстру.",
+        "likelySource": "https://t.me/Koretskyi_official/1656 : «Українці, які зареєстрували народження дитини, шлюб, розлучення чи смерть близької людини в органах іншої держави, зможуть внести ці відомості до українського реєстру»",
+        "kind": "close_paraphrase",
+        "fix": "Українці, які одружилися, розлучилися чи стали батьками за кордоном, зможуть отримати ще й українське свідоцтво про це. Так само — ті, хто втратив там близьку людину. Уряд схвалив відповідний законопроєкт."
+      },
+      {
+        "fragment": "Тому людині може бути складніше отримати послугу, для якої установа звіряється з реєстром.",
+        "likelySource": "https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv : «Це може ускладнювати отримання публічних послуг, для надання яких державні органи використовують дані з Реєстру»",
+        "kind": "close_paraphrase",
+        "fix": "У Мін’юсті пояснюють: коли держустанова шукає запис у реєстрі й не знаходить, з послугою можуть виникнути труднощі."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "**Будь-який відділ ДРАЦС** — державної реєстрації актів цивільного стану, де оформлюють народження, шлюб чи смерть.",
+        "problem": "Розшифрування абревіатури відірване від слова «відділ», речення не читається",
+        "fix": "**Будь-який відділ ДРАЦС.** Так називають відділи державної реєстрації актів цивільного стану, де оформлюють народження, шлюб чи смерть. Місце проживання не матиме значення."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій (16.12.2026)",
+        "fragment": "/img/news/ukrainski-zakordonni-pasporty.jpg",
+        "fix": "Рецензент не має підтвердження, що редактор погодив саме це зображення. Якщо в чаті воно є, зафіксувати його; якщо ні, показати фото й дочекатися погодження до випуску."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Уряд хоче спростити оформлення документів для українців за кордоном",
+        "fix": "У перекладах назвати країну: «Ukraine’s government wants to simplify paperwork for Ukrainians abroad»"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати зміну імені до переліку подій, які можна внести до реєстру",
+        "why": "Мін’юст називає п’ять подій: народження, шлюб, розірвання шлюбу, зміну імені та смерть. У тексті зміна імені згадана лише у зв’язку зі строками"
+      },
+      {
+        "suggestion": "За бажанням додати пункт про подання заяв через Дію у передбачених законом випадках",
+        "why": "Це є в повідомленні Мін’юсту й корисно людям за кордоном"
+      },
+      {
+        "suggestion": "Не повторювати в excerpt перше речення тексту",
+        "why": "Читач двічі поспіль бачить ту саму фразу"
+      }
+    ],
+    "headlineOptions": [
+      "Українські свідоцтва на підставі іноземних: уряд схвалив законопроєкт",
+      "Уряд хоче спростити оформлення документів для українців за кордоном"
+    ],
+    "illustration": []
+  }
+}
