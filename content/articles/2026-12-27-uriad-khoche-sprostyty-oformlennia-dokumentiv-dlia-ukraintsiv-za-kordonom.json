@@ -1,0 +1,74 @@
+{
+  "slug": "uriad-khoche-sprostyty-oformlennia-dokumentiv-dlia-ukraintsiv-za-kordonom",
+  "title": "Уряд хоче спростити оформлення документів для українців за кордоном",
+  "excerpt": "Про шлюб чи народження дитини за кордоном можна буде отримати й українське свідоцтво. Законопроєкт ще має ухвалити Верховна Рада.",
+  "tags": [
+    "Новини",
+    "цифровізація"
+  ],
+  "cardStyle": "auto",
+  "cover": {
+    "url": "/img/news/ukrainski-zakordonni-pasporty.jpg",
+    "alt": "Два сині українські закордонні паспорти на білій поверхні",
+    "altEn": "Two blue Ukrainian passports on a white surface",
+    "altCrh": "Beyaz satıhta eki mavı Ukrayina çetel pasportı",
+    "sourceUrl": "https://www.pexels.com/photo/passports-on-white-surface-8061994/",
+    "licence": "Pexels License; кадровано до горизонтального формату",
+    "caption": {
+      "uk": "Ілюстративне фото: українські закордонні паспорти. Фото: Borys Zaitsev / Pexels.",
+      "en": "Illustrative photo: Ukrainian passports. Photo: Borys Zaitsev / Pexels.",
+      "crh": "İllüstrativ fotoresim: Ukrayina çetel pasportları. Fotoresim: Borys Zaitsev / Pexels."
+    }
+  },
+  "preparedAt": "2026-12-27",
+  "bodyMd": "Українці, які одружилися, розлучилися чи стали батьками за кордоном, зможуть отримати про це ще й українське свідоцтво. Уряд схвалив такий законопроєкт.\n\nПро це 27 грудня повідомили прем'єр-міністр України **Сергій Корецький** [у Telegram](https://t.me/Koretskyi_official/1656) та [Міністерство юстиції](https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv), яке розробило документ. ==Щоб зміни запрацювали, закон має ухвалити Верховна Рада.==\n\nНалежно оформлені іноземні свідоцтва Україна визнає й тепер, але до Державного реєстру актів цивільного стану ці дані не потрапляють. У Мін'юсті пояснюють: коли держустанова шукає запис у реєстрі й не знаходить, з послугою можуть виникнути труднощі. За словами пана Сергія, після змін буде легше оформити виплати на дітей, народжених за кордоном, і спадщину в Україні.\n\n### Що пропонують\n\n- **Українське свідоцтво на підставі іноземного.** Його видаватимуть про народження, шлюб, розлучення, зміну імені чи смерть. Знадобляться іноземний документ і його засвідчений офіційний переклад українською. Подати їх можна буде в Україні або в її закордонній дипломатичній установі. Це добровільно.\n- **Будь-який відділ ДРАЦС.** Так називають відділи державної реєстрації актів цивільного стану, де оформлюють народження, шлюб чи смерть. Місце проживання не матиме значення.\n- **Менше довідок для дітей від одного року.** Щоб зареєструвати народження, не вимагатимуть довідок про місце проживання дитини та про нагляд у медзакладі.\n- **Швидша зміна імені.** У ДРАЦС заяву розглядатимуть до одного місяця замість трьох, за кордоном — до трьох замість шести.\n\nЛише в країнах ЄС тимчасовий захист наприкінці жовтня мали 4,38 мільйона людей, які виїхали з України через російську агресію, [за даними Євростату](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3).\n\n---\n\n*Джерела: Сергій Корецький, Міністерство юстиції України, Євростат.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа».*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Відкрито 27.12.2026: зміст законопроєкту, довідки, строки зміни імені — https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv; виплати й спадщина — https://t.me/Koretskyi_official/1656; 4,38 мільйона — https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Законопроєкт ще не закон, тому прямо сказано: «закон має ухвалити Верховна Рада»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання на допис прем'єра й повідомлення Мін'юсту, а не на перекази медіа: https://t.me/Koretskyi_official/1656"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено ДРАЦС: «відділи державної реєстрації актів цивільного стану, де оформлюють народження, шлюб чи смерть»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Посада при першій згадці: «прем'єр-міністр України Сергій Корецький»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Після фактчеку переписано лід своїми словами: «зможуть отримати про це ще й українське свідоцтво»"
+    }
+  ],
+  "titleEn": "Ukraine's government wants to simplify paperwork for Ukrainians abroad",
+  "excerptEn": "Ukrainians who marry or have a child abroad would also be able to get a Ukrainian certificate. Parliament has yet to pass the bill.",
+  "bodyMdEn": "Ukrainians who married, divorced or became parents abroad would also be able to get a Ukrainian certificate for it. Ukraine's government has approved a bill to that effect.\n\nIt was announced on 27 December by Ukraine's prime minister, **Serhii Koretskyi**, [on Telegram](https://t.me/Koretskyi_official/1656) and by the [Ministry of Justice](https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv), which drafted the document. ==For the changes to take effect, the Verkhovna Rada, Ukraine's parliament, must pass the law.==\n\nUkraine already recognises properly issued foreign certificates, but the data do not reach its State Register of Civil Status Acts. The Ministry of Justice explains that when a state body looks for a record in the register and does not find it, a service may be harder to obtain. According to Mr Koretskyi, the changes will make it easier to arrange payments for children born abroad and to settle inheritance matters in Ukraine.\n\n### What is proposed\n\n- **A Ukrainian certificate based on a foreign one.** It would be issued for a birth, marriage, divorce, change of name or death. Applicants would need the foreign document and a certified official translation into Ukrainian. They could apply in Ukraine or at a Ukrainian diplomatic mission abroad. This is voluntary.\n- **Any civil registry office.** These offices, known in Ukraine as DRATS, register births, marriages and deaths. Place of residence would not matter.\n- **Less paperwork for children aged one and over.** Registering a birth would no longer require certificates of the child's place of residence and of supervision by a healthcare facility.\n- **Faster name changes.** Registry offices would process applications within one month instead of three; missions abroad, within three months instead of six.\n\nIn EU countries alone, 4.38 million people who fled Ukraine because of Russia's aggression had temporary protection at the end of October, [according to Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3).\n\n---\n\n*Sources: Serhii Koretskyi, Ministry of Justice of Ukraine, Eurostat.*\n\n*This text was generated automatically to a brief from the NGO ProMedia.*",
+  "titleCrh": "Ukrayina ükümeti çetelde yaşağan ukrayinalılar içün vesiqa resmiyleştirilüvini qolaylaştırmaq istey",
+  "excerptCrh": "Çetelde evlengen ya da bala saibi olğan ukrayinalılar Ukrayina şeadetnamesini de alıp olacaqlar. Qanun leyhasını daa Yuqarı Rada qabul etmek kerek.",
+  "bodyMdCrh": "Çetelde evlengen, boşanğan ya da ana-baba olğan ukrayinalılar bu aqta Ukrayina şeadetnamesini de alıp olacaqlar. Ükümet böyle qanun leyhasını tasdıqladı.\n\nBu aqta dekabrniñ 27-nde Ukrayina baş naziri **Serhii Koretskyi** [Telegramda](https://t.me/Koretskyi_official/1656) ve vesiqanı azırlağan [Adliye nazirligi](https://www.kmu.gov.ua/news/ukraintsi-zmozhut-otrymuvaty-svidotstva-pro-derzhavnu-reiestratsiiu-aktiv-tsyvilnoho-stanu-ukrainskoho-zrazka-na-pidstavi-inozemnykh-dokumentiv) haber etti. ==Deñişmeler küçke kirmesi içün qanunnı Yuqarı Rada qabul etmek kerek.==\n\nUkrayina kerekli şekilde resmiyleştirilgen ecnebiy şeadetnamelerni şimdi de tanıy, amma bu malümat Vatandaşlıq alı aktlarınıñ devlet reyestrine kirmey. Adliye nazirliginiñ añlatqanına köre, devlet müessisesi reyestrde qayd qıdırıp tapmasa, hızmet almaqta qıyınlıqlar çıqa bile. Serhii Koretskyi aytqanına köre, deñişmelerden soñ çetelde doğğan balalar içün tölevlerni ve Ukrayinadaki mirasnı resmiyleştirmek daa qolay olacaq.\n\n### Ne teklif etile\n\n- **Ecnebiy şeadetname esasında Ukrayina şeadetnamesi.** O, doğuv, evlenüv, boşanuv, ad deñiştirüv ya da ölüm aqqında berilecek. Ecnebiy vesiqa ve onıñ ukrain tiline tasdıqlanğan resmiy tercimesi kerek olacaq. Olarnı Ukrayinada ya da onıñ çeteldeki diplomatik müessisesinde berip olacaqlar. Bu, istekke köre yapıla.\n- **Er angi DRATS bölügi.** Vatandaşlıq alı aktlarını devlet qayd etüv bölükleri böyle adlana, anda doğuv, evlenüv ve ölüm resmiyleştirile. Yaşağan yeri emiyetli olmaycaq.\n- **Bir yaşından büyük balalar içün daa az malümatname.** Doğuvnı qayd etmek içün balanıñ yaşağan yeri ve tibbiy müessisede nezaret aqqında malümatnameler talap etilmeycek.\n- **Adnı daa tez deñiştirüv.** DRATSta arizanı üç ay yerine bir ayğace, çetelde altı ay yerine üç ayğace baqacaqlar.\n\nTek AB memleketlerinde oktâbr soñunda Rusiye tecavuzı sebebinden Ukrayinadan ketken 4,38 million insan muvaqqat qorçalav altında edi, dep [bildire Eurostat](https://ec.europa.eu/eurostat/web/products-eurostat-news/w/ddn-20261222-3).\n\n---\n\n*Menbalar: Serhii Koretskyi, Ukrayina Adliye nazirligi, Eurostat.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı.*",
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "urgent": true,
+  "publishAt": "2026-12-27T23:29:00+02:00",
+  "revision": "2026-12-27-v1",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-27T23:29:00+02:00",
+    "quote": "Публікуй зараз. Погоджую.",
+    "urgentQuote": "Публікуй зараз. Погоджую.",
+    "session": "https://claude.ai/code/session_01Xiv7EdbA1uybZ1AJmL8UY9",
+    "text": "«Ок публікуй зараз» (23:19) на текст і обкладинку; «Публікуй зараз. Погоджую.» (23:29) на правки після фактчеку",
+    "cover": "ukrainski-zakordonni-pasporty.jpg, показано файлом у чаті 27.12.2026"
+  }
+}
