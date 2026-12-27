@@ -1,0 +1,153 @@
+{
+  "slug": "probizhky-okhorontsia-vydaiut-pryvatni-poizdky-putina",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T19:26:26.353Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок не знайдено: дати, відстань, імена авторів, Курили, ціна апарата, заперечення Кремля й відсутність відповіді збігаються зі статтею Le Monde. Потрібні дрібні правки: уточнити виділене речення (перша пробіжка була в п'ятницю, не на вихідних), не подавати Курили як приватну поїздку, пояснити, як Strava працює в охоронця після призупинення, назвати Лукашенка з посадою. Обкладинку переглянуто: вона відповідає підпису; чи погодив її редактор, з наданих матеріалів не видно. Сторінки Le Monde перевірено за знімками екрана, решту посилань – через WebFetch.",
+    "factCheck": [
+      {
+        "claim": "Приватні поїздки Путіна можна відстежити за пробіжками охоронця у Strava",
+        "status": "confirmed",
+        "evidence": "Заголовок Le Monde: «les déplacements privés de Vladimir Poutine localisables grâce aux données sportives de ses gardes du corps»; далі в статті: «ce sont les activités de l'un de ses gardes du corps qui s'avèrent révélatrices».",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": ""
+      },
+      {
+        "claim": "Автори Себастьєн Бурдон і Антуан Ширер, публікація 27 грудня; ім'я Ігор змінене; охоронець працює у ФСО",
+        "status": "confirmed",
+        "evidence": "«Par Sébastien Bourdon et Antoine Schirer»; «Igor (le prénom a été modifié)»; «Service fédéral de protection (FSO) qui l'emploie».",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": ""
+      },
+      {
+        "claim": "Двічі в серпні 2025 року Ігор бігав біля вілл, і щоразу на вихідних у графіку Путіна не було жодної очної зустрічі",
+        "status": "confirmed",
+        "evidence": "2–3 серпня графік «vide de tout rendez-vous en présentiel», наступні вихідні «de nouveau vide». Але перша пробіжка була в п'ятницю, 1 серпня, тобто перед вихідними; Le Monde пише «aux alentours de deux week-ends».",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": "Було: «Двічі в серпні 2025 року Ігор бігав біля розкішних вілл на Ладозькому озері, і щоразу на вихідних у графіку Путіна не було жодної очної зустрічі.» Стало: «Двічі в серпні 2025 року, напередодні вихідних і на самих вихідних, Ігор бігав біля розкішних вілл на Ладозькому озері. Очних зустрічей у графіку Путіна на ті вихідні не було.»"
+      },
+      {
+        "claim": "Перша пробіжка – майже три кілометри лісом у п'ятницю, 1 серпня; друга – у суботу, 9 серпня",
+        "status": "confirmed",
+        "evidence": "Картка Strava: 1 серпня 2025, 2,85 км; у тексті «3 kilomètres dans les forêts»; «Le samedi 9 août… au milieu des datchas».",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": ""
+      },
+      {
+        "claim": "1 серпня Путін був на Валаамі з Олександром Лукашенком",
+        "status": "confirmed",
+        "evidence": "Повідомлення від 1 серпня 2025 року, Валаам: обидва відвідали Смоленський скит монастиря. Те саме в Le Monde («l'île toute proche de Valaam»).",
+        "sourceUrl": "https://www.globalsecurity.org/wmd/library/news/russia/2025/08/russia-250801-kremlin01.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Путін був на Курилах 13 серпня 2026 року, Ігор тренувався там уже напередодні",
+        "status": "confirmed",
+        "evidence": "«Le 13 août 2026… sur une île revendiquée par le Japon, dans l'archipel des Kouriles. Sur Strava, Igor est actif sur place, dès la veille».",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": ""
+      },
+      {
+        "claim": "Центр «Досьє», який фінансує Михайло Ходорковський, стверджував, що вілли належать Путіну; Кремль заперечував і не відповів на запит",
+        "status": "confirmed",
+        "evidence": "«appartiendraient au président russe, d'après l'organisation Dossier Center, financée par l'ex-oligarque Mikhaïl Khodorkovski»; «le Kremlin a toujours rejetée avec vigueur»; «n'a pas donné suite à nos sollicitations».",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": ""
+      },
+      {
+        "claim": "Напівпідводний апарат у формі акули коштує близько 100 тисяч доларів",
+        "status": "confirmed",
+        "evidence": "Seabreacher X американської компанії, «pour une centaine de milliers de dollars»; сфотографував користувач Strava.",
+        "sourceUrl": "https://www.lemonde.fr/international/article/2026/12/27/stravaleaks-les-deplacements-prives-de-vladimir-poutine-localisables-grace-aux-donnees-sportives-de-ses-gardes-du-corps_6825869_3210.html",
+        "fix": ""
+      },
+      {
+        "claim": "Strava 2022 року призупинила роботу в Росії та Білорусі через війну",
+        "status": "confirmed",
+        "evidence": "Keddr наводить лист керівника Strava Майкла Горвата: «a temporary suspension of our services in Russia and Belarus». У прочитаному вмісті сторінки року немає, але повідомлення про блокування в API датоване 30 березня 2022 року. Довідка Strava від 16 вересня 2026 року каже, що доступ у Росії та Білорусі може бути обмежений частково або повністю.",
+        "sourceUrl": "https://keddr.com/?p=322360",
+        "fix": "Додати, що обмеження можуть бути частковими (див. presentation)."
+      },
+      {
+        "claim": "StravaLeaks почалася восени 2024 року; тоді знайшли шістьох охоронців Путіна, а також охоронців президентів Франції та США",
+        "status": "confirmed",
+        "evidence": "Le Monde: «A l'automne 2024». Радіо Свобода, 29 жовтня 2024 року: шість співробітників ФСО, 12 охоронців Макрона, 26 агентів Секретної служби США.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/33178712.html",
+        "fix": ""
+      },
+      {
+        "claim": "Журналісти створювали вигадану пробіжку й дивилися, хто ще там бігає",
+        "status": "confirmed",
+        "evidence": "GIJN: «if you log a fake run in a specific place, Strava will reveal who also runs there»; місця обирали там, де мало хто бігає, крім потрібних людей.",
+        "sourceUrl": "https://gijn.org/stories/investigations-using-strava-fitness-app/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Так само застосунок видав поїздку на Курильські острови",
+        "problem": "«Так само» продовжує розповідь про приватні поїздки, хоча це був публічний візит. Для читача новина тут у тому, що охоронець з'явився на місці за день до Путіна.",
+        "fix": "«Публічні візити Strava теж може видати наперед. На Курильських островах Путін був 13 серпня 2026 року, а Ігор тренувався там уже напередодні. На острів, який відвідав Путін, претендує Японія.»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей при першій згадці називаємо жирним і з посадою",
+        "fragment": "разом з Олександром Лукашенком",
+        "fix": "«разом із правителем Білорусі **Олександром Лукашенком**»; також виділити жирним **Михайла Ходорковського**."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Тоді газета [знайшла](https://www.radiosvoboda.org/a/33178712.html)",
+        "fix": "Радіо Свобода переказує розслідування самої Le Monde. Поставити посилання на публікацію Le Monde за жовтень 2024 року (вона підлінкована у статті на словах «Vladimir Poutine»)."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[призупинила роботу](https://keddr.com/?p=322360)",
+        "fix": "Keddr переказує лист Strava користувачам. Назвати першоджерело в реченні: «повідомив керівник Strava Майкл Горват у листі користувачам»; за змоги дати посилання на саму компанію."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[приїздив](https://www.globalsecurity.org/wmd/library/news/russia/2025/08/russia-250801-kremlin01.htm)",
+        "fix": "GlobalSecurity передруковує повідомлення Кремля. Візит описує сама Le Monde, тож посилання можна прибрати."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Після слів про додаткові ознаки зв'язку додати: «Прямих доказів, що Путін був на віллах у ті дні, у статті немає».",
+        "why": "Le Monde пише про «indices» і ставить питання «Coïncidence ou dernier moment de répit?». Без цього читач вирішить, що перебування Путіна доведено."
+      },
+      {
+        "suggestion": "До речення про призупинення Strava додати: «За довідкою компанії, доступ там може бути обмежений частково або повністю».",
+        "why": "Інакше незрозуміло, як охоронець користувався застосунком у 2025 і 2026 роках. Джерело: https://support.strava.com/ru/articles/15401978-доступно-ли-приложение-strava-в-моей-стране"
+      },
+      {
+        "suggestion": "При першій згадці уточнити: «на Ладозькому озері, на північ від Санкт-Петербурга».",
+        "why": "Іноземний читач може не знати, де це; уточнення є у Le Monde."
+      },
+      {
+        "suggestion": "Пояснити апарат: «Le Monde називає Путіна його можливим власником».",
+        "why": "Зараз деталь про ціну не пов'язана з темою."
+      }
+    ],
+    "headlineOptions": [
+      "Пробіжки охоронця видають приватні поїздки Путіна. Le Monde",
+      "Le Monde відстежила поїздки Путіна за пробіжками його охоронця у Strava",
+      "Охоронець Путіна бігає зі Strava і видає, куди їздить президент Росії"
+    ],
+    "illustration": [
+      {
+        "type": "map",
+        "what": "Карта пробіжки Ігоря 1 серпня 2025 року (2,85 км) біля вілл",
+        "whereInText": "Після абзацу про дві пробіжки на Ладозі",
+        "sourceHint": "Графіка Le Monde з цієї статті; потрібні згода редакції Le Monde і погодження редактора"
+      }
+    ]
+  }
+}
