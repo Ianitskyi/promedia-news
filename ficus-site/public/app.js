@@ -17,6 +17,9 @@ const T = EN ? {
   set: 'Settings', work: 'Work, min', brk: 'Break, min', long: 'Long break, min', longP: 'The long break comes after every fourth full session of the day.', sound: 'Sound', awake: 'Keep the screen on while the timer runs', projs: 'Projects', show: 'Show', hide: 'Hide',
   link: 'Personal link', linkP: 'Open it on another device to see the same entries there. Anyone with this link can read and change them, so don’t share it.', copy: 'Copy link', copied: 'Link copied.', noLink: 'The link appears after your first entry or saved setting.', wipe: 'Delete all my data', wipeQ: 'Delete all entries, projects and settings? This can’t be undone.', wipeY: 'Yes, delete everything', wiped: 'All data deleted.', wipeNo: 'Couldn’t delete: no connection. Try again later.',
   joinH: 'Open data from the link?', joinP: 'This browser already has its own entries. The link will show other ones. Your current entries stay available at your old personal link, so copy it first.', joinY: 'Open from the link', joinOld: 'Copy my old link', keepMine: 'Keep mine', gone: 'There is no data at this link. It may have been deleted.', moved: 'The ficus is now a focus timer. Yours has kept its size.',
+  introH: 'How the ficus works', introGo: 'Got it', how: 'How it works',
+  intro: [['Work and rest', '25 minutes of work, 5 minutes of break. The ficus grows with every full session.'], ['Entries are tied to a link', 'No sign-up. After your first entry you’ll get a personal link: it opens your entries on any device.'], ['Works offline', 'Entries stay in your browser and sync when you’re back online.'], ['Make it yours', 'Settings let you change session length, projects and sound, and keep the screen on: a locked phone may not play the signal. Forgot the timer? Add time manually.'], ['Protect your sources', 'Entries are stored on a server, so don’t write down sources’ names or secrets.']],
+  keepH: 'Save your personal link', keepP: 'Your entries are tied to it. If you clear your browser or change phones, you can’t get them back without the link, and we can’t restore it.', keepW: 'Anyone with the link can read and change your entries, so don’t send it to others.', send: 'Send to myself', later: 'Later', linkT: 'My ficus: personal link',
 } : {
   names: ['Живець', 'Молодий фікус', 'Дорослий фікус', 'Розкішний фікус'], title: 'Редакційний фікус: таймер для роботи',
   sess: (n) => pl(n, 'сесія', 'сесії', 'сесій'), h: ' год', m: ' хв',
@@ -30,6 +33,9 @@ const T = EN ? {
   set: 'Налаштування', work: 'Робота, хв', brk: 'Перерва, хв', long: 'Довга перерва, хв', longP: 'Довга перерва настає після кожної четвертої повної сесії за день.', sound: 'Звук', awake: 'Не вимикати екран, поки йде таймер', projs: 'Проєкти', show: 'Показати', hide: 'Сховати',
   link: 'Особисте посилання', linkP: 'Відкрийте його на іншому пристрої, щоб бачити ті самі записи. Хто має це посилання, може читати й змінювати їх, тож не діліться ним.', copy: 'Скопіювати посилання', copied: 'Посилання скопійовано.', noLink: 'Посилання з’явиться після першого запису чи збережених налаштувань.', wipe: 'Видалити всі мої дані', wipeQ: 'Видалити всі записи, проєкти й налаштування? Повернути їх буде неможливо.', wipeY: 'Так, видалити все', wiped: 'Усі дані видалено.', wipeNo: 'Не вдалося видалити: немає зв’язку. Спробуйте пізніше.',
   joinH: 'Відкрити дані з посилання?', joinP: 'У цьому браузері вже є ваші записи. За посиланням відкриються інші. Теперішні записи лишаться доступні за старим особистим посиланням, тож спершу скопіюйте його.', joinY: 'Відкрити з посилання', joinOld: 'Скопіювати моє старе посилання', keepMine: 'Лишити мої', gone: 'За цим посиланням даних немає. Можливо, їх видалили.', moved: 'Фікус став таймером для роботи. Ваш зберіг свій розмір.',
+  introH: 'Як працює фікус', introGo: 'Зрозуміло', how: 'Як це працює',
+  intro: [['Працюйте й відпочивайте', '25 хвилин роботи, 5 хвилин перерви. Фікус росте від кожної повної сесії.'], ['Записи прив’язані до посилання', 'Реєстрації немає. Після першого запису ви отримаєте особисте посилання: за ним записи відкриються на будь-якому пристрої.'], ['Працює без зв’язку', 'Записи лишаються в браузері й синхронізуються, коли з’явиться інтернет.'], ['Налаштуйте під себе', 'Можна змінити тривалість, проєкти й звук, а також не вимикати екран: на заблокованому телефоні сигналу може не бути. Забули про таймер? Додайте час вручну.'], ['Бережіть джерела', 'Записи зберігаються на сервері, тож не пишіть імен джерел і секретів.']],
+  keepH: 'Збережіть особисте посилання', keepP: 'До нього прив’язані ваші записи. Якщо очистите браузер чи зміните телефон, без посилання їх не повернути, і ми теж не зможемо його відновити.', keepW: 'Хто має посилання, може читати й змінювати записи, тож не надсилайте його іншим.', send: 'Надіслати собі', later: 'Пізніше', linkT: 'Мій фікус: особисте посилання',
 };
 const $ = (i) => document.getElementById(i);
 const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
@@ -71,7 +77,7 @@ async function sync() {
       const mine = id, r = await api('/' + id + '?rev=' + rev);
       if (mine === id && r.docs) { for (const k in pend) if (pend[k]) r.docs[k] = pend[k]; else delete r.docs[k]; D = r.docs; rev = r.rev; bonus = r.bonus; ls.set('bonus', bonus); keep(); draw(); }
     }
-    warned = false;
+    warned = false; offerLink();
   } catch (e) {
     failed = true;
     if (e.status === 404 && id) { // дані стерто на іншому пристрої
@@ -84,7 +90,7 @@ const saveState = (ch) => { put('state', Object.assign({}, st(), ch)); draw(); }
 const entries = () => Object.entries(D).filter(([k]) => k[0] === 'e').map(([k, e]) => ({ id: k, ...e }));
 const pname = (p) => (st().projects.find((x) => x.id === p) || { name: T.none }).name;
 const myLink = () => location.origin + (EN ? '/en/' : '/') + '#k=' + id;
-async function copyLink() { const u = myLink(); try { await navigator.clipboard.writeText(u); say(T.copied); } catch (e) { say(u); } }
+async function copyLink() { const u = myLink(); ls.set('linked', '1'); try { await navigator.clipboard.writeText(u); say(T.copied); } catch (e) { say(u); } }
 
 // ——— Звук і вода ———
 let AC = null;
@@ -209,7 +215,19 @@ async function wake() {
 let shown = null;
 const card = $('card'), hide = () => { shown = null; $('modal').classList.remove('on'); };
 function show(kind, html, submit, arg) { shown = { kind, arg }; card.innerHTML = html + `<button type="button" id="cx">${T.close}</button>`; $('modal').classList.add('on'); $('cx').onclick = hide; card.onsubmit = (e) => { e.preventDefault(); submit(); }; card.querySelector('input,select,button').focus({ preventScroll: true }); }
+// Посилання пропонуємо зберегти один раз, після першого запису: раніше втрачати ще нічого.
+function offerLink() { if (id && !shown && !ls.get('linked') && entries().some((e) => !(e.id in pend))) form.keep(); }
 const form = {
+  intro() {
+    show('intro', `<h2 id="ct">${T.introH}</h2><ul>${T.intro.map(([h, t]) => `<li><b>${h}</b>${t}</li>`).join('')}</ul><button class="go">${T.introGo}</button>`, hide);
+    $('cx').remove(); card.querySelector('.go').focus({ preventScroll: true });
+  },
+  keep() {
+    ls.set('linked', '1');
+    show('keep', `<h2 id="ct">${T.keepH}</h2><p>${T.keepP}</p><p>${T.keepW}</p><button class="go">${T.copy}</button>${navigator.share ? `<button type="button" id="f-send">${T.send}</button>` : ''}`, () => { hide(); copyLink(); });
+    $('cx').textContent = T.later;
+    if ($('f-send')) $('f-send').onclick = () => navigator.share({ title: T.linkT, url: myLink() }).then(hide, () => {});
+  },
   project() {
     show('project', `<h2 id="ct">${T.newP}</h2><label>${T.name}<input id="f-name" maxlength="60" required></label><button class="go">${T.add}</button>`, () => {
       const name = $('f-name').value.trim(); if (!name) return; const id = 'p' + Date.now();
@@ -235,7 +253,7 @@ const form = {
     show('settings', `<h2 id="ct">${T.set}</h2><div class="two">${num('f-work', T.work, s.work)}${num('f-brk', T.brk, s.brk)}${num('f-long', T.long, s.long)}</div><p>${T.longP}</p>
 ${ck('f-sound', T.sound, s.sound)}${navigator.wakeLock ? ck('f-awake', T.awake, s.awake) : ''}
 <h3>${T.projs}</h3>${s.projects.map((p) => `<div class="pr"><input id="n-${esc(p.id)}" aria-label="${T.name}" maxlength="60" value="${esc(p.name)}"><button type="button" data-off="${esc(p.id)}" aria-pressed="${!!p.off}">${p.off ? T.show : T.hide}</button></div>`).join('')}
-<button class="go">${T.save}</button>${TEST ? '' : `<h3>${T.link}</h3><p>${id ? T.linkP : T.noLink}</p>${id ? `<button type="button" id="f-link">${T.copy}</button><button type="button" id="f-wipe" class="red">${T.wipe}</button>` : ''}`}`, () => {
+<button class="go">${T.save}</button><button type="button" id="f-how">${T.how}</button>${TEST ? '' : `<h3>${T.link}</h3><p>${id ? T.linkP : T.noLink}</p>${id ? `<button type="button" id="f-link">${T.copy}</button><button type="button" id="f-wipe" class="red">${T.wipe}</button>` : ''}`}`, () => {
       const v = (i) => Math.min(180, Math.max(1, Math.round(Number($(i).value)) || 1));
       const projects = st().projects.map((p) => ({ ...p, name: ($('n-' + p.id)?.value.trim()) || p.name, off: card.querySelector(`[data-off="${CSS.escape(p.id)}"]`)?.getAttribute('aria-pressed') === 'true' }));
       if (projects.every((p) => p.off)) projects[0].off = false;
@@ -243,12 +261,13 @@ ${ck('f-sound', T.sound, s.sound)}${navigator.wakeLock ? ck('f-awake', T.awake, 
       saveState({ work: v('f-work'), brk: v('f-brk'), long: v('f-long'), sound: $('f-sound').checked, awake: !!$('f-awake')?.checked, projects, pid }); hide();
     });
     card.querySelectorAll('[data-off]').forEach((b) => { b.onclick = () => { const o = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', o); b.textContent = o ? T.show : T.hide; }; });
+    $('f-how').onclick = form.intro;
     if ($('f-link')) { $('f-link').onclick = () => { hide(); copyLink(); }; $('f-wipe').onclick = form.wipe; }
   },
   wipe() {
     show('wipe', `<h2 id="ct">${T.wipe}</h2><p>${T.wipeQ}</p><button class="red">${T.wipeY}</button>`, async () => {
       try { await api('/' + id, 'DELETE'); } catch (e) { hide(); return say(T.wipeNo); }
-      id = null; rev = 0; bonus = 0; D = {}; pend = {}; ls.set('id', null); ls.set('bonus', null); keep(); hide(); draw(); say(T.wiped);
+      id = null; rev = 0; bonus = 0; D = {}; pend = {}; ls.set('id', null); ls.set('bonus', null); ls.set('linked', null); keep(); hide(); draw(); say(T.wiped);
     });
     $('cx').focus();
   },
@@ -264,12 +283,14 @@ addEventListener('resize', draw);
 
 // ——— Старт ———
 async function adopt(key) {
+  ls.set('linked', '1');
   try { const r = await api('/' + key); id = key; pend = {}; D = r.docs; rev = r.rev; bonus = r.bonus; ls.set('id', id); ls.set('bonus', bonus); keep(); draw(); } catch (e) { say(e.status === 404 ? T.gone : T.offline); }
 }
 async function boot() {
   load(); st(); ready = true; draw();
-  if (TEST) return;
   const key = window.FICUS_KEY;
+  if (!ls.get('seen')) { ls.set('seen', '1'); if (!key) form.intro(); }
+  if (TEST) return;
   if (key && key !== id) { if (id || Object.keys(pend).length) form.join(key); else await adopt(key); }
   let old = null; try { old = localStorage.getItem('ficus-id'); } catch (e) {}
   if (old && !id) { // фікус зі старої гри: переносимо розмір, а адресу беремо нову, бо стару могли надсилати друзям
@@ -283,6 +304,7 @@ const wakeUp = () => { tick(); wake(); if (document.visibilityState === 'visible
 document.addEventListener('visibilitychange', wakeUp); addEventListener('online', wakeUp);
 addEventListener('storage', (e) => { if (e.key === K + 'd' || e.key === K + 'id') { load(); draw(); } }); // інша вкладка
 boot(); setInterval(tick, 250);
+if (navigator.serviceWorker) navigator.serviceWorker.register('/sw.js').catch(() => {});
 setInterval(() => { if (document.visibilityState === 'visible') sync(); }, 45000);
 let dk = dkey(Date.now()); setInterval(() => { const k = dkey(Date.now()); if (k !== dk) { dk = k; draw(); } }, 30000);
 }
