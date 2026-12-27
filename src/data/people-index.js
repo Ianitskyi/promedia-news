@@ -1099,6 +1099,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "antoine-schirer",
+    "tag": "Антуан Ширер",
+    "aliases": [
+      "Antoine Schirer"
+    ],
+    "name": {
+      "uk": "Антуан Ширер",
+      "en": "Antoine Schirer"
+    },
+    "role": {
+      "uk": "журналіст і дизайнер візуальних розслідувань, співавтор серії StravaLeaks у Le Monde",
+      "en": "journalist and visual investigations designer, co-author of Le Monde's StravaLeaks series"
+    },
+    "summary": {
+      "uk": "Поєднує розслідування за відкритими джерелами з моушн-дизайном; співавтор серії StravaLeaks.",
+      "en": "Combines open-source investigation with motion design; co-author of the StravaLeaks series."
+    }
+  },
+  {
     "slug": "agnes-callamard",
     "tag": "Аньєс Калламар",
     "aliases": [
@@ -11864,6 +11883,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Український історик і публіцист, автор текстів про Степана Бандеру та ОУН для Texty.org.ua і «Дзеркала тижня».",
       "en": "Ukrainian historian and writer who has written about Stepan Bandera and the OUN for Texty.org.ua and Dzerkalo Tyzhnia."
+    }
+  },
+  {
+    "slug": "sebastien-bourdon",
+    "tag": "Себастьєн Бурдон",
+    "aliases": [
+      "Sébastien Bourdon"
+    ],
+    "name": {
+      "uk": "Себастьєн Бурдон",
+      "en": "Sébastien Bourdon"
+    },
+    "role": {
+      "uk": "французький журналіст-розслідувач, співавтор серії StravaLeaks у Le Monde",
+      "en": "French investigative journalist, co-author of Le Monde's StravaLeaks series"
+    },
+    "summary": {
+      "uk": "Працює з відкритими джерелами, досліджує радикальні рухи; співавтор серії StravaLeaks.",
+      "en": "Works with open sources and covers radical movements; co-author of the StravaLeaks series."
     }
   },
   {
