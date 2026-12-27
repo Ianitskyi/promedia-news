@@ -93,3 +93,6 @@ header .r{display:flex;gap:8px;flex:none}
 a:focus-visible{outline:3px solid #F6C48F;outline-offset:2px}
 @media(min-width:860px){.by{margin-top:12px}}
 #phase{text-shadow:0 1px 6px #24180F,0 0 2px #24180F}
+#card ul{list-style:none;margin:0 0 6px;padding:0}
+#card li{padding:10px 0;border-top:1px solid #E3D5C2;font-size:15px;line-height:1.4}#card li:first-child{border:0;padding-top:0}
+#card li b{display:block;font-size:16px}
