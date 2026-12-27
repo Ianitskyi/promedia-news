@@ -1,0 +1,189 @@
+{
+  "slug": "shcho-my-znaiemo-pro-zhurnalistiv-kuby",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "c27ba836c1d3723f17b4d05cc8ccb6ce1f63633a",
+  "reviewedAt": "2026-12-27T21:41:48.070Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "AFP review of flight data found at least 22 tanker planes moved to Florida over the last day; some landed at MacDill and Cecil Airport, and Southern Command declined to explain the deployment.",
+        "claim": "За добу до Флориди перелетіли щонайменше 22 американські літаки-заправники.",
+        "sourceUrl": "https://www.afp.com/en/wave-us-military-aircraft-positioning-near-cuba-afp-analysis",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "The AFP text says Donald Trump told NBC he would decide in the next couple of weeks whether military operations were necessary.",
+        "claim": "Президент США Дональд Трамп каже, що протягом найближчих тижнів вирішить, чи потрібна військова операція.",
+        "sourceUrl": "https://www.afp.com/en/wave-us-military-aircraft-positioning-near-cuba-afp-analysis",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "Freedom House’s 2026 Cuba data show a score of 9/100 and political rights at 0/40. ([freedomhouse.org](https://freedomhouse.org/country/cuba/freedom-world/2026?utm_source=openai))",
+        "claim": "Freedom House дала Кубі 9 балів зі 100. За політичні права країна отримала нуль із сорока.",
+        "sourceUrl": "https://freedomhouse.org/country/scores?order=Political+Rights&sort=desc",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "The RSF and HRW material used in the draft says Cuba’s main media are state-controlled, while independent reporting is heavily restricted and punishable under law.",
+        "claim": "Свободи слова на Кубі майже немає, а основні медіа контролює держава.",
+        "sourceUrl": "https://www.hrw.org/news/2026/12/04/cuba-new-crackdown-on-journalists",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "The El Universal piece says Che Guevara worked as a sports photographer at the 1955 Pan American Games; the USP biography says he met Fidel Castro only in July 1955 and later became a commander.",
+        "claim": "У березні 1955 року молодий аргентинський лікар працював на Панамериканських іграх у Мехіко, а з Фіделем Кастро тоді ще не був знайомий.",
+        "sourceUrl": "https://www.eluniversal.com.co/deportes/2015/07/12/los-panamericanos-del-che-guevara/",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "Prensa Latina’s own anniversary text says Che Guevara and Jorge Ricardo Masetti founded the agency and its first information was transmitted on 16 June 1959.",
+        "claim": "Після перемоги разом з аргентинським журналістом Хорхе Рікардо Масетті започаткував агентство Prensa Latina. Першу новину воно передало 16 червня 1959 року.",
+        "sourceUrl": "https://www.prensa-latina.cu/?p=1585113",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "Smithsonian’s piece says Revolución editors declined the Che portrait from Korda’s March 1960 shoot and used other photos instead.",
+        "claim": "Редакція взяла кадри з Фіделем Кастро та Жан-Полем Сартром і Симоною де Бовуар, а портрет Че відхилила.",
+        "sourceUrl": "https://www.smithsonianmag.com/travel/iconic-photography-che-guevara-alberto-korda-cultural-travel-180960615/",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "Gabriel García Márquez recalls that Masetti found an encoded cable from Guatemala; Rodolfo Walsh decoded it, and it turned out to be a CIA report about preparations for the Bay of Pigs landing.",
+        "claim": "Наприкінці 1960 року Масетті помітив серед телеграм із Гватемали довге зашифроване повідомлення, а Родольфо Волш розшифрував його як звіт співробітника ЦРУ про підготовку висадки на Кубі.",
+        "sourceUrl": "https://cubarte.cult.cu/en/about-cuban-literature/memories-journalist",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "Freedom House’s 2012 Cuba report says experts estimated that about 5 percent of Cubans periodically had access to the worldwide web, often through the black market. ([freedomhouse.org](https://freedomhouse.org/sites/default/files/Cuba%202012.pdf?utm_source=openai#page=2))",
+        "claim": "Прямий доступ до інтернету мали близько 5% кубинців.",
+        "sourceUrl": "https://freedomhouse.org/sites/default/files/Cuba%202012.pdf#page=2",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "The Swissinfo/EFE summary says elTOQUE is based in Miami, the government accused it of currency trafficking and tax fraud, and editor José Jasán Nieves denied the accusations while saying about half the budget comes from US cooperation. ([eltoque.com](https://eltoque.com/en/cuban-mercenaries-in-russias-war-in-ukraine?utm_source=openai))",
+        "claim": "elTOQUE — незалежний кубинський сайт, який працює з Маямі; уряд назвав курс фарсом, а редактор Хосе Хасан Ньєвес усе заперечив, але визнав, що близько половини бюджету надходить від американської допомоги.",
+        "sourceUrl": "https://www.swissinfo.ch/spa/cuba-ataca-al-medio-que-publica-el-tipo-de-cambio-informal-y-el-sitio-niega-la-acusaci%C3%B3n/90331218",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "The draft names Ernesto Eymil and Lorain Morales Pino, but the provided source text for the elTOQUE article was not available in full, so the byline and exact publication details cannot be checked from the supplied materials.",
+        "claim": "У вересні 2023 року журналісти elTOQUE Ернесто Ейміль і Лорейн Моралес Піно показали, як кубинців вербують до російської армії на війну проти України.",
+        "sourceUrl": "https://eltoque.com/en/cuban-mercenaries-in-russias-war-in-ukraine",
+        "status": "unverifiable",
+        "fix": "Перевірити перші рядки матеріалу elTOQUE: імена авторів, дату публікації й те, чи саме вони написали цей текст. Якщо не підтвердите — прибрати імена або переписати без них."
+      },
+      {
+        "evidence": "HRW’s December 2026 report says Yoani Sánchez was detained for nine hours and threatened with prosecution; Camila Acosta’s phone was returned damaged and she was later barred from leaving her home; Henry Constantín has been imprisoned since September 16.",
+        "claim": "У листопаді пані Йоані затримали на дев'ять годин, Камілі Акості повернули зіпсований телефон і не випустили з дому, а Енрі Константін сидить у в'язниці з 16 вересня.",
+        "sourceUrl": "https://www.hrw.org/news/2026/12/04/cuba-new-crackdown-on-journalists",
+        "status": "confirmed",
+        "fix": "Без правки."
+      },
+      {
+        "evidence": "The draft’s sentence about Korda’s 2000 Smirnoff lawsuit and the settlement amount is not supported by the source text available in this packet.",
+        "claim": "До суду він пішов лише 2000 року, коли знімок узяли для реклами горілки Smirnoff. Сторони домовилися приблизно про 50 тисяч доларів, і Корда віддав їх кубинському міністерству охорони здоров'я.",
+        "sourceUrl": "https://journals.unam.mx/index.php/archipielago/article/download/55135/48929/157740",
+        "status": "unverifiable",
+        "fix": "Звірити цю деталь у першоджерелі або прибрати її з тексту. Якщо джерело недоступне, не залишайте точну суму й сюжет про розрахунок."
+      },
+      {
+        "evidence": "The provided sources do not directly confirm the exact succession dates or the wording about Díaz-Canel as a Castro heir/protégé, and the sentence is grammatically ambiguous because the pronoun can refer to Raúl instead of Miguel Díaz-Canel.",
+        "claim": "Він не з родини Кастро, але продовжує їхню справу: це вихованець Рауля. Він же очолює Комуністичну партію.",
+        "sourceUrl": "https://cri.fiu.edu/research/cuba-profile/",
+        "status": "unverifiable",
+        "fix": "Переписати без двозначного «він» і підтвердити роль Мігеля Діаса-Канеля окремим джерелом. Наприклад: «Мігель Діас-Канель не з родини Кастро, але його вважають політичним ставлеником Рауля Кастро. Саме Діас-Канель очолює Комуністичну партію». Якщо не маєте джерела — прибрати."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Цікаво, що режим, який заборонив на Кубі вільні медіа",
+        "problem": "Зайве вступне слово й занадто розмовна інтонація; речення можна зробити прямішим.",
+        "fix": "Прибрати «Цікаво, що» і переформулювати коротше та нейтральніше."
+      },
+      {
+        "fragment": "розсердив уряд курсом долара",
+        "problem": "Розмовне формулювання, яке звучить легковажно для новини про тиск на медіа.",
+        "fix": "Замінити на нейтральніше: «спровокував нападок уряду через курс долара» або «став мішенню урядової кампанії через неофіційний курс долара»."
+      },
+      {
+        "fragment": "Згадуємо кубинську пресу",
+        "problem": "Штампова фраза-обіцянка, яка не додає змісту.",
+        "fix": "Краще прямо сказати, що це огляд кубинської журналістики або історії незалежних медіа."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Матеріал загалом сильний за темою і джерельною опорою, але до публікації треба добити кілька місць, що не підтверджуються наданими джерелами або сформульовані двозначно: автори elTOQUE-матеріалу, деталь про Smirnoff, і роль Діаса-Канеля. Окремо потрібна візуальна перевірка всіх файлів. Плагіату не бачу.",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Wikimedia Commons або офіційна сторінка премії Ortega y Gasset",
+        "what": "Портрет Йоані Санчес",
+        "whereInText": "після абзацу про блог Generación Y та відмову їхати в Мадрид",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Оригінальна сторінка Human Rights Watch або скриншот звіту",
+        "what": "Скріншот чи обкладинка звіту про нову хвилю тиску на журналістів на Кубі",
+        "whereInText": "перед блоком «Хто пише з острова зараз»",
+        "type": "document"
+      },
+      {
+        "sourceHint": "Офіційна сторінка elTOQUE",
+        "what": "Скріншот сторінки з неофіційним курсом долара",
+        "whereInText": "у блоці «Курс долара як злочин»",
+        "type": "embed"
+      },
+      {
+        "sourceHint": "Wikimedia Commons",
+        "what": "Архівне фото або кадр, пов’язаний із висадкою в затоці Свиней / Playa Girón",
+        "whereInText": "після абзацу про розшифровану телеграму ЦРУ та висадку в затоці Свиней",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Че Гевара, ЦРУ і курс долара: що варто знати про кубинську журналістику",
+      "Від Че Гевари до elTOQUE: коротка історія кубинської преси",
+      "Фотокор Че, шифровка ЦРУ і блог Yoani Sánchez: як виживає кубинська преса",
+      "Кубинські журналісти під цензурою: від Prensa Latina до 14ymedio"
+    ],
+    "presentation": [
+      {
+        "suggestion": "У першому абзаці трохи чіткіше назвати жанр матеріалу.",
+        "why": "Зараз текст стартує з актуальної напруги США–Куба, але читачеві швидше зрозуміти, що це огляд історії кубинської преси й сучасного тиску на неї."
+      },
+      {
+        "suggestion": "Додати короткий перехід між історичним блоком про Че та сучасним блоком про elTOQUE і репресії 2026 року.",
+        "why": "Так матеріал менше стрибатиме між епохами і краще зберігатиме ритм."
+      },
+      {
+        "suggestion": "Якщо лишаєте інфографіку, зробіть її англійською і дуже простою: таймлайн із ключовими датами.",
+        "why": "Це відповідає редакційним правилам для інфографіки та допоможе швидко зчитати історію."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "![Мапа Куби й Флориди з позначками: Гавана, затока Свиней, Камагуей]",
+        "rule": "Візуальна перевірка обов’язкова для кожного зображення",
+        "fix": "Відкрити кінцевий файл мапи й усіх фото, звірити, що на зображенні саме те, що написано в підписі, та підтвердити авторство і права. Якщо файл не перевірено візуально, матеріал не готовий."
+      },
+      {
+        "fragment": "Мігель Діас-Канель, наступник братів Кастро... Він же очолює Комуністичну партію.",
+        "rule": "Уникайте двозначних займенників і непідтверджених ролей у довідкових абзацах",
+        "fix": "Переписати так, щоб було однозначно зрозуміло, хто саме очолює партію, і підтвердити це окремим джерелом. Якщо джерела немає — прибрати цю деталь."
+      }
+    ]
+  }
+}
