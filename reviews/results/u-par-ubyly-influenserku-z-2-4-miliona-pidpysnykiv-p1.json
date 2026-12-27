@@ -1,0 +1,133 @@
+{
+  "slug": "u-par-ubyly-influenserku-z-2-4-miliona-pidpysnykiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T11:06:01.602Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прямих фактичних помилок не знайдено, імена, дати й числа збігаються з джерелами. До публікації слід виправити три речі: додати головну новину слідства (поліція допитує «особу, що становить інтерес», арешту немає), не обривати цитату про переслідувача на півреченні та правильно вказати джерело подробиць аварії (IOL, а не BBC). Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Вбили Сбахле Мпісане, 33 роки, близько 2,4 млн підписників в Instagram",
+        "status": "confirmed",
+        "evidence": "BBC: «The 33-year-old's body», «about 2.4 million people on Instagram»; eNCA: «found murdered in Johannesburg».",
+        "sourceUrl": "https://www.bbc.com/news/articles/c3ewwx2r91eko",
+        "fix": ""
+      },
+      {
+        "claim": "Йоганнесбург — найбільше місто ПАР",
+        "status": "unverifiable",
+        "evidence": "У наданих джерелах цього немає; окремо не перевіряв. Загальновідома довідка, але правила вимагають джерела.",
+        "sourceUrl": "",
+        "fix": "Прибрати «найбільшому місті» або звірити з джерелом."
+      },
+      {
+        "claim": "Тіло вранці 24 грудня знайшов перехожий у районі Брікстон",
+        "status": "confirmed",
+        "evidence": "eNCA: «on Thursday morning, Christmas Eve», «in an informal settlement in Brixton by a passer-by».",
+        "sourceUrl": "https://www.enca.com/news-top-stories/police-question-person-interest-sbahle-mpisane-murder-case",
+        "fix": ""
+      },
+      {
+        "claim": "За попередніми висновками експертів, жінку вдарили гострим предметом",
+        "status": "confirmed",
+        "evidence": "eNCA: «preliminary forensic findings indicate she was stabbed with a sharp object». Українське «вдарили» слабше за stabbed.",
+        "sourceUrl": "https://www.enca.com/news-top-stories/police-question-person-interest-sbahle-mpisane-murder-case",
+        "fix": "«їй завдали колотого поранення гострим предметом»"
+      },
+      {
+        "claim": "FitnessBunnie; містопланування в Університеті Квазулу-Наталю; марка одягу; реаліті-шоу",
+        "status": "confirmed",
+        "evidence": "IOL: «graduated from the University of KwaZulu-Natal (UKZN) with a degree in housing and town planning»; «founder and muse of Maison Sbale»; «Kwa Mam'Mkhize reality show, with her family». Вона здобула диплом, а не лише «вивчала».",
+        "sourceUrl": "https://iol.co.za/the-star/lifestyle/2026-12-24-who-was-sbahle-mpisane-six-things-to-know-about-late-fitness-bunnie/",
+        "fix": "«здобула диплом з житлового будівництва й містопланування»"
+      },
+      {
+        "claim": "Серпень 2018: авто врізалося в дерево й загорілося, довго в лікарні, заново вчилася ходити",
+        "status": "confirmed",
+        "evidence": "Подробиці є в IOL: «crashed into roadside structures and a tree before catching fire», «She had to learn to walk again». У BBC є лише аварія 2018 року, місяці в лікарні та розповіді про відновлення; місяця, дерева, пожежі й ходьби там немає.",
+        "sourceUrl": "https://iol.co.za/the-star/lifestyle/2026-12-24-who-was-sbahle-mpisane-six-things-to-know-about-late-fitness-bunnie/",
+        "fix": "Послатися на IOL для подробиць аварії, а на BBC — лише для розповідей про відновлення."
+      },
+      {
+        "claim": "Серпневий допис в Instagram: незнайомець у спортзалі, назвався чоловіком, вимагав впустити в дім матері",
+        "status": "confirmed",
+        "evidence": "Daily Maverick: «In August 2026, she posted on Instagram», «purported to be her husband», «gone to her mother's house, demanding that security let him in».",
+        "sourceUrl": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+        "fix": ""
+      },
+      {
+        "claim": "«Не знаю, чи його послали мене вбити, чи що»",
+        "status": "doubtful",
+        "evidence": "Переклад наведеної частини точний, але повна фраза така: «I don't know if he was sent to kill me or what because wow kodwa I'm not shaken!» («kodwa» — «але» мовою зулу). Обрив без позначки ховає, що вона писала: її це не налякало.",
+        "sourceUrl": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+        "fix": "«Не знаю, чи його послали мене вбити, чи що <…>, але мене це не похитнуло!»"
+      },
+      {
+        "claim": "Про зв'язок цієї історії з убивством поліція не повідомляла",
+        "status": "unverifiable",
+        "evidence": "Жодне переглянуте джерело не повідомляє про такий зв'язок, але й прямого твердження про мовчання поліції немає.",
+        "sourceUrl": "https://www.dailymaverick.co.za/article/2026-12-24-police-follow-leads-after-shauwn-mkhizes-influencer-stepdaughter-is-murdered-in-joburg/",
+        "fix": "Прибрати або об'єднати з мотивом: «Мотив убивства поки невідомий»."
+      },
+      {
+        "claim": "Мотив невідомий, поліція має зачіпки",
+        "status": "confirmed",
+        "evidence": "Daily Maverick: «the motive for Mpisane's killing was unclear»; Кекана: «We already have leads». Проте одразу далі: «a person of interest – not a suspect – had been identified». eNCA винесла допит цієї особи в заголовок, BBC теж пише про нього. IOL 25 грудня: особу не заарештовано. Повідомлень про арешт чи підозрюваного до 27 грудня не знайдено.",
+        "sourceUrl": "https://www.enca.com/news-top-stories/police-question-person-interest-sbahle-mpisane-murder-case",
+        "fix": "«Мотив убивства поки невідомий. Поліція допитує «особу, яка становить інтерес для слідства». Підозрюваною її не називають, арешту не було (eNCA, Daily Maverick, IOL від 25 грудня)»."
+      },
+      {
+        "claim": "Допис мачухи, підприємиці Шон Мкхізе: «Ти назавжди залишишся в моєму серці»",
+        "status": "confirmed",
+        "evidence": "BBC: «Rest peacefully... You will forever remain in my heart»; «stepmother, prominent South African businesswoman Shauwn Mkhize».",
+        "sourceUrl": "https://www.bbc.com/news/articles/c3ewwx2r91eko",
+        "fix": "Додати посилання: «цитує BBC»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "жінку вдарили гострим предметом",
+        "problem": "Незрозуміло, що йдеться про смертельне колоте поранення.",
+        "fix": "їй завдали колотого поранення гострим предметом"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "«Ти назавжди залишишся в моєму серці», — написала в Instagram мачуха загиблої",
+        "fix": "Джерело цитати не назване. Додати посилання на BBC або на сам допис."
+      },
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "Поліція каже, що має зачіпки.",
+        "fix": "Додати посилання на Daily Maverick або eNCA."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "цитує допис видання",
+        "fix": "Обидві цитати з Instagram узято через медіа. Якщо дописи доступні, послатися на них; я їх не відкривав."
+      },
+      {
+        "rule": "Візуальна перевірка обов'язкова",
+        "fragment": "Сбахле Мпісане. Фото: Instagram Сбахле Мпісане.",
+        "fix": "Фото не перевірено візуально: файлу немає серед матеріалів. Звірити особу на знімку й погодження саме цього файлу. Тут це особливо важливо: BBC 25 грудня замінила фото, помилково підписане іменем Мпісане."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Поставити стан розслідування одразу після абзацу про тіло: допит особи, арешту немає, невідомо, чи вбили її на місці знахідки.",
+        "why": "Це головна новина eNCA та BBC, а в тексті її немає."
+      }
+    ],
+    "headlineOptions": [
+      "У ПАР убили інфлюенсерку з 2,4 мільйона підписників",
+      "У Йоганнесбурзі вбили фітнес-інфлюенсерку Сбахле Мпісане"
+    ],
+    "illustration": []
+  }
+}
