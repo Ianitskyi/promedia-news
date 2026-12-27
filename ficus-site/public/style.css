@@ -102,3 +102,4 @@ a:focus-visible{outline:3px solid #F6C48F;outline-offset:2px}
 #note::placeholder{color:var(--dim)}
 #pip{display:block;margin:10px auto 0;background:none;border:1.5px solid var(--line)}
 #card .pr{flex-wrap:wrap}#card .pr .rt{flex:1 0 100%}
+.e b{text-align:right}.e b small{font-weight:400}

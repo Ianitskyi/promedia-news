@@ -37,4 +37,5 @@ test("режим без ліміту проходить через сервер 
   const s = plain(clean("state", { mode: "free", projects: [{ id: "p1", name: "Новини" }], run: { phase: "free", pid: "p1", start: 5, len: 0, ok: 72e5 } }));
   assert.equal(s.mode, "free"); assert.equal(s.run.phase, "free"); assert.equal(s.run.ok, 72e5);
   assert.equal(clean("e1700000000000", { pid: "p1", start: 1, ms: 6e6, free: true }).free, true);
+  assert.equal(clean("e1700000000000", { pid: "p1", start: 1, ms: 6e6, rate: 300 }).rate, 300);
 });

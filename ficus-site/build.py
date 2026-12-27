@@ -48,7 +48,7 @@ T = """<!DOCTYPE html>
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=4">
+<link rel="stylesheet" href="/style.css?v=5">
 </head>
 <body>
 <div id="app">
@@ -90,7 +90,7 @@ T = """<!DOCTYPE html>
 </section>
 </div>
 <div id="modal"><form id="card" role="dialog" aria-modal="true" aria-labelledby="ct"></form></div>
-<script src="/app.js?v=4"></script>
+<script src="/app.js?v=5"></script>
 </body>
 </html>
 """

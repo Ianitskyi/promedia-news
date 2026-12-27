@@ -20,7 +20,7 @@ export function clean(k, v) {
   if (ENTRY.test(k)) {
     if (!(v.ms > 0) || !(v.start > 0)) return undefined;
     const e = { pid: str(v.pid, 40), start: num(v.start, 0, 9e12, 0), ms: num(v.ms, 1, 864e5, 1), full: !!v.full, note: str(v.note, 200) };
-    if (v.manual) e.manual = true; if (v.test) e.test = true; if (v.free) e.free = true;
+    if (typeof v.rate === "number") e.rate = num(v.rate, 0, 1e6, 0); if (v.manual) e.manual = true; if (v.test) e.test = true; if (v.free) e.free = true;
     return e;
   }
   if (k !== "state") return undefined;
@@ -28,7 +28,7 @@ export function clean(k, v) {
   if (!projects.length) return undefined;
   return {
     work: num(v.work, 1, 180, 25), brk: num(v.brk, 1, 180, 5), long: num(v.long, 1, 180, 15), sound: v.sound !== false, cur: ["₴", "€", "$", "£", "zł"].includes(v.cur) ? v.cur : "₴", awake: !!v.awake, mode: v.mode === "free" ? "free" : "pomo", pid: str(v.pid, 40), projects,
-    run: r && ["work", "free", "water", "break"].includes(r.phase) ? { phase: r.phase, pid: str(r.pid, 40), start: num(r.start, 0, 9e12, 0), len: num(r.len, 0, 108e5, 0), paused: num(r.paused, 0, 9e12, 0), pausedMs: num(r.pausedMs, 0, 9e12, 0), speed: num(r.speed, 1, 150, 1), ok: num(r.ok, 0, 9e12, 0), from: num(r.from, 0, 9e12, 0), seg: num(r.seg, 0, 9e12, 0), eid: ENTRY.test(r.eid || "") ? r.eid : "" } : null,
+    run: r && ["work", "free", "water", "break"].includes(r.phase) ? { phase: r.phase, pid: str(r.pid, 40), start: num(r.start, 0, 9e12, 0), len: num(r.len, 0, 108e5, 0), paused: num(r.paused, 0, 9e12, 0), pausedMs: num(r.pausedMs, 0, 9e12, 0), speed: num(r.speed, 1, 150, 1), ok: num(r.ok, 0, 9e12, 0), hold: !!r.hold, from: num(r.from, 0, 9e12, 0), seg: num(r.seg, 0, 9e12, 0), eid: ENTRY.test(r.eid || "") ? r.eid : "" } : null,
   };
 }
 // Розмір зі старої гри (2, 4, 7 поливів) → стільки ж за новими порогами (3, 10, 25 сесій).
