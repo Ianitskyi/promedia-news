@@ -1,0 +1,149 @@
+{
+  "slug": "belhiiski-banky-zakryvaiut-onlain-dostup-cherez-kiberataky",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T21:42:42.597Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Майже всі факти підтверджено, але в ліді дві неточності. Nagelmackers повідомив про закриття сайту, а не всього онлайн-доступу. Пораду тримати готівку дала в інтерв'ю Аннелі Туомінен, а не ЄЦБ як установа. Обидві правки короткі. Оригінал De Tijd знайти й відкрити не вдалося, тож відомості про Bank Delen і Bank Van Breda звірено лише з The Brussels Times.",
+    "factCheck": [
+      {
+        "claim": "Інший закрив онлайн-доступ повністю (лід)",
+        "status": "wrong",
+        "evidence": "У повідомленні банку: доступ до сайту тимчасово призупинено, послуги онлайн-платежів «також можуть бути порушені». Про повне закриття онлайн-доступу не сказано.",
+        "sourceUrl": "https://www.nagelmackers.be/fr",
+        "fix": "«інший тимчасово закрив свій сайт»"
+      },
+      {
+        "claim": "Європейський центральний банк радить мати вдома трохи готівки (лід)",
+        "status": "doubtful",
+        "evidence": "Це відповідь Аннелі Туомінен на запитання Handelsblatt «What's your advice for people?». Вона каже, що так уже радять деякі органи влади. Окремої рекомендації ЄЦБ в інтерв'ю немає.",
+        "sourceUrl": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+        "fix": "«У Наглядовій раді Європейського центрального банку радять мати вдома трохи готівки» або «Представниця Європейського центрального банку радить…»"
+      },
+      {
+        "claim": "Bank Delen вимикав із 22:00 до 6:00 сайт і застосунок для перегляду рахунків",
+        "status": "confirmed",
+        "evidence": "The Brussels Times, 26.12.2026, з посиланням на De Tijd: сайт і застосунок для перегляду рахунків були офлайн 22h–6h, решта послуг працювала. Оригінал De Tijd не знайдено.",
+        "sourceUrl": "https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises",
+        "fix": ""
+      },
+      {
+        "claim": "Bank Van Breda теж обмежував доступ у тихі години, але не уточнив, як саме; банки споріднені",
+        "status": "confirmed",
+        "evidence": "Це підтвердив виконавчий директор Дірк Ваутерс. Обидва банки належать холдингу Ackermans & van Haaren.",
+        "sourceUrl": "https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises",
+        "fix": ""
+      },
+      {
+        "claim": "Обидва банки кажуть, що до даних і грошей клієнтів ніхто не дістався",
+        "status": "confirmed",
+        "evidence": "Стаття прямо передає цю заяву обох банків.",
+        "sourceUrl": "https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises",
+        "fix": ""
+      },
+      {
+        "claim": "Nagelmackers тимчасово закрив свій сайт повністю, пояснив це кіберзагрозами й попередив про збої платежів",
+        "status": "confirmed",
+        "evidence": "Повідомлення відкрито на сайті банку, дати на ньому немає. Слова «повністю» там немає. Є ще одна причина: дати ІТ-командам провести перевірки.",
+        "sourceUrl": "https://www.nagelmackers.be/fr",
+        "fix": "Прибрати «повністю»."
+      },
+      {
+        "claim": "Про атаку банк не повідомляв",
+        "status": "confirmed",
+        "evidence": "У повідомленні про атаку не йдеться, лише про запобіжний захід і перевірки. Інших заяв банку пошук не дав.",
+        "sourceUrl": "https://www.nagelmackers.be/fr",
+        "fix": ""
+      },
+      {
+        "claim": "У ніч на 24 грудня онлайн-банкінг призупинив мальтійський APS Bank",
+        "status": "confirmed",
+        "evidence": "MaltaToday, 24.12.2026: увечері в середу (23 грудня) банк запобіжно призупинив myAPS на ніч, потім відновив.",
+        "sourceUrl": "https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats",
+        "fix": "За бажанням додати «запобіжно»."
+      },
+      {
+        "claim": "90 кіберінцидентів за 2026 рік, удвічі більше, ніж торік",
+        "status": "confirmed",
+        "evidence": "«has doubled in 2026 compared with the previous year, rising from 45 to 90». Інтерв'ю записано 14 грудня, оприлюднено 21 грудня.",
+        "sourceUrl": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+        "fix": ""
+      },
+      {
+        "claim": "Аннелі Туомінен — членкиня Наглядової ради ЄЦБ; слова про заощадження, затримки й готівку",
+        "status": "confirmed",
+        "evidence": "Ім'я, посада й зміст відповідей збігаються з текстом інтерв'ю на сайті ЄЦБ.",
+        "sourceUrl": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+        "fix": ""
+      },
+      {
+        "claim": "Ситуація значно погіршилася з квітня, коли Anthropic представила Claude Mythos",
+        "status": "confirmed",
+        "evidence": "Туомінен каже саме це й додає, що модель робить це в раніше немислимих масштабах, і називає її «game changer». Абзац не прикрашає роль Anthropic, але пом'якшує її оцінку.",
+        "sourceUrl": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+        "fix": "Необов'язково: «здатну швидко й у небачених масштабах знаходити вразливості й користуватися ними»."
+      },
+      {
+        "claim": "Кілька європейських банків уже застосовують цю модель для захисту",
+        "status": "confirmed",
+        "evidence": "«A few European banks now have access and are using Mythos in a defensive capacity». У тексті речення стоїть без атрибуції.",
+        "sourceUrl": "https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html",
+        "fix": "«Кілька європейських банків, каже вона, уже застосовують цю модель для захисту»."
+      },
+      {
+        "claim": "У грудні зламали податкову службу, bpost і Carrefour; офіційно атаки не пов'язують",
+        "status": "confirmed",
+        "evidence": "Brussels Signal, 21.12.2026: податкова повідомила про злам 18 грудня, bpost атакували за кілька годин після цього, Carrefour Belgium підтвердив злам системи карток лояльності 20 грудня. «No official link has been established».",
+        "sourceUrl": "https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/",
+        "fix": "Точніше: «бельгійський Carrefour»."
+      },
+      {
+        "claim": "Фото: Dirk Huybrecht, CC BY 4.0, головний офіс Nagelmackers",
+        "status": "confirmed",
+        "evidence": "Сторінка файлу: автор Dirk Huybrecht, власна робота, 15.03.2023, CC BY 4.0, опис «Nagelmackers headquarters». Кадрування в підписі зазначено.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagelmackers_HQ_-_Rue_Montoyerstraat.jpg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Один банк вимикав сайт і застосунок на ніч, інший закрив онлайн-доступ повністю.",
+        "problem": "Незрозуміло, що це бельгійські банки, якщо читати лід окремо від заголовка; друга частина неточна.",
+        "fix": "Один бельгійський банк вимикав сайт і застосунок на ніч, інший тимчасово закрив свій сайт."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Твердження сильніше, ніж у джерелі (урок №1)",
+        "fragment": "інший закрив онлайн-доступ повністю",
+        "fix": "«інший тимчасово закрив свій сайт»; в основному тексті прибрати «повністю»."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела; ланцюжки заборонені",
+        "fragment": "пише The Brussels Times з посиланням на ділову газету De Tijd",
+        "fix": "Знайти й відкрити статтю De Tijd і послатися на неї. Мені це не вдалося. Якщо не вийде й у вас, рішення про виняток має ухвалити редактор."
+      },
+      {
+        "rule": "Кожне зображення погоджує редактор",
+        "fragment": "Обкладинка: Головний офіс банку Nagelmackers у Брюсселі",
+        "fix": "Кінцевий файл переглянуто: видно вивіску Nagelmackers на скляному фасаді, підпис відповідає. Погодження саме цього фото в матеріалах перевірки немає, його треба отримати до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "В останньому абзаці замість Carrefour назвати банк Argenta: він вимкнув публічний сайт після того, як хакери дістали дані приблизно з 3000 контактних форм.",
+        "why": "Це злам саме бельгійського банку, тож він краще пояснює обережність інших. Обсяг не зросте. Джерело те саме, Brussels Signal."
+      }
+    ],
+    "headlineOptions": [
+      "Бельгійські банки тимчасово вимикають сайти й застосунки через загрозу кібератак",
+      "Бельгійські банки вимикають сайти, щоб уникнути кібератак"
+    ],
+    "illustration": []
+  }
+}
