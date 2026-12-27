@@ -6,15 +6,15 @@ from pathlib import Path
 ROOT = Path(__file__).parent / "public"
 L = {
     "uk": dict(lang="uk", path="/", title="Редакційний фікус", full="Редакційний фікус: таймер для роботи", site="ПроМедіа", og="og-share.jpg",
-               desc="Безкоштовний таймер помодоро й облік часу від ПроМедіа: працюйте 25 хвилин, у перерві поливайте фікус і дивіться, скільки часу пішло на кожен проєкт. Без реєстрації.",
+               desc="Безкоштовний таймер помодоро й облік часу від ПроМедіа: працюйте по 25 хвилин або без ліміту, у перерві поливайте фікус і дивіться, скільки часу пішло на кожен проєкт. Без реєстрації.",
                a1="Маленький живець фікуса в горщику на редакційному столі", a2="Молодий фікус на редакційному столі", a3="Дорослий фікус на редакційному столі", a4="Розкішний фікус на редакційному столі",
-               ai="Зображення згенероване ШІ", set="Налаштування", other="/en/", ol="en", ot="EN", oa="English version", load="Завантажую…", proj="Проєкт", start="Почати", mine="Мій час",
+               ai="Зображення згенероване ШІ", set="Налаштування", other="/en/", ol="en", ot="EN", oa="English version", load="Завантажую…", proj="Проєкт", modes="Режим", pomo="25 хв", free="Без ліміту", note="Що зробили? (необов’язково)", pip="Віконце поверх екрана", start="Почати", mine="Мій час",
                by="Інструмент ГО «ПроМедіа»", home="https://promedia.report/", close="Закрити", d="День", w="Тиждень", m="Місяць", prev="Назад", next="Вперед", add="Додати час вручну", csv="Завантажити таблицю",
                foot='Маєте хвилину під час перерви? Знайдіть улюблене медіа на <a href="https://communities.promedia.report/">Карті медійних спільнот</a> і підтримайте його.', js="Щоб таймер працював, увімкніть JavaScript."),
     "en": dict(lang="en", path="/en/", title="Newsroom Ficus", full="Newsroom Ficus: focus timer", site="ProMedia", og="og-share-en.jpg",
-               desc="A free Pomodoro timer and time tracker by ProMedia: work for 25 minutes, water the ficus during your break and see how much time each project takes. No sign-up.",
+               desc="A free Pomodoro timer and time tracker by ProMedia: work in 25-minute sessions or with no limit, water the ficus during your break and see how much time each project takes. No sign-up.",
                a1="A small ficus cutting in a pot on a newsroom desk", a2="A young ficus on a newsroom desk", a3="A grown ficus on a newsroom desk", a4="A lush ficus on a newsroom desk",
-               ai="AI-generated image", set="Settings", other="/", ol="uk", ot="UA", oa="Українська версія", load="Loading…", proj="Project", start="Start", mine="My time",
+               ai="AI-generated image", set="Settings", other="/", ol="uk", ot="UA", oa="Українська версія", load="Loading…", proj="Project", modes="Mode", pomo="25 min", free="No limit", note="What did you get done? (optional)", pip="Floating window", start="Start", mine="My time",
                by="A tool by ProMedia", home="https://promedia.report/en/", close="Close", d="Day", w="Week", m="Month", prev="Back", next="Forward", add="Add time manually", csv="Download table",
                foot='Got a minute during your break? Find your favourite outlet on the <a href="https://communities.promedia.report/en/">Media Communities Map</a> and support it.', js="Turn on JavaScript to use the timer."),
 }
@@ -48,7 +48,7 @@ T = """<!DOCTYPE html>
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=3">
+<link rel="stylesheet" href="/style.css?v=4">
 </head>
 <body>
 <div id="app">
@@ -67,9 +67,12 @@ T = """<!DOCTYPE html>
 <section id="ctl">
 <p id="phase">@load@</p>
 <div id="clock" role="timer">25:00</div>
-<div class="track"><i id="prog"></i></div>
+<div class="track" id="track" hidden><i id="prog"></i></div>
+<div class="seg" id="mode" role="group" aria-label="@modes@"><button data-m="pomo" aria-pressed="true">@pomo@</button><button data-m="free" aria-pressed="false">@free@</button></div>
 <div id="chips" role="group" aria-label="@proj@"></div>
+<input id="note" maxlength="200" aria-label="@note@" placeholder="@note@" hidden>
 <div class="row"><button class="go" id="a" disabled>@start@</button><button id="b" hidden></button></div>
+<button id="pip" hidden>@pip@</button>
 <button id="sum"><span id="sumT"></span><span>@mine@</span></button>
 <a class="by" href="@home@">@by@</a>
 <noscript><p>@js@</p></noscript>
@@ -87,7 +90,7 @@ T = """<!DOCTYPE html>
 </section>
 </div>
 <div id="modal"><form id="card" role="dialog" aria-modal="true" aria-labelledby="ct"></form></div>
-<script src="/app.js?v=3"></script>
+<script src="/app.js?v=4"></script>
 </body>
 </html>
 """
