@@ -11669,6 +11669,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sbahle-mpisane",
+    "tag": "Сбахле Мпісане",
+    "aliases": [
+      "Sbahle Mpisane",
+      "FitnessBunnie"
+    ],
+    "name": {
+      "uk": "Сбахле Мпісане",
+      "en": "Sbahle Mpisane"
+    },
+    "role": {
+      "uk": "південноафриканська фітнес-інфлюенсерка",
+      "en": "South African fitness influencer"
+    },
+    "summary": {
+      "uk": "Південноафриканська фітнес-інфлюенсерка, відома як FitnessBunnie. В Instagram за нею стежили близько 2,4 мільйона людей.",
+      "en": "South African fitness influencer known as FitnessBunnie, with about 2.4 million Instagram followers."
+    }
+  },
+  {
     "slug": "svitlana-maksymets",
     "tag": "Світлана Максимець",
     "aliases": [],
