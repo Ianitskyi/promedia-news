@@ -1,0 +1,53 @@
+{
+  "slug": "viktor-korsak",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Віктор Корсак",
+    "en": "Viktor Korsak"
+  },
+  "sort": {
+    "uk": "Корсак Віктор",
+    "en": "Korsak Viktor"
+  },
+  "role": {
+    "uk": "підприємець, засновник Музею сучасного українського мистецтва Корсаків",
+    "en": "businessman, founder of the Korsaks' Museum of Contemporary Ukrainian Art"
+  },
+  "summary": {
+    "uk": "Луцький підприємець, син засновника CID Media Group Івана Корсака. Керував медіахолдингом після батька.",
+    "en": "Businessman from Lutsk, Ukraine, son of CID Media Group founder Ivan Korsak, who ran the media holding after his father."
+  },
+  "bio": {
+    "uk": "Віктор Корсак — луцький підприємець, син журналіста й письменника Івана Корсака. У бізнесі з 1992 року, заснував мережу магазинів «Наш край». 2014 року батько передав йому управління медіахолдингом CID Media Group.\n\n2022 року Forbes Україна називав його головою ради директорів групи компаній VolWest Group. Заснував у Луцьку Музей сучасного українського мистецтва Корсаків, який відкрився 2018 року.",
+    "en": "Viktor Korsak is a businessman from Lutsk, Ukraine, and the son of journalist and writer Ivan Korsak. In business since 1992, he founded the Nash Kraj retail chain. In 2014 his father handed him the management of CID Media Group.\n\nIn 2022 Forbes Ukraine described him as chairman of the board of directors of VolWest Group. He founded the Korsaks' Museum of Contemporary Ukrainian Art in Lutsk, which opened in 2018."
+  },
+  "nameEvidence": {
+    "url": "https://forbes.ua/inside/predprinimatel-viktor-korsak-uchit-zhiteley-takticheskoy-meditsine-i-strelbe-kak-predsedatel-pravleniya-volwest-group-gotovit-volynskuyu-oblast-protivostoyat-okkupantam-07032022-4317",
+    "quote": "голова ради директорів Volwest Group Віктор Корсак"
+  },
+  "sources": [
+    {
+      "title": "Forbes Україна (07.03.2022)",
+      "url": "https://forbes.ua/inside/predprinimatel-viktor-korsak-uchit-zhiteley-takticheskoy-meditsine-i-strelbe-kak-predsedatel-pravleniya-volwest-group-gotovit-volynskuyu-oblast-protivostoyat-okkupantam-07032022-4317"
+    },
+    {
+      "title": "«Українська правда. Життя» про музей",
+      "url": "https://life.pravda.com.ua/culture/u-lucku-postrazhdala-chastina-misteckogo-proyektu-kosmogoniya-318346/index.amp"
+    },
+    {
+      "title": "Gazeta.ua про відкриття музею",
+      "url": "https://gazeta.ua/articles/culture/_ezhemesyachno-muzej-korsakov-v-lucke-poseschayut-bolee-25-tys-chelovek/876241"
+    },
+    {
+      "title": "Rayon.in.ua: 29 років CID Media Group",
+      "url": "https://rayon.in.ua/topics/860468-cid-media-group-29-rokiv-vid-volinskoi-gazeti-do-natsionalnoi-merezhi"
+    },
+    {
+      "title": "Луцький медіахолдинг CID Media Group святкує 30 років",
+      "url": "https://news.promedia.report/article/cid-media-group-30-rokiv"
+    }
+  ],
+  "updated": "2026-12-27"
+}

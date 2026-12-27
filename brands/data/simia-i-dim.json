@@ -1,0 +1,60 @@
+{
+  "slug": "simia-i-dim",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "«Сім'я і дім»",
+    "en": "Simia i Dim"
+  },
+  "sort": {
+    "uk": "Сім'я і дім",
+    "en": "Simia i Dim"
+  },
+  "aliases": [
+    "Сім'я і дім"
+  ],
+  "type": {
+    "uk": "портал, колишній луцький тижневик",
+    "en": "Ukrainian website, formerly a weekly newspaper in Lutsk"
+  },
+  "summary": {
+    "uk": "Луцький тижневик, заснований 1996 року, нині онлайн-видання холдингу CID Media Group.",
+    "en": "Weekly newspaper founded in Lutsk, Ukraine, in 1996, now an online outlet of CID Media Group."
+  },
+  "bio": {
+    "uk": "Перший номер тижневика «Сім'я і дім» вийшов у Луцьку 27 грудня 1996 року накладом дві тисячі примірників. Газету заснував і редагував Іван Корсак. З неї виріс медіахолдинг CID Media Group.\n\nНаприкінці 2017 року паперову газету об'єднали з виданням «Твій вибір» під спільною назвою «Твій вибір. Сім'я і дім». Сайт «Сім'я і дім» працює й далі. Номери до 2017 року включно оцифровано."
+  },
+  "website": "https://simya.com.ua/",
+  "match": [
+    "газети «Сім'я і дім»",
+    "«Сім'я і дім»",
+    "«Сім'ї і дому»",
+    "«Сім'ю і дім»"
+  ],
+  "facts": [
+    [
+      "Засновник",
+      "Іван Корсак"
+    ],
+    [
+      "Власник",
+      "CID Media Group"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Район.Луцьк: перший випуск",
+      "url": "https://lutsk.rayon.in.ua/topics/380949-iakim-buv-pershii-ekzempliar-gazeti-simia-i-dim-i-hto-nad-nim-pratsiuvav"
+    },
+    {
+      "title": "Район.Шацьк: об'єднання газет",
+      "url": "https://shatsk.rayon.in.ua/news/46846-gazeta-simia-i-dim-bilshe-ne-vihoditime"
+    },
+    {
+      "title": "Архів газети",
+      "url": "https://simya.com.ua/arhiv-gazety-sim-ya-i-dim/"
+    }
+  ],
+  "updated": "2026-12-27"
+}

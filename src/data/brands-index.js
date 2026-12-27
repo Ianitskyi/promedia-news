@@ -43,6 +43,94 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sid-fm",
+    "tag": "«СіД FM»",
+    "aliases": [
+      "СіД FM"
+    ],
+    "group": "ua",
+    "kind": "radio",
+    "country": "Україна",
+    "name": {
+      "uk": "«СіД FM»",
+      "en": "SiD FM"
+    },
+    "type": {
+      "uk": "луцька радіостанція",
+      "en": "Ukrainian radio station in Lutsk"
+    },
+    "summary": {
+      "uk": "Луцька радіостанція на частоті 102,4 FM, частина CID Media Group.",
+      "en": "Radio station in Lutsk, Ukraine, on 102.4 FM, part of CID Media Group."
+    }
+  },
+  {
+    "slug": "simia-i-dim",
+    "tag": "«Сім'я і дім»",
+    "aliases": [
+      "Сім'я і дім"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "«Сім'я і дім»",
+      "en": "Simia i Dim"
+    },
+    "type": {
+      "uk": "портал, колишній луцький тижневик",
+      "en": "Ukrainian website, formerly a weekly newspaper in Lutsk"
+    },
+    "summary": {
+      "uk": "Луцький тижневик, заснований 1996 року, нині онлайн-видання холдингу CID Media Group.",
+      "en": "Weekly newspaper founded in Lutsk, Ukraine, in 1996, now an online outlet of CID Media Group."
+    }
+  },
+  {
+    "slug": "tabloid-volyni",
+    "tag": "«Таблоїд Волині»",
+    "aliases": [
+      "Таблоїд Волині"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "«Таблоїд Волині»",
+      "en": "Tabloid Volyni"
+    },
+    "type": {
+      "uk": "розважальний сайт",
+      "en": "Ukrainian entertainment website covering Volyn region"
+    },
+    "summary": {
+      "uk": "Розважальне онлайн-видання про Волинь, частина CID Media Group.",
+      "en": "Entertainment website about Volyn region, Ukraine, part of CID Media Group."
+    }
+  },
+  {
+    "slug": "tvii-vybir",
+    "tag": "«Твій вибір»",
+    "aliases": [
+      "Твій вибір"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "«Твій вибір»",
+      "en": "Tvii Vybir"
+    },
+    "type": {
+      "uk": "волинська газета",
+      "en": "Ukrainian newspaper in Volyn region"
+    },
+    "summary": {
+      "uk": "Волинський обласний тижневик, з яким 2017 року об'єднали газету «Сім'я і дім».",
+      "en": "Regional weekly in Volyn, Ukraine, which merged with the newspaper Simia i Dim in 2017."
+    }
+  },
+  {
     "slug": "yak-ne-staty-ovochem",
     "tag": "«Як не стати овочем»",
     "aliases": [
@@ -3614,6 +3702,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Фінська компанія, що досліджує російські інформаційні операції, зокрема мережу «Правда» й операцію Overload.",
       "en": "Finnish company researching Russian information operations, including the Pravda network and Operation Overload."
+    }
+  },
+  {
+    "slug": "cid-media-group",
+    "tag": "CID Media Group",
+    "aliases": [],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "CID Media Group",
+      "en": "CID Media Group"
+    },
+    "type": {
+      "uk": "луцький медіахолдинг",
+      "en": "Ukrainian media holding based in Lutsk"
+    },
+    "summary": {
+      "uk": "Медіахолдинг із Луцька: мережа Rayon.in.ua, «Таблоїд Волині», радіо «СіД FM» і портал «Сім'я і дім».",
+      "en": "Media holding in Lutsk, Ukraine: the Rayon.in.ua network, Tabloid Volyni, SiD FM radio and the Simia i Dim website."
     }
   },
   {
@@ -7306,6 +7414,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Фактчекінговий проєкт сербської розслідувальної мережі KRIK.",
       "en": "Fact-checking project of the Serbian investigative network KRIK."
+    }
+  },
+  {
+    "slug": "rayon-in-ua",
+    "tag": "Rayon.in.ua",
+    "aliases": [
+      "Район.in.ua"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Rayon.in.ua",
+      "en": "Rayon.in.ua"
+    },
+    "type": {
+      "uk": "мережа гіперлокальних медіа",
+      "en": "Ukrainian network of hyperlocal media"
+    },
+    "summary": {
+      "uk": "Національна мережа гіперлокальних медіа з головним офісом у Луцьку: 62 видання.",
+      "en": "Ukrainian national network of 62 hyperlocal media outlets with its head office in Lutsk."
     }
   },
   {

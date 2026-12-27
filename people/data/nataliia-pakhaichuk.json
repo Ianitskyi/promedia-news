@@ -1,0 +1,63 @@
+{
+  "slug": "nataliia-pakhaichuk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Наталія Пахайчук",
+    "en": "Nataliia Pakhaichuk"
+  },
+  "sort": {
+    "uk": "Пахайчук Наталія",
+    "en": "Pakhaichuk Nataliia"
+  },
+  "aliases": [
+    "Наталя Пахайчук"
+  ],
+  "role": {
+    "uk": "шеф-редакторка мережі Rayon.in.ua",
+    "en": "editor-in-chief of the Rayon.in.ua network"
+  },
+  "summary": {
+    "uk": "Журналістка, шеф-редакторка національної мережі гіперлокальних медіа Rayon.in.ua.",
+    "en": "Journalist, editor-in-chief of Rayon.in.ua, Ukraine's national network of hyperlocal media."
+  },
+  "bio": {
+    "uk": "Наталія Пахайчук — журналістка й шеф-редакторка національної мережі гіперлокальних медіа Rayon.in.ua, що входить до CID Media Group. Вивчала історію та архівознавство й журналістику у Львівському національному університеті імені Івана Франка.\n\nДо холдингу прийшла 2016 року головною редакторкою газети «Сім'я і дім», а за рік очолила мережу сайтів. Відповідала також за інноваційні проєкти холдингу й організовувала West Media Forum у Луцьку. Пише колонки для «Детектора медіа».",
+    "en": "Nataliia Pakhaichuk is a journalist and editor-in-chief of Rayon.in.ua, Ukraine's national network of hyperlocal media and part of CID Media Group. She studied history and archival science, and journalism, at Ivan Franko National University of Lviv.\n\nShe joined the holding in 2016 as editor-in-chief of the newspaper Simia i Dim and a year later took charge of the network of websites. She has also run the holding's innovation projects and organised West Media Forum in Lutsk. She writes columns for the Ukrainian outlet Detector Media."
+  },
+  "photo": {
+    "url": "https://news.promedia.report/img/news/nataliia-pakhaichuk-wmf-2026.jpg",
+    "author": "Rayon.in.ua",
+    "license": "власне фото медіа, з посиланням на джерело",
+    "sourceUrl": "https://rayon.in.ua/news/1121880-pravda-svoboda-maibutnje-na-west-media-forum-u-lucku-govorili-pro-jevropeiskii-sliax-ukrayini",
+    "sourceName": "Rayon.in.ua"
+  },
+  "nameEvidence": {
+    "url": "https://rayon.in.ua/author/natalya-pakhaychuk",
+    "quote": "Наталія Пахайчук. Шеф-редакторка Національної мережі гіперлокальних медіа Rayon.in.ua"
+  },
+  "sources": [
+    {
+      "title": "Rayon.in.ua: сторінка авторки",
+      "url": "https://rayon.in.ua/author/natalya-pakhaychuk"
+    },
+    {
+      "title": "Rayon.in.ua: попередня сторінка авторки",
+      "url": "https://rayon.in.ua/authors/341/natalya-pakhaychuk"
+    },
+    {
+      "title": "Район.Луцьк: Star Manager 2018",
+      "url": "https://lutsk.rayon.in.ua/news/117502-kerivnitsia-merezhi-raion-in-ua-otrimala-zolotu-zirku-star-manager-2018"
+    },
+    {
+      "title": "«Детектор медіа»: матеріали авторки",
+      "url": "https://detector.media/authors/1885/"
+    },
+    {
+      "title": "Луцький медіахолдинг CID Media Group святкує 30 років",
+      "url": "https://news.promedia.report/article/cid-media-group-30-rokiv"
+    }
+  ],
+  "updated": "2026-12-27"
+}

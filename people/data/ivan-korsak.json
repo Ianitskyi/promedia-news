@@ -1,0 +1,56 @@
+{
+  "slug": "ivan-korsak",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Іван Корсак",
+    "en": "Ivan Korsak"
+  },
+  "sort": {
+    "uk": "Корсак Іван",
+    "en": "Korsak Ivan"
+  },
+  "role": {
+    "uk": "журналіст, письменник, засновник CID Media Group",
+    "en": "journalist, writer, founder of CID Media Group"
+  },
+  "summary": {
+    "uk": "Волинський журналіст і письменник, засновник і перший редактор газети «Сім'я і дім», з якої виріс холдинг CID Media Group.",
+    "en": "Journalist and writer from Volyn, Ukraine, founder and first editor of the newspaper Simia i Dim, which grew into CID Media Group."
+  },
+  "bio": {
+    "uk": "Іван Корсак народився 15 вересня 1946 року в селищі Заболоття на Волині. П'ятнадцять років редагував районну газету «Радянське Полісся» в Камені-Каширському, згодом — міську газету «Народна трибуна» в Луцьку.\n\n27 грудня 1996 року випустив перший номер тижневика «Сім'я і дім». Очолював медіахолдинг, що виріс із газети, до 2014 року. Був почесним громадянином Луцька, писав романи й повісті на історичну тематику.\n\nПомер 7 грудня 2017 року. Його ім'ям названо вулицю в Луцьку.",
+    "en": "Ivan Korsak was born on 15 September 1946 in Zabolottia, Volyn region, Ukraine. He edited the district newspaper Radianske Polissia in Kamin-Kashyrskyi for fifteen years, then the city newspaper Narodna Trybuna in Lutsk.\n\nOn 27 December 1996 he published the first issue of the weekly Simia i Dim. He headed the media holding that grew out of it until 2014. He was an honorary citizen of Lutsk and wrote novels and stories on historical themes.\n\nHe died on 7 December 2017. A street in Lutsk is named after him."
+  },
+  "photo": {
+    "url": "https://news.promedia.report/img/news/ivan-korsak-simia-i-dim.jpg",
+    "author": "Данило Гетьман / Район.Луцьк",
+    "license": "власне фото медіа, з посиланням на джерело",
+    "sourceUrl": "https://lutsk.rayon.in.ua/topics/380949-iakim-buv-pershii-ekzempliar-gazeti-simia-i-dim-i-hto-nad-nim-pratsiuvav",
+    "sourceName": "Район.Луцьк"
+  },
+  "nameEvidence": {
+    "url": "https://lutsk.rayon.in.ua/news/48501-pomer-vidomii-pismennik-i-zhurnalist-ivan-korsak",
+    "quote": "Помер відомий письменник, журналіст, почесний громадянин Луцька Іван Корсак"
+  },
+  "sources": [
+    {
+      "title": "Район.Луцьк: помер Іван Корсак",
+      "url": "https://lutsk.rayon.in.ua/news/48501-pomer-vidomii-pismennik-i-zhurnalist-ivan-korsak"
+    },
+    {
+      "title": "Район.Луцьк: яким був перший випуск газети «Сім'я і дім»",
+      "url": "https://lutsk.rayon.in.ua/topics/380949-iakim-buv-pershii-ekzempliar-gazeti-simia-i-dim-i-hto-nad-nim-pratsiuvav"
+    },
+    {
+      "title": "Район.Луцьк: вулиця Івана Корсака",
+      "url": "https://lutsk.rayon.in.ua/news/701017-chastina-vulitsi-karbisheva-u-lutsku-nositime-imya-ivana-korsaka"
+    },
+    {
+      "title": "Луцький медіахолдинг CID Media Group святкує 30 років",
+      "url": "https://news.promedia.report/article/cid-media-group-30-rokiv"
+    }
+  ],
+  "updated": "2026-12-27"
+}

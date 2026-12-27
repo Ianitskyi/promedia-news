@@ -2322,6 +2322,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "viktor-korsak",
+    "tag": "Віктор Корсак",
+    "aliases": [],
+    "name": {
+      "uk": "Віктор Корсак",
+      "en": "Viktor Korsak"
+    },
+    "role": {
+      "uk": "підприємець, засновник Музею сучасного українського мистецтва Корсаків",
+      "en": "businessman, founder of the Korsaks' Museum of Contemporary Ukrainian Art"
+    },
+    "summary": {
+      "uk": "Луцький підприємець, син засновника CID Media Group Івана Корсака. Керував медіахолдингом після батька.",
+      "en": "Businessman from Lutsk, Ukraine, son of CID Media Group founder Ivan Korsak, who ran the media holding after his father."
+    }
+  },
+  {
     "slug": "viktor-kripchenko",
     "tag": "Віктор Кріпченко",
     "aliases": [
@@ -5722,6 +5739,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ivan-korsak",
+    "tag": "Іван Корсак",
+    "aliases": [],
+    "name": {
+      "uk": "Іван Корсак",
+      "en": "Ivan Korsak"
+    },
+    "role": {
+      "uk": "журналіст, письменник, засновник CID Media Group",
+      "en": "journalist, writer, founder of CID Media Group"
+    },
+    "summary": {
+      "uk": "Волинський журналіст і письменник, засновник і перший редактор газети «Сім'я і дім», з якої виріс холдинг CID Media Group.",
+      "en": "Journalist and writer from Volyn, Ukraine, founder and first editor of the newspaper Simia i Dim, which grew into CID Media Group."
+    }
+  },
+  {
     "slug": "ivan-mahuriak",
     "tag": "Іван Магуряк",
     "aliases": [
@@ -5791,6 +5825,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Досліджує, як влада реагує на журналістські розслідування.",
       "en": "Researches how the authorities respond to investigative journalism."
+    }
+  },
+  {
+    "slug": "ihor-denysevych",
+    "tag": "Ігор Денисевич",
+    "aliases": [],
+    "name": {
+      "uk": "Ігор Денисевич",
+      "en": "Ihor Denysevych"
+    },
+    "role": {
+      "uk": "директор CID Media Group",
+      "en": "director of CID Media Group"
+    },
+    "summary": {
+      "uk": "Директор луцького медіахолдингу CID Media Group, до якого входить мережа Rayon.in.ua.",
+      "en": "Director of CID Media Group, a media holding in Lutsk, Ukraine, that includes the Rayon.in.ua network."
     }
   },
   {
@@ -9070,6 +9121,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишня продюсерка Суспільного; у Мінкульті відповідає за європейську інтеграцію, зокрема за питання підтримки медіа.",
       "en": "Former Suspilne producer; at the Ministry of Culture she is responsible for European integration, including media support."
+    }
+  },
+  {
+    "slug": "nataliia-pakhaichuk",
+    "tag": "Наталія Пахайчук",
+    "aliases": [
+      "Наталя Пахайчук"
+    ],
+    "name": {
+      "uk": "Наталія Пахайчук",
+      "en": "Nataliia Pakhaichuk"
+    },
+    "role": {
+      "uk": "шеф-редакторка мережі Rayon.in.ua",
+      "en": "editor-in-chief of the Rayon.in.ua network"
+    },
+    "summary": {
+      "uk": "Журналістка, шеф-редакторка національної мережі гіперлокальних медіа Rayon.in.ua.",
+      "en": "Journalist, editor-in-chief of Rayon.in.ua, Ukraine's national network of hyperlocal media."
     }
   },
   {
