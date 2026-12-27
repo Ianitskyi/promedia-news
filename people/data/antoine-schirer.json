@@ -1,0 +1,58 @@
+{
+  "slug": "antoine-schirer",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "journalist",
+  "name": {
+    "uk": "Антуан Ширер",
+    "en": "Antoine Schirer"
+  },
+  "sort": {
+    "uk": "Ширер Антуан",
+    "en": "Schirer Antoine"
+  },
+  "aliases": [
+    "Antoine Schirer"
+  ],
+  "role": {
+    "uk": "журналіст і дизайнер візуальних розслідувань, співавтор серії StravaLeaks у Le Monde",
+    "en": "journalist and visual investigations designer, co-author of Le Monde's StravaLeaks series"
+  },
+  "summary": {
+    "uk": "Поєднує розслідування за відкритими джерелами з моушн-дизайном; співавтор серії StravaLeaks.",
+    "en": "Combines open-source investigation with motion design; co-author of the StravaLeaks series."
+  },
+  "bio": {
+    "uk": "Антуан Ширер — журналіст, режисер і дизайнер, який робить візуальні розслідування за відкритими джерелами. Вивчав цифрове мистецтво в паризькому університеті та моушн-дизайн у Стокгольмі. Три роки працював у Le Monde, 2019 року приєднався до дослідницької групи Forensic Architecture. Брав участь у відеорозслідуваннях Le Monde і Mediapart.\n\nРазом із Себастьєном Бурдоном веде в Le Monde серію StravaLeaks про те, як спортивний застосунок Strava видає пересування президентів і військових. Для неї він написав програму, яка наносить пробіжки охоронців на карту.",
+    "en": "Antoine Schirer is a journalist, filmmaker and designer who makes visual investigations based on open sources. He studied digital arts at a university in Paris and motion design in Stockholm. He spent three years at Le Monde and joined the research group Forensic Architecture in 2019. He has taken part in video investigations for Le Monde and Mediapart.\n\nWith Sébastien Bourdon he runs Le Monde's StravaLeaks series on how the Strava fitness app gives away the movements of presidents and military personnel. For the series he wrote a tool that maps the bodyguards' runs."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Le Monde, Mediapart"
+    ],
+    [
+      "Сфера",
+      "візуальні розслідування, моушн-дизайн"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Forensic Architecture: Antoine Schirer",
+      "url": "https://forensic-architecture.org/about/team/member/antoine-schirer"
+    },
+    {
+      "title": "GIJN: How to Investigate Using the Strava Fitness App",
+      "url": "https://gijn.org/stories/investigations-using-strava-fitness-app/"
+    },
+    {
+      "title": "Пробіжки охоронця видають приватні поїздки Путіна. Le Monde",
+      "url": "https://news.promedia.report/article/probizhky-okhorontsia-vydaiut-pryvatni-poizdky-putina"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://classiques-garnier.com/export/pdf/ecrans-2022-2-n-18-la-preuve-par-l-image-nouvelles-pratiques-et-enjeux-contemporains-enquetes-video-et-investigations-en-sources-ouvertes.html",
+    "quote": "Dans cet entretien, le journaliste Antoine Schirer revient sur les enquêtes vidéo auxquelles il a participé pour Le Monde ou Médiapart."
+  },
+  "updated": "2026-12-27"
+}

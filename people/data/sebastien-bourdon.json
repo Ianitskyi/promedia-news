@@ -1,0 +1,58 @@
+{
+  "slug": "sebastien-bourdon",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "journalist",
+  "name": {
+    "uk": "Себастьєн Бурдон",
+    "en": "Sébastien Bourdon"
+  },
+  "sort": {
+    "uk": "Бурдон Себастьєн",
+    "en": "Bourdon Sébastien"
+  },
+  "aliases": [
+    "Sébastien Bourdon"
+  ],
+  "role": {
+    "uk": "французький журналіст-розслідувач, співавтор серії StravaLeaks у Le Monde",
+    "en": "French investigative journalist, co-author of Le Monde's StravaLeaks series"
+  },
+  "summary": {
+    "uk": "Працює з відкритими джерелами, досліджує радикальні рухи; співавтор серії StravaLeaks.",
+    "en": "Works with open sources and covers radical movements; co-author of the StravaLeaks series."
+  },
+  "bio": {
+    "uk": "Себастьєн Бурдон — незалежний французький журналіст, який працює з відкритими джерелами й спеціалізується на радикальних правих рухах. Публікувався переважно в Le Monde і Mediapart. Автор двох книжок, які вийшли у видавництві Seuil: про французьких антифашистів (2023) і про відродження радикальних правих (2025).\n\nРазом з Антуаном Ширером веде в Le Monde серію StravaLeaks про те, як спортивний застосунок Strava видає пересування президентів і військових. У грудні 2026 року вони показали, що приватні поїздки Володимира Путіна можна відстежити за пробіжками його охоронця.",
+    "en": "Sébastien Bourdon is an independent French journalist who works with open sources and specialises in the radical right. His work has appeared mainly in Le Monde and Mediapart. He is the author of two books published by Seuil: on French anti-fascists (2023) and on the revival of the radical right (2025).\n\nWith Antoine Schirer he runs Le Monde's StravaLeaks series on how the Strava fitness app gives away the movements of presidents and military personnel. In December 2026 they showed that Vladimir Putin's private trips can be traced through his bodyguard's runs."
+  },
+  "facts": [
+    [
+      "Видання",
+      "Le Monde, Mediapart"
+    ],
+    [
+      "Сфера",
+      "розслідування за відкритими джерелами"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "La Vie des idées: L'engagement des antifas en France. Entretien avec Sébastien Bourdon",
+      "url": "https://laviedesidees.fr/antifas-en-France-Sebastien-Bourdon"
+    },
+    {
+      "title": "GIJN: How to Investigate Using the Strava Fitness App",
+      "url": "https://gijn.org/stories/investigations-using-strava-fitness-app/"
+    },
+    {
+      "title": "Пробіжки охоронця видають приватні поїздки Путіна. Le Monde",
+      "url": "https://news.promedia.report/article/probizhky-okhorontsia-vydaiut-pryvatni-poizdky-putina"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://laviedesidees.fr/antifas-en-France-Sebastien-Bourdon",
+    "quote": "Journaliste indépendant, spécialiste de l’extrême droite radicale, Sébastien Bourdon a travaillé essentiellement au Monde et à Mediapart."
+  },
+  "updated": "2026-12-27"
+}
