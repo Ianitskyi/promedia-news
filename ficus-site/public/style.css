@@ -96,3 +96,9 @@ a:focus-visible{outline:3px solid #F6C48F;outline-offset:2px}
 #card ul{list-style:none;margin:0 0 6px;padding:0}
 #card li{padding:10px 0;border-top:1px solid #E3D5C2;font-size:15px;line-height:1.4}#card li:first-child{border:0;padding-top:0}
 #card li b{display:block;font-size:16px}
+#mode{grid-template-columns:repeat(2,minmax(0,1fr));max-width:420px;margin:0 auto 12px;background:#FFFFFF1F}
+#chips small{font-size:13px;font-weight:400;opacity:.8;margin-left:8px}
+#note{display:block;width:100%;max-width:420px;min-height:48px;margin:0 auto 12px;border:1.5px solid #FFFFFF59;border-radius:14px;background:#24180FD9;padding:0 14px}
+#note::placeholder{color:var(--dim)}
+#pip{display:block;margin:10px auto 0;background:none;border:1.5px solid var(--line)}
+#card .pr{flex-wrap:wrap}#card .pr .rt{flex:1 0 100%}

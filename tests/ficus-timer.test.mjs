@@ -33,3 +33,8 @@ test("англійський і український тексти мають �
   const keys = (o) => Object.keys(vm.runInNewContext(`(${o})`)).sort();
   assert.deepEqual(keys(en), keys(uk));
 });
+test("режим без ліміту проходить через сервер без втрат", () => {
+  const s = plain(clean("state", { mode: "free", projects: [{ id: "p1", name: "Новини" }], run: { phase: "free", pid: "p1", start: 5, len: 0, ok: 72e5 } }));
+  assert.equal(s.mode, "free"); assert.equal(s.run.phase, "free"); assert.equal(s.run.ok, 72e5);
+  assert.equal(clean("e1700000000000", { pid: "p1", start: 1, ms: 6e6, free: true }).free, true);
+});
