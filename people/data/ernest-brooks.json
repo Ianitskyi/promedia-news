@@ -1,0 +1,51 @@
+{
+  "slug": "ernest-brooks",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ернест Брукс",
+    "en": "Ernest Brooks"
+  },
+  "sort": {
+    "uk": "Брукс Ернест",
+    "en": "Brooks Ernest"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "фотограф, перший офіційний британський фотограф на Західному фронті",
+    "en": "photographer, first British official photographer on the Western Front"
+  },
+  "summary": {
+    "uk": "Британський фотограф, який знімав Першу світову війну за дорученням влади.",
+    "en": "British photographer who covered the First World War as an official photographer."
+  },
+  "bio": {
+    "uk": "Ернест Брукс — британський фотограф. До Першої світової війни працював у газеті Daily Mirror. 1916 року став першим офіційним британським фотографом на Західному фронті й отримав звання лейтенанта.\n\nЗа війну зробив близько 4400 знімків на Західному фронті, в Італії та на Дарданеллах. Знімав, зокрема, битву на Соммі.",
+    "en": "Ernest Brooks was a British photographer. Before the First World War he worked for the Daily Mirror. In 1916 he became the first British official photographer on the Western Front, with the rank of lieutenant.\n\nDuring the war he took about 4,400 photographs on the Western Front, in Italy and in the Dardanelles, including pictures of the Battle of the Somme."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Ernest Brooks (photographer)"
+    ],
+    "check": [
+      "Brooks"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Royal British Legion: Photography in WW1",
+      "url": "https://www.britishlegion.org.uk/get-involved/remembrance/teaching-remembrance/photography_in-ww1"
+    },
+    {
+      "title": "Gale Review: Newspaper coverage from the Christmas truce",
+      "url": "https://review.gale.com/2017/04/20/newspaper-coverage-from-the-christmas-truce-1914/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.britishlegion.org.uk/get-involved/remembrance/teaching-remembrance/photography_in-ww1",
+    "quote": "The first and most prominent was Ernest Brooks."
+  },
+  "updated": "2026-12-28"
+}

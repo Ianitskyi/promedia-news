@@ -5312,6 +5312,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ernest-brooks",
+    "tag": "Ернест Брукс",
+    "aliases": [],
+    "name": {
+      "uk": "Ернест Брукс",
+      "en": "Ernest Brooks"
+    },
+    "role": {
+      "uk": "фотограф, перший офіційний британський фотограф на Західному фронті",
+      "en": "photographer, first British official photographer on the Western Front"
+    },
+    "summary": {
+      "uk": "Британський фотограф, який знімав Першу світову війну за дорученням влади.",
+      "en": "British photographer who covered the First World War as an official photographer."
+    }
+  },
+  {
     "slug": "ernest-hemingway",
     "tag": "Ернест Гемінґвей",
     "aliases": [
