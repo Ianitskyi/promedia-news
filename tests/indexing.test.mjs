@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { renderArticlePage, renderHomepage } from "../src/lib/render.js";
 import { handlePublicRoute } from "../src/routes/public.js";
+import { markdownToHtml } from "../src/lib/markdown.js";
 import { publishedSources } from "../shared/published-links.mjs";
 
 const baseUrl = "https://news.promedia.report";
@@ -47,4 +48,16 @@ test("Tag pages with one or two stories are noindex, three or more are indexed",
 test("Profile sources never expose our unpublished articles", () => {
   const src = ["https://news.promedia.report/article/live", "https://news.promedia.report/en/article/draft", "https://news.promedia.report/article/draft", "https://example.org/article/draft"].map(url => ({ url }));
   assert.deepEqual(publishedSources(src, new Set(["live"])).map(s => s.url), [src[0].url, src[3].url]);
+});
+
+test("Links to People and Brands profiles in article text go straight to the final address", () => {
+  const href = (url) => markdownToHtml(`**[Ім'я](${url})**`).match(/href="([^"]+)"/)[1];
+  for (const host of ["people", "brands"]) {
+    const base = `https://${host}.promedia.report`;
+    assert.equal(href(`${base}/nadia-kelm`), `${base}/nadia-kelm/`);
+    assert.equal(href(`${base}/en/nadia-kelm`), `${base}/en/nadia-kelm/`);
+    assert.equal(href(`${base}/nadia-kelm#sources`), `${base}/nadia-kelm/#sources`);
+    for (const same of [`${base}/`, `${base}/en/nadia-kelm/`, `${base}/sitemap.xml`]) assert.equal(href(same), same);
+  }
+  assert.equal(href("https://example.com/nadia-kelm"), "https://example.com/nadia-kelm");
 });

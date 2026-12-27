@@ -9,6 +9,10 @@ export function escapeHtml(value) {
   }[ch]));
 }
 
+// Картки «Людей» і «Брендів» відкриваються лише зі скісною рискою в кінці; без неї — зайве
+// переспрямування (307) для читача й Google. Дописуємо риску під час показу, тексти не змінюємо.
+const profileUrl = (url) => url.replace(/^(https:\/\/(?:people|brands)\.promedia\.report(?:\/[a-z0-9-]+)+)(?=$|[?#])/, "$1/");
+
 function inline(text) {
   let out = escapeHtml(text);
   // Keep URLs and image descriptions outside inline formatting rules.
@@ -21,7 +25,7 @@ function inline(text) {
     (_, alt, url) => token('<img src="' + url + '" alt="' + alt + '" loading="lazy" />'));
   // посилання: [text](url)
   out = out.replace(/\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)/g,
-    (_, label, url) => token('<a href="' + url + '" target="_blank" rel="noopener">' + formatInline(label) + '</a>'));
+    (_, label, url) => token('<a href="' + profileUrl(url) + '" target="_blank" rel="noopener">' + formatInline(label) + '</a>'));
   // пошта: [text](mailto:адреса) — відкривається в поштовій програмі, без нової вкладки
   out = out.replace(/\[([^\]]+)\]\((mailto:[^\s()@]+@[^\s()@]+)\)/g,
     (_, label, url) => token('<a href="' + url + '">' + formatInline(label) + '</a>'));
