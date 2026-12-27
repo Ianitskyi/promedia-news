@@ -1,15 +1,20 @@
 <!DOCTYPE html>
 <html lang="uk">
 <head>
+<!-- Згенеровано ficus-site/build.py, вручну не правити. -->
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
-<title>Редакційний фікус</title>
-<meta name="description" content="Гра від ПроМедіа: поливайте редакційний фікус щодня 7 днів поспіль і подивіться, що буде далі. Подбайте про фікус. Подбайте про себе.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Редакційний фікус: таймер для роботи</title>
+<script>
+// Особистий ключ прибираємо з адреси до завантаження аналітики.
+{ const h = location.hash, m = /^#k=([a-z0-9]{24})$/.exec(h); window.FICUS_TEST = h === '#test'; if (m) { window.FICUS_KEY = m[1]; history.replaceState(null, '', location.pathname); } }
+</script>
+<meta name="description" content="Безкоштовний таймер помодоро й облік часу від ПроМедіа: працюйте 25 хвилин, у перерві поливайте фікус і дивіться, скільки часу пішло на кожен проєкт. Без реєстрації.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ПроМедіа">
 <meta property="og:url" content="https://ficus.promedia.report/">
-<meta property="og:title" content="Редакційний фікус">
-<meta property="og:description" content="Гра від ПроМедіа: поливайте редакційний фікус щодня 7 днів поспіль і подивіться, що буде далі. Подбайте про фікус. Подбайте про себе.">
+<meta property="og:title" content="Редакційний фікус: таймер для роботи">
+<meta property="og:description" content="Безкоштовний таймер помодоро й облік часу від ПроМедіа: працюйте 25 хвилин, у перерві поливайте фікус і дивіться, скільки часу пішло на кожен проєкт. Без реєстрації.">
 <meta property="og:image" content="https://ficus.promedia.report/img/og-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -23,46 +28,45 @@
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css">
+<link rel="stylesheet" href="/style.css?v=2">
 </head>
 <body>
-<!-- Розмітка однакова для / та /en/; тексти підставляє app.js. Змінюючи одну сторінку, змініть і другу. -->
-<div class="stage" id="stage">
-<div class="set" data-k="s1"><img class="bg" data-src="/img/s1.webp" alt="Маленький живець фікуса в горщику на редакційному столі"><img class="pl" data-src="/img/s1p.webp" alt=""></div>
-<div class="set" data-k="s1w"><img class="bg" data-src="/img/s1w.webp" alt="Живець фікуса з пожовклим листям"><img class="pl" data-src="/img/s1wp.webp" alt=""></div>
-<div class="set" data-k="s2"><img class="bg" data-src="/img/s2.webp" alt="Молодий фікус на редакційному столі"><img class="pl" data-src="/img/s2p.webp" alt=""></div>
-<div class="set" data-k="s2w"><img class="bg" data-src="/img/s2w.webp" alt="Молодий фікус із пожовклим листям"><img class="pl" data-src="/img/s2wp.webp" alt=""></div>
-<div class="set" data-k="s3"><img class="bg" data-src="/img/s3.webp" alt="Дорослий фікус каучуконосний на редакційному столі"><img class="pl" data-src="/img/s3p.webp" alt=""></div>
-<div class="set" data-k="s3w"><img class="bg" data-src="/img/s3w.webp" alt="Фікус із жовтим обвислим листям"><img class="pl" data-src="/img/s3wp.webp" alt=""></div>
-<div class="set" data-k="s4"><img class="bg" data-src="/img/s4.webp" alt="Розкішний пишний фікус на редакційному столі"><img class="pl" data-src="/img/s4p.webp" alt=""></div>
-<div class="set" data-k="s4w"><img class="bg" data-src="/img/s4w.webp" alt="Великий фікус із пожовклим листям"><img class="pl" data-src="/img/s4wp.webp" alt=""></div>
-<div class="soil" id="soil"></div>
-<div id="drops"></div>
-<canvas id="dust"></canvas>
+<div id="app">
+<div id="pane"><div id="stage">
+<div class="set on"><img src="/img/s1.webp" alt="Маленький живець фікуса в горщику на редакційному столі"><img class="pl" src="/img/s1p.webp" alt=""></div>
+<div class="set"><img data-src="/img/s2.webp" alt="Молодий фікус на редакційному столі"><img class="pl" data-src="/img/s2p.webp" alt=""></div>
+<div class="set"><img data-src="/img/s3.webp" alt="Дорослий фікус на редакційному столі"><img class="pl" data-src="/img/s3p.webp" alt=""></div>
+<div class="set"><img data-src="/img/s4.webp" alt="Розкішний фікус на редакційному столі"><img class="pl" data-src="/img/s4p.webp" alt=""></div>
+<div class="soil" id="soil"></div><div id="drops"></div>
+</div><p id="ai">Зображення згенероване ШІ</p></div>
+<div id="main">
+<header><div><h1>Редакційний фікус</h1><p id="grow">&nbsp;</p></div>
+<div class="r"><a id="lang" href="/en/" hreflang="en" aria-label="English version">EN</a>
+<button id="gear" aria-label="Налаштування"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button></div></header>
+<div id="msg" role="status"></div>
+<section id="ctl">
+<p id="phase">Завантажую…</p>
+<div id="clock" role="timer">25:00</div>
+<div class="track"><i id="prog"></i></div>
+<div id="chips" role="group" aria-label="Проєкт"></div>
+<div class="row"><button class="go" id="a" disabled>Почати</button><button id="b" hidden></button></div>
+<button id="sum"><span id="sumT"></span><span>Мій час</span></button>
+<a class="by" href="https://promedia.report/">Інструмент ГО «ПроМедіа»</a>
+<noscript><p>Щоб таймер працював, увімкніть JavaScript.</p></noscript>
+</section>
 </div>
-<header class="top">
-<div><h1>Редакційний фікус</h1><p class="slog">Подбайте про фікус.<br>Подбайте про себе.</p></div>
-<div class="chip"><b id="st">&nbsp;</b><span id="lv"></span><div class="bar"><i id="hp"></i></div><a class="lang" href="/en/" hreflang="en">EN</a></div>
-</header>
-<div class="note">Зображення згенероване ШІ</div>
-<footer class="bot">
-<p class="msg" id="msg"></p>
-<div class="prog" aria-live="polite"><div class="dots" id="dots"></div><span id="pt"></span></div>
-<div class="btns">
-<button class="w" id="water">Полити</button>
-<button class="ic" id="shareBtn" hidden aria-label="Поділитися фікусом"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 15V3M7 8l5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg></button>
-<button class="ic" id="snd" aria-pressed="true"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"/><path id="wv" d="M16 9a4 4 0 0 1 0 6M18.5 6.5a8 8 0 0 1 0 11"/><path id="mx2" d="M16 9l5 6M21 9l-5 6" style="display:none"/></svg></button>
+<section id="sheet" aria-label="Мій час">
+<div class="bar"><h2>Мій час</h2><button id="shut">Закрити</button></div>
+<div class="seg" id="seg"><button data-v="day">День</button><button data-v="week">Тиждень</button><button data-v="month">Місяць</button></div>
+<div class="bar nav"><button id="prev" aria-label="Назад">‹</button><span id="per"></span><button id="next" aria-label="Вперед">›</button></div>
+<p id="tot"></p><p id="cnt"></p><div id="bars"></div>
+<div class="acts"><button id="add">Додати час вручну</button><button id="csv">Завантажити таблицю</button></div>
+<div id="list"></div>
+<p id="where"></p>
+<p id="foot">Маєте хвилину під час перерви? Знайдіть улюблене медіа на <a href="https://communities.promedia.report/">Карті медійних спільнот</a> і підтримайте його.</p>
+</section>
 </div>
-<div class="test" id="test"><button id="plus">Тест: +1 день</button><button id="reset">Тест: скинути</button></div>
-<a class="by" href="https://promedia.report/">Гра ГО «ПроМедіа»</a>
-</footer>
-<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mt">
-<div class="card"><div class="badge" id="mb"></div><h2 id="mt"></h2><div id="mx"></div>
-<a class="btn" id="ml" href="#" target="_blank" rel="noopener" hidden></a>
-<button class="btn" id="copy" hidden>Скопіювати посилання</button>
-<button id="mc"></button>
-<button id="m2" hidden></button></div>
-</div>
-<script src="/app.js"></script>
+<div id="modal"><form id="card" role="dialog" aria-modal="true" aria-labelledby="ct"></form></div>
+<script src="/app.js?v=2"></script>
 </body>
 </html>
