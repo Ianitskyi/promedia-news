@@ -1,0 +1,57 @@
+{
+  "slug": "hrechka",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Гречка",
+    "en": "Grechka"
+  },
+  "sort": {
+    "uk": "Гречка",
+    "en": "Grechka"
+  },
+  "match": [
+    "«Гречка»",
+    "«Гречки»",
+    "«Гречку»",
+    "«Гречці»",
+    "gre4ka.info"
+  ],
+  "type": {
+    "uk": "українське регіональне онлайн-медіа",
+    "en": "Ukrainian regional online media outlet"
+  },
+  "summary": {
+    "uk": "Онлайн-медіа з Кропивницького, засноване 2008 року; пише про місцеву владу, публічні видатки, розвиток міста й права людини.",
+    "en": "Online media outlet from Kropyvnytskyi, Ukraine, founded in 2008; covers local government, public spending, urban development and human rights."
+  },
+  "bio": {
+    "uk": "«Гречка» — неприбуткове онлайн-медіа Кіровоградщини, яке видає громадська організація «КРОП-МЕДІАРУХ». Розвиває модель фінансування за підтримки читачів.\n\nУ грудні 2026 року редакція оголосила, що з 1 січня 2027 року припиняє оновлювати свій Telegram-канал через безпекові ризики й переходить у WhatsApp."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2008"
+    ],
+    [
+      "Місто",
+      "Кропивницький"
+    ]
+  ],
+  "website": "https://gre4ka.info/",
+  "atlas": [
+    "atlas-570a59b65b5dba"
+  ],
+  "sources": [
+    {
+      "title": "Journalismfund Europe: Grechka",
+      "url": "https://journalismfund.eu/media/grechka"
+    },
+    {
+      "title": "«Гречка» закриває Telegram-канал",
+      "url": "https://gre4ka.info/suspilstvo/grechka-zakryvaye-telegram-kanal-i-perehodyt-u-whatsapp/"
+    }
+  ],
+  "updated": "2026-12-27"
+}
