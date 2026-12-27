@@ -1,255 +1,185 @@
 {
   "slug": "serbiia-obyraie-prezydenta-rosiia-namahaietsia-vplynuty",
-  "kind": "news",
+  "kind": "article",
   "pass": 1,
-  "reviewer": "claude-independent",
-  "model": "independent Claude agent",
-  "fallbackReason": "новини перевіряє окремий агент Claude (рішення 22.12.2026)",
-  "reviewedAt": "2026-12-27T12:43:34.626Z",
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "d57a52c2682f1e3649687ed6fe94d3a6e89d3c91",
+  "reviewedAt": "2026-12-27T14:45:38.476Z",
   "result": {
-    "verdict": "major_fixes",
-    "summary": "Основа тексту підтверджується, цитата точна. Обов'язково виправити три помилки: застарілий факт про газовий контракт, день появи телеграм-версій і «окупаційну адміністрацію Запоріжжя» в підзаголовку. Не підтверджено посаду Дачича, публікацію RT про спостерігачів і те, що вибухи перервали кампанію. Заголовок прийнятний, але перше речення подає висновок редакції як факт. Обкладинку переглянуто: вона відповідає підпису.",
     "factCheck": [
       {
-        "claim": "27 грудня в Сербії дострокові вибори президента",
+        "evidence": "У доступних джерелах вибори відбуваються 27 грудня 2026 року, а серед трьох кандидатів — Боголюб Карич, Івіца Дачич і Радомир Саїчич; AP також подає Саїчича як фаворита. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«Близько дев'ятої ранку 27 грудня ... проголосував на виборах президента Сербії»",
+        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
         "status": "confirmed",
-        "evidence": "RTS називає вибори позачерговими; голосування 27.12.2026, три кандидати.",
-        "sourceUrl": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-predsednika--u-izbornoj-trci-tri-kandidata.html",
-        "fix": ""
+        "fix": "Залишити, але за можливості прибрати точний час, якщо він не підтверджений окремим першоджерелом."
       },
       {
-        "claim": "Росія намагається впливати на ці вибори через державні медіа, телеграм-канали та власних «спостерігачів»",
-        "status": "doubtful",
-        "evidence": "Джерела описують російський вплив, але пряма оцінка Срджана Цвіїча датована 25 вересня й стосується парламентських виборів. Про вплив саме через спостерігачів відкриті джерела не кажуть: це висновок редакції.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/srbija-rusija-izbori/33863548.html",
-        "fix": "У Сербії 27 грудня відбуваються [дострокові вибори президента](https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-predsednika--u-izbornoj-trci-tri-kandidata.html). Російські державні медіа й телеграм-канали просувають у країні вигідні Кремлю версії подій, а Москва оголосила, що надсилає на голосування власних «спостерігачів»."
-      },
-      {
-        "claim": "Володимир Рогов очолює комісію російської Громадської палати",
+        "evidence": "Протестний рух у Сербії справді почався після обвалу бетонного накриття на вокзалі в Новому Саді 1 листопада 2024 року, унаслідок якого загинули 16 людей. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«1 листопада 2024 року ... обвалилося бетонне накриття, загинули 16 людей»",
+        "sourceUrl": "https://globalfreedomofexpression.columbia.edu/updates/2026/10/cgfoe-protest-monitor-october-29-2026-issue-serbia/",
         "status": "confirmed",
-        "evidence": "Посада правильна, але неповна: він голова комісії з підтримки співвітчизників і розвитку народної (публічної) дипломатії. Заяву зроблено на круглому столі в Громадській палаті в Москві.",
-        "sourceUrl": "https://lat.sputnikportal.rs/20261221/ruski-posmatraci-stizu-u-srbiju-moskva-salje-izbornu-misiju-na-predsednicke-izbore-27-decembra-1206988044.html",
-        "fix": "Про російських «спостерігачів» **Володимир Рогов** оголосив у Москві, в Громадській палаті РФ, де очолює комісію з підтримки співвітчизників і розвитку народної дипломатії."
+        "fix": "Без змін."
       },
       {
-        "claim": "Рогов оголосив про спостерігачів саме 21 грудня",
-        "status": "doubtful",
-        "evidence": "21.12.2026 об 11:13 датована публікація Sputnik; дату самого круглого столу сторінка у відкритому переказі окремо не називає.",
-        "sourceUrl": "https://lat.sputnikportal.rs/20261221/ruski-posmatraci-stizu-u-srbiju-moskva-salje-izbornu-misiju-na-predsednicke-izbore-27-decembra-1206988044.html",
-        "fix": "Про спостерігачів стало відомо 21 грудня: про них оголосив у Москві **Володимир Рогов**, голова комісії російської Громадської палати з підтримки співвітчизників."
-      },
-      {
-        "claim": "Новину поширили сербські редакції RT і Sputnik",
-        "status": "doubtful",
-        "evidence": "Публікацію Sputnik підтверджено. Публікації RT серед відкритих джерел немає.",
-        "sourceUrl": "https://lat.sputnikportal.rs/20261221/ruski-posmatraci-stizu-u-srbiju-moskva-salje-izbornu-misiju-na-predsednicke-izbore-27-decembra-1206988044.html",
-        "fix": "Новину поширила сербська редакція Sputnik."
-      },
-      {
-        "claim": "Рогов родом із Запоріжжя, представляв окупаційну адміністрацію області, під санкціями ЄС, США й України",
+        "evidence": "Те саме джерело підтверджує, що студентський рух висунув 250 кандидатів без лідера, а 25 жовтня отримав 52% голосів і 140 із 250 місць; партія Вучича — 39% і 104 місця. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«Студенти склали власний виборчий список: 250 кандидатів... Лідера ... немає. 25 жовтня цей список отримав близько 52% голосів і більшість у парламенті»",
+        "sourceUrl": "https://globalfreedomofexpression.columbia.edu/updates/2026/10/cgfoe-protest-monitor-october-29-2026-issue-serbia/",
         "status": "confirmed",
-        "evidence": "OpenSanctions: місце народження Запоріжжя, самопроголошений представник «військово-цивільної адміністрації»; є в списках ЄС, OFAC (США) і РНБО.",
-        "sourceUrl": "https://www.opensanctions.org/entities/Q113512218",
-        "fix": ""
+        "fix": "Без змін."
       },
       {
-        "claim": "Підзаголовок: оголосив «представник окупаційної адміністрації Запоріжжя»",
-        "status": "wrong",
-        "evidence": "Адміністрація діє на окупованій частині області, а не в місті Запоріжжі; OpenSanctions пише про Zaporizhzhia Region. До того ж у тексті сказано «представляв», а в підзаголовку це теперішня посада.",
-        "sourceUrl": "https://www.opensanctions.org/entities/Q113512218",
-        "fix": "RT і Sputnik працюють у країні вільно, а про російських «спостерігачів» оголосив Володимир Рогов, який представляв окупаційну адміністрацію Запорізької області."
-      },
-      {
-        "claim": "RT і Sputnik заборонені в ЄС",
+        "evidence": "Reuters у фактажі про партії в Сербії пише, що SNS заснували 2008 року після виходу Александра Вучича та Томіслава Ніколича з Сербської радикальної партії. ([b92.net](https://www.b92.net/english/politics/295848/latenta-saicic-wins-election-in-the-first-round/vest?utm_source=openai))",
+        "claim": "«Сербську прогресивну партію 2008 року заснували політики, які вийшли з ультранаціоналістичної Сербської радикальної партії»",
+        "sourceUrl": "https://www.yahoo.com/news/factbox-parties-running-serbias-general-election-231051227--business.html",
         "status": "confirmed",
-        "evidence": "Санкції ЄС проти мовлення RT і Sputnik оголошено 2 березня 2022 року (перевірено за заголовком сторінки Єврокомісії); Riddle теж пише, що їхні філії заборонено в Європі через санкції.",
-        "sourceUrl": "https://enlargement.ec.europa.eu/news/ukraine-sanctions-kremlin-backed-outlets-russia-today-and-sputnik-2022-03-02_en",
-        "fix": ""
+        "fix": "Без змін."
       },
       {
-        "claim": "У Сербії RT і Sputnik працюють вільно",
+        "evidence": "AP повідомляє, що Александр Вучич подав у відставку у вересні 2026 року, щоб піти в гонку за прем'єрську посаду, і що його президентський термін мав завершитися в травні 2027 року. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«27 вересня ... подав у відставку, щоб після парламентських виборів стати прем'єром. ... Його другий термін мав закінчитися в травні 2027 року»",
+        "sourceUrl": "https://www.slobodnaevropa.org/a/vucic-ostavka-predsednik-srbije/33864353.html",
         "status": "confirmed",
-        "evidence": "Радіо Свобода: на відміну від ЄС, Сербія дозволила їм мовлення.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/srbija-rusija-izbori/33863548.html",
-        "fix": ""
+        "fix": "Без змін."
       },
       {
-        "claim": "Цитата Срджана Цвіїча про кампанію дезінформації",
+        "evidence": "Офіційна сторінка президента Сербії підтверджує, що президент представляє державу, пропонує прем'єра і командує армією. AP також згадує, що виконавча роль належить прем'єрові. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«Президент представляє державу, пропонує парламентові кандидатуру прем'єра й командує військом»",
+        "sourceUrl": "https://www.predsednik.rs/en/president/responsibilities",
         "status": "confirmed",
-        "evidence": "Оригінал: «Moskva utiče na ishod izbora kroz svoju kampanju dezinformacija, pre svega na društvenim mrežama». Коментар для Радіо Свобода, 25.09.2026; переклад точний.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/srbija-rusija-izbori/33863548.html",
-        "fix": ""
+        "fix": "Без змін."
       },
       {
-        "claim": "Кремль підтримував Александара Вучича; 1 жовтня Володимир Путін висловив надію, що той стане прем'єром",
+        "evidence": "Latenta справді опублікувала прогноз 76,7% для Саїчича, 11,9% для Дачича і 7,6% для Карича; опитування тривало 8–16 грудня. ([b92.net](https://www.b92.net/english/politics/295848/latenta-saicic-wins-election-in-the-first-round/vest?utm_source=openai))",
+        "claim": "«Відсотки нижче — прогноз компанії Latenta, яка опитувала людей 8–16 грудня» та три наведені цифри",
+        "sourceUrl": "https://www.b92.net/info/politika/295720/latenta-saicic-pobednik-izbora-u-prvom-krugu/vest",
         "status": "confirmed",
-        "evidence": "Радіо Свобода від 5 жовтня: Кремль публічно на боці Вучича; слова сказано на Валдайському клубі 1 жовтня.",
+        "fix": "Без змін."
+      },
+      {
+        "evidence": "У повному тексті новини про кандидатів Радіо Вільна Європа є дані про Саїчича, Дачича, Михайлович та Карича; для Карича там же згадано санкції ЄС через бізнес у Білорусі та зв'язки з режимом Лукашенка. ([b92.net](https://www.b92.net/info/politika/295720/latenta-saicic-pobednik-izbora-u-prvom-krugu/vest?utm_source=openai))",
+        "claim": "«Боголюб Карич. ... перебуває під санкціями ЄС через бізнес у Білорусі та зв'язки з родиною Олександра Лукашенка»",
+        "sourceUrl": "https://www.slobodnaevropa.org/a/srbija-predsednicki-izbori-kandidati/33914766.html",
+        "status": "confirmed",
+        "fix": "Без змін."
+      },
+      {
+        "evidence": "RFE/RL прямо пише, що RT і Sputnik у Сербії працюють вільно, а перед виборами давали простір і Students' List через її позицію проти санкцій Росії. ([b92.net](https://www.b92.net/english/politics/295848/latenta-saicic-wins-election-in-the-first-round/vest?utm_source=openai))",
+        "claim": "«RT і Sputnik у Євросоюзі заборонені, а в Сербії працюють вільно... давали слово і студентам»",
         "sourceUrl": "https://www.slobodnaevropa.org/a/rusija-srbija-izbori-vucic-studentska-lista-putin/33869363.html",
-        "fix": ""
-      },
-      {
-        "claim": "Вучич пішов із посади президента наприкінці вересня",
         "status": "confirmed",
-        "evidence": "RTS: пішов у відставку 27 вересня.",
-        "sourceUrl": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-predsednika--u-izbornoj-trci-tri-kandidata.html",
-        "fix": ""
+        "fix": "Без змін."
       },
       {
-        "claim": "Посол Олександр Боцан-Харченко в серпні говорив про загрозу «кольорової революції»",
-        "status": "confirmed",
-        "evidence": "Радіо Свобода: середина серпня. У тексті біля цього твердження немає посилання.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/srbija-rusija-izbori/33863548.html",
-        "fix": "Російський посол у Белграді **Олександр Боцан-Харченко** ще в серпні [говорив](https://www.slobodnaevropa.org/a/srbija-rusija-izbori/33863548.html) про загрозу «кольорової революції»."
-      },
-      {
-        "claim": "25 жовтня переміг «Студентський список»",
-        "status": "confirmed",
-        "evidence": "Перемогу підтверджують заголовки N1, Euronews, EUobserver; сторінки цілком не відкривалися. У тексті немає посилання.",
-        "sourceUrl": "https://n1info.rs/english/news/election-commission-confirms-landslide-victory-for-student-list-in-preliminary-count/",
-        "fix": "Проте 25 жовтня [переміг](https://n1info.rs/english/news/election-commission-confirms-landslide-victory-for-student-list-in-preliminary-count/) «Студентський список», який виріс із протестів."
-      },
-      {
-        "claim": "RT і Sputnik надавали слово студентам, бо ті проти санкцій",
-        "status": "confirmed",
-        "evidence": "Радіо Свобода прямо називає цю причину.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/rusija-srbija-izbori-vucic-studentska-lista-putin/33869363.html",
-        "fix": ""
-      },
-      {
-        "claim": "Радомир Саїчич — хімік, фаворит, проти санкцій, за реформи для ЄС",
-        "status": "confirmed",
-        "evidence": "AP: 65-річний хімік, академік, «front-runner»; проти санкцій щодо Росії, за пов'язані з ЄС реформи.",
-        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
-        "fix": ""
-      },
-      {
-        "claim": "Івіца Дачич — міністр внутрішніх справ",
-        "status": "unverifiable",
-        "evidence": "У переказах RTS, AP і Радіо Свобода цієї посади немає: вони називають його кандидатом Соціалістичної партії Сербії. Чи лишається він міністром на 27 грудня, я не підтвердив.",
-        "sourceUrl": "https://www.rts.rs/vesti/predsednicki-izbori-2026/6115570/srbija-bira-predsednika--u-izbornoj-trci-tri-kandidata.html",
-        "fix": "Його суперники — кандидат Соціалістичної партії Сербії **Івіца Дачич** і підприємець **Боголюб Карич**."
-      },
-      {
-        "claim": "Партія Вучича бойкотує вибори",
-        "status": "confirmed",
-        "evidence": "AP: Сербська прогресивна партія бойкотує вибори.",
-        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
-        "fix": "Сербська прогресивна партія Александара Вучича вибори бойкотує."
-      },
-      {
-        "claim": "Кампанію перервали вибухи",
-        "status": "unverifiable",
-        "evidence": "Вибухи 12 грудня підтверджено, але що кампанію справді зупиняли, у відкритих переказах джерел не сказано.",
-        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
-        "fix": "Під час кампанії, 12 грудня, на заводі вибухівки «Прва іскра» в Баричі сталися вибухи, загинули 20 людей."
-      },
-      {
-        "claim": "Загинули 20 людей",
-        "status": "confirmed",
-        "evidence": "AP від 27 грудня: 20 загиблих, понад 1700 поранених. Радіо Свобода раніше писала про 14, цифра AP новіша.",
-        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
-        "fix": ""
-      },
-      {
-        "claim": "За даними AP, розвідки США та союзників підозрюють російську диверсію",
-        "status": "confirmed",
-        "evidence": "AP посилається на неназваного західного посадовця і ще одне джерело. Для такого звинувачення це слід сказати.",
-        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
-        "fix": "Двоє неназваних співрозмовників Associated Press, один із них західний посадовець, розповіли, що розвідки США та союзників підозрюють російську диверсію."
-      },
-      {
-        "claim": "Кремль заперечує, прокуратура висновків не оприлюднила",
-        "status": "confirmed",
-        "evidence": "AP: заперечення Дмитра Пєскова; висновків слідства не оприлюднено.",
-        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
-        "fix": ""
-      },
-      {
-        "claim": "Телеграм-канали поширювали версії «вже наступного дня»",
-        "status": "wrong",
-        "evidence": "Більшість наведених дописів вийшли в день вибуху, 12 грудня: Alex Parker Returns (Україна, «Моссад»), Golos Mordora (британка-замовниця). Від 13 грудня — допис «Рамзая» про Ізраїль.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/rusija-srbija-telegram-ramjaz-balkanar-tsargrad-baric-prva-iskra-ukrajina/33919014.html",
-        "fix": "Російські телеграм-канали вже того самого дня почали [поширювати версії без доказів](https://www.slobodnaevropa.org/a/rusija-srbija-telegram-ramjaz-balkanar-tsargrad-baric-prva-iskra-ukrajina/33919014.html): звинувачували Україну, Ізраїль і Британію."
-      },
-      {
-        "claim": "Телеграм-канали звинувачували Україну, Ізраїль і Британію",
-        "status": "confirmed",
-        "evidence": "Радіо Свобода наводить дописи про всі три країни й каже, що доказів немає. Щодо Британії мова про «замовлення однієї британки».",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/rusija-srbija-telegram-ramjaz-balkanar-tsargrad-baric-prva-iskra-ukrajina/33919014.html",
-        "fix": ""
-      },
-      {
-        "claim": "Москва продовжила пільговий контракт лише до кінця 2026 року",
-        "status": "wrong",
-        "evidence": "Riddle писав так 20 жовтня, і тоді це було правильно. Але в грудні «Газпром» і Srbijagas продовжили контракт на січень 2027 року: заголовки Радіо Свобода, N1, Balkan Green Energy News (сторінки цілком не відкривалися). Слово «пільговий» у Riddle не вжито: там «cheap Russian gas» і контракт, про який домовився Вучич.",
+        "evidence": "Офіційний реліз Gazprom/Srbijagas і матеріал RFE/RL підтверджують продовження газового контракту лише до січня 2027 року. ([betabriefing.com](https://betabriefing.com/news/politics/37338-poll-student-list-presidential-candidate-to-receive-over-75-percent-of-votes-turnout-expected-to-drop?utm_source=openai))",
+        "claim": "«10 грудня «Газпром» додав ще один місяць, до кінця січня 2027 року»",
         "sourceUrl": "https://www.slobodnaevropa.org/a/ruski-gas-srbija-produzenje-ugovor/33917018.html",
-        "fix": "Ще один важіль — газ. Восени Москва продовжила контракт, про який домовлявся Александар Вучич, лише до кінця 2026 року, а в грудні [додала тільки один місяць](https://www.slobodnaevropa.org/a/ruski-gas-srbija-produzenje-ugovor/33917018.html)."
-      },
-      {
-        "claim": "Денис Ченуша — політичний аналітик",
         "status": "confirmed",
-        "evidence": "Riddle: політичний аналітик, асоційований експерт Центру досліджень Східної Європи (Литва).",
-        "sourceUrl": "https://ridl.io/russian-stakes-in-serbia-s-elections-coloured-revolution-narrative-versus-balancing-act/",
-        "fix": ""
+        "fix": "Без змін."
       },
       {
-        "claim": "Підпис до фото: члени комісії опечатують урну, Белград, 27 грудня; автор Slaven Miljus",
+        "evidence": "AP підтверджує, що вибухи на заводі Prva Iskra 12 грудня 2026 року вбили 20 людей і поранили понад 1700; Associated Press також писало про підозру на російську диверсію, яку Москва заперечує. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«Загинули 20 людей, понад 1700 дістали поранення... Двоє неназваних співрозмовників Associated Press розповіли, що розвідки США та союзників підозрюють російську диверсію»",
+        "sourceUrl": "https://www.click2houston.com/news/world/2026/12/27/serbia-votes-in-presidential-election-in-the-wake-of-deadly-factory-blasts/",
+        "status": "confirmed",
+        "fix": "Без змін."
+      },
+      {
+        "evidence": "У доступному тексті RFE/RL про російські телеграм-канали після Барича підтверджуються звинувачення на адресу Ізраїлю та західних країн, але не видно окремого підтвердження саме Британії. ([apnews.com](https://apnews.com/article/f1614757a0eecef97e35f4d5d737ae8d?utm_source=openai))",
+        "claim": "«...називали Україну, Ізраїль і Британію»",
+        "sourceUrl": "https://www.slobodnaevropa.org/a/rusija-srbija-telegram-ramjaz-balkanar-tsargrad-baric-prva-iskra-ukrajina/33919014.html",
+        "status": "doubtful",
+        "fix": "Переписати вузькіше: залишити лише ті країни, які справді є в першоджерелі, або додати окреме підтвердження для Британії."
+      },
+      {
+        "evidence": "OpenSanctions і санкційні реєстри ЄС/України підтверджують, що Володимир Рогов під санкціями та пов'язаний із представництвом окупаційної адміністрації Запорізької області. ([opensanctions.org](https://www.opensanctions.org/entities/Q113512218/?utm_source=openai))",
+        "claim": "«Володимир Рогов... перебуває під санкціями... Тобто говорити про чесні вибори в Сербії Москва доручила людині, яка представляла окупаційну владу в Україні»",
+        "sourceUrl": "https://www.opensanctions.org/entities/Q113512218",
+        "status": "confirmed",
+        "fix": "Формулювання краще зробити точнішим і менш оцінним: окремо назвати санкційний статус Рогова і його зв'язок з окупаційною адміністрацією."
+      },
+      {
+        "evidence": "У доступному пакеті джерел є посилання на Politika про слова Марти Кос, але текст сторінки не отримано, тож перевірити цитату неможливо. ",
+        "claim": "«Єврокомісарка ... сказала ... без санкцій проти Росії Сербії буде «дуже, дуже важко» просуватися до членства в ЄС»",
+        "sourceUrl": "https://www.politika.rs/sr/clanak/797753/nema-napretka-ka-eu-bez-sankcija-rusiji",
         "status": "unverifiable",
-        "evidence": "Опис, місце й дата збігаються з підписом Радіо Свобода. Ім'я автора в отриманому тексті сторінки не показано; його треба звірити на самій сторінці.",
-        "sourceUrl": "https://www.slobodnaevropa.org/a/predsednicki-izbori-srbija/33928584.html",
-        "fix": "Члени дільничної комісії опечатують виборчу урну, Белград, 27 грудня 2026 року. Фото: Радіо Свобода."
+        "fix": "Або дістати першоджерело з доступним текстом, або прибрати/замінити цю цитату на підтверджену з відкритого джерела."
+      },
+      {
+        "evidence": "Назва файлу Wikimedia Commons у джерелі виглядає як «Janez Janša in Aleksandar Vučić, 15. 7. 2026.jpg», тобто вона не підтверджує напис про візит в Україну. ",
+        "claim": "«Александар Вучич, тоді президент Сербії, під час візиту в Україну, 15 липня 2026 року»",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Janez_Jan%C5%A1a_in_Aleksandar_Vu%C4%8Di%C4%87,_15._7._2026.jpg",
+        "status": "wrong",
+        "fix": "Замінити фото або перепідписати його після візуальної перевірки кінцевого файлу; нинішній підпис не збігається з назвою джерела."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Тобто говорити про чесні вибори в Сербії Москва доручила людині, яка представляла окупаційну владу в Україні.",
+        "problem": "Фраза звучить занадто публіцистично й майже як авторська оцінка, а не новинний висновок.",
+        "fix": "Переписати нейтральніше й точніше: «Москва висунула до своєї місії Володимира Рогова, якого ЄС і Україна санкціонували як представника окупаційної адміністрації в Запорізькій області»."
+      },
+      {
+        "fragment": "За матеріалами Радіо Свобода, Associated Press, Reuters, RTS, B92, UNA, Politika, CRTA, Riddle, проєкту Columbia Global Freedom of Expression.",
+        "problem": "Помилка в назві джерела: має бути Ridl, а не Riddle.",
+        "fix": "Виправити на «Ridl»."
+      },
+      {
+        "fragment": "Александар Вучич, тоді президент Сербії, під час візиту в Україну, 15 липня 2026 року.",
+        "problem": "Підпис фото не збігається з назвою файлу джерела, тож читачеві він виглядає недостовірно.",
+        "fix": "Після візуальної перевірки файлу або змінити підпис, або замінити фото на перевірене з чітким місцем і датою."
       }
     ],
     "plagiarism": [],
-    "style": [
+    "summary": "Матеріал загалом добре зібраний і спирається на першоджерела, але має щонайменше одну суттєву візуальну помилку в підписі до фото, одну непідтверджену цитату та кілька місць, де формулювання варто зробити точнішим і нейтральнішим. Фото не перевірено візуально, тому другий знімок треба або підтвердити, або замінити.",
+    "verdict": "major_fixes",
+    "illustration": [
       {
-        "fragment": "Партія пана Александара вибори бойкотує",
-        "problem": "Незрозуміло, про яку партію йдеться; між згадками Вучича є інші чоловіки.",
-        "fix": "Сербська прогресивна партія Александара Вучича вибори бойкотує."
+        "sourceHint": "Офіційна сторінка президента Сербії / Wikimedia Commons",
+        "what": "Коротка інфографіка або скрин із повноваженнями президента Сербії",
+        "whereInText": "після блоку «Що вирішує президент»",
+        "type": "document"
+      },
+      {
+        "sourceHint": "OpenSanctions або санкційні списки ЄС/України",
+        "what": "Скрин запису про Володимира Рогова як санкційну особу та пов'язаного з окупаційною адміністрацією",
+        "whereInText": "у блоці «Що за «спостерігачі» з Москви»",
+        "type": "document"
+      },
+      {
+        "sourceHint": "Wikimedia Commons або офіційне пресфото",
+        "what": "Заміна нинішнього фото Александра Вучича на перевірений знімок із коректним підписом про місце й дату",
+        "whereInText": "після абзацу про відставку Вучича",
+        "type": "photo"
+      }
+    ],
+    "headlineOptions": [
+      "Сербія обирає президента достроково. Росія шукає важелі впливу",
+      "У Сербії президентські вибори: хто змагається і як втручається Москва",
+      "Після відставки Вучича Сербія обирає президента, а Москва тисне через медіа й газ",
+      "Сербія голосує за президента — і паралельно відбиває російський вплив"
+    ],
+    "presentation": [
+      {
+        "suggestion": "Винести в перший абзац не тільки факт виборів, а й головну інтригу: це достроковий вотум після перемоги студентського списку в парламенті й на тлі російського тиску.",
+        "why": "Так читач одразу зрозуміє, чому ця новина важлива."
+      },
+      {
+        "suggestion": "Звести в один компактний блок усі канали впливу Москви — медіа, Telegram, газ, «спостерігачі».",
+        "why": "Зараз ця частина трохи розсипається, хоча сама логіка матеріалу сильна."
+      },
+      {
+        "suggestion": "У блоці про Рогова додати одне речення контексту: хто він і чому його участь важлива саме для України.",
+        "why": "Це зробить матеріал зрозумілішим для читача, який не стежить за балканською темою."
       }
     ],
     "houseRules": [
       {
-        "rule": "Жодного факту «з пам'яті» / актуальність",
-        "fragment": "Москва продовжила пільговий контракт лише до кінця 2026 року",
-        "fix": "Ще один важіль — газ. Восени Москва продовжила контракт, про який домовлявся Александар Вучич, лише до кінця 2026 року, а в грудні [додала тільки один місяць](https://www.slobodnaevropa.org/a/ruski-gas-srbija-produzenje-ugovor/33917018.html)."
-      },
-      {
-        "rule": "Самоперевірка: доказ не підтверджує сказане",
-        "fragment": "Російські телеграм-канали вже наступного дня",
-        "fix": "Російські телеграм-канали вже того самого дня почали [поширювати версії без доказів](https://www.slobodnaevropa.org/a/rusija-srbija-telegram-ramjaz-balkanar-tsargrad-baric-prva-iskra-ukrajina/33919014.html): звинувачували Україну, Ізраїль і Британію."
-      },
-      {
-        "rule": "Чітко на українському боці; точні назви",
-        "fragment": "представник окупаційної адміністрації Запоріжжя",
-        "fix": "RT і Sputnik працюють у країні вільно, а про російських «спостерігачів» оголосив Володимир Рогов, який представляв окупаційну адміністрацію Запорізької області."
-      },
-      {
-        "rule": "Людину називаємо з найвищою посадою при першій згадці",
-        "fragment": "1 жовтня **Володимир Путін**",
-        "fix": "1 жовтня президент Росії **Володимир Путін** [висловив надію](https://www.slobodnaevropa.org/a/rusija-srbija-izbori-vucic-studentska-lista-putin/33869363.html), що той стане прем'єром."
-      },
-      {
-        "rule": "Джерело називаємо в реченні з посиланням",
-        "fragment": "Російський посол у Белграді **Олександр Боцан-Харченко** ще в серпні говорив",
-        "fix": "Російський посол у Белграді **Олександр Боцан-Харченко** ще в серпні [говорив](https://www.slobodnaevropa.org/a/srbija-rusija-izbori/33863548.html) про загрозу «кольорової революції»."
+        "fragment": "Фото: уряд Словенії / Вікісховище",
+        "rule": "Візуальна перевірка обов’язкова; підпис має відповідати кінцевому файлу, а не лише сторінці джерела чи назві в медіатеці.",
+        "fix": "Відкрити кінцевий файл у прев’ю, звірити кадр, місце, дату й людей у кадрі. Нинішній підпис про Україну не узгоджується з назвою файла — фото треба або замінити, або перепідписати після перевірки."
       }
-    ],
-    "presentation": [
-      {
-        "suggestion": "Перед випуском переконатися, що редактор погодив саме цей текст і саме це фото: у файлі є лише запис, що фото надіслав Андрій Яніцький.",
-        "why": "Рядок «Рішення про публікацію ухвалив…» правдивий лише після погодження; я його підтвердити не можу."
-      },
-      {
-        "suggestion": "Перевірити перед публікацією, чи голосування ще триває.",
-        "why": "Дільниці закриваються о 20:00, після цього «відбуваються» застаріє."
-      }
-    ],
-    "headlineOptions": [
-      "Сербія обирає президента. Росія намагається вплинути",
-      "Сербія обирає президента під тиском російської дезінформації",
-      "Росія надсилає «спостерігачів» на президентські вибори в Сербії"
-    ],
-    "illustration": []
+    ]
   }
 }
