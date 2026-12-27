@@ -1,0 +1,147 @@
+{
+  "slug": "grindr-i-tinder-rozvyvaiut-vlasnyi-shi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T23:29:07.996Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено. Лишилися дві короткі: відмінок у першому реченні та Bumble — пояснити, що це, і дати джерело для «окремих ринків». Дослівну цитату Арісона, «Right now, yes» і перелік чотирьох застосунків пошук не підтвердив: він віддав лише заголовки, без уривків. Оригінали закриті; редактор про передруки знає.",
+    "factCheck": [
+      {
+        "claim": "Цитата Арісона про справжні зв'язки, розмови й людей",
+        "status": "unverifiable",
+        "evidence": "Переклад точно відповідає англійському тексту, який надала редакція. Сам англійський текст не побачено: видача дала лише заголовки. Global Dating Insights переказує близьку думку без слів про «зв'язки».",
+        "sourceUrl": "https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview",
+        "fix": ""
+      },
+      {
+        "claim": "Агента Muse від Meta Арісон наразі теж заблокував би",
+        "status": "unverifiable",
+        "evidence": "У видачі є заголовок Wisevoter «Grindr Will Block Meta's Muse AI Agent» (адреса з датою 05.12.2026), він узгоджується з текстом. Слів «Right now, yes» не побачено, сторінку не відкрито.",
+        "sourceUrl": "https://www.theverge.com/podcast/1041806/grindr-ceo-george-arison-gay-dating-lgbt-android-app-privacy-interview",
+        "fix": ""
+      },
+      {
+        "claim": "Tinder, Hinge, Match та OkCupid не дозволяють стороннім ШІ-інструментам спілкуватися без дозволу",
+        "status": "unverifiable",
+        "evidence": "У видачі є лише заголовок Business Insider «Dating apps don't want your AI wingman sliding into a stranger's DMs». Global Dating Insights (06.11.2026, за The New York Times) підтверджує обмеження для ШІ-агентів у застосунках Match Group, зокрема Tinder і Hinge. Match, OkCupid і «без дозволу» не підтверджено.",
+        "sourceUrl": "https://www.businessinsider.com/dating-apps-dont-want-ai-wingman-sliding-into-dms-2026-12",
+        "fix": ""
+      },
+      {
+        "claim": "Bumble планувала до кінця року на окремих ринках відмовитися від свайпів",
+        "status": "confirmed",
+        "evidence": "The Next Web: «in select markets during the fourth quarter». У TechCrunch, на який посилається абзац, ринків немає: лише останній квартал року.",
+        "sourceUrl": "https://thenextweb.com/news/bumble-men-first-move-messaging-change",
+        "fix": "Застосунок для знайомств Bumble планував до кінця року відмовитися на окремих ринках від свайпів — гортання анкет пальцем, [писало The Next Web](https://thenextweb.com/news/bumble-men-first-move-messaging-change). Про сам намір очільниця компанії **Вітні Вулф Герд** [оголосила в травні](https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/)."
+      },
+      {
+        "claim": "Grindr не хоче пускати сторонніх ШІ-агентів, натомість розвиває власний ШІ",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. GDI: Арісон проти необмеженого доступу сторонніх агентів і хоче покращувати спілкування власними ШІ-інструментами Grindr.",
+        "sourceUrl": "https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/",
+        "fix": ""
+      },
+      {
+        "claim": "Джордж Арісон — генеральний директор Grindr",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Підпис у листі: «George Arison Chairman and CEO».",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm",
+        "fix": ""
+      },
+      {
+        "claim": "17 листопада Grindr запустила Edge в усьому світі за 120 доларів на місяць",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Лист, оприлюднений до запуску: «launches globally on November 17», «introductory price of $120 per month». Сам запуск видно із заголовка релізу «Grindr announces global launch of EDGE» (сторінку не відкрито).",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Edge добирає анкети, оцінює сумісність і ймовірність відповіді, повертає до давніх розмов",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Лист описує рекомендації, Insights і Reconnect; GDI: Reconnect піднімає забуті розмови.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001820144/000182014426000039/shl2026_q3.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Chemistry у Tinder радить анкети за інтересами",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Текст Associated Press містить це твердження. Сторінка CTV News віддала лише заголовок і підпис AP, тож текст звірено за публікацією AP у The Washington Times.",
+        "sourceUrl": "https://www.washingtontimes.com/news/2026/jun/23/ai-chatbots-hit-dating-scene-becoming-lovelorns-modern-day-cyrano/",
+        "fix": ""
+      },
+      {
+        "claim": "Ідеї: ШІ-помічник, згенеровані фото профілю, агенти для інших місцевостей",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Усі три є в GDI.",
+        "sourceUrl": "https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/",
+        "fix": ""
+      },
+      {
+        "claim": "ШІ за півтора року втричі підвищив продуктивність розробників",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. GDI: потроєння за 18 місяців.",
+        "sourceUrl": "https://www.globaldatinginsights.com/featured/grindr-ceo-george-arison-monetisation-ai-healthcare/",
+        "fix": ""
+      },
+      {
+        "claim": "Вітні Вулф Герд оголосила про це в травні",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. TechCrunch, 7 травня 2026 року; першоджерело — її інтерв'ю Axios.",
+        "sourceUrl": "https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/",
+        "fix": ""
+      },
+      {
+        "claim": "Bumble розробляє Bee, яка розпитує про цінності й цілі",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. TechCrunch, 12 березня: Bee дізнається про цінності й цілі у стосунках; тоді був внутрішній пілот. Новішого статусу не встановлено. У тексті немає посилання.",
+        "sourceUrl": "https://techcrunch.com/2026/03/12/bumble-introduces-an-ai-dating-assistant-bee/",
+        "fix": ""
+      },
+      {
+        "claim": "64% і 47% серед самотніх американців 18–39 років",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Обидва числа є в Match Group; близько 1000 опитаних, 13 квітня – 8 травня 2026 року.",
+        "sourceUrl": "https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/",
+        "fix": ""
+      },
+      {
+        "claim": "Двоє з п'яти (40%) не зустрічалися б із користувачем ШІ-компаньйона",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Match Group: «Two in five»; TechCrunch: «About 40%».",
+        "sourceUrl": "https://techcrunch.com/2026/06/18/almost-half-of-u-s-singles-feel-negatively-about-ai-in-dating-match-says/",
+        "fix": ""
+      },
+      {
+        "claim": "Діаграми uk та en",
+        "status": "confirmed",
+        "evidence": "За першим проходом, повторно не звірено. Переглянуто: числа, вік, період і вибірка збігаються з Match Group, смуги пропорційні.",
+        "sourceUrl": "https://mtch.com/news/ai-is-everywhere-romance-is-still-off-limits/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "сторонніх ШІ-агентів — програми, які пишуть і діють замість людини",
+        "problem": "Прикладка має стояти в тому самому відмінку, що й «агентів».",
+        "fix": "сторонніх ШІ-агентів — програм, які пишуть і діють замість людини"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий; джерело підтверджує сказане",
+        "fragment": "Bumble планувала до кінця року на окремих ринках відмовитися від свайпів — гортання анкет пальцем. Очільниця компанії **Вітні Вулф Герд** [оголосила про це в травні](https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/).",
+        "fix": "Застосунок для знайомств Bumble планував до кінця року відмовитися на окремих ринках від свайпів — гортання анкет пальцем, [писало The Next Web](https://thenextweb.com/news/bumble-men-first-move-messaging-change). Про сам намір очільниця компанії **Вітні Вулф Герд** [оголосила в травні](https://techcrunch.com/2026/05/07/bumble-is-getting-rid-of-the-swipe-ceo-says/)."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Grindr і Tinder розвивають власний ШІ"
+    ],
+    "illustration": []
+  }
+}
