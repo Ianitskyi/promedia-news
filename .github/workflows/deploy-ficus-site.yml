@@ -1,6 +1,6 @@
 name: Deploy ficus.promedia.report
 
-# Гра «Редакційний фікус» / Newsroom Ficus — статичні файли з ficus-site/public і API збереження фікуса,
+# «Редакційний фікус» / Newsroom Ficus (таймер і облік часу) — статичні файли з ficus-site/public і API збереження,
 # розгортаються як окремий воркер promedia-ficus із власним субдоменом.
 on:
   push:
@@ -56,9 +56,12 @@ jobs:
             done
             echo "$p -> $code"; test "$code" = 200
           done
-          curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID" | grep -q 'id="water"'
-          # API: створити фікус і прочитати його назад.
-          d=$(date -u +%F)
-          id=$(curl -fsS --max-time 30 -X POST -H 'content-type: application/json' -d "{\"date\":\"$d\"}" "$base/api/ficus" | grep -oE '"id":"[a-z0-9]{12}"' | cut -d'"' -f4)
+          curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID" | grep -q 'id="clock"'
+          # API: створити сховище, зберегти запис, прочитати його й стерти за собою.
+          api="$base/api/timer"; json='content-type: application/json'
+          id=$(curl -fsS --max-time 30 -X POST -H "$json" -d '{}' "$api" | grep -oE '"id":"[a-z0-9]{24}"' | cut -d'"' -f4)
           test -n "$id"
-          curl -fsS --max-time 30 "$base/api/ficus/$id" | grep -q '"waters":0'
+          curl -fsS --max-time 30 -X POST -H "$json" -d '{"ops":[["e1700000000000",{"pid":"p1","start":1700000000000,"ms":60000,"full":false,"note":"smoke"}]]}' "$api/$id" >/dev/null
+          curl -fsS --max-time 30 "$api/$id" | grep -q '"note":"smoke"'
+          curl -fsS --max-time 30 -X DELETE "$api/$id" >/dev/null
+          test "$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$api/$id")" = 404

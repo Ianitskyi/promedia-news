@@ -1,264 +1,288 @@
-// «Редакційний фікус» / Newsroom Ficus — логіка гри.
-// Фікус зберігається на сервері (/api/ficus/:id); у браузері лише id свого фікуса й копія стану на випадок, коли немає зв'язку.
-// #test у кінці адреси — тестовий режим: окремий фікус лише в цьому браузері, кнопки «+1 день» і «скинути».
+// «Редакційний фікус» / Newsroom Ficus — помодоро й облік часу. Розмітка — ficus-site/build.py, API — ficus-site/worker.js.
+// Дані: «state» — налаштування, проєкти й поточний таймер; «e…» — записи часу. Копія лежить у браузері, тож працює і без зв'язку.
+// Особистий ключ живе лише в localStorage і в #k=… особистого посилання; адресу чистить короткий скрипт у <head> ще до аналітики.
+// #test — тестовий режим: 25 хвилин за 10 секунд, лише в цьому браузері, окремо від справжніх записів.
 {
-const EN = location.pathname.startsWith('/en');
+const EN = document.documentElement.lang === 'en', TEST = window.FICUS_TEST;
 const T = EN ? {
-  stages: ['Cutting', 'Young ficus', 'Grown ficus', 'Lush ficus'],
-  states: ['Thriving', 'Healthy', 'Sad', 'Wilting', 'Drying out', 'Dried out'],
-  toGrow: n => `next growth in ${n}`,
-  day: n => n ? `Day ${n} of 7` : '0 of 7', done: '7 of 7. The ficus is grown!',
-  water: 'Water', watered: 'Watered today', replant: 'Plant a cutting', waterFriend: 'Water a friend’s ficus',
-  waiting: 'The ficus is waiting for today’s watering.', next: 'Next watering: tomorrow.',
-  missed: 'The ficus misses you. Water it.', dead: 'Sadly, the ficus dried out. Plant a new cutting.',
-  grew: s => `The ficus grew! Now it’s a ${s.toLowerCase()}.`, replanted: 'A new cutting is in the pot.',
-  offline: 'No connection. Try again in a moment.', friendTag: 'A friend’s ficus',
-  share: 'Share', soundOn: 'Turn sound on', soundOff: 'Turn sound off',
-  cards: {
-    intro: ['1', 'Your newsroom ficus', '<p>For now it’s just a small cutting.</p><p>Water it every day for 7 days in a row to see what happens next.</p>', 'Start'],
-    saved: ['✓', 'Today you saved this plant', '<p>It may be virtual, but it says a lot about you.</p>', 'Thank you'],
-    grown: ['↑', 'Your ficus got bigger', '<p>Your daily effort pays off the same way.</p><p>Big wins are made of small steps. Keep doing your thing, don’t stop.</p>', 'Next'],
-    3: ['3', 'Wow, 3 days in a row!', '<p>You’ve been caring for this virtual plant three days running. Incredible.</p><p>Don’t forget to take care of yourself. A deadline can be moved. Your sleep can’t.</p><p>Only when you’re rested can you write a masterpiece or save the world.</p>', 'Next'],
-    4: ['4', 'The ficus and we are grateful for your support', '<p>Kindness always comes back. Today you watered a ficus, tomorrow someone will lend you a shoulder.</p><p>Let’s be kind to each other.</p>', 'Next'],
-    5: ['5', 'Consistency is a sign of mastery', '<p>Only a master of their craft moves toward a goal calmly and steadily.</p><p>Be like a samurai who finds happiness in the process.</p>', 'Next'],
-    6: ['6', 'The hardest part is the finish', '<p>But if you don’t give up, a second wind comes.</p><p>Remember this when something isn’t working. It will work out.</p><p>One more day and you’ll see what happens next.</p>', 'See you tomorrow'],
-    7: ['7', 'You did it!', '<p>You saved a virtual plant. Now you can save real media.</p><p>Find your favourite outlet on the Media Communities Map and subscribe to it.</p><p>Support independent journalism so we can live in a democratic Ukraine.</p>', 'Later'],
-    friend: ['✓', 'You watered a friend’s ficus', '<p>Kindness comes back. The owner will see that someone took care of this plant today.</p>', 'Get your own ficus'],
-    friendDid: ['♥', 'A friend watered your ficus', '<p>Someone took care of your plant while you were away. Kindness comes back.</p>', 'Nice'],
-    whose: ['?', 'Whose ficus is this?', '<p>Open it as your own to keep caring for it on this device, or water it as a friend.</p>', 'It’s mine'],
-    share: ['↗', 'Your ficus link', '<p>Open it on another device to keep watering your ficus there. Or send it to a friend so they can water it while you’re away.</p>', 'Close'],
-  },
-  toMine: 'Go to my ficus', map: 'Find media on the map', mapUrl: 'https://communities.promedia.report/en/', asFriend: 'Water as a friend', copy: 'Copy link', copied: 'Copied!',
-  shareText: 'Water my newsroom ficus:',
+  names: ['Cutting', 'Young ficus', 'Grown ficus', 'Lush ficus'], title: 'Newsroom Ficus: focus timer',
+  sess: (n) => n + (n === 1 ? ' session' : ' sessions'), h: ' h', m: ' min',
+  p: ['News', 'Grant', 'Other'], none: 'No project', offline: 'No connection. Your entry is saved in this browser and will sync later.', full: 'Storage is full. Download the table and delete old entries.',
+  grew: (s) => `The ficus grew! Now it’s a ${s.toLowerCase()}.`, over: 'The break is over. Ready to get back to work?', saved: (d) => `${d} saved.`, discard: 'Don’t save', short: 'Under a minute, so nothing was saved.',
+  wk: ' working', bk: ' break', grow: (n) => ', grows in ' + n, what: 'What are you working on?', done: 'Session complete. Water the ficus and take a break.', rest: 'Break. Take care of yourself.', paused: 'Paused: ', on: 'Working on: ',
+  start: 'Start', water: 'Water and rest', endBreak: 'End the break', resume: 'Resume', pause: 'Pause', skip: 'No break', stop: 'Finish', addP: '+ Project', today: 'Today', fulls: 'Full sessions: ', empty: 'No entries yet. Start the timer or add time manually.',
+  manual: 'added manually', fullS: 'full session', part: 'partial session', test: 'test', where: 'Entries are tied to your personal link. No sign-up needed.', whereLocal: 'Entries are only in this browser for now.', whereTest: 'Test mode: entries stay in this browser and are not mixed with real ones.',
+  cols: ['Date', 'Start', 'Minutes', 'Hours', 'Project', 'What I did', 'Type'], file: 'ProMedia_Newsroom Ficus_Time log', dec: '.', sep: ',',
+  close: 'Close', save: 'Save', newP: 'New project', name: 'Name', add: 'Add', editE: 'Edit entry', addE: 'Add time', proj: 'Project', date: 'Date', begin: 'Start', hours: 'Hours', mins: 'Minutes', did: 'What I did', opt: 'Optional', del: 'Delete entry', noDur: 'Enter a duration.', future: 'That time hasn’t come yet.', deleted: 'Entry deleted.', undo: 'Undo',
+  set: 'Settings', work: 'Work, min', brk: 'Break, min', long: 'Long break, min', longP: 'The long break comes after every fourth full session of the day.', sound: 'Sound', awake: 'Keep the screen on while the timer runs', projs: 'Projects', show: 'Show', hide: 'Hide',
+  link: 'Personal link', linkP: 'Open it on another device to see the same entries there. Anyone with this link can read and change them, so don’t share it.', copy: 'Copy link', copied: 'Link copied.', noLink: 'The link appears after your first entry or saved setting.', wipe: 'Delete all my data', wipeQ: 'Delete all entries, projects and settings? This can’t be undone.', wipeY: 'Yes, delete everything', wiped: 'All data deleted.', wipeNo: 'Couldn’t delete: no connection. Try again later.',
+  joinH: 'Open data from the link?', joinP: 'This browser already has its own entries. The link will show other ones. Your current entries stay available at your old personal link, so copy it first.', joinY: 'Open from the link', joinOld: 'Copy my old link', keepMine: 'Keep mine', gone: 'There is no data at this link. It may have been deleted.', moved: 'The ficus is now a focus timer. Yours has kept its size.',
 } : {
-  stages: ['Живець', 'Молодий фікус', 'Дорослий фікус', 'Розкішний фікус'],
-  states: ['Квітне', 'Здоровий', 'Сумує', 'В’яне', 'Засихає', 'Засох'],
-  toGrow: n => `до росту ${n}`,
-  day: n => n ? `День ${n} з 7` : '0 з 7', done: '7 з 7. Фікус виріс!',
-  water: 'Полити', watered: 'Полито сьогодні', replant: 'Посадити живець', waterFriend: 'Полити фікус друга',
-  waiting: 'Фікус чекає на сьогоднішній полив.', next: 'Наступний полив — завтра.',
-  missed: 'Фікус сумує без вас. Полийте його.', dead: 'На жаль, фікус засох. Посадіть новий живець.',
-  grew: s => `Фікус підріс! Тепер це ${s.toLowerCase()}.`, replanted: 'Новий живець у горщику.',
-  offline: 'Немає зв’язку. Спробуйте ще раз за хвилину.', friendTag: 'Фікус друга',
-  share: 'Поділитися', soundOn: 'Увімкнути звук', soundOff: 'Вимкнути звук',
-  cards: {
-    intro: ['1', 'Ваш редакційний фікус', '<p>Поки що це маленький живець.</p><p>Поливайте фікус щодня 7 днів поспіль, щоб побачити, що буде далі.</p>', 'Почати'],
-    saved: ['✓', 'Сьогодні ви врятували цю рослину', '<p>І хоча вона віртуальна, це багато що каже про вас.</p>', 'Дякую'],
-    grown: ['↑', 'Ваш фікус став більшим', '<p>Так само винагороджуються ваші щоденні зусилля.</p><p>Великі перемоги складаються з маленьких кроків. Робіть своє, не зупиняйтеся.</p>', 'Далі'],
-    3: ['3', 'Вау, 3 дні поспіль!', '<p>Ви дбаєте про цю віртуальну рослину вже три дні поспіль. Неймовірно.</p><p>Не забувайте дбати про себе. Дедлайн можна перенести. Ваш сон — ні.</p><p>Лише коли ви в ресурсі, можна написати шедевр або врятувати світ.</p>', 'Далі'],
-    4: ['4', 'Ми з фікусом вдячні вам за підтримку', '<p>Добро завжди повертається. Сьогодні ви полили фікус, а завтра хтось підставить вам своє плече.</p><p>Давайте бути добрими одне до одного.</p>', 'Далі'],
-    5: ['5', 'Стабільність — ознака майстерності', '<p>Лише майстер своєї справи може неквапно й послідовно йти до своєї мети.</p><p>Будьте як самурай, що знаходить щастя в процесі.</p>', 'Далі'],
-    6: ['6', 'Найскладніше — на фініші', '<p>Але якщо ви не склали руки, відкривається друге дихання.</p><p>Згадуйте про це, коли щось не виходить. Усе вийде.</p><p>Ще один день, і ви побачите, що буде далі.</p>', 'До завтра'],
-    7: ['7', 'Ви це зробили!', '<p>Ви врятували віртуальну рослину. Тепер можете врятувати реальне медіа.</p><p>Знайдіть улюблене видання на Карті медійних спільнот і підпишіться на нього.</p><p>Підтримуйте незалежну журналістику, щоб жити в демократичній Україні.</p>', 'Пізніше'],
-    friend: ['✓', 'Ви полили фікус друга', '<p>Добро повертається. Власник фікуса побачить, що сьогодні хтось подбав про цю рослину.</p>', 'Завести свій фікус'],
-    friendDid: ['♥', 'Ваш фікус полив друг', '<p>Хтось подбав про вашу рослину, поки вас не було. Добро повертається.</p>', 'Дякую'],
-    whose: ['?', 'Чий це фікус?', '<p>Відкрийте його як свій, щоб далі доглядати з цього пристрою, або полийте як друг.</p>', 'Це мій фікус'],
-    share: ['↗', 'Посилання на ваш фікус', '<p>Відкрийте його на іншому пристрої, щоб поливати фікус і там. Або надішліть другові, щоб він полив фікус, поки вас немає.</p>', 'Закрити'],
-  },
-  toMine: 'До мого фікуса', map: 'Знайти медіа на карті', mapUrl: 'https://communities.promedia.report/', asFriend: 'Полити як друг', copy: 'Скопіювати посилання', copied: 'Скопійовано!',
-  shareText: 'Полийте мій редакційний фікус:',
+  names: ['Живець', 'Молодий фікус', 'Дорослий фікус', 'Розкішний фікус'], title: 'Редакційний фікус: таймер для роботи',
+  sess: (n) => pl(n, 'сесія', 'сесії', 'сесій'), h: ' год', m: ' хв',
+  p: ['Новини', 'Грант', 'Інше'], none: 'Без проєкту', offline: 'Немає зв’язку. Запис збережено в цьому браузері, синхронізуємо пізніше.', full: 'Сховище заповнене. Завантажте таблицю й видаліть старі записи.',
+  grew: (s) => `Фікус підріс! Тепер це ${s.toLowerCase()}.`, over: 'Перерва скінчилася. Можна повертатися до роботи.', saved: (d) => `Записано ${d}.`, discard: 'Не записувати', short: 'Менше хвилини, тому не записано.',
+  wk: ' робота', bk: ' перерва', grow: (n) => ', до росту ' + n, what: 'Над чим працюєте?', done: 'Сесію завершено. Полийте фікус і перепочиньте.', rest: 'Перерва. Подбайте про себе.', paused: 'Пауза: ', on: 'Працюєте: ',
+  start: 'Почати', water: 'Полити й перепочити', endBreak: 'Завершити перерву', resume: 'Продовжити', pause: 'Пауза', skip: 'Без перерви', stop: 'Завершити', addP: '+ Проєкт', today: 'Сьогодні', fulls: 'Повних сесій: ', empty: 'Записів ще немає. Запустіть таймер або додайте час вручну.',
+  manual: 'вручну', fullS: 'повна сесія', part: 'неповна сесія', test: 'тест', where: 'Записи прив’язані до вашого особистого посилання. Реєстрація не потрібна.', whereLocal: 'Записи поки лише в цьому браузері.', whereTest: 'Тестовий режим: записи лише в цьому браузері й не змішуються зі справжніми.',
+  cols: ['Дата', 'Початок', 'Хвилин', 'Годин', 'Проєкт', 'Що робили', 'Тип'], file: 'ProMedia_Редакційний фікус_Облік часу', dec: ',', sep: ';',
+  close: 'Закрити', save: 'Зберегти', newP: 'Новий проєкт', name: 'Назва', add: 'Додати', editE: 'Змінити запис', addE: 'Додати час', proj: 'Проєкт', date: 'Дата', begin: 'Початок', hours: 'Годин', mins: 'Хвилин', did: 'Що робили', opt: 'Необов’язково', del: 'Видалити запис', noDur: 'Вкажіть тривалість.', future: 'Цей час ще не настав.', deleted: 'Запис видалено.', undo: 'Повернути',
+  set: 'Налаштування', work: 'Робота, хв', brk: 'Перерва, хв', long: 'Довга перерва, хв', longP: 'Довга перерва настає після кожної четвертої повної сесії за день.', sound: 'Звук', awake: 'Не вимикати екран, поки йде таймер', projs: 'Проєкти', show: 'Показати', hide: 'Сховати',
+  link: 'Особисте посилання', linkP: 'Відкрийте його на іншому пристрої, щоб бачити ті самі записи. Хто має це посилання, може читати й змінювати їх, тож не діліться ним.', copy: 'Скопіювати посилання', copied: 'Посилання скопійовано.', noLink: 'Посилання з’явиться після першого запису чи збережених налаштувань.', wipe: 'Видалити всі мої дані', wipeQ: 'Видалити всі записи, проєкти й налаштування? Повернути їх буде неможливо.', wipeY: 'Так, видалити все', wiped: 'Усі дані видалено.', wipeNo: 'Не вдалося видалити: немає зв’язку. Спробуйте пізніше.',
+  joinH: 'Відкрити дані з посилання?', joinP: 'У цьому браузері вже є ваші записи. За посиланням відкриються інші. Теперішні записи лишаться доступні за старим особистим посиланням, тож спершу скопіюйте його.', joinY: 'Відкрити з посилання', joinOld: 'Скопіювати моє старе посилання', keepMine: 'Лишити мої', gone: 'За цим посиланням даних немає. Можливо, їх видалили.', moved: 'Фікус став таймером для роботи. Ваш зберіг свій розмір.',
 };
-
-const $ = (id) => document.getElementById(id);
-const TEST = location.hash === '#test';
-const K = TEST ? 'ficus-test' : 'ficus';
-const ls = {
-  get: (k) => { try { return localStorage.getItem(K + '-' + k); } catch (e) { return null; } },
-  set: (k, v) => { try { localStorage.setItem(K + '-' + k, v); } catch (e) {} },
-};
-const STAGES = [0, 2, 4, 7];
-const stage = (w) => STAGES.reduce((a, n, i) => (w >= n ? i : a), 0);
+const $ = (i) => document.getElementById(i);
+const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => '&#' + c.charCodeAt(0) + ';');
 const pad = (n) => String(n).padStart(2, '0');
-let off = TEST ? Number(ls.get('off') || 0) : 0;
-const today = () => { const d = new Date(); d.setDate(d.getDate() + off); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
-const toT = (s) => { const [y, m, d] = s.split('-').map(Number); return Date.UTC(y, m - 1, d); };
-const diff = (a, b) => Math.round((toT(a) - toT(b)) / 864e5);
-const shift = (s, n) => new Date(toT(s) + n * 864e5).toISOString().slice(0, 10);
-const health = (s) => { const d = diff(today(), s.lastWater); return Math.max(0, Math.min(100, s.hAt - (d >= 2 ? 25 * (d - 1) : 0))); };
-const since = (s) => diff(today(), s.lastWater);
+const MIN = 6e4, SPEED = 150, STAGES = [0, 3, 10, 25], NAMES = T.names, LOC = EN ? 'en-GB' : 'uk-UA';
+const pl = (n, a, b, c) => n + ' ' + (n % 10 === 1 && n % 100 !== 11 ? a : n % 10 > 1 && n % 10 < 5 && (n % 100 < 10 || n % 100 > 20) ? b : c);
+const sess = T.sess;
+const dur = (ms) => { const m = Math.round(ms / MIN), h = Math.floor(m / 60); return h ? h + T.h + (m % 60 ? ' ' + m % 60 + T.m : '') : m + T.m; };
+const dkey = (t) => { const d = new Date(t); return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate()); };
+const hm = (t) => { const d = new Date(t); return pad(d.getHours()) + ':' + pad(d.getMinutes()); };
 
-// ——— Сховище: на сервері або (у тестовому режимі) лише в браузері ———
-const local = {
-  fresh: () => ({ hAt: 80, lastWater: shift(today(), -1), streak: 0, best: 0, waters: 0, friendWaters: 0 }),
-  water(s) {
-    const d = since(s); if (d <= 0) return { s, already: true };
-    const h = health(s); if (h <= 0) return { s, dead: true };
-    s.streak = d === 1 ? s.streak + 1 : 1; s.best = Math.max(s.best, s.streak); s.hAt = Math.min(100, h + 30); s.lastWater = today(); s.waters++;
-    return { s };
-  },
-  replant(s) { return { s: Object.assign(local.fresh(), { best: s.best, hAt: 60 }) }; },
-};
-async function api(path, body) {
-  const r = await fetch('/api/ficus' + path, body ? { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify(body) } : {});
-  if (!r.ok && r.status !== 201) { const e = new Error('api'); e.status = r.status; throw e; }
-  return r.json();
+// ——— Сховище ———
+const K = TEST ? 'ficus-timer-test-' : 'ficus-timer-';
+const ls = { get: (k) => { try { return localStorage.getItem(K + k); } catch (e) { return null; } }, set: (k, v) => { try { if (v === null) localStorage.removeItem(K + k); else localStorage.setItem(K + k, v); } catch (e) {} } };
+const parse = (k) => { try { return JSON.parse(ls.get(k)) || {}; } catch (e) { return {}; } };
+const fresh = () => ({ work: 25, brk: 5, long: 15, sound: true, awake: false, pid: 'p1', run: null, projects: T.p.map((name, i) => ({ id: 'p' + (i + 1), name })) });
+let D = {}, pend = {}, id = null, rev = 0, failed = false, bonus = 0, ready = false, busy = false, warned = false;
+const load = () => { D = parse('d'); pend = parse('p'); id = ls.get('id'); bonus = Number(ls.get('bonus')) || 0; rev = 0; };
+const keep = () => { ls.set('d', JSON.stringify(D)); ls.set('p', JSON.stringify(pend)); };
+const st = () => D.state || (D.state = fresh());
+function put(k, o) { if (o) D[k] = o; else delete D[k]; pend[k] = o ? JSON.parse(JSON.stringify(o)) : null; keep(); sync(); }
+async function api(path, method, body) {
+  const r = await fetch('/api/timer' + path, { method: method || 'GET', headers: body ? { 'content-type': 'application/json' } : {}, body: body ? JSON.stringify(body) : undefined });
+  if (!r.ok) { const e = new Error('api'); e.status = r.status; throw e; } return r.json();
 }
+// Ключ створюємо лише з першим збереженням: просто відвідувач нічого на сервері не лишає.
+async function make(from) { const r = await api('', 'POST', from ? { from } : {}); id = r.id; bonus = r.bonus; ls.set('id', id); ls.set('bonus', bonus); }
+async function sync() {
+  if (TEST || busy) return; busy = true; failed = false;
+  try {
+    while (Object.keys(pend).length) {
+      if (!id) await make();
+      const ks = Object.keys(pend).slice(0, 150), sent = ks.map((k) => [k, pend[k]]), mine = id;
+      const r = await api('/' + id, 'POST', { ops: sent }); if (mine !== id) break;
+      if (r.rev === rev + 1) rev = r.rev; // інакше між нашими записами писав інший пристрій: нижче перечитаємо
+      sent.forEach(([k, v]) => { if (pend[k] === v) delete pend[k]; }); keep();
+    }
+    if (id) {
+      const mine = id, r = await api('/' + id + '?rev=' + rev);
+      if (mine === id && r.docs) { for (const k in pend) if (pend[k]) r.docs[k] = pend[k]; else delete r.docs[k]; D = r.docs; rev = r.rev; bonus = r.bonus; ls.set('bonus', bonus); keep(); draw(); }
+    }
+    warned = false;
+  } catch (e) {
+    failed = true;
+    if (e.status === 404 && id) { // дані стерто на іншому пристрої
+      id = null; rev = 0; bonus = 0; D = {}; pend = {}; ls.set('id', null); ls.set('bonus', null); keep(); draw(); say(T.gone);
+    } else if (Object.keys(pend).length && !warned) { warned = true; say(e.status === 409 ? T.full : T.offline); }
+  } finally { busy = false; }
+  if (!failed && Object.keys(pend).length) sync();
+}
+const saveState = (ch) => { put('state', Object.assign({}, st(), ch)); draw(); };
+const entries = () => Object.entries(D).filter(([k]) => k[0] === 'e').map(([k, e]) => ({ id: k, ...e }));
+const pname = (p) => (st().projects.find((x) => x.id === p) || { name: T.none }).name;
+const myLink = () => location.origin + (EN ? '/en/' : '/') + '#k=' + id;
+async function copyLink() { const u = myLink(); try { await navigator.clipboard.writeText(u); say(T.copied); } catch (e) { say(u); } }
 
-let id = null, s = null, friend = false;
+// ——— Звук і вода ———
+let AC = null;
+const audio = () => { try { AC = AC || new (window.AudioContext || window.webkitAudioContext)(); AC.resume(); } catch (e) {} };
+function tones(fs, gap = .14) { if (!st().sound || !AC) return; const t = AC.currentTime; fs.forEach((f, i) => { const o = AC.createOscillator(), g = AC.createGain(), s = t + i * gap; o.type = 'triangle'; o.frequency.value = f; g.gain.setValueAtTime(0, s); g.gain.linearRampToValueAtTime(.16, s + .01); g.gain.exponentialRampToValueAtTime(.0001, s + .7); o.connect(g).connect(AC.destination); o.start(s); o.stop(s + .75); }); }
+function rain() {
+  for (let i = 0; i < 26; i++) { const d = document.createElement('i'), y = 14 + Math.random() * 30; d.className = 'drop'; d.style.left = 41 + Math.random() * 18 + '%'; d.style.top = y + '%'; d.style.setProperty('--d', (67.5 - y) * $('stage').clientHeight / 100 + 'px'); d.style.animationDelay = Math.random() * .9 + 's'; $('drops').append(d); setTimeout(() => d.remove(), 2200); }
+  $('soil').classList.add('on'); setTimeout(() => $('soil').classList.remove('on'), 2500);
+  tones([880, 740, 988, 660, 830], .17);
+}
+let mt;
+function say(t, btn, fn) { const m = $('msg'); m.textContent = ''; const s = document.createElement('span'); s.textContent = t; if (btn) { const b = document.createElement('button'); b.textContent = btn; b.onclick = () => { m.textContent = ''; fn(); }; s.append(b); } m.append(s); clearTimeout(mt); mt = setTimeout(() => { m.textContent = ''; }, btn ? 9000 : 5000); }
+
+// ——— Таймер ———
+// run: {phase:'work'|'water'|'break', pid, start, len, paused, pausedMs, speed}
+const elapsed = (r) => Math.max(0, ((r.paused || Date.now()) - r.start - (r.pausedMs || 0)) * (r.speed || 1));
+const fulls = (list) => list.filter((e) => e.full).length;
+const grown = () => bonus + fulls(entries());
+const today = () => entries().filter((e) => dkey(e.start) === dkey(Date.now()));
+const breakLen = () => { const n = fulls(today()); return n && n % 4 === 0 ? st().long : st().brk; };
+const stageOf = (n) => STAGES.reduce((a, v, i) => (n >= v ? i : a), 0);
+const start = (phase, min) => saveState({ run: { phase, pid: st().pid, start: Date.now(), len: min * MIN, paused: 0, pausedMs: 0, speed: TEST ? SPEED : 1 } });
+function finish() {
+  const r = st().run;
+  if (r.phase === 'work') {
+    const before = stageOf(grown());
+    put('e' + r.start, { pid: r.pid, start: r.start, ms: r.len, full: true, note: '', test: r.speed > 1 });
+    saveState({ run: { phase: 'water', pid: r.pid, start: Date.now(), len: 0 } });
+    tones([523, 659, 784, 1047]);
+    const now = stageOf(grown()); if (now > before) say(T.grew(NAMES[now]));
+  } else { saveState({ run: null }); tones([784, 659, 784]); say(T.over); }
+}
+function stop() {
+  const r = st().run, ms = Math.min(elapsed(r), r.len), id = 'e' + r.start;
+  if (r.phase === 'work' && ms >= MIN) { put(id, { pid: r.pid, start: r.start, ms, full: false, note: '', test: r.speed > 1 }); say(T.saved(dur(ms)), T.discard, () => { put(id, null); draw(); }); }
+  else if (r.phase === 'work') say(T.short);
+  saveState({ run: null });
+}
+$('a').onclick = () => {
+  audio(); const r = st().run;
+  if (!r) return start('work', st().work);
+  if (r.phase === 'water') { rain(); return start('break', breakLen()); }
+  if (r.phase === 'break') return saveState({ run: null });
+  saveState({ run: r.paused ? { ...r, pausedMs: (r.pausedMs || 0) + Date.now() - r.paused, paused: 0 } : { ...r, paused: Date.now() } });
+};
+$('b').onclick = () => { const r = st().run; if (r.phase === 'water') saveState({ run: null }); else stop(); };
+function tick() {
+  if (!ready) return; const s = st(), r = s.run;
+  if (r && r.len && !r.paused && elapsed(r) >= r.len) return finish();
+  const left = r && r.len ? r.len - elapsed(r) : (r ? breakLen() : s.work) * MIN, sec = Math.max(0, Math.ceil(left / 1000));
+  const t = pad(Math.floor(sec / 60)) + ':' + pad(sec % 60);
+  if ($('clock').textContent !== t) $('clock').textContent = t;
+  $('prog').style.width = (r && r.len ? 100 * elapsed(r) / r.len : 0) + '%';
+  document.title = r && r.len ? t + (r.phase === 'work' ? T.wk : T.bk) : T.title;
+}
 
 // ——— Малювання ———
+let view = 'day', at = Date.now();
+function range() {
+  const d = new Date(at); d.setHours(0, 0, 0, 0); let a = new Date(d), b;
+  if (view === 'week') a.setDate(a.getDate() - (a.getDay() + 6) % 7); if (view === 'month') a.setDate(1);
+  b = new Date(a); if (view === 'day') b.setDate(b.getDate() + 1); else if (view === 'week') b.setDate(b.getDate() + 7); else b.setMonth(b.getMonth() + 1);
+  return [a, b];
+}
+const inRange = () => { const [a, b] = range(); return entries().filter((e) => e.start >= +a && e.start < +b).sort((x, y) => y.start - x.start); };
+const sum = (l) => l.reduce((n, e) => n + e.ms, 0);
+const fmt = (d, o) => d.toLocaleDateString(LOC, o);
 function draw() {
-  if (!s) return;
-  const h = health(s), st = stage(s.waters);
-  let k = ['s1', 's2', 's3', 's4'][st], f = '';
-  if (h < 40) k += 'w';
-  if (h <= 0) f = 'dead'; else if (h < 60 && k !== 's3w') f = 'sad';
-  document.querySelectorAll('.set').forEach((e) => {
-    const on = e.dataset.k === k;
-    if (on && !e.dataset.loaded) { e.querySelectorAll('img[data-src]').forEach((i) => { i.src = i.dataset.src; }); e.dataset.loaded = 1; }
-    e.classList.toggle('on', on); e.classList.remove('sad', 'dead'); if (on && f) e.classList.add(f);
-  });
-  $('st').textContent = friend ? T.friendTag : T.states[h >= 85 ? 0 : h >= 60 ? 1 : h >= 40 ? 2 : h >= 20 ? 3 : h > 0 ? 4 : 5];
-  $('lv').textContent = STAGES[st + 1] !== undefined ? `${T.stages[st]} · ${T.toGrow(STAGES[st + 1] - s.waters)}` : T.stages[st];
-  const hp = $('hp'); hp.style.width = Math.max(4, h) + '%'; hp.style.background = h >= 60 ? '#6CC46F' : h >= 30 ? '#E0B43C' : '#D2643A';
-  const sd = since(s) >= 2 ? 0 : s.streak, n = Math.min(sd, 7);
-  $('dots').innerHTML = Array.from({ length: 7 }, (_, i) => `<i class="${i < n ? 'f' : ''}"></i>`).join('');
-  $('pt').textContent = sd >= 7 ? T.done : T.day(n);
-  const w = s.lastWater === today();
-  $('water').textContent = h <= 0 ? T.replant : w ? T.watered : friend ? T.waterFriend : T.water;
-  $('water').disabled = w && h > 0;
-  $('shareBtn').hidden = friend || TEST;
+  if (!ready) return;
+  const s = st(), r = s.run, n = grown(), g = stageOf(n), t = today();
+  document.querySelectorAll('.set').forEach((e, i) => { if (i === g) e.querySelectorAll('[data-src]').forEach((im) => { im.src = im.dataset.src; im.removeAttribute('data-src'); }); e.classList.toggle('on', i === g); });
+  $('grow').textContent = NAMES[g] + (STAGES[g + 1] ? T.grow(sess(STAGES[g + 1] - n)) : ', ' + sess(n));
+  const p = r && r.phase;
+  $('phase').textContent = !r ? T.what : p === 'water' ? T.done : p === 'break' ? T.rest : (r.paused ? T.paused : T.on) + pname(r.pid);
+  $('a').disabled = false;
+  $('a').textContent = !r ? T.start : p === 'water' ? T.water : p === 'break' ? T.endBreak : r.paused ? T.resume : T.pause;
+  $('b').hidden = !r || p === 'break'; $('b').textContent = p === 'water' ? T.skip : T.stop;
+  $('chips').hidden = !!r;
+  $('chips').innerHTML = s.projects.filter((x) => !x.off).map((x) => `<button data-p="${esc(x.id)}" aria-pressed="${x.id === s.pid}">${esc(x.name)}</button>`).join('') + `<button data-p="+">${T.addP}</button>`;
+  $('sumT').innerHTML = `${T.today}: <b>${dur(sum(t))}</b>`;
+  // панель часу
+  const l = inRange(), [a, b] = range(), last = new Date(+b - 1), tot = sum(l), by = {};
+  l.forEach((e) => { by[e.pid] = (by[e.pid] || 0) + e.ms; });
+  $('seg').querySelectorAll('button').forEach((x) => x.setAttribute('aria-pressed', x.dataset.v === view));
+  $('per').textContent = view === 'day' ? (dkey(a) === dkey(Date.now()) ? T.today + ', ' : '') + fmt(a, { day: 'numeric', month: 'long' }) : view === 'week' ? fmt(a, { day: 'numeric', month: 'short' }) + ' – ' + fmt(last, { day: 'numeric', month: 'short' }) : fmt(a, { month: 'long', year: 'numeric' });
+  $('next').disabled = +b > Date.now();
+  $('tot').textContent = dur(tot);
+  $('cnt').textContent = l.length ? T.fulls + fulls(l) : T.empty;
+  $('bars').innerHTML = Object.entries(by).sort((x, y) => y[1] - x[1]).map(([id, ms]) => `<div class="p"><div><span>${esc(pname(id))}</span><b>${dur(ms)}</b></div><div class="track"><i style="width:${100 * ms / tot}%"></i></div></div>`).join('');
+  let day = '';
+  $('list').innerHTML = l.map((e) => { const k = dkey(e.start); let h = ''; if (k !== day) { day = k; h = `<h3><span>${esc(fmt(new Date(e.start), { weekday: 'long', day: 'numeric', month: 'long' }))}</span><span>${dur(sum(l.filter((x) => dkey(x.start) === k)))}</span></h3>`; }
+    return h + `<button class="e" data-e="${esc(e.id)}"><span>${esc(pname(e.pid))}<small>${hm(e.start)}${', ' + (e.manual ? T.manual : e.full ? T.fullS : T.part)}${e.test ? ', ' + T.test : ''}${e.note ? '. ' + esc(e.note) : ''}</small></span><b>${dur(e.ms)}</b></button>`; }).join('');
+  $('csv').disabled = !l.length;
+  $('where').textContent = TEST ? T.whereTest : id ? T.where : T.whereLocal;
+  tick(); wake(); $('app').style.setProperty('--top', $('ctl').offsetTop + $('ctl').offsetHeight + 'px');
 }
-let msgT;
-function say(t) { const m = $('msg'); m.style.opacity = 0; setTimeout(() => { m.textContent = t; m.style.opacity = 1; }, 200); clearTimeout(msgT); msgT = setTimeout(() => { m.style.opacity = 0; }, 4500); }
-function hint() { const h = health(s); say(h <= 0 ? T.dead : s.lastWater === today() ? T.next : since(s) >= 2 ? T.missed : T.waiting); }
+$('chips').onclick = (e) => { const p = e.target.dataset.p; if (p === '+') return form.project(); if (p) saveState({ pid: p }); };
+$('sum').onclick = () => $('sheet').classList.add('on'); $('shut').onclick = () => $('sheet').classList.remove('on');
+$('seg').onclick = (e) => { if (e.target.dataset.v) { view = e.target.dataset.v; at = Date.now(); draw(); } };
+const move = (k) => { const [a, b] = range(); at = k < 0 ? +a - 1 : +b + 1; draw(); };
+$('prev').onclick = () => move(-1); $('next').onclick = () => move(1);
+$('list').onclick = (e) => { const b = e.target.closest('[data-e]'); if (b) form.entry(b.dataset.e); };
+$('add').onclick = () => form.entry();
 
-// ——— Картки ———
-let onPrimary = null, onLink = null;
-function card(key, opts = {}) {
-  const [b, title, html, btn] = T.cards[key];
-  $('mb').textContent = b; $('mt').textContent = title; $('mx').innerHTML = html;
-  const link = $('ml');
-  if (opts.link) { link.textContent = opts.link.text; link.href = opts.link.href; link.hidden = false; } else link.hidden = true;
-  $('mc').textContent = opts.btn || btn; $('mc').classList.toggle('pri', !opts.link);
-  $('m2').hidden = !opts.second; if (opts.second) $('m2').textContent = opts.second;
-  $('copy').hidden = !opts.copy;
-  onPrimary = opts.onPrimary || null; onLink = opts.onSecond || null;
-  $('modal').classList.add('on'); (opts.link ? link : $('mc')).focus();
-}
-function closeCard() { $('modal').classList.remove('on'); const f = onPrimary; onPrimary = null; if (f) f(); }
-$('mc').onclick = closeCard;
-$('m2').onclick = () => { $('modal').classList.remove('on'); const f = onLink; onLink = null; if (f) f(); };
-$('modal').addEventListener('click', (e) => { if (e.target.id === 'modal') $('modal').classList.remove('on'); });
-addEventListener('keydown', (e) => { if (e.key === 'Escape') $('modal').classList.remove('on'); });
-
-const link = () => location.origin + (EN ? '/en/' : '/') + '?f=' + id;
-$('shareBtn').onclick = () => {
-  if (navigator.share) { navigator.share({ title: document.title, text: T.shareText, url: link() }).catch(() => {}); return; }
-  card('share', { copy: true });
-};
-$('copy').onclick = async () => {
-  try { await navigator.clipboard.writeText(link()); $('copy').textContent = T.copied; } catch (e) { $('copy').textContent = link(); }
-  setTimeout(() => { $('copy').textContent = T.copy; }, 2500);
+// ——— Таблиця ———
+$('csv').onclick = () => {
+  const [a, b] = range(), cell = (v) => { v = String(v); if (/^[=+\-@\t]/.test(v)) v = "'" + v; return '"' + v.replace(/"/g, '""') + '"'; };
+  const rows = [T.cols].concat(inRange().reverse().map((e) => [dkey(e.start), hm(e.start), Math.round(e.ms / MIN), (e.ms / 36e5).toFixed(2).replace('.', T.dec), pname(e.pid), e.note || '', (e.manual ? T.manual : e.full ? T.fullS : T.part) + (e.test ? ` (${T.test})` : '')]));
+  const u = URL.createObjectURL(new Blob(['\ufeff' + rows.map((r) => r.map(cell).join(T.sep)).join('\r\n')], { type: 'text/csv;charset=utf-8' })), l = document.createElement('a');
+  l.href = u; l.download = `${T.file}_${dkey(a)}_${dkey(+b - 1)}.csv`; document.body.append(l); l.click(); l.remove(); setTimeout(() => URL.revokeObjectURL(u), 5000);
 };
 
-// ——— Звук ———
-let AC = null, mute = ls.get('mute') === '1';
-function setMute() { $('wv').style.display = mute ? 'none' : ''; $('mx2').style.display = mute ? '' : 'none'; $('snd').setAttribute('aria-pressed', String(!mute)); $('snd').setAttribute('aria-label', mute ? T.soundOn : T.soundOff); }
-$('snd').onclick = () => { mute = !mute; ls.set('mute', mute ? '1' : '0'); setMute(); };
-function tone(f, t0, d, v, type, f2) { const o = AC.createOscillator(), g = AC.createGain(); o.type = type || 'sine'; o.frequency.setValueAtTime(f, t0); if (f2) o.frequency.exponentialRampToValueAtTime(f2, t0 + d); g.gain.setValueAtTime(0, t0); g.gain.linearRampToValueAtTime(v, t0 + 0.01); g.gain.exponentialRampToValueAtTime(0.0001, t0 + d); o.connect(g).connect(AC.destination); o.start(t0); o.stop(t0 + d + 0.05); }
-function snd(kind) {
-  if (mute) return;
-  try {
-    AC = AC || new (window.AudioContext || window.webkitAudioContext)(); AC.resume(); const t = AC.currentTime;
-    if (kind === 'water') {
-      const n = AC.sampleRate * 1.4, b = AC.createBuffer(1, n, AC.sampleRate), d = b.getChannelData(0);
-      for (let i = 0; i < n; i++) d[i] = (Math.random() * 2 - 1) * (1 - i / n);
-      const src = AC.createBufferSource(); src.buffer = b; const f = AC.createBiquadFilter(); f.type = 'bandpass'; f.Q.value = 1.2; f.frequency.setValueAtTime(900, t); f.frequency.linearRampToValueAtTime(450, t + 1.3);
-      const g = AC.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(0.22, t + 0.12); g.gain.linearRampToValueAtTime(0, t + 1.4);
-      src.connect(f).connect(g).connect(AC.destination); src.start(t);
-      for (let i = 0; i < 7; i++) tone(500 + Math.random() * 500, t + 0.25 + i * 0.15 + Math.random() * 0.06, 0.09, 0.12, 'sine', 180);
-    }
-    if (kind === 'grow') [523, 659, 784, 1047].forEach((f, i) => tone(f, t + i * 0.11, 0.5, 0.12, 'triangle'));
-    if (kind === 'win') [523, 659, 784, 1047, 784, 1047, 1319].forEach((f, i) => tone(f, t + i * 0.12, 0.6, 0.11, 'triangle'));
-  } catch (e) {}
+// ——— Екран не гасне, поки йде таймер ———
+let lock = null, asking = false;
+async function wake() {
+  const r = st().run, want = !!(st().awake && r && r.len && !r.paused && document.visibilityState === 'visible');
+  if (want && !lock && !asking && navigator.wakeLock) { asking = true; try { lock = await navigator.wakeLock.request('screen'); lock.addEventListener('release', () => { lock = null; }); } catch (e) {} asking = false; }
+  else if (!want && lock) { lock.release(); lock = null; }
 }
 
-// ——— Полив ———
-function rain() {
-  const box = $('drops');
-  for (let i = 0; i < 26; i++) {
-    const d = document.createElement('i'); d.className = 'drop'; const y = 14 + Math.random() * 30;
-    d.style.left = (41 + Math.random() * 18) + '%'; d.style.top = y + '%';
-    d.style.setProperty('--d', (67.5 - y) * ($('stage').clientHeight / 100) + 'px'); d.style.animationDelay = (Math.random() * 0.9) + 's';
-    box.appendChild(d); setTimeout(() => d.remove(), 2200);
-  }
-  const so = $('soil'); so.classList.add('on'); setTimeout(() => so.classList.remove('on'), 2500);
-}
-let busy = false;
-$('water').onclick = async () => {
-  if (busy || !s) return; busy = true;
-  try {
-    const dead = health(s) <= 0, before = stage(s.waters);
-    const r = TEST ? (dead ? local.replant(s) : local.water(s)) : await api('/' + id + (dead ? '/replant' : '/water'), { date: today(), friend });
-    s = r.s; ls.set('cache', JSON.stringify(s));
-    if (dead) { draw(); say(T.replanted); return; }
-    if (r.already || r.dead) { draw(); hint(); return; }
-    const grew = stage(s.waters) > before;
-    rain(); snd('water'); if (grew) setTimeout(() => snd('grow'), 1300); setTimeout(draw, 900);
-    say(grew ? T.grew(T.stages[stage(s.waters)]) : T.next);
-    setTimeout(() => {
-      if (friend) return card('friend', { btn: ls.get('id') ? T.toMine : null, onPrimary: () => { location.href = EN ? '/en/' : '/'; } });
-      if (s.streak === 7) { snd('win'); return card(7, { link: { text: T.map, href: T.mapUrl } }); }
-      if (T.cards[s.streak] && s.streak >= 3) return card(s.streak);
-      card(grew ? 'grown' : 'saved');
-    }, s.streak === 7 ? 2200 : 1500);
-  } catch (e) { say(T.offline); }
-  finally { busy = false; }
+// ——— Вікна ———
+let shown = null;
+const card = $('card'), hide = () => { shown = null; $('modal').classList.remove('on'); };
+function show(kind, html, submit, arg) { shown = { kind, arg }; card.innerHTML = html + `<button type="button" id="cx">${T.close}</button>`; $('modal').classList.add('on'); $('cx').onclick = hide; card.onsubmit = (e) => { e.preventDefault(); submit(); }; card.querySelector('input,select,button').focus({ preventScroll: true }); }
+const form = {
+  project() {
+    show('project', `<h2 id="ct">${T.newP}</h2><label>${T.name}<input id="f-name" maxlength="60" required></label><button class="go">${T.add}</button>`, () => {
+      const name = $('f-name').value.trim(); if (!name) return; const id = 'p' + Date.now();
+      hide(); saveState({ projects: st().projects.concat({ id, name }), pid: id });
+    });
+  },
+  entry(id) {
+    const e = id ? D[id] : null; if (id && !e) return; const m = e ? Math.round(e.ms / MIN) : 60, t = e ? e.start : Date.now() - 36e5;
+    const ps = st().projects.filter((p) => !p.off || (e && e.pid === p.id)), cur = e ? e.pid : st().pid;
+    show('entry', `<h2 id="ct">${e ? T.editE : T.addE}</h2><label>${T.proj}<select id="f-pid">${ps.map((p) => `<option value="${esc(p.id)}"${p.id === cur ? ' selected' : ''}>${esc(p.name)}</option>`).join('')}</select></label>
+<div class="two"><label>${T.date}<input id="f-date" type="date" value="${dkey(t)}" required></label><label>${T.begin}<input id="f-time" type="time" value="${hm(t)}" required></label><label>${T.hours}<input id="f-h" type="number" inputmode="numeric" min="0" max="23" value="${Math.floor(m / 60)}"></label><label>${T.mins}<input id="f-m" type="number" inputmode="numeric" min="0" max="59" value="${m % 60}"></label></div>
+<label>${T.did}<input id="f-note" maxlength="200" value="${esc(e ? e.note : '')}" placeholder="${T.opt}"></label><p class="err" id="f-err"></p><button class="go">${T.save}</button>${e ? `<button type="button" id="f-del">${T.del}</button>` : ''}`, () => {
+      const ms = (Number($('f-h').value) * 60 + Number($('f-m').value)) * MIN, [y, mo, d] = $('f-date').value.split('-').map(Number), [h, mi] = $('f-time').value.split(':').map(Number);
+      if (!(ms > 0)) { $('f-err').textContent = T.noDur; return; }
+      let start = +new Date(y, mo - 1, d, h, mi); if (e && dkey(e.start) + hm(e.start) === dkey(start) + hm(start)) start = e.start;
+      if (start > Date.now()) { $('f-err').textContent = T.future; return; }
+      put(id || 'e' + Date.now(), { ...(e || { full: false, manual: true }), pid: $('f-pid').value, start, ms, note: $('f-note').value.trim() }); hide(); draw();
+    }, id);
+    if (e) $('f-del').onclick = () => { put(id, null); hide(); draw(); say(T.deleted, T.undo, () => { put(id, e); draw(); }); };
+  },
+  settings() {
+    const s = st(), num = (i, l, v) => `<label>${l}<input id="${i}" type="number" inputmode="numeric" min="1" max="180" value="${v}" required></label>`, ck = (i, l, v) => `<label class="ck"><input type="checkbox" id="${i}"${v ? ' checked' : ''}>${l}</label>`;
+    show('settings', `<h2 id="ct">${T.set}</h2><div class="two">${num('f-work', T.work, s.work)}${num('f-brk', T.brk, s.brk)}${num('f-long', T.long, s.long)}</div><p>${T.longP}</p>
+${ck('f-sound', T.sound, s.sound)}${navigator.wakeLock ? ck('f-awake', T.awake, s.awake) : ''}
+<h3>${T.projs}</h3>${s.projects.map((p) => `<div class="pr"><input id="n-${esc(p.id)}" aria-label="${T.name}" maxlength="60" value="${esc(p.name)}"><button type="button" data-off="${esc(p.id)}" aria-pressed="${!!p.off}">${p.off ? T.show : T.hide}</button></div>`).join('')}
+<button class="go">${T.save}</button>${TEST ? '' : `<h3>${T.link}</h3><p>${id ? T.linkP : T.noLink}</p>${id ? `<button type="button" id="f-link">${T.copy}</button><button type="button" id="f-wipe" class="red">${T.wipe}</button>` : ''}`}`, () => {
+      const v = (i) => Math.min(180, Math.max(1, Math.round(Number($(i).value)) || 1));
+      const projects = st().projects.map((p) => ({ ...p, name: ($('n-' + p.id)?.value.trim()) || p.name, off: card.querySelector(`[data-off="${CSS.escape(p.id)}"]`)?.getAttribute('aria-pressed') === 'true' }));
+      if (projects.every((p) => p.off)) projects[0].off = false;
+      const pid = projects.some((p) => p.id === st().pid && !p.off) ? st().pid : projects.find((p) => !p.off).id;
+      saveState({ work: v('f-work'), brk: v('f-brk'), long: v('f-long'), sound: $('f-sound').checked, awake: !!$('f-awake')?.checked, projects, pid }); hide();
+    });
+    card.querySelectorAll('[data-off]').forEach((b) => { b.onclick = () => { const o = b.getAttribute('aria-pressed') !== 'true'; b.setAttribute('aria-pressed', o); b.textContent = o ? T.show : T.hide; }; });
+    if ($('f-link')) { $('f-link').onclick = () => { hide(); copyLink(); }; $('f-wipe').onclick = form.wipe; }
+  },
+  wipe() {
+    show('wipe', `<h2 id="ct">${T.wipe}</h2><p>${T.wipeQ}</p><button class="red">${T.wipeY}</button>`, async () => {
+      try { await api('/' + id, 'DELETE'); } catch (e) { hide(); return say(T.wipeNo); }
+      id = null; rev = 0; bonus = 0; D = {}; pend = {}; ls.set('id', null); ls.set('bonus', null); keep(); hide(); draw(); say(T.wiped);
+    });
+    $('cx').focus();
+  },
+  join(key) {
+    show('join', `<h2 id="ct">${T.joinH}</h2><p>${T.joinP}</p><button type="button" id="f-old">${T.joinOld}</button><button class="go">${T.joinY}</button>`, () => { hide(); adopt(key); });
+    $('f-old').onclick = copyLink; $('cx').textContent = T.keepMine;
+  },
 };
+$('gear').onclick = () => { if (ready) form.settings(); };
+addEventListener('keydown', (e) => { if (e.key === 'Escape') { if (shown) hide(); else $('sheet').classList.remove('on'); } });
+$('modal').onclick = (e) => { if (e.target === $('modal')) hide(); };
+addEventListener('resize', draw);
 
 // ——— Старт ———
-async function start() {
-  setMute();
-  if (TEST) {
-    $('test').style.display = 'flex';
-    try { s = JSON.parse(ls.get('cache')); } catch (e) { s = null; }
-    if (!s) { s = local.fresh(); ls.set('cache', JSON.stringify(s)); }
-    $('plus').onclick = () => { off++; ls.set('off', off); draw(); hint(); };
-    $('reset').onclick = () => { off = 0; ls.set('off', 0); s = local.fresh(); ls.set('cache', JSON.stringify(s)); draw(); hint(); card('intro'); };
-    draw(); hint(); if (!ls.get('intro')) { ls.set('intro', 1); setTimeout(() => card('intro'), 700); }
-    return;
-  }
-  const q = new URLSearchParams(location.search).get('f');
-  const mine = ls.get('id');
-  try { s = JSON.parse(ls.get('cache')); } catch (e) { s = null; }
-  if (q && q !== mine) {
-    try { s = (await api('/' + q)).s; id = q; } catch (e) { q && history.replaceState(null, '', location.pathname); return start(); }
-    if (mine) { friend = true; draw(); hint(); return; }
-    draw(); hint();
-    return card('whose', {
-      second: T.asFriend,
-      onPrimary: () => { friend = false; ls.set('id', id); ls.set('cache', JSON.stringify(s)); history.replaceState(null, '', location.pathname); draw(); },
-      onSecond: () => { friend = true; draw(); },
-    });
-  }
-  if (q) history.replaceState(null, '', location.pathname);
-  try {
-    if (mine) { id = mine; s = (await api('/' + id)).s; }
-    else { const r = await api('', { date: today() }); id = r.id; s = r.s; ls.set('id', id); }
-    ls.set('cache', JSON.stringify(s));
-  } catch (e) {
-    if (e.status === 404 && mine) { try { localStorage.removeItem(K + '-id'); } catch (x) {} return start(); }
-    if (!s) { say(T.offline); return; }
-    id = mine;
-  }
-  draw(); hint();
-  const seen = Number(ls.get('fw') || 0); ls.set('fw', s.friendWaters || 0);
-  if (!ls.get('intro')) { ls.set('intro', 1); setTimeout(() => card('intro'), 700); }
-  else if ((s.friendWaters || 0) > seen) setTimeout(() => card('friendDid'), 700);
+async function adopt(key) {
+  try { const r = await api('/' + key); id = key; pend = {}; D = r.docs; rev = r.rev; bonus = r.bonus; ls.set('id', id); ls.set('bonus', bonus); keep(); draw(); } catch (e) { say(e.status === 404 ? T.gone : T.offline); }
 }
-start();
-
-// ——— Пил у сонячному промені ———
-const cv = $('dust'), cx = cv.getContext('2d'), P = [];
-function fit() { cv.width = cv.clientWidth; cv.height = cv.clientHeight; }
-addEventListener('resize', fit); fit();
-for (let i = 0; i < 46; i++) P.push({ x: 0.55 + Math.random() * 0.45, y: Math.random() * 0.7, r: 0.6 + Math.random() * 1.6, vx: (Math.random() - 0.5) * 0.00025, vy: -0.00008 - Math.random() * 0.00018, p: Math.random() * 6 });
-const reduce = matchMedia('(prefers-reduced-motion:reduce)').matches;
-function tick(t) {
-  cx.clearRect(0, 0, cv.width, cv.height);
-  for (const q of P) { q.x += q.vx; q.y += q.vy; if (q.y < 0) { q.y = 0.7; q.x = 0.55 + Math.random() * 0.45; } cx.fillStyle = `rgba(255,236,200,${0.25 + 0.25 * Math.sin(t / 900 + q.p)})`; cx.beginPath(); cx.arc(q.x * cv.width, q.y * cv.height, q.r, 0, 7); cx.fill(); }
-  if (!reduce) requestAnimationFrame(tick);
+async function boot() {
+  load(); st(); ready = true; draw();
+  if (TEST) return;
+  const key = window.FICUS_KEY;
+  if (key && key !== id) { if (id || Object.keys(pend).length) form.join(key); else await adopt(key); }
+  let old = null; try { old = localStorage.getItem('ficus-id'); } catch (e) {}
+  if (old && !id) { // фікус зі старої гри: переносимо розмір, а адресу беремо нову, бо стару могли надсилати друзям
+    try { await make(old); if (bonus) say(T.moved); localStorage.removeItem('ficus-id'); draw(); } catch (e) {}
+  }
+  sync();
 }
-requestAnimationFrame(tick);
+// Відкрили посилання у вкладці, де таймер уже працює.
+addEventListener('hashchange', () => { const m = /^#k=([a-z0-9]{24})$/.exec(location.hash); if (!m) return; history.replaceState(null, '', location.pathname); if (m[1] !== id) form.join(m[1]); });
+const wakeUp = () => { tick(); wake(); if (document.visibilityState === 'visible') sync(); };
+document.addEventListener('visibilitychange', wakeUp); addEventListener('online', wakeUp);
+addEventListener('storage', (e) => { if (e.key === K + 'd' || e.key === K + 'id') { load(); draw(); } }); // інша вкладка
+boot(); setInterval(tick, 250);
+setInterval(() => { if (document.visibilityState === 'visible') sync(); }, 45000);
+let dk = dkey(Date.now()); setInterval(() => { const k = dkey(Date.now()); if (k !== dk) { dk = k; draw(); } }, 30000);
 }
