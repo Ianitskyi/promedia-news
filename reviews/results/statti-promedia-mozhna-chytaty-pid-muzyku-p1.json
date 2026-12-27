@@ -1,0 +1,134 @@
+{
+  "slug": "statti-promedia-mozhna-chytaty-pid-muzyku",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T22:39:25.202Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок не знайдено. Одна потрібна правка у вставці: «відповідає гаслу» можна прочитати як «збігається з гаслом», хоча назва пісні йому заперечує. Обкладинку перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Patria y Vida заборонена на Кубі",
+        "status": "confirmed",
+        "evidence": "NPR прямо пише, що режим заборонив пісню після її виходу в лютому. Xataka 3 березня 2021 року також пише про заборону.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "Пісня 2021 року",
+        "status": "confirmed",
+        "evidence": "Xataka (матеріал від 3 березня 2021 року) датує вихід кліпу 16 лютого. NPR: пісня вийшла в лютому.",
+        "sourceUrl": "https://www.xataka.com/magnet/patria-vida-cancion-reggaeton-libertad-que-regimen-cubano-no-quiere-que-escuches",
+        "fix": ""
+      },
+      {
+        "claim": "Стала гімном найбільших за десятиліття протестів",
+        "status": "confirmed",
+        "evidence": "NPR називає пісню гімном протесту й бойовим кличем найбільших за десятиліття антиурядових протестів.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "«Батьківщина або смерть» — гасло Фіделя Кастро",
+        "status": "confirmed",
+        "evidence": "NPR називає Patria o Muerte гаслом Фіделя Кастро, а назву пісні — грою з ним. Промова Кастро 5 березня 1960 року містить слова «homeland or death» (англійський переклад на marxists.org).",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": "Факт правильний, але дієслово «відповідає» двозначне: див. style."
+      },
+      {
+        "claim": "Майкель Осорбо — один зі співавторів",
+        "status": "confirmed",
+        "evidence": "NPR називає його одним зі співавторів пісні.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "Осорбо засуджений до дев'яти років",
+        "status": "confirmed",
+        "evidence": "CiberCuba: репер, засуджений до дев'яти років. The World з посиланням на генпрокуратуру Куби наводить той самий строк.",
+        "sourceUrl": "https://cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349228-grandes-ausentes-indulto-cubalex-denuncia-regimen",
+        "fix": ""
+      },
+      {
+        "claim": "Осорбо досі за ґратами",
+        "status": "confirmed",
+        "evidence": "CiberCuba 26 грудня 2026 року називає його серед тих, кого не звільнили за помилуванням 709 людей. Новіших повідомлень про звільнення пошук не показав.",
+        "sourceUrl": "https://cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349228-grandes-ausentes-indulto-cubalex-denuncia-regimen",
+        "fix": ""
+      },
+      {
+        "claim": "Транскрипція «Майкель Осорбо»",
+        "status": "confirmed",
+        "evidence": "У джерелах Maykel Osorbo (Maykel Castillo Pérez). Передача «Майкель» відповідає іспанському написанню; усталеного українського варіанта пошук не показав.",
+        "sourceUrl": "https://cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349228-grandes-ausentes-indulto-cubalex-denuncia-regimen",
+        "fix": ""
+      },
+      {
+        "claim": "Виконавці та посилання на відео",
+        "status": "confirmed",
+        "evidence": "YouTube oEmbed: обидва відео доступні, назви й канали (Abdiel Merino Cruz; Yotuel) збігаються з підписом.",
+        "sourceUrl": "https://www.youtube.com/watch?v=pP9Bto5lOEQ",
+        "fix": ""
+      },
+      {
+        "claim": "Блакитний блок «Саундтрек до статті» на початку статті розгортається",
+        "status": "confirmed",
+        "evidence": "src/lib/markdown.js: блок details, згорнутий за замовчуванням, відео всередині. У JSON статті він стоїть після першого абзацу.",
+        "sourceUrl": "https://news.promedia.report/article/shcho-my-znaiemo-pro-zhurnalistiv-kuby",
+        "fix": ""
+      },
+      {
+        "claim": "Редакція не радитиме пісень, що прославляють диктатуру чи пропаганду, і російських виконавців",
+        "status": "confirmed",
+        "evidence": "Збігається з пунктами 1 і 3 розділу «Саундтрек до статті» в standards/news-writing-standards.md.",
+        "sourceUrl": "https://news.promedia.report/",
+        "fix": ""
+      },
+      {
+        "claim": "Андрій Яніцький — голова правління ГО «ПроМедіа»; цитата",
+        "status": "confirmed",
+        "evidence": "Посада збігається з попередніми матеріалами в репозиторії. Цитата дослівно наведена в стандартах; погоджена редактором.",
+        "sourceUrl": "https://news.promedia.report/",
+        "fix": ""
+      },
+      {
+        "claim": "Обкладинка: Kaboompics / Pexels",
+        "status": "confirmed",
+        "evidence": "Кінцевий файл відкрито: жінка з кучерявим волоссям у помаранчевих навушниках читає книжку в плетеному кріслі. Альт-текст точний. Pexels: автор kaboompics, ліцензія Pexels.",
+        "sourceUrl": "https://www.pexels.com/photo/woman-with-headphones-reading-a-book-at-home-6633276/",
+        "fix": ""
+      },
+      {
+        "claim": "Реєструватися не треба; напишіть у коментарях",
+        "status": "unverifiable",
+        "evidence": "Для блока з відео вхід у коді блока не передбачено. Чи потрібен обліковий запис читача, щоб залишити коментар, не перевірено: команду перевірки відхилила система дозволів.",
+        "sourceUrl": "https://news.promedia.report/",
+        "fix": "Якщо для коментаря потрібен вхід, уточнити: «Щоб слухати, реєструватися не треба»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Назва пісні означає «Батьківщина і життя» й відповідає гаслу Фіделя Кастро «Батьківщина або смерть».",
+        "problem": "«Відповідає гаслу» читається і як «збігається з ним», тобто зміст може перевернутися на протилежний. NPR пише про гру з гаслом.",
+        "fix": "Назва пісні означає «Батьківщина і життя» й перевертає гасло Фіделя Кастро «Батьківщина або смерть»."
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Необов'язково: у пресрелізі додати рік — «заборонена на Кубі пісня 2021 року, яка стала гімном протестів проти влади».",
+        "why": "Читач пресрелізу не знає, про які протести йдеться; у вставці рік є."
+      }
+    ],
+    "headlineOptions": [
+      "Статті ProMedia відтепер можна читати під музику",
+      "ProMedia додає до статей саундтреки",
+      "Читайте під музику: у статтях ProMedia з'явилися саундтреки"
+    ],
+    "illustration": []
+  }
+}
