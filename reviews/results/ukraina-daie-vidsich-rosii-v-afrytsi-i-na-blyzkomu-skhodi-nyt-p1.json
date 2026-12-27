@@ -1,0 +1,177 @@
+{
+  "slug": "ukraina-daie-vidsich-rosii-v-afrytsi-i-na-blyzkomu-skhodi-nyt",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T22:37:36.385Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Прямих фактичних помилок не знайдено, заголовок і фото відповідають джерелам. Major_fixes — через обов'язкове правило про контекст: в абзаці про Малі не сказано, яку роль приписували Україні і що туареги заперечили допомогу (це головна тема статті, на яку веде посилання). Решта правок короткі: межі висновку Bellingcat, «близько десятка», посада Ганни Нотте. Статтю NYT звірено за повним PDF; сторінки Bellingcat, Kyiv Post і Forbidden Stories прочитано через інструмент, що дає переказ і цитати, а не повний текст.",
+    "factCheck": [
+      {
+        "claim": "Україна з 2023 року діє проти Росії в Африці й на Близькому Сході",
+        "status": "confirmed",
+        "evidence": "«Since 2023… Ukraine has been dispatching teams of special operations forces to attack Russian assets… from Africa to the Middle East»",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "Журналісти кілька місяців працювали в Україні та Сирії",
+        "status": "confirmed",
+        "evidence": "«spent months in Ukraine and Syria»",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "Подробиці підтвердили близько десятка українських посадовців і військових, усі анонімно",
+        "status": "doubtful",
+        "evidence": "«a dozen Ukrainian officials and soldiers confirmed details… but requested anonymity». A dozen — дванадцять, а не близько десяти.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": "Подробиці їм анонімно підтвердили дванадцятеро українських посадовців і військових."
+      },
+      {
+        "claim": "Українські спецпризначенці били по «Вагнеру» в Судані",
+        "status": "confirmed",
+        "evidence": "Військові показували журналістам відео, «including clashes with Russia’s Wagner troops»",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "Українці допомагали сирійським повстанцям, які в грудні 2024 року повалили Асада",
+        "status": "confirmed",
+        "evidence": "«Two Ukrainian units were working alongside the Syrian rebels who drove out Mr. al-Assad in December 2024, according to a person with ties to Ukrainian intelligence and a Western military trainer». Атрибуція «за даними газети» достатня.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "Ні Київ, ні Дамаск допомогу публічно не визнали",
+        "status": "confirmed",
+        "evidence": "«Neither Syrian nor Ukrainian governments have publicly acknowledged the assistance»",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "У листопаді 2026 року українські морські дрони потопили російський військовий корабель у порту Лівії",
+        "status": "confirmed",
+        "evidence": "«Ukrainian sea drones sank a Russian warship in a Libyan port in November»",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Тимура",
+        "status": "confirmed",
+        "evidence": "«We’ve warned the Russians that if they don’t leave, we’ll destroy them everywhere». Точної дати газета не дає, але наводить цитату одразу після слів «As early as 2024». У новині вона стоїть після подій листопада 2026 року й читається як свіжа.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": "Бажано: переставити цитату перед реченням про Лівію, щоб вона не читалася як реакція на листопадову атаку. Дату від себе не додавати."
+      },
+      {
+        "claim": "У приймальні Буданова висять знімки з підписами «Конго» і «Судан»; він очолював розвідку до 2026 року",
+        "status": "confirmed",
+        "evidence": "«photographs, labeled from Congo and Sudan, among other places»; «headed the military intelligence directorate from 2020 to 2026»",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      },
+      {
+        "claim": "У вересні Буданов опублікував фото в соцмережах без місця; одне зроблене на сході ДРК",
+        "status": "confirmed",
+        "evidence": "Bellingcat: Південне Ківу, близько 15 км від Мінембве; зіставлено обриси пагорбів і супутникові знімки. Застереження джерела: фото недатоване, характер операцій невідомий; речник ЗСУ заперечив участь Сил спецоперацій, розвідка не відповіла.",
+        "sourceUrl": "https://www.bellingcat.com/news/2026/12/16/ukrainian-intelligence-operatives-pictured-on-drc-frontline-in-photo-shared-by-former-spy-chief/",
+        "fix": "Розслідувачі Bellingcat, міжнародної групи, яка працює з відкритими даними, … встановили, що одне з них зроблене на сході Демократичної Республіки Конго. Коли саме і що там робили українці, невідомо."
+      },
+      {
+        "claim": "Розвідка передала Kyiv Post фото туарегів з українським прапором",
+        "status": "confirmed",
+        "evidence": "«HUR also provided Kyiv Post with an exclusive photo of the Tuareg rebels posing with a Ukrainian flag». NYT описує фото інакше (українські військові поруч із туарегами); правильно взято версію самого Kyiv Post.",
+        "sourceUrl": "https://www.kyivpost.com/post/37427",
+        "fix": ""
+      },
+      {
+        "claim": "Згодом з'ясувалося, що фото зробили за місяць до бою",
+        "status": "doubtful",
+        "evidence": "«Some publications later established that it was taken a month before the Tuaregs' clashes with Wagner forces». Це висновок інших, не названих видань. Пропущено заперечення: «We can clearly say that we received no outside help for the fighting at Tinzaouaten» і застереження, що участь розвідки «remains unclear».",
+        "sourceUrl": "https://www.kyivpost.com/post/37427",
+        "fix": "У липні 2024 року, після розгрому «вагнерівців» у Малі, українська розвідка натякнула, що допомогла повстанцям-туарегам інформацією, і передала Kyiv Post їхнє фото з українським прапором. Згодом, [за даними Kyiv Post](https://www.kyivpost.com/post/37427), кілька видань з'ясували, що знімок зробили за місяць до бою. Самі туареги заявили, що зовнішньої допомоги в тому бою не мали."
+      },
+      {
+        "claim": "«Компанія» провела кампанію «Україна — країна, що підтримує терористів в Африці»",
+        "status": "confirmed",
+        "evidence": "«a campaign coordinated by Klyukin entitled “Ukraine is a country that supports terrorists in Africa”»",
+        "sourceUrl": "https://forbiddenstories.org/propaganda-machine-secret-documents-reveal-russias-foreign-influence-strategy-across-three-continents/",
+        "fix": ""
+      },
+      {
+        "claim": "Мережа Пригожина після його смерті перейшла під контроль СЗР",
+        "status": "confirmed",
+        "evidence": "«The Company gradually came under the control of Russia's Foreign Intelligence Service, or SVR»",
+        "sourceUrl": "https://forbiddenstories.org/propaganda-machine-secret-documents-reveal-russias-foreign-influence-strategy-across-three-continents/",
+        "fix": ""
+      },
+      {
+        "claim": "Ганна Нотте: операції змінюють образ України",
+        "status": "confirmed",
+        "evidence": "«from receiver of security to provider of security to others». Її посада в джерелі: «Eurasia program director at the Center for Nonproliferation Studies at Middlebury College»; слова «політологиня» там немає.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": "**Ганна Нотте**, директорка програми з Євразії Центру досліджень нерозповсюдження в Міддлберійському коледжі (США), сказала…"
+      },
+      {
+        "claim": "Підпис: підготовка дрона на Харківщині, жовтень 2026 року, Finbarr O'Reilly",
+        "status": "confirmed",
+        "evidence": "«Preparing to launch a drone in the eastern Kharkiv region of Ukraine in October… Finbarr O'Reilly for The New York Times». Файл 1200×800 переглянуто: військовий у шоломі й масці, червоне світло, великий сірий дрон. Підпис і alt відповідають кадру.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/27/world/europe/ukraine-russia-war-world.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Важать у них не лише дрони, а й фотографії.",
+        "problem": "Незрозуміло, до чого стосується «у них» і в якому сенсі «важать».",
+        "fix": "Про деякі з них свідчать не лише військові, а й фотографії."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "У липні 2024 року, після розгрому «вагнерівців» у Малі, розвідка передала виданню Kyiv Post фото",
+        "fix": "Бракує, яку роль приписували Україні і що туареги її заперечили. Варіант: У липні 2024 року, після розгрому «вагнерівців» у Малі, українська розвідка натякнула, що допомогла повстанцям-туарегам інформацією, і передала Kyiv Post їхнє фото з українським прапором. Згодом, [за даними Kyiv Post](https://www.kyivpost.com/post/37427), кілька видань з'ясували, що знімок зробили за місяць до бою. Самі туареги заявили, що зовнішньої допомоги в тому бою не мали."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Розслідувачі Bellingcat",
+        "fix": "Коротко пояснити, хто це, і додати межі висновку. Варіант: Розслідувачі Bellingcat, міжнародної групи, яка працює з відкритими даними, … встановили, що одне з них зроблене на сході Демократичної Республіки Конго. Коли саме і що там робили українці, невідомо."
+      },
+      {
+        "rule": "Людина при першій згадці — з найвищою посадою",
+        "fragment": "Політологиня **Ганна Нотте** з Міддлберійського коледжу в США",
+        "fix": "**Ганна Нотте**, директорка програми з Євразії Центру досліджень нерозповсюдження в Міддлберійському коледжі (США), сказала…"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати речення: 2026 року Володимир Зеленський відкрито повідомив, що відправляє 200 військових і технічних фахівців до союзників США на Близькому Сході.",
+        "why": "У NYT це частина історії про Близький Схід і межа між таємними та публічними операціями."
+      },
+      {
+        "suggestion": "На розсуд редактора: згадати, що частина українських командирів сумнівається, чи варто відправляти фахівців за кордон, коли вони потрібні на фронті.",
+        "why": "NYT подає це застереження, у новині лишилася тільки позитивна оцінка."
+      },
+      {
+        "suggestion": "На розсуд редактора: NYT пише, що туареги згодом об'єдналися з філією «Аль-Каїди».",
+        "why": "Пояснює, за що чіпляється російська кампанія про «терористів». Без цього читач може дізнатися про це деінде."
+      }
+    ],
+    "headlineOptions": [
+      "Україна дає відсіч Росії в Африці й на Близькому Сході, — NYT"
+    ],
+    "illustration": [
+      {
+        "type": "embed",
+        "what": "Допис Кирила Буданова з фотографіями розвідників (вересень 2026 року)",
+        "whereInText": "Після абзацу про фотографії",
+        "sourceHint": "Його сторінки в X, Facebook або Telegram; потрібне окреме погодження редактора"
+      }
+    ]
+  }
+}
