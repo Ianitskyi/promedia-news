@@ -1451,6 +1451,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "barney-oldfield",
+    "tag": "Барні Олдфілд",
+    "aliases": [
+      "Arthur Barney Oldfield"
+    ],
+    "name": {
+      "uk": "Барні Олдфілд",
+      "en": "Barney Oldfield"
+    },
+    "role": {
+      "uk": "журналіст, піарник, полковник Повітряних сил США",
+      "en": "journalist, publicist, US Air Force colonel"
+    },
+    "summary": {
+      "uk": "Американський журналіст і військовий піарник, завдяки якому світ дізнався, що військові «відстежують» Санту.",
+      "en": "American journalist and military publicist who helped tell the world that the military was \"tracking\" Santa."
+    }
+  },
+  {
     "slug": "bacha-malazoniia",
     "tag": "Бача Малазонія",
     "aliases": [],

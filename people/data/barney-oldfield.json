@@ -1,0 +1,55 @@
+{
+  "slug": "barney-oldfield",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Барні Олдфілд",
+    "en": "Barney Oldfield"
+  },
+  "sort": {
+    "uk": "Олдфілд Барні",
+    "en": "Oldfield Barney"
+  },
+  "aliases": [
+    "Arthur Barney Oldfield"
+  ],
+  "role": {
+    "uk": "журналіст, піарник, полковник Повітряних сил США",
+    "en": "journalist, publicist, US Air Force colonel"
+  },
+  "summary": {
+    "uk": "Американський журналіст і військовий піарник, завдяки якому світ дізнався, що військові «відстежують» Санту.",
+    "en": "American journalist and military publicist who helped tell the world that the military was \"tracking\" Santa."
+  },
+  "bio": {
+    "uk": "Барні Олдфілд (1909–2003) — американський журналіст, радіокоментатор і піарник. Народився в Текамсе, штат Небраска, закінчив Університет Небраски. Під час Другої світової війни працював із воєнними кореспондентами у штабі генерала Дуайта Ейзенхауера, а після неї був піарником кіностудії Warner Bros.\n\nЗгодом очолював пресслужбу американського командування протиповітряної оборони й NORAD. 1955 року розповів інформагенціям про дзвінок дитини до військових, із якого виросла традиція «відстежувати» Санту.",
+    "en": "Barney Oldfield (1909–2003) was an American journalist, radio commentator and publicist. Born in Tecumseh, Nebraska, he graduated from the University of Nebraska. During World War II he worked with war correspondents on the staff of General Dwight Eisenhower, and afterwards was a publicist for Warner Bros.\n\nHe later headed public affairs at Air Defense Command and NORAD. In 1955 he told news agencies about a child's call to the military, which grew into the tradition of \"tracking\" Santa."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Oldfield"
+    ],
+    "url": "https://news.promedia.report/img/news/barni-oldfild-druha-svitova.jpg",
+    "author": "",
+    "sourceUrl": "https://www.afpaaa.org/hof-inductees/hof-inductee-oldfield.html",
+    "sourceName": "Air Force Public Affairs Alumni Association"
+  },
+  "sources": [
+    {
+      "title": "Air Force Public Affairs Alumni Association: Colonel Barney Oldfield",
+      "url": "https://www.afpaaa.org/hof-inductees/hof-inductee-oldfield.html"
+    },
+    {
+      "title": "Military Times: як NORAD почало відстежувати Санту",
+      "url": "https://www.militarytimes.com/veterans/military-history/2025/12/24/the-real-story-of-how-norad-began-tracking-santa-claus/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.afpaaa.org/hof-inductees/hof-inductee-oldfield.html",
+    "quote": "Colonel Barney Oldfield was a newspaperman, radio commentator, public relations consultant and specialist in international relations."
+  },
+  "updated": "2026-12-27"
+}
