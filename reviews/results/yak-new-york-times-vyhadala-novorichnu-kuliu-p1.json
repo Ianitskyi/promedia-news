@@ -1,0 +1,151 @@
+{
+  "slug": "yak-new-york-times-vyhadala-novorichnu-kuliu",
+  "kind": "article",
+  "pass": 1,
+  "reviewer": "chatgpt",
+  "model": "gpt-5.4-mini",
+  "requestCommit": "2f10ca56c0be06fa5c20575889040a29473edb97",
+  "reviewedAt": "2026-12-27T23:37:05.079Z",
+  "result": {
+    "factCheck": [
+      {
+        "evidence": "CBS News пише, що перший ball drop організував власник The New York Times Адольф Окс, а саму першу кулю зробив Джейкоб Старр; тобто газета започаткувала традицію, а не вигадала сам об’єкт.",
+        "claim": "«Як The New York Times вигадала новорічну кулю на Таймс-сквер»",
+        "sourceUrl": "https://www.cbsnews.com/news/the-history-of-the-new-years-eve-ball-drop",
+        "status": "doubtful",
+        "fix": "Заголовок краще переформулювати як «Як The New York Times запровадила новорічну традицію на Таймс-сквер» або «Як з’явилася новорічна куля на Таймс-сквер»."
+      },
+      {
+        "evidence": "Times Square NYC пише, що перше святкування відбулося 1904 року з нагоди відкриття нової штаб-квартири The New York Times на Longacre Square.",
+        "claim": "«1904 року редакція переїхала в хмарочос на Лонгакр-сквер.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "confirmed",
+        "fix": "Можна лишити, але точніше було б: «1904 року The New York Times відкрила штаб-квартиру на Лонгакр-сквер.»"
+      },
+      {
+        "evidence": "Times Square NYC зазначає, що на перше святкування прийшло понад 200 тисяч людей.",
+        "claim": "«Прийшло понад 200 тисяч людей.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "NPR пише, що головний електрик The New York Times Walter Palmer спроєктував кулю, надихнувшись годинником Western Union, де щодня опівдні падала залізна куля.",
+        "claim": "«Рішення знайшов головний електрик The New York Times Волтер Палмер.»",
+        "sourceUrl": "https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "Times Square NYC описує першу кулю як залізну й дерев’яну, з 100 лампочками, діаметром 5 футів і вагою 700 фунтів.",
+        "claim": "«Першу новорічну кулю зробили із заліза й дерева. Вона важила близько 320 кілограмів, мала півтора метра в діаметрі та сто лампочок.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "CBS News прямо називає Джейкоба Старра «a Ukrainian immigrant metalworker».",
+        "claim": "«CBS News називає його іммігрантом з України.»",
+        "sourceUrl": "https://www.cbsnews.com/news/the-history-of-the-new-years-eve-ball-drop",
+        "status": "confirmed",
+        "fix": "Не потрібно, але добре лишити атрибуцію саме CBS, а не подавати це як встановлений біографічний факт."
+      },
+      {
+        "evidence": "Times Square NYC підтверджує, що кулю не опускали лише у 1942 і 1943 роках через wartime dimout.",
+        "claim": "«Відтоді кулю не спускали лише двічі, наприкінці 1942 і 1943 років.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      },
+      {
+        "evidence": "У джерелі згадано minute of silence followed by the ringing of chimes from sound trucks; про «записаний» передзвін там не сказано.",
+        "claim": "«...слухали записаний передзвін.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "unverifiable",
+        "fix": "Приберіть слово «записаний» або замініть на нейтральне: «слухали передзвін із вантажівок біля підніжжя вежі»."
+      },
+      {
+        "evidence": "Times Square NYC пише, що The New York Times relocated to 229 West 43rd Street in 1914, а tower was sold in 1961; отже 1961 рік стосується продажу будівлі, а не переїзду газети.",
+        "claim": "«The New York Times виїхала з хмарочоса 1961 року.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "wrong",
+        "fix": "Потрібно виправити на: «The New York Times переїхала з Times Tower ще 1914 року, а будівлю продала 1961-го»."
+      },
+      {
+        "evidence": "Times Square NYC зазначає, що введена у 2025 році Constellation Ball є дев’ятою кулею й важить 12,350 фунтів.",
+        "claim": "«Нинішня, кришталева, працює з 2025 року і важить 5,6 тонни.»",
+        "sourceUrl": "https://www.timessquarenyc.org/nye/nye-history-times-square-ball",
+        "status": "confirmed",
+        "fix": "Не потрібно."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "«працює з 2025 року»",
+        "problem": "Про кулю краще не казати «працює» — це звучить неприродно й трохи канцелярськи.",
+        "fix": "Краще: «використовується з 2025 року» або «спускається з 2025 року»."
+      },
+      {
+        "fragment": "«Реклама пережила рекламодавця»",
+        "problem": "Фраза ефектна, але трохи штампована.",
+        "fix": "Можна замінити на щось простіше й точніше: «Традиція пережила саму редакцію в цій будівлі»."
+      }
+    ],
+    "plagiarism": [],
+    "summary": "Текст загалом добрий: базові факти з історії новорічної кулі на Таймс-сквер підтверджуються джерелами, структура зрозуміла, а подача жива. Але є одна суттєва фактична помилка про 1961 рік, а заголовок занадто категорично формулює роль The New York Times, ніби вона вигадала сам об’єкт, а не запустила традицію. Також варто прибрати слово «записаний» щодо передзвону, бо джерело цього не підтверджує. Фото у тексті я не міг перевірити візуально, тож це теж треба звірити перед публікацією.",
+    "verdict": "major_fixes",
+    "illustration": [
+      {
+        "sourceHint": "Library of Congress / Underwood & Underwood, 1905",
+        "what": "Архівне фото будівництва нової штаб-квартири The New York Times / Times Tower",
+        "whereInText": "Після абзацу про 1904 рік і переїзд редакції на Лонгакр-сквер",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Times Square NYC або CBS News",
+        "what": "Фото сучасної Constellation Ball (2025) крупним планом",
+        "whereInText": "Після абзацу про нинішню кришталеву кулю і її вагу",
+        "type": "photo"
+      },
+      {
+        "sourceHint": "Офіційний YouTube-канал Times Square NYC",
+        "what": "Відео про історію новорічної кулі",
+        "whereInText": "Після підзаголовка «Куля замість салюту» або наприкінці матеріалу",
+        "type": "video"
+      }
+    ],
+    "headlineOptions": [
+      "Як The New York Times запровадила новорічну традицію на Таймс-сквер",
+      "Чому на Таймс-сквер щороку спускають новорічну кулю",
+      "Від реклами до традиції: як з’явилася новорічна куля на Таймс-сквер",
+      "Як на Таймс-сквер народилася новорічна куля"
+    ],
+    "presentation": [
+      {
+        "suggestion": "У першому абзаці можна відразу підкреслити, що йдеться не просто про «кулю», а про символ новорічного відліку в Нью-Йорку.",
+        "why": "Так читач швидше розуміє, чому ця історія важлива і чому про неї варто читати далі."
+      },
+      {
+        "suggestion": "Краще не змішувати в одному реченні переїзд редакції та продаж будівлі.",
+        "why": "Інакше виникає хибне враження, що The New York Times залишила будівлю саме 1961 року."
+      }
+    ],
+    "houseRules": [
+      {
+        "fragment": "«The New York Times виїхала з хмарочоса 1961 року.»",
+        "rule": "Жодного факту «з пам’яті»: дата переїзду має збігатися з першоджерелом.",
+        "fix": "Переїзд газети був 1914 року; 1961 рік — це продаж будівлі. Переписати речення відповідно до джерела."
+      },
+      {
+        "fragment": "«переказує Smithsonian»",
+        "rule": "Завжди копаємо до першого джерела, а не до ланцюжка переказів.",
+        "fix": "Для цього факту краще або знайти й відкрити оригінальну публікацію The New York Times, або прибрати натяк на першоджерело через Smithsonian і переписати нейтральніше."
+      },
+      {
+        "fragment": "![Робітники на риштованні хмарочоса The New York Times]",
+        "rule": "Візуальна перевірка обов’язкова для кожного зображення.",
+        "fix": "Потрібно відкрити саме фінальний файл і звірити, що на ньому справді будівництво Times Tower / 1905 рік; якщо файл не перевірено, це не можна вважати готовою ілюстрацією."
+      }
+    ]
+  }
+}
