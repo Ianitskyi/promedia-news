@@ -1,0 +1,120 @@
+{
+  "slug": "5-kanal-zakryvaie-svii-telegram-kanal",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T11:35:02.839Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Помилок у фактах не знайдено. Варто зробити три правки: точніше назвати дослідників і дати першоджерело для 82%; пояснити, на що саме Telegram відповідав у 2024 році; додати, що поліція не повідомляла про зв'язок загибелі дитини зі спільнотами. Не відкрито через WebFetch: imi.org.ua, zmina.ua, internews.ua (доступ не погоджено). ZMINA звірено за копією, збереженою під час проходу 1; число 82% — за Forbes Україна, Mezha і dev.ua. Чи є 82% саме на сторінці ІМІ, не перевірено.",
+    "factCheck": [
+      {
+        "claim": "82% опитаних у містах із населенням понад 50 тисяч стежили за Telegram-каналами, літо 2026 року",
+        "status": "confirmed",
+        "evidence": "Forbes Україна: 82% стежать за Telegram-каналами; 2520 респондентів, міста понад 50 000 осіб, липень–серпень 2026 року. Те саме в Mezha і dev.ua. Сторінку ІМІ, на яку посилається текст, відкрити не вдалося.",
+        "sourceUrl": "https://forbes.ua/news/kozen-piatii-ukrayinec-otrimuje-novini-cerez-si-telegram-zalisajetsia-liderom-sered-dzerel-doslidzennia-04112026-43503",
+        "fix": ""
+      },
+      {
+        "claim": "Дослідження «Інтерньюз-Україна»",
+        "status": "confirmed",
+        "evidence": "«Інтерньюз-Україна» — замовник, опитувала компанія InMind (Forbes Україна, dev.ua). Першоджерело, на яке вказує dev.ua, — сторінка internews.ua; відкрити її не вдалося.",
+        "sourceUrl": "https://forbes.ua/news/kozen-piatii-ukrayinec-otrimuje-novini-cerez-si-telegram-zalisajetsia-liderom-sered-dzerel-doslidzennia-04112026-43503",
+        "fix": "«…влітку 2026 року за каналами там стежили 82% опитаних у містах із населенням понад 50 тисяч, свідчить [опитування InMind на замовлення «Інтерньюз-Україна»](https://internews.ua/opportunity/kozhna-pyata-lyudina-v-ukrayini-zvertayetsya-po-novini-do-shi-rezultati-doslidzhennya)». Перед заміною посилання відкрити сторінку «Інтерньюз-Україна»."
+      },
+      {
+        "claim": "«5 канал» працює з 2003 року",
+        "status": "confirmed",
+        "evidence": "Сторінка «Історія»: заснований 1 вересня 2003 року.",
+        "sourceUrl": "https://www.5.ua/about/istoriya/",
+        "fix": ""
+      },
+      {
+        "claim": "Поліція ще встановлює обставини загибелі доньки Любові Цибульської",
+        "status": "confirmed",
+        "evidence": "Радіо Свобода, 22 грудня: поліція встановлює обставини, але «поки не повідомляла про встановлений зв'язок між загибеллю дитини та конкретними інтернет-спільнотами».",
+        "sourceUrl": "https://www.radiosvoboda.org/a/divchynka-tereza-zahybel-telehram/33925750.html",
+        "fix": "«мати пов'язує її смерть зі спільнотами в месенджері; поліція встановлює обставини й про такий зв'язок поки не повідомляла»."
+      },
+      {
+        "claim": "365 неповнолітніх у 2024–2026 роках; вербували також через інші соцмережі, месенджери та онлайн-ігри",
+        "status": "confirmed",
+        "evidence": "Збігається з матеріалом Радіо Свобода: відповідь СБУ на інформаційний запит, канали вербування — з посиланням на правоохоронців.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/divchynka-tereza-zahybel-telehram/33925750.html",
+        "fix": ""
+      },
+      {
+        "claim": "У 2024 році Telegram заявляв, що не передавав даних про листування жодній країні",
+        "status": "confirmed",
+        "evidence": "Слова є, але це відповідь пресслужби сайту ITC.ua на звинувачення Кирила Буданова в доступі російських спецслужб до листування. У тексті цього не видно.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-telegram-rnbo/33127760.html",
+        "fix": "«У 2024 році компанія Telegram [заперечила](https://www.radiosvoboda.org/a/news-telegram-rnbo/33127760.html) звинувачення, що російські спецслужби мають доступ до листування користувачів: за її словами, вона не передавала таких даних жодній країні, зокрема Росії»."
+      },
+      {
+        "claim": "21 грудня ZMINA припинила вести канал",
+        "status": "confirmed",
+        "evidence": "Заява датована 21 грудня 2026 року. Звірено за збереженою копією сторінки (WebFetch не спрацював).",
+        "sourceUrl": "https://zmina.ua/event/zmina-prypynyaye-vesty-telegram-kanal/",
+        "fix": ""
+      },
+      {
+        "claim": "«Громадське радіо» пішло з Telegram у червні 2024 року",
+        "status": "confirmed",
+        "evidence": "Повідомлення від 17 червня 2024 року: радіо «припиняє вести свій канал у Telegram».",
+        "sourceUrl": "https://hromadske.radio/news/2024/06/17/hromadske-radio-yde-z-telegram",
+        "fix": ""
+      },
+      {
+        "claim": "«Гречка» не оновлюватиме канал із 1 січня",
+        "status": "confirmed",
+        "evidence": "Публікація від 23 грудня 2026 року; наприкінці січня канал видалять.",
+        "sourceUrl": "https://gre4ka.info/suspilstvo/grechka-zakryvaye-telegram-kanal-i-perehodyt-u-whatsapp/",
+        "fix": ""
+      },
+      {
+        "claim": "Нова хвиля відмов почалася після загибелі доньки Любові Цибульської",
+        "status": "confirmed",
+        "evidence": "Заяви ZMINA та «Гречки» прямо згадують цю загибель.",
+        "sourceUrl": "https://zmina.ua/event/zmina-prypynyaye-vesty-telegram-kanal/",
+        "fix": ""
+      },
+      {
+        "claim": "Дати 1 січня і 1 лютого 2027 року, цитати й посади Ірини Герасимової та Ганни Рибалки, заклик до інших",
+        "status": "confirmed",
+        "evidence": "Повторно звірено зі збереженим текстом заяви: збігається.",
+        "sourceUrl": "https://www.5.ua/suspilstvo/my-idemo-z-telegram-5-kanal-pershym-sered-ukrainskykh-televiziinykh-movnykiv-zakryvaie-svii-kanal-u-mesendzheri-ta-zaklykaie-koleh-zrobyty-te-same-388273.html",
+        "fix": ""
+      },
+      {
+        "claim": "Майже 54,3 тисячі підписників",
+        "status": "confirmed",
+        "evidence": "Збігається з «Детектором медіа».",
+        "sourceUrl": "https://detector.media/community/article/254994/2026-12-27-5-kanal-zakryvaie-sviy-kanal-u-telegram/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Сама компанія Telegram у 2024 році заявляла, що не передавала даних про листування жодній країні",
+        "problem": "Після абзацу про вербування ця відповідь звучить не до ладу: про листування досі не йшлося, тож незрозуміло, що компанія заперечує.",
+        "fix": "«У 2024 році компанія Telegram [заперечила](https://www.radiosvoboda.org/a/news-telegram-rnbo/33127760.html) звинувачення, що російські спецслужби мають доступ до листування користувачів: за її словами, вона не передавала таких даних жодній країні, зокрема Росії»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "за даними «Інтерньюз-Україна»",
+        "fix": "Посилання веде на переказ ІМІ. Замінити на сторінку замовника: https://internews.ua/opportunity/kozhna-pyata-lyudina-v-ukrayini-zvertayetsya-po-novini-do-shi-rezultati-doslidzhennya (адресу дає dev.ua; перед публікацією відкрити). Тоді в рядку «За матеріалами» замінити Інститут масової інформації на «Інтерньюз-Україна». Якщо сторінка не відкриється, лишити ІМІ, але звірити 82% на ній: https://imi.org.ua/news/94-ukrayintsiv-otrymuyut-novyny-iz-sotsmerezh-a-telegram-zalyshayetsya-najpopulyarnishym-dzherelom-doslidzhenn"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "«5 канал» закриває свій Telegram-канал і закликає інших",
+      "«5 канал» іде з Telegram і закликає інших зробити те саме"
+    ],
+    "illustration": []
+  }
+}
