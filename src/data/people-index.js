@@ -3102,6 +3102,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hanna-rybalka",
+    "tag": "Ганна Рибалка",
+    "aliases": [],
+    "name": {
+      "uk": "Ганна Рибалка",
+      "en": "Hanna Rybalka"
+    },
+    "role": {
+      "uk": "головна редакторка Viber і WhatsApp «5 каналу»",
+      "en": "editor of 5 Kanal's Viber and WhatsApp channels"
+    },
+    "summary": {
+      "uk": "Українська журналістка «5 каналу», відповідає за його канали у Viber і WhatsApp.",
+      "en": "Ukrainian journalist at 5 Kanal, in charge of its Viber and WhatsApp channels."
+    }
+  },
+  {
     "slug": "hanna-chabarai",
     "tag": "Ганна Чабарай",
     "aliases": [],
@@ -6082,6 +6099,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "iryna-herasymova",
+    "tag": "Ірина Герасимова",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Герасимова",
+      "en": "Iryna Herasymova"
+    },
+    "role": {
+      "uk": "шеф-редакторка «5 каналу»",
+      "en": "editor-in-chief of 5 Kanal"
+    },
+    "summary": {
+      "uk": "Українська журналістка, шеф-редакторка телеканалу «5 канал».",
+      "en": "Ukrainian journalist, editor-in-chief of the TV channel 5 Kanal."
+    }
+  },
+  {
     "slug": "iryna-danylovych",
     "tag": "Ірина Данилович",
     "aliases": [
@@ -8348,6 +8382,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Молодого колумбійського журналіста вбили в травні 2026 року, коли він висвітлював бої в Антіокії.",
       "en": "Young Colombian journalist killed in May 2026 while covering clashes in Antioquia."
+    }
+  },
+  {
+    "slug": "matti-klemm",
+    "tag": "Матті Клемм",
+    "aliases": [],
+    "name": {
+      "uk": "Матті Клемм",
+      "en": "Matti Klemm"
+    },
+    "role": {
+      "uk": "німецький актор дубляжу",
+      "en": "German voice actor"
+    },
+    "summary": {
+      "uk": "Матті Клемм — німецький актор дубляжу, голос Джейсона Момоа і Магершали Алі.",
+      "en": "Matti Klemm is a German voice actor who dubs Jason Momoa and Mahershala Ali."
     }
   },
   {
@@ -10716,6 +10767,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Білоруський журналіст, який жив і працював в Україні; загинув від вибуху автомобіля в центрі Києва 20 липня 2016 року.",
       "en": "Belarusian journalist who lived and worked in Ukraine; killed by a car bomb in central Kyiv on 20 July 2016."
+    }
+  },
+  {
+    "slug": "patrick-winczewski",
+    "tag": "Патрік Вінчевскі",
+    "aliases": [],
+    "name": {
+      "uk": "Патрік Вінчевскі",
+      "en": "Patrick Winczewski"
+    },
+    "role": {
+      "uk": "німецький актор дубляжу",
+      "en": "German voice actor"
+    },
+    "summary": {
+      "uk": "Патрік Вінчевскі — німецький актор дубляжу, голос Г'ю Гранта і Тома Круза.",
+      "en": "Patrick Winczewski is a German voice actor who dubs Hugh Grant and Tom Cruise."
     }
   },
   {

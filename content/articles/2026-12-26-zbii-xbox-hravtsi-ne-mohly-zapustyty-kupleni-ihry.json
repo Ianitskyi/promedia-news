@@ -1,0 +1,72 @@
+{
+  "slug": "zbii-xbox-hravtsi-ne-mohly-zapustyty-kupleni-ihry",
+  "title": "Через збій Xbox частина гравців не могла запустити куплені ігри",
+  "excerpt": "Ігрова платформа Microsoft не працювала як слід понад шість годин. Компанія пояснила причину й вибачилася.",
+  "bodyMd": "Частина користувачів ігрової платформи Xbox, яка належить Microsoft, 22 грудня кілька годин не могла увійти в облікові записи й запустити куплені цифрові ігри.\n\nПро проблеми зі входом і запуском ігор на сервісі Downdetector, де люди повідомляють про збої, написали тисячі користувачів, [розповідає BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o). Збій почався о 12:30 за Києвом, а близько 19:00 Xbox [повідомила, що його усунуто](https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/).\n\nЧастина хмарних серверів розсинхронізувалася, [пояснив технічний директор Xbox](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year) **Скотт Ван Вліт**. Виправлення довелося окремо встановлювати на кожен сервіс, якого торкнувся збій, тому платформа відновлювалася поступово. Пан Скотт вибачився перед гравцями й додав: ==«Ми ретельно вивчаємо, як не допустити такого знову і як швидше відновлювати роботу»==.\n\nЦифрові ігри могли не запускатися на приставках, які власник не позначив у налаштуваннях як «домашні», [пише Windows Central](https://www.windowscentral.com/gaming/xbox/players-are-having-issues-logging-into-xbox-live-and-being-cut-off-from-digital-games-like-gta6-but-microsoft-is-aware-and-on-the-case-to-fix-the-issue). На «домашній» приставці ігри, яким не потрібна мережа, [мають запускатися й без інтернету](https://www.windowscentral.com/xbox-drm-explained), хоча деякі спершу треба хоч раз відкрити. Якщо людина користувалася лише однією приставкою, та стає «домашньою» автоматично.\n\nТакі збої можуть лишити людей без доступу до ігор, які існують тільки в цифровому вигляді, [зазначає BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o). Серед них Grand Theft Auto VI (GTA 6), що вийшла в листопаді: у коробці з магазину замість диска лежить код для завантаження.\n\nSony, яка випускає приставки PlayStation, відмовляється від дисків: з січня 2028 року нові ігри для них [виходитимуть тільки в цифровому форматі](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles). Очільниця Xbox **Аша Шарма** в серпні [казала BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o), що хоче лишити людям вибір між дисками й цифровими копіями.\n\n[Читайте також: Як GTA VI сміється з медіа, блогерів і конспірологів](https://news.promedia.report/article/yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv)\n\n---\n\n*Ігрові приставки Xbox Series X та Xbox Series S, 18 січня 2025 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.*\n\n*За матеріалами [BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o), [CBS News](https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/), [Windows Central](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year) та [PlayStation Blog](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "cover": {
+    "commonsFile": "Xbox Series XとSeries S.jpg",
+    "width": 1600,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Xbox_Series_X%E3%81%A8Series_S.jpg",
+    "alt": "Ігрові приставки Xbox Series X та Xbox Series S",
+    "caption": {
+      "uk": "Ігрові приставки Xbox Series X та Xbox Series S, 18 січня 2025 року. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
+      "en": "Xbox Series X and Xbox Series S consoles, 18 January 2025. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.",
+      "crh": "Xbox Series X ve Xbox Series S oyun konsolları, 2025 senesi 18 yanvar. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧."
+    },
+    "altEn": "Xbox Series X and Xbox Series S game consoles",
+    "altCrh": "Xbox Series X ve Xbox Series S oyun konsolları"
+  },
+  "preparedAt": "2026-12-26",
+  "revision": "2026-12-28-v1",
+  "tags": [
+    "Новини",
+    "відеоігри",
+    "Xbox",
+    "Microsoft"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«Збій почався о 12:30 за Києвом» (10:30 GMT / 5:30 ET) і «близько 19:00» (близько полудня ET) — https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/; «з січня 2028 року» — https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Цифрові ігри могли не запускатися на приставках» — умовно, як у https://www.windowscentral.com/gaming/xbox/players-are-having-issues-logging-into-xbox-live-and-being-cut-off-from-digital-games-like-gta6-but-microsoft-is-aware-and-on-the-case-to-fix-the-issue; у заголовку «частина гравців», а не всі"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Рішення Sony — з офіційного блогу: https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles. Дописи Xbox в X не відкрилися, тому «пояснив технічний директор Xbox» подано за Windows Central"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«ігрової платформи Xbox, яка належить Microsoft»; «на сервісі Downdetector, де люди повідомляють про збої»; пояснено, що таке «домашня» приставка"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«технічний директор Xbox» Скотт Ван Вліт — https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year; «Очільниця Xbox» Аша Шарма — https://www.bbc.com/news/articles/cqvggl7ee3j3o"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура й формулювання; дослівно лише цитата «Ми ретельно вивчаємо, як не допустити такого знову і як швидше відновлювати роботу»"
+    }
+  ],
+  "titleEn": "Xbox outage left some players unable to launch games they had bought",
+  "excerptEn": "Microsoft's gaming platform malfunctioned for more than six hours. The company explained the cause and apologized.",
+  "bodyMdEn": "On December 22, some users of Xbox, the gaming platform owned by Microsoft, were unable for several hours to sign in to their accounts and launch digital games they had bought.\n\nThousands of users reported problems with signing in and launching games on Downdetector, a service where people report outages, [the BBC says](https://www.bbc.com/news/articles/cqvggl7ee3j3o). The outage began at 12:30 Kyiv time, and at around 19:00 Xbox [announced that it had been fixed](https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/).\n\nSome cloud servers had fallen out of sync, [explained Xbox's chief technology officer](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year), **Scott Van Vliet**. The fix had to be installed separately on each affected service, so the platform recovered gradually. Mr Van Vliet apologized to players and added: ==“We're taking a hard look at how we can prevent this from happening again and recover faster”==.\n\nDigital games may have failed to launch on consoles that the owner had not marked as “home” in the settings, [Windows Central writes](https://www.windowscentral.com/gaming/xbox/players-are-having-issues-logging-into-xbox-live-and-being-cut-off-from-digital-games-like-gta6-but-microsoft-is-aware-and-on-the-case-to-fix-the-issue). On a “home” console, games that do not need a network [should launch even without the internet](https://www.windowscentral.com/xbox-drm-explained), although some have to be opened at least once first. If a person has used only one console, it becomes the “home” one automatically.\n\nOutages like this can leave people without access to games that exist only in digital form, [the BBC notes](https://www.bbc.com/news/articles/cqvggl7ee3j3o). One of them is Grand Theft Auto VI (GTA 6), released in November: the box sold in shops contains a download code instead of a disc.\n\nSony, which makes PlayStation consoles, is giving up discs: from January 2028, new games for them [will be released only in digital format](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles). In August, the head of Xbox, **Asha Sharma**, [told the BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o) that she wanted people to keep a choice between discs and digital copies.\n\n[Read also: How GTA VI mocks the media, bloggers and conspiracy theorists](https://news.promedia.report/en/article/yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv)\n\n---\n\n*Xbox Series X and Xbox Series S consoles, 18 January 2025. Photo: ⟦AUTHOR⟧ / Wikimedia Commons, ⟦LICENCE⟧.*\n\n*Based on materials from the [BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o), [CBS News](https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/), [Windows Central](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year) and [PlayStation Blog](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles).*\n\n*This text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Xbox arızası sebebinden bazı oyuncılar satın alğan oyunlarını aça olamadı",
+  "excerptCrh": "Microsoft-nıñ oyun platforması altı saatten ziyade doğru çalışmadı. Şirket sebebini añlattı ve afu soradı.",
+  "bodyMdCrh": "22 dekabrde Microsoft-qa ait Xbox oyun platformasınıñ bazı qullanıcıları bir qaç saat devamında esaplarına kirip, satın alğan raqamlı oyunlarını aça olamadılar.\n\nKiriş ve oyunlarnı açuv problemaları aqqında adamlar arızalarnı bildirgen Downdetector hızmetinde biñlernen qullanıcı yazdı, dep [ikâye ete BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o). Arıza Kyiv vaqtınen saat 12:30-da başladı, saat 19:00-ğa yaqın ise Xbox [onı yoq etkenini bildirdi](https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/).\n\nBulut serverleriniñ bir qısmı sinhronlıqnı ğayıp etken, dep [añlattı Xbox-nıñ tehnik direktorı](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year) **Skott Van Vlit**. Tüzetüvni arızağa oğrağan er bir hızmetke ayrı qoymağa kerek oldı, şunıñ içün platforma yavaş-yavaş tiklendi. Skott bey oyuncılardan afu soradı ve qoştı: ==«Böyle şey bir daa olmasın dep ne yapmaq ve işni nasıl tezce tiklemek mümkün olğanını diqqatnen ögrenemiz»==.\n\nRaqamlı oyunlar saibi sazlamalarda «ev» konsolı dep belgilemegen konsollarda açılmağan ola bile, dep [yaza Windows Central](https://www.windowscentral.com/gaming/xbox/players-are-having-issues-logging-into-xbox-live-and-being-cut-off-from-digital-games-like-gta6-but-microsoft-is-aware-and-on-the-case-to-fix-the-issue). «Ev» konsolında ağ kerek olmağan oyunlar [internetsiz de açılmalı](https://www.windowscentral.com/xbox-drm-explained), amma bazılarını evel eñ azından bir kere açmaq kerek. Adam tek bir konsol qullanğan olsa, o avtomatik olaraq «ev» konsolı ola.\n\nBöyle arızalar adamlarnı tek raqamlı şekilde bar olğan oyunlarsız qaldıra bile, dep [qayd ete BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o). Olardan biri — noyabrde çıqqan Grand Theft Auto VI (GTA 6): tükândan alınğan qutuda disk yerine yüklep aluv kodu bar.\n\nPlayStation konsollarını çıqarğan Sony disklerden vazgeçe: 2028 senesi yanvardan başlap olar içün yañı oyunlar [tek raqamlı formatta çıqacaq](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles). Xbox reberi **Aşa Şarma** avgustta [BBC-ge aytqan edi](https://www.bbc.com/news/articles/cqvggl7ee3j3o): adamlarğa diskler ve raqamlı nushalar arasında saylav qaldırmağa istey.\n\n[Bunı da oquñız: GTA VI mediyanı, blogerlerni ve konspirologlarnı nasıl mazaqqa ala](https://news.promedia.report/crh/article/yak-gta-vi-smiietsia-z-media-blogeriv-i-konspirolohiv)\n\n---\n\n*Xbox Series X ve Xbox Series S oyun konsolları, 2025 senesi 18 yanvar. Fotoresim: ⟦MÜELLİF⟧ / Wikimedia Commons, ⟦LİTSENZİYA⟧.*\n\n*[BBC](https://www.bbc.com/news/articles/cqvggl7ee3j3o), [CBS News](https://www.cbsnews.com/news/xbox-outage-is-xbox-down-live-server-status-microsoft/), [Windows Central](https://www.windowscentral.com/gaming/xbox/xbox-cto-explains-why-players-couldnt-log-in-to-play-their-digital-games-in-the-latest-of-many-xbox-outages-this-year) ve [PlayStation Blog](https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles) malümatlarına köre.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-28T17:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T00:42:00+02:00",
+    "quote": "Там, де фактчек не виявив серйозних змін, […] випускай сам. Там, де виявив, покажи мені.",
+    "session": "https://claude.ai/code/session_01Xiv7EhAWZAQjznk9qNJfqG",
+    "previousApproval": "26.12.2026 21:07, «Погоджено» — текст і обкладинка до фактчеку",
+    "coverApproval": "Xbox Series XとSeries S.jpg (Вікісховище) — показано в перегляді 26.12.2026, «Погоджено»",
+    "factcheck": "2 проходи окремого агента Claude; серйозних змін немає, тому без окремого погодження (рішення Андрія Яніцького, 28.12.2026)"
+  }
+}

@@ -729,6 +729,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "hrechka",
+    "tag": "Гречка",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Гречка",
+      "en": "Grechka"
+    },
+    "type": {
+      "uk": "українське регіональне онлайн-медіа",
+      "en": "Ukrainian regional online media outlet"
+    },
+    "summary": {
+      "uk": "Онлайн-медіа з Кропивницького, засноване 2008 року; пише про місцеву владу, публічні видатки, розвиток міста й права людини.",
+      "en": "Online media outlet from Kropyvnytskyi, Ukraine, founded in 2008; covers local government, public spending, urban development and human rights."
+    }
+  },
+  {
     "slug": "hromadske",
     "tag": "Громадське",
     "aliases": [
