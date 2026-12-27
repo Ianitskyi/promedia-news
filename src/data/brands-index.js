@@ -6288,6 +6288,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "metr",
+    "tag": "METR",
+    "aliases": [
+      "Model Evaluation and Threat Research"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "METR",
+      "en": "METR"
+    },
+    "type": {
+      "uk": "некомерційна організація, що оцінює ризики штучного інтелекту",
+      "en": "nonprofit that evaluates risks from artificial intelligence"
+    },
+    "summary": {
+      "uk": "Некомерційна організація, що досліджує можливості й ризики передових ШІ-моделей.",
+      "en": "Nonprofit researching the capabilities and risks of advanced AI models."
+    }
+  },
+  {
     "slug": "mezzo",
     "tag": "Mezzo",
     "aliases": [],

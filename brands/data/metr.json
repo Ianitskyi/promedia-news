@@ -1,0 +1,27 @@
+{
+  "slug": "metr",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {"uk": "METR", "en": "METR"},
+  "sort": {"uk": "METR", "en": "METR"},
+  "aliases": ["Model Evaluation and Threat Research"],
+  "match": ["METR", "metr.org"],
+  "type": {
+    "uk": "некомерційна організація, що оцінює ризики штучного інтелекту",
+    "en": "nonprofit that evaluates risks from artificial intelligence"
+  },
+  "summary": {
+    "uk": "Некомерційна організація, що досліджує можливості й ризики передових ШІ-моделей.",
+    "en": "Nonprofit researching the capabilities and risks of advanced AI models."
+  },
+  "bio": {
+    "uk": "METR (Model Evaluation and Threat Research) — некомерційна організація, яка досліджує можливості передових ШІ-моделей, пов'язані з ними ризики й те, наскільки дієвий захист від них. Засновниця й керівниця — Бет Барнс.\n\nЗа словами організації, вона живе коштом пожертв і невеликого контракту з Європейським офісом зі штучного інтелекту. Грошей від ШІ-компаній не бере, але безплатно користується їхніми моделями для досліджень.\n\nУ грудні 2026 року METR оприлюднила два звіти про ШІ-агентів, які працюють усередині компанії Anthropic."
+  },
+  "website": "https://metr.org",
+  "sources": [
+    {"title": "METR: About", "url": "https://metr.org/about"},
+    {"title": "METR: Independent Assessment of Anthropic's Agent Control and Monitoring Systems (22.12.2026)", "url": "https://metr.org/blog/2026-12-22-anthropic-control-assessment/"}
+  ],
+  "updated": "2026-12-26"
+}

@@ -45,10 +45,7 @@ if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].include
   process.exit(1);
 }
 
-// Виняток (Андрій Яніцький, 28.12.2026): новину перевіряє ChatGPT, коли редактор прямо про це попросив.
-//   --editor-request "<дослівні слова редактора>"
-const editorRequest = opt("editor-request").trim();
-if (kind !== "article" && !editorRequest && !args.includes("--dry")) {
+if (kind !== "article" && !args.includes("--dry")) {
   console.error("NEWS_BY_CLAUDE: новини перевіряє окремий агент Claude, а не ChatGPT (рішення Андрія Яніцького, 22.12.2026).\n" +
     "Дайте агентові текст, тексти джерел і docs/EDITORIAL_REVIEW_RULES.md, а результат запишіть: node scripts/record-review.mjs result.json " +
     `--slug ${slug} --kind news --pass ${pass} --reason "Новини перевіряє Claude"`);
