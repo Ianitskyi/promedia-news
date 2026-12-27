@@ -4009,6 +4009,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jacob-starr",
+    "tag": "Джейкоб Старр",
+    "aliases": [],
+    "name": {
+      "uk": "Джейкоб Старр",
+      "en": "Jacob Starr"
+    },
+    "role": {
+      "uk": "майстер вивісок, творець першої новорічної кулі",
+      "en": "sign maker, builder of the first New Year's Eve ball"
+    },
+    "summary": {
+      "uk": "Металіст, який зробив першу новорічну кулю на Таймс-сквер.",
+      "en": "Metalworker who built the first Times Square New Year's Eve ball."
+    }
+  },
+  {
     "slug": "jacob-furedi",
     "tag": "Джейкоб Фуреді",
     "aliases": [],
@@ -8636,6 +8653,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykola-leontovych",
+    "tag": "Микола Леонтович",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Леонтович",
+      "en": "Mykola Leontovych"
+    },
+    "role": {
+      "uk": "композитор, автор «Щедрика»",
+      "en": "composer, author of \"Shchedryk\""
+    },
+    "summary": {
+      "uk": "Український композитор і хоровий диригент, автор «Щедрика».",
+      "en": "Ukrainian composer and choral conductor, author of \"Shchedryk\"."
+    }
+  },
+  {
     "slug": "mykola-semena",
     "tag": "Микола Семена",
     "aliases": [],
@@ -9984,6 +10018,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-koshyts",
+    "tag": "Олександр Кошиць",
+    "aliases": [
+      "Alexander Koshetz"
+    ],
+    "name": {
+      "uk": "Олександр Кошиць",
+      "en": "Oleksandr Koshyts"
+    },
+    "role": {
+      "uk": "диригент Української республіканської капели",
+      "en": "conductor of the Ukrainian Republican Capella"
+    },
+    "summary": {
+      "uk": "Український диригент, чий хор познайомив світ зі «Щедриком».",
+      "en": "Ukrainian conductor whose choir introduced the world to \"Shchedryk\"."
+    }
+  },
+  {
     "slug": "oleksandr-nazarenko",
     "tag": "Олександр Назаренко",
     "aliases": [],
@@ -10853,6 +10906,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кореспондент, який висвітлював війну у В'єтнамі для AP, а в січні 1991 року наживо розповідав з Багдада про бомбардування для CNN.",
       "en": "Correspondent who covered the Vietnam War for AP and in January 1991 reported live from Baghdad on the bombing for CNN."
+    }
+  },
+  {
+    "slug": "peter-wilhousky",
+    "tag": "Пітер Вільговський",
+    "aliases": [],
+    "name": {
+      "uk": "Пітер Вільговський",
+      "en": "Peter Wilhousky"
+    },
+    "role": {
+      "uk": "диригент, автор англійського тексту Carol of the Bells",
+      "en": "conductor, author of the English lyrics of \"Carol of the Bells\""
+    },
+    "summary": {
+      "uk": "Американський диригент, який написав англійські слова до «Щедрика».",
+      "en": "American conductor who wrote the English lyrics to \"Shchedryk\"."
     }
   },
   {
@@ -13254,6 +13324,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Керує програмами незалежних медіа Міжнародного інституту преси (IPI), який очолює консорціум грантової програми IJ4EU для транскордонних розслідувань.",
       "en": "Heads independent media programmes at the International Press Institute (IPI), which leads the IJ4EU grant programme for cross-border investigations."
+    }
+  },
+  {
+    "slug": "tina-peresunko",
+    "tag": "Тіна Пересунько",
+    "aliases": [],
+    "name": {
+      "uk": "Тіна Пересунько",
+      "en": "Tina Peresunko"
+    },
+    "role": {
+      "uk": "дослідниця історії «Щедрика», засновниця Інституту Леонтовича",
+      "en": "researcher of the history of \"Shchedryk\", founder of the Leontovych Institute"
+    },
+    "summary": {
+      "uk": "Дослідниця, яка зібрала в архівах відгуки світової преси на «Щедрик».",
+      "en": "Researcher who collected the world press reviews of \"Shchedryk\" in archives."
     }
   },
   {

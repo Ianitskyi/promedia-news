@@ -1,0 +1,43 @@
+{
+  "slug": "tina-peresunko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Тіна Пересунько",
+    "en": "Tina Peresunko"
+  },
+  "sort": {
+    "uk": "Пересунько Тіна",
+    "en": "Peresunko Tina"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "дослідниця історії «Щедрика», засновниця Інституту Леонтовича",
+    "en": "researcher of the history of \"Shchedryk\", founder of the Leontovych Institute"
+  },
+  "summary": {
+    "uk": "Дослідниця, яка зібрала в архівах відгуки світової преси на «Щедрик».",
+    "en": "Researcher who collected the world press reviews of \"Shchedryk\" in archives."
+  },
+  "bio": {
+    "uk": "Тіна Пересунько — українська дослідниця історії «Щедрика» та культурної дипломатії УНР, засновниця Інституту Леонтовича. Вивчала матеріали про турне хору Олександра Кошиця в архівах України, США, Канади й Чехії.\n\nАвторка книжок «Світовий тріумф “Щедрика” — 100 років культурної дипломатії України» та «Культурна дипломатія Симона Петлюри».",
+    "en": "Tina Peresunko is a Ukrainian researcher of the history of \"Shchedryk\" and the cultural diplomacy of the Ukrainian People's Republic, and the founder of the Leontovych Institute. She studied materials on the tour of Oleksandr Koshyts's choir in archives in Ukraine, the United States, Canada and Czechia.\n\nShe is the author of books on the worldwide triumph of \"Shchedryk\" and on Symon Petliura's cultural diplomacy."
+  },
+  "facts": [],
+  "sources": [
+    {
+      "title": "Укрінформ: інтерв'ю з Тіною Пересунько",
+      "url": "https://www.ukrinform.ua/rubric-culture/3633094-tina-peresunko-doslidnica-istorii-sedrika-ta-kulturnoi-diplomatii-unr.html"
+    },
+    {
+      "title": "Zaxid.net: Хрещений батько «Щедрика»",
+      "url": "https://zaxid.net/oleksandr_koshits_yak_dirigent_zrobiv_shhedrik_gollivudskim_hitom_istoriya_n1627351"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-culture/3633094-tina-peresunko-doslidnica-istorii-sedrika-ta-kulturnoi-diplomatii-unr.html",
+    "quote": "Тіна Пересунько, дослідниця історії “Щедрика” та культурної дипломатії УНР"
+  },
+  "updated": "2026-12-28"
+}

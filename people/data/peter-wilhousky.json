@@ -1,0 +1,51 @@
+{
+  "slug": "peter-wilhousky",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Пітер Вільговський",
+    "en": "Peter Wilhousky"
+  },
+  "sort": {
+    "uk": "Вільговський Пітер",
+    "en": "Wilhousky Peter"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "диригент, автор англійського тексту Carol of the Bells",
+    "en": "conductor, author of the English lyrics of \"Carol of the Bells\""
+  },
+  "summary": {
+    "uk": "Американський диригент, який написав англійські слова до «Щедрика».",
+    "en": "American conductor who wrote the English lyrics to \"Shchedryk\"."
+  },
+  "bio": {
+    "uk": "Пітер Вільговський (1902–1978) — американський хоровий диригент і педагог. Джерела називають його походження українським або русинським. 1936 року написав до «Щедрика» Миколи Леонтовича англійський текст Carol of the Bells.\n\nВиступав у музичних програмах радіо NBC.",
+    "en": "Peter Wilhousky (1902–1978) was an American choral conductor and music educator. Sources describe his descent as Ukrainian or Rusyn. In 1936 he wrote the English lyrics \"Carol of the Bells\" to Mykola Leontovych's \"Shchedryk.\"\n\nHe took part in NBC radio music broadcasts."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "en:Peter J. Wilhousky"
+    ],
+    "check": [
+      "Wilhousky"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kyiv Independent: Carol of the Bells",
+      "url": "https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine"
+    },
+    {
+      "title": "Ukraїner: «Щедрик»",
+      "url": "https://www.ukrainer.net/shchedryk/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine",
+    "quote": "Peter Wilhousky"
+  },
+  "updated": "2026-12-28"
+}

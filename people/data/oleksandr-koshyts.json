@@ -1,0 +1,55 @@
+{
+  "slug": "oleksandr-koshyts",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Олександр Кошиць",
+    "en": "Oleksandr Koshyts"
+  },
+  "sort": {
+    "uk": "Кошиць Олександр",
+    "en": "Koshyts Oleksandr"
+  },
+  "aliases": [
+    "Alexander Koshetz"
+  ],
+  "role": {
+    "uk": "диригент Української республіканської капели",
+    "en": "conductor of the Ukrainian Republican Capella"
+  },
+  "summary": {
+    "uk": "Український диригент, чий хор познайомив світ зі «Щедриком».",
+    "en": "Ukrainian conductor whose choir introduced the world to \"Shchedryk\"."
+  },
+  "bio": {
+    "uk": "Олександр Кошиць народився 1875 року на Київщині. 1919 року очолив капелу, яку Симон Петлюра відправив у турне Європою, щоб світ дізнався про незалежну Україну. 5 жовтня 1922 року хор заспівав у нью-йоркському Карнегі-хол.\n\nРецензії на виступи виходили в газетах багатьох країн. Помер Кошиць 1944 року у Вінніпегу.",
+    "en": "Oleksandr Koshyts was born in the Kyiv region in 1875. In 1919 he led the choir that Symon Petliura sent on a European tour to tell the world about independent Ukraine. On October 5, 1922, the choir sang at Carnegie Hall in New York.\n\nNewspapers in many countries reviewed its concerts. Koshyts died in Winnipeg in 1944."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "uk:Кошиць Олександр Антонович"
+    ],
+    "check": [
+      "Кошиць",
+      "Koshetz",
+      "Koshets"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kyiv Independent: Carol of the Bells",
+      "url": "https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine"
+    },
+    {
+      "title": "Ukraїner: «Щедрик»",
+      "url": "https://www.ukrainer.net/shchedryk/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine",
+    "quote": "Oleksandr Koshyts"
+  },
+  "updated": "2026-12-28"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "mykola-leontovych",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Микола Леонтович",
+    "en": "Mykola Leontovych"
+  },
+  "sort": {
+    "uk": "Леонтович Микола",
+    "en": "Leontovych Mykola"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "композитор, автор «Щедрика»",
+    "en": "composer, author of \"Shchedryk\""
+  },
+  "summary": {
+    "uk": "Український композитор і хоровий диригент, автор «Щедрика».",
+    "en": "Ukrainian composer and choral conductor, author of \"Shchedryk\"."
+  },
+  "bio": {
+    "uk": "Микола Леонтович народився 1877 року на Поділлі. Збирав народні пісні й обробляв їх для хору. Найвідоміша його обробка — «Щедрик», який у світі знають як Carol of the Bells.\n\nУ ніч на 23 січня 1921 року композитора застрелив агент російської ЧК. Сталося це в селі Марківка на Поділлі.",
+    "en": "Mykola Leontovych was born in Podillia in 1877. He collected folk songs and arranged them for choir. His best-known arrangement is \"Shchedryk,\" known worldwide as \"Carol of the Bells.\"\n\nOn the night of January 23, 1921, he was shot dead in the village of Markivka by an agent of the Cheka, the Russian Bolshevik secret police."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "uk:Леонтович Микола Дмитрович"
+    ],
+    "check": [
+      "Leontovych"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Kyiv Independent: Carol of the Bells",
+      "url": "https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine"
+    },
+    {
+      "title": "Ukraїner: «Щедрик»",
+      "url": "https://www.ukrainer.net/shchedryk/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://kyivindependent.com/carol-of-the-bells-the-song-that-made-the-world-speak-about-ukraine",
+    "quote": "Mykola Leontovych"
+  },
+  "updated": "2026-12-28"
+}
