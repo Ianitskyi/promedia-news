@@ -1,0 +1,144 @@
+{
+  "slug": "cid-media-group-30-rokiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T14:56:55.558Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти підтверджено. До публікації слід виправити два твердження, сильніші за джерела: що «сама редакція залишилася в інтернеті» та що архів охоплює 1996 рік. Також варто точніше передати слова Ігоря Денисевича про друк і додати атрибуцію до розповіді Івана Корсака. Сторінки читано через WebFetch, який подає перекази й короткі цитати, а не повний текст; допис Facebook звірено за скриншотом.",
+    "factCheck": [
+      {
+        "claim": "Перший номер тижневика вийшов 27 грудня 1996 року; холдингу 30 років",
+        "status": "confirmed",
+        "evidence": "Дата є в дописі та на самій шпальті на фото.",
+        "sourceUrl": "https://www.facebook.com/share/1FwdQvUHNX/",
+        "fix": ""
+      },
+      {
+        "claim": "62 гіперлокальні медіа, «Таблоїд Волині», радіо «СіД FM», портал «Сім'я і дім»",
+        "status": "confirmed",
+        "evidence": "Склад і число збігаються з дописом.",
+        "sourceUrl": "https://www.facebook.com/share/1FwdQvUHNX/",
+        "fix": ""
+      },
+      {
+        "claim": "Сім десятків працівниць і працівників",
+        "status": "confirmed",
+        "evidence": "У дописі «семи десятків працівниць»; формулювання погодив редактор.",
+        "sourceUrl": "https://www.facebook.com/share/1FwdQvUHNX/",
+        "fix": ""
+      },
+      {
+        "claim": "Наталія Пахайчук — шеф-редакторка Rayon.in.ua; 2016 року прийшла головною редакторкою газети",
+        "status": "confirmed",
+        "evidence": "Посада — на сторінці «Про нас» мережі, рік і перша посада — у новині про Star Manager 2018.",
+        "sourceUrl": "https://lutsk.rayon.in.ua/news/117502-kerivnitsia-merezhi-raion-in-ua-otrimala-zolotu-zirku-star-manager-2018",
+        "fix": ""
+      },
+      {
+        "claim": "Назву придумали вдома на кухні разом із сином Віктором; наклад — дві тисячі",
+        "status": "confirmed",
+        "evidence": "Так розповідає Іван Корсак; згодом свої міркування щодо назви додав Сергій Філіпчук.",
+        "sourceUrl": "https://lutsk.rayon.in.ua/topics/380949-iakim-buv-pershii-ekzempliar-gazeti-simia-i-dim-i-hto-nad-nim-pratsiuvav",
+        "fix": ""
+      },
+      {
+        "claim": "Іван Корсак помер 2017 року",
+        "status": "confirmed",
+        "evidence": "«Його не стало 7 грудня 2017-го».",
+        "sourceUrl": "https://detector.media/rinok/article/170737/2019-09-15-spadshchyna-ivana-korsaka-yak-rozvyvaietsya-sprava-zhyttya-znanogo-volynskogo-mediynyka/",
+        "fix": ""
+      },
+      {
+        "claim": "Вулиця його імені в Луцьку",
+        "status": "confirmed",
+        "evidence": "Є в дописі холдингу.",
+        "sourceUrl": "https://www.facebook.com/share/1FwdQvUHNX/",
+        "fix": ""
+      },
+      {
+        "claim": "2017 року холдинг відмовився від друку; 2014-го гривня знецінилася",
+        "status": "confirmed",
+        "evidence": "Роки правильні. Але «надто дорогим задоволенням» директор назвав принт, а не газету.",
+        "sourceUrl": "https://business.rayon.in.ua/topics/386603-media-tse-nasampered-biznes-direktor-cid-media-group-igor-denisevich-interviu",
+        "fix": "Того ж року холдинг відмовився від друкованих видань. За словами директора Ігоря Денисевича, після знецінення гривні 2014 року друк став «надто дорогим задоволенням»."
+      },
+      {
+        "claim": "Паперову газету об'єднали з «Твоїм вибором»",
+        "status": "confirmed",
+        "evidence": "Новина від 21.11.2017 про об'єднання двох видань.",
+        "sourceUrl": "https://shatsk.rayon.in.ua/news/46846-gazeta-simia-i-dim-bilshe-ne-vihoditime",
+        "fix": ""
+      },
+      {
+        "claim": "«а сама редакція залишилася в інтернеті»",
+        "status": "doubtful",
+        "evidence": "У новині за посиланням сказано, що частина колективу, можливо, перейде до «Твого вибору»; про сайт там нічого немає. Денисевич каже, що видання перейшло в інтернет, але не що там лишилася вся редакція.",
+        "sourceUrl": "https://shatsk.rayon.in.ua/news/46846-gazeta-simia-i-dim-bilshe-ne-vihoditime",
+        "fix": "Паперову «Сім'ю і дім» об'єднали з іншою газетою, «Твій вибір», а під старою назвою працює сайт."
+      },
+      {
+        "claim": "Номери за 1996–2017 роки оцифрували",
+        "status": "doubtful",
+        "evidence": "На сторінці архіву вказано 1997–2008 і 2009–2017, тобто початок — 1997 рік. Номери відкриваються в теках Google Drive.",
+        "sourceUrl": "https://simya.com.ua/arhiv-gazety-sim-ya-i-dim/",
+        "fix": "Номери газети до 2017 року включно оцифрували, вони є у відкритому архіві."
+      },
+      {
+        "claim": "CID Media Group належить до VolWest Group",
+        "status": "confirmed",
+        "evidence": "Сторінка «Про нас» називає холдинг частиною інвестиційної групи.",
+        "sourceUrl": "https://mykolaiv.rayon.in.ua/about-us",
+        "fix": ""
+      },
+      {
+        "claim": "VolWest Group створила родина Корсаків",
+        "status": "confirmed",
+        "evidence": "«яку створила сім'я Корсаків».",
+        "sourceUrl": "https://detector.media/rinok/article/170737/2019-09-15-spadshchyna-ivana-korsaka-yak-rozvyvaietsya-sprava-zhyttya-znanogo-volynskogo-mediynyka/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "дві тисячі примірників добре розкупили",
+        "likelySource": "https://lutsk.rayon.in.ua/topics/380949-iakim-buv-pershii-ekzempliar-gazeti-simia-i-dim-i-hto-nad-nim-pratsiuvav",
+        "kind": "close_paraphrase",
+        "fix": "За його словами, матеріали першого номера він готував сам, а весь наклад, дві тисячі примірників, добре розійшовся."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Того ж року холдинг відмовився від друку: 2014-го гривня знецінилася, і газета",
+        "problem": "Після двокрапки час стрибає з 2017-го на 2014-й, і причина читається важко.",
+        "fix": "Того ж року холдинг відмовився від друкованих видань. За словами директора Ігоря Денисевича, після знецінення гривні 2014 року друк став «надто дорогим задоволенням»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "Усі матеріали першого номера пан Іван підготував сам",
+        "fix": "За його словами, матеріали першого номера він готував сам, а весь наклад, дві тисячі примірників, добре розійшовся."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує ім'я",
+        "fragment": "Віктор Корсак — detector.media (поле selfCheck)",
+        "fix": "У відповіді WebFetch за цією статтею Віктора Корсака не згадано. Замінити доказ на інтерв'ю Івана Корсака («з сином Віктором») або новину про Star Manager 2018."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Коротко пояснити «гіперлокальні медіа»: сайти про життя окремих районів і громад.",
+        "why": "Читач поза медіасферою може не знати терміна."
+      }
+    ],
+    "headlineOptions": [
+      "Луцький медіахолдинг CID Media Group святкує 30 років",
+      "Від газети на дві тисячі примірників до 62 медіа: луцькому CID Media Group — 30 років"
+    ],
+    "illustration": []
+  }
+}
