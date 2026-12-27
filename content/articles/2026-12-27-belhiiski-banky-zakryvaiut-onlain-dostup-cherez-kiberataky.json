@@ -1,0 +1,59 @@
+{
+  "slug": "belhiiski-banky-zakryvaiut-onlain-dostup-cherez-kiberataky",
+  "title": "Бельгійські банки закривають онлайн-доступ, щоб уникнути кібератак",
+  "excerpt": "Один бельгійський банк вимикав сайт і застосунок на ніч, інший тимчасово закрив свій сайт. Представниця Європейського центрального банку радить мати вдома трохи готівки.",
+  "tags": [
+    "Новини",
+    "цифрова безпека",
+    "штучний інтелект"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "url": "/img/news/2026-12-27-nagelmackers-bruksel-ofis.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Nagelmackers_HQ_-_Rue_Montoyerstraat.jpg",
+    "licence": "CC BY 4.0",
+    "alt": "Скляний фасад офісу банку Nagelmackers у Брюсселі з вивіскою",
+    "altEn": "Glass front of the Nagelmackers bank office in Brussels with its sign",
+    "altCrh": "Brüsseldeki Nagelmackers bankı ofisiniñ levhalı cam cephesi",
+    "caption": {
+      "uk": "Головний офіс банку Nagelmackers у Брюсселі. Фото: [Dirk Huybrecht / Вікісховище](https://commons.wikimedia.org/wiki/File:Nagelmackers_HQ_-_Rue_Montoyerstraat.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), кадровано.",
+      "en": "Nagelmackers bank headquarters in Brussels. Photo: [Dirk Huybrecht / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagelmackers_HQ_-_Rue_Montoyerstraat.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), cropped.",
+      "crh": "Nagelmackers bankınıñ Brüsseldeki baş ofisi. Foto: [Dirk Huybrecht / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Nagelmackers_HQ_-_Rue_Montoyerstraat.jpg), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), kadrlandı."
+    }
+  },
+  "preparedAt": "2026-12-27",
+  "bodyMd": "Бельгійський Bank Delen останніми днями вимикав із 22:00 до 6:00 сайт і застосунок для перегляду рахунків, щоб захиститися від можливих кібератак.\n\nПро це [пише The Brussels Times](https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises) з посиланням на ділову газету De Tijd. Споріднений Bank Van Breda теж обмежував доступ у тихі години, але не уточнив, як саме. Обидва банки кажуть, що до даних і грошей клієнтів ніхто не дістався.\n\nЩе один бельгійський банк, [Nagelmackers](https://www.nagelmackers.be/fr), тимчасово закрив свій сайт. У повідомленні для клієнтів він пояснив це зростанням кіберзагроз і попередив про можливі збої онлайн-платежів. Про атаку банк не повідомляв.\n\nУ ніч на 24 грудня онлайн-банкінг [призупинив і мальтійський APS Bank](https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats).\n\nЗа 2026 рік банки повідомили Європейському центральному банку про 90 кіберінцидентів, удвічі більше, ніж торік. Про це [в інтерв'ю Handelsblatt](https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html) сказала членкиня Наглядової ради ЄЦБ **Аннелі Туомінен**. ==Боятися за заощадження не варто, але до затримок і збоїв клієнтам треба готуватися==, вважає вона. Пані Аннелі радить тримати вдома невеликий запас готівки.\n\nСитуація, за її словами, значно погіршилася з квітня, коли компанія Anthropic представила ШІ-модель Claude Mythos, здатну швидко й у небачених раніше масштабах знаходити вразливості й користуватися ними. Кілька європейських банків, каже вона, уже застосовують цю модель для захисту.\n\nУ Бельгії в грудні зламали податкову службу, пошту bpost і публічний сайт банку Argenta. Офіційно ці атаки [між собою не пов'язують](https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/).\n\n---\n\n*За матеріалами The Brussels Times, Nagelmackers, Європейського центрального банку, MaltaToday, Brussels Signal.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "revision": "2026-12-27-v1",
+  "titleEn": "Belgian banks cut online access to avoid cyberattacks",
+  "excerptEn": "One Belgian bank switched off its website and app overnight, another has temporarily closed its website. A European Central Bank representative advises keeping some cash at home.",
+  "bodyMdEn": "In recent days, Belgium's Bank Delen has been switching off its website and account-viewing app from 10 p.m. to 6 a.m. to protect itself against possible cyberattacks.\n\n[The Brussels Times reports this](https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises), citing the business daily De Tijd. Its sister bank, Bank Van Breda, also restricted access during quiet hours but did not say exactly how. Both banks say no one gained access to customers' data or money.\n\nAnother Belgian bank, [Nagelmackers](https://www.nagelmackers.be/fr), has temporarily closed its website. In a notice to customers, it cited growing cyber threats and warned that online payments might be disrupted. The bank has not reported an attack.\n\nOn the night of 23–24 December, [Malta's APS Bank also suspended](https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats) its online banking.\n\nBanks reported 90 cyber incidents to the European Central Bank in 2026, twice as many as last year, **Anneli Tuominen**, a member of the ECB's Supervisory Board, said [in an interview with Handelsblatt](https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html). ==There is no need to fear for savings, but customers should be ready for delays and disruptions==, she believes. Ms Tuominen advises keeping a small amount of cash at home.\n\nShe says the situation has worsened significantly since April, when the company Anthropic unveiled its AI model Claude Mythos, which can find and exploit vulnerabilities quickly and on a previously unseen scale. Several European banks, she says, are already using the model for defence.\n\nIn December, hackers in Belgium breached the tax authority, the postal operator bpost and the public website of Argenta bank. Officially, these attacks [have not been linked to one another](https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/).\n\n---\n\n*Based on material from The Brussels Times, Nagelmackers, the European Central Bank, MaltaToday and Brussels Signal.*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Belgiya bankları kiberücümlerden saqınmaq içün onlayn kirişni qapata",
+  "excerptCrh": "Bir Belgiya bankı saytını ve ilâvesini gece söndüre edi, başqası saytını vaqtınca qapattı. Avropa Merkeziy Bankınıñ vekili evde biraz naqt para tutmağa tevsiye ete.",
+  "bodyMdCrh": "Belgiyanıñ Bank Delen bankı soñki künlerde mümkün olğan kiberücümlerden qorunmaq içün saytını ve esaplarnı köstergen ilâvesini saat 22:00-den 6:00-ğace söndüre edi.\n\nBu aqta De Tijd iş gazetasına esaslanıp [The Brussels Times yaza](https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises). Qardaş bank Bank Van Breda da tınç saatlerde kirişni sıñırladı, amma tam olaraq nasıl yapqanını aytmadı. Eki bank da müşterilerniñ malümatına ve parasına kimse yetmedi, dey.\n\nDaa bir Belgiya bankı, [Nagelmackers](https://www.nagelmackers.be/fr), saytını vaqtınca qapattı. Müşterilerge bildirüvinde o bunı kiber telükelerniñ artması ile añlattı ve onlayn tölevlerde aqsamalar ola bilecegini tenbiledi. Bank ücüm aqqında bildirmedi.\n\n24 dekabrge keçken gecede onlayn bankingni [Maltanıñ APS Bank bankı da toqtattı](https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats).\n\n2026 senesi banklar Avropa Merkeziy Bankına 90 kiber adise aqqında bildirdi, bu keçken senege köre eki kere çoqtır. Bu aqta [Handelsblatt gazetasına intervyüda](https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html) Avropa Merkeziy Bankı Nezaret şurasınıñ azası **Anneli Tuominen** ayttı. ==Tasarruflar içün qorqmaq kerekmey, amma müşteriler keçikmelerge ve aqsamalarğa azır olmalı==, dep saya o. Anneli hanım evde az miqdarda naqt para tutmağa tevsiye ete.\n\nOnıñ aytqanına köre, vaziyet aprel ayından berli hayli yamanlaştı: o vaqıt Anthropic şirketi zayıf yerlerni tez ve evel körülmegen ölçüde tapıp qullana bilgen Claude Mythos suniy zekâ modelini taqdim etti. Bir qaç Avropa bankı, dey o, bu modelni endi qorunmaq içün qullana.\n\nBelgiyada dekabrde vergi hızmetini, bpost poçtasını ve Argenta bankınıñ açıq saytını hakerler kırdı. Resmiy olaraq bu ücümler [biri-birinen bağlanmay](https://brusselssignal.eu/2026/12/belgium-hit-by-another-wave-of-cyberattacks/).\n\n---\n\n*The Brussels Times, Nagelmackers, Avropa Merkeziy Bankı, MaltaToday, Brussels Signal malümatları esasında.*\n\n*Bu metin ProMedia İCT teknik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«вимикав із 22:00 до 6:00 сайт і застосунок» — https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises; «про 90 кіберінцидентів, удвічі більше» — https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html; «призупинив і мальтійський APS Bank» — https://www.maltatoday.com.mt/business/business_news/146508/aps_and_bov_banking_services_disrupted_by_cyber_threats"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«тимчасово закрив свій сайт» — після фактчеку прибрано «повністю»: https://www.nagelmackers.be/fr; «Про атаку банк не повідомляв» — у повідомленні йдеться лише про запобіжний захід"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«сказала членкиня Наглядової ради ЄЦБ» — інтерв'ю відкрито на сайті банківського нагляду ЄЦБ: https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html; оригінал De Tijd не відкрито, тому посилання на https://www.brusselstimes.com/belgium/2464271/belgian-banks-disable-apps-overnight-as-cyber-threat-rises"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Споріднений Bank Van Breda» — пояснено зв'язок банків; «на ділову газету De Tijd» — пояснено, що це за видання"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«членкиня Наглядової ради ЄЦБ» — Anneli Tuominen, Member of the Supervisory Board of the ECB: https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«до затримок і збоїв клієнтам треба готуватися» — переказано своїми словами: https://www.bankingsupervision.europa.eu/press/interviews/date/2026/html/ssm.in261221~7ac61f793e.en.html"
+    }
+  ]
+}
