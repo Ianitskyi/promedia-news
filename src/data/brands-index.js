@@ -7711,6 +7711,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sputnik",
+    "tag": "Sputnik",
+    "aliases": [
+      "Sputnik News",
+      "Sputnik Srbija",
+      "Radio Sputnik"
+    ],
+    "group": "intl",
+    "kind": "agency",
+    "country": "Росія",
+    "name": {
+      "uk": "Sputnik",
+      "en": "Sputnik"
+    },
+    "type": {
+      "uk": "російське державне інформаційне агентство й радіо",
+      "en": "Russian state news agency and radio"
+    },
+    "summary": {
+      "uk": "Російське державне агентство й радіо для закордонної аудиторії, інструмент кремлівської пропаганди; у ЄС заборонене.",
+      "en": "Russian state news agency and radio for foreign audiences, a Kremlin propaganda tool; banned in the EU."
+    }
+  },
+  {
     "slug": "status",
     "tag": "Status",
     "aliases": [],

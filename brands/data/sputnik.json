@@ -1,0 +1,65 @@
+{
+  "slug": "sputnik",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "agency",
+  "name": {
+    "uk": "Sputnik",
+    "en": "Sputnik"
+  },
+  "sort": {
+    "uk": "Sputnik",
+    "en": "Sputnik"
+  },
+  "aliases": [
+    "Sputnik News",
+    "Sputnik Srbija",
+    "Radio Sputnik"
+  ],
+  "match": [
+    "re:(?<![\\p{L}\\p{N}])Sputnik(?!\\s*V(?![\\p{L}\\p{N}]))(?![\\p{L}\\p{N}])"
+  ],
+  "type": {
+    "uk": "російське державне інформаційне агентство й радіо",
+    "en": "Russian state news agency and radio"
+  },
+  "summary": {
+    "uk": "Російське державне агентство й радіо для закордонної аудиторії, інструмент кремлівської пропаганди; у ЄС заборонене.",
+    "en": "Russian state news agency and radio for foreign audiences, a Kremlin propaganda tool; banned in the EU."
+  },
+  "bio": {
+    "uk": "Sputnik запустило в листопаді 2014 року російське державне медіаоб'єднання «Россия сегодня», створене на базі агентства РІА «Новости». Воно працює багатьма мовами для аудиторії за межами Росії. У березні 2022 року, після початку повномасштабного вторгнення в Україну, Рада ЄС заборонила мовлення Sputnik і RT у Євросоюзі. У Сербії, яка до санкцій не приєдналася, редакція Sputnik Srbija виходить сербською з 2015 року. Дослідники Центру передового досвіду зі стратегічних комунікацій НАТО пишуть, що місцеві фактчекери вважають її лідером серед іноземних медіа регіону за поширенням політичної дезінформації."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2014"
+    ],
+    [
+      "Власник",
+      "«Россия сегодня» (держава)"
+    ],
+    [
+      "Статус",
+      "державне медіа Росії, заборонене в ЄС"
+    ]
+  ],
+  "wiki": [
+    "en:Sputnik (news agency)"
+  ],
+  "sources": [
+    {
+      "title": "The Moscow Times: Launch of Sputnik Comes Amid High Stakes in Media War (11.11.2014)",
+      "url": "https://www.themoscowtimes.com/2014/11/11/launch-of-sputnik-comes-amid-high-stakes-in-media-war-a41253"
+    },
+    {
+      "title": "EU Neighbours East: EU imposes sanctions on RT/Russia Today and Sputnik’s broadcasting in the EU (02.03.2022)",
+      "url": "https://euneighbourseast.eu/news/latest-news/eu-imposes-sanctions-on-state-owned-outlets-rt-russia-today-and-sputniks-broadcasting-in-the-eu/"
+    },
+    {
+      "title": "NATO StratCom COE: Russia’s Narratives toward the Western Balkans: Analysis of Sputnik Srbija",
+      "url": "https://stratcomcoe.org/russias-narratives-toward-western-balkans-analysis-sputnik-srbija"
+    }
+  ],
+  "updated": "2026-12-27"
+}
