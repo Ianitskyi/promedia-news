@@ -1,4 +1,5 @@
 import { BOT_MAX_ENGAGED, BOT_MIN_SESSIONS, pickBotCountries } from "./bots.js";
+import { briefReport } from "./brief.js";
 import { handleStat, isStatHost } from "./stat.js";
 // «Пульс ПроМедіа» — див. wrangler.toml.
 // Маршрути:
@@ -553,7 +554,13 @@ async function todayPart(env, part, args) {
     });
     return { rows: rowsOf(rep).map((r) => ({ date: `${r.date.slice(0, 4)}-${r.date.slice(4, 6)}-${r.date.slice(6, 8)}`, users: r.activeUsers, views: r.screenPageViews })) };
   }
-  if (!part) return pulseToday(env, args);
+  const brief = () => briefReport((body) => ga(env, "runReport", body).then(rowsOf), periodOf(args).range);
+  if (part === "brief") { const b = await brief(); return { ...b, rows: b.daily }; }
+  if (!part) {
+    // збій у блоці BRIEF не має ламати решту звіту
+    const [t, b] = await Promise.all([pulseToday(env, args), brief().catch((e) => ({ error: e.message }))]);
+    return { ...t, brief: b };
+  }
   const t = await pulseToday(env, args);
   if (part === "summary") return { rows: [{ users: t.users, pageviews: t.pageviews, sessions: t.sessions, period: t.period }] };
   if (["sites", "sources", "pages", "countries"].includes(part)) return { rows: t[part] };
@@ -575,7 +582,7 @@ const TOOLS = [
   {
     name: "pulse_today",
     title: "Пульс: звіт за будь-який період",
-    description: "Стандартний звіт GA4 за сьогодні, за останні N днів або за довільний період (start_date/end_date, напр. для звіту донору): читачі, перегляди, сайти, джерела трафіку (Google, Facebook, Telegram…), найпопулярніші сторінки з адресами, країни. Дані GA оновлює із затримкою. Можна обмежити одним сайтом через host, напр. news.promedia.report.",
+    description: "Стандартний звіт GA4 за сьогодні, за останні N днів або за довільний період (start_date/end_date, напр. для звіту донору): читачі, перегляди, сайти, джерела трафіку (Google, Facebook, Telegram…), найпопулярніші сторінки з адресами, країни, прослуховування аудіовипусків BRIEF (почали, половина, до кінця). Дані GA оновлює із затримкою. Можна обмежити одним сайтом через host, напр. news.promedia.report.",
     inputSchema: {
       type: "object",
       properties: {
@@ -584,7 +591,7 @@ const TOOLS = [
         start_date: { type: "string", description: "Початок періоду: YYYY-MM-DD, today, yesterday або NdaysAgo." },
         end_date: { type: "string", description: "Кінець періоду: YYYY-MM-DD, today, yesterday або NdaysAgo." },
         bots: { type: "string", enum: ["exclude", "include"], description: "exclude (типово) — без прямих заходів, схожих на ботів; що саме відсіяно, видно в traffic_filter. include — сирі дані GA4 (напр. для звіту донору, де потрібні повні цифри)." },
-        part: { type: "string", enum: ["summary", "daily", "sites", "sources", "pages", "countries"], description: "Лише одна частина у вигляді {rows}; daily — читачі й перегляди по днях. Порожньо — усе разом." },
+        part: { type: "string", enum: ["summary", "daily", "sites", "sources", "pages", "countries", "brief"], description: "Лише одна частина у вигляді {rows}; daily — читачі й перегляди по днях; brief — прослуховування BRIEF (усі сайти, host не враховується). Порожньо — усе разом." },
       },
       additionalProperties: false,
     },
@@ -621,7 +628,7 @@ async function handleRpc(env, msg) {
         protocolVersion: params.protocolVersion || MCP_PROTOCOL,
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "promedia-pulse", title: "Пульс ПроМедіа", version: "1.0.0" },
-        instructions: "Відвідуваність сайтів ПроМедіа з Google Analytics 4. pulse_now — реальний час (30 хв), pulse_today — джерела, сторінки, сайти за день, pulse_history — динаміка перевірок кожні 5 хв.",
+        instructions: "Відвідуваність сайтів ПроМедіа з Google Analytics 4. pulse_now — реальний час (30 хв), pulse_today — джерела, сторінки, сайти, прослуховування BRIEF за період, pulse_history — динаміка перевірок кожні 5 хв.",
       });
     case "ping":
       return ok({});

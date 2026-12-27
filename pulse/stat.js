@@ -219,6 +219,7 @@ select,button{font:inherit;font-size:13px;padding:5px 9px;border:1px solid var(-
  <div class="box"><h2>Звідки прийшли</h2><ul class="bars" id="sources"></ul></div>
  <div class="box"><h2>Сайти</h2><ul class="bars" id="sites"></ul></div>
 </div>
+<div class="box" style="margin-bottom:12px"><h2>Прослуховування BRIEF</h2><p class="muted" id="briefsum" style="margin:-4px 0 8px">Завантажую…</p><div class="tw"><table><thead><tr><th>Де слухали</th><th class="n">Слухачі</th><th class="n">Почали</th><th class="n">Половина</th><th class="n">До кінця</th></tr></thead><tbody id="brief"></tbody></table></div></div>
 <div class="box"><h2>Найпопулярніше</h2><div class="tw"><table><thead><tr><th>Сторінка</th><th class="n">Перегляди</th><th class="n">Читачі</th></tr></thead><tbody id="top"></tbody></table></div></div>
 <p class="muted" style="margin-top:18px">Дані: Google Analytics 4, усі сайти *.promedia.report. Блоки «зараз» оновлюються щохвилини.</p>
 </div>
@@ -258,6 +259,9 @@ function loadToday(){var q='?days='+$('days').value+'&host='+encodeURIComponent(
  bars('sources',t.sources,function(r){return(SRC[r.source]||r.source)+(r.medium&&r.medium!=='(none)'&&r.medium!=='referral'?' · '+r.medium:'')},'sessions',10);
  bars('sites',t.sites,function(r){return r.host},'users',10);
  if(!hostsFilled&&t.sites&&t.sites.length){hostsFilled=true;t.sites.forEach(function(s){$('host').appendChild(new Option(s.host,s.host))})}
+ var bf=t.brief||{},bb=$('brief');bb.replaceChildren();
+ $('briefsum').textContent=bf.error?'Не вдалося отримати: '+bf.error:bf.started?'Слухачів: '+fmt(bf.people)+' · почали '+fmt(bf.started)+' · дослухали до кінця '+fmt(bf.finished)+'. Усі сайти разом; слухач — це пристрій або браузер.':'За цей період ніхто не слухав.';
+ (bf.sites||[]).forEach(function(r){var tr=el('tr');tr.append(el('td',null,r.host),el('td','n',fmt(r.people)),el('td','n',fmt(r.started)),el('td','n',fmt(r.half)),el('td','n',fmt(r.finished)));bb.appendChild(tr)});
  var tb=$('top');tb.replaceChildren();(t.pages||[]).slice(0,15).forEach(function(p){var tr=el('tr'),td=el('td'),a=el('a',null,p.title||p.url);a.href=p.url;a.target='_blank';a.rel='noopener';td.appendChild(a);tr.append(td,el('td','n',fmt(p.views)),el('td','n',fmt(p.users)));tb.appendChild(tr)})})}
 $('days').addEventListener('change',loadToday);$('host').addEventListener('change',loadToday);$('bots').addEventListener('change',loadToday);
 loadNow();loadHistory();loadToday();
