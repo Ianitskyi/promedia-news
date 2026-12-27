@@ -5,7 +5,6 @@ slug: yak-new-york-times-vyhadala-novorichnu-kuliu
 sources:
   - https://www.timessquarenyc.org/nye/nye-history-times-square-ball
   - https://www.cbsnews.com/news/the-history-of-the-new-years-eve-ball-drop
-  - https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square
 ---
 # Як The New York Times вигадала новорічну кулю на Таймс-сквер
 
@@ -192,6 +191,3 @@ See also:
 From the archives: Ringing in the New Year (YouTube Video)
 In:
 New Year's Eve
-
-### Джерело 4: https://www.npr.org/2024/12/31/nx-s1-5235245/new-years-eve-ball-drop-times-square
-(текст не отримано: HTTP 503; за потреби перевір вебпошуком)
