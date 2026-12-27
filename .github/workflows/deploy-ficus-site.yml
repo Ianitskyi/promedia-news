@@ -59,7 +59,14 @@ jobs:
           curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID" | grep -q 'id="clock"'
           # API: створити сховище, зберегти запис, прочитати його й стерти за собою.
           api="$base/api/timer"; json='content-type: application/json'
-          id=$(curl -fsS --max-time 30 -X POST -H "$json" -d '{}' "$api" | grep -oE '"id":"[a-z0-9]{24}"' | cut -d'"' -f4)
+          # Кілька секунд після розгортання ще може відповідати попередня версія воркера.
+          id=""
+          for i in $(seq 1 12); do
+            id=$(curl -fsS --max-time 30 -X POST -H "$json" -d '{}' "$api" | grep -oE '"id":"[a-z0-9]{24}"' | cut -d'"' -f4 || true)
+            [ -n "$id" ] && break
+            echo "API ще не готовий, чекаю…"; sleep 10
+          done
+          sleep 5
           test -n "$id"
           curl -fsS --max-time 30 -X POST -H "$json" -d '{"ops":[["e1700000000000",{"pid":"p1","start":1700000000000,"ms":60000,"full":false,"note":"smoke"}]]}' "$api/$id" >/dev/null
           curl -fsS --max-time 30 "$api/$id" | grep -q '"note":"smoke"'
