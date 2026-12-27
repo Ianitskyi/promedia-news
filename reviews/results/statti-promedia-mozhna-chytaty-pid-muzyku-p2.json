@@ -1,0 +1,107 @@
+{
+  "slug": "statti-promedia-mozhna-chytaty-pid-muzyku",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-27T22:42:07.233Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Правки проходу 1 внесено правильно: «перевертає гасло», рік пісні в пресрелізі, уточнення «Щоб слухати, реєструватися не треба». Нових помилок не знайдено, обов'язкових правок немає. Обкладинку перевірено візуально за кінцевим файлом. Відтворення відео у вставці в цьому проході не перевірялося.",
+    "factCheck": [
+      {
+        "claim": "Назва пісні перевертає гасло Фіделя Кастро «Батьківщина або смерть»",
+        "status": "confirmed",
+        "evidence": "NPR називає назву пісні шпилькою на адресу гасла Кастро Patria o Muerte. Дієслово «перевертає» передає це правильно.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "Заборонена на Кубі пісня 2021 року, яка стала гімном протестів проти влади",
+        "status": "confirmed",
+        "evidence": "NPR: режим заборонив пісню після виходу в лютому; вона стала бойовим кличем протестів, далі в тексті названа protest anthem.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "Найбільші за десятиліття протести",
+        "status": "confirmed",
+        "evidence": "NPR: largest anti-government protests in decades.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "Майкель Осорбо — один зі співавторів",
+        "status": "confirmed",
+        "evidence": "NPR: one of the song's co-writers.",
+        "sourceUrl": "https://www.npr.org/2021/12/13/1062498943/latin-grammy-winner-to-cuban-leaders-were-done-with-your-lies-and-indoctrination",
+        "fix": ""
+      },
+      {
+        "claim": "Осорбо засуджений до дев'яти років, досі за ґратами",
+        "status": "confirmed",
+        "evidence": "CiberCuba, 26 грудня 2026 року: репер, засуджений до дев'яти років; за текстом, він лишається ув'язненим.",
+        "sourceUrl": "https://cibercuba.com/noticias/2026-12-26-u1-e199894-s27061-nid349228-grandes-ausentes-indulto-cubalex-denuncia-regimen",
+        "fix": ""
+      },
+      {
+        "claim": "Назва статті й адреса посилання",
+        "status": "confirmed",
+        "evidence": "Заголовок і slug збігаються з JSON статті в репозиторії.",
+        "sourceUrl": "https://news.promedia.report/article/shcho-my-znaiemo-pro-zhurnalistiv-kuby",
+        "fix": ""
+      },
+      {
+        "claim": "Перший саундтрек отримала стаття про Кубу",
+        "status": "confirmed",
+        "evidence": "Блок :::soundtrack у репозиторії є лише в статті про Кубу, після першого абзацу. Його текст збігається з чернеткою вставки.",
+        "sourceUrl": "https://news.promedia.report/article/shcho-my-znaiemo-pro-zhurnalistiv-kuby",
+        "fix": ""
+      },
+      {
+        "claim": "Щоб слухати, реєструватися не треба",
+        "status": "confirmed",
+        "evidence": "Підтвердила редакція в завданні; код блока входу не передбачає. Коментувати можна після входу поштою, пресреліз цьому не суперечить.",
+        "sourceUrl": "https://news.promedia.report/article/shcho-my-znaiemo-pro-zhurnalistiv-kuby",
+        "fix": ""
+      },
+      {
+        "claim": "Обкладинка й альт-текст",
+        "status": "confirmed",
+        "evidence": "Відкрито кінцевий файл 1600×900: жінка з кучерявим волоссям у помаранчевих навушниках читає книжку в плетеному кріслі. Альт-текст і підпис точні.",
+        "sourceUrl": "https://www.pexels.com/photo/woman-with-headphones-reading-a-book-at-home-6633276/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Андрія Яніцького",
+        "status": "confirmed",
+        "evidence": "Збігається зі стандартами редакції (розділ «Саундтрек до статті»); текст редактор погодив 28.12.2026 о 00:37.",
+        "sourceUrl": "https://news.promedia.report/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Необов'язково: «Напишіть у коментарях» → «Напишіть у коментарях: для цього треба увійти поштою».",
+        "why": "Читач щойно прочитав, що реєстрація не потрібна для музики, і може не чекати входу перед коментарем. Текст уже погоджено, тож зміна потребує згоди редактора."
+      },
+      {
+        "suggestion": "Для іншомовних заголовків: ProMedia articles now come with a soundtrack. Країну додавати не обов'язково, але в першому абзаці перекладу варто назвати ProMedia українською громадською організацією.",
+        "why": "Іноземний читач може не знати, що таке ProMedia."
+      },
+      {
+        "suggestion": "Перевірити, що блок саундтреку потрапить і до англійської версії статті про Кубу: зараз у bodyMdEn його немає.",
+        "why": "Стандарт «Саундтрек до статті», пункт 6: саундтрек є в усіх мовних версіях. Тексту пресрелізу це не змінює."
+      }
+    ],
+    "headlineOptions": [
+      "Статті ProMedia відтепер можна читати під музику",
+      "ProMedia додає до статей саундтреки"
+    ],
+    "illustration": []
+  }
+}
