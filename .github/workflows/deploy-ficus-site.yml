@@ -72,3 +72,8 @@ jobs:
           curl -fsS --max-time 30 "$api/$id" | grep -q '"note":"smoke"'
           curl -fsS --max-time 30 -X DELETE "$api/$id" >/dev/null
           test "$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$api/$id")" = 404
+          # Спільний проєкт: створити й закрити за собою; без ключа доступу немає.
+          team=$(curl -fsS --max-time 30 -X POST -H "$json" -d '{"name":"smoke","who":"smoke"}' "$base/api/team")
+          tid=$(echo "$team" | grep -oE '"id":"[a-z0-9]{24}"' | cut -d'"' -f4); key=$(echo "$team" | grep -oE '"token":"[a-z0-9]{24}"' | cut -d'"' -f4)
+          test "$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 -X POST -H "$json" -d '{"op":"report"}' "$base/api/team/$tid")" = 403
+          curl -fsS --max-time 30 -X POST -H "$json" -d "{\"op\":\"leave\",\"token\":\"$key\"}" "$base/api/team/$tid" >/dev/null

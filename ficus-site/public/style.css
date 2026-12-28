@@ -103,3 +103,8 @@ a:focus-visible{outline:3px solid #F6C48F;outline-offset:2px}
 #pip{display:block;margin:10px auto 0;background:none;border:1.5px solid var(--line)}
 #card .pr{flex-wrap:wrap}#card .pr .rt{flex:1 0 100%}
 .e b{text-align:right}.e b small{font-weight:400}
+#teams:empty{display:none}#teams{margin-top:0}
+#card .pr button.rt{flex:1 0 100%}#card .pr p.rt{margin:0 0 2px;font-size:15px}
+#card .mem{border-top:1px solid #E3D5C2;padding:4px 0}#card .mem summary{display:flex;justify-content:space-between;gap:12px;align-items:center;min-height:44px;cursor:pointer;overflow-wrap:anywhere}#card .mem summary b{white-space:nowrap}
+#card .mem label{margin-top:10px}#card .te{display:flex;justify-content:space-between;gap:12px;font-size:15px;padding:6px 0;overflow-wrap:anywhere}#card .te span:last-child{white-space:nowrap}
+#card .tt{margin:14px 0 8px;font-size:18px}
