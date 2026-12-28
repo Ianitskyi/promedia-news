@@ -47,6 +47,13 @@ export function teamBody(v) {
 // Розмір зі старої гри (2, 4, 7 поливів) → стільки ж за новими порогами (3, 10, 25 сесій).
 export const bonusOf = (waters) => (waters >= 7 ? 25 : waters >= 4 ? 10 : waters >= 2 ? 3 : 0);
 
+// Історія змін: попередній вигляд запису й час правки (рішення Андрія Яніцького, 28.12.2026). Перші 50 подій; найстарішу зберігаємо завжди.
+export function change(old, act) {
+  const h = [...(old.h || []), { at: Date.now(), start: old.start, ms: old.ms, note: old.note, ...(act ? { act } : {}) }];
+  if (h.length > 50) h.splice(1, 1);
+  return h;
+}
+
 export class Ficus extends DurableObject {
   async oldWaters() { return (await this.ctx.storage.get("s"))?.waters || 0; } // стан старої гри, лише читаємо
   async create(bonus) { await this.ctx.storage.put({ made: Date.now(), rev: 1, bonus }); }
@@ -98,10 +105,13 @@ export class Ficus extends DurableObject {
       for (const [k, v] of b.ops) {
         const key = `x:${me.id}:${k}`, old = await S.get(key);
         // Учасник прибирає запис лише в себе: у звіті керівника він лишається з позначкою (рішення Андрія Яніцького, 28.12.2026).
-        if (v === null) { if (me.admin) await S.delete(key); else if (old) await S.put(key, { ...old, del: true }); continue; }
+        if (v === null) { if (me.admin) await S.delete(key); else if (old && !old.del) await S.put(key, { ...old, del: true, h: change(old, "del") }); continue; }
         if (t.arch && !old && v.start >= t.arch) continue; // архів: приймаємо лише записане до закриття
+        // перша нотатка протягом години після запису — ще не правка
+        const same = old && old.start === v.start && old.ms === v.ms, fresh = same && !old.note && Date.now() - old.at < 36e5;
+        const h = !old || me.admin ? old?.h : old.del ? change(old, "back") : same && (old.note === v.note || fresh) ? old.h : change(old);
         // ставку призначає керівник, тож із браузера учасника її не беремо
-        await S.put(key, { start: v.start, ms: v.ms, full: v.full, free: !!v.free, manual: !!v.manual, note: v.note, rate: old ? old.rate : me.rate });
+        await S.put(key, { start: v.start, ms: v.ms, full: v.full, free: !!v.free, manual: !!v.manual, note: v.note, rate: old ? old.rate : me.rate, at: old ? old.at : Date.now(), ...(h ? { h } : {}) });
       }
     } else if (b.op === "leave") {
       if (me.admin) { await S.deleteAll(); return { ok: true }; }
@@ -121,9 +131,10 @@ export class Ficus extends DurableObject {
       } else if (b.op === "remove" && who && !who.admin) { who.off = true; who.token = ""; await save(who); }
       else if (b.op === "drop" && who && b.k) { const key = `x:${who.id}:${b.k}`; if ((await S.get(key))?.del) await S.delete(key); } // лише те, що учасник уже видалив у себе
       else if (b.op === "report") {
-        const items = [];
+        const items = [], log = []; // log — правки, зроблені за цей період, навіть у давніших записах
         for (const [k, v] of await S.list({ prefix: "x:" })) if (v.start >= b.from && v.start < b.to) items.push({ m: k.split(":")[1], k: k.split(":")[2], ...v });
-        return { name: t.name, cur: t.cur, def: t.def, invite: t.invite, arch: !!t.arch, members: people.map(({ token, ...x }) => x), items };
+        for (const [k, v] of await S.list({ prefix: "x:" })) if (v.h?.some((x) => x.at >= b.from && x.at < b.to)) log.push({ m: k.split(":")[1], start: v.start, ms: v.ms, note: v.note, h: v.h });
+        return { name: t.name, cur: t.cur, def: t.def, invite: t.invite, arch: !!t.arch, members: people.map(({ token, ...x }) => x), items, log };
       } else return { error: "bad_op" };
       await S.put("t", t);
     }

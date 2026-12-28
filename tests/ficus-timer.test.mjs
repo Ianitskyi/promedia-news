@@ -99,3 +99,17 @@ test("закритий спільний проєкт іде в архів, а н
   assert.equal((await go({ op: "reopen", token: boss.token })).arch, undefined);
   assert.ok((await go({ op: "join", invite: boss.invite, who: "Х" })).token);
 });
+
+test("спільний проєкт: керівник бачить історію змін запису", async () => {
+  const { f, go } = team(), k = "e1700000000001", e = (ms, note) => ({ pid: "p1", start: 1700000000001, ms, note });
+  const boss = await f.found(teamOf({ name: "Грант", who: "Керівник" })), a = await go({ op: "join", invite: boss.invite, who: "Олена" });
+  const put = (v) => go({ op: "push", token: a.token, ops: [[k, v]] }), rep = async (x = {}) => plain(await go({ op: "report", token: boss.token, ...x }));
+  await put(e(108e5, "")); await put(e(108e5, "Інтерв’ю")); await put(e(108e5, "Інтерв’ю"));
+  assert.equal((await rep()).items[0].h, undefined); // перша нотатка й повторне надсилання — не правки
+  await put(e(36e5, "Інтерв’ю")); await put(e(36e5, "Текст")); await put(null); await put(null);
+  const view = plain(await put(e(36e5, "Текст"))); assert.ok(!JSON.stringify(view).includes("Інтерв"));
+  const i = (await rep()).items[0];
+  assert.deepEqual(i.h.map((x) => [x.ms, x.note, x.act]), [[108e5, "Інтерв’ю", undefined], [36e5, "Інтерв’ю", undefined], [36e5, "Текст", "del"], [36e5, "Текст", "back"]]);
+  assert.equal(i.del, undefined);
+  const now = await rep({ from: Date.now() - 6e4 }); assert.equal(now.items.length, 0); assert.equal(now.log.length, 1); // давній запис змінили сьогодні
+});
