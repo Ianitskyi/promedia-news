@@ -1,0 +1,137 @@
+{
+  "slug": "yak-norvezka-hazeta-zrobyla-holovnu-storinku-riznoiu-dlia-kozhnoho-chytacha",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T01:59:23.385Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 1, факти. Хибних цифр не виявлено, але першоджерело WAN-IFRA рецензент не відкрив, тож більшість тверджень звірено лише за вторинним переказом або не звірено. Це не повний фактчек. Обов'язково: атрибуція 40→60%, живі посилання на досьє, смуга Row 8+.",
+    "factCheck": [
+      {
+        "claim": "Частка переходів зросла з 40% до 60%",
+        "status": "unverifiable",
+        "evidence": "Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді). Збіг лише за вторинним переказом Archyde, не за першоджерелом. Там «click-through rate», слова Гілбранта. Публічна сторінка Kilkaya з відгуком Йона Трюґве Гегнара (Finansavisen) підтверджує зростання «front page CTR», але без цифр. База показника (уся сторінка чи блоки) не з'ясована.",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": "У лід і excerpt додати атрибуцію: «за словами розробника технології, компанії Kilkaya»."
+      },
+      {
+        "claim": "Finansavisen — клієнт Kilkaya",
+        "status": "confirmed",
+        "evidence": "Кейс Finansavisen є на сайті Kilkaya; Archyde теж називає газету клієнтом.",
+        "sourceUrl": "https://kilkaya.com/posts/a-new-era-in-full-page-personalisation-for-news-publishers",
+        "fix": ""
+      },
+      {
+        "claim": "Передплатникам більше платних матеріалів, іншим — більше безплатних; сторінка залежить від інтересу до біржі",
+        "status": "unverifiable",
+        "evidence": "Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді). Збіг лише за вторинним переказом Archyde, не за першоджерелом. Kilkaya окремо підтверджує дві версії: для передплатників, які увійшли, і для випадкових відвідувачів.",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": ""
+      },
+      {
+        "claim": "Окремі платні статті, які найімовірніше переконають оформити передплату",
+        "status": "unverifiable",
+        "evidence": "Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді). В інших відкритих джерелах цього не знайдено.",
+        "sourceUrl": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/",
+        "fix": "Звірити з WAN-IFRA."
+      },
+      {
+        "claim": "Головні новини вгорі сторінки Finansavisen однакові для всіх",
+        "status": "unverifiable",
+        "evidence": "Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді). Archyde каже лише загально, що редактори можуть закріплювати важливі новини, і цитує Гілбранта: персоналізувати треба всю сторінку «from the very top».",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": "Звірити, чи це сказано саме про Finansavisen. Якщо ні: «Редактори можуть закріпити найважливіші новини для всіх»."
+      },
+      {
+        "claim": "Більше передплат, менший відтік, більше сторінок за візит і візитів на читача",
+        "status": "unverifiable",
+        "evidence": "Передплати й відтік є і в Archyde, і у відгуку Гегнара на сайті Kilkaya; сторінки за візит — лише в Archyde; візити на читача не підтверджено.",
+        "sourceUrl": "https://kilkaya.com/posts/a-new-era-in-full-page-personalisation-for-news-publishers",
+        "fix": "Звірити «візитів на одного читача» з WAN-IFRA."
+      },
+      {
+        "claim": "Майже 80% кліків у перших чотирьох рядах",
+        "status": "confirmed",
+        "evidence": "Kilkaya: «around 80% of front page traffic is concentrated in the first four rows».",
+        "sourceUrl": "https://kilkaya.com/posts/a-new-era-in-full-page-personalisation-for-news-publishers",
+        "fix": ""
+      },
+      {
+        "claim": "Розподіл 37, 18, 14, 10, 5, 3, 3",
+        "status": "unverifiable",
+        "evidence": "Арифметика сходиться (перші чотири — 79%, разом сім — 90%), графік збігається з альт-текстом. Самі цифри рядів не звірено: Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді).",
+        "sourceUrl": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/",
+        "fix": "Звірити з графіком у WAN-IFRA."
+      },
+      {
+        "claim": "Блоки «Для вас» часто на восьмому-десятому ряду",
+        "status": "unverifiable",
+        "evidence": "Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді). Archyde каже лише, що вони часто нижче на сторінці.",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": "Звірити номери рядів."
+      },
+      {
+        "claim": "Цитата «Я боюся, що ми оптимізуємо свої головні сторінки під \"суперкористувачів\"»",
+        "status": "unverifiable",
+        "evidence": "Переклад точно відповідає «My fear is that we're optimising our homepages for the 'super users'» в Archyde. Дослівність у WAN-IFRA не перевірено.",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": ""
+      },
+      {
+        "claim": "Тар'єй Гілбрант — генеральний директор і співзасновник Kilkaya",
+        "status": "confirmed",
+        "evidence": "«Tarjei Gilbrant is the CEO and co-founder of Kilkaya».",
+        "sourceUrl": "https://events.digitalcontentnext.org/2024-subs-innovation-day/speaker/1373561/tarjei-gilbrant",
+        "fix": ""
+      },
+      {
+        "claim": "Йоже Мартін Рожанец — генеральний директор стартапу Black Sheep Meedia",
+        "status": "unverifiable",
+        "evidence": "Посада й назва збігаються з Archyde; опис компанії і слово «стартап» не підтверджено. Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді).",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": "Звірити опис компанії."
+      },
+      {
+        "claim": "Пошуковий трафік упав на 46% за два роки, прямі заходи й приватні поширення трохи зросли",
+        "status": "unverifiable",
+        "evidence": "46% є в Archyde. Про прямі заходи там сказано, що вони стали ціннішими, а не що зросли.",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": "Звірити «трохи зросли» з WAN-IFRA."
+      },
+      {
+        "claim": "Матеріал WAN-IFRA вийшов 4 грудня",
+        "status": "unverifiable",
+        "evidence": "Сторінку WAN-IFRA відкрити не вдалося (запит на дозвіл лишився без відповіді). Переказ Archyde датовано 5 грудня 2026 року, це не суперечить. Дати самого вебінару в тексті немає, знайти її не вдалося.",
+        "sourceUrl": "https://www.archyde.com/ai-personalisation-reshaping-news-homepages-for-all-readers/",
+        "fix": "Звірити дату."
+      },
+      {
+        "claim": "Посилання на досьє Гілбранта і Рожанца",
+        "status": "wrong",
+        "evidence": "Обидві сторінки повертають 404 «Сторінку не знайдено».",
+        "sourceUrl": "https://people.promedia.report/tarjei-gilbrant",
+        "fix": "Опублікувати досьє до виходу новини або прибрати посилання."
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Живі посилання",
+        "fragment": "people.promedia.report/tarjei-gilbrant, /joze-martin-rozanec",
+        "fix": "Обидва 404. Опублікувати досьє раніше за новину або зняти посилання."
+      },
+      {
+        "rule": "Інфографіка: цифри точно з джерела",
+        "fragment": "Смуга «Row 8+» на графіку",
+        "fix": "Смуга без числа завдовжки майже як 33%, хоча на ряди від восьмого лишається близько 10%. Прибрати смугу, лишити текстову позначку, і знову погодити зображення."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
