@@ -1,0 +1,90 @@
+{
+  "slug": "bilyi-spysok-imi-ti-sami-18-media",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T12:54:03.821Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Текст готовий: фактичних помилок немає, суттєві зауваження першого проходу враховано (центральні стрічки новин, набір двічі на рік, чия Мапа, участь у наступному моніторингу). Лишаються дві речі поза текстом: у репозиторії немає запису про погодження обкладинки, і серед тегів бракує «Ґрати». Без погодження саме цієї обкладинки новину випускати не можна.",
+    "factCheck": [
+      {
+        "claim": "18 загальнонаціональних онлайн-медіа за друге півріччя 2026 року, оприлюднено 28 грудня",
+        "status": "confirmed",
+        "evidence": "Сторінка ІМІ датована 28.12.2026, 12:18; усі 18 назв збігаються.",
+        "sourceUrl": "https://imi.org.ua/monitorings/bilyj-spysok-imi-za-druge-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      },
+      {
+        "claim": "Склад такий самий, як у червні",
+        "status": "confirmed",
+        "evidence": "Переліки звірено поназивно: 18 із 18. Червнева сторінка датована 19.06.2026. Це висновок редакції з двох списків, обидва посилання в тексті є.",
+        "sourceUrl": "https://imi.org.ua/en/monitorings/bilij-spysok-imi-za-pershe-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      },
+      {
+        "claim": "У середньому приблизно 96%, поріг 95%",
+        "status": "confirmed",
+        "evidence": "ІМІ: «в середньому становить близько 96%»; «щонайменше 95%».",
+        "sourceUrl": "https://imi.org.ua/monitorings/bilyj-spysok-imi-za-druge-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      },
+      {
+        "claim": "У центральних стрічках не виявлено прихованої реклами, фейків, мови ворожнечі й сексизму, але траплялися матеріали з неналежним маркуванням",
+        "status": "confirmed",
+        "evidence": "ІМІ говорить саме про центральну стрічку новин і має це застереження. Формулювання тепер не ширше за джерело.",
+        "sourceUrl": "https://imi.org.ua/monitorings/bilyj-spysok-imi-za-druge-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      },
+      {
+        "claim": "Список ведуть з 2019 року, оновлюють двічі на рік",
+        "status": "confirmed",
+        "evidence": "ІМІ: «з 2019 року», «оновлюється двічі на рік».",
+        "sourceUrl": "https://imi.org.ua/monitorings/bilyj-spysok-imi-za-druge-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      },
+      {
+        "claim": "50 найпопулярніших медіа, відсіювання, далі оцінка стандартів і прозорості",
+        "status": "confirmed",
+        "evidence": "Вибірка за SimilarWeb і попередніми моніторингами ІМІ; «Це відсіювальний етап»; критерії прозорості: контакти, редакційна політика, власність.",
+        "sourceUrl": "https://imi.org.ua/monitorings/bilyj-spysok-imi-za-druge-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      },
+      {
+        "claim": "Мапа рекомендованих медіа — спільний проєкт ІМІ та «Детектора медіа»",
+        "status": "confirmed",
+        "evidence": "На сторінці Мапи її представляють обидві організації.",
+        "sourceUrl": "https://map.detector.media/",
+        "fix": ""
+      },
+      {
+        "claim": "Заявки беруть під час набору двічі на рік; від 95% медіа включають до наступного моніторингу",
+        "status": "confirmed",
+        "evidence": "ІМІ: «під час набору, що оголошується публічно двічі на рік»; «медіа включається до наступного моніторингу Білого списку».",
+        "sourceUrl": "https://imi.org.ua/monitorings/bilyj-spysok-imi-za-druge-pivrichchya-2026-roku-uvijshly-18-media",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Погодження обкладинки (блокує випуск)",
+        "fragment": "/img/news/imi-bilyi-spysok-2-pivrichchia-2026.jpg",
+        "fix": "Запису про погодження саме цього файлу в репозиторії не знайдено; чи є воно в чаті, рецензент не бачить. До випуску показати редакторові кінцеве зображення з підписом і записати дослівне погодження. Файл переглянуто: вісім логотипів, підпис і альт-текст відповідають."
+      },
+      {
+        "rule": "Теги (важливість: низька)",
+        "fragment": "\"Укрінформ\", \"Громадське радіо\"",
+        "fix": "Є теги для 17 із 18 медіа, немає «Ґрати». Додати, якщо пропуск не навмисний."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "До «Білого списку» ІМІ знову ввійшли ті самі 18 медіа"
+    ],
+    "illustration": []
+  }
+}
