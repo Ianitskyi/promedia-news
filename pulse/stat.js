@@ -153,6 +153,10 @@ export async function handleStat(request, env, api) {
       const bots = url.searchParams.get("bots") === "include" ? "include" : "exclude";
       return send(await api.todayPart(env, "", { host, days, start_date, end_date, bots }));
     }
+    if (url.pathname === "/api/audience") {
+      return send(await api.pulseAudience(env, { host: url.searchParams.get("host") || "", days: Number(url.searchParams.get("days")) || 28, bots: url.searchParams.get("bots") === "include" ? "include" : "exclude" }));
+    }
+    if (url.pathname === "/api/social") return send(await api.socialReport(env.DB, Number(url.searchParams.get("days")) || 28));
     if (url.pathname === "/api/history") return send(await api.pulseHistory(env, Number(url.searchParams.get("hours")) || 24));
   } catch (e) {
     return new Response(JSON.stringify({ error: e.message }), { status: 502, headers: { "content-type": "application/json; charset=utf-8" } });
@@ -219,6 +223,16 @@ select,button{font:inherit;font-size:13px;padding:5px 9px;border:1px solid var(-
  <div class="box"><h2>Звідки прийшли</h2><ul class="bars" id="sources"></ul></div>
  <div class="box"><h2>Сайти</h2><ul class="bars" id="sites"></ul></div>
 </div>
+<h2 style="margin:22px 0 4px">Хто читає</h2><p class="muted" id="audnote" style="margin:0 0 10px">Завантажую…</p>
+<div class="grid">
+ <div class="box"><h2>Міста за період</h2><ul class="bars" id="acities"></ul></div>
+ <div class="box"><h2>Пристрої за період</h2><ul class="bars" id="adevices"></ul></div>
+ <div class="box"><h2>Нові й ті, хто повернувся</h2><ul class="bars" id="areturn"></ul></div>
+ <div class="box"><h2>Мовні версії, перегляди</h2><ul class="bars" id="aversions"></ul></div>
+ <div class="box"><h2>Вік</h2><ul class="bars" id="aage"></ul></div>
+ <div class="box"><h2>Стать</h2><ul class="bars" id="agender"></ul></div>
+</div>
+<div class="box" style="margin-bottom:12px"><h2>Соцмережі, 28 днів</h2><div class="tw"><table><thead><tr><th>Мережа</th><th class="n">Підписники</th><th class="n">Зміна</th><th class="n">Перегляди</th><th class="n">Кліки</th></tr></thead><tbody id="social"></tbody></table></div><p class="muted" id="socnote" style="margin:8px 0 0"></p></div>
 <div class="box" style="margin-bottom:12px"><h2>Прослуховування BRIEF</h2><p class="muted" id="briefsum" style="margin:-4px 0 8px">Завантажую…</p><div class="tw"><table><thead><tr><th>Де слухали</th><th class="n">Слухачі</th><th class="n">Почали</th><th class="n">Половина</th><th class="n">До кінця</th></tr></thead><tbody id="brief"></tbody></table></div></div>
 <div class="box"><h2>Найпопулярніше</h2><div class="tw"><table><thead><tr><th>Сторінка</th><th class="n">Перегляди</th><th class="n">Читачі</th></tr></thead><tbody id="top"></tbody></table></div></div>
 <p class="muted" style="margin-top:18px">Дані: Google Analytics 4, усі сайти *.promedia.report. Блоки «зараз» оновлюються щохвилини.</p>
@@ -263,8 +277,17 @@ function loadToday(){var q='?days='+$('days').value+'&host='+encodeURIComponent(
  $('briefsum').textContent=bf.error?'Не вдалося отримати: '+bf.error:bf.started?'Слухачів: '+fmt(bf.people)+' · почали '+fmt(bf.started)+' · дослухали до кінця '+fmt(bf.finished)+'. Усі сайти разом; слухач — це пристрій або браузер.':'За цей період ніхто не слухав.';
  (bf.sites||[]).forEach(function(r){var tr=el('tr');tr.append(el('td',null,r.host),el('td','n',fmt(r.people)),el('td','n',fmt(r.started)),el('td','n',fmt(r.half)),el('td','n',fmt(r.finished)));bb.appendChild(tr)});
  var tb=$('top');tb.replaceChildren();(t.pages||[]).slice(0,15).forEach(function(p){var tr=el('tr'),td=el('td'),a=el('a',null,p.title||p.url);a.href=p.url;a.target='_blank';a.rel='noopener';td.appendChild(a);tr.append(td,el('td','n',fmt(p.views)),el('td','n',fmt(p.users)));tb.appendChild(tr)})})}
-$('days').addEventListener('change',loadToday);$('host').addEventListener('change',loadToday);$('bots').addEventListener('change',loadToday);
-loadNow();loadHistory();loadToday();
+var RET={'new':'Нові',returning:'Повернулися'},GEN={male:'Чоловіки',female:'Жінки'},VER={uk:'Українська',en:'Англійська',crh:'Кримськотатарська',de:'Німецька',pl:'Польська',fr:'Французька',ja:'Японська'};
+function known(id,d,name){bars(id,d.rows,name,'users');if(!d.available){$(id).replaceChildren(el('li','muted',d.error?'Не вдалося отримати: '+d.error:'Даних ще немає'))}}
+function loadAudience(){return get('/api/audience?days='+$('days').value+'&host='+encodeURIComponent($('host').value)+'&bots='+$('bots').value).then(function(a){$('audnote').textContent=a.note;
+ bars('acities',a.cities,function(r){return r.city+', '+r.country},'users',10);bars('adevices',a.devices,function(r){return DEV[r.device]||r.device},'users');
+ bars('areturn',a.new_vs_returning,function(r){return RET[r.type]||'Невідомо'},'users');bars('aversions',a.site_versions,function(r){return VER[r.version]||r.version},'views');
+ known('aage',a.age,function(r){return r.age});known('agender',a.gender,function(r){return GEN[r.gender]||r.gender})}).catch(function(e){$('audnote').textContent='Не вдалося отримати: '+e.message})}
+function loadSocial(){return get('/api/social?days=28').then(function(s){var b=$('social');b.replaceChildren();s.platforms.forEach(function(p){var tr=el('tr');tr.append(el('td',null,p.platform==='telegram'?'Telegram':p.platform==='threads'?'Threads':p.platform),el('td','n',fmt(p.followers)),el('td','n',p.followers_change==null?'—':(p.followers_change>0?'+':'')+fmt(p.followers_change)),el('td','n',fmt(p.totals.views)),el('td','n',fmt(p.totals.clicks)));b.appendChild(tr)});
+ var bad=s.platforms.filter(function(p){return p.error});$('socnote').textContent=!s.platforms.length?'Перший запис з’явиться ввечері.':bad.length?bad.map(function(p){return p.error}).join(' '):'Мережі не додаємо: ті самі люди є в кількох.'}).catch(function(e){$('socnote').textContent='Не вдалося отримати: '+e.message})}
+function reload(){loadToday();loadAudience()}
+$('days').addEventListener('change',reload);$('host').addEventListener('change',reload);$('bots').addEventListener('change',reload);
+loadNow();loadHistory();reload();loadSocial();
 setInterval(function(){if(document.visibilityState==='visible'){loadNow()}},60000);
 setInterval(function(){if(document.visibilityState==='visible'){loadHistory();loadToday()}},300000);
 var lw=0;addEventListener('resize',function(){if(Math.abs(innerWidth-lw)>40){lw=innerWidth;loadNow();loadHistory()}});
