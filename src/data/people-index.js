@@ -899,6 +899,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anzhelika-syzonenko",
+    "tag": "Анжеліка Сизоненко",
+    "aliases": [],
+    "name": {
+      "uk": "Анжеліка Сизоненко",
+      "en": "Anzhelika Syzonenko"
+    },
+    "role": {
+      "uk": "ведуча й редакторка ютуб-каналу LB Live видання LB.ua",
+      "en": "Host and editor of LB Live, the YouTube channel of LB.ua"
+    },
+    "summary": {
+      "uk": "Українська журналістка, ведуча й редакторка ютуб-каналу LB Live, раніше ведуча телеканалу «Еспресо».",
+      "en": "Ukrainian journalist, host and editor of the LB Live YouTube channel, formerly a presenter at the Espreso TV channel."
+    }
+  },
+  {
     "slug": "anna-babinets",
     "tag": "Анна Бабінець",
     "aliases": [

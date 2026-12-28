@@ -1,0 +1,54 @@
+{
+  "slug": "anzhelika-syzonenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Анжеліка Сизоненко",
+    "en": "Anzhelika Syzonenko"
+  },
+  "sort": {
+    "uk": "Сизоненко Анжеліка",
+    "en": "Syzonenko Anzhelika"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "ведуча й редакторка ютуб-каналу LB Live видання LB.ua",
+    "en": "Host and editor of LB Live, the YouTube channel of LB.ua"
+  },
+  "summary": {
+    "uk": "Українська журналістка, ведуча й редакторка ютуб-каналу LB Live, раніше ведуча телеканалу «Еспресо».",
+    "en": "Ukrainian journalist, host and editor of the LB Live YouTube channel, formerly a presenter at the Espreso TV channel."
+  },
+  "bio": {
+    "uk": "Анжеліка Сизоненко — українська журналістка й телеведуча. З 2017 до вересня 2023 року працювала на телеканалі «Еспресо»: була парламентською кореспонденткою, вела новини, аналітичні студії, проєкт «Біженці» та програму «Суботній політклуб» з Віталієм Портниковим.\n\nУ листопаді 2024 року LB.ua повідомило, що вона очолила розвиток ютуб-каналу LB Live. Вела там програму «Дорослий погляд».\n\nУ грудні 2026 року заявила про цькування в мережі після інтерв'ю з командиром полку «Рейд» Євгеном Карасем.",
+    "en": "Anzhelika Syzonenko is a Ukrainian journalist and TV presenter. From 2017 to September 2023 she worked at the Espreso TV channel as a parliamentary correspondent and presented the news, analytical studio programmes, the project Bizhentsi (Refugees) and the programme Subotnii Politklub (Saturday Political Club) with Vitalii Portnykov.\n\nIn November 2024 LB.ua announced that she would lead the development of its YouTube channel LB Live, where she hosted the programme Doroslyi Pohliad (An Adult View).\n\nIn December 2026 she reported online harassment after interviewing Yevhen Karas, commander of the Raid regiment."
+  },
+  "facts": [
+    ["Медіа", "LB.ua"],
+    ["Посада", "ведуча й редакторка LB Live"],
+    ["Раніше", "«Еспресо» (2017–2023)"]
+  ],
+  "photo": {
+    "article": "veducha-lb-live-zaiavyla-pro-tskuvannia-pislia-interviu"
+  },
+  "sources": [
+    {
+      "title": "«Детектор медіа»: Телеведуча Анжеліка Сизоненко пішла з каналу «Еспресо» (10.09.2023)",
+      "url": "https://detector.media/infospace/article/216661/2023-09-10-televeducha-anzhelika-syzonenko-pishla-z-kanalu-espreso/"
+    },
+    {
+      "title": "LB.ua перезапускає YouTube-канал LB Live (26.11.2024)",
+      "url": "https://lb.ua/society/2024/11/26/647133_lbua_perezapuskaie_youtubekanal_lb.html"
+    },
+    {
+      "title": "LB.ua: інтерв'ю з Євгеном Карасем (03.12.2026)",
+      "url": "https://lb.ua/society/2026/12/03/785105_ievgen_karas_istoriyi_lishitsya.html"
+    }
+  ],
+  "updated": "2026-12-28",
+  "nameEvidence": {
+    "url": "https://detector.media/infospace/article/216661/2023-09-10-televeducha-anzhelika-syzonenko-pishla-z-kanalu-espreso/",
+    "quote": "Журналістка й телеведуча Анжеліка Сизоненко завершила роботу на каналі «Еспресо»"
+  }
+}
