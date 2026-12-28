@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - 'pulse/**'
+      - 'src/lib/liveStore.js'
       - '.github/workflows/deploy-pulse.yml'
   workflow_dispatch:
 

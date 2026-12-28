@@ -3,6 +3,7 @@ import { audienceReport } from "./audience.js";
 import { briefReport } from "./brief.js";
 import { collectSocial, socialReport } from "./social.js";
 import { handleStat, isStatHost } from "./stat.js";
+import { LIVE_TOOLS, callLiveTool } from "./live.js";
 // «Пульс ПроМедіа» — див. wrangler.toml.
 // Маршрути:
 //   GET  /            — коротка сторінка-статус
@@ -655,6 +656,7 @@ const TOOLS = [
 ];
 
 async function callTool(env, name, args = {}) {
+  if (LIVE_TOOLS.some((t) => t.name === name)) return callLiveTool(env.DB, name, args);
   if (name === "pulse_now") return nowPart(env, args.part);
   if (name === "pulse_today") return todayPart(env, args.part, args);
   if (name === "pulse_audience") return pulseAudience(env, args);
@@ -674,12 +676,12 @@ async function handleRpc(env, msg) {
         protocolVersion: params.protocolVersion || MCP_PROTOCOL,
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "promedia-pulse", title: "Пульс ПроМедіа", version: "1.0.0" },
-        instructions: "Відвідуваність сайтів ПроМедіа з Google Analytics 4. pulse_now — реальний час (30 хв), pulse_today — джерела, сторінки, сайти, прослуховування BRIEF за період, pulse_audience — хто читає (міста, пристрої, мови, повернення, вік і стать), pulse_social — соцмережі, pulse_history — динаміка перевірок кожні 5 хв.",
+        instructions: "Відвідуваність сайтів ПроМедіа з Google Analytics 4. pulse_now — реальний час (30 хв), pulse_today — джерела, сторінки, сайти, прослуховування BRIEF за період, pulse_audience — хто читає (міста, пристрої, мови, повернення, вік і стать), pulse_social — соцмережі, pulse_history — динаміка перевірок кожні 5 хв. live_* — текстові трансляції «Наживо» (закритий тест): лише коли редактор у цьому чаті написав «Починаємо трансляцію».",
       });
     case "ping":
       return ok({});
     case "tools/list":
-      return ok({ tools: TOOLS });
+      return ok({ tools: [...TOOLS, ...LIVE_TOOLS] });
     case "tools/call":
       try {
         const data = await callTool(env, params.name, params.arguments || {});

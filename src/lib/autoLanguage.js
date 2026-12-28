@@ -85,7 +85,7 @@ export function pathForLanguage(pathname, available, target) {
 }
 
 function isPagePath(pathname) {
-  if (/^\/(api|admin|admins|img-storage|js|css|assets|fonts|images?|cdn-cgi|\.well-known)(\/|$)/i.test(pathname)) return false;
+  if (/^\/(api|live|admin|admins|img-storage|js|css|assets|fonts|images?|cdn-cgi|\.well-known)(\/|$)/i.test(pathname)) return false;
   if (/\.(xml|txt|json|rss|atom|ico|png|jpe?g|webp|gif|svg|css|js|map|webmanifest|pdf|mp3|mp4|woff2?)$/i.test(pathname)) return false;
   return true;
 }
