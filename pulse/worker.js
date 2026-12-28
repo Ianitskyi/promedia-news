@@ -1,5 +1,7 @@
 import { BOT_MAX_ENGAGED, BOT_MIN_SESSIONS, pickBotCountries } from "./bots.js";
+import { audienceReport } from "./audience.js";
 import { briefReport } from "./brief.js";
+import { collectSocial, socialReport } from "./social.js";
 import { handleStat, isStatHost } from "./stat.js";
 // «Пульс ПроМедіа» — див. wrangler.toml.
 // Маршрути:
@@ -506,6 +508,12 @@ async function scheduled(env, scheduledTime) {
     }
   }
 
+  // Соцмережі — раз на добу о 20:30–20:45 за Києвом (три спроби); збій не має зривати перевірку трафіку
+  if (k.hour === 20 && k.minute >= 30 && k.minute < 45) {
+    await collectSocial(env.DB, { date: k.date, telegram: (method, payload) => tg(env, method, payload) })
+      .catch((e) => console.error("pulse social:", e.message));
+  }
+
   // Підсумок дня — раз на добу в задану годину за Києвом
   const hour = String(env.DAILY_SUMMARY_HOUR || "").trim();
   if (hour !== "" && k.hour === Number(hour) && k.minute < 5) {
@@ -567,6 +575,14 @@ async function todayPart(env, part, args) {
   return t;
 }
 
+// «Хто читає»: міста, пристрої, мови, повернення, вік і стать (pulse/audience.js)
+async function pulseAudience(env, args = {}) {
+  const per = periodOf(args.days || args.start_date || args.end_date ? args : { days: 28 });
+  const { filter, info } = await trafficFilter(env, [per.range], args.host || "", args.bots);
+  const rep = await audienceReport((body) => ga(env, "runReport", body).then(rowsOf), per.range, filter);
+  return { period: per.label, scope: args.host || "усі сайти ПроМедіа", ...rep, traffic_filter: info };
+}
+
 const TOOLS = [
   {
     name: "pulse_now",
@@ -598,6 +614,34 @@ const TOOLS = [
     annotations: { readOnlyHint: true },
   },
   {
+    name: "pulse_audience",
+    title: "Пульс: хто читає",
+    description: "Аудиторія сайтів ПроМедіа за період (типово 28 днів): міста, пристрої, мови браузера, нові й ті, хто повернувся, перегляди за мовними версіями, вік і стать (лише читачі, які дали окрему згоду). Без ботів, якщо не задано bots=include.",
+    inputSchema: {
+      type: "object",
+      properties: {
+        host: { type: "string", description: "Сайт, напр. news.promedia.report. Порожньо — усі сайти." },
+        days: { type: "integer", minimum: 1, maximum: 730, description: "Скільки днів (типово 28). Ігнорується, якщо задано start_date/end_date." },
+        start_date: { type: "string", description: "Початок періоду: YYYY-MM-DD, today, yesterday або NdaysAgo." },
+        end_date: { type: "string", description: "Кінець періоду: YYYY-MM-DD, today, yesterday або NdaysAgo." },
+        bots: { type: "string", enum: ["exclude", "include"], description: "exclude (типово) — без заходів, схожих на ботів." },
+      },
+      additionalProperties: false,
+    },
+    annotations: { readOnlyHint: true },
+  },
+  {
+    name: "pulse_social",
+    title: "Пульс: соцмережі",
+    description: "Статистика соцмереж ПроМедіа зі щоденних записів: підписники та їхня зміна, для Threads також перегляди, взаємодії й кліки. Мережі показано окремо, без спільної суми. Якщо мережа не віддає дані, видно причину.",
+    inputSchema: {
+      type: "object",
+      properties: { days: { type: "integer", minimum: 1, maximum: 730, description: "За скільки днів (типово 28)." } },
+      additionalProperties: false,
+    },
+    annotations: { readOnlyHint: true },
+  },
+  {
     name: "pulse_history",
     title: "Пульс: історія за години",
     description: "Записи перевірок кожні 5 хвилин: скільки людей було на сайтах ПроМедіа. Для графіка динаміки за останні N годин (до 14 днів) і пошуку сплесків.",
@@ -613,6 +657,8 @@ const TOOLS = [
 async function callTool(env, name, args = {}) {
   if (name === "pulse_now") return nowPart(env, args.part);
   if (name === "pulse_today") return todayPart(env, args.part, args);
+  if (name === "pulse_audience") return pulseAudience(env, args);
+  if (name === "pulse_social") return socialReport(env.DB, args.days);
   if (name === "pulse_history") return pulseHistory(env, args.hours);
   throw Object.assign(new Error(`Невідомий інструмент: ${name}`), { code: -32602 });
 }
@@ -628,7 +674,7 @@ async function handleRpc(env, msg) {
         protocolVersion: params.protocolVersion || MCP_PROTOCOL,
         capabilities: { tools: { listChanged: false } },
         serverInfo: { name: "promedia-pulse", title: "Пульс ПроМедіа", version: "1.0.0" },
-        instructions: "Відвідуваність сайтів ПроМедіа з Google Analytics 4. pulse_now — реальний час (30 хв), pulse_today — джерела, сторінки, сайти, прослуховування BRIEF за період, pulse_history — динаміка перевірок кожні 5 хв.",
+        instructions: "Відвідуваність сайтів ПроМедіа з Google Analytics 4. pulse_now — реальний час (30 хв), pulse_today — джерела, сторінки, сайти, прослуховування BRIEF за період, pulse_audience — хто читає (міста, пристрої, мови, повернення, вік і стать), pulse_social — соцмережі, pulse_history — динаміка перевірок кожні 5 хв.",
       });
     case "ping":
       return ok({});
@@ -754,7 +800,7 @@ export default {
   async fetch(request, env) {
     const url = new URL(request.url);
     try {
-      if (isStatHost(url)) return await handleStat(request, env, { nowPart, todayPart, pulseHistory });
+      if (isStatHost(url)) return await handleStat(request, env, { nowPart, todayPart, pulseHistory, pulseAudience, socialReport });
       if (url.pathname === "/setup/cert") return new Response(await ensureOwnKey(env), { headers: { "content-type": "text/plain; charset=utf-8", "cache-control": "no-store" } });
       if (url.pathname === "/setup") return await handleSetup(request, env);
       if (url.pathname === "/tg" && request.method === "POST") return await handleTelegram(request, env);
