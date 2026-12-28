@@ -243,3 +243,14 @@ test('every language has all notice texts', () => {
     for (const b of actions.children) assert.ok(b.textContent, l);
   }
 });
+
+test('promedia.report pages use the shared analytics script, never an inline GA tag', async () => {
+  const {readdirSync} = await import('node:fs');
+  const dir = new URL('../main-site/', import.meta.url);
+  const files = readdirSync(dir, {recursive: true}).map(String).filter((f) => /\.(html|py)$/.test(f));
+  assert.ok(files.length > 10);
+  for (const f of files) {
+    const text = readFileSync(new URL(f.replaceAll('\\', '/'), dir), 'utf8');
+    assert.ok(!/googletagmanager\.com\/gtag/.test(text), f + ' bypasses reader consent');
+  }
+});
