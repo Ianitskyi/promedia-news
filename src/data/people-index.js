@@ -10856,12 +10856,12 @@ export const PEOPLE = [
       "en": "Otar Dovzhenko"
     },
     "role": {
-      "uk": "співзасновник LongDog Media (ДовгийПес)",
-      "en": "Co-founder of LongDog Media"
+      "uk": "медіаексперт, заступник головного редактора LB.ua",
+      "en": "Media expert, deputy editor-in-chief of LB.ua"
     },
     "summary": {
-      "uk": "Журналіст, співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес).",
-      "en": "Journalist, co-founder of the Lviv media consultancy LongDog Media."
+      "uk": "Медіаексперт, заступник головного редактора LB.ua, співзасновник бюро LongDog Media.",
+      "en": "Media expert, deputy editor-in-chief of LB.ua and co-founder of LongDog Media."
     }
   },
   {

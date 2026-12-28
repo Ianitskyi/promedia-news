@@ -13,24 +13,24 @@
  },
  "aliases": [],
  "role": {
-  "uk": "співзасновник LongDog Media (ДовгийПес)",
-  "en": "Co-founder of LongDog Media"
+  "uk": "медіаексперт, заступник головного редактора LB.ua",
+  "en": "Media expert, deputy editor-in-chief of LB.ua"
  },
  "summary": {
-  "uk": "Журналіст, співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес).",
-  "en": "Journalist, co-founder of the Lviv media consultancy LongDog Media."
+  "uk": "Медіаексперт, заступник головного редактора LB.ua, співзасновник бюро LongDog Media.",
+  "en": "Media expert, deputy editor-in-chief of LB.ua and co-founder of LongDog Media."
  },
  "bio": {
-  "uk": "Отар Довженко — журналіст, співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес), яке разом із Людмилою Смоляр назвав на честь своїх такс Бімбуся й Марусі."
+  "uk": "Отар Довженко — медіаексперт, заступник головного редактора LB.ua і співзасновник львівського медіаконсалтингового бюро LongDog Media (ДовгийПес), яке разом із Людмилою Смоляр назвав на честь своїх такс Бімбуся й Марусі."
  },
  "facts": [
   [
-   "Організація",
-   "LongDog Media"
+   "Організації",
+   "LB.ua, LongDog Media"
   ],
   [
-   "Посада",
-   "співзасновник"
+   "Посади",
+   "заступник головного редактора, співзасновник"
   ],
   [
    "Місто",
@@ -49,11 +49,15 @@
   {
    "title": "ПроМедіа: Від голубів Reuters до кота Степана: як тварини працюють у медіа",
    "url": "https://news.promedia.report/article/vid-holubiv-reuters-do-kota-stepana-yak-tvaryny-pratsiuiut-u-media"
+  },
+  {
+   "title": "«Четверта влада»: Для чого існує фейкове онлайн-видання «Рівненська правда»",
+   "url": "https://4vlada.com/dlya-choho-isnuye-feykove-onlayn-vydannya-rivnenska-pravda"
   }
  ],
  "nameEvidence": {
   "url": "https://longdog.media/whoweare/",
   "quote": "Ми — Людмила Смоляр і Отар Довженко."
  },
- "updated": "2026-12-26"
+ "updated": "2026-12-28"
 }
