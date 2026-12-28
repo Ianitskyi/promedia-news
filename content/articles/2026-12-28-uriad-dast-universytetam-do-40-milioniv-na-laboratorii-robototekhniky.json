@@ -1,0 +1,94 @@
+{
+  "slug": "uriad-dast-universytetam-do-40-milioniv-na-laboratorii-robototekhniky",
+  "title": "Уряд дасть університетам до 40 мільйонів гривень на лабораторії робототехніки",
+  "excerpt": "Заявки на конкурс зможуть подати державні й приватні заклади, які готують інженерів та ІТ-фахівців.",
+  "bodyMd": "Держава профінансує лабораторії робототехніки щонайбільше в десяти університетах України. Один грант — до 40 мільйонів гривень.\n\nПро рішення уряду [повідомив](https://t.me/Koretskyi_official/1658) 28 грудня прем'єр-міністр **Сергій Корецький**. Експеримент під назвою RoboLab триватиме два роки. ==«Важливо, щоб студенти ще під час навчання працювали із сучасним обладнанням»==, — написав прем'єр. Він також хоче, щоб університети разом із бізнесом створювали технології для конкретних підприємств.\n\nПодатися зможуть і державні, і приватні заклади, які готують інженерів та ІТ-фахівців. За грантові кошти можна буде купити обладнання, матеріали й комплектувальні. Переможців конкурсу фінансуватиме державний Фонд розвитку інновацій, який [дає гранти](https://www.kmu.gov.ua/news/fond-rozvytku-innovatsii-perekhodyt-v-upravlinnia-mintsyfry-rishennia-uriadu) технологічним стартапам. Координуватиме проєкт Міністерство цифрової трансформації.\n\nЗа [проєктом порядку](https://storage.thedigital.gov.ua/files/1/51/f7031451050697ea495fe6275f95451c.pdf), який міністерство оприлюднило раніше, університетові потрібні приміщення щонайменше на 120 квадратних метрів і акредитована програма з ІТ чи інженерії. На подання заявок там відводили щонайменше 30 календарних днів від оголошення конкурсу.\n\nПерша лабораторія RoboLab [запрацювала](https://www.kmu.gov.ua/news/u-knuba-vidkryly-pershu-laboratoriiu-robototekhniky-robolab-pilot-masshtabuvatymut-na-inshi-zvo) в лютому 2026 року в Київському національному університеті будівництва і архітектури. Там є роборуки, 3D-принтери та система віртуальної реальності. За словами прем'єра, лабораторією скористалися понад 800 студентів. У грудні проєкт [отримав срібло](https://www.kmu.gov.ua/news/mintsyfry-robolab-vziav-sriblo-na-qs-reimagine-education-awards-2026) міжнародної освітньої премії QS Reimagine Education Awards у категорії «Сила партнерств».\n\n---\n\n*За матеріалами Сергія Корецького, Міністерства цифрової трансформації й Урядового порталу.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "освіта",
+    "гранти",
+    "цифровізація"
+  ],
+  "cover": {
+    "url": "/img/news/robolab-knuba-estun.jpg",
+    "sourceUrl": "https://dou.ua/lenta/news/robotics-laboratory-robolab-in-knuca/",
+    "licence": "фото з публікації DOU, із зазначенням джерела",
+    "alt": "Синя роборука над лотком з помаранчевими кубиками, поруч монітор, на столі напис robolab",
+    "altEn": "A blue robotic arm above a tray of orange cubes next to a monitor, on a desk marked robolab",
+    "altCrh": "Turuncı kubikler tolu tabla üstünde mavı robot qolu, yanında monitor, masada robolab yazısı",
+    "caption": {
+      "uk": "Лабораторія RoboLab у Київському національному університеті будівництва і архітектури. Фото: DOU.",
+      "en": "The RoboLab laboratory at the Kyiv National University of Construction and Architecture. Photo: DOU.",
+      "crh": "Kyiv milliy qurucılıq ve mimarlıq universitetindeki RoboLab laboratoriyası. Fotoresim: DOU."
+    },
+    "focus": {
+      "desktop": {
+        "x": 60,
+        "y": 50
+      },
+      "mobile": {
+        "x": 68,
+        "y": 50
+      },
+      "social": {
+        "x": 60,
+        "y": 50
+      },
+      "feed": {
+        "x": 60,
+        "y": 50
+      }
+    },
+    "approved": {
+      "by": "Андрій Яніцький",
+      "at": "2026-12-28T13:45:00+02:00",
+      "quote": "Підключай репозиторій і роби новину.",
+      "note": "Файл robolab-3.jpg показано в чаті з підписом «Лабораторія RoboLab. Фото: DOU»; о 13:34 редактор надіслав його у відповідь, Claude підтвердив його як обкладинку, далі — ця відповідь."
+    }
+  },
+  "cardStyle": "image",
+  "isImportant": false,
+  "decision": "Andrii Ianitskyi",
+  "preparedAt": "2026-12-28",
+  "revision": "2026-12-28-v3",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Суму, кількість університетів і 800 студентів звірено з дописом https://t.me/Koretskyi_official/1658; 30 днів — з проєктом порядку https://storage.thedigital.gov.ua/files/1/51/f7031451050697ea495fe6275f95451c.pdf. Там само п. 8 — 120 кв. м і акредитована програма."
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Умови подано лише як норми проєкту: «На подання заявок там відводили щонайменше 30 календарних днів»."
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Головне посилання — сам допис прем'єра https://t.me/Koretskyi_official/1658."
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що таке фонд: «державний Фонд розвитку інновацій», за https://www.kmu.gov.ua/news/fond-rozvytku-innovatsii-perekhodyt-v-upravlinnia-mintsyfry-rishennia-uriadu. Слово «державний» — за сторінкою фонду на сайті Міністерства економіки (me.gov.ua)."
+    },
+    {
+      "lesson": "names",
+      "evidence": "Повне ім'я й посада: «прем'єр-міністр **Сергій Корецький**», як у назві його каналу https://t.me/Koretskyi_official/1658."
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Дослівно лише цитата «Важливо, щоб студенти ще під час навчання працювали із сучасним обладнанням»; решту переказано."
+    }
+  ],
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T13:45:00+02:00",
+    "quote": "Підключай репозиторій і роби новину.",
+    "session": "https://claude.ai/code/session_01Xiv7EdBVj7z8qE4iuHRdh4"
+  },
+  "titleEn": "Ukraine to give universities up to 40 million hryvnias for robotics labs",
+  "excerptEn": "State and private Ukrainian universities that train engineers and IT specialists will be able to apply.",
+  "bodyMdEn": "The Ukrainian state will fund robotics laboratories at no more than ten of the country's universities. A single grant can be worth up to 40 million hryvnias.\n\nUkraine's Prime Minister **Serhii Koretskyi** [announced](https://t.me/Koretskyi_official/1658) the government's decision on 28 December. The pilot scheme, called RoboLab, will run for two years. ==“It is important that students work with modern equipment while they are still studying,”== the prime minister wrote. He also wants universities to work with business to create technologies for specific companies.\n\nBoth state and private institutions that train engineers and IT specialists will be able to apply. The grants can be spent on equipment, materials and components. The winners will be funded by Ukraine's state Innovation Development Fund, which [gives grants](https://www.kmu.gov.ua/news/fond-rozvytku-innovatsii-perekhodyt-v-upravlinnia-mintsyfry-rishennia-uriadu) to technology start-ups. The Ministry of Digital Transformation will coordinate the project.\n\nUnder the [draft rules](https://storage.thedigital.gov.ua/files/1/51/f7031451050697ea495fe6275f95451c.pdf) published earlier by the ministry, a university needs premises of at least 120 square metres and an accredited programme in IT or engineering. The draft allowed at least 30 calendar days for applications from the day the competition is announced.\n\nThe first RoboLab laboratory [opened](https://www.kmu.gov.ua/news/u-knuba-vidkryly-pershu-laboratoriiu-robototekhniky-robolab-pilot-masshtabuvatymut-na-inshi-zvo) in February 2026 at the Kyiv National University of Construction and Architecture. It has robotic arms, 3D printers and a virtual reality system. According to the prime minister, more than 800 students have used the lab. In December, the project [won silver](https://www.kmu.gov.ua/news/mintsyfry-robolab-vziav-sriblo-na-qs-reimagine-education-awards-2026) at the international QS Reimagine Education Awards in The Power of Partnerships category.\n\n---\n\n*Based on information from Serhii Koretskyi, the Ministry of Digital Transformation and the Ukrainian Government Portal.*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayina universitetlerge robototehnika laboratoriyaları içün 40 million grivnağace berecek",
+  "excerptCrh": "Konkursqa muendisler ve IT mütehassıslarını azırlağan devlet ve hususiy oquv yurtları iştirak etip olacaq.",
+  "bodyMdCrh": "Devlet Ukrayinanıñ eñ çoqu on universitetinde robototehnika laboratoriyalarına para berecek. Bir grant — 40 million grivnağace.\n\nUkümetniñ qararı aqqında 28 dekabrde Ukrayinanıñ baş naziri **Serhii Koretskyi** [bildirdi](https://t.me/Koretskyi_official/1658). RoboLab adlı tecribe eki yıl devam etecek. ==«Talebelerniñ oquv vaqtında zemaneviy üskünalarnen çalışması müimdir»==, — dep yazdı baş nazir. O, universitetler biznesnen birlikte belli işhaneler içün texnologiyalar yaratmasını da istey.\n\nKonkursqa muendisler ve IT mütehassıslarını azırlağan devlet ve hususiy oquv yurtları iştirak etip olacaq. Grant parasına üskünalar, malzemeler ve parçalar satın almaq mümkün olacaq. Ğaliplerge paranı devlet İnnovatsiyalarnı inkişaf ettirüv fondu berecek, o texnologik startaplarğa [grantlar bere](https://www.kmu.gov.ua/news/fond-rozvytku-innovatsii-perekhodyt-v-upravlinnia-mintsyfry-rishennia-uriadu). Proyektni Raqamlı transformatsiya nazirligi koordinatsiya etecek.\n\nNazirlik evelce ilân etken [nizam leyhasına](https://storage.thedigital.gov.ua/files/1/51/f7031451050697ea495fe6275f95451c.pdf) köre, universitetke eñ az 120 kvadrat metr yer ve IT ya da muendislik boyunca akkreditatsiyadan keçken programma kerek. Anda arizalar içün konkurs ilân etilgen künden başlap eñ az 30 taqvim künü berile edi.\n\nBirinci RoboLab laboratoriyası 2026 senesi fevralde Kyiv milliy qurucılıq ve mimarlıq universitetinde [açıldı](https://www.kmu.gov.ua/news/u-knuba-vidkryly-pershu-laboratoriiu-robototekhniky-robolab-pilot-masshtabuvatymut-na-inshi-zvo). Anda robot qolları, 3D-printerler ve virtual aqiqat sisteması bar. Baş nazirniñ sözlerine köre, laboratoriyadan 800-den ziyade talebe faydalandı. Dekabrde proyekt halqara QS Reimagine Education Awards maarif mukâfatınıñ «Ortaqlıqlar küçü» kategoriyasında [kümüş aldı](https://www.kmu.gov.ua/news/mintsyfry-robolab-vziav-sriblo-na-qs-reimagine-education-awards-2026).\n\n---\n\n*Serhii Koretskyi, Raqamlı transformatsiya nazirligi ve Ukümet portalınıñ malümatları esasında.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-29T08:00:00+02:00"
+}
