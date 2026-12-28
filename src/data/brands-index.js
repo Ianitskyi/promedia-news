@@ -6919,6 +6919,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "open-government-partnership",
+    "tag": "OGP",
+    "aliases": [
+      "Open Government Partnership",
+      "Партнерство «Відкритий Уряд»"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "—",
+    "name": {
+      "uk": "OGP",
+      "en": "OGP"
+    },
+    "type": {
+      "uk": "міжнародне об'єднання урядів і громадських організацій",
+      "en": "international partnership of governments and civil society organisations"
+    },
+    "summary": {
+      "uk": "Об'єднує уряди, місцеву владу й громадські організації, які домагаються прозорої та підзвітної влади.",
+      "en": "Brings together governments, local authorities and civil society organisations working for transparent and accountable government."
+    }
+  },
+  {
     "slug": "openai",
     "tag": "OpenAI",
     "aliases": [],

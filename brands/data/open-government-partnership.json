@@ -1,0 +1,57 @@
+{
+  "slug": "open-government-partnership",
+  "group": "intl",
+  "country": "—",
+  "kind": "ngo",
+  "name": {
+    "uk": "OGP",
+    "en": "OGP"
+  },
+  "sort": {
+    "uk": "OGP",
+    "en": "OGP"
+  },
+  "aliases": [
+    "Open Government Partnership",
+    "Партнерство «Відкритий Уряд»"
+  ],
+  "type": {
+    "uk": "міжнародне об'єднання урядів і громадських організацій",
+    "en": "international partnership of governments and civil society organisations"
+  },
+  "summary": {
+    "uk": "Об'єднує уряди, місцеву владу й громадські організації, які домагаються прозорої та підзвітної влади.",
+    "en": "Brings together governments, local authorities and civil society organisations working for transparent and accountable government."
+  },
+  "bio": {
+    "uk": "OGP (Open Government Partnership, Партнерство «Відкритий Уряд») створили 2011 року урядовці й представники громадянського суспільства. За даними організації, до неї входять понад 70 країн і 136 місцевих урядів, а також тисячі громадських організацій. Учасники разом із громадськістю складають плани дій, щоб влада була прозорою, підзвітною й відкритою до участі людей. Україна долучилася 2011 року; у червні 2026 року уряд затвердив сьомий план дій, на 2026–2027 роки. Коштом ЄС OGP дає гранти громадським організаціям України, Молдови та Вірменії.",
+    "en": "OGP (Open Government Partnership) was created in 2011 by government leaders and civil society advocates. According to the organisation, it includes more than 70 countries and 136 local governments, along with thousands of civil society organisations. Members draw up action plans together with civil society to make government transparent, accountable and open to participation. Ukraine joined in 2011; in June 2026 its government approved the seventh action plan, for 2026–2027. With EU funding, OGP awards grants to civil society organisations in Ukraine, Moldova and Armenia."
+  },
+  "facts": [
+    [
+      "Створено",
+      "2011 року"
+    ],
+    [
+      "Учасники",
+      "понад 70 країн і 136 місцевих урядів"
+    ]
+  ],
+  "website": "https://www.opengovpartnership.org",
+  "sources": [
+    {
+      "title": "OGP: About",
+      "url": "https://www.opengovpartnership.org/about/"
+    },
+    {
+      "title": "OGP: 2027 Grants",
+      "url": "https://www.opengovpartnership.org/eu-for-integrity-programme-for-the-eastern-partnership/2027-grants/"
+    },
+    {
+      "title": "Кабінет Міністрів України: новий план дій",
+      "url": "https://www.kmu.gov.ua/news/kabinet-ministriv-ukrainy-zatverdyv-novyi-plan-dii-z-vprovadzhennia-initsiatyvy-partnerstvo-vidkrytyi-uriad"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-28"
+}
