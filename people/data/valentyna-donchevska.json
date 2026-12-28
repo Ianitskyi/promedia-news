@@ -1,0 +1,50 @@
+{
+  "slug": "valentyna-donchevska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Валентина Дончевська",
+    "en": "Valentyna Donchevska"
+  },
+  "sort": {
+    "uk": "Дончевська Валентина",
+    "en": "Donchevska Valentyna"
+  },
+  "aliases": [
+    "Валентина Чурікова"
+  ],
+  "role": {
+    "uk": "журналістка, редакторка сайту «Точка Сходу»",
+    "en": "journalist, editor of the Tochka Skhodu website"
+  },
+  "summary": {
+    "uk": "Журналістка з Маріуполя, редакторка онлайн-медіа «Точка Сходу».",
+    "en": "A journalist from Mariupol and editor of the online outlet Tochka Skhodu."
+  },
+  "bio": {
+    "uk": "До повномасштабного вторгнення працювала журналісткою на маріупольському телебаченні. У перші дні вторгнення збирала інформацію про ситуацію в місті й передавала її редакції.\n\nУ 2022 році виїхала з окупації. Нині — журналістка й редакторка «Точки Сходу», медіа про Схід України та Надазов'я.",
+    "en": "Before the full-scale invasion she worked as a journalist for a TV channel in Mariupol. In the first days of the invasion she gathered information about the situation in Mariupol and passed it on to her newsroom.\n\nShe left the occupied territory in 2022. She is now a journalist and editor at Tochka Skhodu, an outlet covering eastern Ukraine and the Azov region."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "«Точка Сходу»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+    "quote": "чоловік нашої колеги, журналістки та редакторки сайту «Точка Сходу» Валентини Дончевської (Чурікової)"
+  },
+  "sources": [
+    {
+      "title": "«Точка Сходу», 28.12.2026",
+      "url": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/"
+    },
+    {
+      "title": "Свої.City: Я добивалася звільнення чоловіка з Оленівки, 21.09.2022",
+      "url": "https://svoi.city/articles/228677/evakuaciya-pislya-blokadi-ta-polonu"
+    }
+  ],
+  "updated": "2026-12-28"
+}

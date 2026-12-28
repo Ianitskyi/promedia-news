@@ -2318,6 +2318,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "tochka-skhodu",
+    "tag": "Точка Сходу",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Точка Сходу",
+      "en": "Tochka Skhodu"
+    },
+    "type": {
+      "uk": "онлайн-медіа про Схід України та Надазов'я",
+      "en": "online outlet covering eastern Ukraine and the Azov region"
+    },
+    "summary": {
+      "uk": "Онлайн-медіа для переселенців і про них: фронт, окупація, історії людей зі Сходу й Надазов'я.",
+      "en": "An online outlet for and about displaced people: the front line, the occupation and stories from eastern Ukraine and the Azov region."
+    }
+  },
+  {
     "slug": "trukha",
     "tag": "Труха",
     "aliases": [

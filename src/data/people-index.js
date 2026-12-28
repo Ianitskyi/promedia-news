@@ -2148,6 +2148,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "valentyna-donchevska",
+    "tag": "Валентина Дончевська",
+    "aliases": [
+      "Валентина Чурікова"
+    ],
+    "name": {
+      "uk": "Валентина Дончевська",
+      "en": "Valentyna Donchevska"
+    },
+    "role": {
+      "uk": "журналістка, редакторка сайту «Точка Сходу»",
+      "en": "journalist, editor of the Tochka Skhodu website"
+    },
+    "summary": {
+      "uk": "Журналістка з Маріуполя, редакторка онлайн-медіа «Точка Сходу».",
+      "en": "A journalist from Mariupol and editor of the online outlet Tochka Skhodu."
+    }
+  },
+  {
     "slug": "valentyna-samar",
     "tag": "Валентина Самар",
     "aliases": [],
