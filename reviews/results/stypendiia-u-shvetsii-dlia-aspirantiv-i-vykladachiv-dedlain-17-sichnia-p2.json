@@ -1,0 +1,147 @@
+{
+  "slug": "stypendiia-u-shvetsii-dlia-aspirantiv-i-vykladachiv-dedlain-17-sichnia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T17:50:51.217Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2, фінальний текст і переклади. Хибних фактів не знайдено. Обов'язкові правки: в англійському й кримськотатарському заголовках немає України; файлу обкладинки немає в робочій копії репозиторію, тож фото не перевірено візуально. Дрібні: уточнити, що ШІ-правило стосується заявок, і хто розмістив умови на ГУРТі. Не звірено в цьому проході: PDF з вимогами розділу 23, сторінку подання Hailey і живе досьє Максима Дворового (запит на дозвіл лишився без відповіді). WebFetch віддає перекази й короткі цитати, не повний текст сторінок, тож дослівна звірка й перевірка на плагіат обмежені.",
+    "factCheck": [
+      {
+        "claim": "Заявки до 17 січня 2027 року, 18:00 за Києвом",
+        "status": "confirmed",
+        "evidence": "Однаково на сайті RWI і на ГУРТі: 17 January 2027, 18:00 Kyiv time.",
+        "sourceUrl": "https://rwi.lu.se/research-academy-on-human-rights-and-eu-law-for-young-professionals/",
+        "fix": ""
+      },
+      {
+        "claim": "Програма з березня до червня; 60–90 днів у Лунді або дистанційно з онлайн-наставником",
+        "status": "confirmed",
+        "evidence": "RWI: старт 1 березня, дослідження березень–травень, круглий стіл у червні 2027 року; 60–90 днів у Лунді або дистанційно. Онлайн-наставництво названо на ГУРТі.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": ""
+      },
+      {
+        "claim": "Лунд: стипендія, житло, медичне страхування, гроші на дорогу; для дистанційної участі виплат не вказано",
+        "status": "confirmed",
+        "evidence": "ГУРТ: ці чотири пункти лише для резиденції в Лунді. На сторінці програми на сайті RWI виплат не згадано.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": ""
+      },
+      {
+        "claim": "Доступ до бібліотеки Лундського університету й наставництво отримають усі",
+        "status": "confirmed",
+        "evidence": "ГУРТ: дистанційні учасники мають той самий доступ до бібліотеки, афіліацію й наставництво. Сторінка RWI каже «access to Lund University library and electronic resources and RWI affiliation for Academy Fellows», окремо про дистанційних не уточнює.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": ""
+      },
+      {
+        "claim": "Хто може податися; суто теоретичні роботи не розглядають",
+        "status": "confirmed",
+        "evidence": "RWI: «Enrolled as a PhD student (including as a second doctoral degree seeker)» або штатний викладач на початку кар'єри в українському університеті; поза межами «Purely theoretical or doctrinal projects with neither a policy nor an educational application».",
+        "sourceUrl": "https://rwi.lu.se/research-academy-on-human-rights-and-eu-law-for-young-professionals/",
+        "fix": ""
+      },
+      {
+        "claim": "Перевага темам про основоположні права з розділу 23",
+        "status": "confirmed",
+        "evidence": "«Preference will be given to topics within the fundamental rights part of Chapter 23.»",
+        "sourceUrl": "https://rwi.lu.se/research-academy-on-human-rights-and-eu-law-for-young-professionals/",
+        "fix": ""
+      },
+      {
+        "claim": "Серед вимог ЄС за розділом 23 — незалежність суспільного мовника й медіарегулятора, захист журналістів",
+        "status": "unverifiable",
+        "evidence": "PDF не відкрився: запит на дозвіл лишився без відповіді. Прохід 1 підтверджував це пунктами IBM 23.13, 23.13.1 і 23.13.2; у цьому проході не перевірено.",
+        "sourceUrl": "https://www.eurointegration.com.ua/files/5/2/5256f03-23-benchmarks-eng.pdf",
+        "fix": "Відповідальному відкрити PDF і звірити пункт 23.13 перед виходом. Підстав міняти текст немає."
+      },
+      {
+        "claim": "У жовтні почалася перша програма для України; шестеро учасників; тема Максима Дворового",
+        "status": "confirmed",
+        "evidence": "«In October 2026… launched its first Ukraine Research Fellowship Programme»; «six fellows»; «ways to secure Ukrainian users' rights on online platforms».",
+        "sourceUrl": "https://rwi.lu.se/news/ukraine-research-fellowship-kicks-off/",
+        "fix": ""
+      },
+      {
+        "claim": "Максим Дворовий — старший юрист Лабораторії цифрової безпеки",
+        "status": "unverifiable",
+        "evidence": "Сторінка RWI посади не називає. Живе досьє не відкрилося (дозвіл без відповіді). Формулювання збігається із записом у src/data/people-index.js, але це наша внутрішня база, не незалежне джерело.",
+        "sourceUrl": "https://people.promedia.report/maksym-dvorovyi",
+        "fix": "Перевірити, що сторінка досьє відкривається. Текст можна лишити."
+      },
+      {
+        "claim": "Резюме, опис на 2–3 сторінки, мотиваційний лист, англійська C1; пояснення, якщо підтвердження немає",
+        "status": "confirmed",
+        "evidence": "ГУРТ: чотири документи; без сертифіката — «explain how they acquired their English proficiency in the motivation letter». Формат участі теж зазначають у листі.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": ""
+      },
+      {
+        "claim": "Усі документи — англійською",
+        "status": "confirmed",
+        "evidence": "«please provide the following individual documents in English»",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкти, повністю або частково написані ШІ, відхилятимуть",
+        "status": "confirmed",
+        "evidence": "Зміст правильний. У джерелі йдеться саме про заявки: «RWI is not interested in AI-generated proposals»; повністю або частково згенеровані proposals відхиляють. Слово «проєкти» ширше.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": "Заявки, повністю або частково згенеровані ШІ, відхилятимуть. EN: Proposals generated wholly or partly by AI will be rejected."
+      },
+      {
+        "claim": "Електронною поштою не реєструють; онлайн-співбесіда",
+        "status": "confirmed",
+        "evidence": "«applications sent by email will not be registered»; відбір з онлайн-співбесідами на початку лютого 2027 року.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання для подання заявки",
+        "status": "confirmed",
+        "evidence": "Адреса в тексті збігається з посиланням на сторінці RWI. Саму форму відкрити не вдалося (дозвіл без відповіді).",
+        "sourceUrl": "https://rwi.lu.se/research-academy-on-human-rights-and-eu-law-for-young-professionals/",
+        "fix": ""
+      },
+      {
+        "claim": "Інститут опублікував умови на порталі ГУРТ",
+        "status": "unverifiable",
+        "evidence": "За сторінкою, анонс розмістив «Ресурсний центр ГУРТ» (авторка чи автор запису — Анна Педаш, 16.12.2026). Що публікував сам RWI, не видно.",
+        "sourceUrl": "https://gurt.org.ua/news/trainings/113141/bull/",
+        "fix": "Умови опубліковано [на сайті інституту](…) і [на порталі ГУРТ](…). Так само в EN і CRH."
+      },
+      {
+        "claim": "Заснований 1984 року при Лундському університеті; Рауль Валленберг урятував десятки тисяч євреїв та інших людей",
+        "status": "confirmed",
+        "evidence": "«established at Lund University in Sweden in 1984»; «saved tens of thousands of Jews and other people at risk in Hungary at the end of World War II».",
+        "sourceUrl": "https://rwi.lu.se/about/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях (16.12.2026)",
+        "fragment": "titleEn, titleCrh: немає України; зауваження було й у проході 1",
+        "fix": "EN: «Fellowship in Sweden for PhD students and early-career lecturers at Ukrainian universities: deadline 17 January». CRH: «Ukrayina universitetleriniñ aspirantları ve yaş ocaları içün Şvetsiyada stipendiya: soñki müddet 17 yanvar»."
+      },
+      {
+        "rule": "Візуальна перевірка обкладинки",
+        "fragment": "/img/news/2026-12-24-rwi-ukraine-fellowship.jpg",
+        "fix": "Фото не перевірено візуально: файлу немає в public/img/news робочої копії. Можливо, він лише в гілці preview (git не використовувався). Перед випуском додати саме погоджений файл і перевірити, що він завантажується. Погодження від 24.12.2026 записано в approvedBy.coverApproval."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Стипендія у Швеції для аспірантів і молодих викладачів: дедлайн 17 січня",
+      "Стипендія у Швеції для аспірантів і викладачів на початку кар'єри: дедлайн 17 січня"
+    ],
+    "illustration": []
+  }
+}
