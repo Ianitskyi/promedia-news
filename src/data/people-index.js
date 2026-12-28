@@ -6021,6 +6021,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ihor-solovei",
+    "tag": "Ігор Соловей",
+    "aliases": [],
+    "name": {
+      "uk": "Ігор Соловей",
+      "en": "Ihor Solovei"
+    },
+    "role": {
+      "uk": "керівник Центру стратегічних комунікацій та інформаційної безпеки",
+      "en": "head of Ukraine's Centre for Strategic Communications and Information Security"
+    },
+    "summary": {
+      "uk": "Український журналіст і міжнародний аналітик, із вересня 2021 року керує Центром стратегічних комунікацій та інформаційної безпеки.",
+      "en": "Ukrainian journalist and international affairs analyst who has headed the Centre for Strategic Communications and Information Security since September 2021."
+    }
+  },
+  {
     "slug": "ihor-shavro",
     "tag": "Ігор Шавро",
     "aliases": [],
