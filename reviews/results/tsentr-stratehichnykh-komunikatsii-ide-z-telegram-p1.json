@@ -1,0 +1,135 @@
+{
+  "slug": "tsentr-stratehichnykh-komunikatsii-ide-z-telegram",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T16:00:13.987Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Хибних фактів не знайдено, цитата дослівна, посади й дати збігаються з джерелами. Сам текст потребує лише дрібних правок. Вердикт major_fixes — через правило про ілюстрації: у матеріалах рецензента немає підтвердженого погодження обкладинки. Не перевірено: число підписників каналу та подія на фото.",
+    "factCheck": [
+      {
+        "claim": "Центр 28 грудня оголосив, що припиняє вести канали в Telegram; причини; втрата частини аудиторії",
+        "status": "confirmed",
+        "evidence": "Знімок допису Ігоря Соловея; дату підтверджують «Детектор медіа» й Укрінформ.",
+        "sourceUrl": "https://www.facebook.com/share/1EKVG46GUv/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «Однак вважаємо, що маємо не лише попереджати суспільство…»",
+        "status": "confirmed",
+        "evidence": "Збігається зі знімком допису дослівно.",
+        "sourceUrl": "https://www.facebook.com/share/1EKVG46GUv/",
+        "fix": ""
+      },
+      {
+        "claim": "82% розкритих терактів учинили завербовані через Telegram; дані оприлюднив у червні заступник голови Нацполіції Андрій Нєбитов",
+        "status": "confirmed",
+        "evidence": "Інтерв'ю РБК-Україна, 08.06.2026; те саме на spravdi.org і в дописі центру.",
+        "sourceUrl": "https://www.rbc.ua/rus/news/82-rozkritih-teraktiv-ukrayini-skoeno-cherez-1780670061.html",
+        "fix": ""
+      },
+      {
+        "claim": "Повне блокування дасть лише тимчасовий ефект, дієвіше встановлювати, хто за анонімними акаунтами",
+        "status": "confirmed",
+        "evidence": "РБК-Україна: «може дати лише тимчасовий ефект»; ефективнішою названо деанонімізацію користувачів.",
+        "sourceUrl": "https://www.rbc.ua/rus/news/82-rozkritih-teraktiv-ukrayini-skoeno-cherez-1780670061.html",
+        "fix": ""
+      },
+      {
+        "claim": "Мінсоцполітики закрило канал того ж дня",
+        "status": "confirmed",
+        "evidence": "«Детектор медіа», 28.12.2026.",
+        "sourceUrl": "https://detector.media/infospace/article/255005/2026-12-28-minsotspolityky-prypynylo-robotu-svogo-telegram-kanalu/",
+        "fix": ""
+      },
+      {
+        "claim": "ZMINA і «5 канал» вирішили так раніше",
+        "status": "confirmed",
+        "evidence": "ZMINA — 21 грудня; «5 канал» — 27 грудня.",
+        "sourceUrl": "https://zmina.ua/event/zmina-prypynyaye-vesty-telegram-kanal/",
+        "fix": ""
+      },
+      {
+        "claim": "Любов Цибульська 2021 року стала першою керівницею центру",
+        "status": "confirmed",
+        "evidence": "Центр створено в березні 2021 року, очолила його Любов Цибульська.",
+        "sourceUrl": "https://zaxid.net/zhurnalistka_lyubov_tsibulska_ocholila_tsentr_informatsiynoyi_bezpeki_pri_minkulti_n1516028/amp",
+        "fix": ""
+      },
+      {
+        "claim": "Поліція про такий зв'язок поки не повідомляла",
+        "status": "confirmed",
+        "evidence": "Так пише Радіо Свобода, але стаття від 22 грудня. Новіших повідомлень поліції пошук не показав.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/divchynka-tereza-zahybel-telehram/33925750.html",
+        "fix": "Додати дату: «Станом на 22 грудня поліція про такий зв'язок не повідомляла»."
+      },
+      {
+        "claim": "На канал SPRAVDI підписані майже 44 тисячі людей",
+        "status": "unverifiable",
+        "evidence": "Сторінку t.me/spravdi рецензентові відкрити не вдалося.",
+        "sourceUrl": "https://t.me/spravdi",
+        "fix": "Звірити лічильник перед випуском."
+      },
+      {
+        "claim": "Підпис: обговорення посібника про іноземне інформаційне втручання, жовтень 2026 року",
+        "status": "unverifiable",
+        "evidence": "На слайді видно теми про FIMI, логотип Українського кризового медіацентру; авторка Anastasiia Sirotkina є в EXIF. Сторінки події не знайдено, місяць видно лише з адреси файлу, слова «посібник» у кадрі немає.",
+        "sourceUrl": "https://spravdi.org/wp-content/uploads/2026/10/igor-solovej-20.10.jpg",
+        "fix": "Звірити зі сторінкою події або скоротити: «Ігор Соловей в Українському кризовому медіацентрі. Фото: Anastasiia Sirotkina / SPRAVDI»."
+      },
+      {
+        "claim": "Досьє: заступник головного редактора «Обозревателя»; «Укрінформ», «Інтерфакс-Україна», LB.ua; призначення у вересні 2021 року",
+        "status": "confirmed",
+        "evidence": "Новинарня, 07.09.2021; Фокус, 06.09.2021.",
+        "sourceUrl": "https://novynarnia.com/2021/09/07/centr-informbezpeky-solovey/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: вісім років у Москві від «Укрінформу»; East StratCom Task Force, 2015–2016",
+        "status": "confirmed",
+        "evidence": "Біографія на сайті форуму.",
+        "sourceUrl": "https://cyberforumkyiv.org/2024/ihor-solovei/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "На канал SPRAVDI, як називається портал центру, підписані майже 44 тисячі людей.",
+        "problem": "Вставка збиває речення: незрозуміло, чи йдеться про канал, чи про портал.",
+        "fix": "«На телеграм-канал SPRAVDI (так називається і сайт центру) підписані майже 44 тисячі людей»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "/img/news/ihor-solovei-spravdi.jpg",
+        "fix": "Кінцевий файл переглянуто: кадр відповідає alt. Підтвердження погодження саме цього фото рецензент не має; потрібне явне погодження редактора до випуску."
+      },
+      {
+        "rule": "Контекст: звідки взялася установа",
+        "fragment": "Державна установа, яка протидіє російській дезінформації",
+        "fix": "«Українська державна установа, яку 2021 року створили при Міністерстві культури та інформаційної політики для протидії російській дезінформації, пояснює це безпекою, передусім дітей». Джерело: https://zaxid.net/zhurnalistka_lyubov_tsibulska_ocholila_tsentr_informatsiynoyi_bezpeki_pri_minkulti_n1516028/amp"
+      },
+      {
+        "rule": "Географічний контекст заголовка в перекладах",
+        "fragment": "Центр стратегічних комунікацій іде з Telegram",
+        "fix": "У перекладах назвати країну, наприклад: «Ukraine's Centre for Strategic Communications quits Telegram»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати наприкінці Національну дитячу гарячу лінію 116 111, як у новині ProMedia від 21 грудня.",
+        "why": "Текст згадує самогубство дитини. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Центр стратегічних комунікацій іде з Telegram",
+      "Центр стратегічних комунікацій України закриває канали в Telegram"
+    ],
+    "illustration": []
+  }
+}
