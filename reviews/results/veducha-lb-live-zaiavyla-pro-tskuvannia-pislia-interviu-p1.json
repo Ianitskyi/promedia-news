@@ -1,0 +1,151 @@
+{
+  "slug": "veducha-lb-live-zaiavyla-pro-tskuvannia-pislia-interviu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T12:43:12.384Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти загалом підтверджені, цитата дослівна. Перед публікацією варто додати атрибуцію в ліді, про фрагмент і про телеграм-канали та точніше передати слова про суд. Допис у Facebook звірено за скриншотом, сторінку «Жінок у медіа» — за PDF; відео інтерв'ю та самі дописи каналів не перевірено.",
+    "factCheck": [
+      {
+        "claim": "28 грудня Анжеліка Сизоненко заявила про цькування",
+        "status": "confirmed",
+        "evidence": "PDF: 28 грудня 2026 року повідомила у Facebook про кампанію цькування; скриншот містить заяву про неправдиву інформацію.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Цькування почалося після інтерв'ю про мобілізацію",
+        "status": "doubtful",
+        "evidence": "PDF подає це «за її словами», у тексті це факт від редакції. Інтерв'ю ширше: перемога, удари по Росії, дрони, мобілізація.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": "Ведуча ютуб-каналу LB Live 28 грудня заявила про цькування в мережі. За її словами, воно почалося після інтерв'ю з командиром полку безпілотних систем «Рейд», у якому йшлося і про мобілізацію."
+      },
+      {
+        "claim": "Євген Карась — командир полку безпілотних систем «Рейд», розмова вийшла на початку грудня",
+        "status": "confirmed",
+        "evidence": "LB.ua: 3 грудня 2026 року; 413 полк СБС «Рейд»; ведуча та редакторка YouTube «LB live» — Анжеліка Сизоненко.",
+        "sourceUrl": "https://lb.ua/society/2026/12/03/785105_ievgen_karas_istoriyi_lishitsya.html",
+        "fix": ""
+      },
+      {
+        "claim": "Ведуча питає про вибір між службою та в'язницею",
+        "status": "doubtful",
+        "evidence": "Так цитує фрагмент PDF. У текстовій версії LB.ua: «або служба, або справді серйозні наслідки»; слова «в'язниця» там немає. Відео не перевірено.",
+        "sourceUrl": "https://lb.ua/society/2026/12/03/785105_ievgen_karas_istoriyi_lishitsya.html",
+        "fix": "За даними «Жінок у медіа», у мережі розійшовся фрагмент, де ведуча питає, чи не час поставити ухилянтів перед вибором між службою та в'язницею."
+      },
+      {
+        "claim": "Запитання вирвали з контексту й подали як її позицію",
+        "status": "confirmed",
+        "evidence": "PDF, з атрибуцією Сизоненко.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «Моє завдання як журналістки…»",
+        "status": "confirmed",
+        "evidence": "Збігається з PDF дослівно; це коментар «Жінкам у медіа».",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Анонімні акаунти, російські та проросійські канали взялися за приватне життя",
+        "status": "confirmed",
+        "evidence": "Є в PDF і частково в дописі, але в тексті без джерела.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": "Згодом, за даними «Жінок у медіа», анонімні акаунти й низка російських і проросійських телеграм-каналів узялися за її приватне життя."
+      },
+      {
+        "claim": "Чоловіком назвали весільного фотографа, знайденого за позначкою, і вигадали біографію",
+        "status": "confirmed",
+        "evidence": "PDF і скриншот допису.",
+        "sourceUrl": "https://www.facebook.com/share/p/1JLMpwbuVU/",
+        "fix": ""
+      },
+      {
+        "claim": "«Жінки в медіа» виявили дописи в каналах «Мир Олешко: Партія Миру» та «Очима патріота»",
+        "status": "doubtful",
+        "evidence": "PDF називає ці майданчики, але не каже, що організація їх виявила. Поруч із «російськими та проросійськими» назви читаються як така характеристика.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": "Серед майданчиків, де з'явилася ця вигадка, організація називає телеграм-канал «Мир Олешко: Партія Миру» та ютуб-канал «Очима патріота»."
+      },
+      {
+        "claim": "Чоловік — військовослужбовець, подробиць не розкриває з міркувань безпеки",
+        "status": "confirmed",
+        "evidence": "PDF.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Вимагає видалити й спростувати",
+        "status": "confirmed",
+        "evidence": "PDF і скриншот допису.",
+        "sourceUrl": "https://www.facebook.com/share/p/1JLMpwbuVU/",
+        "fix": ""
+      },
+      {
+        "claim": "До суду не звертається, але не виключає цього",
+        "status": "doubtful",
+        "evidence": "У PDF сильніше: «якщо публікації продовжаться, то доведеться».",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": "До суду поки не звертається, але каже, що доведеться, якщо публікації триватимуть."
+      },
+      {
+        "claim": "Ознаки гендерно зумовленого насильства",
+        "status": "confirmed",
+        "evidence": "PDF говорить про ознаки й потенційні маркери. Атрибуція після двокрапки губиться.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": "«Жінки в медіа» вбачають тут ознаки гендерно зумовленого насильства: мішенню, на думку організації, стали родина й чоловік журналістки, а не її робота."
+      },
+      {
+        "claim": "Організація веде карту онлайн-атак",
+        "status": "confirmed",
+        "evidence": "PDF: фіксує випадки на Карті онлайн-атак.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Працює в LB.ua з 2024 року",
+        "status": "confirmed",
+        "evidence": "LB.ua повідомив про її приєднання 26 листопада 2024 року.",
+        "sourceUrl": "https://lb.ua/society/2024/11/26/647133_lbua_perezapuskaie_youtubekanal_lb.html",
+        "fix": ""
+      },
+      {
+        "claim": "Шість років на «Еспресо»",
+        "status": "confirmed",
+        "evidence": "«Детектор медіа»: з 2017 року до 9 вересня 2023 року, ведуча новин і парламентська кореспондентка.",
+        "sourceUrl": "https://detector.media/infospace/article/216661/2023-09-10-televeducha-anzhelika-syzonenko-pishla-z-kanalu-espreso/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "журналістку атакують через родину й особу чоловіка, а не критикують її роботу",
+        "likelySource": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "kind": "close_paraphrase",
+        "fix": "«Жінки в медіа» вбачають тут ознаки гендерно зумовленого насильства: мішенню, на думку організації, стали родина й чоловік журналістки, а не її робота."
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Право на відповідь",
+        "fragment": "«Мир Олешко: Партія Миру», «Очима патріота»",
+        "fix": "Рішення за редактором: звернутися до каналів по коментар або вказати, що їхньої відповіді немає. Не писати, що зверталися, якщо цього не було."
+      },
+      {
+        "rule": "Картки медіа під новиною",
+        "fragment": "\"relatedMediaIds\": []",
+        "fix": "\"relatedMediaIds\": [\"atlas-0224c9150923ed\"] (LB.ua в Атласі медіа)"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
