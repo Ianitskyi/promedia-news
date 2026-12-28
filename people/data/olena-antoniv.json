@@ -1,0 +1,43 @@
+{
+  "slug": "olena-antoniv",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Олена Антонів",
+    "en": "Olena Antoniv"
+  },
+  "sort": {
+    "uk": "Антонів Олена",
+    "en": "Antoniv Olena"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "лікарка, правозахисниця",
+    "en": "doctor, human rights activist"
+  },
+  "summary": {
+    "uk": "Львівська лікарка, яка організувала вертеп дисидентів 1972 року.",
+    "en": "Lviv doctor who organized the dissidents' caroling of 1972."
+  },
+  "bio": {
+    "uk": "Олена Антонів (1937–1986) — українська лікарка й правозахисниця зі Львова. Допомагала політв'язням і їхнім родинам. У її будинку на вулиці Спокійній готували вертеп, із яким дисиденти колядували в новорічну ніч 1972 року.",
+    "en": "Olena Antoniv (1937–1986) was a Ukrainian doctor and human rights activist from Lviv. She helped political prisoners and their families. The dissidents' New Year caroling of 1972 was prepared at her house on Spokiina Street."
+  },
+  "facts": [],
+  "sources": [
+    {
+      "title": "Історична правда: Арештована коляда",
+      "url": "https://www.istpravda.com.ua/articles/2011/01/12/13866/"
+    },
+    {
+      "title": "Радіо Свобода: Сокиринський вертеп",
+      "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.istpravda.com.ua/articles/2011/01/12/13866/",
+    "quote": "лікар Олена Антонів"
+  },
+  "updated": "2026-12-28"
+}

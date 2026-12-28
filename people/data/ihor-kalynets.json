@@ -1,0 +1,52 @@
+{
+  "slug": "ihor-kalynets",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "writer",
+  "name": {
+    "uk": "Ігор Калинець",
+    "en": "Ihor Kalynets"
+  },
+  "sort": {
+    "uk": "Калинець Ігор",
+    "en": "Kalynets Ihor"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "поет, дисидент",
+    "en": "poet, dissident"
+  },
+  "summary": {
+    "uk": "Український поет, автор самвидаву й політв'язень.",
+    "en": "Ukrainian poet, samvydav author and political prisoner."
+  },
+  "bio": {
+    "uk": "Ігор Калинець (1939–2025) — український поет, учасник дисидентського руху. Його твори друкував самвидавний журнал «Український вісник». Учасник львівського вертепу 1972 року.\n\nТого ж року його заарештували й засудили до шести років ув'язнення і трьох років заслання.",
+    "en": "Ihor Kalynets (1939–2025) was a Ukrainian poet and a member of the dissident movement. The samvydav journal Ukrainian Herald published his work. He took part in the 1972 caroling in Lviv.\n\nThe same year he was arrested and sentenced to six years in prison and three years of exile."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "uk:Калинець Ігор Миронович"
+    ],
+    "check": [
+      "Kalynets",
+      "Калинець"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Історична правда: Арештована коляда",
+      "url": "https://www.istpravda.com.ua/articles/2011/01/12/13866/"
+    },
+    {
+      "title": "Радіо Свобода: Сокиринський вертеп",
+      "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html",
+    "quote": "Ігор Калинець"
+  },
+  "updated": "2026-12-28"
+}

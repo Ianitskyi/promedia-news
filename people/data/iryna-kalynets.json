@@ -1,0 +1,52 @@
+{
+  "slug": "iryna-kalynets",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "writer",
+  "name": {
+    "uk": "Ірина Калинець",
+    "en": "Iryna Kalynets"
+  },
+  "sort": {
+    "uk": "Калинець Ірина",
+    "en": "Kalynets Iryna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "письменниця, дисидентка",
+    "en": "writer, dissident"
+  },
+  "summary": {
+    "uk": "Українська письменниця й політв'язниця, учасниця дисидентського руху.",
+    "en": "Ukrainian writer, political prisoner and member of the dissident movement."
+  },
+  "bio": {
+    "uk": "Ірина Калинець (1940–2012) — українська письменниця й філологиня, учасниця дисидентського руху. Її твори друкував самвидавний журнал «Український вісник». 1972 року колядувала з вертепом дисидентів у Львові й у січні того ж року була заарештована.",
+    "en": "Iryna Kalynets (1940–2012) was a Ukrainian writer, philologist and member of the dissident movement. The samvydav journal Ukrainian Herald published her work. In 1972 she went caroling with the dissidents in Lviv and was arrested that January."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "uk:Калинець Ірина Онуфріївна"
+    ],
+    "check": [
+      "Kalynets",
+      "Калинець"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Історична правда: Арештована коляда",
+      "url": "https://www.istpravda.com.ua/articles/2011/01/12/13866/"
+    },
+    {
+      "title": "Радіо Свобода: Сокиринський вертеп",
+      "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html",
+    "quote": "Ірина Калинець"
+  },
+  "updated": "2026-12-28"
+}

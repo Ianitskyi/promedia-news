@@ -2284,6 +2284,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vasyl-stus",
+    "tag": "Василь Стус",
+    "aliases": [],
+    "name": {
+      "uk": "Василь Стус",
+      "en": "Vasyl Stus"
+    },
+    "role": {
+      "uk": "поет, перекладач, дисидент",
+      "en": "poet, translator, dissident"
+    },
+    "summary": {
+      "uk": "Український поет і дисидент, політв'язень СРСР.",
+      "en": "Ukrainian poet and dissident, Soviet political prisoner."
+    }
+  },
+  {
     "slug": "vakho-sanaia",
     "tag": "Вахо Санаїя",
     "aliases": [
@@ -2755,6 +2772,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює Спілку журналістів Росії, яка відкрила відділення на окупованих територіях України.",
       "en": "Heads the Russian Union of Journalists, which opened branches in occupied Ukraine."
+    }
+  },
+  {
+    "slug": "vladyslav-yesypenko",
+    "tag": "Владислав Єсипенко",
+    "aliases": [],
+    "name": {
+      "uk": "Владислав Єсипенко",
+      "en": "Vladyslav Yesypenko"
+    },
+    "role": {
+      "uk": "журналіст проєкту «Крим.Реалії» Радіо Свобода",
+      "en": "journalist with Radio Liberty's Crimea.Realities project"
+    },
+    "summary": {
+      "uk": "Журналіст, якого Росія понад чотири роки утримувала в ув'язненні в окупованому Криму.",
+      "en": "Journalist whom Russia held in prison in occupied Crimea for more than four years."
     }
   },
   {
@@ -5934,6 +5968,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ihor-kalynets",
+    "tag": "Ігор Калинець",
+    "aliases": [],
+    "name": {
+      "uk": "Ігор Калинець",
+      "en": "Ihor Kalynets"
+    },
+    "role": {
+      "uk": "поет, дисидент",
+      "en": "poet, dissident"
+    },
+    "summary": {
+      "uk": "Український поет, автор самвидаву й політв'язень.",
+      "en": "Ukrainian poet, samvydav author and political prisoner."
+    }
+  },
+  {
     "slug": "ihor-lachenkov",
     "tag": "Ігор Лаченков",
     "aliases": [
@@ -6150,6 +6201,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Громадянська журналістка з окупованого Криму, авторка проєкту «Кримська медицина без покриву»; ув'язнена Росією з 2022 року.",
       "en": "Civic journalist from occupied Crimea, author of the project Crimean Medicine Without a Cover; imprisoned by Russia since 2022."
+    }
+  },
+  {
+    "slug": "iryna-kalynets",
+    "tag": "Ірина Калинець",
+    "aliases": [],
+    "name": {
+      "uk": "Ірина Калинець",
+      "en": "Iryna Kalynets"
+    },
+    "role": {
+      "uk": "письменниця, дисидентка",
+      "en": "writer, dissident"
+    },
+    "summary": {
+      "uk": "Українська письменниця й політв'язниця, учасниця дисидентського руху.",
+      "en": "Ukrainian writer, political prisoner and member of the dissident movement."
     }
   },
   {
@@ -10314,6 +10382,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Військовослужбовець ЗСУ, який пише для Texty.org.ua про військову службу, бюрократію, облік особового складу й переведення в армії.",
       "en": "A serviceman in the Armed Forces of Ukraine who writes for the Ukrainian outlet Texty.org.ua about military service, bureaucracy, personnel records and transfers within the army."
+    }
+  },
+  {
+    "slug": "olena-antoniv",
+    "tag": "Олена Антонів",
+    "aliases": [],
+    "name": {
+      "uk": "Олена Антонів",
+      "en": "Olena Antoniv"
+    },
+    "role": {
+      "uk": "лікарка, правозахисниця",
+      "en": "doctor, human rights activist"
+    },
+    "summary": {
+      "uk": "Львівська лікарка, яка організувала вертеп дисидентів 1972 року.",
+      "en": "Lviv doctor who organized the dissidents' caroling of 1972."
     }
   },
   {

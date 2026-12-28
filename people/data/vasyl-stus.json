@@ -1,0 +1,52 @@
+{
+  "slug": "vasyl-stus",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "writer",
+  "name": {
+    "uk": "Василь Стус",
+    "en": "Vasyl Stus"
+  },
+  "sort": {
+    "uk": "Стус Василь",
+    "en": "Stus Vasyl"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "поет, перекладач, дисидент",
+    "en": "poet, translator, dissident"
+  },
+  "summary": {
+    "uk": "Український поет і дисидент, політв'язень СРСР.",
+    "en": "Ukrainian poet and dissident, Soviet political prisoner."
+  },
+  "bio": {
+    "uk": "Василь Стус (1938–1985) — український поет, перекладач і літературний критик. Друкувався в самвидавному журналі «Український вісник». У новорічну ніч 1972 року долучився до вертепу дисидентів у Львові, а вже 12 січня КДБ почав арешти, під які потрапив і він.\n\nПомер 1985 року в таборі в Пермському краї Росії. 2005 року посмертно отримав звання Героя України.",
+    "en": "Vasyl Stus (1938–1985) was a Ukrainian poet, translator and literary critic. His work appeared in the samvydav journal Ukrainian Herald. On New Year's night 1972 he joined the dissidents' caroling in Lviv; on January 12 the KGB began the arrests in which he too was detained.\n\nHe died in 1985 in a prison camp in Russia's Perm region. In 2005 he was posthumously named a Hero of Ukraine."
+  },
+  "facts": [],
+  "photo": {
+    "wiki": [
+      "uk:Стус Василь Семенович"
+    ],
+    "check": [
+      "Stus",
+      "Стус"
+    ]
+  },
+  "sources": [
+    {
+      "title": "Історична правда: Арештована коляда",
+      "url": "https://www.istpravda.com.ua/articles/2011/01/12/13866/"
+    },
+    {
+      "title": "Радіо Свобода: Сокиринський вертеп",
+      "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.radiosvoboda.org/a/vertep-areshty-rizdvo-kolyada/31652517.html",
+    "quote": "Василь Стус"
+  },
+  "updated": "2026-12-28"
+}

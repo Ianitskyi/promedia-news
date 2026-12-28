@@ -1,0 +1,43 @@
+{
+  "slug": "vladyslav-yesypenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Владислав Єсипенко",
+    "en": "Vladyslav Yesypenko"
+  },
+  "sort": {
+    "uk": "Єсипенко Владислав",
+    "en": "Yesypenko Vladyslav"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст проєкту «Крим.Реалії» Радіо Свобода",
+    "en": "journalist with Radio Liberty's Crimea.Realities project"
+  },
+  "summary": {
+    "uk": "Журналіст, якого Росія понад чотири роки утримувала в ув'язненні в окупованому Криму.",
+    "en": "Journalist whom Russia held in prison in occupied Crimea for more than four years."
+  },
+  "bio": {
+    "uk": "Владислав Єсипенко — позаштатний журналіст проєкту «Крим.Реалії» Радіо Свобода. 10 березня 2021 року його затримала ФСБ Росії в окупованому Криму. 2022 року підконтрольний Росії суд засудив його до п'яти років ув'язнення.\n\nЗа словами президента Радіо Свобода Стівена Капуса, у російському ув'язненні журналіста катували. На волю він вийшов у червні 2025 року.",
+    "en": "Vladyslav Yesypenko is a freelance journalist with Radio Liberty's Crimea.Realities project. On March 10, 2021, Russia's FSB detained him in occupied Crimea. In 2022, a Russian-controlled court sentenced him to five years in prison.\n\nAccording to RFE/RL president Stephen Capus, he was tortured in Russian custody. He was released in June 2025."
+  },
+  "facts": [],
+  "sources": [
+    {
+      "title": "Українська правда: Єсипенко вийшов на волю",
+      "url": "https://www.pravda.com.ua/news/2025/06/22/7518252/"
+    },
+    {
+      "title": "Радіо Свобода: Єсипенко вийшов на волю",
+      "url": "https://www.radiosvoboda.org/a/news-frylanser-radio-svoboda-yesypenko-vyishov-na-voliu/33451494.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.pravda.com.ua/news/2025/06/22/7518252/",
+    "quote": "Владислав Єсипенко"
+  },
+  "updated": "2026-12-28"
+}
