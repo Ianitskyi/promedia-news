@@ -1,0 +1,128 @@
+{
+  "slug": "zahynuv-cholovik-redaktorky-tochky-skhodu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T18:17:12.386Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено всі фактичні речення, опис, підписи й обидві цитати. Імена, вік, район, дата, хронологія та слова цитат збігаються з джерелами. Обов'язкові правки — в абзаці про допомогу і прощання: обіцянка повідомити про прощання хибно приписана «Точці Сходу», а заклик до збору сильніший за джерело й не враховує слів самої Валентини Дончевської у Facebook «Поки що досить». Решта правок дрібні. Допис у Facebook без входу видно лише на початку, тому цитату з нього звірено за ІМІ та «Точкою Сходу».",
+    "factCheck": [
+      {
+        "claim": "Час і місце прощання обіцяють повідомити згодом (підмет — редакція «Точки Сходу»)",
+        "status": "wrong",
+        "evidence": "Немає в джерелі, якому приписано: на сторінці «Точки Сходу» про прощання не сказано. Це є в «Детекторі медіа».",
+        "sourceUrl": "https://detector.media/infospace/article/255008/2026-12-28-rosiyskyy-dron-vluchyv-u-budynok-redaktorky-tochky-skhodu-valentyny-donchevskoi-v-kyievi-ii-cholovik-zagynuv/",
+        "fix": "Про час і місце прощання повідомлять згодом, пише «Детектор медіа»."
+      },
+      {
+        "claim": "Редакція просить підтримати родину",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: «Якщо ви можете підтримати родину фінансово, будемо вдячні за будь-яку допомогу». Водночас допис Валентини Дончевської, на який посилається новина, починається подякою за допомогу з грошима і словами «Поки що досить».",
+        "sourceUrl": "https://www.facebook.com/valentina.churikova.5/posts/pfbid0271ctN1SDh8iBBMfgiXunjMZGGpb1mML4TxzyKt2SPdLcyGi6AAYs7SBguq7hH1tVl",
+        "fix": "Прибрати заклик. Якщо редактор вирішить лишити: «Реквізити для тих, хто хоче допомогти родині, є на сайті «Точки Сходу»»."
+      },
+      {
+        "claim": "Пані Валентина стояла біля вікна",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: у цитаті «Я БУЛА БІЛЯ ВІКНА».",
+        "sourceUrl": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+        "fix": "Пані Валентина була біля вікна"
+      },
+      {
+        "claim": "Цитата «Я не знаю як, але уламки перелетіли мене і вбили його»",
+        "status": "confirmed",
+        "evidence": "Дослівно в «Точці Сходу»; ІМІ вказує, що це допис у Facebook. Повного допису без входу не видно.",
+        "sourceUrl": "https://imi.org.ua/news/unaslidok-ataky-rf-na-kyyiv-zagynuv-cholovik-redaktorky-tochky-shodu",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «Ми мріяли про нове життя в нашій новій квартирі — разом. Але його вмить не стало»",
+        "status": "confirmed",
+        "evidence": "Дослівно, скорочення не змінює змісту.",
+        "sourceUrl": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+        "fix": ""
+      },
+      {
+        "claim": "Російський безпілотник влучив у житловий будинок",
+        "status": "confirmed",
+        "evidence": "«Точка Сходу»: удар по будинку; «Детектор медіа»: влучив у п'ятиповерхівку. Поліція пише обережніше: «поблизу будинку».",
+        "sourceUrl": "https://t.me/gunpKyiv/18658",
+        "fix": ""
+      },
+      {
+        "claim": "31-річний Віталій Дончевський, Дніпровський район, 27 грудня",
+        "status": "confirmed",
+        "evidence": "Збігається у «Точці Сходу» та ІМІ; вік і район є в поліції.",
+        "sourceUrl": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+        "fix": ""
+      },
+      {
+        "claim": "Пошкоджено дитячий садок і автомобілі",
+        "status": "confirmed",
+        "evidence": "Є в дописі поліції. Там же названо двох поранених: 70-річну жінку і 22-річного хлопця.",
+        "sourceUrl": "https://t.me/gunpKyiv/18658",
+        "fix": ""
+      },
+      {
+        "claim": "Затримали на фільтрації як поліцейського; дружина шукала його в Донецьку",
+        "status": "confirmed",
+        "evidence": "Є в матеріалі «Свої.City» 2022 року.",
+        "sourceUrl": "https://svoi.city/articles/228677/evakuaciya-pislya-blokadi-ta-polonu",
+        "fix": ""
+      },
+      {
+        "claim": "Понад місяць у колонії в Оленівці; служба в Покровську й Краматорську; переїзд до Києва",
+        "status": "confirmed",
+        "evidence": "Є в «Точці Сходу».",
+        "sourceUrl": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "зазнав тяжких травм: у лікарні йому ампутували частину ноги",
+        "likelySource": "«Точка Сходу»",
+        "kind": "verbatim",
+        "fix": "Брат пана Віталія був у сусідній кімнаті. Він тяжко поранений, медикам довелося ампутувати йому частину ноги."
+      },
+      {
+        "fragment": "Нещодавно він переїхав до Києва і влаштувався на цивільну роботу",
+        "likelySource": "«Точка Сходу»",
+        "kind": "close_paraphrase",
+        "fix": "До Києва пан Віталій перебрався нещодавно, тут він мав уже цивільну роботу."
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "тримали в колонії в Оленівці",
+        "fix": "тримали в колонії в окупованій Оленівці на Донеччині"
+      },
+      {
+        "rule": "Перша згадка ГО «ПроМедіа» (ProMedia)",
+        "fragment": "ProMedia висловлює співчуття",
+        "fix": "ГО «ПроМедіа» (ProMedia) висловлює співчуття"
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "У Києві від удару російського дрона загинув чоловік редакторки «Точки Сходу»",
+        "fix": "EN: Russian drone strike on Kyiv, Ukraine, kills husband of Tochka Skhodu editor"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажання додати до абзацу поліції: «Поранено також 70-річну жінку».",
+        "why": "Вона серед постраждалих від того самого удару. 22-річного пораненого не ототожнювати з братом: джерела цього не кажуть."
+      }
+    ],
+    "headlineOptions": [
+      "У Києві від удару російського дрона загинув чоловік редакторки «Точки Сходу»",
+      "Російський дрон убив у Києві чоловіка редакторки «Точки Сходу»"
+    ],
+    "illustration": []
+  }
+}
