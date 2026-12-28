@@ -20,11 +20,11 @@ test("Збій віку чи статі не ламає звіт, фільтр �
     seen.push(b);
     if (b.dimensions[0].name.startsWith("user")) throw new Error("ні");
     return b.dimensions[0].name === "city" ? [{ city: "Kyiv", country: "Ukraine", activeUsers: 3 }] : [];
-  }, { startDate: "today", endDate: "today" }, { dimensionFilter: "F" });
+  }, { startDate: "today", endDate: "today" }, { dimensionFilter: "F" }, { dimensionFilter: "HOST" });
   assert.equal(r.cities[0].city, "Kyiv");
   assert.equal(r.age.available, false);
   assert.equal(r.age.error, "ні");
-  assert.ok(seen.every((b) => b.dimensionFilter === "F"));
+  assert.ok(seen.every((b) => b.dimensionFilter === (b.dimensions[0].name.startsWith("user") ? "HOST" : "F")));
 });
 
 test("Число Threads: різні форми відповіді, відсутнє — null", () => {

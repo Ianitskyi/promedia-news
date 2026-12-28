@@ -29,12 +29,14 @@ export function demographic(rows, dim, key) {
 }
 
 // run(body) — запит runReport до GA4, повертає розібрані рядки; filter — той самий відсів ботів, що й у pulse_today
-export async function audienceReport(run, range, filter = {}) {
-  const q = (dims, metric = "activeUsers", limit = 15) => run({
+// demoFilter — фільтр для віку й статі: GA4 не приймає їх разом із джерелом сеансу (sessionSource), на якому
+// тримається відсів ботів. Ці дані є лише від читачів, які дали згоду, тож боти сюди майже не потрапляють.
+export async function audienceReport(run, range, filter = {}, demoFilter = {}) {
+  const q = (dims, metric = "activeUsers", limit = 15, by = filter) => run({
     dateRanges: [range], dimensions: dims.map((name) => ({ name })), metrics: [{ name: metric }],
-    orderBys: [{ metric: { metricName: metric }, desc: true }], limit, ...filter,
+    orderBys: [{ metric: { metricName: metric }, desc: true }], limit, ...by,
   });
-  const soft = (dim, key) => q([dim]).then((r) => demographic(r, dim, key))
+  const soft = (dim, key) => q([dim], "activeUsers", 15, demoFilter).then((r) => demographic(r, dim, key))
     .catch((e) => ({ available: false, rows: [], unknown_users: 0, error: e.message }));
   const [cities, devices, languages, returning, paths, age, gender] = await Promise.all([
     q(["city", "country"], "activeUsers", 20), q(["deviceCategory"]), q(["language"]), q(["newVsReturning"]),
