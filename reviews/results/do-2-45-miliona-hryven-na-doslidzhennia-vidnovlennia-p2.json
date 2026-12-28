@@ -1,0 +1,138 @@
+{
+  "slug": "do-2-45-miliona-hryven-na-doslidzhennia-vidnovlennia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T12:27:06.365Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обидві правки проходу 1 внесено правильно в усіх трьох версіях, хибних фактів не з'явилося. EN і CRH збігаються з українською за числами, датами, областями й посиланнями. Усі факти досьє підтверджено. Фактичних помилок немає; є три дрібні правки: назвати сам конкурс, уточнити в EN, що Kyiv — це область, і виділити жирним Джорджа Сороса.",
+    "factCheck": [
+      {
+        "claim": "Правка 1: «Медійна громадська організація з таким досвідом теж може взяти участь»",
+        "status": "confirmed",
+        "evidence": "Відповідає колу учасників: ОГС, громадські спілки, благодійні фонди. EN «A media NGO», CRH «mediya cemaat teşkilâtı» — той самий зміст.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Правка 2: документи подають лише через грантовий портал фонду",
+        "status": "confirmed",
+        "evidence": "Кнопка «Подати проєкт» веде на e-contests.irf.ua; там «Грантовий портал Міжнародного фонду „Відродження“», конкурс є в переліку. EN і CRH виправлено так само.",
+        "sourceUrl": "https://e-contests.irf.ua",
+        "fix": ""
+      },
+      {
+        "claim": "Дедлайн 15:00 25 січня 2027 року",
+        "status": "confirmed",
+        "evidence": "Шапка умов «25.01.2027 15:00», сторінка презентації «25 січня 2027 року». «25.01.2026» у тексті умов — описка фонду. «Kyiv time» в EN підтверджено: «за київським часом».",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Бюджет до 2,45 млн грн, оптимальний 2 млн",
+        "status": "confirmed",
+        "evidence": "«максимальний – 2 450 000 грн, оптимальний – 2 000 000 грн».",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "15 областей, 12 місяців від першої реєстрації, команда в Україні, переміщені організації",
+        "status": "confirmed",
+        "evidence": "Перелік областей однаковий у трьох мовних версіях і збігається з умовами; решта вимог теж.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "До семи місяців, завершення до 30 жовтня 2027 року, результати 31 березня, обов'язкові додатки",
+        "status": "confirmed",
+        "evidence": "«до 7 місяців», «до 30.10.2027 року», «31.03.2027»; методологія і план адвокації та інформаційного супроводу — обов'язкові.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Презентація 13 січня о 15:00, реєстрація до 12 січня включно",
+        "status": "confirmed",
+        "evidence": "«13 січня 2027 року з 15:00 до 16:00», «Кінцевий термін реєстрації … 12 січня 2027 року». Форма відкривається.",
+        "sourceUrl": "https://www.irf.ua/onlajn-prezentacziya-konkursu-analityka-j-advokacziya-rishen-u-pidgotovczi-do-vidnovlennya/",
+        "fix": ""
+      },
+      {
+        "claim": "Діна Нарежнева, менеджерка програми «Демократія і належне врядування», narezhneva@irf.ua",
+        "status": "confirmed",
+        "evidence": "Повне ім'я, посада й пошта — на сторінці команди. «Нережнева» на сторінці презентації — описка фонду.",
+        "sourceUrl": "https://www.irf.ua/team/",
+        "fix": ""
+      },
+      {
+        "claim": "«Імпульс» разом із Фондом Східна Європа за підтримки Норвегії та Швеції",
+        "status": "confirmed",
+        "evidence": "Збігається на сторінках конкурсу й презентації.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: заснований 8 квітня 1990 року Джорджем Соросом разом із «Просвітою», Українською Радою Миру та «Зеленим світом»",
+        "status": "confirmed",
+        "evidence": "Дослівно відповідає запису за 1990 рік.",
+        "sourceUrl": "https://www.irf.ua/our-history/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: 1993 — УНІАН; 2002 — «Громадське радіо» й Незалежна медіа-профспілка; 2008 — «Свідомо»; 2014 — фонд один із фундаторів Українського кризового медіацентру",
+        "status": "confirmed",
+        "evidence": "Усі п'ять віх є на сторінці історії під цими роками.",
+        "sourceUrl": "https://www.irf.ua/our-history/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: благодійна фундація, діє з 1990 року, частина мережі Open Society Foundations",
+        "status": "confirmed",
+        "evidence": "«одна з найбільших українських благодійних фундацій, що з 1990-го року…», «є частиною міжнародної мережі…».",
+        "sourceUrl": "https://www.irf.ua/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: виконавчий директор — Олександр Сушко",
+        "status": "confirmed",
+        "evidence": "«Олександр Сушко. Виконавчий директор Міжнародного фонду „Відродження“».",
+        "sourceUrl": "https://www.irf.ua/team/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: напрями програм",
+        "status": "confirmed",
+        "evidence": "Є програми «Демократія і належне врядування», «Права людини та правосуддя», «Громадянська стійкість», «Європа і світ».",
+        "sourceUrl": "https://www.irf.ua/programs/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Zaporizhzhia, Kyiv, Kirovohrad",
+        "problem": "В умовах — Київська область, а англомовний читач прочитає «Kyiv» як місто, яке є окремим регіоном. Українська версія цього двозначного місця не має.",
+        "fix": "Zaporizhzhia, Kyiv Oblast (the region around the capital), Kirovohrad"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людей при першій згадці виділяємо жирним (Діну Нарежневу виділено, Сороса — ні)",
+        "fragment": "заснував філантроп Джордж Сорос",
+        "fix": "UK: заснував філантроп **Джордж Сорос**; EN: founded by the philanthropist **George Soros**; CRH: filantrop **Corc Soros** tesis etti"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Назвати конкурс. UK: «Документи подають лише через [грантовий портал фонду](https://e-contests.irf.ua), конкурс там називається «Аналітика й адвокація рішень у підготовці до відновлення».» EN: «Documents are accepted only through the [foundation's grant portal](https://e-contests.irf.ua), where the call is listed in Ukrainian as «Аналітика й адвокація рішень у підготовці до відновлення».» CRH: «Vesiqalar tek [fondnıñ grant portalı](https://e-contests.irf.ua) vastasınen berile, anda konkurs ukraince «Аналітика й адвокація рішень у підготовці до відновлення» dep adlandırıla.»",
+        "why": "Назви конкурсу в тексті немає, а на порталі одночасно відкрито кілька конкурсів, і заявник не знатиме, який обрати."
+      }
+    ],
+    "headlineOptions": [
+      "До 2,45 мільйона гривень на дослідження про відновлення: дедлайн 25 січня"
+    ],
+    "illustration": []
+  }
+}
