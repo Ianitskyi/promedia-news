@@ -52,6 +52,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Міжнародний фонд «Відродження»": "International Renaissance Foundation",
   "Барбара Стенвік": "Barbara Stanwyck",
   "Кетрін Гепберн": "Katharine Hepburn",
   "Спенсер Трейсі": "Spencer Tracy",
@@ -516,6 +517,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Міжнародний фонд «Відродження»": "«Vidrodjennâ» halqara fondu",
   "Барбара Стенвік": "Barbara Stanwyck",
   "Кетрін Гепберн": "Katharine Hepburn",
   "Спенсер Трейсі": "Spencer Tracy",

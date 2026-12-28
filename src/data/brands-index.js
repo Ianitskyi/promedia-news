@@ -1491,6 +1491,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vidrodzhennia-foundation",
+    "tag": "Міжнародний фонд «Відродження»",
+    "aliases": [
+      "МФВ",
+      "IRF",
+      "Фонд «Відродження»"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Міжнародний фонд «Відродження»",
+      "en": "International Renaissance Foundation"
+    },
+    "type": {
+      "uk": "українська благодійна фундація",
+      "en": "Ukrainian charitable foundation"
+    },
+    "summary": {
+      "uk": "Українська благодійна фундація, яка з 1990 року дає гранти громадським організаціям і підтримувала створення медіа. Входить до мережі Open Society Foundations.",
+      "en": "Ukrainian charitable foundation that has funded civil society since 1990 and helped launch media outlets. Part of the Open Society Foundations network."
+    }
+  },
+  {
     "slug": "ifrum",
     "tag": "Міжнародний фонд відновлення українських медіа (IFRUM)",
     "aliases": [],
