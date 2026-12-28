@@ -16,6 +16,9 @@
  *   the #fragment is dropped (page_location and page_referrer);
  * - sends page_view itself, also for in-app navigation (history.pushState) —
  *   the stream's "page changes based on browser history" setting is off;
+ * - Google signals (aggregated age, gender and interests) stay off unless the reader
+ *   agrees to them separately in the notice (cookie pm_analytics_demo=granted);
+ *   turning analytics off withdraws that consent too;
  * - shows a one-time notice with an opt-out; the choice is stored in a cookie
  *   on .promedia.report and applies to all subdomains;
  * - exposes window.ProMediaAnalytics { optOut, optIn, isEnabled, track }.
@@ -29,6 +32,7 @@
   var DOMAIN = "promedia.report";
   var CHOICE_COOKIE = "pm_analytics";
   var NOTICE_COOKIE = "pm_analytics_notice";
+  var DEMO_COOKIE = "pm_analytics_demo";
   var DEBUG_KEY = "pm_ga_debug";
   var YEAR = 365 * 24 * 60 * 60;
 
@@ -59,7 +63,9 @@
     uk: {
       label: "Повідомлення про аналітику",
       body: "Ми використовуємо Google Analytics, щоб розуміти, які матеріали корисні читачам. Ви можете вимкнути аналітику на всіх сайтах ПроМедіа.",
-      ok: "Добре",
+      demo: "Якщо погодитеся, Google додасть узагальнені дані про вік, стать та інтереси тих, хто увійшов в акаунт Google і дозволив персоналізацію реклами. Рекламу за цими даними ми не показуємо.",
+      agree: "Погоджуюся",
+      ok: "Без віку й статі",
       off: "Вимкнути аналітику",
       more: "Детальніше",
       offDone: "Аналітику вимкнено на всіх сайтах ПроМедіа."
@@ -67,7 +73,9 @@
     en: {
       label: "Analytics notice",
       body: "We use Google Analytics to understand which materials are useful to readers. You can turn analytics off on all ProMedia sites.",
-      ok: "OK",
+      demo: "If you agree, Google will add aggregated data on the age, gender and interests of people who are signed in to Google and allow ads personalization. We do not use this data to show ads.",
+      agree: "I agree",
+      ok: "Without age and gender",
       off: "Turn off analytics",
       more: "Learn more",
       offDone: "Analytics is turned off on all ProMedia sites."
@@ -76,7 +84,9 @@
     crh: {
       label: "Analitika aqqında bildirim",
       body: "Biz oquyıcılarğa qaysı materiallar faydalı olğanını añlamaq içün Google Analytics qullanamız. Analitikanı bütün ProMedia saytlarında söndürip olasıñız.",
-      ok: "Yahşı",
+      demo: "Razı olsañız, Google hesabına kirgen ve reklama şahsiyleştirilmesine izin bergen adamlarnıñ yaşı, cınsı ve meraqları aqqında umumiy malümatnı qoşar. Bu malümat ile reklama köstermeymiz.",
+      agree: "Razım",
+      ok: "Yaş ve cınssız",
       off: "Analitikanı söndürmek",
       more: "Tafsilât",
       offDone: "Analitika bütün ProMedia saytlarında söndürildi."
@@ -84,7 +94,9 @@
     de: {
       label: "Hinweis zur Webanalyse",
       body: "Wir nutzen Google Analytics, um zu verstehen, welche Beiträge für Leserinnen und Leser nützlich sind. Sie können die Analyse auf allen ProMedia-Websites deaktivieren.",
-      ok: "OK",
+      demo: "Wenn Sie zustimmen, ergänzt Google zusammengefasste Daten zu Alter, Geschlecht und Interessen von Personen, die bei Google angemeldet sind und personalisierte Werbung erlauben. Wir nutzen diese Daten nicht für Werbung.",
+      agree: "Zustimmen",
+      ok: "Ohne Alter und Geschlecht",
       off: "Analyse deaktivieren",
       more: "Mehr erfahren",
       offDone: "Die Analyse ist auf allen ProMedia-Websites deaktiviert."
@@ -93,7 +105,9 @@
     pl: {
       label: "Informacja o analityce",
       body: "Korzystamy z Google Analytics, aby rozumieć, które materiały są przydatne dla czytelników. Możesz wyłączyć analitykę na wszystkich stronach ProMedia.",
-      ok: "OK",
+      demo: "Jeśli wyrazisz zgodę, Google doda zbiorcze dane o wieku, płci i zainteresowaniach osób zalogowanych na konto Google, które zezwoliły na personalizację reklam. Nie używamy tych danych do wyświetlania reklam.",
+      agree: "Zgadzam się",
+      ok: "Bez wieku i płci",
       off: "Wyłącz analitykę",
       more: "Więcej",
       offDone: "Analityka jest wyłączona na wszystkich stronach ProMedia."
@@ -101,7 +115,9 @@
     fr: {
       label: "Information sur l’analyse d’audience",
       body: "Nous utilisons Google Analytics pour comprendre quels contenus sont utiles aux lecteurs. Vous pouvez désactiver l’analyse sur tous les sites de ProMedia.",
-      ok: "OK",
+      demo: "Si vous acceptez, Google ajoutera des données agrégées sur l’âge, le genre et les centres d’intérêt des personnes connectées à Google qui autorisent la personnalisation des annonces. Nous n’utilisons pas ces données pour afficher de la publicité.",
+      agree: "J’accepte",
+      ok: "Sans âge ni genre",
       off: "Désactiver l’analyse",
       more: "En savoir plus",
       offDone: "L’analyse est désactivée sur tous les sites de ProMedia."
@@ -109,7 +125,9 @@
     ja: {
       label: "アクセス解析について",
       body: "読者にとって役立つ記事を把握するため、Google Analyticsを使用しています。ProMediaのすべてのサイトでアクセス解析をオフにできます。",
-      ok: "OK",
+      demo: "同意いただいた場合、Googleアカウントにログインし広告のカスタマイズを許可している方の年齢・性別・関心に関する集計データをGoogleが追加します。このデータを広告の表示には使用しません。",
+      agree: "同意する",
+      ok: "年齢・性別なし",
       off: "アクセス解析をオフにする",
       more: "詳しく",
       offDone: "ProMediaのすべてのサイトでアクセス解析をオフにしました。"
@@ -301,6 +319,11 @@
     return readCookie(doc.cookie, CHOICE_COOKIE);
   }
 
+  // Only an explicit "yes" to the demographics question counts; an earlier "granted" for analytics does not.
+  function demographicsAllowed() {
+    return isEnabled() && readCookie(doc.cookie, DEMO_COOKIE) === "granted";
+  }
+
   function removeGaCookies() {
     var suffix = MEASUREMENT_ID.replace(/^G-/, "");
     ["_ga", "_ga_" + suffix].forEach(function (name) {
@@ -357,7 +380,7 @@
     var config = {
       cookie_domain: "auto",
       send_page_view: false,
-      allow_google_signals: false,
+      allow_google_signals: demographicsAllowed(),
       allow_ad_personalization_signals: false
     };
     assign(config, params);
@@ -374,6 +397,7 @@
 
   function optOut() {
     setCookie(CHOICE_COOKIE, "denied", YEAR);
+    setCookie(DEMO_COOKIE, "denied", YEAR);
     setCookie(NOTICE_COOKIE, "1", YEAR);
     root["ga-disable-" + MEASUREMENT_ID] = true;
     removeGaCookies();
@@ -432,13 +456,16 @@
     var privacyLang = lang === "pl" || lang === "fr" || lang === "ja" ? "en" : lang;
     var privacy = "https://" + DOMAIN + (privacyLang === "uk" ? "" : "/" + privacyLang) + "/privacy-policy/";
     var p = doc.createElement("p");
-    p.textContent = t.body + " ";
+    p.textContent = t.body + " " + t.demo + " ";
     var more = doc.createElement("a");
     more.href = privacy;
     more.textContent = t.more;
     p.appendChild(more);
     var actions = doc.createElement("div");
     actions.className = "pm-an-actions";
+    var agree = doc.createElement("button");
+    agree.type = "button";
+    agree.textContent = t.agree;
     var ok = doc.createElement("button");
     ok.type = "button";
     ok.textContent = t.ok;
@@ -446,7 +473,15 @@
     off.type = "button";
     off.className = "pm-an-secondary";
     off.textContent = t.off;
+    // Both answers look the same on purpose: neither is pushed on the reader.
+    // The choice takes effect from the next page.
+    agree.onclick = function () {
+      setCookie(DEMO_COOKIE, "granted", YEAR);
+      setCookie(NOTICE_COOKIE, "1", YEAR);
+      box.remove();
+    };
     ok.onclick = function () {
+      setCookie(DEMO_COOKIE, "denied", YEAR);
       setCookie(NOTICE_COOKIE, "1", YEAR);
       box.remove();
     };
@@ -456,6 +491,7 @@
       actions.remove();
       root.setTimeout(function () { box.remove(); }, 2500);
     };
+    actions.appendChild(agree);
     actions.appendChild(ok);
     actions.appendChild(off);
     box.appendChild(p);
