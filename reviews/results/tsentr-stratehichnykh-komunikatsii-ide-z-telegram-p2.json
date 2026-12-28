@@ -1,0 +1,97 @@
+{
+  "slug": "tsentr-stratehichnykh-komunikatsii-ide-z-telegram",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T16:02:05.869Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Хибних фактів не знайдено, цитата дослівна. Лишилися три дрібні уточнення формулювань; жодне не блокує випуск. Погодження обкладинки, лічильник підписників і подію на фото взято із завдання, рецензент їх сам не перевіряв.",
+    "factCheck": [
+      {
+        "claim": "Центр припиняє вести канали в Telegram; причини; багаторічний моніторинг; втрата частини аудиторії",
+        "status": "confirmed",
+        "evidence": "Знімок допису Ігоря Соловея; дату 28 грудня підтверджує «Детектор медіа».",
+        "sourceUrl": "https://www.facebook.com/share/1EKVG46GUv/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «Однак вважаємо, що маємо не лише попереджати суспільство…»",
+        "status": "confirmed",
+        "evidence": "Дослівно збігається зі знімком допису.",
+        "sourceUrl": "https://www.facebook.com/share/1EKVG46GUv/",
+        "fix": ""
+      },
+      {
+        "claim": "82% розкритих терактів; Андрій Нєбитов, червень; блокування дасть тимчасовий ефект",
+        "status": "confirmed",
+        "evidence": "Інтерв'ю РБК-Україна, 08.06.2026 (переказ сторінки через WebFetch): вербували російські куратори; перевагу віддано деанонімізації користувачів.",
+        "sourceUrl": "https://www.rbc.ua/rus/news/82-rozkritih-teraktiv-ukrayini-skoeno-cherez-1780670061.html",
+        "fix": ""
+      },
+      {
+        "claim": "Міністерство соціальної політики, сім'ї та єдності того ж дня оголосило про закриття каналу",
+        "status": "doubtful",
+        "evidence": "«Детектор медіа»: міністерство «припиняє роботу свого телеграм-каналу». Про закриття (видалення) каналу не сказано.",
+        "sourceUrl": "https://detector.media/infospace/article/255005/2026-12-28-minsotspolityky-prypynylo-robotu-svogo-telegram-kanalu/",
+        "fix": "«Того ж дня про припинення роботи свого каналу оголосило Міністерство…»"
+      },
+      {
+        "claim": "ZMINA і «5 канал» вирішили так раніше",
+        "status": "confirmed",
+        "evidence": "ZMINA — 21 грудня, «5 канал» — 27 грудня.",
+        "sourceUrl": "https://detector.media/infospace/article/255005/2026-12-28-minsotspolityky-prypynylo-robotu-svogo-telegram-kanalu/",
+        "fix": ""
+      },
+      {
+        "claim": "Терезі було 13 років; думка матері; станом на 22 грудня поліція про зв'язок не повідомляла",
+        "status": "confirmed",
+        "evidence": "Радіо Свобода: зв'язок зі спільнотами поліція поки не встановила публічно; слова матері подано як її думку.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/divchynka-tereza-zahybel-telehram/33925750.html",
+        "fix": ""
+      },
+      {
+        "claim": "Центр створили 2021 року, Любов Цибульська — перша керівниця",
+        "status": "confirmed",
+        "evidence": "За першим проходом рецензії (zaxid.net); у цьому проході сторінку повторно не відкривали.",
+        "sourceUrl": "https://zaxid.net/zhurnalistka_lyubov_tsibulska_ocholila_tsentr_informatsiynoyi_bezpeki_pri_minkulti_n1516028/amp",
+        "fix": ""
+      },
+      {
+        "claim": "Новини центру виходитимуть на сайті та в інших соцмережах",
+        "status": "doubtful",
+        "evidence": "У дописі ширше: «на інших цифрових платформах» (з посиланням на spravdi.pulse.is) та на сайті.",
+        "sourceUrl": "https://www.facebook.com/share/1EKVG46GUv/",
+        "fix": "«Новини центру й далі виходитимуть на сайті та на інших цифрових платформах»."
+      },
+      {
+        "claim": "Майже 44 тисячі підписників",
+        "status": "confirmed",
+        "evidence": "За даними із завдання: 43 763 о 17:10 28.12.2026. Рецензент лічильник не відкривав.",
+        "sourceUrl": "https://t.me/spravdi",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст: країна й хто вербує мають бути зрозумілі вже з підзаголовка",
+        "fragment": "Державна установа, яка протидіє російській дезінформації, пояснює рішення безпекою дітей і вербуванням українців через месенджер.",
+        "fix": "«Українська державна установа, яка протидіє російській дезінформації, пояснює рішення безпекою дітей і тим, що через месенджер російські спецслужби вербують українців.»"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати контакт допомоги: Національна дитяча гаряча лінія 116 111 (номер звірити перед випуском).",
+        "why": "У тексті згадано самогубство дитини. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Центр стратегічних комунікацій іде з Telegram"
+    ],
+    "illustration": []
+  }
+}
