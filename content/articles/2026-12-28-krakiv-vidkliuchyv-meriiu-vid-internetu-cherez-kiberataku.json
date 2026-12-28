@@ -1,0 +1,48 @@
+{
+  "slug": "krakiv-vidkliuchyv-meriiu-vid-internetu-cherez-kiberataku",
+  "title": "Краків відключив мерію від інтернету через кібератаку",
+  "excerpt": "Більшість онлайн-послуг мерії не працює. Мешканців просять приходити лише в невідкладних справах, а куплені в застосунку проїзні залишаються чинними.",
+  "tags": [
+    "Новини",
+    "цифрова безпека"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "url": "/img/news/2026-12-28-krakiv-meriia-palats-velopolskykh.jpg",
+    "sourceUrl": "https://krakow.pl/miasto-z-kultura/72261,artykul,palac-wielopolskich.html",
+    "licence": "фото з офіційного сайту міста Краків, з посиланням на джерело (PHOTO_RULES.md, розділ 3)",
+    "alt": "Світла триповерхова будівля мерії Кракова з прапорами, перед нею клумба й пам'ятник",
+    "caption": {
+      "uk": "Палац Велопольських, будівля мерії Кракова. Фото: [Magiczny Kraków](https://krakow.pl/miasto-z-kultura/72261,artykul,palac-wielopolskich.html)."
+    }
+  },
+  "preparedAt": "2026-12-28",
+  "bodyMd": "Мерія Кракова відключила свої системи від інтернету після кібератаки 23–24 грудня. Більшість її онлайн-послуг тимчасово не працює.\n\nПро це місто [повідомило в неділю, 27 грудня](https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html). Рішення погодили з CSIRT NASK, польською державною командою реагування на кіберінциденти. Мерія також співпрацює з поліцією.\n\nВід понеділка, 28 грудня, у мерії можливі труднощі з видачею документів і довідок та оплатою в касах. Зв'язатися з нею електронною поштою чи телефоном теж може бути складно. ==Мешканців просять приходити лише в невідкладних справах.== Коли все запрацює, поки невідомо.\n\nУ міському застосунку mKraków не можна оплатити паркування, купити чи показати проїзний і переглянути розклад руху. Уже куплені проїзні [залишаються чинними](https://krakow.pl/aktualnosci/351169,29,komunikat,incydent_cyberbezpieczenstwa_w_urzedzie_miasta_krakowa.html): від 28 грудня контролерові досить показати підтвердження покупки. За паркування можна заплатити [в інших застосунках](https://www.rmf24.pl/regiony/krakow/news-cyberatak-w-krakowie-urzad-miasta-zostal-odlaczony-od-intern,nIdn,1031854), зокрема moBILET і SkyCash.\n\nЗа даними мерії, ознак шифрування чи масового знищення даних досі не виявили, а більшість систем технічно справна. 24 грудня місто також почало перевіряти, чи не стався витік персональних даних.\n\nХто здійснив атаку, місто не повідомило.\n\nРік тому, 29 грудня 2025 року, хакери атакували щонайменше 30 польських вітрових і сонячних електростанцій та велику теплоелектроцентраль. Міністерство закордонних справ Польщі [вважає](https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni), що за цим «з дуже високою ймовірністю» стояв 16-й центр ФСБ Росії.\n\n---\n\n*За матеріалами мерії Кракова, RMF24, Міністерства закордонних справ Польщі.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "revision": "2026-12-28-v1",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«відключила свої системи від інтернету» — https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html; «зокрема moBILET і SkyCash» — https://www.rmf24.pl/regiony/krakow/news-cyberatak-w-krakowie-urzad-miasta-zostal-odlaczony-od-intern,nIdn,1031854; «щонайменше 30 польських вітрових і сонячних електростанцій» — https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«ознак шифрування чи масового знищення даних досі не виявили» — атрибутовано мерії, як у повідомленні: https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html; «Хто здійснив атаку, місто не повідомило» — нападника не називаємо"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«повідомило в неділю, 27 грудня» — повідомлення на сайті міста відкрито: https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html. Сторінку МЗС (https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni) інструмент напряму не відкрив, текст заяви прочитано в пошуковій видачі gov.pl — перевірити на фактчеку"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«польською державною командою реагування на кіберінциденти» — пояснено CSIRT NASK; «У міському застосунку mKraków» — пояснено, що це"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; «Міністерство закордонних справ Польщі» названо повністю"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«приходити лише в невідкладних справах» — переказано своїми словами: https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html"
+    }
+  ]
+}
