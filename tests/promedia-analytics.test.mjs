@@ -210,3 +210,36 @@ test('in-app navigation sends one cleaned page_view per new address', () => {
   assert.equal(views[1][2].page_location, 'https://events.promedia.report/t/:token');
   assert.equal(views[1][2].page_referrer, 'https://events.promedia.report/e/winter-school');
 });
+
+test('Google signals stay off without a separate yes to age and gender', () => {
+  const signals = (cookie) => run({href: 'https://news.promedia.report/', cookie}).calls.find((c) => c[0] === 'config')[2];
+  assert.equal(signals('').allow_google_signals, false);
+  assert.equal(signals('pm_analytics=granted; pm_analytics_notice=1').allow_google_signals, false, 'consent to analytics is not consent to demographics');
+  assert.equal(signals('pm_analytics_demo=denied').allow_google_signals, false);
+  const yes = signals('pm_analytics_demo=granted; pm_analytics_notice=1');
+  assert.equal(yes.allow_google_signals, true);
+  assert.equal(yes.allow_ad_personalization_signals, false, 'ads personalization is never enabled');
+});
+
+test('notice buttons store the answer, opt-out withdraws the demographics consent', () => {
+  const buttons = (r) => r.notice.children[1].children;
+  const a = run({href: 'https://news.promedia.report/'});
+  assert.equal(buttons(a).length, 3);
+  buttons(a)[0].onclick();
+  assert.ok(a.cookies.some((c) => /^pm_analytics_demo=granted;.*Domain=promedia\.report/.test(c)));
+  const b = run({href: 'https://news.promedia.report/'});
+  buttons(b)[1].onclick();
+  assert.ok(b.cookies.some((c) => /^pm_analytics_demo=denied/.test(c)));
+  const c = run({href: 'https://news.promedia.report/', cookie: 'pm_analytics_demo=granted'});
+  c.window.ProMediaAnalytics.optOut();
+  assert.ok(c.cookies.some((x) => /^pm_analytics_demo=denied/.test(x)));
+});
+
+test('every language has all notice texts', () => {
+  for (const l of ['uk', 'en', 'crh', 'de', 'pl', 'fr', 'ja']) {
+    const r = run({href: 'https://news.promedia.report/' + (l === 'uk' ? '' : l + '/'), lang: l});
+    const [p, actions] = r.notice.children;
+    assert.ok(!p.textContent.includes('undefined'), l);
+    for (const b of actions.children) assert.ok(b.textContent, l);
+  }
+});
