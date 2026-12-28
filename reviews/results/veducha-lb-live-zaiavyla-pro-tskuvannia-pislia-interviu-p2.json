@@ -1,0 +1,102 @@
+{
+  "slug": "veducha-lb-live-zaiavyla-pro-tskuvannia-pislia-interviu",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T12:44:04.273Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Українська версія готова: текстові правки проходу 1 враховано, факти збігаються з PDF і скриншотом. EN і CRH відповідають українській за змістом; лишилися назва каналу латиницею в EN та CRH і пропущене «низка» в CRH. Досьє підтверджене. Відео інтерв'ю та дописи каналів не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Цькування, за словами ведучої, почалося після інтерв'ю, де йшлося і про мобілізацію",
+        "status": "confirmed",
+        "evidence": "PDF: «За її словами, атаки розпочалися після виходу інтерв'ю». Атрибуцію додано.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Фрагмент із запитанням про вибір між службою та в'язницею",
+        "status": "confirmed",
+        "evidence": "PDF наводить це запитання; у тексті є посилання на «Жінок у медіа».",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Пряма цитата «Моє завдання як журналістки…»",
+        "status": "confirmed",
+        "evidence": "Дослівно збігається з PDF.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Чоловіком назвали весільного фотографа, знайденого за позначкою; біографію вигадали",
+        "status": "confirmed",
+        "evidence": "Є і в PDF, і в дописі на скриншоті.",
+        "sourceUrl": "https://www.facebook.com/share/p/1JLMpwbuVU/",
+        "fix": ""
+      },
+      {
+        "claim": "Канали «Мир Олешко: Партія Миру» та «Очима патріота»",
+        "status": "confirmed",
+        "evidence": "PDF називає обидва майданчики; формулювання проходу 1 враховано.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Чоловік військовослужбовець; вимога видалити й спростувати; суд, якщо публікації триватимуть",
+        "status": "confirmed",
+        "evidence": "PDF: «Поки що до суду не звертаюсь, але якщо публікації продовжаться, то доведеться».",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "Ознаки гендерно зумовленого насильства, карта онлайн-атак",
+        "status": "confirmed",
+        "evidence": "PDF; оцінку атрибутовано організації.",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": ""
+      },
+      {
+        "claim": "EN: назва каналу Mir Oleshko: Partiya Miru",
+        "status": "doubtful",
+        "evidence": "Назва українська («Партія Миру»), а решту назв у EN передано за українською транслітерацією (Ochyma, Ianitskyi).",
+        "sourceUrl": "https://wim.org.ua/materials/zhurnalistka-lb-ua-anzhelika-syzonenko-zaiavyla-pro-kampaniiu-onlayn-atak-i-dezinformatsii-pislia-interv-iu-z-komandyrom-polku-reyd/",
+        "fix": "Myr Oleshko: Partiia Myru"
+      },
+      {
+        "claim": "Досьє: «Еспресо» з 2017 до вересня 2023 року, парламентська кореспондентка, «Біженці», «Суботній політклуб» з Віталієм Портниковим",
+        "status": "confirmed",
+        "evidence": "Усе є в «Детекторі медіа».",
+        "sourceUrl": "https://detector.media/infospace/article/216661/2023-09-10-televeducha-anzhelika-syzonenko-pishla-z-kanalu-espreso/",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: у листопаді 2024 року очолила розвиток LB Live, вела «Дорослий погляд»",
+        "status": "confirmed",
+        "evidence": "LB.ua: «очолить напрямок розвитку каналу», «ведуча програми \"Дорослий погляд\"».",
+        "sourceUrl": "https://lb.ua/society/2024/11/26/647133_lbua_perezapuskaie_youtubekanal_lb.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "«Mir Oleşko: Partiya Miru»",
+        "problem": "CRH: українське «и» передано як i, хоча поруч в «Oçıma» воно передане як ı.",
+        "fix": "«Mır Oleşko: Partiya Mıru»"
+      },
+      {
+        "fragment": "soñra anonim akkauntlar, rusiyeli ve Rusiye tarafdarı Telegram kanalları",
+        "problem": "CRH: пропущено «низка», тож читається як усі канали.",
+        "fix": "soñra anonim akkauntlar ve bir sıra rusiyeli ve Rusiye tarafdarı Telegram kanalları"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
