@@ -45,6 +45,8 @@
   const LANG_HOSTS={de:DE_HOSTS,pl:PL_HOSTS,fr:FR_HOSTS,ja:JA_HOSTS};
   const langFor=(host)=>LANG_HOSTS[lang]&&!LANG_HOSTS[lang].includes(host)?"en":lang;
   const t=L[lang];
+  // Доступність (28.12.2026): підписи для скрінрідерів і посилання «Перейти до змісту».
+  const A11Y={uk:{skip:"Перейти до змісту",main:"Головне меню",sections:"Розділи",menu:"Меню",footer:"Меню внизу сторінки"},en:{skip:"Skip to content",main:"Main menu",sections:"Sections",menu:"Menu",footer:"Footer menu"},crh:{skip:"Mündericege keç",main:"Baş menü",sections:"Bölükler",menu:"Menü",footer:"Alt menü"},de:{skip:"Zum Inhalt springen",main:"Hauptmenü",sections:"Bereiche",menu:"Menü",footer:"Fußzeilenmenü"},pl:{skip:"Przejdź do treści",main:"Menu główne",sections:"Działy",menu:"Menu",footer:"Menu w stopce"},fr:{skip:"Aller au contenu",main:"Menu principal",sections:"Rubriques",menu:"Menu",footer:"Menu de pied de page"},ja:{skip:"本文へ移動",main:"メインメニュー",sections:"セクション",menu:"メニュー",footer:"フッターメニュー"}}[lang];
   const analyticsOn=!/(?:^|;\s*)pm_analytics=denied(?:;|$)/.test(document.cookie);
   const prefixFor=(host)=>{const l=langFor(host);return l==="uk"?"":"/"+l};
   const prefix=prefixFor("promedia.report"); // головна promedia.report
@@ -158,7 +160,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-brief-bar__short{display:none}
 @media(max-width:640px){.pm-brief-bar{gap:10px;padding:5px 18px}.pm-brief-bar__text,.pm-brief-bar__long{display:none}.pm-brief-bar__short{display:inline}}
 .pm-global-secondary{display:flex;justify-content:flex-end;gap:clamp(18px,2.2vw,34px);padding:8px clamp(18px,4vw,64px) 10px;background:var(--pm-shell-paper);border-top:1px solid rgba(13,12,92,.08);overflow-x:auto;scrollbar-width:none}
-.pm-global-secondary::-webkit-scrollbar{display:none}.pm-global-secondary a.active{color:#e8901a}
+.pm-global-secondary::-webkit-scrollbar{display:none}.pm-global-secondary a.active{color:#9a5b00;text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:4px}
 .pm-global-burger{display:none;margin-left:auto;position:relative}.pm-global-burger summary{list-style:none;cursor:pointer;width:42px;height:42px;display:grid;place-items:center;gap:5px}.pm-global-burger summary::-webkit-details-marker{display:none}
 .pm-global-burger summary span,.pm-global-burger summary:before,.pm-global-burger summary:after{content:"";display:block;width:23px;height:2px;background:var(--pm-shell-ink)}
 .pm-global-mobile-panel{position:absolute;right:0;top:48px;min-width:280px;overflow:hidden;border:1px solid rgba(13,12,92,.12);border-radius:14px;background:#fff;box-shadow:0 14px 30px rgba(13,12,92,.16)}
@@ -180,7 +182,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-partner img{display:block;max-width:100%;max-height:46px;object-fit:contain}
 .pm-global-footer a.pm-global-partner-text{color:#2e3038!important;font-size:13px;font-weight:700;line-height:1.15;text-align:center}
 .pm-global-footer a.pm-global-partner:hover{opacity:.88;color:#2e3038!important}
-.pm-global-socials{display:flex;gap:12px;margin-top:14px}.pm-global-socials a{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(255,255,255,.3);border-radius:50%}
+.pm-global-socials{display:flex;flex-wrap:wrap;gap:12px;margin-top:14px}.pm-global-socials a{display:flex;align-items:center;justify-content:center;width:38px;height:38px;border:1px solid rgba(255,255,255,.3);border-radius:50%}
 .pm-global-socials svg{width:20px;height:20px;fill:currentColor}
 .pm-global-org{margin:34px auto 0;max-width:900px}.pm-global-org h3{text-align:center;font-size:1rem;margin:0 0 14px}
 .pm-global-org>summary{list-style:none;cursor:pointer}.pm-global-org>summary::-webkit-details-marker{display:none}
@@ -190,6 +192,15 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-bottom{display:flex;justify-content:space-between;gap:22px;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18);font-size:.9rem}.pm-global-powered{display:flex;align-items:center;gap:10px;margin-top:8px}.pm-global-powered img{width:88px;filter:brightness(0) invert(1);opacity:.9}.pm-global-analytics-toggle{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
 @media(max-width:980px){.pm-global-primary,.pm-global-secondary,.pm-global-head-socials{display:none}.pm-global-burger{display:block;margin-left:2px}.pm-global-lang{margin-left:auto}.pm-global-main{min-height:62px;padding:6px 18px}.pm-global-logo{width:100px;height:44px}.pm-global-footer-top{grid-template-columns:1fr 1fr}.pm-global-footer-nav{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}}
 @media(max-width:640px){.pm-global-partner{width:calc(33.333% - 7px);height:52px;padding:6px 8px}.pm-global-partner img{max-height:38px}.pm-global-footer a.pm-global-partner-text{font-size:11px}.pm-global-partners{margin-top:26px;padding-top:20px}.pm-global-org h3{font-size:15px}.pm-global-org td{font-size:13px}.pm-global-org td:first-child{padding-bottom:0!important;opacity:.7}.pm-global-org tr{padding:6px 0!important}.pm-global-footer{padding:42px 0 36px}.pm-global-footer-top{grid-template-columns:1fr}.pm-global-footer-nav{grid-column:auto}.pm-global-bottom{flex-direction:column}.pm-global-org td{display:block;width:100%!important;padding:6px 0;border:0}.pm-global-org tr{display:block;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18)}}
+/* Доступність (28.12.2026): видимий фокус клавіатури на всіх сайтах мережі; мишею рамка не з'являється. */
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0d0c5c;outline-offset:2px;border-radius:3px}
+.pm-global-footer a:focus-visible,.pm-global-footer button:focus-visible,.pm-global-footer summary:focus-visible,.pm-brief-bar a:focus-visible{outline-color:#ffac33}
+main:focus{outline:none}
+.pm-global-secondary a:focus-visible{outline-offset:1px}
+.pm-skip-link{position:absolute;left:12px;top:-80px;z-index:1001;padding:12px 18px;border-radius:0 0 10px 10px;background:var(--pm-shell-ink);color:#fff;font-size:15px;font-weight:700;text-decoration:none}
+.pm-skip-link:focus{top:0;color:#fff}
+.pm-skip-link:focus-visible{outline-color:#ffac33;outline-offset:-5px}
+@media(max-width:360px){.pm-global-main{gap:12px;padding-left:12px;padding-right:12px}}
 `;
   if(!document.getElementById("pm-global-shell-style")){
     const s=document.createElement("style");s.id="pm-global-shell-style";s.textContent=css;document.head.appendChild(s);
@@ -215,14 +226,28 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
       const available=(this.getAttribute("data-langs")||"uk,en,crh"+(DE_HOSTS.includes(location.hostname)?",de":"")+(plHere?",pl":"")+(frHere?",fr":"")+(jaHere?",ja":"")).split(",").map(x=>x.trim()).filter(Boolean);
       const langs=LANG_NAMES.filter(([code])=>available.includes(code));
       const curLang=LANG_NAMES.find(([code])=>code===lang)||LANG_NAMES[0];
-      const langMenu=langs.length>1?`<details class="pm-global-lang"><summary aria-label="${curLang[2]} — ${t.language}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>${curLang[1]}<svg class="pm-global-lang-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="pm-global-lang-list">${langs.map(([code,short,name])=>`<a href="${samePath(code)}" hreflang="${code}" lang="${code}"${code===lang?' aria-current="true"':""}><span>${short}</span>${name}</a>`).join("")}</div></details>`:"";
-      this.innerHTML=`<header class="pm-global-header"><div class="pm-global-main">
+      const langMenu=langs.length>1?`<details class="pm-global-lang"><summary aria-label="${curLang[1]} — ${t.language}: ${curLang[2]}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3Z"/></svg>${curLang[1]}<svg class="pm-global-lang-chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary><div class="pm-global-lang-list">${langs.map(([code,short,name])=>`<a href="${samePath(code)}" hreflang="${code}" lang="${code}"${code===lang?' aria-current="true"':""}><span>${short}</span>${name}</a>`).join("")}</div></details>`:"";
+      this.innerHTML=`<header class="pm-global-header"><a class="pm-skip-link" href="#main">${A11Y.skip}</a><div class="pm-global-main">
         <a class="pm-global-logo" href="${mainHome}" aria-label="ProMedia"><img src="https://news.promedia.report/img/promedia-wordmark.svg" alt="ProMedia"></a>
-        <nav class="pm-global-primary"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainHome}#contacts">${t.contacts}</a></nav>
+        <nav class="pm-global-primary" aria-label="${A11Y.main}"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainHome}#contacts">${t.contacts}</a></nav>
         ${langMenu}
         ${socialLinks("pm-global-head-socials")}
-        <details class="pm-global-burger"><summary aria-label="Menu"><span></span></summary><div class="pm-global-mobile-panel"><div class="pm-global-mobile-main">${mobileMain.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join("")}</div><div class="pm-global-mobile-sub">${mobileSub.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join("")}</div>${socialLinks("pm-global-mobile-socials")}</div></details>
-      </div><nav class="pm-global-secondary">${sec.map(x=>`<a class="${current===x[0]?"active":""}" href="${x[2]}"${extAttrs(x[2])}>${x[1]}</a>`).join("")}</nav></header>`;
+        <details class="pm-global-burger"><summary aria-label="${A11Y.menu}"><span></span></summary><div class="pm-global-mobile-panel"><div class="pm-global-mobile-main">${mobileMain.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join("")}</div><div class="pm-global-mobile-sub">${mobileSub.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join("")}</div>${socialLinks("pm-global-mobile-socials")}</div></details>
+      </div><nav class="pm-global-secondary" aria-label="${A11Y.sections}">${sec.map(x=>`<a class="${current===x[0]?"active":""}" href="${x[2]}"${current===x[0]?' aria-current="true"':""}${extAttrs(x[2])}>${x[1]}</a>`).join("")}</nav></header>`;
+      // Фокус переходить на зміст сторінки: наступний Tab — уже в тексті, а не знову в меню.
+      const skip=typeof this.querySelector==="function"&&this.querySelector(".pm-skip-link");
+      const findMain=()=>document.querySelector("main,[role=main]");
+      const linkMain=()=>{const m=findMain();if(!m)return;if(!m.id&&!document.getElementById("main"))m.id="main";if(m.id)skip.setAttribute("href","#"+m.id)};
+      if(skip){if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",linkMain);else linkMain()}
+      if(skip) skip.addEventListener("click",(e)=>{
+        const main=findMain();
+        if(!main) return;
+        e.preventDefault();
+        if(!main.hasAttribute("tabindex")) main.setAttribute("tabindex","-1");
+        main.focus({preventScroll:true});
+        const head=this.querySelector(".pm-global-header");
+        window.scrollTo(0,Math.max(0,main.getBoundingClientRect().top+window.scrollY-head.offsetHeight-8));
+      });
       // Narrow BRIEF bar under the header on every ProMedia site (owner, 2026-11-17).
       // Ukrainian only (BRIEF is Ukrainian); not on BRIEF itself, which has its own player.
       if(lang==="uk"&&location.hostname!=="brief.promedia.report"&&typeof this.after==="function"&&!document.querySelector(".pm-brief-bar")){
@@ -351,7 +376,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
           <a href="https://www.linkedin.com/company/promediaukraine" target="_blank" rel="noopener" aria-label="LinkedIn">${socialIcon("linkedin")}</a>
           <a href="https://www.facebook.com/promediaukraine" target="_blank" rel="noopener" aria-label="Facebook">${socialIcon("facebook")}</a>
         </div></div>
-        <nav class="pm-global-footer-nav"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainBase+(lang==="uk"?"/editorial-standards/":"/en/editorial-standards/")}">${t.standards}</a><a href="${mainHome}#contacts">${t.contacts}</a><a href="${mainBase}${pagesPrefix}/support/">${t.support}</a><a href="${mainBase}${legalPrefix}/donation-offer/">${t.donationOffer}</a></nav>
+        <nav class="pm-global-footer-nav" aria-label="${A11Y.footer}"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainBase+(lang==="uk"?"/editorial-standards/":"/en/editorial-standards/")}">${t.standards}</a><a href="${mainHome}#contacts">${t.contacts}</a><a href="${mainBase}${pagesPrefix}/support/">${t.support}</a><a href="${mainBase}${legalPrefix}/donation-offer/">${t.donationOffer}</a></nav>
       </div>
       ${siteMap()}
       <div class="pm-global-partners"><h3>${t.partners}</h3><div class="pm-global-partners-grid">${PARTNERS.map(p=>`<a class="pm-global-partner${p.img?"":" pm-global-partner-text"}" href="${p.href}" target="_blank" rel="noopener">${p.img?`<img loading="lazy" decoding="async" src="https://promedia.report/assets/partners/${p.img}" alt="${p.name}">`:p.name}</a>`).join("")}</div></div>

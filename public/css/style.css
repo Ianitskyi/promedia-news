@@ -10,7 +10,7 @@
   --accent-dark: #d98a17;
   --accent-tint: #fff2dd;
   --text: #15142f;
-  --muted: #7c7c93;
+  --muted: #66667d;
   --border: #e7e7ef;
   --radius-lg: 26px;
   --radius-md: 18px;
@@ -80,7 +80,7 @@ img { max-width: 100%; }
   text-decoration: none;
   white-space: nowrap;
 }
-.org-primary-nav a:hover, .org-primary-nav a.active { color: var(--accent-dark); }
+.org-primary-nav a:hover, .org-primary-nav a.active { color: #9a5b00; }
 .org-lang-select { display: flex; align-items: center; gap: 2px; }
 .org-lang-select a {
   padding: 4px 9px;
@@ -103,7 +103,7 @@ img { max-width: 100%; }
   border-top: 1px solid var(--border);
 }
 .org-subnav a { color: rgba(13, 12, 92, .72); font-size: 12px; font-weight: 700; line-height: 1.2; padding: 2px 0; }
-.org-subnav a:hover { color: var(--accent-dark); }
+.org-subnav a:hover { color: #9a5b00; }
 .org-mobile-menu { display: none; position: relative; }
 .org-mobile-menu summary { list-style: none; cursor: pointer; padding: 9px; }
 .org-mobile-menu summary::-webkit-details-marker { display: none; }
@@ -229,7 +229,7 @@ img { max-width: 100%; }
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
-  color: var(--accent-dark);
+  color: #9a5b00;
   margin-bottom: 10px;
 }
 .hero h1 {
@@ -367,7 +367,7 @@ img { max-width: 100%; }
 .article-tag {
   display: inline-block;
   background: var(--accent-tint);
-  color: var(--accent-dark);
+  color: #9a5b00;
   font-size: 11px;
   font-weight: 700;
   padding: 3px 10px;
@@ -1510,7 +1510,7 @@ a.article-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px
 
 /* Важливі новини (прапорець «Важлива новина»): помаранчевий заголовок у стрічці. */
 .article-card.article-card--important h1 a,
-.article-card.article-card--important h3 a { color: #b36a00; }
+.article-card.article-card--important h3 a { color: #9a5b00; }
 .article-card.article-card--important h1 a:hover,
 .article-card.article-card--important h3 a:hover { color: #8a5200; }
 
@@ -1525,14 +1525,14 @@ a.article-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px
 .feed-lead-title { margin: 0; font-family: var(--sans); font-size: clamp(22px, 2.2vw, 30px); line-height: 1.18; font-weight: 700; }
 .feed-lead-title a, .feed-lead-item a { color: var(--ink); text-decoration: none; }
 /* Наведення — лише там, де є миша: на телефоні «липкий» hover фарбував прочитану новину в помаранчевий. */
-@media (hover: hover) { .feed-lead-title a:hover, .feed-lead-item a:hover { color: #b36a00; } }
-.feed-lead-title--important a, .feed-lead-item--important a { color: #b36a00; }
+@media (hover: hover) { .feed-lead-title a:hover, .feed-lead-item a:hover { color: #9a5b00; } }
+.feed-lead-title--important a, .feed-lead-item--important a { color: #9a5b00; }
 .feed-lead-excerpt { margin: 0; font-size: 16px; line-height: 1.6; color: #44435e; max-width: 720px; }
 .feed-lead-meta { margin: 0; font-size: 12px; color: #6b6a85; }
 .feed-lead-hero-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; font-size: 12px; color: #6b6a85; }
-.feed-lead-rubric { color: #a88a5e; }
-.feed-lead-rubric--alt { color: #7f7ea3; }
-.feed-lead-rubric--press { color: #ad7d78; }
+.feed-lead-rubric { color: #7d6236; }
+.feed-lead-rubric--alt { color: #62628a; }
+.feed-lead-rubric--press { color: #8a5550; }
 .feed-lead-rubric--announce { color: #739a7d; }
 .feed-lead-exclusive { color: var(--ink); font-weight: 700; }
 /* Закріплена новина (адмінка: «Закріпити вгорі стрічки») — як закріплене повідомлення в месенджерах:
@@ -1585,8 +1585,8 @@ a.article-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px
 
 /* Тематичні теги — під текстом новини (19.11.2026). */
 .article-tags-bottom { margin: 28px 0 8px; padding-top: 18px; border-top: 1px solid var(--border); }
-.article-rubric { color: #a88a5e; text-decoration: none; }
-.article-rubric:hover { color: #b36a00; }
+.article-rubric { color: #7d6236; text-decoration: underline; text-underline-offset: 3px; }
+.article-rubric:hover { color: #9a5b00; }
 
 /* Правило редактора (19.11.2026): усі заголовки й підзаголовки — міжрядковий інтервал 1.2. */
 h1, h2, h3, h4 { line-height: 1.2; }
@@ -1623,7 +1623,7 @@ h1, h2, h3, h4 { line-height: 1.2; }
   .article-aside-popular li { counter-increment: pop; display: grid; grid-template-columns: 22px 1fr; align-items: baseline; padding: 7px 0; font-size: 15px; line-height: 1.35; }
   .article-aside-popular li::before { content: counter(pop) "."; color: var(--muted); font-weight: 500; font-variant-numeric: tabular-nums; }
   .article-aside-popular a { color: var(--ink); text-decoration: none; font-weight: 500; display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 3; line-clamp: 3; overflow: hidden; }
-  .article-aside-popular a:hover { color: #b36a00; }
+  .article-aside-popular a:hover { color: #9a5b00; }
   .article-aside-sticky { position: sticky; top: 90px; display: flex; flex-direction: column; gap: 10px; }
   .article-aside-service { display: flex; flex-direction: column; gap: 4px; padding: 14px 16px; background: var(--ink); color: #fff; text-decoration: none; border-radius: 6px; border-left: 3px solid var(--accent); }
   .article-aside-service strong { font-size: 15px; line-height: 1.25; }
@@ -1763,7 +1763,7 @@ video.feed-lead-photo { background: transparent; }
 .sf-opt--all { grid-column: 1 / -1; font-weight: 700; border-bottom: 1px solid var(--border); }
 .sf-picked { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
 .sf-pick { font: inherit; font-size: 13px; font-weight: 600; border: 0; border-radius: var(--radius-pill); background: var(--accent-tint); color: var(--ink); padding: 6px 12px; cursor: pointer; }
-.sf-reset { font: inherit; font-size: 13px; font-weight: 700; background: none; border: 0; color: var(--accent-dark); cursor: pointer; padding: 6px 4px; }
+.sf-reset { font: inherit; font-size: 13px; font-weight: 700; background: none; border: 0; color: #9a5b00; cursor: pointer; padding: 6px 4px; }
 .sf-group:focus-visible, .sf-pick:focus-visible, .sf-reset:focus-visible, .sf-opt input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
 .support-orgs { margin-top: 40px; border-top: 1px solid var(--border); padding-top: 22px; }
 .sf-orgs { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 14px; margin-top: 12px; }
@@ -1810,7 +1810,7 @@ video.feed-lead-photo { background: transparent; }
 .article-fold[open] > summary { border-bottom: 1px solid var(--border); }
 .article-fold__body { padding: 4px 18px 10px; }
 .read-also { margin: 1.6em 0; padding: 14px 18px; border-left: 4px solid var(--accent); background: var(--accent-tint); border-radius: 6px; }
-.read-also__label { display: block; font-size: .78em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: var(--accent-dark); margin-bottom: 4px; }
+.read-also__label { display: block; font-size: .78em; font-weight: 700; letter-spacing: .04em; text-transform: uppercase; color: #9a5b00; margin-bottom: 4px; }
 .read-also__link { font-weight: 700; text-decoration: none; color: inherit; line-height: 1.35; }
 .read-also__link:hover { text-decoration: underline; }
 /* Блок «Від редакції» (:::note … :::), 26.12.2026 */

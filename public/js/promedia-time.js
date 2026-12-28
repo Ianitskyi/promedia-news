@@ -128,7 +128,7 @@
     s.textContent = ".pm-day-divider{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:12px;font-weight:600;letter-spacing:.02em;color:#6b6a85}" +
       ".pm-day-divider::after{content:'';flex:1;height:1px;background:#e2e2ec}" +
       "time[data-pm-time]{font-variant-numeric:tabular-nums;white-space:nowrap}" +
-      "time.pm-time--fresh{color:#b36a00}";
+      "time.pm-time--fresh{color:#9a5b00}";
     document.head.appendChild(s);
   }
 

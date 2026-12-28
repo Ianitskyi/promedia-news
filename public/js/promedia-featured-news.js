@@ -174,14 +174,14 @@
       "@media (max-width:620px){.pm-news-lead-blur{display:none!important}}",
       ".pm-news-lead-title{margin:0;font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:clamp(22px,2.2vw,30px);line-height:1.18;font-weight:700}",
       ".pm-news-lead-title a,.pm-news-lead-item a{color:#0d0c5c;text-decoration:none}",
-      "@media (hover:hover){.pm-news-lead-title a:hover,.pm-news-lead-item a:hover{color:#b36a00}}",
-      ".pm-news-lead-item--important a,.pm-news-lead-title--important a{color:#b36a00}",
+      "@media (hover:hover){.pm-news-lead-title a:hover,.pm-news-lead-item a:hover{color:#9a5b00}}",
+      ".pm-news-lead-item--important a,.pm-news-lead-title--important a{color:#9a5b00}",
       "@media (hover:hover){.pm-news-lead-item--important a:hover,.pm-news-lead-title--important a:hover{color:#8a5200}}",
       ".pm-news-lead-excerpt{margin:0;font-size:16px;line-height:1.6;color:#44435e;max-width:720px}",
       ".pm-news-lead-meta{margin:0;font-size:12px;color:#6b6a85}",
-      ".pm-news-lead-rubric{font-weight:400;color:#a88a5e}",
-      ".pm-news-lead-rubric--alt{color:#7f7ea3}",
-      ".pm-news-lead-rubric--press{color:#ad7d78}",
+      ".pm-news-lead-rubric{font-weight:400;color:#7d6236}",
+      ".pm-news-lead-rubric--alt{color:#62628a}",
+      ".pm-news-lead-rubric--press{color:#8a5550}",
       ".pm-news-lead-rubric--announce{color:#739a7d}",
       ".pm-news-lead-side{flex:1 1 300px;min-width:0;background:#fff;border:1px solid #e7e7ef;border-radius:12px;padding:20px 24px;box-sizing:border-box}",
       ".pm-news-lead-side-title{margin:0;font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:#0d0c5c;padding-bottom:12px;border-bottom:3px solid #ffac33}",
@@ -232,6 +232,7 @@
         var pinLabel = lang === "en" ? "Pinned" : lang === "crh" ? "Bekitilgen" : lang === "de" ? "Angeheftet" : lang === "pl" ? "Przypięte" : lang === "fr" ? "Épinglé" : lang === "ja" ? "固定" : "Закріплено";
         var pin = el("span", "pm-news-lead-pin");
         pin.title = pinLabel;
+        pin.setAttribute("role", "img");
         pin.setAttribute("aria-label", pinLabel);
         pin.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"/></svg>';
         li.appendChild(pin);
