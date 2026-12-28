@@ -3,6 +3,7 @@ import { handleAuthRoute } from "./routes/auth.js";
 import { handleAdminRoute } from "./routes/admin.js";
 import { handleReaderRoute } from "./routes/readers.js";
 import { purgeReaderData } from "./lib/readers.js";
+import { handleLiveRoute } from "./routes/live.js";
 import { handleProjectsAdminRoute } from "./routes/projectsAdmin.js";
 import { handleProjectsPublicRoute } from "./routes/projects.js";
 import { handleAnalyticsRoute } from "./routes/analytics.js";
@@ -83,6 +84,10 @@ async function handleRequest(request, env, ctx, url) {
     try {
       const uploadRes = await handleInternalUpload(request, env, url);
       if (uploadRes) return uploadRes;
+
+      // Текстові трансляції «Наживо» — до кешу: сторінка закрита й оновлюється щохвилини (src/routes/live.js).
+      const liveRes = await handleLiveRoute(request, env, url);
+      if (liveRes) return liveRes;
 
       // Перегляд новини перед публікацією й кнопки «Погодити» / «Правки» (src/routes/approval.js, handoff 61).
       if (url.pathname.startsWith("/admin/preview/") || url.pathname === "/api/admin/approvals" || url.pathname.startsWith("/api/approvals/")) {
