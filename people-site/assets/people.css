@@ -109,3 +109,6 @@ body.pp-view-memorial { background: #ececef; }
 .pp-person--memorial h2::before { background: #1b1b22; }
 
 .pp-card--memorial .pp-avatar--ph img, .pp-person--memorial .pp-photo--empty img { filter: grayscale(1); opacity: .85; }
+
+/* Велике збільшення й вузькі екрани (28.12.2026): підпис над значенням, довгі слова переносяться. */
+@media (max-width: 420px) { .pp-facts dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .pp-facts dd { margin-bottom: 10px; overflow-wrap: anywhere; } }

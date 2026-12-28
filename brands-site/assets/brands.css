@@ -126,3 +126,6 @@ img { max-width: 100%; }
 .bb-details { margin-top: 6px; }
 .bb-details summary { cursor: pointer; font-size: 14px; font-weight: 700; color: var(--ink); padding: 6px 0; }
 .bb-details ul { margin-top: 8px; }
+
+/* Велике збільшення й вузькі екрани (28.12.2026): підпис над значенням, довгі слова переносяться. */
+@media (max-width: 420px) { .pp-facts dl { grid-template-columns: minmax(0, 1fr); gap: 2px; } .pp-facts dd { margin-bottom: 10px; overflow-wrap: anywhere; } }

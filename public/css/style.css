@@ -1658,12 +1658,13 @@ h1, h2, h3, h4 { line-height: 1.2; }
 .archive-intro { color: #5b6470; margin: 0 0 1.5rem; }
 .archive-list { list-style: none; padding: 0; margin: 0; }
 .archive-list li { display: flex; gap: .9rem; padding: .55rem 0; border-bottom: 1px solid #e6e9ee; line-height: 1.4; }
-.archive-list time { flex: 0 0 auto; color: #7a8390; font-variant-numeric: tabular-nums; min-width: 6.2em; }
+.archive-list time { flex: 0 0 auto; color: #5f6773; font-variant-numeric: tabular-nums; min-width: 6.2em; }
 .archive-list a { color: inherit; text-decoration: none; }
 .archive-list a:hover { text-decoration: underline; }
 .archive-pager { display: flex; flex-wrap: wrap; gap: .8rem; align-items: center; margin: 1.8rem 0 2.5rem; }
 .archive-pages { display: inline-flex; flex-wrap: wrap; gap: .5rem; }
 .archive-pages [aria-current] { font-weight: 700; }
+.archive-pages > * { min-width: 28px; min-height: 28px; display: inline-flex; align-items: center; justify-content: center; }
 .archive-link { text-align: center; margin: 2rem 0 1rem; }
 .archive-link a { font-weight: 600; text-decoration: none; }
 .archive-link a:hover { text-decoration: underline; }
@@ -1797,6 +1798,7 @@ video.feed-lead-photo { background: transparent; }
 .sf-updated, .sf-empty { color: var(--muted); font-size: 13px; margin-top: 14px; }
 @media (max-width: 860px) {
   .sf-groups { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin-inline: -16px; padding-inline: 16px; }
+  @media (max-width: 340px) { .sf-groups { margin-inline: -10px; padding-inline: 10px; } }
   .sf-groups::-webkit-scrollbar { display: none; }
   .sf-group { flex: none; font-size: 13px; min-height: 40px; }
   .support-finder h2, .support-orgs h2 { font-size: 20px; }
