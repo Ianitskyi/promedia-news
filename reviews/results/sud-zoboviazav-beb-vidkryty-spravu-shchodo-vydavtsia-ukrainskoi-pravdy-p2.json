@@ -1,0 +1,86 @@
+{
+  "slug": "sud-zoboviazav-beb-vidkryty-spravu-shchodo-vydavtsia-ukrainskoi-pravdy",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T18:06:47.330Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 25 речень (21 у тексті, заголовок, 2 в ліді, підпис) і 1 пряму цитату; авторство й ліцензію фото на Вікісховищі не звірено. Обов'язкові зауваження проходу 1 щодо тексту виправлено: «першим» прибрано, позицію суду подано повно, ім'я адвоката й «Монако» мають посилання, додано відсутність підозр, заперечення Данила Гетманцева й відповідь видавця. Лишилися чотири точкові правки: речення про лідера ринку немає в «Цензор.НЕТ»; твердження про підозри й про акт перевірки треба датувати; редакція пов'язує провадження ще й із заявами Данила Гетманцева. Презумпцію невинуватості дотримано. Сторінки читано через WebFetch (переказ із короткими цитатами). Фото не перевірено візуально. Вердикт стосується тексту: погодження обкладинки в репозиторії не знайдено, його треба мати до випуску.",
+    "factCheck": [
+      {
+        "claim": "Його увагу, за його словами, привернуло становище видання на ринку: від лідера він чекає взірцевої поведінки.",
+        "status": "doubtful",
+        "evidence": "Немає в джерелі, на яке посилається абзац: у «Цензор.НЕТ» таких слів немає. Це є в «Детекторі медіа»: коментар пана Данила «Українській правді». Помилка атрибуції, а не факту.",
+        "sourceUrl": "https://detector.media/infospace/article/255003/2026-12-28-sud-zobovyazav-beb-vidkryty-kryminalne-provadzhennya-shchodo-ukrainskoi-pravdy/",
+        "fix": "У коментарі «Українській правді» він [пояснив](https://detector.media/infospace/article/255003/2026-12-28-sud-zobovyazav-beb-vidkryty-kryminalne-provadzhennya-shchodo-ukrainskoi-pravdy/) свій інтерес становищем видання на ринку: від лідера чекає взірцевої поведінки."
+      },
+      {
+        "claim": "Підозр у справі ніхто не отримав, зазначає Spilno.",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: Spilno писало це 18 грудня («Підозри в цій справі нікому не повідомляли»), а новина виходить 28 грудня або пізніше.",
+        "sourceUrl": "https://spilno.org/media/beb-vidkrylo-spravu-pro-ukhylennya-vid-podatkiv-shchodo-vydavtsya-ukrainskoi-pravdy",
+        "fix": "Станом на 18 грудня підозр у справі нікому не повідомляли, [зазначало](https://spilno.org/media/beb-vidkrylo-spravu-pro-ukhylennya-vid-podatkiv-shchodo-vydavtsya-ukrainskoi-pravdy) Spilno."
+      },
+      {
+        "claim": "За словами пані Севгіль, видавець не отримував ні акта податкової перевірки, ні рішення податкової, які підтверджували б порушення.",
+        "status": "doubtful",
+        "evidence": "«Економічна правда» подає це як заяву від 27 листопада, до ухвали суду й реєстрації провадження. Без дати минула позиція читається як нинішня.",
+        "sourceUrl": "https://epravda.com.ua/finances/getmancev-poyasniv-biznes-materi-ta-robotu-druzhini-na-kipri-828484",
+        "fix": "27 листопада пані Севгіль казала, що видавець [не отримував](https://epravda.com.ua/finances/getmancev-poyasniv-biznes-materi-ta-robotu-druzhini-na-kipri-828484) ні акта податкової перевірки, ні рішення податкової, які підтверджували б порушення."
+      },
+      {
+        "claim": "В «Українській правді» пов'язують провадження з розслідуваннями про групу «Монако»",
+        "status": "confirmed",
+        "evidence": "Підтверджено, але неповно: за «Детектором медіа», редакція вказує ще й на заяви Данила Гетманцева про співпрацю з ФОПами. Посилання на це джерело в абзаці немає, як і під словами про запити донорам.",
+        "sourceUrl": "https://detector.media/infospace/article/255003/2026-12-28-sud-zobovyazav-beb-vidkryty-kryminalne-provadzhennya-shchodo-ukrainskoi-pravdy/",
+        "fix": "В «Українській правді» [пов'язують](https://detector.media/infospace/article/255003/2026-12-28-sud-zobovyazav-beb-vidkryty-kryminalne-provadzhennya-shchodo-ukrainskoi-pravdy/) провадження із заявами Данила Гетманцева про ФОПів і з розслідуваннями про групу «Монако»… (тоді ім'я з посадою, жирним, перенести сюди як першу згадку)"
+      },
+      {
+        "claim": "Суд визнав, що в заяві досить відомостей, які можуть свідчити про правопорушення. Але вини видавця ухвала не встановлює: вона лише зобов'язує зареєструвати заяву.",
+        "status": "confirmed",
+        "evidence": "Відповідає мотивувальній і резолютивній частинам ухвали. Дата, суд, 350 ФОПів, 24 години й номер справи збігаються.",
+        "sourceUrl": "https://zakononline.ua/court-decisions/show/142350842",
+        "fix": ""
+      },
+      {
+        "claim": "Тиск на редакцію пан Данило заперечує і каже, що свідомо не звертався щодо неї ні до податкової, ні до правоохоронців.",
+        "status": "confirmed",
+        "evidence": "«Я свідомо не звертався ані до податкової, ані до правоохоронців».",
+        "sourceUrl": "https://censor.net/ua/news/4035985/hetmantsev-nazvav-shou-zaiavy-ukrainskoi-pravdy-pro-tysk-na-redaktsiiu-z-boku-arakhamii-ta-sbu",
+        "fix": ""
+      },
+      {
+        "claim": "«Нас намагаються змусити почуватися винними в тому, що ми робимо свою роботу»",
+        "status": "confirmed",
+        "evidence": "Слова збігаються, опущено вступне «Тобто»; сказано в подкасті «Не єдиний марафон».",
+        "sourceUrl": "https://detector.media/infospace/article/255003/2026-12-28-sud-zobovyazav-beb-vidkryty-kryminalne-provadzhennya-shchodo-ukrainskoi-pravdy/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Його увагу, за його словами, привернуло",
+        "problem": "Повтор «його… його».",
+        "fix": "Зникає з правкою речення про лідера ринку."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "Tomáš Fiala (Ukraine).jpg",
+        "fix": "У репозиторії немає запису про погодження цього фото. До випуску показати редакторові саме цей кадр і зафіксувати погодження."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Суд зобов'язав БЕБ відкрити справу щодо видавця «Української правди»",
+      "БЕБ за рішенням суду відкрило справу щодо видавця «Української правди»",
+      "Для перекладів: Ukrainian court orders probe into publisher of Ukrainska Pravda"
+    ],
+    "illustration": []
+  }
+}
