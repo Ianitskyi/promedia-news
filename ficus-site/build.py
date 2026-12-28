@@ -27,7 +27,8 @@ T = """<!DOCTYPE html>
 <title>@full@</title>
 <script>
 // Особистий ключ прибираємо з адреси до завантаження аналітики.
-{ const h = location.hash, m = /^#k=([a-z0-9]{24})$/.exec(h); window.FICUS_TEST = h === '#test'; if (m) { window.FICUS_KEY = m[1]; history.replaceState(null, '', location.pathname); } }
+{ const h = location.hash, m = /^#k=([a-z0-9]{24})$/.exec(h); window.FICUS_TEST = h === '#test'; if (m) { window.FICUS_KEY = m[1]; history.replaceState(null, '', location.pathname); }
+  const t = /^#t=([a-z0-9]{24})\\.([a-z0-9]{24})$/.exec(h); if (t) { window.FICUS_INVITE = [t[1], t[2]]; history.replaceState(null, '', location.pathname); } }
 </script>
 <meta name="description" content="@desc@">
 <meta property="og:type" content="website">
@@ -48,7 +49,7 @@ T = """<!DOCTYPE html>
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=5">
+<link rel="stylesheet" href="/style.css?v=6">
 </head>
 <body>
 <div id="app">
@@ -84,13 +85,14 @@ T = """<!DOCTYPE html>
 <div class="bar nav"><button id="prev" aria-label="@prev@">‹</button><span id="per"></span><button id="next" aria-label="@next@">›</button></div>
 <p id="tot"></p><p id="cnt"></p><div id="bars"></div>
 <div class="acts"><button id="add">@add@</button><button id="csv">@csv@</button></div>
+<div id="teams" class="acts"></div>
 <div id="list"></div>
 <p id="where"></p>
 <p id="foot">@foot@</p>
 </section>
 </div>
 <div id="modal"><form id="card" role="dialog" aria-modal="true" aria-labelledby="ct"></form></div>
-<script src="/app.js?v=5"></script>
+<script src="/app.js?v=6"></script>
 </body>
 </html>
 """

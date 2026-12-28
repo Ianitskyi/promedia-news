@@ -3,10 +3,14 @@
 // GET    /api/timer/:id?rev=N             → {rev, docs} або {rev}, якщо нічого не змінилося
 // POST   /api/timer/:id    {ops:[[k,v]]}  → {rev}; k: «state» або «e<час>», v: об'єкт або null (видалити)
 // DELETE /api/timer/:id                   → стирає всі дані
+// POST   /api/team              {who,name,cur,rate}  → спільний проєкт: {id, token, invite}
+// POST   /api/team/:id          {op, token|invite…}  → дії в проєкті, див. team()
+// Правило Андрія Яніцького (28.12.2026): керівник бачить години, ставки, суми й нотатки всіх; учасник — лише свої.
+// Тому відповідь учасникові не містить даних інших людей, крім імені керівника й назви проєкту.
 // Нотатки людей у журнали не пишемо.
 import { DurableObject } from "cloudflare:workers";
 
-const ID = /^[a-z0-9]{24}$/, OLD = /^[a-z0-9]{12}$/, ENTRY = /^e\d{10,16}$/, MAX = 20000;
+const ID = /^[a-z0-9]{24}$/, OLD = /^[a-z0-9]{12}$/, ENTRY = /^e\d{10,16}$/, MAX = 20000, CUR = ["₴", "€", "$", "£", "zł"];
 const json = (o, status = 200) => new Response(JSON.stringify(o), {
   status, headers: { "content-type": "application/json; charset=utf-8", "cache-control": "no-store", "referrer-policy": "no-referrer" },
 });
@@ -24,12 +28,21 @@ export function clean(k, v) {
     return e;
   }
   if (k !== "state") return undefined;
-  const r = v.run, projects = (Array.isArray(v.projects) ? v.projects : []).slice(0, 100).map((p) => ({ id: str(p?.id, 40), name: str(p?.name, 60), off: !!p?.off, rate: num(p?.rate, 0, 1e6, 0) })).filter((p) => p.id && p.name);
+  const r = v.run, projects = (Array.isArray(v.projects) ? v.projects : []).slice(0, 100).map((p) => ({ id: str(p?.id, 40), name: str(p?.name, 60), off: !!p?.off, rate: num(p?.rate, 0, 1e6, 0), ...(CUR.includes(p?.cur) ? { cur: p.cur } : {}), ...(ID.test(p?.team?.id || "") && ID.test(p?.team?.token || "") ? { team: { id: p.team.id, token: p.team.token, admin: !!p.team.admin } } : {}) })).filter((p) => p.id && p.name);
   if (!projects.length) return undefined;
   return {
-    work: num(v.work, 1, 180, 25), brk: num(v.brk, 1, 180, 5), long: num(v.long, 1, 180, 15), sound: v.sound !== false, cur: ["₴", "€", "$", "£", "zł"].includes(v.cur) ? v.cur : "₴", awake: !!v.awake, mode: v.mode === "free" ? "free" : "pomo", pid: str(v.pid, 40), projects,
+    work: num(v.work, 1, 180, 25), brk: num(v.brk, 1, 180, 5), long: num(v.long, 1, 180, 15), sound: v.sound !== false, cur: CUR.includes(v.cur) ? v.cur : "₴", awake: !!v.awake, mode: v.mode === "free" ? "free" : "pomo", pid: str(v.pid, 40), projects,
     run: r && ["work", "free", "water", "break"].includes(r.phase) ? { phase: r.phase, pid: str(r.pid, 40), start: num(r.start, 0, 9e12, 0), len: num(r.len, 0, 108e5, 0), paused: num(r.paused, 0, 9e12, 0), pausedMs: num(r.pausedMs, 0, 9e12, 0), speed: num(r.speed, 1, 150, 1), ok: num(r.ok, 0, 9e12, 0), hold: !!r.hold, from: num(r.from, 0, 9e12, 0), seg: num(r.seg, 0, 9e12, 0), eid: ENTRY.test(r.eid || "") ? r.eid : "" } : null,
   };
+}
+export function teamBody(v) {
+  const b = { op: str(v.op, 10), token: str(v.token, 24), invite: str(v.invite, 24), who: str(v.who, 60).trim(), name: str(v.name, 60).trim(), m: str(v.m, 12), cur: CUR.includes(v.cur) ? v.cur : "₴", rate: num(v.rate, 0, 1e6, 0), past: !!v.past, erase: !!v.erase, from: num(v.from, 0, 9e12, 0), to: num(v.to, 0, 9e12, 9e12) };
+  if (v.ops !== undefined) {
+    if (!Array.isArray(v.ops) || !v.ops.length || v.ops.length > 200) return null;
+    b.ops = v.ops.map((o) => (Array.isArray(o) && ENTRY.test(String(o[0])) ? [String(o[0]), clean(String(o[0]), o[1])] : ["", undefined]));
+    if (b.ops.some((o) => o[1] === undefined)) return null;
+  }
+  return b;
 }
 // Розмір зі старої гри (2, 4, 7 поливів) → стільки ж за новими порогами (3, 10, 25 сесій).
 export const bonusOf = (waters) => (waters >= 7 ? 25 : waters >= 4 ? 10 : waters >= 2 ? 3 : 0);
@@ -59,6 +72,59 @@ export class Ficus extends DurableObject {
     return { rev };
   }
   async wipe() { await this.ctx.storage.deleteAll(); }
+
+  // ——— Спільний проєкт: «t» — проєкт, «m:<id>» — людина, «x:<id>:<запис>» — її час ———
+  async found(b) {
+    const token = newId(), invite = newId(), m = newId().slice(0, 12);
+    await this.ctx.storage.put({ t: { name: b.name, cur: b.cur, def: b.rate, invite, rev: 1 }, ["m:" + m]: { who: b.who, rate: b.rate, token, admin: true, at: Date.now() } });
+    return { token, invite };
+  }
+  async team(b) {
+    const S = this.ctx.storage, t = await S.get("t");
+    if (!t) return { error: "not_found" };
+    const people = [...(await S.list({ prefix: "m:" }))].map(([k, v]) => ({ id: k.slice(2), ...v })), boss = people.find((x) => x.admin);
+    if (b.op === "peek" || b.op === "join") {
+      if (!b.invite || b.invite !== t.invite) return { error: "invite" };
+      if (b.op === "peek") return { name: t.name, owner: boss.who };
+      if (people.length >= 100) return { error: "full" };
+      const token = newId();
+      await S.put("m:" + newId().slice(0, 12), { who: b.who, rate: t.def, token, at: Date.now() });
+      return { token, name: t.name, rate: t.def, cur: t.cur };
+    }
+    const me = b.token && people.find((x) => !x.off && x.token === b.token);
+    if (!me) return { error: "denied" };
+    const save = ({ id, ...v }) => S.put("m:" + id, v), own = (id) => S.list({ prefix: `x:${id}:` });
+    if (b.op === "push") {
+      for (const [k, v] of b.ops) {
+        const key = `x:${me.id}:${k}`;
+        if (v === null) { await S.delete(key); continue; }
+        const old = await S.get(key); // ставку призначає керівник, тож із браузера учасника її не беремо
+        await S.put(key, { start: v.start, ms: v.ms, full: v.full, free: !!v.free, manual: !!v.manual, note: v.note, rate: old ? old.rate : me.rate });
+      }
+    } else if (b.op === "leave") {
+      if (me.admin) { await S.deleteAll(); return { ok: true }; }
+      if (b.erase) { const l = [...(await own(me.id)).keys()]; for (let i = 0; i < l.length; i += 128) await S.delete(l.slice(i, i + 128)); await S.delete("m:" + me.id); } else await save({ ...me, off: true, token: "" });
+      return { ok: true };
+    } else if (b.op !== "view") {
+      if (!me.admin) return { error: "denied" };
+      const who = b.m === "me" ? me : people.find((x) => x.id === b.m);
+      if (b.op === "rename") t.name = b.name;
+      else if (b.op === "invite") t.invite = newId();
+      else if (b.op === "def") t.def = b.rate;
+      else if (b.op === "rate" && who) {
+        who.rate = b.rate; await save(who);
+        if (b.past) for (const [k, v] of await own(who.id)) await S.put(k, { ...v, rate: b.rate });
+      } else if (b.op === "remove" && who && !who.admin) { who.off = true; who.token = ""; await save(who); }
+      else if (b.op === "report") {
+        const items = [];
+        for (const [k, v] of await S.list({ prefix: "x:" })) if (v.start >= b.from && v.start < b.to) items.push({ m: k.split(":")[1], ...v });
+        return { name: t.name, cur: t.cur, def: t.def, invite: t.invite, members: people.map(({ token, ...x }) => x), items };
+      } else return { error: "bad_op" };
+      await S.put("t", t);
+    }
+    const rates = {}; for (const [k, v] of await own(me.id)) rates[k.split(":")[2]] = v.rate;
+    return { name: t.name, owner: boss.who, cur: t.cur, rate: me.rate, rates };
+  }
 }
 
 function newId() {
@@ -71,7 +137,7 @@ export default {
     const url = new URL(req.url);
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(req);
     const [, name, id, extra] = url.pathname.split("/").filter(Boolean);
-    if (name !== "timer" || extra) return json({ error: "not_found" }, 404);
+    if ((name !== "timer" && name !== "team") || extra) return json({ error: "not_found" }, 404);
     if (req.method !== "GET") {
       const o = req.headers.get("origin"); // чужі сайти не пишуть від імені читача
       if (o && o !== url.origin) return json({ error: "origin" }, 403);
@@ -83,6 +149,18 @@ export default {
       try { body = JSON.parse(t || "{}") || {}; } catch { return json({ error: "bad_json" }, 400); }
     }
     const at = (key) => env.FICUS.get(env.FICUS.idFromName(key));
+    if (name === "team") {
+      if (req.method !== "POST") return json({ error: "method_not_allowed" }, 405);
+      const b = teamBody(body);
+      if (!b) return json({ error: "bad_request" }, 400);
+      if (!id) {
+        if (!b.name || !b.who) return json({ error: "bad_request" }, 400);
+        const key = newId(); return json({ id: key, ...(await at("g:" + key).found(b)) }, 201);
+      }
+      if (!ID.test(id) || !b.op || (b.op === "join" && !b.who) || (b.op === "rename" && !b.name) || (b.op === "push" && !b.ops)) return json({ error: "bad_request" }, 400);
+      const r = await at("g:" + id).team(b);
+      return json(r, !r.error ? 200 : r.error === "not_found" ? 404 : r.error === "full" ? 409 : r.error === "bad_op" ? 400 : 403);
+    }
     if (!id) {
       if (req.method !== "POST") return json({ error: "method_not_allowed" }, 405);
       const bonus = OLD.test(body.from || "") ? bonusOf(await at(body.from).oldWaters()) : 0, key = newId();
