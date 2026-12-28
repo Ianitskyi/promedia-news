@@ -1,0 +1,54 @@
+{
+  "slug": "ministerstvo-sotsialnoi-polityky-ide-z-telegram",
+  "title": "Міністерство соціальної політики йде з Telegram",
+  "excerpt": "Відомство пояснює рішення безпекою дітей. Про виплати й допомогу воно й далі розповідатиме на сайті та в інших соцмережах.",
+  "tags": [
+    "Новини",
+    "Telegram",
+    "соцмережі",
+    "SPRAVDI",
+    "5 канал",
+    "Центр прав людини ZMINA",
+    "Любов Цибульська"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2026-12-28",
+  "bodyMd": "Міністерство соціальної політики, сім'ї та єдності України 28 грудня оголосило, що припиняє роботу свого Telegram-каналу. Рішення відомство пояснює безпекою дітей.\n\nЗаяву [опублікували](https://t.me/MinSocUA/10867) в самому каналі, на який підписані майже 15,8 тисячі людей. Серед загроз для неповнолітніх в інтернеті міністерство називає кібербулінг, шантаж, сексуальну експлуатацію та вербування.\n\n==«Захист прав та інтересів дітей є одним із ключових пріоритетів Мінсоцполітики»==, — ідеться в заяві. Цей принцип, [пише «Детектор медіа»](https://detector.media/infospace/article/255005/2026-12-28-minsotspolityky-prypynylo-robotu-svogo-telegram-kanalu/), у міністерстві поширюють і на вибір платформ для спілкування з людьми.\n\nУ каналі розповідали, зокрема, про виплати родинам загиблих цивільних і компенсації тим, хто безоплатно прихистив переселенців. Відомство визнає, що для багатьох українців Telegram став звичним джерелом такої інформації. Тепер її шукайте на [сайті міністерства](https://www.msp.gov.ua/), у [Facebook](https://www.facebook.com/MLSP.gov.ua/), [Instagram](https://www.instagram.com/msp.ukraine/), [WhatsApp](https://whatsapp.com/channel/0029VbEhSKjDjiOltHlIUA11) та [Viber](https://invite.viber.com/?g2=AQASamgSh4e3L1PaNCYkoRy9MOtT%2BVFTjG7YDdnrE%2BxzwZG1TW51L5KfqZJ3XIi1).\n\nТого ж дня про вихід із Telegram [оголосив](https://news.promedia.report/article/tsentr-stratehichnykh-komunikatsii-ide-z-telegram) державний Центр стратегічних комунікацій, який веде портал SPRAVDI. Раніше так вирішили [«5 канал»](https://news.promedia.report/article/5-kanal-zakryvaie-svii-telegram-kanal), Центр прав людини [ZMINA](https://zmina.ua/event/zmina-prypynyaye-vesty-telegram-kanal/) та [Українська мережа за права дитини](https://detector.media/infospace/article/254910/2026-12-22-ukrainska-merezha-za-prava-dytyny-prypynyla-vesty-telegram-kanal-cherez-bezpekovi-ryzyky/).\n\n[Читайте також: Заборонити Telegram? Аргументи за і проти](https://news.promedia.report/article/zaboronyty-telegram-arhumenty-za-i-proty)\n\nСуперечка про месенджер загострилася після загибелі 13-річної Терези, доньки експертки зі стратегічних комунікацій **[Любові Цибульської](https://people.promedia.report/liubov-tsybulska)**. Мати пов'язує її смерть зі спільнотами в Telegram. Станом на 22 грудня поліція про такий зв'язок [не повідомляла](https://www.radiosvoboda.org/a/divchynka-tereza-zahybel-telehram/33925750.html), розслідування тривало.\n\n**Якщо вам або вашій дитині потрібна підтримка:**\n\n- [Національна гаряча лінія для дітей та молоді](https://www.unicef.org/ukraine/stories/hot-lines): **116 111** (з мобільного) або **0 800 500 225** (з мобільного чи стаціонарного), у будні з 12:00 до 20:00\n- Якщо життю загрожує небезпека — **112**\n\n---\n\n*За матеріалами Міністерства соціальної політики, сім'ї та єдності, «Детектора медіа», Радіо Свобода і ZMINA.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«майже 15,8 тисячі людей» — лічильник https://t.me/MinSocUA/10867 каналу, 28.12.2026 (15 797); «кібербулінг, шантаж, сексуальну експлуатацію та вербування» — та сама заява; «у будні з 12:00 до 20:00» — https://www.unicef.org/ukraine/stories/hot-lines"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Причину смерті подано як думку матері: «Мати пов'язує її смерть зі спільнотами в Telegram», додано «Станом на 22 грудня поліція про такий зв'язок»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Заява міністерства: https://t.me/MinSocUA/10867"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що читачі втрачають: «про виплати родинам загиблих цивільних і компенсації тим»; і що таке SPRAVDI: «державний Центр стратегічних комунікацій, який веде портал»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«доньки експертки зі стратегічних комунікацій» — ім'я й опис за https://people.promedia.report/liubov-tsybulska"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Дослівно лише цитата в лапках: «Захист прав та інтересів дітей є одним із ключових пріоритетів Мінсоцполітики»"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/minsotspolityky-vyviska.jpg",
+    "alt": "Синя вивіска з тризубом і написом «Міністерство соціальної політики України» на будівлі",
+    "sourceUrl": "https://detector.media/infospace/article/255005/2026-12-28-minsotspolityky-prypynylo-robotu-svogo-telegram-kanalu/",
+    "licence": "фото з медіа, на яке посилається новина; використано з посиланням",
+    "caption": {
+      "uk": "Вивіска міністерства з його попередньою назвою. Фото: [«Детектор медіа»](https://detector.media/infospace/article/255005/2026-12-28-minsotspolityky-prypynylo-robotu-svogo-telegram-kanalu/)."
+    }
+  },
+  "revision": "2026-12-28-v1"
+}
