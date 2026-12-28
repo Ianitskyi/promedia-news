@@ -1,0 +1,58 @@
+{
+ "slug": "madeleine-white",
+ "group": "intl",
+ "country": "Франція",
+ "kind": "other",
+ "name": {
+  "uk": "Мадлен Вайт",
+  "en": "Madeleine White"
+ },
+ "sort": {
+  "uk": "Вайт Мадлен",
+  "en": "White Madeleine"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "співзасновниця й головна редакторка Audiencers",
+  "en": "co-founder and editor-in-chief of Audiencers"
+ },
+ "summary": {
+  "uk": "Мадлен Вайт — співзасновниця й головна редакторка Audiencers, медіа для видавців, які заробляють на читачах.",
+  "en": "Madeleine White is co-founder and editor-in-chief of Audiencers, a publication for publishers that earn money from readers."
+ },
+ "bio": {
+  "uk": "Мадлен Вайт — співзасновниця й головна редакторка Audiencers. Це медіа 2022 року запустила компанія Poool, яка розробляє інструменти для передплати й членства. Пані Мадлен працює в Poool і пише про те, як видання залучають і утримують платних читачів. Для добірки Nieman Lab вона спрогнозувала, що найцікавіші новинки передплати у 2027 році не будуть пейволами.",
+  "en": "Madeleine White is co-founder and editor-in-chief of Audiencers, launched in 2022 by Poool, a company that develops subscription and membership tools. She works at Poool and writes about how publications attract and keep paying readers. For Nieman Lab, she predicted that the most interesting subscription launches of 2027 would not be paywalls."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "передплата й дохід від читачів"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Вайт"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://newsrewired.com/?p=106262",
+  "quote": "Madeleine White is VP of marketing at Poool and co-founder and editor-in-chief of The Audiencers"
+ },
+ "sources": [
+  {
+   "title": "Newsrewired: Madeleine White",
+   "url": "https://newsrewired.com/?p=106262"
+  },
+  {
+   "title": "Audiencers: About us",
+   "url": "https://theaudiencers.com/about-us/"
+  },
+  {
+   "title": "Nieman Lab: Subscriptions stop being about access",
+   "url": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/"
+  }
+ ],
+ "updated": "2026-12-28"
+}

@@ -7630,6 +7630,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "madeleine-white",
+    "tag": "Мадлен Вайт",
+    "aliases": [],
+    "name": {
+      "uk": "Мадлен Вайт",
+      "en": "Madeleine White"
+    },
+    "role": {
+      "uk": "співзасновниця й головна редакторка Audiencers",
+      "en": "co-founder and editor-in-chief of Audiencers"
+    },
+    "summary": {
+      "uk": "Мадлен Вайт — співзасновниця й головна редакторка Audiencers, медіа для видавців, які заробляють на читачах.",
+      "en": "Madeleine White is co-founder and editor-in-chief of Audiencers, a publication for publishers that earn money from readers."
+    }
+  },
+  {
     "slug": "mike-benz",
     "tag": "Майк Бенц",
     "aliases": [
