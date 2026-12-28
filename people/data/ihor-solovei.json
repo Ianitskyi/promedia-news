@@ -1,0 +1,51 @@
+{
+  "slug": "ihor-solovei",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Ігор Соловей",
+    "en": "Ihor Solovei"
+  },
+  "sort": {
+    "uk": "Соловей Ігор",
+    "en": "Solovei Ihor"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "керівник Центру стратегічних комунікацій та інформаційної безпеки",
+    "en": "head of Ukraine's Centre for Strategic Communications and Information Security"
+  },
+  "summary": {
+    "uk": "Український журналіст і міжнародний аналітик, із вересня 2021 року керує Центром стратегічних комунікацій та інформаційної безпеки.",
+    "en": "Ukrainian journalist and international affairs analyst who has headed the Centre for Strategic Communications and Information Security since September 2021."
+  },
+  "bio": {
+    "uk": "Працював в агентствах «Укрінформ» та «Інтерфакс-Україна», виданнях LB.ua й «Обозреватель», де був заступником головного редактора. Вісім років був кореспондентом «Укрінформу» в Москві. У 2015–2016 роках перевіряв факти для East StratCom Task Force — групи Євросоюзу, яка протидіє російській дезінформації.\n\nУ вересні 2021 року очолив Центр стратегічних комунікацій та інформаційної безпеки. 28 грудня 2026 року оголосив, що центр припиняє вести свої канали в Telegram."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Центр стратегічних комунікацій та інформаційної безпеки"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://focus.ua/uk/politics/492107-centr-strategicheskih-kommunikaciy-vozglavil-zhurnalist-igor-solovey",
+    "quote": "Центр стратегічних комунікацій очолив журналіст Ігор Соловей"
+  },
+  "sources": [
+    {
+      "title": "Новинарня: новий керівник Центру стратегічних комунікацій, 07.09.2021",
+      "url": "https://novynarnia.com/2021/09/07/centr-informbezpeky-solovey/"
+    },
+    {
+      "title": "Kyiv International Cyber Resilience Forum 2024: Ігор Соловей",
+      "url": "https://cyberforumkyiv.org/2024/ihor-solovei/"
+    },
+    {
+      "title": "Допис Ігоря Соловея про вихід центру з Telegram, 28.12.2026",
+      "url": "https://www.facebook.com/share/1EKVG46GUv/"
+    }
+  ],
+  "updated": "2026-12-28"
+}
