@@ -579,7 +579,7 @@ async function todayPart(env, part, args) {
 async function pulseAudience(env, args = {}) {
   const per = periodOf(args.days || args.start_date || args.end_date ? args : { days: 28 });
   const { filter, info } = await trafficFilter(env, [per.range], args.host || "", args.bots);
-  const rep = await audienceReport((body) => ga(env, "runReport", body).then(rowsOf), per.range, filter);
+  const rep = await audienceReport((body) => ga(env, "runReport", body).then(rowsOf), per.range, filter, allOf(args.host ? [exact("hostName", args.host)] : []));
   return { period: per.label, scope: args.host || "усі сайти ПроМедіа", ...rep, traffic_filter: info };
 }
 
