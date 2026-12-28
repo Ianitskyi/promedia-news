@@ -70,7 +70,9 @@
     "urgentQuote": "Одразу зараз",
     "session": "claude.ai, проєкт ProMedia News"
   },
-  "revision": "2026-12-28-saundtrek",
+  "pinned": true,
+  "pinnedUntil": "2027-01-02",
+  "revision": "2026-12-28-pin",
   "soundtrackApproval": {
     "name": "Андрій Яніцький",
     "role": "голова правління ГО «ПроМедіа»",
