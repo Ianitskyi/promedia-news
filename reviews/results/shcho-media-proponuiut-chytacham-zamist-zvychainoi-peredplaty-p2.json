@@ -1,0 +1,107 @@
+{
+  "slug": "shcho-media-proponuiut-chytacham-zamist-zvychainoi-peredplaty",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T00:23:05.460Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Повторна звірка підтвердила помилку про 270 сайтів. Плагіату не виявлено: переказ самостійний. Зі стилю — одне невдале дієслово. Після правок текст можна показувати редакторові.",
+    "factCheck": [
+      {
+        "claim": "Audiencers переглянула понад 270 таких сайтів",
+        "status": "wrong",
+        "evidence": "У джерелі «more than 270 paywalls»: рахували пейволи, а не сайти.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+        "fix": "Audiencers переглянула понад 270 пейволів, і близько 85% обіцяли читачеві одне: заплатіть — і читайте далі."
+      },
+      {
+        "claim": "Покупці приходять здебільшого з пошуку й соцмереж",
+        "status": "doubtful",
+        "evidence": "У джерелі «arrive via search or social», без «здебільшого».",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+        "fix": "прибрати «здебільшого»"
+      },
+      {
+        "claim": "«заплатити раз за одну статтю» (excerpt)",
+        "status": "unverifiable",
+        "evidence": "Nieman Lab пише про мікроплатежі й гнучкий доступ, але не каже, що продають саме одну статтю. Сторінку Audiencers про The Washington Post відкрити не вдалося.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+        "fix": "Хтось готовий платити разово, а хтось — стати членом спільноти довкола видання. Приклади The Washington Post, Condé Nast, SFGATE та The Economist."
+      },
+      {
+        "claim": "«Дорожче за передплату» / «платити більше за членство»",
+        "status": "doubtful",
+        "evidence": "Першоджерело: «The difference isn't price, it's direction». Рівень вищий, але порівняння цін немає.",
+        "sourceUrl": "https://theaudiencers.com/when-is-a-subscriber-more-than-a-subscriber-how-conde-nast-is-evolving-its-audience-strategy-with-membership/",
+        "fix": "**Вище за передплату — членство.**"
+      },
+      {
+        "claim": "До 50 разів більше грошей за весь час",
+        "status": "doubtful",
+        "evidence": "«lifetime value is up to 50 times a subscriber's» — це цінність клієнта за весь час. Суть передано, але «приносить» категоричніше за «up to»; чи це дохід, чи прибуток, джерело не уточнює.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+        "fix": "За весь час член спільноти може принести видавництву до 50 разів більше, ніж передплатник."
+      },
+      {
+        "claim": "Слово «друзі» сподобалося читачам більше",
+        "status": "doubtful",
+        "evidence": "Назва перемогла на тестах, але хто саме її оцінював, не сказано.",
+        "sourceUrl": "https://theaudiencers.com/why-sfgate-launched-an-app-instead-of-a-paywall-and-called-it-friends/",
+        "fix": "На тестах назва зі словом «друзі» обійшла варіанти «передплата» й «членство»."
+      },
+      {
+        "claim": "Audiencers — міжнародна спільнота",
+        "status": "doubtful",
+        "evidence": "Сама Audiencers називає себе медіа і спільнотою для фахівців видавничої справи; слова «міжнародна» на сторінці «Про нас» не знайдено.",
+        "sourceUrl": "https://theaudiencers.com/about-us/",
+        "fix": "співзасновниця Audiencers — медіа і спільноти для видавців, які заробляють на читачах"
+      },
+      {
+        "claim": "Прогноз: найцікавішими новинками 2027 року стануть саме такі пропозиції",
+        "status": "doubtful",
+        "evidence": "«In 2027, the most interesting subscription launches won't be paywalls» — лише про запуски передплати; «саме такі пропозиції» додано.",
+        "sourceUrl": "https://www.niemanlab.org/2026/12/subscriptions-stop-being-about-access/",
+        "fix": "==Найцікавіші новинки передплати у 2027 році, прогнозує пані Мадлен, не будуть пейволами.=="
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Нічого нового для нього не знімають",
+        "problem": "Ідеться й про аудіо, а його не «знімають».",
+        "fix": "Нічого нового для нього не створюють"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не підтверджує сказане",
+        "fragment": "понад 270 таких сайтів",
+        "fix": "У джерелі пейволи. Виправити текст і selfCheck."
+      },
+      {
+        "rule": "Копаємо до першого джерела",
+        "fragment": "Видавництво Condé Nast",
+        "fix": "Бажано поставити посилання на докладні матеріали Audiencers про кожен приклад: на них посилається сама авторка."
+      },
+      {
+        "rule": "Погодження ілюстрації",
+        "fragment": "Колишній будинок The Washington Post у Вашингтоні",
+        "fix": "Запису про погодження саме цього фото рецензент не знайшов. Підтвердити в редактора до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що члени діляться з видавництвом і даними.",
+        "why": "Джерело називає дані, відгуки й залученість; це пояснює різницю між членством і передплатою."
+      }
+    ],
+    "plagiarism": [],
+    "headlineOptions": [
+      "Не лише передплата. За що ще читачі платять медіа",
+      "Разова оплата, членство, застосунок. Що медіа продають замість звичайної передплати"
+    ],
+    "illustration": []
+  }
+}
