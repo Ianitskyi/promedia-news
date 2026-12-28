@@ -48,17 +48,17 @@ section h2{font-size:clamp(27px,7.8vw,40px)}
 <section id="cv" data-d style="--g:var(--or);--c:var(--navy)"><div class="in">
 <h2>Рік у медіа: що запам’ятала ProMedia</h2>
 <div class="yr"><b style="--i:1">20</b><i style="--i:2" role="img" aria-label="Команда The Kyiv Independent"></i><i style="--i:3" aria-hidden="true"></i><b style="--i:4">26</b></div>
-<p style="font-weight:600">Одинадцять екранів, чотири загадки й ваш власний заголовок наприкінці.</p>
+<p style="font-weight:600">Дванадцять екранів, п’ять загадок й ваш власний заголовок наприкінці.</p>
 <button class="go push" data-next>Почати</button><p class="src">На фото команда The Kyiv Independent. Фото: Богдана Фергюсон</p></div></section>
 
 <style>
-.ls{display:grid;gap:10px;margin-top:auto}
-.ls button{background:#fff;color:var(--navy);text-align:left;font-weight:700;font-size:clamp(15px,4.4vw,18px);line-height:1.25;padding:15px 18px;border-radius:12px;transition:background .15s}
+.ls{display:grid;gap:12px;margin-top:clamp(10px,3.5vh,34px)}
+.ls button{background:#fff;color:var(--navy);text-align:left;font-weight:700;font-size:clamp(15px,4.4vw,18px);line-height:1.25;padding:clamp(16px,2.7vh,24px) 18px;border-radius:12px;transition:background .15s}
 .ls button:active,.ls .sel{background:var(--or)}
 .v2 .ls .sel{background:var(--navy);color:#fff}
-.q::before{content:"?";position:absolute;right:-7vw;top:6vh;font-weight:900;font-size:min(88vw,440px);line-height:1;color:var(--m);transform:rotate(10deg)}
+.q::before{content:"?";position:absolute;right:0;bottom:0;font-weight:900;font-size:min(64vw,340px);line-height:.8;height:.8em;overflow:hidden;color:var(--m)}
 </style>
-<section class="q" data-gate="role" style="--g:var(--navy);--c:#fff;--m:#1b1a78"><div class="in"><h2>Хто ви?</h2><p>Від відповіді залежить порядок тем.</p><div class="ls" data-k="role"></div></div></section>
+<section class="q" data-gate="role" style="--g:var(--navy);--c:#fff;--m:#1b1a78"><div class="in"><h2>Хто ви?</h2><p>Від відповіді залежать питання, порядок тем і ваш заголовок.</p><div class="ls" data-k="role"></div></div></section>
 <section class="q v2" data-gate="tired" data-d style="--g:var(--or);--c:var(--navy);--m:#ffb950"><div class="in"><h2>Що втомило найбільше?</h2><div class="ls" data-k="tired"></div></div></section>
 
 <style>
@@ -83,8 +83,8 @@ section h2{font-size:clamp(27px,7.8vw,40px)}
 <section id="cr1" data-t="16" style="--g:#2b2a86;--c:#fff"><div class="in"><h2>Медіа втрачають бронювання</h2><div class="crd" id="crd" role="img" aria-label="19 карток, сім із них знову активні"></div><div class="big push">19</div><p>організацій 28 листопада втратили статус критичності, серед них «Українська правда», NV і «Ґвара Медіа». Без нього не можна бронювати працівників від мобілізації.</p><p>Мінкульт пояснює це новими критеріями. Сім організацій статус уже повернули, УП і NV на 16 грудня ще ні.</p><p class="src">ProMedia публічно закликала розслідувати тиск на «Українську правду». <a target="_blank" href="https://news.promedia.report/article/minkult-pozbavyv-statusu-krytychnosti-ukrainsku-pravdu-nv-i-gvaru-media">Читати новину</a></p></div></section>
 
 <style>
-.gs .a{display:none}.gs.ok .a{display:flex;flex-direction:column;gap:12px}.gs.ok .g{display:none}
-.g{display:flex;flex-direction:column;gap:16px;margin-top:auto}.g output{text-align:center}
+.gs .a{display:none}.gs.ok .a{display:flex;flex-direction:column;gap:12px}.gs.ok .g{display:none}#own.ok .a{flex:1}
+.g{display:flex;flex-direction:column;gap:16px;margin-block:auto}.g output{text-align:center}
 .joke{font-weight:600;font-size:15px}
 input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:48px;background:none;margin:0;touch-action:none}
 input[type=range]::-webkit-slider-runnable-track{height:12px;border-radius:8px;background:color-mix(in srgb,var(--c) 22%,transparent)}
@@ -108,7 +108,14 @@ input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;bac
 .mq{margin:0 -20px;overflow:hidden;font-weight:900;font-size:clamp(40px,12vw,64px);line-height:1.04;letter-spacing:-.04em;white-space:nowrap;height:32vh;color:#ffc673}
 .mq div{animation:mq 16s linear infinite;width:max-content}.mq div:nth-child(even){animation-direction:reverse}#sl.ok .mq{color:#e58f10;height:25vh}
 @keyframes mq{to{transform:translateX(-50%)}}#sl .big{font-size:clamp(44px,13.2vw,72px)}
+#own h2{font-size:clamp(25px,7vw,36px)}#own .v{background:var(--or);color:var(--navy)}#own .big{color:var(--or)}#owb{font-size:clamp(56px,17vw,100px)}#own .two button{color:var(--navy);min-height:64px}
+.sq{display:grid;grid-template-columns:repeat(var(--n),1fr);gap:5px}.sq i{aspect-ratio:1;border-radius:3px;background:#33327a}.sq .l{background:var(--or)}
+.ok .sq .l{animation:wl .4s backwards;animation-delay:calc(.3s + var(--i)*.04s)}
+.tg{display:flex;flex-wrap:wrap;gap:8px}.tg b{border:2px solid var(--vi);border-radius:10px;padding:9px 13px;font-size:15px}.tg .l{background:var(--or);border-color:var(--or);color:var(--navy)}.ok .tg b{animation:in .4s backwards;animation-delay:calc(.2s + var(--i)*.2s)}
 </style>
+<section class="gs" id="own" data-gate="own" style="--g:var(--navy);--c:#fff"><div class="in"><p class="joke"></p><h2 id="owh"></h2><div class="g" id="owg"></div>
+<div class="a"><div id="owp" aria-hidden="true"></div><p class="src" id="owc"></p><div class="big push" id="owb"></div><span class="v"></span><p id="owt"></p><p class="src"><span id="ows"></span><a id="owu" target="_blank" href="#">Читати новину</a></p></div></div></section>
+<style></style>
 <section class="gs" id="up" data-gate="up" data-d style="--g:#fff;--c:var(--navy)"><div class="in"><p class="joke"></p><h2>Скільки людей платять за «Українську правду»?</h2>
 <div class="g"><output class="big" id="upo">3 000</output><input type="range" id="upr" min="1000" max="20000" step="500" value="3000" aria-label="Кількість передплатників"><button class="go" data-ans="up">Це моя версія</button></div>
 <div class="a"><canvas id="dots" role="img" aria-label="10 022 крапки, кожна — один передплатник"></canvas><div class="big" id="upn">10 022</div><span class="v"></span><p>платні передплатники за сім місяців. Кожна крапка вгорі — одна людина.</p><p class="src">Допис Андрія Боборикіна, 8 грудня. <a target="_blank" href="https://news.promedia.report/article/ukrainska-pravda-nabrala-10-tysiach-platnykh-peredplatnykiv">Читати новину</a></p></div></div></section>
@@ -130,7 +137,7 @@ input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;bac
 .dl{display:flex;justify-content:space-between;gap:10px;font-size:13px;font-weight:600;border-bottom:3px solid var(--or);padding-bottom:9px}
 #cd .pg h2{font-size:clamp(27px,8.2vw,40px)}#cx{font-weight:500;line-height:1.42}
 .fr{border-radius:10px;overflow:hidden;background:var(--navy);color:#fff;display:grid;grid-template-columns:repeat(3,1fr)}
-.fr div{padding:14px 5px;text-align:center;font-size:12.5px;line-height:1.25}.fr b{display:block;font-weight:900;font-size:clamp(20px,6vw,30px);line-height:1.15;color:var(--or)}
+.fr div{padding:14px 5px;text-align:center;font-size:12.5px;line-height:1.25}.fr b{display:block;font-weight:900;font-size:clamp(16px,5vw,25px);line-height:1.25;color:var(--or);white-space:nowrap}
 .fr.has{display:block;height:24vh}.fr img{width:100%;height:100%;object-fit:cover;display:block}
 #lb{display:grid;place-items:center;min-height:48px;border-radius:12px;border:2px solid var(--navy);font-weight:700;cursor:pointer;text-align:center}
 #ph{position:absolute;opacity:0;width:1px;height:1px}#ph:focus-visible+#lb{outline:3px solid var(--navy);outline-offset:2px}
@@ -144,17 +151,21 @@ input[type=range]::-moz-range-thumb{width:32px;height:32px;border-radius:50%;bac
 
 <script>{
 const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)],still=matchMedia('(prefers-reduced-motion:reduce)').matches;
-const O={role:[['rep','Журналістка / журналіст'],['ed','Редакторка / редактор'],['com','Комунікаційниця / комунікаційник'],['pub','Видавчиня / видавець'],['biz','Медіапідприємиця / медіапідприємець']],
+const O={role:[['act','Активістка / активіст'],['jr','Журналістка / журналіст'],['com','Комунікаційниця / комунікаційник'],['rd','Я просто почитати новини']],
 tired:[['dl','Дедлайни'],['nw','Самі новини'],['ai','Тексти від ШІ'],['mt','Наради']]};
-const R={rep:['Репортерський випуск',['sl','ai','ki','up'],'Поки ви були в полі, у мережі з’явилося нове слово.'],
-ed:['Редакторський випуск',['sl','up','ki','ai'],'Це слово ви, мабуть, уже комусь викреслювали.'],
-com:['Випуск для комунікацій',['ki','sl','up','ai'],'Ось хто вміє працювати зі спільнотою.'],
-pub:['Видавничий випуск',['up','ki','ai','sl'],'Почнімо з того, що вам сниться: з передплати.'],
-biz:['Діловий випуск',['ki','up','ai','sl'],'Почнімо з грошей. Точніше, з тих, хто їх дає.']};
-const T={dl:['Дедлайн минув, а текст ще живий','Цього року «майже готово» прозвучало частіше, ніж «доброго ранку».'],
-nw:['Стрічка скінчилася. Людина встояла','Прочитано все. Навіть те, що не варто було.'],
-ai:['Жива людина серед згенерованих текстів','Відрізняє текст ШІ від людського з першого речення. Іноді з першого тире.'],
-mt:['Ця нарада могла бути листом','А лист міг би бути мовчанням.']};
+const R={act:['Активістський випуск',['up','ki','sl','ai']],jr:['Журналістський випуск',['ai','up','sl','ki']],com:['Випуск для комунікацій',['sl','ki','up','ai']],rd:['Читацький випуск',['ki','sl','ai','up']]};
+/* Власне питання для кожної ролі. n/k — квадратики в ілюстрації: усього / виділено */
+const Q={
+act:{h:'Скільки з 50 найпопулярніших онлайн-медіа показують, хто їх фінансує?',min:0,max:50,step:1,val:25,ok:16,d:4,big:'16',suf:'',n:50,k:16,c:'16 із 50 медіа показують, звідки гроші',st:['16 із 50','онлайн-медіа показують, звідки гроші'],p:'Повністю прозорих серед них лише шість, ще десять прозорі частково. Торік частка була такою самою.',src:'Дослідження ІМІ, 18 листопада.',u:'imi-lyshe-16-iz-50-onlain-media-rozkryvaiut-finansuvannia'},
+jr:{h:'Скільки справ проти медіа цього року мають ознаки тиску на редакцію?',min:0,max:40,step:1,val:20,ok:9,d:2,big:'9',suf:'',n:39,k:32,c:'32 із 39 розглянутих справ за 12 років медіа виграли',st:['9 справ','з ознаками тиску на редакції'],p:'Це найбільше за 2015–2026 роки. Але є й добра новина: коли суд розглядає таку справу по суті, медіа здебільшого виграють.',src:'Підрахунок ІМІ, грудень.',u:'ukrainski-media-rekordno-poterpaiut-vid-yurydychnykh-pozoviv-u-2026-rotsi'},
+com:{h:'Скільки коментарів написали боти під відео українських новин?',min:1,max:20,step:1,val:3,ok:8,d:2,big:'8 млн+',suf:' млн',n:100,k:1,c:'1 зі 100 акаунтів, які коментують, — бот',st:['8 млн+','коментарів написали боти'],p:'Стільки назбиралося від початку великої війни до жовтня 2026 року. Дослідники вивчили 116 українських каналів на YouTube.',src:'Дослідження Texty.org.ua.',u:'boty-napysaly-ponad-8-milioniv-komentariv-pid-video-ukrainskykh-novyn'},
+rd:{h:'Що The New York Times купує за 330 мільйонів доларів?',opt:['Кіностудію','Соцмережу для кіноманів','Книжкове видавництво','Стримінг музики'],ok:'Соцмережу для кіноманів',big:'Letterboxd',c:'Покупки The New York Times',st:['$330 млн','за соцмережу для кіноманів'],tags:['Wirecutter','Wordle','The Athletic','Letterboxd'],p:'Там люди ведуть щоденники переглянутих фільмів. Раніше газета купила огляди товарів, гру зі словами та спортивне видання.',src:'The New York Times Company, 7 грудня.',u:'the-new-york-times-kupuie-letterboxd-za-330-milioniv-dolariv'}};
+const T={
+jr:{dl:'Дедлайн минув, а текст ще живий',nw:'Стрічка скінчилася. Репортаж триває',ai:'Жива людина серед згенерованих текстів',mt:'Новину проґавили: була нарада'},
+com:{dl:'Пресреліз пішов у п’ятницю о 18:00',nw:'Кризу скасовано. До понеділка',ai:'Чатбот написав, людина переписала',mt:'Погоджено після сьомої правки'},
+act:{dl:'Заявку подано за хвилину до півночі',nw:'Новини погані, плакати готові',ai:'Петицію підписали живі люди',mt:'Коаліція домовилася про наступну зустріч'},
+rd:{dl:'Дедлайн зачекає, тут новини',nw:'Дочитано до кінця. Це подвиг',ai:'Чатбот старався, читач помітив',mt:'Усі новини прочитано просто на нараді'}},
+X={dl:'Цього року «майже готово» прозвучало частіше, ніж «доброго ранку».',nw:'Прочитано все. Навіть те, що не варто було.',ai:'Відрізняє текст ШІ від людського з першого речення. Іноді з першого тире.',mt:'Усе це могло бути листом. А лист міг би бути мовчанням.'};
 for(const b of $$('.ls[data-k]'))b.innerHTML=O[b.dataset.k].map(([v,t])=>`<button data-v="${v}"><span>${t}</span></button>`).join('');
 $('#cnd').innerHTML=Array.from({length:24},(_,i)=>`<i style="--i:${i}"></i>`).join('');
 $('#win').innerHTML=Array.from({length:341},(_,i)=>{const k=Math.floor(i/28),l=7+(i*17%5)*4;return `<i style="--l:${l}px;--i:${k}"${k<12&&i===k*28+(k*11)%23+2?' class="l"':''}></i>`}).join('');
@@ -171,32 +182,36 @@ function pause(p){if(p===st.classList.contains('pz'))return;st.classList.toggle(
 function go(i){if(i<0||i>=seq.length)return;clearTimeout(tm);left=0;at=0;n=i;const s=seq[n];
  all.forEach(e=>{e.classList.toggle('on',e===s);e.inert=e!==s});s.scrollTop=0;
  $$('#bars i').forEach((b,j)=>b.className=j<n?'d':'');$('#top').toggleAttribute('data-d',s.hasAttribute('data-d'));
- const auto=s.dataset.t&&!still;$('#pz').style.display=auto?'':'none';run(auto?+s.dataset.t:0);if(s.id==='cd')card();calm=s.hasAttribute('data-quiet');level()}
-function order(){const o=(R[S.role]||R.ed)[1],g=o.map(i=>$('#'+i));seq=[...all.slice(0,6),...g,$('#cd')];g.forEach((e,i)=>e.querySelector('.joke').textContent=i?['','А тепер спробуйте вгадати це.','Далі складніше.','І останнє.'][i]:(R[S.role]||R.ed)[2]);bars()}
+ const auto=s.dataset.t&&!still;$('#pz').style.display=auto?'':'none';run(auto?+s.dataset.t:0);if(s.id==='cd')card();{const was=calm;calm=s.hasAttribute('data-quiet');slow=was&&s.id==='cr1'}level()}
+function order(){const o=S.role||'rd',g=['own',...R[o][1]].map(i=>$('#'+i));seq=[...all.slice(0,6),...g,$('#cd')];g.forEach((e,i)=>e.querySelector('.joke').textContent=['Питання саме для вас.','А тепер спробуйте вгадати це.','Далі складніше.','Майже фініш.','І останнє.'][i]);own(Q[o]);bars()}
+function own(q){const e=$('#own'),f=x=>fmt(x)+q.suf;e.classList.remove('ok');$('#owh').textContent=q.h;$('#owg').innerHTML=q.opt?`<div class="two">${q.opt.map(t=>`<button data-ans="own">${t}</button>`).join('')}</div>`:`<output class="big" id="owo">${f(q.val)}</output><input type="range" id="ownr" min="${q.min}" max="${q.max}" step="${q.step}" value="${q.val}" aria-label="${q.h}"><button class="go" data-ans="own" style="--b:var(--or);--bc:var(--navy)">Це моя версія</button>`;
+ if(!q.opt)$('#ownr').oninput=v=>$('#owo').textContent=f(v.target.value);
+ $('#owp').innerHTML=q.tags?q.tags.map((t,i)=>`<b${i===3?' class="l"':''} style="--i:${i}">${t}</b>`).join(''):Array.from({length:q.n},(_,i)=>`<i${i<q.k?' class="l"':''} style="--i:${i}"></i>`).join('');
+ $('#owp').className=q.tags?'tg':'sq';$('#owp').style.setProperty('--n',q.n===100?20:q.n===39?13:10);$('#owc').textContent=q.c;$('#owb').textContent=q.big;$('#owb').style.fontSize=q.opt?'min(13.4vw,76px)':'';$('#owt').textContent=q.p;$('#ows').textContent=q.src+' ';$('#owu').href='https://news.promedia.report/article/'+q.u}
 function count(el,to,suf){if(still){el.textContent=fmt(to)+suf;return}const t0=performance.now();(function f(t){const k=Math.min(1,Math.max(0,(t-t0)/1800)),e=1-(1-k)**3;el.textContent=fmt(Math.round(to*e))+suf;if(k<1)requestAnimationFrame(f)})(t0)}
 function dots(){const c=$('#dots'),w=c.clientWidth,h=c.clientHeight,d=Math.min(devicePixelRatio||1,2),N=10022;c.width=w*d;c.height=h*d;const x=c.getContext('2d');x.scale(d,d);let col=Math.ceil(Math.sqrt(N*w/h));while(Math.ceil(N/col)*w/col>h)col++;const s=w/col,cs=['#0d0c5c','#ffac33','#7e7ac4','#0d0c5c'];let i=0;
  (function f(){const e=still?N:Math.min(N,i+95);for(;i<e;i++){x.fillStyle=cs[(i*7+(i>>5))%4];x.beginPath();x.arc((i%col+.5)*s,h-(Math.floor(i/col)+.5)*s,s*.34,0,7);x.fill()}if(i<N)requestAnimationFrame(f)})()}
-function answer(k,b){if(S[k]!==undefined)return;const pick=k==='ai'||k==='sl',v=pick?b.textContent:+$('#'+k+'r').value;
- const ok=pick?v===(k==='ai'?'Newsweek':'Слопаганда'):k==='up'?Math.abs(v-10022)<=2000:Math.abs(v-75)<=10;S[k]=ok;const s=$('#'+k);s.classList.add('ok');
- s.querySelector('.v').textContent=ok?'Влучно!':pick?`Ваша версія: ${v}`:`Ваша версія: ${fmt(v)}${k==='ki'?'%':''}`;
+function answer(k,b){if(S[k]!==undefined)return;const q=k==='own'?Q[S.role||'rd']:0,pick=k==='ai'||k==='sl'||!!q.opt,v=pick?b.textContent:+$('#'+k+'r').value;
+ const ok=q?(q.opt?v===q.ok:Math.abs(v-q.ok)<=q.d):pick?v===(k==='ai'?'Newsweek':'Слопаганда'):k==='up'?Math.abs(v-10022)<=2000:Math.abs(v-75)<=10;S[k]=ok;const s=$('#'+k);s.classList.add('ok');
+ s.querySelector('.v').textContent=ok?'Влучно!':pick?`Ваша версія: ${v}`:`Ваша версія: ${fmt(v)}${k==='ki'?'%':q?q.suf:''}`;
  if(k==='sl')mq('слопаганда');if(k==='up'){dots();count($('#upn'),10022,'')}if(k==='ki')count($('#kin'),75,'%')}
 /* Музика: файл поруч зі сторінкою. Порожньо — сторіз без звуку й без кнопки. */
 const MUSIC='music.mp3',VOL=.4,LOOP=57.4505; // LOOP — довжина петлі в секундах; кінець файлу повторює початок, тож шва не чути
-let ac,mg,mute=false,calm=false;try{mute=localStorage.getItem('pm-mediarik-mute')==='1'}catch{}
+let ac,mg,mute=false,calm=false,slow=false;try{mute=localStorage.getItem('pm-mediarik-mute')==='1'}catch{}
 $('#snd').hidden=!MUSIC;
 function music(){if(!MUSIC)return;if(!ac){const A=self.AudioContext||self.webkitAudioContext;if(!A)return;ac=new A;mg=ac.createGain();mg.gain.value=0;mg.connect(ac.destination);
  fetch(MUSIC).then(r=>{if(!r.ok)throw 0;return r.arrayBuffer()}).then(b=>new Promise((y,n)=>ac.decodeAudioData(b,y,n))).then(b=>{const o=ac.createBufferSource();o.buffer=b;o.loop=true;o.loopStart=.2;o.loopEnd=.2+LOOP;o.connect(mg);o.start()}).catch(()=>$('#snd').hidden=true)}
  ac.resume();level()}
 function level(){$('#sw').setAttribute('d',mute?'M16 9.5l5 5M21 9.5l-5 5':'M15.5 9a4.2 4.2 0 0 1 0 6M18.3 6.2a8.2 8.2 0 0 1 0 11.6');$('#snd').setAttribute('aria-label',mute?'Увімкнути музику':'Вимкнути музику');
- if(!ac)return;const t=ac.currentTime,on=st.classList.contains('on')&&!mute&&!calm;mg.gain.cancelScheduledValues(t);mg.gain.setTargetAtTime(on?VOL:0,t,on?.8:.45)}
+ if(!ac)return;const t=ac.currentTime,open=st.classList.contains('on'),on=open&&!mute&&!calm,g=mg.gain,v=g.value;g.cancelScheduledValues(t);g.setValueAtTime(v,t);if(on)g.setTargetAtTime(VOL,slow?t+3:t,slow?4:1);else g.setTargetAtTime(0,t,open&&!mute?1.7:.15)}
 function hush(){level();if(ac)setTimeout(()=>{if(!st.classList.contains('on'))ac.suspend()},900)}
 document.addEventListener('visibilitychange',()=>{if(ac)document.hidden?ac.suspend():st.classList.contains('on')&&ac.resume()});
-$('#snd').onclick=()=>{mute=!mute;try{localStorage.setItem('pm-mediarik-mute',mute?'1':'0')}catch{}level()};
-const score=()=>['up','ki','ai','sl'].filter(k=>S[k]).length;
+$('#snd').onclick=()=>{mute=!mute;slow=false;try{localStorage.setItem('pm-mediarik-mute',mute?'1':'0')}catch{}level()};
+const score=()=>['own','up','ki','ai','sl'].filter(k=>S[k]).length;
 let pic=null,shots=0;function render(){pic=null;const k=++shots;shot().then(p=>{if(k===shots)pic=p}).catch(()=>{})}
-function card(){const t=T[S.tired]||T.nw;$('#cr').textContent=(R[S.role]||R.ed)[0];$('#ct').textContent=t[0];$('#cx').textContent=`${t[1]} Вгадано ${score()} з 4.`;render()}
-const ST=[['10 022','платять за «Українську правду»'],['75%','бюджету The Kyiv Independent від читачів'],['+1300%','частіше кажуть «слопаганда»']];
-function stats(){$('#fr').classList.remove('has');$('#fr').innerHTML=ST.map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('')}
+function card(){const o=S.role||'rd',q=S.tired||'nw';if(!url)stats();else ST[0]=Q[o].st;$('#cr').textContent=R[o][0];$('#ct').textContent=T[o][q];$('#cx').textContent=`${X[q]} Вгадано ${score()} з 5.`;render()}
+let ST=[['',''],['10 022','платять за «Українську правду»'],['+1300%','частіше кажуть «слопаганда»']];
+function stats(){ST[0]=Q[S.role||'rd'].st;$('#fr').classList.remove('has');$('#fr').innerHTML=ST.map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join('')}
 /* сторінка для шредера: заголовок нашої новини й рядки тексту */
 document.fonts.load('900 60px Montserrat','Ж').finally(()=>{const c=document.createElement('canvas');c.width=900;c.height=760;const x=c.getContext('2d');x.fillStyle='#fff';x.fillRect(0,0,900,760);x.fillStyle='#ffac33';x.fillRect(40,40,820,10);x.fillStyle='#0d0c5c';x.font='900 66px Montserrat,Arial';['Проти OpenAI подали','перший груповий','позов від медіа'].forEach((t,i)=>x.fillText(t,40,128+i*72));for(let k=0;k<3;k++)for(let j=0;j<22;j++){x.fillStyle=k===1&&j<9?'#7e7ac4':'#0d0c5c55';if(k===1&&j<9){if(!j)x.fillRect(320,318,260,172)}else x.fillRect(40+k*280,318+j*20,j%7===6?150:260,9)}$('#shr').style.setProperty('--pg',`url(${c.toDataURL()})`)});
 function reset(){S={};mq('??? слово року');stats();$$('.gs').forEach(e=>e.classList.remove('ok'));$$('.sel').forEach(e=>e.classList.remove('sel'));$('#ph').value='';if(url)URL.revokeObjectURL(url);url='';$('#lb').textContent='Додати своє фото';pause(false);order();go(0)}
@@ -215,7 +230,7 @@ async function shot(){await Promise.all(['900','800','700','600'].map(w=>documen
  box(90,y,900,h,40,'#fff');x.fillStyle=N;F(900,84);x.fillText('Медіарік 2026',150,y+120);F(600,32);x.fillText($('#cr').textContent,150,y+184);x.textAlign='right';x.fillText($('#cdt').textContent,930,y+184);x.textAlign='left';x.fillStyle=O;x.fillRect(150,y+206,780,7);
  x.fillStyle=N;F(800,96);y+=318;for(const l of t){x.fillText(l,150,y);y+=104}y-=62;
  box(150,y,780,ph,26,N);if(im){const a=780/ph,b=im.width/im.height,sw=b>a?im.height*a:im.width,sh=b>a?im.height:im.width/a;x.save();x.clip();x.drawImage(im,(im.width-sw)/2,(im.height-sh)*.3,sw,sh,150,y,780,ph);x.restore()}
- else ST.forEach(([a,b],i)=>{const m=280+i*260;x.textAlign='center';x.fillStyle=O;F(900,54);x.fillText(a,m,y+92);x.fillStyle='#fff';F(600,25);wrap(b,220).forEach((l,k)=>x.fillText(l,m,y+140+k*32));x.textAlign='left'});
+ else ST.forEach(([a,b],i)=>{const m=280+i*260;x.textAlign='center';x.fillStyle=O;F(900,46);x.fillText(a,m,y+92);x.fillStyle='#fff';F(600,25);wrap(b,220).forEach((l,k)=>x.fillText(l,m,y+140+k*32));x.textAlign='left'});
  y+=ph+72;x.fillStyle=N;F(600,38);for(const l of d){x.fillText(l,150,y);y+=54}
  x.textAlign='center';F(800,46);x.fillText('promedia.report',W/2,H-110);
  return new Promise(k=>c.toBlob(k,'image/png'))}
