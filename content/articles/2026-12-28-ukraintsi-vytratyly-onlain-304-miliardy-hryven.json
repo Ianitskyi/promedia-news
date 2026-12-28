@@ -1,0 +1,80 @@
+{
+  "slug": "ukraintsi-vytratyly-onlain-304-miliardy-hryven",
+  "title": "Українці за рік витратили онлайн 304 мільярди гривень. Дослідження EVO",
+  "excerpt": "Ринок зріс на 18%, але насамперед через дорожчі покупки: покупців побільшало лише на 1,5%.",
+  "bodyMd": "За 2026 рік українці витратили на товари й послуги в інтернеті 304 мільярди гривень. Так оцінює ринок компанія EVO, власниця маркетплейсів Prom, Bigl і Shafa.\n\nЦе на 18% більше, ніж торік, свідчить [щорічне дослідження Prom](https://docs.google.com/presentation/d/1YjwyzSCWUYgPnzcICNm5JlD2PgKkwpQLZknpJHmAhfI/htmlpresent). ==Ринок зріс насамперед через дорожчі покупки: середній чек збільшився на 13%, до 1497 гривень.== Кількість покупців зросла лише на 1,5%. У середньому кожен зробив 18 замовлень за рік, на 3% більше.\n\nЧерез інтернет купують 11,3 мільйона українців. 2022 року, коли почалося повномасштабне вторгнення Росії, їх поменшало з 11 до 8,5 мільйона. Торік покупців стало більше, ніж було 2021-го. Частка онлайну в роздрібній торгівлі за рік не змінилася – 10%.\n\nНа самому Prom найчастіше замовляли техніку й електроніку, товари для авто й мото та для дому. Серед трендових запитів року в Google – генератор, зарядна станція, інвертор і акумулятор.\n\nЗа даними EVO, які [наводить «Межа»](https://mezha.ua/news/how-much-ukrainians-spend-online-in-2026-318650/), поради щодо покупок у чатботів зі штучним інтелектом питають чотири з десяти українців. Кого й як опитували, видання не уточнює.\n\n2027 року, за прогнозом EVO, українським маркетплейсам стане легше змагатися із закордонними. Зараз посилки з-за кордону вартістю до 150 євро звільнені від податку на додану вартість. У жовтні Верховна Рада [ухвалила зміни](https://www.rada.gov.ua/en/print/275984.html), які скасовують цю пільгу для покупок на закордонних майданчиках: податок платитиме сам маркетплейс. Нові правила запрацюють [не раніше 1 липня 2027 року й лише після рішення уряду](https://news.dtkt.ua/taxation/pdv/115576-pdv-na-posilki-do-150-jevro-z-1-lipnia-2027-roku-opublikovano-zakoni).\n\n---\n\n*За матеріалами EVO, «Межі», Верховної Ради України та «Дебету-Кредиту».*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "rubric": "Новини",
+  "tags": [
+    "Новини",
+    "дослідження",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "url": "/img/news/onlain-pokupky-noutbuk-kartka-unsplash.jpg",
+    "sourceUrl": "https://unsplash.com/de/fotos/person-die-einen-laptop-benutzt-und-eine-karte-besitzt-Q59HmzK38eQ",
+    "licence": "Unsplash License",
+    "alt": "Людина за ноутбуком тримає в руці банківську картку",
+    "caption": {
+      "uk": "Ілюстративне фото: покупка в інтернеті. Фото: rupixen / Unsplash.",
+      "en": "Illustrative photo: shopping online. Photo: rupixen / Unsplash.",
+      "crh": "İllüstrativ fotoresim: internette satın aluv. Fotoresim: rupixen / Unsplash."
+    },
+    "altEn": "A person at a laptop holding a bank card",
+    "altCrh": "Noutbuk başında oturğan insan elinde bank kartasını tuta",
+    "approved": {
+      "by": "Андрій Яніцький",
+      "at": "2026-12-28T18:02:00+02:00",
+      "quote": "Ок (у відповідь на «Погоджуєте текст і це фото на обкладинку?»)"
+    }
+  },
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "auto",
+  "tts": false,
+  "revision": "2026-12-28-v3",
+  "preparedAt": "2026-12-28",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«середній чек збільшився на 13%, до 1497 гривень» — слайд 4 презентації EVO, https://docs.google.com/presentation/d/1YjwyzSCWUYgPnzcICNm5JlD2PgKkwpQLZknpJHmAhfI/htmlpresent; «не раніше 1 липня 2027 року» — https://news.dtkt.ua/taxation/pdv/115576-pdv-na-posilki-do-150-jevro-z-1-lipnia-2027-roku-opublikovano-zakoni"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Так оцінює ринок компанія EVO» — цифри подано як оцінку учасника ринку, а не як статистику; «насамперед через дорожчі покупки» — перевірено множенням: 1,13 × 1,03 × 1,015 = 1,18"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Цифри звірено з відкритою презентацією EVO: https://docs.google.com/presentation/d/1YjwyzSCWUYgPnzcICNm5JlD2PgKkwpQLZknpJHmAhfI/htmlpresent; ухвалення змін — сайт Верховної Ради: https://www.rada.gov.ua/en/print/275984.html. Частки «чотири з десяти українців» у презентації немає, тому джерелом названо «Межу»: https://mezha.ua/news/how-much-ukrainians-spend-online-in-2026-318650/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«власниця маркетплейсів Prom, Bigl і Shafa» — пояснено, хто така EVO; «2022 року, коли почалося повномасштабне вторгнення Росії» — пояснено спад"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у новині не названо; компанію й видання названо як у джерелах: «власниця маркетплейсів Prom, Bigl і Shafa»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст складено за слайдами власними словами: «Торік покупців стало більше, ніж було 2021-го» — висновок із ряду 11 млн (2021) і 11,1 млн (2025)"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрито: https://docs.google.com/presentation/d/1YjwyzSCWUYgPnzcICNm5JlD2PgKkwpQLZknpJHmAhfI/htmlpresent — слайди EVO; https://mezha.ua/news/how-much-ukrainians-spend-online-in-2026-318650/ — новина «Межі»; https://www.rada.gov.ua/en/print/275984.html — ухвалення змін 15 жовтня; https://news.dtkt.ua/taxation/pdv/115576-pdv-na-posilki-do-150-jevro-z-1-lipnia-2027-roku-opublikovano-zakoni — дата й умова про рішення уряду"
+    }
+  ],
+  "titleEn": "Ukrainians spent 304 billion hryvnias online in a year, marketplace owner EVO estimates",
+  "excerptEn": "Ukraine's online market grew by 18%, but mainly because purchases cost more: the number of shoppers rose by only 1.5%.",
+  "bodyMdEn": "In 2026, Ukrainians spent 304 billion hryvnias on goods and services online. That is the estimate of EVO, the Ukrainian company that owns the marketplaces Prom, Bigl and Shafa.\n\nThis is 18% more than last year, according to [Prom's annual study](https://docs.google.com/presentation/d/1YjwyzSCWUYgPnzcICNm5JlD2PgKkwpQLZknpJHmAhfI/htmlpresent). ==The market grew mainly because purchases became more expensive: the average order rose by 13% to 1,497 hryvnias.== The number of shoppers increased by only 1.5%. On average, each of them placed 18 orders during the year, 3% more than before.\n\nIn Ukraine, 11.3 million people shop online. In 2022, when Russia launched its full-scale invasion, their number fell from 11 million to 8.5 million. Last year there were more shoppers than in 2021. The online share of retail trade did not change over the year and stands at 10%.\n\nOn Prom itself, people most often ordered electronics and appliances, goods for cars and motorcycles, and goods for the home. The year's trending Google searches included generators, power stations, inverters and batteries.\n\nAccording to EVO data [cited by the Ukrainian tech outlet Mezha](https://mezha.ua/news/how-much-ukrainians-spend-online-in-2026-318650/), four in ten Ukrainians ask AI chatbots for shopping advice. The outlet does not specify who was surveyed or how.\n\nIn 2027, EVO forecasts, it will become easier for Ukrainian marketplaces to compete with foreign ones. Parcels from abroad worth up to 150 euros are currently exempt from value added tax. In October, Ukraine's parliament, the Verkhovna Rada, [adopted changes](https://www.rada.gov.ua/en/print/275984.html) that abolish this exemption for purchases on foreign platforms: the marketplace itself will pay the tax. The new rules will take effect [no earlier than 1 July 2027, and only after a government decision](https://news.dtkt.ua/taxation/pdv/115576-pdv-na-posilki-do-150-jevro-z-1-lipnia-2027-roku-opublikovano-zakoni).\n\n---\n\n*Based on materials from EVO, Mezha, the Verkhovna Rada of Ukraine and Debet-Kredyt.*\n\n*This text was generated automatically to a brief by the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinalılar bir yılda internette 304 milliard grivna masraf ettiler. EVO tedqiqatı",
+  "excerptCrh": "Bazar 18% östi, amma epsinden evel satın aluvlar paalılaşqanı içün: alıcılar sayısı tek 1,5% arttı.",
+  "bodyMdCrh": "2026 senesi ukrayinalılar internette mal ve hızmetlerge 304 milliard grivna masraf ettiler. Prom, Bigl ve Shafa marketpleyslerniñ saibi olğan EVO şirketi bazarnı böyle qıymetley.\n\n[Promnıñ yıllıq tedqiqatına](https://docs.google.com/presentation/d/1YjwyzSCWUYgPnzcICNm5JlD2PgKkwpQLZknpJHmAhfI/htmlpresent) köre, bu keçken yıldan 18% ziyade. ==Bazar epsinden evel satın aluvlar paalılaşqanı içün östi: ortalama çek 13% artıp, 1497 grivnağa yetti.== Alıcılar sayısı tek 1,5% arttı. Er biri yıl devamında ortalama 18 sımarış yaptı, bu 3% ziyade.\n\nUkrayinada internet vastasınen 11,3 million insan mal satın ala. 2022 senesi, Rusiyeniñ keniş ölçüli istilâsı başlağanda, olarnıñ sayısı 11 milliondan 8,5 millionğa tüşti. Keçken yıl alıcılar 2021 senesindekinden ziyade oldı. Perakende ticarette onlayn-satuvlarnıñ payı bir yıl içinde deñişmedi – 10%.\n\nPromnıñ özünde eñ çoq tehnika ve elektronika, avto ve moto malları ve ev içün mallar sımarlandı. Googleda yılnıñ trend qıdıruvları arasında – generator, zarâdlav stantsiyası, invertor ve akkumulâtor.\n\n[«Mezha» neşiri ketirgen](https://mezha.ua/news/how-much-ukrainians-spend-online-in-2026-318650/) EVO malümatına köre, on ukrayinalıdan dördü satın aluvlar aqqında suniy zekâ çatbotlarından tevsiye soray. Kimden ve nasıl soralğanını neşir açıqlamay.\n\nEVO tahminine köre, 2027 senesi ukrain marketpleyslerine çetel marketpleysleri ile rekabet etmek qolaylaşacaq. Şimdi çetelden kelgen, qıymeti 150 evroğa qadar olğan posılkalar qoşulğan qıymet vergisinden azat etile. Oktâbr ayında Ukrayina Yuqarı Radası çetel platformalarındaki satın aluvlar içün bu imtiyaznı lâğu etken [deñişmelerni qabul etti](https://www.rada.gov.ua/en/print/275984.html): vergini marketpleysniñ özü töleycek. Yañı qaideler [2027 senesi iyülniñ 1-nden evel degil ve tek ükümetniñ qararından soñ](https://news.dtkt.ua/taxation/pdv/115576-pdv-na-posilki-do-150-jevro-z-1-lipnia-2027-roku-opublikovano-zakoni) işlep başlaycaq.\n\n---\n\n*EVO, «Mezha», Ukrayina Yuqarı Radası ve «Debet-Kredit» malümatları esasında.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T18:02:00+02:00",
+    "quote": "Ок",
+    "session": "https://claude.ai/code/session_01Xiv7Eg2qAeGqJUtuXCA57H"
+  },
+  "publishAt": "2026-12-29T12:00:00+02:00"
+}
