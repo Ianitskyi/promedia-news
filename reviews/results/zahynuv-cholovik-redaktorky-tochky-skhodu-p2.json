@@ -1,0 +1,78 @@
+{
+  "slug": "zahynuv-cholovik-redaktorky-tochky-skhodu",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T18:19:28.360Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкові зауваження першого проходу внесено правильно. Нових фактичних помилок в українському тексті немає, він звучить природно й тактовно; правок до нього немає. Обидві цитати збігаються з текстом «Точки Сходу»; сам допис у Facebook у цьому проході не відкривався. Допис поліції та статті «Детектора медіа» й ІМІ звірено через переказ сторінок, а не повний текст. Дрібні правки стосуються лише перекладів: точність цитати кримськотатарською, назва ProMedia, примітка про автогенерацію. Обидва фото переглянуто: зміст відповідає підписам; особи на обкладинці візуально не встановлювалися. Кримськотатарську має вичитати носій мови.",
+    "factCheck": [
+      {
+        "claim": "Про час і місце прощання повідомлять згодом, пише «Детектор медіа»",
+        "status": "confirmed",
+        "evidence": "У статті: «Про час та місце прощання з Віталієм повідомлять згодом». Атрибуцію виправлено.",
+        "sourceUrl": "https://detector.media/infospace/article/255008/2026-12-28-rosiyskyy-dron-vluchyv-u-budynok-redaktorky-tochky-skhodu-valentyny-donchevskoi-v-kyievi-ii-cholovik-zagynuv/",
+        "fix": ""
+      },
+      {
+        "claim": "Пані Валентина була біля вікна, її оглушило, вона не поранена; брат у сусідній кімнаті, ампутовано частину ноги",
+        "status": "confirmed",
+        "evidence": "Є в «Точці Сходу».",
+        "sourceUrl": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+        "fix": ""
+      },
+      {
+        "claim": "Колонія в окупованій Оленівці на Донеччині",
+        "status": "confirmed",
+        "evidence": "Суспільне: на тимчасово окупованій території Донецької області.",
+        "sourceUrl": "https://suspilne.media/282959-okupanti-zaavili-pro-obstril-vipravnoi-kolonii-v-olenivci/",
+        "fix": ""
+      },
+      {
+        "claim": "CRH: «parçalar meni aylanıp keçti»",
+        "status": "doubtful",
+        "evidence": "Означає «обійшли мене», а в цитаті «перелетіли мене».",
+        "sourceUrl": "https://cxid.media/news/my-mriialy-pro-nove-zhyttia-razom-unaslidok-rosiyskoi-ataky-na-kyiv-zahynuv-cholovik-nashoi-kolehy-valentyny-donchevskoi/",
+        "fix": "parçalar üstümden uçıp keçti"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "ruslar onı tuttılar ve bir aydan ziyade … koloniyada tuttılar",
+        "problem": "CRH: двічі те саме дієслово для «затримали» і «тримали»",
+        "fix": "ruslar onı yaqaladılar ve bir aydan ziyade … koloniyada tuttılar"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Примітка про автогенерацію (EN): стандарт і відповідність українській",
+        "fragment": "This text was prepared with the help of AI based on primary sources.",
+        "fix": "This text was generated automatically based on a brief from the NGO ProMedia."
+      },
+      {
+        "rule": "Примітка про автогенерацію (CRH): стандарт і відповідність українській",
+        "fragment": "Bu metin SZ yardımı ile ilk menbalarğa köre azırlandı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.",
+        "fix": "Bu metin ProMedia İCT-niñ texnik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti."
+      },
+      {
+        "rule": "Глосарій CRH: ГО «ПроМедіа» = ProMedia İCT",
+        "fragment": "ProMedia Valentyna Donchevskağa ve onıñ ailesine taziyesini bildire.",
+        "fix": "ProMedia İCT Valentyna Donchevskağa ve onıñ ailesine taziyesini bildire."
+      },
+      {
+        "rule": "ГО «ПроМедіа» при першій згадці (EN)",
+        "fragment": "ProMedia extends its condolences",
+        "fix": "The Ukrainian NGO ProMedia extends its condolences"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "У Києві від удару російського дрона загинув чоловік редакторки «Точки Сходу»"
+    ],
+    "illustration": []
+  }
+}
