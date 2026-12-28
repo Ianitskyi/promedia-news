@@ -1,0 +1,44 @@
+{
+ "slug": "otong-surasman",
+ "group": "intl",
+ "country": "Індонезія",
+ "kind": "other",
+ "name": {
+  "uk": "Отонг Сурасман",
+  "en": "Otong Surasman"
+ },
+ "sort": {
+  "uk": "Сурасман Отонг",
+  "en": "Surasman Otong"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження медіа й комунікації; кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta",
+  "en": "media and communication research; Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta"
+ },
+ "summary": {
+  "uk": "Серед авторів дослідження про те, як дизайн журналістики даних може працювати на авторитет влади (Frontiers in Communication, 2026). Місце роботи: кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta.",
+  "en": "Co-author of a study on how data journalism design can bolster the authority of those in power (Frontiers in Communication, 2026). Affiliation: Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta."
+ },
+ "bio": {
+  "uk": "Отонг Сурасман — серед авторів статті «Естетика досягнень» про індонезійську журналістику даних, яку 23 грудня 2026 року опублікував журнал Frontiers in Communication. Місце роботи, зазначене в статті: кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta.\n\nДослідження розбирає інтерактивний проєкт Kompas.com про подолання крайньої бідності й описує «інфографічний фасад» — інфографіку, у якій є логотипи та оформлення, але немає чисел.",
+  "en": "Otong Surasman is a co-author of \"The aesthetics of achievement\", an article on Indonesian data journalism published by Frontiers in Communication on 23 December 2026. Affiliation stated in the article: Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta.\n\nThe study examines a Kompas.com interactive project on eliminating extreme poverty and describes the \"infographic facade\": an infographic with logos and styling but no figures."
+ },
+ "facts": [
+  [
+   "Установа",
+   "Кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Arbi A., Musyarrofah U., Surasman O., Saraka M. Y. The aesthetics of achievement: chromatic and typographic legitimation in Indonesia's extreme-poverty data journalism. Frontiers in Communication, 2026",
+   "url": "https://doi.org/10.3389/fcomm.2026.1944509"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1944509/full",
+  "quote": "Otong Surasman and Muh. Yahya Saraka"
+ },
+ "updated": "2026-12-28"
+}

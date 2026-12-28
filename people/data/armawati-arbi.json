@@ -1,0 +1,44 @@
+{
+ "slug": "armawati-arbi",
+ "group": "intl",
+ "country": "Індонезія",
+ "kind": "other",
+ "name": {
+  "uk": "Армаваті Арбі",
+  "en": "Armawati Arbi"
+ },
+ "sort": {
+  "uk": "Арбі Армаваті",
+  "en": "Arbi Armawati"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження медіа й комунікації; кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті",
+  "en": "media and communication research; Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta"
+ },
+ "summary": {
+  "uk": "Серед авторів дослідження про те, як дизайн журналістики даних може працювати на авторитет влади (Frontiers in Communication, 2026). Місце роботи: кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті.",
+  "en": "Co-author of a study on how data journalism design can bolster the authority of those in power (Frontiers in Communication, 2026). Affiliation: Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta."
+ },
+ "bio": {
+  "uk": "Армаваті Арбі — серед авторів статті «Естетика досягнень» про індонезійську журналістику даних, яку 23 грудня 2026 року опублікував журнал Frontiers in Communication. Місце роботи, зазначене в статті: кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті.\n\nДослідження розбирає інтерактивний проєкт Kompas.com про подолання крайньої бідності й описує «інфографічний фасад» — інфографіку, у якій є логотипи та оформлення, але немає чисел.",
+  "en": "Armawati Arbi is a co-author of \"The aesthetics of achievement\", an article on Indonesian data journalism published by Frontiers in Communication on 23 December 2026. Affiliation stated in the article: Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta.\n\nThe study examines a Kompas.com interactive project on eliminating extreme poverty and describes the \"infographic facade\": an infographic with logos and styling but no figures."
+ },
+ "facts": [
+  [
+   "Установа",
+   "Кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Arbi A., Musyarrofah U., Surasman O., Saraka M. Y. The aesthetics of achievement: chromatic and typographic legitimation in Indonesia's extreme-poverty data journalism. Frontiers in Communication, 2026",
+   "url": "https://doi.org/10.3389/fcomm.2026.1944509"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2026.1944509/full",
+  "quote": "Armawati Arbi, Umi Musyarrofah"
+ },
+ "updated": "2026-12-28"
+}
