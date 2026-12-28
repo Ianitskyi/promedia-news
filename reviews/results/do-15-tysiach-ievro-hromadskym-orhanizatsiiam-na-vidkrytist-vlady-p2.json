@@ -1,0 +1,116 @@
+{
+  "slug": "do-15-tysiach-ievro-hromadskym-orhanizatsiiam-na-vidkrytist-vlady",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T12:28:20.453Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичну помилку про «одне з трьох» виправлено, умови конкурсу збігаються з джерелом. Лишається одна умова перед випуском: людина має відкрити сторінку «Рубрики» і звірити примітку про фінансування. Я підтвердив лише, що стаття з такою адресою й темою існує; тексту примітки не бачив (сторінку закрито через robots, пошук повернув лише заголовки). На цьому твердженні тримаються друге речення excerpt і абзац про приклад 2025 року. Якщо примітки немає або вона каже інше, це обов'язкова правка. Сторінки OGP і КМУ прочитано під час проходу 1 як переказ із короткими цитатами, не як повний текст.",
+    "factCheck": [
+      {
+        "claim": "До 15 тисяч євро; Україна, Молдова, Вірменія; планують підтримати по два-три проєкти; гроші ЄС; дедлайн 31 січня 2027 року",
+        "status": "confirmed",
+        "evidence": "Up to EUR 15,000; Armenia, Moldova and Ukraine; два-три проєкти на країну; «supported by the European Union»; 31 January 2027, 23:59 CET.",
+        "sourceUrl": "https://www.opengovpartnership.org/eu-for-integrity-programme-for-the-eastern-partnership/2027-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкт має працювати на одну або кілька з трьох цілей",
+        "status": "confirmed",
+        "evidence": "«one or more of the following objectives»; три цілі передано правильно.",
+        "sourceUrl": "https://www.opengovpartnership.org/eu-for-integrity-programme-for-the-eastern-partnership/2027-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Хто може податися, відшкодування витрат, внесок 10%, строки проєкту, відбір у березні-квітні, 00:59 1 лютого за Києвом",
+        "status": "confirmed",
+        "evidence": "Усе збігається з умовами. Узимку CET = UTC+1, Київ = UTC+2.",
+        "sourceUrl": "https://www.opengovpartnership.org/eu-for-integrity-programme-for-the-eastern-partnership/2027-grants/",
+        "fix": ""
+      },
+      {
+        "claim": "Тоді фінансування отримали десять організацій, з них три українські",
+        "status": "doubtful",
+        "evidence": "Десять організацій, зокрема три українські, перемогли саме в конкурсі «Civil Society Innovations for Open Government». Але в тому самому повідомленні OGP ідеться про 15 грантоотримувачів: ще п'ять, із них три українські, відібрали за окремим конкурсом. Без уточнення цифра розходиться зі сторінкою за посиланням.",
+        "sourceUrl": "https://www.opengovpartnership.org/news/innovating-open-government-across-the-eastern-partnership/",
+        "fix": "«Тоді в такому самому конкурсі перемогли десять організацій, з них три українські.»"
+      },
+      {
+        "claim": "«Інститут успішного міста» запропонував залучати людей до боротьби з корупцією за допомогою мультимедіа",
+        "status": "confirmed",
+        "evidence": "Institute of Successful City: мультимедійні інструменти для залучення громадян до боротьби з корупцією.",
+        "sourceUrl": "https://www.opengovpartnership.org/news/innovating-open-government-across-the-eastern-partnership/",
+        "fix": ""
+      },
+      {
+        "claim": "В онлайн-медіа «Рубрика» вийшов спецпроєкт інституту, підготовлений коштом ЄС у межах ініціативи «Відкритого Уряду»",
+        "status": "unverifiable",
+        "evidence": "WebFetch: robots_disallowed. Три розширені пошуки знайшли статтю, але дали лише заголовок, без примітки про фінансування. За selfCheck, автор прочитав примітку в пошуковій видачі; я цього повторити не зміг.",
+        "sourceUrl": "https://rubryka.com/article/yak-vidpravyty-zapyt-na-publichnu-informatsiyu/",
+        "fix": "Відкрити сторінку в браузері й зберегти дослівну примітку в selfCheck. Не збігається — прибрати речення й другу частину excerpt."
+      },
+      {
+        "claim": "Там пояснюють, як подати запит на публічну інформацію",
+        "status": "confirmed",
+        "evidence": "Заголовок статті за цією адресою: «Громадяни — контролюють: як відправити запит на публічну інформацію?». Підтверджено лише за заголовком у пошуку.",
+        "sourceUrl": "https://rubryka.com/article/yak-vidpravyty-zapyt-na-publichnu-informatsiyu/",
+        "fix": ""
+      },
+      {
+        "claim": "Редакція з власною або партнерською громадською організацією теж може спробувати",
+        "status": "doubtful",
+        "evidence": "Логічний висновок редакції, але читач не бачить, що це не умова конкурсу.",
+        "sourceUrl": "https://www.opengovpartnership.org/eu-for-integrity-programme-for-the-eastern-partnership/2027-grants/",
+        "fix": "«Медіа в умовах окремо не згадано, але редакція може податися через власну або партнерську громадську організацію.»"
+      },
+      {
+        "claim": "OGP створено 2011 року; Україна долучилася того ж року; у червні 2026-го затверджено сьомий план дій на 2026–2027 роки",
+        "status": "confirmed",
+        "evidence": "OGP About: 2011. КМУ: «долучилася у 2011 році», «Це вже сьомий план дій», затверджено 17 червня 2026 року.",
+        "sourceUrl": "https://www.kmu.gov.ua/news/kabinet-ministriv-ukrainy-zatverdyv-novyi-plan-dii-z-vprovadzhennia-initsiatyvy-partnerstvo-vidkrytyi-uriad",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Серед переможців 2025 року є організація, яка випустила спецпроєкт у «Рубриці».",
+        "problem": "Читач excerpt не зрозуміє, навіщо йому це знати: зв'язок із можливістю для медіа не названо.",
+        "fix": "«Податися може й редакція, яка має власну або партнерську громадську організацію.»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не вдалося підтвердити",
+        "fragment": "примітка англійською під текстом, прочитано з пошукової видачі",
+        "fix": "Додати дослівну цитату примітки після перегляду самої сторінки."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "До 15 тисяч євро громадським організаціям на відкритість влади: дедлайн 31 січня",
+        "fix": "У перекладах, SEO-заголовках і метаописах назвати країни: «Up to €15,000 for NGOs in Ukraine, Moldova and Armenia to promote open government: deadline 31 January». Український заголовок міняти не треба."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати зразок теми листа: «EOI – Civil Society Grants 2027 – [Country] – [Name of Organisation]».",
+        "why": "Організатор вимагає певного формату, а в тексті цього немає. Не обов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "До 15 тисяч євро громадським організаціям на відкритість влади: дедлайн 31 січня",
+      "До 15 тисяч євро на контроль за обіцянками влади: дедлайн 31 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто візуально під час проходу 1, адреса файлу не змінилася. Новий підпис і alt відповідають кадру: групове фото, видно банер EU for Integrity Programme. Подію, дату й автора знімка не встановлено, підпис їх і не заявляє. За повідомленням координатора, редактор погодив обкладинку 28.12.2026 о 14:22; самого погодження я не бачив, а підпис уточнено вже після нього, тож новий підпис варто показати редакторові.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Оригінал з автором і ліцензією варто пошукати в OGP."
+      }
+    ]
+  }
+}
