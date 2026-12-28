@@ -22,9 +22,12 @@
     "Гульсум Халілова"
   ],
   "cover": {
-    "commonsFile": "IGasprinskiy.jpg",
-    "width": 1600,
-    "alt": "Ісмаїл Гаспринський",
+    "url": "/img/news/ismail-hasprynskyi-horyzontalne.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ismail_Gaspirali.jpg",
+    "licence": "суспільне надбання (Вікісховище)",
+    "alt": "Портрет Ісмаїла Гаспринського: чоловік із сивим волоссям і вусами",
+    "altEn": "Portrait of Ismail Gasprinsky, a man with grey hair and a moustache",
+    "altCrh": "İsmail Gasprinskiyniñ portreti: çal saçlı ve mıyıqlı adam",
     "caption": {
       "uk": "Ісмаїл Гаспринський, знімок до 1914 року, автор невідомий. Фото: Вікісховище, суспільне надбання.",
       "en": "Ismail Gasprinsky, photograph taken before 1914, photographer unknown. Photo: Wikimedia Commons, public domain.",
@@ -38,7 +41,7 @@
   "weekendOk": true,
   "weekendOkReason": "Андрій Яніцький у чаті 03.12.2026 о 20:05: «На 10 квітня можна передбачити» — День кримськотатарської журналістики, субота",
   "publishAt": "2027-04-10T07:00:00+03:00",
-  "revision": "2026-12-07-qa",
+  "revision": "2026-12-28-horyzontalna-obkladynka",
   "bodyCommons": {
     "first": {
       "file": "Газеты «Терджиман (Переводчик)» (1883-1918 ) Perevodchik 10. 04. 1883 №1.jpg",
