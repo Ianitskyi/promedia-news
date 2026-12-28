@@ -1,0 +1,69 @@
+{
+  "slug": "yaponske-slovo-roku-gyurareru",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T23:59:12.188Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Прохід 2, без нових вебзвернень: виправлений текст звірено з доказами, зібраними на проході 1. Усі обов'язкові правки внесено точно, нових фактичних помилок і внутрішніх суперечностей немає. Заголовок і «пан ШІ» лишено за рішенням редакції; заголовок узагальнює вибір одного видавництва, але лід, підзаголовок і речення «Це не єдине японське слово року» це пояснюють. Погодження фото обкладинки редактором за файлом не видно: перевірити до випуску.",
+    "factCheck": [
+      {
+        "claim": "ішлося не просто про вік, а про спільно прожите життя",
+        "status": "confirmed",
+        "evidence": "Відповідає 単に高齢であることを表現しているのでもない",
+        "sourceUrl": "https://www.nippon.com/ja/articles/-/58243",
+        "fix": ""
+      },
+      {
+        "claim": "кількість надісланих пропозицій не вирішальна",
+        "status": "confirmed",
+        "evidence": "Відповідає 投稿数は14通で18位 і критерію закріплення в мові",
+        "sourceUrl": "https://dictionary.sanseido-publ.co.jp/shingo/2026/best10/Preferenceall.html",
+        "fix": ""
+      },
+      {
+        "claim": "«фізичний ШІ»: штучний інтелект, що діє в реальному світі, наприклад керує роботами чи безпілотними автомобілями",
+        "status": "confirmed",
+        "evidence": "AI systems capable of perceiving, judging, and acting in the physical world, such as self-driving cars, robots, and drones",
+        "sourceUrl": "https://www.nippon.com/en/articles/-/58275",
+        "fix": ""
+      },
+      {
+        "claim": "Riku-Ryu, прізвисько пари фігуристів Ріку Міури та Рюїчі Кіхари, олімпійських чемпіонів 2026 року",
+        "status": "confirmed",
+        "evidence": "りくりゅう (Riku-Ryū); золото в парному катанні, Мілан–Кортіна 2026",
+        "sourceUrl": "https://www.nippon.com/en/articles/-/58193",
+        "fix": ""
+      },
+      {
+        "claim": "японські працівники потенційно менше піддаються впливу ШІ",
+        "status": "confirmed",
+        "evidence": "lower exposure to AI compared to their counterparts in other advanced economies",
+        "sourceUrl": "https://www.imf.org/en/Publications/WP/Issues/2025/09/19/The-Impact-of-Aging-and-AI-on-Japan-s-Labor-Market-Challenges-and-Opportunities-570528",
+        "fix": ""
+      },
+      {
+        "claim": "Видавництво Оксфордського університету оголосило переможця 1 грудня",
+        "status": "confirmed",
+        "evidence": "Збігається з новиною ProMedia",
+        "sourceUrl": "https://news.promedia.report/article/slopaganda-slovo-2026-roku-za-versiieiu-oksfordskoho-slovnyka",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "який редагує один зі словників Sanseido, пригадав, як у молодості пояснював слово, яке означає «стара дружина»",
+        "problem": "Два підрядні з «який/яке» в одному реченні. Необов'язково.",
+        "fix": "який редагує один зі словників Sanseido, пригадав, як у молодості пояснював слово зі значенням «стара дружина»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
