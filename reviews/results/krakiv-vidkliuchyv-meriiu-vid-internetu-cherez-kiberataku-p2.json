@@ -1,0 +1,118 @@
+{
+  "slug": "krakiv-vidkliuchyv-meriiu-vid-internetu-cherez-kiberataku",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-28T01:05:39.111Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти про мерію, застосунок, паркування й дані підтверджують повні тексти сторінок krakow.pl. Висновок МЗС Польщі підтверджено переказами в кількох медіа; саму сторінку gov.pl відкрити не вдалося. Потрібні три дрібні правки в останньому абзаці. Фото звірено візуально: файл ідентичний знімку на сайті міста. Погодження цього фото редактором у наданих матеріалах не видно, воно потрібне до випуску.",
+    "factCheck": [
+      {
+        "claim": "Кібератака 23–24 грудня, відключення від інтернету, погодження з CSIRT NASK, співпраця з поліцією, більшість онлайн-послуг не працює",
+        "status": "confirmed",
+        "evidence": "Усе є в повідомленні міста від неділі, 27 грудня.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html",
+        "fix": ""
+      },
+      {
+        "claim": "Істотні обмеження: документи, довідки, рішення, каси, пошта, телефон; лише невідкладні справи; строк відновлення невідомий",
+        "status": "confirmed",
+        "evidence": "Місто пише про «istotne ograniczenia» саме в цих послугах і про неможливість назвати термін.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html",
+        "fix": ""
+      },
+      {
+        "claim": "Реєстрація авто й водіїв працює, реєстрацію народжень призупинили",
+        "status": "confirmed",
+        "evidence": "Послуги Wydział Ewidencji Pojazdów i Kierowców доступні; реєстрацію народжень тимчасово призупинено.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html",
+        "fix": ""
+      },
+      {
+        "claim": "Проїзні чинні, від 28 грудня досить підтвердження покупки",
+        "status": "confirmed",
+        "evidence": "Підходить лист про покупку або банківське підтвердження платежу.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351193,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_okazac_bilet_okresowy_.html",
+        "fix": ""
+      },
+      {
+        "claim": "Паркування можна оплатити в інших застосунках",
+        "status": "confirmed",
+        "evidence": "Місто наводить перелік із семи застосунків.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351196,1912,komunikat,ograniczenia_w_dzialaniu_aplikacji_mkrakow___jak_oplacic_parkowanie_.html",
+        "fix": ""
+      },
+      {
+        "claim": "Немає ознак шифрування чи масового знищення; більшість систем справна; персональні дані не виключено, однозначного підтвердження немає",
+        "status": "confirmed",
+        "evidence": "Місто пише про «przesłane informacje», які могли містити персональні дані. Текст передає це обережно й коректно.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html",
+        "fix": ""
+      },
+      {
+        "claim": "29 грудня 2025 року атаковано щонайменше 30 вітрових і сонячних електростанцій та велику ТЕЦ",
+        "status": "confirmed",
+        "evidence": "Звіт CERT Polska.",
+        "sourceUrl": "https://cert.pl/en/posts/2026/01/incident-report-energy-sector-2025/",
+        "fix": ""
+      },
+      {
+        "claim": "МЗС: з дуже високою ймовірністю це зробив 16-й центр ФСБ",
+        "status": "confirmed",
+        "evidence": "Формулу «z bardzo wysokim prawdopodobieństwem» передають ekoszalin.pl (заява від 14 грудня 2026 року) і zero.pl. Першоджерело gov.pl не відкрилося, тож дослівно не звірено.",
+        "sourceUrl": "https://ekoszalin.pl/artykul/31243-Po-cyberatakach-na-Orlen-i-Tauron-rzad-reaguje-19-rekomendacji-dla-panstwowych-spolek-Minister-ostrzega-przed-nowym-zagrozeniem",
+        "fix": ""
+      },
+      {
+        "claim": "Зв'язку між тими атаками й подіями в Кракові влада не називала.",
+        "status": "unverifiable",
+        "evidence": "Перевірено лише повідомлення мерії; твердження про всю «владу» ширше за перевірені джерела.",
+        "sourceUrl": "https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html",
+        "fix": "У своїх повідомленнях мерія не пов'язує кібератаку в Кракові з тими подіями."
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Твердження не сильніше за джерело",
+        "fragment": "Польські установи й підприємства вже зазнавали великих кібератак.",
+        "fix": "Польська енергетика вже зазнавала великої кібератаки. (Наведений приклад стосується лише енергетики, не установ.)"
+      },
+      {
+        "rule": "Не пишемо «ми не знайшли…»; твердження не ширше за перевірене",
+        "fragment": "Зв'язку між тими атаками й подіями в Кракові влада не називала.",
+        "fix": "У своїх повідомленнях мерія не пов'язує кібератаку в Кракові з тими подіями."
+      },
+      {
+        "rule": "Абревіатуру пояснюємо при першій згадці",
+        "fragment": "16-й центр ФСБ Росії",
+        "fix": "16-й центр Федеральної служби безпеки (ФСБ) Росії"
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Краків відключив мерію від інтернету через кібератаку",
+        "fix": "У перекладених заголовках назвати країну, наприклад: Kraków, Poland, takes city hall offline after cyberattack"
+      },
+      {
+        "rule": "Кожне зображення погоджується окремо",
+        "fragment": "/img/news/2026-12-28-krakiv-meriia-palats-velopolskykh.jpg",
+        "fix": "Перед випуском отримати погодження саме цього фото й записати його дослівно; у наданих матеріалах його не видно."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажання додати свіжіший приклад: 17 грудня 2026 року кібератаки зазнав Orlen. Джерело для посилання — повідомлення самої компанії.",
+        "why": "Це ближчий у часі контекст, ніж атака 2025 року. Не обов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Краків відключив мерію від інтернету через кібератаку",
+      "Мерія Кракова працює без інтернету після кібератаки"
+    ],
+    "illustration": []
+  }
+}
