@@ -45,19 +45,18 @@
       ".pm-mdr{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3%,32px);width:100%;flex:none;margin:0 0 24px;padding:clamp(18px,3.4%,34px);border-radius:8px;background:#ffac33;color:#0d0c5c;font-family:Montserrat,Arial,sans-serif;cursor:pointer;text-align:left}" +
       ".pm-mdr:focus-visible{outline:3px solid #0d0c5c;outline-offset:3px}" +
       ".pm-mdr div{display:flex;flex-direction:column;align-items:flex-start;gap:12px}" +
-      ".pm-mdr strong{font-size:clamp(38px,4.6vw,62px);font-weight:900;line-height:1;letter-spacing:-.04em}" +
+      ".pm-mdr strong{font-size:clamp(46px,5vw,68px);font-weight:900;line-height:1;letter-spacing:-.04em}" +
       ".pm-mdr span{font-size:17px;font-weight:600;line-height:1.4}" +
       ".pm-mdr i{margin-top:auto;padding:14px 24px;border-radius:12px;background:#0d0c5c;color:#fff;font-style:normal;font-weight:700;font-size:16px;line-height:1.2}" +
-      ".pm-mdr em{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:clamp(110px,12vw,165px);gap:8px;font-style:normal}" +
+      ".pm-mdr em{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:clamp(92px,8.6vw,124px);gap:8px;font-style:normal}" +
       ".pm-mdr b,.pm-mdr u{display:grid;place-items:center;border-radius:12px;text-decoration:none}" +
-      ".pm-mdr b{background:#0d0c5c;color:#ffac33;font-weight:900;font-size:clamp(64px,7vw,100px);line-height:1;letter-spacing:-.06em}" +
-      ".pm-mdr u{background:url(" + ORIGIN + "/mediarik/ki.jpg) 22% 60%/auto 190%;animation:pm-mdr 9s ease-in-out infinite alternate}.pm-mdr b+u+u{background-position:84% 60%;animation-direction:alternate-reverse}" +
-      "@keyframes pm-mdr{from{background-position:8% 60%}to{background-position:94% 60%}}" +
+      ".pm-mdr b{background:#0d0c5c;color:#ffac33;font-weight:900;font-size:clamp(60px,6vw,86px);line-height:1;letter-spacing:-.06em}" +
+      ".pm-mdr u{grid-column:1/-1;background:url(" + ORIGIN + "/mediarik/ki.jpg) 50% 52%/108% auto}.pm-mdr u+u{background:url(" + ORIGIN + "/mediarik/nyt.jpg) 50% 11%/106% auto}" +
       ".pm-mdr small{grid-column:1/-1;margin-top:-6px;font-size:12px;font-weight:500;line-height:1.35}" +
-      "@media(max-width:620px){.pm-mdr{grid-template-columns:minmax(0,1fr);gap:16px}.pm-mdr em{grid-auto-rows:26vw}.pm-mdr b{font-size:24vw}.pm-mdr i{width:100%;box-sizing:border-box;text-align:center;margin-top:4px}}" +
+      "@media(max-width:620px){.pm-mdr{grid-template-columns:minmax(0,1fr);gap:16px}.pm-mdr em{grid-auto-rows:25vw}.pm-mdr b{font-size:21vw}.pm-mdr i{width:100%;box-sizing:border-box;text-align:center;margin-top:4px}}" +
       ".pm-mdr-ov{position:fixed;inset:0;z-index:2147483000;background:#ffac33;clip-path:inset(30% 6%);transition:clip-path .5s cubic-bezier(.7,0,.2,1)}.pm-mdr-ov.on{clip-path:inset(0)}" +
       ".pm-mdr-ov iframe{display:block;width:100%;height:100%;border:0}" +
-      "@media(prefers-reduced-motion:reduce){.pm-mdr u{animation:none}.pm-mdr-ov{transition:none}}";
+      "@media(prefers-reduced-motion:reduce){.pm-mdr-ov{transition:none}}";
     document.head.appendChild(s);
   }
   function hide() { if (banner) { banner.remove(); banner = null; } }
@@ -69,8 +68,8 @@
     banner.type = "button";
     banner.className = "pm-mdr";
     banner.setAttribute("aria-label", "Медіарік 2026. Що запам’ятала ProMedia. Поглянути");
-    banner.innerHTML = "<div><strong>Медіарік 2026</strong><span>Що запам’ятала ProMedia. Вгадайте цифри й слово року та отримайте свій заголовок.</span><i>Поглянути →</i></div>" +
-      "<em aria-hidden='true'><b>20</b><u></u><u></u><b>26</b></em><small>На фото команда The Kyiv Independent. Фото: Богдана Фергюсон</small>";
+    banner.innerHTML = "<div><strong>Медіарік</strong><span>Рік у медіа: що запам’ятала ProMedia. Вгадайте цифри й слово року та отримайте свій заголовок.</span><i>Поглянути →</i></div>" +
+      "<em aria-hidden='true'><b>20</b><b>26</b><u></u><u></u></em><small>На фото: команда The Kyiv Independent (Богдана Фергюсон) і редакція The New York Times (Famartin / Вікісховище, CC BY-SA 4.0)</small>";
     banner.addEventListener("click", open);
     // На телефоні — над усім блоком, на комп'ютері — у колонці великого фото.
     (window.matchMedia("(max-width:620px)").matches ? box.parentNode : box).prepend(banner);

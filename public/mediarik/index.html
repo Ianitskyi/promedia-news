@@ -40,16 +40,16 @@ section h2{font-size:clamp(27px,7.8vw,40px)}
 
 
 <style>
-.yr{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr;gap:10px;flex:1;min-height:220px;max-height:440px}
-.yr b{display:grid;place-items:center;background:var(--navy);color:var(--or);border-radius:14px;font-weight:900;font-size:min(30vw,150px);line-height:1;letter-spacing:-.06em}
-.yr i{border-radius:14px;background:url(ki.jpg) 22% 60%/auto 190%}.yr i+i{background-position:84% 60%}
+.yr{display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1fr 1fr 1fr;gap:10px;flex:1;min-height:270px;max-height:470px}
+.yr b{display:grid;place-items:center;background:var(--navy);color:var(--or);border-radius:14px;font-weight:900;font-size:min(25vw,130px);line-height:1;letter-spacing:-.06em}
+.yr i{grid-column:1/-1;border-radius:14px;background:url(ki.jpg) 50% 52%/108% auto}.yr i+i{background:url(nyt.jpg) 50% 11%/106% auto}
 .on .yr>*{animation:in .6s cubic-bezier(.2,.9,.2,1) backwards;animation-delay:calc(var(--i)*.1s)}@keyframes in{from{transform:scale(.7);opacity:0}}
 </style>
 <section id="cv" data-d style="--g:var(--or);--c:var(--navy)"><div class="in">
 <h2>Рік у медіа: що запам’ятала ProMedia</h2>
-<div class="yr"><b style="--i:1">20</b><i style="--i:2" role="img" aria-label="Команда The Kyiv Independent"></i><i style="--i:3" aria-hidden="true"></i><b style="--i:4">26</b></div>
+<div class="yr"><b style="--i:1">20</b><b style="--i:2">26</b><i style="--i:3" role="img" aria-label="Команда The Kyiv Independent"></i><i style="--i:4" role="img" aria-label="Вивіска на будівлі The New York Times"></i></div>
 <p style="font-weight:600">Дванадцять екранів, п’ять загадок й ваш власний заголовок наприкінці.</p>
-<button class="go push" data-next>Почати</button><p class="src">На фото команда The Kyiv Independent. Фото: Богдана Фергюсон</p></div></section>
+<button class="go push" data-next>Почати</button><p class="src">На фото: команда The Kyiv Independent (Богдана Фергюсон) і редакція The New York Times (Famartin / Вікісховище, CC BY-SA 4.0)</p></div></section>
 
 <style>
 .ls{display:grid;gap:12px;margin-top:clamp(10px,3.5vh,34px)}
@@ -196,7 +196,7 @@ function answer(k,b){if(S[k]!==undefined)return;const q=k==='own'?Q[S.role||'rd'
  s.querySelector('.v').textContent=ok?'Влучно!':pick?`Ваша версія: ${v}`:`Ваша версія: ${fmt(v)}${k==='ki'?'%':q?q.suf:''}`;
  if(k==='sl')mq('слопаганда');if(k==='up'){dots();count($('#upn'),10022,'')}if(k==='ki')count($('#kin'),75,'%')}
 /* Музика: файл поруч зі сторінкою. Порожньо — сторіз без звуку й без кнопки. */
-const MUSIC='music.mp3',VOL=.4,LOOP=57.4505; // LOOP — довжина петлі в секундах; кінець файлу повторює початок, тож шва не чути
+const MUSIC='music.mp3',VOL=.4,LOOP=174.8471; // LOOP — довжина петлі в секундах; кінець файлу повторює початок, тож шва не чути
 let ac,mg,mute=false,calm=false,slow=false;try{mute=localStorage.getItem('pm-mediarik-mute')==='1'}catch{}
 $('#snd').hidden=!MUSIC;
 function music(){if(!MUSIC)return;if(!ac){const A=self.AudioContext||self.webkitAudioContext;if(!A)return;ac=new A;mg=ac.createGain();mg.gain.value=0;mg.connect(ac.destination);
