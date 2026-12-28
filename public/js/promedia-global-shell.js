@@ -575,6 +575,14 @@ body.homepage #services .eyebrow{display:none!important}
     document.head.appendChild(snow);
   }
 
+  // Медіарік 2026 (Андрій Яніцький, 28.12.2026): банер підсумків року, 29–31 грудня; після 31.12 блок можна прибрати.
+  if (["promedia.report", "www.promedia.report", "news.promedia.report"].includes(location.hostname) && !document.getElementById("pm-mediarik-loader")) {
+    const mediarik = document.createElement("script");
+    mediarik.id = "pm-mediarik-loader";
+    mediarik.src = "https://news.promedia.report/js/promedia-mediarik.js?v=20261228a";
+    mediarik.defer = true;
+    document.head.appendChild(mediarik);
+  }
   if (promoHosts.includes(location.hostname) && !document.getElementById("pm-network-promo-loader")) {
     const promo = document.createElement("script");
     promo.id = "pm-network-promo-loader";
