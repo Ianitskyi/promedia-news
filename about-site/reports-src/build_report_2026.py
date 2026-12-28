@@ -132,7 +132,7 @@ PAGE = f"""<!doctype html>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap" rel="stylesheet">
 <script type="application/ld+json">{{"@context":"https://schema.org","@type":"Report","name":"ProMedia Review 2026. Розбудова інфраструктури довіри","inLanguage":"uk","datePublished":"2026-12-19","author":{{"@type":"NGO","name":"ГО «ПроМедіа»","url":"https://promedia.report/"}},"url":"https://about.promedia.report/reports/2026/"}}</script>
 <style>
-:root{{--ink:#0d0c5c;--ink2:#3d3d78;--muted:#6b6b93;--accent:#ffac33;--accent-d:#b36a00;--paper:#f5f2ea;--line:#e4e0d4;--wrap:1040px}}
+:root{{--ink:#0d0c5c;--ink2:#3d3d78;--muted:#6b6b93;--accent:#ffac33;--accent-d:#9a5b00;--paper:#f5f2ea;--line:#e4e0d4;--wrap:1040px}}
 *{{box-sizing:border-box}}
 html{{scroll-behavior:smooth}}
 body{{margin:0;font-family:Montserrat,Arial,sans-serif;color:var(--ink);background:#fff;line-height:1.65;-webkit-font-smoothing:antialiased}}

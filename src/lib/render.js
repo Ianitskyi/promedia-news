@@ -1911,7 +1911,7 @@ function articleMediaBadges(article, lang) {
   if (!items.length) return "";
   return `<span class="article-media-badges">${items.map(([kind, n]) => {
     const label = pick(MEDIA_LABELS[kind], lang)(n);
-    return `<span class="article-media-badge" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">${MEDIA_ICONS[kind]}</svg>${kind === "photo" || (kind === "video" && n > 1) ? `<span>${n}</span>` : ""}</span>`;
+    return `<span class="article-media-badge" role="img" title="${escapeHtml(label)}" aria-label="${escapeHtml(label)}"><svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round">${MEDIA_ICONS[kind]}</svg>${kind === "photo" || (kind === "video" && n > 1) ? `<span>${n}</span>` : ""}</span>`;
   }).join("")}</span>`;
 }
 
@@ -1946,7 +1946,7 @@ function articleViews(article, lang, now = Date.now()) {
   const labels = { uk: "Перегляди", en: "Views", crh: "Baqıluvlar", de: "Aufrufe", pl: "Wyświetlenia", fr: "Vues", ja: "閲覧数" };
   const hints = { uk: "Перегляди за даними Google Analytics", en: "Page views from Google Analytics", crh: "Google Analytics malümatlarına köre baqıluvlar", de: "Seitenaufrufe laut Google Analytics", pl: "Wyświetlenia według Google Analytics", fr: "Pages vues selon Google Analytics", ja: "Google Analyticsによる閲覧数" };
   const views = Number.isSafeInteger(count) && count >= 0 && viewsVisible(article.published_at, now)
-    ? `<span class="article-views" title="${pick(hints, lang)}" aria-label="${pick(labels, lang)}: ${count}"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>${new Intl.NumberFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "fr" ? "fr-FR" : lang === "ja" ? "ja-JP" : "uk-UA").format(count)}</span></span>`
+    ? `<span class="article-views" role="img" title="${pick(hints, lang)}" aria-label="${pick(labels, lang)}: ${count}"><svg aria-hidden="true" viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg><span>${new Intl.NumberFormat(lang === "en" ? "en-GB" : lang === "de" ? "de-DE" : lang === "pl" ? "pl-PL" : lang === "fr" ? "fr-FR" : lang === "ja" ? "ja-JP" : "uk-UA").format(count)}</span></span>`
     : "";
   return views;
 }
@@ -2182,7 +2182,7 @@ const PROMEDIA_SOCIALS = [
 const FOLLOW_LABEL = { uk: "Стежте за ПроМедіа", en: "Follow ProMedia", crh: "ProMedia-nı taqip etiñiz", de: "Folgen Sie ProMedia", pl: "Obserwuj ProMedia", fr: "Suivez ProMedia", ja: "ProMediaをフォロー" };
 function followBlock(lang, placement) {
   const label = pick(FOLLOW_LABEL, lang);
-  return `<section class="pm-follow pm-follow--${placement}" aria-label="${escapeHtml(label)}">
+  return `<section class="pm-follow pm-follow--${placement}"${placement === "sidebar" ? ' role="group"' : ""} aria-label="${escapeHtml(label)}">
   <span class="pm-follow-title">${escapeHtml(label)}</span>
   <div class="pm-follow-links">${PROMEDIA_SOCIALS.map(([name, href]) => `<a href="${href}" target="_blank" rel="noopener" data-follow="${placement}" aria-label="${escapeHtml(`${label}: ${name}`)}" title="${name}">${shareIcon(name)}</a>`).join("")}</div>
 </section>`;
@@ -2288,7 +2288,7 @@ function projectPromo(lang, project, placement) {
       crh: { label: "Leyhalarımız", brand: "MEDİYA ATLASI", title },
       de: { label: "Unsere Projekte", brand: "MEDIENATLAS", title: "Wem gehören die ukrainischen Medien?" }, pl: { label: "Nasze projekty", brand: "ATLAS MEDIÓW", title: "Do kogo należą ukraińskie media?" }, fr: { label: "Nos projets", brand: "ATLAS DES MÉDIAS", title: "À qui appartiennent les médias ukrainiens ?" }, ja: { label: "私たちのプロジェクト", brand: "メディア・アトラス", title: "ウクライナのメディアは誰のものか" }
     }, lang);
-    return `<aside class="project-promo-slot" data-ad-slot="home-mosaic" aria-label="${escapeHtml(labels.label)}">
+    return `<aside class="project-promo-slot" role="group" data-ad-slot="home-mosaic" aria-label="${escapeHtml(labels.label)}">
       <a class="project-promo atlas-display-ad" href="${escapeHtml(href)}">
         <span class="atlas-ad-eyebrow">${escapeHtml(labels.label)} <span>↗</span></span>
         <span class="atlas-ad-brand">${escapeHtml(labels.brand)}</span>
@@ -2303,7 +2303,7 @@ function projectPromo(lang, project, placement) {
       </a>
     </aside>`;
   }
-  return `<aside class="project-promo-slot" data-ad-slot="${escapeHtml(placement)}" aria-label="${escapeHtml(copy.label)}">
+  return `<aside class="project-promo-slot" role="group" data-ad-slot="${escapeHtml(placement)}" aria-label="${escapeHtml(copy.label)}">
     <a class="project-promo project-promo--${project}" href="${escapeHtml(href)}">
       <div class="project-promo-copy"><span class="project-promo-label">${escapeHtml(copy.label)}</span><h2>${escapeHtml(title)}</h2><p>${escapeHtml(description)}</p></div>
       <span class="project-promo-action">${escapeHtml(action)} ↗</span>
@@ -2326,7 +2326,7 @@ function mosaicPromoTemplates(lang) {
       ? '<path d="M22 32Q48 19 70 34Q94 19 120 32V121Q94 108 70 123Q48 108 22 121Z"/><path d="M70 34V123M33 47L56 45M33 59L56 57M84 45L108 47M84 57L108 59"/>'
       : '<path d="M22 128H126M30 128V88H51V128M65 128V60H86V128M100 128V29H121V128"/><path d="M24 62L62 35L82 43L119 10"/>';
     return `<template data-mosaic-promo-template><div class="mosaic-cell mosaic-cell--promo">
-      <aside class="project-promo-slot" data-ad-slot="home-mosaic-${project}" aria-label="${escapeHtml(copy.label)}">
+      <aside class="project-promo-slot" role="group" data-ad-slot="home-mosaic-${project}" aria-label="${escapeHtml(copy.label)}">
         <a class="project-promo atlas-display-ad display-ad--${project}" href="${escapeHtml(href)}">
           <span class="atlas-ad-eyebrow">${escapeHtml(copy.label)} <span>↗</span></span>
           <span class="atlas-ad-brand">${escapeHtml(brand)}</span>
@@ -2456,7 +2456,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
   // Мобільний: новини, що вийшли після головної, стоять над нею (найсвіжіша зверху).
   // Закріплена на телефоні теж угорі — над головною.
   const isNewer = (a) => !isTop && (isPinned(a) || (a.published_at || "") > (hero.published_at || ""));
-  const pinMark = (a) => isPinned(a) ? `<span class="feed-lead-pin" title="${escapeHtml(pick(PINNED_LABEL, lang))}" aria-label="${escapeHtml(pick(PINNED_LABEL, lang))}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"/></svg></span>` : "";
+  const pinMark = (a) => isPinned(a) ? `<span class="feed-lead-pin" role="img" title="${escapeHtml(pick(PINNED_LABEL, lang))}" aria-label="${escapeHtml(pick(PINNED_LABEL, lang))}"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16 9V4h1c.55 0 1-.45 1-1s-.45-1-1-1H7c-.55 0-1 .45-1 1s.45 1 1 1h1v5c0 1.66-1.34 3-3 3v2h5.97v7l1 1 1-1v-7H19v-2c-1.66 0-3-1.34-3-3z"/></svg></span>` : "";
   // «З фото на першій»: на комп'ютері головна одна, а на смартфоні кожна така новина
   // стоїть у стрічці з фото (фото в списку сховане на комп'ютері).
   const itemPhoto = (a) => {

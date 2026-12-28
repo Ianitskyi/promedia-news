@@ -62,7 +62,7 @@ T = """<!DOCTYPE html>
 </div><p id="ai">@ai@</p></div>
 <div id="main">
 <header><div><h1>@title@</h1><p id="grow">&nbsp;</p></div>
-<div class="r"><a id="lang" href="@other@" hreflang="@ol@" aria-label="@oa@">@ot@</a>
+<div class="r"><a id="lang" href="@other@" hreflang="@ol@" aria-label="@ot@ — @oa@">@ot@</a>
 <button id="gear" aria-label="@set@"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button></div></header>
 <div id="msg" role="status"></div>
 <section id="ctl">
