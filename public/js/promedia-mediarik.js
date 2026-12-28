@@ -42,20 +42,22 @@
     var s = document.createElement("style");
     s.id = "pm-mediarik-css";
     s.textContent =
-      ".pm-mdr{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:0 clamp(16px,3%,28px);width:100%;flex:none;margin:0 0 24px;padding:clamp(16px,2.6%,26px);background:#f3f1ea;border:1px solid #171611;color:#171611;font-family:Montserrat,Arial,sans-serif;cursor:pointer;text-align:left}" +
+      ".pm-mdr{all:unset;box-sizing:border-box;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(16px,3%,32px);width:100%;flex:none;margin:0 0 24px;padding:clamp(18px,3.4%,34px);border-radius:8px;background:#ffac33;color:#0d0c5c;font-family:Montserrat,Arial,sans-serif;cursor:pointer;text-align:left}" +
       ".pm-mdr:focus-visible{outline:3px solid #0d0c5c;outline-offset:3px}" +
-      ".pm-mdr b{grid-column:1/-1;display:block;font-weight:800;font-size:clamp(50px,7.6vw,104px);line-height:1;letter-spacing:-.05em;text-align:center;padding-bottom:10px;border-bottom:5px double #171611}" +
-      ".pm-mdr small{grid-column:1/-1;display:flex;justify-content:space-between;gap:12px;padding:7px 0;margin-bottom:16px;border-bottom:1px solid #171611;font-size:13px;font-weight:600;line-height:1.3}" +
-      ".pm-mdr div{display:flex;flex-direction:column;align-items:flex-start;gap:14px}" +
-      ".pm-mdr strong{font-size:clamp(22px,2.7vw,34px);font-weight:700;line-height:1.15;letter-spacing:-.015em}" +
-      ".pm-mdr span{font-size:15px;font-weight:500;line-height:1.45}" +
-      ".pm-mdr i{margin-top:auto;padding:13px 20px;background:#171611;color:#f3f1ea;font-style:normal;font-weight:700;font-size:16px;line-height:1.2}" +
-      ".pm-mdr em{display:block;min-height:clamp(190px,21vw,270px);border:1px solid rgba(23,22,17,.4);background-size:cover;background-position:50% 0;animation:pm-mdr 14s ease-in-out infinite alternate}" +
-      "@keyframes pm-mdr{to{background-position:50% 45%}}" +
-      "@media(max-width:620px){.pm-mdr{grid-template-columns:minmax(0,1fr)}.pm-mdr b{font-size:17vw}.pm-mdr small{margin-bottom:12px}.pm-mdr em{order:1;min-height:180px;margin-bottom:14px}.pm-mdr div{order:2}.pm-mdr i{width:100%;box-sizing:border-box;text-align:center}}" +
-      ".pm-mdr-ov{position:fixed;inset:0;z-index:2147483000;background:#f3f1ea;clip-path:inset(30% 6%);transition:clip-path .5s cubic-bezier(.7,0,.2,1)}.pm-mdr-ov.on{clip-path:inset(0)}" +
+      ".pm-mdr div{display:flex;flex-direction:column;align-items:flex-start;gap:12px}" +
+      ".pm-mdr strong{font-size:clamp(38px,4.6vw,62px);font-weight:900;line-height:1;letter-spacing:-.04em}" +
+      ".pm-mdr span{font-size:17px;font-weight:600;line-height:1.4}" +
+      ".pm-mdr i{margin-top:auto;padding:14px 24px;border-radius:12px;background:#0d0c5c;color:#fff;font-style:normal;font-weight:700;font-size:16px;line-height:1.2}" +
+      ".pm-mdr em{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:clamp(110px,12vw,165px);gap:8px;font-style:normal}" +
+      ".pm-mdr b,.pm-mdr u{display:grid;place-items:center;border-radius:12px;text-decoration:none}" +
+      ".pm-mdr b{background:#0d0c5c;color:#ffac33;font-weight:900;font-size:clamp(64px,7vw,100px);line-height:1;letter-spacing:-.06em}" +
+      ".pm-mdr u{background:url(" + ORIGIN + "/mediarik/ki.jpg) 22% 60%/auto 190%;animation:pm-mdr 9s ease-in-out infinite alternate}.pm-mdr b+u+u{background-position:84% 60%;animation-direction:alternate-reverse}" +
+      "@keyframes pm-mdr{from{background-position:8% 60%}to{background-position:94% 60%}}" +
+      ".pm-mdr small{grid-column:1/-1;margin-top:-6px;font-size:12px;font-weight:500;line-height:1.35}" +
+      "@media(max-width:620px){.pm-mdr{grid-template-columns:minmax(0,1fr);gap:16px}.pm-mdr em{grid-auto-rows:26vw}.pm-mdr b{font-size:24vw}.pm-mdr i{width:100%;box-sizing:border-box;text-align:center;margin-top:4px}}" +
+      ".pm-mdr-ov{position:fixed;inset:0;z-index:2147483000;background:#ffac33;clip-path:inset(30% 6%);transition:clip-path .5s cubic-bezier(.7,0,.2,1)}.pm-mdr-ov.on{clip-path:inset(0)}" +
       ".pm-mdr-ov iframe{display:block;width:100%;height:100%;border:0}" +
-      "@media(prefers-reduced-motion:reduce){.pm-mdr em{animation:none}.pm-mdr-ov{transition:none}}";
+      "@media(prefers-reduced-motion:reduce){.pm-mdr u{animation:none}.pm-mdr-ov{transition:none}}";
     document.head.appendChild(s);
   }
   function hide() { if (banner) { banner.remove(); banner = null; } }
@@ -63,15 +65,12 @@
     var box = main();
     if (banner || !box) return;
     styles();
-    var pages = ["sputnik", "lindbergh", "armistice", "veday", "titanic"], day = Number(kyiv(new Date()).day.slice(8));
     banner = document.createElement("button");
     banner.type = "button";
     banner.className = "pm-mdr";
     banner.setAttribute("aria-label", "Медіарік 2026. Що запам’ятала ProMedia. Поглянути");
-    var date = new Intl.DateTimeFormat("uk", { timeZone: "Europe/Kyiv", day: "numeric", month: "long", year: "numeric" }).format(new Date()).replace(/\s*р\.$/, "");
-    banner.innerHTML = "<b>Медіарік</b><small><u style='text-decoration:none'>" + date + "</u><u style='text-decoration:none'>Ціна: 3 хвилини</u></small>" +
-      "<div><strong>Рік у медіа: що запам’ятала ProMedia</strong><span>Вгадайте цифри й слово року та отримайте шпальту зі своїм заголовком.</span><i>Читати номер →</i></div>" +
-      '<em style="background-image:url(' + ORIGIN + "/mediarik/" + pages[day % 5] + '.jpg)"></em>';
+    banner.innerHTML = "<div><strong>Медіарік 2026</strong><span>Що запам’ятала ProMedia. Вгадайте цифри й слово року та отримайте свій заголовок.</span><i>Поглянути →</i></div>" +
+      "<em aria-hidden='true'><b>20</b><u></u><u></u><b>26</b></em><small>На фото команда The Kyiv Independent. Фото: Богдана Фергюсон</small>";
     banner.addEventListener("click", open);
     // На телефоні — над усім блоком, на комп'ютері — у колонці великого фото.
     (window.matchMedia("(max-width:620px)").matches ? box.parentNode : box).prepend(banner);
