@@ -1,0 +1,42 @@
+{
+ "slug": "ian-yui",
+ "group": "intl",
+ "country": "Китай",
+ "kind": "other",
+ "name": {
+  "uk": "Ян Юй",
+  "en": "Yang Yu"
+ },
+ "sort": {
+  "uk": "Ян Юй",
+  "en": "Yang Yu"
+ },
+ "aliases": [
+  "Цзяоцзи",
+  "Jiaozi"
+ ],
+ "role": {
+  "uk": "режисер анімаційного кіно (псевдонім Цзяоцзи)",
+  "en": "animation film director (pseudonym Jiaozi)"
+ },
+ "summary": {
+  "uk": "Режисер мультфільмів Ne Zha (2019) і Ne Zha 2 (2025), другий із яких став найкасовішим мультфільмом в історії.",
+  "en": "Director of the animated films Ne Zha (2019) and Ne Zha 2 (2025), the latter the highest-grossing animated film in history."
+ },
+ "bio": {
+  "uk": "Ян Юй — китайський режисер, відомий під псевдонімом Цзяоцзи. Анімації навчився сам, коли вивчав фармацію, пише Caixin. Над Ne Zha 2 працювали понад 4000 людей зі 138 компаній.",
+  "en": "Yang Yu is a Chinese director known by the pseudonym Jiaozi. He taught himself animation while studying pharmacy, Caixin writes. More than 4,000 people from 138 companies worked on Ne Zha 2."
+ },
+ "facts": [],
+ "sources": [
+  {
+   "title": "Yang Yu — source",
+   "url": "https://www.caixinglobal.com/2025-02-28/in-depth-ne-zha-2-heralds-new-era-for-chinese-animation-102293254.html"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.chinadailyhk.com/hk/article/610673",
+  "quote": "director Yang Yu, known as Jiaozi"
+ },
+ "updated": "2026-12-28"
+}

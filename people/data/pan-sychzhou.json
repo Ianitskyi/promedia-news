@@ -1,0 +1,38 @@
+{
+ "slug": "pan-sychzhou",
+ "group": "intl",
+ "kind": "other",
+ "name": {
+  "uk": "Пань Сичжоу",
+  "en": "Sizhou Pan"
+ },
+ "sort": {
+  "uk": "Пань Сичжоу",
+  "en": "Pan Sizhou"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження культури й медіа",
+  "en": "culture and media research"
+ },
+ "summary": {
+  "uk": "Стаття про те, як медіа пишуть про Ne Zha 2 та іграшку Labubu (International Journal of Cultural Studies, 2026): аналіз 349 медійних публікацій.",
+  "en": "Author of an article on how the media write about Ne Zha 2 and the Labubu toy (International Journal of Cultural Studies, 2026): an analysis of 349 media pieces."
+ },
+ "bio": {
+  "uk": "Стаття про те, як медіа пишуть про Ne Zha 2 та іграшку Labubu (International Journal of Cultural Studies, 2026): аналіз 349 медійних публікацій.",
+  "en": "Author of an article on how the media write about Ne Zha 2 and the Labubu toy (International Journal of Cultural Studies, 2026): an analysis of 349 media pieces."
+ },
+ "facts": [],
+ "sources": [
+  {
+   "title": "Ne Zha 2 study, 2026",
+   "url": "https://doi.org/10.1177/13678779261455102"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://journals.sagepub.com/doi/abs/10.1177/13678779261455102",
+  "quote": "Sizhou Pan"
+ },
+ "updated": "2026-12-28"
+}

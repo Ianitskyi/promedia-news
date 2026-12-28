@@ -1,0 +1,41 @@
+{
+ "slug": "dzhenni-chzhan",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Дженні Чжан",
+  "en": "Jenny Zhang"
+ },
+ "sort": {
+  "uk": "Чжан Дженні",
+  "en": "Zhang Jenny"
+ },
+ "aliases": [
+  "Jenny G. Zhang"
+ ],
+ "role": {
+  "uk": "редакторка американського журналу Slate",
+  "en": "editor at the American magazine Slate"
+ },
+ "summary": {
+  "uk": "Редакторка американського журналу Slate, авторка статті про мультфільм Ne Zha 2.",
+  "en": "Editor at the American magazine Slate, author of an article on the animated film Ne Zha 2."
+ },
+ "bio": {
+  "uk": "Дженні Чжан — редакторка журналу Slate. У серпні 2025 року написала статтю про Ne Zha 2, у якій заперечила, що успіх фільму пояснюється лише націоналізмом.",
+  "en": "Jenny Zhang is an editor at Slate. In August 2025 she wrote an article on Ne Zha 2 arguing that nationalism alone does not explain the film's success."
+ },
+ "facts": [],
+ "sources": [
+  {
+   "title": "Jenny Zhang — source",
+   "url": "https://slate.com/culture/2025/08/ne-zha-2-movie-china-box-office-animation-a24.html"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.npr.org/2025/08/25/nx-s1-5511986/record-breaking-chinese-blockbuster-ne-zha-2-hits-u-s-theaters",
+  "quote": "Slate senior editor Jenny Zhang"
+ },
+ "updated": "2026-12-28"
+}

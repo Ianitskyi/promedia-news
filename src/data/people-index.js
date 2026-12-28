@@ -4224,6 +4224,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dzhenni-chzhan",
+    "tag": "Дженні Чжан",
+    "aliases": [
+      "Jenny G. Zhang"
+    ],
+    "name": {
+      "uk": "Дженні Чжан",
+      "en": "Jenny Zhang"
+    },
+    "role": {
+      "uk": "редакторка американського журналу Slate",
+      "en": "editor at the American magazine Slate"
+    },
+    "summary": {
+      "uk": "Редакторка американського журналу Slate, авторка статті про мультфільм Ne Zha 2.",
+      "en": "Editor at the American magazine Slate, author of an article on the animated film Ne Zha 2."
+    }
+  },
+  {
     "slug": "jennifer-combs",
     "tag": "Дженніфер Комбс",
     "aliases": [],
@@ -7698,6 +7717,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "liu-tszyie",
+    "tag": "Лю Цзиє",
+    "aliases": [],
+    "name": {
+      "uk": "Лю Цзиє",
+      "en": "Ziye Liu"
+    },
+    "role": {
+      "uk": "дослідження міжкультурної комунікації; Міський університет Макао",
+      "en": "intercultural communication research; City University of Macau"
+    },
+    "summary": {
+      "uk": "У співавторстві — дослідження про те, як Ne Zha 2 сприйняли за кордоном (International Communication of Chinese Culture, 2026). Місце роботи: Міський університет Макао.",
+      "en": "Co-author of a study of how Ne Zha 2 was received abroad (International Communication of Chinese Culture, 2026). Affiliation: City University of Macau."
+    }
+  },
+  {
     "slug": "liubov-tsybulska",
     "tag": "Любов Цибульська",
     "aliases": [],
@@ -11029,6 +11065,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "pan-sychzhou",
+    "tag": "Пань Сичжоу",
+    "aliases": [],
+    "name": {
+      "uk": "Пань Сичжоу",
+      "en": "Sizhou Pan"
+    },
+    "role": {
+      "uk": "дослідження культури й медіа",
+      "en": "culture and media research"
+    },
+    "summary": {
+      "uk": "Стаття про те, як медіа пишуть про Ne Zha 2 та іграшку Labubu (International Journal of Cultural Studies, 2026): аналіз 349 медійних публікацій.",
+      "en": "Author of an article on how the media write about Ne Zha 2 and the Labubu toy (International Journal of Cultural Studies, 2026): an analysis of 349 media pieces."
+    }
+  },
+  {
     "slug": "patrick-winczewski",
     "tag": "Патрік Вінчевскі",
     "aliases": [],
@@ -12856,6 +12909,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "sun-vannin",
+    "tag": "Сунь Ваньнін",
+    "aliases": [],
+    "name": {
+      "uk": "Сунь Ваньнін",
+      "en": "Wanning Sun"
+    },
+    "role": {
+      "uk": "заступниця директора Інституту австралійсько-китайських відносин Технологічного університету Сіднея",
+      "en": "deputy director of the Australia-China Relations Institute, University of Technology Sydney"
+    },
+    "summary": {
+      "uk": "Дослідниця китайських медіа й «м'якої сили», заступниця директора Інституту австралійсько-китайських відносин.",
+      "en": "Scholar of Chinese media and soft power, deputy director of the Australia-China Relations Institute."
+    }
+  },
+  {
     "slug": "susan-decarava",
     "tag": "Сьюзен ДеКарава",
     "aliases": [],
@@ -14390,6 +14460,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "chzhu-in",
+    "tag": "Чжу Ін",
+    "aliases": [],
+    "name": {
+      "uk": "Чжу Ін",
+      "en": "Ying Zhu"
+    },
+    "role": {
+      "uk": "дослідниця медіа, засновниця й головна редакторка журналу Global Storytelling",
+      "en": "media scholar, founder and editor-in-chief of the journal Global Storytelling"
+    },
+    "summary": {
+      "uk": "Дослідниця китайських і американських медіа, засновниця й головна редакторка наукового журналу Global Storytelling.",
+      "en": "Scholar of Chinese and American media, founder and editor-in-chief of the academic journal Global Storytelling."
+    }
+  },
+  {
     "slug": "jiang-shao",
     "tag": "Шао Цзян",
     "aliases": [],
@@ -14834,6 +14921,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "ian-yui",
+    "tag": "Ян Юй",
+    "aliases": [
+      "Цзяоцзи",
+      "Jiaozi"
+    ],
+    "name": {
+      "uk": "Ян Юй",
+      "en": "Yang Yu"
+    },
+    "role": {
+      "uk": "режисер анімаційного кіно (псевдонім Цзяоцзи)",
+      "en": "animation film director (pseudonym Jiaozi)"
+    },
+    "summary": {
+      "uk": "Режисер мультфільмів Ne Zha (2019) і Ne Zha 2 (2025), другий із яких став найкасовішим мультфільмом в історії.",
+      "en": "Director of the animated films Ne Zha (2019) and Ne Zha 2 (2025), the latter the highest-grossing animated film in history."
+    }
+  },
+  {
     "slug": "jan-albert-hootsen",
     "tag": "Ян-Альберт Хоотсен",
     "aliases": [],
@@ -14902,6 +15009,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Авторка YouTube-проєкту «Вечір з Яніною Соколовою» про фейки російської пропаганди.",
       "en": "Author of a YouTube show debunking Russian propaganda."
+    }
+  },
+  {
+    "slug": "ian-ian",
+    "tag": "Янь Янь",
+    "aliases": [],
+    "name": {
+      "uk": "Янь Янь",
+      "en": "Yan Yan"
+    },
+    "role": {
+      "uk": "дослідження міжкультурної комунікації; Міський університет Макао",
+      "en": "intercultural communication research; City University of Macau"
+    },
+    "summary": {
+      "uk": "У співавторстві — дослідження про те, як Ne Zha 2 сприйняли за кордоном (International Communication of Chinese Culture, 2026). Місце роботи: Міський університет Макао.",
+      "en": "Co-author of a study of how Ne Zha 2 was received abroad (International Communication of Chinese Culture, 2026). Affiliation: City University of Macau."
     }
   },
   {

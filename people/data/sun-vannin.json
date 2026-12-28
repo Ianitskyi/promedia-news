@@ -1,0 +1,39 @@
+{
+ "slug": "sun-vannin",
+ "group": "intl",
+ "country": "Австралія",
+ "kind": "other",
+ "name": {
+  "uk": "Сунь Ваньнін",
+  "en": "Wanning Sun"
+ },
+ "sort": {
+  "uk": "Сунь Ваньнін",
+  "en": "Sun Wanning"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "заступниця директора Інституту австралійсько-китайських відносин Технологічного університету Сіднея",
+  "en": "deputy director of the Australia-China Relations Institute, University of Technology Sydney"
+ },
+ "summary": {
+  "uk": "Дослідниця китайських медіа й «м'якої сили», заступниця директора Інституту австралійсько-китайських відносин.",
+  "en": "Scholar of Chinese media and soft power, deputy director of the Australia-China Relations Institute."
+ },
+ "bio": {
+  "uk": "Сунь Ваньнін — заступниця директора Інституту австралійсько-китайських відносин Технологічного університету Сіднея. У березні 2025 року написала про те, чого успіх Ne Zha 2 вчить китайську «м'яку силу».",
+  "en": "Wanning Sun is deputy director of the Australia-China Relations Institute at the University of Technology Sydney. In March 2025 she wrote about what the success of Ne Zha 2 teaches China's soft power."
+ },
+ "facts": [],
+ "sources": [
+  {
+   "title": "Wanning Sun — source",
+   "url": "https://www.uts.edu.au/news/2025/03/chinese-blockbuster-holds-a-lesson-for-chinas-soft-power"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.uts.edu.au/news/2025/03/chinese-blockbuster-holds-a-lesson-for-chinas-soft-power",
+  "quote": "Wanning Sun"
+ },
+ "updated": "2026-12-28"
+}
