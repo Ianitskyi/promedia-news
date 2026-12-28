@@ -40,8 +40,8 @@ test("режим без ліміту проходить через сервер 
   assert.equal(clean("e1700000000000", { pid: "p1", start: 1, ms: 6e6, rate: 300 }).rate, 300);
 });
 
-// Правило Андрія Яніцького (28.12.2026): учасник не бачить інших людей і грошей керівника.
-test("спільний проєкт: учасник отримує лише своє, керівник — усе", async () => {
+let teamOf;
+function team() {
   const full = read("worker.js").replace(/^import .*$/m, "").replace(/export default[\s\S]*$/, "").replace(/export /g, "").replace("extends DurableObject", "");
   const { Ficus, teamBody } = vm.runInNewContext(full + ";({Ficus,teamBody})", { Response, crypto });
   const m = new Map(), f = new Ficus();
@@ -50,7 +50,13 @@ test("спільний проєкт: учасник отримує лише св
     put: async (k, v) => (typeof k === "string" ? m.set(k, structuredClone(plain(v))) : Object.entries(plain(k)).forEach(([a, b]) => m.set(a, b))),
     list: async ({ prefix }) => new Map([...m].filter(([k]) => k.startsWith(prefix)).sort().map(([k, v]) => [k, structuredClone(v)])),
   } };
-  const go = (b) => f.team(teamBody(b)), e = (note) => ({ pid: "p1", start: 1700000000000, ms: 36e5, rate: 12345, note });
+  teamOf = teamBody;
+  return { f, go: (b) => f.team(teamBody(b)) };
+}
+// Правило Андрія Яніцького (28.12.2026): учасник не бачить інших людей і грошей керівника.
+test("спільний проєкт: учасник отримує лише своє, керівник — усе", async () => {
+  const { f, go } = team(), teamBody = teamOf;
+  const e = (note) => ({ pid: "p1", start: 1700000000000, ms: 36e5, rate: 12345, note });
   const boss = await f.found(teamBody({ name: "Грант", who: "Керівник", rate: 900 }));
   await go({ op: "def", token: boss.token, rate: 300 });
   const a = await go({ op: "join", invite: boss.invite, who: "Олена" }), b = await go({ op: "join", invite: boss.invite, who: "Марко" });
@@ -63,6 +69,33 @@ test("спільний проєкт: учасник отримує лише св
   assert.deepEqual(plain(await go({ op: "peek", invite: boss.invite })), { name: "Грант", owner: "Керівник" });
   const r = plain(await go({ op: "report", token: boss.token }));
   assert.equal(r.items.length, 3); assert.ok(r.members.every((x) => !("token" in x)));
+  // Видалене учасником лишається в керівника (рішення 28.12.2026), прибрати може тільки він.
+  const items = async () => plain(await go({ op: "report", token: boss.token })).items, oid = r.members.find((x) => x.who === "Олена").id, k = "e1700000000003";
+  const seen = plain(await go({ op: "push", token: a.token, ops: [[k, null]] }));
+  assert.deepEqual(seen.rates, {});
+  assert.deepEqual((await items()).filter((x) => x.m === oid).map((x) => [x.ms, x.rate, x.note, x.del]), [[36e5, 300, "моє", true]]);
+  assert.equal((await go({ op: "drop", token: a.token, m: oid, k })).error, "denied");
+  await go({ op: "leave", token: a.token, erase: true });
+  assert.equal((await items()).length, 3); assert.equal((await go({ op: "view", token: a.token })).error, "denied");
+  const mk = r.members.find((x) => x.who === "Марко").id;
+  await go({ op: "drop", token: boss.token, m: mk, k: "e1700000000002" }); assert.equal((await items()).length, 3); // невидалене не прибрати
+  await go({ op: "drop", token: boss.token, m: oid, k }); assert.equal((await items()).length, 2);
   await go({ op: "remove", token: boss.token, m: r.members.find((x) => x.who === "Марко").id });
   assert.equal((await go({ op: "view", token: b.token })).error, "denied");
+});
+
+test("закритий спільний проєкт іде в архів, а не видаляється", async () => {
+  const s = plain(clean("state", { projects: [{ id: "p1", name: "Грант", off: true, team: { id: "a".repeat(24), token: "b".repeat(24), admin: true, arch: true } }] }));
+  assert.equal(s.projects[0].team.arch, true);
+  const { f, go } = team(), e = (start) => ({ pid: "p1", start, ms: 36e5 });
+  const boss = await f.found(teamOf({ name: "Грант", who: "Керівник" })), a = await go({ op: "join", invite: boss.invite, who: "Олена" });
+  await go({ op: "push", token: a.token, ops: [["e1700000000001", e(1700000000001)]] });
+  assert.equal((await go({ op: "archive", token: a.token })).error, "denied");
+  assert.equal((await go({ op: "archive", token: boss.token })).arch, true);
+  assert.equal((await go({ op: "join", invite: boss.invite, who: "Х" })).error, "invite");
+  const late = Date.now() + 6e4; // офлайн-запис до закриття приймаємо, пізніший ні
+  assert.equal((await go({ op: "push", token: a.token, ops: [["e1700000000002", e(1700000000002)], [`e${late}`, e(late)]] })).arch, true);
+  const r = plain(await go({ op: "report", token: boss.token })); assert.equal(r.arch, true); assert.equal(r.items.length, 2);
+  assert.equal((await go({ op: "reopen", token: boss.token })).arch, undefined);
+  assert.ok((await go({ op: "join", invite: boss.invite, who: "Х" })).token);
 });
