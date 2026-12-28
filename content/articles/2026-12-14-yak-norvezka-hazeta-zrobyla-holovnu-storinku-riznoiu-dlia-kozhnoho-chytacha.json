@@ -1,0 +1,74 @@
+{
+  "slug": "yak-norvezka-hazeta-zrobyla-holovnu-storinku-riznoiu-dlia-kozhnoho-chytacha",
+  "title": "Як норвезька газета показує різним читачам різну головну сторінку",
+  "excerpt": "Finansavisen підлаштовує головну сторінку під інтереси й передплату читачів. За словами розробника технології, частка переходів зросла з 40% до 60%.",
+  "bodyMd": "Норвезька фінансова газета Finansavisen показує читачам різну головну сторінку, залежно від їхніх інтересів і наявності передплати. За словами розробника технології, компанії Kilkaya, частка переходів зросла з 40% до 60%.\n\nПро це розповів генеральний директор і співзасновник норвезької технологічної компанії Kilkaya **[Тар'єй Гілбрант](https://people.promedia.report/tarjei-gilbrant)** на вебінарі Всесвітньої асоціації видавців новин WAN-IFRA про персоналізацію за допомогою ШІ. Його виступ [переказала WAN-IFRA](https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/) 4 грудня. Kilkaya робить аналітику й інструменти для редакцій, а Finansavisen — її клієнт.\n\nНа думку пана Тар'єя, персоналізація працює, коли її видно одразу, а не внизу сторінки.\n\nГоловні новини вгорі сторінки Finansavisen однакові для всіх. Нижче сторінка підлаштовується під читача. Любителям біржі сайт піднімає вище матеріали про ринки, решті показує їх рідше. Читачам без передплати сайт показує більше безплатних статей, а також окремі платні, які найімовірніше переконають їх оформити передплату. Передплатникам — більше платних матеріалів.\n\nКрім зростання переходів, газета, за словами пана Тар'єя, отримала більше передплат, менший відтік передплатників, більше переглянутих сторінок за візит і візитів на одного читача. Цифр щодо цього в переказі WAN-IFRA немає. У листопаді 2025 року Kilkaya [писала](https://www.pugpig.com/2025/11/25/how-finansavisen-personalised-their-homepage-to-strengthen-engagement-and-subscription-growth/), що за кілька тижнів після запуску нової сторінки навесні частка переходів серед читачів без передплати зросла на 10–15%, а продажі передплат — на 20–30%.\n\nЗа даними Kilkaya, майже 80% кліків на головних сторінках видань припадає на перші чотири ряди. Блоки «Для вас» із персональними рекомендаціями при цьому часто стоять нижче, іноді аж на восьмому-десятому ряду, де їх мало хто бачить. Сама головна сторінка часто однакова для дуже різних читачів. ==«Я боюся, що ми оптимізуємо свої головні сторінки під \"суперкористувачів\"»==, — сказав пан Тар'єй, маючи на увазі тих, хто заходить на сайт найчастіше.\n\nГоловна сторінка стає важливішою, бо читачі рідше приходять з пошуку. Пошуковий трафік до медіаплатформ за два роки впав на 46%, а прямі заходи й поширення в особистих повідомленнях трохи зросли, сказав на тому самому вебінарі генеральний директор стартапу Black Sheep Meedia **[Йоже Мартін Рожанец](https://people.promedia.report/joze-martin-rozanec)**. Його компанія допомагає медіа використовувати ШІ в роботі редакцій і з аудиторією.\n\n---\n\n*Учасники вебінару WAN-IFRA про персоналізацію: модератор Алан Гантер, Тар'єй Гілбрант і Йоже Мартін Рожанец. Зображення: WAN-IFRA.*\n\n*За матеріалами [WAN-IFRA](https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "бізнес-моделі медіа",
+    "Норвегія",
+    "Тар'єй Гілбрант",
+    "Йоже Мартін Рожанец"
+  ],
+  "cover": {
+    "url": "/img/news/personalizatsiia-holovnoi-vebinar-wan-ifra.jpg",
+    "sourceUrl": "https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/",
+    "licence": "скриншот із матеріалу WAN-IFRA, джерела новини",
+    "alt": "Учасники вебінару WAN-IFRA про персоналізацію головних сторінок",
+    "caption": {
+      "uk": "Учасники вебінару WAN-IFRA про персоналізацію: модератор Алан Гантер, Тар'єй Гілбрант і Йоже Мартін Рожанец. Зображення: WAN-IFRA.",
+      "en": "Participants in the WAN-IFRA webinar on personalisation: moderator Alan Hunter, Tarjei Gilbrant and Jože Martin Rožanec. Image: WAN-IFRA.",
+      "crh": "WAN-IFRA-nıñ personalizatsiya aqqındaki vebinarınıñ iştirakçileri: moderator Alan Hunter, Tarjei Gilbrant ve Jože Martin Rožanec. Resim: WAN-IFRA."
+    },
+    "altEn": "Participants in the WAN-IFRA webinar on homepage personalisation",
+    "altCrh": "WAN-IFRA-nıñ baş saifelerniñ personalizatsiyası aqqındaki vebinarınıñ iştirakçileri"
+  },
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "image",
+  "revision": "2026-12-28-v2",
+  "titleEn": "How a Norwegian newspaper shows different readers a different homepage",
+  "excerptEn": "Finansavisen adapts its homepage to readers' interests and subscription status. The technology's developer says click-through rose from 40% to 60%.",
+  "bodyMdEn": "The Norwegian financial newspaper Finansavisen shows readers a different homepage depending on their interests and whether they subscribe. Kilkaya, the company behind the technology, says click-through rose from 40% to 60%.\n\nThis was described by **[Tarjei Gilbrant](https://people.promedia.report/en/tarjei-gilbrant)**, CEO and co-founder of the Norwegian technology company Kilkaya, at a webinar on AI-driven personalisation held by WAN-IFRA, the World Association of News Publishers. WAN-IFRA [published an account of his talk](https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/) on 4 December. Kilkaya makes analytics and tools for newsrooms, and Finansavisen is its client.\n\nIn Gilbrant's view, personalisation works when readers see it straight away, not at the bottom of the page.\n\nThe main stories at the top of the Finansavisen homepage are the same for everyone. Below them, the page adapts to the reader. For those who follow the stock market, the site moves market stories higher; others see them less often. Readers without a subscription get more free articles, along with selected paid ones that are most likely to persuade them to subscribe. Subscribers get more paid content.\n\nBesides the rise in click-through, Gilbrant said, the newspaper gained more subscriptions, lower churn, more pages viewed per visit and more visits per reader. WAN-IFRA's account gives no figures for these. In November 2025, Kilkaya [wrote](https://www.pugpig.com/2025/11/25/how-finansavisen-personalised-their-homepage-to-strengthen-engagement-and-subscription-growth/) that within weeks of the new homepage's launch that spring, click-through among non-subscribers had risen by 10–15% and subscription sales by 20–30%.\n\nAccording to Kilkaya, almost 80% of clicks on publishers' homepages fall on the first four rows. Yet \"For you\" blocks with personal recommendations often sit lower, sometimes as far down as the eighth or tenth row, where few people see them. The homepage itself is often identical for very different readers. ==\"My fear is that we're optimising our homepages for the 'super users'\"==, Gilbrant said, meaning those who visit a site most often.\n\nThe homepage is becoming more important because fewer readers arrive from search. Search traffic to media platforms has fallen by 46% over two years, while direct visits and sharing in private messages have grown slightly, **[Jože Martin Rožanec](https://people.promedia.report/en/joze-martin-rozanec)**, CEO of the start-up Black Sheep Meedia, said at the same webinar. His company helps media use AI in newsroom work and with audiences.\n\n---\n\n*Participants in the WAN-IFRA webinar on personalisation: moderator Alan Hunter, Tarjei Gilbrant and Jože Martin Rožanec. Image: WAN-IFRA.*\n\n*Based on materials from [WAN-IFRA](https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/).*\n\n*This text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Norvegiya gazetası çeşit oquyıcılarğa çeşit baş saifeni nasıl köstere",
+  "excerptCrh": "Finansavisen baş saifeni oquyıcılarnıñ meraqlarına ve abunesine köre uydura. Tehnologiyanı yaratqan şirketniñ aytqanına köre, keçişler payı 40%-ten 60%-ke östi.",
+  "bodyMdCrh": "Norvegiyanıñ Finansavisen maliye gazetası oquyıcılarğa meraqlarına ve abunesi olğanına köre çeşit baş saife köstere. Tehnologiyanı yaratqan Kilkaya şirketiniñ aytqanına köre, keçişler payı 40%-ten 60%-ke östi.\n\nBu aqta Norvegiyanıñ Kilkaya tehnologiya şirketiniñ baş müdiri ve qurucılarından biri **[Tarjei Gilbrant](https://people.promedia.report/crh/tarjei-gilbrant)** haber neşircileriniñ bütündünya assotsiatsiyası WAN-IFRA-nıñ suniy zekâ yardımınen personalizatsiya aqqındaki vebinarında ikâye etti. Onıñ çıqışını WAN-IFRA 4 dekabrde [ikâye etti](https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/). Kilkaya tahririyetler içün analitika ve aletler yapa, Finansavisen ise onıñ müşterisidir.\n\nTarjei efendiniñ fikrince, personalizatsiya saifeniñ tübünde degil de, birden körüngende işley.\n\nFinansavisen saifesiniñ üstündeki baş haberler er kes içün birdir. Aşağıda saife oquyıcığa uydurıla. Birja meraqlılarına sayt bazarlar aqqındaki materiallarnı yuqarığa kötere, qalğanlarğa olarnı daa seyrek köstere. Abunesiz oquyıcılarğa sayt daa çoq parasız maqale, em de olarnı abune olmağa eñ çoq inandıra bilecek ayrı paralı maqalelerni köstere. Abunecilerge ise — daa çoq paralı material.\n\nKeçişler ösüvinden ğayrı, Tarjei efendiniñ sözlerine köre, gazeta daa çoq abune aldı, abunecilerniñ ketüvi eksildi, bir ziyarette baqılğan saifeler ve er bir oquyıcınıñ ziyaretleri çoqlaştı. WAN-IFRA-nıñ ikâyesinde bu aqta raqamlar yoq. 2025 senesi noyabrde Kilkaya [yazdı](https://www.pugpig.com/2025/11/25/how-finansavisen-personalised-their-homepage-to-strengthen-engagement-and-subscription-growth/): baarde yañı saife işke tüşken soñ bir qaç afta içinde abunesiz oquyıcılar arasında keçişler payı 10–15%-ke, abune satışları ise 20–30%-ke östi.\n\nKilkaya malümatlarına köre, neşirlerniñ baş saifelerindeki basuvlarnıñ 80%-ine yaqını ilk dört sırağa tüşe. Şahsiy tevsiyelernen «Siziñ içün» blokları ise çoq vaqıt aşağıda, bazıda atta sekizinci-onuncı sırada tura, anda olarnı az kişi köre. Baş saifeniñ özü çoq vaqıt pek çeşit oquyıcılar içün birdir. ==«Qorqam ki, biz baş saifelerimizni \"süper qullanıcılar\" içün uyduramız»==, — dedi Tarjei efendi, saytqa eñ sıq kirgenlerni közde tutıp.\n\nBaş saife daa müim ola, çünki oquyıcılar qıdıruvdan daa seyrek kele. Mediya platformalarına qıdıruv trafigi eki yıl içinde 46%-ke tüşti, doğrudan kirişler ve şahsiy mesajlarda paylaşuv ise biraz östi, dedi aynı vebinarda Black Sheep Meedia startapınıñ baş müdiri **[Jože Martin Rožanec](https://people.promedia.report/crh/joze-martin-rozanec)**. Onıñ şirketi mediyağa suniy zekânı tahririyet işinde ve auditoriyanen çalışuvda qullanmağa yardım ete.\n\n---\n\n*WAN-IFRA-nıñ personalizatsiya aqqındaki vebinarınıñ iştirakçileri: moderator Alan Hunter, Tarjei Gilbrant ve Jože Martin Rožanec. Resim: WAN-IFRA.*\n\n*[WAN-IFRA](https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/) malümatlarına köre.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "preparedAt": "2026-12-28",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T03:45:00+02:00",
+    "quote": "Прекрасно, став цю новину про норвезьку газету, публікуй в черзі.",
+    "session": "https://claude.ai/code/session_01Xiv7EhAWZAQjznk9qNJfqG",
+    "coverApproval": "personalizatsiia-holovnoi-vebinar-wan-ifra.jpg — показано в перегляді, «Прекрасно, став цю новину про норвезьку газету, публікуй в черзі.»",
+    "factcheck": "2 проходи одного окремого агента Claude; дрібні правки без другого погодження (рішення 28.12.2026). Графік за рядами прибрано: цифри рядів не підтверджено."
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«зросла з 40% до 60%» — https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/; «на 10–15%, а продажі передплат — на 20–30%» — https://www.pugpig.com/2025/11/25/how-finansavisen-personalised-their-homepage-to-strengthen-engagement-and-subscription-growth/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«За словами розробника технології, компанії Kilkaya» — результат подано як слова постачальника; на графік за рядами підтвердження немає, його прибрано"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Переказ виступу відкрито на сайті організатора вебінару: https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Kilkaya робить аналітику й інструменти для редакцій, а Finansavisen — її клієнт» — пояснено зв'язок"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«генеральний директор і співзасновник» — Tarjei Gilbrant; Jože Martin Rožanec, https://wan-ifra.org/2026/12/how-ai-could-personalise-the-news-homepage-for-every-reader/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказ своїми словами: «Любителям біржі сайт піднімає вище матеріали про ринки»"
+    }
+  ],
+  "publishAt": "2026-12-29T09:00:00+02:00"
+}
