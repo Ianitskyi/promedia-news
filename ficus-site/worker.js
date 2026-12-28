@@ -28,7 +28,7 @@ export function clean(k, v) {
     return e;
   }
   if (k !== "state") return undefined;
-  const r = v.run, projects = (Array.isArray(v.projects) ? v.projects : []).slice(0, 100).map((p) => ({ id: str(p?.id, 40), name: str(p?.name, 60), off: !!p?.off, rate: num(p?.rate, 0, 1e6, 0), ...(CUR.includes(p?.cur) ? { cur: p.cur } : {}), ...(ID.test(p?.team?.id || "") && ID.test(p?.team?.token || "") ? { team: { id: p.team.id, token: p.team.token, admin: !!p.team.admin } } : {}) })).filter((p) => p.id && p.name);
+  const r = v.run, projects = (Array.isArray(v.projects) ? v.projects : []).slice(0, 100).map((p) => ({ id: str(p?.id, 40), name: str(p?.name, 60), off: !!p?.off, rate: num(p?.rate, 0, 1e6, 0), ...(CUR.includes(p?.cur) ? { cur: p.cur } : {}), ...(ID.test(p?.team?.id || "") && ID.test(p?.team?.token || "") ? { team: { id: p.team.id, token: p.team.token, admin: !!p.team.admin, ...(p.team.arch ? { arch: true } : {}) } } : {}) })).filter((p) => p.id && p.name);
   if (!projects.length) return undefined;
   return {
     work: num(v.work, 1, 180, 25), brk: num(v.brk, 1, 180, 5), long: num(v.long, 1, 180, 15), sound: v.sound !== false, cur: CUR.includes(v.cur) ? v.cur : "₴", awake: !!v.awake, mode: v.mode === "free" ? "free" : "pomo", pid: str(v.pid, 40), projects,
@@ -36,7 +36,7 @@ export function clean(k, v) {
   };
 }
 export function teamBody(v) {
-  const b = { op: str(v.op, 10), token: str(v.token, 24), invite: str(v.invite, 24), who: str(v.who, 60).trim(), name: str(v.name, 60).trim(), m: str(v.m, 12), cur: CUR.includes(v.cur) ? v.cur : "₴", rate: num(v.rate, 0, 1e6, 0), past: !!v.past, erase: !!v.erase, from: num(v.from, 0, 9e12, 0), to: num(v.to, 0, 9e12, 9e12) };
+  const b = { op: str(v.op, 10), token: str(v.token, 24), invite: str(v.invite, 24), who: str(v.who, 60).trim(), name: str(v.name, 60).trim(), m: str(v.m, 12), cur: CUR.includes(v.cur) ? v.cur : "₴", rate: num(v.rate, 0, 1e6, 0), past: !!v.past, k: ENTRY.test(String(v.k)) ? String(v.k) : "", from: num(v.from, 0, 9e12, 0), to: num(v.to, 0, 9e12, 9e12) };
   if (v.ops !== undefined) {
     if (!Array.isArray(v.ops) || !v.ops.length || v.ops.length > 200) return null;
     b.ops = v.ops.map((o) => (Array.isArray(o) && ENTRY.test(String(o[0])) ? [String(o[0]), clean(String(o[0]), o[1])] : ["", undefined]));
@@ -84,7 +84,7 @@ export class Ficus extends DurableObject {
     if (!t) return { error: "not_found" };
     const people = [...(await S.list({ prefix: "m:" }))].map(([k, v]) => ({ id: k.slice(2), ...v })), boss = people.find((x) => x.admin);
     if (b.op === "peek" || b.op === "join") {
-      if (!b.invite || b.invite !== t.invite) return { error: "invite" };
+      if (!b.invite || b.invite !== t.invite || t.arch) return { error: "invite" };
       if (b.op === "peek") return { name: t.name, owner: boss.who };
       if (people.length >= 100) return { error: "full" };
       const token = newId();
@@ -96,14 +96,16 @@ export class Ficus extends DurableObject {
     const save = ({ id, ...v }) => S.put("m:" + id, v), own = (id) => S.list({ prefix: `x:${id}:` });
     if (b.op === "push") {
       for (const [k, v] of b.ops) {
-        const key = `x:${me.id}:${k}`;
-        if (v === null) { await S.delete(key); continue; }
-        const old = await S.get(key); // ставку призначає керівник, тож із браузера учасника її не беремо
+        const key = `x:${me.id}:${k}`, old = await S.get(key);
+        // Учасник прибирає запис лише в себе: у звіті керівника він лишається з позначкою (рішення Андрія Яніцького, 28.12.2026).
+        if (v === null) { if (me.admin) await S.delete(key); else if (old) await S.put(key, { ...old, del: true }); continue; }
+        if (t.arch && !old && v.start >= t.arch) continue; // архів: приймаємо лише записане до закриття
+        // ставку призначає керівник, тож із браузера учасника її не беремо
         await S.put(key, { start: v.start, ms: v.ms, full: v.full, free: !!v.free, manual: !!v.manual, note: v.note, rate: old ? old.rate : me.rate });
       }
     } else if (b.op === "leave") {
       if (me.admin) { await S.deleteAll(); return { ok: true }; }
-      if (b.erase) { const l = [...(await own(me.id)).keys()]; for (let i = 0; i < l.length; i += 128) await S.delete(l.slice(i, i + 128)); await S.delete("m:" + me.id); } else await save({ ...me, off: true, token: "" });
+      await save({ ...me, off: true, token: "" }); // записані години лишаються керівникові
       return { ok: true };
     } else if (b.op !== "view") {
       if (!me.admin) return { error: "denied" };
@@ -111,19 +113,22 @@ export class Ficus extends DurableObject {
       if (b.op === "rename") t.name = b.name;
       else if (b.op === "invite") t.invite = newId();
       else if (b.op === "def") t.def = b.rate;
+      else if (b.op === "archive") t.arch = t.arch || Date.now(); // закрити: звіт лишається, нових записів і людей немає
+      else if (b.op === "reopen") delete t.arch;
       else if (b.op === "rate" && who) {
         who.rate = b.rate; await save(who);
         if (b.past) for (const [k, v] of await own(who.id)) await S.put(k, { ...v, rate: b.rate });
       } else if (b.op === "remove" && who && !who.admin) { who.off = true; who.token = ""; await save(who); }
+      else if (b.op === "drop" && who && b.k) { const key = `x:${who.id}:${b.k}`; if ((await S.get(key))?.del) await S.delete(key); } // лише те, що учасник уже видалив у себе
       else if (b.op === "report") {
         const items = [];
-        for (const [k, v] of await S.list({ prefix: "x:" })) if (v.start >= b.from && v.start < b.to) items.push({ m: k.split(":")[1], ...v });
-        return { name: t.name, cur: t.cur, def: t.def, invite: t.invite, members: people.map(({ token, ...x }) => x), items };
+        for (const [k, v] of await S.list({ prefix: "x:" })) if (v.start >= b.from && v.start < b.to) items.push({ m: k.split(":")[1], k: k.split(":")[2], ...v });
+        return { name: t.name, cur: t.cur, def: t.def, invite: t.invite, arch: !!t.arch, members: people.map(({ token, ...x }) => x), items };
       } else return { error: "bad_op" };
       await S.put("t", t);
     }
-    const rates = {}; for (const [k, v] of await own(me.id)) rates[k.split(":")[2]] = v.rate;
-    return { name: t.name, owner: boss.who, cur: t.cur, rate: me.rate, rates };
+    const rates = {}; for (const [k, v] of await own(me.id)) if (!v.del) rates[k.split(":")[2]] = v.rate;
+    return { name: t.name, owner: boss.who, cur: t.cur, rate: me.rate, rates, ...(t.arch ? { arch: true } : {}) };
   }
 }
 
