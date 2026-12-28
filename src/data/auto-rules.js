@@ -196,5 +196,36 @@ export const AUTO_RULES = [
     },
     "addedAt": "2026-12-26",
     "addedBy": "Claude (навчання на помилках)"
+  },
+  {
+    "id": "auto-percent-no-space",
+    "category": "other",
+    "level": "error",
+    "fields": [
+      "title",
+      "excerpt",
+      "bodyMd",
+      "titleEn",
+      "excerptEn",
+      "bodyMdEn",
+      "titleCrh",
+      "excerptCrh",
+      "bodyMdCrh"
+    ],
+    "pattern": "\\d[ \\u00a0\\u202f]%",
+    "flags": "u",
+    "skipQuoted": false,
+    "message": "Знак відсотка пишемо разом із числом: 50%, а не 50 %",
+    "why": "Зауваження Андрія Яніцького, 28.12.2026: на телефоні «50» і «%» розірвалися на два рядки. Німецької та французької версій правило не стосується: там пробіл перед % — норма.",
+    "examples": {
+      "bad": [
+        "діяв на 50 % як автор пісень"
+      ],
+      "good": [
+        "діяв на 50% як автор пісень"
+      ]
+    },
+    "addedAt": "2026-12-28",
+    "addedBy": "Claude (навчання на помилках)"
   }
 ];
