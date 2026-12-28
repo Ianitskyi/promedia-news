@@ -2,6 +2,7 @@ import { renderHomepage, renderArticlePage, renderNewsletterPage, renderRulesPag
 import { handlePublicPushRoute } from "../lib/push.js";
 import { ukrainianTypographyReplacer } from "../lib/typography.js";
 import { pinActiveSql, pinnedAtSelectSql } from "../lib/pinning.js";
+import { legacyNewsPath } from "../lib/legacyNews.js";
 
 // Мова — перший сегмент шляху: /en/…, /crh/…, /de/… (uk — без префікса).
 // Німецькою (/de/) показуємо лише вже перекладені матеріали: переклад робить ШІ через 2 години після останньої правки.
@@ -238,6 +239,8 @@ export async function handlePublicRoute(request, env, url) {
     if (lang === "en" && /^\/(de|pl|fr|ja)\/(?:article\/[a-z0-9-]+)?$/.test(pagePath)) {
       return Response.redirect(url.origin + pagePath + url.search, 301);
     }
+    const old = legacyNewsPath(pagePath);
+    if (old) return Response.redirect(`${url.origin}${lang !== "uk" ? `/${lang}` : old.english ? "/en" : ""}${old.path}`, 301);
     if (lang !== "uk" && /^\/rozsylka\/?$/.test(pagePath)) {
       return Response.redirect(url.origin + "/rozsylka/" + url.search, 301);
     }

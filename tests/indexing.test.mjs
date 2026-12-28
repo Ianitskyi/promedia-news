@@ -2,6 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { renderArticlePage, renderHomepage } from "../src/lib/render.js";
 import { handlePublicRoute } from "../src/routes/public.js";
+import mainSite from "../main-site/static-worker.js";
 import { markdownToHtml } from "../src/lib/markdown.js";
 import { publishedSources } from "../shared/published-links.mjs";
 
@@ -48,6 +49,19 @@ test("Tag pages with one or two stories are noindex, three or more are indexed",
 test("Profile sources never expose our unpublished articles", () => {
   const src = ["https://news.promedia.report/article/live", "https://news.promedia.report/en/article/draft", "https://news.promedia.report/article/draft", "https://example.org/article/draft"].map(url => ({ url }));
   assert.deepEqual(publishedSources(src, new Set(["live"])).map(s => s.url), [src[0].url, src[3].url]);
+});
+
+test("News addresses of the old site lead straight to the article or to the news homepage", async () => {
+  const main = async (path) => (await mainSite.fetch(new Request(`https://promedia.report${path}`), {})).headers.get("location");
+  const news = async (path) => (await handlePublicRoute(new Request(baseUrl + path), {}, new URL(baseUrl + path))).headers.get("location");
+  const uk = "rada-vidkrila-komiteti-dlya-zhurnalistiv", en = "parliament-opens-committee-meetings-to-journalists";
+  for (const [path, target] of [[`/post/${uk}`, `/article/${uk}`], [`/post/${en}`, `/en/article/${uk}`], ["/post/", "/"], ["/statements", "/"]]) {
+    assert.equal(await main(`/news${path}`), baseUrl + target);
+    assert.equal(await news(path), baseUrl + target);
+  }
+  assert.equal(await main(`/en/news/post/${uk}`), `${baseUrl}/en/article/${uk}`);
+  assert.equal(await news(`/en/post/${en}`), `${baseUrl}/en/article/${uk}`);
+  assert.equal(await main("/en/news?page=2"), `${baseUrl}/en/?page=2`);
 });
 
 test("Links to People and Brands profiles in article text go straight to the final address", () => {
