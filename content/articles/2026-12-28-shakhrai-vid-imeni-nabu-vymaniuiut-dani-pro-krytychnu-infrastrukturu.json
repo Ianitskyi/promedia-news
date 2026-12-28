@@ -1,0 +1,66 @@
+{
+  "slug": "shakhrai-vid-imeni-nabu-vymaniuiut-dani-pro-krytychnu-infrastrukturu",
+  "title": "Шахраї від імені НАБУ виманюють дані про захист критичної інфраструктури",
+  "excerpt": "Державні органи отримують підроблені запити з символікою Бюро. Видати їх може адреса для відповіді: вона не належить до домену nabu.gov.ua.",
+  "tags": [
+    "Новини",
+    "цифрова безпека"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "url": "/img/news/2026-12-28-nabu-pidroblenyi-lyst.jpg",
+    "sourceUrl": "https://t.me/nab_ukraine/4356",
+    "licence": "зображення з офіційного Telegram-каналу НАБУ, з посиланням на джерело (PHOTO_RULES.md, розділ 3)",
+    "alt": "Фрагмент підробленого листа від імені НАБУ з великим червоним штампом FAKE",
+    "caption": {
+      "uk": "Фрагмент підробленого листа. Зображення: [НАБУ](https://t.me/nab_ukraine/4356).",
+      "en": "Fragment of the forged letter. Image: [NABU](https://t.me/nab_ukraine/4356).",
+      "crh": "Sahte mektüpniñ parçası. Resim: [NABU](https://t.me/nab_ukraine/4356)."
+    },
+    "altEn": "Fragment of a forged letter in NABU's name with a large red FAKE stamp",
+    "altCrh": "NABU adından yazılğan sahte mektüpniñ büyük qırmızı FAKE mühürli parçası"
+  },
+  "preparedAt": "2026-12-28",
+  "bodyMd": "Державні органи отримують підроблені листи нібито від Національного антикорупційного бюро України (НАБУ). Їхні автори виманюють, зокрема, відомості про захист критичної інфраструктури.\n\nПро розсилку 28 грудня [попередило](https://t.me/nab_ukraine/4356) саме Бюро, яке розслідує корупцію серед високопосадовців. Листи імітують офіційні запити: у них є символіка й реквізити Бюро, а приводом названо досудове розслідування. Відповісти вимагають швидко.\n\n==Підробку видає адреса для відповіді: вона не з домену @nabu.gov.ua, яким користується Бюро.==\n\nНа зразку, який показало НАБУ, лист адресовано посадовцю Сумської обласної військової адміністрації. На відповідь дають три робочі дні, а надіслати її просять на скриньку в поштовому сервісі ukr.net. Є в листі й грубі помилки: «антикоррупційне», «пидрозділ».\n\n![Шапка підробленого листа з помилками в назві Бюро та його підрозділу](/img/news/2026-12-28-nabu-pidroblenyi-lyst-shapka.jpg)\n\nТим, хто отримав такий лист, у НАБУ радять:\n\n- не надавати інформацію й не відповідати відправникові;\n- не відкривати вкладень і посилань;\n- перевірити документ через офіційні канали Бюро;\n- повідомити НАБУ про лист.\n\nТого ж дня НАБУ [заявило](https://t.me/nab_ukraine/4355) про можливий витік персональних даних своїх працівників та їхніх рідних. За словами Бюро, працівникам телефонують невідомі, які, зокрема, називають себе журналістами, і тиснуть на них. НАБУ звернулося до Служби безпеки України (СБУ), і та [пообіцяла перевірити](https://ssu.gov.ua/novyny/komentar-pressluzhby-sbu-shchodo-zvernennia-nabu) кожен викладений факт.\n\n---\n\n*За матеріалами НАБУ та СБУ.*\n\n*Фрагмент підробленого листа. Зображення: [НАБУ](https://t.me/nab_ukraine/4356).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "revision": "2026-12-28-v3",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«Відповісти вимагають швидко» — повний текст допису НАБУ: https://t.me/nab_ukraine/4356; «кожен викладений факт» — https://ssu.gov.ua/novyny/komentar-pressluzhby-sbu-shchodo-zvernennia-nabu"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«про можливий витік персональних даних» — збережено міру певності із заяви НАБУ: https://t.me/nab_ukraine/4355"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Переказ LB.ua замінено дописами самого НАБУ: https://t.me/nab_ukraine/4355 і https://t.me/nab_ukraine/4356"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«яке розслідує корупцію серед високопосадовців» — пояснено, що це за орган; звірено зі статтею 1 закону про НАБУ (zakon.rada.gov.ua, 1698-18); «Служби безпеки України (СБУ)» — назву розкрито"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті не названо; адресата листа подано за посадою: «посадовцю Сумської обласної військової адміністрації»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«не відкривати вкладень і посилань» — поради НАБУ переказано коротше й своїми словами: https://t.me/nab_ukraine/4356"
+    }
+  ],
+  "titleEn": "Scammers posing as Ukraine's anti-corruption bureau seek data on critical infrastructure",
+  "excerptEn": "Ukrainian government bodies are receiving forged requests bearing the bureau's symbols. The reply address can give them away: it is not on the nabu.gov.ua domain.",
+  "bodyMdEn": "Ukrainian government bodies are receiving forged letters purporting to come from the National Anti-Corruption Bureau of Ukraine (NABU). Among other things, the senders are after information on how critical infrastructure is protected.\n\nThe [warning about the letters](https://t.me/nab_ukraine/4356) came on 28 December from the bureau itself, which investigates corruption among top officials. The letters imitate official requests: they carry the bureau's symbols and details and cite a pre-trial investigation as the reason. They demand a quick reply.\n\n==The reply address gives the forgery away: it is not on @nabu.gov.ua, the domain the bureau uses.==\n\nThe sample shown by NABU is addressed to an official at the military administration of Sumy Region in north-eastern Ukraine. It gives three working days to respond and asks for the reply to be sent to a mailbox on ukr.net, a Ukrainian email service. The letter also contains glaring spelling mistakes in Ukrainian, including in the words for \"anti-corruption\" and \"unit\".\n\n![Letterhead of the forged letter, with mistakes in the names of the bureau and its unit](/img/news/2026-12-28-nabu-pidroblenyi-lyst-shapka.jpg)\n\nNABU advises anyone who receives such a letter:\n\n- not to provide information or reply to the sender;\n- not to open attachments or links;\n- to verify the document through the bureau's official channels;\n- to report the letter to NABU.\n\nThe same day, NABU [reported](https://t.me/nab_ukraine/4355) a possible leak of personal data belonging to its employees and their relatives. According to the bureau, its employees are getting calls from unknown people, some of whom introduce themselves as journalists, and are being put under pressure. NABU turned to the Security Service of Ukraine (SBU), which [promised to check](https://ssu.gov.ua/novyny/komentar-pressluzhby-sbu-shchodo-zvernennia-nabu) every fact set out in the appeal.\n\n---\n\n*Based on material from NABU and the SBU.*\n\n*Fragment of the forged letter. Image: [NABU](https://t.me/nab_ukraine/4356).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinada dolandırıcılar NABU adından müim infrastruktura aqqında malümat toplamağa tırışa",
+  "excerptCrh": "Devlet organları Büronıñ remizleri olğan sahte sorğular ala. Olarnı cevap adresi belli ete bile: o, nabu.gov.ua domenine ait degil.",
+  "bodyMdCrh": "Devlet organları Ukrayina Milliy korruptsiyağa qarşı bürosı (NABU) adından yazılğan sahte mektüpler ala. Olarnıñ müellifleri, şu cümleden, müim infrastrukturanıñ qorçalanuvı aqqında malümat almağa tırışa.\n\nMektüpler aqqında 28 dekabrde yüksek memurlar arasında korruptsiyanı tahqiq etken Büronıñ özü [tenbiledi](https://t.me/nab_ukraine/4356). Mektüpler resmiy sorğularğa beñzetile: olarda Büronıñ remizleri ve rekvizitleri bar, sebep olaraq ise mahkemege qadar tahqiqat kösterile. Tez cevap bermekni talap eteler.\n\n==Sahte mektüpni cevap adresi belli ete: o, Büro qullanğan @nabu.gov.ua domeninden degil.==\n\nNABU köstergen nümüne Sumı vilâyet arbiy administratsiyasınıñ memurına yazılğan. Cevap içün üç iş künü berile, onı ise ukr.net poçta hızmetindeki adreske yollamağa rica eteler. Mektüpte ukrain tilinde qaba imlâ hataları da bar, meselâ, «korruptsiyağa qarşı» ve «bölük» degen sözlerde.\n\n![Büronıñ ve onıñ bölüginiñ adlarında hatalar olğan sahte mektüpniñ başlığı](/img/news/2026-12-28-nabu-pidroblenyi-lyst-shapka.jpg)\n\nBöyle mektüp alğanlarğa NABU şunı tevsiye ete:\n\n- malümat bermemek ve yollağan adamğa cevap yazmamaq;\n- qoşulğan fayllarnı ve bağlantılarnı açmamaq;\n- vesiqanı Büronıñ resmiy kanalları vastasınen teşkermek;\n- mektüp aqqında NABU-ğa bildirmek.\n\nŞu kün NABU öz hadimleriniñ ve olarnıñ soy-sopunıñ şahsiy malümatı sızdırılğan ola bilecegini [bildirdi](https://t.me/nab_ukraine/4355). Büronıñ sözlerine köre, hadimlerge namalüm adamlar telefon ete, olarnıñ bazıları özüni jurnalist dep tanıta ve basqı yapa. NABU Ukrayina Havfsızlıq hızmetine (SBU) muracaat etti, o ise bildirilgen er bir faktnı [teşkermege söz berdi](https://ssu.gov.ua/novyny/komentar-pressluzhby-sbu-shchodo-zvernennia-nabu).\n\n---\n\n*NABU ve SBU materiallarına köre.*\n\n*Sahte mektüpniñ parçası. Resim: [NABU](https://t.me/nab_ukraine/4356).*\n\n*Bu metin ProMedia İCT teknik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-29T17:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T21:33:00+02:00",
+    "quote": "Публікуй у черзі",
+    "session": "https://claude.ai/code/session_01Xiv7EeFkjFEz3s28XvqBDe"
+  }
+}
