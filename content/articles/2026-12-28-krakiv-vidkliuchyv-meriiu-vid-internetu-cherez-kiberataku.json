@@ -1,0 +1,66 @@
+{
+  "slug": "krakiv-vidkliuchyv-meriiu-vid-internetu-cherez-kiberataku",
+  "title": "Краків відключив мерію від інтернету через кібератаку",
+  "excerpt": "Більшість онлайн-послуг мерії не працює. Мешканців просять приходити лише в невідкладних справах, а куплені в застосунку проїзні залишаються чинними.",
+  "tags": [
+    "Новини",
+    "цифрова безпека"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "url": "/img/news/2026-12-28-krakiv-meriia-palats-velopolskykh.jpg",
+    "sourceUrl": "https://krakow.pl/miasto-z-kultura/72261,artykul,palac-wielopolskich.html",
+    "licence": "фото з офіційного сайту міста Краків, з посиланням на джерело (PHOTO_RULES.md, розділ 3)",
+    "alt": "Світла триповерхова будівля мерії Кракова з прапорами, перед нею клумба й пам'ятник",
+    "caption": {
+      "uk": "Палац Велопольських, будівля мерії Кракова. Фото: [Magiczny Kraków](https://krakow.pl/miasto-z-kultura/72261,artykul,palac-wielopolskich.html).",
+      "en": "Wielopolski Palace, Kraków's city hall. Photo: [Magiczny Kraków](https://krakow.pl/miasto-z-kultura/72261,artykul,palac-wielopolskich.html).",
+      "crh": "Wielopolski sarayı, Krakov belediyesiniñ binası. Foto: [Magiczny Kraków](https://krakow.pl/miasto-z-kultura/72261,artykul,palac-wielopolskich.html)."
+    },
+    "altEn": "Light-coloured three-storey Kraków city hall building with flags, a flower bed and a monument in front",
+    "altCrh": "Krakov belediyesiniñ bayraqlı açıq renkli üç qatlı binası, ögünde çeçeklik ve abide"
+  },
+  "preparedAt": "2026-12-28",
+  "bodyMd": "Мерія Кракова відключила свої системи від інтернету після кібератаки 23–24 грудня. Більшість її онлайн-послуг тимчасово не працює.\n\nПро це місто [повідомило в неділю, 27 грудня](https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html). Рішення погодили з CSIRT NASK, однією з польських державних команд реагування на кіберінциденти. Мерія також співпрацює з поліцією.\n\nДокументи, довідки й рішення мерія видає з істотними обмеженнями. Те саме стосується оплати в касах, електронної пошти й телефону. ==Мешканців просять приходити лише в невідкладних справах.== Реєстрація авто й водіїв працює, а реєстрацію народжень тимчасово призупинили. Коли все запрацює, у мерії поки сказати не можуть.\n\nУ міському застосунку mKraków не можна купити чи показати проїзний, переглянути розклад руху й оплатити паркування. Уже куплені проїзні [залишаються чинними](https://krakow.pl/aktualnosci/351193,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_okazac_bilet_okresowy_.html): від 28 грудня контролерові досить показати підтвердження покупки. За паркування можна заплатити [в інших застосунках](https://krakow.pl/aktualnosci/351196,1912,komunikat,ograniczenia_w_dzialaniu_aplikacji_mkrakow___jak_oplacic_parkowanie_.html).\n\nЗа даними мерії, ознак шифрування чи масового знищення даних досі не виявили, а більшість систем технічно справна. Водночас мерія не виключає, що атака зачепила персональні дані мешканців. Однозначного підтвердження цього вона поки не має.\n\nХто здійснив атаку, місто не повідомило.\n\nПольська енергетика вже зазнавала великої кібератаки. 29 грудня 2025 року зловмисники атакували щонайменше 30 вітрових і сонячних електростанцій та велику теплоелектроцентраль. Міністерство закордонних справ Польщі [дійшло висновку](https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni), що це з дуже високою ймовірністю зробив 16-й центр Федеральної служби безпеки (ФСБ) Росії. У своїх повідомленнях мерія не пов'язує кібератаку в Кракові з тими подіями.\n\n---\n\n*За матеріалами мерії Кракова, Міністерства закордонних справ Польщі.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "revision": "2026-12-28-v3",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«реєстрацію народжень тимчасово призупинили» — https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html; «контролерові досить показати підтвердження покупки» — https://krakow.pl/aktualnosci/351193,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_okazac_bilet_okresowy_.html; «щонайменше 30 вітрових і сонячних електростанцій» — https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Однозначного підтвердження цього вона поки не має» — повний текст повідомлення мерії відкрито: https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«повідомило в неділю, 27 грудня» — повідомлення мерії відкрито повністю: https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html. Сторінка МЗС напряму не відкрилася, її дослівний уривок прочитано в пошуковій видачі: https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«однією з польських державних команд реагування на кіберінциденти» — пояснено CSIRT NASK; «У міському застосунку mKraków» — пояснено, що це"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; «Міністерство закордонних справ Польщі» названо повністю"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«приходити лише в невідкладних справах» — переказано своїми словами: https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html"
+    }
+  ],
+  "titleEn": "Kraków, Poland, takes city hall offline after cyberattack",
+  "excerptEn": "Most of the city hall's online services are down. Residents are asked to come only on urgent matters, while transit passes bought in the city app remain valid.",
+  "bodyMdEn": "The city hall of Kraków, Poland, disconnected its systems from the internet after a cyberattack on 23–24 December. Most of its online services are temporarily down.\n\nThe city [announced this on Sunday, 27 December](https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html). The decision was agreed with CSIRT NASK, one of Poland's national cyber incident response teams. The city hall is also working with the police.\n\nThe city hall is issuing documents, certificates and decisions with significant restrictions. The same applies to cash desk payments, email and phone contact. ==Residents are asked to come only on urgent matters.== Vehicle and driver registration is working, while birth registration has been temporarily suspended. The city hall cannot yet say when everything will be restored.\n\nIn the city's mKraków app, users cannot buy or show a transit pass, check timetables or pay for parking. Passes already bought [remain valid](https://krakow.pl/aktualnosci/351193,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_okazac_bilet_okresowy_.html): from 28 December, showing an inspector proof of purchase is enough. Parking can be paid for [in other apps](https://krakow.pl/aktualnosci/351196,1912,komunikat,ograniczenia_w_dzialaniu_aplikacji_mkrakow___jak_oplacic_parkowanie_.html).\n\nAccording to the city hall, no signs of data encryption or mass destruction have been found so far, and most systems are technically sound. At the same time, it does not rule out that the attack affected residents' personal data. It does not yet have clear confirmation of this.\n\nThe city has not said who carried out the attack.\n\nPoland's energy sector has suffered a major cyberattack before. On 29 December 2025, attackers targeted at least 30 wind and solar farms and a large combined heat and power plant. Poland's Ministry of Foreign Affairs [concluded](https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni) that this was, with very high probability, the work of Centre 16 of Russia's Federal Security Service (FSB). In its announcements, the city hall does not link the Kraków cyberattack to those events.\n\n---\n\n*Based on material from Kraków city hall and Poland's Ministry of Foreign Affairs.*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Polşanıñ Krakov şeeri kiberücüm sebebinden belediyesini internetten ayırdı",
+  "excerptCrh": "Belediyeniñ onlayn hızmetleriniñ çoqusı çalışmay. Sakinlerden tek aşıqqan işlernen kelmelerini rica eteler, ilâvede satın alınğan yol biletleri ise küçüni ğayıp etmey.",
+  "bodyMdCrh": "Polşanıñ Krakov şeeriniñ belediyesi 23–24 dekabrdeki kiberücümden soñ öz sistemalarını internetten ayırdı. Onıñ onlayn hızmetleriniñ çoqusı vaqtınca çalışmay.\n\nBu aqta şeer [27 dekabr, bazar künü bildirdi](https://krakow.pl/aktualnosci/351190,29,komunikat,cyberatak_na_urzad_miasta_krakowa___informacje_o_funkcjonowaniu_urzedu_od_28_grudnia_i_dostepnosci_uslug_miejskich.html). Qarar kiber adiselerge cevap bergen Polşa devlet ekiplerinden biri olğan CSIRT NASK ile kelişildi. Belediye polis ile de çalışa.\n\nBelediye vesiqalarnı, malümatnamelerni ve qararlarnı ciddiy sıñırlavlarnen bere. Kassalarda tölev, elektron poçta ve telefon bağı da sıñırlı. ==Sakinlerden tek aşıqqan işlernen kelmelerini rica eteler.== Avtomobil ve aydavcılarnı qayd etüv çalışa, doğumlarnı qayd etüv ise vaqtınca toqtatıldı. Er şey ne vaqıt tiklenecegini belediye alâ daa aytıp olamay.\n\nŞeerniñ mKraków ilâvesinde yol biletini satın almaq ya da köstermek, areket cedveline baqmaq ve avtomobil turaq yeri içün tölemek mümkün degil. Endi satın alınğan biletler [küçüni ğayıp etmey](https://krakow.pl/aktualnosci/351193,1912,komunikat,ograniczenia_w_funkcjonowaniu_aplikacji_mkrakow___jak_okazac_bilet_okresowy_.html): 28 dekabrden başlap kontrolörge satın aluv tasdığını köstermek yeter. Turaq yeri içün [başqa ilâvelerde](https://krakow.pl/aktualnosci/351196,1912,komunikat,ograniczenia_w_dzialaniu_aplikacji_mkrakow___jak_oplacic_parkowanie_.html) tölemek mümkün.\n\nBelediyeniñ malümatına köre, malümatnıñ şifrlengeni ya da kütleviy yoq etilgeni aqqında alâmetler şimdilik tapılmadı, sistemalarnıñ çoqusı ise tehnik cietten sağlam. Aynı vaqıtta belediye ücüm sakinlerniñ şahsiy malümatına toqunğan ola bilecegini inkâr etmey. Bunıñ açıq tasdığı alâ daa yoq.\n\nÜcümni kim yapqanını şeer bildirmedi.\n\nPolşa energetikası evelce de büyük kiberücümge oğradı. 2025 senesi dekabrniñ 29-nda ücüm yapqanlar eñ az 30 yel ve küneş elektrostantsiyasını ve büyük bir issilik elektrostantsiyasını nişanğa aldı. Polşa Tış işler nazirligi [şu neticege keldi](https://www.gov.pl/web/dyplomacja/oswiadczenie-msz-ws-wrogich-dzialan-rosji-w-cyberprzestrzeni): bunı pek yüksek ihtimalnen Rusiye Federal havfsızlıq hızmetiniñ (FSB) 16-ncı merkezi yaptı. Belediye öz bildirüvlerinde Krakovdaki kiberücümni o adiselernen bağlamay.\n\n---\n\n*Krakov belediyesi ve Polşa Tış işler nazirligi malümatları esasında.*\n\n*Bu metin ProMedia İCT teknik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2026-12-28T23:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-28T02:55:00+02:00",
+    "quote": "Став чергу загальною новиною, звичайною новиною.",
+    "session": "https://claude.ai/code/session_01Xiv7Ef3pusAzSRUib69yQX"
+  }
+}
