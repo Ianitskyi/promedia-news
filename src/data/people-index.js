@@ -1190,23 +1190,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "armawati-arbi",
-    "tag": "Армаваті Арбі",
-    "aliases": [],
-    "name": {
-      "uk": "Армаваті Арбі",
-      "en": "Armawati Arbi"
-    },
-    "role": {
-      "uk": "дослідження медіа й комунікації; кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті",
-      "en": "media and communication research; Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta"
-    },
-    "summary": {
-      "uk": "Серед авторів дослідження про те, як дизайн журналістики даних може працювати на авторитет влади (Frontiers in Communication, 2026). Місце роботи: кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті.",
-      "en": "Co-author of a study on how data journalism design can bolster the authority of those in power (Frontiers in Communication, 2026). Affiliation: Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta."
-    }
-  },
-  {
     "slug": "arman-soldin",
     "tag": "Арман Солдін",
     "aliases": [],
@@ -10937,23 +10920,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "otong-surasman",
-    "tag": "Отонг Сурасман",
-    "aliases": [],
-    "name": {
-      "uk": "Отонг Сурасман",
-      "en": "Otong Surasman"
-    },
-    "role": {
-      "uk": "дослідження медіа й комунікації; кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta",
-      "en": "media and communication research; Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta"
-    },
-    "summary": {
-      "uk": "Серед авторів дослідження про те, як дизайн журналістики даних може працювати на авторитет влади (Frontiers in Communication, 2026). Місце роботи: кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta.",
-      "en": "Co-author of a study on how data journalism design can bolster the authority of those in power (Frontiers in Communication, 2026). Affiliation: Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta."
-    }
-  },
-  {
     "slug": "owen-meredith",
     "tag": "Оуен Мередіт",
     "aliases": [],
@@ -13969,23 +13935,6 @@ export const PEOPLE = [
     }
   },
   {
-    "slug": "umi-musyarrofah",
-    "tag": "Умі Мусьярофа",
-    "aliases": [],
-    "name": {
-      "uk": "Умі Мусьярофа",
-      "en": "Umi Musyarrofah"
-    },
-    "role": {
-      "uk": "дослідження медіа й комунікації; кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті",
-      "en": "media and communication research; Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta"
-    },
-    "summary": {
-      "uk": "Серед авторів дослідження про те, як дизайн журналістики даних може працювати на авторитет влади (Frontiers in Communication, 2026). Місце роботи: кафедра ісламської комунікації та мовлення Державного ісламського університету імені Шаріфа Хідаятулли в Джакарті.",
-      "en": "Co-author of a study on how data journalism design can bolster the authority of those in power (Frontiers in Communication, 2026). Affiliation: Department of Islamic Communication and Broadcasting, Universitas Islam Negeri Syarif Hidayatullah Jakarta."
-    }
-  },
-  {
     "slug": "fatih-altayli",
     "tag": "Фатіх Алтайли",
     "aliases": [
@@ -15116,25 +15065,6 @@ export const PEOPLE = [
     "summary": {
       "uk": "Народний депутат IX скликання, з грудня 2023 року очолює парламентський комітет з питань свободи слова; колишній очільник Transparency International Ukraine.",
       "en": "Member of Ukraine's 9th parliament who has chaired the freedom of speech committee since December 2023; former head of Transparency International Ukraine."
-    }
-  },
-  {
-    "slug": "yahya-saraka",
-    "tag": "Ях'я Сарака",
-    "aliases": [
-      "Muh. Yahya Saraka"
-    ],
-    "name": {
-      "uk": "Ях'я Сарака",
-      "en": "Yahya Saraka"
-    },
-    "role": {
-      "uk": "дослідження медіа й комунікації; кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta",
-      "en": "media and communication research; Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta"
-    },
-    "summary": {
-      "uk": "Серед авторів дослідження про те, як дизайн журналістики даних може працювати на авторитет влади (Frontiers in Communication, 2026). Місце роботи: кафедра ісламської комунікації та мовлення Університету PTIQ Jakarta.",
-      "en": "Co-author of a study on how data journalism design can bolster the authority of those in power (Frontiers in Communication, 2026). Affiliation: Department of Islamic Communication and Broadcasting, Universitas PTIQ Jakarta."
     }
   }
 ];
