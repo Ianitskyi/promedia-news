@@ -29,7 +29,8 @@ function json(body, status, origin) {
     headers["Access-Control-Allow-Methods"] = "POST, OPTIONS";
     headers["Access-Control-Allow-Headers"] = "Content-Type";
   }
-  return new Response(JSON.stringify(body), { status, headers });
+  // 204 не може мати тіла: інакше Workers падає з 500 і браузер не проходить CORS-перевірку.
+  return new Response(status === 204 ? null : JSON.stringify(body), { status, headers });
 }
 
 // MD5 (RFC 1321) — у Workers і Node WebCrypto немає HMAC-MD5, тому рахуємо самі.
