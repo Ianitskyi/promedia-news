@@ -227,5 +227,35 @@ export const AUTO_RULES = [
     },
     "addedAt": "2026-12-28",
     "addedBy": "Claude (навчання на помилках)"
+  },
+  {
+    "id": "auto-truexa",
+    "category": "names",
+    "level": "error",
+    "fields": [
+      "titleEn",
+      "excerptEn",
+      "bodyMdEn",
+      "titleCrh",
+      "excerptCrh",
+      "bodyMdCrh"
+    ],
+    "pattern": "Tru(?:kh|h|ch)a",
+    "flags": "u",
+    "skipQuoted": false,
+    "message": "«Труха» латиницею — Truexa, як вона пише себе сама (truexa.com), а не Trukha чи Truha",
+    "why": "Правка редактора 29.12.2026: у перекладах назву транслітерували, а не взяли з сайту медіа.",
+    "examples": {
+      "bad": [
+        "Owner of Citrus accuses Trukha of blackmail",
+        "«Truha»nı şantajda qabaatladı"
+      ],
+      "good": [
+        "Owner of Citrus accuses Truexa of blackmail",
+        "https://news.promedia.report/en/article/trukha-zapustyla-novynnyi-sait"
+      ]
+    },
+    "addedAt": "2026-12-29",
+    "addedBy": "Claude (навчання на помилках)"
   }
 ];

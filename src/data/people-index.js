@@ -836,11 +836,11 @@ export const PEOPLE = [
     },
     "role": {
       "uk": "головний редактор новинного сайту «Труха»",
-      "en": "editor-in-chief of the Trukha news site"
+      "en": "editor-in-chief of the Truexa news site"
     },
     "summary": {
       "uk": "Головний редактор сайту «Труха». Раніше очолював «Кореспондент», «Комсомольську правду в Україні» та «Вести».",
-      "en": "Editor-in-chief of the Trukha news site. Previously headed Korrespondent, Komsomolskaya Pravda in Ukraine and Vesti."
+      "en": "Editor-in-chief of the Truexa news site. Previously headed Korrespondent, Komsomolskaya Pravda in Ukraine and Vesti."
     }
   },
   {
@@ -8027,11 +8027,11 @@ export const PEOPLE = [
     },
     "role": {
       "uk": "засновник мережі телеграм-каналів «Труха», видавець сайту truexa.com",
-      "en": "founder of the Trukha Telegram channel network, publisher of truexa.com"
+      "en": "founder of the Truexa Telegram channel network, publisher of truexa.com"
     },
     "summary": {
       "uk": "Засновник і офіційний власник мережі телеграм-каналів «Труха», видавець її новинного сайту.",
-      "en": "Founder and official owner of the Trukha Telegram channel network and publisher of its news site."
+      "en": "Founder and official owner of the Truexa Telegram channel network and publisher of its news site."
     }
   },
   {

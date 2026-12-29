@@ -6,7 +6,7 @@
 // Що саме перекладати автоматично, вирішує ENABLED: етапи вмикаються окремо (спершу проєкти, потім новини).
 // Ключ — той самий OPENAI_API_KEY, що й для німецької; модель — OPENAI_TRANSLATE_MODEL або OPENAI_MODEL.
 
-import { outsideUrls } from "./urlSafe.js";
+import { outsideUrls, fixTruexa } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
 import { translateArticleDelta, saveSnapshot } from "./translateDelta.js";
@@ -55,6 +55,7 @@ const PL_RULES = [
   "At the first mention, briefly explain Ukrainian institutions or realities a Polish reader may not know (e.g. „Suspilne, ukraiński nadawca publiczny”), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „ukraiński portal Texty.org.ua”, „ukraińskie wydawnictwo …”) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
   "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar: write Media Tarot, not Veronika Fenshui (decision of Andrii Ianitskyi, 14.12.2026). Veronika Fenshui may appear only when the text explicitly talks about the Ukrainian name of the game or the fictional fortune-teller.",
+  "The Ukrainian Telegram network «Труха» is always written Truexa in Latin script, as it spells itself (truexa.com); never Trukha or Truha.",
   "ГО «ПроМедіа» / ProMedia is always „ProMedia” (the organisation: „ukraińska organizacja pozarządowa ProMedia”, later simply „ProMedia”). Keep „ProMedia Report” and other product names unchanged.",
   "Use Polish quotation marks „…” for every quotation and every name or title in quotes — never Ukrainian or French «…» and never English \"…\" as the outer quotes; «…» is allowed only for a quotation nested inside „…”. Names of media written in Latin need no quotes at all (Intent, Suspilne). Use feminine forms for women's roles (dziennikarka, redaktorka naczelna, badaczka). For mixed groups use pair forms or neutral wording (dziennikarki i dziennikarze, środowisko medialne); never use gender stars or slashes.",
   "Attribute sources in the sentence (who reports or says it), e.g. „…, informuje Texty.org.ua”.",
@@ -83,7 +84,7 @@ const PL_PLACE_RES = PL_PLACES.map(([from, to]) => [new RegExp(`(^|[^${PL_LETTER
 export function normalizePolish(text) {
   const s = outsideUrls(text, (part) => {
     for (const [re, to] of PL_PLACE_RES) part = part.replace(re, (_, pre) => pre + to);
-    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+    return fixTruexa(part).replace(/\bYanitskyi\b/g, "Ianitskyi");
   });
   return polishQuotes(s).trim();
 }
@@ -150,6 +151,7 @@ const FR_RULES = [
   "At the first mention, briefly explain Ukrainian institutions or realities a French reader may not know (e.g. « Suspilne, le diffuseur public ukrainien »), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. « le média ukrainien Texty.org.ua », « la maison d'édition ukrainienne … ») — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
   "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar: write Media Tarot, not Veronika Fenshui (decision of Andrii Ianitskyi, 14.12.2026). Veronika Fenshui may appear only when the text explicitly talks about the Ukrainian name of the game or the fictional fortune-teller.",
+  "The Ukrainian Telegram network «Труха» is always written Truexa in Latin script, as it spells itself (truexa.com); never Trukha or Truha.",
   "ГО «ПроМедіа» / ProMedia is always « ProMedia » (the organisation: « l'ONG ukrainienne ProMedia », later simply « ProMedia »). Keep « ProMedia Report » and other product names unchanged.",
   "Follow French typography: guillemets « … » with non-breaking spaces inside, a non-breaking space before : ; ! ? and », the apostrophe ’. Use feminine forms for women's roles (journaliste, rédactrice en chef, chercheuse). For mixed groups use neutral or doubled wording (les journalistes, journalistes et chercheurs et chercheuses); never use the point médian.",
   "Attribute sources in the sentence (who reports or says it), e.g. « …, rapporte Texty.org.ua ».",
@@ -167,7 +169,7 @@ const FR_PLACE_RES = FR_PLACES.map(([from, to]) => [new RegExp(`(^|[^${FR_LETTER
 export function normalizeFrench(text) {
   return outsideUrls(text, (part) => {
     for (const [re, to] of FR_PLACE_RES) part = part.replace(re, (_, pre) => pre + to);
-    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+    return fixTruexa(part).replace(/\bYanitskyi\b/g, "Ianitskyi");
   }).trim();
 }
 
@@ -184,6 +186,7 @@ const JA_RULES = [
   "At the first mention, briefly explain Ukrainian institutions or realities a Japanese reader may not know (e.g. ウクライナの公共放送局Suspilne), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. ウクライナのメディアTexty.org.ua). Foreign media need no such label.",
   "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar.",
+  "The Ukrainian Telegram network «Труха» is always written Truexa in Latin script, as it spells itself (truexa.com); never Trukha or Truha.",
   "ГО «ПроМедіа» / ProMedia is always ProMedia in Latin letters (the organisation at the first mention: ウクライナのNGO「ProMedia」, later simply ProMedia).",
   "Use Japanese punctuation 、 and 。, and Japanese quotation marks 「…」 for quotations (『…』 for a quotation inside a quotation and for titles of books, films and programmes). Numbers in Arabic numerals; large amounts with 万 and 億 where natural (e.g. 380万ドル). Dates as 2026年12月19日.",
   "Attribute sources in the sentence (who reports or says it), e.g. …とTexty.org.uaが報じた.",
@@ -200,7 +203,7 @@ const JA_PLACES = [["キエフ", "キーウ"], ["ハリコフ", "ハルキウ"],
 export function normalizeJapanese(text) {
   return outsideUrls(text, (part) => {
     for (const [from, to] of JA_PLACES) part = part.split(from).join(to);
-    return part.replace(/\bYanitskyi\b/g, "Ianitskyi");
+    return fixTruexa(part).replace(/\bYanitskyi\b/g, "Ianitskyi");
   }).trim();
 }
 

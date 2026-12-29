@@ -136,6 +136,7 @@ function normalizeCrimeanTatar(text) {
     .replace(/\bxəriteni\b/g, "haritanı")
     .replace(/\bxərite\b/g, "harita")
     .replace(/ə/g, "e")
+    .replace(/\bTru(?:kh|h)a(?=[^a-z]|$)/g, "Truexa")
     .replace(/\bYanitskyi\b/g, "Ianitskyi");
 }
 

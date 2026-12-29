@@ -4,7 +4,7 @@
 // бо тексти ще деякий час правлять після публікації. Спершу проєкти, потім новини (найсвіжіші першими).
 // Ключ — той самий OPENAI_API_KEY, що й для автоперекладу в адмінці.
 
-import { outsideUrls } from "./urlSafe.js";
+import { outsideUrls, fixTruexa } from "./urlSafe.js";
 import { pinActiveSql } from "./pinning.js";
 import { logAiUsage } from "./aiUsage.js";
 import { translateArticleDelta, saveSnapshot } from "./translateDelta.js";
@@ -28,6 +28,7 @@ const RULES = [
   "At the first mention, briefly explain Ukrainian institutions or realities a German reader may not know (e.g. „Suspilne, der öffentlich-rechtliche Rundfunk der Ukraine“), as the English reference does. Keep such explanations short and add no new facts.",
   "When a Ukrainian media outlet, publisher or newsroom is mentioned, make clear at the first mention that it is Ukrainian (e.g. „das ukrainische Medium Texty.org.ua“, „der ukrainische Verlag Lokalna Istorija“) — the Ukrainian original omits this because its readers know it. Foreign media need no such label.",
   "ProMedia's joke tarot game «Вероніка Феншуй» (tarot.promedia.report) is called Media Tarot in every language except Ukrainian and Crimean Tatar: write Media Tarot, not Veronika Fenshui (decision of Andrii Ianitskyi, 14.12.2026). Veronika Fenshui may appear only when the text explicitly talks about the Ukrainian name of the game or the fictional fortune-teller.",
+  "The Ukrainian Telegram network «Труха» is always written Truexa in Latin script, as it spells itself (truexa.com); never Trukha or Truha.",
   "ГО «ПроМедіа» / ProMedia is always „ProMedia“ (the organisation: „die NGO ProMedia“). Keep „ProMedia Report“ and other product names unchanged.",
   "When ProMedia selected, ranked or recommended something (e.g. „за версією ProMedia“, „добірка ProMedia“), say plainly that ProMedia chose it: „…, ausgewählt von ProMedia“, „laut ProMedia“. Never use a possessive („ProMedias 10 beste Filme“) that could suggest ProMedia made, owns or produced the films, books or works themselves.",
   "Write the Standard German of Germany, not Austrian or Swiss variants: Januar (never Jänner), Februar (never Feber). In genitive forms of personal names never insert a hyphen: Taylor Swifts Fans, not Taylor-Swifts Fans.",
@@ -63,7 +64,7 @@ function responseText(data) {
 
 // Мінімальні виправлення того, що модель іноді пише по-своєму.
 export function normalizeGerman(text) {
-  return outsideUrls(text, (part) => part
+  return outsideUrls(text, (part) => fixTruexa(part)
     .replace(/\bJänner/g, "Januar")
     .replace(/\bFeber\b/g, "Februar")
     .replace(/\bKiew\b/g, "Kyjiw")
