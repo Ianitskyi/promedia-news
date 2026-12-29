@@ -109,11 +109,35 @@ async function collectInstagram(db, fetchImpl, date) {
   return { rows: [[date, "followers", ig.followers_count], ...rows], warning };
 }
 
+// Bluesky: відкритий API, ключ не потрібен; переглядів Bluesky не показує.
+// Взаємодії — ті, що зібрали дописи попередньої доби (UTC) на момент запису.
+const BLUESKY_API = "https://public.api.bsky.app/xrpc";
+const BLUESKY_ACTOR = "promedia.report";
+const BLUESKY_COUNTS = { likes: "likeCount", reposts: "repostCount", replies: "replyCount", quotes: "quoteCount" };
+
+async function collectBluesky(fetchImpl, date) {
+  const get = async (method, params) => {
+    const res = await fetchImpl(`${BLUESKY_API}/${method}?${new URLSearchParams({ actor: BLUESKY_ACTOR, ...params })}`);
+    const data = await res.json().catch(() => ({}));
+    if (!res.ok) throw new Error(String(data.message || res.status).slice(0, 160));
+    return data;
+  };
+  const yesterday = new Date(Date.parse(`${date}T00:00:00Z`) - DAY).toISOString().slice(0, 10);
+  const profile = await get("app.bsky.actor.getProfile", {});
+  const out = [[date, "followers", profile.followersCount]];
+  const feed = await get("app.bsky.feed.getAuthorFeed", { limit: "100", filter: "posts_no_replies" });
+  const posts = (feed.feed || []).filter((i) => !i.reason && String(i.post?.record?.createdAt).startsWith(yesterday)).map((i) => i.post);
+  out.push([yesterday, "posts", posts.length]);
+  for (const [name, field] of Object.entries(BLUESKY_COUNTS)) out.push([yesterday, name, posts.reduce((s, p) => s + (Number(p[field]) || 0), 0)]);
+  return out;
+}
+
 // Викликається кілька разів поспіль: мережу, яку за сьогодні вже записано, пропускає.
 export async function collectSocial(db, { date, telegram, fetchImpl = fetch }) {
   await schema(db);
   const jobs = { telegram: () => collectTelegram(telegram, date), threads: () => collectThreads(db, fetchImpl, date),
-    facebook: () => collectFacebook(db, fetchImpl, date), instagram: () => collectInstagram(db, fetchImpl, date) };
+    facebook: () => collectFacebook(db, fetchImpl, date), instagram: () => collectInstagram(db, fetchImpl, date),
+    bluesky: () => collectBluesky(fetchImpl, date) };
   for (const [platform, job] of Object.entries(jobs)) {
     const st = await db.prepare("SELECT ok_date FROM pulse_social_status WHERE platform = ?").bind(platform).first();
     if (st?.ok_date === date) continue;
