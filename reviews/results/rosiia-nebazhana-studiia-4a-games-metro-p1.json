@@ -1,0 +1,140 @@
+{
+  "slug": "rosiia-nebazhana-studiia-4a-games-metro",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T19:44:52.181Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Одна обов'язкова правка: слова юристів про купівлю гри сказано в листопаді 2025 року про GSC Game World, а текст подає їх як коментар до рішення щодо 4A Games. Решта звірених фактів збігається з джерелами. Двом реченням бракує посилань (вирок Глуховському, вихідці з GSC), пояснення статусу варто підкріпити джерелом. Усі вісім посилань тексту відкрилися, але WebFetch повертає переказ, а не повний текст, тому дослівно звірено лише цитату з листа 4A Games. Слово «небажаний» без лапок — рішення редактора, не помилка.",
+    "factCheck": [
+      {
+        "claim": "Юристи припускають, що фінансуванням небажаної організації можуть вважати навіть купівлю гри",
+        "status": "doubtful",
+        "evidence": "«Новая газета Европа» нагадує власний матеріал листопада 2025 року: юристи говорили про ігри GSC Game World. Коментарів юристів щодо 4A Games на сторінці немає. Читач нашого тексту цього не дізнається.",
+        "sourceUrl": "https://novayagazeta.eu/articles/2026/12/29/v-rossii-priznali-nezhelatelnoi-ukrainskuiu-studiiu-razrabotavshuiu-seriiu-igr-metro-po-romanam-glukhovskogo-news",
+        "fix": "Восени 2025 року, коли небажаною оголосили GSC Game World, юристи [казали](посилання) російському виданню «Новая газета Европа», що фінансуванням такої організації можуть вважати навіть купівлю гри. Посилання — на матеріал 19.11.2025 https://novayagazeta.eu/amp/articles/2025/11/19/chto-grozit-geimeram-iz-za-nezhelatelnosti-razrabotchika-s-t-a-l-k-e-r (його знайдено пошуком, але не відкрито: відкрити перед правкою)."
+      },
+      {
+        "claim": "Рішення Генпрокуратури 17 грудня; запис помічено 29 грудня",
+        "status": "confirmed",
+        "evidence": "Збігається в «Медіазоні», dev.ua та Inven Global. Inven Global додає: наказ мін'юсту датовано 28 грудня.",
+        "sourceUrl": "https://zona.media/news/2026/12/29/metro",
+        "fix": ""
+      },
+      {
+        "claim": "Причини в реєстрі не вказано",
+        "status": "confirmed",
+        "evidence": "Inven Global: запис не містить причин; dev.ua каже те саме.",
+        "sourceUrl": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+        "fix": ""
+      },
+      {
+        "claim": "Статус забороняє росіянам брати участь у діяльності студії та поширювати її матеріали",
+        "status": "unverifiable",
+        "evidence": "У відкритих джерелах прямого пояснення заборони я не побачив; закон не відкривав. Доказів помилки немає.",
+        "sourceUrl": "",
+        "fix": "Додати посилання на пояснення статусу або текст закону."
+      },
+      {
+        "claim": "Реліз Metro 2039 — 4 лютого 2027 року",
+        "status": "confirmed",
+        "evidence": "Пресреліз Plaion: 4 лютого на всіх платформах; в Азії, Австралії та Новій Зеландії — 5 лютого.",
+        "sourceUrl": "https://press.plaion.com/en-EN/METRO-2039-LAUNCHES-FEBRUARY-4th-2027",
+        "fix": ""
+      },
+      {
+        "claim": "Російського озвучення й субтитрів не буде",
+        "status": "confirmed",
+        "evidence": "dev.ua пише про відсутність і озвучення, і субтитрів; «Верстка» з посиланням на Steam — про відсутність російської локалізації.",
+        "sourceUrl": "https://dev.ua/news/u-rf-vyznaly-nebazhanoiu-4a-games-1798551031",
+        "fix": "Бажано поставити посилання в цьому реченні."
+      },
+      {
+        "claim": "У листопаді гра зникла з магазину «Ростелекома» після скарг провоєнних блогерів",
+        "status": "confirmed",
+        "evidence": "«Верстка», 18.11.2026: сторінка гри повертає 404, перед тим були скарги.",
+        "sourceUrl": "https://verstka.media/iz-magazina-rostelekoma-posle-zhalob-z-patriotov-propala-igra-metro-2039-po-romanu-dmitriya-gluhovskogo",
+        "fix": ""
+      },
+      {
+        "claim": "«Але тепер війна — наша реальність»; сенсом серії було запобігти війні",
+        "status": "confirmed",
+        "evidence": "У листі: «The meaning has always been about preventing war», «But now war is our reality». Переклад точний.",
+        "sourceUrl": "https://www.4a-games.com.mt/4a-dna/2026/4/16/metro-2039-a-letter-to-our-community",
+        "fix": ""
+      },
+      {
+        "claim": "На сюжет вплинуло вторгнення; більшість команди працює в Києві та інших містах України",
+        "status": "confirmed",
+        "evidence": "Лист: більшість працює в київському офісі або віддалено по Україні. «Інших містах» — трохи конкретніше, ніж у листі.",
+        "sourceUrl": "https://www.4a-games.com.mt/4a-dna/2026/4/16/metro-2039-a-letter-to-our-community",
+        "fix": "За бажанням: «працює в Києві або віддалено з інших місць України»."
+      },
+      {
+        "claim": "Дія в московському метро після ядерної війни, владу захопив диктаторський режим",
+        "status": "confirmed",
+        "evidence": "RBC-Ukraine: московське метро через 25 років після ядерної катастрофи, тоталітарний режим на чолі з Хантером.",
+        "sourceUrl": "https://newsukraine.rbc.ua/news/no-russian-dubbing-moscow-on-fire-first-look-1776419455.html",
+        "fix": "Посилання в тексті немає; можна додати."
+      },
+      {
+        "claim": "У 2023 році Глуховського заочно засудили до восьми років колонії за «фейки» про армію",
+        "status": "confirmed",
+        "evidence": "Підтверджують заголовки кількох видань від 07.08.2023 у видачі пошуку; самі статті не відкрито. Критику вторгнення й еміграцію підтверджує лист 4A Games.",
+        "sourceUrl": "https://novayagazeta.eu/articles/2023/08/07/sud-zaochno-prigovoril-pisatelia-dmitriia-glukhovskogo-k-8-godam-kolonii-po-delu-o-feikakh-news",
+        "fix": "Додати посилання на вирок."
+      },
+      {
+        "claim": "4A Games заснована 2005 року в Києві; 2014 року головний офіс переїхав на Мальту",
+        "status": "confirmed",
+        "evidence": "Inven Global і dev.ua.",
+        "sourceUrl": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+        "fix": ""
+      },
+      {
+        "claim": "Засновники — вихідці з GSC Game World",
+        "status": "unverifiable",
+        "evidence": "У відкритих джерелах тексту цього немає. Пошук дає статтю Mezha про студії вихідців із GSC, але її не відкрито.",
+        "sourceUrl": "https://mezha.ua/en/articles/studiji-ta-kompaniji-stvoreni-vihidcyami-z-gsc-game-world-313085/amp/",
+        "fix": "Відкрити статтю Mezha й поставити посилання, якщо вона це підтверджує."
+      },
+      {
+        "claim": "GSC Game World оголошено небажаною в листопаді 2025 року за підтримку ЗСУ та «русофобський контент»",
+        "status": "confirmed",
+        "evidence": "Генпрокуратура РФ, 18.11.2025: фінансування ЗСУ та «агресивний русофобський контент». Це звинувачення відомства, у тексті так і подано.",
+        "sourceUrl": "https://epp.genproc.gov.ru/ru/gprf/mass-media/news/main/e6367602/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Кожен факт має перевірене джерело",
+        "fragment": "У 2023 році російський суд заочно засудив його до восьми років колонії",
+        "fix": "Додати посилання на повідомлення про вирок 07.08.2023."
+      },
+      {
+        "rule": "Кожен факт має перевірене джерело",
+        "fragment": "4A Games заснували 2005 року вихідці з київської студії GSC Game World",
+        "fix": "Додати посилання, що підтверджує походження засновників."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Росія оголосила небажаним українського розробника ігор 4A Games",
+      "Росія оголосила небажаною українську студію 4A Games, яка створила Metro"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто: боєць у шоломі й протигазі зі зброєю на тлі затопленого села. Тема відповідає. Те, що це саме Чужинець, і походження файлу я не звіряв.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Пресматеріали 4A Games / Plaion"
+      }
+    ]
+  }
+}
