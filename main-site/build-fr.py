@@ -84,8 +84,8 @@ print("wrote", out)
 s = (ROOT / "en" / "support" / "index.html").read_text(encoding="utf-8")
 SUPPORT = [
     # Online donation button via WayForPay (owner, 29.12.2026).
-    ('<h2>Donate online</h2><p>By card, Apple Pay or Google Pay in a few clicks. Payments are processed by WayForPay.</p><p><a class="pm-donate-btn" href="https://secure.wayforpay.com/donate/promedia" target="_blank" rel="noopener" style="display:inline-block;padding:14px 28px;border-radius:999px;background:#FFAC33;color:#0D0C5C;font-weight:800;text-decoration:none">Donate online</a></p>',
-     '<h2>Faire un don en ligne</h2><p>Par carte, Apple Pay ou Google Pay en quelques clics. Le paiement est traité par WayForPay.</p><p><a class="pm-donate-btn" href="https://secure.wayforpay.com/donate/promedia" target="_blank" rel="noopener" style="display:inline-block;padding:14px 28px;border-radius:999px;background:#FFAC33;color:#0D0C5C;font-weight:800;text-decoration:none">Donner en ligne</a></p>'),
+    ('<h2>Donate online</h2><p>By card, Apple Pay or Google Pay in a few clicks. Payments are processed by WayForPay.</p><p><a class="pm-donate-btn" href="https://secure.wayforpay.com/donate/promedia" data-pm-donate="support-page" style="display:inline-block;padding:14px 28px;border-radius:999px;background:#FFAC33;color:#0D0C5C;font-weight:800;text-decoration:none">Donate online</a></p>',
+     '<h2>Faire un don en ligne</h2><p>Par carte, Apple Pay ou Google Pay en quelques clics. Le paiement est traité par WayForPay.</p><p><a class="pm-donate-btn" href="https://secure.wayforpay.com/donate/promedia" data-pm-donate="support-page" style="display:inline-block;padding:14px 28px;border-radius:999px;background:#FFAC33;color:#0D0C5C;font-weight:800;text-decoration:none">Donner en ligne</a></p>'),
     ('<html lang="en"', '<html lang="fr"'),
     ('<link rel="canonical" href="https://promedia.report/en/support/">', '<link rel="canonical" href="https://promedia.report/fr/support/">'),
     ('<title>Support ProMedia</title>', '<title>Soutenir ProMedia</title>'),

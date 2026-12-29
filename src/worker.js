@@ -1,3 +1,4 @@
+import { handleDonate } from "./lib/donate.js";
 import { handlePublicRoute } from "./routes/public.js";
 import { handleAuthRoute } from "./routes/auth.js";
 import { handleAdminRoute } from "./routes/admin.js";
@@ -84,6 +85,10 @@ async function handleRequest(request, env, ctx, url) {
     try {
       const uploadRes = await handleInternalUpload(request, env, url);
       if (uploadRes) return uploadRes;
+
+      // Пожертва через віджет WayForPay на сайті: підпис запиту (src/lib/donate.js).
+      const donateRes = await handleDonate(request, env, url);
+      if (donateRes) return donateRes;
 
       // Текстові трансляції «Наживо» — до кешу: сторінка закрита й оновлюється щохвилини (src/routes/live.js).
       const liveRes = await handleLiveRoute(request, env, url);

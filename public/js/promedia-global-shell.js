@@ -398,6 +398,19 @@ main:focus{outline:none}
   if(typeof document.addEventListener==="function"){
     document.addEventListener("click",e=>{document.querySelectorAll(".pm-global-lang[open],.pm-global-burger[open]").forEach(d=>{if(!d.contains(e.target))d.removeAttribute("open")})});
     document.addEventListener("keydown",e=>{if(e.key==="Escape")document.querySelectorAll(".pm-global-lang[open]").forEach(d=>d.removeAttribute("open"))});
+    // Кнопки «Підтримати» відкривають вікно пожертви просто на сторінці (public/js/promedia-donate.js).
+    // Якщо скрипт не завантажився — посилання працює як звичайне.
+    const DONATE_SEL='a.pm-global-support,a.pm-global-footer-support,a.pm-donate-btn,[data-pm-donate],a[href^="https://secure.wayforpay.com/donate/promedia"]';
+    let donateLoad=null;
+    const loadDonate=()=>donateLoad||(donateLoad=new Promise((res,rej)=>{if(window.PMDonate)return res();const s=document.createElement("script");s.src="https://news.promedia.report/js/promedia-donate.js?v=20261229w1";s.onload=()=>window.PMDonate?res():rej();s.onerror=()=>{donateLoad=null;rej()};document.head.appendChild(s)}));
+    document.addEventListener("click",e=>{
+      if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
+      const a=e.target.closest&&e.target.closest(DONATE_SEL);if(!a)return;
+      e.preventDefault();
+      const placement=a.getAttribute("data-donate")||a.getAttribute("data-pm-donate")||(a.classList.contains("pm-global-support")?"header":a.classList.contains("pm-global-footer-support")?"footer":"site");
+      const href=a.getAttribute("href");
+      loadDonate().then(()=>window.PMDonate.open({placement})).catch(()=>{if(href)location.href=href});
+    });
   }
   if(!customElements.get("promedia-global-header")) customElements.define("promedia-global-header",PMHeader);
   if(!customElements.get("promedia-global-footer")) customElements.define("promedia-global-footer",PMFooter);
