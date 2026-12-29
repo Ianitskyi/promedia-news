@@ -238,11 +238,11 @@ const D=[
 ];
 const T={
 uk:{title:"Вероніка Феншуй",go:"Витягнути карту на 2027",next:n=>"Наступна карта · ще "+n,done:"Нові карти — завтра",hand:"Ваші карти на сьогодні",open:"Відкрити карту",back:"Вероніка Феншуй",
- shareBtn:"Поширити передбачення",copy:"Скопіювати текст",copied:"Скопійовано",fail:"Не вдалося",sheet:"Поширити передбачення",img:"Картинка для Instagram і сторіз",imgHint:"Збережіть картинку й додайте її в Instagram, Stories чи будь-куди",more:"Інші застосунки",close:"Закрити",making:"Готую картинку…",mine:"Моя карта на 2027 рік",saved:"Картинку збережено",
+ shareBtn:"Поширити передбачення",gild:"Позолоти ручку",copy:"Скопіювати текст",copied:"Скопійовано",fail:"Не вдалося",sheet:"Поширити передбачення",img:"Картинка для Instagram і сторіз",imgHint:"Збережіть картинку й додайте її в Instagram, Stories чи будь-куди",more:"Інші застосунки",close:"Закрити",making:"Готую картинку…",mine:"Моя карта на 2027 рік",saved:"Картинку збережено",
  share:(a,t)=>"Вероніка Феншуй витягла мені на 2027 рік карту «"+a+"»: "+t+" Витягніть свою:",
  foot:'Пародійна гра <a href="https://promedia.report">ПроМедіа</a>'},
 en:{title:"Media Tarot",go:"Draw my 2027 card",next:n=>"Next card · "+n+" left",done:"New cards tomorrow",hand:"Your cards for today",open:"Open card",back:"Media Tarot",
- shareBtn:"Share my card",copy:"Copy text",copied:"Copied",fail:"Couldn't copy",sheet:"Share my card",img:"Image for Instagram & Stories",imgHint:"Save the image and post it to Instagram, Stories or anywhere",more:"Other apps",close:"Close",making:"Making the image…",mine:"My card for 2027",saved:"Image saved",
+ shareBtn:"Share my card",gild:"Cross my palm with silver",copy:"Copy text",copied:"Copied",fail:"Couldn't copy",sheet:"Share my card",img:"Image for Instagram & Stories",imgHint:"Save the image and post it to Instagram, Stories or anywhere",more:"Other apps",close:"Close",making:"Making the image…",mine:"My card for 2027",saved:"Image saved",
  share:(a,t)=>"Media Tarot drew me "+a+" for 2027: "+t+" Draw yours:",
  foot:'A parody game by <a href="https://promedia.report">ProMedia</a>'}
 };
@@ -303,6 +303,9 @@ function shareRow(){
   const t=T[L];share.textContent='';if(!cur)return;
   const b=document.createElement('button');b.type='button';b.className='ghost main';b.textContent=t.shareBtn;
   b.addEventListener('click',openSheet);share.append(b);
+  // «Позолоти ручку» — пожертва ГО «ПроМедіа» через WayForPay (власник, 14.12.2026).
+  const g=document.createElement('a');g.className='ghost';g.textContent=t.gild;g.href='https://secure.wayforpay.com/donate/promedia';g.target='_blank';g.rel='noopener';
+  g.addEventListener('click',()=>{try{window.gtag&&gtag('event','donate_click',{variant:'tarot'})}catch(e){}});share.append(g);
 }
 // Власне меню поширення: прямі посилання в соцмережі й месенджери (на комп'ютері системне меню вміє лише копіювати),
 // картинка-сторіз для Instagram і системне меню телефону як «Інші застосунки».
