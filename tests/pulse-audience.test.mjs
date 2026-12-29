@@ -71,3 +71,33 @@ test("Зміна підписників: без другого запису — 
   assert.equal(summarize([f("2026-12-28", 10)], [])[0].followers_change, null);
   assert.equal(summarize([f("2026-12-28", 10), f("2026-12-30", 14)], [])[0].followers_change, 4);
 });
+
+test("Facebook та Instagram: без дозволу на статистику лишаються підписники й причина", async () => {
+  const d1 = fakeD1();
+  d1.db.exec("CREATE TABLE social_state (network TEXT, key TEXT, value TEXT); INSERT INTO social_state VALUES ('facebook','page_token','PAGESECRET')");
+  const date = new Date().toISOString().slice(0, 10);
+  let allow = false;
+  const ok = (data) => ({ ok: true, json: async () => data });
+  const fetchImpl = async (u) => {
+    const url = new URL(u);
+    if (url.pathname.endsWith("/me")) return ok({ id: "P", followers_count: 500, instagram_business_account: { id: "IG", followers_count: 200 } });
+    if (url.host !== "graph.facebook.com" || !allow) return { ok: false, status: 400, json: async () => ({ error: { message: "need permission" } }) };
+    if (url.searchParams.get("metric") === "page_post_engagements") return { ok: false, status: 400, json: async () => ({ error: { message: "invalid metric" } }) };
+    return ok({ data: [url.pathname.includes("/IG/") ? { total_value: { value: 9 } } : { values: [{ value: 7 }] }] });
+  };
+  const opts = { date, telegram: async () => 1, fetchImpl };
+  const get = async (p) => (await socialReport(d1, 28)).platforms.find((x) => x.platform === p);
+  await collectSocial(d1, opts);
+  assert.equal((await get("facebook")).followers, 500);
+  assert.equal((await get("instagram")).followers, 200);
+  assert.match((await get("facebook")).error, /views, reach, interactions — need permission/);
+  assert.equal((await get("facebook")).last_ok, date);
+  assert.ok(!JSON.stringify(await socialReport(d1, 28)).includes("PAGESECRET"));
+  allow = true;
+  d1.db.exec("DELETE FROM pulse_social_status");
+  await collectSocial(d1, opts);
+  assert.deepEqual((await get("facebook")).totals, { views: 7 });
+  assert.match((await get("facebook")).error, /interactions — invalid metric/);
+  assert.deepEqual((await get("instagram")).totals, { interactions: 9, profile_link_taps: 9, views: 9 });
+  assert.equal((await get("instagram")).error, null);
+});
