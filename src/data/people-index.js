@@ -810,6 +810,40 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andrii-osipov",
+    "tag": "Андрій Осіпов",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Осіпов",
+      "en": "Andrii Osipov"
+    },
+    "role": {
+      "uk": "голова Держкіно",
+      "en": "Head of the Ukrainian State Film Agency"
+    },
+    "summary": {
+      "uk": "Голова Державного агентства України з питань кіно, продюсер.",
+      "en": "Head of the Ukrainian State Film Agency, producer."
+    }
+  },
+  {
+    "slug": "andrii-khalpakhchi",
+    "tag": "Андрій Халпахчі",
+    "aliases": [],
+    "name": {
+      "uk": "Андрій Халпахчі",
+      "en": "Andrii Khalpakhchi"
+    },
+    "role": {
+      "uk": "генеральний директор кінофестивалю «Молодість», керівник U.Films",
+      "en": "Director general of the Molodist film festival, head of U.Films"
+    },
+    "summary": {
+      "uk": "Генеральний директор Київського міжнародного кінофестивалю «Молодість», керівник державної установи U.Films.",
+      "en": "Director general of the Kyiv International Film Festival Molodist and head of the state body U.Films."
+    }
+  },
+  {
     "slug": "andrii-khlyvniuk",
     "tag": "Андрій Хливнюк",
     "aliases": [],
@@ -12660,6 +12694,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Віцепрезидентка Європейської мовної спілки й керівниця Шведського радіо (SR).",
       "en": "Vice-President of the European Broadcasting Union and head of Sveriges Radio (SR)."
+    }
+  },
+  {
+    "slug": "simone-baumann",
+    "tag": "Сімона Бауманн",
+    "aliases": [],
+    "name": {
+      "uk": "Сімона Бауманн",
+      "en": "Simone Baumann"
+    },
+    "role": {
+      "uk": "керівниця German Films",
+      "en": "Managing director of German Films"
+    },
+    "summary": {
+      "uk": "Німецька кінопродюсерка, керівниця German Films, радниця керівника U.Films.",
+      "en": "German film producer, managing director of German Films and adviser to the head of Ukraine's U.Films."
     }
   },
   {
