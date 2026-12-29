@@ -39,3 +39,9 @@ test("endpoint: мінімум, origin, без ключа", async () => {
   assert.equal(params.amount, "1000");
   assert.equal(await handleDonate(req({}), env, new URL("https://news.promedia.report/api/other")), null);
 });
+
+test("CORS preflight повертає 204 без тіла", async () => {
+  const r = await handleDonate(new Request("https://news.promedia.report/api/donate", { method: "OPTIONS", headers: { Origin: "https://promedia.report" } }), {}, url);
+  assert.equal(r.status, 204);
+  assert.equal(r.headers.get("Access-Control-Allow-Origin"), "https://promedia.report");
+});
