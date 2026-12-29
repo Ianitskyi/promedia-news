@@ -1,0 +1,150 @@
+{
+  "slug": "stypendiia-mileny-yesenskoi-viden-2027",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T12:13:58.577Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Умови, сума, строки, документи, рекомендації, час дедлайну, партнер і рік заснування збігаються з джерелами. Хибних фактів не знайдено. Є одна суттєва неповнота: текст звужує коло кандидатів до журналістів, які пишуть про культуру, хоча IWM приймає і проєкти за власними дослідницькими напрямами. Варто також уточнити абзац про Єсенську за Яд Вашем і перелік витрат. Обкладинку не оцінювано. Сторінку Яд Вашем перевірено лише через WebFetch (збережена копія), прямий запит дав 403.",
+    "factCheck": [
+      {
+        "claim": "Програма розрахована на журналістів, які пишуть про культуру в широкому розумінні.",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. IWM пише «directed at cultural journalists… in a broad sense», але одразу додає: «However, applicants' work may also be related to one of the IWM's main research fields». Без цього частина читачів даремно відмовиться від подання.",
+        "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists",
+        "fix": "Програма насамперед для журналістів, які пишуть про культуру в широкому розумінні, але тема може стосуватися й основних дослідницьких напрямів IWM."
+      },
+      {
+        "claim": "Після нацистської окупації вона допомагала людям тікати з країни.",
+        "status": "doubtful",
+        "evidence": "Факт є, але розмитий: за Яд Вашем, через її помешкання тікали переважно єврейські біженці, а також співвітчизники, яким загрожувала небезпека; шлях вів до Польщі. Саме за це її визнали Праведницею народів світу (14 грудня 1994 року).",
+        "sourceUrl": "https://yadvashem.org/righteous/stories/jesenska",
+        "fix": "Після нацистської окупації допомагала тікати до Польщі насамперед євреям, за що Яд Вашем визнав її Праведницею народів світу."
+      },
+      {
+        "claim": "17 травня 1944 року вона загинула в концтаборі Равенсбрюк, розповідає меморіал Яд Вашем",
+        "status": "doubtful",
+        "evidence": "Дата й місце збігаються. Але фразу приписано Яд Вашем, а там «died on May 17, 1944»: здоров'я погіршилося через умови табору.",
+        "sourceUrl": "https://yadvashem.org/righteous/stories/jesenska",
+        "fix": "17 травня 1944 року померла в концтаборі Равенсбрюк"
+      },
+      {
+        "claim": "дорогу, житло й медичне страхування треба оплатити з цих грошей",
+        "status": "confirmed",
+        "evidence": "Правильно, але перелік неповний: зі стипендії оплачують усі витрати на життя, зокрема комунальні послуги, транспорт і зв'язок, а також витрати на дослідження (література, внески за конференції).",
+        "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists",
+        "fix": "але всі витрати на життя, дорогу, житло, медичне страхування й саме дослідження треба оплатити з цих грошей"
+      },
+      {
+        "claim": "3400 євро на місяць; три місяці; вересень 2027 — червень 2028",
+        "status": "confirmed",
+        "evidence": "«stipend of EUR 3,400 per month», «three consecutive months… between September 2027 and June 2028».",
+        "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists",
+        "fix": ""
+      },
+      {
+        "claim": "Безкоштовно робоче місце, дослідницькі ресурси й обіди в робочі дні",
+        "status": "confirmed",
+        "evidence": "«office space, internet access, in-house research facilities… lunch on workdays, all free of charge».",
+        "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists",
+        "fix": ""
+      },
+      {
+        "claim": "Кілька років роботи, вагомі здобутки; студентів і початківців не розглядатимуть",
+        "status": "confirmed",
+        "evidence": "«several years… outstanding professional record. Applications by entry-level journalists or students will be rejected».",
+        "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists",
+        "fix": ""
+      },
+      {
+        "claim": "За один навчальний рік лише одна стипендія IWM; колишні стипендіати чекають три роки",
+        "status": "confirmed",
+        "evidence": "«must wait three academic years»; форма просить підтвердити подання лише на одну програму й відсутність стипендії IWM за останні три навчальні роки. Точніше: «три навчальні роки».",
+        "sourceUrl": "https://civi.iwm.at/form/app/milena-2027-2028",
+        "fix": "мають зачекати три навчальні роки"
+      },
+      {
+        "claim": "Документи, один PDF, англійська, пошту не приймають; два рекомендаційні листи",
+        "status": "confirmed",
+        "evidence": "Перелік і обсяги збігаються. Посилання рекомендувачі отримують автоматично після подання заявки, листи мають надіслати до дедлайну.",
+        "sourceUrl": "https://civi.iwm.at/form/app/milena-2027-2028",
+        "fix": ""
+      },
+      {
+        "claim": "20 січня о 23:59 за Віднем, у Києві 00:59 21 січня",
+        "status": "confirmed",
+        "evidence": "Джерело: «20 January 2027, 23:59 CET». Узимку Київ (EET) на годину попереду.",
+        "sourceUrl": "https://civi.iwm.at/form/app/milena-2027-2028",
+        "fix": ""
+      },
+      {
+        "claim": "Відповідь обіцяють до 30 квітня",
+        "status": "confirmed",
+        "evidence": "«notified… via email by 30 April 2027». Форма каже загальніше: «spring semester of 2027», суперечності немає.",
+        "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists",
+        "fix": ""
+      },
+      {
+        "claim": "Програма діє з 1998 року, партнер — ERSTE Stiftung",
+        "status": "confirmed",
+        "evidence": "«established in 1998»; фонд приєднався на початку 2000-х і є давнім партнером.",
+        "sourceUrl": "https://www.iwm.at/programs/milena-jesenska-fellowship-program",
+        "fix": ""
+      },
+      {
+        "claim": "Серед колишніх стипендіатів — Оксана Забужко та Катерина Горчинська",
+        "status": "confirmed",
+        "evidence": "У списку: «Oksana Zabuzhko» та «Katya Gorchinskaya, Kyiv Post». Обидва досьє відкриваються; у досьє Горчинської вказано роботу заступницею головного редактора Kyiv Post, тобто це та сама людина.",
+        "sourceUrl": "https://www.iwm.at/programs/milena-jesenska-fellowship-program",
+        "fix": ""
+      },
+      {
+        "claim": "Чеська журналістка й перекладачка, відома листуванням із Кафкою; арешт гестапо в листопаді 1939 року",
+        "status": "confirmed",
+        "evidence": "Професії й листування — IWM; арешт 11 листопада 1939 року — Яд Вашем.",
+        "sourceUrl": "https://www.iwm.at/programs/milena-jesenska-fellowship-program",
+        "fix": ""
+      },
+      {
+        "claim": "IWM — незалежний науковий центр, де працюють дослідники гуманітарних і соціальних наук",
+        "status": "confirmed",
+        "evidence": "IWM про себе: «We are an independent institute for advanced study in the humanities and social sciences». Це самоопис; у тексті цього джерела не названо.",
+        "sourceUrl": "https://www.iwm.at/news/the-iwm-invites-applications-for-the-position-of-rector",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "докладну заявку до 7500 знаків",
+        "problem": "«Заявка» означає і весь пакет, і один документ у ньому; не сказано, що пробіли теж рахують.",
+        "fix": "проєктну пропозицію до 7500 знаків із пробілами"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не підтверджує",
+        "fragment": "context: «незалежний науковий центр…» пояснює IWM",
+        "fix": "Доказ не має посилання. Додати https://www.iwm.at/news/the-iwm-invites-applications-for-the-position-of-rector"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що інститут заснував 1982 року польський філософ Кшиштоф Міхальський із двома німецькими колегами як місце зустрічі мислителів Східної Європи й Заходу.",
+        "why": "Пояснює, звідки взявся IWM і чому він цікавий читачам з України. Джерело: https://www.iwm.at/about/mission-and-vision"
+      },
+      {
+        "suggestion": "Додати, що назва PDF-файлу має бути латиницею, а розмір — до 10 МБ.",
+        "why": "Для україномовних кандидатів це практична вимога форми, яку легко порушити."
+      }
+    ],
+    "headlineOptions": [
+      "Стипендія для журналістів у Відні, 3400 євро на місяць: дедлайн 20 січня",
+      "Три місяці у Відні на власну тему: стипендія для журналістів, дедлайн 20 січня"
+    ],
+    "illustration": []
+  }
+}
