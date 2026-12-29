@@ -52,6 +52,10 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Держкіно": "Ukrainian State Film Agency",
+  "Андрій Халпахчі": "Andrii Khalpakhchi",
+  "Сімона Бауманн": "Simone Baumann",
+  "Андрій Осіпов": "Andrii Osipov",
   "Міжнародний фонд «Відродження»": "International Renaissance Foundation",
   "Барбара Стенвік": "Barbara Stanwyck",
   "Кетрін Гепберн": "Katharine Hepburn",
@@ -518,6 +522,10 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Держкіно": "Derjkino",
+  "Андрій Халпахчі": "Andrii Khalpakhchi",
+  "Сімона Бауманн": "Simone Baumann",
+  "Андрій Осіпов": "Andrii Osipov",
   "Міжнародний фонд «Відродження»": "«Vidrodjennâ» halqara fondu",
   "Барбара Стенвік": "Barbara Stanwyck",
   "Кетрін Гепберн": "Katharine Hepburn",
