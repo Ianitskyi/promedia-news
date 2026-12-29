@@ -1,0 +1,96 @@
+{
+  "slug": "u-google-vykraly-kod-dvokh-shi-modelei-gemini",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T21:21:47.353Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Подія, дати, назви моделей, цитата й заголовок підтверджені. Формально major_fixes: пояснення про ваги не мало джерела, погодження обкладинки не було в JSON. Решта правок дрібні. Reuters звірено за передруком AOL, бо reuters.com закритий для інструментів; посилання на reuters.com не відкрито.",
+    "factCheck": [
+      {
+        "claim": "Злам 24–25 грудня, скопійовано код Gemini 4 Hydrogen і Gemini 4 Carbon",
+        "status": "confirmed",
+        "evidence": "Допис Google і форма 8-K Alphabet збігаються",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+        "fix": ""
+      },
+      {
+        "claim": "«Маючи ваги й достатньо обчислювальних потужностей, можна запустити її копію»",
+        "status": "unverifiable",
+        "evidence": "У перевірених джерелах цього немає; Reuters пише обережніше",
+        "sourceUrl": "https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html",
+        "fix": "Результат дорогого навчання; зловмисник, імовірно, міг би відтворити частину того, що пропонує Google"
+      },
+      {
+        "claim": "«швидша Hydrogen»",
+        "status": "doubtful",
+        "evidence": "Google не порівнює її швидкість із Carbon",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "fix": "створена для швидкої щоденної роботи"
+      },
+      {
+        "claim": "Серйозність залежить від скопійованого — слова Герреро-Сааде",
+        "status": "doubtful",
+        "evidence": "Reuters приписує це експертам загалом",
+        "sourceUrl": "https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html",
+        "fix": "кажуть вони"
+      },
+      {
+        "claim": "«Допоміжний код його не дуже турбує»",
+        "status": "doubtful",
+        "evidence": "Втрачено умову «Assuming…» і посаду",
+        "sourceUrl": "https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html",
+        "fix": "Якщо йдеться про код, який забезпечує роботу моделі, чи суміжні системи…"
+      },
+      {
+        "claim": "Інший злам у Mistral AI",
+        "status": "doubtful",
+        "evidence": "Reuters не змогло встановити, чи пов'язані події",
+        "sourceUrl": "https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html",
+        "fix": "Додати це застереження"
+      },
+      {
+        "claim": "«до частини робочих середовищ»",
+        "status": "doubtful",
+        "evidence": "У джерелі обмежена кількість тимчасових середовищ",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "fix": "до обмеженої кількості тимчасових середовищ"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "коронними коштовностями",
+        "problem": "Калька",
+        "fix": "найціннішим скарбом"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Погодження зображення",
+        "fragment": "google-logo-cover.jpg",
+        "fix": "Записати погодження редактора"
+      },
+      {
+        "rule": "Посилання",
+        "fragment": "reuters.com",
+        "fix": "Відкрити вручну"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пояснити, що таке Gemini",
+        "why": "Контекст для читача"
+      },
+      {
+        "suggestion": "Додати думку Айзека Еванса (Semgrep)",
+        "why": "Баланс"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
