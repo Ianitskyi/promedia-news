@@ -75,12 +75,21 @@ export async function saveSnapshot(db, kind, row, lang) {
   ).bind(kind, row.id, lang, row.title || "", row.excerpt || "", row.body_md || "", new Date().toISOString()).run();
 }
 
+// В англійській версії поруч із сумами є долари «(about $…)», а в наявному перекладі доларів немає зовсім.
+export function missesDollars(row, lang) {
+  if (!/\(about \$\s?\d/i.test(String(row.body_md_en || ""))) return false;
+  return !/\$|dollar|dolar|ドル/i.test(String(row[`body_md_${lang}`] || ""));
+}
+
 // Переклад новини з урахуванням змінених абзаців.
 // fullFn(sourceRow) — звичайний переклад мови (повертає { title_<lang>, excerpt_<lang>, body_md_<lang>, … }).
 // Повертає { out, mode, changed } — out у тому самому форматі, що й fullFn.
 export async function translateArticleDelta(db, lang, row, fullFn) {
   const bodyCol = `body_md_${lang}`;
   const snap = await getSnapshot(db, "article", row.id, lang);
+  // Долари додали лише в англійську версію (український текст той самий): перекладаємо наново, інакше
+  // DE/PL/FR/JA лишилися б із самими гривнями (рішення Андрія Яніцького, 29.12.2026).
+  if (row[bodyCol] && missesDollars(row, lang)) return { out: await fullFn(row), mode: "full", reason: "US dollar equivalents added to the English version" };
   const plan = planDelta({ oldSource: snap?.body_md, newSource: row.body_md, oldTranslation: row[bodyCol] });
   if (plan.mode === "full") return { out: await fullFn(row), mode: "full", reason: plan.reason };
   const sameHead = norm(snap.title) === norm(row.title) && norm(snap.excerpt) === norm(row.excerpt);

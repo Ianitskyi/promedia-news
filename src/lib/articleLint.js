@@ -53,7 +53,7 @@ export const RULES = {
   "evergreen-promo": "«Читайте також» веде на коротку новину — краще ставити довгий, постійно актуальний текст (статтю, пояснення, гайд) (рішення Андрія Яніцького, 16.12.2026)",
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
   "brand-tag": "У тексті згадано організацію чи медіа з досьє на brands.promedia.report, але немає тегу з назвою бренду — без тегу блок «Бренди в матеріалі» під новиною не з'являється (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC)",
-  "usd-equivalent": "Сума в гривнях в англійській версії без еквівалента в доларах США: «304 billion hryvnias (about $6.8 billion)», курс НБУ на день публікації (рішення Андрія Яніцького, 29.12.2026)",
+  "usd-equivalent": "Сума в гривнях в іноземній версії без еквівалента в доларах США: «304 billion hryvnias (about $6.8 billion)», курс НБУ на день публікації (рішення Андрія Яніцького, 29.12.2026)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 // Правила, яких система навчилася сама (src/data/auto-rules.js, 16.12.2026).
@@ -160,9 +160,23 @@ export function brandsWithoutTag(a) {
 export const COVER_ALT_SINCE = "2026-12-22";
 
 // Гривні в англійській версії — обов'язково з доларами (рішення Андрія Яніцького, 29.12.2026). Дивимося абзац за абзацом:
-// якщо сума повторюється в тому самому абзаці, досить одного еквівалента. Для файлів, датованих від 30.12.2026.
+// якщо сума повторюється в тому самому абзаці, досить одного еквівалента. Для матеріалів, що виходять від 30.12.2026:
+// дивимося на день виходу (publishAt за Києвом), а не лише на дату в назві файлу — інакше текст, підготовлений
+// раніше, проходив без доларів (новина про лабораторії RoboLab, 29.12.2026).
 export const USD_EQUIVALENT_SINCE = "2026-12-30";
 const UAH_AMOUNT = /(?:UAH|₴)\s?\d[\d.,]*|\d[\d.,]*(?:[\s-](?:thousand|million|billion|trillion))?[\s-](?:hryvnias?|hryvnyas?|UAH)\b/i;
+// Сума в гривнях у заголовку будь-якою іноземною мовою (EN, DE, PL, FR, JA).
+const UAH_WORD = /hryv(?:nia|nya|en)|hrywn|hrywien|griwn|フリ[ブヴ]ニャ|グリ[ブヴ]ナ|\bUAH\b|₴/i;
+export function hryvniaInTitle(title) {
+  const t = String(title || "");
+  return /\d/.test(t) && UAH_WORD.test(t) ? t : "";
+}
+export function releaseDay(a, file = "") {
+  const fromFile = (String(file).split("/").pop().match(/^\d{4}-\d{2}-\d{2}/) || [""])[0];
+  const at = a?.publishAt ? new Date(a.publishAt) : null;
+  const fromPlan = at && !isNaN(at) ? new Intl.DateTimeFormat("en-CA", { timeZone: "Europe/Kyiv", year: "numeric", month: "2-digit", day: "2-digit" }).format(at) : "";
+  return fromPlan > fromFile ? fromPlan : fromFile;
+}
 export function hryvniaWithoutUsd(text) {
   const main = String(text || "").split(/\n---\n/)[0].replace(/\]\([^)]*\)/g, "]");
   for (const p of main.split(/\n\s*\n/)) {
@@ -332,12 +346,14 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
   }
 
   // Гривні в англійській версії — з доларами.
-  if (String(file || "").split("/").pop().slice(0, 10) >= USD_EQUIVALENT_SINCE) {
+  if (releaseDay(a, file) >= USD_EQUIVALENT_SINCE) {
     const uah = hryvniaWithoutUsd(a.bodyMdEn);
     if (uah) add("usd-equivalent", "error", uah, "bodyMdEn");
     // У заголовку — одразу долари, без гривень.
-    const inTitle = String(a.titleEn || "").match(UAH_AMOUNT);
-    if (inTitle) add("usd-equivalent", "error", inTitle[0], "titleEn: у заголовку сума одразу в доларах, без гривень");
+    for (const key of ["titleEn", "titleDe", "titlePl", "titleFr", "titleJa"]) {
+      const inTitle = hryvniaInTitle(a[key]);
+      if (inTitle) add("usd-equivalent", "error", inTitle, `${key}: у заголовку сума одразу в доларах, без гривень`);
+    }
   }
 
   // Правила, яких система навчилася сама.
