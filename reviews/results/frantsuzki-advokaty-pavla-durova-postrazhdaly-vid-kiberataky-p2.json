@@ -1,0 +1,95 @@
+{
+  "slug": "frantsuzki-advokaty-pavla-durova-postrazhdaly-vid-kiberataky",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "новини перевіряє окремий агент Claude",
+  "reviewedAt": "2026-12-29T22:27:19.566Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено правильно. Перед випуском треба уточнити два нові речення, які ширші за джерела: про відсутність доказів передачі даних (OCCRP каже це лише про компанію GNM) і про запити правоохоронців (у TechCrunch «майже повна» відсутність відповідей). Цитату з The Record і речення про Legal 500 рецензент сам не відкрив: їх звірив автор тексту. Фото не перевірено візуально; погодження редактора від 30.12.2026 враховано. Заповнювачі автора й ліцензії підставляє скрипт публікації, це перевірено в коді.",
+    "factCheck": [
+      {
+        "claim": "Доказів, що дані Telegram передавали російській владі, журналісти не наводять.",
+        "status": "doubtful",
+        "evidence": "Ширше за джерело: в OCCRP речення про відсутність доказів стосується лише компанії GNM, яка обслуговує мережу Telegram.",
+        "sourceUrl": "https://www.occrp.org/en/investigation/telegram-the-fsb-and-the-man-in-the-middle",
+        "fix": "Доказів, що компанія, яка обслуговує мережу, співпрацювала з російською владою чи передавала їй дані, немає, зазначають журналісти."
+      },
+      {
+        "claim": "Telegram… не відповідав на запити правоохоронців",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: у TechCrunch прокуратура говорить про «almost total failure to respond to judicial requests».",
+        "sourceUrl": "https://techcrunch.com/2024/08/29/france-formally-charges-telegram-founder-pavel-durov-over-organized-crime-on-app",
+        "fix": "Telegram сприяв злочинам користувачів і майже не відповідав на запити правоохоронців"
+      },
+      {
+        "claim": "Йому висунули обвинувачення",
+        "status": "confirmed",
+        "evidence": "TechCrunch, 29.08.2024: Дурова взято під формальне розслідування, у заголовку «formally charges». Видання уточнює, що суд після цього не гарантований.",
+        "sourceUrl": "https://techcrunch.com/2024/08/29/france-formally-charges-telegram-founder-pavel-durov-over-organized-crime-on-app",
+        "fix": ""
+      },
+      {
+        "claim": "Мережеву інфраструктуру обслуговує підприємець, а серед клієнтів іншої пов'язаної з ним компанії була ФСБ",
+        "status": "confirmed",
+        "evidence": "OCCRP: GNM належить Веденєєву й обслуговує мережеве обладнання Telegram; ФСБ — клієнт компанії «Електронтелеком», частку в якій він передав родичам.",
+        "sourceUrl": "https://www.occrp.org/en/investigation/telegram-the-fsb-and-the-man-in-the-middle",
+        "fix": ""
+      },
+      {
+        "claim": "Telegram ці зв'язки заперечує",
+        "status": "confirmed",
+        "evidence": "OCCRP: Telegram заперечує, що Веденєєв і GNM пов'язані з ФСБ.",
+        "sourceUrl": "https://www.occrp.org/en/news/review-confirms-telegram-tracking-vulnerability",
+        "fix": ""
+      },
+      {
+        "claim": "Anubis відоме з кінця 2024 року",
+        "status": "confirmed",
+        "evidence": "Збігається із SecurityLab; KELA вказує на грудень 2024 року.",
+        "sourceUrl": "https://www.securitylab.ru/news/586038.php",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата фірми в The Record",
+        "status": "unverifiable",
+        "evidence": "Рецензент сторінки не відкрив. Переклад відповідає англійському тексту, який навів автор.",
+        "sourceUrl": "https://therecord.media/france-cyberattack-ransomware-anubis",
+        "fix": "Лапки лишати, якщо в The Record це пряма мова фірми, а не переказ журналіста."
+      },
+      {
+        "claim": "Legal 500 називає Дурова й Саркозі ключовими клієнтами",
+        "status": "unverifiable",
+        "evidence": "Рецензент сторінки не відкрив; автор повідомив, що там обидва названі key clients.",
+        "sourceUrl": "https://www.legal500.fr/rankings/ranking/c-france/dispute-resolution-white-collar-crime/10140-darrois-villey-maillot-brochier",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Telegram ці зв'язки заперечує.",
+        "problem": "Після речення про докази незрозуміло, які саме зв'язки.",
+        "fix": "Telegram заперечує, що підприємець пов'язаний із ФСБ."
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Після «висунули обвинувачення» додати «суду ще не було», якщо це підтвердить свіже джерело",
+        "why": "Читач може сплутати французьке формальне розслідування з передачею справи до суду."
+      },
+      {
+        "suggestion": "Додати в selfCheck докази для нових речень (TechCrunch, OCCRP)",
+        "why": "Самоперевірка описує лише першу версію."
+      }
+    ],
+    "headlineOptions": [
+      "Французькі адвокати Павла Дурова постраждали від кібератаки",
+      "Адвокатська фірма Павла Дурова в Парижі підтвердила кібератаку"
+    ],
+    "illustration": []
+  }
+}
