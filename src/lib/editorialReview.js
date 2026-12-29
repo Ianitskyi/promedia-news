@@ -13,6 +13,7 @@
 //   3. GET /api/editorial-review?id=… — стан і результат (JSON).
 // Рішення Андрія Яніцького, 22.12.2026:
 //   - ChatGPT перевіряє лише СТАТТІ (kind: article); новини перевіряє окремий агент Claude;
+//     виняток з 29.12.2026 — новини про Claude й Anthropic (isClaudeConflictNews);
 //   - POST приймаємо лише з нашого GitHub Actions (.github/workflows/editorial-review.yml), підпис
 //     звіряє src/lib/githubOidc.js. Без цього будь-хто міг запускати платні перевірки.
 // Повторний запит того самого файлу повертає збережений результат, а на добу — не більше
@@ -192,6 +193,15 @@ export function isArticleRequest(text) {
   return /^---\r?\n(?:(?!---)[^\n]*\n)*?kind:\s*article\s*\r?\n/.test(text);
 }
 
+// Виняток (рішення Андрія Яніцького, 29.12.2026): новину про Claude чи Anthropic теж перевіряє ChatGPT,
+// бо Claude тут має конфлікт інтересів. Потрібні і позначка «conflict: claude» в шапці, і згадка в заголовку.
+export function isClaudeConflictNews(text) {
+  const m = String(text).match(/^---\r?\n([\s\S]*?)\r?\n---\r?\n([\s\S]*)$/);
+  if (!m || !/^kind:\s*news\s*$/m.test(m[1]) || !/^conflict:\s*claude\s*$/m.test(m[1])) return false;
+  const title = (m[2].match(/^#\s+(.+)$/m) || [])[1] || "";
+  return /\b(?:Claude|Anthropic)\b/.test(title);
+}
+
 export function reviewModels(env, text) {
   return reviewPlan(env, text).models;
 }
@@ -289,7 +299,7 @@ async function startReview(request, env) {
   } catch (e) {
     return json({ error: "repo_fetch_failed", detail: e.message }, 400);
   }
-  if (!isArticleRequest(text)) return json({ error: "news_reviewed_by_claude" }, 422);
+  if (!isArticleRequest(text) && !isClaudeConflictNews(text)) return json({ error: "news_reviewed_by_claude" }, 422);
   text = (await fillMissingSources(text)).text;
 
   const now = new Date().toISOString();

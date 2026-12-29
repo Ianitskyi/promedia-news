@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { spawnSync } from "node:child_process";
 import { isTrustedReviewRequest, REVIEW_AUDIENCE } from "../src/lib/githubOidc.js";
-import { handleEditorialReview, isArticleRequest } from "../src/lib/editorialReview.js";
+import { handleEditorialReview, isArticleRequest, isClaudeConflictNews } from "../src/lib/editorialReview.js";
 
 const b64 = (x) => Buffer.from(typeof x === "string" ? x : JSON.stringify(x)).toString("base64url");
 const alg = { name: "RSASSA-PKCS1-v1_5", modulusLength: 2048, publicExponent: new Uint8Array([1, 0, 1]), hash: "SHA-256" };
@@ -47,4 +47,12 @@ test("ChatGPT reviews articles only", () => {
   const r = spawnSync("node", ["scripts/editorial-review.mjs", "x.md", "--slug", "a", "--kind", "news"], { encoding: "utf8" });
   assert.equal(r.status, 2);
   assert.match(r.stderr, /NEWS_BY_CLAUDE/);
+});
+
+test("новина про Claude чи Anthropic іде в ChatGPT лише з позначкою і згадкою в заголовку", () => {
+  const req = (head, title) => `---\n${head}\npass: 2\nslug: a\n---\n# ${title}\n\nтекст`;
+  assert.equal(isClaudeConflictNews(req("kind: news\nconflict: claude", "Користувачі Claude скасовують підписки")), true);
+  assert.equal(isClaudeConflictNews(req("kind: news\nconflict: claude", "Інша новина")), false);
+  assert.equal(isClaudeConflictNews(req("kind: news", "Користувачі Claude")), false);
+  assert.equal(isClaudeConflictNews("---\nkind: news\n---\n# Claude\nconflict: claude\n"), false);
 });

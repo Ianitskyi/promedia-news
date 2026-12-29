@@ -35,6 +35,11 @@
 в OpenAI й завершується з кодом 2; результат новини записуємо `node scripts/record-review.mjs … --reason "Новини перевіряє Claude"`.
 Це правило має перевагу над старішими згадками про перевірку новин у ChatGPT.
 
+**Виняток: новини про Claude чи Anthropic (рішення Андрія Яніцького, 29.12.2026).** Їх незалежно перевіряє й ChatGPT, бо Claude
+має конфлікт інтересів: «Хай ChatGPT також перевірить, оскільки це Клод, стаття про Клод». Щонайменше один прохід —
+`node scripts/editorial-review.mjs draft.md --slug <slug> --kind news --about-claude --pass N --sources …`. Сервіс приймає лише
+новини з Claude або Anthropic у заголовку (`isClaudeConflictNews`). Конфлікт інтересів розкриваємо в примітці під новиною.
+
 Запустити перевірку в ChatGPT може лише GitHub Actions нашого репозиторію (`.github/workflows/editorial-review.yml`): Worker звіряє підпис GitHub. Сторонні запити отримують відмову.
 
 ## Якщо ChatGPT не може перевіряти (рішення Андрія Яніцького, 07.12.2026)

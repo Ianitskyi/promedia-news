@@ -598,6 +598,11 @@ promedia.report — `public/js/promedia-featured-news.js` (поля API `coverMo
 в OpenAI й завершується з кодом 2; результат новини записуємо `node scripts/record-review.mjs … --reason "Новини перевіряє Claude"`.
 Це правило має перевагу над старішими згадками про перевірку новин у ChatGPT.
 
+**Виняток: новини про Claude чи Anthropic (рішення Андрія Яніцького, 29.12.2026).** Їх незалежно перевіряє й ChatGPT, бо Claude
+має конфлікт інтересів: «Хай ChatGPT також перевірить, оскільки це Клод, стаття про Клод». Щонайменше один прохід —
+`node scripts/editorial-review.mjs draft.md --slug <slug> --kind news --about-claude --pass N --sources …`. Сервіс приймає лише
+новини з Claude або Anthropic у заголовку (`isClaudeConflictNews`). Конфлікт інтересів розкриваємо в примітці під новиною.
+
 Без записаних перевірок `scripts/publish-article-from-json.mjs` нову новину **не опублікує**
 (матеріали до 01.12.2026 — у `reviews/legacy-exempt.json`).
 

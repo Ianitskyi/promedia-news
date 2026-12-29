@@ -45,7 +45,9 @@ if (!draft || !/^[a-z0-9][a-z0-9-]*$/.test(slug) || !["news", "article"].include
   process.exit(1);
 }
 
-if (kind !== "article" && !args.includes("--dry")) {
+// Виняток (рішення Андрія Яніцького, 29.12.2026): новини про Claude чи Anthropic — --about-claude.
+const aboutClaude = args.includes("--about-claude");
+if (kind !== "article" && !aboutClaude && !args.includes("--dry")) {
   console.error("NEWS_BY_CLAUDE: новини перевіряє окремий агент Claude, а не ChatGPT (рішення Андрія Яніцького, 22.12.2026).\n" +
     "Дайте агентові текст, тексти джерел і docs/EDITORIAL_REVIEW_RULES.md, а результат запишіть: node scripts/record-review.mjs result.json " +
     `--slug ${slug} --kind news --pass ${pass} --reason "Новини перевіряє Claude"`);
@@ -68,7 +70,8 @@ const base = `${slug}-p${pass}`;
 const reqPath = `reviews/requests/${base}.md`;
 mkdirSync("reviews/requests", { recursive: true });
 mkdirSync("reviews/results", { recursive: true });
-const header = ["---", `kind: ${kind}`, `pass: ${pass}`, `slug: ${slug}`, "sources:",
+const header = ["---", `kind: ${kind}`, `pass: ${pass}`, `slug: ${slug}`,
+  ...(kind === "news" && aboutClaude ? ["conflict: claude"] : []), "sources:",
   ...sources.map(s => `  - ${s}`), "---", ""].join("\n");
 const requestText = header + readFileSync(draft, "utf8") +
   await sourceTextsSection({ sources, files: sourceTextFiles, fetchPages: !noFetch });
