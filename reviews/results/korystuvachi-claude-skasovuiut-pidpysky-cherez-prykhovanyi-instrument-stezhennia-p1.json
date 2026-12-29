@@ -1,0 +1,155 @@
+{
+  "slug": "korystuvachi-claude-skasovuiut-pidpysky-cherez-prykhovanyi-instrument-stezhennia",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T19:51:21.438Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Прямих фактичних помилок не знайдено, заголовок відповідає Axios. Але потрібні обов'язкові правки: посилання йде ланцюжком через The Next Web, хоча звіт розробників відкривається; бракує пояснення, що таке Anthropic; кілька місць м'якші до Anthropic, ніж джерела (лід лише з позицією компанії, не згадано серійні номери й визнання про можливий доступ до незібраних даних, код у мобільних застосунках ще не прибрано). Звірено всі речення тексту, заголовок, лід і одну пряму цитату. Axios прочитано через WebFetch: це витяги й цитати, які дав інструмент, а не повний текст сторінки. Дописи Джорджа Курца й Едді Османі в X не відкрито.",
+    "factCheck": [
+      {
+        "claim": "Користувачі Claude скасовують підписки (заголовок, перший абзац)",
+        "status": "confirmed",
+        "evidence": "Axios: «Security leaders, developers and power users are voicing outrage and canceling Claude subscriptions». Кількості немає, і текст це чесно каже. Слова «масово» в тексті немає, і додавати його не можна.",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": ""
+      },
+      {
+        "claim": "Серед обурених — розробники, керівники з кібербезпеки й активні користувачі.",
+        "status": "doubtful",
+        "evidence": "М'якше за джерело: в Axios ці самі групи не лише обурюються, а й скасовують підписки.",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": "Обурюються й скасовують підписки керівники з кібербезпеки, розробники та активні користувачі."
+      },
+      {
+        "claim": "Можливості Umber Finch: ідентифікатор, блокування екрана, шифрування диска, п'ять секунд підрахунку натискань і рухів миші",
+        "status": "confirmed",
+        "evidence": "Axios подає все як можливості («could»), текст теж («міг»). Пропущено: перевірку антивіруса на Windows, підрахунок кліків і прокручування та те, що перевірки можна було запускати без оновлення застосунку («without requiring a software update»). Останнє суттєве для читача.",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": "Додати: «За даними Axios, Anthropic могла запускати такі перевірки без оновлення застосунку»."
+      },
+      {
+        "claim": "Які саме клавіші натискають, код не фіксував",
+        "status": "confirmed",
+        "evidence": "Є в The Next Web і в самому звіті LiteLoaderCC: «It does not read characters or mouse coordinates». Факт правильний, але посилання не на першоджерело (див. правила).",
+        "sourceUrl": "https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md",
+        "fix": "Послатися на звіт LiteLoaderCC."
+      },
+      {
+        "claim": "Способу відмовитися від перевірки Axios не знайшло",
+        "status": "confirmed",
+        "evidence": "«Axios couldn't find a way for users to opt out».",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата Джорджа Курца, керівника CrowdStrike, у X",
+        "status": "confirmed",
+        "evidence": "«Trust. Earned in drips. Lost in buckets». Переклад точний; продовження «That's one big bucket» опущено без зміни змісту. Сам допис у X не відкрито, звірено за Axios і The Next Web.",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": ""
+      },
+      {
+        "claim": "Тест із 15 до 27 грудня, менш ніж 10% особистих акаунтів; не Team і Enterprise",
+        "status": "confirmed",
+        "evidence": "Збігається зі сторінкою Anthropic (Free, Pro, Max, Ultra). Абсолютної кількості компанія не називає, на це звертає увагу The Next Web.",
+        "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "fix": "Додати: «Скільки це акаунтів, компанія не каже»."
+      },
+      {
+        "claim": "Водночас вона визнає, що збирала, зокрема, ідентифікатори пристроїв, дані про VPN, часовий пояс і країну, а код був ширшим, ніж потребував тест.",
+        "status": "doubtful",
+        "evidence": "Правильно, але пом'якшено: на сторінці є ще серійні номери обладнання, стан антивіруса, ознаки віддаленого доступу й керування роботодавцем. Головне пропущено: код «could have allowed for access to data that we did not collect». Для рівноваги: більшість ідентифікаторів хешували на комп'ютері до надсилання.",
+        "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "fix": "Водночас вона визнає, що збирала, зокрема, ідентифікатори й серійні номери пристроїв (за її словами, перетворені на хеш-код), дані про VPN, часовий пояс і країну. Код, за її ж словами, був ширшим, ніж потребував тест, і міг відкрити доступ до даних, яких компанія не збирала."
+      },
+      {
+        "claim": "Про підрахунок натискань у її поясненні не згадано.",
+        "status": "confirmed",
+        "evidence": "У переліку зібраного на сторінці Anthropic такого пункту немає; те саме пише The Next Web.",
+        "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "fix": ""
+      },
+      {
+        "claim": "Тест вимкнено для всіх.",
+        "status": "doubtful",
+        "evidence": "Подано як встановлений факт, хоча джерело — лише заява Anthropic.",
+        "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "fix": "Тест, за словами компанії, вимкнено для всіх."
+      },
+      {
+        "claim": "Схожий тест був і в застосунках для iOS та Android, його теж вимкнули.",
+        "status": "doubtful",
+        "evidence": "Неповно на користь компанії: код із мобільних застосунків ще не прибрано («Upcoming iOS and Android app updates will remove the related code»). Немає й атрибуції.",
+        "sourceUrl": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+        "fix": "Код схожого тесту був і в застосунках для iOS та Android. Anthropic каже, що його теж вимкнено, а прибрати код обіцяє в наступних оновленнях."
+      },
+      {
+        "claim": "Чиї саме комп'ютери перевіряли і які дані компанія справді отримала, невідомо, зазначає Axios.",
+        "status": "confirmed",
+        "evidence": "Axios: «could not determine whose computers Anthropic checked», «what information the company received or how much of that information it retained». Пропущено третє невідоме: скільки даних компанія зберегла.",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": "Додати: «і скільки з них зберегла»."
+      },
+      {
+        "claim": "цього року Anthropic уже вдруге прибирає приховане стеження після критики",
+        "status": "confirmed",
+        "evidence": "Axios: «This is the second time this year that Anthropic has pulled undisclosed tracking software from its products following public backlash».",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": ""
+      },
+      {
+        "claim": "У липні йшлося про тест, спрямований на тих, хто користувався Claude з Китаю.",
+        "status": "doubtful",
+        "evidence": "Неповно: Axios додає «or via proxies associated with Chinese AI labs». The Next Web уточнює, що код був у Claude Code.",
+        "sourceUrl": "https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool",
+        "fix": "У липні йшлося про тест, який мав виявляти тих, хто користувався Claude з Китаю або через проксі, пов'язані з китайськими лабораторіями ШІ."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "у його застосунку для комп'ютерів знайшли інструмент стеження",
+        "problem": "Незрозуміло, хто знайшов. The Next Web пише, що перевірку першими помітили сторонні розробники.",
+        "fix": "сторонні розробники знайшли в його застосунку для комп'ютерів інструмент стеження"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела; ланцюжки «А з посиланням на Б» заборонені",
+        "fragment": "пише видання The Next Web з посиланням на розробників, які його дослідили",
+        "fix": "Першоджерело відкривається: https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md. Написати: «Які саме клавіші натискають, код не фіксував, ідеться у [звіті](https://github.com/LiteLoaderCC/claude-risk-control-report/blob/main/README.en.md) розробників проєкту LiteLoaderCC, які його дослідили». Відповідно оновити рядок «За матеріалами»."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "про який компанія Anthropic не попереджала",
+        "fix": "Пояснити при першій згадці: «американська компанія Anthropic, яка розробляє Claude». Одним реченням сказати, чому це важливо для читача, лише за перевіреним джерелом: наприклад, перевірка могла торкнутися особистого акаунта й на робочому комп'ютері (є на сторінці Anthropic), тож це стосується і редакцій."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Переписати лід: «Перевірка могла рахувати натискання клавіш і рухи миші. Anthropic каже, що ловила шахраїв і чатів не читала».",
+        "why": "Нинішній лід одразу після заголовка подає лише захист компанії й запевнення, що все вимкнено. У новині про Anthropic, яку написав Claude, це виглядає як поступка компанії."
+      },
+      {
+        "suggestion": "Додати, що Едді Османі, який працює над Claude Code в Anthropic, публічно вибачився, а на офіційній сторінці вибачення немає (за The Next Web).",
+        "why": "Це суттєва реакція компанії; обидві частини разом не дають перекосу в жоден бік. Допис у X рецензент не зміг відкрити, тож редакції слід звірити його перед цитуванням."
+      }
+    ],
+    "headlineOptions": [
+      "Користувачі Claude скасовують підписки через прихований інструмент стеження, — Axios",
+      "У застосунку Claude знайшли прихований інструмент стеження. Користувачі скасовують підписки"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Логотип Claude. Файл /img/news/claude-logo-cover.jpg у репозиторії відкрито: видно помаранчевий знак і напис Claude на білому тлі, підпису відповідає. Кадрування в попередньому перегляді не перевірено; погодження відоме лише зі службової примітки.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.anthropic.com/press-kit"
+      }
+    ]
+  }
+}
