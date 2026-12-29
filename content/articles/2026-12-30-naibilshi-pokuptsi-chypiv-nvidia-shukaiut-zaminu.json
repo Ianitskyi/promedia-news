@@ -1,0 +1,76 @@
+{
+  "slug": "naibilshi-pokuptsi-chypiv-nvidia-shukaiut-zaminu",
+  "title": "Клієнти Nvidia придивляються до чипів конкурентів. Reuters",
+  "excerpt": "Google наростила випуск власних чипів для ШІ, а в Microsoft кажуть, що не хочуть залежати від одного постачальника.",
+  "bodyMd": "Великі клієнти Nvidia, головного виробника чипів для штучного інтелекту, готові розглядати продукцію конкурентів. Про це 29 грудня [написало агентство Reuters](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/), яке опитало дванадцять топменеджерів галузі та політичних стратегів.\n\nGoogle вже збільшила виробництво власних чипів, тож такі настрої їй на руку. Наступного року заводи-підрядники мають виготовити для неї приблизно стільки ж чипів, скільки для Nvidia, кажуть двоє співрозмовників агентства, обізнаних із планами Google. Ще один розповів, що Meta погодилася орендувати більшість потужностей, які 2027 року матиме Crux AI — спільне підприємство за підтримки Google і Blackstone. Працюють вони на чипах Google. У Google це не коментують, Meta на запит не відповіла.\n\nСвої чипи розробляє і Microsoft. ==«Ми не хочемо залежати від якогось одного постачальника»==, — сказав Reuters 17 листопада **Джадсон Альтгофф**, який керує комерційним бізнесом Microsoft. Nvidia він водночас назвав добрим партнером.\n\nСама Nvidia розраховує й далі зростати. У листопаді вона [підвищила прогноз](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript): у фінансовому році, який почнеться в лютому 2027-го, виторг має збільшитися приблизно на 75%. За словами компанії, попит на її чипи перевищує пропозицію.\n\nКонкуренція посилюється на тлі кризи в керівництві Nvidia. 12 листопада компанія оголосила про відставку гендиректора **Дженсена Хуанга**. Рада директорів, ідеться у [звіті Nvidia для американського регулятора ринку цінних паперів](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm), закинула йому нещирість щодо стосунків, зокрема з колишньою топменеджеркою Megaspeed. Цю сингапурську компанію звіт згадує серед теперішніх або колишніх клієнтів Nvidia. 23 листопада Nvidia [повідомила про його повернення](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director): рада заявила, що задоволена щирістю пана Дженсена і його здатністю керувати компанією.\n\nНезалежне розслідування, яке замовила рада, триває: юристи вивчають ці стосунки, а також стосунки пана Дженсена з працівниками Nvidia. Американські відомства, серед них Міністерство юстиції, перевіряють, зокрема, чи дотримувалася компанія експортних обмежень.\n\n---\n\n*Гендиректор Nvidia Дженсен Хуанг. Фото: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang).*\n\n*За матеріалами [Reuters](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/), [Nvidia](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director), [звіту Nvidia для регулятора](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) і [стенограми розмови Nvidia з інвесторами](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Google",
+    "Meta",
+    "Reuters",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "url": "/img/news/nvidia-jensen-huang.jpg",
+    "sourceUrl": "https://nvidianews.nvidia.com/bios/jensen-huang",
+    "licence": "офіційний портрет із сайту Nvidia, файл надіслав редактор; скадровано до 16:9, інших змін немає",
+    "alt": "Дженсен Хуанг у чорній шкіряній куртці й окулярах на сірому тлі",
+    "caption": {
+      "uk": "Гендиректор Nvidia Дженсен Хуанг. Фото: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang).",
+      "en": "Nvidia CEO Jensen Huang. Photo: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang).",
+      "crh": "Nvidia baş direktorı Jensen Huang. Foto: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang)."
+    },
+    "altEn": "Jensen Huang in a black leather jacket and glasses against a grey background",
+    "altCrh": "Jensen Huang qara teri kurtkada ve közlükte, kül renkli fonda",
+    "approved": {
+      "by": "Андрій Яніцький",
+      "at": "2026-12-30T00:06:00+02:00",
+      "quote": "Окей"
+    }
+  },
+  "cardStyle": "image",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Клієнти, Google, Meta, Microsoft — https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/; прогноз «приблизно на 75%» — https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript; «Незалежне розслідування» — https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm; повернення — https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Дані про Google і Meta подано як слова анонімів: «кажуть двоє співрозмовників агентства, обізнаних», «Ще один розповів»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Звіт регулятору https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm і заява компанії https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director. reuters.com закритий для бота, зміст прочитано в передруках BNN Bloomberg і Virginia Business"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«головного виробника чипів для штучного інтелекту», «керує комерційним бізнесом Microsoft»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Judson Althoff за текстом Reuters: «який керує комерційним бізнесом Microsoft»; Jensen Huang за сайтом компанії https://nvidianews.nvidia.com/bios/jensen-huang: «про відставку гендиректора»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура й переказ; дослівна цитата одна: «Ми не хочемо залежати від якогось одного постачальника»"
+    }
+  ],
+  "titleEn": "Nvidia customers are eyeing rival chips, Reuters reports",
+  "excerptEn": "Google has increased production of its own AI chips, while Microsoft says it does not want to depend on a single provider.",
+  "bodyMdEn": "Major customers of Nvidia, the leading maker of chips for artificial intelligence, are ready to consider competitors' products. The Reuters news agency [reported this](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/) on 29 December after interviewing a dozen industry executives and political strategists.\n\nGoogle has already increased production of its own chips, so this mood works in its favour. Next year, contract manufacturers are due to make roughly as many chips for Google as for Nvidia, say two of the agency's sources familiar with Google's plans. Another said that Meta had agreed to lease most of the capacity that Crux AI, a joint venture backed by Google and Blackstone, will have in 2027. That capacity runs on Google chips. Google declined to comment, and Meta did not respond to a request.\n\nMicrosoft is developing its own chips too. ==“We don't want to be beholden to any one provider,”== **Judson Althoff**, who runs Microsoft's commercial business, told Reuters on 17 November. He also called Nvidia a good partner.\n\nNvidia itself expects to keep growing. In November it [raised its forecast](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript): in the financial year that starts in February 2027, revenue should increase by about 75%. The company says demand for its chips exceeds supply.\n\nCompetition is growing amid a leadership crisis at Nvidia. On 12 November the company announced the resignation of its CEO, **Jensen Huang**. According to [Nvidia's report to the US securities regulator](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm), the board of directors faulted him for a lack of candour about relationships, including one with a former executive of Megaspeed. The report mentions this Singaporean company among Nvidia's current or former customers. On 23 November Nvidia [announced his return](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director): the board said it was satisfied with Mr Huang's candour and his ability to lead the company.\n\nThe independent investigation commissioned by the board is continuing: lawyers are examining these relationships, as well as Mr Huang's relationships with Nvidia employees. US authorities, including the Department of Justice, are looking into, among other things, whether the company complied with export restrictions.\n\n---\n\n*Nvidia CEO Jensen Huang. Photo: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang).*\n\n*Based on material from [Reuters](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/), [Nvidia](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director), [Nvidia's report to the regulator](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) and the [transcript of Nvidia's call with investors](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Nvidia müşterileri raqiplerniñ çiplerine baqalar, — Reuters",
+  "excerptCrh": "Google öz SZ-çipleriniñ istisalını arttırdı, Microsoft ise tek bir teminatçığa bağlı olmağa istemegenini ayta.",
+  "bodyMdCrh": "Suniy zekâ içün çiplerniñ baş istisalcısı Nvidia-nıñ büyük müşterileri raqiplerniñ mallarını köz ögüne almağa azır. Bu aqta 29 dekabrde saanıñ on eki yolbaşçısı ve siyasiy strateglernen laf etken [Reuters agentligi yazdı](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/).\n\nGoogle öz çipleriniñ istisalını endi arttırdı, bu sebepten böyle avalar oña faydalı. Kelecek yılı podratçı zavodlar onıñ içün Nvidia içün yapacaq qadar çip azırlamaq kerek, dep aytalar agentlikniñ Google planlarından haberdar eki subetdeşi. Daa biri, Meta Crux AI-nıñ 2027 senesi olacaq quvetleriniñ çoqusını kirağa almağa razı oldı, dep ayttı. Crux AI — Google ve Blackstone qoltutqan ortaq şirket. Bu quvetler Google çiplerinde çalışa. Google bunı şerh etmey, Meta ise soravğa cevap bermedi.\n\nMicrosoft da öz çiplerini işlep çıqara. ==«Biz tek bir teminatçığa bağlı olmağa istemeymiz»==, — dedi Reuters-ge 17 noyabrde Microsoft-nıñ ticaret bölügini idare etken **Judson Althoff**. Aynı vaqıtta o, Nvidia-nı yahşı ortaq dep adlandırdı.\n\nNvidia özü de ösmege devam etecegini bekley. Noyabrde o, [tahminini köterdi](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript): 2027 senesi fevralde başlaycaq maliye yılında kelir taqriben 75% artmaq kerek. Şirketniñ aytqanına köre, çiplerine talap tekliften ziyade.\n\nRaqiplik Nvidia yolbaşçılığındaki kriziniñ fonunda küçlene. 12 noyabrde şirket baş direktor **Jensen Huang**nıñ istifasını ilân etti. [Nvidia-nıñ AQŞ qıymetli kâğıtlar bazarı regulâtorına bergen esabatında](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) aytılğanına köre, direktorlar şurası onı munasebetler, cümleden Megaspeed-niñ sabıq yolbaşçısınen munasebetler aqqında açıq olmağanında qabaatladı. Esabat bu singapur şirketini Nvidia-nıñ şimdiki ya da sabıq müşterileri arasında aña. 23 noyabrde Nvidia onıñ [qaytqanını bildirdi](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director): şura Jensen beyniñ açıqlığından ve şirketni idare etmek qabiliyetinden memnün olğanını ilân etti.\n\nŞura sımarlağan mustaqil tahqiqat devam ete: uquqşınaslar bu munasebetlerni, em de Jensen beyniñ Nvidia hadimlerinen munasebetlerini ögreneler. AQŞ idareleri, olarnıñ arasında Adliye nazirligi, cümleden, şirket ihracat sıñırlavlarına riayet etkenini teşkereler.\n\n---\n\n*Nvidia baş direktorı Jensen Huang. Foto: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang).*\n\n*[Reuters](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/), [Nvidia](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director), [Nvidia-nıñ regulâtorğa esabatı](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) ve [Nvidia-nıñ investorlarnen subetiniñ stenogramması](https://www.nasdaq.com/articles/nvidia-nvda-q3-2027-earnings-call-transcript) materiallarına köre.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-30T00:16:00+02:00",
+    "quote": "Так",
+    "session": "claude.ai, проєкт ProMedia News; відповідь на запитання «Погоджуєте цей заголовок і оновлений текст для публікації?»; перша версія тексту й обкладинка — «Окей», 00:06"
+  },
+  "decision": "Andrii Ianitskyi",
+  "publishAt": "2026-12-30T11:00:00+02:00"
+}
