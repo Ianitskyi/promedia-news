@@ -1,0 +1,141 @@
+{
+  "slug": "naibilshi-pokuptsi-chypiv-nvidia-shukaiut-zaminu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T22:09:27.676Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено 18 речень основного тексту, заголовок, лід, підпис і одну пряму цитату. Дати, цифри, посада й переклад цитати підтверджуються. Обов'язкові правки: 1) заголовок сильніший за Reuters; 2) «насамперед Google» сильніше за джерело; 3) нещирість згадано без висновку ради при поверненні Хуанга; 4) не пояснено, що таке Megaspeed і що саме розслідують. Обмеження: reuters.com не відкривали, звірка за передруками; WebFetch дав перекази й короткі цитати, а не повні тексти, тому дослівних збігів усього тексту не перевірено. Обкладинку переглянуто; про погодження редактора 30.12.2026 відомо зі слів замовника перевірки.",
+    "factCheck": [
+      {
+        "claim": "Найбільші покупці чипів Nvidia шукають їм заміну",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. У Reuters: Nvidia «faces growing competition from some of its biggest customers», а клієнти виявляють «willingness to consider rivals». Про відмову від Nvidia чи пошук заміни там не йдеться; Microsoft каже про диверсифікацію, а Nvidia називає добрим партнером.",
+        "sourceUrl": "https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/",
+        "fix": "Клієнти Nvidia дедалі частіше придивляються до чипів конкурентів. Reuters"
+      },
+      {
+        "claim": "Виграти від цього може насамперед Google",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: «Google is positioned to gain after ramping up production of competing chips». Слова «насамперед» у відповідях за передруком немає.",
+        "sourceUrl": "https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/",
+        "fix": "Виграти від цього може Google, яка наростила випуск власних чипів."
+      },
+      {
+        "claim": "Наступного року компанія розраховує замовити на заводах приблизно стільки ж власних чипів, скільки Nvidia, кажуть двоє співрозмовників",
+        "status": "confirmed",
+        "evidence": "Двоє людей, обізнаних із планами: Google очікує, що обсяги виробництва на контрактних заводах (TSMC та інші) «roughly match Nvidia's next year». Мова про обсяги виробництва, а не про замовлення.",
+        "sourceUrl": "https://www.bnnbloomberg.ca/business/artificial-intelligence/2026/12/29/nvidias-grip-on-ai-market-loosens-as-huangs-troubles-persist/",
+        "fix": "Бажано точніше: «Наступного року заводи-підрядники мають виготовити для Google приблизно стільки ж чипів, скільки для Nvidia»."
+      },
+      {
+        "claim": "Meta погодилася орендувати більшу частину потужностей на чипах Google, які матиме 2027 року Crux AI; Google не коментує, Meta не відповіла",
+        "status": "confirmed",
+        "evidence": "Окреме джерело: «Meta agreed to lease most of the 2027 capacity for Google's TPU chips held by Crux AI». Google відмовилася коментувати, Meta не відповіла. Crux AI — спільне підприємство за підтримки Google і Blackstone.",
+        "sourceUrl": "https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/",
+        "fix": "Назвати засновників: «Crux AI, спільне підприємство Google і Blackstone»."
+      },
+      {
+        "claim": "«Ми не хочемо залежати від якогось одного постачальника», — Джадсон Альтгофф, керує комерційним бізнесом Microsoft; Nvidia — добрий партнер",
+        "status": "confirmed",
+        "evidence": "«We don't want to be beholden to any one provider»; CEO комерційного бізнесу Microsoft; «good partner». Переклад точний. Розмова відбулася 17 листопада, між відставкою і поверненням Хуанга.",
+        "sourceUrl": "https://virginiabusiness.com/nvidia-faces-rising-chip-rivals-as-jensen-huang-battles-washington-probes/",
+        "fix": "Додати дату: «сказав Reuters ще 17 листопада»."
+      },
+      {
+        "claim": "У листопаді підвищила прогноз: у фінансовому році, який почнеться в лютому 2027-го, виторг зросте приблизно на 75%; попит перевищує пропозицію",
+        "status": "confirmed",
+        "evidence": "Прогноз на 2028 фінансовий рік піднято з 70% до приблизно 75%; Кресс: «Demand continues to exceed supply». Початок року виведено зі звіту: 2027 фінансовий рік завершується останньої неділі січня, тобто 31.01.2027, отже наступний починається 01.02.2027.",
+        "sourceUrl": "https://finance.yahoo.com/markets/stocks/articles/nvidia-q3-earnings-call-highlights-011255071.html",
+        "fix": ""
+      },
+      {
+        "claim": "12 листопада компанія оголосила про відставку",
+        "status": "confirmed",
+        "evidence": "Пресреліз датовано 12 листопада 2026 року; рада прийняла відставку 11 листопада. Слово «оголосила» коректне.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000082/nvidiaannouncesceotransiti.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Рада директорів закинула йому нещирість щодо особистих стосунків, зокрема з колишньою топменеджеркою Megaspeed",
+        "status": "confirmed",
+        "evidence": "Звіт: рада зважила на «lack of candor with respect to the above relationships», серед них — стосунки з колишнім керівником/керівницею Megaspeed і з працівниками Nvidia. Що це жінка й особисті стосунки, видно з Reuters (Alice Huang, «affair»), а не зі звіту.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+        "fix": "Додати, що при поверненні рада заявила про задоволеність його щирістю."
+      },
+      {
+        "claim": "23 листопада Nvidia повідомила про повернення",
+        "status": "confirmed",
+        "evidence": "Пресреліз датовано 23 листопада; за звітом, рада ухвалила рішення 22 листопада. «Повідомила» коректне.",
+        "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+        "fix": ""
+      },
+      {
+        "claim": "Незалежне розслідування, яке замовила рада, триває",
+        "status": "confirmed",
+        "evidence": "Рада почала його 8 листопада; комітет із незалежних директорів залучив зовнішніх юристів; «will proceed to conclusion».",
+        "sourceUrl": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
+        "fix": ""
+      },
+      {
+        "claim": "Компанію перевіряють і американські відомства, зокрема Міністерство юстиції",
+        "status": "confirmed",
+        "evidence": "Звіт називає SEC, міністерства юстиції й торгівлі та органи штатів. Предмет: Megaspeed та інші клієнти, експортний контроль, стосунки й дії Хуанга, внутрішній контроль, рішення ради. Отже, перевіряють не лише саму компанію. Міністерство назване у звіті, а не в Reuters; у тексті біля цього речення посилання немає.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+        "fix": "«Пов'язані з компанією питання, зокрема дотримання експортних обмежень, вивчають і американські відомства, серед них Міністерство юстиції, ідеться у звіті»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "орендувати більшу частину потужностей на чипах Google, які матиме 2027 року спільне підприємство Crux AI",
+        "problem": "Важко прочитати: незрозуміло, чиє підприємство і до чого належить «які».",
+        "fix": "Meta погодилася орендувати більшість обчислювальних потужностей, які 2027 року матиме Crux AI — спільне підприємство Google і Blackstone. Працюватимуть вони на чипах Google."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заголовок не сильніший за зміст",
+        "fragment": "Найбільші покупці чипів Nvidia шукають їм заміну. Reuters",
+        "fix": "Клієнти Nvidia дедалі частіше придивляються до чипів конкурентів. Reuters"
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "колишньою топменеджеркою компанії Megaspeed",
+        "fix": "Пояснити, що Megaspeed — теперішній або колишній клієнт Nvidia (так її згадано у звіті) і що слідство стосується, зокрема, експортного контролю; Reuters пише про можливе переправлення чипів до Китаю."
+      },
+      {
+        "rule": "Звинувачення — обережно й повно",
+        "fragment": "Рада директорів закинула йому нещирість",
+        "fix": "Додати відповідь: «Повертаючи його, рада заявила, що задоволена його щирістю і здатністю керувати компанією» (пресреліз 23 листопада)."
+      },
+      {
+        "rule": "Першоджерело",
+        "fragment": "підвищила прогноз",
+        "fix": "Посилання веде на переказ Yahoo Finance. Бажано замінити на документ Nvidia про результати кварталу, якщо прогноз 75% там є; цього не звірено."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пояснити одним реченням, що йдеться про процесори, на яких навчають і запускають моделі ШІ, а чипи Google мають назву TPU.",
+        "why": "Читач без технічних знань краще зрозуміє, за що змагаються компанії."
+      }
+    ],
+    "headlineOptions": [
+      "Клієнти Nvidia дедалі частіше придивляються до чипів конкурентів. Reuters",
+      "Великі клієнти Nvidia розглядають чипи конкурентів. Reuters",
+      "Google і Microsoft розвивають власні чипи на тлі кризи в Nvidia. Reuters"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку відкрито: людина із сивим волоссям, в окулярах і чорній шкіряній куртці на сірому тлі, 1600x900. Альт-текст відповідає кадру. Особу взято з підпису; на сторінці Nvidia є портрет із підписом «Jensen Huang, Founder, President and CEO». Окремої ліцензії на сторінці не вказано, умови користування не звірено.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://nvidianews.nvidia.com/bios/jensen-huang"
+      }
+    ]
+  }
+}
