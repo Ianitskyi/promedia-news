@@ -1,0 +1,67 @@
+{
+  "slug": "4a-games",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "group",
+  "name": {
+    "uk": "4A Games",
+    "en": "4A Games"
+  },
+  "sort": {
+    "uk": "4A Games",
+    "en": "4A Games"
+  },
+  "aliases": [
+    "4A Games Limited"
+  ],
+  "type": {
+    "uk": "розробник відеоігор",
+    "en": "video game developer"
+  },
+  "summary": {
+    "uk": "Заснована в Києві студія, яка створила серію відеоігор Metro. Головний офіс — на Мальті.",
+    "en": "Kyiv-founded studio behind the Metro video game series, headquartered in Malta."
+  },
+  "bio": {
+    "uk": "4A Games заснували 2005 року в Києві троє вихідців із GSC Game World, студії, яка створила S.T.A.L.K.E.R. 2014 року головний офіс переїхав на Мальту. У квітні 2026 року студія повідомляла, що більшість команди працює з київського офісу та віддалено по всій Україні.\n\nСтудія відома серією Metro за мотивами романів Дмитра Глуховського: Metro 2033, Metro: Last Light і Metro Exodus. Вихід Metro 2039 призначено на 4 лютого 2027 року. За словами розробників, на її сюжет вплинуло повномасштабне російське вторгнення.\n\n2020 року 4A Games купила група Embracer через свою дочірню компанію Saber Interactive. 17 грудня 2026 року генпрокуратура Росії оголосила студію небажаною організацією."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2005, Київ"
+    ],
+    [
+      "Штаб-квартира",
+      "Мальта (з 2014 року)"
+    ]
+  ],
+  "website": "https://www.4a-games.com.mt",
+  "sources": [
+    {
+      "title": "Embracer Group: придбання 4A Games, 13.08.2020",
+      "url": "https://embracer.com/release/embracer-group-acquires-4a-games/"
+    },
+    {
+      "title": "4A Games: лист до спільноти гравців, 16.04.2026",
+      "url": "https://www.4a-games.com.mt/4a-dna/2026/4/16/metro-2039-a-letter-to-our-community"
+    },
+    {
+      "title": "Plaion: дата виходу Metro 2039",
+      "url": "https://press.plaion.com/en-EN/METRO-2039-LAUNCHES-FEBRUARY-4th-2027"
+    },
+    {
+      "title": "«Медіазона»: 4A Games у реєстрі небажаних організацій, 29.12.2026",
+      "url": "https://zona.media/news/2026/12/29/metro"
+    },
+    {
+      "title": "dev.ua про 4A Games і GSC Game World, 29.12.2026",
+      "url": "https://dev.ua/news/u-rf-vyznaly-nebazhanoiu-4a-games-1798551031"
+    },
+    {
+      "title": "«Новая газета Европа» про 4A Games, 29.12.2026",
+      "url": "https://novayagazeta.eu/articles/2026/12/29/v-rossii-priznali-nezhelatelnoi-ukrainskuiu-studiiu-razrabotavshuiu-seriiu-igr-metro-po-romanam-glukhovskogo-news"
+    }
+  ],
+  "logoFromSite": true,
+  "updated": "2026-12-29"
+}

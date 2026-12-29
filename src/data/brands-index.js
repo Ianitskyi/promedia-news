@@ -255,6 +255,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "4a-games",
+    "tag": "4A Games",
+    "aliases": [
+      "4A Games Limited"
+    ],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "4A Games",
+      "en": "4A Games"
+    },
+    "type": {
+      "uk": "розробник відеоігор",
+      "en": "video game developer"
+    },
+    "summary": {
+      "uk": "Заснована в Києві студія, яка створила серію відеоігор Metro. Головний офіс — на Мальті.",
+      "en": "Kyiv-founded studio behind the Metro video game series, headquartered in Malta."
+    }
+  },
+  {
     "slug": "5-kanal",
     "tag": "5 канал",
     "aliases": [],

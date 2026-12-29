@@ -4824,6 +4824,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-hlukhovskyi",
+    "tag": "Дмитро Глуховський",
+    "aliases": [
+      "Дмитрий Глуховский"
+    ],
+    "name": {
+      "uk": "Дмитро Глуховський",
+      "en": "Dmitry Glukhovsky"
+    },
+    "role": {
+      "uk": "письменник, журналіст",
+      "en": "Writer and journalist"
+    },
+    "summary": {
+      "uk": "Російський письменник, автор роману «Метро 2033». Критикує вторгнення Росії в Україну й живе в еміграції.",
+      "en": "Russian writer, author of the novel \"Metro 2033\". He criticises Russia's invasion of Ukraine and lives in exile."
+    }
+  },
+  {
     "slug": "dmytro-hordon",
     "tag": "Дмитро Гордон",
     "aliases": [

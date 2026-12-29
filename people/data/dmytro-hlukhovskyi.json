@@ -1,0 +1,58 @@
+{
+  "slug": "dmytro-hlukhovskyi",
+  "group": "intl",
+  "country": "Росія",
+  "kind": "writer",
+  "name": {
+    "uk": "Дмитро Глуховський",
+    "en": "Dmitry Glukhovsky"
+  },
+  "sort": {
+    "uk": "Глуховський Дмитро",
+    "en": "Glukhovsky Dmitry"
+  },
+  "aliases": [
+    "Дмитрий Глуховский"
+  ],
+  "role": {
+    "uk": "письменник, журналіст",
+    "en": "Writer and journalist"
+  },
+  "summary": {
+    "uk": "Російський письменник, автор роману «Метро 2033». Критикує вторгнення Росії в Україну й живе в еміграції.",
+    "en": "Russian writer, author of the novel \"Metro 2033\". He criticises Russia's invasion of Ukraine and lives in exile."
+  },
+  "bio": {
+    "uk": "Дмитро Глуховський народився 1979 року в Москві. Вивчав журналістику й міжнародні відносини в Єрусалимі. Близько трьох років був редактором телеканалу Euronews у Ліоні. 2005 року повернувся до Росії і близько трьох років працював на телеканалі Russia Today. Співпрацював також із Deutsche Welle та Sky News.\n\nРоман «Метро 2033» вийшов 2005 року, далі були «Метро 2034» (2009) і «Метро 2035» (2015). За мотивами цих книжок студія 4A Games створила серію відеоігор Metro. 2017 року вийшов роман «Текст».\n\nПісля початку повномасштабного вторгнення Росії в Україну публічно виступав проти війни. У жовтні 2022 року Росія оголосила його «іноземним агентом», а 7 серпня 2023 року московський суд заочно засудив його до восьми років колонії за «фейки» про російську армію.",
+    "en": "Dmitry Glukhovsky was born in Moscow in 1979 and studied journalism and international relations in Jerusalem. He spent about three years as an editor at the TV channel Euronews in Lyon. In 2005 he returned to Russia and worked for about three years at the TV channel Russia Today. He also worked with Deutsche Welle and Sky News.\n\nHis novel \"Metro 2033\" was published in 2005, followed by \"Metro 2034\" (2009) and \"Metro 2035\" (2015). The studio 4A Games based its Metro video game series on these books. His novel \"Text\" came out in 2017.\n\nAfter Russia launched its full-scale invasion of Ukraine he spoke out publicly against the war. Russia declared him a \"foreign agent\" in October 2022, and on 7 August 2023 a Moscow court sentenced him in absentia to eight years in a penal colony over alleged \"fakes\" about the Russian army."
+  },
+  "facts": [
+    [
+      "Романи",
+      "«Метро 2033», «Метро 2034», «Метро 2035», «Текст»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Міжнародний літературний фестиваль у Берліні: Dmitry Glukhovsky",
+      "url": "https://literaturfestival.com/en/?p=39469"
+    },
+    {
+      "title": "4A Games: лист до спільноти гравців, 16.04.2026",
+      "url": "https://www.4a-games.com.mt/4a-dna/2026/4/16/metro-2039-a-letter-to-our-community"
+    },
+    {
+      "title": "Meduza: Oxxxymiron and Dmitry Glukhovsky declared foreign agents, 07.10.2022",
+      "url": "https://meduza.io/en/news/2022/10/07/oxxxymiron-and-dmitry-glukhovsky-declared-foreign-agents"
+    },
+    {
+      "title": "«Новая газета Европа»: вирок Дмитру Глуховському, 07.08.2023",
+      "url": "https://novayagazeta.eu/articles/2023/08/07/sud-zaochno-prigovoril-pisatelia-dmitriia-glukhovskogo-k-8-godam-kolonii-po-delu-o-feikakh-news"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://literaturfestival.com/en/?p=39469",
+    "quote": "Dmitry Glukhovsky was born in 1979 in Moscow."
+  },
+  "updated": "2026-12-29"
+}
