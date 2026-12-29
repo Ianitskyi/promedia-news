@@ -22,10 +22,12 @@
     "Ден Екройд"
   ],
   "cover": {
-    "remoteUrl": "https://bilder.fernsehserien.de/gfx/pics/1408/Drei-Haselnuesse-Fuer-Aschenbroedel.jpg.jpg",
+    "url": "/img/news/try-horishky-dlia-popeliushky-1973.jpg",
     "sourceUrl": "https://www.fernsehserien.de/news/wann-laeuft-drei-haselnuesse-fuer-aschenbroedel-alle-sendetermine-fuer-2026",
     "licence": "рекламний кадр Icestorm Distribution GmbH (промоматеріал фільму; дозвіл Андрія Яніцького на рекламні кадри фільмів, 04.12.2026)",
     "alt": "Попелюшка в діадемі й усміхнений принц у кадрі з казки «Три горішки для Попелюшки»",
+    "altEn": "Cinderella in a tiara and the smiling prince in a still from Three Wishes for Cinderella",
+    "altCrh": "«Kül qız içün üç fındıq» masalınıñ kadrında tacdaki Kül qız ve külümsiregen şehzade",
     "caption": {
       "uk": "Лібуше Шафранкова (Попелюшка) і Павел Травнічек (принц) у фільмі «Три горішки для Попелюшки», 1973. Фото: Icestorm Distribution, рекламний кадр.",
       "en": "Libuše Šafránková (Cinderella) and Pavel Trávníček (the prince) in Three Wishes for Cinderella, 1973. Photo: Icestorm Distribution, publicity still.",
@@ -55,12 +57,13 @@
   "cardStyle": "hero",
   "publishAt": "2026-12-23T16:00:00+02:00",
   "preparedAt": "2026-12-05",
-  "revision": "2026-12-22-abs-cbn-2026",
+  "revision": "2026-12-29-obkladynka-popeliushka",
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
     "at": "2026-12-22T22:43:00+02:00",
     "quote": "Заміни (ролик ABS-CBN на цьогорічний); І погоджую (22:43). Текст погоджено 05.12.2026 04:57: «у такому вигляді текст вже погоджено».",
     "session": "claude.ai, проєкт ProMedia News"
-  }
+  },
+  "coverRevision": "2026-12-29-obkladynka-popeliushka"
 }
