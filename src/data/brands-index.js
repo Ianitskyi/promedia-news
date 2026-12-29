@@ -879,6 +879,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dnipro-tv",
+    "tag": "Дніпро TV",
+    "aliases": [
+      "ДніпроTV"
+    ],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "Дніпро TV",
+      "en": "Dnipro TV"
+    },
+    "type": {
+      "uk": "комунальний телеканал Дніпра",
+      "en": "municipal TV channel in Dnipro, Ukraine"
+    },
+    "summary": {
+      "uk": "Телеканал Дніпровської міської ради, що працює на базі комунального підприємства «Дніпровська міська студія телебачення».",
+      "en": "The Dnipro City Council's TV channel, run by the municipal company Dnipro City Television Studio."
+    }
+  },
+  {
     "slug": "dostup-media",
     "tag": "Доступ. Медіа",
     "aliases": [
