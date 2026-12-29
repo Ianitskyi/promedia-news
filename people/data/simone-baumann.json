@@ -1,0 +1,55 @@
+{
+  "slug": "simone-baumann",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "other",
+  "name": {
+    "uk": "Сімона Бауманн",
+    "en": "Simone Baumann"
+  },
+  "sort": {
+    "uk": "Бауманн Сімона",
+    "en": "Baumann Simone"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "керівниця German Films",
+    "en": "Managing director of German Films"
+  },
+  "summary": {
+    "uk": "Німецька кінопродюсерка, керівниця German Films, радниця керівника U.Films.",
+    "en": "German film producer, managing director of German Films and adviser to the head of Ukraine's U.Films."
+  },
+  "bio": {
+    "uk": "Сімона Бауманн — німецька кінопродюсерка. З 2019 року керує German Films, організацією, яка просуває німецьке кіно у світі. До того з 2005 року була її представницею у Східній Європі.\n\nУ лютому 2026 року підписала з Держкіно меморандум про співпрацю, а в грудні погодилася стати радницею керівника української установи U.Films."
+  },
+  "facts": [
+    [
+      "Організації",
+      "German Films, U.Films"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "The Film Verdict",
+      "url": "https://thefilmverdict.com/simone-baumann-to-remain-as-managing-director-of-german-films/"
+    },
+    {
+      "title": "Держкіно: меморандум із German Films",
+      "url": "https://usfa.gov.ua/15-2/"
+    },
+    {
+      "title": "Держкіно: створення U.Films",
+      "url": "https://usfa.gov.ua/derzhkino-stvoryuye-u-films-ukrainian-films-derzhavnu-ustanovu-z-prosuvannya-ta-populyaryzatsiyi-ukrayinskoho-kino/"
+    },
+    {
+      "title": "ProMedia: Держкіно зробило з наукового центру установу для просування кіно",
+      "url": "https://news.promedia.report/article/derzhkino-zrobylo-z-naukovoho-tsentru-u-films"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://usfa.gov.ua/derzhkino-stvoryuye-u-films-ukrainian-films-derzhavnu-ustanovu-z-prosuvannya-ta-populyaryzatsiyi-ukrayinskoho-kino/",
+    "quote": "Сімона Бауманн (Simone Baumann)"
+  },
+  "updated": "2026-12-29"
+}

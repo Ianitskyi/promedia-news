@@ -1,0 +1,51 @@
+{
+  "slug": "andrii-khalpakhchi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Андрій Халпахчі",
+    "en": "Andrii Khalpakhchi"
+  },
+  "sort": {
+    "uk": "Халпахчі Андрій",
+    "en": "Khalpakhchi Andrii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "генеральний директор кінофестивалю «Молодість», керівник U.Films",
+    "en": "Director general of the Molodist film festival, head of U.Films"
+  },
+  "summary": {
+    "uk": "Генеральний директор Київського міжнародного кінофестивалю «Молодість», керівник державної установи U.Films.",
+    "en": "Director general of the Kyiv International Film Festival Molodist and head of the state body U.Films."
+  },
+  "bio": {
+    "uk": "Андрій Халпахчі — генеральний директор Київського міжнародного кінофестивалю «Молодість». Також входить до наглядової ради фестивалю.\n\nУ грудні 2026 року Держкіно повідомило, що він очолить державну установу U.Films, яка просуватиме українське кіно в Україні та за кордоном."
+  },
+  "facts": [
+    [
+      "Організації",
+      "«Молодість», U.Films"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Команда кінофестивалю «Молодість»",
+      "url": "https://www.molodist.com/festival/team"
+    },
+    {
+      "title": "Держкіно: створення U.Films",
+      "url": "https://usfa.gov.ua/derzhkino-stvoryuye-u-films-ukrainian-films-derzhavnu-ustanovu-z-prosuvannya-ta-populyaryzatsiyi-ukrayinskoho-kino/"
+    },
+    {
+      "title": "ProMedia: Держкіно зробило з наукового центру установу для просування кіно",
+      "url": "https://news.promedia.report/article/derzhkino-zrobylo-z-naukovoho-tsentru-u-films"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://novyny.live/kino-ta-seriali/studentski-debiuti-i-voienni-vikliki-pro-molodist-z-khalpakhchi-290929.html",
+    "quote": "Генеральний директор Київського міжнародного кінофестивалю «Молодість» Андрій Халпахчі."
+  },
+  "updated": "2026-12-29"
+}

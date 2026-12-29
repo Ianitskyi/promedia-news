@@ -1,0 +1,47 @@
+{
+  "slug": "u-films",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "U.Films",
+    "en": "U.Films"
+  },
+  "sort": {
+    "uk": "U.Films",
+    "en": "U.Films"
+  },
+  "aliases": [
+    "Ю.Філмз",
+    "Ukrainian Films"
+  ],
+  "match": [
+    "U.Films"
+  ],
+  "type": {
+    "uk": "державна установа, що просуває українське кіно",
+    "en": "state body promoting Ukrainian cinema"
+  },
+  "summary": {
+    "uk": "Державна установа, яка просуває українське кіно в Україні та за кордоном.",
+    "en": "State body that promotes Ukrainian cinema at home and abroad."
+  },
+  "bio": {
+    "uk": "U.Films (Ukrainian Films, «Українські фільми») — державна установа у сфері управління Держкіно. Просуває українське кіно в Україні та за кордоном. Керівник — Андрій Халпахчі.\n\nЗа ідентифікаційним кодом зі статуту це колишній Науковий центр кінематографії України, заснований 2011 року. Нову редакцію статуту затвердили 28 грудня 2026 року."
+  },
+  "sources": [
+    {
+      "title": "Держкіно: створення U.Films",
+      "url": "https://usfa.gov.ua/derzhkino-stvoryuye-u-films-ukrainian-films-derzhavnu-ustanovu-z-prosuvannya-ta-populyaryzatsiyi-ukrayinskoho-kino/"
+    },
+    {
+      "title": "YouControl: код 37930718",
+      "url": "https://youcontrol.com.ua/catalog/company_details/37930718/"
+    },
+    {
+      "title": "ProMedia: Держкіно зробило з наукового центру установу для просування кіно",
+      "url": "https://news.promedia.report/article/derzhkino-zrobylo-z-naukovoho-tsentru-u-films"
+    }
+  ],
+  "updated": "2026-12-29"
+}

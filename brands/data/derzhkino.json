@@ -1,0 +1,47 @@
+{
+  "slug": "derzhkino",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "Держкіно",
+    "en": "Ukrainian State Film Agency"
+  },
+  "sort": {
+    "uk": "Держкіно",
+    "en": "Ukrainian State Film Agency"
+  },
+  "aliases": [],
+  "match": [
+    "Держкіно",
+    "Державне агентство України з питань кіно"
+  ],
+  "type": {
+    "uk": "центральний орган виконавчої влади",
+    "en": "central executive body"
+  },
+  "summary": {
+    "uk": "Державне агентство України з питань кіно; реалізує державну політику в кінематографії.",
+    "en": "Ukraine's state film agency, which implements state policy on cinematography."
+  },
+  "bio": {
+    "uk": "Державне агентство України з питань кіно (Держкіно) — центральний орган виконавчої влади, який реалізує державну політику у сфері кінематографії. Його голова — Андрій Осіпов."
+  },
+  "website": "https://usfa.gov.ua",
+  "logoFromSite": true,
+  "sources": [
+    {
+      "title": "Держкіно: Хто ми є",
+      "url": "https://www.usfa.gov.ua/who-we-are"
+    },
+    {
+      "title": "Держкіно: спеціальний статус",
+      "url": "https://usfa.gov.ua/press-center/derzhkino-otrymalo-pravovyy-status-centralnogo-organu-vykonavchoi-vlady-zi-specialnym-statusom-i15051"
+    },
+    {
+      "title": "ProMedia: Держкіно зробило з наукового центру установу для просування кіно",
+      "url": "https://news.promedia.report/article/derzhkino-zrobylo-z-naukovoho-tsentru-u-films"
+    }
+  ],
+  "updated": "2026-12-29"
+}

@@ -1,0 +1,51 @@
+{
+  "slug": "andrii-osipov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Андрій Осіпов",
+    "en": "Andrii Osipov"
+  },
+  "sort": {
+    "uk": "Осіпов Андрій",
+    "en": "Osipov Andrii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "голова Держкіно",
+    "en": "Head of the Ukrainian State Film Agency"
+  },
+  "summary": {
+    "uk": "Голова Державного агентства України з питань кіно, продюсер.",
+    "en": "Head of the Ukrainian State Film Agency, producer."
+  },
+  "bio": {
+    "uk": "Андрій Осіпов — голова Державного агентства України з питань кіно (Держкіно), продюсер.\n\nУ лютому 2026 року підписав меморандум про співпрацю з німецькою організацією German Films. Наприкінці 2026 року Держкіно оголосило про створення установи U.Films, яка просуватиме українське кіно."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Держкіно"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Держкіно: меморандум із German Films",
+      "url": "https://usfa.gov.ua/15-2/"
+    },
+    {
+      "title": "Інтерв'ю Укрінформу на сайті Держкіно",
+      "url": "https://usfa.gov.ua/press-center/andriy-osipov-golova-derzhavnogo-agentstva-ukrainy-z-pytan-kino-ukrainske-kino-sogodni-vykhodyt-i14612"
+    },
+    {
+      "title": "ProMedia: Держкіно зробило з наукового центру установу для просування кіно",
+      "url": "https://news.promedia.report/article/derzhkino-zrobylo-z-naukovoho-tsentru-u-films"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://usfa.gov.ua/15-2/",
+    "quote": "Голова Державного агентства України з питань кіно Андрій Осіпов підписав меморандум про співпрацю"
+  },
+  "updated": "2026-12-29"
+}
