@@ -1,0 +1,52 @@
+{
+  "slug": "naibilshi-pokuptsi-chypiv-nvidia-shukaiut-zaminu",
+  "title": "Найбільші покупці чипів Nvidia шукають їм заміну. Reuters",
+  "excerpt": "Google нарощує випуск власних чипів для ШІ, а в Microsoft кажуть, що не хочуть залежати від одного постачальника.",
+  "bodyMd": "Великі клієнти Nvidia, головного виробника чипів для штучного інтелекту, дедалі охочіше розглядають продукцію конкурентів. Про це 29 грудня [написало агентство Reuters](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/), яке опитало дванадцять топменеджерів галузі та політичних стратегів.\n\nВиграти від цього може насамперед Google. Наступного року компанія розраховує замовити на заводах приблизно стільки ж власних чипів, скільки Nvidia, кажуть двоє співрозмовників агентства. Ще один розповів, що Meta погодилася орендувати більшу частину потужностей на чипах Google, які матиме 2027 року спільне підприємство Crux AI. У Google це не коментують, Meta на запит не відповіла.\n\nСвої чипи розробляє і Microsoft. ==«Ми не хочемо залежати від якогось одного постачальника»==, — сказав Reuters **Джадсон Альтгофф**, який керує комерційним бізнесом Microsoft. Nvidia він водночас назвав добрим партнером.\n\nСама Nvidia розраховує й далі зростати. У листопаді вона [підвищила прогноз](https://finance.yahoo.com/markets/stocks/articles/nvidia-q3-earnings-call-highlights-011255071.html): у фінансовому році, який почнеться в лютому 2027-го, виторг має збільшитися приблизно на 75%. За словами компанії, попит на її чипи перевищує пропозицію.\n\nКонкуренція посилюється на тлі кризи в керівництві Nvidia. 12 листопада компанія оголосила про відставку гендиректора **Дженсена Хуанга**. Рада директорів закинула йому нещирість щодо особистих стосунків, зокрема з колишньою топменеджеркою компанії Megaspeed, ідеться у [звіті Nvidia для американського регулятора ринку цінних паперів](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm). 23 листопада Nvidia [повідомила про його повернення](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). Незалежне розслідування, яке замовила рада, триває. Компанію перевіряють і американські відомства, зокрема Міністерство юстиції.\n\n---\n\n*Гендиректор Nvidia Дженсен Хуанг. Фото: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang).*\n\n*За матеріалами [Reuters](https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/), [Nvidia](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director), [звіту Nvidia для регулятора](https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm) і [Yahoo Finance](https://finance.yahoo.com/markets/stocks/articles/nvidia-q3-earnings-call-highlights-011255071.html).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Google",
+    "Meta",
+    "Reuters",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "url": "/img/news/nvidia-jensen-huang.jpg",
+    "sourceUrl": "https://nvidianews.nvidia.com/bios/jensen-huang",
+    "licence": "офіційний портрет із сайту Nvidia, файл надіслав редактор; скадровано до 16:9, інших змін немає",
+    "alt": "Дженсен Хуанг у чорній шкіряній куртці й окулярах на сірому тлі",
+    "caption": {
+      "uk": "Гендиректор Nvidia Дженсен Хуанг. Фото: [Nvidia](https://nvidianews.nvidia.com/bios/jensen-huang)."
+    }
+  },
+  "cardStyle": "image",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Клієнти, Google, Meta, Microsoft — https://www.reuters.com/world/nvidias-grip-ai-market-loosens-huangs-troubles-persist-2026-12-29/; прогноз «приблизно на 75%» — https://finance.yahoo.com/markets/stocks/articles/nvidia-q3-earnings-call-highlights-011255071.html; «Незалежне розслідування» — https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm; повернення — https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Дані про Google і Meta подано як слова анонімів: «кажуть двоє співрозмовників агентства», «Ще один розповів»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Звіт регулятору https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm і заява компанії https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director. reuters.com закритий для бота, зміст прочитано в передруках BNN Bloomberg і Virginia Business"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«головного виробника чипів для штучного інтелекту», «керує комерційним бізнесом Microsoft»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Judson Althoff за текстом Reuters: «сказав Reuters **Джадсон Альтгофф**»; Jensen Huang за сайтом компанії https://nvidianews.nvidia.com/bios/jensen-huang: «про відставку гендиректора»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура й переказ; дослівна цитата одна: «Ми не хочемо залежати від якогось одного постачальника»"
+    }
+  ]
+}
