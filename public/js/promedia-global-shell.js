@@ -402,7 +402,7 @@ main:focus{outline:none}
     // Якщо скрипт не завантажився — посилання працює як звичайне.
     const DONATE_SEL='a.pm-global-support,a.pm-global-footer-support,a.pm-donate-btn,[data-pm-donate],a[href^="https://secure.wayforpay.com/donate/promedia"]';
     let donateLoad=null;
-    const loadDonate=()=>donateLoad||(donateLoad=new Promise((res,rej)=>{if(window.PMDonate)return res();const s=document.createElement("script");s.src="https://news.promedia.report/js/promedia-donate.js?v=20261229w1";s.onload=()=>window.PMDonate?res():rej();s.onerror=()=>{donateLoad=null;rej()};document.head.appendChild(s)}));
+    const loadDonate=()=>donateLoad||(donateLoad=new Promise((res,rej)=>{if(window.PMDonate)return res();const s=document.createElement("script");s.src="https://news.promedia.report/js/promedia-donate.js?v=20261229w2";s.onload=()=>window.PMDonate?res():rej();s.onerror=()=>{donateLoad=null;rej()};document.head.appendChild(s)}));
     document.addEventListener("click",e=>{
       if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
       const a=e.target.closest&&e.target.closest(DONATE_SEL);if(!a)return;
