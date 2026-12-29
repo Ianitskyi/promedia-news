@@ -1,0 +1,65 @@
+{
+  "slug": "erste-stiftung",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "ngo",
+  "name": {
+    "uk": "ERSTE Stiftung",
+    "en": "ERSTE Foundation"
+  },
+  "sort": {
+    "uk": "ERSTE Stiftung",
+    "en": "ERSTE Foundation"
+  },
+  "aliases": [
+    "ERSTE Foundation",
+    "Фонд ERSTE"
+  ],
+  "type": {
+    "uk": "австрійський благодійний фонд",
+    "en": "Austrian philanthropic foundation"
+  },
+  "summary": {
+    "uk": "Підтримує демократію, культуру й фінансову освіту в Європі, зокрема українських журналістів через Kyiv Media School.",
+    "en": "Supports democracy, culture and financial education in Europe, including Ukrainian journalists through Kyiv Media School."
+  },
+  "bio": {
+    "uk": "ERSTE Stiftung — віденський фонд і ключовий акціонер банківської групи Erste Group: йому належать 12,43% акцій. У нинішньому вигляді він існує з грудня 2003 року, а свою історію веде від ощадної каси, відкритої 1819 року. Фонд працює з темами Європи й демократії, культури, фінансової освіти та соціальних інновацій.\n\nФонд є партнером стипендії імені Мілени Єсенської для журналістів, яку дає віденський Інститут гуманітарних наук. 2023 року він вклав 2,5 мільйона євро в Pluralis — компанію, що інвестує в незалежні медіа Східної Європи.\n\nПісля повномасштабного вторгнення Росії фонд створив окрему українську програму. Серед її проєктів — навчання для медійників Kyiv Media School, запущене разом із Media Development Foundation.",
+    "en": "ERSTE Foundation (ERSTE Stiftung) is based in Vienna and is the core shareholder of the banking group Erste Group, with a 12.43% stake. It has existed in its present form since December 2003 and traces its history to a savings bank opened in 1819. Its work covers Europe and democracy, culture, financial education and social innovation.\n\nThe foundation is a partner of the Milena Jesenská Fellowship for journalists, run by the Institute for Human Sciences in Vienna. In 2023 it put €2.5 million into Pluralis, a company that invests in independent media in Eastern Europe.\n\nAfter Russia's full-scale invasion the foundation set up a dedicated Ukraine programme. Its projects include Kyiv Media School, a training initiative for media professionals launched with the Media Development Foundation."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2003"
+    ]
+  ],
+  "website": "https://www.erstestiftung.org",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/erste-stiftung.png",
+    "sourceName": "ERSTE Stiftung",
+    "sourceUrl": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists"
+  },
+  "sources": [
+    {
+      "title": "ERSTE Foundation: Foundation",
+      "url": "https://www.erstestiftung.org/en/foundation"
+    },
+    {
+      "title": "ERSTE Foundation: Three Years of Resilience, 04.04.2025",
+      "url": "https://www.erstestiftung.org/en/press/three-years-of-resilience-erste-foundations-commitment-to-ukraine/"
+    },
+    {
+      "title": "MDIF: ERSTE Foundation invests in media diversity, 16.11.2023",
+      "url": "https://www.mdif.org/news/erste-foundation-invests-in-media-diversity-in-eastern-europe/"
+    },
+    {
+      "title": "The Village Україна: Kyiv Media School (партнерський матеріал)",
+      "url": "https://www.village.com.ua/village/city/eng/374517-erste-foundation-media-en"
+    },
+    {
+      "title": "IWM: Milena Jesenská Fellowship for Journalists",
+      "url": "https://www.iwm.at/calls/milena-jesenska-fellowship-for-journalists"
+    }
+  ],
+  "updated": "2026-12-29"
+}

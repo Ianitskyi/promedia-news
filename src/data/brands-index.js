@@ -4506,6 +4506,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "erste-stiftung",
+    "tag": "ERSTE Stiftung",
+    "aliases": [
+      "ERSTE Foundation",
+      "Фонд ERSTE"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Австрія",
+    "name": {
+      "uk": "ERSTE Stiftung",
+      "en": "ERSTE Foundation"
+    },
+    "type": {
+      "uk": "австрійський благодійний фонд",
+      "en": "Austrian philanthropic foundation"
+    },
+    "summary": {
+      "uk": "Підтримує демократію, культуру й фінансову освіту в Європі, зокрема українських журналістів через Kyiv Media School.",
+      "en": "Supports democracy, culture and financial education in Europe, including Ukrainian journalists through Kyiv Media School."
+    },
+    "logo": "https://brands.promedia.report/logos/erste-stiftung.png"
+  },
+  {
     "slug": "eunews",
     "tag": "Eunews",
     "aliases": [],
