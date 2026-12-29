@@ -89,7 +89,7 @@ function nextMonth(now) {
   return `${p(d.getUTCDate())}.${p(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`;
 }
 
-export function buildDonateParams({ merchant, secret, amount, monthly, lang, now = Date.now(), ref }) {
+export function buildDonateParams({ merchant, secret, amount, monthly, lang, email, now = Date.now(), ref }) {
   // PMDM- — перший платіж щомісячної підписки, PMD- — разовий (src/lib/donations.js).
   const orderReference = ref || `${monthly ? "PMDM" : "PMD"}-${lang === "uk" ? "uk" : "en"}-${now}-${Math.random().toString(36).slice(2, 8)}`;
   const orderDate = String(Math.floor(now / 1000));
@@ -110,6 +110,7 @@ export function buildDonateParams({ merchant, secret, amount, monthly, lang, now
     productCount: ["1"],
     language: WFP_LANG[lang] || "AUTO",
     straightWidget: true,
+    ...(email ? { clientEmail: email } : {}),
     serviceUrl: "https://news.promedia.report/api/donate/callback"
   };
   if (monthly) {
@@ -140,5 +141,14 @@ export async function handleDonate(request, env, url) {
     return json({ error: "amount", min: DONATE_MIN, max: DONATE_MAX }, 400, origin);
   }
   const lang = typeof body.lang === "string" ? body.lang.slice(0, 5) : "uk";
-  return json({ params: buildDonateParams({ merchant, secret, amount, monthly: body.monthly === true, lang }) }, 200, origin);
+  // Пошту просимо в нашому вікні до оплати: Apple Pay / Google Pay її WayForPay не передають.
+  const email = typeof body.email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email.trim()) && body.email.length <= 254 ? body.email.trim().toLowerCase() : null;
+  if (!email) return json({ error: "email" }, 400, origin);
+  const monthly = body.monthly === true;
+  const params = buildDonateParams({ merchant, secret, amount, monthly, lang, email });
+  if (env.DB) {
+    await env.DB.prepare("INSERT OR IGNORE INTO donations (order_ref, email, amount, monthly, status) VALUES (?, ?, ?, ?, 'Created')")
+      .bind(params.orderReference, email, amount, monthly ? 1 : 0).run().catch(e => console.error("donate pending", e));
+  }
+  return json({ params }, 200, origin);
 }
