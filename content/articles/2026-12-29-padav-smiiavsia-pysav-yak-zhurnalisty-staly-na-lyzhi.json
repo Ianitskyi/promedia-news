@@ -18,6 +18,7 @@
   "cover": {
     "url": "/img/news/lyzhi-konan-doil-na-lyzhakh-1894.jpg",
     "sourceUrl": "https://archive.org/details/StrandMagazine48",
+    "focus": { "mobile": { "x": 50, "y": 15 }, "desktop": { "x": 50, "y": 15 }, "feed": { "x": 50, "y": 15 }, "social": { "x": 50, "y": 15 } },
     "licence": "суспільне надбання (The Strand Magazine, 1894), скан Internet Archive",
     "alt": "Артур Конан Дойл на лижах піднімає одну ногу, поруч жінка з лижною палицею, позаду гори Давоса",
     "caption": {
@@ -42,7 +43,8 @@
   "cardStyle": "hero",
   "tts": false,
   "publishAt": "2026-12-29T07:00:00+02:00",
-  "revision": "2026-12-13-final",
+  "revision": "2026-12-29-focus-v2",
+  "coverFocusRevision": "2026-12-29-focus-v2",
   "preparedAt": "2026-12-03",
   "titleEn": "Falling, laughing, writing: how journalists took to skis",
   "excerptEn": "Conan Doyle, Hemingway, Arnold Lunn and Ian Fleming: how journalists and writers fell on the slopes, laughed at themselves and brought readers to the ski resorts.",
