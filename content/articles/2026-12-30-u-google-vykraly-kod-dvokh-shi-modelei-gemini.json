@@ -1,0 +1,52 @@
+{
+  "slug": "u-google-vykraly-kod-dvokh-shi-modelei-gemini",
+  "title": "У Google викрали код двох ШІ-моделей Gemini",
+  "excerpt": "Зловмисник проник у тестове середовище компанії на Різдво. Google каже, що ознак доступу до даних користувачів немає.",
+  "bodyMd": "Невідомий зламав тестове хмарне середовище Google і скопіював код двох моделей штучного інтелекту — Gemini 4 Hydrogen та Gemini 4 Carbon. Компанія розповіла про це 29 грудня.\n\nЗлам стався 24 і 25 грудня, [пише Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/). Зловмисник скористався вразливістю, пов'язаною з обліковими даними працівника. Компанія вже закрила йому доступ, а особу встановлюють разом із правоохоронцями.\n\nОзнак того, що хтось дістався до даних клієнтів і користувачів, змінив моделі чи допоміг ізсередини, Google не бачить. Сервіси працюють як звичайно. Материнська компанія Alphabet [повідомила про інцидент](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm) американському регулятору ринку цінних паперів.\n\nОбидві моделі [вийшли нещодавно](https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/). Carbon Google називає своєю найпотужнішою, а швидша Hydrogen працює, зокрема, в пошуку Google в усьому світі.\n\nЕксперти, з якими [говорило агентство Reuters](https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/), вважають це першою оприлюдненою крадіжкою ШІ-технологій у великої компанії Кремнієвої долини. Наскільки вона серйозна, залежить від того, що саме скопіювали (Google цього не уточнила), пояснив **Хуан Андрес Герреро-Сааде** з компанії з кібербезпеки SentinelOne. Допоміжний код його не дуже турбує. Інша річ — {{ваги моделі::Числові параметри, яких модель набуває під час навчання. Маючи ваги й достатньо обчислювальних потужностей, можна запустити її копію.}}: ==«Ваги моделей вважають коронними коштовностями ШІ-індустрії»==, — сказав пан Хуан Андрес.\n\nЗа словами Google, спроби дістати або скопіювати код ШІ-моделей трапляються в усій галузі. 24 грудня французька компанія Mistral AI [почала попереджати клієнтів](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/) про інший злам: на початку листопада сторонні отримали доступ до частини робочих середовищ її ШІ-помічника Vibe.\n\n---\n\n*Логотип Google. Зображення: [Google](https://www.google.com).*\n\n*За матеріалами [Google](https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/), [Alphabet](https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm), [Reuters](https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/) і [BleepingComputer](https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалить редактор.*",
+  "tags": [
+    "Новини",
+    "Google",
+    "Gemini",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "url": "/img/news/google-logo-cover.jpg",
+    "sourceUrl": "https://www.google.com/images/branding/googlelogo/svg/googlelogo_clr_74x24px.svg",
+    "licence": "офіційний логотип компанії з сайту google.com, розміщено посередині на білому тлі; інших змін немає",
+    "alt": "Логотип Google на білому тлі",
+    "caption": {
+      "uk": "Логотип Google. Зображення: [Google](https://www.google.com)."
+    }
+  },
+  "cardStyle": "image",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "revision": "2026-12-29-v1",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«Злам стався 24 і 25 грудня» — https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ і https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm; «швидша Hydrogen працює, зокрема, в пошуку Google» — https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/; Mistral — https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Відсутність наслідків подано як слова компанії: «Google не бачить»; про ваги — лише умовно: «залежить від того, що саме скопіювали»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Заява компанії https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/ і звіт регулятору https://www.sec.gov/Archives/edgar/data/1652044/000165204426000091/goog-20261224.htm; коментарі експертів — Reuters https://www.reuters.com/technology/google-says-attacker-stole-code-two-gemini-ai-models-testing-environment-breach-2026-12-29/ (reuters.com закритий для бота, текст прочитано в передруку AOL)"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«американському регулятору ринку цінних паперів», «з компанії з кібербезпеки SentinelOne», «французька компанія Mistral AI»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Juan Andres Guerrero-Saade за Reuters: «Хуан Андрес Герреро-Сааде»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура й переказ; дослівно лише «Ваги моделей вважають коронними коштовностями ШІ-індустрії»"
+    }
+  ]
+}
