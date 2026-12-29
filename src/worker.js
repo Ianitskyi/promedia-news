@@ -1,4 +1,5 @@
 import { handleDonate } from "./lib/donate.js";
+import { runDonationJobs } from "./lib/donations.js";
 import { handlePublicRoute } from "./routes/public.js";
 import { handleAuthRoute } from "./routes/auth.js";
 import { handleAdminRoute } from "./routes/admin.js";
@@ -243,6 +244,8 @@ async function scheduled(event, env, ctx) {
     // Раз на годину: опубліковане збігається з погодженим Андрієм? Якщо ні — лист йому (src/lib/approvalAudit.js).
     if (minute < 5) ctx.waitUntil(auditPublished(env).catch(e => console.error("approval-audit", e)));
     if (event.cron === "17 3 * * *") {
+      // Пожертви: нагадування за 3 дні до списання й листи тим, хто припинив підтримку (src/lib/donations.js).
+      ctx.waitUntil(runDonationJobs(env).catch(e => console.error("donations", e)));
       ctx.waitUntil(refreshThreadsToken(env).catch(e => console.error("threads-token", e)));
       // Коментарі читачів: відхилені й видалені та розглянуті скарги живуть місяць (src/lib/readers.js).
       if (env.READER_ACCOUNTS_ENABLED === "true") ctx.waitUntil(purgeReaderData(env.DB).catch(e => console.error("reader-purge", e)));

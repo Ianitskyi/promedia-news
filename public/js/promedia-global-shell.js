@@ -411,6 +411,10 @@ main:focus{outline:none}
       const href=a.getAttribute("href");
       loadDonate().then(()=>window.PMDonate.open({placement})).catch(()=>{if(href)location.href=href});
     });
+    // Посилання з листів: …/support/#donate-monthly відкриває вікно одразу на «Щомісяця».
+    const openFromHash=()=>{const h=location.hash;if(h==="#donate"||h==="#donate-monthly")loadDonate().then(()=>window.PMDonate.open({placement:"email",monthly:h==="#donate-monthly"})).catch(()=>{})};
+    if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",openFromHash);else openFromHash();
+    window.addEventListener("hashchange",openFromHash);
   }
   if(!customElements.get("promedia-global-header")) customElements.define("promedia-global-header",PMHeader);
   if(!customElements.get("promedia-global-footer")) customElements.define("promedia-global-footer",PMFooter);

@@ -3,6 +3,8 @@
 // (Worker secret WFP_SECRET_KEY, у браузер не потрапляє) і повертає параметри для wayforpay.run().
 // Документація: wiki.wayforpay.com/view/852102 (Purchase, підпис HMAC-MD5) і /852091 (віджет).
 
+import { handleDonationPages } from "./donations.js";
+
 const MERCHANT_DOMAIN = "promedia.report";
 const PRODUCT_NAME = "Добровільна пожертва на статутну діяльність ГО «ПроМедіа»";
 const PRODUCT_NAME_REGULAR = "Щомісячна добровільна пожертва на статутну діяльність ГО «ПроМедіа»";
@@ -87,7 +89,8 @@ function nextMonth(now) {
 }
 
 export function buildDonateParams({ merchant, secret, amount, monthly, lang, now = Date.now(), ref }) {
-  const orderReference = ref || `PMD-${now}-${Math.random().toString(36).slice(2, 8)}`;
+  // PMDM- — перший платіж щомісячної підписки, PMD- — разовий (src/lib/donations.js).
+  const orderReference = ref || `${monthly ? "PMDM" : "PMD"}-${lang === "uk" ? "uk" : "en"}-${now}-${Math.random().toString(36).slice(2, 8)}`;
   const orderDate = String(Math.floor(now / 1000));
   const amt = String(amount);
   const productName = monthly ? PRODUCT_NAME_REGULAR : PRODUCT_NAME;
@@ -105,7 +108,8 @@ export function buildDonateParams({ merchant, secret, amount, monthly, lang, now
     productPrice: [amt],
     productCount: ["1"],
     language: WFP_LANG[lang] || "AUTO",
-    straightWidget: true
+    straightWidget: true,
+    serviceUrl: "https://news.promedia.report/api/donate/callback"
   };
   if (monthly) {
     Object.assign(params, {
@@ -120,7 +124,7 @@ export function buildDonateParams({ merchant, secret, amount, monthly, lang, now
 }
 
 export async function handleDonate(request, env, url) {
-  if (url.pathname !== "/api/donate") return null;
+  if (url.pathname !== "/api/donate") return handleDonationPages(request, env, url);
   const origin = allowedOrigin(request.headers.get("Origin"));
   if (request.method === "OPTIONS") return json({}, 204, origin);
   if (request.method !== "POST") return json({ error: "method" }, 405, origin);
