@@ -74,7 +74,7 @@ test("Зміна підписників: без другого запису — 
 
 test("Facebook та Instagram: без дозволу на статистику лишаються підписники й причина", async () => {
   const d1 = fakeD1();
-  d1.db.exec("CREATE TABLE social_state (network TEXT, key TEXT, value TEXT); INSERT INTO social_state VALUES ('facebook','page_token','PAGESECRET')");
+  d1.db.exec("CREATE TABLE pulse_kv (key TEXT, value TEXT); INSERT INTO pulse_kv VALUES ('meta_stat_page_token','PAGESECRET')");
   const date = new Date().toISOString().slice(0, 10);
   let allow = false;
   const ok = (data) => ({ ok: true, json: async () => data });
@@ -115,4 +115,20 @@ test("Bluesky: підписники й взаємодії лише дописі�
   const b = (await socialReport(d1, 28)).platforms.find((p) => p.platform === "bluesky");
   assert.deepEqual([b.followers, b.totals.posts, b.totals.likes, b.totals.reposts, b.error], [12, 2, 5, 2, null]);
   assert.equal(b.totals.views, undefined);
+});
+
+test("Ключ Meta: лише читання; зайві права, чужий застосунок і чужа сторінка — відмова", async () => {
+  const { exchangeMetaKey, READ_SCOPES } = await import("../pulse/metaKey.js");
+  const run = (over = {}) => exchangeMetaKey("USER", "SECRET", async (u) => {
+    const p = new URL(u).pathname;
+    const data = p.endsWith("debug_token") ? { data: { is_valid: true, app_id: over.app || "1666463251597048", scopes: over.scopes || READ_SCOPES } }
+      : p.endsWith("access_token") ? { access_token: "LONG" }
+      : { data: [{ name: "Інша", username: "other", access_token: "X" }, { name: "ProMedia", username: over.page || "promediaukraine", access_token: "PAGE", instagram_business_account: { username: "promediaua" } }] };
+    return { ok: true, json: async () => data };
+  });
+  assert.deepEqual(await run(), { token: "PAGE", page: "ProMedia", instagram: "promediaua" });
+  await assert.rejects(run({ scopes: [...READ_SCOPES, "pages_manage_posts"] }), /зайві права: pages_manage_posts/);
+  await assert.rejects(run({ scopes: ["pages_show_list"] }), /бракує дозволів/);
+  await assert.rejects(run({ app: "1" }), /не в застосунку/);
+  await assert.rejects(run({ page: "someone" }), /немає promediaukraine/);
 });
