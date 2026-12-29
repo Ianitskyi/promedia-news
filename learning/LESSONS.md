@@ -1,10 +1,10 @@
 # Уроки з наших помилок — читати перед кожним текстом і перекладом
 
-Згенеровано автоматично 2026-12-29 командою `node scripts/learn.mjs report` з 775 незалежних перевірок (reviews/results) і журналу learning/lessons.jsonl. Не редагуйте вручну — змініть джерела й перезапустіть.
+Згенеровано автоматично 2026-12-29 командою `node scripts/learn.mjs report` з 776 незалежних перевірок (reviews/results) і журналу learning/lessons.jsonl. Не редагуйте вручну — змініть джерела й перезапустіть.
 
 ## Що ми найчастіше робимо не так (останні 30 днів, з 2026-11-29)
 
-### 1. Твердження сильніше, ніж у джерелі — 874×
+### 1. Твердження сильніше, ніж у джерелі — 876×
 **Правило:** Якщо джерело каже обережніше або не каже взагалі — пиши так, як у джерелі, або прибери твердження.
 - 2026-12-29, ukrainska-pravda-pochala-podkast-iz-rozmovy-pro-tysk-vlady: ««Я про тиск дізнався зі сторінок Української правди», — сказав пан Давид» → «Я про тиск дізнався зі сторінок Української правди, тому я не можу нічого пояснювати», — сказав… Або поставити три крапки.
 - 2026-12-29, ukrainska-pravda-pochala-podkast-iz-rozmovy-pro-tysk-vlady: «Міністерство культури … пояснило це переглядом критеріїв.» → Додати окреме посилання на словах «пояснило це переглядом критеріїв»; краще на повідомлення самого міністерства, якщо його вдасться відкрити, інакше на Mind.
@@ -14,10 +14,10 @@
 - 2026-12-29, yak-odna-stattia-koshtuvala-franku-roboty: ««Її слова наводить [„5 канал“](https://www.5.ua/kultura/ideoloh-ukrainskoi-derzhavnosti-politychna-kariera-ivana-franka-pro-iaku-malo-khto-znaie-314085.html)»» → Знайдіть і процитуйте саму книжку Анни Франко-Ключко «Іван Франко і його родина» або музейний текст із першоджерелом спогаду, а не переказ телесюжету.
 - 2026-12-28, yak-ismail-hasprynskyi-obihrav-tsarskoho-tsenzora: «Цей будинок-музей сьогодні в окупованому Криму. Станом на жовтень 2026 року в російських в'язницях перебували 20 кримських журналістів, 13 із них — кримські та…» → Уточнити формулювання: або залишити точну дату лише якщо вона є в першоджерелі, або прибрати «жовтень 2026» і залишити «за даними …».
 
-### 3. Бракує контексту — 535×
+### 3. Бракує контексту — 537×
 **Правило:** Кожну організацію, подію, посаду й абревіатуру пояснюємо при першій згадці так, ніби читач — не з України і не з медіасфери.
 - 2026-12-29, ukrainska-pravda-pochala-podkast-iz-rozmovy-pro-tysk-vlady: ««Українська правда» почала новий подкаст із розмови про тиск влади» → Для перекладів: Ukraine's Ukrainska Pravda launches podcast with talk of government pressure. Український заголовок не змінювати.
-- 2026-12-28, zahynuv-cholovik-redaktorky-tochky-skhodu: «У Києві від удару російського дрона загинув чоловік редакторки «Точки Сходу»» → EN: Russian drone strike on Kyiv, Ukraine, kills husband of Tochka Skhodu editor
+- 2026-12-29, telekanal-miskrady-dnipra-10-mln-na-piar-i-tekhniku: «Телеканал міськради Дніпра» → EN: City-owned TV channel in Dnipro, Ukraine, plans to spend nearly UAH 10 million on PR and equipment rental. У CRH-заголовку також назвати Україну.
 
 ### 4. Імена й посади людей — 301×
 **Правило:** Людина при першій згадці — жирним, ім'я й прізвище повністю, найвища актуальна посада; далі — «пан/пані + ім'я».
@@ -36,15 +36,15 @@
 - 2026-12-29, vlasnyk-tsytrusa-pro-trukhu: «Власник «Цитруса» заявив, що з нього просять $25 тисяч на місяць за тишу в «Трусі»» → Власник «Цитруса» звинуватив «Труху» в шантажі
 - 2026-12-29, ukrainska-pravda-pochala-podkast-iz-rozmovy-pro-tysk-vlady: «titleCrh: «Ukrainska Pravda» yañı podkastnı akimiyetniñ basqısı aqqında subetten başladı» → Ukrayinadaki «Ukrainska Pravda» yañı podkastnı akimiyetniñ basqısı aqqında subetten başladı
 
-### 7. Хибний факт (за джерелом) — 184×
+### 7. Хибний факт (за джерелом) — 185×
 **Правило:** Кожне число, дату, ім'я й посаду звіряй із відкритим джерелом; пам'ять моделі — не джерело.
+- 2026-12-29, telekanal-miskrady-dnipra-10-mln-na-piar-i-tekhniku: «Суми закупівель наведено з ПДВ, за річним планом замовника; у самих тендерах їх указано без ПДВ.» → Суми закупівель наведено з ПДВ, за тендерною документацією; у картках закупівель на Prozorro їх указано без ПДВ.
 - 2026-12-28, pisni-shcho-narodylysia-z-novyn-chastyna-2: «Перша частина вийшла 22 грудня» → Перша частина вийшла 27 грудня
-- 2026-12-28, zhurnal-dlia-zhinok-yakoho-ne-dozvolialy-18-rokiv-shefika-hasprynska: ««Померла 1975-го, у 88 років».» → Замінити на «померла 1975 року, у 89 років» або «на 89-му році життя».
 
-### 8. Технічні примітки й підписи фото — 96×
+### 8. Технічні примітки й підписи фото — 97×
 **Правило:** Після --- обов'язкові: «За матеріалами…», підпис фото з джерелом, примітка про автогенерацію.
+- 2026-12-29, telekanal-miskrady-dnipra-10-mln-na-piar-i-tekhniku: «⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧» → Заповнити всіма трьома мовами зі сторінки файлу до показу обкладинки редакторові.
 - 2026-12-28, zahynuv-cholovik-redaktorky-tochky-skhodu: «Bu metin SZ yardımı ile ilk menbalarğa köre azırlandı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.» → Bu metin ProMedia İCT-niñ texnik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.
-- 2026-12-28, zahynuv-cholovik-redaktorky-tochky-skhodu: «This text was prepared with the help of AI based on primary sources.» → This text was generated automatically based on a brief from the NGO ProMedia.
 
 ### 9. Джерело без посилання в реченні — 94×
 **Правило:** Джерело називаємо в тому самому реченні, і посилання стоїть саме на назві джерела; одне джерело — не двічі в абзаці.
@@ -64,7 +64,7 @@
 | 2026-12-07 | 133 | 1517 | 11.4 |
 | 2026-12-14 | 236 | 2018 | 8.6 |
 | 2026-12-21 | 209 | 1407 | 6.7 |
-| 2026-12-28 | 53 | 309 | 5.8 |
+| 2026-12-28 | 54 | 318 | 5.9 |
 
 Мета — щоб остання колонка зменшувалася. Якщо категорія не зникає два тижні поспіль, її треба перетворити на правило лінтера (`node scripts/learn.mjs add-rule`) або уточнити інструкцію.
 
