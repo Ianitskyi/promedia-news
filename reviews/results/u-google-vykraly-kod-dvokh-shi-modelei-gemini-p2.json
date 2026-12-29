@@ -1,0 +1,56 @@
+{
+  "slug": "u-google-vykraly-kod-dvokh-shi-modelei-gemini",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T21:22:03.972Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 24 речення (заголовок, лід, текст, виноска) й 1 пряму цитату. 21 речення має підтвердження в джерелах, три потребують дрібних правок: опис Hydrogen неточний, думку експерта у виносці подано без автора, одного невідомого зловмисника Mistral названо в множині. Плагіату не виявлено. Reuters звірено за передруком AOL, бо reuters.com закритий. Джерела читано через WebFetch, який дає перекази й короткі цитати, а не повний текст. Обкладинку переглянуто: логотип Google на білому тлі, відповідає підпису й альт-тексту. Її погодження редактором у файлі не видно.",
+    "factCheck": [
+      {
+        "claim": "Hydrogen, створена для швидкої щоденної роботи",
+        "status": "doubtful",
+        "evidence": "Google пише вужче: «Designed for speed and efficiency in everyday coding and agentic workflows», тобто про щоденне програмування й роботу ШІ-агентів, а не про щоденну роботу взагалі.",
+        "sourceUrl": "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+        "fix": "а Hydrogen, створена для щоденного програмування й роботи ШІ-агентів, доступна, зокрема, в пошуку Google в усьому світі."
+      },
+      {
+        "claim": "сторонні отримали доступ до обмеженої кількості тимчасових середовищ її сервісу Vibe",
+        "status": "doubtful",
+        "evidence": "У джерелі однина: «an unidentified third party».",
+        "sourceUrl": "https://www.bleepingcomputer.com/news/security/mistral-ai-urges-vibe-sandbox-users-to-rotate-creds-after-breach/",
+        "fix": "на початку листопада хтось невідомий отримав доступ до обмеженої кількості тимчасових середовищ її сервісу Vibe."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Заволодівши ними, зловмисник, імовірно, міг би відтворити частину того, що пропонує Google.",
+        "likelySource": "https://www.aol.com/articles/google-says-attacker-stole-code-142131000.html",
+        "kind": "unattributed_idea",
+        "fix": "Результат дорогого навчання моделі. На думку Хуана Андреса Герреро-Сааде, з ними зловмисник, імовірно, міг би відтворити частину того, що пропонує Google."
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "/img/news/google-logo-cover.jpg",
+        "fix": "Перед випуском підтвердити явне погодження саме цієї обкладинки редактором. Рецензент такого погодження не бачив; без нього правила вимагають major_fixes і забороняють випуск."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує сказане повністю",
+        "fragment": "«Hydrogen, створена для швидкої щоденної роботи»",
+        "fix": "Після правки речення оновити цитату в selfCheck (fact-sources)."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "У Google викрали код двох ШІ-моделей Gemini",
+      "Google повідомила про крадіжку коду двох моделей Gemini"
+    ],
+    "illustration": []
+  }
+}
