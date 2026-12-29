@@ -1,6 +1,7 @@
 import { BOT_MAX_ENGAGED, BOT_MIN_SESSIONS, pickBotCountries } from "./bots.js";
 import { audienceReport } from "./audience.js";
 import { briefReport } from "./brief.js";
+import { META_TOKEN_KEY, exchangeMetaKey } from "./metaKey.js";
 import { collectSocial, socialReport } from "./social.js";
 import { handleStat, isStatHost } from "./stat.js";
 import { LIVE_TOOLS, callLiveTool } from "./live.js";
@@ -723,19 +724,22 @@ function setupForm(status, message = "") {
   return html(`<!doctype html><html lang=uk><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Пульс ПроМедіа — налаштування</title><style>${PAGE_CSS}</style>
 <h1>Пульс ПроМедіа — налаштування</h1>
 ${message}
-<p class=hint>Ключ Google: ${s(status.ga)} · бот Telegram: ${s(status.bot)} · чат: ${s(status.chat)}</p>
+<p class=hint>Ключ Google: ${s(status.ga)} · бот Telegram: ${s(status.bot)} · чат: ${s(status.chat)} · Facebook та Instagram: ${s(status.meta)}</p>
 <form method=post enctype="multipart/form-data">
 <label>Код налаштування</label><input name=code required autocomplete=off placeholder="xxxx-xxxx-xxxx">
 <label>Ключ сервісного акаунта Google (файл .json)</label><input type=file name=sa_file accept=".json,application/json">
 <p class=hint>Або вставте вміст файлу:</p><textarea name=sa_text placeholder='{"type":"service_account", ...}'></textarea>
 <label>Токен бота Telegram (від @BotFather)</label><input name=bot_token autocomplete=off placeholder="123456789:AA...">
+<label>Facebook та Instagram: токен із Graph API Explorer</label><input type=password name=meta_token autocomplete=off>
+<label>App secret застосунку «ProMedia News»</label><input type=password name=meta_secret autocomplete=off>
+<p class=hint>Лише для статистики: токен із правом публікувати Пульс не прийме. App secret потрібен один раз і не зберігається.</p>
 <p class=hint>Можна заповнити лише одне поле — інше залишиться як є.</p>
 <button>Зберегти й перевірити</button></form>
 <script>var c=decodeURIComponent((location.hash||"").slice(1));if(c){document.querySelector('[name=code]').value=c;}</script></html>`);
 }
 
 async function setupStatus(env) {
-  return { ga: !!(await serviceAccount(env)), bot: !!(await kvGet(env, "tg_token")), chat: !!(await kvGet(env, "tg_chat_id")) };
+  return { ga: !!(await serviceAccount(env)), bot: !!(await kvGet(env, "tg_token")), chat: !!(await kvGet(env, "tg_chat_id")), meta: !!(await kvGet(env, META_TOKEN_KEY)) };
 }
 
 async function handleSetup(request, env) {
@@ -788,6 +792,19 @@ async function handleSetup(request, env) {
       notes.push(`<p class=ok>✓ Бот @${esc(me.username)} підключено.</p><p><b>Останній крок:</b> відкрийте <a href="https://t.me/${esc(me.username)}">t.me/${esc(me.username)}</a> і натисніть «Start». Бот відповість і надішле адресу конектора для Claude.</p>`);
     } catch (e) {
       notes.push(`<p class=bad>Бот не прийнято: ${esc(e.message)}</p>`);
+    }
+  }
+  // Facebook та Instagram, лише читання
+  const metaToken = String(form.get("meta_token") || "").trim();
+  const metaSecret = String(form.get("meta_secret") || "").trim();
+  if (metaToken || metaSecret) {
+    try {
+      if (!metaToken || !metaSecret) throw new Error("потрібні обидва поля: токен і App secret.");
+      const m = await exchangeMetaKey(metaToken, metaSecret);
+      await kvSet(env, META_TOKEN_KEY, m.token);
+      notes.push(`<p class=ok>✓ Facebook-сторінку «${esc(m.page)}» підключено${m.instagram ? `, Instagram @${esc(m.instagram)} теж` : ". Instagram до неї не прив'язано"}. Перший запис — о 20:30.</p>`);
+    } catch (e) {
+      notes.push(`<p class=bad>Ключ Facebook не прийнято: ${esc(e.message)}</p>`);
     }
   }
   let mcp = await kvGet(env, "mcp_key");

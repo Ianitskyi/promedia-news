@@ -1,13 +1,14 @@
 // Щоденний запис статистики соцмереж ПроМедіа (прохання Андрія Яніцького, 28.12.2026).
 // Зараз: Telegram (підписники), Threads (підписники, перегляди, взаємодії, кліки),
 // Facebook-сторінка й Instagram (підписники, перегляди, охоплення, взаємодії).
-// Facebook/Instagram: безстроковий токен сторінки бере з social_state — його зберігає автопостинг
-// (src/lib/socialPost.js). Підписникам досить дозволів автопостингу; решті потрібні read_insights
-// (Facebook) та instagram_manage_insights (Instagram). Без них пишемо підписників і причину браку решти.
+// Facebook/Instagram: окремий токен сторінки лише для читання, його додають на /setup (pulse/metaKey.js).
+// Якщо частину показників Meta не віддає, пишемо решту й причину.
 // Threads: токен бере з threads_state — його зберігає й щотижня оновлює автопостинг новин
 // (src/lib/threads.js, та сама база D1). Для статистики токен має містити дозвіл
 // threads_manage_insights; доки його немає, Threads віддає помилку, і вона видна у звіті.
 // Охоплення різних мереж не додаємо: ті самі люди є в кількох мережах.
+
+import { META_TOKEN_KEY } from "./metaKey.js";
 
 const THREADS_API = "https://graph.threads.net/v1.0";
 const THREADS_METRICS = ["views", "likes", "replies", "reposts", "quotes", "clicks"];
@@ -73,9 +74,9 @@ async function metaGet(token, fetchImpl, path, params) {
   return data;
 }
 
-async function pageTokenFromState(db) {
-  const row = await db.prepare("SELECT value FROM social_state WHERE network = 'facebook' AND key = 'page_token'").first().catch(() => null);
-  if (!row?.value) throw new Error("немає токена сторінки в social_state.");
+async function pageToken(db) {
+  const row = await db.prepare("SELECT value FROM pulse_kv WHERE key = ?").bind(META_TOKEN_KEY).first().catch(() => null);
+  if (!row?.value) throw new Error("ключ ще не додано (сторінка /setup Пульсу).");
   return row.value;
 }
 
@@ -94,14 +95,14 @@ async function metaInsights(token, fetchImpl, id, metrics, extra, date) {
 }
 
 async function collectFacebook(db, fetchImpl, date) {
-  const token = await pageTokenFromState(db);
+  const token = await pageToken(db);
   const page = await metaGet(token, fetchImpl, "me", { fields: "id,followers_count" }); // «me» для токена сторінки — сама сторінка
   const { rows, warning } = await metaInsights(token, fetchImpl, page.id, FACEBOOK_METRICS, {}, date);
   return { rows: [[date, "followers", page.followers_count], ...rows], warning };
 }
 
 async function collectInstagram(db, fetchImpl, date) {
-  const token = await pageTokenFromState(db);
+  const token = await pageToken(db);
   const page = await metaGet(token, fetchImpl, "me", { fields: "instagram_business_account{id,followers_count}" });
   const ig = page.instagram_business_account;
   if (!ig?.id) throw new Error("до сторінки не прив'язано Instagram.");
