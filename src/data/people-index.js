@@ -8105,6 +8105,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "maksym-kyiak",
+    "tag": "Максим Кияк",
+    "aliases": [],
+    "name": {
+      "uk": "Максим Кияк",
+      "en": "Maksym Kyiak"
+    },
+    "role": {
+      "uk": "дослідник комунікацій, співавтор звіту StratCom Laughs",
+      "en": "communications researcher, co-author of the StratCom Laughs report"
+    },
+    "summary": {
+      "uk": "Максим Кияк — український дослідник, співавтор звіту про гумор у стратегічних комунікаціях StratCom Laughs.",
+      "en": "Maksym Kyiak is a Ukrainian researcher and co-author of StratCom Laughs, a report on humour in strategic communication."
+    }
+  },
+  {
     "slug": "maksym-lavrynenko",
     "tag": "Максим Лавриненко",
     "aliases": [],
@@ -10956,6 +10973,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "olha-tokariuk",
+    "tag": "Ольга Токарук",
+    "aliases": [
+      "Olha Tokariuk"
+    ],
+    "name": {
+      "uk": "Ольга Токарук",
+      "en": "Olga Tokariuk"
+    },
+    "role": {
+      "uk": "журналістка й дослідниця дезінформації",
+      "en": "journalist and disinformation researcher"
+    },
+    "summary": {
+      "uk": "Ольга Токарук — українська журналістка, дослідниця дезінформації, авторка роботи про гумор проти російської пропаганди.",
+      "en": "Olga Tokariuk is a Ukrainian journalist and disinformation researcher who studied humour as a response to Russian propaganda."
+    }
+  },
+  {
     "slug": "oscar-zeta-acosta",
     "tag": "Оскар Зета Акоста",
     "aliases": [],
@@ -12798,6 +12834,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Режисерка документального фільму «Квіти Марса» про військове кладовище у Львові та авторка мультимедійного проєкту «Квіти на Марсовому» про культуру пам'яті.",
       "en": "Director of the documentary Flowers of Mars about the military cemetery in Lviv and author of the multimedia project Flowers on the Field of Mars about the culture of memory."
+    }
+  },
+  {
+    "slug": "solvita-denisa-liepniece",
+    "tag": "Солвіта Дениса-Лієпнієце",
+    "aliases": [],
+    "name": {
+      "uk": "Солвіта Дениса-Лієпнієце",
+      "en": "Solvita Denisa-Liepniece"
+    },
+    "role": {
+      "uk": "латвійська дослідниця комунікацій, доцентка Видземського університету",
+      "en": "Latvian communications scholar, assistant professor at Vidzeme University of Applied Sciences"
+    },
+    "summary": {
+      "uk": "Солвіта Дениса-Лієпнієце — латвійська дослідниця комунікацій, з якою пов'язують термін «хахаганда».",
+      "en": "Solvita Denisa-Liepniece is a Latvian communications scholar associated with the term \"hahaganda\"."
     }
   },
   {
@@ -14674,6 +14727,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Людина за «Ібіца-відео», через яке 2019 року впав австрійський уряд.",
       "en": "The man behind the \"Ibiza video\" that brought down the Austrian government in 2019."
+    }
+  },
+  {
+    "slug": "yuliia-dukach",
+    "tag": "Юлія Дукач",
+    "aliases": [],
+    "name": {
+      "uk": "Юлія Дукач",
+      "en": "Yuliia Dukach"
+    },
+    "role": {
+      "uk": "фактчекерка й соціологиня, авторка досліджень про дезінформацію",
+      "en": "fact-checker and sociologist, author of disinformation research"
+    },
+    "summary": {
+      "uk": "Юлія Дукач — українська фактчекерка й соціологиня, досліджує дезінформацію в соцмережах.",
+      "en": "Yuliia Dukach is a Ukrainian fact-checker and sociologist who studies disinformation on social media."
     }
   },
   {

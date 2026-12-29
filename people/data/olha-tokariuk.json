@@ -1,0 +1,60 @@
+{
+ "slug": "olha-tokariuk",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Ольга Токарук",
+  "en": "Olga Tokariuk"
+ },
+ "sort": {
+  "uk": "Токарук Ольга",
+  "en": "Tokariuk Olga"
+ },
+ "aliases": [
+  "Olha Tokariuk"
+ ],
+ "role": {
+  "uk": "журналістка й дослідниця дезінформації",
+  "en": "journalist and disinformation researcher"
+ },
+ "summary": {
+  "uk": "Ольга Токарук — українська журналістка, дослідниця дезінформації, авторка роботи про гумор проти російської пропаганди.",
+  "en": "Olga Tokariuk is a Ukrainian journalist and disinformation researcher who studied humour as a response to Russian propaganda."
+ },
+ "bio": {
+  "uk": "Ольга Токарук — українська журналістка-міжнародниця й дослідниця дезінформації. Працює з Українським форумом аналітичного центру Chatham House у Лондоні. У 2022–2023 роках була стипендіаткою Інституту вивчення журналістики Reuters в Оксфорді, де написала роботу про гумор як відповідь на дезінформацію. Раніше пані Ольга очолювала відділ міжнародних новин «Громадського».",
+  "en": "Olga Tokariuk is a Ukrainian journalist covering international affairs and a disinformation researcher. She works with the Ukraine Forum at Chatham House, a think tank in London. In 2022–2023 she was a fellow at the Reuters Institute for the Study of Journalism in Oxford, where she wrote a paper on humour as a response to disinformation. Earlier she headed the foreign desk at the Ukrainian outlet Hromadske."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "міжнародна журналістика, дезінформація"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Tokariuk"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://www.chathamhouse.org/about-us/our-people/olga-tokariuk",
+  "quote": "Olga Tokariuk is an Academy associate in the Ukraine Forum"
+ },
+ "sources": [
+  {
+   "title": "Chatham House: Olga Tokariuk",
+   "url": "https://www.chathamhouse.org/about-us/our-people/olga-tokariuk"
+  },
+  {
+   "title": "Reuters Institute: Olga Tokariuk",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/people/olga-tokariuk"
+  },
+  {
+   "title": "Kyiv Post: Olga Tokariuk",
+   "url": "https://archive.kyivpost.com/author/olga-tokariuk"
+  }
+ ],
+ "updated": "2026-12-30"
+}

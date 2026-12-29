@@ -1,0 +1,58 @@
+{
+ "slug": "solvita-denisa-liepniece",
+ "group": "intl",
+ "country": "Латвія",
+ "kind": "other",
+ "name": {
+  "uk": "Солвіта Дениса-Лієпнієце",
+  "en": "Solvita Denisa-Liepniece"
+ },
+ "sort": {
+  "uk": "Дениса-Лієпнієце Солвіта",
+  "en": "Denisa-Liepniece Solvita"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "латвійська дослідниця комунікацій, доцентка Видземського університету",
+  "en": "Latvian communications scholar, assistant professor at Vidzeme University of Applied Sciences"
+ },
+ "summary": {
+  "uk": "Солвіта Дениса-Лієпнієце — латвійська дослідниця комунікацій, з якою пов'язують термін «хахаганда».",
+  "en": "Solvita Denisa-Liepniece is a Latvian communications scholar associated with the term \"hahaganda\"."
+ },
+ "bio": {
+  "uk": "Солвіта Дениса-Лієпнієце — доцентка Видземського університету прикладних наук у Валмієрі. Вона досліджує стратегічні комунікації та стійкість до дезінформації, з нею пов'язують термін «хахаганда». Пані Солвіта понад 15 років працювала журналісткою на латвійському суспільному телебаченні й радіо. 2020 року була запрошеною дослідницею Єльського університету. За даними Львівського медіафоруму 2026 року, очолює департамент стратегічних комунікацій і координації в Державній канцелярії Латвії.",
+  "en": "Solvita Denisa-Liepniece is an assistant professor at Vidzeme University of Applied Sciences in Valmiera. She studies strategic communication and resilience to disinformation, and the term \"hahaganda\" is associated with her. She worked as a journalist for Latvian public television and radio for more than 15 years. In 2020 she was a visiting fellow at Yale University. According to the 2026 Lviv Media Forum, she heads the strategic communication and coordination department at the State Chancellery of Latvia."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "стратегічні комунікації, дезінформація"
+  ],
+  [
+   "Університет",
+   "Видземський університет прикладних наук"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Denisa"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://macmillan.yale.edu/europe/baltic/person/solvita-denisa-liepniece-0",
+  "quote": "Solvita Denisa-Liepniece is Assistant Professor at Vidzeme University of Applied Sciences in Valmiera, Latvia"
+ },
+ "sources": [
+  {
+   "title": "Єльський університет: Solvita Denisa-Liepniece",
+   "url": "https://macmillan.yale.edu/europe/baltic/person/solvita-denisa-liepniece-0"
+  },
+  {
+   "title": "Львівський медіафорум: Solvita Denisa-Liepniece",
+   "url": "https://conference.lvivmediaforum.com/speakers/solvita-denisa-liepniece"
+  }
+ ],
+ "updated": "2026-12-30"
+}

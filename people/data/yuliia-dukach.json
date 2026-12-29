@@ -1,0 +1,54 @@
+{
+ "slug": "yuliia-dukach",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Юлія Дукач",
+  "en": "Yuliia Dukach"
+ },
+ "sort": {
+  "uk": "Дукач Юлія",
+  "en": "Dukach Yuliia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "фактчекерка й соціологиня, авторка досліджень про дезінформацію",
+  "en": "fact-checker and sociologist, author of disinformation research"
+ },
+ "summary": {
+  "uk": "Юлія Дукач — українська фактчекерка й соціологиня, досліджує дезінформацію в соцмережах.",
+  "en": "Yuliia Dukach is a Ukrainian fact-checker and sociologist who studies disinformation on social media."
+ },
+ "bio": {
+  "uk": "Юлія Дукач — фактчекерка й соціологиня. Восени 2026 року Суспільне представляло її як експертку аналітичної організації Molfar Intelligence Institute. Пані Юлія — авторка досліджень видання Texty.org.ua, зокрема про мережу з 300 TikTok-каналів і про онлайн-насильство проти журналісток у коментарях на YouTube.",
+  "en": "Yuliia Dukach is a fact-checker and sociologist. In autumn 2026 the Ukrainian public broadcaster Suspilne introduced her as an expert of the analytical organisation Molfar Intelligence Institute. She has written studies for the Ukrainian outlet Texty.org.ua, including on a network of 300 TikTok channels and on online abuse of women journalists in YouTube comments."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "дезінформація, журналістика даних"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Dukach"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://texty.org.ua/author/yuliia-dukach/",
+  "quote": "Матеріали автора Yuliia Dukach"
+ },
+ "sources": [
+  {
+   "title": "Texty.org.ua: Юлія Дукач",
+   "url": "https://texty.org.ua/author/julija-dukach/"
+  },
+  {
+   "title": "Суспільне Культура, осінь 2026 року",
+   "url": "https://suspilne.media/culture/1460625-vid-fejkiv-do-algoritmiv-ak-rosia-adaptue-propagandu-za-dopomogou-si/"
+  }
+ ],
+ "updated": "2026-12-30"
+}

@@ -1,0 +1,58 @@
+{
+ "slug": "maksym-kyiak",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Максим Кияк",
+  "en": "Maksym Kyiak"
+ },
+ "sort": {
+  "uk": "Кияк Максим",
+  "en": "Kyiak Maksym"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідник комунікацій, співавтор звіту StratCom Laughs",
+  "en": "communications researcher, co-author of the StratCom Laughs report"
+ },
+ "summary": {
+  "uk": "Максим Кияк — український дослідник, співавтор звіту про гумор у стратегічних комунікаціях StratCom Laughs.",
+  "en": "Maksym Kyiak is a Ukrainian researcher and co-author of StratCom Laughs, a report on humour in strategic communication."
+ },
+ "bio": {
+  "uk": "Максим Кияк — український дослідник, доктор філософії. 2017 року він став співавтором звіту StratCom Laughs, який підготував Центр передового досвіду НАТО зі стратегічних комунікацій: писав про гумор в українських медіа під час російської агресії. За даними Інституту політичних і етнонаціональних досліджень імені Івана Кураса, пан Максим був старшим науковим співробітником цього інституту. Він також співзасновник мережі громадських дипломатів Global Ukrainians.",
+  "en": "Maksym Kyiak is a Ukrainian researcher with a PhD. In 2017 he co-authored StratCom Laughs, a report by the NATO Strategic Communications Centre of Excellence, writing about humour in Ukrainian media during the Russian aggression. According to the Kuras Institute of Political and Ethnic Studies in Kyiv, he was a senior researcher there. He is also a co-founder of Global Ukrainians, a network of public diplomats."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "публічна дипломатія, комунікації"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Kyiak"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://ukraine-analytica.org/author/maksym-kyiak",
+  "quote": "Maksym Kyiak is a Doctor of Philosophy, the Deputy Director in the Central European Institute"
+ },
+ "sources": [
+  {
+   "title": "Інститут імені Івана Кураса: Maksym Kyiak",
+   "url": "https://ipiend.gov.ua/en/employee/maksym-kyiak/"
+  },
+  {
+   "title": "NATO StratCom COE: StratCom Laughs",
+   "url": "https://stratcomcoe.org/publications/stratcom-laughs-in-search-of-an-analytical-framework/201"
+  },
+  {
+   "title": "UA: Ukraine Analytica: Maksym Kyiak",
+   "url": "https://ukraine-analytica.org/author/maksym-kyiak"
+  }
+ ],
+ "updated": "2026-12-30"
+}
