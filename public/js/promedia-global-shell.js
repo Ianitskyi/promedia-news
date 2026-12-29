@@ -129,6 +129,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-primary a:hover,.pm-global-secondary a:hover{color:#e8901a}
 .pm-global-primary a.pm-global-support{padding:7px 14px;border-radius:999px;background:var(--pm-shell-accent);color:var(--pm-shell-ink)}
 .pm-global-primary a.pm-global-support:hover{background:#e8901a;color:#fff}
+.pm-global-footer-nav a.pm-global-footer-support{padding:4px 12px;border-radius:999px;background:var(--pm-shell-accent);color:var(--pm-shell-ink)!important;font-weight:800}
 .pm-global-lang{position:relative;flex:0 0 auto}
 .pm-global-jurisdiction{margin-top:6px;font-size:.85rem;opacity:.75}
 .pm-global-lang>summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:4px;padding:5px 9px;border:1px solid rgba(13,12,92,.18);border-radius:999px;color:var(--pm-shell-ink);font-size:12px;font-weight:700;line-height:1;user-select:none}
@@ -378,7 +379,7 @@ main:focus{outline:none}
           <a href="https://www.linkedin.com/company/promediaukraine" target="_blank" rel="noopener" aria-label="LinkedIn">${socialIcon("linkedin")}</a>
           <a href="https://www.facebook.com/promediaukraine" target="_blank" rel="noopener" aria-label="Facebook">${socialIcon("facebook")}</a>
         </div></div>
-        <nav class="pm-global-footer-nav" aria-label="${A11Y.footer}"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainBase+(lang==="uk"?"/editorial-standards/":"/en/editorial-standards/")}">${t.standards}</a><a href="${mainHome}#contacts">${t.contacts}</a><a href="${mainBase}${pagesPrefix}/support/">${t.support}</a><a href="${mainBase}${legalPrefix}/donation-offer/">${t.donationOffer}</a></nav>
+        <nav class="pm-global-footer-nav" aria-label="${A11Y.footer}"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainBase+(lang==="uk"?"/editorial-standards/":"/en/editorial-standards/")}">${t.standards}</a><a href="${mainHome}#contacts">${t.contacts}</a><a class="pm-global-footer-support" href="${mainBase}${pagesPrefix}/support/">${t.support}</a><a href="${mainBase}${legalPrefix}/donation-offer/">${t.donationOffer}</a></nav>
       </div>
       ${siteMap()}
       <div class="pm-global-partners"><h3>${t.partners}</h3><div class="pm-global-partners-grid">${PARTNERS.map(p=>`<a class="pm-global-partner${p.img?"":" pm-global-partner-text"}" href="${p.href}" target="_blank" rel="noopener">${p.img?`<img loading="lazy" decoding="async" src="https://promedia.report/assets/partners/${p.img}" alt="${p.name}">`:p.name}</a>`).join("")}</div></div>
