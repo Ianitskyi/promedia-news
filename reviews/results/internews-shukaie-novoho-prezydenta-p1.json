@@ -1,0 +1,105 @@
+{
+  "slug": "internews-shukaie-novoho-prezydenta",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T20:13:56.707Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 19 речень (заголовок, лід, текст) і 1 пряму цитату. Відкрилися всі сім посилань із тексту; частину сторінок інструмент віддав зі збереженої копії. Хибних дат, сум чи імен не знайдено. Два речення сильніші за джерело: про підтримку редакцій в 11 областях і про втрату 95% грошей США (це слова самої Internews). Матеріал Scientific American — передрук; оригінал на nature.com знайдено пошуком, але сторінка не відкрилася. Обкладинку перевірено візуально: логотип відповідає підпису й альт-тексту.",
+    "factCheck": [
+      {
+        "claim": "за гроші Європейського Союзу підтримує редакції в 11 областях",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. 11 областей на сторінці Представництва ЄС (22.04.2026) — це умова участі в одному грантовому конкурсі проєкту із дедлайном 11 травня 2026 року. Сторінка не каже, що редакції в усіх цих областях уже отримали підтримку або що проєкт охоплює лише їх.",
+        "sourceUrl": "https://www.eeas.europa.eu/delegations/ukraine/building-stronger-frontline-media-and-informed-communities_en",
+        "fix": "Навесні 2026 року її проєкт FAIR Media Ukraine, який фінансує Європейський Союз, [оголосив грантовий конкурс для редакцій з 11 прифронтових областей](https://www.eeas.europa.eu/delegations/ukraine/building-stronger-frontline-media-and-informed-communities_en), від Харківської до Одеської."
+      },
+      {
+        "claim": "На 2025 рік організація мала отримати від уряду США 126 мільйонів доларів, але втратила 95% цієї суми",
+        "status": "doubtful",
+        "evidence": "Числа збігаються, але журнал подає їх як слова самої Internews («It said…»). У нас це подано як установлений журналом факт.",
+        "sourceUrl": "https://www.scientificamerican.com/article/science-journalism-on-the-ropes-worldwide-as-u-s-aid-cuts-bite/",
+        "fix": "За словами самої організації, на 2025 рік їй виділили 126 мільйонів доларів від уряду США, але 95% цієї суми вона втратила. Про це [писав журнал Nature, а передрукував Scientific American](https://www.scientificamerican.com/article/science-journalism-on-the-ropes-worldwide-as-u-s-aid-cuts-bite/)."
+      },
+      {
+        "claim": "Джині Бурго піде в середині 2027 року; працює в Internews 25 років",
+        "status": "confirmed",
+        "evidence": "Є в оголошенні та в повному описі вакансії.",
+        "sourceUrl": "https://www.internews.org/internews-president",
+        "fix": ""
+      },
+      {
+        "claim": "Прийшла 2001 року віцепрезиденткою з програм, до того шість років в USAID",
+        "status": "confirmed",
+        "evidence": "Біографія на сайті Skoll Foundation.",
+        "sourceUrl": "https://skoll.org/?p=203528",
+        "fix": ""
+      },
+      {
+        "claim": "Вимоги: недержавні кошти, різноманітніше й стійкіше фінансування, керування змінами, авторитет у журналістиці",
+        "status": "confirmed",
+        "evidence": "Усі чотири вимоги є в описі вакансії.",
+        "sourceUrl": "https://phf.tbe.taleo.net/phf04/ats/careers/v2/viewRequisition?org=INTERNEWS&cws=38&rid=2430",
+        "fix": ""
+      },
+      {
+        "claim": "Віддалено зі США, право на роботу, 230–260 тисяч доларів, резюме й лист до 22 січня 2027 року",
+        "status": "confirmed",
+        "evidence": "Є на обох сторінках вакансії.",
+        "sourceUrl": "https://phf.tbe.taleo.net/phf04/ats/careers/v2/viewRequisition?org=INTERNEWS&cws=38&rid=2430",
+        "fix": ""
+      },
+      {
+        "claim": "Internews заснували 1982 року",
+        "status": "confirmed",
+        "evidence": "Є в описі вакансії.",
+        "sourceUrl": "https://phf.tbe.taleo.net/phf04/ats/careers/v2/viewRequisition?org=INTERNEWS&cws=38&rid=2430",
+        "fix": ""
+      },
+      {
+        "claim": "Internews International веде проєкт FAIR Media Ukraine",
+        "status": "confirmed",
+        "evidence": "Підтверджує Представництво ЄС. За даними ІМІ (15.10.2025), партнером проєкту є Media Development Foundation; згадка про партнера бажана, але не обов'язкова.",
+        "sourceUrl": "https://imi.org.ua/en/news/eu-project-to-support-frontline-investigative-reporting-media-in-ukraine-begins",
+        "fix": ""
+      },
+      {
+        "claim": "Internews Ukraine створили 1996 року, вона виросла з проєкту Internews",
+        "status": "confirmed",
+        "evidence": "На сайті організації: ГО створено після завершення проєкту MMC-Internews, який 1993 року запустила Internews Network.",
+        "sourceUrl": "https://internews.ua/en/about",
+        "fix": ""
+      },
+      {
+        "claim": "«Україна завжди була агентом змін»; National Media Talk, Київ, вересень 2024 року",
+        "status": "confirmed",
+        "evidence": "Цитата дослівна, конференція тривала 19–20 вересня 2024 року. У джерелі слова пов'язані з референдумом 1991 року.",
+        "sourceUrl": "https://espreso.tv/suspilstvo-ukrainski-media-e-agentami-zmin-popri-viynu-prezidentka-internews-network",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "писав журнал Scientific American",
+        "fix": "Scientific American позначає матеріал як передрук від 19 лютого 2026 року. Оригінал у Nature: https://www.nature.com/articles/d41586-026-00117-7 (знайдено пошуком за тим самим заголовком; сторінку не вдалося відкрити, тож вміст не звірено). Назвати Nature першим джерелом; посилання замінити на nature.com, якщо редактор відкриє сторінку, інакше лишити Scientific American."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати до цитати, що пані Джині згадувала референдум 1991 року",
+        "why": "Без цього незрозуміло, про які зміни йдеться. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Internews шукає нового президента",
+      "Очільниця Internews Джині Бурго піде з посади 2027 року"
+    ],
+    "illustration": []
+  }
+}
