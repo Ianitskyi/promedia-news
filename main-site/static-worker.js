@@ -1,4 +1,5 @@
 import { autoLanguageTarget, autoLanguageRedirect, withLanguageCookie, pathForLanguage } from "../src/lib/autoLanguage.js";
+import { legacyNewsPath } from "../src/lib/legacyNews.js";
 
 // Мовні версії promedia.report (перша — типова, без префікса). Нова мова з'явилася
 // (наприклад, static/pl/) — допишіть її сюди, і новачків з такою мовою браузера
@@ -21,6 +22,8 @@ export default {
       const [, l = "", section, rest = ""] = legacy;
       const lp = (supported) => (l && supported.includes(l) ? `/${l}` : l ? "/en" : "");
       if (section === "news") {
+        const old = legacyNewsPath(rest);
+        if (old) return Response.redirect(`https://news.promedia.report${old.english && !l ? "/en" : lp(["en", "crh", "de", "pl", "fr", "ja"])}${old.path}`, 301);
         return Response.redirect(`https://news.promedia.report${lp(["en", "crh", "de", "pl", "fr", "ja"])}${rest || "/"}${url.search}`, 301);
       }
       if (section === "contacts") {

@@ -102,7 +102,7 @@
       out.onclick = async () => { await api("/auth/reader/logout", { method: "POST" }); render(); };
       bar.append(out);
     } else {
-      bar.append(el("a", { className: "comments-login", href: `/auth/reader/login?return=${encodeURIComponent(location.pathname + "#comments")}` }, T.login));
+      bar.append(el("a", { className: "comments-login", rel: "nofollow", href: `/auth/reader/login?return=${encodeURIComponent(location.pathname + "#comments")}` }, T.login));
     }
     bar.append(el("a", { className: "comments-link", href: "/rules" }, T.rules));
     app.append(bar);

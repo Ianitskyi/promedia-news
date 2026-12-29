@@ -7,8 +7,9 @@ const source = readFileSync(new URL("../src/routes/public.js", import.meta.url),
   .replace(/^import .*?;\s*/gm, "").replace(/export /g, "");
 const { PRACTICE_TOPICS, viewsVisible } = await import("../src/lib/render.js");
 const { pinActiveSql, pinnedAtSelectSql } = await import("../src/lib/pinning.js");
-const route = new Function("renderHomepage", "ukrainianTypographyReplacer", "PRACTICE_TOPICS", "viewsVisible", "pinActiveSql", "pinnedAtSelectSql", source + "; return handlePublicRoute;")(
-  ({ articles }) => `<html>${articles.length}</html>`, (_key, value) => value, PRACTICE_TOPICS, viewsVisible, pinActiveSql, pinnedAtSelectSql
+const { legacyNewsPath } = await import("../src/lib/legacyNews.js");
+const route = new Function("renderHomepage", "ukrainianTypographyReplacer", "PRACTICE_TOPICS", "viewsVisible", "pinActiveSql", "pinnedAtSelectSql", "legacyNewsPath", source + "; return handlePublicRoute;")(
+  ({ articles }) => `<html>${articles.length}</html>`, (_key, value) => value, PRACTICE_TOPICS, viewsVisible, pinActiveSql, pinnedAtSelectSql, legacyNewsPath
 );
 const longTag = "журналістські розслідування";
 const article = {
