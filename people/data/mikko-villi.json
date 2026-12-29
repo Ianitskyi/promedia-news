@@ -1,0 +1,58 @@
+{
+ "slug": "mikko-villi",
+ "group": "intl",
+ "country": "Фінляндія",
+ "kind": "other",
+ "name": {
+  "uk": "Мікко Віллі",
+  "en": "Mikko Villi"
+ },
+ "sort": {
+  "uk": "Віллі Мікко",
+  "en": "Villi Mikko"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "професор журналістики Університету Ювяскюля",
+  "en": "professor of journalism studies at the University of Jyväskylä"
+ },
+ "summary": {
+  "uk": "Мікко Віллі — професор журналістики в Університеті Ювяскюля у Фінляндії, досліджує медіабізнес і майбутнє журналістики.",
+  "en": "Mikko Villi is a professor of journalism studies at the University of Jyväskylä in Finland who researches the media business and the future of journalism."
+ },
+ "bio": {
+  "uk": "Мікко Віллі — професор журналістики в Університеті Ювяскюля, Фінляндія. Серед тем досліджень — робота медійників, управління медіа, перехід на цифру й аудиторії. Докторський ступінь здобуто 2010 року в Університеті Аалто. Разом із Каорі Хаяші з Токійського університету — автори дослідження про те, чому японські газети довго трималися паперу. Мікко Віллі також співпрацює з Інститутом вивчення журналістики Reuters: це один з авторів розділу про Фінляндію у звіті Digital News Report.",
+  "en": "Mikko Villi is a professor of journalism studies at the University of Jyväskylä, Finland. Research topics include media work, media management, the digital transition and audiences. The doctorate is from Aalto University, 2010. With Kaori Hayashi of the University of Tokyo, Villi wrote a study of why Japanese newspapers held on to print for so long. Villi is also a co-author of the Finland page in the Reuters Institute's Digital News Report."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "журналістика, управління медіа"
+  ],
+  [
+   "Університет",
+   "Університет Ювяскюля"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Villi"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://reutersinstitute.politics.ox.ac.uk/people/mikko-villi",
+  "quote": "Mikko Villi is co-author of the Digital News Report's country page on Finland and Full Professor of Journalism Studies at the University of Jyväskylä"
+ },
+ "sources": [
+  {
+   "title": "Університет Ювяскюля: Mikko Villi",
+   "url": "https://www.jyu.fi/en/people/mikko-villi"
+  },
+  {
+   "title": "Reuters Institute: Mikko Villi",
+   "url": "https://reutersinstitute.politics.ox.ac.uk/people/mikko-villi"
+  }
+ ],
+ "updated": "2026-12-29"
+}

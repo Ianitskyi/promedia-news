@@ -1,0 +1,62 @@
+{
+  "slug": "yomiuri-shimbun",
+  "group": "intl",
+  "country": "Японія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Yomiuri Shimbun",
+    "en": "Yomiuri Shimbun"
+  },
+  "sort": {
+    "uk": "Yomiuri Shimbun",
+    "en": "Yomiuri Shimbun"
+  },
+  "aliases": [
+    "Yomiuri",
+    "読売新聞"
+  ],
+  "match": [
+    "Yomiuri"
+  ],
+  "type": {
+    "uk": "японська щоденна газета",
+    "en": "Japanese daily newspaper"
+  },
+  "summary": {
+    "uk": "Токійська щоденна газета, заснована 1874 року; має найбільший наклад у Японії.",
+    "en": "Tokyo daily founded in 1874, with the largest circulation in Japan."
+  },
+  "bio": {
+    "uk": "Yomiuri Shimbun виходить у Токіо з 2 листопада 1874 року. Газета належить групі Yomiuri Shimbun Holdings, яка має також бейсбольну команду Yomiuri Giants і видавництво. За політичним спрямуванням видання консервативне.\n\nУ серпні 2026 року наклад становив 4,89 мільйона примірників, за даними японського бюро ABC. 2001 року їх було 10,3 мільйона. Цифрову передплату газета продає лише разом із паперовою.",
+    "en": "Yomiuri Shimbun has been published in Tokyo since 2 November 1874. It belongs to the Yomiuri Shimbun Holdings, which also owns the Yomiuri Giants baseball team and a publishing house. Its political stance is conservative.\n\nIn August 2026 its circulation was 4.89 million copies, according to Japan's ABC. In 2001 it was 10.3 million. The paper sells digital access only together with a print subscription."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1874"
+    ],
+    [
+      "Власник",
+      "Yomiuri Shimbun Holdings"
+    ]
+  ],
+  "website": "https://www.yomiuri.co.jp",
+  "wiki": [
+    "en:The Yomiuri Shimbun"
+  ],
+  "sources": [
+    {
+      "title": "Constitutional Revision Research Project: Yomiuri Shimbun",
+      "url": "https://www.crjapan.org/voices/yomiuri-shimbun"
+    },
+    {
+      "title": "Monocle: Yomiuri Shimbun",
+      "url": "https://monocle.com/culture/yomiuri-shimbun-japanese-newspaper/"
+    },
+    {
+      "title": "Reuters Institute: Digital News Report 2025, Japan",
+      "url": "https://reutersinstitute.politics.ox.ac.uk/digital-news-report/2025/japan"
+    }
+  ],
+  "updated": "2026-12-29"
+}

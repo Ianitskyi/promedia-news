@@ -1,0 +1,61 @@
+{
+  "slug": "dainik-bhaskar",
+  "group": "intl",
+  "country": "Індія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Dainik Bhaskar",
+    "en": "Dainik Bhaskar"
+  },
+  "sort": {
+    "uk": "Dainik Bhaskar",
+    "en": "Dainik Bhaskar"
+  },
+  "aliases": [
+    "दैनिक भास्कर"
+  ],
+  "match": [
+    "Dainik Bhaskar"
+  ],
+  "type": {
+    "uk": "індійська щоденна газета мовою гінді",
+    "en": "Indian Hindi-language daily"
+  },
+  "summary": {
+    "uk": "Щоденна газета мовою гінді, виходить під цією назвою з 1958 року; найбільша в Індії за накладом.",
+    "en": "Hindi-language daily published under this name since 1958; the largest in India by circulation."
+  },
+  "bio": {
+    "uk": "Dainik Bhaskar виходить мовою гінді з 1958 року, почалася вона в місті Бхопал. Видає газету компанія D. B. Corp, акції якої торгуються на біржі. Близько 70% компанії, за даними проєкту Media Ownership Monitor, належить родині Агарвал.\n\nУ першому півріччі 2026 року наклад перевищував три мільйони примірників, за даними індійського ABC.",
+    "en": "Dainik Bhaskar has been published in Hindi since 1958 and started in the city of Bhopal. Its publisher is the listed company D. B. Corp. The Agarwal family owns about 70% of it, according to the Media Ownership Monitor.\n\nIn the first half of 2026 its circulation exceeded three million copies, according to India's ABC."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1958"
+    ],
+    [
+      "Власник",
+      "D. B. Corp"
+    ]
+  ],
+  "website": "https://www.bhaskar.com",
+  "wiki": [
+    "en:Dainik Bhaskar"
+  ],
+  "sources": [
+    {
+      "title": "Media Ownership Monitor India: Dainik Bhaskar",
+      "url": "https://india.mom-rsf.org/en/media/detail/outlet/dainik-bhaskar/"
+    },
+    {
+      "title": "Media Ownership Monitor India: The Agarwal Family",
+      "url": "https://india.mom-rsf.org/en/owners/individual-owners/detail/owner/owner/show/the-agarwal-family/"
+    },
+    {
+      "title": "exchange4media: наклади за перше півріччя 2026 року",
+      "url": "https://www.exchange4media.com/media-print-news/abc-circulation-data-2026-who-gained-who-lost-in-indias-newspaper-market-159825.html"
+    }
+  ],
+  "updated": "2026-12-29"
+}

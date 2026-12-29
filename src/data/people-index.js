@@ -6577,6 +6577,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kaori-hayashi",
+    "tag": "Каорі Хаяші",
+    "aliases": [],
+    "name": {
+      "uk": "Каорі Хаяші",
+      "en": "Kaori Hayashi"
+    },
+    "role": {
+      "uk": "дослідниця медіа, виконавча віцепрезидентка Токійського університету",
+      "en": "media scholar and executive vice president of the University of Tokyo"
+    },
+    "summary": {
+      "uk": "Каорі Хаяші — дослідниця медіа й журналістики, професорка й виконавча віцепрезидентка Токійського університету.",
+      "en": "Kaori Hayashi is a scholar of media and journalism, a professor and an executive vice president of the University of Tokyo."
+    }
+  },
+  {
     "slug": "kari-lake",
     "tag": "Карі Лейк",
     "aliases": [
@@ -9087,6 +9104,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Понад шість років відповідав за цифрову трансформацію держави, у січні–липні 2026 року очолював Міноборони.",
       "en": "Led Ukraine's digital transformation for over six years; Minister of Defence from January to July 2026."
+    }
+  },
+  {
+    "slug": "mikko-villi",
+    "tag": "Мікко Віллі",
+    "aliases": [],
+    "name": {
+      "uk": "Мікко Віллі",
+      "en": "Mikko Villi"
+    },
+    "role": {
+      "uk": "професор журналістики Університету Ювяскюля",
+      "en": "professor of journalism studies at the University of Jyväskylä"
+    },
+    "summary": {
+      "uk": "Мікко Віллі — професор журналістики в Університеті Ювяскюля у Фінляндії, досліджує медіабізнес і майбутнє журналістики.",
+      "en": "Mikko Villi is a professor of journalism studies at the University of Jyväskylä in Finland who researches the media business and the future of journalism."
     }
   },
   {

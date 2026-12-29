@@ -4169,6 +4169,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "dainik-bhaskar",
+    "tag": "Dainik Bhaskar",
+    "aliases": [
+      "दैनिक भास्कर"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Індія",
+    "name": {
+      "uk": "Dainik Bhaskar",
+      "en": "Dainik Bhaskar"
+    },
+    "type": {
+      "uk": "індійська щоденна газета мовою гінді",
+      "en": "Indian Hindi-language daily"
+    },
+    "summary": {
+      "uk": "Щоденна газета мовою гінді, виходить під цією назвою з 1958 року; найбільша в Індії за накладом.",
+      "en": "Hindi-language daily published under this name since 1958; the largest in India by circulation."
+    }
+  },
+  {
     "slug": "de-volkskrant",
     "tag": "de Volkskrant",
     "aliases": [
@@ -9570,6 +9592,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Фінансовий портал Yahoo з біржовими даними, новинами й аналітикою.",
       "en": "Yahoo's financial portal with market data, news and analysis."
+    }
+  },
+  {
+    "slug": "yomiuri-shimbun",
+    "tag": "Yomiuri Shimbun",
+    "aliases": [
+      "Yomiuri",
+      "読売新聞"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Японія",
+    "name": {
+      "uk": "Yomiuri Shimbun",
+      "en": "Yomiuri Shimbun"
+    },
+    "type": {
+      "uk": "японська щоденна газета",
+      "en": "Japanese daily newspaper"
+    },
+    "summary": {
+      "uk": "Токійська щоденна газета, заснована 1874 року; має найбільший наклад у Японії.",
+      "en": "Tokyo daily founded in 1874, with the largest circulation in Japan."
     }
   },
   {

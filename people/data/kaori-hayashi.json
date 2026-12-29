@@ -1,0 +1,58 @@
+{
+ "slug": "kaori-hayashi",
+ "group": "intl",
+ "country": "Японія",
+ "kind": "other",
+ "name": {
+  "uk": "Каорі Хаяші",
+  "en": "Kaori Hayashi"
+ },
+ "sort": {
+  "uk": "Хаяші Каорі",
+  "en": "Hayashi Kaori"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідниця медіа, виконавча віцепрезидентка Токійського університету",
+  "en": "media scholar and executive vice president of the University of Tokyo"
+ },
+ "summary": {
+  "uk": "Каорі Хаяші — дослідниця медіа й журналістики, професорка й виконавча віцепрезидентка Токійського університету.",
+  "en": "Kaori Hayashi is a scholar of media and journalism, a professor and an executive vice president of the University of Tokyo."
+ },
+ "bio": {
+  "uk": "Каорі Хаяші — професорка медіа й журналістики в Токійському університеті. З 2021 року вона його виконавча віцепрезидентка, відповідає за міжнародні зв'язки й різноманіття. До науки працювала журналісткою в токійському бюро Reuters. Пані Каорі очолює Японську асоціацію досліджень медіа, журналістики й комунікацій. Серед її книжок — «Недовіра до медіа» (2017) і «Вивчення медіа з погляду гендеру» (2023, у співавторстві).",
+  "en": "Kaori Hayashi is a professor of media and journalism studies at the University of Tokyo. Since 2021 she has been its executive vice president, responsible for global affairs and diversity. Before academia she worked as a journalist at the Reuters bureau in Tokyo. She is president of the Japan Association for Media, Journalism and Communication Studies. Her books include Distrust in Media (2017) and Media Studies from Gender Perspective (2023, co-edited)."
+ },
+ "facts": [
+  [
+   "Сфера",
+   "журналістика, медіаіндустрія, гендер"
+  ],
+  [
+   "Університет",
+   "Токійський університет"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Hayashi"
+  ]
+ },
+ "nameEvidence": {
+  "url": "https://www.tokyoforum.tc.u-tokyo.ac.jp/en/speaker/2026_speaker_25.html",
+  "quote": "Kaori Hayashi is Executive Vice President of the University of Tokyo, where she leads efforts to promote globalization and diversity on campus"
+ },
+ "sources": [
+  {
+   "title": "Tokyo Forum 2026: Kaori Hayashi",
+   "url": "https://www.tokyoforum.tc.u-tokyo.ac.jp/en/speaker/2026_speaker_25.html"
+  },
+  {
+   "title": "Researchmap: Kaori Hayashi",
+   "url": "https://researchmap.jp/hayashik"
+  }
+ ],
+ "updated": "2026-12-29"
+}
