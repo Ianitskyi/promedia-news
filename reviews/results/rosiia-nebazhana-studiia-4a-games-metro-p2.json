@@ -1,0 +1,110 @@
+{
+  "slug": "rosiia-nebazhana-studiia-4a-games-metro",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T19:48:13.390Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Усі зауваження першого проходу враховано: речення про юристів прибрано, додано посилання про засновників, вирок і сюжет, пояснення статусу підкріплене Inven Global. Нові й змінені речення підтверджено сторінками за посиланнями. Обов'язкових правок немає. WebFetch здебільшого повертає переказ сторінки, тому дослівно звірено лише короткі фрагменти. Plaion і «Верстку» цього разу не відкривано: ці твердження звірив перший прохід.",
+    "factCheck": [
+      {
+        "claim": "4A Games заснували 2005 року троє вихідців із київської студії GSC Game World; 2014 року головний офіс переїхав на Мальту",
+        "status": "confirmed",
+        "evidence": "Embracer Group: «founded by three alumni developers of GSC Game World in Kyiv, Ukraine in 2005»; 2014 року штаб-квартиру перенесено до Сліми, Мальта. Про S.T.A.L.K.E.R. на цій сторінці немає; зв'язок GSC зі S.T.A.L.K.E.R. 2 згадує dev.ua.",
+        "sourceUrl": "https://embracer.com/release/embracer-group-acquires-4a-games/",
+        "fix": ""
+      },
+      {
+        "claim": "У 2023 році Глуховського заочно засудили до восьми років колонії за «фейки» про армію",
+        "status": "confirmed",
+        "evidence": "«Новая газета Европа», 07.08.2023: заочний вирок Басманного суду Москви, вісім років колонії.",
+        "sourceUrl": "https://novayagazeta.eu/articles/2023/08/07/sud-zaochno-prigovoril-pisatelia-dmitriia-glukhovskogo-k-8-godam-kolonii-po-delu-o-feikakh-news",
+        "fix": ""
+      },
+      {
+        "claim": "Дія в московському метро після ядерної війни, де владу захопив диктаторський режим",
+        "status": "confirmed",
+        "evidence": "Видання: після ядерної війни метро опиняється під контролем Новорейху на чолі з фюрером Хантером, режим тримається на пропаганді й страху. «Диктаторський режим» — коректне узагальнення.",
+        "sourceUrl": "https://novayagazeta.eu/articles/2026/12/29/v-rossii-priznali-nezhelatelnoi-ukrainskuiu-studiiu-razrabotavshuiu-seriiu-igr-metro-po-romanam-glukhovskogo-news",
+        "fix": ""
+      },
+      {
+        "claim": "Статус забороняє росіянам брати участь у діяльності студії та поширювати її матеріали",
+        "status": "confirmed",
+        "evidence": "Inven Global прямо називає обидві заборони. Посилання на цю сторінку стоїть у попередньому реченні абзацу, тож повторювати його не треба.",
+        "sourceUrl": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+        "fix": ""
+      },
+      {
+        "claim": "Причин у реєстрі немає",
+        "status": "confirmed",
+        "evidence": "Inven Global: «The entry gives no reason for the decision.»",
+        "sourceUrl": "https://www.invenglobal.com/articles/30612/russia-labels-metro-studio-4a-games-undesirable-ahead-of-metro-2039",
+        "fix": ""
+      },
+      {
+        "claim": "Рішення ухвалено 17 грудня, запис у реєстрі помічено 29 грудня",
+        "status": "confirmed",
+        "evidence": "«Медіазона»: генпрокуратура ухвалила рішення 17 грудня; матеріал від 29 грудня.",
+        "sourceUrl": "https://zona.media/news/2026/12/29/metro",
+        "fix": ""
+      },
+      {
+        "claim": "Російського озвучення й субтитрів, за даними dev.ua, не буде",
+        "status": "confirmed",
+        "evidence": "dev.ua це повідомляє; атрибуція правильна.",
+        "sourceUrl": "https://dev.ua/news/u-rf-vyznaly-nebazhanoiu-4a-games-1798551031",
+        "fix": ""
+      },
+      {
+        "claim": "Більшість команди працює з Києва та інших місць в Україні",
+        "status": "confirmed",
+        "evidence": "Лист: «from our office in Kyiv and remotely across Ukraine». Уточнення першого проходу враховано.",
+        "sourceUrl": "https://www.4a-games.com.mt/4a-dna/2026/4/16/metro-2039-a-letter-to-our-community",
+        "fix": ""
+      },
+      {
+        "claim": "«Але тепер війна — наша реальність»; Глуховський критикує вторгнення й живе в еміграції",
+        "status": "confirmed",
+        "evidence": "Лист: «But now war is our reality.»; письменника названо відвертим критиком вторгнення, який живе в еміграції.",
+        "sourceUrl": "https://www.4a-games.com.mt/4a-dna/2026/4/16/metro-2039-a-letter-to-our-community",
+        "fix": ""
+      },
+      {
+        "claim": "GSC Game World оголошено небажаною в листопаді 2025 року; звинувачення в підтримці ЗСУ та «русофобському контенті»",
+        "status": "confirmed",
+        "evidence": "Повідомлення російської генпрокуратури від 18.11.2025: «финансовая поддержка ВСУ», «агрессивный русофобский контент». У тексті це подано як звинувачення.",
+        "sourceUrl": "https://epp.genproc.gov.ru/ru/gprf/mass-media/news/main/e6367602/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "За бажанням: додати до рядка «За матеріалами» повідомлення генпрокуратури РФ про GSC Game World.",
+        "why": "На нього є посилання в тексті, а в переліку джерел його немає. Випуску не блокує."
+      },
+      {
+        "suggestion": "У перекладах зберегти в заголовку «українського». EN: Russia declares Ukrainian game developer 4A Games “undesirable”.",
+        "why": "Географічний контекст має бути зрозумілим із заголовка. Український заголовок погоджено, не змінювати."
+      }
+    ],
+    "headlineOptions": [
+      "Росія оголосила небажаним українського розробника ігор 4A Games",
+      "Росія оголосила небажаною українську студію 4A Games, яка створила Metro"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Файл metro-2039-stranger-4a-games.jpg переглянуто: озброєна людина в шоломі й протигазі серед затопленої місцевості. Темі та альт-тексту відповідає. Що це саме Чужинець, окремо не звірено.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Сайт 4A Games"
+      }
+    ]
+  }
+}
