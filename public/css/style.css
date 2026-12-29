@@ -1900,3 +1900,15 @@ html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { 
 .article-soundtrack__body { padding: 0 18px 12px; }
 .article-soundtrack__body > p:first-child { margin-top: 0; }
 .article-soundtrack__body .article-video { margin-left: 0; margin-right: 0; }
+
+/* ---------- Пожертва через WayForPay (2026-12-29) ---------- */
+.pm-donate { margin: 28px 0; padding: 20px 22px; border-radius: 14px; background: #fff8ec; border: 1px solid #ffd79a; }
+.pm-donate h2 { margin: 0 0 6px; font-size: 19px; line-height: 1.25; color: var(--ink); }
+.pm-donate p { margin: 0 0 14px; font-size: 15px; line-height: 1.5; color: var(--ink); }
+.pm-donate-btn { display: inline-block; padding: 11px 24px; border-radius: 999px; background: #ffac33; color: #0d0c5c; font-weight: 800; text-decoration: none; }
+.pm-donate-btn:hover, .pm-donate-btn:focus-visible { background: #e8901a; color: #fff; }
+.pm-donate--sidebar { margin: 0 0 18px; padding: 14px 16px; }
+.pm-donate--sidebar h2 { font-size: 15px; }
+.pm-donate--sidebar p { font-size: 13px; margin-bottom: 10px; }
+.pm-donate--sidebar .pm-donate-btn { padding: 8px 18px; font-size: 14px; }
+@media (max-height: 940px) { .pm-donate--sidebar p { display: none; } }
