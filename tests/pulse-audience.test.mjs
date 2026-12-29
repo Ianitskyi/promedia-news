@@ -101,3 +101,18 @@ test("Facebook та Instagram: без дозволу на статистику �
   assert.deepEqual((await get("instagram")).totals, { interactions: 9, profile_link_taps: 9, views: 9 });
   assert.equal((await get("instagram")).error, null);
 });
+
+test("Bluesky: підписники й взаємодії лише дописів попередньої доби, без чужих репостів", async () => {
+  const d1 = fakeD1();
+  const date = new Date().toISOString().slice(0, 10);
+  const y = new Date(Date.parse(date) - 86400_000).toISOString().slice(0, 10);
+  const item = (day, likeCount, extra = {}) => ({ post: { record: { createdAt: `${day}T10:00:00Z` }, likeCount, repostCount: 1, replyCount: 0, quoteCount: 0 }, ...extra });
+  const fetchImpl = async (u) => {
+    if (!String(u).startsWith("https://public.api.bsky.app/")) return { ok: false, status: 400, json: async () => ({}) };
+    return { ok: true, json: async () => String(u).includes("getProfile") ? { followersCount: 12 } : { feed: [item(date, 50), item(y, 2), item(y, 3), item(y, 99, { reason: {} })] } };
+  };
+  await collectSocial(d1, { date, telegram: async () => 1, fetchImpl });
+  const b = (await socialReport(d1, 28)).platforms.find((p) => p.platform === "bluesky");
+  assert.deepEqual([b.followers, b.totals.posts, b.totals.likes, b.totals.reposts, b.error], [12, 2, 5, 2, null]);
+  assert.equal(b.totals.views, undefined);
+});
