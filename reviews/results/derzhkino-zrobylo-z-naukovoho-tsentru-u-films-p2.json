@@ -1,0 +1,100 @@
+{
+  "slug": "derzhkino-zrobylo-z-naukovoho-tsentru-u-films",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-29T20:14:56.670Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкові зауваження першого проходу враховано. Лишилася одна змістова правка: речення про суди 2024 року точніше розділити на апеляцію й касацію, бо сторінка Суспільного прямо пов'язує висновок про право на оскарження з апеляцією. Ще треба додати Суспільне до переліку джерел. Переглянуто 24 речення (із заголовком, лідом і підписом) та 1 пряму цитату. Сторінку Суспільного прочитано лише через WebFetch у переказі (пряме завантаження дало 403), сторінку фото на Вікісховищі відкрити не вдалося.",
+    "factCheck": [
+      {
+        "claim": "апеляція й касація вирішили, що той не має права оскаржувати власну реорганізацію",
+        "status": "doubtful",
+        "evidence": "Сильніше за вказане джерело щодо касації. За переказом сторінки Суспільного, про відсутність права на оскарження сказала апеляція в липні 2024 року; касація в листопаді відхилила скаргу, а такий зміст її рішення подано як оцінку Довженко-Центру. «Детектор медіа» приписує цей висновок і касації, тож по суті помилки немає, але посилання не те. Заміна нижче тримається на самому Суспільному.",
+        "sourceUrl": "https://suspilne.media/culture/883969-risenna-sudu-sodo-dovzenko-centru-u-derzkino-zaavili-so-nakaz-pro-reorganizaciu-uze-davno-vtrativ-cinnist/",
+        "fix": "У липні 2023 року суд першої інстанції став на бік архіву. Але 2024 року апеляція [вирішила](https://suspilne.media/culture/883969-risenna-sudu-sodo-dovzenko-centru-u-derzkino-zaavili-so-nakaz-pro-reorganizaciu-uze-davno-vtrativ-cinnist/), що Довженко-Центр не має права оскаржувати власну реорганізацію, а касація відхилила його скаргу."
+      },
+      {
+        "claim": "Суд першої інстанції став на бік архіву",
+        "status": "confirmed",
+        "evidence": "Липень 2023 року, наказ визнано незаконним. Дату варто назвати: рішення було вже після того, як Держкіно визнало наказ нечинним.",
+        "sourceUrl": "https://suspilne.media/culture/883969-risenna-sudu-sodo-dovzenko-centru-u-derzkino-zaavili-so-nakaz-pro-reorganizaciu-uze-davno-vtrativ-cinnist/",
+        "fix": ""
+      },
+      {
+        "claim": "У червні 2023 року агентство визнало ці накази такими, що втратили чинність",
+        "status": "confirmed",
+        "evidence": "ІМІ: рішення від 28.06.2023, ідеться і про реорганізацію, і про передання повноважень Науковому центру.",
+        "sourceUrl": "https://imi.org.ua/news/derzhkino-vyznalo-nechynnym-nakaz-pro-reorganizatsiyu-dovzhenko-tsentru-i53760",
+        "fix": ""
+      },
+      {
+        "claim": "судячи з коду, агентство не створило нову юридичну особу, а перейменувало наявний центр",
+        "status": "confirmed",
+        "evidence": "Код 37930718 однаковий на статуті та в YouControl (копія від 16.10.2026, назва ще стара). Подано як висновок із коду, застереження достатнє.",
+        "sourceUrl": "https://youcontrol.com.ua/catalog/company_details/37930718/",
+        "fix": ""
+      },
+      {
+        "claim": "У його повідомленні про це не сказано",
+        "status": "confirmed",
+        "evidence": "У тексті Держкіно ні Наукового центру, ні перейменування немає.",
+        "sourceUrl": "https://usfa.gov.ua/derzhkino-stvoryuye-u-films-ukrainian-films-derzhavnu-ustanovu-z-prosuvannya-ta-populyaryzatsiyi-ukrayinskoho-kino/",
+        "fix": ""
+      },
+      {
+        "claim": "Завдання, гроші, керівник і радниця U.Films",
+        "status": "confirmed",
+        "evidence": "Усе є в повідомленні Держкіно; «сприятиме їхньому прокату за кордоном» відповідає «сприянню міжнародній дистрибуції».",
+        "sourceUrl": "https://usfa.gov.ua/derzhkino-stvoryuye-u-films-ukrainian-films-derzhavnu-ustanovu-z-prosuvannya-ta-populyaryzatsiyi-ukrayinskoho-kino/",
+        "fix": ""
+      },
+      {
+        "claim": "Осіпов називав German Films і Unifrance взірцями; цитата про «місток»",
+        "status": "confirmed",
+        "evidence": "Звірено з текстом сторінки, цитата дослівна.",
+        "sourceUrl": "https://usfa.gov.ua/press-center/andriy-osipov-golova-derzhavnogo-agentstva-ukrainy-z-pytan-kino-ukrainske-kino-sogodni-vykhodyt-i14612",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "що той не має права",
+        "problem": "«Той» після «суд», «архів», «апеляція й касація» читається не одразу.",
+        "fix": "що Довженко-Центр не має права"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерела називаємо повністю",
+        "fragment": "За матеріалами Держкіно, YouControl, Укрінформу, Інституту масової інформації та hromadske",
+        "fix": "Додати Суспільне: «За матеріалами Держкіно, YouControl, Укрінформу, Інституту масової інформації, Суспільного та [hromadske](https://hromadske.ua/lifestyle/276716-v-ukrayini-stvoryly-derzavnu-ustanovu-ufilms-dlia-prosuvannia-ukrayinskoho-kino), де ми помітили новину»."
+      },
+      {
+        "rule": "Погодження конкретного зображення",
+        "fragment": "Підпис обкладинки: Андрій Халпахчі на 41-му кінофестивалі «Молодість».",
+        "fix": "Файл переглянуто: на бейджі ім'я Халпахчі й «molodist 41», підпис відповідає кадру. Автора й ліцензію назвав редактор, на Вікісховищі їх не звірено. У попередньому перегляді показати редакторові саме цей кадр із підписом."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Держкіно зробило з наукового центру установу для просування кіно",
+        "fix": "Український заголовок не змінювати. EN: Ukraine's State Film Agency turns research centre into body promoting Ukrainian cinema."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Перед цитатою можна додати: «Тоді пан Андрій казав, що установу створять, виділивши кілька структурних підрозділів».",
+        "why": "Є в тому ж інтерв'ю від 7 лютого; показує, що спершу план описували інакше, ніж випливає з коду на статуті. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Держкіно зробило з наукового центру установу для просування кіно",
+      "Держкіно перетворило Науковий центр кінематографії на U.Films"
+    ],
+    "illustration": []
+  }
+}
