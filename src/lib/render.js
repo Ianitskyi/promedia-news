@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261229d1";
+const ASSET_V = "20261229w1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2811,7 +2811,7 @@ function donateCard(lang, placement) {
   return `<aside class="pm-donate pm-donate--${placement}" aria-label="${escapeHtml(pick(DONATE_COPY.title, lang))}">
     <h2>${escapeHtml(pick(DONATE_COPY.title, lang))}</h2>
     <p>${escapeHtml(text)}</p>
-    <a class="pm-donate-btn" href="${DONATE_URL}" target="_blank" rel="noopener" data-donate="${placement}">${escapeHtml(pick(DONATE_COPY.btn, lang))}</a>
+    <a class="pm-donate-btn" href="${DONATE_URL}" data-donate="${placement}">${escapeHtml(pick(DONATE_COPY.btn, lang))}</a>
   </aside>`;
 }
 

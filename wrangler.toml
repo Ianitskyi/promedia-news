@@ -55,6 +55,8 @@ crons = ["*/5 * * * *", "17 3 * * *"]
 # Звичайні (не секретні) змінні. Їх треба тримати тут: змінні, додані лише в панелі
 # Cloudflare, стираються під час кожного деплою з репозиторію (07–12.12.2026 так зник BLUESKY_HANDLE).
 [vars]
+# Мерчант WayForPay для пожертв (src/lib/donate.js). Секретний ключ — лише Worker secret WFP_SECRET_KEY.
+WFP_MERCHANT = "promedia_report"
 BLUESKY_HANDLE = "promedia.report"
 # Вхід читачів через спільний акаунт ПроМедіа (П3). Відкриті значення, не секрети.
 # Секрет клієнта READER_OAUTH_CLIENT_SECRET задається лише як Worker secret у Cloudflare.
