@@ -4373,6 +4373,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "jeanne-bourgault",
+    "tag": "Джині Бурго",
+    "aliases": [],
+    "name": {
+      "uk": "Джині Бурго",
+      "en": "Jeanne Bourgault"
+    },
+    "role": {
+      "uk": "президентка міжнародної організації Internews",
+      "en": "President and CEO of Internews"
+    },
+    "summary": {
+      "uk": "Очолює Internews, міжнародну організацію підтримки незалежних медіа. Залишить посаду в середині 2027 року.",
+      "en": "Heads Internews, an international organisation supporting independent media. She will step down in mid-2027."
+    }
+  },
+  {
     "slug": "jinny-howe",
     "tag": "Джинні Гау",
     "aliases": [],

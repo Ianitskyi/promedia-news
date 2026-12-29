@@ -1,0 +1,62 @@
+{
+ "slug": "jeanne-bourgault",
+ "group": "intl",
+ "country": "США",
+ "kind": "manager",
+ "name": {
+  "uk": "Джині Бурго",
+  "en": "Jeanne Bourgault"
+ },
+ "sort": {
+  "uk": "Бурго Джині",
+  "en": "Bourgault Jeanne"
+ },
+ "role": {
+  "uk": "президентка міжнародної організації Internews",
+  "en": "President and CEO of Internews"
+ },
+ "summary": {
+  "uk": "Очолює Internews, міжнародну організацію підтримки незалежних медіа. Залишить посаду в середині 2027 року.",
+  "en": "Heads Internews, an international organisation supporting independent media. She will step down in mid-2027."
+ },
+ "bio": {
+  "uk": "Джині Бурго — президентка й генеральна директорка Internews, міжнародної організації підтримки незалежних медіа. Прийшла туди 2001 року віцепрезиденткою з програм.\n\nДо того шість років працювала в Агентстві США з міжнародного розвитку (USAID), три з них — у посольстві США в Москві. Була радницею медійних програм у повоєнному Косові.\n\nУ вересні 2024 року виступала в Києві на конференції National Media Talk. Посаду президентки залишить у середині 2027 року."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Internews"
+  ],
+  [
+   "В Internews",
+   "з 2001 року"
+  ]
+ ],
+ "photo": {
+  "url": "https://news.promedia.report/img/news/jeanne-bourgault-portret.jpg",
+  "author": "",
+  "license": "",
+  "licenseUrl": "",
+  "sourceUrl": "https://nsquare.org/person/jeanne-bourgault/",
+  "sourceName": "N Square"
+ },
+ "nameEvidence": {
+  "url": "https://espreso.tv/suspilstvo-ukrainski-media-e-agentami-zmin-popri-viynu-prezidentka-internews-network",
+  "quote": "Джині Бурго, президентка Internews Network, на конференції National Media Talk"
+ },
+ "sources": [
+  {
+   "title": "Internews: We're Hiring: President of Internews",
+   "url": "https://www.internews.org/internews-president"
+  },
+  {
+   "title": "Skoll Foundation: Jeanne Bourgault",
+   "url": "https://skoll.org/?p=203528"
+  },
+  {
+   "title": "Еспресо: Українські медіа є агентами змін, попри війну",
+   "url": "https://espreso.tv/suspilstvo-ukrainski-media-e-agentami-zmin-popri-viynu-prezidentka-internews-network"
+  }
+ ],
+ "updated": "2026-12-29"
+}
