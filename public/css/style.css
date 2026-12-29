@@ -538,8 +538,9 @@ img { max-width: 100%; }
   .org-header-main { min-height: 68px; padding: 4px 14px; gap: 10px; }
   .org-logo { width: 105px; height: 56px; }
   .org-lang-select a { padding: 4px 7px; font-size: 10px; }
-  .hero { padding: 28px 16px 4px; }
-  .wrap { padding: 18px 16px; }
+  .hero { padding: 28px 18px 4px; }
+  /* Поле 18px — однакове на всіх сторінках, як у шапці й на головній (29.12.2026). */
+  .wrap { padding: 18px; }
   .news-lead { gap: 14px; margin-bottom: 34px; }
   .news-lead-side, .article-grid { grid-template-columns: 1fr; gap: 14px; }
   .article-card--hero { min-height: 430px; }
@@ -1459,9 +1460,9 @@ a.article-tag:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px
 .article-cover-figure .article-cover { margin-bottom: 0; }
 .article-body .article-figure img { display: block; margin: 0; }
 @media (max-width: 620px) {
-  .article-body .article-figure--chart { margin-left: -16px; margin-right: -16px; }
+  .article-body .article-figure--chart { margin-left: -18px; margin-right: -18px; }
   .article-body .article-figure--chart img { width: 100%; max-width: none; border-radius: 0; }
-  .article-body .article-figure--chart .article-caption { padding: 0 16px; }
+  .article-body .article-figure--chart .article-caption { padding: 0 18px; }
 }
 .article-caption { margin: 7px 0 0; font-family: var(--sans); font-size: 12.5px; font-style: normal; line-height: 1.45; color: var(--muted); }
 .article-caption a { color: inherit; text-decoration: underline; text-underline-offset: 2px; }

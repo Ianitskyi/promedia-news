@@ -420,3 +420,11 @@ body.homepage .pm-projects-strip .pm-projects-all { display: none !important; }
     fill: currentColor !important;
 }
 
+/* Phones: the same side margin everywhere — 18px, as in the shared header and on news.promedia.report
+   (was 12px), so text stays readable with a thick case or a chipped edge (owner, 29.12.2026). */
+@media (max-width: 767px) {
+    body main.container,
+    body main .container { padding-left: 18px; padding-right: 18px; }
+    body main .pm-projects-strip > .container { padding-right: 0; }
+    body.homepage .pm-formats-nav { padding-right: 18px; }
+}
