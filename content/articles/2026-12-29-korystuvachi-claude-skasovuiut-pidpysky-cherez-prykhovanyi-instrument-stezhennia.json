@@ -1,0 +1,55 @@
+{
+  "slug": "korystuvachi-claude-skasovuiut-pidpysky-cherez-prykhovanyi-instrument-stezhennia",
+  "title": "Користувачі Claude скасовують підписки через прихований інструмент стеження, — Axios",
+  "excerpt": "Компанія Anthropic каже, що ловила шахраїв і не читала чатів. Тест уже вимкнено.",
+  "bodyMd": "Частина користувачів ШІ-помічника Claude відмовляється від платних підписок: у його застосунку для комп'ютерів знайшли інструмент стеження, про який компанія Anthropic не попереджала.\n\nПро це 29 грудня [повідомило](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool) американське видання Axios. Серед обурених — розробники, керівники з кібербезпеки й активні користувачі. Скільки людей скасували підписку, Axios не пише.\n\nЖурналісти видання самі вивчили код застосунків для Mac і Windows. Інструмент під назвою Umber Finch міг визначити унікальний ідентифікатор комп'ютера, перевірити, чи заблоковано екран і чи зашифровано диск. Ще він міг протягом п'яти секунд рахувати натискання клавіш і рухи миші в Claude. Які саме клавіші натискають, код [не фіксував](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic), пише видання The Next Web з посиланням на розробників, які його дослідили. Способу відмовитися від перевірки Axios не знайшло.\n\n==«Довіра. Заробляється краплями. Втрачається відрами»==, — так відреагував у соцмережі X **Джордж Курц**, керівник компанії з кібербезпеки CrowdStrike. Його слова наводить Axios.\n\nAnthropic [пояснює](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude), що шукала тих, хто масово створює фальшиві акаунти й перепродує їх. За словами компанії, тест тривав із 15 до 27 грудня й охопив менш ніж 10% особистих акаунтів у застосунку, безплатних і платних. Корпоративних тарифів Team і Enterprise він не стосувався.\n\nКомпанія запевняє, що не читала чатів, документів і набраного тексту. Водночас вона визнає, що збирала, зокрема, ідентифікатори пристроїв, дані про VPN, часовий пояс і країну, а код був ширшим, ніж потребував тест. Про підрахунок натискань у її поясненні не згадано.\n\nТест вимкнено для всіх. Зібрані дані Anthropic обіцяє видалити, крім тих, які мусить зберігати за законом. Щоб прибрати неактивний код, компанія радить оновити застосунок. Схожий тест був і в застосунках для iOS та Android, його теж вимкнули.\n\nЧиї саме комп'ютери перевіряли і які дані компанія справді отримала, невідомо, зазначає Axios. За даними видання, цього року Anthropic уже вдруге прибирає приховане стеження після критики. У липні йшлося про тест, спрямований на тих, хто користувався Claude з Китаю.\n\n---\n\n*Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами [Axios](https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool), [Anthropic](https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude) і [The Next Web](https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic).*\n\n*Цитату перекладено з англійської.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "Claude",
+    "Anthropic",
+    "Axios"
+  ],
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "image",
+  "revision": "2026-12-29-v1",
+  "preparedAt": "2026-12-29",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«29 грудня», «протягом п'яти секунд рахувати натискання клавіш» — https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool; «тест тривав із 15 до 27 грудня», «менш ніж 10% особистих акаунтів» — https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude; «не фіксував» — https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic. Сторінки прочитано через переказ WebFetch"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Масштаб не перебільшено: «Скільки людей скасували підписку, Axios не пише»; можливості коду відділено від зібраного: «які дані компанія справді отримала, невідомо»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Оригінал Axios https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool і пояснення самої компанії https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Частина користувачів ШІ-помічника Claude», «керівник компанії з кібербезпеки CrowdStrike»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "George Kurtz, CEO CrowdStrike — https://www.axios.com/2026/12/29/anthropic-backlash-claude-secret-tracking-tool; у тексті «керівник компанії з кібербезпеки CrowdStrike»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура; єдина цитата в лапках з атрибуцією: «Його слова наводить Axios»"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/claude-logo-cover.jpg",
+    "sourceUrl": "https://www.anthropic.com/press-kit",
+    "licence": "логотип з офіційного пресзбірника компанії в новині про цю компанію (правило Андрія Яніцького, 17.12.2026)",
+    "alt": "Логотип Claude на білому тлі",
+    "altEn": "Claude logo on a white background",
+    "altCrh": "Beyaz fonda Claude logotipi",
+    "caption": {
+      "uk": "Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit)."
+    }
+  }
+}
