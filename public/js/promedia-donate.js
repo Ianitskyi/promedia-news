@@ -64,10 +64,11 @@
     var box = el("div", { class: "pmd", role: "dialog", "aria-modal": "true", "aria-labelledby": "pmd-title" });
     var x = el("button", { class: "pmd-x", type: "button", "aria-label": t.close }, "×");
     box.append(x, el("h2", { id: "pmd-title" }, t.title), el("p", null, t.lead));
-    var monthly = !!opts.monthly, amount = 500, own = false;
+    // За замовчуванням пропонуємо щомісячну пожертву (рішення Андрія, 29.12.2026).
+    var monthly = opts.monthly !== false, amount = 500, own = false;
     var tabs = el("div", { class: "pmd-tabs", role: "group" });
     var bOnce = el("button", { type: "button" }, t.once), bMon = el("button", { type: "button" }, t.monthly);
-    tabs.append(bOnce, bMon);
+    tabs.append(bMon, bOnce);
     var amounts = el("div", { class: "pmd-amounts", role: "group" });
     var a500 = el("button", { type: "button" }), a1000 = el("button", { type: "button" });
     var ownWrap = el("label", { class: "pmd-own" });
@@ -140,7 +141,7 @@
     };
     render();
     document.body.appendChild(back);
-    (monthly ? bMon : a500).focus();
+    a500.focus();
   }
   window.PMDonate = { open: open, fallbackUrl: FALLBACK };
 })();
