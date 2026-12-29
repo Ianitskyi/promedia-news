@@ -53,6 +53,7 @@ export const RULES = {
   "evergreen-promo": "«Читайте також» веде на коротку новину — краще ставити довгий, постійно актуальний текст (статтю, пояснення, гайд) (рішення Андрія Яніцького, 16.12.2026)",
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
   "brand-tag": "У тексті згадано організацію чи медіа з досьє на brands.promedia.report, але немає тегу з назвою бренду — без тегу блок «Бренди в матеріалі» під новиною не з'являється (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC)",
+  "usd-equivalent": "Сума в гривнях в англійській версії без еквівалента в доларах США: «304 billion hryvnias (about $6.8 billion)», курс НБУ на день публікації (рішення Андрія Яніцького, 29.12.2026)",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 // Правила, яких система навчилася сама (src/data/auto-rules.js, 16.12.2026).
@@ -157,6 +158,19 @@ export function brandsWithoutTag(a) {
 
 // Опис обкладинки трьома мовами (рішення Андрія Яніцького, 22.12.2026): лише зауваження, публікацію не блокує.
 export const COVER_ALT_SINCE = "2026-12-22";
+
+// Гривні в англійській версії — обов'язково з доларами (рішення Андрія Яніцького, 29.12.2026). Дивимося абзац за абзацом:
+// якщо сума повторюється в тому самому абзаці, досить одного еквівалента. Для файлів, датованих від 30.12.2026.
+export const USD_EQUIVALENT_SINCE = "2026-12-30";
+const UAH_AMOUNT = /(?:UAH|₴)\s?\d[\d.,]*|\d[\d.,]*(?:[\s-](?:thousand|million|billion|trillion))?[\s-](?:hryvnias?|hryvnyas?|UAH)\b/i;
+export function hryvniaWithoutUsd(text) {
+  const main = String(text || "").split(/\n---\n/)[0].replace(/\]\([^)]*\)/g, "]");
+  for (const p of main.split(/\n\s*\n/)) {
+    const m = p.match(UAH_AMOUNT);
+    if (m && !/\$\s?\d/.test(p)) return m[0];
+  }
+  return "";
+}
 
 export function lintArticle(a, { file = "", linkedArticles = null, now = null } = {}) {
   const issues = [];
@@ -315,6 +329,15 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
   if ((c.url || c.remoteUrl || c.commonsFile) && !(articleDate && articleDate < COVER_ALT_SINCE)) {
     const noAlt = ["alt", "altEn", "altCrh"].filter(k => !String(c[k] || "").trim());
     if (noAlt.length) add("cover-alt", "warning", "", `бракує: ${noAlt.map(k => "cover." + k).join(", ")}`);
+  }
+
+  // Гривні в англійській версії — з доларами.
+  if (String(file || "").split("/").pop().slice(0, 10) >= USD_EQUIVALENT_SINCE) {
+    const uah = hryvniaWithoutUsd(a.bodyMdEn);
+    if (uah) add("usd-equivalent", "error", uah, "bodyMdEn");
+    // У заголовку — одразу долари, без гривень.
+    const inTitle = String(a.titleEn || "").match(UAH_AMOUNT);
+    if (inTitle) add("usd-equivalent", "error", inTitle[0], "titleEn: у заголовку сума одразу в доларах, без гривень");
   }
 
   // Правила, яких система навчилася сама.
