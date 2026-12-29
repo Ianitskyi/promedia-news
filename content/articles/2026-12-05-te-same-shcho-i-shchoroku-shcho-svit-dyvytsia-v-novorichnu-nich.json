@@ -23,48 +23,48 @@
     "Ата Демірер"
   ],
   "cover": {
-    "url": "/img/news/dinner-for-one-1963.jpg",
-    "sourceUrl": "https://www.fernsehserien.de/news/special/die-dinner-for-one-luege-eine-spurensuche",
-    "licence": "рекламний кадр SWR/NDR (промоматеріал телепрограми; дозвіл Андрія Яніцького на рекламні кадри фільмів, 04.12.2026)",
-    "alt": "Дворецький Джеймс і міс Софі під руку біля сходів у скетчі Dinner for One",
+    "url": "/img/news/illit-kohaku-2025.jpg",
+    "sourceUrl": "https://www.youtube.com/watch?v=jpbBc8ujTzc",
+    "licence": "кадр із відео офіційного YouTube-каналу ILLIT, кадровано; не вільна ліцензія, використання як ілюстрації погодив Андрій Яніцький 29.12.2026, 14:09",
+    "alt": "П'ять співачок гурту ILLIT у білому на яскраво освітленій сцені",
+    "altEn": "Five singers of the group ILLIT dressed in white on a brightly lit stage",
+    "altCrh": "ILLIT gruppasınıñ beyaz kiyingen beş yırcısı parlaq sanada",
     "caption": {
-      "uk": "Фредді Фринтон (Джеймс) і Мей Ворден (міс Софі) у Dinner for One, 1963. Фото: SWR/NDR / Annemarie Aldag, рекламний кадр.",
-      "en": "Freddie Frinton (James) and May Warden (Miss Sophie) in Dinner for One, 1963. Photo: SWR/NDR / Annemarie Aldag, publicity still.",
-      "crh": "Freddie Frinton (Ceyms) ve May Warden (Sofi hanım) Dinner for One-da, 1963. Fotoresim: SWR/NDR / Annemarie Aldag, reklama kadrı."
+      "uk": "Гурт ILLIT на «Червоно-білій пісенній битві» NHK, 31 грудня 2025 року. Фото: кадр із відео, YouTube-канал ILLIT.",
+      "en": "ILLIT at NHK's Red and White Song Battle, 31 December 2025. Photo: still from a video, ILLIT YouTube channel.",
+      "crh": "ILLIT gruppası NHK-nıñ «Qırmızı-beyaz yır cenki»nde, 2025 senesi dekabr 31. Fotoresim: videodan kadr, ILLIT YouTube kanalı."
     },
     "focus": {
       "mobile": {
-        "x": 47,
+        "x": 50,
         "y": 30
       },
       "feed": {
-        "x": 47,
+        "x": 50,
         "y": 30
       },
       "desktop": {
-        "x": 47,
+        "x": 50,
         "y": 30
       },
       "social": {
-        "x": 47,
+        "x": 50,
         "y": 30
       }
-    },
-    "altEn": "The butler James and Miss Sophie arm in arm by the stairs in the sketch Dinner for One",
-    "altCrh": "Dinner for One skeçinde hızmetkâr Ceyms ve Sofi hanım merdiven yanında qol-qolğa"
+    }
   },
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
   "cardStyle": "hero",
   "publishAt": "2026-12-31T07:00:00+02:00",
   "preparedAt": "2026-12-05",
-  "revision": "2026-12-29-nova-nazva",
-  "coverRevision": "2026-12-29-nova-nazva",
+  "revision": "2026-12-29-obkladynka-illit",
+  "coverRevision": "2026-12-29-obkladynka-illit",
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2026-12-29T13:13:00+02:00",
-    "quote": "Краще: Вечеря на одного, пісенна битва й лотерея. Що світ дивиться у новорічну ніч. (13:13, назва). Текст погоджено 05.12.2026, 05:07: «після цієї правки все готово». Обкладинку треба замінити (29.12.2026, 13:13: «Заглавне фото треба змінити»).",
+    "at": "2026-12-29T14:09:00+02:00",
+    "quote": "Краще: Вечеря на одного, пісенна битва й лотерея. Що світ дивиться у новорічну ніч. (13:13, назва). Текст погоджено 05.12.2026, 05:07: «після цієї правки все готово». Обкладинку (варіант 1, ILLIT) погоджено 29.12.2026, 14:09: «1 ок».",
     "session": "https://claude.ai/code/session_01Xiv7EhAWZAQjznk9qNJfqG"
   }
 }
