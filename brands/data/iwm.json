@@ -1,0 +1,60 @@
+{
+  "slug": "iwm",
+  "group": "intl",
+  "country": "Австрія",
+  "kind": "ngo",
+  "name": {
+    "uk": "Інститут гуманітарних наук (IWM)",
+    "en": "Institute for Human Sciences (IWM)"
+  },
+  "sort": {
+    "uk": "Інститут гуманітарних наук (IWM)",
+    "en": "Institute for Human Sciences (IWM)"
+  },
+  "aliases": [
+    "Інститут гуманітарних наук",
+    "Institute for Human Sciences",
+    "Institut für die Wissenschaften vom Menschen"
+  ],
+  "match": [
+    "Інститут гуманітарних наук у Відні",
+    "Інституту гуманітарних наук у Відні",
+    "Institut für die Wissenschaften vom Menschen",
+    "iwm.at"
+  ],
+  "type": {
+    "uk": "незалежний науковий інститут у Відні",
+    "en": "independent research institute in Vienna"
+  },
+  "summary": {
+    "uk": "Запрошує до Відня дослідників, перекладачів і журналістів, зокрема на стипендію імені Мілени Єсенської.",
+    "en": "Hosts scholars, translators and journalists in Vienna, including through the Milena Jesenská Fellowship."
+  },
+  "bio": {
+    "uk": "IWM (Institut für die Wissenschaften vom Menschen) — незалежний і позапартійний інститут гуманітарних і соціальних наук у Відні. Його 1982 року заснували польський філософ Кшиштоф Міхальський і двоє його німецьких колег, щоб інакодумці зі Східної Європи могли зустрічатися із західними науковцями. Щороку інститут приймає близько сотні гостей, проводить публічні лекції, дебати й конференції. Стипендію імені Мілени Єсенської для журналістів він дає з 1998 року.",
+    "en": "The IWM (Institut für die Wissenschaften vom Menschen) is an independent, non-partisan institute for the humanities and social sciences in Vienna. The Polish philosopher Krzysztof Michalski and two German colleagues founded it in 1982 so that dissenting thinkers from Eastern Europe could meet Western scholars. It hosts about a hundred guests a year and holds public lectures, debates and conferences. It has offered the Milena Jesenská Fellowship for journalists since 1998."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1982"
+    ]
+  ],
+  "website": "https://www.iwm.at",
+  "logo": {
+    "src": "https://brands.promedia.report/logos/iwm.svg",
+    "sourceName": "IWM",
+    "sourceUrl": "https://www.iwm.at"
+  },
+  "sources": [
+    {
+      "title": "IWM: Mission and Vision",
+      "url": "https://www.iwm.at/about/mission-and-vision"
+    },
+    {
+      "title": "IWM: Milena Jesenská Fellowship Program",
+      "url": "https://www.iwm.at/programs/milena-jesenska-fellowship-program"
+    }
+  ],
+  "updated": "2026-12-29"
+}

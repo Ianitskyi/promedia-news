@@ -1072,6 +1072,31 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "iwm",
+    "tag": "Інститут гуманітарних наук (IWM)",
+    "aliases": [
+      "Інститут гуманітарних наук",
+      "Institute for Human Sciences",
+      "Institut für die Wissenschaften vom Menschen"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Австрія",
+    "name": {
+      "uk": "Інститут гуманітарних наук (IWM)",
+      "en": "Institute for Human Sciences (IWM)"
+    },
+    "type": {
+      "uk": "незалежний науковий інститут у Відні",
+      "en": "independent research institute in Vienna"
+    },
+    "summary": {
+      "uk": "Запрошує до Відня дослідників, перекладачів і журналістів, зокрема на стипендію імені Мілени Єсенської.",
+      "en": "Hosts scholars, translators and journalists in Vienna, including through the Milena Jesenská Fellowship."
+    },
+    "logo": "https://brands.promedia.report/logos/iwm.svg"
+  },
+  {
     "slug": "reynolds-journalism-institute",
     "tag": "Інститут журналістики Дональда Рейнольдса",
     "aliases": [

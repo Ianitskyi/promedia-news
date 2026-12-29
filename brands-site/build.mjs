@@ -58,7 +58,7 @@ const COUNTRY_EN = {
   "Швейцарія": "Switzerland", "Швеція": "Sweden", "Норвегія": "Norway", "Чехія": "Czech Republic", "Словаччина": "Slovakia", "Польща": "Poland", "Латвія": "Latvia",
   "Білорусь": "Belarus", "Сербія": "Serbia", "Туреччина": "Turkey", "Росія": "Russia", "Ватикан": "Vatican City", "Ізраїль": "Israel",
   "Ірак": "Iraq", "Катар": "Qatar", "ОАЕ": "United Arab Emirates", "Індія": "India", "Індонезія": "Indonesia", "Малайзія": "Malaysia",
-  "Філіппіни": "Philippines", "Тайвань": "Taiwan", "Киргизстан": "Kyrgyzstan", "Австралія": "Australia", "Бразилія": "Brazil",
+  "Філіппіни": "Philippines", "Тайвань": "Taiwan", "Киргизстан": "Kyrgyzstan", "Австралія": "Australia", "Австрія": "Austria", "Бразилія": "Brazil",
   "Мексика": "Mexico", "Колумбія": "Colombia", "Коста-Рика": "Costa Rica", "Буркіна-Фасо": "Burkina Faso", "Грузія": "Georgia", "Японія": "Japan", "Данія": "Denmark", "Канада": "Canada", "—": "—"
 };
 const FACT_KEYS_EN = {
