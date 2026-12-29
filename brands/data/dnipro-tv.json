@@ -1,0 +1,62 @@
+{
+  "slug": "dnipro-tv",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "Дніпро TV",
+    "en": "Dnipro TV"
+  },
+  "sort": {
+    "uk": "Дніпро TV",
+    "en": "Dnipro TV"
+  },
+  "aliases": [
+    "ДніпроTV"
+  ],
+  "match": [
+    "Дніпро TV",
+    "ДніпроTV"
+  ],
+  "type": {
+    "uk": "комунальний телеканал Дніпра",
+    "en": "municipal TV channel in Dnipro, Ukraine"
+  },
+  "summary": {
+    "uk": "Телеканал Дніпровської міської ради, що працює на базі комунального підприємства «Дніпровська міська студія телебачення».",
+    "en": "The Dnipro City Council's TV channel, run by the municipal company Dnipro City Television Studio."
+  },
+  "bio": {
+    "uk": "«Дніпро TV» називає себе інформаційно-просвітницьким телеканалом із цілодобовим мовленням. Він створений на базі комунального підприємства «Дніпровська міська студія телебачення», яке почало працювати 2016 року й належить Дніпровській міській раді.\n\nКанал фінансують із міського бюджету. За підрахунком Руху ЧЕСНО, у 2025 році на нього виділили 75 млн грн, у 2026-му — майже 79 млн."
+  },
+  "facts": [
+    [
+      "Початок роботи підприємства",
+      "2016"
+    ],
+    [
+      "Власник",
+      "Дніпровська міська рада"
+    ]
+  ],
+  "website": "https://dnipro.tv",
+  "sources": [
+    {
+      "title": "Дніпро TV: Про нас",
+      "url": "https://dnipro.tv/pro-nas-2/"
+    },
+    {
+      "title": "Дніпро TV: архів, «У Дніпрі працює єдиний муніципальний телеканал»",
+      "url": "https://dnipro.tv/tag/dniprovska-miskrada/"
+    },
+    {
+      "title": "Детектор медіа, 2022: Телеканал «Дніпро TV» у час війни",
+      "url": "https://detector.media/regionalni-telenovini/article/202664/2022-09-09-telekanal-dnipro-tv-u-chas-viyny-dribyazkovi-pryvatni-viyny-korbana/"
+    },
+    {
+      "title": "Рух ЧЕСНО, 2026: Сотні мільйонів без реформ",
+      "url": "https://www.chesno.org/post/6828/"
+    }
+  ],
+  "updated": "2026-12-29"
+}
