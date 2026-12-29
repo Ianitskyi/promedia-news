@@ -28,15 +28,17 @@ const url = new URL("https://news.promedia.report/api/donate");
 
 test("endpoint: мінімум, origin, без ключа", async () => {
   const env = { WFP_SECRET_KEY: "s" };
-  assert.equal((await handleDonate(req({ amount: DONATE_MIN - 1 }), env, url)).status, 400);
-  assert.equal((await handleDonate(req({ amount: 500 }, "https://evil.example"), env, url)).status, 403);
-  assert.equal((await handleDonate(req({ amount: 500 }), {}, url)).status, 503);
-  const ok = await handleDonate(req({ amount: 1000, monthly: true, lang: "en" }), env, url);
+  assert.equal((await handleDonate(req({ amount: DONATE_MIN - 1, email: "a@example.org" }), env, url)).status, 400);
+  assert.equal((await handleDonate(req({ amount: 500, email: "a@example.org" }, "https://evil.example"), env, url)).status, 403);
+  assert.equal((await handleDonate(req({ amount: 500, email: "a@example.org" }), {}, url)).status, 503);
+  const ok = await handleDonate(req({ amount: 1000, monthly: true, lang: "en", email: "A@Example.org" }), env, url);
   assert.equal(ok.status, 200);
   assert.equal(ok.headers.get("Access-Control-Allow-Origin"), "https://news.promedia.report");
   const { params } = await ok.json();
   assert.equal(params.merchantAccount, "promedia_report");
   assert.equal(params.amount, "1000");
+  assert.equal(params.clientEmail, "a@example.org");
+  assert.equal((await handleDonate(req({ amount: 500 }), env, url)).status, 400, "без пошти не підписуємо");
   assert.equal(await handleDonate(req({}), env, new URL("https://news.promedia.report/api/other")), null);
 });
 

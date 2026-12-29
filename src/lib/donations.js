@@ -55,7 +55,12 @@ function acceptResponse(orderReference, secret) {
 
 export async function recordPayment(db, body, today = dayStr(Date.now())) {
   const ref = String(body.orderReference || "");
-  const email = emailOk(body.email) ? body.email.trim().toLowerCase() : null;
+  let email = emailOk(body.email) ? body.email.trim().toLowerCase() : null;
+  if (!email && ref) {
+    // Пошта, яку людина вписала в нашому вікні перед оплатою (src/lib/donate.js).
+    const pending = await db.prepare("SELECT email FROM donations WHERE order_ref = ?").bind(ref).first();
+    if (pending?.email) email = pending.email;
+  }
   const amount = Math.round(Number(body.amount) || 0);
   const status = String(body.transactionStatus || "");
   const isMonthlyStart = ref.startsWith("PMDM-");

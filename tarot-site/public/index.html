@@ -309,7 +309,7 @@ function shareRow(){
   g.addEventListener('click',e=>{try{window.gtag&&gtag('event','donate_click',{variant:'tarot'})}catch(x){}
     if(e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey)return;e.preventDefault();
     const go=()=>window.PMDonate?window.PMDonate.open({placement:'tarot'}):window.open(g.href,'_blank','noopener');
-    if(window.PMDonate)return go();const sc=document.createElement('script');sc.src='https://news.promedia.report/js/promedia-donate.js?v=20261229w2';sc.onload=go;sc.onerror=go;document.head.appendChild(sc)});share.append(g);
+    if(window.PMDonate)return go();const sc=document.createElement('script');sc.src='https://news.promedia.report/js/promedia-donate.js?v=20261229w3';sc.onload=go;sc.onerror=go;document.head.appendChild(sc)});share.append(g);
 }
 // Власне меню поширення: прямі посилання в соцмережі й месенджери (на комп'ютері системне меню вміє лише копіювати),
 // картинка-сторіз для Instagram і системне меню телефону як «Інші застосунки».
