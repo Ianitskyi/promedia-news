@@ -1,0 +1,149 @@
+{
+  "slug": "vidkryly-peredzamovlennia-na-knyzhku-serhiia-sternenka",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T11:19:34.373Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 18 речень (14 у тексті, заголовок, лід, підпис) і 1 пряму цитату. Помилкових фактів немає; цитата дослівна. Одне формулювання трохи сильніше за джерело («заснувала» замість «запускає»). Решта правок дрібні: послатися на допис самого автора про відхід з посади радника, пояснити англійську назву книжки. Обкладинку переглянуто візуально: вона відповідає темі, підпису й альт-тексту. Чи погодив редактор саме цей файл обкладинки, рецензент не знає: без такого погодження випускати не можна.",
+    "factCheck": [
+      {
+        "claim": "Його заснувала однойменна мережа книгарень",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: Суспільне Культура пише, що мережа «Сенс» запускає видавництво, а ТОВ «Видавництво Сенс» зареєстроване 3 листопада 2026 року. Хто засновник юридичної особи, у доступному переказі статті не вказано.",
+        "sourceUrl": "https://suspilne.media/culture/1463585-sens-zapuskae-vidavnictvo-odnieu-z-persih-vijde-knizka-sergia-sternenka/",
+        "fix": "Його запускає однойменна мережа книгарень"
+      },
+      {
+        "claim": "Перша книжка Сергія Стерненка",
+        "status": "confirmed",
+        "evidence": "Допис 67534: «сьогодні у передпродажу з'явилася моя перша книга». Посилання в тексті веде саме туди.",
+        "sourceUrl": "https://t.me/ssternenko/67534",
+        "fix": ""
+      },
+      {
+        "claim": "Продаж стартував 21 грудня",
+        "status": "confirmed",
+        "evidence": "Допис 67524 датований 21.12.2026, 13:01 UTC: «Сьогодні стартує передпродаж моєї книги!»",
+        "sourceUrl": "https://t.me/ssternenko/67524",
+        "fix": ""
+      },
+      {
+        "claim": "650 гривень, із них 100 гривень до фонду на дрони для Сил оборони",
+        "status": "confirmed",
+        "evidence": "«Ціна – 650 гривень», «100 гривень з кожного примірника піде до фонду на закупівлю дронів для Сил оборони».",
+        "sourceUrl": "https://t.me/ssternenko/67524",
+        "fix": ""
+      },
+      {
+        "claim": "З друку в останній тиждень лютого 2027 року, надсилатимуть у порядку замовлень",
+        "status": "confirmed",
+        "evidence": "«Очікуємо з друку в останній тиждень лютого»; книги розсилатимуть у порядку черги передзамовлень. Рік випливає з дати допису.",
+        "sourceUrl": "https://t.me/ssternenko/67524",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «а правила ведення воєн загалом, на роки і десятиліття вперед»",
+        "status": "confirmed",
+        "evidence": "Дослівно є в дописі, зміст не змінено.",
+        "sourceUrl": "https://t.me/ssternenko/67524",
+        "fix": ""
+      },
+      {
+        "claim": "Мережа «Сенс» працює в Києві, Львові та Івано-Франківську",
+        "status": "confirmed",
+        "evidence": "Суспільне Культура, 10.12.2026: чотири книгарні в цих трьох містах та інтернет-магазин.",
+        "sourceUrl": "https://suspilne.media/culture/1463585-sens-zapuskae-vidavnictvo-odnieu-z-persih-vijde-knizka-sergia-sternenka/",
+        "fix": ""
+      },
+      {
+        "claim": "«Дроноцентризм» — одне з перших видань; напрями видавництва",
+        "status": "confirmed",
+        "evidence": "Перші дві книжки — «Дроноцентризм» і «Чудове покоління»; плани: нонфікшн, бізнес, художня література, мемуари.",
+        "sourceUrl": "https://suspilne.media/culture/1463585-sens-zapuskae-vidavnictvo-odnieu-z-persih-vijde-knizka-sergia-sternenka/",
+        "fix": ""
+      },
+      {
+        "claim": "YouTube-канал STERNENKO має понад два мільйони підписників",
+        "status": "confirmed",
+        "evidence": "Сторінка каналу показує 2,21 млн підписників (30.12.2026).",
+        "sourceUrl": "https://www.youtube.com/@STERNENKO",
+        "fix": ""
+      },
+      {
+        "claim": "Заснував благодійний фонд «Спільнота Стерненка»",
+        "status": "confirmed",
+        "evidence": "Англійська сторінка фонду називає Сергія Стерненка засновником (Founder).",
+        "sourceUrl": "https://www.sternenkofund.org/en/about",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 305 тисяч FPV-дронів станом на 30 грудня",
+        "status": "confirmed",
+        "evidence": "«305 466 FPV Закуплено загалом станом на 30.12.26».",
+        "sourceUrl": "https://www.sternenkofund.org/",
+        "fix": ""
+      },
+      {
+        "claim": "У січні 2026 року став радником міністра оборони Михайла Федорова з питань безпілотників",
+        "status": "confirmed",
+        "evidence": "Forbes Україна, 23.01.2026, з посиланням на Facebook Михайла Федорова. Сам допис міністра не звірено.",
+        "sourceUrl": "https://forbes.ua/news/volonter-sergiy-sternenko-stav-radnikom-ministra-oboroni-z-pitan-zastosuvannya-bpla-na-fronti-23012026-35743",
+        "fix": ""
+      },
+      {
+        "claim": "У липні пішов з посади разом із міністром",
+        "status": "confirmed",
+        "evidence": "Еспресо, 16.07.2026. Першоджерело — допис Сергія Стерненка: «Відтепер я не радник міністра оборони» (https://t.me/ssternenko/60652); дату допису на сторінці не видно.",
+        "sourceUrl": "https://espreso.tv/suspilstvo-tse-tochno-ne-kinets-sternenko-ogolosiv-shcho-yde-z-posadi-radnika-ministra-oboroni",
+        "fix": "Див. houseRules: додати посилання на допис автора."
+      },
+      {
+        "claim": "The Drone Revolution Наталії Гуменюк має вийти в лютому; ProMedia писала про неї в листопаді",
+        "status": "confirmed",
+        "evidence": "Новина ProMedia від 23.11.2026: вихід 9 лютого 2027 року. На сторінці W. W. Norton дату під час перевірки не вдалося побачити, тож незалежно від нашої новини її не звірено.",
+        "sourceUrl": "https://news.promedia.report/article/vidkryly-peredzamovlennia-na-novu-knyzhku-natalii-humeniuk",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "а в липні [пішов](https://espreso.tv/…) з посади разом із міністром",
+        "fix": "а в липні [написав](https://t.me/ssternenko/60652), що більше не є радником: він [пішов](https://espreso.tv/suspilstvo-tse-tochno-ne-kinets-sternenko-ogolosiv-shcho-yde-z-posadi-radnika-ministra-oboroni) разом із міністром"
+      },
+      {
+        "rule": "Іноземні назви — українською з поясненням при першій згадці",
+        "fragment": "англомовна The Drone Revolution",
+        "fix": "англомовна The Drone Revolution («Революція дронів»)"
+      },
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях",
+        "fragment": "Відкрили передзамовлення на книжку Сергія Стерненка про дрони",
+        "fix": "Український заголовок не змінювати. У перекладах назвати Україну, наприклад: «Preorders open for Ukrainian volunteer Serhii Sternenko's book on drones»."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "/img/news/sternenko-dronotsentryzm-knyzhka.jpg",
+        "fix": "Рецензент не має підтвердження погодження. Перед випуском редактор має погодити саме цей файл (978×550; вертикальне фото з допису розширено тлом до горизонтального й обрізано знизу)."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати посилання на сторінку передзамовлення, яку автор дав у дописі: https://sens.in.ua/dronotsentryzm.-serhii-sternenko",
+        "why": "Новина про передзамовлення, а читач не бачить, де замовити. Сторінку рецензент не відкривав; перед випуском перевірити її в браузері."
+      }
+    ],
+    "headlineOptions": [
+      "Відкрили передзамовлення на книжку Сергія Стерненка про дрони",
+      "Сергій Стерненко відкрив передзамовлення на свою першу книжку «Дроноцентризм»",
+      "Перша книжка Сергія Стерненка «Дроноцентризм» вийде наприкінці лютого"
+    ],
+    "illustration": []
+  }
+}
