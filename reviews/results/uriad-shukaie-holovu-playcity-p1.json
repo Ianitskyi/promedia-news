@@ -1,0 +1,108 @@
+{
+  "slug": "uriad-shukaie-holovu-playcity",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T17:29:37.888Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Конкурс, строки, вимоги, оклад, штат, бюджет, штрафи й відставка збігаються з джерелами. Обов'язкова правка одна: останнє речення приписує Олексієві Томашуку слова про Telegram, яких він за джерелом не казав. Решта — дрібні уточнення.",
+    "factCheck": [
+      {
+        "claim": "Томашук визнав, що агентство не штрафувало ні Telegram, ні українських продавців його реклами",
+        "status": "wrong",
+        "evidence": "У dev.ua, першоджерелі цієї новини, є лише «Ми їх за це не штрафували» на запитання Железняка. Кого означає «їх», прямо не сказано: реселерів чи операторів казино. Про штрафи для Telegram не йшлося, Томашук лише сказав, що з самим Telegram діалогу не вели. У тексті ProMedia фраза про Telegram — висновок редакції, а не його слова.",
+        "sourceUrl": "https://dev.ua/news/playcityzheleznyak-1795173299",
+        "fix": "У листопаді на засіданні тимчасової слідчої комісії Верховної Ради він [визнав](https://dev.ua/news/playcityzheleznyak-1795173299), що реклама казино в Telegram і далі виходить без вікового фільтра, а штрафів за це агентство не виписувало. З самим Telegram, за його словами, агентство не спілкувалося."
+      },
+      {
+        "claim": "Станом на вересень 2026 року 22 рішення на понад 103,5 млн грн, дані надало агентство",
+        "status": "confirmed",
+        "evidence": "LIGA.net: дані PlayCity на запит редакції. Розбивки за типами порушників на сторінці не знайдено.",
+        "sourceUrl": "https://biz.liga.net/ua/other-industries/article/poliuvannia-na-bloheriv-iak-rehuliator-playcity-vypysuie-milyonni-shtrafy-za-reklamu-kazyno",
+        "fix": ""
+      },
+      {
+        "claim": "Оштрафовано власника Tribuna: у жовтні вдруге, на 5,2 млн грн; перший штраф — 4,8 млн грн; подано апеляцію",
+        "status": "confirmed",
+        "evidence": "ТОВ «Спорт Сьогодні». PlayCity повідомив 26 жовтня 2026 року, дати самого рішення джерела не дають. Перший штраф — жовтень 2025 року. Суд першої інстанції підтримав агентство, медіа подало апеляцію.",
+        "sourceUrl": "https://forbes.ua/news/playcity-ostrafuvalo-vlasnika-saitu-tribuna-na-52-mln-grn-za-reklamu-nelegalnix-azartnix-igor-26102026-43260",
+        "fix": ""
+      },
+      {
+        "claim": "Редакція вважає свій текст довідковим матеріалом і каже, що такі суми шкодять свободі медіа",
+        "status": "confirmed",
+        "evidence": "Такі аргументи Tribuna є в dev.ua (22 квітня 2026 року), але стосуються лише першого штрафу, і суд їх відхилив. У тексті після згадки двох штрафів це неясно.",
+        "sourceUrl": "https://dev.ua/news/pleisiti-1776863859",
+        "fix": "Про перший штраф редакція [казала], що її публікація була довідковим матеріалом, а не рекламою, а така сума шкодить свободі медіа. Суд із цим не погодився."
+      },
+      {
+        "claim": "Штраф 4,8 млн грн оскаржує і dev.ua",
+        "status": "confirmed",
+        "evidence": "За новиною ProMedia: позов відхилено в серпні 2026 року, подано апеляцію. Первинного документа не звірено.",
+        "sourceUrl": "https://news.promedia.report/article/reklama-kazyno-v-telegram-bez-vikovoho-filtra-playcity-ne-shtrafuie",
+        "fix": ""
+      },
+      {
+        "claim": "Розпорядження № 1414-р від 24 грудня, конкурс із 28 грудня",
+        "status": "confirmed",
+        "evidence": "Збігається з текстом розпорядження.",
+        "sourceUrl": "https://www.kmu.gov.ua/npas/pro-oholoshennia-konkursu-na-zainiattia-posady-holovy-derzhavnoho-ahentstva-ukrainy-t241226",
+        "fix": ""
+      },
+      {
+        "claim": "Документи до 18:00 11 січня 2027 року, тестування 26 січня; магістр, 7 і 3 роки досвіду, мова A2, п'ять років, 80 036 грн",
+        "status": "confirmed",
+        "evidence": "Пункти 4, 8, 9, 12, 14 умов. Досвід на держслужбі враховують лише на посадах категорій «А» чи «Б», у самоврядуванні — від керівника структурного підрозділу. Скорочення змісту не спотворює.",
+        "sourceUrl": "https://www.kmu.gov.ua/storage/app/uploads/public/6b3/298/68d/6b329868d2143194734267.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "77 працівників; бюджет 80,8 млн грн у 2026-му і 179,8 млн грн у 2027-му",
+        "status": "confirmed",
+        "evidence": "Умови: чисельність 77; 80 759 тис. і 179 806,6 тис. грн.",
+        "sourceUrl": "https://www.kmu.gov.ua/storage/app/uploads/public/6b3/298/68d/6b329868d2143194734267.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Новіков подав у відставку в липні, уряд прийняв її 26 серпня; обов'язки виконує колишній заступник Томашук",
+        "status": "confirmed",
+        "evidence": "Заява в середині липня, розпорядження № 842 від 26 серпня. Томашук був заступником із цифрового розвитку, не першим, тож «заступник» точно.",
+        "sourceUrl": "https://forbes.ua/news/kabmin-priynyav-vidstavku-golovi-playcity-pislya-roku-roboti-regulyator-timchasovo-ocholit-oleksiy-tomashuk-27082026-41488",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[агентство не штрафувало]",
+        "fix": "Послатися на dev.ua: https://dev.ua/news/playcityzheleznyak-1795173299"
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[другий штраф, 5,2 млн грн]",
+        "fix": "Forbes переказує допис PlayCity. Послатися на нього: https://t.me/playcityukr/249"
+      },
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях",
+        "fragment": "Уряд шукає голову агентства, яке штрафує медіа за рекламу казино",
+        "fix": "Український заголовок не змінювати. У перекладах назвати Україну: «Ukraine seeks head of agency that fines media over casino ads»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що PlayCity замінив Комісію з регулювання азартних ігор та лотерей (КРАІЛ).",
+        "why": "Читач зрозуміє, звідки взялося агентство. Факт є в новині ProMedia від листопада; перед додаванням звірити з першоджерелом."
+      }
+    ],
+    "headlineOptions": [
+      "Уряд шукає голову агентства, яке штрафує медіа за рекламу казино",
+      "Уряд оголосив конкурс на голову PlayCity: документи приймають до 11 січня"
+    ],
+    "illustration": []
+  }
+}
