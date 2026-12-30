@@ -49,3 +49,14 @@ test("CORS preflight повертає 204 без тіла", async () => {
   assert.equal(r.status, 204);
   assert.equal(r.headers.get("Access-Control-Allow-Origin"), "https://promedia.report");
 });
+
+test("річна підписка: 12 місяців, мінімум 5000", async () => {
+  const p = buildDonateParams({ merchant: "m", secret: "s", amount: 10000, yearly: true, lang: "uk", now: Date.UTC(2026, 11, 30), ref: "PMDY-uk-1-a" });
+  assert.equal(p.regularMode, "yearly");
+  assert.equal(p.dateNext, "30.12.2027");
+  assert.match(p.productName[0], /Щорічна/);
+  const env = { WFP_SECRET_KEY: "s" };
+  assert.equal((await handleDonate(req({ amount: 1000, period: "yearly", email: "a@example.org" }), env, url)).status, 400);
+  const ok = await (await handleDonate(req({ amount: 5000, period: "yearly", email: "a@example.org" }), env, url)).json();
+  assert.match(ok.params.orderReference, /^PMDY-/);
+});

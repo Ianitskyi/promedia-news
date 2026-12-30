@@ -63,7 +63,8 @@ export async function recordPayment(db, body, today = dayStr(Date.now())) {
   }
   const amount = Math.round(Number(body.amount) || 0);
   const status = String(body.transactionStatus || "");
-  const isMonthlyStart = ref.startsWith("PMDM-");
+  const isYearlyStart = ref.startsWith("PMDY-");
+  const isMonthlyStart = ref.startsWith("PMDM-") || isYearlyStart;
   const lang = ref.split("-")[1] === "en" ? "en" : "uk";
 
   let subId = null, isNew = false;
@@ -73,7 +74,7 @@ export async function recordPayment(db, body, today = dayStr(Date.now())) {
       subId = ref;
       isNew = true;
       await db.prepare("INSERT OR IGNORE INTO donation_subs (id, email, amount, lang, status, token, last_paid_at, next_charge) VALUES (?, ?, ?, ?, 'active', ?, ?, ?)")
-        .bind(ref, email, amount, lang, randomToken(), today, addMonths(today, 1)).run();
+        .bind(ref, email, amount, lang, randomToken(), today, addMonths(today, isYearlyStart ? 12 : 1)).run();
     } else if (existing) {
       subId = existing.id;
     } else if (email && !ref.startsWith("PMD-")) {
@@ -86,7 +87,7 @@ export async function recordPayment(db, body, today = dayStr(Date.now())) {
       const known = await db.prepare("SELECT 1 FROM donations WHERE order_ref = ? AND status = 'Approved'").bind(ref).first();
       if (!known && subId !== ref) {
         await db.prepare("UPDATE donation_subs SET status = 'active', last_paid_at = ?, next_charge = ?, lapsed_at = NULL, winback_stage = 0, winback_at = NULL WHERE id = ?")
-          .bind(today, addMonths(today, 1), subId).run();
+          .bind(today, addMonths(today, subId.startsWith("PMDY-") ? 12 : 1), subId).run();
       }
     }
   }
@@ -125,10 +126,13 @@ const T = {
       after: "Якщо ви скасували підписку свідомо — нічого не робіть, ми все розуміємо. Дякуємо за кожен місяць, коли ви були з нами."
     }),
     ask: () => ({
-      subject: "Що нам зробити краще?",
-      title: "Нам важливо знати, чому",
-      body: ["Ви деякий час підтримували ПроМедіа щомісяця, і ми дуже за це вдячні. Тепер підтримка припинилася — і це нормально.",
-        "Чи підкажете одним кліком, що сталося? Це анонімно для всіх, крім нашої невеликої команди, і допоможе нам ставати кращими."],
+      subject: "Лист від голови ПроМедіа",
+      title: "Нам шкода, що ви пішли",
+      sign: "Андрій Яніцький, голова правління ГО «ПроМедіа»",
+      body: ["Вітаю! Це Андрій Яніцький, голова правління ПроМедіа. Я поважаю вашу приватність, тож напишу лише один раз і коротко.",
+        "Ваша регулярна пожертва на ПроМедіа більше не надходить. Дякую за кожен місяць, коли ви були з нами, — для невеликої команди це справді багато важило.",
+        "Ви напевно мали вагомі причини, і я їх поважаю. Але для нас було б дуже цінно знати, що сталося: можливо, саме ваша відповідь допоможе нам змінити роботу так, щоб ви захотіли повернутися.",
+        "Відповісти можна одним кліком нижче або просто написати у відповідь на цей лист — я прочитаю особисто."],
       reasons: {
         money: "Зараз фінансово складно",
         impact: "Не бачу, на що йдуть кошти",
@@ -185,10 +189,13 @@ const T = {
       after: "If you cancelled on purpose, there is nothing to do — we understand. Thank you for every month you were with us."
     }),
     ask: () => ({
-      subject: "What could we do better?",
-      title: "We would love to know why",
-      body: ["You supported ProMedia every month for a while, and we are truly grateful. Your support has stopped, and that is completely fine.",
-        "Could you tell us in one click what happened? Only our small team will see it, and it will help us improve."],
+      subject: "A note from the head of ProMedia",
+      title: "We are sorry to see you go",
+      sign: "Andrii Ianitskyi, Chair of the Board, NGO ProMedia",
+      body: ["Hello! This is Andrii Ianitskyi, Chair of the Board of ProMedia. I respect your privacy, so I will write only once and keep it short.",
+        "Your recurring donation to ProMedia has stopped. Thank you for every month you were with us — for a small team it truly mattered.",
+        "I am sure you had good reasons, and I respect them. But it would mean a lot to us to know what happened: your answer may help us change our work so that you would want to come back.",
+        "You can answer with one click below, or simply reply to this email — I will read it personally."],
       reasons: {
         money: "Money is tight right now",
         impact: "I can't see where the money goes",
@@ -221,8 +228,8 @@ const T = {
 
 function renewUrl(lang) { return `${SITE}${lang === "uk" ? "" : "/en"}/support/#donate-monthly`; }
 
-export function emailHtml({ title, paragraphs, cta, ctaUrl, after, extra, lang, token }) {
-  const t = T[lang] || T.en;
+export function emailHtml({ title, paragraphs, cta, ctaUrl, after, extra, lang, token, sign }) {
+  const t = { ...(T[lang] || T.en), ...(sign ? { sign } : {}) };
   const button = cta ? `<p style="margin:24px 0"><a href="${esc(ctaUrl)}" style="display:inline-block;padding:14px 26px;border-radius:999px;background:#FFAC33;color:#0D0C5C;font-weight:800;text-decoration:none">${esc(cta)}</a></p>` : "";
   return `<!doctype html><html lang="${lang}"><body style="margin:0;background:#F7F5EF;font-family:Arial,Helvetica,sans-serif;color:#0D0C5C">
 <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="background:#F7F5EF"><tr><td align="center" style="padding:24px 12px">
@@ -241,7 +248,21 @@ ${button}${extra || ""}${after ? `<p style="margin:0 0 14px">${esc(after)}</p>` 
 
 const strip = (html) => html.replace(/<br>/g, "\n").replace(/<\/p>/g, "\n\n").replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&nbsp;/g, " ").replace(/\n{3,}/g, "\n\n").trim();
 
+// Для річних донорів ті самі листи, але «щороку» замість «щомісяця».
+const YEARLY_WORDS = [["щомісячну", "щорічну"], ["щомісячна", "щорічна"], ["Щомісячна", "Щорічна"], ["щомісяця", "щороку"], ["на місяць", "на рік"], ["Цього місяця", "Цього року"], ["кожен місяць", "кожен рік"],
+  ["monthly", "yearly"], ["Monthly", "Yearly"], ["a month", "a year"], ["every month", "every year"], ["This month", "This year"], ["every month you were", "every year you were"], ["#donate-monthly", "#donate-yearly"]];
+function yearlyize(mail) {
+  let { subject, html } = mail;
+  for (const [a, b] of YEARLY_WORDS) { subject = subject.split(a).join(b); html = html.split(a).join(b); }
+  return { subject, html };
+}
+
 export function buildEmail(kind, sub, opts = {}) {
+  const mail = buildEmailInner(kind, sub, opts);
+  return String(sub.id || "").startsWith("PMDY-") ? yearlyize(mail) : mail;
+}
+
+function buildEmailInner(kind, sub, opts = {}) {
   const lang = sub.lang === "uk" ? "uk" : "en";
   const t = T[lang];
   if (kind === "welcome") {
@@ -259,7 +280,7 @@ export function buildEmail(kind, sub, opts = {}) {
   if (kind === "ask") {
     const m = t.ask();
     const links = REASONS.map((r) => `<p style="margin:0 0 8px"><a href="${API}/donate/feedback?t=${esc(sub.token)}&amp;r=${r}" style="display:block;padding:12px 16px;border:2px solid #FFD79A;border-radius:12px;color:#0D0C5C;text-decoration:none;font-weight:700">${esc(m.reasons[r])}</a></p>`).join("");
-    return { subject: m.subject, html: emailHtml({ title: m.title, paragraphs: m.body, extra: links, lang, token: sub.token }) };
+    return { subject: m.subject, html: emailHtml({ title: m.title, paragraphs: m.body, extra: links, lang, token: sub.token, sign: m.sign }) };
   }
   if (kind === "exit") {
     const m = t.exit(opts.reason || sub.feedback_reason);
