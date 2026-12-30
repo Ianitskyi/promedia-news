@@ -1,0 +1,50 @@
+{
+  "slug": "casey-bloys",
+  "group": "intl",
+  "country": "США",
+  "name": {
+    "uk": "Кейсі Блойс",
+    "en": "Casey Bloys"
+  },
+  "sort": {
+    "uk": "Блойс Кейсі",
+    "en": "Bloys Casey"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "топменеджер HBO, співголова стримінгового підрозділу Skydance",
+    "en": "HBO executive, co-chair of Skydance's streaming division"
+  },
+  "summary": {
+    "uk": "Американський медіаменеджер, який відповідає за контент HBO Max і Paramount+.",
+    "en": "US media executive in charge of content at HBO Max and Paramount+."
+  },
+  "bio": {
+    "uk": "Кейсі Блойс — американський медіаменеджер, співголова й директор з контенту стримінгового підрозділу Skydance. Відповідає за HBO Max і Paramount+.\n\nНа HBO працює понад двадцять років. У травні 2016 року став президентом HBO з програм, із серпня 2020 року відповідав і за оригінальний контент HBO Max. За його керівництва вийшли «Спадкоємці», «Білий лотос» та «Останні з нас».\n\nГільдія продюсерів Америки оголосила, що у лютому 2027 року вручить йому премію Milestone Award.",
+    "en": "Casey Bloys is a US media executive, co-chair and chief content officer of Skydance's streaming division. He oversees HBO Max and Paramount+.\n\nHe has worked at HBO for more than two decades. He became president of HBO programming in May 2016 and took on original content for HBO Max in August 2020. Series released under his leadership include Succession, The White Lotus and The Last of Us.\n\nThe Producers Guild of America has announced that it will present him with its Milestone Award in February 2027."
+  },
+  "wiki": [],
+  "sources": [
+    {
+      "title": "Television Academy: Casey Bloys",
+      "url": "https://www.televisionacademy.com/bios/casey-bloys"
+    },
+    {
+      "title": "Variety: Casey Bloys Signs New Multiyear Deal",
+      "url": "https://au.variety.com/2026/tv/news/casey-bloys-new-deal-hbo-max-paramount-skydance-41018/"
+    },
+    {
+      "title": "TheWrap: Casey Bloys to Receive Producers Guild's Milestone Award",
+      "url": "https://www.thewrap.com/industry-news/awards/casey-bloys-producers-guild-milestone-award/"
+    },
+    {
+      "title": "Los Angeles Business Journal: LA500 2026",
+      "url": "https://labusinessjournal.com/la500-2026/media-2026/la500-2026-casey-bloys/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.televisionacademy.com/bios/casey-bloys",
+    "quote": "Casey Bloys is Chairman and CEO, HBO and HBO Max Content."
+  },
+  "updated": "2026-12-30"
+}

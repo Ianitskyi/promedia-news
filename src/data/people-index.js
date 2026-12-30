@@ -6895,6 +6895,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "casey-bloys",
+    "tag": "Кейсі Блойс",
+    "aliases": [],
+    "name": {
+      "uk": "Кейсі Блойс",
+      "en": "Casey Bloys"
+    },
+    "role": {
+      "uk": "топменеджер HBO, співголова стримінгового підрозділу Skydance",
+      "en": "HBO executive, co-chair of Skydance's streaming division"
+    },
+    "summary": {
+      "uk": "Американський медіаменеджер, який відповідає за контент HBO Max і Paramount+.",
+      "en": "US media executive in charge of content at HBO Max and Paramount+."
+    }
+  },
+  {
     "slug": "casey-newton",
     "tag": "Кейсі Ньютон",
     "aliases": [],
