@@ -1,0 +1,155 @@
+{
+  "slug": "zaliznytsia-emirativ-peretvoryla-potiah-na-cherva-z-duny",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T21:07:45.917Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Факти звірено по реченнях: хибних немає, числа, дати й назви збігаються з джерелами. Обов'язкове: прибрати посилання на два вторинні матеріали («Хмарочос», Parametric Architecture), дати джерело або прибрати фразу про зняття плівки, отримати погодження обкладинки. Решта правок бажані. Цитат у тексті немає. Саме відео не переглянуто: перевірено канал, назву й мініатюру.",
+    "factCheck": [
+      {
+        "claim": "Etihad Rail перетворила пасажирський потяг на піщаного черва до виходу фільму «Дюна: Частина третя»; повідомлення від 16 грудня; партнер — Legendary Pictures",
+        "status": "confirmed",
+        "evidence": "Дата на сторінці — 16 December 2026; «has partnered with the Creative Media Authority (CMA), Abu Dhabi Film Commission (ADFC) and Legendary Pictures».",
+        "sourceUrl": "https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/",
+        "fix": ""
+      },
+      {
+        "claim": "Ідею підказали фанати, які за допомогою ШІ створюють зображення піщаних червів у містах світу",
+        "status": "confirmed",
+        "evidence": "«As Dune fans have created AI artwork of sandworms popping up throughout cities across the world, Abu Dhabi has taken inspiration».",
+        "sourceUrl": "https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/",
+        "fix": ""
+      },
+      {
+        "claim": "965 квадратних метрів, 30 людей, майже тиждень, 70 годин на голову",
+        "status": "confirmed",
+        "evidence": "«Covering 965 square metres of train, the wrap took 30 individuals nearly a full week to print and install whilst the detailed Shai-Hulud head took 70 hours of drawing and fabrication alone». Parametric Architecture і Dezeen пишуть «понад 70 годин»; за медіаофісом 70 правильно.",
+        "sourceUrl": "https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/",
+        "fix": "Бажано додати атрибуцію: «За даними медіаофісу, на потяг пішло…». Зараз єдине посилання в абзаці веде на сайт, де число інше («more than seventy hours»)."
+      },
+      {
+        "claim": "Голову вирізали з пінопласту й закріпили на носі потяга",
+        "status": "confirmed",
+        "evidence": "Є в Parametric Architecture, але раніше, 18 грудня, про це написав Dezeen: голова з пінопласту, модулі вирізали й склали навколо потяга, як пазл. Dezeen прочитано через WebFetch, прямий запит дав 403.",
+        "sourceUrl": "https://dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm",
+        "fix": "Послатися на Dezeen (див. houseRules)."
+      },
+      {
+        "claim": "У ролику верхи на потязі їде каскадер, який знімався в новій «Дюні»; він грає фремена",
+        "status": "confirmed",
+        "evidence": "«a Fremen rider played by one of Dune: Part Three’s stunt performers, Emirati actor Mohamed F. Mostafa».",
+        "sourceUrl": "https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/",
+        "fix": ""
+      },
+      {
+        "claim": "Ліва була планетою Арракіс в усіх трьох фільмах; ролик зняли там",
+        "status": "confirmed",
+        "evidence": "«Liwa is the home of Arrakis and has been across all three films»; зйомку ролика в Ліві прямо називає Parametric Architecture.",
+        "sourceUrl": "https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/",
+        "fix": ""
+      },
+      {
+        "claim": "Із 30 листопада в Ліву їздять пасажирські потяги, дорога з Абу-Дабі — близько години й двадцяти хвилин",
+        "status": "confirmed",
+        "evidence": "«up and running in Liwa since November 30»; «to Liwa in around one hour and 20 minutes».",
+        "sourceUrl": "https://www.thenationalnews.com/news/uae/2026/12/16/etihad-rail-train-transformed-into-giant-sandworm-to-mark-dune-release/",
+        "fix": ""
+      },
+      {
+        "claim": "Плівку знімуть, і вагони матимуть звичний вигляд",
+        "status": "doubtful",
+        "evidence": "Є лише в Parametric Architecture («Once the exhibition period ends and the wrap is removed, the carriages return to their standard appearance») без вказівки, звідки це відомо. У медіаофісу й The National цього немає. У нашому тексті речення без джерела.",
+        "sourceUrl": "https://parametric-architecture.com/etihad-rail-dune-sandworm-train-liwa/",
+        "fix": "Прибрати речення або назвати джерело: «За даними Parametric Architecture, після 10 січня плівку знімуть»."
+      },
+      {
+        "claim": "Голову до 10 січня показують на станції «Мохамед бін Заєд Сіті»",
+        "status": "confirmed",
+        "evidence": "«From 18 December 2026 until 10 January 2027, passengers visiting Etihad Rail's Mohamed bin Zayed City Station».",
+        "sourceUrl": "https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/",
+        "fix": "Бажано додати посилання: в абзаці немає жодного джерела."
+      },
+      {
+        "claim": "Відео: Etihad Rail",
+        "status": "confirmed",
+        "evidence": "oembed: назва «Dune: Part Three | Etihad Rail», канал Etihad Rail (@EtihadRailUAE). Самого ролика не переглянуто.",
+        "sourceUrl": "https://www.youtube.com/watch?v=cexH4v2WceA",
+        "fix": ""
+      },
+      {
+        "claim": "«Читайте також»: Китай скасував прем'єру «Дюни 3»",
+        "status": "confirmed",
+        "evidence": "Сторінка відкривається, заголовок збігається дослівно.",
+        "sourceUrl": "https://news.promedia.report/article/u-kytai-skasuvaly-premieru-duny-pislia-sliv-khudozhnytsi-pro-dalai-lamu",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "туди [їздять пасажирські потяги], дорога з Абу-Дабі триває близько години й двадцяти хвилин",
+        "problem": "Два речення склеєно комою.",
+        "fix": "Із 30 листопада туди їздять пасажирські потяги. Дорога з Абу-Дабі триває близько години двадцяти хвилин."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Обов'язково. Завжди копаємо до першого джерела",
+        "fragment": "В Україні про потяг [писав «Хмарочос»]",
+        "fix": "Прибрати речення: «Хмарочос» сам переказує Parametric Architecture («повідомляє Parametric Architecture»). Прибрати його і з рядка «За матеріалами…». Фото лишається з атрибуцією в підписі."
+      },
+      {
+        "rule": "Обов'язково. Завжди копаємо до першого джерела",
+        "fragment": "Її [вирізали з пінопласту](parametric-architecture.com) й закріпили на носі потяга",
+        "fix": "Її вирізали з пінопласту частинами й зібрали на носі потяга, [пише Dezeen](https://dezeen.com/2026/12/18/etihad-rail-train-dune-sandworm). У рядку «За матеріалами…» замінити Parametric Architecture на Dezeen, якщо фразу про плівку прибрано."
+      },
+      {
+        "rule": "Обов'язково. Факт без джерела",
+        "fragment": "Оформлення тимчасове: плівку знімуть, і вагони матимуть звичний вигляд.",
+        "fix": "Прибрати або назвати джерело (див. factCheck)."
+      },
+      {
+        "rule": "Обов'язково до випуску. Заборона непогоджених ілюстрацій",
+        "fragment": "очікує погодження зображення",
+        "fix": "Показати редакторові etihad-rail-duna-cherv.jpg із підписом і записати дослівне погодження. Файл переглянуто: на ньому потяг-черв і вершник серед дюн, це той самий кадр, що у «Хмарочосі»; підпис і альт-текст відповідають."
+      },
+      {
+        "rule": "Бажано. Контекст",
+        "fragment": "Залізнична компанія Etihad Rail з Об'єднаних Арабських Еміратів",
+        "fix": "«Etihad Rail, національна залізниця Об'єднаних Арабських Еміратів, …» (медіаофіс: «developer and operator of the UAE’s national rail network»). Можна додати, що пасажирів вона возить лише з 30 червня 2026 року (Dezeen)."
+      },
+      {
+        "rule": "Бажано. Географічний контекст заголовків у перекладах",
+        "fragment": "Залізниця Еміратів перетворила потяг на черва з «Дюни»",
+        "fix": "Український заголовок не змінювати. Для англійської: «UAE railway turns a train into a sandworm from Dune»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "«каскадер, який знімався в новій «Дюні»» → «еміратський актор і каскадер, який знімався в новій «Дюні»»",
+        "why": "Так його представляє медіаофіс. Ім'я (Mohamed F. Mostafa) у джерелах подано з ініціалом, тож не розгортати."
+      },
+      {
+        "suggestion": "«Голову черва до 10 січня показують» → «Голову черва з 18 грудня до 10 січня показують», з посиланням на медіаофіс",
+        "why": "Повні дати й джерело в абзаці."
+      }
+    ],
+    "headlineOptions": [
+      "Залізниця Еміратів перетворила потяг на черва з «Дюни»",
+      "В Еміратах потяг перетворили на піщаного черва з «Дюни»",
+      "Фанати малювали червів із «Дюни» за допомогою ШІ. В Еміратах зробили справжнього — з потяга"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Крупний план голови черва на потязі",
+        "whereInText": "Необов'язково: після абзацу про плівку й голову, не впритул до відео",
+        "sourceHint": "Сторінка медіаофісу Абу-Дабі: https://www.mediaoffice.abudhabi/en/transport/the-world-of-dune-transitions-from-screen-to-reality-through-a-one-of-a-kind-etihad-rail-experience-in-abu-dhabi-uae/ . Потрібне окреме погодження."
+      }
+    ]
+  }
+}
