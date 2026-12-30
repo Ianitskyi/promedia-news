@@ -1727,6 +1727,13 @@ video.feed-lead-photo { background: transparent; }
 .series-badge.story-badge, .feed-lead-item a.series-badge.story-badge, .feed-lead-title a.series-badge.story-badge { background: #eaecfa; color: var(--ink); }
 .article-meta .series-badge.story-badge { margin-left: 0; }
 .series-badge.story-badge:hover, .feed-lead-item a.series-badge.story-badge:hover { text-decoration: underline; }
+/* «Стежимо»: активні сюжети під головною новиною; на телефоні рядок гортається вбік. */
+.feed-lead-col { flex: 999 1 520px; min-width: 0; display: flex; flex-direction: column; gap: 22px; }
+.feed-lead-col > .feed-lead-main { flex: none; }
+.stories-row { display: flex; align-items: center; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.stories-row::-webkit-scrollbar { display: none; }
+.stories-label { flex: none; margin-right: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
+.stories-row .series-badge.story-badge { flex: none; margin-left: 0; padding: 6px 10px 6px 8px; font-size: 12px; line-height: 1.5; white-space: nowrap; }
 .story-box { margin: 28px 0; padding: 18px 18px 14px; border: 1px solid var(--border); border-radius: 12px; background: #fff; }
 .story-box h2 { margin: 0 0 4px; font-size: 18px; color: var(--ink); }
 .story-box-count { margin: 0 0 14px; font-size: 13px; color: var(--muted); }

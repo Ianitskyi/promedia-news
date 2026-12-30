@@ -9,7 +9,7 @@ import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../d
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261230b1";
+const ASSET_V = "20261230b2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1602,6 +1602,15 @@ function storyBadge(article, lang) {
   const story = STORY_BY_SLUG.get(article.slug);
   return story ? `<a class="series-badge story-badge" href="${storyHref(story, lang)}">${STORY_SVG}<span>${escapeHtml(pick(story.name, lang))}</span></a>` : "";
 }
+// Рядок «Стежимо» під головною новиною загальної стрічки — такий самий, як на promedia.report
+// (public/js/promedia-featured-news.js): активні сюжети в порядку реєстру (рішення Андрія Яніцького, 30.12.2026).
+const FOLLOWING_LABEL = { uk: "Стежимо", en: "Following", crh: "Taqip etemiz", de: "Wir verfolgen", pl: "Śledzimy", fr: "À suivre", ja: "注目" };
+function followingRow(lang) {
+  const active = STORY_LIST.filter(story => !story.archived);
+  if (!active.length) return "";
+  const label = escapeHtml(pick(FOLLOWING_LABEL, lang));
+  return `<nav class="stories-row" aria-label="${label}"><span class="stories-label">${label}</span>${active.map(story => storyBadge({ slug: story.slugs[0] }, lang)).join("")}</nav>`;
+}
 // «27 листопада» словами; рік додаємо, лише якщо він не поточний.
 function storyDate(dateStr, lang, now = Date.now()) {
   const d = new Date(dateStr);
@@ -2648,6 +2657,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
       ${heroVideo ? animatedBadge(heroMeta, lang) : ""}
     </a>` : "";
   const excerpt = articleExcerpt(hero, lang);
+  const following = frontPage ? followingRow(lang) : "";
   // Мобільний: новини, що вийшли після головної, стоять над нею (найсвіжіша зверху).
   // Закріплена на телефоні теж угорі — над головною.
   const isNewer = (a) => !isTop && (isPinned(a) || (a.published_at || "") > (hero.published_at || ""));
@@ -2670,12 +2680,12 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
     </aside>` : "";
   return `<section class="feed-lead" aria-label="${escapeHtml(pick(TOP_STORIES_ARIA, lang))}">
     ${newerBlock}
-    <article class="feed-lead-main${media ? " feed-lead-main--media" : ""}${media && articleCoverMetadata(hero, lang).hideMobile ? " feed-lead-main--no-mobile-photo" : ""}">
+    ${following ? '<div class="feed-lead-col">' : ""}<article class="feed-lead-main${media ? " feed-lead-main--media" : ""}${media && articleCoverMetadata(hero, lang).hideMobile ? " feed-lead-main--no-mobile-photo" : ""}">
       ${media}
       <div class="feed-lead-hero-meta">${leadMeta(hero, lang)}${articleViews(hero, lang)}${articleMediaBadges(hero, lang)}</div>
       <h1 class="feed-lead-title${hero.is_important ? " feed-lead-title--important" : ""}"><a href="${href(hero)}">${escapeHtml(title)}</a></h1>
       ${excerpt ? `<p class="feed-lead-excerpt">${escapeHtml(excerpt)}</p>` : ""}
-    </article>
+    </article>${following ? `${following}</div>` : ""}
     ${aside}
   </section>`;
 }

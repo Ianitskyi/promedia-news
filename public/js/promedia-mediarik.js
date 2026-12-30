@@ -72,7 +72,7 @@
       "<em aria-hidden='true'><b>20</b><b>26</b><u></u><u></u></em><small>На фото: команда The Kyiv Independent (Богдана Фергюсон) і редакція The New York Times (Famartin / Вікісховище, CC BY-SA 4.0)</small>";
     banner.addEventListener("click", open);
     // На телефоні — над усім блоком, на комп'ютері — у колонці великого фото.
-    (window.matchMedia("(max-width:620px)").matches ? box.parentNode : box).prepend(banner);
+    (window.matchMedia("(max-width:620px)").matches ? box.closest(".feed-lead, .pm-news-lead") || box.parentNode : box).prepend(banner);
   }
   function open() {
     if (overlay) return;

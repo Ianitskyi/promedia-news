@@ -42,7 +42,7 @@ test("badge in the feed and in the article; other news have none", () => {
   const a = { slug: story.slugs[0], title: "Т", body_md: "Текст", tags: '["Новини"]', published_at: "2026-12-23T05:00:00Z" };
   assert.match(renderHomepage({ articles: [a], lang: "uk", baseUrl: base }), /story-badge" href="\/siuzhet\/ukraina-i-telegram\/"/);
   assert.match(renderArticlePage({ article: a, lang: "en", baseUrl: base }), /story-badge" href="\/en\/siuzhet\/ukraina-i-telegram\/"/);
-  assert.doesNotMatch(renderHomepage({ articles: [{ ...a, slug: "other" }], lang: "uk", baseUrl: base }), /story-badge/);
+  assert.doesNotMatch(renderHomepage({ articles: [{ ...a, slug: "other" }], lang: "uk", baseUrl: base }).replace(/<nav class="stories-row"[^]*?<\/nav>/, ""), /story-badge/);
 });
 
 test("box: at most four stories, the current one is marked and not a link; hidden when alone", async () => {
@@ -88,4 +88,14 @@ test("promedia.report: /api/articles passes the storyline name for the homepage 
   assert.deepEqual(items[0].story, { id: story.id, name: story.name });
   assert.equal(items[1].story, null);
   assert.deepEqual(stories, STORIES.filter(s => !s.archived).map(({ id, name }) => ({ id, name })));
+});
+
+test("news feed: the Following row sits under the lead story on the front page only", () => {
+  const a = { slug: "other", title: "Т", body_md: "Текст", tags: '["Новини"]', published_at: "2026-12-23T05:00:00Z" };
+  const html = renderHomepage({ articles: [a, { ...a, slug: "second" }], lang: "en", baseUrl: base });
+  const row = html.match(/<\/article><nav class="stories-row"[^]*?<\/nav><\/div>/)[0];
+  const active = STORIES.filter(s => !s.archived);
+  assert.equal((row.match(/story-badge"/g) || []).length, active.length);
+  for (const s of active) assert.ok(row.includes(`href="/en/siuzhet/${s.id}/"`));
+  assert.doesNotMatch(renderHomepage({ articles: [a], lang: "uk", activeTag: "Новини", baseUrl: base }), /stories-row/);
 });

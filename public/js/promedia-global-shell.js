@@ -624,7 +624,7 @@ body.homepage #services .eyebrow{display:none!important}
   if (["promedia.report", "www.promedia.report", "news.promedia.report"].includes(location.hostname) && !document.getElementById("pm-mediarik-loader")) {
     const mediarik = document.createElement("script");
     mediarik.id = "pm-mediarik-loader";
-    mediarik.src = "https://news.promedia.report/js/promedia-mediarik.js?v=20261228a";
+    mediarik.src = "https://news.promedia.report/js/promedia-mediarik.js?v=20261230a";
     mediarik.defer = true;
     document.head.appendChild(mediarik);
   }
