@@ -43,6 +43,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ridnyi-krai-verkhnii-rohachyk",
+    "tag": "Рідний край (Верхній Рогачик)",
+    "aliases": [],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Рідний край (Верхній Рогачик)",
+      "en": "Ridnyi Krai (Verkhnii Rohachyk)"
+    },
+    "type": {
+      "uk": "українська районна газета",
+      "en": "Ukrainian district newspaper"
+    },
+    "summary": {
+      "uk": "Газета Верхнього Рогачика на Херсонщині, яка перестала виходити незадовго до повномасштабного вторгнення.",
+      "en": "Newspaper of Verkhnii Rohachyk in Ukraine's Kherson region that ceased publication shortly before the full-scale invasion."
+    }
+  },
+  {
     "slug": "sid-fm",
     "tag": "«СіД FM»",
     "aliases": [
