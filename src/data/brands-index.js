@@ -8092,6 +8092,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "spacex",
+    "tag": "SpaceX",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "США",
+    "name": {
+      "uk": "SpaceX",
+      "en": "SpaceX"
+    },
+    "type": {
+      "uk": "американська космічна й технологічна компанія, власниця Starlink і соцмережі X",
+      "en": "US space and technology company, owner of Starlink and the social network X"
+    },
+    "summary": {
+      "uk": "Компанія Ілона Маска, яка запускає ракети й надає супутниковий інтернет Starlink. З лютого 2026 року їй належить і xAI, розробниця чатбота Grok та власниця соцмережі X.",
+      "en": "Elon Musk's company, which launches rockets and provides Starlink satellite internet. Since February 2026 it has also owned xAI, the developer of the Grok chatbot and owner of the social network X."
+    }
+  },
+  {
     "slug": "spravdi",
     "tag": "SPRAVDI",
     "aliases": [],

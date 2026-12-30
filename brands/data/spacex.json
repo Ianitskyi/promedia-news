@@ -1,0 +1,46 @@
+{
+  "slug": "spacex",
+  "group": "intl",
+  "country": "США",
+  "kind": "group",
+  "name": {
+    "uk": "SpaceX",
+    "en": "SpaceX"
+  },
+  "sort": {
+    "uk": "SpaceX",
+    "en": "SpaceX"
+  },
+  "type": {
+    "uk": "американська космічна й технологічна компанія, власниця Starlink і соцмережі X",
+    "en": "US space and technology company, owner of Starlink and the social network X"
+  },
+  "summary": {
+    "uk": "Компанія Ілона Маска, яка запускає ракети й надає супутниковий інтернет Starlink. З лютого 2026 року їй належить і xAI, розробниця чатбота Grok та власниця соцмережі X.",
+    "en": "Elon Musk's company, which launches rockets and provides Starlink satellite internet. Since February 2026 it has also owned xAI, the developer of the Grok chatbot and owner of the social network X."
+  },
+  "bio": {
+    "uk": "SpaceX — американська компанія, яку 2002 року заснував Ілон Маск. Вона будує ракети й космічні кораблі та надає супутниковий інтернет Starlink.\n\nУ лютому 2026 року SpaceX придбала компанію Маска xAI, розробницю чатбота Grok. Разом із нею до SpaceX перейшла соцмережа X. 12 червня 2026 року акції SpaceX почали торгуватися на біржі Nasdaq.\n\nУ грудні 2026 року компанія попросила американського регулятора дозволити Lunarlink — мережу з 605 супутників для зв'язку з Місяцем.",
+    "en": "SpaceX is a US company founded by Elon Musk in 2002. It builds rockets and spacecraft and provides Starlink satellite internet.\n\nIn February 2026 SpaceX acquired Musk's company xAI, the developer of the Grok chatbot. The social network X became part of SpaceX along with it. On 12 June 2026 SpaceX shares began trading on the Nasdaq exchange.\n\nIn December 2026 the company asked the US regulator to authorise Lunarlink, a network of 605 satellites for communications with the Moon."
+  },
+  "website": "https://www.spacex.com",
+  "sources": [
+    {
+      "title": "Deseret News: SpaceX, Starlink, xAI and X (2026)",
+      "url": "https://www.deseret.com/business/2026/06/17/elon-musk-spacex-stock-price-ipo-xai-starlink-x-investor-confidence-value-growth-sec/"
+    },
+    {
+      "title": "Mashable / AOL: Elon Musk's SpaceX acquires Elon Musk's xAI, including social media platform X (2026)",
+      "url": "https://www.aol.com/articles/elon-musk-spacex-acquires-elon-121011959.html"
+    },
+    {
+      "title": "Built In: Everything You Need to Know About the SpaceX IPO (2026)",
+      "url": "https://builtin.com/articles/spacex-ipo"
+    },
+    {
+      "title": "WESH: SpaceX seeks FCC approval for 605-satellite Lunarlink network (2026)",
+      "url": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323"
+    }
+  ],
+  "updated": "2026-12-30"
+}
