@@ -64,7 +64,8 @@ test("життєвий цикл щомісячного донора: старт,
   assert.match(sent[0].subject, /не пройшла/);
   assert.match(sent[0].html, /support\/#donate-monthly/);
   await runDonationJobs(env, Date.parse("2027-03-30T03:17:00Z"), send);
-  assert.equal(sent[1].subject, "Що нам зробити краще?");
+  assert.equal(sent[1].subject, "Лист від голови ПроМедіа");
+  assert.match(sent[1].html, /Андрій Яніцький, голова правління/);
 
   // донор натиснув «фінансово складно»
   sub = db.raw.prepare("SELECT * FROM donation_subs").get();
@@ -114,4 +115,15 @@ test("recordPayment позначає нову підписку", async () => {
   assert.equal(r1.isNew, true);
   const r2 = await recordPayment(db, { orderReference: "PMDM-uk-9-z", email: "n@example.org", amount: 500, transactionStatus: "Approved" }, "2027-01-10");
   assert.equal(r2.isNew, false);
+});
+
+test("річний донор: наступне списання через рік, листи про «щороку»", async () => {
+  const db = d1();
+  await recordPayment(db, { orderReference: "PMDY-uk-1-a", email: "y@example.org", amount: 10000, transactionStatus: "Approved" }, "2027-01-10");
+  const sub = db.raw.prepare("SELECT * FROM donation_subs").get();
+  assert.equal(sub.next_charge, "2028-01-10");
+  const m = buildEmail("welcome", sub);
+  assert.match(m.subject, /щороку/);
+  assert.match(m.html, /на рік/);
+  assert.doesNotMatch(m.html, /щомісячн/);
 });

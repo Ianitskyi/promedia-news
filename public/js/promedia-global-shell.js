@@ -402,7 +402,7 @@ main:focus{outline:none}
     // Якщо скрипт не завантажився — посилання працює як звичайне.
     const DONATE_SEL='a.pm-global-support,a.pm-global-footer-support,a.pm-donate-btn,[data-pm-donate],a[href^="https://secure.wayforpay.com/donate/promedia"]';
     let donateLoad=null;
-    const loadDonate=()=>donateLoad||(donateLoad=new Promise((res,rej)=>{if(window.PMDonate)return res();const s=document.createElement("script");s.src="https://news.promedia.report/js/promedia-donate.js?v=20261229w3";s.onload=()=>window.PMDonate?res():rej();s.onerror=()=>{donateLoad=null;rej()};document.head.appendChild(s)}));
+    const loadDonate=()=>donateLoad||(donateLoad=new Promise((res,rej)=>{if(window.PMDonate)return res();const s=document.createElement("script");s.src="https://news.promedia.report/js/promedia-donate.js?v=20261230y1";s.onload=()=>window.PMDonate?res():rej();s.onerror=()=>{donateLoad=null;rej()};document.head.appendChild(s)}));
     document.addEventListener("click",e=>{
       if(e.defaultPrevented||e.button!==0||e.metaKey||e.ctrlKey||e.shiftKey||e.altKey)return;
       const a=e.target.closest&&e.target.closest(DONATE_SEL);if(!a)return;
@@ -412,7 +412,7 @@ main:focus{outline:none}
       loadDonate().then(()=>window.PMDonate.open({placement})).catch(()=>{if(href)location.href=href});
     });
     // Посилання з листів: …/support/#donate-monthly відкриває вікно одразу на «Щомісяця».
-    const openFromHash=()=>{const h=location.hash;if(h==="#donate"||h==="#donate-monthly")loadDonate().then(()=>window.PMDonate.open({placement:"email",monthly:h==="#donate-monthly"})).catch(()=>{})};
+    const openFromHash=()=>{const h=location.hash;const per={"#donate":"once","#donate-monthly":"monthly","#donate-yearly":"yearly"}[h];if(per)loadDonate().then(()=>window.PMDonate.open({placement:"email",period:per})).catch(()=>{})};
     if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",openFromHash);else openFromHash();
     window.addEventListener("hashchange",openFromHash);
   }

@@ -8,7 +8,9 @@ import { handleDonationPages } from "./donations.js";
 const MERCHANT_DOMAIN = "promedia.report";
 const PRODUCT_NAME = "Добровільна пожертва на статутну діяльність ГО «ПроМедіа»";
 const PRODUCT_NAME_REGULAR = "Щомісячна добровільна пожертва на статутну діяльність ГО «ПроМедіа»";
+const PRODUCT_NAME_YEARLY = "Щорічна добровільна пожертва на статутну діяльність ГО «ПроМедіа»";
 export const DONATE_MIN = 500;
+export const DONATE_MIN_YEARLY = 5000;
 export const DONATE_MAX = 149999;
 const WFP_LANG = { uk: "UA", en: "EN", de: "DE", pl: "PL", fr: "FR" };
 
@@ -89,12 +91,14 @@ function nextMonth(now, months = 1) {
   return `${p(d.getUTCDate())}.${p(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`;
 }
 
-export function buildDonateParams({ merchant, secret, amount, monthly, lang, email, now = Date.now(), ref }) {
+export function buildDonateParams({ merchant, secret, amount, monthly, yearly, lang, email, now = Date.now(), ref }) {
+  // Річна підписка (рішення Андрія, 30.12.2026): 12 місяців за ціною 10. Префікс PMDY- (src/lib/donations.js).
+  const period = yearly ? "yearly" : monthly ? "monthly" : "once";
   // PMDM- — перший платіж щомісячної підписки, PMD- — разовий (src/lib/donations.js).
-  const orderReference = ref || `${monthly ? "PMDM" : "PMD"}-${lang === "uk" ? "uk" : "en"}-${now}-${Math.random().toString(36).slice(2, 8)}`;
+  const orderReference = ref || `${period === "yearly" ? "PMDY" : period === "monthly" ? "PMDM" : "PMD"}-${lang === "uk" ? "uk" : "en"}-${now}-${Math.random().toString(36).slice(2, 8)}`;
   const orderDate = String(Math.floor(now / 1000));
   const amt = String(amount);
-  const productName = monthly ? PRODUCT_NAME_REGULAR : PRODUCT_NAME;
+  const productName = period === "yearly" ? PRODUCT_NAME_YEARLY : period === "monthly" ? PRODUCT_NAME_REGULAR : PRODUCT_NAME;
   const signed = [merchant, MERCHANT_DOMAIN, orderReference, orderDate, amt, "UAH", productName, "1", amt].join(";");
   const params = {
     merchantAccount: merchant,
@@ -113,13 +117,13 @@ export function buildDonateParams({ merchant, secret, amount, monthly, lang, ema
     ...(email ? { clientEmail: email } : {}),
     serviceUrl: "https://news.promedia.report/api/donate/callback"
   };
-  if (monthly) {
+  if (period !== "once") {
     Object.assign(params, {
-      regularMode: "monthly",
+      regularMode: period,
       regularAmount: amt,
       regularOn: "1",
       regularBehavior: "preset",
-      dateNext: nextMonth(now),
+      dateNext: nextMonth(now, period === "yearly" ? 12 : 1),
       // WayForPay створює регулярний платіж, лише якщо передано всі 6 параметрів, зокрема dateEnd
       // (підтримка WayForPay, 30.12.2026). Скасувати донор може будь-коли раніше.
       dateEnd: nextMonth(now, 60)
@@ -147,11 +151,13 @@ export async function handleDonate(request, env, url) {
   // Пошту просимо в нашому вікні до оплати: Apple Pay / Google Pay її WayForPay не передають.
   const email = typeof body.email === "string" && /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(body.email.trim()) && body.email.length <= 254 ? body.email.trim().toLowerCase() : null;
   if (!email) return json({ error: "email" }, 400, origin);
-  const monthly = body.monthly === true;
-  const params = buildDonateParams({ merchant, secret, amount, monthly, lang, email });
+  const yearly = body.period === "yearly";
+  const monthly = !yearly && (body.monthly === true || body.period === "monthly");
+  if (yearly && amount < DONATE_MIN_YEARLY) return json({ error: "amount", min: DONATE_MIN_YEARLY, max: DONATE_MAX }, 400, origin);
+  const params = buildDonateParams({ merchant, secret, amount, monthly, yearly, lang, email });
   if (env.DB) {
     await env.DB.prepare("INSERT OR IGNORE INTO donations (order_ref, email, amount, monthly, status) VALUES (?, ?, ?, ?, 'Created')")
-      .bind(params.orderReference, email, amount, monthly ? 1 : 0).run().catch(e => console.error("donate pending", e));
+      .bind(params.orderReference, email, amount, monthly || yearly ? 1 : 0).run().catch(e => console.error("donate pending", e));
   }
   return json({ params }, 200, origin);
 }
