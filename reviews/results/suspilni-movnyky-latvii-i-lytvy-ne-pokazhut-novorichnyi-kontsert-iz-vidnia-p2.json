@@ -1,0 +1,63 @@
+{
+  "slug": "suspilni-movnyky-latvii-i-lytvy-ne-pokazhut-novorichnyi-kontsert-iz-vidnia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T13:04:24.858Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Сам текст майже готовий: обов'язкові правки з першого проходу внесено, лишилися дві дрібні. Вердикт знижує неправильний підпис обкладинки, а не те, що її ще не погоджено: це фото Рональда Зака для AP (Scanpix), а не фото LSM. Обидва досьє збігаються зі своїми джерелами.",
+    "factCheck": [
+      {
+        "claim": "Посол України в Австрії Василь Химинець",
+        "status": "doubtful",
+        "evidence": "Посада правильна, але неповна. ORF, 29.12.2026: «Der bald aus dem Amt scheidende ukrainische Botschafter Wassyl Chymynez». Так само Der Standard, 29.12.2026: «des scheidenden ukrainischen Botschafters» (https://www.derstandard.at/story/3000000356279/nur-vage-antworten-auf-politische-kritik-bei-pressekonferenz-zum-neujahrskonzert). У ранішій статті Der Standard, на яку посилається текст, цього справді немає.",
+        "sourceUrl": "https://wien.orf.at/stories/3385430/",
+        "fix": "Посол України в Австрії **Василь Химинець**, який невдовзі залишає посаду, [закликав](…)"
+      },
+      {
+        "claim": "Радіо Свобода згадує дві його нагороди від Путіна: медаль 2018 року і звання заслуженого артиста Росії 2021-го.",
+        "status": "doubtful",
+        "evidence": "Нагороди й роки правильні, але Радіо Свобода переказує слова посла: «Посол также напомнил о наградах, которые дирижер получал от Владимира Путина».",
+        "sourceUrl": "https://www.svoboda.org/a/dirizher-tugan-sohiev-otvetil-na-kritiku-iz-za-kontserta-v-vene/33929246.html",
+        "fix": "За [даними](https://www.svoboda.org/a/dirizher-tugan-sohiev-otvetil-na-kritiku-iz-za-kontserta-v-vene/33929246.html) Радіо Свобода, посол України в Австрії нагадав про дві нагороди від Путіна: медаль 2018 року і звання заслуженого артиста Росії 2021-го."
+      },
+      {
+        "claim": "Підсумок звірки",
+        "status": "confirmed",
+        "evidence": "Звірено 21 речення (заголовок, лід, текст), 1 пряму й 6 непрямих цитат: 19 речень є в джерелах, 2 потребують уточнення. Досьє Аніти Брауни (обрання 30.04.2025, Латвійське радіо, Diena, LTV, TV3, Ir, нагорода 2020 року) і LRT (12.06.1926, Каунас; 30.04.1957; LRT Klasika 1998) збігаються з указаними в них джерелами.",
+        "sourceUrl": "https://www.lsm.lv/raksts/zinas/latvija/30.04.2025-latvijas-sabiedriska-medija-galvenas-redaktores-amata-apstiprina-anitu-braunu.a597352/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Підпис каже, хто на фото і звідки фото; авторство й право на використання звіряємо окремо",
+        "fragment": "Фото: [LSM]",
+        "fix": "У даних сторінки LSM для цього знімка вказано copyright «Ronald Zak/AP Photo/Scanpix». Це фото агентства, тож дозволу на нього LSM дати не може. Або взяти знімок Золотої зали з вільною ліцензією (Wikimedia Commons), або мати ліцензію AP і підписати «Фото: Ronald Zak / AP Photo / Scanpix». Виправити також поле licence. Дату знімка на сторінці не вказано."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Перед випуском перевірити, чи LRT уже назвав заміну концерту.",
+        "why": "Речення «обіцяє невдовзі оголосити» може застаріти."
+      }
+    ],
+    "headlineOptions": [
+      "Суспільні мовники Латвії й Литви не покажуть новорічний концерт із Відня",
+      "Латвія і Литва не транслюватимуть новорічний концерт із Відня через російського диригента"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Золота зала Музікферайну або будівля Музікферайну у Відні",
+        "whereInText": "Обкладинка замість фото AP",
+        "sourceHint": "Wikimedia Commons, вільна ліцензія; автора й ліцензію взяти зі сторінки файлу, погодити з редактором"
+      }
+    ]
+  }
+}
