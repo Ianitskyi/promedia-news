@@ -29,7 +29,8 @@
     "altEn": "A girl in a light dress holding bicycle handlebars: Virginia O'Hanlon, around 1895",
     "caption": {
       "uk": "Вірджинія О'Генлон, близько 1895 року. Зображення: невідомий автор / Вікісховище, суспільне надбання.",
-      "en": "Virginia O'Hanlon, around 1895. Image: unknown author / Wikimedia Commons, public domain."
+      "en": "Virginia O'Hanlon, around 1895. Image: unknown author / Wikimedia Commons, public domain.",
+      "crh": "Virginia O'Hanlon, takriben 1895 senesi. Resim: müellifi belli degil / Wikimedia Commons, umumiy mülk."
     },
     "focus": {
       "mobile": {
@@ -48,7 +49,8 @@
         "x": 40,
         "y": 8
       }
-    }
+    },
+    "altCrh": "Açıq renkli anterli qızçıq velosiped tümenini tuta — Virginia O'Hanlon, takriben 1895 senesi"
   },
   "decision": "Andrii Ianitskyi",
   "approvedInChat": "Андрій Яніцький, 07.12.2026 11:51: «Це дуже гарний текст, я його прочитав, можна публікувати» (заголовок погоджено 03.12.2026)",
@@ -57,7 +59,7 @@
   "cardStyle": "hero",
   "publishAt": "2026-12-24T07:00:00+02:00",
   "preparedAt": "2026-12-07",
-  "revision": "2026-12-27-foto-h",
+  "revision": "2026-12-30-crh",
   "lintExceptions": [
     {
       "rule": "initials",
@@ -65,5 +67,8 @@
     }
   ],
   "photoApproval": "Андрій Яніцький, 24.12.2026 08:41, у чаті: «Погоджую» — /img/news/virdzhyniia-ohenlon-1895-horyzontalna.jpg першим у тексті, лист на місці фото; 10:09: «чомусь не оновилося фото на першій», «онови» — те саме фото обкладинкою",
-  "coverRevision": "2026-12-24-v3-obkladynka-virdzhyniia"
+  "coverRevision": "2026-12-24-v3-obkladynka-virdzhyniia",
+  "titleCrh": "«The Sunda yazılğan olsa, demek doğru»: redaktsiyağa eñ meşur mektüp",
+  "excerptCrh": "1897 senesi sekiz yaşındaki qızçıq Nyu-York gazetasından Santa-Klaus barmı dep soradı. Redaktsiyanıñ cevabını bir asırdan ziyade vaqıt yañıdan basalar, onıñ baş ibaresi ise matbuatqa işanç aqqında.",
+  "bodyMdCrh": "1897 senesi Nyu-Yorktan sekiz yaşındaki **Virginia O'Hanlon** kimge inanmaq kerekligini bilmey edi. Dostları Santa-Klaus yoq dep ayta ediler.\n\nBabası, ekim **Philip O'Hanlon**, doğru cevap bermedi ve, qoranta ikâyesine köre, gazetağa, Nyu-Yorknıñ The Sun gazetasına yazmağa tevsiye etti. Virginia kâğıt aldı ve yazdı:\n\n«Ürmetli muarrir! Maña 8 yaş. Bazı kiçik dostlarım Santa-Klaus yoq dep aytalar. Babam ayta: \"The Sunda yazılğan olsa, demek doğru\". Lütfen, maña aqiqatnı aytıñız: Santa-Klaus barmı?»\n\n![The Sun gazetasından «Santa-Klaus barmı?» sutunı ile kesme, 1897](/img/news/kolonka-the-sun-1897-pochatok.jpg)\n*«Santa-Klaus barmı?» sutunınıñ başı, The Sun, 1897 senesi 21 sentâbr. Resim: Wikimedia Commons, umumiy mülk.*\n\nMektüp bir qaç afta redaktsiyada cevapsız yattı, ve Virginia, soñradan özü hatırlağanı kibi, onı unutıp yetişti, dep yaza jurnalistika tarihçısı [W. Joseph Campbell](https://mediamythalert.com/tag/santa-claus/). Cevap 1897 senesi 21 sentâbrde imzasız çıqtı — redaktsiya saifesiniñ üçünci, soñki sutununda, Konnektikutnıñ saylav qanunı, britan gemileri ve zıncırsız velosipedler aqqındaki tefsirlerden soñ.\n\n### Balağa kim cevap berdi\n\nMektüp The Sunnıñ 58 yaşındaki redaktsiya müellifi, bir vaqıtları AQŞtaki Vatandaşlar cenkiniñ muhbiri olğan **Francis Pharcellus Church**qa tüşti. [Fordham universiteti](https://news.fordham.edu/?p=36846) yazğanına köre, baş muarrir oña cevap yazmağa emir bergende, Church başta açuvlandı ve red etti. Amma yazdı — dört yüzden ziyade söz, olarnıñ arasında o vaqıttan berli er yıl ketirilgen sözler de bar edi:\n\n«Ebet, Virginia, Santa-Klaus bar. O, sevgi, cömertlik ve sadıqlıq bar olğanı kibi, şübesiz bar, ve sen bilesiñ ki, dünyada olar çoqtır ve seniñ ayatıña eñ yüksek güzellik ve quvanç bahşış eteler».\n\n![Francis Church](/img/news/frensis-cherch-horyzontalne.jpg)\n*Francis Church. Fotoresimniñ müellifi belli degil, Wikimedia Commons, umumiy mülk.*\n\nChurch balağa geyikler ya da ocaq bacası aqqında ikâye etmedi. O, köznen körip olmağan, amma bundan sebep daa az aqiqiy olmağan şeyler aqqında yazdı. Baş fikirini böyle ifade etti: «Dünyadaki eñ aqiqiy şeyler — ne balalar, ne de büyükler körmegen şeylerdir».\n\nMüellif kim olğanını oquyıcılar tek 1906 senesi, o vefat etken soñ bildiler: The Sunda redaktsiya sutunları müellifleriniñ adlarını açmamaq qaidesi bar edi.\n\n### Mektüp nasıl anane oldı\n\nMetin birden meşur olmadı. [Campbell](https://www.newswise.com/articles/is-there-a-santa-claus-readers-behind-famous-editorials-long-life) aydınlatqanına köre, sutunnı ayatqa oquyıcılarnıñ özleri qaytardılar: olar gazetadan onı yañıdan basmasını rica ete ediler. The Sun sutunnı çoq kere yañıdan bastı, 1920-nci yıllardan başlap ise — er yıl Milad aldından. Bugün onı ingliz tilli matbuatnıñ eñ çoq yañıdan basılğan redaktsiya maqalesi dep sayalar: [Public Domain Review](https://publicdomainreview.org/collection/yes-virginia-there-is-a-santa-claus-1897/) hatırlatqanı kibi, onıñ esasında filmler ve teleprogrammalar çıqardılar, kitaplar yazdılar.\n\n### Virginiağa ne oldı\n\n![Virginia O'Hanlonnıñ The Sun gazetasına qolyazma mektübi](⟦COMMONS:letter⟧)\n*Virginia O'Hanlonnıñ The Sun redaktsiyasına mektübi, 1897. Resim: ⟦АВТОР:letter⟧ / Wikimedia Commons, umumiy mülk.*\n\nQızçıq östi ve pedagog oldı. [CBS News](https://www.cbsnews.com/news/yes-virginia-the-story-behind-the-letter-about-santa-claus) ikâye etkenine köre, Virginia hanım tasil saasında magistr ve doktor derecelerini aldı ve on yıllar devamında Nyu-Yorkta oca ve mektep müdiri olıp çalıştı. [WNYC](https://wnyc.org/story/103271-yes-virginia) malümatlarına köre, o, sınıfları hastahanelerde çalışqan ve hroniq hasta balalarnı oqutqan Bruklin mektebiniñ müdir muavini edi.\n\nOnıñ suali aqqında mektüpler Virginia hanımğa ömüriniñ soñuna qadar kele edi, ayrıca Milad aldından, ve o, Church sutunınıñ kopiyasını qoşıp cevap bere edi. O, 1971 senesi 81 yaşında vefat etti. Mektüpniñ qolyazma aslını qorantası alâ daa saqlay.\n\n### Bu ikâye ne içün jurnalistika aqqında\n\nBu ikâyedeki eñ müim ibare Churchnıñ degil, qızçıqnıñ babasınıñ sözüdir: «The Sunda yazılğan olsa, demek doğru». Mına böyle işançnı 1897 senesi adiy bir Nyu-York qorantası gazetağa besley edi. Bala aqiqat içün redaktsiyağa muracaat etti — ve redaktsiya onıñ sualine ciddiy yanaştı.\n\nBugün balalar da, büyükler de dünya aqqında gazetadan degil, sotsial ağlar lentasından, qıdıruv sistemasından ya da çat-bottan soraylar. Bizge, jurnalistlerge ise bu ikâye eki şeyni hatırlata: oquyıcınıñ sualine namuslı ve ürmetnen cevap bermek kerek, atta o, balaca körünse de. ==«Anda yazılğan olsa, demek doğru» kibi işançnı ise er kün qazanmaq kerek.==\n\nBu Miladda evleriñizde Church yazğan şeyler — sevgi, cömertlik ve sadıqlıq olsun. Olar aqiqaten de bar.\n\n---\n\n*Qapaqta: Virginia O'Hanlon, takriben 1895 senesi. Resim: müellifi belli degil / Wikimedia Commons, umumiy mülk.*\n\n*Mediyanıñ Milad ikâyeleri — Aziz Mykolai kününden Yañı yılğa qadar ProMedia seriyası: gazetalar, muarrirler ve jurnalistler Milad ananelerini nasıl yaratqanları aqqında altı ikâye.*\n\n*Virginia O'Hanlonnıñ mektübinden ve Francis Church sutunından (1897, umumiy mülk) iqtibaslarnıñ tercimesi — ProMedia. Menbalar: The Sun, 1897 senesi 21 sentâbr; W. Joseph Campbell; Fordham universiteti; CBS News; WNYC; Public Domain Review.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*\n"
 }

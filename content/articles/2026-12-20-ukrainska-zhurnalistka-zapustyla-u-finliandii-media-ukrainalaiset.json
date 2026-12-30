@@ -21,13 +21,15 @@
     "licence": "фото з особистої сторінки Світлани Рябової у Facebook; надіслав Андрій Яніцький 20.12.2026; погодження обкладинки — очікується",
     "caption": {
       "uk": "Світлана Рябова, засновниця Ukrainalaiset. Фото: особиста сторінка у Facebook.",
-      "en": "Svitlana Riabova, founder of Ukrainalaiset. Photo: her Facebook page."
-    }
+      "en": "Svitlana Riabova, founder of Ukrainalaiset. Photo: her Facebook page.",
+      "crh": "Svitlana Riabova, Ukrainalaiset qurucısı. Fotoresim: Facebooktaki şahsiy saifesi."
+    },
+    "altCrh": "Közlükli ve beyaz kölmekli külümsiregen Svitlana Riabova yeşillik fonunda"
   },
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
-  "revision": "2026-12-20-v2-en",
+  "revision": "2026-12-30-crh",
   "selfCheck": [
     {
       "lesson": "fact-sources",
@@ -62,5 +64,14 @@
     "quote": "Чудово, все погоджено, публікуй, будь ласка.",
     "session": "Поточна розмова Claude у проєкті ProMedia News (сесія 21f0f0c2-2389-5e9d-9cd5-283c76ed3983)",
     "enApproval": "EN-версія («A Ukrainian journalist launches Ukrainalaiset, a media outlet in Finland») — «Перекладай далі (21.12.2026, 19:57) — після правила «англійська версія обов'язкова»»"
-  }
+  },
+  "titleCrh": "Ukrayinalı jurnalist Finlandiyada Ukrainalaiset mediyasını başlattı",
+  "excerptCrh": "Kyivli jurnalist Svitlana Riabova (Yeharmina) oktâbr soñunda Ukrainalaiset.fi saytını — Finlandiya aqqında ukrain mediyasını başlattı. Şimdilik onı özü alıp bara.",
+  "bodyMdCrh": "Kyivli jurnalist **Svitlana Riabova (Yeharmina)** oktâbr soñunda [Ukrainalaiset.fi](https://ukrainalaiset.fi) saytını başlattı. Bu — Finlandiya aqqında ukrain mediyası, şimdilik onı özü alıp bara.\n\nBu aqta Svitlana hanım ProMedia İCT-ge ikâye etti. Sayttaki birinci materiallar 2026 senesi 27 oktâbrde derc etilgen. Adı fin tilinde «ukrayinalılar» demektir.\n\nMediyanıñ şimdilik maliyelevi yoq, başında ise ekibi de yoq edi. Suniy zekâ redaktsiyanıñ kündelik işlerinde yardım ete, amma qararlarnı bir insan qabul ete.\n\n«Esas haber menbaları — fin mediyaları ve ilk menbalar. Amma mında müim bir şey bar: ==finler finler içün yaza==. Şunıñ içün haberlerni tek tercime etmek degil, ukrain auditoriyasına uyğunlaştırmaq kerek», — dedi Svitlana hanım.\n\nBaşta o, Ukrainalaisetni Finlandiyadaki ukrayinalılar içün mediya olaraq tüşüngen edi, amma soñra auditoriyanı kenişletti. Endi o, oquyıcılarını Finlandiyada, Ukrayinada ve diger memleketlerde yaşağan ukrayinalılar dep köre. Mediya dört mevzu aqqında yaza: Finlandiya ve Şimaliy Avropanıñ telükesizligi ve Rusiye tesirine qarşı küreş, Finlandiyanıñ Ukrayinağa destegi, devlet ve biznesniñ fin modeli ve Finlandiyadaki ukrayinalılarnıñ ayatı. Bu bölükte Svitlana hanım til talapları ya da diplomlarnıñ tanıluvı sebebinden öz zenaatı boyunca çalışıp olamağan mütehassıslarnıñ ikâyelerini de derc etmege planlaştıra.\n\n![Ukrainalaiset.fi baş saifesi: Finlandiya ve Ukrayina aqqında materiallar ile «Останні новини» haber lentası](/img/news/ukrainalaiset-holovna-skrynshot.jpg)\n*Ukrainalaiset.fi baş saifesi, 2026 senesi 20 dekabr. Ekran resmi: ProMedia.*\n\n«Men öyle bir mediya yaratmaq istedim ki, ukrain redaktsiyaları oña Finlandiya aqqında haber, ekspertiza ve ikâyeler içün muracaat etsinler», — dep añlattı jurnalist.\n\nOnıñ sözlerine köre, başlatmaq içün o, takriben 200 evro masraf etti: hosting, poçta, mediya abuneleri ve tehnik ihtiyaclarğa. Bu masraflarnı Svitlana hanım fin mediyaları içün frilans gonorarlarından töley. Saytnı tanış programmacı qadın bahşış etti, şimdilik o sınav versiyasında çalışa.\n\nHaberlerni Svitlana hanım özü yaza: fin ilk menbasını oquy, metinni ukrain tilinde yaza ve faktlarnı, iqtibaslarnı, adlarnı ve vazifelerni teşkere. Soñra suniy zekâ metinni qısqartmağa ve fin tilinden kelgen kalkalarnı, şu cümleden passiv konstruktsiyalarnı çıqarmağa yardım ete, bundan soñ o, materialnı bir kere daa oquy. O, GPT ve Claude qullana. Suniy zekâ, bundan ğayrı, er saba onıñ içün ükümet planlarınıñ közden keçirüvini tize ve fin mediyaları ile devlet müessiselerini közete.\n\n«Suniy zekâ haberlerni menim yerime yazmay. O, redaktsiya işini qolaylaştırmağa yardım ete, amma mündericege, urğularğa ve soñki versiyağa ait qararlar mende qala», — dedi o.\n\n[Oquñız da: Lentañızdaki haberlerni kim saylay. İlim adamları McLuhannı suniy zekâ devirinde yañıdan oqudılar](https://news.promedia.report/crh/article/khto-obyraie-novyny-u-vashii-strichtsi-naukovtsi-perechytaly-makliuena)\n\nŞimdi Svitlana hanım haber lentasını aftada eñ azından eki kün alıp baracaq insannı qıdıra. Yaqında mediyağa stajyor qız keldi. Yañı yıldan soñ jurnalist cemaat teşkilâtı qurmağa ve mediyanı oña qayd ettirmege planlaştıra, amma soñki uquqiy modelni daa belgiley. Daa soñra o, bazı materiallarnı fin tiline tercime etmek istey.\n\nSvitlana hanım jurnalistikada 25 yılğa yaqın çalışa. O, Karazin adına Harkiv milliy universitetiniñ filologiya fakultetini «Jurnalistika» ihtisası boyunca bitirdi, Harkiv mediyalarında, Kyivde ise «Власть денег», «Експерт Україна» ve Delo.ua işküzar neşirlerinde çalıştı. Keniş kölemli istilâdan evel o, Ferrexpo dağ-maden şirketiniñ korporativ neşirini azırlay edi.\n\nFinlandiyada Svitlana hanım Helsinkideki Haaga-Helia ameliy ilimler universitetinde ecnebiy tecribeli jurnalistler içün programmada oqudı, onıñ çoq tilli Satakieli mediyasını yaratuvğa qoşuldı, ameliyat keçti ve Finlandiyanıñ Yle cemaat yayıncısında qısqa mukavele ile çalıştı. Linneus universiteti yanındaki İsveçniñ Fojo mediya institutı programması çerçivesinde o, fin mediyaları 2013–2023 senelerinde Ukrayina ve ukrayinalılar aqqında nasıl yazğanlarını [tedqiq etti](https://idpo.org.ua/articles/6308-finski-media-pro-ukra%d1%97nsku-identichnist-na-tli-rosijsko-ukra%d1%97nskogo-konfliktu-analitichnij-oglyad.html).\n\n---\n\n*Menbalar: Svitlana Riabovanıñ ProMedia İCT içün ikâyesi; [Ukrainalaiset.fi](https://ukrainalaiset.fi); onıñ Pylyp Orlyk adına Demokratiya institutı içün [analitik közden keçirüvi](https://idpo.org.ua/articles/6308-finski-media-pro-ukra%d1%97nsku-identichnist-na-tli-rosijsko-ukra%d1%97nskogo-konfliktu-analitichnij-oglyad.html).*\n*Qapaqtaki fotoresim: Svitlana Riabovanıñ Facebooktaki saifesinden.*\n*Metin suniy zekâ yardımınen ProMedia İCT-niñ teknik vazifesine köre azırlandı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*\n",
+  "lintExceptions": [
+    {
+      "rule": "crh-glossary",
+      "why": "Хибне спрацювання: Ukrainalaiset — власна назва медіа фінською («українці»), а не назва країни"
+    }
+  ]
 }

@@ -1,6 +1,6 @@
 {
   "slug": "the-new-york-times-zymaie-kontserty-v-redaktsii-rozaliia",
-  "revision": "2026-12-14-v4-en",
+  "revision": "2026-12-30-crh",
   "publishAt": "2026-12-15T12:00:00+02:00",
   "cardStyle": "image",
   "isImportant": false,
@@ -25,8 +25,10 @@
     "alt": "Фасад будівлі The New York Times із великою вивіскою газети над входом",
     "caption": {
       "uk": "Вхід до будівлі The New York Times на Восьмій авеню в Нью-Йорку. Фото: ⟦АВТОР⟧ / Вікісховище, ⟦ЛІЦЕНЗІЯ⟧.",
-      "en": "The entrance to The New York Times building on Eighth Avenue in New York. Photo: ⟦АВТОР⟧ / Wikimedia Commons, ⟦ЛІЦЕНЗІЯ⟧."
-    }
+      "en": "The entrance to The New York Times building on Eighth Avenue in New York. Photo: ⟦АВТОР⟧ / Wikimedia Commons, ⟦ЛІЦЕНЗІЯ⟧.",
+      "crh": "Nyu-Yorkta Sekizinci avenüdeki The New York Times binasına kiriş. Fotoresim: ⟦АВТОР⟧ / Wikimedia Commons, ⟦ЛІЦЕНЗІЯ⟧."
+    },
+    "altCrh": "The New York Times binasınıñ ögü, kirişniñ üstünde gazetanıñ büyük yazısı"
   },
   "decision": "Andrii Ianitskyi",
   "approvedBy": {
@@ -37,5 +39,8 @@
     "session": "claude.ai, проєкт ProMedia News, Claude session b531f311-5072-54f8-afd4-d939b05e9b4c",
     "enApproval": "EN-версія («The New York Times films concerts right in its newsroom. Rosalía sang first») — «Перекладай далі (21.12.2026, 19:57) — після правила «англійська версія обов'язкова»»"
   },
-  "approvedInChat": "Андрій Яніцький, 14.12.2026 19:24: «давай публікуй, якщо можна додати відео, то додай» (заголовок — варіант 1, позначений у чернетці)"
+  "approvedInChat": "Андрій Яніцький, 14.12.2026 19:24: «давай публікуй, якщо можна додати відео, то додай» (заголовок — варіант 1, позначений у чернетці)",
+  "titleCrh": "The New York Times kontsertlerni doğrudan-doğru redaktsiyada çıqara. Birinci olıp Rosalía yırladı",
+  "excerptCrh": "The New York Times Popcast: Encore video kontsertler seriyasını başlattı, onı Manhattandaki redaktsiyasında çıqara. Birinci olıp Rosalía çıqışta bulundı.",
+  "bodyMdCrh": "Amerikanıñ The New York Times gazetası Popcast: Encore video kontsertler seriyasını başlattı. Onı Manhattandaki redaktsiyasında çıqara, birinci çıqarılışta ispan yırcısı Rosalía yırladı.\n\nBirinci çıqarılışnı gazeta YouTubeda 10 dekabrde derc etti, seriyanıñ başlağanını ise The New York Times Company [matbuat beyanatında](https://www.nytco.com/press/introducing-popcast-encore-a-new-concert-video-series-from-the-new-york-times/) ilân etti. Çıqaruvnıñ tafsilâtlarını [Forbes](https://www.forbes.com/sites/oliviashalhoup/2026/12/11/rosala-turns-the-new-york-times-newsroom-into-a-stage-with-popcast-encore/) tarif ete.\n\nGazetanıñ naşiri, The New York Times Company, sentâbr soñuna basma ve raqamlı mahsulatlarnıñ 13,76 million abunecisine saip edi, dep [bildirdi şirket](https://www.sec.gov/Archives/edgar/data/0000071691/000007169126000039/pressrelease9302026.htm) 2026 senesiniñ üçünci çerigi içün esabatında. Abune paketine haberlerden ğayrı oyunlar, aşhane servisi, Wirecutter mal taqrizleri ve The Athletic sport neşiri kire. Endi gazeta muzıka intervyularını ayrı kontsert video mahsulatına da çevire.\n\nPopcast — The New York Timesnıñ er aftalıq muzıka podkastı, o 2006 senesinden berli çıqa. 2023 senesi o, gazeta podkastları arasında birinci olıp video formatnı sınap baqtı, endi ise video çıqarılışlar YouTube ve TikTokta da derc etile. [Podkast ve audio içün mesül olğan](https://pulitzercenter.org/people/sam-dolnick) redaktsiya reberiniñ muavini **Sam Dolnick** Forbesqa ayttı: gazeta video ile ==«çoq sınavlar keçire».==\n\nRosalía LUX albomından yedi yır icra etti, telli çalğılar, pianino ve urma çalğılar ile akustik aranjirovkada. Muzıkacılar redaktsiya masaları arasında turdılar, seyirciler, esasen gazeta hadimleri ise merdivenlerden ve balkonlardan baqtılar.\n\n[youtube](https://www.youtube.com/watch?v=oxpdrl9gfTU)\n*Rosalíanıñ The New York Times redaktsiyasındaki kontserti, Popcast: Encore birinci çıqarılışı. Video: The New York Times / YouTube.*\n\nSeriyanı podkastnı alıp barğan aynı jurnalistler alıp bara: muzıka tenqidçisi **Jon Caramanica** ve muzıka muhbiri **Joe Coscarelli**. Popcast: Encoreda tek podkastqa endi musafir olğan artistler çıqışta bulunıp olalar, yani er kontsertten evel intervyu ola. Rosalía 2025 senesi 30 oktâbrde, LUX çıqmazdan takriben bir afta evel, [alıp barıcılar ile subetleşti](https://pocketcasts.com/podcast/popcast/24f9a050-1b0c-012e-006e-00163e1b201c/rosal%C3%ADa-interview-on-lux-singing-in-13-languages-euphoria-bj%C3%B6rk/b3f7788b-d2a6-40f6-bf7f-ebf4ebf5b815). Çıqarılışlar çoq olmaycaq: alıp barıcılar «efsanelerni ya da kelecekteki efsanelerni» davet etmek isteyler, dep yaza Forbes.\n\nGazeta redaktsiyada kontsertlerni Popcast: Encore adı peyda olmazdan evel de keçire edi: 2024 senesi redaktsiyada Amerika muzıkacısı André 3000 çaldı, 2025 senesi ise yırcı Erykah Badu yırladı.\n\nForbes yañı seriyanıñ eñ yaqın beñzeri dep Amerika cemaat yayıncısı NPR-niñ Tiny Desk kontsertlerini adlandıra. Birinci böyle kontsertni NPR [2008 senesi aprelde yazdı](https://www.npr.org/2019/10/01/762030044/the-best-of-the-very-beginning-of-tiny-desk-concerts): yırcı Laura Gibson Vaşingtonda radio alıp barıcısı **Bob Boilen**niñ iş masası başında çıqışta bulundı.\n\n[Oquñız da: The New York Times kino sevüvciler içün sotsial şebekeni ne içün 330 million dollarğa satın ala](https://news.promedia.report/crh/article/the-new-york-times-kupuie-letterboxd-za-330-milioniv-dolariv)\n\n---\n\n*Fotoresim: Nyu-Yorkta Sekizinci avenüdeki The New York Times binası, Wikimedia Commons.*\n\n*Menbalar: The New York Times Company matbuat beyanatı ve çeriklik esabatı, Forbes, Popcast, NPR, Pulitzer Center, The New York Timesnıñ YouTubedaki videosı.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*\n"
 }
