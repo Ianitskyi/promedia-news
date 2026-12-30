@@ -1,0 +1,157 @@
+{
+  "slug": "kerivnyk-shi-v-meta-vybachyvsia-za-slova-liudy-taki-tupi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T16:40:30.159Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичні зауваження першого проходу виправлено: «супутникові» знімки, джерело переліку загроз, «організатори просили», лід і посилання для слів Ніла Мехти. Позицію Greenoaks додано. Нових фактичних помилок не знайдено. Лишилися дрібні правки: застарілий доказ у selfCheck, речення про сервіси Meta без джерела, «передає видання» без назви, незрозуміло, чий це запис. Звірено 20 речень із фактами (із заголовком, лідом, підписом і рядком про dev.ua), 2 прямі й 6 непрямих цитат. Джерела читано через WebFetch, який повертає переказ і короткі цитати. The New York Times, допис у X і сторінку Вікісховища напряму не звірено. Обкладинку у файлі переглянуто.",
+    "factCheck": [
+      {
+        "claim": "«Люди такі тупі. ШІ точно краще за людей створюватиме бізнеси»; перед цим образливе слово",
+        "status": "confirmed",
+        "evidence": "SCMP (текст AFP): «Humans are so stupid. A.I. is definitely going to be better at building businesses than humans»; образа стоїть перед цими словами.",
+        "sourceUrl": "https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak",
+        "fix": ""
+      },
+      {
+        "claim": "Біологічні ризики, суспільний колапс і велика війна з Китаєм, пише Fox Business",
+        "status": "confirmed",
+        "evidence": "Fox Business: «bio-risk, societal collapse, macro war with China». Атрибуцію виправлено правильно.",
+        "sourceUrl": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+        "fix": ""
+      },
+      {
+        "claim": "Слова були «геть дурними й неправильними»; уривки вирвали з контексту; його спеціально просили про провокативні сценарії",
+        "status": "confirmed",
+        "evidence": "Fox Business: «totally dumb and wrong», «excerpts that are clearly taken out of context», «specifically asked to explore provocative scenarios about the future of AI». Допис датовано вівторком, 29 грудня.",
+        "sourceUrl": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+        "fix": "Необов'язково, точніше: «про провокативні сценарії майбутнього ШІ»"
+      },
+      {
+        "claim": "Ніл Мехта, засновник Greenoaks, вів розмову й навмисно підштовхував гостя до провокативних відповідей",
+        "status": "confirmed",
+        "evidence": "TNW називає його засновником фонду, який брав інтерв'ю у Ванга, і наводить: «I deliberately challenged him to be provocative».",
+        "sourceUrl": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+        "fix": ""
+      },
+      {
+        "claim": "У фонді заявили, що розмова була не для запису, а записали її незаконно",
+        "status": "confirmed",
+        "evidence": "TNW: представниця фонду написала, що розмова була off the record, і звинуватила когось із присутніх у незаконному записі. У тексті це подано як заяву фонду.",
+        "sourceUrl": "https://thenextweb.com/news/alexandr-wang-meta-apology-leaked-audio-humans-so-stupid",
+        "fix": ""
+      },
+      {
+        "claim": "У Meta послалися на пояснення Ванга, пише Engadget",
+        "status": "confirmed",
+        "evidence": "Речник Meta вказав на заяву Ванга про вирвані з контексту слова.",
+        "sourceUrl": "https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/",
+        "fix": ""
+      },
+      {
+        "claim": "Ванг керує Meta Superintelligence Labs з червня 2025 року",
+        "status": "confirmed",
+        "evidence": "Fox Business: призначений у червні 2025 року першим директором зі ШІ, щоб очолити Superintelligence Labs. У самому реченні посилання немає.",
+        "sourceUrl": "https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces",
+        "fix": "Додати посилання на Fox Business"
+      },
+      {
+        "claim": "Scale AI аналізувала знімки Києва, Харкова й Дніпра, зроблені згори, і безоплатно передала дані українським військовим",
+        "status": "confirmed",
+        "evidence": "Defense One: знімки трьох міст, «overhead image», «has donated the datasets to the Ukrainian military»; збирати почали в березні 2022 року. Розповідав про це представник компанії Шандс Пікетт.",
+        "sourceUrl": "https://www.defenseone.com/technology/2023/01/how-ai-could-predict-damage-ukraine-russian-missiles/381633/",
+        "fix": "Необов'язково: «за словами представника компанії»"
+      },
+      {
+        "claim": "Українською про це написало dev.ua",
+        "status": "confirmed",
+        "evidence": "Новина dev.ua від 30 грудня 2026 року про ті самі слова.",
+        "sourceUrl": "https://dev.ua/news/liudy-tupi-meta-1798621261",
+        "fix": ""
+      },
+      {
+        "claim": "Meta належать Facebook, Instagram, WhatsApp і Threads",
+        "status": "unverifiable",
+        "evidence": "У джерелах новини не знайдено, ознак помилки немає. Пошук показав офіційну сторінку Meta про компанію, але її тексту рецензент не читав.",
+        "sourceUrl": "https://www.meta.com/about/company-info/",
+        "fix": "Відкрити сторінку Meta, звірити й поставити посилання"
+      },
+      {
+        "claim": "The New York Times опублікувала уривки 29 грудня",
+        "status": "unverifiable",
+        "evidence": "Статтю не відкривали: доступ закритий. Те, що запис отримала й описала саме ця газета, підтверджують SCMP і TNW.",
+        "sourceUrl": "https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html",
+        "fix": "Редакторові з доступом звірити цитати"
+      },
+      {
+        "claim": "Фото: The Grove, 17 листопада 2022 року, Village Global, CC BY 2.0",
+        "status": "unverifiable",
+        "evidence": "Сторінка Вікісховища не відкрилася (url_not_found).",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Alexandr_Wang_-_The_Grove_2022.jpg",
+        "fix": "Відкрити сторінку файлу й звірити дату, подію, автора й ліцензію"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "передає видання",
+        "problem": "Назва видання лишилася в попередньому абзаці, а посилання тут немає. Читач може подумати на іншу редакцію.",
+        "fix": "«…, передає [Fox Business](…)»"
+      },
+      {
+        "fragment": "Уривки із 45-хвилинного запису",
+        "problem": "Не сказано, що це запис саме цієї зустрічі. Зауваження з першого проходу лишилося.",
+        "fix": "«Уривки з 45-хвилинного запису цієї розмови…»"
+      },
+      {
+        "fragment": "Він каже, що слова вирвали з контексту",
+        "problem": "У ліді перед «він» стоїть The New York Times, а йдеться про Ванга.",
+        "fix": "«Пан Александр каже, що їх вирвали з контексту»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не підтверджує сказаного",
+        "fragment": "selfCheck, names: «Його засновник **Ніл Мехта** підтвердив»",
+        "fix": "Такого рядка в тексті вже немає. Оновити: «Його засновник **Ніл Мехта**, який вів розмову, каже» — і додати TNW як джерело."
+      },
+      {
+        "rule": "Жодного факту «з пам'яті»",
+        "fragment": "Meta належать Facebook, Instagram, WhatsApp і Threads",
+        "fix": "Звірити з офіційною сторінкою Meta й додати посилання."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "цитує пана Александра South China Morning Post",
+        "fix": "Цитата походить із The New York Times, а текст SCMP підготувала AFP. Редактор має або звірити її з NYT, або свідомо погодити вторинне джерело."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "CC BY 2.0, кадровано",
+        "fix": "Показати редакторові саме кадровану обкладинку й зафіксувати погодження: рецензент його не бачив."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Необов'язково: додати речення про прогноз Ванга, що кілька компаній зі ШІ, серед них Meta, невдовзі контролюватимуть світову економіку (TNW).",
+        "why": "Для читача це важливіше за лайку й пояснює, чому слова викликали розголос."
+      }
+    ],
+    "headlineOptions": [
+      "Керівник ШІ в Meta вибачився за слова «люди такі тупі»",
+      "«Люди такі тупі»: керівник ШІ в Meta вибачився після витоку запису"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "У файлі видно людину в чорному одязі, яка говорить у мікрофон; це збігається з альт-текстом. Особу за самим знімком не підтверджено.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Alexandr_Wang_-_The_Grove_2022.jpg"
+      }
+    ]
+  }
+}
