@@ -23,7 +23,7 @@
   "selfCheck": [
     {
       "lesson": "fact-sources",
-      "evidence": "«Новий випуск з'являється на сайті» і «зокрема у вихідні» — https://brief.promedia.report/ і репозиторій promedia-brief, config/editorial.json, edition_weekdays 0–6 (рішення власника 26.12.2026); «зазвичай після восьмої ранку» — час комітів випусків 15–30.12.2026: 08:02–08:51; «приблизно за п'ять хвилин» — випуски 24–30.12 тривали 3:24–5:08; те саме на https://brief.promedia.report/demo.html"
+      "evidence": "«Новий випуск з'являється на сайті» і «зокрема у вихідні» — https://brief.promedia.report/ і репозиторій promedia-brief, config/editorial.json, edition_weekdays 0–6 (рішення власника 26.12.2026); «зазвичай після восьмої» — час комітів випусків 15–30.12.2026: 08:02–08:51; «приблизно за п'ять хвилин» — випуски 24–30.12 тривали 3:24–5:08; те саме на https://brief.promedia.report/demo.html"
     },
     {
       "lesson": "fact-doubtful",
@@ -43,7 +43,7 @@
     },
     {
       "lesson": "plagiarism",
-      "evidence": "Текст власний, про власний проєкт: «Повних текстів редакцій BRIEF не публікує»"
+      "evidence": "Текст власний, про власний проєкт: «BRIEF бере новини лише з перевірених українських медіа»"
     },
     {
       "lesson": "links",
