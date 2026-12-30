@@ -84,7 +84,8 @@ test("promedia.report: /api/articles passes the storyline name for the homepage 
   const list = [rows[0], { slug: "other", title: "Інша", published_at: "2026-12-20T10:00:00Z" }];
   const db = { prepare: () => ({ bind: () => ({ all: async () => ({ results: list }), first: async () => null }) }) };
   const path = "/api/articles?limit=12&withHero=1";
-  const { items } = await (await handlePublicRoute(new Request(base + path), { DB: db }, new URL(base + path))).json();
+  const { items, stories } = await (await handlePublicRoute(new Request(base + path), { DB: db }, new URL(base + path))).json();
   assert.deepEqual(items[0].story, { id: story.id, name: story.name });
   assert.equal(items[1].story, null);
+  assert.deepEqual(stories, STORIES.filter(s => !s.archived).map(({ id, name }) => ({ id, name })));
 });

@@ -494,6 +494,10 @@ ${entries.slice(0, 1000).join("\n")}
       viewsUpdatedAt: a.views_updated_at ?? null,
       url: `https://news.promedia.report/article/${a.slug}`
     }));
+    // Рядок «Стежимо» на promedia.report: активні сюжети в порядку реєстру (новіші — вище).
+    if (url.searchParams.get("withHero") === "1") {
+      return corsJson({ items, stories: STORIES.filter(s => !s.archived).map(({ id, name }) => ({ id, name })) });
+    }
     return corsJson({ items });
   }
 

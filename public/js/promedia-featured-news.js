@@ -113,6 +113,19 @@
     return a;
   }
 
+  // Рядок «Стежимо» (30.12.2026): активні сюжети під головною новиною; на телефоні прокручується вбік.
+  var FOLLOW_LABEL = { uk: "Стежимо", en: "Following", crh: "Taqip etemiz", de: "Wir verfolgen", pl: "Śledzimy", fr: "À suivre", ja: "注目" };
+  function storiesRow(stories, lang) {
+    var badges = (Array.isArray(stories) ? stories : []).map(function (story) { return storyBadge({ story: story }, lang); }).filter(Boolean);
+    if (!badges.length) return null;
+    var label = FOLLOW_LABEL[lang] || FOLLOW_LABEL.uk;
+    var nav = el("nav", "pm-stories-row");
+    nav.setAttribute("aria-label", label);
+    nav.appendChild(el("span", "pm-stories-label", label));
+    badges.forEach(function (badge) { nav.appendChild(badge); });
+    return nav;
+  }
+
   function metaLine(item, lang, mode) {
     var line = el("p", "pm-news-lead-meta");
     var r = rubric(item, lang);
@@ -160,6 +173,12 @@
       ".pm-series-badge:hover{color:#0d0c5c!important}",
       ".pm-series-badge.pm-story-badge{background:#eaecfa;color:#0d0c5c!important;margin-left:0;font-size:11px!important;font-weight:600!important;line-height:1.6!important;white-space:normal;max-width:100%;box-sizing:border-box}",
       ".pm-series-badge.pm-story-badge:hover{text-decoration:underline!important}",
+      ".pm-news-lead-col{flex:999 1 520px;min-width:0;display:flex;flex-direction:column;gap:22px}",
+      ".pm-news-lead-col>.pm-news-lead-main{flex:none}",
+      ".pm-stories-row{display:flex;align-items:center;gap:8px;margin:0;overflow-x:auto;scrollbar-width:none;-webkit-overflow-scrolling:touch}",
+      ".pm-stories-row::-webkit-scrollbar{display:none}",
+      ".pm-stories-label{flex:none;margin-right:2px;color:#66667d;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:600}",
+      ".pm-stories-row .pm-series-badge.pm-story-badge{flex:none;padding:6px 10px 6px 8px;font-size:12px!important;line-height:1.5!important;white-space:nowrap;max-width:none}",
       ".pm-series-badge-icon{flex:none}",
       ".pm-news-lead .pm-xmas-frame{position:relative;overflow:hidden;border-radius:8px}",
       ".pm-news-lead .pm-xmas-frame img{border-radius:0}",
@@ -452,6 +471,15 @@
         loadTimeScript();
         grid.classList.add("pm-news-lead-active");
         grid.replaceChildren(renderLead(items, lang));
+        // Під головною новиною, а не над стрічкою: другий ряд кнопок угорі тіснив екран (Андрій Яніцький, 30.12.2026).
+        var row = storiesRow(data.stories, lang);
+        var lead = grid.querySelector(".pm-news-lead-main");
+        if (row && lead) {
+          var col = el("div", "pm-news-lead-col");
+          lead.parentNode.insertBefore(col, lead);
+          col.appendChild(lead);
+          col.appendChild(row);
+        }
         grid.dataset.pmFeaturedNewsStatus = "updated";
       })
       .catch(function () {
