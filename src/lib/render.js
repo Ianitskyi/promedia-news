@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261229w1";
+const ASSET_V = "20261230w1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2678,7 +2678,25 @@ function commentsSection(article, lang) {
   <script defer src="/js/promedia-comments.js?v=${ASSET_V}"></script>`;
 }
 
-export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, comments = false }) {
+// Гортання новин свайпом на телефоні (рішення Андрія Яніцького, 30.12.2026): картка «Наступна новина»
+// після тексту й адреси сусідів для /js/promedia-article-swipe.js. На комп'ютері блок приховано.
+const NEXT_STORY_LABEL = { uk: "Наступна новина", en: "Next story", crh: "Soñraki haber", de: "Nächste Nachricht", pl: "Następna wiadomość", fr: "Article suivant", ja: "次のニュース" };
+const PREV_STORY_LABEL = { uk: "Попередня новина", en: "Previous story", crh: "Evelki haber", de: "Vorherige Nachricht", pl: "Poprzednia wiadomość", fr: "Article précédent", ja: "前のニュース" };
+function articleSwipeNav(neighbours, lang) {
+  const { next, prev } = neighbours || {};
+  if (!next && !prev) return "";
+  const href = a => `${langPrefix(lang)}/article/${escapeHtml(a.slug)}`;
+  const data = (dir, a, label) => a ? ` data-${dir}-url="${href(a)}" data-${dir}-title="${escapeHtml(articleTitle(a, lang))}" data-${dir}-label="${escapeHtml(pick(label, lang))}"` : "";
+  const card = next ? `<a href="${href(next)}">
+      <span class="article-swipe-label">${escapeHtml(pick(NEXT_STORY_LABEL, lang))}</span>
+      <span class="article-swipe-title">${escapeHtml(articleTitle(next, lang))}</span>
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+    </a>` : "";
+  return `<nav class="article-swipe-nav"${next ? "" : " hidden"} aria-label="${escapeHtml(pick(NEXT_STORY_LABEL, lang))}"${data("next", next, NEXT_STORY_LABEL)}${data("prev", prev, PREV_STORY_LABEL)}>${card}</nav>
+  <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script>`;
+}
+
+export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, comments = false }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
@@ -2720,6 +2738,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${PRACTICE_TOPICS.filter(topic => topic.tags.some(tag => tags.includes(tag)))
     .map(topic => `<a class="article-tag" href="${langPrefix(lang)}/?topic=${topic.id}">${escapeHtml(pick(topic.labels, lang))} →</a>`).join(" ")}
   ${articleEditions(article, lang)}
+  ${articleSwipeNav(neighbours, lang)}
   ${comments ? commentsSection(article, lang) : ""}
   ${supportRelated(article, tags, lang)}
   ${donateCard(lang, "article-end")}
