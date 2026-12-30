@@ -1,0 +1,149 @@
+{
+  "slug": "doslidnyk-rozkrytykuvav-ideiu-tsyfrovoho-suverenitetu",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T19:40:25.340Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено заголовок, підзаголовок, 17 речень тексту, підпис до фото й 1 пряму цитату. Зауваження першого проходу до фактів закрито. Лишилося три обов'язкові правки: 1) німецько-французьке означення передано неточно; 2) слово «оксиморон» приписано Морозову, хоча воно стоїть у вступі над статтею; 3) «французькі компанії» узагальнено, у джерелі йдеться про конкретні компанії з плану. Не звірено: адресу статті на monde-diplomatique.fr (сайт заблоковано) і сторінку фото у Вікісховищі (не відкрилася). Обкладинку переглянуто візуально: кадр відповідає альт-тексту.",
+    "factCheck": [
+      {
+        "claim": "Цифровий суверенітет — це прагнення менше залежати від чужих технологій, даних і сервісів: так його описують уряди Німеччини й Франції",
+        "status": "doubtful",
+        "evidence": "Немає в джерелі в такому вигляді. Спільне означення: «Digital sovereignty is the capability and capacity to develop, provide, use, adapt and control digital technologies», тобто здатність, а не прагнення. Зменшення критичних залежностей без ізоляції — мета. Формули «чужих технологій, даних і сервісів» в означенні немає. Дата пресрелізу: 17.06.2026.",
+        "sourceUrl": "https://bmds.bund.de/aktuelles/pressemitteilungen/detail/deutschland-und-frankreich-praesentieren-gemeinsame-definition-von-digitaler-souveraenitaet",
+        "fix": "Уряди Німеччини й Франції [визначають](https://bmds.bund.de/aktuelles/pressemitteilungen/detail/deutschland-und-frankreich-praesentieren-gemeinsame-definition-von-digitaler-souveraenitaet) цифровий суверенітет як здатність самостійно розробляти, використовувати й контролювати цифрові технології. Мета — зменшити критичні залежності, але не відгороджуватися від світу."
+      },
+      {
+        "claim": "він назвав «суверенний ШІ» оксимороном, бо ця технологія залежить від американської промисловості",
+        "status": "doubtful",
+        "evidence": "Помилка атрибуції. Слова «um oximoro, já que essa tecnologia depende das indústrias norte-americanas» стоять у вступі над статтею, а не у відкритому авторському тексті. Французький вступ новина правильно приписує виданню, тут має бути так само. Дата 4.11.2025 і автор підтверджені.",
+        "sourceUrl": "https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/",
+        "fix": "У листопаді 2025 року [бразильське видання](https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/) Le Monde diplomatique опублікувало його статтю про «суверенний ШІ». У вступі до неї цей вислів названо оксимороном, бо технологія залежить від американської індустрії."
+      },
+      {
+        "claim": "Але французькі компанії, зазначає Морозов, працюють на процесорах американської Nvidia",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: виходить, що всі французькі компанії. У статті: «todas essas companhias funcionam graças aos processadores gráficos (GPU) Blackwell da Nvidia». Перед цим перелічено учасників плану: фонди ОАЕ, канадські пенсійні фонди, американський капітал і великі французькі компанії Iliad, Orange, Thales. Найприродніше «ці компанії» — три останні, але фраза трохи неоднозначна.",
+        "sourceUrl": "https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/",
+        "fix": "Але компанії з цього плану, серед яких французькі Iliad, Orange і Thales, працюють на процесорах американської Nvidia, писав Морозов."
+      },
+      {
+        "claim": "Назва, автор, січневий номер, вступ, цитата «витончену форму залежності»",
+        "status": "confirmed",
+        "evidence": "Скриншот: «Illusoire “souveraineté numérique”», Par Evgeny Morozov, «Cet article est paru dans le mensuel daté janvier 2027», «une forme sophistiquée de dépendance». Повної адреси на скриншоті не видно, посилання не звірено.",
+        "sourceUrl": "https://www.monde-diplomatique.fr/2027/01/MOROZOV/70374",
+        "fix": "Перед випуском редакторові відкрити посилання."
+      },
+      {
+        "claim": "Білорусько-італійський письменник, який вивчає зв'язок технологій і політики",
+        "status": "confirmed",
+        "evidence": "LSE: «a Belarusian and Italian writer, researcher, and intellectual», «studies the political and social implications of technology».",
+        "sourceUrl": "https://www.lse.ac.uk/events/ai-socialism",
+        "fix": ""
+      },
+      {
+        "claim": "Докторський ступінь з історії науки в Гарварді",
+        "status": "confirmed",
+        "evidence": "«I hold a PhD in History of Science from Harvard University».",
+        "sourceUrl": "https://evgenymorozov.net/",
+        "fix": ""
+      },
+      {
+        "claim": "The Net Delusion, 2011 рік: інтернет служить і диктатурам",
+        "status": "confirmed",
+        "evidence": "NPR, січень 2011 року: Морозов доводить, що авторитарна влада стежить через соцмережі й поширює пропаганду. У тексті немає посилання.",
+        "sourceUrl": "https://www.npr.org/2011/01/04/132653928/in-the-net-delusion-internet-serves-oppressors",
+        "fix": "Бажано додати посилання на NPR."
+      },
+      {
+        "claim": "Макрон у лютому 2025 року оголосив про 109 млрд євро приватних інвестицій, зокрема в центри обробки даних",
+        "status": "confirmed",
+        "evidence": "«109 milliards d'investissements privés, étrangers et français», «Ce sont des data centers». Сторінка датує виступ 10 лютого 2025 року.",
+        "sourceUrl": "https://www.elysee.fr/emmanuel-macron/2025/02/11/cloture-de-la-premiere-journee-du-sommet-pour-laction-sur-lia",
+        "fix": ""
+      },
+      {
+        "claim": "Книжка: 15 січня 2027 року, 15 євро, видають спільно з Le Monde diplomatique",
+        "status": "confirmed",
+        "evidence": "«À paraître le 15 janvier 2027», «15,00 €», «Une coédition avec Le Monde diplomatique». Видавець — La Dispute.",
+        "sourceUrl": "https://ld-es.fr/catalogue/la-dispute/geopolitique-de-l-intelligence-artificielle",
+        "fix": ""
+      },
+      {
+        "claim": "Робота українського скульптора Дмитра Шавали Cold Pressure",
+        "status": "confirmed",
+        "evidence": "Підпис на скриншоті: Dmytro Shavala, «Cold Pressure», 2025. Saatchi Art: український скульптор, живе й працює у Львові.",
+        "sourceUrl": "https://www.saatchiart.com/shawood",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: Internetdagarna, 2015 рік, Sara Arnald / Internetstiftelsen, CC BY 2.0",
+        "status": "unverifiable",
+        "evidence": "Сторінка Вікісховища не відкрилася. На кадрі чоловік у чорному піджаку й окулярах на сцені, позаду напис Internetdagarna. Автора, рік, ліцензію й особу за сторінкою файлу не звірено.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Internetdagarna_2015_(22876038279).jpg",
+        "fix": "Перед випуском відкрити сторінку файлу й звірити підпис."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Гасло є в програмах різних політичних сил",
+        "problem": "Твердження видання подано від себе, джерело видно лише в наступному реченні.",
+        "fix": "«Гасло, пише Le Monde diplomatique, є в програмах різних політичних сил…»"
+      },
+      {
+        "fragment": "У книжці 2011 року The Net Delusion",
+        "problem": "Назва без пояснення українською.",
+        "fix": "«The Net Delusion („Мережева омана“)»"
+      },
+      {
+        "fragment": "Статтю проілюстрували роботою українського скульптора",
+        "problem": "Після абзаців про бразильську статтю й книжку неясно, яку саме статтю; назва роботи відірвана.",
+        "fix": "«Нову статтю Морозова в Le Monde diplomatique проілюстрували роботою Cold Pressure („Холодний тиск“) українського скульптора **Дмитра Шавали**, який [працює у Львові](https://www.saatchiart.com/shawood).»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Звірка з джерелом по реченнях",
+        "fragment": "так його [описують]",
+        "fix": "Уряди Німеччини й Франції [визначають](https://bmds.bund.de/aktuelles/pressemitteilungen/detail/deutschland-und-frankreich-praesentieren-gemeinsame-definition-von-digitaler-souveraenitaet) цифровий суверенітет як здатність самостійно розробляти, використовувати й контролювати цифрові технології. Мета — зменшити критичні залежності, але не відгороджуватися від світу."
+      },
+      {
+        "rule": "Атрибуція: «Пише X» звіряй саме з X",
+        "fragment": "він назвав «суверенний ШІ» оксимороном",
+        "fix": "У листопаді 2025 року [бразильське видання](https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/) Le Monde diplomatique опублікувало його статтю про «суверенний ШІ». У вступі до неї цей вислів названо оксимороном, бо технологія залежить від американської індустрії."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "Обкладинка 2026-12-31-yevhen-morozov-internetdagarna-2015.jpg",
+        "fix": "У JSON є лише загальне «Окей» без назви файлу. Переконатися, що редактор погодив саме цей кадр і бачив текст після правок."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Назвати видавництво: «Її видає La Dispute спільно з Le Monde diplomatique».",
+        "why": "Зараз не сказано, хто другий видавець."
+      },
+      {
+        "suggestion": "У підписі пояснити Internetdagarna: конференція про інтернет у Швеції.",
+        "why": "Назва нічого не каже читачеві."
+      }
+    ],
+    "headlineOptions": [
+      "Дослідник розкритикував ідею цифрового суверенітету",
+      "Євген Морозов назвав цифровий суверенітет ілюзорним"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка книжки Géopolitique de l'intelligence artificielle",
+        "whereInText": "Після абзацу про книжку, за бажанням",
+        "sourceHint": "https://ld-es.fr/catalogue/la-dispute/geopolitique-de-l-intelligence-artificielle"
+      }
+    ]
+  }
+}
