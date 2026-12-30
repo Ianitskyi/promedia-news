@@ -1,0 +1,56 @@
+{
+ "slug": "oleksandra-koval",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "manager",
+ "name": {
+  "uk": "Олександра Коваль",
+  "en": "Oleksandra Koval"
+ },
+ "sort": {
+  "uk": "Коваль Олександра",
+  "en": "Koval Oleksandra"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "виконувачка обов'язків директорки Українського інституту книги",
+  "en": "Acting Director of the Ukrainian Book Institute"
+ },
+ "summary": {
+  "uk": "Засновниця львівського «Форуму видавців». З грудня 2018 року очолює Український інститут книги.",
+  "en": "Founder of the Publishers' Forum in Lviv. She has headed the Ukrainian Book Institute since December 2018."
+ },
+ "bio": {
+  "uk": "Олександра Коваль родом зі Львова, закінчила Львівський лісотехнічний інститут. У книжковій галузі працює від початку незалежності України.\n\nПані Олександра заснувала «Форум видавців у Львові» й акцію дитячого читання «Книгоманія», 1994 року стала співзасновницею Української асоціації видавців та книгорозповсюджувачів. З грудня 2018 року очолює Український інститут книги. Вона ініціаторка та співавторка Стратегії промоції читання на 2023–2032 роки.\n\nЛауреатка премії імені Василя Стуса (2016), має орден княгині Ольги III ступеня (2018).",
+  "en": "Oleksandra Koval comes from Lviv, a city in western Ukraine, and graduated from the Lviv Forestry Engineering Institute. She has worked in the book sector since the early years of Ukraine's independence.\n\nKoval founded the Publishers' Forum in Lviv and the children's reading campaign Knyhomaniia, and in 1994 co-founded the Ukrainian Publishers and Booksellers Association. She has headed the Ukrainian Book Institute since December 2018, and initiated and co-wrote Ukraine's reading promotion strategy for 2023–2032.\n\nShe received the Vasyl Stus Prize in 2016 and the Order of Princess Olha, third class, in 2018."
+ },
+ "facts": [
+  [
+   "Організація",
+   "Український інститут книги"
+  ],
+  [
+   "Очолює",
+   "з грудня 2018 року"
+  ],
+  [
+   "Освіта",
+   "Львівський лісотехнічний інститут"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Український інститут книги: команда",
+   "url": "https://ubi.org.ua/uk/organization/team"
+  },
+  {
+   "title": "Інтерфакс-Україна: інтерв'ю з Олександрою Коваль",
+   "url": "https://interfax.com.ua/news/interview/1175888.html"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://ubi.org.ua/uk/organization/team",
+  "quote": "Олександра Коваль родом зі Львова"
+ },
+ "updated": "2026-12-30"
+}

@@ -1,0 +1,59 @@
+{
+  "slug": "ukrainskyi-instytut-knyhy",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "Український інститут книги",
+    "en": "Ukrainian Book Institute"
+  },
+  "sort": {
+    "uk": "Український інститут книги",
+    "en": "Ukrainian Book Institute"
+  },
+  "aliases": [
+    "УІК"
+  ],
+  "match": [
+    "Український інститут книги",
+    "Українського інституту книги",
+    "Українському інституту книги",
+    "Українським інститутом книги",
+    "Ukrainian Book Institute",
+    "ubi.org.ua"
+  ],
+  "type": {
+    "uk": "державна установа у сфері книги й читання",
+    "en": "state institution for books and reading"
+  },
+  "summary": {
+    "uk": "Підтримує видавців, авторів і перекладачів, поповнює бібліотеки та заохочує читати.",
+    "en": "Supports publishers, authors and translators, stocks libraries and promotes reading."
+  },
+  "bio": {
+    "uk": "Український інститут книги — державна установа, яка з 2016 року допомагає книжковій галузі та заохочує українців читати. За даними інституту, він передав публічним бібліотекам понад 2 млн примірників, організував 59 національних стендів на міжнародних книжкових ярмарках і підтримав переклад понад 250 українських книжок. Інститут також проводить конкурси проєктів із промоції читання. З грудня 2018 року його очолює Олександра Коваль.",
+    "en": "The Ukrainian Book Institute is a state institution created in 2016 to develop the book sector and promote reading. By its own account, it has supplied public libraries with more than 2 million copies, organised 59 national stands at international book fairs and supported translations of more than 250 Ukrainian books. It also runs competitions for reading promotion projects. Oleksandra Koval has headed it since December 2018."
+  },
+  "facts": [
+    [
+      "Створено",
+      "2016 року"
+    ],
+    [
+      "Очолює",
+      "Олександра Коваль, виконувачка обов'язків директорки"
+    ]
+  ],
+  "website": "https://ubi.org.ua",
+  "sources": [
+    {
+      "title": "Український інститут книги: про нас",
+      "url": "https://ubi.org.ua/uk/organization"
+    },
+    {
+      "title": "Український інститут книги: команда",
+      "url": "https://ubi.org.ua/uk/organization/team"
+    }
+  ],
+  "updated": "2026-12-30"
+}
