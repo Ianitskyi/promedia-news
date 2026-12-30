@@ -1,0 +1,59 @@
+{
+ "slug": "shi-ahenty-vidtvoryly-manhetten-dlia-velosypedystiv",
+ "title": "ШІ-агенти відтворили Мангеттен, яким можна кататися на велосипеді",
+ "excerpt": "Понад сотня агентів написала код браузерної гри. Вулиці в ній справжні, а крамниці вигадані.",
+ "bodyMd": "У браузері тепер можна безплатно покататися на велосипеді тривимірним Мангеттеном, центральним районом Нью-Йорка. Його відтворили ШІ-агенти.\n\nКод [гри](https://bikearoundnyc.com/) Ride a bike through New York написали понад сто ШІ-агентів — програм, які самостійно виконують доручені завдання. Керував ними **Анмол Тукрел**, співробітник американської компанії Anthropic. Він [показав гру в X](https://x.com/anmoltukrel/status/2135147978532737435) 21 грудня, у день виходу нової моделі Claude Opus 5.6, на якій працювали агенти. В Україні на проєкт звернув увагу [«Хмарочос»](https://hmarochos.kiev.ua/2026/12/23/sotnya-shi-agentiv-vidtvoryla-onlajn-mangetten-tam-mozhna-onlajn-pokatatysya-na-velosypedi/).\n\nКожен агент мав вузьку ділянку: один займався лише деревами, інший перевірив усі 670 станцій велопрокату. Агенти також створили робота-велосипедиста, який їздив містом і шукав, де гравець може застрягнути. ==«Найкраще працюють крихітні завдання»==, — такий висновок пана Анмола [наводить](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/) блог компанії CellCog. Ще кілька агентів прискорювали гру: чекати на старт доводилося 48 секунд, а стало менш ніж 20.\n\nКарту зібрали з відкритих даних, зокрема OpenStreetMap і міських реєстрів Нью-Йорка. Там, де даних бракує, гра домислює, а крамниці та їхні назви вигадані, [ідеться в описі джерел](https://bikenyc.netlify.app/credits/). Орієнтуватися за нею в справжньому місті автори не радять. «Хмарочос» пише, що користувачі скаржаться на дивну фізику їзди та перехожих, схожих на здуті кульки. Скільки коштувала розробка, пан Анмол не розкрив.\n\nГрати краще на комп'ютері.\n\n---\n\n*За матеріалами [«Хмарочоса»](https://hmarochos.kiev.ua/2026/12/23/sotnya-shi-agentiv-vidtvoryla-onlajn-mangetten-tam-mozhna-onlajn-pokatatysya-na-velosypedi/), [CellCog](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/) та [опису джерел гри](https://bikenyc.netlify.app/credits/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині.*",
+ "tags": [
+  "Новини",
+  "штучний інтелект",
+  "Claude",
+  "Anthropic",
+  "відеоігри"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-30-v1",
+ "preparedAt": "2026-12-30",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«усі 670 станцій велопрокату», «48 секунд, а стало менш ніж 20» — https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/; «крамниці та їхні назви вигадані» — https://bikenyc.netlify.app/credits/. Відкрито обидві сторінки"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Висновок приписано джерелу: «такий висновок пана Анмола»; скарги — «Хмарочосу»: «користувачі скаржаться на дивну фізику їзди»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Опис джерел самої гри https://bikenyc.netlify.app/credits/; допис автора https://x.com/anmoltukrel/status/2135147978532737435"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено ШІ-агентів: «програм, які самостійно виконують доручені завдання»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "«Анмол Тукрел**, співробітник американської компанії Anthropic» — ім'я повністю в джерелах, посаду не підвищено"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Переказ власною структурою: «Кожен агент мав вузьку ділянку»"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/ride-a-bike-new-york-hra.jpg",
+  "sourceUrl": "https://bikenyc.netlify.app/files/ui__share-6bcde4f5d9.jpg",
+  "licence": "кадр гри, який її сайт дає для поширення в соцмережах, у новині про цю гру",
+  "alt": "Кадр із гри: вид з-за керма велосипеда на П'яту авеню й Флетайрон-білдинг",
+  "caption": {
+   "uk": "Кадр із гри Ride a bike through New York. Зображення: [сайт гри](https://bikearoundnyc.com/)."
+  }
+ },
+ "coverApproval": {
+  "by": "Андрій Яніцький",
+  "at": "2026-12-30T23:08:00+02:00",
+  "file": "/img/news/ride-a-bike-new-york-hra.jpg",
+  "quote": "роби"
+ }
+}
