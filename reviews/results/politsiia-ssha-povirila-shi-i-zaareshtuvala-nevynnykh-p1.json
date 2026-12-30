@@ -1,0 +1,181 @@
+{
+  "slug": "politsiia-ssha-povirila-shi-i-zaareshtuvala-nevynnykh",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T08:21:03.441Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти справи Діллона підтверджують позов, ACLU і WUSF. Обов'язково виправити причину арешту Осоріо (не згадано хибного збігу) та лід, який подає закиди як установлений факт для всіх випадків. Також уточнити, хто нарахував 16 випадків. Саму статтю WSJ не відкрито: число й дату звірено за переказами. Сторінка фото на Вікісховищі не відкрилася, тож автора й ліцензію не звірено. Допис Олексія Набожняка звірено лише за скриншотами машинного перекладу.",
+    "factCheck": [
+      {
+        "claim": "Щонайменше 16 людей помилково заарештовано",
+        "status": "confirmed",
+        "evidence": "За переказами WSJ (ForkLog, AI Weekly). Саму статтю WSJ не звірено.",
+        "sourceUrl": "https://aiweekly.co/alerts/wsj-16-americans-wrongly-arrested-after-faulty-ai-face-matches",
+        "fix": ""
+      },
+      {
+        "claim": "Такий підрахунок правозахисних організацій",
+        "status": "doubtful",
+        "evidence": "AI Weekly: «criminal-justice groups»; ForkLog теж пише про організації у сфері кримінального правосуддя. Оригінал WSJ не звірено.",
+        "sourceUrl": "https://aiweekly.co/alerts/wsj-16-americans-wrongly-arrested-after-faulty-ai-face-matches",
+        "fix": "Такий підрахунок організацій, що працюють у сфері кримінального правосуддя, навела 17 грудня газета The Wall Street Journal."
+      },
+      {
+        "claim": "The Wall Street Journal, 17 грудня",
+        "status": "confirmed",
+        "evidence": "PetaPixel за 17.12.2026 пише, що матеріал WSJ вийшов того ж дня.",
+        "sourceUrl": "https://petapixel.com/2026/12/17/police-are-wrongfully-arresting-people-due-to-flawed-ai-facial-recognition/",
+        "fix": ""
+      },
+      {
+        "claim": "93% схожості; понад 480 км; каже, що ніколи там не був",
+        "status": "confirmed",
+        "evidence": "Позов, п. 2, 6, 109, 141: понад 300 миль (близько 483 км). У п. 141 є застереження: лише проїздив повз з'їзд на трасі.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Арешт у серпні 2024 року, ніч за ґратами, обвинувачення зняли через два місяці",
+        "status": "confirmed",
+        "evidence": "Позов, п. 9, 217, 229, 233: арешт 26 серпня, обвинувачення знято 24 жовтня 2024 року. На сторінці ACLU, куди веде посилання, дати зняття немає; вона є в позові та WUSF.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Інший аналітик перевірив те саме фото в кількох програмах і збігу не знайшов",
+        "status": "confirmed",
+        "evidence": "Позов, п. 128: «multiple facial recognition programs with negative results».",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Зчитувачі номерів не зафіксували поблизу жодної з машин",
+        "status": "confirmed",
+        "evidence": "Позов, п. 169–170, 173: два транспортні засоби, 1–3 листопада 2023 року, округ Дювал. За Gizmodo, це пікап і мотоцикл, тож точніше «жодного з його транспортних засобів».",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": "зчитувачі номерів не зафіксували поблизу жодного з його транспортних засобів"
+      },
+      {
+        "claim": "Судді не повідомили про негативний другий пошук",
+        "status": "confirmed",
+        "evidence": "Позов, п. 133, 202. Це твердження позивача; атрибуція в тексті є.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Судді не повідомили про результат зчитувачів номерів",
+        "status": "confirmed",
+        "evidence": "Позов, п. 171, 210. Це твердження позивача; атрибуція в тексті є.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Позиція офісу шерифа Пінеллас",
+        "status": "confirmed",
+        "evidence": "WUSF: сама програма не є підставою для арешту, відповідає поліцейський, закид про брак навчання «patently false».",
+        "sourceUrl": "https://www.wusf.org/courts-law/2026-06-18/ai-facial-recognition-tool-led-to-florida-man-wrongful-arrest-lawsuit",
+        "fix": ""
+      },
+      {
+        "claim": "Осоріо протримали під вартою, бо хтось із підробленими правами намагався отримати гроші за чеком",
+        "status": "wrong",
+        "evidence": "Причиною арешту був хибний збіг розпізнавання облич, а не сама спроба шахрайства. Понад два тижні під вартою, до звільнення під заставу, Lexipol подає за словами позивача.",
+        "sourceUrl": "https://www.lexipol.com/resources/blog/an-algorithm-named-the-suspect-who-assessed-probable-cause",
+        "fix": "Алена Віская Осоріо заарештували, бо детектив за допомогою розпізнавання облич сплутав його з чоловіком, який намагався отримати в банку гроші за чеком із підробленими правами. За словами пана Алена, під вартою його протримали понад два тижні."
+      },
+      {
+        "claim": "Обвинувачення зняли, коли він довів, що працював в іншому штаті",
+        "status": "confirmed",
+        "evidence": "Lexipol: працював у Небрасці, обвинувачення знято остаточно (with prejudice).",
+        "sourceUrl": "https://www.lexipol.com/resources/blog/an-algorithm-named-the-suspect-who-assessed-probable-cause",
+        "fix": ""
+      },
+      {
+        "claim": "У листопаді суддя Чад Мередіт дозволив розглядати позов",
+        "status": "confirmed",
+        "evidence": "ID Tech, 11.11.2026: суддя S. Chad Meredith відмовився відхилити позов; детектив заперечує провину. Сторінка пише лише «on Friday», місяць виведено з дати статті.",
+        "sourceUrl": "https://idtechwire.com/judge-lets-wrongful-arrest-suit-over-face-recognition-match-proceed/",
+        "fix": ""
+      },
+      {
+        "claim": "Пів року за ґратами провела Кімберлі Вільямс; ACLU представляє пана Роберта",
+        "status": "confirmed",
+        "evidence": "ACLU: «a total of six months in jail»; представництво Діллона підтверджує пресреліз.",
+        "sourceUrl": "https://www.aclu.org/news/privacy-technology/more-than-a-dozen-wrongful-arrests-due-to-police-reliance-on-facial-recognition-technology",
+        "fix": ""
+      },
+      {
+        "claim": "Clearview AI: 14 державних органів, зокрема Національна поліція",
+        "status": "confirmed",
+        "evidence": "Укрінформ, 24.04.2023. У тексті правильно подано як слова керівника 2023 року.",
+        "sourceUrl": "https://www.ukrinform.ua/rubric-technology/3699902-hoan-tonthat-ceo-kompanii-clearview-ai.html",
+        "fix": ""
+      },
+      {
+        "claim": "Програма розпізнавання облич помилялася, а збіги не перевіряли як слід (лід)",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерела: для всіх 16 випадків це не встановлено, а в справах Діллона й Осоріо це твердження позивачів.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf",
+        "fix": "Правозахисники й адвокати кажуть, що поліція покладалася на хибні збіги програм розпізнавання облич. OSINT-фахівець Олексій Набожняк радить вважати кожен збіг лише гіпотезою."
+      },
+      {
+        "claim": "Автор і ліцензія обкладинки: gruntzooki, CC BY-SA 4.0",
+        "status": "unverifiable",
+        "evidence": "Сторінка Вікісховища не відкрилася (три спроби).",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Camera,_Police_Facial_Recognition_checkpoint,_Charing_Cross_Station,_the_Strand,_Westminster,_2026-04-27.jpg",
+        "fix": "Звірити автора, дату й ліцензію зі сторінкою файлу до випуску."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Збіг облич — це лише зачіпка, а не доказ",
+        "problem": "У дописі (машинний переклад) сказано, що зачіпка — це не підтвердження. «Доказ» трохи змінює думку.",
+        "fix": "Збіг облич — це лише зачіпка, а не підтвердження"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Міжнародної організації права розвитку",
+        "fix": "Додати коротке пояснення: абревіатура IDLO і що пан Олексій документує там воєнні злочини (є на сторінці SANS)."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[протримали під вартою](https://www.lexipol.com/…); [дозволив](https://idtechwire.com/…)",
+        "fix": "Lexipol та ID Tech переказують рішення суду, ID Tech — за Reuters. Якщо вдасться відкрити, послатися на саме рішення: Osorio v. Kilmer, No. 2:26-cv-00004, Східний округ Кентуккі. Я його не відкривав."
+      },
+      {
+        "rule": "Кожне зображення погоджується окремо",
+        "fragment": "/img/news/2026-12-30-kamera-rozpiznavannia-oblych.jpg",
+        "fix": "Файл переглянуто: камера на штативі біля фургона, підпис і alt відповідають кадру. Підтвердження погодження саме цього фото рецензент не бачив; перевірити до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пів року за ґратами через хибний збіг провела Кімберлі Вільямс: її звинуватили в шахрайстві в Меріленді, де вона, за даними ACLU, ніколи не була.",
+        "why": "Зараз абзац не каже, за що її ув'язнили і як це пов'язано з темою."
+      },
+      {
+        "suggestion": "У досьє замінити «викладав економічну журналістику» на «викладає», якщо це підтвердить актуальне джерело.",
+        "why": "Сторінка Могилянської школи журналістики подає викладання як чинне: з 2010 року дотепер. Роботу в IDLO підтверджує SANS."
+      }
+    ],
+    "headlineOptions": [
+      "Поліція США повірила ШІ й заарештувала щонайменше 16 невинних",
+      "У США через помилки розпізнавання облич заарештували щонайменше 16 невинних"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Позов Роберта Діллона",
+        "whereInText": "Абзац про позов; посилання вже є",
+        "sourceHint": "https://storage.courtlistener.com/recap/gov.uscourts.flmd.463725/gov.uscourts.flmd.463725.66.1.pdf"
+      }
+    ]
+  }
+}
