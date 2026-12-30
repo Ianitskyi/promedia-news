@@ -1,0 +1,63 @@
+{
+ "slug": "mariia-ponomarova",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "other",
+ "name": {
+  "uk": "Марія Пономарьова",
+  "en": "Mariia Ponomarova"
+ },
+ "sort": {
+  "uk": "Пономарьова Марія",
+  "en": "Ponomarova Mariia"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "режисерка, сценаристка",
+  "en": "Film director, screenwriter"
+ },
+ "summary": {
+  "uk": "Режисерка й сценаристка, авторка документального фільму Nice Ladies про харківську команду черлідерок.",
+  "en": "Film director and screenwriter; author of Nice Ladies, a documentary about a cheerleading team from Kharkiv."
+ },
+ "bio": {
+  "uk": "Марія Пономарьова — українська режисерка, сценаристка й мисткиня-дослідниця. Народилася 1991 року в Києві, живе й працює в Амстердамі.\n\n2013 року закінчила Київський національний університет театру, кіно і телебачення імені Івана Карпенка-Карого, а 2016 року здобула магістерський ступінь у Нідерландській кіноакадемії. Її короткометражний документальний фільм May 9th того ж року отримав гран-прі фестивалю DokuMa. Була креативною продюсеркою документального фільму «Крихка пам'ять».\n\nNice Ladies — її перший повнометражний документальний фільм. 2022 року цей проєкт був серед фіналістів британської премії The Whickers. Світова прем'єра відбулася 2024 року на фестивалі Movies that Matter у Гаазі.",
+  "en": "Mariia Ponomarova is a Ukrainian film director, screenwriter and artistic researcher. She was born in Kyiv in 1991 and lives and works in Amsterdam.\n\nShe graduated from the Karpenko-Karyi Kyiv National University of Theatre, Cinema and Television in 2013 and received a master's degree from the Netherlands Film Academy in 2016. That year her short documentary May 9th won the Grand Prix at the DokuMa festival. She was a creative producer on the documentary Fragile Memory.\n\nNice Ladies is her first feature-length documentary. In 2022 the project was a finalist for the UK's Whickers award. The film had its world premiere at the Movies that Matter festival in The Hague in 2024."
+ },
+ "facts": [
+  [
+   "Народилася",
+   "1991, Київ"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Пономарьова",
+   "Ponomarova"
+  ]
+ },
+ "sources": [
+  {
+   "title": "The Whickers: фіналісти 2022 року",
+   "url": "https://www.whickerawards.com/apply/film-and-tv/finalists-2022/"
+  },
+  {
+   "title": "Європейський фонд солідарності з українськими фільмами: Nice Ladies",
+   "url": "https://esfuf.eu/nice-ladies"
+  },
+  {
+   "title": "Cineuropa: рецензія на Nice Ladies",
+   "url": "https://cineuropa.org/en/newsdetail/459015"
+  },
+  {
+   "title": "Kyiv Post: про фільм Nice Ladies",
+   "url": "https://www.kyivpost.com/uk/amp/post/40428"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.whickerawards.com/apply/film-and-tv/finalists-2022/",
+  "quote": "Mariia Ponomarova (1991, Kyiv) is a Ukrainian film director, screenwriter and artistic researcher living and working in Amsterdam, The Netherlands."
+ },
+ "updated": "2026-12-30"
+}

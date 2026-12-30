@@ -8497,6 +8497,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mariia-ponomarova",
+    "tag": "Марія Пономарьова",
+    "aliases": [],
+    "name": {
+      "uk": "Марія Пономарьова",
+      "en": "Mariia Ponomarova"
+    },
+    "role": {
+      "uk": "режисерка, сценаристка",
+      "en": "Film director, screenwriter"
+    },
+    "summary": {
+      "uk": "Режисерка й сценаристка, авторка документального фільму Nice Ladies про харківську команду черлідерок.",
+      "en": "Film director and screenwriter; author of Nice Ladies, a documentary about a cheerleading team from Kharkiv."
+    }
+  },
+  {
     "slug": "mariia-trystan",
     "tag": "Марія Тристан",
     "aliases": [],
