@@ -1,0 +1,45 @@
+{
+  "slug": "monika-garbaciauskaite-budriene",
+  "group": "intl",
+  "country": "Литва",
+  "kind": "media-manager",
+  "name": {
+    "uk": "Моніка Гарбачаускайте-Будрене",
+    "en": "Monika Garbačiauskaitė-Budrienė"
+  },
+  "sort": {
+    "uk": "Гарбачаускайте-Будрене Моніка",
+    "en": "Garbačiauskaitė-Budrienė Monika"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "литовська медіаменеджерка, гендиректорка суспільного мовника LRT до 30 грудня 2026 року",
+    "en": "a Lithuanian media executive, director general of the public broadcaster LRT until 30 December 2026"
+  },
+  "summary": {
+    "uk": "Литовська медіаменеджерка, гендиректорка суспільного мовника LRT до 30 грудня 2026 року.",
+    "en": "A Lithuanian media executive, director general of the public broadcaster LRT until 30 December 2026."
+  },
+  "bio": {
+    "uk": "Моніка Гарбачаускайте-Будрене — литовська медіаменеджерка, гендиректорка суспільного мовника LRT до 30 грудня 2026 року.",
+    "en": "Monika Garbačiauskaitė-Budrienė is a Lithuanian media executive, director general of the public broadcaster LRT until 30 December 2026."
+  },
+  "facts": [
+    [
+      "Організація",
+      "LRT"
+    ]
+  ],
+  "photo": {},
+  "nameEvidence": {
+    "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3160323/atleista-garbaciauskaite-budiene-kreipsiuosi-i-teisma",
+    "quote": "Monika Garbačiauskaitė-Budrienė"
+  },
+  "sources": [
+    {
+      "title": "LRT, 30.12.2026",
+      "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3160323/atleista-garbaciauskaite-budiene-kreipsiuosi-i-teisma"
+    }
+  ],
+  "updated": "2026-12-30"
+}

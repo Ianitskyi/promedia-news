@@ -1,0 +1,45 @@
+{
+  "slug": "ruta-putnikiene",
+  "group": "intl",
+  "country": "Литва",
+  "kind": "media-manager",
+  "name": {
+    "uk": "Рута Путнікене",
+    "en": "Rūta Putnikienė"
+  },
+  "sort": {
+    "uk": "Путнікене Рута",
+    "en": "Putnikienė Rūta"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "литовська комунікаційниця, тимчасова керівниця суспільного мовника LRT",
+    "en": "a Lithuanian communications manager, interim head of the public broadcaster LRT"
+  },
+  "summary": {
+    "uk": "Литовська комунікаційниця, тимчасова керівниця суспільного мовника LRT.",
+    "en": "A Lithuanian communications manager, interim head of the public broadcaster LRT."
+  },
+  "bio": {
+    "uk": "Рута Путнікене — литовська комунікаційниця, тимчасова керівниця суспільного мовника LRT.",
+    "en": "Rūta Putnikienė is a Lithuanian communications manager, interim head of the public broadcaster LRT."
+  },
+  "facts": [
+    [
+      "Організація",
+      "LRT"
+    ]
+  ],
+  "photo": {},
+  "nameEvidence": {
+    "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3160392/lrt-laikinaja-direktore-paskirta-ruta-putnikiene",
+    "quote": "Komunikacijos ir rinkodaros departamento vadovė Rūta Putnikienė"
+  },
+  "sources": [
+    {
+      "title": "LRT, 30.12.2026",
+      "url": "https://www.lrt.lt/naujienos/lietuvoje/2/3160392/lrt-laikinaja-direktore-paskirta-ruta-putnikiene"
+    }
+  ],
+  "updated": "2026-12-30"
+}

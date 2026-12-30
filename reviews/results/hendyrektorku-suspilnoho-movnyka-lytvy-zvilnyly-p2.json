@@ -1,0 +1,170 @@
+{
+  "slug": "hendyrektorku-suspilnoho-movnyka-lytvy-zvilnyly",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T22:26:24.607Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Вигаданих фактів чи хибних цитат немає, більшість зауважень першого проходу враховано. Обов'язкова правка одна: останній абзац створює враження, що спробу полегшити звільнення зупинили компромісом. Насправді закон ухвалили в червні 2026 року: дві третини голосів зберегли, але дозволили таємне голосування, а LRT писала, що гендиректора тепер можна звільнити легше. Важливо також: уточнити, що із січня частка голосів не змінюється (дві третини), зростає лише їх кількість; повернути заперечення гендиректорки проти підстави звільнення; замінити «Торік у грудні» на «У грудні 2025 року». Не звірено: стаття LRT 3158269 (помилка сайту), два досьє people.promedia.report (не отримано дозволу), фото. Сторінки прочитано через WebFetch, частково як збережені копії від 30.12.2026.",
+    "factCheck": [
+      {
+        "claim": "Протести проти змін, які полегшили б звільнення гендиректора; у травні сторони дійшли компромісу",
+        "status": "doubtful",
+        "evidence": "Початок (грудень 2025), десятки тисяч учасників і травневий компроміс є в LRT: «A compromise was reached in May, but the new law stopped short of depoliticising the supervisory Council». Але: 1) хто саме домовився, стаття не каже, тож «сторони» — додумано; 2) пропущено наслідок. Закон ухвалено 2 червня 2026 року; LRT пише, що гендиректора «can be dismissed more easily». За IRIS Merlin, дві третини голосів збережено, але дозволено таємне голосування, яке раніше мало бути відкритим. EBU та інші медіаорганізації в червні вказували на решту ризиків (https://www.ebu.ch/news/2026/06/media-organizations-write-to-lithuanian-authorities-to-address-remaining-concerns-over-lrt-law).",
+        "sourceUrl": "https://www.lrt.lt/en/news-in-english/19/2948278/lithuanian-parliament-adopts-softened-lrt-changes-following-protests",
+        "fix": "«У грудні 2025 року в Литві почалися багатотисячні протести проти змін до закону про LRT, які полегшили б звільнення гендиректора. У червні парламент ухвалив пом'якшений закон: для звільнення й далі потрібні дві третини голосів ради, але голосувати тепер можна таємно». Посилання: https://www.lrt.lt/en/news-in-english/19/2948278/lithuanian-parliament-adopts-softened-lrt-changes-following-protests та https://merlin.obs.coe.int/article/10579."
+      },
+      {
+        "claim": "Із січня для звільнення гендиректора знадобиться більше голосів",
+        "status": "confirmed",
+        "evidence": "Арифметично правильно, але без пояснення звучить як зміна правил. LRT: гендиректора «can be dismissed by a two-thirds majority of the council both under its current composition and after the expansion». Тобто 8 із 12 зараз і 10 із 15 потім. Поставлене посилання (3158269) не відкрилося: помилка на боці сайту, тому саме його не звірено.",
+        "sourceUrl": "https://www.lrt.lt/en/news-in-english/19/3158272/lrt-staff-call-for-council-chairman-to-resign-cancel-director-s-dismissal-meeting",
+        "fix": "«…до 15 членів, тож дві третини голосів, потрібні для звільнення гендиректора, — це буде вже десять, а не вісім». Можна послатися на https://www.lrt.lt/en/news-in-english/19/3158272/lrt-staff-call-for-council-chairman-to-resign-cancel-director-s-dismissal-meeting."
+      },
+      {
+        "claim": "Раду критикували за поспіх",
+        "status": "confirmed",
+        "evidence": "LRT: опозиція, EBU та інші організації «have expressed concerns about the speed and transparency of the process»; працівники критикували намір вирішити все «hastily and behind closed doors». Причинний зв'язок «більше голосів — тому критикували» у відкритих сторінках прямо не сформульовано: критикували те, що рада не чекає оновлення складу.",
+        "sourceUrl": "https://www.lrt.lt/en/news-in-english/19/3158176/mps-discuss-lrt-chief-s-dismissal-as-concerns-grow-over-procedural-legality",
+        "fix": "«Раду критикували за те, що вона не дочекалася оновлення»; назвати, хто критикував: опозиція, EBU, працівники LRT."
+      },
+      {
+        "claim": "Раду формують парламент, президент і громадські організації",
+        "status": "confirmed",
+        "evidence": "LRT: «Most of the current members are delegated by the Seimas and the president». За IRIS Merlin, решту в новому складі дають професійні та громадські організації. У тексті речення без посилання.",
+        "sourceUrl": "https://www.lrt.lt/en/news-in-english/19/3160217/lrt-council-fires-director-general-as-journalists-hold-protest",
+        "fix": "«Більшість членів ради призначають парламент і президент, решту — громадські та професійні організації», з посиланням на https://www.lrt.lt/en/news-in-english/19/3160217/lrt-council-fires-director-general-as-journalists-hold-protest."
+      },
+      {
+        "claim": "Вісім із 12, таємно, рівно стільки, скільки потрібно; четверо відмовилися",
+        "status": "confirmed",
+        "evidence": "Факти правильні: таємність і відмова — у 15min, поріг — у ve.lt («ne mažiau kaip 8 iš 12») та LRT English. Однак у копії поставленої статті 3160392 (17:40 UTC) знайдено лише «slaptai balsavo aštuoni tarybos nariai»; порогу й відмови чотирьох там немає. Перший прохід наводив їх саме звідти, тож сторінка могла змінитися.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3160392/lrt-laikinaja-direktore-paskirta-ruta-putnikiene",
+        "fix": "Перевірити живу сторінку 3160392. Якщо порогу немає, поставити на «потрібно» посилання на https://www.lrt.lt/en/news-in-english/19/3160217/lrt-council-fires-director-general-as-journalists-hold-protest."
+      },
+      {
+        "claim": "Четверо членів ради пропонували відкласти розгляд до січня",
+        "status": "confirmed",
+        "evidence": "«Jie taip pat siūlė šį posėdį atidėti iki kitų metų sausio» — Ястрамскіс, Даугірдене, Жвірдаускас, Акстінайте. Посилання правильне.",
+        "sourceUrl": "https://ve.lt/aktualijos/lietuva/lrt-taryba-atleido-generaline-direktore-garbaciauskaite-budriene",
+        "fix": ""
+      },
+      {
+        "claim": "EBU розчарована; рішення викликає запитання, чи дотримано Європейського акта про свободу медіа",
+        "status": "confirmed",
+        "evidence": "«Esame nusivylę ir susirūpinę…»; «šis sprendimas taip pat kelia klausimų, ar laikomasi Europos žiniasklaidos laisvės akto nuostatų». Перебільшення першого проходу виправлено. EBU також визнає право органів управління наглядати за мовником.",
+        "sourceUrl": "https://www.15min.lt/naujiena/aktualu/lietuva/europos-transliuotoju-sajunga-esame-nusivyle-ir-susirupine-del-sprendimo-atleisti-lrt-vadove-56-2839376",
+        "fix": ""
+      },
+      {
+        "claim": "Акт дозволяє достроково звільняти керівників лише як виняток, якщо вони не відповідають визначеним наперед вимогам",
+        "status": "confirmed",
+        "evidence": "Ст. 5(2): «may be taken only exceptionally where they no longer fulfil the conditions required for the performance of their duties»; критерії встановлюють заздалегідь на національному рівні.",
+        "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/HTML/?uri=OJ:L_202401083",
+        "fix": ""
+      },
+      {
+        "claim": "Аудитори виявили, що LRT купувала послуги, не оголошуючи публічних закупівель",
+        "status": "confirmed",
+        "evidence": "«Didžiausi LRT nustatyti trūkumai buvo susiję su paslaugų įsigijimais neskelbiant viešųjų pirkimų». Атрибуцію виправлено: приклад більше не приписано адвокатові.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3159033/vietoj-iseitines-lrt-vadoves-atleidimas-pagal-advokato-isvada-del-nepasitikejimo",
+        "fix": ""
+      },
+      {
+        "claim": "Висновок найнятого радою адвоката: досить втрати довіри; підстави — конфлікт з радою та аудит",
+        "status": "confirmed",
+        "evidence": "«Pasitikėjimo praradimas yra savarankiškas pagrindas nutraukti darbo sutartį»; висновок спирається на конфлікт і висновки державного аудиту.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3159033/vietoj-iseitines-lrt-vadoves-atleidimas-pagal-advokato-isvada-del-nepasitikejimo",
+        "fix": ""
+      },
+      {
+        "claim": "Юозас Пабрежа назвав недоліки дуже серйозними",
+        "status": "confirmed",
+        "evidence": "«Iš tikrųjų trūkumai yra labai rimti ir esminiai». У тексті речення без посилання; цитата є в 3160300, а не в 3159033, посиланні цього абзацу.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3160300/garbaciauskaites-budrienes-atleidimo-klausimas-lrt-tarybos-nariu-argumentai-uz-ir-pries",
+        "fix": "Поставити на «назвав» посилання на https://www.lrt.lt/naujienos/lietuvoje/2/3160300/garbaciauskaites-budrienes-atleidimo-klausimas-lrt-tarybos-nariu-argumentai-uz-ir-pries."
+      },
+      {
+        "claim": "Цитата «Рада зловживає правом, сьогодні ми побачили це ще раз» і намір іти до суду",
+        "status": "confirmed",
+        "evidence": "«Taryba piktnaudžiauja teise, šiandien tai dar kartą pamatėme»; сподівається, що суд застосує тимчасові заходи й вона лишиться на посаді до вирішення справи.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3160323/atleista-garbaciauskaite-budiene-kreipsiuosi-i-teisma",
+        "fix": ""
+      },
+      {
+        "claim": "Рута Путнікене — тимчасова керівниця, очільниця департаменту комунікації та маркетингу",
+        "status": "confirmed",
+        "evidence": "«Komunikacijos ir rinkodaros departamento vadovė».",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3160392/lrt-laikinaja-direktore-paskirta-ruta-putnikiene",
+        "fix": ""
+      },
+      {
+        "claim": "Рада зросте з 12 до 15 членів із січня",
+        "status": "confirmed",
+        "evidence": "«nuo sausio LRT tarybos narių skaičius augs nuo 12 iki 15».",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3160300/garbaciauskaites-budrienes-atleidimo-klausimas-lrt-tarybos-nariu-argumentai-uz-ir-pries",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на досьє Моніки Гарбачаускайте-Будрене та Рути Путнікене",
+        "status": "unverifiable",
+        "evidence": "Обидві сторінки не відкрито: запит дозволу лишився без відповіді.",
+        "sourceUrl": "https://people.promedia.report/monika-garbaciauskaite-budriene",
+        "fix": "Перед випуском перевірити, що обидві сторінки працюють."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Торік у грудні",
+        "problem": "Ідеться про грудень 2025 року. Якщо новина вийде чи її читатимуть у січні 2027 року, «торік у грудні» означатиме грудень 2026-го.",
+        "fix": "«У грудні 2025 року»."
+      },
+      {
+        "fragment": "Рада LRT пояснила рішення втратою довіри. / Причиною назвали втрату довіри.",
+        "problem": "Лід і перший абзац повторюють те саме; далі про втрату довіри сказано втретє.",
+        "fix": "Прибрати «Причиною назвали втрату довіри» або замінити лід: «За кілька днів у раді стане більше членів. Моніка Гарбачаускайте-Будрене оскаржить рішення в суді»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "Раду формують парламент, президент і громадські організації.",
+        "fix": "Додати посилання: https://www.lrt.lt/en/news-in-english/19/3160217/lrt-council-fires-director-general-as-journalists-hold-protest."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Європейська мовна спілка (EBU)",
+        "fix": "Заяви EBU від 30.12.2026 на ebu.ch пошук не показав, тож 15min лишається найближчим джерелом. Перед випуском ще раз глянути новини ebu.ch."
+      },
+      {
+        "rule": "Візуальна перевірка ілюстрацій",
+        "fragment": "Підпис обкладинки: Моніка Гарбачаускайте-Будрене.",
+        "fix": "Фото не перевірено візуально: кінцевого файлу рецензент не отримав. До випуску редактор має погодити саме цей знімок."
+      },
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях",
+        "fragment": "Гендиректорку суспільного мовника Литви звільнили напередодні оновлення ради",
+        "fix": "Країна в заголовку є; зберегти її в перекладах, наприклад: «Lithuania's public broadcaster chief dismissed days before council expands»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Повернути позицію гендиректорки по суті: вона вважає, що самої недовіри для звільнення замало. Додати поруч із висновком адвоката.",
+        "why": "Зараз юридичний довід наведено лише від ради, а від гендиректорки — емоційну цитату. У ve.lt, за даними першого проходу, вона каже, що недовіра сама по собі не є достатньою підставою."
+      },
+      {
+        "suggestion": "Одним реченням дати довід ради про час: Юозас Пабрежа заперечив, що рішення поспішне, бо конфлікт триває понад два роки.",
+        "why": "Критику за поспіх наведено, а відповідь на неї — ні. Джерело: https://www.lrt.lt/naujienos/lietuvoje/2/3160300/garbaciauskaites-budrienes-atleidimo-klausimas-lrt-tarybos-nariu-argumentai-uz-ir-pries"
+      }
+    ],
+    "headlineOptions": [
+      "Гендиректорку суспільного мовника Литви звільнили напередодні оновлення ради",
+      "Рада литовського мовника LRT звільнила гендиректорку за два дні до розширення свого складу"
+    ],
+    "illustration": []
+  }
+}
