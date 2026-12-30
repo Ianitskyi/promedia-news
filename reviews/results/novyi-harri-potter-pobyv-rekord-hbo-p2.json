@@ -1,0 +1,106 @@
+{
+  "slug": "novyi-harri-potter-pobyv-rekord-hbo",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T17:33:32.382Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Головні зауваження першого проходу виправлено: абзац про підрахунок, контекст про серіал, посада Кейсі Блойса, переклад цитати, посилання на пресреліз HBO і розклад. Нової істотної помилки в цифрах немає. Лишилися дрібні правки: 1) «за цей тиждень» указує не на той тиждень: Nielsen не публікувала даних за 21–27 грудня; 2) цитата без названого джерела; 3) «HBO Max оформили мільйони людей» звучить незграбно. Не звірено: сторінка BBC (доступ заблоковано) і сторінка Вікісховища (не відкрилася). Цифри BBC збігаються з ITV News та Advanced Television. Файл обкладинки з /tmp/cm переглянуто візуально: він відповідає альт-тексту.",
+    "factCheck": [
+      {
+        "claim": "Своїх даних за цей тиждень Nielsen ще не публікувала, пише TVLine",
+        "status": "doubtful",
+        "evidence": "TVLine 28 грудня писав про тиждень 21–27 грудня. У тексті від 30 грудня «цей тиждень» читається як поточний, з 28 грудня. Пошук 30.12.2026 опублікованих даних Nielsen за 21–27 грудня не показав.",
+        "sourceUrl": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
+        "fix": "«Окремих даних за тиждень прем'єри Nielsen станом на 28 грудня не публікувала, пише TVLine»"
+      },
+      {
+        "claim": "2,7 мільйона, восьме місце, перша програма лише зі стримінгу в десятці, «пише BBC з посиланням на Barb»",
+        "status": "unverifiable",
+        "evidence": "Не звірено саме з BBC: доступ заблоковано. 2,7 млн і дані Barb підтверджують ITV News та Advanced Television, перший випадок для стримінгу — Advanced Television, восьме місце — PinkNews і JeChange.",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+        "fix": "Редакторові або авторові відкрити сторінку BBC у браузері й звірити атрибуцію. Якщо звірити не вдасться, послатися на ITV News щодо 2,7 і 5,1 млн і на Advanced Television щодо стримінгу."
+      },
+      {
+        "claim": "Порівняння 2,7 млн у серіалу та 5,1 млн у звернення короля",
+        "status": "doubtful",
+        "evidence": "JeChange пише, що показники різні: для серіалу Barb рахувала всіх, хто дивився протягом дня, для ефірних програм — середню аудиторію під час показу, і що BBC визнає умовність порівняння. ITV підтверджує, що 5,1 млн — середнє. З BBC не звірено.",
+        "sourceUrl": "https://www.jechange.fr/telecom/internet/news/charles-iii-bat-harry-potter-noel-5-1-millions-britanniques-contre-2-7-top-10-audiences-royaume-uni",
+        "fix": "Рекомендація, не обов'язкова правка: «у середньому його дивилися 5,1 мільйона». Про різний підрахунок писати лише після звірки з BBC."
+      },
+      {
+        "claim": "46,8 млн за три дні; попередній рекорд 28,8 млн",
+        "status": "confirmed",
+        "evidence": "Обидві цифри є в повідомленнях Skydance і HBO.",
+        "sourceUrl": "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers",
+        "fix": ""
+      },
+      {
+        "claim": "Друга серія вийшла того ж дня й зібрала 43,1 млн",
+        "status": "confirmed",
+        "evidence": "Пресреліз HBO: двосерійна прем'єра, 43,1 млн (L+3).",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": ""
+      },
+      {
+        "claim": "Цифри — поєднання власних даних HBO і вимірювань Nielsen",
+        "status": "confirmed",
+        "evidence": "Виноска пресрелізу: «Combination of first party data and Nielsen metrics». Зауваження першого проходу виправлено.",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата й посада Кейсі Блойса",
+        "status": "confirmed",
+        "evidence": "«exceeded even our highest expectations» — «найвищі очікування»; Co-Chair and Chief Content Officer of Skydance Direct-to-Consumer. Виправлено правильно.",
+        "sourceUrl": "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers",
+        "fix": ""
+      },
+      {
+        "claim": "Мільйони передплатників за вихідні, рекорд за добу, фільми більш ніж удвічі частіше",
+        "status": "confirmed",
+        "evidence": "Є в пресрелізі HBO; для фільмів +110% тиждень до тижня.",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": ""
+      },
+      {
+        "claim": "Третя серія 4 січня о 3:00 за Києвом, остання 8 лютого, усього вісім",
+        "status": "confirmed",
+        "evidence": "Довідка HBO Max: щопонеділка о 3:00 з 4 січня по 8 лютого. Пояс там не вказано, але 20:00 за східним часом США з пресрелізу HBO — це 3:00 у Києві. Вісім серій — пресреліз HBO.",
+        "sourceUrl": "https://help.hbomax.com/ua-uk/Answer/Detail/000002823",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис обкладинки: автор, ліцензія, 2012 рік, студія під Лондоном",
+        "status": "unverifiable",
+        "evidence": "Сторінка Вікісховища не відкрилася. Дані Rob Young, CC BY 2.0, 27.04.2012 передав замовник перевірки. ⟦АВТОР⟧ і ⟦ЛІЦЕНЗІЯ⟧ не помилка: скрипт публікації підставляє їх із Вікісховища.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hogwarts_Castle_%287119190933%29.jpg",
+        "fix": "Після випуску перевірити, що в підписі з'явилися автор і ліцензія."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "на різдвяні вихідні HBO Max оформили мільйони людей",
+        "problem": "Оформлюють передплату, а не сервіс.",
+        "fix": "за різдвяні вихідні передплату на HBO Max оформили мільйони людей"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "сказав **Кейсі Блойс**",
+        "fix": "Зауваження першого проходу не виправлено: не сказано, звідки цитата. «…очікування», — наводить повідомлення Skydance слова **Кейсі Блойса**, співголови й директора з контенту стримінгового підрозділу компанії."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Новий «Гаррі Поттер» побив рекорд HBO",
+      "«Гаррі Поттер» став найуспішнішою прем'єрою HBO"
+    ],
+    "illustration": []
+  }
+}
