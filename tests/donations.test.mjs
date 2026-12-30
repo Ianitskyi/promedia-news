@@ -99,3 +99,19 @@ test("листи англійською мають відписку й не мі
   assert.match(m.html, /emails-off\?t=a{36}/);
   assert.match(m.html, /I can&#39;t see where the money goes/);
 });
+
+test("лист-подяка новому підписнику: дата, відписка будь-коли", () => {
+  const m = buildEmail("welcome", { lang: "uk", amount: 500, token: "b".repeat(36), next_charge: "2027-01-30" });
+  assert.match(m.subject, /Дякуємо/);
+  assert.match(m.html, /30\.01\.2027/);
+  assert.match(m.html, /Скасувати підписку можна будь-коли/);
+  assert.match(m.html, /emails-off\?t=b{36}/);
+});
+
+test("recordPayment позначає нову підписку", async () => {
+  const db = d1();
+  const r1 = await recordPayment(db, { orderReference: "PMDM-uk-9-z", email: "n@example.org", amount: 500, transactionStatus: "Approved" }, "2027-01-10");
+  assert.equal(r1.isNew, true);
+  const r2 = await recordPayment(db, { orderReference: "PMDM-uk-9-z", email: "n@example.org", amount: 500, transactionStatus: "Approved" }, "2027-01-10");
+  assert.equal(r2.isNew, false);
+});
