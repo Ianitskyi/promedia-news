@@ -10544,6 +10544,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandra-koval",
+    "tag": "Олександра Коваль",
+    "aliases": [],
+    "name": {
+      "uk": "Олександра Коваль",
+      "en": "Oleksandra Koval"
+    },
+    "role": {
+      "uk": "виконувачка обов'язків директорки Українського інституту книги",
+      "en": "Acting Director of the Ukrainian Book Institute"
+    },
+    "summary": {
+      "uk": "Засновниця львівського «Форуму видавців». З грудня 2018 року очолює Український інститут книги.",
+      "en": "Founder of the Publishers' Forum in Lviv. She has headed the Ukrainian Book Institute since December 2018."
+    }
+  },
+  {
     "slug": "oleksandra-kuvshynova",
     "tag": "Олександра Кувшинова",
     "aliases": [

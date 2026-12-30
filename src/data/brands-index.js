@@ -2585,6 +2585,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ukrainskyi-instytut-knyhy",
+    "tag": "Український інститут книги",
+    "aliases": [
+      "УІК"
+    ],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "Український інститут книги",
+      "en": "Ukrainian Book Institute"
+    },
+    "type": {
+      "uk": "державна установа у сфері книги й читання",
+      "en": "state institution for books and reading"
+    },
+    "summary": {
+      "uk": "Підтримує видавців, авторів і перекладачів, поповнює бібліотеки та заохочує читати.",
+      "en": "Supports publishers, authors and translators, stocks libraries and promotes reading."
+    }
+  },
+  {
     "slug": "ukrainskyi-tyzhden",
     "tag": "Український тиждень",
     "aliases": [],
