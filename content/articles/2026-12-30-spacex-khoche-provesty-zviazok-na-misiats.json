@@ -1,0 +1,28 @@
+{
+  "slug": "spacex-khoche-provesty-zviazok-na-misiats",
+  "title": "SpaceX хоче запустити 605 супутників для зв'язку з Місяцем",
+  "excerpt": "Мережа Lunarlink має працювати разом зі Starlink. Компанія вже подала заявку американському регулятору, але дати запуску не назвала.",
+  "bodyMd": "Компанія SpaceX **Ілона Маска** розробляє супутникову мережу Lunarlink, яка має дати швидкісний зв'язок на Місяці й дорогою до нього. Про це вона 29 грудня [повідомила в X](https://x.com/SpaceX/status/2137941292189372851).\n\n==«Людство готове до постійної присутності на Місяці»==, — ідеться в дописі. Мережу будують на технологіях Starlink, супутникового інтернету тієї ж компанії.\n\nЗаявку до Федеральної комісії зв'язку США датовано 28 грудня. У ній 605 супутників, [пише американський телеканал WESH](https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323). З них 288 мають літати навколо Місяця, а 317 — підтримувати зв'язок з екіпажами кораблів між Місяцем і Землею. Більшість даних передаватимуть лазером через супутники Starlink.\n\nLunarlink також має допомагати з навігацією та майже наживо показувати поверхню Місяця. Для детальної зйомки призначено до десяти супутників.\n\nДозволу ще немає. Коли почнуться запуски і скільки це коштуватиме, у заявці не сказано, [повідомляє Reuters](https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/). NASA планує повернути астронавтів на поверхню Місяця 2028 року.\n\nЗараз за Місяцем зв'язок зникає. У квітні 2026 року екіпаж місії Artemis II, облітаючи Місяць, [40 хвилин не мав контакту із Землею](https://www.nasa.gov/image-detail/amf-art002e009289/).\n\nСупутниковим зв'язком SpaceX користуються й українські військові. На початку грудня головнокомандувач ЗСУ **Михайло Драпатий** [сказав журналістам](https://www.ukrinform.ua/amp/rubric-ato/4192389-golovkom-zsu-prokomentuvav-obmezenna-v-roboti-starlink.html), що над окупованими територіями термінали Starshield, версії Starlink для державних і військових потреб, працюють лише на швидкості до 161 км/год. Через це на одну ціль у тилу противника потрібно у два-три рази більше дронів. За його словами, Україна вже працює з трьома країнами, які можуть надати подібний зв'язок.\n\n---\n\n*Земля заходить за Місяць. Знімок екіпажу Artemis II за три хвилини до втрати зв'язку, 6 квітня 2026 року. Фото: [NASA](https://www.nasa.gov/image-detail/amf-art002e009289/).*\n\n*За матеріалами [SpaceX](https://x.com/SpaceX/status/2137941292189372851), [WESH](https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323), [Reuters](https://www.reuters.com/business/media-telecom/spacex-seeks-us-approval-lunarlink-moon-network-2026-12-29/), [NASA](https://www.nasa.gov/image-detail/amf-art002e009289/) й [Укрінформу](https://www.ukrinform.ua/amp/rubric-ato/4192389-golovkom-zsu-prokomentuvav-obmezenna-v-roboti-starlink.html).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": ["Новини", "SpaceX", "Starlink", "США"],
+  "cover": {
+    "remoteUrl": "https://images-assets.nasa.gov/image/art002e009289/art002e009289~large.jpg",
+    "sourceUrl": "https://www.nasa.gov/image-detail/amf-art002e009289/",
+    "licence": "суспільне надбання (NASA)",
+    "alt": "Поверхня Місяця з кратерами, на тлі видно далеку Землю",
+    "caption": {
+      "uk": "Земля заходить за Місяць. Знімок екіпажу Artemis II за три хвилини до втрати зв'язку, 6 квітня 2026 року. Фото: [NASA](https://www.nasa.gov/image-detail/amf-art002e009289/)."
+    }
+  },
+  "cardStyle": "image",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "selfCheck": [
+    {"lesson": "fact-sources", "evidence": "605, 288 і 317 супутників, лазерні канали, зйомка — https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323; «40 хвилин» — https://www.nasa.gov/image-detail/amf-art002e009289/; «161 км/год» — https://www.ukrinform.ua/amp/rubric-ato/4192389-golovkom-zsu-prokomentuvav-obmezenna-v-roboti-starlink.html"},
+    {"lesson": "first-source", "evidence": "Допис https://x.com/SpaceX/status/2137941292189372851 і файл заявки FCC SAT-LOA-20261228-00510 не відкрилися; адресу допису звірено з New Atlas, цитату — з TipRanks і Qazinform. Reuters прочитано в передруку Virginia Business"},
+    {"lesson": "fact-doubtful", "evidence": "Плани подано як плани: «має дати», «мають літати», «Дозволу ще немає»"},
+    {"lesson": "context", "evidence": "«Starlink, супутникового інтернету тієї ж компанії», «Starshield, версії Starlink для державних і військових потреб»"},
+    {"lesson": "names", "evidence": "«головнокомандувач ЗСУ» — Михайло Драпатий за Укрінформом: https://www.ukrinform.ua/amp/rubric-ato/4192389-golovkom-zsu-prokomentuvav-obmezenna-v-roboti-starlink.html"},
+    {"lesson": "plagiarism", "evidence": "Власна структура й переказ; дослівна цитата одна: «Людство готове до постійної присутності на Місяці»"}
+  ]
+}
