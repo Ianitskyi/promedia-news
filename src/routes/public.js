@@ -66,6 +66,11 @@ export async function storyArticles(db, story) {
   ).bind(...story.slugs).all();
   return results || [];
 }
+// Для плашки на promedia.report (public/js/promedia-featured-news.js): назва сюжету всіма мовами або null.
+const storyLabel = (slug) => {
+  const story = STORIES.find(s => s.slugs.includes(slug));
+  return story ? { id: story.id, name: story.name } : null;
+};
 const storyInLang = (list, lang) => LANG_READY[lang] ? list.filter(a => a["title_" + lang]) : list;
 
 const MIN_INDEXED_TAG_STORIES = 3;
@@ -450,6 +455,7 @@ ${entries.slice(0, 1000).join("\n")}
       // Окрема версія обкладинки для телефона (cover.variants.mobile, 26.12.2026) — для віджета на promedia.report.
       coverMobile: /^\/img\/[\w./-]+\.(jpe?g|png|webp)$/i.test((coverMetadata(a.cover_crop_data).variants || {}).mobile || "") ? coverMetadata(a.cover_crop_data).variants.mobile : "",
       tags: parseJsonArray(a.tags),
+      story: storyLabel(a.slug),
       relatedMediaIds: parseJsonArray(a.related_media_ids),
       isImportant: Boolean(a.is_important),
       isPinned: Boolean(a.pinned_at),

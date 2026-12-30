@@ -79,3 +79,12 @@ test("story page: languages, redirects and 404", async () => {
   assert.equal((await get("/en/siuzhet/ukraina-i-telegram")).status, 301);
   assert.equal((await get("/siuzhet/nemaie/")).status, 404);
 });
+
+test("promedia.report: /api/articles passes the storyline name for the homepage badge", async () => {
+  const list = [rows[0], { slug: "other", title: "Інша", published_at: "2026-12-20T10:00:00Z" }];
+  const db = { prepare: () => ({ bind: () => ({ all: async () => ({ results: list }), first: async () => null }) }) };
+  const path = "/api/articles?limit=12&withHero=1";
+  const { items } = await (await handlePublicRoute(new Request(base + path), { DB: db }, new URL(base + path))).json();
+  assert.deepEqual(items[0].story, { id: story.id, name: story.name });
+  assert.equal(items[1].story, null);
+});

@@ -101,6 +101,18 @@
     return a;
   }
 
+  // Сюжети (30.12.2026): та сама плашка, що на news.promedia.report; назву дає /api/articles (src/data/stories.js).
+  var STORY_SVG = '<svg class="pm-series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="5" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M5 7v10M11 5h10M11 19h10M11 12h7"/></svg>';
+  function storyBadge(item, lang) {
+    var story = item.story;
+    if (!story || !story.name || !/^[a-z0-9-]+$/.test(String(story.id || ""))) return null;
+    var a = el("a", "pm-series-badge pm-story-badge");
+    a.href = NEWS_ORIGIN + (lang && lang !== "uk" ? "/" + lang : "") + "/siuzhet/" + story.id + "/";
+    a.innerHTML = STORY_SVG;
+    a.appendChild(el("span", "", story.name[lang] || story.name.en || story.name.uk));
+    return a;
+  }
+
   function metaLine(item, lang, mode) {
     var line = el("p", "pm-news-lead-meta");
     var r = rubric(item, lang);
@@ -117,6 +129,8 @@
     line.appendChild(time);
     var series = seriesBadge(item, lang);
     if (series) { line.appendChild(document.createTextNode(" ")); line.appendChild(series); }
+    var story = storyBadge(item, lang);
+    if (story) { line.appendChild(document.createTextNode(" ")); line.appendChild(story); }
     return line;
   }
 
@@ -144,6 +158,8 @@
       ".pm-news-lead-media{display:block}",
       ".pm-series-badge{display:inline-flex;align-items:center;gap:4px;margin-left:4px;padding:1px 8px 1px 6px;border-radius:4px;background:#e6effb;color:#1f5aa6!important;font-family:'Montserrat',sans-serif;font-size:11px;font-weight:600;line-height:1.6;text-decoration:none!important;vertical-align:middle;white-space:nowrap}",
       ".pm-series-badge:hover{color:#0d0c5c!important}",
+      ".pm-series-badge.pm-story-badge{background:#eaecfa;color:#0d0c5c!important;margin-left:0;font-size:11px!important;font-weight:600!important;line-height:1.6!important;white-space:normal;max-width:100%;box-sizing:border-box}",
+      ".pm-series-badge.pm-story-badge:hover{text-decoration:underline!important}",
       ".pm-series-badge-icon{flex:none}",
       ".pm-news-lead .pm-xmas-frame{position:relative;overflow:hidden;border-radius:8px}",
       ".pm-news-lead .pm-xmas-frame img{border-radius:0}",
