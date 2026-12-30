@@ -4909,6 +4909,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dmytro-bahnenko",
+    "tag": "Дмитро Багненко",
+    "aliases": [],
+    "name": {
+      "uk": "Дмитро Багненко",
+      "en": "Dmytro Bahnenko"
+    },
+    "role": {
+      "uk": "журналіст, документаліст, військовий",
+      "en": "Journalist, documentary maker and serviceman"
+    },
+    "summary": {
+      "uk": "Херсонський журналіст, який таємно знімав життя в окупованому місті для фільму BBC «Окупація».",
+      "en": "Kherson journalist who secretly filmed life in the occupied city for the BBC documentary Occupied."
+    }
+  },
+  {
     "slug": "dmytro-hlukhovskyi",
     "tag": "Дмитро Глуховський",
     "aliases": [
@@ -11966,6 +11983,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Генеральний директор ТРК «Люкс» — холдингу, до якого входить 24 Канал.",
       "en": "CEO of TRK Lux, the media holding that owns 24 Kanal."
+    }
+  },
+  {
+    "slug": "roman-bondarchuk",
+    "tag": "Роман Бондарчук",
+    "aliases": [],
+    "name": {
+      "uk": "Роман Бондарчук",
+      "en": "Roman Bondarchuk"
+    },
+    "role": {
+      "uk": "кінорежисер, сценарист",
+      "en": "Film director and screenwriter"
+    },
+    "summary": {
+      "uk": "Режисер фільмів «Українські шерифи», «Вулкан» і «Редакція».",
+      "en": "Director of the films Ukrainian Sheriffs, Volcano and The Editorial Office."
     }
   },
   {

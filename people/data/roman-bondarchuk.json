@@ -1,0 +1,52 @@
+{
+  "slug": "roman-bondarchuk",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Роман Бондарчук",
+    "en": "Roman Bondarchuk"
+  },
+  "nameEvidence": {
+    "url": "https://mezha.ua/2024/01/18/svitova-prem-iera-redaktsiia/",
+    "quote": "Режисер і співавтор сценарію – Роман Бондарчук"
+  },
+  "sort": {
+    "uk": "Бондарчук Роман",
+    "en": "Bondarchuk Roman"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "кінорежисер, сценарист",
+    "en": "Film director and screenwriter"
+  },
+  "summary": {
+    "uk": "Режисер фільмів «Українські шерифи», «Вулкан» і «Редакція».",
+    "en": "Director of the films Ukrainian Sheriffs, Volcano and The Editorial Office."
+  },
+  "bio": {
+    "uk": "Роман Бондарчук — український кінорежисер, автор фільмів «Українські шерифи» і «Вулкан». Відомий також як артдиректор фестивалю Docudays UA.\n\nЙого «Редакція» — фільм про молодого науковця, місцеву газету й фейкові новини — вперше показали на Берлінському кінофестивалі 2024 року. Головну роль зіграв херсонський журналіст Дмитро Багненко.",
+    "en": "Roman Bondarchuk is a Ukrainian film director whose work includes Ukrainian Sheriffs and Volcano. He is also known as art director of the Docudays UA festival.\n\nThe Editorial Office, his film about a young researcher, a local newspaper and fake news, premiered at the 2024 Berlin International Film Festival. Kherson journalist Dmytro Bahnenko played the lead."
+  },
+  "facts": [
+    [
+      "Фільми",
+      "«Українські шерифи», «Вулкан», «Редакція»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "Mezha, 18.01.2024",
+      "url": "https://mezha.ua/2024/01/18/svitova-prem-iera-redaktsiia/"
+    },
+    {
+      "title": "Kyiv Post, 2024",
+      "url": "https://www.kyivpost.com/uk/post/26890"
+    }
+  ],
+  "updated": "2026-12-30",
+  "kind": "other"
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "dmytro-bahnenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Дмитро Багненко",
+    "en": "Dmytro Bahnenko"
+  },
+  "nameEvidence": {
+    "url": "https://mezha.ua/2024/01/18/svitova-prem-iera-redaktsiia/",
+    "quote": "У головній ролі дебютував Дмитро Багненко – журналіст, а зараз військовий Збройних Сил України"
+  },
+  "sort": {
+    "uk": "Багненко Дмитро",
+    "en": "Bahnenko Dmytro"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, документаліст, військовий",
+    "en": "Journalist, documentary maker and serviceman"
+  },
+  "summary": {
+    "uk": "Херсонський журналіст, який таємно знімав життя в окупованому місті для фільму BBC «Окупація».",
+    "en": "Kherson journalist who secretly filmed life in the occupied city for the BBC documentary Occupied."
+  },
+  "bio": {
+    "uk": "Дмитро Багненко — журналіст із Херсона, працював в онлайн-медіа «Вгору». На початку повномасштабного вторгнення Росії три місяці таємно знімав відеощоденник про життя в окупованому Херсоні. Ці кадри стали основою документального фільму BBC «Окупація» (2022).\n\nЗіграв головну роль у фільмі Романа Бондарчука «Редакція».\n\nПісля виїзду з окупації вступив до ЗСУ, служив у 3-й окремій штурмовій бригаді. У березні 2024 року потрапив у російський полон, звільнений під час обміну 30 грудня 2026 року.",
+    "en": "Dmytro Bahnenko is a journalist from Kherson, a city in southern Ukraine, who worked for the Ukrainian online outlet Vgoru. At the start of Russia's full-scale invasion he spent three months secretly keeping a video diary of life in occupied Kherson. The footage became the basis of the BBC documentary Occupied (2022).\n\nHe played the lead role in Roman Bondarchuk's film The Editorial Office.\n\nAfter leaving the occupied city he joined the Armed Forces of Ukraine and served in the 3rd Separate Assault Brigade. He was captured by Russian forces in March 2024 and released in a prisoner exchange on 30 December 2026."
+  },
+  "facts": [
+    [
+      "Видання",
+      "«Вгору»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "«Вгору», 30.12.2026",
+      "url": "https://vgoru.org/novini/iz-rosiiskogo-polonu-povernuvsia-zurnalist-ta-viiskovii-iz-xersona-dmitro-bagnenko"
+    },
+    {
+      "title": "Суспільне Херсон, 30.12.2026",
+      "url": "https://suspilne.media/kherson/1471831-pid-cas-tretogo-etapu-velikogo-obminu-z-polonu-rf-povernuli-zurnalista-ta-bijca-z-hersona-dmitra-bagnenka/"
+    },
+    {
+      "title": "Mezha, 18.01.2024",
+      "url": "https://mezha.ua/2024/01/18/svitova-prem-iera-redaktsiia/"
+    }
+  ],
+  "updated": "2026-12-30",
+  "kind": "journalist"
+}

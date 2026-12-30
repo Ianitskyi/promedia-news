@@ -512,6 +512,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vgoru",
+    "tag": "Вгору",
+    "aliases": [],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Вгору",
+      "en": "Vgoru"
+    },
+    "type": {
+      "uk": "українська медіаплатформа",
+      "en": "Ukrainian online media platform"
+    },
+    "summary": {
+      "uk": "Медіаплатформа про Херсонщину, її людей, культуру й відновлення.",
+      "en": "Online media platform about Ukraine's Kherson region, its people, culture and recovery."
+    }
+  },
+  {
     "slug": "vecernje-novosti",
     "tag": "Вечірні новини",
     "aliases": [
