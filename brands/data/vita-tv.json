@@ -1,0 +1,61 @@
+{
+  "slug": "vita-tv",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "ВІТА",
+    "en": "VITA"
+  },
+  "sort": {
+    "uk": "ВІТА",
+    "en": "VITA"
+  },
+  "match": [
+    "«ВІТА»",
+    "«ВІТІ»",
+    "«ВІТИ»",
+    "vitatv.com.ua"
+  ],
+  "type": {
+    "uk": "комунальний телеканал Вінниці",
+    "en": "municipal TV channel in Vinnytsia, Ukraine"
+  },
+  "summary": {
+    "uk": "Телеканал міського комунального підприємства «Інформаційно-телевізійне агентство «ВІТА»» у Вінниці.",
+    "en": "A TV channel run by the Vinnytsia municipal company VITA Information and Television Agency."
+  },
+  "bio": {
+    "uk": "За даними самого каналу, його можна дивитися в ефірі у Вінниці та області, у кабельних мережах і на стримінгових платформах.\n\nКанал фінансують із міського бюджету. У 2025 році він отримав 46,9 млн грн, на 2026-й запланували 57,1 млн. За сумою на 2026 рік Рух ЧЕСНО поставив його на третє місце серед найдорожчих комунальних медіа України."
+  },
+  "facts": [
+    [
+      "Засновник",
+      "Вінницька міська рада"
+    ]
+  ],
+  "website": "https://vitatv.com.ua",
+  "atlas": [
+    "atlas-00f9d168ee8fe5",
+    "atlas-036f785349f769"
+  ],
+  "sources": [
+    {
+      "title": "ВІТА: Про канал",
+      "url": "https://vitatv.com.ua/pro-kanal"
+    },
+    {
+      "title": "Депутати.pro: Прозорість медіа Вінниччини",
+      "url": "https://www.depytaty.pro/post/vinmedia-proz"
+    },
+    {
+      "title": "VAJR.info, 2026: «Вінницької газети» вже немає: кому тепер міськрада платить мільйони за «піар»",
+      "url": "https://vajr.info/2026/08/27/vinnytskoi-hazety-vzhe-nemaie-komu-teper-miskrada-platyt-milyony-za-piar/"
+    },
+    {
+      "title": "Рух ЧЕСНО, 2026: рейтинг найдорожчих комунальних медіа в Україні",
+      "url": "https://www.chesno.org/post/6829/"
+    }
+  ],
+  "updated": "2026-12-30"
+}
