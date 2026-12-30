@@ -1,0 +1,65 @@
+{
+  "slug": "playcity",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "gov",
+  "name": {
+    "uk": "PlayCity",
+    "en": "PlayCity"
+  },
+  "sort": {
+    "uk": "PlayCity",
+    "en": "PlayCity"
+  },
+  "aliases": [
+    "ПлейСіті",
+    "Державне агентство України ПлейСіті"
+  ],
+  "match": [
+    "PlayCity",
+    "ПлейСіті",
+    "Агентство ПлейСіті"
+  ],
+  "type": {
+    "uk": "державний регулятор азартних ігор і лотерей",
+    "en": "Ukraine's state gambling and lottery regulator"
+  },
+  "summary": {
+    "uk": "Державне агентство, яке наглядає за ринком азартних ігор і лотерей та штрафує за незаконну рекламу казино, зокрема медіа й блогерів.",
+    "en": "Ukrainian state agency that oversees gambling and lotteries and fines unlawful casino advertising, including by media outlets and bloggers."
+  },
+  "bio": {
+    "uk": "Державне агентство України ПлейСіті (PlayCity) — центральний орган виконавчої влади, який реалізує державну політику у сфері азартних ігор і лотерей та здійснює нагляд за цим ринком. Його діяльність координує прем'єр-міністр.\n\nЗа даними, які агентство надало LIGA.net, станом на вересень 2026 року воно ухвалило 22 рішення про санкції за незаконну рекламу азартних ігор на понад 103,5 млн грн. Серед оштрафованих — видання dev.ua і Tribuna; обидва оскаржують штрафи.\n\nУ серпні 2026 року уряд звільнив голову агентства Геннадія Новікова за його заявою. Обов'язки голови виконує Олексій Томашук. 28 грудня 2026 року розпочався конкурс на цю посаду."
+  },
+  "facts": [
+    [
+      "Статус",
+      "центральний орган виконавчої влади"
+    ],
+    [
+      "Працівників",
+      "77"
+    ],
+    [
+      "В. о. голови",
+      "Олексій Томашук"
+    ]
+  ],
+  "website": "https://playcity.gov.ua",
+  "logoFromSite": true,
+  "sources": [
+    {
+      "title": "Кабінет Міністрів: умови конкурсу на посаду голови Агентства ПлейСіті",
+      "url": "https://www.kmu.gov.ua/storage/app/uploads/public/6b3/298/68d/6b329868d2143194734267.pdf"
+    },
+    {
+      "title": "LIGA.net: штрафи блогерам за рекламу казино",
+      "url": "https://biz.liga.net/ua/other-industries/article/poliuvannia-na-bloheriv-iak-rehuliator-playcity-vypysuie-milyonni-shtrafy-za-reklamu-kazyno"
+    },
+    {
+      "title": "Forbes Ukraine: уряд прийняв відставку голови PlayCity",
+      "url": "https://forbes.ua/news/kabmin-priynyav-vidstavku-golovi-playcity-pislya-roku-roboti-regulyator-timchasovo-ocholit-oleksiy-tomashuk-27082026-41488"
+    }
+  ],
+  "updated": "2026-12-30"
+}

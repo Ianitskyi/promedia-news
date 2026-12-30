@@ -7221,6 +7221,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "playcity",
+    "tag": "PlayCity",
+    "aliases": [
+      "ПлейСіті",
+      "Державне агентство України ПлейСіті"
+    ],
+    "group": "ua",
+    "kind": "gov",
+    "country": "Україна",
+    "name": {
+      "uk": "PlayCity",
+      "en": "PlayCity"
+    },
+    "type": {
+      "uk": "державний регулятор азартних ігор і лотерей",
+      "en": "Ukraine's state gambling and lottery regulator"
+    },
+    "summary": {
+      "uk": "Державне агентство, яке наглядає за ринком азартних ігор і лотерей та штрафує за незаконну рекламу казино, зокрема медіа й блогерів.",
+      "en": "Ukrainian state agency that oversees gambling and lotteries and fines unlawful casino advertising, including by media outlets and bloggers."
+    }
+  },
+  {
     "slug": "pluralis",
     "tag": "Pluralis",
     "aliases": [
