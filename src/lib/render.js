@@ -4,10 +4,11 @@ import { normalizePolish, normalizeFrench, normalizeJapanese } from "./translate
 import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
+import { STORIES } from "../data/stories.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261230w2";
+const ASSET_V = "20261230w3";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1581,6 +1582,84 @@ function seriesBadge(tags, lang) {
   const label = `${pick(SERIES_LABEL, lang)}${numbered ? ` ${numbered[1]}/${numbered[2]}` : ""}`;
   return `<a class="series-badge" href="${langPrefix(lang)}/?tag=${encodeURIComponent("Різдвяні історії")}">${SNOWFLAKE_SVG}<span>${escapeHtml(label)}</span></a>`;
 }
+
+// Сюжети (рішення Андрія Яніцького, 30.12.2026; реєстр — src/data/stories.js): плашка в рядку дати,
+// блок хронології під текстом і сторінка /siuzhet/<id>/. typeof — для тестів, які підставляють модуль без імпортів.
+const STORY_LIST = typeof STORIES !== "undefined" && Array.isArray(STORIES) ? STORIES : [];
+const STORY_BY_SLUG = new Map(STORY_LIST.flatMap(story => story.slugs.map(slug => [slug, story])));
+const STORY_SVG = '<svg class="series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="12" height="12" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="5" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><path d="M5 7v10M11 5h10M11 19h10M11 12h7"/></svg>';
+const STORY_WORD = { uk: "Сюжет", en: "Storyline", crh: "Mevzu", de: "Themenstrang", pl: "Wątek", fr: "Dossier", ja: "続報" };
+const STORY_ALL = { uk: "Уся хронологія", en: "Full timeline", crh: "Bütün hronologiya", de: "Gesamte Chronologie", pl: "Cała chronologia", fr: "Toute la chronologie", ja: "時系列をすべて見る" };
+const STORY_NOW = { uk: "ви читаєте", en: "you are here", crh: "siz oquysıñız", de: "Sie lesen gerade", pl: "czytasz teraz", fr: "vous lisez", ja: "表示中" };
+const STORY_BOX_SIZE = 4;
+function storyHref(story, lang) { return `${langPrefix(lang)}/siuzhet/${story.id}/`; }
+function storyBadge(article, lang) {
+  const story = STORY_BY_SLUG.get(article.slug);
+  return story ? `<a class="series-badge story-badge" href="${storyHref(story, lang)}">${STORY_SVG}<span>${escapeHtml(pick(story.name, lang))}</span></a>` : "";
+}
+// «27 листопада» словами; рік додаємо, лише якщо він не поточний.
+function storyDate(dateStr, lang, now = Date.now()) {
+  const d = new Date(dateStr);
+  if (!dateStr || isNaN(d.getTime())) return "";
+  const year = (value) => new Intl.DateTimeFormat("en-GB", { year: "numeric", timeZone: "Europe/Kyiv" }).format(value);
+  const withYear = year(d) !== year(new Date(now));
+  if (lang === "crh") {
+    const [month, day] = new Intl.DateTimeFormat("en-US", { day: "numeric", month: "numeric", timeZone: "Europe/Kyiv" }).format(d).split("/").map(Number);
+    return `${day} ${CRH_MONTHS[month - 1]}${withYear ? ` ${year(d)}` : ""}`;
+  }
+  const locale = { uk: "uk-UA", en: "en-GB", de: "de-DE", pl: "pl-PL", fr: "fr-FR", ja: "ja-JP" }[lang] || "uk-UA";
+  return new Intl.DateTimeFormat(locale, { day: "numeric", month: "long", ...(withYear ? { year: "numeric" } : {}), timeZone: "Europe/Kyiv" }).format(d);
+}
+function storyCount(items, lang, now) {
+  const n = items.length;
+  const since = storyDate(items[n - 1].published_at, lang, now);
+  const form = (locale, forms) => forms[new Intl.PluralRules(locale).select(n)] || forms.many || forms.other;
+  return pick({
+    uk: `${n} ${form("uk", { one: "матеріал", few: "матеріали", many: "матеріалів" })}, перший — ${since}`,
+    en: `${n} ${n === 1 ? "story" : "stories"} since ${since}`,
+    crh: `${n} haber, birincisi — ${since}`,
+    de: `${n} ${n === 1 ? "Beitrag" : "Beiträge"} seit ${since}`,
+    pl: `${n} ${form("pl", { one: "materiał", few: "materiały", many: "materiałów" })}, pierwszy — ${since}`,
+    fr: `${n} ${n === 1 ? "article" : "articles"}, le premier le ${since}`,
+    ja: `${since}から${n}件`
+  }, lang);
+}
+// Під новиною — до чотирьох матеріалів: новіший за поточний (якщо є), поточний і попередні. Менше двох — блоку немає.
+function storyBox(article, items, lang, now = Date.now()) {
+  const story = STORY_BY_SLUG.get(article.slug);
+  if (!story || !items || items.length < 2) return "";
+  const at = Math.max(0, items.findIndex(a => a.slug === article.slug));
+  const start = Math.max(0, Math.min(at - 1, items.length - STORY_BOX_SIZE));
+  const rows = items.slice(start, start + STORY_BOX_SIZE).map((a) => {
+    const current = a.slug === article.slug;
+    const title = escapeHtml(articleTitle(a, lang));
+    return `<li${current ? ' class="story-now" aria-current="page"' : ""}><time class="story-date" datetime="${escapeHtml(a.published_at || "")}">${escapeHtml(storyDate(a.published_at, lang, now))}${current ? ` · ${escapeHtml(pick(STORY_NOW, lang))}` : ""}</time>${current ? `<strong>${title}</strong>` : `<a href="${langPrefix(lang)}/article/${escapeHtml(a.slug)}">${title}</a>`}</li>`;
+  }).join("");
+  const name = escapeHtml(pick(story.name, lang));
+  return `<section class="story-box" aria-label="${escapeHtml(pick(STORY_WORD, lang))}: ${name}">
+    <h2>${name}</h2>
+    <p class="story-box-count">${escapeHtml(pick(STORY_WORD, lang))} · ${escapeHtml(storyCount(items, lang, now))}</p>
+    <ol class="story-timeline">${rows}</ol>
+    <a class="story-all" href="${storyHref(story, lang)}">${escapeHtml(pick(STORY_ALL, lang))}</a>
+  </section>`;
+}
+export function renderStoryPage({ story, articles, lang, baseUrl, hasDe, hasPl, hasFr, hasJa, now = Date.now() }) {
+  const name = pick(story.name, lang);
+  const intro = pick(story.intro, lang);
+  const url = `${baseUrl}${storyHref(story, lang)}`;
+  const rows = articles.map(a => `<li><time class="story-date" datetime="${escapeHtml(a.published_at || "")}">${escapeHtml(storyDate(a.published_at, lang, now))}</time><a href="${langPrefix(lang)}/article/${escapeHtml(a.slug)}">${escapeHtml(articleTitle(a, lang))}</a><p class="story-excerpt">${escapeHtml(articleExcerpt(a, lang))}</p></li>`).join("");
+  const bodyHtml = `
+<main class="wrap article-page story-page">
+  <p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
+  <h1>${escapeHtml(name)}</h1>
+  <p class="story-box-count">${escapeHtml(pick(STORY_WORD, lang))} · ${escapeHtml(storyCount(articles, lang, now))}</p>
+  <p>${escapeHtml(intro)}</p>
+  <ol class="story-timeline">${rows}</ol>
+</main>`;
+  return pageShell({ title: `${name} — ${pick(SITE_NAME, lang)}`, description: intro, url, lang, bodyHtml, hasDe, hasPl, hasFr, hasJa,
+    jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", name, description: intro, inLanguage: lang, url,
+      mainEntity: { "@type": "ItemList", itemListElement: articles.map((a, i) => ({ "@type": "ListItem", position: i + 1, name: articleTitle(a, lang), url: `${baseUrl}${langPrefix(lang)}/article/${a.slug}` })) } } });
+}
 function specialTagClass(tag) {
   const key = tagLookupKey(tag);
   if (key === PRESS_RELEASE_KEY) return " article-tag--press";
@@ -1950,7 +2029,7 @@ function listenPlayer(article, lang) {
 
 function articleMeta(article, lang, now = Date.now(), timeMode = "feed") {
   let tags = []; try { tags = JSON.parse(article.tags || "[]"); } catch (_) {}
-  const series = seriesBadge(tags, lang);
+  const series = [seriesBadge(tags, lang), storyBadge(article, lang)].filter(Boolean).join(" ");
   return `${deadlineBadge(article, lang, now)}<div class="article-meta"><p class="article-date">${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>${articleViews(article, lang, now)}${articleMediaBadges(article, lang)}</div>`;
 }
 
@@ -2455,7 +2534,7 @@ function leadMeta(article, lang, timeMode = "feed", extraClass = "") {
   const kind = key === "Пресреліз" ? " feed-lead-rubric--press" : key === "Можливості" || key === "Анонс" ? " feed-lead-rubric--announce" : key && key !== "Новини" ? " feed-lead-rubric--alt" : "";
   const rubric = key ? `<span class="feed-lead-rubric${kind}">${escapeHtml(pick(LEAD_RUBRICS[key], lang))}</span> · ` : "";
   const exclusive = isExclusive(tags) ? `<span class="feed-lead-exclusive">${escapeHtml(tagLabel("Ексклюзив", lang))}</span> · ` : "";
-  const series = seriesBadge(tags, lang);
+  const series = [seriesBadge(tags, lang), storyBadge(article, lang)].filter(Boolean).join(" ");
   return `<p class="feed-lead-meta${extraClass}">${exclusive}${rubric}${timeTag(article.published_at, lang, timeMode)}${series ? ` ${series}` : ""}</p>`;
 }
 
@@ -2700,7 +2779,7 @@ function articleSwipeNav(neighbours, lang) {
   <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script><script defer src="/js/promedia-article-stream.js?v=${ASSET_V}"></script>`;
 }
 
-export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, comments = false }) {
+export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, storyItems = null, comments = false }) {
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
@@ -2738,6 +2817,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${lang === "ja" ? `<p class="article-ai-translation"><em>この記事はAIの支援によりウクライナ語から翻訳されました。<a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">ウクライナ語の原文</a></em></p>` : ""}
+  ${storyBox(article, storyItems, lang)}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
   ${PRACTICE_TOPICS.filter(topic => topic.tags.some(tag => tags.includes(tag)))
     .map(topic => `<a class="article-tag" href="${langPrefix(lang)}/?topic=${topic.id}">${escapeHtml(pick(topic.labels, lang))} →</a>`).join(" ")}

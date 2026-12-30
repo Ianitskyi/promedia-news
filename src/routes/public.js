@@ -1,8 +1,9 @@
-import { renderHomepage, renderArticlePage, renderNewsletterPage, renderRulesPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
+import { renderHomepage, renderArticlePage, renderStoryPage, renderNewsletterPage, renderRulesPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
 import { handlePublicPushRoute } from "../lib/push.js";
 import { ukrainianTypographyReplacer } from "../lib/typography.js";
 import { pinActiveSql, pinnedAtSelectSql } from "../lib/pinning.js";
 import { legacyNewsPath } from "../lib/legacyNews.js";
+import { STORIES } from "../data/stories.js";
 
 // Мова — перший сегмент шляху: /en/…, /crh/…, /de/… (uk — без префікса).
 // Німецькою (/de/) показуємо лише вже перекладені матеріали: переклад робить ШІ через 2 години після останньої правки.
@@ -55,6 +56,17 @@ export async function articleNeighbours(db, article, lang) {
     return { prev: null, next: null };
   }
 }
+
+// Сюжети (src/data/stories.js, 30.12.2026): опубліковані новини сюжету, від найновішої.
+// slug унікальний, тож запит читає лише рядки цього сюжету; мову фільтруємо вже в пам'яті.
+export async function storyArticles(db, story) {
+  if (!story || !story.slugs.length) return [];
+  const { results } = await db.prepare(
+    "SELECT slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, excerpt_ja, published_at FROM articles WHERE slug IN (" + story.slugs.map(() => "?").join(",") + ") AND status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now') ORDER BY published_at DESC"
+  ).bind(...story.slugs).all();
+  return results || [];
+}
+const storyInLang = (list, lang) => LANG_READY[lang] ? list.filter(a => a["title_" + lang]) : list;
 
 const MIN_INDEXED_TAG_STORIES = 3;
 const LANG_PATH = /^\/(en|crh|de|pl|fr|ja)(?=\/|$)/;
@@ -266,7 +278,7 @@ export async function handlePublicRoute(request, env, url) {
       return Response.redirect(url.origin + "/article" + url.pathname + url.search, 301);
     }
   }
-  const isPage = request.method === "GET" && (pagePath === "/" || /^\/article\/[a-z0-9-]+$/.test(pagePath) || /^\/archive(\/\d+)?\/?$/.test(pagePath));
+  const isPage = request.method === "GET" && (pagePath === "/" || /^\/article\/[a-z0-9-]+$/.test(pagePath) || /^\/archive(\/\d+)?\/?$/.test(pagePath) || /^\/siuzhet\/[a-z0-9-]+\/?$/.test(pagePath));
   if (isPage) {
     const redirect = legacyLangRedirect(url);
     if (redirect) return redirect;
@@ -311,6 +323,10 @@ Sitemap: ${baseUrl}/news-sitemap.xml
     const entries = Object.keys(home).map((l) => sitemapUrl(home[l], home, ""));
     const archive = forLangs("/archive/", true, anyPl, anyFr, anyJa);
     Object.keys(archive).forEach((l) => entries.push(sitemapUrl(archive[l], archive, "")));
+    STORIES.forEach((story) => {
+      const urls = forLangs(`/siuzhet/${story.id}/`, false);
+      Object.keys(urls).forEach((l) => entries.push(sitemapUrl(urls[l], urls, "")));
+    });
     results.forEach((article) => {
       const urls = forLangs(`/article/${article.slug}`, Boolean(article.has_de), Boolean(article.has_pl), Boolean(article.has_fr), Boolean(article.has_ja));
       const lastmod = sitemapDate(article.updated_at || article.published_at);
@@ -553,18 +569,36 @@ ${entries.slice(0, 1000).join("\n")}
       return legacyLangRedirect(target) || Response.redirect(target.toString(), 301);
     }
     const relatedIds = parseJsonArray(article.related_media_ids);
-    const [relatedMediaNames, relatedUniversities, popularArticles, neighbours] = await Promise.all([
+    const story = STORIES.find(s => s.slugs.includes(article.slug));
+    const [relatedMediaNames, relatedUniversities, popularArticles, neighbours, storyItems] = await Promise.all([
       fetchRelatedMediaNames(relatedIds, env, baseUrl),
       fetchRelatedUniversities(relatedIds, env, baseUrl),
       // «Найчитаніше» у правій колонці: найпопулярніші (GA4) за місяць, без поточної.
       // Список однаковий для всіх статей, тож тримаємо його в пам'яті воркера 10 хвилин,
       // а не читаємо з D1 на кожній сторінці (27.11.2026 — ліміт читань).
       popularList(db, lang).then(list => pickPopular(list, article.id)),
-      articleNeighbours(db, article, lang)
+      articleNeighbours(db, article, lang),
+      storyArticles(db, story).then(list => storyInLang(list, lang)).catch(() => [])
     ]);
-    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, neighbours,comments: env.READER_ACCOUNTS_ENABLED === "true" }));
+    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, neighbours, storyItems, comments: env.READER_ACCOUNTS_ENABLED === "true" }));
   }
 
+
+  // GET /siuzhet/<id>/ — сторінка сюжету: уся хронологія.
+  const storyMatch = pagePath.match(/^\/siuzhet\/([a-z0-9-]+)(\/)?$/);
+  if (storyMatch && request.method === "GET") {
+    const story = STORIES.find(s => s.id === storyMatch[1]);
+    if (!story) return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    const path = `/siuzhet/${story.id}/`;
+    if (!storyMatch[2]) return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}${path}`, 301);
+    const all = await storyArticles(db, story);
+    if (!all.length) return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    const list = storyInLang(all, lang);
+    // Цією мовою ще нічого не перекладено — показуємо англійську, як і для статей.
+    if (!list.length) return Response.redirect(`${baseUrl}/en${path}`, 302);
+    const has = (l) => all.some(a => a["title_" + l]);
+    return html(renderStoryPage({ story, articles: list, lang, baseUrl, hasDe: has("de"), hasPl: has("pl"), hasFr: has("fr"), hasJa: has("ja") }));
+  }
 
   // GET /archive/, /archive/2/ … — легкий архів: лише дати й заголовки, без фото й скриптів.
   // Потрібен, щоб старші новини мали звичайні посилання, які бачить Google.
