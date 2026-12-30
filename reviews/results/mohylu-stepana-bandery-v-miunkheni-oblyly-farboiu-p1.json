@@ -1,0 +1,173 @@
+{
+  "slug": "mohylu-stepana-bandery-v-miunkheni-oblyly-farboiu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T11:23:21.094Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено 19 речень (із заголовком і лідом) та одну пряму цитату. Прямих фактичних помилок не знайдено: 1959 рік, скинутий 2014 року хрест, вирок і строк за § 168 StGB підтверджено. Обов'язкове: пояснити, хто такий Бандера, що таке ОУН і чому могила стає мішенню. Також виправити: «попередню наругу» в ліді, «свідків», пропущений випадок 2024 року, близький переказ звернення консульства. Обидва дописи у Facebook не відкрилися: консульство звірено за переказами, Бойка — за «Еспресо.Захід» та OBOZ.UA. Сторінки прочитано через WebFetch, який дає стислий виклад і короткі цитати, а не повний текст. Фото не перевірено візуально: обкладинки ще немає.",
+    "factCheck": [
+      {
+        "claim": "Могилу облили червоною фарбою; Генконсульство дізналося про це 29 грудня",
+        "status": "confirmed",
+        "evidence": "Інтерфакс-Україна цитує допис від 29 грудня: «Сьогодні ГКУ в Мюнхені стало відомо про акт наруги…». Про червону фарбу пише ZAXID.NET.",
+        "sourceUrl": "https://interfax.com.ua/news/general/1259699.html",
+        "fix": ""
+      },
+      {
+        "claim": "Зміст самого допису консульства, зокрема що «про фарбу не йдеться»",
+        "status": "unverifiable",
+        "evidence": "Facebook не відкрився (robots). У переказі Інтерфаксу фарби справді немає, але повного тексту допису не видно.",
+        "sourceUrl": "https://www.facebook.com/UKRinMunich/posts/pfbid0PC4gaTh486RfzgMMrx96BC23fo3Yq4U5fQ5QaWEX5WzopeMHt9uFdVWeVhG87F9Tl",
+        "fix": "Відкрити допис уручну або прибрати фразу «У дописі консульства про фарбу не йдеться»."
+      },
+      {
+        "claim": "Свідків просять писати на gc_dem@mfa.gov.ua або звертатися до поліції",
+        "status": "doubtful",
+        "evidence": "Консульство звертається до тих, хто має інформацію про можливих винуватців, а не лише до свідків. Адресу підтверджує ZAXID.NET.",
+        "sourceUrl": "https://zaxid.net/u_myunheni_mogilu_stepana_banderi_oblili_chervonoyu_farboyu_n1653262",
+        "fix": "«Усіх, хто щось знає про винних, просять написати на gc_dem@mfa.gov.ua або звернутися до поліції Мюнхена»."
+      },
+      {
+        "claim": "Хто і коли це зробив, поки не відомо",
+        "status": "confirmed",
+        "evidence": "ZAXID.NET: час інциденту невідомий, винні невідомі. OBOZ.UA датує наругу 29 грудня, але це дата повідомлення.",
+        "sourceUrl": "https://zaxid.net/u_myunheni_mogilu_stepana_banderi_oblili_chervonoyu_farboyu_n1653262",
+        "fix": ""
+      },
+      {
+        "claim": "Знімки оприлюднив священник Юстин Бойко",
+        "status": "confirmed",
+        "evidence": "Це одна людина: ZAXID.NET 2023 року пише про Юрія Бойка, він же Юстин, ієромонаха УГКЦ. Юрій — світське ім'я, Юстин — чернече. OBOZ.UA підписує фото Юстином Бойком, «Еспресо.Захід» — Юрієм. Сам допис не відкрився.",
+        "sourceUrl": "https://zaxid.net/yak_lvivskiy_svyashhenik_poshiryuye_rosiyski_feyki_n1564830",
+        "fix": "Лишити «Юстин Бойко», уточнити сан: «ієромонах Української греко-католицької церкви»."
+      },
+      {
+        "claim": "«Знову вандали зневажили могилу Степана Бандери в Мюнхені»",
+        "status": "unverifiable",
+        "evidence": "Допис не відкрився. Цитата збігається дослівно з наведеною в «Еспресо.Захід», але з першоджерелом не звірена.",
+        "sourceUrl": "https://www.facebook.com/justyn.studyt/posts/30330574623213548",
+        "fix": "Звірити з дописом уручну до публікації."
+      },
+      {
+        "claim": "Бандеру вбив у Мюнхені 1959 року агент КДБ",
+        "status": "confirmed",
+        "evidence": "dpa: 1959 року його вбив у Мюнхені агент КДБ. Досьє ProMedia: 15 жовтня 1959 року, Богдан Сташинський.",
+        "sourceUrl": "https://muenchen.t-online.de/region/muenchen/id_100606866/muenchen-grab-von-ukraine-nationalist-geschaendet-mann-muss-ins-gefaengnis.html",
+        "fix": ""
+      },
+      {
+        "claim": "2014 року з постаменту скинули хрест",
+        "status": "confirmed",
+        "evidence": "dpa: «So war 2014 das Marmorkreuz auf dem Grab vom Sockel gerissen worden». The Moscow Times (19.08.2014) із посиланням на поліцію: мармуровий хрест 1,8 м знайшли поруч.",
+        "sourceUrl": "https://www.diebayern.de/justiz/mann-muss-nach-schaendung-von-bandera-grab-ins-gefaengnis-2992562",
+        "fix": ""
+      },
+      {
+        "claim": "2021 року могилу залили червоною рідиною, справу забрав підрозділ, що розслідує політичні злочини",
+        "status": "confirmed",
+        "evidence": "Abendzeitung, 09.03.2021: справу взяв комісаріат 4 (Staatsschutz), бо перевіряли політичний мотив.",
+        "sourceUrl": "https://www.abendzeitung-muenchen.de/muenchen/grab-von-separatistenfuehrer-stepan-bandera-geschaendet-staatsschutz-ermittelt-art-711918",
+        "fix": ""
+      },
+      {
+        "claim": "У липні 2022 року пам'ятник знову розмалювали",
+        "status": "confirmed",
+        "evidence": "Abendzeitung, 25.07.2022: свастика, знак анархії, серп і молот, слово «Fascho» фіолетовою фарбою.",
+        "sourceUrl": "https://www.abendzeitung-muenchen.de/muenchen/ukrainischer-nationalheld-und-nazi-kollaborateur-bandera-grab-in-muenchen-beschmiert-art-831776",
+        "fix": ""
+      },
+      {
+        "claim": "Хронологія 2014 — 2021 — 2022",
+        "status": "doubtful",
+        "evidence": "Пропущено 20 травня 2024 року: на могилі написали «Нам потрібні вибори»; поліція Мюнхена підтвердила Укрінформу затримання 38-річного мешканця міста.",
+        "sourceUrl": "https://www.ukrinform.net/rubric-factcheck/3869656-posts-showing-graffiti-in-europe-about-ukraine-elections-spreading-on-facebook.html",
+        "fix": "Додати: «У травні 2024 року на могилі написали «Нам потрібні вибори», [поліція затримала підозрюваного](https://www.ukrinform.net/rubric-factcheck/3869656-posts-showing-graffiti-in-europe-about-ukraine-elections-spreading-on-facebook.html)». Не пов'язувати його з вироком 2025 року: зв'язок не підтверджено."
+      },
+      {
+        "claim": "За попередню наругу над цією могилою німецький суд дав дев'ять місяців в'язниці",
+        "status": "doubtful",
+        "evidence": "Джерело не каже, що вирок стосується саме попереднього випадку або коли це сталося.",
+        "sourceUrl": "https://www.diebayern.de/justiz/mann-muss-nach-schaendung-von-bandera-grab-ins-gefaengnis-2992562",
+        "fix": "«За одну з попередніх наруг над цією могилою чоловік дістав дев'ять місяців в'язниці»."
+      },
+      {
+        "claim": "У лютому 2025 року суд Мюнхена дав дев'ять місяців чоловікові; порушення спокою померлих і крадіжка; відео в соцмережах",
+        "status": "confirmed",
+        "evidence": "dpa, 20.02.2025: вирок «vom Mittwoch», він набрав чинності. Що саме вкрадено, джерело не пояснює.",
+        "sourceUrl": "https://www.diebayern.de/justiz/mann-muss-nach-schaendung-von-bandera-grab-ins-gefaengnis-2992562",
+        "fix": "За бажання додати «Вирок набрав чинності»."
+      },
+      {
+        "claim": "За наругу над місцем поховання — штраф або до трьох років ув'язнення",
+        "status": "confirmed",
+        "evidence": "§ 168 StGB, ч. 2 відсилає до покарання з ч. 1: до трьох років позбавлення волі або штраф.",
+        "sourceUrl": "https://www.gesetze-im-internet.de/stgb/__168.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Дипломати попросили поліцію знайти вандалів і притягнути їх до кримінальної відповідальності.",
+        "likelySource": "https://interfax.com.ua/news/general/1259699.html",
+        "kind": "close_paraphrase",
+        "fix": "«Консульство вже звернулося до поліції Мюнхена й наполягає, щоб винних знайшли та покарали»."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "суд Мюнхена дав дев'ять місяців в'язниці чоловікові",
+        "problem": "«Дав» повторює лід і звучить надто розмовно.",
+        "fix": "«суд Мюнхена засудив до дев'яти місяців в'язниці чоловіка, який…»"
+      },
+      {
+        "fragment": "Його визнали винним у порушенні спокою померлих і крадіжці.",
+        "problem": "Крадіжка з'являється без пояснення, і читач чекає подробиць, яких у джерелі немає.",
+        "fix": "Додати «що саме він украв, у повідомленні не сказано» або знайти вирок чи матеріал Süddeutsche Zeitung."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "провідника Організації українських націоналістів (ОУН)",
+        "fix": "Одним-двома реченнями пояснити, що таке ОУН, хто такий Бандера і чому його постать спірна: для багатьох українців він символ боротьби за незалежність, а російська пропаганда виправдовує його ім'ям війну. Про використання Путіним є в dpa (https://www.diebayern.de/justiz/mann-muss-nach-schaendung-von-bandera-grab-ins-gefaengnis-2992562); інші твердження взяти з перевірених джерел."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Могилу Степана Бандери в Мюнхені облили червоною фарбою",
+        "fix": "Для перекладу: «Grave of Ukrainian nationalist leader Stepan Bandera in Munich, Germany, doused with red paint». Український заголовок не змінювати."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "оприлюднив; дізналося",
+        "fix": "Обидва дописи у Facebook має відкрити людина до публікації: звірити текст, автора й дату."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що наруга сталася напередодні дня народження Бандери, 1 січня.",
+        "why": "Це пояснює, чому новина на часі. Дата є в досьє ProMedia. Не подавати її як мотив."
+      },
+      {
+        "suggestion": "Скоротити хронологію до одного абзацу з коротким переліком 2014, 2021, 2022, 2024.",
+        "why": "Перелік легше прочитати, і в ньому не губиться випадок 2024 року."
+      }
+    ],
+    "headlineOptions": [
+      "Могилу Степана Бандери в Мюнхені облили червоною фарбою",
+      "У Мюнхені знову осквернили могилу Степана Бандери",
+      "Могилу Бандери в Мюнхені облили фарбою, консульство звернулося до поліції"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Фото хреста, облитого червоною фарбою",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Юстин Бойко, Facebook, або OBOZ.UA з підписом автора; потрібне погодження редактора. Не брати фото dpa з ZAXID.NET без ліцензії."
+      }
+    ]
+  }
+}
