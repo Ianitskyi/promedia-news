@@ -66,11 +66,12 @@ export async function recordPayment(db, body, today = dayStr(Date.now())) {
   const isMonthlyStart = ref.startsWith("PMDM-");
   const lang = ref.split("-")[1] === "en" ? "en" : "uk";
 
-  let subId = null;
+  let subId = null, isNew = false;
   if (status === "Approved") {
     const existing = await db.prepare("SELECT id FROM donation_subs WHERE id = ?").bind(ref).first();
     if (isMonthlyStart && !existing && email) {
       subId = ref;
+      isNew = true;
       await db.prepare("INSERT OR IGNORE INTO donation_subs (id, email, amount, lang, status, token, last_paid_at, next_charge) VALUES (?, ?, ?, ?, 'active', ?, ?, ?)")
         .bind(ref, email, amount, lang, randomToken(), today, addMonths(today, 1)).run();
     } else if (existing) {
@@ -91,7 +92,7 @@ export async function recordPayment(db, body, today = dayStr(Date.now())) {
   }
   await db.prepare("INSERT INTO donations (order_ref, email, amount, monthly, sub_id, status) VALUES (?, ?, ?, ?, ?, ?) ON CONFLICT(order_ref) DO UPDATE SET status = excluded.status, email = COALESCE(excluded.email, donations.email), sub_id = COALESCE(excluded.sub_id, donations.sub_id)")
     .bind(ref, email, amount, isMonthlyStart || subId ? 1 : 0, subId, status).run();
-  return { subId, status };
+  return { subId, status, isNew };
 }
 
 // ---------- листи ----------
@@ -100,6 +101,14 @@ const T = {
     sign: "Команда ПроМедіа",
     footer: "ГО «ПроМедіа», ЄДРПОУ 45995408. Ви отримали цей лист, бо оформили щомісячну пожертву на promedia.report.",
     off: "Більше не надсилати мені листів про пожертви",
+    welcome: (a, d) => ({
+      subject: "Дякуємо, що підтримуєте ПроМедіа щомісяця!",
+      title: "Дякуємо, що ви з нами",
+      body: [`Ви оформили щомісячну пожертву на ПроМедіа — <b>${esc(a)} грн</b> на місяць. Для невеликої громадської організації це велика підтримка, і ми щиро вдячні.`,
+        "Ваші внески допомагають нам робити безкоштовні новини про медіа, навчати журналістів і підтримувати незалежні регіональні редакції.",
+        `Наступне списання — ${esc(d)}. За три дні до кожного списання ми надішлемо вам коротке нагадування.`,
+        "Скасувати підписку можна будь-коли й без пояснень: за посиланням у листі-квитанції від WayForPay або просто відповівши на цей лист — ми все зробимо самі."]
+    }),
     remind: (a, d) => ({
       subject: `Нагадування: ${d} — щомісячна пожертва ${a} грн`,
       title: "Дякуємо, що ви з нами щомісяця",
@@ -152,6 +161,14 @@ const T = {
     sign: "The ProMedia team",
     footer: "NGO ProMedia, Ukraine, registration no. 45995408. You received this email because you set up a monthly donation on promedia.report.",
     off: "Stop sending me emails about donations",
+    welcome: (a, d) => ({
+      subject: "Thank you for supporting ProMedia every month!",
+      title: "Thank you for being with us",
+      body: [`You have set up a monthly donation to ProMedia — <b>UAH ${esc(a)}</b> a month. For a small NGO this means a lot, and we are truly grateful.`,
+        "Your support helps us keep our media news free, train journalists and support independent regional newsrooms in Ukraine.",
+        `Your next donation will be charged on ${esc(d)}. We will send you a short reminder three days before each charge.`,
+        "You can cancel at any time, no questions asked: use the link in your WayForPay receipt email, or simply reply to this email and we will do it for you."]
+    }),
     remind: (a, d) => ({
       subject: `Reminder: your monthly donation of UAH ${a} on ${d}`,
       title: "Thank you for supporting us every month",
@@ -227,6 +244,10 @@ const strip = (html) => html.replace(/<br>/g, "\n").replace(/<\/p>/g, "\n\n").re
 export function buildEmail(kind, sub, opts = {}) {
   const lang = sub.lang === "uk" ? "uk" : "en";
   const t = T[lang];
+  if (kind === "welcome") {
+    const m = t.welcome(sub.amount, fmtDate(sub.next_charge, lang));
+    return { subject: m.subject, html: emailHtml({ title: m.title, paragraphs: m.body, lang, token: sub.token }) };
+  }
   if (kind === "remind") {
     const m = t.remind(sub.amount, fmtDate(sub.next_charge, lang));
     return { subject: m.subject, html: emailHtml({ title: m.title, paragraphs: m.body, lang, token: sub.token }) };
@@ -318,7 +339,14 @@ export async function handleDonationPages(request, env, url) {
       }
     } catch { return new Response("bad request", { status: 400 }); }
     if (!callbackSignatureOk(body, env.WFP_SECRET_KEY)) return new Response("bad signature", { status: 403 });
-    await recordPayment(env.DB, body);
+    const rec = await recordPayment(env.DB, body);
+    if (rec.isNew) {
+      // Лист-подяка новому щомісячному донору (рішення Андрія, 30.12.2026).
+      try {
+        const sub = await env.DB.prepare("SELECT * FROM donation_subs WHERE id = ?").bind(rec.subId).first();
+        if (sub && !sub.emails_off) await sendEmail(env, sub.email, buildEmail("welcome", sub));
+      } catch (e) { console.error("donation welcome", e); }
+    }
     return acceptResponse(body.orderReference, env.WFP_SECRET_KEY);
   }
   if (p !== "/donate/feedback" && p !== "/donate/emails-off") return null;
