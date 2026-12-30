@@ -1,0 +1,46 @@
+{
+  "slug": "springer-nature",
+  "group": "intl",
+  "country": "Німеччина",
+  "kind": "group",
+  "name": {
+    "uk": "Springer Nature",
+    "en": "Springer Nature"
+  },
+  "sort": {
+    "uk": "Springer Nature",
+    "en": "Springer Nature"
+  },
+  "type": {
+    "uk": "науковий видавець",
+    "en": "academic publisher"
+  },
+  "summary": {
+    "uk": "Міжнародний науковий видавець, створений 2015 року. Видає, зокрема, журнал Nature.",
+    "en": "International academic publisher created in 2015. Its titles include the journal Nature."
+  },
+  "bio": {
+    "uk": "Springer Nature створили в травні 2015 року, об'єднавши Nature Publishing Group, Macmillan Education і Springer Science+Business Media. Компанії належать бренди Springer, Nature Portfolio, BMC і Palgrave Macmillan. З 2024 року її акції торгуються на Франкфуртській біржі, а найбільший акціонер — німецька родинна компанія Holtzbrinck."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "2015"
+    ],
+    [
+      "Найбільший акціонер",
+      "Holtzbrinck"
+    ]
+  ],
+  "website": "https://www.springernature.com",
+  "wiki": [
+    "en:Springer Nature"
+  ],
+  "sources": [
+    {
+      "title": "Springer Nature: про компанію",
+      "url": "https://group.springernature.com/gp/group/about-us"
+    }
+  ],
+  "updated": "2026-12-30"
+}

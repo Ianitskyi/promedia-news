@@ -6613,6 +6613,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "nature",
+    "tag": "Nature",
+    "aliases": [],
+    "group": "intl",
+    "kind": "magazine",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "Nature",
+      "en": "Nature"
+    },
+    "type": {
+      "uk": "науковий журнал",
+      "en": "science journal"
+    },
+    "summary": {
+      "uk": "Науковий журнал, що виходить з 1869 року; належить видавцеві Springer Nature.",
+      "en": "Science journal published since 1869; owned by Springer Nature."
+    }
+  },
+  {
     "slug": "netflix",
     "tag": "Netflix",
     "aliases": [],
@@ -8064,6 +8084,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Портал Центру стратегічних комунікацій та інформаційної безпеки: спростування фейків, аналітика російської пропаганди, навчальні матеріали.",
       "en": "Portal of Ukraine's Centre for Strategic Communication and Information Security: debunks, analysis of Russian propaganda and educational materials."
+    }
+  },
+  {
+    "slug": "springer-nature",
+    "tag": "Springer Nature",
+    "aliases": [],
+    "group": "intl",
+    "kind": "group",
+    "country": "Німеччина",
+    "name": {
+      "uk": "Springer Nature",
+      "en": "Springer Nature"
+    },
+    "type": {
+      "uk": "науковий видавець",
+      "en": "academic publisher"
+    },
+    "summary": {
+      "uk": "Міжнародний науковий видавець, створений 2015 року. Видає, зокрема, журнал Nature.",
+      "en": "International academic publisher created in 2015. Its titles include the journal Nature."
     }
   },
   {

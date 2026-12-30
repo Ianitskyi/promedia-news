@@ -1,0 +1,49 @@
+{
+  "slug": "nature",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "magazine",
+  "name": {
+    "uk": "Nature",
+    "en": "Nature"
+  },
+  "sort": {
+    "uk": "Nature",
+    "en": "Nature"
+  },
+  "type": {
+    "uk": "науковий журнал",
+    "en": "science journal"
+  },
+  "summary": {
+    "uk": "Науковий журнал, що виходить з 1869 року; належить видавцеві Springer Nature.",
+    "en": "Science journal published since 1869; owned by Springer Nature."
+  },
+  "bio": {
+    "uk": "Перший номер Nature вийшов 1869 року. З 2015 року журнал належить видавцеві Springer Nature, який утворився після об'єднання Nature Publishing Group з іншими видавництвами."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1869"
+    ],
+    [
+      "Видавець",
+      "Springer Nature"
+    ]
+  ],
+  "website": "https://www.nature.com/nature",
+  "wiki": [
+    "en:Nature (journal)"
+  ],
+  "match": [
+    "re:(?<!Springer )Nature(?! (Communications|Portfolio|Publishing|Neuroscience|Medicine|Index|Climate|Human))"
+  ],
+  "sources": [
+    {
+      "title": "Springer Nature: про компанію",
+      "url": "https://group.springernature.com/gp/group/about-us"
+    }
+  ],
+  "updated": "2026-12-30"
+}

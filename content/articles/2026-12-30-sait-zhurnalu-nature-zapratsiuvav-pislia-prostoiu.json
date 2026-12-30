@@ -1,0 +1,70 @@
+{
+  "slug": "sait-zhurnalu-nature-zapratsiuvav-pislia-prostoiu",
+  "title": "Сайт журналу Nature запрацював після п'яти днів простою",
+  "excerpt": "Видавець Springer Nature сам вимкнув свої платформи через кіберінцидент. Читати статті вже можна, а коли знову прийматимуть рукописи, компанія 29 грудня не повідомила.",
+  "tags": [
+    "Новини",
+    "Springer Nature",
+    "Nature",
+    "цифрова безпека",
+    "наука"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "cover": {
+    "url": "/img/news/springer-nature-berlin.jpg",
+    "sourceUrl": "https://www.medpagetoday.com/special-reports/features/116341",
+    "licence": "фото з видання MedPage Today, надане редактором Андрієм Яніцьким; використано з посиланням на джерело",
+    "alt": "Будинок Springer Nature в Берліні з вивіскою SPRINGER NATURE над входом",
+    "altEn": "Springer Nature building in Berlin with a SPRINGER NATURE sign above the entrance",
+    "altCrh": "Berlinde Springer Nature binası, kirişniñ üstünde SPRINGER NATURE levhası",
+    "caption": {
+      "uk": "Будинок Springer Nature в Берліні. Фото: MedPage Today.",
+      "en": "Springer Nature building in Berlin. Photo: MedPage Today.",
+      "crh": "Berlinde Springer Nature binası. Fotoresim: MedPage Today."
+    }
+  },
+  "preparedAt": "2026-12-30",
+  "bodyMd": "Springer Nature, один із провідних наукових видавців світу, 29 грудня повернув доступ до сайту наукового журналу Nature та до Springer Nature Link, своєї онлайн-бібліотеки статей і книжок.\n\nОпубліковані дослідження знову можна читати й завантажувати, [повідомила компанія](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en). Сайти не працювали з 24 грудня. Того дня видавець виявив ознаки кіберінциденту й сам вимкнув низку систем, щоб захистити дані, ідеться в [його заяві від 27 грудня](https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en).\n\n==«Немає доказів, що це вплинуло на записи про дослідження»==, — заявляє Springer Nature. Що саме сталося і хто за цим стоїть, компанія не пояснила. Розслідування триває.\n\nВидавець обіцяє відновити публікацію нових статей цього тижня. А от система Snapp, через яку автори подають рукописи до понад тисячі журналів, увечері 29 грудня ще не працювала, [перевірила CASRAI](https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026), організація, яка розробляє стандарти для адміністрування наукових досліджень. Новини про подання рукописів компанія пообіцяла найближчими днями.\n\nПід час простою навіть статтю у вільному доступі не можна було відкрити, якщо її єдина копія зберігалася на сайті видавця, [пояснює The Next Web](https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline).\n\nЩодня матеріали Springer Nature завантажують 15 мільйонів разів, [ідеться в її річному звіті за 2025 рік](https://annualreport.springernature.com/2025/).\n\n[Читайте також: Springer Nature перестане поширювати російські наукові журнали](https://news.promedia.report/article/springer-nature-perestane-poshyriuvaty-rosiiski-naukovi-zhurnaly)\n\n---\n\n*Будинок Springer Nature в Берліні. Фото: [MedPage Today](https://www.medpagetoday.com/special-reports/features/116341).*\n\n*За матеріалами Springer Nature, CASRAI, The Next Web.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "revision": "2026-12-30-v2",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«знову можна читати й завантажувати» — https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en; «завантажують 15 мільйонів разів» — https://annualreport.springernature.com/2025/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«увечері 29 грудня ще не працювала» — перевірка о 21:13 UTC, https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«його заяві від 27 грудня» — заява компанії, https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en; реліз від 29 грудня — https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«один із провідних наукових видавців світу» — пояснено, хто це; «через яку автори подають рукописи» — пояснено Snapp"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«розробляє стандарти для адміністрування наукових досліджень» — пояснено CASRAI; людей у тексті немає"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«сам вимкнув низку систем» — переказано своїми словами з https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en"
+    }
+  ],
+  "titleEn": "Nature's website is back online after a five-day outage",
+  "excerptEn": "Publisher Springer Nature shut down its own platforms over a cybersecurity incident. Articles can be read again, but on 29 December the company gave no date for accepting manuscripts.",
+  "bodyMdEn": "Springer Nature, one of the world's leading academic publishers, restored access on 29 December to the website of the science journal Nature and to Springer Nature Link, its online library of articles and books.\n\nPublished research can be read and downloaded again, [the company said](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en). The sites had been down since 24 December. That day the publisher found signs of a cybersecurity incident and shut down a number of its own systems to protect data, according to [its statement of 27 December](https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en).\n\n==“There is no evidence that research records have been impacted,”== Springer Nature says. The company has not explained what exactly happened or who was behind it. The investigation continues.\n\nThe publisher promises to resume publishing new papers this week. But Snapp, the system authors use to submit manuscripts to more than a thousand journals, was still down on the evening of 29 December, according to [a check by CASRAI](https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026), an organisation that develops standards for research administration. The company promised an update on submissions in the coming days.\n\nDuring the outage, even an open-access article could not be opened if its only copy was stored on the publisher's site, [The Next Web explains](https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline).\n\nSpringer Nature content is downloaded 15 million times a day, [according to its 2025 annual report](https://annualreport.springernature.com/2025/).\n\n[Read also: Springer Nature to stop distributing Russian scientific journals](https://news.promedia.report/en/article/springer-nature-perestane-poshyriuvaty-rosiiski-naukovi-zhurnaly)\n\n---\n\n*Springer Nature building in Berlin. Photo: [MedPage Today](https://www.medpagetoday.com/special-reports/features/116341).*\n\n*Based on material from Springer Nature, CASRAI and The Next Web.*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Nature jurnalınıñ saytı beş künlük toqtavdan soñ kene çalışa",
+  "excerptCrh": "Springer Nature neşriyatı kiber adise sebebinden öz platformalarını özü qapattı. Maqalelerni endi oqumaq mümkün, amma qolyazmalar ne vaqıt kene qabul etilecegini şirket 29 dekabrde bildirmedi.",
+  "bodyMdCrh": "Dünyanıñ yetekçi ilmiy neşriyatlarından biri olğan Springer Nature 29 dekabrde Nature ilmiy jurnalınıñ saytına ve maqale ve kitaplarnıñ onlayn kitaphanesi olğan Springer Nature Link-ke irişimni tikledi.\n\nDerc etilgen tedqiqatlarnı kene oqumaq ve yüklemek mümkün, dep [bildirdi şirket](https://www.eqs-news.com/news/corporate/springer-nature-restores-research-content-access-following-cybersecurity-incident/9efa42ba-e0b3-48a1-942e-470fe08d3a1b_en). Saytlar 24 dekabrden berli çalışmay edi. O künü neşriyat kiber adiseniñ alâmetlerini taptı ve malümatnı qorçalamaq içün bir sıra sistemalarını özü qapattı, dep yazıla [onıñ 27 dekabr beyanatında](https://www.eqs-news.com/news/corporate/notice-of-cybersecurity-incident-at-springer-nature/7c5854e5-6f40-4c69-bc29-2ec9c372b592_en).\n\n==«Bu tedqiqat qaydlarına tesir etkenine delil yoq»==, — dep bildire Springer Nature. Tam olaraq ne olğanını ve bunıñ artında kim turğanını şirket añlatmadı. Tahqiqat devam ete.\n\nNeşriyat yañı maqalelerniñ dercini bu afta tiklemege vade bere. Amma müellifler biñden ziyade jurnalğa qolyazma yollağan Snapp sisteması 29 dekabr aqşamı alâ daa çalışmay edi, dep [teşkerdi CASRAI](https://casrai.org/news/springer-nature-access-restored-publishing-resumes-submissions-2026), ilmiy tedqiqatlarnı idare etüv içün standartlar azırlağan teşkilât. Qolyazmalar aqqında haberni şirket yaqın künlerde bermege vade etti.\n\nToqtav vaqtında atta açıq irişimdeki maqaleni, eger onıñ yekâne nüshası neşriyat saytında saqlansa, açmaq mümkün degil edi, dep [añlata The Next Web](https://thenextweb.com/news/springer-nature-cybersecurity-incident-nature-offline).\n\nSpringer Nature materialları künde 15 million kere yüklene, dep yazıla [onıñ 2025 senesi içün yıllıq esabatında](https://annualreport.springernature.com/2025/).\n\n[Okuñız da: Springer Nature rus ilmiy jurnallarını tarqatmaycaq](https://news.promedia.report/crh/article/springer-nature-perestane-poshyriuvaty-rosiiski-naukovi-zhurnaly)\n\n---\n\n*Berlinde Springer Nature binası. Fotoresim: [MedPage Today](https://www.medpagetoday.com/special-reports/features/116341).*\n\n*Springer Nature, CASRAI, The Next Web malümatları esasında.*\n\n*Bu metin ProMedia İCT teknik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-30T10:46:00+02:00",
+    "quote": "Так",
+    "session": "https://claude.ai/code/session_01Xiv7Ed6A1JkpQdirCCG9cn"
+  },
+  "publishAt": "2026-12-30T13:00:00+02:00"
+}
