@@ -1,0 +1,199 @@
+{
+  "slug": "vlasnyk-grammarly-zaplatyt-za-shi-porady",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T16:38:16.340Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Основні факти, суми й цитата підтверджені меморандумом і блогом Джулії Ангвін. До показу редакторові варто виправити чотири місця: двозначне «Тоді ж» після згадки про Тайсона і Дрейера; категоричне «муситиме домовитися про оплату» (людина може обрати й відсутність оплати); слова Шишира Мехротри без джерела в реченні; брак пояснення, що частина суми піде на адвокатів і витрати. Джерела читано через WebFetch, який дає короткі витяги, а не повний текст. Заяву в The Verge не вдалося відкрити (сайт заблоковано). Обкладинки немає навмисно, фото не перевірялося.",
+    "factCheck": [
+      {
+        "claim": "Superhuman заплатить від 3 до 3,5 мільйона доларів, якщо угоду затвердить суд",
+        "status": "confirmed",
+        "evidence": "Меморандум, с. 6–7: 3 млн у фонд; до 500 тис. додатково, по 100 доларів за кожну чинну заявку понад 30 000. Тобто 3,5 млн — лише верхня межа за великої кількості заявок.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Гроші отримають автори (заголовок, лід)",
+        "status": "doubtful",
+        "evidence": "Не помилка, але неповно: з 3 млн до розподілу віднімають гонорар адвокатів (просять не більш як третину), адміністрування (близько 150 тис.), витрати й винагороди трьом позивачам (с. 7, 9–11).",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": "Додати до абзацу про виплати: «Спершу з фонду оплатять адвокатів, які просять не більш як третину суми, та інші витрати»."
+      },
+      {
+        "claim": "Умови угоди позивачі подали 22 грудня до федерального суду в Нью-Йорку",
+        "status": "confirmed",
+        "evidence": "Меморандум датовано 22.12.2026, подали адвокати позивачів; Superhuman не заперечує проти клопотання. Саму угоду сторони підписали 19 грудня (с. 4), тож «подали 22 грудня» правильно.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Функція з'явилася в серпні 2025 року; за сім місяців використано близько 279 тисяч імен",
+        "status": "confirmed",
+        "evidence": "С. 2: запуск у серпні 2025-го, «the seven months it was available», «surfaced about 279,000 names». Це саме імена, а не випадки використання (сесій було 802 тисячі).",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Поради підписували іменами журналістів, письменників і науковців",
+        "status": "confirmed",
+        "evidence": "С. 1: «authors, editors, journalists, and professors»; с. 9 згадує також academics і researchers. DOU: автори, журналісти, науковці.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "За словами позивачів, згоди не питали",
+        "status": "confirmed",
+        "evidence": "С. 1–2: «without their consent», «allegedly did not obtain the consent». Атрибуція правильна.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Джулія Ангвін подала позов у березні 2026 року",
+        "status": "confirmed",
+        "evidence": "С. 3: початковий позов подано 11 березня 2026 року.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "ШІ від її імені запропонував почати новину історією пацієнтки, якої не існувало",
+        "status": "confirmed",
+        "evidence": "Блог: «a fictional anecdote of a patient named Laura» замість першого речення новини.",
+        "sourceUrl": "https://buttondown.com/JuliaAngwin/archive/why-im-suing-grammarly/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «Вигадувати неправду, щоб вставити її в новину, — це не редагування, а обман»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «Making up lies to insert into a news article is not editing – its deception». Переклад точний.",
+        "sourceUrl": "https://buttondown.com/JuliaAngwin/archive/why-im-suing-grammarly/",
+        "fix": ""
+      },
+      {
+        "claim": "Згодом до позову долучилися Тайсон і Дрейер",
+        "status": "confirmed",
+        "evidence": "С. 4: їх додано до зміненої позовної заяви, яку подали 22 грудня 2026 року, того самого дня, що й клопотання про угоду.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": "За бажання уточнити: «У грудні до позову долучилися…»."
+      },
+      {
+        "claim": "Тоді ж компанія вимкнула функцію",
+        "status": "doubtful",
+        "evidence": "Функцію вимкнули в березні 2026 року (меморандум, с. 2). Проте речення стоїть одразу після згадки про Тайсона і Дрейера, які долучилися в грудні, тож «тоді ж» читається хибно. Щодо послідовності джерела розходяться: Джулія Ангвін пише, що компанія оголосила про вимкнення того самого дня, коли подали позов, а Мехротра, за переказом stockanalysis.com, каже, що до позову.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": "«Того ж березня компанія вимкнула функцію…». Не писати «до позову» чи «після позову»."
+      },
+      {
+        "claim": "Мехротра назвав претензії безпідставними",
+        "status": "confirmed",
+        "evidence": "Блог Ангвін передає його заяву для The Atlantic: «believes the legal claims are without merit and will strongly defend against them».",
+        "sourceUrl": "https://buttondown.com/JuliaAngwin/archive/why-im-suing-grammarly/",
+        "fix": "Додати атрибуцію: див. houseRules."
+      },
+      {
+        "claim": "Тепер Мехротра підтвердив угоду й подякував експертам, які розкритикували функцію",
+        "status": "confirmed",
+        "evidence": "Є в DOU у переказі, без прямої цитати. Першу публікацію, за stockanalysis.com, зробив The Verge; відкрити її не вдалося (сайт заблоковано), тому за першоджерелом не звірено.",
+        "sourceUrl": "https://dou.ua/lenta/news/superhuman-expert-review-settlement/",
+        "fix": "Назвати джерело в реченні: «Тепер, пише DOU, …»."
+      },
+      {
+        "claim": "Виплата залежатиме від частоти використання імені, але не перевищить 20 тисяч доларів",
+        "status": "confirmed",
+        "evidence": "С. 7–8: кожен чинний заявник отримує 25 доларів, решту ділять пропорційно до кількості використань; максимум 20 000 доларів. Окремі винагороди трьом позивачам сюди не входять.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Подати заявку зможуть лише ті, хто живе в США",
+        "status": "confirmed",
+        "evidence": "С. 5: «All living persons in the United States (including U.S. territories)», чиї імена використав Expert Review.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Щонайменше три роки муситиме отримати письмову згоду й домовитися про оплату",
+        "status": "doubtful",
+        "evidence": "Згода й строк правильні. Щодо оплати сильніше за джерело: компанія має запропонувати оплату на погоджених умовах, але людина може обрати й «no compensation» (с. 5–6).",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": "«…щонайменше три роки муситиме спершу отримати письмову згоду цієї людини й запропонувати їй оплату»."
+      },
+      {
+        "claim": "Grammarly заснували в Києві 2009 року троє українців",
+        "status": "confirmed",
+        "evidence": "Сторінка компанії: Київ, 2009 рік, троє українських засновників.",
+        "sourceUrl": "https://superhuman.com/stand-with-ukraine",
+        "fix": ""
+      },
+      {
+        "claim": "Торік компанія змінила назву на Superhuman, а сервіс лишився Grammarly",
+        "status": "confirmed",
+        "evidence": "DOU, 29 жовтня 2025 року.",
+        "sourceUrl": "https://dou.ua/lenta/news/grammarly-change-name-superhuman/",
+        "fix": ""
+      },
+      {
+        "claim": "Від 2022 року недоступний у Росії; понад 6,5 млн доларів допомоги",
+        "status": "confirmed",
+        "evidence": "«Grammarly blocked access to its products and services in Russia in 2022»; «more than $6.5 million to organizations supporting the people of Ukraine».",
+        "sourceUrl": "https://superhuman.com/stand-with-ukraine",
+        "fix": ""
+      },
+      {
+        "claim": "Досьє: засновниця The Markup і Proof News, колумністка The New York Times, проєкт у Центрі Шоренстіна, Пулітцерівська премія 2003 року в команді The Wall Street Journal",
+        "status": "confirmed",
+        "evidence": "Усе є на особистому сайті; заснування The Markup підтверджує і themarkup.org.",
+        "sourceUrl": "https://juliaangwin.com/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Тоді ж компанія вимкнула функцію",
+        "problem": "Незрозуміло, до чого «тоді ж»: до березня чи до приєднання Тайсона і Дрейера.",
+        "fix": "Того ж березня компанія вимкнула функцію"
+      },
+      {
+        "fragment": "вона щонайменше три роки муситиме отримати письмову згоду",
+        "problem": "Доконане «отримати» не поєднується з тривалістю «три роки».",
+        "fix": "Щонайменше три роки компанія не зможе використати чиєсь ім'я в подібній функції без письмової згоди цієї людини й муситиме запропонувати їй оплату."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "її керівник Шишир Мехротра назвав претензії безпідставними. Тепер він підтвердив угоду й подякував експертам",
+        "fix": "Березневу заяву, зроблену для The Atlantic, наводить блог Джулії Ангвін, грудневу переказує DOU. Назвати ці джерела в реченнях або послатися на першу публікацію, якщо автор її відкриє."
+      },
+      {
+        "rule": "Географічний контекст заголовків (для перекладів)",
+        "fragment": "Власник Grammarly погодився заплатити авторам за ШІ-поради від їхнього імені",
+        "fix": "Український заголовок не змінювати. Для перекладів уточнення країни не обов'язкове: Grammarly відомий у світі. Можливий варіант: «Grammarly's owner agrees to pay US authors over AI advice given in their names»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати одне речення про відрахування на адвокатів і витрати",
+        "why": "Інакше читач вирішить, що авторам дістанеться вся сума."
+      }
+    ],
+    "headlineOptions": [
+      "Власник Grammarly погодився заплатити авторам за ШІ-поради від їхнього імені",
+      "Власник Grammarly заплатить до 3,5 мільйона доларів за ШІ-поради від імені авторів, якщо погодить суд",
+      "Grammarly роздавав ШІ-поради від імені журналістів. Тепер його власник готовий заплатити"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Скриншот першої сторінки меморандуму",
+        "whereInText": "Після абзацу про умови угоди",
+        "sourceHint": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf"
+      }
+    ]
+  }
+}
