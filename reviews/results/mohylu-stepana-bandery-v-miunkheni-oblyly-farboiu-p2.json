@@ -1,0 +1,172 @@
+{
+  "slug": "mohylu-stepana-bandery-v-miunkheni-oblyly-farboiu",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T11:23:36.532Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 25 речень (із заголовком і лідом), підказку та 5 коротких цитат у лапках. Фактів, які прямо суперечать джерелам, немає. Правити: атрибуцію й посилання в реченні про демонізацію, переказ ISD, статус Євгена Ящука, підказку до слова «бандерівці», висновок Укрінформу. Зауваження першого проходу враховано: лід, «свідків», сан, 2024 рік, контекст, переказ звернення; цитату Бойка і фразу про допис консульства прибрано. Не враховано лише необов'язкове: пояснення крадіжки. Обидва фото переглянуто, вони відповідають підписам і alt; погодження редактора від 30.12.2026 — за словами замовника перевірки. Дописи у Facebook не звірено. Сторінки прочитано через WebFetch, тобто у викладі з короткими цитатами.",
+    "factCheck": [
+      {
+        "claim": "Росія десятиліттями демонізує Бандеру, і його ім'я стало одним із головних символів її пропаганди",
+        "status": "doubtful",
+        "evidence": "Суть підтверджено, але в тексті немає посилання, а «Росія десятиліттями» зливає СРСР і сучасну Росію. The Insider: «the Soviet and now Putin's propaganda depicts [Bandera] as the most villainous of Hitler's henchmen»; у заголовку — «the main bogeyman of Putin's propaganda». ISD згадує постійні посилання на Бандеру в прокремлівській пропаганді. Друга половина речення не сильніша за джерело.",
+        "sourceUrl": "https://theins.press/en/politics/250805",
+        "fix": "«Радянська, а тепер і російська пропаганда [зображує](https://theins.press/en/politics/250805) Бандеру одним із найгірших поплічників Гітлера, і його ім'я стало одним із головних її символів»."
+      },
+      {
+        "claim": "Ще радянська пропаганда таврувала українську ідентичність як «бандерівську»",
+        "status": "doubtful",
+        "evidence": "Неточний переказ: в ISD ідеться, що національну ідентичність українців радянська пропаганда часів холодної війни відкидала як «Banderite thuggery», тобто «бандерівський бандитизм». У нас зникла саме образлива частина.",
+        "sourceUrl": "https://www.isdglobal.org/digital_dispatches/contextualising-rhetoric-around-fascism-targeting-ukraine-and-western-support/",
+        "fix": "«Українську національну ідентичність за часів холодної війни вона зводила до «бандерівського бандитизму», нагадує британський Інститут стратегічного діалогу (ISD)»."
+      },
+      {
+        "claim": "Історик Євген Ящук з Оксфордського університету",
+        "status": "doubtful",
+        "evidence": "Baltic Worlds: «PhD student in History at the University of Oxford». «Історик» без уточнення звучить як посада.",
+        "sourceUrl": "https://balticworlds.com/catching-the-specter-stepan-bandera-between-myth-meme-death-and-memory-in-war-turn-ukraine/",
+        "fix": "«аспірант-історик Оксфордського університету **Євген Ящук**»."
+      },
+      {
+        "claim": "Під час Євромайдану російські державні медіа називали «бандерівцями» протестувальників, а згодом українську владу та її прихильників",
+        "status": "confirmed",
+        "evidence": "Є в джерелі: зневажливий термін уживали прихильники режиму Януковича й російські державні медіа; після анексії Криму фінансовані Росією медіа позначали ним українську владу або її прихильників.",
+        "sourceUrl": "https://balticworlds.com/catching-the-specter-stepan-bandera-between-myth-meme-death-and-memory-in-war-turn-ukraine/",
+        "fix": ""
+      },
+      {
+        "claim": "Підказка: «у зневажливому значенні — українських націоналістів загалом»",
+        "status": "unverifiable",
+        "evidence": "NPR каже лише, що слово вживають, часто зневажливо, щодо послідовників Бандери. «Націоналістів загалом» у відкритих джерелах не знайдено; за Baltic Worlds, ярлик чіпляли владі та її прихильникам.",
+        "sourceUrl": "https://www.npr.org/2022/03/01/1083677765/putin-denazify-ukraine-russia-history",
+        "fix": "«Так називають прихильників Степана Бандери. Російська пропаганда вживає це слово як образливий ярлик для українців, які підтримують свою владу.»"
+      },
+      {
+        "claim": "Путін виправдовував напад «денацифікацією», а «бандерівців і неонацистів» звинувачував у важкій зброї в містах і прикритті людьми",
+        "status": "confirmed",
+        "evidence": "NPR: Путін звинуватив «Banderites and neo-Nazis» у тому, що вони ставлять важку зброю й використовують живі щити в містах. Те саме джерело в заголовку каже, що його заява «distorts history, scholars say», а в нас звинувачення лишилося без заперечення.",
+        "sourceUrl": "https://www.npr.org/2022/03/01/1083677765/putin-denazify-ukraine-russia-history",
+        "fix": "Додати після речення: «Науковці, яких цитує NPR, кажуть, що це перекручує історію»."
+      },
+      {
+        "claim": "Одні українці шанують його як борця за незалежність, інші закидають співпрацю з нацистами, які згодом ув'язнили його в Заксенгаузені",
+        "status": "confirmed",
+        "evidence": "ISD: одні шанують Бандеру як борця за свободу, інші вважають нацистським колаборантом; його ув'язнили в Заксенгаузені, а 1959 року вбив КДБ. Але на цьому реченні в тексті немає посилання.",
+        "sourceUrl": "https://www.isdglobal.org/digital_dispatches/contextualising-rhetoric-around-fascism-targeting-ukraine-and-western-support/",
+        "fix": "Поставити посилання на ISD: «Одні українці [шанують](https://www.isdglobal.org/digital_dispatches/contextualising-rhetoric-around-fascism-targeting-ukraine-and-western-support/) його як борця за незалежність…»."
+      },
+      {
+        "claim": "Знімки поширювала фейкова сторінка у Facebook, і Укрінформ дійшов висновку, що це частина російської пропагандистської кампанії",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело через слово «це»: читач зрозуміє, що Укрінформ приписав Росії самі написи. Висновок стосується сторінки «AIinaUA» та її дописів. Про написи Мирослава Керик від фундації «Український дім» лише припускає: ймовірно, проросійські сили.",
+        "sourceUrl": "https://www.ukrinform.net/rubric-factcheck/3869656-posts-showing-graffiti-in-europe-about-ukraine-elections-spreading-on-facebook.html",
+        "fix": "«==Знімки поширювала фейкова сторінка у Facebook. Укрінформ [дійшов висновку](https://www.ukrinform.net/rubric-factcheck/3869656-posts-showing-graffiti-in-europe-about-ukraine-elections-spreading-on-facebook.html), що її дописи — частина російської пропаганди.==»"
+      },
+      {
+        "claim": "Травень 2024: напис «Нам потрібні вибори», затримано 38-річного мешканця Мюнхена, такі самі написи у Варшаві й Парижі",
+        "status": "confirmed",
+        "evidence": "Мюнхен — 20 травня, Варшава — 22 травня, Париж — відео від 24 травня; скрізь «We need elections». Затримання підтверджено.",
+        "sourceUrl": "https://www.ukrinform.net/rubric-factcheck/3869656-posts-showing-graffiti-in-europe-about-ukraine-elections-spreading-on-facebook.html",
+        "fix": ""
+      },
+      {
+        "claim": "Генконсульство дізналося 29 грудня, звернулося до поліції, просить інформацію про винних",
+        "status": "confirmed",
+        "evidence": "Зміст звірено за Інтерфаксом-Україною; сам допис у Facebook інструментам недоступний. Адресу gc_dem@mfa.gov.ua на сторінках, які відкрилися в цьому проході, не показано: її підтвердив перший прохід за ZAXID.NET.",
+        "sourceUrl": "https://interfax.com.ua/news/general/1259699.html",
+        "fix": ""
+      },
+      {
+        "claim": "Могилу облили червоною фарбою; хто і коли, не відомо",
+        "status": "confirmed",
+        "evidence": "ZAXID.NET: червона фарба, цвинтар Вальдфрідгоф, час події та винні невідомі. Фарбу видно на обкладинці.",
+        "sourceUrl": "https://zaxid.net/u_myunheni_mogilu_stepana_banderi_oblili_chervonoyu_farboyu_n1653262",
+        "fix": ""
+      },
+      {
+        "claim": "На знімках, які виклав ієромонах Юстин Бойко, видно зафарбований хрест",
+        "status": "unverifiable",
+        "evidence": "Допис у Facebook не звірено, він інструментам недоступний. Сан підтверджує ZAXID.NET (2023), зображення відповідає опису.",
+        "sourceUrl": "https://zaxid.net/yak_lvivskiy_svyashhenik_poshiryuye_rosiyski_feyki_n1564830",
+        "fix": "Перед випуском людина має відкрити допис і звірити автора та дату знімка."
+      },
+      {
+        "claim": "1959 рік, агент КДБ; 2014 рік, скинутий хрест; вирок дев'ять місяців, порушення спокою померлих і крадіжка, набрав чинності",
+        "status": "confirmed",
+        "evidence": "dpa від 20.02.2025: «Das Urteil wegen Störung der Totenruhe und Diebstahls vom Mittwoch sei rechtskräftig». Решта деталей також є.",
+        "sourceUrl": "https://www.diebayern.de/justiz/mann-muss-nach-schaendung-von-bandera-grab-ins-gefaengnis-2992562",
+        "fix": ""
+      },
+      {
+        "claim": "2021 рік: червона рідина, справа в підрозділу, що розслідує політичні злочини",
+        "status": "confirmed",
+        "evidence": "Abendzeitung, 09.03.2021: «mit einer roten Flüssigkeit verunreinigt»; справу веде Kommissariat 4 (Staatsschutz).",
+        "sourceUrl": "https://www.abendzeitung-muenchen.de/muenchen/grab-von-separatistenfuehrer-stepan-bandera-geschaendet-staatsschutz-ermittelt-art-711918",
+        "fix": ""
+      },
+      {
+        "claim": "У липні 2022 року пам'ятник розмалювали фарбою",
+        "status": "confirmed",
+        "evidence": "Abendzeitung, 25.07.2022: написи й символи лиловою фарбою.",
+        "sourceUrl": "https://www.abendzeitung-muenchen.de/muenchen/ukrainischer-nationalheld-und-nazi-kollaborateur-bandera-grab-in-muenchen-beschmiert-art-831776",
+        "fix": ""
+      },
+      {
+        "claim": "Штраф або до трьох років ув'язнення",
+        "status": "confirmed",
+        "evidence": "§ 168 StGB, ч. 1 і 2.",
+        "sourceUrl": "https://www.gesetze-im-internet.de/stgb/__168.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Росія десятиліттями демонізує Бандеру",
+        "problem": "Абзац із чотирьох довгих речень перевантажений.",
+        "fix": "Розбити на два абзаци: другий почати з «Під час Євромайдану…»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не підтверджує",
+        "fragment": "Росія десятиліттями демонізує Бандеру, і його ім'я стало одним із головних символів її пропаганди",
+        "fix": "У пункті context доказом є саме наше речення без джерела. Додати https://theins.press/en/politics/250805 і нове формулювання."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "провідника Організації українських націоналістів (ОУН)",
+        "fix": "Постать пояснено, а ОУН — ні. Додати коротко: «…(ОУН), яка домагалася незалежності України». Підстава: ISD пише, що Бандера як один із лідерів ОУН прагнув української державності."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Могилу Степана Бандери в Мюнхені облили червоною фарбою",
+        "fix": "Для англійської версії: «Grave of Ukrainian nationalist leader Stepan Bandera in Munich, Germany, doused with red paint». Український заголовок лишити."
+      },
+      {
+        "rule": "Підпис каже, хто на фото і звідки фото",
+        "fragment": "Фото: World Socialist Web Site / Вікісховище, суспільне надбання",
+        "fix": "На Вікісховищі автор невідомий, WSWS — лише джерело файлу, дата — 1930-ті. Точніше: «Степан Бандера, 1930-ті роки. Автор фото невідомий, джерело: World Socialist Web Site / [Вікісховище](https://commons.wikimedia.org/wiki/File:Stepan_Bandera_1.jpg), суспільне надбання». Підпис дав редактор, тож зміну погодити з ним."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Сказати редакторові, що ZAXID.NET 2023 року писав про поширення Юстином Бойком російської дезінформації (фейковий меморандум МОН).",
+        "why": "Він автор єдиних знімків, на які посилається текст. У новину це не додавати; факт фарби незалежно повідомляє ZAXID.NET."
+      },
+      {
+        "suggestion": "The Insider назвати, якщо згадувати в тексті, просто «російським виданням».",
+        "why": "Правило редакції від 25.12.2026. Додати його і до рядка «За матеріалами»."
+      }
+    ],
+    "headlineOptions": [
+      "Могилу Степана Бандери в Мюнхені облили червоною фарбою",
+      "У Мюнхені знову осквернили могилу Степана Бандери"
+    ],
+    "illustration": []
+  }
+}
