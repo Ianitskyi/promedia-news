@@ -1,0 +1,109 @@
+{
+  "slug": "moskva-obitsiaie-inozemtsiam-hranty",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T16:40:15.047Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Прохід 2: усі три обов'язкові правки внесено, нових фактичних помилок немає. Лишилися три необов'язкові мовні уточнення. Незмінені речення повторно не звіряв, допис у X і запис 105 регламенту ЄС звірено за скриншотами редактора.",
+    "factCheck": [
+      {
+        "claim": "Також гроші обіцяють на цифровий контент і співпрацю з медіа, зазначає дослідник",
+        "status": "confirmed",
+        "evidence": "Атрибуцію додано, збігається з дописом.",
+        "sourceUrl": "https://x.com/Sabi_SLTI/status/2138237216375677385",
+        "fix": ""
+      },
+      {
+        "claim": "IAPEE заснували у квітні в Москві",
+        "status": "confirmed",
+        "evidence": "REM і EPDE: конференція 14–15 квітня 2026 року в Москві; те саме в дописі Солтані.",
+        "sourceUrl": "https://russian-election-monitor.org/kremlins-new-fake-electoral-observation-ecosystem-from-domestic-mimicry-to-global-scaling/",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні асоціація коментувала вибори в Болгарії та Іспанії, 22 грудня взялася за Францію",
+        "status": "confirmed",
+        "evidence": "Дописи від 24 і 29 жовтня та 22 грудня на скриншоті.",
+        "sourceUrl": "https://x.com/Sabi_SLTI/status/2138237216375677385",
+        "fix": ""
+      },
+      {
+        "claim": "Москва може дістати спосіб впливати, якщо європейські отримувачі не розкриють, хто їм платить",
+        "status": "confirmed",
+        "evidence": "Обережність «could give Moscow a way» і умову про європейських отримувачів відновлено.",
+        "sourceUrl": "https://x.com/Sabi_SLTI/status/2138237216375677385",
+        "fix": ""
+      },
+      {
+        "claim": "Пан Арег був одним із тих, хто цьогоріч вербував таких спостерігачів",
+        "status": "confirmed",
+        "evidence": "Не сильніше за звіт: він вербував у співпраці з Курєєвим, частину завербувала GFCN. Опустити друге ім'я допустимо.",
+        "sourceUrl": "https://epde.org/wp-content/uploads/2026/12/State-Duma-Elections-Publication_FINAL.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "GFCN створили «Діалог Регіони», ТАСС і «Майстерня нових медіа» 2025 року",
+        "status": "confirmed",
+        "evidence": "REM називає саме цих трьох засновників.",
+        "sourceUrl": "https://russian-election-monitor.org/kremlins-new-fake-electoral-observation-ecosystem-from-domestic-mimicry-to-global-scaling/",
+        "fix": ""
+      },
+      {
+        "claim": "У вересні Німеччина закрила такий центр у Берліні",
+        "status": "confirmed",
+        "evidence": "Про рішення оголошено 1 вересня; Euronews пише про закриття як про доконане, Meduza від 27 вересня це підтверджує.",
+        "sourceUrl": "https://de.euronews.com/2026/09/12/berlin-kenia-mali-russland-afrika-putin",
+        "fix": ""
+      },
+      {
+        "claim": "Росспівробітництво домовилося про 11 нових центрів, більшість із них в Африці",
+        "status": "confirmed",
+        "evidence": "Euronews: угода про одинадцять закладів, вісім в Африці. «Домовилося» точне: центри ще не відкриті.",
+        "sourceUrl": "https://de.euronews.com/2026/09/12/berlin-kenia-mali-russland-afrika-putin",
+        "fix": ""
+      },
+      {
+        "claim": "Головний державний провідник «м'якої сили» й гібридного впливу Кремля (посилання на регламент 2022/1270)",
+        "status": "confirmed",
+        "evidence": "Посилання веде на правильний документ, текст запису 105 звірено за скриншотом.",
+        "sourceUrl": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R1270",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Москва може дістати спосіб впливати",
+        "problem": "«Дістати спосіб» звучить незграбно. Необов'язково.",
+        "fix": "Москва може отримати змогу впливати"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "«організація «Діалог Регіони»» → «прокремлівська організація «Діалог Регіони»». Необов'язково.",
+        "why": "Читач не знає цієї організації; у REM вона «Kremlin-aligned»."
+      },
+      {
+        "suggestion": "«Її заснували у квітні в Москві» → «Її заснували у квітні 2026 року в Москві». Необов'язково.",
+        "why": "Незабаром новий рік, без року дата стане неоднозначною."
+      }
+    ],
+    "headlineOptions": [
+      "Москва обіцяє іноземцям гранти за «об'єктивний образ сучасної Росії»",
+      "Росія обіцяє іноземцям до 20 тисяч доларів за свій «об'єктивний образ»"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Файл обкладинки той самий, переглянуто в проході 1. Новий підпис відповідає кадру.",
+        "whereInText": "обкладинка",
+        "sourceHint": "сайт iapee.org, позначки Golden Owl"
+      }
+    ]
+  }
+}
