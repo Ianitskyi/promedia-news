@@ -1,6 +1,6 @@
 # Джерела: гроші Вінниці на телеканал «ВІТА» і радіо «Місто над Бугом», 2024–2027
 
-`vinnytsia-komunalni-media-biudzhet-2024-2027-uk.png`. Намальовано 30.12.2026, Claude (Anthropic). Скрипт: `docs/infographic-sources/vinnytsia-komunalni-media-biudzhet-chart.py`. Англійську версію робимо після погодження тексту.
+`vinnytsia-komunalni-media-biudzhet-2024-2027-{uk,en}.png`. Намальовано 30.12.2026, Claude (Anthropic). Скрипт: `docs/infographic-sources/vinnytsia-komunalni-media-biudzhet-chart.py`. Долари в англійській версії — за курсом НБУ 45,1048 на 30.12.2026.
 
 | Пункт | Джерело |
 |---|---|
