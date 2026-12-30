@@ -4802,6 +4802,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "julia-angwin",
+    "tag": "Джулія Ангвін",
+    "aliases": [],
+    "name": {
+      "uk": "Джулія Ангвін",
+      "en": "Julia Angwin"
+    },
+    "role": {
+      "uk": "журналістка-розслідувачка, засновниця Proof News",
+      "en": "investigative journalist, founder of Proof News"
+    },
+    "summary": {
+      "uk": "Американська журналістка-розслідувачка, яка пише про технології. Засновниця редакцій The Markup і Proof News.",
+      "en": "American investigative journalist covering technology. Founder of The Markup and Proof News."
+    }
+  },
+  {
     "slug": "diana-butsko",
     "tag": "Діана Буцко",
     "aliases": [
