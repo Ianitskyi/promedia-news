@@ -53,6 +53,7 @@ const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
   "Олексій Набожняк": "Oleksii Nabozhniak",
+  "Оксана Бровко": "Oksana Brovko",
   "розпізнавання облич": "facial recognition",
   "Держкіно": "Ukrainian State Film Agency",
   "Андрій Халпахчі": "Andrii Khalpakhchi",
@@ -525,6 +526,7 @@ const TAG_LABELS_EN = {
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
   "Олексій Набожняк": "Oleksii Nabozhniak",
+  "Оксана Бровко": "Oksana Brovko",
   "розпізнавання облич": "yüz tanıma",
   "Держкіно": "Derjkino",
   "Андрій Халпахчі": "Andrii Khalpakhchi",

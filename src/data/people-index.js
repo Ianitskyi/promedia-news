@@ -9973,6 +9973,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oksana-brovko",
+    "tag": "Оксана Бровко",
+    "aliases": [
+      "Oksana Brovko"
+    ],
+    "name": {
+      "uk": "Оксана Бровко",
+      "en": "Oksana Brovko"
+    },
+    "role": {
+      "uk": "виконавча директорка Асоціації «Незалежні регіональні видавці України»",
+      "en": "CEO of the Association of Independent Regional Press Publishers of Ukraine"
+    },
+    "summary": {
+      "uk": "Медіаменеджерка, очолює Асоціацію «Незалежні регіональні видавці України» і допомагає регіональним редакціям.",
+      "en": "Media manager who heads the Association of Independent Regional Press Publishers of Ukraine and supports regional newsrooms."
+    }
+  },
+  {
     "slug": "oksana-davydenko",
     "tag": "Оксана Давиденко",
     "aliases": [],

@@ -1519,13 +1519,16 @@ export const BRANDS = [
   {
     "slug": "mykvisti",
     "tag": "МикВісті",
-    "aliases": [],
+    "aliases": [
+      "NikVesti",
+      "MykVisti"
+    ],
     "group": "ua",
     "kind": "online",
     "country": "Україна",
     "name": {
       "uk": "МикВісті",
-      "en": "MykVisti"
+      "en": "NikVesti"
     },
     "type": {
       "uk": "миколаївське онлайн-медіа",
@@ -6833,6 +6836,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Миколаївське онлайн-медіа.",
       "en": "Mykolaiv online outlet."
+    }
+  },
+  {
+    "slug": "nordjyske",
+    "tag": "Nordjyske",
+    "aliases": [
+      "Nordjyske Stiftstidende"
+    ],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Данія",
+    "name": {
+      "uk": "Nordjyske",
+      "en": "Nordjyske"
+    },
+    "type": {
+      "uk": "данська регіональна газета",
+      "en": "Danish regional newspaper"
+    },
+    "summary": {
+      "uk": "Данське регіональне видання з Ольборга, історія якого почалася 1767 року.",
+      "en": "Danish regional outlet based in Aalborg, with a history going back to 1767."
     }
   },
   {

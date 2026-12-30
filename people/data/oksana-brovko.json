@@ -1,0 +1,58 @@
+{
+  "slug": "oksana-brovko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Оксана Бровко",
+    "en": "Oksana Brovko"
+  },
+  "sort": {
+    "uk": "Бровко Оксана",
+    "en": "Brovko Oksana"
+  },
+  "aliases": [
+    "Oksana Brovko"
+  ],
+  "role": {
+    "uk": "виконавча директорка Асоціації «Незалежні регіональні видавці України»",
+    "en": "CEO of the Association of Independent Regional Press Publishers of Ukraine"
+  },
+  "summary": {
+    "uk": "Медіаменеджерка, очолює Асоціацію «Незалежні регіональні видавці України» і допомагає регіональним редакціям.",
+    "en": "Media manager who heads the Association of Independent Regional Press Publishers of Ukraine and supports regional newsrooms."
+  },
+  "bio": {
+    "uk": "Оксана Бровко — українська медіаменеджерка, виконавча директорка Асоціації «Незалежні регіональні видавці України» (АНРВУ). Навчалася на економічному факультеті Запорізького національного університету.\n\nУ травні 2025 року разом з Олексієм Погорєловим, президентом Української асоціації медіа бізнесу, прийняла від імені незалежної преси України нагороду «Золоте перо свободи» Всесвітньої асоціації видавців новин (WAN-IFRA).\n\nВосени 2026 року познайомила редакцію миколаївських «МикВістей» з колегами з данського видання Nordjyske."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Асоціація «Незалежні регіональні видавці України»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://rayon.in.ua/author/oksana-brovko",
+    "quote": "Оксана Бровко Виконавча директорка Асоціації «Незалежні регіональні видавці України»"
+  },
+  "photo": {},
+  "sources": [
+    {
+      "title": "Район.in.ua: Оксана Бровко",
+      "url": "https://rayon.in.ua/author/oksana-brovko"
+    },
+    {
+      "title": "WAN-IFRA: Golden Pen of Freedom awarded to the Independent Press of Ukraine",
+      "url": "https://wan-ifra.org/2025/05/golden-pen-of-freedom-awarded-to-the-independent-press-of-ukraine/"
+    },
+    {
+      "title": "«Телеграф»: Оксана Бровко",
+      "url": "https://www.telegraf.in.ua/people/10128992-oksana-brovko.html"
+    },
+    {
+      "title": "«МикВісті»: спецпроєкт «Миколаїв — Ольборг»",
+      "url": "https://nikvesti.com/partner/project/55"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -1,0 +1,57 @@
+{
+  "slug": "nordjyske",
+  "group": "intl",
+  "country": "Данія",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Nordjyske",
+    "en": "Nordjyske"
+  },
+  "sort": {
+    "uk": "Nordjyske",
+    "en": "Nordjyske"
+  },
+  "aliases": [
+    "Nordjyske Stiftstidende"
+  ],
+  "type": {
+    "uk": "данська регіональна газета",
+    "en": "Danish regional newspaper"
+  },
+  "summary": {
+    "uk": "Данське регіональне видання з Ольборга, історія якого почалася 1767 року.",
+    "en": "Danish regional outlet based in Aalborg, with a history going back to 1767."
+  },
+  "bio": {
+    "uk": "Nordjyske — данська регіональна газета й новинний сайт з Ольборга. Видавець, медіадім Det Nordjyske Mediehus, веде історію від газети, перший номер якої вийшов 2 січня 1767 року. Видання належить фонду Aalborg Stiftstidendes Fond.\n\nУ листопаді 2026 року Nordjyske і миколаївське онлайн-медіа «МикВісті» почали спільний проєкт про зв'язки Ольборга й Миколаєва, міст-побратимів. Фонд також оплатив «МикВістям» резервне живлення для редакції."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Ольборг"
+    ],
+    [
+      "Власник",
+      "Aalborg Stiftstidendes Fond"
+    ]
+  ],
+  "website": "https://nordjyske.dk",
+  "wiki": [
+    "en:Nordjyske"
+  ],
+  "sources": [
+    {
+      "title": "Det Nordjyske Mediehus: Om os",
+      "url": "https://detnordjyskemediehus.dk/om-os/"
+    },
+    {
+      "title": "«МикВісті»: спецпроєкт «Миколаїв — Ольборг»",
+      "url": "https://nikvesti.com/partner/project/55"
+    },
+    {
+      "title": "«МикВісті»: Три роки партнерства",
+      "url": "https://nikvesti.com/articles/327866-try-roky-partnerstva-mykolaiv-olborh-rozvyvaiut-spivpratsiu-chas-viiny"
+    }
+  ],
+  "updated": "2026-12-30"
+}
