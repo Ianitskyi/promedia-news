@@ -67,6 +67,22 @@ export async function storyArticles(db, story) {
   ).bind(...story.slugs).all();
   return results || [];
 }
+// Рядок «Стежимо»: активні сюжети й мови, якими вже опубліковано щонайменше три матеріали (31.12.2026).
+// Українською, англійською й кримськотатарською новини виходять одразу; решта чекає на автопереклад.
+const FOLLOW_MIN = 3;
+export async function followedStories(db) {
+  const active = STORIES.filter(s => !s.archived);
+  const always = ["uk", "en", "crh"], waiting = Object.keys(LANG_READY);
+  try {
+    const { results } = await db.prepare(
+      "SELECT slug, nullif(title_de, '') IS NOT NULL AS de, nullif(title_pl, '') IS NOT NULL AS pl, nullif(title_fr, '') IS NOT NULL AS fr, nullif(title_ja, '') IS NOT NULL AS ja FROM articles WHERE slug IN (SELECT value FROM json_each(?)) AND status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now')"
+    ).bind(JSON.stringify(active.flatMap(s => s.slugs))).all();
+    return active.map(s => {
+      const rows = (results || []).filter(r => s.slugs.includes(r.slug));
+      return { ...s, langs: [...always, ...waiting.filter(l => rows.filter(r => r[l]).length >= FOLLOW_MIN)] };
+    });
+  } catch (_) { return active.map(s => ({ ...s, langs: [...always, ...waiting] })); }
+}
 // Для плашки на promedia.report (public/js/promedia-featured-news.js): назва сюжету всіма мовами або null.
 const storyLabel = (slug) => {
   const story = STORIES.find(s => s.slugs.includes(slug));
@@ -496,7 +512,7 @@ ${entries.slice(0, 1000).join("\n")}
     }));
     // Рядок «Стежимо» на promedia.report: активні сюжети в порядку реєстру (новіші — вище).
     if (url.searchParams.get("withHero") === "1") {
-      return corsJson({ items, stories: STORIES.filter(s => !s.archived).map(({ id, name }) => ({ id, name })) });
+      return corsJson({ items, stories: (await followedStories(db)).map(({ id, name, langs }) => ({ id, name, langs })) });
     }
     return corsJson({ items });
   }
@@ -726,7 +742,8 @@ ${entries.slice(0, 1000).join("\n")}
     if (!tag && !topic && !top) {
       pinnedArticle = results.find(a => a.pinned_at) || await db.prepare(query.replace(" WHERE status = 'published'", " WHERE " + pinActiveSql() + " AND status = 'published'").replace(/LIMIT \d+$/, "LIMIT 1")).bind(...binds).first();
     }
-    const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
+    const stories = !tag && !topic && !top ? (await followedStories(db)).filter(s => s.langs.includes(lang)) : [];
+    const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, stories, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
     if (!availability) return html(markup);
     if (!results.length) return unindexedPage(markup, 200);
     // Сторінка тегу з 1–2 матеріалами майже порожня: читачам показуємо, пошуковикам — noindex, follow

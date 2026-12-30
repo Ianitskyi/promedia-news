@@ -116,7 +116,7 @@
   // Рядок «Стежимо» (30.12.2026): активні сюжети під головною новиною; на телефоні прокручується вбік.
   var FOLLOW_LABEL = { uk: "Стежимо", en: "Following", crh: "Taqip etemiz", de: "Wir verfolgen", pl: "Śledzimy", fr: "À suivre", ja: "注目" };
   function storiesRow(stories, lang) {
-    var badges = (Array.isArray(stories) ? stories : []).map(function (story) { return storyBadge({ story: story }, lang); }).filter(Boolean);
+    var badges = (Array.isArray(stories) ? stories : []).filter(function (story) { return !Array.isArray(story.langs) || story.langs.indexOf(lang) !== -1; }).map(function (story) { return storyBadge({ story: story }, lang); }).filter(Boolean);
     if (!badges.length) return null;
     var label = FOLLOW_LABEL[lang] || FOLLOW_LABEL.uk;
     var nav = el("nav", "pm-stories-row");
@@ -179,6 +179,7 @@
       ".pm-stories-row::-webkit-scrollbar{display:none}",
       ".pm-stories-label{flex:none;margin-right:2px;color:#66667d;font-family:'Montserrat',sans-serif;font-size:12px;font-weight:600}",
       ".pm-stories-row .pm-series-badge.pm-story-badge{flex:none;padding:6px 10px 6px 8px;font-size:12px!important;line-height:1.5!important;white-space:nowrap;max-width:none}",
+      "@media (min-width:621px){.pm-stories-row{flex-wrap:wrap;overflow:visible}}",
       ".pm-series-badge-icon{flex:none}",
       ".pm-news-lead .pm-xmas-frame{position:relative;overflow:hidden;border-radius:8px}",
       ".pm-news-lead .pm-xmas-frame img{border-radius:0}",

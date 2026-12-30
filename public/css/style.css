@@ -1732,6 +1732,7 @@ video.feed-lead-photo { background: transparent; }
 .feed-lead-col > .feed-lead-main { flex: none; }
 .stories-row { display: flex; align-items: center; gap: 8px; overflow-x: auto; scrollbar-width: none; }
 .stories-row::-webkit-scrollbar { display: none; }
+@media (min-width: 621px) { .stories-row { flex-wrap: wrap; overflow: visible; } }
 .stories-label { flex: none; margin-right: 2px; font-size: 12px; font-weight: 600; color: var(--muted); }
 .stories-row .series-badge.story-badge { flex: none; margin-left: 0; padding: 6px 10px 6px 8px; font-size: 12px; line-height: 1.5; white-space: nowrap; }
 .story-box { margin: 28px 0; padding: 18px 18px 14px; border: 1px solid var(--border); border-radius: 12px; background: #fff; }

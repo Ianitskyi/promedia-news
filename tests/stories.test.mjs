@@ -3,7 +3,7 @@ import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { STORIES } from "../src/data/stories.js";
-import { handlePublicRoute, storyArticles } from "../src/routes/public.js";
+import { followedStories, handlePublicRoute, storyArticles } from "../src/routes/public.js";
 import { renderArticlePage, renderHomepage } from "../src/lib/render.js";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
@@ -27,7 +27,7 @@ test("registry: known slugs, one storyline per story, names in every language", 
   for (const s of STORIES) {
     assert.match(s.id, /^[a-z0-9-]+$/);
     for (const l of LANGS) assert.ok(s.name[l], `${s.id}: name.${l}`);
-    for (const l of ["uk", "en", "crh"]) assert.ok(s.intro[l], `${s.id}: intro.${l}`);
+    for (const l of LANGS) assert.ok(s.intro[l], `${s.id}: intro.${l}`);
     for (const l of LANGS.slice(1)) assert.doesNotMatch(s.name[l] + (s.intro[l] || ""), /[а-яіїєґ]/i);
     assert.ok(s.slugs.length >= 3, `${s.id}: a storyline starts with three stories`);
     for (const slug of s.slugs) {
@@ -87,7 +87,8 @@ test("promedia.report: /api/articles passes the storyline name for the homepage 
   const { items, stories } = await (await handlePublicRoute(new Request(base + path), { DB: db }, new URL(base + path))).json();
   assert.deepEqual(items[0].story, { id: story.id, name: story.name });
   assert.equal(items[1].story, null);
-  assert.deepEqual(stories, STORIES.filter(s => !s.archived).map(({ id, name }) => ({ id, name })));
+  assert.deepEqual(stories.map(s => s.id), STORIES.filter(s => !s.archived).map(s => s.id));
+  assert.ok(stories.every(s => s.name.uk && s.langs.includes("uk")));
 });
 
 test("news feed: the Following row sits under the lead story on the front page only", () => {
@@ -98,4 +99,13 @@ test("news feed: the Following row sits under the lead story on the front page o
   assert.equal((row.match(/story-badge"/g) || []).length, active.length);
   for (const s of active) assert.ok(row.includes(`href="/en/siuzhet/${s.id}/"`));
   assert.doesNotMatch(renderHomepage({ articles: [a], lang: "uk", activeTag: "Новини", baseUrl: base }), /stories-row/);
+});
+
+test("Following row: a language shows a storyline once three of its stories are translated", async () => {
+  const list = (n) => rows.map((r, i) => ({ ...r, title_de: i < n ? `Beitrag ${i}` : null }));
+  const langs = async (n) => (await followedStories(fakeDb(list(n)))).find(s => s.id === story.id).langs;
+  assert.deepEqual(await langs(2), ["uk", "en", "crh"]);
+  assert.deepEqual(await langs(3), ["uk", "en", "crh", "de"]);
+  const a = { slug: "other", title: "Т", title_ja: "見出し", body_md: "Текст", tags: '["Новини"]', published_at: "2026-12-23T05:00:00Z" };
+  assert.doesNotMatch(renderHomepage({ articles: [a], stories: [], lang: "ja", baseUrl: base }), /stories-row|feed-lead-col/);
 });

@@ -9,7 +9,7 @@ import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../d
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261230b2";
+const ASSET_V = "20261231a1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -1605,8 +1605,9 @@ function storyBadge(article, lang) {
 // Рядок «Стежимо» під головною новиною загальної стрічки — такий самий, як на promedia.report
 // (public/js/promedia-featured-news.js): активні сюжети в порядку реєстру (рішення Андрія Яніцького, 30.12.2026).
 const FOLLOWING_LABEL = { uk: "Стежимо", en: "Following", crh: "Taqip etemiz", de: "Wir verfolgen", pl: "Śledzimy", fr: "À suivre", ja: "注目" };
-function followingRow(lang) {
-  const active = STORY_LIST.filter(story => !story.archived);
+// stories — сюжети, готові цією мовою (followedStories у src/routes/public.js); без них — усі активні.
+function followingRow(lang, stories) {
+  const active = (stories || STORY_LIST).filter(story => !story.archived);
   if (!active.length) return "";
   const label = escapeHtml(pick(FOLLOWING_LABEL, lang));
   return `<nav class="stories-row" aria-label="${label}"><span class="stories-label">${label}</span>${active.map(story => storyBadge({ slug: story.slugs[0] }, lang)).join("")}</nav>`;
@@ -2539,7 +2540,7 @@ function mosaicPromoTemplates(lang) {
   }).join("");
 }
 
-export function renderHomepage({ articles, lang, activeTag, activeTopic, activeSort, baseUrl, leadArticle, pinnedArticle }) {
+export function renderHomepage({ articles, lang, activeTag, activeTopic, activeSort, baseUrl, leadArticle, pinnedArticle, stories }) {
   const copy = pick(PRACTICE_COPY, lang);
   const prefix = langPrefix(lang);
   const topic = PRACTICE_TOPICS.find(item => item.id === activeTopic);
@@ -2597,7 +2598,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
     const rest = remaining.slice(pinned ? 4 : 5);
     const mobileListed = new Set(side.slice(5).map(a => a.slug));
     const tagHeading = filtered && !activeSort && !NAV_CATEGORIES.includes(activeTag) ? heading(tagLabel(activeTag, lang), null) : "";
-    list = tagHeading + (dossier ? peopleBox([activeTag], lang) + mediaBrandsBox([activeTag], lang) : "") + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
+    list = tagHeading + (dossier ? peopleBox([activeTag], lang) + mediaBrandsBox([activeTag], lang) : "") + newsLead(hero, side, lang, baseUrl, activeSort === "top", pinned?.slug, !filtered, stories) + (filtered ? "" : newsletterSlot(lang, "strip")) + mosaic(rest, !filtered, mobileListed);
   }
   const bodyHtml = `<main class="wrap practice-home magazine-home">
     ${topic ? "" : categoryNav(lang, activeTag, activeSort)}
@@ -2642,7 +2643,7 @@ function leadMeta(article, lang, timeMode = "feed", extraClass = "") {
 }
 
 // Блок угорі стрічки — такий самий, як на promedia.report.
-function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true) {
+function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true, stories = null) {
   const isPinned = (a) => Boolean(pinnedSlug) && a.slug === pinnedSlug;
   const href = (a) => `${baseUrl}${langPrefix(lang)}/article/${escapeHtml(a.slug)}`;
   const title = articleTitle(hero, lang);
@@ -2657,7 +2658,7 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
       ${heroVideo ? animatedBadge(heroMeta, lang) : ""}
     </a>` : "";
   const excerpt = articleExcerpt(hero, lang);
-  const following = frontPage ? followingRow(lang) : "";
+  const following = frontPage ? followingRow(lang, stories) : "";
   // Мобільний: новини, що вийшли після головної, стоять над нею (найсвіжіша зверху).
   // Закріплена на телефоні теж угорі — над головною.
   const isNewer = (a) => !isTop && (isPinned(a) || (a.published_at || "") > (hero.published_at || ""));
