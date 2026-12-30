@@ -12334,6 +12334,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "svitlana-lashchenko",
+    "tag": "Світлана Лащенко",
+    "aliases": [],
+    "name": {
+      "uk": "Світлана Лащенко",
+      "en": "Svitlana Lashchenko"
+    },
+    "role": {
+      "uk": "редакторка районної газети «Рідний край» (Верхній Рогачик, Херсонщина)",
+      "en": "Editor of the district newspaper Ridnyi Krai (Verkhnii Rohachyk, Kherson region)"
+    },
+    "summary": {
+      "uk": "Редакторка газети з Херсонщини, яку затримала російська ФСБ.",
+      "en": "Newspaper editor from Ukraine's Kherson region detained by Russia's FSB."
+    }
+  },
+  {
     "slug": "svitlana-maksymets",
     "tag": "Світлана Максимець",
     "aliases": [],
