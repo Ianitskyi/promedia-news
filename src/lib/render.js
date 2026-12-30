@@ -1687,6 +1687,11 @@ const BLOG_OTHERS_LABEL = { uk: "Інші блоги", en: "Other blogs", crh: "
 const BLOG_DOSSIER_LABEL = { uk: "Досьє в «Людях»", en: "Profile in People", crh: "«İnsanlar» bölüginde dosye" };
 function articleBlog(article) { return typeof blogFor === "function" ? blogFor(article.slug) : null; }
 function blogHref(author, lang) { return `${langPrefix(lang)}/blohy/${author.id}/`; }
+// Профіль автора — його повне досьє в розділі «Люди» (рішення Андрія Яніцького, 31.12.2026); без досьє — сторінка блогу.
+function blogProfileHref(author, lang) {
+  const dossier = author.dossier && PEOPLE_LIST.find(p => p.slug === author.dossier);
+  return dossier ? personDossierUrl(dossier, lang) : blogHref(author, lang);
+}
 function blogAvatar(author, lang) {
   const initials = String(pick(author.name, lang)).split(/\s+/).map(w => w[0]).slice(0, 2).join("");
   return `<span class="blog-avatar" aria-hidden="true"><span>${escapeHtml(initials)}</span><img src="${escapeHtml(author.photo)}" alt="" loading="lazy" onerror="this.remove()"></span>`;
@@ -2915,7 +2920,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
 <main class="wrap article-page article-page--with-aside">
   <div class="article-main">
   ${blog ? '<header class="blog-head">' : ""}<p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
-  ${blog ? `<a class="blog-byline" href="${blogHref(blog.author, lang)}">${blogAvatar(blog.author, lang)}<span><span class="blog-name" style="display:block">${escapeHtml(pick(blog.author.name, lang))}</span><span class="blog-role" style="display:block">${escapeHtml(pick(blog.author.role, lang))}</span></span></a>` : ""}
+  ${blog ? `<a class="blog-byline" href="${escapeHtml(blogProfileHref(blog.author, lang))}">${blogAvatar(blog.author, lang)}<span><span class="blog-name" style="display:block">${escapeHtml(pick(blog.author.name, lang))}</span><span class="blog-role" style="display:block">${escapeHtml(pick(blog.author.role, lang))}</span></span></a>` : ""}
   <h1>${escapeHtml(title)}</h1>
   ${articleMeta(article, lang, Date.now(), "article").replace('<p class="article-date">', `<p class="article-date">${rubricTags.length ? rubricTags.map(t => `<a class="article-rubric${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join(" · ") + " · " : ""}`)}${blog ? "</header>" : ""}
   ${articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl: coverVariant(article, lang, "story") || coverUrl, coverFocus: coverFocusPoint(article, lang) })}

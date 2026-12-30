@@ -924,8 +924,8 @@ export const PEOPLE = [
       "en": "Andrii Ianitskyi"
     },
     "role": {
-      "uk": "журналіст, медіадослідник, голова ГО «ПроМедіа»",
-      "en": "Journalist, media researcher, head of NGO ProMedia"
+      "uk": "журналіст, медіадослідник, голова ГО «ПроМедіа», автор блогу на ProMedia",
+      "en": "Journalist, media researcher, head of NGO ProMedia, ProMedia blogger"
     },
     "summary": {
       "uk": "Економічний журналіст і медіаменеджер, керував Центром журналістики KSE; нині очолює ГО «ПроМедіа».",
@@ -9423,6 +9423,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "monika-garbaciauskaite-budriene",
+    "tag": "Моніка Гарбачаускайте-Будрене",
+    "aliases": [],
+    "name": {
+      "uk": "Моніка Гарбачаускайте-Будрене",
+      "en": "Monika Garbačiauskaitė-Budrienė"
+    },
+    "role": {
+      "uk": "литовська медіаменеджерка, гендиректорка суспільного мовника LRT до 30 грудня 2026 року",
+      "en": "a Lithuanian media executive, director general of the public broadcaster LRT until 30 December 2026"
+    },
+    "summary": {
+      "uk": "Литовська медіаменеджерка, гендиректорка суспільного мовника LRT до 30 грудня 2026 року.",
+      "en": "A Lithuanian media executive, director general of the public broadcaster LRT until 30 December 2026."
+    }
+  },
+  {
     "slug": "mstyslav-chernov",
     "tag": "Мстислав Чернов",
     "aliases": [],
@@ -12302,6 +12319,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Журналіст і медіадизайнер з Умані, понад 20 років працював у черкаських та уманських виданнях; військовий 153-ї бригади, загинув 30 серпня 2026 року на Запоріжжі.",
       "en": "Journalist and media designer from Uman with over 20 years in Cherkasy and Uman media; served in the 153rd Brigade and was killed on 30 August 2026 in Zaporizhzhia region."
+    }
+  },
+  {
+    "slug": "ruta-putnikiene",
+    "tag": "Рута Путнікене",
+    "aliases": [],
+    "name": {
+      "uk": "Рута Путнікене",
+      "en": "Rūta Putnikienė"
+    },
+    "role": {
+      "uk": "литовська комунікаційниця, тимчасова керівниця суспільного мовника LRT",
+      "en": "a Lithuanian communications manager, interim head of the public broadcaster LRT"
+    },
+    "summary": {
+      "uk": "Литовська комунікаційниця, тимчасова керівниця суспільного мовника LRT.",
+      "en": "A Lithuanian communications manager, interim head of the public broadcaster LRT."
     }
   },
   {
