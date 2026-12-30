@@ -15,6 +15,8 @@ test("підпис і щомісячні параметри", () => {
   assert.equal(p.merchantSignature, crypto.createHmac("md5", "s").update(str).digest("hex"));
   assert.equal(p.regularMode, "monthly");
   assert.equal(p.dateNext, "29.01.2027");
+  assert.equal(p.dateEnd, "29.12.2031");
+  for (const k of ["regularBehavior", "regularMode", "regularAmount", "dateNext", "dateEnd", "regularOn"]) assert.ok(p[k], k);
   assert.equal(p.language, "UA");
   const once = buildDonateParams({ merchant: "m", secret: "s", amount: 1000, monthly: false, lang: "crh" });
   assert.equal(once.regularMode, undefined);
