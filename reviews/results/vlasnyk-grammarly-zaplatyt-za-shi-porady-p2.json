@@ -1,0 +1,79 @@
+{
+  "slug": "vlasnyk-grammarly-zaplatyt-za-shi-porady",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T16:41:12.828Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Текст готовий: усі зауваження першого проходу враховано, нових помилок немає. Вердикт major_fixes лише через обкладинку: правила вимагають його, доки немає підтвердженого погодження саме цього зображення редактором. Після погодження вердикт — ready. Змінені речення звірено з витягами джерел із першого проходу, повторно джерела не відкривалися.",
+    "factCheck": [
+      {
+        "claim": "У грудні до позову долучилися Тайсон і Дрейер",
+        "status": "confirmed",
+        "evidence": "С. 4: їх додано до зміненої позовної заяви, поданої 22 грудня 2026 року.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Функцію компанія вимкнула ще в березні",
+        "status": "confirmed",
+        "evidence": "С. 2: «permanently disabled Expert Review in March 2026».",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Мехротра тоді назвав претензії безпідставними, пише пані Джулія",
+        "status": "confirmed",
+        "evidence": "Блог наводить його заяву: «believes the legal claims are without merit».",
+        "sourceUrl": "https://buttondown.com/JuliaAngwin/archive/why-im-suing-grammarly/",
+        "fix": ""
+      },
+      {
+        "claim": "За даними DOU, він підтвердив угоду й подякував експертам",
+        "status": "confirmed",
+        "evidence": "Є в DOU у переказі; атрибуція правильна. Заяву в The Verge не звірено, сайт заблоковано.",
+        "sourceUrl": "https://dou.ua/lenta/news/superhuman-expert-review-settlement/",
+        "fix": ""
+      },
+      {
+        "claim": "Із суми угоди спершу оплатять адвокатів і витрати на справу",
+        "status": "confirmed",
+        "evidence": "С. 7, 9–11: з фонду віднімають гонорар адвокатів, адміністрування, витрати й винагороди позивачам.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Щонайменше три роки: письмова згода й пропозиція оплати",
+        "status": "confirmed",
+        "evidence": "С. 5–6: письмова згода й пропозиція оплати, від якої людина може відмовитися.",
+        "sourceUrl": "https://storage.courtlistener.com/recap/gov.uscourts.nysd.659486/gov.uscourts.nysd.659486.40.0.pdf",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій (16.12.2026)",
+        "fragment": "/img/news/2026-12-30-grammarly-superhuman-lohotypy.jpg",
+        "fix": "До випуску отримати погодження редактора саме на цей файл і зафіксувати його дослівно. Текст правити не треба."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Власник Grammarly погодився заплатити авторам за ШІ-поради від їхнього імені",
+      "Власник Grammarly заплатить до 3,5 мільйона доларів за ШІ-поради від імені авторів, якщо погодить суд"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто візуально (1600×900): ліворуч знак Grammarly, праворуч знак Superhuman, синьо-фіолетове тло. Збігається з підписом і альт-текстом. Сторінку джерела зображення не відкривано.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.grammarly.com/"
+      }
+    ]
+  }
+}
