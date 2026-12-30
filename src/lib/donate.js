@@ -82,9 +82,9 @@ export function hmacMd5Hex(key, message) {
   return [...md5Bytes(outer)].map((b) => b.toString(16).padStart(2, "0")).join("");
 }
 
-function nextMonth(now) {
+function nextMonth(now, months = 1) {
   const d = new Date(now);
-  d.setUTCMonth(d.getUTCMonth() + 1);
+  d.setUTCMonth(d.getUTCMonth() + months);
   const p = (n) => String(n).padStart(2, "0");
   return `${p(d.getUTCDate())}.${p(d.getUTCMonth() + 1)}.${d.getUTCFullYear()}`;
 }
@@ -119,7 +119,10 @@ export function buildDonateParams({ merchant, secret, amount, monthly, lang, ema
       regularAmount: amt,
       regularOn: "1",
       regularBehavior: "preset",
-      dateNext: nextMonth(now)
+      dateNext: nextMonth(now),
+      // WayForPay створює регулярний платіж, лише якщо передано всі 6 параметрів, зокрема dateEnd
+      // (підтримка WayForPay, 30.12.2026). Скасувати донор може будь-коли раніше.
+      dateEnd: nextMonth(now, 60)
     });
   }
   return params;
