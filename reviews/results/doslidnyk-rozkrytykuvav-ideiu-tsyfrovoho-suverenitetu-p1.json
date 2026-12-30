@@ -1,0 +1,195 @@
+{
+  "slug": "doslidnyk-rozkrytykuvav-ideiu-tsyfrovoho-suverenitetu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T19:40:10.054Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено заголовок, 17 речень і 1 пряму цитату. Прямих помилок не знайдено, цитата точна й правильно приписана виданню. Обов'язкові правки: 1) речення «Нова стаття виросла зі вступу до неї» не підтверджене й подане без джерела; 2) перший абзац приписує статті тезу, яку редакція бачила лише у вступі; 3) «переважно в центри обробки даних» сильніше за джерело; 4) тезу про Nvidia і Microsoft узято з переказу, хоча вступ до статті Морозова 2025 року відкритий у бразильському виданні; 5) не пояснено, що таке цифровий суверенітет і чому це важливо. Повного тексту обох статей Морозова не прочитано: вони платні. Фото не перевірено візуально: обкладинки ще немає.",
+    "factCheck": [
+      {
+        "claim": "Гасло «насправді приховує залежність від чужих технологій. Про це йдеться в статті… Морозова»",
+        "status": "doubtful",
+        "evidence": "На скриншоті ця думка є лише у вступі над підписом автора: «Le slogan masque en réalité une forme sophistiquée de dépendance». Повний текст платний. Слів «від чужих технологій» у вступі немає, там ідеться про «marginalisation technologique» Європи.",
+        "sourceUrl": "https://www.monde-diplomatique.fr/2027/01/MOROZOV/70374",
+        "fix": "Послатися на вступ: «Гасло „цифрового суверенітету“, популярне в Європі, насправді маскує залежність. Так січневий номер французького місячника Le Monde diplomatique представляє статтю письменника й дослідника технологій **Євгена Морозова** „Ілюзорний „цифровий суверенітет““»."
+      },
+      {
+        "claim": "«витончену форму залежності»; обіцянки в програмах різних політичних сил; питання про сервери",
+        "status": "confirmed",
+        "evidence": "Скриншот: «une forme sophistiquée de dépendance», «dans les programmes de tous bords en vue de l'élection présidentielle française», «suffit-il de construire des serveurs sur son territoire ?». Слова приписано виданню, не Морозову.",
+        "sourceUrl": "https://www.monde-diplomatique.fr/2027/01/MOROZOV/70374",
+        "fix": ""
+      },
+      {
+        "claim": "Назва, автор, січневий номер",
+        "status": "confirmed",
+        "evidence": "Скриншот: «Illusoire “souveraineté numérique”», Par Evgeny Morozov, «daté janvier 2027». Повної адреси на скриншоті не видно, посилання не звірено.",
+        "sourceUrl": "https://www.monde-diplomatique.fr/2027/01/MOROZOV/70374",
+        "fix": "Перед випуском редакторові відкрити посилання."
+      },
+      {
+        "claim": "Морозов – один із найвідоміших критиків Кремнієвої долини",
+        "status": "unverifiable",
+        "evidence": "У відкритих біографіях такої оцінки не знайдено. LSE пише, що 2018 року Politico назвало його серед 28 найвпливовіших європейців.",
+        "sourceUrl": "https://www.lse.ac.uk/events/ai-socialism",
+        "fix": "«2018 року Politico назвало Морозова одним із 28 найвпливовіших європейців» з посиланням на LSE або нейтрально: «Морозов давно критикує Кремнієву долину»."
+      },
+      {
+        "claim": "Родом із білоруського Солігорська",
+        "status": "confirmed",
+        "evidence": "Ед Пілкінгтон у The Guardian (13.01.2011, передрук «Детектора медіа»): походить із невеликого шахтарського міста Солігорськ у Білорусі.",
+        "sourceUrl": "https://detector.media/withoutsection/article/59135/2011-01-14-evgeny-morozov-how-democracy-slipped-through-the-net/",
+        "fix": "Додати посилання; краще на оригінал The Guardian."
+      },
+      {
+        "claim": "У Гарварді здобув докторський ступінь з історії науки",
+        "status": "confirmed",
+        "evidence": "«I hold a PhD in History of Science from Harvard University».",
+        "sourceUrl": "https://evgenymorozov.net/",
+        "fix": ""
+      },
+      {
+        "claim": "The Net Delusion, 2011 рік: інтернет служить і диктатурам",
+        "status": "confirmed",
+        "evidence": "Стенфорд: PublicAffairs, січень 2011 року. Блог TED, слова Морозова: «The Internet may help authoritarian regimes more than it hurts them».",
+        "sourceUrl": "https://www.ted.com/blog/fellows-friday-with-evgeny-morozov/",
+        "fix": ""
+      },
+      {
+        "claim": "Восени 2025 року: долар, потім нафта, тепер обчислювальні потужності",
+        "status": "confirmed",
+        "evidence": "The Tech Bubble переказує три акти: дипломатія долара, нафти, обчислень. Другий акт – нафта, яку продають за долари, тож долар нікуди не зник. Бразильське видання опублікувало статтю 4.11.2025, але цієї частини у відкритому тексті немає.",
+        "sourceUrl": "https://www.thetechbubble.info/p/the-ai-bubble-in-2026-14",
+        "fix": "Точніше: «колись воно трималося на дипломатії долара, потім на торгівлі нафтою за долари, тепер на обчислювальних потужностях»."
+      },
+      {
+        "claim": "109 млрд євро приватних інвестицій, переважно в центри обробки даних",
+        "status": "doubtful",
+        "evidence": "Сума й «investissements privés, étrangers et français» підтверджені. Про призначення сказано «Ce sont des data centers, ce sont des partenariats avec des grandes entreprises françaises». Слова «переважно» немає: сильніше за джерело.",
+        "sourceUrl": "https://www.elysee.fr/emmanuel-macron/2025/02/11/cloture-de-la-premiere-journee-du-sommet-pour-laction-sur-lia",
+        "fix": "«зокрема в центри обробки даних»."
+      },
+      {
+        "claim": "Чипи постачає Nvidia, а хмарні сервіси – Microsoft, ідеться в переказі",
+        "status": "doubtful",
+        "evidence": "У переказі: Морозов наводить приклад Макрона, а план «flowing primarily to Nvidia for its chips and Microsoft for its cloud infrastructure». Там ідеться про те, куди йдуть гроші, а не хто обслуговує центри; де закінчується думка Морозова, не ясно. Про Nvidia є першоджерело: у відкритому вступі Морозов пише, що всі ці компанії працюють завдяки процесорам Blackwell від Nvidia. Microsoft у відкритій частині немає.",
+        "sourceUrl": "https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/",
+        "fix": "«Але всі ці компанії працюють на чипах американської Nvidia, [писав Морозов](https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/)». Microsoft прибрати."
+      },
+      {
+        "claim": "15 січня вийде книжка Géopolitique de l'intelligence artificielle, 15 євро",
+        "status": "confirmed",
+        "evidence": "Сторінка видавництва: 15 січня 2027 року, 15,00 €, 144 с., співвидання з Le Monde diplomatique.",
+        "sourceUrl": "https://ld-es.fr/catalogue/la-dispute/geopolitique-de-l-intelligence-artificielle",
+        "fix": "Додати рік і те, що книжку видають спільно з Le Monde diplomatique: читач має знати, що видання пов'язане з книжкою."
+      },
+      {
+        "claim": "Нова стаття виросла зі вступу до неї",
+        "status": "unverifiable",
+        "evidence": "Три пошуки не знайшли цього допису Морозова в X. На сторінці видавництва про це нічого немає. У тексті джерело не назване.",
+        "sourceUrl": "",
+        "fix": "Прибрати або дати пряме посилання на відкритий і звірений допис."
+      },
+      {
+        "claim": "Робота українського скульптора зі Львова Дмитра Шавали Cold Pressure",
+        "status": "confirmed",
+        "evidence": "Підпис на скриншоті: Dmytro Shavala, «Cold Pressure», 2025. Профіль Saatchi Art: український скульптор, народився в Шклі, працює у Львові.",
+        "sourceUrl": "https://www.saatchiart.com/shawood",
+        "fix": "Краще «який працює у Львові»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Так статтю переказує автор розсилки The Tech Bubble",
+        "problem": "Читач лише після всього абзацу дізнається, що це переказ.",
+        "fix": "Почати з джерела: «За переказом автора розсилки The Tech Bubble **Едварда Онгвесо-молодшого**, …»."
+      },
+      {
+        "fragment": "Нова стаття виросла зі вступу до неї",
+        "problem": "Незрозуміло, до чого «неї», і образ замість факту.",
+        "fix": "Якщо джерело буде: «Нова стаття – перероблений вступ до цієї книжки»."
+      },
+      {
+        "fragment": "У книжці 2011 року The Net Delusion",
+        "problem": "Назва без пояснення українською.",
+        "fix": "«The Net Delusion („Мережева омана“)»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Гасло «цифрового суверенітету»",
+        "fix": "Одним реченням пояснити, що це: прагнення держави самій контролювати свої дані, сервери й технології. Означення взяти з відкритого джерела. Там само коротко сказати, чому це важливо для України чи медіа; без джерела не додавати."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "ідеться в переказі",
+        "fix": "Послатися на відкритий вступ до статті самого Морозова в Le Monde Diplomatique Brasil (https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/). Переказ лишити тільки для думки про долар, нафту й обчислення."
+      },
+      {
+        "rule": "Жодного факту «з пам'яті»",
+        "fragment": "Нова стаття виросла зі вступу до неї",
+        "fix": "Прибрати або підтвердити дописом."
+      },
+      {
+        "rule": "Ім'я кожної людини звіряємо з джерелом",
+        "fragment": "Едвард Онгвесо",
+        "fix": "У джерелі Edward Ongweso Jr.: «Едвард Онгвесо-молодший»."
+      },
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "Він родом із білоруського Солігорська, у Гарварді здобув докторський ступінь",
+        "fix": "Додати посилання на The Guardian і сайт Морозова; у рядку «За матеріалами» згадати й Єлисейський палац."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "Обкладинка: не вибрано",
+        "fix": "Не випускати із зображенням, доки редактор не погодить конкретний файл. Роботу Дмитра Шавали брати лише з дозволу автора."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Чесно сказати, що стаття платна й відкритий лише вступ.",
+        "why": "Читач зрозуміє, чому новина переказує вступ, а не аргументи Морозова."
+      },
+      {
+        "suggestion": "Написати «15 січня 2027 року».",
+        "why": "Новина виходить наприкінці грудня, рік прибирає сумнів."
+      },
+      {
+        "suggestion": "Заголовок редактора можна лишити.",
+        "why": "Він відповідає назві статті. Уточнення країни в перекладах не потрібне: тема загальноєвропейська. Варіант: «Tech critic Evgeny Morozov calls Europe's digital sovereignty illusory»."
+      }
+    ],
+    "headlineOptions": [
+      "Дослідник розкритикував ідею цифрового суверенітету",
+      "Євген Морозов назвав цифровий суверенітет ілюзорним",
+      "Цифровий суверенітет Європи ілюзорний, вважає дослідник Євген Морозов"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Євгена Морозова",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Пошукати у Wikimedia Commons; перевірити ліцензію й показати редакторові."
+      },
+      {
+        "type": "photo",
+        "what": "Обкладинка книжки Géopolitique de l'intelligence artificielle",
+        "whereInText": "Після абзацу про книжку",
+        "sourceHint": "https://ld-es.fr/catalogue/la-dispute/geopolitique-de-l-intelligence-artificielle"
+      },
+      {
+        "type": "photo",
+        "what": "Cold Pressure Дмитра Шавали",
+        "whereInText": "Після останнього абзацу",
+        "sourceHint": "Лише з дозволу автора: https://www.dmytroshavala.com/"
+      }
+    ]
+  }
+}
