@@ -1,0 +1,80 @@
+{
+  "slug": "z-polonu-povernuvsia-khersonskyi-zhurnalist-dmytro-bahnenko",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T16:10:54.550Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Виправлення після першого проходу внесено правильно: допис Координаційного штабу названо першоджерелом, службу й полон атрибутовано штабу, цитату брата прив'язано до Суспільного. Потрібні дві дрібні правки: 1) НСЖУ пише, що Дмитро Багненко висвітлював забудову зеленої зони, де вже спиляли дерева, а не саму вирубку (у трьох версіях); 2) у CRH назву НСЖУ подати усталеною в редакції формою. EN і CRH відповідають українському тексту: по 8 однакових посилань у кожній версії, усі числа збігаються, кирилиці немає, заголовки самодостатні. Допис штабу й сторінку НСЖУ прочитано як сирий текст; Суспільне і The Page — через WebFetch. Джерела про «Редакцію», Берлінале, ІМІ та «Вгору» цього разу повторно не відкривалися: за результатом першого проходу. Фото не перевірено візуально. CRH має вичитати носій мови.",
+    "factCheck": [
+      {
+        "claim": "Звільнення 30 грудня, 350 українців",
+        "status": "confirmed",
+        "evidence": "Штаб: «визволено ще 350 Захисників», серед них названо Дмитра Багненка. «Третій етап великого обміну» — формулювання Суспільного; штаб пише «черговий етап 78-го комбінованого обміну».",
+        "sourceUrl": "https://t.me/Koord_shtab/24502",
+        "fix": ""
+      },
+      {
+        "claim": "Три місяці таємних зйомок, фільм BBC «Окупація», 3-тя окрема штурмова бригада, полон у березні 2024 року на Покровському напрямку",
+        "status": "confirmed",
+        "evidence": "Усе є в дописі штабу; атрибуція в тексті правильна.",
+        "sourceUrl": "https://t.me/Koord_shtab/24502",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата брата: «Я відчуваю щастя і, чесно кажучи, поки що не вірю»",
+        "status": "confirmed",
+        "evidence": "Слова збігаються, коментар дано Суспільному. Далі в джерелі: «Але щастя і якесь полегшення…»; скорочення змісту не міняє. Звірено через WebFetch.",
+        "sourceUrl": "https://suspilne.media/kherson/1471831-pid-cas-tretogo-etapu-velikogo-obminu-z-polonu-rf-povernuli-zurnalista-ta-bijca-z-hersona-dmitra-bagnenka/",
+        "fix": ""
+      },
+      {
+        "claim": "Кирило Стремоусов напав на Дмитра Багненка в червні 2020 року",
+        "status": "confirmed",
+        "evidence": "НСЖУ: 23 червня; «Нападником виявився відомий «активіст» Кирило Стремоусов».",
+        "sourceUrl": "https://safety.nsju.org/?p=639",
+        "fix": ""
+      },
+      {
+        "claim": "Напад стався, «коли пан Дмитро висвітлював вирубку дерев у Херсоні»",
+        "status": "doubtful",
+        "evidence": "НСЖУ: «видання відслідковувало ситуацію із забудовою зеленої зони Херсону»; напад стався біля зони, «де нещодавно спиляли дерева і облаштовують автостоянку». Тобто дерева вже спиляли, а темою була забудова.",
+        "sourceUrl": "https://safety.nsju.org/?p=639",
+        "fix": "UA: «коли пан Дмитро висвітлював забудову зеленої зони в Херсоні». EN: “while Mr Bahnenko was covering construction on a green area in Kherson”. CRH: «Dmytro bey Hersondaki yeşil zonanıñ qurulışını aydınlatqanda» (формулювання має перевірити носій мови)."
+      },
+      {
+        "claim": "Стремоусов — один із ватажків окупаційної «адміністрації»",
+        "status": "confirmed",
+        "evidence": "The Page: «призначеним росіянами ватажком окупаційної «адміністрації» Херсона».",
+        "sourceUrl": "https://thepage.ua/ua/news/kirilo-stremousov-zaginuv-u-dtp-pid-genicheskom-9-listopada-rozmi",
+        "fix": ""
+      },
+      {
+        "claim": "EN: 2022 BBC documentary Occupied",
+        "status": "confirmed",
+        "evidence": "Оригінальна назва — Occupied, BBC World News, 22 жовтня 2022 року; у описі названо Dmytro Bahnenko і Херсон.",
+        "sourceUrl": "https://www.thetvdb.com/series/bbc-news-documentaries/episodes/9423797",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Повторювані терміни в CRH перекладаємо однаково",
+        "fragment": "Ukrayina jurnalistleriniñ milliy birligi",
+        "fix": "Ukrayina Milliy jurnalistler birligi — форма, яку вживають інші матеріали репозиторію."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "З російського полону повернувся херсонський журналіст Дмитро Багненко",
+      "Ukrainian journalist Dmytro Bahnenko from Kherson freed from Russian captivity",
+      "Hersonlı ukrain jurnalisti Dmytro Bahnenko Rusiye esirliginden qayttı"
+    ],
+    "illustration": []
+  }
+}
