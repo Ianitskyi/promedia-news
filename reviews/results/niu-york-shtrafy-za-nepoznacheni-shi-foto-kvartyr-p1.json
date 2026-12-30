@@ -1,0 +1,137 @@
+{
+  "slug": "niu-york-shtrafy-za-nepoznacheni-shi-foto-kvartyr",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T22:11:14.974Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Хибних цифр, дат чи імен не знайдено. Є одне формулювання, сильніше за джерело, двозначний лід-опис і неповний опис методу BBC. До публікації людина має відкрити сторінку BBC, а редактор — погодити саме це фото, інакше за правилами редакції це вже major_fixes. WebFetch віддає переказ сторінок із фрагментами цитат, тому «підтверджено» означає «підтверджено за цим переказом». Перевірити не вдалося: сторінку BBC, дослівний повний текст релізу, проєкту правила й AB 723, сторінку Unsplash (автор, ліцензія, місце зйомки). Плагіату поза цитатою не помічено, спеціальною програмою не перевірено.",
+    "factCheck": [
+      {
+        "claim": "У мерії кажуть, що Нью-Йорк стане першим містом США з таким правилом.",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: у релізі умовний спосіб «the rule would make New York City the first municipality in the nation to establish this type of consumer protection». Правило ще не ухвалене.",
+        "sourceUrl": "https://www.nyc.gov/mayors-office/news/2026/12/no-more--housefishing---mamdani-administration-cracks-down-on-fa",
+        "fix": "У мерії кажуть: якщо правило ухвалять, Нью-Йорк стане першим містом США з таким захистом для споживачів."
+      },
+      {
+        "claim": "За проєктом правила, в оголошеннях про оренду треба буде показувати й справжні знімки житла.",
+        "status": "doubtful",
+        "evidence": "Читається як вимога до всіх оголошень, а оригінал потрібен лише там, де є змінене зображення (§ 5-16(c)).",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": "За проєктом правила, поруч зі зміненим фото житла треба буде показати оригінал або дати на нього посилання. Штраф — до $3500."
+      },
+      {
+        "claim": "Вона проаналізувала 4902 оголошення про оренду на Мангеттені… і в 29% знайшла принаймні одне зображення з SynthID.",
+        "status": "unverifiable",
+        "evidence": "Сторінка BBC заблокована. За переказом Herald, цифри такі самі, але перевіряли лише перші три фото кожного оголошення, розміщеного за один день на початку листопада; частка, ймовірно, занижена. У тексті посилатися на BBC, не на Herald.",
+        "sourceUrl": "https://biz.heraldcorp.com/article/10964365",
+        "fix": "Додати «перші три фото в кожному». Редактор відкриває BBC і звіряє 4902, 29%, перші три фото, SynthID, Google/OpenAI; якщо не вийде, абзац прибрати разом із «BBC Verify» у рядку «За матеріалами…»."
+      },
+      {
+        "claim": "Правило стосується, зокрема, домальованих меблів і вікон, зміненого освітлення, кольору стін чи краєвиду.",
+        "status": "doubtful",
+        "evidence": "У проєкті йдеться про природне освітлення, а корекція експозиції — серед винятків. Правило охоплює додавання, вилучення і зміну елементів (§ 5-16(a)). Правка бажана.",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": "Правило стосується, зокрема, доданих чи прибраних меблів і вікон, зміненого природного освітлення, кольору стін чи краєвиду за вікном."
+      },
+      {
+        "claim": "з 1 січня 2026 року рієлтори мають позначати цифрово змінені фото",
+        "status": "confirmed",
+        "evidence": "Дата правильна («Starting Jan. 1, 2026»), але, за переказом, на LegiScan її немає; вона є в Inman. Правка бажана.",
+        "sourceUrl": "https://www.inman.com/2026/01/23/what-you-should-know-about-californias-new-listing-photo-law/",
+        "fix": "Поставити на дату посилання на Inman і додати Inman у рядок «За матеріалами…»."
+      },
+      {
+        "claim": "Цитата Зохрана Мамдані",
+        "status": "confirmed",
+        "evidence": "Зміст передано точно: «Landlords and brokers shouldn't get to use AI to make an apartment look like something it isn't.» Необов'язково, ближче до оригіналу: «Орендодавцям і брокерам не можна дозволяти за допомогою ШІ робити так, щоб квартира здавалася не такою, як насправді».",
+        "sourceUrl": "https://www.nyc.gov/mayors-office/news/2026/12/no-more--housefishing---mamdani-administration-cracks-down-on-fa",
+        "fix": ""
+      },
+      {
+        "claim": "У мерії цю практику називають «хаусфішингом».",
+        "status": "confirmed",
+        "evidence": "Слово є в заголовку релізу, у цитаті мера і в цитаті члена міськради Чі Оссе.",
+        "sourceUrl": "https://www.nyc.gov/mayors-office/news/2026/12/no-more--housefishing---mamdani-administration-cracks-down-on-fa",
+        "fix": ""
+      },
+      {
+        "claim": "Обрізати, вирівняти фото або зробити його різкішим можна без позначки",
+        "status": "confirmed",
+        "evidence": "Винятки подано правильно, з умовою. У проєкті є також баланс білого, кут і експозиція; скорочення прийнятне.",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Правило лише про оренду",
+        "status": "confirmed",
+        "evidence": "«Listing» визначено як оголошення про здачу в оренду; продаж не охоплено.",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Штрафи $525, $1050, $3500",
+        "status": "confirmed",
+        "evidence": "Збігається з таблицею штрафів.",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "9 грудня; зауваження до 8 січня, того ж дня онлайн-слухання",
+        "status": "confirmed",
+        "evidence": "Реліз від 9 грудня 2026 року; зауваження до 8 січня 2027 року; слухання того ж дня об 11:00 телефоном і відеозв'язком.",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Позначка на зображенні або поруч; оригінал, посилання чи QR-код",
+        "status": "confirmed",
+        "evidence": "Збігається з § 5-16(b)–(c).",
+        "sourceUrl": "https://rules.cityofnewyork.us/wp-content/uploads/2026/12/DCWP-NOH-Disclosures-of-Digitally-Altered-Listings-for-Rental-Property.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Закон Каліфорнії про оголошення про продаж і доступ до оригіналів",
+        "status": "confirmed",
+        "evidence": "AB 723 поширюється на брокерів, агентів з продажу і тих, хто діє від їхнього імені; «рієлтори» — прийнятне узагальнення. Проєкт правила згадує ще Вісконсин, текст цього не заперечує.",
+        "sourceUrl": "https://legiscan.com/CA/text/AB723/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[BBC Verify](https://www.bbc.com/news/articles/cw62p0vv2g62o)",
+        "fix": "Сторінку не відкрили ні автор, ні рецензент. Редактор має відкрити її й звірити цифри, інакше абзац прибрати."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "перевірила команда BBC Verify",
+        "fix": "Бажано: «перевірила BBC Verify — команда британської BBC, яка перевіряє факти» (опис команди рецензент окремо не звіряв)."
+      },
+      {
+        "rule": "Кожне зображення погоджує редактор",
+        "fragment": "2026-12-30-niu-york-budynky-chainataun.jpg",
+        "fix": "Підтвердження, що редактор погодив саме це зображення, рецензент не бачив. Отримати погодження до випуску, інакше це major_fixes."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати одне речення з позицією StreetEasy, якщо BBC її підтвердить: очікує від оголошень точного зображення житла.",
+        "why": "Немає позиції другої сторони. На розсуд редактора."
+      },
+      {
+        "suggestion": "«до 8 січня» → «до 8 січня 2027 року»",
+        "why": "Новину читатимуть і після Нового року. На розсуд редактора."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
