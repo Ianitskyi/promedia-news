@@ -20,8 +20,8 @@
     "en": "Sabi Soltani is co-founder and CTO of the Spanish company Golden Owl and researches information operations using open-source data."
   },
   "bio": {
-    "uk": "Сабі Солтані — співзасновник і технічний директор компанії Golden Owl з іспанського Аліканте. Компанію заснували 2023 року він і Ана Бейк; вона збирає й аналізує дані з відкритих джерел.\n\nУ грудні 2026 року пан Сабі повідомив, що його команда знайшла 53 домени російського пропагандистського телеканалу RT шістьма мовами, а новий сайт каналу відкривається в усіх країнах ЄС попри заборону.",
-    "en": "Sabi Soltani is co-founder and CTO of Golden Owl, a company based in Alicante, Spain. He founded it with Ana Beik in 2023; it collects and analyses data from open sources.\n\nIn December 2026 he reported that his team had found 53 domains of the Russian propaganda channel RT in six languages, and that the channel's new website could be opened in every EU country despite the ban."
+    "uk": "Сабі Солтані — співзасновник і технічний директор компанії Golden Owl з іспанського Аліканте. Компанію заснували 2023 року він і Ана Бейк; вона збирає й аналізує дані з відкритих джерел.\n\nУ грудні 2026 року пан Сабі повідомив, що його команда знайшла 53 домени російського пропагандистського телеканалу RT шістьма мовами, а новий сайт каналу відкривається в усіх країнах ЄС попри заборону.\n\nНаприкінці грудня 2026 року він звернув увагу на грантову програму московського центру CIIC для іноземців, серед пріоритетів якої, за його словами, є фактчекінг.",
+    "en": "Sabi Soltani is co-founder and CTO of Golden Owl, a company based in Alicante, Spain. He founded it with Ana Beik in 2023; it collects and analyses data from open sources.\n\nIn December 2026 he reported that his team had found 53 domains of the Russian propaganda channel RT in six languages, and that the channel's new website could be opened in every EU country despite the ban.\n\nIn late December 2026 he drew attention to a grant programme for foreigners run by the Moscow-based centre CIIC, whose priorities, he said, include fact-checking."
   },
   "facts": [
     [
@@ -45,11 +45,15 @@
     {
       "title": "Допис Сабі Солтані в X, 26.12.2026",
       "url": "https://x.com/Sabi_SLTI/status/2136790094224699731"
+    },
+    {
+      "title": "Допис Сабі Солтані в X, 30.12.2026",
+      "url": "https://x.com/Sabi_SLTI/status/2138237216375677385"
     }
   ],
   "nameEvidence": {
     "url": "https://www.scalablepod.it/en/startup/golden-owl/",
     "quote": "founders Ana Beik, who is CEO, and Sabi Soltani"
   },
-  "updated": "2026-12-27"
+  "updated": "2026-12-30"
 }
