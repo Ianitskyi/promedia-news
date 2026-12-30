@@ -1,0 +1,97 @@
+{
+  "slug": "25-tysiach-dolariv-za-seriiu-fotohrafii-sony-world-photography-awards-2027",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T22:16:54.511Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Три обов'язкові зауваження проходу 1 виправлено правильно: умови для серій, показ через рік після перемоги, хто отримує переліт і житло. Змінені речення звірено зі сторінками конкурсів. Лишилося: «з Ізмаїла» точніше передати як «народилася в Ізмаїлі» й додати посилання на Magnum Foundation; переробити незграбне речення про неопубліковану серію. Українське написання імені Дари Петрової не звірено.",
+    "factCheck": [
+      {
+        "claim": "фотографка Дара Петрова з Ізмаїла",
+        "status": "doubtful",
+        "evidence": "Magnum Foundation: «Born in 1997, Izmail, Ukraine… documentary photographer… started photographing after fleeing Ukraine». Підтверджено лише місце народження, вона виїхала з України. Посилання в реченні веде на сторінку конкурсу, де про її походження не сказано.",
+        "sourceUrl": "https://www.magnumfoundation.org/news/2026-inge-morath-award",
+        "fix": "фотографка **Дара Петрова**, яка [народилася](https://www.magnumfoundation.org/news/2026-inge-morath-award) в Ізмаїлі. Magnum Foundation додати до рядка «За матеріалами»."
+      },
+      {
+        "claim": "Дара Петрова (українське написання імені)",
+        "status": "unverifiable",
+        "evidence": "У відкритих джерелах знайдено лише Dara Petrova.",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/winners-galleries/2026/professional/circle-dara-petrova",
+        "fix": "Попередити редактора, що ім'я передано з латинки."
+      },
+      {
+        "claim": "Ірина Шкода, яка народилася в Києві й живе в Парижі",
+        "status": "confirmed",
+        "evidence": "Біографія на сторінці серії: «born in Kiev (Ukraine), based in Paris».",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/winners-galleries/2025/professional/2nd-place-i-am-here-you-irina",
+        "fix": ""
+      },
+      {
+        "claim": "У конкурсі серій дата зйомки не важлива… До 20% кадрів…",
+        "status": "confirmed",
+        "evidence": "П. 2.1 правил серій.",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/series",
+        "fix": ""
+      },
+      {
+        "claim": "персональний показ у Лондоні через рік після перемоги",
+        "status": "confirmed",
+        "evidence": "«London exhibition the following year».",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/series",
+        "fix": ""
+      },
+      {
+        "claim": "Головним переможцям трьох конкурсів, а в серіях ще й переможцям категорій, оплатять переліт до Лондона й житло",
+        "status": "confirmed",
+        "evidence": "Таблиці призів трьох конкурсів.",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/series",
+        "fix": ""
+      },
+      {
+        "claim": "Молодіжний: до трьох фото, зроблених 2026 року, якщо 5 січня вам не більше ніж 19 років",
+        "status": "confirmed",
+        "evidence": "П. 1.2.2 та Open Call: «photographs taken in 2026».",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/youth",
+        "fix": ""
+      },
+      {
+        "claim": "невідкличний дозвіл використовувати подані роботи до трьох років",
+        "status": "confirmed",
+        "evidence": "П. 7.2: щонайдовше три роки після квітня 2027 року.",
+        "sourceUrl": "https://www.worldphoto.org/sony-world-photography-awards/series",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "а неопублікованої раніше ніхто не мав бачити публічно",
+        "problem": "Незграбно, і «раніше» можна прочитати двояко.",
+        "fix": "Неопубліковану серію до подання не можна було показувати публічно."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Посилання має вести на джерело, де є цей факт",
+        "fragment": "Дара Петрова з Ізмаїла",
+        "fix": "Додати посилання на Magnum Foundation."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Поставити абзац «У конкурсі серій…» одразу після списку, а згоду батьків, переліт і візу — після нього.",
+        "why": "Спершу вимоги до робіт, потім згода й поїздка; зараз вимоги розірвано. Не обов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "25 тисяч доларів за найкращу серію фотографій: дедлайн 12 січня",
+      "Sony World Photography Awards приймає фотосерії до 12 січня"
+    ],
+    "illustration": []
+  }
+}
