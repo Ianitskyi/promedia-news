@@ -2888,7 +2888,7 @@ function articleSwipeNav(neighbours, lang) {
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>` : "";
   return `<nav class="article-swipe-nav"${next ? "" : " hidden"} aria-label="${escapeHtml(pick(NEXT_STORY_LABEL, lang))}"${data("next", next, NEXT_STORY_LABEL)}${data("prev", prev, PREV_STORY_LABEL)}>${card}</nav>
-  <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script><script defer src="/js/promedia-article-stream.js?v=${ASSET_V}"></script>`;
+  <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script>`;
 }
 
 export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, storyItems = null, blogLinks = null, comments = false }) {

@@ -53,9 +53,10 @@ test("page keeps the language and escapes titles", () => {
   assert.doesNotMatch(renderArticlePage({ article, lang: "en", baseUrl: "https://news.promedia.report" }), /article-swipe-nav/);
 });
 
-test("the endless feed script ships with the swipe script", () => {
+// 31.12.2026, рішення Андрія Яніцького: безкінечну стрічку під новиною прибрано, бо читач не доходив до футера.
+test("no endless feed under the article, only the next-story card", () => {
   const article = { id: 9, slug: "x", title: "X", body_md: "Текст", published_at: "2026-12-06T10:00:00Z", tags: "[]" };
   const html = renderArticlePage({ article, lang: "uk", baseUrl: "https://news.promedia.report", neighbours: { next: { slug: "n", title: "Н" }, prev: null } });
-  assert.match(html, /promedia-article-stream\.js/);
+  assert.doesNotMatch(html, /promedia-article-stream/);
   assert.match(html, /data-next-label="Наступна новина"/);
 });
