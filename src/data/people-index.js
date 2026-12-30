@@ -1133,6 +1133,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anton-shekhovtsov",
+    "tag": "Антон Шеховцов",
+    "aliases": [],
+    "name": {
+      "uk": "Антон Шеховцов",
+      "en": "Anton Shekhovtsov"
+    },
+    "role": {
+      "uk": "український політолог, дослідник російського впливу й ультраправих, директор Центру демократичної доброчесності у Відні",
+      "en": "Ukrainian political scientist, researcher of Russian influence and the far right, director of the Centre for Democratic Integrity in Vienna"
+    },
+    "summary": {
+      "uk": "Досліджує російський вплив у Європі та зв'язки Москви із західними ультраправими.",
+      "en": "Researches Russian influence in Europe and Moscow's ties with the Western far right."
+    }
+  },
+  {
     "slug": "antoni-lallican",
     "tag": "Антоні Лаллікан",
     "aliases": [],
