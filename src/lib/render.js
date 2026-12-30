@@ -7,7 +7,7 @@ import { TTS } from "../data/tts-index.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261230w1";
+const ASSET_V = "20261230w2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2693,7 +2693,7 @@ function articleSwipeNav(neighbours, lang) {
       <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
     </a>` : "";
   return `<nav class="article-swipe-nav"${next ? "" : " hidden"} aria-label="${escapeHtml(pick(NEXT_STORY_LABEL, lang))}"${data("next", next, NEXT_STORY_LABEL)}${data("prev", prev, PREV_STORY_LABEL)}>${card}</nav>
-  <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script>`;
+  <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script><script defer src="/js/promedia-article-stream.js?v=${ASSET_V}"></script>`;
 }
 
 export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, comments = false }) {

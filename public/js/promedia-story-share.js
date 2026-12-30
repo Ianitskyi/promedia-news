@@ -149,8 +149,8 @@
     catch (e) { return Promise.resolve(false); }
   }
 
-  function init() {
-    document.querySelectorAll("[data-share-instagram]").forEach(function (button) {
+  function init(root) {
+    (root || document).querySelectorAll("[data-share-instagram]").forEach(function (button) {
       var status = button.closest(".article-share").querySelector("[data-share-status]");
       var ready = null;
       // Готуємо картинку заздалегідь: на iPhone меню «Поширити» можна відкрити лише одразу після дотику.
@@ -186,7 +186,9 @@
     });
   }
 
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init); else init();
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { init(); }); else init();
+  // Новина, додана безкінечною стрічкою (promedia-article-stream.js).
+  document.addEventListener("pm:article-added", function (e) { init(e.detail); });
 })();
 
 // Кліки на кнопку «Додати в Google» (бажані джерела) → подія GA4 з місцем кнопки,

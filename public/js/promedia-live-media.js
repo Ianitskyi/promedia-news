@@ -2,8 +2,6 @@
 // Вмикаються лише на екрані; при «зменшити рух» або режимі економії трафіку лишається постер
 // і кнопка ▶. Кнопка ⏸/▶ — для доступності (рух довший за 5 секунд має зупинятися).
 (function () {
-  var videos = document.querySelectorAll("video[data-pm-autoplay]");
-  if (!videos.length) return;
   var lang = (document.documentElement.lang || "uk").slice(0, 3);
   var L = {
     uk: ["Пауза", "Відтворити"], en: ["Pause", "Play"], crh: ["Toqtat", "Oynat"], de: ["Pause", "Abspielen"], pl: ["Pauza", "Odtwórz"]
@@ -21,7 +19,7 @@
     btn.setAttribute("aria-label", playing ? labels[0] : labels[1]);
   }
 
-  Array.prototype.forEach.call(videos, function (v) {
+  function init(root) { Array.prototype.forEach.call(root.querySelectorAll("video[data-pm-autoplay]"), function (v) {
     v.muted = true;
     var btn = v.nextElementSibling && v.nextElementSibling.hasAttribute("data-pm-video-toggle") ? v.nextElementSibling : null;
     var userPaused = !auto;
@@ -40,5 +38,8 @@
         else if (!v.paused) v.pause();
       });
     }, { threshold: [0, 0.5] }).observe(v);
-  });
+  }); }
+  init(document);
+  // Новина, додана безкінечною стрічкою (promedia-article-stream.js).
+  document.addEventListener("pm:article-added", function (e) { init(e.detail); });
 })();

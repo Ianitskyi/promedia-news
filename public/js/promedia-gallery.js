@@ -55,10 +55,12 @@
     update();
   }
 
-  function init() {
-    var galleries = document.querySelectorAll("[data-gallery]");
+  function init(root) {
+    var galleries = (root || document).querySelectorAll("[data-gallery]");
     for (var i = 0; i < galleries.length; i++) setup(galleries[i]);
   }
-  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", function () { init(); });
   else init();
+  // Новина, додана безкінечною стрічкою (promedia-article-stream.js).
+  document.addEventListener("pm:article-added", function (e) { init(e.detail); });
 })();

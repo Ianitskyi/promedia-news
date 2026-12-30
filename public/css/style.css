@@ -1929,3 +1929,9 @@ html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { 
 .article-swipe-hint--prev { left: 0; border-radius: 0 14px 14px 0; }
 @media (max-width: 899px) { .article-page { overflow-x: clip; } }
 @media (min-width: 900px) { .article-swipe-nav { display: none; } }
+/* Безкінечна стрічка: наступна новина під поточною (2026-12-30) */
+.article-main--next { margin-top: 44px; padding-top: 22px; border-top: 4px solid var(--accent); }
+.article-next-mark { margin: 0 0 10px; font-size: 14px; font-weight: 700; color: #9a5b00; }
+.article-next-comments { margin: 20px 0 0; font-weight: 700; }
+.article-next-comments a { color: var(--ink); }
+@media (min-width: 900px) { .article-main--next { display: none; } }

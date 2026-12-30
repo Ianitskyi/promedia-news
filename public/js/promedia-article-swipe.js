@@ -1,11 +1,12 @@
 // Гортання новин свайпом на телефоні (рішення Андрія Яніцького, 30.12.2026):
 // уліво — наступна (старіша) новина, управо — попередня (новіша), у порядку стрічки й тією самою мовою.
-// Сусідів дає сервер у .article-swipe-nav. Без цього скрипта картка «Наступна новина» працює як звичайне посилання.
+// Гортається та новина, якої торкнулися: у безкінечній стрічці їх на сторінці кілька.
+// Сусідів дає сервер у .article-swipe-nav кожної новини. Без цього скрипта картка «Наступна новина» працює як звичайне посилання.
 (function () {
   "use strict";
-  var nav = document.querySelector(".article-swipe-nav");
-  var main = document.querySelector(".article-main");
-  if (!nav || !main || !("ontouchstart" in window) || !window.matchMedia) return;
+  var page = document.querySelector(".article-page");
+  var nav = null, main = null;
+  if (!page || !document.querySelector(".article-swipe-nav") || !("ontouchstart" in window) || !window.matchMedia) return;
 
   var PHONE = window.matchMedia("(max-width: 899px)");
   var CALM = window.matchMedia("(prefers-reduced-motion: reduce)");
@@ -23,7 +24,9 @@
   // Галереї, таблиці та інші блоки, що самі гортаються вбік, не чіпаємо.
   function blocked(target) {
     var el = target && target.nodeType === 1 ? target : target && target.parentElement;
-    if (!el || el.closest(IGNORE)) return true;
+    main = el && el.closest(".article-main");
+    nav = main && main.querySelector(".article-swipe-nav");
+    if (!nav || el.closest(IGNORE)) return true;
     for (; el && el !== main; el = el.parentElement) {
       if (el.scrollWidth > el.clientWidth + 1 && /auto|scroll/.test(getComputedStyle(el).overflowX)) return true;
     }
@@ -57,7 +60,7 @@
   function threshold() { return Math.min(110, window.innerWidth * 0.26); }
   function open(url) { window.location.href = url; }
 
-  main.addEventListener("touchstart", function (e) {
+  page.addEventListener("touchstart", function (e) {
     if (leaving) return;
     if (start) { reset(); return; } // другий палець — це збільшення, а не гортання
     if (e.touches.length !== 1 || !PHONE.matches) return;
@@ -68,7 +71,7 @@
     dx = 0; mode = "";
   }, { passive: true });
 
-  main.addEventListener("touchmove", function (e) {
+  page.addEventListener("touchmove", function (e) {
     if (!start || leaving) return;
     if (e.touches.length !== 1) { reset(); return; }
     var x = e.touches[0].clientX - start.x, y = e.touches[0].clientY - start.y;
@@ -88,7 +91,7 @@
     else if (hint) { hint.remove(); hint = null; }
   }, { passive: false });
 
-  main.addEventListener("touchend", function () {
+  page.addEventListener("touchend", function () {
     if (!start || leaving) return;
     var dir = dx < 0 ? "next" : "prev", item = mode === "swipe" && neighbour(dir);
     if (!item || Math.abs(dx) < threshold()) { reset(); return; }
@@ -100,11 +103,12 @@
     }
     setTimeout(function () { open(item.url); }, CALM.matches ? 0 : 160);
   });
-  main.addEventListener("touchcancel", function () { if (start && !leaving) reset(); });
+  page.addEventListener("touchcancel", function () { if (start && !leaving) reset(); });
 
-  var card = nav.querySelector("a");
-  if (card) card.addEventListener("click", function () { track("next_article_click", { direction: "next" }); });
+  page.addEventListener("click", function (e) {
+    if (e.target.closest && e.target.closest(".article-swipe-nav a")) track("next_article_click", { direction: "next" });
+  });
 
   // Повернення кнопкою «назад»: браузер відновлює сторінку зі зсувом — прибираємо його.
-  window.addEventListener("pageshow", function (e) { if (e.persisted) { leaving = false; reset(); } });
+  window.addEventListener("pageshow", function (e) { if (e.persisted && main) { leaving = false; reset(); } });
 })();
