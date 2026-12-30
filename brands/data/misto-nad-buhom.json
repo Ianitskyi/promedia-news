@@ -1,0 +1,50 @@
+{
+  "slug": "misto-nad-buhom",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "radio",
+  "name": {
+    "uk": "Місто над Бугом",
+    "en": "Misto nad Buhom"
+  },
+  "sort": {
+    "uk": "Місто над Бугом",
+    "en": "Misto nad Buhom"
+  },
+  "match": [
+    "«Місто над Бугом»",
+    "«Міста над Бугом»",
+    "«Містом над Бугом»"
+  ],
+  "type": {
+    "uk": "комунальне радіо Вінниці",
+    "en": "municipal radio station in Vinnytsia, Ukraine"
+  },
+  "summary": {
+    "uk": "Радіо комунального підприємства «Радіокомпанія «Місто над Бугом»» у Вінниці.",
+    "en": "A radio station run by the Vinnytsia municipal company Misto nad Buhom."
+  },
+  "bio": {
+    "uk": "Радіокомпанію фінансують із міського бюджету. У 2025 році вона отримала 13,64 млн грн, на 2026-й запланували 21,7 млн."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Вінниця"
+    ]
+  ],
+  "atlas": [
+    "atlas-476e7aa322831c"
+  ],
+  "sources": [
+    {
+      "title": "Інститут масової інформації, 2026: У Вінниці змінилося керівництво комунального радіо «Місто над Бугом»",
+      "url": "https://imi.org.ua/news/u-vinnytsi-zminylosya-kerivnytstvo-komunalnogo-radio-misto-nad-bugom"
+    },
+    {
+      "title": "VAJR.info, 2026: «Вінницької газети» вже немає: кому тепер міськрада платить мільйони за «піар»",
+      "url": "https://vajr.info/2026/08/27/vinnytskoi-hazety-vzhe-nemaie-komu-teper-miskrada-platyt-milyony-za-piar/"
+    }
+  ],
+  "updated": "2026-12-30"
+}

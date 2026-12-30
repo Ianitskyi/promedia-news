@@ -578,6 +578,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "vita-tv",
+    "tag": "ВІТА",
+    "aliases": [],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "ВІТА",
+      "en": "VITA"
+    },
+    "type": {
+      "uk": "комунальний телеканал Вінниці",
+      "en": "municipal TV channel in Vinnytsia, Ukraine"
+    },
+    "summary": {
+      "uk": "Телеканал міського комунального підприємства «Інформаційно-телевізійне агентство «ВІТА»» у Вінниці.",
+      "en": "A TV channel run by the Vinnytsia municipal company VITA Information and Television Agency."
+    }
+  },
+  {
     "slug": "vikhola",
     "tag": "Віхола",
     "aliases": [
@@ -1643,6 +1663,26 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське онлайн-медіа про армію, озброєння й оборонну промисловість.",
       "en": "Ukrainian outlet about the armed forces, weapons and the defence industry."
+    }
+  },
+  {
+    "slug": "misto-nad-buhom",
+    "tag": "Місто над Бугом",
+    "aliases": [],
+    "group": "ua",
+    "kind": "radio",
+    "country": "Україна",
+    "name": {
+      "uk": "Місто над Бугом",
+      "en": "Misto nad Buhom"
+    },
+    "type": {
+      "uk": "комунальне радіо Вінниці",
+      "en": "municipal radio station in Vinnytsia, Ukraine"
+    },
+    "summary": {
+      "uk": "Радіо комунального підприємства «Радіокомпанія «Місто над Бугом»» у Вінниці.",
+      "en": "A radio station run by the Vinnytsia municipal company Misto nad Buhom."
     }
   },
   {
