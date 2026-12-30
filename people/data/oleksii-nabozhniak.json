@@ -1,0 +1,50 @@
+{
+  "slug": "oleksii-nabozhniak",
+  "group": "ua",
+  "kind": "journalist",
+  "name": {
+    "uk": "Олексій Набожняк",
+    "en": "Oleksii Nabozhniak"
+  },
+  "sort": {
+    "uk": "Набожняк Олексій",
+    "en": "Nabozhniak Oleksii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "OSINT-фахівець, журналіст",
+    "en": "OSINT specialist and journalist"
+  },
+  "summary": {
+    "uk": "OSINT-фахівець Міжнародної організації права розвитку, журналіст і викладач журналістики.",
+    "en": "OSINT specialist at the International Development Law Organization, journalist and journalism lecturer."
+  },
+  "bio": {
+    "uk": "Олексій Набожняк — український журналіст і фахівець із розслідувань за відкритими джерелами (OSINT). Працює в Міжнародній організації права розвитку (IDLO), де документує воєнні злочини, зокрема незаконне вивезення українських дітей.\n\nУ 2022–2023 роках був журналістом і редактором Texty.org.ua, з 2023 року працював журналістом-розслідувачем у «Слідстві.Інфо». Був тренером проєкту StopFake і викладав економічну журналістику в Могилянській школі журналістики, яку сам закінчив 2008 року."
+  },
+  "facts": [
+    [
+      "Організації",
+      "IDLO, «Слідство.Інфо», Texty.org.ua, StopFake"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Могилянська школа журналістики",
+      "url": "https://msj.ukma.edu.ua/en/oleksii-nabozhniak/"
+    },
+    {
+      "title": "SANS Institute",
+      "url": "https://www.sans.org/profiles/oleksii-n"
+    },
+    {
+      "title": "ProMedia: Поліція США повірила ШІ й заарештувала щонайменше 16 невинних",
+      "url": "https://news.promedia.report/article/politsiia-ssha-povirila-shi-i-zaareshtuvala-nevynnykh"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://msj.ukma.edu.ua/oleksiy-nabozhniak/",
+    "quote": "Олексій Набожняк"
+  },
+  "updated": "2026-12-30"
+}
