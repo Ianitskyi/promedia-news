@@ -1,0 +1,131 @@
+{
+  "slug": "avtor-saitu-pro-rozstril-rosiian-vyikhav-iz-kazakhstanu-cherez-pohrozy",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T17:04:50.484Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Вигаданих фактів немає; заголовок, цитата «у безпечній країні» та Вірменія з атрибуцією Угрюмовій коректні. До публікації варто виправити рік переїзду (сам герой каже інакше), джерело відмови, пояснити мем про 1 січня, назвати «Лігу безпечного інтернету» російською та атрибутувати час дзвінка. Решта зауважень дрібні.",
+    "factCheck": [
+      {
+        "claim": "У Казахстані програміст жив із 2023 року. З Росії він виїхав, бо боявся мобілізації.",
+        "status": "doubtful",
+        "evidence": "Meduza, «Эхо» і The Insider дають 2023 рік, але сам Беляцький 30.12 написав у Threads, що понад чотири роки не був у Росії й увесь цей час жив у Казахстані, тобто з 2022 року або раніше.",
+        "sourceUrl": "https://www.threads.com/@danilbelyatskiy/post/DhkcGZcCke0",
+        "fix": "За даними [Meduza](https://meduza.io/news/2026/12/30/sozdatel-sayta-gosrasstrel-uehal-v-bezopasnuyu-stranu-iz-za-ugroz-v-svoy-adres), до Казахстану програміст переїхав 2023 року, бо боявся мобілізації. Сам він [написав у Threads](https://www.threads.com/@danilbelyatskiy/post/DhkcGZcCke0), що не був у Росії понад чотири роки й увесь цей час жив у Казахстані."
+      },
+      {
+        "claim": "Закривати сайт пан Данил відмовився.",
+        "status": "doubtful",
+        "evidence": "Речення стоїть в абзаці з посиланням на «Люди Байкала», де про відмову нічого немає. Meduza пише про відмову видалити розділ «Пам'ять», «Эхо» — про відмову закрити сайт. Лід обіцяє відмову прибрати розділ, а в тексті цього немає.",
+        "sourceUrl": "https://meduza.io/news/2026/12/30/sozdatel-sayta-gosrasstrel-uehal-v-bezopasnuyu-stranu-iz-za-ugroz-v-svoy-adres",
+        "fix": "Прибирати розділ пан Данил [відмовився](https://meduza.io/news/2026/12/30/sozdatel-sayta-gosrasstrel-uehal-v-bezopasnuyu-stranu-iz-za-ugroz-v-svoy-adres)."
+      },
+      {
+        "claim": "За кілька годин після дзвінка очільниця навколоурядової «Ліги безпечного інтернету» Катерина Мізуліна назвала сайт провокацією українських спецслужб.",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: час дзвінка відомий лише зі слів Беляцького, а посилання веде тільки на допис Мізуліної від 26.12 (10:28 UTC).",
+        "sourceUrl": "https://baikal-journal.ru/2026/12/28/sozdatelyu-sajta-gosrasstrel-ugrozhayut-inoagentstvom/",
+        "fix": "Того самого дня — за словами пана Данила, за кілька годин після дзвінка — очільниця …"
+      },
+      {
+        "claim": "Йому погрожували статусом «іноагента».",
+        "status": "doubtful",
+        "evidence": "Про дзвінок відомо лише від самого Беляцького; у тексті атрибуція є, у ліді немає.",
+        "sourceUrl": "https://baikal-journal.ru/2026/12/28/sozdatelyu-sajta-gosrasstrel-ugrozhayut-inoagentstvom/",
+        "fix": "За його словами, йому погрожували статусом «іноагента»."
+      },
+      {
+        "claim": "Що пан Данил «у безпечній країні», 30 грудня повідомила Гера Угрюмова.",
+        "status": "confirmed",
+        "evidence": "Допис від 30.12.2026: «находится в безопасной стране», спільними з inTransit зусиллями.",
+        "sourceUrl": "https://t.me/piece_of_gera/2588",
+        "fix": ""
+      },
+      {
+        "claim": "Згодом пані Гера уточнила виданню «Эхо», що йдеться про Вірменію.",
+        "status": "confirmed",
+        "evidence": "«Эхо» подає це як уточнення Угрюмової в коментарі виданню.",
+        "sourceUrl": "https://echofm.online/news/sozdatel-sajta-gosrasstrel-posle-ugroz-vyehal-v-armeniyu",
+        "fix": ""
+      },
+      {
+        "claim": "Сам пан Данил підтвердив виданню «Вот Так», що поїхав через погрози.",
+        "status": "confirmed",
+        "evidence": "«Он подтвердил, что отъезд связан с ранее поступавшими ему угрозами».",
+        "sourceUrl": "https://t.me/vottaktv/86098",
+        "fix": ""
+      },
+      {
+        "claim": "Розділ «Пам'ять» — про жертв радянських репресій, політв'язнів сучасної Росії та вбитих журналістів.",
+        "status": "confirmed",
+        "evidence": "На сторінці три відповідні розділи; серед убитих також правозахисники й політики. Дати появи там немає, The Insider називає 23 грудня.",
+        "sourceUrl": "https://gosrasstrel-queue.web.app/memory.html",
+        "fix": ""
+      },
+      {
+        "claim": "26 грудня йому зателефонували з невідомого російського номера й вимагали прибрати «Пам'ять».",
+        "status": "confirmed",
+        "evidence": "Збігається з розповіддю Беляцького «Людям Байкала».",
+        "sourceUrl": "https://baikal-journal.ru/2026/12/28/sozdatelyu-sajta-gosrasstrel-ugrozhayut-inoagentstvom/",
+        "fix": ""
+      },
+      {
+        "claim": "Доказів вона не навела.",
+        "status": "confirmed",
+        "evidence": "У дописі Мізуліної доказів немає; про це прямо пише й Meduza.",
+        "sourceUrl": "https://t.me/ekaterina_mizulina/21519",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "==Інакше, попередив незнайомець, сайт визнають екстремістським, а програміста — «іноагентом».==",
+        "likelySource": "https://baikal-journal.ru/2026/12/28/sozdatelyu-sajta-gosrasstrel-ugrozhayut-inoagentstvom/ («Иначе портал признают экстремистским, а меня — иноагентом»); майже таке саме речення у нашій новині https://news.promedia.report/article/u-rosii-mem-pro-rozstril-nazvaly-provokatsiieiu-ukrainskykh-spetssluzhb",
+        "kind": "close_paraphrase",
+        "fix": "==«Інакше портал визнають екстремістським, а мене — іноагентом», — переказав він слова незнайомця.=="
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий: явище пояснюємо читачеві без попередніх знань",
+        "fragment": "там можна жартома стати в чергу на «розстріл 1 січня»",
+        "fix": "Додати: «Приводом став мем: 15 грудня користувач X [написав](https://meduza.io/news/2026/12/30/sozdatel-sayta-gosrasstrel-uehal-v-bezopasnuyu-stranu-iz-za-ugroz-v-svoy-adres), що з 1 січня всіх росіян розстріляють, і жарт зібрав мільйони переглядів.»"
+      },
+      {
+        "rule": "Контекст обов'язковий: організацію пояснюємо, країна має бути зрозумілою",
+        "fragment": "очільниця навколоурядової «Ліги безпечного інтернету»",
+        "fix": "очільниця російської навколоурядової організації «Ліга безпечного інтернету»"
+      },
+      {
+        "rule": "Контекст обов'язковий: термін пояснюємо при першій згадці",
+        "fragment": "статусом «іноагента»",
+        "fix": "Додати коротке пояснення, що таке «іноагент», за окремо відкритим джерелом: у перевірених матеріалах його немає."
+      },
+      {
+        "rule": "Людину при першій згадці називаємо з найвищою посадою",
+        "fragment": "російська активістка **Гера Угрюмова**",
+        "fix": "**Гера Угрюмова**, очільниця правозахисної організації «Искра» (за https://echofm.online/news/sozdatel-sajta-gosrasstrel-posle-ugroz-vyehal-v-armeniyu); далі: «допомогли виїхати її організація та німецька inTransit»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Послатися на допис самого Беляцького в Threads (https://www.threads.com/@danilbelyatskiy/post/DhkcGZcCke0) поруч із «Вот Так».",
+        "why": "Це першоджерело про від'їзд: він сам пише, що мусить залишити Казахстан. Необов'язково."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку переглянуто: чоловік із прапором Казахстану на плечах, місто, оглядове колесо, засніжені гори. Alt і підпис відповідають кадру. З оригіналом на theins.ru піксельно не звірено.",
+        "whereInText": "обкладинка",
+        "sourceHint": "https://theins.ru/news/301225"
+      }
+    ]
+  }
+}
