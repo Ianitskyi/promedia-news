@@ -41,7 +41,7 @@ function edgeCacheSeconds(url) {
   if (p === "/news-sitemap.xml") return 600;
   if (/^\/archive(\/\d+)?\/?$/.test(p)) return 900;
   if (p === "/" && (q.has("tag") || q.has("topic") || q.get("sort") === "top")) return 600;
-  if (p.startsWith("/tag/")) return 600;
+  if (p.startsWith("/tag/") || p.startsWith("/siuzhet/")) return 600;
   if (p === "/api/articles" && (q.has("tag") || q.has("mediaId") || q.has("before"))) return 600;
   if (p.startsWith("/project") || p.startsWith("/api/projects")) return 600;
   return EDGE_CACHE_SECONDS;

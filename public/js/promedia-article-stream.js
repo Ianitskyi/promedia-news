@@ -12,7 +12,7 @@
   // Що змінюється в <head>, коли на екрані інша новина (потрібно для перемикача мов, «Поширити» й аналітики).
   var HEAD = 'link[rel="canonical"], link[rel="alternate"][hreflang], script[type="application/ld+json"], meta[name="description"], meta[property^="article:"], meta[property^="og:"]';
   // Що лишаємо після тексту доданої новини; пожертва, підписка, коментарі та промо є під першою.
-  var AFTER_BODY = ".article-ai-translation, .article-tags-bottom, .article-swipe-nav, .people-box";
+  var AFTER_BODY = ".article-ai-translation, .article-tags-bottom, .story-box, .article-swipe-nav, .people-box";
   var MAX_FAILS = 3;
 
   function headOf(doc) {
