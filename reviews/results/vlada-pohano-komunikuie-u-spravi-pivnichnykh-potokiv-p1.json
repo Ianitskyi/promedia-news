@@ -1,0 +1,169 @@
+{
+  "slug": "vlada-pohano-komunikuie-u-spravi-pivnichnykh-potokiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T16:48:04.761Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Основа тексту підтверджена: думку Миколи Катеринчука, слова Андреаса Умланда, дати, пряму цитату президента й відповідь посольства звірено з чотирма відкритими джерелами. Заголовок відповідає джерелу. Обов'язкові правки: «за дорученням» замінити на «від імені»; додати «наразі» до заяви Офісу генпрокурора; виправити «пообіцяв допомагати слідству»; пояснити, що таке «Північні потоки» (саме брак цього контексту за правилами редакції дає major_fixes). Фото обкладинки переглянуто: відповідає підпису й запису у Wikimedia Commons; його погодження редактором у наданих матеріалах не видно.",
+    "factCheck": [
+      {
+        "claim": "За версією німецького обвинувачення, пан Сергій діяв за дорученням української влади",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. У The Kyiv Independent: «on behalf of Ukrainian government authorities». Радіо Свобода перекладає: «діяв не приватно, а від імені українських державних органів». «За дорученням» означає прямий наказ.",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": "За версією німецького обвинувачення, пан Сергій діяв від імені українських державних органів"
+      },
+      {
+        "claim": "9 липня Офіс генпрокурора заявив, що слідство не встановило фактів причетності держави",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: у заяві є «на даний час, не встановлено жодних фактів», і там додали, що дослідження обставин ще не завершене.",
+        "sourceUrl": "https://www.radiosvoboda.org/a/news-ohp-pivnichnyi-potik/33800076.html",
+        "fix": "9 липня Офіс генпрокурора заявив, що наразі не встановив фактів причетності держави, але розслідування триває"
+      },
+      {
+        "claim": "Він також пообіцяв допомагати слідству",
+        "status": "doubtful",
+        "evidence": "Неточно: президент сказав про готовність і про те, що допомога вже триває: «Ми завжди готові допомагати нашим партнерам. Безумовно, ми вже це робимо».",
+        "sourceUrl": "https://tsn.ua/ukrayina/khto-pidirvav-pivnichnyy-potik-zelenskyy-zrobyv-zaiavu-3154100.html",
+        "fix": "Він також сказав, що Україна готова допомагати партнерам у розслідуванні й уже це робить"
+      },
+      {
+        "claim": "не має всіх деталей і відреагує, коли їх отримає",
+        "status": "doubtful",
+        "evidence": "Трохи сильніше за джерело: «коли отримаємо більше деталей, зможемо відповідно відреагувати».",
+        "sourceUrl": "https://unn.ua/news/ukraina-poky-ne-otrymala-ofitsiinoi-informatsii-shchodo-obvynuvachennia-ukraintsiu-u-spravi-pivnichnykh-potokiv-zelenskyi",
+        "fix": "що Україна не знає всіх деталей і зможе відреагувати, коли отримає більше"
+      },
+      {
+        "claim": "адвокат обвинуваченого / Захисник Сергія Кузнєцова",
+        "status": "doubtful",
+        "evidence": "У джерелі Микола Катеринчук — «one of Kuznietsov's lawyers», тобто один із кількох.",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": "Хоча б раз у тексті: «один з адвокатів Сергія Кузнєцова Микола Катеринчук». Заголовок можна не міняти"
+      },
+      {
+        "claim": "Влада погано комунікує й цим шкодить процесу; президент намагається дистанціюватися",
+        "status": "confirmed",
+        "evidence": "«poor communication by Ukrainian authorities regarding the Nord Stream case is hurting the trial. He suggested that the president is trying to distance himself from it». Джерело подає це переказом, без прямої цитати.",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": ""
+      },
+      {
+        "claim": "Андреас Умланд, експерт Європейського політичного інституту в Києві; його оцінка заяв влади",
+        "status": "confirmed",
+        "evidence": "«policy fellow at the European Policy Institute in Kyiv (EPIK)». Зміст переказано точно, зокрема про підтримку підриву в Україні.",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": ""
+      },
+      {
+        "claim": "Справа шкодить репутації України, цим користуються партії",
+        "status": "confirmed",
+        "evidence": "Це пряма мова Андреаса Умланда. Фразу про репутацію винесено і як врізку під абзацом про адвоката, але належить вона Умландові.",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": ""
+      },
+      {
+        "claim": "«Альтернатива для Німеччини» посилалася на вибухи, вимагаючи припинити військову допомогу",
+        "status": "confirmed",
+        "evidence": "«cited the Nord Stream explosion as a reason to halt military aid to Ukraine».",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": ""
+      },
+      {
+        "claim": "Колишній військовий; перший підсудний; початок 14 жовтня; заперечує причетність",
+        "status": "confirmed",
+        "evidence": "«A former Ukrainian military officer», «the first suspect to stand trial in Germany», перше засідання 14 жовтня. Радіо Свобода: «Кузнєцов звинувачення відкидає». На час вибуху він був чинним військовим.",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": ""
+      },
+      {
+        "claim": "1 липня в Дубліні",
+        "status": "confirmed",
+        "evidence": "Пресконференція з прем'єр-міністром Ірландії 1 липня; того дня повідомили про обвинувачення.",
+        "sourceUrl": "https://unn.ua/news/ukraina-poky-ne-otrymala-ofitsiinoi-informatsii-shchodo-obvynuvachennia-ukraintsiu-u-spravi-pivnichnykh-potokiv-zelenskyi",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата президента від 23 серпня",
+        "status": "confirmed",
+        "evidence": "Слова збігаються дослівно, дата й пресконференція в Києві підтверджені.",
+        "sourceUrl": "https://tsn.ua/ukrayina/khto-pidirvav-pivnichnyy-potik-zelenskyy-zrobyv-zaiavu-3154100.html",
+        "fix": ""
+      },
+      {
+        "claim": "Посольство відмовилося коментувати; засідання до червня 2027 року",
+        "status": "confirmed",
+        "evidence": "«would not comment on the case while proceedings are ongoing»; «hearings scheduled through June 2027» (включно з червнем).",
+        "sourceUrl": "https://kyivindependent.com/the-uncomfortable-questions-behind-germanys-nord-stream-trial/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "вважає, що це шкодить суду в Гамбурзі",
+        "problem": "«Шкодить суду» читається як шкода установі; у джерелі шкода процесу (hurting the trial).",
+        "fix": "вважає, що це шкодить процесу в Гамбурзі"
+      },
+      {
+        "fragment": "23 серпня президент висловився докладніше",
+        "problem": "Оцінка редакції, а не факт; речення нічого не повідомляє.",
+        "fix": "Об'єднати з цитатою: «23 серпня на пресконференції в Києві президент сказав: …»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "у справі про підрив газопроводів у вересні 2022 року",
+        "fix": "Не пояснено, що таке «Північні потоки». Додати за The Kyiv Independent: газопроводи дном Балтійського моря з Росії до Німеччини; «Північний потік-2» так і не запрацював, його критикували в Україні й Польщі за посилення залежності Німеччини від російського газу."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Офіс генпрокурора [заявив]",
+        "fix": "Посилання веде на Радіо Свобода, а не на заяву Офісу генпрокурора. У selfCheck записано, що gp.gov.ua не відкрився. Якщо оригіналу не дістати, назвати джерело в реченні: «повідомляє Радіо Свобода»."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує дослівно",
+        "fragment": "«слідство не встановило фактів причетності держави»",
+        "fix": "У selfCheck це взято в лапки як цитату з Радіо Свобода, але там інші слова: «на даний час, не встановлено жодних фактів, які б свідчили про причетність…». Замінити на дослівні."
+      },
+      {
+        "rule": "Географічний контекст заголовків",
+        "fragment": "Влада погано комунікує у справі «Північних потоків»",
+        "fix": "У перекладах назвати країну, наприклад: «Ukraine's authorities communicate poorly on the Nord Stream case, defendant's lawyer says»."
+      },
+      {
+        "rule": "Погодження ілюстрації",
+        "fragment": "Архівне фото. Володимир Зеленський",
+        "fix": "У наданих мені матеріалах немає підтвердження, що редактор погодив саме це фото. Перевірити до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, чого саме захист просив від влади: у липні Микола Катеринчук публічно пропонував, щоб Україна попросила суд утримувати Сергія Кузнєцова в посольстві в Берліні або консульстві в Гамбурзі; Офіс президента й МЗС тоді не відповіли Радіо Свобода.",
+        "why": "Теза про погану комунікацію в тексті нічим не проілюстрована, а це конкретний приклад із уже використаного джерела."
+      },
+      {
+        "suggestion": "Назвати, у чому обвинувачують: воєнний злочин, спричинення вибухів, руйнування споруд.",
+        "why": "Читач не бачить, за що судять."
+      }
+    ],
+    "headlineOptions": [
+      "Влада погано комунікує у справі «Північних потоків», — адвокат обвинуваченого",
+      "Адвокат Сергія Кузнєцова: погана комунікація Києва шкодить процесу про «Північні потоки»",
+      "Чому Києву складно говорити про справу «Північних потоків»"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Сергій Кузнєцов у суді Гамбурга 14 жовтня 2026 року (Hannibal Hanschke / Pool / Getty Images)",
+        "whereInText": "Біля абзацу про процес",
+        "sourceHint": "Фото є в матеріалі The Kyiv Independent; це Getty Images, потрібна ліцензія. Без неї лишити архівне фото."
+      }
+    ]
+  }
+}
