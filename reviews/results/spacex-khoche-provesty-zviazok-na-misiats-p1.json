@@ -1,0 +1,106 @@
+{
+  "slug": "spacex-khoche-provesty-zviazok-na-misiats",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T10:52:46.139Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Перший прохід (факти, початкова редакція тексту). Числа, дати й знімок правильні. Обов'язкові правки: неточний переклад цитати, допис у X не відкрито, пояснення Starshield без джерела. Джерела читано через WebFetch у переказі з короткими цитатами. x.com і reuters.com не відкрито. Обкладинку переглянуто візуально.",
+    "factCheck": [
+      {
+        "claim": "605 супутників: 288 навколо Місяця, 317 між Місяцем і Землею; до десяти для детальної зйомки",
+        "status": "confirmed",
+        "evidence": "WESH наводить ті самі числа; «up to 10 satellites for high-resolution imaging».",
+        "sourceUrl": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323",
+        "fix": ""
+      },
+      {
+        "claim": "Заявку датовано 28 грудня",
+        "status": "confirmed",
+        "evidence": "WESH: «dated Dec. 28, 2026»; Reuters у передруку: подано в понеділок.",
+        "sourceUrl": "https://www.wesh.com/article/spacex-fcc-approval-lunarlink-satellite-network/74810323",
+        "fix": ""
+      },
+      {
+        "claim": "Дозволу ще немає; дати запусків і вартості в заявці немає",
+        "status": "confirmed",
+        "evidence": "Reuters у передруку Virginia Business; сам reuters.com не відкрито.",
+        "sourceUrl": "https://virginiabusiness.com/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-moon-network/",
+        "fix": ""
+      },
+      {
+        "claim": "Знімок 6 квітня 2026 року, за три хвилини до втрати зв'язку; 40 хвилин без контакту",
+        "status": "confirmed",
+        "evidence": "Підпис NASA.",
+        "sourceUrl": "https://www.nasa.gov/image-detail/amf-art002e009289/",
+        "fix": ""
+      },
+      {
+        "claim": "«Людство готове до постійної присутності на Місяці»",
+        "status": "wrong",
+        "evidence": "Оригінал: «Humanity is ready to establish a permanent presence on the Moon»; дієслово establish втрачено.",
+        "sourceUrl": "https://www.tipranks.com/news/the-fly/spacex-looks-to-bring-starlink-technology-to-moon-with-lunarlink-thefly-news",
+        "fix": "«Людство готове забезпечити постійну присутність на Місяці»"
+      },
+      {
+        "claim": "29 грудня SpaceX повідомила про це в X",
+        "status": "unverifiable",
+        "evidence": "Сам допис і цитату підтверджує TipRanks/TheFly, але 29 грудня там є датою оновлення статті. Допис не відкрито, адресу не звірено.",
+        "sourceUrl": "https://x.com/SpaceX/status/2137941292189372851",
+        "fix": "Редактор відкриває допис і звіряє адресу, дату й цитату; якщо не вийде, цитату прибрати й почати із заявки."
+      },
+      {
+        "claim": "Starshield, версії Starlink для державних і військових потреб",
+        "status": "unverifiable",
+        "evidence": "Укрінформ, на який веде речення, цього не пояснює; Al Jazeera: «military-grade internet service».",
+        "sourceUrl": "https://aljazeera.com/news/2026/11/16/why-starshield-limits-are-hurting-ukraine-against-jet-powered-drones",
+        "fix": "Дати пояснення з джерелом."
+      },
+      {
+        "claim": "Зараз за Місяцем зв'язок зникає",
+        "status": "doubtful",
+        "evidence": "NASA описує один випадок з Orion, а не загальне правило.",
+        "sourceUrl": "https://www.nasa.gov/image-detail/amf-art002e009289/",
+        "fix": "Прибрати речення, лишити випадок Artemis II."
+      },
+      {
+        "claim": "потрібно у два-три рази більше дронів",
+        "status": "doubtful",
+        "evidence": "Укрінформ: «у два, деколи у три рази»; пропущено слова, що це не критично.",
+        "sourceUrl": "https://www.ukrinform.ua/amp/rubric-ato/4192389-golovkom-zsu-prokomentuvav-obmezenna-v-roboti-starlink.html",
+        "fix": "вдвічі, а деколи й утричі більше дронів, хоча критичним він це не вважає"
+      },
+      {
+        "claim": "над окупованими територіями термінали Starshield працюють лише на швидкості до 161 км/год",
+        "status": "doubtful",
+        "evidence": "В Укрінформі: «є обмеження на швидкість 161 км/г наших Starshield'ів»; поєднання з територіями є у Forbes.ua.",
+        "sourceUrl": "https://forbes.ua/news/vtrati-zsu-skorotilisia-na-cvert-13-znishhenix-iskanderiv-i-problemi-zi-starshield-golovne-iz-zaiav-golovkoma-drapatogo-07122026-44338",
+        "fix": "Переформулювати або послатися на Forbes.ua."
+      },
+      {
+        "claim": "NASA планує повернути астронавтів на поверхню Місяця 2028 року",
+        "status": "doubtful",
+        "evidence": "Reuters: «aims to return».",
+        "sourceUrl": "https://virginiabusiness.com/spacex-seeks-fcc-approval-for-605-satellite-lunarlink-moon-network/",
+        "fix": "За даними агентства, NASA прагне повернути…"
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Першоджерело: якщо його не відкрито, цитату не використовуємо",
+        "fragment": "повідомила в X",
+        "fix": "Відкрити допис до випуску або прибрати цитату."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "SpaceX хоче запустити 605 супутників для зв'язку з Місяцем"
+    ],
+    "illustration": []
+  }
+}
