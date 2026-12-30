@@ -10160,11 +10160,11 @@ export const PEOPLE = [
     },
     "role": {
       "uk": "засновник і керівник «МикВістей»",
-      "en": "Founder and head of MykVisti"
+      "en": "Founder and head of NikVesti"
     },
     "summary": {
       "uk": "Миколаївський медіаменеджер, співвласник і виконавчий директор онлайн-медіа «МикВісті», у журналістиці з 2012 року.",
-      "en": "Mykolaiv media manager, co-owner and executive director of the online outlet MykVisti, in journalism since 2012."
+      "en": "Mykolaiv media manager, co-owner and executive director of the online outlet NikVesti, in journalism since 2012."
     }
   },
   {
