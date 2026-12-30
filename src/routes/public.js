@@ -41,6 +41,21 @@ async function popularList(db, lang) {
     return hit ? hit.list : [];
   }
 }
+// Сусідні новини для гортання свайпом на телефоні: next — старіша, prev — новіша.
+// Обидва запити йдуть за індексом (status, published_at), тож читають лічені рядки.
+export async function articleNeighbours(db, article, lang) {
+  const find = (op, order) => db.prepare(
+    "SELECT slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja FROM articles WHERE status = 'published' AND deleted_at IS NULL" + (LANG_READY[lang] || "") +
+    " AND published_at " + op + " ? AND julianday(published_at) <= julianday('now') ORDER BY published_at " + order + " LIMIT 1"
+  ).bind(article.published_at).first();
+  try {
+    const [next, prev] = await Promise.all([find("<", "DESC"), find(">", "ASC")]);
+    return { prev: prev || null, next: next || null };
+  } catch (_) {
+    return { prev: null, next: null };
+  }
+}
+
 const MIN_INDEXED_TAG_STORIES = 3;
 const LANG_PATH = /^\/(en|crh|de|pl|fr|ja)(?=\/|$)/;
 
@@ -538,15 +553,16 @@ ${entries.slice(0, 1000).join("\n")}
       return legacyLangRedirect(target) || Response.redirect(target.toString(), 301);
     }
     const relatedIds = parseJsonArray(article.related_media_ids);
-    const [relatedMediaNames, relatedUniversities, popularArticles] = await Promise.all([
+    const [relatedMediaNames, relatedUniversities, popularArticles, neighbours] = await Promise.all([
       fetchRelatedMediaNames(relatedIds, env, baseUrl),
       fetchRelatedUniversities(relatedIds, env, baseUrl),
       // «Найчитаніше» у правій колонці: найпопулярніші (GA4) за місяць, без поточної.
       // Список однаковий для всіх статей, тож тримаємо його в пам'яті воркера 10 хвилин,
       // а не читаємо з D1 на кожній сторінці (27.11.2026 — ліміт читань).
-      popularList(db, lang).then(list => pickPopular(list, article.id))
+      popularList(db, lang).then(list => pickPopular(list, article.id)),
+      articleNeighbours(db, article, lang)
     ]);
-    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, comments: env.READER_ACCOUNTS_ENABLED === "true" }));
+    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, neighbours,comments: env.READER_ACCOUNTS_ENABLED === "true" }));
   }
 
 
