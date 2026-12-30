@@ -1,0 +1,116 @@
+{
+  "slug": "futbol-tsikavyv-amerykantsiv-bilshe-za-viinu-i-vybory",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T21:15:07.498Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти, місця в рейтингах та імена збігаються з джерелами, зауваження проходу 1 враховано. Дві короткі правки зроблять текст яснішим: речення про ціни на пальне і пояснення, що центри обробки даних пов'язані зі штучним інтелектом. Звірено всі речення тексту, заголовок і лід; прямих цитат немає. Сторінки читано через WebFetch, тобто у переказі з цитатами, а не повним текстом. Обкладинку відкрито: логотип Google на білому тлі, підпис і альт-текст відповідають; погодження редактора від 30.12.2026, 23:10, відоме зі слів замовника перевірки.",
+    "factCheck": [
+      {
+        "claim": "Чемпіонат світу – найбільший пошуковий інтерес серед 66 тем; тижневі дані з 1 січня до 6 грудня",
+        "status": "confirmed",
+        "evidence": "Axios: 66 тем, тижневі дані Google Trends, 1 січня – 6 грудня 2026 року.",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": ""
+      },
+      {
+        "claim": "GTA VI – другий сплеск, смерть Доллі Партон у серпні – третій і вищий за війну з Іраном",
+        "status": "confirmed",
+        "evidence": "Збігається: другий пік після листопадового виходу гри, третій – смерть співачки, вище за війну.",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": ""
+      },
+      {
+        "claim": "Війна з Іраном – перша серед політичних і воєнних тем, пік у тиждень 1 березня після загибелі Алі Хаменеї",
+        "status": "confirmed",
+        "evidence": "Збігається.",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": ""
+      },
+      {
+        "claim": "За тиждень найвищим став інтерес до цін на пальне.",
+        "status": "doubtful",
+        "evidence": "У джерелі: «Searches for gas prices hit their high a week later», тобто власний пік теми. Наше речення можна прочитати так, ніби пальне обійшло всі теми.",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": "Ще за тиждень свого піку сягнув інтерес до цін на пальне."
+      },
+      {
+        "claim": "Проміжні вибори навіть на піку поступилися виступу Bad Bunny",
+        "status": "confirmed",
+        "evidence": "«even at their high point, the midterms trailed Bad Bunny's halftime show in searches»",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": ""
+      },
+      {
+        "claim": "Проти центрів обробки даних виступали дедалі частіше, шукали про них і навесні, і восени",
+        "status": "confirmed",
+        "evidence": "«Interest climbed through the spring and stayed high into the fall as opposition to their construction grew»",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": ""
+      },
+      {
+        "claim": "Виходи на біржу SpaceX у червні та Anthropic у листопаді",
+        "status": "confirmed",
+        "evidence": "SpaceX – тиждень 7 червня. Для Anthropic текст Axios місяця прямо не називає, але посилається на новину від 18 листопада.",
+        "sourceUrl": "https://www.axios.com/2026/12/30/google-trends-2026-iran-world-cup-trump-ai",
+        "fix": ""
+      },
+      {
+        "claim": "Google відбирає запити, інтерес до яких різко зріс порівняно з минулим роком",
+        "status": "confirmed",
+        "evidence": "Умова – зростання щонайменше в 10 разів хоча б за один місяць проти того самого місяця 2025 року.",
+        "sourceUrl": "https://trends.withgoogle.com/year-in-search/data-methodology/",
+        "fix": ""
+      },
+      {
+        "claim": "США: 1 – чемпіонат світу, 2 – Доллі Партон, 4 – «результати виборів», 8 – Іран",
+        "status": "confirmed",
+        "evidence": "Місця збігаються.",
+        "sourceUrl": "https://trends.withgoogle.com/year-in-search/2026/us/",
+        "fix": ""
+      },
+      {
+        "claim": "Україна: 1 – «Графік відключення світла», 2 – чемпіонат світу, 3 – ДТЕК, 4 – мобілізація, 8 – війна",
+        "status": "confirmed",
+        "evidence": "Місця збігаються.",
+        "sourceUrl": "https://trends.withgoogle.com/year-in-search/2026/ua/",
+        "fix": ""
+      },
+      {
+        "claim": "Третій рік поспіль",
+        "status": "confirmed",
+        "evidence": "«Уже третій рік поспіль найбільше зростання інтересу демонструє запит…»",
+        "sourceUrl": "https://mezha.ua/news/google-pidbila-pidsumki-2026-roku-shcho-naybilshe-cikavilo-ukrajinciv-318065/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Окремо Axios виділяє центри обробки даних.",
+        "fix": "Окремо Axios виділяє центри обробки даних, потрібні для роботи штучного інтелекту. (Axios прямо пов'язує інтерес до них із розвитком ШІ; без цього незрозуміло, чому тема важлива.)"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажання: «космічної компанії SpaceX у червні та розробника штучного інтелекту Anthropic у листопаді».",
+        "why": "Коротке пояснення для читача, який не знає цих компаній."
+      },
+      {
+        "suggestion": "У перекладах заголовка писати «World Cup» або «soccer», а не «football».",
+        "why": "Для американців football – інший вид спорту, а в тексті є ще й Супербоул."
+      }
+    ],
+    "headlineOptions": [
+      "Футбол цікавив американців більше за війну й вибори. Аналіз Axios",
+      "Чемпіонат світу цікавив американців більше за війну й вибори. Аналіз Axios"
+    ],
+    "illustration": []
+  }
+}
