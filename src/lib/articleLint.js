@@ -17,6 +17,7 @@ import { isOpportunity, resolveDeadline, titleHasDeadline, expectedTitleSuffix }
 import { hasTagTranslation } from "./render.js";
 import { PEOPLE } from "../data/people-index.js";
 import { BRANDS } from "../data/brands-index.js";
+import { BLOG_TAG, blogFor } from "../data/blogs.js";
 import { AUTO_RULES } from "../data/auto-rules.js";
 
 export const LEAD_MAX_WORDS = 30;
@@ -54,6 +55,7 @@ export const RULES = {
   "person-dossier": "Тег з ім'ям людини без досьє на people.promedia.report — створіть people/data/<slug>.json (з nameEvidence) і додайте новину в people/article-people.json (рішення Андрія Яніцького, 13.12.2026)",
   "brand-tag": "У тексті згадано організацію чи медіа з досьє на brands.promedia.report, але немає тегу з назвою бренду — без тегу блок «Бренди в матеріалі» під новиною не з'являється (рішення Андрія Яніцького, 16.12.2026, новина про AAM/LMC)",
   "usd-equivalent": "Сума в гривнях в іноземній версії без еквівалента в доларах США: «304 billion hryvnias (about $6.8 billion)», курс НБУ на день публікації (рішення Андрія Яніцького, 29.12.2026)",
+  "blog": "Допис у блозі: тег «Блоги» і запис у src/data/blogs.js мають бути разом, а велике фото (cardStyle \"hero\") для блогів не ставимо",
   "hero": "Новина стає головною (cardStyle \"hero\") без явного рішення (\"heroDecision\")"
 };
 // Правила, яких система навчилася сама (src/data/auto-rules.js, 16.12.2026).
@@ -223,6 +225,11 @@ export function lintArticle(a, { file = "", linkedArticles = null, now = null } 
     if (!/(Фото|Зображення)\s*:/u.test(notes) && !/(Фото|Зображення)\s*:/u.test(caption)) add("photo-caption", "error");
     if (!/(згенеровано автоматично|за допомогою штучного інтелекту|підготовлено за допомогою ШІ|підготував ШІ)/iu.test(notes)) add("ai-note", "error");
   }
+
+  // Авторські блоги (src/data/blogs.js).
+  const isBlog = (a.tags || []).includes(BLOG_TAG);
+  if (isBlog !== Boolean(blogFor(a.slug))) add("blog", "error", a.slug, isBlog ? "допису немає в реєстрі src/data/blogs.js" : "немає тегу «Блоги»");
+  else if (isBlog && a.cardStyle === "hero") add("blog", "error", a.slug, "приберіть cardStyle \"hero\"");
 
   // Обкладинка: першоджерело й ліцензія.
   const c = a.cover || {};

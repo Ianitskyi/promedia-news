@@ -1,9 +1,10 @@
-import { renderHomepage, renderArticlePage, renderStoryPage, renderNewsletterPage, renderRulesPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
+import { renderHomepage, renderArticlePage, renderStoryPage, renderBlogAuthorPage, renderNewsletterPage, renderRulesPage, renderNotFound, renderArchivePage, ARCHIVE_PAGE_SIZE, PRACTICE_TOPICS, viewsVisible } from "../lib/render.js";
 import { handlePublicPushRoute } from "../lib/push.js";
 import { ukrainianTypographyReplacer } from "../lib/typography.js";
 import { pinActiveSql, pinnedAtSelectSql } from "../lib/pinning.js";
 import { legacyNewsPath } from "../lib/legacyNews.js";
 import { STORIES } from "../data/stories.js";
+import { BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo } from "../data/blogs.js";
 
 // Мова — перший сегмент шляху: /en/…, /crh/…, /de/… (uk — без префікса).
 // Німецькою (/de/) показуємо лише вже перекладені матеріали: переклад робить ШІ через 2 години після останньої правки.
@@ -70,6 +71,28 @@ export async function storyArticles(db, story) {
 const storyLabel = (slug) => {
   const story = STORIES.find(s => s.slugs.includes(slug));
   return story ? { id: story.id, name: story.name } : null;
+};
+// Авторські блоги (src/data/blogs.js, 30.12.2026): опубліковані матеріали за списком slug-ів, від найновішого.
+// Список передаємо одним JSON-параметром: D1 дозволяє не більше 100 параметрів у запиті.
+export async function articlesBySlugs(db, slugs) {
+  if (!slugs.length) return [];
+  const { results } = await db.prepare(
+    "SELECT slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, excerpt_ja, published_at FROM articles WHERE slug IN (SELECT value FROM json_each(?)) AND status = 'published' AND deleted_at IS NULL AND julianday(published_at) <= julianday('now') ORDER BY published_at DESC"
+  ).bind(JSON.stringify(slugs)).all();
+  return results || [];
+}
+async function commentCounts(db, slugs) {
+  try {
+    const { results } = await db.prepare(
+      "SELECT a.slug AS slug, COUNT(*) AS n FROM comments c JOIN articles a ON a.id = c.article_id WHERE a.slug IN (SELECT value FROM json_each(?)) AND c.status = 'approved' GROUP BY a.slug"
+    ).bind(JSON.stringify(slugs)).all();
+    return Object.fromEntries((results || []).map(r => [r.slug, r.n]));
+  } catch (_) { return {}; }
+}
+// Для стрічки «Показати ще» й головної promedia.report: автор блогу або null.
+const blogLabel = (slug) => {
+  const blog = blogFor(slug);
+  return blog ? { id: blog.author.id, name: blog.author.name, role: blog.author.role, photo: blog.author.photo } : null;
 };
 const storyInLang = (list, lang) => LANG_READY[lang] ? list.filter(a => a["title_" + lang]) : list;
 
@@ -283,7 +306,7 @@ export async function handlePublicRoute(request, env, url) {
       return Response.redirect(url.origin + "/article" + url.pathname + url.search, 301);
     }
   }
-  const isPage = request.method === "GET" && (pagePath === "/" || /^\/article\/[a-z0-9-]+$/.test(pagePath) || /^\/archive(\/\d+)?\/?$/.test(pagePath) || /^\/siuzhet\/[a-z0-9-]+\/?$/.test(pagePath));
+  const isPage = request.method === "GET" && (pagePath === "/" || /^\/article\/[a-z0-9-]+$/.test(pagePath) || /^\/archive(\/\d+)?\/?$/.test(pagePath) || /^\/(siuzhet|blohy)\/[a-z0-9-]+\/?$/.test(pagePath));
   if (isPage) {
     const redirect = legacyLangRedirect(url);
     if (redirect) return redirect;
@@ -330,6 +353,11 @@ Sitemap: ${baseUrl}/news-sitemap.xml
     Object.keys(archive).forEach((l) => entries.push(sitemapUrl(archive[l], archive, "")));
     STORIES.forEach((story) => {
       const urls = forLangs(`/siuzhet/${story.id}/`, false);
+      Object.keys(urls).forEach((l) => entries.push(sitemapUrl(urls[l], urls, "")));
+    });
+    const publishedSlugs = new Set(results.map(a => a.slug));
+    BLOG_AUTHORS.filter(b => b.posts.some(p => publishedSlugs.has(p.slug))).forEach((author) => {
+      const urls = forLangs(`/blohy/${author.id}/`, false);
       Object.keys(urls).forEach((l) => entries.push(sitemapUrl(urls[l], urls, "")));
     });
     results.forEach((article) => {
@@ -456,6 +484,7 @@ ${entries.slice(0, 1000).join("\n")}
       coverMobile: /^\/img\/[\w./-]+\.(jpe?g|png|webp)$/i.test((coverMetadata(a.cover_crop_data).variants || {}).mobile || "") ? coverMetadata(a.cover_crop_data).variants.mobile : "",
       tags: parseJsonArray(a.tags),
       story: storyLabel(a.slug),
+      blog: blogLabel(a.slug),
       relatedMediaIds: parseJsonArray(a.related_media_ids),
       isImportant: Boolean(a.is_important),
       isPinned: Boolean(a.pinned_at),
@@ -576,7 +605,9 @@ ${entries.slice(0, 1000).join("\n")}
     }
     const relatedIds = parseJsonArray(article.related_media_ids);
     const story = STORIES.find(s => s.slugs.includes(article.slug));
-    const [relatedMediaNames, relatedUniversities, popularArticles, neighbours, storyItems] = await Promise.all([
+    const blog = blogFor(article.slug);
+    const linkedSlugs = blog ? [blog.post.replyTo].filter(Boolean) : blogRepliesTo(article.slug);
+    const [relatedMediaNames, relatedUniversities, popularArticles, neighbours, storyItems, blogLinks] = await Promise.all([
       fetchRelatedMediaNames(relatedIds, env, baseUrl),
       fetchRelatedUniversities(relatedIds, env, baseUrl),
       // «Найчитаніше» у правій колонці: найпопулярніші (GA4) за місяць, без поточної.
@@ -584,9 +615,10 @@ ${entries.slice(0, 1000).join("\n")}
       // а не читаємо з D1 на кожній сторінці (27.11.2026 — ліміт читань).
       popularList(db, lang).then(list => pickPopular(list, article.id)),
       articleNeighbours(db, article, lang),
-      storyArticles(db, story).then(list => storyInLang(list, lang)).catch(() => [])
+      storyArticles(db, story).then(list => storyInLang(list, lang)).catch(() => []),
+      articlesBySlugs(db, linkedSlugs).then(list => storyInLang(list, lang)).catch(() => [])
     ]);
-    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, neighbours, storyItems, comments: env.READER_ACCOUNTS_ENABLED === "true" }));
+    return html(renderArticlePage({ article, lang, baseUrl, relatedMediaNames, relatedUniversities, popularArticles, neighbours, storyItems, blogLinks, comments: env.READER_ACCOUNTS_ENABLED === "true" }));
   }
 
 
@@ -604,6 +636,27 @@ ${entries.slice(0, 1000).join("\n")}
     if (!list.length) return Response.redirect(`${baseUrl}/en${path}`, 302);
     const has = (l) => all.some(a => a["title_" + l]);
     return html(renderStoryPage({ story, articles: list, lang, baseUrl, hasDe: has("de"), hasPl: has("pl"), hasFr: has("fr"), hasJa: has("ja") }));
+  }
+
+  // GET /blohy/<id>/ — сторінка автора блогу; /blohy/ — усі дописи.
+  if (request.method === "GET" && /^\/blohy\/?$/.test(pagePath)) {
+    return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}/?tag=${encodeURIComponent(BLOG_TAG)}`, 302);
+  }
+  const blogMatch = pagePath.match(/^\/blohy\/([a-z0-9-]+)(\/)?$/);
+  if (blogMatch && request.method === "GET") {
+    const author = BLOG_AUTHORS.find(b => b.id === blogMatch[1]);
+    if (!author) return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    const path = `/blohy/${author.id}/`;
+    if (!blogMatch[2]) return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}${path}`, 301);
+    const published = await articlesBySlugs(db, BLOG_AUTHORS.flatMap(b => b.posts.map(p => p.slug)));
+    const all = published.filter(a => author.posts.some(p => p.slug === a.slug));
+    if (!all.length) return unindexedPage(renderNotFound(lang, baseUrl), 404);
+    const list = storyInLang(all, lang);
+    if (!list.length) return Response.redirect(`${baseUrl}/en${path}`, 302);
+    const others = BLOG_AUTHORS.filter(b => b !== author && b.posts.some(p => published.some(a => a.slug === p.slug))).slice(0, 6);
+    const counts = await commentCounts(db, list.map(a => a.slug));
+    const has = (l) => all.some(a => a["title_" + l]);
+    return html(renderBlogAuthorPage({ author, articles: list, others, counts, lang, baseUrl, hasDe: has("de"), hasPl: has("pl"), hasFr: has("fr"), hasJa: has("ja") }));
   }
 
   // GET /archive/, /archive/2/ … — легкий архів: лише дати й заголовки, без фото й скриптів.

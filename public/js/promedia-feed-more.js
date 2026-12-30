@@ -70,6 +70,14 @@
         const rubricKey = tags.includes("Пресреліз") ? "press" : (tags.includes("Можливості") || tags.includes("Анонс")) ? "announce" : tags.includes("Статті") ? "articles" : tags.includes("Заяви") ? "statements" : tags.includes("Новини") ? "news" : "";
         const rubric = RUBRICS[rubricKey] ? `<span class="feed-lead-rubric${rubricKey === "press" ? " feed-lead-rubric--press" : rubricKey === "announce" ? " feed-lead-rubric--announce" : rubricKey !== "news" ? " feed-lead-rubric--alt" : ""}">${esc(RUBRICS[rubricKey][lang])}</span> · ` : "";
         const when = item.publishedAt ? `<time datetime="${esc(item.publishedAt)}" data-pm-time="feed">${esc(fmt(item.publishedAt))}</time>` : "";
+        // Допис у блозі — картка з портретом автора (src/lib/render.js, blogCard).
+        if (item.blog && item.blog.name) {
+          const b = item.blog, t = (d) => esc((d && (d[lang] || (lang !== "uk" && d.en) || d.uk)) || "");
+          const initials = esc(String(b.name[lang] || b.name.en || b.name.uk).split(/\s+/).map(w => w[0]).slice(0, 2).join(""));
+          cell.innerHTML = `<article class="article-card blog-card" data-content-kind="blog"><span class="blog-avatar" aria-hidden="true"><span>${initials}</span><img src="${esc(b.photo)}" alt="" loading="lazy" onerror="this.remove()"></span><div class="blog-card-text"><p class="blog-name">${t(b.name)}</p><p class="blog-role">${lang === "uk" ? "Блог" : lang === "ja" ? "ブログ" : "Blog"} · ${t(b.role)}</p><h3><a href="${prefix}/article/${esc(item.slug)}">${esc(title)}</a></h3></div></article>`;
+          grid.appendChild(cell);
+          continue;
+        }
         cell.innerHTML = `<article class="article-card article-card--visual${item.isImportant ? " article-card--important" : ""}" data-content-kind="${kind === "article" ? "news" : kind}"><div class="article-card-body"><p class="feed-lead-meta article-card-kicker">${rubric}${when}</p><h3><a href="${prefix}/article/${esc(item.slug)}">${esc(title)}</a></h3></div></article>`;
         grid.appendChild(cell);
       }

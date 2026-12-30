@@ -5,10 +5,11 @@ import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { TTS } from "../data/tts-index.js";
 import { STORIES } from "../data/stories.js";
+import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../data/blogs.js";
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261230w3";
+const ASSET_V = "20261230b1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -420,6 +421,7 @@ const TAG_LABELS_EN = {
   "Київ": "Kyiv",
   "медіа й бізнес": "media and business",
   "Ексклюзив": "Exclusive",
+  "Блоги": "Blogs",
   "Заяви": "Statements",
   "Новини": "News",
   "Статті": "Articles",
@@ -866,6 +868,7 @@ const TAG_LABELS_CRH = {
   "Харків": "Harkiv",
   "медіа й бізнес": "mediya ve biznes",
   "Ексклюзив": "Eksklüziv",
+  "Блоги": "Bloglar",
   "Заяви": "Beyanatlar",
   "Новини": "Haberler",
   "Статті": "Maqaleler",
@@ -1662,6 +1665,86 @@ export function renderStoryPage({ story, articles, lang, baseUrl, hasDe, hasPl, 
     jsonLd: { "@context": "https://schema.org", "@type": "CollectionPage", name, description: intro, inLanguage: lang, url,
       mainEntity: { "@type": "ItemList", itemListElement: articles.map((a, i) => ({ "@type": "ListItem", position: i + 1, name: articleTitle(a, lang), url: `${baseUrl}${langPrefix(lang)}/article/${a.slug}` })) } } });
 }
+
+// Авторські блоги (дизайн погодив Андрій Яніцький, 30.12.2026; реєстр — src/data/blogs.js): у новини фото події,
+// у блогу портрет автора. typeof — для тестів, які підставляють модуль без імпортів.
+const BLOG_RUBRIC = "Блоги";
+const BLOG_WORD = { uk: "Блог", en: "Blog", crh: "Blog", de: "Blog", pl: "Blog", fr: "Blog", ja: "ブログ" };
+const BLOGS_LABEL = { uk: "Блоги", en: "Blogs", crh: "Bloglar", de: "Blogs", pl: "Blogi", fr: "Blogs", ja: "ブログ" };
+const BLOG_REPLY_LABEL = { uk: "Допис відповідає на новину", en: "This post responds to a story", crh: "Bu yazı habernen bağlı" };
+const BLOG_ABOUT_LABEL = { uk: "Блог про цю новину", en: "Blog about this story", crh: "Bu haber aqqında blog" };
+const BLOG_OTHERS_LABEL = { uk: "Інші блоги", en: "Other blogs", crh: "Başqa bloglar", de: "Weitere Blogs", pl: "Inne blogi", fr: "Autres blogs", ja: "ほかのブログ" };
+const BLOG_DOSSIER_LABEL = { uk: "Досьє в «Людях»", en: "Profile in People", crh: "«İnsanlar» bölüginde dosye" };
+function articleBlog(article) { return typeof blogFor === "function" ? blogFor(article.slug) : null; }
+function blogHref(author, lang) { return `${langPrefix(lang)}/blohy/${author.id}/`; }
+function blogAvatar(author, lang) {
+  const initials = String(pick(author.name, lang)).split(/\s+/).map(w => w[0]).slice(0, 2).join("");
+  return `<span class="blog-avatar" aria-hidden="true"><span>${escapeHtml(initials)}</span><img src="${escapeHtml(author.photo)}" alt="" loading="lazy" onerror="this.remove()"></span>`;
+}
+function blogByline(author, lang) {
+  return `<p class="blog-name">${escapeHtml(pick(author.name, lang))}</p><p class="blog-role">${escapeHtml(pick(BLOG_WORD, lang))} · ${escapeHtml(pick(author.role, lang))}</p>`;
+}
+function blogCard(article, author, lang, baseUrl) {
+  return `
+<article class="article-card blog-card" data-content-kind="blog">
+  ${blogAvatar(author, lang)}
+  <div class="blog-card-text">${blogByline(author, lang)}
+    <h3><a href="${baseUrl}${langPrefix(lang)}/article/${escapeHtml(article.slug)}">${escapeHtml(articleTitle(article, lang))}</a></h3>
+  </div>
+</article>`;
+}
+function blogNote(author, lang) {
+  return pick({
+    uk: `Це блог. Думка ${author.female ? "авторки" : "автора"} може не збігатися з позицією ProMedia. Факти перевірила редакція.`,
+    en: "This is a blog post. The author's views may differ from those of ProMedia. The newsroom has checked the facts.",
+    crh: "Bu — blog. Müellifniñ fikri ProMedia fikrinden farqlı ola bile. Faktlarnı redaktsiya teşkerdi."
+  }, lang);
+}
+// У дописі — новина, на яку він відповідає; під новиною — дописи про неї.
+function blogLinksBox(links, isBlogPost, lang) {
+  if (!links || !links.length) return "";
+  const rows = links.map((a) => {
+    const blog = articleBlog(a);
+    const by = blog ? `${escapeHtml(pick(blog.author.name, lang))}: ` : "";
+    return `<a href="${langPrefix(lang)}/article/${escapeHtml(a.slug)}">${by}${escapeHtml(articleTitle(a, lang))}</a>`;
+  }).join("");
+  return `<aside class="blog-links"><p>${escapeHtml(pick(isBlogPost ? BLOG_REPLY_LABEL : BLOG_ABOUT_LABEL, lang))}</p>${rows}</aside>`;
+}
+function blogCommentCount(n, lang) {
+  if (!n) return "";
+  const form = (locale, forms) => forms[new Intl.PluralRules(locale).select(n)] || forms.many || forms.other;
+  return ` · ${n} ${pick({
+    uk: form("uk", { one: "коментар", few: "коментарі", many: "коментарів" }), en: n === 1 ? "comment" : "comments", crh: "yorum",
+    de: n === 1 ? "Kommentar" : "Kommentare", pl: form("pl", { one: "komentarz", few: "komentarze", many: "komentarzy" }), fr: n === 1 ? "commentaire" : "commentaires", ja: "件のコメント"
+  }, lang)}`;
+}
+export function renderBlogAuthorPage({ author, articles, others = [], counts = {}, lang, baseUrl, hasDe, hasPl, hasFr, hasJa, now = Date.now() }) {
+  const name = pick(author.name, lang);
+  const bio = pick(author.bio, lang);
+  const url = `${baseUrl}${blogHref(author, lang)}`;
+  const dossier = author.dossier && PEOPLE_LIST.find(p => p.slug === author.dossier);
+  const posts = articles.map(a => `<li><p class="blog-post-meta"><time datetime="${escapeHtml(a.published_at || "")}">${escapeHtml(storyDate(a.published_at, lang, now))}</time>${escapeHtml(blogCommentCount(counts[a.slug], lang))}</p><a href="${langPrefix(lang)}/article/${escapeHtml(a.slug)}">${escapeHtml(articleTitle(a, lang))}</a><p>${escapeHtml(articleExcerpt(a, lang))}</p></li>`).join("");
+  const bodyHtml = `
+<main class="wrap article-page blog-author-page">
+  <header class="blog-head">
+    <p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
+    ${blogAvatar(author, lang)}
+    <h1>${escapeHtml(name)}</h1>
+    <p class="blog-role">${escapeHtml(pick(BLOG_WORD, lang))} · ${escapeHtml(pick(author.role, lang))}</p>
+    <p class="blog-bio">${escapeHtml(bio)}</p>
+    ${dossier ? `<a class="blog-dossier" href="${escapeHtml(personDossierUrl(dossier, lang))}">${escapeHtml(pick(BLOG_DOSSIER_LABEL, lang))} →</a>` : ""}
+  </header>
+  <ul class="blog-posts">${posts}</ul>
+  ${others.length ? `<section><h2>${escapeHtml(pick(BLOG_OTHERS_LABEL, lang))}</h2><ul class="blog-others">${others.map(o => `<li><a href="${blogHref(o, lang)}">${blogAvatar(o, lang)}<span>${escapeHtml(pick(o.name, lang))}</span></a></li>`).join("")}</ul></section>` : ""}
+  ${BLOG_SUBMISSIONS_OPEN && lang === "uk" ? `<section class="blog-pitch"><h2>Маєте що розповісти колегам?</h2><p>Запропонуйте тему одним абзацом.</p><a href="mailto:info@promedia.report?subject=${encodeURIComponent("Блог на ProMedia")}">Запропонувати блог</a></section>` : ""}
+</main>`;
+  return pageShell({ title: `${name}. ${pick(BLOG_WORD, lang)} — ${pick(SITE_NAME, lang)}`, description: bio, url, lang, bodyHtml, hasDe, hasPl, hasFr, hasJa,
+    jsonLd: { "@context": "https://schema.org", "@type": "ProfilePage", name, description: bio, inLanguage: lang, url, mainEntity: blogAuthorLd(author, lang, baseUrl) } });
+}
+function blogAuthorLd(author, lang, baseUrl) {
+  return (author.dossier && personLd(author.dossier, lang)) || { "@type": "Person", name: pick(author.name, lang), url: `${baseUrl}${blogHref(author, lang)}` };
+}
+
 function specialTagClass(tag) {
   const key = tagLookupKey(tag);
   if (key === PRESS_RELEASE_KEY) return " article-tag--press";
@@ -2171,12 +2254,17 @@ function categoryNav(lang, activeTag, activeSort) {
       return `<a class="category-link category-link--${CATEGORY_NAV_KIND[category]}${activeTag === category ? " active" : ""}" href="${langPrefix(lang)}/${query}">${labels[category]}</a>`;
     })
   ];
+  // «Блоги» — коли дописів уже досить для окремого розділу (src/data/blogs.js).
+  const blogPosts = typeof BLOG_AUTHORS !== "undefined" ? BLOG_AUTHORS.reduce((n, b) => n + b.posts.length, 0) : 0;
+  if (blogPosts && blogPosts >= BLOG_NAV_MIN) items.splice(4, 0, `<a class="category-link category-link--exclusive${activeTag === BLOG_RUBRIC ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(BLOG_RUBRIC)}">${pick(BLOGS_LABEL, lang)}</a>`);
   return `<nav class="category-nav" aria-label="${pick(CATEGORY_NAV_ARIA, lang)}">${items.join("")}</nav>`;
 }
 
 const TOP_STORY_LABEL = { uk: "У центрі уваги", en: "Top story", crh: "Baş haber", de: "Im Fokus", pl: "W centrum uwagi", fr: "À la une", ja: "注目" };
 
 function articleCard(article, lang, baseUrl, variant, frontPage = true) {
+  const blog = articleBlog(article);
+  if (blog) return blogCard(article, blog.author, lang, baseUrl);
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const tags = JSON.parse(article.tags || "[]");
@@ -2469,6 +2557,9 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
       ${open.length && lang === "uk" ? `<p class="empty-state" id="sf-opps-empty" hidden>Зараз відкритих можливостей під ці потреби немає. Нижче — організації, до яких можна звернутися.</p>` : ""}
       ${supportFinder(lang, "orgs")}
       ${closed.length ? `<details class="opportunities-archive" ontoggle="window.dispatchEvent(new Event('resize'))"><summary>${escapeHtml(pick(OPPORTUNITIES_ARCHIVE, lang))} <span class="opportunities-count">${closed.length}</span></summary>${mosaic(closed, false, null)}</details>` : ""}`;
+  } else if (activeTag === BLOG_RUBRIC && !topic && articles.length) {
+    // Розділ «Блоги»: самі картки з портретами, без головної з великим фото.
+    list = `<h1 class="visually-hidden">${escapeHtml(pick(BLOGS_LABEL, lang))}</h1>${mosaic(articles, false, null)}`;
   } else if (articles.length && topic) {
     list = `<div class="practice-heading"><h1 style="font-size:clamp(1.4rem,4vw,2rem);margin:0">${escapeHtml(pick(topic.labels, lang))}</h1><a href="${prefix}/">${escapeHtml(copy.all)} ↗</a></div>
       <p class="archive-intro">${escapeHtml(topicIntro)}</p><div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
@@ -2481,7 +2572,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
       const featured = articles.filter(a => a.card_style === "hero");
       if (!featured.length && leadArticle) { featured.push(leadArticle); articles = [leadArticle, ...articles]; }
       // A locale may not have a translated hero. Never promote a text-only card over a photo-eligible story.
-      hero = featured.length ? featured.reduce((latest, article) => (article.published_at || "") > (latest.published_at || "") ? article : latest) : (articles.find(a => a.card_style !== "text") || articles[0]);
+      hero = featured.length ? featured.reduce((latest, article) => (article.published_at || "") > (latest.published_at || "") ? article : latest) : (articles.find(a => a.card_style !== "text" && !articleBlog(a)) || articles[0]);
     } else {
       // Правило «великої картинки» (card_style = hero) діє лише в загальній стрічці
       // й на promedia.report. У розділах («Новини», «Статті», «Топ», теги) головною
@@ -2526,7 +2617,8 @@ const LEAD_RUBRICS = {
   "Анонс": { uk: "Можливості", en: "Opportunities", crh: "İmkânlar", de: "Chancen", pl: "Możliwości", fr: "Opportunités", ja: "募集・機会" },
   "Новини": { uk: "Новини", en: "News", crh: "Haberler", de: "Nachrichten", pl: "Wiadomości", fr: "Actualités", ja: "ニュース" },
   "Статті": { uk: "Статті", en: "Articles", crh: "Maqaleler", de: "Artikel", pl: "Artykuły", fr: "Articles", ja: "記事" },
-  "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia", fr: "Déclarations", ja: "声明" }
+  "Заяви": { uk: "Заяви", en: "Statements", crh: "Beyanatlar", de: "Stellungnahmen", pl: "Oświadczenia", fr: "Déclarations", ja: "声明" },
+  "Блоги": BLOG_WORD
 };
 
 // extraClass: у мобільній стрічці картки новин мають ту саму «шапку» (рубрика · час), що й список угорі.
@@ -2566,7 +2658,9 @@ function newsLead(hero, side, lang, baseUrl, isTop, pinnedSlug, frontPage = true
     const c = frontPage && a.card_style === "hero" && !articleCoverMetadata(a, lang).hideMobile ? articleCover(a, lang) : "";
     return c ? `<a class="feed-lead-item-photo" href="${href(a)}" tabindex="-1" aria-hidden="true"><img src="${escapeHtml(coverVariant(a, lang, "mobile") || c)}" alt=""${articleFocalStyle(a, lang, "feed")} loading="lazy" onload="if(this.naturalHeight/this.naturalWidth>=0.9)this.parentNode.classList.add('feed-lead-item-photo--portrait')" /></a>` : "";
   };
-  const item = (a, extra) => { const photo = itemPhoto(a); return `<li class="feed-lead-item${a.is_important ? " feed-lead-item--important" : ""}${isPinned(a) ? " feed-lead-item--pinned" : ""}${photo ? " feed-lead-item--photo" : ""}${extra}">${pinMark(a)}${photo}${leadMeta(a, lang, isPinned(a) || isTop ? "feed" : "list")}<a href="${href(a)}">${escapeHtml(articleTitle(a, lang))}</a></li>`; };
+  const item = (a, extra) => { const blog = !isPinned(a) && articleBlog(a);
+    if (blog) return `<li class="feed-lead-item feed-lead-item--blog${extra}">${blogAvatar(blog.author, lang)}<div class="blog-card-text">${blogByline(blog.author, lang)}<a href="${href(a)}">${escapeHtml(articleTitle(a, lang))}</a></div></li>`;
+    const photo = itemPhoto(a); return `<li class="feed-lead-item${a.is_important ? " feed-lead-item--important" : ""}${isPinned(a) ? " feed-lead-item--pinned" : ""}${photo ? " feed-lead-item--photo" : ""}${extra}">${pinMark(a)}${photo}${leadMeta(a, lang, isPinned(a) || isTop ? "feed" : "list")}<a href="${href(a)}">${escapeHtml(articleTitle(a, lang))}</a></li>`; };
   const newer = side.filter(isNewer);
   const newerBlock = newer.length ? `<aside class="feed-lead-newer" aria-label="${escapeHtml(pick(LEAD_SIDE_LABEL, lang))}">
       <ol class="feed-lead-list">${newer.map(a => item(a, "")).join("")}</ol>
@@ -2781,7 +2875,8 @@ function articleSwipeNav(neighbours, lang) {
   <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script><script defer src="/js/promedia-article-stream.js?v=${ASSET_V}"></script>`;
 }
 
-export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, storyItems = null, comments = false }) {
+export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, storyItems = null, blogLinks = null, comments = false }) {
+  const blog = articleBlog(article);
   const title = articleTitle(article, lang);
   const excerpt = articleExcerpt(article, lang);
   const articleUrl = `${baseUrl}${langPrefix(lang)}/article/${article.slug}`;
@@ -2808,17 +2903,20 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   const bodyHtml = `
 <main class="wrap article-page article-page--with-aside">
   <div class="article-main">
-  <p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
+  ${blog ? '<header class="blog-head">' : ""}<p class="article-back"><a href="${langPrefix(lang)}/">${pick(BACK_TO_NEWS_LABEL, lang)}</a></p>
+  ${blog ? `<a class="blog-byline" href="${blogHref(blog.author, lang)}">${blogAvatar(blog.author, lang)}<span><span class="blog-name" style="display:block">${escapeHtml(pick(blog.author.name, lang))}</span><span class="blog-role" style="display:block">${escapeHtml(pick(blog.author.role, lang))}</span></span></a>` : ""}
   <h1>${escapeHtml(title)}</h1>
-  ${articleMeta(article, lang, Date.now(), "article").replace('<p class="article-date">', `<p class="article-date">${rubricTags.length ? rubricTags.map(t => `<a class="article-rubric${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join(" · ") + " · " : ""}`)}
+  ${articleMeta(article, lang, Date.now(), "article").replace('<p class="article-date">', `<p class="article-date">${rubricTags.length ? rubricTags.map(t => `<a class="article-rubric${specialTagClass(t)}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(t)}">${escapeHtml(tagLabel(t, lang))}</a>`).join(" · ") + " · " : ""}`)}${blog ? "</header>" : ""}
   ${articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl: coverVariant(article, lang, "story") || coverUrl, coverFocus: coverFocusPoint(article, lang) })}
-  ${cover}
+  ${blog ? "" : cover}
   ${listenPlayer(article, lang)}
   <div class="article-body">${withGoogleSourceStrip(bodyHtmlContent, lang)}</div>
   ${lang === "de" ? `<p class="article-ai-translation"><em>Dieser Beitrag wurde mit KI aus dem Ukrainischen übersetzt. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original auf Ukrainisch</a></em></p>` : ""}
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
   ${lang === "ja" ? `<p class="article-ai-translation"><em>この記事はAIの支援によりウクライナ語から翻訳されました。<a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">ウクライナ語の原文</a></em></p>` : ""}
+  ${blog ? `<p class="blog-note">${escapeHtml(blogNote(blog.author, lang))}</p>` : ""}
+  ${blogLinksBox(blogLinks, Boolean(blog), lang)}
   ${storyBox(article, storyItems, lang)}
   ${topicTags.length ? `<div class="article-tags-bottom">${tagLinks(topicTags, lang)}</div>` : ""}
   ${PRACTICE_TOPICS.filter(topic => topic.tags.some(tag => tags.includes(tag)))
@@ -2848,7 +2946,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
     imageAlt: coverUrl ? coverAlt : undefined,
     jsonLd: {
       "@context": "https://schema.org",
-      "@type": "NewsArticle",
+      "@type": blog ? "BlogPosting" : "NewsArticle",
       headline: title.slice(0, 110),
       description: excerpt,
       inLanguage: lang === "crh" ? "crh" : lang,
@@ -2859,7 +2957,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
       image: coverUrl ? [...new Set([preview, coverUrl].filter(Boolean).map(src => new URL(src, articleUrl).href))] : undefined,
       keywords: tags.join(", ") || undefined,
       mentions: mentionedProfiles(tags, lang),
-      author: articleAuthorLd(tags, lang),
+      author: blog ? blogAuthorLd(blog.author, lang, baseUrl) : articleAuthorLd(tags, lang),
       editor: personLd(EDITOR_IN_CHARGE, lang),
       publisher: { "@type": "Organization", name: "ГО «ПроМедіа»", url: "https://promedia.report",
         logo: { "@type": "ImageObject", url: new URL("/favicon.png", articleUrl).toString() } }

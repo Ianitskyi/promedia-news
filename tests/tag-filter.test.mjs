@@ -6,11 +6,12 @@ import { execFileSync } from "node:child_process";
 const source = readFileSync(new URL("../src/routes/public.js", import.meta.url), "utf8")
   .replace(/^import .*?;\s*/gm, "").replace(/export /g, "");
 import { STORIES } from "../src/data/stories.js";
+import { BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo } from "../src/data/blogs.js";
 const { PRACTICE_TOPICS, viewsVisible } = await import("../src/lib/render.js");
 const { pinActiveSql, pinnedAtSelectSql } = await import("../src/lib/pinning.js");
 const { legacyNewsPath } = await import("../src/lib/legacyNews.js");
-const route = new Function("renderHomepage", "ukrainianTypographyReplacer", "PRACTICE_TOPICS", "viewsVisible", "pinActiveSql", "pinnedAtSelectSql", "legacyNewsPath", "STORIES", source + "; return handlePublicRoute;")(
-  ({ articles }) => `<html>${articles.length}</html>`, (_key, value) => value, PRACTICE_TOPICS, viewsVisible, pinActiveSql, pinnedAtSelectSql, legacyNewsPath, STORIES);
+const route = new Function("renderHomepage", "ukrainianTypographyReplacer", "PRACTICE_TOPICS", "viewsVisible", "pinActiveSql", "pinnedAtSelectSql", "legacyNewsPath", "STORIES", "BLOG_AUTHORS", "BLOG_TAG", "blogFor", "blogRepliesTo", source + "; return handlePublicRoute;")(
+  ({ articles }) => `<html>${articles.length}</html>`, (_key, value) => value, PRACTICE_TOPICS, viewsVisible, pinActiveSql, pinnedAtSelectSql, legacyNewsPath, STORIES, BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo);
 const longTag = "журналістські розслідування";
 const article = {
   id: 1, slug: "test", title: "Новина", title_en: "News", title_crh: "Haber", title_de: "Nachricht", excerpt_de: "Beschreibung", title_pl: "Wiadomość", excerpt_pl: "Opis", title_fr: "Actualité", excerpt_fr: "Description", title_ja: "ニュース", excerpt_ja: "説明",

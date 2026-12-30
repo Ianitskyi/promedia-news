@@ -224,6 +224,15 @@
       // Компактний стиль головної promedia.report (.pm-news-lead-side{padding:14px 16px!important}) звужував список під головною:
       // на телефоні він має бути тієї самої ширини, що й список над нею.
       "@media (max-width:620px){body.homepage .pm-news-lead .pm-news-lead-side{padding:0!important}}",
+      "body .pm-news-lead .pm-news-lead-list .pm-news-lead-item.pm-news-lead-item--blog{flex-direction:row;gap:14px;align-items:flex-start;background:#e4e6fa;border-radius:12px;border-bottom:0;padding:14px!important;margin:10px 0}",
+      ".pm-news-lead .pm-news-lead-side .pm-news-lead-item--blog.pm-news-lead-item--extra{display:none}",
+      "@media (max-width:620px){.pm-news-lead .pm-news-lead-side .pm-news-lead-item--blog.pm-news-lead-item--extra{display:flex}.pm-news-lead .pm-news-lead-side .pm-news-lead-item--blog.pm-news-lead-item--newer{display:none}}",
+      ".pm-news-lead-avatar{position:relative;flex:none;display:flex;align-items:center;justify-content:center;width:64px;height:64px;border-radius:50%;overflow:hidden;background:#b8c0ee;color:#0d0c5c;font-weight:700}",
+      ".pm-news-lead-avatar img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}",
+      ".pm-news-lead-blog-text{min-width:0}",
+      ".pm-news-lead-blog-name{margin:0;font-size:14px;line-height:1.3;font-weight:700;color:#0d0c5c}",
+      ".pm-news-lead-blog-role{margin:2px 0 6px;font-size:12px;line-height:1.35;color:#45446a}",
+      ".pm-news-lead-item--blog a{font-weight:500}",
       ".pm-news-lead-item-photo{display:none}",
       "@media (max-width:620px){.pm-news-lead-main--no-mobile-photo .pm-news-lead-media{display:none}.pm-news-lead-main--media.pm-news-lead-main--no-mobile-photo{background:transparent;border:0;box-shadow:none;padding:0}.pm-news-lead-main--no-mobile-photo>:not(.pm-news-lead-media){padding:0}}",
       "@media (max-width:620px){.pm-news-lead .pm-news-lead-item.pm-news-lead-item--photo{background:#fff;border:1.5px solid #e7e7ef;border-radius:16px;box-shadow:0 18px 40px -26px rgba(23,19,33,.35);padding:16px 16px 20px;margin:14px 0;gap:10px}.pm-news-lead-item--photo>:not(.pm-news-lead-item-photo){padding:0 6px}.pm-news-lead .pm-news-lead-item--photo a{font-size:20px;line-height:1.2}.pm-news-lead-item--photo .pm-news-lead-item-photo{display:block;overflow:hidden;border-radius:10px;aspect-ratio:4/3;background:#eceaf3}.pm-news-lead-item--photo .pm-news-lead-item-photo img{display:block;width:100%;height:100%;object-fit:cover;object-position:50% 25%}}"
@@ -235,7 +244,7 @@
     var heroes = items.filter(function (item) { return item.cardStyle === "hero"; });
     var hero = heroes.length ? heroes.reduce(function (latest, item) {
       return (item.publishedAt || "") > (latest.publishedAt || "") ? item : latest;
-    }) : items[0];
+    }) : (items.filter(function (item) { return !item.blog; })[0] || items[0]);
     // 📌 Закріплена новина — першою в списку заголовків (на телефоні — над головною), як на news.promedia.report.
     var pinned = items.filter(function (item) { return item.isPinned && item.slug !== hero.slug; })[0] || null;
     var others = items.filter(function (item) { return item.slug !== hero.slug && (!pinned || item.slug !== pinned.slug); });
@@ -246,6 +255,7 @@
     function isPinned(item) { return Boolean(pinned) && item.slug === pinned.slug; }
     function isNewer(item) { return isPinned(item) || (item.publishedAt || "") > (hero.publishedAt || ""); }
     function listItem(item, extra) {
+      if (item.blog && item.blog.name && !isPinned(item)) return blogItem(item, extra);
       var li = el("li", "pm-news-lead-item" + (item.isImportant ? " pm-news-lead-item--important" : "") + (isPinned(item) ? " pm-news-lead-item--pinned" : "") + extra);
       if (isPinned(item)) {
         var pinLabel = lang === "en" ? "Pinned" : lang === "crh" ? "Bekitilgen" : lang === "de" ? "Angeheftet" : lang === "pl" ? "Przypięte" : lang === "fr" ? "Épinglé" : lang === "ja" ? "固定" : "Закріплено";
@@ -274,6 +284,29 @@
       var a = el("a", "", localized(item, "title", lang));
       a.href = articleUrl(item, lang);
       li.appendChild(a);
+      return li;
+    }
+    // Авторський блог (30.12.2026): портрет, ім'я й заголовок на світло-синьому, як на news.promedia.report.
+    function blogItem(item, extra) {
+      var b = item.blog;
+      var t = function (d) { return (d && (d[lang] || (lang !== "uk" && d.en) || d.uk)) || ""; };
+      var li = el("li", "pm-news-lead-item pm-news-lead-item--blog" + extra);
+      var avatar = el("span", "pm-news-lead-avatar");
+      avatar.setAttribute("aria-hidden", "true");
+      avatar.appendChild(el("span", "", t(b.name).split(/\s+/).map(function (w) { return w.charAt(0); }).slice(0, 2).join("")));
+      var img = document.createElement("img");
+      img.alt = ""; img.loading = "lazy";
+      img.onerror = function () { img.remove(); };
+      img.src = absoluteNewsUrl(b.photo);
+      avatar.appendChild(img);
+      li.appendChild(avatar);
+      var box = el("div", "pm-news-lead-blog-text");
+      box.appendChild(el("p", "pm-news-lead-blog-name", t(b.name)));
+      box.appendChild(el("p", "pm-news-lead-blog-role", (lang === "uk" ? "Блог" : lang === "ja" ? "ブログ" : "Blog") + " · " + t(b.role)));
+      var a = el("a", "", localized(item, "title", lang));
+      a.href = articleUrl(item, lang);
+      box.appendChild(a);
+      li.appendChild(box);
       return li;
     }
     var newer = rest.filter(isNewer);
