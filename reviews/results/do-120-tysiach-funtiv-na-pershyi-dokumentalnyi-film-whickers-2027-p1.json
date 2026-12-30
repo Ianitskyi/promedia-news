@@ -1,0 +1,186 @@
+{
+  "slug": "do-120-tysiach-funtiv-na-pershyi-dokumentalnyi-film-whickers-2027",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T17:31:15.390Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 30 речень і пунктів із фактами (заголовок, лід, підпис, текст); цитат у тексті немає. Суми, дати, імена й посилання правильні, вигаданих фактів немає. Обов'язково виправити чотири місця: точний час закриття форми (правила й сама форма — 11:59 GMT, тобто 13:59 у Києві), синопсис (у формі 300 слів, а 1000 — для тритменту), вік черлідерок (Cineuropa пише «здебільшого за 50») і стадію проєкту (пізній етап підготовки, а не будь-який). Решта — уточнення.",
+    "factCheck": [
+      {
+        "claim": "Прийом закінчиться 22 січня о 12:00 за Гринвічем, у Києві буде 14:00.",
+        "status": "doubtful",
+        "evidence": "Сторінка премії: «12pm midday GMT». Але пункт 3.2 правил: заявки мають надійти «no later than 11:59 GMT», а в налаштуваннях форми закриття стоїть на 22.01.2027 11:59:00 UTC. Перерахунок UTC+2 правильний. Хто орієнтується на 14:00, може спізнитися.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/terms-and-conditions/",
+        "fix": "«Форма закриється 22 січня об 11:59 за Гринвічем, у Києві буде 13:59.» Поле deadline змінити на 2027-01-22T13:59."
+      },
+      {
+        "claim": "Серед іншого там просять синопсис до 1000 слів і кошторис у фунтах.",
+        "status": "doubtful",
+        "evidence": "Перелік на сторінці премії справді каже «up to 1000 word synopsis», але в самій формі, на яку веде посилання: Synopsis — «300 words», Treatment — «1000 words max».",
+        "sourceUrl": "https://whickersfilmandtvaward.paperform.co/",
+        "fix": "«Серед іншого там просять синопсис на 300 слів, тритмент (докладний опис майбутнього фільму) до 1000 слів і кошторис у фунтах.»"
+      },
+      {
+        "claim": "харківську команду черлідерок віком 50+",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: Cineuropa пише «most over 50», сторінка фіналістів The Whickers — лише «elderly cheerleaders». Що 50+ усім учасницям, пише тільки Kyiv Post, на який текст не посилається.",
+        "sourceUrl": "https://cineuropa.org/en/newsdetail/459015",
+        "fix": "«про харківську команду черлідерок, більшості з яких понад 50 років»"
+      },
+      {
+        "claim": "Проєкт має бути на етапі підготовки або на початку знімань. / проєкт, який ще готують або щойно почали знімати",
+        "status": "doubtful",
+        "evidence": "Ширше за джерело: «late development to early production stage», тобто пізній етап підготовки. Зовсім сирий задум не підходить.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/",
+        "fix": "Лід: «Проєкт має бути на завершальному етапі підготовки або на початку знімань». У тексті: «…а на проєкт, підготовку якого завершують або який щойно почали знімати»."
+      },
+      {
+        "claim": "Дорогу й житло режисерам оплатять організатори.",
+        "status": "doubtful",
+        "evidence": "Трохи сильніше за джерело: «reasonable travel and accommodation»; за пунктами 7.5–7.7 страхування, особисті витрати й візи — на учасниках.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/terms-and-conditions/",
+        "fix": "«Житло й розумні витрати на дорогу режисерам покриють організатори, а візу й страхування ті оформлюють самі.»"
+      },
+      {
+        "claim": "бюджет фільму — до 600 тисяч фунтів (для анімації може бути більшим), інших коштів не більше ніж 300 тисяч",
+        "status": "confirmed",
+        "evidence": "Пункт 4.8 правил і критерії на сторінці. Форма додає: бюджет не менший за 120 тисяч, а якщо анімації понад половину — до 1 млн фунтів.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/terms-and-conditions/",
+        "fix": "За бажанням: «бюджет фільму — від 120 до 600 тисяч фунтів (якщо анімації понад половину — до мільйона)» з посиланням на форму."
+      },
+      {
+        "claim": "120 тисяч фунтів переможцю, 25 тисяч на розвиток проєкту; виплата чотирма частинами",
+        "status": "confirmed",
+        "evidence": "Пункти 6.1, 6.2, 8.3: 40+40+30+10 тисяч.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/terms-and-conditions/",
+        "fix": ""
+      },
+      {
+        "claim": "Перший фільм від 50 хвилин; ні режисер, ні співрежисер раніше такого не випускали",
+        "status": "confirmed",
+        "evidence": "Критерії, FAQ і пункт 4.3 («seen by the public»).",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/terms-and-conditions/",
+        "fix": ""
+      },
+      {
+        "claim": "З будь-якої країни, з 18 років, безкоштовно; виконавчий продюсер або наставник; до шести хвилин матеріалу",
+        "status": "confirmed",
+        "evidence": "Критерії та FAQ на сторінці премії.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/",
+        "fix": ""
+      },
+      {
+        "claim": "Премію не переказують на особистий рахунок; досить пообіцяти створити компанію в разі виходу у фінал",
+        "status": "confirmed",
+        "evidence": "Критерії: «confirm that they are willing to set up a limited company and dedicated project account if shortlisted». Потрібен і окремий рахунок проєкту.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/",
+        "fix": "За бажанням: «створити компанію й окремий рахунок проєкту»."
+      },
+      {
+        "claim": "Заявку заповнює сам режисер; чернетка зберігається автоматично, відкрити її можна лише на тому самому пристрої",
+        "status": "confirmed",
+        "evidence": "Вступ до форми.",
+        "sourceUrl": "https://whickersfilmandtvaward.paperform.co/",
+        "fix": ""
+      },
+      {
+        "claim": "П'ятьох фіналістів назвуть наприкінці квітня, пітчинг у червні на Sheffield DocFest",
+        "status": "confirmed",
+        "evidence": "Ключові дати 2027 року та FAQ. У пункті 7.1 правил — «up to 5».",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/",
+        "fix": ""
+      },
+      {
+        "claim": "Марія Пономарьова — фіналістка 2022 року з Nice Ladies",
+        "status": "confirmed",
+        "evidence": "Mariia Ponomarova у списку п'яти фіналістів. Українське написання «Марія Пономарьова» — у ZAXID.NET (https://zaxid.net/film_pro_litnih_chirliderok_z_harkova_viyshov_u_prokat_n1607870) та Kyiv Post.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/finalists-2022/",
+        "fix": ""
+      },
+      {
+        "claim": "Прем'єра фільму відбулася 2024 року в Гаазі",
+        "status": "confirmed",
+        "evidence": "Рецензія від 27.03.2024: світова прем'єра на фестивалі Movies that Matter у Гаазі. Сторінку прочитано через WebFetch, curl отримав 403.",
+        "sourceUrl": "https://cineuropa.org/en/newsdetail/459015",
+        "fix": ""
+      },
+      {
+        "claim": "Джіґар Ґанатра та Емануель Муса Марко отримали головну нагороду 2026 року за Children of Honey",
+        "status": "confirmed",
+        "evidence": "Jigar Ganatra, Emanuel Musa Marco; £120,000; троє друзів, спільнота мисливців і збирачів у Танзанії (народ хадза). Транслітерація прийнятна, українських джерел із цими іменами не шукано.",
+        "sourceUrl": "https://www.whickerawards.com/whickerwinners2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Премія існує з 2015 року завдяки спадщині Алана Вікера; фонд створила Валері Клімен",
+        "status": "confirmed",
+        "evidence": "«Established in 2015»; фонд заснувала 2013 року Valerie Kleeman, партнерка Алана Вікера. Транслітерація «Клімен» прийнятна.",
+        "sourceUrl": "https://www.whickerawards.com/the-foundation/",
+        "fix": ""
+      },
+      {
+        "claim": "британського тележурналіста, автора документальної програми Whicker's World",
+        "status": "confirmed",
+        "evidence": "Сайт премії називає його «pioneering broadcaster» і пише, що Whicker's World показувала світ його очима; Британський інститут кіно — «investigative television reporter» в історії британського телебачення.",
+        "sourceUrl": "https://www.whickerawards.com/apply/film-and-tv/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Нею опікується фонд",
+        "problem": "Займенник неоднозначний: найближчі іменники жіночого роду — «програми» й «спадщині», тож неясно, про що мова.",
+        "fix": "«Премією опікується [фонд](…), який 2013 року створила його партнерка **Валері Клімен**.»"
+      },
+      {
+        "fragment": "Умови опубліковано на сайті премії. Є й друга нагорода",
+        "problem": "Два не пов'язані між собою твердження поспіль, перехід різкий.",
+        "fix": "«За [умовами премії](…), є й друга нагорода — 25 тисяч фунтів на розвиток проєкту.»"
+      },
+      {
+        "fragment": "досвідчений наставник з індустрії",
+        "problem": "«Досвідчений» джерело не каже: «industry mentor», у формі — фахівець галузі, викладач тощо.",
+        "fix": "«або наставник із кіноіндустрії»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок у перекладах",
+        "fragment": "120 тисяч фунтів на перший повнометражний документальний фільм: дедлайн 22 січня",
+        "fix": "Український заголовок не змінювати. Для перекладів, наприклад: «UK's Whickers award offers £120,000 for a first feature documentary: deadline 22 January»."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує",
+        "fragment": "«Прийом закінчиться 22 січня о 12:00 за Гринвічем»",
+        "fix": "Розбіжність з 11:59 відома авторові, але в тексті лишено пізніший час. Оновити текст, поле deadline і цей пункт selfCheck."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що форма запитує, чи використовували ШІ в заявці або тизері.",
+        "why": "Корисна подробиця для аудиторії ProMedia; запитання обов'язкове."
+      },
+      {
+        "suggestion": "Додати, що одна людина може подати один проєкт на рік.",
+        "why": "Практичне обмеження з FAQ премії."
+      }
+    ],
+    "headlineOptions": [
+      "120 тисяч фунтів на перший повнометражний документальний фільм: дедлайн 22 січня",
+      "Британська премія дасть 120 тисяч фунтів на дебютний документальний фільм: дедлайн 22 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку whickers-children-of-honey.jpg переглянуто: силуети восьми людей, дехто з луками, на скелях на тлі низького сонця. Зображення відповідає темі, підпису й альт-тексту. Потрібне погодження саме цього файлу редактором.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.whickerawards.com/apply/film-and-tv/previous-winners/"
+      }
+    ]
+  }
+}
