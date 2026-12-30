@@ -1,0 +1,66 @@
+{
+  "slug": "anton-shekhovtsov",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Антон Шеховцов",
+    "en": "Anton Shekhovtsov"
+  },
+  "sort": {
+    "uk": "Шеховцов Антон",
+    "en": "Shekhovtsov Anton"
+  },
+  "role": {
+    "uk": "український політолог, дослідник російського впливу й ультраправих, директор Центру демократичної доброчесності у Відні",
+    "en": "Ukrainian political scientist, researcher of Russian influence and the far right, director of the Centre for Democratic Integrity in Vienna"
+  },
+  "summary": {
+    "uk": "Досліджує російський вплив у Європі та зв'язки Москви із західними ультраправими.",
+    "en": "Researches Russian influence in Europe and Moscow's ties with the Western far right."
+  },
+  "bio": {
+    "uk": "Антон Шеховцов народився в Севастополі. Здобув докторський ступінь в Університетському коледжі Лондона. Очолює Центр демократичної доброчесності у Відні, який заснував 2020 року разом з Андреасом Умландом, і є запрошеним професором Центральноєвропейського університету.\n\nАвтор книжок New Radical Right-Wing Parties in European Democracies (2011), Russia and the Western Far Right: Tango Noir (2017) і Russian Political Warfare (2023). Збірка Russia against Ukraine за його редакцією 2026 року була серед фіналістів Літературної премії Пітерсона."
+  },
+  "facts": [
+    [
+      "Народився",
+      "Севастополь"
+    ],
+    [
+      "Місце роботи",
+      "Центр демократичної доброчесності, Відень"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Shekhovtsov"
+    ],
+    "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Anton_Shekhovtsov_Peterson_Literary_Prize_Toronto_2026.jpg?width=500",
+    "author": "Mykola Swarnyk",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Anton_Shekhovtsov_Peterson_Literary_Prize_Toronto_2026.jpg",
+    "sourceName": "Вікісховище"
+  },
+  "sources": [
+    {
+      "title": "ICCT: Anton Shekhovtsov",
+      "url": "https://www.icct.nl/people/anton-shekhovtsov"
+    },
+    {
+      "title": "Kyiv Post: інтерв'ю з Антоном Шеховцовим",
+      "url": "https://www.kyivpost.com/uk/post/61748"
+    },
+    {
+      "title": "Peterson Literary Fund: фіналісти 2026 року",
+      "url": "https://peterson-fund.squarespace.com/press-releases/finalists-for-2026"
+    }
+  ],
+  "updated": "2026-12-30",
+  "nameEvidence": {
+    "url": "https://www.kyivpost.com/uk/post/61748",
+    "quote": "Антон Шеховцов — політолог, один із провідних світових дослідників радикальних правих сил у Європі"
+  }
+}
