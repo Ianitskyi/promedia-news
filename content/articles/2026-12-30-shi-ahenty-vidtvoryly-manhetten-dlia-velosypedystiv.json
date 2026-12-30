@@ -1,0 +1,78 @@
+{
+ "slug": "shi-ahenty-vidtvoryly-manhetten-dlia-velosypedystiv",
+ "title": "ШІ-агенти Claude відтворили Мангеттен, яким можна кататися на велосипеді",
+ "excerpt": "Понад сотня агентів написала код браузерної гри. Вулиці в ній справжні, а крамниці вигадані.",
+ "bodyMd": "У браузері можна безплатно покататися на велосипеді тривимірною копією Мангеттена, центрального району Нью-Йорка. Її створили ШІ-агенти.\n\nКод [гри](https://bikearoundnyc.com/) Ride a bike through New York написали понад сто ШІ-агентів — програм, які виконують доручені їм завдання. Доручив їм цю роботу **Анмол Тукрел**, співробітник американської компанії Anthropic, яка розробляє модель Claude. Так він випробовував її нову версію, Opus 5.6. Пан Анмол [показав гру в X](https://x.com/anmoltukrel/status/2135147978532737435) 21 грудня, у день виходу моделі.\n\nКожен агент мав вузьку ділянку: один займався лише деревами, інший перевірив усі 670 станцій велопрокату. Агенти також створили робота-велосипедиста, який їздив містом і шукав, де гравець може застрягнути. ==«Найкраще працюють крихітні завдання»==, — такий висновок пана Анмола [наводить](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/) блог компанії CellCog, яка продає ШІ-помічників на основі Claude. CellCog теж радить ділити роботу на частини, які легко перевірити. Кільком агентам доручили пришвидшити гру: чекати на старт доводилося 48 секунд, а стало менш ніж 20.\n\nКарту зібрали з відкритих даних, зокрема OpenStreetMap і міських реєстрів Нью-Йорка. Там, де даних бракує, гра домислює, а крамниці та їхні назви вигадані, [ідеться в описі джерел](https://bikenyc.netlify.app/credits/). Там же попереджають, що орієнтуватися за грою в справжньому місті не варто. Перехожі зображені менш детально, бо інакше, за словами пана Анмола, гра працювала б повільніше. Скільки коштувала розробка, пан Анмол не розкрив.\n\nПан Анмол радить грати на комп'ютері.\n\n---\n\n*За матеріалами [CellCog](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/), [Neon Gamewall](https://neongamewall.com/game/bike-around-nyc) та [опису джерел гри](https://bikenyc.netlify.app/credits/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Тому факти окремо перевірив ChatGPT — чатбот компанії-конкурента OpenAI. Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "штучний інтелект",
+  "Claude",
+  "Anthropic",
+  "відеоігри"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-30-v4",
+ "preparedAt": "2026-12-30",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«усі 670 станцій велопрокату», «48 секунд, а стало менш ніж 20» — https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/; «крамниці та їхні назви вигадані» — https://bikenyc.netlify.app/credits/. Відкрито обидві сторінки"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Висновок приписано джерелу: «такий висновок пана Анмола»; причину менш детальних перехожих — авторові: «за словами пана Анмола, гра працювала б повільніше»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Опис джерел самої гри https://bikenyc.netlify.app/credits/; на допис автора https://x.com/anmoltukrel/status/2135147978532737435 лише посилаємося, відкрити його не вдалося, його зміст — за https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено ШІ-агентів: «програм, які виконують доручені їм завдання»; Anthropic: «яка розробляє модель Claude»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "«Анмол Тукрел**, співробітник американської компанії Anthropic» — ім'я повністю в джерелах, посаду не підвищено"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Переказ власною структурою: «Кожен агент мав вузьку ділянку»"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/ride-a-bike-new-york-hra.jpg",
+  "sourceUrl": "https://bikenyc.netlify.app/files/ui__share-6bcde4f5d9.jpg",
+  "licence": "кадр гри, який її сайт дає для поширення в соцмережах, у новині про цю гру",
+  "alt": "Кадр із гри: вид з-за керма велосипеда на П'яту авеню й Флетайрон-білдинг",
+  "caption": {
+   "uk": "Кадр із гри Ride a bike through New York. Зображення: [сайт гри](https://bikearoundnyc.com/).",
+   "en": "Screenshot from the game Ride a bike through New York. Image: [game website](https://bikearoundnyc.com/).",
+   "crh": "Ride a bike through New York oyunından kadr. Resim: [oyun saytı](https://bikearoundnyc.com/)."
+  },
+  "altEn": "Game screenshot: view over a bicycle's handlebars of Fifth Avenue and the Flatiron Building",
+  "altCrh": "Oyundan kadr: velosiped rulinden Beşinci avenü ve Flatiron binasına baqış"
+ },
+ "coverApproval": {
+  "by": "Андрій Яніцький",
+  "at": "2026-12-30T23:08:00+02:00",
+  "file": "/img/news/ride-a-bike-new-york-hra.jpg",
+  "quote": "роби"
+ },
+ "titleEn": "Claude AI agents recreate New York's Manhattan as an online bike ride",
+ "excerptEn": "More than a hundred agents wrote the code for the browser game. Its streets are real, but the shops are made up.",
+ "bodyMdEn": "You can now cycle for free in your browser through a three-dimensional copy of Manhattan, the central district of New York. It was created by AI agents.\n\nThe code for [the game](https://bikearoundnyc.com/), Ride a bike through New York, was written by more than a hundred AI agents: programs that carry out the tasks they are given. The job was set by **Anmol Tukrel**, who works at Anthropic, the US company that develops the Claude model. It was his way of testing the new version, Opus 5.6. Mr Tukrel [presented the game on X](https://x.com/anmoltukrel/status/2135147978532737435) on 21 December, the day the model was released.\n\nEach agent had a narrow assignment: one worked only on trees, while another checked all 670 bike-share stations. The agents also built a robot cyclist that rode around the city looking for places where a player might get stuck. ==“Tiny jobs work best”== is the conclusion Mr Tukrel reached, [according to](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/) the blog of CellCog, a company that sells AI assistants based on Claude. CellCog likewise advises splitting work into parts that are easy to check. Several agents were told to make the game faster: the wait before starting fell from 48 seconds to less than 20.\n\nThe map was assembled from open data, including OpenStreetMap and New York City records. Where data is missing, the game guesses, and the shops and their names are invented, [the game's credits page says](https://bikenyc.netlify.app/credits/). The same page warns against using the game to find your way around the real city. Passers-by are shown in less detail because otherwise, Mr Tukrel says, the game would run more slowly. He has not disclosed how much it cost to develop.\n\nMr Tukrel recommends playing on a computer.\n\n---\n\n*Screenshot from the game Ride a bike through New York. Image: [game website](https://bikearoundnyc.com/).*\n\n*Based on material from [CellCog](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/), [Neon Gamewall](https://neongamewall.com/game/bike-around-nyc) and [the game's credits page](https://bikenyc.netlify.app/credits/).*\n\n*This text was generated automatically to a brief from the NGO ProMedia and translated using Claude, a product of Anthropic, the company this story is about. For this reason, the facts were checked separately by ChatGPT, a chatbot from the rival company OpenAI. The decision to publish was made by Andrii Ianitskyi.*",
+ "titleCrh": "Claude suniy zekâ agentleri Nyu-Yorktaki Manhettenni velosiped oyunı içün yarattı",
+ "excerptCrh": "Yüzden ziyade agent brauzer oyunınıñ kodunı yazdı. Soqaqlar aqiqiy, tükânlar ise uydurma.",
+ "bodyMdCrh": "Brauzerde Nyu-Yorknıñ merkeziy rayonı olğan Manhettenniñ üç ölçülü kopiyası boyunca velosipedde bedava kezmek mümkün. Onı suniy zekâ agentleri yarattı.\n\nRide a bike through New York [oyunınıñ](https://bikearoundnyc.com/) kodunı yüzden ziyade suniy zekâ agenti yazdı. Agentler — özlerine berilgen vazifelerni becergen programmalardır. Bu işni olarğa Claude modelini işlep çıqarğan Amerikan Anthropic şirketiniñ hadimi **Anmol Tukrel** berdi. Böyleliknen o, modelniñ yañı Opus 5.6 versiyasını sınadı. Anmol bey [oyunnı X’te kösterdi](https://x.com/anmoltukrel/status/2135147978532737435) 21 dekabrde, model çıqqan künü.\n\nEr bir agentniñ tar vazifesi bar edi: biri tek tereklernen oğraştı, digeri velosiped kirasınıñ 670 stantsiyasını teşkerdi. Agentler robot-velosipedçi de yarattı: o, şeerde kezip, oyuncı qayda tıqılıp qala bilecegini qıdırdı. ==«Eñ yahşısı — ufaçıq vazifeler»==, — Anmol beyniñ bu neticesini Claude esasında suniy zekâ yardımcılarını satqan CellCog şirketiniñ blogı [ketire](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/). CellCog da işni qolay teşkerilgen qısımlarğa bölmege tevsiye ete. Bir qaç agentke oyunnı tezleştirmek avale etildi: başlanuvnı beklev 48 saniyeden 20 saniyeden azğa endi.\n\nHarita açıq malümattan, şu cümleden OpenStreetMap ve Nyu-York şeer reyestrlerinden toplandı. Malümat yetişmegen yerde oyun tahmin ete, tükânlar ve olarnıñ adları ise uydurma, [dep yazıla oyun menbalarınıñ tarifinde](https://bikenyc.netlify.app/credits/). Anda aqiqiy şeerde oyunğa köre yol tapmağa tırışmamaq kerekligi de aytıla. Yolcular daa az tafsilâtlı kösterilgen, çünki aksi alda, Anmol beyniñ sözlerine köre, oyun yavaşça çalışır edi. Oyunnı yaratuv qaça tüşkenini Anmol bey açıqlamadı.\n\nAnmol bey kompyuterde oynamağa tevsiye ete.\n\n---\n\n*Ride a bike through New York oyunından kadr. Resim: [oyun saytı](https://bikearoundnyc.com/).*\n\n*[CellCog](https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/), [Neon Gamewall](https://neongamewall.com/game/bike-around-nyc) ve [oyun menbalarınıñ tarifi](https://bikenyc.netlify.app/credits/) malzemeleri esasında.*\n\n*Bu metin «ProMedia» İCT teknik vazifesi boyunca, haberde bahsi keçken Anthropic şirketiniñ mahsulatı olğan Claude yardımınen avtomatik şekilde azırlandı ve tercime etildi. Bunıñ içün faktlarnı reqip OpenAI şirketiniñ ChatGPT çatbotı ayrıca teşkerdi. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+ "decision": "Andrii Ianitskyi",
+ "approvedBy": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "at": "2026-12-30T23:47:00+02:00",
+  "quote": "23:08 «роби» (текст, обкладинка, фактчек); 23:43 «добре» — на питання «Погоджуєте новий заголовок, текст після правок і публікацію на news.promedia.report 31 грудня о 17:00 або в наступне вільне вікно, якщо ChatGPT не знайде серйозних помилок?»; 23:47 «дощволяю» — на перелік правок після ChatGPT, переклади, запис погодження й вихід 31 грудня о 17:00 або в наступне вільне вікно",
+  "session": "claude.ai, проєкт ProMedia News"
+ },
+ "publishAt": "2026-12-31T21:00:00+02:00"
+}
