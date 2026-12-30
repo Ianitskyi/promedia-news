@@ -6132,6 +6132,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "le-monde-diplomatique",
+    "tag": "Le Monde diplomatique",
+    "aliases": [],
+    "group": "intl",
+    "kind": "newspaper",
+    "country": "Франція",
+    "name": {
+      "uk": "Le Monde diplomatique",
+      "en": "Le Monde diplomatique"
+    },
+    "type": {
+      "uk": "французький місячник",
+      "en": "French monthly"
+    },
+    "summary": {
+      "uk": "Французький місячник, заснований 1954 року; входить до групи Le Monde.",
+      "en": "French monthly founded in 1954; part of the Le Monde group."
+    }
+  },
+  {
     "slug": "le-parisien",
     "tag": "Le Parisien",
     "aliases": [

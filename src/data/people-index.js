@@ -5663,6 +5663,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "evgeny-morozov",
+    "tag": "Євген Морозов",
+    "aliases": [
+      "Evgeny Morozov"
+    ],
+    "name": {
+      "uk": "Євген Морозов",
+      "en": "Evgeny Morozov"
+    },
+    "role": {
+      "uk": "білорусько-італійський письменник і дослідник технологій, засновник The Syllabus",
+      "en": "Belarusian-Italian writer and technology researcher, founder of The Syllabus"
+    },
+    "summary": {
+      "uk": "Вивчає зв'язок технологій і політики; автор книжки The Net Delusion.",
+      "en": "Studies how technology and politics are linked; author of The Net Delusion."
+    }
+  },
+  {
     "slug": "yevhen-khaldei",
     "tag": "Євген Халдей",
     "aliases": [

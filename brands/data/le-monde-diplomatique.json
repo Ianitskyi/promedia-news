@@ -1,0 +1,41 @@
+{
+  "slug": "le-monde-diplomatique",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Le Monde diplomatique",
+    "en": "Le Monde diplomatique"
+  },
+  "sort": {
+    "uk": "Monde diplomatique",
+    "en": "Monde diplomatique"
+  },
+  "type": {
+    "uk": "французький місячник",
+    "en": "French monthly"
+  },
+  "summary": {
+    "uk": "Французький місячник, заснований 1954 року; входить до групи Le Monde.",
+    "en": "French monthly founded in 1954; part of the Le Monde group."
+  },
+  "bio": {
+    "uk": "Le Monde diplomatique — французький місячник, заснований 1954 року. Входить до групи Le Monde. Має видання іншими мовами, зокрема у Бразилії.",
+    "en": "Le Monde diplomatique is a French monthly founded in 1954. It is part of the Le Monde group and has editions in other languages, including one in Brazil."
+  },
+  "website": "https://www.monde-diplomatique.fr/",
+  "wiki": [
+    "en:Le Monde diplomatique"
+  ],
+  "sources": [
+    {
+      "title": "Le Monde Diplomatique Brasil",
+      "url": "https://diplomatique.org.br/a-soberania-como-mercadoria-norte-americana/"
+    },
+    {
+      "title": "Дослідник розкритикував ідею цифрового суверенітету",
+      "url": "https://news.promedia.report/article/doslidnyk-rozkrytykuvav-ideiu-tsyfrovoho-suverenitetu"
+    }
+  ],
+  "updated": "2026-12-30"
+}

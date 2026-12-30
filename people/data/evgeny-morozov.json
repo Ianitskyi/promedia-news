@@ -1,0 +1,58 @@
+{
+  "slug": "evgeny-morozov",
+  "group": "intl",
+  "country": "Білорусь",
+  "kind": "writer",
+  "name": {
+    "uk": "Євген Морозов",
+    "en": "Evgeny Morozov"
+  },
+  "sort": {
+    "uk": "Морозов Євген",
+    "en": "Morozov Evgeny"
+  },
+  "aliases": [
+    "Evgeny Morozov"
+  ],
+  "role": {
+    "uk": "білорусько-італійський письменник і дослідник технологій, засновник The Syllabus",
+    "en": "Belarusian-Italian writer and technology researcher, founder of The Syllabus"
+  },
+  "summary": {
+    "uk": "Вивчає зв'язок технологій і політики; автор книжки The Net Delusion.",
+    "en": "Studies how technology and politics are linked; author of The Net Delusion."
+  },
+  "bio": {
+    "uk": "Євген Морозов — письменник і дослідник технологій. Докторський ступінь з історії науки здобув у Гарварді, був запрошеним дослідником у Стенфорді та Джорджтауні. Автор книжок The Net Delusion і To Save Everything, Click Here та подкастів The Santiago Boys і A Sense of Rebellion.\n\nЗаснував некомерційний сервіс добору знань The Syllabus. Пише, зокрема, для Le Monde diplomatique.",
+    "en": "Evgeny Morozov is a writer and technology researcher. He holds a PhD in the history of science from Harvard and has been a visiting scholar at Stanford and Georgetown. He is the author of The Net Delusion and To Save Everything, Click Here, and of the podcasts The Santiago Boys and A Sense of Rebellion.\n\nHe founded The Syllabus, a non-profit knowledge curation service. His outlets include Le Monde diplomatique."
+  },
+  "facts": [
+    [
+      "Книжки",
+      "The Net Delusion; To Save Everything, Click Here"
+    ],
+    [
+      "Проєкт",
+      "The Syllabus"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Сайт Євгена Морозова",
+      "url": "https://evgenymorozov.net/"
+    },
+    {
+      "title": "LSE: Socialism after AI",
+      "url": "https://www.lse.ac.uk/events/ai-socialism"
+    },
+    {
+      "title": "Дослідник розкритикував ідею цифрового суверенітету",
+      "url": "https://news.promedia.report/article/doslidnyk-rozkrytykuvav-ideiu-tsyfrovoho-suverenitetu"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.lse.ac.uk/events/ai-socialism",
+    "quote": "Evgeny Morozov is a Belarusian and Italian writer, researcher, and intellectual"
+  },
+  "updated": "2026-12-30"
+}
