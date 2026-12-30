@@ -1,0 +1,62 @@
+{
+  "slug": "sens",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "publisher",
+  "name": {
+    "uk": "Сенс",
+    "en": "Sens"
+  },
+  "sort": {
+    "uk": "Сенс",
+    "en": "Sens"
+  },
+  "aliases": [
+    "книгарня «Сенс»",
+    "видавництво «Сенс»"
+  ],
+  "match": [
+    "«Сенс»",
+    "«Сенсу»",
+    "«Сенсом»",
+    "«Сенсі»"
+  ],
+  "type": {
+    "uk": "українська мережа книгарень і видавництво",
+    "en": "Ukrainian bookshop chain and publisher"
+  },
+  "summary": {
+    "uk": "Мережа книгарень-кав'ярень, яка працює з 2021 року в Києві, Івано-Франківську та Львові. У 2026 році запустила власне видавництво.",
+    "en": "A chain of bookshop cafés operating since 2021 in Kyiv, Ivano-Frankivsk and Lviv. In 2026 it launched its own publishing house."
+  },
+  "bio": {
+    "uk": "«Сенс» — українська мережа книгарень-кав'ярень, яку заснував підприємець Олексій Ерінчак. Перша відкрилася в грудні 2021 року біля станції метро «Арсенальна» в Києві, друга — у лютому 2024 року на Хрещатику. Згодом книгарні з'явилися в Івано-Франківську та Львові.\n\nУ листопаді 2026 року зареєстровано видавництво «Сенс», а в грудні мережа оголосила про його запуск. Серед перших книжок — «Дроноцентризм» Сергія Стерненка та «Чудове покоління» Джонатана Гайдта й Кетрін Прайс.",
+    "en": "Sens is a Ukrainian chain of bookshop cafés founded by entrepreneur Oleksii Erinchak. The first opened in December 2021 near Arsenalna metro station in Kyiv, and the second in February 2024 on Khreshchatyk, the city's main street. Shops in Ivano-Frankivsk and Lviv followed.\n\nThe Sens publishing house was registered in November 2026, and the chain announced its launch in December. Its first books include Dronotsentryzm (Drone-centrism) by Serhii Sternenko and The Amazing Generation by Jonathan Haidt and Catherine Price."
+  },
+  "facts": [
+    [
+      "Засновник",
+      "Олексій Ерінчак"
+    ],
+    [
+      "Перша книгарня",
+      "грудень 2021, Київ"
+    ]
+  ],
+  "website": "https://sens.in.ua/",
+  "sources": [
+    {
+      "title": "Читомо: «Сенс» запускає власне видавництво, у планах — книжка Стерненка",
+      "url": "https://chytomo.com/sens-zapuskaie-vlasne-vydavnytstvo-u-planakh-knyzhka-sternenka/"
+    },
+    {
+      "title": "NV: Мережа книгарень Сенс запускає власне видавництво",
+      "url": "https://nv.ua/ukr/kultura/merezha-knigaren-sens-zapuskaye-vlasne-vidavnictvo-pershim-vidannyam-stane-dronocentrizm-sternenka-50666968.html"
+    },
+    {
+      "title": "Суспільне Культура: «Сенс» запускає видавництво, 10.12.2026",
+      "url": "https://suspilne.media/culture/1463585-sens-zapuskae-vidavnictvo-odnieu-z-persih-vijde-knizka-sergia-sternenka/"
+    }
+  ],
+  "updated": "2026-12-30"
+}

@@ -43,26 +43,6 @@ export const BRANDS = [
     }
   },
   {
-    "slug": "ridnyi-krai-verkhnii-rohachyk",
-    "tag": "Рідний край (Верхній Рогачик)",
-    "aliases": [],
-    "group": "ua",
-    "kind": "newspaper",
-    "country": "Україна",
-    "name": {
-      "uk": "Рідний край (Верхній Рогачик)",
-      "en": "Ridnyi Krai (Verkhnii Rohachyk)"
-    },
-    "type": {
-      "uk": "українська районна газета",
-      "en": "Ukrainian district newspaper"
-    },
-    "summary": {
-      "uk": "Газета Верхнього Рогачика на Херсонщині, яка перестала виходити незадовго до повномасштабного вторгнення.",
-      "en": "Newspaper of Verkhnii Rohachyk in Ukraine's Kherson region that ceased publication shortly before the full-scale invasion."
-    }
-  },
-  {
     "slug": "sid-fm",
     "tag": "«СіД FM»",
     "aliases": [
@@ -2079,6 +2059,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "ridnyi-krai-verkhnii-rohachyk",
+    "tag": "Рідний край (Верхній Рогачик)",
+    "aliases": [],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Рідний край (Верхній Рогачик)",
+      "en": "Ridnyi Krai (Verkhnii Rohachyk)"
+    },
+    "type": {
+      "uk": "українська районна газета",
+      "en": "Ukrainian district newspaper"
+    },
+    "summary": {
+      "uk": "Газета Верхнього Рогачика на Херсонщині, яка перестала виходити незадовго до повномасштабного вторгнення.",
+      "en": "Newspaper of Verkhnii Rohachyk in Ukraine's Kherson region that ceased publication shortly before the full-scale invasion."
+    }
+  },
+  {
     "slug": "rozbudova-natsii",
     "tag": "Розбудова нації",
     "aliases": [
@@ -2163,6 +2163,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Онлайн-радіо з українською музикою, яке Тетяна Волошина запустила власним коштом у Геттінгені.",
       "en": "Online radio with Ukrainian music launched with her own money by Tetiana Voloshyna in Göttingen."
+    }
+  },
+  {
+    "slug": "sens",
+    "tag": "Сенс",
+    "aliases": [
+      "книгарня «Сенс»",
+      "видавництво «Сенс»"
+    ],
+    "group": "ua",
+    "kind": "publisher",
+    "country": "Україна",
+    "name": {
+      "uk": "Сенс",
+      "en": "Sens"
+    },
+    "type": {
+      "uk": "українська мережа книгарень і видавництво",
+      "en": "Ukrainian bookshop chain and publisher"
+    },
+    "summary": {
+      "uk": "Мережа книгарень-кав'ярень, яка працює з 2021 року в Києві, Івано-Франківську та Львові. У 2026 році запустила власне видавництво.",
+      "en": "A chain of bookshop cafés operating since 2021 in Kyiv, Ivano-Frankivsk and Lviv. In 2026 it launched its own publishing house."
     }
   },
   {

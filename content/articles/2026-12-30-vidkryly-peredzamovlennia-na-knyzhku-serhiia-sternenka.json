@@ -7,7 +7,8 @@
     "Новини",
     "книжки",
     "дрони",
-    "Сергій Стерненко"
+    "Сергій Стерненко",
+    "Сенс"
   ],
   "cover": {
     "url": "/img/news/sternenko-dronotsentryzm-knyzhka.jpg",
@@ -65,5 +66,6 @@
     "coverApproval": "/img/news/sternenko-dronotsentryzm-knyzhka.jpg: показано файлом у чаті й на сторінці перегляду, погоджено разом із текстом — «Роби» (13:13)",
     "session": "https://claude.ai/code/session_01Xiv7Ed8QC8fBe2MViiemAT"
   },
-  "publishAt": "2026-12-30T17:00:00+02:00"
+  "publishAt": "2026-12-30T17:00:00+02:00",
+  "revision": "2026-12-30-v2-brand-sens"
 }
