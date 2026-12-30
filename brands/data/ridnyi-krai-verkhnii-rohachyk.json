@@ -1,0 +1,43 @@
+{
+  "slug": "ridnyi-krai-verkhnii-rohachyk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Рідний край (Верхній Рогачик)",
+    "en": "Ridnyi Krai (Verkhnii Rohachyk)"
+  },
+  "sort": {
+    "uk": "Рідний край (Верхній Рогачик)",
+    "en": "Ridnyi Krai (Verkhnii Rohachyk)"
+  },
+  "aliases": [],
+  "type": {
+    "uk": "українська районна газета",
+    "en": "Ukrainian district newspaper"
+  },
+  "summary": {
+    "uk": "Газета Верхнього Рогачика на Херсонщині, яка перестала виходити незадовго до повномасштабного вторгнення.",
+    "en": "Newspaper of Verkhnii Rohachyk in Ukraine's Kherson region that ceased publication shortly before the full-scale invasion."
+  },
+  "bio": {
+    "uk": "«Рідний край» — районна газета Верхнього Рогачика, селища в Каховському районі Херсонської області. Редакцію очолювала Світлана Лащенко.\n\nГазета перестала виходити незадовго до повномасштабного вторгнення Росії. Товариство, яке її видавало, ліквідовується з вересня 2021 року. Наприкінці жовтня 2026 року, за даними Центру журналістських розслідувань, пані Світлану затримала російська ФСБ."
+  },
+  "facts": [
+    [
+      "Редакторка",
+      "Світлана Лащенко"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Центр журналістських розслідувань, 29.12.2026",
+      "url": "https://investigator.org.ua/ua/news-2/pivden/288541/"
+    },
+    {
+      "title": "Сайт Верхньорогачицької громади, 05.08.2021",
+      "url": "https://verhnorogachitska-rada.gov.ua/news/1628168827/"
+    }
+  ],
+  "updated": "2026-12-30"
+}

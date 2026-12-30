@@ -3276,6 +3276,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "hennadii-osmak",
+    "tag": "Геннадій Осьмак",
+    "aliases": [],
+    "name": {
+      "uk": "Геннадій Осьмак",
+      "en": "Hennadii Osmak"
+    },
+    "role": {
+      "uk": "журналіст, колишній головний редактор видання «Новий візит» (Генічеськ)",
+      "en": "Journalist, former editor-in-chief of Novyi Vizyt (Henichesk)"
+    },
+    "summary": {
+      "uk": "Журналіст із Генічеська, якого Росія утримує в колонії.",
+      "en": "Journalist from Henichesk, Ukraine, held by Russia in a penal colony."
+    }
+  },
+  {
     "slug": "henry-crabb-robinson",
     "tag": "Генрі Крабб Робінсон",
     "aliases": [],
@@ -12331,6 +12348,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Південноафриканська фітнес-інфлюенсерка, відома як FitnessBunnie. В Instagram за нею стежили близько 2,4 мільйона людей.",
       "en": "South African fitness influencer known as FitnessBunnie, with about 2.4 million Instagram followers."
+    }
+  },
+  {
+    "slug": "svitlana-lashchenko",
+    "tag": "Світлана Лащенко",
+    "aliases": [],
+    "name": {
+      "uk": "Світлана Лащенко",
+      "en": "Svitlana Lashchenko"
+    },
+    "role": {
+      "uk": "редакторка районної газети «Рідний край» (Верхній Рогачик, Херсонщина)",
+      "en": "Editor of the district newspaper Ridnyi Krai (Verkhnii Rohachyk, Kherson region)"
+    },
+    "summary": {
+      "uk": "Редакторка газети з Херсонщини, яку затримала російська ФСБ.",
+      "en": "Newspaper editor from Ukraine's Kherson region detained by Russia's FSB."
     }
   },
   {

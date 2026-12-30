@@ -1,0 +1,52 @@
+{
+  "slug": "hennadii-osmak",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Геннадій Осьмак",
+    "en": "Hennadii Osmak"
+  },
+  "nameEvidence": {
+    "url": "https://imi.org.ua/monitorings/ukrayinski-zhurnalisty-u-poloni-rosiyi-aktualnyj-spysok-i64223",
+    "quote": "Геннадій Осьмак"
+  },
+  "sort": {
+    "uk": "Осьмак Геннадій",
+    "en": "Osmak Hennadii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "журналіст, колишній головний редактор видання «Новий візит» (Генічеськ)",
+    "en": "Journalist, former editor-in-chief of Novyi Vizyt (Henichesk)"
+  },
+  "summary": {
+    "uk": "Журналіст із Генічеська, якого Росія утримує в колонії.",
+    "en": "Journalist from Henichesk, Ukraine, held by Russia in a penal colony."
+  },
+  "bio": {
+    "uk": "Геннадій Осьмак до повномасштабного вторгнення був головним редактором генічеського видання «Новий візит».\n\n6 березня 2024 року російські силовики затримали його в окупованому Генічеську. За даними Інституту масової інформації, журналіста катували. У серпні 2024 року окупаційний суд засудив його до трьох років і двох місяців колонії. Його звинуватили в участі в кримськотатарському батальйоні імені Номана Челебіджихана.",
+    "en": "Before the full-scale invasion, Hennadii Osmak was editor-in-chief of Novyi Vizyt, a news outlet in Henichesk, Ukraine.\n\nRussian security forces detained him in occupied Henichesk on 6 March 2024. According to the Institute of Mass Information, he was tortured. In August 2024 an occupation court sentenced him to three years and two months in a penal colony. He was accused of taking part in the Noman Çelebicihan Crimean Tatar battalion."
+  },
+  "facts": [
+    [
+      "Видання",
+      "«Новий візит»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "Інститут масової інформації: українські журналісти в полоні Росії",
+      "url": "https://imi.org.ua/monitorings/ukrayinski-zhurnalisty-u-poloni-rosiyi-aktualnyj-spysok-i64223"
+    },
+    {
+      "title": "Центр журналістських розслідувань, 07.03.2024",
+      "url": "https://investigator.org.ua/ua/news-2/pivden/264838/"
+    }
+  ],
+  "updated": "2026-12-30",
+  "kind": "journalist"
+}

@@ -1,0 +1,52 @@
+{
+  "slug": "svitlana-lashchenko",
+  "group": "ua",
+  "country": "Україна",
+  "name": {
+    "uk": "Світлана Лащенко",
+    "en": "Svitlana Lashchenko"
+  },
+  "nameEvidence": {
+    "url": "https://investigator.org.ua/ua/news-2/pivden/288541/",
+    "quote": "Світлана Лащенко, фото 2021 року з відкритих джерел"
+  },
+  "sort": {
+    "uk": "Лащенко Світлана",
+    "en": "Lashchenko Svitlana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "редакторка районної газети «Рідний край» (Верхній Рогачик, Херсонщина)",
+    "en": "Editor of the district newspaper Ridnyi Krai (Verkhnii Rohachyk, Kherson region)"
+  },
+  "summary": {
+    "uk": "Редакторка газети з Херсонщини, яку затримала російська ФСБ.",
+    "en": "Newspaper editor from Ukraine's Kherson region detained by Russia's FSB."
+  },
+  "bio": {
+    "uk": "Світлана Лащенко очолювала редакцію районної газети «Рідний край» у Верхньому Рогачику на Херсонщині. 2020 року її обрали депутаткою Верхньорогачицької селищної ради.\n\nНаприкінці жовтня 2026 року, за даними Центру журналістських розслідувань, її затримала російська ФСБ на блокпосту перед окупованим Генічеськом. Окупанти звинувачують її в державній зраді.",
+    "en": "Svitlana Lashchenko headed the newsroom of Ridnyi Krai, a district newspaper in Verkhnii Rohachyk in Ukraine's Kherson region. In 2020 she was elected to the Verkhnii Rohachyk settlement council.\n\nAccording to the Center for Journalist Investigations, Russia's FSB detained her in late October 2026 at a checkpoint outside occupied Henichesk. The occupation authorities accuse her of treason."
+  },
+  "facts": [
+    [
+      "Видання",
+      "«Рідний край»"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": []
+  },
+  "sources": [
+    {
+      "title": "Центр журналістських розслідувань, 29.12.2026",
+      "url": "https://investigator.org.ua/ua/news-2/pivden/288541/"
+    },
+    {
+      "title": "Сайт Верхньорогачицької громади: депутати, 05.08.2021",
+      "url": "https://verhnorogachitska-rada.gov.ua/news/1628168827/"
+    }
+  ],
+  "updated": "2026-12-30",
+  "kind": "journalist"
+}
