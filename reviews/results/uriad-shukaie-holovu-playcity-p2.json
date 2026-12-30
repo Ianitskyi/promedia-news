@@ -1,0 +1,91 @@
+{
+  "slug": "uriad-shukaie-holovu-playcity",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T17:32:37.173Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Помилку першого проходу про слова Олексія Томашука виправлено правильно, посилання на першоджерела замінено. Фактичних помилок не знайдено. Лишилася одна дрібна правка: речення про позицію Tribuna неясне («та публікація» ні на що не вказує), а аргументи звучали в суді від імені позивача, а не від редакції.",
+    "factCheck": [
+      {
+        "claim": "Томашук визнав, що реклама казино в Telegram і далі виходить без вікового фільтра, а штрафів за це агентство не виписувало",
+        "status": "confirmed",
+        "evidence": "На запитання, чи рекламу продовжують показувати, представник PlayCity відповів «Так»; на запитання про штрафи — «Ми їх за це не штрафували». Кого означає «їх», прямо не сказано; з контексту — компанії, що продають рекламу Telegram Ads. Нове формулювання не приписує зайвого.",
+        "sourceUrl": "https://dev.ua/news/playcityzheleznyak-1795173299",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні власник Tribuna отримав другий штраф, 5,2 млн грн; перший, 4,8 млн грн, перша інстанція залишила чинним, подано апеляцію",
+        "status": "confirmed",
+        "evidence": "Допис PlayCity: ТОВ «Спорт Сьогодні», друга санкція; апеляція стосується першого штрафу. Дати на сторінці допису не видно; 26 жовтня 2026 року підтверджує Forbes Ukraine: https://forbes.ua/news/playcity-ostrafuvalo-vlasnika-saitu-tribuna-na-52-mln-grn-za-reklamu-nelegalnix-azartnix-igor-26102026-43260",
+        "sourceUrl": "https://t.me/playcityukr/249",
+        "fix": ""
+      },
+      {
+        "claim": "Редакція казала, що та публікація була довідковою, а не рекламною, і що такий штраф шкодить свободі медіа",
+        "status": "confirmed",
+        "evidence": "Зміст аргументів збігається й стосується першого штрафу. Але dev.ua передає позицію позивача в суді (ТОВ «Спорт Сьогодні»), а не слова редакції.",
+        "sourceUrl": "https://dev.ua/news/pleisiti-1776863859",
+        "fix": "У суді видання [доводило](https://dev.ua/news/pleisiti-1776863859), що його публікація була довідковою, а не рекламною, і що такий штраф шкодить свободі медіа."
+      },
+      {
+        "claim": "22 рішення на понад 103,5 млн грн станом на вересень 2026 року",
+        "status": "confirmed",
+        "evidence": "Дані PlayCity на запит LIGA.net.",
+        "sourceUrl": "https://biz.liga.net/ua/other-industries/article/poliuvannia-na-bloheriv-iak-rehuliator-playcity-vypysuie-milyonni-shtrafy-za-reklamu-kazyno",
+        "fix": ""
+      },
+      {
+        "claim": "Штраф 4,8 млн грн оскаржує і dev.ua",
+        "status": "confirmed",
+        "evidence": "Позов відхилено в серпні 2026 року, подано апеляцію. Звірено за новиною ProMedia і dev.ua.",
+        "sourceUrl": "https://news.promedia.report/article/reklama-kazyno-v-telegram-bez-vikovoho-filtra-playcity-ne-shtrafuie",
+        "fix": ""
+      },
+      {
+        "claim": "Розпорядження № 1414-р від 24 грудня, конкурс із 28 грудня",
+        "status": "confirmed",
+        "evidence": "Збігається.",
+        "sourceUrl": "https://www.kmu.gov.ua/npas/pro-oholoshennia-konkursu-na-zainiattia-posady-holovy-derzhavnoho-ahentstva-ukrainy-t241226",
+        "fix": ""
+      },
+      {
+        "claim": "Строки, вимоги, п'ять років, 80 036 грн, 77 працівників, бюджет 80,8 і 179,8 млн грн",
+        "status": "confirmed",
+        "evidence": "Збігається з умовами конкурсу.",
+        "sourceUrl": "https://www.kmu.gov.ua/storage/app/uploads/public/6b3/298/68d/6b329868d2143194734267.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Новіков подав у відставку в липні, уряд прийняв її 26 серпня; обов'язки виконує колишній заступник Томашук",
+        "status": "confirmed",
+        "evidence": "Збігається.",
+        "sourceUrl": "https://forbes.ua/news/kabmin-priynyav-vidstavku-golovi-playcity-pislya-roku-roboti-regulyator-timchasovo-ocholit-oleksiy-tomashuk-27082026-41488",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Редакція казала, що та публікація була довідковою, а не рекламною",
+        "problem": "Жодної публікації перед цим не згадано, тож «та публікація» незрозуміла.",
+        "fix": "У суді видання [доводило](https://dev.ua/news/pleisiti-1776863859), що його публікація була довідковою, а не рекламною, і що такий штраф шкодить свободі медіа."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях",
+        "fragment": "Уряд шукає голову агентства, яке штрафує медіа за рекламу казино",
+        "fix": "Український заголовок не змінювати. У перекладах назвати Україну: «Ukraine seeks head of agency that fines media over casino ads»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Уряд шукає голову агентства, яке штрафує медіа за рекламу казино"
+    ],
+    "illustration": []
+  }
+}
