@@ -10574,6 +10574,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksii-nabozhniak",
+    "tag": "Олексій Набожняк",
+    "aliases": [],
+    "name": {
+      "uk": "Олексій Набожняк",
+      "en": "Oleksii Nabozhniak"
+    },
+    "role": {
+      "uk": "OSINT-фахівець, журналіст",
+      "en": "OSINT specialist and journalist"
+    },
+    "summary": {
+      "uk": "OSINT-фахівець Міжнародної організації права розвитку, журналіст і викладач журналістики.",
+      "en": "OSINT specialist at the International Development Law Organization, journalist and journalism lecturer."
+    }
+  },
+  {
     "slug": "oleksii-panych",
     "tag": "Олексій Панич",
     "aliases": [
