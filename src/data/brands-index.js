@@ -2313,26 +2313,6 @@ export const BRANDS = [
     }
   },
   {
-    "slug": "sport-sohodni",
-    "tag": "Спорт сьогодні",
-    "aliases": [],
-    "group": "ua",
-    "kind": "online",
-    "country": "Україна",
-    "name": {
-      "uk": "Спорт сьогодні",
-      "en": "Sport Today"
-    },
-    "type": {
-      "uk": "українське спортивне медіа",
-      "en": "Ukrainian sports outlet"
-    },
-    "summary": {
-      "uk": "Українське спортивне медіа.",
-      "en": "Ukrainian sports outlet."
-    }
-  },
-  {
     "slug": "sudovo-yurydychna-hazeta",
     "tag": "Судово-юридична газета",
     "aliases": [],
@@ -9304,6 +9284,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Українське представництво глобального антикорупційного руху Transparency International: аналітика, адвокація реформ, моніторинг публічних закупівель і прозорості міст.",
       "en": "The Ukrainian chapter of the global anti-corruption movement Transparency International: analysis, reform advocacy, monitoring of public procurement and city transparency."
+    }
+  },
+  {
+    "slug": "sport-sohodni",
+    "tag": "Tribuna",
+    "aliases": [
+      "Tribuna.com",
+      "Спорт сьогодні"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Tribuna",
+      "en": "Tribuna"
+    },
+    "type": {
+      "uk": "українське спортивне медіа",
+      "en": "Ukrainian sports outlet"
+    },
+    "summary": {
+      "uk": "Спортивне медіа, засноване в Україні. Працює з 2010 року.",
+      "en": "Sports outlet founded in Ukraine. It has been running since 2010."
     }
   },
   {

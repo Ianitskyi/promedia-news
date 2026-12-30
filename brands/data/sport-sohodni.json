@@ -4,14 +4,17 @@
   "country": "Україна",
   "kind": "online",
   "name": {
-    "uk": "Спорт сьогодні",
-    "en": "Sport Today"
+    "uk": "Tribuna",
+    "en": "Tribuna"
   },
   "sort": {
-    "uk": "Спорт сьогодні",
-    "en": "Sport Today"
+    "uk": "Tribuna",
+    "en": "Tribuna"
   },
   "match": [
+    "Tribuna.com",
+    "спортивне видання Tribuna",
+    "sports outlet Tribuna",
     "«Спорт сьогодні»"
   ],
   "type": {
@@ -19,12 +22,30 @@
     "en": "Ukrainian sports outlet"
   },
   "summary": {
-    "uk": "Українське спортивне медіа.",
-    "en": "Ukrainian sports outlet."
+    "uk": "Спортивне медіа, засноване в Україні. Працює з 2010 року.",
+    "en": "Sports outlet founded in Ukraine. It has been running since 2010."
   },
   "bio": {
-    "uk": "За даними «Детектора медіа», станом на квітень 2026 року «Спорт сьогодні» було серед медіа, оштрафованих регулятором PlayCity за рекламу азартних ігор."
+    "uk": "Tribuna (Tribuna.com) — спортивне видання, засноване в Україні. Сайт і застосунки працюють з 2010 року кількома мовами. Юридична особа, з якою має справу регулятор азартних ігор PlayCity, — ТОВ «Спорт Сьогодні».\n\nУ жовтні 2025 року PlayCity оштрафував компанію на 4,8 млн грн за приховану рекламу нелегальних букмекерів. У суді видання доводило, що публікація була довідковою, а не рекламною. Суд першої інстанції підтримав регулятора, компанія подала апеляцію. У жовтні 2026 року PlayCity повідомив про другий штраф — 5,2 млн грн."
   },
-  "sources": [],
-  "updated": "2026-11-25"
+  "sources": [
+    {
+      "title": "Tribuna.com: про проєкт",
+      "url": "https://ua.tribuna.com/uk/docs/about/"
+    },
+    {
+      "title": "PlayCity: допис про другий штраф",
+      "url": "https://t.me/playcityukr/249"
+    },
+    {
+      "title": "dev.ua: рішення суду щодо штрафу Tribuna",
+      "url": "https://dev.ua/news/pleisiti-1776863859"
+    }
+  ],
+  "updated": "2026-12-30",
+  "aliases": [
+    "Tribuna.com",
+    "Спорт сьогодні"
+  ],
+  "website": "https://ua.tribuna.com/uk/"
 }
