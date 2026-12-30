@@ -1,0 +1,28 @@
+{
+  "slug": "mediinyi-zakonoproiekt-dlia-vstupu-do-yes-dva-roky-chekaie",
+  "title": "Медійний законопроєкт для вступу до ЄС два роки чекає голосування",
+  "excerpt": "KSE Institute порахував: із 41 закону, пов'язаного з вимогами ЄС щодо верховенства права, Україна ухвалила чотири.",
+  "bodyMd": "Законопроєкт № 12111 про діяльність медіа Верховна Рада підтримала в першому читанні 5 грудня 2024 року. Відтоді він [чекає другого читання](https://itd.rada.gov.ua/billInfo/Bills/Card/45014).\n\nKSE Institute, аналітичний центр Київської школи економіки, пов'язав цей документ з однією з вимог ЄС до України — щодо свободи слова й медійного плюралізму. Про це йдеться в [огляді вступу до ЄС](https://institute.kse.ua/wp-content/uploads/2026/12/eu_accession_tracker_2026_q4_eng_december_2026.pdf), який центр оприлюднив 24 грудня.\n\nЗаконопроєкт, зокрема, змінює правила конкурсного добору й звільнення членів Нацради, державного медіарегулятора, [пояснює «Вокс Україна»](https://voxukraine.org/en/reforming-the-media-market-what-needs-to-be-done-for-eu-accession).\n\nТак само повільно рухаються й інші реформи. ==Із 41 закону, який KSE Institute зіставив із проміжними вимогами ЄС, станом на 22 грудня ухвалили чотири.== Ще 12 пройшли перше читання, 19 чекають у комітетах або на перше голосування, для шести законопроєктів аналітики не знайшли.\n\nУсі 33 переговорні розділи вже відкриті. Але попередньо закрити бодай один Україна зможе лише після того, як виконає проміжні вимоги щодо верховенства права.\n\n[Читайте також: Реформування медіаринку: що потрібно виконати для вступу до ЄС](https://news.promedia.report/article/reformuvannia-mediarynku-shcho-potribno-vykonaty-dlia-vstupu-do-yes)\n\nПопереду ще один медійний пакет. Законопроєкти, які узгодять українське право з Європейським актом про свободу медіа, планують зареєструвати в січні. Про це [Mind розповіла](https://mind.ua/news/20313735-u-radi-planuyut-zareestruvati-paket-zakonoproektiv-shchodo-implementaciyi-evropejskogo-akta-pro-svobodu) народна депутатка **Євгенія Кравчук**, заступниця голови парламентського комітету з гуманітарної та інформаційної політики. Розглядати їх у залі вона [пропонує](https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/) разом із законопроєктом про захист журналістів від судового тиску.\n\n---\n\n*Будівля Верховної Ради в Києві. Фото: Elke Wetzig / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Verkhovna_rada_kyiv.jpg), CC BY-SA 3.0.*\n\n*За матеріалами KSE Institute, Верховної Ради, Нацради, «Вокс Україна», Mind.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia).*",
+  "tags": ["Новини", "Євгенія Кравчук"],
+  "relatedMediaIds": [],
+  "isImportant": true,
+  "cardStyle": "image",
+  "preparedAt": "2026-12-30",
+  "selfCheck": [
+    {"lesson": "fact-sources", "evidence": "«станом на 22 грудня ухвалили чотири», 12 / 19 / 6 — https://institute.kse.ua/wp-content/uploads/2026/12/eu_accession_tracker_2026_q4_eng_december_2026.pdf (с. 3, 5, 11, 34–37, звірено з текстом PDF); «5 грудня 2024 року» — https://itd.rada.gov.ua/billInfo/Bills/Card/45014"},
+    {"lesson": "fact-doubtful", "evidence": "«пов'язав цей документ з однією з вимог ЄС» — зіставлення зробив KSE Institute, а не ЄС, тому не пишемо, що ЄС вимагає саме № 12111"},
+    {"lesson": "first-source", "evidence": "Статус законопроєкту — з картки Верховної Ради https://itd.rada.gov.ua/billInfo/Bills/Card/45014, цифри — з самого огляду KSE Institute"},
+    {"lesson": "context", "evidence": "«аналітичний центр Київської школи економіки», «державного медіарегулятора» — пояснено організації при першій згадці"},
+    {"lesson": "names", "evidence": "«народна депутатка **Євгенія Кравчук**, заступниця голови парламентського комітету» — за досьє people/data/yevheniia-kravchuk.json"},
+    {"lesson": "plagiarism", "evidence": "«Розглядати їх у залі вона» — переказ своїми словами, без цитат, за https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/"}
+  ],
+  "cover": {
+    "url": "/img/news/2026-12-10-verkhovna-rada-11402.jpg",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Verkhovna_rada_kyiv.jpg",
+    "licence": "CC BY-SA 3.0 — https://creativecommons.org/licenses/by-sa/3.0/",
+    "alt": "Вхід до будівлі Верховної Ради України в Києві",
+    "caption": {
+      "uk": "Будівля Верховної Ради в Києві. Фото: Elke Wetzig / [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Verkhovna_rada_kyiv.jpg), CC BY-SA 3.0."
+    }
+  }
+}
