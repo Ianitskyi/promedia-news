@@ -1,0 +1,53 @@
+{
+  "slug": "anita-brauna",
+  "group": "intl",
+  "country": "Латвія",
+  "kind": "journalist",
+  "name": {
+    "uk": "Аніта Брауна",
+    "en": "Anita Brauna"
+  },
+  "sort": {
+    "uk": "Брауна Аніта",
+    "en": "Brauna Anita"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "головна редакторка Латвійського суспільного медіа (LSM)",
+    "en": "editor-in-chief of Latvian Public Media (LSM)"
+  },
+  "summary": {
+    "uk": "Латвійська журналістка, головна редакторка Латвійського суспільного медіа (LSM).",
+    "en": "Latvian journalist, editor-in-chief of Latvian Public Media (LSM)."
+  },
+  "bio": {
+    "uk": "Аніта Брауна — латвійська журналістка, з 2025 року головна редакторка Латвійського суспільного медіа (LSM). До того була головною редакторкою Латвійського радіо, де створила відділ журналістських розслідувань.\n\nПрацювала в газеті Diena, у новинах Латвійського телебачення й TV3, була серед засновників журналу Ir. У 2020 році Латвійська асоціація журналістів відзначила її як редакторку року.",
+    "en": "Anita Brauna is a Latvian journalist and, since 2025, editor-in-chief of Latvian Public Media (LSM). Before that she was editor-in-chief of Latvian Radio, where she set up the investigative journalism department.\n\nShe worked for the newspaper Diena and the news services of Latvian Television and TV3, and was one of the founders of the magazine Ir. In 2020 the Latvian Association of Journalists honoured her as editor of the year."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "LSM"
+    ],
+    [
+      "Раніше",
+      "Латвійське радіо"
+    ]
+  ],
+  "photo": {},
+  "nameEvidence": {
+    "url": "https://www.lsm.lv/autors/anita-brauna/news/",
+    "quote": "Anita Brauna, LSM galvenā redaktore"
+  },
+  "sources": [
+    {
+      "title": "LSM: Аніту Брауну затвердили головною редакторкою (30.04.2025)",
+      "url": "https://www.lsm.lv/raksts/zinas/latvija/30.04.2025-latvijas-sabiedriska-medija-galvenas-redaktores-amata-apstiprina-anitu-braunu.a597352/"
+    },
+    {
+      "title": "LSM: про новорічний концерт (30.12.2026)",
+      "url": "https://info.lsm.lv/medijiem/latvijas-sabiedriskais-medijs-solidarizejas-ar-ukrainu-un-sogad-neparraidis-vines-filharmoniku-jaungada-koncertu.id376884"
+    }
+  ],
+  "updated": "2026-12-30"
+}
