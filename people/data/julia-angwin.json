@@ -1,0 +1,26 @@
+{
+  "slug": "julia-angwin",
+  "group": "intl",
+  "country": "США",
+  "name": {"uk": "Джулія Ангвін", "en": "Julia Angwin"},
+  "sort": {"uk": "Ангвін Джулія", "en": "Angwin Julia"},
+  "aliases": [],
+  "role": {"uk": "журналістка-розслідувачка, засновниця Proof News", "en": "investigative journalist, founder of Proof News"},
+  "summary": {
+    "uk": "Американська журналістка-розслідувачка, яка пише про технології. Засновниця редакцій The Markup і Proof News.",
+    "en": "American investigative journalist covering technology. Founder of The Markup and Proof News."
+  },
+  "bio": {
+    "uk": "Джулія Ангвін — американська журналістка-розслідувачка, засновниця неприбуткових редакцій The Markup і Proof News та авторка колонок у The New York Times. Очолює проєкт про незалежні медіа й аудиторію в Центрі Шоренстіна Гарвардського університету.\n\n2003 року команда The Wall Street Journal, у якій вона працювала, отримала Пулітцерівську премію за матеріали про корпоративну корупцію.\n\nУ березні 2026 року подала позов проти компанії Superhuman через функцію Grammarly, що підписувала поради штучного інтелекту іменами справжніх авторів. У грудні сторони домовилися про угоду, яку ще має затвердити суд.",
+    "en": "Julia Angwin is an American investigative journalist, founder of the nonprofit newsrooms The Markup and Proof News, and a contributing Opinion writer for The New York Times. She directs a project on independent media and audiences at Harvard's Shorenstein Center.\n\nIn 2003, a Wall Street Journal team she worked on received a Pulitzer Prize for coverage of corporate corruption.\n\nIn March 2026 she sued Superhuman over a Grammarly feature that attached real authors' names to AI advice. In December the parties reached a settlement that still needs court approval."
+  },
+  "wiki": [],
+  "sources": [
+    {"title": "Julia Angwin: official website", "url": "https://juliaangwin.com/"},
+    {"title": "The Markup: Julia Angwin", "url": "https://themarkup.org/people/julia-angwin/page/4"},
+    {"title": "Julia Angwin: Why I'm suing Grammarly", "url": "https://buttondown.com/JuliaAngwin/archive/why-im-suing-grammarly/"}
+  ],
+  "nameEvidence": {"url": "https://juliaangwin.com/", "quote": "Julia Angwin is an award-winning investigative journalist"},
+  "updated": "2026-12-30",
+  "website": "https://juliaangwin.com/"
+}
