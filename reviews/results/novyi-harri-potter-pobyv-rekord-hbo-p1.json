@@ -1,0 +1,198 @@
+{
+  "slug": "novyi-harri-potter-pobyv-rekord-hbo",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T17:33:29.043Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Основні цифри правильні: 46,8 млн, 43,1 млн, 28,8 млн, 2,7 млн, 5,1 млн, +110%, розклад і власник HBO збігаються з джерелами. Обов'язкові правки: 1) «HBO порахувала сама, незалежно їх не перевіряли» і лід сильніші за джерела, бо в підрахунку є вимірювання Nielsen; 2) немає контексту, що це за серіал; 3) пресреліз HBO відкривається за іншою адресою, тож посилання на BroadwayWorld і Broadband TV News треба замінити на нього; 4) обкладинку візуально не перевірено, сторінка Вікісховища не відкрилася, погодження знімка в наданих матеріалах немає. Сторінка BBC рецензентові не відкрилася: її дані звірено лише за іншими виданнями. Новіших даних, які змінюють новину, пошук 30.12.2026 не показав.",
+    "factCheck": [
+      {
+        "claim": "Цифри HBO порахувала сама, незалежно їх не перевіряли. / Лід: «Щоправда, глядачів компанія порахувала сама»",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. У виносці пресрелізу HBO: «Combination of first party data and Nielsen metrics», тобто частину даних дає стороння Nielsen; наступне речення новини це й каже, тому абзац суперечить сам собі. Фрази про відсутність перевірки в пресрелізі немає. TVLine пише лише, що Nielsen ще не оприлюднила власних даних за 21–27 грудня.",
+        "sourceUrl": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
+        "fix": "Текст: «Цифри оприлюднила сама HBO. Це поєднання її власних даних і вимірювань компанії Nielsen, яка досліджує телеаудиторію. Своїх даних за цей тиждень Nielsen ще не публікувала, пише TVLine». Лід: «Так добре не стартував жоден серіал HBO. Цифри оприлюднила сама компанія». Перед випуском перевірити, чи не вийшли дані Nielsen."
+      },
+      {
+        "claim": "Першу серію за три дні подивилися 46,8 мільйона людей у світі",
+        "status": "confirmed",
+        "evidence": "Skydance і HBO дають 46,8 млн для «series premiere» за перші три дні; HBO окремо не уточнює, що це лише перша серія, хоча прем'єру називає двосерійною. TVLine і Reuters (передрук Devdiscourse) прямо відносять цифру до першої серії, а другу HBO подає окремо.",
+        "sourceUrl": "https://www.tvline.com/2358159/harry-potter-premiere-ratings-episode-1-viewers-hbo-record",
+        "fix": ""
+      },
+      {
+        "claim": "Друга серія зібрала 43,1 мільйона",
+        "status": "confirmed",
+        "evidence": "Пресреліз HBO: друга серія втримала 43,1 млн глядачів у світі (L+3).",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": "Додати «за такі самі три дні»."
+      },
+      {
+        "claim": "Попередній рекорд, 28,8 мільйона, з 2022 року належав «Дому дракона»",
+        "status": "confirmed",
+        "evidence": "28,8 млн у пресрелізі HBO; рік 2022 — Broadband TV News, TheWrap, Reuters.",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": ""
+      },
+      {
+        "claim": "Skydance, якій належать телеканал HBO і стримінг HBO Max",
+        "status": "confirmed",
+        "evidence": "Paramount закрила купівлю Warner Bros. Discovery у жовтні 2026 року, об'єднана компанія називається Skydance; HBO і HBO Max входять до неї.",
+        "sourceUrl": "https://www.streamtvinsider.com/content/skydance-forms-paramount-completes-warner-bros-deal",
+        "fix": ""
+      },
+      {
+        "claim": "Кейсі Блойс, який відповідає за контент стримінгів Skydance",
+        "status": "confirmed",
+        "evidence": "По суті правильно, але посада неповна: Co-Chair and Chief Content Officer, Skydance Direct-to-Consumer.",
+        "sourceUrl": "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers",
+        "fix": "«співголова й директор з контенту стримінгового підрозділу Skydance»"
+      },
+      {
+        "claim": "«Те, як цю історію прийняли в усьому світі, перевершило навіть наші найсміливіші очікування»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «The embrace of this story across the world exceeded even our highest expectations». Зміст збережено; highest — «найвищі», а не «найсміливіші».",
+        "sourceUrl": "https://www.skydance.com/news/hbos-harry-potter-breaks-records-debuts-to-468-million-global-viewers",
+        "fix": "«…перевершило навіть наші найвищі очікування»"
+      },
+      {
+        "claim": "Мільйони нових передплатників за вихідні, рекорд підписок за добу, точного числа немає",
+        "status": "confirmed",
+        "evidence": "HBO і Skydance: мільйони підписок «over the weekend» і рекорд за 24 години, числа не названо.",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": ""
+      },
+      {
+        "claim": "Старі фільми дивилися більш ніж удвічі частіше, ніж тижнем раніше",
+        "status": "confirmed",
+        "evidence": "+110% тиждень до тижня в усьому світі, тобто у 2,1 раза.",
+        "sourceUrl": "https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records",
+        "fix": ""
+      },
+      {
+        "claim": "Велика Британія: 2,7 млн, восьме місце; у звернення короля 5,1 млн",
+        "status": "confirmed",
+        "evidence": "ITV News із посиланням на Barb: 5,1 млн у короля, 2,7 млн і 8-ме місце в «Гаррі Поттера». 5,1 млн — сума BBC, ITV і Sky; на BBC One було 3,6 млн. Сторінка BBC рецензентові не відкрилася.",
+        "sourceUrl": "https://www.itv.com/news/2026-12-26/kings-speech-beats-harry-potter-to-top-christmas-day-ratings",
+        "fix": "«…з 5,1 мільйона глядачів на всіх каналах разом»"
+      },
+      {
+        "claim": "Раніше до першої десятки не потрапляло нічого, що показують лише у стримінгу",
+        "status": "confirmed",
+        "evidence": "Advanced Television: перша програма лише зі стримінгу в десятці різдвяного дня й перша не від BBC чи ITV. У тексті не сказано, що йдеться про різдвяну десятку. За JeChange, для серіалу рахували всіх, хто дивився протягом дня, а для телепрограм — середню аудиторію під час ефіру.",
+        "sourceUrl": "https://www.advanced-television.com/2026/12/26/data-2-7m-watch-harry-potter-premiere-on-hbo-max-in-uk/",
+        "fix": "«Уперше до різдвяної десятки потрапила програма, яку показують лише у стримінгу». Різницю в підрахунку звірити з BBC і, якщо підтвердиться, додати одним реченням."
+      },
+      {
+        "claim": "Дані Barb, «пише BBC»",
+        "status": "unverifiable",
+        "evidence": "Не звірено: bbc.co.uk заблокувала доступ. Самі цифри збігаються в ITV, Advanced Television і JeChange.",
+        "sourceUrl": "https://www.bbc.co.uk/news/articles/cm3ee3xqj5l3o",
+        "fix": "Авторові або редакторові відкрити сторінку BBC і звірити атрибуцію."
+      },
+      {
+        "claim": "Вісім серій; третя 4 січня о 3:00 за Києвом, остання 8 лютого",
+        "status": "confirmed",
+        "evidence": "Довідка HBO Max для України: щопонеділка о 3:00 з 4 січня до 8 лютого 2027 року; київський час підтверджує mezha.ua, вісім серій — пресреліз HBO.",
+        "sourceUrl": "https://help.hbomax.com/ua-uk/Answer/Detail/000002823",
+        "fix": "Додати посилання на довідку HBO Max."
+      },
+      {
+        "claim": "Фінальний трейлер (5wUzpKCAD6k), відео HBO Max",
+        "status": "confirmed",
+        "evidence": "oEmbed: «Harry Potter and the Philosopher's Stone | Official Final Trailer | HBO Max», канал HBO Max.",
+        "sourceUrl": "https://www.youtube.com/watch?v=5wUzpKCAD6k",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис обкладинки: макет, який використовували на зйомках; студія під Лондоном, 2012 рік",
+        "status": "unverifiable",
+        "evidence": "Сам макет справді знімали: за MuggleNet, його зробили в масштабі 1:24 для першого фільму й переробляли для наступних семи. Але що саме на цьому знімку, рік, автора й ліцензію не звірено: Вікісховище не відкрилося.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Hogwarts_Castle_%287119190933%29.jpg",
+        "fix": "Відкрити сторінку файлу, звірити опис, дату, автора й ліцензію."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Першим стало звернення короля",
+        "problem": "Після речення про те, що потрапило до десятки вперше, «першим» читається двозначно.",
+        "fix": "Перше місце посіло звернення короля"
+      },
+      {
+        "fragment": "Старі фільми про Гаррі Поттера на платформі дивилися більш ніж удвічі частіше",
+        "problem": "Не сказано, що це теж дані компанії й за який час.",
+        "fix": "За її ж даними, фільми про Гаррі Поттера на HBO Max за тиждень дивилися більш ніж удвічі частіше, ніж за попередній"
+      },
+      {
+        "fragment": "Скільки глядачів дало кожне джерело, HBO не уточнює.",
+        "problem": "«Глядачів дало джерело» — незграбно.",
+        "fix": "Яка частка припадає на дані Nielsen, HBO не уточнює."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Першу серію нового «Гаррі Поттера»",
+        "fix": "Не пояснено, що це за серіал. Додати речення: це екранізація книжок Джоан Роулінг, перший сезон — за «Гаррі Поттером і філософським каменем»; в Україні його показує HBO Max з українським дубляжем. Послатися на новину ProMedia від 26 грудня про рецензії критиків."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[поєднання власних даних компанії та вимірювань Nielsen](broadwayworld.com…); [43,1 мільйона](broadbandtvnews.com…)",
+        "fix": "Обидва факти є в пресрелізі HBO, він відкривається за адресою https://press.wbd.com/us/media-release/hbo-0/hbo-original-harry-potter-and-philosophers-stone-makes-history-shattering-records. Замінити обидва посилання й оновити рядок «За матеріалами…»."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "сказав **Кейсі Блойс**; У першому сезоні вісім серій. Третя вийде в Україні 4 січня",
+        "fix": "У цитати й розкладу немає джерела. Цитата: «ідеться в пресрелізі HBO»; розклад: посилання на довідку HBO Max https://help.hbomax.com/ua-uk/Answer/Detail/000002823."
+      },
+      {
+        "rule": "Людей називаємо з найвищою посадою",
+        "fragment": "який відповідає за контент стримінгів Skydance",
+        "fix": "співголова й директор з контенту стримінгового підрозділу Skydance"
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій; візуальна перевірка",
+        "fragment": "Hogwarts Castle (7119190933).jpg",
+        "fix": "Фото не перевірено візуально. Погодження саме цього знімка в наданих матеріалах немає. Показати редакторові кінцевий файл із підписом; автора й ліцензію підставити зі сторінки файлу."
+      },
+      {
+        "rule": "Опис обкладинки (alt) трьома мовами",
+        "fragment": "cover.alt",
+        "fix": "Лінтер: бракує cover.altEn і cover.altCrh."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує сказаного",
+        "fragment": "fact-doubtful: «Цифри HBO порахувала сама, незалежно їх не перевіряли»",
+        "fix": "Доказ повторює саме твердження без джерела й суперечить виносці про Nielsen. Переписати після правки."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Для новини про серіал узяти за обкладинку офіційний кадр або постер HBO замість макета з фільмів.",
+        "why": "Новина про серіал 2026 року, а макет — з фільмів 2001–2011 років. У новині від 26 грудня вже є постер із пресцентру; новий знімок однаково потребує погодження."
+      },
+      {
+        "suggestion": "Не повторювати застереження про підрахунок і в ліді, і у виділеному реченні.",
+        "why": "Після уточнення про Nielsen досить одного точного речення в тексті."
+      }
+    ],
+    "headlineOptions": [
+      "Новий «Гаррі Поттер» побив рекорд HBO",
+      "«Гаррі Поттер» став найуспішнішою прем'єрою в історії HBO",
+      "46,8 мільйона глядачів за три дні: «Гаррі Поттер» побив рекорд HBO"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Офіційний кадр або постер серіалу",
+        "whereInText": "Обкладинка, якщо погодить редактор",
+        "sourceHint": "Пресцентр: https://press.wbd.com/na/property/harry-potter/images (використано в новині ProMedia від 26 грудня)"
+      }
+    ]
+  }
+}
