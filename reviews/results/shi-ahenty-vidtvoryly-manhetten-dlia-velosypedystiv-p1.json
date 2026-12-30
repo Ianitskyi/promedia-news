@@ -1,0 +1,136 @@
+{
+  "slug": "shi-ahenty-vidtvoryly-manhetten-dlia-velosypedystiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T21:13:03.159Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Хибних фактів не знайдено. Звірено приблизно 17 тверджень і одну цитату; числа, дати, ім'я та цитата збігаються з доступними джерелами. Дві фрази сильніші за джерело або без опори: «Керував ними» і «безплатно» (немає в жодному з названих у тексті джерел, які вдалося відкрити). Порада не орієнтуватися за картою не звірена: сторінка джерел гри рецензентові не відкрилася. Допис у X також не відкрито. Бракує контексту: гру зроблено під час тестування моделі, а Claude розробляє Anthropic. Фото не перевірено візуально: у чернетці його немає.",
+    "factCheck": [
+      {
+        "claim": "Керував ними Анмол Тукрел",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. CellCog прямо зазначає, що не описано, хто роздавав завдання й розв'язував конфлікти між агентами. Neon Gamewall наводить слова Тукрела: «I had a swarm of 100+ Opus 5.6 agents recreate Manhattan in code».",
+        "sourceUrl": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/",
+        "fix": "«Доручив їм цю роботу Анмол Тукрел, співробітник…»"
+      },
+      {
+        "claim": "Орієнтуватися за нею в справжньому місті автори не радять",
+        "status": "unverifiable",
+        "evidence": "Не звірено: сторінка джерел гри не відкрилася рецензентові (немає дозволу на доступ). У CellCog, Neon Gamewall, Notebookcheck і «Хмарочосі» такої поради немає.",
+        "sourceUrl": "https://bikenyc.netlify.app/credits/",
+        "fix": "Автору тексту: знайти на сторінці точну фразу й зберегти її як доказ. Якщо фрази немає, речення прибрати."
+      },
+      {
+        "claim": "У браузері тепер можна безплатно покататися",
+        "status": "confirmed",
+        "evidence": "Neon Gamewall: «Free, with no sign-up». CellCog і «Хмарочос» про безплатність не пишуть, а Neon Gamewall серед джерел тексту не названо.",
+        "sourceUrl": "https://neongamewall.com/game/bike-around-nyc",
+        "fix": "Залишити; додати Neon Gamewall до рядка «За матеріалами» або перевірити на сайті гри."
+      },
+      {
+        "claim": "Там, де даних бракує, гра домислює, а крамниці та їхні назви вигадані",
+        "status": "confirmed",
+        "evidence": "Сам опис джерел не відкрито. CellCog цитує його: «where the records are silent, the game guesses»; про вигадані крамниці та назви пише Neon Gamewall.",
+        "sourceUrl": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/",
+        "fix": ""
+      },
+      {
+        "claim": "Карту зібрали з відкритих даних, зокрема OpenStreetMap і міських реєстрів Нью-Йорка",
+        "status": "confirmed",
+        "evidence": "CellCog і Neon Gamewall називають OpenStreetMap, Overture Maps і відкриті дані Нью-Йорка.",
+        "sourceUrl": "https://neongamewall.com/game/bike-around-nyc",
+        "fix": ""
+      },
+      {
+        "claim": "Показав гру в X 21 грудня, у день виходу Claude Opus 5.6",
+        "status": "confirmed",
+        "evidence": "CellCog і Notebookcheck подають ту саму дату. Сам допис не відкрито; номер допису відповідає 21 грудня 2026 року, 22:58 UTC.",
+        "sourceUrl": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/",
+        "fix": ""
+      },
+      {
+        "claim": "Понад сто агентів; дерева; 670 станцій; робот-велосипедист; 48 секунд і менш ніж 20",
+        "status": "confirmed",
+        "evidence": "Усе є в CellCog; «Хмарочос» подає ті самі дані.",
+        "sourceUrl": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/",
+        "fix": ""
+      },
+      {
+        "claim": "«Найкраще працюють крихітні завдання»",
+        "status": "confirmed",
+        "evidence": "CellCog подає як слова Тукрела: «tiny jobs work best». Переклад точний. Першоджерело, допис у X, рецензент не відкрив.",
+        "sourceUrl": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/",
+        "fix": ""
+      },
+      {
+        "claim": "Користувачі скаржаться на дивну фізику їзди та перехожих, схожих на здуті кульки",
+        "status": "confirmed",
+        "evidence": "Є в «Хмарочосі», атрибуція правильна.",
+        "sourceUrl": "https://hmarochos.kiev.ua/2026/12/23/sotnya-shi-agentiv-vidtvoryla-onlajn-mangetten-tam-mozhna-onlajn-pokatatysya-na-velosypedi/",
+        "fix": ""
+      },
+      {
+        "claim": "Скільки коштувала розробка, пан Анмол не розкрив",
+        "status": "confirmed",
+        "evidence": "«Хмарочос» пише, що розробник не розкриває токенів, грошей і часу; CellCog: «The thread gives no token count or price».",
+        "sourceUrl": "https://hmarochos.kiev.ua/2026/12/23/sotnya-shi-agentiv-vidtvoryla-onlajn-mangetten-tam-mozhna-onlajn-pokatatysya-na-velosypedi/",
+        "fix": ""
+      },
+      {
+        "claim": "Грати краще на комп'ютері",
+        "status": "confirmed",
+        "evidence": "CellCog: «Tukrel says it is best on a desktop computer». У тексті це порада без автора.",
+        "sourceUrl": "https://cellcog.ai/blog/claude-agents-rebuilt-manhattan/",
+        "fix": "«Пан Анмол радить грати на комп'ютері.»"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Керував ними",
+        "problem": "Приписує людині роль, якої джерела не описують.",
+        "fix": "«Доручив їм цю роботу»"
+      },
+      {
+        "fragment": "Грати краще на комп'ютері.",
+        "problem": "Обірваний фінал без джерела.",
+        "fix": "«Пан Анмол радить грати на комп'ютері.»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "у день виходу нової моделі Claude Opus 5.6, на якій працювали агенти",
+        "fix": "Пояснити, що Claude розробляє сама Anthropic і що гру зроблено під час тестування моделі (слова Тукрела: «As part of testing»): «…співробітник американської компанії Anthropic, яка розробляє Claude. Так він випробовував нову модель Claude Opus 5.6». Зараз зв'язок видно лише з технічної примітки."
+      },
+      {
+        "rule": "Джерела: завжди копаємо до першого джерела",
+        "fragment": "такий висновок пана Анмола [наводить] блог компанії CellCog",
+        "fix": "Першоджерело цитати, допис Тукрела в X. Якщо редактор може його відкрити, звірити слова й послатися на допис. Якщо ні, залишити нинішню чесну атрибуцію, але додати, що CellCog продає ШІ-працівників на основі Claude: блог сам заявляє про цей інтерес."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що архітектура будівель здебільшого вигадана.",
+        "why": "Так пише «Хмарочос»: агенти не мали фотографій вулиць. Підзаголовок «Вулиці справжні, а крамниці вигадані» без цього створює враження точнішої копії."
+      }
+    ],
+    "headlineOptions": [
+      "ШІ-агенти відтворили Мангеттен, яким можна кататися на велосипеді",
+      "Понад сто ШІ-агентів створили гру з велопрогулянкою Мангеттеном",
+      "Мангеттен у браузері: велосипедну гру написали ШІ-агенти"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Знімок екрана гри; фото не перевірено візуально, бо у чернетці його немає",
+        "whereInText": "Обкладинка",
+        "sourceHint": "bikearoundnyc.com, з підписом про джерело; потрібне погодження редактора саме цього зображення"
+      }
+    ]
+  }
+}
