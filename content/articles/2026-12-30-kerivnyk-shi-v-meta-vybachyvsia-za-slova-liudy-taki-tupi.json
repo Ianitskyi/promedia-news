@@ -1,0 +1,51 @@
+{
+  "slug": "kerivnyk-shi-v-meta-vybachyvsia-za-slova-liudy-taki-tupi",
+  "title": "Керівник ШІ в Meta вибачився за слова «люди такі тупі»",
+  "excerpt": "Запис розмови Александра Ванга із засновниками стартапів оприлюднила The New York Times. Він каже, що слова вирвали з контексту.",
+  "bodyMd": "Директор зі штучного інтелекту Meta **Александр Ванг** вибачився за висловлювання на закритій зустрічі із засновниками стартапів. Уривки із 45-хвилинного запису 29 грудня [опублікувала газета The New York Times](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html).\n\n==«Люди такі тупі. ШІ точно краще за людей створюватиме бізнеси»==, — [цитує пана Александра South China Morning Post](https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak). Перед цим він ужив слово, образливе для людей з інвалідністю. Серед загроз, пов'язаних зі штучним інтелектом, він назвав біологічні ризики, суспільний колапс і велику війну з Китаєм.\n\nТого ж дня пан Александр написав у соцмережі X, що його слова були «геть дурними й неправильними», [передає Fox Business](https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces). Водночас він вважає, що уривки вирвали з контексту: організатори, за його словами, просили поміркувати про провокативні сценарії майбутнього.\n\nЗустріч улітку 2026 року провів венчурний фонд Greenoaks. Його засновник **Ніл Мехта** підтвердив, що навмисно підштовхував гостя до провокативних відповідей. Про вирваний контекст [сказали виданню Engadget](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/) і в Meta.\n\nMeta належать Facebook, Instagram, WhatsApp і Threads. Пан Александр керує там підрозділом Meta Superintelligence Labs, який розробляє ШІ, з червня 2025 року. До того він очолював компанію Scale AI. Під час повномасштабної війни вона аналізувала супутникові знімки Києва, Харкова й Дніпра, щоб виявляти пошкоджені будівлі, і безоплатно передала ці дані українським військовим, [писало видання Defense One](https://www.defenseone.com/technology/2023/01/how-ai-could-predict-damage-ukraine-russian-missiles/381633/).\n\n---\n\n*Вивіска біля входу до штаб-квартири Meta. Менло-Парк, Каліфорнія, 12 травня 2022 року. Фото: Nokia621 / Вікісховище, CC BY-SA 4.0.*\n\n*За матеріалами [The New York Times](https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html), [Fox Business](https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces), [South China Morning Post](https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak) та [Engadget](https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/). Українською про це [написало dev.ua](https://dev.ua/news/liudy-tupi-meta-1798621261).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Meta",
+    "The New York Times",
+    "штучний інтелект"
+  ],
+  "cover": {
+    "commonsFile": "Meta Headquarters Sign.jpg",
+    "width": 1600,
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Meta_Headquarters_Sign.jpg",
+    "alt": "Вивіска біля входу до штаб-квартири Meta в Менло-Парку",
+    "caption": {
+      "uk": "Вивіска біля входу до штаб-квартири Meta. Менло-Парк, Каліфорнія, 12 травня 2022 року. Фото: Nokia621 / Вікісховище, CC BY-SA 4.0."
+    }
+  },
+  "cardStyle": "image",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Цитата «Люди такі тупі» — https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak; вибачення, Greenoaks, Ніл Мехта, червень 2025 — https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces; позиція Meta — https://www.engadget.com/2359570/meta-ai-chief-says-humans-are-so-stupid-in-leaked-comments/; Scale AI і «супутникові знімки Києва, Харкова й Дніпра» — https://www.defenseone.com/technology/2023/01/how-ai-could-predict-damage-ukraine-russian-missiles/381633/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Заяву про контекст подано як його позицію: «Водночас він вважає, що уривки вирвали з контексту»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Першоджерело https://www.nytimes.com/2026/12/29/science/alexandr-wang-meta-leaked-audio.html і допис у X закриті для бота, тому не прочитані; цитати звірено за https://www.scmp.com/news/world/united-states-canada/article/3379757/meta-ai-chief-wang-apologises-language-after-humans-are-so-stupid-leak і https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Meta належать Facebook, Instagram, WhatsApp і Threads», «підрозділом Meta Superintelligence Labs, який розробляє ШІ»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Alexandr Wang, Chief AI Officer, і Neil Mehta за https://www.foxbusiness.com/technology/meta-ai-chief-apologizes-dumb-wrong-language-after-leaked-audio-surfaces: «Його засновник **Ніл Мехта** підтвердив»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура; дослівна цитата «Люди такі тупі. ШІ точно краще за людей створюватиме бізнеси» з атрибуцією"
+    }
+  ]
+}
