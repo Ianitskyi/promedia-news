@@ -1,0 +1,64 @@
+{
+  "slug": "lrt",
+  "group": "intl",
+  "country": "Литва",
+  "kind": "group",
+  "name": {
+    "uk": "LRT",
+    "en": "Lithuanian National Radio and Television (LRT)"
+  },
+  "sort": {
+    "uk": "LRT",
+    "en": "Lithuanian National Radio and Television"
+  },
+  "aliases": [
+    "Lietuvos nacionalinis radijas ir televizija",
+    "Литовське національне радіо і телебачення",
+    "LRT.lt"
+  ],
+  "match": [
+    "Lietuvos nacionalinis radijas ir televizija",
+    "LRT.lt",
+    "re:(?<![\\p{L}\\p{N}])LRT(?![\\p{L}\\p{N}])"
+  ],
+  "type": {
+    "uk": "литовський суспільний мовник (радіо, телебачення, портал)",
+    "en": "Lithuanian public broadcaster (radio, television, news portal)"
+  },
+  "summary": {
+    "uk": "Суспільний мовник Литви: радіо працює з 1926 року, телебачення — з 1957-го.",
+    "en": "Lithuania's public broadcaster, on radio since 1926 and on television since 1957."
+  },
+  "bio": {
+    "uk": "Литовське національне радіо і телебачення (Lietuvos nacionalinis radijas ir televizija, LRT) — суспільний мовник Литви. Литовське радіо вийшло в ефір 12 червня 1926 року в Каунасі, телебачення — 30 квітня 1957 року. Радіо LRT Klasika працює з 1998 року."
+  },
+  "facts": [
+    [
+      "Радіо",
+      "з 1926 року"
+    ],
+    [
+      "Телебачення",
+      "з 1957 року"
+    ],
+    [
+      "Статус",
+      "суспільний мовник"
+    ]
+  ],
+  "website": "https://www.lrt.lt",
+  "wiki": [
+    "en:Lithuanian National Radio and Television"
+  ],
+  "sources": [
+    {
+      "title": "LRT: сторіччя литовського радіо",
+      "url": "https://www.lrt.lt/en/news-in-english/19/2958169/lrt-radio-turns-100-milestones-from-a-century-of-lithuanian-broadcasting"
+    },
+    {
+      "title": "Про LRT",
+      "url": "https://apie.lrt.lt/en/the-most-reliable-media"
+    }
+  ],
+  "updated": "2026-12-30"
+}

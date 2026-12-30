@@ -950,6 +950,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anita-brauna",
+    "tag": "Аніта Брауна",
+    "aliases": [],
+    "name": {
+      "uk": "Аніта Брауна",
+      "en": "Anita Brauna"
+    },
+    "role": {
+      "uk": "головна редакторка Латвійського суспільного медіа (LSM)",
+      "en": "editor-in-chief of Latvian Public Media (LSM)"
+    },
+    "summary": {
+      "uk": "Латвійська журналістка, головна редакторка Латвійського суспільного медіа (LSM).",
+      "en": "Latvian journalist, editor-in-chief of Latvian Public Media (LSM)."
+    }
+  },
+  {
     "slug": "anna-babinets",
     "tag": "Анна Бабінець",
     "aliases": [

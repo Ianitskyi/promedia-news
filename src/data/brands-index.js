@@ -6218,6 +6218,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "lrt",
+    "tag": "LRT",
+    "aliases": [
+      "Lietuvos nacionalinis radijas ir televizija",
+      "Литовське національне радіо і телебачення",
+      "LRT.lt"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "Литва",
+    "name": {
+      "uk": "LRT",
+      "en": "Lithuanian National Radio and Television (LRT)"
+    },
+    "type": {
+      "uk": "литовський суспільний мовник (радіо, телебачення, портал)",
+      "en": "Lithuanian public broadcaster (radio, television, news portal)"
+    },
+    "summary": {
+      "uk": "Суспільний мовник Литви: радіо працює з 1926 року, телебачення — з 1957-го.",
+      "en": "Lithuania's public broadcaster, on radio since 1926 and on television since 1957."
+    }
+  },
+  {
     "slug": "lsm",
     "tag": "LSM",
     "aliases": [
