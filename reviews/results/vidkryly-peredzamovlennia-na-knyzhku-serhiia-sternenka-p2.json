@@ -1,0 +1,65 @@
+{
+  "slug": "vidkryly-peredzamovlennia-na-knyzhku-serhiia-sternenka",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-30T11:20:32.181Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Прохід 2: перевірено змінені формулювання, нові посилання, стиль і правила. Правки 1–3 з першого проходу внесено правильно, нових помилок не з'явилося. Незмінені факти звірено в проході 1. Обкладинку, за повідомленням координатора, редактор погодив разом із текстом; сам рецензент цього погодження не бачив.",
+    "factCheck": [
+      {
+        "claim": "Його запускає однойменна мережа книгарень",
+        "status": "confirmed",
+        "evidence": "Тепер відповідає Суспільне Культура: мережа «Сенс» запускає власне видавництво.",
+        "sourceUrl": "https://suspilne.media/culture/1463585-sens-zapuskae-vidavnictvo-odnieu-z-persih-vijde-knizka-sergia-sternenka/",
+        "fix": ""
+      },
+      {
+        "claim": "У липні написав, що більше не є радником",
+        "status": "confirmed",
+        "evidence": "Допис: «Відтепер я не радник міністра оборони». Допис відкрився уривком і без дати; липень підтверджує публікація Еспресо від 16.07.2026.",
+        "sourceUrl": "https://t.me/ssternenko/60652",
+        "fix": ""
+      },
+      {
+        "claim": "Він пішов разом із міністром",
+        "status": "confirmed",
+        "evidence": "Еспресо, 16.07.2026.",
+        "sourceUrl": "https://espreso.tv/suspilstvo-tse-tochno-ne-kinets-sternenko-ogolosiv-shcho-yde-z-posadi-radnika-ministra-oboroni",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на досьє Михайла Федорова; «тодішній міністр оборони»",
+        "status": "confirmed",
+        "evidence": "Сторінка відкривається, це потрібна людина: міністр оборони в січні–липні 2026 року.",
+        "sourceUrl": "https://people.promedia.report/mykhailo-fedorov",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на досьє Наталії Гуменюк; книжка виходить у лютому",
+        "status": "confirmed",
+        "evidence": "Сторінка відкривається, це потрібна людина; у досьє зазначено The Drone Revolution і дату 9 лютого 2027 року.",
+        "sourceUrl": "https://people.promedia.report/nataliia-humeniuk",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях",
+        "fragment": "Відкрили передзамовлення на книжку Сергія Стерненка про дрони",
+        "fix": "Український текст не змінювати. Нагадування для перекладів: назвати Україну в заголовку, SEO-заголовку й метаописі, наприклад «Preorders open for Ukrainian volunteer Serhii Sternenko's book on drones»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Відкрили передзамовлення на книжку Сергія Стерненка про дрони",
+      "Сергій Стерненко відкрив передзамовлення на свою першу книжку «Дроноцентризм»"
+    ],
+    "illustration": []
+  }
+}
