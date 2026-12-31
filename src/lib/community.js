@@ -3,6 +3,7 @@
 // Зберігаємо лише те, що людина вписала у форму. Лист-сповіщення йде на info@promedia.report.
 
 const LEVELS = { kolonka: "Колонка (від 500 грн/міс)", shpalta: "Шпальта (від 1000 грн/міс)", persha: "Перша шпальта (від 2000 грн/міс)" };
+const DIRECTIONS = { journalism: "Журналістика", comms: "Комунікації", research: "Дослідження медіа" };
 const NOTIFY_TO = "info@promedia.report";
 
 function allowedOrigin(origin) {
@@ -23,7 +24,7 @@ export function validateApplication(body) {
   const a = {
     name: clip(body.name, 120), email: clip(body.email, 254).toLowerCase(), work: clip(body.work, 300),
     links: clip(body.links, 1500), about: clip(body.about, 2000),
-    direction: body.direction === "comms" ? "comms" : "journalism", rec1: clip(body.rec1, 200), rec2: clip(body.rec2, 200),
+    direction: DIRECTIONS[body.direction] ? body.direction : "journalism", rec1: clip(body.rec1, 200), rec2: clip(body.rec2, 200),
     level: LEVELS[body.level] ? body.level : "kolonka", lang: body.lang === "en" ? "en" : "uk"
   };
   if (clip(body.website, 200)) return { spam: true };
@@ -50,7 +51,7 @@ export async function handleCommunity(request, env, url) {
     .bind(a.name, a.email, a.work, a.links, a.about, a.level, a.lang, a.direction, a.rec1, a.rec2).run();
   const from = env.DONATION_EMAIL_FROM || env.RESET_EMAIL_FROM;
   if (env.RESEND_API_KEY && from) {
-    const html = `<h2>Нова заявка до Спільноти ПроМедіа</h2><p><b>${esc(a.name)}</b> — ${esc(a.email)}</p><p><b>Рівень:</b> ${esc(LEVELS[a.level])}</p><p><b>Напрям:</b> ${a.direction === "comms" ? "Комунікації" : "Журналістика"}</p><p><b>Рекомендації:</b><br>1. ${esc(a.rec1)}<br>2. ${esc(a.rec2)}</p><p><b>Робота:</b> ${esc(a.work)}</p><p><b>Посилання:</b><br>${esc(a.links).replace(/\n/g, "<br>")}</p><p><b>Чому:</b><br>${esc(a.about).replace(/\n/g, "<br>")}</p><p>Відповідайте на цей лист — відповідь піде заявникові.</p>`;
+    const html = `<h2>Нова заявка до Спільноти ПроМедіа</h2><p><b>${esc(a.name)}</b> — ${esc(a.email)}</p><p><b>Рівень:</b> ${esc(LEVELS[a.level])}</p><p><b>Напрям:</b> ${DIRECTIONS[a.direction]}</p><p><b>Рекомендації:</b><br>1. ${esc(a.rec1)}<br>2. ${esc(a.rec2)}</p><p><b>Робота:</b> ${esc(a.work)}</p><p><b>Посилання:</b><br>${esc(a.links).replace(/\n/g, "<br>")}</p><p><b>Чому:</b><br>${esc(a.about).replace(/\n/g, "<br>")}</p><p>Відповідайте на цей лист — відповідь піде заявникові.</p>`;
     await fetch("https://api.resend.com/emails", {
       method: "POST",
       headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
