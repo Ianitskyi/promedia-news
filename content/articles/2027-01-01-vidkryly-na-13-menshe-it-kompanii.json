@@ -1,0 +1,55 @@
+{
+  "slug": "vidkryly-na-13-menshe-it-kompanii",
+  "title": "В Україні за рік відкрили на 13% менше ІТ-компаній",
+  "excerpt": "Половина нових компаній — у Києві. Перше півріччя було значно активнішим за друге.",
+  "bodyMd": "В Україні 2026 року зареєстрували 2657 нових ІТ-компаній, на 12,7% менше, ніж торік, [порахувало](https://dou.ua/lenta/news/how-many-it-companies-in-ukraine-2026/) видання DOU.\n\nЖурналісти взяли дані аналітичної системи YC.Market за період з 1 січня до 30 грудня. За такий самий період 2025 року з'явилося 3045 компаній.\n\nРік починався зі зростання. За перші три місяці зареєстрували [902 компанії](https://dou.ua/lenta/news/new-it-companies-2026/) проти 480 роком раніше, а за пів року — [1642](https://dou.ua/lenta/news/skilki-novih-kompanii-vidkrilosya-v-it-sektori-u-2026-rotsi/). ==Отже, на друге півріччя припало лише близько тисячі нових компаній==, підрахувала редакція ProMedia за цими даними.\n\nПоловина нових компаній — київські: 1345 проти 1564 торік. На Львівщині їх поменшало з 364 до 286, на Харківщині — зі 143 до 107. Водночас у дев'яти областях реєстрацій побільшало. На Вінниччині, наприклад, відкрили 53 компанії проти 42 торік.\n\nМенше стало і нових підприємців-айтівців. За десять місяців 2026 року в ІТ зареєстрували 18 180 ФОПів, [найменше за шість років](https://dou.ua/lenta/news/it-fop-registrations-decline-2026/), за даними «Опендатаботу». Одна з можливих причин, пише DOU, — компанії частіше укладають із фахівцями трудові договори. Тож менше нових ФОПів не обов'язково означає, що в галузі поменшало працівників.\n\n---\n\n*Ілюстративне фото: розробники в офісі. Фото: [Compagnons / Unsplash](https://unsplash.com/photos/people-sitting-on-chair-in-front-of-computer-monitor-Fa9b57hffnM).*\n\n*За матеріалами [DOU](https://dou.ua/lenta/news/how-many-it-companies-in-ukraine-2026/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "дослідження",
+    "Україна",
+    "Київ"
+  ],
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "image",
+  "preparedAt": "2026-12-31",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«2657», «3045», «12,7%», області — https://dou.ua/lenta/news/how-many-it-companies-in-ukraine-2026/; «902», «480» — https://dou.ua/lenta/news/new-it-companies-2026/; «1642» — https://dou.ua/lenta/news/skilki-novih-kompanii-vidkrilosya-v-it-sektori-u-2026-rotsi/; «18 180» — https://dou.ua/lenta/news/it-fop-registrations-decline-2026/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«на друге півріччя припало лише близько тисячі нових компаній» — власний підрахунок 2657 − 1642 = 1015, джерело даних те саме (YC.Market); у тексті вказано: «підрахувала редакція ProMedia за цими даними»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Forbes переказує DOU, тому посилання на DOU: https://dou.ua/lenta/news/how-many-it-companies-in-ukraine-2026/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Динаміка протягом року і дані про ІТ-ФОПів: «найменше за шість років»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; назви DOU, YC.Market, Опендатабот — з https://dou.ua/lenta/news/how-many-it-companies-in-ukraine-2026/ і https://dou.ua/lenta/news/it-fop-registrations-decline-2026/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власна структура й формулювання, дослівних цитат немає; перевірено, зокрема, «Рік починався зі зростання» і «Менше стало і нових підприємців-айтівців»"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрито через WebFetch 31.12.2026: https://dou.ua/lenta/news/how-many-it-companies-in-ukraine-2026/, https://dou.ua/lenta/news/new-it-companies-2026/, https://dou.ua/lenta/news/skilki-novih-kompanii-vidkrilosya-v-it-sektori-u-2026-rotsi/, https://dou.ua/lenta/news/it-fop-registrations-decline-2026/"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/2026-12-31-it-ofis-monitory-unsplash.jpg",
+    "sourceUrl": "https://unsplash.com/photos/people-sitting-on-chair-in-front-of-computer-monitor-Fa9b57hffnM",
+    "licence": "Unsplash License",
+    "alt": "Розробники працюють за моніторами в офісі з великими вікнами",
+    "caption": {
+      "uk": "Ілюстративне фото: розробники в офісі. Фото: [Compagnons / Unsplash](https://unsplash.com/photos/people-sitting-on-chair-in-front-of-computer-monitor-Fa9b57hffnM)."
+    }
+  }
+}
