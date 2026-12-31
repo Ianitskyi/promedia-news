@@ -46,14 +46,17 @@ body.pm-donation-page{font-family:'Montserrat',Arial,sans-serif;background:#FCFB
 <div class="pm-tier top"><h3>Перша шпальта</h3><p class="price">від 2000 грн/міс</p><ul><li>пластикове посвідчення учасника спільноти</li><li>щомісячні наради команди ПроМедіа як слухач</li></ul></div>
 </div>
 <h2>Як вступити</h2>
-<ol class="pm-steps"><li>Заповніть заявку нижче.</li><li>Ми розглянемо її протягом 10 робочих днів.</li><li>Після схвалення надішлемо посилання для першого внеску. Участь починається з дня оплати.</li></ol>
-<p>Вступ не автоматичний: ми перевіряємо, що кандидат пов'язаний із медіа й поділяє професійні стандарти. Скасувати внесок або змінити рівень можна будь-коли.</p>
+<ol class="pm-steps"><li>Заповніть заявку нижче й назвіть двох людей із медіаспільноти, які можуть вас порекомендувати.</li><li>Ми зв'яжемося з рекомендувачами й розглянемо заявку протягом 10 робочих днів.</li><li>Після схвалення надішлемо посилання для першого внеску. Участь починається з дня оплати.</li></ol>
+<p>Вступ не автоматичний, і сама оплата чи пожертва не є вступом: внесок можна сплатити лише за особистим посиланням після схвалення заявки. У спільноті два напрями — «Журналістика» і «Комунікації»; учасники напряму «Комунікації» вказують, на кого працюють. Скасувати внесок або змінити рівень можна будь-коли.</p>
 <h2>Заявка на вступ</h2>
 <form id="pm-apply" class="pm-form" data-ok="Дякуємо! Заявку отримали. Ми напишемо вам на пошту протягом 10 робочих днів." data-err="Не вдалося надіслати заявку. Спробуйте ще раз або напишіть на info@promedia.report.">
 <label>Ім'я та прізвище<input name="name" required maxlength="120" autocomplete="name"></label>
 <label>Пошта<input name="email" type="email" required maxlength="254" autocomplete="email"></label>
 <label>Де ви працюєте або чим займаєтеся в медіа<input name="work" required maxlength="300"></label>
 <label>Посилання на ваші роботи або профіль<textarea name="links" maxlength="1500" placeholder="Кілька посилань, кожне з нового рядка"></textarea></label>
+<label>Напрям<select name="direction"><option value="journalism">Журналістика</option><option value="comms">Комунікації</option></select></label>
+<label>Перша рекомендація: ім'я та пошта людини з медіаспільноти, яка може вас порекомендувати<input name="rec1" required maxlength="200"></label>
+<label>Друга рекомендація: ім'я та пошта<input name="rec2" required maxlength="200"></label>
 <label>Бажаний рівень<select name="level"><option value="kolonka">Колонка — від 500 грн/міс</option><option value="shpalta">Шпальта — від 1000 грн/міс</option><option value="persha">Перша шпальта — від 2000 грн/міс</option></select></label>
 <label>Чому хочете долучитися (необов'язково)<textarea name="about" maxlength="2000"></textarea></label>
 <label class="chk"><input type="checkbox" name="consent" value="1" required>Погоджуюся з обробкою моїх даних для розгляду заявки відповідно до <a href="/privacy-policy/">Політики конфіденційності</a>.</label>

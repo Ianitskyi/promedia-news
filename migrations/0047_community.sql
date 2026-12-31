@@ -7,6 +7,9 @@ CREATE TABLE IF NOT EXISTS community_applications (
   links TEXT,
   about TEXT,
   level TEXT NOT NULL,
+  direction TEXT NOT NULL DEFAULT 'journalism', -- journalism | comms
+  rec1 TEXT,
+  rec2 TEXT,
   lang TEXT NOT NULL DEFAULT 'uk',
   status TEXT NOT NULL DEFAULT 'new', -- new | approved | rejected
   created_at TEXT NOT NULL DEFAULT (datetime('now'))

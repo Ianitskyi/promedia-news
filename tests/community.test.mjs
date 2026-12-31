@@ -12,7 +12,7 @@ function d1() {
 }
 const url = new URL("https://news.promedia.report/api/community/apply");
 const req = (body, origin = "https://promedia.report") => new Request(url, { method: "POST", headers: { Origin: origin, "Content-Type": "application/json" }, body: JSON.stringify(body) });
-const good = { name: "Олена Коваль", email: "O@Example.org", work: "редакторка регіонального медіа", level: "shpalta", consent: "1" };
+const good = { name: "Олена Коваль", email: "O@Example.org", work: "редакторка регіонального медіа", level: "shpalta", direction: "comms", rec1: "Іван Петренко, редактор", rec2: "Марія Шевчук, медіаюристка", consent: "1" };
 
 test("заявка зберігається, пошта в нижньому регістрі", async () => {
   const env = { DB: d1() };
@@ -22,6 +22,8 @@ test("заявка зберігається, пошта в нижньому ре
   assert.equal(row.email, "o@example.org");
   assert.equal(row.level, "shpalta");
   assert.equal(row.status, "new");
+  assert.equal(row.direction, "comms");
+  assert.equal((await handleCommunity(req({ ...good, rec2: "" }), env, url)).status, 400, "без двох рекомендацій не приймаємо");
 });
 
 test("без згоди чи з чужого сайту не приймаємо; пастка для ботів", async () => {
