@@ -6421,6 +6421,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "illia-ponomarenko",
+    "tag": "Ілля Пономаренко",
+    "aliases": [],
+    "name": {
+      "uk": "Ілля Пономаренко",
+      "en": "Illia Ponomarenko"
+    },
+    "role": {
+      "uk": "воєнний репортер, автор книжок, співзасновник The Kyiv Independent",
+      "en": "war reporter, author, co-founder of The Kyiv Independent"
+    },
+    "summary": {
+      "uk": "Український воєнний репортер, який пише англійською. Співзасновник The Kyiv Independent, автор двох книжок про Україну у видавництві Bloomsbury.",
+      "en": "Ukrainian war reporter who writes in English. Co-founder of The Kyiv Independent and author of two books about Ukraine published by Bloomsbury."
+    }
+  },
+  {
     "slug": "elon-musk",
     "tag": "Ілон Маск",
     "aliases": [],
