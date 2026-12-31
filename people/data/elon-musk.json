@@ -1,0 +1,74 @@
+{
+  "slug": "elon-musk",
+  "group": "intl",
+  "country": "США",
+  "kind": "other",
+  "name": {
+    "uk": "Ілон Маск",
+    "en": "Elon Musk"
+  },
+  "sort": {
+    "uk": "Маск Ілон",
+    "en": "Musk Elon"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "засновник і гендиректор SpaceX, гендиректор Tesla",
+    "en": "founder and CEO of SpaceX, CEO of Tesla"
+  },
+  "summary": {
+    "uk": "Американський підприємець, який контролює соцмережу X, чатбот Grok і супутниковий інтернет Starlink.",
+    "en": "US entrepreneur who controls the social network X, the Grok chatbot and the Starlink satellite internet service."
+  },
+  "bio": {
+    "uk": "У жовтні 2022 року Маск купив Twitter приблизно за 44 млрд доларів, а згодом перейменував його на X. У березні 2025 року соцмережа перейшла до його ШІ-компанії xAI, а в лютому 2026-го обидві стали частиною SpaceX.\n\nУ грудні 2022 року Twitter заблокував кількох журналістів, які писали про Маска, зокрема з CNN, The Washington Post і «Голосу Америки». Він звинуватив їх у розголошенні свого місцеперебування, але [доказів не навів](https://fortune.com/2022/12/17/elon-musk-reinstates-suspended-journalists-rift-twitter-media-organizations/). Більшість акаунтів відновили за два дні. Восени 2026 року Маск [став акціонером Skydance](https://news.promedia.report/article/ilon-mask-investuvav-u-vlasnyka-cnn-i-cbs), власника телеканалів CNN і CBS.\n\nДо кінця травня 2025 року був радником президента США Дональда Трампа й очолював DOGE — ініціативу зі скорочення державних видатків.\n\nЗ 2022 року SpaceX забезпечує Україну зв'язком Starlink. Того ж року Маск [відмовився ввімкнути його біля Криму](https://techcrunch.com/2023/09/08/musk-says-he-limited-ukraines-starlink-to-prevent-attack-on-russia) для атаки на російський флот і запропонував [«мирний план»](https://kyivindependent.com/elon-musk-starlink-to-work-in-ukraine-regardless-of-pentagon-funding), за яким Крим мав відійти Росії. На початку 2026 року запрацював «білий список» терміналів, щоб Starlink не користувалися російські військові. У грудні SpaceX [підтвердила](https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions/), що в жовтні навмисно обмежила зв'язок в Україні.",
+    "en": "In October 2022 Musk bought Twitter for about $44 billion and later renamed it X. In March 2025 the social network passed to his AI company xAI, and in February 2026 both became part of SpaceX.\n\nIn December 2022 Twitter suspended several journalists who had covered Musk, including reporters from CNN, The Washington Post and Voice of America. He accused them of disclosing his whereabouts but [gave no evidence](https://fortune.com/2022/12/17/elon-musk-reinstates-suspended-journalists-rift-twitter-media-organizations/). Most accounts were restored two days later. In autumn 2026 Musk [became a shareholder in Skydance](https://news.promedia.report/en/article/ilon-mask-investuvav-u-vlasnyka-cnn-i-cbs), the owner of CNN and CBS.\n\nUntil the end of May 2025 he was an adviser to US President Donald Trump and led DOGE, an initiative to cut government spending.\n\nSpaceX has provided Ukraine with Starlink connectivity since 2022. That year Musk [refused to activate it near Crimea](https://techcrunch.com/2023/09/08/musk-says-he-limited-ukraines-starlink-to-prevent-attack-on-russia) for an attack on the Russian fleet and proposed a [“peace plan”](https://kyivindependent.com/elon-musk-starlink-to-work-in-ukraine-regardless-of-pentagon-funding) under which Crimea would have gone to Russia. In early 2026 a whitelist of terminals was introduced to keep the Russian military from using Starlink. In December SpaceX [confirmed](https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions/) that it had deliberately restricted the service in Ukraine in October."
+  },
+  "sources": [
+    {
+      "title": "FourWeekMBA: Who Owns Twitter (X)? SpaceX and Elon Musk (2026)",
+      "url": "https://fourweekmba.com/who-owns-twitter/"
+    },
+    {
+      "title": "Brands Owned By: Companies Owned by Elon Musk",
+      "url": "https://brandsownedby.com/profiles/elon-musk/"
+    },
+    {
+      "title": "Fortune / AP: Elon Musk reinstates suspended journalists (2022)",
+      "url": "https://fortune.com/2022/12/17/elon-musk-reinstates-suspended-journalists-rift-twitter-media-organizations/"
+    },
+    {
+      "title": "CBC / AP: Elon Musk leaves Trump administration (2025)",
+      "url": "https://www.cbc.ca/lite/story/1.7546598"
+    },
+    {
+      "title": "TechCrunch: Musk says he limited Ukraine's Starlink to prevent attack on Russia (2023)",
+      "url": "https://techcrunch.com/2023/09/08/musk-says-he-limited-ukraines-starlink-to-prevent-attack-on-russia"
+    },
+    {
+      "title": "The Kyiv Independent: Starlink to work in Ukraine regardless of Pentagon funding (2022)",
+      "url": "https://kyivindependent.com/elon-musk-starlink-to-work-in-ukraine-regardless-of-pentagon-funding"
+    },
+    {
+      "title": "DOU: SpaceX підтвердила, що навмисно обмежила Starlink в Україні (2026)",
+      "url": "https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions/"
+    },
+    {
+      "title": "ProMedia: Ілон Маск інвестував у власника CNN і CBS (2026)",
+      "url": "https://news.promedia.report/article/ilon-mask-investuvav-u-vlasnyka-cnn-i-cbs"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.cbc.ca/lite/story/1.7546598",
+    "quote": "Elon Musk is leaving his government role as a top adviser to U.S. President Donald Trump"
+  },
+  "photo": {
+    "url": "https://news.promedia.report/img/news/elon-musk-2024-horizontal.jpg",
+    "author": "Wcamp9",
+    "license": "CC BY 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_March_28_2024.jpg",
+    "sourceName": "Вікісховище"
+  },
+  "updated": "2026-12-31"
+}

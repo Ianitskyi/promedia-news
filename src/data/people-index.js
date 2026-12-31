@@ -6343,6 +6343,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "elon-musk",
+    "tag": "Ілон Маск",
+    "aliases": [],
+    "name": {
+      "uk": "Ілон Маск",
+      "en": "Elon Musk"
+    },
+    "role": {
+      "uk": "засновник і гендиректор SpaceX, гендиректор Tesla",
+      "en": "founder and CEO of SpaceX, CEO of Tesla"
+    },
+    "summary": {
+      "uk": "Американський підприємець, який контролює соцмережу X, чатбот Grok і супутниковий інтернет Starlink.",
+      "en": "US entrepreneur who controls the social network X, the Grok chatbot and the Starlink satellite internet service."
+    }
+  },
+  {
     "slug": "inna-vedernikova",
     "tag": "Інна Ведернікова",
     "aliases": [],

@@ -8,12 +8,13 @@
   "штучний інтелект",
   "SpaceX",
   "Anthropic",
-  "The New York Times"
+  "The New York Times",
+  "Ілон Маск"
  ],
  "relatedMediaIds": [],
  "isImportant": false,
  "cardStyle": "image",
- "revision": "2026-12-31-v1",
+ "revision": "2026-12-31-v2",
  "preparedAt": "2026-12-31",
  "selfCheck": [
   {
