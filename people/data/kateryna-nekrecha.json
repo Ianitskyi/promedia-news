@@ -1,0 +1,51 @@
+{
+ "slug": "kateryna-nekrecha",
+ "group": "ua",
+ "country": "Україна",
+ "kind": "journalist",
+ "name": {
+  "uk": "Катерина Некреча",
+  "en": "Kateryna Nekrecha"
+ },
+ "sort": {
+  "uk": "Некреча Катерина",
+  "en": "Nekrecha Kateryna"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "журналістка, телеведуча «Еспресо»",
+  "en": "journalist, TV presenter at Espreso"
+ },
+ "summary": {
+  "uk": "Українська журналістка, ведуча програми «Що далі?» на телеканалі «Еспресо».",
+  "en": "Ukrainian journalist who presents the programme Shcho Dali? (What's Next?) on the TV channel Espreso."
+ },
+ "bio": {
+  "uk": "Катерина Некреча — українська журналістка й телеведуча. Багато років співпрацювала з Радіо Свобода.\n\nУ серпні 2026 року разом із Віталієм Портниковим очолила ініціативну групу, яка запустила на телеканалі «Еспресо» щоденну програму «Що далі?» і щотижневий подкаст «Чорна скринька. Портников та Некреча».",
+  "en": "Kateryna Nekrecha is a Ukrainian journalist and TV presenter. She worked with Radio Svoboda, the Ukrainian service of Radio Free Europe/Radio Liberty, for many years.\n\nIn August 2026 she and Vitalii Portnikov led the group that launched the daily programme Shcho Dali? (What's Next?) and a weekly podcast on the TV channel Espreso."
+ },
+ "facts": [
+  [
+   "Медіа",
+   "«Еспресо»"
+  ]
+ ],
+ "photo": {
+  "wiki": [],
+  "check": [
+   "Некреча",
+   "Nekrecha"
+  ]
+ },
+ "sources": [
+  {
+   "title": "Еспресо: команда колишніх журналістів Радіо Свобода запускає два нові проєкти",
+   "url": "https://espreso.tv/espresotv-shcho-dali-ta-chorna-skrinka-komanda-kolishnikh-zhurnalistiv-radio-svoboda-zapuskae-dva-novi-proekti-na-espreso"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://espreso.tv/espresotv-shcho-dali-ta-chorna-skrinka-komanda-kolishnikh-zhurnalistiv-radio-svoboda-zapuskae-dva-novi-proekti-na-espreso",
+  "quote": "Катерина Некреча та Богдан Логунов, ведучі проєкту \"Що далі?\""
+ },
+ "updated": "2026-12-31"
+}

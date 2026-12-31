@@ -6862,6 +6862,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kateryna-nekrecha",
+    "tag": "Катерина Некреча",
+    "aliases": [],
+    "name": {
+      "uk": "Катерина Некреча",
+      "en": "Kateryna Nekrecha"
+    },
+    "role": {
+      "uk": "журналістка, телеведуча «Еспресо»",
+      "en": "journalist, TV presenter at Espreso"
+    },
+    "summary": {
+      "uk": "Українська журналістка, ведуча програми «Що далі?» на телеканалі «Еспресо».",
+      "en": "Ukrainian journalist who presents the programme Shcho Dali? (What's Next?) on the TV channel Espreso."
+    }
+  },
+  {
     "slug": "kateryna-potapova",
     "tag": "Катерина Потапова",
     "aliases": [],
