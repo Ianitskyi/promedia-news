@@ -18,14 +18,33 @@
   "cover": {
     "url": "/img/news/lyzhi-konan-doil-na-lyzhakh-1894.jpg",
     "sourceUrl": "https://archive.org/details/StrandMagazine48",
-    "focus": { "mobile": { "x": 50, "y": 15 }, "desktop": { "x": 50, "y": 15 }, "feed": { "x": 50, "y": 15 }, "social": { "x": 50, "y": 15 } },
+    "focus": {
+      "mobile": {
+        "x": 50,
+        "y": 15
+      },
+      "desktop": {
+        "x": 50,
+        "y": 15
+      },
+      "feed": {
+        "x": 50,
+        "y": 15
+      },
+      "social": {
+        "x": 50,
+        "y": 15
+      }
+    },
     "licence": "суспільне надбання (The Strand Magazine, 1894), скан Internet Archive",
     "alt": "Артур Конан Дойл на лижах піднімає одну ногу, поруч жінка з лижною палицею, позаду гори Давоса",
     "caption": {
       "uk": "Артур Конан Дойл на лижах у Давосі. Ілюстрація до його статті An Alpine Pass on \"Ski\", The Strand Magazine, грудень 1894 року. Скан: Internet Archive, суспільне надбання.",
       "en": "Arthur Conan Doyle on skis in Davos. Illustration to his article An Alpine Pass on \"Ski\", The Strand Magazine, December 1894. Scan: Internet Archive, public domain.",
       "crh": "Arthur Conan Doyle Davosta çanğılarda. Onıñ An Alpine Pass on \"Ski\" maqalesine illüstratsiya, The Strand Magazine, 1894 senesi dekabr. Skan: Internet Archive, umumiy mülk."
-    }
+    },
+    "altEn": "Arthur Conan Doyle on skis, lifting one leg, with a woman holding a ski pole beside him and the mountains of Davos behind",
+    "altCrh": "Arthur Conan Doyle çanğılarda bir ayağını kötere, yanında çanğı tayağını tutqan qadın, arqada Davos dağları"
   },
   "bodyCommons": {
     "lunn": {
@@ -43,7 +62,7 @@
   "cardStyle": "hero",
   "tts": false,
   "publishAt": "2026-12-29T07:00:00+02:00",
-  "revision": "2026-12-29-focus-v2",
+  "revision": "2026-12-29-focus-v2-qa-t9",
   "coverFocusRevision": "2026-12-29-focus-v2",
   "preparedAt": "2026-12-03",
   "titleEn": "Falling, laughing, writing: how journalists took to skis",
@@ -55,9 +74,10 @@
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2026-12-13T23:18:00+02:00",
-    "quote": "Журналістика на лижах. Окей.",
-    "session": "claude.ai, проєкт ProMedia News"
+    "at": "2026-12-31T08:20:45+02:00",
+    "quote": "Т9 так на всі",
+    "text": "Т9-6 (звіт перевірки якості 30.12.2026): додано опис обкладинки (alt) англійською й кримськотатарською.",
+    "session": "https://claude.ai/code/session_01Xiv7Eccc42Wk9yXxaWks4m"
   },
   "factcheckOverride": {
     "name": "Андрій Яніцький",

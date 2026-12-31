@@ -43,7 +43,9 @@
       "crh": "İllüstrativ fotoresim: renkli qayd kâğıtları olğan kâğıt yığını. Fotoresim: Tanja Tepavac / Unsplash."
     },
     "licence": "Unsplash License",
-    "sourceUrl": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA"
+    "sourceUrl": "https://unsplash.com/photos/stack-of-papers-marked-with-colorful-sticky-tabs-81ikZZG7_AA",
+    "altEn": "A stack of papers with coloured bookmarks",
+    "altCrh": "Renkli yer işaretleri olğan qağıt yığını"
   },
   "relatedMediaIds": [
     "atlas-a94768315e2cc9",
@@ -61,17 +63,16 @@
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2026-12-29T16:37:00+02:00",
-    "quote": "Виправляй, оновлюй",
-    "session": "https://claude.ai/code/session_01Xiv7EfjzPvcAqm7NA46TXr",
-    "note": "правка: суми в доларах США в іноземних версіях; український текст не змінено",
-    "previous": "Andrii Ianitskyi"
+    "at": "2026-12-31T08:20:45+02:00",
+    "quote": "Т9 так на всі",
+    "text": "Т9-6 (звіт перевірки якості 30.12.2026): додано опис обкладинки (alt) англійською й кримськотатарською.",
+    "session": "https://claude.ai/code/session_01Xiv7Eccc42Wk9yXxaWks4m"
   },
   "isImportant": false,
   "cardStyle": "hero",
   "tts": false,
   "publishAt": "2027-01-10T07:00:00+02:00",
-  "revision": "2026-12-29-usd",
+  "revision": "2026-12-29-usd-qa-t9",
   "weekendOk": true,
   "weekendDecision": "Андрій Яніцький, 14.12.2026 20:48: «давай статті розводити на вихідні»",
   "selfCheck": [
