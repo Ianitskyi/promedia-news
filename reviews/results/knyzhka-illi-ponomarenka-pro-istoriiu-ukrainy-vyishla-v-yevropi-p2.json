@@ -1,0 +1,147 @@
+{
+  "slug": "knyzhka-illi-ponomarenka-pro-istoriiu-ukrainy-vyishla-v-yevropi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T21:25:49.047Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Хибних фактів, тверджень, сильніших за джерело, чи помилок у цитаті не знайдено. Звірено всі фактичні речення тексту, заголовок, лід, підпис і одну цитату. Усі сім сторінок відкрилися через WebFetch (він повертає переказ сторінки, а Publishers Weekly і The Bulletin — зі збереженої копії); допис в X звірено лише за скриншотом. Обов'язкова правка одна: речення про «примірники з Америки» — близький переказ автора без атрибуції. Решта — дрібні поради. Обкладинку переглянуто візуально, файл тотожний файлу з коміту попереднього перегляду c02e53f. Дослівного погодження обкладинки рецензент не бачив: відповідальний за випуск має його підтвердити. Перекладів ще немає, їх не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Книжка вийшла 31 грудня у Великій Британії та Європі",
+        "status": "confirmed",
+        "evidence": "Скриншот: «today, December 31, my second book… is finally out in the UK and Europe as well». Waterstones: Published 31/12/2026. Європу підтверджує лише автор, і текст на нього посилається.",
+        "sourceUrl": "https://x.com/IAPonomarenko/status/2138597228994252921",
+        "fix": ""
+      },
+      {
+        "claim": "В Америці книжка з'явилася 10 листопада",
+        "status": "confirmed",
+        "evidence": "NetGalley: Bloomsbury USA, Pub date Nov 10, 2026, ціна в доларах; audiobooks.com: November 10, 2026.",
+        "sourceUrl": "https://www.netgalley.com/catalog/book/862222",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «в усій її драмі, епічному розмаху, з її сльозами та її надією»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «showing them Ukraine in all its drama, its epic sweep, its tears and its hope». Зміст і автор правильні. «Хотів показати» відповідає «what I set out to do».",
+        "sourceUrl": "https://x.com/IAPonomarenko/status/2138597228994252921",
+        "fix": ""
+      },
+      {
+        "claim": "Понад тисяча років; від слов'янських племен до нинішньої війни; Ярослав Мудрий, Тарас Шевченко, Сергій Корольов",
+        "status": "confirmed",
+        "evidence": "Опис на NetGalley: понад 1000 років, названо всіх трьох. Межі розповіді є і в дописі автора.",
+        "sourceUrl": "https://www.netgalley.com/catalog/book/862222",
+        "fix": ""
+      },
+      {
+        "claim": "384 сторінки, тверда обкладинка, 24,99 фунта",
+        "status": "confirmed",
+        "evidence": "Waterstones: Hardback 384 Pages, £24.99.",
+        "sourceUrl": "https://www.waterstones.com/book/the-land-of-tears-and-hope/illia-ponomarenko/9781639738786",
+        "fix": ""
+      },
+      {
+        "claim": "Є електронна версія та аудіокнига, яку начитав британський актор Грег Колпакчі",
+        "status": "confirmed",
+        "evidence": "Допис: «narrated by British actor Greg Kolpakchi»; audiobooks.com: Greg Kolpakchi. Слово «британський» є лише в автора, атрибуція в тексті є. Українське написання імені — транслітерація, окремим джерелом не підтверджене.",
+        "sourceUrl": "https://www.audiobooks.com/audiobook/land-of-tears-and-hope-the-ukrainian-story/1065631",
+        "fix": ""
+      },
+      {
+        "claim": "Перша книжка вийшла в травні 2024 року в тому самому видавництві; це спогади про битву за Київ",
+        "status": "confirmed",
+        "evidence": "Publishers Weekly: Bloomsbury, «(May)», рецензія 04/22/2024, «a blend of memoir and reportage». Рік випливає з дати рецензії. KQED (07.05.2024): розповідь від першої особи про битву за Київ.",
+        "sourceUrl": "https://publishersweekly.com/9781639733873",
+        "fix": ""
+      },
+      {
+        "claim": "Писав про оборону для Kyiv Post",
+        "status": "confirmed",
+        "evidence": "The Bulletin: «a Ukrainian defense reporter, was fired from his job at the Kyiv Post»; KQED: former defense and security reporter, The Kyiv Post.",
+        "sourceUrl": "https://thebulletin.org/2022/04/illia-ponomarenko-ukraines-most-followed-war-journalist-is-a-dude-from-donbas/",
+        "fix": ""
+      },
+      {
+        "claim": "2021 року став одним зі співзасновників The Kyiv Independent",
+        "status": "confirmed",
+        "evidence": "The Bulletin: після звільнення в листопаді 2021 року репортери, серед них Пономаренко, вирішили створити видання. KQED: co-founder. Два посилання разом підтверджують речення.",
+        "sourceUrl": "https://www.kqed.org/forum/2010101905651/illia-ponomarenko-on-reporting-from-ukraines-front-lines",
+        "fix": ""
+      },
+      {
+        "claim": "Працював там до 2023 року",
+        "status": "confirmed",
+        "evidence": "Сторінка автора: «was a defense and security reporter at the Kyiv Independent in 2021-2023».",
+        "sourceUrl": "https://kyivindependent.com/author/illia-ponomarenko/",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на допис в X",
+        "status": "unverifiable",
+        "evidence": "Сторінка не відкривається, номер допису на скриншоті не видно. Час, закодований у номері, — 31.12.2026, 11:24 UTC — узгоджується з позначкою «9 год» на скриншоті о 23:15.",
+        "sourceUrl": "https://x.com/IAPonomarenko/status/2138597228994252921",
+        "fix": "Відкрити посилання вручну перед випуском."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Тепер європейським читачам не доведеться довго чекати на примірники з Америки",
+        "likelySource": "Допис автора: «those of you in the Old World no longer have to wait ages for your copies to arrive from America»",
+        "kind": "close_paraphrase",
+        "fix": "В Америці книжка [з'явилася](https://www.netgalley.com/catalog/book/862222) ще 10 листопада, і, за словами автора, досі європейцям доводилося замовляти її звідти. Або простіше: «У США книжка [з'явилася](…) ще 10 листопада»."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "в усій її драмі, епічному розмаху, з її сльозами та її надією",
+        "problem": "Калька: ряд граматично не узгоджений, двічі «її». Необов'язково.",
+        "fix": "«в усьому її драматизмі й епічному розмаху, з її сльозами й надією»; так само оновити selfCheck."
+      },
+      {
+        "fragment": "в Британії та Європі",
+        "problem": "Британія — теж Європа, хоча так сказав автор. Необов'язково.",
+        "fix": "За бажання: «у Британії та решті Європи»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з фактом",
+        "fragment": "Розповідь охоплює понад тисячу років, від давніх слов'янських племен до нинішньої війни.",
+        "fix": "Необов'язково: посилання стоїть аж у наступному реченні. Можна почати: «За [описом](https://www.netgalley.com/catalog/book/862222) книжки, розповідь охоплює понад тисячу років…», а далі: «Серед героїв — …»."
+      },
+      {
+        "rule": "Підпис обкладинки — у cover.caption, а не рядком під лінією (PHOTO_RULES.md)",
+        "fragment": "*Обкладинка книжки The Land of Tears and Hope. Зображення: Bloomsbury.*",
+        "fix": "Прибрати рядок з bodyMd: той самий підпис уже є в cover.caption."
+      },
+      {
+        "rule": "Погодження конкретного зображення",
+        "fragment": "ponomarenko-land-of-tears-and-hope.jpg",
+        "fix": "Правки файлу не треба. Перед випуском зафіксувати дослівне погодження обкладинки: у нотатці 323 вона ще «чекає погодження», а пізнішого погодження рецензент не бачив. Без нього правила забороняють випуск."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У перекладених заголовках лишити слово «Україна» й пояснити, хто такий Ілля Пономаренко (український воєнний репортер).",
+        "why": "Правило про самодостатній заголовок в іншомовних версіях."
+      }
+    ],
+    "headlineOptions": [
+      "Книжка Іллі Пономаренка про історію України вийшла в Британії та Європі",
+      "Воєнний репортер Ілля Пономаренко видав у Європі книжку про історію України"
+    ],
+    "illustration": [
+      {
+        "type": "cover",
+        "what": "Офіційна обкладинка: червоний силует пам'ятника засновникам Києва на блакитно-жовтому тлі, розмиті поля. Збігається з підписом, альт-текстом і обкладинкою в дописі.",
+        "whereInText": "Обкладинка новини",
+        "sourceHint": "Bloomsbury; допис автора в X"
+      }
+    ]
+  }
+}
