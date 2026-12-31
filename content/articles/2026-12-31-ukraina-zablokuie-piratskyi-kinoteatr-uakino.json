@@ -1,0 +1,79 @@
+{
+  "slug": "ukraina-zablokuie-piratskyi-kinoteatr-uakino",
+  "title": "В Україні заблокують UAKino — один із найвідвідуваніших сайтів країни",
+  "excerpt": "Провайдери мають закрити доступ до піратського онлайн-кінотеатру на час воєнного стану. Блокування ініціювала кіберполіція.",
+  "bodyMd": "Українські інтернет-провайдери мають закрити доступ до UAKino — піратського онлайн-кінотеатру з фільмами, серіалами й мультфільмами українською мовою.\n\n[Розпорядження № 1002/4797](https://cip.gov.ua/ua/news/rozporyadzhennya-ncu-vid-30-12-2026-1002-4797-pro-obmezhennya-dostupu-do-resursiv-internetu) видав 30 грудня Національний центр оперативно-технічного управління електронними комунікаційними мережами (НЦУ). Документ оприлюднили на сайті Держспецзв'язку. Блокування ініціював Департамент кіберполіції Національної поліції.\n\nОбмеження стосується нинішнього домену UAKino і ще одного сайту. Провайдери мають прозвітувати про виконання протягом трьох робочих днів. Блокування назвали тимчасовим: ==воно діятиме, доки в Україні не припинять або не скасують воєнний стан==. Чому сайт блокують, у розпорядженні не пояснили.\n\nУ листопаді UAKino мав понад 53 мільйони відвідувань з України й посів п'яте місце серед найпопулярніших сайтів країни, [за даними сервісу вебаналітики Semrush](https://www.semrush.com/trending-websites/ua/all). Піратський кінотеатр випередив ChatGPT, Facebook та Instagram.\n\nЦе не перша спроба закрити UAKino. Його попередній домен НЦУ [заблокував у червні 2024 року](https://uablocklist.com/blocklist/uakino.club), але кінотеатр продовжив працювати за іншою адресою.\n\nУ серпні 2024 року, [за даними dev.ua](https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613), правоохоронці відкрили кримінальне провадження про ймовірне порушення авторських прав. Підставою стало звернення Української антипіратської асамблеї. Експертиза оцінила ймовірні збитки компаній Amazon і Universal лише від трьох фільмів на попередньому домені сайту, зокрема «Оппенгеймера», майже в 6,4 мільйона гривень.\n\n---\n\n*Ілюстративне фото: перегляд відео на ноутбуці. Фото: Florencia Viadana / Unsplash.*\n\n*Текст підготовлено за допомогою ШІ за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*\n",
+  "tags": [
+    "Новини",
+    "кіно",
+    "авторське право",
+    "UAKino"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2026-12-31",
+  "cover": {
+    "url": "/img/news/uakino-pereglyad-filmu-noutbuk-unsplash.jpg",
+    "alt": "Людина лежить на ліжку й дивиться відео на ноутбуці, обличчя не видно",
+    "sourceUrl": "https://unsplash.com/photos/woman-lying-on-bed-while-watching-tv-RqRCejwnccw",
+    "licence": "Unsplash License",
+    "caption": {
+      "uk": "Ілюстративне фото: перегляд відео на ноутбуці. Фото: Florencia Viadana / Unsplash.",
+      "en": "Illustrative photo: watching a video on a laptop. Photo: Florencia Viadana / Unsplash.",
+      "crh": "İllüstrativ foto: noutbukta video baquv. Foto: Florencia Viadana / Unsplash."
+    },
+    "altEn": "A person lying on a bed and watching a video on a laptop, face not visible",
+    "altCrh": "Yataqta yatıp noutbukta video baqqan adam, yüzü körünmey"
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«протягом трьох робочих днів», «Департамент кіберполіції Національної поліції» — https://cip.gov.ua/ua/news/rozporyadzhennya-ncu-vid-30-12-2026-1002-4797-pro-obmezhennya-dostupu-do-resursiv-internetu (PDF розпорядження відкрито); «понад 53 мільйони відвідувань», «п'яте місце серед найпопулярніших сайтів» — https://www.semrush.com/trending-websites/ua/all"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«правоохоронці відкрили кримінальне провадження про ймовірне порушення» — ухвала суду не відкрилася, тому з атрибуцією dev.ua; вироку немає"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«Розпорядження № 1002/4797» — першоджерело https://cip.gov.ua/ua/news/rozporyadzhennya-ncu-vid-30-12-2026-1002-4797-pro-obmezhennya-dostupu-do-resursiv-internetu"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«піратського онлайн-кінотеатру з фільмами, серіалами й мультфільмами українською мовою»; «сервісу вебаналітики Semrush»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Національний центр оперативно-технічного управління електронними комунікаційними мережами» — назву скопійовано з розпорядження; людей у тексті не названо"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«Це не перша спроба закрити UAKino» — переказ своїми словами, цитат немає"
+    }
+  ],
+  "titleEn": "Ukraine to block UAKino, one of the country's most visited websites",
+  "excerptEn": "Internet providers must cut access to the pirate streaming site for as long as martial law lasts. The cyber police requested the block.",
+  "bodyMdEn": "Ukrainian internet providers must cut off access to UAKino, a pirate streaming site offering films, series and cartoons in Ukrainian.\n\n[Order No. 1002/4797](https://cip.gov.ua/ua/news/rozporyadzhennya-ncu-vid-30-12-2026-1002-4797-pro-obmezhennya-dostupu-do-resursiv-internetu) was issued on 30 December by Ukraine's National Centre for Operational and Technical Management of Electronic Communications Networks. It was published on the website of the State Service of Special Communications and Information Protection, a government agency. The block was requested by the Cyber Police Department of the National Police.\n\nThe restriction covers UAKino's current domain and one other website. Providers must report on compliance within three working days. The block is described as temporary: ==it will remain in force until martial law in Ukraine is terminated or lifted==. The order does not explain why the site is being blocked.\n\nIn November UAKino had more than 53 million visits from Ukraine and ranked fifth among the country's most popular websites, [according to the web analytics service Semrush](https://www.semrush.com/trending-websites/ua/all). The pirate site was ahead of ChatGPT, Facebook and Instagram.\n\nThis is not the first attempt to shut UAKino down. The centre [blocked its previous domain in June 2024](https://uablocklist.com/blocklist/uakino.club), but the site carried on at a different address.\n\nIn August 2024, [according to the Ukrainian tech outlet dev.ua](https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613), law enforcement opened a criminal case over suspected copyright infringement. It followed a complaint by the Ukrainian Anti-Piracy Assembly. An expert assessment put the possible losses of Amazon and Universal from just three films on the site's previous domain, including Oppenheimer, at almost 6.4 million hryvnias (about $142,000).\n\n---\n\n*Illustrative photo: watching a video on a laptop. Photo: Florencia Viadana / Unsplash.*\n\n*This text was prepared with the help of AI according to a brief by ProMedia NGO. The decision to publish was made by Andrii Ianitskyi.*\n",
+  "titleCrh": "Ukrayinada eñ çoq ziyaret etilgen saytlardan biri — UAKino blok etilecek",
+  "excerptCrh": "Provayderler cenk vaziyeti devamında pirat onlayn kinoteatrğa irişimni qapatmaq kerek. Blok etüv teşebbüsinen kiberpolitsiya çıqtı.",
+  "bodyMdCrh": "Ukrayina internet provayderleri UAKinoğa irişimni qapatmaq kerek. Bu, ukrain tilinde filmler, seriallar ve multfilmler köstergen pirat onlayn kinoteatrdır.\n\n[1002/4797 sayılı emirni](https://cip.gov.ua/ua/news/rozporyadzhennya-ncu-vid-30-12-2026-1002-4797-pro-obmezhennya-dostupu-do-resursiv-internetu) 30 dekabrde Elektron kommunikatsiya ağlarını operativ-tehnik idare etüv milliy merkezi çıqardı. Vesiqa Devlet mahsus bağ ve malümatnı qorçalav hızmetiniñ saytında derc etildi. Blok etüv teşebbüsinen Milliy politsiyanıñ Kiberpolitsiya departamenti çıqtı.\n\nSıñırlav UAKinonıñ şimdiki domenine ve daa bir saytqa aittir. Provayderler üç iş künü içinde emirniñ becerilgeni aqqında haber bermek kerek. Blok etüv muvaqqat dep adlandırıldı: ==o, Ukrayinada cenk vaziyeti toqtatılğance ya da lâğu etilgence amelde olacaq==. Saytnıñ ne içün blok etilgeni emirde añlatılmadı.\n\nNoyabrde UAKinoğa Ukrayinadan 53 milliondan ziyade ziyaret oldı ve o, memleketniñ eñ populâr saytları arasında beşinci yerni aldı, [Semrush veb-analitika hızmetiniñ malümatına köre](https://www.semrush.com/trending-websites/ua/all). Pirat kinoteatr ChatGPT, Facebook ve Instagramdan ögge keçti.\n\nBu, UAKinonı qapatmağa birinci tırışuv degil. Onıñ evelki domenini merkez [2024 senesi iyün ayında blok etti](https://uablocklist.com/blocklist/uakino.club), amma kinoteatr başqa adreste çalışmağa devam etti.\n\n2024 senesi avgust ayında, [dev.ua malümatına köre](https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613), uquq qorçalayıcı organlar müellif aqlarınıñ ihtimal etilgen bozuluvı boyunca cinaiy iş açtılar. Buña Ukrayina antipirat assambleyasınıñ muracaatı sebep oldı. Ekspertiza Amazon ve Universal şirketleriniñ saytnıñ evelki domenindeki tek üç filmden, şu cümleden Oppenheimerden, ihtimal etilgen zararını 6,4 million grivnağa yaqın dep qıymetledi.\n\n---\n\n*İllüstrativ foto: noutbukta video baquv. Foto: Florencia Viadana / Unsplash.*\n\n*Bu metin SZ yardımı ile ProMedia İCTniñ tehnik vazifesine köre azırlandı. Neşir aqqında qararnı Andrii Ianitskyi qabul etti.*\n",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-31T02:49:00+02:00",
+    "quote": "публікуй",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "urgentQuote": "без черги зараз",
+    "question": "Погоджуєте текст і це фото до негайної публікації на news.promedia.report?"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-31T02:49:00+02:00",
+    "quote": "публікуй",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "file": "uakino-pereglyad-filmu-noutbuk-unsplash.jpg"
+  },
+  "urgent": true,
+  "revision": "2026-12-31-v1"
+}
