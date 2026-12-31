@@ -1,8 +1,8 @@
 {
  "slug": "softserve-stala-pryvileiovanym-partnerom-rozrobnyka-claude",
  "title": "SoftServe стала привілейованим партнером розробника Claude",
- "excerpt": "Українська IT-компанія підготувала понад 1000 сертифікованих інженерів. Що дає цей статус і чого бракує до найвищого.",
- "bodyMd": "Українська IT-компанія SoftServe отримала статус Preferred у партнерській мережі Anthropic, американського розробника ШІ-моделі Claude. Про це [SoftServe повідомила 8 грудня](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).\n\nДо мережі входять фірми, які впроваджують Claude у своїх клієнтів. Вищий за Preferred лише один рівень, Global Premier. Новий статус означає, що Anthropic зможе рекомендувати SoftServe потенційним клієнтам, помітніше показуватиме її у своєму каталозі та залучатиме до спільних рекламних кампаній.\n\nДля рівня Preferred потрібно щонайменше 100 сертифікованих фахівців, 15 спільних клієнтів і три публічні історії впровадження, [ідеться в умовах Anthropic](https://www.anthropic.com/news/services-track-partner-hub). У SoftServe, за її даними, понад 1000 таких інженерів, 25 впроваджень і три історії. ==Фахівців уже досить і для найвищого рівня, але там потрібні, зокрема, ще й 100 клієнтів та 15 історій.==\n\nОфіційно компанії співпрацюють із липня. Один із клієнтів SoftServe, постачальник систем для розрахунку зарплат Payworks, завдяки ШІ-агентам виконав утричі більше роботи. Це [оцінка самої SoftServe](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).\n\nSoftServe — одна з найбільших IT-компаній України. За перше півріччя 2026 року її українська команда зменшилася на 220 фахівців, [підрахувало видання DOU](https://dou.ua/lenta/articles/top-50-summer-2026/). Компанія пояснила це природним відпливом людей, внутрішніми змінами та новими потребами бізнесу.\n\n---\n\n*Логотипи SoftServe і Anthropic. Зображення: [SoftServe](https://www.softserveinc.com), [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами SoftServe, [Anthropic](https://www.anthropic.com/news/services-track-partner-hub) і [DOU](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
+ "excerpt": "Українська IT-компанія підготувала понад 1000 сертифікованих інженерів. Що дає цей статус і які вимоги до найвищого.",
+ "bodyMd": "Українська IT-компанія SoftServe отримала статус Preferred у партнерській програмі Anthropic, американського розробника ШІ-моделі Claude. Про це SoftServe повідомила 8 грудня 2026 року, [пише DOU](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).\n\nУчасники програми допомагають своїм клієнтам упроваджувати Claude. Вищий за Preferred лише один рівень, Global Premier. Новий статус означає, що Anthropic зможе рекомендувати SoftServe потенційним клієнтам, зробить її помітнішою в каталозі партнерів і залучатиме до спільних рекламних кампаній.\n\nДля рівня Preferred потрібно щонайменше 100 сертифікованих фахівців, 15 спільних клієнтів і три публічні історії впровадження, [ідеться в умовах Anthropic](https://www.anthropic.com/news/services-track-partner-hub). ==У SoftServe, за її даними, понад 1000 сертифікованих інженерів, 25 впроваджень і три історії.== Для Global Premier вимоги значно вищі: від 1000 фахівців, 100 клієнтів у трьох або більше регіонах світу, 15 історій і спільний з Anthropic бізнес-план.\n\nОфіційно компанії співпрацюють із липня. Серед клієнтів SoftServe — Payworks, постачальник систем для управління персоналом і розрахунку зарплат. За [оцінкою самої SoftServe](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/), ШІ-агенти допомогли там утричі збільшити обсяг виконаної роботи.\n\nSoftServe — одна з найбільших IT-компаній України. За перше півріччя 2026 року її українська команда зменшилася на 220 фахівців, [підрахувало видання DOU](https://dou.ua/lenta/articles/top-50-summer-2026/). Компанія пояснила це природним відпливом людей, внутрішніми змінами та новими потребами бізнесу.\n\n---\n\n*Логотипи SoftServe і Anthropic. Зображення: [SoftServe](https://www.softserveinc.com), [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами SoftServe, [Anthropic](https://www.anthropic.com/news/services-track-partner-hub) і [DOU](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
  "tags": [
   "Новини",
   "штучний інтелект",
@@ -13,16 +13,16 @@
  "relatedMediaIds": [],
  "isImportant": false,
  "cardStyle": "image",
- "revision": "2026-12-31-v5",
+ "revision": "2026-12-31-v6",
  "preparedAt": "2026-12-31",
  "selfCheck": [
   {
    "lesson": "fact-sources",
-   "evidence": "«щонайменше 100 сертифікованих фахівців», «100 клієнтів та 15 історій» — https://www.anthropic.com/news/services-track-partner-hub; «понад 1000 таких інженерів, 25 впроваджень» — https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/; «зменшилася на 220 фахівців» — https://dou.ua/lenta/articles/top-50-summer-2026/."
+   "evidence": "«щонайменше 100 сертифікованих фахівців», «від 1000 фахівців, 100 клієнтів у трьох або більше регіонах» — https://www.anthropic.com/news/services-track-partner-hub; «понад 1000 сертифікованих інженерів, 25 впроваджень» — https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/; «зменшилася на 220 фахівців» — https://dou.ua/lenta/articles/top-50-summer-2026/"
   },
   {
    "lesson": "fact-doubtful",
-   "evidence": "Результат клієнта приписано компанії: «завдяки ШІ-агентам виконав утричі більше роботи», одразу за цим — оцінка самої SoftServe"
+   "evidence": "Дані компанії приписано їй: «У SoftServe, за її даними»; «допомогли там утричі збільшити обсяг виконаної роботи» — за оцінкою самої SoftServe"
   },
   {
    "lesson": "first-source",
@@ -30,11 +30,11 @@
   },
   {
    "lesson": "context",
-   "evidence": "«До мережі входять фірми, які впроваджують Claude у своїх клієнтів»"
+   "evidence": "«Учасники програми допомагають своїм клієнтам упроваджувати Claude»; «американського розробника ШІ-моделі Claude»"
   },
   {
    "lesson": "names",
-   "evidence": "Людей у тексті немає; назви з джерел: «постачальник систем для розрахунку зарплат Payworks»"
+   "evidence": "Людей у тексті немає; назви з джерел: «постачальник систем для управління персоналом і розрахунку зарплат»"
   },
   {
    "lesson": "plagiarism",
@@ -51,5 +51,18 @@
   "caption": {
    "uk": "Логотипи SoftServe і Anthropic. Зображення: [SoftServe](https://www.softserveinc.com), [Anthropic](https://www.anthropic.com/press-kit)."
   }
+ },
+ "approvedBy": {
+  "name": "Андрій Яніцький",
+  "role": "голова ГО «ПроМедіа»",
+  "at": "2026-12-31T22:47:00+02:00",
+  "quote": "22:47 «В общем, без цієї відсотка, тим більше я так і не зрозумів, що воно означає. Публікуй.»; обкладинка, 22:38: «Ну, тепер інша справа.»",
+  "session": "claude.ai, проєкт ProMedia News"
+ },
+ "coverApproval": {
+  "by": "Андрій Яніцький",
+  "at": "2026-12-31T22:38:00+02:00",
+  "quote": "Ну, тепер інша справа.",
+  "file": "/img/news/softserve-anthropic-logos-cover.jpg"
  }
 }
