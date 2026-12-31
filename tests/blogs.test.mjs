@@ -61,13 +61,16 @@ test("feed: portrait card in the list and in the mosaic, never the lead story", 
   assert.doesNotMatch(html.match(/<h1 class="feed-lead-title[^]*?<\/h1>/)[0], /blog-/);
 }));
 
-test("«Блоги» chip appears only when there are enough posts", () => withAuthors(authors, () => {
+test("«Блоги» chip appears from the first post, between «Ексклюзив» and «Пресрелізи»", () => {
   const page = () => renderHomepage({ articles: [news("a", 0)], lang: "uk", baseUrl: base });
   const chip = /category-link[^>]*tag=%D0%91%D0%BB%D0%BE%D0%B3%D0%B8/;
-  assert.doesNotMatch(page(), chip);
-  BLOG_AUTHORS.push(make("many", Array.from({ length: BLOG_NAV_MIN }, (_, i) => ({ slug: `m-${i}` }))));
-  assert.match(page(), chip);
-}));
+  withAuthors([make("empty", [])], () => assert.doesNotMatch(page(), chip));
+  withAuthors([make("one", [{ slug: "m-0" }])], () => {
+    const nav = page().match(/<nav class="category-nav"[^]*?<\/nav>/)[0];
+    assert.match(nav, chip);
+    assert.match(nav, />Ексклюзив<\/a><a[^>]*>Блоги<\/a><a[^>]*>Пресрелізи<\/a>/);
+  });
+});
 
 test("post: author header instead of cover, note, author in metadata; reply links both ways", () => withAuthors(authors, () => {
   const post = { slug: "blog-1", title: "Перший допис", body_md: "Текст", tags: '["Блоги"]', cover_image_url: "/img/blogs/olha.jpg", published_at: "2026-12-20T10:00:00Z" };

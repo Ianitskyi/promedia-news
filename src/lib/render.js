@@ -2269,9 +2269,9 @@ function categoryNav(lang, activeTag, activeSort) {
       return `<a class="category-link category-link--${CATEGORY_NAV_KIND[category]}${activeTag === category ? " active" : ""}" href="${langPrefix(lang)}/${query}">${labels[category]}</a>`;
     })
   ];
-  // «Блоги» — коли дописів уже досить для окремого розділу (src/data/blogs.js).
+  // «Блоги» — між «Ексклюзивом» і «Пресрелізами», щойно є хоч один допис (рішення Андрія Яніцького, 31.12.2026).
   const blogPosts = typeof BLOG_AUTHORS !== "undefined" ? BLOG_AUTHORS.reduce((n, b) => n + b.posts.length, 0) : 0;
-  if (blogPosts && blogPosts >= BLOG_NAV_MIN) items.splice(4, 0, `<a class="category-link category-link--exclusive${activeTag === BLOG_RUBRIC ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(BLOG_RUBRIC)}">${pick(BLOGS_LABEL, lang)}</a>`);
+  if (blogPosts) items.splice(4, 0, `<a class="category-link category-link--exclusive${activeTag === BLOG_RUBRIC ? " active" : ""}" href="${langPrefix(lang)}/?tag=${encodeURIComponent(BLOG_RUBRIC)}">${pick(BLOGS_LABEL, lang)}</a>`);
   return `<nav class="category-nav" aria-label="${pick(CATEGORY_NAV_ARIA, lang)}">${items.join("")}</nav>`;
 }
 
