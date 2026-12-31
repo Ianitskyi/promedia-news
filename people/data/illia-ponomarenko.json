@@ -1,0 +1,64 @@
+{
+  "slug": "illia-ponomarenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Ілля Пономаренко",
+    "en": "Illia Ponomarenko"
+  },
+  "sort": {
+    "uk": "Пономаренко Ілля",
+    "en": "Ponomarenko Illia"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "воєнний репортер, автор книжок, співзасновник The Kyiv Independent",
+    "en": "war reporter, author, co-founder of The Kyiv Independent"
+  },
+  "summary": {
+    "uk": "Український воєнний репортер, який пише англійською. Співзасновник The Kyiv Independent, автор двох книжок про Україну у видавництві Bloomsbury.",
+    "en": "Ukrainian war reporter who writes in English. Co-founder of The Kyiv Independent and author of two books about Ukraine published by Bloomsbury."
+  },
+  "bio": {
+    "uk": "Ілля Пономаренко — український журналіст. Він писав про оборону й безпеку для Kyiv Post, а 2021 року став одним зі співзасновників The Kyiv Independent, де працював до 2023 року. Висвітлював війну на сході України від її початку.\n\nУ травні 2024 року Bloomsbury випустило його спогади про битву за Київ I Will Show You How It Was. Друга книжка, The Land of Tears and Hope, — популярна історія України. У США вона вийшла 10 листопада 2026 року, у Великій Британії та Європі — 31 грудня.",
+    "en": "Illia Ponomarenko is a Ukrainian journalist. He covered defence and security for the Kyiv Post and in 2021 became one of the co-founders of The Kyiv Independent, where he worked until 2023. He has reported on the war in eastern Ukraine since it began.\n\nIn May 2024 Bloomsbury published his memoir of the Battle of Kyiv, I Will Show You How It Was. His second book, The Land of Tears and Hope, is a popular history of Ukraine. It came out in the US on 10 November 2026 and in the UK and Europe on 31 December."
+  },
+  "facts": [
+    [
+      "Книжки",
+      "I Will Show You How It Was (2024), The Land of Tears and Hope (2026)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "The Kyiv Independent: сторінка автора",
+      "url": "https://kyivindependent.com/author/illia-ponomarenko/"
+    },
+    {
+      "title": "KQED: Illia Ponomarenko on Reporting From Ukraine's Front Lines",
+      "url": "https://www.kqed.org/forum/2010101905651/illia-ponomarenko-on-reporting-from-ukraines-front-lines"
+    },
+    {
+      "title": "NetGalley: The Land of Tears and Hope",
+      "url": "https://www.netgalley.com/catalog/book/862222"
+    },
+    {
+      "title": "Waterstones: The Land of Tears and Hope",
+      "url": "https://www.waterstones.com/book/the-land-of-tears-and-hope/illia-ponomarenko/9781639738786"
+    },
+    {
+      "title": "Publishers Weekly: I Will Show You How It Was",
+      "url": "https://publishersweekly.com/9781639733873"
+    },
+    {
+      "title": "Bulletin of the Atomic Scientists: Illia Ponomarenko, Ukraine's most-followed war journalist, 2022",
+      "url": "https://thebulletin.org/2022/04/illia-ponomarenko-ukraines-most-followed-war-journalist-is-a-dude-from-donbas/"
+    }
+  ],
+  "updated": "2026-12-31",
+  "nameEvidence": {
+    "url": "https://kyivindependent.com/author/illia-ponomarenko/",
+    "quote": "Illia Ponomarenko was a defense and security reporter at the Kyiv Independent in 2021-2023."
+  }
+}
