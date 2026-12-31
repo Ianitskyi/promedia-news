@@ -8269,6 +8269,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "softserve",
+    "tag": "SoftServe",
+    "aliases": [],
+    "group": "ua",
+    "kind": "group",
+    "country": "Україна",
+    "name": {
+      "uk": "SoftServe",
+      "en": "SoftServe"
+    },
+    "type": {
+      "uk": "українська IT-компанія",
+      "en": "Ukrainian IT company"
+    },
+    "summary": {
+      "uk": "Одна з найбільших IT-компаній України.",
+      "en": "One of the largest IT companies in Ukraine."
+    }
+  },
+  {
     "slug": "southern-belle-watch",
     "tag": "Southern Belle Watch",
     "aliases": [],

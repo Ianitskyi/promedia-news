@@ -1,0 +1,50 @@
+{
+  "slug": "softserve",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "group",
+  "name": {
+    "uk": "SoftServe",
+    "en": "SoftServe"
+  },
+  "sort": {
+    "uk": "SoftServe",
+    "en": "SoftServe"
+  },
+  "type": {
+    "uk": "українська IT-компанія",
+    "en": "Ukrainian IT company"
+  },
+  "summary": {
+    "uk": "Одна з найбільших IT-компаній України.",
+    "en": "One of the largest IT companies in Ukraine."
+  },
+  "bio": {
+    "uk": "SoftServe — українська IT-компанія, яку заснували 1993 року у Львові. Розробляє програмне забезпечення на замовлення та консультує бізнес щодо технологій.\n\nУ грудні 2026 року SoftServe отримала статус Preferred у партнерській програмі Anthropic, розробника ШІ-моделі Claude."
+  },
+  "facts": [
+    [
+      "Заснування",
+      "1993, Львів"
+    ]
+  ],
+  "website": "https://www.softserveinc.com",
+  "wiki": [
+    "en:SoftServe"
+  ],
+  "sources": [
+    {
+      "title": "Сайт SoftServe",
+      "url": "https://www.softserveinc.com"
+    },
+    {
+      "title": "DOU: SoftServe стала партнером Anthropic (08.12.2026)",
+      "url": "https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/"
+    },
+    {
+      "title": "SoftServe стала привілейованим партнером розробника Claude",
+      "url": "https://news.promedia.report/article/softserve-stala-pryvileiovanym-partnerom-rozrobnyka-claude"
+    }
+  ],
+  "updated": "2026-12-31"
+}
