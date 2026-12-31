@@ -1,0 +1,31 @@
+{
+  "slug": "ukraina-zablokuie-piratskyi-kinoteatr-uakino",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude (рішення 22.12.2026)",
+  "reviewedAt": "2026-12-31T01:11:16.768Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Прохід 2 на реальному файлі: українська, англійська й кримськотатарська версії та selfCheck. Правки 1–4 внесено, статистику подано прямо за Semrush, провадження за dev.ua. Числа, дати, атрибуція й міра певності в перекладах збігаються з українською. Усі 10 цитат selfCheck є в тексті. Обов'язкових правок немає. Кримськотатарську звірено за змістом, без вичитки носієм мови. Рецензент не підтверджував погодження редактора; переклади тегів і курс НБУ не перевіряв.",
+    "factCheck": [],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "arbiy vaziyet (excerptCrh, bodyMdCrh)",
+        "problem": "Необов'язкове: у наших матеріалах частіше трапляється «cenk vaziyeti»",
+        "fix": "cenk vaziyeti"
+      },
+      {
+        "fragment": "teklif etti (excerptCrh, bodyMdCrh)",
+        "problem": "Необов'язкове: «запропонував» слабше за «ініціював»",
+        "fix": "Дієслово зі значенням «ініціював»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
