@@ -20,7 +20,7 @@ test("заявка зберігається, пошта в нижньому ре
   assert.equal(r.status, 200);
   const row = env.DB.raw.prepare("SELECT * FROM community_applications").get();
   assert.equal(row.email, "o@example.org");
-  assert.equal(row.level, "shpalta");
+  assert.equal(row.level, "member");
   assert.equal(row.status, "new");
   assert.equal(row.direction, "comms");
   assert.equal(validateApplication({ ...good, direction: "research" }).app.direction, "research");
