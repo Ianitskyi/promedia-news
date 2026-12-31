@@ -59,5 +59,13 @@
     "url": "https://www.nyc.gov/office-of-the-mayor/sp/index.page",
     "quote": "Zohran Mamdani was sworn in as Mayor of the City of New York on January 1st, 2026."
   },
-  "updated": "2026-12-31"
+  "updated": "2026-12-31",
+  "photo": {
+    "url": "https://news.promedia.report/img/news/zohran-mamdani-2025.jpg",
+    "author": "Dmitry Shein",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Zohran_Mamdani_05.25.25_(b)_(cropped).jpg",
+    "sourceName": "Вікісховище"
+  }
 }
