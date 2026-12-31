@@ -5,7 +5,8 @@
   "tags": [
     "Новини",
     "штучний інтелект",
-    "США"
+    "США",
+    "Зохран Мамдані"
   ],
   "cardStyle": "image",
   "preparedAt": "2026-12-30",
@@ -64,5 +65,5 @@
     "session": "claude.ai, проєкт ProMedia News"
   },
   "publishAt": "2026-12-31T23:00:00+02:00",
-  "revision": "2026-12-31-v2"
+  "revision": "2026-12-31-v3"
 }

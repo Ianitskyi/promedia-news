@@ -6092,6 +6092,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "zohran-mamdani",
+    "tag": "Зохран Мамдані",
+    "aliases": [
+      "Зохран Кваме Мамдані",
+      "Zohran Kwame Mamdani"
+    ],
+    "name": {
+      "uk": "Зохран Мамдані",
+      "en": "Zohran Mamdani"
+    },
+    "role": {
+      "uk": "мер Нью-Йорка",
+      "en": "mayor of New York City"
+    },
+    "summary": {
+      "uk": "112-й мер Нью-Йорка. Свою першу пресконференцію в мерії провів для блогерів.",
+      "en": "The 112th mayor of New York City. He held his first City Hall press conference for content creators."
+    }
+  },
+  {
     "slug": "zuliana-lainez",
     "tag": "Зуліана Лайнес",
     "aliases": [

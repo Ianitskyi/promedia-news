@@ -13,7 +13,8 @@
     "Новини",
     "Мона Чалабі",
     "дані",
-    "США"
+    "США",
+    "Зохран Мамдані"
   ],
   "cover": {
     "commonsFile": "Mona Chalabi, 2013 (cropped).jpg",
@@ -46,6 +47,6 @@
   "decision": "Andrii Ianitskyi",
   "cardStyle": "image",
   "publishAt": "2026-12-04T15:30:00+02:00",
-  "revision": "2026-12-04-kadr",
+  "revision": "2026-12-31-mamdani",
   "coverFocusRevision": "2026-12-04-kadr"
 }

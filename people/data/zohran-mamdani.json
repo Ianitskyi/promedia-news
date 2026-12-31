@@ -1,0 +1,63 @@
+{
+  "slug": "zohran-mamdani",
+  "group": "intl",
+  "country": "США",
+  "kind": "official",
+  "name": {
+    "uk": "Зохран Мамдані",
+    "en": "Zohran Mamdani"
+  },
+  "sort": {
+    "uk": "Мамдані Зохран",
+    "en": "Mamdani Zohran"
+  },
+  "aliases": [
+    "Зохран Кваме Мамдані",
+    "Zohran Kwame Mamdani"
+  ],
+  "role": {
+    "uk": "мер Нью-Йорка",
+    "en": "mayor of New York City"
+  },
+  "summary": {
+    "uk": "112-й мер Нью-Йорка. Свою першу пресконференцію в мерії провів для блогерів.",
+    "en": "The 112th mayor of New York City. He held his first City Hall press conference for content creators."
+  },
+  "bio": {
+    "uk": "Зохран Мамдані — американський політик-демократ, 112-й мер Нью-Йорка з 1 січня 2026 року. Народився 1991 року в Кампалі, столиці Уганди, а з семи років живе в Нью-Йорку. Читав реп під псевдонімом Mr. Cardamom, працював житловим консультантом, з 2021 року був депутатом Асамблеї штату Нью-Йорк.\n\nУ січні 2026 року на свою першу пресконференцію в мерії він покликав блогерів. CBS News New York повідомила, що її та багатьох інших редакцій туди не пустили. Пан Зохран казав, що з мешканцями треба говорити через усі канали. Він часто дає інтерв'ю телебаченню й подкастам, а телеканал NY1 знімає з ним серію розмов поза кабінетом.",
+    "en": "Zohran Mamdani is an American Democratic politician and the 112th mayor of New York City, in office since January 1, 2026. He was born in 1991 in Kampala, the capital of Uganda, and has lived in New York since the age of seven. He rapped under the name Mr. Cardamom, worked as a housing counselor and served in the New York State Assembly from 2021.\n\nIn January 2026 he invited content creators to his first City Hall press conference. CBS News New York reported that it and many other newsrooms were kept out. Mamdani said New Yorkers have to be reached through every medium. He is a frequent guest on television and podcasts, and the TV channel NY1 films a series of conversations with him outside the office."
+  },
+  "facts": [
+    [
+      "Народився",
+      "1991, Кампала (Уганда)"
+    ],
+    [
+      "Посада",
+      "мер Нью-Йорка (з 2026)"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Мерія Нью-Йорка",
+      "url": "https://www.nyc.gov/mayors-office"
+    },
+    {
+      "title": "CNN: Zohran Mamdani Fast Facts",
+      "url": "https://www.wral.com/archive/22212422/"
+    },
+    {
+      "title": "CBS News New York: перша пресконференція в мерії",
+      "url": "https://www.cbsnews.com/amp/newyork/news/nyc-mayor-zohran-mamdani-news-outlets-excluded-press-conference"
+    },
+    {
+      "title": "Мерія Нью-Йорка: розмова з NY1",
+      "url": "https://www.nyc.gov/mayors-office/news/2026/07/transcript--mayor-mamdani-appears-on-ny1-s--out-of-office-with-t.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.nyc.gov/office-of-the-mayor/sp/index.page",
+    "quote": "Zohran Mamdani was sworn in as Mayor of the City of New York on January 1st, 2026."
+  },
+  "updated": "2026-12-31"
+}
