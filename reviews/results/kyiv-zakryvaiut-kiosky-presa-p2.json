@@ -1,0 +1,72 @@
+{
+  "slug": "kyiv-zakryvaiut-kiosky-presa",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude (рішення 22.12.2026)",
+  "reviewedAt": "2026-12-31T20:44:56.631Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки проходу 1 внесено правильно: рішення приписано Київській міській раді, аукціони подано як оренду, додано історію «Союздруку» та дані Kyiv Post, посилання на петицію веде на Інтерфакс-Україну. Нові речення відповідають джерелам, обидві прямі цитати дослівні. Лишилися чотири невеликі уточнення. Допис у Facebook не звірено напряму: його слова перевірено за переказом «Детектора медіа».",
+    "factCheck": [
+      {
+        "claim": "близько 80% кіосків стояли в охоронних зонах інженерних мереж",
+        "status": "doubtful",
+        "evidence": "У НСЖУ це пояснення «Київблагоустрою» щодо всіх тимчасових споруд Києва. У нас абзац починається з кіосків «Преса», тож відсоток читається як їхній.",
+        "sourceUrl": "https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/",
+        "fix": "…і прозоро наповнює бюджет, а близько 80% усіх кіосків у місті, не лише газетних, стояли в охоронних зонах інженерних мереж."
+      },
+      {
+        "claim": "Пан Олексій казав, що газетам на таких аукціонах важко",
+        "status": "doubtful",
+        "evidence": "Скорочення створює враження, що кіоски програвали торги. Насправді він сказав: «Протягом дев'яти місяців нинішнього року жодного аукціону на землю, де стояли кіоски Преса, не відбулося». Про оренду він говорив у майбутньому часі: «закладатиметься у вартість товарів». Речення також не каже, кому й коли це сказано.",
+        "sourceUrl": "https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/",
+        "fix": "Торік пан Олексій казав НСЖУ, що за дев'ять місяців 2025 року не відбулося жодного аукціону на місця, де стояли кіоски «Преса». На його думку, газетам на таких торгах не змагатися з іншим бізнесом: оренду закладатимуть у ціну товару, а преса великого прибутку не дає."
+      },
+      {
+        "claim": "Кіоски зникали через реформу торгівлі на вулицях.",
+        "status": "doubtful",
+        "evidence": "Причину подано як установлений факт і без джерела. НСЖУ називає рішення 2024 року причиною масового знесення саме 2025 року, а компанія говорить про багаторічний тиск.",
+        "sourceUrl": "https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/",
+        "fix": "Масове знесення кіосків 2025 року НСЖУ пов'язує з реформою вуличної торгівлі."
+      },
+      {
+        "claim": "До повномасштабної війни в столиці було понад 300 таких кіосків (excerpt)",
+        "status": "doubtful",
+        "evidence": "У джерелі й у нашому тексті: «на початок війни». Лід має збігатися з текстом.",
+        "sourceUrl": "https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/",
+        "fix": "«Союздрук» пояснює це тиском чиновників. На початку повномасштабної війни в столиці було понад 300 таких кіосків."
+      },
+      {
+        "claim": "Радянська мережа, поділ 1991 року, 320 кіосків, половина з пресою, 140 в оренді",
+        "status": "confirmed",
+        "evidence": "Kyiv Post, 30.07.2021: «Soyuzdruk was divided into multiple private companies»; «320 kiosks, only half of which sold press»; «140 kiosks were leased to local entrepreneurs that sell tobacco, food and other goods».",
+        "sourceUrl": "https://archive.kyivpost.com/business/press-kiosks-disappear-in-kyiv-as-local-authorities-strangle-already-dying-industry.html",
+        "fix": ""
+      },
+      {
+        "claim": "Рішення Київської міської ради про оренду місць через онлайн-аукціони, червень 2024 року",
+        "status": "confirmed",
+        "evidence": "Forbes: рішення ухвалила Київська міська рада 13 червня 2024 року, оренда через Прозорро.Продажі.",
+        "sourceUrl": "https://forbes.ua/news/kiiv-zdavatime-mistsya-dlya-mafiv-zaryadnikh-stantsiy-poshtomativ-ta-terminaliv-cherez-prozorroprodazhi-13062024-21763",
+        "fix": ""
+      },
+      {
+        "claim": "Петиція: жовтень, 555 голосів із 6 тисяч станом на 29 грудня",
+        "status": "confirmed",
+        "evidence": "Інтерфакс-Україна з посиланням на платформу петицій: подано 30 жовтня, 555 голосів із 6 тис. необхідних.",
+        "sourceUrl": "https://interfax.com.ua/news/general/1259170.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "У Києві закривають мережу газетних кіосків «Преса»"
+    ],
+    "illustration": []
+  }
+}
