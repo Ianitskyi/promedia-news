@@ -1,0 +1,48 @@
+{
+  "slug": "hrupa-tas-dozvil-na-kontrol-nad-trevio",
+  "revision": "2026-12-31-v1",
+  "title": "Група Сергія Тігіпка може отримати контроль над IT-компанією Олексія Дубілета",
+  "excerpt": "Антимонопольний комітет України дозволив кіпрській компанії групи ТАС отримати контроль над дніпровською IT-компанією «Тревіо», яку зареєстрували у вересні.",
+  "bodyMd": "Антимонопольний комітет України 29 грудня [дозволив](https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-29122026) кіпрській компанії групи ТАС бізнесмена **Сергія Тігіпка** отримати контроль над дніпровською IT-компанією «Тревіо» **Олексія Дубілета**.\n\nЗаяву до комітету структура групи, T.A.S. Overseas Investments Limited, [подала 27 листопада](https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-29122026). ==Дозвіл відкриває шлях до угоди, але ще не означає, що вона відбулася.==\n\n«Тревіо» — зовсім молода компанія: її зареєстрували у вересні 2026 року для комп'ютерного програмування, а статутний капітал становить 11 тисяч гривень, [пише «Інтерфакс-Україна»](https://interfax.com.ua/news/telecom/1259177.html). Пан Олексій володіє нею через кіпрську Meltacor Investments. У «Тревіо» спільний керівник з іншою його IT-компанією — «Майндкор АІ».\n\nТАС — одна з найбільших фінансово-промислових груп України. Вона працює, зокрема, у банківській сфері, страхуванні, вагонобудуванні та агросекторі.\n\nПана Сергія й родину Дубілетів давно пов'язує monobank — банк, який працює через застосунок у смартфоні. Його [розвивають разом](https://biz.nv.ua/ukr/tech/monobank-kompaniya-shcho-stvorila-proekt-mono-zminila-strukturu-vlasnosti-50509165.html) Універсал Банк пана Сергія та IT-компанія «Фінтех Бенд». Серед її колишніх співвласників — **Олександр Дубілет**, ексголова правління ПриватБанку, і його син **Дмитро Дубілет**, колишній міністр Кабінету міністрів.\n\nОлексій Дубілет — молодший брат Дмитра. Раніше він володів третиною «Фінтех Бенду», [нагадує Forbes Ukraine](https://forbes.ua/news/tas-tigipka-otrimala-dozvil-amku-na-pridbannia-it-kompaniyi-oleksiia-dubileta-30122026-45010): у лютому 2021 року до нього [перейшла батькова частка](https://mind.ua/news/20222718-dubilet-ta-yacenko-vijshli-zi-skladu-beneficiarnih-vlasnikiv-monobank) — 33,74%. У березні 2025 року його прибрали з переліку засновників і бенефіціарів компанії в державному реєстрі, [пише «Мінфін»](https://minfin.com.ua/ua/2026/12/30/189125312/) з посиланням на Опендатабот. Зараз пан Олексій, за даними «Інтерфакс-Україна», — провідний проєктний менеджер у monobank.\n\n---\n\n*За матеріалами [Антимонопольного комітету України](https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-29122026), [Forbes Ukraine](https://forbes.ua/news/tas-tigipka-otrimala-dozvil-amku-na-pridbannia-it-kompaniyi-oleksiia-dubileta-30122026-45010) та «Інтерфакс-Україна».*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "IT",
+    "monobank"
+  ],
+  "cardStyle": "image",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«подала 27 листопада» — https://amcu.gov.ua/news/proiekt-poriadku-dennoho-zasidannia-amku-29122026; «статутний капітал становить 11 тисяч гривень» — https://interfax.com.ua/news/telecom/1259177.html"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Дозвіл відкриває шлях до угоди, але ще не означає, що вона відбулася» — не пишемо, що компанію вже куплено"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Рішення взято із сайту комітету: https://amcu.gov.ua/news/informatsiia-pro-rishennia-amku-29122026"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснили групу: «одна з найбільших фінансово-промислових груп України», і банк: «банк, який працює через застосунок у смартфоні»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Олексій Дубілет — молодший брат Дмитра» — https://interfax.com.ua/news/telecom/1259177.html"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власне формулювання: «Дозвіл відкриває шлях до угоди»"
+    }
+  ],
+  "cover": {
+    "remoteUrl": "https://forbes.ua/static/storage/thumbs/1200x630/1/f0/patj4y---c40x21x50px50p-wt--c7b399d41bd44a4d057d8273149b1f01.JPG",
+    "sourceUrl": "https://forbes.ua/news/tas-tigipka-otrimala-dozvil-amku-na-pridbannia-it-kompaniyi-oleksiia-dubileta-30122026-45010",
+    "licence": "фото з медіа, на яке посилається новина (рішення Андрія Яніцького, 25.11.2026)",
+    "alt": "Чоловік у сірому картатому піджаку говорить у мікрофон на червоному тлі",
+    "caption": {
+      "uk": "Сергій Тігіпко. Фото: Антон Забєльський для [Forbes Ukraine](https://forbes.ua/news/tas-tigipka-otrimala-dozvil-amku-na-pridbannia-it-kompaniyi-oleksiia-dubileta-30122026-45010)."
+    }
+  }
+}
