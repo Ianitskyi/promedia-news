@@ -13056,11 +13056,13 @@ export const PEOPLE = [
     },
     "role": {
       "uk": "громадський діяч, волонтер, автор YouTube-каналу STERNENKO",
-      "en": "civic activist, volunteer, author of the STERNENKO YouTube channel"
+      "en": "civic activist, volunteer, author of the STERNENKO YouTube channel",
+      "crh": "cemaat erbabı, göñülli, STERNENKO YouTube-kanalınıñ müellifi"
     },
     "summary": {
       "uk": "Український громадський діяч і волонтер, автор YouTube-каналу STERNENKO з понад двома мільйонами підписників. У 2026 році був радником міністра оборони з питань застосування дронів.",
-      "en": "Ukrainian civic activist and volunteer, author of the STERNENKO YouTube channel with over two million subscribers. In 2026 he served as an adviser to the defence minister on the use of drones."
+      "en": "Ukrainian civic activist and volunteer, author of the STERNENKO YouTube channel with over two million subscribers. In 2026 he served as an adviser to the defence minister on the use of drones.",
+      "crh": "Ukrayinalı cemaat erbabı ve göñülli, eki millionden ziyade abunecisi olğan STERNENKO YouTube-kanalınıñ müellifi. 2026 senesi dronlarnı qullanuv boyunca mudafaa naziriniñ müşaviri edi."
     }
   },
   {
