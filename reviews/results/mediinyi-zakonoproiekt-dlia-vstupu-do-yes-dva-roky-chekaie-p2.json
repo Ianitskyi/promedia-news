@@ -1,0 +1,85 @@
+{
+  "slug": "mediinyi-zakonoproiekt-dlia-vstupu-do-yes-dva-roky-chekaie",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T20:54:48.428Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Усі правки першого проходу внесено, нових фактичних помилок немає. Змінені речення звірено з джерелами повторно. Лишилася одна стилістична правка: «Про плани на круглому столі» можна прочитати як плани щодо самого круглого столу. Прямих цитат немає. Картка законопроєкту знову відкрилася лише як збережена копія від 30.12.2026, 21:43 UTC, тому перед публікацією її варто відкрити вручну.",
+    "factCheck": [
+      {
+        "claim": "а для шести законів аналітики не знайшли законопроєкту",
+        "status": "confirmed",
+        "evidence": "Додаток 2, с. 34: «no bill was found for six»; 4 + 12 + 19 + 6 = 41.",
+        "sourceUrl": "https://institute.kse.ua/wp-content/uploads/2026/12/eu_accession_tracker_2026_q4_eng_december_2026.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "змінює порядок добору й звільнення членів Нацради",
+        "status": "confirmed",
+        "evidence": "«Вокс Україна»: документ запроваджує конкурсний добір і змінює порядок звільнення. Нейтральне формулювання точне.",
+        "sourceUrl": "https://voxukraine.org/en/reforming-the-media-market-what-needs-to-be-done-for-eu-accession",
+        "fix": ""
+      },
+      {
+        "claim": "планують зареєструвати в січні 2027 року",
+        "status": "confirmed",
+        "evidence": "Mind прямо називає січень 2027 року.",
+        "sourceUrl": "https://mind.ua/news/20313735-u-radi-planuyut-zareestruvati-paket-zakonoproektiv-shchodo-implementaciyi-evropejskogo-akta-pro-svobodu",
+        "fix": ""
+      },
+      {
+        "claim": "на круглому столі 21 грудня розповіла народна депутатка Євгенія Кравчук … пише Mind",
+        "status": "confirmed",
+        "evidence": "Mind: сказано під час круглого столу; дату 21 грудня підтверджує сайт Нацради.",
+        "sourceUrl": "https://mind.ua/news/20313735-u-radi-planuyut-zareestruvati-paket-zakonoproektiv-shchodo-implementaciyi-evropejskogo-akta-pro-svobodu",
+        "fix": ""
+      },
+      {
+        "claim": "Розглядати ці законопроєкти в залі пані Євгенія пропонує разом із законопроєктом про захист журналістів",
+        "status": "confirmed",
+        "evidence": "Нацрада: на думку депутатки, їх варто виносити в сесійну залу разом.",
+        "sourceUrl": "https://nrada.gov.ua/zakonoproyekt-16117-pershi-vysnovky-ta-podalshi-kroky/",
+        "fix": ""
+      },
+      {
+        "claim": "Цей регламент ЄС захищає незалежність і плюралізм медіа",
+        "status": "confirmed",
+        "evidence": "EMFA — Регламент (ЄС) 2024/1083; Єврокомісія описує його мету як захист незалежності й плюралізму медіа.",
+        "sourceUrl": "https://commission.europa.eu/topics/democracy/eu-actions-protect-democracy/european-media-freedom-act_en",
+        "fix": ""
+      },
+      {
+        "claim": "чекає другого читання",
+        "status": "confirmed",
+        "evidence": "Картка: очікує на друге читання (збережена копія від 30.12.2026).",
+        "sourceUrl": "https://itd.rada.gov.ua/billInfo/Bills/Card/45014",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Про плани на круглому столі 21 грудня розповіла народна депутатка",
+        "problem": "Двозначність: «плани на круглому столі» читається як одне словосполучення.",
+        "fix": "Про це під час круглого столу 21 грудня розповіла народна депутатка… Щоб «це» стосувалося реєстрації, пояснення про регламент перенести в попереднє речення: «Законопроєкти, які узгодять українське право з Європейським актом про свободу медіа, регламентом ЄС про захист незалежності й плюралізму медіа, планують зареєструвати в січні 2027 року.»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок у всіх іншомовних версіях",
+        "fragment": "Медійний законопроєкт для вступу до ЄС два роки чекає голосування. KSE",
+        "fix": "Український заголовок не змінювати. У заголовках, SEO-заголовках і метаописах перекладів назвати Україну: «Ukraine's media bill for EU accession has waited two years for a vote. KSE»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Медійний законопроєкт для вступу до ЄС два роки чекає голосування. KSE",
+      "Україна ухвалила чотири із 41 закону для вступу до ЄС. Медійний досі чекає"
+    ],
+    "illustration": []
+  }
+}
