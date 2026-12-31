@@ -1,0 +1,62 @@
+{
+  "slug": "mykola-sliusar",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Микола Слюсар",
+    "en": "Mykola Sliusar"
+  },
+  "sort": {
+    "uk": "Слюсар Микола",
+    "en": "Sliusar Mykola"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "колишній редактор житомирського телеканалу «СК1», викладач «Житомирської політехніки»",
+    "en": "former editor at the Zhytomyr TV channel SK1, lecturer at Zhytomyr Polytechnic"
+  },
+  "summary": {
+    "uk": "Житомирський журналіст, колишній редактор телеканалу «СК1» і викладач «Житомирської політехніки». Загинув 29 грудня 2026 року.",
+    "en": "Journalist from Zhytomyr, former editor at the TV channel SK1 and lecturer at Zhytomyr Polytechnic. Died on 29 December 2026."
+  },
+  "bio": {
+    "uk": "Микола Слюсар був редактором житомирського телеканалу «СК1». 2023 року він розповідав Інституту масової інформації, як канал працює із соцмережами. З вересня 2024 року викладав на кафедрі міжнародних відносин, економіки та політології «Житомирської політехніки». Працював в обласному осередку громадської організації «Захист держави». Загинув увечері 29 грудня 2026 року від вогнепального поранення в кафе поблизу Житомира, йому було 30 років. Поліція попередньо кваліфікувала подію як убивство через необережність.",
+    "en": "Mykola Sliusar was an editor at SK1, a TV channel in Zhytomyr, a city in northern Ukraine. In 2023 he told the Institute of Mass Information how the channel worked with social media. From September 2024 he taught at Zhytomyr Polytechnic's department of international relations, economics and political science. He worked at the regional branch of the NGO Zakhyst Derzhavy. He died of a gunshot wound in a cafe near Zhytomyr on the evening of 29 December 2026, aged 30. Police preliminarily classified the case as negligent homicide."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Житомир"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Sliusar"
+    ]
+  },
+  "nameEvidence": {
+    "url": "https://imi.org.ua/blogs/yak-populyarni-media-zhytomyra-rozshyryuyut-audytoriyu-cherez-sotsmerezhi-i57129",
+    "quote": "Редактор СК1 Микола Слюсар розповів представниці ІМІ"
+  },
+  "sources": [
+    {
+      "title": "Суспільне Житомир: про смертельне поранення в кафе, 30.12.2026",
+      "url": "https://suspilne.media/zhytomyr/1471676-u-zitomirskomu-rajoni-v-kafe-smertelno-poranili-30-ricnogo-colovika-policia-zasovue-obstavini/"
+    },
+    {
+      "title": "Житомир.info: про пістолет, з якого смертельно поранили викладача, 30.12.2026",
+      "url": "https://www.zhitomir.info/news_239171.html"
+    },
+    {
+      "title": "ZAXID.NET: про загибель викладача університету, 30.12.2026",
+      "url": "https://zaxid.net/na_zhitomirshhini_pid_chas_strilyanini_v_kafe_zaginuv_vikladach_universitetu_n1653345"
+    },
+    {
+      "title": "ІМІ: Як популярні медіа Житомира розширюють аудиторію через соцмережі, 22.11.2023",
+      "url": "https://imi.org.ua/blogs/yak-populyarni-media-zhytomyra-rozshyryuyut-audytoriyu-cherez-sotsmerezhi-i57129"
+    }
+  ],
+  "updated": "2026-12-31"
+}

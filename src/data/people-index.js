@@ -9120,6 +9120,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "mykola-sliusar",
+    "tag": "Микола Слюсар",
+    "aliases": [],
+    "name": {
+      "uk": "Микола Слюсар",
+      "en": "Mykola Sliusar"
+    },
+    "role": {
+      "uk": "колишній редактор житомирського телеканалу «СК1», викладач «Житомирської політехніки»",
+      "en": "former editor at the Zhytomyr TV channel SK1, lecturer at Zhytomyr Polytechnic"
+    },
+    "summary": {
+      "uk": "Житомирський журналіст, колишній редактор телеканалу «СК1» і викладач «Житомирської політехніки». Загинув 29 грудня 2026 року.",
+      "en": "Journalist from Zhytomyr, former editor at the TV channel SK1 and lecturer at Zhytomyr Polytechnic. Died on 29 December 2026."
+    }
+  },
+  {
     "slug": "mykola-chernotytskyi",
     "tag": "Микола Чернотицький",
     "aliases": [],

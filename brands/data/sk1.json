@@ -1,0 +1,62 @@
+{
+  "slug": "sk1",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "СК1",
+    "en": "SK1"
+  },
+  "sort": {
+    "uk": "СК1",
+    "en": "SK1"
+  },
+  "type": {
+    "uk": "житомирський телеканал",
+    "en": "TV channel in Zhytomyr, Ukraine"
+  },
+  "summary": {
+    "uk": "Місцевий телеканал із Житомира, який готує відеосюжети про життя міста.",
+    "en": "Local TV channel in Zhytomyr, a city in northern Ukraine, producing video reports about city life."
+  },
+  "bio": {
+    "uk": "СК1 — місцевий телеканал із Житомира. Юридична особа каналу — ТОВ «Медіа-проспект», зареєстроване у грудні 2012 року. 2025 року Національна рада з питань телебачення і радіомовлення анулювала ліцензію компанії за її власною заявою. Канал при цьому не закрився: у січні 2026 року Інститут масової інформації писав, що він пройшов перереєстрацію за новим медійним законом. Станом на листопад 2023 року, за даними Інституту масової інформації, канал щодня готував відеосюжети про життя міста й мав 119 тисяч підписників у Facebook."
+  },
+  "aliases": [
+    "СК 1"
+  ],
+  "match": [
+    "«СК1»",
+    "«СК 1»"
+  ],
+  "website": "http://sk1.tv/",
+  "facts": [
+    [
+      "Місто",
+      "Житомир"
+    ],
+    [
+      "Юридична особа",
+      "ТОВ «Медіа-проспект»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ІМІ: Нацрада про медіа Житомирщини у 2025 році",
+      "url": "https://imi.org.ua/news/natsrada-pro-media-zhytomyrshchyny-4-anulyuvannya-i-26-novyh-reyestratsij-u-2025-rotsi"
+    },
+    {
+      "title": "ІМІ: наскільки прозорі медіа Житомира",
+      "url": "https://imi.org.ua/blogs/vlasnykiv-chastishe-dovodytsya-shukaty-v-reyestrah-naskilky-prozori-media-zhytomyra"
+    },
+    {
+      "title": "ІМІ: Як популярні медіа Житомира розширюють аудиторію через соцмережі, 22.11.2023",
+      "url": "https://imi.org.ua/blogs/yak-populyarni-media-zhytomyra-rozshyryuyut-audytoriyu-cherez-sotsmerezhi-i57129"
+    },
+    {
+      "title": "«Детектор медіа»: телеканал «СК1» під час війни, 08.01.2024",
+      "url": "https://detector.media/regionalni-telenovini/article/221454/2024-01-08-zhytomyrskyy-telekanal-sk1-pid-chas-viyny-sukhomlyn-pushkarenko-ta-mistsevi-slugy/"
+    }
+  ],
+  "updated": "2026-12-31"
+}

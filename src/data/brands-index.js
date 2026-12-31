@@ -2249,6 +2249,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "sk1",
+    "tag": "СК1",
+    "aliases": [
+      "СК 1"
+    ],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "СК1",
+      "en": "SK1"
+    },
+    "type": {
+      "uk": "житомирський телеканал",
+      "en": "TV channel in Zhytomyr, Ukraine"
+    },
+    "summary": {
+      "uk": "Місцевий телеканал із Житомира, який готує відеосюжети про життя міста.",
+      "en": "Local TV channel in Zhytomyr, a city in northern Ukraine, producing video reports about city life."
+    }
+  },
+  {
     "slug": "slavski-visti",
     "tag": "Славські вісті",
     "aliases": [
