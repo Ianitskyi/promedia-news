@@ -1,0 +1,59 @@
+{
+  "slug": "ukraina-zablokuie-piratskyi-kinoteatr-uakino",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude (рішення 22.12.2026)",
+  "reviewedAt": "2026-12-31T01:11:12.328Z",
+  "result": {
+    "factCheck": [
+      {
+        "claim": "Понад 53 млн відвідувань з України, п'ятірка сайтів, випередження ChatGPT, Facebook та Instagram: «пише dev.ua з посиланням на Semrush»",
+        "status": "doubtful",
+        "evidence": "Факти підтверджено: Semrush, Україна, листопад 2026: uakino.best 53,35 млн (5-те місце), chatgpt.com 35,44, facebook.com 30,18, instagram.com 28,9. Атрибуція сильніша за джерело: dev.ua посилається на Semrush лише щодо п'ятірки.",
+        "sourceUrl": "https://www.semrush.com/trending-websites/ua/all",
+        "fix": "Послатися прямо на Semrush; посилання на dev.ua перенести в абзац про провадження."
+      },
+      {
+        "claim": "Збитки від трьох фільмів на сайті",
+        "status": "confirmed",
+        "evidence": "dev.ua: експертиза стосувалася домену uakino.club, поширення могло завдати майже 6,4 млн грн збитків.",
+        "sourceUrl": "https://dev.ua/news/zablokuvaly-piratskyi-kinoteatr-1798637613",
+        "fix": "За бажання: «на попередньому домені сайту»."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "увійшов до п'ятірки найвідвідуваніших сайтів",
+        "likelySource": "dev.ua",
+        "kind": "close_paraphrase",
+        "fix": "посів п'яте місце серед найпопулярніших сайтів країни"
+      }
+    ],
+    "style": [
+      {
+        "fragment": "домену, на якому UAKino працює зараз",
+        "problem": "«зараз» застаріє після блокування",
+        "fix": "нинішнього домену UAKino"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Копаємо до першого джерела, без ланцюжків",
+        "fragment": "пише dev.ua з посиланням на сервіс вебаналітики Semrush",
+        "fix": "за даними сервісу вебаналітики Semrush, з прямим посиланням"
+      },
+      {
+        "rule": "Першоджерело замість переказу",
+        "fragment": "у розпорядженні [не пояснили](forbes.ua)",
+        "fix": "Прибрати посилання на Forbes: розпорядження вже є в тексті"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": [],
+    "verdict": "major_fixes",
+    "summary": "Звірено 19 речень із фактами, цитат немає. Фактичних помилок не знайдено. Обов'язкова одна правка: статистику відвідувань подати прямо за Semrush, а не через dev.ua. Погодження обкладинки рецензент не підтверджував."
+  }
+}
