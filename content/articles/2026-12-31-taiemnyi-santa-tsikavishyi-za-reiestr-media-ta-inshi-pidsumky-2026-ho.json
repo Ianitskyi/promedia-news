@@ -10,10 +10,10 @@
     "Crimea Chronicle"
   ],
   "cover": {
-    "url": "/img/blogs/andrii-yanitskyi.jpg",
-    "alt": "Андрій Яніцький у чорній сорочці, руки складені на грудях, на тлі алеї",
-    "altEn": "Andrii Ianitskyi in a black shirt, arms folded, on a tree-lined path",
-    "altCrh": "Andrii Ianitskyi qara kölmekte, qolları köksünde, terekli yolda",
+    "url": "/img/news/andrii-yanitskyi-portret.jpg",
+    "alt": "Андрій Яніцький у білій сорочці на синьому тлі",
+    "altEn": "Andrii Ianitskyi in a white shirt against a blue background",
+    "altCrh": "Andrii Ianitskyi beyaz kölmekte, mavı fonda",
     "caption": {
       "uk": "Андрій Яніцький. Фото: ProMedia.",
       "en": "Andrii Ianitskyi. Photo: ProMedia.",
@@ -25,7 +25,7 @@
   "isImportant": false,
   "cardStyle": "image",
   "tts": false,
-  "revision": "2026-12-31-v6",
+  "revision": "2026-12-31-v7",
   "preparedAt": "2026-12-31",
   "selfCheck": [
     {
@@ -71,10 +71,11 @@
   },
   "imagesApproved": [
     {
-      "file": "/img/blogs/andrii-yanitskyi.jpg",
-      "quote": "А",
-      "context": "у питанні названо «портрет у чорній сорочці», знімки показано о 01:28",
+      "file": "/img/news/andrii-yanitskyi-portret.jpg",
+      "quote": "фотку краще мою таку бери",
+      "context": "фото надіслав сам Андрій Яніцький о 02:46; кадр обрізано ближче до обличчя",
       "at": "2026-12-31"
     }
-  ]
+  ],
+  "coverRevision": "2026-12-31-c2"
 }

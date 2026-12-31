@@ -25,7 +25,7 @@ export const BLOG_AUTHORS = [
     name: { uk: "Андрій Яніцький", en: "Andrii Ianitskyi", crh: "Andrii Ianitskyi" },
     role: { uk: "голова ГО «ПроМедіа», Київ", en: "head of NGO ProMedia, Kyiv", crh: "ProMedia İCT reisi, Kyiv" },
     bio: { uk: "Журналіст і медіадослідник, очолює ГО «ПроМедіа». Пише про медіа, економіку та технології.", en: "Journalist and media researcher, head of the NGO ProMedia. Writes about media, economics and technology.", crh: "Jurnalist ve mediya tedqiqatçısı, ProMedia İCT reisi. Mediya, iqtisadiyat ve tehnologiyalar aqqında yaza." },
-    photo: "/img/blogs/andrii-yanitskyi.jpg",
+    photo: "/img/news/andrii-yanitskyi-portret.jpg",
     female: false,
     dossier: "andrii-ianitskyi",
     posts: [{ slug: "taiemnyi-santa-tsikavishyi-za-reiestr-media-ta-inshi-pidsumky-2026-ho" }]
