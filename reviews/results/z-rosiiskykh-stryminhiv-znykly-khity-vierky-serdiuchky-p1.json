@@ -1,0 +1,186 @@
+{
+  "slug": "z-rosiiskykh-stryminhiv-znykly-khity-vierky-serdiuchky",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T01:22:57.431Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Перевірено оновлену версію з новим заголовком. Основні факти підтверджені; хибних тверджень не знайдено. Обов'язкові правки: нове речення про чарт сильніше за джерело й посилається на переказ; через цю вставку «вони» в наступному абзаці втратило зв'язок із піснями; окупований Крим зараховано до Росії. Не звірено: відео YouTube, сторінку фото на Wikimedia Commons і eurovision.com.",
+    "factCheck": [
+      {
+        "claim": "Напередодні Нового року з трьох сервісів зникли хіти, зокрема «Все будет хорошо» й «Новогодняя»",
+        "status": "confirmed",
+        "evidence": "ЧТД: цих двох пісень і «Елок» немає в усіх трьох сервісах. Допис від 30 грудня.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": ""
+      },
+      {
+        "claim": "У «Яндекс Музиці» бракує щонайменше шести треків",
+        "status": "confirmed",
+        "evidence": "«Можем объяснить» називає шість треків і лише «Яндекс Музику». Текст правильно не поширює всі шість на інші сервіси.",
+        "sourceUrl": "https://t.me/mozhemobyasnit/24895",
+        "fix": ""
+      },
+      {
+        "claim": "Перед святами росіяни активно слухають Сердючку: ще 16 грудня «Новогодняя» посідала 60-те місце в чарті Яндекса",
+        "status": "doubtful",
+        "evidence": "Число правильне, але узагальнення «росіяни активно слухають перед святами» «Новая газета Европа» не робить. Першоджерело — Upsound: №94 6 грудня, №43 13 грудня (пік), №60 16 грудня. MusicTracker у дописі «Можем объяснить»: близько 3,3 млн слухачів на місяць, +1,7 млн (+106,1%); з Новим роком канал це прямо не пов'язує.",
+        "sourceUrl": "https://blog.upsound.ai/charts/track/verka-serdyuchka-novogodnyaya/",
+        "fix": "Перед святами Сердючку в Росії слухали частіше: за [даними Upsound](https://blog.upsound.ai/charts/track/verka-serdyuchka-novogodnyaya/), «Новогодняя» піднялася в чарті «Яндекс Музики» з 94-го місця 6 грудня на 43-тє 13 грудня. За місяць аудиторія Сердючки в цьому сервісі, за даними MusicTracker, які наводить «Можем объяснить», зросла вдвічі — приблизно на 1,7 млн слухачів."
+      },
+      {
+        "claim": "Чому вони зникли, сервіси не пояснили, зазначає ЧТД",
+        "status": "confirmed",
+        "evidence": "ЧТД: причина невідома, пояснень сервісів не знайшли.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": "Чому пісні зникли, невідомо: пояснень від сервісів ЧТД не знайшов."
+      },
+      {
+        "claim": "Перші скарги слухачів з'явилися приблизно за тиждень до того",
+        "status": "doubtful",
+        "evidence": "ЧТД пише обережніше: це найраніша скарга, яка йому трапилася.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": "Найраніша скарга, яку знайшов ЧТД, з'явилася приблизно за тиждень до того."
+      },
+      {
+        "claim": "Одній із них представник «Алиси» відповів, що пісні додають лише за домовленістю з правовласниками",
+        "status": "doubtful",
+        "evidence": "Слова передано правильно. Але відповідь стосувалася допису користувачки від 25 грудня; що він серед перших скарг, bg.ru не каже.",
+        "sourceUrl": "https://bg.ru/bg/weekend/weekend-news/34945-serduchka-yandex",
+        "fix": "На допис слухачки від 25 грудня представник «Алиси»… відповів, що…"
+      },
+      {
+        "claim": "У російському каталозі Apple Music зниклі новорічні хіти досі є",
+        "status": "confirmed",
+        "evidence": "ЧТД: є всі три пісні. Те саме про Apple Music пише bg.ru.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 60 інших пісень лишилися",
+        "status": "confirmed",
+        "evidence": "ЧТД: понад 60 інших пісень на місці.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": ""
+      },
+      {
+        "claim": "«Гулянка» доступна, у ній є рядок «Ще не вмерла Україна»",
+        "status": "confirmed",
+        "evidence": "Meduza: доступна; рядок підтверджує і «Медиазона».",
+        "sourceUrl": "https://meduza.io/news/2026/12/30/yandeks-muzyka-udalila-hity-verki-serdyuchki-vse-budet-horosho-gorilka-i-novogodnyaya",
+        "fix": ""
+      },
+      {
+        "claim": "Штраф музикантові кафе, березень 2026",
+        "status": "confirmed",
+        "evidence": "М'ясниковський районний суд, 11 березня 2026, ст. 20.3.3 КпАП РФ, 45 тис. рублів.",
+        "sourceUrl": "https://zona.media/news/2026/03/15/gulyanka",
+        "fix": ""
+      },
+      {
+        "claim": "Штраф директорові клубу в Криму, липень 2025",
+        "status": "confirmed",
+        "evidence": "Бахчисарайський районний суд, ч. 1 ст. 20.3.3, 300 тис. рублів; точної дати постанови немає, новина від 28 липня.",
+        "sourceUrl": "https://zona.media/news/2025/07/28/gulyanochka",
+        "fix": ""
+      },
+      {
+        "claim": "Друге місце на «Євробаченні-2007»",
+        "status": "confirmed",
+        "evidence": "Al Jazeera: друге місце, 235 балів. Саму сторінку eurovision.com не відкрито.",
+        "sourceUrl": "https://www.aljazeera.com/news/europe/2007/05/2008525135333452703.html",
+        "fix": ""
+      },
+      {
+        "claim": "Квітень 2022: 31 артист, заборона в'їзду на 50 років",
+        "status": "confirmed",
+        "evidence": "Еспресо, 21 квітня 2022; Данилко є у списку. Еспресо переказує список, оприлюднений «Известиями».",
+        "sourceUrl": "https://espreso.tv/ponad-30-ukrainskim-artistam-zaboronili-vizd-do-rosii-na-50-rokiv",
+        "fix": ""
+      },
+      {
+        "claim": "Rolls-Royce за 250 тисяч фунтів, листопад 2022",
+        "status": "confirmed",
+        "evidence": "Sotheby's у Лондоні, 4 листопада 2022.",
+        "sourceUrl": "https://espreso.tv/neymovirna-suma-danliko-prodav-avtomobil-freddi-merkyuri-za-11-mln-grn",
+        "fix": ""
+      },
+      {
+        "claim": "Гроші артист пообіцяв українському центру реабілітації поранених Superhumans",
+        "status": "doubtful",
+        "evidence": "Еспресо: гроші передасть на створення центру в Україні; слова «поранених» у джерелі немає.",
+        "sourceUrl": "https://espreso.tv/neymovirna-suma-danliko-prodav-avtomobil-freddi-merkyuri-za-11-mln-grn",
+        "fix": "Гроші артист пообіцяв на створення в Україні центру реабілітації Superhumans."
+      },
+      {
+        "claim": "Досьє: Полтава, виступи під власним ім'ям, «Євробачення», заборона, аукціон",
+        "status": "confirmed",
+        "evidence": "The World підтверджує ім'я, Полтаву, виступи під власним ім'ям; решту — Еспресо та Al Jazeera.",
+        "sourceUrl": "https://theworld.org/stories/2024/08/20/serduchka-is-ukraine-pop-star-comedian-says-his-job-is-to-lift-ukrainian-morale",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис до відео: назва й канал",
+        "status": "unverifiable",
+        "evidence": "YouTube не відкрився двічі (ліміт сервісу завантаження).",
+        "sourceUrl": "https://www.youtube.com/watch?v=KRVhWPignvU",
+        "fix": "Відкрити відео перед показом редакторові."
+      },
+      {
+        "claim": "Підпис до фото: MUZVAR AWARDS, грудень 2024, Alina Bratz, CC BY-SA 4.0",
+        "status": "unverifiable",
+        "evidence": "Сторінка Commons не відкрилася (url_not_found).",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:VERKA_SRDUCHKA_MUZVAR_AWARDS.jpg",
+        "fix": "Звірити автора, дату й ліцензію вручну."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Чому вони зникли, сервіси не пояснили",
+        "problem": "Після вставки про чарт «вони» граматично відсилає до росіян або чарту.",
+        "fix": "Чому пісні зникли, невідомо: пояснень від сервісів ЧТД не знайшов."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Окупований Крим — це Україна",
+        "fragment": "за яку в Росії штрафують",
+        "fix": "за яку в Росії та окупованому Криму штрафують"
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[пише](https://novayagazeta.eu/…) російське видання «Новая газета Европа»",
+        "fix": "Посилатися на Upsound: https://blog.upsound.ai/charts/track/verka-serdyuchka-novogodnyaya/; прибрати «Новую газету Европа» з рядка «За матеріалами…», якщо інших фактів із неї немає."
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "Напередодні Нового року з російських стримінгів зникли хіти Вєрки Сердючки",
+        "fix": "Український заголовок лишити. Англійською: «Ukrainian star Verka Serduchka's hits vanish from Russian streaming services ahead of New Year»."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "verka-serduchka-muzvar-awards-2024.jpg",
+        "fix": "Фото переглянуто: відповідає темі й альт-тексту. Погодження саме цього файлу редактором у чернетці не зафіксоване; отримати до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Уточнити, що в «КИОН Музиці» та «Звуку» підтверджено зникнення трьох пісень: «Новогодняя», «Елки», «Все будет хорошо».",
+        "why": "Читач не подумає, що всі шість зникли звідусіль."
+      },
+      {
+        "suggestion": "Оновити revision і selfCheck.",
+        "why": "Заголовок і текст змінено, а revision лишилася v1; доказу для чарту в selfCheck немає."
+      }
+    ],
+    "headlineOptions": [
+      "Напередодні Нового року з російських стримінгів зникли хіти Вєрки Сердючки",
+      "Перед Новим роком російські стримінги лишилися без хітів Вєрки Сердючки"
+    ],
+    "illustration": []
+  }
+}
