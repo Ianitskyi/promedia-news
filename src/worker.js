@@ -1,4 +1,5 @@
 import { handleDonate } from "./lib/donate.js";
+import { handleCommunity } from "./lib/community.js";
 import { runDonationJobs } from "./lib/donations.js";
 import { handlePublicRoute } from "./routes/public.js";
 import { handleAuthRoute } from "./routes/auth.js";
@@ -90,6 +91,9 @@ async function handleRequest(request, env, ctx, url) {
       // Пожертва через віджет WayForPay на сайті: підпис запиту (src/lib/donate.js).
       const donateRes = await handleDonate(request, env, url);
       if (donateRes) return donateRes;
+      // Заявки до Спільноти ПроМедіа (src/lib/community.js).
+      const communityRes = await handleCommunity(request, env, url);
+      if (communityRes) return communityRes;
 
       // Текстові трансляції «Наживо» — до кешу: сторінка закрита й оновлюється щохвилини (src/routes/live.js).
       const liveRes = await handleLiveRoute(request, env, url);

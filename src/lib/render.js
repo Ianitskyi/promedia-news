@@ -9,7 +9,7 @@ import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../d
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261231a1";
+const ASSET_V = "20261231c1";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -3026,27 +3026,28 @@ const ASIDE_SERVICES = [
 ];
 
 // Пожертва ГО «ПроМедіа» через WayForPay (власник, 29.12.2026): блок під статтею й у бічній панелі.
-const DONATE_URL = "https://secure.wayforpay.com/donate/promedia";
 const DONATE_COPY = {
-  title: { uk: "Підтримайте ПроМедіа", en: "Support ProMedia", crh: "ProMediağa yardım etiñiz", de: "ProMedia unterstützen", pl: "Wesprzyj ProMedia", fr: "Soutenir ProMedia", ja: "ProMediaを支援する" },
+  // Спільнота ПроМедіа замість «Підтримати» (рішення Андрія Яніцького, 31.12.2026).
+  title: { uk: "Спільнота ПроМедіа", en: "ProMedia Community", crh: "ProMedia cemaatı", de: "ProMedia-Community", pl: "Społeczność ProMedia", fr: "Communauté ProMedia", ja: "ProMediaコミュニティ" },
   text: {
-    uk: "Ми — неприбуткова громадська організація. Новини, Атлас медіа, Карта спільнот та інші сервіси безкоштовні для читачів. Ваша пожертва допомагає їх розвивати.",
-    en: "We are a non-profit NGO. Our news, Media Atlas, Communities Map and other tools are free for readers. Your donation helps keep them going.",
-    crh: "Biz kâr maqsadı olmağan cemiyet teşkilâtımız. Haberler ve hizmetlerimiz oquyıcılar içün parasız. Bağışıñız olarnı inkişaf ettirmege yardım ete.",
-    de: "Wir sind eine gemeinnützige NGO. Nachrichten, Medienatlas, Community-Karte und weitere Tools sind für Leserinnen und Leser kostenlos. Ihre Spende hilft, sie weiterzuentwickeln.",
-    pl: "Jesteśmy organizacją non-profit. Wiadomości, Atlas mediów, Mapa społeczności i inne narzędzia są bezpłatne dla czytelników. Twoja darowizna pomaga je rozwijać.",
-    fr: "Nous sommes une ONG à but non lucratif. Nos actualités, l’Atlas des médias, la Carte des communautés et nos autres outils sont gratuits. Votre don nous aide à les faire vivre.",
-    ja: "私たちは非営利のNGOです。ニュース、メディア・アトラス、コミュニティ・マップなどのツールは無料でご利用いただけます。寄付はその運営に役立てられます。"
+    uk: "Професійна спільнота журналістів і медійників, які пишуть і думають про медіа. Учасники коментують новини, ведуть блоги, отримують розсилку можливостей і посвідчення. Вступ за заявкою.",
+    en: "A professional community of journalists and media people who write and think about media. Members comment on news, keep blogs, get an opportunities newsletter and a member card. Membership by application.",
+    crh: "Mediya aqqında yazğan jurnalistler ve mediyacılarnıñ professional cemaatı. Ğayret arizası boyunca.",
+    de: "Eine professionelle Community von Journalistinnen und Medienleuten, die über Medien schreiben und nachdenken. Mitglieder kommentieren, bloggen, erhalten einen Chancen-Newsletter und einen Ausweis. Aufnahme auf Antrag.",
+    pl: "Profesjonalna społeczność dziennikarzy i ludzi mediów, którzy piszą i myślą o mediach. Członkowie komentują, prowadzą blogi, dostają newsletter z możliwościami i legitymację. Przyjęcie na wniosek.",
+    fr: "Une communauté professionnelle de journalistes et de gens des médias qui écrivent et réfléchissent sur les médias. Les membres commentent, tiennent un blog, reçoivent une lettre d’opportunités et une carte. Adhésion sur candidature.",
+    ja: "メディアについて書き、考えるジャーナリストとメディア関係者の専門コミュニティ。入会は申請制です。"
   },
-  short: { uk: "Безкоштовні новини й сервіси для медіа тримаються на пожертвах.", en: "Free news and tools for media run on donations.", crh: "Parasız haberler ve hizmetler bağışlar sayesinde yaşay.", de: "Kostenlose Nachrichten und Tools für Medien leben von Spenden.", pl: "Bezpłatne wiadomości i narzędzia dla mediów utrzymują się z darowizn.", fr: "Des actualités et des outils gratuits pour les médias, financés par les dons.", ja: "無料のニュースとツールは寄付で支えられています。" },
-  btn: { uk: "Підтримати", en: "Donate", crh: "Yardım et", de: "Spenden", pl: "Wesprzyj", fr: "Faire un don", ja: "寄付する" }
+  short: { uk: "Коментарі, блоги, розсилка можливостей і посвідчення для професіоналів медіа.", en: "Comments, blogs, an opportunities newsletter and a member card for media professionals.", crh: "Mediya professionalları içün cemaat.", de: "Kommentare, Blogs, Chancen-Newsletter und Ausweis für Medienprofis.", pl: "Komentarze, blogi, newsletter z możliwościami i legitymacja dla ludzi mediów.", fr: "Commentaires, blogs, lettre d’opportunités et carte de membre pour les pros des médias.", ja: "メディアのプロのためのコミュニティ。" },
+  btn: { uk: "Приєднатися", en: "Join", crh: "Qoşulmaq", de: "Mitmachen", pl: "Dołącz", fr: "Rejoindre", ja: "参加する" }
 };
+function communityUrl(lang) { return lang === "uk" ? "https://promedia.report/spilnota/" : "https://promedia.report/en/community/"; }
 function donateCard(lang, placement) {
   const text = placement === "sidebar" ? pick(DONATE_COPY.short, lang) : pick(DONATE_COPY.text, lang);
   return `<aside class="pm-donate pm-donate--${placement}" aria-label="${escapeHtml(pick(DONATE_COPY.title, lang))}">
     <h2>${escapeHtml(pick(DONATE_COPY.title, lang))}</h2>
     <p>${escapeHtml(text)}</p>
-    <a class="pm-donate-btn" href="${DONATE_URL}" data-donate="${placement}">${escapeHtml(pick(DONATE_COPY.btn, lang))}</a>
+    <a class="pm-donate-btn" href="${communityUrl(lang)}" data-community="${placement}">${escapeHtml(pick(DONATE_COPY.btn, lang))}</a>
   </aside>`;
 }
 
