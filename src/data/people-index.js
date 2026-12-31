@@ -2863,6 +2863,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vitalii-ustymenko",
+    "tag": "Віталій Устименко",
+    "aliases": [
+      "Vitaliy Ustymenko"
+    ],
+    "name": {
+      "uk": "Віталій Устименко",
+      "en": "Vitalii Ustymenko"
+    },
+    "role": {
+      "uk": "громадський діяч, колишній ведучий Суспільне Одеса, військовий",
+      "en": "civic activist, former presenter at Suspilne Odesa, soldier"
+    },
+    "summary": {
+      "uk": "Одеський громадський діяч, у 2018 році вів програму «Тема дня» на Суспільному в Одесі. Загинув 29 грудня 2026 року під Краматорськом.",
+      "en": "Civic activist from Odesa who presented the programme Tema Dnia (Topic of the Day) on Suspilne in Odesa in 2018. Killed on 29 December 2026 near Kramatorsk."
+    }
+  },
+  {
     "slug": "vlada-liberova",
     "tag": "Влада Ліберова",
     "aliases": [],

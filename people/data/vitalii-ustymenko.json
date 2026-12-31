@@ -1,0 +1,71 @@
+{
+  "slug": "vitalii-ustymenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "memorial": true,
+  "life": "1993–2026",
+  "name": {
+    "uk": "Віталій Устименко",
+    "en": "Vitalii Ustymenko"
+  },
+  "sort": {
+    "uk": "Устименко Віталій",
+    "en": "Ustymenko Vitalii"
+  },
+  "aliases": [
+    "Vitaliy Ustymenko"
+  ],
+  "role": {
+    "uk": "громадський діяч, колишній ведучий Суспільне Одеса, військовий",
+    "en": "civic activist, former presenter at Suspilne Odesa, soldier"
+  },
+  "summary": {
+    "uk": "Одеський громадський діяч, у 2018 році вів програму «Тема дня» на Суспільному в Одесі. Загинув на фронті наприкінці грудня 2026 року.",
+    "en": "Civic activist from Odesa who presented the programme Tema Dnia (Topic of the Day) on Suspilne in Odesa in 2018. Killed at the front in late December 2026."
+  },
+  "bio": {
+    "uk": "Віталій Устименко народився 9 червня 1993 року в Одесі. Був співорганізатором Євромайдану в Одесі, з 2017 року очолював одеський осередок «Автомайдану», а 2021 року — всеукраїнську організацію. У 2017–2019 роках входив до Ради громадського контролю при НАБУ. У 2018 році вів програму «Тема дня» на Суспільному в Одесі. Того ж року пережив напад із ножем і потрапив до тридцятки молодих лідерів України за версією Kyiv Post. 2019 року отримав премію «Тюльпан прав людини».\n\n24 лютого 2022 року вступив до 28-ї окремої механізованої бригади імені Лицарів Зимового Походу. Загинув на фронті у 33 роки: за наявною інформацією, 29 грудня 2026 року під Краматорськом у нього влучив FPV-дрон.",
+    "en": "Vitalii Ustymenko was born on 9 June 1993 in Odesa, a port city in southern Ukraine. He co-organised the Euromaidan protests there, led the Odesa branch of the AutoMaidan movement from 2017 and the national organisation in 2021. In 2017–2019 he sat on the civil oversight council of the National Anti-Corruption Bureau of Ukraine. In 2018 he presented the programme Tema Dnia (Topic of the Day) on the public broadcaster Suspilne in Odesa. That year he survived a knife attack and was named in Kyiv Post's Top 30 Under 30. In 2019 he received the Human Rights Tulip award.\n\nOn 24 February 2022 he joined the 28th Separate Mechanised Brigade. He was killed at the front aged 33: according to available information, an FPV drone hit him near Kramatorsk in eastern Ukraine on 29 December 2026."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Одеса"
+    ],
+    [
+      "Служба",
+      "28-ма окрема механізована бригада імені Лицарів Зимового Походу (з 24 лютого 2022 року)"
+    ]
+  ],
+  "photo": {
+    "article": "odeskyi-aktyvist-i-kolyshnii-televeduchyi-vitalii-ustymenko-zahynuv-na-fronti"
+  },
+  "nameEvidence": {
+    "url": "https://suspilne.media/odesa/1472277-na-vijni-zaginuv-gromadskij-diac-z-odesi-vitalij-ustimenko/",
+    "quote": "загинув одеський громадський діяч і колишній ведучий Суспільне Одеса Віталій Устименко"
+  },
+  "sources": [
+    {
+      "title": "Суспільне Одеса: На війні загинув громадський діяч з Одеси Віталій Устименко, 31.12.2026",
+      "url": "https://suspilne.media/odesa/1472277-na-vijni-zaginuv-gromadskij-diac-z-odesi-vitalij-ustimenko/"
+    },
+    {
+      "title": "Інститут масової інформації: На фронті загинув колишній ведучий Суспільне Одеса Віталій Устименко, 31.12.2026",
+      "url": "https://imi.org.ua/news/na-fronti-zagynuv-gromadskyj-diyach-z-odesy-vitalij-ustymenko"
+    },
+    {
+      "title": "Радіо Свобода: Нападників на одеського активіста Устименка засудили умовно, 07.12.2020",
+      "url": "https://www.radiosvoboda.org/a/news-ustymenko-odesa-sud-napadnyky/30988070.html"
+    },
+    {
+      "title": "Kyiv Post: Meet the winners of Top 30 Under 30 of 2018",
+      "url": "https://www.kyivpost.com/post/10732"
+    },
+    {
+      "title": "Громадське радіо: про премію «Тюльпан прав людини», 05.12.2019",
+      "url": "https://hromadske.radio/news/2019/12/05/posol-niderlandiv-vruchyv-premiiu-tiul-pan-prav-liudyny-pravozakhysnykam-z-krymu-ta-odesy"
+    }
+  ],
+  "updated": "2026-12-31"
+}
