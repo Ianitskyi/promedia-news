@@ -1,0 +1,53 @@
+{
+ "slug": "spacex-taiemno-vchyla-grok-na-modeliakh-anthropic",
+ "title": "SpaceX таємно вчила Grok на моделях Anthropic, — NYT",
+ "excerpt": "Інженери Ілона Маска, за даними газети, понад рік обходили блокування. Сам він каже, що доступ вимкнув з власної волі.",
+ "bodyMd": "Інженери компанії SpaceX, яка належить **Ілону Маску**, таємно вчили свій чатбот Grok на ШІ-моделях конкурента — американської Anthropic, [написала 30 грудня газета The New York Times](https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html).\n\nВидання поговорило з понад десятьма нинішніми й колишніми працівниками SpaceX. За їхніми словами, компанія понад рік поліпшувала Grok за допомогою моделей Anthropic, розробниці чатбота Claude. Навчання однієї моделі на відповідях іншої називають дистиляцією. У галузі вона поширена, але умови Anthropic її забороняють.\n\nУ січні Anthropic закрила SpaceX доступ. Тоді, розповіли співрозмовники газети, частина інженерів перейшла на особисті акаунти, а коли заблокували і їх, компанія скористалася сторонніми сервісами. Одне з джерел каже, що для навчання Grok програмувати хотіли зібрати мільйон прикладів роботи моделей Anthropic, але зупинилися на 100 тисячах.\n\nУ квітні SpaceX домовилася здавати Anthropic обчислювальні потужності, і багатьом інженерам доступ повернули. Проте в листопаді керівництво Anthropic поскаржилося SpaceX на дистиляцію. Після цього, за даними газети, SpaceX сама вимкнула моделі Anthropic своїм працівникам, втратили доступ і в Tesla, іншій компанії Маска. За кілька днів його відновили в Tesla й частині команд SpaceX, але не тим, хто навчає Grok. Anthropic, за словами одного з джерел, отримала право перевіряти, як SpaceX користується її моделями.\n\nПан Ілон відповів у своїй соцмережі X, що вимкнув доступ сам — через суперечку про «зіпсовані дані». Він наполягає: якщо даних SpaceX чи Tesla торкнувся чужий ШІ, вони не стають власністю його розробника. Grok, за його словами, навчають приблизно на 130 трильйонах токенів, тобто фрагментів тексту. ==«Якась мікроскопічна кількість прикладів коду від Anthropic не має значення»==, — [цитує його Yahoo Finance](https://finance.yahoo.com/technology/ai/articles/elon-musks-spacex-reportedly-got-194853360.html). SpaceX і Tesla на запит газети не відповіли, Anthropic від коментарів відмовилася.\n\nКомпанії залежать одна від одної: Anthropic розраховує платити SpaceX 3 млрд доларів на місяць за потужності дата-центрів. А в квітні пан Ілон [визнав у суді](https://techcrunch.com/2026/04/30/elon-musk-testifies-that-xai-trained-grok-on-openai-models), що Grok «частково» вчили й на моделях OpenAI, творця ChatGPT.\n\nThe New York Times теж має суперечку з обома розробниками: газета [судиться з підрозділом ШІ компанії SpaceX](https://news.promedia.report/article/the-new-york-times-podala-do-sudu-na-spacexsi-cherez-grok) та з OpenAI, бо вважає, що їхні моделі без дозволу навчали на її статтях.\n\nSpaceX належить і Starlink, супутниковий інтернет, яким користується українська армія. На початку року запрацював «білий список» терміналів, щоб зв'язком не могли користуватися російські військові. А 23 грудня компанія [підтвердила](https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions/), що в жовтні навмисно обмежила Starlink в Україні: за її словами, термінали ставили на бойові дрони, чого контракт зі США не передбачав.\n\n---\n\n*Ілон Маск, 28 березня 2024 року. Фото: Wcamp9 / Вікісховище, CC BY 4.0, кадровано.*\n\n*За матеріалами The New York Times, Yahoo Finance, TechCrunch і DOU. Цитати перекладено з англійської.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "штучний інтелект",
+  "SpaceX",
+  "Anthropic",
+  "The New York Times"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-31-v1",
+ "preparedAt": "2026-12-31",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«мільйон прикладів роботи моделей Anthropic», «3 млрд доларів на місяць» — https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html (повний текст прочитано в PDF від редактора, сама адреса для Claude заблокована); «на 130 трильйонах токенів» — https://finance.yahoo.com/technology/ai/articles/elon-musks-spacex-reportedly-got-194853360.html; «в жовтні навмисно обмежила Starlink» — https://dou.ua/lenta/news/spacex-confirmed-the-starlink-restrictions/. Останні дві та TechCrunch прочитано через переказ WebFetch"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Твердження приписано джерелам: «Одне з джерел каже», «за словами одного з джерел»; позицію Маска подано: «вимкнув доступ сам»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html — першоджерело, «Бабель» лише переказує; допису Маска в X не відкрито, тому «цитує його Yahoo Finance»"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено: «Навчання однієї моделі на відповідях іншої називають дистиляцією», «Anthropic, розробниці чатбота Claude», «OpenAI, творця ChatGPT»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Одна людина, повне ім'я зі статті NYT: «яка належить **Ілону Маску**»"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Власна структура; дослівно лише цитата «Якась мікроскопічна кількість прикладів коду від Anthropic не має значення» (Some microscopic number of Anthropic coding examples is irrelevant)"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/elon-musk-2024-horizontal.jpg",
+  "sourceUrl": "https://commons.wikimedia.org/wiki/File:Elon_Musk_-_March_28_2024.jpg",
+  "licence": "CC BY 4.0 — https://creativecommons.org/licenses/by/4.0/",
+  "alt": "Ілон Маск сидить у світлому кріслі на сцені з мікрофоном у руках",
+  "caption": {
+   "uk": "Ілон Маск, 28 березня 2024 року. Фото: Wcamp9 / Вікісховище, CC BY 4.0, кадровано."
+  }
+ }
+}
