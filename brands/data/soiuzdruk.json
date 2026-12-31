@@ -1,0 +1,62 @@
+{
+  "slug": "soiuzdruk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "ngo",
+  "name": {
+    "uk": "Союздрук",
+    "en": "Soyuzdruk"
+  },
+  "sort": {
+    "uk": "Союздрук",
+    "en": "Soyuzdruk"
+  },
+  "aliases": [
+    "Агентство Союздрук",
+    "Агентство «Союздрук»"
+  ],
+  "match": [
+    "Союздрук",
+    "Союздруку",
+    "Союздруком",
+    "Soyuzdruk"
+  ],
+  "type": {
+    "uk": "київська компанія, що продавала пресу в кіосках",
+    "en": "Kyiv company that sold press through kiosks"
+  },
+  "summary": {
+    "uk": "Компанія, якій належала мережа кіосків «Преса» в Києві. 31 грудня 2026 року припинила роботу мережі.",
+    "en": "Company that owned the Presa kiosk chain in Kyiv. It ceased the chain's operations on 31 December 2026."
+  },
+  "bio": {
+    "uk": "За радянських часів «Союздрук» був державною мережею продажу преси. 1991 року його поділили на приватні компанії, київська працювала як «Агентство Союздрук».\n\nНа початку повномасштабної війни в Києві було понад 300 її кіосків «Преса», наприкінці вересня 2025 року — 74. Про припинення роботи мережі з 31 грудня 2026 року компанія оголосила у Facebook і пояснила це тиском київських чиновників. Комунальне підприємство «Київблагоустрій» пояснювало знесення кіосків реформою розміщення тимчасових споруд.",
+    "en": "In Soviet times, Soyuzdruk was a state-run press retail network. In 1991 it was split into private companies; the Kyiv one operated as Agency Soyuzdruk.\n\nAt the start of the full-scale war it had more than 300 Presa kiosks in Kyiv, and 74 at the end of September 2025. The company announced on Facebook that the chain would cease operations on 31 December 2026, blaming pressure from Kyiv officials. The municipal company Kyivblahoustrii attributed the removal of kiosks to a reform of how temporary structures are sited."
+  },
+  "facts": [
+    [
+      "Мережа",
+      "кіоски «Преса» в Києві"
+    ],
+    [
+      "Припинення роботи мережі",
+      "31 грудня 2026"
+    ]
+  ],
+  "website": "https://www.facebook.com/souzdruk",
+  "sources": [
+    {
+      "title": "НСЖУ: Друковане слово під демонтаж",
+      "url": "https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/"
+    },
+    {
+      "title": "Kyiv Post: Press kiosks disappear in Kyiv, 2021",
+      "url": "https://archive.kyivpost.com/business/press-kiosks-disappear-in-kyiv-as-local-authorities-strangle-already-dying-industry.html"
+    },
+    {
+      "title": "Детектор медіа: «Союздрук» припиняє роботу мережі кіосків «Преса»",
+      "url": "https://detector.media/infospace/article/255096/2026-12-31-soyuzdruk-prypynyaie-robotu-merezhi-kioskiv-presa-v-kyievi/"
+    }
+  ],
+  "updated": "2026-12-31"
+}

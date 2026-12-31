@@ -2335,6 +2335,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "soiuzdruk",
+    "tag": "Союздрук",
+    "aliases": [
+      "Агентство Союздрук",
+      "Агентство «Союздрук»"
+    ],
+    "group": "ua",
+    "kind": "ngo",
+    "country": "Україна",
+    "name": {
+      "uk": "Союздрук",
+      "en": "Soyuzdruk"
+    },
+    "type": {
+      "uk": "київська компанія, що продавала пресу в кіосках",
+      "en": "Kyiv company that sold press through kiosks"
+    },
+    "summary": {
+      "uk": "Компанія, якій належала мережа кіосків «Преса» в Києві. 31 грудня 2026 року припинила роботу мережі.",
+      "en": "Company that owned the Presa kiosk chain in Kyiv. It ceased the chain's operations on 31 December 2026."
+    }
+  },
+  {
     "slug": "sudovo-yurydychna-hazeta",
     "tag": "Судово-юридична газета",
     "aliases": [],
