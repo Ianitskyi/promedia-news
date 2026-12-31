@@ -740,6 +740,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "andriy-danylko",
+    "tag": "Андрій Данилко",
+    "aliases": [
+      "Вєрка Сердючка",
+      "Verka Serduchka"
+    ],
+    "name": {
+      "uk": "Андрій Данилко",
+      "en": "Andriy Danylko"
+    },
+    "role": {
+      "uk": "артист, автор образу Вєрки Сердючки",
+      "en": "performer, creator of the Verka Serduchka character"
+    },
+    "summary": {
+      "uk": "Український комік, актор і співак, відомий у сценічному образі Вєрки Сердючки. Друге місце на «Євробаченні-2007».",
+      "en": "Ukrainian comedian, actor and singer known for his stage persona Verka Serduchka. Runner-up at Eurovision 2007."
+    }
+  },
+  {
     "slug": "andrii-datsenko",
     "tag": "Андрій Даценко",
     "aliases": [
