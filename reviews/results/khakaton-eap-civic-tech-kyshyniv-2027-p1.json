@@ -1,0 +1,174 @@
+{
+  "slug": "khakaton-eap-civic-tech-kyshyniv-2027",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T18:47:00.564Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Хибних фактів немає: дати, суми, громадянство, перерахунок часу, 12 розробок і фото підтверджено. Вердикт major_fixes — через правило про обов'язковий контекст: не пояснено хакатон, Східне партнерство й мережу «Правда». Шість формулювань у тексті й одне в ліді сильніші за джерело або неоднозначні. Усе виправляється короткими вставками.",
+    "factCheck": [
+      {
+        "claim": "Найкращі проєкти отримають від Євросоюзу в середньому по 10 тисяч євро",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: «The expected average is EUR 10,000 per winner». Це очікувана сума, а переможців комісія обере «one or more».",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Одного чи кількох переможців Євросоюз підтримає грошима на розробку: очікують, що в середньому це буде 10 тисяч євро."
+      },
+      {
+        "claim": "Разом із ним у команді повинні бути щонайменше двоє технічних фахівців",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: пропущено виняток. «In exceptional cases, a two-person team is eligible if the idea author has the technical skills».",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Додати: «Якщо автор сам має потрібні технічні навички, як виняток дозволять команду з двох людей»."
+      },
+      {
+        "claim": "Якщо подаватися онлайн небезпечно, до 21 січня можна попросити організаторів про інший спосіб",
+        "status": "doubtful",
+        "evidence": "Дата правильна, але це строк для запитань: 21 січня, 18:00 CET (19:00 за Києвом). «До 21 січня» можна зрозуміти як «не пізніше 20-го». Підстава ширша: «difficult or could put you at risk».",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Якщо подаватися онлайн складно або небезпечно, до 19:00 21 січня за Києвом можна листом попросити організаторів про інший спосіб."
+      },
+      {
+        "claim": "до 23:00 за Брюсселем, у Києві це буде північ",
+        "status": "doubtful",
+        "evidence": "Перерахунок правильний: 23:00 CET = 00:00 EET. Але не сказано, яка це північ: 25 січня о 00:00 чи ніч на 26 січня.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Заявку заповнюють англійською до 23:00 25 січня за Брюсселем, у Києві це північ із 25 на 26 січня."
+      },
+      {
+        "claim": "а 12–14 березня створюватимуть прототипи в Кишиневі",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: до Кишинева потраплять «Teams that successfully complete incubation», а не всі відібрані.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Ті, хто успішно завершить онлайн-етап, 12–14 березня створюватимуть прототипи в Кишиневі."
+      },
+      {
+        "claim": "Дорогу й готель оплатять щонайбільше трьом людям із команди",
+        "status": "doubtful",
+        "evidence": "Ліміт правильний, але дорогу, готель і добові оплачують лише тим, хто живе не в Кишиневі. Харчування теж забезпечують. Дорога — з країни Східного партнерства або ЄС, готель — до 4 ночей (розділ 5 правил).",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": "Дорогу, готель і добові оплатять щонайбільше трьом учасникам із команди, якщо вони живуть не в Кишиневі. Харчування під час хакатону забезпечать."
+      },
+      {
+        "claim": "Євросоюз шукає ідеї (excerpt)",
+        "status": "doubtful",
+        "evidence": "Набір веде проєкт EaP Civil Society Facility, який фінансує ЄС і виконує консорціум на чолі з GDSI.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Проєкт Євросоюзу шукає ідеї цифрових інструментів…"
+      },
+      {
+        "claim": "Дедлайн 25 січня 2027 року; хакатон 12–14 березня; онлайн-етап 11–26 лютого; близько 15 команд; до п'яти фіналістів",
+        "status": "confirmed",
+        "evidence": "Дати й числа збігаються в оголошенні та правилах.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "До 12 тисяч євро у виняткових випадках",
+        "status": "confirmed",
+        "evidence": "«up to EUR 12,000 available in exceptional cases»",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "13 січня о 14:00 за Києвом вебінар",
+        "status": "confirmed",
+        "evidence": "1:00 PM CET = 14:00 за Києвом; посилання на реєстрацію в оголошенні є.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "Автор ідеї — громадянин однієї з шести країн із досвідом громадської діяльності; технічні фахівці можуть бути громадянами країн ЄС; усім понад 18; робоча мова англійська",
+        "status": "confirmed",
+        "evidence": "Розділи 7.1 і 7.2 правил.",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": ""
+      },
+      {
+        "claim": "Не приймають новинні сайти майже без взаємодії з користувачем і вже запущені інструменти",
+        "status": "confirmed",
+        "evidence": "«little or no user interaction is ineligible, as is a tool that has already been developed and launched»",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "Після надсилання заявку змінити не можна",
+        "status": "confirmed",
+        "evidence": "«You will not be able to revise the application form after submission»",
+        "sourceUrl": "https://ict.eapcivilsociety.eu/register-form",
+        "fix": ""
+      },
+      {
+        "claim": "Із 2017 року програма підтримала 12 розробок",
+        "status": "confirmed",
+        "evidence": "Розділ 1 правил: з 2017 року, 12 civic tech solutions. На сторінці премії за 2017–2026 роки теж 12 позицій.",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": ""
+      },
+      {
+        "claim": "LinkNGOs — громадські організації передаватимуть одна одній звернення людей по допомогу",
+        "status": "confirmed",
+        "evidence": "CSO-to-CSO referrals, соціальні послуги й гуманітарна допомога; майбутній час правильний.",
+        "sourceUrl": "https://eapcivilsociety.eu/hackathons/eap-civic-tech-award",
+        "fix": ""
+      },
+      {
+        "claim": "T.R.A.C.E. стежитиме за проросійською мережею сайтів «Правда»",
+        "status": "confirmed",
+        "evidence": "Моніторинг Pravda network; серед переможців 2026 року, країна — Білорусь.",
+        "sourceUrl": "https://eapcivilsociety.eu/hackathons/eap-civic-tech-award",
+        "fix": ""
+      },
+      {
+        "claim": "Обкладинка, підпис і alt",
+        "status": "confirmed",
+        "evidence": "Файл відкрито. На фото кілька десятків людей перед екраном «2026 EaP Civic Tech Hackathon», «17–19 April 2026, Chisinau, Moldova». Збігається з оригіналом на сайті організаторів, підписом та alt.",
+        "sourceUrl": "https://ict.eapcivilsociety.eu/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий: не пояснено, що таке хакатон і EaP Civic Tech",
+        "fragment": "податися на хакатон EaP Civic Tech у Кишиневі",
+        "fix": "…на EaP Civic Tech у Кишиневі. Це хакатон — змагання, на якому активісти, розробники й дизайнери за кілька днів разом створюють прототип цифрового інструменту."
+      },
+      {
+        "rule": "Контекст обов'язковий: не пояснено Східне партнерство",
+        "fragment": "громадянське суспільство в країнах Східного партнерства",
+        "fix": "…у країнах Східного партнерства. Так називають програму співпраці ЄС з Україною, Молдовою, Грузією, Вірменією, Азербайджаном і Білоруссю. (Далі в умовах досить написати «громадянином однієї з цих шести країн». Визначення програми звірити із сайтом ЄС; перелік країн є в оголошенні.)"
+      },
+      {
+        "rule": "Контекст обов'язковий: не пояснено мережу «Правда»",
+        "fragment": "стежитиме за проросійською мережею сайтів «Правда»",
+        "fix": "…стежитиме за мережею «Правда». За описом організаторів, це понад 180 пов'язаних із Кремлем сайтів, що працюють більш ніж у 20 країнах."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "Із 2017 року програма підтримала 12 розробок.",
+        "fix": "За даними організаторів, із 2017 року хакатони допомогли створити й запустити 12 розробок. (Посилання на правила: https://eapcivilsociety.eu/download/23099/; на сторінці премії числа 12 прямо не названо.)"
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує пояснення контексту",
+        "fragment": "context: «який підтримує громадянське суспільство в країнах Східного партнерства» — пояснено, хто організатор",
+        "fix": "Після правок замінити доказ на речення, що пояснюють хакатон, Східне партнерство й мережу «Правда»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати в умови: автор ідеї, який уже отримував EaP Civic Tech Award, податися не може.",
+        "why": "Пряма підстава для відмови, у тексті її немає."
+      }
+    ],
+    "headlineOptions": [
+      "Хакатон у Кишиневі для ідей проти дезінформації й корупції: дедлайн 25 січня",
+      "Хакатон ЄС у Кишиневі для активістів і розробників: дедлайн 25 січня"
+    ],
+    "illustration": []
+  }
+}
