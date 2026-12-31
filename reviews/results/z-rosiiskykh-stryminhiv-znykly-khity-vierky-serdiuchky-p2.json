@@ -1,0 +1,84 @@
+{
+  "slug": "z-rosiiskykh-stryminhiv-znykly-khity-vierky-serdiuchky",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T01:24:06.664Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2, revision v2: звірено лише змінені речення й цілісність тексту. Усі три обов'язкові правки внесено, нових фактичних помилок немає. Лишилися застарілий доказ у selfCheck і одне бажане уточнення. Погодження фото, дані Commons та oembed відео подано за повідомленням координатора; рецензент сам їх не відкривав.",
+    "factCheck": [
+      {
+        "claim": "З усіх трьох сервісів зникли також «Елки»",
+        "status": "confirmed",
+        "evidence": "ЧТД: трьох пісень, серед них «Елок», немає в усіх трьох сервісах.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": ""
+      },
+      {
+        "claim": "З 6 до 13 грудня «Новогодняя» піднялася з 94-го місця на 43-тє",
+        "status": "confirmed",
+        "evidence": "Upsound: №94 6 грудня, №43 13 грудня. 13 грудня — пік; 16 грудня вже №60. Текст обмежує зростання цими датами.",
+        "sourceUrl": "https://blog.upsound.ai/charts/track/verka-serdyuchka-novogodnyaya/",
+        "fix": ""
+      },
+      {
+        "claim": "Чому пісні зникли, невідомо: пояснень від сервісів ЧТД не знайшов",
+        "status": "confirmed",
+        "evidence": "Відповідає допису ЧТД.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": ""
+      },
+      {
+        "claim": "Найраніша скарга, яку побачило видання, з'явилася приблизно за тиждень до того",
+        "status": "confirmed",
+        "evidence": "ЧТД відлічує тиждень від свого допису; «до того» в тексті неоднозначне.",
+        "sourceUrl": "https://t.me/chtddd/99225",
+        "fix": "…з'явилася приблизно за тиждень до публікації"
+      },
+      {
+        "claim": "На допис слухачки від 25 грудня представник «Алиси» відповів…",
+        "status": "confirmed",
+        "evidence": "Відповідає bg.ru.",
+        "sourceUrl": "https://bg.ru/bg/weekend/weekend-news/34945-serduchka-yandex",
+        "fix": ""
+      },
+      {
+        "claim": "«Гулянка», за яку в Росії та окупованому Криму штрафують",
+        "status": "confirmed",
+        "evidence": "Штрафи в Ростовській області та в Криму.",
+        "sourceUrl": "https://zona.media/news/2025/07/28/gulyanochka",
+        "fix": ""
+      },
+      {
+        "claim": "Гроші пообіцяв на створення в Україні центру реабілітації Superhumans",
+        "status": "confirmed",
+        "evidence": "Відповідає Еспресо.",
+        "sourceUrl": "https://espreso.tv/neymovirna-suma-danliko-prodav-avtomobil-freddi-merkyuri-za-11-mln-grn",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "приблизно за тиждень до того",
+        "problem": "Незрозуміло, до чого саме: до зникнення чи до допису.",
+        "fix": "приблизно за тиждень до публікації"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не підтверджує",
+        "fragment": "«центру реабілітації поранених Superhumans»",
+        "fix": "У selfCheck (context) замінити на «центру реабілітації Superhumans»: слова «поранених» у тексті вже немає."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Напередодні Нового року з російських стримінгів зникли хіти Вєрки Сердючки"
+    ],
+    "illustration": []
+  }
+}
