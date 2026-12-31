@@ -9,7 +9,7 @@ import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../d
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261231c1";
+const ASSET_V = "20261231c2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -3030,8 +3030,8 @@ const DONATE_COPY = {
   // Спільнота ПроМедіа замість «Підтримати» (рішення Андрія Яніцького, 31.12.2026).
   title: { uk: "Спільнота ПроМедіа", en: "ProMedia Community", crh: "ProMedia cemaatı", de: "ProMedia-Community", pl: "Społeczność ProMedia", fr: "Communauté ProMedia", ja: "ProMediaコミュニティ" },
   text: {
-    uk: "Професійна спільнота журналістів і медійників, які пишуть і думають про медіа. Учасники коментують новини, ведуть блоги, отримують розсилку можливостей і посвідчення. Вступ за заявкою.",
-    en: "A professional community of journalists and media people who write and think about media. Members comment on news, keep blogs, get an opportunities newsletter and a member card. Membership by application.",
+    uk: "Професійна спільнота медійників (журналістів, комунікаційників та дослідників). Учасники коментують новини, ведуть блоги, отримують розсилку можливостей і посвідчення. Вступ за заявкою.",
+    en: "A professional community of media people (journalists, communicators and researchers). Members comment on news, keep blogs, get an opportunities newsletter and a member card. Membership by application.",
     crh: "Mediya aqqında yazğan jurnalistler ve mediyacılarnıñ professional cemaatı. Ğayret arizası boyunca.",
     de: "Eine professionelle Community von Journalistinnen und Medienleuten, die über Medien schreiben und nachdenken. Mitglieder kommentieren, bloggen, erhalten einen Chancen-Newsletter und einen Ausweis. Aufnahme auf Antrag.",
     pl: "Profesjonalna społeczność dziennikarzy i ludzi mediów, którzy piszą i myślą o mediach. Członkowie komentują, prowadzą blogi, dostają newsletter z możliwościami i legitymację. Przyjęcie na wniosek.",
