@@ -1,0 +1,79 @@
+{
+  "slug": "knyzhka-illi-ponomarenka-pro-istoriiu-ukrainy-vyishla-v-yevropi",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T21:25:32.542Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено всі фактичні речення українських полів, цитату й біо в досьє. Хибних фактів не знайдено. Слабкі місця — посилання й атрибуція. Допис в X звірено за скриншотом; сторінки прочитано через WebFetch.",
+    "factCheck": [
+      {
+        "claim": "Книжка вийшла у Британії та Європі 31 грудня, у твердій обкладинці коштує 24,99 фунта, 384 сторінки",
+        "status": "confirmed",
+        "evidence": "Скриншот допису автора; Waterstones: 31/12/2026, £24.99, 384 с.",
+        "sourceUrl": "https://www.waterstones.com/book/the-land-of-tears-and-hope/illia-ponomarenko/9781639738786",
+        "fix": ""
+      },
+      {
+        "claim": "У США книжка вийшла 10 листопада",
+        "status": "confirmed",
+        "evidence": "NetGalley: Nov 10 2026",
+        "sourceUrl": "https://www.netgalley.com/catalog/book/862222",
+        "fix": ""
+      },
+      {
+        "claim": "Перша книжка вийшла в травні 2024 року",
+        "status": "confirmed",
+        "evidence": "Факт правильний, але наведена стаття The Kyiv Independent — анонс від 5 березня 2024 року",
+        "sourceUrl": "https://publishersweekly.com/9781639733873",
+        "fix": "Замінити посилання на Publishers Weekly"
+      },
+      {
+        "claim": "2021 року став одним зі співзасновників The Kyiv Independent",
+        "status": "confirmed",
+        "evidence": "KQED підтверджує співзасновництво, але не рік; рік є в The Bulletin",
+        "sourceUrl": "https://thebulletin.org/2022/04/illia-ponomarenko-ukraines-most-followed-war-journalist-is-a-dude-from-donbas/",
+        "fix": "Додати посилання на The Bulletin"
+      },
+      {
+        "claim": "Аудіокнигу начитав британський актор Грег Колпакчі",
+        "status": "confirmed",
+        "evidence": "Допис автора; audiobooks.com: Read by Greg Kolpakchi. Українське написання — транслітерація",
+        "sourceUrl": "https://www.audiobooks.com/audiobook/land-of-tears-and-hope-the-ukrainian-story/1065631",
+        "fix": "Додати атрибуцію авторові"
+      },
+      {
+        "claim": "Серед героїв — Ярослав Мудрий, Тарас Шевченко, Сергій Корольов; понад тисяча років історії",
+        "status": "confirmed",
+        "evidence": "Опис книжки на NetGalley",
+        "sourceUrl": "https://www.netgalley.com/catalog/book/862222",
+        "fix": "Дати джерело в реченні, цифру додати в текст"
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка з доказом",
+        "fragment": "сторінка аудіокниги на Audible",
+        "fix": "Додати точне посилання"
+      },
+      {
+        "rule": "Джерела досьє",
+        "fragment": "31 грудня; травень 2024 року",
+        "fix": "Додати Waterstones і Publishers Weekly"
+      },
+      {
+        "rule": "Погодження зображення",
+        "fragment": "офіційна обкладинка книжки (Bloomsbury) з допису автора",
+        "fix": "Уточнити походження повного файлу й погодження"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
