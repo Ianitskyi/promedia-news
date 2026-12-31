@@ -3,7 +3,7 @@
 // Зберігаємо лише те, що людина вписала у форму. Лист-сповіщення йде на info@promedia.report.
 
 const LEVELS = { kolonka: "Колонка (від 500 грн/міс)", shpalta: "Шпальта (від 1000 грн/міс)", persha: "Перша шпальта (від 2000 грн/міс)" };
-const DIRECTIONS = { journalism: "Журналістика", comms: "Комунікації", research: "Дослідження медіа" };
+const DIRECTIONS = { journalism: "Журналістика", comms: "Комунікації", research: "Дослідження медіа і комунікацій" };
 const NOTIFY_TO = "info@promedia.report";
 
 function allowedOrigin(origin) {
