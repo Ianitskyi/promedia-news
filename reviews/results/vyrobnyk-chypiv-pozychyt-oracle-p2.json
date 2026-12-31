@@ -1,0 +1,136 @@
+{
+  "slug": "vyrobnyk-chypiv-pozychyt-oracle",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T00:46:22.344Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Обов'язкові правки проходу 1 внесено: кредитора приписано The Information, додано версію Semafor, 29 березня 2029 року подано правильно. Фактичних помилок не знайшов. Лишилися дві правки до фактів: 1) абзац «Виходить коло» подає Broadcom як установленого кредитора; 2) твердження про залежність від Nvidia не має джерела. Звірено 27 речень основного тексту, заголовок, лід і 1 цитату. Обмеження: The Information, звіти Oracle і Broadcom та звіт Банку Англії не відкрилися; звіти звірено за витягами автора, The Information — за переказами Reuters і The Next Web. Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Oracle домовилася позичити у Broadcom до 15,7 млрд доларів, повідомило 29 грудня The Information",
+        "status": "confirmed",
+        "evidence": "The Next Web: Broadcom погодилася позичити до 15,7 млрд на чипи Jalapeño, джерела — двоє обізнаних людей. Reuters датує повідомлення 29 грудня і пише «майже 16 млрд». Саму статтю The Information не звірено.",
+        "sourceUrl": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "fix": ""
+      },
+      {
+        "claim": "Oracle зможе надавати ці чипи самій OpenAI",
+        "status": "confirmed",
+        "evidence": "The Next Web: Oracle could own the chips and lease them to OpenAI. Модальність збережено.",
+        "sourceUrl": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "fix": ""
+      },
+      {
+        "claim": "Самі компанії одна одну не називають; та сама сума; гроші частинами до 29 березня 2029 року; повернення за п'ять років; застава; 5,5%; нічого не взято",
+        "status": "confirmed",
+        "evidence": "Сторінка не відкрилася (немає дозволу), звірено лише за витягами автора. Збігається також із переказом The Next Web.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "fix": ""
+      },
+      {
+        "claim": "15 грудня Semafor назвало кредитором Nvidia; Oracle від коментарів відмовилася",
+        "status": "confirmed",
+        "evidence": "Reuters на сайті The Star прямо пише обидва факти.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/12/16/nvidia-provided-oracle039s-157-billion-equipment-financing-semafor-reports",
+        "fix": ""
+      },
+      {
+        "claim": "Виходить коло. Broadcom дасть гроші Oracle, та купить на них чипи Broadcom",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Абзацом вище сказано, що компанії одна одну не називають, а Semafor називає Nvidia, проте тут Broadcom подано як установленого кредитора. Той самий сумнів стосується речення «Broadcom отримує великого покупця». The Next Web робить застереження: «якщо The Information має рацію».",
+        "sourceUrl": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "fix": "Якщо дані The Information правильні, виходить коло. Broadcom дасть гроші Oracle…"
+      },
+      {
+        "claim": "П'ятирічні облігації на початку листопада під 7,45% річних",
+        "status": "confirmed",
+        "evidence": "Пресреліз Oracle від 2 листопада: 1,75 млрд доларів, 7,450%, погашення 2031 року.",
+        "sourceUrl": "https://www.morningstar.com/news/pr-newswire/20261102sf87485/oracle-announces-pricing-of-20-billion-of-common-stock-and-senior-notes",
+        "fix": ""
+      },
+      {
+        "claim": "Broadcom сама попереджає інвесторів про ризики таких кредитів",
+        "status": "confirmed",
+        "evidence": "Сторінка не відкрилася (немає дозволу), звірено лише за витягами автора. Витяг: кредити можуть посилити кредитний ризик контрагента і вплинути через зниження вартості активів.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Близько 135 млрд доларів боргу; оренда на 263 млрд, ще не почалася, 15–19 років",
+        "status": "confirmed",
+        "evidence": "Сторінка не відкрилася (немає дозволу), звірено лише за витягами автора. 9,924 + 124,927 = 134,851 млрд доларів.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm",
+        "fix": ""
+      },
+      {
+        "claim": "Банк Англії: понад 4 трлн доларів; «дедалі складнішим, круговим і непрозорим»; приватні кредитні фонди та страховики; поширення проблем і вплив на інвесторів",
+        "status": "confirmed",
+        "evidence": "Сторінка не відкрилася (немає дозволу), звірено лише за витягами автора. Цитата відповідає increasingly complex, circular and opaque; страховики у витягу є.",
+        "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "fix": ""
+      },
+      {
+        "claim": "Jalapeño — перший власний чип OpenAI для відповідей уже навчених моделей",
+        "status": "confirmed",
+        "evidence": "OpenAI: first Intelligence Processor, створений для інференсу; реалізація чипа — Broadcom.",
+        "sourceUrl": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+        "fix": ""
+      },
+      {
+        "claim": "Такі чипи можуть зменшити залежність ШІ-компаній від Nvidia",
+        "status": "unverifiable",
+        "evidence": "У тексті немає джерела, а сторінка OpenAI, на яку посилається попереднє речення, Nvidia не згадує. Reuters 24 червня писало, що OpenAI та інші створюють власні чипи, щоб мати альтернативу процесорам Nvidia.",
+        "sourceUrl": "https://www.thestar.com.my/tech/tech-news/2026/06/24/openai-unveils-custom-chip-it-designed-with-broadcom-to-boost-its-ai-infrastructure",
+        "fix": "Такі чипи розробляють, зокрема, як альтернативу продукції Nvidia, головного виробника чипів для ШІ, [писало агентство Reuters](https://www.thestar.com.my/tech/tech-news/2026/06/24/openai-unveils-custom-chip-it-designed-with-broadcom-to-boost-its-ai-infrastructure)."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Що це означає для ринку й чому про ризики попереджає Банк Англії.",
+        "problem": "Фраза-оголошення: обіцяє пояснення замість факту.",
+        "fix": "«Гроші в галузі ШІ дедалі частіше ходять по колу. Банк Англії попереджає: проблеми однієї компанії можуть зачепити багатьох інвесторів.»"
+      },
+      {
+        "fragment": "щоб та купила його ж чипи, — The Information",
+        "problem": "97 знаків: у межах 100, але бажано до 70; «та» й «його ж» змушують перечитувати. Не обов'язково.",
+        "fix": "«Broadcom позичить Oracle гроші на свої ж чипи — The Information»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "видання Semafor назвало кредитором іншого виробника чипів, Nvidia, [передавало агентство Reuters]",
+        "fix": "Це ланцюжок «Semafor через Reuters». Знайти оригінал Semafor і поставити посилання на назву видання. Мій пошук оригіналу не дав. Reuters лишити джерелом відмови Oracle від коментарів."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій; візуальна перевірка",
+        "fragment": "Обкладинка: Будівлі Oracle в Редвуд-Шорс",
+        "fix": "Фото не перевірено візуально: Wikimedia не відкрилася (API відповів обмеженням запитів), тож автора, рік і ліцензію теж не звірено. Погодження цього фото мені не показано. До випуску відкрити кінцевий файл і отримати погодження редактора."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Не обов'язково: додати, що Oracle не мусить брати ці гроші. Фінансова директорка Гіларі Максон (Hilary Maxson) сказала, що це на розсуд компанії.",
+        "why": "Пояснює, чому кредит є, а боргу за ним на кінець листопада ще немає."
+      }
+    ],
+    "headlineOptions": [
+      "Broadcom позичить Oracle гроші на свої ж чипи — The Information",
+      "The Information: Broadcom дасть Oracle до 15,7 млрд доларів на купівлю своїх чипів",
+      "Oracle купить чипи Broadcom у борг у самої Broadcom — The Information"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Схема кола Broadcom → Oracle → OpenAI, підписи англійською, з позначкою «according to The Information»",
+        "whereInText": "Після абзацу «Виходить коло»",
+        "sourceHint": "За звітами Oracle і Broadcom та статтею The Information; потрібне окреме погодження"
+      }
+    ]
+  }
+}
