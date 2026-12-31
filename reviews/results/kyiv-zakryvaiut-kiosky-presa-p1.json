@@ -1,0 +1,87 @@
+{
+  "slug": "kyiv-zakryvaiut-kiosky-presa",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude (рішення 22.12.2026)",
+  "reviewedAt": "2026-12-31T20:42:59.252Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Цифри й обидві прямі цитати збігаються з відкритими джерелами. Обов'язково виправити: рішення 13 червня 2024 року ухвалила Київська міська рада, а не КМДА. Бракує пояснення, що таке «Союздрук», і того, що частину кіосків він здавав під іншу торгівлю. Абзац про реформу не має джерела в реченні. Допис у Facebook і сторінку петиції не звірено напряму: не відкриваються.",
+    "factCheck": [
+      {
+        "claim": "У червні 2024 року Київська міська державна адміністрація вирішила не продовжувати договори…",
+        "status": "wrong",
+        "evidence": "Forbes із посиланням на Прозорро.Продажі: рішення 13 червня 2024 року ухвалила Київська міська рада; sud.ua теж називає № 915/8881 рішенням Київради. Помилка походить із матеріалу НСЖУ, де написано «рішення КМДА».",
+        "sourceUrl": "https://forbes.ua/news/kiiv-zdavatime-mistsya-dlya-mafiv-zaryadnikh-stantsiy-poshtomativ-ta-terminaliv-cherez-prozorroprodazhi-13062024-21763",
+        "fix": "У червні 2024 року Київська міська рада вирішила здавати місця для тимчасових споруд в оренду через онлайн-аукціони. Старі договори, [за даними НСЖУ](https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/), не продовжували."
+      },
+      {
+        "claim": "а місця для них продавати на аукціонах",
+        "status": "doubtful",
+        "evidence": "На аукціонах здають місця в оренду (Forbes: право оренди на 5 років), а не продають їх.",
+        "sourceUrl": "https://forbes.ua/news/kiiv-zdavatime-mistsya-dlya-mafiv-zaryadnikh-stantsiy-poshtomativ-ta-terminaliv-cherez-prozorroprodazhi-13062024-21763",
+        "fix": "а місця здавати в оренду через аукціони"
+      },
+      {
+        "claim": "понад 300 кіосків «Преса» … де продавали газети й журнали",
+        "status": "doubtful",
+        "evidence": "Число за словами Бабанського є в НСЖУ. Але Kyiv Post 2021 року: із 320 кіосків компанії пресу продавала лише половина, 140 здавали підприємцям під тютюн, їжу тощо. Dengi.ua переказує «Економічну правду» 2026 року: компанія переважно передавала кіоски в суборенду. Оригінал ЕП не відкрився.",
+        "sourceUrl": "https://archive.kyivpost.com/business/press-kiosks-disappear-in-kyiv-as-local-authorities-strangle-already-dying-industry.html",
+        "fix": "Після абзацу з числами додати: «Не всі кіоски компанії торгували пресою: 2021 року, [писав Kyiv Post](https://archive.kyivpost.com/business/press-kiosks-disappear-in-kyiv-as-local-authorities-strangle-already-dying-industry.html), її продавала лише половина з 320, а 140 здавали іншим підприємцям»."
+      },
+      {
+        "claim": "Станом на 29 грудня вона зібрала 555 голосів із 6 тисяч",
+        "status": "confirmed",
+        "evidence": "Число й дата збігаються в Інтерфакс-Україна, «Главкомі» та life.kyiv.ua; подано 30 жовтня. life.kyiv.ua посилається на Kyiv24.News, а Інтерфакс-Україна — прямо на платформу петицій.",
+        "sourceUrl": "https://interfax.com.ua/news/general/1259170.html",
+        "fix": "Замінити посилання на https://interfax.com.ua/news/general/1259170.html."
+      },
+      {
+        "claim": "З 31 грудня припиняє роботу мережа; тиск і бездіяльність; рішення судів блокували; цитата «Нас просто знищили…»",
+        "status": "confirmed",
+        "evidence": "Є в переказі допису, цитата дослівна. Сам допис не звірено. Незалежного підтвердження блокування судових рішень не знайдено, у тексті це правильно подано як слова компанії.",
+        "sourceUrl": "https://detector.media/infospace/article/255096/2026-12-31-soyuzdruk-prypynyaie-robotu-merezhi-kioskiv-presa-v-kyievi/",
+        "fix": ""
+      },
+      {
+        "claim": "74 кіоски наприкінці вересня 2025 року; 80% в охоронних зонах; цитата «буде фактично знищена»",
+        "status": "confirmed",
+        "evidence": "Усе є в матеріалі НСЖУ від 31.12.2025, цитата дослівна.",
+        "sourceUrl": "https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "«Агентство Союздрук», якому належить мережа",
+        "fix": "Додати, звідки компанія: «За радянських часів «Союздрук» був державною мережею продажу преси, а після 1991 року його поділили на приватні компанії» — [Kyiv Post, 2021](https://archive.kyivpost.com/business/press-kiosks-disappear-in-kyiv-as-local-authorities-strangle-already-dying-industry.html). Це пояснить і радянський кіоск на обкладинці."
+      },
+      {
+        "rule": "Джерело називаємо в реченні",
+        "fragment": "Комунальне підприємство «Київблагоустрій» пояснювало",
+        "fix": "«Комунальне підприємство «Київблагоустрій», [за даними НСЖУ](https://nsju.org/novini/drukovane-slovo-pid-demontazh-chomu-v-stolyczi-znyshhuyetsya-merezha-prodazhu-presy/), пояснювало у вересні 2025 року…». Першоджерело — допис підприємства у Facebook від 30 вересня."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "У Києві закривають мережу газетних кіосків «Преса»",
+        "fix": "Для перекладів: «Kyiv's Presa newspaper kiosk chain closes in Ukraine's capital»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Після слів пана Олексія про аукціони додати його твердження, що за дев'ять місяців 2025 року не відбулося жодного аукціону на місця, де стояли кіоски «Преса».",
+        "why": "Інакше здається, що компанія програвала торги. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "У Києві закривають мережу газетних кіосків «Преса»",
+      "У Києві закривається мережа кіосків «Преса»: «Союздрук» звинувачує чиновників"
+    ],
+    "illustration": []
+  }
+}
