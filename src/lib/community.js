@@ -2,7 +2,8 @@
 // Вступ не автоматичний: заявку розглядає Правління, потім людина отримує посилання на внесок.
 // Зберігаємо лише те, що людина вписала у форму. Лист-сповіщення йде на info@promedia.report.
 
-const LEVELS = { kolonka: "Стажер (від 500 грн/міс)", shpalta: "Репортер (від 1000 грн/міс)", persha: "Редактор (від 2000 грн/міс)" };
+// Один рівень участі: 1000 грн/міс, усі можливості (рішення Андрія, 31.12.2026).
+const LEVELS = { member: "Учасник (1000 грн/міс)" };
 const DIRECTIONS = { journalism: "Журналістика", comms: "Комунікації", research: "Дослідження медіа і комунікацій" };
 const NOTIFY_TO = "info@promedia.report";
 
@@ -25,7 +26,7 @@ export function validateApplication(body) {
     name: clip(body.name, 120), email: clip(body.email, 254).toLowerCase(), work: clip(body.work, 300),
     links: clip(body.links, 1500), about: clip(body.about, 2000),
     direction: DIRECTIONS[body.direction] ? body.direction : "journalism", rec1: clip(body.rec1, 200), rec2: clip(body.rec2, 200),
-    level: LEVELS[body.level] ? body.level : "kolonka", lang: body.lang === "en" ? "en" : "uk"
+    level: "member", lang: body.lang === "en" ? "en" : "uk"
   };
   if (clip(body.website, 200)) return { spam: true };
   if (!a.name || !a.work || !a.rec1 || !a.rec2 || !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(a.email) || !body.consent) return { error: "fields" };
