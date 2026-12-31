@@ -401,6 +401,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-bakulina",
+    "tag": "Анастасія Бакуліна",
+    "aliases": [],
+    "name": {
+      "uk": "Анастасія Бакуліна",
+      "en": "Anastasiia Bakulina"
+    },
+    "role": {
+      "uk": "засновниця онлайн-медіа «Свідомі»",
+      "en": "founder of the Ukrainian online outlet Svidomi"
+    },
+    "summary": {
+      "uk": "Засновниця онлайн-медіа «Свідомі», яке створила 2018 року у 20 років.",
+      "en": "Founder of the Ukrainian online outlet Svidomi, which she created in 2018 at the age of 20."
+    }
+  },
+  {
     "slug": "anastasiia-bezverkha",
     "tag": "Анастасія Безверха",
     "aliases": [],

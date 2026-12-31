@@ -54,6 +54,7 @@ const CATEGORIES = ["Ексклюзив", "Статті", "Новини", "Пр�
 const DEFAULT_OG_IMAGE = "https://news.promedia.report/img/og-share.png";
 
 const TAG_LABELS_EN = {
+  "Свідомі": "Svidomi", "Анастасія Бакуліна": "Anastasiia Bakulina",
   "Олексій Набожняк": "Oleksii Nabozhniak",
   "Оксана Бровко": "Oksana Brovko",
   "Олег Деренюга": "Oleh Dereniuha",
@@ -532,6 +533,7 @@ const TAG_LABELS_EN = {
 // Crimean Tatar interface labels use the modern Latin orthography and the shared
 // editorial terminology standard. Content translations receive a separate source-based check.
 const TAG_LABELS_CRH = {
+  "Свідомі": "Svidomi", "Анастасія Бакуліна": "Anastasiia Bakulina",
   "Олексій Набожняк": "Oleksii Nabozhniak",
   "Оксана Бровко": "Oksana Brovko",
   "Олег Деренюга": "Oleh Dereniuha",

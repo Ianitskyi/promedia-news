@@ -1,0 +1,31 @@
+{
+  "slug": "anastasiia-bakulina",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": { "uk": "Анастасія Бакуліна", "en": "Anastasiia Bakulina" },
+  "sort": { "uk": "Бакуліна Анастасія", "en": "Bakulina Anastasiia" },
+  "aliases": [],
+  "role": { "uk": "засновниця онлайн-медіа «Свідомі»", "en": "founder of the Ukrainian online outlet Svidomi" },
+  "summary": {
+    "uk": "Засновниця онлайн-медіа «Свідомі», яке створила 2018 року у 20 років.",
+    "en": "Founder of the Ukrainian online outlet Svidomi, which she created in 2018 at the age of 20."
+  },
+  "bio": {
+    "uk": "Анастасія Бакуліна створила «Свідомих» 2018 року, коли вчилася на психологиню: хотіла просто розповідати новини молоді в Instagram. Навчалася в Українському католицькому університеті. Очолювала медіа як CEO, а з лютого 2024 року була ще й головною редакторкою. У березні 2025 року оголосила про паузу в роботі редакції, а наприкінці грудня 2026 року повідомила, що 2027-го відновлює її роботу.",
+    "en": "Anastasiia Bakulina created Svidomi in 2018 while studying psychology, wanting to explain the news to young people on Instagram in plain language. She studied at the Ukrainian Catholic University. She was the outlet's CEO and, from February 2024, also its editor-in-chief. In March 2025 she announced a pause; in late December 2026 she said she was relaunching Svidomi in 2027."
+  },
+  "facts": [["Медіа", "«Свідомі»"]],
+  "photo": { "wiki": [], "check": ["Bakulina"] },
+  "nameEvidence": {
+    "url": "https://svidomi.in.ua/page/svidomi-idut-na-pauzu",
+    "quote": "Анастасія Бакуліна, засновниця онлайн-медіа «Свідомі»"
+  },
+  "sources": [
+    { "title": "«Свідомі»: сторінка Анастасії Бакуліної", "url": "https://svidomi.in.ua/person/bakulina" },
+    { "title": "«Свідомі йдуть на паузу», 02.03.2025", "url": "https://svidomi.in.ua/page/svidomi-idut-na-pauzu" },
+    { "title": "«Медіамейкер» про «Свідомих», 28.06.2023", "url": "https://mediamaker.me/povilnishe-i-z-kontekstom-yak-svidomi-rozpovidayut-molodi-pro-vazhlyve-j-rostut-yak-media-3493/" },
+    { "title": "Instagram Анастасії Бакуліної: про відновлення роботи", "url": "https://www.instagram.com/p/DhoH_XjBPO1/" }
+  ],
+  "updated": "2026-12-31"
+}
