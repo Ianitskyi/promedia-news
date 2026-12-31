@@ -1425,6 +1425,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "kremenchuk-ktrk",
+    "tag": "Кременчуцька міська телерадіокомпанія",
+    "aliases": [],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "Кременчуцька міська телерадіокомпанія",
+      "en": "Kremenchuk City TV and Radio Company"
+    },
+    "type": {
+      "uk": "комунальна телерадіокомпанія Кременчука",
+      "en": "municipal broadcaster in Kremenchuk, Ukraine"
+    },
+    "summary": {
+      "uk": "Комунальне підприємство Кременчуцької міської ради, яке випускає телеканал «Кременчук».",
+      "en": "A municipal company of the Kremenchuk City Council that runs the Kremenchuk TV channel."
+    }
+  },
+  {
     "slug": "krymska-pravozakhysna-hrupa",
     "tag": "Кримська правозахисна група",
     "aliases": [

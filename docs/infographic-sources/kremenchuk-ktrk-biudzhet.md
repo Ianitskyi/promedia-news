@@ -1,0 +1,14 @@
+# Джерела: гроші міста на Кременчуцьку міську телерадіокомпанію, 2022–2027
+
+`kremenchuk-ktrk-biudzhet-2022-2027-uk.png`. Намальовано 31.12.2026, Claude (Anthropic). Скрипт: `docs/infographic-sources/kremenchuk-ktrk-biudzhet-chart.py`. Англійська версія — після погодження української.
+
+| Пункт | Джерело |
+|---|---|
+| 2022 — 24 млн грн (виділено; частина — на безкоштовну газету) | «Кременчуцький Телеграф», 11.12.2024: https://www.telegraf.in.ua/topnews/10135144-na-robotu-komunalnogo-telebachennja-u-2025-roci-planujut-vidiliti-ponad-23-mln-griven.html |
+| 2023 — 22 млн грн (виділено) | те саме: https://www.telegraf.in.ua/topnews/10135144-na-robotu-komunalnogo-telebachennja-u-2025-roci-planujut-vidiliti-ponad-23-mln-griven.html |
+| 2024 — 21,9 млн грн (отримали) | те саме: https://www.telegraf.in.ua/topnews/10135144-na-robotu-komunalnogo-telebachennja-u-2025-roci-planujut-vidiliti-ponad-23-mln-griven.html |
+| 2025 — 23,745 млн грн (план) | «Кременчуцький Телеграф», 20.11.2026: https://www.telegraf.in.ua/kremenchug/majzhe-30-mln-grn-na-komunalne-telebachennya-u-kremenchuczi-znovu-planuyut-zbilshyty-finansuvannya-ktrk.html |
+| 2026 — 28,324 млн грн (план) | те саме: https://www.telegraf.in.ua/kremenchug/majzhe-30-mln-grn-na-komunalne-telebachennya-u-kremenchuczi-znovu-planuyut-zbilshyty-finansuvannya-ktrk.html |
+| 2027 — 29,975 млн грн (проєкт бюджету, на графіку округлено до 30) | те саме: https://www.telegraf.in.ua/kremenchug/majzhe-30-mln-grn-na-komunalne-telebachennya-u-kremenchuczi-znovu-planuyut-zbilshyty-finansuvannya-ktrk.html |
+
+Застереження: сайт міської ради kremen.gov.ua 31.12.2026 із середовища Claude не відкривався, тому рішення про бюджет із додатками не бачили. План на 2025 рік протягом року змінювали: у липні 2025-го додали 830 тис. грн. «Кременчуцька газета» з посиланням на Рух ЧЕСНО називає видатки 2025 року — 23 млн грн.
