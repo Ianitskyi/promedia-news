@@ -1,0 +1,69 @@
+{
+  "slug": "chomu-charivne-pero-ne-zaminylo-ritu-skiter",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "ChatGPT unavailable",
+  "reviewedAt": "2026-12-31T20:38:49.351Z",
+  "result": {
+    "style": [
+      {
+        "fragment": "чарівні палички й освіту в ній контролюють монополісти",
+        "problem": "монополізовано торгівлю паличками",
+        "fix": "і продаж чарівних паличок, і освіту в ній контролюють монополісти"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Блоки новини: коли сталося",
+        "fragment": "До прем'єри нового серіалу HBO",
+        "fix": "24 грудня, напередодні прем'єри нового серіалу HBO"
+      },
+      {
+        "rule": "Посада при першій згадці",
+        "fragment": "професор ізраїльського Університету Бар-Ілан",
+        "fix": "професор економіки"
+      },
+      {
+        "rule": "Погодження обкладинки",
+        "fragment": "/img/news/hp-rita-skiter-pero-horyzontalne.jpg",
+        "fix": "Рецензент погодження не бачив; редактор погодив текст і обкладинку в чаті 31.12.2026 о 22:33"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Перевірити чіткість обкладинки на комп'ютері.",
+        "why": "769×512 пікселів."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": [],
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок немає. Звірено 20 одиниць за повним PDF статті The Economist: 17 є в джерелі, 1 сильніше за джерело, 2 підтверджені, але неповні. Сторінку Flickr не відкрито, автора й ліцензію фото не звірено.",
+    "factCheck": [
+      {
+        "claim": "там потрібні відповідальність і людські стосунки",
+        "status": "doubtful",
+        "evidence": "В оригіналі Government jobs often demand: слово often зникло.",
+        "sourceUrl": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
+        "fix": "там часто потрібні відповідальність і людські стосунки"
+      },
+      {
+        "claim": "2022 року пан Деніел описав економіку «Гаррі Поттера»",
+        "status": "doubtful",
+        "evidence": "Авторів двоє: Daniel Levy, Avichai Snir.",
+        "sourceUrl": "https://www.arxiv.org/abs/2208.03564",
+        "fix": "разом із колегою Авіхаєм Сніром; посилання на саме дослідження"
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Проте гроші чарівникам усе одно потрібні, і більшість дорослих ходить на роботу.",
+        "likelySource": "The Economist",
+        "kind": "close_paraphrase",
+        "fix": "переписано"
+      }
+    ]
+  }
+}
