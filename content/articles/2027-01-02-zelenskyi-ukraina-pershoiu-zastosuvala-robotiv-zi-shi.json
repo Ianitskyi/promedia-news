@@ -49,5 +49,6 @@
   ],
   "tts": false,
   "relatedMediaIds": [],
-  "revision": "2026-12-31-v2"
+  "revision": "2026-12-31-v3",
+  "isImportant": true
 }
