@@ -1,0 +1,55 @@
+{
+ "slug": "softserve-stala-pryvileiovanym-partnerom-rozrobnyka-claude",
+ "title": "SoftServe стала привілейованим партнером розробника Claude",
+ "excerpt": "Українська IT-компанія підготувала понад 1000 сертифікованих інженерів. Що дає цей статус і чого бракує до найвищого.",
+ "bodyMd": "Українська IT-компанія SoftServe отримала статус Preferred у партнерській мережі Anthropic, американського розробника ШІ-моделі Claude. Про це [SoftServe повідомила 8 грудня](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).\n\nДо мережі входять фірми, які впроваджують Claude у своїх клієнтів. Вищий за Preferred лише один рівень, Global Premier. Новий статус означає, що Anthropic зможе рекомендувати SoftServe потенційним клієнтам, помітніше показуватиме її у своєму каталозі та залучатиме до спільних рекламних кампаній.\n\nДля рівня Preferred потрібно щонайменше 100 сертифікованих фахівців, 15 спільних клієнтів і три публічні історії впровадження, [ідеться в умовах Anthropic](https://www.anthropic.com/news/services-track-partner-hub). У SoftServe, за її даними, понад 1000 таких інженерів, 25 впроваджень і три історії. ==Фахівців уже досить і для найвищого рівня, але там потрібні, зокрема, ще й 100 клієнтів та 15 історій.==\n\nОфіційно компанії співпрацюють із липня. SoftServe розповідала, що в одного з клієнтів ШІ-агенти, які допомагають писати код, підвищили продуктивність [щонайбільше на 45,6%](https://www.softserveinc.com/en-us/blog/softserve-and-anthropic-partnership). Інший клієнт, постачальник систем для розрахунку зарплат Payworks, за словами SoftServe, виконав утричі більше роботи. Це оцінки самої компанії.\n\nSoftServe — одна з найбільших IT-компаній України. За перше півріччя 2026 року її українська команда зменшилася на 220 фахівців, [підрахувало видання DOU](https://dou.ua/lenta/articles/top-50-summer-2026/). Компанія пояснила це природним відпливом людей, внутрішніми змінами та новими потребами бізнесу.\n\n---\n\n*Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit).*\n\n*За матеріалами SoftServe, [Anthropic](https://www.anthropic.com/news/services-track-partner-hub) і [DOU](https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia) за допомогою Claude — продукту компанії Anthropic, про яку йдеться в новині. Рішення про публікацію ухвалює Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "штучний інтелект",
+  "SoftServe",
+  "Anthropic",
+  "Claude"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-31-v1",
+ "preparedAt": "2026-12-31",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "«щонайменше 100 сертифікованих фахівців», «100 клієнтів та 15 історій» — https://www.anthropic.com/news/services-track-partner-hub; «понад 1000 таких інженерів, 25 впроваджень» — https://dou.ua/lenta/news/softserve-prefered-partner-anthropic/; «зменшилася на 220 фахівців» — https://dou.ua/lenta/articles/top-50-summer-2026/. Сторінка https://www.softserveinc.com/en-us/blog/softserve-and-anthropic-partnership прямо не відкрилася (захист від ботів), цифру звірено за уривком у пошуку"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Результати клієнтів приписано компанії: «Це оцінки самої компанії»; 45,6% подано як верхню межу в одного клієнта"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Умови рівнів — з оголошення Anthropic https://www.anthropic.com/news/services-track-partner-hub; липневе оголошення — https://www.softserveinc.com/en-us/blog/softserve-and-anthropic-partnership"
+  },
+  {
+   "lesson": "context",
+   "evidence": "«До мережі входять фірми, які впроваджують Claude у своїх клієнтів»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Людей у тексті немає; назви з джерел: «постачальник систем для розрахунку зарплат Payworks»"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Власна структура, прямих цитат немає: «Вищий за Preferred лише один рівень»"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/claude-logo-cover.jpg",
+  "sourceUrl": "https://www.anthropic.com/press-kit",
+  "licence": "логотип з офіційного пресзбірника компанії в новині про цю компанію (правило Андрія Яніцького, 17.12.2026)",
+  "alt": "Логотип Claude на білому тлі",
+  "altEn": "Claude logo on a white background",
+  "altCrh": "Beyaz fonda Claude logotipi",
+  "caption": {
+   "uk": "Логотип Claude. Зображення: [Anthropic](https://www.anthropic.com/press-kit)."
+  }
+ }
+}
