@@ -9,7 +9,7 @@ import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../d
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20261231c3";
+const ASSET_V = "20261231c4";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.

@@ -2004,3 +2004,6 @@ html:lang(ja) :is(h1, h2, h3, .feed-lead-title, .article-aside-popular-title) { 
 .blog-author-page { max-width: 808px; }
 .blog-author-page .blog-head > .blog-role { margin: 0 0 8px; font-size: 13px; }
 @media (min-width: 621px) { .feed-lead-side .feed-lead-item--blog .blog-avatar { width: 48px; height: 48px; font-size: 16px; } }
+
+/* Картки з текстом (…social-card….png, 1200×630) показуємо цілими: кадр 4:3 чи 16:9 відрізав логотип і напис (31.12.2026, картка BRIEF). */
+.feed-lead .feed-lead-media:has(img[src*="social-card"]), .feed-lead .feed-lead-item--photo .feed-lead-item-photo:has(img[src*="social-card"]) { aspect-ratio: 1200 / 630; }

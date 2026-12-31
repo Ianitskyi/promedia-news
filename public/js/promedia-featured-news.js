@@ -208,6 +208,9 @@
         ".pm-news-lead-media--portrait .pm-news-lead-blur{position:absolute;inset:-24px;width:calc(100% + 48px);height:calc(100% + 48px);object-fit:cover;filter:blur(24px) brightness(.9);aspect-ratio:auto;border-radius:0}" +
         ".pm-news-lead-media--portrait .pm-news-lead-photo{position:relative;height:100%;width:auto;max-width:100%;margin:0 auto;object-fit:contain;aspect-ratio:auto;border-radius:0}}",
       "@media (max-width:620px){.pm-news-lead-blur{display:none!important}}",
+      // Картки з текстом (…social-card….png, 1200×630) показуємо цілими, без обрізання (31.12.2026, картка BRIEF).
+      '.pm-news-lead .pm-news-lead-media img[src*="social-card"]{aspect-ratio:1200/630}',
+      '.pm-news-lead .pm-news-lead-item--photo .pm-news-lead-item-photo:has(img[src*="social-card"]){aspect-ratio:1200/630}',
       ".pm-news-lead-title{margin:0;font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:clamp(22px,2.2vw,30px);line-height:1.18;font-weight:700}",
       ".pm-news-lead-title a,.pm-news-lead-item a{color:#0d0c5c;text-decoration:none}",
       "@media (hover:hover){.pm-news-lead-title a:hover,.pm-news-lead-item a:hover{color:#9a5b00}}",
