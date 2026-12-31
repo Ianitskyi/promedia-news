@@ -1,0 +1,20 @@
+{
+  "slug": "zelenskyi-ukraina-pershoiu-zastosuvala-robotiv-zi-shi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T21:55:05.773Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Повторне читання виправленого тексту: обов'язкових правок не лишилося. Атрибуція чітка, контекст чесний.",
+    "factCheck": [],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
