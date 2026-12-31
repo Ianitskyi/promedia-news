@@ -924,8 +924,8 @@ export const PEOPLE = [
       "en": "Andrii Ianitskyi"
     },
     "role": {
-      "uk": "журналіст, медіадослідник, голова ГО «ПроМедіа»",
-      "en": "Journalist, media researcher, head of NGO ProMedia"
+      "uk": "журналіст, медіадослідник, голова ГО «ПроМедіа», автор блогу на ProMedia",
+      "en": "Journalist, media researcher, head of NGO ProMedia, ProMedia blogger"
     },
     "summary": {
       "uk": "Економічний журналіст і медіаменеджер, керував Центром журналістики KSE; нині очолює ГО «ПроМедіа».",
