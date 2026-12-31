@@ -1,0 +1,58 @@
+{
+  "slug": "kremenchuk-ktrk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "Кременчуцька міська телерадіокомпанія",
+    "en": "Kremenchuk City TV and Radio Company"
+  },
+  "sort": {
+    "uk": "Кременчуцька міська телерадіокомпанія",
+    "en": "Kremenchuk City TV and Radio Company"
+  },
+  "match": [
+    "Кременчуцька міська телерадіокомпанія",
+    "Кременчуцької міської телерадіокомпанії",
+    "Кременчуцьку міську телерадіокомпанію",
+    "телеканал «Кременчук»",
+    "телеканалу «Кременчук»",
+    "kremenchuk.tv"
+  ],
+  "type": {
+    "uk": "комунальна телерадіокомпанія Кременчука",
+    "en": "municipal broadcaster in Kremenchuk, Ukraine"
+  },
+  "summary": {
+    "uk": "Комунальне підприємство Кременчуцької міської ради, яке випускає телеканал «Кременчук».",
+    "en": "A municipal company of the Kremenchuk City Council that runs the Kremenchuk TV channel."
+  },
+  "bio": {
+    "uk": "Кременчуцька міська телерадіокомпанія повністю належить Кременчуцькій міській раді. Вона випускає телеканал «Кременчук», який мовить у цифровому ефірі, і веде сайт kremenchuk.tv.\n\nПідприємство фінансують із міського бюджету. На 2026 рік для нього запланували 28,3 млн грн, у проєкті бюджету на 2027 рік — майже 30 млн."
+  },
+  "facts": [
+    [
+      "Власник",
+      "Кременчуцька міська рада (100%)"
+    ]
+  ],
+  "website": "https://kremenchuk.tv",
+  "atlas": [
+    "atlas-d4e716de9e5342"
+  ],
+  "sources": [
+    {
+      "title": "Новини Кременчука: Про нас (структура власності)",
+      "url": "https://kremenchuk.tv/?page_id=66355"
+    },
+    {
+      "title": "Prozorro, 2026: цифрове мовлення телепрограми «Кременчук»",
+      "url": "https://prozorro.gov.ua/uk/tender/UA-2026-04-29-004742-a"
+    },
+    {
+      "title": "Кременчуцький Телеграф, 2026: Майже 30 млн грн на комунальне телебачення",
+      "url": "https://www.telegraf.in.ua/kremenchug/majzhe-30-mln-grn-na-komunalne-telebachennya-u-kremenchuczi-znovu-planuyut-zbilshyty-finansuvannya-ktrk.html"
+    }
+  ],
+  "updated": "2026-12-31"
+}
