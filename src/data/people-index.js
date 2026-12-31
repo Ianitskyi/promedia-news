@@ -3063,6 +3063,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "volodymyr-mula",
+    "tag": "Володимир Мула",
+    "aliases": [
+      "Volodymyr Mula"
+    ],
+    "name": {
+      "uk": "Володимир Мула",
+      "en": "Volodymyr Mula"
+    },
+    "role": {
+      "uk": "режисер, продюсер, спортивний журналіст",
+      "en": "film director, producer, sports journalist"
+    },
+    "summary": {
+      "uk": "Український режисер і продюсер спортивних фільмів, засновник TeleProstir. Лауреат Sports Emmy 2024 року.",
+      "en": "Ukrainian director and producer of sports films, founder of TeleProstir. Sports Emmy winner in 2024."
+    }
+  },
+  {
     "slug": "volodymyr-noskov",
     "tag": "Володимир Носков",
     "aliases": [],

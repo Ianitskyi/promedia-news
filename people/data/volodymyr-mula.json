@@ -1,0 +1,48 @@
+{
+  "slug": "volodymyr-mula",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Володимир Мула",
+    "en": "Volodymyr Mula"
+  },
+  "sort": {
+    "uk": "Мула Володимир",
+    "en": "Mula Volodymyr"
+  },
+  "aliases": [
+    "Volodymyr Mula"
+  ],
+  "role": {
+    "uk": "режисер, продюсер, спортивний журналіст",
+    "en": "film director, producer, sports journalist"
+  },
+  "summary": {
+    "uk": "Український режисер і продюсер спортивних фільмів, засновник TeleProstir. Лауреат Sports Emmy 2024 року.",
+    "en": "Ukrainian director and producer of sports films, founder of TeleProstir. Sports Emmy winner in 2024."
+  },
+  "bio": {
+    "uk": "Володимир Мула народився в Городенці на Івано-Франківщині. 2009 року заснував інтернет-видання TeleProstir, згодом — студію TeleProstir Studio. 2016 року був спецкореспондентом української служби Бі-бі-сі на футбольному Євро й висвітлював Олімпіаду в Ріо-де-Жанейро, [розповідає він на своєму сайті](https://volodymyrmula.com/about/).\n\nЗняв документальний фільм UKE про хокеїстів українського походження. Серіал Football Must Go On про «Шахтар», знятий разом з Алексом Гейлом, 2024 року [отримав Sports Emmy](https://www.pravda.com.ua/eng/news/2024/05/22/7456988).",
+    "en": "Volodymyr Mula was born in Horodenka, a town in western Ukraine. In 2009 he founded the online outlet TeleProstir, which later grew into TeleProstir Studio. In 2016 he was a BBC News Ukrainian special correspondent at Euro 2016 and covered the Rio Olympics, [according to his website](https://volodymyrmula.com/about/).\n\nHe directed UKE, a documentary about hockey players of Ukrainian descent. Football Must Go On, a series about the football club Shakhtar made with Alex Gale, [won a Sports Emmy](https://www.pravda.com.ua/eng/news/2024/05/22/7456988) in 2024."
+  },
+  "nameEvidence": {
+    "url": "https://life.pravda.com.ua/culture/volodimir-mula-stav-chlenom-nacionalnoji-akademiji-telemistectv-ssha-316375/",
+    "quote": "Режисер Володимир Мула став членом Національної академії телемистецтв США"
+  },
+  "sources": [
+    {
+      "title": "Сайт Володимира Мули: біографія",
+      "url": "https://volodymyrmula.com/about/"
+    },
+    {
+      "title": "Українська правда: Sports Emmy за серіал про «Шахтар» (2024)",
+      "url": "https://www.pravda.com.ua/eng/news/2024/05/22/7456988"
+    },
+    {
+      "title": "УП. Життя: членство в Національній академії телемистецтв США",
+      "url": "https://life.pravda.com.ua/culture/volodimir-mula-stav-chlenom-nacionalnoji-akademiji-telemistectv-ssha-316375/"
+    }
+  ],
+  "updated": "2026-12-31"
+}
