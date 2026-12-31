@@ -1,6 +1,6 @@
 # Джерела: гроші міста на Кременчуцьку міську телерадіокомпанію, 2022–2027
 
-`kremenchuk-ktrk-biudzhet-2022-2027-uk.png`. Намальовано 31.12.2026, Claude (Anthropic). Скрипт: `docs/infographic-sources/kremenchuk-ktrk-biudzhet-chart.py`. Англійська версія — після погодження української.
+`kremenchuk-ktrk-biudzhet-2022-2027-{uk,en}.png`. Намальовано 31.12.2026, Claude (Anthropic). Скрипт: `docs/infographic-sources/kremenchuk-ktrk-biudzhet-chart.py`. Долари — за курсом НБУ 45,2258 на 31.12.2026 (https://censor.net/biz/news/4041429/dolar-znovu-zris-a-yevro-vpav-nyzhche-48-hryven-kurs-natsbanku-na-31-hrudnia).
 
 | Пункт | Джерело |
 |---|---|
