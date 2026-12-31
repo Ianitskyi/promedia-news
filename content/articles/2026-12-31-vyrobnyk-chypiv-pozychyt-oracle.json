@@ -1,0 +1,52 @@
+{
+ "slug": "vyrobnyk-chypiv-pozychyt-oracle",
+ "title": "Виробник чипів позичить Oracle до 15,7 млрд доларів, щоб та купила його ж чипи",
+ "excerpt": "Гроші в галузі ШІ дедалі частіше ходять по колу. Що це означає для ринку й чому про ризики попереджає Банк Англії.",
+ "bodyMd": "Американська Oracle домовилася позичити у виробника чипів Broadcom до 15,7 млрд доларів, щоб купити його ж чипи для штучного інтелекту. Про це 29 грудня [повідомило видання The Information](https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips).\n\nІдеться про чипи Jalapeño, які Broadcom розробила разом з OpenAI, творцем ChatGPT. Oracle, яка будує дата-центри й здає їхні потужності в оренду, зможе надавати ці чипи самій OpenAI.\n\nСамі компанії одна одну не називають. Але [у звіті Oracle](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) є кредит від неназваного постачальника, а [у звіті Broadcom](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm) — кредит неназваному клієнтові на ту саму суму й до тієї самої дати, 29 березня 2029 року. Ставка — 5,5% річних, застава — куплене обладнання. На кінець листопада Oracle ще нічого не взяла.\n\nВиходить коло. Broadcom дає гроші Oracle, та купує на них чипи Broadcom, OpenAI платить Oracle за користування ними, а Oracle з цих платежів повертає борг. Кожна компанія може показати зростання, але багато залежить від одного: чи зароблятиме OpenAI досить, щоб платити.\n\nДля Oracle це дешевші гроші: у листопаді вона [погодилася платити](https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips) за облігаціями без застави до 8,65%. Broadcom отримує великого покупця, але бере на себе ризик банку. Якщо клієнт не розрахується, компанії залишаться вживані чипи, які можуть подешевшати. Про такі ризики вона сама попереджає інвесторів у звіті.\n\nOracle вже має близько 135 млрд доларів боргу. Ще на 263 млрд вона підписала договорів оренди, майже всі — на дата-центри, за які платитиме 15–19 років.\n\nЧому це стосується не лише трьох компаній, пояснює [листопадовий звіт Банку Англії](https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026), центробанку Великої Британії. Борги й інші зобов'язання найбільших власників дата-центрів він оцінює у понад 4 трлн доларів, а фінансування ШІ називає ==«дедалі складнішим, круговим і непрозорим»==. Гроші в галузь вкладають, зокрема, приватні кредитні фонди та страховики. Якщо доходи від ШІ не виправдають очікувань, проблеми однієї компанії можуть перекинутися на інші, а далі на фондовий ринок, де лежать і заощадження звичайних людей.\n\nЄ й інший наслідок. Jalapeño — [перший власний чип OpenAI](https://openai.com/index/openai-broadcom-jalapeno-inference-chip/), він обслуговує відповіді вже навчених моделей. Такі чипи можуть зменшити залежність ШІ-компаній від Nvidia, головного постачальника галузі.\n\n---\n\n*За матеріалами The Information, звітів Oracle і Broadcom, Банку Англії, The Next Web та OpenAI.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "штучний інтелект",
+  "OpenAI",
+  "Oracle",
+  "Broadcom"
+ ],
+ "relatedMediaIds": [],
+ "isImportant": false,
+ "cardStyle": "image",
+ "revision": "2026-12-31-v1",
+ "preparedAt": "2026-12-31",
+ "decision": "Andrii Ianitskyi",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "Сума, 5,5%, застава, 29.03.2029, нуль позик на 30.11, 263 млрд, 15–19 років — https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm; дзеркальний кредит клієнтові — https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm. Борг: 9,924 + 124,927 = 134,851 млрд"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Зв'язок двох кредитів приписано The Information; «Самі компанії одна одну не називають»; наслідки подано як можливі"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Відкрито https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm, https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm, https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026, https://openai.com/index/openai-broadcom-jalapeno-inference-chip/, https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips; https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips за пейволом: видно заголовок, авторів і анонс, решту звірено з переказом Reuters на live.euronext.com"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено Oracle: «яка будує дата-центри й здає їхні потужності в оренду»; OpenAI: «творцем ChatGPT»; Nvidia: «головного постачальника галузі»; Банк Англії: «центробанку Великої Британії»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Людей у тексті немає; назва чипа з сайту OpenAI: «перший власний чип OpenAI»"
+  },
+  {
+   "lesson": "plagiarism",
+   "evidence": "Власна структура й пояснення: «Broadcom дає гроші Oracle, та купує на них чипи Broadcom». Дослівно лише цитата Банку Англії: increasingly complex, circular and opaque"
+  }
+ ],
+ "cover": {
+  "commonsFile": "Oracle Headquarters Redwood Shores.jpg",
+  "alt": "Будівлі штаб-квартири Oracle в Редвуд-Шорс, Каліфорнія",
+  "caption": {
+   "uk": "Будівлі Oracle в Редвуд-Шорс, Каліфорнія, 2009 рік. Фото: [Håkan Dahlström / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Oracle_Headquarters_Redwood_Shores.jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/)."
+  }
+ }
+}
