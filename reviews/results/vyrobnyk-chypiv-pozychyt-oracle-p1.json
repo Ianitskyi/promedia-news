@@ -1,0 +1,196 @@
+{
+  "slug": "vyrobnyk-chypiv-pozychyt-oracle",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T00:43:38.562Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Тема й пояснення «кола» вдалі, більшість чисел збігається. До випуску обов'язково: 1) не подавати Broadcom як підтвердженого кредитора: це дані The Information, а Semafor раніше назвав Nvidia; 2) виправити 29 березня 2029 року: це кінець періоду, коли можна брати гроші, а не строк кредиту. Обмеження перевірки: The Information, обидва звіти на sec.gov і звіт Банку Англії не відкрилися (запит на дозвіл лишився без відповіді), тож їх звірено лише за вторинними переказами або не звірено. Фото не перевірено візуально: Wikimedia відповіла помилкою 429.",
+    "factCheck": [
+      {
+        "claim": "Виробник чипів позичить Oracle… / Американська Oracle домовилася позичити у виробника чипів Broadcom",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Що кредитор саме Broadcom, відомо лише від The Information (анонімні джерела; Reuters і The Next Web пишуть, що самостійно не перевірили). Компанії цього не підтвердили. 15 грудня Semafor з посиланням на обізнаних людей назвав кредитором Nvidia. The Next Web зазначає, що звіт Broadcom тоді ще не вийшов. Текст про цю суперечність мовчить.",
+        "sourceUrl": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "fix": "Приписати твердження The Information, сказати, що компанії цього не підтвердили, і додати версію Semafor."
+      },
+      {
+        "claim": "кредит неназваному клієнтові на ту саму суму й до тієї самої дати, 29 березня 2029 року",
+        "status": "wrong",
+        "evidence": "29.03.2029 — останній день, коли можна брати гроші, а не строк повернення. Кожну частину повертають п'ять років, рівними квартальними платежами. Перевірено за переказами звіту, сам звіт не відкрився.",
+        "sourceUrl": "https://247wallst.com/investing/2026/12/16/oracles-mystery-15-7-billion-lender-might-be-nvidia/",
+        "fix": "«…на ту саму суму. Обидва дозволяють брати гроші частинами до 29 березня 2029 року, а кожну частину треба повернути за п'ять років»."
+      },
+      {
+        "claim": "Ставка — 5,5% річних, застава — куплене обладнання",
+        "status": "confirmed",
+        "evidence": "Є в переказах звіту Oracle. Для звіту Broadcom ставки у відкритих мені переказах немає, тому речення слід прив'язати до Oracle.",
+        "sourceUrl": "https://247wallst.com/investing/2026/12/16/oracles-mystery-15-7-billion-lender-might-be-nvidia/",
+        "fix": "«За звітом Oracle, ставка — 5,5% річних, застава — куплене обладнання»."
+      },
+      {
+        "claim": "На кінець листопада Oracle ще нічого не взяла",
+        "status": "confirmed",
+        "evidence": "Станом на 30 листопада коштів не брали (The Next Web, 24/7 Wall St.).",
+        "sourceUrl": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "fix": ""
+      },
+      {
+        "claim": "Oracle вже має близько 135 млрд доларів боргу",
+        "status": "confirmed",
+        "evidence": "9,924 + 124,927 = 134,851 млрд доларів на 30.11.2026, за переказом звіту. Посилання в абзаці немає.",
+        "sourceUrl": "https://www.crowdfundedwealth.com/articles/oracle-orcl-10-q-q2-fiscal-2027-debt-capital-spending-rpo",
+        "fix": "Додати «за її звітом» і дату: «на кінець листопада»."
+      },
+      {
+        "claim": "Ще на 263 млрд вона підписала договорів оренди, майже всі — на дата-центри, за які платитиме 15–19 років",
+        "status": "confirmed",
+        "evidence": "263 млрд додаткових орендних зобов'язань, майже все на дата-центри, строки 15–19 років. Важливий нюанс: оренда ще не почалася (початок — від III кварталу 2027 до 2029 фінансового року).",
+        "sourceUrl": "https://www.crowdfundedwealth.com/articles/oracle-orcl-10-q-q2-fiscal-2027-debt-capital-spending-rpo",
+        "fix": "Додати, що оренда ще не почалася."
+      },
+      {
+        "claim": "Про такі ризики вона сама попереджає інвесторів у звіті",
+        "status": "unverifiable",
+        "evidence": "Не звірено: сторінка sec.gov не відкрилася. У переказі звіту Broadcom описано гарантії й застереження про вартість стійок, але тексту про ризик подешевшання вживаних чипів за цим кредитом я не бачив.",
+        "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/avgo-20261101.htm",
+        "fix": "Звірити з розділом Risk Factors і поставити посилання в цьому реченні; інакше прибрати."
+      },
+      {
+        "claim": "у листопаді вона погодилася платити за облігаціями без застави до 8,65%",
+        "status": "confirmed",
+        "evidence": "Купон 8,65% — лише на випуск до 2046 року (1,5 млрд). Випуск до 2031 року, близький за строком до п'ятирічного кредиту, — 7,45%. Порівняння 5,5% із 8,65% завищує вигоду. Є першоджерело — пресреліз Oracle від 2 листопада.",
+        "sourceUrl": "https://www.morningstar.com/news/pr-newswire/20261102sf87485/oracle-announces-pricing-of-20-billion-of-common-stock-and-senior-notes",
+        "fix": "«у листопаді вона розмістила облігації під 7–8,65% річних», посилання на пресреліз Oracle."
+      },
+      {
+        "claim": "Oracle з цих платежів повертає борг; OpenAI платить Oracle за користування ними",
+        "status": "doubtful",
+        "evidence": "Теперішній час подає можливу схему як чинну: коштів не брали, а за The Next Web Oracle лише «могла б» володіти чипами й здавати їх OpenAI.",
+        "sourceUrl": "https://thenextweb.com/news/oracle-broadcom-loan-openai-jalapeno-chips",
+        "fix": "Подати як схему, яка запрацює, якщо угода відбудеться."
+      },
+      {
+        "claim": "Борги й інші зобов'язання найбільших власників дата-центрів він оцінює у понад 4 трлн доларів",
+        "status": "confirmed",
+        "evidence": "Борг плюс позабалансові зобов'язання (оренда, закупівлі, гарантії), трохи більше 4 трлн. Звірено за переказами; сам звіт не відкрився.",
+        "sourceUrl": "https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "«дедалі складнішим, круговим і непрозорим»",
+        "status": "confirmed",
+        "evidence": "Оригінал: increasingly complex, circular and opaque. Звірено за трьома переказами звіту.",
+        "sourceUrl": "https://stockanalysis.com/news/boe-financial-stability-report-ai-november-2026/",
+        "fix": ""
+      },
+      {
+        "claim": "Гроші в галузь вкладають, зокрема, приватні кредитні фонди та страховики",
+        "status": "unverifiable",
+        "evidence": "Приватний кредит підтверджують перекази. Страховиків у жодному з відкритих мені переказів немає; звіт Банку Англії не відкрився.",
+        "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "fix": "Звірити страховиків зі звітом або прибрати."
+      },
+      {
+        "claim": "далі на фондовий ринок, де лежать і заощадження звичайних людей",
+        "status": "unverifiable",
+        "evidence": "Поширення проблем на ринок акцій у переказах є, про заощадження людей — ні. У тексті не видно, що це пояснення редакції.",
+        "sourceUrl": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+        "fix": "Прибрати хвіст або відокремити від переказу звіту."
+      },
+      {
+        "claim": "Jalapeño — перший власний чип OpenAI, він обслуговує відповіді вже навчених моделей",
+        "status": "confirmed",
+        "evidence": "OpenAI, 24 червня 2026: перший Intelligence Processor, прискорювач для інференсу, створений із Broadcom і Celestica.",
+        "sourceUrl": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+        "fix": ""
+      },
+      {
+        "claim": "Такі чипи можуть зменшити залежність ШІ-компаній від Nvidia, головного постачальника галузі",
+        "status": "unverifiable",
+        "evidence": "На сторінці OpenAI у моєму переказі цього немає; у тексті твердження без джерела.",
+        "sourceUrl": "https://openai.com/index/openai-broadcom-jalapeno-inference-chip/",
+        "fix": "Додати джерело або прибрати."
+      },
+      {
+        "claim": "Про це 29 грудня повідомило видання The Information",
+        "status": "confirmed",
+        "evidence": "Reuters, 29 грудня: The Information повідомило у вівторок. Сама стаття платна й мені не відкрилася.",
+        "sourceUrl": "https://live.euronext.com/en/financial-news/oracle-borrowing-16-billion-buy-openais-jalapeno-chips-information-reports",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "щоб та купила його ж чипи",
+        "problem": "У заголовку двозначно: «та» й «його ж» змушують перечитувати.",
+        "fix": "«The Information: Broadcom позичить Oracle до 15,7 млрд доларів на купівлю своїх чипів»"
+      },
+      {
+        "fragment": "Ще на 263 млрд вона підписала договорів оренди",
+        "problem": "Незграбний порядок слів; «за які» може стосуватися і договорів, і дата-центрів.",
+        "fix": "«Крім того, вона уклала договори оренди на 263 млрд доларів, майже всі — на дата-центри. Ця оренда ще не почалася й триватиме 15–19 років»."
+      },
+      {
+        "fragment": "бере на себе ризик банку",
+        "problem": "Неточний образ.",
+        "fix": "«бере на себе ризик, який зазвичай несе банк»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[погодилася платити](thenextweb.com)",
+        "fix": "Посилатися на пресреліз Oracle від 2 листопада: https://www.morningstar.com/news/pr-newswire/20261102sf87485/oracle-announces-pricing-of-20-billion-of-common-stock-and-senior-notes. Якщо інших фактів із The Next Web не лишиться, прибрати його з рядка «За матеріалами»."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "Oracle вже має близько 135 млрд доларів боргу",
+        "fix": "Почати абзац «За звітом Oracle, на кінець листопада…»."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій; візуальна перевірка",
+        "fragment": "Обкладинка: Будівлі Oracle в Редвуд-Шорс",
+        "fix": "Мені не показано погодження саме цього фото, а файл не завантажився (429). Перед випуском відкрити кінцевий файл і переконатися, що редактор погодив саме його."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Виробник чипів позичить Oracle",
+        "fix": "Країна в заголовку не потрібна, але кредитора слід назвати: «Broadcom to lend Oracle up to $15.7bn to buy its own chips, The Information reports»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Після третього абзацу додати: «Раніше, 15 грудня, Semafor назвав кредитором Nvidia. Та від коментарів відмовилася».",
+        "why": "Без цього читач не знає, що щодо кредитора є дві версії."
+      },
+      {
+        "suggestion": "Додати, що Oracle не зобов'язана брати ці гроші: фінансова директорка Гіларі Максон сказала, що це на розсуд компанії (імʼя латиницею — Hilary Maxson).",
+        "why": "Пояснює, чому нуль позик на кінець листопада й чому «до 15,7 млрд»."
+      }
+    ],
+    "headlineOptions": [
+      "The Information: Broadcom позичить Oracle до 15,7 млрд доларів на купівлю своїх чипів",
+      "Oracle може купити чипи Broadcom за гроші самої Broadcom — The Information",
+      "Гроші по колу: Broadcom, за даними The Information, кредитує покупця власних чипів"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Схема кола: Broadcom → кредит → Oracle → купівля чипів → Broadcom; OpenAI → плата за потужності → Oracle. Підписи англійською, з позначкою, що це за даними The Information",
+        "whereInText": "Після абзацу «Виходить коло»",
+        "sourceHint": "Намалювати за звітами Oracle й Broadcom і статтею The Information"
+      },
+      {
+        "type": "photo",
+        "what": "Чип Jalapeño",
+        "whereInText": "Біля останнього абзацу",
+        "sourceHint": "Сторінка анонсу OpenAI; спершу перевірити право на використання: https://openai.com/index/openai-broadcom-jalapeno-inference-chip/"
+      }
+    ]
+  }
+}
