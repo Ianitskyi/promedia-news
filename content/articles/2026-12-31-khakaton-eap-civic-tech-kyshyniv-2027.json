@@ -1,0 +1,74 @@
+{
+  "slug": "khakaton-eap-civic-tech-kyshyniv-2027",
+  "title": "Хакатон у Кишиневі з підтримкою до 12 тисяч євро: дедлайн 25 січня",
+  "deadline": "2027-01-25T23:59",
+  "excerpt": "Проєкт Євросоюзу шукає ідеї цифрових інструментів проти дезінформації та корупції, для захисту прав людини й участі громадян. Подаватися треба командою.",
+  "tags": [
+    "Можливості",
+    "дезінформація",
+    "гранти",
+    "навчання",
+    "Молдова"
+  ],
+  "cardStyle": "image",
+  "bodyMd": "Команди активістів і розробників до 25 січня 2027 року можуть податися на {{хакатон::Змагання зі швидкого створення прототипів}} EaP Civic Tech у Кишиневі. Переможці отримають орієнтовно по 10 тисяч євро.\n\nНабір [оголосив](https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html) проєкт ЄС Eastern Partnership Civil Society Facility, який підтримує громадянське суспільство в країнах {{Східного партнерства::Ініціатива Євросоюзу для тіснішої співпраці з Україною, Молдовою, Грузією, Вірменією, Азербайджаном і Білоруссю}}. Переможець може бути один або кілька, гроші на розробку дає Євросоюз. У виняткових випадках сума може зрости до 12 тисяч євро.\n\nШукають ідеї застосунків, інтерактивних мап, плагінів чи інших цифрових інструментів щонайменше на одну з чотирьох тем, у заявці можна позначити до двох:\n\n- протидія дезінформації;\n- стійкість суспільства й участь громадян;\n- права людини;\n- боротьба з корупцією та прозорість бюджетів.\n\n==Новинний сайт, де читач майже нічого не може робити сам, не підійде.== Не приймають і вже запущені інструменти.\n\nЗа [правилами конкурсу](https://eapcivilsociety.eu/download/23099/), автор ідеї має бути громадянином України, Молдови, Грузії, Вірменії, Азербайджану або Білорусі й мати досвід громадської діяльності. Разом із ним у команді повинні бути щонайменше двоє технічних фахівців, один із них — розробник. Якщо автор сам має технічні навички, як виняток допустять і команду з двох людей. Технічні фахівці можуть мати й громадянство країни ЄС. Автори, чиї ідеї вже отримували премію EaP Civic Tech Award, податися не можуть. Усім учасникам має бути понад 18 років, робоча мова — англійська.\n\nОрганізатори відберуть близько 15 команд. З 11 до 26 лютого вони допрацьовуватимуть ідеї онлайн, а ті, хто успішно завершить цей етап, 12–14 березня створюватимуть прототипи в Кишиневі. Участь безкоштовна. Дорогу й готель оплатять щонайбільше трьом людям із команди, якщо вони живуть не в Кишиневі. До п'яти команд зможуть поборотися за гроші на розробку.\n\n[Заявку](https://ict.eapcivilsociety.eu/register-form) заповнюють англійською до 23:00 25 січня за Брюсселем, у Києві це північ із 25 на 26 січня. Після надсилання змінити її не можна. Якщо подаватися онлайн складно чи небезпечно, 21 січня до 19:00 за Києвом ще можна попросити організаторів про інший спосіб. 13 січня о 14:00 за Києвом вони проведуть вебінар, посилання на реєстрацію є в оголошенні.\n\nІз 2017 року програма, [за даними організаторів](https://eapcivilsociety.eu/download/23099/), підтримала 12 розробок. Серед [переможців 2026 року](https://eapcivilsociety.eu/hackathons/eap-civic-tech-award) — українська LinkNGOs, через яку громадські організації передаватимуть одна одній звернення людей по допомогу, і білоруська T.R.A.C.E., що стежитиме за {{мережею «Правда»::За описом організаторів, понад 180 пов'язаних із Кремлем сайтів, які працюють більш ніж у 20 країнах}}.\n\n---\n\n*Фото: [EaP Civil Society Facility](https://ict.eapcivilsociety.eu/).*\n\n*За матеріалами [EaP Civil Society Facility](https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«Організатори відберуть близько 15 команд», дати й суми — https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html і https://eapcivilsociety.eu/download/23099/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«орієнтовно по 10 тисяч євро», 12 тисяч лише «У виняткових випадках» — https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання на оголошення організаторів https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html, правила https://eapcivilsociety.eu/download/23099/ і форму https://ict.eapcivilsociety.eu/register-form"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Змагання зі швидкого створення прототипів» — спливні довідки до слів «хакатон», «Східне партнерство» і «мережа «Правда»»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; назви LinkNGOs і T.R.A.C.E. — зі сторінки https://eapcivilsociety.eu/hackathons/eap-civic-tech-award"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«Дорогу й готель оплатять щонайбільше трьом людям із команди» — умови переказано своїми словами"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/eap-civic-tech-hackathon-2026.jpg",
+    "sourceUrl": "https://ict.eapcivilsociety.eu/storage/joint%20photo.jpg",
+    "licence": "фото із сайту організації, про яку новина (рішення Андрія Яніцького, 25.12.2026)",
+    "alt": "Кілька десятків людей позують перед екраном із написом 2026 EaP Civic Tech Hackathon",
+    "caption": {
+      "uk": "Учасники хакатону EaP Civic Tech 2026 року в Кишиневі. Фото: EaP Civil Society Facility.",
+      "en": "Participants in the 2026 EaP Civic Tech hackathon in Chișinău. Photo: EaP Civil Society Facility.",
+      "crh": "Kişinevde 2026 senesi keçken EaP Civic Tech hakatonınıñ iştirakçileri. Foto: EaP Civil Society Facility."
+    },
+    "altEn": "Several dozen people pose in front of a screen reading 2026 EaP Civic Tech Hackathon",
+    "altCrh": "Bir qaç onlarnen insan 2026 EaP Civic Tech Hackathon yazılı ekran ögünde turalar"
+  },
+  "titleEn": "Civic tech hackathon in Moldova offers up to €12,000: deadline 25 January",
+  "excerptEn": "An EU-funded project is looking for ideas for digital tools to counter disinformation and corruption, protect human rights and involve citizens. Only teams can apply.",
+  "bodyMdEn": "Teams of activists and developers have until 25 January 2027 to apply for the EaP Civic Tech {{hackathon::A contest in building prototypes quickly}} in Chișinău, the capital of Moldova. Winners will receive around €10,000 each.\n\nThe call was [announced](https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html) by the Eastern Partnership Civil Society Facility, an EU project that supports civil society in the countries of the {{Eastern Partnership::An EU initiative for closer cooperation with Ukraine, Moldova, Georgia, Armenia, Azerbaijan and Belarus}}. There may be one winner or several, and the development money comes from the European Union. In exceptional cases the sum may rise to €12,000.\n\nThe organisers want ideas for apps, interactive maps, plugins or other digital tools on at least one of four topics; up to two can be ticked in the application:\n\n- countering disinformation;\n- the resilience of society and citizen engagement;\n- human rights;\n- fighting corruption and making budgets transparent.\n\n==A news site where readers can do almost nothing themselves will not qualify.== Tools that have already been launched are not accepted either.\n\nUnder the [competition rules](https://eapcivilsociety.eu/download/23099/), the author of the idea must be a citizen of Ukraine, Moldova, Georgia, Armenia, Azerbaijan or Belarus and have experience of civic work. The team must also include at least two technical specialists, one of them a developer. If the author has the technical skills, a team of two may be allowed as an exception. Technical specialists may also be citizens of an EU country. Authors whose ideas have already won the EaP Civic Tech Award cannot apply. All participants must be over 18, and the working language is English.\n\nThe organisers will select about 15 teams. They will refine their ideas online from 11 to 26 February, and those who complete this stage successfully will build prototypes in Chișinău on 12–14 March. Participation is free. Travel and hotel costs will be covered for no more than three people per team, if they live outside Chișinău. Up to five teams will be able to compete for the development money.\n\nThe [application](https://ict.eapcivilsociety.eu/register-form) must be completed in English by 23:00 Brussels time on 25 January, which is midnight between 25 and 26 January in Kyiv. It cannot be changed once submitted. If applying online is difficult or dangerous, teams can ask the organisers for another way to apply until 18:00 Brussels time on 21 January. The organisers will hold a webinar on 13 January at 13:00 Brussels time; the registration link is in the announcement.\n\nSince 2017 the programme has supported 12 tools, [according to the organisers](https://eapcivilsociety.eu/download/23099/). The [2026 winners](https://eapcivilsociety.eu/hackathons/eap-civic-tech-award) include Ukraine's LinkNGOs, through which civic organisations will pass requests for help to one another, and Belarus's T.R.A.C.E., which will monitor the {{Pravda network::According to the organisers, more than 180 Kremlin-linked sites operating in over 20 countries}}.\n\n---\n\n*Photo: [EaP Civil Society Facility](https://ict.eapcivilsociety.eu/).*\n\n*Based on material from the [EaP Civil Society Facility](https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Moldovada cemiyet içün raqamlı aletler hakatonı, 12 biñ yevroğa qadar destek: soñki müddet 25 yanvar",
+  "excerptCrh": "Avropa Birliginiñ proyekti dezinformatsiya ve rüşvetke qarşı, insan aqlarını qorçalamaq ve vatandaşlarnı celp etmek içün raqamlı aletler ğayelerini qıdıra. Tek takım olaraq ariza bermek mümkün.",
+  "bodyMdCrh": "Faaller ve programmacılar takımları 2027 senesi 25 yanvarge qadar Moldovanıñ paytahtı Kişinevdeki EaP Civic Tech {{hakatonına::Prototiplerni tez yaratuv yarışı}} ariza berip olalar. Ğalipler taqriben 10 biñ yevrodan alacaq.\n\nQabulnı Avropa Birliginiñ Eastern Partnership Civil Society Facility proyekti [ilân etti](https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html). O, {{Şarqiy ortaqlıq::Avropa Birliginiñ Ukrayina, Moldova, Gürcistan, Ermenistan, Azerbaycan ve Belarus ile daa sıqı işbirlik teşebbüsi}} memleketlerinde vatandaş cemiyetini destekley. Ğalip bir ya da bir qaç ola bile, işlep çıqaruv içün paranı Avropa Birligi bere. Ayrı allarda para miqdarı 12 biñ yevroğa qadar çıqa bile.\n\nDört mevzudan eñ azından birine dair ilâveler, interaktiv haritalar, plaginler ya da diger raqamlı aletler ğayeleri qıdırıla, arizada ekige qadar mevzu işaretlemek mümkün:\n\n- dezinformatsiyağa qarşı küreş;\n- cemiyetniñ dayanıqlılığı ve vatandaşlarnıñ iştiraki;\n- insan aqları;\n- rüşvetke qarşı küreş ve büdcetlerniñ şeffaflığı.\n\n==Oquyıcı özü iç bir şey yapıp olamağan haber saytı kelişmey.== Endi işke tüşürilgen aletler de qabul etilmey.\n\n[Yarış qaidelerine](https://eapcivilsociety.eu/download/23099/) köre, ğaye müellifi Ukrayina, Moldova, Gürcistan, Ermenistan, Azerbaycan ya da Belarus vatandaşı olmaq ve cemaat faaliyeti tecribesine saip olmaq kerek. Onıñnen beraber takımda eñ azından eki tehnik mütehassıs olmalı, olardan biri — programmacı. Müellifniñ özünde tehnik becerikler olsa, istisna olaraq eki kişilik takımğa da izin berile bile. Tehnik mütehassıslar Avropa Birligi memleketiniñ vatandaşı da ola bileler. Ğayeleri endi EaP Civic Tech Award mukâfatını alğan müellifler ariza berip olamaylar. Bütün iştirakçiler 18 yaşından büyük olmaq kerek, iş tili — İngliz tili.\n\nTeşkilâtçılar 15-ke yaqın takım saylaycaqlar. Olar fevralniñ 11-nden 26-na qadar ğayelerini onlayn işleyecekler, bu basamaqnı muvafaqiyetnen bitirgenler ise martnıñ 12–14 künleri Kişinevde prototipler yaratacaqlar. İştirak bedava. Yol ve musafirhane masraflarını, Kişinevde yaşamağan olsalar, takımdan eñ çoq üç kişige töleycekler. Beşke qadar takım işlep çıqaruv parası içün küreşip olacaq.\n\n[Ariza](https://ict.eapcivilsociety.eu/register-form) İngliz tilinde yanvarniñ 25-i Brüssel vaqtınen saat 23:00-ge qadar toldurıla, Kyivde bu 25-nden 26-na keçken gece yarısıdır. Yollağan soñ onı deñiştirmek mümkün degil. Onlayn ariza bermek qıyın ya da telükeli olsa, yanvarniñ 21-i Kyiv vaqtınen saat 19:00-ğa qadar teşkilâtçılardan başqa usul soramaq mümkün. Yanvarniñ 13-ü Kyiv vaqtınen saat 14:00-te olar vebinar keçirecekler, qayd etilüv bağlantısı ilânda bar.\n\n[Teşkilâtçılarnıñ malümatına köre](https://eapcivilsociety.eu/download/23099/), 2017 senesinden berli programma 12 aletni destekledi. [2026 senesiniñ ğalipleri](https://eapcivilsociety.eu/hackathons/eap-civic-tech-award) arasında — cemaat teşkilâtları bir-birine insanlarnıñ yardım muracaatlarını yollaycaq ukrain LinkNGOs ve {{«Pravda» ağını::Teşkilâtçılarnıñ tarifine köre, 20-den ziyade memlekette çalışqan, Kremlge bağlı 180-den ziyade sayt}} közetecek belarus T.R.A.C.E.\n\n---\n\n*Foto: [EaP Civil Society Facility](https://ict.eapcivilsociety.eu/).*\n\n*Menba: [EaP Civil Society Facility](https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html).*\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2027-01-01T17:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2026-12-31T20:44:00+02:00",
+    "quote": "Так; Погоджую",
+    "question": "Погоджуєте текст новини про хакатон у Кишиневі та групове фото учасників 2026 року як обкладинку для публікації на news.promedia.report?",
+    "coverApproval": "/img/news/eap-civic-tech-hackathon-2026.jpg — показано файлом у чаті, «Так», «Погоджую» (20:44)",
+    "factcheck": "2 проходи окремих агентів Claude: major_fixes (бракувало контексту), minor_fixes; суттєве внесено",
+    "session": "https://claude.ai/code/session_01Xiv7Eh8huRt6Z1T33bTYef"
+  }
+}
