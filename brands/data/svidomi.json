@@ -1,0 +1,29 @@
+{
+  "slug": "svidomi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": { "uk": "Свідомі", "en": "Svidomi" },
+  "sort": { "uk": "Свідомі", "en": "Svidomi" },
+  "aliases": ["Svidomi"],
+  "match": ["«Свідомі»", "«Свідомих»", "«Свідомим»", "svidomi.in.ua"],
+  "type": { "uk": "українське онлайн-медіа", "en": "Ukrainian online outlet" },
+  "summary": {
+    "uk": "Онлайн-медіа зі Львова, яке 2018 року почалося з новин в Instagram; 2025 року оголосило паузу, 2027-го має відновити роботу.",
+    "en": "Online outlet from Lviv, Ukraine, that began with news on Instagram in 2018; announced a pause in 2025 and is due to relaunch in 2027."
+  },
+  "bio": {
+    "uk": "«Свідомих» створила Анастасія Бакуліна, щоб зрозуміло розповідати новини молоді. Перші три роки редакція працювала на волонтерських засадах, згодом запустила сайт і англомовну версію. Медіа пише на суспільно-політичні, історичні та культурні теми, його слоган — «досліджуємо сенси». 13 червня 2024 року його зареєструвала Національна рада з питань телебачення і радіомовлення. 2 березня 2025 року засновниця оголосила про паузу: ситуація з фінансуванням не покращувалася. Наприкінці грудня 2026 року вона повідомила, що 2027-го відновлює роботу медіа."
+  },
+  "facts": [["Заснування", "2018"], ["Засновниця", "Анастасія Бакуліна"], ["Місто", "Львів"]],
+  "website": "https://svidomi.in.ua",
+  "wiki": [],
+  "atlas": ["atlas-4025acf7b83dea"],
+  "sources": [
+    { "title": "Про «Свідомі»", "url": "https://svidomi.in.ua/about" },
+    { "title": "«Свідомі йдуть на паузу», 02.03.2025", "url": "https://svidomi.in.ua/page/svidomi-idut-na-pauzu" },
+    { "title": "«Медіамейкер» про «Свідомих», 28.06.2023", "url": "https://mediamaker.me/povilnishe-i-z-kontekstom-yak-svidomi-rozpovidayut-molodi-pro-vazhlyve-j-rostut-yak-media-3493/" },
+    { "title": "Instagram Анастасії Бакуліної: про відновлення роботи", "url": "https://www.instagram.com/p/DhoH_XjBPO1/" }
+  ],
+  "updated": "2026-12-31"
+}

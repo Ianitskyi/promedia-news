@@ -2224,6 +2224,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "svidomi",
+    "tag": "Свідомі",
+    "aliases": [
+      "Svidomi"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Свідомі",
+      "en": "Svidomi"
+    },
+    "type": {
+      "uk": "українське онлайн-медіа",
+      "en": "Ukrainian online outlet"
+    },
+    "summary": {
+      "uk": "Онлайн-медіа зі Львова, яке 2018 року почалося з новин в Instagram; 2025 року оголосило паузу, 2027-го має відновити роботу.",
+      "en": "Online outlet from Lviv, Ukraine, that began with news on Instagram in 2018; announced a pause in 2025 and is due to relaunch in 2027."
+    }
+  },
+  {
     "slug": "svoe-radio",
     "tag": "Своє радіо",
     "aliases": [
