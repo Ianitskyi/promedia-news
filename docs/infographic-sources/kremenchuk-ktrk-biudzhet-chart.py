@@ -3,13 +3,13 @@ from PIL import Image, ImageDraw, ImageFont
 F="/usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf"
 def font(s,w):
     f=ImageFont.truetype(F,s); f.set_variation_by_axes([w]); return f
-PLAN={"2025","2026","2027"}
+PLAN={"2026","2027"}
 UK=dict(out="uk",t=["Скільки Кременчук дає","на свою телерадіокомпанію"],s="Мільйони гривень на рік",n="план",m=720,
- v=[("2022",24,"24"),("2023",22,"22"),("2024",21.9,"21,9"),("2025",23.745,"23,7"),("2026",28.324,"28,3"),("2027",29.975,"30")],
- src=["2022–2024 — виділені кошти, 2025–2027 — суми,","заплановані в проєктах бюджету.","За даними «Кременчуцького Телеграфа». Графік: ProMedia"])
+ v=[("2022",24,"24"),("2023",22,"22"),("2024",21.9,"21,9"),("2025",23,"23"),("2026",28.324,"28,3"),("2027",29.975,"30")],
+ src=["2026–2027 — суми, заплановані в проєктах бюджету.","За даними «Кременчуцького Телеграфа» і Руху ЧЕСНО (2025).","Графік: ProMedia"])
 EN=dict(out="en",t=["How much Kremenchuk, Ukraine,","gives its municipal broadcaster"],s="Thousand US dollars a year (million UAH in brackets)",n="plan",m=600,
- v=[("2022",24,"531 (24)"),("2023",22,"486 (22)"),("2024",21.9,"484 (21.9)"),("2025",23.745,"525 (23.7)"),("2026",28.324,"626 (28.3)"),("2027",29.975,"663 (30)")],
- src=["2022–2024: allocated; 2025–2027: planned in draft budgets.","Source: Kremenchutskyi Telegraf. Rate: 31 December 2026.","Chart: ProMedia"])
+ v=[("2022",24,"531 (24)"),("2023",22,"486 (22)"),("2024",21.9,"484 (21.9)"),("2025",23,"509 (23)"),("2026",28.324,"626 (28.3)"),("2027",29.975,"663 (30)")],
+ src=["2026–2027: planned in draft budgets.","Sources: Kremenchutskyi Telegraf, Chesno (2025). Rate: 31 Dec 2026.","Chart: ProMedia"])
 for L in (UK,EN):
     im=Image.new("RGB",(1200,1160),"white"); d=ImageDraw.Draw(im)
     for i,t in enumerate(L["t"]): d.text((60,45+i*66),t,font=font(54,800),fill="#0d0c5c")
