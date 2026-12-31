@@ -23,6 +23,7 @@ test("заявка зберігається, пошта в нижньому ре
   assert.equal(row.level, "shpalta");
   assert.equal(row.status, "new");
   assert.equal(row.direction, "comms");
+  assert.equal(validateApplication({ ...good, direction: "research" }).app.direction, "research");
   assert.equal((await handleCommunity(req({ ...good, rec2: "" }), env, url)).status, 400, "без двох рекомендацій не приймаємо");
 });
 
