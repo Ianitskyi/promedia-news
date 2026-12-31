@@ -1,0 +1,123 @@
+{
+  "slug": "khakaton-eap-civic-tech-kyshyniv-2027",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2026-12-31T18:50:42.616Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Текст майже готовий. Одна обов'язкова правка: ідея має стосуватися щонайменше однієї з чотирьох тем, а не рівно однієї. Ще одна неточність — «проросійських» замість «пов'язаних із Кремлем» у довідці. Суми, винятки, оплата дороги, дати й час за Києвом, 12 розробок збігаються з джерелами. Звірено всі речення з фактами, заголовок, лід, довідки й підпис; цитат немає. Джерела читано через WebFetch, який дає переказ і короткі цитати, не повний текст. Не відкрилася сторінка Єврокомісії про Східне партнерство. Обкладинку переглянуто: груповий знімок, на екрані «2026 EaP Civic Tech Hackathon» і «Chisinau, Moldova», підпис і alt відповідають; погодження редактора відоме зі слів замовника перевірки.",
+    "factCheck": [
+      {
+        "claim": "«…цифрових інструментів на одну з чотирьох тем»",
+        "status": "wrong",
+        "evidence": "Оголошення: «at least one of these four challenges»; правила: «one or more»; у формі можна позначити до двох («not more than 2 options»). У нас обмеження до однієї теми, якого в джерелах немає.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": "Шукають ідеї застосунків, інтерактивних мап, плагінів чи інших цифрових інструментів щонайменше на одну з чотирьох тем (у заявці можна позначити до двох):"
+      },
+      {
+        "claim": "Довідка до «мережі «Правда»»: «За описом організаторів, понад 180 проросійських сайтів…»",
+        "status": "doubtful",
+        "evidence": "Числа збігаються, але в описі організаторів сайти «Kremlin-linked», тобто пов'язані з Кремлем. «Проросійські» слабше за джерело, а довідка прямо посилається на опис.",
+        "sourceUrl": "https://eapcivilsociety.eu/hackathons/eap-civic-tech-award",
+        "fix": "За описом організаторів, понад 180 пов'язаних із Кремлем сайтів, які працюють більш ніж у 20 країнах"
+      },
+      {
+        "claim": "Довідка: Східне партнерство — програма співпраці ЄС з шістьма країнами",
+        "status": "unverifiable",
+        "evidence": "Сторінка Єврокомісії не відкрилася (запит на доступ лишився без відповіді). Перелік шести країн підтверджують правила конкурсу; визначення «програма співпраці» не звірено.",
+        "sourceUrl": "https://home-affairs.ec.europa.eu/policies/international-affairs/engagement-partner-countries/eastern-partnership_en",
+        "fix": "Перед випуском відкрити сторінку Єврокомісії і звірити визначення."
+      },
+      {
+        "claim": "10 тисяч євро орієнтовно, до 12 тисяч у виняткових випадках; один або кілька переможців",
+        "status": "confirmed",
+        "evidence": "«expected average is EUR 10,000 per winner», «up to EUR 12,000», «select one or more winners».",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "Виняток для команди з двох людей",
+        "status": "confirmed",
+        "evidence": "Лише у виняткових випадках і якщо автор ідеї має потрібні технічні навички.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "Автори, чиї ідеї вже отримували премію, податися не можуть",
+        "status": "confirmed",
+        "evidence": "Правила, розділ 7.1: «have not received the EaP Civic Tech Award in the past». Вимога стосується лише автора, не технічних фахівців, як і в тексті.",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": ""
+      },
+      {
+        "claim": "До Кишинева їдуть ті, хто успішно завершить онлайн-етап; відбір близько 15 команд; 11–26 лютого і 12–14 березня",
+        "status": "confirmed",
+        "evidence": "«Teams that successfully complete incubation will build their prototypes»; «Around 15 ideas».",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "Дорога й готель щонайбільше для трьох людей із команди, якщо живуть не в Кишиневі",
+        "status": "confirmed",
+        "evidence": "«a maximum of 3 persons per team», «based outside of Chisinau».",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": ""
+      },
+      {
+        "claim": "До п'яти команд зможуть поборотися за гроші",
+        "status": "confirmed",
+        "evidence": "«up to five nominees for the 2027 EaP Civic Tech Award».",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": ""
+      },
+      {
+        "claim": "Дедлайн 23:00 25 січня за Брюсселем = північ із 25 на 26 січня в Києві; 21 січня до 19:00; 13 січня о 14:00",
+        "status": "confirmed",
+        "evidence": "23:00 CET 25.01; 18:00 CET 21.01 (зокрема прохання про інший спосіб подання); 13:00 CET 13.01. Перерахунок CET+1 правильний.",
+        "sourceUrl": "https://eapcivilsociety.eu/news/hackathons-news/2027-eap-civil-society-hackathon.html",
+        "fix": ""
+      },
+      {
+        "claim": "Після надсилання змінити заявку не можна",
+        "status": "confirmed",
+        "evidence": "«You will not be able to revise the application form after submission».",
+        "sourceUrl": "https://ict.eapcivilsociety.eu/register-form",
+        "fix": ""
+      },
+      {
+        "claim": "Із 2017 року програма підтримала 12 розробок",
+        "status": "confirmed",
+        "evidence": "Правила, вступний розділ: «supported the development and launch of 12 civic tech»; на сторінці премії також 12 переможців. У тексті речення без посилання.",
+        "sourceUrl": "https://eapcivilsociety.eu/download/23099/",
+        "fix": ""
+      },
+      {
+        "claim": "LinkNGOs (Україна) і T.R.A.C.E. (Білорусь) — переможці 2026 року, обидві ще плануються",
+        "status": "confirmed",
+        "evidence": "«anonymised cases (referral requests)» між організаціями; «will monitor the so-called Pravda network». Майбутній час у тексті правильний. «Звернення людей по допомогу» — обґрунтоване тлумачення, дослівно цього на сторінці немає.",
+        "sourceUrl": "https://eapcivilsociety.eu/hackathons/eap-civic-tech-award",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з посиланням на цих словах",
+        "fragment": "Із 2017 року програма, за даними організаторів, підтримала 12 розробок.",
+        "fix": "Із 2017 року програма, [за даними організаторів](https://eapcivilsociety.eu/download/23099/), підтримала 12 розробок."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Після речення «До п'яти команд зможуть поборотися за гроші на розробку» додати: «Переможці мають почати її не пізніше 1 червня 2027 року, а після запуску щонайменше рік підтримувати інструмент і дати до нього безкоштовний доступ».",
+        "why": "Це умови отримання грошей (правила конкурсу); командам важливо знати про них до подання. Необов'язково."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
