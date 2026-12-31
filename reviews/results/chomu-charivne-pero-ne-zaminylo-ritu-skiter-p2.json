@@ -1,0 +1,42 @@
+{
+  "slug": "chomu-charivne-pero-ne-zaminylo-ritu-skiter",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "ChatGPT unavailable",
+  "reviewedAt": "2026-12-31T20:38:52.208Z",
+  "result": {
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": [],
+    "verdict": "minor_fixes",
+    "summary": "Звірено 19 речень: 17 підтверджено, два трохи відходять від джерела. Хибних імен, дат чи посад немає. Дослідження Леві й Сніра підтверджено на arXiv. Не перевірено сторінку Flickr і живу сторінку The Economist (звірено з PDF).",
+    "factCheck": [
+      {
+        "claim": "Проте безробіття магія не спричинила",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: про безробіття The Economist не пише.",
+        "sourceUrl": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
+        "fix": "Проте від роботи магія не звільнила: більшості дорослих чарівників і далі доводиться заробляти на життя"
+      },
+      {
+        "claim": "чарівне перо записує інтерв'ю замість журналістки",
+        "status": "doubtful",
+        "evidence": "В оригіналі йдеться про статті: might not write her own articles.",
+        "sourceUrl": "https://www.economist.com/britain/2026/12/24/harry-potter-and-the-economists-nightmare",
+        "fix": "Ріта Скітер покладається на чарівне перо, а не пише статті сама"
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "знайти історію й розговорити людину сама магія навряд чи змогла б",
+        "likelySource": "The Economist",
+        "kind": "close_paraphrase",
+        "fix": "переписано"
+      }
+    ]
+  }
+}
