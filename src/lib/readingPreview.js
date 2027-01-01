@@ -6,9 +6,7 @@ export const READING_PREVIEW_PATH = "/pereglyad/shcho-chytaiemo/";
 
 const ITEMS = [
   { title: "Найкращі проєкти журналістики даних 2026 року. Вибір редакторки", source: "GIJN", lang: "англійською", url: "https://gijn.org/stories/2026-editors-picks-data-journalism/" },
-  { title: "Колапс Google, скорочення в RTL і нацистське минуле. Злети й провали медіа 2026 року", source: "Medieninsider", lang: "німецькою", url: "https://medieninsider.com/google-kollaps-rtl-kuerzungen-und-nsdap-vergangenheiten-die-medien-tops-und-flops-2026/29173/" },
   { title: "Міхал Фуя став журналістом року. Анджей Почобут — журналіст тридцятиліття", source: "Press.pl", lang: "польською", url: "https://www.press.pl/tresc/96315,michal-fuja-zostal-dziennikarzem-roku-2026_-andrzej-poczobut-z-tytulem-dziennikarza-xxx-lecia" },
-  { title: "ШІ робить моніторинг. А хто зробить репортаж?", source: "Giak", lang: "французькою", url: "https://giak.substack.com/p/lia-fait-la-veille-qui-fera-le-reportage" },
   { title: "Як 2026 рік змінив журналістику. Висновки Інституту Reuters", source: "Reuters Institute", lang: "англійською", url: "https://reutersinstitute.politics.ox.ac.uk/news/how-2026-shaped-journalism-insights-reuters-institutes-work" }
 ];
 
@@ -22,25 +20,50 @@ const STYLE = `<style>
 @media (hover:hover){.reading-item:hover b{color:#9a5b00}}
 .reading-item:focus-visible{outline:2px solid #0D0C5C;outline-offset:3px}
 .reading-phone{display:none;list-style:none}
-@media (max-width:620px){.reading-phone{display:block;margin:12px 0}.reading-cell{display:none!important}}
+.reading-side{flex:1 1 300px;min-width:0}
+@media (max-width:620px){.reading-phone{display:block;margin:14px 0}.reading-side{display:none}}
+/* Комп'ютер: та сама сітка на три колонки, що й у стрічці нижче. Головна з вищим фото — дві колонки,
+   у третій — заголовки й «Що читаємо». */
+@media (min-width:861px){
+.feed-lead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;gap:20px}
+.feed-lead>*{grid-column:3}
+.feed-lead>.reading-lead{grid-column:1/3;grid-row:1/3}
+.feed-lead>.feed-lead-side{grid-row:1}
+.feed-lead>.reading-side{grid-row:2;align-self:start}
+.feed-lead .feed-lead-media{aspect-ratio:4/3}
+}
 </style>`;
 
 const block = () => `<section class="reading" aria-label="Що читаємо"><h2 class="reading-title">Що читаємо</h2>${ITEMS.map(i =>
   `<a class="reading-item" href="${i.url}" target="_blank" rel="noopener"><b>${i.title}</b><span>${i.source} (${i.lang})</span></a>`).join("")}</section>`;
 
-// Вставляє html перед n-м збігом шаблону, рахуючи від позиції from.
-function insertBefore(markup, pattern, n, from, html) {
-  if (from < 0) return markup;
-  const hits = [...markup.slice(from).matchAll(pattern)];
-  const hit = hits[n - 1];
-  return hit ? markup.slice(0, from + hit.index) + html + markup.slice(from + hit.index) : markup;
+const PHONE_AFTER = 6; // на телефоні — після шостої новини (Андрій Яніцький, 01.01.2027, 14:39)
+
+// Позиція перед n-м <li> або, якщо пунктів рівно n-1, перед кінцем списку.
+function slot(list, n, item) {
+  const hits = [...list.matchAll(item)];
+  if (hits.length >= n) return hits[n - 1].index;
+  return list.indexOf("</ol>");
 }
 
 export function withReadingBlock(markup) {
-  // Комп'ютер: третя клітинка мозаїки, тобто верх правої колонки.
-  let out = insertBefore(markup, /<[a-z]+[^>]*class="mosaic-cell[^>]*>/g, 3, markup.search(/class="[^"]*restored-feed/),
-    `<div class="mosaic-cell reading-cell">${block()}</div>`);
-  // Телефон: після третього заголовка в списку під головною новиною.
-  out = insertBefore(out, /<li\b/g, 4, out.search(/class="feed-lead-list/), `<li class="reading-phone">${block()}</li>`);
-  return out.replace("</head>", `${STYLE}</head>`);
+  const start = markup.indexOf('<aside class="feed-lead-side"');
+  const end = markup.indexOf("</aside>", start);
+  if (start < 0 || end < 0) return markup;
+  let head = markup.slice(0, start), side = markup.slice(start, end);
+  const phone = `<li class="reading-phone">${block()}</li>`;
+  // На телефоні новіші за головну стоять над нею окремим списком, решта — під нею.
+  const newerAt = head.indexOf('<aside class="feed-lead-newer"');
+  const newer = newerAt < 0 ? 0 : (head.slice(newerAt).match(/<li\b/g) || []).length;
+  if (newer >= PHONE_AFTER) {
+    const at = newerAt + slot(head.slice(newerAt), PHONE_AFTER + 1, /<li\b/g);
+    head = head.slice(0, at) + phone + head.slice(at);
+  } else {
+    const at = slot(side, PHONE_AFTER - newer + 1, /<li class="(?![^"]*--newer)/g);
+    side = side.slice(0, at) + phone + side.slice(at);
+  }
+  // Обгортка головної (з рядком «Стежимо» або без нього) отримує клас для сітки.
+  head = head.replace(/<div class="feed-lead-col/, '<div class="reading-lead feed-lead-col');
+  if (!head.includes("reading-lead")) head = head.replace('<article class="feed-lead-main', '<article class="reading-lead feed-lead-main');
+  return (head + side + `</aside><div class="reading-side">${block()}</div>` + markup.slice(end + 8)).replace("</head>", `${STYLE}</head>`);
 }
