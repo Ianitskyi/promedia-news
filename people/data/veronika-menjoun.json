@@ -1,0 +1,53 @@
+{
+  "slug": "veronika-menjoun",
+  "group": "intl",
+  "country": "Швеція",
+  "kind": "manager",
+  "name": {
+    "uk": "Вероніка Менжун",
+    "en": "Veronika Menjoun"
+  },
+  "sort": {
+    "uk": "Менжун Вероніка",
+    "en": "Menjoun Veronika"
+  },
+  "role": {
+    "uk": "регіональна менеджерка медіаінституту Fojo в Європі",
+    "en": "Regional Manager Europe at Fojo Media Institute"
+  },
+  "summary": {
+    "uk": "Медіаменеджерка, яка відповідає за програми шведського інституту Fojo в Європі та на Кавказі.",
+    "en": "Media manager responsible for Fojo Media Institute's programmes in Europe and the Caucasus."
+  },
+  "bio": {
+    "uk": "Вероніка Менжун відповідає за програми шведського медіаінституту Fojo в Європі та на Кавказі. За даними інституту, вона має понад 30 років досвіду в журналістиці — працювала репорткою в газетах, журналах, інформаційному агентстві й на радіо — і понад 25 років у розвитку медіа. Має магістерський ступінь із журналістики.\n\nРаніше консультувала Всесвітню асоціацію видавців новин (WAN-IFRA), Nordic Journalism Center, Фонд «Євразія», Європейську мовну спілку та інші міжнародні організації. Редагувала й перекладала книжки про журналістику.\n\nУ березні 2025 року приїздила до Києва, де Fojo проводив програму з лідерства для українських медіаменеджерів. 2026 року була відповідальною редакторкою кейсбуку Fojo про штучний інтелект у медіа «Від експерименту до спроможності».",
+    "en": "Veronika Menjoun is responsible for Fojo Media Institute's programmes in Europe and the Caucasus. According to the institute, she has more than 30 years of experience in journalism and more than 25 in media development, and holds a master's degree in journalism. She previously consulted for WAN-IFRA, the Nordic Journalism Center, the Eurasia Foundation and the EBU.\n\nIn March 2025 she travelled to Kyiv for Fojo's leadership programme for Ukrainian media managers. In 2026 she was the responsible editor of Fojo's casebook on AI in media, From Experiment to Capability."
+  },
+  "sources": [
+    {
+      "title": "Fojo: Veronika Menjoun",
+      "url": "https://fojo.se/en/staff/veronika-menjoun"
+    },
+    {
+      "title": "Fojo: Veronika Menjoun (шведською)",
+      "url": "https://fojo.se/personal/veronika-menjoun/"
+    },
+    {
+      "title": "Fojo: Life in wartime Kyiv",
+      "url": "https://fojo.se/en/resilience-in-kyiv-a-travelers-account/"
+    },
+    {
+      "title": "Кейсбук Fojo «Від експерименту до спроможності»",
+      "url": "https://fojo.se/dokument/Casebook_UA.pdf"
+    },
+    {
+      "title": "ProMedia: Як чотири редакції випробовують штучний інтелект",
+      "url": "https://news.promedia.report/article/yak-chotyry-redaktsii-vyprobovuiut-shtuchnyi-intelekt"
+    }
+  ],
+  "updated": "2027-01-02",
+  "nameEvidence": {
+    "url": "https://fojo.se/dokument/Casebook_UA.pdf",
+    "quote": "Відповідальна редакторка від Fojo Вероніка Менжун"
+  }
+}

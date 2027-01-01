@@ -2533,6 +2533,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "veronika-menjoun",
+    "tag": "Вероніка Менжун",
+    "aliases": [],
+    "name": {
+      "uk": "Вероніка Менжун",
+      "en": "Veronika Menjoun"
+    },
+    "role": {
+      "uk": "регіональна менеджерка медіаінституту Fojo в Європі",
+      "en": "Regional Manager Europe at Fojo Media Institute"
+    },
+    "summary": {
+      "uk": "Медіаменеджерка, яка відповідає за програми шведського інституту Fojo в Європі та на Кавказі.",
+      "en": "Media manager responsible for Fojo Media Institute's programmes in Europe and the Caucasus."
+    }
+  },
+  {
     "slug": "viktor-baiov",
     "tag": "Віктор Байов",
     "aliases": [],
@@ -2584,6 +2601,26 @@ export const PEOPLE = [
     "summary": {
       "uk": "Кінооператор, один з операторів фільму «Чорнобиль: хроніка важких тижнів» (1986). Заслужений діяч мистецтв України, лауреат Шевченківської премії.",
       "en": "Cinematographer, one of the cameramen of Chernobyl: Chronicle of Difficult Weeks (1986); Honoured Art Worker of Ukraine and Shevchenko Prize laureate."
+    }
+  },
+  {
+    "slug": "viktar-marchuk",
+    "tag": "Віктор Марчук",
+    "aliases": [
+      "Victor Marchuk",
+      "Віктар Марчук"
+    ],
+    "name": {
+      "uk": "Віктор Марчук",
+      "en": "Viktar Marchuk"
+    },
+    "role": {
+      "uk": "головний редактор білоруського медіа у вигнанні BGmedia, засновник «Брестської газети»",
+      "en": "editor-in-chief of the Belarusian exile outlet BGmedia, founder of Brestskaya Gazeta"
+    },
+    "summary": {
+      "uk": "Білоруський журналіст із Бреста, за образом якого редакція BGmedia створила цифрового ведучого.",
+      "en": "Belarusian journalist from Brest whose likeness BGmedia used for its digital presenter."
     }
   },
   {
@@ -10714,6 +10751,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Львівський журналіст і редактор, у журналістиці з 1992 року; очолював «Поступ», «Львівську газету», TVI.ua і ZAXID.NET, з 2023 року — в NGL.media.",
       "en": "Lviv-based journalist and editor in journalism since 1992; led Postup, Lvivska Gazeta, TVI.ua and ZAXID.NET, and has worked at NGL.media since 2023."
+    }
+  },
+  {
+    "slug": "oleg-khomenok",
+    "tag": "Олег Хоменок",
+    "aliases": [
+      "Oleh Khomenok"
+    ],
+    "name": {
+      "uk": "Олег Хоменок",
+      "en": "Oleg Khomenok"
+    },
+    "role": {
+      "uk": "медіатренер, член ради директорів Глобальної мережі журналістів-розслідувачів (GIJN), голова правління Інституту розвитку регіональної преси",
+      "en": "media trainer, member of the Board of Directors of the Global Investigative Journalism Network (GIJN), chair of the board of the Regional Press Development Institute"
+    },
+    "summary": {
+      "uk": "Український журналіст-розслідувач і медіатренер, який понад 30 років працює в розслідувальній журналістиці й навчає колег.",
+      "en": "Ukrainian investigative journalist and media trainer with more than 30 years in investigative journalism and training."
     }
   },
   {

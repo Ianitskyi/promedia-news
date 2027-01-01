@@ -1,0 +1,53 @@
+{
+  "slug": "viktar-marchuk",
+  "group": "intl",
+  "country": "Білорусь",
+  "kind": "editor",
+  "name": {
+    "uk": "Віктор Марчук",
+    "en": "Viktar Marchuk"
+  },
+  "sort": {
+    "uk": "Марчук Віктор",
+    "en": "Marchuk Viktar"
+  },
+  "aliases": [
+    "Victor Marchuk",
+    "Віктар Марчук"
+  ],
+  "role": {
+    "uk": "головний редактор білоруського медіа у вигнанні BGmedia, засновник «Брестської газети»",
+    "en": "editor-in-chief of the Belarusian exile outlet BGmedia, founder of Brestskaya Gazeta"
+  },
+  "summary": {
+    "uk": "Білоруський журналіст із Бреста, за образом якого редакція BGmedia створила цифрового ведучого.",
+    "en": "Belarusian journalist from Brest whose likeness BGmedia used for its digital presenter."
+  },
+  "bio": {
+    "uk": "Віктор Марчук народився в Бресті. За фахом архітектор, пропрацював у професії близько 17 років. У журналістику прийшов через незалежну газету «Брестский курьер», де вів авторську колонку й займався версткою.\n\nЗаснував «Брестскую газету», перший номер якої вийшов 18 листопада 2002 року. Наприкінці 2021 року білоруська влада заблокувала сайт видання, згодом редакція втратила й домен. Команда працює за межами Білорусі та розвиває медіа під назвою BGmedia.\n\nРедакція випускає відео з цифровим ведучим, створеним за образом пана Віктора. Так вона обходиться без студії й не показує журналістів, чиї родини лишаються в Білорусі. Цей досвід описано в кейсбуку шведського інституту Fojo про штучний інтелект у медіа (2026).",
+    "en": "Viktar Marchuk was born in Brest. Trained as an architect, he worked in the profession for about 17 years before turning to journalism. He founded Brestskaya Gazeta, whose first issue came out on 18 November 2002. In late 2021 the Belarusian authorities blocked its website. The team now works outside Belarus as BGmedia.\n\nThe newsroom produces videos with a digital presenter modelled on him, a case described in the Fojo Media Institute's 2026 casebook on AI in media."
+  },
+  "sources": [
+    {
+      "title": "Білоруська асоціація журналістів: інтерв'ю з Віктором Марчуком, 03.11.2025",
+      "url": "https://baj.media/?p=333578"
+    },
+    {
+      "title": "«Наша Ніва»: розмова з Віктором Марчуком, 24.07.2023",
+      "url": "https://nashaniva.com/322394"
+    },
+    {
+      "title": "Кейсбук Fojo «Від експерименту до спроможності»",
+      "url": "https://fojo.se/dokument/Casebook_UA.pdf"
+    },
+    {
+      "title": "ProMedia: Як чотири редакції випробовують штучний інтелект",
+      "url": "https://news.promedia.report/article/yak-chotyry-redaktsii-vyprobovuiut-shtuchnyi-intelekt"
+    }
+  ],
+  "updated": "2027-01-02",
+  "nameEvidence": {
+    "url": "https://baj.media/?p=333578",
+    "quote": "Viktar Marchuk. Photo: from personal archive"
+  }
+}

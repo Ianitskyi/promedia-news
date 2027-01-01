@@ -1,0 +1,70 @@
+{
+  "slug": "oleg-khomenok",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Олег Хоменок",
+    "en": "Oleg Khomenok"
+  },
+  "sort": {
+    "uk": "Хоменок Олег",
+    "en": "Khomenok Oleg"
+  },
+  "aliases": [
+    "Oleh Khomenok"
+  ],
+  "role": {
+    "uk": "медіатренер, член ради директорів Глобальної мережі журналістів-розслідувачів (GIJN), голова правління Інституту розвитку регіональної преси",
+    "en": "media trainer, member of the Board of Directors of the Global Investigative Journalism Network (GIJN), chair of the board of the Regional Press Development Institute"
+  },
+  "summary": {
+    "uk": "Український журналіст-розслідувач і медіатренер, який понад 30 років працює в розслідувальній журналістиці й навчає колег.",
+    "en": "Ukrainian investigative journalist and media trainer with more than 30 years in investigative journalism and training."
+  },
+  "bio": {
+    "uk": "Олег Хоменок — журналіст-розслідувач, тренер і фахівець із розвитку медіа. За даними Глобальної мережі журналістів-розслідувачів (GIJN), він входить до її ради директорів, очолює правління Інституту розвитку регіональної преси, є експертом Міжнародної мережі фактчекінгу (IFCN) і членом Комісії з журналістської етики.\n\nВісім років працював репортером у Криму: писав про політичні кампанії та проблеми національних меншин. У 1994–1997 роках очолював пресслужбу кримського парламенту, 1997 року став директором Кримського пресцентру «IREX ПроМедіа». Згодом був старшим радником з питань медіа в Internews Network.\n\nСпівзасновник Центру журналістських розслідувань у Криму та Інституту розвитку регіональної преси. З 2003 до 2018 року керував проєктом підтримки розслідувань SCOOP в Україні, Білорусі та Росії. 2012 року Росія заборонила йому в'їзд на п'ять років.\n\nКоординував проєкт YanukovychLeaks: його команда зібрала й оприлюднила десятки тисяч фінансових документів колишнього президента Віктора Януковича. Багато років організовує щорічну українську конференцію журналістів-розслідувачів, провів понад сто тренінгів. Автор посібників із розслідувальної журналістики.\n\n2026 року був загальним редактором кейсбуку шведського інституту Fojo про штучний інтелект у медіа «Від експерименту до спроможності».",
+    "en": "Oleg Khomenok is an investigative journalist, trainer and media development specialist. According to the Global Investigative Journalism Network (GIJN), he sits on its Board of Directors, chairs the board of the Regional Press Development Institute, is an expert at the International Fact-Checking Network and a member of Ukraine's Commission on Journalistic Ethics.\n\nHe spent eight years as a reporter in Crimea and headed the press service of the Crimean parliament in 1994–1997. He co-founded the Crimean Center for Investigative Reporting and the Regional Press Development Institute, ran the SCOOP project in 2003–2018 and coordinated YanukovychLeaks. In 2012 Russia barred him from entry for five years.\n\nIn 2026 he was general editor of the Fojo Media Institute casebook on AI in media, From Experiment to Capability."
+  },
+  "facts": [
+    [
+      "Громадська робота",
+      "рада директорів GIJN, Комісія з журналістської етики"
+    ],
+    [
+      "Відомі проєкти",
+      "YanukovychLeaks, SCOOP"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "GIJN: Oleg Khomenok, Board of Directors",
+      "url": "https://gijn.org/board-member/oleg-khomenok/"
+    },
+    {
+      "title": "ІРРП: Олег Хоменок",
+      "url": "https://irrp.org.ua/homenok-oleg/"
+    },
+    {
+      "title": "GIJN: Russia Bars Ukrainian Journalist for 5 Years",
+      "url": "https://gijn.org/stories/russia-bars-ukrainian-journalist-for-5-years/"
+    },
+    {
+      "title": "European Press Prize: Oleg Khomenok",
+      "url": "https://www.europeanpressprize.com/?p=14895"
+    },
+    {
+      "title": "Кейсбук Fojo «Від експерименту до спроможності»",
+      "url": "https://fojo.se/dokument/Casebook_UA.pdf"
+    },
+    {
+      "title": "ProMedia: Як чотири редакції випробовують штучний інтелект",
+      "url": "https://news.promedia.report/article/yak-chotyry-redaktsii-vyprobovuiut-shtuchnyi-intelekt"
+    }
+  ],
+  "updated": "2027-01-02",
+  "nameEvidence": {
+    "url": "https://irrp.org.ua/17662-2/",
+    "quote": "Олег Хоменок– член Ради директорів Глобальної мережі журналістів-розслідувачів (GIJN), старший радник із питань медіа Internews Network"
+  }
+}

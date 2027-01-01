@@ -215,6 +215,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "18000",
+    "tag": "18000",
+    "aliases": [
+      "«18000»",
+      "Вісімнадцять три нулі",
+      "18000.com.ua"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "18000",
+      "en": "18000"
+    },
+    "type": {
+      "uk": "онлайн-медіа з Черкас",
+      "en": "online outlet from Cherkasy, Ukraine"
+    },
+    "summary": {
+      "uk": "Черкаське медіа, яке пише про місто й область і робить антикорупційні розслідування.",
+      "en": "Cherkasy outlet covering the city and region, including anti-corruption investigations."
+    }
+  },
+  {
     "slug": "24-kanal",
     "tag": "24 Канал",
     "aliases": [],
@@ -5078,6 +5102,29 @@ export const BRANDS = [
     "summary": {
       "uk": "Турецький приватний телеканал, переданий під управління довірених осіб.",
       "en": "Turkish private TV channel placed under trustees."
+    }
+  },
+  {
+    "slug": "fojo",
+    "tag": "Fojo",
+    "aliases": [
+      "Fojo Media Institute",
+      "Інститут Fojo"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Швеція",
+    "name": {
+      "uk": "Fojo",
+      "en": "Fojo Media Institute"
+    },
+    "type": {
+      "uk": "шведський інститут розвитку медіа",
+      "en": "Swedish media development institute"
+    },
+    "summary": {
+      "uk": "Інститут при Університеті Ліннея, який навчає журналістів і підтримує незалежні медіа у Швеції та світі.",
+      "en": "Institute at Linnaeus University that trains journalists and supports independent media in Sweden and worldwide."
     }
   },
   {

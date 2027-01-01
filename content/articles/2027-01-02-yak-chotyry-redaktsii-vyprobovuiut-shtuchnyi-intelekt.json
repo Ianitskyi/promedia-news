@@ -1,0 +1,83 @@
+{
+  "slug": "yak-chotyry-redaktsii-vyprobovuiut-shtuchnyi-intelekt",
+  "title": "Як чотири редакції випробовують штучний інтелект",
+  "excerpt": "Шведський медіаінститут Fojo описав досвід медіа України, Молдови, Вірменії та білоруської редакції у вигнанні. Кейсбук можна безплатно завантажити українською.",
+  "bodyMd": "Шведський медіаінститут Fojo видав кейсбук — книжку про те, як зі штучним інтелектом працюють медіа України, Молдови, Вірменії та білоруські редакції у вигнанні.\n\nСеред прикладів — програма, яка шукає новини в офіційних документах, і цифровий ведучий, який з'являється у відео замість журналістів: декому з них небезпечно показувати обличчя. Видання «Від експерименту до спроможності» вийшло в листопаді 2026 року. Його можна безплатно завантажити [українською](https://fojo.se/dokument/Casebook_UA.pdf) й [англійською](https://fojo.se/dokument/Casebook_AI.pdf). Загальний редактор — медіатренер [**Олег Хоменок**](https://people.promedia.report/oleg-khomenok), відповідальна редакторка від Fojo — [**Вероніка Менжун**](https://people.promedia.report/veronika-menjoun).\n\nУ центрі видання — чотири інструменти:\n\n- «18000», Україна (Черкаси). Плагін у системі керування сайтом читає опубліковану статтю й пропонує дописи для Telegram і Facebook. Допис з'являється в соцмережах лише після згоди журналіста.\n- BAStv, Молдова. Civic Radar AI стежить за офіційними сайтами й підказує, які документи важливі для регіону. Коли файл прочитався погано, система не береться за чернетку.\n- Ampop Media, Вірменія. SmartFlow збирає публікації місцевих медіа, групує їх за темами й готує короткі резюме. Тестувати систему в редакції планували з вересня 2026 року, результатів у кейсбуку ще немає.\n- BGmedia, білоруське медіа у вигнанні. У кадрі — цифровий ведучий, створений за образом головного редактора [**Віктора Марчука**](https://people.promedia.report/viktar-marchuk). Так редакція обходиться без студії й не показує тих журналістів, чиї родини в Білорусі можуть постраждати.\n\nАвтори застерігають: усі чотири проєкти пілотні або на ранньому етапі, а розповідають про них здебільшого самі редакції. Чи заощаджує Civic Radar AI час, поки невідомо: даних для порівняння замало. А опис BGmedia не пояснює, як позначають цифрового ведучого і що про нього кажуть глядачам.\n\n==Кейсбук радить починати не з технології, а з роботи, яка часто повторюється й забирає забагато часу.== Також варто одразу визначити, хто перевіряє результат і хто підтримуватиме інструмент після завершення гранту.\n\nЗ правилами в редакціях складніше, ніж з інструментами. [Опитування](https://cji.md/wp-content/uploads/2025/06/Studiul-de-necesitati-ale-mass-media_CJI_2025-1.pdf) молдовського Центру незалежної журналістики 2025 року показало, що ШІ використовують 67% зі 101 медіаорганізації. Серед тих, хто ним користується, чіткі чинні правила щодо ШІ мають лише 12%. В Україні, за [даними](https://ai-in-ukrainian-local-media-research.mediadevelopmentfoundation.org/) Media Development Foundation за 2026 рік, письмові правила є у 27,5% із 40 опитаних місцевих і нішевих редакцій.\n\nFojo працює при Університеті Ліннея у Швеції. У Східній Європі інститут [працює](https://fojo.se/en/projects/eastern-europe-enhance-media-sustainability/) з початку 1990-х: навчає журналістів і підтримує незалежні медіа. Кейсбук профінансував Шведський інститут.\n\n---\n\n*За матеріалами кейсбуку Fojo «Від експерименту до спроможності».*\n\n*Команда черкаського медіа «18000», січень 2025 року. Фото: [«18000»](https://18000.com.ua/strichka-novin/xto-zavitav-i-shho-vidbuvalosya-na-dni-narodzhennya-cherkaskogo-media-18000-foto/).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "штучний інтелект",
+    "Fojo",
+    "18000",
+    "Олег Хоменок",
+    "Вероніка Менжун",
+    "Віктор Марчук"
+  ],
+  "relatedMediaIds": [
+    "atlas-a94768315e2cc9"
+  ],
+  "cover": {
+    "url": "/img/news/2027-01-02-komanda-18000.jpg",
+    "sourceUrl": "https://18000.com.ua/strichka-novin/xto-zavitav-i-shho-vidbuvalosya-na-dni-narodzhennya-cherkaskogo-media-18000-foto/",
+    "licence": "власне фото медіа «18000», про яке новина; з посиланням на джерело",
+    "alt": "Команда медіа «18000» позує для спільного фото перед екраном",
+    "altEn": "The 18000 media team posing for a group photo in front of a screen",
+    "altCrh": "18000 mediyasınıñ ekibi ekran ögünde",
+    "caption": {
+      "uk": "Команда черкаського медіа «18000», січень 2025 року. Фото: «18000».",
+      "en": "The team of 18000, an outlet in Cherkasy, Ukraine, January 2025. Photo: 18000.",
+      "crh": "Cherkasy şeerindeki 18000 mediyasınıñ ekibi, 2025 senesi yanvar. Foto: 18000."
+    }
+  },
+  "isImportant": false,
+  "cardStyle": "image",
+  "tts": false,
+  "preparedAt": "2027-01-02",
+  "revision": "2027-01-02-v5",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "https://fojo.se/dokument/Casebook_UA.pdf — «67% зі 101 медіаорганізації» і 12% (с. 15–16), «27,5% із 40 опитаних» (с. 13–14), чотири кейси (с. 20–28); https://fojo.se/en/projects/eastern-europe-enhance-media-sustainability/ — робота з початку 1990-х"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«усі чотири проєкти пілотні або на ранньому етапі» — застереження авторів, с. 20; «даних для порівняння замало» — с. 22"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Кейси — за кейсбуком: https://fojo.se/dokument/Casebook_UA.pdf; опитування — за оригіналами: https://cji.md/wp-content/uploads/2025/06/Studiul-de-necesitati-ale-mass-media_CJI_2025-1.pdf і https://ai-in-ukrainian-local-media-research.mediadevelopmentfoundation.org/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено: «працює при Університеті Ліннея у Швеції», «навчає журналістів і підтримує незалежні медіа»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок відповідає тексту: «У центрі видання — чотири інструменти»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Імена повністю з вихідних даних, с. 2: «відповідальна редакторка від Fojo»; Віктор Марчук — с. 27, «створений за образом головного редактора»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Після першого фактчеку переписано два близькі збіги з кейсбуком: «Коли файл прочитався погано, система не береться за чернетку» (с. 21) і «усі чотири проєкти пілотні або на ранньому етапі» (с. 20)"
+    }
+  ],
+  "titleEn": "How four newsrooms are testing artificial intelligence",
+  "excerptEn": "Sweden's Fojo Media Institute has described the experience of outlets in Ukraine, Moldova and Armenia and a Belarusian newsroom in exile. The casebook is free to download.",
+  "bodyMdEn": "Sweden's Fojo Media Institute has published a casebook on how media in Ukraine, Moldova and Armenia and Belarusian newsrooms in exile work with artificial intelligence.\n\nThe examples include a program that looks for news in official documents and a digital presenter that appears in videos instead of journalists, some of whom would be in danger if they showed their faces. From Experiment to Capability came out in November 2026. It can be downloaded free of charge in [English](https://fojo.se/dokument/Casebook_AI.pdf) and [Ukrainian](https://fojo.se/dokument/Casebook_UA.pdf). Its general editor is the Ukrainian media trainer [**Oleg Khomenok**](https://people.promedia.report/en/oleg-khomenok), and the responsible editor at Fojo is [**Veronika Menjoun**](https://people.promedia.report/en/veronika-menjoun).\n\nThe book centres on four tools:\n\n- 18000, a Ukrainian outlet in Cherkasy, a city in central Ukraine. A plugin in its content management system reads a published article and suggests posts for Telegram and Facebook. A post appears on social media only after a journalist agrees.\n- BAStv, Moldova. Civic Radar AI monitors official websites and points out which documents matter to the region. If a file has been read poorly, the system does not attempt a draft.\n- Ampop Media, Armenia. SmartFlow collects stories from local media, groups them by topic and prepares short summaries. Newsroom testing was planned from September 2026, and the casebook has no results yet.\n- BGmedia, a Belarusian outlet in exile. On screen is a digital presenter modelled on editor-in-chief [**Viktar Marchuk**](https://people.promedia.report/en/viktar-marchuk). This lets the newsroom do without a studio and keep off camera those journalists whose families in Belarus could suffer.\n\nThe authors caution that all four projects are pilots or at an early stage, and that the accounts come mostly from the newsrooms themselves. Whether Civic Radar AI saves time is not yet known: there is too little data to compare. BGmedia's account does not explain how the digital presenter is labelled or what viewers are told about it.\n\n==The casebook advises starting not with the technology but with work that is often repeated and takes too much time.== It is also worth deciding at once who checks the output and who will maintain the tool after the grant ends.\n\nNewsrooms find rules harder than tools. A 2025 [survey](https://cji.md/wp-content/uploads/2025/06/Studiul-de-necesitati-ale-mass-media_CJI_2025-1.pdf) by Moldova's Independent Journalism Center found that 67% of 101 media organisations use AI. Among those that do, only 12% have clear, working rules on it. In Ukraine, according to 2026 [data](https://ai-in-ukrainian-local-media-research.mediadevelopmentfoundation.org/) from the Media Development Foundation, 27.5% of the 40 local and niche newsrooms surveyed have written rules.\n\nFojo is part of Linnaeus University in Sweden. The institute has [worked](https://fojo.se/en/projects/eastern-europe-enhance-media-sustainability/) in Eastern Europe since the early 1990s, training journalists and supporting independent media. The casebook was funded by the Swedish Institute.\n\n---\n\n*Based on the Fojo casebook From Experiment to Capability.*\n\n*The team of 18000, an outlet in Cherkasy, Ukraine, January 2025. Photo: [18000](https://18000.com.ua/strichka-novin/xto-zavitav-i-shho-vidbuvalosya-na-dni-narodzhennya-cherkaskogo-media-18000-foto/).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Dört redaktsiya suniy zekânı nasıl sınay",
+  "excerptCrh": "İsveçniñ Fojo mediya institutı Ukrayina, Moldova, Ermenistan mediyalarınıñ ve muacirlikteki belarus redaktsiyasınıñ tecribesini tarif etti. Kitapnı bedava yüklemek mümkün.",
+  "bodyMdCrh": "İsveçniñ Fojo mediya institutı Ukrayina, Moldova, Ermenistan mediyaları ve muacirlikteki belarus redaktsiyaları suniy zekâ ile nasıl çalışqanı aqqında kitap çıqardı.\n\nMisaller arasında — resmiy vesiqalarda haber qıdırğan programma ve videoda jurnalistler yerine körüngen raqamlı alıp barıcı: jurnalistlerden bazılarına yüzüni köstermek telükeli. From Experiment to Capability («Tecribeden imkânğa») neşiri 2026 senesi noyabrde çıqtı. Onı [ukrain](https://fojo.se/dokument/Casebook_UA.pdf) ve [ingliz](https://fojo.se/dokument/Casebook_AI.pdf) tillerinde bedava yüklemek mümkün. Umumiy muarriri — mediya treneri [**Oleg Khomenok**](https://people.promedia.report/crh/oleg-khomenok), Fojo tarafından mesül muarriri — [**Veronika Menjoun**](https://people.promedia.report/crh/veronika-menjoun).\n\nNeşirniñ merkezinde dört alet bar:\n\n- 18000, Ukrayina (Cherkasy şeeri). Saytnı idare etüv sistemasındaki plagin derc etilgen maqaleni oquy ve Telegram ile Facebook içün yazılar teklif ete. Yazı sotsial ağlarda tek jurnalist razı olğan soñ peyda ola.\n- BAStv, Moldova. Civic Radar AI resmiy saytlarnı közete ve region içün qaysı vesiqalar müim olğanını köstere. Fayl yaramay oqulğan olsa, sistema qaralama yazmay.\n- Ampop Media, Ermenistan. SmartFlow yerli mediyalarnıñ materiallarını toplay, olarnı mevzularğa köre gruppalarğa bölüştire ve qısqa hulâsalar azırlay. Sistemanı redaktsiyada 2026 senesi sentâbrden sınamağa planlaştırğan ediler, kitapta daa neticeler yoq.\n- BGmedia, muacirlikteki belarus mediyası. Kadrda — baş muarrir [**Viktar Marchuk**](https://people.promedia.report/crh/viktar-marchuk)nıñ timsalinde yaratılğan raqamlı alıp barıcı. Böylece redaktsiya studiyasız çalışa ve Belaruste qorantaları zarar körip olacaq jurnalistlerni köstermey.\n\nMüellifler tenbiyeley: dört proyektniñ episi sınav ya da başlanğıç basamağında, olar aqqında ise eñ çoq redaktsiyalarnıñ özleri ikâye ete. Civic Radar AI vaqıtnı tasarruf etkeni daa belli degil: qıyaslamaq içün malümat az. BGmedia tarifi ise raqamlı alıp barıcı nasıl işaretlengenini ve seyircilerge onıñ aqqında ne aytılğanını añlatmay.\n\n==Kitap tehnologiyadan degil de, sıq tekrarlanğan ve pek çoq vaqıt alğan işten başlamağa tevsiye ete.== Neticeni kim teşkergenini ve grant bitken soñ aletke kim baqacağını da birden belgilemek kerek.\n\nRedaktsiyalarda qaideler meselesi aletlerden qıyınca. Moldovadaki Mustaqil jurnalistika merkeziniñ 2025 senesindeki [soravı](https://cji.md/wp-content/uploads/2025/06/Studiul-de-necesitati-ale-mass-media_CJI_2025-1.pdf) kösterdi ki, 101 mediya teşkilâtınıñ 67%-i suniy zekâ qullana. Onı qullanğanlar arasında tek 12%-niñ suniy zekâ boyunca açıq ve çalışqan qaideleri bar. Ukrayinada, Media Development Foundation teşkilâtınıñ 2026 senesindeki [malümatına](https://ai-in-ukrainian-local-media-research.mediadevelopmentfoundation.org/) köre, soralğan 40 yerli ve ihtisaslaşqan redaktsiyanıñ 27,5%-inde yazılı qaideler bar.\n\nFojo İsveçtaki Linney universiteti qaşında çalışa. İnstitut Şarqiy Avropada 1990-ncı seneleriniñ başından berli [çalışa](https://fojo.se/en/projects/eastern-europe-enhance-media-sustainability/): jurnalistlerni oquta ve mustaqil mediyalarnı destekley. Kitapnı İsveç institutı parağa temin etti.\n\n---\n\n*Fojo institutınıñ From Experiment to Capability kitabına köre.*\n\n*Cherkasy şeerindeki 18000 mediyasınıñ ekibi, 2025 senesi yanvar. Foto: [18000](https://18000.com.ua/strichka-novin/xto-zavitav-i-shho-vidbuvalosya-na-dni-narodzhennya-cherkaskogo-media-18000-foto/).*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2027-01-03T10:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-02T00:45:00+02:00",
+    "quote": "Окей, зробиш досьє на всіх цих людей? На Хоменка обов'язково",
+    "question": "Чи погоджуєте текст і фото №1 для публікації?",
+    "coverApproval": "/img/news/2027-01-02-komanda-18000.jpg — показано файлом у чаті (варіант 1) і в перегляді; відповідь: «Окей…»",
+    "factcheck": "2 проходи окремих агентів Claude: minor_fixes, minor_fixes (правки внесено)",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)"
+  }
+}

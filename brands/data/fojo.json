@@ -1,0 +1,59 @@
+{
+  "slug": "fojo",
+  "group": "intl",
+  "country": "Швеція",
+  "kind": "ngo",
+  "name": {
+    "uk": "Fojo",
+    "en": "Fojo Media Institute"
+  },
+  "sort": {
+    "uk": "Fojo",
+    "en": "Fojo"
+  },
+  "aliases": [
+    "Fojo Media Institute",
+    "Інститут Fojo"
+  ],
+  "type": {
+    "uk": "шведський інститут розвитку медіа",
+    "en": "Swedish media development institute"
+  },
+  "summary": {
+    "uk": "Інститут при Університеті Ліннея, який навчає журналістів і підтримує незалежні медіа у Швеції та світі.",
+    "en": "Institute at Linnaeus University that trains journalists and supports independent media in Sweden and worldwide."
+  },
+  "bio": {
+    "uk": "Fojo засновано 1972 року як інститут підвищення кваліфікації журналістів. Він працює при державному Університеті Ліннея у шведському Кальмарі, а з початку 1990-х — і за кордоном, зокрема у Східній Європі. Серед його партнерів в Україні — Інститут розвитку регіональної преси.\n\nУ листопаді 2026 року Fojo видав кейсбук «Від експерименту до спроможності» про штучний інтелект у медіа України, Молдови, Вірменії та білоруських редакціях у вигнанні."
+  },
+  "facts": [
+    [
+      "Засновано",
+      "1972"
+    ],
+    [
+      "Розташування",
+      "Кальмар, Швеція"
+    ]
+  ],
+  "website": "https://fojo.se/en/",
+  "sources": [
+    {
+      "title": "Fojo: This is Fojo",
+      "url": "https://fojo.se/en/about/"
+    },
+    {
+      "title": "Університет Ліннея: інтерв'ю з директором Fojo, 2024",
+      "url": "https://lnu.se/en/meet-linnaeus-university/current/news/2024/hi-there-paul-rapacioli/"
+    },
+    {
+      "title": "Fojo: проєкт у Східній Європі",
+      "url": "https://fojo.se/en/projects/eastern-europe-enhance-media-sustainability/"
+    },
+    {
+      "title": "ProMedia: Як чотири редакції випробовують штучний інтелект",
+      "url": "https://news.promedia.report/article/yak-chotyry-redaktsii-vyprobovuiut-shtuchnyi-intelekt"
+    }
+  ],
+  "updated": "2027-01-02"
+}
