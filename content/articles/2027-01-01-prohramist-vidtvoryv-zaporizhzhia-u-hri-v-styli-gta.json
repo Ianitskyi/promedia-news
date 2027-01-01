@@ -1,0 +1,69 @@
+{
+  "slug": "prohramist-vidtvoryv-zaporizhzhia-u-hri-v-styli-gta",
+  "title": "Програміст відтворив рідне Запоріжжя у грі в стилі GTA",
+  "excerpt": "Місто, яким автор пам'ятає його у 2015–2016 роках, ШІ-агенти відтворили приблизно за два тижні. Грати можна безкоштовно у браузері.",
+  "bodyMd": "Програміст, який виріс у Запоріжжі й понад вісім років живе в Ізраїлі, за допомогою штучного інтелекту створив [безкоштовну браузерну гру](https://vltansky.com/zp/) про рідне місто.\n\n**Влад Танський** показав Запоріжжя таким, яким пам'ятає його у 2015–2016 роках, [розповів він виданню «Суспільне Культура»](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/). Містом можна їздити, як у серії Grand Theft Auto (GTA), або гуляти пішки, самому чи з друзями. В [основному файлі мапи](https://github.com/vltansky/zp/blob/ee71bf28c02fa821b6523fe720221d71e18f05ca/data/city.json) на 1 січня понад 41 тисяча будівель. Є в грі й ДніпроГЕС, острів Хортиця та площа Олександра Поляка.\n\nЗапоріжжя — сьоме за розміром місто України, стоїть на Дніпрі. До лінії фронту звідси щонайменше 20 кілометрів, росіяни щодня б'ють по місту авіабомбами й дронами, [писала CNN](https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl) 23 грудня.\n\nПан Влад щодня бачив відео наслідків російських обстрілів і дедалі частіше згадував місто. У середині грудня він вирішив перевірити, чи зможе ШІ відтворити його будинок. Автор вагався, чи доречна така гра зараз, але друзі почали нею ділитися, і він відкрив її для всіх. ==«Мене здивувало, скільки людей, які виїхали із Запоріжжя через війну, сумують за містом так само, як і я»==, — каже він.\n\nУ грі є й особисте: кіт автора у вікні його квартири та кафе «Думка», де друзі можуть зустрітися й цокнутися віртуальними келихами.\n\nКод писали ШІ-агенти — програми, які самостійно виконують завдання. За два тижні вийшло близько 130 тисяч рядків. Найчастіше пан Влад користувався моделлю Astra від OpenAI. Працював він і з іншими ШІ-моделями, зокрема Opus і Neon. OpenAI пан Влад представляє в Ізраїлі як амбасадор.\n\n![Червоно-сині гойдалки в Балці, кадр із гри](/img/news/hra-zaporizhzhia-hoidalky-balka.jpg)\n*Гойдалки в Балці, місцині в запорізькому парку Трудової слави. Кадр із гри «Запоріжжя». Зображення: [Влад Танський / GitHub](https://github.com/vltansky/zp).*\n\nОснову мапи взяли з OpenStreetMap — відкритої мапи, яку наповнюють волонтери. Деталі відновлювали за старими фото, панорамами вулиць і спогадами автора. Щоб змоделювати гойдалки в Балці, агент переглянув старі відео з парку кадр за кадром.\n\nКод гри [відкритий](https://github.com/vltansky/zp). Зайти можна і з телефона, але на комп'ютері вона працює краще.\n\n---\n\n*За матеріалами [«Суспільне Культура»](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/), [CNN](https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl) та [сторінки гри на GitHub](https://github.com/vltansky/zp).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "cover": {
+    "url": "/img/news/hra-zaporizhzhia-dniprohes-zyma.jpg",
+    "sourceUrl": "https://github.com/vltansky/zp/blob/main/public/lobby/dam-winter.webp",
+    "licence": "кадр із гри, використано в новині про цю гру",
+    "alt": "Засніжений берег Дніпра й освітлена гребля ДніпроГЕС, кадр із відеогри",
+    "caption": {
+      "uk": "Дніпровська ГЕС узимку. Кадр із гри «Запоріжжя». Зображення: [Влад Танський / GitHub](https://github.com/vltansky/zp).",
+      "en": "The Dnipro hydroelectric power station in winter. A frame from the game “Zaporizhzhia”. Image: [Vlad Tansky / GitHub](https://github.com/vltansky/zp).",
+      "crh": "Qışta Dnipro GES. «Zaporijjya» oyunından kadr. Resim: [Vlad Tanskıy / GitHub](https://github.com/vltansky/zp)."
+    },
+    "altEn": "Snowy bank of the Dnipro and the lit dam of the Dnipro hydroelectric power station, a frame from a video game",
+    "altCrh": "Dnipro özeniniñ qarlı yalısı ve Dnipro GES-niñ yarıqlanğan barajı, video oyundan kadr"
+  },
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v1",
+  "tags": [
+    "Новини",
+    "відеоігри",
+    "штучний інтелект"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«понад 41 тисяча будівель» (41 656 у data/city.json), «близько 130 тисяч рядків», «понад вісім років живе в Ізраїлі» — https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/; відкритий код і OpenStreetMap — https://github.com/vltansky/zp; гра відкривається — https://vltansky.com/zp/; «щонайменше 20 кілометрів» — https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Запоріжжя таким, яким пам'ятає його у 2015–2016 роках» — зі слів автора, а не як точна копія міста"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Ексклюзивна розмова з автором — https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/; репозиторій автора — https://github.com/vltansky/zp"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено «сьоме за розміром місто України», «програми, які самостійно виконують завдання» і зв'язок автора з OpenAI: «представляє в Ізраїлі як амбасадор»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Влад Танський» — https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/; Vlad Tansky у файлі NOTICE — https://github.com/vltansky/zp"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок не сильніший за текст: «показав Запоріжжя таким, яким пам'ятає його»"
+    }
+  ],
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T10:42:00+02:00",
+    "quote": "Давай",
+    "coverQuote": "«Давай» — відповідь на запитання «Погоджуєте текст новини про гру «Запоріжжя» й обидва зображення для публікації на news.promedia.report?»; зображення: hra-zaporizhzhia-dniprohes-zyma.jpg, hra-zaporizhzhia-hoidalky-balka.jpg",
+    "session": "https://claude.ai/code/cse_01Xiv7Eh2Nf9BNQpVDw8DCZT"
+  },
+  "titleEn": "Programmer recreates his Ukrainian home city of Zaporizhzhia in a GTA-style game",
+  "excerptEn": "AI agents rebuilt the city as its creator remembers it from 2015–2016 in about two weeks. The game is free to play in a browser.",
+  "bodyMdEn": "A programmer who grew up in Zaporizhzhia, a city in Ukraine, and has lived in Israel for more than eight years has used artificial intelligence to build a [free browser game](https://vltansky.com/zp/) about his hometown.\n\n**Vlad Tansky** shows Zaporizhzhia the way he remembers it from 2015–2016, [he told the Ukrainian outlet Suspilne Kultura](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/). Players can drive around the city, as in the Grand Theft Auto (GTA) series, or explore it on foot, alone or with friends. The [main map file](https://github.com/vltansky/zp/blob/ee71bf28c02fa821b6523fe720221d71e18f05ca/data/city.json) contained more than 41,000 buildings as of 1 January. The game also features the Dnipro hydroelectric power station, Khortytsia Island and Oleksandr Poliak Square.\n\nZaporizhzhia is Ukraine's seventh-largest city and stands on the Dnipro River. The front line is at least 20 kilometres away, and Russian forces strike the city daily with glide bombs and drones, [CNN reported](https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl) on 23 December.\n\nEvery day Tansky saw videos of the aftermath of Russian attacks, and he found himself thinking about the city more and more often. In mid-December he decided to test whether AI could recreate his home. He was unsure whether such a game was appropriate now, but his friends began sharing it and he opened it to everyone. ==“I was surprised by how many people who left Zaporizhzhia because of the war miss the city just as much as I do,”== he says.\n\nThere are personal touches too: the author's cat in the window of his apartment, and the Dumka café, where friends can meet and clink virtual glasses.\n\nThe code was written by AI agents, programs that carry out tasks on their own. In two weeks they produced about 130,000 lines. Tansky mostly used OpenAI's Astra model. He also worked with other AI models, including Opus and Neon. He represents OpenAI in Israel as an ambassador.\n\n![Red and blue swings in Balka, a frame from the game](/img/news/hra-zaporizhzhia-hoidalky-balka.jpg)\n*Swings in Balka, a spot in Zaporizhzhia's Trudovoi Slavy Park. A frame from the game “Zaporizhzhia”. Image: [Vlad Tansky / GitHub](https://github.com/vltansky/zp).*\n\nThe map is based on OpenStreetMap, an open map maintained by volunteers. Details were restored from old photos, street panoramas and the author's own memories. To model the swings in Balka, an agent went through old videos from the park frame by frame.\n\nThe game's code is [open](https://github.com/vltansky/zp). It can be opened on a phone, but it runs better on a computer.\n\n---\n\n*Based on reporting by [Suspilne Kultura](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/) and [CNN](https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl), and on [the game's GitHub page](https://github.com/vltansky/zp).*\n\n*This text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinalı programmacı doğmuş şeeri Zaporijjyanı GTA uslûbindeki oyunda canlandırdı",
+  "excerptCrh": "Süniy zekâ agentleri şeerni müellif 2015–2016 seneleri hatırlağanı kibi eki afta içinde yarattı. Oyunnı brauzerde parasız oynamaq mümkün.",
+  "bodyMdCrh": "Ukrayinanıñ Zaporijjya şeerinde ösken ve sekiz yıldan ziyade İsrailde yaşağan programmacı süniy zekâ yardımınen doğmuş şeeri aqqında [parasız brauzer oyunını](https://vltansky.com/zp/) yarattı.\n\n**Vlad Tanskıy** Zaporijjyanı 2015–2016 seneleri hatırlağanı kibi kösterdi, dep [ikâye etti o «Suspilne Kultura» neşirine](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/). Şeerde Grand Theft Auto (GTA) seriyasındaki kibi maşinanen yürmek ya da cayav kezmek mümkün, yalıñız ya da dostlarnen. 1 yanvarğa köre [haritanıñ esas faylında](https://github.com/vltansky/zp/blob/ee71bf28c02fa821b6523fe720221d71e18f05ca/data/city.json) 41 biñden ziyade bina bar. Oyunda Dnipro GES, Hortıtsâ adası ve Oleksandr Polâk meydanı da bar.\n\nZaporijjya – Ukrayinanıñ büyükligi boyunca yedinci şeeri, Dnipro özeniniñ yalısında yerleşe. Cenk sızığı şeerden eñ azından 20 kilometr uzaqta, rusiyeliler er kün şeerge aviabombalar ve dronlarnen ura, dep [yazdı CNN](https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl) 23 dekabrde.\n\nVlad bey er kün Rusiye ateşleriniñ aqibetleri aqqında videolarnı köre ve şeerni daa sıq hatırlay edi. Dekabrniñ ortasında o, süniy zekâ onıñ evini yaratıp olacağını teşkermege qarar berdi. Müellif şimdi böyle oyun yerinde olğanından şübelene edi, amma dostları onı paylaşıp başladı, ve o oyunnı er kes içün açtı. ==«Cenk sebebinden Zaporijjyadan ketken ne qadar çoq adam şeerni men kibi sağınğanı meni şaşırttı»==, – dey o.\n\nOyunda şahsiy şeyler de bar: müellifniñ mışığı öz dairesiniñ penceresinde ve dostlar körüşip, virtual qadelerni toquştırıp olğan «Dumka» qavehanesi.\n\nKodnı süniy zekâ agentleri – vazifelerni özbaşına becergen programmalar yazdı. Eki afta içinde 130 biñge yaqın satır çıqtı. Vlad bey eñ çoq OpenAI şirketiniñ Astra modelini qullandı. O, başqa süniy zekâ modellerinen de, şu cümleden Opus ve Neon ile çalıştı. Vlad bey İsrailde OpenAI şirketini ambassador olaraq temsil ete.\n\n![Balkadaki qırmızı-mavı salıncaqlar, oyundan kadr](/img/news/hra-zaporizhzhia-hoidalky-balka.jpg)\n*Zaporijjyanıñ Trudova Slava parkındaki Balka degen yerde salıncaqlar. «Zaporijjya» oyunından kadr. Resim: [Vlad Tanskıy / GitHub](https://github.com/vltansky/zp).*\n\nHaritanıñ temeli OpenStreetMap-tan alındı – bu gönülliler toldurğan açıq haritadır. Tafsilâtlar eski fotoresimler, soqaq panoramaları ve müellifniñ hatıraları boyunca tiklendi. Balkadaki salıncaqlarnı modellemek içün agent parktan eski videolarnı kadr-kadr baqıp çıqtı.\n\nOyunnıñ kodı [açıq](https://github.com/vltansky/zp). Oña telefondan da kirmek mümkün, amma kompyuterde o daa yahşı çalışa.\n\n---\n\n*[«Suspilne Kultura»](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/), [CNN](https://edition.cnn.com/2026/12/23/europe/russian-bombardment-zaphorizhzhia-ukraine-intl) ve [oyunnıñ GitHub saifesi](https://github.com/vltansky/zp) malümatlarına köre.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2027-01-02T16:00:00+02:00"
+}
