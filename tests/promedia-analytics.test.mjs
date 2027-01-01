@@ -153,22 +153,13 @@ test('opt-out cookie stops GA on every subdomain', () => {
   assert.equal(window.ProMediaAnalytics.isEnabled(), false);
 });
 
-test('notice waits while another network popup is open', () => {
-  const blocked = run({href: 'https://atlas.promedia.report/', metas: {}, popupOpen: true});
-  assert.equal(blocked.notice, undefined);
-  assert.equal(blocked.scripts.length, 1, 'analytics itself is not delayed');
-});
-
-test('notice is shown once, in the page language, and opt-out writes a domain-wide cookie', () => {
+test('no pop-up notice; opt-out writes a domain-wide cookie', () => {
   const first = run({href: 'https://atlas.promedia.report/en/', lang: 'en'});
-  assert.ok(first.notice, 'notice shown on first visit');
-  assert.equal(first.notice.attrs['aria-label'], 'Analytics notice');
+  assert.equal(first.notice, undefined, 'no notice (decision 01.01.2027)');
+  assert.equal(first.scripts.length, 1);
   first.window.ProMediaAnalytics.optOut();
   assert.ok(first.cookies.some((c) => /^pm_analytics=denied;.*Domain=promedia\.report/.test(c)));
   assert.ok(first.cookies.some((c) => /^_ga=; Max-Age=0/.test(c)));
-  const later = run({href: 'https://atlas.promedia.report/', cookie: 'pm_analytics_notice=1'});
-  assert.equal(later.notice, undefined);
-  assert.equal(later.scripts.length, 1);
 });
 
 test('private links never reach Google Analytics', () => {
@@ -211,36 +202,11 @@ test('in-app navigation sends one cleaned page_view per new address', () => {
   assert.equal(views[1][2].page_referrer, 'https://events.promedia.report/e/winter-school');
 });
 
-test('Google signals stay off without a separate yes to age and gender', () => {
-  const signals = (cookie) => run({href: 'https://news.promedia.report/', cookie}).calls.find((c) => c[0] === 'config')[2];
-  assert.equal(signals('').allow_google_signals, false);
-  assert.equal(signals('pm_analytics=granted; pm_analytics_notice=1').allow_google_signals, false, 'consent to analytics is not consent to demographics');
-  assert.equal(signals('pm_analytics_demo=denied').allow_google_signals, false);
-  const yes = signals('pm_analytics_demo=granted; pm_analytics_notice=1');
-  assert.equal(yes.allow_google_signals, true);
-  assert.equal(yes.allow_ad_personalization_signals, false, 'ads personalization is never enabled');
-});
-
-test('notice buttons store the answer, opt-out withdraws the demographics consent', () => {
-  const buttons = (r) => r.notice.children[1].children;
-  const a = run({href: 'https://news.promedia.report/'});
-  assert.equal(buttons(a).length, 3);
-  buttons(a)[0].onclick();
-  assert.ok(a.cookies.some((c) => /^pm_analytics_demo=granted;.*Domain=promedia\.report/.test(c)));
-  const b = run({href: 'https://news.promedia.report/'});
-  buttons(b)[1].onclick();
-  assert.ok(b.cookies.some((c) => /^pm_analytics_demo=denied/.test(c)));
-  const c = run({href: 'https://news.promedia.report/', cookie: 'pm_analytics_demo=granted'});
-  c.window.ProMediaAnalytics.optOut();
-  assert.ok(c.cookies.some((x) => /^pm_analytics_demo=denied/.test(x)));
-});
-
-test('every language has all notice texts', () => {
-  for (const l of ['uk', 'en', 'crh', 'de', 'pl', 'fr', 'ja']) {
-    const r = run({href: 'https://news.promedia.report/' + (l === 'uk' ? '' : l + '/'), lang: l});
-    const [p, actions] = r.notice.children;
-    assert.ok(!p.textContent.includes('undefined'), l);
-    for (const b of actions.children) assert.ok(b.textContent, l);
+test('Google signals and ads personalization are always off', () => {
+  const cfg = (cookie) => run({href: 'https://news.promedia.report/', cookie}).calls.find((c) => c[0] === 'config')[2];
+  for (const c of ['', 'pm_analytics=granted', 'pm_analytics_demo=granted; pm_analytics_notice=1']) {
+    assert.equal(cfg(c).allow_google_signals, false, c);
+    assert.equal(cfg(c).allow_ad_personalization_signals, false, c);
   }
 });
 
