@@ -1,0 +1,84 @@
+{
+  "slug": "u-frantsii-vykraly-dani-mazhe-157-tysiach-vlasnykiv-presovykh-akauntiv",
+  "title": "У Франції викрали дані майже 157 тисяч користувачів системи посвідчень преси",
+  "excerpt": "Підозрюваному 19 років, його судитимуть у лютому. Подати заявку на посвідчення онлайн поки не можна.",
+  "bodyMd": "У Франції хакерська атака на комісію, яка видає журналістам посвідчення преси, зачепила 156 839 акаунтів. Підозрюваного, 19-річного чоловіка, судитимуть у Парижі 11 лютого.\n\nКомісія дізналася про злам 21 грудня 2026 року й того ж дня [закрила доступ до своєї онлайн-платформи](https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/). Викрали імена, контакти й фотографії. Банківських даних атака не торкнулася. Витік стосується всіх, хто має особистий кабінет на платформі, зокрема журналістів на пенсії та людей без посвідчення.\n\nПідозрюваного [затримали 22 грудня в місті Тур](https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-afp-e44b692142ac8e1d449d5b225722a59c3f6c5778), повідомило агентство AFP. Прокуратура Парижа підозрює, що він [виклав базу на форумі кіберзлочинців](https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/).\n\nОнлайн-платформа, через яку подають заявки на посвідчення, [досі закрита](https://ccijp.fr/vol-de-donnees-precautions-et-consignes-de-securite/). ==Коли вона запрацює, невідомо==: спершу має завершитися перевірка безпеки. Комісія просить журналістів остерігатися фішингу та перевіряти через знайомі контакти, хто саме їм пише чи телефонує.\n\nМіжнародна організація «Репортери без кордонів» [попереджає](https://rsf.org/en/france-rsf-takes-legal-action-over-theft-journalists-personal-data-and-doxxing-following-suspected), що через витік журналістам можуть погрожувати, а фізичних нападів теж не можна виключити. Вона радить змінити паролі, увімкнути двофакторну автентифікацію і зберігати докази погроз. 21 грудня організація оголосила, що звертається до правосуддя через викрадення й розголошення даних.\n\n---\n\n*Логотип французької Комісії з посвідчень професійних журналістів. Зображення: CCIJP.*\n\n*За матеріалами Комісії з посвідчень професійних журналістів, AFP і «Репортерів без кордонів».*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Франція",
+    "Репортери без кордонів",
+    "цифрова безпека"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v2",
+  "cover": {
+    "url": "/img/news/ccijp-logo.jpg",
+    "sourceUrl": "https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/",
+    "licence": "логотип організації, про яку новина",
+    "alt": "Логотип французької комісії, яка видає посвідчення преси",
+    "caption": {
+      "uk": "Логотип французької Комісії з посвідчень професійних журналістів. Зображення: CCIJP.",
+      "en": "Logo of the French Commission for the Identity Card of Professional Journalists. Image: CCIJP.",
+      "crh": "Frantsiya Profesional gazetecilerniñ vesiqaları komissiyasınıñ logotipi. Resim: CCIJP."
+    },
+    "altEn": "Logo of the French commission that issues press cards",
+    "altCrh": "Matbuat vesiqalarını bergen frantsız komissiyasınıñ logotipi"
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«156 839 акаунтів» — https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/; «судитимуть у Парижі 11 лютого» — https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/; «затримали 22 грудня» — https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-afp-e44b692142ac8e1d449d5b225722a59c3f6c5778"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Провину не встановлено: «Прокуратура Парижа підозрює, що він»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Обидва комюніке — із сайту комісії: https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/ , https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що за комісія: «яка видає журналістам посвідчення преси»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Ім'я підозрюваного не наводимо: «Підозрюваного, 19-річного чоловіка»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказано своїми словами: «Викрали імена, контакти й фотографії»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«майже 157 тисяч користувачів» — 156 839 акаунтів, https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/"
+    }
+  ],
+  "titleEn": "Data of almost 157,000 users of France's press card system stolen",
+  "excerptEn": "The suspect is 19 and will stand trial in February. Online applications for press cards are closed for now.",
+  "bodyMdEn": "A cyberattack on the French commission that issues press cards to journalists has affected 156,839 accounts. The suspect, a 19-year-old man, will stand trial in Paris on 11 February.\n\nThe commission learned of the breach on 21 December 2026 and [closed access to its online platform](https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/) the same day. Names, contact details and photographs were stolen. Bank details were not affected. The breach concerns everyone with a personal account on the platform, including retired journalists and people without a press card.\n\nThe suspect was [detained on 22 December in the city of Tours](https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-afp-e44b692142ac8e1d449d5b225722a59c3f6c5778), AFP reported. The Paris prosecutor's office suspects that he [posted the database on a cybercrime forum](https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/).\n\nThe online platform for press card applications [is still closed](https://ccijp.fr/vol-de-donnees-precautions-et-consignes-de-securite/). ==It is not known when it will reopen==: a security audit has to be completed first. The commission is asking journalists to beware of phishing and to check through familiar contacts who is really writing or calling.\n\nThe international organisation Reporters Without Borders [warns](https://rsf.org/en/france-rsf-takes-legal-action-over-theft-journalists-personal-data-and-doxxing-following-suspected) that the leak could expose journalists to threats and that physical attacks cannot be ruled out either. It advises changing passwords, switching on two-factor authentication and keeping evidence of threats. On 21 December the organisation announced that it was taking legal action over the theft and disclosure of the data.\n\n---\n\n*Logo of the French Commission for the Identity Card of Professional Journalists. Image: CCIJP.*\n\n*Based on the Commission for the Identity Card of Professional Journalists, AFP and Reporters Without Borders.*\n\n*This text was generated automatically to a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Frantsiyada matbuat vesiqaları sistemasınıñ 157 biñge yaqın qullanıcısınıñ malümatları hırsızlandı",
+  "excerptCrh": "Şübelengen şahıs 19 yaşında, onı fevralde mahkeme etecekler. Vesiqa içün onlayn ariza bermek şimdilik mümkün degil.",
+  "bodyMdCrh": "Frantsiyada gazetecilerge matbuat vesiqalarını bergen komissiyağa yapılğan haker ücümi 156 839 akkauntqa toqundı. Şübelengen 19 yaşındaki adamnı 11 fevralde Parijde mahkeme etecekler.\n\nKomissiya ücüm aqqında 2026 senesi dekabrniñ 21-nde bildi ve aynı künü [onlayn platformasını qapattı](https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/). Adlar, bağlantı malümatları ve fotolar hırsızlandı. Bank malümatlarına ücüm toqunmadı. Malümat sızması platformada şahsiy kabineti olğan er kesge, cümleden tekaütteki gazetecilerge ve vesiqası olmağan insanlarğa ait.\n\nŞübelengen şahısnı [22 dekabrde Tur şeerinde tuttılar](https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-afp-e44b692142ac8e1d449d5b225722a59c3f6c5778), dep bildirdi AFP agentligi. Parij prokuraturası onıñ malümat bazasını [kibercinayetçiler forumında derc etkeninden](https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/) şübelene.\n\nVesiqa içün ariza berilgen onlayn platforma [ale daa qapalı](https://ccijp.fr/vol-de-donnees-precautions-et-consignes-de-securite/). ==Onıñ ne vaqıt çalışıp başlaycağı belli degil==: başta telükesizlik teşkerüvi bitmek kerek. Komissiya gazetecilerden fişingden saqınmağa ve kim yazğanını ya da telefon etkenini belli bağlantılar vastasınen teşkermege rica ete.\n\nHalqara «Sıñırsız muhbirler» teşkilâtı bu sebepten gazetecilerge tehdit etilmesi mümkün olğanını, cismaniy ücümlerni de inkâr etmek mümkün degilini [tenbiley](https://rsf.org/en/france-rsf-takes-legal-action-over-theft-journalists-personal-data-and-doxxing-following-suspected). Teşkilât parollerni deñiştirmege, eki faktorlı autentifikatsiyanı açmağa ve tehditlerniñ delillerini saqlamağa tevsiye ete. 21 dekabrde teşkilât malümatlarnıñ hırsızlanması ve derc etilmesi sebebinden mahkemege muracaat etecegini ilân etti.\n\n---\n\n*Frantsiya Profesional gazetecilerniñ vesiqaları komissiyasınıñ logotipi. Resim: CCIJP.*\n\n*Profesional gazetecilerniñ vesiqaları komissiyası, AFP ve «Sıñırsız muhbirler» materialları esasında.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "urgent": true,
+  "publishAt": "2027-01-01T12:45:00+02:00",
+  "decision": "Andrii Ianitskyi",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T11:17:00+02:00",
+    "quote": "3 публікуй",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "urgentQuote": "Все публікуй без черги з інтервалом 30 хв"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T11:17:00+02:00",
+    "quote": "3 публікуй",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "shown": "ccijp-logo.jpg, у зверстаному перегляді, посилання надіслано 01.01.2027"
+  }
+}
