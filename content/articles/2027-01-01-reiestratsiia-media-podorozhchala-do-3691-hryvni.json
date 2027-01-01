@@ -13,16 +13,16 @@
   "cardStyle": "image",
   "preparedAt": "2027-01-01",
   "cover": {
-    "url": "/img/news/2027-01-01-stiika-z-zhurnalamy-unsplash.jpg",
-    "sourceUrl": "https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k",
-    "licence": "Unsplash License",
-    "alt": "Стійка з кольоровими журналами, розкладеними рядами",
-    "altEn": "A rack with rows of colourful magazines",
-    "altCrh": "Sıra-sıra tizilgen renkli jurnallarnen stend",
+    "url": "/img/news/kiosk-presa-khreshchatyk-vitryny.jpg",
+    "sourceUrl": "https://www.facebook.com/orientirs/posts/pfbid0U6q3nP6FCDD9f5nCV4FmV7LnYoUUNaEt9STMQHcyAdw852b4r4rTZrdjhfkngTxZl",
+    "licence": "Фото з публічної сторінки Facebook (виняток за рішенням Андрія Яніцького); файл надіслав Андрій Яніцький 21.12.2026; кадровано 01.01.2027",
+    "alt": "Вітрини кіоска «Преса» з українськими журналами й кросвордами, біля віконця стоїть покупчиня",
+    "altEn": "Windows of a Ukrainian press kiosk with magazines and crosswords, a customer at the counter",
+    "altCrh": "Ukrain jurnalları ve krossvordlarnen «Presa» kioskınıñ vitrinaları, pencere ögünde alıcı qadın tura",
     "caption": {
-      "uk": "Ілюстративне фото: журнали на стійці. Фото: [Greg Bulla / Unsplash](https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k).",
-      "en": "Illustrative photo: magazines on a rack. Photo: [Greg Bulla / Unsplash](https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k).",
-      "crh": "İllüstrativ foto: stendde jurnallar. Foto: [Greg Bulla / Unsplash](https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k)."
+      "uk": "Кіоск преси на Хрещатику, 17 у Києві. У лютому 2025 року він зник. Фото: Facebook Сергія Чернявського.",
+      "en": "A press kiosk at 17 Khreshchatyk Street in Kyiv. It disappeared in February 2025. Photo: Serhii Cherniavskyi's Facebook.",
+      "crh": "Kyivde, Hreşçatık soqağı, 17-de matbuat kioskı. O, 2025 senesi fevralde ğayıp oldı. Foto: Serhiy Çernâvskıynıñ Facebook saifesi."
     }
   },
   "selfCheck": [
@@ -60,7 +60,7 @@
     }
   ],
   "decision": "Andrii Ianitskyi",
-  "revision": "2027-01-01-v4",
+  "revision": "2027-01-01-v5",
   "titleEn": "Registering a media outlet in Ukraine now costs more",
   "excerptEn": "The fee is tied to Ukraine's official subsistence minimum, so it has risen by almost 11% in a year. Online outlets register voluntarily.",
   "bodyMdEn": "Registering a media outlet in Ukraine costs 3,691 hryvnias (about $81) in 2027. That is 363 hryvnias (about $8), or almost 11%, more than [last year](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-2/).\n\nThe new fee was [published](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-u-2027-rotsi/) on 30 December by the National Council of Ukraine on Television and Radio Broadcasting, the state regulator that keeps the media register and issues broadcasting licences.\n\nUnder Ukraine's Law on Media, the fee equals the {{subsistence minimum::An amount set every year in Ukraine's state budget law. Child support and some types of state assistance, among other payments, depend on it.}} for working-age people as of 1 January of the year in which the application is filed. ==So the sum depends only on this figure: no separate decision by the regulator is needed to change it.==\n\nThe same fee is [charged](https://nrada.gov.ua/pozakonkursna-litsenziya/) for changes to the register. The money goes to the state budget, and proof of payment is submitted together with the application.\n\nOnline outlets register if they wish. Print publications must register for as long as Russia has the status of an aggressor state under Ukrainian law, and for five years after that status is lifted, the regulator [explains](https://nrada.gov.ua/natsionalna-rada-nadaye-roz-yasnennya-shhodo-vprovadzhennya-zakonu-pro-media/).\n\n[Read also: Scanwords, crosswords, recipes and other media registered with Ukraine's regulator](https://news.promedia.report/en/article/skanvordy-krosvordy-retsepty-ta-inshi-zareiestrovani-v-natsradi-media)\n\n---\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
