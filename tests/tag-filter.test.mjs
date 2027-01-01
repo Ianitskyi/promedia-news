@@ -7,12 +7,12 @@ const source = readFileSync(new URL("../src/routes/public.js", import.meta.url),
   .replace(/^import .*?;\s*/gm, "").replace(/export /g, "");
 import { STORIES } from "../src/data/stories.js";
 import { BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo } from "../src/data/blogs.js";
-import { READING_PREVIEW_PATH, withReadingBlock } from "../src/lib/readingPreview.js";
+import { withFrontLayout } from "../src/lib/reading.js";
 const { PRACTICE_TOPICS, viewsVisible } = await import("../src/lib/render.js");
 const { pinActiveSql, pinnedAtSelectSql } = await import("../src/lib/pinning.js");
 const { legacyNewsPath } = await import("../src/lib/legacyNews.js");
-const route = new Function("renderHomepage", "ukrainianTypographyReplacer", "PRACTICE_TOPICS", "viewsVisible", "pinActiveSql", "pinnedAtSelectSql", "legacyNewsPath", "STORIES", "BLOG_AUTHORS", "BLOG_TAG", "blogFor", "blogRepliesTo", "READING_PREVIEW_PATH", "withReadingBlock", source + "; return handlePublicRoute;")(
-  ({ articles }) => `<html>${articles.length}</html>`, (_key, value) => value, PRACTICE_TOPICS, viewsVisible, pinActiveSql, pinnedAtSelectSql, legacyNewsPath, STORIES, BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo, READING_PREVIEW_PATH, withReadingBlock);
+const route = new Function("renderHomepage", "ukrainianTypographyReplacer", "PRACTICE_TOPICS", "viewsVisible", "pinActiveSql", "pinnedAtSelectSql", "legacyNewsPath", "STORIES", "BLOG_AUTHORS", "BLOG_TAG", "blogFor", "blogRepliesTo", "withFrontLayout", source + "; return handlePublicRoute;")(
+  ({ articles }) => `<html>${articles.length}</html>`, (_key, value) => value, PRACTICE_TOPICS, viewsVisible, pinActiveSql, pinnedAtSelectSql, legacyNewsPath, STORIES, BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo, withFrontLayout);
 const longTag = "журналістські розслідування";
 const article = {
   id: 1, slug: "test", title: "Новина", title_en: "News", title_crh: "Haber", title_de: "Nachricht", excerpt_de: "Beschreibung", title_pl: "Wiadomość", excerpt_pl: "Opis", title_fr: "Actualité", excerpt_fr: "Description", title_ja: "ニュース", excerpt_ja: "説明",

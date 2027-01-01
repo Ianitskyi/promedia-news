@@ -1,14 +1,4 @@
-// Перегляд блоку «Що читаємо» на живій головній (прохання Андрія Яніцького, 01.01.2027, 14:26).
-// Сторінка /pereglyad/shcho-chytaiemo/ — копія головної з блоком: noindex, без посилань із сайту.
-// На звичайній головній блоку немає, доки вигляд не погоджено. Після рішення модуль або переноситься
-// в постійний рендер, або видаляється разом із маршрутом у src/routes/public.js.
-export const READING_PREVIEW_PATH = "/pereglyad/shcho-chytaiemo/";
-
-const ITEMS = [
-  { title: "Найкращі проєкти журналістики даних 2026 року. Вибір редакторки", source: "GIJN", lang: "англійською", url: "https://gijn.org/stories/2026-editors-picks-data-journalism/" },
-  { title: "Міхал Фуя став журналістом року. Анджей Почобут — журналіст тридцятиліття", source: "Press.pl", lang: "польською", url: "https://www.press.pl/tresc/96315,michal-fuja-zostal-dziennikarzem-roku-2026_-andrzej-poczobut-z-tytulem-dziennikarza-xxx-lecia" },
-  { title: "Як 2026 рік змінив журналістику. Висновки Інституту Reuters", source: "Reuters Institute", lang: "англійською", url: "https://reutersinstitute.politics.ox.ac.uk/news/how-2026-shaped-journalism-insights-reuters-institutes-work" }
-];
+import { READING, READING_DAYS } from "../data/reading.js";
 
 const STYLE = `<style>
 .reading{background:#FEF3E8;border-radius:16px;padding:20px 20px 6px;box-sizing:border-box;font-family:var(--sans);color:#0D0C5C}
@@ -28,21 +18,22 @@ const STYLE = `<style>
 .feed-lead{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));grid-template-rows:auto 1fr;gap:20px}
 .feed-lead>*{grid-column:3}
 .feed-lead>.reading-lead{grid-column:1/3;grid-row:1/3}
-.feed-lead>.feed-lead-side{grid-row:1}
+.feed-lead>.feed-lead-side{grid-row:1;align-self:start}
 .feed-lead>.reading-side{grid-row:2;align-self:start}
-.feed-lead .feed-lead-media{aspect-ratio:4/3}
-.feed-lead .feed-lead-title{font-size:clamp(26px,2.5vw,34px)}
-.feed-lead .feed-lead-excerpt{font-size:18px}
-.feed-lead-side .feed-lead-item:not(.feed-lead-item--pinned){padding:10px 0}
-.feed-lead>.feed-lead-side{padding:16px 20px}
-.feed-lead>.feed-lead-side .feed-lead-item:last-child{border-bottom:0;padding-bottom:0}
-.reading-side .reading{padding:16px 20px 4px}
-.reading-side .reading-item{padding:10px 0;gap:4px}
+.has-reading .feed-lead-media{aspect-ratio:4/3}
+.has-reading .feed-lead-title{font-size:clamp(26px,2.5vw,34px)}
+.has-reading .feed-lead-excerpt{font-size:18px}
+.has-reading .feed-lead-side .feed-lead-item:not(.feed-lead-item--pinned){padding:10px 0}
+.has-reading>.feed-lead-side{padding:16px 20px}
+.has-reading>.feed-lead-side .feed-lead-item:last-child{border-bottom:0;padding-bottom:0}
+.has-reading .reading-side .reading{padding:16px 20px 4px}
+.has-reading .reading-side .reading-item{padding:10px 0;gap:4px}
 }
 </style>`;
 
-const block = () => `<section class="reading" aria-label="Що читаємо"><h2 class="reading-title">Що читаємо</h2>${ITEMS.map(i =>
-  `<a class="reading-item" href="${i.url}" target="_blank" rel="noopener"><b>${i.title}</b><span>${i.source} (${i.lang})</span></a>`).join("")}</section>`;
+const esc = (v) => String(v).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+const block = (items) => `<section class="reading" aria-label="Що читаємо"><h2 class="reading-title">Що читаємо</h2>${items.map(i =>
+  `<a class="reading-item" href="${esc(i.url)}" target="_blank" rel="noopener"><b>${esc(i.title)}</b><span>${esc(i.source)} (${esc(i.lang)})</span></a>`).join("")}</section>`;
 
 const PHONE_AFTER = 6; // на телефоні — після шостої новини (Андрій Яніцький, 01.01.2027, 14:39)
 
@@ -53,12 +44,20 @@ function slot(list, n, item) {
   return list.indexOf("</ol>");
 }
 
-export function withReadingBlock(markup) {
+// Блок показуємо лише українською (заголовки перекладено українською) і лише поки добірка свіжа.
+export function freshReading(lang, now = Date.now(), reading = READING) {
+  const age = now - Date.parse(`${reading.updated}T00:00:00+02:00`);
+  return lang === "uk" && age < READING_DAYS * 86400000 ? reading.items.slice(0, 3) : [];
+}
+
+// Перша сторінка: головна новина на дві колонки сітки, у третій — заголовки й «Що читаємо».
+export function withFrontLayout(markup, lang, now) {
+  const items = freshReading(lang, now);
   const start = markup.indexOf('<aside class="feed-lead-side"');
   const end = markup.indexOf("</aside>", start);
   if (start < 0 || end < 0) return markup;
   let head = markup.slice(0, start), side = markup.slice(start, end);
-  const phone = `<li class="reading-phone">${block()}</li>`;
+  const phone = items.length ? `<li class="reading-phone">${block(items)}</li>` : "";
   // На телефоні новіші за головну стоять над нею окремим списком, решта — під нею.
   const newerAt = head.indexOf('<aside class="feed-lead-newer"');
   const newer = newerAt < 0 ? 0 : (head.slice(newerAt).match(/<li\b/g) || []).length;
@@ -72,8 +71,10 @@ export function withReadingBlock(markup) {
   // Обгортка головної (з рядком «Стежимо» або без нього) отримує клас для сітки.
   head = head.replace(/<div class="feed-lead-col/, '<div class="reading-lead feed-lead-col');
   if (!head.includes("reading-lead")) head = head.replace('<article class="feed-lead-main', '<article class="reading-lead feed-lead-main');
+  if (!items.length) return (head + side + markup.slice(end)).replace("</head>", `${STYLE}</head>`);
+  head = head.replace(/class="feed-lead"/, 'class="feed-lead has-reading"');
   // Вище фото (4:3) на комп'ютері бере ту саму версію обкладинки, що й телефон, якщо вона є.
   const at = head.lastIndexOf('<a class="feed-lead-media');
   if (at >= 0) head = head.slice(0, at) + head.slice(at).replace(/(<source[^>]*media=")(\([^"]*\))"/, '$1$2, (min-width: 861px)"');
-  return (head + side + `</aside><div class="reading-side">${block()}</div>` + markup.slice(end + 8)).replace("</head>", `${STYLE}</head>`);
+  return (head + side + `</aside><div class="reading-side">${block(items)}</div>` + markup.slice(end + 8)).replace("</head>", `${STYLE}</head>`);
 }

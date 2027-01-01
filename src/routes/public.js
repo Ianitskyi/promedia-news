@@ -5,7 +5,7 @@ import { pinActiveSql, pinnedAtSelectSql } from "../lib/pinning.js";
 import { legacyNewsPath } from "../lib/legacyNews.js";
 import { STORIES } from "../data/stories.js";
 import { BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo } from "../data/blogs.js";
-import { READING_PREVIEW_PATH, withReadingBlock } from "../lib/readingPreview.js";
+import { withFrontLayout } from "../lib/reading.js";
 
 // Мова — перший сегмент шляху: /en/…, /crh/…, /de/… (uk — без префікса).
 // Німецькою (/de/) показуємо лише вже перекладені матеріали: переклад робить ШІ через 2 години після останньої правки.
@@ -698,10 +698,10 @@ ${entries.slice(0, 1000).join("\n")}
   }
 
   // GET / (homepage, optional ?tag=)
-  // Перегляд блоку «Що читаємо» (01.01.2027): та сама головна за окремою адресою, noindex.
-  const readingPreview = lang === "uk" && pagePath === READING_PREVIEW_PATH;
-  if ((pagePath === "/" || readingPreview) && request.method === "GET") {
-    const tag = readingPreview ? null : url.searchParams.get("tag");
+  // Адреса, за якою погоджували «Що читаємо» (01.01.2027), тепер веде на головну.
+  if (pagePath === "/pereglyad/shcho-chytaiemo/") return Response.redirect(`${baseUrl}/`, 302);
+  if (pagePath === "/" && request.method === "GET") {
+    const tag = url.searchParams.get("tag");
     // «Анонс» об'єднано з «Можливостями» (12.12.2026): старі посилання ведуть на новий розділ.
     if (tag === "Анонс") return Response.redirect(`${baseUrl}${lang === "uk" ? "" : `/${lang}`}/?tag=${encodeURIComponent("Можливості")}`, 301);
     let query = "SELECT id, slug, title, title_en, title_crh, title_de, title_pl, title_fr, title_ja, excerpt, excerpt_en, excerpt_crh, excerpt_de, excerpt_pl, excerpt_fr, excerpt_ja, cover_image_url, cover_image_url_en, cover_image_url_crh, cover_crop_data, cover_crop_data_en, cover_crop_data_crh, tags, is_important, card_style, deadline_at, " + pinnedAtSelectSql() + ", published_at , (length(body_md) - length(replace(body_md, '![', ''))) / 2 AS media_photos, (length(body_md) - length(replace(body_md, '[youtube](', ''))) / 10 AS media_video, instr(body_md, '[audio](') > 0 AS media_audio, av.ga4_views AS view_count, av.synced_at AS views_updated_at FROM articles LEFT JOIN article_views av ON av.article_id = articles.id WHERE status = 'published' AND deleted_at IS NULL";
@@ -747,8 +747,7 @@ ${entries.slice(0, 1000).join("\n")}
     }
     const stories = !tag && !topic && !top ? (await followedStories(db)).filter(s => s.langs.includes(lang)) : [];
     const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, stories, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
-    if (readingPreview) return unindexedPage(withReadingBlock(markup), 200);
-    if (!availability) return html(markup);
+    if (!availability) return html(top ? markup : withFrontLayout(markup, lang));
     if (!results.length) return unindexedPage(markup, 200);
     // Сторінка тегу з 1–2 матеріалами майже порожня: читачам показуємо, пошуковикам — noindex, follow
     // (Search Console, 24.12.2026). Щойно матеріалів стане MIN_INDEXED_TAG_STORIES, вона індексується знову.
