@@ -1,0 +1,60 @@
+{
+  "slug": "koho-dyvylysia-po-televizoru-v-novorichnu-nich-2027",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T19:10:31.627Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Обов'язкові правки першого проходу внесено, нових фактичних помилок не з'явилося. Можна показувати редакторові. Є одна необов'язкова порада щодо аудиторії осінніх даних.",
+    "factCheck": [
+      {
+        "claim": "Телемарафон – спільний ефір кількох телеканалів, який почався в лютому 2022 року",
+        "status": "confirmed",
+        "evidence": "Forbes Ukraine: з 25 лютого 2022 року «1+1», ICTV, «Рада» та «Україна 24» запустили «Єдині новини»; канали ділять ефірні слоти.",
+        "sourceUrl": "https://forbes.ua/inside/edinyy-efir-29042022-5735",
+        "fix": ""
+      },
+      {
+        "claim": "Частка телемарафону швидко впала приблизно з 18% до 13,5%, а за наступні десять хвилин зросла до 19%",
+        "status": "confirmed",
+        "evidence": "За кривою: 18,1% → 13,5% близько 00:01:45, максимум 19,1% близько 00:11–00:12.",
+        "sourceUrl": "https://t.me/telekritik/4088",
+        "fix": ""
+      },
+      {
+        "claim": "20,8%, 19,5%, 14,5% і 11,6%; глядачі 18–60 років у містах від 50 тисяч жителів",
+        "status": "confirmed",
+        "evidence": "Усі частки й примітка про аудиторію є на сторінці каналу.",
+        "sourceUrl": "https://1plus1.ua/novyny/57-mln-hliadachiv-11-ukraina-stav-liderom-novorichnoho-teleefiru",
+        "fix": ""
+      },
+      {
+        "claim": "5,5% восени; 7,6% – найвища добова від початку року до кінця осені",
+        "status": "confirmed",
+        "evidence": "Є в джерелі; 7,6% зафіксовано 3 листопада. Застереження про різні періоди додано.",
+        "sourceUrl": "https://fakty.com.ua/ua/ukraine/20261209-majzhe-milyard-kontaktiv-u-dydzhytali-ta-13-9-mln-teleglyadachiv-osinni-pidsumky-yedynyh-novyn/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Географічний контекст заголовків (для перекладів)",
+        "fragment": "Новий рік біля телевізора найчастіше зустрічали з «1+1 Україна», — «Телекритик»",
+        "fix": "В іншомовних заголовках назвати Україну; українського тексту це не змінює."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажання додати до осінніх даних: «серед глядачів від чотирьох років у містах від 50 тисяч жителів».",
+        "why": "Для даних 1+1 аудиторію вказано, а для осінніх – ні."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": []
+  }
+}
