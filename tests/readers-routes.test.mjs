@@ -12,6 +12,7 @@ function d1() {
   db.exec("PRAGMA foreign_keys = ON;");
   db.exec(readFileSync(new URL("../migrations/0001_init.sql", import.meta.url), "utf8"));
   db.exec(readFileSync(new URL("../migrations/0042_reader_accounts.sql", import.meta.url), "utf8"));
+  db.exec(readFileSync(new URL("../migrations/0047_community.sql", import.meta.url), "utf8"));
   const wrap = (sql) => {
     let args = [];
     const stmt = {
@@ -78,7 +79,9 @@ async function setup() {
     return cb.headers.get("set-cookie").split(";")[0];
   };
   const staffCookie = `pm_session=${await createSessionToken({ uid: 1 }, env.AUTH_SECRET)}`;
-  return { env, DB, call, login, staffCookie };
+  // Робить читача учасником Спільноти: схвалена заявка з тією самою поштою.
+  const makeMember = (sub, name) => DB.raw.prepare(`INSERT INTO community_applications (name, email, work, level, status) VALUES (?, ?, 'редакція', 'member', 'member')`).run(name, `${sub.slice(0, 4)}@example.test`);
+  return { env, DB, call, login, staffCookie, makeMember };
 }
 
 test("disabled by default: routes answer 404 without the flag", async () => {
@@ -91,7 +94,7 @@ test("login: state is single-use, session cookie set, tokens dropped", async () 
   const { call, login, DB } = await setup();
   const cookie = await login(SUB);
   const me = await (await call("/api/reader/me", { cookie })).json();
-  assert.equal(me.loggedIn, true); assert.equal(me.rank, "reader"); assert.match(me.displayName, /^Читач /);
+  assert.equal(me.loggedIn, true); assert.equal(me.member, false); assert.equal(me.rank, undefined); assert.equal(me.coins, undefined); assert.match(me.displayName, /^Читач /);
   const bad = await call("/auth/reader/callback?code=c&state=reused");
   assert.equal(bad.status, 400);
   assert.equal(DB.raw.prepare("SELECT COUNT(*) n FROM reader_sessions").get().n, 1);
@@ -108,65 +111,67 @@ test("unsafe return_to falls back to /", async () => {
   assert.equal(cb.headers.get("location"), `${ORIGIN}/`);
 });
 
-test("comment flow: premoderation, moderation, coins, rank, helpful, report, block", async () => {
-  const { call, login, staffCookie, DB } = await setup();
+test("comments are for Community members only: no premoderation, real name, helpful, report, removal, block", async () => {
+  const { call, login, staffCookie, DB, makeMember } = await setup();
   const alice = await login(SUB);
   const bob = await login(SUB2);
 
+  // Не учасник не може коментувати, навіть із акаунтом.
   let r = await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "Перший коментар" } });
-  assert.equal(r.status, 201); const c1 = await r.json(); assert.equal(c1.pending, true);
-  assert.equal((await call("/api/comments", { method: "POST", cookie: alice, body: { article: "draft1", body: "ok ok" } })).status, 404);
-  assert.equal((await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "ok" }, origin: "https://evil.example" })).status, 403);
+  assert.equal(r.status, 403); assert.equal((await r.json()).error, "members_only");
   assert.equal((await call("/api/comments", { method: "POST", body: { article: "a1", body: "anon" } })).status, 401);
 
-  // Bob doesn't see Alice's pending comment; Alice does.
-  assert.equal((await (await call("/api/comments?article=a1", { cookie: bob })).json()).comments.length, 0);
-  assert.equal((await (await call("/api/comments?article=a1", { cookie: alice })).json()).comments[0].pending, true);
-
-  // Readers cannot moderate; staff can.
-  assert.equal((await call(`/api/admin/comments/${c1.id}`, { method: "POST", cookie: alice, body: { action: "approve" } })).status, 401);
-  assert.equal((await call(`/api/admin/comments/${c1.id}`, { method: "POST", cookie: staffCookie, body: { action: "approve" } })).status, 200);
+  makeMember(SUB, "Аліса Коваль");
+  makeMember(SUB2, "Богдан Шевчук");
   let me = await (await call("/api/reader/me", { cookie: alice })).json();
-  assert.equal(me.rank, "intern"); assert.equal(me.coins, 10);
+  assert.equal(me.member, true); assert.equal(me.displayName, "Аліса Коваль"); assert.equal(me.needsName, false);
+  // Учасник не може змінити підпис на псевдонім.
+  assert.equal((await call("/api/reader/me", { method: "POST", cookie: alice, body: { displayName: "Петя П'яточкін" } })).status, 403);
 
-  // Re-approve does not double coins.
-  await call(`/api/admin/comments/${c1.id}`, { method: "POST", cookie: staffCookie, body: { action: "approve" } });
-  assert.equal((await (await call("/api/reader/me", { cookie: alice })).json()).coins, 10);
+  r = await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "Перший коментар" } });
+  assert.equal(r.status, 201); const c1 = await r.json(); assert.equal(c1.pending, false);
+  assert.equal((await call("/api/comments", { method: "POST", cookie: alice, body: { article: "draft1", body: "ok ok" } })).status, 404);
+  assert.equal((await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "ok" }, origin: "https://evil.example" })).status, 403);
 
-  // Helpful: not on own comment, once per reader, gives author coins.
+  // Коментар одразу видно всім, з іменем із заявки, без рангу.
+  const seen = (await (await call("/api/comments?article=a1")).json()).comments;
+  assert.equal(seen.length, 1); assert.equal(seen[0].author, "Аліса Коваль"); assert.equal(seen[0].pending, false); assert.equal(seen[0].rank, undefined);
+
+  // Читачі не модерують. Монет немає.
+  assert.equal((await call(`/api/admin/comments/${c1.id}`, { method: "POST", cookie: alice, body: { action: "approve" } })).status, 401);
+  assert.equal(DB.raw.prepare("SELECT COUNT(*) n FROM reader_coins").get().n, 0);
+
+  // «Корисний»: не на власний коментар; монет не дає.
   assert.equal((await call(`/api/comments/${c1.id}/helpful`, { method: "POST", cookie: alice })).status, 400);
   await call(`/api/comments/${c1.id}/helpful`, { method: "POST", cookie: bob });
-  await call(`/api/comments/${c1.id}/helpful`, { method: "POST", cookie: bob });
-  me = await (await call("/api/reader/me", { cookie: alice })).json();
-  assert.equal(me.coins, 12);
+  assert.equal((await (await call("/api/comments?article=a1")).json()).comments[0].helpful, 1);
+  assert.equal(DB.raw.prepare("SELECT COUNT(*) n FROM reader_coins").get().n, 0);
 
-  // Report appears in the reported queue.
+  // Скарга потрапляє в чергу; редакція може прибрати коментар після публікації.
   await call(`/api/comments/${c1.id}/report`, { method: "POST", cookie: bob, body: { reason: "abuse" } });
   const reported = await (await call("/api/admin/comments?status=reported", { cookie: staffCookie })).json();
   assert.equal(reported.comments.length, 1);
+  assert.equal((await call(`/api/admin/comments/${c1.id}`, { method: "POST", cookie: staffCookie, body: { action: "remove" } })).status, 200);
+  assert.equal((await (await call("/api/comments?article=a1")).json()).comments.length, 0);
 
-  // Removing revokes coins for the comment.
-  await call(`/api/admin/comments/${c1.id}`, { method: "POST", cookie: staffCookie, body: { action: "remove" } });
-  me = await (await call("/api/reader/me", { cookie: alice })).json();
-  assert.equal(me.coins, 2);
-
-  // Block stops commenting.
+  // Блокування зупиняє коментування навіть для учасника.
   await call(`/api/admin/readers/${SUB2}/block`, { method: "POST", cookie: staffCookie, body: { reason: "spam" } });
   assert.equal((await call("/api/comments", { method: "POST", cookie: bob, body: { article: "a1", body: "ще коментар" } })).status, 403);
 
-  // Logout ends the session.
+  // Вихід завершує сесію.
   await call("/auth/reader/logout", { method: "POST", cookie: alice });
   assert.equal((await (await call("/api/reader/me", { cookie: alice })).json()).loggedIn, false);
   assert.equal(DB.raw.prepare("SELECT COUNT(*) n FROM users").get().n, 1); // читачі не потрапили в users
 });
 
-test("reporter comments go live immediately; rate limit applies", async () => {
-  const { call, login, DB } = await setup();
+test("old comments stay visible; rate limit applies to members", async () => {
+  const { call, login, DB, makeMember } = await setup();
   const alice = await login(SUB);
-  DB.raw.exec(`INSERT INTO comments (article_id, reader_id, body, status) SELECT 1, '${SUB}', 'старий коментар ' || value, 'approved' FROM json_each('[1,2,3,4,5]');
-               INSERT INTO reader_coins (reader_id, kind, ref, amount) VALUES ('${SUB}', 'comment_approved', 'seed', 100);`);
+  DB.raw.exec(`INSERT INTO comments (article_id, reader_id, body, status) SELECT 1, '${SUB}', 'старий коментар ' || value, 'approved' FROM json_each('[1,2,3,4,5]');`);
   DB.raw.exec(`UPDATE comments SET created_at = datetime('now','-1 day')`);
-  const r = await (await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "Репортерський коментар" } })).json();
+  assert.equal((await (await call("/api/comments?article=a1")).json()).comments.length, 5);
+  makeMember(SUB, "Аліса Коваль");
+  const r = await (await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "Коментар учасниці" } })).json();
   assert.equal(r.pending, false);
   for (let i = 0; i < 4; i++) await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: `ще ${i} коментар` } });
   assert.equal((await call("/api/comments", { method: "POST", cookie: alice, body: { article: "a1", body: "забагато" } })).status, 429);
@@ -184,8 +189,9 @@ test("display name: a new reader is asked for a name, and the next login keeps i
 });
 
 test("a new comment is mailed to the newsroom without the reader's address; a mail failure does not block it", async () => {
-  const { env, call, login } = await setup();
+  const { env, call, login, makeMember } = await setup();
   const cookie = await login(SUB);
+  makeMember(SUB, "Аліса Коваль");
   Object.assign(env, { RESEND_API_KEY: "test", RESET_EMAIL_FROM: "news@example.test" });
   const sent = [];
   globalThis.fetch = async (u, init) => { sent.push(JSON.parse(init.body)); return new Response("{}"); };
@@ -197,14 +203,4 @@ test("a new comment is mailed to the newsroom without the reader's address; a ma
   assert.doesNotMatch(JSON.stringify(sent[0]), /8f2b@example/);
   globalThis.fetch = async () => { throw new Error("mail down"); };
   assert.equal((await post()).status, 201);
-});
-
-test("comment list shows the author's rank", async () => {
-  const { call, login, staffCookie } = await setup();
-  const cookie = await login(SUB);
-  const { id } = await (await call("/api/comments", { method: "POST", cookie, body: { article: "a1", body: "Перший" } })).json();
-  const list = async (c) => (await (await call("/api/comments?article=a1", { cookie: c })).json()).comments;
-  assert.equal((await list(cookie))[0].rank, "reader");
-  await call(`/api/admin/comments/${id}`, { method: "POST", cookie: staffCookie, body: { action: "approve" } });
-  assert.equal((await list())[0].rank, "intern");
 });

@@ -39,6 +39,17 @@ async function loadJwks(issuer, { force = false } = {}) {
   return jwksCache.value;
 }
 
+/** Учасник Спільноти ПроМедіа: схвалена заявка з тією самою поштою (рішення Андрія Яніцького, 01.01.2027).
+ *  Коментувати можуть лише учасники; підпис — ім'я із заявки. */
+export async function communityMember(db, readerId) {
+  try {
+    return await db.prepare(
+      `SELECT a.name FROM community_applications a JOIN readers r ON lower(r.email) = a.email
+       WHERE r.id = ? AND a.status = 'member' ORDER BY a.id DESC LIMIT 1`
+    ).bind(readerId).first();
+  } catch { return null; } // таблиці ще немає — учасників немає
+}
+
 export async function currentReader(request, env) {
   const token = readSessionToken(request);
   if (!token) return null;
@@ -129,12 +140,17 @@ export async function handleReaderRoute(request, env, url, ctx) {
   // ---- Профіль ----
   if (url.pathname === "/api/reader/me" && request.method === "GET") {
     if (!reader) return json({ loggedIn: false, loginUrl: "/auth/reader/login" });
-    const s = await readerStats(db, reader.id);
-    return json({ loggedIn: true, displayName: reader.display_name, needsName: reader.display_name === defaultDisplayName(reader.id), rank: s.rank, rankLabel: rankLabel(s.rank), coins: s.coins, blocked: !!reader.blocked_at });
+    const m = await communityMember(db, reader.id);
+    if (m && m.name !== reader.display_name) {
+      await db.prepare(`UPDATE readers SET display_name = ? WHERE id = ?`).bind(m.name, reader.id).run();
+      reader.display_name = m.name;
+    }
+    return json({ loggedIn: true, displayName: reader.display_name, needsName: !m && reader.display_name === defaultDisplayName(reader.id), member: !!m, blocked: !!reader.blocked_at });
   }
   if (url.pathname === "/api/reader/me" && request.method === "POST") {
     if (!reader) return json({ error: "unauthenticated" }, 401);
     if (!sameOrigin(request, url)) return json({ error: "bad_origin" }, 403);
+    if (await communityMember(db, reader.id)) return json({ error: "member_name_fixed" }, 403);
     const body = await request.json().catch(() => ({}));
     const v = validateDisplayName(body.displayName);
     if (!v.ok) return json({ error: `display_name_${v.error}` }, 400);
@@ -155,17 +171,17 @@ export async function handleReaderRoute(request, env, url, ctx) {
        WHERE c.article_id = ? AND (c.status = 'approved' OR (c.status = 'pending' AND c.reader_id = ?))
        ORDER BY c.editors_pick DESC, helpful DESC, c.created_at ASC LIMIT 200`
     ).bind(article.id, reader?.id ?? "").all();
-    // Ранг автора видно всім (Правила обговорень); кожного автора рахуємо один раз.
-    const ranks = new Map();
-    await Promise.all([...new Set(results.map((c) => c.reader_id).filter(Boolean))].map(async (id) => ranks.set(id, (await readerStats(db, id)).rank)));
     return json({
-      comments: results.map((c) => ({ rank: ranks.get(c.reader_id) ?? null, id: c.id, body: c.body, author: c.author, createdAt: c.created_at, helpful: c.helpful, editorsPick: !!c.editors_pick, pending: c.status === "pending", mine: !!reader && c.reader_id === reader.id })),
+      comments: results.map((c) => ({ id: c.id, body: c.body, author: c.author, createdAt: c.created_at, helpful: c.helpful, editorsPick: !!c.editors_pick, pending: c.status === "pending", mine: !!reader && c.reader_id === reader.id })),
     });
   }
 
   if (url.pathname === "/api/comments" && request.method === "POST") {
     if (!reader) return json({ error: "unauthenticated" }, 401);
     if (!sameOrigin(request, url)) return json({ error: "bad_origin" }, 403);
+    if (reader.blocked_at) return json({ error: "blocked" }, 403);
+    const member = await communityMember(db, reader.id);
+    if (!member) return json({ error: "members_only" }, 403);
     const payload = await request.json().catch(() => ({}));
     const v = validateComment(payload.body);
     if (!v.ok) return json({ error: `comment_${v.error}` }, 400);
@@ -173,12 +189,14 @@ export async function handleReaderRoute(request, env, url, ctx) {
     if (!article) return json({ error: "article_not_found" }, 404);
     const recent = await db.prepare(`SELECT COUNT(*) AS n FROM comments WHERE reader_id = ? AND created_at >= datetime('now','-10 minutes')`).bind(reader.id).first();
     if ((recent?.n ?? 0) >= COMMENTS_PER_10_MIN) return json({ error: "rate_limited" }, 429);
-    const stats = await readerStats(db, reader.id);
-    const status = initialCommentStatus(stats.rank, { blocked: !!reader.blocked_at });
-    if (!status) return json({ error: "blocked" }, 403);
+    // Учасників схвалює команда під час вступу, тому їхні коментарі виходять одразу, без попередньої модерації.
+    const status = "approved";
+    if (member.name !== reader.display_name) {
+      await db.prepare(`UPDATE readers SET display_name = ? WHERE id = ?`).bind(member.name, reader.id).run();
+      reader.display_name = member.name;
+    }
     const row = await db.prepare(`INSERT INTO comments (article_id, reader_id, body, status) VALUES (?, ?, ?, ?) RETURNING id`)
       .bind(article.id, reader.id, v.body, status).first();
-    if (status === "approved") await awardCoins(db, reader.id, "comment_approved", `comment:${row.id}`);
     const mail = notifyNewComment(env, { origin: url.origin, slug: article.slug, title: article.title, author: reader.display_name, body: v.body, pending: status === "pending" });
     if (ctx?.waitUntil) ctx.waitUntil(mail); else await mail;
     return json({ ok: true, id: row.id, pending: status === "pending" }, 201);
@@ -191,8 +209,7 @@ export async function handleReaderRoute(request, env, url, ctx) {
     const c = await db.prepare(`SELECT id, reader_id FROM comments WHERE id = ? AND status = 'approved'`).bind(Number(helpful[1])).first();
     if (!c) return json({ error: "not_found" }, 404);
     if (c.reader_id === reader.id) return json({ error: "own_comment" }, 400);
-    const res = await db.prepare(`INSERT OR IGNORE INTO comment_helpful (comment_id, reader_id) VALUES (?, ?)`).bind(c.id, reader.id).run();
-    if (res?.meta?.changes && c.reader_id) await awardCoins(db, c.reader_id, "comment_helpful", `helpful:${c.id}:${reader.id}`);
+    await db.prepare(`INSERT OR IGNORE INTO comment_helpful (comment_id, reader_id) VALUES (?, ?)`).bind(c.id, reader.id).run();
     return json({ ok: true });
   }
 
@@ -241,10 +258,6 @@ async function handleModeration(request, env, url) {
     if (set) {
       await db.prepare(`UPDATE comments SET status = ?, moderated_by = ?, moderated_at = datetime('now') WHERE id = ?`).bind(set, user.id, c.id).run();
       await db.prepare(`UPDATE comment_reports SET resolved_at = datetime('now'), resolved_by = ? WHERE comment_id = ? AND resolved_at IS NULL`).bind(user.id, c.id).run();
-      if (c.reader_id) {
-        if (set === "approved") await awardCoins(db, c.reader_id, "comment_approved", `comment:${c.id}`);
-        else await revokeCoins(db, c.reader_id, "comment_approved", `comment:${c.id}`);
-      }
       return json({ ok: true, status: set });
     }
     if (body.action === "pick" || body.action === "unpick") {
