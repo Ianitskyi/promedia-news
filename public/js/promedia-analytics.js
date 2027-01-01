@@ -16,11 +16,10 @@
  *   the #fragment is dropped (page_location and page_referrer);
  * - sends page_view itself, also for in-app navigation (history.pushState) —
  *   the stream's "page changes based on browser history" setting is off;
- * - Google signals (aggregated age, gender and interests) stay off unless the reader
- *   agrees to them separately in the notice (cookie pm_analytics_demo=granted);
- *   turning analytics off withdraws that consent too;
- * - shows a one-time notice with an opt-out; the choice is stored in a cookie
- *   on .promedia.report and applies to all subdomains;
+ * - Google signals (aggregated age, gender and interests) and ads personalization are
+ *   always off. There is no pop-up notice (decision of Andrii Ianitskyi, 01.01.2027);
+ *   readers turn analytics off with the footer switch ([data-pm-analytics-toggle]).
+ *   The choice is stored in a cookie on .promedia.report and applies to all subdomains;
  * - exposes window.ProMediaAnalytics { optOut, optIn, isEnabled, track }.
  *
  * Never put personal data (email, phone, names of private persons) into events.
@@ -31,8 +30,6 @@
   var MEASUREMENT_ID = "G-D8TM22QR9R";
   var DOMAIN = "promedia.report";
   var CHOICE_COOKIE = "pm_analytics";
-  var NOTICE_COOKIE = "pm_analytics_notice";
-  var DEMO_COOKIE = "pm_analytics_demo";
   var DEBUG_KEY = "pm_ga_debug";
   var YEAR = 365 * 24 * 60 * 60;
 
@@ -59,80 +56,6 @@
   var CONTENT_TYPES = ["article", "tool", "project", "vacancy", "event", "profile", "page"];
   var TOOL_SECTIONS = ["atlas", "ratings", "communities"];
 
-  var TEXT = {
-    uk: {
-      label: "Повідомлення про аналітику",
-      body: "Ми використовуємо Google Analytics, щоб розуміти, які матеріали корисні читачам. Ви можете вимкнути аналітику на всіх сайтах ПроМедіа.",
-      demo: "Якщо погодитеся, Google додасть узагальнені дані про вік, стать та інтереси тих, хто увійшов в акаунт Google і дозволив персоналізацію реклами. Рекламу за цими даними ми не показуємо.",
-      agree: "Погоджуюся",
-      ok: "Без віку й статі",
-      off: "Вимкнути аналітику",
-      more: "Детальніше",
-      offDone: "Аналітику вимкнено на всіх сайтах ПроМедіа."
-    },
-    en: {
-      label: "Analytics notice",
-      body: "We use Google Analytics to understand which materials are useful to readers. You can turn analytics off on all ProMedia sites.",
-      demo: "If you agree, Google will add aggregated data on the age, gender and interests of people who are signed in to Google and allow ads personalization. We do not use this data to show ads.",
-      agree: "I agree",
-      ok: "Without age and gender",
-      off: "Turn off analytics",
-      more: "Learn more",
-      offDone: "Analytics is turned off on all ProMedia sites."
-    },
-    // Machine draft: needs review by a native speaker per docs/CRIMEAN_TATAR_TRANSLATION_RULES.md
-    crh: {
-      label: "Analitika aqqında bildirim",
-      body: "Biz oquyıcılarğa qaysı materiallar faydalı olğanını añlamaq içün Google Analytics qullanamız. Analitikanı bütün ProMedia saytlarında söndürip olasıñız.",
-      demo: "Razı olsañız, Google hesabına kirgen ve reklama şahsiyleştirilmesine izin bergen adamlarnıñ yaşı, cınsı ve meraqları aqqında umumiy malümatnı qoşar. Bu malümat ile reklama köstermeymiz.",
-      agree: "Razım",
-      ok: "Yaş ve cınssız",
-      off: "Analitikanı söndürmek",
-      more: "Tafsilât",
-      offDone: "Analitika bütün ProMedia saytlarında söndürildi."
-    },
-    de: {
-      label: "Hinweis zur Webanalyse",
-      body: "Wir nutzen Google Analytics, um zu verstehen, welche Beiträge für Leserinnen und Leser nützlich sind. Sie können die Analyse auf allen ProMedia-Websites deaktivieren.",
-      demo: "Wenn Sie zustimmen, ergänzt Google zusammengefasste Daten zu Alter, Geschlecht und Interessen von Personen, die bei Google angemeldet sind und personalisierte Werbung erlauben. Wir nutzen diese Daten nicht für Werbung.",
-      agree: "Zustimmen",
-      ok: "Ohne Alter und Geschlecht",
-      off: "Analyse deaktivieren",
-      more: "Mehr erfahren",
-      offDone: "Die Analyse ist auf allen ProMedia-Websites deaktiviert."
-    },
-    // Польська, французька, японська (19.12.2026): досі показувався український банер.
-    pl: {
-      label: "Informacja o analityce",
-      body: "Korzystamy z Google Analytics, aby rozumieć, które materiały są przydatne dla czytelników. Możesz wyłączyć analitykę na wszystkich stronach ProMedia.",
-      demo: "Jeśli wyrazisz zgodę, Google doda zbiorcze dane o wieku, płci i zainteresowaniach osób zalogowanych na konto Google, które zezwoliły na personalizację reklam. Nie używamy tych danych do wyświetlania reklam.",
-      agree: "Zgadzam się",
-      ok: "Bez wieku i płci",
-      off: "Wyłącz analitykę",
-      more: "Więcej",
-      offDone: "Analityka jest wyłączona na wszystkich stronach ProMedia."
-    },
-    fr: {
-      label: "Information sur l’analyse d’audience",
-      body: "Nous utilisons Google Analytics pour comprendre quels contenus sont utiles aux lecteurs. Vous pouvez désactiver l’analyse sur tous les sites de ProMedia.",
-      demo: "Si vous acceptez, Google ajoutera des données agrégées sur l’âge, le genre et les centres d’intérêt des personnes connectées à Google qui autorisent la personnalisation des annonces. Nous n’utilisons pas ces données pour afficher de la publicité.",
-      agree: "J’accepte",
-      ok: "Sans âge ni genre",
-      off: "Désactiver l’analyse",
-      more: "En savoir plus",
-      offDone: "L’analyse est désactivée sur tous les sites de ProMedia."
-    },
-    ja: {
-      label: "アクセス解析について",
-      body: "読者にとって役立つ記事を把握するため、Google Analyticsを使用しています。ProMediaのすべてのサイトでアクセス解析をオフにできます。",
-      demo: "同意いただいた場合、Googleアカウントにログインし広告のカスタマイズを許可している方の年齢・性別・関心に関する集計データをGoogleが追加します。このデータを広告の表示には使用しません。",
-      agree: "同意する",
-      ok: "年齢・性別なし",
-      off: "アクセス解析をオフにする",
-      more: "詳しく",
-      offDone: "ProMediaのすべてのサイトでアクセス解析をオフにしました。"
-    }
-  };
 
   // ---------- pure helpers (exported for tests) ----------
 
@@ -306,8 +229,6 @@
     root.gtag = function () { root.dataLayer.push(arguments); };
   }
 
-  var lang = contentLanguage(loc.pathname, doc.documentElement ? doc.documentElement.lang : "");
-  var t = TEXT[lang] || TEXT.uk;
   var loaded = false;
 
   function setCookie(name, value, maxAge) {
@@ -319,10 +240,6 @@
     return readCookie(doc.cookie, CHOICE_COOKIE);
   }
 
-  // Only an explicit "yes" to the demographics question counts; an earlier "granted" for analytics does not.
-  function demographicsAllowed() {
-    return isEnabled() && readCookie(doc.cookie, DEMO_COOKIE) === "granted";
-  }
 
   function removeGaCookies() {
     var suffix = MEASUREMENT_ID.replace(/^G-/, "");
@@ -380,7 +297,7 @@
     var config = {
       cookie_domain: "auto",
       send_page_view: false,
-      allow_google_signals: demographicsAllowed(),
+      allow_google_signals: false,
       allow_ad_personalization_signals: false
     };
     assign(config, params);
@@ -397,8 +314,6 @@
 
   function optOut() {
     setCookie(CHOICE_COOKIE, "denied", YEAR);
-    setCookie(DEMO_COOKIE, "denied", YEAR);
-    setCookie(NOTICE_COOKIE, "1", YEAR);
     root["ga-disable-" + MEASUREMENT_ID] = true;
     removeGaCookies();
     syncToggles();
@@ -406,7 +321,6 @@
 
   function optIn() {
     setCookie(CHOICE_COOKIE, "granted", YEAR);
-    setCookie(NOTICE_COOKIE, "1", YEAR);
     if (production || debug) load();
     syncToggles();
   }
@@ -439,67 +353,6 @@
     if (isEnabled()) optOut(); else optIn();
   });
 
-  function showNotice() {
-    if (!doc.body || doc.getElementById("pm-analytics-notice")) return;
-    var style = doc.createElement("style");
-    style.textContent =
-      "#pm-analytics-notice{position:fixed;left:16px;bottom:16px;z-index:2147481500;max-width:min(420px,calc(100vw - 32px));box-sizing:border-box;padding:14px 16px;background:#fff;color:#0d0c5c;border:1px solid rgba(13,12,92,.15);border-radius:10px;box-shadow:0 8px 28px rgba(13,12,92,.16);font:14px/1.45 Montserrat,Arial,sans-serif}" +
-      "#pm-analytics-notice p{margin:0 0 10px}" +
-      "#pm-analytics-notice a{color:inherit}" +
-      "#pm-analytics-notice .pm-an-actions{display:flex;flex-wrap:wrap;gap:8px}" +
-      "#pm-analytics-notice button{font:inherit;cursor:pointer;border-radius:6px;padding:7px 14px;border:1px solid #0d0c5c;background:#0d0c5c;color:#fff}" +
-      "#pm-analytics-notice button.pm-an-secondary{background:transparent;color:#0d0c5c}";
-    var box = doc.createElement("div");
-    box.id = "pm-analytics-notice";
-    box.setAttribute("role", "region");
-    box.setAttribute("aria-label", t.label);
-    var privacyLang = lang === "pl" || lang === "fr" || lang === "ja" ? "en" : lang;
-    var privacy = "https://" + DOMAIN + (privacyLang === "uk" ? "" : "/" + privacyLang) + "/privacy-policy/";
-    var p = doc.createElement("p");
-    p.textContent = t.body + " " + t.demo + " ";
-    var more = doc.createElement("a");
-    more.href = privacy;
-    more.textContent = t.more;
-    p.appendChild(more);
-    var actions = doc.createElement("div");
-    actions.className = "pm-an-actions";
-    var agree = doc.createElement("button");
-    agree.type = "button";
-    agree.textContent = t.agree;
-    var ok = doc.createElement("button");
-    ok.type = "button";
-    ok.textContent = t.ok;
-    var off = doc.createElement("button");
-    off.type = "button";
-    off.className = "pm-an-secondary";
-    off.textContent = t.off;
-    // Both answers look the same on purpose: neither is pushed on the reader.
-    // The choice takes effect from the next page.
-    agree.onclick = function () {
-      setCookie(DEMO_COOKIE, "granted", YEAR);
-      setCookie(NOTICE_COOKIE, "1", YEAR);
-      box.remove();
-    };
-    ok.onclick = function () {
-      setCookie(DEMO_COOKIE, "denied", YEAR);
-      setCookie(NOTICE_COOKIE, "1", YEAR);
-      box.remove();
-    };
-    off.onclick = function () {
-      optOut();
-      p.textContent = t.offDone;
-      actions.remove();
-      root.setTimeout(function () { box.remove(); }, 2500);
-    };
-    actions.appendChild(agree);
-    actions.appendChild(ok);
-    actions.appendChild(off);
-    box.appendChild(p);
-    box.appendChild(actions);
-    doc.head.appendChild(style);
-    doc.body.appendChild(box);
-  }
-
   api.started = true;
   api.optOut = optOut;
   api.optIn = optIn;
@@ -515,21 +368,8 @@
     load();
   }
 
-  // Other network popups (language suggestion, memorial overlay) come first:
-  // the notice waits until none of them is visible, so they never overlap.
-  var OTHER_POPUPS = "#pm-language-suggest:not([hidden]), #pm-memorial-overlay:not([hidden])";
-  function showNoticeWhenClear(attempt) {
-    if (readCookie(doc.cookie, NOTICE_COOKIE) || !isEnabled()) return;
-    if (doc.querySelector(OTHER_POPUPS)) {
-      if (attempt < 120) root.setTimeout(function () { showNoticeWhenClear(attempt + 1); }, 1000);
-      return;
-    }
-    showNotice();
-  }
-
   function onReady() {
     syncToggles();
-    if (!readCookie(doc.cookie, NOTICE_COOKIE) && isEnabled()) root.setTimeout(function () { showNoticeWhenClear(0); }, 1500);
   }
   if (doc.readyState === "loading") doc.addEventListener("DOMContentLoaded", onReady);
   else onReady();
