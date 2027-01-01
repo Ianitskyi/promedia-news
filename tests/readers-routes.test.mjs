@@ -4,7 +4,7 @@ import { readFileSync } from "node:fs";
 import { DatabaseSync } from "node:sqlite";
 import { handleReaderRoute } from "../src/routes/readers.js";
 import { b64url, sha256b64url } from "../src/lib/readerAuth.js";
-import { createSessionToken } from "../src/lib/auth.js";
+import { createUserSession } from "../src/lib/auth.js";
 
 // Мінімальний D1 поверх node:sqlite.
 function d1() {
@@ -78,7 +78,7 @@ async function setup() {
     assert.equal(cb.headers.get("location"), `${ORIGIN}/a1`);
     return cb.headers.get("set-cookie").split(";")[0];
   };
-  const staffCookie = `pm_session=${await createSessionToken({ uid: 1 }, env.AUTH_SECRET)}`;
+  const staffCookie = `pm_session=${await createUserSession({ id: 1, role: "author", password_hash: "x" }, env.AUTH_SECRET)}`;
   // Робить читача учасником Спільноти: схвалена заявка з тією самою поштою.
   const makeMember = (sub, name) => DB.raw.prepare(`INSERT INTO community_applications (name, email, work, level, status) VALUES (?, ?, 'редакція', 'member', 'member')`).run(name, `${sub.slice(0, 4)}@example.test`);
   return { env, DB, call, login, staffCookie, makeMember };

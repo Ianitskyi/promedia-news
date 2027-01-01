@@ -1,4 +1,4 @@
-import { getCurrentUser, hashPassword } from "../lib/auth.js";
+import { getCurrentUser, hashPassword, createUserSession, sessionCookieHeader } from "../lib/auth.js";
 import { uniqueSlug } from "../lib/slug.js";
 import { markdownToPlainText } from "../lib/markdown.js";
 import { handleAdminPushRoute } from "../lib/push.js";
@@ -8,10 +8,10 @@ import { normalizeUkrainianFields } from "../lib/typography.js";
 import { isPinActive, pinUntilDate, resolvePinUntil } from "../lib/pinning.js";
 import { keepSingleLead } from "../lib/leadStory.js";
 
-function json(data, status) {
+function json(data, status, extraHeaders) {
   return new Response(JSON.stringify(data), {
     status: status || 200,
-    headers: { "Content-Type": "application/json; charset=utf-8" }
+    headers: { "Content-Type": "application/json; charset=utf-8", ...(extraHeaders || {}) }
   });
 }
 
@@ -469,10 +469,13 @@ export async function handleAdminRoute(request, env, url) {
     const body = await request.json().catch(() => null);
     if (!body) return json({ error: "invalid_body" }, 400);
 
+    let headers;
     if (body.password) {
       if (body.password.length < 10) return json({ error: "Пароль має бути не менше 10 символів" }, 400);
       const passwordHash = await hashPassword(body.password);
       await db.prepare("UPDATE users SET password_hash = ? WHERE id = ?").bind(passwordHash, id).run();
+      // Зміна пароля скасовує старі сесії; собі одразу видаємо нову.
+      if (isSelf) headers = { "Set-Cookie": sessionCookieHeader(await createUserSession({ ...user, password_hash: passwordHash }, env.AUTH_SECRET)) };
     }
     if (user.role === "admin" && body.role) {
       await db.prepare("UPDATE users SET role = ? WHERE id = ?").bind(body.role === "admin" ? "admin" : "author", id).run();
@@ -480,7 +483,7 @@ export async function handleAdminRoute(request, env, url) {
     if (user.role === "admin" && body.name) {
       await db.prepare("UPDATE users SET name = ? WHERE id = ?").bind(body.name, id).run();
     }
-    return json({ ok: true });
+    return json({ ok: true }, 200, headers);
   }
 
   if (userIdMatch && request.method === "DELETE") {
