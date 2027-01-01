@@ -1,0 +1,47 @@
+<!doctype html><html lang=uk><meta charset=utf-8><style>
+@font-face{font-family:M;src:url("file:///usr/share/fonts/truetype/google-fonts/ofl/montserrat/Montserrat[wght].ttf");font-weight:100 900}
+*{margin:0;box-sizing:border-box}body{overflow:hidden;background:#FEF3E8;color:#0D0C5C;font-family:M;font-variant-numeric:tabular-nums}
+#s{position:relative;overflow:hidden;background:#FEF3E8}#s>*{position:absolute}
+svg{left:0;top:0}h1{font-weight:800;line-height:1.1;letter-spacing:-.01em}.sub,.note,.tl,.src{color:#55547f}.sub{line-height:1.3}
+.tag{border-left:7px solid;padding-left:12px;line-height:1.12;left:0;top:0;white-space:nowrap}.tag b{display:block;font-weight:700}.tag i{font-style:normal;font-weight:800}
+.tick{transform:translateX(-50%)}.mon{font-weight:800}.tn{font-weight:800;color:#C94A10}.right{text-align:right}
+.brand{background:#FA7238;border-radius:99px;font-weight:800;padding:.32em .85em;white-space:nowrap}
+#end{inset:0;background:#FEF3E8;display:flex;flex-direction:column;justify-content:center}
+#end p{line-height:1.25}#end .big{font-weight:800;line-height:1.05;white-space:nowrap}#end .k{font-weight:700}#end .u{color:#55547f}#end .brand{align-self:flex-start}
+</style><body><div id=s></div><script>
+const Q=new URLSearchParams(location.search),F=Q.get('f')||'v';
+const C={v:{w:1080,h:1920,x0:110,dx:128,yt:610,yb:1270,hx:70,hy:250,hw:940,h1:76,sub:34,tag:25,num:30,gap:66,ty:1290,tk:25,my:1350,ms:54,rx:150,sy:1478,sw:800,ss:22,end:150,ep:80,bx:null},
+p:{w:1080,h:1350,x0:110,dx:134,yt:350,yb:1020,hx:60,hy:70,hw:960,h1:68,sub:31,tag:24,num:29,gap:63,ty:1038,tk:24,my:1100,ms:52,rx:60,sy:1235,sw:620,ss:20,end:150,ep:80,bx:60},
+h:{w:1920,h:1080,x0:760,dx:168,yt:90,yb:900,hx:80,hy:110,hw:560,h1:76,sub:34,tag:25,num:31,gap:68,ty:918,tk:26,my:560,ms:54,rx:null,sy:985,sw:1100,ss:22,end:190,ep:160,bx:80}}[F];
+const MON=['Липень','Серпень','Вересень','Жовтень','Листопад','Грудень'],TOT=[273,447,436,360,1921,4661];
+const S=[['Новини','#0D0C5C',[0,3,55,144,843,3106]],['Таємний Санта','#FA7238',[0,0,0,0,711,1108]],['Головна сторінка','#6B79CC',[56,113,102,79,181,179]],['Карта спільнот','#2F8573',[15,368,141,67,54,48]],['Атлас медіа','#4C8FC4',[0,0,211,26,70,36]],['Рейтинг журфаків','#C2475F',[215,17,22,26,72,23]]];
+const fmt=n=>{n=String(Math.round(n));return n.length>3?n.replace(/\B(?=(\d{3})+$)/g,'\u202f'):n},cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),seg=(t,a,b)=>cl((t-a)/(b-a)),eo=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,mix=(a,b,k)=>a+(b-a)*k;
+const X=k=>C.x0+k*C.dx,s=document.getElementById('s');s.style.cssText=`width:${C.w}px;height:${C.h}px`;
+const st=(l,t,fs,e='')=>`style="left:${l}px;top:${t}px;font-size:${fs}px;${e}"`;
+const tx=C.rx!=null?`right:${C.rx}px`:`left:${C.hx}px`,ty=C.rx!=null?C.my:C.my+150;
+s.innerHTML=`<svg width=${C.w} height=${C.h}>${[0,1,2,3,4,5].map(k=>`<line x1=${X(k)} x2=${X(k)} y1=${C.yt-20} y2=${C.yb} stroke="#C9CEEE" stroke-width=1.5 stroke-dasharray="3 7" />`).join('')}<line x1=${X(0)} x2=${X(5)} y1=${C.yb} y2=${C.yb} stroke="#B8C0EE" stroke-width=2.5 />${S.map(a=>`<path class=l fill=none stroke="${a[1]}" stroke-width=7 stroke-linecap=round stroke-linejoin=round />`).join('')}${S.map(a=>`<circle class=d r=11 fill="${a[1]}" stroke="#FEF3E8" stroke-width=3 />`).join('')}</svg>
+<h1 ${st(C.hx,C.hy,C.h1,`width:${C.hw}px`)}>Як зростав сайт ProMedia</h1><p class=sub id=sub></p>${S.map(a=>`<div class=tag style="border-color:${a[1]};font-size:${C.tag}px"><b>${a[0]}</b><i style="font-size:${C.num}px"></i></div>`).join('')}
+${['лип*','сер','вер','жов','лис','гру'].map((m,k)=>`<p class=tick ${st(X(k),C.ty,C.tk)}>${m}</p>`).join('')}
+<div ${st(C.hx,C.my,C.ms)}><p class=mon></p><p class=note style="font-size:${C.sub*.8}px">2026 рік</p></div>
+<div class="${C.rx!=null?'right':''}" style="${tx};top:${ty}px;font-size:${C.ms}px"><p class=tl style="font-size:${C.sub*.8}px">${C.rx!=null?'':'Читачів за місяць, увесь сайт'}${C.rx!=null?'Увесь сайт за місяць':''}</p><p class=tn></p></div>
+<p class=src ${st(C.rx==null?C.x0-60:C.hx,C.sy,C.ss,`width:${C.sw}px;line-height:1.35`)}>Google Analytics, заходи, схожі на ботів, відсіяно (оцінка). Розділи, що хоч раз були в трійці місяця. *Липень — з 19 липня.</p>
+${C.bx!=null?`<p class=brand style="${F=='h'?'left':'right'}:${C.bx}px;bottom:${F=='h'?70:42}px;font-size:28px">promedia.report</p>`:''}
+<div id=end style="padding:${F=='v'?'0 80px 260px':'0 '+C.ep+'px'};gap:${F=='v'?26:20}px"><p class=k style="font-size:${C.h1*.66}px">Читачів за місяць</p><p class=big style="font-size:${C.end}px"></p><p class=u style="font-size:${C.sub*1.1}px">серпень → грудень 2026 року</p><p class=k style="font-size:${C.h1*.58}px;margin-top:36px">Найбільше виріс розділ новин:<br>з 3 до ${fmt(3106)} читачів</p><p class=brand style="font-size:${C.h1*.6}px;margin-top:40px">news.promedia.report</p></div>`;
+const $=q=>s.querySelector(q),$$=q=>[...s.querySelectorAll(q)],L=$$('.l'),D=$$('.d'),T=$$('.tag'),K=$$('.tick'),h1=$('h1'),sub=$('#sub');
+sub.textContent='Читачі розділів за місяць, липень — грудень 2026 року';sub.style.cssText=`left:${C.hx}px;top:${C.hy+h1.offsetHeight+18}px;font-size:${C.sub}px;width:${F=='v'?820:C.hw}px`;
+const CM=[0,1,2,3,4,5].map(i=>Math.max(...S.flatMap(a=>a[2].slice(0,i+1))));
+window.DUR=17;
+window.seek=t=>{let m=0;for(let k=0;k<5;k++)m+=io(seg(t,2.4+k*1.75,3.7+k*1.75));m=cl(m,0,5);
+ const n=Math.min(4,Math.floor(m)),f=m-n,max=mix(CM[n],CM[n+1],f)*1.1,Y=v=>C.yb-v/max*(C.yb-C.yt),hx=mix(X(n),X(n+1),f),W=[];
+ h1.style.opacity=mix(1,1,0);sub.style.opacity=eo(seg(t,.1,.6));
+ S.forEach((a,i)=>{const g=eo(seg(t,.4+i*.1,1.3+i*.1)),v=a[2],ev=k=>{const q=Math.min(4,Math.floor(k)),r=k-q;return mix(v[q],v[q+1],r*r*(3-2*r))*g};
+  let first=v.findIndex(z=>z>0),from=Math.max(0,first-1),d='';const on=m>=from&&ev(m)>0.4;
+  if(on){const N=Math.max(1,Math.ceil((m-from)*24));for(let j=0;j<=N;j++){const k=from+(m-from)*j/N;d+=(j?'L':'M')+X(k).toFixed(1)+' '+Y(ev(k)).toFixed(1)}}
+  L[i].setAttribute('d',d||'M-9 -9');const o=on?cl(ev(m)/3*(from==first?1:1)):0;D[i].setAttribute('cx',hx);D[i].setAttribute('cy',Y(ev(m)));D[i].style.opacity=o;T[i].style.opacity=o;T[i].lastChild.textContent=fmt(ev(m));if(o>.01)W.push([i,Y(ev(m))])});
+ W.sort((a,b)=>a[1]-b[1]||a[0]-b[0]);let p=-1e9;W.forEach(w=>{w[2]=Math.max(w[1]-C.gap/2,p+C.gap);p=w[2]});let lim=C.yb-C.gap+14;for(let i=W.length-1;i>=0;i--){if(W[i][2]>lim)W[i][2]=lim;lim=W[i][2]-C.gap}
+ W.forEach(w=>T[w[0]].style.transform=`translate(${hx+26}px,${w[2]}px)`);
+ const now=Math.round(m);K.forEach((e,k)=>{e.style.fontWeight=k==now?800:400;e.style.color=k==now?'':'#55547f'});$('.mon').textContent=MON[now]+(now==0?'*':'');$('.tn').textContent=fmt(mix(TOT[n],TOT[n+1],f));
+ const e=$('#end');e.style.opacity=eo(seg(t,12.4,12.9));[...e.children].forEach((c,i)=>{const q=eo(seg(t,12.6+i*.3,13.2+i*.3));c.style.opacity=q;c.style.transform=`translateY(${(1-q)*30}px)`});
+ e.querySelector('.big').textContent=fmt(447)+' → '+fmt(mix(447,4661,io(seg(t,13,14.4))));};
+document.fonts.load('800 40px M').then(()=>{sub.style.top=(C.hy+h1.offsetHeight+18)+'px';window.READY=1;seek(+Q.get('t')||0)});
+</script></body></html>

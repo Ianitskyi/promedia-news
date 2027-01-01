@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Як зростав сайт ProMedia у 2026 році</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap">
+<!-- Дані: Google Analytics через ProMedia Pulse, знято 01.01.2027. Реєстр джерел: docs/infographic-sources/promedia-chytachi-2026.md -->
+<style>
+:root{--ink:#0f1160;--muted:#5f6377;--grid:#e3e5ea;--blue:#257de0;--accent:#b85a00}
+*{box-sizing:border-box}html,body{margin:0;background:#fff;color:var(--ink);font-family:Montserrat,system-ui,sans-serif;font-variant-numeric:tabular-nums}
+.wrap{max-width:720px;margin:0 auto;padding:18px 4px 14px}
+h2{font-size:clamp(22px,5vw,30px);line-height:1.2;font-weight:800;margin:0 0 6px}
+.sub{color:var(--muted);font-size:15px;line-height:1.4;margin:0 0 14px}
+.head{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;margin-bottom:10px}
+.month{font-size:clamp(22px,6vw,30px);font-weight:800;line-height:1.2}
+.tot{text-align:right;font-size:13px;color:var(--muted);line-height:1.3}.tot b{display:block;color:var(--accent);font-size:clamp(24px,7vw,34px);line-height:1.1;font-weight:800}
+.ctl{display:flex;align-items:center;gap:10px;margin-bottom:12px}
+.play{flex:none;width:44px;height:44px;border-radius:50%;border:0;background:var(--ink);color:#fff;cursor:pointer;display:grid;place-items:center}
+.play svg{width:18px;height:18px;fill:#fff}
+.ms{flex:1;display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.ms button{font:600 14px Montserrat,system-ui;min-height:44px;border:1.5px solid var(--grid);border-radius:10px;background:#fff;color:var(--ink);cursor:pointer;padding:0}
+.ms button[aria-pressed=true]{background:var(--blue);border-color:var(--blue);color:#fff}
+button:focus-visible{outline:3px solid #9cc2f5;outline-offset:2px}
+.chart{position:relative}
+.row{position:absolute;left:0;right:0;top:0;height:40px;display:grid;grid-template-columns:minmax(118px,32%) 1fr;gap:10px;align-items:center;border:0;background:none;color:inherit;font:inherit;text-align:left;padding:0 4px;border-radius:8px;cursor:pointer;transition:transform .7s cubic-bezier(.4,0,.2,1),opacity .4s}
+.row:hover,.row[aria-pressed=true]{background:#f1f5fb}
+.nm{font-size:14px;font-weight:600;line-height:1.15}
+.tr{position:relative;height:22px;margin-right:52px}
+.bar{display:block;height:22px;min-width:2px;border-radius:0 4px 4px 0;background:var(--blue);transition:width .7s cubic-bezier(.4,0,.2,1)}
+.val{position:absolute;top:0;line-height:22px;font-size:14px;font-weight:700;padding-left:7px;transition:left .7s cubic-bezier(.4,0,.2,1)}
+.det{min-height:46px;font-size:14px;line-height:1.5;border-top:1px solid var(--grid);padding-top:10px;margin-top:6px}
+.det b{font-weight:700}
+.src{color:var(--muted);font-size:12px;line-height:1.5;margin:10px 0 0}
+@media (prefers-reduced-motion:reduce){.row,.bar,.val{transition:none}}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <h2 id="t"></h2><p class="sub" id="s"></p>
+  <div class="head"><div class="month" id="m" aria-live="polite"></div><div class="tot"><span id="tl"></span><b id="tn"></b></div></div>
+  <div class="ctl"><button class="play" id="play" type="button"></button><div class="ms" id="ms"></div></div>
+  <div class="chart" id="chart"></div>
+  <div class="det" id="det" aria-live="polite"></div>
+  <p class="src" id="src"></p>
+</div>
+<script>
+(function(){
+var L=/[?&]lang=en\b/.test(location.search)?0:1,$=function(i){return document.getElementById(i)};
+if(!L)document.documentElement.lang="en";
+var T=L?{t:"Як зростав сайт ProMedia",s:"Читачі розділів за місяць, 2026 рік. Натисніть на розділ, щоб побачити всі місяці.",tl:"Увесь сайт, читачів",M:["Липень, із 19-го","Серпень","Вересень","Жовтень","Листопад","Грудень"],m:["лип","сер","вер","жов","лис","гру"],p:"Запустити",q:"Зупинити",d:"Натисніть на розділ",
+src:"Дані: Google Analytics, 19 липня — 31 грудня 2026 року, без заходів, схожих на ботів (оцінка). Показано розділи, які за цей час мали понад 50 читачів. Графіка: ProMedia"}:
+{t:"How the ProMedia website grew",s:"Readers of each section per month, 2026. Tap a section to see all months.",tl:"Whole website, readers",M:["July, from the 19th","August","September","October","November","December"],m:["Jul","Aug","Sep","Oct","Nov","Dec"],p:"Play",q:"Pause",d:"Tap a section",
+src:"Data: Google Analytics, 19 July – 31 December 2026, excluding visits that look like bots (an estimate). Sections with more than 50 readers in this period are shown. Graphic: ProMedia"};
+var TOT=[273,447,436,360,1921,4661],S=[
+["News","Новини",[0,3,55,144,843,3106]],["Secret Santa","Таємний Санта",[0,0,0,0,711,1108]],["Homepage","Головна сторінка",[56,113,102,79,181,179]],
+["Map of Media Communities","Карта спільнот",[15,368,141,67,54,48]],["Media Atlas","Атлас медіа",[0,0,211,26,70,36]],["Journalism Ranking","Рейтинг журфаків",[215,17,22,26,72,23]],
+["Veronika Fenshui","Вероніка Феншуй",[0,0,0,0,0,177]],["People","Люди",[0,0,0,0,57,125]],["Projects","Проєкти",[0,0,0,61,60,52]],["Brands","Бренди",[0,0,0,0,11,67]],
+["BRIEF","BRIEF",[0,0,0,0,25,31]],["Research","Дослідження",[0,0,6,19,15,22]],["Jobs","Вакансії",[3,5,9,7,27,12]]];
+var H=42,cur=5,sel=0,timer=0;
+function fmt(n){n=String(n);return n.length>4||(!L&&n.length>3)?n.replace(/\B(?=(\d{3})+$)/g,L?"\u00a0":","):n}
+$("t").textContent=T.t;$("s").textContent=T.s;$("tl").textContent=T.tl;$("src").textContent=T.src;
+T.m.forEach(function(x,i){var b=document.createElement("button");b.type="button";b.textContent=x;b.setAttribute("aria-label",T.M[i]);b.onclick=function(){stop();show(i)};$("ms").appendChild(b)});
+S.forEach(function(d,i){var b=document.createElement("button");b.type="button";b.className="row";b.innerHTML='<span class="nm"></span><span class="tr"><span class="bar"></span><span class="val"></span></span>';b.firstChild.textContent=d[L];b.onclick=function(){sel=i;show(cur)};$("chart").appendChild(b);d.el=b});
+$("chart").style.height=S.length*H+"px";
+function show(k){cur=k;var mx=Math.max.apply(0,S.map(function(d){return d[2][k]}));
+ $("m").textContent=T.M[k];$("tn").textContent=fmt(TOT[k]);
+ Array.prototype.forEach.call($("ms").children,function(b,i){b.setAttribute("aria-pressed",i===k)});
+ S.slice().sort(function(a,b){return b[2][k]-a[2][k]||S.indexOf(a)-S.indexOf(b)}).forEach(function(d,r){var v=d[2][k],w=v/mx*100;d.el.style.transform="translateY("+r*H+"px)";d.el.style.opacity=v?1:0;d.el.style.pointerEvents=v?"":"none";d.el.tabIndex=v?0:-1;
+  d.el.setAttribute("aria-hidden",!v);d.el.querySelector(".bar").style.width=w+"%";var x=d.el.querySelector(".val");x.style.left=w+"%";x.textContent=fmt(v);d.el.setAttribute("aria-label",d[L]+": "+fmt(v));d.el.setAttribute("aria-pressed",S[sel]===d)});
+ var c=S[sel];$("det").innerHTML="<b></b> ";$("det").firstChild.textContent=c[L]+":";$("det").appendChild(document.createTextNode(c[2].map(function(v,i){return T.m[i]+"\u00a0—\u00a0"+fmt(v)}).join(", ")));}
+var P='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M4 2l12 7-12 7z"/></svg>',Z='<svg viewBox="0 0 18 18" aria-hidden="true"><path d="M3 2h4v14H3zM11 2h4v14h-4z"/></svg>';
+function stop(){clearInterval(timer);timer=0;$("play").innerHTML=P;$("play").setAttribute("aria-label",T.p)}
+$("play").onclick=function(){if(timer)return stop();show(0);$("play").innerHTML=Z;$("play").setAttribute("aria-label",T.q);timer=setInterval(function(){show(cur+1);if(cur===5)stop()},1500)};
+stop();show(5);
+var wrap=document.querySelector(".wrap");function post(){try{parent.postMessage({pmEmbedHeight:Math.ceil(wrap.getBoundingClientRect().height)+2},location.origin)}catch(e){}}
+if(window.ResizeObserver)new ResizeObserver(post).observe(wrap);window.addEventListener("load",post);window.addEventListener("resize",post);post();
+})();
+</script>
+</body>
+</html>
