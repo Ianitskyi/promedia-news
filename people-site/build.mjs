@@ -318,7 +318,7 @@ ${profile ? `<script type="application/ld+json">${JSON.stringify(profile).replac
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400..800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/people.css">
 <script async src="${NEWS}/js/promedia-analytics.js"></script>
-</head>
+<script>/(?:^|;\\s*)pm_theme=dark(?:;|$)/.test(document.cookie)&&document.write('<script src="https://news.promedia.report/js/promedia-theme.js"><\\/script>')</script></head>
 <body>
 <promedia-global-header></promedia-global-header>
 ${body}

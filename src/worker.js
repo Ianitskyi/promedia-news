@@ -1,6 +1,9 @@
 import { handleDonate } from "./lib/donate.js";
 import { handleCommunity } from "./lib/community.js";
 import { runDonationJobs } from "./lib/donations.js";
+import { handleSearchRoute } from "./routes/search.js";
+import { updateSearchIndex } from "./lib/searchIndex.js";
+import { withThemeBoot } from "./lib/themeBoot.js";
 import { handlePublicRoute } from "./routes/public.js";
 import { handleAuthRoute } from "./routes/auth.js";
 import { handleAdminRoute } from "./routes/admin.js";
@@ -53,7 +56,7 @@ const NO_EDGE_CACHE = /^\/(admin|auth\/reader|api\/(admin|approvals|auth|me|read
 // Усе інше (fbclid, utm_*, gclid, випадкові хвости від ботів) у ключ кешу не йде:
 // інакше кожен перехід із Facebook/Telegram мав унікальну адресу, кеш промахувався
 // й запит ішов у D1 (27.11.2026 знову вичерпали денний ліміт читань).
-const CACHE_KEY_PARAMS = new Set(["tag", "topic", "sort", "before", "limit", "mediaId", "important", "withHero", "lang", "featured", "status"]);
+const CACHE_KEY_PARAMS = new Set(["tag", "topic", "sort", "before", "limit", "mediaId", "important", "withHero", "lang", "featured", "status", "q", "section", "period", "from", "to", "page"]);
 
 function edgeCacheKey(url) {
   const key = new URL(url.origin + url.pathname);
@@ -203,7 +206,7 @@ async function handleRequest(request, env, ctx, url) {
         if (hit) return hit;
       }
 
-      const publicRes = (await handleProjectsPublicRoute(request, env, url)) || (await handlePublicRoute(request, env, url));
+      const publicRes = await withThemeBoot((await handleSearchRoute(request, env, url)) || (await handleProjectsPublicRoute(request, env, url)) || (await handlePublicRoute(request, env, url)));
       if (publicRes) {
         if (cache && publicRes.status === 200 && !publicRes.headers.has("Set-Cookie")) {
           const cached = new Response(publicRes.body, publicRes);
@@ -236,6 +239,8 @@ async function scheduled(event, env, ctx) {
     // 2 години після правки — тож їм досить запуску раз на 15 хвилин (економія читань D1).
     const minute = new Date(event.scheduledTime || Date.now()).getUTCMinutes();
     if (minute % 15 < 5) {
+      // Пошук по сайту: невелика порція змінених опублікованих матеріалів (src/lib/searchIndex.js).
+      ctx.waitUntil(updateSearchIndex(env.DB).catch(e => console.error("search-index", e?.message)));
       // Автопостинг у Threads (src/lib/threads.js) — після розкладу, щоб не заважати публікації.
       ctx.waitUntil(runThreadsAutopost(env).catch(e => console.error("threads", e)));
       // Telegram-канал і Bluesky — за тими самими правилами (src/lib/socialPost.js).
