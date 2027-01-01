@@ -1,0 +1,133 @@
+{
+  "slug": "do-25-tysiach-yevro-na-zustrichi-molodi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T08:10:13.513Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Цифри й дати збігаються з джерелами, усі обов'язкові правки першого проходу внесено. Хибних фактів, дослівних запозичень і браку контексту не знайдено, цитат у тексті немає. Лишилися дві дрібні правки: уточнити, що заявники й три національні партнери – молодіжні неурядові організації, і не приписувати мову заявки реєстрації. Ще одна правка стилістична. Джерела читано через WebFetch (переважно збережені копії, rm.coe.int – від 30–31.12.2026), з переказом і короткими цитатами, а не повним текстом. Файл групового фото з папки перевірки переглянуто візуально; метадані Вікісховища в цьому проході повторно не звірено.",
+    "factCheck": [
+      {
+        "claim": "Податися може міжнародна молодіжна організація, міжнародна або субрегіональна мережа. Національній молодіжній організації потрібен міжнародний партнер або щонайменше три національні організації-партнерки з трьох інших країн Ради Європи.",
+        "status": "doubtful",
+        "evidence": "Неповно. П. 5.1 умов говорить про неурядові молодіжні організації, а три партнери мають бути саме національними молодіжними організаціями («3 partner national youth organisations in 3 other member States», цитата за першим проходом; у другому зміст підтверджено).",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": "Податися може міжнародна молодіжна неурядова організація, міжнародна або субрегіональна мережа таких організацій. Національній потрібен міжнародний партнер або щонайменше три національні молодіжні організації з трьох інших країн Ради Європи."
+      },
+      {
+        "claim": "Зареєструватися й подати заявку англійською або французькою можна на платформі фонду",
+        "status": "doubtful",
+        "evidence": "Вимога щодо мови в умовах стосується заявок: «The proposals must be submitted in English or French». Про мову реєстрації у звірених уривках не йдеться.",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": "Зареєструватися й подати заявку можна [на платформі фонду](https://support4youth.coe.int). Заявку пишуть англійською або французькою."
+      },
+      {
+        "claim": "Зустріч в Україні можна запропонувати; такі проєкти окремо розглядають із безпековою командою; запасне місце біля кордону чи за кордоном",
+        "status": "confirmed",
+        "evidence": "Відповідь 8: із безпековою командою радяться щодо кожного проєкту в Україні, поради дають «on a case-by-case basis»; запасне місце – «a town near the border or a city outside Ukraine».",
+        "sourceUrl": "https://rm.coe.int/questions-and-answers-2027-c7-a-11-dec-2808-4947-4586-v-1/48802f34bf",
+        "fix": ""
+      },
+      {
+        "claim": "Орієнтовний бюджет – 150 тисяч євро; шість проєктів; до 25 тисяч євро",
+        "status": "confirmed",
+        "evidence": "«The indicative available budget… is €150 000»; «intends to award 6 grants of a maximum amount of…».",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": ""
+      },
+      {
+        "claim": "Дедлайн 18:00 15 лютого за київським часом",
+        "status": "confirmed",
+        "evidence": "«15 February 2027, 17:00 CET» – це 18:00 за Києвом.",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": ""
+      },
+      {
+        "claim": "Запитання англійською або французькою до 8 лютого",
+        "status": "confirmed",
+        "evidence": "«at the latest one week before the application deadline»: за тиждень до 15 лютого – 8 лютого.",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": ""
+      },
+      {
+        "claim": "Формати; сім країн; 75% до 30 років; чотири дні; хоча б одна тема",
+        "status": "confirmed",
+        "evidence": "«at least seven… member States»; «at least 75% are not older than 30»; «in principle… at least 4 programme days»; «one or several of the following youth sector priorities».",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": ""
+      },
+      {
+        "claim": "Одна організація з України; місцева може бути лише партнером",
+        "status": "confirmed",
+        "evidence": "Відповідь 3.",
+        "sourceUrl": "https://rm.coe.int/questions-and-answers-2027-c7-a-11-dec-2808-4947-4586-v-1/48802f34bf",
+        "fix": ""
+      },
+      {
+        "claim": "Реєстрація до двох тижнів, підтвердження до завершення конкурсу",
+        "status": "confirmed",
+        "evidence": "«may take up to 2 weeks»; «validated by the EYF secretariat no later than the deadline of this call». Кінець січня – правильний розрахунок редакції.",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": ""
+      },
+      {
+        "claim": "Власний внесок: гроші, приміщення, волонтери; дорога входить у грант",
+        "status": "confirmed",
+        "evidence": "Відповіді 13 і 15. За п. 2.5 умов це можуть бути й кошти третіх сторін.",
+        "sourceUrl": "https://rm.coe.int/questions-and-answers-2027-c7-a-11-dec-2808-4947-4586-v-1/48802f34bf",
+        "fix": ""
+      },
+      {
+        "claim": "80% після угоди, решта після звітів; результати до 10 травня; старт 1 червня – 1 грудня 2027, завершення до 30 червня 2028",
+        "status": "confirmed",
+        "evidence": "Усі дати й частки збігаються.",
+        "sourceUrl": "https://rm.coe.int/call-ukraine-2027/48802eec1d",
+        "fix": ""
+      },
+      {
+        "claim": "У 2026 році 18 заявок, шість переможців; ESN Ukraine – майже 17 тисяч євро, Варшава",
+        "status": "confirmed",
+        "evidence": "«received 18 applications»; «Six grants were awarded»; ESN Ukraine – €16 996,31, Warsaw; Youth Action Against Disinformation, Polarisation and Discrimination. Шість із 18 – рівно третина.",
+        "sourceUrl": "https://www.coe.int/en/web/european-youth-foundation/youth-initiatives-in-support-of-young-people-from-ukraine",
+        "fix": ""
+      },
+      {
+        "claim": "Фонд підтримує молодіжні організації, які працюють для миру, порозуміння та прав людини",
+        "status": "confirmed",
+        "evidence": "Фонд дає гранти молодіжним організаціям; мета – «promote peace, understanding and international co-operation… respect for human rights».",
+        "sourceUrl": "https://www.coe.int/en/web/european-youth-foundation",
+        "fix": ""
+      },
+      {
+        "claim": "Рада Європи – міжнародна організація 46 держав, не частина ЄС",
+        "status": "confirmed",
+        "evidence": "«now includes 46 European countries»; сторінка окремо описує інституцію 27 держав ЄС. Пряма фраза про окрему організацію – на сторінці quiz, яку звірив перший прохід.",
+        "sourceUrl": "https://www.coe.int/en/web/about-us/do-not-get-confused",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "такі проєкти окремо розглядають із безпековою командою Ради Європи",
+        "problem": "Безособово: незрозуміло, хто з ким розглядає.",
+        "fix": "але щодо кожного такого проєкту радяться з безпековою командою Ради Європи"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "Український заголовок не змінювати. У перекладах, SEO-заголовках і метаописах додати Україну: «Up to €25,000 for international youth meetings involving Ukrainians: deadline 15 February».",
+        "why": "Правило про самодостатній заголовок іншомовних версій; це завдання для перекладу, не правка цього тексту."
+      }
+    ],
+    "headlineOptions": [
+      "До 25 тисяч євро на міжнародні зустрічі молоді: дедлайн 15 лютого",
+      "До 25 тисяч євро на зустрічі молоді за участю українців: дедлайн 15 лютого"
+    ],
+    "illustration": []
+  }
+}
