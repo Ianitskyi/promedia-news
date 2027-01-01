@@ -1,0 +1,54 @@
+{
+  "slug": "khto-trymaie-oboronu-vid-rosiiskykh-manipuliatsii-v-ukraini",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:36:59.257Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Правки внесено правильно, твердження більше не сильніші за звіт. Лишилося пояснити явище; в англійській дослівну цитату замінено переказом. Решта англійського тексту збігається.",
+    "factCheck": [
+      {
+        "claim": "Головна думка, авторка, дата, Грузія 2008 року, свобода слова, допомога США",
+        "status": "confirmed",
+        "evidence": "Відповідає с. v–vi, 26–32 звіту.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "EN: «She calls civil society the true backbone of the response to manipulation»",
+        "status": "confirmed",
+        "evidence": "Зміст правильний, але в українській тут пряма цитата, а оригінал звіту англійський.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "==Civil society “forms the true backbone” of efforts to counter manipulation==, she writes."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Хто тримає оборону від російських маніпуляцій в Україні, — SIPRI",
+        "problem": "Бажано: питання з атрибуцією через тире не складається граматично.",
+        "fix": "Громадянське суспільство — основа захисту України від російських маніпуляцій, — дослідження SIPRI"
+      },
+      {
+        "fragment": "Who holds the line against Russian manipulation in Ukraine: SIPRI study",
+        "problem": "Бажано: та сама проблема.",
+        "fix": "Civil society is the backbone of Ukraine's defence against Russian manipulation: SIPRI study"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "російських інформаційних маніпуляцій",
+        "fix": "Додати після першого абзацу: «Ідеться про навмисні скоординовані дії, що загрожують демократичним процесам». EN: “The term covers intentional, coordinated behaviour that threatens democratic processes.”"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Громадянське суспільство — основа захисту України від російських маніпуляцій, — дослідження SIPRI"
+    ],
+    "illustration": []
+  }
+}
