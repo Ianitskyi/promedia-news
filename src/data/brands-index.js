@@ -1295,6 +1295,51 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "kyiv-fm",
+    "tag": "Київ FM",
+    "aliases": [
+      "Голос Києва"
+    ],
+    "group": "ua",
+    "kind": "radio",
+    "country": "Україна",
+    "name": {
+      "uk": "Київ FM",
+      "en": "Kyiv FM"
+    },
+    "type": {
+      "uk": "комунальна радіостанція Києва",
+      "en": "municipal radio station in Kyiv, Ukraine"
+    },
+    "summary": {
+      "uk": "Радіо комунального підприємства «Радіостанція «Голос Києва»».",
+      "en": "A radio station run by the Kyiv municipal company Radiostantsiia Holos Kyieva."
+    }
+  },
+  {
+    "slug": "kyiv24",
+    "tag": "КИЇВ24",
+    "aliases": [
+      "Телеканал «Київ»",
+      "Київ24"
+    ],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "КИЇВ24",
+      "en": "KYIV24"
+    },
+    "type": {
+      "uk": "комунальний телеканал Києва",
+      "en": "municipal TV channel in Kyiv, Ukraine"
+    },
+    "summary": {
+      "uk": "Телеканал комунального підприємства Київської міської ради «Телекомпанія «Київ»».",
+      "en": "A TV channel run by the Kyiv City Council's municipal company Telekompaniia Kyiv."
+    }
+  },
+  {
     "slug": "kyivstar-tb",
     "tag": "Київстар ТБ",
     "aliases": [
