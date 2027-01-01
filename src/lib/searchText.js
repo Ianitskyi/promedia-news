@@ -13,6 +13,17 @@ export function foldWord(word) {
     .replace(/([a-z])[\u0300-\u036f]+/g, "$1").normalize("NFC");
 }
 
+// «г» і «ґ» для читача — те саме («Гонгадзе» = «Ґонґадзе»; рішення Андрія Яніцького, 01.01.2027).
+// Індекс зберігає слова, як їх написано, а запит шукає обидва написання, тож архів не переіндексовуємо.
+export const sameG = word => word.replace(/ґ/g, "г");
+const MAX_G = 4; // 2⁴ = 16 варіантів; у довших словах перебираємо перші чотири «г»
+
+function gVariants(word) {
+  let out = [""], seen = 0;
+  for (const ch of word) out = ch === "г" && seen++ < MAX_G ? out.flatMap(v => [v + "г", v + "ґ"]) : out.map(v => v + ch);
+  return out;
+}
+
 export function normalizeText(text) {
   return foldWord(String(text || "").normalize("NFC"))
     .replace(/[\u3040-\u30ff\u3400-\u9fff\uf900-\ufaff々ー]/gu, " $& ")
@@ -61,7 +72,7 @@ export function parseQuery(query) {
   for (const word of foldWord(raw).split(/[^\p{L}\p{N}]+/u)) {
     if (!word) continue;
     if (CJK.test(word)) terms.push({ cjk: true, text: normalizeText(word) });
-    else if (word.length > 1 || /\p{N}/u.test(word)) terms.push({ text: word, stem: stem(word) });
+    else if (word.length > 1 || /\p{N}/u.test(word)) terms.push({ text: sameG(word), stem: sameG(stem(word)) });
     if (terms.length >= MAX_TERMS) break;
   }
   return terms;
@@ -71,7 +82,9 @@ function termExpr(t) {
   if (t.cjk) return `"${t.text}"`;
   if (SPECIAL[t.text] || /^києв/.test(t.text)) return '("київ"* OR "києв"*)';
   // Короткі слова (США, ШІ, 24) — лише точний збіг, інакше знайдеться будь-що.
-  return t.text.length < 4 ? `"${t.text}"` : `"${t.stem}"*`;
+  const short = t.text.length < 4;
+  const all = gVariants(short ? t.text : t.stem).map(v => short ? `"${v}"` : `"${v}"*`);
+  return all.length > 1 ? `(${all.join(" OR ")})` : all[0];
 }
 
 export function ftsExpression(terms, lang, join = "AND") {
@@ -80,7 +93,7 @@ export function ftsExpression(terms, lang, join = "AND") {
 }
 
 const matches = (word, terms) => {
-  const w = foldWord(word);
+  const w = sameG(foldWord(word));
   return terms.some(t => t.cjk ? false
     : (SPECIAL[t.text] || /^києв/.test(t.text)) ? /^ки[їє]в/.test(w)
     : t.text.length < 4 ? w === t.text : w.startsWith(t.stem));

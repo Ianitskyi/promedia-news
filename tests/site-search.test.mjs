@@ -98,3 +98,19 @@ test("highlighting, snippet and the request limit", () => {
   let last; for (let i = 0; i < 41; i++) last = tooMany("192.0.2.1", 1000);
   assert.equal(last, true); assert.equal(tooMany("192.0.2.1", 62000), false);
 });
+
+test("г and ґ are the same letter for the reader", async () => {
+  const db = await setup();
+  db.raw.exec(`INSERT INTO articles (slug,title,excerpt,body_md,tags,status,published_at,author_id) VALUES
+    ('g1','Премія Ґонґадзе','Лід','Текст','[]','published','2026-12-29T08:00:00.000Z',1),
+    ('g2','Газета про Гонгадзе','Лід','Агрегатор','[]','published','2026-12-28T08:00:00.000Z',1)`);
+  await updateSearchIndex(db);
+  for (const q of ["Гонгадзе", "Ґонґадзе", "Гонґадзе", "ґонгадзе"]) {
+    const found = await search(db, params(q));
+    assert.equal(found.items.length, 2, q);
+    assert.ok(found.items.every(i => i.title.some(p => p.hit)), `${q}: highlighted`);
+    assert.ok(found.profiles.some(p => p.name === "Георгій Ґонґадзе"), `${q}: profile`);
+  }
+  assert.equal((await search(db, params("ґазета"))).items.length, 1);
+  assert.equal((await search(db, params("премія Гонгадзе"))).items.length, 1);
+});

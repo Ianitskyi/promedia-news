@@ -1,5 +1,5 @@
 // Пошук по опублікованому: новини й статті, проєкти, картки людей і брендів.
-import { parseQuery, ftsExpression, foldWord, snippet, highlight } from "./searchText.js";
+import { parseQuery, ftsExpression, foldWord, sameG, snippet, highlight } from "./searchText.js";
 import { SEARCH_LANGS } from "./searchIndex.js";
 import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
@@ -53,7 +53,7 @@ export function findProfiles(terms, lang, limit = 4) {
     const out = [];
     for (const x of list) {
       if (x.tagOnly) continue;
-      const words = [x.name?.uk, x.name?.en, ...(x.aliases || [])].join(" ").split(/[^\p{L}\p{N}'’ʼ]+/u).map(foldWord);
+      const words = [x.name?.uk, x.name?.en, ...(x.aliases || [])].join(" ").split(/[^\p{L}\p{N}'’ʼ]+/u).map(w => sameG(foldWord(w)));
       if (terms.every(t => words.some(w => t.text.length < 4 ? w === t.text : w.startsWith(t.stem)))) {
         const pick = o => (lang === "uk" ? o?.uk : o?.en) || o?.uk || "";
         out.push({ kind, name: pick(x.name), note: pick(x.role || x.type), url: `${base}${prefix}/${x.slug}/` });
