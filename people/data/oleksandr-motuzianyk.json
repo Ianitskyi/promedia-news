@@ -1,0 +1,56 @@
+{
+  "slug": "oleksandr-motuzianyk",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Олександр Мотузяник",
+    "en": "Oleksandr Motuzianyk"
+  },
+  "sort": {
+    "uk": "Мотузяник Олександр",
+    "en": "Motuzianyk Oleksandr"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "полковник, колишній речник Міністерства оборони України",
+    "en": "Colonel, former spokesperson for Ukraine's Ministry of Defence"
+  },
+  "summary": {
+    "uk": "Полковник, у 2022 році — речник Міністерства оборони України; член Національної спілки журналістів України.",
+    "en": "Colonel, spokesperson for Ukraine's Ministry of Defence in 2022; member of the National Union of Journalists of Ukraine."
+  },
+  "bio": {
+    "uk": "Олександр Мотузяник — полковник, член Національної спілки журналістів України, кавалер ордена Данила Галицького. У 2016 році був речником Міністерства оборони з питань АТО, у 2022 році — речником Міністерства оборони України.\n\nУ квітні 2024 року увійшов до Координаційного комітету кампанії Ради Європи «Журналісти мають значення» в Україні. Тоді керував експертною групою з питань роботи з цільовими аудиторіями в Директораті інформаційної політики у сфері оборони та стратегічних комунікацій Міноборони.",
+    "en": "Oleksandr Motuzianyk is a colonel, a member of the National Union of Journalists of Ukraine and a holder of the Order of Danylo Halytskyi. In 2016 he was the Ministry of Defence spokesperson on the military operation in eastern Ukraine, and in 2022 the ministry's spokesperson.\n\nIn April 2024 he joined the Coordination Committee of the Council of Europe's Journalists Matter campaign in Ukraine. At the time he led an expert group on work with target audiences at the ministry's directorate for defence information policy and strategic communications."
+  },
+  "facts": [
+    [
+      "Звання",
+      "полковник"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "НСЖУ: Інтерв'ю з речником Міноборони Олександром Мотузяником",
+      "url": "https://nsju.org/novini/rechnyk-minoborony-oleksandr-motuzyanyk-za-ostanni-roky-v-derzhavi-vyrosla-czila-armiya-vijskovyh-zhurnalistiv/"
+    },
+    {
+      "title": "Український кризовий медіацентр: брифінг Олександра Мотузяника, 6 вересня 2016 року",
+      "url": "https://www.youtube.com/watch?v=wiKCpfC_NFM"
+    },
+    {
+      "title": "НСЖУ: В Україні починає діяти Координаційний комітет з реалізації кампанії Ради Європи",
+      "url": "https://nsju.org/novini/u-ukrayini-pochynaye-diyaty-koordynaczijnyj-komitet-z-realizacziyi-kampaniyi-rady-yevropy/"
+    },
+    {
+      "title": "ProMedia: Що держава обіцяє зробити для безпеки журналістів",
+      "url": "https://news.promedia.report/article/shcho-derzhava-obitsiaie-zrobyty-dlia-bezpeky-zhurnalistiv"
+    }
+  ],
+  "updated": "2027-01-01",
+  "nameEvidence": {
+    "url": "https://nsju.org/novini/rechnyk-minoborony-oleksandr-motuzyanyk-za-ostanni-roky-v-derzhavi-vyrosla-czila-armiya-vijskovyh-zhurnalistiv/",
+    "quote": "Олександр Мотузяник, речник Міністерства оборони України."
+  }
+}

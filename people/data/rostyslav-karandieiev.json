@@ -1,0 +1,60 @@
+{
+  "slug": "rostyslav-karandieiev",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Ростислав Карандєєв",
+    "en": "Rostyslav Karandieiev"
+  },
+  "sort": {
+    "uk": "Карандєєв Ростислав",
+    "en": "Karandieiev Rostyslav"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "директор — художній керівник Дніпровської опери, колишній виконувач обов'язків міністра культури",
+    "en": "Director and artistic head of the Dnipro Opera, former acting minister of culture"
+  },
+  "summary": {
+    "uk": "Керівник Дніпровського театру опери та балету; у 2023–2024 роках виконував обов'язки міністра культури та інформаційної політики.",
+    "en": "Head of the Dnipro Opera and Ballet Theatre; acting minister of culture and information policy in 2023–2024."
+  },
+  "bio": {
+    "uk": "Ростислав Карандєєв — український посадовець. З липня 2023 року до вересня 2024 року тимчасово виконував обов'язки міністра культури та інформаційної політики України.\n\nРаніше був заступником міністра культури (2015–2016), державним секретарем Міністерства культури (2016–2020) і першим заступником міністра культури та інформаційної політики (з 2020 року).\n\nУ квітні 2024 року очолив Координаційний комітет кампанії Ради Європи «Журналісти мають значення» в Україні. Комітет працює над безпекою журналістів.\n\n7 квітня 2025 року став директором — художнім керівником Дніпровського академічного театру опери та балету.",
+    "en": "Rostyslav Karandieiev is a Ukrainian official. From July 2023 to September 2024 he was Ukraine's acting minister of culture and information policy.\n\nHe was earlier deputy minister of culture (2015–2016), state secretary of the Ministry of Culture (2016–2020) and first deputy minister of culture and information policy (from 2020).\n\nIn April 2024 he became chair of the Coordination Committee of the Council of Europe's Journalists Matter campaign in Ukraine, which works on the safety of journalists.\n\nOn 7 April 2025 he was appointed director and artistic head of the Dnipro Academic Opera and Ballet Theatre."
+  },
+  "facts": [
+    [
+      "Посада",
+      "директор — художній керівник Дніпровського театру опери та балету"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "Дніпровський театр опери та балету: Керівництво",
+      "url": "https://www.opera-ballet.com.ua/leadership/"
+    },
+    {
+      "title": "Суспільне Культура: Уряд призначив Ростислава Карандєєва в. о. міністра культури",
+      "url": "https://suspilne.media/culture/539041-urad-priznaciv-rostislava-karandeeva-vo-ministra-kulturi/"
+    },
+    {
+      "title": "Чесно: Ростислав Карандєєв",
+      "url": "https://www.chesno.org/politician/73593/"
+    },
+    {
+      "title": "НСЖУ: В Україні починає діяти Координаційний комітет з реалізації кампанії Ради Європи",
+      "url": "https://nsju.org/novini/u-ukrayini-pochynaye-diyaty-koordynaczijnyj-komitet-z-realizacziyi-kampaniyi-rady-yevropy/"
+    },
+    {
+      "title": "ProMedia: Що держава обіцяє зробити для безпеки журналістів",
+      "url": "https://news.promedia.report/article/shcho-derzhava-obitsiaie-zrobyty-dlia-bezpeky-zhurnalistiv"
+    }
+  ],
+  "updated": "2027-01-01",
+  "nameEvidence": {
+    "url": "https://www.opera-ballet.com.ua/leadership/",
+    "quote": "Ростислав Карандєєв, директор-художній керівник Дніпровського академічного театру опери та балету"
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "olha-vdovenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Ольга Вдовенко",
+    "en": "Olha Vdovenko"
+  },
+  "sort": {
+    "uk": "Вдовенко Ольга",
+    "en": "Vdovenko Olha"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "адвокатеса, медіаюристка, директорка з юридичних питань ГО «Платформа прав людини»",
+    "en": "Lawyer and media law expert, legal director of the NGO Human Rights Platform"
+  },
+  "summary": {
+    "uk": "Адвокатеса й медіаюристка, директорка з юридичних питань ГО «Платформа прав людини».",
+    "en": "Lawyer and media law expert, legal director of the Ukrainian NGO Human Rights Platform."
+  },
+  "bio": {
+    "uk": "Ольга Вдовенко — адвокатеса й медіаюристка, директорка з юридичних питань ГО «Платформа прав людини». Експертка з доступу до публічної інформації.\n\nУвійшла до робочої групи при парламентському Комітеті з питань свободи слова, яка напрацьовувала захист від судового тиску на журналістів. Надавала юридичну підтримку ГО «Жінки в медіа» у справі журналістки Олени Мудрої.\n\nУ квітні 2024 року увійшла до Координаційного комітету кампанії Ради Європи «Журналісти мають значення» в Україні.",
+    "en": "Olha Vdovenko is a lawyer and media law expert, legal director of the Ukrainian NGO Human Rights Platform. She specialises in access to public information.\n\nShe joined a working group under the parliamentary Committee on Freedom of Speech that drafted protections against legal pressure on journalists. She provided legal support to the NGO Women in Media in the case of journalist Olena Mudra.\n\nIn April 2024 she joined the Coordination Committee of the Council of Europe's Journalists Matter campaign in Ukraine."
+  },
+  "facts": [
+    [
+      "Організація",
+      "ГО «Платформа прав людини»"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ВУМ онлайн: Ольга Вдовенко",
+      "url": "https://vumonline.ua/teacher/olga-vdovenko/"
+    },
+    {
+      "title": "ZMINA: Атаки на журналістку Олену Мудру",
+      "url": "https://zmina.info/news/ataky-na-zhurnalistku-olenu-mudru-anonimni-sajty-zalyshayutsya-poza-vidpovidalnistyu/"
+    },
+    {
+      "title": "Платформа прав людини: У Києві обговорили майбутнє анти-SLAPP законодавства України",
+      "url": "https://ppl.org.ua/u-kiyevi-obgovorili-majbutnye-anti-slapp-zakonodavstva-ukrayini.html"
+    },
+    {
+      "title": "Громадський простір: Онлайн-зустріч з медіаюристами",
+      "url": "https://www.prostir.ua/event/onlajn-zustrich-z-mediayurystamy-hromadskoji-orhanizatsiji-platforma-prav-lyudyny/"
+    },
+    {
+      "title": "НСЖУ: В Україні починає діяти Координаційний комітет з реалізації кампанії Ради Європи",
+      "url": "https://nsju.org/novini/u-ukrayini-pochynaye-diyaty-koordynaczijnyj-komitet-z-realizacziyi-kampaniyi-rady-yevropy/"
+    },
+    {
+      "title": "ProMedia: Що держава обіцяє зробити для безпеки журналістів",
+      "url": "https://news.promedia.report/article/shcho-derzhava-obitsiaie-zrobyty-dlia-bezpeky-zhurnalistiv"
+    }
+  ],
+  "updated": "2027-01-01",
+  "nameEvidence": {
+    "url": "https://zmina.info/news/ataky-na-zhurnalistku-olenu-mudru-anonimni-sajty-zalyshayutsya-poza-vidpovidalnistyu/",
+    "quote": "директорка з юридичних питань організації “Платформа прав людини” Ольга Вдовенко"
+  }
+}

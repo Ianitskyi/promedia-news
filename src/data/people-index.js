@@ -10686,6 +10686,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleksandr-motuzianyk",
+    "tag": "Олександр Мотузяник",
+    "aliases": [],
+    "name": {
+      "uk": "Олександр Мотузяник",
+      "en": "Oleksandr Motuzianyk"
+    },
+    "role": {
+      "uk": "полковник, колишній речник Міністерства оборони України",
+      "en": "Colonel, former spokesperson for Ukraine's Ministry of Defence"
+    },
+    "summary": {
+      "uk": "Полковник, у 2022 році — речник Міністерства оборони України; член Національної спілки журналістів України.",
+      "en": "Colonel, spokesperson for Ukraine's Ministry of Defence in 2022; member of the National Union of Journalists of Ukraine."
+    }
+  },
+  {
     "slug": "oleksandr-nazarenko",
     "tag": "Олександр Назаренко",
     "aliases": [],
@@ -11248,6 +11265,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Медіааналітикиня ГО «Жінки в медіа» і керівниця досліджень ГО «Інтерньюз-Україна», співавторка звіту «Гендерний профіль українських медіа — 2026».",
       "en": "Media analyst at the NGO Women in Media and head of research at Internews-Ukraine; co-author of the report Gender Profile of Ukrainian Media 2026."
+    }
+  },
+  {
+    "slug": "olha-vdovenko",
+    "tag": "Ольга Вдовенко",
+    "aliases": [],
+    "name": {
+      "uk": "Ольга Вдовенко",
+      "en": "Olha Vdovenko"
+    },
+    "role": {
+      "uk": "адвокатеса, медіаюристка, директорка з юридичних питань ГО «Платформа прав людини»",
+      "en": "Lawyer and media law expert, legal director of the NGO Human Rights Platform"
+    },
+    "summary": {
+      "uk": "Адвокатеса й медіаюристка, директорка з юридичних питань ГО «Платформа прав людини».",
+      "en": "Lawyer and media law expert, legal director of the Ukrainian NGO Human Rights Platform."
     }
   },
   {
@@ -12430,6 +12464,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "rostyslav-karandieiev",
+    "tag": "Ростислав Карандєєв",
+    "aliases": [],
+    "name": {
+      "uk": "Ростислав Карандєєв",
+      "en": "Rostyslav Karandieiev"
+    },
+    "role": {
+      "uk": "директор — художній керівник Дніпровської опери, колишній виконувач обов'язків міністра культури",
+      "en": "Director and artistic head of the Dnipro Opera, former acting minister of culture"
+    },
+    "summary": {
+      "uk": "Керівник Дніпровського театру опери та балету; у 2023–2024 роках виконував обов'язки міністра культури та інформаційної політики.",
+      "en": "Head of the Dnipro Opera and Ballet Theatre; acting minister of culture and information policy in 2023–2024."
+    }
+  },
+  {
     "slug": "rupert-humphries",
     "tag": "Руперт Гамфріс",
     "aliases": [
@@ -13097,6 +13148,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Очолює НСЖУ; опікується безпекою журналістів і підтримкою місцевих медіа в прифронтових регіонах.",
       "en": "Heads the NUJU, focusing on journalists' safety and support for local media near the front."
+    }
+  },
+  {
+    "slug": "serhii-tsurika",
+    "tag": "Сергій Цуріка",
+    "aliases": [],
+    "name": {
+      "uk": "Сергій Цуріка",
+      "en": "Serhii Tsurika"
+    },
+    "role": {
+      "uk": "полковник, у 2024 році — начальник Управління стратегічних комунікацій Генерального штабу ЗСУ",
+      "en": "Colonel, in 2024 head of the Strategic Communications Directorate of Ukraine's General Staff"
+    },
+    "summary": {
+      "uk": "Полковник Збройних сил України; у 2024 році очолював Управління стратегічних комунікацій Генерального штабу.",
+      "en": "Colonel in Ukraine's Armed Forces; headed the General Staff's Strategic Communications Directorate in 2024."
     }
   },
   {

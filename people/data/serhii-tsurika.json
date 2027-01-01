@@ -1,0 +1,52 @@
+{
+  "slug": "serhii-tsurika",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Сергій Цуріка",
+    "en": "Serhii Tsurika"
+  },
+  "sort": {
+    "uk": "Цуріка Сергій",
+    "en": "Tsurika Serhii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "полковник, у 2024 році — начальник Управління стратегічних комунікацій Генерального штабу ЗСУ",
+    "en": "Colonel, in 2024 head of the Strategic Communications Directorate of Ukraine's General Staff"
+  },
+  "summary": {
+    "uk": "Полковник Збройних сил України; у 2024 році очолював Управління стратегічних комунікацій Генерального штабу.",
+    "en": "Colonel in Ukraine's Armed Forces; headed the General Staff's Strategic Communications Directorate in 2024."
+  },
+  "bio": {
+    "uk": "Сергій Цуріка — полковник Збройних сил України. У 2024 році очолював Управління стратегічних комунікацій Генерального штабу ЗСУ.\n\nУ квітні 2024 року увійшов до Координаційного комітету кампанії Ради Європи «Журналісти мають значення» в Україні.",
+    "en": "Serhii Tsurika is a colonel in Ukraine's Armed Forces. In 2024 he headed the Strategic Communications Directorate of the General Staff.\n\nIn April 2024 he joined the Coordination Committee of the Council of Europe's Journalists Matter campaign in Ukraine."
+  },
+  "facts": [
+    [
+      "Звання",
+      "полковник"
+    ]
+  ],
+  "sources": [
+    {
+      "title": "ТСН: У Генштабі повідомили, скільки російських солдатів воює в Україні",
+      "url": "https://tsn.ua/ato/u-genshtabi-povidomili-skilki-rosiyskih-soldativ-voyuye-v-ukrayini-2520571.html"
+    },
+    {
+      "title": "НСЖУ: В Україні починає діяти Координаційний комітет з реалізації кампанії Ради Європи",
+      "url": "https://nsju.org/novini/u-ukrayini-pochynaye-diyaty-koordynaczijnyj-komitet-z-realizacziyi-kampaniyi-rady-yevropy/"
+    },
+    {
+      "title": "ProMedia: Що держава обіцяє зробити для безпеки журналістів",
+      "url": "https://news.promedia.report/article/shcho-derzhava-obitsiaie-zrobyty-dlia-bezpeky-zhurnalistiv"
+    }
+  ],
+  "updated": "2027-01-01",
+  "nameEvidence": {
+    "url": "https://tsn.ua/ato/u-genshtabi-povidomili-skilki-rosiyskih-soldativ-voyuye-v-ukrayini-2520571.html",
+    "quote": "начальник управління стратегічних комунікацій Генерального штабу ЗСУ полковник Сергій Цуріка"
+  }
+}
