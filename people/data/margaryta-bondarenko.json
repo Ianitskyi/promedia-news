@@ -1,0 +1,58 @@
+{
+  "slug": "margaryta-bondarenko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Маргарита Бондаренко",
+    "en": "Margarita Bondarenko"
+  },
+  "sort": {
+    "uk": "Бондаренко Маргарита",
+    "en": "Bondarenko Margarita"
+  },
+  "aliases": [
+    "Марго Бонд",
+    "Margo Bond"
+  ],
+  "role": {
+    "uk": "комунікаційниця",
+    "en": "communications specialist",
+    "de": "Kommunikationsfachfrau"
+  },
+  "summary": {
+    "uk": "Комунікаційниця, колишня керівниця відділу PR і комунікацій українського OTP Bank. Розбирає промови політиків у Facebook під іменем Марго Бонд.",
+    "en": "Communications specialist and former head of PR and communications at OTP Bank in Ukraine. Analyses political speeches on Facebook as Margo Bond.",
+    "de": "Kommunikationsfachfrau, früher Leiterin der PR- und Kommunikationsabteilung der OTP Bank in der Ukraine. Analysiert auf Facebook als Margo Bond politische Reden."
+  },
+  "bio": {
+    "uk": "Маргарита Бондаренко багато років працювала в банківських комунікаціях. Із грудня 2001 року була PR-менеджеркою «Райффайзенбанку Україна», з квітня 2006 року – OTP Bank в Україні, а в лютому 2008 року очолила там відділ PR і комунікацій.\n\nУ Facebook, де вона підписується як Марго Бонд, аналізує промови політиків. 1 січня 2027 року ProMedia з її дозволу переказало її розбір новорічного звернення Володимира Зеленського.",
+    "en": "Margarita Bondarenko worked in banking communications for many years. She was a PR manager at Raiffeisenbank Ukraine from December 2001 and at OTP Bank in Ukraine from April 2006, and became head of its PR and communications department in February 2008.\n\nOn Facebook, where she uses the name Margo Bond, she analyses politicians' speeches. On 1 January 2027 ProMedia retold, with her permission, her analysis of Volodymyr Zelenskyy's New Year address."
+  },
+  "facts": [
+    [
+      "Фах",
+      "комунікації"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "PR Directory Ukraine: PR specialists in Ukrainian companies",
+      "url": "https://prdirectoryukraine.com.ua/en/node/13"
+    },
+    {
+      "title": "Facebook: розбір новорічного звернення Зеленського (01.01.2027)",
+      "url": "https://www.facebook.com/share/1KWNWpHvBV/"
+    },
+    {
+      "title": "ПроМедіа: Ялинка, пауза і мир без дати. Розбір новорічного звернення Зеленського",
+      "url": "https://news.promedia.report/article/yalynka-pauza-i-myr-bez-daty-rozbir-zvernennia-zelenskoho"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://prdirectoryukraine.com.ua/en/node/13",
+    "quote": "Bondarenko Margarita — Head of PR & Communications Department, OTP Bank (Ukraine)"
+  },
+  "updated": "2027-01-01"
+}

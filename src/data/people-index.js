@@ -8517,6 +8517,28 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "margaryta-bondarenko",
+    "tag": "Маргарита Бондаренко",
+    "aliases": [
+      "Марго Бонд",
+      "Margo Bond"
+    ],
+    "name": {
+      "uk": "Маргарита Бондаренко",
+      "en": "Margarita Bondarenko"
+    },
+    "role": {
+      "uk": "комунікаційниця",
+      "en": "communications specialist",
+      "de": "Kommunikationsfachfrau"
+    },
+    "summary": {
+      "uk": "Комунікаційниця, колишня керівниця відділу PR і комунікацій українського OTP Bank. Розбирає промови політиків у Facebook під іменем Марго Бонд.",
+      "en": "Communications specialist and former head of PR and communications at OTP Bank in Ukraine. Analyses political speeches on Facebook as Margo Bond.",
+      "de": "Kommunikationsfachfrau, früher Leiterin der PR- und Kommunikationsabteilung der OTP Bank in der Ukraine. Analysiert auf Facebook als Margo Bond politische Reden."
+    }
+  },
+  {
     "slug": "maryna-er-horbach",
     "tag": "Марина Ер Горбач",
     "aliases": [
