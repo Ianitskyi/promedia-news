@@ -1,0 +1,114 @@
+{
+  "slug": "onlain-prezentatsiia-hrantiv-do-2-45-miliona-hryven",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T08:30:20.551Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено заголовок, лід і всі речення тексту з джерелами; прямих цитат немає. Дати, час, сума, умови реєстрації та ім'я спікерки підтверджені. Одне формулювання точніше подати словами фонду: «громадські ініціативи», а не «громадські організації». Обкладинку відкрито й переглянуто, вона відповідає підпису. Після цієї правки текст можна показувати редакторові.",
+    "factCheck": [
+      {
+        "claim": "«Відродження» з 1990 року підтримує громадські організації в Україні.",
+        "status": "doubtful",
+        "evidence": "Сторінка «Про нас» каже, що фонд із 1990 року розбудовує відкрите суспільство; в описі головної сторінки — «підтримуємо громадські ініціативи… з 1990 року». Про підтримку саме організацій із 1990 року там не сказано.",
+        "sourceUrl": "https://www.irf.ua/",
+        "fix": "«Відродження» з 1990 року підтримує громадські ініціативи в Україні."
+      },
+      {
+        "claim": "Онлайн-презентація 13 січня о 15:00, триватиме годину в Zoom",
+        "status": "confirmed",
+        "evidence": "«13 січня 2027 року з 15:00 до 16:00», платформа ZOOM.",
+        "sourceUrl": "https://www.irf.ua/onlajn-prezentacziya-konkursu-analityka-j-advokacziya-rishen-u-pidgotovczi-do-vidnovlennya/",
+        "fix": ""
+      },
+      {
+        "claim": "Реєстрація до 12 січня включно",
+        "status": "confirmed",
+        "evidence": "Сторінка презентації: «Кінцевий термін реєстрації — 12 січня 2027 року». У формі стоїть 2026 рік, це описка фонду.",
+        "sourceUrl": "https://www.irf.ua/onlajn-prezentacziya-konkursu-analityka-j-advokacziya-rishen-u-pidgotovczi-do-vidnovlennya/",
+        "fix": ""
+      },
+      {
+        "claim": "До 2,45 мільйона гривень",
+        "status": "confirmed",
+        "evidence": "Максимальний бюджет проєкту — 2 450 000 грн.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Заявки на конкурс до 15:00 25 січня",
+        "status": "confirmed",
+        "evidence": "На початку сторінки конкурсу — 25.01.2027 15:00, дату 25 січня 2027 року підтверджує сторінка презентації. Нижче в умовах двічі вказано 2026 рік, це описка фонду.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Діна Нарежнева, менеджерка програми «Демократія і належне врядування»",
+        "status": "confirmed",
+        "evidence": "Так ім'я й посаду подано на сторінці конкурсу. На сторінці презентації — «Нережнева», це описка.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Розповість, хто може подаватися, як підготувати заявку та які умови щодо бюджету; команда відповість на запитання",
+        "status": "confirmed",
+        "evidence": "Ці теми перелічено в анонсі фонду.",
+        "sourceUrl": "https://www.irf.ua/onlajn-prezentacziya-konkursu-analityka-j-advokacziya-rishen-u-pidgotovczi-do-vidnovlennya/",
+        "fix": ""
+      },
+      {
+        "claim": "Проєкт «Імпульс» разом із Фондом Східна Європа за підтримки Норвегії та Швеції",
+        "status": "confirmed",
+        "evidence": "Так написано на сторінках конкурсу й презентації.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Засновник — філантроп Джордж Сорос, фонд входить до мережі Open Society Foundations",
+        "status": "confirmed",
+        "evidence": "Обидва факти є на сторінці «Про нас».",
+        "sourceUrl": "https://www.irf.ua/about/",
+        "fix": ""
+      },
+      {
+        "claim": "У формі треба написати запитання й погодитися на відеозапис та його оприлюднення",
+        "status": "confirmed",
+        "evidence": "Обидва поля у формі є, згода обов'язкова.",
+        "sourceUrl": "https://docs.google.com/forms/d/e/1FAIpQLScBRPCCz8tZ1IVoCSQ9LkSYmVfGM5VfVUaWhcOSRfNli-nVTQ/viewform",
+        "fix": ""
+      },
+      {
+        "claim": "Досвід аналітики та адвокації, реєстрація в одній із 15 областей",
+        "status": "confirmed",
+        "evidence": "В умовах названо 15 різних областей, три з них повторено. Громадські організації медійної сфери умови не виключають.",
+        "sourceUrl": "https://www.irf.ua/contest/advocacy/",
+        "fix": ""
+      },
+      {
+        "claim": "Посилання на попередню новину ProMedia",
+        "status": "confirmed",
+        "evidence": "Сторінка відкривається, у ній є перелік областей.",
+        "sourceUrl": "https://news.promedia.report/article/do-2-45-miliona-hryven-na-doslidzhennia-vidnovlennia",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Реєстрація на презентацію грантів до 2,45 мільйона гривень: дедлайн 12 січня",
+        "fix": "Український заголовок не змінювати. У перекладах додати Україну, наприклад: «Briefing on grants of up to 2.45 million hryvnias for NGOs in Ukraine: deadline 12 January»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Реєстрація на презентацію грантів до 2,45 мільйона гривень: дедлайн 12 січня",
+      "Фонд «Відродження» розповість про гранти до 2,45 мільйона гривень: дедлайн 12 січня"
+    ],
+    "illustration": []
+  }
+}
