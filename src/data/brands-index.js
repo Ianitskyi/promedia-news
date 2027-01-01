@@ -4767,6 +4767,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "err",
+    "tag": "ERR",
+    "aliases": [
+      "Eesti Rahvusringhääling",
+      "Естонська національна телерадіокомпанія",
+      "ERR.ee"
+    ],
+    "group": "intl",
+    "kind": "group",
+    "country": "Естонія",
+    "name": {
+      "uk": "ERR",
+      "en": "Estonian Public Broadcasting (ERR)"
+    },
+    "type": {
+      "uk": "естонський суспільний мовник (радіо, телебачення, портал)",
+      "en": "Estonian public broadcaster (radio, television, news portal)"
+    },
+    "summary": {
+      "uk": "Суспільний мовник Естонії, працює з 2007 року.",
+      "en": "Estonia's public broadcaster, operating since 2007."
+    }
+  },
+  {
     "slug": "erste-stiftung",
     "tag": "ERSTE Stiftung",
     "aliases": [

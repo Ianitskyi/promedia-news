@@ -1,0 +1,33 @@
+{
+  "slug": "erik-roose",
+  "group": "intl",
+  "country": "Естонія",
+  "kind": "manager",
+  "name": { "uk": "Ерік Роозе", "en": "Erik Roose" },
+  "sort": { "uk": "Роозе Ерік", "en": "Roose Erik" },
+  "aliases": [],
+  "role": {
+    "uk": "голова правління суспільного мовника Естонії ERR",
+    "en": "chairman of the management board of Estonian Public Broadcasting (ERR)"
+  },
+  "summary": {
+    "uk": "Естонський медіаменеджер, керує суспільним мовником ERR із 2017 року.",
+    "en": "Estonian media manager who has headed the public broadcaster ERR since 2017."
+  },
+  "bio": {
+    "uk": "Ерік Роозе раніше очолював правління газети Postimees. Наглядова рада ERR обрала його керівником мовника 15 березня 2017 року, а 26 квітня 2022 року — на другий п'ятирічний термін.",
+    "en": "Erik Roose previously chaired the management board of the newspaper Postimees. ERR's supervisory council elected him head of the broadcaster on 15 March 2017 and re-elected him for a second five-year term on 26 April 2022."
+  },
+  "facts": [],
+  "photo": {},
+  "nameEvidence": {
+    "url": "https://www.err.ee/1608578191/erik-roose-jatkab-err-i-juhina",
+    "quote": "Eesti Rahvusringhäälingu (ERR) juhina jätkab Erik Roose."
+  },
+  "sources": [
+    { "title": "ERR: Еріка Роозе обрано керівником (15.03.2017)", "url": "https://www.err.ee/584295/err-i-uus-juht-on-erik-roose" },
+    { "title": "ERR: Ерік Роозе лишається керівником (26.04.2022)", "url": "https://www.err.ee/1608578191/erik-roose-jatkab-err-i-juhina" },
+    { "title": "ERR: про новорічний концерт (30.12.2026)", "url": "https://www.err.ee/1610237122/err-loobub-viini-filharmoonikute-uusaastakontserdi-naitamisest" }
+  ],
+  "updated": "2027-01-01"
+}

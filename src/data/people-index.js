@@ -5667,6 +5667,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "erik-roose",
+    "tag": "Ерік Роозе",
+    "aliases": [],
+    "name": {
+      "uk": "Ерік Роозе",
+      "en": "Erik Roose"
+    },
+    "role": {
+      "uk": "голова правління суспільного мовника Естонії ERR",
+      "en": "chairman of the management board of Estonian Public Broadcasting (ERR)"
+    },
+    "summary": {
+      "uk": "Естонський медіаменеджер, керує суспільним мовником ERR із 2017 року.",
+      "en": "Estonian media manager who has headed the public broadcaster ERR since 2017."
+    }
+  },
+  {
     "slug": "erik-fichtelius",
     "tag": "Ерік Фіхтеліус",
     "aliases": [],
