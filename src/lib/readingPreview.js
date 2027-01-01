@@ -33,7 +33,7 @@ const STYLE = `<style>
 .feed-lead .feed-lead-media{aspect-ratio:4/3}
 .feed-lead .feed-lead-title{font-size:clamp(26px,2.5vw,34px)}
 .feed-lead .feed-lead-excerpt{font-size:18px}
-.feed-lead-side .feed-lead-item{padding:10px 0}
+.feed-lead-side .feed-lead-item:not(.feed-lead-item--pinned){padding:10px 0}
 .feed-lead>.feed-lead-side{padding:16px 20px}
 .feed-lead>.feed-lead-side .feed-lead-item:last-child{border-bottom:0;padding-bottom:0}
 .reading-side .reading{padding:16px 20px 4px}
