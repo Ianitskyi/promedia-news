@@ -1,0 +1,72 @@
+{
+  "slug": "anna-kalyna",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "manager",
+  "name": {
+    "uk": "Анна Калина",
+    "en": "Anna Kalyna"
+  },
+  "sort": {
+    "uk": "Калина Анна",
+    "en": "Kalyna Anna"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "телепродюсерка, колишня директорка творчої студії Starlight Production",
+    "en": "TV producer, former director of a creative studio at Starlight Production"
+  },
+  "summary": {
+    "uk": "Керувала студією, яка створювала для СТБ реаліті «Холостяк», «Холостячка» і «Наречена для тата».",
+    "en": "Headed the studio that made the reality shows The Bachelor, The Bachelorette and A Bride for Dad for the Ukrainian TV channel STB."
+  },
+  "bio": {
+    "uk": "Анна Калина — українська телепродюсерка. Керувала творчою студією Starlight Production, яка створювала для телеканалу СТБ романтичні реаліті «Холостяк», «Холостячка» і «Наречена для тата». Була директоркою творчої студії в проєктах «Супермама» і «Детектор брехні». У листопаді 2025 року її називали керівницею Студії 3 Starlight Production.\n\nНаприкінці 2026 — на початку 2027 року пані Анна повідомила у фейсбуці, що після 15 років залишила медіагрупу Starlight Media."
+  },
+  "facts": [
+    [
+      "Організація",
+      "Starlight Media (до зими 2026–2027 років)"
+    ],
+    [
+      "Посада",
+      "директорка творчої студії"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Калина",
+      "Kalyna"
+    ],
+    "url": "https://news.promedia.report/img/news/anna-kalyna.jpg",
+    "caption": {
+      "uk": "Фото: Facebook Анни Калини.",
+      "en": "Photo: Anna Kalyna's Facebook page."
+    },
+    "article": "kerivnytsia-studii-kholostiaka-pishla-zi-starlight-media"
+  },
+  "sources": [
+    {
+      "title": "СТБ: На СТБ вийде третій сезон «Наречена для тата» (23.05.2020)",
+      "url": "https://www.stb.ua/ua/2020/05/23/na-stb-vyjdet-tretij-sezon-narechena-dlya-tata/"
+    },
+    {
+      "title": "СТБ: Хто стане новою Холостячкою? (28.04.2021)",
+      "url": "https://www.stb.ua/holostyachka/ua/2021/04/28/kto-stanet-novoj-holostyachkoj-2/"
+    },
+    {
+      "title": "Starlight Media: СТБ оголосив прем'єри весни (2023)",
+      "url": "https://starlight.media/proiekty/nashe-svitlo-goritime-dlja-tebe-stb-ogolosiv-prem-ieri-vesni/"
+    },
+    {
+      "title": "CEETV: Starlight Production expands with vertical content projects for HOLYWATER (03.11.2025)",
+      "url": "https://www.ceetv.net/readItem?id=75842"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.stb.ua/ua/2020/05/29/stb-zapuskaet-realiti-holostyachka-s-kseniej-mishinoj-i-obyavlyaet-kasting-muzhchin/",
+    "quote": "розповідає Анна Калина"
+  },
+  "updated": "2027-01-01"
+}

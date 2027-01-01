@@ -1,0 +1,75 @@
+{
+  "slug": "kerivnytsia-studii-kholostiaka-pishla-zi-starlight-media",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T19:12:08.009Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 14 речень (заголовок, лід, текст) і 2 прямі цитати: цитати дослівні, 13 речень підтверджено, в одному є слово, якого немає в джерелі («американського»). Зауваження першого проходу до тексту враховано. Нагороду приписано 13-му сезону шоу, а не Анні Калині. Обкладинку переглянуто: це фото з допису, підпис і альт-текст відповідають кадру. Сторінки СТБ і CEETV прочитано у витягах WebFetch, Forbes і Starlight Media — також у тексті самих сторінок. Посилання на допис і дату має додати редактор.",
+    "factCheck": [
+      {
+        "claim": "«Холостяк» — українська версія американського шоу The Bachelor.",
+        "status": "doubtful",
+        "evidence": "Немає в джерелі: Forbes пише про адаптацію глобального формату реаліті The Bachelor від Warner Bros. International Television Production; американським його не називає. Сам факт, що «Холостяк» — українська версія The Bachelor, підтверджено.",
+        "sourceUrl": "https://forbes.ua/news/shou-kholostyak-starlight-media-vzyalo-bronzu-na-kannskikh-levakh-17062025-30593",
+        "fix": "«Холостяк» — українська версія міжнародного формату The Bachelor."
+      },
+      {
+        "claim": "У червні 2025 року 13-й сезон, героєм якого був ветеран Олександр Будько, отримав бронзу на фестивалі реклами «Каннські леви».",
+        "status": "confirmed",
+        "evidence": "Forbes, 17.06.2025: рекламний фестиваль нагородив саме 13-й сезон; головний герой — ветеран Олександр Будько (Терен). Анну Калину Forbes не згадує, і текст нагороду їй не приписує.",
+        "sourceUrl": "https://forbes.ua/news/shou-kholostyak-starlight-media-vzyalo-bronzu-na-kannskikh-levakh-17062025-30593",
+        "fix": ""
+      },
+      {
+        "claim": "У листопаді 2025 року пані Анну називали керівницею Студії 3 Starlight Production.",
+        "status": "confirmed",
+        "evidence": "CEETV, 03.11.2025: «Anna Kalyna, Head of Studio 3, Starlight Production».",
+        "sourceUrl": "https://www.ceetv.net/readItem?id=75842",
+        "fix": ""
+      },
+      {
+        "claim": "У 2023 році пані Анна була директоркою творчої студії й у проєктах «Супермама» та «Детектор брехні».",
+        "status": "confirmed",
+        "evidence": "Посаду вказано біля обох проєктів; сторінку опубліковано 02.02.2023.",
+        "sourceUrl": "https://starlight.media/proiekty/nashe-svitlo-goritime-dlja-tebe-stb-ogolosiv-prem-ieri-vesni/",
+        "fix": ""
+      },
+      {
+        "claim": "Starlight Production — виробничий підрозділ Starlight Media, знімає розважальні програми й серіали для каналів групи та онлайн-платформ.",
+        "status": "confirmed",
+        "evidence": "Сторінка компанії: продакшн у складі групи, 7 студій, контент для СТБ, Нового, ICTV і діджитальних платформ; «Холостяк» і «Холостячка» є в переліку її шоу.",
+        "sourceUrl": "https://starlight.media/business/starlight-production/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самоперевірка: доказ не підтверджує сказаного джерелом",
+        "fragment": "українська версія американського шоу The Bachelor",
+        "fix": "Після правки в тексті оновити цей доказ у selfCheck (урок context): «українська версія міжнародного формату The Bachelor»."
+      },
+      {
+        "rule": "Посилання на перше джерело; коли сталося",
+        "fragment": "Про свій останній робочий день **Анна Калина** написала у фейсбуці.",
+        "fix": "Відоме редакторові: до випуску додати дату й посилання на допис, замінити cover.sourceUrl (зараз головна facebook.com) і розмиту дату в досьє."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Керівниця студії, яка створювала «Холостяка», пішла зі Starlight Media",
+        "fix": "Український заголовок не змінювати. У перекладах назвати країну: «Head of studio behind Ukraine's The Bachelor leaves Starlight Media»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "Керівниця студії, яка створювала «Холостяка», пішла зі Starlight Media",
+      "Анна Калина, чия студія створювала «Холостяка», залишила Starlight Media після 15 років"
+    ],
+    "illustration": []
+  }
+}

@@ -1040,6 +1040,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anna-kalyna",
+    "tag": "Анна Калина",
+    "aliases": [],
+    "name": {
+      "uk": "Анна Калина",
+      "en": "Anna Kalyna"
+    },
+    "role": {
+      "uk": "телепродюсерка, колишня директорка творчої студії Starlight Production",
+      "en": "TV producer, former director of a creative studio at Starlight Production"
+    },
+    "summary": {
+      "uk": "Керувала студією, яка створювала для СТБ реаліті «Холостяк», «Холостячка» і «Наречена для тата».",
+      "en": "Headed the studio that made the reality shows The Bachelor, The Bachelorette and A Bride for Dad for the Ukrainian TV channel STB."
+    }
+  },
+  {
     "slug": "anna-kaliuzhna",
     "tag": "Анна Калюжна",
     "aliases": [
