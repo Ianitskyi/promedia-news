@@ -436,6 +436,9 @@ img { max-width: 100%; }
 }
 .article-cover { width: 100%; border-radius: var(--radius-md); margin: 12px 0 20px; }
 .article-body { font-size: 16px; line-height: 1.75; }
+/* Лід новини (рішення Андрія Яніцького, 01.01.2027): напівжирний 600, 18 px; клас ставить markNewsLead(). */
+.article-body .article-lead { font-size: 18px; font-weight: 600; line-height: 1.5; }
+.article-body .article-lead strong { font-weight: 800; }
 .article-body h2 { font-family: var(--serif); color: var(--ink); margin-top: 32px; margin-bottom: 12px; line-height: 1.2; }
 .article-body h3 { line-height: 1.2; margin-bottom: 10px; }
 .article-body hr.article-notes-divider { border: 0; border-top: 1px solid var(--border); margin: 36px 0 16px; }

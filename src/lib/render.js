@@ -9,7 +9,7 @@ import { BLOG_AUTHORS, BLOG_NAV_MIN, BLOG_SUBMISSIONS_OPEN, blogFor } from "../d
 import { deadlineBadgeText, isExpired, splitOpportunities } from "./opportunities.js";
 
 // Версія статичних файлів: міняємо при оновленні CSS/JS, щоб телефони не тримали стару копію з кешу.
-const ASSET_V = "20270101m1";
+const ASSET_V = "20270101m2";
 
 const LANGS = ["uk", "en", "crh", "de", "pl", "fr", "ja"];
 // Мови, які перекладає ШІ (німецька з 26.11.2026, польська з 29.11.2026): без власного підпису — англійський.
@@ -2909,6 +2909,13 @@ function articleSwipeNav(neighbours, lang) {
   <script defer src="/js/promedia-article-swipe.js?v=${ASSET_V}"></script>`;
 }
 
+// Лід новини напівжирним (рішення Андрія Яніцького, 01.01.2027): перший абзац тексту, в усіх мовних
+// версіях. Примітку «Оновлено…» (абзац курсивом на початку) пропускаємо. Статті й блоги не виділяємо.
+export function markNewsLead(html, tags = [], isBlog = false) {
+  if (isBlog || tags.includes("Статті")) return html;
+  return String(html).replace(/^(\s*(?:<p><em>(?:(?!<\/p>)[\s\S])*<\/em><\/p>\s*)*)<p>/, '$1<p class="article-lead">');
+}
+
 export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = [], relatedUniversities = [], popularArticles = null, neighbours = null, storyItems = null, blogLinks = null, comments = false }) {
   const blog = articleBlog(article);
   const title = articleTitle(article, lang);
@@ -2944,7 +2951,7 @@ export function renderArticlePage({ article, lang, baseUrl, relatedMediaNames = 
   ${articleShareBlock({ title, excerpt, articleUrl, lang, coverUrl: coverVariant(article, lang, "story") || coverUrl, coverFocus: coverFocusPoint(article, lang) })}
   ${blog ? "" : cover}
   ${listenPlayer(article, lang)}
-  <div class="article-body">${withGoogleSourceStrip(bodyHtmlContent, lang)}</div>
+  <div class="article-body">${markNewsLead(withGoogleSourceStrip(bodyHtmlContent, lang), tags, Boolean(blog))}</div>
   ${lang === "de" ? `<p class="article-ai-translation"><em>Dieser Beitrag wurde mit KI aus dem Ukrainischen übersetzt. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original auf Ukrainisch</a></em></p>` : ""}
   ${lang === "pl" ? `<p class="article-ai-translation"><em>Tekst przetłumaczono z ukraińskiego z pomocą AI. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Oryginał po ukraińsku</a></em></p>` : ""}
   ${lang === "fr" ? `<p class="article-ai-translation"><em>Texte traduit de l’ukrainien avec l’aide de l’IA. <a href="${escapeHtml(`${baseUrl}/article/${article.slug}`)}" hreflang="uk" lang="uk">Original en ukrainien</a></em></p>` : ""}
