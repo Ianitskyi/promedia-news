@@ -1,0 +1,135 @@
+{
+  "slug": "v-irani-areshtuvaly-zhurnalista-iakyi-pysav-pro-koruptsiiu-v-nafti",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:31:03.047Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено 18 речень із фактами (із заголовком, лідом і підписом) та одну непряму цитату; сторінки читано через WebFetch, який дає переказ і короткі цитати, а не повний текст. Вигаданих фактів не виявлено. Повідомлень про звільнення Яшара Солтані, вирок, нові звинувачення чи місце утримання не знайдено. Найсвіжіше змістовне про його справу: 26 грудня адвокат Садег Кашані повідомив, що слідство його не допустило (IranWire). JournalismPakistan 27 грудня писало, що звільнення не підтверджено. Вердикт major_fixes зумовлений правилами редакції: немає пояснення, що таке Eskan News, файлу обкладинки немає в локальній копії, а погодження фото рецензент не бачив. Правки в самому тексті невеликі. Фото не перевірено візуально. Сайти DeFFI, Ensaf News і Shargh автоматичного доступу не дали, блокування не обходили.",
+    "factCheck": [
+      {
+        "claim": "відповідальний редактор видання Eskan News",
+        "status": "confirmed",
+        "evidence": "CPJ, OCCRP і JournalismPakistan: managing editor. «Відповідальний редактор» — прийнятний переклад.",
+        "sourceUrl": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "fix": ""
+      },
+      {
+        "claim": "Де його тримають, невідомо",
+        "status": "doubtful",
+        "evidence": "CPJ пише це в матеріалі від 21 грудня, оновленому 22 грудня. У пізніших відкритих матеріалах місця теж не названо, але подано як нинішній стан без дати.",
+        "sourceUrl": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "fix": "22 грудня Комітет захисту журналістів писав, що місце його утримання невідоме."
+      },
+      {
+        "claim": "26 грудня її відпустили під заставу, повідомило агентство HRANA",
+        "status": "confirmed",
+        "evidence": "HRANA 26 грудня (5 дея 1405) справді повідомила про це. Але посилання веде на переказ JournalismPakistan, а не на HRANA.",
+        "sourceUrl": "https://www.hra-news.org/2026/hranews/a-2fc4ddf0/",
+        "fix": "Поставити посилання на HRANA: https://www.hra-news.org/2026/hranews/a-2fc4ddf0/"
+      },
+      {
+        "claim": "Повідомлень про звільнення пана Яшара станом на 1 січня немає",
+        "status": "unverifiable",
+        "evidence": "Пошук англійською й перською таких повідомлень не виявив, але частина сайтів недоступна, тож категоричне «немає» сильніше за докази. JournalismPakistan писало лише, що звільнення не підтверджено, станом на 27 грудня.",
+        "sourceUrl": "https://www.journalismpakistan.com/iran-arrests-two-journalists-after-oil-corruption-reports",
+        "fix": "Замінити фактом: «26 грудня адвокат Садег Кашані повідомив, що слідство не допустило його до захисту пана Яшара: його немає в переліку адвокатів, схвалених главою судової влади». Джерело: https://iranwire.com/fa/news-1/162068-%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA-%DB%8C%D8%A7%D8%B4%D8%A7%D8%B1-%D8%B3%D9%84%D8%B7%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%88%DA%A9%DB%8C%D9%84-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%86%D8%A7%D8%AF-%D8%AA%D8%A8%D8%B5%D8%B1%D9%87-%D9%85%D8%A7%D8%AF%D9%87-%DB%B4%DB%B8/"
+      },
+      {
+        "claim": "Організація вимагає звільнити обох",
+        "status": "doubtful",
+        "evidence": "Вимога CPJ пролунала до 26 грудня, коли Марджан Мірґафарі відпустили. Теперішній час суперечить попередньому абзацу.",
+        "sourceUrl": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "fix": "Ще до звільнення пані Марджан організація вимагала відпустити обох."
+      },
+      {
+        "claim": "Думка Комітету про закони про шпигунство",
+        "status": "confirmed",
+        "evidence": "Зміст передано точно. Слова належать координаторці або координатору програми Rama Sabanekh; там ідеться про закони про шпигунство та національну безпеку.",
+        "sourceUrl": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "fix": "Додати «та національну безпеку»."
+      },
+      {
+        "claim": "обшук у листопаді бійцями Корпусу вартових",
+        "status": "confirmed",
+        "evidence": "CPJ: обшук дому й редакції членами Корпусу. HRANA уточнює: 17 листопада, агенти розвідки Корпусу.",
+        "sourceUrl": "https://www.en-hrana.org/media-activist-yashar-soltani-arrested-on-orders-of-tehran-prosecutors-office/",
+        "fix": "Точніше: «17 листопада … провели обшук співробітники розвідки Корпусу вартових ісламської революції»."
+      },
+      {
+        "claim": "зросла з п'яти до 11",
+        "status": "confirmed",
+        "evidence": "CPJ: 5 у 2025-му, щонайменше 11 станом на 1 грудня 2026 року. Арештів 20 грудня в цьому числі немає.",
+        "sourceUrl": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/",
+        "fix": "…з п'яти до щонайменше 11 станом на 1 грудня 2026 року."
+      },
+      {
+        "claim": "чотири місяці у в'язниці 2024 року",
+        "status": "confirmed",
+        "evidence": "Підтверджують CPJ та OCCRP.",
+        "sourceUrl": "https://www.occrp.org/en/news/iranian-anti-corruption-journalist-arrested-over-espionage-accusations",
+        "fix": ""
+      },
+      {
+        "claim": "20 грудня, наказ прокурора, чотири закиди, закон про шпигунство",
+        "status": "confirmed",
+        "evidence": "CPJ: статті 4 і 5 закону; влада не назвала імені.",
+        "sourceUrl": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Влада Ірану дедалі частіше використовує закони про шпигунство, щоб змусити замовкнути журналістів, які викривають корупцію",
+        "likelySource": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "kind": "close_paraphrase",
+        "fix": "У Комітеті захисту журналістів бачать у цих арештах спробу залякати тих, хто розслідує корупцію, за допомогою законів про шпигунство та національну безпеку."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Судова влада підтвердила арешт, не назвавши імені.",
+        "problem": "Неясно, чийого імені.",
+        "fix": "Судова влада підтвердила арешт, але імені журналіста не назвала."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "видання Eskan News",
+        "fix": "Пояснити: «сайт новин та аналітики Eskan News» (за OCCRP: https://www.occrp.org/en/news/iranian-anti-corruption-journalist-arrested-over-espionage-accusations)."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "відпустили під заставу](journalismpakistan.com…)",
+        "fix": "Посилання на HRANA; у рядку «За матеріалами» замінити JournalismPakistan на HRANA та IranWire."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій; візуальна перевірка",
+        "fragment": "/img/news/yashar-soltani-youtube.jpg",
+        "fix": "Файлу за цим шляхом у локальній копії немає, погодження не показано. Додати файл і підтвердити погодження редактора до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати відмову в обраному адвокаті.",
+        "why": "Це найсвіжіший знайдений факт у справі."
+      }
+    ],
+    "headlineOptions": [
+      "В Ірані арештували журналіста, який писав про корупцію в нафтовій галузі",
+      "В Ірані журналіста, який писав про нафтову корупцію, арештували за законом про шпигунство"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Кадр із програми Яшара Солтані; CPJ датує відео 18 вересня 2026 року",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/"
+      }
+    ]
+  }
+}
