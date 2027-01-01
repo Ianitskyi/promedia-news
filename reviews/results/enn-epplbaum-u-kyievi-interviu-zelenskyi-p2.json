@@ -1,0 +1,110 @@
+{
+  "slug": "enn-epplbaum-u-kyievi-interviu-zelenskyi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T14:53:02.248Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Усі чотири правки першого проходу внесено, нових фактичних помилок не знайдено. Лишилося одне: слова Зеленського взято з переказу UNITED24 Media, бо The Atlantic не відкрився; перед публікацією людина має звірити їх з оригіналом. Заголовок відповідає тексту, контекст достатній. Повторно звірено твердження з UNITED24 Media, NV, gov.pl, Радіо Свобода й допису Bluesky. Сторінки читано через WebFetch, який дає переказ із фрагментами, а не повний текст. Davis Center, pulitzer.org і сторінку книжки повторно не відкривали: для них спираємося на перший прохід. Обкладинку й оригінал знімка переглянуто візуально.",
+    "factCheck": [
+      {
+        "claim": "Україна погодилася б на постійне припинення вогню по нинішній лінії фронту, але «Путін не готовий».",
+        "status": "confirmed",
+        "evidence": "UNITED24 Media: Київ прийняв би постійне перемир'я по наявній лінії, «but Putin is not ready». Переклад точний, лід тепер теж каже «постійного». Це вторинне джерело: оригінал The Atlantic не відкрито.",
+        "sourceUrl": "https://united24media.com/war-in-ukraine/putin-uses-holiday-ceasefires-to-retain-trumps-support-while-continuing-war-zelenskyy-says-25743",
+        "fix": "Перед публікацією людині відкрити The Atlantic і звірити ці слова; тексту не міняти, якщо збігаються."
+      },
+      {
+        "claim": "Паузи потрібні Путіну, аби остаточно не втратити Трампа.",
+        "status": "confirmed",
+        "evidence": "UNITED24 Media: «He needs this not to lose Trump totally». За оригіналом The Atlantic не звірено.",
+        "sourceUrl": "https://united24media.com/war-in-ukraine/putin-uses-holiday-ceasefires-to-retain-trumps-support-while-continuing-war-zelenskyy-says-25743",
+        "fix": "Звірити з The Atlantic разом із попередньою цитатою."
+      },
+      {
+        "claim": "Розмову записали 29 грудня, а опублікували 31-го.",
+        "status": "confirmed",
+        "evidence": "UNITED24 Media: розмова в Києві 29 грудня, публікація 31 грудня. Допис Епплбаум про інтерв'ю в Bluesky теж від 31 грудня.",
+        "sourceUrl": "https://united24media.com/war-in-ukraine/putin-uses-holiday-ceasefires-to-retain-trumps-support-while-continuing-war-zelenskyy-says-25743",
+        "fix": ""
+      },
+      {
+        "claim": "Розмова припала на проміжок між двома з трьох 48-годинних перемир'їв.",
+        "status": "confirmed",
+        "evidence": "Радіо Свобода: 24–25 грудня; новорічне до 23:01 1 січня; третє 6–7 січня. UNITED24 Media: новорічне почалося 30 грудня. Отже, 29 грудня справді між першим і другим.",
+        "sourceUrl": "https://www.rferl.org/a/ukraine-russia-holiday-ceasefire-violations-prisoner-exchange/33931418.html",
+        "fix": ""
+      },
+      {
+        "claim": "Джаред Кушнер називав перемир'я прикладом того, чого можна досягти дипломатією.",
+        "status": "confirmed",
+        "evidence": "UNITED24 Media: «another important demonstration of what can be achieved through diplomacy», про три 48-годинні перемир'я. Посилання тепер стоїть у реченні. Саму заяву Кушнера не відкрито.",
+        "sourceUrl": "https://united24media.com/war-in-ukraine/putin-uses-holiday-ceasefires-to-retain-trumps-support-while-continuing-war-zelenskyy-says-25743",
+        "fix": ""
+      },
+      {
+        "claim": "Допис Епплбаум від 26 грудня: «Ще один доказ, що ці короткі перемир'я — цинічна гра…»",
+        "status": "confirmed",
+        "evidence": "Допис 2026-12-26T07:43Z: «Further proof that these short ceasefires are a cynical game, and that Putin does not want them to lead to a real ceasefire anytime soon». Переклад точний; перше речення допису — про удари по Києву.",
+        "sourceUrl": "https://bsky.app/profile/anneapplebaum.wsocial.eu/post/3n5kmg274i22h",
+        "fix": ""
+      },
+      {
+        "claim": "Відео на Хрещатику; нервовість; усі співрозмовники вірять, що війну можна виграти й завершити лише за єдності Америки та Європи.",
+        "status": "confirmed",
+        "evidence": "NV: «Я на Хрещатику»; «багато людей переживають, що прямо перед святами буде ще одна Путінська атака»; «усі вірять, що цю війну можна виграти»; «тільки в тому випадку, якщо американці і європейці об'єднаються». Названо президента, військове командування й звичайних українців.",
+        "sourceUrl": "https://life.nv.ua/ukr/znamenitosti/enn-epplbaum-u-kiyevi-pered-novim-rokom-vrazhennya-i-prognozi-shchodo-viyni-50672371.html",
+        "fix": ""
+      },
+      {
+        "claim": "Чоловік пані Енн — віцепрем'єр і міністр закордонних справ Польщі Радослав Сікорський.",
+        "status": "confirmed",
+        "evidence": "gov.pl: «Deputy Prime Minister, Minister of Foreign Affairs»; «Radosław Sikorski is married to the writer and journalist Anne Applebaum». Правку внесено.",
+        "sourceUrl": "https://www.gov.pl/web/diplomacy/radoslaw-sikorski",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис: Енн Епплбаум у Києві, грудень 2026 року. Фото: Caolan Robertson.",
+        "status": "confirmed",
+        "evidence": "Допис від 30 грудня 2026 року: «Lunch with Anne Applebaum in Kyiv». Обкладинка — обрізка цього знімка; підпис і альт-текст відповідають кадру.",
+        "sourceUrl": "https://bsky.app/profile/caolanrob.bsky.social/post/3n5vhieqrwd24",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "але «Путін не готовий», цитує президента те саме видання",
+        "fix": "Людині відкрити інтерв'ю в The Atlantic і звірити обидва твердження президента. Якщо збігаються, послатися на The Atlantic; якщо звірити не вдається, рішення лишити редакторові."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Замінити «те саме видання» на «UNITED24 Media».",
+        "why": "У новині йдеться про два видання, і читач може подумати про The Atlantic. Бажано, не обов'язково."
+      },
+      {
+        "suggestion": "За змоги послатися на відео Епплбаум в Instagram, а не лише на NV.",
+        "why": "NV узяло кадр з її Instagram (anneapplebaum2000), тож першоджерело там. Сам допис не відкривали."
+      }
+    ],
+    "headlineOptions": [
+      "Енн Епплбаум приїхала до Києва й розпитала Зеленського про перемир'я",
+      "Зеленський пояснив Енн Епплбаум, навіщо Путіну святкові перемир'я",
+      "Енн Епплбаум узяла в Києві інтерв'ю в Зеленського для The Atlantic"
+    ],
+    "illustration": [
+      {
+        "type": "embed",
+        "what": "Допис Енн Епплбаум у Bluesky від 26 грудня",
+        "whereInText": "Після абзацу з її цитатою",
+        "sourceHint": "https://bsky.app/profile/anneapplebaum.wsocial.eu/post/3n5kmg274i22h"
+      }
+    ]
+  }
+}
