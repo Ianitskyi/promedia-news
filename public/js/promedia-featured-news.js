@@ -85,6 +85,18 @@
   var SERIES_RE = /^Різдвяні історії(?: (\d+)\/(\d+))?$/;
   var SERIES_LABEL = { uk: "Різдвяні історії", en: "Christmas stories", crh: "Milad hikâyeleri", de: "Weihnachtsgeschichten", pl: "Historie świąteczne", fr: "Histoires de Noël", ja: "クリスマスの物語" };
   var SNOWFLAKE_SVG = '<svg class="pm-series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 4l2 1l2 -1"/><path d="M12 2v6.5l3 1.72"/><path d="M17.928 6.268l.134 2.232l1.866 1.232"/><path d="M20.66 7l-5.629 3.25l.01 3.458"/><path d="M19.928 14.268l-1.866 1.232l-.134 2.232"/><path d="M20.66 17l-5.629 -3.25l-2.99 1.738"/><path d="M14 20l-2 -1l-2 1"/><path d="M12 22v-6.5l-3 -1.72"/><path d="M6.072 17.732l-.134 -2.232l-1.866 -1.232"/><path d="M3.34 17l5.629 -3.25l-.01 -3.458"/><path d="M4.072 9.732l1.866 -1.232l.134 -2.232"/><path d="M3.34 7l5.629 3.25l2.99 -1.738"/></svg>';
+  // Рубрика «Перші шпальти» (01.01.2027): така сама плашка, без номера й зимової рамки.
+  var COVERS_TAG = "Перші шпальти";
+  var COVERS_LABEL = { uk: "Перші шпальти", en: "Front covers", crh: "Birinci saifeler", de: "Titelseiten", pl: "Pierwsze strony", fr: "À la une", ja: "表紙を読む" };
+  var COVERS_SVG = '<svg class="pm-series-badge-icon" aria-hidden="true" viewBox="0 0 24 24" width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 6h3a1 1 0 0 1 1 1v11a2 2 0 0 1 -4 0v-13a1 1 0 0 0 -1 -1h-10a1 1 0 0 0 -1 1v12a3 3 0 0 0 3 3h11"/><path d="M8 8h4M8 12h4M8 16h4"/></svg>';
+  function coversBadge(item, lang) {
+    if (!Array.isArray(item.tags) || item.tags.indexOf(COVERS_TAG) === -1) return null;
+    var a = el("a", "pm-series-badge");
+    a.href = NEWS_ORIGIN + (lang && lang !== "uk" ? "/" + lang : "") + "/?tag=" + encodeURIComponent(COVERS_TAG);
+    a.innerHTML = COVERS_SVG;
+    a.appendChild(el("span", "", COVERS_LABEL[lang] || COVERS_LABEL.uk));
+    return a;
+  }
   function seriesTags(item) {
     return (Array.isArray(item.tags) ? item.tags : []).filter(function (t) { return SERIES_RE.test(String(t || "")); });
   }
@@ -140,7 +152,7 @@
     time.setAttribute("data-pm-time", mode || "feed");
     time.textContent = formatDate(item.publishedAt, lang);
     line.appendChild(time);
-    var series = seriesBadge(item, lang);
+    var series = seriesBadge(item, lang) || coversBadge(item, lang);
     if (series) { line.appendChild(document.createTextNode(" ")); line.appendChild(series); }
     var story = storyBadge(item, lang);
     if (story) { line.appendChild(document.createTextNode(" ")); line.appendChild(story); }

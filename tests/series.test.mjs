@@ -22,6 +22,18 @@ test("Christmas stories badge sits in the date line, series tags stay out of top
   assert.doesNotMatch(R.renderHomepage({ articles: [plain], lang: "uk", baseUrl: "https://news.promedia.report" }), /series-badge"/);
 });
 
+test("«Перші шпальти»: badge in the date line, no winter frame, tag stays out of topic tags", () => {
+  const a = { slug: "s", title: "Обкладинки", title_en: "Covers", body_md: "Текст", published_at: "2027-01-01T11:00:00Z", cover_image_url: "https://example.org/c.jpg", card_style: "hero",
+    tags: JSON.stringify(["Статті", "Перші шпальти", "газети"]) };
+  for (const [lang, label] of [["uk", "Перші шпальти"], ["en", "Front covers"], ["de", "Titelseiten"]]) {
+    for (const html of [R.renderHomepage({ articles: [a], lang, baseUrl: "https://news.promedia.report" }), R.renderArticlePage({ article: a, lang, baseUrl: "https://news.promedia.report", relatedMediaNames: [] })]) {
+      assert.match(html, new RegExp(`class="series-badge"[^>]*><svg[^]*?<span>${label}</span>`));
+      assert.doesNotMatch(html, /pm-xmas-frame/);
+      assert.doesNotMatch(html, /class="article-tag[^"]*"[^>]*>(Перші шпальти|Front covers|Titelseiten)/);
+    }
+  }
+});
+
 test("Christmas stories get the winter frame on the cover (announcement and stories), other news do not", () => {
   const base = { slug: "s", title: "Вірш", body_md: "Текст", published_at: "2026-12-05T09:00:00Z", cover_image_url: "https://example.org/c.jpg", card_style: "hero" };
   for (const tags of [["Новини", "Різдвяні історії"], ["Новини", "Різдвяні історії", "Різдвяні історії 1/6"]]) {
