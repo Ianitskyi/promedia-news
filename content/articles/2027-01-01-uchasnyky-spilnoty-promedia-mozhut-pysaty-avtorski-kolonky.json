@@ -1,0 +1,58 @@
+{
+  "slug": "uchasnyky-spilnoty-promedia-mozhut-pysaty-avtorski-kolonky",
+  "title": "Учасники спільноти ProMedia можуть писати авторські колонки",
+  "excerpt": "Тему або готовий текст треба надіслати редакції листом. Вона й вирішує, що публікувати.",
+  "bodyMd": "ГО «ПроМедіа» (ProMedia) запустила на своєму сайті авторські колонки. Запропонувати свою можуть учасники [спільноти ProMedia](https://promedia.report/community/).\n\nЩоб подати колонку, надішліть на info@promedia.report тему або готовий текст, кілька речень про себе й портретне фото. ==Тексти відбирає редакція==: участь у спільноті не гарантує публікації. Перед виходом редакція перевіряє факти, а думки й оцінки лишаються за автором.\n\nТеми — медіа, комунікації, свобода слова, технології. Орієнтовний обсяг — 300–600 слів.\n\nСпільнота об'єднує журналістів, комунікаційників і дослідників медіа. Щоб вступити, треба заповнити заявку й назвати двох людей із медіа, які можуть вас рекомендувати. Команда ProMedia відповідає протягом десяти робочих днів. Внесок — 500 гривень на місяць або 5000 гривень на рік.\n\nПершу [колонку](https://news.promedia.report/article/taiemnyi-santa-tsikavishyi-za-reiestr-media-ta-inshi-pidsumky-2026-ho) 31 грудня опублікував голова ГО «ПроМедіа» **[Андрій Яніцький](https://people.promedia.report/andrii-ianitskyi)**. Він підбив підсумки 2026 року для організації.\n\n---\n\n*Перша авторська колонка на сайті ProMedia. Зображення: ProMedia.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "ПроМедіа",
+    "медіаспільноти",
+    "Андрій Яніцький"
+  ],
+  "cover": {
+    "url": "/img/news/promedia-avtorski-kolonky.png",
+    "altEn": "Andrii Ianitskyi’s column page on the ProMedia website: a round portrait, the author’s name and the headline",
+    "altCrh": "ProMedia saytında Andrii Ianitskyi kolonkasınıñ saifesi: tögerek portret, müellifniñ adı ve serleva",
+    "alt": "Сторінка авторської колонки Андрія Яніцького на сайті ProMedia: портрет у колі, ім'я автора й заголовок",
+    "caption": {
+      "uk": "Перша авторська колонка на сайті ProMedia. Зображення: ProMedia."
+    },
+    "licence": "власне зображення ProMedia"
+  },
+  "relatedMediaIds": [],
+  "isImportant": false,
+  "cardStyle": "image",
+  "tts": false,
+  "revision": "2027-01-01-v2",
+  "preparedAt": "2027-01-01",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«500 гривень на місяць або 5000 гривень на рік» — https://promedia.report/community/; перша колонка — https://news.promedia.report/article/taiemnyi-santa-tsikavishyi-za-reiestr-media-ta-inshi-pidsumky-2026-ho"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Обіцянки публікації немає: «участь у спільноті не гарантує публікації»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Умови спільноти — її власна сторінка: https://promedia.report/community/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що це за спільнота: «Спільнота об'єднує журналістів, комунікаційників і дослідників медіа»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Андрій Яніцький» — https://people.promedia.report/andrii-ianitskyi"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власні умови ProMedia: «Тексти відбирає редакція»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«можуть писати авторські колонки» — у тексті: «Запропонувати свою можуть учасники», https://promedia.report/community/"
+    }
+  ]
+}
