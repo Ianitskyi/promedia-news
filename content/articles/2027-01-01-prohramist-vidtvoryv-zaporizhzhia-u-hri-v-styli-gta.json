@@ -1,0 +1,50 @@
+{
+  "slug": "prohramist-vidtvoryv-zaporizhzhia-u-hri-v-styli-gta",
+  "title": "Програміст відтворив рідне Запоріжжя у грі в стилі GTA",
+  "excerpt": "Місто 2015–2016 років за два тижні побудували ШІ-агенти. Грати можна безкоштовно у браузері.",
+  "bodyMd": "Програміст, який виріс у Запоріжжі й понад вісім років живе в Ізраїлі, за допомогою штучного інтелекту створив [безкоштовну браузерну гру](https://vltansky.com/zp/) про рідне місто.\n\n**Влад Танський** відтворив Запоріжжя таким, яким пам'ятає його у 2015–2016 роках, [розповів він виданню «Суспільне Культура»](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/). Містом можна їздити, як у серії Grand Theft Auto (GTA), або гуляти пішки, самому чи з друзями. На мапі понад 22 тисячі будівель, серед місць — ДніпроГЕС, Хортиця й площа Олександра Поляка.\n\nПан Влад щодня бачив відео наслідків російських обстрілів і дедалі частіше згадував місто. У середині грудня він вирішив перевірити, чи зможе ШІ відтворити його будинок. Автор вагався, чи доречна така гра зараз, але друзі почали нею ділитися, і він відкрив її для всіх. ==«Мене здивувало, скільки людей, які виїхали із Запоріжжя через війну, сумують за містом так само, як і я»==, — каже він.\n\nУ грі є й особисте: кіт автора у вікні його квартири та кафе «Думка», де друзі можуть зустрітися й цокнутися віртуальними келихами.\n\nКод писали ШІ-агенти — програми, які самостійно виконують завдання. За два тижні вийшло близько 130 тисяч рядків. Найчастіше пан Влад користувався моделлю Astra компанії OpenAI, амбасадором якої він є в Ізраїлі.\n\n![Червоно-сині гойдалки в Балці, кадр із гри](/img/news/hra-zaporizhzhia-hoidalky-balka.jpg)\n*Гойдалки в Балці. Кадр із гри «Запоріжжя». Зображення: [Влад Танський / GitHub](https://github.com/vltansky/zp).*\n\nОсновою мапи стали відкриті дані OpenStreetMap. Деталі відновлювали за старими фото, панорамами вулиць і спогадами автора. Щоб відтворити гойдалки в Балці, агент розбирав старі відео з парку кадр за кадром.\n\nКод гри [відкритий](https://github.com/vltansky/zp). Автор радить запускати її на комп'ютері: на телефоні вона працює гірше.\n\n---\n\n*За матеріалами [«Суспільне Культура»](https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/) та [сторінки гри на GitHub](https://github.com/vltansky/zp).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "cover": {
+    "url": "/img/news/hra-zaporizhzhia-dniprohes-zyma.jpg",
+    "sourceUrl": "https://github.com/vltansky/zp/blob/main/public/lobby/dam-winter.webp",
+    "licence": "кадр із гри, використано в новині про цю гру",
+    "alt": "Засніжений берег Дніпра й освітлена гребля ДніпроГЕС, кадр із відеогри",
+    "caption": {
+      "uk": "Дніпровська ГЕС узимку. Кадр із гри «Запоріжжя». Зображення: [Влад Танський / GitHub](https://github.com/vltansky/zp)."
+    }
+  },
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v1",
+  "tags": [
+    "Новини",
+    "відеоігри",
+    "штучний інтелект"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«понад 22 тисячі будівель», «близько 130 тисяч рядків», «понад вісім років живе в Ізраїлі» — https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/; відкритий код і OpenStreetMap — https://github.com/vltansky/zp; гра відкривається — https://vltansky.com/zp/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«таким, яким пам'ятає його у 2015–2016 роках» — зі слів автора, а не як точна копія міста"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Ексклюзивна розмова з автором — https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/; репозиторій автора — https://github.com/vltansky/zp"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено «ШІ-агенти — програми, які самостійно виконують завдання» і зв'язок автора з OpenAI: «амбасадором якої він є в Ізраїлі»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«Влад Танський» — https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/; Vlad Tansky у файлі NOTICE — https://github.com/vltansky/zp"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок не сильніший за текст: «відтворив Запоріжжя таким, яким пам'ятає його»"
+    }
+  ]
+}
