@@ -1,0 +1,36 @@
+{
+  "slug": "hromadske-radio-povernulosia-v-efir-dnipra",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:36:44.915Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Усі правки внесено правильно, нових фактичних помилок немає, цитата дослівна. Англійська збігається за змістом; у заголовку бракує країни.",
+    "factCheck": [
+      {
+        "claim": "УКХ, передавач, Донбас, 20%, Нова Водолага",
+        "status": "confirmed",
+        "evidence": "Виправлено відповідно до публікацій радіо.",
+        "sourceUrl": "https://hromadske.radio/news/2026/12/24/dnipro-stane-opornoiu-tochkoiu-hromadskoho-radio-dlia-movlennia-na-skhodi-ta-pivdni",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Самодостатній заголовок у перекладах",
+        "fragment": "Hromadske Radio is back on air in Dnipro",
+        "fix": "Hromadske Radio is back on air in Dnipro, Ukraine"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "«Громадське радіо» повернулося в ефір Дніпра"
+    ],
+    "illustration": []
+  }
+}
