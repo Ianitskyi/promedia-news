@@ -1,0 +1,172 @@
+{
+  "slug": "prohramist-vidtvoryv-zaporizhzhia-u-hri-v-styli-gta",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T08:45:38.214Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено 22 речення й підписи та 1 пряму цитату. Прямих фактичних помилок не знайдено, цитата збігається з джерелом. Дві неточності: «понад 22 тисячі будівель» уже застаріло (у даних гри на 1 січня 2027 року 41 656 будівель), а лід подає місто як зріз 2015–2016 років, хоча README застерігає, що дані різних років. Обов'язкова правка — контекст: не сказано, де Запоріжжя і що це прифронтове місто, не пояснено, що таке Балка. Саме тому major_fixes. Обидва зображення переглянуто, вони відповідають підписам і файлам репозиторію. Обмеження: статтю Суспільного прочитано через WebFetch (збережена копія від 31.12.2026, відповіді з короткими цитатами), а не як повний текст.",
+    "factCheck": [
+      {
+        "claim": "На мапі понад 22 тисячі будівель",
+        "status": "doubtful",
+        "evidence": "Є в «Суспільне Культура» (29.12.2026), але застаріло: data/city.json у репозиторії (коміт від 01.01.2027) містить 41 656 будівель, docs/places/roof-geometry.md називає 41 692 станом на 31.12.2026. «Понад 22 тисячі» формально не хибне, але вдвічі занижує нинішній розмір.",
+        "sourceUrl": "https://github.com/vltansky/zp",
+        "fix": "«На мапі понад 41 тисяча будівель» з посиланням на GitHub або «наприкінці грудня було понад 22 тисячі будівель»."
+      },
+      {
+        "claim": "Місто 2015–2016 років за два тижні побудували ШІ-агенти (лід)",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Автор каже «таким, яким пам'ятаю його у 2015–2016 роках»; README: «Здания, рельеф и фотографии относятся к разным годам»; частина розташувань оцінна. Робота триває й після двох тижнів: коміти є за 01.01.2027.",
+        "sourceUrl": "https://github.com/vltansky/zp",
+        "fix": "«Місто, яким автор пам'ятає його у 2015–2016 роках, ШІ-агенти відтворили приблизно за два тижні»."
+      },
+      {
+        "claim": "Влад Танський, програміст, виріс у Запоріжжі, понад вісім років живе в Ізраїлі",
+        "status": "confirmed",
+        "evidence": "«Уродженець Запоріжжя, який понад вісім років живе в Ізраїлі»; «вулиці, на яких виріс». Ім'я збігається з NOTICE: Vlad Tansky.",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "«Мене здивувало, скільки людей, які виїхали із Запоріжжя через війну, сумують за містом так само, як і я»",
+        "status": "confirmed",
+        "evidence": "Дослівний збіг, мовець той самий.",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "У середині грудня вирішив перевірити, чи зможе ШІ відтворити його будинок",
+        "status": "confirmed",
+        "evidence": "Ідея виникла 14 грудня: «А якщо спробувати так само відтворити свій будинок у Запоріжжі?»",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "Вагався щодо доречності; друзі почали ділитися, і він відкрив гру для всіх",
+        "status": "confirmed",
+        "evidence": "«Я навіть не був упевнений, наскільки доречна зараз така гра»; поширення друзями підштовхнуло відкрити доступ.",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "Близько 130 тисяч рядків коду за два тижні",
+        "status": "confirmed",
+        "evidence": "«За два тижні проєкт зібрав понад 1100 комітів, близько 130 тисяч рядків коду самої гри».",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "Найчастіше користувався моделлю Astra компанії OpenAI, амбасадором якої він є в Ізраїлі",
+        "status": "confirmed",
+        "evidence": "«Я амбасадор OpenAI в Ізраїлі, тож здебільшого працював з Astra». Згадано також моделі Opus і Neon.",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "Агент розбирав старі відео з парку кадр за кадром, щоб відтворити гойдалки в Балці",
+        "status": "confirmed",
+        "evidence": "Є в статті; docs/places/balka-raduga.md описує звірку з кадрами відео.",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "Кіт у вікні квартири автора; у кафе «Думка» друзі можуть цокнутися келихами",
+        "status": "confirmed",
+        "evidence": "Є в статті; src/loadingTips.ts: «Сядьте з другом за один столик на терасі «Думки». Натисніть «Будьмо!»».",
+        "sourceUrl": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "fix": ""
+      },
+      {
+        "claim": "Можна їздити або гуляти пішки, самому чи з друзями; безкоштовно у браузері",
+        "status": "confirmed",
+        "evidence": "README описує ходьбу, їзду та сервер мережевої гри; стаття підтверджує безкоштовність.",
+        "sourceUrl": "https://github.com/vltansky/zp",
+        "fix": ""
+      },
+      {
+        "claim": "Код відкритий; на телефоні гра працює гірше",
+        "status": "confirmed",
+        "evidence": "Код під AGPL-3.0-only; порада про комп'ютер є в статті.",
+        "sourceUrl": "https://github.com/vltansky/zp",
+        "fix": ""
+      },
+      {
+        "claim": "Підписи: Дніпровська ГЕС узимку; гойдалки в Балці",
+        "status": "confirmed",
+        "evidence": "Переглянуто кінцеві файли. Гойдалки відповідають assets/tip-swing.webp, обкладинка — кадрована public/lobby/dam-winter.webp.",
+        "sourceUrl": "https://github.com/vltansky/zp",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Автор радить запускати її на комп'ютері: на телефоні вона працює гірше.",
+        "likelySource": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "kind": "close_paraphrase",
+        "fix": "«Найкраще гра йде на комп'ютері; з телефона теж можна зайти, але якість буде нижчою, попереджає автор»."
+      },
+      {
+        "fragment": "Основою мапи стали відкриті дані OpenStreetMap.",
+        "likelySource": "https://suspilne.media/culture/1470956-kit-u-vikni-ta-virtualni-posidenki-z-druzami-ak-ukrainec-vidtvoriv-zaporizza-u-stili-gta/",
+        "kind": "close_paraphrase",
+        "fix": "«Вулиці й контури будинків узяли з OpenStreetMap — відкритої мапи, яку наповнюють волонтери»."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "моделлю Astra компанії OpenAI, амбасадором якої він є в Ізраїлі",
+        "problem": "Порада: підрядне важке, а важливе розкриття зв'язку з компанією губиться.",
+        "fix": "«…моделлю Astra від OpenAI. Він представляє цю компанію в Ізраїлі як амбасадор»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "про рідне місто",
+        "fix": "Одним реченням сказати, що Запоріжжя — великий обласний центр на південному сході України, поблизу фронту, який росіяни регулярно обстрілюють. Без цього незрозуміло, чому автор вагався і чому люди виїхали. Факт узяти з відкритого джерела, не з пам'яті."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Гойдалки в Балці",
+        "fix": "Пояснити при першій згадці: Балка — парк у Запоріжжі (у data/SOURCES.md місце пов'язане з парком Трудової слави). Зараз перша згадка — у підписі без пояснення."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Програміст відтворив рідне Запоріжжя у грі в стилі GTA",
+        "fix": "Український заголовок можна лишити. Для перекладу, SEO й метаопису: «Programmer recreates his Ukrainian home city of Zaporizhzhia in a GTA-style game»."
+      },
+      {
+        "rule": "Погодження зображень",
+        "fragment": "Обкладинка: Дніпровська ГЕС узимку",
+        "fix": "Рецензент не бачив погодження редактора. Перед випуском зафіксувати погодження саме hra-zaporizhzhia-dniprohes-zyma.jpg і hra-zaporizhzhia-hoidalky-balka.jpg."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що автор працює й з іншими моделями, зокрема Opus і Neon.",
+        "why": "Він амбасадор OpenAI, тож згадка лише Astra звучить як реклама."
+      },
+      {
+        "suggestion": "Перенести пояснення про Запоріжжя одразу після першого абзацу.",
+        "why": "Читач без контексту зрозуміє мотив автора до абзацу про обстріли."
+      }
+    ],
+    "headlineOptions": [
+      "Програміст відтворив рідне Запоріжжя у грі в стилі GTA",
+      "Запоріжжя, яким його пам'ятають: програміст зробив браузерну гру про рідне місто",
+      "Програміст з Ізраїлю відтворив рідне Запоріжжя за допомогою ШІ"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Кадр із кафе «Думка» або котом у вікні",
+        "whereInText": "Після абзацу про особисті деталі",
+        "sourceHint": "Власний знімок екрана з гри vltansky.com/zp або файли репозиторію vltansky/zp; потрібне окреме погодження редактора"
+      }
+    ]
+  }
+}
