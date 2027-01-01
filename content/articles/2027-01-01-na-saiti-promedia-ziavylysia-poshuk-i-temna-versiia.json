@@ -1,0 +1,78 @@
+{
+  "slug": "na-saiti-promedia-ziavylysia-poshuk-i-temna-versiia",
+  "title": "На сайті ProMedia з'явилися пошук і темна версія",
+  "excerpt": "Шукати новини, статті та проєкти можна сімома мовами. Обрану версію сайт запам'ятовує.",
+  "bodyMd": "1 січня на сайті української громадської організації «ПроМедіа» (ProMedia) з'явилися пошук і темна версія. Кнопки для них стоять угорі сторінки, поруч із вибором мови.\n\n**Пошук.** Натисніть на лупу й введіть слово, ім'я або назву медіа. Сайт шукає серед новин, статей, можливостей, пресрелізів, блогів і проєктів ProMedia. ==Пошук здебільшого розпізнає різні форми слова: за запитом «журналістці» знайдуться й тексти, де є «журналістка» чи «журналістів».==\n\n[Результати](https://news.promedia.report/search/) можна звузити за рубрикою, періодом і мовою. Шукати можна всіма сімома мовами сайту. Якщо в ProMedia є картка людини чи організації, яку ви шукаєте, вона з'явиться над списком текстів, доки ви не вибрали рубрику чи період.\n\n**Темна версія.** Натисніть на місяць, і тло стане темним, а текст світлим. Щоб повернути світлу версію, натисніть на сонце. Сайт запам'ятає ваш вибір у цьому браузері й застосує його в інших розділах, зокрема в [Атласі медіа](https://atlas.promedia.report/), на [Карті спільнот](https://communities.promedia.report/) та в розділі [«Люди»](https://people.promedia.report/).\n\nProMedia пише про медіа, комунікації та цифрові інновації. Якщо пошук чогось не знаходить або в темній версії щось погано видно, напишіть на [info@promedia.report](mailto:info@promedia.report).\n\n---\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "ПроМедіа"
+  ],
+  "cover": {
+    "url": "/img/news/promedia-poshuk-temna-versiia.png",
+    "alt": "Сторінка пошуку на сайті ProMedia: ліва половина світла, права темна",
+    "caption": {
+      "uk": "Сторінка пошуку на сайті ProMedia: ліворуч світла версія, праворуч темна. Зображення: ProMedia, поєднано два скриншоти.",
+      "en": "The search page on the ProMedia website: the light version on the left, the dark one on the right. Image: ProMedia, two screenshots combined.",
+      "crh": "ProMedia saytındaki qıdıruv saifesi: solda aydın versiya, oñda qaranlıq. Resim: ProMedia, eki skrinşot birleştirildi."
+    },
+    "licence": "власне зображення ProMedia",
+    "altEn": "The search page on the ProMedia website: the left half is light, the right half is dark",
+    "altCrh": "ProMedia saytındaki qıdıruv saifesi: sol yarısı aydın, oñ yarısı qaranlıq"
+  },
+  "relatedMediaIds": [
+    "media-promedia"
+  ],
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "cardStyle": "image",
+  "preparedAt": "2027-01-01",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«можна звузити за рубрикою, періодом і мовою» — https://news.promedia.report/search/ (три фільтри, сім мов; перевірено в браузері 01.01.2027); «зокрема в Атласі медіа» — https://atlas.promedia.report/ (темна версія зберігається)"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«застосує його в інших розділах, зокрема в» — темна версія діє на 12 перевірених розділах; Рейтинг журфаків перевірити не вдалося, на tarot.promedia.report кнопок немає, тому про всі розділи не пишемо"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Першоджерела: сам сайт https://news.promedia.report/search/ і код src/routes/search.js, src/lib/searchQuery.js, public/js/promedia-theme.js"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«ProMedia пише про медіа, комунікації та цифрові інновації»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«На сайті ProMedia з'явилися пошук і темна версія» — одне просте речення без ком"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; «ухвалив Андрій Яніцький» — ім'я повністю"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст власний, про власний сайт: «Натисніть на місяць, і тло стане темним»"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрито 01.01.2027: https://news.promedia.report/search/ → пошук; https://atlas.promedia.report/ → Атлас медіа; https://communities.promedia.report/ → Карта спільнот; https://people.promedia.report/ → «Люди»"
+    }
+  ],
+  "titleEn": "Ukrainian NGO ProMedia adds search and a dark version to its website",
+  "excerptEn": "You can search news, articles and projects in seven languages. The site remembers the version you choose.",
+  "bodyMdEn": "On 1 January, search and a dark version appeared on the website of the Ukrainian NGO ProMedia. The buttons for both are at the top of the page, next to the language menu.\n\n**Search.** Press the magnifying glass and type a word, a name or a media outlet. The site searches ProMedia's news, articles, opportunities, press releases, blogs and projects. ==The search recognises most forms of a word: in Ukrainian, for example, a query for журналістці (“to a woman journalist”) also finds texts with журналістка (“woman journalist”) or журналістів (“of journalists”).==\n\nYou can narrow the [results](https://news.promedia.report/en/search/) by section, period and language. Search works in all seven languages of the site. If ProMedia has a profile of the person or organisation you are looking for, it appears above the list of texts, as long as you have not chosen a section or period.\n\n**Dark version.** Press the moon, and the background turns dark and the text light. To return to the light version, press the sun. The site remembers your choice in this browser and applies it in other sections, including the [Media Atlas](https://atlas.promedia.report/en/), the [Map of Media Communities](https://communities.promedia.report/en/) and the [People](https://people.promedia.report/en/) section.\n\nProMedia writes about media, communications and digital innovation. If the search misses something, or something is hard to see in the dark version, write to [info@promedia.report](mailto:info@promedia.report).\n\n---\n\n*This text was generated automatically based on a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinanıñ ProMedia İCT saytında qıdıruv ve qaranlıq versiya peyda oldı",
+  "excerptCrh": "Haberlerni, maqalelerni ve leyhalarnı yedi tilde qıdırmaq mümkün. Sayt saylağan versiyañıznı hatırlay.",
+  "bodyMdCrh": "Yanvarniñ 1-nde Ukrayinanıñ ProMedia İCT saytında qıdıruv ve qaranlıq versiya peyda oldı. Olarnıñ dögmeleri saifeniñ yuqarısında, til saylavı yanında tura.\n\n**Qıdıruv.** Büyüteç dögmesine basıñız ve söz, ad ya da mediya adını yazıñız. Sayt ProMedia-nıñ haberleri, maqaleleri, imkânları, press-relizleri, blogları ve leyhaları arasında qıdıra. ==Qıdıruv sözniñ çoqusı şekillerini tanıy: meselâ, ukrain tilinde «журналістці» («qadın jurnalistke») dep yazsañız, «журналістка» («qadın jurnalist») ya da «журналістів» («jurnalistlerniñ») sözleri olğan metinler de tapıla.==\n\n[Neticelerni](https://news.promedia.report/crh/search/) bölük, devir ve til boyunca saylamaq mümkün. Saytnıñ bütün yedi tilinde qıdırmaq mümkün. Eger ProMedia-da siz qıdırğan insannıñ ya da teşkilâtnıñ kartası olsa, o, metinler cedveliniñ üstünde çıqa, bölük ya da devir saylanmağan olsa.\n\n**Qaranlıq versiya.** Ay dögmesine basıñız: fon qaranlıq, metin ise aydın olur. Aydın versiyağa qaytmaq içün küneş dögmesine basıñız. Sayt saylavıñıznı bu brauzerde hatırlar ve onı başqa bölüklerde de qullanır, şu cümleden [Mediya atlasında](https://atlas.promedia.report/crh/), [Mediya cemaatleri haritasında](https://communities.promedia.report/crh/) ve [«İnsanlar»](https://people.promedia.report/crh/) bölüginde.\n\nProMedia mediya, kommunikatsiyalar ve raqamlı innovatsiyalar aqqında yaza. Eger qıdıruv bir şeyni tapmasa ya da qaranlıq versiyada bir şey yahşı körünmese, [info@promedia.report](mailto:info@promedia.report) adresine yazıñız.\n\n---\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова правління ГО «ПроМедіа»",
+    "at": "2027-01-01T22:01:00+02:00",
+    "quote": "новину паралельно публікуй, став на вільний слот (22:01, після показу тексту й обкладинки з посиланням на перегляд коміту 396a462 і запитання «Погоджуєте текст разом з обкладинкою?»); «І це прес-реліз, звісно» (22:01)",
+    "session": "claude.ai, проєкт ProMedia News",
+    "factcheck": "Claude (окремий агент), 2 проходи; правки до тексту внесено й показано редакторові"
+  },
+  "publishAt": "2027-01-01T22:45:00+02:00"
+}
