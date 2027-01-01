@@ -1,0 +1,156 @@
+{
+  "slug": "khto-trymaie-oboronu-vid-rosiiskykh-manipuliatsii-v-ukraini",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:36:56.868Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено всі речення й одну цитату зі звітом SIPRI (с. v–vi, 20–22, 26–32). Цитата про «backbone», порада про регуляторні органи, скорочення від США і приклад Грузії мають опору в звіті. Але головну думку посилено: звіт не протиставляє громадянське суспільство державним комунікаціям, а називає їх важливими. Висновок належить авторці, а не «шведським дослідникам». Бракує дати й пояснення, що таке інформаційні маніпуляції та хто саме їм протидіє.",
+    "factCheck": [
+      {
+        "claim": "«тримається насамперед на громадянському суспільстві, а не на державних комунікаціях»",
+        "status": "wrong",
+        "evidence": "Сильніше за джерело. С. 31: «Even in Ukraine, where top-down strategic communications play an important role…, civil society forms the true backbone». С. 27: державні комунікації — «important defensive tool». С. vi: стійкість — «due in large part» завдяки зусиллям суспільства.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "Україна порівняно стійка до російських інформаційних маніпуляцій значною мірою завдяки громадянському суспільству. Державні комунікації теж важливі, але основа протидії — не вони."
+      },
+      {
+        "claim": "«Такого висновку дійшов SIPRI»",
+        "status": "doubtful",
+        "evidence": "На с. ii зазначено, що Керівна рада інституту не відповідає за погляди в публікаціях. Звіт написала одна авторка.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "Такого висновку дійшла **Цзяї Чжоу** (Jiayi Zhou), старша дослідниця Стокгольмського міжнародного інституту дослідження миру (SIPRI), у звіті, що вийшов у грудні 2026 року."
+      },
+      {
+        "claim": "Лід: «Шведські дослідники порівняли Україну з Грузією»",
+        "status": "wrong",
+        "evidence": "Авторка одна, а SIPRI — «independent international institute» у Швеції; громадянство авторки у звіті не вказано.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "Дослідниця Стокгольмського інституту миру порівняла досвід України й Грузії."
+      },
+      {
+        "claim": "Цитата «Громадянське суспільство є справжнім хребтом протидії»",
+        "status": "confirmed",
+        "evidence": "С. 31: «civil society forms the true backbone of counter-FIMI efforts and informational resilience». Переклад точний; природніше «справжня основа».",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "«Громадянське суспільство — справжня основа протидії» маніпуляціям"
+      },
+      {
+        "claim": "«Внутрішні загрози для грузинської демократії тепер, імовірно, більші за зовнішні»",
+        "status": "confirmed",
+        "evidence": "С. v: «Domestic threats now arguably pose a greater threat to democratic and informational integrity than foreign ones». «Arguably» — це оцінка авторки, а не ймовірність.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "Внутрішні загрози для грузинської демократії тепер, на думку авторки, більші за зовнішні."
+      },
+      {
+        "claim": "Закони проти іноземного втручання в Грузії обернули проти опозиції, журналістів і громадських організацій",
+        "status": "confirmed",
+        "evidence": "С. v: «New laws limiting foreign interference have been weaponized against political opposition, independent journalists and civil society».",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "«Грузію, на яку Росія теж напала»",
+        "status": "confirmed",
+        "evidence": "Звіт говорить про російську воєнну агресію у війні 2008 року. Року в тексті немає.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "на яку Росія напала 2008 року"
+      },
+      {
+        "claim": "«Свободи, від яких довелося відступити, після війни треба повернути»",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. С. vi: важливо, щоб демократичні цінності й принципи «are maintained or are reinstated after the war». С. 26–27: відступ від зобов'язань щодо свободи слова на практиці стосується переважно чутливої військової інформації.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "Через воєнний стан Україна відступила від частини зобов'язань щодо свободи слова. Демократичні принципи важливо зберегти або відновити після війни, наголошує авторка."
+      },
+      {
+        "claim": "«збільшити підтримку громадянського суспільства з боку ЄС, бо США її скоротили»",
+        "status": "doubtful",
+        "evidence": "С. 32: «recent cuts to counter-FIMI efforts and foreign assistance from the United States». Скорочено протидію маніпуляціям і закордонну допомогу загалом.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "ЄС має посилити підтримку, бо США скоротили закордонну допомогу й протидію маніпуляціям"
+      },
+      {
+        "claim": "Залучити Україну до регуляторних органів ЄС ще до вступу",
+        "status": "confirmed",
+        "evidence": "С. 32: «accelerate incorporation of Ukraine into EU regulatory bodies (e.g. the European Board for Digital Services and European Board for Media Services), even before full EU accession».",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Ім'я авторки: Цзяї Чжоу",
+        "status": "confirmed",
+        "evidence": "У звіті Dr Jiayi Zhou, Senior Researcher; «Her research» підтверджує жіночий рід. Транслітерація відповідає українській передачі піньїню; усталеного українського написання не знайдено.",
+        "sourceUrl": "https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine",
+        "fix": "При першій згадці додати оригінал: Цзяї Чжоу (Jiayi Zhou)."
+      },
+      {
+        "claim": "Про вплив маніпуляцій на людей відомо мало",
+        "status": "confirmed",
+        "evidence": "С. 32: «less is understood about the impact that FIMI campaigns have had» — менше, ніж про саму російську систему.",
+        "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+        "fix": "Про те, як маніпуляції впливають на людей, відомо менше, ніж про те, як їх поширюють."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Хто тримає оборону від російських маніпуляцій в Україні, — SIPRI",
+        "problem": "Заголовок-питання з атрибуцією через тире граматично не складається й не дає відповіді.",
+        "fix": "Див. варіанти заголовка."
+      },
+      {
+        "fragment": "Для порівняння дослідниця взяла Грузію",
+        "problem": "У звіті Грузія й Україна — два рівноправні приклади.",
+        "fix": "Другий приклад у звіті — Грузія, на яку Росія напала 2008 року."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "російських інформаційних маніпуляцій",
+        "fix": "Пояснити явище: «навмисні скоординовані дії, які загрожують демократичним процесам» (с. v)."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "громадянському суспільстві",
+        "fix": "Назвати приклади зі с. 27: StopFake, «Детектор медіа», InformNapalm, які перевіряють факти й протидіють пропаганді."
+      },
+      {
+        "rule": "Що, де, коли",
+        "fragment": "Такого висновку дійшов…",
+        "fix": "Додати дату: грудень 2026 року."
+      },
+      {
+        "rule": "Візуальна перевірка й погодження ілюстрації",
+        "fragment": "Обкладинка sipri-fimi-georgia-ukraine.jpg",
+        "fix": "Фото не перевірено візуально: файлу немає в public/img/news/ локального клону, підтвердження погодження рецензент не бачив. До випуску додати файл, відкрити його й мати погодження редактора саме на це зображення."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Посилатися на сторінку видання SIPRI замість прямого PDF: https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine",
+        "why": "Там анотація, дата й PDF; посилання стабільніше."
+      },
+      {
+        "suggestion": "Згадати, що звіт фінансувало Міністерство закордонних справ Швеції (с. iv).",
+        "why": "Прозорість: звіт радить ЄС збільшити фінансування."
+      }
+    ],
+    "headlineOptions": [
+      "Громадянське суспільство — основа захисту України від російських маніпуляцій, — дослідження SIPRI",
+      "Від російських маніпуляцій Україну захищає передусім суспільство, — дослідниця SIPRI"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Обкладинка звіту SIPRI",
+        "whereInText": "обкладинка",
+        "sourceHint": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf"
+      }
+    ]
+  }
+}
