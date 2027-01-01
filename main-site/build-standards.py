@@ -89,7 +89,7 @@ def page(lang, meta, body):
 <meta name="twitter:image" content="{og}">
 <!-- Google Analytics 4 -->
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
-</head>
+<script>/(?:^|;\\s*)pm_theme=dark(?:;|$)/.test(document.cookie)&&document.write('<script src="https://news.promedia.report/js/promedia-theme.js"><\\/script>')</script></head>
 <body>
 <promedia-global-header></promedia-global-header>
 <main class="pm-standards">

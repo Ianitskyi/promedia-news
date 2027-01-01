@@ -217,7 +217,7 @@ td{{padding:11px 12px 11px 0;border-bottom:1px solid var(--line);vertical-align:
  .photos{{gap:10px}}
 }}
 </style>
-</head>
+<script>/(?:^|;\\s*)pm_theme=dark(?:;|$)/.test(document.cookie)&&document.write('<script src="https://news.promedia.report/js/promedia-theme.js"><\\/script>')</script></head>
 <body>
 <promedia-global-header></promedia-global-header>
 

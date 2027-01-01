@@ -425,7 +425,7 @@ def render(hub_key, lang):
 <script async src="{SHELL}/promedia-analytics.js"></script>
 <script type="application/ld+json">{json.dumps(ld, ensure_ascii=False)}</script>
 <style>{CSS}</style>
-</head>
+<script>/(?:^|;\\s*)pm_theme=dark(?:;|$)/.test(document.cookie)&&document.write('<script src="https://news.promedia.report/js/promedia-theme.js"><\\/script>')</script></head>
 <body>
 <promedia-global-header></promedia-global-header>
 <main>

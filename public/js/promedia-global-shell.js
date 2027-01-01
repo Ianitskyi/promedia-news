@@ -47,6 +47,8 @@
   const t=L[lang];
   // Доступність (28.12.2026): підписи для скрінрідерів і посилання «Перейти до змісту».
   const A11Y={uk:{skip:"Перейти до змісту",main:"Головне меню",sections:"Розділи",menu:"Меню",footer:"Меню внизу сторінки"},en:{skip:"Skip to content",main:"Main menu",sections:"Sections",menu:"Menu",footer:"Footer menu"},crh:{skip:"Mündericege keç",main:"Baş menü",sections:"Bölükler",menu:"Menü",footer:"Alt menü"},de:{skip:"Zum Inhalt springen",main:"Hauptmenü",sections:"Bereiche",menu:"Menü",footer:"Fußzeilenmenü"},pl:{skip:"Przejdź do treści",main:"Menu główne",sections:"Działy",menu:"Menu",footer:"Menu w stopce"},fr:{skip:"Aller au contenu",main:"Menu principal",sections:"Rubriques",menu:"Menu",footer:"Menu de pied de page"},ja:{skip:"本文へ移動",main:"メインメニュー",sections:"セクション",menu:"メニュー",footer:"フッターメニュー"}}[lang];
+  // Пошук і темна тема (01.01.2027): лупа та сонце/півмісяць у шапці.
+  const TOOLS={uk:{search:"Пошук по сайту",ph:"Що шукаємо?",go:"Знайти",dark:"Темна тема"},en:{search:"Search the site",ph:"What are you looking for?",go:"Search",dark:"Dark theme"},crh:{search:"Saytta qıdıruv",ph:"Ne qıdıramız?",go:"Tapmaq",dark:"Qaranlıq tema"},de:{search:"Website durchsuchen",ph:"Wonach suchen Sie?",go:"Suchen",dark:"Dunkles Design"},pl:{search:"Szukaj w serwisie",ph:"Czego szukasz?",go:"Szukaj",dark:"Ciemny motyw"},fr:{search:"Rechercher sur le site",ph:"Que cherchez-vous ?",go:"Rechercher",dark:"Thème sombre"},ja:{search:"サイト内検索",ph:"キーワードを入力",go:"検索",dark:"ダークテーマ"}}[lang];
   const analyticsOn=!/(?:^|;\s*)pm_analytics=denied(?:;|$)/.test(document.cookie);
   const prefixFor=(host)=>{const l=langFor(host);return l==="uk"?"":"/"+l};
   const prefix=prefixFor("promedia.report"); // головна promedia.report
@@ -141,9 +143,19 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 .pm-global-lang-list{position:absolute;right:0;top:calc(100% + 8px);z-index:1000;min-width:196px;padding:4px 0;border:1px solid rgba(13,12,92,.12);border-radius:12px;background:#fff;box-shadow:0 14px 30px rgba(13,12,92,.16)}
 .pm-global-lang-list a{display:flex;align-items:center;gap:10px;padding:9px 14px;color:var(--pm-shell-ink);font-size:14px;font-weight:600;text-decoration:none;white-space:nowrap}
 .pm-global-lang-list a:hover{background:#fff8ec}
-.pm-global-lang-list a span{width:24px;font-size:11px;font-weight:700;color:rgba(13,12,92,.55)}
+.pm-global-lang-list a span{width:24px;font-size:11px;font-weight:700;color:rgba(13,12,92,.7)}
 .pm-global-lang-list a[aria-current="true"]{font-weight:800}
 .pm-global-lang-list a[aria-current="true"]::after{content:"✓";margin-left:auto;color:#e8901a;font-weight:800}
+.pm-global-tools{display:flex;align-items:center;gap:2px;flex:0 0 auto;margin-right:-16px}
+.pm-global-tool{display:grid;place-items:center;width:38px;height:38px;padding:0;border:0;border-radius:50%;background:none;color:var(--pm-shell-ink);cursor:pointer}
+.pm-global-tool:hover,.pm-global-tool[aria-expanded="true"]{background:#fff1da}
+.pm-global-tool svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.9;stroke-linecap:round;stroke-linejoin:round}
+.pm-global-theme .pm-icon-sun,html[data-theme="dark"] .pm-global-theme .pm-icon-moon{display:none}
+html[data-theme="dark"] .pm-global-theme .pm-icon-sun{display:block}
+.pm-global-search{display:flex;gap:10px;padding:12px clamp(18px,4vw,64px);border-top:1px solid rgba(13,12,92,.08);background:#fff}
+.pm-global-search[hidden]{display:none}
+.pm-global-search input{flex:1;min-width:0;height:44px;padding:0 18px;border:1.5px solid #8a8aa3;border-radius:999px;background:#fff;color:#15142f;font:500 16px/1.2 Montserrat,Arial,sans-serif;box-sizing:border-box}
+.pm-global-search button{height:44px;padding:0 22px;border:0;border-radius:999px;background:var(--pm-shell-ink);color:#fff;font:700 14px/1 Montserrat,Arial,sans-serif;cursor:pointer}
 .pm-global-head-socials{display:flex;gap:2px;align-items:center;padding-left:14px;border-left:1px solid rgba(13,12,92,.12)}
 .pm-global-head-socials a{display:grid;place-items:center;width:28px;height:28px;color:rgba(13,12,92,.6)}
 .pm-global-head-socials a:hover{color:#e8901a}.pm-global-head-socials svg{width:16px;height:16px;fill:currentColor}
@@ -193,7 +205,7 @@ promedia-global-header,promedia-global-footer{display:block;font-family:Montserr
 @media(max-width:640px){.pm-global-org{margin-top:22px;border-top:1px solid rgba(255,255,255,.18);border-bottom:1px solid rgba(255,255,255,.18)}.pm-global-org>summary h3{display:flex;justify-content:space-between;align-items:center;text-align:left;margin:0;padding:14px 0}.pm-global-org>summary h3::after{content:"+";font-size:20px;font-weight:400;line-height:1}.pm-global-org[open]>summary h3::after{content:"−"}.pm-global-org[open] table{margin-bottom:10px}}
 .pm-global-org table{width:100%;border-collapse:collapse}.pm-global-org td{padding:9px 10px;border-bottom:1px solid rgba(255,255,255,.18);vertical-align:top}.pm-global-org td:first-child{font-weight:700;color:#fff;width:36%}
 .pm-global-bottom{display:flex;justify-content:space-between;gap:22px;margin-top:34px;padding-top:28px;border-top:1px solid rgba(255,255,255,.18);font-size:.9rem}.pm-global-powered{display:flex;align-items:center;gap:10px;margin-top:8px}.pm-global-powered img{width:88px;filter:brightness(0) invert(1);opacity:.9}.pm-global-analytics-toggle{font:inherit;color:inherit;background:none;border:0;padding:0;text-decoration:underline;cursor:pointer}
-@media(max-width:980px){.pm-global-primary,.pm-global-secondary,.pm-global-head-socials{display:none}.pm-global-burger{display:block;margin-left:2px}.pm-global-lang{margin-left:auto}.pm-global-main{min-height:62px;padding:6px 18px}.pm-global-logo{width:100px;height:44px}.pm-global-footer-top{grid-template-columns:1fr 1fr}.pm-global-footer-nav{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}}
+@media(max-width:980px){.pm-global-primary,.pm-global-secondary,.pm-global-head-socials{display:none}.pm-global-burger{display:block;margin-left:2px}.pm-global-tools{margin-left:auto;margin-right:0}.pm-global-main{gap:8px}.pm-global-main{min-height:62px;padding:6px 18px}.pm-global-logo{width:100px;height:44px}.pm-global-footer-top{grid-template-columns:1fr 1fr}.pm-global-footer-nav{grid-column:1/-1;flex-direction:row;flex-wrap:wrap}}
 @media(max-width:640px){.pm-global-partner{width:calc(33.333% - 7px);height:52px;padding:6px 8px}.pm-global-partner img{max-height:38px}.pm-global-footer a.pm-global-partner-text{font-size:11px}.pm-global-partners{margin-top:26px;padding-top:20px}.pm-global-org h3{font-size:15px}.pm-global-org td{font-size:13px}.pm-global-org td:first-child{padding-bottom:0!important;opacity:.7}.pm-global-org tr{padding:6px 0!important}.pm-global-footer{padding:42px 0 36px}.pm-global-footer-top{grid-template-columns:1fr}.pm-global-footer-nav{grid-column:auto}.pm-global-bottom{flex-direction:column}.pm-global-org td{display:block;width:100%!important;padding:6px 0;border:0}.pm-global-org tr{display:block;padding:8px 0;border-bottom:1px solid rgba(255,255,255,.18)}}
 /* Доступність (28.12.2026): видимий фокус клавіатури на всіх сайтах мережі; мишею рамка не з'являється. */
 a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #0d0c5c;outline-offset:2px;border-radius:3px}
@@ -203,7 +215,8 @@ main:focus{outline:none}
 .pm-skip-link{position:absolute;left:12px;top:-80px;z-index:1001;padding:12px 18px;border-radius:0 0 10px 10px;background:var(--pm-shell-ink);color:#fff;font-size:15px;font-weight:700;text-decoration:none}
 .pm-skip-link:focus{top:0;color:#fff}
 .pm-skip-link:focus-visible{outline-color:#ffac33;outline-offset:-5px}
-@media(max-width:360px){.pm-global-main{gap:12px;padding-left:12px;padding-right:12px}}
+@media(max-width:360px){.pm-global-main{gap:2px;padding-left:12px;padding-right:12px}}
+@media(max-width:340px){.pm-global-main{gap:0;padding-left:10px;padding-right:10px}.pm-global-logo{width:88px}.pm-global-tool{width:34px}}
 `;
   if(!document.getElementById("pm-global-shell-style")){
     const s=document.createElement("style");s.id="pm-global-shell-style";s.textContent=css;document.head.appendChild(s);
@@ -233,10 +246,12 @@ main:focus{outline:none}
       this.innerHTML=`<header class="pm-global-header"><a class="pm-skip-link" href="#main">${A11Y.skip}</a><div class="pm-global-main">
         <a class="pm-global-logo" href="${mainHome}" aria-label="ProMedia"><img src="https://news.promedia.report/img/promedia-wordmark.svg" alt="ProMedia"></a>
         <nav class="pm-global-primary" aria-label="${A11Y.main}"><a href="${projectUrl}">${t.projects}</a><a href="${aboutUrl}">${t.about}</a><a href="${mainHome}#contacts">${t.contacts}</a><a class="pm-global-support" href="${mainBase}${lang==="uk"?"/spilnota/":"/en/community/"}">${t.supportShort}</a></nav>
+        <div class="pm-global-tools"><button type="button" class="pm-global-tool pm-global-search-open" aria-expanded="false" aria-controls="pm-global-search" aria-label="${TOOLS.search}" title="${TOOLS.search}"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg></button><button type="button" class="pm-global-tool pm-global-theme" aria-pressed="${document.documentElement.getAttribute?.("data-theme")==="dark"}" aria-label="${TOOLS.dark}" title="${TOOLS.dark}"><svg class="pm-icon-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.2A8.3 8.3 0 0 1 9.8 4a8.3 8.3 0 1 0 10.2 10.2Z"/></svg><svg class="pm-icon-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.5 1.5M17.2 17.2l1.5 1.5M5.3 18.7l1.5-1.5M17.2 6.8l1.5-1.5"/></svg></button></div>
         ${langMenu}
         ${socialLinks("pm-global-head-socials")}
         <details class="pm-global-burger"><summary aria-label="${A11Y.menu}"><span></span></summary><div class="pm-global-mobile-panel"><div class="pm-global-mobile-main">${mobileMain.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join("")}</div><div class="pm-global-mobile-sub">${mobileSub.map(x=>`<a href="${x[1]}">${x[0]}</a>`).join("")}</div>${socialLinks("pm-global-mobile-socials")}</div></details>
-      </div><nav class="pm-global-secondary" aria-label="${A11Y.sections}">${sec.map(x=>`<a class="${current===x[0]?"active":""}" href="${x[2]}"${current===x[0]?' aria-current="true"':""}${extAttrs(x[2])}>${x[1]}</a>`).join("")}</nav></header>`;
+      </div><nav class="pm-global-secondary" aria-label="${A11Y.sections}">${sec.map(x=>`<a class="${current===x[0]?"active":""}" href="${x[2]}"${current===x[0]?' aria-current="true"':""}${extAttrs(x[2])}>${x[1]}</a>`).join("")}</nav><form class="pm-global-search" id="pm-global-search" role="search" method="get" action="https://news.promedia.report${prefixFor("news.promedia.report")}/search/" hidden><input type="search" name="q" required maxlength="120" autocomplete="off" placeholder="${TOOLS.ph}" aria-label="${TOOLS.search}"><button type="submit">${TOOLS.go}</button></form></header>`;
+      headerTools(this);
       // Фокус переходить на зміст сторінки: наступний Tab — уже в тексті, а не знову в меню.
       const skip=typeof this.querySelector==="function"&&this.querySelector(".pm-skip-link");
       const findMain=()=>document.querySelector("main,[role=main]");
@@ -261,6 +276,21 @@ main:focus{outline:none}
         briefBar(bar);
       }
     }
+  }
+  // Темну тему обслуговує окремий файл; читачеві зі світлою темою він не вантажиться.
+  let themeLoad=null;
+  const loadTheme=()=>window.PMTheme?Promise.resolve():themeLoad||(themeLoad=new Promise((res,rej)=>{const s=document.createElement("script");s.src="https://news.promedia.report/js/promedia-theme.js";s.onload=()=>res();s.onerror=()=>{themeLoad=null;rej()};document.head.appendChild(s)}));
+  function headerTools(header){
+    if(typeof header.querySelector!=="function")return;
+    const open=header.querySelector(".pm-global-search-open"),form=header.querySelector(".pm-global-search"),theme=header.querySelector(".pm-global-theme");
+    if(!open||!form||!theme)return;
+    const show=(on)=>{form.hidden=!on;open.setAttribute("aria-expanded",String(on));if(on)form.querySelector("input").focus()};
+    open.addEventListener("click",()=>show(form.hidden));
+    form.addEventListener("keydown",e=>{if(e.key==="Escape"){show(false);open.focus()}});
+    theme.addEventListener("click",()=>{loadTheme().then(()=>window.PMTheme.set(!window.PMTheme.isDark())).catch(()=>{})});
+    document.addEventListener("pm-theme",e=>theme.setAttribute("aria-pressed",String(e.detail==="dark")));
+    // Розділ без рядка теми в <head> (окремі репозиторії): вмикаємо темну тут.
+    if(/(?:^|;\s*)pm_theme=dark(?:;|$)/.test(document.cookie||""))loadTheme().catch(()=>{});
   }
   // Plain orange triangle / pause bars, no circle (owner, 15.12.2026: «акуратніше»).
   const BRIEF_ICON={
