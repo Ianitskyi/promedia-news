@@ -52,7 +52,7 @@
   ],
   "tts": false,
   "relatedMediaIds": [],
-  "revision": "2027-01-01-v5",
+  "revision": "2027-01-01-v6",
   "isImportant": false,
   "titleEn": "'Russian chicken' from Seoul to Paris: what world media heard in the Ukrainian president's New Year address",
   "excerptEn": "Uliana Bakh of the Danish Institute Against Torture looked at what foreign media wrote about Volodymyr Zelenskyy's New Year address.",
@@ -71,5 +71,7 @@
     "question": "Погоджуєте цей текст і обкладинку із Зеленським на тлі ялинок для публікації на news.promedia.report у найближче вільне вікно?",
     "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
     "cover": "/img/news/zelenskyi-novorichne-zvernennia-yalynky-2027.jpg"
-  }
+  },
+  "pinned": true,
+  "pinnedUntil": "2027-01-06"
 }
