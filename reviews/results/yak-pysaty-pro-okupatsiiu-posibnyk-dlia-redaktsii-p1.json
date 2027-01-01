@@ -1,0 +1,181 @@
+{
+  "slug": "yak-pysaty-pro-okupatsiiu-posibnyk-dlia-redaktsii",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:37:01.755Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено всі речення з трьома публікаціями «Детектора медіа»; прямих цитат, крім питання «Чому ви не виїхали?», немає. Усі поради підтверджено за переказом. Знаменник цифр правильний: 51,5% і 21,1% — частка серед публікацій, де згадано окуповані території. Дослідження провів Центр досліджень ГО «Детектор медіа». Сам посібник на internews.ua не відкрито, тож його текст не звірено. Треба уточнити авторство, додати дату, пояснити організацію та звузити висновок про «українські новини».",
+    "factCheck": [
+      {
+        "claim": "«Його уклала журналістка NV Олександра Горчинська»",
+        "status": "doubtful",
+        "evidence": "«Детектор медіа» 13 листопада: «Інтерньюз-Україна» розробив гайдлайн «спільно з журналісткою NV.ua та проєктною менеджеркою ГО „Жінки в медіа“ Олександрою Горчинською». 10 грудня її названо авторкою, а розробником — організацію. Крім того, «його» в чернетці граматично стосується переселенця.",
+        "sourceUrl": "https://detector.media/infospace/article/253983/2026-11-13-internyuz-ukraina-oprylyudnyv-gaydlayn-dlya-media-pro-vysvitlennya-dosvidu-okupatsii-peremishchennya-i-reintegratsii/",
+        "fix": "Посібник організація підготувала разом із **Олександрою Горчинською**, журналісткою NV і проєктною менеджеркою ГО «Жінки в медіа»."
+      },
+      {
+        "claim": "Дата посібника (у тексті її немає)",
+        "status": "doubtful",
+        "evidence": "«Детектор медіа» повідомив про оприлюднення 13 листопада 2026 року; 8 грудня посібник представили на онлайн-зустрічі. Точну дату на сайті організації не звірено.",
+        "sourceUrl": "https://detector.media/infospace/article/253983/2026-11-13-internyuz-ukraina-oprylyudnyv-gaydlayn-dlya-media-pro-vysvitlennya-dosvidu-okupatsii-peremishchennya-i-reintegratsii/",
+        "fix": "Додати: «Посібник оприлюднили в листопаді, а 8 грудня представили редакціям»."
+      },
+      {
+        "claim": "51,5% (2022) і 21,1% (2025) публікацій, де згадували окупацію",
+        "status": "confirmed",
+        "evidence": "«Серед досліджених публікацій українських інтернет-медіа зі згадками ТОТ частка матеріалів, де ТОТ були головною темою, скоротилася з 51,5% у 2022 році до 21,1% у 2025-му». Це випадкові вибірки по 1000 текстів на рік із 397 004 публікацій 5737 онлайн-видань.",
+        "sourceUrl": "https://detector.media/infospace/article/253983/2026-11-13-internyuz-ukraina-oprylyudnyv-gaydlayn-dlya-media-pro-vysvitlennya-dosvidu-okupatsii-peremishchennya-i-reintegratsii/",
+        "fix": "2022 року окуповані території були головною темою 51,5% публікацій, де їх згадували, а 2025-го — 21,1%"
+      },
+      {
+        "claim": "«Окупація дедалі рідше стає головною темою українських новин»",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: частку серед усіх новин не вимірювали, лише серед онлайн-публікацій зі згадкою окупованих територій. Дослідники окремо застерігають, що медіа не відмовилися від теми.",
+        "sourceUrl": "https://detector.media/infospace/article/254223/2026-11-24-zhyttya-v-okupatsii-pereyshlo-na-drugyy-plan-yak-ukrainski-media-chotyry-roky-rozpovidaly-pro-zhyttya-na-zakhoplenykh-terytoriyakh/",
+        "fix": "Українські онлайн-медіа далі згадують окуповані території, але дедалі частіше лише як тло."
+      },
+      {
+        "claim": "Дослідження «Детектора медіа»",
+        "status": "confirmed",
+        "evidence": "Центр досліджень ГО «Детектор медіа», «Ключові фрейми оповіді про життя в окупації в інтернет-медіа України (2022–2025)».",
+        "sourceUrl": "https://detector.media/infospace/article/254223/2026-11-24-zhyttya-v-okupatsii-pereyshlo-na-drugyy-plan-yak-ukrainski-media-chotyry-roky-rozpovidaly-pro-zhyttya-na-zakhoplenykh-terytoriyakh/",
+        "fix": "Поставити посилання на дослідження: https://detector.media/infospace/article/254223/2026-11-24-zhyttya-v-okupatsii-pereyshlo-na-drugyy-plan-yak-ukrainski-media-chotyry-roky-rozpovidaly-pro-zhyttya-na-zakhoplenykh-terytoriyakh/"
+      },
+      {
+        "claim": "Жителі постають «не учасниками подій, а тими, з ким щось відбувається»",
+        "status": "confirmed",
+        "evidence": "«Постають передусім об'єктами» — про тексти, де окуповані території є головною темою.",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": ""
+      },
+      {
+        "claim": "Не питати «Чому ви не виїхали?»",
+        "status": "confirmed",
+        "evidence": "Порада уникати питань-тригерів «на кшталт „Чому ви не виїхали?“».",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": ""
+      },
+      {
+        "claim": "Не згадувати статус переселенця в заголовках про злочини",
+        "status": "confirmed",
+        "evidence": "«Не виносити статус ВПО чи походження в заголовки кримінальних новин».",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": ""
+      },
+      {
+        "claim": "Відрізняти вимушені контакти від свідомої співпраці",
+        "status": "confirmed",
+        "evidence": "«Розрізняти вимушене виживання в окупації та свідому співпрацю з окупантами».",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": ""
+      },
+      {
+        "claim": "Тихий спротив без небезпеки для людей",
+        "status": "confirmed",
+        "evidence": "Є в переліку порад.",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": ""
+      },
+      {
+        "claim": "Співрозмовник обирає місце й може зупинити розмову",
+        "status": "confirmed",
+        "evidence": "Є в переліку; там також право не відповідати.",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": ""
+      },
+      {
+        "claim": "Анонімність джерел, відкладена публікація, метадані",
+        "status": "confirmed",
+        "evidence": "Українська версія: «повна анонімізація, відкладена публікація… очищення метаданих фото й відео»; англійська уточнює: «delay publication when necessary».",
+        "sourceUrl": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "fix": "повністю приховувати особу джерел на окупованих територіях, за потреби відкладати публікацію і видаляти метадані з фото й відео"
+      },
+      {
+        "claim": "Текст посібника на internews.ua",
+        "status": "unverifiable",
+        "evidence": "Сайт не дозволяє автоматичного доступу, сторінку не прочитано. Поради, словник і чеклісти підтверджено лише за «Детектором медіа».",
+        "sourceUrl": "https://internews.ua/opportunity/yak-visvitlyuvati-dosvid-okupaciyi-vimushenogo-peremishchennya-ta-reintegraciyi",
+        "fix": "Редакторові відкрити сторінку вручну й звірити автора, дату та формулювання порад."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Список із чотирьох порад",
+        "likelySource": "https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/",
+        "kind": "close_paraphrase",
+        "fix": "Поради йдуть у тому самому порядку й близькими словами. Прямо сказати: «Серед порад, які переказує „Детектор медіа“», і переставити їх, почавши з безпеки джерел."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "не згадувати в заголовках про злочини, що їхній учасник — переселенець",
+        "problem": "Важка конструкція.",
+        "fix": "не писати в заголовках кримінальних новин, що йдеться про переселенця"
+      },
+      {
+        "fragment": "Посібник [радить](en.detector.media…)",
+        "problem": "Посилання на слові «радить» веде на переказ, а не на посібник, ще й англійською.",
+        "fix": "Посібник, як переказує [«Детектор медіа»](https://detector.media/infospace/article/254608/2026-12-10-yak-vysvitlyuvaty-zhyttya-v-okupatsii-bez-stereotypiv-prezentatsiya-doslidzhennya-detektora-media-i-novogo-gaydlaynu/), радить:"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "організації Internews Ukraine",
+        "fix": "Пояснити: «українська громадська організація, що підтримує незалежні медіа»."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "показало дослідження «Детектора медіа»",
+        "fix": "Посилання немає; додати https://detector.media/infospace/article/254223/2026-11-24-zhyttya-v-okupatsii-pereyshlo-na-drugyy-plan-yak-ukrainski-media-chotyry-roky-rozpovidaly-pro-zhyttya-na-zakhoplenykh-terytoriyakh/"
+      },
+      {
+        "rule": "Самодостатній заголовок у перекладах",
+        "fragment": "Як писати про окупацію",
+        "fix": "У перекладах уточнити: російська окупація, Україна."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "посібник / радить",
+        "fix": "Поради взято з переказу. Звірити із самим посібником вручну або чесно назвати переказ."
+      },
+      {
+        "rule": "Візуальна перевірка й погодження ілюстрації",
+        "fragment": "Обкладинка horchynska-oblozhka.jpg",
+        "fix": "Фото не перевірено візуально: файлу немає в public/img/news/ локального клону, підтвердження погодження рецензент не бачив. До випуску додати файл, відкрити його й мати погодження редактора саме на це зображення."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Згадати, що посібник і дослідження підтримала програма «Партнерство за сильну Україну».",
+        "why": "Прозорість: обидва джерела новини мають спільного донора."
+      },
+      {
+        "suggestion": "Додати пораду про мову: «людина, яка пережила насильство» замість «жертва».",
+        "why": "Найпрактичніший приклад для редакцій."
+      }
+    ],
+    "headlineOptions": [
+      "Не питайте «Чому ви не виїхали?». Як писати про окупацію",
+      "Як писати про людей з окупації й не нашкодити: поради для редакцій"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Портрет Олександри Горчинської",
+        "whereInText": "обкладинка",
+        "sourceHint": "Публічна сторінка у Facebook; потрібне погодження редактора"
+      },
+      {
+        "type": "infographic",
+        "what": "Частка публікацій, де окуповані території — головна тема: 51.5% (2022), 34.1% (2023), 24.6% (2024), 21.1% (2025)",
+        "whereInText": "біля абзацу про дослідження",
+        "sourceHint": "https://detector.media/infospace/article/254223/2026-11-24-zhyttya-v-okupatsii-pereyshlo-na-drugyy-plan-yak-ukrainski-media-chotyry-roky-rozpovidaly-pro-zhyttya-na-zakhoplenykh-terytoriyakh/"
+      }
+    ]
+  }
+}
