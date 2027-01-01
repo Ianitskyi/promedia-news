@@ -108,3 +108,13 @@ test("лінтер: латинські назви в лапках", () => {
   const bad = lintArticle({ ...base, bodyMd: base.bodyMd.replace(/^/, "Книжка «Immediacy» вийшла. ") });
   assert.ok(bad.issues.some(i => i.rule === "latin-in-quotes"));
 });
+
+test("preview shows a chart that exists only on the draft branch, sandboxed", async () => {
+  const { inlineDraftEmbeds } = await import("../src/routes/approval.js");
+  const page = '<body><iframe class="article-embed-frame" src="/embeds/a-b.html" title="x"></iframe></body>';
+  const out = await inlineDraftEmbeds(page, async () => '<html><head></head><p title="q">$& ok</p></html>');
+  assert.match(out, /sandbox="allow-scripts" srcdoc="/);
+  assert.doesNotMatch(out, /allow-same-origin|src="\/embeds/);
+  assert.match(out, /&lt;p title=&quot;q&quot;&gt;\$&amp; ok/);
+  assert.equal(await inlineDraftEmbeds(page, async () => null), page);
+});

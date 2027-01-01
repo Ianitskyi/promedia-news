@@ -43,16 +43,15 @@ export function normalizeUkrainianQuotes(value) {
   return normalized.replace(/\uE000(\d+)\uE001/g, (_, i) => protectedText[Number(i)]);
 }
 
-// Use the full organization name in editorial headlines. Product names such
-// as ProMedia Report, ProMedia News and ProMedia Events are separate names.
-// «за версією ProMedia» лишається латинкою без лапок (рішення Андрія, 28.11.2026).
-// «…які надихали ProMedia…» (п'ятірка журналістів року) — теж латинкою (рішення Андрія Яніцького, 26.12.2026).
+// У заголовках організація — просто ProMedia, латинкою й без «ГО» та лапок (рішення Андрія Яніцького, 01.01.2027,
+// замість повної назви ГО «ПроМедіа», яку сайт підставляв раніше). У тексті новини правило інше: перша згадка —
+// ГО «ПроМедіа» (ProMedia). Адреси (promedia.report, @promedia) не чіпаємо.
 export function normalizeUkrainianTitle(value) {
   const title = normalizeUkrainianQuotes(value);
   if (typeof title !== "string") return title;
   return title.replace(
-    /(?<![\p{L}\p{N}@/])(?<!за\s+версією\s+)(?<!надихали\s+)(?:(?:ГО|[Гг]ромадська\s+організація)\s+)?(?:«(?:ПроМедіа|ProMedia)»|ПроМедіа(?![\p{L}\p{N}./@-])|ProMedia(?![\p{L}\p{N}./@-]|\s+(?:Report|News|Events|CRM)\b))/gu,
-    "ГО «ПроМедіа»"
+    /(?<![\p{L}\p{N}@/])(?:(?:ГО|[Гг]ромадськ(?:а|ої|ій|у|ою)\s+організаці(?:я|ї|ю|єю))\s+)?(?:«(?:ПроМедіа|ProMedia)»|(?:ПроМедіа|ProMedia)(?![\p{L}\p{N}./@-]))/gu,
+    "ProMedia"
   );
 }
 

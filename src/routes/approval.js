@@ -386,12 +386,29 @@ async function previewPage(request, env, url, slugArg, pathFile = "", pathCommit
 </section>`;
 
   let page = renderArticlePage({ article: previewArticleRow(article, commit), lang: "uk", baseUrl: url.origin });
+  page = await inlineDraftEmbeds(page, src => fetchRaw(commit, `public${src}`));
   page = page.replace(/<head>/i, "<head>\n<meta name=\"robots\" content=\"noindex, nofollow\">");
   if (SHOW_APPROVAL_PANEL) {
     page = page.replace(/<main class="wrap article-page/, panel + "\n<main class=\"wrap article-page");
     page = page.replace(/<\/body>/i, panelScript({ slug, file, commit, fp: fp.exact }) + "</body>");
   }
   return htmlResponse(page);
+}
+
+/** Інтерактивна графіка з /embeds/, якої ще немає на сайті (01.01.2027): у перегляді беремо файл із того ж коміту.
+ *  sandbox без allow-same-origin: сторінка з гілки не має доступу до сесії адмінки. */
+export async function inlineDraftEmbeds(page, load) {
+  const srcs = new Set([...page.matchAll(/<iframe class="article-embed-frame" src="(\/embeds\/[a-z0-9-]+\.html)[^"]*"/gi)].map(m => m[1]));
+  let changed = false;
+  for (const src of srcs) {
+    const doc = await load(src);
+    if (doc == null) continue;
+    const srcdoc = esc(doc.replace(/<head>/i, '<head><base href="https://news.promedia.report/">').replace(/,\s*location\.origin\s*\)/g, ",'*')"));
+    page = page.replace(new RegExp(`(<iframe class="article-embed-frame") src="${src.replace(/[.]/g, "\\.")}[^"]*"`, "gi"), (_, tag) => `${tag} sandbox="allow-scripts" srcdoc="${srcdoc}"`);
+    changed = true;
+  }
+  return changed ? page.replace(/<\/body>/i, () => '<script>window.addEventListener("message",function(e){if(!e.data||!e.data.pmEmbedHeight)return;' +
+    'document.querySelectorAll("iframe.article-embed-frame[srcdoc]").forEach(function(x){if(x.contentWindow===e.source)x.style.height=Math.min(4000,Math.ceil(Number(e.data.pmEmbedHeight)||0))+"px"})})</script></body>') : page;
 }
 
 // ---------- API ----------

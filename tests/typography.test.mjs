@@ -31,7 +31,7 @@ test("Only prose quote pairs change; apostrophes, inches, code and link targets 
 test("Public API and admin fields keep translations and non-editorial data", () => {
   const record = { title:'ГО “ПроМедіа”', excerpt:'Про "освіту"', bodyMd:'[“Рейтинг”](https://example.org/?q="test")', titleEn:'“ProMedia”', titleCrh:'“ProMedia”', coverImageUrl:'https://example.org/a"b', coverCropData:{x:50}, status:'published', partner:'ГО “Партнер”' };
   const normalized = fields(record);
-  assert.equal(normalized.title, 'ГО «ПроМедіа»');
+  assert.equal(normalized.title, 'ProMedia');
   assert.equal(normalized.partner, 'ГО «Партнер»');
   assert.equal(normalized.bodyMd, '[«Рейтинг»](https://example.org/?q="test")');
   for (const key of ['titleEn','titleCrh','coverImageUrl','status']) assert.equal(normalized[key],record[key]);
@@ -59,11 +59,11 @@ test("Old news has the same quotes in title, body, card and sharing metadata", (
   const {renderArticlePage,renderHomepage} = renderFunctions('src/lib/render.js',['renderArticlePage','renderHomepage']);
   const article = {slug:'test',title:'ГО “ПроМедіа”',excerpt:'Про "освіту"',body_md:'“Пряма цитата”\n\n[“Рейтинг”](https://example.org/)',tags:'[]',title_en:'“ProMedia”',body_md_en:'“English quote”',excerpt_en:'English'};
   const page = renderArticlePage({article,lang:'uk',baseUrl:'https://news.promedia.report',relatedMediaNames:[]});
-  assert.match(page, /<h1>ГО «ПроМедіа»<\/h1>/);
-  assert.match(page, /property="og:title" content="ГО «ПроМедіа» — Новини ПроМедіа"/);
+  assert.match(page, /<h1>ProMedia<\/h1>/);
+  assert.match(page, /property="og:title" content="ProMedia — Новини ПроМедіа"/);
   assert.match(page, /«Пряма цитата»/);
   assert.match(page, /href="https:\/\/example.org\/"[^>]*>«Рейтинг»<\/a>/);
-  assert.match(renderHomepage({articles:[article],lang:'uk',baseUrl:'https://news.promedia.report'}), /ГО «ПроМедіа»/);
+  assert.match(renderHomepage({articles:[article],lang:'uk',baseUrl:'https://news.promedia.report'}), /ProMedia/);
   const en = renderArticlePage({article,lang:'en',baseUrl:'https://news.promedia.report',relatedMediaNames:[]});
   assert.match(en, /<h1>“ProMedia”<\/h1>/);
   assert.match(en, /“English quote”/);
@@ -77,20 +77,20 @@ test("Project descriptions and partners follow the same Ukrainian style", () => 
 });
 
 
-test("Organization headlines use the full name without changing body mentions or products", () => {
+test("Organization headlines say just ProMedia without changing body mentions or products", () => {
   for (const text of ['«ПроМедіа» провела навчання', 'ProMedia провела навчання', 'ГО “ПроМедіа” провела навчання', 'Громадська організація «ПроМедіа» провела навчання', 'ПроМедіа провела навчання']) {
-    assert.equal(title(text), 'ГО «ПроМедіа» провела навчання');
+    assert.equal(title(text), 'ProMedia провела навчання');
     assert.equal(title(title(text)), title(text));
   }
   const record = fields({title:'«ПроМедіа» провела навчання',bodyMd:'«ПроМедіа» провела навчання',titleEn:'ProMedia held a workshop'});
-  assert.equal(record.title,'ГО «ПроМедіа» провела навчання');
+  assert.equal(record.title,'ProMedia провела навчання');
   assert.equal(record.bodyMd,'«ПроМедіа» провела навчання');
   assert.equal(record.titleEn,'ProMedia held a workshop');
   for(const product of ['ProMedia Report','ProMedia News','ProMedia Events','ProMedia CRM','https://promedia.report/']) assert.equal(title(product),product);
   const {renderArticlePage,renderHomepage}=renderFunctions('src/lib/render.js',['renderArticlePage','renderHomepage']);
   const article={slug:'workshop',title:'«ПроМедіа» провела навчання',excerpt:'Опис',body_md:'Текст',tags:'[]'};
   const page=renderArticlePage({article,lang:'uk',baseUrl:'https://news.promedia.report',relatedMediaNames:[]});
-  assert.match(page,/<h1>ГО «ПроМедіа» провела навчання<\/h1>/);
-  assert.match(page,/property="og:title" content="ГО «ПроМедіа» провела навчання/);
-  assert.match(renderHomepage({articles:[article],lang:'uk',baseUrl:'https://news.promedia.report'}),/ГО «ПроМедіа» провела навчання/);
+  assert.match(page,/<h1>ProMedia провела навчання<\/h1>/);
+  assert.match(page,/property="og:title" content="ProMedia провела навчання/);
+  assert.match(renderHomepage({articles:[article],lang:'uk',baseUrl:'https://news.promedia.report'}),/ProMedia провела навчання/);
 });
