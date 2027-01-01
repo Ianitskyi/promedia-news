@@ -1,0 +1,146 @@
+{
+  "slug": "pysmennyka-z-vosma-premiiamy-zapidozryly-u-vykorystanni-shi",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:10:28.700Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 27 речень і 2 прямі цитати. Вигаданих фактів не знайдено, кілька формулювань неточні або сильніші за джерело. The Guardian не відкрився, фото рецензент не бачив. (Запис скорочено зі звіту агента.)",
+    "factCheck": [
+      {
+        "claim": "Премія Кейна залишила нагороду, вивчивши чернетки",
+        "status": "doubtful",
+        "evidence": "AP: розмови з автором і аналіз метаданих чернеток",
+        "sourceUrl": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/12/caine-prize-clears-zimbabwean-author-of-ai-writing-allegations-and-adds-new-rules",
+        "fix": "зімбабвійському авторові: організатори поговорили з ним і проаналізували метадані чернеток. Водночас премія оголосила нові правила: декларації про використання ШІ подаватимуть видавці та всі автори з короткого списку."
+      },
+      {
+        "claim": "Тепер вимагає від фіналістів декларацій",
+        "status": "doubtful",
+        "evidence": "AP: декларації від видавців і всіх авторів короткого списку; коли діє, не сказано",
+        "sourceUrl": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/12/caine-prize-clears-zimbabwean-author-of-ai-writing-allegations-and-adds-new-rules",
+        "fix": "зімбабвійському авторові: організатори поговорили з ним і проаналізували метадані чернеток. Водночас премія оголосила нові правила: декларації про використання ШІ подаватимуть видавці та всі автори з короткого списку."
+      },
+      {
+        "claim": "Канадське дослідження може збивати детектори",
+        "status": "doubtful",
+        "evidence": "Наведено лише тлумачення автора; Mashable: GPTZero 0–33%, Turnitin майже нічого",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/award-winning-author-denies-stories-093423821.html",
+        "fix": "Автор посилається на канадське дослідження 2025 року: після правок у таких сервісах детектори можуть помилково побачити в тексті ШІ. Mashable уточнює, що в тій роботі один детектор оцінив імовірність ШІ щонайбільше у 33%, а другий майже нічого не позначив."
+      },
+      {
+        "claim": "щонайменше вісім премій",
+        "status": "doubtful",
+        "evidence": "The Independent: вісім нагород",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": "вісім премій"
+      },
+      {
+        "claim": "Подібні підозри вже перевіряли інші премії",
+        "status": "doubtful",
+        "evidence": "Гонкурівська академія послалася на чужі аналізи",
+        "sourceUrl": "https://www.livreshebdo.fr/article/lacademie-goncourt-retire-thelyson-orelien-de-sa-selection",
+        "fix": "З подібними підозрами вже стикалися інші премії, і закінчилося це по-різному."
+      },
+      {
+        "claim": "Гонкурівська академія зняла роман",
+        "status": "confirmed",
+        "evidence": "Підстави вірні; бракує заперечення автора",
+        "sourceUrl": "https://www.livreshebdo.fr/article/lacademie-goncourt-retire-thelyson-orelien-de-sa-selection",
+        "fix": "Додати, що автор заперечує"
+      },
+      {
+        "claim": "Furphy перевіряє, чи не створив ШІ оповідання",
+        "status": "doubtful",
+        "evidence": "Заява не називає твору й автора",
+        "sourceUrl": "https://www.furphyliteraryaward.com.au/",
+        "fix": "Австралійська літературна премія Furphy Literary Award проводить перевірку через звинувачення, що оповідання-переможець 2026 року міг створити штучний інтелект."
+      },
+      {
+        "claim": "Jacaranda Journal відкликав 29 грудня",
+        "status": "confirmed",
+        "evidence": "29 грудня — день заяви",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": "29 грудня повідомив, що відкликав два твори"
+      },
+      {
+        "claim": "Willy Lit Fest прибрав автора з переліку",
+        "status": "confirmed",
+        "evidence": "Суспільне, BBC; оцінка — Елізабет Гроув",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": "Фестиваль Willy Lit Fest прибрав автора з переліку переможців свого конкурсу оповідань. Організатори дійшли висновку, що звинувачення найімовірніше правдиві, сказала президентка фестивалю **Елізабет Гроув**."
+      },
+      {
+        "claim": "Закрив сайт через цькування",
+        "status": "confirmed",
+        "evidence": "Причину називає сам автор",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": "Свій сайт пан Кайлум закрив, за його словами, через цькування в інтернеті. Він також звернувся до поліції."
+      },
+      {
+        "claim": "Запропонував повернути призові",
+        "status": "confirmed",
+        "evidence": "Лише в Суспільного",
+        "sourceUrl": "https://suspilne.media/culture/1471595-avstralijskogo-pismennika-zvinuvatili-u-vikoristanni-si-dla-napisanna-vidznacenih-premiami-tvoriv/",
+        "fix": ""
+      },
+      {
+        "claim": "Жодного висновку не зроблено; ШІ заборонено",
+        "status": "confirmed",
+        "evidence": "No finding has been made",
+        "sourceUrl": "https://www.furphyliteraryaward.com.au/",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис до фото: вручення, Шеппартон, липень",
+        "status": "unverifiable",
+        "evidence": "Рецензент не звіряв",
+        "sourceUrl": "https://www.furphyliteraryaward.com.au/",
+        "fix": "Звірити"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "перевіряє оповідання-переможця",
+        "problem": "неправильна форма",
+        "fix": "перевіряє оповідання, яке перемогло"
+      },
+      {
+        "fragment": "Такі підрахунки The Guardian наводить The Independent",
+        "problem": "незрозуміло, хто рахував",
+        "fix": "зібрав вісім премій. Це підрахувала газета The Guardian, [пише The Independent](https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html)."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Першоджерело",
+        "fragment": "The Independent і Суспільне переказують The Guardian",
+        "fix": "Редакторові відкрити оригінал або дати виняток"
+      },
+      {
+        "rule": "Імена людей",
+        "fragment": "зімбабвійському авторові; канадсько-гаїтянського письменника",
+        "fix": "Назвати Сімбараше Кундізезу й Тельсона Орельєна"
+      },
+      {
+        "rule": "Географія в перекладах заголовка",
+        "fragment": "Лауреата восьми літературних премій запідозрили у використанні ШІ",
+        "fix": "Додати Австралію"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати заяву Pangram про одну хибну тривогу на 10 тисяч",
+        "why": "Позиція сервісу; необов'язково"
+      }
+    ],
+    "headlineOptions": [
+      "Лауреата восьми літературних премій запідозрили у використанні ШІ"
+    ],
+    "illustration": []
+  }
+}
