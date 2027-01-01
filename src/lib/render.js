@@ -1727,6 +1727,12 @@ function blogLinksBox(links, isBlogPost, lang) {
   }).join("");
   return `<aside class="blog-links"><p>${escapeHtml(pick(isBlogPost ? BLOG_REPLY_LABEL : BLOG_ABOUT_LABEL, lang))}</p>${rows}</aside>`;
 }
+// Як стати блогером — лише через Спільноту ПроМедіа (рішення Андрія Яніцького, 01.01.2027).
+// Поки лише українською, як і сама сторінка спільноти.
+function blogJoinBox(lang) {
+  if (lang !== "uk") return "";
+  return `<section class="blog-pitch"><h2>Як стати блогером ProMedia</h2><p>Вступіть до Спільноти ПроМедіа: власний блог на сайті — одна з можливостей для її учасників. Подайте заявку з двома рекомендаціями, а після схвалення сплатіть членський внесок.</p><a href="https://promedia.report/spilnota/">Вступити до спільноти</a></section>`;
+}
 function blogCommentCount(n, lang) {
   if (!n) return "";
   const form = (locale, forms) => forms[new Intl.PluralRules(locale).select(n)] || forms.many || forms.other;
@@ -1753,7 +1759,7 @@ export function renderBlogAuthorPage({ author, articles, others = [], counts = {
   </header>
   <ul class="blog-posts">${posts}</ul>
   ${others.length ? `<section><h2>${escapeHtml(pick(BLOG_OTHERS_LABEL, lang))}</h2><ul class="blog-others">${others.map(o => `<li><a href="${blogHref(o, lang)}">${blogAvatar(o, lang)}<span>${escapeHtml(pick(o.name, lang))}</span></a></li>`).join("")}</ul></section>` : ""}
-  ${BLOG_SUBMISSIONS_OPEN && lang === "uk" ? `<section class="blog-pitch"><h2>Маєте що розповісти колегам?</h2><p>Запропонуйте тему одним абзацом.</p><a href="mailto:info@promedia.report?subject=${encodeURIComponent("Блог на ProMedia")}">Запропонувати блог</a></section>` : ""}
+  ${blogJoinBox(lang)}
 </main>`;
   return pageShell({ title: `${name}. ${pick(BLOG_WORD, lang)} — ${pick(SITE_NAME, lang)}`, description: bio, url, lang, bodyHtml, hasDe, hasPl, hasFr, hasJa,
     jsonLd: { "@context": "https://schema.org", "@type": "ProfilePage", name, description: bio, inLanguage: lang, url, mainEntity: blogAuthorLd(author, lang, baseUrl) } });
@@ -2576,7 +2582,7 @@ export function renderHomepage({ articles, lang, activeTag, activeTopic, activeS
       ${closed.length ? `<details class="opportunities-archive" ontoggle="window.dispatchEvent(new Event('resize'))"><summary>${escapeHtml(pick(OPPORTUNITIES_ARCHIVE, lang))} <span class="opportunities-count">${closed.length}</span></summary>${mosaic(closed, false, null)}</details>` : ""}`;
   } else if (activeTag === BLOG_RUBRIC && !topic && articles.length) {
     // Розділ «Блоги»: самі картки з портретами, без головної з великим фото.
-    list = `<h1 class="visually-hidden">${escapeHtml(pick(BLOGS_LABEL, lang))}</h1>${mosaic(articles, false, null)}`;
+    list = `<h1 class="visually-hidden">${escapeHtml(pick(BLOGS_LABEL, lang))}</h1>${mosaic(articles, false, null)}${blogJoinBox(lang)}`;
   } else if (articles.length && topic) {
     list = `<div class="practice-heading"><h1 style="font-size:clamp(1.4rem,4vw,2rem);margin:0">${escapeHtml(pick(topic.labels, lang))}</h1><a href="${prefix}/">${escapeHtml(copy.all)} ↗</a></div>
       <p class="archive-intro">${escapeHtml(topicIntro)}</p><div class="practice-stream">${articles.map(a => articleCard(a, lang, baseUrl, "visual")).join("")}</div>`;
