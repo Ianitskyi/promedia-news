@@ -1,0 +1,152 @@
+{
+  "slug": "rosiianku-rozshukuiut-cherez-zlam-kholodylnykiv-u-yevropi",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T22:57:58.001Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Більшість фактів підтверджено. Обов'язкових правок дві. 1) Текст подає розшук лише як оголошення липня 2025 року й пропускає нове звернення BKA наприкінці грудня 2026 року, тож читач не розуміє, чому це новина зараз. Фразу про відсутність холодильників звірено лише з липневим оголошенням, не з новою заявою. 2) Не підтверджено, що «Fakty UA» у SentinelOne — це саме газета «Факти». Заголовок відповідає переказам The Telegraph і має атрибуцію, але сильніший за підозри, названі в оголошенні про розшук; радимо м'якший. Оригінал The Telegraph не звірено: сайт недоступний, перевірено лише перекази. Пошук і відкриті сторінки читано через інструмент, який переказує їхній зміст. Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "The Telegraph пише, що Ольгу Євстратову шукають у зв'язку з атаками на холодильники",
+        "status": "confirmed",
+        "evidence": "Підтверджено лише за переказами: РБК-Україна з посиланням на The Telegraph пише про розшук «for cyber-hacking refrigeration equipment»; так само переказує Censor.NET. Оригінал не звірено.",
+        "sourceUrl": "https://newsukraine.rbc.ua/news/germany-suspects-russian-woman-of-massive-1798828893.html",
+        "fix": ""
+      },
+      {
+        "claim": "Заголовок: «Росіянку розшукують через злам холодильників у Європі, — The Telegraph»",
+        "status": "doubtful",
+        "evidence": "За переказами, відповідає The Telegraph. Але в оголошенні про розшук названо інше: участь у злочинній організації, сприяння комп'ютерному саботажу та злочинній торговельній платформі. The National пише про її роль у групі й не каже, що її особисто підозрюють в атаках на холодильники.",
+        "sourceUrl": "https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/",
+        "fix": "Безпечніше: «Німеччина розшукує росіянку з групи, яка заявила про злам холодильників». Якщо редактор лишає чинний заголовок, атрибуція The Telegraph обов'язкова."
+      },
+      {
+        "claim": "«Саме оголошення з'явилося ще в липні 2025 року, і про холодильники в ньому не йдеться»",
+        "status": "doubtful",
+        "evidence": "Про сторінку EU Most Wanted це правда: 16 липня 2025 року, холодильників немає. Але Blick повідомив про розшук BKA 30.12.2026, а The National пише про заяву BKA в четвер, тобто 31.12.2026. Текст про це мовчить, і розшук здається старим. Першоджерело BKA я не відкривав.",
+        "sourceUrl": "https://blick.ch/ausland/deutschland-bka-jagt-russische-hackerin-olga-evstratova/xrx5dch",
+        "fix": "Додати нове звернення BKA з датою й посиланням на bka.de, потім: «Уперше її оголосили в розшук у липні 2025 року; у тому оголошенні холодильників немає». Звірити, чи є вони в новій заяві."
+      },
+      {
+        "claim": "Вік 23 роки",
+        "status": "confirmed",
+        "evidence": "Вік указують Blick, AOL і РБК-Україна. На сторінці EU Most Wanted віку немає.",
+        "sourceUrl": "https://blick.ch/ausland/deutschland-bka-jagt-russische-hackerin-olga-evstratova/xrx5dch",
+        "fix": ""
+      },
+      {
+        "claim": "Імовірна належність до NoName057(16), удосконалення DDoSia, можливе перебування в Москві",
+        "status": "confirmed",
+        "evidence": "EU Most Wanted: підозрюють як одну з центральних учасниць і в оптимізації DDoSia; є ознаки, що вона може бути в Москві.",
+        "sourceUrl": "https://eumostwanted.eu/evstratova-olga",
+        "fix": ""
+      },
+      {
+        "claim": "Початок листопада: віддалено змінили температуру, холодильники вимкнулися або розморозилися",
+        "status": "confirmed",
+        "evidence": "CERT-EU: 2 і 3 листопада, втручання в налаштування температури спричинило вимкнення або розморожування.",
+        "sourceUrl": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 115 магазинів щонайменше в семи країнах",
+        "status": "confirmed",
+        "evidence": "CERT-EU: понад 115 магазинів у Франції, Бельгії, Нідерландах, Швеції, Люксембурзі, Ірландії та Естонії. SentinelOne в хронології називає дев'ять країн, тож «щонайменше» доречне.",
+        "sourceUrl": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+        "fix": ""
+      },
+      {
+        "claim": "Відповідальність узяли дві проросійські групи, незалежного підтвердження немає",
+        "status": "confirmed",
+        "evidence": "SentinelOne: про злам заявили NoName057(16) і Z-Pentest, «These claims have not been independently verified». Публічної атрибуції листопадових атак немає.",
+        "sourceUrl": "https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/",
+        "fix": ""
+      },
+      {
+        "claim": "Жовтень, Франція, приблизно 700 магазинів; влада приписала атаку Ірану",
+        "status": "confirmed",
+        "evidence": "CERT-EU: близько 700 об'єктів 11–12 жовтня. МЗС Франції 9 листопада приписало атаку Ірану, але в його заяві — понад 700 об'єктів.",
+        "sourceUrl": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+        "fix": "Дати посилання на CERT-EU біля «приблизно 700» або написати «понад 700» за МЗС."
+      },
+      {
+        "claim": "Перші атаки групи — березень 2022 року, українські медіа",
+        "status": "confirmed",
+        "evidence": "SentinelOne: перші атаки, про які заявила група, — DDoS у березні 2022 року на Zaxid, Fakty UA та інші сайти.",
+        "sourceUrl": "https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/",
+        "fix": "Додати «та інших»: перелік у джерелі неповний."
+      },
+      {
+        "claim": "«Fakty UA» — це «Факти»",
+        "status": "unverifiable",
+        "evidence": "SentinelOne пише лише «Fakty UA», без домену. Назва схожа на fakty.ua (газета «Факти»), але є й «Факти ICTV». Прямого доказу не знайдено.",
+        "sourceUrl": "https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/",
+        "fix": "Знайти допис групи або домен у звіті. Інакше лишити «Zaxid.net та інших українських медіа»."
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "зловмисники віддалено змінили температуру в холодильниках, і ті вимкнулися або розморозилися",
+        "likelySource": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+        "kind": "close_paraphrase",
+        "fix": "Почати з наслідку: «На початку листопада в супермаркетах зіпсувалися продукти: хтось дистанційно втрутився в налаштування холодильників»."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "Була й перша хвиля, у жовтні",
+        "problem": "Після розповіді про листопад порядок подій плутає.",
+        "fix": "«Ще раніше, у жовтні, у Франції постраждали…»"
+      },
+      {
+        "fragment": "удосконалювала її програму DDoSia",
+        "problem": "«Її» можна віднести і до групи, і до самої пані Ольги.",
+        "fix": "«удосконалювала програму групи — DDoSia»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Звинувачення без вироку — обережно",
+        "fragment": "її шукають у зв'язку з атаками на холодильники",
+        "fix": "Назвати офіційні підозри з оголошення й прямо сказати, що провину не доведено. «Ймовірно» в ліді й тексті вже є."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Німецька поліція розшукує 23-річну росіянку",
+        "fix": "Дати посилання на нове повідомлення BKA. Вік узяти звідти або з названого джерела."
+      },
+      {
+        "rule": "Географічний контекст заголовків",
+        "fragment": "Росіянку розшукують через злам холодильників у Європі",
+        "fix": "У перекладах уточнити, хто розшукує, напр. «Germany seeks Russian woman from group that claimed Europe's fridge hacks»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пояснити, що DDoSia перевантажує сайти, а холодильники зламали через зміну налаштувань.",
+        "why": "Інакше читач вирішить, що її програмою зламали холодильники. Відкриті джерела цього не доводять."
+      },
+      {
+        "suggestion": "Назвати другу групу — Z-Pentest.",
+        "why": "Вона є в джерелі, а «дві групи, зокрема» змушує здогадуватися."
+      }
+    ],
+    "headlineOptions": [
+      "Німеччина розшукує росіянку з групи, яка заявила про злам холодильників",
+      "Росіянку пов'язали зі зламом холодильників у Європі, — The Telegraph",
+      "Росіянку розшукують у зв'язку зі зламом холодильників, — The Telegraph"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Знімок офіційного оголошення про розшук",
+        "whereInText": "Біля абзацу про дані розшуку",
+        "sourceHint": "eumostwanted.eu або bka.de; перевірити умови використання й погодити з редактором"
+      }
+    ]
+  }
+}
