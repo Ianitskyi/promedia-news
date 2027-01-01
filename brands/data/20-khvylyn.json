@@ -1,0 +1,62 @@
+{
+  "slug": "20-khvylyn",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "20 хвилин",
+    "en": "20 Khvylyn (20minut.ua)"
+  },
+  "sort": {
+    "uk": "20 хвилин",
+    "en": "20 Khvylyn"
+  },
+  "aliases": [
+    "20minut.ua"
+  ],
+  "match": [
+    "«20 хвилин»",
+    "«20 хвилинам»",
+    "20minut.ua"
+  ],
+  "type": {
+    "uk": "мережа міських новинних сайтів",
+    "en": "network of city news websites"
+  },
+  "summary": {
+    "uk": "Новинні сайти видавничої групи RIA Media для Вінниці, Тернополя й Житомира.",
+    "en": "News websites of the RIA Media group for the Ukrainian cities of Vinnytsia, Ternopil and Zhytomyr."
+  },
+  "bio": {
+    "uk": "«20 хвилин» (20minut.ua) — міські новинні сайти видавничої групи RIA Media. Окремі сайти працюють для Вінниці, Тернополя й Житомира.\n\nТернопільська редакція також випускає тижневик «RIA плюс». Вона входить до Асоціації «Незалежні регіональні видавці України» і Всесвітньої асоціації видавців новин WAN-IFRA. За даними MDIF, у 2026 році тернопільський сайт мав у середньому 1,22 млн унікальних користувачів на місяць.\n\nУ травні 2026 року редакція в Тернополі почала продавати пакети «Бренди Тернопілля» — карту місцевих компаній із партнерськими статтями й відео."
+  },
+  "facts": [
+    [
+      "Видавнича група",
+      "RIA Media"
+    ],
+    [
+      "Ідентифікатор медіа (Тернопіль)",
+      "R40-05634"
+    ]
+  ],
+  "website": "https://20minut.ua",
+  "atlas": [
+    "atlas-d512c6f7da635c"
+  ],
+  "sources": [
+    {
+      "title": "«20 хвилин» Тернопіль: сайт",
+      "url": "https://te.20minut.ua/"
+    },
+    {
+      "title": "MDIF: How Ukrainian RIA Media built a revenue line from local business storytelling, 15.12.2026",
+      "url": "https://www.mdif.org/news/how-ukrainian-ria-media-built-a-revenue-line-from-local-business-storytelling/"
+    },
+    {
+      "title": "MDIF: кейс «Brands of Ternopil» (PDF)",
+      "url": "https://www.mdif.org/wp-content/uploads/2026/12/Case_Study_MDIF_RIA_Brands_of_Ternopil.pdf"
+    }
+  ],
+  "updated": "2027-01-02"
+}
