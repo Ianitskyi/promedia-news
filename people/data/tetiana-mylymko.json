@@ -12,7 +12,8 @@
     "en": "Mylymko Tetiana"
   },
   "aliases": [
-    "Тетяна Мілімко"
+    "Тетяна Мілімко",
+    "Tetyana Milymko"
   ],
   "role": {
     "uk": "журналістка, поетеса, колишня головна редакторка УСІ Online",
@@ -23,8 +24,8 @@
     "en": "Journalist and poet from Odesa, Ukraine. Former head of the online outlet USI Online; writes lyrics for the singer Jamala."
   },
   "bio": {
-    "uk": "Тетяна Милимко — одеська журналістка, поетеса і співачка. Була головною редакторкою одеського онлайн-видання «Українська служба інформації» (УСІ Online). Наприкінці грудня 2026 року повідомила, що більше ним не керує. Авторка проєкту «На зв'язку».\n\nНаписала слова до пісень Джамали «Жалі», «Крила», «Мій брате» та «Ендорфіни», а також стала співавторкою тексту пісні «Людина». У 2005 році з гуртом «Да Біт» перемогла на фестивалі «Червона рута». Вела блог про війну в Україні в німецькому виданні taz.",
-    "en": "Tetiana Mylymko is a journalist, poet and singer from Odesa, a port city in southern Ukraine. She was editor-in-chief of the Odesa online outlet Ukrainian Information Service (USI Online). In late December 2026 she announced that she no longer headed it. She is the author of the interview project Na Zviazku (In Touch).\n\nShe wrote the lyrics to Jamala's songs Zhali, Kryla, Mii Brate and Endorfiny, and co-wrote the lyrics to Liudyna. In 2005 she won the Chervona Ruta festival with the band Da Bit. She has written a blog about the war in Ukraine for the German newspaper taz."
+    "uk": "Тетяна Милимко — одеська журналістка, поетеса і співачка. Була головною редакторкою одеського онлайн-видання «Українська служба інформації» (УСІ Online). Наприкінці грудня 2026 року повідомила, що більше ним не керує. Авторка проєкту «На зв'язку».\n\nПисала для співачки Джамали: «Жалі», «Крила», «Мій брате», «Ендорфіни». Співавторка тексту пісні «Людина». У 2005 році з гуртом «Да Біт» перемогла на фестивалі «Червона рута». Авторка блогу про війну в Україні в німецькому виданні taz.",
+    "en": "Tetiana Mylymko is a journalist, poet and singer from Odesa, a port city in southern Ukraine. She was editor-in-chief of the Odesa online outlet Ukrainian Information Service (USI Online). In late December 2026 she announced that she no longer headed it. She is the author of the interview project Na Zviazku (In Touch).\n\nShe has written for the singer Jamala, including Zhali, Kryla, Mii Brate and Endorfiny, and co-wrote the lyrics to Liudyna. In 2005 she won the Chervona Ruta festival with the band Da Bit. She is the author of a blog about the war in Ukraine for the German newspaper taz."
   },
   "facts": [
     [
@@ -52,6 +53,10 @@
     {
       "title": "УСІ Online на YouTube: «На зв'язку» з Лондоном",
       "url": "https://www.youtube.com/watch?v=TuJm4320YB8"
+    },
+    {
+      "title": "ProMedia: інтерв'ю Тетяни Милимко з Андрієм Яніцьким, 26.10.2026",
+      "url": "https://news.promedia.report/article/andrii-ianitskyi-koly-media-breshe-tse-mozhe-koshtuvaty-zhyttia"
     }
   ],
   "updated": "2027-01-01"
