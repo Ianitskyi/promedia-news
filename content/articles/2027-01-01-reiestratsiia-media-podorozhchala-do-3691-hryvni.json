@@ -1,6 +1,6 @@
 {
   "slug": "reiestratsiia-media-podorozhchala-do-3691-hryvni",
-  "title": "Реєстрація медіа в Україні подорожчала до 3691 гривні",
+  "title": "Реєстрація медіа в Україні подорожчала",
   "excerpt": "Збір прив'язаний до прожиткового мінімуму, тому за рік зріс майже на 11%. Онлайн-медіа реєструються за бажанням.",
   "bodyMd": "Зареєструвати медіа в Україні у 2027 році коштує 3691 гривню. Це на 363 гривні, або майже на 11%, більше, ніж [торік](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-2/).\n\nНовий розмір збору 30 грудня [оприлюднила](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-u-2027-rotsi/) Національна рада України з питань телебачення і радіомовлення (Нацрада). Це державний регулятор, який веде реєстр медіа й видає ліцензії на мовлення.\n\nЗа законом «Про медіа» збір дорівнює {{прожитковому мінімуму::Суму щороку встановлюють у законі про державний бюджет. Від неї залежать, зокрема, аліменти й деякі види державної допомоги.}} для працездатних осіб на 1 січня того року, коли подають заяву. ==Тож сума залежить лише від цього показника: щоб її змінити, окремого рішення регулятора не треба.==\n\nТакий самий збір [сплачують](https://nrada.gov.ua/pozakonkursna-litsenziya/) і за зміни до реєстру. Гроші йдуть до державного бюджету, а документ про сплату подають разом із заявою.\n\nОнлайн-медіа реєструються за бажанням. Друковані видання мусять реєструватися, доки Росія має статус держави-агресора, і ще п'ять років після його скасування, [пояснює](https://nrada.gov.ua/natsionalna-rada-nadaye-roz-yasnennya-shhodo-vprovadzhennya-zakonu-pro-media/) Нацрада.\n\n[Читайте також: Сканворди, кросворди, рецепти та інші зареєстровані в Нацраді медіа](https://news.promedia.report/article/skanvordy-krosvordy-retsepty-ta-inshi-zareiestrovani-v-natsradi-media)\n\n---\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
   "tags": [
@@ -13,15 +13,17 @@
   "cardStyle": "image",
   "preparedAt": "2027-01-01",
   "cover": {
-    "url": "/img/news/natsrada-reiestratsiinyi-zbir.jpg",
-    "sourceUrl": "https://nrada.gov.ua/wp-content/uploads/2025/12/ZAGLUSHKA-NATSIONALNA-RADA-4-reyestrats.zbir.jpg",
-    "licence": "заставка із сайту державного органу, з посиланням (правило Андрія Яніцького, 26.12.2026); чекає погодження",
-    "alt": "Синя заставка Нацради з написом «Інформація про розмір реєстраційного збору, який стягується за реєстрацію»",
+    "url": "/img/news/2027-01-01-stiika-z-zhurnalamy-unsplash.jpg",
+    "sourceUrl": "https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k",
+    "licence": "Unsplash License",
+    "alt": "Стійка з кольоровими журналами, розкладеними рядами",
+    "altEn": "A rack with rows of colourful magazines",
+    "altCrh": "Sıra-sıra tizilgen renkli jurnallarnen stend",
     "caption": {
-      "uk": "Заставка до повідомлення про реєстраційний збір. Зображення: [Нацрада](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-u-2027-rotsi/)."
-    },
-    "altEn": "Blue graphic of Ukraine's media regulator with a Ukrainian caption: “Information on the registration fee”",
-    "altCrh": "Ukrayina media regulâtorınıñ mavı resimi, üstünde ukraince yazı: «Qayd etüv toplamınıñ miqdarı aqqında malümat»"
+      "uk": "Ілюстративне фото: журнали на стійці. Фото: [Greg Bulla / Unsplash](https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k).",
+      "en": "Illustrative photo: magazines on a rack. Photo: [Greg Bulla / Unsplash](https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k).",
+      "crh": "İllüstrativ foto: stendde jurnallar. Foto: [Greg Bulla / Unsplash](https://unsplash.com/photos/a-pile-of-newspapers-stacked-on-top-of-each-other-wvlyUYpo_5k)."
+    }
   },
   "selfCheck": [
     {
@@ -54,9 +56,15 @@
     },
     {
       "lesson": "headline",
-      "evidence": "Заголовок передає головне, суму звірено з джерелом: «коштує 3691 гривню»."
+      "evidence": "Заголовок за вказівкою редактора (01.01.2027, 14:32) лише про подорожчання; суму дано в ліді: «коштує 3691 гривню»."
     }
   ],
   "decision": "Andrii Ianitskyi",
-  "revision": "2027-01-01-v3"
+  "revision": "2027-01-01-v4",
+  "titleEn": "Registering a media outlet in Ukraine now costs more",
+  "excerptEn": "The fee is tied to Ukraine's official subsistence minimum, so it has risen by almost 11% in a year. Online outlets register voluntarily.",
+  "bodyMdEn": "Registering a media outlet in Ukraine costs 3,691 hryvnias (about $81) in 2027. That is 363 hryvnias (about $8), or almost 11%, more than [last year](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-2/).\n\nThe new fee was [published](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-u-2027-rotsi/) on 30 December by the National Council of Ukraine on Television and Radio Broadcasting, the state regulator that keeps the media register and issues broadcasting licences.\n\nUnder Ukraine's Law on Media, the fee equals the {{subsistence minimum::An amount set every year in Ukraine's state budget law. Child support and some types of state assistance, among other payments, depend on it.}} for working-age people as of 1 January of the year in which the application is filed. ==So the sum depends only on this figure: no separate decision by the regulator is needed to change it.==\n\nThe same fee is [charged](https://nrada.gov.ua/pozakonkursna-litsenziya/) for changes to the register. The money goes to the state budget, and proof of payment is submitted together with the application.\n\nOnline outlets register if they wish. Print publications must register for as long as Russia has the status of an aggressor state under Ukrainian law, and for five years after that status is lifted, the regulator [explains](https://nrada.gov.ua/natsionalna-rada-nadaye-roz-yasnennya-shhodo-vprovadzhennya-zakonu-pro-media/).\n\n[Read also: Scanwords, crosswords, recipes and other media registered with Ukraine's regulator](https://news.promedia.report/en/article/skanvordy-krosvordy-retsepty-ta-inshi-zareiestrovani-v-natsradi-media)\n\n---\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinada mediyalarnı qayd etüv paalılaştı",
+  "excerptCrh": "Toplam yaşayış minimumına bağlı, şunıñ içün bir yıl içinde 11%-ge yaqın arttı. Onlayn-mediyalar öz istegine köre qayd oluna.",
+  "bodyMdCrh": "2027 senesi Ukrayinada mediyanı qayd etmek 3691 grivnağa tura. Bu, [keçken yılğa](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-2/) nisbeten 363 grivnağa, yani 11%-ge yaqın ziyade.\n\nYañı toplamnı dekabr 30-da Ukrayina Televideniye ve Radioyayın Milliy Şurası [ilân etti](https://nrada.gov.ua/do-uvagy-sub-yektiv-u-sferi-media-informatsiya-shhodo-splaty-reyestratsijnogo-zboru-u-2027-rotsi/). Bu — mediya reyestrini alıp barğan ve yayın litsenziyalarını bergen devlet regulâtorı.\n\n«Mediya aqqında» qanunğa köre, toplam ariza berilgen yılnıñ yanvar 1-ne çalışmağa qabiliyetli insanlar içün belgilengen {{yaşayış minimumına::Bu miqdar er yıl devlet büdceti aqqında qanunda belgilene. Alimentler ve devlet yardımınıñ bazı çeşitleri de oña bağlı.}} teñ. ==Demek, toplam tek bu kösterkiçke bağlı: onı deñiştirmek içün regulâtornıñ ayrı qararı kerekmey.==\n\nReyestrge deñişmeler kirsetmek içün de aynı toplam [tölene](https://nrada.gov.ua/pozakonkursna-litsenziya/). Para devlet büdcetine kete, tölev aqqında vesiqa ise arizanen beraber berile.\n\nOnlayn-mediyalar öz istegine köre qayd oluna. Basma neşirler ise Rusiye basqıncı devlet statusına saip olğan vaqıtta ve bu status lâğu etilgen soñ daa beş yıl devamında qayd olunmağa mecbur, dep [añlata](https://nrada.gov.ua/natsionalna-rada-nadaye-roz-yasnennya-shhodo-vprovadzhennya-zakonu-pro-media/) Milliy Şura.\n\n[Okuñız da: Skanvordlar, krossvordlar, retseptler ve Ukrayinanıñ Milliy Şurasında qayd etilgen diger mediyalar](https://news.promedia.report/crh/article/skanvordy-krosvordy-retsepty-ta-inshi-zareiestrovani-v-natsradi-media)\n\n---\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*"
 }
