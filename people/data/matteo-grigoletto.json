@@ -1,0 +1,44 @@
+{
+ "slug": "matteo-grigoletto",
+ "group": "intl",
+ "country": "Швейцарія",
+ "kind": "other",
+ "name": {
+  "uk": "Маттео Григолетто",
+  "en": "Matteo Grigoletto"
+ },
+ "sort": {
+  "uk": "Григолетто Маттео",
+  "en": "Grigoletto Matteo"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження: економіка медіа; Бернський університет",
+  "en": "research: economics of media; University of Bern"
+ },
+ "summary": {
+  "uk": "Серед авторів робочого дослідження про те, які політичні наративи стають віральними (2025). Місце роботи, зазначене в роботі: Бернський університет.",
+  "en": "Co-author of a study on what makes political narratives go viral (2025). Affiliation stated in the paper: University of Bern."
+ },
+ "bio": {
+  "uk": "Маттео Григолетто — серед авторів робочого дослідження про те, які політичні наративи стають віральними. Місце роботи, зазначене в роботі: Бернський університет.",
+  "en": "Matteo Grigoletto is a co-author of a study on what makes political narratives go viral. Affiliation stated in the paper: University of Bern."
+ },
+ "facts": [
+  [
+   "Установа",
+   "Бернський університет"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Gehring K., Grigoletto M. Virality: What Makes Narratives Go Viral, and Does it Matter? CESifo Working Paper 12064, 2025",
+   "url": "https://ideas.repec.org/p/ces/ceswps/_12064.html"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://www.ifo.de/DocDL/cesifo1_wp12064.pdf",
+  "quote": "Kai Gehring, Matteo Grigoletto"
+ },
+ "updated": "2027-01-01"
+}

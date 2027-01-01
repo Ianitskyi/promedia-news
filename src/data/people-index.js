@@ -197,6 +197,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "alessandro-saia",
+    "tag": "Алессандро Сая",
+    "aliases": [],
+    "name": {
+      "uk": "Алессандро Сая",
+      "en": "Alessandro Saia"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Болонський університет",
+      "en": "research: economics of media; University of Bologna"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії (2025). Місце роботи, зазначене в роботі: Болонський університет.",
+      "en": "Co-author of a study on how the TV series Ramayan affected religious identity and elections in India (2025). Affiliation stated in the paper: University of Bologna."
+    }
+  },
+  {
     "slug": "alejandro-leyva-aguilar",
     "tag": "Алехандро Лейва Агілар",
     "aliases": [
@@ -1535,6 +1552,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Турецький комедіант, чиє концерт-шоу канал FOX роками повторює в новорічну ніч.",
       "en": "Turkish comedian whose concert show the channel FOX has rerun on New Year's Eve for years."
+    }
+  },
+  {
+    "slug": "akhila-kovvuri",
+    "tag": "Ахіла Коввурі",
+    "aliases": [],
+    "name": {
+      "uk": "Ахіла Коввурі",
+      "en": "Akhila Kovvuri"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Стенфордський університет",
+      "en": "research: economics of media; Stanford University"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії (2025). Місце роботи, зазначене в роботі: Стенфордський університет.",
+      "en": "Co-author of a study on how the TV series Ramayan affected religious identity and elections in India (2025). Affiliation stated in the paper: Stanford University."
     }
   },
   {
@@ -5016,6 +5050,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "dean-yang",
+    "tag": "Дін Ян",
+    "aliases": [],
+    "name": {
+      "uk": "Дін Ян",
+      "en": "Dean Yang"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Мічиганський університет",
+      "en": "research: economics of media; University of Michigan"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії (2025). Місце роботи, зазначене в роботі: Мічиганський університет.",
+      "en": "Co-author of a study on how the TV series Ramayan affected religious identity and elections in India (2025). Affiliation stated in the paper: University of Michigan."
+    }
+  },
+  {
     "slug": "dinaw-mengestu",
     "tag": "Дінау Менгесту",
     "aliases": [
@@ -6813,6 +6864,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "kai-gehring",
+    "tag": "Кай Герінг",
+    "aliases": [],
+    "name": {
+      "uk": "Кай Герінг",
+      "en": "Kai Gehring"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Бернський університет",
+      "en": "research: economics of media; University of Bern"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про те, які політичні наративи стають віральними (2025). Місце роботи, зазначене в роботі: Бернський університет.",
+      "en": "Co-author of a study on what makes political narratives go viral (2025). Affiliation stated in the paper: University of Bern."
+    }
+  },
+  {
     "slug": "kai-struve",
     "tag": "Кай Струве",
     "aliases": [],
@@ -7543,6 +7611,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Колишній спеціальний кореспондент «Фактів тижня», тепер військовий.",
       "en": "Former special correspondent of Fakty Tyzhnia, now serving in the army."
+    }
+  },
+  {
+    "slug": "kostiantyn-yanchenko",
+    "tag": "Костянтин Янченко",
+    "aliases": [],
+    "name": {
+      "uk": "Костянтин Янченко",
+      "en": "Kostiantyn Yanchenko"
+    },
+    "role": {
+      "uk": "дослідження: політична комунікація й популізм; Гамбурзький університет",
+      "en": "research: political communication and populism; University of Hamburg"
+    },
+    "summary": {
+      "uk": "Автор дослідження про те, як виборці Володимира Зеленського сприймали серіал «Слуга народу» (2022). Місце роботи, зазначене в роботі: Гамбурзький університет.",
+      "en": "Author of a study on how Volodymyr Zelenskyy's voters made sense of the series Servant of the People (2022). Affiliation stated in the paper: University of Hamburg."
     }
   },
   {
@@ -9054,6 +9139,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Молодого колумбійського журналіста вбили в травні 2026 року, коли він висвітлював бої в Антіокії.",
       "en": "Young Colombian journalist killed in May 2026 while covering clashes in Antioquia."
+    }
+  },
+  {
+    "slug": "matteo-grigoletto",
+    "tag": "Маттео Григолетто",
+    "aliases": [],
+    "name": {
+      "uk": "Маттео Григолетто",
+      "en": "Matteo Grigoletto"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Бернський університет",
+      "en": "research: economics of media; University of Bern"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про те, які політичні наративи стають віральними (2025). Місце роботи, зазначене в роботі: Бернський університет.",
+      "en": "Co-author of a study on what makes political narratives go viral (2025). Affiliation stated in the paper: University of Bern."
     }
   },
   {
@@ -11806,6 +11908,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "paul-brimble",
+    "tag": "Пол Брімбл",
+    "aliases": [],
+    "name": {
+      "uk": "Пол Брімбл",
+      "en": "Paul Brimble"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Мічиганський університет",
+      "en": "research: economics of media; University of Michigan"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії (2025). Місце роботи, зазначене в роботі: Мічиганський університет.",
+      "en": "Co-author of a study on how the TV series Ramayan affected religious identity and elections in India (2025). Affiliation stated in the paper: University of Michigan."
+    }
+  },
+  {
     "slug": "paul-simon",
     "tag": "Пол Саймон",
     "aliases": [],
@@ -12041,6 +12160,23 @@ export const PEOPLE = [
     "summary": {
       "uk": "Американська телеведуча, співведуча ранкового шоу Fox & Friends Weekend на Fox News.",
       "en": "American TV host, co-host of the morning show Fox & Friends Weekend on Fox News."
+    }
+  },
+  {
+    "slug": "resuf-ahmed",
+    "tag": "Ресуф Ахмед",
+    "aliases": [],
+    "name": {
+      "uk": "Ресуф Ахмед",
+      "en": "Resuf Ahmed"
+    },
+    "role": {
+      "uk": "дослідження: економіка медіа; Стенфордський університет",
+      "en": "research: economics of media; Stanford University"
+    },
+    "summary": {
+      "uk": "Серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії (2025). Місце роботи, зазначене в роботі: Стенфордський університет.",
+      "en": "Co-author of a study on how the TV series Ramayan affected religious identity and elections in India (2025). Affiliation stated in the paper: Stanford University."
     }
   },
   {

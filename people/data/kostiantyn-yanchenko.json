@@ -1,0 +1,44 @@
+{
+ "slug": "kostiantyn-yanchenko",
+ "group": "intl",
+ "country": "Німеччина",
+ "kind": "other",
+ "name": {
+  "uk": "Костянтин Янченко",
+  "en": "Kostiantyn Yanchenko"
+ },
+ "sort": {
+  "uk": "Янченко Костянтин",
+  "en": "Yanchenko Kostiantyn"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження: політична комунікація й популізм; Гамбурзький університет",
+  "en": "research: political communication and populism; University of Hamburg"
+ },
+ "summary": {
+  "uk": "Автор дослідження про те, як виборці Володимира Зеленського сприймали серіал «Слуга народу» (2022). Місце роботи, зазначене в роботі: Гамбурзький університет.",
+  "en": "Author of a study on how Volodymyr Zelenskyy's voters made sense of the series Servant of the People (2022). Affiliation stated in the paper: University of Hamburg."
+ },
+ "bio": {
+  "uk": "Костянтин Янченко — автор дослідження про те, як виборці Володимира Зеленського сприймали серіал «Слуга народу». Місце роботи, зазначене в роботі: Гамбурзький університет.",
+  "en": "Kostiantyn Yanchenko is the author of a study on how Volodymyr Zelenskyy's voters made sense of the series Servant of the People. Affiliation stated in the paper: University of Hamburg."
+ },
+ "facts": [
+  [
+   "Установа",
+   "Гамбурзький університет"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Yanchenko K. Making Sense of Populist Hyperreality in the Post-Truth Age: Evidence from Volodymyr Zelensky's Voters. Mass Communication and Society, 2022",
+   "url": "https://doi.org/10.1080/15205436.2022.2105234"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://doi.org/10.1080/15205436.2022.2105234",
+  "quote": "Kostiantyn Yanchenko"
+ },
+ "updated": "2027-01-01"
+}

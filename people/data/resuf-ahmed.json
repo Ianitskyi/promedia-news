@@ -1,0 +1,44 @@
+{
+ "slug": "resuf-ahmed",
+ "group": "intl",
+ "country": "США",
+ "kind": "other",
+ "name": {
+  "uk": "Ресуф Ахмед",
+  "en": "Resuf Ahmed"
+ },
+ "sort": {
+  "uk": "Ахмед Ресуф",
+  "en": "Ahmed Resuf"
+ },
+ "aliases": [],
+ "role": {
+  "uk": "дослідження: економіка медіа; Стенфордський університет",
+  "en": "research: economics of media; Stanford University"
+ },
+ "summary": {
+  "uk": "Серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії (2025). Місце роботи, зазначене в роботі: Стенфордський університет.",
+  "en": "Co-author of a study on how the TV series Ramayan affected religious identity and elections in India (2025). Affiliation stated in the paper: Stanford University."
+ },
+ "bio": {
+  "uk": "Ресуф Ахмед — серед авторів робочого дослідження про вплив телесеріалу «Рамаян» на релігійну ідентичність і вибори в Індії. Місце роботи, зазначене в роботі: Стенфордський університет.",
+  "en": "Resuf Ahmed is a co-author of a study on how the TV series Ramayan affected religious identity and elections in India. Affiliation stated in the paper: Stanford University."
+ },
+ "facts": [
+  [
+   "Установа",
+   "Стенфордський університет"
+  ]
+ ],
+ "sources": [
+  {
+   "title": "Yang D., Saia A., Kovvuri A., Ahmed R., Brimble P. Ancient Epics in the Television Age: Religious Identity and the Rise of Hindu Nationalism in India, 2026",
+   "url": "https://www.nber.org/papers/w33417"
+  }
+ ],
+ "nameEvidence": {
+  "url": "https://deanyang-econ.github.io/deanyang/files/workingpapers/yang-saia-kovvuri-ahmed-brimble-2026-ancient-epics.pdf",
+  "quote": "Resuf Ahmed"
+ },
+ "updated": "2027-01-01"
+}
