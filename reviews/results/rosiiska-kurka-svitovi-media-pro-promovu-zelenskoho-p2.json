@@ -1,0 +1,36 @@
+{
+  "slug": "rosiiska-kurka-svitovi-media-pro-promovu-zelenskoho",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "ChatGPT unavailable",
+  "reviewedAt": "2027-01-01T19:15:35.308Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок немає. Дві правки внесено: прибрано узагальнення про всі редакції, додано застереження авторки щодо Sina. Після проходу редактор прибрав речення про ШІ.",
+    "factCheck": [
+      {
+        "claim": "Іноземні редакції писали про адміністрацію Трампа",
+        "status": "doubtful",
+        "evidence": "Узагальнення; у Sina інша подача",
+        "sourceUrl": "https://www.facebook.com/share/19AixBimh2/",
+        "fix": "«У її прикладах це…» і речення про Sina"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "про те, що Україна може сама",
+        "problem": "Незграбно",
+        "fix": "«про спроможності України»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "«Російська курка» від Сеула до Парижа. Що світові медіа почули в промові Зеленського"
+    ],
+    "illustration": []
+  }
+}
