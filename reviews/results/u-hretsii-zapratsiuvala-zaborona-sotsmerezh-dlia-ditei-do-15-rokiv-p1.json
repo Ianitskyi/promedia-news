@@ -1,0 +1,165 @@
+{
+  "slug": "u-hretsii-zapratsiuvala-zaborona-sotsmerezh-dlia-ditei-do-15-rokiv",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T21:19:22.248Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 31 речення (із заголовком і лідом) та 1 пряму цитату. Хибних фактів не виявлено. Потрібні дві правки за змістом: обіцянку Meta і TikTok помилково приписано словам міністра, а фразу про месенджери подано категоричніше, ніж у джерелах. Ще одна правка: пояснення про паузу Єврокомісії посилається на переказ публікації Politico. Сторінку ProMedia про Італію через WebFetch відкрити не вдалося, тож речення про Італію звірено з текстом статті в репозиторії та з Euronews; саму опубліковану сторінку не перевірено. Обкладинку (файл dytyna-smartfon-vnochi-pexels.jpg) переглянуто: дитина під ковдрою дивиться на екран у темряві, підпис і alt відповідають кадру.",
+    "factCheck": [
+      {
+        "claim": "За словами міністра Дімітріса Папастергіу, Meta і TikTok пообіцяли почати вимикати акаунти на початку січня й завершити до кінця лютого",
+        "status": "doubtful",
+        "evidence": "Сам факт є в Euronews, але там його подано від імені редакції як підсумок контактів уряду з компаніями. Міністрові приписано інше: компанії попросили звітувати про кількість вимкнених акаунтів раз на два тижні, уперше 15 січня.",
+        "sourceUrl": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+        "fix": "«Meta і TikTok пообіцяли грецькій владі почати їх вимикати на початку січня й завершити до кінця лютого, пише Euronews. За словами міністра цифрового врядування Греції **Дімітріса Папастергіу**, компанії мають звітувати про це кожні два тижні, вперше — 15 січня»."
+      },
+      {
+        "claim": "Месенджерів WhatsApp, Viber і Messenger закон не зачіпає",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Euronews пише, що ці застосунки не підпадають під заборону саме в частині обміну повідомленнями. Урядовий сайт додає: наявність приватних повідомлень не звільняє застосунок від закону повністю; самих назв месенджерів на ньому немає.",
+        "sourceUrl": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+        "fix": "«Листування в месенджерах WhatsApp, Viber і Messenger заборона не зачіпає, пише Euronews»."
+      },
+      {
+        "claim": "Греція стала першою країною ЄС, де запрацювало таке обмеження",
+        "status": "confirmed",
+        "evidence": "Euronews і AP називають Грецію першою країною ЄС із загальнонаціональною забороною.",
+        "sourceUrl": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+        "fix": ""
+      },
+      {
+        "claim": "Обмеження стосується нових і наявних акаунтів, дозвіл батьків нічого не змінює",
+        "status": "confirmed",
+        "evidence": "Те саме пишуть Euronews та урядовий сайт.",
+        "sourceUrl": "https://genfree.gov.gr/",
+        "fix": ""
+      },
+      {
+        "claim": "Вік рахують за роком народження; у 2027 році доступ мають народжені 2012 року або раніше",
+        "status": "confirmed",
+        "evidence": "Урядовий сайт: датою народження вважають 1 січня року народження; з 1 січня 2027 року поріг проходять народжені 2012 року й раніше.",
+        "sourceUrl": "https://genfree.gov.gr/",
+        "fix": ""
+      },
+      {
+        "claim": "Урядовий сайт називає Facebook, Instagram, TikTok і LinkedIn; щодо YouTube і Snapchat вирішуватимуть залежно від функцій",
+        "status": "confirmed",
+        "evidence": "Обидва твердження є на сайті; перелік названо невичерпним.",
+        "sourceUrl": "https://genfree.gov.gr/",
+        "fix": ""
+      },
+      {
+        "claim": "Дітей і батьків не штрафуватимуть, платформам загрожує до 6% річного світового обороту",
+        "status": "confirmed",
+        "evidence": "Підтверджують урядовий сайт (порушення DSA) та Euronews.",
+        "sourceUrl": "https://genfree.gov.gr/",
+        "fix": ""
+      },
+      {
+        "claim": "Kids Wallet повідомляє платформі лише, чи досягнуто потрібного віку; можливий інший надійний спосіб; самої вписаної дати народження не досить",
+        "status": "confirmed",
+        "evidence": "Перше є в Euronews, друге і третє — на урядовому сайті.",
+        "sourceUrl": "https://genfree.gov.gr/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата: «Це не ідеальний закон, але ідеальне часто ворог хорошого»",
+        "status": "confirmed",
+        "evidence": "AP: «It’s not the perfect law, but perfect is often the enemy of good». Переклад точний, автор — Папастергіу.",
+        "sourceUrl": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+        "fix": ""
+      },
+      {
+        "claim": "Атанасіос Канеллопулос вважає, що діти не кинуть соцмереж, а користуватимуться ними потай; Meta і TikTok не відповіли AP",
+        "status": "confirmed",
+        "evidence": "Ім'я, фах, зміст думки й відсутність відповіді компаній є в матеріалі AP.",
+        "sourceUrl": "https://www.pbs.org/newshour/world/social-media-ban-for-children-under-15-goes-into-effect-in-greece-on-new-years-day",
+        "fix": ""
+      },
+      {
+        "claim": "Парламент ухвалив закон у жовтні, «за» була лише «Нова демократія»",
+        "status": "confirmed",
+        "evidence": "Screen Magazine від 23 жовтня 2026 року: «Нова демократія» — єдина партія, що підтримала законопроєкт; ПАСОК голосував «присутній», решта партій проти.",
+        "sourceUrl": "https://screenmagazine.gr/index.php/social-media-psifistike-i-apagoreusi-stous-anilikous-kato-ton-15-eton/",
+        "fix": ""
+      },
+      {
+        "claim": "У травні 25 грецьких і міжнародних організацій застерегли уряд щодо перевірки всіх користувачів і анонімності",
+        "status": "confirmed",
+        "evidence": "Лист від 24 травня 2026 року, адресований прем'єрові та міністрам; 25 організацій; обидва застереження в ньому є.",
+        "sourceUrl": "https://homodigitalis.gr/en/posts/136244/",
+        "fix": ""
+      },
+      {
+        "claim": "EU KIDS Act: до 13 років акаунти заборонено, у 13–14 років — під контролем батьків",
+        "status": "confirmed",
+        "evidence": "Euronews від 30 грудня 2026 року; проєкт ще мають погодити Європарламент і Рада ЄС.",
+        "sourceUrl": "https://www.euronews.com/2026/12/30/social-media-bans-children-european-countries-restrictions-2027",
+        "fix": ""
+      },
+      {
+        "claim": "У жовтні Єврокомісія на рік призупинила національні проєкти, Греції пауза не торкнулася",
+        "status": "confirmed",
+        "evidence": "ProtoThema наводить рішення про відтермінування на 12 місяців і пояснення щодо Греції та Франції. Euronews від 30 грудня підтверджує: строк розгляду грецького закону сплив до появи KIDS Act.",
+        "sourceUrl": "https://en.protothema.gr/2026/10/29/politico-european-commission-asks-member-states-to-freeze-social-media-bans-for-minors-for-one-year-greece-and-france-exempt-skertsos-post/",
+        "fix": ""
+      },
+      {
+        "claim": "Якщо ЄС ухвалить власний регламент, грецький закон втратить чинність",
+        "status": "confirmed",
+        "evidence": "Урядовий сайт посилається на пункт 2 статті 6 закону; те саме пише Euronews.",
+        "sourceUrl": "https://genfree.gov.gr/",
+        "fix": ""
+      },
+      {
+        "claim": "В Італії схожий закон ухвалили в грудні, але він ще не запрацював",
+        "status": "confirmed",
+        "evidence": "Euronews від 30 грудня; текст статті ProMedia в репозиторії каже те саме. Опубліковану сторінку ProMedia відкрити не вдалося.",
+        "sourceUrl": "https://news.promedia.report/article/italiia-ukhvalyla-zakon-pro-zaboronu-sotsmerezh-dlia-ditei-do-13-rokiv",
+        "fix": ""
+      },
+      {
+        "claim": "В Австралії соцмережі обмежили для дітей до 16 років у грудні 2025 року",
+        "status": "confirmed",
+        "evidence": "Euronews: обмеження діє з 10 грудня 2025 року.",
+        "sourceUrl": "https://www.euronews.com/2027/01/01/greece-bans-social-media-access-for-under-15s-first-eu-country-to-introduce-age-limit",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Усі дитячі акаунти не зникнуть за один день.",
+        "problem": "Двозначно: можна прочитати, що не зникне жоден акаунт.",
+        "fix": "Дитячі акаунти зникнуть не за один день."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "але [Греції пауза не торкнулася]",
+        "fix": "ProtoThema переказує публікацію Politico (це видно із заголовка). Рішення оголосив речник Єврокомісії Томас Реньє на брифінгу 29 жовтня. Поставити посилання на запис чи стенограму брифінгу або на видання, яке пише безпосередньо з нього, наприклад https://euperspectives.eu/2026/10/brussels-tells-capitals-to-wait-for-eu-wide-social-media-age-limit/ (рецензент бачив лише уривок у пошуку, перед заміною відкрити). Оновити й рядок «За матеріалами»."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує твердження",
+        "fragment": "Обіцянку компаній подано зі слів міністра",
+        "fix": "Виправити пункт fact-doubtful у selfCheck: у Euronews обіцянку подано не зі слів міністра."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У ліді уточнити, кому пообіцяли: «Meta і TikTok пообіцяли владі вимкнути дитячі акаунти до кінця лютого».",
+        "why": "Прямих заяв компаній у перевірених джерелах немає, на запит AP вони не відповіли."
+      }
+    ],
+    "headlineOptions": [
+      "У Греції запрацювала заборона соцмереж для дітей до 15 років",
+      "Греція першою в ЄС закрила соцмережі для дітей до 15 років"
+    ],
+    "illustration": []
+  }
+}
