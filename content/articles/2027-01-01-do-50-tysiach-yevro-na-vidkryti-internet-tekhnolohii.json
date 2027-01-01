@@ -1,0 +1,72 @@
+{
+  "slug": "do-50-tysiach-yevro-na-vidkryti-internet-tekhnolohii",
+  "title": "До 50 тисяч євро на відкриті інтернет-технології: дедлайн 3 січня",
+  "deadline": "2027-01-03T13:00",
+  "excerpt": "Податися можуть і окремі розробники, і організації. Писати заявку зі штучним інтелектом заборонено.",
+  "tags": [
+    "Можливості",
+    "гранти"
+  ],
+  "cardStyle": "image",
+  "bodyMd": "Нідерландський фонд NLnet приймає заявки на гранти від 5 до 50 тисяч євро для проєктів, які розвивають відкритий інтернет. Подати їх треба [до 13:00 за Києвом 3 січня](https://nlnet.nl/news/2026/20261103-call.html).\n\nГроші дає Європейська комісія. Відкрито два конкурси:\n\n- [Restack](https://nlnet.nl/restack/) підтримує базову інфраструктуру інтернету, відкриті замінники закритих сервісів і безпечні пристрої. До 2030 року на нього виділено 7 мільйонів євро.\n- [CodeSupply](https://nlnet.nl/codesupply/) стосується безпеки програм: звідки взялися їхні складники і чи можна їм довіряти. На відкриті конкурси тут є 400 тисяч євро.\n\nПодаватися можуть окремі люди, громадські організації, навчальні заклади й компанії. Зазвичай щонайменше 60% гранту мають отримати учасники з країн, які допущено до програми {{«Горизонт Європа»::Програма Євросоюзу, яка фінансує дослідження та інновації}}. [Україна є в цьому списку](https://nlnet.nl/OIS/european-dimension/).\n\n==Наперед грошей не дають: фонд платить за кожен виконаний етап==. Грант покриває насамперед роботу розробників, не більш як 65 євро на годину. Хостинг і звичайні ноутбуки [зазвичай не оплачують](https://nlnet.nl/funding/faq/), рекламу — ніколи. Усе створене треба оприлюднити за вільною ліцензією.\n\n[Заявку](https://nlnet.nl/propose/) заповнюють англійською. Фонд просить писати своїми словами й не зважати на помилки. Штучний інтелект [використовувати не можна](https://nlnet.nl/foundation/policies/generativeAI/2.0/) ні для ідей, ні для скорочення тексту, ні для перекладу: за порушення заявку можуть відхилити. Виняток — люди з порушеннями зору чи рухів, яким він потрібен як допоміжна технологія. Вони мають указати це й додати свої запити та відповіді ШІ. Заборона діє й після перемоги: код, дизайн і документацію за гроші гранту теж мають створювати люди.\n\nРезультати першого етапу зазвичай повідомляють за 10–14 тижнів, а весь відбір триває від трьох до шести місяців.\n\nNLnet [підтримує відкритий інтернет](https://nlnet.nl/) з 1997 року. Серед проєктів, які отримували його гранти, — [Organic Maps](https://nlnet.nl/project/OrganicMaps/), безплатні карти для телефона, що працюють без інтернету й, як сказано в описі на сайті фонду, не стежать за користувачем.\n\n---\n\n*За матеріалами [NLnet](https://nlnet.nl/news/2026/20261103-call.html).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "cover": {
+    "url": "/img/news/nlnet-fosdem-nalipky.jpg",
+    "sourceUrl": "https://nlnet.nl/events/20260131/FOSDEM26/",
+    "licence": "фото із сайту організації, про яку новина (рішення Андрія Яніцького, 25.12.2026)",
+    "alt": "Стіл із коробками шестикутних наклейок, які перебирають відвідувачі",
+    "caption": {
+      "uk": "Стіл із наклейками відкритих проєктів на конференції розробників FOSDEM 2025 року. Фото: NLnet.",
+      "en": "A table with stickers of open source projects at the FOSDEM 2025 developer conference. Photo: NLnet.",
+      "crh": "FOSDEM 2025 programmacılar konferentsiyasında açıq proyektlerniñ stikerleri olğan masa. Foto: NLnet."
+    },
+    "altEn": "A table with boxes of hexagonal stickers that visitors are sorting through",
+    "altCrh": "Ziyaretçiler qarıştırğan altı köşeli stikerler qutuları olğan masa"
+  },
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«До 2030 року на нього виділено 7 мільйонів євро» — https://nlnet.nl/restack/; «На відкриті конкурси тут є 400 тисяч євро» — https://nlnet.nl/codesupply/; 12:00 CET = «до 13:00 за Києвом 3 січня» — https://nlnet.nl/news/2026/20261103-call.html"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Зазвичай щонайменше 60% гранту», бо правила допускають винятки; «як сказано в описі на сайті фонду, не стежать за користувачем» — https://nlnet.nl/project/OrganicMaps/"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Усі посилання ведуть на сайт самого фонду: https://nlnet.nl/news/2026/20261103-call.html, https://nlnet.nl/propose/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«NLnet [підтримує відкритий інтернет](https://nlnet.nl/) з 1997 року» і довідка «Програма Євросоюзу, яка фінансує дослідження та інновації»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; назви Restack і CodeSupply — зі сторінок https://nlnet.nl/restack/ і https://nlnet.nl/codesupply/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«звідки взялися їхні складники і чи можна їм довіряти» — мету CodeSupply пояснено своїми словами"
+    }
+  ],
+  "titleEn": "Up to €50,000 for open internet technologies: deadline 3 January",
+  "excerptEn": "Both individual developers and organisations can apply. Using AI to write the application is not allowed.",
+  "bodyMdEn": "The Dutch foundation NLnet is accepting applications for grants of €5,000 to €50,000 for projects that advance the open internet. They must be submitted [by 12:00 CET on 3 January](https://nlnet.nl/news/2026/20261103-call.html), which is 13:00 in Kyiv.\n\nThe money comes from the European Commission. Two calls are open:\n\n- [Restack](https://nlnet.nl/restack/) supports core internet infrastructure, open alternatives to closed services, and secure devices. It has €7 million to award through 2030.\n- [CodeSupply](https://nlnet.nl/codesupply/) is about software security: where a program's components come from and whether they can be trusted. It has €400,000 for open calls.\n\nIndividuals, civil society organisations, educational institutions and companies can apply. As a rule, at least 60% of a grant must go to participants from countries eligible for {{Horizon Europe::The European Union programme that funds research and innovation}}. [Ukraine is on that list](https://nlnet.nl/OIS/european-dimension/).\n\n==No money is paid upfront: the foundation pays for each completed stage==. Grants mainly cover developers' work, at no more than €65 an hour. Hosting and ordinary laptops are [generally not covered](https://nlnet.nl/funding/faq/), and advertising never is. Everything produced must be released under a free or open source licence.\n\nThe [application](https://nlnet.nl/propose/) is completed in English. The foundation asks applicants to use their own words and not to worry about mistakes. Artificial intelligence [may not be used](https://nlnet.nl/foundation/policies/generativeAI/2.0/) to generate ideas, shorten text or translate: applications that break this rule may be rejected. The exception is people with visual or motor impairments who need it as an assistive technology. They must disclose this and attach their prompts and the AI's answers. The ban also applies after winning: code, design and documentation paid for by the grant must be made by people too.\n\nFirst-round results are usually announced within 10–14 weeks, and the whole selection takes three to six months.\n\nNLnet has [supported the open internet](https://nlnet.nl/) since 1997. Projects that have received its grants include [Organic Maps](https://nlnet.nl/project/OrganicMaps/), free phone maps that work offline and, according to the description on the foundation's website, do not track users.\n\n---\n\n*Based on material from [NLnet](https://nlnet.nl/news/2026/20261103-call.html).*\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Açıq internet tehnologiyaları içün 50 biñ yevroğa qadar: soñki müddet 3 yanvar",
+  "excerptCrh": "Ayrı programmacılar da, teşkilâtlar da ariza berip olalar. Arizanı suniy zekâ yardımınen yazmaq yasaq.",
+  "bodyMdCrh": "Niderland fondu NLnet açıq internetni inkişaf ettirgen proyektler içün 5 biñden 50 biñ yevroğa qadar grantlarğa arizalar qabul ete. Olarnı [yanvarniñ 3-ü Kyiv vaqtınen saat 13:00-ge qadar](https://nlnet.nl/news/2026/20261103-call.html) bermek kerek.\n\nParanı Avropa Komissiyası bere. Eki yarış açıq:\n\n- [Restack](https://nlnet.nl/restack/) internetniñ temel infrastrukturasını, qapalı servislerniñ açıq alternativalarını ve telükesiz cihazlarnı destekley. 2030 senesine qadar oña 7 million yevro ayırıldı.\n- [CodeSupply](https://nlnet.nl/codesupply/) programmalarnıñ telükesizligine dair: olarnıñ qısımları qayerden kelgen ve olarğa işanmaq mümkünmi. Açıq yarışlar içün mında 400 biñ yevro bar.\n\nAyrı insanlar, cemaat teşkilâtları, oquv yurtları ve şirketler ariza berip olalar. Adetince grantnıñ eñ azından 60%-ini {{«Ufuq Avropa»::Avropa Birliginiñ tedqiqat ve innovatsiyalarnı parağa temin etken programması}} programmasına qabul etilgen memleketlerniñ iştirakçileri almaq kerek. [Ukrayina bu cedvelde bar](https://nlnet.nl/OIS/european-dimension/).\n\n==Para evelden berilmey: fond er bir yapılğan basamaq içün töley==. Grant eñ evelâ programmacılarnıñ işini qaplay, saatına 65 yevrodan çoq degil. Hosting ve adiy noutbuklar [adetince tölenmey](https://nlnet.nl/funding/faq/), reklama ise iç bir vaqıt. Yaratılğan er şey serbest litsenziya ile neşir etilmek kerek.\n\n[Ariza](https://nlnet.nl/propose/) İngliz tilinde toldurıla. Fond öz sözleriñiznen yazmağa ve hatalarğa diqqat etmemege rica ete. Suniy zekânı ğayeler içün de, metinni qısqartmaq içün de, tercime içün de [qullanmaq mümkün degil](https://nlnet.nl/foundation/policies/generativeAI/2.0/): qaide bozulsa, ariza red etile bile. İstisna — körüv ya da areket bozuqlıqları olğan ve oña yardımcı tehnologiya olaraq muhtac insanlar. Olar bunı bildirmek ve öz sorağanlarını em de suniy zekânıñ cevaplarını qoşmaq kerekler. Yasaq ğalebeden soñ da devam ete: grant parasına yapılğan kod, dizayn ve vesiqalarnı da insanlar yaratmaq kerek.\n\nBirinci basamaqnıñ neticeleri adetince 10–14 afta içinde bildirile, bütün saylav ise üç aydan altı ayğa qadar devam ete.\n\nNLnet 1997 senesinden berli [açıq internetni destekley](https://nlnet.nl/). Onıñ grantlarını alğan proyektler arasında — [Organic Maps](https://nlnet.nl/project/OrganicMaps/), internetsiz çalışqan ve, fond saytındaki tarifte aytılğanı kibi, qullanıcını közetmegen bedava telefon haritaları.\n\n---\n\n*Menba: [NLnet](https://nlnet.nl/news/2026/20261103-call.html).*\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "urgent": true,
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T10:02:00+02:00",
+    "quote": "Публікуй зараз, не чекай вікна.",
+    "urgentQuote": "Публікуй зараз, не чекай вікна.",
+    "question": "Погоджуєте виправлений текст і цю обкладинку, і коли публікувати на news.promedia.report: зараз поза чергою чи завтра о 09:00?",
+    "coverApproval": "/img/news/nlnet-fosdem-nalipky.jpg — показано файлом у чаті з підписом; відповідь на питання про текст і обкладинку: «Публікуй зараз, не чекай вікна.»",
+    "factcheck": "2 проходи окремих агентів Claude: major_fixes (правки внесено), ready",
+    "session": "https://claude.ai/code/session_01Xiv7EfXaG9sL1kdujWKUKG"
+  }
+}
