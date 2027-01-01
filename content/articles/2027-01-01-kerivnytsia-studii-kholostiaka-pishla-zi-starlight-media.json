@@ -1,0 +1,54 @@
+{
+ "slug": "kerivnytsia-studii-kholostiaka-pishla-zi-starlight-media",
+ "title": "Керівниця студії, яка створювала «Холостяка», пішла зі Starlight Media",
+ "excerpt": "Анна Калина пропрацювала в медіагрупі 15 років. Частина команди, за її словами, вирішила йти далі з нею.",
+ "bodyMd": "Керівниця творчої студії, яка створювала для телеканалу СТБ реаліті «Холостяк», залишила медіагрупу Starlight Media після 15 років роботи. Про свій останній робочий день **Анна Калина** написала у фейсбуці.\n\nРазом із нею йде частина колег. Вона подякувала ==«тим, хто залишається, і тим, хто вирішив іти далі зі мною»==. Чому вона йде і де працюватиме далі, пані Анна не написала, а своїм людям побажала «заслуженого, але недовгого відпочинку й нових цікавих викликів».\n\nСтудія Анни Калини робила для СТБ романтичні реаліті [«Холостяк» і «Наречена для тата»](https://www.stb.ua/ua/2020/05/23/na-stb-vyjdet-tretij-sezon-narechena-dlya-tata/), а також [«Холостячку»](https://www.stb.ua/holostyachka/ua/2021/04/28/kto-stanet-novoj-holostyachkoj-2/), де пару обирає жінка. У 2023 році медіагрупа називала її директоркою творчої студії й у проєктах [«Супермама» та «Детектор брехні»](https://starlight.media/proiekty/nashe-svitlo-goritime-dlja-tebe-stb-ogolosiv-prem-ieri-vesni/).\n\nСтудія входила до Starlight Production. Це [виробничий підрозділ Starlight Media](https://starlight.media/business/starlight-production/), який створює шоу й серіали для телебачення та інтернету. Медіагрупі належать, зокрема, телеканали СТБ, Новий канал та ICTV.\n\n---\n\n*Анна Калина. Фото: Facebook Анни Калини.*\n\n*За матеріалами сторінки Анни Калини у Facebook, СТБ, Starlight Media.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+ "tags": [
+  "Новини",
+  "Starlight Media",
+  "Анна Калина",
+  "телебачення"
+ ],
+ "cardStyle": "image",
+ "decision": "Andrii Ianitskyi",
+ "preparedAt": "2027-01-01",
+ "selfCheck": [
+  {
+   "lesson": "fact-sources",
+   "evidence": "Проєкти студії: https://www.stb.ua/ua/2020/05/23/na-stb-vyjdet-tretij-sezon-narechena-dlya-tata/ і https://www.stb.ua/holostyachka/ua/2021/04/28/kto-stanet-novoj-holostyachkoj-2/; Starlight Production: https://starlight.media/business/starlight-production/"
+  },
+  {
+   "lesson": "fact-doubtful",
+   "evidence": "Причин не домислюємо: «Чому вона йде і де працюватиме далі, пані Анна не написала»"
+  },
+  {
+   "lesson": "first-source",
+   "evidence": "Першоджерело — допис Анни Калини у Facebook, прочитано зі скриншота редактора; проєкти звірено з https://www.stb.ua/ua/2020/05/23/na-stb-vyjdet-tretij-sezon-narechena-dlya-tata/"
+  },
+  {
+   "lesson": "context",
+   "evidence": "Пояснено компанію: «виробничий підрозділ Starlight Media»"
+  },
+  {
+   "lesson": "headline",
+   "evidence": "Заголовок відповідає ліду: «залишила медіагрупу Starlight Media після 15 років роботи»"
+  },
+  {
+   "lesson": "names",
+   "evidence": "Героїню названо повністю: «**Анна Калина** написала у фейсбуці»"
+  }
+ ],
+ "cover": {
+  "url": "/img/news/anna-kalyna.jpg",
+  "sourceUrl": "https://www.facebook.com/",
+  "licence": "фото з публічної сторінки Анни Калини у Facebook, надіслав редактор",
+  "alt": "Жінка з довгим рудим волоссям і гарнітурою з мікрофоном у телевізійній апаратній, за нею екрани",
+  "altEn": "A woman with long red hair wearing a headset in a TV control room, screens behind her",
+  "altCrh": "Uzun qızılsaçlı, mikrofonlı qulaqlıq taqqan qadın televideniye idare odasında, arqasında ekranlar",
+  "caption": {
+   "uk": "Анна Калина. Фото: Facebook Анни Калини.",
+   "en": "Anna Kalyna. Photo: Anna Kalyna's Facebook page.",
+   "crh": "Anna Kalyna. Fotoresim: Anna Kalynanıñ Facebook saifesi."
+  }
+ }
+}
