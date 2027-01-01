@@ -1,0 +1,27 @@
+{
+  "slug": "err",
+  "group": "intl",
+  "country": "Естонія",
+  "kind": "group",
+  "name": { "uk": "ERR", "en": "Estonian Public Broadcasting (ERR)" },
+  "sort": { "uk": "ERR", "en": "Estonian Public Broadcasting" },
+  "aliases": ["Eesti Rahvusringhääling", "Естонська національна телерадіокомпанія", "ERR.ee"],
+  "match": ["Eesti Rahvusringhääling", "ERR.ee", "re:(?<![\\p{L}\\p{N}])ERR(?![\\p{L}\\p{N}])"],
+  "type": {
+    "uk": "естонський суспільний мовник (радіо, телебачення, портал)",
+    "en": "Estonian public broadcaster (radio, television, news portal)"
+  },
+  "summary": {
+    "uk": "Суспільний мовник Естонії, працює з 2007 року.",
+    "en": "Estonia's public broadcaster, operating since 2007."
+  },
+  "bio": {
+    "uk": "ERR (Eesti Rahvusringhääling) — суспільний мовник Естонії, член Європейської мовної спілки. Має телеканали ETV, ETV2 та ETV+, радіостанції Vikerraadio, Raadio 2, Klassikaraadio, Raadio 4 і Raadio Tallinn, відеоплатформу Jupiter та новинний портал."
+  },
+  "facts": [["Працює", "з 2007 року"], ["Статус", "суспільний мовник"]],
+  "website": "https://www.err.ee",
+  "sources": [
+    { "title": "ERR: Ерік Роозе про суспільного мовника", "url": "https://www.err.ee/1608567283/erik-roose-err-kuulub-kogu-eesti-rahvale" }
+  ],
+  "updated": "2027-01-01"
+}
