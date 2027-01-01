@@ -1,0 +1,79 @@
+{
+  "slug": "rosiianku-rozshukuiut-cherez-zlam-kholodylnykiv-u-yevropi",
+  "title": "Росіянку розшукують через злам холодильників у Європі, — The Telegraph",
+  "excerpt": "Ольга Євстратова, ймовірно, належить до хакерської групи, яка взяла на себе атаки на супермаркети.",
+  "bodyMd": "Німецька поліція розшукує 23-річну росіянку **Ольгу Євстратову**. Британська газета [The Telegraph](https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/) пише, що її шукають через злам холодильників у європейських супермаркетах.\n\nУ листопаді хакери дистанційно втрутилися в роботу магазинних холодильників. За даними газети, подекуди температуру підняли до 80 градусів Цельсія. ==Постраждали [понад 115 магазинів](https://cert.europa.eu/publications/threat-intelligence/cb26-12) щонайменше в семи країнах.== Відповідальність узяли на себе проросійські групи NoName057(16) і Z-Pentest, але незалежного підтвердження цьому [немає](https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/).\n\nПоліція вважає Ольгу Євстратову ймовірною учасницею NoName057(16). Її [підозрюють](https://eumostwanted.eu/evstratova-olga) в участі у злочинній організації, сприянні комп'ютерному саботажу та роботі злочинного торговельного онлайн-майданчика. Вона, ймовірно, вдосконалювала DDoSia – програму, якою група перевантажує сайти запитами. Холодильники ж вивели з ладу, [змінивши їхні налаштування](https://cert.europa.eu/publications/threat-intelligence/cb26-12). Провину не доведено. Підозрювана може бути в Москві.\n\nОголошення про розшук на сайті EU Most Wanted з'явилося ще в липні 2025 року, і про холодильники в ньому не йдеться. Наприкінці грудня 2026-го Федеральне відомство кримінальної поліції Німеччини [виступило із заявою про підозрюваних](https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/).\n\nПершу хвилю атак на холодильники, у жовтні, [Франція приписала Ірану](https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france). Там постраждали понад 700 магазинів.\n\nПершими атаками, про які заявила NoName057(16), були удари по сайтах українських медіа, зокрема Zaxid.net, у березні 2022 року, [пише компанія з кібербезпеки SentinelOne](https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/).\n\n---\n\n*Ілюстративне фото: холодильні вітрини в супермаркеті, Алмере, Нідерланди. Фото: [Haberdoedas / Unsplash](https://unsplash.com/photos/a-grocery-store-aisle-with-refrigerated-food-displays-LDuAErowZ1o), кадровано.*\n\n*За матеріалами The Telegraph, The National, CERT-EU, SentinelOne, Міністерства закордонних справ Франції та сайту EU Most Wanted.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "цифрова безпека",
+    "Росія",
+    "Німеччина",
+    "The Telegraph"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-02",
+  "revision": "2027-01-02-v1",
+  "cover": {
+    "url": "/img/news/kholodylni-vitryny-supermarket-almere.jpg",
+    "sourceUrl": "https://unsplash.com/photos/a-grocery-store-aisle-with-refrigerated-food-displays-LDuAErowZ1o",
+    "licence": "Unsplash License",
+    "alt": "Холодильні вітрини з продуктами в супермаркеті",
+    "altEn": "Refrigerated display cases with food in a supermarket",
+    "altCrh": "Supermarkette yiyecekler turğan suvutqıç vitrinalar",
+    "caption": {
+      "uk": "Ілюстративне фото: холодильні вітрини в супермаркеті, Алмере, Нідерланди. Фото: Haberdoedas / Unsplash, кадровано.",
+      "en": "Illustrative photo: refrigerated display cases in a supermarket, Almere, the Netherlands. Photo: Haberdoedas / Unsplash, cropped.",
+      "crh": "İllustrativ fotoresim: supermarketteki suvutqıç vitrinalar, Almere, Niderlandlar. Fotoresim: Haberdoedas / Unsplash, kesilgen."
+    }
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«понад 115 магазинів» — https://cert.europa.eu/publications/threat-intelligence/cb26-12; «в липні 2025 року» — https://eumostwanted.eu/evstratova-olga; «у березні 2022 року» — https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Підозри не подано як факт: «Провину не доведено», «ймовірною учасницею NoName057(16)»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Розшук звірено з офіційним оголошенням https://eumostwanted.eu/evstratova-olga, атрибуцію Ірану — із заявою МЗС Франції https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено програму: «програму, якою група перевантажує сайти запитами»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок атрибутовано газеті, у тексті є застереження «про холодильники в ньому не йдеться»; https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказано своїми словами: «дистанційно втрутилися в роботу магазинних холодильників»"
+    }
+  ],
+  "titleEn": "Russian woman wanted over hacking of fridges in Europe, The Telegraph reports",
+  "excerptEn": "Olga Evstratova is believed to belong to a hacker group that claimed attacks on supermarkets.",
+  "bodyMdEn": "German police are searching for **Olga Evstratova**, a 23-year-old Russian woman. The British newspaper [The Telegraph](https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/) writes that she is wanted over the hacking of fridges in European supermarkets.\n\nIn November, hackers remotely interfered with shop refrigeration. In some places the temperature was raised to 80 degrees Celsius, according to the newspaper. ==[More than 115 shops](https://cert.europa.eu/publications/threat-intelligence/cb26-12) in at least seven countries were affected.== The pro-Russian groups NoName057(16) and Z-Pentest claimed responsibility, but there is [no independent confirmation](https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/) of this.\n\nPolice believe Olga Evstratova is a likely member of NoName057(16). She is [suspected](https://eumostwanted.eu/evstratova-olga) of participating in a criminal organisation and of aiding computer sabotage and the running of a criminal online trading platform. She allegedly improved DDoSia, a program the group uses to overload websites with requests. The fridges, however, were put out of action by [changing their settings](https://cert.europa.eu/publications/threat-intelligence/cb26-12). Her guilt has not been proven. The suspect may be in Moscow.\n\nThe wanted notice on the EU Most Wanted website appeared back in July 2025 and does not mention fridges. In late December 2026, Germany's Federal Criminal Police Office [issued a statement about the suspects](https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/).\n\n[France attributed to Iran](https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france) the first wave of attacks on fridges, in October. More than 700 shops were affected there.\n\nThe first attacks claimed by NoName057(16) targeted the websites of Ukrainian media, including the Ukrainian outlet Zaxid.net, in March 2022, [writes the cybersecurity company SentinelOne](https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/).\n\n---\n\n*Illustrative photo: refrigerated display cases in a supermarket, Almere, the Netherlands. Photo: [Haberdoedas / Unsplash](https://unsplash.com/photos/a-grocery-store-aisle-with-refrigerated-food-displays-LDuAErowZ1o), cropped.*\n\n*Based on The Telegraph, The National, CERT-EU, SentinelOne, the French Ministry of Foreign Affairs and the EU Most Wanted website.*\n\n*This text was generated automatically to a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Avropada suvutqıçlarnıñ buzulması sebebinden rusiyeli qadın qıdırıla, — The Telegraph",
+  "excerptCrh": "Olga Yevstratova, ihtimal, supermarketlerge ücümlerni öz üstüne alğan haker gruppasına mensüp.",
+  "bodyMdCrh": "Almaniya politsiyası 23 yaşındaki rusiyeli **Olga Yevstratovanı** qıdıra. Britaniyanıñ [The Telegraph](https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/) gazetası yazğanına köre, onı Avropa supermarketlerindeki suvutqıçlarnıñ buzulması sebebinden qıdıralar.\n\nNoyabrde hakerler tükânlardaki suvutqıçlarnıñ işine uzaqtan qarıştı. Gazetanıñ malümatına köre, bazı yerlerde arareti 80 derece Selsiyge qadar köterildi. ==Eñ azından yedi memlekette [115-ten ziyade tükân](https://cert.europa.eu/publications/threat-intelligence/cb26-12) zarar kördi.== Mesüliyetni Rusiye tarafdarı NoName057(16) ve Z-Pentest gruppaları öz üstüne aldı, amma bunıñ mustaqil tasdığı [yoq](https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/).\n\nPolitsiya Olga Yevstratovanı NoName057(16) gruppasınıñ ihtimaliy azası dep saya. Ondan cinaiy teşkilâtta iştirak etken, kompyuter sabotajına ve cinaiy onlayn ticaret meydançığınıñ işine yardım etken dep [şübeleneler](https://eumostwanted.eu/evstratova-olga). O, ihtimal, DDoSia programmasını mükemmelleştirgen. Gruppa bu programmanen saytlarnı talaplarnen yükley. Suvutqıçlar ise [ayarları deñiştirilip](https://cert.europa.eu/publications/threat-intelligence/cb26-12) işten çıqarıldı. Qabaatı isbatlanmağan. Şübelengen qadın Moskvada ola bile.\n\nQıdıruv ilânı EU Most Wanted saytında daa 2025 senesi iyülde peyda oldı ve onda suvutqıçlar aqqında aytılmay. 2026 senesi dekabrniñ soñunda Almaniyanıñ Federal cinaiy politsiya idaresi [şübelengenler aqqında beyanat berdi](https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/).\n\nSuvutqıçlarğa oktâbrde yapılğan birinci ücüm dalğasını [Frantsiya İranğa nisbet etti](https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france). Anda 700-den ziyade tükân zarar kördi.\n\nNoName057(16) öz üstüne alğan birinci ücümler 2022 senesi martta Ukrayina mediyalarınıñ, cümleden Zaxid.net saytına yapıldı, dep [yaza kibertelükesizlik şirketi SentinelOne](https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/).\n\n---\n\n*İllustrativ fotoresim: supermarketteki suvutqıç vitrinalar, Almere, Niderlandlar. Fotoresim: [Haberdoedas / Unsplash](https://unsplash.com/photos/a-grocery-store-aisle-with-refrigerated-food-displays-LDuAErowZ1o), kesilgen.*\n\n*The Telegraph, The National, CERT-EU, SentinelOne, Frantsiya Tış işler nazirligi ve EU Most Wanted saytınıñ materialları esasında.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2027-01-03T12:00:00+02:00",
+  "decision": "Andrii Ianitskyi",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-02T00:58:00+02:00",
+    "quote": "Публікуй",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-02T00:58:00+02:00",
+    "quote": "Публікуй",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "shown": "kholodylni-vitryny-supermarket-almere.jpg, надіслано файлом у чат і у зверстаному перегляді 02.01.2027"
+  }
+}
