@@ -1,0 +1,63 @@
+{
+  "slug": "v-irani-areshtuvaly-zhurnalista-iakyi-pysav-pro-koruptsiiu-v-nafti",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:31:05.360Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2, без нових пошуків: звірено з джерелами, прочитаними в проході 1. Правки внесено правильно, фактичних помилок не знайдено. Лишилися дві невеликі обов'язкові правки: порядок речень і дата в абзаці про заставу та розбіжність опису Eskan News між мовами. За повідомленням координатора, обкладинку погодив редактор; самого погодження рецензент не бачив. Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Звільнення пана Яшара не підтверджено",
+        "status": "doubtful",
+        "evidence": "JournalismPakistan писало це станом на 27 грудня. У тексті немає дати, а речення розриває зв'язок «26 грудня — того самого дня».",
+        "sourceUrl": "https://www.journalismpakistan.com/iran-arrests-two-journalists-after-oil-corruption-reports",
+        "fix": "Поставити в кінець абзацу: «Станом на 27 грудня звільнення пана Яшара не підтвердили»."
+      },
+      {
+        "claim": "Адвокат розповів, що слідство не допустило його до захисту",
+        "status": "confirmed",
+        "evidence": "IranWire, 26 грудня: слідчий підрозділ не прийняв адвоката, бо його немає в переліку, схваленому главою судової влади.",
+        "sourceUrl": "https://iranwire.com/fa/news-1/162068-%D9%85%D8%AD%D8%B1%D9%88%D9%85%DB%8C%D8%AA-%DB%8C%D8%A7%D8%B4%D8%A7%D8%B1-%D8%B3%D9%84%D8%B7%D8%A7%D9%86%DB%8C-%D8%A7%D8%B2-%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-%D9%88%DA%A9%DB%8C%D9%84-%D8%A8%D9%87-%D8%A7%D8%B3%D8%AA%D9%86%D8%A7%D8%AF-%D8%AA%D8%A8%D8%B5%D8%B1%D9%87-%D9%85%D8%A7%D8%AF%D9%87-%DB%B4%DB%B8/",
+        "fix": ""
+      },
+      {
+        "claim": "Закони про шпигунство в Ірані стали зброєю проти тих, хто розслідує корупцію",
+        "status": "confirmed",
+        "evidence": "CPJ уживає слово weaponizing; думку приписано Комітету.",
+        "sourceUrl": "https://cpj.org/2026/12/iranian-authorities-arrest-journalist-yashar-soltani/",
+        "fix": ""
+      },
+      {
+        "claim": "з п'яти до 11, і це без грудневих арештів",
+        "status": "confirmed",
+        "evidence": "Перепис CPJ зроблено станом на 1 грудня. CPJ пише «щонайменше 11».",
+        "sourceUrl": "https://cpj.org/special-reports/journalist-jailings-rise-to-341-in-2026/",
+        "fix": "Бажано: «до щонайменше 11» / “at least 11”."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "адвокат розповів, що слідство не допустило його до захисту журналіста: його немає в переліку",
+        "problem": "Друге «його» може стосуватися журналіста.",
+        "fix": "…до захисту журналіста, бо адвоката немає в переліку, схваленому главою судової влади."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Відповідність мовних версій",
+        "fragment": "новинного сайту Eskan News / news and analysis website Eskan News",
+        "fix": "Українською: «сайту новин та аналітики Eskan News»."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "В Ірані арештували журналіста, який писав про корупцію в нафтовій галузі"
+    ],
+    "illustration": []
+  }
+}
