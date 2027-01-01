@@ -1,0 +1,68 @@
+{
+  "slug": "rosiiska-kurka-svitovi-media-pro-promovu-zelenskoho",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "ChatGPT unavailable",
+  "reviewedAt": "2027-01-01T19:15:31.979Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Суть допису передано правильно, вигаданих фактів немає. Сторінка Yonhap на nate.com і Facebook не відкрилися; допис звірено за скриншотом.",
+    "factCheck": [
+      {
+        "claim": "20 Minutes: Зеленський «атакує Трампа»",
+        "status": "doubtful",
+        "evidence": "tacle слабше за «атакує»",
+        "sourceUrl": "https://fr.news.yahoo.com/guerre-ukraine-v-ux-zelensky-015257668.html",
+        "fix": "«різко зачіпає Трампа»"
+      },
+      {
+        "claim": "Торік ті самі медіа виносили на перше місце слова про 90%",
+        "status": "doubtful",
+        "evidence": "У дописі «практично всюди»",
+        "sourceUrl": "https://www.nbcnews.com/world/ukraine/russia-ukraine-war-drone-strike-zelenskyy-trump-putin-peace-talks-rcna251789",
+        "fix": "«майже всюди головною новиною»"
+      },
+      {
+        "claim": "Lika Online присвятило окремий матеріал паузі",
+        "status": "doubtful",
+        "evidence": "Пауза в заголовку, стаття ширша",
+        "sourceUrl": "https://www.lika-online.hr/zelenski-zastao-usred-novogodisnjeg-govora-zelio-sam-da-osjetimo-tisinu-zaboravili-smo-taj-osjecaj/",
+        "fix": "«виніс у заголовок»"
+      },
+      {
+        "claim": "Китайський портал Sina",
+        "status": "doubtful",
+        "evidence": "Автор тексту — China News Service",
+        "sourceUrl": "https://www.sina.cn/news/detail/5382503638502845.html",
+        "fix": "Назвати China News Service"
+      },
+      {
+        "claim": "Жодної країни не назвав",
+        "status": "doubtful",
+        "evidence": "Неточно",
+        "sourceUrl": "https://www.pbs.org/newshour/world/ukraine-says-russian-attacks-kill-6-as-both-sides-trade-accusations-of-ceasefire-violations",
+        "fix": "«не уточнив, кого має на увазі»"
+      },
+      {
+        "claim": "Як серйозну політичну заяву",
+        "status": "doubtful",
+        "evidence": "У дописі «доволі серйозну»",
+        "sourceUrl": "https://www.facebook.com/share/19AixBimh2/",
+        "fix": "Повернути «доволі»"
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      "Посади Зеленського і Трампа при першій згадці",
+      "Рядок «За матеріалами…»"
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "«Російська курка» від Сеула до Парижа. Що світові медіа почули в промові Зеленського"
+    ],
+    "illustration": []
+  }
+}
