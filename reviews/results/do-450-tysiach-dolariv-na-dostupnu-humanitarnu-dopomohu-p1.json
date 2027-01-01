@@ -1,0 +1,137 @@
+{
+  "slug": "do-450-tysiach-dolariv-na-dostupnu-humanitarnu-dopomohu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T07:59:15.942Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено 24 речення (заголовок, лід, текст, підпис), цитат немає. Головні умови правильні: сума, один грант, дедлайн, 20%, 12 місяців, заборона для організацій людей з інвалідністю очолювати заявку. Обов'язково виправити: «укриття» (у джерелі shelter, тобто тимчасове житло) і неповний перелік документів (пропущено результати й робочий план, а неповні заявки не розглядають). Бракує й пояснення, що це фонд ООН. Решта правок дрібні. Фото переглянуто візуально: збігається з підписом і альт-текстом.",
+    "factCheck": [
+      {
+        "claim": "«допомогу, яка вже працює: укриття, медицину, реабілітацію, захист, грошові виплати»",
+        "status": "wrong",
+        "evidence": "У розділах 2 і 4 стоїть shelter поруч із NFI, WASH, food: це гуманітарний сектор тимчасового житла. У розділі 3 фонд згадує shelters for internally displaced persons. Українською «укриття» читач зрозуміє як сховище від обстрілів. До того ж це перелік можливих напрямів (may include), а не всіх.",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": "«Гроші мають змінити допомогу, яка вже працює: наприклад, тимчасове житло, медицину, реабілітацію, захист, грошові виплати»."
+      },
+      {
+        "claim": "«До неї додають бюджет і листи-зобов'язання від усіх партнерів.»",
+        "status": "doubtful",
+        "evidence": "Розділ 15: пакет обов'язково містить повну заявку (Annex A), бюджет (Annex B), результати з показниками й робочим планом (Annex C) і листи від усіх партнерів. Annex C у тексті пропущено, а «Incomplete or non-compliant applications will not be considered».",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": "«До неї додають бюджет, таблицю очікуваних результатів із робочим планом і листи-зобов'язання від усіх партнерів. Неповні заявки не розглядають»."
+      },
+      {
+        "claim": "«[Одна] організація… має отримати щонайменше 20% бюджету»",
+        "status": "doubtful",
+        "evidence": "Розділ 7.2: 20% призначено організаціям людей з інвалідністю загалом (to OPDs). Зараховують і кошти іншим таким організаціям поза консорціумом, якщо вони самі ними розпоряджаються. У тексті всю частку має отримати один партнер.",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": "«Очолити заявку вона не може. Щонайменше 20% бюджету мають отримати такі організації й самостійно ним розпоряджатися»."
+      },
+      {
+        "claim": "«об'єднує агентства ООН та міжнародні об'єднання, які захищають права людей з інвалідністю»",
+        "status": "doubtful",
+        "evidence": "Сторінка «About us» називає його United Nations Global Disability Fund і каже, що він connects UN entities, governments, OPDs and broader civil society. У тексті немає ні того, що це фонд ООН, ні урядів. Міжнародні об'єднання (IDA, IDDC) справді мають місця в керівних органах.",
+        "sourceUrl": "https://globaldisabilityfund.org/about-us/",
+        "fix": "«Глобальний фонд з питань інвалідності — це фонд ООН, який працює з 2012 року. Разом із ним діють агентства ООН, уряди й організації людей з інвалідністю»."
+      },
+      {
+        "claim": "«конкурс для України, присвячений доступній відбудові міст»",
+        "status": "doubtful",
+        "evidence": "Конкурс оголошено 6 липня 2026 року, літо правильне. Але його назва — Disability-Inclusive Relief, Recovery and Reconstruction for Cities and Communities, а третій лот стосувався допомоги під час кризи.",
+        "sourceUrl": "https://globaldisabilityfund.org/ukraine-cities-call/",
+        "fix": "«…присвячений доступній відбудові міст і громад та допомозі під час кризи»."
+      },
+      {
+        "claim": "Фото: Артем Гетьман, лютий 2023 року",
+        "status": "doubtful",
+        "evidence": "EXIF, IPTC і XMP файлу: ARTEM HETMAN, знято 24.02.2023 о 12:26. Дату підтверджено. Українське написання імені — власна транслітерація редакції; сторінка конкурсу автора не називає, вебпошук підтвердження не дав.",
+        "sourceUrl": "https://globaldisabilityfund.org/call-for-proposals-strengthening-disability-inclusive-humanitarian-services-in-ukraine/",
+        "fix": "Підтвердити написання в самого автора чи на його сторінці або подати ім'я як у файлі: Artem Hetman."
+      },
+      {
+        "claim": "До 450 тисяч доларів, один переможець, дедлайн 6 січня",
+        "status": "confirmed",
+        "evidence": "Up to USD 450,000; Number of grants: 1; a maximum of 1 programme; 6th January 2027. Годину дедлайну не вказано.",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Хто може бути головним заявником; організація людей з інвалідністю очолити заявку не може",
+        "status": "confirmed",
+        "evidence": "Розділ 12.1: UN agencies, international and national NGOs, and other humanitarian actors; «OPDs are required consortium partners but cannot be lead applicants».",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Без цього заявку не розглядатимуть",
+        "status": "confirmed",
+        "evidence": "Розділ 7.2: і участь такої організації в консорціумі, і 20% є вимогами допуску; без них заявка «will not be considered».",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "До 12 місяців; не можна на капітальне будівництво, стипендії, лікування окремих людей",
+        "status": "confirmed",
+        "evidence": "Розділ 12.5, перелік неприйнятних витрат; тривалість — в огляді конкурсу.",
+        "sourceUrl": "https://globaldisabilityfund.org/new/wp-content/uploads/2026/11/GDF-Call-for-proposals-HUM-UKR-lot-2-2026.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Працює з 2012 року; колишня назва — Партнерство ООН з прав людей з інвалідністю",
+        "status": "confirmed",
+        "evidence": "Established in 2012; formerly the United Nations Partnership on the Rights of Persons with Disabilities (UNPRPD).",
+        "sourceUrl": "https://globaldisabilityfund.org/about-us/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Бланки є на сторінці конкурсу, адреса — в умовах.",
+        "problem": "Читача відсилають до 27-сторінкового PDF по одну електронну адресу, хоча до дедлайну п'ять днів.",
+        "fix": "«Заявку надсилають англійською на globaldisabilityfundcalls@undp.org. Бланки є на сторінці конкурсу»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "Глобальний фонд з питань інвалідності (Global Disability Fund) дасть",
+        "fix": "Уже в першому реченні сказати, що це фонд ООН: «Фонд ООН з питань інвалідності (Global Disability Fund) дасть…» або «Глобальний фонд ООН з питань інвалідності…». Джерело: https://globaldisabilityfund.org/about-us/"
+      },
+      {
+        "rule": "Географічний контекст заголовка",
+        "fragment": "До 450 тисяч доларів на доступну гуманітарну допомогу: дедлайн 6 січня",
+        "fix": "У заголовку немає країни. Для перекладів: «Up to $450,000 for accessible humanitarian aid in Ukraine: apply by 6 January»."
+      },
+      {
+        "rule": "Самоперевірка: доказ не підтверджує повністю",
+        "fragment": "«об'єднує агентства ООН та міжнародні об'єднання, які захищають права людей з інвалідністю»",
+        "fix": "Оновити пункт context після правки: джерело називає фонд ООН і згадує також уряди та організації людей з інвалідністю."
+      },
+      {
+        "rule": "Погодження ілюстрації",
+        "fragment": "GDF_Ukraine_copy.jpg",
+        "fix": "У файлі новини немає запису про погодження цього фото. Перед публікацією показати його редакторові й зафіксувати погодження."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що заявник не з системи ООН має пройти перевірку фонду до отримання грошей.",
+        "why": "Розділ 12.1 і 15: без успішної перевірки проєкт не профінансують; для громадських організацій це вирішальна умова."
+      },
+      {
+        "suggestion": "Додати, що в Україні, за оцінкою фонду, 6 мільйонів людей з інвалідністю.",
+        "why": "Розділ 3 умов; одне число пояснює, навіщо цей конкурс."
+      }
+    ],
+    "headlineOptions": [
+      "До 450 тисяч доларів на доступну гуманітарну допомогу в Україні: дедлайн 6 січня",
+      "Фонд ООН дасть до 450 тисяч доларів на допомогу, доступну людям з інвалідністю: дедлайн 6 січня"
+    ],
+    "illustration": []
+  }
+}
