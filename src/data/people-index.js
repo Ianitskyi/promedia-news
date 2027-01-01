@@ -1042,9 +1042,7 @@ export const PEOPLE = [
   {
     "slug": "anna-kalyna",
     "tag": "Анна Калина",
-    "aliases": [
-      "Ганна Калина"
-    ],
+    "aliases": [],
     "name": {
       "uk": "Анна Калина",
       "en": "Anna Kalyna"

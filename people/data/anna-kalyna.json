@@ -11,9 +11,7 @@
     "uk": "Калина Анна",
     "en": "Kalyna Anna"
   },
-  "aliases": [
-    "Ганна Калина"
-  ],
+  "aliases": [],
   "role": {
     "uk": "телепродюсерка, колишня директорка творчої студії Starlight Production",
     "en": "TV producer, former director of a creative studio at Starlight Production"
@@ -23,7 +21,7 @@
     "en": "Headed the studio that made the reality shows The Bachelor, The Bachelorette and A Bride for Dad for the Ukrainian TV channel STB."
   },
   "bio": {
-    "uk": "Анна Калина — українська телепродюсерка. Керувала творчою студією Starlight Production, яка створювала для телеканалу СТБ романтичні реаліті «Холостяк», «Холостячка» і «Наречена для тата». Була директоркою творчої студії в проєктах «Супермама» і «Детектор брехні».\n\nНаприкінці 2026 — на початку 2027 року пані Анна повідомила у фейсбуці, що після 15 років залишила медіагрупу Starlight Media."
+    "uk": "Анна Калина — українська телепродюсерка. Керувала творчою студією Starlight Production, яка створювала для телеканалу СТБ романтичні реаліті «Холостяк», «Холостячка» і «Наречена для тата». Була директоркою творчої студії в проєктах «Супермама» і «Детектор брехні». У листопаді 2025 року її називали керівницею Студії 3 Starlight Production.\n\nНаприкінці 2026 — на початку 2027 року пані Анна повідомила у фейсбуці, що після 15 років залишила медіагрупу Starlight Media."
   },
   "facts": [
     [
@@ -60,6 +58,10 @@
     {
       "title": "Starlight Media: СТБ оголосив прем'єри весни (2023)",
       "url": "https://starlight.media/proiekty/nashe-svitlo-goritime-dlja-tebe-stb-ogolosiv-prem-ieri-vesni/"
+    },
+    {
+      "title": "CEETV: Starlight Production expands with vertical content projects for HOLYWATER (03.11.2025)",
+      "url": "https://www.ceetv.net/readItem?id=75842"
     }
   ],
   "nameEvidence": {
