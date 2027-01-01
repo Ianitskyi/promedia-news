@@ -1,0 +1,70 @@
+{
+  "slug": "auditoriia-saitu-promedia-2026",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T12:19:41.296Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Три правки першого проходу внесено правильно. Цифри української й англійської версій та обидві криві збігаються з витягом GA4. Лишилося виправити в англійській версії заголовок у «Read also» і поставити англійські адреси чотирьох сервісів. Український текст готовий. Сам GA4 не відкрито, звірено з витягом.",
+    "factCheck": [
+      {
+        "claim": "Україна за місяцями на обох кривих",
+        "status": "confirmed",
+        "evidence": "У витягу 225, 352, 341, 137, 1350, 2830; підписи 1350 і 2830 та положення решти точок відповідають.",
+        "sourceUrl": "https://analytics.google.com/",
+        "fix": ""
+      },
+      {
+        "claim": "Увесь сайт на обох кривих: 273, 447, 436, 360, 1921, 4661",
+        "status": "confirmed",
+        "evidence": "Збігається з витягом.",
+        "sourceUrl": "https://analytics.google.com/",
+        "fix": ""
+      },
+      {
+        "claim": "Усі цифри англійського тексту та alt",
+        "status": "confirmed",
+        "evidence": "Збігаються з українським текстом і витягом; eightfold = 8,04, tenfold = 10,4, more than doubled = 2,2.",
+        "sourceUrl": "https://analytics.google.com/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Власні назви й заголовки передаємо точно",
+        "fragment": "Read also: Secret Santa beat the media registry: ProMedia's 2026",
+        "fix": "Read also: Secret Santa beats Ukraine's media registry. What 2026 was like for the NGO ProMedia"
+      },
+      {
+        "rule": "Англійська версія веде на англійські сторінки",
+        "fragment": "santa.promedia.report/, ratings.promedia.report/, communities.promedia.report/, atlas.promedia.report/",
+        "fix": "Додати /en/ до всіх чотирьох адрес: сторінки відкриваються (код 200)."
+      },
+      {
+        "rule": "Перевірка зображень після випуску",
+        "fragment": "/img/news/promedia-chytachi-2026-uk.png",
+        "fix": "До публікації файл на сайті дає 404. Випустити криві разом із новиною й перевірити завантаження."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажання пом'якшити зноску на кривих: «без частини заходів, схожих на ботів» / «excluding some visits that look like bots».",
+        "why": "Так зноска дослівно узгодиться з виправленою приміткою під текстом. Не обов'язково: наступне речення зноски вже застерігає про автоматичні заходи."
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Українська й англійська криві, обидві переглянуто візуально: читаються, підписи не накладаються.",
+        "whereInText": "Перед абзацом про розділ новин",
+        "sourceHint": "/tmp/ra2/kryva.png, /tmp/ra2/kryva-en.png"
+      }
+    ]
+  }
+}
