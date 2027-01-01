@@ -202,12 +202,15 @@ test('in-app navigation sends one cleaned page_view per new address', () => {
   assert.equal(views[1][2].page_referrer, 'https://events.promedia.report/e/winter-school');
 });
 
-test('Google signals and ads personalization are always off', () => {
-  const cfg = (cookie) => run({href: 'https://news.promedia.report/', cookie}).calls.find((c) => c[0] === 'config')[2];
-  for (const c of ['', 'pm_analytics=granted', 'pm_analytics_demo=granted; pm_analytics_notice=1']) {
-    assert.equal(cfg(c).allow_google_signals, false, c);
-    assert.equal(cfg(c).allow_ad_personalization_signals, false, c);
-  }
+test('Google signals only outside the EEA, UK and Switzerland; ads personalization never', () => {
+  const cfg = (storage) => run({href: 'https://news.promedia.report/', storage}).calls.find((c) => c[0] === 'config')[2];
+  assert.equal(cfg({pm_geo: 'UA'}).allow_google_signals, true, 'Ukraine');
+  assert.equal(cfg({pm_geo: 'US'}).allow_google_signals, true, 'USA');
+  for (const c of ['DE', 'PL', 'FR', 'IE', 'NO', 'GB', 'CH']) assert.equal(cfg({pm_geo: c}).allow_google_signals, false, c);
+  assert.equal(cfg({pm_geo: ''}).allow_google_signals, false, 'unknown country');
+  assert.equal(cfg({pm_geo: 'XX'}).allow_google_signals, false, 'Cloudflare unknown');
+  assert.equal(cfg({}).allow_google_signals, false, 'no fetch in test env → unknown');
+  for (const c of ['UA', 'DE', '']) assert.equal(cfg({pm_geo: c}).allow_ad_personalization_signals, false, c);
 });
 
 test('promedia.report pages use the shared analytics script, never an inline GA tag', async () => {

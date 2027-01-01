@@ -16,10 +16,13 @@
  *   the #fragment is dropped (page_location and page_referrer);
  * - sends page_view itself, also for in-app navigation (history.pushState) —
  *   the stream's "page changes based on browser history" setting is off;
- * - Google signals (aggregated age, gender and interests) and ads personalization are
- *   always off. There is no pop-up notice (decision of Andrii Ianitskyi, 01.01.2027);
- *   readers turn analytics off with the footer switch ([data-pm-analytics-toggle]).
- *   The choice is stored in a cookie on .promedia.report and applies to all subdomains;
+ * - there is no pop-up notice (decision of Andrii Ianitskyi, 01.01.2027); readers turn
+ *   analytics off with the footer switch ([data-pm-analytics-toggle]). The choice is stored
+ *   in a cookie on .promedia.report and applies to all subdomains;
+ * - Google signals (aggregated age, gender and interests) are on only for visitors outside
+ *   the EEA, the UK and Switzerland (Google's EU User Consent Policy needs consent there).
+ *   The country comes from Cloudflare's same-origin /cdn-cgi/trace; unknown → off.
+ *   Disclosed in the privacy policy, section 6. Ads personalization is always off;
  * - exposes window.ProMediaAnalytics { optOut, optIn, isEnabled, track }.
  *
  * Never put personal data (email, phone, names of private persons) into events.
@@ -32,6 +35,9 @@
   var CHOICE_COOKIE = "pm_analytics";
   var DEBUG_KEY = "pm_ga_debug";
   var YEAR = 365 * 24 * 60 * 60;
+  var GEO_KEY = "pm_geo";
+  // EEA (EU + Iceland, Liechtenstein, Norway), the UK and Switzerland.
+  var CONSENT_REGION = ["AT","BE","BG","HR","CY","CZ","DK","EE","FI","FR","DE","GR","HU","IE","IT","LV","LT","LU","MT","NL","PL","PT","RO","SK","SI","ES","SE","IS","LI","NO","GB","CH"];
 
   var SECTIONS = {
     "promedia.report": "main",
@@ -288,29 +294,54 @@
     if (root.addEventListener) root.addEventListener("popstate", changed);
   }
 
+  function signalsAllowed(country) {
+    return /^[A-Z]{2}$/.test(country || "") && country !== "XX" && CONSENT_REGION.indexOf(country) === -1;
+  }
+
+  // Visitor's country (ISO code) or "" if unknown. Cached for the browser session.
+  function region(cb) {
+    var cached = null;
+    try { cached = root.sessionStorage && root.sessionStorage.getItem(GEO_KEY); } catch (e) {}
+    if (cached !== null && cached !== undefined) return cb(cached);
+    if (typeof root.fetch !== "function") return cb("");
+    var done = false;
+    var finish = function (code) {
+      if (done) return;
+      done = true;
+      try { if (root.sessionStorage) root.sessionStorage.setItem(GEO_KEY, code); } catch (e) {}
+      cb(code);
+    };
+    root.setTimeout(function () { finish(""); }, 1500);
+    root.fetch("/cdn-cgi/trace", { cache: "no-store", credentials: "omit" })
+      .then(function (r) { return r.ok ? r.text() : ""; })
+      .then(function (text) { var m = /(?:^|\n)loc=([A-Z]{2})/.exec(text || ""); finish(m ? m[1] : ""); })
+      .catch(function () { finish(""); });
+  }
+
   function load() {
     if (loaded) return;
     loaded = true;
     root["ga-disable-" + MEASUREMENT_ID] = false;
     var params = pageContext(loc, doc);
     root.gtag("js", new Date());
-    var config = {
-      cookie_domain: "auto",
-      send_page_view: false,
-      allow_google_signals: false,
-      allow_ad_personalization_signals: false
-    };
-    assign(config, params);
-    if (debug) config.debug_mode = true;
-    root.gtag("config", MEASUREMENT_ID, config);
-    sendPageView(sanitizeReferrer(doc.referrer));
-    watchHistory();
     var script = doc.createElement("script");
     script.async = true;
     script.src = "https://www.googletagmanager.com/gtag/js?id=" + MEASUREMENT_ID;
     (doc.head || doc.documentElement).appendChild(script);
+    region(function (country) {
+      var config = {
+        cookie_domain: "auto",
+        send_page_view: false,
+        allow_google_signals: signalsAllowed(country),
+        allow_ad_personalization_signals: false
+      };
+      assign(config, params);
+      if (debug) config.debug_mode = true;
+      root.gtag("config", MEASUREMENT_ID, config);
+      sendPageView(sanitizeReferrer(doc.referrer));
+      watchHistory();
+    });
   }
-
 
   function optOut() {
     setCookie(CHOICE_COOKIE, "denied", YEAR);
