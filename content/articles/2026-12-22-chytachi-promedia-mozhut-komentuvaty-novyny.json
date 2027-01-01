@@ -10,19 +10,19 @@
     "медіаспільноти"
   ],
   "cover": {
-    "url": "/img/news/promedia-komentari-ranhy-2026-12-22.jpg",
-    "alt": "Напис «Коментарі» і три репліки, що збільшуються: «Читач», «Стажер», «Репортер»",
+    "url": "/img/news/promedia-spilnota-storinka.png",
+    "alt": "Сторінка «Спільнота ПроМедіа» на сайті організації",
     "caption": {
-      "uk": "Зображення з анонсу коментарів, грудень 2026 року: тодішні три ранги читачів. Зображення: ProMedia.",
-      "en": "Image from the December 2026 announcement of comments, showing the three reader ranks used at the time (in Ukrainian). Image: ProMedia.",
-      "crh": "2026 senesi dekabrdeki ilândan resim: o vaqıttaki üç oquyıcı rütbesi (ukrain tilinde). Resim: ProMedia.",
-      "de": "Bild aus der Ankündigung vom Dezember 2026 mit den damaligen drei Leserrängen (auf Ukrainisch). Bild: ProMedia.",
-      "pl": "Grafika z zapowiedzi z grudnia 2026 roku: ówczesne trzy rangi czytelników (po ukraińsku). Grafika: ProMedia.",
-      "fr": "Image de l’annonce de décembre 2026 : les trois rangs de lecteurs d’alors (en ukrainien). Image : ProMedia."
+      "uk": "Сторінка спільноти на сайті ProMedia. Зображення: ProMedia.",
+      "en": "The Community page on the ProMedia website (in Ukrainian). Image: ProMedia.",
+      "crh": "ProMedia saytındaki cemaat saifesi (ukrain tilinde). Resim: ProMedia.",
+      "de": "Die Community-Seite auf der Website von ProMedia (auf Ukrainisch). Bild: ProMedia.",
+      "pl": "Strona społeczności w serwisie ProMedia (po ukraińsku). Grafika: ProMedia.",
+      "fr": "La page de la communauté sur le site de ProMedia (en ukrainien). Image : ProMedia."
     },
     "licence": "власне зображення ProMedia",
-    "altEn": "The Ukrainian word for “Comments” and three speech bubbles of growing size with the ranks Reader, Intern and Reporter",
-    "altCrh": "Ukrain tilinde «Yorumlar» yazısı ve büyügen üç replika: «Oquyıcı», «Stajyer», «Muhbir»"
+    "altEn": "The ProMedia Community page on the organisation's website (in Ukrainian)",
+    "altCrh": "Teşkilâtnıñ saytındaki «ProMedia cemaatı» saifesi (ukrain tilinde)"
   },
   "decision": "Andrii Ianitskyi",
   "isImportant": false,
@@ -80,13 +80,14 @@
     "quote": "Текст новини погоджую (22:42); Так чудово (22:56, про змінений абзац, обкладинку для всіх мовних версій і вихід у найближче вільне вікно); абзац про монети й блоги (23:12, текст редактора): «згодом монети можна буде витратити на підтримку коментарів, на поради новин іншим читачам, на голосування за теми наступних текстів і запитання героям інтерв'ю. … Найактивніші коментатори зможуть завести на сайті власний блог.»",
     "session": "https://claude.ai/code/session_01Xiv7Efmp2MLhQtxrAnSzUU"
   },
-  "coverApproval": "«Так чудово», Андрій Яніцький, 22.12.2026, 22:56: /img/news/promedia-komentari-ranhy-2026-12-22.jpg, усі мовні версії",
+  "coverApproval": "«Так прибери оці стажер, не стажер», Андрій Яніцький, 01.01.2027, 12:34: знімок сторінки спільноти /img/news/promedia-spilnota-storinka.png замість рангів",
   "publishAt": "2026-12-23T10:00:00+02:00",
-  "revision": "2027-01-01-lyshe-spilnota",
+  "revision": "2027-01-01-bez-ranhiv",
   "updateApproval": {
     "name": "Андрій Яніцький",
     "role": "голова правління ГО «ПроМедіа»",
     "at": "2027-01-01T12:30:00+02:00",
     "quote": "внеси редагування … в ту новину про коментарі, виправлення. Що члени спільноти про медіа можуть коментувати новини. Не оновлюй дату, просто внеси туди зміни"
-  }
+  },
+  "coverRevision": "2027-01-01-bez-ranhiv"
 }
