@@ -1,0 +1,44 @@
+{
+  "slug": "yalynka-pauza-i-myr-bez-daty-rozbir-zvernennia-zelenskoho",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T14:00:48.829Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Прохід 2, ревізія v7, лише змінені речення. Усі відповідають допису й тексту звернення, оцінки мають атрибуцію, пряма цитата дослівна. Обов'язкових правок немає.",
+    "factCheck": [
+      {
+        "claim": "Початок «Ялинка замість політики»",
+        "status": "confirmed",
+        "evidence": "Спостереження приписано авторці; промова справді починається з ялинок",
+        "sourceUrl": "https://www.president.gov.ua/news/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-108061",
+        "fix": ""
+      },
+      {
+        "claim": "Розділ про Європу",
+        "status": "confirmed",
+        "evidence": "Оцінки мають атрибуцію й відповідають допису",
+        "sourceUrl": "https://www.facebook.com/share/1KWNWpHvBV/",
+        "fix": ""
+      },
+      {
+        "claim": "Вступ до списку мотивів, останній абзац",
+        "status": "confirmed",
+        "evidence": "Застереження збережено, «тому» прибрано",
+        "sourceUrl": "https://www.facebook.com/share/1KWNWpHvBV/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Ялинка, пауза і мир без дати. Розбір новорічного звернення Зеленського"
+    ],
+    "illustration": []
+  }
+}
