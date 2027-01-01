@@ -1,0 +1,80 @@
+{
+  "slug": "auditoriia-saitu-promedia-2026",
+  "title": "Аудиторія сайту ProMedia зросла у вісім разів за чотири місяці",
+  "excerpt": "У грудні сайт відкрили 2830 читачів з України проти 352 у серпні. Найбільше виріс розділ новин.",
+  "bodyMd": "У грудні 2026 року сайт ГО «ПроМедіа» (ProMedia) відкрили 2830 читачів з України — у вісім разів більше, ніж у серпні, коли їх було 352.\n\nУсього в грудні на сайті побував 4661 {{унікальний читач::Google Analytics рахує браузери й пристрої. Якщо людина заходить зі смартфона й ноутбука, це два читачі.}} проти 447 у серпні, тобто вдесятеро більше. Проте серед заходів з-за кордону могла лишитися частина автоматичних, тому зростання української аудиторії показовіше.\n\nProMedia — українська громадська організація, яка підтримує незалежні медіа й пише про медіа, комунікації та цифрові інновації. Відвідуваність сайту вона рахує через Google Analytics із 19 липня 2026 року. Відтоді й до кінця року на сайті побувало 7686 унікальних читачів, які зробили 24 323 перегляди.\n\nДві третини читачів заходили з України, 64% користувалися смартфоном.\n\n![Крива: читачі сайту ProMedia за місяцями 2026 року. Увесь сайт: липень 273, серпень 447, вересень 436, жовтень 360, листопад 1921, грудень 4661. З України: 1350 у листопаді, 2830 у грудні](/img/news/promedia-chytachi-2026-uk.png)\n*Читачі сайту ProMedia за місяцями, липень — грудень 2026 року. Графіка: ProMedia за даними Google Analytics.*\n\n==Найбільше виріс розділ новин: із трьох читачів у серпні до 3106 у грудні.== За весь час обліку [новини](https://news.promedia.report/) відкривали 4004 читачі, більше ніж половина аудиторії сайту.\n\nНа другому місці [«Таємний Санта»](https://santa.promedia.report/), сервіс для анонімного обміну подарунками, який запрацював 16 листопада. У листопаді його відвідали 711 читачів, у грудні — 1108. Понад удвічі зросла кількість читачів розділу [«Люди»](https://people.promedia.report/) з досьє медійників: 57 у листопаді та 125 у грудні.\n\n[Читайте також: Таємний Санта цікавіший за реєстр медіа. Яким був 2026‑й для ProMedia](https://news.promedia.report/article/taiemnyi-santa-tsikavishyi-za-reiestr-media-ta-inshi-pidsumky-2026-ho)\n\nТри довідкові розділи, навпаки, найбільше читали влітку та на початку осені:\n\n- [Рейтинг журфаків](https://ratings.promedia.report/) — 215 читачів за останні 13 днів липня і 23 у грудні;\n- [Карта медійних спільнот](https://communities.promedia.report/) — 368 у серпні й 48 у грудні;\n- [Атлас медіа](https://atlas.promedia.report/), каталог зареєстрованих українських медіа, — 211 у вересні та 36 у грудні.\n\nГоловна сторінка [promedia.report](https://promedia.report/) у листопаді й грудні мала майже однакову кількість читачів, 181 і 179.\n\n---\n\n*За даними Google Analytics, 19 липня — 31 грудня 2026 року. Частину заходів, схожих на ботів, відсіяно, але деякі могли лишитися, тож це оцінка. Читачів за різні місяці не можна додавати, бо та сама людина могла заходити в кожному з них.*\n\n*Стрічка новин ProMedia 1 січня 2027 року. Зображення: ProMedia.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "Ексклюзив",
+    "ПроМедіа",
+    "Таємний Санта"
+  ],
+  "cover": {
+    "url": "/img/news/promedia-stritka-novyn-2027-01-01.jpg",
+    "alt": "Стрічка новин на сайті ProMedia, 1 січня 2027 року",
+    "altEn": "The news feed on the ProMedia site, 1 January 2027",
+    "altCrh": "ProMedia saytındaki haberler, 2027 senesi yanvar 1",
+    "caption": {
+      "uk": "Стрічка новин ProMedia 1 січня 2027 року. Зображення: ProMedia.",
+      "en": "The ProMedia news feed on 1 January 2027. Image: ProMedia.",
+      "crh": "ProMedia haberleri, 2027 senesi yanvar 1. Resim: ProMedia."
+    },
+    "licence": "власне зображення ProMedia"
+  },
+  "isImportant": false,
+  "cardStyle": "image",
+  "tts": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v4",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«2830 читачів з України» (серпень 352, ×8,04), 4661 і 447, «24 323 перегляди» — GA4 через ProMedia Pulse, 01.01.2027 13:38, реєстр docs/infographic-sources/promedia-chytachi-2026.md. https://news.promedia.report/ — «відкривали 4004 читачі» (GA4, host news.promedia.report); https://santa.promedia.report/ — «у грудні — 1108» (GA4); https://people.promedia.report/ — «57 у листопаді та 125 у грудні» (GA4). Україна 5102 із 7686 = 66,4%; смартфони 4922 = 64%"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Частину заходів, схожих на ботів, відсіяно, але деякі могли лишитися» — у грудні щонайменше 534 «читачі» з шести міст, схожих на дата-центри; тому в заголовку йдеться про зростання вісім разів (читачі з України), а не вдесятеро (весь сайт)"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«За даними Google Analytics, 19 липня — 31 грудня 2026 року» — власний лічильник сайту"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено: «українська громадська організація, яка підтримує незалежні медіа», «сервіс для анонімного обміну подарунками», «каталог зареєстрованих українських медіа»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає; «Карта медійних спільнот» — назва за https://communities.promedia.report/"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«у вісім разів більше, ніж у серпні» — про читачів з України; застереження про ботів є в тексті"
+    }
+  ],
+  "titleEn": "Audience of Ukrainian NGO ProMedia's site grows eightfold in four months",
+  "excerptEn": "In December the site had 2,830 readers from Ukraine, up from 352 in August. The news section grew the most.",
+  "bodyMdEn": "In December 2026 the site of the Ukrainian NGO ProMedia had 2,830 readers from Ukraine, eight times more than in August, when there were 352.\n\nIn total, the site had 4,661 {{unique readers::Google Analytics counts browsers and devices. If a person visits from a smartphone and a laptop, that is two readers.}} in December against 447 in August, a tenfold increase. However, some automated visits may remain among those from abroad, so the growth of the Ukrainian audience is more telling.\n\nProMedia is a Ukrainian non-governmental organisation that supports independent media and writes about media, communications and digital innovation. It has measured its site traffic with Google Analytics since 19 July 2026. From then until the end of the year the site had 7,686 unique readers, who made 24,323 page views.\n\nTwo thirds of readers came from Ukraine, and 64% used a smartphone.\n\n![Line chart: readers of the ProMedia site by month in 2026. Whole site: July 273, August 447, September 436, October 360, November 1,921, December 4,661. From Ukraine: 1,350 in November, 2,830 in December](/img/news/promedia-chytachi-2026-en.png)\n*Readers of the ProMedia site by month, July to December 2026. Graphic: ProMedia, based on Google Analytics data.*\n\n==The news section grew the most, from three readers in August to 3,106 in December.== Over the whole tracking period 4,004 readers opened the [news](https://news.promedia.report/en/), more than half of the site's audience.\n\nIn second place is [Secret Santa](https://santa.promedia.report/), an anonymous gift exchange service launched on 16 November. It had 711 readers in November and 1,108 in December. The number of readers of [People](https://people.promedia.report/en/), a section with profiles of media professionals, more than doubled, from 57 in November to 125 in December.\n\n[Read also: Secret Santa beat the media registry: ProMedia's 2026](https://news.promedia.report/en/article/taiemnyi-santa-tsikavishyi-za-reiestr-media-ta-inshi-pidsumky-2026-ho)\n\nThree reference sections, by contrast, were read most in summer and early autumn:\n\n- the [ranking of journalism schools](https://ratings.promedia.report/) had 215 readers in the last 13 days of July and 23 in December;\n- the [map of media communities](https://communities.promedia.report/) had 368 in August and 48 in December;\n- the [Media Atlas](https://atlas.promedia.report/), a catalogue of registered Ukrainian media, had 211 in September and 36 in December.\n\nThe [promedia.report](https://promedia.report/en/) home page had almost the same number of readers in November and December, 181 and 179.\n\n---\n\n*Based on Google Analytics data, 19 July to 31 December 2026. Some visits that look like bots were filtered out, but others may remain, so this is an estimate. Readers in different months cannot be added up, because the same person may have visited in each of them.*\n\n*The ProMedia news feed on 1 January 2027. Image: ProMedia.*\n\n*This text was generated automatically to a brief from the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinanıñ ProMedia İCT saytınıñ auditoriyası dört ayda sekiz kere arttı",
+  "excerptCrh": "Dekabrde saytnı Ukrayinadan 2830 oquyıcı açtı, avgustta ise 352. Eñ çoq haberler bölügi östi.",
+  "bodyMdCrh": "2026 senesi dekabrde Ukrayina ProMedia İCT saytını Ukrayinadan 2830 oquyıcı açtı. Bu, 352 oquyıcı olğan avgustqa köre sekiz kere ziyade.\n\nCemi dekabrde saytta 4661 {{unikal oquyıcı::Google Analytics brauzerlerni ve cihazlarnı saya. Eger insan smartfondan ve noutbuktan kirse, bu eki oquyıcıdır.}} oldı, avgustta ise 447, yani on kere ziyade. Amma çetelden kirişler arasında avtomatik kirişlerniñ bir qısmı qalğan ola bile, onıñ içün Ukrayina auditoriyasınıñ östüvi daa kösterici.\n\nProMedia — mustaqil mediyanı desteklegen ve mediya, kommunikatsiyalar ve raqamlı innovatsiyalar aqqında yazğan Ukrayina cemaat teşkilâtı. Saytqa kirişlerni o, 2026 senesi iyülniñ 19-ndan berli Google Analytics vastasınen saya. O vaqıttan yıl soñuna qadar saytta 7686 unikal oquyıcı oldı, olar saifelerni 24 323 kere baqtı.\n\nOquyıcılarnıñ üçten ekisi Ukrayinadan kirdi, 64%-i smartfon qullandı.\n\n![Egri sızıq: 2026 senesi ProMedia saytınıñ oquyıcıları aylar boyunca. Bütün sayt: iyül 273, avgust 447, sentâbr 436, oktâbr 360, noyabr 1921, dekabr 4661. Ukrayinadan: noyabrde 1350, dekabrde 2830](/img/news/promedia-chytachi-2026-en.png)\n*ProMedia saytınıñ oquyıcıları aylar boyunca, 2026 senesi iyül — dekabr. Grafika: ProMedia, Google Analytics malümatı esasında (ingliz tilinde).*\n\n==Eñ çoq haberler bölügi östi: avgustta üç oquyıcıdan dekabrde 3106-ğa qadar.== Bütün esap devrinde [haberlerni](https://news.promedia.report/crh/) 4004 oquyıcı açtı, bu sayt auditoriyasınıñ yarısından ziyade.\n\nEkinci yerde — 16 noyabrde çalışıp başlağan [«Gizli Santa»](https://santa.promedia.report/), adsız bahşış deñiştirüv hızmeti. Noyabrde onı 711 oquyıcı, dekabrde 1108 oquyıcı ziyaret etti. Mediya hadimleriniñ dosyeleri olğan [«İnsanlar»](https://people.promedia.report/crh/) bölüginiñ oquyıcıları eki kereden ziyade arttı: noyabrde 57, dekabrde 125.\n\n[Okuñız da: 2026 senesi ProMedia içün nasıl oldı](https://news.promedia.report/crh/article/taiemnyi-santa-tsikavishyi-za-reiestr-media-ta-inshi-pidsumky-2026-ho)\n\nÜç malümat bölügini ise, aksine, eñ çoq yazda ve küz başında oqudılar:\n\n- [Jurnalistika fakultetleriniñ reytingi](https://ratings.promedia.report/) — iyülniñ soñki 13 kününde 215 oquyıcı ve dekabrde 23;\n- [Mediya cemaatlarınıñ haritası](https://communities.promedia.report/) — avgustta 368 ve dekabrde 48;\n- [Mediya atlası](https://atlas.promedia.report/), qayd etilgen Ukrayina mediyasınıñ katalogı, — sentâbrde 211 ve dekabrde 36.\n\n[promedia.report](https://promedia.report/) baş saifesiniñ noyabr ve dekabrde oquyıcı sayısı aman-aman aynı oldı: 181 ve 179.\n\n---\n\n*Google Analytics malümatı, 2026 senesi iyül 19 — dekabr 31. Botlarğa beñzegen kirişlerniñ bir qısmı çıqarıldı, amma bazıları qalğan ola bile, onıñ içün bu taqribiy esap. Çeşit aylardaki oquyıcılarnı qoşmaq mümkün degil, çünki aynı insan er ayda kirgen ola bile.*\n\n*ProMedia haberleri, 2027 senesi yanvar 1. Resim: ProMedia.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "urgent": true,
+  "publishAt": "2027-01-01T15:10:00+02:00",
+  "decision": "Andrii Ianitskyi",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T14:16:00+02:00",
+    "quote": "Давай публікуй. … Без черги публікуй, але розсередь тоді всі наступні новини таким чином, щоб вони плюс-мінус рівно один від одного були",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "urgentQuote": "Без черги публікуй, але розсередь тоді всі наступні новини таким чином, щоб вони плюс-мінус рівно один від одного були"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T14:16:00+02:00",
+    "quote": "Давай публікуй. … Без черги публікуй, але розсередь тоді всі наступні новини таким чином, щоб вони плюс-мінус рівно один від одного були",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "shown": "знімок стрічки новин і крива за місяцями, у зверстаному перегляді"
+  }
+}
