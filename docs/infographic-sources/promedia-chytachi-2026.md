@@ -25,3 +25,4 @@
 | Дослідження: липень (з 19-го) 0, серпень 0, вересень 6, жовтень 19, листопад 15, грудень 22 | GA4 через ProMedia Pulse — https://analytics.google.com/ |
 | Вакансії: липень (з 19-го) 3, серпень 5, вересень 9, жовтень 7, листопад 27, грудень 12 | GA4 через ProMedia Pulse — https://analytics.google.com/ |
 | 19.07–31.12.2026 разом: 7686 читачів, 24 323 перегляди; Україна 5102; смартфони 4922; розділ новин 4004; «Таємний Санта» 1779 | GA4 через ProMedia Pulse — https://analytics.google.com/ |
+| Читачі з України: серпень 352, грудень 2830 | GA4 через ProMedia Pulse, `part=countries` — https://analytics.google.com/ |
