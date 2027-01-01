@@ -89,6 +89,18 @@ async function hmacKey(secret) {
   );
 }
 
+// Відбиток поточного пароля в сесії: після зміни чи скидання пароля всі старі сесії перестають діяти
+// (рішення Андрія Яніцького, 01.01.2027). Сам хеш пароля в токен не потрапляє.
+export async function passwordVersion(passwordHash, secret) {
+  const sig = await crypto.subtle.sign("HMAC", await hmacKey(secret), new TextEncoder().encode(`password-version:${passwordHash}`));
+  return base64UrlEncode(new Uint8Array(sig).slice(0, 16));
+}
+
+/** Сесія працівника. user — рядок users з id, role і password_hash. */
+export async function createUserSession(user, secret) {
+  return createSessionToken({ uid: user.id, role: user.role, pv: await passwordVersion(user.password_hash, secret) }, secret);
+}
+
 export async function createSessionToken(payload, secret) {
   const body = { ...payload, exp: Math.floor(Date.now() / 1000) + SESSION_TTL_SECONDS };
   const bodyBytes = new TextEncoder().encode(JSON.stringify(body));
@@ -136,8 +148,11 @@ export async function getCurrentUser(request, env) {
   if (!token) return null;
   const payload = await verifySessionToken(token, env.AUTH_SECRET);
   if (!payload) return null;
-  const user = await env.DB.prepare(
-    "SELECT id, email, name, role FROM users WHERE id = ?"
+  const row = await env.DB.prepare(
+    "SELECT id, email, name, role, password_hash FROM users WHERE id = ?"
   ).bind(payload.uid).first();
-  return user || null;
+  if (!row) return null;
+  const { password_hash, ...user } = row;
+  if (payload.pv !== await passwordVersion(password_hash, env.AUTH_SECRET)) return null;
+  return user;
 }

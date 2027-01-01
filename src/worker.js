@@ -69,9 +69,23 @@ function edgeCacheable(request, url) {
     && !NO_EDGE_CACHE.test(url.pathname);
 }
 
+// Сторінки адмінки не можна вбудувати в чужий сайт (захист від підміни кліків). Для статичних
+// сторінок /admin/* ті самі заголовки задає public/_headers: вони віддаються повз воркер.
+const isAdminPage = (url) => url.pathname === "/admin" || url.pathname.startsWith("/admin/");
+
+function protectAdminPage(response) {
+  const res = new Response(response.body, response);
+  res.headers.set("X-Frame-Options", "SAMEORIGIN");
+  res.headers.set("Content-Security-Policy", "frame-ancestors 'self'");
+  res.headers.set("X-Content-Type-Options", "nosniff");
+  if (!res.headers.has("Referrer-Policy")) res.headers.set("Referrer-Policy", "same-origin");
+  return res;
+}
+
 export default {
   async fetch(request, env, ctx) {
     const url = new URL(request.url);
+    if (isAdminPage(url)) return protectAdminPage(await handleRequest(request, env, ctx, url));
     if (!AUTO_LANGUAGE_HOSTS.has(url.hostname.toLowerCase())) return handleRequest(request, env, ctx, url);
     // Перший візит: відкриваємо мовою браузера (src/lib/autoLanguage.js).
     const languages = siteLanguages(url.hostname.toLowerCase());
