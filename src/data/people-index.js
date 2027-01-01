@@ -14626,6 +14626,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "uliana-bakh",
+    "tag": "Уляна Бах",
+    "aliases": [],
+    "name": {
+      "uk": "Уляна Бах",
+      "en": "Uliana Bakh"
+    },
+    "role": {
+      "uk": "керівниця офісу DIGNITY в Україні",
+      "en": "DIGNITY Country Director in Ukraine",
+      "de": "Landesdirektorin von DIGNITY in der Ukraine"
+    },
+    "summary": {
+      "uk": "Керівниця українського офісу Данського інституту проти катувань DIGNITY, засновниця ініціативи GNIZDO.",
+      "en": "Country Director in Ukraine for DIGNITY, the Danish Institute Against Torture, and founder of the GNIZDO initiative.",
+      "de": "Landesdirektorin von DIGNITY, dem Dänischen Institut gegen Folter, in der Ukraine und Gründerin der Initiative GNIZDO."
+    }
+  },
+  {
     "slug": "uliana-lozan",
     "tag": "Уляна Лозан",
     "aliases": [],
