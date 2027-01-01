@@ -1,0 +1,11 @@
+# «Прозоре Суспільне» (opensuspilne.promedia.report) — витрати НСТУ: вежа «Олівець», приборна панель, бюджет за роками.
+# Лише статичні файли з suspilne-site/public. Бета-версія: сторінка має позначку і noindex, доки цифри не звірить людина.
+# Резервна адреса: promedia-opensuspilne.a-ianitskyi.workers.dev.
+name = "promedia-opensuspilne"
+compatibility_date = "2026-12-01"
+workers_dev = true
+routes = [{ pattern = "opensuspilne.promedia.report", custom_domain = true }]
+
+[assets]
+directory = "./public"
+html_handling = "auto-trailing-slash"
