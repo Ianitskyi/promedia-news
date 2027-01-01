@@ -1,0 +1,59 @@
+{
+  "slug": "anne-applebaum",
+  "group": "intl",
+  "country": "США",
+  "kind": "journalist",
+  "name": {
+    "uk": "Енн Епплбаум",
+    "en": "Anne Applebaum"
+  },
+  "sort": {
+    "uk": "Епплбаум Енн",
+    "en": "Applebaum Anne"
+  },
+  "aliases": [
+    "Енн Епплбом",
+    "Енн Еплбаум"
+  ],
+  "role": {
+    "uk": "американська журналістка й історикиня, штатна авторка The Atlantic",
+    "en": "American journalist and historian, staff writer at The Atlantic"
+  },
+  "summary": {
+    "uk": "Штатна авторка The Atlantic, лауреатка Пулітцерівської премії 2004 року; авторка книжки про Голодомор «Червоний голод».",
+    "en": "Staff writer at The Atlantic and 2004 Pulitzer Prize winner; author of Red Famine, a book on the Holodomor."
+  },
+  "bio": {
+    "uk": "Енн Епплбаум — американська журналістка й історикиня, штатна авторка журналу The Atlantic. Раніше була оглядачкою й членкинею редакційної ради The Washington Post, а в 1988–1991 роках — варшавською кореспонденткою The Economist.\n\n2004 року отримала Пулітцерівську премію за книжку Gulag: A History. Голодомору присвячена її книжка «Червоний голод. Війна Сталіна проти України». 2024 року пані Енн здобула Премію миру німецьких книгарів.\n\n29 грудня 2026 року вона взяла в Києві інтерв'ю в президента України Володимира Зеленського.",
+    "en": "Anne Applebaum is an American journalist and historian, a staff writer at The Atlantic. She was previously a columnist and editorial board member at The Washington Post and, in 1988–1991, Warsaw correspondent for The Economist.\n\nShe won the Pulitzer Prize in 2004 for Gulag: A History. Her book Red Famine: Stalin's War on Ukraine is about the Holodomor. In 2024 she received the Peace Prize of the German Book Trade.\n\nOn 29 December 2026 she interviewed Ukraine's President Volodymyr Zelenskyy in Kyiv."
+  },
+  "facts": [
+    [
+      "Редакція",
+      "The Atlantic"
+    ],
+    [
+      "Нагороди",
+      "Пулітцерівська премія, 2004"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.pulitzer.org/winners/anne-applebaum",
+    "quote": "Anne Applebaum is a columnist and member of the editorial board of The Washington Post."
+  },
+  "sources": [
+    {
+      "title": "The Pulitzer Prizes: Anne Applebaum",
+      "url": "https://www.pulitzer.org/winners/anne-applebaum"
+    },
+    {
+      "title": "Davis Center, Harvard University: Anne Applebaum",
+      "url": "https://daviscenter.fas.harvard.edu/about/people/anne-applebaum"
+    },
+    {
+      "title": "UNITED24 Media: інтерв'ю Зеленського The Atlantic",
+      "url": "https://united24media.com/war-in-ukraine/putin-uses-holiday-ceasefires-to-retain-trumps-support-while-continuing-war-zelenskyy-says-25743"
+    }
+  ],
+  "updated": "2027-01-01"
+}

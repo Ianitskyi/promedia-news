@@ -5594,6 +5594,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anne-applebaum",
+    "tag": "Енн Епплбаум",
+    "aliases": [
+      "Енн Епплбом",
+      "Енн Еплбаум"
+    ],
+    "name": {
+      "uk": "Енн Епплбаум",
+      "en": "Anne Applebaum"
+    },
+    "role": {
+      "uk": "американська журналістка й історикиня, штатна авторка The Atlantic",
+      "en": "American journalist and historian, staff writer at The Atlantic"
+    },
+    "summary": {
+      "uk": "Штатна авторка The Atlantic, лауреатка Пулітцерівської премії 2004 року; авторка книжки про Голодомор «Червоний голод».",
+      "en": "Staff writer at The Atlantic and 2004 Pulitzer Prize winner; author of Red Famine, a book on the Holodomor."
+    }
+  },
+  {
     "slug": "anthony-bellanger",
     "tag": "Ентоні Белланже",
     "aliases": [
