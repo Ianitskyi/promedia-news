@@ -1,0 +1,55 @@
+{
+  "slug": "holovna-redaktorka-usi-online-v-odesi-bilshe-ne-keruie-vydanniam",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude",
+  "reviewedAt": "2027-01-01T14:07:10.505Z",
+  "result": {
+    "plagiarism": [
+      {
+        "fragment": "після припинення фінансування, редакції вдалося відновити роботу та зберегти команду",
+        "likelySource": "https://www.facebook.com/share/p/1Mr671bBf3/",
+        "kind": "close_paraphrase",
+        "fix": "Переказати власною структурою речення"
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Найвища посада при першій згадці",
+        "fragment": "Тетяна Милимко більше не керує",
+        "fix": "Головна редакторка Тетяна Милимко"
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": [],
+    "verdict": "minor_fixes",
+    "summary": "Вигаданих фактів чи хибних цитат немає, заголовок обґрунтований. Є кілька неточностей. Допис звірено за скриншотом редактора.",
+    "factCheck": [
+      {
+        "claim": "Тетяна Милимко більше не керує УСІ Online; «Це рішення було для мене несподіваним»",
+        "status": "confirmed",
+        "evidence": "Дослівно в дописі на скриншоті",
+        "sourceUrl": "https://www.facebook.com/share/p/1Mr671bBf3/",
+        "fix": ""
+      },
+      {
+        "claim": "Хто його ухвалив і чому, вона не уточнила",
+        "status": "doubtful",
+        "evidence": "Видно допис і лише частину коментарів",
+        "sourceUrl": "https://www.facebook.com/share/p/1Mr671bBf3/",
+        "fix": "Писати «У дописі вона не пояснила…»"
+      },
+      {
+        "claim": "Написала слова до пісні «Мій брате», співавторка «Людини»",
+        "status": "doubtful",
+        "evidence": "Укрінформ називає її співавторкою слів лише щодо «Людини»",
+        "sourceUrl": "https://www.ukrinform.ua/rubric-culture/4175114-dzamala-prezentuvala-novu-pisnu-na-slova-odeskoi-poetesi.html",
+        "fix": "«Писала для співачки Джамали»"
+      }
+    ]
+  }
+}
