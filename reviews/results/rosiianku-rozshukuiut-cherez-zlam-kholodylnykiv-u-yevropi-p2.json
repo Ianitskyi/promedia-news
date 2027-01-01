@@ -1,0 +1,133 @@
+{
+  "slug": "rosiianku-rozshukuiut-cherez-zlam-kholodylnykiv-u-yevropi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T22:58:04.593Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Фактичних помилок не знайдено. Заголовок точно передає перше речення The Telegraph. Потрібні невеликі правки: перелік підозр неповний (пропущено участь у злочинній організації), слово «знову» є висновком редакції, а не твердженням The National, до 80 градусів бракує «Цельсія». Сторінки читано через інструмент, який переказує їх або дає короткі цитати, а не через повний текст. Заяву BKA наприкінці грудня в оригіналі не відкрито. Основні зауваження проходу 1 враховано: є грудневе звернення, непідтверджені «Факти» прибрано, групу Z-Pentest названо, DDoSia пояснено, «понад 700» узгоджено з МЗС Франції, близький переказ CERT-EU переписано. Не враховано пораду дати посилання на саме повідомлення BKA. Файл обкладинки переглянуто: холодильні вітрини з м'ясом, сюжету відповідає. Місце зйомки, авторство й погодження фото редактором не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Заголовок «Росіянку розшукують через злам холодильників у Європі, — The Telegraph»",
+        "status": "confirmed",
+        "evidence": "The Telegraph: «A Russian woman is wanted by German police for hacking supermarket fridges across Europe». Формальні підозри в тій самій статті вужчі, і текст новини це пояснює.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/russian-woman-linked-cyber-attack-124147939.html",
+        "fix": ""
+      },
+      {
+        "claim": "Подекуди температуру підняли до 80 градусів",
+        "status": "confirmed",
+        "evidence": "The Telegraph: «in some cases to as much as 80C». CERT-EU і SentinelOne температури не називають, тому атрибуція газеті обов'язкова.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/russian-woman-linked-cyber-attack-124147939.html",
+        "fix": "«За даними газети, подекуди температуру підняли до 80 градусів Цельсія»."
+      },
+      {
+        "claim": "Наприкінці грудня 2026-го поліція знову розповіла про підозрювану",
+        "status": "doubtful",
+        "evidence": "Дата правильна: The National пише про заяву BKA в четвер (31 грудня), Blick повідомив про розшук 30 грудня. Але жоден із них не каже, що звернення повторне. «Знову» — висновок із липневого оголошення на EU Most Wanted.",
+        "sourceUrl": "https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/",
+        "fix": "«Наприкінці грудня 2026-го Федеральне відомство кримінальної поліції Німеччини [виступило із заявою про підозрюваних](https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/)»."
+      },
+      {
+        "claim": "Її підозрюють у сприянні комп'ютерному саботажу та роботі злочинного онлайн-майданчика",
+        "status": "doubtful",
+        "evidence": "Названі підозри правильні, але перелік неповний: в оголошенні в полі «злочин» стоїть участь у злочинній організації. Майданчик — торговельний. Ті самі три підозри називає The Telegraph.",
+        "sourceUrl": "https://eumostwanted.eu/evstratova-olga",
+        "fix": "«Її [підозрюють](https://eumostwanted.eu/evstratova-olga) в участі у злочинній організації, сприянні комп'ютерному саботажу та роботі злочинного торговельного онлайн-майданчика»."
+      },
+      {
+        "claim": "Імовірна участь у NoName057(16), удосконалення DDoSia, можливе перебування в Москві",
+        "status": "confirmed",
+        "evidence": "EU Most Wanted: підозрюють як одну з центральних учасниць і в оптимізації DDoSia; є ознаки, що вона може бути в Москві.",
+        "sourceUrl": "https://eumostwanted.eu/evstratova-olga",
+        "fix": ""
+      },
+      {
+        "claim": "Оголошення з'явилося в липні 2025 року, холодильників у ньому немає",
+        "status": "confirmed",
+        "evidence": "Сторінку опубліковано 16 липня 2025 року, про холодильні системи не згадано.",
+        "sourceUrl": "https://eumostwanted.eu/evstratova-olga",
+        "fix": ""
+      },
+      {
+        "claim": "23 роки",
+        "status": "confirmed",
+        "evidence": "Вік називають The Telegraph і Blick.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/russian-woman-linked-cyber-attack-124147939.html",
+        "fix": ""
+      },
+      {
+        "claim": "Понад 115 магазинів щонайменше в семи країнах",
+        "status": "confirmed",
+        "evidence": "CERT-EU: понад 115 магазинів у семи країнах, 2–3 листопада. SentinelOne згадує й інші країни, тож «щонайменше» доречне.",
+        "sourceUrl": "https://cert.europa.eu/publications/threat-intelligence/cb26-12",
+        "fix": ""
+      },
+      {
+        "claim": "Відповідальність узяли NoName057(16) і Z-Pentest, незалежного підтвердження немає",
+        "status": "confirmed",
+        "evidence": "SentinelOne наводить заяви від імені обох груп і зазначає, що їх незалежно не підтверджено.",
+        "sourceUrl": "https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/",
+        "fix": ""
+      },
+      {
+        "claim": "Франція приписала жовтневі атаки Ірану; постраждали понад 700 магазинів",
+        "status": "confirmed",
+        "evidence": "МЗС Франції: «plus de 700 sites de la grande distribution en France», ніч з 11 на 12 жовтня, контролери холодильників супермаркетів. CERT-EU і міністр економіки говорять про приблизно 700, але посилання веде на МЗС, тож «понад 700» правильне.",
+        "sourceUrl": "https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france",
+        "fix": ""
+      },
+      {
+        "claim": "Перші заявлені атаки NoName057(16) — на українські медіа, зокрема Zaxid.net, у березні 2022 року",
+        "status": "confirmed",
+        "evidence": "SentinelOne: «March 2022 DDoS attacks on Ukraine news and media websites Zaxid, Fakty UA, and others».",
+        "sourceUrl": "https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Ольга Євстратова ймовірно належить; Вона ймовірно вдосконалювала",
+        "problem": "Вставне слово «ймовірно» не виділено комами.",
+        "fix": "«Ольга Євстратова, ймовірно, належить…»; «Вона, ймовірно, вдосконалювала…»"
+      },
+      {
+        "fragment": "Оголошення про розшук з'явилося ще в липні 2025 року",
+        "problem": "Не сказано, яке саме оголошення, а далі йдеться про нову заяву.",
+        "fix": "«Оголошення про розшук на сайті EU Most Wanted з'явилося ще в липні 2025 року, і про холодильники в ньому не йдеться»."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "знову розповіла про підозрювану",
+        "fix": "Якщо вдасться відкрити заяву на bka.de, дати посилання на неї замість The National і перевірити, чи згадано там холодильники. Якщо ні, лишити The National."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "/img/news/kholodylni-vitryny-supermarket-almere.jpg",
+        "fix": "У наданих матеріалах немає підтвердження, що редактор погодив саме це фото. Якщо погодження немає, отримати його до публікації: без нього це обов'язкова правка."
+      },
+      {
+        "rule": "Географічний контекст заголовків",
+        "fragment": "Росіянку розшукують через злам холодильників у Європі",
+        "fix": "У перекладах назвати, хто розшукує: «Germany seeks Russian woman over hacking of supermarket fridges across Europe — The Telegraph»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Після пояснення DDoSia додати: «Холодильники ж вивели з ладу, змінивши їхні налаштування».",
+        "why": "Читач може вирішити, що холодильники зламали цією програмою. CERT-EU і SentinelOne описують зміну налаштувань температури. Водночас The Telegraph називає DDoSia інструментом цих атак, тож речення дати з посиланням на CERT-EU. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Росіянку розшукують через злам холодильників у Європі, — The Telegraph",
+      "Німеччина розшукує росіянку через злам холодильників, — The Telegraph"
+    ],
+    "illustration": []
+  }
+}
