@@ -1,0 +1,84 @@
+{
+  "slug": "khto-trymaie-oboronu-vid-rosiiskykh-manipuliatsii-v-ukraini",
+  "title": "Хто тримає оборону від російських маніпуляцій в Україні, — SIPRI",
+  "excerpt": "Дослідниця Стокгольмського інституту миру порівняла досвід України й Грузії.",
+  "bodyMd": "Україна порівняно стійка до російських інформаційних маніпуляцій значною мірою завдяки громадянському суспільству. Державні комунікації теж важливі, але основа протидії — не вони.\n\nІнформаційними маніпуляціями дослідники називають навмисні скоординовані дії, що загрожують демократичним процесам.\n\nДо висновку про роль громадянського суспільства [дійшла](https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine) **Цзяї Чжоу** (Jiayi Zhou), старша дослідниця Стокгольмського міжнародного інституту дослідження миру (SIPRI), у звіті, що вийшов у грудні 2026 року. ==«Громадянське суспільство є справжнім хребтом протидії» маніпуляціям==, пише вона. Воно ж змушує державу бути підзвітною. Серед прикладів у звіті — StopFake, «Детектор медіа» та InformNapalm.\n\nДругий приклад у звіті — Грузія, на яку Росія напала 2008 року. Там закони проти іноземного втручання влада обернула проти опозиції, незалежних журналістів і громадських організацій. Внутрішні загрози для грузинської демократії тепер, на думку авторки, більші за зовнішні.\n\nЧерез воєнний стан Україна відступила від частини зобов'язань щодо свободи слова. Демократичні принципи важливо зберегти або відновити після війни, наголошує пані Цзяї.\n\nЩо вона радить:\n\n- боротися з мережами, які поширюють маніпуляції, та їхніми грошима, а не обмежувати політичні погляди;\n- збільшити підтримку громадянського суспільства з боку ЄС, бо США скоротили закордонну допомогу;\n- залучити Україну до європейських регуляторних органів ще до вступу в ЄС, зокрема до Європейської ради з медіапослуг.\n\nВодночас про те, як маніпуляції справді впливають на людей, відомо менше, ніж про те, як їх поширюють, визнає дослідниця.\n\n---\n\n*Обкладинка дослідження SIPRI про Грузію й Україну. Зображення: SIPRI.*\n\n*За матеріалами SIPRI.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "дезінформація",
+    "дослідження",
+    "Росія"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v2",
+  "cover": {
+    "url": "/img/news/sipri-fimi-georgia-ukraine.jpg",
+    "sourceUrl": "https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf",
+    "licence": "обкладинка дослідження, про яке новина",
+    "alt": "Обкладинка дослідження SIPRI про інформаційні маніпуляції, втручання й війну",
+    "caption": {
+      "uk": "Обкладинка дослідження SIPRI про Грузію й Україну. Зображення: SIPRI.",
+      "en": "Cover of the SIPRI study on Georgia and Ukraine. Image: SIPRI.",
+      "crh": "SIPRI-niñ Gürcistan ve Ukrayina aqqındaki tedqiqatınıñ qapağı. Resim: SIPRI."
+    },
+    "altEn": "Cover of the SIPRI study on information manipulation, interference and warfare",
+    "altCrh": "SIPRI-niñ malümat manipulâtsiyaları, qarışuv ve cenk aqqındaki tedqiqatınıñ qapağı"
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«порівняно стійка до російських інформаційних маніпуляцій» — с. 27–31 звіту: https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine; «зокрема до Європейської ради з медіапослуг» — с. 32, https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Думку авторки подано як думку: «на думку авторки, більші за зовнішні»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Прочитано сам звіт: https://www.sipri.org/sites/default/files/2026-12/1226_fimi_0.pdf"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, навіщо Грузія: «Грузія, на яку Росія напала 2008 року»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Ім'я звірено зі звітом: «**Цзяї Чжоу** (Jiayi Zhou)»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Одна коротка цитата у власному перекладі: «Громадянське суспільство є справжнім хребтом протидії»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«Хто тримає оборону» — у тексті: «значною мірою завдяки громадянському суспільству», https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine"
+    }
+  ],
+  "titleEn": "Who holds the line against Russian manipulation in Ukraine: SIPRI study",
+  "excerptEn": "A researcher at the Stockholm peace institute compared the experience of Ukraine and Georgia.",
+  "bodyMdEn": "Ukraine is relatively resilient to Russian information manipulation largely thanks to civil society. Government communications matter too, but they are not the foundation of the response.\n\nInformation manipulation here means intentional, coordinated behaviour that threatens democratic processes.\n\nThe conclusion about civil society's role was [reached](https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine) by **Jiayi Zhou**, a senior researcher at the Stockholm International Peace Research Institute (SIPRI), in a report published in December 2026. ==Civil society “forms the true backbone” of efforts to counter manipulation, she writes==. It also holds the state to account. The report's examples include StopFake, Detector Media and InformNapalm.\n\nThe report's other case is Georgia, which Russia attacked in 2008. There the authorities turned laws against foreign interference on the opposition, independent journalists and NGOs. In the author's view, internal threats to Georgian democracy are now greater than external ones.\n\nUnder martial law Ukraine has derogated from some of its freedom of speech obligations. It is important to preserve democratic principles or restore them after the war, Ms Zhou stresses.\n\nHer advice:\n\n- target the networks that spread manipulation and their money rather than restrict political views;\n- increase EU support for civil society, since the US has cut foreign aid;\n- bring Ukraine into European regulatory bodies before it joins the EU, including the European Board for Media Services.\n\nAt the same time, less is known about how manipulation actually affects people than about how it is spread, the researcher acknowledges.\n\n---\n\n*Cover of the SIPRI study on Georgia and Ukraine. Image: SIPRI.*\n\n*Based on materials from SIPRI.*\n\n*This text was generated automatically to a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinada Rusiye manipulâtsiyalarına qarşı kim tura, — SIPRI",
+  "excerptCrh": "Stokgolm barışıq institutınıñ tedqiqatçısı Ukrayina ve Gürcistannıñ tecribesini qıyasladı.",
+  "bodyMdCrh": "Ukrayina Rusiyeniñ malümat manipulâtsiyalarına qarşı nisbeten dayanıqlı, ve bu, çoqusı vatandaşlar cemiyeti sayesindedir. Devlet kommunikatsiyaları da müim, amma qarşı areketniñ temeli olar degil.\n\nTedqiqatçılar malümat manipulâtsiyaları dep demokratik ceryanlarğa telüke doğurğan qastlı ve uyğunlaştırılğan areketlerni adlandıralar.\n\nVatandaşlar cemiyetiniñ rolü aqqındaki neticege Stokgolm halqara barışıq tedqiqatı institutınıñ (SIPRI) büyük tedqiqatçısı **Jiayi Zhou** 2026 senesi dekabrde çıqqan esabatında [keldi](https://www.sipri.org/publications/2026/other-publications/information-manipulation-interference-and-warfare-lessons-georgia-and-ukraine). ==O, vatandaşlar cemiyetini manipulâtsiyalarğa qarşı areketniñ aqiqiy omurğası dep adlandıra==. Bu cemiyet devletni de esap bermege mecbur ete. Esabattaki misaller arasında StopFake, «Detektor media» ve InformNapalm bar.\n\nEsabattaki ekinci misal — 2008 senesi Rusiye ücüm etken Gürcistan. Anda akimiyet çetel qarışuvına qarşı qanunlarnı muhalefetke, mustaqil gazetecilerge ve cemaat teşkilâtlarına qarşı qullandı. Müellifniñ fikrine köre, Gürcistan demokratiyası içün ğayrı içki telükeler tış telükelerden büyükçe.\n\nArbiy vaziyet sebebinden Ukrayina söz serbestligi boyunca mecburiyetleriniñ bir qısmından çekildi. Demokratik printsiplerni saqlap qalmaq ya da cenkten soñ ğayrıdan tiklemek müim, dep qayd ete Jiayi hanım.\n\nOnıñ tevsiyeleri:\n\n- siyasiy baqışlarnı sıñırlamaq degil, manipulâtsiyalarnı darqatqan ağlarnen ve olarnıñ paralarınen küreşmek;\n- AB tarafından vatandaşlar cemiyetiniñ desteklenmesini arttırmaq, çünki AQŞ çetel yardımını qısqarttı;\n- Ukrayinanı AB-ge kirgenine qadar Avropa tertiplev organlarına, cümleden Avropa mediya hızmetleri şurasına celp etmek.\n\nAynı vaqıtta manipulâtsiyalar insanlarğa aqiqatta nasıl tesir etkeni olarnıñ nasıl darqatılğanından azca belli, dep tanıy tedqiqatçı.\n\n---\n\n*SIPRI-niñ Gürcistan ve Ukrayina aqqındaki tedqiqatınıñ qapağı. Resim: SIPRI.*\n\n*SIPRI materialları esasında.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "urgent": true,
+  "publishAt": "2027-01-01T14:45:00+02:00",
+  "decision": "Andrii Ianitskyi",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T11:19:00+02:00",
+    "quote": "Все публікуй без черги з інтервалом 30 хв",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "urgentQuote": "Все публікуй без черги з інтервалом 30 хв"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-01T11:19:00+02:00",
+    "quote": "Все публікуй без черги з інтервалом 30 хв",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "shown": "обкладинка дослідження, у зверстаному перегляді, посилання надіслано 01.01.2027"
+  }
+}
