@@ -1,0 +1,55 @@
+{
+  "slug": "u-frantsii-vykraly-dani-mazhe-157-tysiach-vlasnykiv-presovykh-akauntiv",
+  "title": "У Франції викрали дані майже 157 тисяч користувачів системи посвідчень преси",
+  "excerpt": "Підозрюваному 19 років, його судитимуть у лютому. Видачу посвідчень зупинили.",
+  "bodyMd": "У Франції хакерська атака на комісію, яка видає журналістам посвідчення преси, зачепила 156 839 акаунтів. Підозрюваного, 19-річного чоловіка, судитимуть у Парижі 11 лютого.\n\nКомісія виявила злам 21 грудня й того ж дня [закрила доступ до своєї онлайн-платформи](https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/). Викрали імена, контакти й фотографії. Банківських даних атака не торкнулася. Серед постраждалих є журналісти на пенсії та люди, які посвідчення так і не отримали.\n\nПідозрюваного [затримали 22 грудня в місті Тур](https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-afp-e44b692142ac8e1d449d5b225722a59c3f6c5778). За версією прокуратури Парижа, він [виклав базу на форумі кіберзлочинців](https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/).\n\nСистема комісії не працюватиме, доки не завершиться перевірка безпеки, тому ==оформлення й поновлення посвідчень затримується==. Комісія просить журналістів остерігатися фішингу та перевіряти через знайомі контакти, хто саме їм пише чи телефонує.\n\n«Репортери без кордонів» [попереджають](https://rsf.org/en/france-rsf-takes-legal-action-over-theft-journalists-personal-data-and-doxxing-following-suspected), що через витік журналістам можуть погрожувати, а фізичних нападів теж не можна виключити. Організація радить змінити паролі, увімкнути двофакторну автентифікацію і зберігати докази погроз. Вона подає власну заяву до правоохоронців.\n\n---\n\n*Логотип французької Комісії з посвідчень професійних журналістів. Зображення: CCIJP.*\n\n*За матеріалами Комісії з посвідчень професійних журналістів, AFP і «Репортерів без кордонів».*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Франція",
+    "Репортери без кордонів",
+    "цифрова безпека"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v1",
+  "cover": {
+    "url": "/img/news/ccijp-logo.jpg",
+    "sourceUrl": "https://ccijp.fr/",
+    "licence": "логотип організації, про яку новина",
+    "alt": "Логотип французької комісії, яка видає посвідчення преси",
+    "caption": {
+      "uk": "Логотип французької Комісії з посвідчень професійних журналістів. Зображення: CCIJP."
+    }
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«156 839 акаунтів» — https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/; «судитимуть у Парижі 11 лютого» — https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/; «затримали 22 грудня» — https://www.boursedirect.fr/fr/actualites/categorie/police-et-justice/un-suspect-interpelle-pour-la-cyberattaque-de-la-commission-de-la-carte-de-presse-afp-e44b692142ac8e1d449d5b225722a59c3f6c5778"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Провину не встановлено: «За версією прокуратури Парижа, він»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Обидва комюніке — із сайту комісії: https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/ , https://ccijp.fr/vol-de-donnees-la-commission-de-la-carte-didentite-des-journalistes-salue-la-rapidite-des-investigations-et-renouvelle-son-appel-a-la-vigilance/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, що за комісія: «яка видає журналістам посвідчення преси»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Ім'я підозрюваного не наводимо: «Підозрюваного, 19-річного чоловіка»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказано своїми словами: «Викрали імена, контакти й фотографії»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«майже 157 тисяч користувачів» — 156 839 акаунтів, https://ccijp.fr/la-commission-de-la-carte-de-presse-victime-dune-cyberattaque-ayant-entraine-le-vol-de-donnees-personnelles/"
+    }
+  ]
+}

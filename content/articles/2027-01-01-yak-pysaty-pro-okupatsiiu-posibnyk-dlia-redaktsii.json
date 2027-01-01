@@ -1,0 +1,60 @@
+{
+  "slug": "yak-pysaty-pro-okupatsiiu-posibnyk-dlia-redaktsii",
+  "title": "Не питайте «Чому ви не виїхали?». Як писати про окупацію",
+  "excerpt": "Internews Ukraine зібрала для редакцій поради, словник термінів і чеклісти.",
+  "bodyMd": "Не питати людину, чому вона не виїхала з окупації, радить журналістам [посібник](https://internews.ua/opportunity/yak-visvitlyuvati-dosvid-okupaciyi-vimushenogo-peremishchennya-ta-reintegraciyi) організації Internews Ukraine. Ще одна порада: не згадувати в заголовках про злочини, що їхній учасник — переселенець.\n\nЙого уклала журналістка NV **Олександра Горчинська**. Посібник [радить](https://en.detector.media/post/how-to-cover-life-under-occupation-without-stereotypes-detector-media-presents-research-and-new-guidelines):\n\n- відрізняти вимушені контакти з окупаційною владою заради виживання від свідомої співпраці;\n- розповідати про тихий спротив так, щоб не наражати людей на небезпеку;\n- дозволяти співрозмовникам самим обирати місце розмови й припиняти її будь-коли;\n- повністю приховувати особу джерел на окупованих територіях, відкладати публікацію і видаляти метадані.\n\nЄ в ньому також словник термінів, поради для інтерв'ю та чеклісти для перевірки тексту перед виходом.\n\nОкупація дедалі рідше стає головною темою українських новин. ==2022 року їй було присвячено 51,5% публікацій, де її згадували, а 2025-го — 21,1%==, показало дослідження «Детектора медіа». Жителі окупованих територій у таких текстах здебільшого постають не учасниками подій, а тими, з ким щось відбувається.\n\n---\n\n*Олександра Горчинська, авторка посібника. Фото: зі сторінки Олександри Горчинської у Facebook.*\n\n*За матеріалами Internews Ukraine і «Детектора медіа».*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Internews Ukraine",
+    "Олександра Горчинська"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v1",
+  "cover": {
+    "url": "/img/news/horchynska-oblozhka.jpg",
+    "sourceUrl": "https://www.facebook.com/photo.php?fbid=26488754297414477",
+    "licence": "фото з публічної сторінки у Facebook, уже є в досьє",
+    "alt": "Журналістка Олександра Горчинська",
+    "caption": {
+      "uk": "Олександра Горчинська, авторка посібника. Фото: зі сторінки Олександри Горчинської у Facebook."
+    }
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Поради й «51,5%» / «21,1%» — https://en.detector.media/post/how-to-cover-life-under-occupation-without-stereotypes-detector-media-presents-research-and-new-guidelines; посібник — https://internews.ua/opportunity/yak-visvitlyuvati-dosvid-okupaciyi-vimushenogo-peremishchennya-ta-reintegraciyi"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Цифри подано з джерелом: «було присвячено 51,5% публікацій, де її згадували»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Посилання на сам посібник: https://internews.ua/opportunity/yak-visvitlyuvati-dosvid-okupaciyi-vimushenogo-peremishchennya-ta-reintegraciyi"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, навіщо він: «Окупація дедалі рідше стає головною темою українських новин»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«журналістка NV **Олександра Горчинська**» — звірити ще раз на сторінці посібника"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Поради переказано: «відрізняти вимушені контакти з окупаційною владою»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«Чому ви не виїхали?» — порада з посібника за https://en.detector.media/post/how-to-cover-life-under-occupation-without-stereotypes-detector-media-presents-research-and-new-guidelines"
+    }
+  ],
+  "lintExceptions": [
+    {
+      "rule": "brand-tag",
+      "why": "Хибне спрацювання: «Громадське радіо» і «Громадське» — різні медіа; міжнародна Internews і українська Internews Ukraine — різні організації."
+    }
+  ]
+}

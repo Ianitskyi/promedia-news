@@ -1,0 +1,60 @@
+{
+  "slug": "hromadske-radio-povernulosia-v-efir-dnipra",
+  "title": "«Громадське радіо» повернулося в ефір Дніпра",
+  "excerpt": "Запуск затримали обстріли: через них було складно змонтувати обладнання.",
+  "bodyMd": "«Громадське радіо» 24 грудня [почало мовити в Дніпрі на частоті 94,4 FM](https://hromadske.radio/news/2026/12/24/dnipro-vmykay-hromadske-radio-rozpochynaiemo-movlennia-na-94-4-fm). Раніше станцію вже можна було слухати в місті на УКХ, але той ефір зник кілька років тому.\n\nЗапустилися не одразу: через обстріли й брак техніків було складно змонтувати обладнання. «Не просто було нам почати мовлення через безпекові складнощі», — [каже](https://hromadske.radio/news/2026/12/24/dnipro-stane-opornoiu-tochkoiu-hromadskoho-radio-dlia-movlennia-na-skhodi-ta-pivdni) голова правління та програмна директорка радіо **Тетяна Курманова**.\n\nЧастоту станція виграла 30 вересня на конкурсі Національної ради з питань телебачення і радіомовлення. Перед тим вона майже два роки не подавалася на конкурси, бо бракувало грошей. Передавач купили партнери, запуск підтримав проєкт організації Internews.\n\nБільшу частину бюджету радіо становлять гранти, власні доходи — понад 20%. Фінансування, за словами пані Тетяни, вистачить на найближчі місяці.\n\n==Дніпро має стати опорною точкою радіо на сході й півдні==: в ефірі обіцяють більше місцевих голосів та експертів. Станція вже мовить у Нікополі, Херсоні, Миколаєві, Сумах і Чернігові. Наступна на черзі — Нова Водолага на Харківщині, частота 89,8 FM.\n\n---\n\n*Оголошення про початок мовлення у Дніпрі. Зображення: «Громадське радіо».*\n\n*За матеріалами «Громадського радіо».*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "Громадське радіо",
+    "Нацрада"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v1",
+  "cover": {
+    "url": "/img/news/hromadske-radio-dnipro-944.jpg",
+    "sourceUrl": "https://hromadske.radio/news/2026/12/24/dnipro-vmykay-hromadske-radio-rozpochynaiemo-movlennia-na-94-4-fm",
+    "licence": "зображення медіа, про яке новина",
+    "alt": "Напис «Дніпро, вмикай Громадське радіо! 94,4 FM» на тлі краєвиду Дніпра",
+    "caption": {
+      "uk": "Оголошення про початок мовлення у Дніпрі. Зображення: «Громадське радіо»."
+    }
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«94,4 FM», «30 вересня» — https://hromadske.radio/news/2026/12/24/dnipro-vmykay-hromadske-radio-rozpochynaiemo-movlennia-na-94-4-fm; УКХ, обстріли, 89,8 FM — https://hromadske.radio/news/2026/12/24/dnipro-stane-opornoiu-tochkoiu-hromadskoho-radio-dlia-movlennia-na-skhodi-ta-pivdni"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Плани подано як плани: «в ефірі обіцяють більше місцевих голосів»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Обидва джерела — сайт самого радіо: https://hromadske.radio/news/2026/12/24/dnipro-vmykay-hromadske-radio-rozpochynaiemo-movlennia-na-94-4-fm , https://hromadske.radio/news/2026/12/24/dnipro-stane-opornoiu-tochkoiu-hromadskoho-radio-dlia-movlennia-na-skhodi-ta-pivdni"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, звідки частота: «виграла 30 вересня на конкурсі Національної ради»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Посада з сайту радіо: «голова правління та програмна директорка радіо **Тетяна Курманова**»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Одна пряма цитата з атрибуцією: «Не просто було нам почати мовлення через безпекові складнощі»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«повернулося в ефір Дніпра» — https://hromadske.radio/news/2026/12/24/dnipro-vmykay-hromadske-radio-rozpochynaiemo-movlennia-na-94-4-fm ; у тексті: «почало мовити в Дніпрі на частоті 94,4 FM»"
+    }
+  ],
+  "lintExceptions": [
+    {
+      "rule": "brand-tag",
+      "why": "Хибне спрацювання: «Громадське радіо» і «Громадське» — різні медіа; міжнародна Internews і українська Internews Ukraine — різні організації."
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "slug": "rosiia-vytrachaie-na-propahandu-7-mlrd-yevro-na-rik",
+  "title": "Росія витрачає на пропаганду щонайменше 7 млрд євро на рік, — дослідження",
+  "excerpt": "Найбільші суми йдуть телеканалам, а закордонні операції дедалі частіше оплачують криптовалютою.",
+  "bodyMd": "Росія витрачає на пропаганду й дезінформацію щонайменше близько 7 мільярдів євро на рік, [підрахували](https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/) дослідники Європейського центру протидії гібридним загрозам. Центр працює в Гельсінкі й допомагає країнам ЄС і НАТО.\n\nАвтори застерігають, що оцінка приблизна: витрати російських спецслужб засекречені, і частину джерел дослідники могли пропустити.\n\nЩо вдалося порахувати:\n\n- близько 1,69 млрд євро — субсидії з федерального бюджету традиційним медіа у 2026 році, здебільшого великим телеканалам. Це рекорд;\n- близько 600 млн євро на рік — цифрова пропаганда, яку курує заступник голови адміністрації Путіна Сергєй Кірієнко;\n- близько 200 млн євро — втручання у вибори в Молдові, за оцінкою її влади.\n\n==Таємні операції фінансують через підставні компанії та громадські організації, а закордонні — дедалі частіше криптовалютою.==\n\nДля порівняння: ЄС 2023 року виділив на протидію іноземним маніпуляціям 14,6 млн євро, [пише Радіо Свобода](https://www.rferl.org/a/russia-spending-propaganda-disinformation-nato-eu/33922102.html). «Росія воює з нами й готова витрачати на цю війну серйозні гроші», — сказав виданню співавтор дослідження **Якуб Каленський**.\n\nДослідники радять Заходу не лише реагувати на фейки, а й самому діяти на випередження: підтримувати незалежні медіа та просувати демократичні ідеї, зокрема в Росії. Серед експертів, яких вони опитали, — представники українських Центру протидії дезінформації та СБУ.\n\n---\n\n*Обкладинка дослідження «Голови гідри». Зображення: Hybrid CoE.*\n\n*За матеріалами Hybrid CoE і Радіо Свобода.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "пропаганда",
+    "дезінформація",
+    "Росія",
+    "дослідження"
+  ],
+  "cardStyle": "image",
+  "isImportant": false,
+  "preparedAt": "2027-01-01",
+  "revision": "2027-01-01-v1",
+  "cover": {
+    "url": "/img/news/hybrid-coe-heads-of-the-hydra.jpg",
+    "sourceUrl": "https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/",
+    "licence": "обкладинка дослідження, про яке новина",
+    "alt": "Обкладинка дослідження: старий телевізор із шумом на екрані й сплутані дроти",
+    "caption": {
+      "uk": "Обкладинка дослідження «Голови гідри». Зображення: Hybrid CoE."
+    }
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«7 мільярдів євро», 1,69 млрд, 600 млн, 200 млн — PDF звіту (с. 5, 13–15), https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/; «14,6 млн євро» — https://www.rferl.org/a/russia-spending-propaganda-disinformation-nato-eu/33922102.html"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "Застереження авторів подано одразу: «оцінка приблизна: витрати російських спецслужб засекречені»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Суми взято з самого звіту: https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено, хто дослідники: «Центр працює в Гельсінкі й допомагає країнам ЄС і НАТО»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "«співавтор дослідження **Якуб Каленський**» — https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Одна пряма цитата: «Росія воює з нами й готова витрачати на цю війну серйозні гроші»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«щонайменше 7 млрд євро на рік» — https://www.hybridcoe.fi/publications/the-heads-of-the-hydra-inside-russias-propaganda-and-disinformation-ecosystem/"
+    }
+  ]
+}
