@@ -1,0 +1,108 @@
+{
+  "slug": "do-300-tysiach-dolariv-sotsialnym-pidpryiemstvam",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T08:28:21.987Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Другий прохід. Усі обов'язкові зауваження першого проходу враховано. Нові й змінені речення звірено з джерелами: усі підтверджено, нових помилок немає. Решту тверджень звірено повторно, розбіжностей не знайдено. Цитат і плагіату немає. Фото переглянуто візуально: відповідає підпису й альт-тексту. Обов'язкових правок немає.",
+    "factCheck": [
+      {
+        "claim": "Європа, Африка на південь від Сахари, Індія або США",
+        "status": "confirmed",
+        "evidence": "Анкета: «Africa (Sub-Saharan), Europe, India, United States». FAQ каже просто «Africa»; у тексті точніше формулювання з анкети.",
+        "sourceUrl": "https://www.tfaforms.com/4887099",
+        "fix": ""
+      },
+      {
+        "claim": "Ідей без пілотного проєкту він не фінансує",
+        "status": "confirmed",
+        "evidence": "«Idea stage or pre-pilot / pre-product stage organizations» — у переліку того, що не підтримують.",
+        "sourceUrl": "https://www.drkfoundation.org/apply/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Не підтримує організацій, які лише проводять дослідження або займаються переважно адвокацією чи інформаційними кампаніями",
+        "status": "confirmed",
+        "evidence": "«Organizations primarily focused on awareness, advocacy, policy change, or field-building campaigns»; «sole focus on the development of research». Розрізнення «лише» / «переважно» передано правильно.",
+        "sourceUrl": "https://www.drkfoundation.org/apply/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Не підходять LLC (товариства з обмеженою відповідальністю), партнерства та інвестиційні фонди",
+        "status": "confirmed",
+        "evidence": "«S-Corps, Partnerships (LPs or LLPs), LLCs, or investment funds». Перелік неповний (немає S-Corps), але суті це не змінює.",
+        "sourceUrl": "https://www.drkfoundation.org/apply/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Заявок, надісланих електронною поштою, фонд не розглядає",
+        "status": "confirmed",
+        "evidence": "«We do not review or consider applications submitted by email».",
+        "sourceUrl": "https://www.drkfoundation.org/apply/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "News Literacy Project засновано 2008 року, фонд підтримав її торік",
+        "status": "confirmed",
+        "evidence": "Сторінка організації: рік заснування — 2008, «YEAR DRK FUNDED 2026».",
+        "sourceUrl": "https://www.drkfoundation.org/organization/news-literacy-project/",
+        "fix": ""
+      },
+      {
+        "claim": "Віковий орієнтир має винятки",
+        "status": "confirmed",
+        "evidence": "«this is not a strict requirement or eligibility cutoff».",
+        "sourceUrl": "https://www.drkfoundation.org/apply/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "До 300 тисяч доларів на три роки; 8–10 тижнів перший етап",
+        "status": "confirmed",
+        "evidence": "«up to $300,000 USD… over a three-year period»; «on average 8-10 weeks».",
+        "sourceUrl": "https://www.drkfoundation.org/apply/overview/",
+        "fix": ""
+      },
+      {
+        "claim": "З майже 3 тисяч заявок на рік не більш як 20",
+        "status": "confirmed",
+        "evidence": "«nearly 3,000 applications every year»; «up to a total of 20 organizations every year».",
+        "sourceUrl": "https://www.drkfoundation.org/apply/faq/",
+        "fix": ""
+      },
+      {
+        "claim": "Майже 25 років, понад 280 організацій",
+        "status": "confirmed",
+        "evidence": "«For almost 25 years»; «more than 280 organizations».",
+        "sourceUrl": "https://www.drkfoundation.org/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис до фото: Ендовер, 5 грудня 2022 року, CJ Gunther",
+        "status": "confirmed",
+        "evidence": "Метадані файлу: 2022:12:05, ANDOVER, CJ GUNTHER; опис на сторінці фонду називає Andover High School.",
+        "sourceUrl": "https://www.drkfoundation.org/organization/news-literacy-project/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "До 300 тисяч доларів соціальним підприємствам: без дедлайну",
+      "До 300 тисяч доларів молодим соціальним організаціям: без дедлайну"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Залишити запропоновану обкладинку; додаткові ілюстрації не потрібні. Погодження цього фото редактором із наданих матеріалів не видно — його слід отримати перед публікацією.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.drkfoundation.org/organization/news-literacy-project/"
+      }
+    ]
+  }
+}
