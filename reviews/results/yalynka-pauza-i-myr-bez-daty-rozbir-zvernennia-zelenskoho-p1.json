@@ -1,0 +1,78 @@
+{
+  "slug": "yalynka-pauza-i-myr-bez-daty-rozbir-zvernennia-zelenskoho",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T14:00:44.949Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Переказ вірний: усі думки, приписані авторці, є в дописі на скриншоті, обидві її прямі цитати дослівні, цитати президента збігаються з текстом звернення. Правки: прибрати вигадану зв'язку «Тому», повернути «мабуть», точніше сказати про економіку, датувати посаду авторки. Допис у Facebook і YouTube не відкривалися, допис звірено за скриншотом.",
+    "factCheck": [
+      {
+        "claim": "«Тому ця промова, на її думку, …»",
+        "status": "doubtful",
+        "evidence": "У дописі «І, мабуть, головна ідея…»; причинного «тому» немає",
+        "sourceUrl": "https://www.facebook.com/share/1KWNWpHvBV/",
+        "fix": "«А головна ідея промови, припускає вона, …»"
+      },
+      {
+        "claim": "«очолювала відділ PR і комунікацій українського OTP Bank»",
+        "status": "doubtful",
+        "evidence": "Довідник підтверджує посаду, але записи 2010–2011 років",
+        "sourceUrl": "https://prdirectoryukraine.com.ua/en/node/13",
+        "fix": "Показати, що це минула посада"
+      },
+      {
+        "claim": "Розділ про Європу",
+        "status": "doubtful",
+        "evidence": "Думка збігається з дописом, але частина речень без атрибуції",
+        "sourceUrl": "https://www.facebook.com/share/1KWNWpHvBV/",
+        "fix": "Додати «на думку», «вважає вона»"
+      },
+      {
+        "claim": "Наслідки війни для економіки й демографії",
+        "status": "doubtful",
+        "evidence": "Думку передано вірно, але президент побіжно згадував підтримку й пенсії",
+        "sourceUrl": "https://www.president.gov.ua/news/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-108061",
+        "fix": "«немає розмови про…»"
+      },
+      {
+        "claim": "Цитати президента про паузу та «до миру»",
+        "status": "confirmed",
+        "evidence": "Дослівно збігаються",
+        "sourceUrl": "https://www.president.gov.ua/news/novorichne-privitannya-prezidenta-ukrayini-volodimira-zelens-108061",
+        "fix": ""
+      },
+      {
+        "claim": "П'ять мотивів за роками",
+        "status": "confirmed",
+        "evidence": "Усі пункти й застереження «моє узагальнення» є в дописі",
+        "sourceUrl": "https://www.facebook.com/share/1KWNWpHvBV/",
+        "fix": "Уточнити, що це рік, з яким вітав президент"
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "Президент почав не з переговорів чи успіхів на фронті, а з новорічних ялинок",
+        "likelySource": "Допис авторки",
+        "kind": "close_paraphrase",
+        "fix": "Додати атрибуцію"
+      }
+    ],
+    "style": [
+      {
+        "fragment": "закликав бути сильними … весь час бути сильними",
+        "problem": "Повтор",
+        "fix": "«показувати силу»"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Ялинка, пауза і мир без дати. Розбір новорічного звернення Зеленського"
+    ],
+    "illustration": []
+  }
+}
