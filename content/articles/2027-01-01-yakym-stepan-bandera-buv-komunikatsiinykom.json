@@ -23,7 +23,9 @@
       "uk": "Перша шпальта тижневика The Warsaw Weekly від 22 листопада 1935 року зі звітом «Українці перед окружним судом». Фото: скан Ягеллонської цифрової бібліотеки, суспільне надбання.",
       "en": "Front page of The Warsaw Weekly of 22 November 1935 with the report \"Ukrainians on trial in District Court\". Photo: scan by the Jagiellonian Digital Library, public domain.",
       "crh": "The Warsaw Weekly haftalığınıñ «Ukrainler okrug mahkemesi ögünde» akâyesi ile 1935 senesi 22 noyabrdeki birinci saifesi. Fotoresim: Yagellon raqamlı kitaphanesiniñ skanı, umumiy mülk."
-    }
+    },
+    "altEn": "Front page of The Warsaw Weekly of 22 November 1935 with the headline Ukrainians on trial in District Court",
+    "altCrh": "The Warsaw Weekly haftalığınıñ 1935 senesi 22 noyabrdeki birinci saifesi, Ukrainians on trial in District Court sarlavhası ile"
   },
   "relatedMediaIds": [],
   "decision": "Andrii Ianitskyi",
@@ -32,7 +34,7 @@
   "tts": false,
   "publishAt": "2027-01-01T07:00:00+02:00",
   "weekendOk": false,
-  "revision": "2026-12-30-horyzontalnyi-portret",
+  "revision": "2026-12-30-horyzontalnyi-portret-qa-0101",
   "preparedAt": "2026-12-05",
   "lintExceptions": [
     {
