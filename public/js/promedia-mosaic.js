@@ -40,7 +40,12 @@
       }
       const width = grid.clientWidth;
       if (!width) continue;
-      const gap = 20, columns = 3, lane = (width - gap * (columns - 1)) / columns;
+      // Плитка статей на головній займає дві колонки, третя — стрічка новин (src/lib/frontFeed.js).
+      const side = grid.classList.contains("front-articles") ? document.querySelector(".front-side") : null;
+      const news = side ? [...side.querySelectorAll(".front-more .feed-lead-item")] : [];
+      for (const el of side ? [...cells, ...side.querySelectorAll(".front-cut")] : []) el.classList.remove("front-cut");
+      const room = side ? side.getBoundingClientRect().bottom - grid.getBoundingClientRect().top : Infinity;
+      const gap = 20, columns = side ? 2 : 3, lane = (width - gap * (columns - 1)) / columns;
       const heights = Array(columns).fill(0);
       grid.classList.add("mosaic-active");
       // One column per card: varying heights create the mosaic without spanning
@@ -54,6 +59,8 @@
       }
       cells.forEach(cell => {
         const top = Math.min(...heights);
+        // Статей більше, ніж новин праворуч, — зайві не показуємо, щоб колонки закінчувалися разом.
+        if (top > room - 150) { cell.classList.add("front-cut"); return; }
         if (cell !== promo && promo && lastPromoTop !== null && top - lastPromoTop >= interval) {
           lastPromoTop = top;
           place(repeatBefore(cell));
@@ -62,6 +69,12 @@
         place(cell);
       });
       grid.style.height = Math.max(0, Math.max(...heights) - gap) + "px";
+      if (side) {
+        const bottom = grid.getBoundingClientRect().bottom;
+        const extra = news.filter(item => item.getBoundingClientRect().bottom + 17 > bottom);
+        for (const item of extra) item.classList.add("front-cut");
+        if (news.length && extra.length === news.length) side.querySelector(".front-more").classList.add("front-cut");
+      }
     }
   }
   function schedule() {

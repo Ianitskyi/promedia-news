@@ -6,6 +6,7 @@ import { legacyNewsPath } from "../lib/legacyNews.js";
 import { STORIES } from "../data/stories.js";
 import { BLOG_AUTHORS, BLOG_TAG, blogFor, blogRepliesTo } from "../data/blogs.js";
 import { withFrontLayout } from "../lib/reading.js";
+import { withFrontFeed } from "../lib/frontFeed.js";
 
 // Мова — перший сегмент шляху: /en/…, /crh/…, /de/… (uk — без префікса).
 // Німецькою (/de/) показуємо лише вже перекладені матеріали: переклад робить ШІ через 2 години після останньої правки.
@@ -747,7 +748,14 @@ ${entries.slice(0, 1000).join("\n")}
     }
     const stories = !tag && !topic && !top ? (await followedStories(db)).filter(s => s.langs.includes(lang)) : [];
     const markup = renderHomepage({ articles: results, leadArticle, pinnedArticle, stories, lang, activeTag: tag, activeTopic: topic?.id, activeSort: top ? "top" : null, baseUrl });
-    if (!availability) return html(top ? markup : withFrontLayout(markup, lang));
+    if (!availability) {
+      if (top) return html(markup);
+      const front = withFrontLayout(markup, lang);
+      // Плитка на комп'ютері — лише статті й блоги: серед 60 останніх матеріалів їх замало, беремо окремо.
+      const { results: articles } = await db.prepare(query.replace(/ ORDER BY published_at DESC LIMIT \d+$/,
+        " AND EXISTS (SELECT 1 FROM json_each(CASE WHEN json_valid(tags) THEN tags ELSE '[]' END) AS front_filter WHERE front_filter.value IN ('Статті', ?)) ORDER BY published_at DESC LIMIT 32")).bind(BLOG_TAG).all();
+      return html(withFrontFeed(front, { articles: articles || [], lang, baseUrl }));
+    }
     if (!results.length) return unindexedPage(markup, 200);
     // Сторінка тегу з 1–2 матеріалами майже порожня: читачам показуємо, пошуковикам — noindex, follow
     // (Search Console, 24.12.2026). Щойно матеріалів стане MIN_INDEXED_TAG_STORIES, вона індексується знову.
