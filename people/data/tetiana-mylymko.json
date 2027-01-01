@@ -1,0 +1,58 @@
+{
+  "slug": "tetiana-mylymko",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "editor",
+  "name": {
+    "uk": "Тетяна Милимко",
+    "en": "Tetiana Mylymko"
+  },
+  "sort": {
+    "uk": "Милимко Тетяна",
+    "en": "Mylymko Tetiana"
+  },
+  "aliases": [
+    "Тетяна Мілімко"
+  ],
+  "role": {
+    "uk": "журналістка, поетеса, колишня головна редакторка УСІ Online",
+    "en": "journalist, poet, former editor-in-chief of USI Online"
+  },
+  "summary": {
+    "uk": "Одеська журналістка й поетеса. Керувала онлайн-виданням УСІ Online, пише слова до пісень Джамали.",
+    "en": "Journalist and poet from Odesa, Ukraine. Former head of the online outlet USI Online; writes lyrics for the singer Jamala."
+  },
+  "bio": {
+    "uk": "Тетяна Милимко — одеська журналістка, поетеса і співачка. Була головною редакторкою одеського онлайн-видання «Українська служба інформації» (УСІ Online). Наприкінці грудня 2026 року повідомила, що більше ним не керує. Авторка проєкту «На зв'язку».\n\nНаписала слова до пісень Джамали «Жалі», «Крила», «Мій брате» та «Ендорфіни», а також стала співавторкою тексту пісні «Людина». У 2005 році з гуртом «Да Біт» перемогла на фестивалі «Червона рута». Вела блог про війну в Україні в німецькому виданні taz.",
+    "en": "Tetiana Mylymko is a journalist, poet and singer from Odesa, a port city in southern Ukraine. She was editor-in-chief of the Odesa online outlet Ukrainian Information Service (USI Online). In late December 2026 she announced that she no longer headed it. She is the author of the interview project Na Zviazku (In Touch).\n\nShe wrote the lyrics to Jamala's songs Zhali, Kryla, Mii Brate and Endorfiny, and co-wrote the lyrics to Liudyna. In 2005 she won the Chervona Ruta festival with the band Da Bit. She has written a blog about the war in Ukraine for the German newspaper taz."
+  },
+  "facts": [
+    [
+      "Місто",
+      "Одеса"
+    ],
+    [
+      "Проєкт",
+      "«На зв'язку»"
+    ]
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-culture/4175114-dzamala-prezentuvala-novu-pisnu-na-slova-odeskoi-poetesi.html",
+    "quote": "одеська журналістка та поетеса Тетяна Милимко"
+  },
+  "sources": [
+    {
+      "title": "Тетяна Милимко у Facebook, грудень 2026 року",
+      "url": "https://www.facebook.com/share/p/1Mr671bBf3/"
+    },
+    {
+      "title": "Укрінформ: Джамала презентувала нову пісню на слова одеської поетеси, 16.10.2026",
+      "url": "https://www.ukrinform.ua/rubric-culture/4175114-dzamala-prezentuvala-novu-pisnu-na-slova-odeskoi-poetesi.html"
+    },
+    {
+      "title": "УСІ Online на YouTube: «На зв'язку» з Лондоном",
+      "url": "https://www.youtube.com/watch?v=TuJm4320YB8"
+    }
+  ],
+  "updated": "2027-01-01"
+}
