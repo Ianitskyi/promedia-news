@@ -31,6 +31,13 @@ const STYLE = `<style>
 .feed-lead>.feed-lead-side{grid-row:1}
 .feed-lead>.reading-side{grid-row:2;align-self:start}
 .feed-lead .feed-lead-media{aspect-ratio:4/3}
+.feed-lead .feed-lead-title{font-size:clamp(26px,2.5vw,34px)}
+.feed-lead .feed-lead-excerpt{font-size:18px}
+.feed-lead-side .feed-lead-item{padding:10px 0}
+.feed-lead>.feed-lead-side{padding:16px 20px}
+.feed-lead>.feed-lead-side .feed-lead-item:last-child{border-bottom:0;padding-bottom:0}
+.reading-side .reading{padding:16px 20px 4px}
+.reading-side .reading-item{padding:10px 0;gap:4px}
 }
 </style>`;
 
@@ -65,5 +72,8 @@ export function withReadingBlock(markup) {
   // Обгортка головної (з рядком «Стежимо» або без нього) отримує клас для сітки.
   head = head.replace(/<div class="feed-lead-col/, '<div class="reading-lead feed-lead-col');
   if (!head.includes("reading-lead")) head = head.replace('<article class="feed-lead-main', '<article class="reading-lead feed-lead-main');
+  // Вище фото (4:3) на комп'ютері бере ту саму версію обкладинки, що й телефон, якщо вона є.
+  const at = head.lastIndexOf('<a class="feed-lead-media');
+  if (at >= 0) head = head.slice(0, at) + head.slice(at).replace(/(<source[^>]*media=")(\([^"]*\))"/, '$1$2, (min-width: 861px)"');
   return (head + side + `</aside><div class="reading-side">${block()}</div>` + markup.slice(end + 8)).replace("</head>", `${STYLE}</head>`);
 }
