@@ -1,0 +1,138 @@
+{
+  "slug": "diuna-3-vyishla-v-kytai-popry-superechku-cherez-dalai-lamu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T21:20:27.015Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Дати, числа, імена й цитати збігаються з джерелами; помилкових фактів не знайдено. Обов'язкові правки: 1) «Мантію, через яку зняли перші покази» подає причину скасування як установлений факт, хоча офіційно її не назвали (про це каже й сам текст); 2) абзац «До вечора 30 грудня…» не має жодного джерела; 3) обкладинка ще чекає погодження редактора, без нього випуск неможливий. Тексти Reuters, Variety і The Hollywood Reporter звірено за ліцензованими передруками, оригінали не відкривалися. Фото переглянуто візуально: підпис, alt і авторство відповідають.",
+    "factCheck": [
+      {
+        "claim": "«Мантію, через яку зняли перші покази»",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Reuters пише про скасування внаслідок суперечки, Al Jazeera прямо каже, що ні влада, ні кінотеатри причини не пояснили. Суперечить і реченню «Офіційної причини не назвали» в наступному абзаці.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
+        "fix": "«Мантію, з якою пов'язують скасування перших показів, із фільму, схоже, не вирізали.»"
+      },
+      {
+        "claim": "Фільм вийшов 31 грудня, пекінську прем'єру скасували за дванадцять днів до того",
+        "status": "confirmed",
+        "evidence": "Variety: прем'єру скасовано 19 грудня, прокат почався 31 грудня.",
+        "sourceUrl": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-opens-third-170052595.html",
+        "fix": ""
+      },
+      {
+        "claim": "Кореспондент Reuters: мантію добре видно, версія здається незміненою",
+        "status": "confirmed",
+        "evidence": "Передрук Reuters: мантія «featured prominently», версія «appeared to be unaltered». Обережність збережено.",
+        "sourceUrl": "https://tribune.com.pk/story/2648293/dune-part-three-opens-in-china-with-contentious-robe-inspired-by-dalai-lama-intact",
+        "fix": ""
+      },
+      {
+        "claim": "Жаклін Вест розповіла журналу W, що мантію натхнув дизайн, який вона бачила на Далай-ламі",
+        "status": "confirmed",
+        "evidence": "W: «It's inspired by a design I saw the Dalai Lama wear».",
+        "sourceUrl": "https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos",
+        "fix": ""
+      },
+      {
+        "claim": "Скасували допрем'єрні сеанси, потім прем'єру за участі Дені Вільнева; офіційної причини не назвали",
+        "status": "confirmed",
+        "evidence": "Variety: сеанси зняли 18 грудня, прем'єру 19 грудня. Al Jazeera: пояснень не було.",
+        "sourceUrl": "https://uk.news.yahoo.com/dune-part-three-open-china-083228745.html",
+        "fix": ""
+      },
+      {
+        "claim": "Регулятори хотіли, щоб кінотеатри заробили на квитках (неназване джерело THR)",
+        "status": "confirmed",
+        "evidence": "THR наводить це зі слів джерела, яке контактувало з Кінобюро. Атрибуція в реченні є.",
+        "sourceUrl": "https://uk.news.yahoo.com/china-film-censors-grant-dune-104839764.html",
+        "fix": ""
+      },
+      {
+        "claim": "До 27 грудня прокат зібрав 5,05 млрд доларів, на 34,2% менше, ніж торік",
+        "status": "confirmed",
+        "evidence": "THR, дані Artisan Gateway станом на «минулу неділю»; стаття від середи 30 грудня, отже неділя припадає на 27 грудня.",
+        "sourceUrl": "https://uk.news.yahoo.com/china-film-censors-grant-dune-104839764.html",
+        "fix": ""
+      },
+      {
+        "claim": "Дату підтвердила державна служба кіноданих; удень 30 грудня кінотеатри чекали на цифровий ключ",
+        "status": "confirmed",
+        "evidence": "THR і Variety: повідомлення China Movie Data Information Network від 29 грудня; ключа в середу вдень ще не було, увечері він надійшов.",
+        "sourceUrl": "https://uk.news.yahoo.com/china-film-censors-grant-dune-104839764.html",
+        "fix": ""
+      },
+      {
+        "claim": "Реклама зникла, хештег ненадовго потрапив у тренди Weibo, CCTV замінив першу «Дюну» на «Нікіту»",
+        "status": "confirmed",
+        "evidence": "Усе є в THR. Проблема лише в тому, що в тексті джерело не назване (див. houseRules).",
+        "sourceUrl": "https://uk.news.yahoo.com/china-film-censors-grant-dune-104839764.html",
+        "fix": ""
+      },
+      {
+        "claim": "30,9 млн юанів (4,6 млн доларів), третє місце після місцевих комедії та мелодрами; перша за продажем на 1 січня",
+        "status": "confirmed",
+        "evidence": "Variety за даними Maoyan: RMB30,9 млн / $4,6 млн, третє місце, обидва лідери місцеві; на 1 січня очолила ранні продажі.",
+        "sourceUrl": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/dune-part-three-opens-third-170052595.html",
+        "fix": ""
+      },
+      {
+        "claim": "Далай-лама: вигнання в Індії з 1959 року, лауреат Нобелівської премії миру, для Пекіна сепаратист",
+        "status": "confirmed",
+        "evidence": "1959 рік і позиція Пекіна є у Variety, Нобелівська премія в Al Jazeera і THR.",
+        "sourceUrl": "https://uk.news.yahoo.com/dune-part-three-open-china-083228745.html",
+        "fix": ""
+      },
+      {
+        "claim": "Речник МЗС Китаю: «антикитайська сепаратистська діяльність»",
+        "status": "confirmed",
+        "evidence": "Al Jazeera: «has long engaged in anti-China separatist activities», відповідь на запитання про суперечку. Слово «знову» підтверджує Reuters.",
+        "sourceUrl": "https://www.aljazeera.com/news/2026/12/30/dune-to-show-in-china-after-premiere-cancelled-over-dalai-lama-row",
+        "fix": ""
+      },
+      {
+        "claim": "Hamilton не поїде до материкового Китаю й Гонконгу; «Нам не назвали конкретної причини» (Джеффрі Селлер)",
+        "status": "confirmed",
+        "evidence": "SCMP: «We have not been provided with a specific reason», сказано самій газеті, Селлер є lead producer. SCMP пише, що дозволів «not secured»; що в них відмовили, є в Al Jazeera і Variety.",
+        "sourceUrl": "https://scmp.com/lifestyle/arts/article/3379510/hamilton-tour-dates-cancelled-hong-kong-and-mainland-china",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис до фото: Тімоті Шаламе в ролі Пола Атрідеса, Niko Tavernise",
+        "status": "confirmed",
+        "evidence": "Кінцевий файл відкрито: профіль коротко стриженого чоловіка із синіми очима в коричневому одязі на чорному тлі. У W підпис «Chalamet as Paul Atreides» і «Photo by Niko Tavernise».",
+        "sourceUrl": "https://www.wmagazine.com/culture/dune-part-three-costumes-jacqueline-west-interview-photos",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "До вечора 30 грудня прокат був під питанням. Напередодні дату виходу підтвердила державна служба кіноданих",
+        "fix": "Абзац із чотирьох речень не має джерела. Додати на початку: «До вечора 30 грудня прокат був під питанням, [пише The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-news/dune-part-three-china-screenings-dalai-lama-denis-timothee-1236787313/).»"
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "Обкладинка: Тімоті Шаламе в ролі Пола Атрідеса",
+        "fix": "У JSON новини зазначено «обкладинка чекає погодження». Показати редакторові саме файл duna-3-pol-atrides-shalame.jpg і записати дослівне погодження до випуску. Сам текст через це міняти не треба."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "яке спілкувалося з Кінобюро Китаю",
+        "fix": "Дрібна правка: пояснити установу, наприклад «з Кінобюро Китаю, яке дозволяє фільми до прокату» (цю функцію описує Variety)."
+      }
+    ],
+    "presentation": [],
+    "headlineOptions": [
+      "«Дюна 3» вийшла в Китаї попри суперечку через Далай-ламу",
+      "Китай показав «Дюну 3» після скасування прем'єри"
+    ],
+    "illustration": []
+  }
+}
