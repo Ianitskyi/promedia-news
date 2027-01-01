@@ -1,0 +1,129 @@
+{
+  "slug": "pysmennyka-z-vosma-premiiamy-zapidozryly-u-vykorystanni-shi",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T09:12:32.789Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Хибних ключових фактів не знайдено, зауваження першого проходу враховано. Лишилися неточний переказ рішення Гонкурівської академії, слово «визнає» щодо звинуваченого, неясний займенник і брак посилання в абзаці про Jacaranda Journal. Сторінки читано через WebFetch, який дає переказ, а не повний текст, тому дослівний збіг із джерелами перевірено лише частково. The Guardian не відкривався. Кінцевий файл фото переглянуто: підпис правильний.",
+    "factCheck": [
+      {
+        "claim": "Гонкурівська академія зняла роман «через підозри у плагіаті та використанні ШІ»",
+        "status": "doubtful",
+        "evidence": "Livres Hebdo, 25 вересня 2026: академія говорить про «plagiats dont son auteur s'est rendu coupable au fil du temps» як про встановлене, а про роман — «selon toute vraisemblance très largement le produit d'une Intelligence Artificielle». З нашого тексту виходить, що в плагіаті підозрюють саме цей роман.",
+        "sourceUrl": "https://www.livreshebdo.fr/article/lacademie-goncourt-retire-thelyson-orelien-de-sa-selection",
+        "fix": "Гонкурівська академія у Франції у вересні [зняла зі списку претендентів](https://www.livreshebdo.fr/article/lacademie-goncourt-retire-thelyson-orelien-de-sa-selection) роман канадсько-гаїтянського письменника. Вона звинуватила автора в плагіаті, а роман назвала, найімовірніше, здебільшого створеним ШІ."
+      },
+      {
+        "claim": "15 тисяч австралійських доларів (близько 9,7 тисячі доларів США)",
+        "status": "doubtful",
+        "evidence": "Mashable наводить US$9,700 для суми «понад AU$15,000» за всі премії року, а не для самої Furphy. The Independent дає £7,660. Курс окремо не звірено.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/award-winning-author-denies-stories-093423821.html",
+        "fix": "15 тисяч австралійських доларів (близько 10 тисяч доларів США)"
+      },
+      {
+        "claim": "Премія Furphy перевіряє оповідання-переможця; «Жодного висновку не зроблено»; ШІ заборонено",
+        "status": "confirmed",
+        "evidence": "Заява: «No finding has been made»; твір згенерований ШІ не допускається. Твір і автора заява не називає, про перевірку саме цього оповідання пише The Independent.",
+        "sourceUrl": "https://www.furphyliteraryaward.com.au/",
+        "fix": ""
+      },
+      {
+        "claim": "Вісім премій за рік, раніше публікацій у резюме не було",
+        "status": "confirmed",
+        "evidence": "The Independent із посиланням на підрахунок The Guardian; сам The Guardian не звірено.",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": ""
+      },
+      {
+        "claim": "Jacaranda Journal 29 грудня відкликав два твори, автор не надав чернеток",
+        "status": "confirmed",
+        "evidence": "The Independent: заява у вівторок; Суспільне: 29 грудня.",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": ""
+      },
+      {
+        "claim": "Willy Lit Fest прибрав автора; організатори вважають звинувачення найімовірніше правдивими",
+        "status": "confirmed",
+        "evidence": "Слова президентки Елізабет Гроув (Elisabeth Grove).",
+        "sourceUrl": "https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html",
+        "fix": ""
+      },
+      {
+        "claim": "Детектор дав щонайбільше 33%, другий майже нічого",
+        "status": "confirmed",
+        "evidence": "Mashable: GPTZero 0–33%, Turnitin майже нічого, один текст 11%.",
+        "sourceUrl": "https://www.yahoo.com/news/world/articles/award-winning-author-denies-stories-093423821.html",
+        "fix": ""
+      },
+      {
+        "claim": "Запропонував фестивалю повернути призові",
+        "status": "confirmed",
+        "evidence": "Суспільне: «запропонував повернути призові кошти фестивалю Willy Lit Fest».",
+        "sourceUrl": "https://suspilne.media/culture/1471595-avstralijskogo-pismennika-zvinuvatili-u-vikoristanni-si-dla-napisanna-vidznacenih-premiami-tvoriv/",
+        "fix": ""
+      },
+      {
+        "claim": "Премія Кейна залишила нагороду й оголосила нові правила",
+        "status": "confirmed",
+        "evidence": "AP: розмови з автором, аналіз метаданих; декларації від видавців і авторів короткого списку.",
+        "sourceUrl": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/11/12/caine-prize-clears-zimbabwean-author-of-ai-writing-allegations-and-adds-new-rules",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис: вручення Furphy Literary Award, Шеппартон, липень 2026",
+        "status": "confirmed",
+        "evidence": "Вручення 25 липня 2026 року в Shepparton Art Museum. На сторінці є портрет у тому самому светрі, окулярах і на тому самому тлі, що й груповий знімок із дипломами; назва файлу — FURPHY-LITERARY-AWARD-2026-155.",
+        "sourceUrl": "https://sydneyartsguide.com.au/winners-of-the-2026-furphy-literary-awards-announced/",
+        "fix": ""
+      },
+      {
+        "claim": "Фото: Furphy Literary Award",
+        "status": "confirmed",
+        "evidence": "Так підписує The Independent. Sydney Arts Guide вказує фотографку чи фотографа Amina Barolli (за переказом WebFetch і тегом сторінки).",
+        "sourceUrl": "https://sydneyartsguide.com.au/winners-of-the-2026-furphy-literary-awards-announced/",
+        "fix": "Фото: Amina Barolli / Furphy Literary Award"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Він визнає, що користувався Grammarly",
+        "problem": "«Визнає» звучить як зізнання у провині",
+        "fix": "Він каже, що користувався Grammarly, сервісом для перевірки письма, і лише згодом дізнався про вбудований у нього ШІ."
+      },
+      {
+        "fragment": "Фестивалю він запропонував повернути призові",
+        "problem": "Після речень про Mashable і дослідження неясно, хто «він» і який фестиваль",
+        "fix": "Фестивалю Willy Lit Fest пан Кайлум запропонував повернути призові"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело з посиланням у реченні",
+        "fragment": "Літературний журнал Jacaranda Journal при Квінслендському університеті 29 грудня повідомив, що відкликав два твори пана Кайлума.",
+        "fix": "Літературний журнал Jacaranda Journal при Квінслендському університеті 29 грудня повідомив, що відкликав два твори пана Кайлума, [пише The Independent](https://uk.news.yahoo.com/award-winning-australian-writer-faces-100709006.html)."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У перекладах заголовка додати Австралію",
+        "why": "Правило про самодостатній заголовок"
+      }
+    ],
+    "headlineOptions": [
+      "Лауреата восьми літературних премій запідозрили у використанні ШІ"
+    ],
+    "illustration": [
+      {
+        "type": "фото",
+        "what": "Портрет Кайлума Грейвза, 1200×675, горизонтальний; файл переглянуто",
+        "whereInText": "обкладинка",
+        "sourceHint": "The Independent; https://sydneyartsguide.com.au/winners-of-the-2026-furphy-literary-awards-announced/"
+      }
+    ]
+  }
+}
