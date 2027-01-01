@@ -57,7 +57,7 @@
       const res = await fetch("/api/articles?" + params, { cache: "no-store" });
       const data = await res.json();
       const items = Array.isArray(data.items) ? data.items : [];
-      const shown = new Set([...document.querySelectorAll("a[href*='/article/']")].map(a => a.getAttribute("href").split("/article/")[1]));
+      const shown = new Set([...document.querySelectorAll("a[href*='/article/']")].filter(a => !a.closest(".front-articles, .front-more")).map(a => a.getAttribute("href").split("/article/")[1]));
       for (const item of items) {
         if (shown.has(item.slug)) continue;
         const title = item["title" + lang.charAt(0).toUpperCase() + lang.slice(1)] || item.title;
