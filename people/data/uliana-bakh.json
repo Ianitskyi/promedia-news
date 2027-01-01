@@ -1,0 +1,59 @@
+{
+  "slug": "uliana-bakh",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "other",
+  "name": {
+    "uk": "Уляна Бах",
+    "en": "Uliana Bakh"
+  },
+  "sort": {
+    "uk": "Бах Уляна",
+    "en": "Bakh Uliana"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "керівниця офісу DIGNITY в Україні",
+    "en": "DIGNITY Country Director in Ukraine",
+    "de": "Landesdirektorin von DIGNITY in der Ukraine"
+  },
+  "summary": {
+    "uk": "Керівниця українського офісу Данського інституту проти катувань DIGNITY, засновниця ініціативи GNIZDO.",
+    "en": "Country Director in Ukraine for DIGNITY, the Danish Institute Against Torture, and founder of the GNIZDO initiative.",
+    "de": "Landesdirektorin von DIGNITY, dem Dänischen Institut gegen Folter, in der Ukraine und Gründerin der Initiative GNIZDO."
+  },
+  "bio": {
+    "uk": "Уляна Бах керує українським офісом Данського інституту проти катувань DIGNITY. Про її призначення організація повідомила в червні 2025 року. Близько 20 років працювала в регіонах, що постраждали від війни й переміщення людей, зокрема в Україні та на Балканах. Має магістерський ступінь з міжнародного розвитку Університету Лімерика в Ірландії.\n\nЗаснувала ініціативу GNIZDO. 2026 року була серед спікерів Donbas Media Forum. 1 січня 2027 року оприлюднила у Facebook огляд того, як іноземні медіа писали про новорічне звернення Володимира Зеленського.",
+    "en": "Uliana Bakh heads the Ukrainian office of DIGNITY, the Danish Institute Against Torture. The organisation announced her appointment in June 2025. She has worked for about 20 years in regions affected by war and displacement, including Ukraine and the Balkans. She holds a master's degree in International Development Practice from the University of Limerick in Ireland.\n\nShe founded the GNIZDO initiative and was listed among the speakers of the Donbas Media Forum in 2026. On 1 January 2027 she published on Facebook a review of how foreign media covered Volodymyr Zelenskyy's New Year address."
+  },
+  "facts": [
+    [
+      "Фах",
+      "міжнародний розвиток"
+    ]
+  ],
+  "photo": {},
+  "sources": [
+    {
+      "title": "DIGNITY: Meet DIGNITY's new Country Director in Ukraine",
+      "url": "https://dignity.dk/en/news/justice-for-torture-survivors-cant-wait-meet-dignitys-new-country-director-in-ukraine/"
+    },
+    {
+      "title": "Укрінформ: анонс круглого столу (червень 2026)",
+      "url": "https://www.ukrinform.ua/rubric-presshall/4130798-socialni-misca-nesvobodi-pid-cas-povnomasstabnogo-vtorgnenna-vikliki-ta-zagrozi.html"
+    },
+    {
+      "title": "Donbas Media Forum 2026: спікери",
+      "url": "https://dmf.dn.ua/speakers2026-ua"
+    },
+    {
+      "title": "Facebook: огляд іноземних медіа (01.01.2027)",
+      "url": "https://www.facebook.com/share/19AixBimh2/"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.ukrinform.ua/rubric-presshall/4130798-socialni-misca-nesvobodi-pid-cas-povnomasstabnogo-vtorgnenna-vikliki-ta-zagrozi.html",
+    "quote": "Уляна Бах - керівниця офісу Данського інституту проти катувань DIGNITY"
+  },
+  "updated": "2027-01-01"
+}
