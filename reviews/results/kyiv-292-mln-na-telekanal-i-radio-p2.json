@@ -1,0 +1,69 @@
+{
+  "slug": "kyiv-292-mln-na-telekanal-i-radio",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-01T08:56:34.469Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Усі сім правок першого проходу внесено правильно, нових фактичних помилок немає. Графіки виправлено, числа однакові в обох версіях. Англійський текст збігається з українським за змістом і цифрами; суми в доларах правильні за курсом 45,2. Лишилися дві дрібні мовні правки в англійській версії. Фото обкладинки досі не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Правки проходу 1: штатні посади, строк реформи, база для 14%, блоки ефіру, тон про мерію, ПДВ, графік",
+        "status": "confirmed",
+        "evidence": "Нові формулювання відповідають джерелам, перевіреним у проході 1.",
+        "sourceUrl": "https://khreshchatyk.kyiv.ua/uploads/2026/12/25/hreshc_25.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Суми в доларах в англійській версії",
+        "status": "confirmed",
+        "evidence": "Усі перераховано за 45,2 грн: 292,5 млн = 6,47 млн дол.; 232,6 = 5,15; 317,2 = 7,02; решта теж сходиться. Курс НБУ на 31.12.2026 — 45,2258.",
+        "sourceUrl": "https://bank.gov.ua/NBUStatService/v1/statdirectory/exchange?valcode=USD&date=20261231&json",
+        "fix": ""
+      },
+      {
+        "claim": "Under Ukraine’s media law, local councils must decide on this within six months",
+        "status": "doubtful",
+        "evidence": "Фразу можна зрозуміти так, ніби ради вирішують, чи проводити реформу. Закон зобов’язує ухвалити рішення про реорганізацію.",
+        "sourceUrl": "https://protocol.ua/ua/pro_media_prikintsevi_ta_perehidni_pologennya/",
+        "fix": "Under Ukraine’s media law, local councils must adopt decisions on this reorganisation within six months of the end of martial law."
+      },
+      {
+        "claim": "Обкладинка: авторка, дата, ліцензія, сам знімок",
+        "status": "unverifiable",
+        "evidence": "Сторінку Вікісховища відкрити не вдалося.",
+        "sourceUrl": "https://commons.wikimedia.org/",
+        "fix": "Звірити до випуску."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "who will again praise officials for our money",
+        "problem": "Калька: «for our money» звучить неприродно і змінює зв’язок слів.",
+        "fix": "who will again praise officials at our expense"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Погодження і візуальна перевірка ілюстрацій",
+        "fragment": "Обкладинка й обидва графіки",
+        "fix": "Фото не перевірено візуально. До випуску звірити його й отримати погодження редактора на обкладинку та обидва графіки."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати в кінці англійської версії примітку: Dollar amounts are calculated at the rate of about 45.2 hryvnias to the dollar.",
+        "why": "За тим самим курсом перераховано й витрати 2025 року, тож читач має знати базу."
+      }
+    ],
+    "headlineOptions": [
+      "Київ планує витратити 292,5 млн грн на свої телеканал і радіо у 2027 році",
+      "Київ збільшує бюджет своїх телеканалу і радіо до 292,5 млн грн у 2027 році"
+    ],
+    "illustration": []
+  }
+}
