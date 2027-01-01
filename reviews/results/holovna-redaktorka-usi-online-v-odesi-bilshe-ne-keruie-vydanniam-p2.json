@@ -1,0 +1,34 @@
+{
+  "slug": "holovna-redaktorka-usi-online-v-odesi-bilshe-ne-keruie-vydanniam",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє окремий агент Claude",
+  "reviewedAt": "2027-01-01T14:07:23.097Z",
+  "result": {
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "яку та презентувала",
+        "problem": "Двозначно й важко читається",
+        "fix": "яку співачка презентувала"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [],
+    "illustration": [],
+    "verdict": "minor_fixes",
+    "summary": "Зауваження першого проходу внесено точно. Після двох правок текст готовий.",
+    "factCheck": [
+      {
+        "claim": "видання лишилося без грошей",
+        "status": "doubtful",
+        "evidence": "У дописі — «після припинення фінансування»",
+        "sourceUrl": "https://www.facebook.com/share/p/1Mr671bBf3/",
+        "fix": "видання втратило фінансування"
+      }
+    ]
+  }
+}
