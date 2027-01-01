@@ -10717,6 +10717,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "oleh-khomenok",
+    "tag": "Олег Хоменок",
+    "aliases": [
+      "Oleh Khomenok"
+    ],
+    "name": {
+      "uk": "Олег Хоменок",
+      "en": "Oleg Khomenok"
+    },
+    "role": {
+      "uk": "медіаконсультант, член ради директорів Глобальної мережі журналістів-розслідувачів (GIJN)",
+      "en": "media consultant, member of the Board of Directors of the Global Investigative Journalism Network (GIJN)"
+    },
+    "summary": {
+      "uk": "Медіаконсультант і тренер із журналістики розслідувань. Працює в Internews Network, входить до ради директорів GIJN.",
+      "en": "Media consultant and investigative journalism trainer. He works at Internews Network and sits on the GIJN Board of Directors."
+    }
+  },
+  {
     "slug": "oleh-chernysh",
     "tag": "Олег Черниш",
     "aliases": [],

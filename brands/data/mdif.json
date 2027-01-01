@@ -1,0 +1,48 @@
+{
+  "slug": "mdif",
+  "group": "intl",
+  "country": "США",
+  "kind": "ngo",
+  "name": {
+    "uk": "Фонд інвестицій у розвиток медіа (MDIF)",
+    "en": "Media Development Investment Fund (MDIF)"
+  },
+  "sort": {
+    "uk": "Фонд інвестицій у розвиток медіа (MDIF)",
+    "en": "Media Development Investment Fund (MDIF)"
+  },
+  "aliases": [
+    "MDIF"
+  ],
+  "type": {
+    "uk": "неприбутковий фонд, який інвестує в незалежні медіа",
+    "en": "nonprofit fund investing in independent media"
+  },
+  "summary": {
+    "uk": "Міжнародний неприбутковий фонд, який з 1995 року фінансує незалежні медіа й консультує їх щодо бізнесу.",
+    "en": "International nonprofit fund that has financed independent media and advised them on business since 1995."
+  },
+  "bio": {
+    "uk": "Media Development Investment Fund (MDIF) — неприбутковий інвестиційний фонд для незалежних медіа. Працює з 1995 року. За даними на сайті фонду, він надав медіа 349 млн доларів фінансування, інвестував у 162 медіакомпанії в 47 країнах.\n\nВ Україні фонд разом з Асоціацією «Незалежні регіональні видавці України» провів два раунди програми Ukraine Innovative Media Program: редакції отримували гранти й консультації, щоб випробувати нові продукти й джерела доходу. У другому раунді, з листопада 2025 до листопада 2026 року, взяли участь п'ять редакцій."
+  },
+  "website": "https://www.mdif.org",
+  "sources": [
+    {
+      "title": "MDIF: офіційний сайт",
+      "url": "https://www.mdif.org/"
+    },
+    {
+      "title": "MDIF: Legal notice (реєстрація в Нью-Йорку)",
+      "url": "https://www.mdif.org/legal-note/"
+    },
+    {
+      "title": "MDIF: Five media selected for second round of Ukraine Innovative Media Program",
+      "url": "https://www.mdif.org/news/five-media-selected-for-second-round-of-ukraine-innovative-media-program/"
+    },
+    {
+      "title": "MDIF: New ideas, new income: Ukrainian media look ahead, 08.12.2026",
+      "url": "https://www.mdif.org/news/new-ideas-new-income-ukrainian-media-look-ahead/"
+    }
+  ],
+  "updated": "2027-01-02"
+}

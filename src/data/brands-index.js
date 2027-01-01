@@ -215,6 +215,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "20-khvylyn",
+    "tag": "20 хвилин",
+    "aliases": [
+      "20minut.ua"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "20 хвилин",
+      "en": "20 Khvylyn (20minut.ua)"
+    },
+    "type": {
+      "uk": "мережа міських новинних сайтів",
+      "en": "network of city news websites"
+    },
+    "summary": {
+      "uk": "Новинні сайти видавничої групи RIA Media для Вінниці, Тернополя й Житомира.",
+      "en": "News websites of the RIA Media group for the Ukrainian cities of Vinnytsia, Ternopil and Zhytomyr."
+    }
+  },
+  {
     "slug": "24-kanal",
     "tag": "24 Канал",
     "aliases": [],
@@ -2971,6 +2993,28 @@ export const BRANDS = [
     "summary": {
       "uk": "Колумбійська неурядова організація, що з 1996 року документує напади на журналістів і захищає свободу преси.",
       "en": "Colombian NGO that documents attacks on journalists and defends press freedom."
+    }
+  },
+  {
+    "slug": "mdif",
+    "tag": "Фонд інвестицій у розвиток медіа (MDIF)",
+    "aliases": [
+      "MDIF"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Фонд інвестицій у розвиток медіа (MDIF)",
+      "en": "Media Development Investment Fund (MDIF)"
+    },
+    "type": {
+      "uk": "неприбутковий фонд, який інвестує в незалежні медіа",
+      "en": "nonprofit fund investing in independent media"
+    },
+    "summary": {
+      "uk": "Міжнародний неприбутковий фонд, який з 1995 року фінансує незалежні медіа й консультує їх щодо бізнесу.",
+      "en": "International nonprofit fund that has financed independent media and advised them on business since 1995."
     }
   },
   {
