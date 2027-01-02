@@ -19,7 +19,7 @@
     "altEn": "Map of Ukraine with orange dots showing the distribution of registered media by region",
     "altCrh": "Ukrayina haritası: turunçı noqtalar qayd etilgen mediyalarnıñ vilâyetler boyunca taqsimatını köstere"
   },
-  "isImportant": true,
+  "isImportant": false,
   "cardStyle": "image",
   "decision": "Andrii Ianitskyi",
   "selfCheck": [
@@ -58,8 +58,8 @@
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
-    "at": "2027-01-01T10:43:00+02:00",
-    "quote": "Атлас випускай у черзі",
+    "at": "2027-01-02T20:22:00+02:00",
+    "quote": "не важлива нащо ти ставиш важлива; синій заг має бути",
     "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)"
   },
   "coverApproval": {
@@ -70,6 +70,6 @@
     "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
     "shown": "перегляд зверстаної новини, коміт 172988a, посилання надіслано 01.01.2027"
   },
-  "revision": "2027-01-01-v2",
+  "revision": "2027-01-02-v3",
   "publishAt": "2027-01-02T20:15:00+02:00"
 }
