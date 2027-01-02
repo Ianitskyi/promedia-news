@@ -89,7 +89,7 @@
     ccGames:"https://crimeachronicle.com/"+(lang==="uk"?"uk":"en")+"/games/"
   };
   // Проєкт підсвічує свій розділ у другому меню: Атлас — «Дані», Санта — «Ігри» тощо.
-  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"tools",tarot:"games",breaking:"games","events.promedia.report":"tools","jobs.promedia.report":"tools"};
+  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"tools",tarot:"games",breaking:"games","events.promedia.report":"tools","jobs.promedia.report":"tools","opensuspilne.promedia.report":"data"};
   const hostKey=Object.keys(HOSTS).find(k=>location.hostname===HOSTS[k])||"";
   const current=HUB_OF[hostKey]||HUB_OF[location.hostname]||hostKey;
   const samePath=(targetLang)=>{
