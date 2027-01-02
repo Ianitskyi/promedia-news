@@ -12,7 +12,7 @@ const T = EN ? {
   loginOff: 'Sign-in is being set up. Please try again later.', loginFail: 'Sign-in failed. Please try again.', same: 'The same account you use for comments on ProMedia News.',
   first: 'Create your first project', firstSub: 'For example: a grant, the news desk, a book. You can add more projects later.', pname: 'Project name', rate: 'Hourly rate (optional)', create: 'Create project',
   who: 'Who will work on it?', alone: 'Just me', withTeam: 'Invite colleagues', done: 'Done', linkTxt: 'Send this link to colleagues. They sign in with a ProMedia account and join.', copy: 'Copy', copied: 'Copied!', email: 'Colleague’s email', send: 'Send invitation', sent: 'Invitation sent to', notSent: 'Could not send the email — copy the link above instead.',
-  start: 'Start work', stop: 'Stop', working: (p, t) => `Working on “${p}” since ${t}`, idle: 'Timer is off. Pick a project and start.', breakOn: 'Break', back: 'Back to work',
+  start: 'Start work', stop: 'Finish for today', working: (p, t) => `Working on “${p}” since ${t}`, idle: 'Timer is off. Pick a project and start.', breakOn: 'Break', back: 'Back to work',
   note: 'What are you working on? (optional)', today: 'Today', all: 'All projects', newProj: '+ Project', report: 'Reports', team: 'Team', settings: 'Settings',
   remindT: (m) => `You’ve been working for ${m} minutes`, remindX: 'Drink some water, walk around, water the ficus. A short break helps you keep going.',
   breakBtn: (m) => `Water the ficus and rest ${m} min`, snooze: '10 more minutes', mute: 'No reminders today', breakEnd: 'Break is over', resume: (p) => `Continue “${p}”`, finish: 'Finish for today',
@@ -36,7 +36,7 @@ const T = EN ? {
   loginOff: 'Вхід ще налаштовуємо. Спробуйте трохи згодом.', loginFail: 'Увійти не вдалося. Спробуйте ще раз.', same: 'Той самий акаунт, що й для коментарів у Новинах ПроМедіа.',
   first: 'Створіть перший проєкт', firstSub: 'Наприклад: грант, новини, книжка. Інші проєкти можна додати згодом.', pname: 'Назва проєкту', rate: 'Ставка за годину (необов’язково)', create: 'Створити проєкт',
   who: 'Хто працюватиме над проєктом?', alone: 'Лише я', withTeam: 'Запросити колег', done: 'Готово', linkTxt: 'Надішліть це посилання колегам. Вони увійдуть з акаунтом ПроМедіа й приєднаються.', copy: 'Скопіювати', copied: 'Скопійовано!', email: 'Пошта колеги', send: 'Надіслати запрошення', sent: 'Запрошення надіслано на', notSent: 'Лист не надіслано — скопіюйте посилання вище.',
-  start: 'Почати роботу', stop: 'Зупинити', working: (p, t) => `Працюю над «${p}» з ${t}`, idle: 'Таймер вимкнено. Оберіть проєкт і почніть.', breakOn: 'Перерва', back: 'Повернутися до роботи',
+  start: 'Почати роботу', stop: 'Завершити на сьогодні', working: (p, t) => `Працюю над «${p}» з ${t}`, idle: 'Таймер вимкнено. Оберіть проєкт і почніть.', breakOn: 'Перерва', back: 'Повернутися до роботи',
   note: 'Над чим працюєте? (необов’язково)', today: 'Сьогодні', all: 'Усі проєкти', newProj: '+ Проєкт', report: 'Звіти', team: 'Команда', settings: 'Налаштування',
   remindT: (m) => `Ви працюєте вже ${m} хв`, remindX: 'Попийте води, пройдіться, полийте фікус. Коротка перерва допоможе працювати далі.',
   breakBtn: (m) => `Полити фікус і перепочити ${m} хв`, snooze: 'Ще 10 хвилин', mute: 'Не нагадувати сьогодні', breakEnd: 'Перерва скінчилася', resume: (p) => `Продовжити «${p}»`, finish: 'Завершити на сьогодні',
@@ -247,7 +247,7 @@ function renderTimer() {
       <p class="state">${r && !onBrk && p ? esc(T.working(p.name, hhmm(r.seg))) : ''}</p>
       <div class="chips" role="group" aria-label="${esc(T.project)}">${chips}</div>
       ${r && !onBrk ? `<input id="note" maxlength="200" placeholder="${esc(T.note)}" aria-label="${esc(T.note)}" value="${esc(r.note || '')}" style="margin-bottom:10px">` : ''}
-      ${onBrk ? `<button class="go" id="back">${esc(T.back)}</button>` : r ? `<button class="go stop" id="go">${esc(T.stop)}</button>` : `<button class="go" id="go" ${p ? '' : 'disabled'}>${esc(T.start)}</button>`}
+      ${onBrk ? `<button class="go" id="back">${esc(T.back)}</button><button id="fin" style="width:100%;margin-top:8px">${esc(T.stop)}</button>` : r ? `<button class="go stop" id="go">${esc(T.stop)}</button>` : `<button class="go" id="go" ${p ? '' : 'disabled'}>${esc(T.start)}</button>`}
     </section>
     <section class="box"><h2>${esc(T.today)}</h2><ul class="today">${me.projects.filter((x) => tot[x.id]).map((x) => `<li><span>${esc(x.name)}</span><b>${hm(tot[x.id])}</b></li>`).join('') || '<li><span class="sub">—</span></li>'}</ul>
       <div class="total"><span>${esc(T.all)}</span><b id="tt">${hm(all)}</b></div>
@@ -261,6 +261,7 @@ function renderTimer() {
   if ($('tmb')) $('tmb').onclick = () => { view = 'project:' + pid; render(); };
   if ($('go')) $('go').onclick = () => (R() ? stopWork() : startWork(pid));
   if ($('back')) $('back').onclick = endBreak;
+  if ($('fin')) $('fin').onclick = () => { me.run = null; saveRun(); render(); }; // у перерві відрізок уже записано
   if ($('note')) { let t; $('note').oninput = (e) => { R().note = e.target.value; clearTimeout(t); t = setTimeout(saveRun, 800); }; }
 }
 function newProject() {
@@ -293,9 +294,10 @@ function remindCheck(now) {
   if (now - r.start >= every * MIN) {
     asked = now; beep('end'); notify(T.remindT(every), T.remindX);
     card(`<h2 id="ct">${esc(T.remindT(Math.round((now - r.start) / MIN)))}</h2><p>${esc(T.remindX)}</p>
-      <div class="stack"><button class="ok" data-x="brk">${esc(T.breakBtn(S().brk))}</button><button data-x="more">${esc(T.snooze)}</button><button class="link" data-x="mute">${esc(T.mute)}</button></div>`, (f, b) => {
+      <div class="stack"><button class="ok" data-x="brk">${esc(T.breakBtn(S().brk))}</button><button data-x="more">${esc(T.snooze)}</button><button data-x="fin">${esc(T.finish)}</button><button class="link" data-x="mute">${esc(T.mute)}</button></div>`, (f, b) => {
       const x = b?.dataset.x; asked = 0;
       if (x === 'brk') startBreak();
+      else if (x === 'fin') stopWork();
       else if (x === 'mute') ls.set('ficus-mute', dkey(Date.now()));
       else { r.start = Date.now() - Math.max(0, every - 10) * MIN; saveRun(); }
     });
