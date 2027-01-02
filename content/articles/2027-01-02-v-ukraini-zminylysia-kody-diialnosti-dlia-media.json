@@ -1,0 +1,91 @@
+{
+  "slug": "v-ukraini-zminylysia-kody-diialnosti-dlia-media",
+  "title": "В Україні змінилися коди діяльності для медіа",
+  "excerpt": "Газети, журнали, інформагентства й частина журналістів мають нові номери в класифікації, але вносити їх до держреєстру ще зарано.",
+  "bodyMd": "З 1 січня в Україні діє нова класифікація видів економічної діяльності, у якій газети, журнали, інформаційні агентства й частина журналістів мають інші коди, ніж раніше.\n\n[Нову класифікацію](https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf) затвердила Державна служба статистики (Держстат). Вона називається NACE 2.1-UA, відповідає європейській і замінить {{КВЕД-2010::Класифікація видів економічної діяльності, чинна з 2012 року. За її кодами компанії, громадські організації та підприємці вказують у державному реєстрі, чим займаються.}}. Це стосується редакцій, медійних організацій і журналістів, які працюють як фізичні особи – підприємці (ФОП): їхні коди записані в Єдиному державному реєстрі (ЄДР).\n\n==Але поспішати не варто: реєстр ще не приймає нових кодів.== Міністерство юстиції [очікує](https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno), що така можливість з'явиться орієнтовно в першому півріччі 2027 року. До того часу в заявах треба вказувати коди КВЕД-2010.\n\n## Які коди змінилися\n\nВідповідники наводимо за [таблицею Держстату](https://stat.gov.ua/sites/default/files/2026-11/tv_nace_2.1ua_24.11.2026.xlsx):\n\n- видання газет: 58.13 → **58.12**;\n- видання журналів і періодичних видань: 58.14 → **58.13**;\n- інформаційні агентства: 63.91 → **60.31**;\n- журналісти й блогери, чиї матеріали публікує хтось інший: 90.03 → **90.11**, разом із письменниками й композиторами;\n- поширення контенту в блогах: 63.12 → **60.39**;\n- зв'язки з громадськістю: 70.21 → **73.30**.\n\nНомери не змінилися для радіо (60.10), телебачення (60.20), рекламних агентств (73.11) і фотографії (74.20), до якої належать і фотожурналісти.\n\n## Той самий номер, інша діяльність\n\nТри старі номери тепер мають інше значення. Код 58.12 означав видання довідників і каталогів, а в новій класифікації це газети. Під номером 58.13 були газети, а тепер там журнали. Код 63.91 від інформаційних агентств перейшов до пошукових вебпорталів.\n\nЧерез такі збіги Мін'юст радить поки що не вписувати нових кодів у документи: номери, які збігаються зі старими, реєстр покаже як старі, а частини нових у ньому ще немає. Тобто журнал, який уже зараз укаже новий код 58.13, виглядатиме в реєстрі як газета.\n\n## Що з онлайн-медіа\n\nОкремого коду для новинних сайтів немає. За [поясненнями Євростату](https://ec.europa.eu/eurostat/documents/3859598/21633320/KS-GQ-24-007-EN-N.pdf) до європейської класифікації, форма видання не має значення: друковане воно чи цифрове. Важать редакційна відповідальність, журналістський зміст і частота. Видання з новинами, яке оновлюють щонайменше чотири рази на тиждень, належить до газет, а те, що виходить рідше, — до журналів. Якщо є і друкована, і електронна версії, частоту визначають за друкованою. Блогерів, які самі публікують свої тексти й фото, Євростат відносить до іншої видавничої діяльності (58.19).\n\nЦі пояснення стосуються європейської класифікації, а українську Держстат [називає](https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf) її аналогом.\n\n## Коли й як міняти\n\n- **Автоматично код у ЄДР не зміниться.** Потрібна буде заява, [пояснює](https://stat.gov.ua/uk/page-contents/vidpovidi-na-poshyreni-zapytannya) Держстат. Закон не зобов'язує подавати її негайно, зазначає Мін'юст. Сам Держстат автоматично перекодує лише власний реєстр респондентів, і то тільки там, де старому коду відповідає один новий.\n- **Старі коди чинні весь 2027 рік.** За потреби цей строк можуть подовжити до кінця 2028-го.\n- **Коли саме можна буде подати заяву,** Мін'юст обіцяє повідомити окремо.\n\n---\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Новини",
+    "медіабізнес",
+    "медіаринок"
+  ],
+  "relatedMediaIds": [],
+  "isImportant": true,
+  "cardStyle": "image",
+  "preparedAt": "2027-01-02",
+  "cover": {
+    "url": "/img/news/zhurnaly-korintsi-pexels-madison-inouye.jpg",
+    "sourceUrl": "https://www.pexels.com/photo/close-up-photo-of-magazines-3697718/",
+    "licence": "Ліцензія Pexels; автор(ка) Madison Inouye; кадровано",
+    "licenceUrl": "https://www.pexels.com/license/",
+    "alt": "Потерті корінці складених у ряд журналів крупним планом",
+    "altEn": "Close-up of the worn spines of magazines lined up in a row",
+    "altCrh": "Sırağa tizilgen jurnallarnıñ aşınğan sırtları, yaqından körüniş",
+    "caption": {
+      "uk": "Ілюстративне фото: журнали. Фото: Madison Inouye / Pexels.",
+      "en": "Illustrative photo: magazines. Photo: Madison Inouye / Pexels.",
+      "crh": "İllüstrativ fotoresim: jurnallar. Fotoresim: Madison Inouye / Pexels."
+    },
+    "approved": {
+      "by": "Андрій Яніцький",
+      "at": "2027-01-02T20:07:00+02:00",
+      "quote": "публікуй важливим без черги"
+    }
+  },
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«видання газет: 58.13 → **58.12**» та решта кодів — https://stat.gov.ua/sites/default/files/2026-11/tv_nace_2.1ua_24.11.2026.xlsx, звірено рядки таблиці; «орієнтовно в першому півріччі 2027 року» — https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno; «до кінця 2028-го» — https://stat.gov.ua/uk/page-contents/vidpovidi-na-poshyreni-zapytannya; КВЕД-2010 чинний з 01.01.2012 — картка класифікатора ДК 009:2010 на сайті Держстату"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«орієнтовно в першому півріччі 2027 року» — міру певності збережено, як у https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено NACE 2.1-UA, КВЕД-2010 (довідка) і ЄДР: «Єдиному державному реєстрі (ЄДР)»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Лише першоджерела: https://stat.gov.ua/sites/default/files/2026-11/tv_nace_2.1ua_24.11.2026.xlsx, https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf, https://stat.gov.ua/uk/page-contents/vidpovidi-na-poshyreni-zapytannya, https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno, https://ec.europa.eu/eurostat/documents/3859598/21633320/KS-GQ-24-007-EN-N.pdf"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок без обіцянок; застереження «реєстр ще не приймає нових кодів» — у третьому абзаці й описі"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Власне формулювання: «журнал, який уже зараз укаже новий код 58.13, виглядатиме в реєстрі як газета» — висновок редакції з попередження Мін'юсту"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрито 02.01.2027: https://stat.gov.ua/sites/default/files/2026-11/tv_nace_2.1ua_24.11.2026.xlsx, https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf, https://stat.gov.ua/uk/page-contents/vidpovidi-na-poshyreni-zapytannya, https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno, https://ec.europa.eu/eurostat/documents/3859598/21633320/KS-GQ-24-007-EN-N.pdf"
+    }
+  ],
+  "decision": "Andrii Ianitskyi",
+  "revision": "2027-01-02-v5",
+  "titleEn": "Ukraine changes the activity codes used by media outlets",
+  "excerptEn": "Newspapers, magazines, news agencies and some journalists in Ukraine have new numbers in the classification, but it is too early to enter them in the state register.",
+  "bodyMdEn": "Since 1 January, Ukraine has had a new classification of economic activities in which newspapers, magazines, news agencies and some journalists have different codes than before.\n\n[The new classification](https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf) was approved by Ukraine's State Statistics Service. It is called NACE 2.1-UA, corresponds to the European one and will replace {{KVED-2010::Ukraine's classification of economic activities, in force since 2012. Companies, NGOs and entrepreneurs use its codes to state in the state register what they do.}}. The change concerns newsrooms, media organisations and journalists who work as registered sole proprietors: their codes are recorded in Ukraine's Unified State Register.\n\n==But there is no need to hurry: the register does not accept the new codes yet.== Ukraine's Ministry of Justice [expects](https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno) this to become possible roughly in the first half of 2027. Until then, applications must use KVED-2010 codes.\n\n## Which codes have changed\n\nThe matches below follow [the State Statistics Service's table](https://stat.gov.ua/sites/default/files/2026-11/tv_nace_2.1ua_24.11.2026.xlsx):\n\n- newspaper publishing: 58.13 → **58.12**;\n- publishing of journals and periodicals: 58.14 → **58.13**;\n- news agencies: 63.91 → **60.31**;\n- journalists and bloggers whose work is published by someone else: 90.03 → **90.11**, together with writers and composers;\n- content distribution via blogs: 63.12 → **60.39**;\n- public relations: 70.21 → **73.30**.\n\nThe numbers are unchanged for radio (60.10), television (60.20), advertising agencies (73.11) and photography (74.20), which also covers photojournalists.\n\n## Same number, different activity\n\nThree old numbers now have a different meaning. Code 58.12 used to mean the publishing of directories and catalogues; in the new classification it means newspapers. Number 58.13 stood for newspapers and now stands for magazines. Code 63.91 has passed from news agencies to web search portals.\n\nBecause of these overlaps, the Ministry of Justice advises against entering the new codes in documents for now: numbers that coincide with old ones will be shown by the register as old codes, and some of the new ones are not in it yet. So a magazine that enters the new code 58.13 today would appear in the register as a newspaper.\n\n## What about online media\n\nThere is no separate code for news websites. Under [Eurostat's explanatory notes](https://ec.europa.eu/eurostat/documents/3859598/21633320/KS-GQ-24-007-EN-N.pdf) to the European classification, the form of a publication, print or digital, does not matter. What counts is editorial responsibility, journalistic content and frequency. A news publication updated at least four times a week is classed as a newspaper, and one that comes out less often as a magazine. If there is both a print and an electronic version, the print version determines the frequency. Eurostat places bloggers who publish their own texts and photos under other publishing activities (58.19).\n\nThese notes apply to the European classification, and Ukraine's State Statistics Service [calls](https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf) the Ukrainian one its equivalent.\n\n## When and how to change a code\n\n- **The code in the Unified State Register will not change automatically.** An application will be needed, the State Statistics Service [explains](https://stat.gov.ua/uk/page-contents/vidpovidi-na-poshyreni-zapytannya). The law does not require it to be filed immediately, the Ministry of Justice notes. The State Statistics Service will automatically recode only its own register of respondents, and only where an old code corresponds to a single new one.\n- **The old codes remain valid throughout 2027.** If necessary, this period may be extended to the end of 2028.\n- **As for when applications will open,** the Ministry of Justice promises to announce it separately.\n\n---\n\n*This text was generated automatically based on a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinada mediya içün faaliyet kodları deñişti",
+  "excerptCrh": "Ukrayinada gazetalar, jurnallar, haber agentlikleri ve jurnalistlerniñ bir qısmı tasnifte yañı nomeralar aldı, amma olarnı devlet reyestrine kirsetmek daa erte.",
+  "bodyMdCrh": "Yanvar 1-den başlap Ukrayinada iqtisadiy faaliyet çeşitleriniñ yañı tasnifi işley. Onda gazetalar, jurnallar, haber agentlikleri ve jurnalistlerniñ bir qısmı evelkisinden farqlı kodlarğa saip.\n\n[Yañı tasnifni](https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf) Ukrayina Devlet statistika hızmeti tasdıqladı. O, NACE 2.1-UA dep adlana, Avropa tasnifine uyğun kele ve {{KVED-2010::2012 senesinden berli işlegen iqtisadiy faaliyet çeşitleriniñ tasnifi. Şirketler, cemaat teşkilâtları ve tadbirciler onıñ kodları ile devlet reyestrinde nenen oğraşqanlarını köstereler.}} yerine keçecek. Bu, redaktsiyalarğa, mediya teşkilâtlarına ve FOP (şahsiy tadbirci) olaraq çalışqan jurnalistlerge aittir: olarnıñ kodları Birleşken devlet reyestrinde yazılğan.\n\n==Amma aşıqmağa kerekmey: reyestr yañı kodlarnı daa qabul etmey.== Ukrayina Adliye nazirligi bu imkân taqriben 2027 senesiniñ birinci yarısında peyda olacağını [bekley](https://www.kmu.gov.ua/news/novyi-klasyfikator-vydiv-ekonomichnoi-diialnosti-z-1-sichnia-2027-roku-terminovo-zminiuvaty-kvedy-ne-potribno). Oña qadar arizalarda KVED-2010 kodlarını köstermek kerek.\n\n## Angi kodlar deñişti\n\nUyğunlıqlarnı [Devlet statistika hızmetiniñ cedveli](https://stat.gov.ua/sites/default/files/2026-11/tv_nace_2.1ua_24.11.2026.xlsx) boyunca ketiremiz:\n\n- gazeta neşir etüv: 58.13 → **58.12**;\n- jurnal ve devriy neşirler: 58.14 → **58.13**;\n- haber agentlikleri: 63.91 → **60.31**;\n- materiallarını başqa biri neşir etken jurnalistler ve blogerler: 90.03 → **90.11**, yazıcı ve bestekârlarnen beraber;\n- bloglarda kontent darqatuv: 63.12 → **60.39**;\n- cemaatçılıqnen alâqalar: 70.21 → **73.30**.\n\nRadio (60.10), televideniye (60.20), reklama agentlikleri (73.11) ve fotojurnalistler de kirgen fotografiya (74.20) içün nomeralar deñişmedi.\n\n## Nomera aynı, faaliyet başqa\n\nÜç eski nomeranıñ manası endi başqa. 58.12 kodu malümatnameler ve kataloglar neşir etüvni bildire edi, yañı tasnifte ise bu gazetalardır. 58.13 nomerası gazetalarğa ait edi, endi ise jurnallarğa aittir. 63.91 kodu haber agentliklerinden qıdıruv veb-portallarına keçti.\n\nBöyle uyğunlıqlar sebebinden Adliye nazirligi yañı kodlarnı vesiqalarğa alâ daa yazmamağa tevsiye ete: eskileri ile bir kelgen nomeralarnı reyestr eski kod olaraq kösterecek, yañılarnıñ bir qısmı ise onda daa yoq. Yani şimdi 58.13 yañı kodunı köstergen jurnal reyestrde gazeta kibi körünecek.\n\n## Onlayn-mediyalar\n\nHaber saytları içün ayrı kod yoq. Avropa tasnifine [Evrostat bergen izaatlarğa](https://ec.europa.eu/eurostat/documents/3859598/21633320/KS-GQ-24-007-EN-N.pdf) köre, neşirniñ şekli, basma ya da raqamlı olğanı, müim degil. Redaktsiya mesüliyeti, jurnalistik mündericesi ve sıqlığı müimdir. Aftada eñ azından dört kere yañartılğan haber neşiri gazetalarğa, daa seyrek çıqqanı ise jurnallarğa kire. Hem basma, hem elektron şekli olsa, sıqlıq basma şekline köre belgilene. Öz metin ve fotoresimlerini özleri neşir etken blogerlerni Evrostat diger neşriyat faaliyetine (58.19) kirsete.\n\nBu izaatlar Avropa tasnifine aittir, Ukrayina tasnifini ise Devlet statistika hızmeti onıñ analogı dep [adlandıra](https://stat.gov.ua/sites/default/files/2026-10/246_2026.pdf).\n\n## Ne vaqıt ve nasıl deñiştirmeli\n\n- **Birleşken devlet reyestrinde kod avtomatik olaraq deñişmeycek.** Ariza kerek olacaq, dep [añlata](https://stat.gov.ua/uk/page-contents/vidpovidi-na-poshyreni-zapytannya) Devlet statistika hızmeti. Qanun onı deral bermege mecbur etmey, dep qayd ete Adliye nazirligi. Devlet statistika hızmeti tek öz respondentler reyestrini avtomatik olaraq yañı kodlarğa keçirecek, o da tek eski kodğa bir yañı kod uyğun kelgen allarda.\n- **Eski kodlar bütün 2027 senesi devamında qullanıla.** Kerek olsa, bu müddet 2028 senesiniñ soñuna qadar uzatıla bile.\n- **Arizanı ne vaqıt bermek mümkün olacağını** Adliye nazirligi ayrı bildirmege söz bere.\n\n---\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "urgent": true,
+  "publishAt": "2027-01-02T20:08:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-02T20:07:00+02:00",
+    "quote": "публікуй важливим без черги",
+    "text": "Відповідь на запитання «Погоджуєте текст і цю обкладинку до публікації…?»; одразу після цього, о 20:07, редактор додав: «погоджую».",
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "urgentQuote": "публікуй важливим без черги"
+  },
+  "coverApproval": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-02T20:07:00+02:00",
+    "quote": "публікуй важливим без черги",
+    "file": "/img/news/zhurnaly-korintsi-pexels-madison-inouye.jpg",
+    "text": "Відповідь на запитання «Погоджуєте текст і цю обкладинку до публікації…?»; одразу після цього, о 20:07, редактор додав: «погоджую»."
+  }
+}
