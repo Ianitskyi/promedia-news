@@ -10,7 +10,7 @@ widget/data/orgs/<ЄДРПОУ>.json і recipients-state.json) і готує п�
 """
 import argparse, json, os, re
 
-FX = re.compile(r"валют", re.I)
+FX = re.compile(r"(купівл\w*|купiвл\w*|придб\w*\.?|продаж\w*)\s+(іноз\w*\.?\s+|iноз\w*\.?\s+)?валют", re.I)  # те саме правило, що в media-budgets
 PAYROLL = ("Зарплата", "Податки й внески з зарплати")
 
 
@@ -33,7 +33,7 @@ def main():
             cat = p[4] or "Інше"
             purpose = " ".join((p[5] or "").split())
             if cat in PAYROLL and FX.search(purpose):
-                cat = "Купівля валюти"
+                cat = "Купівля валюти для оплат за кордон"
                 fx += p[2]
             if cat not in cats:
                 cats.append(cat)
