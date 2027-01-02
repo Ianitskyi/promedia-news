@@ -1,0 +1,66 @@
+{
+  "slug": "chytomo",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "online",
+  "name": {
+    "uk": "Читомо",
+    "en": "Chytomo"
+  },
+  "sort": {
+    "uk": "Читомо",
+    "en": "Chytomo"
+  },
+  "aliases": [
+    "Chytomo"
+  ],
+  "match": [
+    "Читомо",
+    "Chytomo"
+  ],
+  "type": {
+    "uk": "українське медіа про книжки й книговидання",
+    "en": "Ukrainian outlet covering books and publishing"
+  },
+  "summary": {
+    "uk": "Медіа про книжки, читання й видавничий ринок, яке працює з 2009 року. Має англомовну версію та власну премію.",
+    "en": "An outlet about books, reading and the publishing market, founded in 2009. It has an English edition and its own award."
+  },
+  "bio": {
+    "uk": "«Читомо» почалося 2009 року як бакалаврський проєкт двох студенток Інституту журналістики Київського національного університету імені Тараса Шевченка. До 2012 року залишалося волонтерським проєктом, більше блогом, ніж медіа. 2013 року сайт перезапустили з акцентом на аналітику книжкового ринку, а 2017-го зареєстрували громадську організацію.\n\n2021 року редакція видала книжку «Екземпляри ХХ. Літературно-мистецька періодика ХХ століття» й започаткувала Клуб Читомо для читачів, які підтримують медіа. 2022 року відкрила англомовну версію. 2023 року заснувала Премію Читомо за досягнення у видавничій справі.\n\n«Читомо» бере участь у Journalism Trust Initiative — міжнародному стандарті надійної журналістики організації «Репортери без кордонів». Співзасновниця й головна редакторка — Оксана Хмельовська.",
+    "en": "Chytomo began in 2009 as the bachelor's project of two students at the Institute of Journalism of Taras Shevchenko National University of Kyiv. Until 2012 it was a volunteer project, more a blog than a media outlet. In 2013 the site was relaunched with a focus on book market analysis, and in 2017 its NGO was registered.\n\nIn 2021 the newsroom published a book on 20th-century literary and art periodicals and launched the Chytomo Club for supporting readers. An English edition followed in 2022 and the Chytomo Award for achievements in publishing in 2023.\n\nChytomo takes part in the Journalism Trust Initiative, a Reporters Without Borders standard for trustworthy journalism. Its co-founder and editor-in-chief is Oksana Khmelovska."
+  },
+  "facts": [
+    [
+      "Засновано",
+      "2009"
+    ],
+    [
+      "Головна редакторка",
+      "Оксана Хмельовська"
+    ]
+  ],
+  "website": "https://chytomo.com/",
+  "logoFromSite": true,
+  "atlas": [
+    "atlas-96cbcc6c7fa4f4"
+  ],
+  "sources": [
+    {
+      "title": "Читомо: Про нас",
+      "url": "https://chytomo.com/pro-nas/"
+    },
+    {
+      "title": "Chytomo: About us",
+      "url": "https://chytomo.com/en/about-us/"
+    },
+    {
+      "title": "Українська правда. Життя: Оголосили переможців першої Премії Читомо",
+      "url": "https://life.pravda.com.ua/culture/2023/11/2/257408/"
+    }
+  ],
+  "updated": "2027-01-02",
+  "communities": [
+    "читомо"
+  ]
+}

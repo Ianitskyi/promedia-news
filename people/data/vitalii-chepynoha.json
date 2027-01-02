@@ -1,0 +1,56 @@
+{
+  "slug": "vitalii-chepynoha",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Віталій Чепинога",
+    "en": "Vitalii Chepynoha"
+  },
+  "sort": {
+    "uk": "Чепинога Віталій",
+    "en": "Chepynoha Vitalii"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "політтехнолог, блогер, народний депутат України V, VI і VIII скликань",
+    "en": "political consultant, blogger, member of Ukraine's parliament of the 5th, 6th and 8th convocations"
+  },
+  "summary": {
+    "uk": "Колишній журналіст і прессекретар прем'єр-міністерки Юлії Тимошенко, який писав тексти для українських політиків.",
+    "en": "Former journalist and press secretary to Prime Minister Yulia Tymoshenko who has written for Ukrainian politicians."
+  },
+  "bio": {
+    "uk": "Віталій Чепинога народився 1969 року в Чорнобаївському районі на Черкащині. 1997 року закінчив Національний педагогічний університет імені Михайла Драгоманова. Працював кореспондентом газети «День» та інших видань, завідував відділом у журналі «Компаньйон».\n\nІз лютого до вересня 2005 року був прессекретарем прем'єр-міністерки Юлії Тимошенко й керував пресслужбою уряду, пише LB.ua. До парламенту обирався від «Блоку Юлії Тимошенко» 2006 і 2007 року та від «Блоку Петра Порошенка» 2014 року.\n\nУ розмові з «Читомо» розповів, що працював із Юлією Тимошенко з 1997 року, а згодом перейшов до команди Віталія Кличка.",
+    "en": "Vitalii Chepynoha was born in 1969 in Cherkasy Region, central Ukraine, and graduated from the National Pedagogical Drahomanov University in Kyiv in 1997. He worked as a correspondent for the newspaper Den and other outlets and ran a section of the magazine Companion.\n\nFrom February to September 2005 he was press secretary to Prime Minister Yulia Tymoshenko and headed the government's press service, according to the Ukrainian outlet LB.ua. He was elected to parliament for the Yulia Tymoshenko Bloc in 2006 and 2007 and for the Petro Poroshenko Bloc in 2014.\n\nHe told the Ukrainian outlet Chytomo that he had worked with Yulia Tymoshenko since 1997 and later joined Vitali Klitschko's team."
+  },
+  "facts": [
+    [
+      "Медіа",
+      "«День», «Компаньйон»"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-chepynoha.jpg",
+    "author": "«Читомо»",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://chytomo.com/khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrajteriv/",
+    "sourceName": "«Читомо»"
+  },
+  "sources": [
+    {
+      "title": "Читомо: Хто стоїть за промовами президентів, або тонкощі фаху спічрайтерів",
+      "url": "https://chytomo.com/khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrajteriv/"
+    },
+    {
+      "title": "LB.ua: досьє Віталія Чепиноги",
+      "url": "https://lb.ua/file/person/1907_chepinoga_vitaliy_mihaylovich.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://chytomo.com/khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrajteriv/",
+    "quote": "Віталій Чепинога, експерт, блогер та політтехнолог"
+  },
+  "updated": "2027-01-02"
+}

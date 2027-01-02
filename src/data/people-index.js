@@ -2987,6 +2987,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "vitalii-chepynoha",
+    "tag": "Віталій Чепинога",
+    "aliases": [],
+    "name": {
+      "uk": "Віталій Чепинога",
+      "en": "Vitalii Chepynoha"
+    },
+    "role": {
+      "uk": "політтехнолог, блогер, народний депутат України V, VI і VIII скликань",
+      "en": "political consultant, blogger, member of Ukraine's parliament of the 5th, 6th and 8th convocations"
+    },
+    "summary": {
+      "uk": "Колишній журналіст і прессекретар прем'єр-міністерки Юлії Тимошенко, який писав тексти для українських політиків.",
+      "en": "Former journalist and press secretary to Prime Minister Yulia Tymoshenko who has written for Ukrainian politicians."
+    }
+  },
+  {
     "slug": "vlada-liberova",
     "tag": "Влада Ліберова",
     "aliases": [],
@@ -3858,6 +3875,25 @@ export const PEOPLE = [
     "summary": {
       "uk": "Військовий журналіст, кореспондент Центральної телерадіостудії Міністерства оборони України.",
       "en": "Military journalist and correspondent of the Central TV and Radio Studio of Ukraine's Ministry of Defence."
+    }
+  },
+  {
+    "slug": "danylo-lubkivskyi",
+    "tag": "Данило Лубківський",
+    "aliases": [
+      "Danylo Lubkivskyi"
+    ],
+    "name": {
+      "uk": "Данило Лубківський",
+      "en": "Danylo Lubkivsky"
+    },
+    "role": {
+      "uk": "дипломат, заступник міністра закордонних справ України у 2014 році, колишній спічрайтер президента Віктора Ющенка",
+      "en": "diplomat, Deputy Foreign Minister of Ukraine in 2014, former speechwriter for President Viktor Yushchenko"
+    },
+    "summary": {
+      "uk": "Український дипломат і автор публікацій про зовнішню політику, який багато років керував Київським безпековим форумом.",
+      "en": "Ukrainian diplomat and foreign policy author who headed the Kyiv Security Forum for many years."
     }
   },
   {

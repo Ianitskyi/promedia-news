@@ -1,0 +1,66 @@
+{
+  "slug": "danylo-lubkivskyi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "official",
+  "name": {
+    "uk": "Данило Лубківський",
+    "en": "Danylo Lubkivsky"
+  },
+  "sort": {
+    "uk": "Лубківський Данило",
+    "en": "Lubkivsky Danylo"
+  },
+  "aliases": [
+    "Danylo Lubkivskyi"
+  ],
+  "role": {
+    "uk": "дипломат, заступник міністра закордонних справ України у 2014 році, колишній спічрайтер президента Віктора Ющенка",
+    "en": "diplomat, Deputy Foreign Minister of Ukraine in 2014, former speechwriter for President Viktor Yushchenko"
+  },
+  "summary": {
+    "uk": "Український дипломат і автор публікацій про зовнішню політику, який багато років керував Київським безпековим форумом.",
+    "en": "Ukrainian diplomat and foreign policy author who headed the Kyiv Security Forum for many years."
+  },
+  "bio": {
+    "uk": "Данило Лубківський народився 1975 року у Львові, закінчив Львівський національний університет імені Івана Франка. На дипломатичній службі з 1998 року, працював у Постійному представництві України при ООН.\n\nУ 2006–2010 роках був радником президента. За даними «Читомо», написав більшість промов Віктора Ющенка й упорядкував їхню збірку «До нації».\n\n2014 року в Міністерстві закордонних справ відповідав за політичний аналіз, стратегічні комунікації та публічну дипломатію, ініціював створення Українського інституту. Із січня 2015 до квітня 2016 року був радником прем'єр-міністра.",
+    "en": "Danylo Lubkivsky was born in Lviv in 1975 and graduated from Ivan Franko National University of Lviv. He joined the diplomatic service in 1998 and worked at Ukraine's Permanent Mission to the United Nations.\n\nIn 2006–2010 he was an adviser to the president. According to the Ukrainian outlet Chytomo, he wrote most of Viktor Yushchenko's speeches and compiled them in the book Do natsii (To the Nation).\n\nAt the Foreign Ministry in 2014 he was responsible for political analysis, strategic communications and public diplomacy, and initiated the creation of the Ukrainian Institute. From January 2015 to April 2016 he advised the prime minister."
+  },
+  "facts": [
+    [
+      "Книжка",
+      "«До нації» (упорядник)"
+    ]
+  ],
+  "photo": {
+    "url": "https://news.promedia.report/img/news/dosie-lubkivskyi.jpg",
+    "author": "«Читомо»",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://chytomo.com/khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrajteriv/",
+    "sourceName": "«Читомо»"
+  },
+  "sources": [
+    {
+      "title": "Читомо: Хто стоїть за промовами президентів, або тонкощі фаху спічрайтерів",
+      "url": "https://chytomo.com/khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrajteriv/"
+    },
+    {
+      "title": "Книжковий Арсенал: Danylo Lubkivsky",
+      "url": "https://book.artarsenal.in.ua/en/guest-2026/danylo-lubkivsky/"
+    },
+    {
+      "title": "Wilson Center: Danylo Lubkivsky",
+      "url": "https://wilsoncenter.org/person/danylo-lubkivsky"
+    },
+    {
+      "title": "МЗС: Данила Лубківського призначено заступником міністра",
+      "url": "https://mfa.gov.ua/news/18993-danila-lubkivsykogo-priznacheno-zastupnikom-ministra-zakordonnih-sprav-ukrajini"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://www.eurointegration.com.ua/authors/lubkiskiy-danylo/",
+    "quote": "Данило Лубківський. Директор Київського безпекового форуму, заступник міністра закордонних справ України (2014 рік)"
+  },
+  "updated": "2027-01-02"
+}

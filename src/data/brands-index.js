@@ -3245,6 +3245,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "chytomo",
+    "tag": "Читомо",
+    "aliases": [
+      "Chytomo"
+    ],
+    "group": "ua",
+    "kind": "online",
+    "country": "Україна",
+    "name": {
+      "uk": "Читомо",
+      "en": "Chytomo"
+    },
+    "type": {
+      "uk": "українське медіа про книжки й книговидання",
+      "en": "Ukrainian outlet covering books and publishing"
+    },
+    "summary": {
+      "uk": "Медіа про книжки, читання й видавничий ринок, яке працює з 2009 року. Має англомовну версію та власну премію.",
+      "en": "An outlet about books, reading and the publishing market, founded in 2009. It has an English edition and its own award."
+    }
+  },
+  {
     "slug": "shliakh-peremohy",
     "tag": "Шлях перемоги",
     "aliases": [
