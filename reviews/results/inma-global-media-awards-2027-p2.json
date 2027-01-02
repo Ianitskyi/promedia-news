@@ -1,0 +1,79 @@
+{
+  "slug": "inma-global-media-awards-2027",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:17:53.867Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено правильно, контекст про INMA є. Неточний лише ліміт слів: в умовах 330 на поле, а 300 названо в одній відповіді FAQ. PDF і сторінки INMA прочитано в переказі WebFetch. Фото в цьому проході не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Дедлайн 29 січня до кінця робочого дня за місцевим часом, без продовження",
+        "status": "confirmed",
+        "evidence": "Friday, January 29, 2027, close of business in your own time zone; no extensions",
+        "sourceUrl": "https://www.inma.org/modules/awards2027/images/Global_Media_Awards_2027_Info_Packet.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "175 доларів за заявку, без повернення; членство не потрібне; 22 категорії; до шести файлів",
+        "status": "confirmed",
+        "evidence": "Усе є в умовах",
+        "sourceUrl": "https://www.inma.org/modules/awards2027/images/Global_Media_Awards_2027_Info_Packet.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "До 300 слів на кожне поле",
+        "status": "doubtful",
+        "evidence": "There is a 330-word limit for each field; у FAQ того ж документа — 300-word limit",
+        "sourceUrl": "https://www.inma.org/modules/awards2027/images/Global_Media_Awards_2027_Info_Packet.pdf",
+        "fix": "до 330 слів на кожне поле, а безпечніше — до 300, бо в умовах є обидві цифри"
+      },
+      {
+        "claim": "Фіналісти 4 березня, переможці 29 квітня в Нью-Йорку",
+        "status": "confirmed",
+        "evidence": "Finalists March 4, 2027; winners April 29, 2027, Capitale, New York City",
+        "sourceUrl": "https://www.inma.org/modules/awards2027/images/Global_Media_Awards_2027_Info_Packet.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "INMA заснована 1930 року, нагороди з 1937-го",
+        "status": "confirmed",
+        "evidence": "Founded in 1930; Since 1937, the INMA Global Media Awards…",
+        "sourceUrl": "https://www.inma.org/awards.cfm",
+        "fix": ""
+      },
+      {
+        "claim": "Нагороди АНРВУ 2025 і 2026 років, друге місце «Гривни»",
+        "status": "confirmed",
+        "evidence": "Best in Show 2025; Honourable Mention 2026; друге місце в Best Use of Print",
+        "sourceUrl": "https://airpu.org/news/anrvu-otrimala-vidznaku-na-inma-global-media-awards-2026/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "до 300 слів на кожне поле",
+        "problem": "Основне правило в умовах — 330 слів; 300 названо лише в FAQ.",
+        "fix": "до 330 слів на кожне поле, а безпечніше — до 300, бо в умовах є обидві цифри"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Світовий конкурс INMA приймає проєкти редакцій: дедлайн 29 січня",
+      "INMA приймає проєкти медіа на Global Media Awards до 29 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка за підписом у тексті; у проході 2 кінцевий файл візуально не перевірено",
+        "whereInText": "обкладинка",
+        "sourceHint": "INMA, логотип"
+      }
+    ]
+  }
+}
