@@ -1799,6 +1799,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "mtm-zaporizhzhia",
+    "tag": "МТМ",
+    "aliases": [],
+    "group": "ua",
+    "kind": "tv",
+    "country": "Україна",
+    "name": {
+      "uk": "МТМ",
+      "en": "MTM"
+    },
+    "type": {
+      "uk": "комунальний телеканал Запоріжжя",
+      "en": "municipal TV channel in Zaporizhzhia, Ukraine"
+    },
+    "summary": {
+      "uk": "Телеканал Запоріжжя, який випускає комунальне підприємство «Муніципальна телевізійна мережа». Засновник — Запорізька міська рада.",
+      "en": "A Zaporizhzhia TV channel run by the municipal company Municipal Television Network, founded by the Zaporizhzhia City Council."
+    }
+  },
+  {
     "slug": "nakypilo",
     "tag": "Накипіло",
     "aliases": [],

@@ -1,0 +1,56 @@
+{
+  "slug": "mtm-zaporizhzhia",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "tv",
+  "name": {
+    "uk": "МТМ",
+    "en": "MTM"
+  },
+  "sort": {
+    "uk": "МТМ",
+    "en": "MTM"
+  },
+  "match": [
+    "телеканал МТМ",
+    "телеканалу МТМ",
+    "Муніципальна телевізійна мережа",
+    "tvmtm.online"
+  ],
+  "type": {
+    "uk": "комунальний телеканал Запоріжжя",
+    "en": "municipal TV channel in Zaporizhzhia, Ukraine"
+  },
+  "summary": {
+    "uk": "Телеканал Запоріжжя, який випускає комунальне підприємство «Муніципальна телевізійна мережа». Засновник — Запорізька міська рада.",
+    "en": "A Zaporizhzhia TV channel run by the municipal company Municipal Television Network, founded by the Zaporizhzhia City Council."
+  },
+  "bio": {
+    "uk": "МТМ — комунальний телеканал Запоріжжя. Мовить у цифровому ефірі міста та в інтернеті, його випускає підприємство «Муніципальна телевізійна мережа», яке заснувала міська рада. У 2016 році канал змінив назву на «Телеканал Z», а під час повномасштабної війни повернув попередню, бо російська армія позначає літерою Z свою техніку.\n\nТелеканал фінансують із міського бюджету. У 2025 році місто витратило на нього 30,5 млн грн, на 2027 рік запланувало 38,2 млн."
+  },
+  "facts": [
+    [
+      "Засновник",
+      "Запорізька міська рада"
+    ]
+  ],
+  "website": "https://tvmtm.online",
+  "atlas": [
+    "atlas-329e0213a79586"
+  ],
+  "sources": [
+    {
+      "title": "МТМ: Про телеканал",
+      "url": "https://tvmtm.online/about/"
+    },
+    {
+      "title": "Запорізька міська рада: бюджет на 2027 рік",
+      "url": "https://zp.gov.ua/documents/408823-pro-biudzet-zaporizkoyi-miskoyi-teritorialnoyi-gromadi-na-2027-rik"
+    },
+    {
+      "title": "Запорізька міська рада: звіти про виконання бюджету",
+      "url": "https://zp.gov.ua/pages/166253-vikonannia-biudzetu-mista"
+    }
+  ],
+  "updated": "2027-01-02"
+}
