@@ -1,0 +1,66 @@
+{
+  "slug": "mahistratura-z-zhurnalistyky-erasmus-mundus-2027",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:17:42.932Z",
+  "result": {
+    "verdict": "ready",
+    "summary": "Правки першого проходу внесено правильно, нових помилок і суперечностей немає. Дати, суми, вимоги, спеціалізації та час за Києвом збігаються з джерелами. Фото в цьому проході не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Дедлайн 10 січня о 14:00 за Києвом, техпідтримка до 13:00 8 січня",
+        "status": "confirmed",
+        "evidence": "10 January at 13:00 CET; IT Support until 8 January at 12:00 CET",
+        "sourceUrl": "https://mundusjournalism.com/admissions/application-process",
+        "fix": ""
+      },
+      {
+        "claim": "Стипендія: 10–15 кандидатів, 1400 євро на місяць, без плати за обидва роки",
+        "status": "confirmed",
+        "evidence": "10–15 highest-ranking candidates; €1,400 per month for up to 24 months; waiver of all tuition fees",
+        "sourceUrl": "https://mundusjournalism.com/admissions/tuition-stipends-and-scholarships",
+        "fix": ""
+      },
+      {
+        "claim": "9000 і 12 000 євро для громадян країн поза ЄС",
+        "status": "confirmed",
+        "evidence": "First year €9,000 (non-EU); second year €12,000",
+        "sourceUrl": "https://mundusjournalism.com/admissions/tuition-stipends-and-scholarships",
+        "fix": ""
+      },
+      {
+        "claim": "Три місяці досвіду, C1, IELTS Academic від 7,0, диплом до 1 серпня",
+        "status": "confirmed",
+        "evidence": "Усі чотири вимоги є на сторінці; 7,0 однакові для чотирьох міст",
+        "sourceUrl": "https://mundusjournalism.com/admissions/admission-requirements",
+        "fix": ""
+      },
+      {
+        "claim": "Автор фото — Roar Lava Paaske / AU Foto",
+        "status": "confirmed",
+        "evidence": "Ім’я файла на сторінці: aula_roarlavapaaske_aufoto6175.jpg; окремого підпису на сторінці немає",
+        "sourceUrl": "https://mundusjournalism.com/admissions/application-process",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "Магістратура з журналістики Mundus Journalism приймає заявки до 10 січня",
+      "1400 євро на місяць на магістратуру з журналістики в Європі: дедлайн 10 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка за підписом у тексті; у проході 2 кінцевий файл візуально не перевірено",
+        "whereInText": "обкладинка",
+        "sourceHint": "Mundus Journalism, файл aula_roarlavapaaske_aufoto6175.jpg"
+      }
+    ]
+  }
+}
