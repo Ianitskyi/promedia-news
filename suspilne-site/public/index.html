@@ -63,7 +63,7 @@ nav{display:flex;gap:8px;padding-bottom:2px}nav a{flex:none;padding:9px 14px;bac
 <div class="top"><small><b>Бета-версія.</b> Незалежний проєкт ГО «ПроМедіа», не сайт Суспільного. Цифри ще звіряємо</small>
 <h1>Прозоре Суспільне</h1>
 <p>Куди йдуть гроші суспільного мовника: звіти компанії, державний бюджет, закупівлі й платежі в одному місці.</p>
-<nav class="scroll" aria-label="Розділи"><a href="#vezha">Витрати</a><a href="#panel">Панель</a><a href="#roky">Роки</a><a href="#napriamy">Напрями</a><a href="#kerivnytstvo">Правління</a><a href="#zakupivli">Закупівлі</a><a href="#platezhi">Платежі</a><a href="#dzherela">Джерела</a></nav></div>
+<nav class="scroll" aria-label="Розділи"><a href="#vezha">Витрати</a><a href="#porivniannia">Порівняння</a><a href="#panel">Панель</a><a href="#roky">Роки</a><a href="#napriamy">Напрями</a><a href="#kerivnytstvo">Правління</a><a href="#zakupivli">Закупівлі</a><a href="#platezhi">Платежі</a><a href="#dzherela">Джерела</a></nav></div>
 <div id="vezha" class="top"><h2 id="finding"></h2>
 <p id="lead"></p>
 <div class="yr" id="yr" role="group" aria-label="Рік"></div></div>
@@ -73,6 +73,26 @@ nav{display:flex;gap:8px;padding-bottom:2px}nav a{flex:none;padding:9px 14px;bac
 <div id="list"></div><div id="det" aria-live="polite"></div></div>
 <p class="s">Будівля намальована за фото телецентру на вулиці Юрія Іллєнка, 42. Поверхи тут — лише образ: сам телецентр Суспільне законсервувало на час війни. Сума охоплює всі джерела: бюджет, власні доходи, гранти. Вежа за 2023 рік побудована за примітками до фінансової звітності, тому статті там згруповано трохи інакше.</p>
 </div></section>
+<style>
+#porivniannia .hd{display:flex;gap:16px 28px;flex-wrap:wrap;align-items:end;justify-content:space-between}
+.seg{display:flex}.seg button{min-height:44px;padding:8px 16px;border:2px solid var(--ink);background:none;cursor:pointer;font-weight:700}.seg button+button{border-left:0}.seg button[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.cmp{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px 24px;margin-top:24px}
+.cmp figure{margin:0;display:grid;gap:6px;border-top:2px solid var(--ink);padding-top:10px}
+.cmp figcaption{display:flex;gap:8px;align-items:center;font-weight:700;min-height:44px;line-height:1.2}.cmp figcaption u{flex:none;width:14px;height:14px;border:2px solid var(--ink)}
+.cmp .dl{font-size:14px;color:var(--mut)}.cmp .dl b{color:var(--ink);font:600 20px/1.2 Unbounded,sans-serif;margin-right:6px}
+.cols{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;height:150px;align-items:end;margin-top:6px}
+.cols div{display:grid;grid-template-rows:auto minmax(0,1fr);height:100%;align-items:end;text-align:center;font-size:13px;font-variant-numeric:tabular-nums}
+.cols i{display:block;background:var(--mut);border-radius:4px 4px 0 0;min-height:2px;align-self:end}.cols div:last-child i{background:var(--ink)}
+.cols span{align-self:end;padding-bottom:3px}
+.yrs4{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;text-align:center;font-size:13px;color:var(--mut);border-top:1px solid var(--line);padding-top:3px}.yrs4 span:last-child{color:var(--ink);font-weight:700}
+@media(max-width:900px){.cmp{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:380px){.cmp{gap:24px 14px}.cols div{font-size:12px}}
+</style>
+<section id="porivniannia" class="band"><div class="in"><div class="hd"><div><h2>Що змінилося за чотири роки</h2>
+<p style="margin-top:10px">Ті самі вісім розділів витрат за 2022–2025 роки поруч. У кожній картці своя шкала, тож порівнюйте стовпчики всередині картки, а не між картками.</p></div>
+<div class="seg" id="cmpmode" role="group" aria-label="Одиниці"><button data-m="abs" aria-pressed="true">млн грн</button><button data-m="pct" aria-pressed="false">% витрат</button></div></div>
+<div class="cmp" id="cmp"></div>
+<p class="s" style="margin-top:16px">За 2023 рік статті взято з приміток до фінансової звітності, тому розділи «Енергія, вода, пальне» та «Техніка, софт і зв’язок» за цей рік зібрано трохи інакше і їх варто порівнювати обережно. Великі суми простою у 2022 році входять у «Зарплати».</p></div></section>
 <style>
 #panel{background:#15140f;color:#f6f2e2}#panel .in{display:grid;gap:26px}
 .dials{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}.dials figure{margin:0;display:grid;gap:8px;align-content:start}.dials svg{width:100%;display:block}
@@ -87,14 +107,14 @@ nav{display:flex;gap:8px;padding-bottom:2px}nav a{flex:none;padding:9px 14px;bac
 <div class="dials" id="dials"></div>
 <div class="low"><div><div class="odo" id="odo"></div><p class="s" style="margin-top:8px">млн грн із держбюджету, 2021 — листопад 2026</p></div>
 <div class="lamps">
-<div style="--c:#ff4a2b"><i></i><span><b>Збиток 150,2 млн грн</b><br>чистий результат 2025 року; амортизація становить 292,1 млн витрат</span></div>
-<div style="--c:#ffb020"><i></i><span><b>Грант JICA: 0 із 528,4 млн</b><br>обладнання заплановане на 2026 рік, касових видатків до листопада немає</span></div>
+<div style="--c:#ff4a2b"><i></i><span><b>Збиток 150,2 млн грн</b><br>бухгалтерський, за 2025 рік; без амортизації (292,1 млн) був би плюс</span></div>
+<div style="--c:#ffb020"><i></i><span><b>Грант JICA: 0 із 528,4 млн</b><br>обладнання заплановане на 2026 рік, до листопада грошей за ним не перераховували</span></div>
 <div style="--c:#35c26b"><i></i><span><b>Продажі: 45,5 млн грн</b><br>за плану 26,0 млн на 2025 рік</span></div>
 </div></div></div></section>
 <style>
 .two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:40px}
 #roky .bars{--n:44px;--e:64px}#roky .bars s{background:none}#roky .bars s i{background:var(--line)}#roky .bars s u{position:absolute;inset:0 auto 0 0;background:var(--ink)}#roky .bars s b{position:absolute;inset:0 auto 0 0;background:var(--r)}
-.kv{display:grid;grid-template-columns:44px repeat(3,minmax(0,1fr));gap:6px 12px;margin-top:18px;font-size:15px;font-variant-numeric:tabular-nums}.kv b{font-weight:500;color:var(--mut)}.kv span{text-align:right}.kv .neg{color:var(--r)}
+.kv{display:grid;grid-template-columns:44px repeat(4,minmax(0,1fr));gap:6px 12px;margin-top:18px;font-size:15px;font-variant-numeric:tabular-nums}.kv b{font-weight:500;color:var(--mut);overflow-wrap:anywhere}.kv span{text-align:right}.kv .neg{color:var(--r)}
 #biudzhet .new s{background:var(--r)}#biudzhet{padding-top:0}
 #napriamy{background:var(--soft)}#napriamy .bars{--n:minmax(0,1.4fr);--e:70px}#napriamy .bars s{background:none}#napriamy .bars s i{background:var(--r)}
 .hrs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;margin-top:22px}.hrs div{border-top:2px solid var(--ink);padding-top:8px}.hrs b{display:block;font:600 22px/1.2 Unbounded}
@@ -103,16 +123,16 @@ nav{display:flex;gap:8px;padding-bottom:2px}nav a{flex:none;padding:9px 14px;bac
 <section id="roky" class="band"><div class="in two"><div><h2>Витрати зросли майже вдвічі за сім років</h2>
 <div class="bars" id="ser"></div>
 <p class="s" style="margin-top:12px">Усі витрати компанії за рік, млн грн. Чорне — оплата праці, червоне — соціальні внески, сіре — решта. Дані за 2018–2024 роки взято з фінансової звітності, за 2025-й — зі звіту про виконання фінансового плану, тому з вежею суми можуть розходитися на 1–2%.</p></div>
-<div><h2>Людей менше, результат нестабільний</h2>
+<div><h2>Людей менше, а збиток — на папері</h2>
 <div class="kv" id="kv"></div>
-<p class="s" style="margin-top:12px">Працівники — середня кількість за рік. Підтримка з бюджету — сума, визнана в доходах. Результат — чистий прибуток або збиток, млн грн. Риска означає, що даних у звітах ми не знайшли.</p></div></div></section>
-<section id="biudzhet" class="band"><div class="in two"><div><h2>Бюджет зріс, але план виконували не завжди</h2><div class="bars" id="yrs"></div><p class="s" style="margin-top:12px">Суцільна смуга — профінансовано, бліда — річний план зі змінами, червоне — закон про бюджет-2027. Млн грн. 2026 рік — за 11 місяців.</p></div>
-<div><h2>2026 рік по місяцях</h2><div class="bars" id="mon"></div><p class="s" style="margin-top:12px">Касові видатки держбюджету, млн грн. Січень у звіті нульовий.</p></div></div></section>
+<p class="s" style="margin-top:12px">Люди — середня кількість працівників за рік. Решта — млн грн: підтримка з бюджету, визнана в доходах; знос будівель і техніки (амортизація); прибуток (плюс) або збиток (мінус) за рік. Риска означає, що даних у звітах ми не знайшли.</p><p style="margin-top:14px"><b>Що означає збиток.</b> Це різниця між усіма доходами й усіма витратами за бухгалтерським обліком. Він не означає, що Суспільне витратило більше грошей, ніж мало. У витрати входить амортизація — знос будівель і техніки, за який нікому не платять. У 2025 році збиток становив 150,2 млн грн за амортизації 292,1 млн: без неї доходи були б на 141,9 млн більші за витрати. Такий збиток ніхто не покриває грошима, він зменшує власний капітал компанії в балансі. Виняток — 2019 рік, коли збиток перевищив амортизацію.</p></div></div></section>
+<section id="biudzhet" class="band"><div class="in two"><div><h2>Суспільне не завжди отримувало все заплановане</h2><div class="bars" id="yrs"></div><p class="s" style="margin-top:12px">Суцільна смуга — скільки грошей держава фактично перерахувала, бліда — скільки заклала в бюджет на рік з усіма змінами, червоне — закон про бюджет-2027. Млн грн. 2026 рік — за 11 місяців.</p><p style="margin-top:14px"><b>Що буває з різницею.</b> Якщо за рік перераховано менше, ніж закладено, Суспільне цих грошей просто не отримує. Вони не повертаються і не переходять на наступний рік: наприкінці грудня невикористаний залишок плану згорає. Найбільше недоотримано у 2021 році (329 млн грн) і 2022-му (180 млн). Чому так сталося, ці дані не пояснюють.</p></div>
+<div><h2>2026 рік по місяцях</h2><div class="bars" id="mon"></div><p class="s" style="margin-top:12px">Скільки грошей Казначейство перерахувало Суспільному кожного місяця, млн грн. У бюджетних звітах це називають касовими видатками. За січень у даних нуль.</p></div></div></section>
 <section id="napriamy" class="band"><div class="in"><h2>На що пішли бюджетні гроші у 2025 році</h2>
 <p style="margin-top:10px">Детального кошторису Суспільне не має, бо це акціонерне товариство, а не бюджетна установа. Найближчий документ — звіт про виконання паспорта бюджетної програми. У ньому радіо й телеефір видно окремо, але лише як плату за трансляцію сигналу.</p>
 <div class="bars" id="dir"></div>
 <div class="hrs" id="hrs"></div>
-<p class="s" style="margin-top:12px">Млн грн, касові видатки за 2025 рік: 2 174,7 млн із 2 175,0 млн за планом. Витрати на окремі канали («Культура», «Спорт», регіональні) у жодному знайденому документі не розписано.</p></div></section>
+<p class="s" style="margin-top:12px">Млн грн, фактично перераховано за 2025 рік: 2 174,7 млн із 2 175,0 млн за планом. Витрати на окремі канали («Культура», «Спорт», регіональні) у жодному знайденому документі не розписано.</p></div></section>
 <style>
 #kerivnytstvo .two{align-items:start}.tbl{display:grid;gap:0;margin-top:16px;font-size:15px;font-variant-numeric:tabular-nums}
 .tbl div{display:grid;grid-template-columns:56px repeat(3,minmax(0,1fr));gap:10px;padding:9px 0;border-bottom:1px solid var(--line)}.tbl div:first-child{font-weight:700;border-bottom:2px solid var(--ink)}.tbl span{text-align:right}.tbl span:first-child{text-align:left}
@@ -186,15 +206,20 @@ $('det').innerHTML=`<span>${all?'Усі витрати':G[i].n}</span><strong>${
 $('yr').innerHTML='<span>Рік:</span>'+[2025,2024,2023,2022].map(y=>`<button data-y="${y}" aria-pressed="false">${y}</button>`).join('');
 $('yr').onclick=e=>{const b=e.target.closest('button');if(b)build(+b.dataset.y)};
 const on=e=>{const t=e.target.closest('[data-i]');if(t)pick(+t.dataset.i===cur?-1:+t.dataset.i)};$('tower').onclick=on;$('list').onclick=on;build(2025);
+const CY=[2022,2023,2024,2025],GS=y=>{const v=YD[y][1].map(a=>a.reduce((x,z)=>x+z,0));v[6]+=YD[y][0]-v.reduce((x,z)=>x+z,0);return v};
+const CV=CY.map(GS);let cmode='abs';
+const cmp=()=>{$('cmp').innerHTML=GN.map((g,i)=>{const v=CY.map((y,k)=>cmode==='abs'?CV[k][i]/1e3:CV[k][i]/YD[y][0]*100),mx=Math.max(...v),d=cmode==='abs'?(v[3]/v[0]-1)*100:v[3]-v[0];
+return`<figure><figcaption><u style="background:${g[1]}"></u>${g[0]}</figcaption><div class="dl"><b>${d>0?'+':d<0?'−':''}${f(Math.abs(d),cmode==='abs'?0:1)}${cmode==='abs'?'%':' в. п.'}</b>2025 проти 2022</div><div class="cols">${v.map((x,k)=>`<div title="${CY[k]}: ${f(x)}${cmode==='abs'?' млн грн':'% витрат'}"><span>${f(x,cmode==='abs'&&x>=100?0:1)}</span><i style="height:${Math.max(x/mx*100,1)}%"></i></div>`).join('')}</div><div class="yrs4">${CY.map(y=>`<span>${y}</span>`).join('')}</div></figure>`}).join('')};
+$('cmpmode').onclick=e=>{const b=e.target.closest('button');if(!b)return;cmode=b.dataset.m;document.querySelectorAll('#cmpmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));cmp()};cmp();
 const P=(a,r)=>{const t=(150+a*240)*Math.PI/180;return[(120+r*Math.cos(t)).toFixed(1),(118+r*Math.sin(t)).toFixed(1)]},arc=(a,b,r)=>`M${P(a,r)}A${r} ${r} 0 ${(b-a)*240>180?1:0} 1 ${P(b,r)}`;
 const dial=(v,txt,l,r,mk)=>{let t='';for(let k=0;k<=10;k++)t+=`<path d="M${P(k/10,k%5?88:82)}L${P(k/10,96)}" stroke="#f6f2e2" stroke-width="${k%5?2:4}"/>`;
 return`<svg viewBox="0 0 240 196" role="img" aria-label="${txt}"><circle cx="120" cy="118" r="114" fill="#24221a"/><path d="${arc(0,1,104)}" fill="none" stroke="#4a4637" stroke-width="8"/><path d="${arc(0,v,104)}" fill="none" stroke="#ffd21f" stroke-width="8"/>${t}${mk!=null?`<path d="M${P(mk,78)}L${P(mk,110)}" stroke="#ff4a2b" stroke-width="5"/>`:''}<path d="M120 118L${P(v,74)}" stroke="#ff4a2b" stroke-width="5" stroke-linecap="round"/><circle cx="120" cy="118" r="9" fill="#f6f2e2"/><text x="120" y="164" text-anchor="middle" fill="#f6f2e2" font-family="Unbounded,sans-serif" font-size="25" font-weight="600">${txt}</text><text x="38" y="190" fill="#b5af9a" font-size="13" text-anchor="middle">${l}</text><text x="202" y="190" fill="#b5af9a" font-size="13" text-anchor="middle">${r}</text></svg>`};
 $('dials').innerHTML=[[2137.617/2472.698,'86%','0','100%',11/12,'Швидкість: бюджет-2026','За 11 місяців профінансовано 2 137,6 із 2 472,7 млн грн. Червона риска — рівномірний темп, 92%.'],[3055/3800,'80%','порожньо','повний',null,'Пальне: бюджет-2027','3 055 млн грн із 3 800 млн, які громадські організації вважають нормою закону.'],[(1269112+271085)/2464819,'62%','0','100%',null,'Оберти: люди','Частка зарплат і соціальних внесків у витратах 2025 року. У середньому 3 485 працівників.']].map(d=>`<figure>${dial(d[0],d[1],d[2],d[3],d[4])}<figcaption><b>${d[5]}</b>${d[6]}</figcaption></figure>`).join('');
 $('odo').innerHTML=[...'11 053'].map(c=>c===' '?'<span class="sp"></span>':`<span>${c}</span>`).join('');
-const S=[[2018,1311749,533274,114086,803725,4689,-355025],[2019,1524960,618844,132298,960062,4120,-359909],[2020,1610449,724351,155418,null,null,150785],[2021,2001853,892749,190952,null,3765,94592],[2022,1831057,890662,191031,1417134,3751,-118876],[2023,1770636,921132,195213,1443374,3453,-72448],[2024,2016452,1039290,222172,1643588,3413,112953],[2025,2464819,1275361,271085,2025263,3485,-150221]];
+const S=[[2018,1311749,533274,114086,803725,4689,-355025,434338],[2019,1524960,618844,132298,960062,4120,-359909,283516],[2020,1610449,724351,155418,null,null,150785,206248],[2021,2001853,892749,190952,null,3765,94592,216119],[2022,1831057,890662,191031,1417134,3751,-118876,246137],[2023,1770636,921132,195213,1443374,3453,-72448,196194],[2024,2016452,1039290,222172,1643588,3413,112953,236962],[2025,2464819,1275361,271085,2025263,3485,-150221,292071]];
 $('ser').innerHTML=S.map(s=>`<div><span>${s[0]}</span><s><i style="width:${s[1]/24648.19}%"></i>${s[2]?`<b style="width:${(s[2]+s[3])/24648.19}%"></b><u style="width:${s[2]/24648.19}%"></u>`:''}</s><em>${f(s[1]/1e3,0)}</em></div>`).join('');
 const nd='<span>—</span>';
-$('kv').innerHTML='<b>Рік</b><span><b>Працівники</b></span><span><b>З бюджету</b></span><span><b>Результат</b></span>'+S.map(s=>`<b>${s[0]}</b>${s[5]?`<span>${f(s[5],0)}</span>`:nd}${s[4]?`<span>${f(s[4]/1e3,0)}</span>`:nd}<span class="${s[6]<0?'neg':''}">${s[6]>0?'+':''}${f(s[6]/1e3)}</span>`).join('');
+$('kv').innerHTML='<b>Рік</b><span><b>Люди</b></span><span><b>З бюджету</b></span><span><b>Знос</b></span><span><b>Плюс / мінус</b></span>'+S.map(s=>`<b>${s[0]}</b>${s[5]?`<span>${f(s[5],0)}</span>`:nd}${s[4]?`<span>${f(s[4]/1e3,0)}</span>`:nd}<span>${f(s[7]/1e3,0)}</span><span class="${s[6]<0?'neg':''}">${s[6]>0?'+':''}${f(s[6]/1e3)}</span>`).join('');
 const Y=[[2021,1942.8,2272.2],[2022,1476.2,1656.1],[2023,1504.1,1504.2],[2024,1817.8,1826.8],[2025,2174.7,2175],[2026,2137.6,2472.7],[2027,0,3055]];
 $('yrs').innerHTML=Y.map(y=>`<div class="${y[1]?'':'new'}"><span>${y[0]}</span><s style="width:${y[2]/30.55}%"><i style="width:${y[1]/y[2]*100}%"></i></s><em>${f(y[1]||y[2],0)}</em></div>`).join('');
 const M=[['Січень',0],['Лютий',295.2],['Березень',224.7],['Квітень',190.4],['Травень',181.2],['Червень',222.1],['Липень',197.7],['Серпень',172.8],['Вересень',191.9],['Жовтень',197.9],['Листопад',263.8]];
