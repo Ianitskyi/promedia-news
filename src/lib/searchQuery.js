@@ -1,8 +1,9 @@
-// Пошук по опублікованому: новини й статті, проєкти, картки людей і брендів.
+// Пошук по опублікованому: новини й статті, проєкти, картки людей і брендів, сторінки проєктів мережі.
 import { parseQuery, ftsExpression, foldWord, sameG, snippet, highlight } from "./searchText.js";
 import { SEARCH_LANGS } from "./searchIndex.js";
 import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
+import { NETWORK_PAGES } from "./networkPages.js";
 
 export const PAGE_SIZE = 20;
 export const SECTIONS = { news: "Новини", articles: "Статті", opportunities: "Можливості", press: "Пресреліз", blogs: "Блоги", projects: "" };
@@ -65,6 +66,25 @@ export function findProfiles(terms, lang, limit = 4) {
   return [...scan(PEOPLE, PEOPLE_SITE_URL, "person"), ...scan(BRANDS, BRANDS_SITE_URL, "brand")].slice(0, limit);
 }
 
+// Сторінки проєктів мережі (Дані, Інструменти, Ігри, Атлас, «Прозоре Суспільне»…): список лежить у коді,
+// до бази не звертаємось. Усі слова запиту мають бути в назві, ключових словах чи описі, і хоча б одне — у назві
+// чи ключових словах, щоб загальні слова на кшталт «медіа» не тягли у видачу всі сторінки.
+const splitWords = s => String(s || "").split(/[^\p{L}\p{N}'’ʼ]+/u).filter(Boolean).map(w => sameG(foldWord(w)));
+let pageWords = null;
+export function findPages(terms, lang, limit = 4) {
+  if (!terms.length || terms.some(t => t.cjk)) return [];
+  pageWords ||= NETWORK_PAGES.map(p => ({ head: splitWords([p.name.uk, p.name.en, p.words].join(" ")), tail: splitWords([p.note.uk, p.note.en].join(" ")) }));
+  const hit = (t, words) => words.some(w => t.text.length < 4 ? w === t.text : w.startsWith(t.stem));
+  const pick = o => o?.[lang] || (lang === "uk" ? "" : o?.en) || o?.uk || "";
+  const found = [];
+  NETWORK_PAGES.forEach((p, i) => {
+    const w = pageWords[i], inHead = terms.filter(t => hit(t, w.head)).length;
+    if (!inHead || !terms.every(t => hit(t, w.head) || hit(t, w.tail))) return;
+    found.push({ score: inHead, i, item: { kind: "page", name: pick(p.name), note: pick(p.note), url: pick(p.url) } });
+  });
+  return found.sort((a, b) => b.score - a.score || a.i - b.i).slice(0, limit).map(f => f.item);
+}
+
 export async function search(db, params, now = new Date()) {
   const terms = parseQuery(params.q);
   const empty = { items: [], profiles: [], more: false, loose: false };
@@ -82,6 +102,6 @@ export async function search(db, params, now = new Date()) {
     url: r.kind === "project" ? `https://projects.promedia.report${lp}/project/${r.slug}` : `https://news.promedia.report${lp}/article/${r.slug}`,
     title: highlight(r.title, terms), snippet: snippet(r.excerpt, r.body, terms), publishedAt: r.published_at
   }));
-  const profiles = params.page === 1 && !params.section && !params.period && !params.from && !params.to ? findProfiles(terms, params.lang) : [];
+  const profiles = params.page === 1 && !params.section && !params.period && !params.from && !params.to ? [...findProfiles(terms, params.lang), ...findPages(terms, params.lang)] : [];
   return { items, profiles, more: !loose && rows.length > PAGE_SIZE, loose };
 }
