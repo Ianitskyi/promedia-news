@@ -98,4 +98,5 @@
 - `auto-percent-no-space` (error, з 2026-12-28): Знак відсотка пишемо разом із числом: 50%, а не 50 %
 - `auto-truexa` (error, з 2026-12-29): «Труха» латиницею — Truexa, як вона пише себе сама (truexa.com), а не Trukha чи Truha
 - `auto-uk-we-did-not-find` (warning, з 2026-12-30): Не пишемо, чого ми не знайшли чи не бачили, якщо це не потрібно для розуміння новини; скажіть про це редакторові в чаті
+- `auto-en-possessive-the` (warning, з 2027-01-02): Присвійна форма перед назвою з The звучить незграбно: замість Ukraine's The Bachelor пишемо Ukraine's version of The Bachelor
 

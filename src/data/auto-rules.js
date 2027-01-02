@@ -282,5 +282,30 @@ export const AUTO_RULES = [
     },
     "addedAt": "2026-12-30",
     "addedBy": "Claude (навчання на помилках)"
+  },
+  {
+    "id": "auto-en-possessive-the",
+    "category": "translation",
+    "level": "warning",
+    "fields": [
+      "titleEn",
+      "excerptEn",
+      "bodyMdEn"
+    ],
+    "pattern": "[’']s The [A-Z]",
+    "flags": "",
+    "skipQuoted": true,
+    "message": "Присвійна форма перед назвою з The звучить незграбно: замість Ukraine's The Bachelor пишемо Ukraine's version of The Bachelor",
+    "why": "Правка Андрія Яніцького, 02.01.2027, новина про Анну Калину",
+    "examples": {
+      "bad": [
+        "Head of production for Ukraine's The Bachelor leaves Starlight Media"
+      ],
+      "good": [
+        "Head of studio behind Ukraine's version of The Bachelor leaves Starlight Media"
+      ]
+    },
+    "addedAt": "2027-01-02",
+    "addedBy": "Claude (навчання на помилках)"
   }
 ];
