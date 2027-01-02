@@ -1,0 +1,130 @@
+{
+  "slug": "hromadske-radio-vidnovylo-prohramu-pora-roku",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T17:55:20.133Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 19 речень із фактами (із заголовком, анонсом і підписом) та 2 прямі цитати. Фактичних помилок немає, тверджень, сильніших за джерело, немає. Потрібні три дрібні правки: два надто близькі перекази й посада Андрія Куликова. Допис у Facebook не відкривався, його звірено за текстом, який надіслав редактор; посаду авторки допису підтверджує сторінка команди радіо. Обкладинку переглянуто візуально: афіша з назвою «Пора року» й портретом відповідає підпису; напис на ній не називає Андрія Куликова. Погодження зображення редактором рецензент не бачив.",
+    "factCheck": [
+      {
+        "claim": "Перший оновлений випуск прозвучав 27 грудня",
+        "status": "confirmed",
+        "evidence": "У розмові від 28.12.2026: «дебют оновленої програми відбувся вчора»; аудіофайл випуску має назву PORA-ROKU-2026-12-27. 27 грудня 2026 року — неділя.",
+        "sourceUrl": "https://hromadske.radio/podcasts/pora-roku/ukrainska-boyova-muzyka-rep-shchedryk-ta-pavlo-hots-iz-hurtu-nazva",
+        "fix": ""
+      },
+      {
+        "claim": "Щонеділі о 17:10 у прямому ефірі",
+        "status": "confirmed",
+        "evidence": "Допис (за текстом від редактора), сторінка програми і слова ведучого у випуску збігаються.",
+        "sourceUrl": "https://hromadske.radio/podcasts/pora-roku",
+        "fix": ""
+      },
+      {
+        "claim": "Головна редакторка радіо Вікторія Єрмолаєва",
+        "status": "confirmed",
+        "evidence": "Сторінка команди: «Головна редакторка, ведуча».",
+        "sourceUrl": "https://hromadske.radio/team",
+        "fix": ""
+      },
+      {
+        "claim": "Після кількарічної перерви; попередній найновіший випуск — 4 червня 2023 року",
+        "status": "confirmed",
+        "evidence": "Ведучий каже, що «кілька років» не було регулярного виходу; на сторінці програми попередній випуск датовано 04.06.2023.",
+        "sourceUrl": "https://hromadske.radio/podcasts/pora-roku",
+        "fix": ""
+      },
+      {
+        "claim": "Назва від слова «рок», у програмі також джаз і блюз",
+        "status": "confirmed",
+        "evidence": "Назва — допис і пояснення ведучого; «і джаз, і блюз» — розмова.",
+        "sourceUrl": "https://hromadske.radio/news/2026/12/28/pora-roku-povertaietsia-andriy-kulykov-rozpoviv-pro-muzychnu-prohramu-na-hromadskomu-radio",
+        "fix": ""
+      },
+      {
+        "claim": "Програма починалася на «Ера FM», 2016 року перейшла на «Громадське радіо»",
+        "status": "confirmed",
+        "evidence": "Прямо сказано в розмові.",
+        "sourceUrl": "https://hromadske.radio/news/2026/12/28/pora-roku-povertaietsia-andriy-kulykov-rozpoviv-pro-muzychnu-prohramu-na-hromadskomu-radio",
+        "fix": ""
+      },
+      {
+        "claim": "Дві цитати звукорежисерів",
+        "status": "confirmed",
+        "evidence": "Обидві збігаються з розмовою дослівно, контекст не змінено.",
+        "sourceUrl": "https://hromadske.radio/news/2026/12/28/pora-roku-povertaietsia-andriy-kulykov-rozpoviv-pro-muzychnu-prohramu-na-hromadskomu-radio",
+        "fix": ""
+      },
+      {
+        "claim": "Принаймні одна пісня кримськотатарською в кожному випуску",
+        "status": "confirmed",
+        "evidence": "Прямо сказано в розмові.",
+        "sourceUrl": "https://hromadske.radio/news/2026/12/28/pora-roku-povertaietsia-andriy-kulykov-rozpoviv-pro-muzychnu-prohramu-na-hromadskomu-radio",
+        "fix": ""
+      },
+      {
+        "claim": "Рубрика «Лише на Громадському радіо» присвячена розмовам із виконавцями",
+        "status": "confirmed",
+        "evidence": "У випуску ведучий пояснює, що має на увазі саме розмови з творцями й виконавцями. У розмові на сайті він пов'язує рубрику ще й із прем'єрами пісень, але це не суперечить тексту.",
+        "sourceUrl": "https://hromadske.radio/podcasts/pora-roku/ukrainska-boyova-muzyka-rep-shchedryk-ta-pavlo-hots-iz-hurtu-nazva",
+        "fix": ""
+      },
+      {
+        "claim": "Гість — Павло Гоц із гурту NAZVA; запрошення слухачам і військовим; подкаст-платформи",
+        "status": "confirmed",
+        "evidence": "Усе є на сторінці випуску.",
+        "sourceUrl": "https://hromadske.radio/podcasts/pora-roku/ukrainska-boyova-muzyka-rep-shchedryk-ta-pavlo-hots-iz-hurtu-nazva",
+        "fix": ""
+      },
+      {
+        "claim": "Андрій Куликов — співзасновник «Громадського радіо»",
+        "status": "confirmed",
+        "evidence": "Сайт радіо пише «засновник»; «співзасновник» — в інтерв'ю «Українській правді». На нинішній сторінці команди голова правління — Тетяна Курманова, тож називати пана Андрія головою правління не можна.",
+        "sourceUrl": "https://life.pravda.com.ua/society/2020/10/21/242743/",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "звучать українські записи, які нечасто потрапляють до звичних плейлистів",
+        "likelySource": "https://hromadske.radio/podcasts/pora-roku — «незвичайна українська музика — та, яку рідко почуєш у звичайних плейлистах»",
+        "kind": "close_paraphrase",
+        "fix": "У «Порі року» грають здебільшого незвичайну українську музику, а в новій версії обіцяють і деякі зарубіжні пісні."
+      },
+      {
+        "fragment": "На «Громадське радіо» журналіст переніс програму 2016 року, коли пішов з телебачення.",
+        "likelySource": "https://hromadske.radio/news/2026/12/28/pora-roku-povertaietsia-andriy-kulykov-rozpoviv-pro-muzychnu-prohramu-na-hromadskomu-radio — «А 2016 року, коли я нарешті пішов з телебачення… переніс програму на Громадське радіо»",
+        "kind": "close_paraphrase",
+        "fix": "З 2016 року, після завершення телевізійної роботи пана Андрія, програма виходила вже на «Громадському радіо»."
+      }
+    ],
+    "style": [],
+    "houseRules": [
+      {
+        "rule": "Людину при першій згадці називаємо з найвищою посадою",
+        "fragment": "журналіста **Андрія Куликова**",
+        "fix": "журналіста й голови Комісії з журналістської етики **Андрія Куликова** (так його названо в новині ProMedia від 14.12.2026)"
+      },
+      {
+        "rule": "Географічний контекст заголовків у перекладах",
+        "fragment": "«Громадське радіо» відновило музичну програму Андрія Куликова",
+        "fix": "Український заголовок не змінювати. Для перекладу: Ukraine's Hromadske Radio revives Andrii Kulykov's music show"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, куди писати: Viber 067 674 04 76.",
+        "why": "Текст запрошує надсилати музику, але не каже куди. Номер є на сторінці випуску. Необов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "«Громадське радіо» відновило музичну програму Андрія Куликова",
+      "«Громадське радіо» повернуло в ефір музичну програму «Пора року»"
+    ],
+    "illustration": []
+  }
+}
