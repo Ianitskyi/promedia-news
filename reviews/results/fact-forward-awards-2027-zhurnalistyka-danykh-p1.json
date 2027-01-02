@@ -1,0 +1,181 @@
+{
+  "slug": "fact-forward-awards-2027-zhurnalistyka-danykh",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:14:50.364Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено з текстами джерел усі речення з фактами, заголовок і опис; прямих цитат у тексті немає. Дати, номінації, обмеження за країнами й переведення часу правильні. Обов'язково виправити три місця, сильніші або неточні щодо джерела: «по 10 тисяч» (у правилах — до 10 тисяч), «рекомендація викладача» (потрібен контакт викладача, який підтвердить роботу) і «здебільшого створив ШІ» (у правилах поріг суворіший). Правки короткі. Обкладинку візуально не перевірено.",
+    "factCheck": [
+      {
+        "claim": "Три головні нагороди — по 10 тисяч доларів, студентська — 5 тисяч",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Сторінка: $10,000 each і $5,000. Правила, п. 9: up to US $10,000 each, up to US $5,000; NORC може вручити менше нагород або жодної. За п. 22 у разі розбіжності діють правила.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": "«Три головні нагороди — до 10 тисяч доларів кожна»; «до 5 тисяч доларів»"
+      },
+      {
+        "claim": "Для студентської номінації потрібна рекомендація викладача",
+        "status": "wrong",
+        "evidence": "Потрібен faculty reference: ім'я, посада й університетська пошта викладача, який може підтвердити роботу студента; з такими викладачами фіналістів NORC зв'яжеться сам. Рекомендаційного листа не вимагають.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/FF-Awards-Entry-Guide-2027.pdf",
+        "fix": "«потрібен викладач, який підтвердить роботу студента»"
+      },
+      {
+        "claim": "Роботи, які здебільшого створив ШІ, не розглядатимуть",
+        "status": "doubtful",
+        "evidence": "Правила, п. 7: не допускають роботу, generated in substantial part, навіть якщо про це повідомили; ШІ дозволено лише обмежено. «Здебільшого» звучить як понад половину, тобто м'якше за правило.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": "«Роботи, значну частину яких створив ШІ, не допускають, навіть якщо про це повідомити»"
+      },
+      {
+        "claim": "Сторінка й інструкція вимагають опублікованих робіт, а пункт правил дозволяє дискваліфікувати за попередню публікацію",
+        "status": "doubtful",
+        "evidence": "Суперечність справжня: п. 17 правил називає previously published підставою для дискваліфікації. Але сторінка каже presented in English і made for the general public, інструкція — published, presented, or launched.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": "«інструкція вимагає вже опублікованих чи представлених робіт, а один із пунктів правил…»"
+      },
+      {
+        "claim": "NORC — незалежна дослідницька організація при Чиказькому університеті, з 1941 року",
+        "status": "confirmed",
+        "evidence": "Independent affiliate of the University of Chicago; founding in 1941, перше опитування — про ставлення американців до вступу у війну.",
+        "sourceUrl": "https://www.norc.org/about/who-we-are.html",
+        "fix": ""
+      },
+      {
+        "claim": "Премію вручатимуть уперше",
+        "status": "confirmed",
+        "evidence": "Debuting in 2027",
+        "sourceUrl": "https://www.norc.org/fact-forward-awards.html",
+        "fix": ""
+      },
+      {
+        "claim": "Внеску за участь немає",
+        "status": "confirmed",
+        "evidence": "Правила: no purchase, fee, or payment is necessary to enter",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Номінації за вплив, візуалізацію, прорив; у «прориві» можуть бути дослідники й розробники",
+        "status": "confirmed",
+        "evidence": "Описи збігаються; джерело додає ще підприємців.",
+        "sourceUrl": "https://www.norc.org/fact-forward-awards.html",
+        "fix": ""
+      },
+      {
+        "claim": "Роботи 2025 або 2026 року, англійською, будь-який формат",
+        "status": "confirmed",
+        "evidence": "FAQ та інструкція: 2025 and/or 2026, in English; print, video, podcasts, newsletters, social media",
+        "sourceUrl": "https://www.norc.org/fact-forward-awards.html",
+        "fix": ""
+      },
+      {
+        "claim": "До п'яти авторів, лише люди, від 18 років, одна робота — одна номінація",
+        "status": "confirmed",
+        "evidence": "FAQ сторінки й п. 4 правил. Правила додають: і повноліття за законом країни проживання.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Україна не в переліку заборонених; виняток — Крим, Донеччина, Луганщина; причина — санкції США",
+        "status": "confirmed",
+        "evidence": "П. 4: ordinarily resident in, or a national of, територій під всеосяжними санкціями США, зокрема Crimea, Donetsk, and Luhansk regions of Ukraine. Правила не розрізняють окуповану й підконтрольну частини.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Громадяни Росії та Білорусі участі не беруть",
+        "status": "confirmed",
+        "evidence": "П. 4; заборона стосується також тих, хто там постійно живе. Окремо виключено жителів Італії, Бразилії, Індії та Квебеку.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Про ШІ треба повідомити, навіть якщо він допомагав лише з перекладом",
+        "status": "confirmed",
+        "evidence": "П. 7 прямо називає translation",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Форма не зберігає чернеток; посилання на форму, правила й інструкцію",
+        "status": "confirmed",
+        "evidence": "Інструкція: the form doesn't save your progress. Усі три адреси збігаються з посиланнями на сторінці премії.",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/FF-Awards-Entry-Guide-2027.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Форма закриється о 23:59 за Чикаго, у Києві буде 07:59 23 січня",
+        "status": "confirmed",
+        "evidence": "11:59 p.m. Central 22 січня (UTC−6) = 05:59 UTC = 07:59 за Києвом (UTC+2)",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Переможцям напишуть орієнтовно 15 квітня",
+        "status": "confirmed",
+        "evidence": "П. 10: on or about April 15, 2027; відповісти треба за сім днів",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "З призу нерезидентів США зазвичай утримують 30%, угода може зменшити ставку",
+        "status": "confirmed",
+        "evidence": "П. 11: generally subject to 30%; reduced treaty rate may apply",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "робота з даними, яка багато змінила в суспільстві",
+        "problem": "Розмовно й трохи сильніше за джерело (major contribution to society)",
+        "fix": "«журналістика даних, яка зробила вагомий внесок у життя суспільства»"
+      },
+      {
+        "fragment": "Громадяни Росії та Білорусі участі не беруть",
+        "problem": "Читається як їхнє рішення, а не заборона",
+        "fix": "«Громадян і постійних жителів Росії та Білорусі до участі не допускають»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Погодження конкретного зображення",
+        "fragment": "Підпис обкладинки: Логотип NORC",
+        "fix": "У наданих матеріалах немає погодження саме цього логотипа, файл мені не надано. Фото не перевірено візуально. Показати редакторові кінцевий файл до випуску."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що заявок не приймають і від жителів Італії",
+        "why": "Там живе багато українців, для них це вирішальна умова"
+      },
+      {
+        "suggestion": "Додати, що переможець має відповісти на лист за сім днів",
+        "why": "Інакше приз втрачають (п. 10 правил)"
+      },
+      {
+        "suggestion": "Уточнити, що правила не розрізняють окуповану й підконтрольну частини Донеччини та Луганщини",
+        "why": "Читачі з підконтрольних громад мають знати, що обмеження може стосуватися і їх"
+      }
+    ],
+    "headlineOptions": [
+      "До 10 тисяч доларів за журналістику даних: дедлайн 22 січня",
+      "NORC приймає роботи на нову премію за журналістику даних: дедлайн 22 січня",
+      "Нова американська премія шукає журналістику даних: дедлайн 22 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Логотип NORC або Fact Forward Awards",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://www.norc.org/fact-forward-awards.html"
+      }
+    ]
+  }
+}
