@@ -452,6 +452,26 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "anastasiia-hlukhovska",
+    "tag": "Анастасія Глуховська",
+    "aliases": [
+      "Anastasia Hlukhovska",
+      "Anastasiya Glukhovska"
+    ],
+    "name": {
+      "uk": "Анастасія Глуховська",
+      "en": "Anastasiia Hlukhovska"
+    },
+    "role": {
+      "uk": "журналістка з Мелітополя, цивільна заручниця Росії",
+      "en": "Journalist from Melitopol, a civilian hostage held by Russia"
+    },
+    "summary": {
+      "uk": "Працювала у виданні «РІА-Мелітополь». Росія незаконно утримує її з 20 серпня 2023 року без офіційних обвинувачень і без зв'язку з родиною.",
+      "en": "She worked for the Ukrainian local outlet RIA-Melitopol. Russia has unlawfully held her since 20 August 2023 without formal charges and without contact with her family."
+    }
+  },
+  {
     "slug": "anastasiia-hudyma",
     "tag": "Анастасія Гудима",
     "aliases": [
