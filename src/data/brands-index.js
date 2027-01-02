@@ -1116,6 +1116,28 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "zhmerynska-hazeta",
+    "tag": "Жмеринська газета",
+    "aliases": [
+      "Жмеринка.City"
+    ],
+    "group": "ua",
+    "kind": "newspaper",
+    "country": "Україна",
+    "name": {
+      "uk": "Жмеринська газета",
+      "en": "Zhmerynska Hazeta"
+    },
+    "type": {
+      "uk": "щотижнева газета з Жмеринки на Вінниччині",
+      "en": "weekly newspaper from Zhmerynka, Vinnytsia region"
+    },
+    "summary": {
+      "uk": "Приватна місцева газета, редакція якої також веде сайт «Жмеринка.City».",
+      "en": "A private local newspaper whose newsroom also runs the Zhmerynka.City website."
+    }
+  },
+  {
     "slug": "zbruch",
     "tag": "Збруч",
     "aliases": [],

@@ -1,0 +1,51 @@
+{
+  "slug": "zhmerynska-hazeta",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "newspaper",
+  "name": {
+    "uk": "Жмеринська газета",
+    "en": "Zhmerynska Hazeta"
+  },
+  "sort": {
+    "uk": "Жмеринська газета",
+    "en": "Zhmerynska Hazeta"
+  },
+  "aliases": [
+    "Жмеринка.City"
+  ],
+  "match": [
+    "«Жмеринська газета»",
+    "«Жмеринської газети»"
+  ],
+  "type": {
+    "uk": "щотижнева газета з Жмеринки на Вінниччині",
+    "en": "weekly newspaper from Zhmerynka, Vinnytsia region"
+  },
+  "summary": {
+    "uk": "Приватна місцева газета, редакція якої також веде сайт «Жмеринка.City».",
+    "en": "A private local newspaper whose newsroom also runs the Zhmerynka.City website."
+  },
+  "bio": {
+    "uk": "«Жмеринська газета» у вересні 2026 року відзначила 15-річчя від виходу першого номера. Видавець — приватне підприємство «Редакція «Жмеринська газета», зареєстроване 2013 року. Редакторка газети й сайту — Яна Сладковська. Видання входить до мережі локальних медіа City. За даними редакції, у соцмережах воно має близько 100 тисяч підписників."
+  },
+  "sources": [
+    {
+      "title": "ІМІ: «Жмеринська газета» відзначила 15-річчя (07.10.2026)",
+      "url": "https://imi.org.ua/news/vid-drukovanoyi-gazety-do-multymedijnogo-media-zhmerynska-gazeta-vidznachyla-15-richchya"
+    },
+    {
+      "title": "Жмеринка.City: про нас",
+      "url": "https://zhmerynka.city/home/about"
+    },
+    {
+      "title": "YouControl: ПП «Редакція «Жмеринська газета»",
+      "url": "https://youcontrol.com.ua/catalog/company_details/38539866/"
+    }
+  ],
+  "atlas": [
+    "atlas-d836346697f6a0",
+    "atlas-67379da4cf309f"
+  ],
+  "updated": "2027-01-02"
+}
