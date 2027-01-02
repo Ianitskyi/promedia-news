@@ -114,3 +114,21 @@ test("г and ґ are the same letter for the reader", async () => {
   assert.equal((await search(db, params("ґазета"))).items.length, 1);
   assert.equal((await search(db, params("премія Гонгадзе"))).items.length, 1);
 });
+
+test("search finds pages of ProMedia network projects without touching the database", async () => {
+  const { findPages } = await import("../src/lib/searchQuery.js");
+  const names = q => findPages(parseQuery(q), "uk", 10).map(p => p.name);
+  assert.equal(names("Прозоре Суспільне")[0], "Прозоре Суспільне");
+  assert.ok(names("суспільного правління").includes("Прозоре Суспільне: Правління"));
+  assert.ok(names("атлас штрафи").includes("Атлас медіа: штрафи"));
+  assert.ok(names("вакансії").includes("Вакансії"));
+  // Загальне слово з описів не тягне у видачу всі сторінки.
+  assert.ok(findPages(parseQuery("медіа"), "uk", 50).length < 12);
+  // «Видатки бюджетів на медіа» ще не презентовано — у пошуку їх немає.
+  assert.ok(!JSON.stringify(findPages(parseQuery("видатки бюджетів"), "uk", 50)).includes("budgets.promedia.report"));
+  assert.equal(findPages(parseQuery("atlas"), "en")[0].url, "https://atlas.promedia.report/en/");
+  const db = await setup();
+  const r = await search(db, params("суспільне"));
+  assert.ok(r.profiles.some(p => p.kind === "page" && p.url === "https://opensuspilne.promedia.report/"));
+  assert.equal((await search(db, params("суспільне", { section: "news" }))).profiles.length, 0);
+});
