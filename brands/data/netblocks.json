@@ -1,0 +1,47 @@
+{
+  "slug": "netblocks",
+  "group": "intl",
+  "country": "Велика Британія",
+  "kind": "ngo",
+  "name": {
+    "uk": "NetBlocks",
+    "en": "NetBlocks"
+  },
+  "sort": {
+    "uk": "NetBlocks",
+    "en": "NetBlocks"
+  },
+  "type": {
+    "uk": "британська компанія, що стежить за доступом до інтернету",
+    "en": "British company that monitors internet access"
+  },
+  "summary": {
+    "uk": "Компанія з Лондона, яка стежить за збоями, відключеннями й блокуваннями інтернету у світі.",
+    "en": "London-based company that tracks internet outages, shutdowns and blocking worldwide."
+  },
+  "bio": {
+    "uk": "NetBlocks вимірює доступність мереж у різних країнах і повідомляє про збої, відключення й блокування інтернету та соцмереж. Компанією володіє й керує британський технолог і правозахисник Алп Токер. NetBlocks називає себе незалежною й позапартійною. Вона також має інструмент COST, який оцінює економічні втрати від відключень інтернету."
+  },
+  "facts": [
+    [
+      "Офіс",
+      "Лондон"
+    ],
+    [
+      "Власник і керівник",
+      "Алп Токер"
+    ]
+  ],
+  "website": "https://netblocks.org",
+  "sources": [
+    {
+      "title": "Про NetBlocks, сайт компанії",
+      "url": "https://netblocks.org/about"
+    },
+    {
+      "title": "COST, інструмент NetBlocks",
+      "url": "https://netblocks.org/cost"
+    }
+  ],
+  "updated": "2027-01-02"
+}
