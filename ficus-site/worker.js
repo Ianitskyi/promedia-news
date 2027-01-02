@@ -1,4 +1,5 @@
-// «Редакційний фікус» — API таймера й обліку часу. Реєстрації немає: ключ з особистого посилання і є доступом.
+// «Редакційний фікус» — сервер. З 02.01.2027 основна версія працює з акаунтами ПроМедіа (account.js).
+// Нижче — API версії без реєстрації (ключ з особистого посилання): лишається, щоб люди могли перенести старі записи в акаунт.
 // POST   /api/timer        {from?}        → {id}; from — id фікуса зі старої гри, щоб він не втратив розмір
 // GET    /api/timer/:id?rev=N             → {rev, docs} або {rev}, якщо нічого не змінилося
 // POST   /api/timer/:id    {ops:[[k,v]]}  → {rev}; k: «state» або «e<час>», v: об'єкт або null (видалити)
@@ -9,6 +10,7 @@
 // Тому відповідь учасникові не містить даних інших людей, крім імені керівника й назви проєкту.
 // Нотатки людей у журнали не пишемо.
 import { DurableObject } from "cloudflare:workers";
+import { AccountMethods, handleAuth, handleApi } from "./account.js";
 
 const ID = /^[a-z0-9]{24}$/, OLD = /^[a-z0-9]{12}$/, ENTRY = /^e\d{10,16}$/, MAX = 20000, CUR = ["₴", "€", "$", "£", "zł"];
 const json = (o, status = 200) => new Response(JSON.stringify(o), {
@@ -143,6 +145,8 @@ export class Ficus extends DurableObject {
   }
 }
 
+Object.assign(Ficus.prototype, AccountMethods); // акаунти ПроМедіа: account.js
+
 function newId() {
   const a = "abcdefghijkmnpqrstuvwxyz23456789"; // 32 знаки: 24 символи = 120 біт
   return Array.from(crypto.getRandomValues(new Uint8Array(24)), (x) => a[x % 32]).join("");
@@ -151,7 +155,10 @@ function newId() {
 export default {
   async fetch(req, env) {
     const url = new URL(req.url);
+    if (url.pathname.startsWith("/auth/")) return (await handleAuth(req, env, url)) || new Response("Not found", { status: 404 });
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(req);
+    const acc = await handleApi(req, env, url, (key) => env.FICUS.get(env.FICUS.idFromName("t:" + key)).read(0));
+    if (acc) return acc;
     const [, name, id, extra] = url.pathname.split("/").filter(Boolean);
     if ((name !== "timer" && name !== "team") || extra) return json({ error: "not_found" }, 404);
     if (req.method !== "GET") {
