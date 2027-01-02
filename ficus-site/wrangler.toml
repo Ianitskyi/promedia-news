@@ -32,6 +32,6 @@ new_sqlite_classes = ["Ficus"]
 [vars]
 READER_AUTH_ISSUER = "https://qnbomauufefkfdsrxnss.supabase.co/auth/v1"
 FICUS_OAUTH_REDIRECT_URI = "https://ficus.promedia.report/auth/callback"
-FICUS_OAUTH_CLIENT_ID = ""
-FICUS_ACCOUNTS_ENABLED = "false"
+FICUS_OAUTH_CLIENT_ID = "32da24cf-8cd9-4338-a3ae-4d6eb443e2ef"
+FICUS_ACCOUNTS_ENABLED = "true"
 FICUS_EMAIL_FROM = "ProMedia <news@promedia.report>"
