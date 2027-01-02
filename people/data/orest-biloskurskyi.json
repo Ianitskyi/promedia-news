@@ -1,0 +1,79 @@
+{
+  "slug": "orest-biloskurskyi",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "expert",
+  "name": {
+    "uk": "Орест Білоскурський",
+    "en": "Orest Biloskurskyi"
+  },
+  "sort": {
+    "uk": "Білоскурський Орест",
+    "en": "Biloskurskyi Orest"
+  },
+  "aliases": [],
+  "role": {
+    "uk": "соціолог, дослідник телеаудиторії, керівник медіадослідницької компанії B.O.Y. Research",
+    "en": "sociologist, TV audience researcher, head of the media research company B.O.Y. Research"
+  },
+  "summary": {
+    "uk": "Понад двадцять років вивчає, що і як дивляться телеглядачі. Керував дослідженнями в StarLightMedia і на Суспільному.",
+    "en": "Has studied what TV audiences watch, and how, for more than twenty years. Led research at StarLightMedia and at Ukraine's public broadcaster Suspilne."
+  },
+  "bio": {
+    "uk": "Орест Білоскурський — український соціолог і дослідник телеаудиторії. Керує медіадослідницькою компанією B.O.Y. Research, досліджує й перевіряє дані про телеперегляд в Україні, Казахстані, Киргизстані та Молдові.\n\nІз 2004 року працював у медіагрупі StarLightMedia та на її каналах. Був аналітиком телеканалу ICTV, керівником департаменту маркетингу та аудиторій, із 2014 року — маркетинг-директором групи, а з кінця 2018-го — директором із прикладних досліджень. Залишив групу в березні 2020 року.\n\nНавесні 2020 року очолив напрям дослідження суспільства в Національній суспільній телерадіокомпанії України. Його контракт із Суспільним завершився 1 квітня 2022 року.\n\nПан Орест також писав колонки про телебачення для NV.",
+    "en": "Orest Biloskurskyi is a Ukrainian sociologist and TV audience researcher. He heads the media research company B.O.Y. Research and studies and audits TV viewing in Ukraine, Kazakhstan, Kyrgyzstan and Moldova.\n\nFrom 2004 he worked for the StarLightMedia group and its channels. He was an analyst at the TV channel ICTV and head of its marketing and audience department, then the group's marketing director from 2014 and its director of applied research from late 2018. He left the group in March 2020.\n\nIn spring 2020 he became head of public research at Ukraine's public broadcaster, Suspilne. His contract there ended on 1 April 2022.\n\nHe has also written columns about television for NV."
+  },
+  "facts": [
+    [
+      "Організація",
+      "B.O.Y. Research"
+    ],
+    [
+      "Посада",
+      "керівник"
+    ]
+  ],
+  "photo": {
+    "wiki": [],
+    "check": [
+      "Білоскурськ"
+    ],
+    "url": "https://news.promedia.report/img/news/orest-biloskurskyi.jpg",
+    "author": "",
+    "license": "фото з сайту конференції, з посиланням на джерело",
+    "sourceUrl": "https://www.telecomukraine.com.ua/",
+    "sourceName": "Telecom Ukraine"
+  },
+  "sources": [
+    {
+      "title": "Детектор медіа: Орест Білоскурський залишає StarLightMedia (11.03.2020)",
+      "url": "https://detector.media/rinok/article/175441/2020-03-11-orest-biloskurskyy-zalyshaie-starlightmedia/"
+    },
+    {
+      "title": "Детектор медіа: Вікторія Борщенко та Орест Білоскурський займатимуться на Суспільному стратегічним маркетингом і дослідженням суспільства (06.04.2020)",
+      "url": "https://stv.detector.media/kontent/Audytoria/viktoriya_borschenko_ta_orest_biloskurskiy_zaymatimutsya_na_suspilnomu_stategichnim_marketingom_i_doslidzhennyam_suspilstva/"
+    },
+    {
+      "title": "Детектор медіа: Орест Білоскурський припиняє співпрацю з Суспільним (31.03.2022)",
+      "url": "https://stv.detector.media/suspilna-korporatsiya/read/7240/2022-03-31-orest-biloskurskyy-prypynyaie-spivpratsyu-z-suspilnym/"
+    },
+    {
+      "title": "Forbes Ukraine: про український ринок онлайн-телебачення (23.04.2026)",
+      "url": "https://forbes.ua/company/vtrokh-uzhe-tisno-megogo-kiivstar-tb-i-sweettv-kontrolyuyut-bilshu-chastinu-ukrainskogo-ott-rinku-chi-gotuetsya-rinok-do-pererozpodilu-23042026-38208"
+    },
+    {
+      "title": "Telecom Ukraine: спікери конференції",
+      "url": "https://www.telecomukraine.com.ua/"
+    },
+    {
+      "title": "NV: сторінка автора",
+      "url": "https://biz.nv.ua/ukr/expert_author/orest-biloskurskiy.html"
+    }
+  ],
+  "nameEvidence": {
+    "url": "https://forbes.ua/company/vtrokh-uzhe-tisno-megogo-kiivstar-tb-i-sweettv-kontrolyuyut-bilshu-chastinu-ukrainskogo-ott-rinku-chi-gotuetsya-rinok-do-pererozpodilu-23042026-38208",
+    "quote": "керівник медіадослідницької компанії B.O.Y. Research Орест Білоскурський"
+  },
+  "updated": "2027-01-02"
+}

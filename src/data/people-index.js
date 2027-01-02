@@ -11686,6 +11686,23 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "orest-biloskurskyi",
+    "tag": "Орест Білоскурський",
+    "aliases": [],
+    "name": {
+      "uk": "Орест Білоскурський",
+      "en": "Orest Biloskurskyi"
+    },
+    "role": {
+      "uk": "соціолог, дослідник телеаудиторії, керівник медіадослідницької компанії B.O.Y. Research",
+      "en": "sociologist, TV audience researcher, head of the media research company B.O.Y. Research"
+    },
+    "summary": {
+      "uk": "Понад двадцять років вивчає, що і як дивляться телеглядачі. Керував дослідженнями в StarLightMedia і на Суспільному.",
+      "en": "Has studied what TV audiences watch, and how, for more than twenty years. Led research at StarLightMedia and at Ukraine's public broadcaster Suspilne."
+    }
+  },
+  {
     "slug": "oscar-zeta-acosta",
     "tag": "Оскар Зета Акоста",
     "aliases": [],
