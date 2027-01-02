@@ -7,7 +7,7 @@ const EN = location.pathname.startsWith('/en');
 const TEST = !!window.FICUS_TEST;
 const MIN = TEST ? 1000 : 60000;
 const T = EN ? {
-  tag: 'Work time tracking for newsrooms and teams', login: 'Sign in with a ProMedia account',
+  tag: 'Work time tracking for newsrooms and teams', hello: 'Let’s get to work!', go: 'Start', login: 'Sign in with a ProMedia account',
   why: ['Projects and colleagues: see how much time each project takes', 'Reports for a day, week or month and a table for donor reports', 'The ficus reminds you to drink water, walk and take a break'],
   loginOff: 'Sign-in is being set up. Please try again later.', loginFail: 'Sign-in failed. Please try again.', same: 'The same account you use for comments on ProMedia News.',
   first: 'Create your first project', firstSub: 'For example: a grant, the news desk, a book. You can add more projects later.', pname: 'Project name', rate: 'Hourly rate (optional)', create: 'Create project',
@@ -31,7 +31,7 @@ const T = EN ? {
   title: 'Newsroom Ficus', full: 'Newsroom Ficus: work time tracker',
   csvHead: ['Date', 'Start', 'End', 'Minutes', 'Project', 'Person', 'Note', 'Rate', 'Amount'],
 } : {
-  tag: 'Облік робочого часу для редакцій і команд', login: 'Увійти з акаунтом ПроМедіа',
+  tag: 'Облік робочого часу для редакцій і команд', hello: 'Почнемо роботу!', go: 'Почати', login: 'Увійти з акаунтом ПроМедіа',
   why: ['Проєкти й колеги: видно, скільки часу йде на кожен проєкт', 'Звіти за день, тиждень чи місяць і таблиця для звіту донору', 'Фікус нагадає попити води, пройтися й перепочити'],
   loginOff: 'Вхід ще налаштовуємо. Спробуйте трохи згодом.', loginFail: 'Увійти не вдалося. Спробуйте ще раз.', same: 'Той самий акаунт, що й для коментарів у Новинах ПроМедіа.',
   first: 'Створіть перший проєкт', firstSub: 'Наприклад: грант, новини, книжка. Інші проєкти можна додати згодом.', pname: 'Назва проєкту', rate: 'Ставка за годину (необов’язково)', create: 'Створити проєкт',
@@ -115,9 +115,12 @@ function todayTotals() {
   return by;
 }
 
-// ——— Фікус росте від сьогоднішньої роботи: до 1 год — живець, 1–3, 3–5, понад 5 год ———
-function grow(ms) {
-  const n = ms < 36e5 ? 0 : ms < 3 * 36e5 ? 1 : ms < 5 * 36e5 ? 2 : 3;
+// ——— Фікус — між іншим: підростає, коли в перерві його поливають (Андрій, 02.01.2027). Рахуємо поливи за сьогодні на цьому пристрої:
+// 0 — живець, 1 — трохи більший, 2–3 — ще більший, 4 і більше — найбільший. Завтра все спочатку.
+function watered() { try { const w = JSON.parse(ls.get('ficus-water')) || {}; return w.d === dkey(Date.now()) ? w.n || 0 : 0; } catch (e) { return 0; } }
+function addWater() { ls.set('ficus-water', JSON.stringify({ d: dkey(Date.now()), n: watered() + 1 })); }
+function grow() {
+  const w = watered(), n = w < 1 ? 0 : w < 2 ? 1 : w < 4 ? 2 : 3;
   document.querySelectorAll('.set').forEach((e, i) => {
     if (i === n) e.querySelectorAll('img[data-src]').forEach((im) => { im.src = im.dataset.src; im.removeAttribute('data-src'); });
     e.classList.toggle('on', i === n);
@@ -159,11 +162,11 @@ const confirmCard = (title, text, btn, fn, danger = true) => card(`<h2 id="ct">$
 
 // ——— Вхід ———
 function showLogin(msg) {
-  me = null; grow(0); document.title = T.full;
-  M.innerHTML = `<div class="login"><h1>${esc(T.title)}</h1><p class="sub">${esc(T.tag)}</p>
-    <ul>${T.why.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>
+  me = null; grow(); document.title = T.full;
+  M.innerHTML = `<div class="login"><h1>${esc(T.hello)}</h1><p class="sub">${esc(T.title)} — ${esc(T.tag.toLowerCase())}</p>
     ${msg ? `<p class="warn">${esc(msg)}</p>` : ''}
-    <button class="go" id="in">${esc(T.login)}</button><p class="sub" style="font-size:14px">${esc(T.same)}</p>
+    <button class="go" id="in" aria-describedby="same">${esc(T.go)}</button><p class="sub" id="same" style="font-size:14px">${esc(T.login)}. ${esc(T.same)}</p>
+    <ul>${T.why.map((w) => `<li>${esc(w)}</li>`).join('')}</ul>
     <a class="by" href="${HOME}">${esc(T.by)}</a></div>`;
   $('in').onclick = async () => {
     try { const r = await fetch('/auth/login', { redirect: 'manual' }); if (r.status === 503) return showLogin(T.loginOff); } catch (e) {}
@@ -225,7 +228,7 @@ function switchTo(pid) {
 }
 function startBreak() {
   const r = R(); if (!r) return; const now = Date.now(); segEnd(now);
-  r.seg = 0; r.brk = now + S().brk * MIN; asked = 0; saveRun(); water(); render(); setTimeout(refreshToday, 800);
+  r.seg = 0; r.brk = now + S().brk * MIN; asked = 0; saveRun(); addWater(); render(); water(); setTimeout(refreshToday, 800);
 }
 function endBreak() { const r = R(); if (!r) return; const now = Date.now(); r.seg = now; r.start = now; r.brk = 0; r.note = ''; saveRun(); render(); }
 let askedNotif = false;
@@ -234,7 +237,7 @@ function askNotif() { if (askedNotif) return; askedNotif = true; try { if (windo
 function renderTimer() {
   const r = R(), pid = (r && r.pid) || (proj(S().pid) && !proj(S().pid).arch ? S().pid : (active()[0] || {}).id), p = proj(pid);
   const tot = todayTotals(), all = Object.values(tot).reduce((a, b) => a + b, 0);
-  grow(all);
+  grow();
   const chips = active().map((x) => `<button class="chip" data-p="${x.id}" aria-pressed="${x.id === pid}">${esc(x.name)}</button>`).join('') + `<button class="chip add" id="np">${esc(T.newProj)}</button>`;
   const inv = (me.invites || []).map((i) => `<div class="warn row" style="margin-bottom:10px"><span style="flex:3">${esc(T.invited(i.name, i.owner))}</span><button class="ok" data-join="${esc(i.pid)}.${esc(i.invite)}" style="flex:0 0 auto">${esc(T.join)}</button></div>`).join('');
   const onBrk = r && !r.seg;
