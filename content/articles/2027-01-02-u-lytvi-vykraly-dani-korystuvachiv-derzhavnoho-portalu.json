@@ -1,0 +1,48 @@
+{
+  "slug": "u-lytvi-vykraly-dani-korystuvachiv-derzhavnoho-portalu",
+  "title": "У Литві хакери викрали дані 2,9 мільйона користувачів державного порталу",
+  "excerpt": "За попередньою оцінкою, атака тривала не більше ніж пів години. Зловмисники отримали імена, персональні коди й близько 200 тисяч номерів банківських рахунків.",
+  "tags": [
+    "Новини",
+    "цифрова безпека",
+    "Литва"
+  ],
+  "cardStyle": "image",
+  "cover": {
+    "commonsFile": "Lithuanian Government building in Vilnius.JPG",
+    "width": 1600,
+    "alt": "Сіра бетонна будівля уряду Литви з рядами вікон і литовським прапором на щоглі",
+    "caption": {
+      "uk": "Будівля уряду Литви у Вільнюсі, жовтень 2013 року. Фото: Kaihsu Tai, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Lithuanian_Government_building_in_Vilnius.JPG) ([CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0))."
+    }
+  },
+  "preparedAt": "2027-01-02",
+  "bodyMd": "Хакери викрали дані 2,9 мільйона користувачів «Електронних воріт уряду». Через цей портал жителі й компанії Литви отримують державні послуги онлайн.\n\nАтаку виявили 31 грудня, а про її масштаб Державне агентство цифрових рішень Литви (VSSA) [повідомило 1 січня](https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/). Зловмисники проникли в мережу Геологічної служби, яка обмінюється даними з порталом, а вже через неї дісталися до нього. За попередньою оцінкою, на все пішло не більше ніж 30 хвилин.\n\nУ руках хакерів опинилися імена, дати народження й персональні коди людей, а також назви й коди компаній. 2 січня заступник директора агентства **Армінас Ракаускас** [уточнив](https://laikmetis.lt/per-ataka-pries-e-valdzios-vartus-nutekejo-27-mln-gyventoju-duomenys-sako-vssa-atstovas/), що йдеться про 2,7 мільйона облікових записів людей і 200 тисяч записів юридичних осіб. За його словами, витекли й близько 200 тисяч номерів банківських рахунків. Якщо користувач указав у профілі телефон чи електронну адресу, вони теж могли бути доступні.\n\n==Самих цих даних не досить, щоб увійти в чужий онлайн-банк чи обліковий запис на порталі==, запевняє агентство. Але шахраї можуть скористатися ними, щоб увійти в довіру. Тому жителям радять не вірити несподіваним дзвінкам і листам, навіть якщо в них названо справжні персональні дані.\n\nХакери могли дістатися й до даних частини іноземців. Міністерство внутрішніх справ Литви [помітило](https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams) незвично великі запити з порталу до міграційної системи MIGRIS. Ідеться про ідентифікаційні та персональні коди. Даних інших жителів, за оцінкою фахівців, це не зачепило. Доступ порталу до цієї системи заблокували. Найбільша група іноземців у Литві — [українці](https://vrm.lrv.lt/public/canonical/1781503836/10881/2026+06+LMPG+2025+ataskaita+%28i%C5%A1vados%29.pdf), наприкінці 2025 року їх було майже 80 тисяч. Чи є серед викрадених саме їхні дані, не повідомляли.\n\nФахівці підозрюють, що зловмисники активно використовували автоматизовані інструменти штучного інтелекту. Хто вони й де перебувають, не встановлено.\n\n2 січня в Литві зібралася урядова Комісія з національної безпеки. Після засідання рівень готовності Національного центру кібербезпеки [підняли до найвищого, четвертого](https://laikmetis.lt/per-ataka-pries-e-valdzios-vartus-nutekejo-27-mln-gyventoju-duomenys-sako-vssa-atstovas/). Міністр економіки та інновацій **Едвінас Грікшас** [пообіцяв](https://muge.eu/nutekinta-29-mln-elektroniniu-valdzios-vartu-naudotoju-duomenu-galbut-ir-jusu/), що з 17:00 3 січня кожен зможе перевірити на порталі, чи викрали його дані.\n\nЛитовські державні системи зламували й раніше. У травні 2026 року прокуратура [повідомила](https://www.lrt.lt/naujienos/lietuvoje/2/3063327/pries-vrm-informacine-sistema-ivykdyta-hibridine-kibernetine-ataka), що розслідує ймовірне викрадення понад 600 тисяч записів Реєстру нерухомості. За даними слідства, зловмисники скористалися обліковими записами працівників Департаменту міграції. У вересні атакували архівну систему Міністерства внутрішніх справ із даними іноземців, але завантаження даних тоді не підтвердили.\n\n---\n\n*За матеріалами Державного агентства цифрових рішень Литви, LRT, ELTA, BNS.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "revision": "2027-01-02-v4",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«Зловмисники проникли в мережу Геологічної служби» — https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/; «200 тисяч записів юридичних осіб» — https://laikmetis.lt/per-ataka-pries-e-valdzios-vartus-nutekejo-27-mln-gyventoju-duomenys-sako-vssa-atstovas/; «понад 600 тисяч записів Реєстру нерухомості» — https://www.lrt.lt/naujienos/lietuvoje/2/3063327/pries-vrm-informacine-sistema-ivykdyta-hibridine-kibernetine-ataka"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«Хакери могли дістатися й до даних частини іноземців» — лише можливість, як у заяві МВС: https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams; «Фахівці підозрюють, що зловмисники активно використовували» — припущення, як у повідомленні агентства: https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«Через цей портал жителі й компанії Литви отримують державні послуги онлайн» — пояснено, що це за портал"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "«повідомило 1 січня» — відкрито повідомлення самого агентства: https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/. Дані про 2 січня — за ELTA і BNS, бо власних повідомлень про засідання не знайдено: https://muge.eu/nutekinta-29-mln-elektroniniu-valdzios-vartu-naudotoju-duomenu-galbut-ir-jusu/"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«Хакери викрали дані 2,9 мільйона користувачів» — число й слово «викрадено» з повідомлення агентства: https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«шахраї можуть скористатися ними, щоб увійти в довіру» — переказано своїми словами, власна структура речень"
+    }
+  ]
+}
