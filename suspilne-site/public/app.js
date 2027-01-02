@@ -22,7 +22,7 @@ document.querySelectorAll('#yr button').forEach(b=>b.setAttribute('aria-pressed'
 const pick=i=>{cur=i;document.querySelectorAll('#tower i[data-i]').forEach(e=>e.classList.toggle('dim',i>=0&&+e.dataset.i!==i));G.forEach((_,k)=>$('b'+k).setAttribute('aria-pressed',k===i));
 const all=i<0,v=all?T:G[i].v,it=all?ORD.map(k=>[G[k].n,G[k].v]):G[i].it;
 $('det').innerHTML=`<span>${all?'Усі витрати':G[i].n}</span><strong>${f(v/1e3)} млн</strong><span>${all?'24 поверхи':f(v/T*24)+' поверху, '+f(v/T*100)+'% витрат'}</span><dl>${it.map(x=>`<dt>${x[0]}</dt><dd>${f(x[1]/1e3)}</dd>`).join('')}</dl>`};
-$('yr').innerHTML='<span>Рік:</span>'+[2025,2024,2023,2022].map(y=>`<button data-y="${y}" aria-pressed="false">${y}</button>`).join('');
+$('yr').innerHTML='<span>Рік:</span>'+[2025,2024,2023,2022].map(y=>`<button data-y="${y}" aria-pressed="false">${y}</button>`).join('')+'<a href="roky#r2026">2026: є дев’ять місяців →</a>';
 $('yr').onclick=e=>{const b=e.target.closest('button');if(b)build(+b.dataset.y)};
 const on=e=>{const t=e.target.closest('[data-i]');if(t)pick(+t.dataset.i===cur?-1:+t.dataset.i)};$('tower').onclick=on;$('list').onclick=on;build(2025);
 const CY=[2022,2023,2024,2025],GS=y=>{const v=YD[y][1].map(a=>a.reduce((x,z)=>x+z,0));v[6]+=YD[y][0]-v.reduce((x,z)=>x+z,0);return v};
