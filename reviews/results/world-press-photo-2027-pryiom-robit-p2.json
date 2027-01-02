@@ -1,0 +1,72 @@
+{
+  "slug": "world-press-photo-2027-pryiom-robit",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:17:47.155Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Факти, дати й умови збігаються з джерелами, правки першого проходу внесено. Лишилася одна незграбна фраза про військового. Фото в цьому проході не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Прийом до 14:00 за Києвом 13 січня через Picter",
+        "status": "confirmed",
+        "evidence": "13 January 2027, 13.00 Central European Time; сторінку Picter відкрито, строк той самий",
+        "sourceUrl": "https://www.worldpressphoto.org/contest/entry-rules",
+        "fix": ""
+      },
+      {
+        "claim": "Категорії та роки зйомки",
+        "status": "confirmed",
+        "evidence": "Singles 2026; Stories 4–10, щонайменше 4 за 2026; Long-Term 24–30, три роки, щонайменше 6 за 2026",
+        "sourceUrl": "https://www.worldpressphoto.org/contest/categories",
+        "fix": ""
+      },
+      {
+        "claim": "Призи: 1000 євро, Fujifilm X Half, поїздка, ще 10 000 за «Фотографію року»",
+        "status": "confirmed",
+        "evidence": "€1,000 for each of the winners and an additional €10,000",
+        "sourceUrl": "https://www.worldpressphoto.org/contest/2027",
+        "fix": ""
+      },
+      {
+        "claim": "Знімок Євгена Малолєтки: поранена киянка біля сильно пошкодженого дому",
+        "status": "confirmed",
+        "evidence": "An injured woman sits near her badly damaged home",
+        "sourceUrl": "https://www.worldpressphoto.org/collection/photo-contest/2026/Evgeniy-Maloletka/1",
+        "fix": ""
+      },
+      {
+        "claim": "Рішення щодо Михайла Терещенка й вибачення за пару знімків",
+        "status": "confirmed",
+        "evidence": "no longer invited; does not agree with the phrase; apologise for describing these two works as paired; will look to improve our rules",
+        "sourceUrl": "https://www.worldpressphoto.org/news/2025/decisions-on-awarded-ukraine-and-georgia-projects",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "військового з армії, яка вторглася",
+        "problem": "Фраза обірвана: не сказано, куди вторглася й чия це армія. У джерелі: a soldier from the invading forces, мова про війну Росії проти України.",
+        "fix": "військового з російських сил вторгнення"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "World Press Photo приймає роботи фотографів: дедлайн 13 січня",
+      "Конкурс World Press Photo приймає знімки до 13 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка за підписом у тексті; у проході 2 кінцевий файл візуально не перевірено",
+        "whereInText": "обкладинка",
+        "sourceHint": "World Press Photo, логотип"
+      }
+    ]
+  }
+}
