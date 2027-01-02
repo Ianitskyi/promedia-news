@@ -10,7 +10,7 @@ const T = EN ? {
   p: ['News', 'Grant', 'Other'], none: 'No project', offline: 'No connection. Your entry is saved in this browser and will sync later.', full: 'Storage is full. Download the table and delete old entries.',
   grew: (s) => `The ficus grew! Now it’s a ${s.toLowerCase()}.`, over: 'The break is over. Ready to get back to work?', saved: (d) => `${d} saved.`, discard: 'Don’t save', short: 'Under a minute, so nothing was saved.',
   wk: ' working', bk: ' break', grow: (n) => ', grows in ' + n, what: 'What are you working on?', done: 'Session complete. Water the ficus and take a break.', rest: 'Break. Take care of yourself.', paused: 'Paused: ', on: 'Working on: ',
-  start: 'Start', water: 'Water and rest', endBreak: 'End the break', resume: 'Resume', pause: 'Pause', skip: 'No break', stop: 'Finish', addP: '+ Project', today: 'Today', fulls: 'Full sessions: ', empty: 'No entries yet. Start the timer or add time manually.',
+  start: 'Start', water: 'Water and rest', endBreak: 'Back to work', resume: 'Resume', pause: 'Pause', stop: 'Finish for today', addP: '+ Project', today: 'Today', fulls: 'Full sessions: ', empty: 'No entries yet. Start the timer or add time manually.',
   manual: 'added manually', fullS: 'full session', part: 'partial session', test: 'test', where: 'Entries are tied to your personal link. No sign-up needed.', whereLocal: 'Entries are only in this browser for now.', whereTest: 'Test mode: entries stay in this browser and are not mixed with real ones.',
   cols: ['Date', 'Start', 'Minutes', 'Hours', 'Project', 'What I did', 'Type', 'Amount'], file: 'ProMedia_Newsroom Ficus_Time log', dec: '.', sep: ',',
   close: 'Close', save: 'Save', newP: 'New project', name: 'Name', add: 'Add', editE: 'Edit entry', addE: 'Add time', proj: 'Project', date: 'Date', begin: 'Start', hours: 'Hours', mins: 'Minutes', did: 'What I did', opt: 'Optional', del: 'Delete entry', noDur: 'Enter a duration.', future: 'That time hasn’t come yet.', deleted: 'Entry deleted.', undo: 'Undo',
@@ -34,7 +34,7 @@ const T = EN ? {
   p: ['Новини', 'Грант', 'Інше'], none: 'Без проєкту', offline: 'Немає зв’язку. Запис збережено в цьому браузері, синхронізуємо пізніше.', full: 'Сховище заповнене. Завантажте таблицю й видаліть старі записи.',
   grew: (s) => `Фікус підріс! Тепер це ${s.toLowerCase()}.`, over: 'Перерва скінчилася. Можна повертатися до роботи.', saved: (d) => `Записано ${d}.`, discard: 'Не записувати', short: 'Менше хвилини, тому не записано.',
   wk: ' робота', bk: ' перерва', grow: (n) => ', до росту ' + n, what: 'Над чим працюєте?', done: 'Сесію завершено. Полийте фікус і перепочиньте.', rest: 'Перерва. Подбайте про себе.', paused: 'Пауза: ', on: 'Працюєте: ',
-  start: 'Почати', water: 'Полити й перепочити', endBreak: 'Завершити перерву', resume: 'Продовжити', pause: 'Пауза', skip: 'Без перерви', stop: 'Завершити', addP: '+ Проєкт', today: 'Сьогодні', fulls: 'Повних сесій: ', empty: 'Записів ще немає. Запустіть таймер або додайте час вручну.',
+  start: 'Почати', water: 'Полити й перепочити', endBreak: 'Повернутися до роботи', resume: 'Продовжити', pause: 'Пауза', stop: 'Завершити на сьогодні', addP: '+ Проєкт', today: 'Сьогодні', fulls: 'Повних сесій: ', empty: 'Записів ще немає. Запустіть таймер або додайте час вручну.',
   manual: 'вручну', fullS: 'повна сесія', part: 'неповна сесія', test: 'тест', where: 'Записи прив’язані до вашого особистого посилання. Реєстрація не потрібна.', whereLocal: 'Записи поки лише в цьому браузері.', whereTest: 'Тестовий режим: записи лише в цьому браузері й не змішуються зі справжніми.',
   cols: ['Дата', 'Початок', 'Хвилин', 'Годин', 'Проєкт', 'Що робили', 'Тип', 'Сума'], file: 'ProMedia_Редакційний фікус_Облік часу', dec: ',', sep: ';',
   close: 'Закрити', save: 'Зберегти', newP: 'Новий проєкт', name: 'Назва', add: 'Додати', editE: 'Змінити запис', addE: 'Додати час', proj: 'Проєкт', date: 'Дата', begin: 'Початок', hours: 'Годин', mins: 'Хвилин', did: 'Що робили', opt: 'Необов’язково', del: 'Видалити запис', noDur: 'Вкажіть тривалість.', future: 'Цей час ще не настав.', deleted: 'Запис видалено.', undo: 'Повернути',
@@ -297,7 +297,7 @@ function draw() {
   const p = r && r.phase;
   $('a').disabled = false;
   $('a').textContent = !r ? T.start : p === 'water' ? T.water : p === 'break' ? T.endBreak : r.paused ? T.resume : T.pause;
-  $('b').hidden = !r || p === 'break'; $('b').textContent = p === 'water' ? T.skip : T.stop;
+  $('b').hidden = !r; $('b').textContent = T.stop; // «Завершити на сьогодні» видно завжди, і в перерві теж (Андрій, 02.01.2027: незрозуміло, як припинити роботу)
   $('mode').hidden = !!r; $('chips').hidden = p === 'water' || p === 'break'; $('note').hidden = p !== 'water' || !D[r.eid];
   if (p === 'water' && $('note').dataset.e !== r.eid) { $('note').dataset.e = r.eid || ''; $('note').value = D[r.eid]?.note || ''; }
   $('pip').hidden = !window.documentPictureInPicture || !r || !!pip; $('track').hidden = !r || p === 'free';
