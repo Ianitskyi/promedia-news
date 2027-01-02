@@ -1,0 +1,173 @@
+{
+  "slug": "zaporizhzhia-38-mln-na-telekanal-mtm",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:27:42.812Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Усі суми, відсотки й години ефіру збіглися з документами міськради, казначейськими звітами й Prozorro. План і факт розрізнено в тексті й на діаграмі; у підписі під нею цього бракує. Обов'язкові правки: уточнити, на що саме закон дає пів року; переписати речення, майже дослівне з «Детектора медіа»; додати посилання до абзаців про години ефіру й про назву каналу. Звірено всі речення з фактами й чотири цитати.",
+    "factCheck": [
+      {
+        "claim": "Обов'язкову реформу відклали: на неї дадуть пів року після завершення воєнного стану",
+        "status": "doubtful",
+        "evidence": "Закон про медіа (розділ X, п. 38) дає шість місяців не на всю реформу, а на рішення місцевої ради про реорганізацію. ЧЕСНО пише, що «обов'язковість реалізації реформи відклали на пів року», тож атрибуція правильна, але зміст у нас неточний",
+        "sourceUrl": "https://protocol.ua/ua/pro_media_prikintsevi_ta_perehidni_pologennya/",
+        "fix": "Строк відклали: міська рада має вирішити, як перетворити канал, протягом пів року після завершення воєнного стану"
+      },
+      {
+        "claim": "2027: 38,2 млн грн",
+        "status": "confirmed",
+        "evidence": "Рішення № 47 від 16.12.2026, додаток 7, рядок 1018410: 38 188 562 грн",
+        "sourceUrl": "https://zp.gov.ua/documents/408823-pro-biudzet-zaporizkoyi-miskoyi-teritorialnoyi-gromadi-na-2027-rik",
+        "fix": ""
+      },
+      {
+        "claim": "2026: план 39,3 млн, на 3% більше за 2027-й",
+        "status": "confirmed",
+        "evidence": "39 259 488 грн у редакції від 24.12.2026; різниця −2,7%",
+        "sourceUrl": "https://zp.gov.ua/documents/410668-pro-vnesennia-zmin-do-risennia-miskoyi-radi-vid-17122025-62-pro-biudzet-zaporizkoyi-miskoyi-teritorialnoyi-gromadi-na",
+        "fix": ""
+      },
+      {
+        "claim": "За дев'ять місяців 2026-го витратили 29,1 млн",
+        "status": "confirmed",
+        "evidence": "Зведена форма на 01.10.2026: 29 069 368,56 грн",
+        "sourceUrl": "https://zp.gov.ua/pages/166253-vikonannia-biudzetu-mista",
+        "fix": ""
+      },
+      {
+        "claim": "2022–2025: 19,7; 24,2; 26,3; 30,5 млн грн витрачено",
+        "status": "confirmed",
+        "evidence": "Річні звіти, касові видатки: 19 690 408,48; 24 162 000,75; 26 307 651,88; 30 451 023,02",
+        "sourceUrl": "https://zp.gov.ua/pages/166253-vikonannia-biudzetu-mista",
+        "fix": ""
+      },
+      {
+        "claim": "На чверть більше, ніж у 2025-му, і майже вдвічі більше, ніж у 2022-му",
+        "status": "confirmed",
+        "evidence": "+25,4% і в 1,94 раза",
+        "sourceUrl": "https://zp.gov.ua/pages/166253-vikonannia-biudzetu-mista",
+        "fix": ""
+      },
+      {
+        "claim": "Того самого дня суму в програмі збільшили з 33,7 млн",
+        "status": "confirmed",
+        "evidence": "Рішення № 19 від 16.12.2026: 38 188,562 тис.; редакція від 17.12.2025: 33 719,514 тис.",
+        "sourceUrl": "https://zp.gov.ua/documents/407998-pro-vnesennia-zmin-do-miskoyi-cilyovoyi-programi-finansovoyi-pidtrimki-komunalnogo-pidprijemstva-municipalna-televiziina",
+        "fix": ""
+      },
+      {
+        "claim": "813, 149 і 122 години; на 2026-й стільки ж новин, на дві третини більше, ніж на 2025-й",
+        "status": "confirmed",
+        "evidence": "Додаток 3: новини 492 / 813 / 813 (+65%), програми 149, прямі ефіри 122",
+        "sourceUrl": "https://zp.gov.ua/documents/407998-pro-vnesennia-zmin-do-miskoyi-cilyovoyi-programi-finansovoyi-pidtrimki-komunalnogo-pidprijemstva-municipalna-televiziina",
+        "fix": ""
+      },
+      {
+        "claim": "З 2016 року — «Телеканал Z», під час війни повернули попередню назву",
+        "status": "confirmed",
+        "evidence": "Сайт каналу підтверджує рік і причину; «Детектор медіа» теж",
+        "sourceUrl": "https://tvmtm.online/about/",
+        "fix": ""
+      },
+      {
+        "claim": "Регіна Харченко — секретарка міськради, виконує обов'язки міського голови",
+        "status": "confirmed",
+        "evidence": "Підписала рішення 16.12.2026 як секретар ради; «Детектор медіа» 31.12.2026 називає в. о. міського голови",
+        "sourceUrl": "https://detector.media/community/article/255085/2026-12-31-kateryna-nekrecha-rozpovila-shcho-z-intervyu-v-o-miskogo-golovy-zaporizhzhya-reginy-kharchenko-namagalysya-prybraty-nezruchni-zapytannya/",
+        "fix": ""
+      },
+      {
+        "claim": "Цитати програми, сайту МТМ і «Детектора медіа»; чотири випуски із шести",
+        "status": "confirmed",
+        "evidence": "Слова збігаються, зміст скороченням не змінено",
+        "sourceUrl": "https://detector.media/regionalni-telenovini/article/232175/2024-09-16-zaporizkyy-telekanal-mtm-pid-chas-viyny-dobri-spravy-miskrady-ne-zalyshatsya-nepomichenymy/",
+        "fix": ""
+      },
+      {
+        "claim": "Електроенергія на 2027 рік за 581 тисячу",
+        "status": "confirmed",
+        "evidence": "Договір чинний: 580 649,74 грн із ПДВ, постачання 01.01–31.12.2027",
+        "sourceUrl": "https://prozorro.gov.ua/uk/tender/UA-2026-12-17-002745-a",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "критичних оцінок у цих матеріалах не було",
+        "kind": "close_paraphrase",
+        "likelySource": "«Детектор медіа»: «Критичних оцінок у таких матеріалах не було»",
+        "fix": "…з'явилася в чотирьох із шести випусків, і жодного разу її не критикували"
+      }
+    ],
+    "style": [
+      {
+        "fragment": "«типове для комунальних медіа «передозування» посадовцями»",
+        "problem": "однакові лапки всередині лапок",
+        "fix": "«типове для комунальних медіа „передозування“ посадовцями»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Джерело з посиланням у реченні",
+        "fragment": "За ці гроші телеканал має створити за рік 813 годин новин",
+        "fix": "Додати посилання: за [програмою підтримки](https://zp.gov.ua/documents/407998-pro-vnesennia-zmin-do-miskoyi-cilyovoyi-programi-finansovoyi-pidtrimki-komunalnogo-pidprijemstva-municipalna-televiziina), телеканал має створити…"
+      },
+      {
+        "rule": "Джерело з посиланням у реченні",
+        "fragment": "З 2016 року він називався «Телеканал Z»",
+        "fix": "Додати посилання: [розповідає канал на своєму сайті](https://tvmtm.online/about/)"
+      },
+      {
+        "rule": "Одне джерело не двічі в абзаці (бажано)",
+        "fragment": "[звіти про виконання бюджету] … [витратили]",
+        "fix": "Друге посилання на ту саму сторінку прибрати"
+      },
+      {
+        "rule": "Позиція другої сторони (бажано)",
+        "fragment": "критика «Детектора медіа»",
+        "fix": "Є лише загальна самохарактеристика з сайту, відповіді на критику немає. Запитати коментар у телеканалу"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "У підпис діаграми додати «2022–2025 — витрачено, 2026 і 2027 — план»",
+        "why": "на зображенні це є, у підписі немає"
+      },
+      {
+        "suggestion": "В alt діаграми «Стовпчики» → «Горизонтальні смуги»",
+        "why": "смуги лежать горизонтально"
+      },
+      {
+        "suggestion": "Речення про електроенергію й розділ закупівель прибрати",
+        "why": "факт правильний і відповідає формату серії, але це 1,5% суми, а новина ним закінчується"
+      },
+      {
+        "suggestion": "Додати, що за сумою на 2026 рік МТМ п'ятий серед найдорожчих комунальних медіа: https://www.chesno.org/post/6829/",
+        "why": "показує масштаб, як у новині про Вінницю"
+      },
+      {
+        "suggestion": "Додати tvmtm.online для atlas-329e0213a79586 у public/data/media-sites.json",
+        "why": "інакше картка медіа буде без логотипа й посилання на сайт"
+      }
+    ],
+    "headlineOptions": [],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинку відкрито: збігається з фото на сторінці міськради про 41-у сесію 16.12.2026, підпис правильний, на сайті вказано CC BY 4.0",
+        "whereInText": "обкладинка",
+        "sourceHint": ""
+      },
+      {
+        "type": "infographic",
+        "what": "Діаграму відкрито: шість чисел правильні, плани 2026 і 2027 світлі й підписані «план», є пояснення внизу",
+        "whereInText": "після третього абзацу",
+        "sourceHint": ""
+      }
+    ]
+  }
+}
