@@ -1,0 +1,118 @@
+{
+  "slug": "ivan-marchuk-zberih-prava-na-zobrazhennia-svoikh-kartyn",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T06:36:07.753Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Зауваження проходу 1 до фактів враховано: заява Михайла Апостола датована груднем 2025 року, аукціон приписано Forbes Ukraine, твердження про несплату прибрано, роль Тамари Стрипко пояснено, «нав'язали» замінено на «підписав через обман». Фактичних помилок не знайдено. Лишилася одна стилістична правка («Прав за ним») і одна деталь, яку треба звірити з повним текстом The Kyiv Independent («тисяч переплетених ліній»). Обмеження: WebFetch віддав перекази, а не повні тексти, тож перевірка на дослівні збіги неповна; тексту рішення суду не відкрито. Погодження обкладинки ще попереду.",
+    "factCheck": [
+      {
+        "claim": "Права залишаються за художником; 30 грудня, Тернопільський міськрайонний суд; договір неукладений, тому в позові відмовлено",
+        "status": "confirmed",
+        "evidence": "Збігається в Суспільного, Forbes і The Kyiv Independent.",
+        "sourceUrl": "https://suspilne.media/ternopil/1471699-sprava-za-pozovom-ivana-marcuka-so-virisiv-sud/",
+        "fix": ""
+      },
+      {
+        "claim": "Жоден із чотирьох відповідачів прав не отримав; рішення не чинне, на апеляцію 30 днів",
+        "status": "confirmed",
+        "evidence": "Є в Суспільного; чотири імені наводить і Forbes.",
+        "sourceUrl": "https://suspilne.media/ternopil/1471699-sprava-za-pozovom-ivana-marcuka-so-virisiv-sud/",
+        "fix": ""
+      },
+      {
+        "claim": "«Весь світ сміється зі всіх, хто брав участь у такому судочинстві»",
+        "status": "confirmed",
+        "evidence": "Слова збігаються; сказано телефоном після рішення. Далі в джерелі: «Це смішно»; скорочення змісту не міняє.",
+        "sourceUrl": "https://suspilne.media/ternopil/1471699-sprava-za-pozovom-ivana-marcuka-so-virisiv-sud/",
+        "fix": ""
+      },
+      {
+        "claim": "Ігор Апостол має повернути 229 005 гривень за експертизу; Оксана Притула спершу хоче обговорити рішення з клієнтом",
+        "status": "confirmed",
+        "evidence": "Сума, платник і причина відмови від коментаря збігаються.",
+        "sourceUrl": "https://suspilne.media/ternopil/1471699-sprava-za-pozovom-ivana-marcuka-so-virisiv-sud/",
+        "fix": ""
+      },
+      {
+        "claim": "100 років за 10 тисяч гривень; Іван Марчук і Тамара Стрипко заявляли про обман; організатором називають Михайла Апостола",
+        "status": "confirmed",
+        "evidence": "Є у Forbes, звинувачення подано з атрибуцією.",
+        "sourceUrl": "https://forbes.ua/news/prava-na-zobrazennia-kartin-ivana-marcuka-zalisilisia-za-xudoznikom-risennia-sudu-30122026-45033",
+        "fix": ""
+      },
+      {
+        "claim": "Ігор Апостол — син Михайла Апостола",
+        "status": "confirmed",
+        "evidence": "Так пише Суспільне, є і в ZAXID.NET.",
+        "sourceUrl": "https://suspilne.media/ternopil/1471699-sprava-za-pozovom-ivana-marcuka-so-virisiv-sud/",
+        "fix": ""
+      },
+      {
+        "claim": "Михайло Апостол звинувачення заперечував; у грудні 2025 року заявив, що зареєстрованих авторських прав не має",
+        "status": "confirmed",
+        "evidence": "Матеріал від 10.12.2025; час дієслова й дата тепер правильні.",
+        "sourceUrl": "https://zaxid.net/hudozhnik_ivan_marchuk_zayaviv_pro_porushennya_yogo_avtorskih_prav_n1625665",
+        "fix": ""
+      },
+      {
+        "claim": "90 років, лауреат Шевченківської премії, пльонтанізм",
+        "status": "confirmed",
+        "evidence": "Є в The Kyiv Independent.",
+        "sourceUrl": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
+        "fix": ""
+      },
+      {
+        "claim": "техніку з тисяч переплетених ліній",
+        "status": "unverifiable",
+        "evidence": "У переказі The Kyiv Independent, який віддав WebFetch, є лише назва техніки, опису ліній немає. Повного тексту не отримано, тож це не доказ помилки.",
+        "sourceUrl": "https://kyivindependent.com/court-rules-in-favor-of-90-year-old-artist-ivan-marchuks-fight-to-protect-rights-to-his-work/",
+        "fix": "Звірити з повним текстом. Якщо опису там немає: «Його малярську техніку називають пльонтанізмом»."
+      },
+      {
+        "claim": "У червні 2024 року пейзаж продали на Goldens за 300 тисяч доларів",
+        "status": "confirmed",
+        "evidence": "Є у Forbes, атрибуцію виправлено.",
+        "sourceUrl": "https://forbes.ua/news/prava-na-zobrazennia-kartin-ivana-marcuka-zalisilisia-za-xudoznikom-risennia-sudu-30122026-45033",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Прав за ним не отримав ніхто з чотирьох відповідачів",
+        "problem": "Незрозуміло, за ким чи за чим: у попередньому реченні «йому» — це художник.",
+        "fix": "Прав за цим договором не отримав ніхто з чотирьох відповідачів"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Географічний контекст заголовка в перекладах",
+        "fragment": "Іван Марчук зберіг права на зображення своїх картин",
+        "fix": "На майбутнє, для перекладу: Ukrainian artist Ivan Marchuk keeps rights to images of his paintings. Не писати wins lawsuit. Український заголовок міняти не треба."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "За бажанням додати речення: поліція розслідує справу за заявою художника (Суспільне Тернопіль).",
+        "why": "Читач побачить, що цивільним рішенням історія не закінчується. Не обов'язково."
+      }
+    ],
+    "headlineOptions": [
+      "Іван Марчук зберіг права на зображення своїх картин",
+      "Суд залишив Іванові Марчуку права на зображення його картин"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Нинішній портрет: файл переглянуто, альт-текст відповідає кадру. Особу й автора знімка за посиланням на профіль не підтверджено.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "Дати посилання на конкретний допис Instagram The Village Україна"
+      }
+    ]
+  }
+}
