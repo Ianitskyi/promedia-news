@@ -1,0 +1,76 @@
+{
+  "slug": "dosvid-promedia-z-shi-uviishov-do-j-index",
+  "title": "Досвід ProMedia з ШІ увійшов до міжнародного індексу J·Index",
+  "excerpt": "База збирає приклади того, як медіа світу працюють зі штучним інтелектом. Про Україну в ній 131 випадок у 76 медіа.",
+  "bodyMd": "Роботу української громадської організації «ПроМедіа» (ProMedia), яка видає «медіа про медіа», зі штучним інтелектом додали до J·Index — міжнародної бази прикладів того, як новинні медіа використовують ШІ.\n\nНа [сторінці ProMedia](https://jindex.ai/org/promedia) описано, як готують новини для сайту ProMedia. Завдання й джерела дає редакція, більшість новин пише ШІ, а редактор читає, править і погоджує кожен текст. Потім його перевіряє окрема система ШІ, яка не брала участі в написанні.\n\nЦе один запис, і в індексі його віднесли до четвертої з п'яти стадій упровадження ШІ. За [методологією](https://jindex.ai/methodology-note) J·Index, на ній організація будує системи ШІ під наявні ролі й процеси, а на п'ятій заново ділить роботу між людиною і машиною. Участь людини позначено так: основну роботу виконує ШІ, людина її контролює.\n\nЗапис в індексі — не нагорода й не оцінка якості новин. J·Index збирає публічно описані випадки й не претендує на повноту. Опис ProMedia спирається на власні [редакційні стандарти](https://promedia.report/editorial-standards/) організації, у яких сказано: ==«жоден текст не виходить без людини»==. Виняток — японські версії: їх перекладає ШІ без вичитки людиною, і під кожним таким текстом про це сказано.\n\nБазу створила й веде [**Катя Горчинська**](https://people.promedia.report/kateryna-horchynska/) — медіаконсультантка, колишня очільниця «Громадського телебачення». За даними [сайту](https://jindex.ai/), там понад 5500 випадків із понад 160 країн. За кількістю описаних випадків [Україна](https://jindex.ai/country/ukraine) в індексі десята: 131 випадок у 76 медіа. Найбільше їх у Texty.org.ua — 17, у Суспільного — 7.\n\nProMedia пов'язана з авторкою індексу: з дозволу пані Каті редакція користується підручником «Майстерність дасть вам крила», який вона ще пише.\n\n---\n\n*За даними J·Index станом на 2 січня 2027 року.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "ПроМедіа",
+    "штучний інтелект",
+    "Катя Горчинська"
+  ],
+  "relatedMediaIds": [
+    "media-promedia"
+  ],
+  "cover": {
+    "url": "/img/news/promedia-jindex-2027-01-02.jpg",
+    "alt": "Сторінка ProMedia в базі J·Index: один випадок, 2026 рік, четверта стадія",
+    "sourceUrl": "https://jindex.ai/org/promedia",
+    "licence": "CC BY-NC 4.0, J·Index (jindex.ai)",
+    "caption": {
+      "uk": "Сторінка ProMedia в J·Index, 2 січня 2027 року. Зображення: [J·Index](https://jindex.ai/org/promedia).",
+      "en": "ProMedia's page in J·Index, 2 January 2027. Image: [J·Index](https://jindex.ai/org/promedia).",
+      "crh": "J·Index bazasında ProMedia saifesi, 2027 senesi yanvarnıñ 2-si. Resim: [J·Index](https://jindex.ai/org/promedia)."
+    },
+    "altEn": "ProMedia's page in the J·Index database: one case, 2026, stage four",
+    "altCrh": "J·Index bazasında ProMedia saifesi: bir misal, 2026 senesi, dörtünci basamaq"
+  },
+  "isImportant": false,
+  "cardStyle": "image",
+  "preparedAt": "2027-01-02",
+  "revision": "2027-01-02-v3",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«131 випадок у 76 медіа», «в індексі десята», Texty.org.ua 17, Суспільне 7 — https://jindex.ai/country/ukraine; «понад 5500 випадків» — https://jindex.ai/; четверта стадія — https://jindex.ai/org/promedia"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«не нагорода й не оцінка якості новин» і «не претендує на повноту» — https://jindex.ai/methodology-note; десяте місце подано «за кількістю описаних випадків»"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено «яка видає «медіа про медіа»», «міжнародної бази прикладів того, як новинні медіа використовують ШІ» і «медіаконсультантка, колишня очільниця»"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Сам індекс https://jindex.ai/org/promedia, його методологія https://jindex.ai/methodology-note і власні стандарти https://promedia.report/editorial-standards/"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок каже лише про внесення до індексу; у тексті прямо: «не нагорода й не оцінка якості новин»"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Переказ своїми словами; дослівна лише цитата «жоден текст не виходить без людини» зі стандартів"
+    }
+  ],
+  "titleEn": "Ukrainian NGO ProMedia's work with AI added to the global J·Index database",
+  "excerptEn": "The database collects examples of how the world's media work with artificial intelligence. It lists 131 cases from 76 Ukrainian media organisations.",
+  "bodyMdEn": "The work with artificial intelligence of ProMedia, a Ukrainian NGO that runs a “media about media” outlet, has been added to J·Index, an international database of examples of how news media use AI.\n\nThe [ProMedia page](https://jindex.ai/org/promedia) describes how news is prepared for the ProMedia website. Editors provide the brief and the sources, AI writes most of the news, and an editor reads, edits and approves every text. A separate AI system that took no part in the writing then checks it.\n\nThis is a single entry, and the index places it at the fourth of five stages of AI adoption. Under the J·Index [methodology](https://jindex.ai/methodology-note), at this stage an organisation builds AI systems around existing roles and processes, while at the fifth it divides work between people and machines anew. Human involvement is marked as follows: AI does the main work, and a person oversees it.\n\nAn entry in the index is neither an award nor an assessment of the quality of the news. J·Index collects publicly described cases and does not claim to be complete. The description of ProMedia relies on the organisation's own [editorial standards](https://promedia.report/en/editorial-standards/), which say in Ukrainian that ==no text is published without a human==. Japanese versions are an exception: AI translates them without human proofreading, and each such text says so.\n\nThe database was created and is run by [**Katya Gorchinskaya**](https://people.promedia.report/en/kateryna-horchynska/), a media consultant and former head of the Ukrainian broadcaster Hromadske. According to the [website](https://jindex.ai/), it holds more than 5,500 cases from over 160 countries. By the number of cases described, [Ukraine](https://jindex.ai/country/ukraine) ranks tenth in the index, with 131 cases from 76 media organisations. The Ukrainian outlet Texty.org.ua has the most, 17, followed by the public broadcaster Suspilne with 7.\n\nProMedia has a connection with the author of the index: with Ms Gorchinskaya's permission, the newsroom uses her journalism textbook, which she is still writing.\n\n---\n\n*Based on J·Index data as of 2 January 2027.*\n\n*This text was generated automatically to a brief by the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Ukrayinanıñ ProMedia İCT suniy zekâ tecribesi halqara J·Index bazasına kirsetildi",
+  "excerptCrh": "Baza dünya mediyaları suniy zekâ ile nasıl çalışqanına dair misallerni toplay. Anda Ukrayinadan 76 mediyanıñ 131 misali bar.",
+  "bodyMdCrh": "Ukrayinanıñ «mediya aqqında mediya» neşir etken ProMedia İCT suniy zekâ ile çalışması J·Index bazasına qoşuldı. Bu, haber mediyaları suniy zekânı nasıl qullanğanına dair misallerniñ halqara bazasıdır.\n\n[ProMedia saifesinde](https://jindex.ai/org/promedia) ProMedia saytı içün haberler nasıl azırlanğanı tarif etile. Vazifeni ve menbalarnı redaktsiya bere, haberlerniñ çoqusını suniy zekâ yaza, muarrir ise er bir metinni oquy, tüzete ve tasdıqlay. Soñra metinni yazuvda iştirak etmegen ayrı suniy zekâ sisteması teşkere.\n\nBu bir qayddır, indekste o, suniy zekânı kirsetüvniñ beş basamağından dörtünçisine ayırılğan. J·Index [metodologiyasına](https://jindex.ai/methodology-note) köre, bu basamaqta teşkilât suniy zekâ sistemalarını mevcut vazife ve protsesslerge köre qura, beşinci basamaqta ise işni insan ve maşina arasında yañıdan paylaştıra. İnsannıñ iştiraki böyle qayd etilgen: esas işni suniy zekâ yapa, insan onı kontrol ete.\n\nİndeksteki qayd mukâfat da, haberlerniñ keyfiyetine bergen qıymet de degil. J·Index açıq tarif etilgen misallerni toplay ve tam olğanını iddia etmey. ProMedia aqqındaki tarif teşkilâtnıñ öz [redaktsiya standartlarına](https://promedia.report/editorial-standards/) esaslana. Anda ukrain tilinde ==iç bir metin insansız çıqmay==, dep yazılğan. Yapon tilindeki versiyalar istisnadır: olarnı suniy zekâ insan teşkerüvinden ğayrı tercime ete, ve er bir böyle metinniñ altında bu aqta yazılğan.\n\nBazanı [**Katya Gorchinskaya**](https://people.promedia.report/crh/kateryna-horchynska/) yarattı ve alıp bara. O, mediya mesleatçısı, Ukrayinanıñ Hromadske televideniyesiniñ sabıq reberi. [Saytnıñ](https://jindex.ai/) malümatına köre, anda 160-tan ziyade memleketten 5500-den ziyade misal bar. Tarif etilgen misallerniñ sayısına köre [Ukrayina](https://jindex.ai/country/ukraine) indekste onuncı yerde: 76 mediyanıñ 131 misali. Eñ çoq misal Texty.org.ua mediyasında — 17, Suspilnede — 7.\n\nProMedia indeksniñ müellifi ile bağlı: redaktsiya Katya hanımnıñ izni ile onıñ jurnalistika dersliginden faydalana. O, bu derslikni ala daa yaza.\n\n---\n\n*J·Index malümatına köre, 2027 senesi yanvarnıñ 2-sine.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Neşir etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
+  "decision": "Andrii Ianitskyi",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова правління ГО «ПроМедіа»",
+    "at": "2027-01-02T15:34:00+02:00",
+    "quote": "Роби публікуй в загальній черзі це пресреліз",
+    "question": "Погоджуєте текст і саме цю обкладинку?",
+    "coverApproval": "/img/news/promedia-jindex-2027-01-02.jpg — показано файлом у чаті разом із текстом",
+    "factcheck": "Claude (окремий агент), 2 проходи; правки внесено",
+    "session": "claude.ai, проєкт ProMedia All"
+  },
+  "publishAt": "2027-01-03T16:00:00+02:00"
+}
