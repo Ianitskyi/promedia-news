@@ -4,6 +4,7 @@ import { SEARCH_LANGS } from "./searchIndex.js";
 import { PEOPLE, PEOPLE_SITE_URL } from "./people.js";
 import { BRANDS, BRANDS_SITE_URL } from "./brands.js";
 import { NETWORK_PAGES } from "./networkPages.js";
+import { ATLAS_MEDIA, UNIVERSITIES } from "./networkCatalog.js";
 
 export const PAGE_SIZE = 20;
 export const SECTIONS = { news: "Новини", articles: "Статті", opportunities: "Можливості", press: "Пресреліз", blogs: "Блоги", projects: "" };
@@ -85,6 +86,36 @@ export function findPages(terms, lang, limit = 4) {
   return found.sort((a, b) => b.score - a.score || a.i - b.i).slice(0, limit).map(f => f.item);
 }
 
+// Картки медіа з Атласу й сторінки університетів із Рейтингу журфаків. Шукаємо лише за назвою: усі слова запиту
+// мають бути в ній. Показуємо щонайбільше три, найближчі до запиту, — щоб тисячі карток не заступали новини.
+let catalogWords = null;
+export function findCatalog(terms, lang, limit = 3) {
+  if (!terms.length || terms.some(t => t.cjk)) return [];
+  catalogWords ||= [
+    ...UNIVERSITIES.map(u => ({ kind: "university", row: u, size: splitWords(u[0]).length, words: splitWords(`${u[0]} ${u[2] || ""}`) })),
+    ...ATLAS_MEDIA.map(m => ({ kind: "media", row: m, size: splitWords(m[0]).length, words: splitWords(`${m[0]} ${m[2] || ""}`) }))
+  ];
+  const hit = (t, words) => words.some(w => t.text.length < 4 ? w === t.text : w.startsWith(t.stem));
+  const en = lang !== "uk", lp = lang === "uk" ? "" : lang === "crh" ? "/crh" : "/en";
+  const found = [];
+  catalogWords.forEach((c, i) => {
+    if (!terms.every(t => hit(t, c.words))) return;
+    // Що більша частка назви збіглася із запитом, то вище картка; університети — перед медіа.
+    const cover = Math.min(1, terms.length / (c.size || 1));
+    const exact = terms.every(t => c.words.includes(t.text));
+    found.push({ cover, exact, score: cover + (c.kind === "university" ? 1 : 0), i, c });
+  });
+  // Загальне слово («радіо», «новини», «Київ») збігається з десятками назв: тоді лишаємо тільки картку,
+  // назва якої і є запитом, а не три випадкові.
+  const shown = found.length > 5 ? found.filter(f => f.cover === 1 && f.exact) : found;
+  return shown.sort((a, b) => b.score - a.score || a.i - b.i).slice(0, limit).map(({ c }) => {
+    const name = ((en && c.row[2] && c.kind === "media" ? c.row[2] : c.row[0]) || "").slice(0, 90);
+    return c.kind === "university"
+      ? { kind: "university", name, note: en ? "Journalism schools ranking" : "Рейтинг журфаків", url: `https://ratings.promedia.report${lp}/university/${c.row[1]}/` }
+      : { kind: "media", name, note: en ? "Media Atlas" : "Атлас медіа", url: `https://atlas.promedia.report${lp}/media/atlas-${c.row[1]}` };
+  });
+}
+
 export async function search(db, params, now = new Date()) {
   const terms = parseQuery(params.q);
   const empty = { items: [], profiles: [], more: false, loose: false };
@@ -102,6 +133,6 @@ export async function search(db, params, now = new Date()) {
     url: r.kind === "project" ? `https://projects.promedia.report${lp}/project/${r.slug}` : `https://news.promedia.report${lp}/article/${r.slug}`,
     title: highlight(r.title, terms), snippet: snippet(r.excerpt, r.body, terms), publishedAt: r.published_at
   }));
-  const profiles = params.page === 1 && !params.section && !params.period && !params.from && !params.to ? [...findProfiles(terms, params.lang), ...findPages(terms, params.lang)] : [];
+  const profiles = params.page === 1 && !params.section && !params.period && !params.from && !params.to ? [...findProfiles(terms, params.lang), ...findPages(terms, params.lang), ...findCatalog(terms, params.lang)] : [];
   return { items, profiles, more: !loose && rows.length > PAGE_SIZE, loose };
 }
