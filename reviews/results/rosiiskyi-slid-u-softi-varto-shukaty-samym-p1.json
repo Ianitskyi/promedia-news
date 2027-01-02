@@ -1,0 +1,169 @@
+{
+  "slug": "rosiiskyi-slid-u-softi-varto-shukaty-samym",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:18:02.938Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено 27 речень (заголовок, опис, підпис, 22 речення тексту) і 2 цитати. Обидві цитати точні. Дві обов'язкові правки фактів: контракт у вересні 2024 року формально отримав посередник, а не Oxygen Forensics; джерело називає одну журналістку, а не «журналістів». Ще треба уточнити, що колонка не називає Oxygen Forensics і наводить лише один конкретний приклад, та додати посаду Олега Давидова. Плагіату не виявлено. Фото у верстці не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "За десять місяців компанія його отримала.",
+        "status": "wrong",
+        "evidence": "Афідевіт, п. 67: у вересні 2024 року NCFI уклав п'ятирічний контракт на програму з посередником (reseller) Active Security Consulting, LLC; Oxygen Forensics отримувала відповідні виплати. Заява прокуратури каже лише, що NCFI уклав контракт на програму, і не каже, що його отримала компанія. Строк у десять місяців правильний (п. 68).",
+        "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/09/oxygen-forensics-criminal-complaint.pdf",
+        "fix": "Через десять місяців центр уклав п'ятирічний контракт на цю програму."
+      },
+      {
+        "claim": "Російський варіант цієї програми застосовували й проти журналістів.",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: RFE/RL називає серед цілей одну журналістку, Алсу Курмашеву. Про інших журналістів у статті не йдеться.",
+        "sourceUrl": "https://www.rferl.org/a/russia-us-oxygen-software-hack-phone-hunter-biden-laptop/33870622.html",
+        "fix": "Російський варіант цієї програми застосували й проти журналістки."
+      },
+      {
+        "claim": "Один із прикладів у колонці – справа американської Oxygen Forensics. / Опис: «Один із її прикладів – фірма…»",
+        "status": "doubtful",
+        "evidence": "Колонка не називає фірму: там «гендиректор софтверної компанії з Вірджинії» з посиланням на заяву прокуратури. Це єдина описана справа; про європейські сказано одним реченням без подробиць. Назву встановлено із заяви за цим посиланням, тож ідентифікація правильна, але приписувати її колонці не слід.",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": "У колонці згадано справу софтверної компанії з Вірджинії. Це Oxygen Forensics, [свідчить заява прокуратури]. Опис: «Її приклад – фірма, чиї російські зв'язки зацікавили репортера ще до арешту гендиректора»."
+      },
+      {
+        "claim": "що встановлено на робочих пристроях",
+        "status": "doubtful",
+        "evidence": "У колонці йдеться про те, які платформи дозволені на робочих пристроях, а не які встановлено.",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": "які платформи дозволено на робочих пристроях"
+      },
+      {
+        "claim": "Рада економічної безпеки України – київська громадська організація",
+        "status": "unverifiable",
+        "evidence": "На сайті: «Незалежна організація, заснована 2021 року в Києві». Слів «громадська організація» на відкритих сторінках немає, реєстраційного запису не знайдено.",
+        "sourceUrl": "https://escu.ua/about-us",
+        "fix": "незалежній організації, заснованій 2021 року в Києві"
+      },
+      {
+        "claim": "Мія Вибрановська очолює напрям кібердипломатії та технологічної безпеки",
+        "status": "confirmed",
+        "evidence": "Сторінка команди: очолює цей напрям із квітня 2026 року. Ім'я написано повністю.",
+        "sourceUrl": "https://escu.ua/team/mia-vybranovska",
+        "fix": ""
+      },
+      {
+        "claim": "Колонку опублікував Atlantic Council 31 грудня",
+        "status": "confirmed",
+        "evidence": "Дата на сторінці: December 31, 2026.",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": ""
+      },
+      {
+        "claim": "«Пов'язані з Кремлем гравці не назвуть себе добровільно»",
+        "status": "confirmed",
+        "evidence": "Оригінал: «Kremlin-linked actors will not identify themselves voluntarily». Переклад точний.",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": ""
+      },
+      {
+        "claim": "Компаніям варто самим перевіряти постачальників, бо урядових списків замало",
+        "status": "confirmed",
+        "evidence": "Відповідає висновку колонки. Авторка звертається передусім до західного бізнесу.",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": ""
+      },
+      {
+        "claim": "23 вересня 2026 року прокуратура повідомила про арешт Лі Рейбера й Олега Давидова",
+        "status": "confirmed",
+        "evidence": "Заява датована 23 вересня; арешти відбулися 20 вересня в Айдахо та в лондонському аеропорту Гітроу.",
+        "sourceUrl": "https://www.justice.gov/usao-cdca/pr/tech-ceo-russian-national-arrested-complaint-alleging-they-hid-russian-ownership-and",
+        "fix": ""
+      },
+      {
+        "claim": "«може знищити всю цю можливість», лист власникам у листопаді 2023 року",
+        "status": "confirmed",
+        "evidence": "Оригінал: «could destroy this entire opportunity». Лист адресовано Давидову й ще двом власникам; ідеться про контракт із NCFI.",
+        "sourceUrl": "https://www.justice.gov/usao-cdca/pr/tech-ceo-russian-national-arrested-complaint-alleging-they-hid-russian-ownership-and",
+        "fix": ""
+      },
+      {
+        "claim": "Змова з метою шахрайства, до 20 років; вину не доведено; про шкідливий код не стверджують",
+        "status": "confirmed",
+        "evidence": "Звинувачення – conspiracy to commit wire fraud, максимум 20 років. У заяві є застереження про презумпцію невинуватості й про те, що скарга не стверджує про шкідливий код або несанкціонований доступ.",
+        "sourceUrl": "https://www.justice.gov/usao-cdca/pr/tech-ceo-russian-national-arrested-complaint-alleging-they-hid-russian-ownership-and",
+        "fix": ""
+      },
+      {
+        "claim": "Арешт 2023 року, вирок 6,5 року, звільнення в серпні 2024 року; діставання даних із пристроїв Алсу Курмашевої",
+        "status": "confirmed",
+        "evidence": "RFE/RL подає фото російського протоколу про застосування програми до її пристроїв. Строк і дати збігаються зі сторінкою RFE/RL: вирок 19 липня 2024 року, звільнення 1 серпня 2024 року.",
+        "sourceUrl": "https://pressroom.rferl.org/free-Alsu-kurmasheva",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "федеральна прокуратура повідомила",
+        "problem": "Не сказано, якої країни; далі «державних установ» теж без країни.",
+        "fix": "федеральна прокуратура США повідомила; приховували від американських державних установ"
+      },
+      {
+        "fragment": "у змові з метою шахрайства",
+        "problem": "Звинувачення вужче: шахрайство з використанням електронних засобів зв'язку (wire fraud).",
+        "fix": "у змові з метою шахрайства через електронні засоби зв'язку"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Людину при першій згадці називаємо з найвищою посадою",
+        "fragment": "росіянина Олега Давидова",
+        "fix": "її технічного директора, росіянина Олега Давидова (посада – у заяві прокуратури та RFE/RL)"
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Російський слід у софті варто шукати самим. Колонка в Atlantic Council",
+        "fix": "У перекладах назвати країну авторки, наприклад: «Ukrainian expert urges companies to check their software for Russian ties»."
+      },
+      {
+        "rule": "Заголовок – бажано одне просте речення «хто що зробив»",
+        "fragment": "Російський слід у софті варто шукати самим. Колонка в Atlantic Council",
+        "fix": "Українська експертка радить бізнесу самому шукати російський слід у софті"
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Уточнити: запитання надіслав репортер Forbes (29 листопада 2023 року, афідевіт, п. 68).",
+        "why": "Для медіа про медіа це найцікавіша деталь. Посилатися на сам афідевіт: https://www.courthousenews.com/wp-content/uploads/2026/09/oxygen-forensics-criminal-complaint.pdf"
+      },
+      {
+        "suggestion": "Додати, що серед клієнтів російської компанії тих самих власників, за даними слідства, була ФСБ.",
+        "why": "Пояснює, чому російське походження програми небезпечне, і пов'язує справу з історією Алсу Курмашевої. Є в заяві прокуратури."
+      },
+      {
+        "suggestion": "Сказати, хто діставав дані: «російські силові органи».",
+        "why": "Зараз безособове «діставали» не називає того, хто це робив."
+      }
+    ],
+    "headlineOptions": [
+      "Українська експертка радить бізнесу самому шукати російський слід у софті",
+      "Мія Вибрановська радить компаніям перевіряти софт на зв'язки з Кремлем",
+      "Українська експертка закликає бізнес не покладатися лише на урядові списки"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Афідевіт у справі Oxygen Forensics, с. 25: запит репортера Forbes і лист Лі Рейбера",
+        "whereInText": "Після абзацу про листопад 2023 року, як посилання",
+        "sourceHint": "https://www.courthousenews.com/wp-content/uploads/2026/09/oxygen-forensics-criminal-complaint.pdf"
+      },
+      {
+        "type": "photo",
+        "what": "Обкладинка: Digital forensics lab.jpg. Автор ViktorDFC, дата 20 лютого 2013 року й ліцензія CC BY-SA 4.0 збігаються з підписом. Фото не перевірено візуально.",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Digital_forensics_lab.jpg"
+      }
+    ]
+  }
+}
