@@ -479,3 +479,10 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+# Список сторінок для спільного пошуку ProMedia збирається з цього файла: оновлюємо його одразу,
+# щоб нова картка чи сторінка потрапляла в пошук без окремої команди.
+import subprocess, sys
+_gen = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "build-network-pages.py")
+if os.path.exists(_gen):
+    subprocess.run([sys.executable, _gen], check=True)
