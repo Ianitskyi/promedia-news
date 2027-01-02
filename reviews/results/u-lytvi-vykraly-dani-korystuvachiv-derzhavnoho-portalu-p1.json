@@ -1,0 +1,148 @@
+{
+  "slug": "u-lytvi-vykraly-dani-korystuvachiv-derzhavnoho-portalu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T17:13:32.272Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Фактична основа надійна: цифри, MIGRIS, рівень готовності й час перевірки підтверджено. Прямо хибних тверджень не знайдено. Вердикт major_fixes — через обкладинку: у підписі лишилися заглушки ⟦АВТОР⟧ і ⟦ЛІЦЕНЗІЯ⟧, фото не перевірено візуально, підтвердження його погодження я не бачив. У тексті правки дрібні: застереження про попередню оцінку в ліді, атрибуція витоку рахунків, перше повідомлення про травневий витік, заміна передруку muge.eu. Усі п’ять сторінок, на які посилається текст, відкрилися; додаткові сторінки bernardinai.lt і LRT 3163033 не відкрилися.",
+    "factCheck": [
+      {
+        "claim": "Викрадено дані 2,9 мільйона користувачів порталу",
+        "status": "confirmed",
+        "evidence": "VSSA: «2,9 mln. platformos naudotojų (fizinių ir juridinių asmenų) duomenys» привласнено. Це люди й юрособи разом, тож «користувачів» у заголовку точне.",
+        "sourceUrl": "https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/",
+        "fix": ""
+      },
+      {
+        "claim": "2,7 мільйона записів людей і 200 тисяч юридичних осіб",
+        "status": "confirmed",
+        "evidence": "Заступник директора VSSA Армінас Ракаускас, 2 січня.",
+        "sourceUrl": "https://laikmetis.lt/per-ataka-pries-e-valdzios-vartus-nutekejo-27-mln-gyventoju-duomenys-sako-vssa-atstovas/",
+        "fix": ""
+      },
+      {
+        "claim": "Витекли й близько 200 тисяч номерів банківських рахунків",
+        "status": "confirmed",
+        "evidence": "1 січня VSSA писала лише, що рахунки «могли бути доступні». 2 січня Армінас Ракаускас сказав уже ствердно: «yra nutekėję apie 200 tūkst. banko sąskaitų». Тож «витекли» не сильніше за новіше джерело, але варто показати, чиє це уточнення.",
+        "sourceUrl": "https://laikmetis.lt/per-ataka-pries-e-valdzios-vartus-nutekejo-27-mln-gyventoju-duomenys-sako-vssa-atstovas/",
+        "fix": "«2 січня заступник директора агентства **Армінас Ракаускас** уточнив, що витекли й близько 200 тисяч номерів банківських рахунків.»"
+      },
+      {
+        "claim": "Лід: «Атака тривала не більше ніж пів години»",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело: VSSA каже «за попередньою оцінкою» (preliminariai). У тексті застереження є, у ліді зникло.",
+        "sourceUrl": "https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/",
+        "fix": "«За попередньою оцінкою, атака тривала не більше ніж пів години.»"
+      },
+      {
+        "claim": "Проникли через мережу Геологічної служби; ШІ — підозра фахівців; хто зловмисники й де вони, не встановлено",
+        "status": "confirmed",
+        "evidence": "Усе є в повідомленні VSSA з тими самими застереженнями.",
+        "sourceUrl": "https://vssa.lrv.lt/lt/naujienos/naujausia-informacija-apie-kibernetini-incidenta-valstybes-informaciniu-istekliu-saveikos-platformoje-4yR/",
+        "fix": ""
+      },
+      {
+        "claim": "Самих даних не досить, щоб увійти в онлайн-банк чи обліковий запис на порталі",
+        "status": "confirmed",
+        "evidence": "LRT передає це як слова агентства; те саме сказав Армінас Ракаускас про банківські рахунки.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams",
+        "fix": ""
+      },
+      {
+        "claim": "Хакери могли дістатися до даних частини іноземців через MIGRIS; доступ заблоковано",
+        "status": "confirmed",
+        "evidence": "Є в поточній версії сторінки LRT (у старішій збереженій копії блоку ще не було). МВС: більші, ніж звичайно, запити; «galėjo būti pasiekti» коди іноземців ILTU і персональні коди частини іноземців. Заблокував Департамент інформатики та зв’язку. Дані інших жителів, за оцінкою фахівців, не зачеплено.",
+        "sourceUrl": "https://www.lrt.lt/naujienos/mokslas-ir-it/11/3162109/per-30-min-ataka-pavoge-2-9-mln-naudotoju-duomenu-paaiskino-ko-nedaryti-gyventojams",
+        "fix": ""
+      },
+      {
+        "claim": "Рівень готовності Національного центру кібербезпеки підняли до найвищого, четвертого, після засідання Комісії з національної безпеки",
+        "status": "confirmed",
+        "evidence": "«Nacionalinio saugumo komisijos posėdyje sutarus NKSC budrumo lygį pakelti į aukščiausią – ketvirtąjį». Ідеться про рівень самого центру, як і в тексті.",
+        "sourceUrl": "https://laikmetis.lt/per-ataka-pries-e-valdzios-vartus-nutekejo-27-mln-gyventoju-duomenys-sako-vssa-atstovas/",
+        "fix": ""
+      },
+      {
+        "claim": "З 17:00 3 січня на порталі відкриють перевірку",
+        "status": "confirmed",
+        "evidence": "Міністр економіки та інновацій Едвінас Грікшас: з неділі, 17:00. 3 січня 2027 року — неділя. Сторінка VSSA також має посилання на повідомлення про це.",
+        "sourceUrl": "https://muge.eu/nutekinta-29-mln-elektroniniu-valdzios-vartu-naudotoju-duomenu-galbut-ir-jusu/",
+        "fix": "Додати, хто обіцяє: міністр економіки та інновацій **Едвінас Грікшас**. Зараз у реченні немає ні мовця, ні посилання."
+      },
+      {
+        "claim": "У травні 2026 року прокуратура повідомила про розслідування щодо понад 600 тисяч записів Реєстру нерухомості",
+        "status": "confirmed",
+        "evidence": "Факт є в тексті LRT від 25 вересня 2026 року. Перше повідомлення LRT датоване 22 травня (його я бачив лише у видачі пошуку).",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3063327/pries-vrm-informacine-sistema-ivykdyta-hibridine-kibernetine-ataka",
+        "fix": "Посилатися на травневу публікацію: https://www.lrt.lt/naujienos/verslas/4/2936321/duomenu-vagyste-is-registru-centras-nusiurbta-daugiau-nei-600-tukst-duomenu-irasu — попередньо відкривши її."
+      },
+      {
+        "claim": "«Туди входили через викрадені облікові записи працівників міграційного департаменту»",
+        "status": "doubtful",
+        "evidence": "Речення подано від редакції як факт. У джерелі це слова слідства, а частина пізніших публікацій LRT пише «galėjo» — «могли».",
+        "sourceUrl": "https://www.lrt.lt/naujienos/lietuvoje/2/3063327/pries-vrm-informacine-sistema-ivykdyta-hibridine-kibernetine-ataka",
+        "fix": "«За даними слідства, туди входили через викрадені облікові записи працівників Департаменту міграції.»"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "за останній рік",
+        "problem": "Травневий витік — не єдиний: стаття LRT, на яку дано посилання, присвячена вересневій атаці на систему EPEKIS, яку адмініструє МВС. Текст про неї мовчить.",
+        "fix": "Додати: «У вересні зламали інформаційну систему МВС, але завантаження даних тоді не підтвердили». Посилання — на ту саму статтю LRT від 25 вересня."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Підпис каже, хто на фото і звідки фото",
+        "fragment": "Фото: ⟦АВТОР⟧, Wikimedia Commons (⟦ЛІЦЕНЗІЯ⟧)",
+        "fix": "За даними Wikimedia Commons: «Будівля уряду Литви у Вільнюсі, 23 жовтня 2013 року. Фото: Kaihsu Tai, Wikimedia Commons (CC BY-SA 3.0)»."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій; візуальна перевірка обов’язкова",
+        "fragment": "Lithuanian Government building in Vilnius.JPG",
+        "fix": "Фото не перевірено візуально: Wikimedia відповіла помилкою 429. Відкрити кінцевий файл, показати редакторові й зафіксувати погодження саме цього фото."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "[уточненими даними агентства](https://muge.eu/…)",
+        "fix": "muge.eu передруковує ELTA. Ті самі цифри зі словами Армінаса Ракаускаса є на laikmetis.lt, яке вже є в тексті. Ще краще — власне повідомлення VSSA чи LRT від 2 січня, якщо відкриється: https://www.lrt.lt/naujienos/lietuvoje/2/3163033/ministras-griksas-sekmadieni-gyventojai-gales-pasitikrinti-ar-ju-duomenys-buvo-pavogti"
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "У Литві хакери викрали дані 2,9 мільйона користувачів державного порталу",
+        "fix": "Країну названо, правок не треба. Зберегти її в перекладах: «Hackers stole data of 2.9 million users of Lithuania’s government portal»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Пояснити, чому Геологічна служба мала зв’язок із порталом: установи обмінюються даними за угодами (є в LRT).",
+        "why": "Без цього незрозуміло, як через геологів дісталися до порталу держпослуг."
+      },
+      {
+        "suggestion": "Додати, що, за оцінкою фахівців, через MIGRIS не дісталися даних інших жителів.",
+        "why": "Це обмежує масштаб і є в тому самому повідомленні МВС."
+      },
+      {
+        "suggestion": "Згадати, що могли бути доступні й телефони та електронні адреси, якщо користувач їх указав.",
+        "why": "Це прямо пов’язано з порадою остерігатися дзвінків і листів."
+      }
+    ],
+    "headlineOptions": [
+      "У Литві хакери викрали дані 2,9 мільйона користувачів державного порталу",
+      "Хакери викрали дані 2,9 мільйона користувачів порталу держпослуг Литви"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Поточне фото будівлі уряду Литви прийнятне за темою, якщо редактор його погодить",
+        "whereInText": "Обкладинка",
+        "sourceHint": "https://commons.wikimedia.org/wiki/File:Lithuanian_Government_building_in_Vilnius.JPG"
+      }
+    ]
+  }
+}
