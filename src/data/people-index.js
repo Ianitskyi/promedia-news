@@ -1887,8 +1887,8 @@ export const PEOPLE = [
       "en": "Journalist, videographer"
     },
     "summary": {
-      "uk": "Журналіст і відеограф, відомий прямими ефірами з вулиць на Громадському; 2025 року мобілізований до війська.",
-      "en": "A journalist and videographer known for his live street broadcasts on Hromadske; mobilised into the army in 2025."
+      "uk": "Журналіст і відеограф, відомий прямими ефірами з вулиць на Громадському; 2025 року мобілізований до війська, відзначений нагрудним знаком «За збережене життя».",
+      "en": "A journalist and videographer known for his live street broadcasts on Hromadske; mobilised into the army in 2025 and awarded the “For a Saved Life” badge."
     }
   },
   {
@@ -15324,8 +15324,8 @@ export const PEOPLE = [
       "en": "Journalist, editor and writer"
     },
     "summary": {
-      "uk": "Журналістка й письменниця, у 2023–2025 роках головна редакторка hromadske; з грудня 2026 року — редакторка платформи пам'яті «RECвієм».",
-      "en": "Journalist and writer, editor-in-chief of hromadske in 2023–2025; editor of the REQuiem memorial platform since December 2026."
+      "uk": "Журналістка й письменниця, редакторка сайту «Слідства.Інфо» з вересня 2026 року; редакторка платформи пам'яті «RECвієм». У 2023–2025 роках — головна редакторка hromadske.",
+      "en": "Journalist and writer, editor of the Slidstvo.Info website since September 2026 and of the REQuiem memorial platform; editor-in-chief of hromadske in 2023–2025."
     }
   },
   {

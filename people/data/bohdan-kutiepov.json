@@ -15,12 +15,12 @@
     "en": "Journalist, videographer"
   },
   "summary": {
-    "uk": "Журналіст і відеограф, відомий прямими ефірами з вулиць на Громадському; 2025 року мобілізований до війська.",
-    "en": "A journalist and videographer known for his live street broadcasts on Hromadske; mobilised into the army in 2025."
+    "uk": "Журналіст і відеограф, відомий прямими ефірами з вулиць на Громадському; 2025 року мобілізований до війська, відзначений нагрудним знаком «За збережене життя».",
+    "en": "A journalist and videographer known for his live street broadcasts on Hromadske; mobilised into the army in 2025 and awarded the “For a Saved Life” badge."
   },
   "bio": {
-    "uk": "Богдан Кутєпов — український журналіст і відеограф. Після Революції гідності знімав для hromadske документальні фільми, а в червні 2021 року звільнився з редакції, писав «Детектор медіа». Вів на hromadske прямі ефіри «Нічна варта з Кутєповим».\n\n2019 року редакційна рада Громадського засудила його допис у Facebook про журналістів і рекомендувала оголосити йому догану, повідомляв Ukranews.\n\nУ листопаді 2023 року як відеограф долучився до команди «Української правди», де знімав документальний серіал про бойових медиків 56-ї бригади. 2025 року його мобілізували; у квітні він завершив базову загальновійськову підготовку, писав «Апостроф».",
-    "en": "Bohdan Kutiepov is a Ukrainian journalist and videographer. After the Revolution of Dignity he made documentaries for hromadske and left the newsroom in June 2021, Detector Media wrote. On hromadske he hosted the live broadcasts \"Night Watch with Kutiepov\".\n\nIn 2019 Hromadske's editorial board condemned his Facebook post about journalists and recommended a reprimand, Ukranews reported.\n\nIn November 2023 he joined Ukrainska Pravda as a videographer, filming a documentary series about combat medics of the 56th Brigade. He was mobilised in 2025 and completed basic military training in April, Apostrophe wrote."
+    "uk": "Богдан Кутєпов — український журналіст і відеограф. Після Революції гідності знімав для hromadske документальні фільми, а в червні 2021 року звільнився з редакції, писав «Детектор медіа». Вів на hromadske прямі ефіри «Нічна варта з Кутєповим».\n\n2019 року редакційна рада Громадського засудила його допис у Facebook про журналістів і рекомендувала оголосити йому догану, повідомляв Ukranews.\n\nУ листопаді 2023 року як відеограф долучився до команди «Української правди», де знімав документальний серіал про бойових медиків 56-ї бригади. 2025 року його мобілізували; у квітні він завершив базову загальновійськову підготовку, писав «Апостроф».\n\nНаказом головнокомандувача Збройних сил України від 27 жовтня 2026 року відзначений нагрудним знаком «За збережене життя»: на початку літа він допоміг двом пораненим на Запорізькому напрямку, повідомив «Детектор медіа».",
+    "en": "Bohdan Kutiepov is a Ukrainian journalist and videographer. After the Revolution of Dignity he made documentaries for hromadske and left the newsroom in June 2021, Detector Media wrote. On hromadske he hosted the live broadcasts \"Night Watch with Kutiepov\".\n\nIn 2019 Hromadske's editorial board condemned his Facebook post about journalists and recommended a reprimand, Ukranews reported.\n\nIn November 2023 he joined Ukrainska Pravda as a videographer, filming a documentary series about combat medics of the 56th Brigade. He was mobilised in 2025 and completed basic military training in April, Apostrophe wrote.\n\nBy order of the Commander-in-Chief of the Armed Forces of Ukraine dated 27 October 2026 he was awarded the “For a Saved Life” badge: in early summer he helped two wounded soldiers on the Zaporizhzhia front, Detector Media reported."
   },
   "facts": [
     [
@@ -52,9 +52,13 @@
     {
       "title": "ПроМедіа: Гонзо-журналістика. Коли нейтральність не працює",
       "url": "https://news.promedia.report/article/honzo-zhurnalistyka-yak-hanter-tompson-zminyv-nashu-profesiiu"
+    },
+    {
+      "title": "Детектор медіа: Богдан Кутєпов отримав відзнаку «За збережене життя»",
+      "url": "https://detector.media/community/article/255118/2027-01-02-zhurnalist-ta-viyskovyy-bogdan-kutiepov-otrymav-vidznaku-za-zberezhene-zhyttya/"
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2027-01-02",
   "aliases": [],
   "kind": "journalist",
   "photo": {
