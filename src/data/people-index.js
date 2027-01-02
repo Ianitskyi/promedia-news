@@ -6255,6 +6255,25 @@ export const PEOPLE = [
     }
   },
   {
+    "slug": "johanna-clermont",
+    "tag": "Жоанна Клермон",
+    "aliases": [
+      "Johanna Clermont"
+    ],
+    "name": {
+      "uk": "Жоанна Клермон",
+      "en": "Johanna Clermont"
+    },
+    "role": {
+      "uk": "французька блогерка-мисливиця",
+      "en": "French hunting influencer"
+    },
+    "summary": {
+      "uk": "Французька блогерка, яка пише про полювання. У Facebook має майже три мільйони підписників.",
+      "en": "French influencer who posts about hunting, with almost three million Facebook followers."
+    }
+  },
+  {
     "slug": "junior-celestin",
     "tag": "Жуніор Селестен",
     "aliases": [],

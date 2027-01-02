@@ -1,0 +1,58 @@
+{
+  "slug": "johanna-clermont",
+  "group": "intl",
+  "country": "Франція",
+  "kind": "other",
+  "name": {
+    "uk": "Жоанна Клермон",
+    "en": "Johanna Clermont"
+  },
+  "sort": {
+    "uk": "Клермон Жоанна",
+    "en": "Clermont Johanna"
+  },
+  "aliases": [
+    "Johanna Clermont"
+  ],
+  "role": {
+    "uk": "французька блогерка-мисливиця",
+    "en": "French hunting influencer"
+  },
+  "summary": {
+    "uk": "Французька блогерка, яка пише про полювання. У Facebook має майже три мільйони підписників.",
+    "en": "French influencer who posts about hunting, with almost three million Facebook followers."
+  },
+  "bio": {
+    "uk": "Жоанна Клермон – псевдонім французької блогерки, яка розповідає про полювання й природу. У 2020 році рекламувала стримінговий сервіс Zone 300 про полювання й риболовлю.\n\nУ грудні 2026 року опублікувала фото біля вбитого оленя на Волині, де під час воєнного стану полювати заборонено. Поліція відкрила кримінальне провадження. За даними Державної екологічної інспекції, стріляв єгер. Блогерка заявила, що чекає на результати розслідування. Станом на 1 січня 2027 року підозр у справі нікому не оголосили.",
+    "en": "Johanna Clermont is the pseudonym of a French influencer who posts about hunting and nature. In 2020 she advertised Zone 300, a streaming service about hunting and fishing.\n\nIn December 2026 she posted photos of herself beside a dead deer in Ukraine's Volyn region, where hunting is banned under martial law. Police opened a criminal case. According to Ukraine's State Environmental Inspectorate, a gamekeeper fired the shot. She said she was waiting for the results of the investigation. As of 1 January 2027, no one had been named a suspect."
+  },
+  "facts": [],
+  "website": "https://johannaclermont.com/fr/",
+  "sources": [
+    {
+      "title": "Сайт Жоанни Клермон",
+      "url": "https://johannaclermont.com/fr/"
+    },
+    {
+      "title": "Fox News, 2020",
+      "url": "https://www.foxnews.com/great-outdoors/female-hunter-death-threats-modeling-streaming-service-france.amp"
+    },
+    {
+      "title": "BFMTV, Yahoo Actualités",
+      "url": "https://fr.news.yahoo.com/vis%C3%A9e-enqu%C3%AAte-ukraine-apr%C3%A8s-chasse-115956923.html"
+    },
+    {
+      "title": "«Сила правди»",
+      "url": "https://sylapravdy.com/novi-detali-vidstrilu-olenya-na-volyni-yaku-zbroyu-areshtuvav-sud/"
+    },
+    {
+      "title": "Укрінформ",
+      "url": "https://www.ukrinform.ua/rubric-regions/4197867-olena-na-volini-vbiv-eger-a-ne-francuzka-blogerka-zmi.html"
+    }
+  ],
+  "updated": "2027-01-02",
+  "nameEvidence": {
+    "url": "https://johannaclermont.com/fr/",
+    "quote": "Johanna Clermont — Chasse, nature & aventures"
+  }
+}
