@@ -21,8 +21,8 @@
     "en": "Kostiantyn Liberov is a Ukrainian photographer who works together with his wife Vlada Liberova."
   },
   "bio": {
-    "uk": "Костянтин Ліберов — український фотограф, працює разом із дружиною Владою Ліберовою. У листопаді 2026 року подружжю написали з фейкового акаунта від імені журналістки Олесі Біди з проханням передавати фото й відео наслідків ударів, повідомив «Детектор медіа».",
-    "en": "Kostiantyn Liberov is a Ukrainian photographer who works together with his wife Vlada Liberova. In November 2026 the couple were contacted by a fake account posing as journalist Olesia Bida asking for photos and videos of strike aftermath, Detector Media reported."
+    "uk": "Костянтин Ліберов — український фотограф, працює разом із дружиною Владою Ліберовою. У листопаді 2026 року подружжю написали з фейкового акаунта від імені журналістки Олесі Біди з проханням передавати фото й відео наслідків ударів, повідомив «Детектор медіа». Його знімок з одеського пляжу на тлі диму після російського удару 29 липня 2026 року журнал Time включив до сотні найкращих фото року, а The Guardian — до власної добірки за 2026 рік.",
+    "en": "Kostiantyn Liberov is a Ukrainian photographer who works together with his wife Vlada Liberova. In November 2026 the couple were contacted by a fake account posing as journalist Olesia Bida asking for photos and videos of strike aftermath, Detector Media reported. His picture of an Odesa beach with smoke from a Russian strike behind it, taken on 29 July 2026, was included in Time's top 100 photos of the year and in The Guardian's own 2026 selection."
   },
   "facts": [
     [
@@ -51,9 +51,17 @@
     {
       "title": "ПроМедіа: Невідомі від імені журналістів виманюють у фотографів знімки наслідків ударів",
       "url": "https://news.promedia.report/article/nevidomi-vid-imeni-zhurnalistiv-vymaniuiut-u-fotohrafiv-znimky-udariv"
+    },
+    {
+      "title": "Time: TIME's Top 100 Photos of 2026",
+      "url": "https://time.com/article/2026/11/24/times-top-100-photos-of-2026/"
+    },
+    {
+      "title": "Детектор медіа: Фото Костянтина Ліберова з одеського пляжу в добірці The Guardian",
+      "url": "https://detector.media/infospace/article/255099/2027-01-01-foto-kostyantyna-liberova-z-odeskogo-plyazhu-na-tli-rosiyskoi-ataky-uviyshlo-do-dobirky-svitlyn-roku-the-guardian/"
     }
   ],
-  "updated": "2026-12-16",
+  "updated": "2027-01-02",
   "nameEvidence": {
     "url": "https://detector.media/infospace/article/254215/2026-11-23-nevidomi-stvoryly-feykovyy-instagram-akaunt-zhurnalistky-olesi-bidy-dlya-otrymannya-foto-naslidkiv-atak-rosii/",
     "quote": "зверталися до фотографів Влади й Костянтина Ліберових"
