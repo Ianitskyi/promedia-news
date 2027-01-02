@@ -22,13 +22,36 @@
     "alt": "Колаж із трьох портретів: сивий чоловік у темній кофті, темноволосий чоловік із мікрофоном і чоловік у білій футболці",
     "caption": {
       "uk": "Зліва направо: Данило Лубківський, Георгій Тихий і Віталій Чепинога. Фото: [«Читомо»](https://chytomo.com/khto-stoit-za-promovamy-prezydentiv-abo-tonkoshchi-fakhu-spichrajteriv/), колаж ProMedia."
+    },
+    "variants": {
+      "mobile": "/img/news/2027-01-02-spichraitery-kolazh-mobile.jpg",
+      "social": "/img/news/2027-01-02-spichraitery-kolazh-social.jpg",
+      "story": "/img/news/2027-01-02-spichraitery-kolazh-story.jpg"
+    },
+    "focus": {
+      "mobile": {
+        "x": 50,
+        "y": 50
+      },
+      "desktop": {
+        "x": 50,
+        "y": 50
+      },
+      "feed": {
+        "x": 50,
+        "y": 50
+      },
+      "social": {
+        "x": 50,
+        "y": 50
+      }
     }
   },
   "isImportant": false,
   "cardStyle": "image",
   "tts": false,
   "preparedAt": "2027-01-02",
-  "revision": "2027-01-02-v3",
+  "revision": "2027-01-02-v4",
   "selfCheck": [
     {
       "lesson": "fact-sources",
