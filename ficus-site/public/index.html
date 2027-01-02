@@ -4,18 +4,20 @@
 <!-- Згенеровано ficus-site/build.py, вручну не правити. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Редакційний фікус: таймер для роботи</title>
+<title>Редакційний фікус: облік робочого часу</title>
 <script>
-// Особистий ключ прибираємо з адреси до завантаження аналітики.
-{ const h = location.hash, m = /^#k=([a-z0-9]{24})$/.exec(h); window.FICUS_TEST = h === '#test'; if (m) { window.FICUS_KEY = m[1]; history.replaceState(null, '', location.pathname); }
-  const t = /^#t=([a-z0-9]{24})\.([a-z0-9]{24})$/.exec(h); if (t) { window.FICUS_INVITE = [t[1], t[2]]; history.replaceState(null, '', location.pathname); } }
+// Запрошення (#join=…) і старий особистий ключ (#k=…) прибираємо з адреси до завантаження аналітики.
+{ const h = location.hash, j = /^#join=([a-z0-9]{24})\.([a-z0-9]{24})$/.exec(h), k = /^#k=([a-z0-9]{24})$/.exec(h);
+  window.FICUS_TEST = h === '#test';
+  try { if (j) sessionStorage.setItem('ficus-join', j[1] + '.' + j[2]); if (k) localStorage.setItem('ficus-timer-id', k[1]); } catch (e) {}
+  if (j || k) history.replaceState(null, '', location.pathname + location.search); }
 </script>
-<meta name="description" content="Безкоштовний таймер помодоро й облік часу від ПроМедіа: працюйте по 25 хвилин або без ліміту, у перерві поливайте фікус і дивіться, скільки часу пішло на кожен проєкт. Без реєстрації.">
+<meta name="description" content="Безкоштовний облік робочого часу від ПроМедіа для редакцій і команд: проєкти, колеги, звіти за день, тиждень і місяць, таблиця для звіту донору. Фікус нагадає попити води й перепочити.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ПроМедіа">
 <meta property="og:url" content="https://ficus.promedia.report/">
-<meta property="og:title" content="Редакційний фікус: таймер для роботи">
-<meta property="og:description" content="Безкоштовний таймер помодоро й облік часу від ПроМедіа: працюйте по 25 хвилин або без ліміту, у перерві поливайте фікус і дивіться, скільки часу пішло на кожен проєкт. Без реєстрації.">
+<meta property="og:title" content="Редакційний фікус: облік робочого часу">
+<meta property="og:description" content="Безкоштовний облік робочого часу від ПроМедіа для редакцій і команд: проєкти, колеги, звіти за день, тиждень і місяць, таблиця для звіту донору. Фікус нагадає попити води й перепочити.">
 <meta property="og:image" content="https://ficus.promedia.report/img/og-share.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,7 +31,7 @@
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=8">
+<link rel="stylesheet" href="/style.css?v=20">
 </head>
 <body>
 <div id="app">
@@ -40,38 +42,11 @@
 <div class="set"><img data-src="/img/s4.webp" alt="Розкішний фікус на редакційному столі"><img class="pl" data-src="/img/s4p.webp" alt=""></div>
 <div class="soil" id="soil"></div><div id="drops"></div>
 </div><p id="ai">Зображення згенероване ШІ</p></div>
-<div id="main">
-<header><div><h1>Редакційний фікус</h1><p id="grow">&nbsp;</p></div>
-<div class="r"><a id="lang" href="/en/" hreflang="en" aria-label="EN — English version">EN</a>
-<button id="gear" aria-label="Налаштування"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button></div></header>
-<div id="msg" role="status"></div>
-<section id="ctl">
-<p id="phase">Завантажую…</p>
-<div id="clock" role="timer">25:00</div>
-<div class="track" id="track" hidden><i id="prog"></i></div>
-<div class="seg" id="mode" role="group" aria-label="Режим"><button data-m="pomo" aria-pressed="true">25 хв</button><button data-m="free" aria-pressed="false">Без ліміту</button></div>
-<div id="chips" role="group" aria-label="Проєкт"></div>
-<input id="note" maxlength="200" aria-label="Що зробили? (необов’язково)" placeholder="Що зробили? (необов’язково)" hidden>
-<div class="row"><button class="go" id="a" disabled>Почати</button><button id="b" hidden></button></div>
-<button id="pip" hidden>Віконце поверх екрана</button>
-<button id="sum"><span id="sumT"></span><span>Мій час</span></button>
-<a class="by" href="https://promedia.report/">Інструмент ГО «ПроМедіа»</a>
-<noscript><p>Щоб таймер працював, увімкніть JavaScript.</p></noscript>
-</section>
-</div>
-<section id="sheet" aria-label="Мій час">
-<div class="bar"><h2>Мій час</h2><button id="shut">Закрити</button></div>
-<div class="seg" id="seg"><button data-v="day">День</button><button data-v="week">Тиждень</button><button data-v="month">Місяць</button></div>
-<div class="bar nav"><button id="prev" aria-label="Назад">‹</button><span id="per"></span><button id="next" aria-label="Вперед">›</button></div>
-<p id="tot"></p><p id="cnt"></p><div id="bars"></div>
-<div class="acts"><button id="add">Додати час вручну</button><button id="csv">Завантажити таблицю</button></div>
-<div id="teams" class="acts"></div>
-<div id="list"></div>
-<p id="where"></p>
-<p id="foot">Маєте хвилину під час перерви? Знайдіть улюблене медіа на <a href="https://communities.promedia.report/">Карті медійних спільнот</a> і підтримайте його.</p>
-</section>
+<main id="main"><p class="loading">Завантажую…</p><noscript><p>Щоб облік часу працював, увімкніть JavaScript.</p></noscript></main>
+<a id="lang" href="/en/" hreflang="en" aria-label="EN — English version">EN</a>
 </div>
 <div id="modal"><form id="card" role="dialog" aria-modal="true" aria-labelledby="ct"></form></div>
-<script src="/app.js?v=8"></script>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js?v=20"></script>
 </body>
 </html>

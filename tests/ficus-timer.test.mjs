@@ -7,7 +7,7 @@ import vm from "node:vm";
 const root = new URL("../ficus-site/", import.meta.url);
 const read = (p) => readFileSync(new URL(p, root), "utf8");
 // Воркер імпортує cloudflare:workers, якого в Node немає: беремо чисті функції з тексту.
-const src = read("worker.js").replace(/^import .*$/m, "").replace(/export class[\s\S]*$/, "").replace(/export const/g, "globalThis.x=0;const").replace(/export function/g, "function");
+const src = read("worker.js").replace(/^import .*$/gm, "").replace(/^Object\.assign\(.*$/m, "").replace(/export class[\s\S]*$/, "").replace(/export const/g, "globalThis.x=0;const").replace(/export function/g, "function");
 const { clean, bonusOf } = vm.runInNewContext(src + ";({clean,bonusOf})", { Response });
 const plain = (v) => JSON.parse(JSON.stringify(v));
 
@@ -22,11 +22,11 @@ test("налаштування: межі й невідома фаза", () => {
   assert.equal(s.work, 180); assert.equal(s.brk, 5); assert.equal(s.run, null);
 });
 test("розмір фікуса зі старої гри зберігається", () => assert.deepEqual([0, 1, 2, 4, 6, 7, 90].map(bonusOf), [0, 0, 3, 10, 10, 25, 25]));
-test("сторінки збігаються з генератором, ключ прибирається до аналітики", () => {
+test("сторінки збігаються з генератором, ключ і запрошення прибираються з адреси до аналітики", () => {
   const before = [read("public/index.html"), read("public/en/index.html")];
   execFileSync("python3", [new URL("build.py", root).pathname]);
   assert.deepEqual([read("public/index.html"), read("public/en/index.html")], before);
-  for (const h of before) assert.ok(h.indexOf("FICUS_KEY") < h.indexOf("promedia-analytics.js"));
+  for (const h of before) { const i = h.indexOf("history.replaceState"); assert.ok(i > 0 && i < h.indexOf("promedia-analytics.js")); }
 });
 test("англійський і український тексти мають однаковий набір", () => {
   const [, en, uk] = read("public/app.js").match(/const T = EN \? (\{[\s\S]*?\n\}) : (\{[\s\S]*?\n\});/);
@@ -42,7 +42,7 @@ test("режим без ліміту проходить через сервер 
 
 let teamOf;
 function team() {
-  const full = read("worker.js").replace(/^import .*$/m, "").replace(/export default[\s\S]*$/, "").replace(/export /g, "").replace("extends DurableObject", "");
+  const full = read("worker.js").replace(/^import .*$/gm, "").replace(/^Object\.assign\(.*$/m, "").replace(/export default[\s\S]*$/, "").replace(/export /g, "").replace("extends DurableObject", "");
   const { Ficus, teamBody } = vm.runInNewContext(full + ";({Ficus,teamBody})", { Response, crypto });
   const m = new Map(), f = new Ficus();
   f.ctx = { storage: {

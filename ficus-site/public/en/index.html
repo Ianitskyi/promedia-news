@@ -4,18 +4,20 @@
 <!-- Згенеровано ficus-site/build.py, вручну не правити. -->
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Newsroom Ficus: focus timer</title>
+<title>Newsroom Ficus: work time tracker</title>
 <script>
-// Особистий ключ прибираємо з адреси до завантаження аналітики.
-{ const h = location.hash, m = /^#k=([a-z0-9]{24})$/.exec(h); window.FICUS_TEST = h === '#test'; if (m) { window.FICUS_KEY = m[1]; history.replaceState(null, '', location.pathname); }
-  const t = /^#t=([a-z0-9]{24})\.([a-z0-9]{24})$/.exec(h); if (t) { window.FICUS_INVITE = [t[1], t[2]]; history.replaceState(null, '', location.pathname); } }
+// Запрошення (#join=…) і старий особистий ключ (#k=…) прибираємо з адреси до завантаження аналітики.
+{ const h = location.hash, j = /^#join=([a-z0-9]{24})\.([a-z0-9]{24})$/.exec(h), k = /^#k=([a-z0-9]{24})$/.exec(h);
+  window.FICUS_TEST = h === '#test';
+  try { if (j) sessionStorage.setItem('ficus-join', j[1] + '.' + j[2]); if (k) localStorage.setItem('ficus-timer-id', k[1]); } catch (e) {}
+  if (j || k) history.replaceState(null, '', location.pathname + location.search); }
 </script>
-<meta name="description" content="A free Pomodoro timer and time tracker by ProMedia: work in 25-minute sessions or with no limit, water the ficus during your break and see how much time each project takes. No sign-up.">
+<meta name="description" content="A free work time tracker by ProMedia for newsrooms and teams: projects, colleagues, daily, weekly and monthly reports, a table for donor reports. The ficus reminds you to drink water and take a break.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ProMedia">
 <meta property="og:url" content="https://ficus.promedia.report/en/">
-<meta property="og:title" content="Newsroom Ficus: focus timer">
-<meta property="og:description" content="A free Pomodoro timer and time tracker by ProMedia: work in 25-minute sessions or with no limit, water the ficus during your break and see how much time each project takes. No sign-up.">
+<meta property="og:title" content="Newsroom Ficus: work time tracker">
+<meta property="og:description" content="A free work time tracker by ProMedia for newsrooms and teams: projects, colleagues, daily, weekly and monthly reports, a table for donor reports. The ficus reminds you to drink water and take a break.">
 <meta property="og:image" content="https://ficus.promedia.report/img/og-share-en.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -29,7 +31,7 @@
 <script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/style.css?v=8">
+<link rel="stylesheet" href="/style.css?v=20">
 </head>
 <body>
 <div id="app">
@@ -40,38 +42,11 @@
 <div class="set"><img data-src="/img/s4.webp" alt="A lush ficus on a newsroom desk"><img class="pl" data-src="/img/s4p.webp" alt=""></div>
 <div class="soil" id="soil"></div><div id="drops"></div>
 </div><p id="ai">AI-generated image</p></div>
-<div id="main">
-<header><div><h1>Newsroom Ficus</h1><p id="grow">&nbsp;</p></div>
-<div class="r"><a id="lang" href="/" hreflang="uk" aria-label="UA — Українська версія">UA</a>
-<button id="gear" aria-label="Settings"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h9M19 7h1M4 17h1M11 17h9"/><circle cx="16" cy="7" r="3"/><circle cx="8" cy="17" r="3"/></svg></button></div></header>
-<div id="msg" role="status"></div>
-<section id="ctl">
-<p id="phase">Loading…</p>
-<div id="clock" role="timer">25:00</div>
-<div class="track" id="track" hidden><i id="prog"></i></div>
-<div class="seg" id="mode" role="group" aria-label="Mode"><button data-m="pomo" aria-pressed="true">25 min</button><button data-m="free" aria-pressed="false">No limit</button></div>
-<div id="chips" role="group" aria-label="Project"></div>
-<input id="note" maxlength="200" aria-label="What did you get done? (optional)" placeholder="What did you get done? (optional)" hidden>
-<div class="row"><button class="go" id="a" disabled>Start</button><button id="b" hidden></button></div>
-<button id="pip" hidden>Floating window</button>
-<button id="sum"><span id="sumT"></span><span>My time</span></button>
-<a class="by" href="https://promedia.report/en/">A tool by ProMedia</a>
-<noscript><p>Turn on JavaScript to use the timer.</p></noscript>
-</section>
-</div>
-<section id="sheet" aria-label="My time">
-<div class="bar"><h2>My time</h2><button id="shut">Close</button></div>
-<div class="seg" id="seg"><button data-v="day">Day</button><button data-v="week">Week</button><button data-v="month">Month</button></div>
-<div class="bar nav"><button id="prev" aria-label="Back">‹</button><span id="per"></span><button id="next" aria-label="Forward">›</button></div>
-<p id="tot"></p><p id="cnt"></p><div id="bars"></div>
-<div class="acts"><button id="add">Add time manually</button><button id="csv">Download table</button></div>
-<div id="teams" class="acts"></div>
-<div id="list"></div>
-<p id="where"></p>
-<p id="foot">Got a minute during your break? Find your favourite outlet on the <a href="https://communities.promedia.report/en/">Media Communities Map</a> and support it.</p>
-</section>
+<main id="main"><p class="loading">Loading…</p><noscript><p>Turn on JavaScript to track your time.</p></noscript></main>
+<a id="lang" href="/" hreflang="uk" aria-label="UA — Українська версія">UA</a>
 </div>
 <div id="modal"><form id="card" role="dialog" aria-modal="true" aria-labelledby="ct"></form></div>
-<script src="/app.js?v=8"></script>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/app.js?v=20"></script>
 </body>
 </html>
