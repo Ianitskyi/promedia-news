@@ -1,0 +1,130 @@
+{
+  "slug": "iran-maizhe-povnistiu-vidrizaly-vid-internetu",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T16:56:31.112Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Усе, що взято з NetBlocks, звірено з дописами й описами графіків; одне формулювання (Харківщина) трохи сильніше за джерело. Сторінки Lantern і The Jerusalem Post НЕ ЗВІРЕНО: доступ до них не було дозволено. Тому вердикт умовний: до випуску абзаци 3, 4 і 6 треба звірити з цими сторінками. Незалежно від цього лід подає заборону зйомки як факт, хоча сам текст каже, що належність акаунта не підтверджено. Фото не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "Іран у ніч на 2 січня майже повністю втратив зв'язок на тлі нових ударів США та Ізраїлю",
+        "status": "confirmed",
+        "evidence": "NetBlocks, 01.01.2027, 23:50 UTC (01:50 2 січня за Києвом): near-total internet blackout as the U.S. and Israel target Iran in a new joint military campaign.",
+        "sourceUrl": "https://mastodon.social/@netblocks/117889267005502814",
+        "fix": ""
+      },
+      {
+        "claim": "Цитата «значною мірою відрізане від зовнішнього світу», з «імовірно»",
+        "status": "confirmed",
+        "evidence": "У дописі: is likely to leave the population largely cut off from the outside world. Застереження збережено.",
+        "sourceUrl": "https://mastodon.social/@netblocks/117889267005502814",
+        "fix": ""
+      },
+      {
+        "claim": "З'єднання впало до 8%, а до ранку – до 2%",
+        "status": "confirmed",
+        "evidence": "Обидва числа є в описах графіків NetBlocks; допис про друге падіння вийшов 2 січня о 04:50 UTC (06:50 за Києвом).",
+        "sourceUrl": "https://mastodon.social/@netblocks/117890444697068786",
+        "fix": ""
+      },
+      {
+        "claim": "Друге падіння: влада вимикає частину останніх мереж",
+        "status": "confirmed",
+        "evidence": "У дописі: some of the last remaining networks are taken down by authorities.",
+        "sourceUrl": "https://mastodon.social/@netblocks/117890444697068786",
+        "fix": ""
+      },
+      {
+        "claim": "NetBlocks – британська компанія, яка стежить за збоями й блокуваннями",
+        "status": "confirmed",
+        "evidence": "Сайт: based in London, приватна компанія Алпа Токера, global internet monitor.",
+        "sourceUrl": "https://netblocks.org/about",
+        "fix": ""
+      },
+      {
+        "claim": "Знімати наслідки влада заборонила (лід); Генпрокуратура заборонила знімати… (абзац 4)",
+        "status": "doubtful",
+        "evidence": "Сильніше за те, що каже сам текст: документ з'явився в акаунті під іменем генпрокурора, а видання не підтвердило, що акаунт його. Сторінку JPost не відкрито, іншого підтвердження заборони 2 січня пошук не дав.",
+        "sourceUrl": "https://www.jpost.com/middle-east/iran-news/article-920086",
+        "fix": "Лід: «Іранцям погрожують покаранням за зйомку наслідків, ідеться в документі, який приписують генпрокурору». Абзац 4: «Згідно з документом, оприлюдненим від імені генпрокурора, заборонено…»"
+      },
+      {
+        "claim": "Перелік заборон, Starlink, ім'я Мохаммада Мовахеді Азада, непідтверджений акаунт",
+        "status": "unverifiable",
+        "evidence": "Не звірено: сторінку The Jerusalem Post не відкрито.",
+        "sourceUrl": "https://www.jpost.com/middle-east/iran-news/article-920086",
+        "fix": "Звірити кожен пункт переліку та ім'я зі сторінкою JPost до випуску."
+      },
+      {
+        "claim": "Офіційного пояснення від влади немає, зазначає Lantern",
+        "status": "unverifiable",
+        "evidence": "Сторінку Lantern не відкрито. По суті те саме пише MLQ: у переглянутих ним джерелах влада обмежень не пояснила. Це стан на ранок 2 січня.",
+        "sourceUrl": "https://mlq.ai/news/iran-cuts-remaining-networks-deepening-near-total-internet-blackout/",
+        "fix": "Звірити з Lantern і додати час: «Станом на ранок 2 січня влада відключення не пояснила»."
+      },
+      {
+        "claim": "Трафік Lantern почав падати ввечері 31 грудня, більш ніж за добу до вибухів; радше фільтрація, причину не встановлено",
+        "status": "unverifiable",
+        "evidence": "Не звірено: сторінку Lantern не відкрито, в інших джерелах цього не знайдено.",
+        "sourceUrl": "https://lantern.io/blog/iran-internet-goes-dark-january-2027",
+        "fix": "Звірити час, часовий пояс і ступінь упевненості зі сторінкою Lantern; якщо звірити не вдасться – прибрати."
+      },
+      {
+        "claim": "Вимкнення в січні й лютому 2026 року; після лютневого обмеження тривали майже три місяці",
+        "status": "unverifiable",
+        "evidence": "Самі факти підтверджує MLQ: 8 січня (протести), 28 лютого (перші удари), 88 днів, відновлення з 26 травня. Атрибуцію Lantern не звірено.",
+        "sourceUrl": "https://mlq.ai/news/iran-cuts-remaining-networks-deepening-near-total-internet-blackout/",
+        "fix": "Звірити, що про це пише саме Lantern."
+      },
+      {
+        "claim": "30 грудня через атаку на енергетику з'єднання на Харківщині впало до 28%",
+        "status": "doubtful",
+        "evidence": "Число й дата правильні. Але NetBlocks пише, що збій відповідає знеструмленням на тлі атак (corresponds to power outages amid), тобто обережніше за «через».",
+        "sourceUrl": "https://mastodon.social/@netblocks/117872846264487956",
+        "fix": "«30 грудня, під час знеструмлень на тлі російської атаки на енергетику, рівень з'єднання на Харківщині впав до 28% від звичайного»."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Його трафік з Ірану почав падати",
+        "problem": "Неясно, чий трафік: «його» може стосуватися розробника або застосунку.",
+        "fix": "«Трафік застосунку з Ірану почав падати»"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Звірка з джерелом по реченнях",
+        "fragment": "Знімати наслідки влада заборонила.",
+        "fix": "Додати атрибуцію документа, як в абзаці 4."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "Зображення: NetBlocks",
+        "fix": "Переглянути кінцевий файл графіка й отримати погодження редактора саме на нього. Фото не перевірено візуально."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Вказати час останніх даних: NetBlocks, ранок 2 січня.",
+        "why": "Ситуація змінюється, а новіших дописів NetBlocks у Mastodon станом на 16:55 UTC не було."
+      }
+    ],
+    "headlineOptions": [
+      "Іран майже повністю відрізали від інтернету",
+      "Інтернет в Ірані впав до 2% від звичайного рівня"
+    ],
+    "illustration": [
+      {
+        "type": "infographic",
+        "what": "Графік NetBlocks із падінням до 2%",
+        "whereInText": "Після абзацу про 8% і 2%",
+        "sourceHint": "https://mastodon.social/@netblocks/117890444697068786"
+      }
+    ]
+  }
+}

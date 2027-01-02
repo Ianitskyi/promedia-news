@@ -7009,6 +7009,26 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "netblocks",
+    "tag": "NetBlocks",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Велика Британія",
+    "name": {
+      "uk": "NetBlocks",
+      "en": "NetBlocks"
+    },
+    "type": {
+      "uk": "британська компанія, що стежить за доступом до інтернету",
+      "en": "British company that monitors internet access"
+    },
+    "summary": {
+      "uk": "Компанія з Лондона, яка стежить за збоями, відключеннями й блокуваннями інтернету у світі.",
+      "en": "London-based company that tracks internet outages, shutdowns and blocking worldwide."
+    }
+  },
+  {
     "slug": "netflix",
     "tag": "Netflix",
     "aliases": [],

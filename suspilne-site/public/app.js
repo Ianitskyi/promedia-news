@@ -7,27 +7,27 @@ const YD={2025:[2464819,[[180658],[58508,44928,29295],[1003755,219697,39098,6562
 2024:[2016452,[[164918],[39102,48042,4237],[803376,175582,32703,7588],[172268,36762,6801,1860],[10890,13828,7624],[33901,13363,14913,1241],[31649,44776,26716,33750,15512],[236962]]],
 2023:[1770636,[[146551],[18261,30211,1772],[921132],[195213],[13029,12909,505],[63625,18334],[29400,48982,23914,15749,9773],[196194]],[['Трансляція телерадіопрограм'],['Послуги для створення програм','Права на програми та фільми','Внески до Європейської мовної спілки'],['Оплата праці всіх працівників'],['Соціальні внески'],['Програмне забезпечення','Телекомунікації','Утримання техніки'],['Матеріали, пальне, енергоносії','Комунальні послуги'],['Транспорт і відрядження','Податки і збори','Охорона','Утримання приміщень','Реклама й моніторинг'],['Знос обладнання, будівель, прав (не рух грошей)']]],
 2022:[1831057,[[153729],[38609,2,23286],[620354,178878,13007,77305],[133145,40910,2741,14008],[10112,10958,4010],[25415,24676,17383,985],[17889,59511,25574,15916,2985],[246100]]]};
-let T,G,cells,cur=-1;
+let T,G,cells,cur=-1;const ORD=[2,3,7,6,0,1,5,4],TOP=[...ORD].reverse();
 const build=y=>{T=YD[y][0];G=GN.map((g,i)=>({n:g[0],c:g[1],it:(YD[y][2]||IT)[i].map((l,k)=>[l,YD[y][1][i][k]])}));G.forEach(g=>g.v=g.it.reduce((a,b)=>a+b[1],0));
 const rest=T-G.reduce((a,g)=>a+g.v,0);G[6].it.push(['Решта статей',rest]);G[6].v+=rest;
 const N=384,w=G.map(g=>Math.floor(g.v/T*N));let left=N-w.reduce((a,b)=>a+b);
 G.map((g,i)=>[g.v/T*N%1,i]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(x=>w[x[1]]++);
-cells=G.flatMap((g,i)=>Array(w[i]).fill(i));const col=c=>c<8?c+2:c+3;
+cells=TOP.flatMap(i=>Array(w[i]).fill(i));const col=c=>c<8?c+2:c+3;
 $('tower').innerHTML='<i class="py" style="grid-column:10"></i>'+Array.from({length:24},(_,r)=>`<b style="grid-row:${r+1};grid-column:1">${24-r}</b>`+cells.slice(r*16,r*16+16).map((i,c)=>`<i data-i="${i}" style="grid-row:${r+1};grid-column:${col(c)};background:${G[i].c}"></i>`).join('')).join('');
-$('list').innerHTML=G.map((g,i)=>`<button id="b${i}" data-i="${i}" aria-pressed="false"><u style="background:${g.c}"></u><span>${g.n}</span><b>${f(g.v/1e3)} млн</b></button>`).join('');
+$('list').innerHTML=ORD.map(i=>[G[i],i]).map(([g,i])=>`<button id="b${i}" data-i="${i}" aria-pressed="false"><u style="background:${g.c}"></u><span>${g.n}</span><b>${f(g.v/1e3)} млн</b></button>`).join('');
 const pay=(G[2].v+G[3].v)/T*24;
 $('finding').textContent=`${y} рік: ${f(pay,0)} із 24 поверхів «Олівця» — зарплати із внесками`;
 $('lead').textContent=`Уявімо, що всі витрати Суспільного за ${y} рік, ${f(T/1e3)} млн грн, розклали по поверхах телецентру. Один поверх — ${f(T/24e3)} млн грн, одне вікно — ${f(T/384e3)} млн. Натисніть вікно або рядок.`;
 document.querySelectorAll('#yr button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.y==y));pick(-1)};
 const pick=i=>{cur=i;document.querySelectorAll('#tower i[data-i]').forEach(e=>e.classList.toggle('dim',i>=0&&+e.dataset.i!==i));G.forEach((_,k)=>$('b'+k).setAttribute('aria-pressed',k===i));
-const all=i<0,v=all?T:G[i].v,it=all?G.map(g=>[g.n,g.v]):G[i].it;
+const all=i<0,v=all?T:G[i].v,it=all?ORD.map(k=>[G[k].n,G[k].v]):G[i].it;
 $('det').innerHTML=`<span>${all?'Усі витрати':G[i].n}</span><strong>${f(v/1e3)} млн</strong><span>${all?'24 поверхи':f(v/T*24)+' поверху, '+f(v/T*100)+'% витрат'}</span><dl>${it.map(x=>`<dt>${x[0]}</dt><dd>${f(x[1]/1e3)}</dd>`).join('')}</dl>`};
-$('yr').innerHTML='<span>Рік:</span>'+[2025,2024,2023,2022].map(y=>`<button data-y="${y}" aria-pressed="false">${y}</button>`).join('');
+$('yr').innerHTML='<span>Рік:</span>'+[2025,2024,2023,2022].map(y=>`<button data-y="${y}" aria-pressed="false">${y}</button>`).join('')+'<a href="roky#r2026">2026: є дев’ять місяців →</a>';
 $('yr').onclick=e=>{const b=e.target.closest('button');if(b)build(+b.dataset.y)};
 const on=e=>{const t=e.target.closest('[data-i]');if(t)pick(+t.dataset.i===cur?-1:+t.dataset.i)};$('tower').onclick=on;$('list').onclick=on;build(2025);
 const CY=[2022,2023,2024,2025],GS=y=>{const v=YD[y][1].map(a=>a.reduce((x,z)=>x+z,0));v[6]+=YD[y][0]-v.reduce((x,z)=>x+z,0);return v};
 const CV=CY.map(GS);let cmode='abs';
-const cmp=()=>{$('cmp').innerHTML=GN.map((g,i)=>{const v=CY.map((y,k)=>cmode==='abs'?CV[k][i]/1e3:CV[k][i]/YD[y][0]*100),mx=Math.max(...v),d=cmode==='abs'?(v[3]/v[0]-1)*100:v[3]-v[0];
+const cmp=()=>{$('cmp').innerHTML=ORD.map(i=>[GN[i],i]).map(([g,i])=>{const v=CY.map((y,k)=>cmode==='abs'?CV[k][i]/1e3:CV[k][i]/YD[y][0]*100),mx=Math.max(...v),d=cmode==='abs'?(v[3]/v[0]-1)*100:v[3]-v[0];
 return`<figure><figcaption><u style="background:${g[1]}"></u>${g[0]}</figcaption><div class="dl"><b>${d>0?'+':d<0?'−':''}${f(Math.abs(d),cmode==='abs'?0:1)}${cmode==='abs'?'%':' в. п.'}</b>2025 проти 2022</div><div class="cols">${v.map((x,k)=>`<div title="${CY[k]}: ${f(x)}${cmode==='abs'?' млн грн':'% витрат'}"><span>${f(x,cmode==='abs'&&x>=100?0:1)}</span><i style="height:${Math.max(x/mx*100,1)}%"></i></div>`).join('')}</div><div class="yrs4">${CY.map(y=>`<span>${y}</span>`).join('')}</div></figure>`}).join('')};
 $('cmpmode').onclick=e=>{const b=e.target.closest('button');if(!b)return;cmode=b.dataset.m;document.querySelectorAll('#cmpmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));cmp()};cmp();
 const P=(a,r)=>{const t=(150+a*240)*Math.PI/180;return[(120+r*Math.cos(t)).toFixed(1),(118+r*Math.sin(t)).toFixed(1)]},arc=(a,b,r)=>`M${P(a,r)}A${r} ${r} 0 ${(b-a)*240>180?1:0} 1 ${P(b,r)}`;
@@ -38,7 +38,7 @@ $('odo').innerHTML=[...'11 053'].map(c=>c===' '?'<span class="sp"></span>':`<spa
 const S=[[2018,1311749,533274,114086,803725,4689,-355025,434338],[2019,1524960,618844,132298,960062,4120,-359909,283516],[2020,1610449,724351,155418,null,null,150785,206248],[2021,2001853,892749,190952,null,3765,94592,216119],[2022,1831057,890662,191031,1417134,3751,-118876,246137],[2023,1770636,921132,195213,1443374,3453,-72448,196194],[2024,2016452,1039290,222172,1643588,3413,112953,236962],[2025,2464819,1275361,271085,2025263,3485,-150221,292071]];
 $('ser').innerHTML=S.map(s=>`<div><span>${s[0]}</span><s><i style="width:${s[1]/24648.19}%"></i>${s[2]?`<b style="width:${(s[2]+s[3])/24648.19}%"></b><u style="width:${s[2]/24648.19}%"></u>`:''}</s><em>${f(s[1]/1e3,0)}</em></div>`).join('');
 const nd='<span>—</span>';
-$('kv').innerHTML='<b>Рік</b><span><b>Люди</b></span><span><b>З бюджету</b></span><span><b>Знос</b></span><span><b>Плюс / мінус</b></span>'+S.map(s=>`<b>${s[0]}</b>${s[5]?`<span>${f(s[5],0)}</span>`:nd}${s[4]?`<span>${f(s[4]/1e3,0)}</span>`:nd}<span>${f(s[7]/1e3,0)}</span><span class="${s[6]<0?'neg':''}">${s[6]>0?'+':''}${f(s[6]/1e3)}</span>`).join('');
+$('kv').innerHTML='<b>Рік</b><span><b>Люди</b></span><span><b>Бюджет у доходах</b></span><span><b>Знос</b></span><span><b>Плюс / мінус</b></span>'+S.map(s=>`<b>${s[0]}</b>${s[5]?`<span>${f(s[5],0)}</span>`:nd}${s[4]?`<span>${f(s[4]/1e3,0)}</span>`:nd}<span>${f(s[7]/1e3,0)}</span><span class="${s[6]<0?'neg':''}">${s[6]>0?'+':'−'}${f(Math.abs(s[6])/1e3)}</span>`).join('');
 const Y=[[2021,1942.8,2272.2],[2022,1476.2,1656.1],[2023,1504.1,1504.2],[2024,1817.8,1826.8],[2025,2174.7,2175],[2026,2137.6,2472.7],[2027,0,3055]];
 $('yrs').innerHTML=Y.map(y=>`<div class="${y[1]?'':'new'}"><span>${y[0]}</span><s style="width:${y[2]/30.55}%"><i style="width:${y[1]/y[2]*100}%"></i></s><em>${f(y[1]||y[2],0)}</em></div>`).join('');
 const M=[['Січень',0],['Лютий',295.2],['Березень',224.7],['Квітень',190.4],['Травень',181.2],['Червень',222.1],['Липень',197.7],['Серпень',172.8],['Вересень',191.9],['Жовтень',197.9],['Листопад',263.8]];

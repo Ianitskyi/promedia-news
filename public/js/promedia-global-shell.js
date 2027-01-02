@@ -89,7 +89,7 @@
     ccGames:"https://crimeachronicle.com/"+(lang==="uk"?"uk":"en")+"/games/"
   };
   // Проєкт підсвічує свій розділ у другому меню: Атлас — «Дані», Санта — «Ігри» тощо.
-  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"tools",tarot:"games",breaking:"games","events.promedia.report":"tools","jobs.promedia.report":"tools"};
+  const HUB_OF={atlas:"data",communities:"data",ratings:"data",people:"data",brands:"data",santa:"tools",tarot:"games",breaking:"games","events.promedia.report":"tools","jobs.promedia.report":"tools","opensuspilne.promedia.report":"data"};
   const hostKey=Object.keys(HOSTS).find(k=>location.hostname===HOSTS[k])||"";
   const current=HUB_OF[hostKey]||HUB_OF[location.hostname]||hostKey;
   const samePath=(targetLang)=>{
@@ -388,7 +388,7 @@ main:focus{outline:none}
     const uk=lang==="uk";
     return `<nav class="pm-global-sitemap" aria-label="${t.sitemap}">`+
       col(t.news,links.news,[[t.research,links.research],uk&&["BRIEF",links.brief],["Crimea Chronicle",links.crimea],[t.projects,projectUrl]])+
-      col(t.data,links.data,[[t.atlas,links.atlas],[t.communities,links.communities],[t.ratings,links.ratings],[t.people,links.people],[t.brands,links.brands]])+
+      col(t.data,links.data,[[t.atlas,links.atlas],[t.communities,links.communities],[t.ratings,links.ratings],[t.people,links.people],[t.brands,links.brands],uk&&["Прозоре Суспільне","https://opensuspilne.promedia.report/"]])+
       col(t.tools,links.tools,[["Proof",links.proof],uk&&["Таємний Санта",links.santa]])+ // Події й Вакансії — після запуску (власник, 14.12.2026)
       col(t.games,links.games,[[uk?"Вероніка Феншуй":t.tarot,links.tarot],uk&&["Breaking News",links.breaking],[t.ccGames,links.ccGames]])+
       `</nav>`;

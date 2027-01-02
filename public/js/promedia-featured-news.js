@@ -7,6 +7,11 @@
   // Німецька головна бере більше новин, бо показує лише перекладені.
   var API_URL_DE = NEWS_ORIGIN + "/api/articles?limit=40&withHero=1";
   var LIST_SIZE = 9; // на комп'ютері видно 5, на мобільному всі 9
+  // «Показати ще» на телефоні (рішення Андрія Яніцького, 02.01.2027): по 10 заголовків без переходу на news.promedia.report.
+  var MORE_STEP = 10;
+  var MORE_LABEL = { uk: "Показати ще", en: "Show more", crh: "Daa köster", de: "Mehr anzeigen", pl: "Pokaż więcej", fr: "Afficher plus", ja: "もっと見る" };
+  var MORE_KEY = "pm-home-more:" + window.location.pathname;
+  var expanded = restoreExpanded(); // { count, slug }: скільки заголовків розгорнуто і який відкрили останнім
   var retryCount = 0;
   var maxRetries = 3;
 
@@ -24,6 +29,19 @@
     // Японська головна (з 19.12.2026): лише перекладені новини; поки їх менше трьох — англійські.
     if (htmlLang.indexOf("ja") === 0 || path === "/ja" || path.indexOf("/ja/") === 0) return "ja";
     return "uk";
+  }
+
+  // Після «Назад» із новини показуємо стільки ж заголовків, скільки було; нове відвідування — згорнута стрічка.
+  function restoreExpanded() {
+    try {
+      var nav = window.performance.getEntriesByType("navigation")[0];
+      var saved = nav && nav.type === "back_forward" ? JSON.parse(window.sessionStorage.getItem(MORE_KEY)) : null;
+      if (saved && saved.count > 0) return { count: Math.min(saved.count, 100), slug: String(saved.slug || "") };
+    } catch (err) { /* сховище недоступне */ }
+    return { count: 0, slug: "" };
+  }
+  function saveExpanded() {
+    try { window.sessionStorage.setItem(MORE_KEY, JSON.stringify(expanded)); } catch (err) { /* сховище недоступне */ }
   }
 
   function absoluteNewsUrl(path) {
@@ -256,6 +274,9 @@
       // Мобільний: головна з фото — на білій картці, список під нею — без рамки (як на news.promedia.report).
       "@media (max-width:620px){.pm-news-lead-main--media{background:#fff;border:1.5px solid #e7e7ef;border-radius:16px;box-shadow:0 18px 40px -26px rgba(23,19,33,.35);padding:16px 16px 20px;gap:12px}.pm-news-lead-main--media>:not(.pm-news-lead-media){padding:0 6px}.pm-news-lead-side{background:transparent;border:0;border-radius:0;padding:0}}",
       "@media (max-width:620px){.pm-news-lead-newer{display:block}.pm-news-lead-item--extra{display:flex}.pm-news-lead-side .pm-news-lead-item--newer{display:none}.pm-news-lead-side .pm-news-lead-item{padding:14px 0;border-bottom:1px solid #e7e7ef}}",
+      // «Показати ще» — лише на телефоні, у стилі такої самої кнопки на news.promedia.report.
+      ".pm-news-lead-more{display:none}",
+      "@media (max-width:620px){.pm-news-lead-more{display:block;box-sizing:border-box;width:100%;margin:16px 0 0;padding:14px;font-family:'Montserrat',system-ui,-apple-system,'Segoe UI',sans-serif;font-size:16px;line-height:1.3;font-weight:700;color:#0d0c5c;background:#fff;border:1.5px solid #e7e7ef;border-radius:999px;cursor:pointer}.pm-news-lead-more[aria-busy=true]{opacity:.6}}",
       // Компактний стиль головної promedia.report (.pm-news-lead-side{padding:14px 16px!important}) звужував список під головною:
       // на телефоні він має бути тієї самої ширини, що й список над нею.
       "@media (max-width:620px){body.homepage .pm-news-lead .pm-news-lead-side{padding:0!important}}",
@@ -275,7 +296,8 @@
     document.head.appendChild(style);
   }
 
-  function renderLead(items, lang) {
+  // pageEnd — час найстаршої новини першої порції: звідти довантажуємо наступні.
+  function renderLead(items, lang, pageEnd) {
     var heroes = items.filter(function (item) { return item.cardStyle === "hero"; });
     var hero = heroes.length ? heroes.reduce(function (latest, item) {
       return (item.publishedAt || "") > (latest.publishedAt || "") ? item : latest;
@@ -289,7 +311,7 @@
     var wrap = el("div", "pm-news-lead");
     function isPinned(item) { return Boolean(pinned) && item.slug === pinned.slug; }
     function isNewer(item) { return isPinned(item) || (item.publishedAt || "") > (hero.publishedAt || ""); }
-    function listItem(item, extra) {
+    function listItem(item, extra, plain) {
       if (item.blog && item.blog.name && !isPinned(item)) return blogItem(item, extra);
       var li = el("li", "pm-news-lead-item" + (item.isImportant ? " pm-news-lead-item--important" : "") + (isPinned(item) ? " pm-news-lead-item--pinned" : "") + extra);
       if (isPinned(item)) {
@@ -302,7 +324,7 @@
         li.appendChild(pin);
       }
       // «З фото на першій»: на смартфоні кожна така новина — з фото (на комп'ютері фото сховане).
-      var photo = item.cardStyle === "hero" && !item.coverHideMobile ? localized(item, "coverImageUrl", lang) : "";
+      var photo = !plain && item.cardStyle === "hero" && !item.coverHideMobile ? localized(item, "coverImageUrl", lang) : "";
       if (photo) {
         li.className += " pm-news-lead-item--photo";
         var pa = el("a", "pm-news-lead-item-photo" + (isSeries(item) ? " pm-xmas-frame" : ""));
@@ -434,9 +456,82 @@
         list.appendChild(listItem(item, (isNewer(item) ? " pm-news-lead-item--newer" : "") + (i >= 5 ? " pm-news-lead-item--extra" : "")));
       });
       side.appendChild(list);
+      addMore(side, list);
       wrap.appendChild(side);
     }
     return wrap;
+
+    function addMore(side, list) {
+      var seen = {};
+      [hero].concat(rest).forEach(function (item) { seen[item.slug] = true; });
+      var queue = [];
+      function enqueue(found) {
+        found.forEach(function (item) {
+          if (seen[item.slug]) return;
+          seen[item.slug] = true;
+          queue.push(item);
+        });
+      }
+      enqueue(others);
+      var cursor = pageEnd;
+      var ended = !cursor;
+      var button = el("button", "pm-news-lead-more", MORE_LABEL[lang] || MORE_LABEL.uk);
+      button.type = "button";
+
+      // Набираємо в чергу щонайменше count новин або доходимо до кінця архіву.
+      function fill(count) {
+        if (queue.length >= count || ended) return Promise.resolve();
+        var limit = Math.min(100, Math.max(20, count - queue.length));
+        var url = NEWS_ORIGIN + "/api/articles?limit=" + limit + "&before=" + encodeURIComponent(cursor) + (/^(de|pl|fr|ja)$/.test(lang) ? "&lang=" + lang : "");
+        return window.fetch(url, { mode: "cors", credentials: "omit", cache: "no-store" }).then(function (response) {
+          if (!response.ok) throw new Error("HTTP " + response.status);
+          return response.json();
+        }).then(function (data) {
+          var found = Array.isArray(data.items) ? data.items : [];
+          if (found.length) cursor = found[found.length - 1].publishedAt;
+          ended = found.length < limit;
+          enqueue(found);
+          return fill(count);
+        });
+      }
+      function show(count) {
+        button.setAttribute("aria-busy", "true");
+        return fill(count).then(function () {
+          var added = queue.splice(0, count).map(function (item) {
+            return list.appendChild(listItem(item, " pm-news-lead-item--extra", true));
+          });
+          if (ended && !queue.length) button.remove();
+          if (added.length && window.PMTime && typeof window.PMTime.refresh === "function") window.PMTime.refresh(list);
+          return added;
+        }).finally(function () { button.removeAttribute("aria-busy"); });
+      }
+
+      button.addEventListener("click", function () {
+        if (button.getAttribute("aria-busy") === "true") return;
+        show(MORE_STEP).then(function (added) {
+          expanded.count += added.length;
+          saveExpanded();
+          // Клавіатура й скрінрідер продовжують з першого нового заголовка.
+          var first = added[0] && added[0].querySelector("a:not([tabindex]):not(.pm-series-badge)");
+          if (first) first.focus({ preventScroll: true });
+        }).catch(function () { /* немає мережі — кнопка лишається, можна натиснути ще раз */ });
+      });
+      list.addEventListener("click", function (event) {
+        var a = event.target.closest && event.target.closest("a[href*='/article/']");
+        if (!a || !expanded.count) return;
+        expanded.slug = a.pathname.split("/article/")[1] || "";
+        saveExpanded();
+      });
+      side.appendChild(button);
+
+      if (expanded.count && window.matchMedia("(max-width: 620px)").matches) {
+        show(expanded.count).then(function () {
+          var a = /^[a-z0-9-]+$/.test(expanded.slug) && list.querySelector("a[href$='/article/" + expanded.slug + "']");
+          if (a && list.isConnected) a.scrollIntoView({ block: "center" });
+          expanded.slug = "";
+        }).catch(function () {});
+      }
+    }
   }
 
   function init() {
@@ -466,6 +561,9 @@
       })
       .then(function (data) {
         var items = Array.isArray(data.items) ? data.items : [];
+        // Після звичайних новин API може додати старшу головну чи закріплену — точкою відліку вони бути не можуть.
+        var page = items.slice(0, /^(de|pl|fr|ja)$/.test(lang) ? 40 : 12);
+        var pageEnd = page.length ? page[page.length - 1].publishedAt : "";
         // Німецькою — лише вже перекладені новини (переклад ШІ з'являється через ~2 години).
         if (lang === "de") items = items.filter(function (item) { return item.titleDe; });
         // Польською — лише перекладені; поки їх менше трьох (архів перекладається поступово) — англійські новини.
@@ -486,7 +584,7 @@
         injectStyles();
         loadTimeScript();
         grid.classList.add("pm-news-lead-active");
-        grid.replaceChildren(renderLead(items, lang));
+        grid.replaceChildren(renderLead(items, lang, pageEnd));
         // Під головною новиною, а не над стрічкою: другий ряд кнопок угорі тіснив екран (Андрій Яніцький, 30.12.2026).
         var row = storiesRow(data.stories, lang);
         var lead = grid.querySelector(".pm-news-lead-main");

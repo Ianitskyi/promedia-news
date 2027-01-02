@@ -35,6 +35,8 @@ def main():
             if cat in PAYROLL and FX.search(purpose):
                 cat = "Купівля валюти для оплат за кордон"
                 fx += p[2]
+            elif cat in PAYROLL and re.search(r"коміс", purpose, re.I):
+                cat = "Інші витрати"  # банківська комісія (зокрема за купівлю валюти) — не зарплата
             if cat not in cats:
                 cats.append(cat)
             rows.append([p[0], " ".join((p[1] or "").split()), round(p[2], 2), cats.index(cat), purpose])
