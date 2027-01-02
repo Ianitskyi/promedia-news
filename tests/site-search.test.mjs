@@ -132,3 +132,23 @@ test("search finds pages of ProMedia network projects without touching the datab
   assert.ok(r.profiles.some(p => p.kind === "page" && p.url === "https://opensuspilne.promedia.report/"));
   assert.equal((await search(db, params("суспільне", { section: "news" }))).profiles.length, 0);
 });
+
+test("search finds Atlas media cards and university pages by name only, at most three", async () => {
+  const { findCatalog } = await import("../src/lib/searchQuery.js");
+  const find = (q, lang = "uk") => findCatalog(parseQuery(q), lang);
+  const uni = find("Каразіна");
+  assert.equal(uni[0].kind, "university");
+  assert.equal(uni[0].url, "https://ratings.promedia.report/university/karazin/");
+  const media = find("Радіо Байрактар");
+  assert.equal(media[0].name, "Радіо Байрактар");
+  assert.match(media[0].url, /^https:\/\/atlas\.promedia\.report\/media\/atlas-[0-9a-f]+$/);
+  assert.match(find("Радіо Байрактар", "en")[0].url, /^https:\/\/atlas\.promedia\.report\/en\/media\//);
+  assert.ok(find("новини").length <= 3);
+  // Загальне слово не витягує випадкові картки: лише ту, назва якої і є запитом.
+  assert.equal(find("київ").length, 0);
+  assert.equal(find("радіо").length, 0);
+  assert.equal(find("фокус")[0].name, "ФОКУС");
+  assert.equal(find("зовсімнемаєтакогослова").length, 0);
+  // У картці лише назва, примітка й адреса — жодних контактів чи власників.
+  assert.deepEqual(Object.keys(media[0]).sort(), ["kind", "name", "note", "url"]);
+});
