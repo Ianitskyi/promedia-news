@@ -838,8 +838,8 @@ export const PEOPLE = [
       "en": "Andriy Kulykov"
     },
     "role": {
-      "uk": "журналіст, співзасновник і голова правління «Громадського радіо»",
-      "en": "Journalist, co-founder and board chair of Hromadske Radio"
+      "uk": "журналіст, співзасновник «Громадського радіо», ведучий програми «Пора року»",
+      "en": "Journalist, co-founder of Hromadske Radio and host of the music programme Pora Roku"
     },
     "summary": {
       "uk": "Радіо- і телеведучий, співзасновник «Громадського радіо», колишній ведучий «Свободи слова».",
