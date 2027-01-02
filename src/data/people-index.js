@@ -467,8 +467,8 @@ export const PEOPLE = [
       "en": "Journalist from Melitopol, a civilian hostage held by Russia"
     },
     "summary": {
-      "uk": "Працювала у виданні «РІА-Мелітополь». Росія незаконно утримує її з 20 серпня 2023 року без обвинувачень і без зв'язку з родиною.",
-      "en": "She worked for the Ukrainian local outlet RIA-Melitopol. Russia has unlawfully held her since 20 August 2023 without charge and without contact with her family."
+      "uk": "Працювала у виданні «РІА-Мелітополь». Росія незаконно утримує її з 20 серпня 2023 року без офіційних обвинувачень і без зв'язку з родиною.",
+      "en": "She worked for the Ukrainian local outlet RIA-Melitopol. Russia has unlawfully held her since 20 August 2023 without formal charges and without contact with her family."
     }
   },
   {
