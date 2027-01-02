@@ -59,14 +59,16 @@
   "titleCrh": "Avropada suvutqıçlarnıñ buzulması sebebinden rusiyeli qadın qıdırıla, — The Telegraph",
   "excerptCrh": "Olga Yevstratova, ihtimal, supermarketlerge ücümlerni öz üstüne alğan haker gruppasına mensüp.",
   "bodyMdCrh": "Almaniya politsiyası 23 yaşındaki rusiyeli **Olga Yevstratovanı** qıdıra. Britaniyanıñ [The Telegraph](https://www.telegraph.co.uk/world-news/2027/01/01/russian-woman-linked-to-cyber-attack-on-supermarket-freezer/) gazetası yazğanına köre, onı Avropa supermarketlerindeki suvutqıçlarnıñ buzulması sebebinden qıdıralar.\n\nNoyabrde hakerler tükânlardaki suvutqıçlarnıñ işine uzaqtan qarıştı. Gazetanıñ malümatına köre, bazı yerlerde arareti 80 derece Selsiyge qadar köterildi. ==Eñ azından yedi memlekette [115-ten ziyade tükân](https://cert.europa.eu/publications/threat-intelligence/cb26-12) zarar kördi.== Mesüliyetni Rusiye tarafdarı NoName057(16) ve Z-Pentest gruppaları öz üstüne aldı, amma bunıñ mustaqil tasdığı [yoq](https://www.sentinelone.com/labs/defrost-and-disrupt-an-assessment-of-europe-s-refrigeration-attacks/).\n\nPolitsiya Olga Yevstratovanı NoName057(16) gruppasınıñ ihtimaliy azası dep saya. Ondan cinaiy teşkilâtta iştirak etken, kompyuter sabotajına ve cinaiy onlayn ticaret meydançığınıñ işine yardım etken dep [şübeleneler](https://eumostwanted.eu/evstratova-olga). O, ihtimal, DDoSia programmasını mükemmelleştirgen. Gruppa bu programmanen saytlarnı talaplarnen yükley. Suvutqıçlar ise [ayarları deñiştirilip](https://cert.europa.eu/publications/threat-intelligence/cb26-12) işten çıqarıldı. Qabaatı isbatlanmağan. Şübelengen qadın Moskvada ola bile.\n\nQıdıruv ilânı EU Most Wanted saytında daa 2025 senesi iyülde peyda oldı ve onda suvutqıçlar aqqında aytılmay. 2026 senesi dekabrniñ soñunda Almaniyanıñ Federal cinaiy politsiya idaresi [şübelengenler aqqında beyanat berdi](https://www.thenationalnews.com/news/europe/2027/01/01/german-police-hunt-russian-hackers-who-claimed-supermarket-freezer-attacks/).\n\nSuvutqıçlarğa oktâbrde yapılğan birinci ücüm dalğasını [Frantsiya İranğa nisbet etti](https://www.diplomatie.gouv.fr/fr/presse-et-ressources/decouvrir-et-informer/actualites/declaration-d-attribution-a-l-iran-de-cyberattaques-visant-la-france). Anda 700-den ziyade tükân zarar kördi.\n\nNoName057(16) öz üstüne alğan birinci ücümler 2022 senesi martta Ukrayina mediyalarınıñ, cümleden Zaxid.net saytına yapıldı, dep [yaza kibertelükesizlik şirketi SentinelOne](https://www.sentinelone.com/labs/noname05716-the-pro-russian-hacktivist-group-targeting-nato/).\n\n---\n\n*İllustrativ fotoresim: supermarketteki suvutqıç vitrinalar, Almere, Niderlandlar. Fotoresim: [Haberdoedas / Unsplash](https://unsplash.com/photos/a-grocery-store-aisle-with-refrigerated-food-displays-LDuAErowZ1o), kesilgen.*\n\n*The Telegraph, The National, CERT-EU, SentinelOne, Frantsiya Tış işler nazirligi ve EU Most Wanted saytınıñ materialları esasında.*\n\n*Bu metin ProMedia İCT-niñ teknik vazifesine köre avtomatik olaraq yaratıldı. Derc etüv aqqında qararnı Andrii Ianitskyi qabul etti.*",
-  "publishAt": "2027-01-03T12:00:00+02:00",
+  "publishAt": "2027-01-02T07:44:29+02:00",
   "decision": "Andrii Ianitskyi",
   "approvedBy": {
     "name": "Андрій Яніцький",
     "role": "голова ГО «ПроМедіа»",
     "at": "2027-01-02T00:58:00+02:00",
     "quote": "Публікуй",
-    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)"
+    "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
+    "urgentQuote": "публікую зараз замість якоїсь новини, яку можна перенести на завтра, яка не термінова, є якась нетермінова.",
+    "urgentAt": "2027-01-02T07:43:00+02:00"
   },
   "coverApproval": {
     "name": "Андрій Яніцький",
@@ -75,5 +77,6 @@
     "quote": "Публікуй",
     "session": "claude.ai — розмова в проєкті ProMedia News (URL сесії недоступний)",
     "shown": "kholodylni-vitryny-supermarket-almere.jpg, надіслано файлом у чат і у зверстаному перегляді 02.01.2027"
-  }
+  },
+  "urgent": true
 }
