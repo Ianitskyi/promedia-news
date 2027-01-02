@@ -63,7 +63,7 @@ def cards():
         f'<a href="/{slug}"><span>{name}</span><b>{num}</b><small>{txt}</small><i>Відкрити →</i></a>' for slug, name, num, txt in CARDS) + "</div></div></section>")
 
 
-FOOT = ('<footer class="foot"><div class="in"><p><b>Бета-версія.</b> Незалежний проєкт ГО «ПроМедіа», не сайт Суспільного. Цифри ще звіряємо. '
+FOOT = ('<footer class="foot"><div class="in"><p><b>Бета-версія.</b> Незалежний проєкт ГО «ПроМедіа», не сайт Суспільного. Не робіть остаточних висновків лише за даними цього сайту: якщо готуєте матеріал про витрати Суспільного, звірте кожну цифру з першоджерелом і зверніться по коментар до мовника. '
         'ГО «ПроМедіа» публічно закликала збільшити фінансування Суспільного: <a href="/dzherela">звідки цифри і розкриття</a>. '
         'Помітили помилку? Напишіть на info@promedia.report.</p></div></footer>')
 
@@ -89,7 +89,6 @@ for slug, name, title, desc, parts in PAGES:
 <html lang="uk"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{full}</title>
 <meta name="description" content="{desc}">
-<meta name="robots" content="noindex">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="canonical" href="{url}">
 <meta property="og:type" content="website"><meta property="og:site_name" content="Прозоре Суспільне"><meta property="og:locale" content="uk_UA">
@@ -109,3 +108,9 @@ for slug, name, title, desc, parts in PAGES:
 '''
     open(os.path.join(out, (slug or "index") + ".html"), "w", encoding="utf-8").write(page)
     print((slug or "index") + ".html", len(page))
+
+# Сайт відкрито для пошуковиків (рішення Андрія Яніцького, 02.01.2027: «відкривай для пошуковиків»).
+open(os.path.join(out, "robots.txt"), "w", encoding="utf-8").write("User-agent: *\nAllow: /\nSitemap: " + SITE + "/sitemap.xml\n")
+open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write(
+    '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+    + "".join(f"<url><loc>{SITE}/{p[0]}</loc></url>\n" for p in PAGES) + "</urlset>\n")
