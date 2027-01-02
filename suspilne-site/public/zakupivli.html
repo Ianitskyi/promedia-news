@@ -14,7 +14,8 @@
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
 </head><body>
-<header class="bar"><div class="in"><div><a class="nm" href="/">Прозоре Суспільне</a><small><b>Бета-версія.</b> Незалежний проєкт ГО «ПроМедіа», не сайт Суспільного</small></div><nav class="scroll" aria-label="Розділи сайту"><a href="/">Головна</a><a href="/roky">Порівняння років</a><a href="/biudzhet">Гроші з бюджету</a><a href="/pravlinnia">Правління</a><a href="/zakupivli" aria-current="page">Закупівлі</a><a href="/platezhi">Окремі платежі</a></nav></div></header>
+<promedia-global-header></promedia-global-header>
+<header class="bar"><div class="in"><div><a class="nm" href="/">Прозоре Суспільне</a><small><b>Бета-версія.</b> Незалежний проєкт ГО «ПроМедіа», не сайт Суспільного</small></div><nav class="pn scroll" aria-label="Розділи сайту"><a href="/">Головна</a><a href="/roky">Порівняння років</a><a href="/biudzhet">Гроші з бюджету</a><a href="/pravlinnia">Правління</a><a href="/zakupivli" aria-current="page">Закупівлі</a><a href="/platezhi">Окремі платежі</a></nav></div></header>
 <section id="zakupivli" class="band first ex"><div class="in"><h2>Закупівлі в Prozorro</h2>
 <p>Усі закупівлі центральної дирекції НСТУ з 2017 року. Шукайте за предметом або постачальником. Сума — вартість договору, а не фактична оплата.</p>
 <div class="ctl"><input id="pzq" type="search" placeholder="Наприклад: охорона, ліцензія, Євробачення" aria-label="Пошук у закупівлях"><select id="pzy" aria-label="Рік закупівлі"></select></div>
@@ -22,4 +23,5 @@
 <div><h3>Найбільші постачальники за цим добором</h3><div class="bars topsup" id="pztop"></div></div>
 <div class="rows" id="pzrows"></div><button class="more" id="pzmore" hidden>Показати ще</button></div></section>
 <footer class="foot"><div class="in"><p><b>Бета-версія.</b> Незалежний проєкт ГО «ПроМедіа», не сайт Суспільного. Не робіть остаточних висновків лише за даними цього сайту: якщо готуєте матеріал про витрати Суспільного, звірте кожну цифру з першоджерелом і зверніться по коментар до мовника. ГО «ПроМедіа» публічно закликала збільшити фінансування Суспільного: <a href="/dzherela">звідки цифри і розкриття</a>. Помітили помилку? Напишіть на info@promedia.report.</p></div></footer>
-<script src="/app.js"></script></body></html>
+<promedia-global-footer></promedia-global-footer>
+<script src="/app.js"></script><script defer src="https://news.promedia.report/js/promedia-global-shell.js"></script></body></html>
