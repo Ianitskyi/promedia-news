@@ -118,3 +118,10 @@ open(os.path.join(out, "robots.txt"), "w", encoding="utf-8").write("User-agent: 
 open(os.path.join(out, "sitemap.xml"), "w", encoding="utf-8").write(
     '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
     + "".join(f"<url><loc>{SITE}/{p[0]}</loc></url>\n" for p in PAGES) + "</urlset>\n")
+
+# Список сторінок для спільного пошуку ProMedia збирається з цього файла: оновлюємо його одразу,
+# щоб нова картка чи сторінка потрапляла в пошук без окремої команди.
+import subprocess, sys
+_gen = os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "scripts", "build-network-pages.py")
+if os.path.exists(_gen):
+    subprocess.run([sys.executable, _gen], check=True)
