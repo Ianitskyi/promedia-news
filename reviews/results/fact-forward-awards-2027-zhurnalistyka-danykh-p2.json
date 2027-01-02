@@ -1,0 +1,72 @@
+{
+  "slug": "fact-forward-awards-2027-zhurnalistyka-danykh",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:17:50.503Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Правки першого проходу внесено правильно, фактичних помилок немає. Потрібна одна мовна правка: фразу про податок можна прочитати як 30% від податку. Фото в цьому проході не перевірено візуально.",
+    "factCheck": [
+      {
+        "claim": "До 10 тисяч доларів за три головні нагороди, до 5 тисяч за студентську",
+        "status": "confirmed",
+        "evidence": "Правила, п. 9: up to US $10,000 each; up to US $5,000",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Обмеження: Крим, Донеччина, Луганщина; Росія та Білорусь; Італія, Бразилія, Індія, Квебек",
+        "status": "confirmed",
+        "evidence": "Правила, п. 4",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Форма закриється о 23:59 за Чикаго, у Києві 07:59 23 січня",
+        "status": "confirmed",
+        "evidence": "11:59 p.m. Central Time on January 22; узимку різниця 8 годин",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Правила ШІ та суперечність про попередню публікацію",
+        "status": "confirmed",
+        "evidence": "Правила, п. 7 і п. 17; інструкція: Work must have been published, presented, or launched in English in 2025 and/or 2026",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Утримують 30% американського податку",
+        "status": "doubtful",
+        "evidence": "Правила, п. 11: federal withholding at a rate of thirty percent (30%) — 30% призу, а не 30% податку",
+        "sourceUrl": "https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf",
+        "fix": "з призу зазвичай утримують американський податок у розмірі 30%"
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "з призу зазвичай утримують 30% американського податку",
+        "problem": "Двозначно: читається як третина податку, а йдеться про податок 30% від призу.",
+        "fix": "з призу зазвичай утримують американський податок у розмірі 30%"
+      }
+    ],
+    "houseRules": [],
+    "presentation": [],
+    "headlineOptions": [
+      "До 10 тисяч доларів за журналістику даних: дедлайн 22 січня",
+      "Премія Fact Forward приймає роботи з журналістики даних до 22 січня"
+    ],
+    "illustration": [
+      {
+        "type": "photo",
+        "what": "Обкладинка за підписом у тексті; у проході 2 кінцевий файл візуально не перевірено",
+        "whereInText": "обкладинка",
+        "sourceHint": "NORC, логотип"
+      }
+    ]
+  }
+}
