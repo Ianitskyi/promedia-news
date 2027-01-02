@@ -1,0 +1,100 @@
+{
+  "slug": "bohdan-kutiepov-otrymav-vidznaku-za-zberezhene-zhyttia",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:34:33.977Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Прохід 2. Звірено 21 речення (із заголовком і лідом), 2 підписи та 2 прямі цитати. Цитати дослівні, хибних фактів немає. Два місця йдуть далі за джерело: «дізнався» про нагороду і «онлайн-медіа» про hromadske. Суттєві зауваження проходу 1 враховано: посада Христини Коціри, контекст про медіа, коло нагороджених, час вручення, атрибуція дати присяги. Лишилися без змін посилання на допис Христини Коціри та пояснення слова «турнікет». Допис у Facebook рецензент не відкривав, його зміст відомий лише з «Детектора медіа». Обидва зображення переглянуто, підписам вони відповідають; погодження редактором рецензент не бачив, воно потрібне до випуску.",
+    "factCheck": [
+      {
+        "claim": "Про нагороду дізнався, коли його несподівано викликали до штабу.",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерело. Там сказано, що він майже забув про цей випадок, а напередодні Нового року його несподівано викликали у штаб і вручили нагороду. Що до того він про неї не знав, прямо не сказано.",
+        "sourceUrl": "https://detector.media/community/article/255118/2027-01-02-zhurnalist-ta-viyskovyy-bogdan-kutiepov-otrymav-vidznaku-za-zberezhene-zhyttya/",
+        "fix": "Напередодні Нового року його несподівано викликали до штабу й вручили нагороду, хоча про той випадок він уже майже забув."
+      },
+      {
+        "claim": "hromadske, українському онлайн-медіа, заснованому 2013 року",
+        "status": "doubtful",
+        "evidence": "Рік підтверджено: «Громадське телебачення» заснували 2013 року, Богдан Кутєпов був у цій команді. Означення «онлайн-медіа» щодо hromadske в наданих джерелах немає.",
+        "sourceUrl": "https://detector.media/infospace/article/220011/2023-11-30-bogdan-kutiepov-yak-videograf-doluchyvsya-do-komandy-ukrainskoi-pravdy/",
+        "fix": "До 2021 року Богдан Кутєпов працював на hromadske («Громадському телебаченні»), яке 2013 року створила команда за його участю, а 2023-го…"
+      },
+      {
+        "claim": "редакторка «Слідства.Інфо» Христина Коціра",
+        "status": "confirmed",
+        "evidence": "«Детектор медіа» називає Христину Коціру редакторкою сайту «Слідство.Інфо».",
+        "sourceUrl": "https://detector.media/community/article/255118/2027-01-02-zhurnalist-ta-viyskovyy-bogdan-kutiepov-otrymav-vidznaku-za-zberezhene-zhyttya/",
+        "fix": ""
+      },
+      {
+        "claim": "солдата Кутєпова нагородив головнокомандувач Михайло Драпатий, наказ датовано 27 жовтня 2026 року",
+        "status": "confirmed",
+        "evidence": "На повному знімку документа: солдат Богдан Кутєпов, Михайло Драпатий, наказ від 27.10.2026 № 980.",
+        "sourceUrl": "https://detector.media/community/article/255118/2027-01-02-zhurnalist-ta-viyskovyy-bogdan-kutiepov-otrymav-vidznaku-za-zberezhene-zhyttya/",
+        "fix": ""
+      },
+      {
+        "claim": "іншому допоміг перетягнути турнікет нижче",
+        "status": "confirmed",
+        "evidence": "Журналіст каже «ми перетягнули», тож «допоміг» передає зміст точно.",
+        "sourceUrl": "https://detector.media/community/article/255118/2027-01-02-zhurnalist-ta-viyskovyy-bogdan-kutiepov-otrymav-vidznaku-za-zberezhene-zhyttya/",
+        "fix": ""
+      },
+      {
+        "claim": "Відзнакою нагороджують військових і працівників Збройних сил… Її можуть отримати й інші люди",
+        "status": "confirmed",
+        "evidence": "Відповідає опису Міноборони, зокрема щодо інших осіб, які врятували військовослужбовця чи працівника ЗСУ.",
+        "sourceUrl": "https://mod.gov.ua/explanation/pochesni-nagrudni-znaki-golovnokomanduvacha-zbrojnih-sil-ukrayini",
+        "fix": ""
+      },
+      {
+        "claim": "Присягу, за його словами, склав 1 березня 2025 року",
+        "status": "confirmed",
+        "evidence": "«Апостроф» 8 квітня 2025 року цитує допис журналіста про присягу 1 березня. Рік випливає з дати публікації.",
+        "sourceUrl": "https://apostrophe.ua/society/nochnoy-ujas-nekotoryih-instruktorov-i-zvezda-kursa-jurnalist-kutepov-posle-mobilizatsii-otchitalsya-o-gotovnosti-k-frontu.html",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "іншому допоміг перетягнути турнікет нижче",
+        "problem": "Не пояснено, що таке турнікет (зауваження проходу 1).",
+        "fix": "іншому допоміг перетягнути нижче турнікет – джгут, що зупиняє кровотечу"
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Про нагороду повідомила у Facebook",
+        "fix": "Поставити посилання на допис, яке дає «Детектор медіа»: https://www.facebook.com/hristina.kocira/posts/pfbid02cZnSujEUFmjnXexUmUhjxWAE1QdvV9pmC7wEBceSMnjUcWB8Te8PNBQ3wgg5njWMl . Спершу його має відкрити людина: рецензент допису не бачив."
+      },
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "/img/news/2027-01-03-vidznaka-za-zberezhene-zhyttia.jpg; /img/news/2027-01-03-bohdan-kutiepov-viiskovyi.jpg",
+        "fix": "Показати редакторові обидва кінцеві файли з підписами й отримати явне погодження кожного. Без нього не публікувати: за правилами це обов'язкова умова випуску. Вердикт тут стосується лише тексту."
+      },
+      {
+        "rule": "Самодостатній заголовок в іншомовних версіях",
+        "fragment": "Журналіст Богдан Кутєпов отримав військову відзнаку «За збережене життя»",
+        "fix": "Український заголовок без змін. У перекладах назвати країну: «Ukrainian journalist Bohdan Kutiepov receives military award for saving lives»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати, що поранення сталися після прильоту в бліндаж, з посиланням на коментар Христини Коціри, який наводить «Детектор медіа».",
+        "why": "Зараз читач не знає, звідки в бліндажі поранені. У коментарі йдеться про одного побратима, тож брати звідти лише обставину, а не кількість врятованих."
+      }
+    ],
+    "headlineOptions": [
+      "Журналіст Богдан Кутєпов отримав військову відзнаку «За збережене життя»",
+      "Журналіста Богдана Кутєпова нагородили за порятунок поранених"
+    ],
+    "illustration": []
+  }
+}
