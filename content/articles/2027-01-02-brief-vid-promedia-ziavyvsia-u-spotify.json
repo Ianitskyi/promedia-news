@@ -1,0 +1,87 @@
+{
+  "slug": "brief-vid-promedia-ziavyvsia-u-spotify",
+  "title": "Аудіоновини BRIEF від ProMedia з'явилися у Spotify",
+  "excerpt": "Нові випуски з'являтимуться у Spotify щодня, приблизно на п'ять хвилин кожен.",
+  "bodyMd": "Щоденні аудіоновини BRIEF від громадської організації «ПроМедіа» (ProMedia) тепер можна слухати у [Spotify](https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7).\n\nПершими у цьому сервісі музики й подкастів 2 січня 2027 року з'явилися випуски за 1 і 2 січня.\n\nПодкаст називається «BRIEF — новини за 5 хвилин». Щоб стежити за новими випусками, на його сторінці треба натиснути «Підписатися».\n\nОсь як звучить випуск за 2 січня:\n\n[audio](https://news.promedia.report/audio/brief-2027-01-02.mp3)\n\n*BRIEF, випуск за 2 січня 2027 року. Голоси: ElevenLabs.*\n\nНа [сайті BRIEF](https://brief.promedia.report/) новий випуск, як і раніше, виходить щоранку, зокрема у вихідні. ==До Spotify він потраплятиме щонайменше на дві години пізніше: за цей час ProMedia зможе виправити помилки, якщо вони трапляться.==\n\nBRIEF — це головні новини України та світу приблизно за п'ять хвилин. Їх беруть лише з перевірених українських медіа. Випуск автоматично готує й озвучує штучний інтелект, а посилання на джерела кожної новини є в описі випуску. Докладніше про те, [як працює BRIEF](https://news.promedia.report/article/brief-vid-promedia-vykhodyt-shchodnia), ProMedia розповідала наприкінці грудня.\n\n[ProMedia](https://about.promedia.report/) — українська громадська організація, яку створили журналісти й фахівці з комунікацій. Вона підтримує незалежні медіа.\n\n---\n\n*На обкладинці — картка BRIEF для соцмереж. Зображення: ProMedia.*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа» (ProMedia). Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "tags": [
+    "Пресреліз",
+    "ПроМедіа"
+  ],
+  "cover": {
+    "url": "/img/news/brief-social-card.png",
+    "alt": "Логотип BRIEF і напис «Головні новини дня — за 5 хвилин, голосом»",
+    "caption": {
+      "uk": "Картка BRIEF для соцмереж. Зображення: ProMedia.",
+      "en": "The BRIEF social media card. Image: ProMedia.",
+      "crh": "BRIEF-niñ sotsial ağlar içün kartası. Resim: ProMedia.",
+      "de": "Die Social-Media-Karte von BRIEF. Bild: ProMedia.",
+      "pl": "Karta BRIEF do mediów społecznościowych. Obraz: ProMedia.",
+      "fr": "La carte de BRIEF pour les réseaux sociaux. Image : ProMedia."
+    },
+    "licence": "власне зображення ProMedia",
+    "altEn": "The BRIEF logo and the words “The day’s top news in 5 minutes, in audio. Verified Ukrainian media only. In Ukrainian. Powered by ElevenLabs”",
+    "altCrh": "BRIEF logotipi ve ingliz tilinde yazı: “The day’s top news in 5 minutes, in audio”",
+    "urlEn": "/img/news/brief-social-card-en-v2.png"
+  },
+  "relatedMediaIds": [],
+  "decision": "Andrii Ianitskyi",
+  "isImportant": false,
+  "cardStyle": "image",
+  "preparedAt": "2027-01-02",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "«з'явилися випуски за 1 і 2 січня» — https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7, відкрито 2.01.2027 о 19:08: епізоди за 2 січня (5 хв 23 с) і 1 січня (4 хв 46 с); «виходить щоранку, зокрема у вихідні» — https://brief.promedia.report/"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«щонайменше на дві години пізніше» — config/editorial.json репозиторію promedia-brief, podcast.delay_minutes 120 (рішення власника 2.01.2027); діє з наступного випуску, тому майбутній час"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Першоджерела: сторінка подкасту https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7, https://brief.promedia.report/ і код проєкту"
+    },
+    {
+      "lesson": "context",
+      "evidence": "Пояснено Spotify: «у цьому сервісі музики й подкастів»; BRIEF: «головні новини України та світу приблизно за п'ять хвилин»; ProMedia: «українська громадська організація»"
+    },
+    {
+      "lesson": "names",
+      "evidence": "Людей у тексті немає, крім примітки: «Рішення про публікацію ухвалив Андрій Яніцький»"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "Заголовок, одне просте речення, без перебільшення: «Аудіоновини BRIEF від ProMedia з'явилися у Spotify»; підтверджує сторінка https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "Текст власний, про власний проєкт: «Випуск автоматично готує й озвучує штучний інтелект»"
+    },
+    {
+      "lesson": "links",
+      "evidence": "Відкрив 2.01.2027: https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7 → сторінка подкасту, назва «BRIEF — новини за 5 хвилин» дослівно; https://brief.promedia.report/ → BRIEF; https://news.promedia.report/article/brief-vid-promedia-vykhodyt-shchodnia → новина від 30.12.2026; https://about.promedia.report/ → «Про нас»; https://news.promedia.report/audio/brief-2027-01-02.mp3 → файл лежить у public/audio і побайтово збігається з файлом подкасту BRIEF за 2.01.2027; адресу перевірити після викладення"
+    }
+  ],
+  "titleEn": "BRIEF, ProMedia's audio news from Ukraine, is now on Spotify",
+  "excerptEn": "New editions in Ukrainian will appear on Spotify every day, each about five minutes long.",
+  "bodyMdEn": "BRIEF, the daily audio news from ProMedia, a Ukrainian non-governmental organisation, is now available on [Spotify](https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7).\n\nThe first editions to appear on the music and podcast service, on 2 January 2027, were those for 1 and 2 January. BRIEF is in Ukrainian.\n\nThe podcast is called “BRIEF — новини за 5 хвилин” (“BRIEF: news in 5 minutes”). To keep up with new editions, listeners need to press “Follow” on its page.\n\nHere is what the edition of 2 January sounds like:\n\n[audio](https://news.promedia.report/audio/brief-2027-01-02.mp3)\n\n*BRIEF, edition of 2 January 2027, in Ukrainian. Voices: ElevenLabs.*\n\nOn the [BRIEF website](https://brief.promedia.report/), a new edition still comes out every morning, weekends included. ==It will reach Spotify at least two hours later: in that time ProMedia will be able to correct mistakes, if there are any.==\n\nBRIEF is the main news from Ukraine and the world in about five minutes. The news is taken only from vetted Ukrainian media outlets. Each edition is prepared and voiced automatically by artificial intelligence, and links to the sources of every story are in the edition's description. ProMedia explained in more detail [how BRIEF works](https://news.promedia.report/en/article/brief-vid-promedia-vykhodyt-shchodnia) at the end of December.\n\n[ProMedia](https://about.promedia.report/) is a Ukrainian non-governmental organisation founded by journalists and communications professionals. It supports independent media.\n\n---\n\n*The cover shows the BRIEF social media card. Image: ProMedia.*\n\n*This text was generated automatically to a brief from the NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "ProMedia-nıñ Ukrayinadan BRIEF sesli haberleri Spotify-da peyda oldı",
+  "excerptCrh": "Ukrain tilindeki yañı çıqarılışlar Spotify-da er kün peyda olacaq, er biri taqriben beş daqiqa.",
+  "bodyMdCrh": "ProMedia İCT-niñ BRIEF kündelik sesli haberlerini endi [Spotify](https://open.spotify.com/show/2vZ9QRhY3C9PnxfkF62GB7)-da diñlemek mümkün.\n\nBu muzıka ve podkast servisinde 2027 senesi yanvarnıñ 2-nde birinci olaraq yanvarnıñ 1-ndeki ve 2-ndeki çıqarılışlar peyda oldı. Çıqarılışlar ukrain tilinde.\n\nPodkastnıñ adı — «BRIEF — новини за 5 хвилин» («BRIEF — 5 daqiqada haberler»). Yañı çıqarılışlarnı taqip etmek içün onıñ saifesinde abune olmaq kerek.\n\nMına yanvarnıñ 2-ndeki çıqarılış böyle yañğıray:\n\n[audio](https://news.promedia.report/audio/brief-2027-01-02.mp3)\n\n*BRIEF, 2027 senesi yanvarnıñ 2-ndeki çıqarılış, ukrain tilinde. Sesler: ElevenLabs.*\n\n[BRIEF saytında](https://brief.promedia.report/) yañı çıqarılış, evelkisi kibi, er saba çıqa, raatlıq künleri de. ==Spotify-ğa o, eñ azından eki saat soñra tüşecek: bu vaqıt içinde ProMedia hatalarnı, eger olar olsa, tüzetip olacaq.==\n\nBRIEF — bu Ukrayina ve dünyanıñ esas haberleri taqriben beş daqiqada. Olar tek teşkerilgen ukrain mediyalarından alına. Çıqarılışnı suniy zekâ avtomatik azırlay ve seslendire, er bir haberniñ menbalarına bağlantılar ise çıqarılışnıñ tarifinde bar. [BRIEF nasıl çalışqanı](https://news.promedia.report/crh/article/brief-vid-promedia-vykhodyt-shchodnia) aqqında ProMedia dekabr soñunda tafsilâtlı ikâye etken edi.\n\n[ProMedia](https://about.promedia.report/) — jurnalistler ve kommunikatsiya mutehassısları qurğan ukrain cemaat teşkilâtı. O, mustaqil mediyalarnı destekley.\n\n---\n\n*Qapaqta — BRIEF-niñ sotsial ağlar içün kartası. Resim: ProMedia.*\n\n*Bu metin ProMedia İCT-niñ tehnikiy vazifesi boyunca avtomatik yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова правління ГО «ПроМедіа»",
+    "at": "2027-01-02T19:09:00+02:00",
+    "quote": "роби новину та публікуй її у загальному розкладі у вільний слот як пресреліз",
+    "session": "Claude, сесія cse_01NjQAisPncJegK6p4jqM8kY",
+    "factcheck": "Claude (окремий агент), 2 проходи: major_fixes → major_fixes, обидва лише через незаписане погодження обкладинки; її погоджено 2.01.2027, зауваження до тексту внесено. Остаточний текст окремо не показували: публікацію доручено наперед"
+  },
+  "coverApproval": "«Так, погоджую», Андрій Яніцький, 2.01.2027, на запитання про стандартну картку BRIEF: /img/news/brief-social-card.png; інші мови — її мовна версія /img/news/brief-social-card-en-v2.png (погоджена 22.12.2026, 01:13)",
+  "publishAt": "2027-01-03T19:00:00+02:00",
+  "lintExceptions": [
+    {
+      "rule": "lang-link",
+      "why": "Посилання веде на аудіофайл програвача, а не на сторінку: файл один для всіх мов, адреси /en/audio/… і /crh/audio/… повертають 404"
+    }
+  ]
+}
