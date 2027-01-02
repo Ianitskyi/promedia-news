@@ -40,7 +40,7 @@ CARDS = [
 EXTRA_CSS = """
 .bar{background:var(--y);color:var(--k);padding:14px max(5vw,16px)}.bar .in{display:flex;gap:12px 24px;flex-wrap:wrap;align-items:center;justify-content:space-between}
 .bar .nm{font:600 20px/1.1 Unbounded,"Golos Text",sans-serif;text-decoration:none}.bar small{display:block;font-size:13px;margin-top:3px}
-nav.pn a[aria-current=page]{background:#fff;color:var(--k);box-shadow:inset 0 0 0 2px var(--k)}
+nav.pn a[aria-current=page]{background:#fff;color:var(--k);box-shadow:inset 0 0 0 2px var(--k);text-decoration:underline;text-underline-offset:4px}
 .first{padding-top:clamp(28px,4vw,56px)!important}.first>.in{border-top:0!important;padding-top:0!important}
 #cards{background:var(--bg)}.cards{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:16px;margin-top:20px}
 .cards a{display:grid;gap:6px;align-content:start;padding:16px;border:2px solid var(--ink);text-decoration:none;min-height:170px}.cards a:hover{background:var(--soft)}
@@ -100,13 +100,15 @@ for slug, name, title, desc, parts in PAGES:
 <meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="{SITE}/og.png">
 <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@600&family=Golos+Text:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
+<script async src="https://news.promedia.report/js/promedia-analytics.js"></script>
+<script>/(?:^|;\\s*)pm_theme=dark(?:;|$)/.test(document.cookie)&&document.write('<script src="https://news.promedia.report/js/promedia-theme.js"><\\/script>')</script>
 </head><body>
 <promedia-global-header></promedia-global-header>
 {bar}
 {"".join(html)}
 {FOOT}
 <promedia-global-footer></promedia-global-footer>
-<script src="/app.js"></script><script defer src="https://news.promedia.report/js/promedia-global-shell.js"></script></body></html>
+<script src="/app.js"></script><script defer src="https://news.promedia.report/js/promedia-global-shell.js"></script><script defer src="https://news.promedia.report/js/promedia-memorial-popup.js"></script></body></html>
 '''
     open(os.path.join(out, (slug or "index") + ".html"), "w", encoding="utf-8").write(page)
     print((slug or "index") + ".html", len(page))
