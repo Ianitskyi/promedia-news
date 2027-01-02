@@ -71,7 +71,7 @@ nav{display:flex;gap:8px;padding-bottom:2px}nav a{flex:none;padding:9px 14px;bac
 <div class="sign" aria-hidden="true">UA</div><div id="tower" aria-hidden="true"></div>
 <div class="pod"><svg class="dish" viewBox="0 0 34 30"><path d="M3 5a15 15 0 0 0 24 14z" fill="#f3efe4" stroke="#15140f" stroke-width="1.5"/><path d="M15 12 24 3M15 19v11M9 30h12" stroke="#15140f" stroke-width="1.5" fill="none"/></svg></div><div class="gr"></div></div>
 <div id="list"></div><div id="det" aria-live="polite"></div></div>
-<p class="s">Будівля намальована за фото телецентру на вулиці Юрія Іллєнка, 42. Поверхи тут — лише образ: сам телецентр Суспільне законсервувало на час війни. Сума охоплює всі джерела: бюджет, власні доходи, гранти. Вежа за 2023 рік побудована за примітками до фінансової звітності, тому статті там згруповано трохи інакше.</p>
+<p class="s">Будівля намальована за фото телецентру на вулиці Юрія Іллєнка, 42. Поверхи тут — лише образ: сам телецентр Суспільне законсервувало на час війни. Розділи йдуть від найбільшого внизу до найменшого вгорі, порядок однаковий для всіх років; внески стоять одразу над зарплатами, бо це теж витрати на людей. Сума охоплює всі джерела: бюджет, власні доходи, гранти. Вежа за 2023 рік побудована за примітками до фінансової звітності, тому статті там згруповано трохи інакше.</p>
 </div></section>
 <style>
 #porivniannia .hd{display:flex;gap:16px 28px;flex-wrap:wrap;align-items:end;justify-content:space-between}
@@ -200,27 +200,27 @@ const YD={2025:[2464819,[[180658],[58508,44928,29295],[1003755,219697,39098,6562
 2024:[2016452,[[164918],[39102,48042,4237],[803376,175582,32703,7588],[172268,36762,6801,1860],[10890,13828,7624],[33901,13363,14913,1241],[31649,44776,26716,33750,15512],[236962]]],
 2023:[1770636,[[146551],[18261,30211,1772],[921132],[195213],[13029,12909,505],[63625,18334],[29400,48982,23914,15749,9773],[196194]],[['Трансляція телерадіопрограм'],['Послуги для створення програм','Права на програми та фільми','Внески до Європейської мовної спілки'],['Оплата праці всіх працівників'],['Соціальні внески'],['Програмне забезпечення','Телекомунікації','Утримання техніки'],['Матеріали, пальне, енергоносії','Комунальні послуги'],['Транспорт і відрядження','Податки і збори','Охорона','Утримання приміщень','Реклама й моніторинг'],['Знос обладнання, будівель, прав (не рух грошей)']]],
 2022:[1831057,[[153729],[38609,2,23286],[620354,178878,13007,77305],[133145,40910,2741,14008],[10112,10958,4010],[25415,24676,17383,985],[17889,59511,25574,15916,2985],[246100]]]};
-let T,G,cells,cur=-1;
+let T,G,cells,cur=-1;const ORD=[2,3,7,6,0,1,5,4],TOP=[...ORD].reverse();
 const build=y=>{T=YD[y][0];G=GN.map((g,i)=>({n:g[0],c:g[1],it:(YD[y][2]||IT)[i].map((l,k)=>[l,YD[y][1][i][k]])}));G.forEach(g=>g.v=g.it.reduce((a,b)=>a+b[1],0));
 const rest=T-G.reduce((a,g)=>a+g.v,0);G[6].it.push(['Решта статей',rest]);G[6].v+=rest;
 const N=384,w=G.map(g=>Math.floor(g.v/T*N));let left=N-w.reduce((a,b)=>a+b);
 G.map((g,i)=>[g.v/T*N%1,i]).sort((a,b)=>b[0]-a[0]).slice(0,left).forEach(x=>w[x[1]]++);
-cells=G.flatMap((g,i)=>Array(w[i]).fill(i));const col=c=>c<8?c+2:c+3;
+cells=TOP.flatMap(i=>Array(w[i]).fill(i));const col=c=>c<8?c+2:c+3;
 $('tower').innerHTML='<i class="py" style="grid-column:10"></i>'+Array.from({length:24},(_,r)=>`<b style="grid-row:${r+1};grid-column:1">${24-r}</b>`+cells.slice(r*16,r*16+16).map((i,c)=>`<i data-i="${i}" style="grid-row:${r+1};grid-column:${col(c)};background:${G[i].c}"></i>`).join('')).join('');
-$('list').innerHTML=G.map((g,i)=>`<button id="b${i}" data-i="${i}" aria-pressed="false"><u style="background:${g.c}"></u><span>${g.n}</span><b>${f(g.v/1e3)} млн</b></button>`).join('');
+$('list').innerHTML=ORD.map(i=>[G[i],i]).map(([g,i])=>`<button id="b${i}" data-i="${i}" aria-pressed="false"><u style="background:${g.c}"></u><span>${g.n}</span><b>${f(g.v/1e3)} млн</b></button>`).join('');
 const pay=(G[2].v+G[3].v)/T*24;
 $('finding').textContent=`${y} рік: ${f(pay,0)} із 24 поверхів «Олівця» — зарплати із внесками`;
 $('lead').textContent=`Уявімо, що всі витрати Суспільного за ${y} рік, ${f(T/1e3)} млн грн, розклали по поверхах телецентру. Один поверх — ${f(T/24e3)} млн грн, одне вікно — ${f(T/384e3)} млн. Натисніть вікно або рядок.`;
 document.querySelectorAll('#yr button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.y==y));pick(-1)};
 const pick=i=>{cur=i;document.querySelectorAll('#tower i[data-i]').forEach(e=>e.classList.toggle('dim',i>=0&&+e.dataset.i!==i));G.forEach((_,k)=>$('b'+k).setAttribute('aria-pressed',k===i));
-const all=i<0,v=all?T:G[i].v,it=all?G.map(g=>[g.n,g.v]):G[i].it;
+const all=i<0,v=all?T:G[i].v,it=all?ORD.map(k=>[G[k].n,G[k].v]):G[i].it;
 $('det').innerHTML=`<span>${all?'Усі витрати':G[i].n}</span><strong>${f(v/1e3)} млн</strong><span>${all?'24 поверхи':f(v/T*24)+' поверху, '+f(v/T*100)+'% витрат'}</span><dl>${it.map(x=>`<dt>${x[0]}</dt><dd>${f(x[1]/1e3)}</dd>`).join('')}</dl>`};
 $('yr').innerHTML='<span>Рік:</span>'+[2025,2024,2023,2022].map(y=>`<button data-y="${y}" aria-pressed="false">${y}</button>`).join('');
 $('yr').onclick=e=>{const b=e.target.closest('button');if(b)build(+b.dataset.y)};
 const on=e=>{const t=e.target.closest('[data-i]');if(t)pick(+t.dataset.i===cur?-1:+t.dataset.i)};$('tower').onclick=on;$('list').onclick=on;build(2025);
 const CY=[2022,2023,2024,2025],GS=y=>{const v=YD[y][1].map(a=>a.reduce((x,z)=>x+z,0));v[6]+=YD[y][0]-v.reduce((x,z)=>x+z,0);return v};
 const CV=CY.map(GS);let cmode='abs';
-const cmp=()=>{$('cmp').innerHTML=GN.map((g,i)=>{const v=CY.map((y,k)=>cmode==='abs'?CV[k][i]/1e3:CV[k][i]/YD[y][0]*100),mx=Math.max(...v),d=cmode==='abs'?(v[3]/v[0]-1)*100:v[3]-v[0];
+const cmp=()=>{$('cmp').innerHTML=ORD.map(i=>[GN[i],i]).map(([g,i])=>{const v=CY.map((y,k)=>cmode==='abs'?CV[k][i]/1e3:CV[k][i]/YD[y][0]*100),mx=Math.max(...v),d=cmode==='abs'?(v[3]/v[0]-1)*100:v[3]-v[0];
 return`<figure><figcaption><u style="background:${g[1]}"></u>${g[0]}</figcaption><div class="dl"><b>${d>0?'+':d<0?'−':''}${f(Math.abs(d),cmode==='abs'?0:1)}${cmode==='abs'?'%':' в. п.'}</b>2025 проти 2022</div><div class="cols">${v.map((x,k)=>`<div title="${CY[k]}: ${f(x)}${cmode==='abs'?' млн грн':'% витрат'}"><span>${f(x,cmode==='abs'&&x>=100?0:1)}</span><i style="height:${Math.max(x/mx*100,1)}%"></i></div>`).join('')}</div><div class="yrs4">${CY.map(y=>`<span>${y}</span>`).join('')}</div></figure>`}).join('')};
 $('cmpmode').onclick=e=>{const b=e.target.closest('button');if(!b)return;cmode=b.dataset.m;document.querySelectorAll('#cmpmode button').forEach(x=>x.setAttribute('aria-pressed',x===b));cmp()};cmp();
 const P=(a,r)=>{const t=(150+a*240)*Math.PI/180;return[(120+r*Math.cos(t)).toFixed(1),(118+r*Math.sin(t)).toFixed(1)]},arc=(a,b,r)=>`M${P(a,r)}A${r} ${r} 0 ${(b-a)*240>180?1:0} 1 ${P(b,r)}`;
