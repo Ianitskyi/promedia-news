@@ -1,0 +1,193 @@
+{
+  "slug": "petytsiia-proty-dopomohy-ukraini-v-kanadi",
+  "kind": "news",
+  "pass": 1,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T13:41:29.180Z",
+  "result": {
+    "verdict": "major_fixes",
+    "summary": "Звірено всі речення заголовка, ліда, тексту й підпису. Основа точна: петиція, кошти форуму, Арктика, посольство, індекс корупції. Обов'язкові правки: 1) архів інтерв'ю дослідили OCCRP і Delfi Estonia, а не «знайшла» DisinfoWatch; 2) у вступі форум «організувала» Рада федерації, хоча вона була співорганізаторкою; 3) «у відповідь українська громада збирає підписи» не підтверджено; 4) немає позиції самої Тамари Лорінц, хоча вона є у Global News; 5) обкладинка ще не погоджена. Формулу «пов'язана з РФ» текст підтверджує лише у вузькому значенні (участь у форумі та часткова оплата поїздки 2024 року). Він не доводить, що Росія керувала активісткою чи причетна до петиції, тож юридичний ризик лишається. Безпечніше назвати в заголовку сам факт.",
+    "factCheck": [
+      {
+        "claim": "Петицію створила пов'язана з РФ активістка (заголовок)",
+        "status": "doubtful",
+        "evidence": "Сильніше за джерела: жодне з них так її не називає. Підтверджено: форум, співорганізований Радою федерації, дав «financial assistance» на квитки й готель (с. 10 звіту), вона виступала на ньому й у МДІМВ. Керування, систематичного фінансування чи причетності Росії до петиції джерела не показують. Читач може зрозуміти заголовок саме так.",
+        "sourceUrl": "https://wilpfcanada.ca/wp-content/uploads/2024/10/Two-weeks-in-Russia-2024_Report-Back-from-Tamara-Lorincz-2.pdf",
+        "fix": "Назвати факт: «Петицію проти допомоги Україні створила канадка, якій росіяни допомогли оплатити поїздку». Якщо редактор лишає свою формулу, вступ і перший абзац мають точно розкривати зв'язок, а текст — містити її позицію."
+      },
+      {
+        "claim": "Форум, який організувала верхня палата російського парламенту (вступ)",
+        "status": "wrong",
+        "evidence": "У звіті інакше: Міжпарламентська асамблея країн СНД «co-organized the forum with the Council of the Federal Assembly». У самому тексті правильно: «Серед організаторів».",
+        "sourceUrl": "https://wilpfcanada.ca/wp-content/uploads/2024/10/Two-weeks-in-Russia-2024_Report-Back-from-Tamara-Lorincz-2.pdf",
+        "fix": "«…форум, який співорганізувала верхня палата російського парламенту»."
+      },
+      {
+        "claim": "Вона ж знайшла інтерв'ю пані Тамари в архіві Doppelgänger",
+        "status": "wrong",
+        "evidence": "DisinfoWatch пише, що архів дослідили OCCRP і Delfi Estonia та передали їй результати й доступ. Сам архів зробив невідомий зламник на зламаному 2024 року сайті RRN; це не архів, який вела мережа.",
+        "sourceUrl": "https://disinfowatch.org/14-canadians-interviewed-for-russias-doppelganger-propaganda-network/",
+        "fix": "«Інтерв'ю пані Тамари є і в архіві зламаного сайту RRN, одного з головних у російській мережі Doppelgänger. Архів дослідили журналісти OCCRP і Delfi Estonia, а про канадців у ньому розповіла DisinfoWatch»."
+      },
+      {
+        "claim": "У відповідь українська громада збирає підписи за іншу петицію",
+        "status": "unverifiable",
+        "evidence": "На сторінці e-8088 немає ні слів «у відповідь», ні «громади». Ініціаторка — Оксана Бурчак з Вінніпега, депутат-спонсор — Іван Бейкер (Yvan Baker), відкрито 22 грудня 2026 року. Вимоги передано правильно.",
+        "sourceUrl": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-8088",
+        "fix": "«22 грудня Оксана Бурчак із Вінніпега відкрила іншу петицію: зберегти й посилити допомогу Україні». Написання імен українською звірити."
+      },
+      {
+        "claim": "Сама депутатка ініціативу не підтримує",
+        "status": "confirmed",
+        "evidence": "Факт правильний, але в The Canadian Press цих слів немає. Офіс сказав Global News, що вона «certainly does not endorse the contents of the petition». Джерела в абзаці не названо.",
+        "sourceUrl": "https://globalnews.ca/news/12210410/liberal-mp-tabled-constituent-petition-to-end-ukraine-aid/",
+        "fix": "Додати посилання на Global News на словах «пояснили в її офісі»."
+      },
+      {
+        "claim": "Звіт для Міжнародної жіночої ліги за мир і свободу",
+        "status": "doubtful",
+        "evidence": "Звіт опублікувала канадська секція ліги. Авторка підписалася як членкиня двох організацій, а на форум поїхала представницею «Канадського голосу жінок за мир» (VOW).",
+        "sourceUrl": "https://wilpfcanada.ca/wp-content/uploads/2024/10/Two-weeks-in-Russia-2024_Report-Back-from-Tamara-Lorincz-2.pdf",
+        "fix": "«…сама написала звіт, який опублікувала канадська секція Міжнародної жіночої ліги за мир і свободу»."
+      },
+      {
+        "claim": "Поїздку підтримали також канадські й американські пацифістські організації",
+        "status": "confirmed",
+        "evidence": "У звіті: «moral and financial support». Без слова «фінансово» читач може подумати, що платила лише російська сторона.",
+        "sourceUrl": "https://wilpfcanada.ca/wp-content/uploads/2024/10/Two-weeks-in-Russia-2024_Report-Back-from-Tamara-Lorincz-2.pdf",
+        "fix": "«Поїздку морально й фінансово підтримали також…»."
+      },
+      {
+        "claim": "Називає себе миротворицею",
+        "status": "doubtful",
+        "evidence": "У джерелі «describes herself as a Waterloo peace activist». Миротвориця — це peacemaker, інше значення.",
+        "sourceUrl": "https://www.ctvnews.ca/politics/article/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption/",
+        "fix": "«називає себе активісткою за мир»."
+      },
+      {
+        "claim": "104-те місце зі 182, Росія – 152-ге (індекс за 2025 рік)",
+        "status": "confirmed",
+        "evidence": "Збігається з текстом The Canadian Press. Звірено за агентством, а не за сайтом Transparency International.",
+        "sourceUrl": "https://www.ctvnews.ca/politics/article/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption/",
+        "fix": "Бажано додати посилання на сам індекс."
+      },
+      {
+        "claim": "Теза про корумпованість України — російська дезінформація (Марія Попова)",
+        "status": "confirmed",
+        "evidence": "Слова передано правильно, але пропущено її застереження «Corruption exists»: вона заперечує тезу «одна з найкорумпованіших», а не саму корупцію.",
+        "sourceUrl": "https://www.ctvnews.ca/politics/article/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption/",
+        "fix": "Додати: «Корупція в Україні є, каже вона, але твердження про одну з найкорумпованіших країн світу не відповідає дійсності»."
+      },
+      {
+        "claim": "Селфі активістки з Марією Захаровою",
+        "status": "confirmed",
+        "evidence": "Сторінка ліги нікого на фото не називає. Особу Захарової визначає DisinfoWatch; місце видно з назви файлу EWF-2024_05.",
+        "sourceUrl": "https://disinfowatch.org/14-canadians-interviewed-for-russias-doppelganger-propaganda-network/",
+        "fix": "Прив'язати ім'я до джерела: «є й селфі, на якому, за даними DisinfoWatch, активістка з речницею МЗС Росії Марією Захаровою»."
+      },
+      {
+        "claim": "Doppelgänger створювала сайти-двійники, щоб послабити підтримку України",
+        "status": "confirmed",
+        "evidence": "DisinfoWatch: «cloned Western media outlets… to undermine Western support for Ukraine». Застереження про свідому участь передано точно.",
+        "sourceUrl": "https://disinfowatch.org/14-canadians-interviewed-for-russias-doppelganger-propaganda-network/",
+        "fix": ""
+      },
+      {
+        "claim": "10 624 підписи, 9 грудня 2026 року, депутатка Бардіш Чаггер, вимоги петиції",
+        "status": "confirmed",
+        "evidence": "Збігається зі сторінкою петиції; Ватерлоо — місто ініціаторки й округ депутатки.",
+        "sourceUrl": "https://www.ourcommons.ca/petitions/en/Petition/Details?Petition=e-7831",
+        "fix": ""
+      },
+      {
+        "claim": "Матвієнко відкривала форум, Путін виступав, виступ про Арктику, розмова в посольстві",
+        "status": "confirmed",
+        "evidence": "С. 2, 3 і 7 звіту.",
+        "sourceUrl": "https://wilpfcanada.ca/wp-content/uploads/2024/10/Two-weeks-in-Russia-2024_Report-Back-from-Tamara-Lorincz-2.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Заява Конгресу українців Канади",
+        "status": "confirmed",
+        "evidence": "Суть точна: «well-known and long discredited tropes of Russian disinformation». Бракує посилання й того, що Конгрес розкритикував і депутатку.",
+        "sourceUrl": "https://www.ctvnews.ca/politics/article/liberal-mp-tables-constituents-petition-to-end-aid-to-ukraine-probe-corruption/",
+        "fix": "Додати посилання та ім'я керівника Данила Корбабича (Danylo Korbabicz)."
+      }
+    ],
+    "plagiarism": [],
+    "style": [
+      {
+        "fragment": "Петицію проти допомоги Україні в Канаді створила",
+        "problem": "Двозначний порядок слів: «допомоги Україні в Канаді».",
+        "fix": "«У Канаді петицію проти допомоги Україні створила…»"
+      },
+      {
+        "fragment": "Її авторка вимагає",
+        "problem": "Петиція звертається до Палати громад із закликом.",
+        "fix": "«Її авторка закликає»"
+      },
+      {
+        "fragment": "Насправді в Індексі сприйняття корупції",
+        "problem": "«Насправді» — оцінка від редакції. Індекс вимірює сприйняття, тож прямо тезу не спростовує.",
+        "fix": "«В Індексі сприйняття корупції… Україна посідає…»"
+      },
+      {
+        "fragment": "Вона ж [знайшла]",
+        "problem": "Після речення із Захаровою й DisinfoWatch займенник читається не одразу.",
+        "fix": "Назвати організацію прямо."
+      }
+    ],
+    "houseRules": [
+      {
+        "rule": "Заборона непогоджених ілюстрацій",
+        "fragment": "чекає погодження редактора",
+        "fix": "Отримати погодження саме файлу 2027-01-02-lorincz-zakharova-2024.jpg. Файл переглянуто: селфі двох жінок у залі з колонами, збігається з альт-текстом. Автора фото на сайті ліги не вказано."
+      },
+      {
+        "rule": "Завжди копаємо до першого джерела",
+        "fragment": "Вона ж [знайшла]",
+        "fix": "Назвати OCCRP і Delfi Estonia й дати посилання на розслідування OCCRP; його під час цієї перевірки не відкрито."
+      },
+      {
+        "rule": "Контекст обов'язковий",
+        "fragment": "скасувати сторічне партнерство двох країн",
+        "fix": "Пояснити одним реченням: угоду прем'єр Марк Карні оголосив у вересні 2026 року. Джерело — The Canadian Press."
+      },
+      {
+        "rule": "Джерело називаємо в реченні з посиланням",
+        "fragment": "Конгрес українців Канади заявив",
+        "fix": "Додати посилання."
+      },
+      {
+        "rule": "Географічний контекст іншомовних заголовків",
+        "fragment": "Петицію проти допомоги Україні в Канаді",
+        "fix": "У перекладах лишити Канаду й не посилювати до «Russian agent» чи «Russia-funded». Варіант: «Canadian petition to end Ukraine aid was started by activist whose Russia trip was part-funded by Russian forum»."
+      }
+    ],
+    "presentation": [
+      {
+        "suggestion": "Додати позицію Тамари Лорінц: Global News вона переадресувала до своєї заяви, що гроші канадців під ризиком шахрайства й марнотратства, а незалежного аудиту допомоги не було.",
+        "why": "Заголовок і більшість тексту критичні до конкретної людини, а її відповіді немає. Це і справедливість, і зменшення юридичного ризику. Варто також надіслати їй запит від редакції."
+      },
+      {
+        "suggestion": "Додати, що офіс депутатки пояснив: правила не дають депутатам висловлювати власну думку, коли вони вносять петицію. Раніше пані Бардіш внесла петицію про заборону в'їзду Олександрові Овечкіну.",
+        "why": "Це чесніше показує її роль: вона підтримала подання, а не зміст."
+      }
+    ],
+    "headlineOptions": [
+      "У Канаді петицію проти допомоги Україні створила гостя російського форуму",
+      "Росіяни допомогли оплатити поїздку авторці канадської петиції проти допомоги Україні",
+      "У Канаді петицію проти допомоги Україні створила пов'язана з РФ активістка"
+    ],
+    "illustration": [
+      {
+        "type": "document",
+        "what": "Фрагмент с. 10 звіту з подякою форуму за «financial assistance»",
+        "whereInText": "Після абзацу про звіт",
+        "sourceHint": "https://wilpfcanada.ca/wp-content/uploads/2024/10/Two-weeks-in-Russia-2024_Report-Back-from-Tamara-Lorincz-2.pdf"
+      }
+    ]
+  }
+}
