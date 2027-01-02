@@ -56,7 +56,11 @@ jobs:
             done
             echo "$p -> $code"; test "$code" = 200
           done
-          curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID" | grep -q 'id="clock"'
+          # Сторінку малює app.js; у HTML є контейнер #main і сцена з фікусом.
+          page=$(curl -fsS --max-time 30 "$base/?smoke=$GITHUB_RUN_ID"); echo "$page" | grep -q 'id="main"'; echo "$page" | grep -q 'id="stage"'
+          # Вхід з акаунтом ПроМедіа: /auth/login веде на сервер входу Supabase; без входу API акаунтів відповідає 401.
+          test "$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$base/auth/login")" = 302
+          test "$(curl -s -o /dev/null -w '%{http_code}' --max-time 30 "$base/api/me")" = 401
           # API: створити сховище, зберегти запис, прочитати його й стерти за собою.
           api="$base/api/timer"; json='content-type: application/json'
           # Кілька секунд після розгортання ще може відповідати попередня версія воркера.
