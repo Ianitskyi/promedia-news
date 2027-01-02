@@ -1,0 +1,117 @@
+{
+  "slug": "rosiiskyi-slid-u-softi-varto-shukaty-samym",
+  "kind": "news",
+  "pass": 2,
+  "reviewer": "claude-independent",
+  "model": "independent Claude agent",
+  "fallbackReason": "Новини перевіряє Claude",
+  "reviewedAt": "2027-01-02T18:18:32.700Z",
+  "result": {
+    "verdict": "minor_fixes",
+    "summary": "Звірено 23 речення тексту, заголовок, опис, підпис обкладинки та 2 прямі цитати. Фактичних помилок немає, обидві цитати передано точно. Одне речення зводить докупи дві різні думки колонки. Решта зауважень дрібні: близькість до самоопису організації, тавтологія, доречність згадки про скасування контракту. Самоопис організації «незалежна» подано як факт від редакції.",
+    "factCheck": [
+      {
+        "claim": "Навіть якщо фірма приватна й не мала гучних скандалів, це ще не доводить, що вона незалежна від російської влади.",
+        "status": "doubtful",
+        "evidence": "У колонці це дві окремі думки: 1) нерозумно вважати компанію безпечною лише тому, що її публічно не пов'язували з Москвою й вона не мала скандалів; 2) за дослідженням ESCU, комерційна власність сама не гарантує незалежності від Кремля. У тексті відсутність скандалів стала аргументом про незалежність, а не про безпечність.",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": "Якщо фірму публічно не пов'язували з Москвою і вона не мала гучних скандалів, це ще не робить її безпечною. Приватна власність теж не гарантує незалежності від Кремля."
+      },
+      {
+        "claim": "Через десять місяців центр таки уклав п'ятирічний контракт на цю програму, через посередника.",
+        "status": "confirmed",
+        "evidence": "Афідевіт, п. 67–68: вересень 2024 року, контракт отримав посередник Active Security Consulting. Але RFE/RL пише, що в лютому 2026 року Секретна служба скасувала п'ятирічний контракт через ризики для безпеки. Без цього читач може подумати, що контракт чинний.",
+        "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/09/oxygen-forensics-criminal-complaint.pdf",
+        "fix": "Додати: «У лютому 2026 року Секретна служба скасувала контракт через ризики для безпеки, пише «Радіо Вільна Європа/Радіо Свобода»»."
+      },
+      {
+        "claim": "Авторка очолює напрям кібердипломатії та технологічної безпеки в Раді економічної безпеки України",
+        "status": "confirmed",
+        "evidence": "Сторінка ESCU: очолює напрям з квітня 2026 року. В Atlantic Council її підписано як експертку з кіберзагроз, суперечності немає.",
+        "sourceUrl": "https://escu.ua/team/mia-vybranovska",
+        "fix": ""
+      },
+      {
+        "claim": "Це Oxygen Forensics, свідчить заява федеральної прокуратури США від 23 вересня 2026 року",
+        "status": "confirmed",
+        "evidence": "Колонка фірму не називає, але опис справи збігається із заявою прокуратури: фірма з Вірджинії, арешт гендиректора й росіянина, приховане російське володіння.",
+        "sourceUrl": "https://www.justice.gov/usao-cdca/pr/tech-ceo-russian-national-arrested-complaint-alleging-they-hid-russian-ownership-and",
+        "fix": ""
+      },
+      {
+        "claim": "«може знищити всю цю можливість»",
+        "status": "confirmed",
+        "evidence": "Афідевіт, п. 68: «This could destroy this entire opportunity». Запит Forbes надійшов 29 листопада 2023 року, Рейбер переслав його трьом російським співвласникам.",
+        "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/09/oxygen-forensics-criminal-complaint.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "«Пов'язані з Кремлем гравці не назвуть себе добровільно»",
+        "status": "confirmed",
+        "evidence": "Останнє речення колонки: «Kremlin-linked actors will not identify themselves voluntarily».",
+        "sourceUrl": "https://www.atlanticcouncil.org/blogs/ukrainealert/kremlin-linked-tech-is-putins-secret-weapon-in-russias-shadow-war/",
+        "fix": ""
+      },
+      {
+        "claim": "їм загрожує до 20 років в'язниці. Вину ще не доведено. Прокуратура не стверджує, що програма містила шкідливий код",
+        "status": "confirmed",
+        "evidence": "Усе це є в заяві прокуратури.",
+        "sourceUrl": "https://www.justice.gov/usao-cdca/pr/tech-ceo-russian-national-arrested-complaint-alleging-they-hid-russian-ownership-and",
+        "fix": ""
+      },
+      {
+        "claim": "ним діставали дані з пристроїв Алсу Курмашевої",
+        "status": "confirmed",
+        "evidence": "RFE/RL називає її серед цілей програми Mobile Forensic Detective і показує протокол про вилучення даних з її пристроїв. Арешт у 2023 році, 6,5 року та обмін у серпні 2024 року збігаються.",
+        "sourceUrl": "https://www.rferl.org/a/russia-us-oxygen-software-hack-phone-hunter-biden-laptop/33870622.html",
+        "fix": ""
+      },
+      {
+        "claim": "репортер Forbes питав майже за три роки до арешту гендиректора",
+        "status": "confirmed",
+        "evidence": "Від 29 листопада 2023 року до 20 вересня 2026 року минуло 2 роки й майже 10 місяців.",
+        "sourceUrl": "https://www.courthousenews.com/wp-content/uploads/2026/09/oxygen-forensics-criminal-complaint.pdf",
+        "fix": ""
+      },
+      {
+        "claim": "Підпис обкладинки: лабораторія цифрової криміналістики, лютий 2013 року, ViktorDFC, CC BY-SA 4.0",
+        "status": "confirmed",
+        "evidence": "На сторінці файлу: «Digital Forensics Lab and Forensics Examiners», 20 лютого 2013 року, автор ViktorDFC, CC BY-SA 4.0.",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File:Digital_forensics_lab.jpg",
+        "fix": ""
+      }
+    ],
+    "plagiarism": [
+      {
+        "fragment": "незалежній організації, заснованій 2021 року в Києві",
+        "likelySource": "https://escu.ua/ («Незалежна організація, заснована 2021 року в Києві»)",
+        "kind": "verbatim",
+        "fix": "Раді економічної безпеки України. Ця київська організація працює з 2021 року й називає себе незалежною."
+      }
+    ],
+    "style": [
+      {
+        "fragment": "застосували й проти журналістки: ним діставали дані з пристроїв Алсу Курмашевої, журналістки «Радіо Вільна Європа/Радіо Свобода»",
+        "problem": "«Журналістки» двічі в одному реченні.",
+        "fix": "Її варіантом програми діставали дані й із пристроїв Алсу Курмашевої, журналістки «Радіо Вільна Європа/Радіо Свобода», пише її редакція."
+      },
+      {
+        "fragment": "Про це йдеться в колонці",
+        "problem": "Канцелярський зачин.",
+        "fix": "Про це вона пише в колонці... (і далі назвати ім'я) або «Так пише Мія Вибрановська в колонці, яку 31 грудня опублікував американський аналітичний центр Atlantic Council»."
+      }
+    ],
+    "houseRules": [],
+    "presentation": [
+      {
+        "suggestion": "В описі додати «за матеріалами справи» до згадки про репортера Forbes.",
+        "why": "Зараз можна подумати, що про Forbes пише сама авторка, а в колонці цього немає."
+      }
+    ],
+    "headlineOptions": [
+      "Російський слід у софті варто шукати самим. Колонка в Atlantic Council",
+      "Українська експертка радить бізнесу самому шукати російський слід у софті"
+    ],
+    "illustration": []
+  }
+}
