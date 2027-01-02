@@ -1,0 +1,66 @@
+{
+ "slug": "inma",
+ "group": "intl",
+ "country": "США",
+ "kind": "ngo",
+ "name": {
+  "uk": "Міжнародна асоціація новинних медіа",
+  "en": "International News Media Association (INMA)"
+ },
+ "sort": {
+  "uk": "INMA",
+  "en": "INMA"
+ },
+ "aliases": [
+  "INMA",
+  "International News Media Association"
+ ],
+ "match": [
+  "INMA",
+  "Міжнародна асоціація новинних медіа",
+  "Міжнародної асоціації новинних медіа"
+ ],
+ "type": {
+  "uk": "міжнародне об'єднання новинних медіа",
+  "en": "international association of news media"
+ },
+ "summary": {
+  "uk": "Міжнародне об'єднання новинних медіакомпаній, яке щороку проводить конкурс Global Media Awards.",
+  "en": "An international association of news media companies that runs the annual Global Media Awards."
+ },
+ "bio": {
+  "uk": "Міжнародна асоціація новинних медіа (INMA) об'єднує медіакомпанії з різних країн, її заснували 1930 року. З 1937 року вона відзначає проєкти, які допомагають медіа розвиватися й заробляти; тепер цей конкурс називається Global Media Awards.\n\n2025 року головну нагороду конкурсу отримала українська Асоціація «Незалежні регіональні видавці України».",
+  "en": "The International News Media Association (INMA) brings together media companies from different countries and was founded in 1930. Since 1937 it has recognised projects that help media grow and earn; the competition is now called the Global Media Awards.\n\nIn 2025 its top prize went to the Association of Independent Regional Press Publishers of Ukraine."
+ },
+ "facts": [
+  [
+   "Заснування",
+   "1930"
+  ],
+  [
+   "Конкурс",
+   "Global Media Awards, з 1937 року"
+  ]
+ ],
+ "website": "https://www.inma.org",
+ "logo": {
+  "src": "https://news.promedia.report/img/news/inma-logo-cover.jpg",
+  "sourceName": "INMA",
+  "sourceUrl": "https://www.inma.org/"
+ },
+ "sources": [
+  {
+   "title": "INMA Global Media Awards",
+   "url": "https://www.inma.org/awards.cfm"
+  },
+  {
+   "title": "АНРВУ: українська перемога на INMA Global Media Awards 2025",
+   "url": "https://airpu.org/news/ukrayinska-peremoga-na-inma-global-media-awards-2025-anrvu-otrimala-gran-pri-ta-povne-viznannya-u-chotiroh-kategoriyah/"
+  },
+  {
+   "title": "INMA: About",
+   "url": "https://www.inma.org/membership/about.cfm"
+  }
+ ],
+ "updated": "2027-01-02"
+}

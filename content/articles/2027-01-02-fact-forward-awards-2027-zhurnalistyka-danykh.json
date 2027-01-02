@@ -1,0 +1,74 @@
+{
+  "slug": "fact-forward-awards-2027-zhurnalistyka-danykh",
+  "title": "До 10 тисяч доларів за журналістику даних: дедлайн 22 січня",
+  "deadline": "2027-01-22",
+  "excerpt": "Американський дослідницький центр NORC уперше вручить премії Fact Forward Awards. Податися можуть і українці з роботами англійською за 2025–2026 роки.",
+  "tags": [
+    "Можливості",
+    "премії",
+    "журналістика даних",
+    "США",
+    "NORC"
+  ],
+  "cardStyle": "image",
+  "bodyMd": "Американський дослідницький центр NORC до 22 січня приймає роботи на нову премію за журналістику даних Fact Forward Awards. Три головні нагороди — до 10 тисяч доларів кожна.\n\nNORC — незалежна дослідницька організація при Чиказькому університеті, яка [з 1941 року](https://www.norc.org/about/who-we-are.html) вивчає громадську думку й суспільство. Премію вона [вручатиме вперше](https://www.norc.org/fact-forward-awards.html). Внеску за участь немає.\n\nНомінацій чотири:\n\n- **за вплив** — матеріал на основі даних, який мав помітний вплив на суспільство;\n- **за візуалізацію** — карти, графіки, відео чи інтерактиви, які пояснюють складні дані;\n- **за прорив** — новий інструмент або метод журналістики даних. Тут можуть змагатися й дослідники та розробники;\n- **для студентів і недавніх випускників** — до 5 тисяч доларів, потрібен викладач, який підтвердить роботу студента.\n\n==Робота має бути опублікована чи представлена англійською 2025 або 2026 року.== Тож українським авторам підійдуть матеріали англомовних редакцій чи англійські версії проєктів. Формат будь-який: текст, відео, подкаст, розсилка чи соцмережі.\n\nПремію дають людям, а не організаціям: в одній заявці можна назвати до п'яти авторів. Учасникам має бути щонайменше 18 років. Одну роботу подають лише в одній номінації.\n\nУкраїна не входить до списку країн, звідки заявок не приймають. Виняток у [правилах](https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf) — люди, які постійно живуть у Криму, на Донеччині й Луганщині: організатори пояснюють це санкціями США. Громадян Росії та Білорусі до участі не допускають. Не приймають і заявок від жителів Італії, Бразилії, Індії та Квебеку, тож українцям, які там живуть, податися не вийде.\n\nПро використання генеративного ШІ треба повідомити в заявці, навіть якщо він допомагав лише з перекладом. Якщо значну частину роботи створив ШІ, її не допустять навіть із таким поясненням.\n\nЗаявку подають через [онлайн-форму](https://forms.cloud.microsoft/r/fm0iJH4R2q). Вона не зберігає чернеток, тому відповіді краще підготувати заздалегідь за [інструкцією](https://www.norc.org/content/dam/norc-org/pdf2026/FF-Awards-Entry-Guide-2027.pdf). Форма закриється о 23:59 за Чикаго, у Києві буде 07:59 23 січня.\n\nУ документах премії є суперечність: інструкція просить уже опубліковані роботи, а один із пунктів правил дозволяє дискваліфікувати за попередню публікацію. Перед поданням варто уточнити це листом на FactForwardAwards@norc.org.\n\nПереможцям напишуть орієнтовно 15 квітня, відповісти треба за сім днів. Якщо вони живуть не у США, з призу зазвичай утримують американський податок у розмірі 30%, але міжнародна угода може зменшити ставку.\n\n---\n\n*Логотип NORC. Зображення: [NORC](https://www.norc.org/).*\n\n*За матеріалами [NORC](https://www.norc.org/fact-forward-awards.html).*\n\n*Цей текст згенеровано автоматично за технічним завданням ГО «ПроМедіа». Рішення про публікацію ухвалив Андрій Яніцький.*",
+  "isImportant": false,
+  "tts": false,
+  "relatedMediaIds": [],
+  "revision": "2027-01-02-v3",
+  "selfCheck": [
+    {
+      "lesson": "fact-sources",
+      "evidence": "Призи, номінації, мова — https://www.norc.org/fact-forward-awards.html; «у Криму, на Донеччині й Луганщині», податок 30% і час закриття — https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf (02.01.2027)"
+    },
+    {
+      "lesson": "fact-doubtful",
+      "evidence": "«зазвичай утримують американський податок у розмірі 30%» — у правилах generally subject; «орієнтовно 15 квітня» — on or about"
+    },
+    {
+      "lesson": "context",
+      "evidence": "«незалежна дослідницька організація при Чиказькому університеті» — пояснив, що таке NORC"
+    },
+    {
+      "lesson": "first-source",
+      "evidence": "Умови взято з офіційних правил і сторінки премії https://www.norc.org/fact-forward-awards.html"
+    },
+    {
+      "lesson": "headline",
+      "evidence": "«Три головні нагороди — до 10 тисяч доларів кожна» — сума в заголовку стосується однієї головної нагороди, студентська менша, це сказано в тексті"
+    },
+    {
+      "lesson": "plagiarism",
+      "evidence": "«Тож українським авторам підійдуть матеріали англомовних редакцій» — власний висновок із мовної вимоги"
+    }
+  ],
+  "cover": {
+    "url": "/img/news/norc-logo-cover.jpg",
+    "sourceUrl": "https://www.norc.org/content/dam/non-dynamic-logos/norc-logo/NORCLogo_Full_Grey.svg",
+    "licence": "логотип організації з офіційного сайту (рішення Андрія Яніцького, 17.12.2026)",
+    "alt": "Сірий логотип NORC при Чиказькому університеті на білому тлі",
+    "caption": {
+      "uk": "Логотип NORC, дослідницького центру при Чиказькому університеті. Зображення: [NORC](https://www.norc.org/).",
+      "en": "Logo of NORC, a research organisation affiliated with the University of Chicago. Image: [NORC](https://www.norc.org/).",
+      "crh": "Çikago universitetine bağlı NORC tedqiqat merkeziniñ logotipi. Resim: [NORC](https://www.norc.org/)."
+    },
+    "altEn": "Grey logo of NORC at the University of Chicago on a white background",
+    "altCrh": "Beyaz fonda Çikago universitetine bağlı NORC-nıñ kül renkli logotipi"
+  },
+  "titleEn": "Up to $10,000 for data journalism: deadline 22 January",
+  "excerptEn": "The US research organisation NORC will present the Fact Forward Awards for the first time. Ukrainians can also enter with work in English from 2025–2026.",
+  "bodyMdEn": "The US research organisation NORC is accepting entries until 22 January for a new data journalism prize, the Fact Forward Awards. The three main awards are worth up to $10,000 each.\n\nNORC is an independent research organisation affiliated with the University of Chicago that has been studying public opinion and society [since 1941](https://www.norc.org/about/who-we-are.html). It will present the prize [for the first time](https://www.norc.org/fact-forward-awards.html). There is no entry fee.\n\nThere are four categories:\n\n- **impact** — data-based work that has had a notable effect on society;\n- **visualization** — maps, charts, video or interactives that explain complex data;\n- **breakthrough** — a new data journalism tool or method. Researchers and developers can compete here too;\n- **students and recent graduates** — up to $5,000; a faculty member must be able to confirm the student's work.\n\n==The work must have been published or presented in English in 2025 or 2026.== For Ukrainian authors, that means stories by English-language newsrooms or English versions of projects. Any format is accepted: text, video, podcast, newsletter or social media.\n\nThe prize goes to people, not organisations: one entry can name up to five authors. Entrants must be at least 18. Each piece of work can be entered in only one category.\n\nUkraine is not on the list of countries from which entries are refused. The exception in the [rules](https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf) is people who ordinarily live in Ukraine's Crimea, Donetsk and Luhansk regions: the organisers attribute this to US sanctions. Nationals of Russia and Belarus are not eligible. Nor are entries accepted from residents of Italy, Brazil, India and Quebec, so Ukrainians living there cannot enter.\n\nAny use of generative AI must be disclosed in the entry, even if it only helped with translation. If AI created a substantial part of the work, it will not be admitted even with that disclosure.\n\nEntries are submitted through an [online form](https://forms.cloud.microsoft/r/fm0iJH4R2q). It does not save drafts, so it is better to prepare answers in advance using the [guide](https://www.norc.org/content/dam/norc-org/pdf2026/FF-Awards-Entry-Guide-2027.pdf). The form closes at 23:59 Chicago time, which is 07:59 on 23 January in Kyiv.\n\nThe award's documents contain a contradiction: the guide asks for work that has already been published, while one clause of the rules allows disqualification for prior publication. Before entering, it is worth checking by email at FactForwardAwards@norc.org.\n\nWinners will be notified around 15 April and must reply within seven days. If they live outside the US, 30% US tax is generally withheld from the prize, though a tax treaty may reduce the rate.\n\n---\n\n*NORC logo. Image: [NORC](https://www.norc.org/).*\n\n*Based on material from [NORC](https://www.norc.org/fact-forward-awards.html).*\n\n*This text was generated automatically to a brief by the Ukrainian NGO ProMedia. The decision to publish was made by Andrii Ianitskyi.*",
+  "titleCrh": "Malümat jurnalistikası içün 10 biñ dollarğa qadar: soñki müddet 22 yanvar",
+  "excerptCrh": "Amerikan tedqiqat merkezi NORC Fact Forward Awards mukâfatlarını birinci kere berecek. 2025–2026 seneleri İngliz tilindeki işlernen ukrainler de iştirak ete bile.",
+  "bodyMdCrh": "Amerikan tedqiqat merkezi NORC 22 yanvarge qadar yañı malümat jurnalistikası mukâfatı Fact Forward Awards içün işler qabul ete. Üç esas mukâfat — er biri 10 biñ dollarğa qadar.\n\nNORC — Çikago universitetine bağlı mustaqil tedqiqat teşkilâtı, o [1941 senesinden berli](https://www.norc.org/about/who-we-are.html) cemaat fikirini ve cemiyetni ögrene. Mukâfatnı [birinci kere berecek](https://www.norc.org/fact-forward-awards.html). İştirak içün para alınmay.\n\nDört nominatsiya bar:\n\n- **tesir içün** — cemiyetke körünerli tesir etken, malümatqa esaslanğan material;\n- **vizualizatsiya içün** — mürekkep malümatnı añlatqan haritalar, grafikler, video ya da interaktivler;\n- **yañılıq içün** — malümat jurnalistikasınıñ yañı aleti ya da usulı. Mında tedqiqatçılar ve işlep çıqarıcılar da yarışa bile;\n- **studentler ve yaqında bitirgenler içün** — 5 biñ dollarğa qadar, studentniñ işini tasdıqlaycaq oca kerek.\n\n==İş 2025 ya da 2026 senesi İngliz tilinde dercetilgen ya da taqdim etilgen olmaq kerek.== Demek, ukrain müelliflerine İngliz tilli redaktsiyalarnıñ materialları ya da leyhalarnıñ İngliz versiyaları uyğun kele. Er angi format qabul etile: metin, video, podkast, haber mektübi ya da içtimaiy ağlar.\n\nMukâfat teşkilâtlarğa degil, insanlarğa berile: bir arizada beşke qadar müellif kösterile bile. İştirakçiler eñ azından 18 yaşında olmaq kerek. Bir iş tek bir nominatsiyağa berile.\n\nUkrayina arizaları qabul etilmegen memleketler cedvelinde yoq. [Qaidelerdeki](https://www.norc.org/content/dam/norc-org/pdf2026/Fact-Forward-Awards-Official-Rules_112426.pdf) istisna — daimiy Qırımda, Donetsk ve Luhansk vilâyetlerinde yaşağan insanlar: teşkilâtçılar bunı AQŞ sanktsiyalarınen añlatalar. Rusiye ve Belarus vatandaşları iştirakke qoyulmay. İtaliya, Braziliya, İndistan ve Kvebek sakinlerinden de arizalar qabul etilmey, onıñ içün anda yaşağan ukrainler iştirak etip olamaz.\n\nGenerativ suniy zekâ qullanılğanını arizada bildirmek kerek, atta o tek tercimede yardım etken olsa bile. İşniñ müim qısmını suniy zekâ yaratqan olsa, böyle izaatnen bile qabul etilmeycek.\n\nAriza [onlayn-forma](https://forms.cloud.microsoft/r/fm0iJH4R2q) vastasınen berile. O, qaralamalarnı saqlamay, onıñ içün cevaplarnı [talimatqa](https://www.norc.org/content/dam/norc-org/pdf2026/FF-Awards-Entry-Guide-2027.pdf) köre evelden azırlamaq yahşı. Forma Çikago vaqtınen saat 23:59-da qapanacaq, Kyivde bu 23 yanvar, saat 07:59 olacaq.\n\nMukâfat vesiqalarında qarşılıq bar: talimat endi dercetilgen işlerni soray, qaidelerniñ bir maddesi ise evel dercetilgeni içün diskvalifikatsiyağa yol bere. Ariza bermezden evel bunı FactForwardAwards@norc.org adresine mektüpnen anıqlamaq kerek.\n\nĞaliplerge taqriben aprelniñ 15-nde yazacaqlar, yedi kün içinde cevap bermek kerek. Olar AQŞ-da yaşamasalar, mukâfattan adetince 30% Amerikan vergisi tutula, amma halqara añlaşma bu miqdarnı eksilte bile.\n\n---\n\n*NORC logotipi. Resim: [NORC](https://www.norc.org/).*\n\n*Menba: [NORC](https://www.norc.org/fact-forward-awards.html).*\n\n*Bu metin ProMedia İCT-niñ tehnik vazifesine köre avtomatik şekilde yaratıldı. Neşir etüv qararını Andrii Ianitskyi qabul etti.*",
+  "publishAt": "2027-01-06T09:00:00+02:00",
+  "approvedBy": {
+    "name": "Андрій Яніцький",
+    "role": "голова ГО «ПроМедіа»",
+    "at": "2027-01-02T20:11:00+02:00",
+    "quote": "все інше чудово публікуй рівномірно, але не так щоб дві можливості поспіль одна за одною, лишай місце. публікуй від більш термінового до менш термінового",
+    "coverApproval": "/img/news/norc-logo-cover.jpg — показано у зверстаному перегляді, погоджено разом із текстом.",
+    "factcheck": "2 проходи окремих агентів Claude",
+    "session": "https://claude.ai/code/session_01NjQAivBSo6XvfvzrTjRe5G"
+  }
+}

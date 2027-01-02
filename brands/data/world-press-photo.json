@@ -1,0 +1,57 @@
+{
+ "slug": "world-press-photo",
+ "group": "intl",
+ "country": "Нідерланди",
+ "kind": "ngo",
+ "name": {
+  "uk": "World Press Photo",
+  "en": "World Press Photo"
+ },
+ "sort": {
+  "uk": "World Press Photo",
+  "en": "World Press Photo"
+ },
+ "aliases": [],
+ "match": [
+  "World Press Photo"
+ ],
+ "type": {
+  "uk": "фундація, яка проводить конкурс фотожурналістики",
+  "en": "foundation that runs a photojournalism contest"
+ },
+ "summary": {
+  "uk": "Неприбуткова організація, яка підтримує фотожурналістику й документальну фотографію та щороку проводить міжнародний конкурс.",
+  "en": "A non-profit that supports photojournalism and documentary photography and runs an annual international contest."
+ },
+ "bio": {
+  "uk": "World Press Photo — незалежна неприбуткова організація, заснована в Нідерландах 1955 року. Вона щороку проводить конкурс для професійних фотографів, показує роботи переможців на пересувній виставці й має освітні програми.\n\n2026 року серед переможців був український фотограф Associated Press Євген Малолєтка зі знімком після російського удару по Києву 24 квітня 2025 року.\n\n2025 року організацію критикували за нагороду фотографові російського державного агентства ТАСС. Вона відкликала його запрошення на церемонію, але премії не скасувала.",
+  "en": "World Press Photo is an independent non-profit organisation founded in the Netherlands in 1955. It runs an annual contest for professional photographers, shows the winning work in a travelling exhibition and has education programmes.\n\nIn 2026 the winners included Ukrainian Associated Press photographer Yevhen Maloletka, for a picture taken after the Russian strike on Kyiv on 24 April 2025.\n\nIn 2025 the organisation was criticised for an award to a photographer from the Russian state agency TASS. It withdrew his invitation to the ceremony but did not revoke the prize."
+ },
+ "facts": [
+  [
+   "Заснування",
+   "1955"
+  ]
+ ],
+ "website": "https://www.worldpressphoto.org",
+ "logo": {
+  "src": "https://news.promedia.report/img/news/world-press-photo-logo-cover.jpg",
+  "sourceName": "World Press Photo",
+  "sourceUrl": "https://www.worldpressphoto.org/"
+ },
+ "sources": [
+  {
+   "title": "World Press Photo: About us",
+   "url": "https://www.worldpressphoto.org/about-us"
+  },
+  {
+   "title": "World Press Photo: Russian Attack on Kyiv",
+   "url": "https://www.worldpressphoto.org/collection/photo-contest/2026/Evgeniy-Maloletka/1"
+  },
+  {
+   "title": "World Press Photo: Decisions on awarded 2025 Ukraine and Georgia projects",
+   "url": "https://www.worldpressphoto.org/news/2025/decisions-on-awarded-ukraine-and-georgia-projects"
+  }
+ ],
+ "updated": "2027-01-02"
+}

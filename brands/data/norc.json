@@ -1,0 +1,55 @@
+{
+ "slug": "norc",
+ "group": "intl",
+ "country": "США",
+ "kind": "ngo",
+ "name": {
+  "uk": "NORC",
+  "en": "NORC at the University of Chicago"
+ },
+ "sort": {
+  "uk": "NORC",
+  "en": "NORC"
+ },
+ "aliases": [
+  "NORC at the University of Chicago"
+ ],
+ "match": [
+  "NORC"
+ ],
+ "type": {
+  "uk": "дослідницька організація при Чиказькому університеті",
+  "en": "research organisation affiliated with the University of Chicago"
+ },
+ "summary": {
+  "uk": "Незалежна дослідницька організація, яка вивчає громадську думку й суспільство та вручає премію за журналістику даних Fact Forward Awards.",
+  "en": "An independent research organisation that studies public opinion and society and runs the Fact Forward Awards for data journalism."
+ },
+ "bio": {
+  "uk": "NORC — незалежна позапартійна дослідницька організація, пов'язана з Чиказьким університетом. Її заснували 1941 року. Працює на замовлення урядових установ, фондів, компаній і неприбуткових організацій.\n\n2027 року NORC уперше вручить Fact Forward Awards — премію за журналістику даних.",
+  "en": "NORC is an independent, nonpartisan research organisation affiliated with the University of Chicago. It was founded in 1941 and works for government agencies, foundations, companies and non-profits.\n\nIn 2027 NORC will present the Fact Forward Awards for data journalism for the first time."
+ },
+ "facts": [
+  [
+   "Заснування",
+   "1941"
+  ]
+ ],
+ "website": "https://www.norc.org",
+ "logo": {
+  "src": "https://news.promedia.report/img/news/norc-logo-cover.jpg",
+  "sourceName": "NORC",
+  "sourceUrl": "https://www.norc.org/"
+ },
+ "sources": [
+  {
+   "title": "NORC: Who We Are",
+   "url": "https://www.norc.org/about/who-we-are.html"
+  },
+  {
+   "title": "NORC: Fact Forward Awards",
+   "url": "https://www.norc.org/fact-forward-awards.html"
+  }
+ ],
+ "updated": "2027-01-02"
+}

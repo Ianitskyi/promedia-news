@@ -1646,6 +1646,30 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "inma",
+    "tag": "Міжнародна асоціація новинних медіа",
+    "aliases": [
+      "INMA",
+      "International News Media Association"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "Міжнародна асоціація новинних медіа",
+      "en": "International News Media Association (INMA)"
+    },
+    "type": {
+      "uk": "міжнародне об'єднання новинних медіа",
+      "en": "international association of news media"
+    },
+    "summary": {
+      "uk": "Міжнародне об'єднання новинних медіакомпаній, яке щороку проводить конкурс Global Media Awards.",
+      "en": "An international association of news media companies that runs the annual Global Media Awards."
+    },
+    "logo": "https://news.promedia.report/img/news/inma-logo-cover.jpg"
+  },
+  {
     "slug": "iwmf",
     "tag": "Міжнародний жіночий медійний фонд (IWMF)",
     "aliases": [
@@ -7232,6 +7256,29 @@ export const BRANDS = [
     }
   },
   {
+    "slug": "norc",
+    "tag": "NORC",
+    "aliases": [
+      "NORC at the University of Chicago"
+    ],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "США",
+    "name": {
+      "uk": "NORC",
+      "en": "NORC at the University of Chicago"
+    },
+    "type": {
+      "uk": "дослідницька організація при Чиказькому університеті",
+      "en": "research organisation affiliated with the University of Chicago"
+    },
+    "summary": {
+      "uk": "Незалежна дослідницька організація, яка вивчає громадську думку й суспільство та вручає премію за журналістику даних Fact Forward Awards.",
+      "en": "An independent research organisation that studies public opinion and society and runs the Fact Forward Awards for data journalism."
+    },
+    "logo": "https://news.promedia.report/img/news/norc-logo-cover.jpg"
+  },
+  {
     "slug": "nordjyske",
     "tag": "Nordjyske",
     "aliases": [
@@ -10095,6 +10142,27 @@ export const BRANDS = [
       "uk": "Німецький діловий тижневик із Дюссельдорфа, що веде історію з 1926 року; належить Handelsblatt Media Group.",
       "en": "German business weekly from Düsseldorf, tracing its history to 1926; owned by Handelsblatt Media Group."
     }
+  },
+  {
+    "slug": "world-press-photo",
+    "tag": "World Press Photo",
+    "aliases": [],
+    "group": "intl",
+    "kind": "ngo",
+    "country": "Нідерланди",
+    "name": {
+      "uk": "World Press Photo",
+      "en": "World Press Photo"
+    },
+    "type": {
+      "uk": "фундація, яка проводить конкурс фотожурналістики",
+      "en": "foundation that runs a photojournalism contest"
+    },
+    "summary": {
+      "uk": "Неприбуткова організація, яка підтримує фотожурналістику й документальну фотографію та щороку проводить міжнародний конкурс.",
+      "en": "A non-profit that supports photojournalism and documentary photography and runs an annual international contest."
+    },
+    "logo": "https://news.promedia.report/img/news/world-press-photo-logo-cover.jpg"
   },
   {
     "slug": "x",
