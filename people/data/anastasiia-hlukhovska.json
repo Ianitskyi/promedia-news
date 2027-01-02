@@ -1,0 +1,70 @@
+{
+  "slug": "anastasiia-hlukhovska",
+  "group": "ua",
+  "country": "Україна",
+  "kind": "journalist",
+  "name": {
+    "uk": "Анастасія Глуховська",
+    "en": "Anastasiia Hlukhovska"
+  },
+  "sort": {
+    "uk": "Глуховська Анастасія",
+    "en": "Hlukhovska Anastasiia"
+  },
+  "aliases": [
+    "Anastasia Hlukhovska",
+    "Anastasiya Glukhovska"
+  ],
+  "role": {
+    "uk": "журналістка з Мелітополя, цивільна заручниця Росії",
+    "en": "Journalist from Melitopol, a civilian hostage held by Russia"
+  },
+  "summary": {
+    "uk": "Працювала у виданні «РІА-Мелітополь». Росія незаконно утримує її з 20 серпня 2023 року без обвинувачень і без зв'язку з родиною.",
+    "en": "She worked for the Ukrainian local outlet RIA-Melitopol. Russia has unlawfully held her since 20 August 2023 without charge and without contact with her family."
+  },
+  "bio": {
+    "uk": "Анастасія Глуховська вивчала журналістику в університеті в Бердянську. Писала про соціальні й культурні теми для місцевого видання, яке тепер має назву «РІА-Південь». За даними Центру прав людини ZMINA, на початок повномасштабного вторгнення вона вже не працювала в редакції.\n\nРосійські силовики схопили її в окупованому Мелітополі разом з іншими медійниками. За даними Комітету захисту журналістів, її тримали в Мелітополі, потім у СІЗО № 2 в Таганрозі, а 30 серпня 2024 року перевели до СІЗО № 3 у Кізелі Пермського краю. Рідні не отримали від Росії офіційного підтвердження, що вона там.\n\nЇї звільнення вимагають «Репортери без кордонів».",
+    "en": "Anastasiia Hlukhovska studied journalism at a university in Berdiansk, a city in southern Ukraine. She covered social and cultural topics for the local outlet now known as RIA-Pivden. According to the Ukrainian human rights centre ZMINA, she had already left the newsroom by the start of Russia's full-scale invasion.\n\nRussian security forces seized her in occupied Melitopol along with other media workers. According to the Committee to Protect Journalists, she was held in Melitopol, then in Detention Centre No. 2 in Taganrog, and on 30 August 2024 was transferred to Detention Centre No. 3 in Kizel, Perm Krai. Her family has received no official confirmation from Russia that she is there.\n\nReporters Without Borders is calling for her release."
+  },
+  "facts": [],
+  "nameEvidence": {
+    "url": "https://zmina.info/news/try-roky-v-rosijskij-nevoli-anastasiya-gluhovska-dosi-zalyshayetsya-bez-zvyazku-z-rodynoyu/",
+    "quote": "Анастасія Глуховська. Фото: надане близькими журналістки"
+  },
+  "photo": {
+    "url": "https://news.promedia.report/img/news/anastasiia-hlukhovska.jpg",
+    "author": "надали близькі журналістки",
+    "license": "",
+    "licenseUrl": "",
+    "sourceUrl": "https://zmina.info/news/try-roky-v-rosijskij-nevoli-anastasiya-gluhovska-dosi-zalyshayetsya-bez-zvyazku-z-rodynoyu/",
+    "sourceName": "ZMINA"
+  },
+  "sources": [
+    {
+      "title": "Reporters Without Borders, 30.12.2026",
+      "url": "https://rsf.org/en/video-ukrainian-journalist-anastasia-hlukhovska-s-health-deteriorates-russian-jail-her-sister"
+    },
+    {
+      "title": "Reporters Without Borders, 19.08.2026",
+      "url": "https://rsf.org/en/melitopol-russian-prisons-three-years-captivity-six-ukrainian-media-professionals"
+    },
+    {
+      "title": "ZMINA: історія журналістки Анастасії Глуховської, 2026",
+      "url": "https://zmina.info/articles/my-ne-znayemo-chy-vona-zhyva-istoriya-zhurnalistky-anastasiyi-gluhovskoyi/"
+    },
+    {
+      "title": "ZMINA, 20.08.2026",
+      "url": "https://zmina.info/news/try-roky-v-rosijskij-nevoli-anastasiya-gluhovska-dosi-zalyshayetsya-bez-zvyazku-z-rodynoyu/"
+    },
+    {
+      "title": "Комітет захисту журналістів (CPJ)",
+      "url": "https://cpj.org/data/people/anastasiya-glukhovska/"
+    },
+    {
+      "title": "ІМІ: українські журналісти в полоні Росії",
+      "url": "https://imi.org.ua/monitorings/ukrayinski-zhurnalisty-u-poloni-rosiyi-aktualnyj-spysok-i64223"
+    }
+  ],
+  "updated": "2027-01-02"
+}
